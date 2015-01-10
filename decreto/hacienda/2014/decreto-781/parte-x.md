@@ -1,0 +1,3 @@
+1º.- Nómbrase, a don Claudio Alberto Araya Salgado, RUT Nº 08.804.177-1, a contar de la fecha del presente decreto, en carácter de titular, en el cargo de Juez Tributario y Aduanero de la Región de Antofagasta, con asiento en la ciudad de Antofagasta, grado V equivalente de la Escala de Sueldos Bases Mensuales del Personal del Poder Judicial.
+El señor Claudio Alberto Araya Salgado, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de este decreto, debiendo previamente prestar juramento o promesa de guardar la Constitución y las leyes de la República ante el Presidente de la Corte de Apelaciones de Antofagasta.
+2º.- Impútese el gasto que origina este decreto al ítem 08 01 06 21 01.
