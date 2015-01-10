@@ -1,0 +1,1 @@
+Cuarto: Los equipos de la PSR y la Estación de Regulación de Presión y Medición, en adelante ERM, serán operados por personal de GasValpo S.A. y tendrán un sistema de odorización y de telecomunicaciones SCADA, para control de flujos, presiones y temperaturas del gas.
