@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese, comuníquese y archívese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- Alberto Arenas de Mesa, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mahmud Aleuy Peña y Lillo, Subsecretario del Interior.
