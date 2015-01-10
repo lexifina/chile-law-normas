@@ -1,0 +1,1 @@
+1.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos del vehículo de la Corporación de Asistencia Judicial de la Región Metropolitana asignado a la Dirección General, automóvil marca Toyota, modelo Avensis, año 2008, número de patente BSYC.85-3.
