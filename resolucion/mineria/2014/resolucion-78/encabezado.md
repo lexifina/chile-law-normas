@@ -1,0 +1,3 @@
+OTORGA BONIFICACIÓN ESPECIAL QUE INDICA, AL PERSONAL DE PLANTA Y A CONTRATA DEL SERVICIO NACIONAL DE GEOLOGÍA Y MINERÍA
+Núm. 78.- Santiago, 26 de diciembre de 2014.- Vistos: Lo dispuesto en el decreto ley Nº 3.525, de 1980; el artículo 13 del decreto ley Nº 3.650, de 1981; en el artículo 9º del decreto ley Nº 1.953, de 1977; en las resoluciones conjuntas Nº 10, Nº 2, Nº 18, Nº 19, y Nº 7, de 1989, 1991, 2000, 2001, y 2004, respectivamente, todas de los Ministerios de Minería, Hacienda, Economía Fomento y Reconstrucción; en la resolución conjunta Nº 1, de 2013, de los Ministerios de Minería, de Hacienda y de Economía, Fomento y Turismo; y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República:
+Resuelvo:
