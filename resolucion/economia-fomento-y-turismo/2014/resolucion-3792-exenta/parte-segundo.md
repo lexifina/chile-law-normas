@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de doña Norma Fernández Sánchez, ejercerá las funciones precedentemente asignadas doña Claudia Miranda Cavieres, cédula nacional de identidad Nº 13.833.769-3, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 6º EUS.
