@@ -1,0 +1,7 @@
+OFICIALIZA NOMINACIÓN DE MIEMBROS TITULARES Y SUPLENTES DEL SECTOR PRIVADO DEL COMITÉ DE MANEJO DE PESQUERÍA DE CRUSTÁCEOS Y SUS ESPECIES ASOCIADAS, ARCHIPIÉLAGO JUAN FERNÁNDEZ E ISLAS DESVENTURADAS
+Núm. 6 exenta.- Valparaíso, a 7 de enero de 2015.- Visto: El DS 95 de 2013, del Ministerio de Economía, Fomento y Turismo, que establece el Reglamento de designación de los integrantes y funcionamiento de los Comités de Manejo; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del actual Ministerio de Economía, Fomento y Turismo; las leyes Nº 20.657 y Nº 19.880; la resolución Nº 1600, de 2008, de la Contraloría General de la República; la resolución Nº 2.084, de 2014, de esta Subsecretaría; los Informes de cómputos de fecha 25 de noviembre de 2014.
+Considerando:
+Que, mediante resolución Nº 2.084, de 2014 , de esta Subsecretaría, se dio inicio al procedimiento de designación de los integrantes del sector privado del Comité de Manejo de Pesquería de Crustáceos y sus especies asociadas, Archipiélago Juan Fernández e Islas Desventuradas, correspondiente a los representantes del sector artesanal y plantas de proceso.
+Que, con fecha 25 de noviembre de 2014, se entregó el Informe de Cómputos correspondiente a las nominaciones presentadas para los cargos del mencionado Comité.
+Que, no se presentaron impugnaciones a los Informes de Cómputos, en el plazo establecido por la resolución Nº 2.084, de 2014, de esta Subsecretaría.
+Resuelvo:
