@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento Nº 460, de 04.07.2014, del Ministerio de Transportes y Telecomunicaciones , que declara la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de Graneros, VI Región, señal distintiva XQK-65.
