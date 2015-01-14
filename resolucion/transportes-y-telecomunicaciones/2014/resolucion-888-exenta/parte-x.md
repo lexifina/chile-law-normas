@@ -1,0 +1,3 @@
+1. Prohíbase el tránsito de todo tipo de vehículos, vehículos de carga, vehículos medianos, buses, minibuses y vehículos livianos, por pista ascendente hacia la cordillera de la Ruta 31 CH Paso San Francisco, específicamente desde sector el Chulo km 24,5 hasta el límite con Argentina Km. 280; entre las 20:00 hrs. del 6 de enero de 2015 hasta las 20:00 hrs. del 7 de enero de 2015.
+2. La Secretaría Regional Ministerial de Obras Públicas y la Dirección Regional de Vialidad, dispondrán las señalizaciones de tránsito e informativas correspondientes.
+3. El cumplimiento de la presente resolución deberá ser fiscalizada por Carabineros de Chile e Inspectores Fiscales.
