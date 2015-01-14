@@ -1,0 +1,1 @@
+1. Acéptese la renuncia presentada por don Miguel Ángel Salinas Santibáñez, cédula nacional de identidad número 6.418.160-2, como Consejero del Consejo Consultivo para la Seguridad y Salud en el Trabajo, a contar del día 12 de agosto de 2014.
