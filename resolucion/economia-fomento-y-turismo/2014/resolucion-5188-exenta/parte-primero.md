@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descansos contenido en el inciso final del artículo tercero de la resolución exenta Nº 1.449, de 2009, del Servicio Nacional de Pesca y Acuicultura , y sus modificaciones, que estableció medidas de manejo sanitario por área, hoy agrupaciones de concesiones, en el sentido siguiente:
+a) Sustituir el tercer período de descanso sanitario del centro de cultivo, código Nº 100271, perteneciente a la agrupación de concesiones Nº 2, ubicada en la X Región, por el siguiente "Febrero-Marzo 2015".
