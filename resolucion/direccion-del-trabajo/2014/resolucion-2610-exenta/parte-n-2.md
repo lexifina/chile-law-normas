@@ -1,0 +1,1 @@
+2).- Déjase sin efecto la resolución exenta Nº 129, de 2013 , de la Sra. Directora del Trabajo, que fijó la estructura, objetivos y funciones del Departamento de Atención de Usuarios, y toda resolución, orden de servicio, circular o cualquier otra norma interna que fuere contraria a lo dispuesto en el presente acto administrativo.
