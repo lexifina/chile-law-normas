@@ -1,0 +1,2 @@
+1) Modifícase a partir del 1 de enero de 2014, el decreto supremo Nº 215, de 09.Nov.2007, del MDN, en cuanto a la dependencia orgánica del Centro de Entrenamiento de Combate Acorazado del Ejército, el que pasará a depender de la División Escuelas, dejando de depender de la VI. División de Ejército.
+2) La presente modificación no afectará las plantas autorizadas del Ejército y no irrogará mayor gasto fiscal.
