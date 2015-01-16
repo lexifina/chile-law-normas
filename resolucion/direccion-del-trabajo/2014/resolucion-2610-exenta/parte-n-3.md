@@ -1,0 +1,1 @@
+3).- La estructura orgánica y funcional del Departamento de Atención de Usuarios de la Dirección del Trabajo que la presente resolución exenta establece y sistematiza, comenzará a regir a partir de la fecha de su data.
