@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyase, en el artículo 3º del decreto supremo Nº 1.293, de 2007, del Ministerio del Interior , que establece Reglamento para la Aplicación del artículo 38 del decreto ley Nº 3.063, de 1979, el guarismo "1,7" por "2".
