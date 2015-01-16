@@ -1,0 +1,1 @@
+Primero: Suspéndanse los efectos de lo dispuesto en los resuelvos quinto y sexto por la resolución exenta Nº 681, de 28 de noviembre de 2014, que aprueba la ejecución, procedimiento y cobro de la certificación de metales nobles al público solicitante por parte del Departamento de Tasaciones, mientras se obtiene la autorización ministerial correspondiente.
