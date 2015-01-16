@@ -1,7 +1,7 @@
 1º Declárase emergencia de plaga, por un período de treinta días corridos, contado desde la publicación de la presente resolución, el área de contención definida por los siguientes puntos geográficos, ubicados en la Región de Los Ríos, por haberse detectado sólo en el sector de Lago Maihue, comuna de Lago Ranco la presencia de la especie exótica invasiva Didymosphenia Geminata.
 Punto 1: localizado en las coordenadas geográficas de referencia Latitud: 40º11'46" S Longitud: 72º16'05" W; Datum WGS 84, en adelante referencia de toda coordenada geográfica indicada en la presente resolución.
 Punto 2: localizado en las coordenadas geográficas de referencia Latitud: 40º12'20" S Longitud: 71º 59' 55" W;
-Punto 3: Localizado en las coordenadas geográficas de referencia Latitud: 40º19' 10" S Longitud: 71º 57' 36" W;
+Punto 3: Localizado en las coordenadas geográficas de referencia Latitud: 40º19'10" S Longitud: 71º 57' 36" W;
 Punto 4: localizado en las coordenadas geográficas de referencia Latitud: 40º20'53" S Longitud: 72º0'38" W;
 Punto 5: localizado en las coordenadas geográficas de referencia Latitud: 40º15'52" S Longitud: 72º6'33" W;
 Punto 6: localizado en las coordenadas geográficas de referencia Latitud: 40º15'14,59" S Longitud: 72º16'10" W;
