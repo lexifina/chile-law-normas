@@ -1,0 +1,1 @@
+Segundo: Manténgase congelado los intereses, la expiración de los excedentes y los remates de prenda civil, hasta el 31 de marzo de 2015 para efectos de cumplir con la necesidad expuesta en el considerando número 4 del presente acto.
