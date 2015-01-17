@@ -1,6 +1,6 @@
 # DFL 12: FIJA PLANTA DE PERSONAL DEL SERVICIO DE SALUD ATACAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=281850&idVersion=2008-11-20>
-- Date: 2008-11-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de noviembre de 2008 (2008-11-20); publicada en el Diario Oficial el 20 de noviembre de 2008, promulgada el 18 de julio de 2008)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=281850&idVersion=2015-01-17>
+- Date: 2015-01-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de enero de 2015 (2015-01-17))
 - Text layer: html
 - Units: 3
