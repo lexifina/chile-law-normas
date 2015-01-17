@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público Móvil de Radiocomunicaciones Especializado, señalada en la letra e) de los Vistos, otorgada a la empresa Inversiones Solodesk Limitada, RUT Nº77.610.620-8, en el sentido que su nuevo titular es la empresa Inversiones Solouno Limitada, RUT Nº76.238.993-2, ambas con domicilio en Américo Vespucio Norte Nº2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
