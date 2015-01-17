@@ -1,0 +1,1 @@
+Artículo cuarto: El Consejo informará anualmente a la Presidenta de la República de sus actividades, a través de un informe público. Además, el Consejo propondrá indicadores de avance de las políticas públicas y analizará su coherencia respecto de las orientaciones estratégicas de mediano y largo plazo.
