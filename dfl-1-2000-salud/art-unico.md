@@ -8,6 +8,5 @@ Horas Nº
 Semanales Cargos
 MEDICOS CIRUJANOS 28 35
 b. Planta Profesional de Horas ley Nº19.664
-Horas
-Semanales
+Semanales Horas
 PROFESIONALES FUNCIONARIOS 1.386
