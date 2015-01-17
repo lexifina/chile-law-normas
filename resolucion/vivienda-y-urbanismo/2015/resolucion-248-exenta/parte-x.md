@@ -1,0 +1,9 @@
+1. Modificase la resolución exenta Nº 5.902 (V. y U.), de 2014 , y sus modificaciones, en el siguiente sentido:
+a) Sustitúyase el Resuelvo 10., por el siguiente:
+"10. Los postulantes al presente llamado obtendrán un subsidio de un monto único de hasta 800 Unidades de Fomento, al que se adicionarán los recursos correspondientes a la prestación de servicios de asistencia técnica e inspección técnica de obras, según corresponda y el subsidio para personas con discapacidad a que alude la letra d) del artículo 7, del DS Nº 49 (V. y U.), de 2011."
+b) Incorpórese el siguiente Resuelvo 11:
+"11. El número de postulantes seleccionados a nivel nacional alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en el resuelvo 9. de esta resolución, estableciendo un monto promedio de imputación de 800 Unidades de Fomento, que serán calculados de acuerdo a la modalidad de aplicación de cada subsidio, pudiendo practicarse redistribuciones, las que serán sancionadas mediante Resolución.".
+2. Modificase la resolución exenta Nº 7.999 (V. y U.), de 2014 , en el siguiente sentido:
+a) Reemplazar su Resuelvo 2., por el siguiente:
+"2. Apruébase la nómina de postulantes individuales, seleccionados para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, modalidad adquisición de vivienda construida, adscripción a proyecto de la nómina de oferta o construcción en sitio propio, según corresponda, y los recursos respectivos, para las Regiones de Arica y Parinacota, Tarapacá, Atacama, Coquimbo, Valparaíso, Libertador Bernardo O'Higgins, Maule, Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén del General Carlos Ibáñez del Campo y Metropolitana, correspondiente al concurso cuyo proceso de postulación se efectuó hasta el día 21 de octubre de 2014, en el llamado efectuado por la resolución exenta Nº 5.902 (V. y U.), de 2014, nómina que se agrega a continuación:
+.
