@@ -1,0 +1,4 @@
+1. Desígnase, a contar de esta fecha, y de conformidad a lo establecido en la letra b) del artículo 2º de la ley Nº 18.838, a las siguientes personas como Consejeras del Consejo Nacional de Televisión, en las vacantes que se señalan a continuación:
+- Doña Mabel Natali Iturrieta Bascuñán, cédula de identidad Nº 9.568.472-6, en la vacante dejada por la renuncia de don Rodolfo Baier Esteban al cargo de Consejero del Consejo Nacional de Televisión.
+- Doña Marigen Ariadna Hornkohl Venegas, cédula de identidad Nº 6.379.339-6, en la vacante dejada por don Óscar Alfredo Reyes Peña al ser designado Presidente del Consejo Nacional de Televisión.
+2. Por razones impostergables de buen servicio, las personas designadas asumirán de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
