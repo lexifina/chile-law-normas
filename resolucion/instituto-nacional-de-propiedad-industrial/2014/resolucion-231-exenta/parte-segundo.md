@@ -1,5 +1,5 @@
 Artículo segundo: Asígnanse, a partir de la entrada en vigencia de la presente resolución, funciones directivas mediante delegación de firma de los siguientes actos administrativos bajo la fórmula "Por orden del Director Nacional", a los siguientes funcionarios a contrata:
-2.1.- Doña Carla Vanelli Alarcón, Encargada del Departamento de Desarrollo de Personas de la División de Administración y Finanzas, funcionaria a contrata asimilada a Grado 4 E.F. de la planta profesional, respecto de los siguientes actos:
+2.1.- Doña Carla Vanelli Alarcón, Encargada del Departamento de Desarrollo de Personas de la División de Administración y Finanzas, funcionaria a contrata asimilada a grado 4º E.F. de la planta profesional, o quien legalmente reemplace al Jefe de la División de Administración y Finanzas dentro del Departamento de Desarrollo de Personas, en caso de ausencia o impedimento, respecto de los siguientes actos:
 a.- Resoluciones que autoricen feriados legales, su fraccionamiento o su acumulación.
 b.- Certificados para el Servicio de Bienestar del Ministerio de Economía, Fomento y Turismo, respecto de funcionarios del Servicio.
 c.- Certificados de renta y antigüedad, a solicitud de los funcionarios y personas contratadas a honorarios del Servicio.
