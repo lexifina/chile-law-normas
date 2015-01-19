@@ -19,6 +19,7 @@ I.- Materias relativas a personal: Previo a su firma, las resoluciones indicadas
 17.- Notificaciones a los funcionarios del Inapi, sobre asunción de funciones, absoluciones o medidas disciplinarias resultantes de investigaciones sumarias y/o sumarios administrativos debidamente afinados, encasillamiento, nombramientos y no incorporaciones derivados de actos administrativos dispuestos en conformidad a la normativa vigente.
 18.- Suscripción de contratos a honorarios a suma alzada con personas naturales de hasta un valor total de 70 UTM.
 19.- Certificados para el Servicio de Bienestar del Ministerio de Economía, Fomento y Turismo, respecto de funcionarios del Servicio.
+20.- Resoluciones que autoricen el pago de aguinaldos, bonificaciones, bono de escolaridad y otros beneficios análogos que se otorguen por ley.
 II.- Materias financieras y económicas:
 1.- Resoluciones que autoricen fondos globales en efectivo, previa visación de la Jefatura de la Subdirección Jurídica o de quien legalmente le reemplace.
 2.- Oficios que propongan las modificaciones presupuestarias correspondientes al Subsecretario de Economía, Ministerio de Hacienda o Dirección de Presupuestos.
