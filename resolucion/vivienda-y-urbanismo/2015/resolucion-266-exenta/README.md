@@ -1,0 +1,6 @@
+# Resolución 266 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: SEÑALA MONTOS DE RECURSOS ASIGNADOS EN LA SELECCIÓN DEL MES DE DICIEMBRE DE 2014 Y REMANENTE DE LOS MISMOS, CORRESPONDIENTE A POSTULACIÓN EXTRAORDINARIA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL DESARROLLO DE PROYECTOS EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, REGULADO POR EL DECRETO Nº 255, DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LAS REGIONES DE ARICA Y PARINACOTA Y DE TARAPACÁ Y APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074001&idVersion=2015-01-19>
+- Date: 2015-01-19 (LeyChile (BCN), versión «Única» vigente desde el 19 de enero de 2015 (2015-01-19); publicada en el Diario Oficial el 19 de enero de 2015, promulgada el 14 de enero de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
