@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Huara, I Región, señal distintiva XQI-058, individualizada en la letra f) de los Vistos, cuyo titular es la Fraternidad Ecológica Universitaria, RUT Nº 75.744.300-7.
