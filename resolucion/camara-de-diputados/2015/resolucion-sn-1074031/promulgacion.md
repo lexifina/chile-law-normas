@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Aldo Cornejo González, Presidente de la Cámara de Diputados.- Miguel Landeros Perkič, Secretario General de la Cámara de Diputados.
