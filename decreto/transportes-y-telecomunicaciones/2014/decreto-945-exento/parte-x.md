@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CA-98, para la localidad de La Serena, IV Región, por renuncia de su titular, Sociedad Comercial de Verificación de Publicidad y Marketing VP&M Limitada, RUT Nº 77.261.390-3, de conformidad con lo dispuesto en el artículo 23º de la ley.
