@@ -10,30 +10,43 @@ Superficie delimitada por una intensidad de campo mayor o igual que 72 dB (µV/m
 - Período de la concesión : 25 años.
 - Plazo inicio de obras : 5 días.
 - Plazo término de obras : 30 días.
-- Plazo inicio de transmisiones : 60 días.
+- Plazo inicio de transmisiones: 60 días.
 - Potencia diurna : 1.000 W.
 - Potencia nocturna : 1.000 W.
 - Frecuencia : 890 kHz.
 CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 10K0A3EGN
 - Diagrama de radiación : Omnidireccional.
-- Ganancia máxima : -0,55 dB (referidos a una antena vertical corta).
+- Ganancia máxima : -0,55 dB
+(referidos a una
+antena vertical corta).
 - Polarización : Vertical.
 - Tipo de antenas : Mastil vertical.
 - Nº antenas : 1.
 - Altura antena : 51,4 m.
-- Pérdidas en cables y conectores : 0,5 dB.
+- Pérdidas en cables y
+conectores : 0,5 dB.
 - Otras pérdidas : 0,5 dB.
 - Contorno Zona de Servicio, según la siguiente tabla:
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del estudio principal : San Pablo Nº 2271, comuna de Santiago, Región Metropolitana.
-- Coordenadas geográficas : 33º26'05" Latitud Sur.
-70º40'06" Longitud Oeste.
+- Ubicación del
+estudio principal : San Pablo Nº 2271,
+comuna de Santiago,
+Región Metropolitana.
+- Coordenadas geográficas : 36º47'16,55"
+Latitud Sur.
+73º09'17,66"
+Longitud Oeste.
 Datum WGS 84.
-- Ubicación de la planta transmisora
-y sistema radiante : Sector Hualpén, comuna de Talcahuano, VIII Región.
-- Coordenadas geográficas : 36º47'09" Latitud Sur.
-73º09'01" Longitud Oeste.
+- Ubicación de la
+planta transmisora
+y sistema radiante : Sector Hualpén,
+comuna de Talcahuano,
+VIII Región.
+- Coordenadas geográficas : 36º47'09"
+Latitud Sur.
+73º09'01"
+Longitud Oeste.
 Datum WGS 84.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
