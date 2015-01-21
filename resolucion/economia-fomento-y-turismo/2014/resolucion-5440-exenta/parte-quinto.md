@@ -1,0 +1,1 @@
+QUINTO. Las naves o embarcaciones que recalen y declaren desembarque cero (sin recursos ni productos), de igual forma deben activar el servicio de certificación para confirmar tal condición, y acogerse así, a dicho procedimiento.

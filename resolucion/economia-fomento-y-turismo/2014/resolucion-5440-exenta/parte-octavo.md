@@ -1,0 +1,1 @@
+OCTAVO. De igual forma, para activar la certificación de una nave de pabellón extranjero, la agencia naviera representante del armador será la que deba cumplir con los procedimientos establecidos en la presente resolución.

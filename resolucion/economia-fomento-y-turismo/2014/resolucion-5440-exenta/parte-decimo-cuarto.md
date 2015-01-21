@@ -1,0 +1,1 @@
+DÉCIMO CUARTO. No se podrá designar a ningún certificador que al momento de activar el servicio se encuentre atendiendo una línea o punto de desembarque activado. Quedará exceptuado de esta obligación, si la nave que solicita el nuevo servicio pertenece a la misma empresa y su descarga se iniciará una vez terminada la certificación que se encuentra en proceso en el mismo lugar.

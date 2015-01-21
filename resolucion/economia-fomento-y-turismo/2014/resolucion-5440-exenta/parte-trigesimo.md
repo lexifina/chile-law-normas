@@ -1,0 +1,1 @@
+TRIGÉSIMO. Terminada la descarga, el usuario completará la declaración de desembarque que corresponda, o en su defecto, en caso de declaración electrónica, será la entidad certificadora quien completará el comprobante de certificación. Posteriormente, el usuario ingresará los datos de desembarque en la aplicación que Sernapesca tiene disponible en su página web.
