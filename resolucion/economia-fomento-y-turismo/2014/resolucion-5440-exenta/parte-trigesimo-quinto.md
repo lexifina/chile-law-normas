@@ -1,0 +1,1 @@
+TRIGÉSIMO QUINTO. Terminado el proceso de certificación, el usuario deberá firmar la agenda del certificador la que consignará la hora de retiro de éste del lugar de descarga. Sin perjuicio de lo anterior, el certificador deberá dar cumplimiento a los requerimientos vigentes en materia de egreso o salida de los recintos de descarga.
