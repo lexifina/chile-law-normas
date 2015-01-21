@@ -1,0 +1,7 @@
+CREA Y ESTABLECE MARCO NORMATIVO PROGRAMA MÁS CAPAZ
+Núm. 101 afecto.- Santiago, 11 de diciembre de 2014.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; en el DFL Nº 1, de 1967, del Ministerio del Trabajo y Previsión Social, que establece la Reestructuración y Funciones de la Subsecretaría del Trabajo; la Ley 19.518 que fija Nuevo Estatuto de Capacitación y Empleo y su Reglamento General, contenido en el decreto supremo Nº 98, de 1997, del Ministerio del Trabajo y Previsión Social; la Ley Nº 20.798 sobre Presupuesto del Sector Público para el año 2015 y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República, sobre Exención del Trámite de Toma de Razón.
+Considerando:
+Que resulta fundamental para nuestro país la elaboración y ejecución de políticas públicas concebidas para aumentar las oportunidades para que mujeres y jóvenes, especialmente más vulnerables, puedan acceder al mercado laboral.
+Que el programa de gobierno de la Presidenta Bachelet plantea grandes desafíos dirigidos a ampliar la fuerza de trabajo en mujeres y jóvenes vulnerables y mejorar las condiciones de vida de éstos, para lo cual se debe capacitar a 300.000 mujeres y 150.000 jóvenes vulnerables, que han tenido nula o escasa participación en el mercado laboral, para contribuir a su inserción laboral.
+Decreto:
+Créase el programa Más Capaz, en adelante e indistintamente "el programa", "Más Capaz" o "+ Capaz", y apruébase el siguiente marco normativo.
