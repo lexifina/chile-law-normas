@@ -1,0 +1,2 @@
+TRIGÉSIMO NOVENO. Sernapesca entregará a cada usuario un talonario con declaraciones de desembarque por cada embarcación inscrita, debidamente foliado y de uso exclusivo para esa embarcación, para las certificaciones de desembarques. El talonario de declaraciones, su uso y abastecimiento, es de exclusiva responsabilidad del usuario.
+Los comprobantes de certificación de desembarque, se entregarán a la entidad certificadora, en condiciones similares a las descritas para las declaraciones de desembarque.

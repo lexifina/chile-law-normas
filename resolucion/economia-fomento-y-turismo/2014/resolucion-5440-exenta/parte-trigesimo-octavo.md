@@ -1,0 +1,1 @@
+TRIGÉSIMO OCTAVO. El usuario debe tener conocimiento que tanto la entidad certificadora como su personal serán responsables de la confidencialidad de la información de desembarque certificada que manejan, en virtud del proceso de certificación, quedando expresamente prohibido el comentario, difusión o traspaso de ésta a terceros.

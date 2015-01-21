@@ -1,0 +1,1 @@
+CUADRAGÉSIMO PRIMERO. Si durante un mes la entidad certificadora no ha prestado servicios de certificación y, por ello, no posee registros en el RMC-02, de igual forma deberá entregar la planilla, conforme a lo señalado precedente y en el plazo ya definido, con la frase "SIN MOVIMIENTO".
