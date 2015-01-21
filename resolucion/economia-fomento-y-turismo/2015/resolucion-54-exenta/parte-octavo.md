@@ -1,0 +1,1 @@
+Octavo: Déjese sin efecto, a contar de la fecha de publicación en el Diario Oficial de este acto administrativo, La resolución exenta Nº 1395, del 27 de diciembre de 2002, del Servicio Nacional de Pesca , actualmente Servicio Nacional de Pesca y Acuicultura.
