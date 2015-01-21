@@ -1,1 +1,0 @@
-Trigésimo tercero. Será responsabilidad del armador hacer llegar el formulario estadístico oficialmente certificado a este Servicio, de acuerdo a los procedimientos establecidos para la entrega de información estadística de naves de pabellón nacional que desembarcan en puertos extranjeros.
