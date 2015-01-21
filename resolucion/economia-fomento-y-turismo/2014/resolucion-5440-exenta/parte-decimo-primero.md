@@ -1,0 +1,1 @@
+DÉCIMO PRIMERO. Para la certificación electrónica se podrá designar a otra persona (pudiendo ser un supervisor), encargada de firmar electrónicamente el formulario o el comprobante de certificación, conforme a lo constatado en terreno por los certificadores.

@@ -1,0 +1,3 @@
+CUADRAGÉSIMO. El usuario sabrá que la entidad certificadora completará el formulario electrónico de registro de movimientos RMC-02 diariamente, que le entregará Sernapesca, el cual remitirá semanalmente, vía correo electrónico, a la oficina de su jurisdicción.
+Los primeros cinco días hábiles de cada mes, el representante regional de la entidad certificadora enviará a la oficina de Sernapesca de su jurisdicción, la impresión en original y firmada del registro mensual de las certificaciones efectuadas por la entidad certificadora y que fueron ingresadas al formulario electrónico.
+Si el plazo vence en día feriado, se entenderá que la obligación se traslada para el primer día hábil siguiente.

@@ -1,0 +1,1 @@
+TRIGÉSIMO CUARTO. La hora de término de la certificación deberá quedar consignada en la agenda del certificador, declaraciones de desembarque que corresponda y en el comprobante de certificación del desembarque.

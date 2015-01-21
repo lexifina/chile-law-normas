@@ -1,0 +1,1 @@
+CUADRAGÉSIMO TERCERO. El procedimiento de control de los sistemas de pesajes electrónicos habilitados para la certificación del desembarque fue establecido por resolución la cual está disponible en el sitio electrónico del Sernapesca.

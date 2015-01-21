@@ -1,0 +1,1 @@
+SÉPTIMO. Para activar la certificación de una nave nacional en puerto extranjero, el usuario deberá seguir los procedimientos establecidos, y contactará a la entidad certificadora y coordinará la ejecución de la certificación cuando corresponda.
