@@ -1,0 +1,2 @@
+1.- Apruébase la siguiente Ordenanza que Regula el Emplazamiento de Torres de Soporte de Antenas y Sistemas Radiantes de Telecomunicaciones en Bienes Municipales y Nacionales de Uso Público que Administre la Ilustre Municipalidad de Lo Prado; y cuyo texto se adjunta, se da por reproducido y entiende formar parte integrante del presente decreto.
+2.- Publíquese la presente ordenanza en el Diario Oficial y en la página web municipal, a través del Depto. de Prensa y Relaciones Públicas.
