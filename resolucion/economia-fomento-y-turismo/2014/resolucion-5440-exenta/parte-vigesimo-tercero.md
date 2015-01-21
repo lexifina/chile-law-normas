@@ -1,0 +1,1 @@
+VIGÉSIMO TERCERO. Sernapesca establecerá mediante resolución el método de muestreo de proporción de especies. En tanto no se dicte la referida resolución, la entidad certificadora podrá aplicar su propio muestreo aprobado en forma previa por Sernapesca.

@@ -1,0 +1,1 @@
+DÉCIMO SEGUNDO. El rol del supervisor será, entre otras tareas, verificar en terreno el desempeño del personal designado y el procedimiento establecido en las actividades del desembarque, recepcionar los formularios o comprobantes de certificación y certificar electrónicamente las declaraciones de desembarque.

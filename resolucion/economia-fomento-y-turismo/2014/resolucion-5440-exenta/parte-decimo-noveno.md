@@ -1,0 +1,1 @@
+DÉCIMO NOVENO. Si se ha activado el servicio de certificación y el desembarque de la nave no se inicia dentro de los 60 minutos posteriores a la recalada, el usuario deberá desactivar el servicio, solicitando a la entidad certificadora que selle sus bodegas. Dicho servicio será cobrado como una "Falsa Activación".
