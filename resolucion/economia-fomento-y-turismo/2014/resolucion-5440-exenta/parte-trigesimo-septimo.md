@@ -1,0 +1,10 @@
+TRIGÉSIMO SÉPTIMO. El usuario será responsable de ingresar la información de desembarque generada terminado el proceso de certificación, a través de:
+A. VÍA ELECTRÓNICA:
+a. El usuario ingresará a la aplicación electrónica de Sernapesca, donde consignará toda la información relacionada con la operación de la embarcación y posterior desembarque.
+b. El certificador o supervisor de la entidad certificadora ingresará a la aplicación electrónica de Sernapesca, seleccionará la declaración de desembarque electrónica DI o BF o DA o LTC a certificar, completará la información solicitada y constatará que los datos ingresados por el usuario, referente a los recursos hidrobiológicos y/o productos derivados, correspondan a lo señalado en el comprobante de certificación de desembarque, verificado lo anterior y siendo la información coincidente, certificará electrónicamente el desembarque.
+c. Una vez que la entidad certificadora ha completado el proceso de certificación conforme a la normativa vigente, esto es que se ha certificado y enviado al sistema electrónico; la información quedará oficialmente ingresada en las bases de datos de Sernapesca. El usuario podrá imprimir una copia de este certificado accediendo a sus consultas de gestión dentro de la aplicación electrónica.
+B. VÍA PAPEL:
+Si el sistema electrónico no está en funcionamiento, sea por mantención, fuerza mayor o por condición fijada por Sernapesca, el usuario seguirá el siguiente procedimiento:
+a) El usuario entregará el original de la declaración de desembarque DI o BF o DA o LTC en la oficina de Sernapesca de la jurisdicción donde se ejecutó la descarga, a más tardar al día hábil siguiente de ocurrido el desembarque o según lo dispuesto en el DS Nº 129/2013 Minecon de entrega de información.
+b) Sernapesca recepcionará la declaración de desembarque y la ingresará al sistema electrónico que para estos efectos ha diseñado.
+En el caso de naves pesqueras extranjeras que desembarquen en puerto nacional, dicho trámite lo efectuará la agencia naviera que represente al armador.

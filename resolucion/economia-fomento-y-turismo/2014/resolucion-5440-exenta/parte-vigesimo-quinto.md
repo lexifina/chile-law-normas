@@ -1,0 +1,1 @@
+VIGÉSIMO QUINTO. El rol del certificador es de constatar las cifras de desembarque por especies o productos informados en las declaraciones de desembarque, comprobantes de certificación o electrónicamente, sean completas y fidedignas, de acuerdo a los muestreos realizados, las cuales se consignarán en la agenda del certificador.
