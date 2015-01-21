@@ -1,1 +1,0 @@
-Vigésimo. Los formularios no pueden contener enmiendas o correcciones de escritura. En caso de error o enmienda, se anulará el formulario, cruzando una línea diagonal y se generará uno nuevo. El original del documento anulado debe ser entregado por el Usuario al Servicio, junto con el formulario que consigne la información efectiva del desembarque.

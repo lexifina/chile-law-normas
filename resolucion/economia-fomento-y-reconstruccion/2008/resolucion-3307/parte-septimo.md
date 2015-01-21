@@ -1,2 +1,0 @@
-Séptimo. La Entidad Certificadora deberá designar al menos dos certificadores por cada nave a recalar. Se exceptúan de lo anterior, aquellas activaciones que declaran desembarques "0" (sin recurso), para las cuales se podrá designar un solo certificador para que constate tal condición.
-Además, en las certificaciones electrónicas, la Entidad Auditora deberá asignar un supervisor, el cual será el encargado de firmar electrónicamente el formulario estadístico de desembarque.
