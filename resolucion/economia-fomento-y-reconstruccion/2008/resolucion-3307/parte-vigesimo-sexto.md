@@ -1,1 +1,0 @@
-Vigésimo sexto. La Entidad Certificadora deberá archivar las copias de los documentos de la certificación, ordenadas por usuario, las cuales deberán estar a disposición de los funcionarios del Servicio cuando éstos así lo requieran.

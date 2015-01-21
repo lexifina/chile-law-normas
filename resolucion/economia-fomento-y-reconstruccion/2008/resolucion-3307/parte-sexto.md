@@ -1,4 +1,0 @@
-Sexto. Toda modificación de horario de desembarque deberá ser informada por escrito y previo al arribo del certificador.
-Si se ha activado el servicio de certificación y el desembarque de la nave no se inicia dentro de los 60 minutos posteriores a la hora señalada para el inicio del desembarque, el armador deberá desactivar el servicio, solicitando a la entidad certificadora que selle sus bodegas. Dicho servicio será cobrado como una falsa activación.
-De igual forma, el armador deberá solicitar el sellado de bodegas en los casos que la nave recale y su desembarque se inicie con posterioridad a los 60 minutos desde su hora de recalada. Este servicio tendrá el mismo valor señalado en el inciso anterior.
-En ambos casos, el armador deberá activar nuevamente el servicio de certificación para ejecutar el desembarque.
