@@ -1,2 +1,0 @@
-Tercero. Todos los Usuarios de naves que recalen deberán, previo a la recalada, activar la certificación. Asimismo, los Usuarios que recalen sin pesca deberán, además, previo a la recalada, comunicar de esta circunstancia al Servicio de la jurisdicción de la zona de desembarque.
-La certificación del desembarque sólo podrá ser efectuado en los puertos habilitados del Programa C.D.I.; sin embargo, el usuario podrá, en casos calificados, solicitar al Servicio que autorice el desembarque en un puerto no habilitado.

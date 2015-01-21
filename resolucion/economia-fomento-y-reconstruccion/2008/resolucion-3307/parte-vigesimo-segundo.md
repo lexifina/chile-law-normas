@@ -1,1 +1,0 @@
-Vigésimo segundo. Terminado el proceso de certificación, el certificador se retirará del lugar de descarga, consignando en la agenda la hora de retiro, lo cual será ratificado con la firma del usuario. Sin perjuicio de lo anterior, se deberá dar cumplimiento a los requerimientos vigentes en materia de egreso o salida de los recintos de descarga.
