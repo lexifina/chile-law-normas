@@ -1,2 +1,0 @@
-Décimo cuarto. En los casos de certificación electrónica, los certificadores emitirán el respectivo "Comprobante de Verificación de Desembarque", el que deberá ser firmado por éste y el representante del usuario.
-Este registro debe estar conformado por un original y dos copias. El original quedará en poder de la Entidad Certificadora y será retirado por el Supervisor, la primera copia será entregada al armador y la segunda copia quedará en el talonario para los registros del Sernapesca.
