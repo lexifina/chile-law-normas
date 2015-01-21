@@ -1,0 +1,1 @@
+Primero: Deberán, los interesados en desarrollar actividades pesqueras extractivas y de elaboración de recursos hidrobiológicos durante períodos de veda, durante los cuales se contemple la excepción de captura cuyo destino sea su uso exclusivo para carnada y consumo humano directo, cumplir el procedimiento, las condiciones y requisitos que se establecen en la presente resolución.
