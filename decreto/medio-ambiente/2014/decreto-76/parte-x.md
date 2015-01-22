@@ -1,0 +1,3 @@
+1. Nómbrase, a don Cristian Ashley Franz Thorud, RUT Nº10.768.911-7, en el cargo de Superintendente del Medio Ambiente, Grado 1 de la Escala de Sueldos de Instituciones Fiscalizadoras, Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago, a contar del 10 de octubre de 2014.
+2. Establécese, que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia las asumirá a contar del día 10 de octubre de 2014, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto correspondiente al Subtítulo 21, Ítem 01, Asignación 001 "Personal de Planta" del Presupuesto de la Superintendencia del Medio Ambiente.
