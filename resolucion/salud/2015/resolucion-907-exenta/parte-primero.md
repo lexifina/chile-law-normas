@@ -1,0 +1,1 @@
+Primero: Decrétese la prohibición de baño y de actividades de recreación al detectarse simultáneamente en la misma playa más de 3 ejemplares del Hidrozoo Physalia physalis, procediendo los responsables de las playas a la instalación de las banderas amarillas ya caracterizadas, las cuales indicarán a la población la prohibición de la que trata el presente numeral.
