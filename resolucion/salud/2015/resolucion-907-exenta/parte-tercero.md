@@ -1,0 +1,1 @@
+Tercero: Téngase presente que en las playas y bahías declaradas afectadas por la presencia del Hidrozoo Physalia physalis podrán efectuarse y desarrollarse actividades extractivas y productivas, adoptando las medidas de precaución necesarias.
