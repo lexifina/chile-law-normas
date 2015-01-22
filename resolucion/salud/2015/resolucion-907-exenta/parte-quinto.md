@@ -1,0 +1,1 @@
+Quinto: El cumplimiento de la presente resolución será fiscalizado, dentro de sus facultades legales, por la Autoridad Marítima y como organismos colaboradores los respectivos municipios y su incumplimiento podrá ser sancionado de acuerdo a lo dispuesto en los artículos 161 y siguientes del Código Sanitario.
