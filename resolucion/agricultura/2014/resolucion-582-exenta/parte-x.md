@@ -1,0 +1,4 @@
+1. Dispóngase medidas fitosanitarias preventivas de control en un radio de 200 metros a partir de cada punto de detección de la plaga Lobesia botrana en los sectores definidos por el SAG.
+2. Las medidas a implementar incluyen control mecánico, control químico y uso de emisores de feromona de confusión sexual, aplicándose todas o algunas de ellas dependiendo de la evaluación fitosanitaria previa del área.
+3. Las áreas afectadas con estas medidas corresponden al área urbana de las localidades de Santa Elena y Villa Esperanza, sector Pan de Azúcar, comuna de Coquimbo y a parte del área urbana de la comuna de Salamanca. Un mapa con el área de control estará disponible en el sitio web del SAG www.sag.cl y en las Oficinas del Servicio en la Región de Coquimbo.
+4. Aplíquense en forma inmediata las medidas señaladas en el punto 2 por parte de inspectores de la oficina sectorial Elqui y Choapa del Servicio Agrícola y Ganadero.
