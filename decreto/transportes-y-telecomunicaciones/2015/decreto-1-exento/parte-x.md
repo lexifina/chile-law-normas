@@ -1,0 +1,1 @@
+Certifícase, de conformidad con lo dispuesto en el artículo 23º de la ley, la extinción de las concesiones de radiodifusión sonora, individualizadas en la letra c) de los Considerando, desde las fechas indicadas a continuación:
