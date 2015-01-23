@@ -36,8 +36,7 @@ Del Radioenlace:
 - Tipo de Emisión : 54KOF3EGN.
 - Desviación Máxima : ± 12 KHz.
 - Tipo de Antena : Direccional, polarización vertical
-con
-10 dBd. de ganancia.
+con 10 dBd. de ganancia.
 - Ubicación Estudios : Maipú No. 370, 3er. piso, oficina No.
 304, Copiapó, III Región.
 III CIUDAD DE TEMUCO
@@ -66,8 +65,8 @@ Región.
 IV CIUDAD DE PUERTO MONTT
 Del Transmisor Principal:
 - Frecuencia : 1.210 KHz.
-- Potencia : Diurna: 10.000 Watts. Nocturna: 1.000
-Watts.
+- Potencia : Diurna: 10.000 Watts.
+Nocturna: 1.000 Watts.
 - Tipo de Emisión : 10KOA3EGN.
 - Tipo de Antena : Mástil radiante de 90 grados
 eléctricos.
@@ -85,8 +84,7 @@ Del Enlace Estudio-Planta:
 - Tipo de Antena : Direccional, polarización horizontal
 con 10 dBd de ganancia.
 Ubicación Estudio : Antonio Varas No. 881, 2° piso,
-Puerto
-Montt, X Región.
+Puerto Montt, X Región.
 El Presidente de la República previo informe de la Subsecretaria de Telecomunicaciones, en adelante la Subsecretaria, podrá disponer que la concesionaria modifique estas características por razones de orden técnico, de interés público o en cumplimiento de Acuerdos o Convenios Internacionales obligatorios del Estado.
 4.- El plazo de la presente concesión es de 15 años, contados desde la fecha de la publicación del presente Decreto en el Diario Oficial.
 5.- La concesión será caducada por cualesquiera de las causales señaladas en el artículo 23° de la Ley No. 18.168, para cuyo efecto se consideran entre los elementos esenciales de la concesión, las características técnicas y ubicación estipuladas en el numerando 3° de este Decreto.
