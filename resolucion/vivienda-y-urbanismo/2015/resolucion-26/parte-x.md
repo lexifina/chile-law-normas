@@ -1,0 +1,2 @@
+1. Modifíquese la resolución exenta Nº 1.616 de fecha 27.11.2014 de la Seremi Minvu Región de la Araucanía indicada en el visto a) del presente documento; en el sentido de reemplazar a la Empresa Constructora Servisan y Entidad Patrocinante Rucahue, inicialmente a cargo de los proyectos que se individualizan en cuadro adjunto, por la Empresa Constructora Magapa y Entidad Patrocinante Interviva.
+2. En todo lo demás no modificado se mantiene vigente la resolución exenta Nº 1.616 de fecha 27.11.2014, de la Seremi Minvu Región de la Araucanía.
