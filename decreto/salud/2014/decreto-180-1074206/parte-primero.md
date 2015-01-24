@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el decreto supremo Nº 158, de 2004, del Ministerio de Salud , que aprueba Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria, en la forma que a continuación se indica:
+1º.- Incorpórese, en su artículo 1º, letra a), entre las expresiones "Fiebre del Nilo Occidental" e "Infecciones Respiratorias Agudas Graves (incluida las neumonías que requieren hospitalización)", la frase "Fiebre hemorrágica (causada por virus Ébola u otros agentes)".
