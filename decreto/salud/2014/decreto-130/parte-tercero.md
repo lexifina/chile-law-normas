@@ -1,0 +1,1 @@
+Tercero. La Comisión podrá invitar a sus sesiones y solicitar la colaboración de cualquier persona experta y/o profesional del Ministerio de Salud, de los Servicios de Salud y de representantes de otras instituciones públicas o privadas que estime conveniente, en las materias de su cometido.
