@@ -1,0 +1,1 @@
+Artículo primero: Créase una Comisión Asesora Presidencial, en adelante "la Comisión", cuya función será asesorar a la Presidenta de la República en el análisis de las materias vinculadas a Discapacidad, Salud Mental y Cuidado, sus relaciones intersectoriales y proponer un Plan Nacional sobre Inclusión Social de Personas en Situación de Discapacidad.
