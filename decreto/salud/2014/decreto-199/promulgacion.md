@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Helia Molina Milman, Ministra de Salud.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- Alberto Arenas de Mesa, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto Nº 199 de 19-12-2014.- Saluda atentamente a Ud., Pedro Crocco Ábalos, Subsecretario de Salud Pública (S).
