@@ -1,0 +1,4 @@
+APRUEBA PLAN DE EXPROPIACIÓN PARA LA EJECUCIÓN DEL PROYECTO HABITACIONAL ALTAMIRA, DE LA CIUDAD DE TALTAL, REGIÓN DE ANTOFAGASTA, DEL PROGRAMA FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA DECRETO Nº 49, DE 2011, PARA LA ADQUISICIÓN DEL INMUEBLE QUE INDICA
+Santiago, 22 de enero de 2015.- Hoy se decretó lo que sigue:
+Núm. 22 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 3.777, de fecha 28 de noviembre de 2014, del Director (S) del Serviu Región de Antofagasta; el oficio Nº 14, de fecha 8 de enero de 2015, del Secretario Regional Ministerial de la referida Secretaría Ministerial, mediante el cual se informa favorablemente el plan de expropiación materia del presente decreto y los demás antecedentes acompañados;
+Decreto:
