@@ -1,0 +1,1 @@
+3º Apruébase el siguiente texto refundido del Reglamento para los "Programas Estratégicos de Especialización Inteligente para la Competitividad - Diseño" o "Programas Estratégicos - Diseño" o "PE -Diseño" .
