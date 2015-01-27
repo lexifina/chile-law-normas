@@ -1,0 +1,2 @@
+Sustitúyase el numeral 8º ("Disposiciones transitorias") del decreto exento Nº 27, de 2012, del Ministerio de Salud , que "Define los Criterios destinados a establecer la Equivalencia Terapéutica en Productos Farmacéuticos en Chile", por el siguiente:
+"8. Disposiciones transitorias: Los productos farmacéuticos estériles y no estériles ya registrados, que reúnan algunas de las características señaladas en el numeral 4.2, deberán dar cumplimiento a las exigencias señaladas en el numeral 4.2.1 de la presente norma hasta el 31 de diciembre de 2016".
