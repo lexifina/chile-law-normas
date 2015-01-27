@@ -1,0 +1,2 @@
+1. Derógase el decreto exento (V. y U.) Nº 155, de 2013 .
+2. Establécese que durante la ausencia o impedimento para ejercer el cargo de Director Serviu (P. y T.) Región Metropolitana, grado 3 EUR, este será subrogado en primer lugar por el/la Jefe/a de la Subdirección de Administración y Finanzas, y en segundo lugar por el/la Jefe/a de la Subdirección Jurídica, ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
