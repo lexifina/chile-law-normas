@@ -1,0 +1,1 @@
+1º Ejecútase el acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la Sesión Nº 01/2015, celebrada el 13 de enero de 2015, que modificó el instrumento "Programas Estratégicos de Especialización Inteligente para la Competitividad - Diseño" o "Programas Estratégicos - Diseño" o "PE - Diseño".
