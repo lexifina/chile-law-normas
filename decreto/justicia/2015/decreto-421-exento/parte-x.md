@@ -1,0 +1,4 @@
+1.- Créase en Chaitén una Segunda Notaría, para el servicio de las comunas que constituyen el territorio jurisdiccional del Juzgado de Letras de Chaitén, la que deberá establecer su oficio en la comuna de Futaleufú.
+2.- Créase un oficio Conservatorio con asiento en la comuna de Futaleufú para el servicio de las comunas de Futaleufú y Palena; el que tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales.
+3.- Fusiónase el Cargo de Conservador que se crea en el numeral 2.- con el de Notario de la Segunda Notaría de Chaitén con asiento en Futaleufú creado en el numeral 1.- de este decreto, entendiéndose el cargo de Notario Conservador como un solo oficio judicial para todos los efectos legales.
+4.- A contar de la fecha de instalación efectiva del oficio judicial señalado en el numeral 3.-, el Conservador de Chaitén estará al servicio de esa comuna.
