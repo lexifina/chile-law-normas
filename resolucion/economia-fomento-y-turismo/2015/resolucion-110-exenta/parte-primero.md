@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la renovación para la importación de ovas de especies salmónidas provenientes de Dinamarca, la cual forma parte integrante de la presente resolución, hasta el 31 de enero de 2016.
