@@ -1,0 +1,4 @@
+6. ANTICIPOS, GARANTÍAS Y RENDICIONES.
+El Gerente de la GDC o cada Director Regional, según el tipo de Programa, podrá autorizar anticipos de recursos a las Entidades Gestoras para la ejecución y administración de los Programas aprobados, previa entrega de una boleta de garantía bancaria, pagadera a la vista o una póliza de seguro de ejecución inmediata o a primer requerimiento, por el total de los fondos anticipados.
+No será obligación el garantizar los recursos anticipados en los casos en que la Entidad Gestora sea un órgano de la Administración del Estado.
+La Entidad Gestora deberá preparar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas, conforme las instrucciones establecidas por Corfo, y sin perjuicio de aquellas que imparta la Contraloría General de la República.
