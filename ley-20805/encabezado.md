@@ -1,0 +1,4 @@
+LEY Nº 20.805
+PERFECCIONA EL SISTEMA DE LICITACIONES DE SUMINISTRO ELÉCTRICO PARA CLIENTES SUJETOS A REGULACIONES DE PRECIOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación
+Proyecto de ley:
