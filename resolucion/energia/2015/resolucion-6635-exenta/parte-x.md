@@ -1,0 +1,1 @@
+1º Rectifícanse los puntos 1.2 y 1.8 del Considerando 1º y el Resuelvo 3º de la resolución exenta SEC Nº 5.162, de fecha 23 de septiembre de 2014 , sólo en la parte en donde se alude a la empresa "Inspección Técnica y Control de Calidad Ltda.", debiendo aludirse a la empresa "Certank Ltda.", manteniéndose en todo los demás lo resuelto en la citada resolución.
