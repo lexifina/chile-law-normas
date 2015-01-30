@@ -1,0 +1,7 @@
+LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA CON PROYECTO HABITACIONAL, TIPOLOGÍA DE CONSTRUCCIÓN EN NUEVOS TERRENOS, PARA LOS DAMNIFICADOS POR EL INCENDIO DEL MES DE ABRIL DE 2014 QUE AFECTÓ A LA COMUNA DE VALPARAÍSO
+Santiago, 27 de enero de 2015.- Hoy se resolvió lo que sigue:
+Núm. 555 exenta.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en el Articulo 17., inciso cuarto, relativo a la realización de llamados a concurso en condiciones especiales;
+b) La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2015 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011, y
+Considerando: Que a causa de los incendios acaecidos con fecha 12, 13 y 14 de abril de 2014, en la comuna de Valparaíso, una gran cantidad de personas resultaron damnificadas debido a la pérdida de las viviendas que ocupaban, por lo que es de suma urgencia para este Ministerio implementar medidas para la atención habitacional de dichas familias, dicto la siguiente
+Resolución:
