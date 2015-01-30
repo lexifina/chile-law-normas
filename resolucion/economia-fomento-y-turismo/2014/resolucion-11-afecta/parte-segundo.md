@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase a doña María José Bravo Pizarro, como representante suplente del Ministerio de Economía, Fomento y Turismo, ante el Consejo Directivo del Comité Centro Nacional para la Innovación y Fomento de las Energías Sustentables - CIFES, por un periodo de dos años a contar de la total tramitación de la presente resolución.
