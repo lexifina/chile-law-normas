@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a don Andrés Zahler Torres, como representante titular del Ministerio de Economía, Fomento y Turismo, ante el Consejo Directivo del Comité Centro Nacional para la Innovación y Fomento de las Energías Sustentables - CIFES, por un periodo de dos años a contar de la total tramitación de la presente resolución.
