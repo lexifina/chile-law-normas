@@ -1,0 +1,7 @@
+1. Déjese sin efecto la resolución exenta Nº 6.031 (V. y U.), de 2014 .
+2. Modifícase la resolución exenta Nº 697 (V. y U.), de 2011 , en el sentido de agregar el siguiente inciso final al punto 5.6 del Resuelvo 5:
+"El monto total del subsidio no anticipado se pagará contra certificado de la Inspección Técnica de Obras en que acredite que las obras se encuentran completamente terminadas conforme al proyecto aprobado, y el certificado de Recepción Final emitido por la Dirección de Obras del Municipio correspondiente.".
+3. Modifícase la resolución exenta Nº 699 (V. y U.), de 2011 , en el sentido de agregar el siguiente inciso final al punto 5.6 del resuelvo 5:
+"El monto total del subsidio no anticipado se pagará contra certificado de la Inspección Técnica de Obras en que acredite que las obras se encuentran completamente terminadas conforme al proyecto aprobado, y el certificado de Recepción Final emitido por la Dirección de obras del Municipio correspondiente.".
+4. Modifícase la resolución exenta Nº 791 (V. y U.), de 2011 , en el sentido de reemplazar el inciso final de la letra g) del resuelvo 4 por el siguiente:
+"El monto total del subsidio no anticipado se pagará contra certificado de la Inspección Técnica de obras que acrediten que las obras se encuentran completamente terminadas conforme al proyecto aprobado, y el certificado de Recepción Final emitido por la Dirección de Obras del Municipio correspondiente.".
