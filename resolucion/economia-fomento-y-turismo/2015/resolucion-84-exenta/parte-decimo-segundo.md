@@ -1,0 +1,1 @@
+Artículo décimo segundo: El Ministerio de Economía Fomento y Turismo contará con tres Consejos Generales de la Sociedad Civil, los cuales tendrán carácter consultivo, que están conformados de manera diversa, representativa y pluralista por integrantes de asociaciones sin fines de lucro.

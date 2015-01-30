@@ -1,0 +1,2 @@
+Artículo décimo quinto: Existirá en la Subsecretaría de Economía y Empresas de Menor Tamaño, una Unidad cuya función principal será disponer las medidas administrativas necesarias para asegurar la efectividad de los mecanismos de Participación ciudadana en la gestión pública.
+Los recursos necesarios para el cumplimiento de esta Unidad, se consultarán en el presupuesto anual de la Subsecretaría de Economía.
