@@ -1,0 +1,1 @@
+Artículo quinto: El gasto que demande este nombramiento deberá imputarse al Subtítulo 21, "Gastos en Personal", Ítem 01 "Personal de Planta", asignación 001, "Sueldos y sobresueldos", del presupuesto vigente del Servicio Nacional de Turismo.
