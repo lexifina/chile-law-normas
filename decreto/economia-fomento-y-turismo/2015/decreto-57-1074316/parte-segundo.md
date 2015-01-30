@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que se designa como entidad gestora a la "Corporación Consejo Privado Cuenca del Lago Ranco", según lo establece el decreto exento Nº 4.284 del 3 de agosto del 2010 que concede la personalidad jurídica y que declara su conformidad a la solicitud de inscripción presentada.
