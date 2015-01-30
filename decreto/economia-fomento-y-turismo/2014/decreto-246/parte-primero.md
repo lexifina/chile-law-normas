@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 24 de noviembre de 2014, a don Omar Armando Hernández Alcayaga, cédula nacional de identidad Nº 9.725.131-2, en el cargo de Director Nacional del Servicio Nacional de Turismo, grado 2 EUS, de la Planta de Directivos de dicho Servicio.
