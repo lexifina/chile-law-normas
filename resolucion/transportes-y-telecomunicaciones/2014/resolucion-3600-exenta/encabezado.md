@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº 987 EXENTA, DE 2002
+Núm. 3.600 exenta.- Valparaíso, 30 de diciembre de 2014.- Visto: Las facultades que me confiere el artículo 53º del DS Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 987, de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso; el oficio Ord. Nº240 de 20.11.2014 del Director de Tránsito y Transporte Público (S) de la I. Municipalidad de Viña del Mar y los oficios ordinarios Nos 842 de 14.11.2014 y 846 de 15.11.2014 de la Primera Comisaría Prefectura de Carabineros de Viña del Mar.
+Considerando:
+1.- Que, mediante resolución exenta Nº 987, de 19.12.2002, citada en visto, se fijaron trazados a los servicios de locomoción colectiva rural al interior de la zona urbana de la comuna de Viña del Mar.
+2.- Que de acuerdo a lo informado por la Primera Comisaría de Carabineros de Viña del Mar y por la Dirección de Tránsito y Transporte Público de la I. Municipalidad de Viña del Mar, mediante oficios citados en vistos, es posible efectuar modificaciones a los trazados establecidos en la referida resolución, con la finalidad de regular de mejor manera el tránsito al interior de la comuna de Viña del Mar.
+Resuelvo:
