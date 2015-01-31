@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia voluntaria, a contar del 15 de octubre de 2014, a don Ricardo Antonio Faúndez Ahumada, RUN Nº 10.284.737-7, arquitecto, al cargo de Director Nacional de Arquitectura, Jefe Superior de Servicio, grado 1º C de la Escala Única de Sueldos, con residencia en Santiago, en que fue designado en calidad de Transitoria y Provisionalmente.
+2.- Declárase que no se encuentra comprometida la responsabilidad administrativa del funcionario indicado precedentemente.
+3.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, al interesado, a la Dirección Nacional de Arquitectura y demás Servicios que correspondan.
