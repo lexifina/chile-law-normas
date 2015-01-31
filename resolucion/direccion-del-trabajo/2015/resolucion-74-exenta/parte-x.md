@@ -1,0 +1,1 @@
+Déjese sin efecto, a contar del 1 de marzo de 2015, la orden de servicio Nº 3 de fecha 29 de marzo de 2012, que establece el Sistema Alternativo de Reconsideración Administrativa de Multas, denominado Recurso Administrativo Simplificado (RAS).
