@@ -1,0 +1,7 @@
+APRUEBA MODIFICACIÓN AL REGLAMENTO DE LA LEY DE CAZA, APROBADO POR DECRETO Nº 5, DE 1998
+Núm. 65.- Santiago, 21 de noviembre de 2013.- Visto: El decreto con fuerza del ley Nº 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura; la Ley Nº18.755 y sus modificaciones; la Ley Nº4.601, sustituida por la Ley Nº19.473, sobre caza; el decreto ley Nº 873, de 1975, que aprueba la Convención Internacional de Especies Amenazadas de Fauna y Flora Silvestres (CITES); el decreto supremo Nº868, de 1981, del Ministerio de Relaciones Exteriores, que promulga el Convenio sobre la Conservación de las Especies Migratorias de la Fauna Salvaje; la Ley 20.380 sobre protección de animales y el artículo 32 Nº6 de la Constitución Política de la República.
+Considerando:
+Que se ha estimado necesario introducir modificaciones al Reglamento de la Ley de Caza, aprobado por decreto supremo Nº 5, de 9 de enero de 1998, en razón de una necesaria actualización de su normativa.
+Que la modificación referida precedentemente incluye entre los animales dañinos a las jaurías de perros salvajes o bravíos, autorizando su caza o captura en las condiciones que se establecen.
+Que de conformidad con los artículos 70 y 71 letra f) de la Ley Nº 19.300, sobre Bases Generales del Medio Ambiente, la propuesta de modificación reglamentaria fue puesta en conocimiento del Consejo de Ministros para la Sustentabilidad, el que por acuerdos Nos 20 y 23, ambos de 2012, se pronunció favorablemente respecto de la propuesta.
+Decreto:
