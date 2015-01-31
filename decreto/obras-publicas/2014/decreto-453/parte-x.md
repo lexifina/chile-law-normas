@@ -1,0 +1,2 @@
+1.- Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 11 de mayo de 2014, por el Consejo de Alta Dirección Pública para proveer el cargo de Director Nacional de Contabilidad y Finanzas, que corresponde al Primer Nivel Jerárquico, dependiente del Ministerio de Obras Públicas.
+2.- Llámese nuevamente a concurso público, abierto y de amplia difusión para la provisión del cargo señalado precedentemente.
