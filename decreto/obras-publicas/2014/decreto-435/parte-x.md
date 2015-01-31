@@ -1,0 +1,3 @@
+1.- Desígnase, por un período de hasta tres (3) años, a contar del 15 de octubre de 2014, doña Antonia Alejandra Bordas Coddou, RUN Nº 8.148.056-4, geógrafa, en el cargo de Directora Nacional de Obras Portuarias, Jefa Superior de Servicio, Grado 2º, de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese, que por imprescindible necesidad del Servicio, la Sra. Bordas Coddou, deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del subtítulo 21 de la Dirección de Obras Portuarias, contemplados en la Ley de Presupuestos año 2014.
