@@ -1,0 +1,3 @@
+1.- Desígnase, por un período de hasta tres (3) años, a contar del 15 de octubre de 2014, a doña Claudia Silva Paredes, RUN Nº 7.833.783-4, arquitecta, en el cargo de Directora Nacional de Arquitectura, Jefa Superior de Servicio, Grado 1º C, de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese, que por imprescindible necesidad del Servicio, la Sra. Silva Paredes, deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del subtitulo 21 de la Dirección de Arquitectura, contemplados en la Ley de Presupuestos año 2014.
