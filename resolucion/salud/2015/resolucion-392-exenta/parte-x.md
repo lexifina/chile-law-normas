@@ -1,0 +1,41 @@
+1º.- Reconócese como establecimientos urbanos de atención primaria de salud para todo efecto y, en especial, para el de la asignación de desempeño difícil, a los siguientes:
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+2º.- Reconócese como establecimientos rurales de atención primaria de salud para todo efecto y, en especial, para el de la asignación de desempeño difícil, a los siguientes:
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+3º.- Dejáse sin efecto la resolución exenta Nº 40, de 2014, del Ministerio de Salud .
