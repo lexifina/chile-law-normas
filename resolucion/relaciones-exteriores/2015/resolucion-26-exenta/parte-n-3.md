@@ -1,0 +1,1 @@
+3.- Publíquese la presente resolución exenta, de acuerdo lo establece la letra a) del Art. 48 de la ley 19.880, en el Diario Oficial y en el banner de Gobierno Transparente del sitio web www.agci.gob.cl, conforme al artículo 7 de la Ley Nº20.285, sobre Acceso a la Información Pública.
