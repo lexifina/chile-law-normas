@@ -238,6 +238,22 @@ Tetranychus neocaledonicus (Ac. Tetranychidae)
 Tetranychus pacificus (Ac. Tetranychidae)
 Tetranychus turkestani (Ac. Tetranychidae)
 Zeuzera pyrina (Lep. Cosiidae)
+- Si el material proviene de un lugar de
+producción y empaque dentro de un área no
+reglamentada por USDA/APHIS, para Lobesia
+botrana (Lep: Tortricidae), la declaración
+adicional indicará dicha condición,
+identificando el nombre del Condado y
+Estado de Estados Unidos; o
+- Si el material proviene de un lugar de
+producción y empaque dentro de un área
+reglamentada por USDA/APHIS para Lobesia
+botrana (Lep: Tortricidae), la declaración
+adicional indicará dicha condición,
+identificando el nombre del Condado y
+Estado de Estados Unidos y además indicará
+que el envío se encuentra libre de Lobesia
+botrana (Lep: Tortricidae).
 2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
 3. Adicionalmente, el material deberá cumplir con los siguientes requisitos sanitarios que se verificarán en la inspección fitosanitaria en el Puerto de ingreso:
 * Libre de suelo y desprovisto de flores y restos de frutos.
@@ -245,6 +261,7 @@ Zeuzera pyrina (Lep. Cosiidae)
 * Embalados en envases cerrados, resistentes a la manipulación y factibles de sellar.
 * Los materiales acompañantes destinados a amortiguar o conservar la humedad deben corresponder a materiales tales como: turba, musgo esfangíneo, vermiculita, perlita o geles higroscópicos, de acuerdo a lo establecido en resolución Nº 3.280/99.
 * El material de acomodación, no deberá incluir material vegetal capaz de transportar plagas, tales como pajas de gramínea, viruta o aserrín de madera, entre otras.
+- Si el material de Vitis vinifera proviene de un lugar de producción dentro de un área reglamentada por USDA/APHIS, para Lobesia botrana ((Lep: Tortricidae), debe venir sin desprendimiento de ritidoma.
 4. La totalidad del material deberá cumplir con régimen de Cuarentena de Post-Entrada, instancia en que se realizarán los controles oficiales tendientes a la verificación de ausencia de Plagas Reglamentadas. Para tal efecto el importador deberá contar con la autorización del lugar de Cuarentena, ya sea Predial o Absoluta, previo del arribo de la mercadería al país, de acuerdo a lo establecido en las resoluciones Nºs. 3.280 de 1999 y 2.863 de 2001.
 5. Si el material proviene de Centros Reconocidos Oficialmente por el Servicio Agrícola y Ganadero, conforme a lo establecido en la resolución Nº 2.863 de 2001 y Nº 2.878 de 2004, deberá indicarse además, en la sección correspondiente del Certificado Fitosanitario la siguiente declaración adicional:
 "El envío procede de (nombre del Centro), el cual ha sido Oficialmente reconocido hasta (fecha de vigencia) por Resolución Nº (número de la resolución de reconocimiento del Centro), de fecha (fecha)".
