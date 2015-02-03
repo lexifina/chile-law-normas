@@ -11,6 +11,8 @@ siguientes artrópodos:
 Especie Familia Orden
 Tetranychus pacificus Tetranychidae Acarina
 Pseudaulacaspis pentagona Diaspididae Hemíptera
+Quadraspidiotus Diaspididae Hemíptera
+juglansregiae
 Acrobasis spp Pyralidae
 Euzophera semifuneralis Lepidóptera
 Hyphantria cunea Arctiidae
