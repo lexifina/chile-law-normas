@@ -1,0 +1,10 @@
+AUTORIZA A LLAMAR A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL EN LA REGIÓN DE TARAPACÁ
+Santiago, 28 de enero de 2015.- Hoy se resolvió lo que sigue:
+Núm. 613 exenta.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011, que reglamenta el Programa Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en el Artículo 17., inciso cuarto, relativo a la realización de llamados a concurso en condiciones especiales;
+b) La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos en el otorgamiento de subsidios habitacionales durante el año 2015 y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) El oficio Nº 1.051 de fecha 20 de noviembre de 2014, de la Seremi de Vivienda y Urbanismo de la Región de Tarapacá, en el que solicita se efectúe un llamado en condiciones especiales del Programa Fondo Solidario de Elección de Vivienda, para postulantes individuales en la alternativa sin proyecto habitacional, de la Región de Tarapacá, y
+Considerando:
+a) Que existen familias de la Región de Tarapacá que presentan una urgente necesidad habitacional, debido a que sus viviendas están declaradas inhabitables como consecuencia de estar instaladas sobre suelos colapsables y afectadas por el sismo ocurrido el 1 y 2 de abril del año 2014, cuya solución habitacional es prioridad para el Serviu de Tarapacá según lo informado en el oficio citado en el Visto c) precedente,
+b) Que dentro de las viviendas afectadas y declaradas inhabitables se encuentran las del conjunto habitacional "Las Dunas" de la comuna de Iquique, en donde el Serviu de la Región de Tarapacá desarrollará un nuevo proyecto habitacional que le dará solución a familias damnificadas producto de la catástrofe mencionada en el considerando anterior, dicto la siguiente
+Resolución:
