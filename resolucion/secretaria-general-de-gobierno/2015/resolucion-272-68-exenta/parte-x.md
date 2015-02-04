@@ -1,0 +1,1 @@
+Rectifíquese la resolución exenta 272/1.769 citada en su resuelvo 1, eliminando la adjuciicacton del proyecto "Fortalecimiento en capacidades de liderazgo indígena" de la organización "Asociación Indígena Vichuquén" correspondiente a la Región de Aysén del General Carlos Ibáñez del Campo.
