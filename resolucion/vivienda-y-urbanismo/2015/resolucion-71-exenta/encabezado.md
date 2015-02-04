@@ -1,0 +1,16 @@
+LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, DESTINADOS A LA ATENCIÓN DE DAMNIFICADOS EN REGIÓN DE TARAPACÁ
+Núm. 71 exenta.- Iquique, 29 de enero de 2015.- Vistos:
+a) La Ley 16.282 cuyo texto refundido fue fijado por el DS Nº 104, de Interior de 1977, y sus modificaciones;
+b) DS Nº 332 de V. y U., de 2000 y sus modificaciones, que reglamenta sistema de atención habitacional para situaciones de emergencia;
+c) Los DS Nº 918 y 928 de Interior, de fecha 2 y 4 de abril de 2014 que señalan como zona afecta por la catástrofe derivada de los sismos de gran intensidad ocurridos el 1 y 2 de abril de 2014, a las Regiones de Tarapacá y Arica Parinacota y dispone medidas de carácter extraordinarias que indica, respectivamente.
+d) La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos en el otorgamiento de subsidios habitacionales durante el año 2015 y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+e) La resolución exenta Nº 613, de fecha 28.01.2015 de la Sra. Ministra de Vivienda y Urbanismo, que autoriza a la Secretaría Regional Ministerial de Vivienda y Urbanismo de Tarapacá (en adelante la Seremi), para llamar a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, en la alternativa de postulación individual, por un monto total de 141.750 Unidades de Fomento.
+f) El DS Nº 49 (V. y U.), de 2011, que reglamenta el Programa Fondo Solidario de Elección de Vivienda.
+g) La circular Nº 1 de fecha 21 de enero de 2015, que establece el Programa Habitacional para el año 2015;
+h) La disponibilidad presupuestaria y la necesidad de dar solución a las familias afectadas por los sismos del 1 y 2 de abril de 2014.
+i) La resolución exenta Nº 1.600, de 2008, de Contraloría General de la República que fija normas sobre la exención del trámite de toma de razón;
+j) Lo dispuesto en el DS Nº 397 de V. y U. de 1976 que establece el Reglamento Orgánico de los Secretarías Regionales Ministeriales y el DS Nº 91 de V. y U. de fecha 30.05.2014, que nombra Secretario Regional Ministerial de V. y U. en la Región de Tarapacá;
+Considerando:
+a) Que existen familias de la Región de Tarapacá que presentan una urgente necesidad habitacional, debido a que sus viviendas están declaradas inhabitables como consecuencia de estar instaladas sobre suelos colapsables y afectadas por el sismo ocurrido el 1 y 2 de abril del año 2014, cuya solución habitacional es prioridad para los Servicios del sector Vivienda de la Región.
+b) Que dentro de las viviendas afectadas y declaradas inhabitables se encuentran las del conjunto habitacional "Las Dunas" de la comuna de Iquique, en donde el Serviu de la Región de Tarapacá desarrollará un nuevo proyecto habitacional que le dará solución a familias damnificadas producto de la catástrofe mencionada en el considerando anterior, dicto la siguiente:
+Resolución:
