@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-360, para la localidad de Tocopilla, II Región, por renuncia de su titular, sociedad Mendizábal, Monárdez y Compañía Limitada, RUT Nº 78.255.830-7, de conformidad con lo dispuesto en el artículo 23º de la ley.
