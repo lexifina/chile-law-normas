@@ -1,0 +1,3 @@
+1. Deléguese en don Mario González Rebolledo, Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, la facultad de suscribir convenios de colaboración entre el Ministerio Secretaría General de Gobierno con la Subdirección Nacional de la Corporación Nacional de Desarrollo Indígena.
+2. La delegación que establece el punto anterior expirará de pleno derecho el día 31 de marzo de 2015.
+3. Todo convenio suscrito en virtud de la delegación efectuada en el punto 1 precedente deberá ser aprobado mediante resolución exenta dictada especialmente al efecto por el Subsecretario General de Gobierno
