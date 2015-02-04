@@ -1,0 +1,1 @@
+Artículo primero: Declárase duelo oficial en la Provincia de Malleco, durante dos días a contar del 14 de enero del presente año, con motivo del fallecimiento de los voluntarios del Cuerpo de Bomberos de Collipulli doña María Patricia Marín Cáceres y don Jasón Salamanca Salamanca.
