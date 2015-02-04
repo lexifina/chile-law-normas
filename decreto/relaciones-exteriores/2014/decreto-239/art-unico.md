@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina para el Establecimiento y Funcionamiento del Control Fronterizo Integrado en el Paso Pircas Negras, adoptado en Buenos Aires, por Cambio de Notas, fechadas el 29 de agosto de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
