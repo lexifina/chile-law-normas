@@ -1,0 +1,1 @@
+Primero: Decrétase emergencia sanitaria en Villa El Resplandor de Hualpin y Población Ferrovía de Barros Arana, ambas de la comuna de Teodoro Schmidt, atendido lo expuesto en los considerandos de la presente resolución.
