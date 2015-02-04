@@ -1,0 +1,2 @@
+1.- Levántese el Área Reglamentada por Polilla del Racimo de la Vid (Lobesia botrana) en la comuna de Llay - Llay, Sector Desarrollo Agrario, Provincia de San Felipe, Región de Valparaíso, según las coordenadas que a continuación se detallan:
+2.- Déjese sin efecto la resolución exenta Nº 1.260, de fecha 29 de junio de 2012 , de la Dirección Regional del Servicio Agrícola y Ganadero, Región de Valparaíso, que estableció las Regulaciones Cuarentenarias y el Área Reglamentada en la comuna de Llay-Llay, Provincia de San Felipe, Región de Valparaíso.
