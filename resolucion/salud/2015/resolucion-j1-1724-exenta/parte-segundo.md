@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que la Municipalidad de Teodoro Schmidt deberá implementar todas las medidas conducentes a eliminar tanto los focos de insalubridad como los factores que constituyan riesgo a la Salud Pública en Villa El Resplandor de Hualpin y Población Ferrovía de Barros Arana, señaladas en el resuelvo precedente.
