@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº 39, de 15 de octubre de 2013, del Ministerio del Medio Ambiente , que aprueba el Reglamento de Entidades Técnicas de Certificación Ambiental, incorporándose en el artículo 26 , después de la palabra "Oficial", la siguiente oración: ", excepto por lo dispuesto en su Título IV, que entrará en vigencia el 1 de enero de 2016".
