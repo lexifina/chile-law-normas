@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN Nº 3.773, DE 2014, QUE ESTABLECE EXIGENCIAS PARA LOS DISPOSITIVOS DE IDENTIFICACIÓN INDIVIDUAL OFICIAL (DIIO) UTILIZADOS PARA GANADO BOVINO Y DEFINE REQUISITOS QUE DEBEN CUMPLIR LAS EMPRESAS HABILITADAS COMO PROVEEDORES DE DIIO CON RADIOFRECUENCIA
+Núm. 638 exenta.- Santiago, 28 de enero de 2015.- Vistos: La ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el DFL RRA Nº 16, de 1963, del Ministerio de Hacienda, sobre Sanidad y Protección Animal; la Ley Nº 19.162, que establece el Sistema Obligatorio de Clasificación de Ganado, Tipificación y Nomenclatura de sus Carnes y Regula Funcionamiento de Mataderos, Frigoríficos y Establecimientos de la Industria de la Carne, y las resoluciones Nºs. 1.546 y 3.773, de 2014, ambas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero, en adelante SAG, es la autoridad oficial encargada de velar por el patrimonio fito y zoosanitario del país.
+2. Que el SAG, con el objeto de responder a los nuevos requerimientos de orden zoosanitario que debe enfrentar el país y que permita garantizar la protección del patrimonio zoosanitario, ha actualizado el Programa Oficial de Trazabilidad Animal mediante la resolución Nº 1.546, citada en vistos.
+3. Que, para cumplir cabalmente ese Programa, se requiere habilitar empresas como proveedoras de Dispositivos de Identificación Individual Oficial (DIIO) con Sistema de Radiofrecuencia, que cumplan las exigencias previstas en la resolución Nº 3.773, de 2014.
+4. Que, para tal efecto, resulta necesario determinar los antecedentes y documentos que deberán presentar las empresas interesadas en obtener esa habilitación.
+Resuelvo:
