@@ -1,0 +1,1 @@
+Anótese, notifíquese por carta certificada a los interesados, publiquese en el Diario Oficial y en las páginas de dominio electrónico de esta Subsecretaria y del Servicio Nacional de Pesca y Acuicultura, y archívese.- Raúl Súnico Galdames, Subsecretario de Pesca y Acuicultura.
