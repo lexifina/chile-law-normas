@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 31 de enero de 2015.- MICHELLE BACHELET JERIA, Presidenta de la República.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- Jorge Burgos Varela, Ministro de Defensa Nacional.- José Antonio Gómez Urrutia, Ministro de Justicia.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente.- Mario Ossandon Cañas, Subsecretario del Interior (S).
