@@ -10,6 +10,16 @@ Doble Doble 18
 Triple Simple 19
 Triple 2 Dobles + 1 Simple 23
 Triple Doble 25
+Eje Rodado Tons.
+Cuádlruple Doble 29
+Simple Múltiple 12
+(Compuesto (4 ruedas)
+por semiejes)
+Simple Múltiple 14
+(Compuesto (8 ruedas)
+por semiejes)
+Entiéndase por eje cuádruple a un conjunto de cuatro ejes cuya distancia entre centro de ruedas extremas es superior a 3,60 metros e inferior a 4,80 metros. Este tipo de eje sólo puede ser utilizado con autorización de la Dirección de Vialidad para el transporte de carga indivisible.
+Entiéndase que los ejes simples con rodado múltiple, de 4 u 8 ruedas, deben ir conectados a un sistema de suspensión neumático, hidráulico o hidroneumático, con la finalidad que el peso de la carga sobre la plataforma se distribuya uniformemente. Para el uso de sistemas compuestos por este tipo de ejes, a partir de conjuntos de cinco o más ejes, se exigirá direccionalidad de las ruedas por accionamiento mecánico o hidráulico.
 Entiéndase por eje doble a un conjunto de dos ejes, cuya distancia entre centros de ruedas es superior a 1,20 metros e inferior a 2,40 metros.
 Entiéndase por eje triple a un conjunto de tres ejes, cuya distancia entre centros de ruedas extremas es superior a 2,40 metros e inferior a 3,60 metros.
 No obstante, los límites señalados anteriormente para cada conjunto de ejes, cualquier subcombinación de ejes del conjunto deberá respetar los límites máximos asignados a ella en forma individual.
