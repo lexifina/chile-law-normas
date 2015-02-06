@@ -1,0 +1,3 @@
+1.- Desígnase, por un período de hasta tres (3) años, a contar del 20 de octubre de 2014, a don Reinaldo Patricio Fuentealba Sanhueza, RUN Nº 7.213.118-5, Ingeniero Civil, en el cargo de Director Nacional de Obras Hidráulicas, Jefe Superior de Servicio, Grado 1º C, de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese que por imprescindible necesidad del Servicio, el Sr. Fuentealba Sanhueza deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del subtitulo 21 de la Dirección de Obras Hidráulicas, contemplados en la Ley de Presupuestos año 2014.
