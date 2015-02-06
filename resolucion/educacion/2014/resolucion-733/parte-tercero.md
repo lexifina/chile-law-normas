@@ -1,0 +1,2 @@
+Artículo tercero: Delégase en el Jefe/a del Centro de Perfeccionamiento Experimentación e Investigaciones Pedagógicas la facultad de suscribir, bajo la fórmula "Por orden de la Subsecretaria de Educación", lo siguiente:
+a. Los convenios que celebre esta Cartera de Estado con becarios e instituciones en el marco del Plan de Formación de Directores de los Fondos Perfeccionamiento para Profesionales de la Educación y Plan Formación de Directores y Liderazgo Educativo.
