@@ -1,0 +1,2 @@
+Por la presente resolución exenta se ha modificado la resolución exenta Nº 5.937, de 2002, del Ministerio de Educación , que aprobó planes y programas especiales de estudio de 3º y 4º año de Educación Media, al Colegio Compañía de María - Apoquindo, comuna de Las Condes, provincia de Santiago, Región Metropolitana.
+Además, se aprueban programas de estudio de 3º y 4º año de Educación Media del Plan de Formación Diferenciada, que se indican en la presente resolución exenta.
