@@ -1,0 +1,1 @@
+Anótese, notifíquese por carta certificada a los interesados, publíquese en el Diario Oficial y en las páginas de dominio electrónico de esta Subsecretaría y del Servicio Nacional de Pesca y Acuicultura, y archívese.- Paolo Trejo Carmona, Subsecretario de Pesca y Acuicultura (S).
