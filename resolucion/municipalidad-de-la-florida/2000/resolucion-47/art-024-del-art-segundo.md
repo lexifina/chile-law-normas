@@ -1,1 +1,4 @@
-Artículo 24. DEROGADO.
+Artículo 24. Actividades Productivas. En todo el territorio comunal regulado por el presente Plan Regulador, las actividades industriales, de almacenamiento y/o de impacto similar al industrial, se regirán por lo establecido por la normativa vigente.
+La calificación de estas actividades será efectuada por la Seremi de Salud de la Región Metropolitana.
+En la comuna de La Florida sólo se autorizarán las actividades industriales, de almacenamiento y de impacto similar al industrial, calificadas como inofensivas, en las áreas de uso de suelo en que expresamente se permitan estas actividades; quedan prohibidas todas las actividades industriales, de almacenamiento y de impacto similar al industrial señaladas en cada tabla de uso de suelo.
+Sin perjuicio de lo señalado en el inciso anterior, el Director de Obras podrá autorizar Actividades Productivas calificadas como inofensivas; podrán asimilarse a equipamiento de la clase comercio y servicio, según lo indica la OGUC en su artículo 2.1.28.
