@@ -10,7 +10,8 @@ VER DIARIO OFICIAL DE 17.08.2001, PAGINA 10
 Para el cambio de destino de viviendas existentes, que habiliten estacionamientos en superficie, se podrá autorizar disminuir el ancho de accesos y pasillos de circulación a 3,00 m.
 5. Todo proyecto de equipamiento y/o vivienda colectiva deberá considerar la siguiente cantidad de estacionamientos para personas con discapacidad en relación a la cantidad total de estacionamientos:
 Estos estacionamientos deberán tener ancho y largo mínimo, de acuerdo a lo señalado en el artículo 2.4.2 de la OGUC, y deberán estar debidamente señalizados.
-6. Los estándares de estacionamiento son los que se establecen en el cuadro siguiente, por tipo de destino. Las cifras intermedias resultantes se aproximarán al entero superior. Cuando dicho resultado sea inferior a 1 estacionamiento, se exigirá un estacionamiento.
+6. Los estándares de estacionamiento son los que se establecen en el cuadro siguiente, por tipo de destino. Las cifras intermedias resultantes se aproximarán al entero superior. Cuando dicho resultado sea inferior a 1 estacionamiento, se exigirá un estacionamiento .
+.
 7. Se establece una franja de 300 m., medidos desde la Línea Oficial de Av. Vicuña Mackenna y Av. Américo Vespucio, en que los proyectos destinados a viviendas de hasta l50 m2 construidos, podrán disminuir en un 50% la exigencia de estacionamientos. Para optar al beneficio indicado, los predios deberán contar con, a lo menos, un 70% de su superficie comprendida en la franja señalada.
-8. Tácitamente derogado por circular DDU Nº227 del 1º de diciembre de 2009.
-9. Tácitamente derogado por circular DDU Nº227 del 1º de diciembre de 2009.
+8. ELIMINADO.
+9. ELIMINADO.
