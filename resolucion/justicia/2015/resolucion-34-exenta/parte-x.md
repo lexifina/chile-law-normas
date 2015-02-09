@@ -1,0 +1,2 @@
+1.- Suprímase, a contar del día 30 de enero de 2015, la Suboficina de Registro Civil e Identificación de Las Américas, ubicada dentro del territorio jurisdiccional de la Oficina de Iquique, respecto de la cual, aquella depende.
+2.- Trasládense, previo inventario, los documentos valorados y no valorados, timbres y especies desde la Suboficina que se suprime, a la Suboficina de Los Molles, encontrándose esta última con competencia para realizar las actuaciones de aquella que por este acto se suprime.
