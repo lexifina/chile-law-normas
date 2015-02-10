@@ -1,0 +1,3 @@
+1. Nómbrese a contar del 1 de noviembre de 2014 a doña Pamela Alejandra Gana Cornejo, Cédula Nacional de Identidad Nº 10.842.275-0, Intendenta de Seguridad y Salud en el Trabajo, en calidad de titular, Grado 2 E.F. Planta Directiva del Segundo Nivel Jerárquico de la Superintendencia de Seguridad Social.
+2. Doña Pamela Alejandra Gana Cornejo tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la Ley 19.882, de 2003, que asciende a un 1%.
+3. Por razones impostergables de buen servicio, la señora Pamela Alejandra Gana Cornejo deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
