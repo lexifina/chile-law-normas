@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Cibeles Telecom S.A., RUT Nº76.713.160-7, con domicilio en Avda. Del Valle Nº928, oficina 504 de la comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para aumentar el plazo de término de obras e inicio de servicio para las estaciones base identificadas con la etapa y el decreto que se indica a continuación:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación permanecerán inalterables, de conformidad a lo autorizado en el decreto supremo del Ministerio de Transportes y Telecomunicaciones señalado en la tabla precedente.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
