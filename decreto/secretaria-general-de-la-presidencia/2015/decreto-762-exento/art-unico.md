@@ -1,0 +1,2 @@
+Artículo único.- Establécese el siguiente orden de subrogación para el cargo de Subsecretario General de la Presidencia, sólo para el período que a continuación se indica:
+Don Jorge Alzamora Contreras, RUT Nº 14.259.592-3, Coordinador Ejecutivo de la Unidad de Modernización y Gobierno Electrónico, grado 2º de la E.U.S., titular de este Ministerio, desde el día 2 y hasta el día 15 de febrero de 2015, ambas fechas inclusive.
