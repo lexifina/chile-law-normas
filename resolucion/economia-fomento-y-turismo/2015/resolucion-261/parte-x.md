@@ -1,0 +1,1 @@
+Por resolución Nº 261, de 3 de febrero de 2015, de esta Subsecretaría, se designa como miembro del Comité de Manejo de Pesquerías Bentónicas de Huepo y Navajuela de la Bahía de Corral, XIV Región de Los Ríos, en representación de la Subsecretaría de Pesca y Acuicultura, a Guillermo Rivera Sánchez, como titular, y a Alejandro Riedemann Hall, como suplente.
