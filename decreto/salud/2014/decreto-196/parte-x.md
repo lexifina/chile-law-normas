@@ -1,0 +1,4 @@
+1.- Desígnase a Marta Ercira Caro Andía, RUN 07.459.669-K en el cargo de Directora del Servicio de Salud Biobío, grado 2º EUS, 80% de Asignación de Alta Dirección, en calidad de titular, por un período de tres años, a contar del 1 de diciembre de 2014.
+2.- Déjase establecido que por el presente nombramiento la Sra. Caro Andía cesa a contar de la misma fecha en su cargo como Directora de Atención Primaria del Servicio de Salud Biobío, dispuesto por resolución Nº 174 del 29 de octubre de 2012.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Biobío."
