@@ -1,0 +1,1 @@
+Autorízase, conforme a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, la circulación los días sábados en la tarde, domingos y festivos, dentro del territorio nacional, en horario inhábil, del vehículo Marca Toyota, Modelo Avensis, Año 2009, Motor Nº 1AZH044118, Chasis Nº SB1BH55L8E114458, Inscripción BWLC99-2 de propiedad de la Subsecretaría de Salud Pública.
