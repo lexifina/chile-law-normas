@@ -1,0 +1,2 @@
+1º.- Asígnase al Director del Servicio de Salud del Reloncaví el automóvil Marca Hyundai, Patente DRFS.25-7, Marca Hyundai, Modelo Santa Fe FL GLSCRDI 4WD 2.2 Aut, Año 2012, Motor Nº D4HBBU493896, Chasis Nº KMHSH81XDCU819403.
+2º.- Autorízase, conforme a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, la circulación, en horario Inhábil y los días sábados en la tarde, domingos y festivos, del vehículo de propiedad del Servicio de Salud del Reloncaví singularizado en el numeral anterior.
