@@ -1,0 +1,1 @@
+Segundo: La delegación de notificar a que se refiere el artículo primero de la presente resolución será ejercida bajo la fórmula "Por orden del Subsecretario del Interior", con indicación del presente acto administrativo delegatorio.
