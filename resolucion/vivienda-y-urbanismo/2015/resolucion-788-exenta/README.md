@@ -1,0 +1,6 @@
+# Resolución 788 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 6.311 EXENTA, DE 2014 Y SUS MODIFICACIONES, QUE LLAMA A CONCURSO PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDA Y CONSTRUCCIÓN EN SITIO PROPIO Y EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA OPERACIONES DE CONSTRUCCIÓN EN SITIO PROPIO, Y APRUEBA NÓMINA DE PERSONAS Y GRUPOS SELECCIONADOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074675&idVersion=2015-02-11>
+- Date: 2015-02-11 (LeyChile (BCN), versión «Única» vigente desde el 11 de febrero de 2015 (2015-02-11); publicada en el Diario Oficial el 11 de febrero de 2015, promulgada el 6 de febrero de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
