@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de San Vicente y las Granadinas, suscrito en la ciudad de Kingstown, el 30 de noviembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
