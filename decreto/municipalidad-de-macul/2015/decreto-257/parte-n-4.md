@@ -1,0 +1,1 @@
+4).- Archívense los originales de la "Modificación al Plan Regulador Comunal de Macul, M-PRMAC-2" con todos sus antecedentes en el Municipio; una copia oficial en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de la Vivienda y Urbanismo y en la Secretaría Regional de ese mismo Ministerio.
