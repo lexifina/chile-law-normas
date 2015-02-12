@@ -1,0 +1,1 @@
+Anótese, comuníquese, cúmplase, publíquese y remítase el presente decreto a las direcciones Municipales que corresponda; hecho, archívese en los organismos indicados.- Diego Vergara Rodríguez, Alcalde.- Carmen Pulido Vicuña, Secretaria Municipal.
