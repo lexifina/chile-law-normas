@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento de la Política Indígena en Chile 2015", suscrito en Santiago, el 4 de noviembre y 1 de diciembre de 2014; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
