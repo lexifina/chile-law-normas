@@ -1,0 +1,1 @@
+Artículo transitorio.- La bonificación especial de la presente ley, correspondiente a los trimestres completos del año 2015 transcurridos a la fecha de su publicación, se pagará junto con las remuneraciones correspondientes al mes siguiente a su entrada en vigencia.".
