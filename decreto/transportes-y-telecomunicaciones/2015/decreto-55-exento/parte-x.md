@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en onda corta, señal distintiva CE-609, para la localidad de Temuco, IX Región, por renuncia de su titular, Sociedad de Difusión y Publicidad Esperanza Limitada, RUT Nº 89.811.600-K, de conformidad con lo dispuesto en el artículo 23º de la Iey.
