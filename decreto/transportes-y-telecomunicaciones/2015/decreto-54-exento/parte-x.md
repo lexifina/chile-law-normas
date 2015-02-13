@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Pichilemu, VI Región, señal distintiva XQC-540, individualizada en la letra f) de los vistos, cuyo titular era la sociedad Redes y Comunicación Limitada, RUT Nº 77.379.040-K.
