@@ -1,5 +1,9 @@
 1º Otórguese, de conformidad a la ley Nº 19.657, la concesión de explotación de energía geotérmica denominada "Pellado", a la empresa Compañía de Energía SpA, Nº RUT 76.024.528-3, ubicada en la Región del Maule, provincias de Talca y Linares, comunas de San Clemente y Colbún, de 16.000 hectáreas de extensión y cuyas coordenadas UTM referidas al Sistema de Referencia Geocéntrico para las Américas (Sirgas), de los vértices de su cara superior, expresados en metros, son las siguientes:
-.
+Vértice Este Norte
+V1 6.024.620 334.815
+V2 6.024.620 344.815
+V3 6.008.620 344.815
+V4 6.008.620 334.815
 2º El objetivo de la concesión de explotación de energía geotérmica recaída en el área denominada "Pellado", consiste en el desarrollo de un proyecto de generación geotermal basado en los resultados de la exploración geológica, geoquímica y geofísica realizadas por la empresa concesionaria.
 3º De acuerdo a lo consignado en el proyecto de explotación de energía geotérmica propuesto por la empresa concesionaria, ésta llevará a cabo el siguiente programa de trabajo e inversiones:
 .
