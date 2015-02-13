@@ -1,0 +1,1 @@
+Exceptúase de la obligación de llevar pintado el disco distintivo estatal, de conformidad a lo señalado en el decreto ley Nº 799, de 1974, al siguiente vehículo de dotación de la Superintendencia de Valores y Seguros:
