@@ -1,0 +1,2 @@
+1.- Fíjase, a contar del 29 de enero y hasta el 28 de febrero de 2015, el orden en calidad de Tercer Subrogante del cargo de Subsecretario de Obras Públicas, a doña Ximena Liliana Pérez Muñoz, RUN Nº 11.845.194-5, ingeniero comercial, Directora Nacional de Contabilidad y Finanzas.
+2.- Por razones de imprescindible necesidad del Servicio, el presente decreto surtirá todos sus efectos legales, a contar de la fecha señalada precedentemente.
