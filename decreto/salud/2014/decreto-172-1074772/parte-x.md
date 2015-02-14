@@ -1,0 +1,1 @@
+1. Modifícase el decreto Nº 53, de 2014 , en su numeral 1, dejando establecido que D. Fernando Arenas Pino, RUN Nº 7.530.480-3, en el ejercicio de esta función, percibirá la remuneración por el cargo que mantiene en el Servicio de Salud y no el indicado en el citado decreto.
