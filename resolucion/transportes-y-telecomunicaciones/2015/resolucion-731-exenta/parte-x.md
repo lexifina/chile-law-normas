@@ -1,0 +1,3 @@
+1.- Prohíbase desde las 00:00 horas del día sábado 14 de febrero de 2015 hasta las 24:00 horas del día domingo 15 de febrero de 2015, la circulación de vehículos de carga de dos o más ejes, en el tramo de la vía que se indica a continuación:
+2.- Carabineros de Chile podrá disponer la ampliación o disminución de las fechas y horarios, objeto de la presente restricción, en caso que las condiciones de riesgo a la circulación vial, así lo ameriten. Asimismo, podrá adoptar todas las medidas que aseguren el buen desplazamiento de peatones y vehículos.
+3.- Lo dispuesto en la presente Resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
