@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Alberto Arenas de Mesa, Ministro de Hacienda.
