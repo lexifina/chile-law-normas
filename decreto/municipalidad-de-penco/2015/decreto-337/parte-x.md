@@ -1,0 +1,2 @@
+1. Establécese dejar sin efecto las Declaratorias de Utilidad Pública en relación a las Vías Estructurantes del Plan Regulador Comunal de Penco , publicado en el Diario Oficial el 30 de mayo de 2007, según lo establece el artículo transitorio de la ley Nº 20.791, que modifica la Ley General de Urbanismo y Construcciones en materia de afectaciones de Utilidad Pública de los Planes Reguladores, como sigue:
+.
