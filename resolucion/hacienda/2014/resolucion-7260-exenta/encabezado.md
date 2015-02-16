@@ -1,0 +1,8 @@
+MODIFICA EL NUMERAL 11.5 DEL CAPÍTULO III DEL COMPENDIO DE NORMAS ADUANERAS
+Núm. 7.260 exenta.- Valparaíso, 26 de diciembre de 2014.- Vistos: La resolución Nº 1.300 de 14.06.2006 , que sustituyó el cuerpo del Compendio de Normas Aduaneras, aprobado por resolución Nº 2.400/85.
+Considerando:
+Que, se ha estimado conveniente precisar las instrucciones contenidas en el Compendio de Normas Aduaneras en orden a explicitar la obligación que recae sobre el almacenista en cuanto a verificar el cumplimiento de los estados de selección antes del retiro de las mercancías desde Zona Primaria.
+Que, a objeto de fomentar el cumplimiento eficaz de estos operadores, junto con un control y fiscalización efectiva, y teniendo presente los antecedentes recopilados en el marco de la medida Nº8 de la Agenda Normativa denominada, "Información sobre los Estados de Selección a los Almacenistas", se ha definido la necesidad de darles acceso a esta información, por lo cual el Servicio Nacional de Aduanas proporcionará una notificación mediante WebService respecto de las destinaciones sujetas a revisión. Por su parte, los Almacenistas tendrán la responsabilidad de guardar confidencialidad de la información que administren, e informar al Servicio Nacional de Aduanas sobre sus operaciones con selección de Aforo.
+Que, resulta necesario reemplazar las instrucciones del numeral 11.5 del Capítulo III del Compendio de Normas Aduaneras, en relación al retiro de las Mercancías desde Zona Primaria.
+Teniendo presente: Lo dispuesto en los artículos 71 y siguientes de la Ordenanza de Aduanas, en los números 7 y 8 del artículo 4º del DFL Nº 329, de 1979, del Ministerio de Hacienda, dicto lo siguiente:
+Resolución:
