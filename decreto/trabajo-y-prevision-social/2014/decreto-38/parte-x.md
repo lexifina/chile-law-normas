@@ -1,0 +1,3 @@
+1. Nómbrese a contar del 1 de noviembre de 2014, a don Claudio Lautaro Reyes Barrientos, Cédula Nacional de Identidad Nº 6.164.453-9, Superintendente de Seguridad Social, en calidad de titular, Grado 1º E.F. Planta Directiva Primer Nivel Jerárquico de la Superintendencia de Seguridad Social.
+2. Don Claudio Lautaro Reyes Barrientos, tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la ley 19.882, de 2003, que asciende a un 1%.
+3. Por razones impostergables de buen servicio, don Claudio Lautaro Reyes Barrientos, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
