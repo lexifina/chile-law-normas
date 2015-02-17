@@ -1,0 +1,1 @@
+Artículo segundo: Déjese establecido que el decreto supremo Nº 72, de 2012, del Ministerio de Educación se mantiene vigente en todo aquello no modificado expresamente mediante el presente acto administrativo.
