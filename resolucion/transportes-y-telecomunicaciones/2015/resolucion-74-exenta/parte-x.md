@@ -1,0 +1,2 @@
+Compleméntase la resolución exenta Nº 892, de 2004, del Ministerio de Transportes y Telecomunicaciones , en el sentido de agregar al numeral primero del resuelvo el siguiente inciso tercero:
+"Asimismo, en el caso que no pueda asumir las funciones de delegado don Roberto Santana Muñoz, quedará de delegado el funcionario que ejerza las funciones de Jefe de la División Legal de la Subsecretaría de Transportes".
