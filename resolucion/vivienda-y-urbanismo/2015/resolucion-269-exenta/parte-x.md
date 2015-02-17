@@ -1,5 +1,7 @@
 1. Apruébase la nómina de damnificados, seleccionados para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda en la alternativa de postulación individual, en la tipología de postulación con proyecto habitacional en sitio propio, en sitio propio con autoconstrucción asistida y en la postulación a densificación predial en condominios, y los recursos referenciales de los proyectos a los que están vinculados, para la comuna de Valparaíso, correspondiente al llamado especial efectuado por resolución exenta Nº 3.052 (V. y U.), de 2014.
 .
+.
+.
 2. Asígnase un monto de 18 Unidades de Fomento a cada uno de las personas beneficiadas en el Resuelvo 1 de la presente resolución, para el pago por las labores de Inspección Técnica de Obra, conforme a la resolución Nº 420 (V. y U.), de 2012, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda.
 3. Los recursos comprometidos conforme al resuelvo 1. de la presente resolución, para los damnificados beneficiados con un subsidio habitacional del llamado especial establecido por resolución exenta Nº 3.052 (V, y U.), de 2014, cuyo cierre de postulación se efectuó el día 31 de diciembre de 2014, se detallan en el siguiente cuadro, considerando los montos de subsidio referenciales de los proyectos a los cuales se encuentran vinculados, incluidos sus respectivos servicios de asistencia técnica:
 .
