@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 9 de febrero de 2015.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alejandro Micco Aguayo, Ministro de Hacienda (S).- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- Edgardo Riveros Marín, Ministro de Relaciones Exteriores (S).- José Antonio Gómez Urrutia, Ministro de Justicia.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Alejandro Micco Aguayo, Subsecretario de Hacienda.
