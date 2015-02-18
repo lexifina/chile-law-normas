@@ -1,4 +1,0 @@
-FIJA ORDEN DE SUBROGACIÓN DEL DIRECTOR DE LA DIRECCIÓN DE BIBLIOTECAS, ARCHIVOS Y MUSEOS
-Núm. 305 exento.- Santiago, 28 de mayo de 2014.- Vistos: Estos antecedentes, lo dispuesto en el artículo 7º, letra c) y en el artículo 81, letra a) del DFL Nº29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº5.200, de 1929, del Ministerio de Educación; en el artículo 1º, Nº22, del DS Nº19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando: La necesidad de fijar un orden de subrogación para el cargo de Director de Bibliotecas, Archivos y Museos y Director de la Biblioteca Nacional, Directivo de Alta Dirección Pública, Grado 2º E.U.S., en caso de ausencia o impedimento de su titular.
-Decreto:
