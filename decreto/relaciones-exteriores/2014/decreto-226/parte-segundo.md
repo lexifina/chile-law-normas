@@ -1,0 +1,1 @@
+Artículo segundo.- A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán para que, en el ámbito de sus atribuciones, se dé cumplimiento a lo dispuesto en la resolución referida en el artículo precedente.
