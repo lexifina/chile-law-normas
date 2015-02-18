@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución 1636 (2005) de 31 de octubre 2005, aprobada por el Consejo de Seguridad de las Naciones Unidas, referida al atentado que causó la muerte al ex Primer Ministro de El Líbano, Rafiq Hariri.
