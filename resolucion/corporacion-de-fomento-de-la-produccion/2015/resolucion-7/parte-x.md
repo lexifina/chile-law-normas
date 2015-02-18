@@ -1,0 +1,2 @@
+1º. Modifícase la resolución (A) Nº 50, de 2014, de Corfo que Crea el "Comité de Innovación en el Sector Público" y Aprueba Texto del Reglamento por el que deberá regirse, en el sentido de incorporar el siguiente párrafo final al numeral 10º.
+"Las facultades señaladas en los literales m), n), o), p) y q) de este numeral serán ejercidas por el Vicepresidente Ejecutivo de Corfo, en tanto no sea seleccionado y contratado el Director Ejecutivo del Comité.".
