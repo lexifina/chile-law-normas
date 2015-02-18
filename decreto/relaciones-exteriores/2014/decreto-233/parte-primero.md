@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 2127 (2013) y 2134 (2014), aprobadas por el Consejo de Seguridad de las Naciones Unidas el 5 de diciembre de 2013 y el 28 de enero de 2014, respectivamente, referidas a la situación en la República Centroafricana.
