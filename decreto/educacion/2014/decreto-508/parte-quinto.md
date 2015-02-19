@@ -1,0 +1,1 @@
+Artículo quinto: Páguese las remuneraciones correspondientes con cargo a los fondos de la Dirección de Bibliotecas, Archivos y Museos, contemplados en la Ley Nº 20.713, de Presupuestos del Sector Público para el año 2014.
