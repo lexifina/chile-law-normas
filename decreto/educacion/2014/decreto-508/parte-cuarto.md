@@ -1,0 +1,1 @@
+Artículo cuarto: El señor Ángel Emilio Cabeza Monteira, tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Tendrá derecho a un 80% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 1.356, de 2013, del Ministerio de Hacienda.
