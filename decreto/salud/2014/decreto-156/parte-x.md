@@ -1,0 +1,4 @@
+1.- Prorrógase la designación de la Dra. Viviana Malva Durán Herrera, RUN 06.697.564-9, en el cargo de Directora de Primer Nivel de la Planta Directiva del Servicio de Salud Arica, grado 2º EUS, 70% de Asignación de Alta Dirección, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período de seis meses, a contar del 3 de octubre de 2014.
+2.- Establécese que la Dra. Viviana Durán Herrera conserva la titularidad del cargo de Médico Anatomopatóloga, titular, 22 horas, del Hospital Dr. Juan Noé Crevani, de ese Servicio de Salud.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Arica".
