@@ -1,0 +1,4 @@
+DESIGNA COMO DIRECTOR SUPLENTE EN EL SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA AL DR. FRANCISCO ACEVEDO TORO
+Núm. 157.- Santiago, 10 de septiembre de 2014.- Visto:
+Lo dispuesto en los artículos 4º, 7º y 14º del decreto con fuerza de ley Nº 29, de 2004 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el Libro I del decreto con fuerza de ley Nº 1, de 2005 de Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979; el Título VI de la ley Nº 19.882; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile. Decreto Nº 89 del 21.03.2014, del Ministerio de Salud .
+Decreto:
