@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 22 de diciembre de 2014, en calidad de titular, a don Ángel Emilio Cabeza Monteira, RUT 5.408.483-8, de profesión Arqueólogo, en el cargo de Director Nacional de la Dirección de Bibliotecas, Archivos y Museos, Grado 2 de la Escala Única de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en la ciudad de Santiago.
