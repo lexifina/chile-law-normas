@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 42, de 2013 .
+2.- Establécese que durante la ausencia o impedimento para ejercer el cargo de Secretario Regional Ministerial de la Región de Los Ríos, éste será subrogado en primer lugar por el Secretario Regional Ministerial del Ministerio de Obras Públicas Región de Los Ríos y en segundo lugar por el Secretario Regional Ministerial del Ministerio de Transportes y Telecomunicaciones Región de Los Ríos.
