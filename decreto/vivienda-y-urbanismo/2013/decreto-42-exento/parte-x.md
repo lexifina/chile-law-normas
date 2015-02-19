@@ -1,2 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 404, de 2010 .
-2.- Establécese que durante la ausencia o impedimento de don Erwin Rodrigo Navarrete Saldivia, RUN 12.994.489-7, Secretario Regional Ministerial de la Región de Los Ríos, grado 4 EUR, dicho cargo será subrogado por don Patricio Esteban Contreras Rojas, RUN 10.398.033-K, profesional contratado asimilado al grado 5 EUR, encargado de conducir el Departamento de Desarrollo Urbano, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
