@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución Nº 2140, de 26 de febrero de 2014, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
