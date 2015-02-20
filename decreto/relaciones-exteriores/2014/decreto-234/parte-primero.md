@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución Nº 2140, aprobada por el Consejo de Seguridad de la Organización de las Naciones Unidas el 26 de febrero de 2014.
