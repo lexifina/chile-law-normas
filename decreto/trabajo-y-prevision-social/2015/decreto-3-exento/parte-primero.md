@@ -1,0 +1,3 @@
+Primero: Reemplázase el punto 3 del resuelvo segundo de la resolución Nº 37 de 13 de enero de 2015, que aprueba organigrama funcional de la Subsecretaría del Trabajo y designa funciones directivas para funcionarios a contrata que indica, por el que a continuación se señala:
+"3. Jefe(a) de fa División Jurídica Subsecretaría del Trabajo. Tendrá a su cargo la División Jurídica de la Subsecretaría del Trabajo y deberá asesorar, informar y pronunciarse sobre los asuntos legales del Ministerio, velando por la juridicidad de sus actos.
+Asimismo, tendrá la facultad de subrogar al Subsecretario del Trabajo en caso de ausencia temporal o impedimento transitorio de éste."
