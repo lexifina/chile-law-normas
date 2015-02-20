@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el año 2015 los Servicios de Salud podrán emitir actos administrativos destinados a regularizar situaciones pasadas, los que, de igual manera, deberán registrarse electrónicamente.
