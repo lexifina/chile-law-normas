@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento Nº 759 de 17.08.2012 , que modificó Concesión de Servicio Público de Telefonía Móvil Digital Avanzado, a la empresa Nextel S.A., RUT Nº 78.921.690-8, con domicilio en Presidente Riesco Nº 5435, piso 16, comuna de Las Condes, Región Metropolitana.
