@@ -1,0 +1,1 @@
+Autorízase la exención de usar el disco distintivo estatal al vehículo fiscal previamente individualizado y que se encuentra asignado a la Secretaría Regional Ministerial del Trabajo y Previsión Social de la Región de la Araucanía, según resolución 1.265, de 4 de agosto de 2014 de la Subsecretaría del Trabajo, por las razones señaladas.
