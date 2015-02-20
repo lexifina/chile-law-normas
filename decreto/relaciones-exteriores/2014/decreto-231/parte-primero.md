@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1493 (2003); 1596 (2005); 1807 (2008); 2078 (2012) y 2136 (2014), aprobadas por el Consejo de Seguridad de las Naciones Unidas referidas a la República Democrática del Congo.
