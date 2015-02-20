@@ -1,0 +1,1 @@
+Artículo único: Declárase zona seca al Sector de Villa La Compañía de la comuna de Graneros, provincia de Cachapoal, Región del Libertador General Bernardo O'Higgins, los días 7 y 8 de diciembre del año 2014.
