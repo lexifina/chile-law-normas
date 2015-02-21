@@ -1,0 +1,3 @@
+1º Apruébase como establecimiento apto técnicamente para el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias, en virtud de las Instrucciones y Normativa Técnica del Servicio Médico Legal, al:
+- Hospital Las Higueras de Talcahuano, a través de su Unidad de Apoyo Terapéutico de Emergencia, ubicado en Alto Horno Nº 777, comuna de Talcahuano, Región del Biobío, bajo la supervisión del representante legal y médico responsable del establecimiento citado precedentemente, don Salustio Alfredo Jerez Aravena, RUT Nº 5.054.985-2.
+2º Ordénase la publicación de la presente resolución en el Diario Oficial.
