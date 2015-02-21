@@ -1,0 +1,4 @@
+1º Apruébase como establecimiento apto técnicamente para el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias, sólo en el periodo estival correspondiente a los meses de enero y febrero de 2015, en virtud de las Instrucciones y Normativa Técnica del Servicio Médico Legal, al:
+- Cesfam El Quisco, al que se le autorizó la instalación y funcionamiento de una Sala de Procedimientos de Baja Complejidad, propiedad de la Ilustre Municipalidad de El Quisco, RUT Nº 69.061.700-5, ubicada en dependencias del Cesfam El Quisco, Avenida Isidoro Dubornais Nº 240, comuna El Quisco.
+El citado establecimiento estará bajo la responsabilidad del médico Dr. John Garcés Gómez, RUT Nº 14.683.400-0, Jefe de la Unidad de Urgencias.
+2º Ordénase la publicación de la presente resolución en el Diario Oficial.
