@@ -1,0 +1,1 @@
+Artículo cuarto: Establécese que las empresas deberán depositar las sumas indicadas en el artículo primero del presente acto administrativo, en una cuota única, en la cuenta corriente del Banco Santander Santiago-Chile, Nº 63683418, "Subsecretaría de Energía", RUT Nº61.979.830-9, que esta Subsecretaría ha habilitado especialmente para tal efecto.

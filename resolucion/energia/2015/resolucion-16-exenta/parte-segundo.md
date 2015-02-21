@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado expresamente por la presente resolución, seguirán vigentes todas y cada una de las estipulaciones de la resolución exenta Nº 106, de 31 de diciembre de 2014, de la Subsecretaría de Energía.
