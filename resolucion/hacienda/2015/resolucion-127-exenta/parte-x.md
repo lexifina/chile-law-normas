@@ -1,0 +1,1 @@
+La pertinencia de la utilización del Dólar de Estados Unidos de América y del Euro como monedas extranjeras en la realización de las operaciones de declaración y pago de impuestos, tratándose de la aplicación del artículo vigésimocuarto transitorio de la ley Nº 20.780.
