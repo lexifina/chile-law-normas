@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese la presente resolución en el Diario Oficial, conforme a lo dispuesto en el Reglamento del Panel de Expertos y cuéntese, desde la fecha de la citada publicación, el plazo de diez días hábiles para que las empresas obligadas a contribuir al financiamiento del Panel, enteren el pago correspondiente en la forma que se señala en la presente resolución.
