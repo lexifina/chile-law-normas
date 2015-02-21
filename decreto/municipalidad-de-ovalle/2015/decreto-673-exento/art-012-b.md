@@ -1,0 +1,1 @@
+Artículo 12º B: Cuando para la instalación de apoyos sea necesaria la instalación de tirantes, postes mozos y similares, tal hecho deberá ser debidamente informado a la Dirección de Obras Municipales, por escrito, en forma previa a su instalación.
