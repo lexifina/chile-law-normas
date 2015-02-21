@@ -1,0 +1,1 @@
+Artículo 10º A: Será deber de las empresas de distribución de energía eléctrica, de telecomunicaciones, de televisión por cable y otros, mantener sus instalaciones en buen estado en condiciones de evitar peligro para las personas y las cosas, de acuerdo a las disposiciones legales y reglamentarias vigentes.
