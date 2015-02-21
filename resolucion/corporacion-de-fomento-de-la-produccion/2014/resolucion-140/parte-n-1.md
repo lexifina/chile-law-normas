@@ -1,0 +1,1 @@
+1º Ejecútanse los Acuerdos de Consejo Nº 2.836, de 17 de septiembre de 2014 y Nº 2.860, de 29 de enero de 2015, mediante los cuales se autorizó la creación del "Programa de Cobertura a Créditos para Inversión - Pro Inversión".
