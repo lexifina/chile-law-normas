@@ -1,0 +1,9 @@
+EJECUTA ACUERDOS DE CONSEJO Nº 2.836, DE 2014 Y N° 2.860, DE 2015, Y APRUEBA TEXTO DE REGLAMENTO DEL "PROGRAMA DE COBERTURA A CRÉDITOS PARA INVERSIÓN - PRO INVERSIÓN"
+Núm. 140.- Santiago, 30 de diciembre de 2014.- Visto:
+1. Mediante Acuerdo de Consejo Nº 2.836, de 2014, se aprobó la creación del "Programa de Cobertura a Créditos para Inversión - Pro Inversión".
+2. Que, por Acuerdo de Consejo Nº 2.860, de 2015, se modificó el Acuerdo de Consejo Nº 2.836, de 2014.
+3. Por medio de este instrumento de Cobertura o Subsidio Contingente, la Corporación apoyará a los intermediarios financieros que hayan otorgado financiamientos de largo plazo destinados a la inversión, ante el incumplimiento de pago del deudor, junto con otorgar un estímulo a la materialización de proyectos de inversión de largo plazo para empresas con ventas de hasta UF 600.000.-
+4. Que, en virtud de lo dispuesto en el numeral décimo cuarto del Acuerdo de Consejo Nº 2.836, de 2014, se dictará por el presente acto el texto del Reglamento del "Programa de Cobertura a Créditos para Inversión - Pro Inversión".
+5. Lo dispuesto en el artículo 3º de la ley Nº 19.880, que "Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado", en el sentido de que los acuerdos de los órganos administrativos pluripersonales se llevan a efecto por medio de resoluciones de la autoridad ejecutiva y correspondiente.
+6. Lo dispuesto en la ley Nº 6.640; en el decreto supremo del Ministerio de Economía Nº 360, de 1945 y sus modificaciones, que fija el Reglamento General de la Corporación; en el decreto supremo Nº 793, de 2004, del Ministerio de Hacienda, y sus modificaciones; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
