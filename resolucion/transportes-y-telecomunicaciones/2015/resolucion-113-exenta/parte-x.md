@@ -1,0 +1,1 @@
+Extiéndase autorización de cierre parcial de vías señaladas en la resolución exenta Nº 457 con fecha 08.08.2014 , concedida por la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, hasta el 31 de mayo de 2015, manteniéndose los términos y exigencias establecidos en esa autorización y publicándose a costa del solicitante.
