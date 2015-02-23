@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Medidas, Decisiones y Resoluciones adoptadas en la XXXVI Reunión Consultiva del Tratado Antártico, celebrada entre el 20 y el 29 de mayo de 2013, en Bruselas, Bélgica; cúmplanse y publíquense en la forma establecida en la Ley Nº18.158.
