@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Complementario al Acuerdo Bilateral de Cooperación y Asistencia Mutua en Materias Aduaneras entre los Gobiernos de la República de Chile y la República del Perú, suscrito entre las mismas Partes, en Tacna, el 12 de agosto de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
