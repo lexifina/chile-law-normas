@@ -1,0 +1,9 @@
+PROMULGA EL PROTOCOLO COMPLEMENTARIO AL ACUERDO BILATERAL DE COOPERACIÓN Y ASISTENCIA MUTUA EN MATERIAS ADUANERAS ENTRE LOS GOBIERNOS DE LA REPÚBLICA DE CHILE Y LA REPÚBLICA DEL PERÚ
+Núm. 255.- Santiago, 5 de noviembre de 2014.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimientos que regulan la celebración de Acuerdos de Alcance Parcial en las que no participa la totalidad de los miembros del Tratado de Montevideo de 1980.
+Que con fecha 12 de agosto de 2010, se suscribió en Tacna, el Protocolo Complementario al Acuerdo Bilateral de Cooperación y Asistencia Mutua en Materias Aduaneras entre los Gobiernos de la República de Chile y la República del Perú.
+Que dicho Protocolo Complementario fue adoptado en el marco del Acuerdo de Complementación Económica para la Conformación de una Zona de Libre Comercio, suscrito el 22 de junio de 1998, publicado en el Diario Oficial de 21 de julio de 1998 ; y del Acuerdo Bilateral de Cooperación y Asistencia Mutua en Materias Aduaneras, suscrito en Lima el 17 de diciembre de 2003, publicado en el Diario Oficial de 19 de mayo de 2005 , ambos entre las mismas Partes.
+Que se dió cumplimiento a lo dispuesto en el Artículo 4 del referido Protocolo Complementario y, en consecuencia, este entró en vigor internacional el 4 de agosto de 2014.
+Decreto:
