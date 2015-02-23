@@ -1,1 +1,1 @@
-1.- Prorróguese el plazo de vigencia de la resolución exenta Nº 252 de fecha 20 de mayo de 2014, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos , hasta el día 28 de febrero de 2015 inclusive.
+1.- Prorróguese el plazo de vigencia de la resolución exenta Nº 252 de fecha 20 de mayo de 2014, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, hasta el día 28 de febrero de 2015 inclusive.
