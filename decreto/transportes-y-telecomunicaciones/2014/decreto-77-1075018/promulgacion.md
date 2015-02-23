@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese, y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- Cristian Bowen Garfias, Ministro de Transportes y Telecomunicaciones (S).- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Raúl Lazcano Moyano, Jefe División Política Regulatoria y Estudios.
