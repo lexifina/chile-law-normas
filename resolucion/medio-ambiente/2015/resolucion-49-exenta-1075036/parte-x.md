@@ -1,0 +1,2 @@
+1. Invalidar la resolución exenta Nº 120, de 20 de febrero de 2014, de la Subsecretaría del Medio Ambiente, que Aprueba la Cartografía correspondiente al Santuario de la Naturaleza ubicado en la zona húmeda de los alrededores de la ciudad de Valdivia, actual Región de Los Ríos, que incluye el lecho, islas y zonas de inundación del Río Cruces y Chorocomayo.
+2. Publíquese la presente resolución en el Diario Oficial.
