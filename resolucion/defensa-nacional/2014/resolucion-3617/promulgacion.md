@@ -1,0 +1,1 @@
+Santiago, 16 de enero de 2015.- Por orden del Subsecretario para las Fuerzas Armadas, Camilo Mirosevic Verdugo, Abogado, Jefe División Jurídica.
