@@ -1,0 +1,1 @@
+2º Déjanse sin efecto la resolución (E) Nº 1.495, de fecha 16 de agosto de 2011 de Corfo, que "Aprueba Norma General de Participación Ciudadana de la Corporación de Fomento de la Producción"; y la resolución (E) Nº 1.542, de 2012, de Corfo , que modifica la resolución anterior.
