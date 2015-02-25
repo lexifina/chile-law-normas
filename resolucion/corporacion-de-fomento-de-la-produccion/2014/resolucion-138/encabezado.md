@@ -1,0 +1,7 @@
+EJECUTA ACUERDO Nº169 DEL COMITÉ DE CAPITAL DE RIESGO ADOPTADO EN SESIÓN Nº9, DE FECHA 22 DE DICIEMBRE DE 2014, QUE APRUEBA PROGRAMA DE FINANCIAMIENTO A FONDOS DE INVERSIÓN DE CAPITAL DE RIESGO PARA ETAPAS TEMPRANAS TECNOLÓGICAS - FONDO ETAPAS TEMPRANAS TECNOLÓGICAS
+Núm. 138.- Santiago, 30 de diciembre de 2014.- Visto:
+1. El Acuerdo de Consejo Nº2831, de 2014, puesto en ejecución por la resolución (A) Nº68, de 2014, que fija el nuevo texto refundido del reglamento del "Comité de Capital de Riesgo de la Corporación de Fomento de la Producción".
+2. El Acuerdo Nº169, de 2014, adoptado por el Comité de Capital de Riesgo el 22 de diciembre de 2014, que aprueba Programa de Financiamiento a Fondos de Inversión de Capital de Riesgo para Etapas Tempranas Tecnológicas - Fondos Etapas Tempranas Tecnológicas.
+3. Lo dispuesto en la ley Nº19.880, cuyo artículo 3º inciso séptimo establece que los acuerdos de los órganos pluripersonales se llevarán a efecto por medio de una resolución de la autoridad ejecutiva de la entidad correspondiente.
+4. Las facultades señaladas en el literal e) del numeral 4º y el literal a) del numeral 6º de la mencionada resolución (A) Nº68, de 2014, del Vicepresidente Ejecutivo de la Corporación para dictar la normativa reglamentaria de los programas de fomento de la industria de capital de riesgo que desarrolle la Corporación y para ejecutar los acuerdos allí indicados, así como lo señalado en la resolución Nº1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
