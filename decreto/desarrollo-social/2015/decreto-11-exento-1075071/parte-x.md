@@ -1,0 +1,2 @@
+Compleméntese el decreto exento Nº 30, de fecha 2 de abril de 2014, del Ministerio de Desarrollo Social que establece el orden de subrogancia para el cargo de Subsecretario de Servicios Sociales del Ministerio de Desarrollo Social, en el sentido de agregar un cuarto subrogante:
+Gabriel Monsalve León, RUN Nº 8.786.150-3, Jefe de División de Administración y Finanzas, Grado 2 EUS, Planta Directivos, perteneciente a la Subsecretaría de Evaluación Social.
