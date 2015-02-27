@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de excluir en la misma la localidad de Nueva Imperial, IX Región, en la modalidad de frecuencia modulada, y Mostazal, VI Región, en la modalidad de radiodifusión comunitaria ciudadana, las que en consecuencia estarán disponibles en el concurso del Primer Cuatrimestre de 2015.
