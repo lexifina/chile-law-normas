@@ -1,0 +1,7 @@
+DESIGNA A DON LEONARDO ANDRÉS MORENO NÚÑEZ COMO PRESIDENTE DEL CONSEJO NACIONAL DEL FONDO DE FORTALECIMIENTO DE ORGANIZACIONES DE INTERÉS PÚBLICO
+Num. 93.- Santiago, 26 de diciembre de 2014.- Visto: Lo establecido en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en el artículo 22, inciso quinto de la Ley Nº 20.500 sobre Asociaciones y Participación Ciudadana en la Gestión Pública; en la resolución exenta Nº 272/229, de este Ministerio, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+1. Que el artículo 22, inciso quinto de la ley Nº 20.500 sobre Asociaciones y Participación Ciudadana en la Gestión Pública dispone que el Presidente del Consejo Nacional del Fondo de Fortalecimiento de Organizaciones de Interés Público será nombrado por el Presidente de la República de entre las seis personas elegidas por las organizaciones de interés público.
+2. Que la resolución Nº 272/229 ya citada, proclama a los consejeros titulares y suplentes electos de entre los representantes de las Organizaciones de Interés Público para integrar el Consejo Nacional del Fondo de Fortalecimiento de Organizaciones de Interés Público.
+3. Que, en consecuencia, corresponde efectuar la designación del Presidente del Consejo Nacional ya singularizado, de entre los integrantes de dicho Consejo electos por el voto de las Organizaciones de Interés Público.
+Decreto:
