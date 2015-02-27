@@ -1,0 +1,2 @@
+Anótese y publíquese.- Por orden de la Presidenta de La República, Alejandro Micco Aguayo, Ministro de Hacienda Subrogante.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Andrea Palma Roco,Jefa de Gabinete Ministro de Hacienda.
