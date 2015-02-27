@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Fuerza Solidaria", en formación.
+2.- Requiérase al titular de la Trigésima Sexta Notaría de Santiago, don Sergio Carmona Barrales, para que haga constar la caducidad al margen de las escrituras públicas de constitución y rectificación del partido "Fuerza Solidaria", en formación, otorgadas en esa Notaría con fechas 22 de marzo y 15 de mayo de 2014, respectivamente.
