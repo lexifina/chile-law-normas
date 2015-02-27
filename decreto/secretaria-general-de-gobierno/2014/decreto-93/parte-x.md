@@ -1,0 +1,2 @@
+1. Desígnase, a contar de esta fecha, a don Leonardo Andrés Moreno Núñez, Cédula de Identidad número 7.689.070-6, como Presidente del Consejo Nacional del Fondo de Fortalecimiento de Organizaciones de Interés Público, de acuerdo a lo establecido en el inciso quinto del artículo 22 de la ley Nº 20.500.
+2. La persona antes designada deberá, por razones de buen servicio, asumir el cargo inmediatamente, sin esperar la total tramitación del presente decreto.
