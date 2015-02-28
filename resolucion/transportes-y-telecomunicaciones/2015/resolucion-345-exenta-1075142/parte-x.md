@@ -1,0 +1,10 @@
+1º Autorízase como experiencia de prueba para el eje Av. Santa Rosa - Mac Iver, entre los tramos correspondientes a calles Amazonas y Padre Alonso de Ovalle, por una parte, y Av. Libertador Bernardo O'Higgins (Alameda) y Av. Cardenal José María, por la otra, en la comuna de Santiago, Región Metropolitana, la utilización de las siguientes señales verticales de tránsito, tanto reglamentarias como informativas:
+Señal A Señal B
+Las señales reglamentarias A y B se dispondrán en el eje Av. Santa Rosa - Mac Iver en los tramos ya indicados. La señal A dará cuenta de la existencia, dentro de la vía exclusiva, de una o más pistas de uso exclusivo para buses, en el costado derecho de la vía, quedando las restantes pistas para el uso exclusivo del resto de los móviles autorizados para hacerlo, incluidos los taxis y los propios buses.
+La señal reglamentaria de prohibición "B" permite reforzar la señalización anterior, en el sentido de prohibir la circulación de taxis por las pistas demarcadas para uso exclusivo de buses.
+Señal C
+La señal informativa (C) se instalará en el inicio de las intersecciones, tanto de Av. Santa Rosa como de Mac Iver, con mayor flujo vehicular, conteniendo en su leyenda "Santa Rosa" o "Mac-Iver", según sea el lugar de su instalación.
+Señal D1 Señal D2
+Las señales informativas D1 y D2 se instalarán en vías transversales del eje Av. Santa Rosa - Mac Iver, en los tramos señalados, conteniendo en su leyenda "Santa Rosa" o "Mac-Iver", según sea el lugar de su instalación.
+2º La señalética que por este acto se autoriza podrá ser instalada sólo una vez que la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana dicte el acto administrativo que corresponda, a fin de autorizar una pista exclusiva de buses en los tramos antes referidos.
+3º Dentro de un plazo no superior a 6 meses contados desde la fecha de recepción de las obras de señalización, el Directorio de Transporte Público Metropolitano informará a la Subsecretaría de Transportes de los resultados y conclusiones de la experiencia de prueba autorizada mediante la presente resolución.
