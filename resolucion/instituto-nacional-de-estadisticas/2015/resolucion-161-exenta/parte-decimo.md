@@ -1,0 +1,3 @@
+Artículo décimo: Los consejos de la sociedad civil son un mecanismo de participación ciudadana cuyos integrantes representan a organizaciones de la sociedad civil relacionados al quehacer de la institución.
+Su función es manifestar su opinión a la máxima autoridad de cada Ministerio o Servicio Público en los procesos de toma de decisiones en políticas públicas.
+Los consejos de la sociedad civil son de carácter consultivo (no vinculantes), autónomos y están conformados por representantes de la sociedad civil cuya labor esté relacionada con los temas de competencia del órgano de la administración pública. Además es necesario que su composición tenga presente los criterios de: diversidad, pluralidad y representatividad.

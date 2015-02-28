@@ -1,0 +1,2 @@
+Artículo octavo: Las opiniones serán recibidas por un Encargado del Servicio de Participación Ciudadana, quien a su vez las redirigirá a los responsables del proyecto o programa consultado.
+El plazo de consulta será de 15 días hábiles y el anuncio de la consulta que se va a abrir para discusión deberá ser publicado en el sitio web institucional www.ine.cl, con a lo menos 7 días hábiles de anticipación.
