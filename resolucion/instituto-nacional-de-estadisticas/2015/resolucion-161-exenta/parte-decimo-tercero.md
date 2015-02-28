@@ -1,0 +1,2 @@
+Artículo décimo tercero: El Subdepartamento de Información Ciudadana del Instituto Nacional de Estadísticas, tendrá dentro de sus funciones disponer las medidas administrativas necesarias para asegurar la efectividad de los mecanismos de Participación Ciudadana en la gestión pública.
+Los recursos necesarios para el cumplimiento de la presente resolución, se consultarán en el presupuesto anual del INE.
