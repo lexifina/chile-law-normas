@@ -1,0 +1,1 @@
+Artículo primero: La presente Norma General de Participación Ciudadana en la Gestión Pública del Instituto Nacional de Estadísticas, establece la forma, procedimiento y mecanismos en que las personas y organizaciones pueden participar en las políticas, planes, programas y acciones propias de su ámbito de competencia.
