@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que represente la aplicación de la presente ley durante el primer año de su entrada en vigencia, se financiará con cargo a los recursos de los programas presupuestarios de Gastos de Funcionamiento de los gobiernos regionales y, en lo que faltare, con cargo a la partida presupuestaria Tesoro Público.".
