@@ -449,7 +449,6 @@ La facturación del consumo de agua potable correspondiente a pilones de cargo m
 La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1.1 de este decreto, en la forma que considera el artículo 108° del DS MOP N°1.199/04 o, en su defecto, el artículo 55° del Reglamento, según sea el caso, considerando las instrucciones de la Superintendencia de Servicios Sanitarios.
 6. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente).
-VER DIARIO OFICIAL DE 04.03.2010, PÁGINA 14.
 7. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL N° 70/88.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
@@ -460,5 +459,5 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias aplicables a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de marzo del año 2010, las que tendrán una vigencia de cinco años, con la salvedad de los sectores Plazuela Los Toros y otros sectores de La Florida y Puente Alto, pertenecientes al Grupo 1, en que dichas fórmulas se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 15 de abril del año 2012.
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjanse sin efecto los siguientes Decretos del Ministerio de Economía, Fomento y Reconstrucción:
-- Decretos Nos. 100/05 y 7/08 , a partir del 01 de marzo del año 2010;
-- Decretos Nos. 162 y 311 , ambos de 2001, a partir del 15 de abril del año 2012.
+- Decretos Nos. 100/05 y 7/08, a partir del 01 de marzo del año 2010;
+- Decretos Nos. 162 y 311, ambos de 2001, a partir del 15 de abril del año 2012.
