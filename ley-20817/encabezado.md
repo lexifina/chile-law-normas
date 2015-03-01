@@ -1,0 +1,4 @@
+LEY Nº 20.817
+MODIFICA LA LEY Nº 19.175, ORGÁNICA CONSTITUCIONAL SOBRE GOBIERNO Y ADMINISTRACIÓN REGIONAL, FORTALECIENDO LOS CONSEJOS REGIONALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
