@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1, del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 30 de enero de 2015.- Rodrigo Peñailillo Briceño, Vicepresidente de la República.- Ximena Rincón González, Ministra del Interior y Seguridad Pública(S).- Y Ministra Secretaria General de la Presidencia.- Alberto Arenas De Mesa, Ministro de Hacienda.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente.- Mario Ossandón Cañas, Subsecretario del Interior (S).
