@@ -1,0 +1,4 @@
+1º Ejecutase el Acuerdo de Consejo Nº 2.854, de 2014, que "Delega Facultades a Comités de Corfo y Directores Ejecutivos de éstos, en Materias que Indica".
+2º Delégase en los Comités de la Corporación de Fomento de la Producción y sus Directores Ejecutivos, la facultad de supervisar y administrar Programas Estratégicos de la Gerencia de Desarrollo Competitivo, aprobados por los órganos competentes.
+3º Facúltase al Comité de Asignación de Fondos - CAF para determinar el Comité de la Corporación que, dentro del objeto que le ha sido encomendado a cada uno de ellos, supervisará y administrará directamente los Programas Estratégicos aprobados por los órganos facultados para ello.
+4º Para los efectos de las facultades establecidas en el numeral anterior, los Directores Ejecutivos de dichos Comités podrán celebrar los contratos y convenios y dictar los actos administrativos que resulten necesarios para la correcta ejecución de las funciones encomendadas.
