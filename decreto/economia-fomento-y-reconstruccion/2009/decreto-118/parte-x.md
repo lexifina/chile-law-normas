@@ -59,13 +59,13 @@ VER DIARIO OFICIAL DE 26.05.2009, PÁGINA 14.
 Valores por Tipo de análisis:
 VER DIARIO OFICIAL DE 26.05.2009, PÁGINA 14.
 La definición de los grupos es la siguiente:
-• Grupo 1: PH y temperatura.
-• Grupo 2: sólidos suspendidos y sólidos disueltos.
-• Grupo 3: DBO5, aceites y grasas, Cn y B.
-• Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
-• Grupo 5: PE.
-• Grupo 6: As y Hg.
-• Grupo 7: HC.
+. Grupo 1: PH y temperatura.
+. Grupo 2: sólidos suspendidos y sólidos disueltos.
+. Grupo 3: DBO5, aceites y grasas, Cn y B.
+. Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
+. Grupo 5: PE.
+. Grupo 6: As y Hg.
+. Grupo 7: HC.
 3.1.2. Valor por costos administrativos
 VER DIARIO OFICIAL DE 26.05.2009, PÁGINA 14.
 La identificación de las industrias a controlar en cada uno de estos subgrupos se realizará de acuerdo a las tablas Nº5 (Parámetros según actividad económica) y Nº6 (Descripción de actividades según código CIIU) del punto Nº6.2 de la NCh 609/98. En el caso de que alguna de las industrias presente más de un tipo de contaminación o parámetros, la frecuencia de muestreo corresponderá al tipo mayor que se seleccione medir.
