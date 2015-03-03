@@ -1,0 +1,2 @@
+Artículo segundo: Modificase el decreto supremo Nº1.142, de 1980 , modificado por el decreto supremo Nº61, de 1982, ambos del Ministerio del Interior, en el siguiente sentido:
+Establécese que el adelanto de la hora oficial de Chile Insular Occidental dispuesto en el decreto supremo Nº1 142, de 1980, modificado por el decreto supremo Nº61, de 1982, ambos del Ministerio del Interior, se extenderá hasta las 24 horas del sábado 25 de marzo de 2017.
