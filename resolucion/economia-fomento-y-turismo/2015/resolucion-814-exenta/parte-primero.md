@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el Virus de la Anemia Infecciosa del Salmón (ISAv) el área que comprende un halo de 5 millas náuticas en torno al vértice A del Centro Las Mentas 2, inscrito en el Registro Nacional de Acuicultura con el Número 110260, y el resto del área comprendida en la ACS Nº 25 A.
