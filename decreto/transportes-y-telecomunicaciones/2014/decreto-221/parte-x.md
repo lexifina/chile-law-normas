@@ -1,0 +1,2 @@
+1.- Desígnase a contar de la fecha del presente decreto, como miembro de la Junta de Aeronáutica Civil a don Carlos Melo Riquelme, Rut 14.144.265-1, Coordinador de Planificación y Desarrollo de la Subsecretaría de Transportes.
+2.- Déjase sin efecto la designación de doña María Cecilia Godoy Cruz como miembro de la Junta de Aeronáutica Civil, contenida en el decreto supremo Nº 154, de 2013, del Ministerio de Transportes y Telecomunicaciones .
