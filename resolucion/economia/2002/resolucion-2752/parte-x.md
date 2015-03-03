@@ -1,1 +1,0 @@
-Por resolución Nº 2.752, de 28 de noviembre de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200104058 presentada por SALMONES CALETA BAY S.A., para un centro de cultivo ubicado en sector sur de Punta Blanca, isla Guar, X Región.
