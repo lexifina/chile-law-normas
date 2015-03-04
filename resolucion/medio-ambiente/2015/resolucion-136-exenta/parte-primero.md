@@ -1,0 +1,1 @@
+Primero. Apruébese el documento técnico "Protocolo de Análisis y Ensayo de producto eléctrico para la determinación del cumplimiento de protección de la contaminación lumínica DS Nº 43 de 2012 MMA", cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma.
