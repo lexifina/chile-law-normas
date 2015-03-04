@@ -1,0 +1,1 @@
+Cuarto. Sométase a consulta pública la presente resolución y el protocolo que se aprueba por su intermedio, mediante publicación en el portal de participación ciudadana de la Superintendencia del Medio Ambiente, por un periodo de 60 días corridos, contados a partir de su publicación en Diario Oficial.

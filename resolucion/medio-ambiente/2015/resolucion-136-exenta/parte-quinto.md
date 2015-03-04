@@ -1,0 +1,1 @@
+Quinto. Remítase copia del presente protocolo al Ministerio de Economía, Fomento y Reconstrucción y a la Dirección General de Relaciones Económicas Internacionales, del Ministerio de Relaciones Exteriores.
