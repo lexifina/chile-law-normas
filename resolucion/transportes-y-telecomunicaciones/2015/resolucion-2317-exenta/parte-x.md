@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de incluir en la localidad de Valparaíso, V Región, en la modalidad de amplitud modulada, la que en consecuencia no estará disponible en el concurso del primer cuatrimestre de 2015.
