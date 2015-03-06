@@ -1,1 +1,0 @@
-Artículo transitorio. Las tareas señaladas en las letras b) y d) del artículo 4º serán desempeñadas a partir de la fecha señalada al efecto en el manual de procedimiento interno de la Tesorería General de la República.
