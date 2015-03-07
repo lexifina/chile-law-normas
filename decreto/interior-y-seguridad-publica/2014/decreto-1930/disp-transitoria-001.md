@@ -1,0 +1,1 @@
+Artículo único transitorio. La letra a) del Nº 12 del artículo primero, entrará en vigencia el mismo día que la resolución del Subsecretario del Interior que disponga los medios para el pago de multa.
