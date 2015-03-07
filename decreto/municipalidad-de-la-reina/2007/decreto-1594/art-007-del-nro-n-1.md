@@ -1,1 +1,0 @@
-Artículo 7º: El titular de la autorización para la instalación de antenas, parábolas o torres, deberá conservar la instalación de los equipos en buen estado de seguridad, salubridad, y ornato público, por razones de seguridad a la comunidad.
