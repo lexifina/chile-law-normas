@@ -1,2 +1,0 @@
-Artículo 3º: En el caso del uso de suelo espacio público(1) sólo se podrán localizar las antenas tradicionales, parabólicas o de cualquier tipo, torres y elementos para el servicio de radio, televisión, telefonía celular o personal y cualquier tipo de señales electromagnéticas, donde lo autorice la respectiva Municipalidad.
-(1)Artículo 2.1.30. O.G.U. y C. El tipo de uso Espacio Público se refiere al sistema vial, a las plazas y áreas verdes públicas, en su calidad de bienes nacionales de uso público.
