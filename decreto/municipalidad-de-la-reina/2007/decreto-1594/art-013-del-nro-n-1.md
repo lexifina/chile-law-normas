@@ -1,1 +1,0 @@
-Artículo 13º: La infracción o infracciones a la presente ordenanza serán de conocimiento del respectivo Juzgado de Policía Local y sancionadas con una multa de 5 UTM por infracción, sin perjuicio de otras medidas que fueren procedentes.
