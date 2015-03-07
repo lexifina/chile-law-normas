@@ -1,1 +1,0 @@
-Artículo 1º: La presente ordenanza regula la instalación de antenas tradicionales, parabólicas o de cualquier tipo, torres y elementos para el servicio de radio, televisión, telefonía celular o personal y cualquier tipo de señales electromagnéticas, en la comuna de La Reina.

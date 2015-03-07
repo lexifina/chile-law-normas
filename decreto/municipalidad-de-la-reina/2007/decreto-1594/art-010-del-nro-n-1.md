@@ -1,1 +1,0 @@
-Artículo 10º: Todas aquellas obras que no cumplan los requisitos señalados en la presente ordenanza, la Ley General de Urbanismo y Construcción y su Ordenanza, serán paralizadas, hasta que se ajusten a la normativa vigente, sin perjuicio de lo dispuesto en el artículo siguiente. Lo anterior, será fiscalizado por la Dirección de Obras Municipales.
