@@ -1,6 +1,0 @@
-Artículo 2º: Para la aplicación de la presente ordenanza se entenderá por:
-a) "Antenas": El conjunto de elementos utilizados para emitir o recibir señales de radio, televisión, telefonía celular o personal y cualquier otra señal de similares características.
-b) "Parábola": Aquel conjunto de elementos cuya forma consiste en una curva abierta simétrica respecto a un eje, con un solo foco y que resulta de cortar un cono circular recto por un plano paralelo a una generatriz que encuentra todos los otros en una sola hoja y que para estos efectos emite o recibe ondas satelitales.
-c) "Torre": En general toda edificación más alta que su superficie de apoyo y que se constituya en una estructura soportante.
-d) "Contenedor": El espacio cerrado acondicionado para la instalación de los equipos vinculados funcionalmente a las antenas y/o parábolas.
-e) "Estación de Telefonía Celular": Aquellas instalaciones o conjunto de instalaciones debidamente autorizadas por los organismos estatales pertinentes, para emitir o recibir señales de este servicio y para operar equipos necesarios dentro de un recinto especialmente construido o acondicionado para este fin, el que deberá contar con un permiso otorgado por la Dirección de Obras Municipales.
