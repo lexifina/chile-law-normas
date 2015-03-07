@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RODRIGO PEÑAILILLO BRICEÑO, Vicepresidente de la República.- Ximena Rincón González, Ministra del Interior y Seguridad Pública (S).
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mario Ossandón Cañas, Subsecretario del Interior (S).
