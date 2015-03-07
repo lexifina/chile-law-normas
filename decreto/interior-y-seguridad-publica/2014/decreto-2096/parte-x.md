@@ -1,0 +1,1 @@
+Acéptese, a contar de esta fecha, la renuncia presentada a su cargo de Ministro de Estado presentada por doña Helia Águeda Molina Milman (cédula nacional de identidad Nº 6.025.149-5), en el Ministerio de Salud.
