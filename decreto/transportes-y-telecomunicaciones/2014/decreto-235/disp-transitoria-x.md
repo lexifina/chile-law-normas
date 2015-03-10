@@ -1,0 +1,1 @@
+Artículo transitorio: No obstante lo dispuesto en el inciso segundo del artículo 1º bis, durante los primeros 6 meses contados desde la entrada en vigencia del presente decreto supremo, podrán someterse a la adaptación para el uso de GNC o GLP los vehículos destinados al servicio de taxi cuyo año anotado en el Registro de Vehículos Motorizados sea el 2007.
