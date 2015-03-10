@@ -1,0 +1,2 @@
+Artículo único: Reemplázase el inciso segundo del artículo 1º bis del decreto supremo Nº 55, de 1998, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes, por el siguiente:
+"Autorízase, además, la adaptación para el uso de GNC o GLP de vehículos livianos comerciales y medianos de dos y hasta cinco años de antigüedad, y aquellos destinados al servicio de taxi, de más de dos y hasta siete años. Dichos vehículos, una vez adaptados, deberán certificarse en las Plantas de Revisión Técnica, de conformidad a lo señalado en el inciso anterior.".
