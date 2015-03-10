@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 19 de enero de 2015, a don Raúl Bodvar Jesús Montoya Olivares, cédula nacional de identidad Nº 13.213.618-1, Ingeniero de Ejecución en Prevención de Riesgos, como Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota, grado 4º E.U.S., de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Arica.
+2.- Don Raúl Bodvar Jesús Montoya Olivares, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
