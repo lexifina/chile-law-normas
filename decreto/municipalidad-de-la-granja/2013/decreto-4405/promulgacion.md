@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a la Secretaría Ministerial de Vivienda y Urbanismo y a los departamentos municipales respectivos.- Publíquese, anótese, comuníquese y archívese.- Marcelo Ortiz Aravena, Alcalde (S).- César Rojas Ríos, Secretario Municipal (S).
