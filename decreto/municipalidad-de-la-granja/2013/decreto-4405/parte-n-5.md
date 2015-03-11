@@ -1,0 +1,1 @@
+5) Archívese los originales de la Enmienda Nº 1 al Plan Regulador Comunal de La Granja con todos sus antecedentes, en el municipio; una copia oficial en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Regional de ese mismo ministerio;
