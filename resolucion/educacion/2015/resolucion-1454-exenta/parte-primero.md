@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 12 de enero de 2015, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio de Profesores de Chile A.G., la Sra. Ligia Mariane Gallegos Ríos, cédula nacional de identidad Nº 8.999.263-K.
