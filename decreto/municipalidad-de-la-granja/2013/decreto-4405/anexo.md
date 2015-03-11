@@ -1,0 +1,4 @@
+ACUERDO Nº 99
+La Secretaria Municipal que suscribe, certifica que en la Sesión Ordinaria Nº 24, verificada el 31 de julio de 2013, presidida en Ausencia del Sr. Alcalde don Felipe Delpin Aguilar, por el Concejal don Cristian Carmona Macaya, con la asistencia de los concejales; don Juan Valdés Valdés; don German Pino Maturana; doña Sil Vana Poblete Romero; don Rodrigo Quezada Arriagada; doña Berta Venegas Maldonado; y don Patricio Oyarce Bravo el Honorable Concejo Municipal, por la unanimidad de sus integrantes presentes en dicha sesión, acordaron Aprobar el Cumplimiento del Procedimiento de Aprobación de la Enmienda Nº 1 Al Plan Regulador de la comuna de La Granja, en lo que se refiere a la Dotación Mínima de Estacionamientos.
+El Acuerdo correspondiente lleva el Nº 99 y fue tomado en Sesión Ordinaria N' 24 de fecha 31 de julio de 2013.-
+Olga Álvarez Leiva, Secretario Municipal.
