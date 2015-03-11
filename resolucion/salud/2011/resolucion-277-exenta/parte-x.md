@@ -129,20 +129,20 @@ n) "Recién Nacido, Lactante, Niño": Se considerará
 como recién nacido (R.N.) hasta los 28 días de
 vida, Lactante al menor de 2 años y Niño al
 menor de 15 años.
-ñ) "Orden de atención o Bono" (BAS): Las órdenes
-de atención o bonos, son documentos nominados
-con nombre y RUT del beneficiario y del
-prestador, que contiene código de prestaciones
-y valores, que constituyen el único medio de
-pago para las prestaciones que se otorguen a
-través de la modalidad de libre elección, son
-emitidas en sucursal de FONASA o por convenio
-con tercero (entidad delegada o prestador de
-libre elección), mediante soporte de papel o
-digitalmente, y también permiten al Fondo
-requerir al prestador la devolución del dinero
-pagado por ellas, en caso de prestaciones no
-realizadas.
+ñ) Las órdenes de atención o bonos, son documentos
+nominados con nombre y RUT del beneficiario
+y del prestador, que contiene código de
+prestaciones y valores, que constituyen el
+único medio de pago para las prestaciones
+que se otorguen a través de la modalidad de
+libre elección, son emitidas en sucursal de
+Fonasa, sitio web habilitado o por convenio
+con tercero (entidad delegada o prestador
+de libre elección), mediante soporte de
+papel o digitalmente, y también permiten
+al Fondo requerir al prestador la devolución
+del dinero pagado por ellas, en caso de
+prestaciones no realizadas
 o) "Programa de Atención de Salud": Es un documento
 emitido y valorizado por el Fondo Nacional de
 Salud o por un tercero en convenio (entidad
@@ -180,21 +180,16 @@ el Fondo con sus prestadores como por ejemplo,
 cambiando razón social, pero manteniendo a
 similares socios, profesionales y/o
 responsables del convenio.
-c) Los profesionales, establecimientos y entidades
-asistenciales inscritos quedan obligados, por
-la sola inscripción, a aceptar como máxima
-retribución por sus servicios, los valores
-del arancel correspondiente al respectivo
-grupo, salvo que, para determinadas
-prestaciones, el Ministerio de Salud,
-mediante decreto supremo, autorice, respecto
-de ellas, una retribución mayor a la del
-arancel. A contar de la vigencia de las
-presentes Normas, toda solicitud de convenio de
-inscripción en la Modalidad Libre Elección,
-de profesionales y entidades se aprobará bajo
-régimen de emisión electrónica de Bonos, de
-acuerdo a las instrucciones que imparta el Fondo.
+c) Los profesionales, establecimientos y
+entidades asistenciales inscritos
+quedan obligados, por la sola inscripción,
+a aceptar como máxima retribución por
+sus servicios, los valores del arancel
+correspondiente al respectivo grupo,
+salvo que, para determinadas prestaciones,
+el Ministerio de Salud, mediante decreto
+supremo, autorice, respecto de ellas,
+una retribución mayor a la del arancel.
 d) Los prestadores (profesionales y entidades) que
 tengan convenio de inscripción en el rol del
 Fondo, deberán cumplir con las instrucciones
@@ -231,57 +226,45 @@ instalaciones, del prestador, si para la
 reactivación se requerirá la celebración de
 un nuevo convenio de inscripción.
 2.2 Inscripción de Profesionales y Convenios.
-a) Los profesionales al momento de solicitar la
-inscripción en el rol que lleva el Fondo,
-deberán indicar el o los grupos o niveles
-1, 2 o 3, en que efectuarán las prestaciones de
-salud; completarán los formularios dispuestos
-para el efecto y adjuntarán la documentación
-que exija la resolución de convenios dictada
-por el Fondo. En los formularios, se indicará:
-. Nombre completo, RUT y nacionalidad.
+a) Los profesionales al momento de
+solicitar la inscripción en el rol
+que lleva el Fondo, deberán indicar el
+o los grupos o niveles 1, 2 o 3, en
+que efectuarán las prestaciones de
+salud; completarán los formularios
+dispuestos para el efecto y adjuntarán
+la documentación que exija la resolución
+de convenios dictada por el Fondo. En
+los formularios, se indicará:
+Nombre completo, RUT y nacionalidad.
 . Título profesional, fecha de título y
-universidad que lo otorgó. En el caso de los
-títulos profesionales de salud obtenidos en
-el extranjero, éstos deberán estar
-legalizados y cumplir con la normativa
-jurídica vigente en la materia.
-. Nº y fecha de Certificado de Examen Único
-Nacional de conocimientos de Medicina
-Aprobado.
-. Lugar/es de atención tales como consulta,
-centro médico, clínicas, hospitales.
-. Nómina de todas las prestaciones de salud
-que otorgará de acuerdo a su competencia
-profesional, adjuntando para tal efecto la
+universidad que lo otorgó o certificado
+de inscripción en el Registro Nacional
+de Prestadores de Salud que lleva la
+Intendencia de Prestadores de la
+Superintendencia de Salud. En el caso
+de los títulos profesionales de salud
+obtenidos en el extranjero, éstos
+deberán estar legalizados y cumplir
+con la normativa jurídica vigente en
+la materia.
+. Nº y fecha de Certificado de Examen
+Único Nacional de conocimientos de
+Medicina Aprobado, para los médicos
+titulados con posterioridad al 18
+de abril de 2009.
+. Lugar/es de atención tales como
+consulta, centro médico, clínicas,
+hospitales.
+. Nómina de todas las prestaciones
+de salud que otorgará de acuerdo a
+su competencia profesional,
+adjuntando para tal efecto la
 correspondiente documentación.
-. Equipamiento, instalaciones, autorización
-sanitaria, según corresponda.
-Los médicos cirujanos, para otorgar
-las prestaciones de salud a los
-beneficiarios del régimen que regula el
-Libro II del DFL Nº1/2005 del Ministerio de
-Salud, en la modalidad de libre elección,
-deberán haber obtenido, de conformidad a lo
-que establezca el reglamento, a lo menos,
-la puntuación mínima en el examen,
-de lo que deberá dejarse constancia en el
-respectivo convenio.
-En conformidad a lo establecido en el Art. 1º
-transitorio de la ley 20.261, que regula el
-examen único nacional de conocimientos de
-medicina, corresponde a los profesionales
-médicos titulados a partir de la fecha de
-vigencia de la ley, es decir, a contar del
-19.04.2009.
-Los formularios se presentarán debidamente
-firmados por el profesional.
-Durante la vigencia del convenio suscrito
-con el Fondo, los profesionales deben
-mantener actualizada dicha información,
-comunicando por escrito y en el plazo de
-30 días las modificaciones efectuadas y
-las nóminas a actualizar.
+. Equipamiento, instalaciones,
+autorización sanitaria, según
+corresponda.
+Los formularios se presentarán debidamente firmados por el profesional. Durante la vigencia del convenio suscrito con el Fondo, los profesionales deben mantener actualizada dicha información, comunicando por escrito y en el plazo de 30 días desde su ocurrencia las modificaciones efectuadas y las nóminas a actualizar.
 b) Cuando se trate de profesionales extranjeros, el
 Fondo cursará su solicitud de inscripción
 solamente si acredita visa de permanencia
@@ -404,7 +387,7 @@ Atendida la entrada en vigencia del D.S. Nº15 de 2007, publicado en el D.O. del
 Los beneficiarios de FONASA que eligen atenderse con profesionales o entidades asistenciales inscritas en el rol de la modalidad, deberán adquirir la correspondiente orden o bono para el pago de las atenciones, el que se emite nominativamente al beneficiario y al prestador, y codifica las prestaciones a otorgar.
 INCISO SEGUNDO ELIMINADO.
 Los prestadores para solicitar y/o respaldar atenciones de salud, pueden utilizar medios digitales para agendar las atenciones, mantener fichas médicas, pedir exámenes y/o procedimientos y emitir sus resultados, prescribir tratamientos, detallar cuentas y listas de prestaciones adjuntas a programas, todos estos instrumentos, a los que agregará firma manuscrita o firma digital simple, que asegure autenticidad y responsabilidad del prestador.
-En adelante, las citas de esta normativa en cuanto a órdenes o bonos, programas de atención, prescripciones, fichas médicas, resultados, etc., se entenderán referidos a la forma tradicional o electrónica de respaldo.
+En adelante, las citas de esta normativa en cuanto a órdenes o bonos, programas de atención, prescripciones, fichas médicas, resultados, etc., se entenderán referidos a la forma tradicional, Bono Web Fonasa o electrónica de respaldo.
 3.1 Normas generales de prescripción y llenado de formularios.
 a) El profesional o representante legal de una entidad, que firma un documento, es responsable de su contenido, ya sea para solicitar una prestación, valorizar un programa médico o presentar a cobro las órdenes de atención correspondiente a las prestaciones de salud otorgadas.
 b) El médico tratante u otros profesionales autorizados, que soliciten a un beneficiario, exámenes de laboratorio, imagenología, anatomía patológica, procedimientos diagnósticos o terapéuticos u otras prestaciones, lo harán en formularios propios o del centro asistencial en que se desempeñan, en el que constará, al menos, nombre, dirección, RUT, timbre, fecha y firma del profesional, señalando expresamente el nombre y apellidos del paciente e identificación de las prestaciones requeridas.
@@ -433,10 +416,10 @@ inscrito el anestesiólogo cuando corresponda.
 prestaciones que componen el programa de atención
 de salud.
 3.2 Emisión de órdenes de atención o bonos de atención de salud
-a) Las órdenes o bonos de atención, tienen una vigencia administrativa de 90 días desde su fecha de emisión, para solicitar el beneficiario la devolución cuando no la utilice. Las órdenes emitidas en sistema de venta de bono electrónico en prestadores, tendrán vigencia por un día.
+a) Las órdenes o bonos de atención, emitidos en forma tradicional, Bono Web Fonasa o en sistema de venta de bono electrónico en prestadores, tienen una vigencia administrativa de 30 días desde su fecha de emisión, para su utilización por el beneficiario. A contar del vencimiento de dicho plazo, el afiliado tendrá el plazo de cinco años para solicitar la restitución de lo pagado en el evento de no haber utilizado la orden de atención.
 b) Para recibir las prestaciones de salud de la modalidad, el beneficiario financiará parcialmente el valor de la orden de atención o bono, efectuando el copago que le corresponde según el valor de la prestación en el respectivo Arancel. Bajo ningún respecto el copago de cargo del beneficiario podrá ser asumido o enterado por el prestador a quien se le emite la orden.
 c) Tratándose de órdenes o bonos de atención en soporte de papel, el original será para el prestador y la copia para el beneficiario. No procede emitir ningún documento en su reemplazo, ni podrán impetrarse beneficios o cobros con copias o fotocopias de las mismas. Con todo, el Director Nacional del Fondo o las personas en quienes delegue tal atribución, mediante resolución fundada, podrán autorizar el pago, cuando se acredite fehacientemente que se ha otorgado la prestación, así como autorizar la devolución del dinero, cuando se acredite que ha adquirido la respectiva orden y ésta se ha extraviado.
-Cuando se trate de emisión mediante transacciones electrónicas, el registro digital constituye el original del sistema para el prestador, no emitiéndose una copia para el beneficiario, salvo en los casos en que lo requiera.
+Cuando se trate de emisión mediante transacciones electrónicas o Bono Web Fonasa, el registro digital constituye el original del sistema para el prestador, no emitiéndose una copia para el beneficiario, salvo en los casos en que lo requiera.
 3.3 Emisión de Programa de Atención de Salud (P.A.S.).
 a) Corresponde valorizar y emitir un programa de atención de salud, en los casos siguientes:
 a.1) Cuando se trate de prestaciones de salud otorgadas a un beneficiario en atención abierta o cerrada (hospitalizada), que incluya las prestaciones de salud siguientes:
@@ -549,11 +532,11 @@ i) Sin perjuicio de los máximos financieros establecidos en la presente normati
 a) El profesional o entidad que cobra la prestación, es responsable de los documentos que llevan su firma. La información contenida en estos documentos deberá ser completa y legible, y no tener alteraciones o enmendaduras, pudiendo el Fondo rechazar el pago en caso contrario.
 b) El cobro al Fondo por prestaciones de salud, procede únicamente cuando éstas hayan sido efectuadas.
 c) La cobranza de órdenes o bonos y programas de atención de salud, emitidos en soporte papel, deberán llevar el nombre, cédula de identidad, edad, sexo, dirección, y firma del beneficiario.
-d) Tratándose de transacciones electrónicas, tanto la emisión como el pago de las atenciones, se realizarán en estricto cumplimiento a los diseños incluidos en la plataforma operacional electrónica de FONASA. El prestador será responsable de la correcta ejecución de los procesos, uso y funcionamiento de lectura biométrica de beneficiarios y cajeros, aperturas y cuadraturas de caja, registro y pago de las prestaciones, uso de claves autorizadas. El registro de sistemas, constituye elemento de respaldo para el cobro y pago de prestación efectuada.
+d) Tratándose de transacciones electrónicas, tanto la emisión como el pago de las atenciones, se realizarán en estricto cumplimiento a los diseños incluidos en la plataforma operacional electrónica de Fonasa. El prestador será responsable de la correcta ejecución de los procesos, uso y funcionamiento de lectura biométrica de beneficiarios y cajeros, aperturas y cuadraturas de caja, registro y pago de las prestaciones y el uso de claves autorizadas. El registro de sistemas, constituye elemento de respaldo para el cobro y pago de prestación efectuada. Lo anterior, también aplica en la emisión de Bono Web Fonasa en lo que corresponda. Para los Bonos de Atención de Salud emitidos a través del sitio web, el prestador deberá ejecutar la cobranza a través de este sitio y bajo los parámetros establecidos para generar la correcta liquidación de cobro en esta plataforma. Para las cobranzas de órdenes o bonos de atención de salud emitida mediante transacción electrónica o en el sitio web habilitado, el prestador no deberá enviar el soporte de papel físico del Bono de Atención de Salud debido que el respaldo queda almacenado en los sistemas y constituyen el original.
 e) Cuando las instituciones o entidades al realizar determinadas prestaciones, deban recurrir a profesionales no inscritos para otorgarlas, deberán informar previamente al beneficiario o a quien le represente en su caso, sobre profesionales inscritos, tarifas y alternativas para la atención.
 Asimismo, en la circunstancia anterior, el beneficiario deberá dejar constancia por escrito de su opción. Excepcionalmente, esta renuncia podrá ser presentada por un representante del beneficiario.
 f) El cobro del código 01-01-003 por parte de instituciones que tengan inscrito dicho código, procederá exclusivamente cuando las atenciones hayan sido efectuadas por profesionales que cumplan con los requisitos establecidos en el punto 7.1.5.
-g) El cobro por parte del prestador, debe efectuarse dentro del plazo de 210 días contados desde la fecha de emisión, ya que en caso contrario, el Fondo rechazará su pago.
+g) El cobro por parte del prestador, debe efectuarse dentro del plazo de dos años contados desde la fecha de emisión, ya que en caso contrario, el Fondo rechazará su pago.
 h) Para cobrar prestaciones de laboratorio, imagenología, órtesis y prótesis, prescritas por médico tratante, u otros profesionales autorizados, las respectivas prescripciones debidamente timbradas por el cajero emisor, serán custodiadas por el prestador que cobra las prestaciones señaladas, por un período no inferior a 180 días. De consecuencia, no se exigirá al prestador adjuntar dichos documentos a la cobranza de órdenes tradicionales o electrónicas, sin perjuicio que FONASA, en procesos de fiscalización pueda requerir tales prescripciones.
 i) Los Servicios de Salud cuyos hospitales cuenten con servicios de pensionado para otorgar prestaciones de salud en la modalidad de libre elección, deberán conservar en la historia clínica del paciente, el original del formulario de declaración de elección de la modalidad de atención.
 El formulario, al menos, debe considerar en forma clara los siguientes datos: identificación del beneficiario, nombre completo y R.U.T., Modalidad de Atención por la que se está optando, nombre del profesional que realizará las prestaciones, firma y R.U.T. del aceptante y fecha del documento.
@@ -579,8 +562,8 @@ La realización de una consulta médica por parte de estos especialistas, no per
 El valor de la prestación considera incluido, todo lo señalado en los párrafos segundo y tercero del punto 7.1.1 de estas normas.
 Iguales condiciones de acreditación, inscripción y cobro, serán exigidas para las prestaciones cuya apertura de especialistas, se incorpora en los códigos siguientes:
 7.1.5 "Consulta Médica de Especialidades" (cód. 01-01-003):
-Es la atención profesional otorgada a un paciente, por un médico cirujano que disponiendo de una especialidad médica certificada, según se establece en el punto 7.1.2 anterior, se encuentre inscrito como especialista en la Modalidad de Libre Elección del Fondo Nacional de Salud y que disponga a lo menos de una antigüedad de cinco años de ejercicio de su profesión, contados a partir de la fecha del título de profesión obtenido.
-Asimismo, podrán otorgar la prestación 01-01-003 consulta médica de especialidad, las entidades que cuenten con especialistas acreditados si estos últimos cumplen con la antigüedad exigida de cinco años de ejercicio profesional.
+Es la atención profesional otorgada a un paciente, por un médico cirujano que disponiendo de una especialidad médica certificada, según se establece en el punto 7.1.2 anterior, se encuentre inscrito como especialista en la Modalidad de Libre Elección del Fondo Nacional de Salud.
+Asimismo, podrán otorgar la prestación 01-01-003 consulta médica de especialidad, las entidades que cuenten con especialistas acreditados en su planta profesional.
 Iguales condiciones de acreditación, inscripción y cobro, serán exigidas para las prestaciones cuya apertura de especialistas, se incorpora en los códigos siguientes:
 Tratándose de médicos especialistas, que hayan obtenido el título profesional en el extranjero, se exigirá requisito de antigüedad de cinco años, los que se contarán desde la fecha de título, en caso de profesionales que obtuvieren el reconocimiento automático de aquél, o desde la convalidación, conforme a las convenciones internacionales vigentes.
 La prestación 01-01-003, tendrá un valor único, siendo independiente del nivel en que esté inscrito el profesional y considera incluido en su valor, todo lo señalado en los incisos segundo y tercero del punto 7.1.1 anterior.
@@ -812,6 +795,93 @@ m) La toma de muestra para el examen 03-05-182 se cobrará a través del código
 n) El hemograma (cód. 03-01-045) incluye a lo menos: recuento de leucocitos 03-01-065, eritrocitos 03-01-064, hemoglobina 03-01-038, hematocrito 03-01-036, fórmula leucocitaria, características de elementos figurados, VHS 03-01-086, recuento de plaquetas 03-01-067 y su morfología.
 o) La cinética del fierro (cód. 03-01-030) incluye a lo menos la determinación del fierro sérico 03-01-028 y de la ferritina 03-01-026.
 p) Los exámenes de laboratorio no tendrán derecho al recargo horario, si éstos se efectúan en horario inhábil, por razones de tipo administrativa o de funcionamiento del prestador.
+9.1 LABORATORIOS DE ANATOMÍA PATOLÓGICA
+La totalidad de los establecimientos en que se realice este tipo de prestaciones, debe contar con Autorización Sanitaria de funcionamiento otorgada por la Secretaría Regional Ministerial de Salud.
+El local del laboratorio deberá contar, como mínimo, con las siguientes dependencias perfectamente diferenciadas, separadas físicamente y de acceso restringido a su personal:
+. Recinto o sector para recepción de muestras.
+. Sala de procesamiento de exámenes con almacenamiento separados de reactivos y muestras, con cumplimiento de los requisitos de seguridad necesarios.
+. Áreas delimitadas para descontaminación y lavado de material de laboratorio.
+. Áreas de preparación de reactivos y otros materiales.
+El laboratorio deberá disponer además de los siguientes recintos generales:
+. Sala de espera cuando corresponda.
+. Oficinas administrativas, separadas e independientes.
+. Sector delimitado de útiles de aseo.
+. Área delimitada de vestuario del personal.
+. Servicios higiénicos separados para público y personal según corresponda.
+Todo laboratorio deberá contar con:
+. Sistema de eliminación de gases y otras emanaciones de acuerdo a la normativa vigente.
+. Sistema de eliminación de residuos, de acuerdo a la normativa vigente, en concordancia con el programa de control y prevención de las infecciones asociadas a la atención de salud.
+. En el caso de laboratorios de Anatomía Patológica, deberá informar sistema y tiempo de almacenamiento de láminas y tacos.
+. Sistemas de iluminación, ventilación, temperatura ambiente y mobiliario adecuados para las necesidades de las personas y el funcionamiento de los equipos.
+. Cada sector de procesamiento, deberá contar con lavamanos y mesones de trabajo con superficie lisa, lavable y resistente a la humedad.
+. Sistemas de información, manuales o computacionales, de solicitudes, registro y resultado de exámenes que aseguren la debida confidencialidad, trazabilidad y resguardo de los datos sensibles que comprendan:
+1. Fecha y hora de recepción de la muestra
+o de su rechazo fundado, si fuere
+el caso.
+2. Nombre del paciente, RUN, fecha de nacimiento,
+sexo y procedencia.
+3. Nombre del profesional que solicitó el análisis
+y/o persona que lo requirió, si fuere necesario.
+4. Tipo de muestra y examen solicitado.
+5. Resultado del examen.
+9.1.1 Laboratorios de Citología Ginecológica:
+Corresponden a entidades que realizan y
+cobran sólo la prestación código 0801001
+(PAP) y que en su mayoría corresponden
+a un profesional Tecnólogo Médico con
+Mención en Técnica Histológica y
+Citodiagnóstico o médicos debidamente
+acreditados para la realización de esta
+prestación, quienes pueden estar inscritos
+como entidad o como persona natural.
+Equipamiento mínimo:
+. Mesa de trabajo en dependencia de tamaño adecuado con lavadero y disponibilidad de agua potable, para procesamiento de muestras.
+. Batería de Tinción.
+. Reactivos y colorantes para Técnica de Papanicolaou.
+. Láminas portaobjeto y láminas cubreobjeto.
+. Dependencia adecuada para microscopía.
+. Microscopio.
+. Sala de almacenamiento de láminas y placas.
+. Sistema de registro de resultados de exámenes o informes y su respectivo archivo físico.
+. Sistema de eliminación de residuos de acuerdo a la normativa vigente.
+Límite Financiero: Los controles citológicos ginecológicos, tendrán un límite financiero máximo de 4 al año.
+9.1.2 Laboratorios de Anatomía Patológica:
+Son entidades en las que se realizan
+estudios histopatológicos y
+citopatológicos en general, mediante
+Técnicas Histológicas corrientes y/o
+especiales a cargo de un médico
+ánatomo patólogo.
+Corresponden a los actuales códigos
+0801002 al 0801008, los que para su
+realización requieren las mismas
+exigencias técnicas de infraestructura
+y equipamiento, así como contar con
+un médico especialista en Anatomía
+Patológica.
+Equipamiento mínimo:
+. Autotécnico procesador de tejidos.
+. Micrótomo.
+. Baño de flotación.
+. Batería de tinción.
+. Estufa de laboratorio.
+. Refrigerador o platina de enfriamiento.
+. Colorantes, reactivos, fijadores, parafina
+sólida y demás elementos necesarios para
+elaborar los cortes y placas a estudiar.
+. Instrumental adecuado: tijeras, navajas,
+cuchillos y otros.
+. Archivo de informes.
+. Archivo de láminas o placas.
+. Archivo de bloques de inclusión.
+9.1.3 Laboratorios de Necropsias: códigos 0801009 y 0801010
+Son prestaciones que por su
+complejidad corresponde que
+sean inscritas y cobradas
+sólo por instituciones, no
+así por personas naturales
+ni Laboratorios de Anatomía
+Patológica.
 10. IMAGENOLOGÍA (GRUPO 04)
 a) Los equipos que se utilicen para efectuar prestaciones de este Grupo, deberán contar con la aprobación previa del Fondo Nacional de Salud, formalizada de acuerdo con la Resolución Exenta que rige los convenios de inscripción en la Modalidad de libre elección.
 b) Cuando se trate de prestaciones del Grupo 04 SubGrupo 04, la presentación de los resultados deberá realizarse en placa de celuloide o papel fotográfico de alta calidad, exigiéndose un mínimo de 6 imágenes diferentes por examen. Se exceptúa la prestación código 04-04-002.
