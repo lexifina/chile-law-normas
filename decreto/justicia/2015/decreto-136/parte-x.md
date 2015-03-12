@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Asociación Internacional de Estudiantes de Ciencias Económicas y Comerciales en Chile", concedida por decreto Nº 863, de 22 de junio de 1978, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Asociación Internacional de Estudiantes de Ciencias Económicas y Comerciales en Chile" a la Pontificia Universidad Católica de Chile.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
