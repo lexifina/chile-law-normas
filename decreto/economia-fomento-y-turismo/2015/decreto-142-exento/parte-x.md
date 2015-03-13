@@ -1,0 +1,2 @@
+Por decreto exento Nº 142, de 5 de marzo de 2015 de este Ministerio, modificase decreto exento Nº 1.240, de 2005 , del actual Ministerio de Economía, Fomento y Turismo que estableció el área de manejo y explotación de recursos bentónicos Punta Toro, V Región, en el sentido de regularizar su cartografía, de acuerdo a lo señalado en el decreto extractado.
+El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
