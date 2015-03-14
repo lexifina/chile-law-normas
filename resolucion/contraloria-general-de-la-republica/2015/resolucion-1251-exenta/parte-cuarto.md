@@ -1,0 +1,2 @@
+Artículo cuarto: Cualquier interesado podrá solicitar al Contralor General participar en el Consejo, por escrito, expresando los motivos que justifican su interés y cualquier otro antecedente que pudiera ser relevante para la adecuada resolución de su solicitud.
+El Contralor General le responderá al interesado, por escrito, dentro del plazo de 10 días hábiles contados desde la fecha en que la solicitud haya sido recibida en la Contraloría General.
