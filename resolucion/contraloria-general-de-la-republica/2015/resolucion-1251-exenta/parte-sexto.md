@@ -1,0 +1,1 @@
+Artículo sexto: El Consejo sesionará ordinariamente al menos dos veces al año: una vez realizada la Cuenta Pública del Contralor General y después de que se entregue al Consejo el Programa de Auditoría. El Contralor General podrá convocar a sesión extraordinaria del Consejo si así lo estimare, o cuando lo requiera un tercio de los consejeros con designación vigente.

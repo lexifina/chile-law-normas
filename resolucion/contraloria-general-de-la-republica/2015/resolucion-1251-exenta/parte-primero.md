@@ -1,0 +1,1 @@
+Artículo primero: La Contraloría General de la República contará con un Consejo de la Sociedad Civil, en adelante también el "Consejo", de carácter consultivo, que estará conformado de manera diversa, representativa y pluralista por integrantes de asociaciones sin fines de lucro que tengan relación con las funciones de esta Contraloría General.
