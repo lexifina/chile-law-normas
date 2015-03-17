@@ -1,0 +1,1 @@
+Artículo tercero: Una vez tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental, en el Diario Oficial, fecha desde la cual lo ordenado en este acto administrativo entrará en vigencia.
