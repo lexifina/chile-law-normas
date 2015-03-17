@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la persona mencionada en el artículo primero, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes y las Industrias Creativas, en coordinación con la Secretaría del Fondo para el Fomento de la Música Nacional.
