@@ -1,0 +1,7 @@
+1. Comprométanse los recursos para la selección del Llamado Extraordinario para Damnificados dispuesto por la resolución exenta Nº 072, de fecha 30 de enero de 2015 y su modificación, de esta Seremi, según la distribución señalada en el siguiente cuadro:
+.
+2. Fíjese el número de postulantes seleccionados en la Región de Tarapacá para los proyectos que se financiarán conforme lo dispone el resuelvo 4º, de la resolución exenta Nº72 de 2015, y sus modificaciones, y según se indica en la tabla que a continuación se inserta:
+.
+3. Apruébanse las nóminas de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondiente a la primera selección del llamado extraordinario del Programa de Protección del Patrimonio Familiar, dispuesto en el número 1º de la resolución exenta Nº72 de 2015 y su modificación, las que se adjuntan y se entenderán formar parte integrante de esta resolución.
+4. Publíquese a lo menos en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes seleccionados y los respectivos proyectos, conforme al cuadro inserto en el resuelvo Nº2 precedente, las que deberán contener a lo menos, la comuna, el Título y la modalidad de proyecto del cual se trate, y la individualización de cada postulante.
+5. Impútase el monto total de 199.894,5 Unidades de Fomento, asignados mediante esta resolución, a los recursos dispuestos para el Programa regulado por el DS Nº255 (V. y U.), de 2006, para el año 2015, y de Reconstrucción, para esta región.
