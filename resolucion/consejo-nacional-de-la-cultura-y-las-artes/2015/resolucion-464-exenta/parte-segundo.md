@@ -1,0 +1,1 @@
+Artículo segundo: Se hace presente que por razones impostergables de buen servicio, la designación realizada en el artículo precedente tendrá efecto a contar de la dictación del presente acto administrativo, sin perjuicio de su total tramitación, y se extenderá por el tiempo que quede al cupo producido que se está llenando con su designación.
