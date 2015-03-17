@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la persona designada en el artículo primero con las normas de probidad aplicables al cargo respectivo, velando por ello la Sección de Coordinación Regional de la Subdirección Nacional de este Servicio en coordinación con la respectiva Dirección Regional de Antofagasta.
