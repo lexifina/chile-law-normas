@@ -1,0 +1,1 @@
+Artículo 2º Transitorio: El carácter optativo del elemento de seguridad establecido en el número 8º del artículo 2º del presente decreto, para los vehículos livianos de pasajeros, sólo regirá hasta las fechas a que se refiere el artículo 2º del decreto supremo que reglamenta la obligatoriedad del uso del air bag.
