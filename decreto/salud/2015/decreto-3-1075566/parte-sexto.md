@@ -1,0 +1,1 @@
+Sexto: La Comisión Asesora de Ética Asistencial del Ministerio de Salud (CEAM), en su función asesora será el referente nacional a nivel ministerial en la reflexión bioética y la integración de la ética clínica en la práctica asistencial de los Comités de Ética Asistenciales de los Servicios de Salud Públicos y de Salud Privados del país, a requerimiento de los mismos.
