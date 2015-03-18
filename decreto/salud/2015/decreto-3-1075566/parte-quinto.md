@@ -1,0 +1,1 @@
+Quinto: La Comisión sesionará en dependencias del Ministerio de Salud, elaborará los documentos de recomendaciones y emitirá los informes dirigidos al Ministro de dicha Cartera de Estado, que contenga los pronunciamientos de los estudios efectuados cuando corresponda, en relación con las solicitudes respectivas.
