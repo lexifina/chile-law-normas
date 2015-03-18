@@ -1,0 +1,3 @@
+1. Autorízase el uso de la modalidad de pago en cuotas de créditos pignoraticios, hasta 6 cuotas parciales mensuales, sin posibilidad de renovación del crédito por otros seis meses.
+2. Encomiéndase al Departamento de Crédito, la implementación paulatina del procedimiento de uso de la modalidad de pago en cuotas de créditos pignoraticios, en cada una de las Unidades de Crédito.
+3. Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la Ley Nº 19.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
