@@ -1,0 +1,4 @@
+1. Establécese como área reglamentada para Lobesia botrana en la Región de Coquimbo el polígono de 56 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
+2. El polígono que determina el área reglamentada incorpora parcialmente el sector Llimpo, comuna de Salamanca.
+3. Aplíquense las medidas fitosanitarias, establecidas en la resolución Nº4.287 de 10 de junio de 2014 , de la Dirección Nacional del Servicio Agrícola y Ganadero, según corresponda, en forma inmediata en el área definida en la presente resolución.
+4. Todos los huertos de la especie vid, ubicados dentro del área reglamentada, estarán sujetos a las medidas fitosanitarias, específicamente de acuerdo a lo establecido en el Plan Operacional de Trabajo aprobado por el SAG y deberán ser inscritos en la Oficina Sectorial SAG correspondiente, señalando una estimación de su producción por especie, variedad y uso a la que se destinará.
