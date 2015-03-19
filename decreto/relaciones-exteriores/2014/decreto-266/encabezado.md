@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO SOBRE LA REVISIÓN SUSTANTIVA DEL ACUERDO CON EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO SOBRE EL PROYECTO: "FORTALECIENDO LA DEMOCRACIA EN CHILE A TRAVÉS DE LA PRODUCCIÓN DE CONOCIMIENTOS Y EL DIÁLOGO"
+Núm. 266.- Santiago, 2 de diciembre de 2014.- Vistos: Los artículos 32, Nº15, y 54, Nº1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 6 y 21 de noviembre de 2014, respectivamente, se suscribió, en Santiago, el Acuerdo entre la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre la Revisión Sustantiva del Acuerdo relativo al Proyecto: "Fortaleciendo la Democracia en Chile a través de la producción de conocimientos y el diálogo", adoptado entre las mismas Partes, el que fuera publicado en el Diario Oficial el 14 de junio de 2012 y su última Revisión Sustantiva el 19 de julio de 2014.
+Que dicho Acuerdo de Revisión fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica , suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización, y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial , ambos publicados en el Diario Oficial de 24 de octubre de 1960.
+Decreto:
