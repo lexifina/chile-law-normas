@@ -1,0 +1,2 @@
+Extracto de resolución Ex. SII Nº 25, del 13 de marzo de 2015, que reemplaza formato e instrucciones de declaración jurada y certificado sobre retenciones de impuestos a que se refiere el artículo 74 Nº 4 de la Ley de Impuesto a la Renta, por las operaciones del año comercial 2014 en adelante.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (sii.cl) y, además, aparecerá en el Boletín del SII del mes de marzo de 2015.
