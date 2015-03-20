@@ -1,0 +1,1 @@
+Artículo 6º transitorio: Las modificaciones a los requerimientos de conformación de áreas verdes establecidos en el número 8 de la letra a) del artículo 35, entrarán en vigencia 120 días corridos después de la publicación del presente decreto en el Diario Oficial.
