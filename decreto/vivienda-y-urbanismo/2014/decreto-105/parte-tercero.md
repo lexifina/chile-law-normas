@@ -1,0 +1,1 @@
+Artículo tercero.- Establécese que las disposiciones transitorias contenidas en DS Nº 49 (V. y U.), de 2011, y sus modificaciones se mantienen vigentes en todo aquello que no sea modificado por el presente decreto y para los efectos que aún sean procedentes.

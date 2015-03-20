@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 49, DE 2011, QUE REGLAMENTA EL PROGRAMA FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA
+Santiago, 8 de septiembre de 2014.- Hoy se decretó lo que sigue:
+Núm. 105.- Visto: El DS Nº 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Elección de Vivienda; el DL Nº 1.305, de 1975; la Ley Nº 16.391; las facultades que me confiere el número 6º del artículo 32 de la Constitución Política de la República de Chile; la resolución Nº 1.600 de la Contraloría General de la República, y
+Considerando: La necesidad de introducir ajustes y modificaciones al Reglamento del Programa Fondo Solidario de Elección de Vivienda, con el objeto de promover la atención de familias, especialmente aquellas beneficiadas que no cuentan con un proyecto asociado; reajustar montos de subsidio y simplificar procedimientos.
