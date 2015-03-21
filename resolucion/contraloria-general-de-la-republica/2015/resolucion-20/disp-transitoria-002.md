@@ -1,0 +1,1 @@
+Artículo segundo: Desde la entrada en vigencia de esta resolución, se entenderán derogados los actos anteriores dictados por la Contraloría General sobre la materia, que sean contrarios o incompatibles a lo establecido en este cuerpo normativo.
