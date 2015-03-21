@@ -1,0 +1,2 @@
+Artículo único.- Fijase, a contar del 1º de enero de 2015, la tasa del impuesto territorial a que se refiere la letra b) del artículo 7º de la Ley Nº 17.235 , en 1,20% al año, aplicable a los bienes raíces no agrícolas correspondientes a sitios no edificados, propiedades abandonadas y pozos lastreros, ubicados en las áreas urbanas.
+Esta tasa regirá durante el tiempo de vigencia del avalúo fijado para el año 2015.
