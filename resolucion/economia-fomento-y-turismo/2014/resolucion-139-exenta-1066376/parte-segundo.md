@@ -1,1 +1,0 @@
-Artículo segundo: Deléguese en las personas anteriormente referidas, y en el orden citado, la facultad de firmar "Por orden del Ministro", los actos indicados en el artículo precedente, con respecto a las asociaciones de consumidores reguladas en los artículos 5º y siguientes de la ley Nº 19.496.
