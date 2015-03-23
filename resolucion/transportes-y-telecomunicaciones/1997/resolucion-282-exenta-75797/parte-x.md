@@ -1,12 +1,18 @@
-1º Fíjanse al interior de la zona urbana de la comuna de Nacimiento, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir del terminal de buses para servicios no urbanos ubicado en Julio Hemmelmann Nº 1115 de esta comuna:
-SERVICIOS DE LOCOMOCION COLECTIVA RURAL CON ORIGEN Y DESTINO "RUTA Q-70":
-a) Acceso desde la ciudad de Los Angeles:
-Ruta Q-70 - Av. Julio Hemmelmann - Aníbal Pinto - General Freire - J. Montt - Bernardo O'Higgins - Villa Alegre - Av.
-La Cruz - San Martín - Pedro Aguirre Cerda - Julio Hemmelmann - Terminal.
-b) Acceso desde las ciudades y alrededores de Concepción, Temuco, Angol y sectores rurales de la comuna de Nacimiento:
-Ruta Q-70 - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Villa Alegre - General Baquedano - El Palque - Av. Hemmelmann -
-Terminal.
-Salidas a) y b):
-Terminal - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Villa Alegre - General Baquedano - El Palque - Av. Hemmelmann -
-Ruta Q-70.
+1º Fíjense al interior de la zona urbana de la comuna de Nacimiento, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir del terminal de buses para servicios no urbanos ubicado en Julio Hemmelmann Nº 1115 de esta comuna:
+a) Acceso desde Los Ángeles:
+Ruta Q-70. Av. Julio Hemmelmann - Aníbal Pinto - General Freire - Jorge Montt - Bernardo O'Higgins - Villa Alegre - Av. La Cruz - San Martín - Pedro Aguirre Cerda - Av. Julio Hemmelmann - Ramón Castillo - Bartolomé Sepúlveda - José Zavala Ríos - Av. Julio Hemmelmann - Terminal.
+b) Salida hacia Los Ángeles:
+Terminal - Av. Julio Hemmelmann - Ramón Castillo - Bartolomé Sepúlveda - José Zavala - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Villa Alegre - General Baquedano - El Palque - Av. Julio Hemmelmann - Ruta Q-70.
+c) Acceso desde Concepción:
+Ruta Q-70 - Terminal - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Santa Margarita - Aníbal Pinto - Errázuriz - Baquedano - El Palque - Av. Julio Hemmelmann.
+d) Salida hacia Concepción:
+Terminal - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Santa Margarita - Aníbal Pinto - Errázuriz - Baquedano - El Palque - Av. Julio Hemmelmann - Ruta Q-70.
+e) Acceso desde Temuco y Angol:
+Ruta Q-70 - Av. Julio Hemmelmann - Aníbal Pinto - Errázuriz - Baquedano - El Palque - Av. Julio Hemmelmann - Terminal.
+f) Salida hacia Angol y Temuco:
+Terminal - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Santa Margarita - Aníbal Pinto - Errázuriz - Baquedano - El Palque - Av. Julio Hemmelmann - Ruta Q-70.
+g) Acceso de los servicios rurales de la Comuna de Nacimiento:
+Ruta Q-70 - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Fernando Valenzuela - Av. La Cruz - Villa Alegre - Baquedano - El Palque - Av. Julio Hemmelmann - Terminal.
+h) Salida hacia los sectores rurales de la Comuna de Nacimiento:
+Terminal - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Villa Alegre - Baquedano - El Palque - Av. Julio Hemmelmann - Ruta Q-70.
 2º La presente resolución entrará en vigencia transcurridos siete (7) días de la publicación en el Diario Oficial.
