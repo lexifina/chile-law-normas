@@ -1,0 +1,1 @@
+Revoca autorización para circular en horas inhábiles, los días sábados en la tarde, domingos y festivos, al vehículo de la Defensoría Penal Pública de la Región de Los Ríos, automóvil marca Samsung, modelo SM5 2.0 Sedan LE AT, año 2008, número de patente BRDF90-0.
