@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra e) de los vistos, otorgada a la empresa Claro 110 S.A., RUT Nº96.584.930-0, en el sentido que su nuevo titular es la empresa Claro Infraestructura 171 S.A., RUT Nº88.381.200-K, ambas con domicilio en Rinconada El Salto Nº202, comuna de Huechuraba, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
