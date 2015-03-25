@@ -1,0 +1,4 @@
+1.- Apruébase, el documento denominado Bases Administrativas y Técnicas del "Fondo de Fortalecimiento de Organizaciones de Interés Público, año 2015 y su anexos, cuyos textos pasan a formar parte integrante de la presente resolución exenta, y llámese a participar del concurso a todas las organizaciones destinatarias señaladas en el documento aprobado, en los plazos y con las formalidades expresadas en los precitados documentos que se aprueban por este acto.
+2.- Impútase el gasto efectivamente irrogado al Subtítulo 24, Ítem 03, Asignación 318, del presupuesto vigente de este Ministerio.
+3.- Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimare procedentes.
+4.- Las bases administrativas y anexos que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodefortalecimiento.gob.cl.
