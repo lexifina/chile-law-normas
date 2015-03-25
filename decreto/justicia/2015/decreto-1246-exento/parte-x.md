@@ -1,0 +1,2 @@
+1º.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Tarapacá, vehículo Station Wagon, marca Hyundai, modelo Santa Fe GLS 2.4 Aut, año 2015, número de patente GWLW22-4.
+2º.- Exceptúase de la utilización del distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, al vehículo asignado a la Defensoría Penal Pública individualizado precedentemente.
