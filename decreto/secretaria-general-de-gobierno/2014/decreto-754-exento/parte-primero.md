@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la circulación en horas inhábiles y días sábados en la tarde, domingos y festivos del vehículo que se individualiza, asignado al servicio del Ministerio Secretaría General de Gobierno, en atención a lo establecido en el artículo 1º del decreto ley Nº 799, de 1974, del Ministerio del Interior.
