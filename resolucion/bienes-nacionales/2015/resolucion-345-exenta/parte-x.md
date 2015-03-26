@@ -1,0 +1,5 @@
+1. Rectifíquense las resoluciones exentas otorgadas entre las fechas 28.11.2014 y el 09.12.2014, de la Secretaría Regional Ministerial de Bienes Nacionales, Región del Maule, números 2138 al 2197, en el sentido de agregar al número asignado la denominación "- B", especificado en la singularización correlativa de los siguientes actos administrativos:
+.
+2. En lo no modificado mantienen plena vigencia las resoluciones exentas antes singularizadas, entendiéndose la presente formar parte de éstas para todos los efectos legales.
+3. La denominación del nuevo número asignado por la presente resolución deberá anotarse al margen de la numeración duplicada existente en el Libro Registro de Resoluciones, para efectos de la debida constancia y publicidad del acto administrativo.
+4. Conforme al artículo 48, de la Ley Nº19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado, publíquese la presente resolución en el Diario Oficial, para su notificación correspondiente.
