@@ -1,0 +1,2 @@
+Artículo segundo transitorio: Los recursos que se encuentren pendientes de resolución a la entrada en vigencia del presente decreto, serán conocidos y resueltos por las jefaturas ante quienes se hayan deducido.
+La impugnación de lo resuelto por los mandos a que se refiere el inciso anterior, se someterá a las nuevas normas contenidas en el Título XII "De los recursos" del Reglamento de Sumarios Administrativos de Carabineros de Chile, Nº15, o del Título VIII "De los recursos" del Reglamento de Disciplina de Carabineros de Chile, Nº11, según sea el caso.
