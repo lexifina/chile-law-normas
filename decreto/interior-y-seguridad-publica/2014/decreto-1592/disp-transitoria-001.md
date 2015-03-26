@@ -1,0 +1,1 @@
+Artículo primero transitorio: Las modificaciones que se introducen a los citados textos reglamentarios, comenzarán a regir a contar de la fecha de publicación en el Diario Oficial del presente decreto.
