@@ -1,0 +1,1 @@
+Artículo primero: Señálase a las comunas de Melipeuco, Provincia de Cautín y Curacautín y Lonquimay, en la Provincia de Malleco, Región de la Araucanía, como afectadas por catástrofe derivada de los incendios ocurridos en ellas.
