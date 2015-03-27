@@ -1,0 +1,3 @@
+1. Nómbrese, a contar del 28 de octubre de 2014, a doña Romy María Schmidt Crnosija, Cédula Nacional de Identidad Nº 7.015.166-9, Intendenta de Beneficios Sociales, en calidad de titular, Grado 2 E.F. Planta Directiva del Segundo Nivel Jerárquico de la Superintendencia de Seguridad Social.
+2. Doña Romy María Schmidt Crnosija tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la Ley 19.882, de 2003, que asciende a un 1%.
+3. Por razones impostergables de buen servicio, la señora Romy María Schmidt Crnosija deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
