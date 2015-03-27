@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la resolución exenta N° 4.866 , citada en Visto, sólo en cuanto a eliminar en el punto IV. Aspectos Generales, numeral 4 parte final, la frase "En el caso de las plantas de proceso, este manual deberá formar parte del Programa de Aseguramiento de Calidad.".
