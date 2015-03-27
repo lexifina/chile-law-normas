@@ -1,0 +1,2 @@
+Artículo primero: Modifíquese la resolución Nº 3.807, de 2015 , de la Subsecretaría de Economía y Empresas de Menor Tamaño, incorporando el siguiente artículo:
+" Artículo cuarto : En caso de ausencia o impedimento de doña Claudia Marcela Lavanderos García, ejercerá las funciones precedentemente señaladas doña Macarena Sánchez Fierro, Cédula Nacional de Identidad Nº 10.987.436-1, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 7º de la E.U.S.".
