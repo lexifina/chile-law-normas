@@ -1,1 +1,1 @@
-Sexto: Delégase en el Jefe del Departamento de Radiodifusión, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los oficios conductores y extractos de resoluciones que asignan concesiones de radiodifusión sonora.
+Sexto: Delégase en el Jefe del Departamento Servicios de Radiodifusión, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los oficios conductores y extractos de resoluciones que asignan concesiones de radiodifusión sonora.
