@@ -1,0 +1,1 @@
+Por resolución Nº744, de 18 de marzo de 2015, de esta Subsecretaría, se designa como miembro del Comité de Manejo de Recursos Bentónicos de Bahía de Ancud, X Región de Los Lagos en representación de la Subsecretaría de Pesca y Acuicultura a Juan Gutiérrez Pedreros, como titular y a Martina Delgado Torres, como suplente.
