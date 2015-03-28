@@ -1,0 +1,12 @@
+SEÑALA COMO ZONA AFECTADA POR CATÁSTROFE DERIVADA DE INCENDIO
+Núm. 327.- Santiago, 13 de marzo de 2015.- Vistos: Lo establecido en los artículos 32 Nº 6 de la Constitución Política de la República; en el decreto supremo Nº 104, de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la Ley 16.282, sobre disposiciones permanentes para casos de sismo o catástrofe; en el decreto supremo Nº 156, de 2002, del Ministerio del Interior, que aprobó el Plan Nacional de Protección Civil; en la Ley Nº 20.713, de Presupuesto del Sector Público para el año 2014, y en la resolución Nº 1.600, de 2008, y sus modificaciones, de la Contraloría General de la República.
+Considerando:
+Que con esta fecha se ha producido un incendio en la comuna de Valparaíso, en el sector Curva El Parque.
+Que al momento de dictación del presente decreto, el incendio se mantiene incontrolado, afectando una superficie de 268 hectáreas de matorral y bosque de pino, que presenta rápido avance y amenaza directa a torres de alta tensión, Ruta 68 y sectores habitados y ha obligado la evacuación de personas desde la Villa Rapa Nui, Santa Teresita, El Folklore, Juan Pablo II, El Progreso y Felipe Camiroaga, con la finalidad de proteger su integridad.
+Que dicha emergencia ha destruido, hasta ahora, al menos 268 hectáreas de matorrales y bosque de pinos y ha generado serio peligro de afectar zonas residenciales.
+Que lo anterior ha afectado, además de la zona misma amagada por el incendio, la prestación de servicios eléctricos en la comuna de Valparaíso, específicamente en el sector alto de Rodelillo, el cual es densamente poblado, y amenaza otros estragos de la misma naturaleza en la referida comuna, así como en la de Viña del Mar.
+Que adicionalmente el siniestro descrito ha provocado la suspensión del tránsito en las rutas 66 y 68, afectando por ello la movilidad de la población y el transporte de bienes.
+Que lo anterior ha obligado a declarar alerta roja por parte de la Intendencia Regional de Valparaíso, con la asesoría técnica de la Oficina Nacional de Emergencia, en las comunas de Valparaíso y Viña del Mar.
+Que la referida situación generará el requerimiento público de eficiencia y eficacia en el uso de recursos y organización de personas por parte de los servicios públicos competentes, tanto durante los procesos de control del incendio, así como en la posterior recuperación de los bienes y las personas afectadas.
+Que teniendo en cuenta lo anteriormente señalado
+Decreto:
