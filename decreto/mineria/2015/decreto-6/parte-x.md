@@ -1,0 +1,6 @@
+Delégase, a contar de esta fecha, en los Ministros de Hacienda y Minería, actuando conjuntamente, el ejercicio de las siguientes atribuciones y facultades que, de conformidad a lo establecido en el artículo 11 A del D.L. Nº 1.350, corresponden a la Presidenta de la República y que son materias propias de una junta de accionistas:
+1. Realizar el examen de la situación de CODELCO, y de los informes de los auditores externos y la aprobación o rechazo de la memoria, del balance, de los estados y demostraciones financieras presentadas por la administración, correspondientes al ejercicio del año 2014.
+2. Nombrar y remover a las empresas clasificadoras de riesgo y auditoría externa.
+3. Designar el diario para las publicaciones que corresponda realizar conforme a la ley.
+Para los fines antes señalados, los delegados podrán ejercer y hacer uso de todas las atribuciones y facultades que, de acuerdo con la Ley Nº 18.046, el Reglamento de Sociedades Anónimas, el Artículo 11 A del D.L. Nº 1.350 y los estatutos de CODELCO, corresponden a los accionistas y a las juntas de accionistas.
+Las facultades delegadas se ejercerán en la oportunidad que fuere procedente de conformidad con lo dispuesto en la Ley Nº 18.046, en el D.L. Nº 1.350 y demás normativa aplicable.
