@@ -1,0 +1,7 @@
+NOMBRA A DON ERNESTO MUÑOZ LAMARTINE COMO DIRECTOR NACIONAL DEL SERVICIO NACIONAL DEL CONSUMIDOR
+Núm. 283.- Santiago, 26 de diciembre de 2014.- Visto: Lo dispuesto en el artículo 32 Nº10 de la Constitución Política de la República de Chile; ley Nº 20.798, Ley de Presupuestos del Sector Público para el año 2015; en el artículo cuadragésimo octavo y siguientes de la ley Nº 19.882; en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 242, de 1960, del Ministerio de Hacienda; en la ley Nº 19.496; en las resoluciones exentas Nº 678 y 885, ambas de 2014, del Servicio Civil; en el acuerdo Nº 3.842, de 2014, del Consejo de Alta Dirección Pública; en el oficio Nº 2.388, de 2014, de la Presidencia de la República; en la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante el decreto Nº 1.332, de 2014, del Ministerio de Hacienda, se fijó el porcentaje de asignación de Alta Dirección Pública, para el cargo de Director Nacional del Servicio Nacional del Consumidor.
+2. Que, la Dirección Nacional del Servicio Civil, mediante la resolución exenta Nº 678, de 2014, convocó a un proceso de selección para proveer el cargo de Director (a) Nacional del Servicio Nacional del Consumidor.
+3. Que, en uso de las facultades legales que me confiere la ley, he resuelto nombrar en el cargo indicado a la persona que se anota.
+Decreto:
