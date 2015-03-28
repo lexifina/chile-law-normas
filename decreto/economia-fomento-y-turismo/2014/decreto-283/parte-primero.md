@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 5 de enero de 2015, a don Ernesto Muñoz Lamartine, cédula nacional de identidad Nº 12.637.898-K, en el cargo de Director Nacional del Servicio Nacional del Consumidor, grado 3 EUS.
