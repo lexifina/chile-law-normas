@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- José Antonio Gómez Urrutia, Ministro de Justicia.- Elia Molina Milman, Ministra de Salud.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mahmud Aleuy Peña y Lillo, Subsecretario del Interior.
