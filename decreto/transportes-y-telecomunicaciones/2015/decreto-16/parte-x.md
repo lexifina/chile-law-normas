@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra e) de los Vistos, otorgada a la empresa Inversiones Piro Limitada, RUT Nº 78.306.760-9, en el sentido que su nuevo titular es la empresa Ingeniería y Servicio de Radiocomunicaciones S.A., RUT Nº 96.845.970-8, ambas con domicilio en Américo Vespucio Norte Nº 2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
