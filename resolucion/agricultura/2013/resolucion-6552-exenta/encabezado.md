@@ -1,8 +1,0 @@
-ESTABLECE PRUEBAS OFICIALES, REQUISITOS Y PROCEDIMIENTOS PARA LOS LABORATORIOS PRIVADOS EN EL DIAGNÓSTICO DE BRUCELOSIS BOVINA
-Núm. 6.552 exenta.- Santiago, 23 de octubre de 2013.- Vistos: El decreto Nº 318 de 1925, Reglamento de la Ley de Policía Sanitaria Animal, del Ministerio de Agricultura, Industria y Colonización; DFL R.R.A. Nº 16 de 1963, del Ministerio de Hacienda, sobre Sanidad y Protección Animal; la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; los decretos Nº 564 de 1961, que Establece medidas sanitarias para el combate de la Brucelosis bovina y el decreto Nº193 de 1972, que Aprueba el Reglamento para el Control y Profilaxis de las Enfermedades de la Reproducción del Ganado ambos del Ministerio de Agricultura, y las resoluciones Nº 5.070 y Nº 7.551 de 2012, del Servicio Agrícola y Ganadero.
-Considerando:
-1. Que el Servicio Agrícola y Ganadero, en adelante el Servicio, es la institución responsable de proteger, mantener e incrementar el patrimonio zoosanitario del país.
-2. Que la Brucelosis bovina es una enfermedad que está bajo un Programa de Erradicación y de Certificación de Predios Libres a nivel nacional, por lo que su diagnóstico tiene que ser estandarizado y certero.
-3. Que se ha establecido un listado de laboratorios de diagnóstico veterinario y cuyos análisis serán reconocidos por el Servicio, en el marco de los programas de certificación de predios y de los programas de vigilancia de enfermedades endémicas.
-4. Que es necesario determinar las pruebas oficiales, requisitos y procedimientos que deben llevar los laboratorios privados para el diagnóstico de Brucelosis bovina.
-Resuelvo:
