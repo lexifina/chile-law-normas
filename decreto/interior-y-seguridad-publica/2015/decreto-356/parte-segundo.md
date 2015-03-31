@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de la Defensa Nacional en la antes referida comuna al General de Brigada, don Claudio Marcelo Hernández Muñoz, sin perjuicio de su nombramiento dispuesto por Decreto Nº 353, de 25 de marzo de 2015, del Ministerio del Interior y Seguridad Pública, como Jefe de la Defensa Nacional en la comuna de Antofagasta.
