@@ -1,2 +1,0 @@
-1. Los Oficiales Civiles no procederán a practicar la anotación "Hijo Extranjero Transeúnte Art. 10 Nº 1 de la Constitución Política", en la respectiva inscripción de nacimiento, si uno o ambos padres no tienen la calidad de turistas o tripulantes.
-2. Se podrá requerir por el titular de una inscripción de nacimiento o por su representante legal, la rectificación administrativa de la misma, a fin de eliminar la anotación "Hijo Extranjero Transeúnte Art. 10 Nº 1 de la Constitución Política", acreditándose que ambos padres no tienen la calidad de turistas o tripulantes.
