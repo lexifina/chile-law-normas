@@ -1,0 +1,3 @@
+NOTIFICACIONES
+Resolución exenta Nº 7.557, de 9/10/2014.- Vistos: Resolución exenta Nº 518, de 1/08/14, del Director Regional SAG Atacama, recurso interpuesto por Herbert Coste Scola, domiciliado en Parcela Nº 43, lote 15, Sector San Pedro, Copiapó, resolución exenta Nº 5.688, de 17/09/13, de la Dirección Nacional del SAG, Ley Nº 18.755. Considerando: 1.- Por resolución Nº 518 se impuso multa de 5 U.T.M. al recurrente. 2.- Que el recurrente solicita que se reconsidere la resolución sancionatoria. 3.- Que esta jefatura hace suya las consideraciones en que se funda la resolución recurrida y rebaja prudencialmente la multa.
+Resuelvo:
