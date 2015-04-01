@@ -1,4 +1,4 @@
-I. Modifíquese como se indica el Apéndice VII del Capítulo III del Compendio de Normas Aduaneras :
+I. Modifíquese como se indica el Apéndice VII del Capítulo III del Compendio de Normas Aduaneras:
 1. Sustitúyase el subnumeral 6.7 del numeral 6, Obligaciones de las Empresas Autorizadas, pasando los actuales numerales 6.7 a 6.12 a ser los numerales 6.8 a 6.13 respectivamente.
 "6.7 Asegurarse que las mercancías retiradas desde el Complejo Courier amparadas en una DIPS Courier emitida por ellos, hayan cumplido con todas las disposiciones establecidas por el Servicio de Aduanas, incluyendo la ejecución del aforo, examen físico o revisión documental, en aquellos casos en que la declaración haya sido seleccionada para tales efectos".
 2. Reemplácese el numeral 8.2 por el siguiente:
