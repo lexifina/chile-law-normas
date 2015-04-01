@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE TARAPACÁ DE TERRENOS UBICADOS EN LA COMUNA DE IQUIQUE, DESTINADOS A LA EJECUCIÓN DEL PROYECTO DE RECONSTRUCCIÓN DEL CONJUNTO HABITACIONAL "LAS DUNAS"
+Santiago, 25 de marzo de 2015.- Hoy se decretó lo que sigue:
+Núm. 67 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 210, de fecha 5 de marzo de 2015, del Secretario Regional Ministerial de Vivienda y Urbanismo (S) de la Región de Tarapacá; el Informe Técnico Nº 5/2015, de fecha 5 de marzo de 2015, del Departamento de Desarrollo Urbano e Infraestructura de la referida Secretaría Ministerial, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Ord. Nº 694, de fecha 9 de marzo de 2015, del Director SERVIU Región de Tarapacá.
+Decreto:
