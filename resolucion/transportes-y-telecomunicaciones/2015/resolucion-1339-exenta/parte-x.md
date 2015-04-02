@@ -1,0 +1,3 @@
+1.- Prohíbase el día jueves 2 de abril de 2015, desde las 15:00 horas a las 24:00 horas, la circulación de vehículos de carga de dos o más ejes, en el tramo de la vía que se indica a continuación:
+2.- Carabineros de Chile podrá disponer la ampliación o disminución de las fechas y horarios, objeto de la presente restricción, en caso que las condiciones de riesgo a la circulación vial, así lo ameriten. Asimismo, podrá adoptar todas las medidas que aseguren el buen desplazamiento de peatones y vehículos.
+3.- Lo dispuesto en la presente Resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
