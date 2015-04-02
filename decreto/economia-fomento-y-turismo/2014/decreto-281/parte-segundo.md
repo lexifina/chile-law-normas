@@ -1,0 +1,2 @@
+Artículo segundo: Por razones impostergables de buen servicio, la persona recientemente designada asumirá sus funciones a contar del 15 de diciembre de 2014, sin esperar la total tramitación del presente decreto.
+Cabe señalar que doña Ximena Andrea Clark Núñez ha sido funcionaria pública, por tanto la documentación que da cuenta de su trayectoria en la Administración Pública, se encuentra registrada ante Contraloría General de la República.
