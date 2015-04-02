@@ -1,0 +1,5 @@
+Modifícanse las concesiones de Servicio Público Móvil de Radiocomunicaciones Especializado, otorgadas a la empresa Nextel S.A., RUT Nº 78.921.690-8, con domicilio en Presidente Riesco Nº 5435, piso 16, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Déjese sin efecto el decreto exento Nº 89, de 20.01.2014, por no publicación en el Diario Oficial.
+2. Autorízase a la concesionaria para eliminar diez (10) estaciones base, autorizadas mediante decretos supremos Nº 1.163, de 2007 ; Nº 240, de 2008 , y Nº 552, de 2008 , todos del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
