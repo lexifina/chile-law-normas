@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, en calidad de titular, por un periodo de tres años, a contar del 15 de diciembre de 2014, a la ingeniero comercial, doña Ximena Andrea Clark Núñez, cédula nacional de identidad Nº 11.493.586-7, como Directora Nacional del Instituto Nacional de Estadísticas, categoría 1.
