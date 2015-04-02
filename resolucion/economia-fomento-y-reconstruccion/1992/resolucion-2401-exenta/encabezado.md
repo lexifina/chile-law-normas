@@ -1,2 +1,0 @@
-ESTABLECE REGLAMENTO PARA APROBACION DE BASES DE CAMPEONATO DE PESCA DEPORTIVA Y CAZA SUBMARINA Núm. 2.401 Exenta.- Valparaíso, 28 de Diciembre de 1992.- Visto: Lo dispuesto en el D.F.L. N° 5, de 1983, Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 430, de 1991, Ministerio de Economía, Fomento y Reconstrucción; la Resolución N° 55, de 1992, Contraloría General de la República.
-Resuelvo:
