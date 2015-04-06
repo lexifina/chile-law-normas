@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 12 de diciembre de 2014, en calidad de titular, a don José Miguel Serrano Silva, RUT Nº 8.759.007-0, de profesión abogado, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas, Grado 4º de la Escala Única de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en la ciudad de Santiago.
