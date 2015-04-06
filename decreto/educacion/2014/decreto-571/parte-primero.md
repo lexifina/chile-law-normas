@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 22 de diciembre de 2014, en calidad de titular, a don Alexis Leonardo Ramírez Orellana, RUT Nº12.139.576-2, de profesión Profesor de Historia y Geografía, en el cargo de Superintendente de Educación, Grado 1º de la Escala de Sueldos Fiscalizadora de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en la ciudad de Santiago.
