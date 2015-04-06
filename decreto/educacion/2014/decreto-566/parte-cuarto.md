@@ -1,0 +1,1 @@
+Artículo cuarto: Don José Miguel Serrano Silva, tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Además tendrá derecho a un 89% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 539, de 2011, del Ministerio de Hacienda.
