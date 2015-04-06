@@ -1,0 +1,1 @@
+Artículo cuarto: Don Alexis Leonardo Ramírez Orellana, tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Además tendrá derecho a un 1% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 1.486 de 2012, del Ministerio de Hacienda.
