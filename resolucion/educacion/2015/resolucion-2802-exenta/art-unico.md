@@ -1,0 +1,1 @@
+Artículo único.- Elimínase del Libro de Registro de Institutos Profesionales en que se encuentra inscrito el Instituto Profesional Magnos (en formación), con el Nº135, de fecha 31 de enero de 2011, organizado por la Sociedad Magnos Instituto Profesional S.A., ubicado en calle Av. Libertador Bernardo O'Higgins Nº 2240, de la ciudad de Santiago.
