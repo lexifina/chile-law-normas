@@ -1,0 +1,1 @@
+Artículo transitorio.- Para efectos de la determinación a que se refiere el artículo 4º, durante el año 2015, esta se efectuará dentro de los dos meses siguientes a la publicación del presente decreto.
