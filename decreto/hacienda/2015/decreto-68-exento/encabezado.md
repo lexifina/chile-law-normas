@@ -1,0 +1,4 @@
+DECLARA INTERNACIONAL Y HABILITA RECINTO FERIAL CORRESPONDIENTE A "EXPO FOOD PROCESS 2015"
+Núm. 68 exento.- Santiago, 6 de marzo de 2015.- Vistos: La solicitud del representante legal de FISA S.A. de 4 de marzo de 2015, y sus antecedentes; lo dispuesto en el decreto supremo de Hacienda Nº 159, de 1979; en el decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia, de 2001; la resolución Nº 1.600, de la Contraloría General de la República, de 2008, y
+Considerando: Lo manifestado por la entidad peticionaria, en orden a que la feria Expo Food Process 2015 constituye la primera Exposición y Congreso Internacional de Tecnologías y Soluciones para la producción de alimentos y bebidas, que espera la participación de una centena de empresas, de las cuales se estima que un treinta por ciento sean extranjeras que ingresarán mercaderías para ser exhibidas en este evento.
+Decreto:
