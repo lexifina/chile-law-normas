@@ -1,0 +1,4 @@
+Artículo primero: Modifícase el cuadro de períodos de descanso sanitario contenido en el artículo primero de la resolución Nº 2.082, de 2011 , citada en Vistos, en el sentido de reemplazar los períodos de las agrupaciones de concesiones Nº 49 y Nº 50, por los períodos de las agrupaciones de concesiones Nº 49 A, 50 A y 50 B, en la forma que se indica a continuación:
+a) Incorporar el primer período de descanso sanitario de la agrupación de concesiones Nº 49 A, correspondiendo al siguiente: "Octubre - Diciembre 2017".
+b) Incorporar el primer y segundo período de descanso sanitario de la agrupación de concesiones Nº 50 A, correspondiendo a los siguientes: "Noviembre 2015 - Enero 2016" y "Octubre - Diciembre 2018", respectivamente.
+c) Incorporar el primer período de descanso sanitario de la agrupación de concesiones Nº 50 B, correspondiendo al siguiente: "Noviembre 2016 - Enero 2017".
