@@ -19,10 +19,11 @@ El proyecto deberá ser construido y entrar en operación, a más tardar, dentro
 1.1.4 Valor de Inversión (V.I.) y Costo de Operación, Mantenimiento y Administración (COMA) referenciales.
 El V.I. referencial del proyecto es de 81,91 millones de dólares, moneda de los Estados Unidos de América.
 El COMA referencial se establece en 1,23 millones de dólares (1,5% del V.I. referencial), moneda de los Estados Unidos de América.
-1.2 Línea 2x500 kV Pichirropulli - Puerto Montt, energizada en 220 kV
+1.2 Línea 2x500 kV Pichirropulli - Nueva Puerto Montt, energizada en 220 kV
 1.2.1 Descripción general y ubicación de la obra.
-El proyecto consiste en la construcción de una nueva línea de transmisión 2x500 kV Pichirropulli - Puerto Montt, energizada en 220 kV, incluyendo las obras necesarias en 220 kV en las subestaciones Puerto Montt y Pichirropulli.
-El proyecto de detalle así como las bases de licitación definirán los requisitos mínimos que deberán cumplir las instalaciones, como capacidad térmica, reactores de línea, cable de guardia, entre otras.
+El proyecto consiste en la construcción de una nueva línea de transmisión 2x500 kV Pichirropulli - Nueva Puerto Montt, energizada en 220 kV, incluyendo las obras necesarias en 220 kV en las subestaciones Nueva Puerto Montt y Pichirropulli.
+El proyecto incluye la construcción de la subestación seccionadora Nueva Puerto Montt y el seccionamiento de las líneas 2x220 kV Rahue - Puerto Montt en la nueva subestación.
+El proyecto de detalle así como las bases de licitación definirán los requisitos mínimos que deberán cumplir las instalaciones, como capacidad térmica (línea y barras), ubicación, equipamiento, espacios disponibles, reactores de línea, cable de guardia, entre otras.
 1.2.2 Equipos de alta tensión.
 Los equipos, en cantidad y tipo, serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica, según sean las exigencias del sistema en este nudo.
 1.2.3 Entrada en pperación
@@ -77,7 +78,7 @@ En todas las etapas de los procesos de licitación se deberá resguardar su tran
 4.1.2 Plazos de los procesos de licitación.
 Los llamados a licitación serán públicos e internacionales y se efectuarán por las Direcciones de Peaje, conforme a los términos que se fijen en las Bases. Asimismo, copia de los llamados a licitación serán publicados también en los sitios de dominio electrónico del CDEC-SING, del CDEC-SIC y de la Comisión. Los plazos a considerar para los procesos de licitación serán los siguientes, expresados en días corridos.
 a) Plazo para el llamado a licitación: a más tardar 30 días contados desde la publicación del decreto de plan de expansión en el Diario Oficial.
-b) Plazo para la adjudicación: a más tardar 360 días contados desde el inicio del proceso de licitación.
+b) Plazo para la adjudicación: a más tardar 450 días contados desde el inicio del proceso de licitación.
 c) Plazo de inicio de las obras: a más tardar 30 días contados desde la publicación en el Diario Oficial del respectivo decreto de adjudicación que establece el artículo 97 de la ley.
 d) Plazo para la entrada en operación de las obras: a más tardar el último día de la fecha indicada en el numeral 1 y 2 del presente artículo.
 En caso que alguno de los plazos anteriores terminen en un día no hábil, entendiendo por tal un sábado, domingo o festivo, el correspondiente plazo se entenderá prorrogado hasta el día hábil inmediatamente siguiente.
