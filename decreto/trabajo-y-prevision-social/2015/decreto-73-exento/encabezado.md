@@ -1,0 +1,3 @@
+MODIFICA EL REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL SERVICIO NACIONAL DE MENORES, APROBADO POR DECRETO Nº 156, DE 1996
+Núm. 73 exento.- Santiago, 4 de marzo de 2015.- Vistos: Lo dispuesto en las leyes Nº11.764, artículo 134; Nos 16.395, artículo 24 y 17.538, artículo único; en los decretos supremos Nos 28, de 1994 y 156, de 1996, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto Nº19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la facultad que me confiere el artículo 32 Nº6 de la Constitución Política de la República de Chile,
+Decreto:
