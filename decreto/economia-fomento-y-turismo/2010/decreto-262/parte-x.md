@@ -149,4 +149,4 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERIODO DE VIGENCIA
 Las fórmulas tarifarias aplicables que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 01 de diciembre del año 2010, las que tendrán una vigencia de cinco (5) años.
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjase sin efecto el siguiente Decreto del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto N°240/2004, a partir del 01 de diciembre del año 2010 .
+- Decreto N°240/2004, a partir del 01 de diciembre del año 2010.
