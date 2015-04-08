@@ -339,4 +339,4 @@ los consumos que se determinen de las lecturas realizadas a contar
 del 15 de febrero del año 2013, las que tendrán una vigencia de cinco
 años.
 Sin perjuicio de las reliquidaciones que sean procedentes conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el siguiente decreto del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto Nº 217/200 5, a partir del 15 de febrero del año 2013.
+- Decreto Nº 217/2005, a partir del 15 de febrero del año 2013.
