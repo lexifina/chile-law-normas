@@ -1,0 +1,2 @@
+Anótese, publíquese y archívese.- Por orden de la Presidenta de la República, Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Alberto Arenas de Mesa, Ministro de Hacienda.- Álvaro Elizalde Soto, Ministro Secretario General de Gobierno.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Matías Sime Zegarra, Jefe División Administración y Finanzas.
