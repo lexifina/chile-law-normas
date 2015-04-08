@@ -58,15 +58,15 @@ VER DIARIO OFICIAL DE 10.09.2009, PÁGINA 9.
 Valores por Tipo de análisis:
 VER DIARIO OFICIAL DE 10.09.2009, PÁGINA 9.
 La definición de los grupos es la siguiente:
-• Grupo 1: PH y temperatura.
-• Grupo 2: sólidos suspendidos y sólidos disueltos.
-• Grupo 3: DBO5, aceites y grasas, Cn y B.
-• Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total,
+. Grupo 1: PH y temperatura.
+. Grupo 2: sólidos suspendidos y sólidos disueltos.
+. Grupo 3: DBO5, aceites y grasas, Cn y B.
+. Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total,
 Cr+6, P total, nitrógeno amoniacal, sulfuros y
 sulfatos.
-• Grupo 5: PE.
-• Grupo 6: As y Hg.
-• Grupo 7: HC.
+. Grupo 5: PE.
+. Grupo 6: As y Hg.
+. Grupo 7: HC.
 3.1.2. Valor por costos administrativos
 VER DIARIO OFICIAL DE 10.09.2009, PÁGINA 9.
 La identificación de las industrias a controlar en cada uno de estos subgrupos se realizará de acuerdo a las tablas Nº5 (Parámetros según actividad económica) y Nº6 (Descripción de actividades según código CIIU) del punto Nº6.2 de la NCh 609/98. En el caso de que alguna de las industrias presente más de un tipo de contaminación o parámetros, la frecuencia de muestreo corresponderá al tipo mayor que se seleccione medir.
@@ -142,7 +142,6 @@ La facturación del consumo de agua potable correspondiente a pilones de cargo m
 La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1.1 de este decreto, en la forma que considera el artículo 108º del D.S. MOP Nº 1.199/04 o, en su defecto, el artículo 55º del Reglamento, según sea el caso, considerando las instrucciones de la Superintendencia de Servicios Sanitarios
 6. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
-VER DIARIO OFICIAL DE 10.09.2009, PÁGINA 10.
 7. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL MOP Nº70/88.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará sí corresponde período punta o no punta.
