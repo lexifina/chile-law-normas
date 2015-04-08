@@ -1,2 +1,0 @@
-Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Teodoro Ribera Neumann, Ministro de Justicia.- Joaquín Lavín Infante, Ministro de Planificación.
-Lo que transcribo para su conocimiento.- Saluda a usted, Alejandra Domínguez Effa, Jefa División Administración y Finanzas.
