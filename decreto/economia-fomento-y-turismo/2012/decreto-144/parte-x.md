@@ -329,4 +329,4 @@ artículo 122º del DS MOP Nº 1.199/04.
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los
 consumos que se determinen de las lecturas realizadas a contar del 30 de
 diciembre del año 2012, las que tendrán una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12º del DFL MOP Nº 70/88, déjase sin efecto el decreto Nº 331/2007 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 30 de diciembre del año 2012.
+Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12º del DFL MOP Nº 70/88, déjase sin efecto el decreto Nº 331/2007 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 30 de diciembre del año 2012.
