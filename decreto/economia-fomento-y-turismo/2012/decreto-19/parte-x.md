@@ -167,5 +167,5 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 18 de diciembre del año 2011, las que tendrán una vigencia de cinco años.
 Sin perjuicio de las reliquidaciones que sean procedentes conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjense sin efecto a partir del 18 de diciembre del año 2011 los siguientes decretos del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto N°358/200 6
-- Decreto N°78/200 7.
+- Decreto N°358/2006
+- Decreto N°78/2007.
