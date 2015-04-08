@@ -1,0 +1,1 @@
+Segundo: SUSPÉNDASE EL CÁLCULO DE LOS MONTOS DEVENGADOS POR CONCEPTO DE INTERESES, GASTOS OPERACIONALES Y SEGUROS, desde el 25 de marzo de 2015 y hasta el 25 de abril del mismo año, ambos días incluidos, respecto de aquellos créditos cuyo vencimiento estaba previsto en esa época;
