@@ -188,12 +188,6 @@ Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capac
 6.5 El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Servicios de Agua Potable Barnechea S.A., Sapbsa, en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
 7. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, exceptuándose los aportes de financiamiento reembolsables, se incrementarán en función de la tasa tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de impuesto que se indican a continuación (tasas intermedias se interpolarán linealmente):
-Tasa de impuesto relevante Factores
-0 1,000
-5 1,030
-10 1,064
-15 1,101
-20 y más 1,143
 8. Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11º del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 5 de este decreto.
