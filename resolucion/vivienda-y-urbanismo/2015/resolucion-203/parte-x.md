@@ -1,0 +1,1 @@
+Rectifíquese tabla inserta en resuelvo primero de resolución exenta Nº 807, de fecha 30 de diciembre de 2014 , que aprobó nómina de postulantes seleccionados correspondiente al llamado extraordinario 2014, en el siguiente sentido:
