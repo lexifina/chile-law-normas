@@ -67,13 +67,13 @@ Cantidad máxima de muestras a cobrar al año:
 Valores asociados a la cantidad de horas de muestreo:
 Valores por Tipo de análisis:
 La definición de los grupos es la siguiente:
-• Grupo 1: PH y temperatura.
-• Grupo 2: sólidos suspendidos y sólidos sedimentables.
-• Grupo 3: DBO5, aceites y grasas, Cn y B.
-• Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
-• Grupo 5: PE.
-• Grupo 6: As y Hg.
-• Grupo 7: HC.
+. Grupo 1: PH y temperatura.
+. Grupo 2: sólidos suspendidos y sólidos sedimentables.
+. Grupo 3: DBO5, aceites y grasas, Cn y B.
+. Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
+. Grupo 5: PE.
+. Grupo 6: As y Hg.
+. Grupo 7: HC.
 3.1.2. Valor por costos administrativos
 La identificación de las industrias a controlar en cada uno de estos subgrupos se realizará de acuerdo a las tablas Nº5 (Parámetros según actividad económica) y Nº6 (Descripción de actividades según código CIIU) del punto Nº6.2 de la Norma que establece el DS MOP 609/98. En el caso de que alguna de las industrias presente más de un tipo de contaminación o parámetros, la frecuencia de muestreo corresponderá al tipo mayor que se seleccione medir.
 Los valores en pesos, referidos a riles se indexarán por el índice IN9 indicado en el punto 1.3 de este decreto.
