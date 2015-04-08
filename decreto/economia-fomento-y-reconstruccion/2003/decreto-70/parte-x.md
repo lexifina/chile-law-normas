@@ -354,14 +354,6 @@ las sociedades anónimas abiertas, considerando los
 factores para las tasas de tributación que se
 indican a continuación (tasas intermedias se
 interpolarán linealmente):
-Tasa de impuesto
-relevante (%) Factores
-15 1,0000
-16 1,0052
-17 1,0105
-18 1,0161
-19 1,0218
-20 1,0278
 6. Los valores que resulten de la aplicación del
 presente decreto se modificarán de acuerdo a lo
 dispuesto en el artículo 11º del DFL Nº 70, de
