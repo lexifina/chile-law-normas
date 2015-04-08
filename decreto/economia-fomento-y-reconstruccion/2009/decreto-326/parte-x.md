@@ -120,4 +120,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122º del DS MOP Nº 1.199/04.
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias aplicables a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 4 de febrero del año 2010, las que tendrán una vigencia de cinco años.
-Déjanse sin efecto el decreto Nº 36/2005 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 4 de febrero del año 2010, sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del art. 12º del DFL MOP Nº 70/88.
+Déjanse sin efecto el decreto Nº 36/2005 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 4 de febrero del año 2010, sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del art. 12º del DFL MOP Nº 70/88.
