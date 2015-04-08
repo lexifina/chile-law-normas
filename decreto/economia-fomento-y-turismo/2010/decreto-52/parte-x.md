@@ -88,13 +88,6 @@ consumo medio diario del proyecto del
 interesado.
 4. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente).
-Tasa de Impuesto Vigente (%) Factor de Impuesto
-15 0,994040
-16 0,996984
-17 1,000000
-18 1,003089
-19 1,006255
-20 1,009499
 5. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11° del DFL MOP N°70/88.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos.
@@ -102,4 +95,4 @@ La facturación de los consumos registrados se realizará aplicando las tarifas 
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
 7. PERIODO DE VIGENCIA
 Las fórmulas tarifarias aplicables a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de marzo del año 2010, las que tendrán una vigencia de cinco años.
-Déjanse sin efecto el Decreto N°58 del 28 de enero del 2005 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 1 de marzo del año 2010, sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del art. 12º del DFL MOP N°70/88.
+Déjanse sin efecto el Decreto N°58 del 28 de enero del 2005 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 1 de marzo del año 2010, sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del art. 12º del DFL MOP N°70/88.
