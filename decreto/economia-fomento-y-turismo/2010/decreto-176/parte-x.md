@@ -149,5 +149,5 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias aplicables a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 30 de junio del año 2010, las que tendrán una vigencia de cinco años.
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjanse sin efecto los siguientes Decretos del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto N°179/2005 , a partir del 30 de junio del año 2010.
-- Decreto N°178/2005 , a partir del 30 de junio del año 2010.
+- Decreto N°179/2005, a partir del 30 de junio del año 2010.
+- Decreto N°178/2005, a partir del 30 de junio del año 2010.
