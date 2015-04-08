@@ -1,0 +1,5 @@
+1.- Establécense como pistas de uso exclusivo para bicicletas la operación de una ciclovía con sentido bidireccional, ubicada en los tramos y espacios de la calzada de vías de la comuna de Santiago, que se indican en el siguiente cuadro:
+2.- Sin perjuicio de lo señalado precedentemente, en la ciclovía podrán circular, en casos urgentes los vehículos de emergencia y, además, aquellos pertenecientes a residentes, pero en este último caso, para el sólo efecto de poder ingresar o egresar directamente hacia o desde los lugares de estacionamiento correspondientes, ubicados en forma contigua a dicha ciclovía.
+3.- Corresponderá a la I. Municipalidad de Santiago la instalación de la señalización de tránsito correspondiente.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+5.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
