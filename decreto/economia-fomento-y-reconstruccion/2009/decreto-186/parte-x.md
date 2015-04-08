@@ -88,15 +88,15 @@ Grupo 5 6.429
 Grupo 6 7.435
 Grupo 7 23.508
 La definición de los grupos es la siguiente:
-• Grupo 1: PH y temperatura.
-• Grupo 2: sólidos suspendidos y sólidos disueltos.
-• Grupo 3: DBO5, aceites y grasas, Cn y B.
-• Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total,
+. Grupo 1: PH y temperatura.
+. Grupo 2: sólidos suspendidos y sólidos disueltos.
+. Grupo 3: DBO5, aceites y grasas, Cn y B.
+. Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total,
 Cr+6, P total, nitrógeno amoniacal, sulfuros y
 sulfatos.
-• Grupo 5: PE.
-• Grupo 6: As y Hg.
-• Grupo 7: HC.
+. Grupo 5: PE.
+. Grupo 6: As y Hg.
+. Grupo 7: HC.
 3.1.2. Valor por costos administrativos
 Costo Administrativo $/Control
 Cargo por Empresa 20.898
@@ -187,15 +187,6 @@ La facturación del consumo de agua potable correspondiente a pilones de cargo m
 La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarlas establecidas en el punto 1.1 de este decreto, en la forma que considera el artículo 108º del DS MOP Nº1.199/04 o, en su defecto, el artículo 55º del Reglamento, según sea el caso, considerando las instrucciones de la Superintendencia de Servicios Sanitarios.
 6. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
-Tasa de Factor de
-Impuesto Vigente Impuesto
-(%)
-15 0,9941
-16 0,9970
-17 1,0000
-18 1,0031
-19 1,0062
-20 1,0095
 7. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del D.F.L. M.O.P. Nº 70/88".
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
