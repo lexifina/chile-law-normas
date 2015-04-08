@@ -78,6 +78,7 @@ decreto tarifario que regula las tarifas de
 Aguas de Antofagasta S.A.
 4. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente).
+.
 5. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11º del DFL MOP N°70/88.
 La facturación de los consumos corresponderá a los señalados por la empresa Aguas de Antofagasta S.A., de acuerdo a lo establecido en su propio decreto tarifario.
@@ -87,4 +88,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad establecidos en el estudio tarifario para las atenciones de emergencias se formalizarán de acuerdo a lo prescrito en el artículo 122° del DS MOP N° 1.199/04.
 8. PERÍODO DE VIGENCIA
 La fórmula tarifaria a que se refiere este decreto, se aplicará a los consumos que se determinen de las lecturas realizadas a contar del 01 de julio del año 2011, la que tendrá una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjase sin efecto el Decreto N°187/2006 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 01 de julio del año 2011.
+Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjase sin efecto el Decreto N°187/2006 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 01 de julio del año 2011.
