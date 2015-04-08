@@ -1,0 +1,1 @@
+Primero: AUMÉNTASE EN DOS MESES el plazo de vigencia de los créditos otorgados en las Unidades de Antofagasta y Copiapó, cuyo vencimiento estaba previsto entre el 25 de marzo de 2015 y el 25 de abril del mismo año, ambos días incluidos;
