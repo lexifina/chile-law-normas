@@ -1,0 +1,2 @@
+1. Reconócese el Sistema de Prevención y Control de la Encefalopatía Espongiforme Bovina (EEB) de Estados Unidos de Norteamérica, para efectos de intercambio de bovinos, productos y subproductos de origen bovino.
+2. El presente reconocimiento permanecerá vigente en la medida en que se mantengan las condiciones de prevención y control implementadas por Estados Unidos de Norteamérica y, que a su vez, éstas sean evaluadas conformes por el Servicio.
