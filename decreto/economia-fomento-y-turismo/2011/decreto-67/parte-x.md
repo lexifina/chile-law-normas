@@ -1,4 +1,4 @@
-Fíjanse las siguientes fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas cuyo derecho de explotación corresponde a la prestadora Aguas de Antofagasta S.A., en adelante e indistintamente la empresa, en los términos dispuestos en el Decreto MOP. N° 97/04 :
+Fíjanse las siguientes fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas cuyo derecho de explotación corresponde a la prestadora Aguas de Antofagasta S.A., en adelante e indistintamente la empresa, en los términos dispuestos en el Decreto MOP. N° 97/04:
 1. DE LAS FÓRMULAS TARIFARIAS
 1.1. DEFINICIÓN DE LAS FÓRMULAS TARIFARIAS
 1.1.1. Cargo fijo mensual por cliente ($/mes): CFCL
@@ -264,4 +264,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122° del DS MOP N° 1.199/04.
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 01 de julio del año 2011, las que tendrán una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjase sin efecto el Decreto N°188/2006 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 01 de julio del año 2011.
+Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el artículo 12° del DFL MOP N° 70/88, déjase sin efecto el Decreto N°188/2006 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 01 de julio del año 2011.
