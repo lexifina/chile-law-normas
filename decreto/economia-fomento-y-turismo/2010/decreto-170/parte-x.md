@@ -179,5 +179,5 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 Las fórmulas tarifarias a que se refiere este decreto para el grupo 1, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 19 de mayo del año 2010, las que tendrán una vigencia de cinco años.
 Las fórmulas tarifarias a que se refiere este decreto para el grupo 2, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 09 de junio del año 2010, las que tendrán una vigencia de cinco años.
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjanse sin efecto los siguientes Decretos del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto N°149/2005 , a partir del 19 de mayo del año 2010.
-- Decretos N°116/2000 y 57/2002 , a partir del 09 de junio del año 2010.
+- Decreto N°149/2005, a partir del 19 de mayo del año 2010.
+- Decretos N°116/2000 y 57/2002, a partir del 09 de junio del año 2010.
