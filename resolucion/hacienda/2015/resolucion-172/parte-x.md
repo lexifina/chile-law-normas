@@ -1,0 +1,3 @@
+1. Desígnase a don Cristián Andrés Salas Parra, cédula de identidad número 14.203.326-7, y a doña Alison Grace Gilberto Sanzana, cédula de identidad número 17.250.022-6, como representantes subrogantes del representante titular del Ministro de Hacienda ante la Comisión creada por el artículo 9º de la ley Nº 18.525, encargada de investigar la existencia de distorsiones en el precio de mercancías importadas.
+Por razones de buen servicio, la designación de las personas antes individualizadas, regirá a contar desde esta fecha, sin esperar la tramitación de la presente resolución.
+2. Déjese sin efecto la designación efectuada por el numeral primero de la resolución exenta de Hacienda Nº 989, de 2011 .
