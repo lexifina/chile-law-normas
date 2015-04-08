@@ -212,13 +212,6 @@ La facturación del consumo de agua potable correspondiente a pilones de cargo m
 La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1.1 de este decreto, en la forma que considera el artículo 108° del D. S. N° 1.199, de 2004, del Ministerio de Obras Públicas o, en su defecto, el artículo 55° del D.S. N° 453, de 1989 del Ministerio de Economía, Fomento y Reconstrucción, según sea el caso, considerando las instrucciones de la Superintendencia de Servicios Sanitarios.
 6. FACTOR DE IMPUESTOS
 Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente).
-Tasa de Impuesto Vigente (%) Factor de Impuesto
-15 0,9930
-16 0,9965
-17 1,0000
-18 1,0036
-19 1,0074
-20 1,0112
 7. REAJUSTE DE TARIFAS
 Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del D.F.L. N°70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos.
