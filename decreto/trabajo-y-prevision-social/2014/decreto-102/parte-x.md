@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 1 de enero de 2015, la renuncia voluntaria presentada por doña Sandra Heredia Artigas, cédula de identidad Nº 8.937.798-6, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Arica y Parinacota, grado 4º de la EUS, Planta del Estamento Directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Sandra Heredia Artigas no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
