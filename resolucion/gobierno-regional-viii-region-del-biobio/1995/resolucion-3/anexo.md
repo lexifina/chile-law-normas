@@ -10,7 +10,9 @@ Artículo 5.- La inobservancia de las normas contenidas en la presente Ordenanza
 CAPITULO II
 Descripción del Límite Urbano de Lirquén
 Artículo 6.- El límite urbano del área territorial reglamentada por el presente Plan Seccional, enunciado en el Artículo 2 de esta Ordenanza, se define de conformidad con la descripción de puntos y tramos que se detalla a continuación:
-_______________________________________________________
-| NOTA: VER DIARIO OFICIAL N° 35.415 DEL DIA MARTES |
-| 12 DE MARZO DE 1996, PAGINAS 3, 4, 5 Y 6. |
-|_____________________________________________________|
+.
+.
+.
+.
+.
+.
