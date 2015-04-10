@@ -1,0 +1,4 @@
+1.- Modifícase la tabla inserta en el resuelvo Nº 1 de la resolución exenta Nº 2.551, de 27 de noviembre de 2014 , en la fila relativa a la comuna de Lo Prado, correspondiente a Prestador de Servicios de Asistencia Técnica PSAT Arco Estudio Limitada, para las copropiedades Los Poetas I y Los Poetas II en el sentido que se indica a continuación:
+.
+2.- Establécese que la resolución exenta Nº 2.551, de 27 de noviembre de 2014, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, se mantendrá vigente en todo lo que no ha sido modificado en la presente resolución.
+3.- Conforme a la modificación de los montos señalados, modifícase, asimismo, en la nómina de postulantes seleccionados a que se refiere el resuelvo 3 de la resolución exenta Nº 2.551 de 27 de noviembre de 2014, la columna correspondiente a los montos de UF PSAT para los proyectos relativos a la comuna de Lo Prado, códigos 108384 y 108396 que se adjunta al final de la presente resolución.
