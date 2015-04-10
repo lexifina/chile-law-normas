@@ -1,0 +1,1 @@
+Anótese, tómese razón por la Contraloría General de la República y publíquese en el Diario Oficial.- Mauricio Escobar Mesa, Gerente de Inversión y Financiamiento (S).- María José Gatica López, Secretaria General.
