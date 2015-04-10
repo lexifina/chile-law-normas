@@ -1,0 +1,1 @@
+Artículo 3º transitorio: Los directores de servicio que integrarán el Consejo del Sector Público señalado en el número 1 del inciso segundo del artículo 8º, serán definidos por resolución del Ministro de Economía, Fomento y Turismo.

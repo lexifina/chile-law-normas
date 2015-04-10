@@ -1,0 +1,1 @@
+Artículo 4º transitorio: Los integrantes del Consejo del Sector Privado señalado en el número 2 del inciso segundo del artículo 8º, serán definidos por resolución del Ministro de Economía, Fomento y Turismo.
