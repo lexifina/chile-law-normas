@@ -1,0 +1,1 @@
+Por resolución exenta Nº 913, de 6 de abril de 2015, de esta Subsecretaría, modifica resolución Nº 671, de 2015 , de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 1, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
