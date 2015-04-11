@@ -1,0 +1,1 @@
+Artículo único: Dese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al estado de excepción constitucional de catástrofe, por calamidad pública, declarado mediante decreto supremo Nº 353, de 25 de marzo de 2015, del Ministerio del Interior y Seguridad Pública , en la comuna de Antofagasta.
