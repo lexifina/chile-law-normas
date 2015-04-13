@@ -1,0 +1,1 @@
+Artículo tercero: Ordénase oficiar al efecto a la Federación de Medios de Comunicación Social y al Colegio de Periodistas, respectivamente, a fin que procedan a designar a su nuevo/a representante ante el H. Consejo de Calificación Cinematográfica por eI lapso que le restaba a la consejera renunciada,
