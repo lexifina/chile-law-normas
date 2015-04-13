@@ -1,0 +1,7 @@
+DEROGA DECRETO ALCALDICIO Nº499 EXENTO, DE 2015, Y APRUEBA NÓMINA QUE INDICA
+Núm. 595 exento.- Providencia, 8 de abril de 2015.- Vistos: Lo dispuesto en el artículo transitorio de la ley Nº20.791 (D.O. 29/10/14), que faculta a la municipalidad a dejar sin efecto las declaratorias de utilidad pública que volvieron a tener vigencia por la misma disposición y que se incluyan en una nómina aprobada por decreto; en la modificación del Art. 59; en los artículos 41 y siguientes de la Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 y siguientes de la Ordenanza General de Urbanismo y Construcciones y artículos 5 letras d) y k), 6, 12, 63 letra i) y 65 letra b) de la ley Nº18.695, Orgánica Constitucional de Municipalidades.
+Considerando:
+1.- El decreto alcaldicio Ex. Nº131 del 19 de enero de 2007, que aprueba el Plan Regulador Comunal de Providencia, publicado en el Diario Oficial de fecha 23 de enero de 2007.
+2.- El decreto alcaldicio Ex. Nº1.042 del 4 de junio de 2008, que aprueba la Fe de Errata del Plan Regulador Comunal de Providencia, publicado en el Diario Oficial el 14 de junio de 2008 y todas sus modificaciones, así como la asignación de normas urbanísticas que le competen.
+3. La ley Nº20.791 publicada en el Diario Oficial del 29 de octubre de 2014, que modifica la Ley General de Urbanismo y Construcciones en materia de afectaciones de utilidad pública de los Planes Reguladores,
+Decreto:
