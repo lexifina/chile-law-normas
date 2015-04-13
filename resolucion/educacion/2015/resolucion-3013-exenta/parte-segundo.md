@@ -1,0 +1,1 @@
+Artículo segundo: Declárase, en consecuencia, cesada en el cargo antedicho la crítica de cine representante de la Federación de Medios de Comunicación Social y el Colegio de Periodistas, precedentemente individualizada.
