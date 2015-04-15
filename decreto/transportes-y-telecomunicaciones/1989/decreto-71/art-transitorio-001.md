@@ -1,1 +1,0 @@
-Artículo 1.° Las estaciones de televisión que no se ajusten a los parámetros técnicos establecidos en los artículos 21° del presente Plan, tendrán un plazo de 2 años, contados a partir de la publicación de éste en el Diario Oficial, para readecuar sus equipos e instalaciones.
