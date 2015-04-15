@@ -1,0 +1,1 @@
+1.- Aplíquese multa de 3 UTM, vigente a la fecha de pago; 2.- Páguese en cualquier oficina SAG a nivel nacional; 3.- Podrá pedir revisión de la resolución dentro de 10 días posteriores a la notificación, por escrito para ante el Director Nacional del SAG.
