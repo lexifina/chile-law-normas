@@ -1,0 +1,2 @@
+1º.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Arica y Parinacota, vehículo Station Wagon, marca Chevrolet, modelo Captiva LT Full AWD 2.4 AT, año 2015, número de patente GXZS15-7.
+2º.- Exceptúase de la utilización del distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, al vehículo asignado a la Defensoría Penal Pública individualizado precedentemente.
