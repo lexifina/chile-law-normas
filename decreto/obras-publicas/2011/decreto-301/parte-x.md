@@ -4,23 +4,26 @@
 Los Caminos Internacionales pertenecen a esta clasificación y son aquellos que presenten como función principal la integración del territorio a nivel internacional. Serán declarados por el (la) Presidente(a) de la República como Nacionales con carácter de Internacional en conformidad a lo que indica el artículo 25 del DFL Nº 850 MOP del 12/09/1997.
 2.2 Caminos Regionales:
 2.2.1 Caminos Regionales Principales: Caminos que
-presenten como función principal la conectividad
-dentro del territorio regional con la red de
-Caminos Nacionales, en cuanto unen un Camino
-Nacional, que no corresponda a Camino
-Longitudinal, con una capital provincial y
-capitales provinciales entre sí. Se incluyen en
-esta categoría, los que unen un Camino Nacional
-con un paso fronterizo, exceptuando los que
-hayan sido declarados como Nacional con
-carácter de Internacional por el Presidente de
-la República.
+presenten como función principal la
+conectividad dentro del territorio regional
+con la red de caminos nacionales, entre otros
+casos, unen un camino longitudinal con una
+capital comunal, otros caminos nacionales con
+una capital provincial o comunal, capitales
+provinciales entre sí, capital provincial
+con capital comunal, o tres o más capitales
+comunales entre sí. Se incluyen en esta
+categoría los que unen un Camino Nacional con
+un paso fronterizo, exceptuando los que hayan
+sido declarados como Nacional con carácter de
+Internacional por el Presidente de la República.
 2.2.2 Caminos Regionales Provinciales: Caminos que
 presenten como función principal la conectividad
-dentro del territorio provincial y con la red de
-Caminos Regionales Principales, en cuanto unen
-un Camino Regional Principal con una capital
-comunal y capitales comunales entre sí.
+dentro del territorio provincial y con la red
+de caminos regionales principales, entre otros
+casos, unen un camino regional principal con
+una capital comunal o dos capitales comunales
+entre sí.
 2.2.3 Caminos Regionales Comunales: Caminos que
 presenten como función principal la conectividad
 dentro del territorio comunal y con la red de
@@ -91,40 +94,56 @@ los identifique con la región y/o provincia en
 que están ubicados.
 3.2.1.1 Caminos Regionales Principales: Se
 numerarán en cada región y/o provincia
-con los números comprendidos entre el 10
-y el 99, ambos inclusive, respetando el
-acápite anterior y anteponiendo la letra
-correspondiente a la región y/o
+con los números comprendidos entre el
+10 y el 99, ambos inclusive, respetando
+el acápite anterior y anteponiendo la
+letra correspondiente a la región y/o
 provincia, según lo estipulado en el
 punto 3.2.1. Por ejemplo, un camino
 regional principal de la provincia de
-Valparaíso podrá ser F-26.
-En general se procurará asignar los
+Valparaíso podrá identificarse como F-26.
+En general, se procurará asignar los
 números menores del intervalo 10 a 99,
 al sector norte de la región o provincia
 y se utilizará una numeración creciente
-a medida que se avanza hacia el sur.
-Si en dos regiones o provincias
-adyacentes que posean diferente letra
-identificadora, la Dirección de Vialidad
-juzga conveniente asignar Camino
-Regional Principal a una misma
-ruta que las atraviesa, esta ruta
-conservará el mismo número mientras no
-cruce los Longitudinales de Arica
-(Chacalluta) a Punta Arenas (San Juan).
-Este número estará precedido por la
-letra correspondiente a la región o
-provincia por la cual se desarrolla
-y seguido de la letra correspondiente
-a la región o provincia a la que se
-dirige. Al pasar a la región o
-provincia vecina se conserva el
-número y se altera el orden de las
-letras. Por ejemplo: un Camino Regional
-Principal Interprovincial entre Arauco y
-Malleco se numerará: P-60-R, en Arauco y
-R-60-P en Malleco.
+a medida que se avanza hacia el Sur.
+Para el caso de los caminos
+interregionales, que se desarrollen
+por provincias que posean distinta
+letra identificadora, éste conservará
+el mismo número mientras no cruce los
+Caminos Longitudinales desde Arica
+(Chacalluta) por el norte a Punta
+Arenas (Río San Pedro) por el
+sur. Este número estará precedido por
+la letra correspondiente a la provincia
+por la cual se desarrolla y seguido de
+la letra correspondiente a la provincia
+de la región vecina. Por ejemplo: un
+Camino Regional Principal interregional
+entre la Provincia de Arauco (Región del
+Biobío) y la Provincia de Malleco (Región
+de la Araucanía), se identificará como
+P-60-R y R-60-P respectivamente.
+Para el caso de los caminos
+interprovinciales, que se desarrollen
+por provincias pertenecientes a una
+misma región y que posean distinta letra
+identificadora, éste conservará el mismo
+número, mientras no cruce los Caminos
+Longitudinales de Arica (Chacalluta)
+por el norte a Punta Arenas (Río San
+Pedro) por el sur. Este número estará
+precedido por la letra correspondiente
+a la provincia donde se inicia y seguido
+de la letra correspondiente a la
+provincia a la que se dirige. Por
+ejemplo: un Camino Regional Principal
+interprovincial que se inicia en la
+Provincia de Petorca y termina en la
+Provincia de Valparaíso (Región de
+Valparaíso), se nominará como E-30-F
+en toda su extensión.
 3.2.1.2 Caminos Regionales Provinciales,
 Comunales y de Acceso: Se numerarán
 en cada provincia con los números
