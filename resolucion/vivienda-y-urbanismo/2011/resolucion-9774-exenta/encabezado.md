@@ -1,7 +1,0 @@
-CREA UNIDAD ASESORA EN LA DIVISIÓN DE DESARROLLO URBANO, MODIFICA RESOLUCIÓN Nº 1.379 EXENTA, DE 2010, DETERMINA FUNCIONES DE LAS UNIDADES DE LA DIVISIÓN DE DESARROLLO URBANO Y DEROGA RESOLUCIÓN Nº 9.252 EXENTA, DE 2009
-Santiago, 28 de diciembre de 2011.- Hoy se resolvió lo que sigue:
-Núm. 9.774 exenta.- Vistos: La ley Nº 16.391; el decreto ley Nº 1.305 (V. y U.), de 1975; el DFL Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcción, en especial lo dispuesto en su artículo 4º; la resolución exenta Nº 1.379 (V. y U.), de 2010 que aprobó la estructura orgánica del Ministerio de Vivienda y Urbanismo, de las Secretarías Regionales Ministeriales, de los Servicios de Vivienda y Urbanización y del Parque Metropolitano de Santiago; la resolución exenta Nº 9.252 (V. y U.), de 2009; la resolución Nº 1.600 de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y,
-Teniendo presente:
-a) El artículo 4º del DFL Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcción y el artículo 12 del decreto ley Nº 1.305 (V. y U.), de 1975, que fijan funciones y atribuciones de la División de Desarrollo Urbano.
-b) La necesidad de adecuar la estructura orgánica en la División de Desarrollo Urbano, de esta Secretaría de Estado, fundamentada en la conveniencia de reagrupar funciones en sus unidades, en razón de la nueva estructura departamental y el logro de las políticas y programas ministeriales vigentes, dicto la siguiente
-Resolución:
