@@ -1,0 +1,8 @@
+ASIGNA Y ESTABLECE AUTORIZACIONES Y EXENCIONES QUE INDICA PARA CIRCULACIÓN DE VEHÍCULOS DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN Y DEJA SIN EFECTO DECRETO Nº 218 EXENTO, DE 2014, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO
+Núm. 54 exento.- Santiago, 21 de enero de 2015.- Vistos: Los artículos Nos 1 y 3 del decreto ley Nº 799, de 1974, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la circular Nº 35.593, de 1995, de la Contraloría General de la República, que imparte instrucciones sobre uso y circulación de vehículos estatales; el oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior; el decreto exento Nº 218, de 2014, de este Ministerio; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+Que mediante decreto Nº 218, de 2014, del Ministerio de Economía, Fomento y Turismo, se asignó y autorizó la circulación de vehículos de la Corporación de Fomento de la Producción para uso de su Vicepresidente Ejecutivo.
+Que, según consta en el oficio Nº 1, de 2015, de su Vicepresidente Ejecutivo, la Corporación de Fomento de la Producción ha renovado parte de la dotación de vehículos autorizados para el desempeño de sus funciones.
+Que, en razón de lo anterior, es necesario dejar sin efecto el decreto exento Nº 218 y dictar en su reemplazo un nuevo decreto que asigne y autorice el uso privativo al Vicepresidente Ejecutivo de los vehículos que se detallan en el articulado del presente decreto.
+Que asimismo, CORFO ha solicitado eximir estos vehículos de la obligación de uso de disco fiscal, dada la naturaleza de las funciones del Vicepresidente Ejecutivo.
+Decreto:
