@@ -1,6 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULOS DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN Y DEJA SIN EFECTO DECRETO Nº 179 EXENTO, DE 2012
-Núm. 218 exento.- Santiago, 25 de abril de 2014.- Visto: Los artículos Nos 1º, 2º, 3º y 6º del decreto ley Nº 799, de 1974, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 179, de 2012, del Ministerio de Economía, Fomento y Turismo; el oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior; el oficio Nº 4094, de fecha 9 de abril de 2014, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-Que la Corporación de Fomento de la Producción, en adelante Corfo, mediante oficio ordinario Nº4094, de fecha 9 de abril de 2014, ha solicitado dejar sin efecto decreto exento Nº179, de 2012, de esta cartera de estado, dictando en su reemplazo un decreto que asigne y autorice la circulación de vehículos de su dotación asignados a su Vicepresidente Ejecutivo.
-Que asimismo la Corfo, ha solicitado eximir estos vehículos de la obligación de uso de disco fiscal, dada la naturaleza de las funciones del Vicepresidente Ejecutivo.
-Decreto:
