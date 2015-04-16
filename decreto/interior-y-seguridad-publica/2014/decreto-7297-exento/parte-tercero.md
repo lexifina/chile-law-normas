@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto la autorización otorgada en el artículo primero del decreto exento 4.320, de fecha 21 de julio de 2014 , para circular en horario inhábil y en días sábados en la tarde, domingos y festivos, a los vehículos patente única DWCP.65, FJYL.88 y FCGJ.61.
