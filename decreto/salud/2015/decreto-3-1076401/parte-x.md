@@ -1,0 +1,3 @@
+1.- Desígnase al Sr. Cristian Marcelo Mignolet Cortés, RUN 11.969.434-5, en el cargo de Director del Servicio de Salud Araucanía Norte, grado 2º EUS, 80% de Asignación de Alta Dirección, en calidad de titular, por un período de tres años, a contar del 1 de enero de 2015.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Araucanía Norte".
