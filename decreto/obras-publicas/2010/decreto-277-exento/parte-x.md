@@ -41,7 +41,7 @@ K-25 Molina - Punta de Diamante - Cruce 115 CH.
 Ruta Costera:
 S/R Nuevo Trazado, Sector: Boyeruca - Puente
 Llico.
-J-956 Lipimávida - Llico por El Alto.
+J-956 Lipim�vida - Llico por El Alto.
 J-840 Pichibudi - Variante El Aquelarre.
 S/R Nuevo Trazado, Sector: Cruce Ruta J-60 -
 Puente Huenchullamí.
@@ -57,6 +57,7 @@ TALCA:
 . El sistema vial urbano que interconecta la Ruta 118 con la Ruta K-630, desde el límite urbano Norte hasta el límite urbano Sur, a través de Avenida Lircay, Avenida Circunvalación Río Claro, Avenida Ignacio Carrera Pinto, Avenida Colin.
 . El tramo urbano de la Ruta K-60, desde el límite urbano Poniente hasta su intersección con la Avenida Circunvalación Río Claro, a través de Camino a Pencahue.
 . El Sistema Vial que interconecta la Ruta 5 con las Rutas K-55 y 115-CH, desde el límite urbano oriente hasta la Ruta 5, a través de: 21 Norte, Av. Las Rastras, Av. Puertas Negras y Av. Pehuenche Sur.
+. El tramo urbano de la Ruta K-511, desde la Ruta 5 a la Ruta K-55, a través de: Av. Batalla de Lircay y Av. San Valentín.
 CAUQUENES:
 . El sistema vial urbano que interconecta la Ruta 128 y la Ruta M-50, desde el límite urbano Oriente hasta el límite urbano Norte, a través de Camino a Parral, Maipú, Avenida Sótero del Río Gundián, Bombero Venegas, Luis Manríquez y Camino a Chanco.
 CURICÓ:
