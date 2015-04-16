@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase a la Directora de Asesoría Jurídica, o quien la subrogue, como Inspector Técnico, quien deberá velar tanto por el fiel cumplimiento del presente acuerdo, como por la correcta ejecución del mismo y quien deberá ser notificado personalmente por Oficina de Partes del presente cometido funcionario.
