@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el decreto supremo Nº 136 , que otorgó la concesión de explotación de energía geotérmica denominada "Pellado" a la empresa Compañía de Energía SpA, reemplazando las tablas de coordenadas UTM insertas en sus considerandos quinto y sexto, por aquella que se indica en el considerando segundo del presente decreto.
