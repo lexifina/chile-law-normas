@@ -1,1 +1,0 @@
-Artículo único: Desígnase como representante del Ministerio de Educación en la Comisión de Desarrollo de Isla de Pascua a doña Alejandra Carimán Davis, Coordinadora Nacional de Programa Intercultural Bilingüe (PEIB).
