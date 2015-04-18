@@ -1,0 +1,7 @@
+ACEPTA RENUNCIA VOLUNTARIA QUE INDICA Y NOMBRA A MIREYA CECILIA DANILO BRZOVIC COMO EXPERTA EN CONSERVACIÓN Y RESTAURACIÓN, ANTE EL CONSEJO DE MONUMENTOS NACIONALES
+Núm. 89.- Santiago, 2 de marzo de 2015.- Considerando:
+Que, en atención a lo dispuesto en el artículo 2º letra o), de la ley Nº17.288, se designó ante el Consejo de Monumentos Nacionales, a don Andrés Hernán Soffia Vega, mediante el decreto supremo Nº506, de 2014, del Ministerio de Educación, cuya total tramitación no se llevó a cabo;
+Que, el Sr. Andrés Soffia Vega, ha puesto en conocimiento del Gabinete del Ministro de Educación, su renuncia voluntaria para asumir dicha función;
+Que, en mérito de lo anterior, corresponde dejar sin efecto el citado nombramiento, al mismo tiempo que se procede a designar a la arquitecta, doña Mireya Cecilia Danilo Brzovic, como representante ante el Consejo señalado, atendida su amplia trayectoria y experiencia en el campo de la conservación y restauración del patrimonio arquitectónico del país, y
+Visto: Lo dispuesto en los artículos 32 Nº10 y 35 de la Constitución Política de la República cuyo texto fue refundido, coordinado y sistematizado por el decreto supremo Nº100, de 2005, del Ministerio Secretaría General de la Presidencia; la ley Nº18.956; la ley Nº 17.288; la ley Nº19.928; el decreto supremo Nº503, de 2014 del Ministerio de Educación; el memorándum interno Nº1, del Sr. Andrés Soffia Vega, de 13/01/2015; la resolución Nº 1.600 de 2008, de la Contraloría General de la República,
+Decreto:
