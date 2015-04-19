@@ -1,7 +1,0 @@
-2º.- Determínase que el formato del cartel a que se refiere el número anterior, deberá reunir las características siguientes:
-a) El cartel deberá ser impreso en cartulina duplex de 220 gramos, color blanco, en tamaño tabloide (27 centímetros de ancho por 43 centímetros de alto), orientación vertical. La letra o fuente a utilizar será Arial Narrow.
-b) Todo el texto del cartel deberá estar enmarcado en un recuadro de 26 centímetros por 41 centímetros, grosor 8 puntos por el borde de la página, línea color azul (pantone 293). El recuadro debe ir sin color de fondo.
-c) El título deberá estar ubicado en la parte superior del cartel, enmarcado en un recuadro a fondo lleno color azul (pantone 293), de 2,5 centímetros de alto por 26 centímetros de ancho, centrado. El título deberá ir en dos líneas en letra mayúscula (alta) Arial Narrow 24, negrita, calada en blanco. Deberá estar centrado al medio sobre el recuadro azul.
-d) El texto del cartel deberá ir en fuente Arial Narrow 11 normal, cien por ciento negro, justificado a izquierda y derecha. Cada párrafo deberá estar separado por un espacio entre uno y otro.
-e) Los subtítulos del texto deberán ir separados del texto por un espacio y en letra Arial Narrow 11 color azul (pantone 293), en negrita, centrados al medio.
-f) Al final del texto y al centro del recuadro deberá incluirse el Escudo Nacional a todo color, cuya medida debe ser de 3,5 centímetros de alto por 5,0 centímetros de ancho.
