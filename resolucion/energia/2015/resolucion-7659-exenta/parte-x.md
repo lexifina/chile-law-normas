@@ -1,0 +1,3 @@
+1º En aquellos casos en que el titular o suplente de la Dirección Regional de Tarapacá del Servicio, por cualquier causa, se encuentra impedido de desempeñar el cargo y mientras se mantenga el impedimento, será subrogado por el Director Regional de Arica-Parinacota.
+2º Si la regla anterior no pudiere aplicarse por cualquier impedimento del Director Regional de Arica-Parinacota, la subrogancia será ejercida por el Director de la Región en funciones, territorialmente más cercano a la Dirección Regional de Tarapacá.
+3º Deróguese toda otra resolución en la parte que se contraponga a lo reglamentado en ésta.
