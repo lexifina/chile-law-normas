@@ -1,3 +1,0 @@
-1º.- Asígnase a los Secretarios Regionales Ministeriales de Salud de las Regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso, O'Higgins, Maule, Biobío, Araucanía, Los Lagos, Los Ríos, Magallanes, Aysén, Arica y Parinacota y Metropolitana el uso privativo de los vehículos que se detallan a continuación:
-2º.- Autorízase para circular durante los días sábados en la tarde, domingos y festivos, desprovistos del correspondiente disco distintivo a que se refiere el artículo 3º del decreto ley Nº 799, de 1974, a los vehículos señalados en el presente decreto.
-3º.- Déjase sin efecto el decreto exento Nº 761, de 11 de junio de 2009, del Ministerio de Salud .
