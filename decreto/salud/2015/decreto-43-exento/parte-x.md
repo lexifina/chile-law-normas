@@ -1,0 +1,1 @@
+Autorízase, conforme a lo dispuesto por el artículo 3º del decreto ley Nº799, de 1974, la circulación sin el disco distintivo estatal del vehículo marca Hyundai, Modelo Sonata YF GLS 2.0, año 2011, motor Nº G4KDAA624939, Chasis Nº KMHEC41BBBA253445, Inscripción DFRZ.85-7 de propiedad del Servicio de Salud Metropolitano Occidente, asignado al Director de dicha Institución.
