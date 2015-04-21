@@ -1,7 +1,0 @@
-AUTORIZA CIRCULACIÓN DE VEHÍCULOS FISCALES EN LOS TÉRMINOS QUE INDICA
-Núm. 50 exento.- Santiago, 22 de enero de 2014.- Vistos: El decreto ley Nº 799, de 1974, y sus modificaciones; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; el oficio Ord. Nº 779, de 5 de diciembre de 2001, del Ministerio del Interior, que imparte instrucciones sobre autorización de circulación de vehículos en días y horas inhábiles y sobre exención de uso de disco distintivo fiscal; el oficio circular Nº 26, de 2003, de los Ministerios de Hacienda y de Interior, que imparte instrucciones sobre dotaciones máximas y uso de vehículos institucionales en la Administración del Estado, y
-Considerando:
-- Que para el mejor desempeño de las funciones inherentes a las Secretarías Regionales Ministeriales de Salud, en especial las tareas de fiscalización que se desarrollan en terreno, se hace necesario que sus funcionarios puedan usar en días y horas inhábiles los automóviles destinados a dicha repartición pública.
-- Que el Jefe de la División de Administración y Finanzas por memorándum Nº B43/6462, de 16 de diciembre de 2013, solicita actualizar la autorización para circulación de vehículos fiscales de propiedad de la Subsecretaría de Salud Pública, debido a los cambios en la flota de vehículos.
-- Que, por lo anteriormente expuesto, dicto el siguiente
-Decreto:
