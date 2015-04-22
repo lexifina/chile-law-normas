@@ -1,0 +1,1 @@
+Artículo único: Déjese sin efecto el decreto exento Nº 4.167, de fecha 29 de octubre de 2013, del Ministerio del Interior y Seguridad Pública , Subsecretaría de Prevención del Delito, publicado en el Diario Oficial con fecha 21 de diciembre de 2013.
