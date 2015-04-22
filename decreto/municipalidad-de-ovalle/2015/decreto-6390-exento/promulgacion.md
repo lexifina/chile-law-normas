@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Secretaría Comunal de Planificación, Dirección de Administración y Finanzas, Dirección de Asesoría Jurídica, Dirección de Obras Municipales, Unidad de Control, H. Concejo Municipal, interesados.- Archívese.- Claudio Rentería Larrondo, Alcalde.- Ana María Araya Paris, Secretaria Municipal.
