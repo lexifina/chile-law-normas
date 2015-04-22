@@ -1,0 +1,1 @@
+Artículo segundo: Se exceptúan de la extensión del decreto supremo Nº 61 los valores establecidos en la "Tabla Nº 5: A.V.I. Labores de Ampliación" del numeral 2.2. del artículo primero de dicho decreto.
