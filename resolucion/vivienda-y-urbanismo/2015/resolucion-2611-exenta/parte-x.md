@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Operaciones Habitacionales dependiente del Servicio de Vivienda y Urbanización, Región del Biobío, con desempeño en la ciudad de Concepción, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2014.
