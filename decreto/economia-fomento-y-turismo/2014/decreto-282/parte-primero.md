@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 24 de diciembre de 2014, a don José Miguel Burgos González, cédula nacional de identidad Nº 8.663.391-4, en el cargo de Director Nacional del Servicio Nacional de Pesca y Acuicultura, grado 3 EUS.
