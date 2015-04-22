@@ -1,0 +1,3 @@
+Artículo primero: Extiéndase la vigencia del decreto supremo Nº 61 hasta el 31 de diciembre de 2015.
+Dicha prórroga comprenderá la extensión de las disposiciones que regulan las calificaciones de instalaciones troncales, la identificación del área de influencia común, el valor de transmisión por tramo de los sistemas troncales, todos los pagos por peajes, cargos únicos e ingresos tarifarios, fórmulas de indexación y las condiciones de aplicación contemplados en dicho decreto para el año 2014, con excepción de lo señalado en el artículo segundo del presente decreto.
+Para los efectos del inciso anterior, entiéndase incorporado en el Período Tarifario a que hace referencia el decreto supremo Nº 61 el año calendario 2015.
