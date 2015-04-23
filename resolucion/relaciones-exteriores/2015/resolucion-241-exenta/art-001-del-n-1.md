@@ -1,0 +1,1 @@
+Artículo 1: La presente Norma Específica de Participación Ciudadana de la Agencia de Cooperación Internacional de Chile (en adelante AGCI), regula las modalidades formales y específicas de participación que tendrán las personas y organizaciones en el ámbito de su competencia.
