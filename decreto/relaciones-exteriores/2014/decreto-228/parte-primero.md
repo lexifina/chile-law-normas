@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1556 (2004); 1591 (2005); 1672 (2006); 1945 (2010); 2035 (2012) y 2138 (2014), aprobadas por el Consejo de Seguridad de las Naciones Unidas referidas a la situación en Sudán.
