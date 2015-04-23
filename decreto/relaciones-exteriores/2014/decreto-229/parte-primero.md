@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1.521 (2003); 1.532 (2004); 1.683 (2006); 1.689 (2006); 1.731 (2006); 1.753 (2007); 1.903 (2009); 1.961 (2010) y 2.128 (2013), aprobadas por el Consejo de Seguridad de las Naciones Unidas referidas a la situación en Liberia.
