@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1.572 (2004); 1.643 (2005); 1.893 (2009); 1.946 (2010); 1.975 (2011); 1.980 (2011); 2.045 (2012); 2.101 (2013) y 2.153 (2014), aprobadas por el Consejo de Seguridad de las Naciones Unidas referidas a la situación en Cote d'Ivoire.
