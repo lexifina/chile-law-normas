@@ -1,0 +1,9 @@
+APRUEBA NÓMINA DE DAMNIFICADOS BENEFICIADOS DEL LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL D.S. N° 49, DE 2011, QUE FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL D.S. N° 105, DE 2014, PARA LOS DAMNIFICADOS POR EL INCENDIO DEL MES DE ABRIL DE 2014, CORRESPONDIENTE AL MES DE MARZO DE 2015
+Santiago, 20 de abril de 2015.- Hoy se resolvió lo que sigue:
+Núm. 2.631 exenta.
+Visto:
+a) El DS N°49 (V. y U.), de 2011 , que fue reemplazado por el artículo 1° del DS N°105 (V. y U.), de 2014, que reglamenta el Programa Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N°110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2015 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N°49 (V. y U.), de 2011;
+c) La resolución exenta N°554 (V. y U.), de fecha 27 de enero de 2015 , y sus modificaciones, que establece llamado especial para el otorgamiento de subsidios habitacionales regulados por el DS N°1 y el DS N°49, ambos de Vivienda y Urbanismo de 2011, para los damnificados por el incendio de abril de 2014, que afectó a la comuna de Valparaíso, y
+Considerando: Que mediante la resolución señalada en el Visto c) precedente, se estableció llamado especial, en la comuna de Valparaíso, para el otorgamiento de subsidios habitacionales del DS N°1 y el DS N°49, ambos de Vivienda y Urbanismo de 2011, para los damnificados por el incendio de abril de 2014, que afectó a la comuna de Valparaíso, en las alternativa de postulación individual con proyecto habitacional en sitio propio y densificación predial en condominios, a quienes hubiesen realizado su solicitud de inscripción e ingreso al sistema computacional respectivo, hasta el día 31 de marzo de 2015, dicto la siguiente
+Resolución:
