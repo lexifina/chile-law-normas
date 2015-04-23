@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones: 687 (1991), 707 (1991), 778 (1992), 1483 (2003), 1518 (2003) y 1546 (2004), aprobadas por el Consejo de Seguridad de las Naciones Unidas referidas a la situación en Irak y Kuwait.
