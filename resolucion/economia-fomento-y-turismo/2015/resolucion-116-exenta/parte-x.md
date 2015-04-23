@@ -1,4 +1,4 @@
-1.- La distribución de las cuotas de imprevistos para las pesquerías contempladas en el artículo 29 transitorio de la ley Nº 20.657 , año 2015, serán los siguientes:
+1.- La distribución de las cuotas de imprevistos para las pesquerías contempladas en el artículo 29 transitorio de la ley Nº 20.657, año 2015, serán los siguientes:
 .
 2.- Las cuotas señaladas en el numeral anterior se asignarán de conformidad con los criterios previstos en la resolución exenta Nº 783, de 2014, rectificada mediante resolución exenta Nº 1.166, de 2014, ambas de esta Subsecretaría, para las pesquerías contempladas en el artículo 29 transitorio de la ley Nº 20.657.
 3.- La presente resolución podrá ser impugnada mediante la interposición del recurso de reposición contemplado en el artículo 59 de la ley 19.880, ante esta misma Subsecretaría y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que procedan de conformidad con la normativa vigente.
