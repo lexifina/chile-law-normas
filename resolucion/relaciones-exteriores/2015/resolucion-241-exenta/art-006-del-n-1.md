@@ -1,0 +1,1 @@
+Artículo 6.- La Agencia de Cooperación Internacional de Chile dará anualmente cuenta a la ciudadanía de la gestión de sus políticas, planes, programas, acciones y de su ejecución presupuestaria, que se llevará a efecto entre el mes marzo y antes del 15 de abril del año siguiente.
