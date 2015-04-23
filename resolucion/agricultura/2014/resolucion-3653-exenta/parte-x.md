@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº4.893 de 2013 que establece requisitos fitosanitarios de importación para tubérculos de papa (Solanum tuberosum L.) destinados a consumo, procedentes de Uruguay, en lo siguiente:
+1.1 Elimínese del resuelvo 2.2 las plagas "Ralstonia solanacearum raza 1" y "Ditylenchus dipsaci (excepto poblaciones chilenas)" quedando: "El envío se encuentra libre de Phytophthora insfestans tipo de apareamiento A2, de acuerdo con el resultado de un análisis oficial de laboratorio".
