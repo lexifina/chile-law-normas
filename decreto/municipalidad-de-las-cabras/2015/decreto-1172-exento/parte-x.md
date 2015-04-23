@@ -1,0 +1,1 @@
+1.- Apruébase, la siguiente nómina de desafectación de vialidades del Plan Regulador Comunal de Las Cabras y Plan Seccional Lago Rapel, que fue realizada acogiéndose a ley Nº 20.791 de fecha 29 de octubre de 2014:
