@@ -1,0 +1,1 @@
+Artículo 58 bis.- Toda actividad que implique corte, desbaste, torneado, pulido, perforación, tallado y, en general, fracturamiento de materiales, productos o elementos que contengan sílice, deberá realizarse aplicando humedad a la operación u otro método de control si no es factible la humectación.
