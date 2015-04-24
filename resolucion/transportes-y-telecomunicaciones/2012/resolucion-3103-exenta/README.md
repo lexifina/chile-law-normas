@@ -1,6 +1,6 @@
 # Resolución 3103 EXENTA de 2012, Ministerio de Transportes y Telecomunicaciones: MODIFICA RESOLUCIÓN Nº 403 EXENTA, DE 2008, NORMA TÉCNICA SOBRE REQUISITOS DE SEGURIDAD APLICABLES A LAS INSTALACIONES Y EQUIPOS QUE INDICA, DE SERVICIOS DE TELECOMUNICACIONES QUE GENERAN ONDAS ELECTROMAGNÉTICAS, FIJANDO TEXTO REFUNDIDO DE LA MISMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1041108&idVersion=2014-08-08>
-- Date: 2014-08-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de agosto de 2014 (2014-08-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1041108&idVersion=2015-04-24>
+- Date: 2015-04-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de abril de 2015 (2015-04-24))
 - Text layer: html
 - Units: 24
