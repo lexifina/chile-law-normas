@@ -1,6 +1,6 @@
 1.- Llámase a partir de la fecha de publicación en el Diario Oficial de la presente resolución y hasta el día 31 de marzo del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para las regiones si esto sucede antes de esa fecha, a postulación extraordinaria de proyectos del Programa de Protección del Patrimonio Familiar en sus Títulos II y III, para la reparación de viviendas de familias damnificadas por los sismos ocurridos el 1 y 2 de abril de 2014, en las regiones de Arica y Parinacota y de Tarapacá, conforme a las disposiciones del DS Nº 255 (V. y U.), de 2006, y sus modificaciones, y del DS Nº 104 (de Interior) de 1977, y sus modificaciones. Sólo podrán postular a las respectivas selecciones de este llamado los proyectos que cuenten con Certificado de Calificación otorgado por SERVIU de las regiones de Arica y Parinacota y de Tarapacá, antes de las siguientes fechas de cierre de los procesos de postulación:
 Primera selección: 27 de Febrero de 2015
-Segunda selección: 31 de Marzo de 2015
+Segunda selección: 1 de abril de 2015
 Tercera selección: 29 de Mayo de 2015
 Cuarta selección: 31 de Julio de 2015
 Quinta selección: 30 de Septiembre de 2015
