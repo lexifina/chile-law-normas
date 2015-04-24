@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Katia Trusich Ortiz, Ministra de Economía, Fomento y Turismo (S).- Alberto Arenas de Mesa, Ministro de Hacienda.- María Fernanda Villegas Acevedo, Ministra de Desarrollo Social.- Javiera Blanco Suárez, Ministra del Trabajo y Previsión Social.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribe, para su conocimiento.- Saluda atentamente a usted, Katia Trusich Ortiz, Subsecretaria de Economía y Empresas de Menor Tamaño.
