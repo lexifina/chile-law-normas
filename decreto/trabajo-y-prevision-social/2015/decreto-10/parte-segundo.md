@@ -1,0 +1,1 @@
+Segundo: Cúmplase con lo dispuesto en el artículo 48 de la Ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de los órganos de la Administración del Estado, publicándose la presente resolución en el Diario Oficial.
