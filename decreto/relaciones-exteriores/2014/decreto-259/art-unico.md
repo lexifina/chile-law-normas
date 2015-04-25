@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Moldova, sobre Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y de Servicio, suscrito en Chisinâu, el 18 de julio de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
