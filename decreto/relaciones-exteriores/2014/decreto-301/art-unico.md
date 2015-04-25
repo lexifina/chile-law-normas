@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia sobre la Protección Mutua de la Información Secreta en el Ámbito de la Cooperación Técnico Militar, suscrito en Santiago, el 7 de diciembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
