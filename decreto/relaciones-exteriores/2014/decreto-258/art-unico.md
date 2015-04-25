@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno del Reino de Dinamarca en Materia de Programa de Vacaciones con Permiso de Trabajo (Working Holiday Programme), suscrito en Copenhague, Dinamarca, el 8 de diciembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
