@@ -1,0 +1,1 @@
+Artículo segundo.- La presente ley entrará en vigencia a contar del día siguiente al de su publicación en el Diario Oficial, salvo en lo que respecta a los numerales 4), 5), 7), 8) y 9) del artículo único, que comenzarán a regir el primer día del cuarto mes contado desde dicha publicación.
