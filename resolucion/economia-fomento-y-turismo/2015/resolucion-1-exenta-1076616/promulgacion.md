@@ -1,0 +1,1 @@
+Puerto Montt, 9 de abril de 2015.- Juan Gutiérrez Pedreros, Director Zonal de Pesca de la X Región de Los Lagos.
