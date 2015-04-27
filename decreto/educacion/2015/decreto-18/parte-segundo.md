@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que demanda el presente decreto a la asignación 09.01.20.24.01.265 "Subvención Educacional Pro-Retención, ley Nº 19.873", de la ley Nº 20.798, de Presupuestos para el Sector Público correspondiente al año 2015.
