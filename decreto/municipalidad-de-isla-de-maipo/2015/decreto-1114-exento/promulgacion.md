@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial del mes de abril de 2015 este decreto exento que se pronuncia respecto de la desafectación de los tramos proyectados en el Plan Regulador de la comuna de Isla de Maipo. Publíquese en la página web municipal y hecho archívese.- Carlos Adasme Godoy, Alcalde.- María Inés Soto Bradley, Secretario Municipal.
