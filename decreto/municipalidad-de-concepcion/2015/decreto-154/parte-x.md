@@ -1,0 +1,5 @@
+1. Déjense sin efecto las declaratorias de utilidad pública que se indican en la siguiente nómina y que afectan a los terrenos destinados a circulaciones, plazas y parques, incluidos sus ensanches, en el Plan Regulador de Concepción aprobado por decreto Nº 141 del 31.08.1982, del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial de fecha 20.10.1982 y sus modificaciones posteriores:
+.
+2. Déjense sin efecto las declaratorias de utilidad pública que se indican en la siguiente nómina y que afectan a los terrenos destinados a circulaciones, plazas y parques, incluidos sus ensanches, en el Plan Regulador de Concepción aprobado por decreto alcaldicio Nº 148 del 05.03.2004 que aprobó el nuevo Plan Regulador Comunal de Concepción, publicado en el Diario Oficial con fecha 22.04.2004 y sus modificaciones posteriores:
+.
+3.- El presente decreto y sus disposiciones comenzarán a regir a contar del día 29 de abril de 2015, dejándose sin efecto cualquier disposición anterior sobre la materia.
