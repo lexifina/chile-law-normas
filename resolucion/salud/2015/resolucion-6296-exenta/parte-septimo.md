@@ -1,0 +1,1 @@
+Séptimo: Establézcase que,en episodios de Preemergencia y Emergencia Ambiental, todas las prohibiciones establecidas precedentemente regirán desde las 18:00 hrs. hasta las 06:00 hrs., del día siguiente.

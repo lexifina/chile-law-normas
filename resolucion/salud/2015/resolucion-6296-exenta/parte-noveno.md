@@ -1,0 +1,1 @@
+Noveno: Para el cumplimiento de todo lo anterior, la Autoridad Sanitaria, a través de la Unidad de Comunicaciones, pondrá en conocimiento de la población, al menos con 22 horas de anticipación, en la página web www.seremisalud9.cl, la obligación de cumplir con las prohibiciones precedentes, según corresponda al estado de preemergencia ambiental o emergencia ambiental.
