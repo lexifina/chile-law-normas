@@ -1,0 +1,2 @@
+Anótese, comuníquese, notifíquese por la Asesoría Urbana, transcríbase a Alcaldía, Administración Municipal, Concejo Municipal y a las Direcciones de Control, Administración y Finanzas, Tesorería Municipal, Dirección de Obras Municipales, Comunicaciones, Jurídica, SECPLAC, Secretaría Municipal, Oficina de Partes y Reclamos, publíquese en la página web del Municipio y hecho, archívese.
+Lo que comunico a Ud. para su conocimiento y fines que corresponda.- Nicolás Pizarro Juliá, Alcalde Subrogante.- Marcelo San Martín Bravo, Secretario Municipal, Subrogante.
