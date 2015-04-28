@@ -1,0 +1,1 @@
+Sexto: Exceptúense de estas prohibiciones, salvo de la indicada en el numeral precedente, los Establecimientos de Larga Estadía para Adultos Mayores (ELEAM), Establecimientos Educacionales y Recintos Asistenciales de Salud.

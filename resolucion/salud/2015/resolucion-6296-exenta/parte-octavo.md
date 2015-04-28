@@ -1,0 +1,1 @@
+Octavo: Téngase presente que de acuerdo al decreto supremo Nº 78 del año 2009, del Ministerio Secretaría General de la Presidencia, que establece Plan de Descontaminación Atmosférica de Temuco y Padre Las Casas, está prohibido el uso de leña cuya humedad sea superior a un 25%.
