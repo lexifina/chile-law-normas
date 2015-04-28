@@ -1,0 +1,2 @@
+Anótese, comuníquese y archívese el presente decreto y su publicación en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, en la Municipalidad de Providencia y publíquese en la página web Municipal.- Josefa Errázuriz Guilisasti, Alcaldesa.- María Raquel de la Maza Quijada, Secretaria Municipal.
+Lo que comunico a Ud. para su conocimiento.- Saluda a Ud., María Raquel de la Maza Quijada, Secretaria Municipal.
