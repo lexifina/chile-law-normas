@@ -1,0 +1,1 @@
+Quinto: En episodios de Preemergencia y Emergencia Ambiental, prohíbanse las actividades deportivas y las clases de educación física en cualquier establecimiento de educación, ya sean realizadas en un recinto cerrado o al aire libre, en toda la comuna de Temuco y Padre Las Casas.
