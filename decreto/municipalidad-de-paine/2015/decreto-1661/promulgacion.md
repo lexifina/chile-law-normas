@@ -1,0 +1,1 @@
+Anótese, comuníquese y remítase el presente decreto a las Direcciones Municipales que corresponda; hecho, archívese.- Sebastián Camiruaga Marshall, Administrador Municipal.- Francisco Llanos Clavijo, Secretario Municipal (S).
