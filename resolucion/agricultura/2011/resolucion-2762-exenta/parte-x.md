@@ -36,17 +36,12 @@ mataderos, CFA o predios lazaretos.
 veterinarios acreditados (MVA).
 2.15 Autorizar la entrada de animales de predios
 infectados o cuarentenados a recintos de rodeo.
-3. En el control obligatorio se aplicarán, según corresponda, las medidas sanitarias indicadas en el numeral anterior, considerando las siguientes zonas geográficas:
-3.1 Zona I: Predios ubicados en las Regiones
-de la Araucanía, de Los Ríos, de Los Lagos,
-de Aysén del General Carlos Ibáñez del
-Campo, de Magallanes y Antártica Chilena
-y de la provincia de Arauco, de la Región
-del Biobío.
-3.2 Zona II: Predios ubicados en las restantes
-regiones del país.
+3. El control obligatorio de la tuberculosis se aplicará considerando las siguientes zonas epidemiológicas en el territorio nacional:
+Zona de erradicación Norte: Predios bovinos ubicados en las Regiones de Arica-Parinacota, Tarapacá y Antofagasta.
+Zona de control: Predios bovinos ubicados en las Regiones de Atacama, Coquimbo, Valparaíso, Metropolitana, O'Higgins, Maule, y Biobío, exceptuando la Provincia de Arauco.
+Zona de erradicación Sur: Predios ubicados en las Regiones de La Araucanía, de Los Ríos, de Los Lagos, de Aysén del General Carlos Ibáñez del Campo, de Magallanes y Antártica Chilena y de la Provincia de Arauco, de la Región del Biobío.
 4. Para efectos de la presente resolución se entenderá por predio, todo lugar físico, con límites definidos, que cuente con un RUP, donde exista una unidad o sistema productivo de animales, independiente de la cantidad y si éstos se encuentran en forma temporal o permanente.
-5. Se prohíbe el traslado de bovinos de predios ubicados en la zona II de control hacia la zona I de erradicación, salvo las siguientes excepciones:
+5. Se prohíbe el traslado de bovinos de predios ubicados en la zona de control hacia las zonas de erradicación, salvo las siguientes excepciones:
 a. Animales provenientes de predios declarados oficialmente libres de tuberculosis.
 b. Animales con destino a mataderos o CFA con inspección veterinaria del Servicio.
 c. Animales menores de 12 meses, siempre que cumplan con los requisitos:
@@ -139,8 +134,8 @@ ingreso.
 11. En caso de predios libres que se infectan con hasta 2 animales reactores, y los siguientes chequeos son clasificados como negativos, será posible acortar su período de saneamiento y/o cuarentena, pudiendo optar nuevamente a la declaración oficial de predio libre. Para esto, deberá mantener una frecuencia de 3 chequeos negativos efectuados en un lapso de 90 a 120 días entre los chequeos negativos. Se mantiene la eliminación a matadero de los animales expuestos mientras dure la cuarentena.
 12. Respecto a la medida sanitaria de cuarentena:
 12.1 Se aplicará en todos los predios infectados
-por tuberculosis bovina que se ubiquen en la
-zona I.
+por tuberculosis bovina que se ubiquen en
+las zonas de erradicación.
 Adicionalmente, durante los años 2011 y 2012,
 el Servicio podrá establecer esta medida,
 cuando posea antecedentes históricos basados
@@ -277,9 +272,10 @@ cuarentenado, según corresponda.
 al Servicio que permita en caso necesario
 determinar el predio de origen de los animales.
 15. El recinto ferial tendrá las siguientes obligaciones:
-15.1 En los recintos de la zona I, instruir que al
-término del remate de terneros provenientes de
-predios cuarentenados, sean trasladados a su
+15.1 En los recintos de las zonas de erradicación,
+instruir que al término del remate de
+terneros provenientes de predios
+cuarentenados, sean trasladados a su
 destino final con formulario de movimiento
 animal (FMA), manteniendo su identificación
 con DIIO y registrando la información en el
@@ -290,10 +286,10 @@ animales provenientes de predios infectados o
 cuarentenados por tuberculosis bovina y sólo
 con destino a matadero, CFA o predio
 lazareto.
-15.3 Los recintos feriales ubicados en la zona II de
+15.3 Los recintos feriales ubicados en la zona de
 control podrán autorizar la salida de animales
-directamente a mataderos o CFA ubicados en la
-zona I de erradicación siempre que cuenten con
+directamente a mataderos o CFA ubicados en las
+zonas de erradicación siempre que cuenten con
 inspección médico veterinaria SAG, debiendo
 colocar en el formulario de movimiento animal
 (FMA) el timbre o etiqueta de color rojo con
@@ -360,10 +356,9 @@ Pecuario (RUP),
 en su solicitud de autorización, el
 detalle del o los predios que aportarán
 animales, indicando aquellos que
-pertenecen a la zona de I de
-erradicación.
-18.3 Los recintos de rodeo de la zona I
-de erradicación no podrán permitir
+pertenecen a las zonas de erradicación.
+18.3 Los recintos de rodeo de las zonas de
+erradicación no podrán permitir
 la entrada de animales que hayan
 permanecido en predios infectados o
 cuarentenados. No obstante lo
@@ -373,11 +368,10 @@ siempre que se trate de un único
 predio de origen y regresen
 posteriormente al mismo predio.
 18.4 Los propietarios de un predio
-ubicado en la Zona I de
-erradicación que deseen movilizar
-animales para participar en
-actividades de rodeo ubicado en la
-Zona II de control y cuyos
+ubicado en las zonas de erradicación
+que deseen movilizar animales para
+participar en actividades de rodeo
+ubicado en la Zona de control y cuyos
 bovinos requieren sean devueltos
 a su predio de origen, estarán
 obligados a cumplir con lo
@@ -457,7 +451,7 @@ matadero.
 19.3 Enviar al Servicio toda la información indicada
 anteriormente y la información de salida de
 animales.
-20. Todos los predios lecheros ubicados en la Zona I, deberán efectuar un diagnóstico anual de tuberculosis, en los términos establecidos por el Servicio.
+20. Todos los predios lecheros ubicados en las zonas de erradicación, deberán efectuar un diagnóstico anual de tuberculosis, en los términos establecidos por el Servicio.
 21. Establécese la compartimentación como herramienta para avanzar en el reconocimiento oficial de una condición sanitaria de libre de tuberculosis en una determinada subpoblación animal, para lo cual, el Servicio emitirá un Certificado Oficial que señale dicha condición.
 Un compartimento estará conformado por la totalidad de predios que abastecen una planta receptora de materias primas.
 Una planta lechera podrá adscribirse voluntariamente a utilizar la compartimentación, pero una vez inscrito, las actividades son obligatorias.
