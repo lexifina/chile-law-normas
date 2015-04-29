@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Biblio-Educa de la Iglesia Pentecostal", con domicilio en la ciudad de Los Ángeles, provincia y Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de septiembre de 2010, 31 de mayo de 2012 y 30 de enero de 2013, otorgadas ante el Notario Público y Conservador de Minas de la comuna de Talcahuano, don Gastón Ariel Santibáñez Torres.
