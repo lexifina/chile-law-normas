@@ -1,0 +1,4 @@
+1.- Modifíquese, para la Región de Antofagasta y la Región de Atacama para las líneas de financiamiento de proyectos de carácter local y regional, y para todas las regiones del país en la línea de financiamiento de proyectos de carácter nacional, el punto 5.4. de las Bases Administrativas y Técnicas del Fondo de Fortalecimiento de las Organizaciones de Interés Público del año 2015, tanto en lo relativo a las postulaciones online como en papel.
+2.- Establézcase como nuevo plazo de postulación online el día 24 de abril de 2015 y, de postulación en papel, el día 17 de abril de 2015; ambos hasta las 13:00 horas.
+3.- Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimaren procedentes.
+4.- Las bases administrativas y anexos que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodefortalecimiento.gob.cl.
