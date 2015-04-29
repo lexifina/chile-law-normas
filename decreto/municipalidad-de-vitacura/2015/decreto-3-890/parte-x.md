@@ -1,0 +1,3 @@
+1.- Déjese sin efecto las declaratorias de utilidad pública que a continuación se señalan:
+2.- Las normas urbanísticas aplicables a los territorios donde fueron dejados sin efecto las declaratorias de utilidad pública serán aquellas individualizadas para cada caso en los decretos alcaldicios señalados en los numerales 7, 8, 9, 10, 11 y 12 de los Vistos del presente decreto. Lo anterior, de acuerdo a lo establecido en el numeral 5.2 de la Circular Ord. 654, de fecha 18.12.2014, de la Secretaría Ministerial de Vivienda y Urbanismo.
+3.- Publíquese el presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el numeral 5.1 de la Circular Ord. 654, de fecha 18.12.2014, de la Secretaría Ministerial de Vivienda y Urbanismo.
