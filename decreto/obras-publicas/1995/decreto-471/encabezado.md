@@ -1,2 +1,0 @@
-DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE Núm. 471.- Santiago, 31 de Agosto de 1995.- Vistos: Estos antecedentes; Oficio del Instituto Nacional de Normalización Ref. 11369-400 de 24 de Julio de 1995, Of. Ord. N° 1172 de 14 de Agosto de 1995, de la Superintendencia de Servicios Sanitarios, Ord. N° 1152 de fecha 22 de Agosto de 1995 de la Dirección General de Obras Públicas, dependiente de esta Secretaría de Estado, y lo dispuesto en el Decreto Supremo Ministerio del Interior N° 654 de 1994.
-D e c r e t o:
