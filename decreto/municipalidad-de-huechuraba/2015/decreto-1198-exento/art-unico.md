@@ -1,0 +1,3 @@
+Artículo único.- Apruébese la nómina de vías cuyos terrenos formaban parte de la faja que en el Plan Regulador Comunal de Huechuraba, estaban afectas a declaratoria de utilidad pública, declaratoria que fue restituida por la Ley Nº20.791.
+La nómina de vías, sus tramos y sus características cuya declaratoria de utilidad pública queda sin efecto, de acuerdo a lo dispuesto en el artículo transitorio de la Ley Nº20.791 son las que se señalan en cuadro siguiente:
+NÓMINA DE VIAS ESTRUCTURANTES DEL PLAN REGULADOR COMUNAL DE HUECHURABA CUYA DECLARATORIA DE UTILIDAD PÚBLICA QUEDA SIN EFECTO, DE ACUERDO A LO DISPUESTO EN EL ARTÍCULO TRANSITORIO DE LA LEY 20.791
