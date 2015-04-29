@@ -1,0 +1,3 @@
+1.- Prorrógase por el plazo de seis meses la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, dispuesta por decreto Nº 3/253, Secc. 1a, de fecha 28 de enero de 2015, de la I. Municipalidad de Vitacura , a contar del día 4 de febrero de 2015, para el sector conformado por los predios que se localicen total o parcialmente bajo el Área de Riesgo Natural Geofísico asociado a remoción en masa R-5 graficada en el actual Plan Regulador vigente, de la comuna de Vitacura.
+2. La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna de Vitacura.
+3. Sirva la presente resolución como suficiente y atento oficio remisor.
