@@ -1,0 +1,4 @@
+LEY NÚM. 20.833
+OTORGA FINANCIAMIENTO A LA RECONSTRUCCIÓN DE LA ZONA NORTE AFECTADA POR EL SISTEMA FRONTAL DE MAL TIEMPO ACAECIDO A PARTIR DEL 25 DE MARZO DEL AÑO 2015
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
