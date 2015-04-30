@@ -1,0 +1,1 @@
+Artículo único.- Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica Iquique (en formación), con el Nº407 de fecha 29 de mayo de 2014, organizado por la Corporación Centro de Formación Técnica Iquique, ubicado en calle Baquedano Nº 151, de la ciudad de Iquique.
