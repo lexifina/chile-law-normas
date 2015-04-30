@@ -1,0 +1,1 @@
+Séptimo: La vigencia de las medidas extraordinarias establecidas en el presente acto administrativo se extenderá hasta el día 30 de septiembre del año 2015, sin perjuicio de poner término anticipado si las condiciones así lo permiten.
