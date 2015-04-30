@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 8 de abril de 2015, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación del H. Consejo de Rectores de las Universidades Chilenas, el académico Sr. Víctor Mario Bórquez Núñez, cédula nacional de identidad Nº 8.709.909-1.
