@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Michelle Bachelet Jeria, Presidenta de la República, Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública, Jorge Burgos Varela, Ministro de Defensa Nacional.
