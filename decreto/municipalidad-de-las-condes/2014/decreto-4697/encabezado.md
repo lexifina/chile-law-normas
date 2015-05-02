@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR LIMPIEZA E HIGIENE DE PROPIEDAD QUE SEÑALA
+Sección 1ª Núm. 4.697.- Las Condes, 24 de diciembre de 2014.
+Vistos y teniendo presente:
+El ingreso Insp. Nº1.332 de fecha 20 de junio de 2014; las visitas efectuadas por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada entre Colina Miravalle Nº 9675 y Avda. Vital Apoquindo, Rol de Avalúo 3068-14, perteneciente a la Sra. Eva Margarita Valdivia Ramírez, RUT 3.858.231-3, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada; el Inf. DOM Nº309/2014 de fecha 17 de julio de 2014 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley Nº19.880, y en uso de las facultades que me confieren los arts. 56 y 63 del DFL Nº1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicado en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
