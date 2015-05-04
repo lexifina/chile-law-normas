@@ -1,1 +1,0 @@
-Artículo segundo: Adóptense por el Departamento de Ciudadanía y Cultura, a través de su Sección de Patrimonio Cultural -o la dependencia que le suceda en sus funciones-, las medidas pertinentes para la correcta implementación y funcionamiento del Comité de Patrimonio Cultural Inmaterial de Chile, así como de los Comités Técnico e Institucional que lo componen.
