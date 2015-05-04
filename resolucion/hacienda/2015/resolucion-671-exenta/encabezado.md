@@ -1,0 +1,14 @@
+APRUEBA NORMATIVA PARA LA APLICACIÓN DE LA LEY Nº 20.730
+Núm. 671 exenta.- Santiago, 22 de abril de 2015.
+Vistos:
+Lo dispuesto en los incisos primero y segundo del artículo 8º de la Constitución Política de la República; los artículos 3º, inciso segundo, y 13 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 16 de la Ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; el artículo 1º de la Ley Nº 20.285, sobre Acceso a la información pública; la Ley Nº 20.730, que regula el Lobby y las gestiones que representen intereses particulares ante la autoridades y funcionarios; la resolución 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; el decreto Nº 1.600, de 2014, del Ministerio de Hacienda, y
+Considerando:
+Que el artículo 3º de la Ley Nº 20.730 dispone que, para los efectos de dicha norma, son sujetos pasivos, entre otros, los jefes de servicios, los directores regionales de los respectivos servicios públicos y los jefes de gabinete de dichas autoridades, si los tuvieren.
+Que el inciso final del precitado artículo 3º agrega como sujetos pasivos a las personas que, en razón de su función o cargo, tengan atribuciones decisorias relevantes o influyan decisivamente en quienes tengan dichas atribuciones, y reciban por ello regularmente una remuneración.
+Que el artículo 4º Nº 7 indica que asimismo se considerarán sujetos pasivos los integrantes de las Comisiones Evaluadoras formadas en el marco de la Ley Nº 19.886.
+Que el Nº 1 del artículo 7º crea un registro de agenda a cargo de los servicios u órganos a quienes se aplica la Ley Nº 20.730.
+Que conforme al artículo 8º de dicha normativa, las audiencias, reuniones y viajes que realicen los sujetos pasivos que indica el artículo 3º y el Nº 7 del artículo 4º, cuya publicidad comprometa el interés general de la Nación o la seguridad nacional, no figurarán en los registros de agenda pública creados al efecto, debiendo rendirse cuenta anual de ellos, en forma reservada, a la Contraloría General de la República, directamente a través del Contralor General o de quien éste designe.
+Que el artículo 13 de la ley dispone que habrá un registro público de lobistas y gestores de intereses particulares, por cada uno de los órganos e instituciones a que se refiere el artículo 7º de la Ley Nº 20.730, administrado por éstos, en el que se incorporarán las personas naturales o jurídicas, chilenas o extranjeras, que desempeñen esas actividades;
+Que con la finalidad de dar cabal y oportuno cumplimiento a las normas de la Ley Nº 20.730, corresponde dictar un procedimiento para la correcta aplicación de la misma.
+Resuelvo:
+Apruébase la siguiente normativa para la aplicación de la Ley Nº 20.730 :
