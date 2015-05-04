@@ -1,0 +1,13 @@
+DESIGNA MIEMBROS DEL CONSEJO ESTRATÉGICO DEL COMITÉ DE INNOVACIÓN EN EL SECTOR PÚBLICO
+Núm. 1 afecta.- Santiago, 2 de marzo de 2015.
+Visto:
+Lo dispuesto en el decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda; en la resolución afecta Nº 50, de 2014, de la Vicepresidencia Ejecutiva de la Corporación de Fomento de la Producción, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de Toma de Razón.
+Considerando:
+1. Que, el decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda, en su artículo 7º, dispone que el Consejo de la Corporación de Fomento de la Producción, podrá delegar en el Vicepresidente Ejecutivo, y a petición de éste, en otros funcionarios de la institución o en Comités, cuyos miembros podrán tener la calidad de Consejeros, de funcionarios de la Corporación o de personas extrañas a ella, que el propio Consejo designará, el conocimiento y resolución de materias determinadas.
+2. Que, en conformidad con la facultad señalada en el Considerando anterior, el Consejo de CORFO, mediante acuerdo Nº 2.826, de 2014, creó el Comité de Innovación en el Sector Público.
+3. Que, mediante la resolución afecta Nº 50, de 2014, de la Vicepresidencia Ejecutiva de CORFO, se ejecutó el acuerdo referido, y se aprobó el Reglamento del Comité de Innovación en el Sector Público.
+4. Que, el artículo 3º del Reglamento del Comité de Innovación en el Sector Público, dispone que el Comité estará dirigido por un Consejo Estratégico integrado, entre otros, por tres miembros que tengan, respectivamente, las calidades de empresario, profesional y académico, designados por el Ministro de Economía, Fomento y Turismo, en acuerdo con el Vicepresidente Ejecutivo de CORFO y el Ministro Secretario General de la Presidencia.
+5. Que, mediante oficio ordinario Nº 469 y oficio ordinario Nº 470, ambos de 19 de enero de 2015, de este Ministerio, dirigidos a la Ministra Secretaria General de la Presidencia y al Vicepresidente Ejecutivo de CORFO, respectivamente, se propuso el nombramiento de los miembros del Consejo Estratégico del Comité de Innovación en el Sector Público a que se alude en el considerando anterior.
+6. Que, las propuestas señaladas fueron aceptadas por las autoridades respectivas, según dan cuenta el oficio ordinario Nº 223, de 30 de enero de 2015, de la Ministra Secretaria General de la Presidencia, y el oficio ordinario Nº 936, de 27 de enero de 2015, del Vicepresidente Ejecutivo de CORFO.
+7. Que atendido lo anterior, procede que este Ministerio designe a tres nuevos miembros del Consejo Estratégico del Comité de Innovación en el Sector Público,
+Resuelvo:
