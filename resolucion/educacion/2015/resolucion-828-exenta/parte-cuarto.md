@@ -1,0 +1,1 @@
+Artículo cuarto: Derógase, a contar de la fecha de total tramitación de este acto administrativo, la resolución exenta Nº 2.269, de 11 de junio de 2013, del Consejo Nacional de la Cultura y las Artes, publicada en el Diario Oficial de 19 de junio de 2013 .
