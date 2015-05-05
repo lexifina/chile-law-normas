@@ -1,6 +1,6 @@
 # Decreto 162 de 2006, Ministerio de Relaciones Exteriores: CREA COMITE NACIONAL CITES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=252830&idVersion=2010-08-14>
-- Date: 2010-08-14 (LeyChile (BCN), versión «Intermedio» vigente desde el 14 de agosto de 2010 (2010-08-14))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=252830&idVersion=2015-05-05>
+- Date: 2015-05-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de mayo de 2015 (2015-05-05))
 - Text layer: html
 - Units: 8
