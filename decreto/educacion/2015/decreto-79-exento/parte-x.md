@@ -11,3 +11,7 @@ Calidad Jurídica : Titular
 Calidad Jurídica : Titular
 4.- Cargo : Jefe Departamento Provincial de Cauquenes
 Calidad Jurídica : Titular
+5.- Nombre : Mejías Letelier Crisólogo Humberto
+Cargo : Profesional
+RUT : 6.128.701-9
+Calidad Jurídica : Titular
