@@ -1,0 +1,1 @@
+Octavo: Las modificaciones introducidas mediante el presente decreto, sólo regirán respecto de los aspectos mencionados, por lo que las demás materias contenidas en el decreto modificado que no han sido abordadas en este acto administrativo conservarán su plena validez.
