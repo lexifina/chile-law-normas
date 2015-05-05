@@ -1,0 +1,1 @@
+Quinto: La Superintendencia de Electricidad y Combustibles archivará una copia del plano señalado en el numeral tercero del presente decreto, de la memoria explicativa y otros antecedentes técnicos presentados por Gasoducto GasAndes S.A., que pasan a formar parte del presente decreto.
