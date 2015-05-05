@@ -1,0 +1,5 @@
+1. Compleméntese la resolución exenta Nº 801, de fecha 08.04.2015 , y establézcase, a partir del 16 de abril de 2015, como nueva área reglamentada los polígonos de vértices determinados por las siguientes coordenadas UTM que a continuación se detallan:
+.
+b) El polígono que determina el área reglamentada incorpora parcialmente las comunas de la Provincia de Los Andes: San Esteban, Los Andes y Calle Larga y de la Provincia de San Felipe: Santa María y San Felipe.
+c) Todos los productos vegetales hospederos de "Mosca del Mediterráneo" producidos en el área reglamentada, los cuales hayan sido embalados y/o inspeccionados hasta el día 7 de abril de 2015, según la resolución exenta Nº 801, de fecha 8 de abril de 2015, y los productos correspondientes a la nueva área reglamentada, conforme al presente acto, embalados y/o inspeccionados hasta el día 15 de abril, no estarán afectos a las medidas de cuarentena establecidas en esta resolución.
+2. Dispóngase la ejecución de todas las medidas fitosanitarias en la nueva área reglamentada, contempladas en la resolución exenta complementada por el presente acto.
