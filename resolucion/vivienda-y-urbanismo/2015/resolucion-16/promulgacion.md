@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Paulina Saball Astaburuaga, Ministra de Vivienda Urbanismo.
+Lo que transcribo para su conocimiento.- Jaime Romero Álvarez, Subsecretario de Vivienda y Urbanismo.
