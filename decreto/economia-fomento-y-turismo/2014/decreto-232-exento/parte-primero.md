@@ -1,15 +1,15 @@
 Artículo primero: Asígnense para uso de las Secretarías Regionales Ministeriales de Economía que se señalan, los vehículos que se indican:
 1. Tipo de vehículo: Camioneta; marca: Chevrolet; modelo: Luv D-Max CC 3.0D; Nº motor: 584389; Nº chassis: 8GGTFSK968A16770; color: Blanco; año: 2008; Placa única: BHRZ.56-5.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Arica y Parinacota.
-2. Tipo de vehículo: Camioneta; marca: Chevrolet; modelo: Luc D-Max CC; Nº motor: 585178; Nº chassis: 8GGTFSK978A168104; color: Blanco; año: 2008; Placa Única: BHGS.10-5.
+2º Tipo de Vehículo: Station; Marca: Hyundai; Modelo: New Tucson GL 2.000 CC AT 2WD; Nº de Motor: G4NAEU521534; Nº Chasis: KMHJT81EBFU039962; Color: Gris; Año: 2015; Placa Única: GZGP 91-0.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Tarapacá.
-3. Tipo de vehículo: Camioneta; marca: Chevrolet; modelo: Luv D-Max CC 3.0D WT HR; Nº motor: 578275; Nº chassis: 8GGTFRK858A168456; color: Blanco; año: 2008; Placa única: BLJG.84-6.
+3º Tipo de Vehículo: Station; Marca: Suzuki; Modelo: Grand Nómade 2.4 AT GLX Sport; Nº de Motor: J24B1254257; Nº Chasis: JS3TD04V9E4104091; Color: Plata; Año: 2014; Placa Única: GKPJ 78-6.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Antofagasta.
 4. Tipo de vehículo: Camioneta; marca: Chevrolet; modelo: D-Max E4 DCAB 4 WD 2.5; Nº motor: LA7645; Nº de chassis: MPATFS86HET000755; color: Blanco; año 2014; Placa única: FYHF.54-9.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Atacama.
 5. Tipo de vehículo: Camioneta; marca: Chevrolet; modelo: Luv D-Max CC 3.0D WT HR; Nº motor: 578279; chassis: 8GGTFRK898A168458; color: Blanco; año: 2008; Placa única: BLJG.87-0.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Coquimbo.
-6. Tipo de vehículo: Station Wagon; marca: Nissan; modelo: X-Trail X AT; Nº motor: QR25128389B; Nº chassis: JN1TBNT30Z0151874; color: Blanco perlado; año: 2011; Placa única: CZZH.17-0.
+6º Tipo de Vehículo: Station; Marca: Suzuki; Modelo: Grand Nómade 2.4 AT GLX Sport; Nº de Motor: J24B1273250; Nº Chasis: JS3TD04V5F4200432; Color: Gris Oscuro; Año: 2015; Placa Única: GYDV 88-7.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región de Valparaíso.
 7. Tipo de vehículo: vehículo; marca: Samsung; modelo: SM3 1.6 Sedán SE 3; Nº motor: QG16174843; Nº chassis: KNMC4C2HM8P689106; color: Azul petróleo; año: 2008; Placa única: BGVV.28-6.
 Asignado a: Secretaría Regional Ministerial de Economía de la Región del Libertador General Bernardo O'Higgins.
