@@ -1,0 +1,1 @@
+Artículo segundo: Se deja expresa constancia que el decreto exento Nº 232, de 2014, del Ministerio de Economía, Fomento y Turismo, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificado.
