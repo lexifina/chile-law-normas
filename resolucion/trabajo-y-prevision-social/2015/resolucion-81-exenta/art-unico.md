@@ -1,0 +1,28 @@
+Artículo único: Introdúcense las siguientes modificaciones en el reglamento que regula el desarrollo de proyectos de competencias laborales y el funcionamiento de los organismos sectoriales de competencias laborales:
+1) Sustitúyase el artículo 1 por el siguiente:
+"El proceso de levantamiento, actualización y/o adquisición de perfiles ocupacionales y de las unidades de competencias laborales que los componen, deberá desarrollarse a través de un proyecto de competencias laborales, conforme a las disposiciones del Título III del presente reglamento".
+2) Sustitúyase el artículo 8 por el siguiente:
+"Corresponderán a la secretaría ejecutiva de ChileValora las siguientes funciones:
+a) Apoyar metodológica y administrativamente la constitución y funcionamiento de los OSCL y el desarrollo de los proyectos de competencias laborales.
+b) Aprobar, previa evaluación, las propuestas de anteproyectos presentadas por los sectores productivos respecto al levantamiento, adquisición y/o actualización de UCL. En caso de rechazar dicha propuesta, deberá hacerlo fundadamente.
+c) Mantener un registro público de UCL, en los términos del artículo 25, Nº 2 de la ley 20.267.
+Corresponderán al directorio de la Comisión las siguientes funciones:
+a) Aprobar los criterios o focos estratégicos que guiarán la convocatoria a que se refiere el artículo 12 del presente reglamento.
+b) Aprobar la composición del OSCL, velando por su adecuada representatividad y tripartismo.
+c) Acreditar los perfiles ocupacionales y las unidades de competencias laborales que se aplicarán en el Sistema".
+3) Sustitúyase el artículo 10 , por el siguiente:
+"Se entenderá por proyecto de competencias laborales un conjunto de actividades coordinadas que se desarrollan en un período de tiempo y presupuesto definidos, con el objetivo de levantar, actualizar y/o adquirir uno o varios perfiles ocupacionales en el marco del Sistema.
+El proyecto de competencias laborales deberá considerar, cuando sea procedente, el diseño de los módulos de formación que permitan a las personas incorporarse al mercado de trabajo y/o cerrar las brechas que surjan como resultado de los procesos de evaluación de competencias, a través de planes formativos alineados con la descripción de cada perfil ocupacional levantado, adquirido y/o actualizado.
+Tanto los perfiles ocupacionales como los planes formativos, podrán ser el insumo para la creación de rutas formativo-laborales que permitan a los trabajadores avanzar en los diferentes niveles del marco de cualificaciones del sector productivo respectivo.
+Los proyectos de competencias podrán considerar también la realización de los estudios sectoriales necesarios para identificar los requerimientos de uno o varios sectores productivos en relación al Sistema.
+El inicio de un proyecto puede originarse por una demanda recibida por parte de uno o varios actores de un sector productivo o por una necesidad detectada por ChileValora.
+El proyecto de competencias laborales estará compuesto por las siguientes etapas: inicio de la constitución del OSCL, elaboración y presentación del anteproyecto; elaboración del proyecto; celebración del convenio de colaboración, si procediere; ejecución del proyecto; validación de los perfiles ocupacionales; y solicitud de acreditación de los perfiles ocupacionales".
+4) Sustitúyase el artículo 12 , por el siguiente:
+"ChileValora podrá convocar al proceso de presentación de anteproyectos de competencias laborales, cuando sea necesario conforme a su plan de trabajo institucional y de acuerdo a su disponibilidad presupuestaria, debiendo informar en cada convocatoria de las condiciones, requisitos, metodología y plazos del proceso.
+ChileValora definirá los medios por los cuales se comunicará dicha convocatoria, pudiendo utilizar todos aquellos que permitan garantizar una adecuada difusión del llamado y la igualdad de acceso de los actores interesados.
+En todo caso, los sectores productivos podrán presentar un anteproyecto de competencias laborales en cualquier momento y fuera del marco de una convocatoria, en la medida que no soliciten el cofinanciamiento de ChileValora para ello, el que será evaluado y ejecutado conforme a las normas dispuestas en el presente reglamento".
+5) Sustitúyase el artículo 18 , por el siguiente:
+"Una vez concluido el proyecto de competencias laborales, el OSCL deberá solicitar por escrito a ChileValora la acreditación de los perfiles ocupacionales que fueron objeto del mismo, previamente validados por los actores más representativos del sector.
+Con todo, sólo en casos debidamente calificados por ChileValora, se podrá presentar una solicitud de acreditación de perfiles ocupacionales sin que haya mediado la presentación de un anteproyecto y ejecución de un proyecto de competencias laborales, debiendo fijarse, en tal caso, las condiciones que el solicitante debe cumplir para garantizar el cumplimiento de los estándares metodológicos y de representatividad exigidos en el presente reglamento y conforme a los criterios que defina la Comisión para estos efectos.
+ChileValora resolverá sobre la acreditación de los perfiles ocupacionales, teniendo en consideración el cumplimiento de los principios del Sistema y los criterios señalados en el presente reglamento o en otras disposiciones que sean aprobadas para este efecto.
+ChileValora podrá acreditar los perfiles ocupacionales, en cuyo caso éstos ingresarán al Registro Nacional de Unidades de Competencias Laborales, o podrá formular observaciones por escrito, las que deberán ser subsanadas por el OSCL en el plazo concedido para este efecto. En caso de no ser subsanadas, ChileValora podrá rechazar la solicitud de acreditación".
