@@ -1,0 +1,121 @@
+1. Llámase, a partir de la fecha de publicación en el Diario Oficial de la presente resolución y hasta el día 15 de diciembre del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para las regiones si esto sucede antes de esa fecha, a postulación extraordinaria de proyectos del Programa de Protección del Patrimonio Familiar en su Título II, para la reparación de viviendas de familias damnificadas, de la Región de Atacama y de las comunas de Antofagasta y Taltal de la Región de Antofagasta, conforme a las disposiciones del DS Nº 255 (V. y U.), de 2006, y sus modificaciones, y del DS Nº 104 (de Interior), de 1977, y sus modificaciones.
+Las selecciones serán mensuales y podrán participar de éstas las familias que cuenten con informes técnicos aprobados por el SERVIU de las regiones de Antofagasta y Atacama al último día hábil de cada mes.
+2. Sólo podrán participar en este llamado extraordinario los damnificados del sistema frontal de mal tiempo, que afectó a la Región de Atacama y las comunas de Antofagasta y Taltal de la Región de Antofagasta. La calidad de damnificado se acreditará mediante la inscripción en el Registro de Damnificados constituido al efecto y en él se considerarán sólo las familias cuyos inmuebles hayan sido calificados con "daño reparable moderado" y "daño reparable mayor", tras la aplicación de la Ficha de Catastro extendida por el SERVIU. En el caso de viviendas dañadas que no hayan sido catastradas, se podrá solicitar este catastro al SERVIU, el que tendrá como máximo 10 días hábiles para efectuarlo.
+3. La postulación a este llamado se podrá realizar en forma colectiva o individual.
+4. Se podrán presentar proyectos en las siguientes modalidades:
+4.1 Proyectos de Daño Reparable Moderado, según la calificación establecida en la ficha de catastro MINVU: Subsidios de Mejoramiento del Título II, del Programa de Protección del Patrimonio Familiar, en sus modalidades Habitabilidad o Mantención de la Vivienda, que se aplicarán para reparar daños que no comprometan la estabilidad total de la edificación, entendiendo por tales los siguientes:
+a) Menos del 25% de daño en los elementos estructurales de la vivienda.
+b) Estructura de techumbre y/o cubierta con daños.
+c) Tabiquerías interiores con daños.
+d) Instalaciones domiciliarias dañadas.
+e) Pisos y suelos desnivelados o dañados.
+f) Reposición de cierros perimetrales.
+g) Terminaciones, tales como: ventanas, puertas, estucos.
+Los proyectos posibles de atender son:
+4.1.1 Proyectos de Habitabilidad de la Vivienda: Para efectos de
+este llamado se considerarán como Proyectos de
+Habitabilidad los que digan relación con:
+4.1.1.1 Obras de Instalaciones destinadas a modificar y/o
+reparar, reconstruir o poner en servicio
+instalaciones domiciliarias, tales como: instalaciones
+sanitarias, tanto en las redes de agua potable como
+de alcantarillado; instalaciones eléctricas e
+instalaciones de gas.
+4.1.1.2 Obras de reparación de la envolvente de la vivienda;
+esto es, el arreglo de la cubierta y/o de los
+revestimientos exteriores necesarios para asegurar la
+estanquidad de ésta ante agentes externos como agua
+y viento.
+4.1.1.3 Obras de reparación de paramentos interiores, como
+cielos o tabiques que hubiesen sufrido daños, los
+cuales impliquen peligro para los habitantes de la
+vivienda. Se incluyen pisos y cielos de la vivienda.
+4.1.2 Proyectos de Mantención de la Vivienda: Referido a la reparación
+o reposición de cierros perimetrales y de obras de reposición
+de terminaciones interiores afectadas, como por ejemplo puertas,
+ventanas y estucos.
+Las obras de ambos tipos de proyectos se podrán combinar en la misma vivienda.
+4.2 Proyectos de Daños Reparables Mayores, según la calificación establecida en la ficha de catastro MINVU: Subsidios de Mejoramiento del Título II, en sus modalidades de Seguridad de la Vivienda del DS Nº 255 (V. y U.), de 2006. Se aplicará para reparar daños estructurales severos que merman la capacidad de resistencia del inmueble, quedando comprometida su estabilidad.
+Para calificar que un proyecto se enmarca en esta modalidad, se considerará principalmente:
+a) Que el 25% o más de los muros de la vivienda se encuentran con
+daños, tales como: grietas diagonales y horizontales, fallas en
+muros y pilares, asentamiento, desaplome de muros, necesidades
+de refuerzo estructural por elementos subdimensionados.
+b) Que el 25% o más de vigas y cadenas de la vivienda presenten
+daños como: desconexión de elementos, grietas y elementos
+subdimensionados o dañados.
+c) En casos calificados por SERVIU, donde el daño corresponda a un
+porcentaje menor a lo señalado en las letras a) y b) precedentes,
+y este pudiera comprometer la estabilidad general de la edificación.
+Las viviendas que registren el tipo de daño precedentemente indicado podrán ser objeto de la siguiente tipología de proyectos:
+Título II Proyecto de Seguridad de la Vivienda: Se considerará toda obra de reparación necesaria para recuperar la seguridad estructural en la vivienda; esto permitirá la reparación de todo tipo de elementos estructurales y colaborantes, tales como vigas, pilares, muros, cadenas, estructura de techumbre, cubierta y reparación de fundaciones, permitiendo incluir reparación de instalaciones y terminaciones.
+4.3 Incremento de Subsidio de Mejoramiento red de alcantarillado: Se incrementará hasta en 80 UF el monto del subsidio otorgado en las modalidades descritas en los puntos 4.1 y 4.2, de conformidad a lo indicado en la tabla inserta en el resuelvo 5º de este acto administrativo. Las obras que podrán financiarse en la vivienda con este incremento deberán estar destinadas a la reposición de la red de agua potable y a la reposición de la red de alcantarillado, cuando ésta esté tapada desde la unión domiciliaria hasta el último artefacto, pudiendo incluir la red interior.
+4.4 Incremento de Subsidio de Ampliación de la Vivienda: Para la modalidad descrita precedentemente en los puntos 4.1 y 4.2, se podrá incrementar hasta 200 UF el monto de subsidio, cuando además de la reparación de daños estructurales la vivienda requiera la reposición de elementos y/o recintos que hayan sido o deban ser demolidos y se deba construir un nuevo recinto.
+4.5 Incremento de Subsidio para Regularización: Las modalidades descritas en los puntos 4.1 y 4.2 de la presente resolución tendrán un incremento de hasta 30 UF adicionales, para regularizar las ampliaciones existentes en caso de aplicar un mejoramiento y/o en caso de hacer ampliaciones.
+4.6 Subsidio de innovación y eficiencia energética: Se otorgará un monto de 55 UF para la instalación de Colectores Solares y de 50 UF para Paneles Fotovoltaicos, los que podrán adicionarse a los montos comprometidos para las modalidades señaladas en los puntos 4.1 y 4.2 de la presente resolución.
+5. Los montos, según los tipos de proyectos definidos en el punto anterior, serán los descritos en los siguientes cuadros:
+.
+6. El monto de los recursos que se destinarán para la selección de los proyectos presentados en los concursos establecidos en el resuelvo número 1 de esta resolución, se distribuirán regionalmente según el siguiente cuadro, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución del Ministerio de Vivienda y Urbanismo:
+REGIÓN TOTAL UF
+Antofagasta 142.000
+Atacama 860.000
+Total 1.002.000
+El número de proyectos seleccionados en cada región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles según las tablas precedentes, incluidos los servicios de asistencia técnica que correspondan.
+7. Exímese a los postulantes a que alude esta resolución de los requisitos exigidos en los siguientes artículos del DS Nº 255 (V. y U.), de 2006:
+7.1 De acreditar un ahorro mínimo, exigido en el artículo 9º, en el artículo 16 letra f) y artículo 21 letra f).
+7.2 De poseer Ficha de Protección Social, de conformidad a lo dispuesto en los artículos 16 letra b) y 21 letra d).
+7.3 De lo establecido en la letra c) del artículo 16, referido a que ni el postulante ni su cónyuge podrán ser propietario de otra vivienda.
+7.4 De lo dispuesto en los incisos segundo y tercero del artículo 15, referido a la incompatibilidad con el beneficio para proyectos del mismo tipo, recibidos anteriormente.
+7.5 Respecto de los proyectos a presentar, se considerarán eximidos de los artículos 16 letra d) y 21 letra e) referidos a que la vivienda sea Objeto del Programa.
+7.6 De los antecedentes generales para postular a cualquier título exigidos en el artículo 21 en sus letras a) y b) referido a la carátula de postulación y letra II) referida a nómina contratos.
+7.7 De la exigencia referida al Plan de Habilitación Social, contenida en los artículos 16 letra I) y 21 letra i).
+8. Las condiciones especiales que se establecen para este llamado son las siguientes:
+8.1 Sólo podrán participar de este llamado las personas inscritas en el registro de damnificados MINVU y que además cuenten con viviendas unifamiliares calificadas con "daño reparable moderado" y "daño reparable mayor", según lo establecido en la ficha de catastro del Ministerio de Vivienda y Urbanismo.
+8.2 Ser propietario, asignatario o cónyuge, o arrendatario del inmueble afectado. Los arrendatarios sólo podrán postular con la autorización notarial del propietario de la vivienda afectada. Para todos los efectos, sólo se podrá aplicar un subsidio de mejoramiento por vivienda.
+En caso de viviendas de propiedad del SERVIU, se aplicará lo establecido en el artículo 7º bis del DS Nº 255 (V. y U.), de 2006.
+Tratándose de inmuebles pertenecientes a una sucesión hereditaria, el postulante podrá acreditar el dominio del inmueble a nombre de esa comunidad mediante copia de la inscripción especial de herencia, o si ésta no se hubiere practicado aún, acompañando copia de la inscripción de dominio a favor del causante y acreditando su calidad de heredero con posesión efectiva en tramitación, mediante copia del auto de posesión efectiva del Tribunal competente en caso de sucesiones testadas, o de la resolución del Servicio de Registro Civil e Identificación, tratándose de sucesiones intestadas. El SERVIU podrá proceder al pago del subsidio, siempre que se acredite la inscripción especial de herencia del inmueble a favor de la comunidad.
+8.3 Los subsidios entregados por este llamado serán compatibles con eventuales futuros beneficios del Programa de Protección del Patrimonio Familiar u otros programas de mejoramiento de la vivienda. Sin embargo, las personas beneficiadas por este llamado no podrán optar a un subsidio de este Ministerio para obtener o construir viviendas, a excepción de aquellos beneficiados que hayan postulado en calidad de arrendatarios con la autorización del propietario.
+El postulante damnificado que tenga un subsidio vigente del Programa de Protección del Patrimonio Familiar podrá postular en este llamado. En caso que las obras del subsidio regular se encuentren iniciadas, SERVIU deberá evaluar si corresponde ejecutar la obra o paralizarla, hasta la aplicación del subsidio; en estos casos se podrá considerar como causal de prórroga la paralización de la obra. En el caso de los damnificados que postulan en calidad de arrendatarios y que paralelamente se encuentren postulando a otros Programas Habitacionales de este Ministerio, se permitirá su postulación a este llamado, siempre que el postulante exprese su aceptación por escrito de la suspensión transitoria de su otra postulación.
+8.4 Para este llamado participarán EP privadas y SERVIU en calidad de Entidad Patrocinante (EP), según las siguientes etapas:
+8.4.1 Etapa 1, "Organización de la Demanda, Diseño y Postulación",
+será desarrollada por el SERVIU EP.
+8.4.2 Etapa 2, "Contratación de Obras e Inspección Técnica de
+Obras", podrá ser desarrollada por SERVIU EP y/o por Entidades
+Patrocinantes Privadas.
+8.5 En relación a los Proyectos de Mejoramiento de la Vivienda, se deberá presentar un informe técnico que contenga a lo menos los siguientes datos:
+8.5.1 Breve descripción de los daños, indicando el tipo de proyecto
+y modalidad de acuerdo a lo especificado en los puntos
+4.1 y 4.2 de la presente resolución.
+8.5.2 Señalar si se requiere obras complementarias; ejemplo: en
+instalaciones, ampliaciones o regularización.
+8.6 Sin perjuicio de lo anterior, SERVIU debe desarrollar los proyectos, las especificaciones técnicas, el presupuesto de las obras, el desglose de precios unitarios por partidas de obras, los planos y/o láminas correspondientes al proyecto.
+8.7 Para las selecciones de este llamado se aplicarán los factores de puntaje indicados en el artículo 28 del DS Nº 255 (V. y U.), de 2006, en todo aquello que no se contraponga con lo dispuesto en la presente resolución.
+8.8 Se podrá realizar la postulación de los proyectos sin que estos estén asociados a una empresa constructora.
+8.9 Previo al inicio de la Etapa 2, "Contratación de Obras y Fiscalización Técnica de Obras", SERVIU zonificará las comunas afectadas, las que serán ofertadas a las EP privadas y mediante resolución del Director SERVIU se seleccionarán de acuerdo a los siguientes criterios:
+a) Años de experiencia laboral acreditable del equipo técnico
+presentado.
+b) Cantidad de viviendas ofertadas atender por cada fiscalizador
+técnico.
+c) Criterio de definición regional.
+DE LA OPERATORIA:
+9. Para este llamado, el proceso se divide en 2 etapas:
+9.1 Etapa 1, Organización de la Demanda, Diseño y Postulación: Esta etapa será desarrollada por el SERVIU en calidad de EP, sea que la ejecute de forma directa con sus propios profesionales o con el apoyo de personas naturales y jurídicas contratadas para dicha labor. Para la referida contratación, SERVIU contará con los recursos señalados en el cuadro 2 del punto 5 de la presente resolución. Dentro de sus funciones deberá visitar las viviendas siniestradas, desarrollar los proyectos, ingresar las carpetas de regularización a la DOM cuando corresponda, calificar los proyectos, digitar las postulaciones y seleccionar las EP privadas que desarrollarán la segunda etapa.
+9.2 Etapa 2, Contratación de Obras y Fiscalización Técnica de Obras: Esta etapa puede ser desarrollada por SERVIU en su calidad de EP y/o por EP privadas, quienes deberán contratar a las empresas constructoras, realizar las fiscalizaciones de obras en terreno, elaborar informes de avances de obra, y las certificaciones de estos; también apoyar a las constructoras para el cobro de los certificados de subsidio.
+DE LOS PAGOS DE ASISTENCIA TÉCNICA Y DEL SUBSIDIO:
+10. El monto del subsidio para Asistencia Técnica y Fiscalización Técnica de Obras que recibirá cada familia beneficiada, y que SERVIU pagará a la EP, será el que corresponda al tipo de proyecto de que se trate, conforme a lo establecido en el Cuadro 2 del resuelvo 5 de la presente resolución.
+Pago Etapa 1: Correspondiente a los servicios de Organización de la
+Demanda, Desarrollo de Proyectos y Postulación del
+Proyecto. Se entregará a SERVIU el 100% de lo
+correspondiente a la Asistencia Técnica del proyecto
+base, además de la Asistencia Técnica adicional que
+corresponda, según lo señalado en el informe técnico.
+Pago Etapa 2: Al SERVIU en su calidad de EP y/o a las EP privadas se
+les pagarán los servicios de Asistencia Técnica en 2
+cuotas, de acuerdo a lo siguiente:
+a) 2 UF por el contrato firmado con la Empresa Constructora, más 3 UF para las comunas de Antofagasta y Copiapó y 5 UF para el resto de las comunas señaladas en el Cuadro 2 del punto resolutivo 5 de la presente resolución, correspondientes al monto de asistencia técnica por la fiscalización técnica de obras, monto que se pagará al momento del inicio de obras en cada vivienda.
+b) El saldo del monto correspondiente a la Asistencia Técnica por la fiscalización técnica de obras se pagará una vez recepcionado el proyecto por SERVIU y/o que se obtenga el certificado de recepción municipal emitido por la DOM respectiva, en aquellos proyectos que así lo requieran.
+En todo aquello que no se contraponga con lo dispuesto en la presente resolución, regirá lo establecido en la resolución Nº 533 (V. y U.), de 1997, en especial lo prescrito en el numeral 52 del artículo 6º de dicho acto administrativo, para los servicios de Organización de la Demanda y Postulación de Proyectos y Seguimiento de Proyectos y Fiscalización Técnica de Obras.
+11. Los subsidios podrán ser cobrados en la medida que se certifique que las obras asociadas a dicho subsidio se encuentran terminadas, distinguiendo las siguientes formas de pago:
+11.1. Pagos por Avance Físico: Se podrá pagar de acuerdo al avance físico de obras acreditado mediante informe del fiscalizador, visado por el SERVIU, cuando la fiscalización técnica sea desarrollada por EP privadas. El SERVIU, mediante resolución, determinará la frecuencia máxima de estos pagos. En caso que el proyecto haya contemplado un permiso de edificación, se podrá pagar por esta modalidad hasta el 70% del proyecto terminado, previa recepción del SERVIU de las obras, quedando el 30% restante retenido hasta la presentación del respectivo certificado de recepción de las obras emitido por la DOM.
+11.2 Pagos por Obras Terminadas: En caso que el proyecto haya contemplado un permiso de edificación y el contratista cobre al finalizar la obra, éste podrá cobrar hasta el 70% del proyecto terminado, previa recepción del SERVIU de las obras, quedando el 30% restante retenido hasta la presentación del respectivo certificado de recepción de las obras emitido por la DOM.
+12. Los subsidios habitacionales que se otorguen conforme a esta resolución se imputarán a los recursos dispuestos para las regiones de Antofagasta y Atacama en el Programa regulado por el DS Nº 255 (V. y U.), de 2006, para el año 2015, según lo señalado en el cuadro contenido en el punto Nº 6 de esta resolución.
