@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Público Móvil de Radiocomunicaciones Especializado, señaladas en la letra e) de los Vistos, otorgadas a la empresa Inversiones Next Limitada, RUT Nº79.875.520-K, en el sentido que su nuevo titular es la empresa Inversiones Solodos Limitada, RUT Nº76.238.981-9, ambas con domicilio en Américo Vespucio Norte Nº2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en las concesiones.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
