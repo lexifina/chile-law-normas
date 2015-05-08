@@ -1,0 +1,11 @@
+FIJA ESTRUCTURA ORGÁNICA DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES
+Núm. 879 exenta.- Valparaíso, 29 de abril de 2015.
+Visto:
+Lo dispuesto en la Ley Nº 19.891 , que crea el Consejo Nacional de la Cultura y las Artes; en la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la resolución exenta Nº 964, de 2014, del Consejo Nacional de la Cultura y las Artes, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que según el artículo 1º de la Ley Nº 19.891, el Consejo Nacional de la Cultura y las Artes, en adelante también "el Servicio" o "el Consejo" indistintamente, es un servicio público autónomo, descentralizado y territorialmente desconcentrado, con personalidad jurídica y patrimonio propio.
+Que conforme al artículo 5º de la citada ley, la Dirección Superior del Consejo corresponde al Directorio Nacional, órgano colegiado encabezado por el/la Presidente/a del Consejo, quien tendrá el rango de Ministro/a de Estado y será jefe/a superior del Servicio.
+Que de acuerdo al numeral 4) del artículo 9º del mismo cuerpo legal, corresponde al/la Ministro/a Presidente/a conocer y resolver todo asunto relacionado con los intereses del Consejo, salvo aquellas materias que la ley reserva al Directorio, pudiendo al efecto ejecutar los actos que sean necesarios o conducentes a la obtención de los objetivos del Servicio.
+Que en este contexto, el Consejo dictó la resolución exenta Nº 964, de 4 de marzo de 2014, que fija la estructura orgánica de este Servicio y deroga las resoluciones que índica.
+Que en ejercicio de sus atribuciones y con miras a adecuar la organización del Consejo para aumentar los niveles de eficiencia y eficacia en el desarrollo de sus funciones y en la optimización de los recursos humanos y materiales para el logro de sus fines, se ha estimado necesario derogar la resolución exenta Nº 964, de 4 de marzo de 2014, y en su reemplazo fijar la nueva estructura orgánica del Consejo.
+Resuelvo:
