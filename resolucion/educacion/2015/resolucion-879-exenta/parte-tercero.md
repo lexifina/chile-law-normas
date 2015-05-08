@@ -1,0 +1,1 @@
+Tercero: Establécese que la estructura orgánica que se fija en la presente resolución es sin perjuicio de las atribuciones de los Directores Regionales de organizar la respectiva Dirección Regional, para el mejor funcionamiento del Servicio.
