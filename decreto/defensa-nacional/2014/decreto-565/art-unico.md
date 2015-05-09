@@ -1,0 +1,1 @@
+Artículo único.- Transfiérase al patrimonio del Instituto Nacional de Deportes de Chile, los inmuebles fiscales que se indican, correspondiente a la XI Región de Aysén y que a la fecha de publicación de la ley Nº 19.712 , se encontraba destinado a la Ex - Dirección General de Deportes y Recreación.
