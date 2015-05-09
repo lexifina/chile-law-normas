@@ -1,0 +1,2 @@
+Desígnase integrante y Presidente de la Comisión de Usuarios, establecida en los artículos 55 a 58 de la ley 19.728, a contar del 7 de diciembre de 2014 hasta el 7 de diciembre de 2017, a don Hugo Enrique Cífuentes Lilo, Cédula de Identidad Nº 6.519.469-4.
+Por razones de buen desempeño don Hugo Enrique Cifuentes Lillo, deberá dar cumplimiento a sus funciones como integrante y Presidente de la Comisión de Usuarios ya referida, sin esperar la total tramitación de este decreto.
