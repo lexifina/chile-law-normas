@@ -1081,7 +1081,9 @@ N) MISCELANEOS
 30 Resino ácida acrilamida acrílico
 2.- Los aditivos mencionados en el artículo precedente, corresponden a materias primas autorizadas para ser utilizadas en la elaboración y fabricación de alimentos y suplementos destinados a la alimentación animal.
 3.- Los productos que correspondan a aditivos formulados, entendiéndose por tales, aquellos constituidos por aditivos, sus mezclas y excipientes (vehículos, diluyentes o agentes tecnológicos), sólo podrán ser importados y comercializados si previamente disponen de la aprobación de una Monografía de Proceso de Producción, por parte del Servicio Agrícola y Ganadero.
-4.- En forma transitoria, se mantendrán autorizadas mediante la presente nómina de aditivos, las sustancias que a continuación se señalan, las cuales deberán ser registradas conforme al decreto supremo Nº 25, de 2005, del Ministerio de Agricultura, en un plazo que no exceda el indicado en la Tabla 1 que se señala para cada aditivo.
+4.- Se autorizan los siguientes aditivos coccidiostatos para su utilización en productos destinados a la alimentación animal:
+Lista de aditivos coccidiostatos autorizados para su utilización en productos destinados a la alimentación animal
+.
 5.- Las etiquetas de alimentos y suplementos que contengan las sustancias mencionadas en el numeral precedente, deberán señalar, además de los requisitos establecidos en la normativa vigente, el período de resguardo, según corresponda.
 6.- La nómina de aditivos autorizados por la presente Resolución, será revisada periódicamente y cuando sea necesario, podrá ser modificada como consecuencia del progreso tecnológico o del avance científico.
 7. La presente resolución comenzará a regir a partir del 1 de enero de 2007. 8.- Las infracciones a las normas de la presente Resolución, serán sancionadas de acuerdo con lo dispuesto en la Ley Nº 18.755 de 1989 y el Decreto con Fuerza de Ley RRA Nº 16 de 1963.
