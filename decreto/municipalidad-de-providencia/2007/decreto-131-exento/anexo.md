@@ -176,6 +176,10 @@ ART. 4.2.24. Restricciones a la asignación de uso
 exclusivo de terrenos comunes 37
 ART. 4.2.25. Facultad para ordenar obras de
 mantención o reparación 37
+ART. 4.2.26. Excepción a las normas de edificación
+para los predios ubicados en zonas de
+edificación aislada con viviendas de
+hasta tres pisos.
 CAPITULO 4.3. ZONAS DE EDIFICACION
 ART. 4.3.01. Enumeración de las Zonas de Edificación 37
 ART. 4.3.02. Normas de Edificación en Zonas e
@@ -976,6 +980,10 @@ ART. 4.2.25. Facultad para ordenar obras de mantención
 o reparación.
 Los propietarios estarán obligados a mantener una buena presentación de todos los elementos de sus edificaciones que queden a la vista desde el exterior.
 El Director de Obras podrá ordenar la ejecución de obras de mantención o reparación en las construcciones, que acusen un manifiesto mal estado de presentación y conservación exterior, todo ello en conformidad a las facultades que le otorgan los Arts. 158 y 159 de la LGUC y el Art. 2.7.6. de la OGUC.
+ART. 4.2.26. Excepción a las normas de edificación para
+los predios ubicados en zonas de edificación
+aislada con viviendas de hasta tres pisos.
+En los predios ubicados en zonas de edificación aislada con o sin adosamiento que acojan edificaciones de hasta tres pisos con destino residencial, se admitirá un coeficiente de ocupación de suelo en primer piso de 0,5. Las demás normas urbanísticas serán las establecidas para la zona de edificación y la zona de uso de suelo correspondientes.
 CAPITULO 4.3.
 ZONAS DE EDIFICACION
 ART. 4.3.01. Enumeración de las Zonas de Edificación.
