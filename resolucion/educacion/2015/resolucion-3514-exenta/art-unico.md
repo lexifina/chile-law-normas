@@ -1,0 +1,1 @@
+Artículo único.- Elimínase del Libro de Registro de Institutos Profesionales en que se encuentra inscrito el Instituto Profesional Instituto Bíblico Profesional (en formación), con el Nº139, de fecha 4 de junio de 2014, organizado por la Corporación de Derecho Privado Instituto Bíblico Profesional, ubicado en Ejército Nº 440, de la ciudad de Santiago.
