@@ -1,1 +1,0 @@
-Por resolución exenta N° 481, de 19 de febrero de 2013, de esta Subsecretaría, JAIME ROMÁN ÁLVAREZ ARMIJO para ampliar actividades pesqueras extractivas con la nave "Cazador", en el área marítima de la V Región, con arrastre, donde podrá capturar el siguiente recurso hidrobiológico: Vinciguerria Vinciguerria lucetia.
