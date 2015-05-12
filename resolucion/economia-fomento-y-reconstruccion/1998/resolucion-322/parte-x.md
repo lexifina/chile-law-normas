@@ -1,1 +1,0 @@
-Por resolución Nº322, de 11 de marzo de 1998 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase la resolución Nº1.838 de 1997 de esta Subsecretaría, que autorizó a don JAIME ROMAN ALVAREZ ARMIJO, para iniciar actividades pesqueras extractivas, en orden a dejar sin efecto su numeral 12, por haberse dictado con error de hecho.
