@@ -1,0 +1,11 @@
+CREA CONSEJO DE POLÍTICA FORESTAL
+Núm. 8.- Santiago, 11 de marzo de 2015.
+Visto:
+Lo dispuesto en los artículos 24 y 32 Nº6 de la Constitución Política de la República; el DFL Nº1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura ; el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto Nº669, de 2014, del Ministerio del Interior y Seguridad Pública y la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que el sector forestal chileno es una de las principales actividades de la economía nacional, que ha cumplido un papel fundamental en el desarrollo de nuestro país, contribuyendo significativamente a la producción, el empleo y las exportaciones chilenas.
+Que en las últimas décadas, el sector ha presentado una declinación en su tasa de crecimiento, lo que exige replantear la estrategia forestal de Chile en términos globales y con visión de futuro, considerando la gran influencia y relevancia que ha adquirido este sector en diversos ámbitos, principalmente en el ámbito social, cultural y ambiental, lo que ha impulsado nuevas demandas por parte de la ciudadanía.
+Que en este contexto, corresponde al Estado de Chile, a través de sus organismos competentes, orientar estratégicamente el desarrollo del país mediante políticas públicas que consideren tanto las necesidades y aspiraciones de la ciudadanía, así como la de los actores sectoriales y sociales relevantes.
+Que por su parte, el Ministerio de Agricultura tiene como misión fomentar, orientar y coordinar la actividad silvoagropecuaria del país, por lo que debe asumir el desafío de dirigir la orientación estratégica del sector con el objetivo de formular una Política Forestal para el período 2015-2035. En esta tarea, cabe una función principal a la Corporación Nacional Forestal.
+Que atendido lo expuesto, el Ministerio de Agricultura ha resuelto disponer la creación del Consejo de Política Forestal, organismo de carácter consultivo que tendrá como misión prestar a dicha autoridad asesoría en materia forestal.
+Decreto:
