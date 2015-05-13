@@ -1,2 +1,0 @@
-1º Delégase, en el Secretario Regional Ministerial de Desarrollo Social de la Región de Atacama, la facultad de efectuar los tratos o contrataciones directas que se funden en todas las causales contenidas en el artículo 10 del Reglamento de la ley Nº 19.886, con el objeto único de contratar vehículos motorizados para ser utilizados en la Región de Atacama.
-2º Remítase copia de la presente resolución a la Fiscalía, al Departamento de Administración Interna, a la Secretaría Regional Ministerial de Desarrollo Social de la Región de Atacama, y a la Oficina de Partes.
