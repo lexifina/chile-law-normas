@@ -1,0 +1,2 @@
+1º.- Reemplázase en el cuadro previsto en el Resolutivo Nº 3º del decreto exento Nº 136, de 2015, del Ministerio de Hacienda , dictado por Orden de la Presidenta de la República, que determina el componente variable para el cálculo del Impuesto Específico establecido en la ley Nº 18.502, para la semana que comienza el día jueves 14 de mayo de 2015, el guarismo "1,2325", por el siguiente: "2,2325".
+2º.- En todo lo demás permanece plenamente vigente el decreto que se rectifica por el presente acto administrativo.
