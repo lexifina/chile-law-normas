@@ -1,0 +1,6 @@
+Segundo.- Para el cumplimiento de la función de asesorar al Ministerio de Desarrollo Social, corresponderán al "Panel" las siguientes tareas:
+a) Acompañar el proceso de diseño, levantamiento y procesamiento de la Encuesta y retroalimentar al Ministerio mediante la proposición de sugerencias y cambios que sean necesarios para cumplir con el estándar de calidad esperado en encuestas de hogares de diseño complejo y a gran escala.
+b) Sesionar periódicamente en el Ministerio, para tomar conocimiento del estado de avance general del proceso de producción de la encuesta, desde su diseño muestral y de cuestionario, hasta la documentación, análisis y difusión de resultados.
+c) Asesorar al Ministerio en la revisión y en la adopción de mejoras de la metodología utilizada tanto en la aplicación de la Encuesta como en la evaluación y estudio de los resultados de medición de pobreza.
+d) Por decisión del Panel, invitar a sus sesiones a distintos actores relevantes para el proceso de producción Casen y realizar recomendaciones en resguardo de la calidad de la encuesta.
+e) Desarrollar otras actividades de asesoría directamente relacionadas con el objetivo específico de este Panel y que sean necesarias para el adecuado cumplimiento de sus funciones.
