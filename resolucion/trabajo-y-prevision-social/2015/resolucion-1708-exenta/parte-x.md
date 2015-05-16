@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 1.708, de 13 de abril de 2015, del Servicio Nacional de Capacitación y Empleo, que "Modifica resolución exenta Nº 1.137, de 16 de marzo de 2014, que estableció "Estructura orgánica del Servicio Nacional de Capacitación y Empleo".
