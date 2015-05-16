@@ -1,0 +1,1 @@
+Artículo segundo: Déjese expresa constancia que el decreto exento Nº 258, de 2014, de este Ministerio, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificado.
