@@ -1,0 +1,8 @@
+PONE EN EJECUCIÓN ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS - CAF, QUE APROBÓ LA CREACIÓN, EN EL MARCO DEL INSTRUMENTO "PROGRAMA DE APOYO A LA REACTIVACIÓN - PAR", DE LA TIPOLOGÍA DE INTERVENCIÓN "PAR - AGRÍCOLA COQUIMBO"
+Núm. 769 exenta.- Santiago, 8 de mayo de 2015.
+Visto:
+1. La resolución (A) Nº 28, de 2013 , del Vicepresidente Ejecutivo de CORFO, entrega la facultad al Comité de Asignación de Fondos - CAF para modificar las normas referentes a los beneficiarios, cofinanciamiento, transferencias a Agentes Operadores Intermediarios y duración de las etapas de los instrumentos que componen el Sistema de Fomento a la Calidad y a la Productividad, cuando algún sector económico, territorio, zona geográfica determinada o tipología de intervención así lo requiera.
+2. El acuerdo adoptado por el Comité de Asignación de Fondos - CAF, en su sesión Nº 09/2015, celebrada el 22 de abril de 2015, que aprobó crear la Tipología de Intervención "PAR - Agrícola Coquimbo", en el marco del instrumento Programa de Apoyo a la Reactivación - PAR.
+3. Lo dispuesto en el artículo 3º de la ley Nº 19.880, que establece las bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+4. Las facultades que me confiere la resolución (A) Nº 28, de 2013, ya señalada y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
