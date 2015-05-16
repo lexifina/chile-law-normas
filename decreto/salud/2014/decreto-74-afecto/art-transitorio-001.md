@@ -1,0 +1,1 @@
+Artículo 1°.- Los establecimientos de administración de quimioterapia oncológica en funciones a la fecha de entrada en vigencia del presente reglamento, que no cumplan con todas las condiciones que en él se contemplan, tendrán el plazo de un año, contado desde esa fecha, para satisfacerlas.
