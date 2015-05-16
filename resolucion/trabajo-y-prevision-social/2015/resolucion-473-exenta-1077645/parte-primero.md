@@ -1,0 +1,1 @@
+Primero: Extiéndanse hasta el 31 de mayo de 2015, las medidas dispuestas en los resuelvos primero , segundo y cuarto de la resolución exenta Nº 388, de 6 de abril de 2015 , de la Dirección General del Crédito Prendario; y resuelvo primero de la resolución exenta Nº 428, de fecha 21 de abril de 2015 , respecto de la Unidad de Crédito de Copiapó.
