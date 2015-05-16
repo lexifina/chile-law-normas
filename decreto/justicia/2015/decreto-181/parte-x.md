@@ -1,0 +1,1 @@
+Acéptase a contar del día 23 de febrero de 2015, la renuncia voluntaria presentada por Hernán Marcelo Albornoz Serrano, RUN Nº 8.895.887-K, Subsecretario de Justicia, Grado Cº de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
