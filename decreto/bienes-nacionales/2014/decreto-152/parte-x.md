@@ -1,0 +1,2 @@
+I.- Derogáse el decreto supremo Nº 7, de 2 de febrero de 2010, del Ministerio de Bienes Nacionales , por las razones señaladas en los considerandos.
+II.- Una vez totalmente tramitado el presente decreto copia de sus antecedentes pasarán a la División de Bienes Nacionales para atender a lo dispuesto en el numeral II de la resolución (exenta) Nº 545 de 17 de abril de 2014, del Ministerio de Bienes Nacionales.

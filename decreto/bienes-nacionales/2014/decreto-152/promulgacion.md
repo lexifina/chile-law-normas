@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, notifíquese, comuníquese, publíquese en el Diario Oficial y archívese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Víctor Osorio Reyes, Ministro de de Bienes Nacionales.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Jorge Maldonado Contreras, Subsecretario de Bienes Nacionales.
