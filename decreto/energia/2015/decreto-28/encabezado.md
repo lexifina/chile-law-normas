@@ -1,0 +1,7 @@
+OTORGA A SOCIEDAD AUSTRAL DE ELECTRICIDAD S.A., CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE LOS LAGOS
+Núm. 28.- Santiago, 26 de marzo de 2015.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 3.726/ ACC 1128097/ DOC 917541, de 17 de marzo de 2015; lo dispuesto en el decreto con fuerza de ley Nº4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº1, de Minería, de 1982, Ley General de Servicios Eléctricos, en Materia de Energía Eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la resolución Nº1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº3.726/ ACC 1128097/ DOC 917541, de 17 de marzo de 2015, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº19.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
