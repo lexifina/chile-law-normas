@@ -1,2 +1,0 @@
-Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, notifíquese y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- Jacqueline Weinstein Levy, Ministra de Bienes Nacionales.- Marigen Hornkohl Venegas, Ministra de Agricultura.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Gladys Román Guggisberg, Subsecretaria de Bienes Nacionales Subrogante.
