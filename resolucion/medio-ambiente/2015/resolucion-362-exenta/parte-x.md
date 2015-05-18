@@ -1,0 +1,2 @@
+1º. Amplíese, sólo por única vez, plazo de entrega del informe del trimestre enero a marzo, correspondiente al año 2015, hasta el 15 de mayo del corriente.
+2º. Se deja constancia que, con el fin de evitar lesionar los derechos de los destinatarios de la resolución exenta Nº 163, de 2014, el presente acto administrativo comenzará a regir de inmediato y de manera previa a su publicación en el Diario Oficial.
