@@ -1,0 +1,9 @@
+DESIGNA NUEVO ORDEN DE SUBROGACIÓN PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE GOBIERNO DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA
+Núm. 340 exento.- Santiago, 28 de abril de 2015.
+Visto:
+Lo dispuesto en la ley Nº 19.032; en el DFL Nº 1 (ley Nº 19.032) del Ministerio Secretaría General de Gobierno, de 1992, que Modifica Organización del Ministerio Secretaría General de Gobierno; en la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el Ord. 197/2014 de fecha 13 de agosto de 2014 de la Secretaría Regional Ministerial de Gobierno de la Región de Magallanes y Antártica Chilena; en el Ord. Nº 30, de fecha 15 de enero de 2015 del Intendente(S) de la Región de Magallanes y Antártica Chilena; en el Ord. 8 de fecha 16 de enero de 2015 de la Secretaría Regional Ministerial de Gobierno de la Región de Magallanes y Antártica Chilena; y en la resolución Nº 1.600, del año 2008, de la Contraloría General de la República.
+Considerando:
+1º.- Que, mediante el Ord. 8/2015 citado, la Secretaría Regional Ministerial de Gobierno de la Región de Magallanes y Antártica Chilena, propone orden de subrogación de su cargo, indicando orden de prelación de la misma.
+2º.- Que, mediante el Ord. Nº 30, ya citado, el Intendente(S) de la Región de Magallanes y Antártica Chilena su aprobación del orden de subrogación propuesto según señala el considerando anterior.
+3º.- Que, de acuerdo a lo ya señalado, y por razones de buen servicio, se hace necesario establecer un orden de subrogación para el cargo de Secretario Regional Ministerial de Gobierno de la Región de Magallanes y Antártica Chilena,
+Decreto:
