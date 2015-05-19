@@ -17,7 +17,7 @@ c) Si el solicitante fuese una persona jurídica, deberá además acompañar fot
 d) Poder de representación o mandato otorgado ante Notario Público (si corresponde).
 e) Certificado de matrícula vigente de la embarcación, cuya inscripción se pretende, en que se señale la clase o tipo de nave de que se trata.
 f) Certificado vigente de Navegabilidad de Nave Menor o Certificado General de Seguridad, según corresponda, de la embarcación que se pretende inscribir.
-g) ELIMINADO.
+g) Copia de documento en que se acredite por la Autoridad Marítima, la inspección de la instalación y correcto funcionamiento del dispositivo de posicionamiento automático en el mar.
 h) Título o contrato, otorgado ante Notario Público, en que se otorgue la tenencia o el riesgo de explotación de la embarcación al titular requirente de la inscripción.
 4. Déjase establecido que, de acuerdo a la facultad que el inciso cuarto del artículo 162 de la Ley General de Pesca y Acuicultura otorga al Servicio Nacional de Pesca y Acuicultura, en pesquerías declaradas en plena explotación, en recuperación o desarrollo incipiente, y en pesquerías cuyo acceso se encuentre cerrado, las embarcaciones de transporte inscritas en el Registro sólo podrán operar en virtud de una resolución que así lo autorice, sobre los recursos y áreas que en tal acto administrativo se establezcan.
 5. Las infracciones a lo dispuesto en la presente resolución serán sancionadas en conformidad a lo establecido en la ley N° 18.892, Ley General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo.
