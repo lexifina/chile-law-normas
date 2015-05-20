@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 2 días, a contar del 15 y hasta el 16 de enero del año 2015, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don Jorge Burgos Varela, Ministro de Defensa Nacional.
