@@ -1,0 +1,4 @@
+1. Desígnase a María Verónica Silva Latorre, RUN 6.740.385-1, en el cargo de Directora de Primer Nivel de la Planta Directiva del Servicio de Salud Arica, grado 2º EUS, 70% de Asignación de Alta Dirección, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, desde el 22 de enero hasta el 13 de marzo de 2015.
+2. Establécese que María Verónica Silva Latorre conserva la titularidad de 2 cargos de Odontóloga, titular, 22 horas, del Servicio de Salud.
+3. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4. Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Arica".
