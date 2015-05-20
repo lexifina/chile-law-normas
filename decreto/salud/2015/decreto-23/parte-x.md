@@ -1,0 +1,2 @@
+1. Acéptase la renuncia voluntaria presentada por D. Ernesto Behnke Gutiérrez, RUN 4.467.123-9, al cargo de Director, Primer Nivel de la Planta Directiva de Personal de Exclusiva Confianza, del establecimiento de salud de carácter experimental "Hospital Padre Alberto Hurtado", a contar del 31 de marzo de 2015.
+2. Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
