@@ -1,1 +1,0 @@
-Artículo segundo: Renuévese, por el mismo período, la designación como Jefe de la Defensa Nacional en Región de Atacama del General de Brigada, Rafael Fuenzalida Carmona, con las mismas facultades que se establecieron en el decreto Nº 352 de 2015, del Ministerio del Interior y Seguridad Pública.
