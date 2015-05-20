@@ -1,0 +1,1 @@
+Artículo único: Dese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al estado de excepción constitucional de catástrofe, por calamidad pública en la Región de Atacama, declarado mediante decreto supremo Nº 352, de 2015 , y prorrogado en el decreto supremo Nº 554, de 2015 , ambos del Ministerio de Interior y Seguridad Pública.
