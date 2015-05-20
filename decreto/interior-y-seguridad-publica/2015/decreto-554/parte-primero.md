@@ -1,1 +1,0 @@
-Artículo primero: Prorróguese el estado de excepción constitucional de catástrofe, por calamidad pública, declarado en la Región de Atacama, mediante decreto Nº 352 de 2015, del Ministerio del Interior y Seguridad Pública , por un plazo adicional de 30 días, a contar del vencimiento del período previsto en dicho acto administrativo.
