@@ -257,6 +257,11 @@ conocimiento de embarque o documento que haga sus veces, que dé
 cuenta del transporte desde el país de origen a Chile, y donde
 conste, además, si se hubiere efectuado, el transbordo en el tercer
 país.
+- Presentar mandato especial simple del importador al agente de
+aduana para tramitar la solicitud de devolución de derechos, o
+en su defecto, acreditar el endoso amplio extendido conforme a
+las disposiciones del inciso cuarto del artículo 197 de la
+Ordenanza de Aduanas, para el despacho respectivo.
 3. Plazos.
 El plazo para impetrar el beneficio de devolución de derechos debe ajustarse a aquel que está establecido en cada acuerdo comercial, o en el que se dispone en el artículo 131 bis de la Ordenanza de Aduanas. Los plazos estipulados en cada acuerdo comercial, para solicitar la devolución de derechos, se encuentran señalados en Anexo Nº 1 de la presente resolución.
 El plazo máximo de tramitación de la solicitud de devolución de derechos por parte del Servicio es de 10 días hábiles, a contar de la fecha de recepción de la respectiva petición de reembolso.
@@ -273,7 +278,7 @@ La clasificación referida está contenida en el Anexo Nº 2 de la presente reso
 En caso que las mercancías originarias de una Parte transiten por un tercer país y en éste sean objeto de depósito o almacenamiento, se debe presentar a la aduana de importación un documento, a su entera satisfacción, que acredite que las mercancías permanecieron bajo control de la autoridad aduanera del tercer país. En caso contrario; esto es, que no haya habido almacenamiento, sólo será suficiente para acreditar que las mercancías no han perdido origen la presentación del conocimiento de embarque o documento que haga sus veces, que ampare el transporte de las mercancías desde el país de origen al territorio nacional, y en donde conste, además, de ser procedente, el transbordo en el tercer país.
 8. De la confección y envío a Tesorería de la resolución que ordena la devolución de derechos
 La confección de la resolución que ordene la devolución de derechos debe respetar el formato estándar simplificado que el Servicio ha coordinado con la Tesorería, en el cual sólo se incluirán aquellos datos indispensables que permitan identificar al importador-contribuyente y los montos a devolver.
-Asimismo, es necesario tener presente que las devoluciones de derechos cuyo monto sea superior a las 400 UTM requieren del trámite de toma de razón ante la Contraloría General de la República.
+Asimismo, es necesario tener presente que las devoluciones de derechos cuyo monto sea superior a las 2.500 UTM, requieren del trámite de Toma de Razón ante la Contraloría General de la República.
 Por otra parte, es necesario subrayar que todas las resoluciones administrativas que ordenen la devolución de derechos aduaneros deben ser enviadas oficialmente, en copia, a la Tesorería dentro del más breve plazo.
 El formato de la resolución tipo se señala en el Anexo Nº 3 de la presente resolución.
 III. Los Anexos Nº 1, Nº 2 y Nº 3, que se acompañan, forman parte integrante de la presente resolución.
