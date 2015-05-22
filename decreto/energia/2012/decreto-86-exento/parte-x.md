@@ -15,11 +15,15 @@ N° chasis : 9FBFZNE10N388926146
 Año : 2008
 Inscripción : BHWT 84-4
 Color : Blanca.
-Tipo : Camioneta
-Marca : Nissan
-Modelo : Terrano 2.4
-N° motor : KA2449618A
-N° chasis : 3N6DD23T8ZK878706
-Color : Plateado - Plata
-Año : 2011
-Inscripción : DBPV 83-0.
+Tipo de
+Vehículo : Camioneta
+Marca : Ford
+Modelo : Ranger XLT 2.5 4X4
+Año : 2009
+Nº motor : WLTA114774
+Nº chasis : WF0LMFE109W774714
+Color : Rojo
+Inscripción
+R.N.V.M. : BZZV 82-0
+Nº de
+patente : BZZV 82
