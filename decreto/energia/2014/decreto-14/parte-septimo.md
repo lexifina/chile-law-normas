@@ -1,1 +1,0 @@
-Séptimo: En atención a lo decretado precede0ntemente y lo dispuesto en el inciso tercero del artículo 28 de la ley Nº 19.657, se rechazan las solicitudes efectuadas por los reclamantes Exploraciones, Inversiones y Asesorías Mundo S.A. e Inversiones y Asesorías Pachingo S.A., en cuanto a la reducción del área solicitada en concesión.
