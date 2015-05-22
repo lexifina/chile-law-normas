@@ -1,2 +1,0 @@
-Primero: Otórguese a la empresa Transmark Chile SpA, RUT 76.117.691-9, por el plazo de dos años contados desde la publicación del presente decreto en el Diario Oficial, la concesión de exploración de energía geotérmica sobre el área denominada "Tocor", ubicada en la comuna de San Pedro de Atacama, provincia de El Loa, Región de Antofagasta, sobre una superficie total de 42.000 hectáreas, cuyas coordenadas UTM de los vértices limitantes referidas al Sistema de Referencia Geocéntrico para las Américas (Sirgas), Datum WGS 84, son las siguientes:
-.
