@@ -1,0 +1,8 @@
+MODIFICA DECRETO SUPREMO Nº 86 EXENTO, DE 2012, QUE AUTORIZA CIRCULACIÓN DE VEHÍCULOS DE PROPIEDAD DE LA COMISIÓN CHILENA DE ENERGÍA NUCLEAR
+Núm. 479 exento.- Santiago, 5 de diciembre de 2014.
+Vistos:
+La Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL Nº 1/19.653, del año 2000, del Ministerio Secretaría General de la Presidencia; el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; la ley Nº 16.319, que crea la Comisión Chilena de Energía Nuclear; el decreto ley Nº 799, de 1974; la circular Nº 35.593, de 1995, modificada por el dictamen Nº 41.103, de 1998, ambos de la Contraloría General de la República; el oficio circular Nº 26, de 2003, de los Ministros de Hacienda y del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio CCHEN Nº 1.1.3/100, de 2014; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Que mediante decreto supremo exento Nº 86, de fecha 5 de marzo de 2012, del Ministerio de Energía, se autorizó a la Comisión Chilena de Energía Nuclear la circulación de los vehículos que en él se indican, en días sábado en la tarde, domingo y festivos.
+2. Que en atención a lo señalado en el oficio CCHEN Nº 1.1.3/100, de 2014, resulta necesario reemplazar uno de los vehículos indicados en el decreto antes citado por otro reúna las características técnicas que permita el transporte de una mayor cantidad de carga y mejor nivel de seguridad, tanto para los pasajeros como para el material a transportar.
+Decreto:
