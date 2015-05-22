@@ -1,0 +1,1 @@
+2. Déjase sin efecto el Reglamento Interno de Sala Cuna y Jardín Infantil en actual uso desde el día 30 de enero de 2013, cuyo texto se reemplaza por el que se aprueba a través de la presente resolución.
