@@ -9,5 +9,5 @@
 5. El Ministerio de Defensa Nacional se abocará al estudio de las modificaciones que sean procedentes, a fin de radicar en Carabineros de Chile la supervigilancia y control de armas y explosivos de manera que, además de ente fiscalizador, represente la autoridad central en ambos aspectos.
 6. A contar de la fecha del presente decreto, Carabineros de Chile intensificará las actuaciones de control que le corresponde de acuerdo a la Ley Nº 17.798, sobre Control de Armas y Elementos Similares, en coordinación con las autoridades fiscalizadoras de su jurisdicción, en lo referido a la verificación de la tenencia en el lugar declarado por su poseedor o tenedor del arma inscrita.
 7. La supervigilancia y control de las armas químicas y biológicas continuarán siendo responsabilidad de la Dirección General de Movilización Nacional, en su calidad de Autoridad Nacional de aquéllas.
-8. Las misiones, responsabilidades y facultades del Regimiento Logístico del Ejército Nº 2 "Arsenales de Guerra", en lo que a la Ley Nº 17.798 se refiere, serán transferidas al "Depósito Central de Armas", dependiente de Carabineros de Chile, en la Región Metropolitana, el primer semestre del año 2011.
+8. Derogado.
 9. Déjanse sin efecto los decretos exentos indicados en la letra e) de Visto.
