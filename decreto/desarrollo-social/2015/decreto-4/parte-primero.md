@@ -1,0 +1,1 @@
+Primero.- Créase la Comisión Asesora Ministerial denominada "Comité Asesor Ministerial sobre Entorno y Redes", en adelante e indistintamente "Comité", de carácter consultivo, cuya finalidad será acompañar y asesorar al Ministerio en el proceso de evaluación de la incorporación de Entorno y Redes en la medida de pobreza multidimensional aplicada en Chile.
