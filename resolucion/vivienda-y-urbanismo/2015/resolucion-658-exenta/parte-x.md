@@ -4,7 +4,7 @@ Segunda selección: 1 de abril de 2015
 Tercera selección: 29 de Mayo de 2015
 Cuarta selección: 31 de Julio de 2015
 Quinta selección: 30 de Septiembre de 2015
-Solo podrán ingresar proyectos, en las selecciones que se realizarán durante los meses de mayo, julio y septiembre, las Entidades Patrocinantes que cuenten con proyectos precalificados por SERVIU al 31 de marzo de 2015.
+Párrafo eliminado.
 2.- La postulación a este llamado se podrá realizar en forma colectiva o individual.
 3.- Se podrán presentar proyectos en las siguientes modalidades:
 3.1 Proyecto de Reparación de Daños Mayores: Subsidios de Mejoramiento del Título II, en sus modalidades de Seguridad de la Vivienda y de Bienes Comunes Edificados y/o subsidios de Ampliación del Título III, del DS Nº 255 de (V. y U.), de 2006. Ambos Títulos se aplicarán a reparar daños estructurales severos que merman la capacidad de resistencia del inmueble, quedando comprometida su estabilidad; a reponer recintos de la vivienda que han debido o deban ser demolidos, o en el caso de Condominios de Vivienda Social, a reparar, además de la estructura, sus instalaciones.
