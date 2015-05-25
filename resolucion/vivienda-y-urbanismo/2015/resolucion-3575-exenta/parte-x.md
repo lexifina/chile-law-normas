@@ -1,0 +1,2 @@
+1. Modifícase el resuelvo 1 de la resolución exenta Nº 658 (V. y U.), de 2015 , y sus modificaciones, en el sentido de eliminar el siguiente párrafo: "solo podrán ingresar proyectos, en las selecciones que se realizarán durante los meses de mayo, junio y septiembre, las Entidades Patrocinantes que cuenten con proyectos precalificados por SERVIU al 31 de marzo de 2015.".
+2. Establécese que la resolución exenta Nº 658, de (V. y U.), de 2015, y sus modificaciones, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
