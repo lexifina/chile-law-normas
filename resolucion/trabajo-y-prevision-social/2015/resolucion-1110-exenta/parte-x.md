@@ -1,0 +1,3 @@
+1.- Déjase sin efecto, a contar del 27 de abril de 2015, la resolución exenta Nº 322 del 5 de febrero de 2015 .
+2.- Establécese que hasta el 29 de febrero de 2016 se mantendrán vigentes los montos de las prestaciones con cargo al Fondo de Cesantía Solidario del artículo 25 de la ley 19.728, los que se reajustarán a contar de marzo de 2016, de acuerdo a la modificación introducida por la letra g), del número 3) del artículo único de la ley Nº20.829.
+3.- Publíquese la presente resolución en el Diario Oficial y en el sitio web de la Superintendencia de Pensiones, de conformidad a lo dispuesto en el artículo 48 letra a) de la ley Nº 19.880 y en el artículo 7º letra g) de la ley Nº 20.285, citados en la letra c) de los vistos.
