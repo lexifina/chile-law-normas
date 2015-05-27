@@ -1,0 +1,6 @@
+# Resolución 1371 EXENTA de 2015, Ministerio de Salud: ABRE PERÍODO DE INFORMACIÓN PÚBLICA EN PROCEDIMIENTO DE RÉGIMEN DE CONTROL APLICABLE RESPECTO DE LOS PRODUCTOS NON TOBACCO MOLASESS, SABOR NARANJA; BION TREK AM/PM; GERMISAN 430; MATILIA EMBARAZO (MATILIA GROSSESSE), EN SUS VARIEDADES CHOCOLATE Y FRUTILLA (FRESA), Y MATILIA LACTANCIA (MATILIA ALLAITEMENT), EN SUS VARIEDADES CHOCOLATE Y CARAMELO; SLIMVIA; CITRUDEL; CEREMAS; WARMPATCH; TOTAL BLANC HOME C 10% Y 16%; TOTAL BLANC HOME H 6% Y 7,5%; TOTAL BLANC OFFICE DESENSIBILIZANTE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1077865&idVersion=2015-05-27>
+- Date: 2015-05-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de mayo de 2015 (2015-05-27); publicada en el Diario Oficial el 27 de mayo de 2015, promulgada el 29 de abril de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
