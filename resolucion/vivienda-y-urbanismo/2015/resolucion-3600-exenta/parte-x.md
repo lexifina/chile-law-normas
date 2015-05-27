@@ -1,0 +1,2 @@
+1. Agrégase a la nómina de seleccionados del Llamado a concurso dispuesto por la resolución citada en el visto c), en su Alternativa Individual para operaciones de adquisición de vivienda construida o de adscripción a Nómina de Oferta, aprobada mediante la resolución citada en el visto d), los siguientes postulantes individuales seleccionados:
+2. Para el pago de estos beneficios, los subsidios deberán imputarse al Llamado dispuesto por resolución exenta Nº 6.311 (V. y U.), de 2014.
