@@ -1,0 +1,8 @@
+LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS Nº 1, DE 2011, PARA LOS DAMNIFICADOS DE LA CATÁSTROFE DERIVADA DE LA ERUPCIÓN DEL VOLCAN CALBUCO QUE AFECTÓ A LA PROVINCIA DE LLANQUIHUE Y A LA COMUNA DE PUERTO OCTAY EN LA REGIÓN DE LOS LAGOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO
+Santiago, 20 de mayo de 2015.- Hoy se resolvió lo que sigue:
+Núm. 3.593 exenta.
+Visto:
+El DS Nº 104, de Interior, de 1977, que fija el texto refundido, coordinado y sistematizado del Título I de la ley 16.282; el DS Nº 1 (V. y U.), de 2011 , que regula el Sistema Integrado de Subsidio Habitacional; el DS Nº 506, de fecha 22 de abril de 2015, del Ministerio del Interior y Seguridad Pública, publicado en el Diario Oficial del 23 de abril de 2015, que señala como zona afectada por catástrofe derivada de la erupción del volcán Calbuco a la provincia de Llanquihue y la comuna de Puerto Octay en la Región de Los Lagos y dispone medidas que indica; la resolución exenta Nº 110, de fecha 8 de enero de 2015, y sus modificaciones, y
+Considerando:
+Que a causa de la erupción del volcán Calbuco en abril de 2015 que afectó a la provincia de Llanquihue y la comuna de Puerto Octay en la Región de Los Lagos, una gran cantidad de personas resultó damnificada debido a los daños de consideración en las viviendas que ocupaban, las que se encuentran actualmente en estado inhabitable, sin posibilidad de ser recuperadas, por lo que es de suma urgencia para este Ministerio implementar medidas para la atención habitacional de dichas familias, dicto la siguiente
+Resolución:
