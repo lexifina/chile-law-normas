@@ -2,7 +2,7 @@
 2º. Apruébase el siguiente texto del Reglamento por el cual deberá regirse el "Comité de Innovación en el Sector Público":
 "REGLAMENTO COMITÉ DE INNOVACIÓN EN EL SECTOR PÚBLICO"
 I. "CREACIÓN Y OBJETIVOS DEL COMITÉ
-1º Créase un Comité dependiente de esta Corporación que actuará bajo la personalidad jurídica de ésta, con el nombre de "Comité de Innovación en el Sector Público", en adelante e indistintamente, "el Comité". Dicho Comité será de aquellos a que se refiere el inciso tercero del artículo 7º del decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda y se regirá adicionalmente por las normas del presente instrumento.
+1º Créase un Comité dependiente de esta Corporación, que actuará bajo la personalidad jurídica de ésta, con el nombre de "COMITÉ DE INNOVACIÓN EN EL SECTOR PÚBLICO", que podrá identificarse también con la denominación "Laboratorio de Gobierno", en adelante e indistintamente, "el Comité". Dicho Comité será de aquellos a que se refiere el inciso tercero del artículo 7º del decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda y se regirá adicionalmente por las normas del presente instrumento.
 2º El Comité tendrá los siguientes objetivos:
 2.1 Objetivo general: Promover, coordinar y fomentar la gestión de la innovación en el sector público, dando soluciones a las problemáticas y desafíos de sus distintos niveles y ámbitos de trabajo, de modo que éstas generen valor público que incida en la productividad y competitividad del país, dentro de la esfera de competencia de cada uno de los órganos.
 2.2 Objetivos específicos:
