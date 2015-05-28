@@ -2,6 +2,7 @@
 Primera selección: 18 de febrero de 2015.
 Segunda selección: 16 de marzo de 2015.
 Tercera selección: 30 de marzo de 2015.
+Cuarta Selección: 15 de mayo de 2015.
 2. La postulación a este llamado se hará de forma colectiva, mediante subsidio a la comunidad de copropietarios. Dicho beneficio se asociará al RUT de la Copropiedad y Roles de las unidades que componen el proyecto. Se entenderá como copropiedad formalizada, a aquella que cuente con un reglamento y comité de administración. De no estar formalizadas, Serviu designará un Administrador Provisional, mediante resolución, validada por las familias beneficiarias.
 3. Se podrán presentar proyectos en las siguientes modalidades:
 3.1 Proyecto de Reparación de Daños Mayores: Subsidios de Mejoramiento del Título II, en sus modalidades de Seguridad de la Vivienda y de Bienes Comunes Edificados, ambos Títulos del DS Nº 255,de (V. y U.), de 2006. Ambos Títulos se aplicarán a reparar daños estructurales severos que merman la capacidad de resistencia del inmueble, quedando comprometida su estabilidad, a reparar además de la estructura, sus instalaciones.
@@ -25,7 +26,7 @@ Los proyectos posibles de atender son:
 3.2.1 Proyecto de Seguridad de la Vivienda: Se refiere a los mismos tipos de proyectos señalados en el punto 3.1.1 de esta resolución, pero para daños que comprometan menos del 25% de la estructura.
 3.2.2 Proyecto de Habitabilidad de la Vivienda: Para efectos de este llamado se considerarán como Proyectos de Habitabilidad los que digan relación con: instalaciones sanitarias, eléctricas o de gas, reparación de filtraciones de muros, reposición de pavimentos.
 3.2.3 Proyecto de Mejoramiento de Bienes Comunes Edificados: Se consideran en este caso sólo reparaciones de bienes comunes edificados distintas a las señaladas en el punto 3.1.2, tales como techumbre o fachada dañados.
-4. Los recursos disponibles para este llamado son 200.000 UF.
+4. Los recursos disponibles para este llamado son 611.000 UF.
 5. El número de proyectos seleccionados en la Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles.
 Si para la reparación de bienes comunes de la copropiedad beneficiada por el presente llamado se hace necesario ejecutar obras dentro de una o varias unidades de las viviendas que la componen, dichas obras podrán financiarse con cargo a los recursos asignados en el resuelvo 4.
 6. Sólo podrán participar en este llamado extraordinario los condominios afectados por los terremotos de fecha 1 y 2 de abril de 2014 de la Región de Tarapacá. Deberán acreditar dicha circunstancia al momento de la postulación, con la ficha de catastro del respectivo condominio, donde se acredite la existencia de daños en lo bienes comunes de la copropiedad.
