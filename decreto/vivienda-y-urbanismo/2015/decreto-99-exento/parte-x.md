@@ -1,0 +1,3 @@
+1º.- Apruébase el programa de expropiaciones de los inmuebles ubicados en la calle Hermanos Carrera, de la comuna de Litueche, de la Región de O'Higgins, necesarios para la ejecución del programa de obras de infraestructura denominado "Mejoramiento Calle Hermanos Carrera, comuna de Litueche" (código BIP 30123578-0), enmarcado en el Plan de Regeneración Urbana de dicha comuna.
+Superficie total terrenos a expropiar: 182.09 mt2.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la Provincia de Cardenal Caro, de la Región del Libertador Bernardo O'Higgins, si lo hubiere.
