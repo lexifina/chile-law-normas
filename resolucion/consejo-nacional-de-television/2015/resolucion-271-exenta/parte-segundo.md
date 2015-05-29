@@ -1,0 +1,1 @@
+Segundo: Subsanados los reparos y presentada la defensa por el denunciado, o no, dentro del término concedido, el Consejo se pronunciará sobre la admisibilidad de la denuncia. En contra de la resolución que declare inadmisible la denuncia procederá la reconsideración, siempre que se funde en nuevos antecedentes. Las denuncias declaradas inadmisibles serán archivadas.
