@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria presentada a su cargo, por don Sergio Hernán García Segura, RUT Nº 9.227.544-2, Directivo, Secretario Regional Ministerial de Obras Públicas de la Primera Región de Tarapacá, grado 3º EUS, de la Planta de la Subsecretaría de Obras Públicas, con residencia en Iquique, a contar del 25 de febrero de 2015.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon de la Primera Región de Tarapacá, al Departamento de Presupuesto y Departamento de Personal de la Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
