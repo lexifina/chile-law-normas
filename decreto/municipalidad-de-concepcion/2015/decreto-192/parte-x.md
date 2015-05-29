@@ -1,0 +1,3 @@
+1. Fíjense normas urbanísticas en el Plan Regulador Comunal de Concepción , publicado en el Diario Oficial el 22.04.2004, a los terrenos destinados a vías colectoras, incluidos sus ensanches, por la cuarta modificación del Plan Regulador Comunal, publicado en el Diario Oficial el 07.10.2009, cuyas declaratorias de utilidad pública caducaron el 07.10.2014, de acuerdo a lo señalado en la ley Nº 19.939 .
+2. Asimílense las normas urbanísticas de las fajas de terrenos del Plan Regulador Comunal de Concepción cuyas declaratorias de utilidad pública caducaron, a las de las zonas predominantes adyacentes de acuerdo a lo señalado en la siguiente tabla:
+.
