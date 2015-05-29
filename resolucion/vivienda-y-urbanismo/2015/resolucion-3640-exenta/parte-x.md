@@ -1,0 +1,2 @@
+Reemplázase el resuelvo 9, de las resoluciones exentas Nº 3.134, de 2014 , y sus modificaciones, y Nº 556, de 2015 , y sus modificaciones, ambas de Vivienda y Urbanismo, por el siguiente:
+"9. El Certificado de Subsidio Habitacional tendrá una vigencia de dieciocho meses, contados desde la fecha de su emisión consignada en el respectivo Certificado, plazo que podrá ser ampliado en seis meses más por resolución fundada del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Arica y Parinacota o de Tarapacá, según corresponda.".
