@@ -1,0 +1,1 @@
+Los días 16 y 17 de febrero de 2015, el Ministro del Interior y Seguridad Pública, don Rodrigo Peñailillo Briceño, será subrogado por el Ministro Secretario General de Gobierno, don Álvaro Elizalde Soto.
