@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN TRAMO QUE SE INDICA DE AV. LO MARCOLETA
+Núm. 2.363 exenta.- Santiago, 26 de mayo de 2015.
+Vistos:
+La ley Nº18.059; las resoluciones Nº 39, de 1992 y Nº 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; los artículos 107 y 113 del DFL Nº1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto Refundido, Coordinado y Sistematizado de la Ley de Tránsito; el decreto supremo Nº83/85 y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, relativo a Redes Viales Básicas; la resolución exenta Nº 347, de 1987, del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones posteriores; Carta de FCC Construcción S.A. de 11 de mayo de 2015; resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la demás normativa vigente que resulte aplicable.
+Considerando:
+1. Que, mediante carta de FCC Construcción S.A. de 11 de mayo de 2015, ingresada a esta Secretaría Regional en dicha fecha, con ingreso Nº 18247, solicita autorización para el cierre de Av. Lo Marcoleta, entre Los Americanos y Costanera Férrea, comuna de Quilicura, en el marco del contrato denominado: "Construcción Eje Lo Marcoleta, entre Los Americanos (FF.CC.) y Ruta 5".
+2. Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer todas las medidas de gestión de tránsito necesarias con el objetivo de disminuir el impacto en el flujo vehicular que significará el cierre de la vía referida en el considerando anterior.
+3. Que, en consecuencia, existe una causa justificada en los términos del artículo 113, del DFL Nº1, de 2007, citado en Vistos, para disponer la medida que se establece en la parte resolutiva del presente acto administrativo.
+Resuelvo:
