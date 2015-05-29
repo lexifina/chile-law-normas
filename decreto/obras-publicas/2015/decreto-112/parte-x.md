@@ -1,0 +1,3 @@
+1º.- Ácéptase, la renuncia no voluntaria, a contar del 1 de abril de 2015, presentada por don Mario Ramón Fernández Rodríguez, RUT Nº 6.786.978-8, ingeniero civil en construcción, al cargo de Director Nacional de Vialidad del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 1 Cº de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Establécese, que no se encuentra comprometida la responsabilidad administrativa del funcionario indicado precedentemente.
+3º.- Comuníquese el presente decreto a la Dirección de Vialidad; Subsecretaría de Obras Públicas, afectado y demás Servicios que correspondan.
