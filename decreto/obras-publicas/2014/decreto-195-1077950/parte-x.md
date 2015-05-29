@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 13 de marzo de 2014, a don Gonzalo Sánchez García-Huidobro, RUN Nº6.163.735-4, abogado, en calidad Transitoria y Provisionalmente en el cargo de Fiscal Nacional del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 1º "C" de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese, que por razones de impostergables de buen servicio, el Sr. Sánchez García-Huidobro deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo al Subtítulo 21, de la Ley de Presupuestos año 2014.
