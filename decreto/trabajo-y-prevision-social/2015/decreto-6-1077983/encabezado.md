@@ -1,0 +1,16 @@
+DESIGNA INTEGRANTES DEL CONSEJO CONSULTIVO PARA LA SEGURIDAD Y SALUD EN EL TRABAJO Y NOMBRA A SU PRESIDENTE
+Núm. 6.- Santiago, 13 de marzo de 2015.
+Vistos:
+Lo dispuesto en la Ley Nº 16.744, que establece normas sobre accidentes del trabajo y enfermedades profesionales; lo dispuesto en el decreto supremo Nº 19, de 2011, del Ministerio del Trabajo y Previsión Social, que crea y regula el funcionamiento de un Consejo Consultivo para la Seguridad y Salud en el Trabajo; lo dispuesto en el decreto supremo Nº 33, de 2011, del Ministerio del Trabajo y Previsión Social, que designó integrantes del Consejo Consultivo para la Seguridad y Salud en el Trabajo y nombró a su Presidente, y lo dispuesto en la resolución Nº 1.600, de 2008, de Contraloría General de la República.
+Considerando:
+1. Que de conformidad a las obligaciones asumidas por el Estado chileno, al ratificar el Convenio 187 de la OIT, sobre Marco Promocional para la Seguridad y Salud en el Trabajo, en consulta con las organizaciones de empleadores y de trabajadores más representativas, nuestro país debe formular, aplicar y reexaminar periódicamente una Política Nacional coherente sobre Seguridad y Salud en el Trabajo.
+2. Que, asimismo, el actual Gobierno se ha comprometido con la ciudadanía en avanzar hacia una cultura que previene, controla y reduce los riesgos laborales, implementando una Política Nacional de Seguridad y Salud en el Trabajo, que incorpora activamente a los actores y moderniza la institucionalidad.
+3. Que el artículo primero del decreto supremo Nº 19, de 2011, del Ministerio del Trabajo y Previsión Social, creó un Consejo Consultivo para la Seguridad y Salud en el Trabajo, instancia asesora del Presidente de la República en materias relacionadas con la seguridad y salud laboral.
+4. Que conforme al artículo tercero del decreto supremo referido, el Consejo Consultivo para la Seguridad y Salud en el Trabajo estará integrado por cinco miembros, que serán los siguientes:
+a) Un Consejero que pertenezca o hubiese pertenecido a organizaciones de empleadores y un Consejero que pertenezca o hubiese pertenecido a organizaciones de trabajadores, contando, en ambos casos, con experiencia en la implementación de la normativa sobre seguridad y salud en el trabajo o en materia laboral o de previsión social o en su promoción y protección;
+b) Tres Consejeros profesionales de reconocida experiencia y trayectoria en el ámbito de la seguridad y salud en el trabajo o en materia laboral o de previsión social.
+5. Que según lo señala el mismo artículo, el nombramiento de los Consejeros, así como la elección del Presidente del Consejo Consultivo para la Seguridad y Salud, corresponden a la Presidenta de la República.
+6. Que conforme al artículo sexto del decreto supremo Nº 19, de 11 de julio de 2011, los Consejeros, a excepción de su Presidente, durarán en sus funciones tres años, pudiendo ser reelegidos sólo por un periodo.
+7. Que por cumplimiento de los plazos establecidos, corresponde el nombramiento de los nuevos integrantes del Consejo Consultivo para la Seguridad y Salud en el Trabajo y de su Presidente.
+8. Que las personas individualizadas en la parte resolutiva del presente decreto cumplen con los requisitos que establecen los artículos tercero y cuarto del decreto supremo Nº 19, de 2011, del Ministerio del Trabajo y Previsión Social.
+Decreto:
