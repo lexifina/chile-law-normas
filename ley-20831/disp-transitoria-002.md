@@ -1,0 +1,1 @@
+Artículo segundo.- El reglamento a que hace mención el inciso segundo del artículo 132 del Código Aeronáutico deberá ser dictado en el plazo de 90 días contado desde la publicación de la presente ley en el Diario Oficial.".
