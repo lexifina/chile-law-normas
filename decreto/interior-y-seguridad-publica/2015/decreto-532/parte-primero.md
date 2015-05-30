@@ -1,0 +1,2 @@
+Artículo primero: Extiéndese la prórroga dispuesta en el artículo 1° del decreto supremo N° 364, de 30 de marzo de 2015 , respecto de las municipalidades de Chañaral, Diego de Almagro, Caldera, Copiapó, Tierra Amarilla, Alto del Carmen, Freirina, Huasco, Vallenar, todas de la Región de Atacama, hasta el 30 de junio de 2015.
+La extensión de la prórroga que por este decreto se dispone solo beneficiará a las personas naturales y jurídicas que tengan su domicilio en las comunas señaladas en el párrafo anterior.
