@@ -1,0 +1,1 @@
+Desígnase, en calidad de subrogante, por el término de 1 día, el 1 de enero del año 2015, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don Álvaro Antonio Elizalde Soto, Ministro Secretario General de Gobierno.
