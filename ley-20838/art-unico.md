@@ -1,0 +1,1 @@
+"Artículo único.- Elimínase del inciso segundo del artículo 3º de la ley Nº20.089 , que crea el Sistema Nacional de Certificación de Productos Orgánicos Agrícolas, la frase "directa a los consumidores".".
