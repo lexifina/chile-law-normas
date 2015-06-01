@@ -1,0 +1,1 @@
+Artículo primero.- La presente resolución empezará a regir el 1 de junio de 2015, para los aportes, subvenciones y transferencias que se realicen a contar de esa fecha, entendiéndose derogadas, desde ese momento, las resoluciones anteriores impartidas por la Contraloría General en materia de rendición de cuentas.
