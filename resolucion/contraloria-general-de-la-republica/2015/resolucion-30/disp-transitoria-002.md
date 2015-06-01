@@ -1,0 +1,1 @@
+Artículo segundo.- Los formatos tipos a que aluden los artículos 20 y 29 de esta resolución, se pondrán a disposición de los organismos públicos, unidades, servicios y entidades en la página web de la Contraloría General, a contar de la fecha de publicación de la misma.
