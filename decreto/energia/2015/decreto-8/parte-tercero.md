@@ -1,0 +1,1 @@
+Artículo tercero: Declárase que el señor Luis Alberto Frangini Norris conservará la titularidad del cargo titular de Jefe de la División, grado 4 EUR, de la Planta de Profesionales de la Comisión Chilena de Energía Nuclear.
