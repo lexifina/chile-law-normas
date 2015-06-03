@@ -1,0 +1,4 @@
+1. Deléguese, en los Directores Regionales de la Superintendencia de Educación o en sus subrogantes legales, la facultad de designar a los mediadores que participen dentro de los procesos de mediación que realizará la Superintendencia, con el objeto de cumplir con lo dispuesto en el artículo 57 y siguientes de la ley Nº 20.529 y la resolución exenta Nº 933, de 2014 , de la Superintendencia de Educación.
+2. Regularícese el nombramiento de todos los mediadores que hubieren participado dentro de los procesos de mediación realizados, por la Superintendencia de Educación y/o sus Direcciones Regionales, hasta antes de su dictación.
+3. Téngase por ratificados todos los actos administrativos y/o actas de audiencia, que se hubieren dictado con anterioridad a la dictación de la presente resolución exenta.
+4. Suscríbanse los actos administrativos celebrados en virtud de la presente delegación bajo la fórmula "Por orden del Superintendente de Educación".
