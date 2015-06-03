@@ -1,0 +1,1 @@
+Acéptase a contar del día 1 de abril de 2015, la renuncia no voluntaria presentada al cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear, grado 2 EUR, de la Planta de Directivos de dicho Servicio, formulada por don Jaime Gabriel Salas Kurte, cédula nacional de identidad Nº 8.336.189-1.
