@@ -1,0 +1,1 @@
+Artículo segundo: El señor Luis Alberto Frangini Norris, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
