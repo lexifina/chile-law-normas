@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto exento Nº 3.487, de fecha 06.09.2013, del Ministerio del Interior y Seguridad Pública , en el sentido que el vehículo patente única DLSL 27-8, está asignado a la dotación de la Gobernación Provincial de Copiapó y no a la Intendencia de la Región de Atacama.
