@@ -1,0 +1,1 @@
+ISP. Por resolución exenta Nº 1.409 del 30 de abril de 2015 "Aprueba Instrumentos de Evaluación y Autoevaluación de Buenas Prácticas de Laboratorios (BPL) para Laboratorios de Control Farmacéutico y Laboratorios de Microbiología Farmacéutica" detalles en página web institucional www.ispch.cl.
