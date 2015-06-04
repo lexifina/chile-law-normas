@@ -3,7 +3,7 @@ Artículo 2.3.2. Atendiendo a su función principal, sus condiciones fundamental
 a) Su rol principal es establecer las relaciones intercomunales entre las diferentes áreas urbanas a nivel regional.
 b) Sus calzadas permiten desplazamientos a grandes distancias, con una recomendable continuidad funcional en una distancia mayor de 8 km. Velocidad de Diseño entre 80 y 100 Km/h.
 c) Tiene gran capacidad de desplazamiento de flujos vehiculares, mayor a 4.000 vehículos/hora considerando ambos sentidos.
-d) Flujo predominante de automóviles, con presencia de locomoción colectiva y vehículos de carga. Prohibición de circulación para vehículos de tracción animal y humana.
+d) Flujo predominante de automóviles, con presencia de locomoción colectiva y vehículos de carga. Prohibición de circulación para vehículos de tracción animal.
 e) Sus cruces con otras vías o con circulaciones peatonales preferentemente deberán ser a distintos niveles.
 f) Sus cruces con otras vías deben estar a distancias no menores de 1.000 m, debiendo contar a lo menos con enlace controlado.
 g) Segregación funcional selectiva y física del entorno. Servicios anexos prohibidos sin accesos especiales.
@@ -12,12 +12,12 @@ i) La distancia entre líneas oficiales no debe ser inferior a 50 m.
 j) El ancho mínimo de sus calzadas pavimentadas no debe, en conjunto, ser inferior a 21 m.
 k) Debe estar conformada por un solo cauce, bidireccional, debidamente canalizado y dispondrá de una mediana de ancho mínimo de 2 m, pudiendo contar además, si ello es necesario, con calles de tránsito local.
 l) En general deben consultar vías locales, que estarán provistas de aceras en su lado exterior, de un ancho mínimo de 4 m.
-m) No se contempla en ellas la existencia de ciclovías.
+m) ELIMINADA.
 2. Vía troncal:
 a) Su rol principal es establecer la conexión entre las diferentes zonas urbanas de una intercomuna.
 b) Sus calzadas permiten desplazamientos a grandes distancias, con una recomendable continuidad funcional en una distancia mayor de 6 km. Velocidad de Diseño entre 50 y 80 Km/h.
 c) Tiene alta capacidad de desplazamiento de flujos vehiculares, mayor a 2.000 vehículos/hora, considerando ambos sentidos.
-d) Flujo predominante de locomoción colectiva y automóviles. Restricción para vehículos de tracción animal y humana.
+d) Flujo predominante de locomoción colectiva y automóviles. Restricción para vehículos de tracción animal.
 e) Sus cruces con otras vías o circulaciones peatonales pueden ser a cualquier nivel, manteniéndose la preferencia de esta vía sobre las demás, salvo que se trate de cruces con vías expresas, las cuales siempre son preferenciales. Sus cruces a nivel con otras vías troncales deben ser controlados.
 f) Los cruces, paraderos de locomoción colectiva, servicios anexos y otros elementos singulares, preferentemente deben estar distanciados a más de 500 m entre sí.
 g) Presenta una segregación funcional parcial con su entorno. Servicios anexos sólo con accesos normalizados.
@@ -28,7 +28,7 @@ k) Puede estar conformada por un solo cauce, bidireccional, con o sin mediana, o
 - Distancia entre líneas oficiales no inferior a 20 m.
 - Ancho de calzada pavimentada no inferior a 7 m.
 l) Deberán existir aceras a ambos costados, cada una de ellas de 3,5 de ancho mínimo, en su condición más desfavorable.
-m) En el caso de existir ciclovías, ellas deben ser ciclopistas.
+m) ELIMINADA.
 3. Vía colectora:
 a) Su rol principal es de corredor de distribución entre la residencia y los centros de empleo y de servicios, y de repartición y/o captación hacia o desde la trama vial de nivel inferior.
 b) Sus calzadas atienden desplazamientos a distancia media, con una recomendable continuidad funcional en una distancia mayor de 3 km. Velocidad de Diseño entre 40 y 50 km/h.
@@ -44,7 +44,7 @@ k) Puede estar conformada por un sólo cauce, bidireccional, con o sin mediana, 
 - Distancia entre líneas oficiales no inferior a 15 m.
 - Ancho de calzada pavimentada no inferior a 7 m.
 l) Deberán existir aceras a ambos costados, cada una de ellas de 3 m de ancho mínimo.
-m) Puede o no existir ciclovías.
+m) ELIMINADA.
 4. Vía de servicio:
 a) Vía central de centros o subcentros urbanos que tiene como rol permitir la accesibilidad a los servicios y al comercio emplazados en sus márgenes.
 b) Su calzada atiende desplazamientos a distancia media, con una recomendable continuidad funcional en una distancia mayor de 1 km. Velocidad de Diseño entre 30 y 40 km/h.
@@ -58,7 +58,7 @@ i) La distancia entre líneas oficiales no debe ser inferior a 15 m.
 j) El ancho mínimo de su calzada pavimentada no debe ser inferior a 7 m, tanto si se trata de un sólo sentido de tránsito o doble sentido de tránsito.
 k) Debe estar conformada por un sólo cauce.
 l) Deberán existir aceras a ambos costados, cada una de ellas de 2,5 m de ancho mínimo, en su condición más desfavorable.
-m) Puede no existir ciclovías.
+m) ELIMINADA.
 5. Vía local:
 a) Su rol es establecer las relaciones entre las vías Troncales, Colectoras y de Servicios y de acceso a la vivienda.
 b) Su calzada atiende desplazamientos a cortas distancias. Ausencia de continuidad funcional para servicios de transporte. Velocidad de Diseño entre 20 y 30 km/h.
@@ -72,11 +72,13 @@ i) La distancia entre líneas oficiales no debe ser inferior a 11 m.
 j) El ancho mínimo de su calzada no debe ser inferior a 7 m. tanto si se trata de un solo sentido de tránsito o doble sentido de tránsito,
 k) Cuando este tipo de vía cuente con acceso desde un solo extremo, la mayor distancia entre el acceso de un predio y la vía vehicular continua más cercana será de 100 m, debiendo contemplar en su extremo opuesto un área pavimentada que permita el giro de vehículos livianos. Podrá prolongarse dicha longitud hasta un máximo de 200 m, si cuenta con un tramo inicial equivalente como mínimo al 50% de la longitud total, de 15 m de ancho entre líneas oficiales y un ancho de calzada pavimentada no inferior a 7 m, que permita el estacionamiento adicional de vehículos en uno de sus costados a lo menos en 2 m de ancho. Cuando su longitud sea inferior a 50 m podrán tener hasta 1 m menos las medidas contempladas en las letras j) e i) precedentes.
 l) Deberán existir aceras a ambos costados, cada una de allas de 2 m de ancho mínimo.
-m) No se contempla en ella la presencia de ciclovías.
-Con todo, tratándose de vías urbanas existentes, para la ejecución de un proyecto de pavimentación, de mejoramiento del estándar de la calzada, de repavimentación, reparación, remodelación, adecuación de los perfiles existentes o implementación de ciclovías, no será requisito cumplir con los criterios, condiciones y estándares de diseño que se establecen en el inciso primero de este artículo, siempre que se cumpla como mínimo con los siguientes requisitos, según corresponda:
+m) ELIMINADA.
+En las vías expresas, troncales, colectoras y de servicio estarán permitidas las ciclovías, siempre que cumplan los requisitos de segregación contemplados en el artículo 2.3.2. bis de esta Ordenanza. En las vías locales, no se requerirá segregación
+Con todo, tratándose de vías urbanas existentes, para la ejecución de un proyecto de pavimentación, de mejoramiento del estándar de la calzada, de repavimentación, reparación, remodelación, adecuación de los perfiles existentes redistribución del espacio de la calzada, medidas de gestión de velocidad o implementación de ciclovías, no será requisito cumplir con los criterios, condiciones y estándares de diseño que se establecen en el inciso primero de este artículo, siempre que se cumpla como mínimo con los siguientes requisitos, según corresponda:
 a) En las vías de una pista que contemplen locomoción colectiva, el ancho mínimo de su calzada pavimentada no será inferior a 6,50 metros.
 Cuando consulten 2 o más pistas, tendrán a lo menos una pista de 3,50 metros y las otras de un ancho mínimo de 3,00 metros.
 b) En las vías de una pista que no contemplen locomoción colectiva, el ancho mínimo de su calzada pavimentada no será inferior a 4,50 metros. Cuando consulten 2 o más pistas, el ancho mínimo de cada pista será de 2,75 metros.
 c) En las vías de una pista que contemplen flujo eventual de vehículos, el ancho mínimo de su calzada pavimentada no será inferior a 4,00 metros.
+d) Tratándose de la implementación de ciclovías, observar las características de segregación referidas en el numeral 2 del artículo 2.3.2 bis, debiendo aplicarse conforme a la velocidad fijada por la autoridad respectiva
 En los casos a que se refieren las letras a), b) y c), precedentes, deberán contemplarse aceras a ambos costados, cada una de ellas de un ancho mínimo de 2,00 metros. Excepcionalmente y por razones fundadas, el Servicio de Vivienda y Urbanización respectivo, podrá autorizar la disminución de este ancho.
-Las ciclovías serán permitidas en todas las vías existentes, debiendo ubicarse preferentemente en el espacio de las aceras.
+INCISO DEROGADO
