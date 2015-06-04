@@ -1,0 +1,1 @@
+Artículo segundo: Regístrense, a contar del 28 de agosto de 2015, en los Registros de Agenda Pública señalados en la Ley del Lobby, la información pertinente a los sujetos pasivos establecidos a través de la presente resolución.
