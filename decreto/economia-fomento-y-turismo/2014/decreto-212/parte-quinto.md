@@ -1,0 +1,1 @@
+Artículo quinto: El Consejo Asesor de Barrios Comerciales, por medio del Ministerio de Economía, Fomento y Turismo, fijará las normas que regularán su funcionamiento y la de los Comités Regionales de Barrios Comerciales.
