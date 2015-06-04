@@ -18,7 +18,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Barrio": área habitacional, industrial, comercial o mixta que forma parte de una ciudad, compuesta generalmente de un grupo de manzanas con características similares.
 "Calle":vía vehicular de cualquier tipo que comunica con otras vías y que comprende tanto las calzadas como las aceras entre dos propiedades privadas o dos espacios de uso público o entre una propiedad privada y un espacio de uso público.
 "Calle ciega": la que tiene acceso solamente a una vía.
-"Calzada": parte de una vía destinada al tránsito de vehículos.
+"Calzada": parte de una vía destinada a la circulación de vehículos motorizados y no motorizados.
 "Capacidad máxima de edificación": margen volumétrico máximo construible en cada predio, resultado de la aplicación de las normas sobre línea de edificación, rasantes, distanciamientos, alturas, coeficientes de ocupación de suelo, constructibilidad, densidad y demás normas urbanísticas, con sus respectivas normas de beneficios especiales en cada caso.
 "Carga de ocupación": relación del número máximo de personas por metro cuadrado, para los efectos previstos en la presente Ordenanza, entre otros, para el cálculo de los sistemas de evacuación según el destino del edificio o de sus sectores si contiene diferentes usos.
 "Centro comercial": edificación en uno o más niveles, pisos o plantas, destinada a servir de mercado para la compraventa de mercaderías diversas o prestación de servicios, conformada por una agrupación de locales acogidos o no al régimen de copropiedad inmobiliaria y los mercados de abasto, ferias persas, terminales agropecuarios, supermercados y similares.
@@ -26,7 +26,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Centro comercial cerrado" (Mall) : edificación cerrada que contempla un conjunto de locales comerciales conectados a un área de uso común interior.
 "Centro de reparación automotor": DEROGADO.
 "Centro de servicio automotor": recinto destinado a la prestación de servicios para vehículos que no signifiquen labores de taller mecánico.
-"Ciclovía": vía destinada exclusivamente al tránsito de vehículos menores, tales como, bicicletas, motos de baja cilindrada, triciclos y otros, cuyas características pueden corresponder a las de ciclopistas o a las de ciclobandas.
+"Ciclovía": Se estará a lo dispuesto en el inciso octavo del artículo 2º de la ley de tránsito Nº18.290, o sus modificaciones.
 "Coeficiente de constructibilidad": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir sobre el terreno.
 "Coeficiente de ocupación de los pisos superiores": número que multiplicado por la superficie total del predio, descontadas de ésta las áreas declaradas de utilidad pública, fija el máximo de superficie edificada posible de construir en cada uno de los pisos superiores al primero.
 "Coeficiente de ocupación del suelo": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de primer piso.
@@ -51,7 +51,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densificación": DEROGADO.
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
-"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
+"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.".
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
@@ -62,7 +62,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Edificio colectivo de habitaciones": DEROGADO.
 "Edificio con protección activa": aquel que cuenta con un sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
-"Edificio de estacionamiento": el destinado a guardar uno o más automóviles u otros vehículos motorizados.
+"Edificio de estacionamiento": el destinado a guardar vehículos motorizados y/o no motorizados.
 "Edificio de oficinas": el conformado por recintos destinados a la prestación de servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
 "Edificio de uso público": aquel con destino de equipamiento cuya carga de ocupación total, es superior
 a 100 personas.
@@ -83,12 +83,13 @@ a 100 personas.
 "Estudio de evacuación": evaluación de los sistemas de evacuación de una edificación en caso de emergencia, que garantice la salida de las personas, conforme a la carga de ocupación del proyecto, suscrito por un profesional especialista.
 "Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.
 "Estudio de seguridad": evaluación de las condiciones de seguridad que ofrece una construcción o un proyecto de construcción a sus posibles ocupantes, suscrito por un profesional competente.
-"Fachada": cualquiera de los paramentos exteriores de un edificio.
+"Fachada": cualquiera de los paramentos exteriores de un edificio.".
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 "Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
+Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
 "Instalación de publicidad": todo elemento publicitario ubicado en la vía pública o que pueda ser visto u oído desde la misma.
 "Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
@@ -113,7 +114,7 @@ a 100 personas.
 "Muro medianero": el que pertenece en común a los dueños de dos predios colindantes.
 "Muro soportante": aquel que forma parte de la estructura de un edificio y resiste una carga determinada, además de su propio peso.
 "Norma oficial": DEROGADO.
-"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).
+"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).".
 "Norma Técnica Oficial": la elaborada por el Instituto Nacional de Normalización, aprobada por decreto supremo.
 "Normas urbanísticas": todas aquellas disposiciones de carácter técnico derivadas de la Ley General de Urbanismo y Construcciones de esta Ordenanza y del Instrumento de Planificación Territorial respectivo aplicables a subdivisiones, loteos y urbanizaciones tales como, ochavos, superficie de subdivisión predial mínima, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o que afecten a una edificación tales como, usos de suelo, sistemas de agrupamiento, coeficientes de constructibilidad, coeficientes de ocupación de suelo o de los pisos superiores, alturas máximas de edificación, adosamientos, distanciamientos, antejardines, ochavos y rasantes, densidades máximas, exigencias de estacionamientos, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o cualquier otra norma de este mismo carácter, contenida en la Ley General de Urbanismo y Construcciones o en esta Ordenanza, aplicables a subdivisiones, loteos y urbanizaciones o a una edificación.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
@@ -194,10 +195,10 @@ a 100 personas.
 "Terminal externo": área ubicada en el recorrido de el o los servicios de locomoción colectiva urbana destinada a la detención temporal de vehículos con el objetivo de controlar y regular las frecuencias y cambio de personal.
 "Terreno de playa": la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
 "Unidad funcional independiente": la que, formando parte de una edificación colectiva, permite su utilización en forma independiente del resto de la edificación, tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se acceda a ella a través de espacios de uso común.
-"Urbanizar": ejecutar el pavimento de las calles y pasajes, las plantaciones y obras de ornato, las instalaciones sanitarias y energéticas, con sus obras de alimentación y desagües de aguas servidas y aguas lluvias, y las obras de defensa y de servicio del terreno.
+"Urbanizar": ejecutar, ampliar o modificar cualquiera de las obras señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones que correspondan según el caso, en el espacio público o en el contemplado con tal destino en el respectivo Instrumento de Planificación Territorial o en un proyecto de loteo.
 "Uso de suelo": conjunto genérico de actividades que el Instrumento de Planificación Territorial admite o restringe en un área predial, para autorizar los destinos de las construcciones o instalaciones.
 "Vereda": parte pavimentada de la acera.
-"Vía": espacio destinado al tránsito.
+"Vía": espacio destinado a la circulación de vehículos motorizados y no motorizados y/o peatones.
 "Vía de evacuación": circulación horizontal y vertical de un edificio, que permite la salida fluida de personas en situaciones de emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo, comunicado a la vía pública.
 "Vivienda": edificación o unidad destinada al uso habitacional.
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
