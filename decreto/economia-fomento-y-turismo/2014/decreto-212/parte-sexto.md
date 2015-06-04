@@ -1,0 +1,2 @@
+Artículo sexto: La División de Empresas de Menor Tamaño, del Ministerio de Economía, Fomento y Turismo, y la División de Desarrollo Urbano, del Ministerio de Vivienda y Urbanismo, prestarán el apoyo técnico y administrativo que sea necesario para el funcionamiento del Consejo.
+El financiamiento necesario para el ejercicio de las funciones del Consejo y para la celebración de todas sus sesiones será asumido en su totalidad por la Subsecretaría de Economía y Empresas de Menor Tamaño.
