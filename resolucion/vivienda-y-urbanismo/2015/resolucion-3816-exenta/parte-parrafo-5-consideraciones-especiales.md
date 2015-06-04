@@ -1,0 +1,5 @@
+Párrafo 5º: Consideraciones especiales
+26. El SERVIU de la Región de Los Lagos podrá autorizar el cambio de modalidad de aplicación de subsidio establecido en esta resolución, de las familias que así lo soliciten, lo que será comunicado a la División de Política Habitacional del Ministerio de Vivienda y Urbanismo, la que podrá establecer las condiciones necesarias para ello, de acuerdo a cada caso.
+27. Establécese que las condiciones que regularán el presente llamado son las que se señalan en la presente resolución, sin perjuicio que para todo lo que no se haya previsto en ésta, regirá lo dispuesto en el DS Nº 1 o en el DS Nº 49, ambos de Vivienda y Urbanismo, del año 2011, según corresponda.
+28. En los proyectos que se califiquen en las modalidades a que se refieren los Párrafos 2º y 3º de esta resolución, reguladas por el DS Nº 49 (V. y U.), de 2011, no se requerirá el diseño e implementación del Plan de Acompañamiento Social señalado en el apartado 1.2, del número 1, del artículo 51 del mismo decreto.
+29. Los beneficiarios de la presente modalidad no estarán afectos a las prohibiciones a que se refiere el artículo 60 del DS Nº 49 (V. y U.), de 2011.
