@@ -1,0 +1,1 @@
+Segunda.- La Subsecretaría, para dar cumplimiento al punto 5.4 de la presente resolución, en el plazo de 30 días hábiles contados desde la publicación de la presente resolución pondrá a disposición de los interesados en su sitio de internet, el software denominado "Método de Cálculo de Intensidad de Campo Eléctrico".
