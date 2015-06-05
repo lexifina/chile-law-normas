@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Claro Infraestructura 171 S.A., RUT Nº 88.381.200-K, con domicilio en Rinconada El Salto Nº 202, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el Tipo de Emisión de un (1) radioenlace, según se indica a continuación:
+.
+3. Los plazos y demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto exento Nº 523, de 2012, del Ministerio de Transportes y Telecomunicaciones.
+4. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
