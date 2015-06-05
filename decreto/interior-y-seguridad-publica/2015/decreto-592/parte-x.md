@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 11 de mayo de 2015, como Ministro del Interior y Seguridad Pública, a don Jorge Alfonso Burgos Varela, RUN Nº 6.489.806-K, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
