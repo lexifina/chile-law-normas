@@ -1,0 +1,1 @@
+Primera.- Para efectos de la migración análogo-digital, la zona de servicio analógica que se reemplaza, se estimará teóricamente empleando el mismo método de cálculo descrito en la presente resolución, considerando los valores de intensidad de campo eléctrico en el contorno de la zona de servicio definidos para televisión analógica.
