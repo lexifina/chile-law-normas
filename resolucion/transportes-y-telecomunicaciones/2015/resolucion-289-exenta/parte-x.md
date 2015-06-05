@@ -1,0 +1,2 @@
+1. Realícese convocatoria a participar de la consulta ciudadana, mediante la ventanilla virtual de opinión de la Junta de Aeronáutica Civil, para recabar opiniones sobre seguros de la aviación comercial; particularmente, el aumento de los montos mínimos exigidos para los seguros por daños a pasajeros, tripulantes y demás ocupantes.
+2. Publíquese el presente llamado durante 10 días en el sitio web institucional.
