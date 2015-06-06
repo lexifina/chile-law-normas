@@ -1,0 +1,3 @@
+1.- Prorrógase el nombramiento de Don Jorge Alejandro Saffirio Espinoza, RUN Nº 8301951-4, en el cargo de Director Servicio Vivienda y Urbanización de Subsecretaría de Vivienda y Urbanismo grado 4º Escala Única de Sueldos, correspondiente a la Alta Dirección Pública, 1º Nivel de la Planta de Directivos de dicho Servicio, con jornada de 44 horas semanales, a contar del 3 de abril de 2015 y hasta 3 de octubre de 2015 o hasta que se resuelva el nombramiento del titular del citado Servicio.
+2.- Por razones de buen servicio la persona indicada deberá asumir sus funciones en la fecha antes indicada.
+3.- Impútese el gasto que corresponda al subtítulo 21-01-001, del presupuesto del Servicio Subsecretaría de Vivienda y Urbanismo, del año presupuestario vigente.
