@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Modificación del Capítulo 15 del Tratado de Libre Comercio Chile - Australia, suscrita entre las mismas Partes, en Santiago, Chile, el 11 de diciembre de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
