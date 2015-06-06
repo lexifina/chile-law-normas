@@ -1,0 +1,8 @@
+MODIFICA NORMA GENERAL DE PARTICIPACIÓN CIUDADANA DEL MINISTERIO DE VIVIENDA Y URBANISMO Y DE SUS SECRETARÍAS REGIONALES MINISTERIALES
+Santiago, 3 de junio de 2015.- Hoy se resolvió lo que sigue:
+Núm. 3.883 exenta.
+Vistos:
+La resolución exenta Nº 3.288, de 8 de mayo de 2015, que aprueba la Norma de Participación Ciudadana del Ministerio de Vivienda y Urbanismo y sus Secretarías Regionales Ministeriales; lo dispuesto en los artículos 69 y siguientes de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.F.L. Nº1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000; el D.L. Nº 1.305, de 1975, que estructura y regionaliza el Ministerio de Vivienda y Urbanismo; el decreto supremo Nº 397, de 1976, del Ministerio de Vivienda y Urbanismo, sobre Reglamento de las Secretarías Regionales Ministeriales de Vivienda y Urbanismo; el Instructivo Nº 007, de 6 de agosto de 2014, del Gabinete de la Presidenta de la República, para la Participación Ciudadana en la Gestión Pública, y
+Considerando:
+Que ya en vigencia la Norma General de Participación Ciudadana del Ministerio de Vivienda y Urbanismo y sus Secretarías Regionales Ministeriales, se hace necesario reconocer en el texto normativo la necesidad de omitir la consulta ciudadana virtual o de efectuarla en forma simplificada, en aquellos casos de modificaciones a la Ordenanza General de Urbanismo y Construcciones promovidas con carácter de urgente por razones de interés público, o en aquellos casos en que estas modificaciones contengan un alto contenido técnico y especializado.
+Resuelvo:
