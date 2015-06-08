@@ -6,11 +6,12 @@ I.- Para los efectos del artículo 11 del presente decreto, la emisión del cert
 2. Sin perjuicio de lo anterior, el Servicio Nacional de Aduanas podrá aceptar otros formatos, cuando, en su contenido, el certificado contenga a lo menos la siguiente información:
 - Número de Certificado
 - Nombre y dirección del Exportador
+- Nombre y dirección del productor de las mercaderías, si es conocido
 - Nombre y dirección del Importador
 - Descripción detallada de las mercancías
 - Criterio de Origen (conforme a los artículos 4, 5 y 6)
-- Declaración del exportador en el sentido de señalar que las mercancías designadas en el certificado cumplen las condiciones exigidas para su emisión. Indicar fecha y lugar de la declaración, estampando firma del exportador.
-- Fecha y lugar de emisión del certificado de origen por la autoridad competente, estampando su firma y sello.
+- Declaración del exportador en el sentido de señalar que las mercancías designadas en el certificado cumplen las condiciones exigidas para su emisión. Indicar fecha y lugar de la declaración, estampando firma del exportador
+- Fecha y lugar de emisión del certificado de origen por la autoridad competente, estampando su firma y sello. Esta información no será obligatoria para el caso contemplado en el inciso segundo del artículo 11 del decreto.
 FORMATO CERTIFICADO DE ORIGEN
 Número de Certificado:
 .
