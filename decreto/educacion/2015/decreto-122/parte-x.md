@@ -1,0 +1,3 @@
+1. Desígnese a don Pedro Nolasco Montt Leiva, CI Nº 6.590.034-3, de profesión Profesor de Ciencias Naturales y Química, en el cargo de Presidente del Consejo Nacional de Educación, con residencia en Santiago.
+2. La designación de don Pedro Nolasco Montt Leiva, en el cargo de Presidente del Consejo Nacional de Educación, regirá a contar del 9 de abril de 2015, el que por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3. En conformidad a lo dispuesto en el artículo 7º transitorio del DFL Nº 2, de 2009, del Ministerio de Educación, el presente nombramiento se extenderá por el plazo legal de seis (6) años.
