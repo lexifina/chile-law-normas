@@ -1,0 +1,6 @@
+Modifícase la concesión de servicio público de telefonía móvil digital 1900, cuya titular es la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Av. Costanera Sur Río Mapocho Nº 2760, Torre C Parque Titanium, piso 2, Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para rectificar las coordenadas geográficas de una (1) estación base, autorizada mediante decreto exento citado en la letra h) de los Vistos, según se indica a continuación:
+.
+Las demás características no consideradas en la presente solicitud de modificación permanecerán inalterables, de conformidad con el decreto exento Nº 134, de 2010, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
