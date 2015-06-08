@@ -1,0 +1,1 @@
+Artículo tercero.- Una vez adoptada la decisión, la organización respectiva deberá levantar un Acta, la cual tendrá que contener la decisión acerca de la transformación, el detalle del patrimonio social y la adecuación del estatuto, esto último, en el mismo documento o como anexo del acta respectiva.
