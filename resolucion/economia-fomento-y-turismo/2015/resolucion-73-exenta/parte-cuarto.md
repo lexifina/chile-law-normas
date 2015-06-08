@@ -1,0 +1,2 @@
+Artículo cuarto.- La organización interesada deberá efectuar una solicitud formal y documentada al Ministerio, acompañando la documentación que se señala en el artículo siguiente, en la que se deberá solicitar expresamente la aplicación del artículo 37 del decreto ley.
+La solicitud podrá ser presentada en la Oficina de Partes del Ministerio o en las Oficinas de Partes de las Secretarías Regionales Ministeriales de Economía, Fomento y Turismo.
