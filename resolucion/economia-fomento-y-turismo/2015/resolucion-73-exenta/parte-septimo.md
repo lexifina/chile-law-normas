@@ -1,0 +1,1 @@
+Artículo séptimo.- Aprobada una solicitud, el Ministerio deberá oficiar a la Institución encargada de mantener el registro de la organización, a fin de que deje sin efecto el registro anterior y le remita el expediente administrativo de la misma.

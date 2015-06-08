@@ -1,0 +1,1 @@
+Artículo sexto.- El Ministerio dentro de un plazo de 90 días hábiles, contados desde el día siguiente de ingresada una solicitud o de la respuesta a un requerimiento de información adicional, deberá resolver la solicitud mediante resolución fundada.
