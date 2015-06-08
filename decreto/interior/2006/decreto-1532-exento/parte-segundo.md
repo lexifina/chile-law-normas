@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto el decreto exento Nº 623, de 30 de junio de 1997, de Interior, que autorizó al vehículo placa patente RJ-6418-5, propiedad del Servicio Electoral, para circular en días sábados en la tarde, domingos y festivos, el que fuera dado de baja por resolución exenta Nº682 de 28 de julio de 2006, del mencionado Servicio.
