@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a las Direcciones de Control, Secretaría Comunal de Planificación, Oficina de Partes y Reclamos, Archivos y Sugerencias, y hecho, archívese.- Rodolfo Carter Fernández, Alcalde.- Marcelo San Martin Bravo, Secretario Municipal Subrogante.
