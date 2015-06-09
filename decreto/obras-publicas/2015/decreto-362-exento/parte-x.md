@@ -1,0 +1,3 @@
+1º.- Pónese término, a contar del 2 de junio de 2015, al orden de subrogación del cargo de Subsecretario de Obras Públicas, dispuesto en el decreto MOP exento Nº 236 del 16 de abril de 2014.
+2º.- Fíjase, a contar del 2 de junio de 2015, la calidad de primer Subrogante del Subsecretario de Obras Públicas a don Juan Manuel Sánchez Medioli, RUT Nº 12.017.085-6, arquitecto, grado 1Cº, de la Planta de la Dirección de Planeamiento, actual Director Nacional, con residencia en Santiago.
+3º.- Por razones de imprescindible necesidad del Servicio, el presente decreto surtirá todos sus efectos legales, a contar de la fecha señalada precedentemente.
