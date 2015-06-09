@@ -1,0 +1,2 @@
+1. Suspéndase por un plazo de seis meses la entrada en vigencia de las letras e), f), g) y h) del numeral 3.2 de la resolución Nº 962 de 24.02.2015 del Director Nacional de Aduanas denominado "requisitos mínimos que debe contener el registro circunstanciado", contados desde la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Notifíquese copia de la presente resolución a todas las Aduanas del País, a la Cámara Aduanera de Chile y Asociación Nacional de Agentes de Aduanas.
