@@ -1,5 +1,5 @@
-1.- Déjase sin efecto la resolución Nº 7.921, de 30.07.2013 , del Director Nacional de Aduanas.
-2.- Déjase sin efecto las resoluciones Nº 1.378, de 22.03.1999; Nº 1.806, de 14.04.1999, y Nº 3.965, de 31.07.2007 , todas del Director Nacional de Aduanas.
+1.- Déjase sin efecto la resolución Nº 7.921, de 30.07.2013, del Director Nacional de Aduanas.
+2.- Déjase sin efecto las resoluciones Nº 1.378, de 22.03.1999; Nº 1.806, de 14.04.1999, y Nº 3.965, de 31.07.2007, todas del Director Nacional de Aduanas.
 3.- Apruébanse las siguientes normas sobre cumplimiento de la obligación de los despachadores de Aduana de llevar un registro circunstanciado de los despachos en que intervengan, de conformidad a lo dispuesto en el numeral 1 del artículo 201 de la Ordenanza de Aduanas.
 1.- Soporte del Registro Circunstanciado.
 Los despachadores tienen la obligación de llevar un registro circunstanciado de todos los despachos para los que acepten tramitar una declaración de destinación aduanera ante el Servicio Nacional de Aduanas. En él se registrarán en forma correlativa todas las destinaciones aduaneras y debe estar a disposición del Servicio de Aduanas para su fiscalización.
