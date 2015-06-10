@@ -1,0 +1,1 @@
+Apruébese la desafectación de las declaratorias de utilidad pública de los terrenos que en el Plan Regulador Comunal de Puente Alto han sido destinados a circulaciones, plazas y parques, incluidos sus ensanches, incluidos en la siguiente nómina:
