@@ -1,0 +1,9 @@
+REGLAMENTA LA EJECUCIÓN DE LA ASIGNACIÓN PRESUPUESTARIA "CONVENIO MARCO UNIVERSIDADES ESTATALES"
+Núm. 48.- Santiago, 4 de febrero de 2015.
+Considerando:
+Que la Ley N° 20.798, de Presupuestos del Sector Público para el año 2015 , en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 807 y Subtítulo 33, Ítem 03, Asignación 410, consigna recursos para el Fondo "Convenio Marco Universidades Estatales" por un monto total de M$ 34.080.000.
+Que la Glosa 15 del Programa 30, antes mencionado, indica que estos recursos se entregarán a las universidades estatales en los términos y condiciones que se establezcan mediante decreto del Ministerio de Educación, con la visación del Ministerio de Hacienda, en el que se indicará el contenido mínimo de los respectivos convenios y el monto de los mismos que no podrá exceder el presente año presupuestario. Estos compromisos se organizarán en torno a los siguientes ejes: Fortalecimiento Institucional, Investigación e Innovación, Formación de Profesores y Vinculación con el Medio.
+Que en virtud de lo anterior, es necesario dictar el acto administrativo correspondiente que reglamente el Fondo "Convenio Marco Universidades Estatales", y
+Visto:
+Lo dispuesto en el artículo 32 N° 6 y en el artículo 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la Ley N° 20.798, de Presupuestos del Sector Público para el año 2015, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 807 y Subtítulo 33, Ítem 03, Asignación 410, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón.
+Decreto:
