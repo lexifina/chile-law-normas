@@ -1,0 +1,3 @@
+1.- Modifícase el decreto exento Nº 130, de 2014, del Ministerio de Agricultura , en el sentido de reemplazar el numeral 3 de la parte dispositiva, por el siguiente texto:
+"3.- Autorízase para que el vehículo antes señalado sea guardado, de manera excepcional y en casos debidamente informados y calificados por el Director Nacional del Servicio Agrícola y Ganadero, en el domicilio particular del funcionario Manuel Moreno Jaña, quien tiene a su cargo la conducción habitual del mismo, ubicado en calle 9 de Julio Nº 5989, Block 33, Departamento 20, Comuna de Lo Prado.".
+2.- Déjase constancia que en lo no modificado por el presente acto administrativo, se mantiene vigente el decreto exento Nº 130, de 2014, del Ministerio de Agricultura.
