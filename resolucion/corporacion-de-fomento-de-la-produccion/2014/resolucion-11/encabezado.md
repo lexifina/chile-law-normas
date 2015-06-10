@@ -1,0 +1,12 @@
+EJECUTA ACUERDO ADOPTADO EN SESIÓN Nº01-2014, DEL COMITÉ DE ASIGNACIÓN DE FONDOS - CAF, QUE MODIFICA EL "PROGRAMA DE APOYO A CENTROS CHILE EMPRENDE"; DEJA SIN EFECTO RESOLUCIÓN (E) Nº 419, DE 2013, CON SUS MODIFICACIONES Y APRUEBA TEXTO REFUNDIDO DEL REGLAMENTO DEL "PROGRAMA DE APOYO A LOS CENTROS CHILE EMPRENDE"
+Santiago, 4 de febrero de 2014.- Hoy se resolvió lo que sigue:
+Núm. 11.- Visto:
+1. La resolución (A) Nº28, de 2013, del Vicepresidente Ejecutivo de Corfo, que aprueba el Reglamento del Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ.
+2. La resolución (E) Nº419, de 2013, del Gerente de Competitividad, que Ejecuta el Acuerdo adoptado en Sesión Nº 07-2013, del Comité de Asignación de Fondos - CAF, y aprueba el texto refundido del Reglamento del "Programa de Apoyo a Centros ChileAtiende PYME".
+3. La resolución (E) Nº861, de 2013, del Gerente de Competitividad, que reemplazó el nombre del instrumento por "Programa de Apoyo a Centros Chile Emprende".
+4. La resolución (E) Nº1.017, de 2013, del Gerente de Competitividad, que modifica el Reglamento aprobado por la resolución (E) Nº419, antes citada, con el objeto de precisar el concepto de gastos asociados al funcionamiento del Proyecto.
+5. El Acuerdo adoptado en la Sesión Nº01-2014, de fecha 10 de enero de 2014, del Comité de Asignación de Fondos - CAF, que aprobó modificar el instrumento "Programa de Apoyo a Centros Chile Emprende".
+6. Que, producto de las modificaciones introducidas en virtud del Acuerdo citado en el Visto precedente, en particular, el plazo de ejecución de los proyectos adjudicados en el ámbito del Programa, el eventual subsidio a transferir supera las 5.000 UTM, razón por la que el presente Reglamento debe cumplir con el trámite de toma de razón.
+7. Lo dispuesto en el artículo 3º de la ley Nº19.880, en orden a que las decisiones de los órganos administrativos colegiados deben llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+8. Las facultades que me confiere la resolución (A) Nº28, de 2013, del Vicepresidente Ejecutivo de esta Corporación, que aprobó el Reglamento del Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ, y lo establecido en la resolución Nº1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
