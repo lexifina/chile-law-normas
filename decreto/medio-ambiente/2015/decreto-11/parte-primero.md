@@ -1,0 +1,1 @@
+Artículo primero.- Declárase zona saturada por Material Particulado Fino Respirable MP2,5, como concentración diaria, la zona geográfica que comprende la comuna de Los Ángeles, en la Región del Biobío, cuyos límites geográficos fueron fijados por el DFL Nº 3-18.715, de 1989, del Ministerio del Interior.
