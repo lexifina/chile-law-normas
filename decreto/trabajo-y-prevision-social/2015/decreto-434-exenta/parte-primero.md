@@ -1,0 +1,1 @@
+Primero: Pospónganse los remates de especies de plazo vencido fijados para el día 23 de abril de 2015 en la Unidad de Crédito de Puerto Montt, para la subasta que se programe en el mes de mayo del año en curso.
