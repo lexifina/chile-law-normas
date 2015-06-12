@@ -56,8 +56,8 @@ c) En el sentido Sur Oriente-Sur, a través de las siguientes vías, Avenida Cop
 * La vialidad que conecta la Ruta Internacional 31- CH, Copiapó - Chulo - Paso San Francisco, la Ruta C-35, Cruce Ruta 31 CH (Paipote) - Juntas, con la Ruta 5, Longitudinal Norte, a través de Ruta Internacional, Camino del Inca, Av. Copayapu, y Longitudinal Norte.
 * El tramo urbano de la Ruta C-391, Cruce Longitudinal (Cardones) - Viñita Azul, desde el Límite Urbano Sur hasta su intersección con Av. Copayapu, a través de R. Vallejos.
 Chañaral:
-* El tramo urbano de la Ruta 5, Longitudinal Norte, desde el Límite Urbano Nororiente hasta el Límite Urbano Poniente de Chañaral, a través de Ruta 5, Longitudinal Norte.
-* El tramo urbano de la Ruta C-120, Chañaral - Pan de Azúcar, desde el Límite Urbano Norte de Chañaral hasta su intersección con la Ruta 5, a través del Camino Chañaral - Pan de Azúcar.
+. El tramo urbano de la Ruta 5, Ruta 5 Norte Longitudinal, desde el límite urbano nororiente hasta el límite urbano poniente, a través de Ruta 5 Norte Longitudinal y su variante, a través de: Diego de Almeyda, Merino Jarpa y su futura conexión con Ruta 5 Norte Longitudinal.
+. El tramo urbano de la Ruta C-120, Chañaral - Pan de Azúcar, desde el límite urbano norte hasta su intersección Ruta 5 Norte Longitudinal, a través del Camino Chañaral - Pan de Azúcar.
 Vallenar:
 * El tramo urbano de la Ruta 5, Longitudinal Norte, desde el Límite Urbano Nororiente hasta el Límite Urbano Surponiente de Vallenar, a través de Carretera Panamericana.
 * La vialidad que conecta Ruta C-46, Vallenar - Huasco con la Ruta 5, Longitudinal Norte, a través de la Carretera a Huasco, Camino de Acceso Sur a Vallenar, Brasil, Sargento Aldea, Av. G. Matta y Miraflores.
