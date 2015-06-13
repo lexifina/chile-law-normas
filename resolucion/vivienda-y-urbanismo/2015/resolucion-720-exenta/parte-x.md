@@ -1,0 +1,13 @@
+1.- Distribúyanse los recursos disponibles para el año 2015, en el citado llamado extraordinario, en las cantidades señaladas en los dos procesos de selección indicados en el cuadro siguiente:
+.
+De existir saldo producto de Unidades de Fomento no asignadas en el mes de julio, corresponderá asignar dichos recursos al mes de selección de septiembre.
+2.- Apruébanse los siguientes factores regionales de prelación, a que hace referencia el resuelvo 12º de la citada resolución exenta Nº 923 (V. y U.).
+FACTORES DE RELEVANCIA REGIONAL
+(La presente tabla contempla un máximo de 50 puntos de un total de 100 y comprende únicamente las variables de relevancia regional. Los 50 puntos restantes, corresponden a las variables "Tipo de Proyecto", "Prioridad Título II y III" y, "Seleccionado por Programa de Recuperación de Barrios o Dentro de una zona prioritaria" y deben calcularse en base a la tabla que se indica en el Resuelvo 12 de la citada resolución exenta Nº 923 (V. y U.), de 2015).
+.
+La variable "Deterioro de los Bienes Comunes Edificados", se ha determinado para cada categoría la siguiente definición:
+Categoría 1 = Graves problemas en fachadas, cubiertas y estructura. Graves problemas referidos a sus fachadas, donde a raíz del alto deterioro de sus pinturas, se encuentran comprometidos sus estucos en una o más caras de sus fachadas. Además presenta graves problemas en sus cubiertas, ya que la inexistencia de parte de ellas o la existencia de muchos puntos de filtración, han afectado en prolongados tramos sus costaneras y estructura de techumbre. Por último, también presentan problemas en sus estructuras de escaleras u otro elemento estructural.
+Categoría 2 = Problemas en fachadas o cubiertas o estructura. Problemas referidos a sus fachadas, donde el deterioro en sus pinturas ha comprometido a sus estucos en zonas puntuales. Pueden presentar también, problemas en sus cubiertas, producto de filtraciones específicas que han afectado sus costaneras u otros elementos en zonas focalizadas. Por último, si los daños anteriores no existiesen, presentan problemas en sus estructuras de escaleras u otro elemento estructural.
+Categoría 3 = Problemas en canales, bajadas de aguas lluvias y pinturas con fisuras puntuales. Sólo problemas en sus bajadas de aguas lluvias o canales de aguas, con pinturas desgastadas con desprendimientos de estucos que requieren mantenciones puntuales (de ventanas o puertas o alféizar).
+Categoría 4 = Problemas moderados en canales o bajadas de aguas lluvia, con pinturas en correcto estado. Sólo problemas en sus bajadas de aguas lluvias o canales de aguas.
+Categoría 5: Correcto estado general.
