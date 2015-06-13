@@ -1,0 +1,3 @@
+1.- Desígnase a doña Pamela Franzi Pirozzi, RUN 8.132.068-3, en el cargo de Directora del Servicio de Salud Magallanes, grado 2º EUS, 70% de Asignación de Alta Dirección, en calidad de titular, por un período de tres años, a contar del 16 de marzo de 2015.
+2.- El desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Magallanes".
