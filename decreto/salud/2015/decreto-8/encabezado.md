@@ -1,0 +1,10 @@
+CONSTITUYE COMISIÓN ASESORA PARA LA REVISIÓN Y ACTUALIZACIÓN DEL REGLAMENTO SANITARIO DE LOS ALIMENTOS
+Núm. 8.- Santiago, 24 de marzo de 2015.
+Visto:
+Estos antecedentes; lo dispuesto en los artículos 4 y 7 del DFL Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nº 18.933 y Nº 18.469; en el DFL Nº 725, de 1967, Código Sanitario; en el decreto supremo Nº 136, de 2004, Reglamento Orgánico del Ministerio de Salud; en el decreto supremo Nº 977, de 1996, del Ministerio de Salud, Reglamento Sanitario de los Alimentos; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaria .General de la Presidencia; lo solicitado mediante Memorando B34 / Nº 168, de 2015, de la División de Políticas Públicas Saludables y Promoción; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Que al Ministerio de Salud le corresponde reglamentar las condiciones a que deberá ceñirse la producción, importación, elaboración, envase, almacenamiento, distribución y comercialización de los alimentos o productos alimenticios destinados al consumo humano con el objeto de proteger la salud y nutrición de la población y garantizar el suministro de productos sanos, inocuos y de calidad.
+2. Que se requiere una evaluación y actualización permanente del Reglamento Sanitario de los Alimentos, aprobado por decreto supremo Nº 977, de 1996 , de este Ministerio, teniendo presente las prioridades que esta Cartera establezca en razón de la situación epidemiológica del país, la evidencia científica, los avances tecnológicos de la industria de los alimentos y la normativa internacional, entre otros aspectos.
+3. Que por lo anterior, se requiere constituir formalmente una comisión que asesore al Ministro de Salud en la revisión y actualización del Reglamento Sanitario de los Alimentos, instancia que fue creada como comité de trabajo mediante resolución exenta Nº 775, de 23 de julio de 2004, de esta Secretaría de Estado.
+4. Que en mérito de lo anterior, dicto el siguiente
+Decreto:
