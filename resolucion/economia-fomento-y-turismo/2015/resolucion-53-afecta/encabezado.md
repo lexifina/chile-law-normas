@@ -1,0 +1,10 @@
+PONE EN EJECUCIÓN ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS -CAF-, DEJA SIN EFECTO RESOLUCIÓN (A) Nº272, DE 2006, Y SUS MODIFICACIONES, Y APRUEBA NUEVA NORMATIVA DEL "PROGRAMA PARA INICIATIVAS DE FOMENTO INTEGRADAS -IFI-"
+Núm. 53 afecta.- Santiago, 12 de mayo de 2015.
+Visto:
+1. El Acuerdo de Consejo Nº2.211, de 2002, modificado, a su vez, por los Acuerdos de Consejo Nº2.352, de 2005; Nº2.386 y Nº2.399, ambos de 2006; el Nº2.459, de 2007 y Nº2.672, de 2011, que regula el "Programa de Promoción y Atracción de Inversiones a Regiones -TodoChile-".
+2. El Acuerdo del Comité de Asignación de Fondos -CAF- de fecha 30 de diciembre de 2014, que amplió su vigencia, y el Acuerdo del mismo Comité, de 22 de enero de 2015, que introdujo modificaciones al citado Programa, entre ellas, el reemplazo de la denominación "Programa de Promoción y Atracción de Inversiones a Regiones -TodoChile-", por "Programa para Iniciativas de Fomento Integradas - IFI".
+3. El Acuerdo del Comité de Asignación de Fondos -CAF- de fecha 2 de abril de 2015, que introdujo modificaciones al citado Programa.
+4. Que en atención a la entidad de los cambios introducidos, se ha estimado conveniente dejar sin efecto la resolución (E) Nº278, de 2015, que aprobó el Reglamento que regula el "Programa para Iniciativas de Fomento Integradas - IFI" y dictar una nueva normativa que lo regule.
+5. Lo dispuesto en el artículo 3º de la ley Nº19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+6. Las facultades que me otorga la resolución (A) Nº28, de 2013, del Vicepresidente Ejecutivo de Corfo, que ejecuta el Acuerdo de Consejo Nº2.770, de 2013, y aprueba el Reglamento del Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ, y lo dispuesto en la resolución Nº1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
