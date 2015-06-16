@@ -1,0 +1,2 @@
+Extracto de resolución Ex. del Servicio de Impuestos Internos, Nº 51 de 10 de junio de 2015, establece nuevo requisito para las facturas, facturas de compras y guías de despacho, electrónicas o no electrónicas, utilizadas en el traslado de especies en vehículos destinados al transporte de carga.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de junio de 2015.
