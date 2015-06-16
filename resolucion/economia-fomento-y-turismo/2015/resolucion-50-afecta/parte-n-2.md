@@ -1,0 +1,1 @@
+2º Déjase sin efecto el Reglamento del Comité "Fondo de Innovación Tecnológica de la Región del Bío-Bío" o "Comité Innova Bío-Bío", cuyo texto consta en resolución (A) Nº 137, de 2010, de CORFO , y sus modificaciones.
