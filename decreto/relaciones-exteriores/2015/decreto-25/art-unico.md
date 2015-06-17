@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina para la Cooperación entre la Policía de Investigaciones de Chile y la Gendarmería Nacional Argentina, suscrito en Santiago, Chile, el 16 de marzo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
