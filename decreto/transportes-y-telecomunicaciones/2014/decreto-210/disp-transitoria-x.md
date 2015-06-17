@@ -1,0 +1,1 @@
+Artículo transitorio: Transcurridos 24 meses contados desde la entrada en vigencia del presente Decreto, el Ministerio de Transportes y Telecomunicaciones deberá revisar los valores de rendimiento, emisiones, calidad y seguridad a que se refiere el artículo 19."
