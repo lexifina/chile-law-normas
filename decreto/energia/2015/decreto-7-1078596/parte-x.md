@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2015, a don Jaime Ignacio Smith Sandoval, cédula nacional de identidad Nº 13.464.243-2, Ingeniero Civil Industrial, como Secretario Regional Ministerial de Energía de la Región del Libertador General Bernardo O'Higgins, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Rancagua.
+2.- Don Jaime Ignacio Smith Sandoval, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
