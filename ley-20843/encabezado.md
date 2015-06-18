@@ -1,0 +1,4 @@
+LEY NÚM. 20.843
+ELIMINA LA PROHIBICIÓN DE PARTICIPACIÓN DE ESTUDIANTES Y FUNCIONARIOS EN EL GOBIERNO DE LAS INSTITUCIONES DE EDUCACIÓN SUPERIOR
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
