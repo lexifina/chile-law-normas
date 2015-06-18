@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social entre el Gobierno de la República de Chile y el Gobierno del Reino Unido de Gran Bretaña e Irlanda del Norte, suscrito en Santiago, Chile, el 13 de marzo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
