@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fondo Chile Contra el Hambre y la Pobreza-Segunda Fase", suscrito en Santiago, el 17 de febrero y 3 de marzo de 2015; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
