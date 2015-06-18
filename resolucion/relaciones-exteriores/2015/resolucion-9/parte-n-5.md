@@ -1,0 +1,1 @@
+5º.- Archívese una copia del Acta de la Sesión Ordinaria Nº 129 del Consejo de la AGCI, de fecha 12 de marzo de 2015 y el documento que contiene el nuevo Reglamento Interno del Servicio, cuyo texto se transcribe en la presente resolución, en el Centro de Documentación del Departamento de Política y Planificación de AGCI.
