@@ -1,0 +1,1 @@
+3º.- Publíquese, en Diario Oficial según lo establece la letra a) del artículo 48 de la ley 19.880, de Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
