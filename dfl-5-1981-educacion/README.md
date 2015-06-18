@@ -1,6 +1,6 @@
 # DFL 5: FIJA NORMAS SOBRE INSTITUTOS PROFESIONALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3668&idVersion=1981-02-16>
-- Date: 1981-02-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de febrero de 1981 (1981-02-16); publicada en el Diario Oficial el 16 de febrero de 1981, promulgada el 6 de febrero de 1981)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3668&idVersion=2015-06-18>
+- Date: 2015-06-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de junio de 2015 (2015-06-18))
 - Text layer: html
 - Units: full text (no article headings found)
