@@ -1,0 +1,1 @@
+Artículo transitorio: A contar de la fecha de su entrada en vigencia, el presente Reglamento Interno dejará sin efecto y sustituirá en todas sus partes al anterior, sancionado mediante resolución Nº 10, de 25 de marzo de 1996, del Director Ejecutivo de la Agencia.
