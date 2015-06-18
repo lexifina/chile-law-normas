@@ -1,0 +1,3 @@
+Artículo segundo: El presente decreto entrará en vigencia a partir de su publicación en el Diario Oficial y regirá hasta la entrada en vigencia del correspondiente decreto tarifario señalado en el artículo 92º de la ley.
+La Dirección de Peajes del CDEC-SIC deberá realizar las reliquidaciones a que dé lugar la aplicación de los valores fijados en el presente decreto desde la fecha de puesta en servicio de la obra de ampliación.
+El Costo de Operación, Mantenimiento y Administración base (COMAo), se determinará utilizando la misma proporción existente entre el V.I. referencial y el Costo de Operación, Mantenimiento y Administración (COMA) referencial, establecidos en el decreto exento Nº 310.
