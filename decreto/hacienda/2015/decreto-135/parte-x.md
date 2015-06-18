@@ -1,0 +1,1 @@
+1º.- Acéptase, a contar del día 1 de enero de 2015, la renuncia voluntaria presentada por Dante Máximo Martínez Benavides, RUN Nº 10.336.369-1, al cargo titular de Secretario Abogado del Tribunal Tributario y Aduanero de la III Región de Atacama, con asiento en la comuna de Copiapó, grado VII de la Escala de Sueldos del Escalafón del Personal Superior del Poder Judicial.
