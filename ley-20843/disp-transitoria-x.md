@@ -1,0 +1,1 @@
+Artículo transitorio.- Las instituciones de educación superior deberán ajustar sus estatutos y normativa interna a las disposiciones de la presente ley en el plazo de un año, desde la publicación de esta ley, si correspondiere.".
