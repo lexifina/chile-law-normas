@@ -1,0 +1,1 @@
+Artículo final: El presente Reglamento Interno deberá ser aprobado por el Consejo de la Agencia de Cooperación Internacional de Chile y entrará en vigencia en la fecha de la total tramitación de la resolución del Director Ejecutivo que sancione el o los acuerdos aprobatorios.
