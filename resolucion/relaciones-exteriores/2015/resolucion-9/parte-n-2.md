@@ -1,0 +1,1 @@
+2º.- Déjase sin efecto la resolución Nº10, del Director Ejecutivo de la AGCI, de fecha 25 de marzo de 1996 , que Sanciona el Acuerdo que Aprueba el Reglamento Interno, publicada en el Diario Oficial el 9 de julio del mismo año.
