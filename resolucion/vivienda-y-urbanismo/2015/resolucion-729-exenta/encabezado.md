@@ -1,0 +1,18 @@
+LLAMADO EXTRAORDINARIO 2015 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II, PARA LA REGIÓN DEL BIOBÍO. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA DICHA REGIÓN
+Núm. 729 exenta.- Concepción, 5 de junio de 2015.
+Visto:
+1. EL decreto supremo Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución exenta Nº 533 (V. y U.), de 1997, que fija Procedimiento para Prestación de Servicios de Asistencia Técnica a Programas de Viviendas que indica, y deroga la resolución Nº 241 (V. y U.), de 1996.
+3. La resolución exenta Nº 586, de fecha 24 de junio de 2014, que declara seleccionadas propuestas que indica, en el marco del proceso de selección de nuevos barrios para el programa de Recuperación de Barrios, en la Región del Biobío.
+4. La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza Llamados a Postulación para Subsidios Habitacionales en Sistemas y Programas Habitacionales que indica, para el año 2015, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+5. La circular Nº 1, de la Subsecretaría de Vivienda y Urbanismo, de fecha 21 de enero de 2015, que fija Programa Habitacional correspondiente al año 2015.
+6. El ordinario Nº 101, de fecha 6 de abril de 2015, de Jefe División de Política Habitacional, que envía orientaciones generales para la elaboración del llamado especial regional del Programa de Protección del Patrimonio Familiar, para atención de viviendas que conforman los barrios del Programa de selección 2014.
+7. El ordinario Nº 978, de fecha 20 de abril de 2015, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Biobío, que solicita autorización a la Ministra de Vivienda y Urbanismo para la realización de un Llamado Especial Regional, conforme al artículo 13 Inc. 2º del DS 255 (V. y U.), de 2006, que reglamenta el Programa de Protección del Patrimonio Familiar.
+8. El ordinario Nº 402, de fecha 25 de mayo de 2015, de la Sra. Ministra de Vivienda y Urbanismo, que autoriza la realización de un llamado regional especial del Programa de Protección del Patrimonio Familiar, en su Título II, mejoramiento de habitabilidad y seguridad de la vivienda y Título III, Ampliación de la Vivienda, para el año 2015. Adjunto al Ord. Nº 101 citado.
+9. La resolución exenta Nº 1.600, de 2008, de Contraloría General de la República que fija normas sobre la exención del trámite de toma de razón.
+10. Lo previsto en el DS Nº 38 (V. y U.), de 28 de marzo de 2014, que designa Secretario Regional de Vivienda y Urbanismo en la Región del Biobío.
+Considerando:
+a) Lo señalado por la Presidenta de la República, S.E. Michelle Bachelet Jeria, en cuanto a que el Programa Quiero mi Barrio, junto con recuperar espacios públicos de manera integral y participativa, actuará "de la puerta hacia adentro", focalizándose en la reparación y mejoramiento de las viviendas, a través del Programa de Protección del Patrimonio Familiar.
+b) Que la incorporación del componente habitacional en los barrios, junto con contribuir el mejoramiento de las condiciones de habitabilidad de las familias, impacta positivamente en la imagen colectiva, y favorece la revitalización del proceso de recuperación del barrio.
+c) La necesidad de atender a través del Programa de Protección del Patrimonio Familiar, las viviendas que presenten un alto nivel de deterioro, emplazadas en los polígonos definidos por el Programa de Recuperación de Barrios, dicto lo siguiente:
+Resolución:
