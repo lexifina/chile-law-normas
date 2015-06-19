@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio don Vicente Caruz Middleton, deberá asumir sus funciones desde la fecha del presente decreto, sin esperar la total tramitación del mismo y su nombramiento durará dos años, pudiendo ser renovado en conformidad a la ley.
