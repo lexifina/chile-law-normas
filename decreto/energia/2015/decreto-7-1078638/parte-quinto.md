@@ -1,0 +1,1 @@
+Artículo quinto: Establécese que toda modificación que implique una alteración sustancial al proyecto presentado deberá ser informado al Ministerio, en forma previa a su materialización, y someterse a lo establecido en el artículo 220º de la ley.
