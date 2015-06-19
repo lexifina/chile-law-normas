@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a la empresa AES GENER S.A. a exportar energía eléctrica desde el Sistema Interconectado del Norte Grande hacia la República Argentina en los términos y condiciones que se expresan en los artículos siguientes.
