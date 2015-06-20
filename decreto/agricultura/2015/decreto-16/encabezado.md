@@ -1,0 +1,5 @@
+NOMBRA A DON ANDRÉS FELIPE CHIANG GUZMÁN, SECRETARIO REGIONAL MINISTERIAL DE AGRICULTURA DE LA REGIÓN DE COQUIMBO
+Núm. 16.- Santiago, 8 de mayo de 2015.
+Visto:
+Lo dispuesto en los artículos 32° y 35° de la Constitución Política de la República de Chile; el DFL N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, orgánica Constitucional sobre Gobierno y Administración Regional; el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la ley N° 18.575, orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el DFL N° 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura, y la resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
