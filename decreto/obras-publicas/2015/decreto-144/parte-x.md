@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 1 de mayo de 2015, presentada por don Gonzalo Sánchez García-Huidobro, RUT Nº 6.163.735-4, Abogado, al cargo de Fiscal Nacional del Ministerio de Obras Públicas, Jefe Superior de Servicio, grado 1C° de la Escala Única de Sueldos, con residencia en Santiago, en que fue designado en calidad de Transitoria y Provisionalmente.
+2º.- Declárase que la persona antes mencionada, no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3º.- Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la Fiscalía Nacional de Obras Públicas; Subsecretaría de Obras Públicas, afectado y demás Servicios que correspondan.
