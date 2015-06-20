@@ -1,0 +1,1 @@
+Artículo segundo.- El reglamento de esta ley deberá dictarse en el plazo de tres meses a contar de su publicación en el Diario Oficial, y será suscrito por los ministros de Agricultura y de Economía, Fomento y Turismo.
