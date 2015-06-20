@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto que represente la aplicación de esta ley durante el año de su publicación se financiará con cargo a la partida Tesoro Público de la Ley de Presupuestos del Sector Público.".
