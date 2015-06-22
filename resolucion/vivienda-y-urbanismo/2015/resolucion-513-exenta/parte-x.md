@@ -1,0 +1,9 @@
+1. Rectifíquese el monto indicado en la columna "A.T." contenida en la tabla inserta en el resuelvo N°2, de la resolución exenta N°1.253, de 29.12.2014 , de la SEREMI de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de noviembre de 2014, según lo siguiente:
+.
+2. Rectifíquense los montos indicados en las columnas "Noviembre" y "Total Saldo Recursos 2014 (UF)", contenidas en la tabla inserta en el resuelvo N°3, de la resolución exenta N°1.253, de fecha 29.12.2014 , de la SEREMI de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de noviembre de 2014, según lo siguiente:
+.
+3. Rectifíquese los montos indicados en las columnas "Noviembre" y "Total Saldo Recursos 2014 (UF)" contenidas en la tabla inserta en el resuelvo N° 3 de la resolución exenta N°56, de fecha 19.01.2015 , de la SEREMI de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de diciembre de 2014, según lo siguiente:
+.
+4. Rectifíquese los montos indicados en las columnas "Selecciones Regionales Mensuales (UF)" , "Total Recursos Comprometidos (UF)" y "Total Saldo Recursos 2014 (UF)" contenidas en la tabla inserta en el resuelvo N° 4 de la resolución exenta N°56, de fecha 19.01.2015 , de la SEREMI de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de diciembre de 2014, según lo siguiente:
+.
+5. Establécese que en todo lo no modificado, se mantiene vigente lo dispuesto en las resoluciones exentas N° 1.253, de fecha 29.12.2014 y N°56, de fecha 19.01.2015, ambas de la SEREMI de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena.
