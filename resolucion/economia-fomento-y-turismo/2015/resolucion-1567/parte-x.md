@@ -1,0 +1,1 @@
+Por resolución Nº 1.567, de 16 de junio de 2015, de esta Subsecretaría, se designa como miembro del Comité de Manejo de Machas en la Región de Los Lagos en representación de la Subsecretaría de Pesca y Acuicultura a Juan Gutiérrez Pedreros, como titular, y a Martina Delgado Torres, como suplente.
