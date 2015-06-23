@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación a contar del 1 de julio de 2015 de la Patente de Alcoholes que a continuación se individualiza, toda vez, que su titular la sociedad Administradora de Servicios Comerciales Limitada, RUT Nº 76.094.125-5 no ejerce la actividad en el local de Av. Apoquindo Nº 8067, para la cual le fue otorgada la patente:
+Rol Nº 400057-9 Depósito de Bebidas Alcohólicas
+2. El Departamento de Patentes Municipales, practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, Ley de Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
