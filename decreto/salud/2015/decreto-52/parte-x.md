@@ -1,0 +1,3 @@
+1.- Desígnase a don Fernando Javier Troncoso Reinbach, RUN 10.790.054-3, en el cargo de Director de Primer Nivel de la Planta Directiva del Servicio de Salud Libertador B. O'Higgins, grado 2 EUS, 100% de Asignación de Alta Dirección, en calidad titular, por un período de tres años, a contar del 17 de marzo de 2015.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gasto en Personal del Presupuesto del "Servicio de Salud Libertador Bernardo O'Higgins".
