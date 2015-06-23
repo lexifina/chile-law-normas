@@ -1,0 +1,13 @@
+MODIFICA DECRETO Nº 136, DE 2004, QUE APRUEBA EL REGLAMENTO ORGÁNICO DEL MINISTERIO DE SALUD
+Núm. 126.- Santiago, 31 de julio de 2014.
+Vistos:
+Lo dispuesto en el decreto con fuerza de ley Nº 1, del año 2005, que Fija el Texto Refundido, Coordinado y Sistematizado del decreto ley Nº 2.763, de 1979 y de las leyes Nºs 18.933 y 18.469; la ley Nº 18.575; los artículos 32 Nº 6 y 35 de la Constitución Política de la República; el decreto supremo Nº 136, del año 2004 de este Ministerio y la demás normativa aplicable en la materia.
+Considerando:
+1.- Que corresponde al Ministro la dirección superior del Ministerio de Salud.
+2. Que esta Secretaría de Estado está integrada por el Ministro; la Subsecretaría de Redes Asistenciales; la Subsecretaría de Salud Pública y las Secretarías Regionales Ministeriales y que se organizará en divisiones, departamentos, secciones y oficinas, considerando la importancia relativa y el volumen de trabajo que signifique la función.
+3. Que, asimismo, el Ministerio de Salud debe fijar las políticas y normativa de inversión en infraestructura y equipamiento de los establecimientos públicos que integran las redes asistenciales, con el objeto que ésta obedezca a principios de eficiencia y eficacia del gasto.
+4. Que, dada la complejidad que reviste la formulación, gestión y seguimiento del Plan de Inversiones del Ministerio de Salud, se requiere que dichas labores sean desarrolladas en forma exclusiva por una dependencia de la Subsecretaría de Redes Asistenciales, con el objeto de propender a que dicho plan se desarrolle y ejecute adecuadamente, resguardando, de ese modo, el patrimonio fiscal y el interés social comprometido en las actividades consideradas en dicho plan, como son un mejoramiento de las condiciones de acceso a la atención de salud de la población en general.
+5. Que, la carga de trabajo prevista para la dependencia ministerial a la que corresponden los diversos aspectos relacionados con el plan de inversiones será de gran relevancia, de forma que resulta necesario que las funciones que actualmente desarrolla la División de Presupuesto e Inversiones sean asumidas por dos entidades, una encargada de las funciones relacionadas con el presupuesto sectorial y la otra con la finalidad de desarrollar la totalidad de actividades respecto del plan de inversiones, antes mencionado.
+6. Que, además, resulta necesario efectuar adecuaciones en torno a la entidad de la que dependerá la División Jurídica.
+7. Que, de conformidad a lo antes expuesto y a la necesidad de actualizar las disposiciones pertinentes contenidas en el Reglamento Orgánico del Ministerio de Salud, dicto el siguiente:
+Decreto:
