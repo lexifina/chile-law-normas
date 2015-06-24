@@ -1,0 +1,1 @@
+Artículo único: Establécense los siguientes estándares de aprendizaje de 2º año medio en las asignaturas Matemática y Lenguaje y Comunicación: Lectura, cuyo texto se contiene en el Anexo que se acompaña al presente decreto, que se entiende formar parte del mismo y que se publicará conjuntamente en el Diario Oficial.
