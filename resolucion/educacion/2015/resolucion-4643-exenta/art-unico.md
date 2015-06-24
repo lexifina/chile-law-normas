@@ -1,0 +1,1 @@
+Artículo único. Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica Arrayán (en formación), con el Nº 409 de fecha 14 de agosto de 2014, organizado por la Sociedad de Formación y Capacitación Integral Limitada o SOFOCAI Limitada, ubicado en calle Del Roble Nº 498, de la ciudad de Casablanca.
