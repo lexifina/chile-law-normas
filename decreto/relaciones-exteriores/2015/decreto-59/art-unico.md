@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre la República de Chile y la República Federativa del Brasil para la Implementación de Actividades de Cooperación Técnica en Terceros Países, suscrito en Santiago, República de Chile, el 17 de abril de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
