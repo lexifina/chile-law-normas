@@ -1,0 +1,1 @@
+Artículo tercero: Dispóngase que copia del presente decreto, una vez totalmente tramitado, deberá incluirse en el decreto Nº 1.552, de 30 de diciembre de 2011, del Ministerio del Interior y Seguridad Pública, que modifica decreto Nº 1.061, de 28 de diciembre de 2010, del Ministerio del Interior y Seguridad Pública.
