@@ -1,0 +1,1 @@
+Artículo segundo: Modifíquese y fíjese el siguiente texto actualizado del decreto supremo Nº 1.552, de 30 de diciembre de 2011 , que modifica decreto supremo Nº 1.061, de 28 de diciembre de 2010, ambos de esta Cartera de Estado. APRUÉBENSE LAS NORMAS PARA EL FUNCIONAMIENTO DEL FONDO DE GESTIÓN EN SEGURIDAD CIUDADANA:
