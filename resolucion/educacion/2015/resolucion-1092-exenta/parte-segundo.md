@@ -1,0 +1,1 @@
+Segundo: Derógase la resolución exenta Nº 879, de 29 de abril de 2015 , que fija la estructura orgánica del Consejo Nacional de la Cultura y de las Artes y todas aquellas que versen sobre la estructura orgánica del Servicio, con excepción de las resoluciones sobre la materia que hayan dictado las Direcciones Regionales.
