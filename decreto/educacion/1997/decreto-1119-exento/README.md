@@ -1,6 +1,6 @@
 # Decreto 1119 EXENTO de 1997, Ministerio de Educación: EXTRACTO DE DECRETO Nº 1.119 EXENTO, DE 1997
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=82311&idVersion=1997-12-10>
-- Date: 1997-12-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de diciembre de 1997 (1997-12-10); publicada en el Diario Oficial el 10 de diciembre de 1997, promulgada el 29 de octubre de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=82311&idVersion=2015-06-25>
+- Date: 2015-06-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de junio de 2015 (2015-06-25))
 - Text layer: html
 - Units: full text (no article headings found)
