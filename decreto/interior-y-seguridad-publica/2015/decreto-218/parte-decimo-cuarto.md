@@ -1,0 +1,1 @@
+Artículo décimo cuarto: Tratándose de municipalidades, los recursos que se les entreguen no se incorporarán a sus respectivos presupuestos, debiendo ser administrados en una cuenta distinta de aquella en que se manejan sus fondos ordinarios.

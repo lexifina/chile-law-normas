@@ -1,0 +1,1 @@
+Artículo séptimo: Los proyectos podrán contemplar otras fuentes adicionales de financiamiento para su desarrollo, ya sean aportes propios o de otros organismos públicos o de otras fuentes privadas, como donaciones, cooperación internacional u otras fuentes que los postulantes deberán precisar en su proyecto.
