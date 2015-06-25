@@ -1,0 +1,1 @@
+Artículo décimo tercero: La ejecución de cada proyecto será objeto de supervisión y evaluación periódica a cargo de la Subsecretaría de Prevención del Delito, teniendo, asimismo, la calidad de contraparte técnica para tales efectos.

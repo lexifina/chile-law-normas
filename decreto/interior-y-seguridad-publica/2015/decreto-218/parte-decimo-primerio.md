@@ -1,0 +1,1 @@
+Artículo décimo primero: La ejecución de los proyectos aprobados será precedida de la suscripción de los respectivos convenios y de la total tramitación de la resolución del Subsecretario de Prevención del Delito que los sancione.

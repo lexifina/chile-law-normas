@@ -1,0 +1,1 @@
+Artículo décimo segundo: La transferencia de los recursos se realizará, previa entrega por parte del ejecutor del proyecto definitivo, con la incorporación de las observaciones, producto de la evaluación técnica, cuando corresponda. Igualmente, también se deberá hacer entrega de la respectiva garantía, cuando corresponda.
