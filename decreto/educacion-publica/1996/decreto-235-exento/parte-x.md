@@ -1,1 +1,0 @@
-Por Decreto Exento N° 235, de fecha 24 de abril de 1996, del Ministerio de Educación, se aprobó al Centro de Formación Técnica Osorno, las adecuaciones al plan y programas de estudios de la carrera de Administración de Empresas, modificándose, en consecuencia, el Decreto Exento N° 313 de 1991. Dichas adecuaciones podrán aplicarse a contar del año 1996.
