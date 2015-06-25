@@ -1,1 +1,0 @@
-Por resolución, exenta N° 3.432 de fecha 21 de diciembre de 1988 de la Subsecretaría de Educación Pública, se reemplazaron las normas de evaluación, promoción y titulación del Centro de Formación Técnica Instituto Diego Portales de Concepción, aprobadas por resolución exenta de educación N° 761/86, las que podrán aplicarse a contar del segundo semestre de 1988.
