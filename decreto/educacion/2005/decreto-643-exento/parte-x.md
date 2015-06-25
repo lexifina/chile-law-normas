@@ -1,1 +1,0 @@
-Por decreto exento Nº 643, de fecha 24 de mayo de 2005, del Ministerio de Educación, se reemplazan a contar del año 2005, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Diego Portales, que fueran aprobadas por decreto exento Nº 128 del 20 de mayo de 1999.
