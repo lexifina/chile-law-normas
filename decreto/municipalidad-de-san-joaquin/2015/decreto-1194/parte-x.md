@@ -1,0 +1,3 @@
+1.- Fíjese, a contar del 1 de enero de 2016, una tasa de patente comercial de un 2,5 por mil respecto al capital propio o aquel registrado en la iniciación de actividades presentada ante el Servicio de Impuestos Internos, en las zonas definidas como 8-A, 16 y 16-A, del Plan Regulador Comunal vigente, manteniéndose la tasa del 5,0 por mil en el resto del territorio comunal.
+2.- Se deja establecido que el valor por doce meses de la patente comercial respectiva, no podrá ser inferior a 1 (una) unidad tributaria mensual ni superior a 8.000 (ocho mil) unidades tributarias mensuales.
+3.- Publíquese el presente decreto en el Diario Oficial y en la página web del Municipio.
