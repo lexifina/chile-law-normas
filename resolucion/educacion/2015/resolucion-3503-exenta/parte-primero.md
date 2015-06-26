@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 28 de abril de 2015, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio de Psicólogos de Chile A.G., la Sra. Irene Dukes Cohen, cédula nacional de identidad Nº 7.771.898-2.
