@@ -1,0 +1,1 @@
+Delégase en el Director General de Movilización Nacional, la facultad de nombrar funcionarios a contrata, prorrogar, modificar y poner término a los mismos, bajo la fórmula "Por Orden del Ministro de Defensa Nacional", con el objeto de satisfacer las necesidades propias del servicio.
