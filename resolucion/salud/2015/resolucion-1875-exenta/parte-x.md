@@ -1,0 +1,2 @@
+1) Aumentase, a contar de la fecha de la presente resolución, hasta 5.000 UTM el monto de las licitaciones públicas y contratos, provenientes de un proceso concursal público, en el marco del Subtitulo 22-08-001 Servicios de Aseo del Clasificador Presupuestario vigente, establecido en el Punto Seis de la R.E. 4A/Nº 4.673, de 31 de diciembre de 2014, del Fondo Nacional de Salud, referido a las facultades delegadas a los Directores Zonales.
+2) Publíquese, por una sola vez, la presente resolución en el Diario Oficial.
