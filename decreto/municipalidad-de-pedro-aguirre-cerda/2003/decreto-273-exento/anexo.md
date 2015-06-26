@@ -1,3 +1,0 @@
-CERTIFICADO
-La Secretaria Municipal que suscribe, certifica que en Sesión Extraordinaria Nº6 de fecha 5 de febrero de 2003, el Concejo Municipal mediante Acuerdo Nº16 aprobó sin modificaciones la propuesta formulada por el Sr. Alcalde, del Seccional denominado "Plaza Cívica Centro Nuevo Ochagavía" cuyos antecedentes fueron expuestos a la comunidad entre las fechas 8 de diciembre de 2002 y 9 de enero de 2003, de acuerdo a lo dispuesto en el Artículo 2.1.14 de la Ordenanza General de Urbanismo y Construcciones.-
-Pedro Aguirre Cerda, febrero 6 de 2003.- Patricia Quilodrán Salgado, Secretaria Municipal, Secretaría del Concejo.
