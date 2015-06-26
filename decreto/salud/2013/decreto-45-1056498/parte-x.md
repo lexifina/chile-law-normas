@@ -820,6 +820,7 @@ que encontrándose en seguimiento de este problema
 de salud, requieren de cirugías en distintas etapas
 (Por ejemplo: Tetralogía de Fallot y transposición de
 los grandes vasos).
+. Se incluyen casos de personas mayores de 15 años
 Para efectos de Protección Financiera, se entenderá
 que corresponde copago sólo en las reintervenciones tardías.
 3.3. CÁNCER (todos los Cánceres con Garantías Explícitas en Salud)
@@ -1083,17 +1084,19 @@ Cada uno de estos grupos de prestaciones, contiene las consultas de especialidad
 En esta categoría también se incluye trasplante de progenitores hematopoyéticos alogénicos y autólogos según situación específica.
 En el grupo de prestaciones identificados en la "Protección Financiera" bajo el nombre de Seguimiento Cáncer menores de 15 años Tumores sólidos, leucemia y linfoma, el listado de prestaciones incorpora el tratamiento hormonal para los casos necesarios, asimismo incluye prótesis oculares y otras.
 La prestación Radioyodo Cáncer de Tiroides en menores de 15 años, el pago de la prestación se efectuará por el tratamiento completo.
-En quimioterapia, los esquemas de tratamiento con quimioterapia son variados, y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suelen mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo es quema.
+En quimioterapia, los esquemas de tratamiento con quimioterapia son variados, y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suelen mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo esquema.
+, SALUD
+Se incluyen los tumores del Sistema Nervioso Central de crecimiento rápido, que requieren tratamiento con quimioterapia y/o radioterapia
 3.14. ESQUIZOFRENIA
 Durante la etapa de diagnóstico y confirmación comienza el tratamiento farmacológico, psicológico y psicosocial. Una vez, confirmado el diagnóstico de esquizofrenia, el tratamiento se mantiene, adecuando la intensidad y énfasis de las intervenciones según se manifiesten las distintas etapas de la enfermedad.
 Dado el curso crónico de la enfermedad, el tratamiento debe mantenerse en forma continua durante toda la vida, a partir del primer episodio.
 3.15. CÁNCER DE TESTÍCULO EN PERSONAS DE 15 AÑOS Y MÁS
 Este problema de salud incluye a los tumores germinales con ubicación gonadal o extragonadal. En el grupo de prestaciones, identificado en la "Protección Financiera" como Hospitalización por Quimioterapia, el Listado de Prestaciones Específico incorpora, bajo el nombre de Hospitalización por Quimioterapia, las prestaciones asociadas al tratamiento completo de Quimioterapia, consultas de especialidad, hospitalizaciones, transfusiones, exámenes, imágenes, entre otros.
-Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo es quema.
+Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo esquema.
 Respecto de la criopreservación de espermatozoides (Banco de espermios) los criterios de inclusión para su indicación son: consentimiento informado, exámenes de espermiograma (código 0308029), virus hepatitis C (código 0306081) y anticuerpos virales (código 0306169) previo a los tratamientos de radioterapia, quimioterapia o bien la orquidectomía bilateral (inicial o en caso de recidiva), en hombres jóvenes menores de 40 años, sin hijos o con paridad incompleta.
 3.16 LINFOMAS EN PERSONAS DE 15 AÑOS Y MÁS
 En el grupo de prestaciones identificado en la "Protección Financiera" como Consultas y exámenes por Tratamiento Quimioterapia, el Listado de Prestaciones Específico incorpora bajo el nombre Consultas y Exámenes por Quimioterapia, las prestaciones asociadas al tratamiento completo de cada esquema de Quimioterapia, de especialidad, hospitalizaciones, exámenes, imágenes, transfusiones, estudios de anatomía patológica, entre otros.
-Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suelen mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo es quema.
+Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suelen mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo esquema.
 3.17 SÍNDROME DE LA INMUNODEFICIENCIA ADQUIRIDA VIH/SIDA
 El examen de diagnóstico se realiza a personas que reúnen criterios de riesgo o a personas que lo solicitan.
 En el listado de prestaciones específico se detallan los principios activos de los antiretrovirales garantizados, por lo tanto se pueden indicar las diferentes co-formulaciones que incluyan dichos principios activos.
@@ -1452,6 +1455,7 @@ Cada beneficiario prematuro de menos de 1.500 grs. al nacer y/o menor de 32 sema
 En relación al medicamento ácido valproico de liberación prolongada, lo que se comercializa es el divalproato ácido de sodio.
 3.38 ARTRITIS IDIOPÁTICA JUVENIL
 El criterio de acceso es para personas menores de 17 años, una vez confirmado el diagnóstico el tratamiento deberá mantenerse mientras exista la indicación médica.
+El criterio de inclusión considera que los primeros síntomas se hayan producido antes de los 17 años, no que haya sido confirmada e ingresada al GES antes de los 17 años.
 3.39 PREVENCIÓN SECUNDARIA ENFERMEDAD RENAL CRÓNICA TERMINAL
 La enfermedad renal crónica (ERC), se define por la presencia de daño renal o disminución de la función renal (según VFG), según los siguientes criterios:
 . Valores persistentes (3 o más meses) de VFG
@@ -1481,10 +1485,11 @@ que los explique de:
 - Disfunción sexual.
 - Disfunción vesical.
 - Espasticidad.
-Los criterios diagnósticos para la Esclerosis Múltiple Recurrente Remitente (EMRR) se basan en los criterios de "Mc Donald" cuyo fundamento es la evidencia de que existen, al menos, dos lesiones que puedan ser identificadas, diseminadas en el tiempo y en el espacio.
+Los criterios diagnósticos para la Esclerosis Múltiple Recurrente Remitente (EMRR) se basan en los criterios de "Mc Donald" cuyo fundamento es la evidencia de que existen, al menos, dos lesiones que puedan ser identificadas, diseminadas en el t iempo y en el espacio.
 La definición de un ataque o brote es generalmente aceptado como el desarrollo de síntomas neurológicos, probablemente causados por una lesión desmielinizante inflamatoria, que duran al menos 24 horas y que son comprobables objetivamente en pacientes que cursan una EMRR.
+El tratamiento Inmunomodulador considera los siguientes medicamentos: Interferón Beta y Acetato de Glatiramer.
 3.43 CÁNCER COLORECTAL EN PERSONAS DE 15 AÑOS Y MÁS
-Los esquemas de tratamiento con quimioterapia para cáncer colorectal son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ci clos del mismo esquema.
+Los esquemas de tratamiento con quimioterapia para cáncer colorectal son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos cic los del mismo esquema.
 3.44 CÁNCER DE OVARIO EPITELIAL
 La garantía de sospecha, se inicia desde que el especialista (ginecólogo) funda la sospecha de cáncer epitelial de ovario.
 El especialista ginecólogo deberá crear el caso GES una vez que exista una sospecha fundada.
@@ -1497,7 +1502,7 @@ por otras causas.
 - Evidencia de metástasis abdominales o a distancia.
 - Marcador tumoral CA 125 elevado.
 - Ecografía abdominal y pélvica con masa anexial compleja o sólida.
-Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ci clos del mismo esquema.
+Los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer d os ciclos del mismo esquema.
 3.45 TRATAMIENTO QUIRÚRGICO DE LESIONES CRÓNICAS DE LA VÁLVULA AÓRTICA EN PERSONAS DE 15 AÑOS Y MÁS
 Se entenderá como tratamiento quirúrgico complicado a:
 . Requerimiento de remplazo o plastia bi o tri valvular,
@@ -1515,9 +1520,9 @@ requieren cirugía.
 Se entiende que la patología incorporada: lesiones de sitios contiguos de la vejiga, se refiere a un cáncer vesical con lesiones en sitios contiguos.
 El tratamiento primario para el cáncer vesical profundo está indicado en todo paciente con compromiso del músculo detrusor confirmado por anatomía patológica.
 Después de la resección completa (RTU) de todo tumor vesical, presumiblemente no invasor, confirmado por anatomía patológica y considerados de bajo riesgo o intermedio se recomienda la instilación vesical de una droga antineoplásica (DA) quimioterápico, en el período post operatorio (dentro de 24 horas), para reducir el riesgo de recurrencia. Los pacientes después de la resección completa (RTU), presumiblemente no invasor, confirmado por anatomía patológica, considerados de alto riesgo de recurrencia y o progresión deben recibir BCG intravesical por 6 dosis y luego mantención al menos por 2 años.
-Los esquemas de tratamiento con quimioterapia para cáncer vesical músculo invasor son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo esquema.
+Los esquemas de tratamiento con quimioterapia para cáncer vesical músculo invasor son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos c iclos del mismo esquema.
 3.47 OSTEOSARCOMA EN PERSONAS DE 15 AÑOS Y MÁS
-En quimioterapia, los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos ciclos del mismo esquema.
+En quimioterapia, los esquemas de tratamiento con quimioterapia son variados y están conformados por un conjunto de ciclos, a su vez cada ciclo está formado por un número de sesiones. El esquema de quimioterapia a administrar depende entre otros de la etapificación. Entre cada ciclo de quimioterapia suele mediar 21 días, por cuanto se debe tener presente que en un mes calendario pueden aparecer dos c iclos del mismo esquema.
 3.48 TRASTORNO BIPOLAR EN PERSONAS DE 15 AÑOS Y MÁS
 Se deberá realizar un plan de tratamiento individual que incluya farmacoterapia, psicoterapia, intervenciones psicosociales y otras según necesidad (actividades de reforzamiento de autonomía, técnicas de apoyo a la familia, actividades de inserción a la comunidad) dirigidas tanto al paciente como a su familia. El plan de tratamiento deberá quedar registrado en la ficha o historia clínica.
 3.49 TRATAMIENTO DE HIPOACUSIA MODERADA EN MENORES DE 2 AÑOS
@@ -1554,6 +1559,7 @@ Los criterios de derivación a especialista son:
 . Ulcera gástrica o duodenal activa.
 . Persistencia de síntomas luego de 4 semanas de terminado
 el tratamiento.
+3.52. Tumores Primarios del sistema Nervioso Central en personas de 15 y más: Se excluyen los tumores de la médula espinal
 4. DE LAS PRESTACIONES Y LA APLICACIÓN DE GARANTIAS
 a) Las prestaciones a que tienen derecho los beneficiarios,
 se entregarán de acuerdo a la prescripción que realice
@@ -1613,5 +1619,5 @@ g) Las enfermedades preexistentes y exclusiones
 contempladas en el contrato con la Isapre respectiva,
 no serán aplicables respecto de los problemas de
 salud con garantía explícita.
-2º. El presente decreto entrará en vigencia una vez publicado en el Diario Oficial, fecha a con tar de la cual se entenderá derogado el Decreto Suprem o Nº73, de 2010, del Ministerio de Salud, referente a esta misma materia.
+2º. El presente decreto entrará en vigencia una vez publicado en el Diario Oficial, fecha a contar de la cual se entenderá derogado el Decreto Supremo Nº73, de 2010, del Ministerio de Salud, referente a esta misma materia.
 3º. Remítase un ejemplar de este decreto para el cumplimiento de las Garantías Explícitas en Salud, al Fondo Nacional de Salud, a las Instituciones de Salud Previsionales, a la Superintendencia de Salud, a los Servicios de Salud, a los Establecimientos Experimentales de Salud y a las Secretarias Regionales Ministeriales de Salud de todo el país.
