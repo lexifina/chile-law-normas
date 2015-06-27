@@ -1,0 +1,1 @@
+Artículo primero.- El reglamento a que se refiere el artículo 18 del decreto con fuerza de ley Nº1.791, de 1979, del Ministerio de Justicia , deberá dictarse dentro del plazo de seis meses contado desde la fecha de publicación de esta ley.
