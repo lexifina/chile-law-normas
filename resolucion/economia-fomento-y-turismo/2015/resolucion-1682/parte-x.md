@@ -1,0 +1,1 @@
+Por resolución Nº 1.682, de 23 de junio de 2015, de esta Subsecretaría, se designa como miembros del Comité de Manejo de Recursos Bentónicos de Magallanes en representación de la Subsecretaría de Pesca y Acuicultura a Lorena Burotto, como titular y a Claudio Vargas, como suplente.
