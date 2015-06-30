@@ -1,0 +1,1 @@
+Artículo noveno: El Estado, por su cuenta y riesgo, estará facultado para nombrar inspectores que verifiquen que las operaciones relacionadas con el proyecto de generación y distribución de energía eléctrica en la Isla Mocha se estén realizando de acuerdo a lo estipulado en este decreto.

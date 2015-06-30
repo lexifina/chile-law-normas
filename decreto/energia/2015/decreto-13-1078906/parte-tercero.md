@@ -1,0 +1,1 @@
+Artículo tercero: La concesión otorgada es a título gratuito y tendrá una duración de un período de diez (10) años, prorrogables, computados desde la fecha de publicación en el Diario Oficial del presente decreto supremo.
