@@ -1,0 +1,1 @@
+Artículo segundo.- Los productos que hayan sido empaquetados con anterioridad a la fecha de publicación de este decreto no estarán afectos a la obligación de rotular con el mensaje informativo del que trata el inciso décimo del artículo 120 del DS Nº 977, de 1996, del Ministerio de Salud.
