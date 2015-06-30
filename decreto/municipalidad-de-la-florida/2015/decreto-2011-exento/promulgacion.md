@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese, trascríbase al Concejo Municipal y a las Direcciones de Control, Secretaría Comunal de Planificación, Administración y Finanzas, Comunicaciones y manténgase una copia íntegra de este texto en la Oficina de Partes y Archivo, Sugerencias y Reclamos, comuníquese, y hecho, archívese Rodolfo Carter Fernández, Alcalde, Marcelo San Martín Bravo, Secretario Municipal Subrogante.
+Lo que comunico a usted, para su conocimiento y fines pertinentes. Marcelo San Martín Bravo, Secretario Municipal Subrogante
