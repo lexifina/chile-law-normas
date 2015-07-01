@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación a contar del 1º de julio de 2015 de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular, la sociedad Cavas Reunidas S.A., Rut Nº 96.856.980-5, no ejerce la actividad en el local de Av. Presidente Kennedy Nº 9001, local 2038 (Mall Alto Las Condes), para la cual le fue otorgada la patente:
+Rol Nº 401007-8 Depósito de Bebidas Alcohólicas.
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese, el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, Ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
