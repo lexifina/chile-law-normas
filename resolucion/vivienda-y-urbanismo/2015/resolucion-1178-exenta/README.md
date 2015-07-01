@@ -1,6 +1,6 @@
 # Resolución 1178 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2015, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADA POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA Y ACONDICIONAMIENTO TÉRMICO, ENTRE OTROS, Y FIJA LA DISTRIBUCIÓN DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1075053&idVersion=2015-05-28>
-- Date: 2015-05-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de mayo de 2015 (2015-05-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1075053&idVersion=2015-07-01>
+- Date: 2015-07-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de julio de 2015 (2015-07-01))
 - Text layer: html
 - Units: full text (no article headings found)
