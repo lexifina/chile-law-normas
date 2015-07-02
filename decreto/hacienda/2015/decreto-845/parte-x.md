@@ -1,0 +1,2 @@
+Nómbrase a don Leopoldo Domingo Reyes Aranis, RUT Nº 5.892.838-0, a contar desde la fecha del presente decreto y por el período de dos años, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
+Por razones de buen servicio, el nombramiento del señor Reyes Aranis regirá a contar desde la fecha antes señalada, sin esperar la total tramitación del presente decreto.
