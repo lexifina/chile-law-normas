@@ -1,0 +1,1 @@
+Por resolución Nº 1.719, de 24 de junio de 2015, de esta Subsecretaría, se designa como miembros del Comité de Manejo de Bacalao de profundidad en representación de la Subsecretaría de Pesca y Acuicultura a María Ángela Barbieri Bellolio, como titular, y a Mauricio Gálvez Larach, como suplente.
