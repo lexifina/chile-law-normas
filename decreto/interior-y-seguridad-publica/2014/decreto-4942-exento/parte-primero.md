@@ -49,13 +49,4 @@ Chassis : MPATFR86HDT001859
 Color : Blanco
 I.N.R.V.M. : FWWH.84-4
 Placa Única : FWWH.84
-6.- Fiscalía Local de Taltal
-Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : D-MAX E4 2.5
-Año : 2013
-Motor : KW1791
-Chassis : MPATFR86HDT001603
-Color : Blanco
-I.N.R.V.M. : FWWH.57-7
-Placa Única : FWWH.57
+6.- SUP RIMIDO.
