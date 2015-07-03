@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyase el texto íntegro de la resolución Nº 115, de 16 de mayo de 2012, de la Subsecretaría de Desarrollo Regional y Administrativo , que aprobó el Reglamento que establece el Procedimiento de Distribución de los Recursos del Fondo de Incentivo al Mejoramiento de la Gestión Municipal, por el siguiente:
