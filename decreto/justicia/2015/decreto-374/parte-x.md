@@ -1,0 +1,2 @@
+1.- Llámase a retiro absoluto, a contar del 1 de junio de 2015, al funcionario de Gendarmería de Chile, Sr. Juan Jaime Letelier Araneda, RUN Nº 9.019.334-1, Director Nacional, Grado 1º de la Escala Única de Sueldos, de la Planta de Oficiales Penitenciarios de Gendarmería de Chile.
+2.- Déjase establecido que el funcionario individualizado precedentemente, se acoge al beneficio por egreso del personal, de acuerdo a lo dispuesto en la ley Nº 19.998, que otorga "Bonificación por Egreso" al Personal de Gendarmería de Chile que indica.
