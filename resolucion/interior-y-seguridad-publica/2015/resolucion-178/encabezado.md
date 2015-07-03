@@ -1,0 +1,12 @@
+SUSTITUYE EL TEXTO DE LA RESOLUCIÓN Nº 115, DE 16 DE MAYO DE 2012, DE LA SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO QUE REGLAMENTA EL PROCEDIMIENTO DE DISTRIBUCIÓN DE LOS RECURSOS DEL FONDO DE INCENTIVO AL MEJORAMIENTO DE LA GESTIÓN MUNICIPAL (E1659/2015)
+Núm. 178.- Santiago, 8 de junio de 2015.
+Vistos:
+Lo dispuesto en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 18.359, que crea el cargo de Subsecretario de Desarrollo Regional y Administrativo en el Ministerio del Interior; en el DFL Nº 1-18.359, de 1985, del Ministerio del Interior, que traspasa y asigna funciones a la Subsecretaría de Desarrollo Regional y Administrativo; en la Ley Nº 20.798 de Presupuestos del Sector Público año 2015, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, la Ley Nº 20.798, de Presupuestos del Sector Público para el año 2015, considera en el presupuesto de la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior y Seguridad Pública, el Fondo de Incentivo al Mejoramiento de la Gestión Municipal.
+2. Que, la citada ley, en la Glosa 08 del Programa 03, correspondiente a la Subsecretaría de Desarrollo Regional y Administrativo, Programas de Desarrollo Local, dispone que para la aplicación de los recursos se regirá por lo establecido en resolución Nº 115, de 16 de mayo de 2012, de la Subsecretaría de Desarrollo Regional y Administrativo.
+3. Que, el procedimiento de distribución de los recursos, debe considerar, entre otros, la evolución de los indicadores financieros y de gestión municipal, además de los parámetros estructurales de las municipalidades.
+4. Que, los recursos que a cada municipalidad correspondan, se incorporarán en sus respectivos presupuestos y se destinarán a iniciativas de inversión, adquisición de activos no financieros, transferencias de capital para el Programa de Pavimentos Participativos del Ministerio de Vivienda y Urbanismo.
+5. Que, de conformidad a lo dispuesto en el artículo 5º de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, que dispone la necesaria coordinación entre los órganos del Estado, propendiendo a la unidad de acción, evitando la duplicidad o interferencia de funciones.
+6. Que, con el objeto de focalizar los recursos del Fondo de Incentivo al Mejoramiento de la Gestión Municipal, en los municipios de menores ingresos, es necesario sustituir el texto de la resolución Nº 115, antes citada.
+Resuelvo:
