@@ -1,5 +1,0 @@
-DEROGA DECRETO EXENTO Nº42 DE FECHA 13 DE MARZO DE 2014 Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO DE PREVISION SOCIAL
-Núm. 233 exento.- Santiago, 24 de diciembre de 2014.-Vistos: Lo dispuesto en el DFL Nº 29 de 2004, que fija el texto refundido, coordinado y sistematizado, de la Ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en el DFL 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, el DFL Nº 1 de 2008, del Ministerio del Trabajo y Previsión Social; Subsecretaría de Previsión Social, el DS Nº 19 del 2001 del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 42 de 2014; Decreto Supremo Nº 669 de fecha 11 de marzo de 2014, del Ministerio del Interior y Seguridad Pública y decreto supremo Nº 5 de 2014, ambos del Ministerio del Trabajo y Previsión Social.
-Teniendo Presente:
-Que por razones de buen servicio es necesario establecer un nuevo orden de subrogación en el cargo de Subsecretario de Previsión Social.
-Decreto:
