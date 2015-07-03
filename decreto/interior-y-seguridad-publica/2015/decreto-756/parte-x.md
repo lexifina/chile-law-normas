@@ -1,0 +1,1 @@
+Acéptese, a contar de esta fecha, la renuncia presentada a su cargo de Ministro de Estado, por don Jorge Insunza Gregorio de Las Heras (cédula nacional de identidad Nº 9.980.104-2), en el Ministerio Secretaría General de la Presidencia.
