@@ -1,0 +1,5 @@
+AUTORIZA AL TESORERO GENERAL DE LA REPÚBLICA Y AL MINISTRO Y SUBSECRETARIO DE HACIENDA PARA REPRESENTAR AL FISCO DE LA REPÚBLICA DE CHILE EN LA CELEBRACIÓN DE CONTRATOS INTERNACIONALES QUE SE INDICAN Y CELEBRAR ESTIPULACIONES QUE SE SEÑALAN
+Núm. 327.- Santiago, 19 de marzo de 2015.
+Vistos:
+El artículo 32 Nº 6 de la Constitución Política de la República de Chile; el artículo 7 y 12 de la ley Nº 20.128; el artículo 35 de la ley Nº 18.575, y el decreto ley Nº 2.349, de 1978,
+Decreto:
