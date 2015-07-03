@@ -29,6 +29,7 @@ a.1 FRUTALES
 a.2 FORESTALES
 (**) Para Populus spp. y Salix spp. sólo se autoriza el ingreso de estacas sin enraizar.
 a.3 ORNAMENTALES
+.
 a.4 HORTALIZAS
 b. Las semillas de las especies vegetales que el Análisis de Riesgo de Plagas haya definido a la Cuarentena Posentrada, a través de la normativa vigente, como medida fitosanitaria de ingreso.
 b.1 SEMILLAS FRUTALES
@@ -81,7 +82,7 @@ El Importador (investigador) deberá enviar a la División Técnica del Servicio
 Al ingreso al país, el envío deberá venir acompañado de un certificado emitido por una institución científica reconocida dentro del país de origen por una autoridad científica, en el cual se declaren y especifiquen los patógenos presentes, y el Certificado Fitosanitario oficial emitido por la Autoridad competente del país de origen, donde se certifique como Declaración Adicional el resto de las plagas de interés cuarentenario para Chile, definidas en la resolución que autoriza Cuarentena Posentrada, según su origen. Esta cuarentena tendrá un carácter de permanente y podrá ser eliminada a solicitud de la Contraparte Técnica, en representación del Importador, una vez que se concluya la investigación, a través de una solicitud expresa de éste y de los informes emitidos por el Servicio.
 31. Las infracciones a la normativa y procedimientos de la presente resolución serán sancionadas en conformidad al decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y la Ley Nº 18.755, Orgánica del Servicio.
 32. Deróganse las resoluciones:
-a. Nº 3.280, de 1999 , que establece regulaciones para ingreso de material vegetal en régimen de Cuarentena de Posentrada;
-b. Nº 2.863, de 2001 , que establece normas sobre Cuarentena de Posentrada para la internación de material de reproducción vegetal de especies que indica, y complementa resolución Nº 3.280, de 1999;
+a. Nº 3.280, de 1999, que establece regulaciones para ingreso de material vegetal en régimen de Cuarentena de Posentrada;
+b. Nº 2.863, de 2001, que establece normas sobre Cuarentena de Posentrada para la internación de material de reproducción vegetal de especies que indica, y complementa resolución Nº 3.280, de 1999;
 c. Nº 1.492, de 2013, que establece los requisitos para ingreso de material vegetal a Cuarentena Posentrada y deroga resoluciones Nos 3.280, de 1999, 2.863, de 2001 y 531, de 1992, y
-d. Nº 531, de 1992 , que aprueba convenio sobre internación y manejo de germoplasma con fines de experimentación SAG - INIA.
+d. Nº 531, de 1992, que aprueba convenio sobre internación y manejo de germoplasma con fines de experimentación SAG - INIA.
