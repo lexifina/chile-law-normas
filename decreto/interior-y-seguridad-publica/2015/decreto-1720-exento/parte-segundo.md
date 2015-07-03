@@ -1,0 +1,1 @@
+Artículo segundo: Modifícase el decreto exento número 4.942, de fecha 29 de agosto de 2014, del Ministerio del Interior y Seguridad Pública , en el sentido que en su artículo primero se suprime el numeral 6, relativo al vehículo patente única FWWH.57, asignado a la Fiscalía Local de Taltal.
