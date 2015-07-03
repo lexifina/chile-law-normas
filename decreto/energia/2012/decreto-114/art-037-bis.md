@@ -1,0 +1,1 @@
+Artículo 37 bis. Sin perjuicio de lo establecido en el artículo 39 de la ley, el pago de la patente anual deberá comprender el pago de todas aquellas patentes de períodos anteriores que se encuentren impagas, incluyendo los recargos establecidos en el artículo precedente.
