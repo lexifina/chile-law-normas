@@ -171,7 +171,7 @@ adyacente a Pista 25.
 cauce del río Mapocho y luego proseguir hacia el Valle de
 Conchalí por el Portezuelo de La Pirámide evitando
 sobrevolar edificios.
-2.4.2.3 Cruzado el Portezuela de La Pirámide, el ascenso deberá
+2.4.2.3 Cruzado el Portezuelo de La Pirámide, el ascenso deberá
 realizarse preferentemente dentro de la zona de
 Remolque: Av. Circunvalación A. Vespucio por el Sur,
 carretera a Los Andes por el Poniente, La Pirámide y
