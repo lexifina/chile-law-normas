@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 2 de mayo de 2015, la renuncia voluntaria presentada por el señor Guido Ignacio Manríquez Valenzuela, RUT Nº8.687.462-8, al cargo de Secretario Regional Ministerial de Minería de la Región Metropolitana, de la Planta Directiva, grado 5º de la EUS, en el que fue designado mediante decreto supremo (A) Nº66, de 19 de junio de 2014, del Ministerio de Minería.
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
