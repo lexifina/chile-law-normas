@@ -1,0 +1,2 @@
+1. Rectifícase el punto Nº 4 de la resolución exenta Nº 154, de fecha 8 de abril de 2015 , de la Subsecretaría de Salud Pública, sustituyendo la frase "hasta el 30 de junio de 2015", por la siguiente: "hasta el 30 de junio de 2016".
+2. Déjase constancia de la plena vigencia de la resolución exenta Nº 154, de fecha 8 de abril de 2015, de la Subsecretaría de Salud Pública, en todas las demás partes.
