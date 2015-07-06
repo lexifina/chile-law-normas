@@ -1,0 +1,7 @@
+I.- Incorpórense y establézcanse las siguientes unidades funcionales, cuya labor será prestar labor y asesoría al Jefe Superior del Servicio:
+1º Unidad de Participación Ciudadana, cuyas funciones serán:
+1.- Disponer las medidas administrativas necesarias para asegurar la efectividad de los mecanismos de Participación Ciudadana en la Superintendencia de Electricidad y Combustibles, particularmente en la implementación anual de los mecanismos establecidos en la Ley 20.500 y en la Norma General de Participación Ciudadana de la SEC.
+1 Unidad de Reclamos: Que prestará asesoría y apoyo, en lo relativo a recibir, gestionar, responder y resolver de manera oportuna y clara todas las consultas, solicitudes, reclamos y recursos derivados de esos requerimientos, que realicen los ciudadanos a nivel nacional.
+2 Unidad de Atención Ciudadana: Que tendrá como tarea y responsabilidad la administración y gestión de los distintos puntos o canales de atención y contacto directos entre SEC y los ciudadanos, atendiendo consultas y solicitudes de información y todas aquellas materias que la Superioridad del Servicio estime dentro de su ámbito.
+II.- Remítase copia del presente acto a todas las jefaturas del Servicio, sin perjuicio que sea difundido a todo el personal a través de correo electrónico institucional.
+III.- Deróguese toda disposición que se contraponga a lo establecido en la presente resolución.
