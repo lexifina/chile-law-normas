@@ -1,4 +1,4 @@
-1º Déjase sin efecto la resolución (A) Nº 386, de 2012 , de la Vicepresidencia Ejecutiva de Corfo, que "Ejecuta Acuerdo de Consejo Nº 2.740, de 2012; deja sin efecto resoluciones que indica, y aprueba texto del reglamento de los Comités de Asignación Regional - CAR".
+1º Déjase sin efecto la resolución (A) Nº 386, de 2012, de la Vicepresidencia Ejecutiva de Corfo, que "Ejecuta Acuerdo de Consejo Nº 2.740, de 2012; deja sin efecto resoluciones que indica, y aprueba texto del reglamento de los Comités de Asignación Regional - CAR".
 2º Ejecútase el Acuerdo de Consejo Nº 2.815, de 2014, que "Deja sin efecto Acuerdos de Consejo Nº 2.740, de 2012, y Nº 2.785 y Nº 2.810, ambos de 2013; crea Comités de Asignación Regional;,y Faculta al Vicepresidente Ejecutivo para Fijar su Reglamento".
 3º Apruébase el siguiente texto del Reglamento por el cual deberá regirse el funcionamiento de los Comités de Asignación Regional - CAR:
 REGLAMENTO
@@ -41,7 +41,42 @@ Con todo, si por inhabilidad de alguno de los miembros titulares y de su(s) reem
 Sin perjuicio de lo señalado en el párrafo anterior, de los Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente, determinadas de acuerdo al párrafo anterior, la autoridad competente podrá excluir, mediante acto administrativo, carteras de proyectos provenientes de llamados especiales, temáticos o territoriales, o que por su naturaleza resulte conveniente asignar de manera centralizada o a través de un órgano distinto del CAR.
 Respecto del Comité lnnovaChile, la autoridad competente para definir los proyectos postulados a Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente de los que conocerá el CAR, o para determinar o excluir carteras de proyectos en los términos señalados en los párrafos anteriores, será su Director Ejecutivo. Respecto de las Gerencias de Corfo, la autoridad competente para definir los Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente que conocerá el CAR, o para determinar o excluir carteras de proyectos, será el Gerente respectivo.
 El CAR también conocerá de la revisión de los informes de hito crítico que se establezca en el acto de asignación, salvo que en ese mismo acto se encomiende la verificación a otro órgano o autoridad, y de aquellos informes de hito crítico que las respectivas Bases señalen que deben ser conocidos por el mismo órgano de asignación.
-3. Los Acuerdos adoptados por el CAR, serán ejecutados por el Director Regional de Corfo correspondiente a la región en que tenga ámbito de aplicación o ejecución el proyecto o programa respectivo.
+3. Los Acuerdos adoptados por el CAR serán
+ejecutados por el Director Regional de
+Corfo correspondiente a la región en
+que tenga ámbito de aplicación o
+ejecución el proyecto o programa respectivo.
+Sin perjuicio de lo anterior, en el caso del CAR
+Centro, el Director Regional de la Región
+Metropolitana de Santiago sólo pondrá en
+ejecución los Acuerdos que cumplan con los
+siguientes requisitos copulativos:
+a) Se refieran a proyectos o programas que
+tengan ámbito de aplicación o ejecución
+en la Región Metropolitana de Santiago.
+b) Que la autoridad competente, previo al
+conocimiento del CAR Centro, haya
+establecido, mediante la correspondiente
+asignación, que al Director Regional
+de la Región Metropolitana de Santiago
+le corresponde ejercer la delegación
+completa respecto de dichos proyectos.
+En caso que sólo se verifique el requisito
+establecido en el literal a) precedente,
+le corresponderá ejecutar los respectivos
+Acuerdos adoptados por el CAR Centro
+a las siguientes autoridades:
+. Respecto de proyectos pertenecientes a
+Instrumentos o Programas de
+Financiamiento del Comité InnovaChile,
+la autoridad competente será su
+Director Ejecutivo.
+. Respecto de proyectos pertenecientes
+a Instrumentos o Programas de
+Financiamiento de las restantes
+Gerencias de Corfo, la autoridad
+competente será el respectivo
+Gerente.
 4. Los proyectos o programas cuya decisión se ha delegado en el CAR, deberán seguir los procedimientos establecidos para ellos en la normativa pertinente, tanto en lo que concierne a la etapa anterior al conocimiento del CAR (ingreso y evaluación), como en las etapas posteriores a la decisión (comunicación, seguimiento, control y cierre).
 5. El CAR Norte sesionará con la asistencia de a lo menos seis de sus miembros, y se reunirá cada vez que sea convocado por su Presidente o por al menos cuatro de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de al menos seis de sus miembros.
 El CAR Centro sesionará con la asistencia de a lo menos cinco de sus miembros, y se reunirá cada vez que sea convocado por su Presidente o por al menos cuatro de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de al menos cinco de sus miembros.
@@ -50,7 +85,7 @@ Sin prejuicio de lo anterior, en caso de concurrir las condiciones copulativas q
 a) Que los votos de los miembros presentes por aprobar el proyecto representen a lo menos la mayoría simple.
 b) Que los votos de los miembros presentes por aprobar el proyecto sean inferiores, a lo menos, en una unidad al quórum mínimo de aprobación señalado en los tres primeros párrafos de este numeral.
 La aplicación de las reglas anteriores se desarrolla en la siguiente tabla:
-IMAGEN
+.
 6. Cada CAR tendrá un Presidente y un Secretario.
 7. La Presidencia de cada CAR será ejercida por los Directores Regionales de Corfo que lo integren, en el orden establecido en el numeral 1., por períodos de tres meses a contar de la fecha de inicio de funciones de cada uno, reiniciándose el ciclo establecido una vez finalizada la presidencia del último de los Directores Regionales integrantes.
 Será función de cada Presidente dirigir las sesiones y ejercer las demás facultades y cumplir con las obligaciones que el CAR le encomiende.
