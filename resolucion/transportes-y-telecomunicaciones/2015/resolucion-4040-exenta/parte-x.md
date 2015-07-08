@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de excluir en la misma la localidad de Pichilemu (*), VI Región, en la modalidad de frecuencia modulada, la que en consecuencia, estará disponible en el concurso del Segundo Cuatrimestre de 2015.
