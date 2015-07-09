@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 13 de julio de 2014, por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Serviu Región de Araucanía.
