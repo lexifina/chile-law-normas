@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el Virus de la Anemia Infecciosa del Salmón (ISAv) el área que comprende un radio de 5 millas náuticas a la redonda en torno al vértice A del Centro Chivato 2, inscrito en el Registro Nacional de Acuicultura con el Número 110836.
