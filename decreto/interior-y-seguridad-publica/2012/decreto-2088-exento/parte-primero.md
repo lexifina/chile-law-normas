@@ -1,4 +1,4 @@
-Artículo primero: Autorízase la circulación en horario inhábil y días sábados en la tarde, domingos y festivos a los vehículos que se individualizan, tomados en arriendo por el Ministerio Público y asignados a las Fiscalías Locales de la X Región de Los Lagos, de acuerdo a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974 :
+Artículo primero: Autorízase la circulación en horario inhábil y días sábados en la tarde, domingos y festivos a los vehículos que se individualizan, tomados en arriendo por el Ministerio Público y asignados a las Fiscalías Locales de la X Región de Los Lagos, de acuerdo a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974:
 1.- Fiscalía Regional X Región de Los Lagos
 Vehículo : Camioneta
 Marca : Nissan
@@ -39,16 +39,7 @@ Nº motor : KA24561947A
 Nº chassis : 3N6DD23T2ZK903468
 IRNVM : DVZH.81-8
 Placa única : DVZH.81.
-5.- Fiscalía Local de Puerto Montt
-Vehículo : Camioneta
-Marca : Nissan
-Modelo : Terrano AX 2.5
-Color : Blanco
-Año : 2012
-Nº motor : YD253022140T
-Nº chassis : 3N6PD23S3ZK902642
-IRNVM : DVZH.94-K
-Placa única : DVZH.94.
+5.- DEROGADO.
 6.- Fiscalía Local de Maullín
 Vehículo : Camioneta
 Marca : Nissan
@@ -109,13 +100,4 @@ Nº motor : YD25378014T
 Nº chassis : 3N6PD23W1ZK902786
 IRNVM : DVZH.91-5
 Placa única : DVZH.91.
-12.- Fiscalía Local de Hualaihué
-Vehículo : Camioneta
-Marca : Nissan
-Modelo : Terrano Dob/Cab DXS
-Color : Blanco
-Año : 2012
-Nº motor : KA24544799A
-Nº chassis : 3N6DD23W8ZK897184
-IRNVM : DWPY.22-0
-Placa única : DWPY.22.
+12.- DEROGADO.
