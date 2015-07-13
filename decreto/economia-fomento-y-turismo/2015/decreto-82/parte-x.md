@@ -1,0 +1,4 @@
+I. Rectíficase el decreto supremo citado con antelación en los Vistos, que aprueba fórmulas tarifarias de los servicios de producción y distribución de agua potable y de recolección y disposición de las aguas servidas para el Sector Ayres de Colina de la comuna de Colina, Región Metropolitana, empresa Sembcorp Aguas Chacabuco S.A. (Ex-Servicomunal S.A.), bajo tarificación del DFL MOP Nº 70 de 1988, en los siguientes términos:
+1. En el decreto Nº 123 de 2002 , correspondiente a la empresa Sembcorp Aguas Chacabuco S.A. del Sector de Ayres de Colina, reemplázase en el punto 5 "Factor de Impuestos", la Tabla de Impuestos por la siguiente:
+.
+II. En lo no modificado por el presente decreto supremo, se mantiene plenamente vigente el decreto supremo Nº 123/2002 referido en el numeral precedente, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo.
