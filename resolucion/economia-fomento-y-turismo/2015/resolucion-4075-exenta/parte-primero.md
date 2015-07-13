@@ -1,0 +1,5 @@
+Artículo primero: Modifícase el artículo primero de la resolución exenta Nº 1.468 , citada en Vistos, que establece el Programa Sanitario General de Manejo de Mortalidades y su Sistema de Clasificación Estandarizado Conforme a Categorías Preestablecidas (PSGM), en el sentido siguiente:
+1. Sustitúyase, en la Tabla 2, Nivel Secundario, la palabra ICH, por la siguiente: "SIT".
+2. Sustitúyase, en la Tabla 2, Nivel Secundario, la palabra Estreptococosis, por la siguiente: "HSMI".
+3. Sustitúyase, en la letra b) Nivel Secundario, la definición número 7), por la siguiente: "SIT (Síndrome Idiopático de la Trucha): Enfermedad de etiología desconocida, que afecta a la especie trucha arcoíris (Oncorhynchus mykiss) en etapa de engorda y que se caracteriza por la presentación consecutiva de los siguientes signos clínicos: exoftalmia bilateral, ano protruido, ascitis e hidropericardio, entre otros.
+4. Sustitúyase, en la letra b) Nivel Secundario, la definición número 14), por la siguiente: "HSMI: Enfermedad causada por el agente Piscine reovirus".
