@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN Nº1.468 EXENTA, DE 2012, QUE ESTABLECE EL PROGRAMA SANITARIO GENERAL DE MANEJO DE MORTALIDADES Y SU SISTEMA DE CLASIFICACIÓN ESTANDARIZADO CONFORME A CATEGORÍAS PREESTABLECIDAS
+Núm. 4.075 exenta.- Valparaíso, 25 de junio de 2015.
+Vistos:
+Lo dispuesto en el DFL Nº 5, de 1983, y sus modificaciones; el DS 430, de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892, Ley General de Pesca y Acuicultura, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo, y sus modificaciones; el DS Nº 319, de 2001, del Ministerio antes mencionado, que aprueba el Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, y sus modificaciones; las resoluciones exentas Nº 66, de 24 de enero de 2003, Nº 2.330, de 31 de diciembre de 2010, y Nº 1.468, de 28 de junio de 2012, todas del Servicio Nacional de Pesca, y Acuicultura publicadas en el Diario Oficial de 30 de enero de 2003, 26 de enero de 2011 y 10 de julio de 2012 ,respectivamente, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que el Servicio Nacional de Pesca y Acuicultura, mediante la R.E. Nº 1.468, de 2012, citada en Vistos, estableció el Programa Sanitario General de Manejo de Mortalidades y su Sistema de Clasificación Estandarizado Conforme a Categorías Preestablecidas (PSGM).
+Que las modificaciones que ha experimentado la situación sanitaria del país, hacen necesaria la modificación del referido Programa Sanitario General,
+Resuelvo:
