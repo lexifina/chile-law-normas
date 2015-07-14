@@ -1,0 +1,2 @@
+Artículo único. Modifícase el Plan Regulador Comunal de Lo Barnechea aprobado mediante decreto alcaldicio Nº 1.295 de fecha 03.09.02 , publicado en el Diario Oficial con fecha 05.09.02 y sus modificaciones posteriores, en el sentido de:
+a.- Deróguese el artículo 22 de la Ordenanza Local del Plan Regulador Comunal de Lo Barnechea, según se justifica en la Memoria Explicativa de la presente modificación.
