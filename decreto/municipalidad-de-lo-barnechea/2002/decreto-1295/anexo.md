@@ -501,9 +501,7 @@ unidad.
 TITULO V LAS AREAS VERDES
 ARTICULO 21º Por cada 1.000 m² de superficie de área verde, se exigirán 2 estacionamientos. En el caso que surjan cifras con decimales, siempre se aproximarán al entero inmediatamente superior.
 Los equipamientos construidos en áreas verdes, tendrán los estacionamientos que correspondan a los usos de suelo acumulativamente; sin perjuicio de los estacionamientos exigidos a las áreas verdes en el inciso primero.
-ARTICULO 22º En las áreas verdes de uso público sólo se autorizarán construcciones complementarias y compatibles con el carácter del área verde, permitiendo exclusivamente actividades relacionadas con lo recreacional-deportivo y de esparcimiento al aire libre. Para las actividades complementarias en ningún caso se podrá superar los porcentajes establecidos en el artículo 2.1.30 de la Ordenanza General de Urbanismo y Construcciones.
-En los casos en que la Municipalidad conceda su autorización, deberá otorgar la correspondiente concesión, en la cual fijará las condiciones para cada proyecto específico.
-CAPITULO I AREAS VERDES Y CAUCES NATURALES
+ARTICULO 22º .- Derogado.
 ARTICULO 23º Si como resultado de los proyectos de ingeniería se producen modificaciones en el trazado de alguna quebrada, será obligación respetar el área del Parque Quebrada, manteniendo su ubicación en el cauce natural de la quebrada.
 Las especies arbóreas no podrán alterar el escurrimiento natural de las aguas provenientes de esteros o quebradas, salvo mediante un proyecto autorizado por la Dirección General de Aguas del Ministerio de Obras Públicas.
 CAPITULO II SISTEMA METROPOLITANO DE AREAS VERDES
@@ -1329,13 +1327,13 @@ U. y C. U. y C.
 1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
 2. ELIMINADO.
 Zona E "Equipamiento Educacional"
-Esta zona está constituida por l os sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
+Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
 EQUIPAMIENTO DE EDUCACIÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1 Equipamiento:
 Nota: Se permitirán todas aquellas actividades complementarias al destino educacional.
-b.) Usos Prohibidos
+b.) U sos Prohibidos
 Todos aquellos que no estén expresamente permitidos.
 CONDICIONES DE EDIFICACIÓN
 ZONA F "LA ERMITA DE SAN ANTONIO"
@@ -1543,8 +1541,21 @@ vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
 a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
-En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Cam ino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueb lo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
 CONDICIONES DE EDIFICACIÓN
+a.1.2) Subzona J2 de Densificación
+En el área destinada a Densificación signada como "J2", cuyos límites se grafican en el plano MPRC-LB-24, se podrá:
+CONDICIONES DE SUBDIVISIÓN Y EDIFICACIÓN
+USO DE SUELO RESIDENCIAL
+Antejardín Mínimo 5 mts
+Coeficiente de Ocupación de Suelo Max. 0,4
+Coeficiente Constructibilidad Máxima 1,8
+Sistema de Agrupamiento Aislada
+Altura Máxima 17.50 mts (5 pisos)
+Densidad Bruta Máxima 456 h/h
+Rasante y Distanciamiento 70º y 3 mts con/sin vano en 1º
+y 2º pisos.
+Adosamiento O. Gral. de U. y C.
 a.2) Equipamiento:
 a.2.1) Equipamiento menor.
 Se aceptará equipamiento menor en todo loteo de superficie total igual o mayor a 20 hás., con la condición que forme parte de la planificación del loteo desde el momento en que se aprueba la urbanización, dentro de los siguientes tipos:
@@ -1609,11 +1620,11 @@ Rasante y distanciamiento O. Gral de U. y C.
 Adosamientos No
 Zona L "Circunvalación Vial"
 CONDICIONES DE USO DE SUELO
-a.) Usos permitidos y restringidos
+a.) Usos permitidos y restring idos
 a.1) Residencial
 a.2) Equipamiento:
-El equipamiento permitido en la Circun valación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
-i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
+El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
+i) Camino Los Trapenses, tramo Valle d e la Unión - Av. Paseo Pie Andino:
 .
 ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
 .
@@ -1627,18 +1638,18 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un determinado predio.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o div isión afecta de un determinado predi o.
 .
-CON DICIONES DE EDIFICACIÓN
+CONDICIONES DE EDIFICACIÓN
 .
 Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
-a.1) Residencial
-COND ICIONES DE SUBDIVISIÓN
+a.1) Residen cial
+CONDICIONES DE SUBDIVISIÓ N
 .
-CON DICIONES DE EDIFICACIÓN
+CONDICIONES DE EDIFICACIÓN
 .
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíbe el uso de suelo equipamiento.
