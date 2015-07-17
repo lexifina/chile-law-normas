@@ -1,0 +1,6 @@
+Artículo único: Modifícase el artículo 3° del decreto supremo N° 91 de 15 de marzo de 2000 del Ministerio de Defensa Nacional, que reglamenta los requisitos de ascenso de los Oficiales de la Armada de los Escalafones Ejecutivos e Ingenieros Navales, Infantería de Marina, de Abastecimiento y del Litoral, en la forma que a continuación se indica:
+a) En la columna de la Tabla de Requisitos, modifícase el título "En Unidades Terrestres o Reparticiones IM", por la frase: "En Unidades Terrestres, Reparticiones IM o Comando de Fuerzas Especiales".
+b) En la columna "En Unidades Terrestres o Reparticiones IM", de la Tabla de Requisitos, frente al grado de Capitán de Corbeta, elimínase la frase "1 año" y la línea superior, quedando los 6 años como requisito desde Subteniente hasta Capitán de Corbeta.
+c) En la columna "Cursos", de la Tabla de Requisitos, frente al grado de Guardiamarina, elimínase la expresión: "Aprobar Curso de Aplicación Profesional".
+d) En la columna "Cursos", de la Tabla de Requisitos, frente al grado de Teniente 2°, elimínase la expresión: "Aprobar Curso de Especialidad".
+e) En la columna "Cursos", de la Tabla de Requisitos, frente a los grados de Guardiamarina, Subteniente y Teniente 2°, agrégase la expresión: "Cumplir con lo establecido en el Reglamento de Requisitos de Ascenso para Oficiales Subalternos".
