@@ -1,0 +1,1 @@
+4.- Déjase sin efecto a contar de esta fecha, todo otro decreto alcaldicio, ordenanza municipal o resolución en general, que diga relación con las mismas materias reguladas por medio de la presente ordenanza.
