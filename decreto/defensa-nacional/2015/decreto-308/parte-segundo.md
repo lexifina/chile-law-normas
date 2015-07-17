@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto supremo N° 497, de 10 octubre de 2013 del Ministerio de Defensa Nacional, que Modifica el decreto supremo N° 203, de 7 noviembre de 2005 del Ministerio de Defensa Nacional, que Determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile.
