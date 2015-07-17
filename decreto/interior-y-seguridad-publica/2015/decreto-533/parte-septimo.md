@@ -1,0 +1,1 @@
+Artículo séptimo. Para efectos del presente decreto, se entenderá por ciberseguridad aquella condición caracterizada por un mínimo de riesgos y amenazas a las infraestructuras tecnológicas, los componentes lógicos de la información y las interacciones que se verifican en el ciberespacio, como también el conjunto de políticas y técnicas destinadas a lograr dicha condición.
