@@ -1,0 +1,3 @@
+1.- Apruébanse las siguientes modificaciones a la Ordenanza Municipal denominada: "Del Programa de Presupuestos Participativos, Ilustre Municipalidad de Villa Alemana", cuyo texto refundido fue fijado por medio del decreto alcaldicio Nº 2.098 de fecha 22 de septiembre del año 2014 , las que regirán a contar del día siguiente al de su publicación en la página web del municipio:
+A.- Sustitúyanse las expresiones "organizaciones territoriales", contenidas en los artículos 4º , letras a), b) y d); 8º , letras a) y b); 13º ; y, 15º , por el de: "organizaciones territoriales y funcionales".
+B.- Sustitúyanse las expresiones "organización territorial", contenidas en el artículo 4º , letra m), y en el artículo 10º , por el de: "organización territorial y/o funcional".
