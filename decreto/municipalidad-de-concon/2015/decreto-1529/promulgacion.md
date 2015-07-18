@@ -1,0 +1,1 @@
+3. Anótese, comuníquese y publíquese en el Diario Oficial, diario de mayor circulación en la comuna y la página web municipal (www.concon.cl) y archívese.- Óscar Armando Sumonte González, Alcalde.- María Liliana Espinoza Godoy, Secretaria Municipal.
