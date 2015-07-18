@@ -1,0 +1,1 @@
+Dispónese el cese de funciones de don Álvaro Hernán Quintanilla Pérez, RUT Nº 4.393.349-3, en el cargo de Abogado Consejero del Consejo de Defensa del Estado, a contar del día 27 de diciembre del año 2014.
