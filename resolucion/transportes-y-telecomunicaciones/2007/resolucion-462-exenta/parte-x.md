@@ -52,10 +52,7 @@ Av. Recoleta Av. Américo Mario Neira Sentido S-N
 Vespucio
 Av. Recoleta Av. Zapadores Av. Santa
 María Sentido S-N
-Av. Américo
-Vespucio Av. Larraín Paso bajo
-Nivel Ambos
-Apoquindo sentidos
+SUPRIMIDO
 Av. San Pablo Barros Arana Teatinos Sentido P-O
 Av.
 Departamental Av. Santa Av. Vicuña Ambos
@@ -81,8 +78,7 @@ Sierra Av. Isabel General Sentido S-N
 Bella Riquelme Jofré
 Carmen Curicó Av. Isabel
 Riquelme Sentido N-S
-Av. Américo Paso bajo Av. Presidente
-Vespucio Nivel Apoquindo Riesco Sentido S-N
+SUPRIMIDO
 Eje Av. Senador Bravo de Vía local Ambos
 Jaime Guzmán- Saravia oriente Av. sentidos
 Bravo de Saravia Pdte. Eduardo
@@ -110,6 +106,7 @@ Vergara
 Av. Manuel
 Antonio Av. Viel Av. Vicuña Mackenna Ambos sentidos.
 Matta
+.
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
