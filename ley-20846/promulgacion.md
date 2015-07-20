@@ -1,0 +1,2 @@
+Santiago, 10 de julio de 2015.- MICHELLE BACHELET JERIA, Presidenta de la República.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Alejandro Micco Aguayo, Subsecretario de Hacienda.
