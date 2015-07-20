@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto fiscal que represente la aplicación de los artículos 2° y 4° durante el primer año presupuestario de su entrada en vigencia, se financiará con cargo a la Partida Presupuestaria Tesoro Público.
