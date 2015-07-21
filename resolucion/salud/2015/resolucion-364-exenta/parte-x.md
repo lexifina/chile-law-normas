@@ -1,0 +1,5 @@
+1. Apruébase a contar de la fecha de la presente resolución, el uso de la radiografía digital y radiografía análoga, indistintamente, para efectos de ejecutar la vigilancia de trabajadores expuestos a agentes causantes de neumoconiosis.
+2. Apruébase a contar de la fecha de la presente resolución, el uso de la radiografía digital y radiografía análoga, indistintamente, para efectos de realizar la evaluación médico legal de trabajadores expuestos a agentes causantes de neumoconiosis.
+3. Establécese que la radiografía digital y la radiografía análoga, deben realizarse de acuerdo a la Guía para la Lectura de Imágenes Radiográficas de Tórax Análogas y Digitales según Norma Organización Internacional del Trabajo, aprobada y contenida en la resolución exenta Nº 2.443, del 13 de noviembre de 2012, del Instituto de Salud Pública.
+4. Publíquese la presente resolución en la página web del Ministerio de Salud (www.minsal.cl).
+5. Remítase un ejemplar de la presente resolución a la Superintendencia de Seguridad Social, al Instituto de Salud Pública, a la Compin, a las Secretarías Regionales Ministeriales de Salud del país, y demás de la distribución.
