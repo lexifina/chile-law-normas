@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 16 de marzo de 2015, la renuncia voluntaria presentada por don Christian Humberto Nicolai Orellana, RUN Nº 6.069.948-8, como representante de la Presidenta de la República ante el Consejo Superior de la Universidad Tecnológica Metropolitana.
