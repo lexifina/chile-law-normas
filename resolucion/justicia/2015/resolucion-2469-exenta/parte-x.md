@@ -1,0 +1,4 @@
+1.- Modifíquese el numeral 2º de la resolución exenta Nº 485, de 26 de febrero de 2015 , publicada en el Diario Oficial el 5 de marzo de 2015 en el siguiente sentido:
+a) En el literal a) suprímase la palabra "tabloide" y dentro del paréntesis suprímase la cifra "43" reemplazándola por la cifra "57,5".
+b) En el literal b) suprímase la cifra "41" reemplazándola por la cifra "55,5".
+2.- Las Municipalidades que a la fecha de publicación de la presente resolución ya hayan confeccionado o enviado a confeccionar el cartel que ordena la ley Nº 19.925, podrán prescindir de los márgenes dispuestos para el cartel y el enmarcado establecidos en las letras a) y b) del número 2º de la resolución Nº 485, de 26 de febrero de 2015, en tanto contengan en forma íntegra el texto a que se refiere su número 1º.
