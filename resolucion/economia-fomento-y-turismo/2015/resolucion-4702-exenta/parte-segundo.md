@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que, en todo lo no modificado por el presente acto administrativo, rige plenamente la resolución exenta Nº 1.550, de fecha 28 de mayo de 2014, publicada en el Diario Oficial con fecha 3 de julio de la misma anualidad.
