@@ -14,7 +14,7 @@ Ingenieros Civiles Industriales:
 - Carolina Andrea Aliste Astorga
 - Nadia Abigail Tapia Campos
 - Claudia Paola Montes Cancino
-- Tatiana Jazmín Gutiérrez Ortiz.
+- Tatiana Yasmín Gutiérrez Ortiz.
 REGIÓN METROPOLITANA
 Constructores Civiles:
 - Marcela Viviana Bustamante Salgado
