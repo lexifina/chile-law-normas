@@ -1,0 +1,1 @@
+Artículo primero: Declárase duelo oficial durante los días 4 y 5 de julio de 2015, en la Región de Valparaíso con motivo del fallecimiento del ex Diputado y ex Gobernador Provincial don Arturo Longton Guerrero.
