@@ -1,4 +1,0 @@
-Delégase en la Jefatura del Subdepartamento de Renegociación de Persona Deudora la facultad de firmar "Por orden de la Superintendenta de Insolvencia y Reemprendimento" las siguientes resoluciones exentas que se relacionan con la materia especifica de examen de admisibilidad de las solicitudes de inicio de Procedimiento de Renegociación de Persona Deudora, regulado en el artículo 262 y siguientes de la Ley Nº 20.720:
-I.- Resoluciones que declaren la Inadmisibilidad de la Solicitud de Inicio del Procedimiento de Renegociación de Persona Deudora.
-II.- Resoluciones que ordenen la Rectificación de la Solicitud de Inicio del Procedimiento de Renegociación de Persona Deudora.
-Déjase constancia que la facultad delegada en el resuelvo anterior será ejercida también por quien tenga la calidad de subrogante de la referida jefatura.
