@@ -1,0 +1,1 @@
+Artículo 47° bis.- La Autoridad Marítima comunicará, dentro de los primeros 15 días del mes, al Servicio Nacional de Pesca y Acuicultura, la nómina de concesiones que han sido entregadas durante el mes anterior, indicando la fecha en que ella hubiere sido requerida por el titular y la fecha en que la entrega se hubiere efectivamente verificado.
