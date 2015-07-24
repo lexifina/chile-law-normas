@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria presentada a su cargo por don Robinson Flores Castillo, RUT Nº 14.388.024-9, Directivo, Secretario Regional Ministerial de Obras Públicas de la Séptima Región del Maule, grado 3º EUS, de la Planta de la Subsecretaría de Obras Públicas, con residencia en Talca, a contar del 31 de mayo de 2015.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon de la Séptima Región del Maule, al Departamento de Presupuesto y Departamento de Personal de la Subsecretaría de Obras Públicas, interesado y demás Servicios que correspondan.
