@@ -1,0 +1,3 @@
+1º.- Acéptase, la renuncia no voluntaria, a contar del 15 de julio de 2015, presentada por doña María Isabel Castillo Rojas, RUT Nº6.383.958-2, Arquitecto, al cargo de Directora Nacional de Aeropuertos del Ministerio de Obras Públicas, Jefa Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Declárase que la persona antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3º.- Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la Dirección Nacional de Aeropuertos, Subsecretaría de Obras Públicas, interesada y demás servicios que correspondan.
