@@ -1,0 +1,3 @@
+1.- Designase, por un período de hasta tres (3) años, a contar del 5 de junio de 2015, a don Carlos Alberto Estévez Valencia, RUN Nº 9.090.371-3, Abogado, en el cargo de Director General de Aguas, del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 1Bº de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese que por imprescindible necesidad del Servicio, el Sr. Estévez Valencia debió asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del Subtítulo 21 de la Dirección General de Aguas, contemplados en la Ley de Presupuestos año 2015.
