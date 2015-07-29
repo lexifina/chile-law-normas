@@ -1,0 +1,1 @@
+Artículo segundo: Para poder ejecutar labores mineras en el lugar declarado como de interés científico para efectos mineros, se requerirá contar con la autorización a que se refiere el artículo 17 Nº6 del Código de Minería.
