@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y una vez hecho, archívese.- Emilio Boccazz Campos, Alcalde, I. Municipalidad de Punta Arenas.- Juan Cisterna Cisterna, Secretario Municipal (S), I. Municipalidad de Punta Arenas.
