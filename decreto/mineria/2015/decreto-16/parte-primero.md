@@ -1,0 +1,2 @@
+Artículo primero: Declárase como lugar de interés científico para efectos mineros, un área de aproximadamente 298.495 (doscientos noventa y ocho mil cuatrocientos noventa y cinco) hectáreas, ubicada en la Región de Magallanes, comuna de Timaukel, en el extremo sur de Tierra del Fuego, a los pies de la Cordillera de Darwin y ribereño del Seno Almirantazgo, delimitada por las siguientes coordenadas, referidas al Datum WGS 84 (Sistema Geodésico Mundial 1984):
+.
