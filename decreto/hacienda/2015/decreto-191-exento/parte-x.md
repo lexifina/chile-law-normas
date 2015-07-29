@@ -1,0 +1,1 @@
+Autorízase a AvalChile Seguros de Crédito y Garantía S.A., RUT Nº76.363.534-1, para emitir pólizas de fianza y responsabilidad personal a favor del Estado, para efecto de lo señalado en el artículo 73, letra d), de la ley Nº10.336.
