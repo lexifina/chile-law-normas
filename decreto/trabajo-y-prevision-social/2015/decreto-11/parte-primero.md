@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 23 de marzo del año 2015, a don José Enrique Zúñiga Verdugo, RUT 10.689.016-1, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Arica y Parinacota, en grado 4 planta de la E.U.S., del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Arica.
