@@ -1,0 +1,4 @@
+1.- Regularízase y nómbrase a contar del 25 de mayo de 2015, y por el plazo de 3 años, en calidad de titular, a doña María Isabel Munita Jordán, RUT 12.455.025-4, en el cargo de Secretaria General del Consejo de Rectores de las Universidades Chilenas, en calidad de Directivo Grado 4º E.U.R., del 1º nivel jerárquico de Alta Dirección Pública.
+2.- Doña María Isabel Munita Jordán, por razones impostergables de buen servicio, asumió sus funciones a contar de la fecha indicada en el artículo precedente, sin esperar el total trámite del presente decreto.
+3.- Doña María Isabel Munita Jordán tendrá derecho a un 40% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto supremo Nº 538 del 26 de abril de 2011, del Ministerio de Hacienda.
+4.- El gasto que demande el presente decreto, se imputará a la Partida 09, Capítulo 13, Programa 01, Subtítulo 21, Glosa 01, de Gastos de Personal del Consejo de Rectores de las Universidades Chilenas.
