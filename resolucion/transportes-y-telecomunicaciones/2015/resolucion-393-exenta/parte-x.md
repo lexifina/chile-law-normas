@@ -1,0 +1,2 @@
+1. Modifíquese la resolución exenta Nº 335, de 13 de mayo de 2014 , de esta Secretaría Regional, en el sentido de reemplazar en el cuadro del resuelvo primero, donde dice "30 de julio de 2015" por "30 de diciembre de 2015".
+2. En lo no modificado rige plenamente resolución exenta Nº 335, de 2014, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Libertador General Bernardo O'Higgins.
