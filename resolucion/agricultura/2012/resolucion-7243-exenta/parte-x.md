@@ -13,7 +13,9 @@ tipo de material de reproducción que a
 continuación se señalan:
 .
 .
-2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
+2. El material debe ser sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros.
+Para el caso de estacas sin enraizar de Vitis vinifera, se aceptará como tratamiento alternativo la fumigación con fosfina, en dosis de 3 grs/m3 de PH3, por 4 días, con temperaturas iguales o superiores a los 12ºC.
+En ambos casos, se deberá señalar en el Certificado Fitosanitario, en la sección correspondiente a "Tratamiento", el producto, el tipo de aplicación y la dosis aplicada.
 3. Adicionalmente, el envío deberá cumplir con los siguientes requisitos fitosanitarios que se verificarán en la inspección fitosanitaria en el puerto de ingreso:
 a. Libre de suelo.
 b. Libre de flores y restos de frutos.
