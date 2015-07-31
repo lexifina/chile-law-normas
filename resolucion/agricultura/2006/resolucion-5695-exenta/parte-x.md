@@ -31,10 +31,9 @@ de crecimiento activo y encontradas libres de
 Erwinia rubrifaciens, Cylindrosporium
 juglandis y Melanconis juglandis.
 1.5 El envío se encuentra libre de Xiphinema
-americanum sensu lato, Xiphinema americanum
-sensu stricto y Cacopaurus pestis, de acuerdo
-con el resultado de un análisis oficial de
-laboratorio.
+americanum sensu lato y Xiphinema americanum
+sensu stricto, de acuerdo con el resultado
+de un análisis oficial de laboratorio.
 2. El material debe haber sido sometido a un tratamiento de desinfectación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tiempo de exposición y dosis utilizada.
 3. Adicionalmente, el material deberá cumplir con los siguientes requisitos sanitarios que serán verificados en la inspección Fitosanitaria en el Puerto de ingreso:
 * Libre de suelo, y desprovisto de hojas, flores
