@@ -1,0 +1,1 @@
+Regulariza la declaración de desierto del proceso de selección público, abierto y de amplia difusión, convocado por el Consejo de Alta Dirección Pública para proveer el cargo de Director/a Ejecutivo/a del Fondo de Solidaridad e Inversión Social, que corresponde al Primer Nivel Jerárquico.
