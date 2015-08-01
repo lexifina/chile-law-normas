@@ -37,13 +37,6 @@ Para determinar el tiempo de inspección se considerará el lapso que medie entr
 - El 50% al solicitar la inscripción del semillero, y
 - El saldo, una vez terminadas las inspecciones de campo por parte del Servicio y en un plazo no superior a 30 días desde la recepción de la correspondiente notificación de cobro.
 3.2 El pago de las tarifas a que se refiere el párrafo 1.2 precedente, se realizará mensualmente, a partir del 30 de marzo de cada año y el usuario tendrá un plazo para pagar hasta 30 días después de realizada la notificación por parte del Servicio.
-4.- Fíjanse los siguientes derechos por la inscripción de variedades en el Registro de Variedades Aptas para Certificación:
-4.1.- Derecho de Inscripción : 2 UTM, que debe ser
-pagado al presentarse
-la solicitud de la
-inscripción de la
-variedad.
-4.2.- Derecho por mantención
-anual en el Registro: 0,5 UTM.
+4.- Derogado.
 5.- El presente decreto regirá a contar del 1º de noviembre de 2007.
 6.- Deróganse el decreto Nº 461, de 2003, y los decretos Nos 100 y 215, ambos de 2004, todos del Ministerio de Agricultura.
