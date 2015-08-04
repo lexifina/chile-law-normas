@@ -1,1 +1,0 @@
-Artículo tercero: Las líneas aéreas estarán obligadas a tener a disposición de los pasajeros copias del presente Reglamento, en un lugar visible de sus oficinas de venta de pasajes y en los mostradores de los aeropuertos.
