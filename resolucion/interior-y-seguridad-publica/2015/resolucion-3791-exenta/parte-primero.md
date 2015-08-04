@@ -1,0 +1,1 @@
+Primero: Establécese que las personas naturales y jurídicas que soliciten inscripción en el registro a que alude el artículo 55 de la Ley Nº 20.000, deberán materializar dicho requerimiento a través del nuevo sistema informático denominado SIREGAD-SQC, que se encontrará disponible en la página web del Ministerio del Interior y Seguridad Pública.
