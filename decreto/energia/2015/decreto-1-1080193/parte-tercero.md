@@ -1,0 +1,13 @@
+Artículo tercero: Aplícase el siguiente mecanismo de repartición de la recaudación por ventas de energía y potencia entre las empresas que se encuentren operando las instalaciones de generación en el sistema mediano de Punta Arenas:
+1. REPARTICIÓN DE LA RECAUDACIÓN POR VENTAS DE ENERGÍA Y POTENCIA.
+Se considerará como recaudación total ("RT") de las empresas generadoras que se encuentren operando en el sistema mediano de Punta Arenas, al monto mensual a pagar por la empresa distribuidora por concepto de compras de energía y potencia en las barras de inyección al sistema de distribución, valorizadas al precio de nudo correspondiente, la que se calculará de la siguiente forma:
+.
+La Comisión deberá establecer y comunicar durante los meses de abril y octubre de cada año el valor de los índices contenidos en las fórmulas de indexación señaladas, para que EDELMAG determine los valores de los precios de nudo de energía y de potencia de punta a ser aplicados. En aquellos casos en que alguno de los índices dejase de estar vigente, la Comisión propondrá mediante un informe técnico dirigido al Ministerio de Energía el nuevo índice que mejor lo reemplace.
+4. FACTORES DE ASIGNACIÓN DE δ ($).
+fi EDELMAG S.A. 0,94703
+fi PECKET ENERGY S.A. 0,05297
+5. RELIQUIDACIONES.
+Cuando corresponda realizar reliquidaciones se deberán recalcular los montos de los RT y en consecuencia se deberán determinar los valores de los nuevos Ii de acuerdo al mecanismo establecido en el presente artículo. Este recálculo gatillará la realización de transferencias entre las partes en base a los nuevos Ii y los calculados originalmente.
+Las transferencias que corresponda efectuar, deberán ser reajustadas de acuerdo al interés corriente vigente para operaciones no reajustables en moneda nacional de menos de 90 días, aplicado en forma compuesta desde la fecha de vencimiento de la factura hasta la fecha de la reliquidación.
+6. MECANISMO ALTERNATIVO DE REPARTICIÓN DE LA RECAUDACIÓN POR VENTAS DE ENERGÍA Y POTENCIA.
+Las empresas que se encuentren operando las instalaciones de generación en el sistema mediano de Punta Arenas podrán acordar y proponer al Ministerio de Energía un mecanismo de repartición de la recaudación por ventas de energía y potencia distinto al establecido en los numerales anteriores del presente artículo, el que deberá basarse en criterios de asignación en función de los costos de las distintas empresas. El Ministerio de Energía, previo informe de la Comisión, determinará si el mecanismo propuesto se ajusta a los criterios señalados precedentemente, en cuyo caso establecerá que no les será aplicable lo dispuesto en los numerales 1 al 5 del presente artículo.
