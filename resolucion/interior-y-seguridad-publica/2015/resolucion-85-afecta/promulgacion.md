@@ -1,0 +1,1 @@
+Anótese, tómese de razón, comuníquese y archívese.- Cristián López Montecinos, Intendente (S), Ejecutivo Gobierno Regional de Aysén.- Luz María Vicuña Figueroa, Asesor Jurídico Gobierno Regional de Aysén.
