@@ -1,0 +1,4 @@
+1.- Nómbrase a contar del 7 de abril de 2015, a don Vicente Andrés Marinkovic Rodríguez, cédula nacional de identidad Nº 13.956.591-6, Ingeniero Comercial, como Secretario Regional Ministerial de Energía de la Región del Maule, grado 4º E.U.S., de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Talca.
+2.- Por razones impostergables de buen servicio, el Sr. Marinkovic Rodríguez, asumió sus funciones en la fecha antes señalada, de conformidad con el artículo 16º del D.F.L. Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3.- Se acompañan los antecedentes fundantes de este nombramiento.
+4.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
