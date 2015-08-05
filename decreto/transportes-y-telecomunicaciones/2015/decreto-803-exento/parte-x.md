@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Rancagua, VI Región, señal distintiva XQC-543, cuyo titular es Sociedad Radiodifusora Rancagua Limitada, RUT Nº 89.262.900-5, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a la 99,5 MHz.
+2. Es obligación de la concesionaria, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
