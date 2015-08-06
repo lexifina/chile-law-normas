@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Supresión del Requisito de Visas para los Titulares de Pasaportes Diplomáticos, de Servicio y Oficiales entre el Gobierno de la República de Chile y el Gobierno de Georgia, suscrito en Santiago, Chile, el 17 de septiembre de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
