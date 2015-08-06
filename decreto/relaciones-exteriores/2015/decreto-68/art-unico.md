@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Kazajstán sobre Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y de Servicio, suscrito en la ciudad de Santiago, Chile, el 30 de septiembre de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
