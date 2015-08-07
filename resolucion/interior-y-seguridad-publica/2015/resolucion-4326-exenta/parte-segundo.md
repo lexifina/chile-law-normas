@@ -1,0 +1,1 @@
+Artículo segundo: Manténgase inalterable en todo lo demás lo dispuesto mediante resolución exenta Nº 1.338, de 2 de marzo del año 2015, que aprueba el Programa de Asis tencia Humanitaria para Refugiados y Solicitantes de Refugio, año 2015.
