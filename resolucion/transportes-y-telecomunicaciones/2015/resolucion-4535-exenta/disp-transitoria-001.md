@@ -1,0 +1,1 @@
+Disposición única transitoria.- Una vez publicada la presente resolución en el Diario Oficial, las concesionarias deberán informar, dentro de los siguientes 15 días corridos, la forma de implementar lo previsto en los artículos 3º, 4º y 5º de la misma.
