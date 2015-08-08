@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edgardo Riveros Marín, Ministro de Relaciones Exteriores (S).- Marcos Robledo Hoecker, Ministro de Defensa Nacional (S).- Cristian Bowen Garfias, Ministro de Transportes y Telecomunicaciones (S).
+Lo que transcribo a US. para su conocimiento.- Gustavo Ayares Ossandón, Embajador, Director General Administrativo.
