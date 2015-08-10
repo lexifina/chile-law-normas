@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para la Adopción de un Procedimiento de Control Migratorio Simplificado en el Marco del Tratado entre la República de Chile y la República Argentina sobre Controles Integrados de Frontera, suscrito, entre las mismas Partes, en Santiago, el 15 de mayo de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
