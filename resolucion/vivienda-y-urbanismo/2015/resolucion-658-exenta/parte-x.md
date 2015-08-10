@@ -3,7 +3,8 @@ Primera selección: 27 de Febrero de 2015
 Segunda selección: 1 de abril de 2015
 Tercera selección: 29 de Mayo de 2015
 Cuarta selección: 31 de Julio de 2015
-Quinta selección: 30 de Septiembre de 2015
+Quinta selección: 31 de agosto de 2015
+Sexta selección: 30 de septiembre de 2015
 Párrafo eliminado.
 2.- La postulación a este llamado se podrá realizar en forma colectiva o individual.
 3.- Se podrán presentar proyectos en las siguientes modalidades:
@@ -15,6 +16,8 @@ c) En casos calificados por Serviu, donde el daño corresponda a un porcentaje m
 Las viviendas que registren el tipo de daño precedentemente indicado podrán ser objeto de la siguiente tipología de proyectos:
 3.1.1 Título II, Proyecto de Seguridad de la Vivienda: Se considerará toda obra de reparación necesaria para recuperar la seguridad estructural en la vivienda; esto permitirá la reparación de todo tipo de elementos estructurales y colaborantes, tales como vigas, pilares, muros, cadenas, estructura de techumbre, cubierta y reparación de fundaciones.
 3.1.2 Título III, Ampliación de la Vivienda: Se considera la reposición de elementos y/o recintos de la vivienda que hayan sido o deban ser demolidos, mediante la construcción de un nuevo recinto.
+También contempla obras tales como mejoramiento y estabilización de suelos, nivelación de terrenos bajo la cota solera, obras de demolición y/o para mantener ampliaciones de similar superficie a la actual. Para estos casos se podrá aplicar el subsidio de incremento para ampliación, señalado en la tabla "Montos de Subsidios" del Resuelvo 4.
+El subsidio de incremento señalado precedentemente sólo será aplicable a las familias cuyas viviendas se encuentren ubicadas en los polígonos establecidos por resolución del Director Serviu de la región.
 3.1.3 Título II, Proyecto de Mejoramiento de Bienes Comunes Edificados: Se considera la reparación de Elementos Estructurales para recuperar la seguridad estructural en la vivienda y de las instalaciones del Condominio
 3.2 Proyecto de Reparación de Daños Menores: Subsidios de Mejoramiento del Título II, del Programa de Protección del Patrimonio Familiar, en sus modalidades de Seguridad, Habitabilidad o Mantención de la Vivienda que se aplicarán para reparar daños que no comprometan la estabilidad total de la edificación, y son las siguientes:
 a) Menos del 25% de daño en los elementos estructurales de la vivienda.
@@ -36,6 +39,7 @@ Con esta modalidad se podrán atender viviendas unifamiliares y unidades de un c
 3.4 Proyecto de Autoejecución Asistida: Son subsidios de Mejoramiento del Título II, sólo de Habitabilidad (sólo cambio de techos) o Mantención de la Vivienda que se destinarán a la reparación del mismo tipo de daños descritos en el punto resolutivo 3.2 anterior, financiándose sólo la adquisición de materiales de construcción y herramientas de construcción. Con esta modalidad sólo se podrán atender las viviendas unifamiliares.
 Para determinar la modalidad a la cual pertenece el tipo de proyecto, se considerará que a lo menos un 60% del monto del subsidio se destine a partidas relacionadas con el tipo de mejoras descritas anteriormente, pudiéndose utilizar el saldo, si fuera necesario, en obras de terminación para que la vivienda vuelva a su estado previo a estos sismos.
 4. Los montos, según los tipos de proyectos definidos en el punto anterior, serán los descritos en los siguientes cuadros:
+.
 Notas:
 * El subsidio de suelos salinos complementario al subsidio de reparación de daños mayores o menores.
 **Los montos señalados para subsidio y Asistencia Técnica dependerán del tramo correspondiente a la comuna donde se emplaza el proyecto, conforme al artículo 7º del DS Nº 255 (V. y U.), de 2006.
