@@ -1,0 +1,1 @@
+Artículo primero.- Los procesos de otorgamiento y,o renovación de permisos de operación para casinos de juego que se encuentren en curso a la fecha de entrada en vigencia de la presente ley se regirán por las normas vigentes al inicio del citado proceso.
