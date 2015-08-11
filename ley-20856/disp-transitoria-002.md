@@ -1,0 +1,1 @@
+Artículo segundo.- Respecto de los casinos a que se refiere el inciso primero del artículo 3º transitorio de la ley Nº19.995 , la Superintendencia podrá, a partir de la entrada en vigencia de la presente ley, requerir información pertinente relativa a las actividades de su funcionamiento.
