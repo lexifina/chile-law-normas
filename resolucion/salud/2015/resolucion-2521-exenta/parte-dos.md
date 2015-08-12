@@ -1,0 +1,1 @@
+Dos: Corresponderá al Departamento de Auditoría Interna del Fondo Nacional de Salud velar por la observancia y cumplimiento de esta resolución, sin perjuicio de las atribuciones y funciones que la ley encomienda a la Contraloría General de la República.

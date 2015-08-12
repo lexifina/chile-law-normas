@@ -1,0 +1,1 @@
+Uno: Delégase en el Jefe del Departamento Gestión Financiera del Seguro del Fondo Nacional de Salud, la facultad de condonar los intereses penales y multas aplicadas por incumplimientos a lo dispuesto en la ley Nº 17.322.
