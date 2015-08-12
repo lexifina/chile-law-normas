@@ -1,0 +1,3 @@
+1º Fíjanse en 2 el número máximo de variantes para cada trazado troncal para los taxis colectivos y buses que prestan servicios urbanos en las vías de las comunas de Chillán y Chillán Viejo.
+2º Modifícase la resolución exenta Nº 1 de 1992 , de esta Secretaría Regional, citada en el visto, en el sentido de agregar a continuación del último párrafo del resuelvo único, el siguiente párrafo nuevo:
+"Respecto a los servicios de buses y taxis colectivo que presten servicios en las vías de las comunas de Chillán y Chillán Viejo, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal".
