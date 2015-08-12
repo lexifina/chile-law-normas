@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 16 de junio de 2015, presentada por don Javier Eduardo Osorio Sepúlveda, RUT Nº 9.963.273-9, ingeniero civil en geografía, al cargo de Director General de Obras Públicas del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 1ºB de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Declárase, que la persona antes mencionada, no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3º.- Comuníquese, el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la Dirección General de Obras Públicas, Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
