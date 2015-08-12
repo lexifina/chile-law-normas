@@ -1,0 +1,6 @@
+DESIGNA DIRECTOR GENERAL DE OBRAS PÚBLICAS AL PROFESIONAL QUE SE INDICA
+Núm. 173.- Santiago, 12 de junio de 2015.
+Visto:
+Las facultades previstas en el Art. 32, Nº 10, de la Constitución Política de la República; lo establecido en los Arts. 40, inciso tercero, y 49, inciso final de la ley Nº 18.575; lo estatuido en los Arts. 4, 7 letra c), 14 y 16 de la ley 18.834, según textos fijados por el DFL Minsegpres Nº 1-19.653, de 2000 y DFL Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; en el DFL MOP Nº 136 de 1991, modificado por el DFL MOP Nº 271 de 2009; la ley Nº 19.882, artículo trigésimo sexto, y las atribuciones establecidas en el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas.
+Considerando: Que don Javier Eduardo Osorio Sepúlveda ha presentado su renuncia voluntaria a contar del 16 de junio de 2015 al cargo de Director General de Obras Públicas,
+Decreto:
