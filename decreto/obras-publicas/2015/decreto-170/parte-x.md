@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 16 de junio de 2015, presentada por don Juan Manuel Sánchez Medioli, RUT Nº 12.017.085-6, arquitecto, al cargo de Director Nacional de Planeamiento del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 1ºC de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Declárase, que la persona antes mencionada, no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3º.- Comuníquese, el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la Dirección Nacional de Planeamiento, Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
