@@ -1,0 +1,1 @@
+Cuarto: Impártanse por los Departamentos de Crédito, Contabilidad y Tasaciones, las instrucciones que se requieran para el cabal cumplimiento en las Unidades de Crédito, de lo resuelto en el presente documento.
