@@ -1,0 +1,1 @@
+Segundo: Introdúzcanse al programa informático OCP, bajo la responsabilidad del Subdepartamento de Informática, las modificaciones que sean necesarias tendientes a considerar los cambios aprobados y que se indican en el numeral anterior.
