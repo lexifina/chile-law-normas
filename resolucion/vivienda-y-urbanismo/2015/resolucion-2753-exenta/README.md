@@ -1,6 +1,6 @@
 # Resolución 2753 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255, DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA REGIONES DE ANTOFAGASTA Y ATACAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1076833&idVersion=2015-06-12>
-- Date: 2015-06-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de junio de 2015 (2015-06-12))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1076833&idVersion=2015-08-13>
+- Date: 2015-08-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de agosto de 2015 (2015-08-13))
 - Text layer: html
 - Units: full text (no article headings found)
