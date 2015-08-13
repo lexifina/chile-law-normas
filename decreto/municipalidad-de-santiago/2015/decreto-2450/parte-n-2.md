@@ -1,0 +1,1 @@
+2.- Déjase establecido que el presente decreto se archivará en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial de V. y U. y en la Municipalidad de Santiago.
