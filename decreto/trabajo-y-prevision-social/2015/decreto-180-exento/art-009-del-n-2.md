@@ -1,0 +1,3 @@
+Artículo 9º.- Los nuevos afiliados podrán acceder a las prestaciones médicas a contar de la fecha de afiliación, una vez aprobada la solicitud respectiva.
+Se establece además que el período de espera para acceder al préstamo personal o de emergencia y los préstamos médicos o asistenciales, es de seis meses desde la fecha en que se autoriza el ingreso a Bienestar.
+En relación a los beneficios facultativos, subsidio de natalidad, matrimonio, fallecimiento, ayuda social, escolaridad y beca de estudio para el funcionario/a e hijo/a, el período de espera es de seis meses desde la fecha en que es autorizado el ingreso al Bienestar.
