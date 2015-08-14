@@ -1,0 +1,1 @@
+Disposición transitoria.- Las solicitudes de auspicio que se encuentren en tramitación antes de la publicación del presente decreto, se regirán conforme al procedimiento vigente a la fecha de la presentación de dicha solicitud.
