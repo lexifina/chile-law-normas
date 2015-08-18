@@ -1,0 +1,5 @@
+NOMBRA EN CARGO DE ALTA DIRECCIÓN PÚBLICA, 1º NIVEL QUE INDICA, A PERSONA QUE SEÑALA
+Núm. 272/30/2015 TRA.- RM Región Metropolitana, 3 de agosto de 2015.
+Vistos:
+L 18.834, L 19.882, L 18.575,
+Decreto:
