@@ -1,0 +1,1 @@
+Por resolución exenta Nº 280, de 15 de julio de 2015, el Instituto de Previsión Social califica como Trabajo Pesado, las labores de "Primer Piloto", "Segundo Piloto" y "Tercer Piloto", desarrolladas por don Eric Rodríguez Aracena, para el empleador Empresa Marítima S.A.
