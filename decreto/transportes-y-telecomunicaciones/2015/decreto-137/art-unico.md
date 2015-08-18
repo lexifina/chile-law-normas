@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo Nº189, de 2013, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes, en el sentido de reemplazar, en el artículo 6° , el guarismo "18" por el guarismo "36".
