@@ -71,8 +71,8 @@ una referencia.
 3.5 En caso que la nave no transporte mercancías,
 se deberá transmitir solamente el encabezado
 del manifiesto consignando este hecho.
------------------------------------------------------------
-1Cuando no se conozca el arribo de la nave con la
+-----------------------------------------------------
+1 Cuando no se conozca el arribo de la nave con la
 anticipación suficiente para cumplir con el plazo de
 presentación del Encabezado del Manifiesto, se deberá
 incorporar en el mensaje del Encabezado el código de
@@ -84,61 +84,93 @@ transmitidos al sistema computacional del
 Servicio de Aduanas por la Agencia de Naves
 que representa a la empresa transportista que
 los emita, o por sus propios emisores.
-4.2 El envío de los mensajes de los conocimientos de
-embarque se podrá efectuar desde que el
-encabezado del manifiesto haya sido numerado por
-el sistema de Aduanas y, a lo menos, 48 horas
-corridas antes del arribo estimado de la nave.
-No obstante lo anterior, en caso que la nave
-recale en el puerto después del arribo
-estimado originalmente informado, para
-determinar los B/L presentados fuera de
-plazo se considerará la fecha y hora
-de arribo efectivo de la nave.
+4.2 El envío de los mensajes de los
+conocimientos de embarque se podrá
+efectuar desde que el encabezado del
+manifiesto haya sido numerado por el
+sistema de Aduanas, y a lo menos,
+96 horas corridas antes del arribo
+estimado de la nave.
+No obstante lo anterior, en caso que
+la nave recale en el puerto después
+del arribo estimado originalmente
+informado, para determinar los B/L
+presentados fuera de plazo se
+considerará la fecha y hora de
+arribo efectivo de la nave.
 4.3 Los plazos establecidos anteriormente
-no regirán, tratándose de la situación
+no regirán tratándose de la situación
 señalada en el segundo párrafo del
-numeral 3.2 anterior, en cuyo caso los
-mensajes de los conocimientos de
+numeral 3.2 anterior, en cuyo caso
+los mensajes de los conocimientos de
 embarque deberán ser transmitidos a
 más tardar, dentro de las 24 horas
 corridas siguientes a la recepción
-efectiva de la nave al puerto. Tampoco
-regirán tratándose de cargas embarcadas
-en los puertos peruanos de Callao, Ilo
-y Matarani cuando su puerto de
+efectiva de la nave al puerto.
+Tampoco regirán tratándose de
+cargas embarcadas en puertos de
+Panamá, Colombia y Ecuador, en cuyo
+caso el plazo para la transmisión
+de los mensajes deberá corresponder
+a 48 horas corridas previas al
+arribo estimado de la nave.
+En el caso de cargas embarcadas en
+los puertos peruanos de Callao, Ilo
+y Matarani, cuando su puerto de
 desembarque sea Arica, Iquique o
-Antofagasta, o los puertos que dependen
-de dichas Aduanas, evento en el cual
-los mensajes deberán ser transmitidos
-a lo menos, con 24 horas de anticipación
-al arribo estimado de la nave,
-tratándose de cargas embarcadas en
-Callao, o con 10 horas de anticipación,
-para cargas embarcadas en Ilo o
-Matarani. En todos estos casos, se
-deberá incorporar en el mensaje del
-conocimiento de embarque el código
-de observación 01.
-4.4 En los casos de carga consolidada en
-contenedores para uno o más consignatarios
-o de bultos sueltos, por los que se
-hubieren emitido conocimientos de embarque
-"hijos", o "nietos", será condición para
-aceptar el envío de los datos asociados a
-estos conocimientos de embarque que
-previamente se haya enviado el mensaje del
-conocimiento de embarque del cual derivan
-y que se haga referencia a él. Estos
-mensajes deberán ser transmitidos a lo
-menos, 24 horas corridas antes del arribo
-estimado de la nave. En caso que no se
-pueda cumplir con este plazo debido a
-que no ha sido recibido por el sistema
-el mensaje del conocimiento de embarque
-del cual deriva, su transmisión se
-deberá efectuar dentro de las 24 horas
-corridas siguientes al envío de éste.
+Antofagasta, o los puertos que
+dependen de dichas Aduanas, los
+mensajes de los conocimientos de
+embarque deberán ser transmitidos
+a lo menos, con 24 horas de
+anticipación al arribo estimado de
+la nave, tratándose de cargas
+embarcadas en Callao, o con 10
+horas de anticipación, para cargas
+embarcadas en Ilo o Matarani. En
+caso que el puerto de desembarque
+sea distinto a los anteriormente
+señalados, los mensajes deberán
+ser transmitidos a lo menos con 48
+horas de anticipación al arribo
+estimado de la nave.
+4.4 En los casos de carga consolidada
+en contenedores para uno o más
+consignatarios o de bultos sueltos,
+por los que se hubieren emitido
+conocimientos de embarque "hijos",
+o "nietos", será condición para
+aceptar el envío de los datos
+asociados a estos conocimientos de
+embarque que previamente se haya
+enviado el mensaje del conocimiento
+de embarque del cual derivan y que
+se haga referencia a él.
+Estos mensajes deberán ser
+transmitidos a lo menos, 48 horas
+corridas previas al arribo estimado
+de la nave, tratándose de
+conocimientos de embarque que derivan
+de otro cuyo plazo de presentación
+es de 96 horas corridas antes de su
+arribo estimado, o a lo menos, 24 horas
+corridas previas al arribo estimado de
+la nave, tratándose de conocimientos de
+embarque que derivan de otro cuyo
+plazo de presentación es de 48 horas
+corridas previas a su arribo estimado.
+En caso que no se pueda cumplir con
+estos plazos debido a que no ha sido
+recibido por el sistema el mensaje del
+conocimiento de embarque del cual
+deriva, su transmisión se deberá efectuar
+dentro de las 24 horas corridas
+siguientes al envío de éste. Lo
+anterior también es válido para los
+B/L que deriven de alguno de aquellos
+a que se hace referencia en el tercer
+párrafo del numeral 4.3
+anterior.
 Los datos asociados a estos mensajes
 deberán ser transmitidos al sistema
 del Servicio de Aduanas por sus
@@ -191,7 +223,7 @@ de esta información se deberá realizar en forma
 inmediata, una vez realizado o a más tardar, el
 día hábil siguiente al canje.
 -----------------------------------------------------------
-2Los almacenistas podrán retirar desde las Unidades Control
+2 Los almacenistas podrán retirar desde las Unidades Control
 Zonas Primarias las aperturas de los mafiestos con carga
 destinada a sus respectivos recintos de depósito, o
 establecer otro procedimiento previamente acordado con la
@@ -319,7 +351,13 @@ conformado, se deberán hacer mediante un Mensaje
 de Aclaración, dentro de los siete días corridos
 siguientes al zarpe de la nave. Con
 posterioridad, estas aclaraciones estarán
-sujetas a sanción.
+sujetas a sanción, con excepción de los
+casos en que la aclaración sea solicitada
+por el emisor del mensaje en forma de
+autodenuncio, sin que haya mediado respecto
+de la operación, un procedimiento de
+fiscalización que haya Instruido la
+aclaración respectiva.
 7.5 No obstante lo señalado en el numeral anterior,
 en aquellos casos en que, habiendo recalado en
 el puerto correspondiente, la nave deba zarpar
@@ -397,15 +435,22 @@ y Descripción de las mercancías
 (en todos sus niveles); Fecha de zarpe,
 Transbordo; Sellos, Marcas de los
 Bultos y Emisor del Conocimiento de
-Embarque, quedarán a la espera de la
-autorización por parte de un
+Embarque, Sentido de la Operación,
+Almacenista, quedarán a la espera
+de la autorización por parte de un
 funcionario de Aduanas.
 9.5 La solicitud de aclaración de un mensaje de
 conocimiento de embarque se deberá presentar a
 la Aduana respectiva dentro de los siete días
 corridos siguientes a la fecha de zarpe de la
 nave. Con posterioridad, estas aclaraciones
-estarán sujetas a sanción.
+estarán sujetas a sanción, con excepción de los
+casos en que la aclaración sea solicitada
+por el emisor del mensaje en forma de
+autodenuncio, sin que haya mediado respecto
+de la operación, un procedimiento de
+fiscalización que haya Instruido la
+aclaración respectiva.
 9.6 Estando conformado el manifiesto, el campo
 "almacenista" sólo se podrá aclarar cuando la
 carga se haya entregado a un almacenista
@@ -501,7 +546,7 @@ efectos anteriores, el consignatario de la carga
 podrá informar por escrito al emisor del mensaje
 del conocimiento de embarque el almacenista al
 que se deberán entregar las mercancías, a más
-tardar, 96 horas corridas antes del arribo de
+tardar, 144 horas corridas antes del arribo de
 la nave, información que también deberá ser
 entregada al emisor del B/L máster por parte de
 los transitarios. A falta de esta información
