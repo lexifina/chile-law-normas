@@ -1869,7 +1869,7 @@ la multa a que diere lugar.
 Una vez completado el formulario de denuncia con la
 totalidad de la información asociada, esta quedará a
 disposición del jefe revisor correspondiente.
-2.3.2.5 REVISIÓN DEL JEFE REVISOR
+2.3.2.2 REVISIÓN DEL JEFE REVISOR
 Será obligación del Jefe revisor designado, entrar al
 sistema de denuncias DECARE diariamente para efectos
 de revisar las denuncias en las que haya sido
@@ -1924,7 +1924,7 @@ medidas para asegurar el efectivo cumplimiento de los
 plazos otorgados para la tramitación, resolución de
 las denuncias y oportuna emisión de los giros
 respectivos.
-2.3.2.6 DE LA UNIDAD DE AUDIENCIAS.
+2.3.2.3 DE LA UNIDAD DE AUDIENCIAS.
 En esta Unidad se hará un análisis somero de
 procedencia y admisibilidad de la infracción
 GENERADA, el que consistirá en verificar, a lo menos,
@@ -1954,7 +1954,7 @@ allanamiento, ésta última podrá fijarse desde un 11%
 a un 100 % de la máxima legal. Luego, se procederá a
 aprobar la denuncia y a practicar la notificación al
 interesado.
-2.3.2.7 NOTIFICACIÓN DE LA DENUNCIA.
+2.3.2.4 NOTIFICACIÓN DE LA DENUNCIA.
 La notificación de la denuncia a la o las personas a
 quienes se les atribuye la infracción, se efectuará
 personalmente, por carta certificada o mediante su
@@ -2027,7 +2027,7 @@ plazos que correspondan y, en el caso que se haya
 practicado más de una notificación, por existir
 más de un infractor, se deberá considerar la
 fecha de la última notificación.
-2.3.2.8 ALLANAMIENTO A LA DENUNCIA
+2.3.2.5 ALLANAMIENTO A LA DENUNCIA
 Una vez notificado, el denunciado podrá allanarse a
 la denuncia y solicitar la emisión del giro por la
 multa atenuada. Al efecto, dentro del plazo de diez
@@ -2051,7 +2051,7 @@ Tributario y Aduanero, se cambiará el estado de la
 denuncia a MULTADA, y el sistema en forma automática
 emitirá el giro F16 por la multa aplicada sin
 allanamiento notificada originalmente.
-2.3.2.9 RECLAMACIÓN DE LA MULTA
+2.3.2.6 RECLAMACIÓN DE LA MULTA
 Las multas aplicadas podrán ser reclamadas ante el
 Tribunal Tributario y Aduanero conforme al artículo
 186 de la Ordenanza de Aduanas, dentro de los quince
