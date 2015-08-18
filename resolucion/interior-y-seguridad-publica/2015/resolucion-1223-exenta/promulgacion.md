@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. la Presidenta de la República, Francisco Huenchumilla Jaramillo, Intendente Región de la Araucanía.- Horacio Torres Moraga, Abogado, Intendencia de la Araucanía.
