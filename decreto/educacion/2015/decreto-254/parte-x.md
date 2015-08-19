@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 25 de junio de 2015, la renuncia voluntaria presentada por doña Javiera María Serrano Le Roy, RUT Nº 15.098.030-5, al cargo de Secretaria Ministerial de Educación, Región de Valparaíso e Isla de Pascua, Grado 4º de la E.U.S., del Escalafón Directivo de la Subsecretaría de Educación.
+2.- Déjese establecido que doña Javiera María Serrano Le Roy no se encuentra sometida a Sumario Administrativo ni a Investigación Sumaria.
