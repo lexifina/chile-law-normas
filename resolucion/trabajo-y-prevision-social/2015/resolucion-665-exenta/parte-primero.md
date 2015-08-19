@@ -1,0 +1,1 @@
+Primero: Auméntese en dos meses el plazo de vigencia de los créditos que se han otorgado por parte de la Unidad de Crédito de Antofagasta a los/as usuarios/as domiciliados/as en la comuna de Tocopilla, a contar del 9 de agosto de 2015;
