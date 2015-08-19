@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente ordenanza al Juzgado de Policía Local, Carabineros de Chile, Secretaría Regional Ministerial de Salud, Secretaría Regional Ministerial de Agricultura, a las Direcciones, Departamentos y Oficinas Municipales, Luperciano Muñoz González, Alcalde.- Hernán Neira Toledo, Secretario Municipal.
