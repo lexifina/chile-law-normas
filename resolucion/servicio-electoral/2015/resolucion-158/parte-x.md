@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Sótero del Río" en la comuna de Puente Alto, provincia de Cordillera, Región Metropolitana, cuyo territorio jurisdiccional será: al Norte, Límite comunal; al Sur, calle Luis Matte Larraín y su extensión hacia el Oriente por sendero Palabra de Vida hasta límite comunal; al Este, Límite comunal, y al Oeste, Límite comunal.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral de Puente Alto, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva Circunscripción de Sótero del Río.
+3º Procédase a la incorporación automática de todos las electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Sótero del Río.
+4º Publíquese dentro de 5º día en el Diario Oficial.
