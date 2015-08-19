@@ -1,0 +1,1 @@
+Cuarto: Suspéndase por dos meses el plazo de prescripción de cobro de los excedentes, en la unidad de Crédito de Antofagasta, respecto de aquellos/as usuarios/as domiciliados/as en la comuna de Tocopilla, a contar del 9 de agosto de 2015;
