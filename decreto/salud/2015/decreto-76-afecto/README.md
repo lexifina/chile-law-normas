@@ -1,0 +1,6 @@
+# Decreto 76 AFECTO de 2015, Ministerio de Salud: ACEPTA RENUNCIA NO VOLUNTARIA DEL DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO NORTE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080695&idVersion=2015-08-20>
+- Date: 2015-08-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de agosto de 2015 (2015-08-20); publicada en el Diario Oficial el 20 de agosto de 2015, promulgada el 19 de junio de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
