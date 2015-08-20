@@ -1,0 +1,1 @@
+Artículo cuarto.- A partir de la fecha de publicación de la presente ley, se les asignará el grado VIII del escalafón superior del Poder Judicial, a los fiscales adjuntos que se encontraren en el grado IX del referido escalafón.
