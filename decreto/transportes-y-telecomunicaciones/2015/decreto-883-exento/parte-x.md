@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-661, para la localidad de Collipulli, IX Región, por renuncia de su titular, Fundación Armonía, RUT Nº 65.056.282-8, de conformidad con lo dispuesto en el artículo 23º de la ley.
