@@ -1,0 +1,2 @@
+"Artículo único.- Incorpórase en el artículo 1º del decreto supremo de la Secretaría General de la Presidencia Nº 19, de fecha 22 de enero de 2001 , en el Acápite IV "Ministerio de Obras Públicas", el siguiente numeral 11, nuevo:
+"11. Declaración de Normas Oficiales del ámbito de la infraestructura pública, de la administración de recursos hídricos y de los servicios sanitarios de agua potable y alcantarillado.".".
