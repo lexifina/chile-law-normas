@@ -1,0 +1,2 @@
+Anótese, tómase razón, comuníquese y publíquese.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Alejandro Micco Aguayo, Ministro de Hacienda (S).- Carlos Furche Guajardo, Ministro de Agricultura.- Aurora Williams Baussa, Ministra de Minería.- Máximo Pacheco Matte, Ministro de Energía.
+Lo que transcribe, para su conocimiento.- Saluda atentamente a usted, Katia Trusich Ortiz, Subsecretaria de Economía y Empresa de Menor Tamaño.
