@@ -1,0 +1,1 @@
+Artículo octavo: Autorízase a la Tesorería General de la República para suspender, hasta la fecha de expiración de los decretos que establecen zona de catástrofe por sequía, las subastas públicas de las propiedades agrícolas ubicadas en dicha área, por concepto de deudas morosas en el pago del Impuesto Territorial correspondientes a los años 2012 al 2015.
