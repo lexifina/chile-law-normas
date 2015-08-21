@@ -1,8 +1,13 @@
 Segundo: En episodios de preemergencia ambiental por MP 2.5, definidos en el considerando 3º de la parte considerativa de la presente resolución, dispóngase las siguientes medidas:
 a) Dispóngase el uso de mascarillas en pacientes crónicos, adultos mayores, niños y embarazadas en las horas de mayor contaminación.
 b) Recomiéndase mantener controles de salud y vacunas al día en niños, adultos mayores y gestantes, además de evitar la exposición a humo de tabaco y en general a la contaminación atmosférica ambiental.
-c) Prohíbase la realización de clases de educación física en los establecimientos educacionales de cualquier nivel.
+c) Prohíbase la realización de actividades físicas de mediana y alta intensidad en clases de educación física en los establecimientos educacionales de cualquier nivel.
 d) Prohíbase el funcionamiento de fuentes fijas en organismos de la administración del Estado, que usen como combustible leña. Exceptúese aquellas fuentes fijas que usen pellets o briquetas. Además, se exceptúan de esta prohibición los Establecimientos Educacionales y recintos Asistenciales de Salud, dependientes de organismos de la administración del Estado.
-e) Prohíbase el funcionamiento de más de una fuente fija particular o comunitaria de calefacción, en horario de 16:00 a 23:59 horas, que usen como combustible leña. Exceptúese aquellas fuentes fijas que usen pellets o briquetas.
+e) Prohíbase el funcionamiento de más de una fuente fija particular o comunitaria, en horario de 16:00 a 23:59 hrs., que usen como combustible leña. Exceptúense aquellas fuentes fijas que usen pellets o briquetas.
 f) Recomiéndase a la población de la ciudad de Coyhaique usar leña seca y picada, hacer mantenimiento regular a los equipos que utilicen leña, mantener la leña encastillada bajo techo o cubierta y protegida de la humedad del suelo.
 g) Prohíbase la realización de actividades físicas al aire libre.
+h) Prohíbase la incineración libre, sea en la vía pública o en los recintos privados, de hojas secas, basuras u otros desperdicios, así como la autorización de "quemas controladas"; de conformidad con el decreto supremo 276/1980; en el polígono definido por el decreto 33/2012; que declara a la ciudad de Coyhaique como zona saturada, cuyos límites geográficos son los siguientes y que se aprecian en documento anexo a la presente resolución:
+La delimitación de la Zona Saturada inicia en el Río Simpson (vértice 1: UTM E= 723486; UTM N= 4943078,20), luego se extiende hacia el Este hasta el Cerro Castillo (vértice 2: UTM E= 731818,56; UTM N= 4943603,91).
+Luego, sigue en dirección hacia el Noreste llegando a la intersección con el cruce R240/x-589 (vértice 3: UTM E= 739907,45; UTM N= 4951444,12).
+Sigue hacia el Noreste hasta llegar a la Laguna Verde (vértice 4: UTM E= 731661,85; UTM N= 4953758,26).
+Continúa hacia el Noroeste hasta la central Eólica Alto Baguales (vértice 5: UTM E= 725844,61; UTM N= 4954413,09) finalmente, se extiende hacia el Suroeste alcanzando al vértice 1, el cual corresponde al Río Simpson.
