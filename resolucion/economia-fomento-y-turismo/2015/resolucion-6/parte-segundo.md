@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio las personas individualizadas en el artículo primero de esta resolución, deberán asumir sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del mismo.
