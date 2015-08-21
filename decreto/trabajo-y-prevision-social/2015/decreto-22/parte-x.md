@@ -1,0 +1,1 @@
+Aceptar a contar del día 11 de mayo de 2015, la renuncia voluntaria que don Marcos Patricio Barraza Gómez, cédula nacional de identidad 10.791.380-7, grado "C" EUS, formula a su cargo de Subsecretario de Previsión Social.
