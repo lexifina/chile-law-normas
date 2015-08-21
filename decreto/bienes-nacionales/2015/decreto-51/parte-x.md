@@ -1,0 +1,2 @@
+Acéptese a contar del 12 de mayo de 2015, la renuncia voluntaria de don José Luis Sepúlveda Soza (RUN 9.898.714-2), Arquitecto, a su cargo como Secretario(a) Regional Ministerial de la Región de la Araucanía, grado 5º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Temuco.
+Se deja constancia que don José Luis Sepúlveda Soza, no se encuentra sujeto a Investigación Sumaria ni Sumario Administrativo.
