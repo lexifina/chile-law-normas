@@ -1,6 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULO DEL COMITÉ DE INVERSIONES EXTRANJERAS Y DEJA SIN EFECTO DECRETOS EXENTOS QUE INDICA
-Núm. 233 exento.- Santiago, 6 de mayo de 2014.- Visto: Los artículos Nos 1º, 2º, 3º y 6º del decreto ley Nº 799, de 1974, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 1.312, de 2007, del Ministerio de Economía, Fomento y Turismo, y sus modificaciones; el oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior; el oficio Nº 65, de fecha 28 de abril de 2014, del Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-Que el Comité de Inversiones Extranjeras, mediante oficio ordinario Nº 65, de fecha 28 de abril de 2014, ha solicitado dejar sin efecto decreto exento Nº1.312, de 2007, de esta Cartera de Estado, dictando en su reemplazo un decreto que asigne y autorice la circulación de vehículos de su dotación asignados a su Vicepresidente Ejecutivo.
-Que, asimismo, ha solicitado eximir este vehículo de la obligación de uso de disco fiscal, dada la naturaleza de las funciones del Vicepresidente Ejecutivo.
-Decreto:
