@@ -1,0 +1,1 @@
+Artículo primero: Declárase a las comunas de Limache, San Felipe, Catemu, Quillota, Los Andes, San Esteban, Panquehue, Calle Larga y Llay Llay, de la Región de Valparaíso, a contar de esta fecha, como afectadas por la catástrofe derivada de la prolongada sequía que ha asolado a dichas zonas.
