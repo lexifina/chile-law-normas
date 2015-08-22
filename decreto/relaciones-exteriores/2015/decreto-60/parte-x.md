@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogarte por el término de 1 día, el 30 de abril del año 2015, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don Jorge Burgos Varela, Ministro de Defensa Nacional.
