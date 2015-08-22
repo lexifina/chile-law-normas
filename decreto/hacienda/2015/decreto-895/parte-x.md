@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de mayo de 2015, la renuncia presentada por don Rodrigo Valdés Pulido, RUT Nº 8.267.804-2, a su calidad de director del Consejo Directivo del Banco del Estado de Chile, y de Presidente de dicha entidad bancaria.
