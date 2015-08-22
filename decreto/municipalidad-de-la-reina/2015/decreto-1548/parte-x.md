@@ -1,0 +1,6 @@
+1. Postérguense por el plazo de tres meses los permisos de subdivisión, loteos, urbanización predial y de edificación para el área comunal comprendida por las Zonas A1 , B , C1 y C2 del Plan Regulador Comunal vigente de La Reina.
+2.- La normativa de la Enmienda en etapa de aprobación que justifica este decreto alcaldicio de postergación de permisos de edificación, subdivisión y loteo se enmarca dentro los márgenes normativos establecidos en los artículos Nº 45 de la Ley General de Urbanismo y Construcciones y los Artículos 2.1.11 y 2.1.13 de la Ordenanza General y consiste en la siguiente normativa máxima permitida en las Zonas A1, B, C1 y C2 del Plan Regulador Comunal y que se detallan en el cuadro siguiente:
+.
+3. En caso necesario, el citado plazo de tres meses podrá ser prorrogado, de conformidad con lo dispuesto en el artículo 117 de la Ley General de Urbanismo y Construcciones. La vigencia de la postergación y eventual prórroga, comenzarán desde la fecha de publicación en el Diario Oficial del presente decreto.
+4. Publíquese el presente decreto alcaldicio, por una vez, en el Diario Oficial y en algún diario de los de mayor circulación de la comuna.
+5. Infórmese a la comunidad mediante exhibición del presente decreto y plano respectivo, en dependencias de esta Municipalidad.
