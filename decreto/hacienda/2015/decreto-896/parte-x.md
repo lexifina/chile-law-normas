@@ -1,0 +1,2 @@
+Desígnase, a contar desde la fecha del presente decreto, a don Guillermo Larraín Ríos, RUT Nº 9.057.005-6, actual miembro del Consejo Directivo del Banco del Estado de Chile, en el cargo de Presidente de dicha entidad bancaria.
+Por razones impostergables de buen servicio, el señor Larraín Ríos, asumirá la presidencia en la cual se le designa, a contar desde la fecha antes señalada, sin esperar la total tramitación de este decreto.
