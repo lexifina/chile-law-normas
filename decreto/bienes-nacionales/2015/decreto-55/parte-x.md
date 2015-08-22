@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 19 de junio del año 2015, a doña Marta María Soriano Barrientos (RUT 16.047.062-3), abogado, en el cargo de Secretaria Regional Ministerial de la Región de la Araucanía, Grado 5º EUR, de la Planta de Directivos, con residencia en la Araucanía.
+2. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada, tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº 19.185 de 1992.
+4. El gasto que demande este nombramiento, deberá imputarse con cargo a la asignación presupuestaria 21.01.001, Gastos de Personal del Programa 01, Subsecretaría de Bienes Nacionales del Ministerio de Bienes Nacionales, para el año 2015.
