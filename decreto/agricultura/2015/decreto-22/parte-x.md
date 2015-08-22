@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de junio de 2015, la renuncia presentada por don Hugo Patricio Grez Marchant, RUT Nº 6.760.684-1, al cargo de Secretario Ejecutivo de la Comisión Nacional de Riego en calidad transitoria y provisional.
