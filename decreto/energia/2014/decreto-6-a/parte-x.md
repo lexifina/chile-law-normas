@@ -1,0 +1,3 @@
+1. Nómbrase a contar del 13 de enero de 2015, a don Javier Humberto García Oyarzún, cédula nacional de identidad Nº 10.972.715-6, Ingeniero de Ejecución Forestal, como Secretario Regional Ministerial de Energía de la región de Los Lagos, grado 4º E.U.S., de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Puerto Montt.
+2. Don Javier Humberto García Oyarzún, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
