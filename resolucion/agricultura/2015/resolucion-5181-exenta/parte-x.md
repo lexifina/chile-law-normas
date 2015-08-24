@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 3.830, de 2013 , de este Servicio, que reconoce el Centro de Producción Barberet & Blanc S.A. para el envío de esquejes de clavel (Dianthus spp.) desde España a Chile, en el sentido de sustituir el numeral 3. de su parte resolutiva, por el siguiente:
+"3. El reconocimiento del Centro de Producción Barberet & Blanc S.A. código ES-14-30-2443, para el envío de esquejes de clavel (Dianthus spp.) desde España a Chile, tendrá validez hasta el 31 de diciembre de 2015.".
