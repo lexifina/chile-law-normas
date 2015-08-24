@@ -1,0 +1,1 @@
+Artículo tercero: Deléganse en la Jefatura del Departamento de Fomento de la Cultura y las Artes y sólo en relación a la convocatoria individualizada en el artículo primero, las facultades de formalizar la inadmisibilidad de las postulaciones y de declararlas fuera de concurso, de conformidad con lo señalado en las respectivas bases.
