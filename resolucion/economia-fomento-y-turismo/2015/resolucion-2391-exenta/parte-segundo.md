@@ -1,0 +1,1 @@
+Artículo segundo.- La Unidad de Asociaciones Gremiales y de Consumidores dependerá directamente del Ministro de Economía, Fomento y Turismo y funcionará en las dependencias de la Subsecretaría de Economía y Empresas de Menor Tamaño.
