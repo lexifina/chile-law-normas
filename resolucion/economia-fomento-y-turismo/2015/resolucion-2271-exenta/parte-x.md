@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.271, de 19 de agosto 2015, de esta Subsecretaría, se suspende por el plazo de 3 años contados a partir de la fecha de publicación de la presente resolución, la inscripción en los Registros Pesqueros Artesanales de la XIV, X y XI Regiones, en todas sus categorías, sección de pesquería del recurso Pulpo del sur Enteroctopus megalocyathus.
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaria de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
