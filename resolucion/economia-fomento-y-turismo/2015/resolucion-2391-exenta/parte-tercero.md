@@ -1,0 +1,1 @@
+Artículo tercero.- Corresponderá a la Unidad de Asociaciones Gremiales y de Consumidores otorgar apoyo técnico al Ministro y al Subsecretario de Economía y Empresas de Menor Tamaño en la inscripción, certificación, mantención, actualización y cancelación de los registros de las asociaciones gremiales y asociaciones de consumidores, según corresponda.

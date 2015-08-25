@@ -1,0 +1,2 @@
+Artículo primero.- Transfórmase la Unidad de Asociaciones Gremiales, de Consumidores y Martilleros, dependiente de la Subsecretaría de Economía, Fomento y Turismo, en Unidad de Asociaciones Gremiales y de Consumidores.
+Dicha Unidad tendrá el carácter de funcional y su misión será asesorar técnicamente al Ministro de Economía, Fomento y Turismo en el ejercicio de la supervigilancia, fiscalización y sanción, mantención de registros y en general las que el decreto ley Nº 2.757, de 1979, del Ministerio del Trabajo y Previsión Social y la ley Nº 19.496 le otorgan.
