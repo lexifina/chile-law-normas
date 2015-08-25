@@ -1,0 +1,15 @@
+1. Establézcanse los requisitos fitosanitarios para plantas para plantar de especies acuáticas de uso ornamental, en cuanto potenciales mercaderías peligrosas para los vegetales, quedando excluidas las semillas y materiales de propagación in vitro, los cuales deberán cumplir con los requisitos fitosanitarios establecidos en las normativas del Servicio Agrícola y Ganadero dictadas para estos efectos.
+2. Para fines de esta resolución, se entenderá por:
+- Organismos hidrobiológicos: Organismos de origen animal o vegetal que pasan toda su vida o parte de ella en un ambiente acuático y que son susceptibles de ser utilizados por el hombre directa o indirectamente.
+- Planta acuática ornamental: Aquel organismo hidrobiológico perteneciente al reino plantae que, dadas sus características morfológicas y fisiológicas son destinadas a ser plantadas con fines culturales, decorativos o de recreación en espacios acotados.
+3. El envío deberá estar amparado por un Certificado Fitosanitario Oficial emitido por la autoridad fitosanitaria del país de origen correspondiente, en el que conste la clara identificación de las especies, con su nombre científico y con las siguientes declaraciones adicionales:
+.
+4. Las plantas o partes de plantas deberán estar libre de suelo.
+5. El envío deberá venir en envases nuevos de primer uso, resistentes a la manipulación y etiquetados o rotulados de acuerdo a normativa SAG vigente.
+6. Los sustratos y/o materiales acompañantes destinados a amortiguar o conservar la humedad deberán dar cumplimiento a lo establecido en la normativa vigente que establece requisitos fitosanitarios para el ingreso de sustratos inertes para vegetales.
+7. Los híbridos interespecíficos entre especies señaladas en la presente resolución, deberán cumplir con todos los requisitos fitosanitarios establecidos para cada una de las especies que conforman el híbrido.
+8. Para los Materiales Modificados Genéticamente por Biotecnología Moderna, el importador deberá declarar su condición genética y cumplir con las normativas del Servicio Agrícola y Ganadero, que establecen los requisitos para la internación e introducción al medio ambiente de estos materiales.
+9. Los requisitos fitosanitarios consignados en la presente resolución se han establecido sin perjuicio de las demás facultades y autorizaciones que correspondan a otros organismos públicos dentro del ámbito de sus competencias, de conformidad con la normativa vigente.
+10. Cada partida será inspeccionada por el Servicio en el puerto de ingreso para la verificación física y documental de los requisitos fitosanitarios establecidos.
+SI durante la inspección se detectan plagas distintas a las mencionadas en esta resolución, se aplicarán las medidas fitosanitarias de manejo del riesgo, acordes con el riesgo identificado.
+11. Para el ingreso de especies no incluidas en esta resolución, se requerirá la autorización del Servicio Agrícola y Ganadero (SAG), previo Análisis de Riesgo de Plagas (ARP) correspondiente, de acuerdo a los procedimientos establecidos en la normativa vigente.
