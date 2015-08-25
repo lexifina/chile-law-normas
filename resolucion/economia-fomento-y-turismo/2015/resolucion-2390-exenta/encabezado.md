@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIÓN ADMINISTRATIVA EXENTA QUE INDICA Y DELEGA FUNCIONES DIRECTIVAS
+Núm. 2.390 exenta.- Santiago, 19 de agosto de 2015.
+Visto:
+Lo dispuesto en el decreto con fuerza de ley Nº 1-19.653, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley Nº 18.118; el decreto supremo Nº 197, de 1985, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nos1.774 y 2.097, de 2014, de la Subsecretaría de Economía y Empresas de Menor Tamaño, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, se ha estimado pertinente entregar la coordinación de las materias que dicen relación con los Martilleros Públicos, conferidas en la ley Nº 18.118, a la Unidad de Tecnología y Desarrollo creada por resolución administrativa exenta Nº 1.774, de 2014, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+2. Que, de acuerdo a lo dispuesto en la Glosa 02 de la Partida 07, Capítulo 01, Programa 01 del Presupuesto del Ministerio de Economía, Fomento y Turismo para el año 2015, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del Jefe de Servicio, en la que deberán precisarse las referidas funciones, no pudiendo dicho personal exceder de dieciocho funcionarios.
+3. Que, el artículo 41 del decreto con fuerza de ley Nº 1-19.653, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, prevé la posibilidad de delegar el ejercicio de las atribuciones y facultades propias, en los términos y con los requisitos allí señalados.
+Resuelvo:

@@ -1,0 +1,1 @@
+Artículo tercero.- Deróganse las letras c), d), e), f), g), h), i) del artículo primero de la resolución administrativa exenta Nº 2.097, de 2014 , de la Subsecretaría de Economía y Empresas de Menor Tamaño.
