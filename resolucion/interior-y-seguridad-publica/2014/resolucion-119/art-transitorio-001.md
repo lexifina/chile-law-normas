@@ -1,0 +1,2 @@
+Artículo transitorio 1
+Las disposiciones para las Áreas de Extensión Urbana que define el presente Plan, tendrán el carácter de transitorias con carácter supletorio y quedarán sin efecto al momento de entrar en vigencia la modificación al Plan Regulador Comunal pertinente, que las incorpore, de conformidad a lo establecido en el artículo 2.1.3 de la Ordenanza General de Urbanismo y Construcciones.
