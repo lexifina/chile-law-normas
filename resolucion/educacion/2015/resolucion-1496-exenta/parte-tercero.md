@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la persona mencionada en el artículo primero, con las normas de probidad administrativa, velando por ello la respectiva Dirección Regional y la Sección de Coordinación Regional de este Servicio.
