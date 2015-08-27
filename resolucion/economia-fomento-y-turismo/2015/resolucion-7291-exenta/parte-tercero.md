@@ -1,0 +1,1 @@
+Artículo tercero: La presente aprobación de compartimento será suspendida o caducada si, como resultado de la referida verificación, se determina que el compartimento no cumple con las exigencias que le otorgaron tal reconocimiento.
