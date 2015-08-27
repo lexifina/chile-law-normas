@@ -801,3 +801,22 @@ gasoducto que conecta
 las localidades de
 Posesión en Chile y el
 Cóndor en Argentina
+31. Puerto Otway
+52º56,5'S
+71º43,5'W
+Permanente
+Paso de personas y
+todo tipo de
+operaciones
+aduaneras
+32. Terminal
+Marítimo
+Patagonia
+Sur Ltda.
+51º41'51" S
+72º31'32" W
+Permanente
+Paso de personas y
+todo tipo de
+operaciones
+aduaneras
