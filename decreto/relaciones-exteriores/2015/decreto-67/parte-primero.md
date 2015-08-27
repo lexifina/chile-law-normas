@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución 2.206 (2015), aprobada por el Consejo de Seguridad de las Naciones Unidas referida a la situación en Sudán del Sur.
