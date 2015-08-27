@@ -1,0 +1,12 @@
+NORMA TÉCNICA Nº 165 SOBRE EL CERTIFICADO DE CALIBRACIÓN PERIÓDICA PARA SONÓMETROS INTEGRADORES-PROMEDIADORES Y CALIBRADORES ACÚSTICOS
+Núm. 542 exento.- Santiago, 30 de mayo de 2014.
+Vistos:
+Estos antecedentes; lo dispuesto en los artículos 1, 67 y 89 del Código Sanitario, aprobado por DFL Nº 725, de 1967, del Ministerio de Salud; en los artículos 1, 4 y 7 del DFL Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del DL Nº 2.763/79 y de las leyes Nº 18.933 y Nº 18.469; en el DS Nº 38, de 2011, del Ministerio del Medio Ambiente, que Establece Norma de Emisión de Ruidos generados por Fuentes que Indica; en el decreto supremo Nº 28, de 2009, del Ministerio de Salud; en el artículo 35 de la Constitución Política de la República; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Que al Ministerio de Salud le compete ejercer la función que corresponde al Estado de garantizar el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación de la persona enferma; así como coordinar, controlar y, cuando corresponda, ejecutar tales acciones.
+2. Que, asimismo, a esta Secretaría de Estado le corresponde velar por que se eliminen o controlen todos los factores, elementos o agentes del medio ambiente que afecten la salud y el bienestar de la población.
+3. Que, por lo anterior, este Ministerio debe velar por la protección de la salud contra los perjuicios, peligros e inconvenientes de carácter mental o material que provengan de la producción de ruidos, vibraciones o trepidaciones molestos, cualquiera sea su origen.
+4. Que el artículo 13 del DS Nº 38, de 2011, del Ministerio del Medio Ambiente, que Establece Norma de Emisión de Ruidos generados por Fuentes que indica, señala que las exigencias relativas a los certificados de calibración periódica, respecto a su contenido, período de vigencia, trazabilidad y otros aspectos técnicos, tanto para sonómetros integrados-promediadores como para sus respectivos calibradores acústicos, se sujetarán a las normas técnicas que, para tales efectos, dicte el Ministerio de Salud.
+5. Que, en consecuencia, corresponde al Ministerio de Salud dictar la Norma Técnica que regule y asegure la calidad y conformidad de la certificación de los instrumentos diseñados y construidos para la medición de niveles de ruido.
+6. Que, en mérito de lo anterior, dicto el siguiente
+Decreto:
