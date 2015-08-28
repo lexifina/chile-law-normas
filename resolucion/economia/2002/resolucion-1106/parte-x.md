@@ -1,1 +1,0 @@
-Por resolución número 1.106, de 5 de junio de 2002, de esta Subsecretaría, autorízase a MARIO MOROZIN YURESIC, RUT Nº 3.636.549-8, con domicilio en Avenida 21 de Mayo Nº 1057, Quintero, para ampliar las actividades pesqueras extractivas con la nave "Maori", matrícula 1854 autorizada por resoluciones citadas en visto, en la forma y condiciones que a continuación se indican.
