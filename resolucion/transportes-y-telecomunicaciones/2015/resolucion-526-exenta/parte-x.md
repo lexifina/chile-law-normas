@@ -1,0 +1,7 @@
+1.- Prohíbase, desde el día 22 de agosto de 2015 a partir de las 06:00 horas hasta el día 21 de septiembre de 2015 inclusive, la circulación de todo tipo de vehículos motorizados en la calzada de la calle Manuel Rodríguez en el tramo comprendido entre las calles Manuel Bulnes y Vicuña Mackenna, de la comuna de Temuco.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con la construcción de las vías exclusivas en el centro de Temuco en el marco del Proyecto "Conservación de Vías Urbanas, Región de la Araucanía", y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia.
+2.- El desvío de tránsito a utilizar por la locomoción colectiva correspondiente es según el siguiente detalle:
+3.- La presente prohibición deberá darse a conocer por medio de avisos, que se deben difundir en el diario, periódico, radios u otros medios de comunicación social de mayor circulación o sintonía en la comuna.
+4.- Se deberán mantener en todo momento los accesos vehiculares habilitados de residentes y locatarios.
+5.- Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de las medidas precedentemente descritas de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+6.- La presente resolución exenta entrará en vigencia a partir de su publicación en el Diario Oficial.
