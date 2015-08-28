@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Máximo Pacheco M., Ministro de Energía.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Víctor Osorio Reyes, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Loreto Cortés Alvear, Jefa División Jurídica (S) Ministerio de Energía.
