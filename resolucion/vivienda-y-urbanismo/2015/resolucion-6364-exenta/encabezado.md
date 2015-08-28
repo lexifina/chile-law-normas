@@ -1,0 +1,12 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS SEGUNDA QUINCENA MES DE JULIO DE 2015, DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS SEGÚN LO DISPUESTO EN LA RESOLUCIÓN Nº 3.696 EXENTA (V. Y U.), DE 2015, CORRESPONDIENTE AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL D.S. Nº 255 (V. Y U.), DE 2006, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
+Santiago, 25 de agosto de 2015.- Hoy se resolvió lo que sigue:
+Núm. 6.364 exenta.
+Visto:
+a) El DS Nº 255, (V. y U.), de 2006 , que regula el Programa de Protección del Patrimonio Familiar, y sus modificaciones.
+b) El DS Nº 104, de Interior, de 1977, y sus modificaciones, que fija el texto refundido, coordinado y sistematizado del Título I de la ley 16.282.
+c) La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar Llamados a Postulación para Subsidios Habitacionales en Sistemas y Programas Habitacionales que indica, para el año 2015, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+d) El DS Nº 506, de Interior, de fecha 22 de abril de 2015, que señala como zonas afectadas por la catástrofe derivada de la erupción del volcán Calbuco, ocurrida el 22 de abril de 2015, a la comuna de Puerto Octay y a la Provincia de Llanquihue, de la Región de Los Lagos y dispone medidas de carácter extraordinario que indica.
+e) La resolución exenta Nº 3.696 (V. y U.), de fecha 26 de mayo de 2015 , que Llama a Postulación Extraordinaria y Simplificada para la asignación de subsidios destinados al financiamiento de proyectos de reparación de viviendas correspondientes al Título II, Mejoramiento de la Vivienda, del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, destinado a la atención de los damnificados de la comuna de Puerto Octay y de la provincia de Llanquihue, Región de Los Lagos.
+Considerando:
+Que existen familias cuyas viviendas resultaron dañadas por la catástrofe a que se refiere el Visto d) precedente y que cumplen con los requisitos para ser seleccionadas, y en atención a los recursos disponibles, se procedió a efectuar la selección de beneficiarios correspondientes a la segunda quincena del mes de julio de 2015, de acuerdo a lo señalado en la resolución citada en el Visto e), dicto la siguiente
+Resolución:
