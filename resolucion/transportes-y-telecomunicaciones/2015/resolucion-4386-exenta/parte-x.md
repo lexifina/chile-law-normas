@@ -1,0 +1,3 @@
+1.- Prohíbase desde las 0:00 horas hasta las 21:00 horas del día jueves 27 de agosto de 2015, la circulación todo tipo de vehículos de carga de más de dos ejes, con remolques y/o semirremolques desde el km 55 de la ruta 5 sur hasta el Km 0 y en la Ruta 68 desde el Km 54 hasta Km 0 de las mismas ruta.
+2.- Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y de los tramos de vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+3.- Lo dispuesto en la presente Resolución, entrará en vigencia de su dictación, sin perjuicio de su posterior publicación en el Diario Oficial.
