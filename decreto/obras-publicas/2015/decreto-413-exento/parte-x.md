@@ -1,0 +1,4 @@
+1º.- Pónese término, a contar del 16 de junio de 2015, al orden de subrogación del cargo de Subsecretario de Obras Públicas, dispuesto en el decreto MOP exento Nº 362 del 29 de mayo de 2015 .
+2º.- Fíjase, a contar del 16 de junio de 2015, la calidad de primer Subrogante del Subsecretario de Obras Públicas a don Juan Manuel Sánchez Medioli, RUT Nº 12.017.085-6, arquitecto Grado 1 Bº, de la Planta de la Dirección General de Obras Públicas, actual Director General, con residencia en Santiago.
+3º.- Fíjase, a contar del 16 de junio de 2015, la calidad de segundo Subrogante del Subsecretario de Obras Públicas o don Miguel Ángel Carvacho Zapata, RUT Nº 5.329.569-K, ingeniero civil en estructura, Grado 1Cº, de la Planta de la Dirección de Vialidad, actual Director Nacional, con residencia en Santiago.
+4º.- Por razones de imprescindible necesidad del Servicio, el presente decreto surtirá todos sus efectos legales, a contar de la fecha señalada precedentemente.
