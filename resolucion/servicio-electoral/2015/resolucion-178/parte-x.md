@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Puerto Nuevo" en la comuna de La Unión, provincia del Ranco, XIV Región de Los Ríos, cuyo territorio jurisdiccional será: al Norte: límite con comunas de Paillaco y Futrono; al Sur: límite con comunas de Lago Ranco y Río Bueno; al Este: límite con el Lago Ranco, en su ribera occidental y comuna Lago Ranco, y al Oeste: Ruta T-695 cruce Los Chilcos, que en línea imaginaria hacia el sur se prolonga hasta la comuna de Río Bueno.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral La Unión, en el sentido que ésta será competente en todo su territorio definido excepto, en el asignado a la nueva circunscripción Puerto Nuevo.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Puerto Nuevo.
+4º Publíquese dentro de 5º día en el Diario Oficial.
