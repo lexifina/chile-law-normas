@@ -1,0 +1,3 @@
+1º.- Desígnase, por un período de hasta tres (3) años, a contar del 1 de julio de 2015, a doña Karla González Novión, RUN Nº 12.110.432-6, ingeniero civil, en el cargo de Directora Ejecutiva del Instituto Nacional de Hidráulica del Ministerio de Obras Públicas, Jefa Superior de Servicio, Grado 2º, de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Establécese, que por imprescindible necesidad del Servicio, la Sra. González Novión, asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º.- Páguense, las remuneraciones correspondientes, con cargo a los fondos del Subtitulo 21 del Instituto Nacional de Hidráulica, contemplados en la Ley de Presupuestos año 2015.
