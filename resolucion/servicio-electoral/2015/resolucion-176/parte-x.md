@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Tres Esquinas" en la comuna de Molina, provincia de Curicó, VII Región del Maule, cuyo territorio jurisdiccional será: al Norte, límite comuna Curicó; al Sur, límite comunas Río Claro y San Clemente; al Este, límite con la República Argentina y, al Oeste, Ruta K-179 y su prolongación hasta límite comunas Río Claro y Curicó.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral de Molina, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Tres Esquinas.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Tres Esquinas.
+4º Publíquese dentro de 5º día en el Diario Oficial y en un periódico de la localidad respectiva.
