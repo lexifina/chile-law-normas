@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Antihuala" en la comuna de Los Álamos, provincia de Arauco, VIII Región del Bíobío, cuyo territorio jurisdiccional será: al Norte, Desde la intersección del camino P-60-R, con el camino antiguo a Cañete y su prolongación en una línea imaginaria hasta el límite comunal de Curanilahue; al Sur, límite comuna de Cañete; al Este, límite comunas de Curanilahue y Angol y al Oeste, Estero Coyinco.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral de Los Álamos, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Antihuala.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Antihuala.
+4º Publíquese dentro de 5º día en el Diario Oficial y en un periódico de la localidad respectiva.
