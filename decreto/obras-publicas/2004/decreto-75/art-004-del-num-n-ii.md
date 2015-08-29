@@ -105,12 +105,14 @@ técnicas y todos los demás documentos de la
 licitación.
 23) Presupuesto estimativo:
 El costo preliminar aproximado previsto por el
-Ministerio para una obra.
+Ministerio para una obra, excluido el
+Impuesto al Valor Agregado.
 24) Presupuesto Oficial:
 El estudio detallado, efectuado por el
 Ministerio, de las cantidades, precios
 unitarios y precio total previsto para una obra
-y que representa su opinión sobre su valor.
+y que representa su opinión sobre su valor,
+excluido el Impuesto al Valor Agregado.
 25) Licitación:
 Procedimiento mediante el cual se solicitan a
 proponentes inscritos en el Registro de
