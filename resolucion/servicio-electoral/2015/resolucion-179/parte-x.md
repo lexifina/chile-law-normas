@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Las Ánimas" en la comuna de Valdivia, provincia de Valdivia, XIV Región de Los Ríos, cuyo territorio jurisdiccional será: al Norte: límite con comunas de Mariquina y Máfil; al Sur: límite río Calle Calle en toda su extensión, desde el límite de la comuna de Máfil, para continuar hasta el río Cau Cau y llegar al río Cruces; al Este: Límite comuna de Máfil, y al Oeste: Río Cruces, desde la salida del río Cau Cau hasta el límite con la comuna de San José de la Mariquina.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Valdivia, en el sentido que ésta será competente en todo su territorio definido excepto, en el asignado a la nueva circunscripción Las Ánimas.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Las Ánimas.
+4º Publíquese dentro de 5º día en el Diario Oficial.
