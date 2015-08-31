@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Pelchuquín" en la comuna de San José de la Mariquina, provincia de Valdivia, XIV Región de los Ríos, cuyo territorio jurisdiccional será: al Norte, Río Cruces, Estero Quilhuen, línea recta desde la intersección del Estero Quilhuen con la Ruta T-282 hasta la intersección de la Ruta 202 con Ruta T-268, y su prolongación hasta el límite con comuna de Máfil; al Sur, límite comuna de Valdivia y Río Cruces; al Este, límite comuna de Máfil y, al Oeste, Río Cruces.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Mariquina, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Pelchuquín.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Pelchuquín.
+4º Publíquese dentro de 5º día en el Diario Oficial.
