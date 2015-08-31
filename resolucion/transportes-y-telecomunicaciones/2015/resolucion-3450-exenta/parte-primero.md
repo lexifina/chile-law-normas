@@ -1,0 +1,1 @@
+Artículo primero.- Las concesionarias de servicios públicos de voz que tengan conectadas a su red equipos de instituciones que prestan servicios de emergencia, tendrán un plazo de 30 días corridos desde la publicación de esta norma para informar a esta Subsecretaría sobre la implementación de la base de datos a la que hacen referencia los artículos 1º y 4º.
