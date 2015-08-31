@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Cayurruca" en la comuna de Río Bueno, provincia del Ranco, XIV Región de los Ríos, cuyo territorio jurisdiccional será: al Norte, límite con comunas de Lago Ranco y La Unión; al Sur, Ruta T-85 desde límite comuna Lago Ranco hasta el Km. 13 (desde Río Bueno), y desde allí su prolongación al Oeste en línea recta imaginaria hasta límite comuna La Unión; al Este, límite comuna de Lago Ranco y, al Oeste, límite comuna de La Unión.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Río Bueno, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Cayurruca.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Cayurruca.
+4º Publíquese dentro de 5º día en el Diario Oficial.
