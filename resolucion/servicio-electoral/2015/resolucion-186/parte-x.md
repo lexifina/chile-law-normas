@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Curriñe" en la comuna de Futrono, provincia del Ranco, XIV Región de los Ríos, cuyo territorio jurisdiccional será: al Norte, límite comuna de Panguipulli; al Sur, límite comuna de Lago Ranco; al Este, límite con la República Argentina y al Oeste, límite Río Blanco en toda su extensión hasta el límite comuna de Panguipulli.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Llifén, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Curriñe.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Curriñe.
+4º Publíquese dentro de 5º día en el Diario Oficial.
