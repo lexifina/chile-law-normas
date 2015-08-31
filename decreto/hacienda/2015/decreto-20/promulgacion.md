@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alberto Arenas de Mesa, Ministro de Hacienda.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Jaime Burrows Oyarzún, Ministro de Salud (S).- Carlos Furche Guajardo, Ministro de Agricultura.- Aurora Williams Baussa, Ministra de Minería.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Alejandro Micco Aguayo, Subsecretario de Hacienda.
