@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS CORRIDOS PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE EN PROPIEDAD QUE INDICA
+Secc. 1ª. Núm. 2.425 .- Las Condes, 5 de agosto de 2015.
+Vistos y teniendo presente:
+El Ingreso Insp. Nº 987/2015 y las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en calle San Vicente Ferrer Nº 2561, con Rol de Avalúo 2874-23, de propiedad del Sr. Rafael Andrés Hernández Reyes; el certificado de avalúo de fecha 10 de junio de 2015, el Inf. Dom. Nº 317 de fecha 11 de junio de 2015 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones , lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la Ley Nº 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
