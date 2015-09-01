@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Ambiental entre la República de Chile y la República del Perú, suscrito en Lima, República del Perú, el 10 de diciembre de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
