@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Apoyo para la Incorporación del Enfoque de Gestión del Riesgo de Desastres a Nivel Municipal", suscrito en Santiago el 4 y 27 de mayo de 2015; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
