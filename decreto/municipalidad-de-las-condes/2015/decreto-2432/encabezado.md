@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS PARA LIMPIEZA E HIGIENE DE PROPIEDAD QUE SEÑALA
+Secc 1a. Núm. 2.432.- Las Condes, 5 de agosto de 2015.
+Vistos y Teniendo Presente:
+El ingreso Insp. Nº 1.136 de fecha 22 de junio de 2015; la visita efectuada por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Los Trigales Nº 7409, Rol de Avalúo 1595-3, perteneciente a Inmobiliaria Trigales S.A., RUT 76.411.313-6, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada; el inf. Dom Nº 335/2015 de fecha 22 de junio de 2015 de la Directora de Obras; las fotografías que ratifican lo anterior; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones ; lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley Nº 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
