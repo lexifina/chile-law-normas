@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR OBRAS DE MANTENCIÓN Y ASEO QUE INDICA EN PROPIEDAD QUE SEÑALA
+Núm. Secc. 1ª 2.429.- Las Condes, 5 de agosto de 2015.
+Vistos y teniendo presente:
+El Ingreso Insp. Nº 856 de fecha 13 de mayo de 2015; la visita efectuada por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Constancio Vigil Nº 573, Rol de Avalúo 1000-25, perteneciente al Sr. Rafael Letelier Cornejo, RUT 5.972.719-2, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada, el INF. DOM Nº 270/2015 de fecha 14 de mayo de 2015 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones ; lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley Nº 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de Mayo de 2006, publicada en el Diario Oficial de 26 de Julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
