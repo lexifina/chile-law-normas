@@ -1,6 +1,0 @@
-ESTABLECE ÁREA REGLAMENTADA POR POLILLA DEL RACIMO DE LA VID (LOBESIA BOTRANA) Y DEROGA RESOLUCIÓN QUE INDICA, EN LA REGIÓN DE VALPARAÍSO
-Núm. 900 exenta.- Quillota, 27 de abril de 2012.- Vistos: Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola; la resolución exenta Nº 3.080, de 2003, y sus modificaciones; resolución Nº 2.109, de 24 de abril de 2008, que declara el Control Obligatorio de la Plaga Polilla del Racimo de la Vid (Lobesia botrana), modificada por la resolución Nº 476, de 2009; Nº 6.184 de 2010, y resolución exenta Nº 1.127, de 2012; todas de la Dirección Nacional del Servicio Agrícola y Ganadero; resolución exenta Nº 1.822, de 17 noviembre de 2010, y sus modificaciones, de la Región de Valparaíso; resolución Nº 31, de 11 de enero de 2011, resolución 1.600 de la Contraloría General de la República,
-Considerando:
-1. Que, por resolución exenta Nº 2.109, citada en los Vistos, se estableció que se fijará como área reglamentada para la plaga, la zona definida por un radio de 3 Km. Determinado por cada lugar de detección.
-2. Que a la fecha se han constatado nuevas detecciones positivas en la Región de Valparaíso.
-Resuelvo:
