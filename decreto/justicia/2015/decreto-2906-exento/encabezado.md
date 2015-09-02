@@ -1,0 +1,10 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO/A REGIONAL MINISTERIAL DE JUSTICIA DE LA REGIÓN DE LOS RÍOS Y DEJA SIN EFECTO DECRETO EXENTO QUE INDICA
+Santiago, 24 de agosto de 2015.- Hoy se decretó lo que sigue:
+Núm. 2.906 exento.
+Vistos:
+Estos antecedentes y lo dispuesto en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en el decreto Nº 343, de 22 de abril de 2014; y en el decreto exento Nº 2.421, de 4 de noviembre de 2014; ambos del Ministerio de Justicia; en ordinario Nº 462/15, de 23 de julio de 2015, de la Secretaría Regional Ministerial de Justicia de la Región de Los Ríos; y en el oficio ordinario Nº 463, de 22 de julio de 2015, del Intendente Regional de la Región de Los Ríos.
+Considerando:
+1.- Que mediante el citado decreto exento Nº 2.421, de 4 de noviembre de 2014, de esta Cartera de Estado, se designó el correspondiente orden de subrogancia para el cargo del Secretario Regional Ministerial de Justicia de la Región de Los Ríos.
+2.- Que en virtud del decreto Nº 343, de 22 de abril de 2014, del Ministerio de Justicia, se nombró en el cargo de Secretario Regional Ministerial de Justicia de la Región de Los Ríos, a don Alejandro Javier Alonso Reyes Catalán, RUN Nº 13.519.849-8.
+3.- Que por medio del oficio ordinario Nº 463, de 22 de julio de 2015, del Intendente Regional de la Región de Los Ríos, se autorizó una nueva terna de subrogación para el cargo señalado, por lo cual resulta necesario dejar sin efecto el decreto exento Nº 2.421, de 4 de noviembre de 2014, del Ministerio de Justicia.
+Decreto:
