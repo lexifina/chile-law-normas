@@ -1,1 +1,0 @@
-Segundo: Déjase sin efecto, a contar de la fecha de publicación en el Diario Oficial de este acto administrativo, la resolución exenta Nº 1.805, de 31 de agosto de 2011 , del Servicio Nacional de Pesca, actualmente Servicio Nacional de Pesca y Acuicultura.
