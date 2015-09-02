@@ -1,0 +1,2 @@
+Resolución exenta Nº 3, de 26 de agosto de 2015, de esta Dirección Zonal de Pesca y Acuicultura, autorízase la actividad de pesca recreativa de especies salmónidas en todos los cuerpos de agua continentales circunscritos a la comuna de Panguipulli, para el periodo comprendido entre los años 2015 y 2020, bajo las condiciones establecidas en la resolución extractada.
+El texto completo de la presente resolución se encuentra publicado en www.subpesca.cl.
