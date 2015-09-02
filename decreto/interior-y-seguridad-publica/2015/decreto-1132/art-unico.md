@@ -1,0 +1,1 @@
+Artículo único: Dese término, a contar del 2 de septiembre de 2015, al estado de excepción constitucional de catástrofe, por calamidad pública en la comuna de Tocopilla, declarado mediante Decreto Supremo Nº 1.034 de 2015, del Ministerio de Interior y Seguridad Pública.
