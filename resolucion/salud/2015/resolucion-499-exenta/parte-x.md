@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Comercial DACAF Ltda., para la comercialización en el país de los productos de tabaco de la marca Stanley, variantes Original, Virginia Blend, Natural, Vanilla, Cherry, Black Currant, Coffe, Peach, Chocolate, Strawberry, Blond y Mint, en su formato de bolsa de 40 gramos, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
