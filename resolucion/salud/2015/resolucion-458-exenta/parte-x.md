@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Noúmeno SpA, para la comercialización en el país de los productos de tabaco de la marca Tabaco Ritual, variantes Virginia Americano y Virginia Americano y Burley, en los formatos indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
