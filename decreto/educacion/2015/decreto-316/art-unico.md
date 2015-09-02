@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica al "Entorno del monumento histórico de la Iglesia Santiago Apóstol de Detif", ubicado en la isla Lemuy, comuna de Puqueldón, provincia de Chiloé, Región de Los Lagos. El área protegida del polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-1 de la Zona Típica, tiene una superficie aproximada total de 76,93 ha, como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
+.
