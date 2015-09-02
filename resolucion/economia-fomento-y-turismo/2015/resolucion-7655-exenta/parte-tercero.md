@@ -1,0 +1,1 @@
+Tercero: Para efectos del procedimiento de acreditación de origen del recurso merluza común y sus productos derivados, la presente resolución se aplicará de manera análoga, tanto en el período de veda, como en el período extractivo.
