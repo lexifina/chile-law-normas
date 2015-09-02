@@ -1,0 +1,1 @@
+Cuarto: Déjese sin efecto, a contar de la fecha de publicación en el Diario Oficial de este acto administrativo, la resolución exenta Nº2.866, de fecha 26 de agosto de 2014, del Servicio Nacional de Pesca y Acuicultura .
