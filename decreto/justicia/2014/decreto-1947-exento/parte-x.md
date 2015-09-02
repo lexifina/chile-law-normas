@@ -1,7 +1,0 @@
-1.- Desígnase, a contar de esta fecha, a la persona que se indica, como subrogante del/de la Subsecretario/a de Justicia, en caso de ausencia o impedimento del titular:
-1er Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a de la División de Reinserción Social, Planta, Directivo, Grado 3º de la EUS de la Secretaría y Administración General del Ministerio de Justicia.
-2do Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a de la División Jurídica, Planta, Directivo, Grado 3º de la EUS de la Secretaría y Administración General del Ministerio de Justicia.
-3er Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a del Departamento Administrativo, Planta, Directivo, Grado 4º de la EUS de la Secretaría y Administración General del Ministerio de Justicia.
-4to Subrogante: Quien sirva en calidad de titular, el cargo de Secretario/a Regional Ministerial de Justicia de la Región Metropolitana, Planta, Directivo, Grado 4º de la EUS de la Secretaría y Administración General del Ministerio de Justicia.
-Por razones impostergables de buen servicio, el orden de subrogación que se establece en este numeral, regirá a contar de la fecha del presente decreto, sin esperar su total tramitación.
-2.- Déjase sin efecto el decreto exento Nº 1.166, de 5 de junio de 2014, del Ministerio de Justicia , que establece Nuevo Orden de Subrogación para el Cargo de Subsecretaria/o de Justicia.
