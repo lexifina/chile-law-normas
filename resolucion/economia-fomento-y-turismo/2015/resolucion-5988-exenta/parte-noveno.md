@@ -1,0 +1,1 @@
+Noveno: Todos los agentes involucrados deberán cumplir con las formas y condiciones establecidas en el DS Nº 129 del año 2013 que "Establece Reglamento para la Entrega de Información de Pesca y Acuicultura y la Acreditación de Origen", como asimismo, con los artículos 63 y 64 de la Ley General de Pesca y Acuicultura.

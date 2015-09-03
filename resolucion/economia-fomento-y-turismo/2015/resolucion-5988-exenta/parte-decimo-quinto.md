@@ -1,0 +1,1 @@
+Décimo quinto: Las embarcaciones de transporte que se utilicen, deberán contar con posicionador satelital, de conformidad con lo establecido en los artículos 50 y 64 B de la Ley General de Pesca y Acuicultura, sin perjuicio de las demás exigencias establecidas en la Ley.
