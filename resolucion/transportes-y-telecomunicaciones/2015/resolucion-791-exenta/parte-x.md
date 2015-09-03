@@ -1,0 +1,10 @@
+1º Apruébase las condiciones y características de los Letreros Únicos de Recorrido (LUR), para todos los servicios de bus urbano que operan en las ciudades de Temuco - Padre las Casas, que se describen a continuación:
+a) Cantidad de LUR por servicio: Cada servicio debe contar con, al menos, un LUR por sentido de viaje, por cada bus que preste el servicio.
+b) Nomenclatura: Los distintos servicios se nombrarán con una codificación alfanumérica (ejemplo: 1A, 1B, 2A, 2B, etc.), en la que se utiliza el mismo número con que actualmente operan las distintas empresas que prestan servicio de transporte urbano en Temuco - Padre Las Casas (Líneas 1 al 10), y la letra corresponde a los distintos servicios que cada Línea realiza, identificándose cada una con letras consecutivas, partiendo con la letra "A". Dicha información debe encontrarse en el costado superior izquierdo del LUR.
+c) Destino: Cada LUR debe contar con el destino de viaje que se quiere destacar al usuario, en el costado superior derecho del mismo.
+d) Vía Principal: Cada LUR debe indicar cual es la vía principal por la que circula para llegar al destino antes citado; dicha información se ubica bajo el destino.
+e) Hitos Principales: En la sección inferior del LUR deben indicarse las calles o hitos principales del recorrido, en orden de llegada a los mismos en dirección Origen - Destino.
+f) Tipografía: Todo el contenido del LUR debe escribirse con tipografía fuente Myriad Pro Bold.
+g) Color y Características de Diseño: El color en el LUR, así como la división de los diferentes campos de información, tamaño de letra y otras consideraciones de diseño, se encuentra contenida en el documento adjunto denominado "Información en Buses", el que se entiende parte integrante de la presente resolución.
+h) Ubicación de LUR: El LUR deberá ubicarse en la parte frontal inferior izquierda del parabrisas del vehículo.
+2º Notifíquese la presente resolución a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de la Araucanía y a los representantes legales que cada una de las empresas que prestan servicios de transporte urbano en Temuco - Padre Las Casas.
