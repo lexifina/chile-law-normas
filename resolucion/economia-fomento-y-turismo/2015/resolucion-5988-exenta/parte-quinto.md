@@ -1,0 +1,1 @@
+Quinto: El Servicio actualizará la nómina de buzos mariscadores en el mes de enero de cada año, con el fin de mantener actualizados los registros y el total de 508 buzos mariscadores que efectivamente operen en la Región de Aysén del General Carlos Ibáñez del Campo.
