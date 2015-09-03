@@ -1,0 +1,1 @@
+Cuarto: En caso de no completarse la nómina total de 508 buzos mariscadores, podrán acceder aquellas inscripciones nuevas que cuenten con la categoría de buzo, aunque no acrediten operación en al menos uno de los últimos tres años sobre los recursos ya señalados.
