@@ -1,0 +1,4 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, entre las 09:00 y hasta las 14:00 horas, por Av. Central Cardenal Raúl Silva Henríquez y Av. La Marina, de la comuna de Pedro Aguirre Cerda, en los tramos y fechas durante el año 2015, que a continuación se indican:
+2.- Adóptense las medidas de seguridad y condicionantes establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+3.- El municipio solicitante deberá informar en forma oportuna y completa a todos los vecinos y personas que pudieren verse afectadas los tramos de cierre, desvíos, horarios y demás condiciones relevantes.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
