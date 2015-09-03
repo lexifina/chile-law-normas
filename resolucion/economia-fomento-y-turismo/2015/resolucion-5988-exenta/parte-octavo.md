@@ -1,0 +1,1 @@
+Octavo: Los agentes extractores y embarcaciones de transporte que operen en la zona contigua, deberán informar a la Oficina del Servicio en Melinka su salida de dicha zona una vez terminadas las operaciones sobre el recurso objetivo. En caso de realizar cambio de recurso objetivo estarán sujetos a la misma obligación.
