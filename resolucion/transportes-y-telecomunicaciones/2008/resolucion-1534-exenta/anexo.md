@@ -267,3 +267,11 @@ Maipú, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
+1419 Fono Emergencia La recepción de llamadas
+La Reina atendidas por personal
+de la Central de
+Operaciones de Emergencia
+de la Municipalidad de
+La Reina, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
