@@ -1,0 +1,1 @@
+Sexto: La caducidad o renuncia de la inscripción en el Registro Pesquero Artesanal de los buzos mariscadores habilitados será causal de eliminación o exclusión de la nómina de buzos mariscadores habilitados para operar en la zona contigua.
