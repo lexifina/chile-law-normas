@@ -1,0 +1,1 @@
+Décimo sexto: Las embarcaciones transportadoras provenientes de la zona contigua, deberán certificar sus desembarques en el Muelle Artesanal y/o Fiscal de Quellón, y deberán pesar sus recursos y/o productos en un sistema de pesaje habilitado por el Servicio en la explanada del Muelle Artesanal de Quellón.
