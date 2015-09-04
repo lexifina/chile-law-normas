@@ -1996,7 +1996,7 @@ ARTICULO 27º. La Red Vial Estructurante de Valparaíso está conformada por las
 Decláranse de utilidad pública los espacios destinados a las Ventanas Urbanas (plazas), de avenida Argentina y avenida Francia, Paseo Costanera y la vialidad interior, conformada por la prolongación de la calle Simón Bolívar hasta avenida Bicentenario, el Paseo Costanera y la avenida Bicentenario, graficados en el plano PSPB -01 y sus perfiles.
 Sólo para los efectos de determinar la escala de los equipamientos que enfrenten a las vías, y en conformidad a lo dispuesto por el Art. 2.1.36. de la OGU y C. se considerará que ellas tienen la categoría de vía troncal.
 CUADRO DE VIALIDAD ESTRUCTURANTE.
-a) Ciudad de V alparaíso.
+a) Ciudad de Va lparaíso.
 Sector Portales: - El ensanche de la vía 113, calle Numancia se ejecutará hacia su costado Sur Poniente.
 - En la vía 67, avenida Los Placeres, costado Nor-Oriente, se permitirá volados de 2 m como máximo.
 Nudo vehicular A: Cruce a desnivel en intersección de avenida España con calle Pellé. Este cruce se diseñará conforme a proyecto de ingeniería que sea aprobado en principio por la Dirección de Obras Municipales y en definitiva por los servicios competentes.
