@@ -1,0 +1,2 @@
+1º Desígnase, a contar del 2 de junio de 2015, el nombramiento del Sr. Juan Manuel Zolezzi Cid, RUT Nº 6.704.920-9, como miembro integrante ante el Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Consejo de Rectores de las Universidades Chilenas, de acuerdo a lo dispuesto en la letra d) del artículo 9º de la ley Nº 16.319 , por un periodo de tres años.
+2º La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
