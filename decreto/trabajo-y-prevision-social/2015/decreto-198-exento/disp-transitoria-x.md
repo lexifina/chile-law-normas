@@ -1,0 +1,2 @@
+Artículo transitorio: Una vez publicado el presente Reglamento, los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, se mantendrán en sus funciones por el tiempo que reste de su período.
+La Asociación de Funcionarios deberá designar los representantes, titular y suplente, desde la fecha de publicación del presente Reglamento, conforme lo señala el inciso tercero del artículo 18 del Reglamento General.
