@@ -2,3 +2,4 @@ Artículo 12.- Antejardines. Los antejardines mínimos serán de 3,00 m. para la
 Se considerará situación consolidada a la existente en cada costado en a lo menos el 60% de las construcciones.
 En los sitios de esquina afectados por antejardines en dos de sus lados se podrá reducir las exigencias que lo afecten hasta en un 25% en la calle o pasaje de menor importancia vial.
 En la zona Z-3, en el área correspondiente a la Población Lautaro, y en la zona Z-2.A, se elimina la exigencia de antejardín para las edificaciones con uso de suelo de equipamiento de las clases social y deporte.
+En las zonas Z-7 y Z-8, no serán exigibles los antejardines para las edificaciones que enfrentan Av. Las Industrias con uso de suelo de equipamiento.
