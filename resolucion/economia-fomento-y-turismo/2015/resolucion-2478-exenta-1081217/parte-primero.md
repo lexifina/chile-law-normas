@@ -1,0 +1,2 @@
+Artículo primero: Las entidades cooperativas podrán llevar a cabo sus Juntas Generales de Socios por medios remotos, cumpliendo al efecto el procedimiento descrito en la presente resolución.
+Para estos efectos se entenderá por medios remotos todos aquellos dispositivos tecnológicos que permitan efectuar transmisión de datos e información a través de computadores, líneas telefónicas, enlaces delicados, microondas y similares.

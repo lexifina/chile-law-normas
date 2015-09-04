@@ -1,0 +1,1 @@
+Artículo séptimo: Será obligación y responsabilidad del Consejo de Administración y Gerente de la entidad asegurar la igualdad de condiciones para todos los socios en lo que respecta al acceso de los sistemas que se implementarán para llevar a cabo de manera efectiva la modalidad de Junta General descrita en la presente resolución.
