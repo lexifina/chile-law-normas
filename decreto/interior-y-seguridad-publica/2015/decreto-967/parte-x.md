@@ -1,0 +1,1 @@
+Acéptase, a contar del 14 de julio de 2015, la renuncia a su cargo de Intendente, grado 1Aº E.U.R. del Escalafón del Servicio de Gobierno Interior, presentada por don Mitchell Cartes Tamayo (13.084.854-0).
