@@ -1,0 +1,2 @@
+Artículo cuarto: Para efectos de lo dispuesto en la letra b) del artículo tercero, la cooperativa deberá disponer de un sistema alternativo de registro de los socios que participaron de una determinada Junta General, para efectos de contabilizar el resultado que cada una de las materias sometidas a consideración de la asamblea obtuvo.
+Será obligación del Consejo de Administración o del órgano interno que la cooperativa designe en el estatuto social, certificar el número de socios que efectivamente participaron con derecho a voz y voto en la citada instancia.
