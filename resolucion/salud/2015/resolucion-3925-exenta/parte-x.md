@@ -1,0 +1,3 @@
+1.- Apruébase, a partir desde esta fecha, Arsenal Farmacológico Básico para los establecimientos de Atención primaria, 215-2016, ubicados en el Territorio de competencia del Servicio de Salud Talcahuano, Copia del cual se adjunta y se entiende formando parte de la presente resolución.
+2.- Déjase sin efecto la resolución exenta Nº 1.822 de 05.04.2012 que aprobara texto Del Arsenal Farmacológico para los Centros de Salud y Centros de Salud Familiar, todos ellos ubicados en la Jurisdicción del Servicio de Salud Talcahuano.
+2.- Transcríbase copias al Ministerio de Salud, Secretaría Ministerial de Salud Región del Biobío, Superintendencia de Salud y Servicio de Salud Talcahuano.
