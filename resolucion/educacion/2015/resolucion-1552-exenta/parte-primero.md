@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia al Consejo Nacional del Libro y la Lectura, en su cargo de Consejero, de Carlos Ossa Budge, cédula de identidad Nº 4.778.220-1, en su calidad de representante de la asociación nacional más representativa de los editores y distribuidores y libreros, vinculado a la comercialización, haciéndose efectiva a contar del día 9 de junio de 2015.
