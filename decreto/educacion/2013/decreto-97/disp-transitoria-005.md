@@ -1,1 +1,7 @@
-Articulo Quinto Transitorio.- Derogado.
+Quinto: Para los efectos del otorgamiento en el proceso de asignación 2015 de la Beca Nuevo Milenio, antes del 31 de marzo de 2015, el Ministerio de Educación podrá, mediante resolución fundada, eximir durante el año 2015 de la exigencia de la acreditación institucional señalada, a aquellas instituciones que, durante el año 2014, posean una tasa de retención de primer año superior a un 50% y que se encuentren en alguna de las siguientes situaciones:
+i. Que antes del 31 de diciembre de 2014 hayan ingresado el informe de autoevaluación institucional a la Comisión Nacional de Acreditación.
+ii. Que se trate de centros de formación técnica que se encuentren sujetos al sistema de supervisión por parte del Ministerio de Educación.
+No podrán acogerse a la exención descrita en los incisos anteriores aquellas instituciones que hayan ingresado el informe de autoevaluación institucional a la Comisión Nacional de Acreditación dentro de los veinticuatro meses anteriores a la publicación de la ley de presupuestos, y que con posterioridad:
+a) Hayan retirado dicho informe sin mediar un requerimiento de la citada Comisión en tal sentido, o
+b) Su acreditación haya sido rechazada con posterioridad al 30 de junio de 2014.
+iii. Que se trate de centros de formación técnica o institutos profesionales que se encuentren sujetos al sistema de licenciamiento. Adicionalmente en el caso de las instituciones que se encuentren sujetas al sistema de licenciamiento ante el Consejo Nacional de Educación, se requerirá un informe favorable de dicho organismo.
