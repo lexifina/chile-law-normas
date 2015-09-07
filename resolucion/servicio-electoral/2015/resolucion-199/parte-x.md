@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Igualdad del Sur".
+2.- Requiérase a don Sergio Carmona Barrales, Notario Público Titular de la Trigésima Sexta Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución de la entidad denominada "Igualdad del Sur", en formación, otorgada en esa Notaría con fecha 9 de enero de 2015.
