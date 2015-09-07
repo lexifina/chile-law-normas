@@ -1,0 +1,1 @@
+Por resolución exenta Nº 429, de 12 de agosto de 2015, se aprueba nuevo texto de "Norma de Participación Ciudadana del Instituto de Previsión Social" y se deja sin efecto las resoluciones exentas Nos 704, de 2014 y 228, de 2015, sobre esta misma materia.
