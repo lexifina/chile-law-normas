@@ -1,0 +1,1 @@
+Por resolución exenta Nº 460, de 27 de agosto de 2015, se aprueba Convenio de Colaboración y Término y Celebración de un Nuevo Contrato de Comodato, suscritos entre este Instituto de Previsión Social y la Ilustre Municipalidad de Curicó, por el Inmueble ubicado en Estado Nº 470, de la comuna y ciudad de Curicó, de propiedad del Instituto de Previsión Social.
