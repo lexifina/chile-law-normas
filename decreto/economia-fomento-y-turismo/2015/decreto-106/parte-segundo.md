@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia que esta designación corresponde a la segunda renovación del nombramiento que se dispuso mediante el decreto supremo Nº 205, de 27 de julio de 2009, de esta procedencia.
