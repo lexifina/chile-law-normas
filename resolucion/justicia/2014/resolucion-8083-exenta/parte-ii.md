@@ -1,0 +1,1 @@
+II.- Déjase sin efecto la resolución exenta Nº 10.655, de fecha 29 de diciembre de 2009, de la Dirección Nacional del Servicio Médico Legal , "Aprueba Guía Normativa Técnica Pericial de Salud Mental en las Áreas de Psiquiatría y Psicología Médico Legal", así como toda otra norma que resulte incompatible o contradictoria con lo dispuesto en el presente acto administrativo.
