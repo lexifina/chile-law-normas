@@ -1,0 +1,6 @@
+Modifícanse las concesiones de Servicio Intermedio de Telecomunicaciones, cuya titular es la empresa Transam Comunicaciones S.A., RUT. Nº96.652.650-5, con domicilio en Avenida Costanera Sur Nº2760, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar la ubicación de nueve (9) estaciones base, autorizadas mediante decreto exento Nº 511 de 2013, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+.
+2. Los plazos y demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto exento Nº 511 de 2013, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
