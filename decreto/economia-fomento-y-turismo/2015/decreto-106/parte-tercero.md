@@ -1,0 +1,1 @@
+Artículo tercero: Se establece, por razones de buen servicio, que don Maximiliano Diego Santa Cruz Scantlebury deberá asumir sus funciones a contar del 14 de octubre de 2015, sin esperar la total tramitación del presente decreto.
