@@ -1,0 +1,2 @@
+1. Modifíquese la resolución exenta Nº 626, de 2015 , en el sentido de reemplazar al sujeto pasivo don Juan Pablo Gramsch Labra, a esa fecha jefe de la División de Política Habitacional, por don José Luis Sepúlveda Soza, actual titular de dicha División.
+2. Compleméntese la resolución exenta Nº 626, de fecha 29 de enero, y la resolución exenta Nº 3.130, de 7 de mayo , ambas de 2015, de Vivienda y Urbanismo, en el sentido de incorporar en calidad de sujetos pasivos de la Ley Nº 20.730 a los siguientes funcionarios, en razón del cargo que en cada caso se indica:
