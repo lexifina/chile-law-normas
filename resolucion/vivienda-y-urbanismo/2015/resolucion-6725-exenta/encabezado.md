@@ -1,0 +1,8 @@
+LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS Nº 1, (V. y U.), DE 2011, PARA LOS DAMNIFICADOS DE LA CATÁSTROFE DERIVADA DEL SISTEMA FRONTAL DEL MES DE AGOSTO DE 2015 QUE AFECTÓ A LA COMUNA DE TOCOPILLA DE LA REGIÓN DE ANTOFAGASTA, FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO
+Santiago, 3 de septiembre de 2015.- Hoy se resolvió lo que sigue:
+Núm. 6.725 exenta.
+Visto:
+El DS Nº 104, de Interior, de 1977, que fija el texto refundido, coordinado y sistematizado del Título I de la Ley 16.282; el DS Nº 1 (V. y U.), de 2011, que regula el Sistema Integrado de Subsidio Habitacional; el DS Nº 1.035, de fecha 9 de agosto de 2015, del Ministerio del Interior y Seguridad Pública, publicado en el Diario Oficial del 10 de agosto de 2015, que señala como zona afectada por catástrofe derivada de sistema frontal de mal tiempo a la comuna de Tocopilla en la Región de Antofagasta y dispone medidas que indica; la resolución exenta Nº 110, de fecha 8 de enero de 2015, y
+Considerando:
+Que a causa de un sistema frontal de mal tiempo que afectó a la zona centro norte del país, y de manera intensificada a la comuna de Tocopilla de la Región de Antofagasta durante el mes de agosto de 2015, una gran cantidad de personas resultó damnificada debido a los daños de consideración en las viviendas que ocupaban, las que se encuentran actualmente en estado inhabitable, sin posibilidad de ser recuperadas, por lo que es de suma urgencia para este Ministerio implementar medidas para la atención habitacional de dichas familias, dicto la siguiente
+Resolución:
