@@ -156,9 +156,8 @@ y de los municipios, destinados a cumplir
 funciones de seguridad ciudadana, debidamente
 identificados como tales;
 f) Vehículos de transporte remunerado de escolares;
-g) Vehículos acondicionados para personas
-discapacitadas a que se refiere el artículo 60
-de la ley Nº 17.238;
+g) Vehículos importados de conformidad con el
+artículo 48 de la ley Nº 20.422.
 h) Vehículos que circulen por Av. Santa Rosa
 y calle San Francisco, entre Av. Libertador
 Bernardo O' Higgins (Alameda) y calle Placer,
@@ -169,6 +168,27 @@ Alameda - A.Vespucio" y por el concesionario
 de dicha obra para labores de mantención de las
 vías señaladas; siempre que éstos se encuentren
 debidamente identificados como tales.
+i) Vehículos que con ocasión de programas,
+estudios o actividades que se realicen en todo
+o parte de dichas vías o que se relacionen
+directamente con el uso de aquellas, deban
+necesariamente circular por las mismas.
+Tratándose de las letras g) e i)
+precedentes, el interesado deberá obtener
+autorización previa de la Secretaría Regional
+Ministerial Metropolitana de Transportes y
+Telecomunicaciones, la que se otorgará
+mediante resolución, siempre que se acredite,
+con la documentación respectiva, que el o
+los vehículos presentados se comprenden en
+alguna de las situaciones allí descritas. En
+dicha resolución deberán establecerse en forma
+determinada los vehículos que se autoricen,
+el plazo, horario, tramos y demás condiciones
+de circulación vial que se estimen
+necesarias. El documento en que conste
+dicha autorización o su copia autorizada,
+deberá portarse siempre en el vehículo.
 Los vehículos no contemplados en las letras
 precedentes y que deban necesariamente utilizar estas
 vías exclusivas con el único objetivo de ingresar o
