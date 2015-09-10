@@ -131,7 +131,8 @@ Atacama.
 de Atacama todo tipo de opera-
 ciones aduaneras.
 8. Puerto de Permanente Paso de personas y
-Mejillones todo tipo de
+Mejillones todo tipo de opera-
+ciones aduaneras.
 9.Aeropuerto Permanente Paso de personas y
 Internacional todo tipo de opera-
 Cerro Moreno ciones aduaneras.
@@ -150,7 +151,8 @@ controladas en punto
 San Pedro de Atacama.
 13.Laguna Sico Permanente Paso de personas y
 23º52'17''S operaciones de
-67º16'11''W importación de
+67º16'11''W importación y
+exportación de
 energía eléctrica.
 14.Paso Socompa Permanente Paso de personas y
 24º27'S todo tipo de opera-
@@ -167,10 +169,11 @@ Paso Jama Norte y tránsito de graneles
 Paso Jama Sur importación, exportación
 23º13'S y tránsito de graneles
 67º03'W líquidos y gaseosos
-18. Terminal marítimo
+18. Terminal
+marítimo
 GNL Mejillones Permanente Paso de tripulantes,
-23°03' S, 70°22' W importación y
-exportación de
+23°03' S, importación y
+70°22' W exportación de
 graneles líquidos y
 gaseosos, transporte,
 rancho de naves y
@@ -364,12 +367,12 @@ Base Aeronaval todo tipo de opera-
 Viña del Mar ciones aduaneras.
 8.Terminal marítimo Permanente Paso de
 GNL Quintero tripulantes,
-importación y
-exportación de
+32º, 46'S importación y
+71º, 30'W exportación de
 graneles
 líquidos y
 gaseosos
-32º, 46'S 71º, 30'W y rancho de
+y rancho de
 naves.
 H. SUJETOS A LA JURISDICCION DE LA ADUANA DE LOS ANDES:
 Punto Habilitado Habilitación Operaciones aduaneras
@@ -774,7 +777,7 @@ de operaciones
 27. Paso Daniel Permanente Paso de personas
 Posesión y operaciones de
 52°13' S importación de
-68°57' W graneles gaseosos D.O. 28.08.2003
+68°57' W graneles gaseosos
 y líquidos.
 28. Paso Daniel Permanente Paso de personas
 Frontera y operaciones
