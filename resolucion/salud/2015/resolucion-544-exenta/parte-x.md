@@ -1,0 +1,3 @@
+1º Modifícase el número 1.3.2.1 de la resolución exenta Nº 473, de 4 de agosto de 2008, del Ministerio de Salud , eliminándose la frase "por cada traslado efectuado en el mes anterior".
+2º Déjase establecido que en todo lo no modificado a través de la presente resolución, se mantiene plenamente vigente la resolución exenta Nº 473, de 4 de agosto de 2008, del Ministerio de Salud, con sus actualizaciones correspondientes.
+3º Publíquese la presente resolución en la página web del Ministerio de Salud (www.minsal.cl) para su adecuado conocimiento y difusión, sin perjuicio de la publicación correspondiente en el Diario Oficial.
