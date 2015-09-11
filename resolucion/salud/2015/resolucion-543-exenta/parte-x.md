@@ -1,0 +1,6 @@
+1º Desígnase como encargado, de comunicación y coordinación del Ministerio de Salud con la Unidad de Análisis Financiero, en el marco de la ley 20.818, al Jefe de la División de Administración y Finanzas, pudiendo requerir el apoyo en el desempeño de las funciones involucradas en su designación, directamente al Departamento de Control de Gestión Ministerial.
+2º Establécese que si ante cualquier circunstancia el Jefe de la División de Administración y Finanzas, faltase o se viera impedido de ejercer las funciones de coordinación que le han sido asignadas por este acto, actuará como suplente el funcionario que le siga en el orden de subrogancia establecido.
+3º Procédase a la inscripción del Ministerio de Salud, en el Registro de Entidades Supervisadas de la Unidad de Análisis Financiero, en cumplimiento con el oficio circular Nº 20, de 15 de mayo de 2015, del Ministerio de Hacienda.
+4º Establécese que las demás definiciones de funcionamiento y/o procedimientos que amerite el presente nombramiento serán establecidas a través de actos administrativos posteriores a la presente designación.
+5º Publíquese la presente resolución en la página web del Ministerio de Salud (www.minsal.cl).
+6º Remítase una copia de la presente resolución al Ministerio de Hacienda, a la Unidad de Análisis Financiero y al Consejo de Auditoría Interna General de Gobierno.
