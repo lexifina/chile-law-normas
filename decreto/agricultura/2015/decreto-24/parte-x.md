@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y ampliamente difundido con fecha 2 de diciembre de 2014, por el Consejo de Alta Dirección Pública, para proveer el cargo titular de Secretario/a Ejecutivo/a de la Comisión Nacional de Riego, grado 2º de la Escala Única de Sueldos de la planta directiva de dicha institución, que corresponde al Primer Nivel Jerárquico.
