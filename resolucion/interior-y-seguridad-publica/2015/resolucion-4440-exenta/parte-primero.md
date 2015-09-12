@@ -1,0 +1,3 @@
+Artículo primero: Modifíquese, la resolución exenta Nº 1.339 de 2 de marzo del año 2015 , que aprueba el Programa de Promoción y Asistencia Social para inmigrantes en situación de vulnerabilidad del presente año, en el sentido que a continuación se indica:
+- El monto de recursos destinados para la ejecución del presente Programa será de $158.000.000.
+- En cuanto al ámbito de competencia, podrán en forma excepcional y previa autorización del Das, realizar las instituciones públicas que actúan como Agencias Implementadoras del Programa, atenciones a favor de inmigrantes vulnerables que residan fuera de los límites territoriales que determinan su competencia, previa derivación que realiza para tal efecto la Mesa Técnica de Evaluación correspondiente.
