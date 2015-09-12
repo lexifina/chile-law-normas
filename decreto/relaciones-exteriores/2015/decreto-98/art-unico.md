@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco de la Alianza del Pacífico entre la República de Chile, la República de Colombia, los Estados Unidos Mexicanos y la República del Perú, suscrito en Paranal, Antofagasta, República de Chile, el 6 de junio de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
