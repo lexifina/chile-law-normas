@@ -1,0 +1,6 @@
+# Resolución 2335 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 2.051 EXENTA, de 10 DE AGOSTO DE 2015 QUE DISPONE LA ASIGNACION DE RECURSOS PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO I y II, MEJORAMIENTO DE LA VIVIENDA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA CITÉS Y VIVIENDAS ANTIGUAS CON CARACTERÍSTICAS DE CITÉS DE LAS COMUNAS DE ESTACIÓN CENTRAL, QUINTA NORMAL, INDEPENDENCIA, RECOLETA, SANTIAGO, ÑUÑOA, PROVIDENCIA, SAN JOAQUÍN, SAN MIGUEL, PEDRO AGUIRRE CERDA Y RENCA, Y FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y CRITERIOS DE FOCALIZACIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1081518&idVersion=2015-09-14>
+- Date: 2015-09-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de septiembre de 2015 (2015-09-14); publicada en el Diario Oficial el 14 de septiembre de 2015, promulgada el 8 de septiembre de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
