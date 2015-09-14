@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 30 de septiembre de 2015, la renuncia presentada por don Enrique Ignacio Marshall Rivera, Cédula Nacional de Identidad Nº 5.818.543-4, al cargo de Consejero, del Consejo del Banco Central de Chile.
