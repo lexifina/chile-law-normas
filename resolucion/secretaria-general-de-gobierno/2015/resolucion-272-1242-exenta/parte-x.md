@@ -1,0 +1,7 @@
+1.- Modifíquese el numeral 14 del documento Bases Administrativas del "Fondo de Fortalecimiento de Organizaciones de Interés Público, año 2015", estableciendo como fecha de término de ejecución de proyectos el día lunes 30 de noviembre de 2015.
+2.- Modifíquese el anexo Nº 3 del documento Bases Administrativas del "Fondo de Fortalecimiento de Organizaciones de Interés Público, año 2015", estableciendo las siguientes fechas de término:
+- Punto Nº 1, "Generalidades", las actividades y gastos asociados al proyecto, deberán culminar como máximo el 30 de noviembre de 2015.
+- Punto Nº 2 "De las rendiciones", la fecha máxima para presentar el informe de rendición será el 23 de diciembre de 2015, salvo los casos en que se hayan acogido las solicitudes de prórroga a las actividades.
+- Punto Nº 4, "Prórroga para ejecución de actividades y reestructuración del presupuesto", el plazo para presentar solicitudes de prórroga o reestructuración, vencerá el día 30 de noviembre de 2015. Asimismo, las actividades prorrogadas podrán ejecutarse como fecha tope, hasta el 31 de diciembre de 2015, según la solicitud de recalendarización acogida.
+3.- Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimare procedentes.
+Las bases administrativas y anexos que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodefortalecimiento.gob.cl.
