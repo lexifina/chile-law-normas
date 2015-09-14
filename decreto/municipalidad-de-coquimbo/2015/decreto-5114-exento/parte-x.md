@@ -1,0 +1,4 @@
+1º Dispóngase, la postergación de permisos de subdivisión, Loteos o Urbanización Predial y de Construcciones por un plazo de tres meses, sobre áreas ubicadas en Herradura Oriente y pueblo La Herradura, ambas en la Comuna de Coquimbo, las cuales están contenidas en los siguientes polígonos descritos a continuación y graficadas en planos esquemáticos. :
+.
+2º La postergación de permisos establecidos en esta resolución, no afectará a los anteproyectos y/o proyectos aprobados con anterioridad a esta postergación, siempre que ellos estén conforme a lo establecido en el Plan Regulador de Coquimbo vigente, en la Ley General de Urbanismo y Construcción, su Ordenanza General y sus modificaciones.
+3º Publíquese la presente resolución en el Diario Oficial y en el diario de mayor circulación regional, por una sola vez.
