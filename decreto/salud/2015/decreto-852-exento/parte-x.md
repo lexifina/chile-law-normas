@@ -1,0 +1,1 @@
+Modifícase el decreto exento Nº 118, de 20 de mayo de 2015 , de este Ministerio, publicado en el Diario Oficial el 8 de junio del presente año, reemplazando el número 158 atribuido a la Norma Técnica sobre "Requisitos para la Aplicación del Sistema de Análisis de Peligros y Puntos Críticos de Control (HAACP) en Establecimientos de Alimentos" por el número 174.
