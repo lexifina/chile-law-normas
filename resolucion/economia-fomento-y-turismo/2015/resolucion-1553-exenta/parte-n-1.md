@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo adoptado por el CAF en Sesión Nº 13/2015, celebrada con fecha 10 de julio de 2015, que introdujo modificaciones al Programa denominado "Programa de Apoyo a la Inversión Productiva para la Reactivación -IPRO-".
