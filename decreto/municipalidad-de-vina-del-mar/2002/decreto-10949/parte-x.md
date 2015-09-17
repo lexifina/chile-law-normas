@@ -2961,7 +2961,7 @@ b. Colectora, existentes, proyectadas y con ensanches.
 c. Servicio, existentes.
 Se declaran de utilidad pública los ensanches de las vías existentes y las fajas de vías proyectadas, las que en ambos casos se identifican en el listado de la Vialidad Estructurante de la comuna y en el Plano PR-VM-03A.
 En la faja de terreno comprendida entre la Playa de Mar y los fondos de los predios que deslindan al Oriente de la vialidad que se emplaza en el borde costero, entre el límite comunal Sur-Poniente (Punto 21) y el límite comunal Nor-Poniente (Punto 1), no se permitirá ningún tipo de aviso o propaganda, ya sea esto en la vía misma, en terreno público o particular, salvo propaganda en locales comerciales que enfrenten la vialidad del Borde Costero.
-La Vialidad Estructurante del área urbana de Viña del Mar es la conformada por las vías que se identifican en el Listado de Vialidad Estructurante que se incluye a continuación y que se encuentran graficadas en el Plano PR-VM-03A Vialidad Estructurante:
+La Vialidad Estructurante del área urbana de Viña del M ar es la c onformada por las vías que se identifican en el Listado de Vialidad Estructurante que se incluye a continuación y que se encuentran graficadas en el Plano PR-VM-03A Vialidad Estructurante:
 .
 .
 .
