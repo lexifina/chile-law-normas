@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.837 de 18 de junio de 2010, de esta Subsecretaría, autorízase a FOODCORP S.A. para ampliar actividades pesqueras extractivas con la nave "Chivilingo I", en el área marítima comprendida entre la V a VII y IX a X Regiones, por fuera de las 60 millas marinas, con arrastre de media agua, sobre el recurso hidrobiológico Calamar.
