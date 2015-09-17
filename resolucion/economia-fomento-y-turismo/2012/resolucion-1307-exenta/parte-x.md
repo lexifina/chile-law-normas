@@ -1,1 +1,0 @@
-Por resolución exenta N°1.307, de 15 de mayo de 2012, de esta Subsecretaría, autorízase a FOODCORP S.A. para ampliar actividades pesqueras extractivas con la nave "Marpro I", en el área comprendida desde la III a X Regiones, por fuera del área de reserva artesanal, con cerco, sobre el recurso hidrobiológico Calamar.
