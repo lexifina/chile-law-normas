@@ -1,0 +1,1 @@
+1º.- Acéptase, a contar del 9 de julio de 2015, la renuncia voluntaria presentada por el Sr. Mauro Elias Tamayo Rozas, C.I. Nº 14.612.628-6, al cargo de Director Nacional del Servicio Nacional de la Discapacidad, grado 1Cº de la Escala Única de Sueldos.
