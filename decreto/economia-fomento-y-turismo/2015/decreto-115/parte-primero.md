@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrase, a contar de esta fecha, a don Víctor Rojas Aguirre, abogado, cédula nacional de identidad Nº 6.391.292-1, en el cargo de Ministro del Tribunal de Propiedad Industrial, quien durará en su cargo por el plazo de 3 años conforme a lo dispuesto en el inciso final del artículo 17 bis F.
