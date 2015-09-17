@@ -1,0 +1,4 @@
+I. Postérgase por el plazo de tres meses el otorgamiento permisos de edificación, urbanización, loteo y subdivisión en el sector de la Cuenca Sur del Estero de Reñaca, en el perímetro comprendido entre el Estero de Reñaca por el norte; Avda. Gómez Carreño y Avda. Alejandro Navarrete por el sur y sur poniente; Jardín del Mar por el poniente; y Glorias Navales y Expresos Viña por el oriente, según polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-1, graficado en "Plano Área Estudio - Cuenca Estero de Reñaca Sector Sur", elaborado por Asesoría Urbana y que se entenderá formar parte integrante del presente decreto.
+II. Transcríbase a la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso.
+III. Notifíquese al Director de Obras Municipales y al Asesor Urbanista.
+IV. Publíquese en el Diario Oficial.
