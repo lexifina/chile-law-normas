@@ -1,0 +1,1 @@
+Artículo segundo: Designase como Jefe de la Defensa Nacional en la zona cubierta por el artículo primero del presente decreto supremo al General de Brigada del Ejército señor Schafick Nazal Lázaro, cédula nacional de identidad número 8.880.056-7.
