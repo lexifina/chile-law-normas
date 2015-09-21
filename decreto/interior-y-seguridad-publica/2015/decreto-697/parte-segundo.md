@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado, se mantiene íntegramente vigente el decreto supremo Nº 156, de 2002, del Ministerio del Interior, que Aprueba Plan Nacional de Protección Civil, y Deroga decreto Nº 155, de 1977, que Aprobó el Plan Nacional de Emergencia.
