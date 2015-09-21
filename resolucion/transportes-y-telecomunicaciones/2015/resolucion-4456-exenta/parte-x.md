@@ -1,0 +1,4 @@
+1.- Modifícase el numeral 2.- del resuelvo de la resolución exenta Nº462, de 23 de febrero de 2007 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de agregar la siguiente letra e):
+"e) Vehículos utilizados para labores de mantención y conservación de paraderos por la empresa concesionaria, en cumplimiento del contrato de concesión "Estaciones de Transbordo para Transantiago", debidamente identificados por la misma para tal función, los que podrán circular, para el solo efecto de realizar las labores antes referidas, por pistas de uso exclusivo de la Av. Libertador Bernardo O'Higgins (Alameda), en ambos sentidos, y por las pistas de uso exclusivo de las siguientes vías, en los tramos y, según sentido de tránsito indicado en el presente cuadro:
+.
+2.- La presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
