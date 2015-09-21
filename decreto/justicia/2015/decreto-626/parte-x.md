@@ -1,0 +1,1 @@
+Exclúyase a don José Manuel Edwards Edwards, RUN Nº 4.774.114-9, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.071, de 1983, del Ministerio de Justicia. Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
