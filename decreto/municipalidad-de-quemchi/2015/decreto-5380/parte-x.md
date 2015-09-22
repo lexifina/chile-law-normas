@@ -1,0 +1,1 @@
+Déjese sin efecto el cargo de Director de Administración y Finanzas, grado 8 Planta Directivo creado mediante decreto Nº 2.957, de fecha 22 de mayo de 2014 , publicado en el Diario Oficial, con fecha 31 de mayo de 2014, por los argumentos expuestos en los considerandos del presente decreto.
