@@ -1,0 +1,8 @@
+NOMBRA FISCAL REGIONAL DE LA II REGIÓN DE ANTOFAGASTA
+Núm. TR 2/2015.- Santiago, 24 de agosto de 2015.
+Considerando:
+1º Que por Acuerdo del Pleno Nº 86 de la I. Corte de Apelaciones de Antofagasta, adoptado el 2 de julio de 2015, se acordó llamar a concurso público de antecedentes para la integración de la terna destinada a proveer el cargo de Fiscal Regional de la II Región de Antofagasta, teniendo presente que el mismo se encontrará vacante desde el día 11 de octubre de 2015, fecha a partir de la cual cesará el actual titular del cargo, don Cristián Fernando Aguilar Aranela.
+2º Que mediante oficio Nº2.112-2015 de 17 de agosto de 2015, suscrito por la Presidente de la I. Corte de Apelaciones de Valdivia, Ministra Sra. Myriam Urbina Perán y por su Secretaria, doña Elena Pérez Castro, fue remitida a este Fiscal Nacional la correspondiente terna, junto al expediente sobre concurso público abierto, terna en la que se incluyen los abogados Sr. Alberto Ayala Gutiérrez, Sra. Ana María Escobar González y Sr. Hugo Javier León Saavedra.
+3º Que conforme a lo previsto en el artículo 86 de la Constitución Política de la República, y 29 de la ley Nº19.640, los fiscales regionales serán nombrados por el Fiscal Nacional, a propuesta en terna de la Corte de Apelaciones respectiva.
+4º Que con el mérito de los antecedentes de los abogados incluidos en la terna formada por la I. Corte de Apelaciones de Antofagasta, este Fiscal Nacional optará por designar como Fiscal Regional de la II Región de Antofagasta a don Alberto Ayala Gutiérrez, y Vistos, lo dispuesto en los artículos 86 y 87 de la Constitución Política de la República y en los artículos 29, 30, 71 y 74 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público;
+Resuelvo:
