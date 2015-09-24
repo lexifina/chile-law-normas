@@ -1,0 +1,10 @@
+FIJA ORDEN DE SUBROGANCIA PARA EL CARGO DE DIRECTOR EJECUTIVO DE LA COMISIÓN NACIONAL DE INVESTIGACIÓN CIENTÍFICA Y TECNOLÓGICA (CONICYT)
+Núm. 1.003 exento.- Santiago, 7 de septiembre de 2015.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10, de la Constitución Política de la República; el DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el decreto ley Nº 116, de 1973, que declara en Reorganización a la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt); en el decreto ley Nº 668, de 1974, que Dicta Normas de Funcionamiento para la Comisión Nacional de Investigación Científica y Tecnológica; en el decreto supremo Nº 491, de 1971, por el que se modifica el Estatuto Orgánico de la Comisión Nacional de Investigación Científica y Tecnológica; en el decreto supremo Nº 326, de 2014, que Declara Finalizado el Receso del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica, todos del Ministerio de Educación; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto Nº 97, de 2015, del Ministerio de Educación; y, en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que, Conicyt en su función de asesorar a la señora Presidenta de la República, debe desarrollar, promover y fomentar la ciencia y tecnología en Chile.
+Que, mediante decreto supremo Nº 326, de 2014, se puso término al receso del Consejo de la mencionada Comisión.
+Que, por decreto Nº 97, de 2015, del Ministerio de Educación, se nombró a don Christian Humberto Nicolai Orellana como Director Ejecutivo de la Comisión Nacional de Investigación Científica y Tecnológica.
+Que, dada la necesidad que en caso de ausencia o impedimento temporal de éste, se establezca el orden de subrogancia de aquellos funcionarios que lo reemplazarán en el desempeño de sus labores, de modo tal que exista una óptima coordinación en esta Comisión Nacional, de acuerdo a sus políticas institucionales.
+Decreto:
