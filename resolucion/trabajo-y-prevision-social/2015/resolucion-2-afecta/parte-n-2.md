@@ -1,0 +1,1 @@
+2. Llámase a licitación pública "TRABAJO DE CAMPO, PROCESO DE SUPERVISIÓN, VALIDACIÓN, CODIFICACIÓN Y ENTREGA DE RESULTADOS DE LA VI RONDA DE LA ENCUESTA DE PROTECCIÓN SOCIAL", de conformidad con las Bases Administrativas, Técnicas y Económicas y Anexos precedentemente aprobados.
