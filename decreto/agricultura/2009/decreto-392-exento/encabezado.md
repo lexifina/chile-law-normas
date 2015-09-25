@@ -1,8 +1,0 @@
-AUTORIZA CIRCULACIÓN EN DÍAS Y HORAS INHÁBILES DE VEHÍCULOS QUE INDICA DE PROPIEDAD DEL INSTITUTO DE DESARROLLO AGROPECUARIO AÑO 2009
-Santiago, 13 de julio de 2009.- Hoy se decretó lo que sigue:
-Núm. 392 exento.- Visto: el oficio Nº 438 de 2009, del Instituto de Desarrollo Agropecuario; el decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la ley 18.910; el DFL Nº 294 de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura; el decreto ley Nº 799 de 1974; la resolución Nº 1.600 de 2008, de la Contraloría General de la Republica, los documentos adjuntos, y
-Considerando:
-Que las Direcciones Regionales del Instituto de Desarrollo Agropecuario requieren que sus Directores Regionales se desplacen a distintos lugares de su jurisdicción para participar regularmente en reuniones, jornadas de capacitación o giras, para realizar actividades con campesinos, autoridades ministeriales, regionales o municipales. Estos eventos se efectúan frecuentemente en lugares apartados en días sábados en la tarde, domingos y festivos, en horarios fuera de la jornada de trabajo.
-Que para el eficiente cumplimiento de dichas labores es imprescindible que los vehículos del Instituto de Desarrollo Agropecuario de las Direcciones Regionales puedan circular sin restricción en los días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo.
-Que se ha hecho necesario sustituir los vehículos de los Directores Regionales del Instituto de Desarrollo Agropecuario, autorizados por el decreto exento Nº 200 de 2006 y por el decreto exento Nº 453 de 2008, ambos del Ministerio de Agricultura,
-Decreto:
