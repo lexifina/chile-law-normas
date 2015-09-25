@@ -1,0 +1,1 @@
+2.- Déjase sin efecto la resolución (E) Nº 769, de 2015 , del Gerente de Desarrollo Competitivo, que "Pone en ejecución Acuerdo del Comité de Asignación de Fondos - CAF, que aprobó la creación, en el marco del instrumento "Programa de Apoyo a la Reactivación - PAR", de la Tipología de Intervención "PAR - Agrícola Coquimbo".
