@@ -1,0 +1,1 @@
+Artículo transitorio: La obligación dispuesta en el artículo 10º ter, respecto de los vinos elaborados con uva de mesa de contener en su etiqueta principal la expresión "Vino elaborado con uva de mesa", regirá respecto de aquellos que sean envasados en unidades de consumo a partir de los seis meses de publicado el presente decreto en el Diario Oficial.
