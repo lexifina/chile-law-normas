@@ -7,8 +7,7 @@ a. Reemplácese su numeral XI por lo siguiente:
 XI. "Habilitación de instalaciones para Control de Frecuencia Control de tensión, EDAC, Sistemas de Protección Multiárea y PRS".
 b. Reemplácese su numeral XV por lo siguiente:
 XV. "Tareas y Responsabilidades del Centro de Despacho y Control".
-3. Modifícase el artículo 3-3, en el siguiente sentido:
-En literal a) reemplácese: "IEEE Std 693-2005" por la norma "IEC Std 693-2005".
+3. ELIMINADO.
 4. Modifícase el artículo 3-14, en el siguiente sentido:
 Reemplácese su inciso segundo por el siguiente:
 "La misma condición deben cumplir los transformadores de poder de parques eólicos o fotovoltaicos que se conectan directamente a una barra del ST. Sin embargo, si estos parques se conectan en derivación de un circuito de línea, sus enrollados podrán estar conectados en delta en el lado de alta tensión, previa autorización de la DO del CDEC respectivo".
