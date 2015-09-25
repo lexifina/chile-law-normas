@@ -1,0 +1,2 @@
+1.- Autorízase la circulación en días sábados, domingos y festivos y sin sujeción a jornada ordinaria de trabajo, de los vehículos de propiedad del Instituto de Desarrollo Agropecuario que a continuación se indican, asignados a las Direcciones Regionales que más adelante se detallan, para efectuar labores propias del servicio, a saber:
+2.- Déjanse sin efecto los decretos exentos Nº 392, de 2009 ; Nº 347 de 2011 ; Nºs. 231 y 710, de 2012 ; y Nºs 176 y 177, de 2014 , todos del Ministerio de Agricultura.
