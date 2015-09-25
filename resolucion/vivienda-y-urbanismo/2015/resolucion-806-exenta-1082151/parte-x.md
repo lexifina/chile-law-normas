@@ -1,0 +1,11 @@
+1. Rectifíquense los montos indicados en las columnas "A.T.", "Total A.T. UF" y "Total UF" contenidas en la tabla inserta en el resuelvo Nº 2 de la resolución exenta Nº 649, de fecha 24.07.2015, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena , que aprobó la nómina de postulantes seleccionados del mes de junio de 2015, según lo siguiente:
+.
+2. Rectifíquense los montos indicados en las columnas "Recursos Selección de Junio" y "Total Saldo Recursos 2015 UF" contenidas en la tabla inserta en el resuelvo Nº 3 de la resolución exenta Nº 649, de fecha 24.07.2015, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de junio de 2015, según lo siguiente:
+.
+3. Apruébase la nómina de postulantes seleccionados durante el mes de julio de 2015, para el otorgamiento de subsidios habitacionales destinados al Acondicionamiento Térmico de Viviendas correspondientes al Llamado Regional del Programa de Protección del Patrimonio Familiar Título II, dispuesto en la resolución exenta Nº 482, de fecha 05.06.2015, de esta Secretaría Regional Ministerial, la que se entenderá formar parte integrante de esta resolución, fijándose el número de postulantes seleccionados, de acuerdo a la distribución de recursos efectuada según se indica en la siguiente tabla:
+.
+4. Fíjase el monto de Unidades de Fomento comprometidas para el financiamiento de Subsidios Térmicos del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el número anterior, según la siguiente tabla:
+.
+5. Comprométense los recursos disponibles en la Región de Magallanes y Antártica Chilena, para la selección del mes de julio de 2015, según la distribución señalada en el siguiente cuadro:
+.
+6. Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme los números 3 y 4 de esta resolución, las que deberán contener a lo menos, el Título del cual se trate, el nombre del grupo y el nombre de cada postulante con su respectiva Cédula Nacional de Identidad, el nombre del proyecto, y el puntaje obtenido por el grupo o persona.
