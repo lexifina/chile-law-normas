@@ -1,0 +1,1 @@
+1.- Ejecútase el Acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la Sesión Nº 19/2015, celebrada el 22 de septiembre de 2015, que dejó sin efecto Acuerdos que indicó y aprobó la creación de la Tipología de intervención "PAR - Emergencia Coquimbo".
