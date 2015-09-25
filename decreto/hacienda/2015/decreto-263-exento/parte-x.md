@@ -1,0 +1,2 @@
+1. Declárase Internacional la feria correspondiente al XXIV Congreso de Autoridades Portuarias "AAPA 2015", organizado por la Empresa Portuaria Arica, RUT Nº 61.945.700-5, que se llevará a efecto desde el día 30 de noviembre al día 4 de diciembre de 2015.
+2. Habilítase como recinto ferial para el desarrollo de la mencionada feria, el Hotel Arica, ubicado en avenida San Martín Nº 599, Arica, cuyos deslindes son: Avenida San Martín y en parte con borde costero Océano Pacífico.
