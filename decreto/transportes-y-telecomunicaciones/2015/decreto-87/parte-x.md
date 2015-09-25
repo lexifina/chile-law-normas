@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Voz sobre Internet, señalada en la letra e) de los Vistos otorgada a la empresa VTR Banda Ancha (Chile) S.A., RUT Nº 96.787.750-6, en el sentido que su nuevo titular es la empresa VTR Comunicaciones SpA, RUT Nº 76.114.143-0, ambos con domicilio en Avda. Del Valle Sur 534, piso 6, comuna de Huechuraba, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión, de acuerdo a lo establecido en el decreto que otorgó la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
