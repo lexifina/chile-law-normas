@@ -1,0 +1,7 @@
+NOMBRA PRESIDENTE TITULAR EN EL TRIBUNAL ESPECIAL DE ALZADA DE LOS BIENES RAÍCES DE LA PRIMERA SERIE CON JURISDICCIÓN EN EL TERRITORIO DE LA ILUSTRÍSIMA CORTE DE APELACIONES DE VALDIVIA
+Núm. 1.081.- Santiago, 3 de agosto de 2015.
+Vistos:
+Lo dispuesto en el artículo 121 del Código Tributario; oficio Nº 156, de 10 de abril de 2015, que remite Acuerdo de Pleno Nº 57, del día 9 de ese mes, y oficio Nº 252, de 8 de julio de 2015, ambos de la Ilustrísima Corte de Apelaciones de Valdivia; oficios Ord D.J.R. Nº 224 y 308, de 1 de junio y 15 de julio del año en curso, respectivamente, del Director Regional de la XVII Dirección Regional Valdivia del Servicio de Impuestos Internos; el oficio Ord. Nº 1.970, del Director del Servicio de Impuestos Internos, de 30 de julio de 2015; el Nº 25 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, y
+Considerando:
+Que el nombramiento del Ministro Sr. Juan Ignacio Correa Rosado, RUT Nº 6.372.312-6, como Presidente Suplente en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Valdivia, efectuado por DS Nº 1.081, del Ministerio de Hacienda, de 29 de septiembre de 2005, publicado en el Diario Oficial de fecha 29 de octubre del mismo año, se encuentra actualmente vigente.
+Decreto:
