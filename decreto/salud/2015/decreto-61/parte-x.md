@@ -1,0 +1,1 @@
+Modifícanse las letras b) y c) del artículo 1º transitorio del decreto supremo Nº 78 de 2009 , que aprueba el Reglamento de Almacenamiento de Sustancias Peligrosas, del Ministerio de Salud, sustituyendo en ambos casos, la palabra "cinco" por la palabra "seis".
