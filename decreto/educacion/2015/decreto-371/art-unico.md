@@ -1,0 +1,2 @@
+Artículo único: Decláranse Monumentos Nacionales en la categoría de Monumentos Históricos a las colecciones de Platería y Joyería Mapuche, de Textiles Mapuche y de Cerámica Artística de Lota, todas de propiedad del Sr. Tomás Stöm, que forman parte de los fondos del Museo Stöm, ubicado en calle Progreso, Parcela 156 - B, comuna de Chiguayante, provincia de Concepción, Región del Biobío.
+El detalle de las colecciones mencionadas, se encuentra contenido en los catálogos adjuntos, que se entienden formar parte del presente decreto.
