@@ -1,0 +1,4 @@
+1.- Modifícase el resuelvo Nº 1 de la resolución exenta Nº 2.551, de 27 de noviembre de 2014 , en el sentido de disminuir los montos correspondientes a los subsidios complementarios de asbesto, en 130 UF, por las razones expuestas en el Ord. aludido en el considerando 6 de la presente resolución, según el siguiente detalle:
+.
+2.- Consecuentemente, compleméntanse las nóminas anunciadas en el resuelvo Nº 2 de la resolución exenta Nº 2.551, de 27 de noviembre de 2014, con la información del resuelvo precedente, las que se entienden formar parte integrante de la presente resolución, cuya nómina se adjunta.
+3.- Establécese que la resolución exenta Nº 2.551, de 27 de noviembre de 2014, de esta Secretaría Ministerial, se mantendrá vigente en todo lo que no ha sido modificado por la presente modificación.
