@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 16 de abril de 2015, la renuncia de don Manuel Eugenio Brito Viñales, RUT Nº 5.045.709-5, al cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República.
+2.- Nómbrase a don Javier Eduardo Alarcón Rojas, RUT Nº 15.120.010-9, en el cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República, a contar desde la fecha del presente decreto y por el tiempo faltante para completar el período de tres años del Consejero que reemplaza.
+Por razones impostergables de buen servicio, el señor Alarcón Rojas asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
