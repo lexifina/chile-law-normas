@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria a contar del 25 de junio de 2015, presentada por don Ulises Retamal Casanova, RUT Nº 6.509.977-2, ingeniero comercial, al cargo de Director Ejecutivo del Instituto Nacional de Hidráulica del Ministerio de Obras Públicas, Jefe Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago, en que fue designado en calidad de Transitoria y Provisionalmente.
+2º.- Declárase que la persona antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3º.- Comuníquese el presente decreto al Instituto Nacional de Hidráulica, Subsecretaría de Obras Públicas, interesado y demás Servicios que correspondan.
