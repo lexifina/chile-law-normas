@@ -1,0 +1,5 @@
+DESIGNA EN CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA VII REGIÓN DEL MAULE A PROFESIONAL QUE SE INDICA
+Núm. 204.- Santiago, 10 de julio de 2015.
+Visto:
+Las facultades previstas en el Art. 32º, Nº 10, de la Constitución Política de la República, lo establecido en los Arts. 26º y 49º, incisos segundo y final de la ley Nº 18.575, Orgánica Constitucional de bases Generales de la Administración del Estado; lo previsto en los Arts. 4º, 7º, letra b), 14º y 16º, inciso segundo, de la ley Nº 18.834, según textos fijados por el DFL MINSEGPRES Nº 1-19.653, de 2000, y DFL. Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; lo señalado en los Arts. 61º y 62º, del DFL Nº 1-19.175, de 2005, del Ministerio del Interior; las facultades previstas en el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas; el oficio Ord. Nº 565 de 09-07-2015, del Intendente de la Región del Maule, y habiéndose oído la opinión del Ministro de Obras Públicas respecto a la proposición emitida por el Sr. Intendente,
+Decreto:
