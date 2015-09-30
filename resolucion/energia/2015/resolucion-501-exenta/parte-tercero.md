@@ -1,0 +1,1 @@
+Artículo tercero: La Norma Técnica de Conexión y Operación de Pequeños Medios de Generación Distribuidos en Instalaciones de Media Tensión, entrará en vigencia a partir de la fecha de publicación de la presente resolución exenta en el Diario Oficial, y consistencia de lo establecido en los respectivos artículos transitorios de dicha Norma Técnica.
