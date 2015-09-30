@@ -1,0 +1,1 @@
+Artículo 9º bis: Los propietarios de los PMGD deberán desarrollar las especificaciones de conexión y operación de sus proyectos conforme a la información suministrada por la empresa distribuidora y las normas vigentes.

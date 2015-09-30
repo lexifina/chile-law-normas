@@ -1,0 +1,1 @@
+Artículo 34º ter: Para establecer el impacto de los criterios señalados en el artículo precedente, la empresa distribuidora deberá ajustarse a los procedimientos y metodologías establecidos en la NTCO.
