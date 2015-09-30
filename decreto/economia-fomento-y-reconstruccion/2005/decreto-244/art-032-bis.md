@@ -1,0 +1,1 @@
+Artículo 32º bis: En caso de desacuerdo respecto de la metodología y los resultados del informe de costos de conexión, el interesado o propietario del PMGD podrá recurrir a la Superintendencia para presentar sus reclamos, de conformidad al Título V del presente reglamento.
