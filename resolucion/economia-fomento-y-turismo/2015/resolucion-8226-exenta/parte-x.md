@@ -1,0 +1,5 @@
+1. Establécese, según lo indicado en el numeral 7.3.2 de la resolución exenta Nº 13 , citada en Vistos, como agrupación de concesiones de mayor riesgo sanitario para la caligidosis, la ACS Nº 23 A.
+2. La agrupación de concesiones recientemente señalada, deberá presentar al Servicio, el plan de Gestión de Caligus respectivo.
+3. Si la agrupación de concesiones no establece su Plan de Gestión de Caligus, el Servicio determinará las medidas a implementar en los centros de cultivo, a través del establecimiento de manejo sanitario coordinado.
+4. La infracción de las obligaciones y medidas establecidas en la presente resolución, se sancionará conforme a las disposiciones del Título IX de la Ley General de Pesca y Acuicultura.
+5. La presente resolución podrá ser impugnada por la interposición de los recursos de reposición y jerárquico, contemplados en el artículo 59 de la ley 19.880, ante este Servicio y dentro del plazo de 5 días hábiles contado desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que correspondan de acuerdo con la normativa vigente.
