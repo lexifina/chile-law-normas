@@ -1,0 +1,2 @@
+Artículo primero.- Modifíquese la resolución exenta Nº 769 de 2015, de la Superintendencia del Medio Ambiente , que instruye y fija el Programa y Subprograma de Fiscalización Ambiental de Resoluciones de Calificación Ambiental para el año 2015, sustituyéndose la tabla incluida en el artículo cuarto , actividades de fiscalización comprendidas en el programa y subprograma de fiscalización ambiental de Resoluciones de Calificación Ambiental, por la siguiente:
+.
