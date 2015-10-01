@@ -1,0 +1,2 @@
+Artículo duodécimo.- Modifíquese la resolución exenta Nº 769 de 2015, de la Superintendencia del Medio Ambiente , que instruye y fija el Programa y Subprograma de Fiscalización ambiental de Resoluciones de Calificación Ambiental para el año 2015, sustituyéndose la tabla incluida en el artículo decimoctavo , subprograma de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Subsecretaría de Salud Pública, por la siguiente tabla:
+.
