@@ -1,0 +1,1 @@
+Artículo segundo: Las medidas contenidas en el Programa que aprueba la presente resolución, son sin perjuicio de las demás que impongan las leyes y reglamentos, como asimismo, de aquellas que corresponda establecer a otras autoridades competentes.
