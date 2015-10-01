@@ -888,6 +888,7 @@ ZONA I "EL ARRAYAN ALTO"
 ZONA J "LA DEHESA"
 ZONA K "LA DEHESA ALTA"
 Zona L "Circunvalación Vial"
+Zona LL "Equipamiento de Culto".
 ZONA M "AVDA. LA DEHESA"
 ZONA N "INTERES CULTURAL"
 ZONA O "PARQUE PRAGUER"
@@ -909,6 +910,7 @@ abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada menor a 7
 (N5) En la zona D, al oriente de la calle San José de la Sierra la rasante será de 46º y el distanciamiento de 20 metros, medidos desde el eje del deslinde con la Zona C2. (N6) Para el destino "Oficinas en general", se podrán utilizar las condiciones de edificación correspondientes
 al Uso Residencial.
 (N7) ELIMINADA.
+(N8) Condición especial de altura máxima de 20 metros para la nave central del culto y de 30 metros para campanarios en el uso Culto"
 ZONA A "PUEBLO LO BARNECHEA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
@@ -928,7 +930,7 @@ Colegios
 Escuelas Básicas
 Jardines Infantiles
 Parvularios
-Culto Museos
+Culto (N8) Museos
 Cultura Bibliotecas
 Salas de concierto
 Auditorios
@@ -1005,7 +1007,7 @@ Colegios
 Escuelas Básicas
 Jardines Infantiles
 Parvularios
-Culto Museos
+Culto (N8) Museos
 Cultura Bibliotecas
 Salas de concierto
 Auditorios
@@ -1326,14 +1328,14 @@ Adosamientos O. Gral de O. Gral de
 U. y C. U. y C.
 1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
 2. ELIMINADO.
-Zona E "Equipamiento Educacional"
-Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
+Zon a E "Equipamiento Educacional"
+Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a con tinuación, los que se grafican en el plano MPRC-LB-16.
 EQUIPAMIENTO DE EDUCACIÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1 Equipamiento:
 Nota: Se permitirán todas aquellas actividades complementarias al destino educacional.
-b.) U sos Prohibidos
+b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos.
 CONDICIONES DE EDIFICACIÓN
 ZONA F "LA ERMITA DE SAN ANTONIO"
@@ -1541,7 +1543,7 @@ vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
 a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
-En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueb lo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instru mento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
 CONDICIONES DE EDIFICACIÓN
 a.1.2) Subzona J2 de Densificación
 En el área destinada a Densificación signada como "J2", cuyos límites se grafican en el plano MPRC-LB-24, se podrá:
@@ -1620,11 +1622,11 @@ Rasante y distanciamiento O. Gral de U. y C.
 Adosamientos No
 Zona L "Circunvalación Vial"
 CONDICIONES DE USO DE SUELO
-a.) Usos permitidos y restring idos
+a.) Usos permitidos y restringidos
 a.1) Residencial
 a.2) Equipamiento:
 El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
-i) Camino Los Trapenses, tramo Valle d e la Unión - Av. Paseo Pie Andino:
+i) Ca mino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
 .
 ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
 .
@@ -1638,7 +1640,7 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o div isión afecta de un determinado predi o.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un determinado predio.
 .
 CONDICIONES DE EDIFICACIÓN
 .
@@ -1646,13 +1648,28 @@ Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
-a.1) Residen cial
-CONDICIONES DE SUBDIVISIÓ N
+a.1) R esidencial
+CONDICIONES DE SUBD IVISIÓN
 .
 CONDICIONES DE EDIFICACIÓN
 .
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíbe el uso de suelo equipamiento.
+Zona LL "Equipamiento de Culto"
+Esta zona está constituida por los sitios numerados del 1 al 6 en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-20.
+EQUIPAMIENTO DE CULTO
+.
+CONDICIONES DE USO DE SUELO
+a.) Usos Permitidos y Restringidos
+a.1 Equipamiento:
+TIPO EQUIPAMIENTO
+Culto-Cultura Templos, santuarios, sinagogas, mezquitas, Museos,
+Bibliotecas
+Nota: Se permitirán todas aquellas actividades complementarias al destino culto-cultura.
+b.) Usos Prohibidos
+Todos aquellos que no estén expresamente permitidos.
+CONDICIONES DE EDIFICACIÓN
+.
 ZONA M "AVDA. LA DEHESA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
@@ -1670,7 +1687,7 @@ Colegios
 Escuelas Básicas
 Jardines Infantiles
 Parvularios
-Culto Museos
+Culto (N8) Museos
 Cultura Jardines Botánicos
 Bibliotecas
 Salas de concierto
