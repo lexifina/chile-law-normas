@@ -1,0 +1,1 @@
+Artículo único.- Extiéndase hasta el día 31 de diciembre de 2015, inclusive, la fecha de vencimiento de las cédulas de identidad para chilenos, vencidas y de aquellas que expiren antes de dicha fecha, para ser utilizadas en diligencias, trámites y gestiones que requieran la exhibición de esta documentación.
