@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese en el Diario Oficial y en el sitio web del Ministerio de Energía.- Por orden de la Presidenta de la República, Máximo Pacheco M., Ministro de Energia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Loreto Cortés Alvear, Jefa División Jurídica (S) Ministerio de Energía.
