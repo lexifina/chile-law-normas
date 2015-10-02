@@ -1,0 +1,1 @@
+Artículo 1º.- Acéptase a contar del 1 de julio de 2015, la renuncia voluntaria presentada por don Jorge Ignacio Pizarro Crispi al cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras.
