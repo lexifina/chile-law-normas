@@ -1,0 +1,1 @@
+Artículo segundo: Impútese a la partida 07, capítulo 24, programa 01, subtítulo 24, ítem 01, el valor del pago de la membresía, ascendente a la suma de $6.500,00 dólares Canadienses, una vez aprobada la modificación presupuestaria solicitada a la Dirección de Presupuestos del Ministerio de Hacienda.

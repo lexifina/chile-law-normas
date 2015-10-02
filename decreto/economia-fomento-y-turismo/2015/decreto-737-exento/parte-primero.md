@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a la Subsecretaría de Turismo a afiliarse al Organismo Internacional OITS "Organización Internacional de Turismo Social", una vez aprobada la modificación presupuestaria solicitada a la Dirección de Presupuestos del Ministerio de Hacienda.
