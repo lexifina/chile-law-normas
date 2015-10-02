@@ -1,0 +1,6 @@
+Modifícanse las concesiones de Servicio Intermedio de Telecomunicaciones, otorgadas a la empresa Transam Comunicaciones S.A., RUT Nº 96.652.650-5, con domicilio en Avenida Costanera Sur Río Mapocho Nº 2760, piso 2, Torre C Parque Titanium, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Modificar la ubicación de una (1) estación base autorizada mediante el decreto exento Nº 510 del año 2013 .
+.
+Los plazos y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento Nº510 del 2013, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
