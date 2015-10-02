@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- Por orden de la Presidenta de la Presidenta de la República, Máximo Pacheco M. Ministro de Energía.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- .
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte., a Ud. Hernán Moya Bruzzone, Jefe División Jurídica Subsecretaría de Energía.
