@@ -1,0 +1,8 @@
+PONE EN EJECUCIÓN ACUERDO COMITÉ DE ASIGNACIÓN DE FONDOS -CAF- Y APRUEBA NUEVO REGLAMENTO DEL PROGRAMA DE APOYO A PROYECTOS ESTRATÉGICOS EN ETAPA DE PREINVERSIÓN -PRAP-
+Núm. 1.655 exenta.- Santiago 28 de septiembre de 2015.
+Visto:
+1. El Acuerdo adoptado en Sesión de fecha 13 de enero de 2015, del Comité de Asignación de Fondos -CAF-, que aprobó la creación del instrumento denominado "Programa de Apoyo a Proyectos Estratégicas en Etapa de Pre Inversión -PRAP-", y el Acuerdo del mismo Comité, de 19 de marzo de 2015, que introdujo modificaciones al citado Programa'', cuyo reglamento fue aprobado por la resolución (E) Nº611 de 2015.
+2. El Acuerdo adoptado en Sesión Nº13, de fecha 10 de julio de 2015, del Comité de Asignación de Fondos -CAF-, que introdujo modificaciones al citado Programa y facultó al Gerente de Desarrollo Competitivo para dictar un nuevo texto refundido del Reglamento.
+3. Lo dispuesto en el artículo 3º de la ley Nº19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+4. Las facultades que me otorga la resolución (A) Nº28, de 2013 , que aprueba el Reglamento CAF/CAZ; la resolución (E) 219 de Personal, de 2015 que asigna facultades de Gerente de Desarrollo Competitivo; la resolución (A) Nº611, de 2015, y en la resolución Nº1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
