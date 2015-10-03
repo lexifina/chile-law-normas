@@ -1,0 +1,10 @@
+REGLAMENTA LA EJECUCIÓN DE LA ASIGNACIÓN PRESUPUESTARIA "INTERNACIONALIZACIÓN DE UNIVERSIDADES"
+Núm. 200.- Santiago, 18 de mayo de 2015.
+Considerando:
+Que la Ley Nº 20.798 , de Presupuestos del Sector Público para el año 2015, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 812 y Subtítulo 33, Ítem 03, Asignación 412, consigna recursos para la asignación "Internacionalización de Universidades", por un monto total de M$ 4.120.000.
+Que la glosa 16 del Programa 30, antes mencionado, indica que estos recursos se transferirán a universidades que al 31 de diciembre de 2014 tengan acreditación institucional vigente en conformidad a lo establecido en la Ley Nº 20.129, que hayan obtenido el nivel más alto de acreditación en este proceso (7 años), que posean al menos 10 programas de doctorado y que al menos el 75% de éstos estén acreditados a la fecha antes dicha.
+Que, asimismo, la glosa mencionada en el considerando anterior indica que la distribución de estos recursos durante el año 2015 se hará conforme a los criterios, requisitos y procedimientos que se establezcan mediante decreto del Ministerio de Educación, suscrito además por el Ministerio de Hacienda. En virtud de ello no podrán comprometerse recursos fiscales de años siguientes.
+Que en virtud de lo anterior, es necesario dictar el acto administrativo correspondiente que reglamente la asignación "Internacionalización de Universidades", y
+Visto:
+Lo dispuesto en el artículo 32 Nº 6 y en el artículo 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la Ley Nº 20.798, de Presupuestos del Sector Público para el año 2015, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 812 y Subtítulo 33, Ítem 03, Asignación 412; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón
+Decreto:
