@@ -1,0 +1,1 @@
+1. Desaféctase la Declaratoria de Utilidad Pública contemplada en el Plan Regulador de Quintero aprobado por decreto Nº 32 Minvu de 1984 para el ensanche de 4 metros hacia el poniente de la Av. Normandie entre las calles Undurraga por el sur y Alonso de Quintero por el norte.
