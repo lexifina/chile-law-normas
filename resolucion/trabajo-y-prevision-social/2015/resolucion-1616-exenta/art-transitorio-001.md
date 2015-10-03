@@ -1,0 +1,1 @@
+Artículo 1º. Para constituir por primera vez el Consejo de la Sociedad Civil de la Dirección del Trabajo, el Departamento de Atención de Usuarios deberá llevar a cabo el proceso, designando al efecto una Comisión Electoral.
