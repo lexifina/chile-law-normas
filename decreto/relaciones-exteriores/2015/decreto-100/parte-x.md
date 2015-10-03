@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 1 día, el 17 de julio del año 2015, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a doña Javiera Blanco Suárez, Ministra de Justicia.
