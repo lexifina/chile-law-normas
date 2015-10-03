@@ -1,7 +1,7 @@
 Fíjase las siguientes exigencias sanitarias para la internación a Chile de carnes de cerdo enfriadas o congeladas:
 1. Las carnes de cerdo que se importen al país, deberán venir amparadas por un Certificado Sanitario Oficial, otorgado al momento del embarque por la Autoridad Sanitaria Competente del país de procedencia, que se ajuste al modelo aprobado por el Servicio Agrícola y Ganadero y extendido en lengua española y en la lengua oficial del país de origen.
 El certificado debe establecer además que:
-a) El país o la zona de procedencia ha sido declarado libre de Fiebre Aftosa con o sin vacunación, Peste Porcina Africana, Enfermedad Vesicular del Cerdo y Peste Porcina Africana ante la Organización Mundial de Sanidad Animal (OIE).
+a) El país o la zona de procedencia ha sido declarado libre de Fiebre Aftosa sin vacunación, Peste Porcina Africana, Peste Porcina Clásica y Enfermedad Vesicular del Cerdo ante la Organización Mundial de Sanidad Animal (OlE).
 b) Los animales de los que proceden las carnes:
 i. Son nacidos, criados y beneficiados en el país exportador, o en regiones de similares condiciones epidemiológicas.
 ii. Han sido beneficiados en un matadero habilitado por personal del SAG y autorizado para exportar a Chile por la autoridad sanitaria oficial competente, en atención a que cuenta con control médico veterinario oficial permanente, y cumple con condiciones adecuadas de estructura, funcionamiento e inspección sanitaria. El SAG podrá delegar la habilitación en las autoridades del país de procedencia, estableciéndose convenios para ello.
