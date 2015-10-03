@@ -324,7 +324,7 @@ L 14 Camino del Cielo
 Ejecución nudo con Vía Intermedia (Valle del
 Monasterio).
 TITULO III VIALIDAD
-ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros.
+ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, cole ctoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros.
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
@@ -1328,8 +1328,8 @@ Adosamientos O. Gral de O. Gral de
 U. y C. U. y C.
 1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
 2. ELIMINADO.
-Zon a E "Equipamiento Educacional"
-Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a con tinuación, los que se grafican en el plano MPRC-LB-16.
+Zona E "Equipamiento Educacio nal"
+Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se i ncluye a continuación, los que se grafican en el plano MPRC-LB-16.
 EQUIPAMIENTO DE EDUCACIÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
@@ -1543,7 +1543,7 @@ vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
 a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
-En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instru mento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las z onas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
 CONDICIONES DE EDIFICACIÓN
 a.1.2) Subzona J2 de Densificación
 En el área destinada a Densificación signada como "J2", cuyos límites se grafican en el plano MPRC-LB-24, se podrá:
@@ -1625,8 +1625,8 @@ CONDICIONES DE USO DE SUELO
 a.) Usos permitidos y restringidos
 a.1) Residencial
 a.2) Equipamiento:
-El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
-i) Ca mino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
+El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a conti nuación se indican:
+i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
 .
 ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
 .
@@ -1640,7 +1640,7 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un determinado predio.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, l oteo o división afecta de un determi nado predio.
 .
 CONDICIONES DE EDIFICACIÓN
 .
@@ -1648,8 +1648,8 @@ Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
-a.1) R esidencial
-CONDICIONES DE SUBD IVISIÓN
+a. 1) Residencial
+CONDICIONES DE SUBDIVISIÓN
 .
 CONDICIONES DE EDIFICACIÓN
 .
