@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público Buscapersonas Digital 900, señalada en la letra e) de los Vistos, otorgada a la empresa Importaciones Trans Western Limitada, RUT Nº 77.049.480-k, en el sentido que su nuevo titular es la empresa Gallyas Telecom S.A., RUT Nº 79.913.320-2, ambas con domicilio en Américo Vespucio Norte Nº 2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
