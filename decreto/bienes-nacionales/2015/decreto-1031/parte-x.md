@@ -1,0 +1,1 @@
+Déjense sin efecto los decretos exentos Nº 657, de 2013 y Nº 293, de 2015, ambos de esta Secretaría de Estado, a través de los que se establecía orden de subrogancia para el cargo de Secretario Regional Ministerial de la Región Metropolitana.
