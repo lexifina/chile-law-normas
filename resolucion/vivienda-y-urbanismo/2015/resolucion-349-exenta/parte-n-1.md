@@ -1,0 +1,1 @@
+1.- Déjense sin efecto la resolución exenta Nº 2.861, de 17 de agosto de 2011, y resolución exenta Nº 4.074, de 19 de noviembre del 2013, que modifica la anterior, citadas en Visto 8 y 9 anteriores, ambas sobre la norma de Participación Ciudadana del Serviu Región del Maule;

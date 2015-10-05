@@ -1,0 +1,1 @@
+3.- Los mecanismos de participación ciudadana establecidos a través del presente instrumento, podrán ser desarrollados, complementados y especificados a través de la información disponible en la página web www.serviumaule.cl
