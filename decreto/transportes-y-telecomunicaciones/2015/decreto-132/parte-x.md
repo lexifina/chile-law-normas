@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Público Móvil de Radiocomunicaciones Especializado, señaladas en la letra e) de los Vistos, otorgadas a la empresa Inmobiliaria Redcom Limitada, RUT Nº 79.875.510-2, en el sentido que su nuevo titular es la empresa Inversiones Solouno Limitada, RUT Nº 76.238.993-2, ambas con domicilio en Américo Vespucio Norte Nº 2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en las concesiones.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
