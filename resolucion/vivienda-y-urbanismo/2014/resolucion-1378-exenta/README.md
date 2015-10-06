@@ -1,6 +1,6 @@
 # Resolución 1378 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE ABRIL DEL LLAMADO EXTRAORDINARIO 2014, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN AL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1071688&idVersion=2015-09-28>
-- Date: 2015-09-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de septiembre de 2015 (2015-09-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1071688&idVersion=2015-10-06>
+- Date: 2015-10-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de octubre de 2015 (2015-10-06))
 - Text layer: html
 - Units: full text (no article headings found)
