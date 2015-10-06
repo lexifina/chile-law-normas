@@ -88,7 +88,7 @@ General López:
 Hualpín
 . El tramo urbano de la Ruta S-60, desde el límite urbano norte hasta el límite urbano sur, a través de Avenida Esperanza, calles Manuel Plaza, el par vial conformado por las calles Alessandri y O'Higgins, Prat y Camino a Toltén.
 Labranza:
-. El tramo urbano de la Ruta S-30-40, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de 1 Norte.
+. El tramo urbano de la Ruta S-30, desde el límite urbano poniente hasta el límite urbano oriente, a través del par vial calle 1 Norte y calle 1 Sur.
 Las Hortensias:
 . El tramo urbano de la Ruta S-61, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Freire.
 Lautaro:
