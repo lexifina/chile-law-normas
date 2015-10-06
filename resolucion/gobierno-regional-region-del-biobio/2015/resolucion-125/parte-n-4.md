@@ -1,0 +1,1 @@
+4. Archívese la resolución y los Planos en el Conservador de Bienes Raíces que corresponda, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo respectivo, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en la Municipalidad de Bulnes.
