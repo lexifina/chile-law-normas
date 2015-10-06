@@ -1,0 +1,5 @@
+1.- Modifícase la resolución exenta N° 379, de fecha 26 de mayo de 2015 , dictada por esta Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins, que dispone de asignación de recursos y aprueba de nómina de selección de postulantes al llamado extraordinario de 2015, para el desarrollo de Proyectos del Programa de Protección al Patrimonio Familiar, reemplazando el cuadro resumen del Resuelvo N° 1° por el que se indica a continuación:
+.
+2.- En lo no modificado por el presente acto, la resolución exenta N° 379, de fecha 26 de mayo de 2015, dictada por esta Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins, mantiene plena vigencia.
+3.- Publíquese el aviso señalado en el artículo 27 del decreto supremo N° 255 del Ministerio de Vivienda y Urbanismo de 2006 en los términos allí indicados.
+4.- Ofíciese al Servicio de Vivienda y Urbanización de la Región del Libertador General Bernardo O'Higgins, a fin de que proceda a la publicación, según lo señalado en la parte final del artículo 27 del D.S. 255 del Ministerio de Vivienda y Urbanismo, del año 2006.
