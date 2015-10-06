@@ -1,0 +1,4 @@
+1º.- Desígnase, a contar del 15 de julio de 2015, a don Boris Olguín Morales, RUN Nº 12.448.003-5, Constructor Civil, en calidad de Transitorio y Provisionalmente en el cargo de Director Nacional de Aeropuertos del Ministerio de Obras Públicas, Jefe Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Establécese que, por razones impostergables de buen servicio, el profesional precitado, deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo al Sub-título 21, de la Ley de Presupuestos año 2015.
+4º.- Comuníquese el presente decreto al interesado, al Gabinete de la Subsecretaría de Obras Públicas, a la Dirección Nacional de Aeropuertos, a la División de Recursos Humanos y al Departamento de Personal de la Subsecretaría de Obras Públicas.
