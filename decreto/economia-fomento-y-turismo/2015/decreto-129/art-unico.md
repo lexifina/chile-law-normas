@@ -1,0 +1,1 @@
+Artículo único.- Nómbrase, en calidad de suplente, a contar del 3 de septiembre de 2015, a don Vicente Mira Gumucio, cédula nacional de identidad Nº13.657.570-8, en el cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
