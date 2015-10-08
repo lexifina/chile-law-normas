@@ -1,0 +1,3 @@
+1. Modifícase la resolución Nº 4.382, de 2013 , de este Servicio, que establece exigencias sanitarias para la internación a Chile de pequeños rumiantes (ovinos y caprinos) para la reproducción, en el sentido de reemplazar el tercer párrafo del numeral 2 de su parte resolutiva, por el siguiente:
+"DEL PAÍS O ZONA DE PROCEDENCIA:
+Es oficialmente libre de Fiebre Aftosa sin vacunación, Viruela Ovina y Caprina, Enfermedad del Valle del Rift, Peste de los Pequeños Rumiantes, de acuerdo a las disposiciones establecidas en el Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE) y esta condición ha sido evaluada favorablemente por Chile.".
