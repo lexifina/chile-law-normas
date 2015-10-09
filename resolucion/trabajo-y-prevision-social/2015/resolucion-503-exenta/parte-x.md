@@ -1,0 +1,1 @@
+Por resolución exenta Nº 503, de 28 de septiembre de 2015, se aprueba el "Manual de Proceso de Selección de Personal para el Instituto de Previsión Social", que describe el procedimiento de selección de personal, ajustándose a los principios de igualdad en la postulación, transparencia, objetividad y no discriminación.
