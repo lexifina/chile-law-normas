@@ -1,0 +1,5 @@
+ESTABLECE NUEVO ORDEN DE SOBROGANCIA DEL CARGO DE DIRECTOR DEL INSTITUTO DE SALUD PÚBLICA
+Núm. 441 exento.- Santiago, 30 de septiembre de 2015.
+Visto:
+Lo dispuesto en el artículo 81º del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834 sobre Estatuto Administrativo; lo establecido en el decreto Nº 1.222, de 1996, del Ministerio de Salud, que fija el Reglamento del Instituto de Salud Pública; lo señalado en el Nº 22 del artículo 1º del D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º, 32º Nos 7 y 10, y 35º de la Constitución Política de la República de Chile; decreto exento Nº 607, del 24 de junio de 2014, del Ministerio de Salud, y Ordinario Nº 1.594, de fecha 14 de septiembre de 2015, del Director (T y P) del instituto de Salud Pública, y la resolución Nº 1.600 de la Contraloría General de la República.
+Decreto:
