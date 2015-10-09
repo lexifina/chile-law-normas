@@ -1,0 +1,1 @@
+Por resolución exenta Nº 473, de 8 de septiembre de 2015, del Instituto de Previsión Social se califica como Trabajo Pesado, la labor de "Operador Camión Mixer", desarrollada por don Cristian Gerardo Cortés Alday, para el empleador "Sociedad Pétreos S.A.".
