@@ -1,0 +1,1 @@
+Artículo único: Prorróguese a contar del 18 de agosto de 2015, y por el período de tres meses contados desde esa fecha, la vigencia del numeral 14 del decreto Nº 1 de 2010, del Ministerio del Trabajo y Previsión Social , que establece objetivos, líneas de acción y procedimientos del Programa Inversión en la Comunidad.
