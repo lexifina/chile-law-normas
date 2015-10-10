@@ -1,0 +1,5 @@
+1º.- Derógase el decreto exento Nº 30/2014, del Ministerio de Desarrollo Social , Subsecretaría de Servicios Sociales que establece el orden de subrogancia para el cargo de Subsecretario de Servicios Sociales.
+2º.- Determínase, a contar del 24 de agosto de 2015, el orden de subrogación del cargo de Subsecretario de Servicios Sociales del Ministerio de Desarrollo Social, en caso de ausencia o impedimento del titular en el siguiente orden:
+Primer Subrogante: Iván Alexis Castro Díaz, RUN Nº 9.408.858-5, Jefe de la División de Promoción y Protección Social, grado 02 EUS, Planta de Directivos pertenecientes a la Subsecretaría de Servicios Sociales.
+Segundo Subrogante: Nicolás Eugenio López Cuevas, RUN Nº 13.056.307-4, Jefe de División de Focalización, grado 02 de la EUS, Planta de Directivos perteneciente a la Subsecretaría de Servicios Sociales.
+Tercer Subrogante: Margarita Alejandra Miranda Erazo, RUN Nº 12.156.667-2, Jefa de División Administración y Finanzas, grado 02 EUS, Planta de Directivos pertenecientes a la Subsecretaría de Servicios Sociales.
