@@ -1391,6 +1391,21 @@ II. En el recuadro Fundamentos de la Modificación
 de la SMDA se deberá señalar fecha de la
 resolución o fallo, número si corresponde y
 Tribunal que lo resuelve.
+Tratándose de recursos de reposición, relativos
+a solicitudes de devolución de gravámenes
+aduaneros, en que se deniegue total o
+parcialmente la restitución, la Aduana
+antes de ingresar y cursar la respectiva
+SMDA, deberá adoptar las medidas necesarias
+para verificar si el interesado ha deducido,
+dentro del plazo legal, igual pretensión ante
+el Tribunal Tributario y Aduanero,
+dirigiendo para tal efecto consulta al mismo
+interesado y al tribunal correspondiente. En
+caso afirmativo, deberá esperarse que el
+fallo judicial se encuentre ejecutoriado; en
+una situación contraria, deberá procederse
+a ingresar y cursar la SMDA.
 2.2.4. Si la resolución o fallo establece la devolución
 de gravámenes, el Departamento Técnico deberá
 entregar al interesado, además, una copia de la
