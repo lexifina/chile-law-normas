@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- Por orden del Secretario Ministerial de Educación de la Región Metropolitana, don Felipe Melo Rivara.- Jimena Sanhueza Martínez, Coordinadora de Reconocimiento Oficial de la Secretaría Ministerial de Educación de la Región Metropolitana.
