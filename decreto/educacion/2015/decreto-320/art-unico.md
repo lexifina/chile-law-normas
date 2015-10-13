@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto el nombramiento de doña Lilian Soledad Quezada Escobar, ante el Consejo de Fomento de la Música Nacional, que consta en el decreto Nº 335, de 2014 , de esta Secretaría de Estado.
