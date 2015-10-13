@@ -1,6 +1,6 @@
 # Resolución 3644 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2015, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1077931&idVersion=2015-09-09>
-- Date: 2015-09-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de septiembre de 2015 (2015-09-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1077931&idVersion=2015-10-13>
+- Date: 2015-10-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de octubre de 2015 (2015-10-13))
 - Text layer: html
 - Units: full text (no article headings found)
