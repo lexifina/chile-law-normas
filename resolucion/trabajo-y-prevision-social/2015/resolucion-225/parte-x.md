@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la Administradora de Fondos de Pensiones Planvital S.A., acordada en la vigésimo cuarta junta extraordinaria de accionistas, celebrada el día 30 de abril de 2015, cuya acta se redujo a escritura pública con fecha 8 de mayo de 2015, ante el Notario Público de Santiago, don Félix Jara Cadot, y posteriormente corregida mediante escritura pública de fecha 25 de septiembre de 2015, otorgada en la misma Notaría.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.
