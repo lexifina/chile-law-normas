@@ -4,7 +4,7 @@
 2. Sólo podrán participar en este llamado extraordinario los damnificados del sismo que afectó a la Región de Coquimbo. La calidad de damnificado se acreditará mediante la inscripción en el Registro de Damnificados constituido al efecto y en él se considerarán sólo las familias cuyos inmuebles hayan sido calificados con daño reparable, leve tras la aplicación de la Ficha de Catastro extendida por el Serviu, lo que será verificado por Serviu en línea al momento de la postulación. En el caso de viviendas dañadas que no hayan sido catastradas, se podrá solicitar este catastro al Serviu, el que tendrá como máximo 5 días hábiles para efectuarlo.
 3. Para ser asignatario del subsidio de este llamado, el interesado deberá cumplir con las siguientes condiciones especiales:
 3.1 Sólo podrán participar de este llamado las personas damnificadas que cuenten con viviendas unifamiliares calificadas con "daño reparable leve", según lo establecido en la ficha de catastro del Ministerio de Vivienda y Urbanismo.
-3.2 Ser propietario, asignatario o cónyuge; o arrendatario del inmueble afectado. Los arrendatarios sólo podrán postular con la autorización notarial del propietario de la vivienda. Para todos los efectos sólo se podrá aplicar un subsidio de mejoramiento por vivienda.
+3.2 Ser propietario, asignatario o cónyuge; o arrendatario del inmueble afectado. Los arrendatarios sólo podrán postular con la autorización del propietario de la vivienda, mediante declaración ante el Ministro de Fe del SERVIU o notario. Para todos los efectos sólo se podrá aplicar un subsidio de mejoramiento por vivienda.
 3.3 Los subsidios entregados por este llamado serán compatibles con eventuales futuros beneficios del Programa de Protección del Patrimonio Familiar u otros programas de mejoramiento de la vivienda.
 3.4 Podrán postular a este llamado las familias que hayan sido beneficiadas con un subsidio del Programa de Protección del Patrimonio Familiar que aún no haya sido pagado, siempre que Serviu evalúe previamente y certifique que ambas reparaciones son compatibles.
 4. Los postulantes a este llamado extraordinario estarán eximidos de cumplir los siguientes requisitos y condiciones establecidos en el DS Nº 255 (V. y U.), de 2006:
@@ -27,11 +27,14 @@ El número de familias beneficiadas, alcanzará hasta la cantidad de subsidios s
 8. La operatoria para la entrega de este subsidio especial será la siguiente:
 8.1 Las familias beneficiadas con este subsidio podrán consultar respecto de su beneficio a través de un número telefónico gratuito, que dispondrá el Ministerio de Vivienda y Urbanismo para estos efectos o en el Serviu.
 8.2 Como requisito previo a la entrega de la tarjeta para las compras de materiales, el interesado deberá suscribir ante el Serviu una declaración jurada, la que deberá contener las siguientes estipulaciones:
-8.2.1 Que es propietario, asignatario o cónyuge; o arrendatario de la
-vivienda a intervenir.
-8.2.2 Tanto el propietario como quien postula en calidad de
-arrendatario, asume el compromiso de utilizar los materiales
-adquiridos con el subsidio en el mejoramiento de la vivienda
+8.2.1 Que es propietario, asignatario o cónyuge;
+o arrendatario de la vivienda
+a intervenir.
+8.2.2 Tanto el propietario como quien postula
+en calidad de arrendatario, asume el
+compromiso de utilizar los materiales
+adquiridos con el subsidio en el
+mejoramiento de la vivienda
 catastrada.
 8.2.3 Declara su interés en recibir el subsidio.
 9. Luego de recibida la tarjeta, el beneficiario podrá dirigirse a un establecimiento comercial autorizado, con giro relativo a ferretería y provisión de materiales de construcción, para realizar la compra de materiales y herramientas. Sólo estará permitido un máximo de cuatro compras.
