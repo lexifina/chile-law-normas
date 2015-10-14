@@ -1,0 +1,5 @@
+DETERMINA PRECIOS DE REFERENCIA PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 506 exento.- Santiago, 13 de octubre de 2015.
+Visto:
+Lo dispuesto en el DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 18.502, que establece impuestos a combustibles que señala; en la ley Nº 20.765, que crea mecanismo de estabilización de precios de los combustibles que indica, modificada por la ley Nº 20.794; el decreto supremo Nº 1.119, de 2014, del Ministerio de Hacienda, que aprueba reglamento para la aplicación del mecanismo de estabilización de precios de los combustibles, creado por la ley Nº 20.765; el oficio ordinario Nº 462/2015, de la Comisión Nacional de Energía; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
