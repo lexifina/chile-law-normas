@@ -1,0 +1,7 @@
+OTORGA A OCTOPUS LNG SpA. CONCESIÓN DEFINITIVA DE TRANSPORTE DE GAS DE RED, EN LA COMUNA DE PENCO, OCTAVA REGIÓN DEL BIOBÍO
+Núm. 60.- Santiago, 4 de junio de 2015.
+Visto:
+Lo dispuesto en el decreto con fuerza de ley Nº 323 de 1931 y sus modificaciones, del Ministerio del Interior; en el decreto supremo Nº 263 de 1995, del Ministerio de Economía, Fomento y Reconstrucción , que aprueba el "Reglamento sobre Concesiones Provisionales y Definitivas para la Distribución y Transporte de Gas"; en el decreto supremo Nº 280, de 2009 del Ministerio de Economía, Fomento y Reconstrucción, que aprueba "Reglamento de Seguridad para el Transporte y Distribución de Gas de Red"; en la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y en el decreto supremo Nº 19 del 2001, del Ministerio Secretaría General de la República; y lo informado por la Superintendencia de Electricidad y Combustibles mediante oficio Ord. Sec Nº 5423, ACC 1143252, DOC 933640, de fecha 24 de abril de 2015.
+Considerando:
+Que mediante oficio Ord. SEC Nº 5423, ACC 1143252, DOC 933640, de fecha 24 de abril de 2015, el que pasa a formar parte del presente acto administrativo de acuerdo a lo dispuesto en el artículo 41 de la Ley Nº 19.880, la Superintendencia de Electricidad y Combustibles ha informado favorablemente la solicitud de concesión definitiva de transporte de gas natural en la comuna de Penco, VIII Región del Biobío realizada por la empresa Octopus LNG SpA.,
+Decreto:

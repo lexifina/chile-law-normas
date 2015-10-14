@@ -1,0 +1,1 @@
+Artículo décimo octavo. La concesión queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia. El concesionario deberá asimismo dar cumplimiento a las normas técnicas establecidas que se establezcan en el futuro en conformidad al DFL 323, de 1931, del Ministerio del Interior, y sus modificaciones.
