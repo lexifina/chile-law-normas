@@ -1,0 +1,1 @@
+Artículo vigésimo primero. La concesión que se otorga mediante el presente decreto, no exime de la responsabilidad de obtener en su caso, los demás permisos o autorizaciones que pudieran ser ordenados por la autoridad competente, en virtud del ordenamiento jurídico vigente.

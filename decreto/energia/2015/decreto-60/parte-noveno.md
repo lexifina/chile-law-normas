@@ -1,0 +1,1 @@
+Artículo noveno. El gas a transportar en el gasoducto está compuesto principalmente por metano (aproximadamente un 95%) y cumplirá con las especificaciones de la Norma Chilena NCh2264:2014 "Gas natural-Especificaciones", o la disposición que la reemplace.
