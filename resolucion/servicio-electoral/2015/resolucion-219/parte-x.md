@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Alianza Democrática Nacional".
+2.- Requiérase a don Clovis Toro Campos, abogado, Notario Público Titular de la Décimo Tercera Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución de la entidad denominada "Alianza Democrática Nacional", en formación, otorgada en esa Notaría con fecha 14 de octubre de 2014.
