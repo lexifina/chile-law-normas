@@ -1,0 +1,3 @@
+Artículo segundo. Defínase la longitud aproximada del trazado del gasoducto denominado "Gasoducto Biobío" en 13 kilómetros el cual se encontrará enterrado en toda su extensión. El gasoducto tendrá una capacidad máxima operacional de transporte de 15 MMm³S/d (quince millones de metros cúbicos estándar por día) y se construirá utilizando un ducto de acero de calidad API 5L X70 Gr B y diámetro nominal NPS 20" que permitirá operar a una máxima presión de operación admisible (MAOP) de 9,756 MPa. La presión de inyección de gas podrá variar entre 6,5 MPa y 9,756 MPa, según sean los requerimientos técnicos de operación del gasoducto.
+A continuación, se indican los puntos de origen y destino del Gasoducto Biobío, de acuerdo al plano General de las Obras 2590-PC09-001.
+.
