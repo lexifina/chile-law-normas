@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Corte Permanente de Arbitraje relativo al Establecimiento de Dependencias de la Corte Permanente de Arbitraje en Chile, suscrito en Santiago, Chile, el 13 de diciembre de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
