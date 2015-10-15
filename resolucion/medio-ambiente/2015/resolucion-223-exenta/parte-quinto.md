@@ -1,0 +1,1 @@
+Artículo quinto. Componente, subcomponente y variables ambientales que serán objeto de muestreo, medición, análisis y/o control. Se deberá indicar el componente y los subcomponentes, cuando corresponda. Para cada uno de ellos, se deberán identificar las variables ambientales asociadas y el objetivo del plan de seguimiento.
