@@ -1,1 +1,0 @@
-Artículo quinto. Efectos del incumplimiento de las instrucciones y normas de carácter general. El incumplimiento de las instrucciones y normas de carácter general impartidas en el presente instrumento configurarán la infracción de las letras a) y e) del artículo 35 de la ley, y facultará a la Superintendencia para ejercer su potestad sancionadora de conformidad a la ley.
