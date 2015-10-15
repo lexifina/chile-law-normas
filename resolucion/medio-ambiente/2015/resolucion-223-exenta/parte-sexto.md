@@ -1,0 +1,1 @@
+Artículo sexto. Impacto ambiental y sus medidas asociadas. El plan de seguimiento deberá ser elaborado con relación al impacto ambiental considerado en la evaluación, la forma en que las medidas asociadas se harán cargo de cada impacto y la proyección del comportamiento de la variable ambiental en el tiempo.

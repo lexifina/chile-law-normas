@@ -1,0 +1,1 @@
+Artículo vigésimo quinto. Plazo y frecuencia de entrega de la información. La información deberá ser remitida directamente a la Superintendencia del Medio Ambiente, dentro del plazo y frecuencia establecidos en la respectiva Resolución de Calificación Ambiental.

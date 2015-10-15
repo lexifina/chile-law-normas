@@ -1,0 +1,1 @@
+Artículo primero. Bases del seguimiento ambiental. La elaboración de un plan de seguimiento, deberá considerar el componente y subcomponente ambiental, cuando corresponda, la variable a evaluar y los parámetros que serán medidos con dicho propósito.
