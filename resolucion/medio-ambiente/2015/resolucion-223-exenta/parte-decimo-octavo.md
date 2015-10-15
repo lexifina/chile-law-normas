@@ -1,0 +1,1 @@
+Artículo décimo octavo. Objetivos. Los informes de seguimiento ambiental deberán presentar los objetivos en los cuales se fundamenta el muestreo, medición, análisis y/o control de los parámetros considerados en la resolución de calificación ambiental.

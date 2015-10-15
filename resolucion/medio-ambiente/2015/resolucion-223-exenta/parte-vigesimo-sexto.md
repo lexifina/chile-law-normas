@@ -1,0 +1,1 @@
+Artículo vigésimo sexto. Forma y modo de entrega. La información deberá ser remitida a la Superintendencia del Medio Ambiente de acuerdo a los formatos establecidos para el ingreso de información en el Sistema Electrónico de Seguimiento Ambiental.

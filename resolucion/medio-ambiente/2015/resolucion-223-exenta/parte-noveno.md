@@ -1,0 +1,1 @@
+Artículo noveno. Los límites considerados en la evaluación. El plan de seguimiento deberá indicar los límites de los parámetros que han sido considerados en la evaluación de impacto ambiental, indicando su origen y/o referencia.

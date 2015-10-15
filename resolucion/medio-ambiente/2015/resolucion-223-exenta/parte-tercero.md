@@ -1,0 +1,1 @@
+Artículo tercero. Destinatarios. Los proponentes de un proyecto o actividad que ingrese al Sistema de Evaluación de Impacto Ambiental por medio de un Estudio de Impacto Ambiental, deberán elaborar el plan de seguimiento para cada fase del proyecto o actividad durante la cual se realizará muestreo, medición, análisis y/o control, considerando cada variable ambiental.
