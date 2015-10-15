@@ -1,0 +1,2 @@
+Artículo vigésimo segundo. Conclusiones. Los informes de seguimiento ambiental deberán finalizar con las conclusiones asociadas al período de muestreo, medición, análisis y/o control, según corresponda, dando cuenta del objetivo del seguimiento ambiental y una valoración sobre el comportamiento y evolución de las variables ambientales en el tiempo.
+Las conclusiones deberán ser expresadas en función de las proyecciones realizadas en la evaluación ambiental, considerando los resultados de informes anteriores y/o reportados.

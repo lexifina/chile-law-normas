@@ -1,0 +1,1 @@
+Artículo décimo tercero. Plan de seguimiento definitivo. Sin perjuicio de la propuesta que el titular presente en el Estudio de Impacto Ambiental respectivo, durante la ejecución del proyecto deberá ceñirse a las condiciones establecidas en el plan de seguimiento contenido en la resolución de calificación ambiental.
