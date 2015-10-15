@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS PARA EFECTUAR FAENAS DE LIMPIEZA, HIGIENE Y REPARACIÓN DEL CIERRO PERIMETRAL DE PROPIEDAD QUE INDICA
+Secc. 1ª Núm. 2.674.- Las Condes, 31 de agosto de 2015.
+Vistos y teniendo presente:
+El ingreso Insp. Nº 987/2015 y las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en calle San Vicente Ferrer Nº 2428, con Rol de Avalúo 2872-66, de propiedad del Sr. Martín Ignacio Urrutia Vio; el certificado de avalúo de fecha 10 de junio de 2015, el Inf. Dom. Nº 316 de fecha 11 de junio de 2015 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones, lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley Nº 19.880, y en uso de las facultades que me confieren los Arts. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
