@@ -1,0 +1,1 @@
+Artículo décimo segundo. Período, frecuencia y plazo de entrega de los informes de seguimiento. Se deberá indicar el período, la frecuencia y los plazos, en los cuales se enviarán a la Superintendencia del Medio Ambiente los informes de seguimiento ambiental.
