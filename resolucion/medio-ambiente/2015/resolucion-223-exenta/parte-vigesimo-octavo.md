@@ -1,0 +1,4 @@
+Artículo vigésimo octavo. Remisión de información. La información deberá ser remitida a la Superintendencia del Medio Ambiente, del siguiente modo:
+a) La información deberá ser ingresada en el Sistema Electrónico de Seguimiento Ambiental, al cual se accede a través del sitio web http://www.sma.gob.cl;
+b) Una vez ingresada la información al Sistema Electrónico de Seguimiento Ambiental, se generará un comprobante electrónico, el cual deberá ser conservado por el titular para los fines pertinentes.
+Las declaraciones de emisiones consideradas en las normas de emisión y los planes de prevención y/o descontaminación ambiental, no formarán parte del plan de seguimiento. Las fuentes emisoras, deberán reportar sus reportes de acuerdo a las instrucciones dictadas por la Superintendencia del Medio Ambiente para cada instrumento en específico.

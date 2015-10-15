@@ -1,0 +1,1 @@
+Artículo décimo sexto. Resumen. Los informes de seguimiento ambiental deberán presentar una breve síntesis que considere los principales resultados, análisis y conclusiones del respectivo seguimiento ambiental, incluyendo las desviaciones fundamentales de los parámetros de las variables ambientales.
