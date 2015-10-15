@@ -1,1 +1,0 @@
-Artículo tercero. Plazo y frecuencia de entrega de la información requerida. La información requerida deberá ser remitida directamente a esta Superintendencia, dentro del plazo y con la frecuencia y periodicidad establecidas en la respectiva Resolución de Calificación Ambiental.
