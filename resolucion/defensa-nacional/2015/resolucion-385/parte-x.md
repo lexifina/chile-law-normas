@@ -1,0 +1,2 @@
+Por resolución DGTM. y MM. Ord. Nº 12600/385 Vrs., de fecha 7 de septiembre de 2015, se modifica resolución DGTM. y MM. Ord. Nº 12600/246 Vrs., de fecha 23 de mayo de 2003, que fija el equipo mínimo obligatorio de dispositivos y medios de salvamento para las naves mayores que indica.
+El texto íntegro de esta resolución modificatoria, está publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
