@@ -1,1 +1,0 @@
-Artículo tercero transitorio.- En tanto no se definan en los planes de prevención y/o descontaminación las metodologías de pronóstico de acuerdo al artículo 5º del presente decreto, se entenderá subsistente lo dispuesto en el artículo 4º del decreto Nº59 señalado.
