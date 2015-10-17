@@ -1,0 +1,1 @@
+Séptimo: Dispóngase que la Sección de Contabilidad de la Unidad Matriz, perciba e impute estos ingresos como operacionales propios del Servicio, al Subtítulo 07, Item 02, del clasificador presupuestario.
