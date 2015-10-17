@@ -1,0 +1,1 @@
+Tercero: Desígnase responsable de la ejecución del programa al Jefe del Departamento de Tasaciones, quien deberá firmar cada certificado emitido en el desarrollo de este programa, quien podrá delegar dicha función, sin perjuicio de su responsabilidad administrativa en lo obrado.
