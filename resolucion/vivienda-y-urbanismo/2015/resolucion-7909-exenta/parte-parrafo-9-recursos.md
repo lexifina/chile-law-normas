@@ -1,0 +1,5 @@
+Párrafo 9º: Recursos
+33. Los recursos involucrados para la selección de postulantes son los siguientes:
+.
+34. El número de postulantes seleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla inserta en el Resuelvo 33, incluidos sus respectivos servicios de asistencia técnica y los subsidios complementarios si corresponde, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución de la Ministra de Vivienda y Urbanismo.
+35. El monto promedio de subsidio a considerar para los efectos de imputar la selección de beneficiarios del presente Llamado a los recursos que dispone la resolución citada en el Visto c), para todas las regiones del país, será de 780 Unidades de Fomento para postulaciones a Construcción de Vivienda Nueva, y de 250 Unidades de Fomento para postulaciones a Mejoramiento y Ampliación de Vivienda, sin perjuicio que para su aplicación efectiva deba determinarse el valor real de pago que resulte de acuerdo a los montos de subsidios base y complementarios indicados en los Resuelvo 11 y 12 de la presente resolución, si corresponden.
