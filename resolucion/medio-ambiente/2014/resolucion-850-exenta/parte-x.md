@@ -1,4 +1,0 @@
-1º Iníciese el proceso de revisión de norma de calidad primaria para material particulado respirable MP10 (DS Nº20 de 2013, del Ministerio del Medio Ambiente).
-2º Fórmese un expediente para la tramitación del proceso de revisión de la referida norma de calidad.
-3º Fíjase como fecha límite para la recepción de antecedentes sobre los contenidos a revisar respecto de la norma, el día número 70, contado desde la fecha de publicación de la presente resolución en el Diario Oficial. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en las oficinas del Ministerio o en sus Secretarías Regionales Ministeriales, o bien, en formato digital en la casilla electrónica revisionMP10@mma.gob.cl
-4º Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio.
