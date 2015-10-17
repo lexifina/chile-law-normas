@@ -1,0 +1,2 @@
+1º.- Desígnase, a contar del 8 de septiembre de 2015, General Director de Carabineros (Grado 1), al General Inspector (Grado 2) del Escalafón de Orden y Seguridad de Carabineros Villalobos Krumm, Bruno Arnoldo (RUN. Nº 7.667.700-K), quien a contar desde igual fecha, asume el Mando de Carabineros de Chile.
+2º.- Otórgase la condecoración "Presidente de la República" en el grado de "Collar de la Gran Cruz", y extiéndase el diploma respectivo, al General Director de Carabineros Villalobos Krumm, Bruno Arnoldo.
