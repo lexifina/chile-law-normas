@@ -1,1 +1,0 @@
-Artículo segundo transitorio.- Las mediciones efectuadas con anterioridad a la entrada en vigencia del presente decreto podrán ser utilizadas para la determinación de la superación de las normas de calidad a la que se refiere el presente decreto.
