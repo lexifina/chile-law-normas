@@ -1,0 +1,2 @@
+Segundo: Apruébase la ejecución del Programa de Certificación de Metales Nobles al Público, que consiste en el análisis de especies metálicas de cualquier tipo con el método de fluoración de rayos X vía Espectrómetro.
+Para lo anterior, se descartará que la especie presente trabajo de galvanoplastia, enchape o relleno de metal o sustancia distinta a la superficie, a través del examen de medición de consistencia por ultrasonido con instrumento denominado Medidor de Espesores por Ultrasonido.
