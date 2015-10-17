@@ -1,0 +1,7 @@
+Cuarto: Establécese el siguiente procedimiento para la ejecución del programa:
+a) Se publicitará en el sitio web institucional un banner que informará al público en general de la prestación del servicio de Certificación de Metales Nobles, su modalidad de acceso a la prestación, los alcances de la certificación y los costos del mismo para el usuario.
+b) Igualmente, junto con el banner mencionado se insertará un módulo que permita, mediante el ingreso del Nº de Certificado acceder a la visualización del mismo, información que deberá ser aportada oportunamente por el Departamento de Tasaciones al Sub Departamento de Informática.
+c) En el banner mencionado se informará el Nº telefónico del Departamento de Tasaciones donde se podrá solicitar hora de atención y toda la información necesaria para efectuar el procedimiento de certificación.
+d) El Procedimiento se efectuará única y exclusivamente en el Laboratorio de la Escuela de Tasadores, ubicado en San Pablo 1130, tercer piso, de la comuna de Santiago.
+e) El certificado tiene por objeto exclusivamente, servir de comprobante al peticionario del servicio de la naturaleza de la especie presentada a análisis y que solo considera la certificación de oro en todas sus leyes, platino y plata y sus diversas ligas, no válido como medio de prueba de legitimidad para transacciones u otras diligencias entre particulares o instituciones.
+f) El certificado no contendrá identificación de persona o institución alguna.
