@@ -1,0 +1,1 @@
+Acéptase, a contar del día 10 de agosto de 2015, la renuncia voluntaria presentada por don Cristián Luciano Martínez González, RUT 12.620.494-9, Secretario Regional Ministerial de Gobierno de la Región de Coquimbo, funcionario de planta, grado 5 de la E.U.S.
