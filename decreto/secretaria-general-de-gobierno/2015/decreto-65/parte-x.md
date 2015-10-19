@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del día 10 de agosto de 2015, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Coquimbo de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 5 de la E.U.S., a don Bernardo Antonio Salinas Maya, RUT 10.033.869-6.
+2. Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
