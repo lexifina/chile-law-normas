@@ -1,0 +1,7 @@
+1.- Los recursos comprometidos, para la selección del mes de septiembre de 2015, para el desarrollo de proyectos del programa de protección al patrimonio familiar, para viviendas cuyos barrios hayan sido seleccionados el año 2014 a través del programa "Quiero Mi Barrio", para la Región de La Araucanía, se indican en Res. exenta Nº 1.400/2015 de V. y U., los que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica y se distribuirán de conformidad a lo que se indica:
+.
+2.- Apruébense las nóminas de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondientes al mes de septiembre de 2015, en la Región de La Araucanía, de acuerdo con lo dispuesto en la resolución exenta Nº 1.400 (V. y U.) de 2015.
+Estas nóminas se adjuntan y se entenderán formar parte de la presente resolución.
+3.- Fíjese el número de postulantes seleccionados en la Región de La Araucanía de acuerdo a la distribución regional de recursos consignada en el resuelvo número 1, según se indica en la tabla que a continuación se inserta:
+.
+4.- Publíquese, en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán informadas las nóminas de postulantes seleccionados y los respectivos proyectos, conforme al cuadro inserto en el resuelvo Nº 3 precedente, las que deberán contener a lo menos, la comuna, el Título y la modalidad de proyecto del cual se trate y la individualización de cada postulante.
