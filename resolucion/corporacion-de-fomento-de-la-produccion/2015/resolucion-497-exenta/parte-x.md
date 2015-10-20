@@ -8,32 +8,16 @@ O
 1.1 OBJETIVO
 El Programa "Nodos Programas Estratégicos para la Competitividad", en adelante "Nodos Estratégicos", tiene como objetivo contribuir a resolver fallas de coordinación entre actores públicos y privados que conformen un determinado sector o plataforma habilitante apoyado por un Programa Estratégico - Diseño, a través de la implementación de metodologías de coordinación, articulación y construcción de capital social, contribuyendo a generar, consensuar y mantener una visión compartida respecto a la oportunidad o desafío de mercado existente, que justifica la priorización de esfuerzos y recursos a través de un Programa Estratégico.
 Los objetivos específicos del Programa Nodos Estratégicos son:
-. Promover y apoyar la construcción del mapa de actores relevantes,
-públicos y privados, que conformen un determinado sector o
-plataforma habilitante con alto potencial de generación de valor
-o crecimiento.
-. Promover, apoyar y facilitar la colaboración entre pares para la
-creación y gestión de capital social entre los actores relevantes
-que conformen un determinado sector o plataforma habilitante,
-como fuente de creación de valor.
-. Implementar un modelo de gobernabilidad y sostenibilidad del
-Programa Estratégico - Diseño a ejecutar.
-. Diseñar y apoyar la ejecución de acciones para la visibilización
-de un Programa Estratégico - Diseño.
+. Promover y apoyar la construcción del mapa de actores relevantes, públicos y privados, que conformen un determinado sector o plataforma habilitante con alto potencial de generación de valor o crecimiento.
+. Promover, apoyar y facilitar la colaboración entre pares para la creación y gestión de capital social entre los actores relevantes que conformen un determinado sector o plataforma habilitante, como fuente de creación de valor.
+. Implementar un modelo de gobernabilidad y sostenibilidad del Programa Estratégico - Diseño a ejecutar.
+. Diseñar y apoyar la ejecución de acciones para la visibilización de un Programa Estratégico - Diseño.
 Un proyecto Nodos Estratégicos podrá orientar su plan de trabajo a cumplir todos o parte de los objetivos específicos aquí expuestos.
 1.2. RESULTADOS ESPERADOS
 Los principales resultados esperados son:
-. Instancia de diálogo constituida con los principales actores
-estratégicos del sector público, privado, ámbito académico o
-de investigación, involucrados directamente con un sector
-y/o plataforma habilitante, siendo parte efectiva de redes
-de colaboración como base para el desarrollo exitoso de un
-Programa Estratégico.
-. Visión compartida de la oportunidad y/o desafío de mercado del
-sector y/o plataforma habilitante entre todas las Entidades
-Participantes.
-. Programa estratégico difundido a través de medios especializados
-y masivos a los actores sociales y económicos del territorio.
+. Instancia de diálogo constituida con los principales actores estratégicos del sector público, privado, ámbito académico o de investigación, involucrados directamente con un sector y/o plataforma habilitante, siendo parte efectiva de redes de colaboración como base para el desarrollo exitoso de un Programa Estratégico.
+. Visión compartida de la oportunidad y/o desafío de mercado del sector y/o plataforma habilitante entre todas las Entidades Participantes.
+. Programa estratégico difundido a través de medios especializados y masivos a los actores sociales y económicos del territorio.
 1.3. PLAZOS
 El plazo de ejecución para realizar las actividades del Proyecto no podrá ser superior a 2 años, debiendo renovarse anualmente.
 La fecha de inicio del Proyecto será aquella de la total tramitación de la resolución de CORFO que ejecuta el acuerdo que aprobó el Proyecto y le asignó los recursos.
@@ -59,15 +43,16 @@ Son las entidades que darán pertinencia al proyecto, tanto públicos como priva
 El cumplimiento de los requisitos para ser calificado como Participantes deberá ser realizada en forma previa a su incorporación al proyecto, por la Entidad Ejecutora, informándose dicha calificación a la Entidad Gestora en sus informes.
 c) ASOCIADOS/AS
 Son una o más personas naturales o jurídicas, públicas o privadas, con o sin fines de lucro que concurren cofinanciando el proyecto. Además podrán concurrir Órganos de la Administración Pública, Gobiernos Regionales y Municipalidades.
-3. COFINANCIAMIENTO
-El cofinanciamiento de CORFO para la ejecución de un Proyecto Nodos Estratégicos no podrá exceder el 90% del costo total anual del Proyecto, con un tope de $40.000.000.- (cuarenta millones de pesos) anuales.
-El 10% restante deberá ser cofinanciado por el o los/as Asociados/as y deberá ser pecuniario.
+3.- COFINANCIAMIENTO
+El cofinanciamiento de Corfo para la ejecución de un Proyecto Nodos Estratégicos no podrá exceder el 90% del costo total anual del Proyecto, con un tope de $40.000.000.- (cuarenta millones de pesos) anuales.
+La diferencia restante deberá ser cofinanciada por el/los Asociado/s y esta ascenderá al menos al 10% del costo total del proyecto si es aporte pecuniario o al 20% del costo total del proyecto si es aporte valorado.
+El aporte valorado podrá consistir en recursos humanos, infraestructura y equipamientos y pasajes destinados a la ejecución del proyecto, los que deberán ser declarados al postular el proyecto.
 Con estos recursos podrán cofinanciarse todas aquellas actividades contenidas en el Plan de Trabajo. Tales actividades podrán ser:
 . Diagnósticos sectoriales específicos y Diagnóstico de empresas/entidades participantes para la detección de brechas.
-. Contratación de expertos (consultora, universidad, etc.) para el diseño, gestión y ejecución del plan trabajo propuesto para cumplir el objetivo del proyecto.
+. Contratación de expertos (consultora, universidad, etc.) para el diseño, gestión y ejecución del plan de trabajo propuesto para cumplir el objetivo del proyecto.
 . Implementación de plataformas virtuales de difusión y vinculación.
-. Capacitaciones, talleres y asistencias técnicas orientadas a adoptar y aplicar herramientas y/o metodologías para la creación y gestión de capital social.
-. Actividades de vinculación con y entre actores relevantes (públicos y privados) del territorio atingentes al Programa estratégico.
+. Capacitaciones, talleres y asistencias técnicas orientadas a adoptar y aplicar herramientas y/o metodologías para la creación y gestión de Capital social.
+. Actividades de vinculación con y entre actores relevantes (públicos y privados) del territorio atingentes al Programa Estratégico.
 . Diseño y ejecución de plan de trabajo para la adopción de capacidades habilitantes para la implementación y ejecución de un Programa Estratégico.
 . Realización de seminarios, cursos o talleres en temáticas que permitan lograr los resultados esperados del Proyecto.
 . Generación y transferencia de información relevante para cumplir el objetivo del proyecto.
