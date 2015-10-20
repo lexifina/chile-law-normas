@@ -1,0 +1,1 @@
+Primero: Derógase la resolución Nº 1.058 de 14 de diciembre de 1984 que fija derechos y comisiones a que se refiere el artículo 6 letra c) del DFL Nº 33 de 1983 y toda otra instrucción o acto anterior incompatible con lo que a continuación se regula;
