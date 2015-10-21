@@ -1,0 +1,9 @@
+I. Selecciona postulantes y compromete recursos para la Región de Antofagasta, conforme lo dispuesto en el primer resuelvo de la resolución Nº 923 (V. y U.), de 11 de febrero de 2015, que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
+.
+II. El aporte de los vecinos responde a 1 UF por beneficiario del Condominio Capitán Dávila 1, 2 y 3 y Capitán Dávila 1 de la comuna de Antofagasta, según lo indica el numeral 23 de la resolución exenta Nº 923 (V. y U.), de fecha 11 de febrero de 2015.
+III. Fíjese el número de postulantes seleccionados en la Región Antofagasta, los que serán beneficiados conforme a los recursos disponibles para este llamado, los cuales ascienden a la suma de 21.975 UF, conforme a lo señalado en el resuelvo Nº 13 de la resolución exenta Nº 923, de 11 de febrero de 2015, ya señalada en los vistos de la presente resolución, según se indica en la tabla que a continuación se inserta:
+.
+IV. Apruébense las siguientes nóminas de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondientes al mes de septiembre de 2015, de acuerdo con lo dispuesto en el resuelvo número 1 de la resolución exenta Nº 923 (V. y U.), de 2015:
+.
+V. Publíquese la presente resolución en el Diario Oficial de conformidad a lo dispuesto en el artículo 27 del DS 255 (V. y U.), de 2006.
+VI. Ordénese a Serviu Región de Antofagasta para publicar en un periódico de circulación regional un aviso que indique el lugar y la fecha en que serán publicadas las nóminas de postulantes seleccionados y los respectivos proyectos, las que deberán contener a lo menos el título del cual se trate, el nombre del grupo y el nombre de cada postulante con su respectiva Cédula Nacional de Identidad, el nombre del proyecto y el puntaje obtenido por el grupo o persona.
