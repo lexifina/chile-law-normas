@@ -1,0 +1,8 @@
+MODIFICA DECRETOS SUPREMOS Nº 80 DE 2004, Y Nº 1, DE 1994, AMBOS DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, SUBSECRETARÍA DE TRANSPORTES EN EL SENTIDO QUE INDICA
+Núm. 130.- Santiago, 19 de junio de 2015.
+Visto:
+Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el artículo 3º de la ley 18.696; la ley Nº 18.059; el decreto con fuerza de ley Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.290, de Tránsito; el decreto con fuerza de ley Nº279, de 1960; el decreto con fuerza de ley Nº 343, de 1953; el decreto ley Nº 557, de 1974; el decreto supremo Nº 80, de 2004, que Reglamenta el Transporte Privado Remunerado de Pasajeros; y el decreto supremo Nº 1, de 1994, que dispone medidas aplicables a vehículos de servicios de locomoción colectiva urbana en ciudades que indica, ambos del Ministerio de Transportes y Telecomunicaciones; y las demás normas aplicables.
+Considerando:
+Que es necesario adecuar la normativa sobre el transporte privado remunerado de pasajeros a las diversas realidades del país, permitiendo la prestación de estos servicios en tipos de vehículos que no se encuentran actualmente regulados por la normativa.
+Que, por su parte, resulta necesario adecuar la regulación sobre antigüedad máxima de los buses urbanos que se incorporen al Registro Nacional de Servicios de Transporte Público Remunerado de Pasajeros que operen en la ciudad de Curicó, permitiendo de esa manera que la autoridad regional establezca, por resolución, la antigüedad máxima para incorporarse a tales servicios,
+Decreto:
