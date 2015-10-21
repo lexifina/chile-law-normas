@@ -1,0 +1,2 @@
+Anótese, publíquese y archívese.- Por orden de la Presidenta de la República.- Máximo Pacheco M., Ministro de Energía.
+Lo que transcribo a Ud., Hernán Moya Bruzzone, Jefe División Jurídica, Subsecretaría de Energía.
