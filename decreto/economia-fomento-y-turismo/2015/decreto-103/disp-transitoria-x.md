@@ -1,0 +1,2 @@
+Artículo transitorio: En caso que durante el año 2015 se verifique la hipótesis señalada en el artículo 27 de la Ley General de Pesca y Acuicultura, la primera subasta se realizará en el plazo máximo de 2 meses, contado desde la publicación de la resolución a que hace mención el artículo 2 del presente Reglamento.
+La mencionada resolución deberá ser publicada en el plazo de 10 días hábiles contado desde la publicación del presente Reglamento.
