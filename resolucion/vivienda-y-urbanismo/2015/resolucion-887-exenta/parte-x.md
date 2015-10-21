@@ -1,0 +1,9 @@
+I) Selecciona postulantes y compromete recursos asignados a la Región de Antofagasta, conforme a lo señalado en resolución exenta Nº 376 de 1 de junio de 2015, para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar para la Región de Antofagasta, que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
+.
+II) El aporte de los vecinos responde a 1 UF por beneficiario adulto mayor y a 3 UF respecto de otros postulantes, según lo indica el numeral 10 de la parte resolutiva de la resolución exenta Nº 376 (V. y U.), de 2015.
+III) Fíjese el número de postulantes seleccionados en la Región Antofagasta, los que serán beneficiados conforme a los recursos disponibles para este llamado, los cuales ascienden a la suma de 34.077 UF, conforme a lo señalado en el resuelvo Nº 6 de la resolución exenta Nº 376, ya señalada en los vistos de la presente resolución, según se indica en la tabla que a continuación se inserta:
+.
+IV) Aprueba las siguientes nóminas de postulantes seleccionados en el mes de septiembre de 2015 para el otorgamiento de subsidios habitacionales, de acuerdo con lo dispuesto en el resuelvo número 1 de la resolución exenta Nº 376 (V. y U.), de 2015:
+.
+V) Publíquese la presente resolución en el Diario Oficial de conformidad a lo dispuesto en el artículo 27 del DS 255 (V. y U.), de 2006.
+VI) Ordénese a Serviu Región de Antofagasta, para publicar en un periódico de circulación regional, un aviso que indique el lugar y la fecha en que serán publicadas las nóminas de postulantes seleccionados y los respectivos proyectos, las que deberán contener a lo menos, el Título del cual se trate, el nombre del grupo y el nombre de cada postulante con su respectiva Cédula Nacional de Identidad, el nombre del proyecto y el puntaje obtenido por el grupo o persona.
