@@ -1,0 +1,1 @@
+Artículo único transitorio.- El presente Reglamento comenzará a regir conjuntamente con la ley Nº 20.830, sin perjuicio de aquellas medidas que el Ministerio de Justicia y el Servicio de Registro Civil e Identificación deban adoptar previamente para la adecuada ejecución de dicha ley y de este cuerpo reglamentario.
