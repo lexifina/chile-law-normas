@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 2.858, de 2008 , de este Servicio, que establece requisitos fitosanitarios para la internación de semillas de especies de cultivo industrial de los orígenes que indica, en el sentido de agregar a su resuelvo número 1, las semillas de especies de cultivo industrial que se listan a continuación, en el orden que, alfabéticamente, corresponda a cada semilla, con su respectivo origen y requisito fitosanitario:
+.
