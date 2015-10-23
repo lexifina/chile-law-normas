@@ -3,11 +3,15 @@ Especie Origen Requisito Fitosanitario
 Amaranto
 (Amaranthus México Sin declaraciones adicionales
 Hypochondriacus)
+Argania spinosa (L) Cualquier Sin declaración adicional
+Origen
 Azadirachta indica Estados Unidos Sin declaración adicional
 de Norteamérica
 Camelina
 sativa Estados Unidos Sin declaración adicional
 (Camelina)
+Euphorbia Cualquier Sin declaración adicional
+lathyris l. Origen
 Jatropha
 curcas Guatemala Sin declaración adicional
 (Jatrofa)
@@ -32,6 +36,8 @@ utilizada.
 Jatrofa Paraguay Sin declaraciones adicionales
 (Jatropha
 curcas)
+Moringa Cualquier Sin declaración adicional
+oleifera Lam. Origen
 2. Adicionalmente las semillas deberán cumplir con los requisitos que disponen las regulaciones que fijan las normas para la investigación, producción y comercio de semillas.
 3. Las semillas deben encontrarse libres de suelo y de semillas de malezas cuarentenarias y no cuarentenarias reglamentadas establecidas por las resoluciones respectivas, condición que se verificará en la inspección fitosanitaria en el puerto de ingreso.
 4. Las muestras para evaluación deberán someterse a los mismos requerimientos que las partidas comerciales.
