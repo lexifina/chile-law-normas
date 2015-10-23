@@ -1,0 +1,1 @@
+Artículo octavo: Autorízase a la Tesorería General de la República para condonar los intereses, multas y recargos que origine la mora en el pago anual de las patentes por no uso de derechos de aprovechamiento de aguas referida en el artículo anterior.
