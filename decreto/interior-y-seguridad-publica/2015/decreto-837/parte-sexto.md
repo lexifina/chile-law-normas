@@ -1,0 +1,1 @@
+Artículo sexto: Autorízase a la Tesorería General de la República para suspender, hasta la fecha de expiración de los decretos Nos 354, 355 y 357, las subastas públicas de las propiedades agrícolas ubicadas en dichas áreas, por concepto de deudas morosas en el pago del Impuesto Territorial correspondientes al año 2015.
