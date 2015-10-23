@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CD-105, para la ciudad de Osorno, X Región, por renuncia de su titular, Comunicaciones Radiales Cordillera S.A., RUT 96.592.050-1, de conformidad con lo dispuesto en el artículo 23º de la ley.
