@@ -1,0 +1,3 @@
+1º Modifíquese la entrada en vigencia del período III, indicado en el Resuelvo 1º de la resolución exenta Nº 3.470, de fecha 27/05/2014, y reemplázase el Protocolo de Análisis y/o Ensayos PC Nº 1, de fecha 05/04/2014, de acuerdo a lo siguiente:
+.
+2º Los Organismos de Certificación y Laboratorios de Ensayos que a la fecha de la presente resolución se encuentren autorizados para certificar y ensayar el Protocolo de Análisis y/o Ensayos PC Nº 101, de fecha 05/11/2012, reemplazado por Protocolo de Análisis y Ensayos PC Nº 101, de fecha 04/04/2014, quedan autorizados para certificar y ensayar de acuerdo al Protocolo de Análisis y/o Ensayos, que se indica en el resuelvo precedente.
