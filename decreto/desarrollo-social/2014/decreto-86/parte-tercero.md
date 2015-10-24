@@ -1,2 +1,2 @@
-Artículo tercero: La Comisión velará para que las propuestas formuladas sean relevantes, concretas y eficaces precisando la gradualidad para su implementación.
-La Comisión resumirá su trabajo en un informe final, que deberá ser entregado a la Presidenta de la República a más tardar el 30 de abril de 2015.
+Artículo tercero: La Comisión velará para que las propuestas formuladas sean relevantes, concretas y eficaces, precisando la gradualidad para su implementación.
+La Comisión resumirá su trabajo en un informe final, que deberá ser entregado a la Presidenta de la República, a más tardar, el 31 de marzo de 2016. Con todo, en el evento que a la fecha señalada no se cuente con las conclusiones definitivas que permitan la entrega del citado informe, la Comisión a través de su Secretaría Ejecutiva podrá solicitar aumento de plazo, el cual será concedido mediante oficio de la Presidenta de la República.
