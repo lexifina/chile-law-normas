@@ -1,0 +1,1 @@
+1. Dispónese como nuevo plazo para recibir solicitudes de inscripción al llamado especial efectuado por la resolución exenta Nº 556 (V. y U.), de 2015 , y sus modificaciones, en la modalidad Construcción en Sitio Propio con pago por avance de obras, regulada por el DS Nº 49 (V. y U.), de 2011 , hasta el día 30 de octubre de 2015.
