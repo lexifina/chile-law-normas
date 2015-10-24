@@ -1,0 +1,1 @@
+Artículo segundo: En todo aquello no modificado por el presente decreto, se mantienen vigentes las disposiciones establecidas en el decreto supremo Nº 86, promulgado el 29 de diciembre de 2014, del Ministerio de Desarrollo Social.
