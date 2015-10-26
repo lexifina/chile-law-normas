@@ -1,0 +1,2 @@
+1. Apruébese la asignación de nuevas normas urbanísticas a los terrenos que fueron desafectados en el área urbana, destinados a Vialidad Comunal y Parques Intercomunales, de acuerdo al detalle contenido en los cuadros siguientes, asimilándolas a las de la zona predominante de las adyacentes al terreno, manteniendo las áreas de restricción y condicionamientos vigentes de acuerdo a las factibilidades territoriales, cuando corresponda:
+.
