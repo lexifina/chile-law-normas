@@ -1,0 +1,5 @@
+1. Apruébase la propuesta de Bases Administrativas y Técnicas y Anexos del "Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales Coquimbo", año 2015, que serán sometidos a la consideración y aprobación del respectivo Consejo Regional, cuyos textos pasan a formar parte integrante de la presente resolución exenta.
+2. El Secretario Regional Ministerial de Gobierno ejercerá las facultades que le entrega el Reglamento del Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales, sin necesidad de actos delegatorios por parte de este Ministerio.
+3. Impútase, el gasto efectivamente irrogado al Subtítulo 24, Ítem 03, Asignación 316, del presupuesto vigente para este Ministerio.
+4. Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimare procedentes.
+5. Las bases administrativas y anexos que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodemedios.gob.cl.
