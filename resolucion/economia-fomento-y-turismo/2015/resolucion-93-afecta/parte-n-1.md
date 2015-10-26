@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.861, de 2015, y el Acuerdo de Consejo Nº2.872, de 2015, por los cuales se aprobó y modificó, respectivamente, el "Comité de Programas e Iniciativas Estratégicas", y fijó normas por las cuales deberá regirse.
