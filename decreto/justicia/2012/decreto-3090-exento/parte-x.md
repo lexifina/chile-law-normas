@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club de Rodeo Chileno de Florida", con domicilio en la Provincia de Concepción, Octava Región del Biobío, y personalidad jurídica concedida por decreto supremo de Justicia Nº1276, de 21 de diciembre de 1987, en los términos que da testimonio el instrumento protocolizado bajo el Nº80, con fecha 30 de noviembre de 2011, en la Notaría de Florida, de don Ricardo Moscoso Bustamante.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Club de Rodeo Chileno de Florida".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
