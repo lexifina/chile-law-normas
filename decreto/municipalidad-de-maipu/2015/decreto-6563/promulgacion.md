@@ -1,0 +1,2 @@
+Publíquese en Diario Oficial, comuníquese, transcríbase a todas las Direcciones Municipales, al H. Concejo Municipal, Secretaría Municipal y archívese copia final en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Seremi Metropolitana Minvu y en el propio Municipio.- Christian Vittori Muñoz, Alcalde de la Ilustre Municipalidad de Maipú.- José Gustavo Ojeda Espinoza, Secretario Municipal.
+Lo que comunico a Ud. para su conocimiento y fines consiguientes.- José Gustavo Ojeda Espinoza, Secretario Municipal.
