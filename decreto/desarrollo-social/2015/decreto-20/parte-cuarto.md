@@ -1,0 +1,1 @@
+Cuarto.- Ratifícase como consejeros integrantes del Comité Consultivo del Adulto Mayor en calidad de académica de Universidad del Estado o reconocida por este a la Sra. Juana Silva Opazo, RUT Nº 6.714.897-5, Académica de la Universidad de Chile y el Sr. Marcelo Piña Morán, RUT Nº 11.676.834-8, Académico de la Universidad Católica del Maule.
