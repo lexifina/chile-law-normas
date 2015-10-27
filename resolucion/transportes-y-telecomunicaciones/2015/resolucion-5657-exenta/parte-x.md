@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de excluir en la misma las comunas de Ovalle, IV Región; Licantén y Molina, VII Región; Ercilla y Pucón, IX Región; y Ñuñoa-Macul, Región Metropolitana, las que en consecuencia, estarán disponibles en el concurso del Tercer Cuatrimestre de 2015.
