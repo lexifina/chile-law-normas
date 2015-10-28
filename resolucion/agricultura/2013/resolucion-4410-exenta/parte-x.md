@@ -1,7 +1,7 @@
 1. Establécense las exigencias sanitarias para internar semen de pequeños rumiantes (ovinos y caprinos) a Chile.
 2. A. CERTIFICACIÓN SANITARIA
 a. Del País o Zona de procedencia
-El país o la zona de procedencia está declarado oficialmente libre de Fiebre Aftosa con o sin vacunación, Viruela Ovina y Caprina, Peste de Pequeños Rumiantes ante la Organización Mundial de Sanidad Animal (OIE) y esta condición sanitaria ha sido evaluada favorablemente por Chile.
+El país o la zona de procedencia está declarado oficialmente libre de Fiebre Aftosa sin vacunación, Viruela Ovina y Caprina, Peste de Pequeños Rumiantes ante la Organización Mundial de Sanidad Animal (OIE) y esta condición ha sido evaluada favorablemente por Chile.
 b. Del Centro de Recolección y Procesamiento de Semen
 i. Está autorizado para exportar, es controlado e inspeccionado por la Autoridad Sanitaria Competente del país de origen.
 ii. Se encuentra habilitado por el Servicio Agrícola y Ganadero (SAG) para exportar a Chile, en conformidad con la legislación chilena vigente y cumple los requisitos señalados por el Código Sanitario de los Animales Terrestres de la OIE, en su última versión.
@@ -44,4 +44,4 @@ e. Fecha de recolección del semen.
 f. Número de dosis por cada donador.
 g. Identificación de las unidades de inseminación (pajuelas, ampollas o tubos).
 h. Unidades de embalaje.
-3. Derógase la resolución Nº5.895, de 2010 , que fija exigencias sanitarias para la internación de semen ovino y caprino a Chile.
+3. Derógase la resolución Nº5.895, de 2010, que fija exigencias sanitarias para la internación de semen ovino y caprino a Chile.
