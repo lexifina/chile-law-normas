@@ -2,9 +2,10 @@
 2. Los Embriones/Ovocitos de pequeños rumiantes que se importen a Chile deberán venir amparados por un Certificado Sanitario Oficial que debe ser extendido en la lengua oficial del país de origen y en español.
 3. Requisitos Generales:
 Los embriones/ovocitos objeto de intercambio deberán proceder de equipos de recolección, fijos o móviles o de centros de recolección o producción registrados, autorizados y supervisados para exportar, de conformidad con la legislación vigente en el país de origen y cumple los requisitos señalados por el Código Sanitario de los Animales Terrestres de la OIE, en su última versión.
-4. Requisitos de los Animales Donantes
+Los centros de recolección o producción de los cuales proceden los embriones/ovocitos, no podrán estar situados en un país o zona de condición sanitaria inferior a aquella exigida en la presente resolución para los animales donantes.
+4. Requisitos de los Animales Donantes (machos y hembras)
 a. Del país o zona de procedencia
-El país o la zona de procedencia debe estar declarado libre de Fiebre del Valle del Rift, Pleuroneumonía contagiosa caprina y Peste de los pequeños rumiantes, de acuerdo a lo establecido por el Código Sanitario de los Animales Terrestres.
+El país o la zona de procedencia debe estar declarado libre de Fiebre Aftosa sin vacunación, Fiebre del Valle del Rift, Pleuroneumonía contagiosa caprina y Peste de los pequeños rumiantes, de acuerdo a lo establecido por el Código Sanitario de los Animales Terrestres.
 b. Del Predio de Origen
 i. Los animales deben provenir de predios libres de Brucella mellitensis y Prúrigo Lumbar, de acuerdo a las disposiciones establecidas en el Código Sanitario para los Animales Terrestres de la OIE.
 ii. Los animales deben provenir de predios bajo programas de vigilancia y/o control de Lengua Azul. Esta condición no será exigible si el Servicio Veterinario Oficial certifica que el país o la zona están libres de la enfermedad, condición que deberá haber sido evaluada favorablemente por Chile.
@@ -31,4 +32,4 @@ f. Fecha de recolección de los óvulos/embriones
 g. Número de embriones por cada donante
 h. Identificación de los contenedores de los embriones
 i. Unidades de embalaje
-8. Derógase la resolución Nº 2.212, de 2004 , que fija exigencias sanitarias para la internación de óvulos/embriones ovinos y caprinos a Chile.
+8. Derógase la resolución Nº 2.212, de 2004, que fija exigencias sanitarias para la internación de óvulos/embriones ovinos y caprinos a Chile.
