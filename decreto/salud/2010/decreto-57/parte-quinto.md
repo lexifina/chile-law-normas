@@ -1,1 +1,0 @@
-Artículo Quinto: La Comisión sesionará en dependencias del Ministerio de Salud y emitirá un informe dirigido al Ministro de dicha Cartera, que contenga el resultado del estudio efectuado en relación con las solicitudes de autorización respectivas.
