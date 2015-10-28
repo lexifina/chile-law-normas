@@ -1,0 +1,3 @@
+Artículo único: Autorízase la extracción desde el territorio nacional a contar del día 26 de octubre y hasta el día 1º de noviembre del año 2015 inclusive, de cuarenta y cinco (45) piezas arqueológicas y paleontológicas, para la realización de "III Taller Binacional Perú - Chile sobre la Prevención y Control del Tráfico Ilícito de Bienes Culturales: Estrategias y Procedimientos para la Defensa del Patrimonio Cultural", a efectuarse los días 28, 29 y 30 de octubre de 2015, en el Complejo Fronterizo Santa Rosa, ubicado en Tacna, República de Perú.
+Las piezas cuya salida se autoriza, son las que a continuación se individualizan:
+.
