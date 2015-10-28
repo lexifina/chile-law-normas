@@ -2,7 +2,7 @@
 I. Certificación Sanitaria
 1. El semen congelado de bovino que se importe a Chile deberá venir amparado de un Certificado Sanitario Oficial que deberá ser extendido en la lengua oficial del país de origen y en español, debiendo contener la siguiente información:
 II. Del país o zona de procedencia
-1.El país o la zona de procedencia está declarado oficialmente libre de Fiebre Aftosa con o sin vacunación, y Pleuroneumonía Contagiosa ante la Organización Mundial de Sanidad Animal (OIE) y esta condición sanitaria ha sido evaluada favorablemente por Chile.
+1. El país o la zona de procedencia está declarado oficialmente libre de Fiebre Aftosa sin vacunación y Pleuroneumonía Contagiosa ante la Organización Mundial de Sanidad Animal (OIE) y esta condición sanitaria ha sido evaluada favorablemente por Chile.
 III. Del Centro de Recolección y Procesamiento de Semen
 1. Está autorizado para exportar, es controlado e inspeccionado por la Autoridad Sanitaria Competente del país de origen.
 2. Se encuentra habilitado por el Servicio Agrícola y Ganadero para exportar a Chile, en conformidad con la legislación chilena vigente y cumple los requisitos señalados por el Código Sanitario de los Animales Terrestres de la OIE.
@@ -48,4 +48,4 @@ e. Fecha de recolección del semen.
 f. Número de dosis por cada donador.
 g. Identificación de las unidades de inseminación (pajuelas, ampollas o tubos).
 h. Unidades de embalaje.
-2. Derógase la resolución Nº 5.786, de 2008 , que fija exigencias sanitarias para la internación de semen bovino a Chile.
+2. Derógase la resolución Nº 5.786, de 2008, que fija exigencias sanitarias para la internación de semen bovino a Chile.
