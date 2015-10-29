@@ -1,0 +1,2 @@
+1.- Fíjase en la suma de $214.000 (doscientos catorce mil pesos), a contar de la fecha de la presente resolución, el arancel máximo que pueden percibir por sus servicios los profesionales inscritos en el Registro de Mediadores de esta Superintendencia, si el procedimiento de mediación se completa dentro de sesenta días.
+2.- En el evento que las partes acuerden prorrogar el plazo antes referido, por el término previsto en la ley, al monto anterior se le podrá adicionar la suma de $71.000 (setenta y un mil pesos).
