@@ -69,7 +69,7 @@ establecidos en el D.S. Nº1.551 del 3 de diciembre de 1986, Ministerio de Educa
 Zona de Conservación Histórica A2 - Teatro Municipal
 i) El sistema de agrupamiento será Continuo. ii La altura mínima de la edificación continua será de 12m. y la máxima de 18m.
 Zona de Conservación Histórica A3 - Barrio Cívico i) El sistema de agrupamiento será Continuo.
-ii) Las normas de edificación serán las establecidas en el Seccional Sector Barrio Cívico D.S. Nº 3.424 (M.O.P.), de 27 de agosto del año 1937.
+ii) Las normas de edificación serán las establecidas en el Seccional Sector Barrio Cívico D.S. Nº 3.424 (M.O.P.), de 27 de agosto del año 1937 .
 Zona de Conservación Histórica A4 - Cerro Santa Lucía
 i) El sistema de agrupamiento será Continuo.
 ii) La altura mínima de la edificación continua será de 12 m. y la máxima de 18m.
