@@ -1,6 +1,6 @@
 # Resolución 1028 de 2015, Ministerio de Hacienda: ASIGNA A PERSONAS QUE INDICA EN CARGO DE TESORERO/A PROVINCIAL SUBROGANTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080607&idVersion=2015-08-18>
-- Date: 2015-08-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de agosto de 2015 (2015-08-18); publicada en el Diario Oficial el 18 de agosto de 2015, promulgada el 29 de julio de 2015)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080607&idVersion=2015-10-30>
+- Date: 2015-10-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de octubre de 2015 (2015-10-30))
 - Text layer: html
 - Units: full text (no article headings found)
