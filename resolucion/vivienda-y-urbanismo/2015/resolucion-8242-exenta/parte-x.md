@@ -1,0 +1,1 @@
+1.- Declárese desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Planes y Programas dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de la Araucanía, con desempeño en la ciudad de Temuco, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2015.
