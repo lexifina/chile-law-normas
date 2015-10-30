@@ -23,8 +23,8 @@
 4.12 De lo indicado en las letras a), b), c), d) y e) del inciso cuarto del artículo 37, referido a los documentos exigidos para el pago del subsidio.
 5. La cantidad de recursos que se destinará para financiar los proyectos de reparación a que se refiere el punto 1 de esta resolución, se distribuirán regionalmente, según se indica a continuación, pudiendo practicarse redistribuciones, las que serán sancionadas mediante resoluciones del Ministro de Vivienda y Urbanismo:
 Región Unidades de Fomento
-Antofagasta 38.600
-Atacama 130.000
+Antofagasta 28.600
+Atacama 140.000
 Total 168.600
 El número de familias beneficiadas en cada Región, alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles según la tabla precedente, efectuándose la asignación por orden de llegada, siempre que cumplan los requisitos que se establecen en esta resolución, hasta enterar el total de los recursos disponibles para la respectiva región.
 6. Apruébase el listado de materiales que podrán ser adquiridos mediante este subsidio, el cual se adjunta como anexo a esta resolución, pasando a formar parte integrante de la misma. Los materiales que podrán ser adquiridos con este subsidio serán aquellos indicados en la lista elaborada especialmente para estos efectos, a que se refiere el presente punto de la resolución. No obstante lo anterior, en caso de ser requerido, el SERVIU mediante resoluciones fundadas podrá autorizar en cada región la incorporación a dicha nómina, de nuevos materiales o herramientas.
