@@ -1,0 +1,2 @@
+"Artículo único.- Incorpórase el siguiente artículo 6º transitorio en la ley Nº18.695, orgánica constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº1, de 2006, del Ministerio del Interior :
+"Artículo 6º.- No obstante lo dispuesto en el artículo 106, la próxima elección municipal se realizará el día domingo 23 de octubre de 2016.".".
