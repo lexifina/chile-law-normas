@@ -1,0 +1,6 @@
+I. Requiérase administrativamente a todos quienes se encuentren en posesión de ocupantes ilegales del sector conocido como cerro La Ballena, comuna de Caldera, provincia de Copiapó, de quienes se ignoran mayores antecedentes para su exacta ubicación, a fin de que efectúen inmediatamente su restitución, por carecer de derecho alguno para tal beneficio, del inmueble emplazado en las siguientes coordenadas:
+.
+En caso de no cumplir con lo ordenado, se actuará debida y seguidamente con el auxilio de la Fuerza Pública, si fuere necesario y/o hubiere oposición de los actuales ocupantes, a fin de obtener la entrega del inmueble.
+II. Notifíquese la presente resolución exenta en la forma ordenada en el artículo 48 letra b de la ley Nº 19.880, por afectar esta a un número indeterminado de personas.
+III. Notifíquese a la Seremi de Bienes Nacionales, para que preste la colaboración y facilite los medios materiales adecuados y necesarios para proceder al desalojo decretado.
+III. Ofíciese, a este respecto a Carabineros de Chile, Prefectura de Copiapó y Caldera, para que proceda a realizar la notificación correspondiente y cumpla forzadamente, en su caso, con el desalojo requerido, si hubiere oposición.
