@@ -19,7 +19,7 @@ Las empresas personas jurídicas deberán, además, acreditar encontrarse al dí
 4.- FINANCIAMIENTO Y/O COFINANCIAMIENTO:
 El financiamiento y/o cofinanciamiento de CORFO a un Proyecto PAR no podrá exceder los siguientes montos:
 Hasta $2.500.000.- (dos millones quinientos mil pesos) por cada empresa, para la implementación de las actividades de asistencia técnica, capacitación, consultoría y auditorías.
-Por cada empresa se podrá contemplar un Proyecto de Inversión, cuyo cofinanciamiento de CORFO será de hasta el 75% del total, con un monto máximo de $4.000.000 (cuatro millones de pesos).
+Por cada empresa se podrá contemplar un Proyecto de Inversión, cuyo cofinanciamiento de CORFO será de hasta el 80% del total, con un monto máximo de $4.000.000 (cuatro millones de pesos)
 El aporte de la empresa deberá ser siempre pecuniario.
 Para los efectos de este instrumento, se entenderá por proyecto de inversión las adquisiciones de activos y la habilitación de infraestructura que contribuya a que una empresa cumpla con los requisitos de una Norma Chilena de Turismo, con una vida útil mayor a un año, si ello correspondiere.
 Los bienes comprendidos dentro del concepto de activos serán determinados por la Gerencia de Desarrollo Competitivo de CORFO.
