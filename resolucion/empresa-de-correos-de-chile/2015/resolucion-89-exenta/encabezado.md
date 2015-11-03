@@ -1,0 +1,5 @@
+FIJA TARIFAS PARA EL SERVICIO COURIER NACIONAL E INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA ESTÁNDAR, SERVICIO OPCIONAL DE EMBALAJE, EMS, ENCOMIENDA INTERNACIONAL, CARTA NORMAL NACIONAL E INTERNACIONAL, CARTA CERTIFICADA EXPRESS, CASILLAS Y CLASIFICADORES Y LOS SERVICIOS ADICIONALES QUE SE SEÑALAN, TODOS DE LA EMPRESA DE CORREOS DE CHILE, Y DEJA SIN EFECTO LAS RESOLUCIONES EXENTAS QUE SE SEÑALAN
+Núm. 89 exenta.- Santiago, 27 de octubre de 2015.
+Vistos y considerando:
+El DFL Nº 10, de 1981, y el artículo 5º del decreto Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo Nº 89/2015 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Novena Ordinaria de fecha 24 de septiembre de 2015; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución Nº 1, de 2002, y la resolución exenta Nº 70, de 2014, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
