@@ -1,0 +1,3 @@
+Artículo primero: Modifícase el artículo 6º del artículo único de la resolución Nº 22, de 2015, del Ministerio de Educación , en el siguiente sentido:
+1.- En el primer inciso, intercálase entre la palabra "fondo" y la coma ",", la siguiente frase: "; o si existiese un excedente de recursos considerados en el fondo por incumplimiento de compromisos establecidos en el respectivo convenio de desempeño por parte de algún sostenedor".
+2.- En el segundo inciso, intercálase entre la palabra "fondo" y el punto ".", la siguiente frase: ", salvo si el incumplimiento de dicho sostenedor hubiese generado parte del excedente, en cuyo caso éste no podrá recibir nuevos recursos".
