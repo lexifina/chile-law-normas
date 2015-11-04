@@ -1,0 +1,2 @@
+1. Nómbrase como Gobernador Provincial de Llanquihue, grado 3º E.U.R, en el Escalafón del Servicio de Gobierno Interior, en calidad de suplente, a contar del 15 de julio de 2015, y mientras dure la ausencia de su titular, a don Miguel López Villegas, cédula nacional de identidad Nº 12.933.534-3, actual Director Regional del Trabajo de Los Lagos, Directivo, Planta, grado 7º.
+2. Por razones impostergables de buen servicio, el señor López Villegas debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
