@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora y Comercializadora Prouno S.A., para la comercialización en el país de los productos de tabaco de la marca CJ, variantes Tradición, Red y Sky, en los formatos indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
