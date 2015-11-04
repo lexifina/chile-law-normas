@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 158, de 2015 .
+2.- Establécese que durante la ausencia o impedimento del Director Serviu Región de Tarapacá, grado 4 EUR, dicho cargo será subrogado en primer lugar por el Jefe(a) del Departamento Programación Física y Control, en segundo lugar por el Jefe(a) del Departamento Técnico, en tercer lugar por el Jefe(a) del Departamento Administración y Finanzas y en cuarto lugar Jefe(a) Operaciones Habitacionales, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
