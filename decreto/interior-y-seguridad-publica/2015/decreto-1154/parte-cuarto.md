@@ -1,0 +1,1 @@
+Artículo cuarto: Las medidas que se disponen por el presente decreto regirán en la comuna de Tocopilla, de la Región de Antofagasta, señalada como afectada por la catástrofe derivada del mal tiempo, en virtud del decreto supremo Nº 1.035, de fecha 9 de agosto de 2015, del Ministerio del Interior y Seguridad Pública .
