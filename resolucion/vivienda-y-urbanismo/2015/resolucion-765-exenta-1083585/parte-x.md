@@ -1,0 +1,11 @@
+1. Apruébase la nómina de damnificados, seleccionados para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda en la alternativa de postulación individual, y los recursos referenciales del referido proyecto, para la comuna de Iquique, correspondiente al llamado especial efectuado por resolución exenta Nº 544 de esta SEREMI, de 2015:
+.
+2. El subsidio habitacional del Programa Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, sólo podrá aplicarse en el proyecto "Conjunto Habitacional Las Dunas" que desarrollará el SERVIU de la Región de Tarapacá, por hasta 950 Unidades de Fomento para cada una de las personas individualizadas en el resuelvo 1 de la presente resolución.
+3. Asígnase un monto de 110 Unidades de Fomento, correspondiente al subsidio de Densificación de Altura, de acuerdo a lo señalado en el artículo 7 del DS Nº 49 (V. y U.) de 2011, a cada una de las personas individualizadas en el resuelvo 1 de la presente resolución.
+4. Asígnase a cada una de las 55 personas beneficiadas en la presente resolución, un monto de hasta 70 Unidades de Fomento para el pago de los servicios de asistencia técnica. La prestación de servicios se regirá conforme a la resolución exenta Nº 8.312 (V. y U.), de 2013.
+5. Asígnase un monto de 14,43 Unidades de Fomento a cada una de las personas beneficiadas en el resuelvo 1 de la presente resolución, para el pago por las labores de Inspección Técnica de Obra. La prestación de servicios se regirá conforme a la resolución exenta Nº 8.312 (V. y U.), de 2013.
+6. Los recursos comprometidos conforme a los resuelvo 1 a 5 de la presente resolución, para los damnificados beneficiados con un subsidio habitacional del llamado especial establecido por resolución exenta Nº 544 de esta Seremi, de 2015, cuyo cierre de postulación se efectuó el día 21 de agosto de 2015, se detallan en el siguiente cuadro, considerando los montos de subsidio referenciales del proyecto al cual se encuentran vinculados, incluidos sus respectivos servicios de inspección técnica de obras:
+Nº Familias Selección Monto Subsidios (UF)
+55 59.093,65.
+El monto definitivo a considerar para cada postulante seleccionado, será determinado al momento de la adscripción al proyecto, por parte del damnificado beneficiado.
+4. ELIMINADO.
