@@ -1,0 +1,1 @@
+Artículo primero: Excepciónase al Ministerio de Obras Públicas del trámite de propuesta pública o privada, y declara como de emergencia la contratación de estudios, consultorías, asesorías y obras que se relacionen con la finalidad señalada en los considerandos del presente decreto.
