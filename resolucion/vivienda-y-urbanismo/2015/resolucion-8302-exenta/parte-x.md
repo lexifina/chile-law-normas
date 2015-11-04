@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 3.644 (V. y U.), de 2015 , y sus modificaciones, en el sentido de reemplazar en la nómina de familias beneficiadas de la Región Metropolitana las filas de los beneficiarios que se indican a continuación:
+2. Impútese la diferencia de 121 Unidades de Fomento, correspondiente al mayor valor de los subsidios asignados y reflejados en la tabla inserta en el resuelvo 1 de la presente resolución, a los recursos autorizados a la Región Metropolitana para el Programa de Protección del Patrimonio Familiar del año 2015.
+3. Establécese que la resolución exenta Nº 3.644 (V. y U.), de 2015, y sus modificaciones, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
