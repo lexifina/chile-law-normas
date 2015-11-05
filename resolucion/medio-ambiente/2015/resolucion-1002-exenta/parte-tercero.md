@@ -1,0 +1,1 @@
+Tercero: Accesibilidad. El texto original de las Bases Metodológicas para la Determinación de Sanciones Ambientales se aprueban mediante la presente resolución, será archivado en la Oficina de Partes de la Superintendencia del Medio Ambiente y estará disponible al público en su página web: www.sma.gob.cl.
