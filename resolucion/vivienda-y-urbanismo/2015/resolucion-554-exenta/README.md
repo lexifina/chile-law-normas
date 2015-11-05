@@ -1,6 +1,6 @@
 # Resolución 554 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DECRETO Nº 1 Y EL DECRETO Nº 49, AMBOS DE 2011, PARA LOS DAMNIFICADOS POR EL INCENDIO DEL MES DE ABRIL DE 2014 QUE AFECTÓ LA COMUNA DE VALPARAÍSO; FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074322&idVersion=2015-08-13>
-- Date: 2015-08-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de agosto de 2015 (2015-08-13))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074322&idVersion=2015-11-05>
+- Date: 2015-11-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de noviembre de 2015 (2015-11-05))
 - Text layer: html
 - Units: full text (no article headings found)
