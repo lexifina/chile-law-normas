@@ -1,0 +1,10 @@
+APRUEBA NÓMINA DE DAMNIFICADOS BENEFICIADOS DEL LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL D.S. Nº 49, (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL D.S. Nº 105, (V. Y U.), DE 2014, PARA LOS DAMNIFICADOS POR EL INCENDIO DEL MES DE ABRIL DE 2014, CORRESPONDIENTE AL MES DE SEPTIEMBRE DE 2015
+Santiago, 2 de noviembre de 2015.- Hoy se resolvió lo que sigue:
+Núm. 8.431 exenta.
+Visto:
+a) El D.S. Nº 49 (V. y U.), de 2011 , cuyo texto fue reemplazado por el Artículo Primero del D.S. Nº 105, (V. y U.), de 2014, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 110 (V. y U.), de fecha 8 de enero de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2015 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el D.S. Nº 49, (V. y U.), de 2011;
+c) La resolución exenta Nº 554 (V. y U.), de fecha 27 de enero de 2015, y sus modificaciones, que establece llamado especial para el otorgamiento de subsidios habitacionales regulados por el D.S. Nº 1 y el D.S. Nº 49, ambos de Vivienda y Urbanismo de 2011, para los damnificados por el incendio de abril de 2014, que afectó a la comuna de Valparaíso, y
+Considerando:
+Que mediante la resolución señalada en el Visto c) precedente, se estableció llamado especial, en la comuna de Valparaíso, para el otorgamiento de subsidios habitacionales del D.S. Nº 1 y el D.S. Nº 49, ambos de Vivienda y Urbanismo de 2011, para los damnificados por el incendio de abril de 2014, que afectó a la comuna de Valparaíso, en las alternativas de postulación individual con proyecto habitacional en sitio propio y densificación predial en condominios, a quienes hubiesen realizado su solicitud de inscripción e ingreso al sistema computacional respectivo, hasta el día 30 de septiembre de 2015, dicto la siguiente
+Resolución:
