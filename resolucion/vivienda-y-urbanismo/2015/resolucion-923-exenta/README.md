@@ -1,6 +1,6 @@
 # Resolución 923 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2015 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES PARA LAS REGIONES DE ARICA Y PARINACOTA, ANTOFAGASTA, ATACAMA, COQUIMBO, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS, MAGALLANES Y METROPOLITANA. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074836&idVersion=2015-09-04>
-- Date: 2015-09-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de septiembre de 2015 (2015-09-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1074836&idVersion=2015-11-05>
+- Date: 2015-11-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de noviembre de 2015 (2015-11-05))
 - Text layer: html
 - Units: full text (no article headings found)
