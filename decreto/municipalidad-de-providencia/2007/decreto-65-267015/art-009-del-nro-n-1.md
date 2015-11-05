@@ -14,5 +14,6 @@ b) Si se opera en forma directa con equipos y personal municipal los gastos vari
 * Gastos de equipamiento del personal tales como uniformes, guantes y herramientas de trabajo, así como gastos de equipamiento de las instalaciones destinadas a la operación del servicio.
 * Gastos de mantención y operación de los recintos destinados a la prestación del servicio, tales como playas de estacionamientos, estaciones de transferencia y rellenos sanitarios.
 c) Si se licita parcialmente el servicio a empresas privadas, los gastos variables corresponderán a la suma de los montos establecidos en los contratos de adjudicación respectivos más los gastos variables de operación directa señalados en la letra b)anterior.
+d) Aprovisionamiento de fondos que requiera la implementación de proyectos e infraestructura, para cumplir con los procesos de residuos sólidos domiciliarios, campaña de difusión y educación a la comunidad.
 Los valores de los costos anuales se expresarán en Unidades Tributarias Mensuales al mes de Junio del año que corresponda.
 Por año de operación se entenderá el periodo comprendido entre el 1° de Julio y el 30 de Junio del año siguiente.
