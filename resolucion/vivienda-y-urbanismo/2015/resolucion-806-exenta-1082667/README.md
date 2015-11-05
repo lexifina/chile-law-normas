@@ -1,6 +1,6 @@
 # Resolución 806 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE SEPTIEMBRE 2015 DEL LLAMADO EXTRAORDINARIO BARRIOS Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DE TARAPACÁ, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN AL PATRIMONIO FAMILIAR CORRESPONDIENTE AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADO A LA ATENCIÓN DE VIVIENDAS EMPLAZADAS DENTRO DE LOS BARRIOS VILLA SANTA ROSA Y GÓMEZ CARREÑO DE LA REGIÓN DE TARAPACÁ
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1082667&idVersion=2015-10-14>
-- Date: 2015-10-14 (LeyChile (BCN), versión «Texto Original» vigente desde el 14 de octubre de 2015 (2015-10-14); publicada en el Diario Oficial el 14 de octubre de 2015, promulgada el 30 de septiembre de 2015)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1082667&idVersion=2015-11-05>
+- Date: 2015-11-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de noviembre de 2015 (2015-11-05))
 - Text layer: html
 - Units: full text (no article headings found)
