@@ -322,6 +322,7 @@ sido citado(a) para tal efecto; y
 44) La apertura presupuestaria por Unidad demandante
 y/o Programa Interno que fije el marco
 presupuestario anual.
+45) Actuar como ministro de fe
 B) EN LA JEFATURA DEL DEPARTAMENTO DE ADMINISTRACIÓN GENERAL:
 1) Dictar instructivos, tanto a nivel central como
 de las direcciones regionales del Servicio, en
