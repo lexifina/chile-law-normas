@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Máximo Pacheco M., Ministro de Energía.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.- Aurora Williams Baussa, Ministra de Minería.- Pablo Badenier Martínez, Ministro del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Hernán Moya Bruzzone, Jefe División Jurídica, Subsecretaría de Energía.
