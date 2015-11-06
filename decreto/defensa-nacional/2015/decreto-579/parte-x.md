@@ -1,0 +1,1 @@
+Nómbrase, a contar del 21 de octubre de 2015, como Subsecretaria para las Fuerzas Armadas a la Sra. Paulina Eugenia Vodanovic Rojas, RUN Nº 10.771.962-8, quien por razones impostergables del servicio deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
