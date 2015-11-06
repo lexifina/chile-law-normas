@@ -1,0 +1,1 @@
+Artículo tercero: Una vez tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental del Consejo, en el Diario Oficial. Sin perjuicio de su publicación, por razones impostergables de buen servicio, esta resolución entrará en vigencia desde la fecha de su dictación.
