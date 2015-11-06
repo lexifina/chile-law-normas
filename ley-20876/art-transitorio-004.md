@@ -1,0 +1,1 @@
+Artículo 4º transitorio.- Los cargos de empleado que permanezcan vacantes luego de producido el traspaso regulado en los artículos precedentes, serán provistos mediante las reglas de concurso que contempla el Código Orgánico de Tribunales.
