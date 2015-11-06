@@ -1,0 +1,1 @@
+Artículo primero: Agrégase el número 45) a la letra A) del artículo primero de la resolución Nº 268, de 2013, del Consejo Nacional de la Cultura y las Artes , cuyo tenor es el siguiente: "45) Actuar como ministro de fe".
