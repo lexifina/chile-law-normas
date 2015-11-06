@@ -1,0 +1,1 @@
+Artículo transitorio.- Las enmiendas introducidas por la presente ley en los artículos 175, 178 y 179 del Código Orgánico de Tribunales entrarán en vigencia noventa días después de la fecha de su publicación en el Diario Oficial.".
