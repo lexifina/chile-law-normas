@@ -1,0 +1,1 @@
+Acéptase a contar del día 23 de octubre de 2015, la renuncia no voluntaria presentada por doña Teresa Angélica Alanis Zuleta, RUN Nº 11.822.446-9, al cargo de Directora Nacional del Servicio de Registro Civil e Identificación, Directiva, Grado 1º C de la Escala Única de Sueldos de ese Servicio, quedando por tanto, vacante dicho cargo.
