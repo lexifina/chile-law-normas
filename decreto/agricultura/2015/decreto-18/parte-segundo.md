@@ -1,0 +1,1 @@
+Artículo segundo.- En todas aquellas materias no modificadas por el presente instrumento, mantienen su vigencia las normas del D.S. Nº 51, de 2011, del Ministerio de Agricultura, que fijó el Reglamento de la Ley Nº 20.412, que establece un Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios.
