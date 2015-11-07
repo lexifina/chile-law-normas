@@ -1,0 +1,2 @@
+Nómbrase, desde la fecha del presente decreto, al señor Renzo Galgani Fonseca, RUT Nº 15.175.890-8, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la VIII Región del Biobío.
+El señor Renzo Galgani Fonseca, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
