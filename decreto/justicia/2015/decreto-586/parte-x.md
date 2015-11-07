@@ -1,0 +1,1 @@
+Derógase el decreto supremo Nº 450, de 1982, del Ministerio de Justicia , que crea y reglamenta Tarjeta de Identificación Profesional para el personal de Gendarmería de Chile, y deroga decreto supremo Nº 1.432, de 20 de octubre de 1978 .
