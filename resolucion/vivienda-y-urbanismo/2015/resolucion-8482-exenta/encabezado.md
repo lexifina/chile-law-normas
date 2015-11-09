@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN Nº 2.822 EXENTA (V. Y U.), DE 2015, Y SUS MODIFICACIONES, QUE DISPONE LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS Nº 1 (V. Y U.), DE 2011, PARA LOS DAMNIFICADOS DE LA CATÁSTROFE DERIVADA DE MAL TIEMPO DEL MES DE MARZO DE 2015 QUE AFECTÓ A LA REGIÓN DE ATACAMA Y A LAS COMUNAS DE ANTOFAGASTA Y TALTAL DE LA REGIÓN DE ANTOFAGASTA
+Santiago, 4 de noviembre de 2015.- Hoy se resolvió lo que sigue:
+Núm. 8.482 exenta.
+Visto:
+a) El DS Nº 1 (V. y U.), de 2011, que reglamenta el Sistema Integrado de Subsidio Habitacional;
+b) El DS Nº 354 y el DS Nº 355, ambos de fecha 25 de marzo de 2015, y el DS Nº 357, de fecha 26 de marzo de 2015, todos del Ministerio del Interior y Seguridad Pública, publicados en el Diario Oficial del 31 de marzo de 2015, que señalan como zona afectada por catástrofe derivada de mal tiempo a la Región de Atacama y a las comunas de Antofagasta y Taltal en la Región de Antofagasta y dispone medidas que indica;
+c) La resolución exenta Nº 2.822 (V. y U.), de fecha 28 de abril de 2015, y sus modificaciones, que dispone el llamado especial para el otorgamiento de Subsidios Habitacionales regulados por el DS Nº 1 (V. y U.), de 2011, para los damnificados de la catástrofe derivada de mal tiempo del mes de marzo de 2015 que afectó a la Región de Atacama y a las comunas de Antofagasta y Taltal de la Región de Antofagasta;
+d) La resolución exenta Nº 199, de fecha 10 de julio de 2015, y la resolución exenta Nº 205, de fecha 21 de julio de 2015, ambas de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Atacama, que define áreas de riesgo y aprueba informe que define áreas de riesgo para las comunas de Chañaral, Diego de Almagro, Copiapó y Tierra Amarilla, y
+Considerando:
+La necesidad de modificar algunas de las condiciones del llamado especial relativas a la inscripción de damnificados al subsidio habitacional y de establecer precisiones respecto a la determinación de las zonas en que no se podrá aplicar el subsidio habitacional destinado a familias damnificadas de la catástrofe derivada del mal tiempo del mes de marzo de 2015 que afectó a la Región de Atacama y a las comunas de Antofagasta y Taltal de la Región de Antofagasta, dicto la siguiente
+Resolución:
