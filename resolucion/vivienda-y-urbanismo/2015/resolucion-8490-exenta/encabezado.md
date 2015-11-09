@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIONES Nos 3.316, 5.710 Y 6.791 EXENTAS, DE 2015, TODAS DE VIVIENDA Y URBANISMO, QUE LLAMAN A CONCURSO PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, EN DISTINTAS MODALIDADES REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS Nº 105 (V. Y U.), DE 2014, EN EL SENTIDO QUE INDICA
+Santiago, 4 de noviembre de 2015.- Hoy se resolvió lo que sigue:
+Núm. 8.490 exenta.
+Visto:
+1. El DS Nº 49 (V. y U.), de 2011, cuyo texto fue reemplazado por el Artículo Primero del DS Nº 105 (V. y U.), de 2014, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+2. La resolución exenta Nº 3.316 (V. y U.), de fecha 13 de mayo de 2015, que llama a concurso en condiciones especiales para el otorgamiento de subsidios del programa habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, cuyo texto fue reemplazado por el artículo primero del DS Nº 105 (V. y U.), de 2014, en la alternativa de postulación colectiva para proyectos de construcción en nuevos terrenos;
+3. La resolución exenta Nº 5.710 (V. y U.), de 2015, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, cuyo texto fue reemplazado por el artículo primero del DS Nº 105 (V. y U.), de 2014, en la alternativa de postulación individual y colectiva para operaciones Construcción en Sitio Propio, Densificación Predial y Pequeño Condominio;
+4. La resolución exenta Nº 6.791 (V. y U.), de fecha 7 de septiembre de 2015, que llama a concurso en condiciones especiales para el otorgamiento de subsidios del programa habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, cuyo texto fue reemplazado por el artículo primero del DS Nº 105 (V. y U.), de 2014, en la alternativa de postulación colectiva para proyectos de construcción en nuevos terrenos, y
+Considerando:
+La necesidad de modificar algunos aspectos de los llamados a postulación señalados en los vistos 2., 3. y 4., relativos a condiciones para la postulación, dicto la siguiente
+Resolución:
