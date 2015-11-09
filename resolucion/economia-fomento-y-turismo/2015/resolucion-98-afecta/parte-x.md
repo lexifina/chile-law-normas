@@ -1,0 +1,2 @@
+1º Delégase en el Gerente de inversión y Financiamiento de la Corporación de Fomento de la Producción, la facultad de poner en ejecución mediante resolución los Acuerdos adoptados por el Comité Ejecutivo de Créditos de CORFO en ejercicio de sus atribuciones.
+2º Déjase sin efecto la resolución (E) Nº 595, de 2003, que "Delega Facultad de Ejecutar los Acuerdos del Comité Ejecutivo de Créditos en Gerentes de Intermediación Financiera y de Administración y Finanzas, y Ejecuta Acuerdos que Indica".
