@@ -1,0 +1,3 @@
+1. Adjudícase la propuesta pública para el "Trabajo de Campo, Proceso de Supervisión, Validación, Codificación y Entrega de Resultados de la VI Ronda de la Encuesta de Protección Social", a la Pontificia Universidad Católica de Chile, RUT 81.698.900-0, por la suma total de $393.595.000.- (Trescientos noventa y tres millones quinientos noventa y cinco mil pesos), impuesto incluido.
+2. Suscríbase el contrato correspondiente dentro de los plazos establecidos en las Bases de Licitación.
+3. Impútese el gasto antes señalado al Subtítulo 22, Ítem 11, Asignación 001, "Estudios e Investigación", del presupuesto para el año 2015 de la Subsecretaría de Previsión Social.
