@@ -1,0 +1,3 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 9 de noviembre de 2015 hasta el 15 de marzo de 2016, por calle Carmen Luisa Correa, entre Manuel Rodríguez y El Carmen, comuna de Maipú.
+2.- Podrán circular excepcionalmente en el tramo señalado, los vehículos destinados a cumplir funciones en obras relacionadas con el proyecto mencionado y aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
