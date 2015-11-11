@@ -1,0 +1,5 @@
+1. Postérganse los permisos de construcción para edificaciones, por un plazo de tres (3) meses, a contar de la fecha de publicación de este decreto en el Diario Oficial, al interior de los polígono A, B, C, D, E, F, G, H e I, que figuran en el Plano de Postergación de Permisos asociada a la modificación y forma parte integrante de este decreto, lo cual se aplica en forma selectiva de acuerdo al siguiente detalle:
+. Polígonos A, B y C: Suspensión de todos los permisos de edificación de más de 28,0 mts u 8 pisos de altura para la edificación aislada y de más de 7,0 mts o 2 pisos de altura para la edificación pareada y continua.
+. Polígono D, E: Suspensión de todos los permisos de edificación de más de 17,5 mts o 5 pisos de altura para la edificación aislada y de más de 7,0 mts o 2 pisos de altura para la edificación pareada y continua.
+. Polígono F, G, H e I: Suspensión de todos los permisos de edificación de más de 56,0 m. o 16 pisos de altura para la edificación aislada y de más de 10,5 mts o 3 pisos de altura para la edificación pareada y continua.
+2. Publíquese en el Diario Oficial el presente decreto.
