@@ -1,0 +1,2 @@
+Artículo segundo transitorio: Los deportistas que obtuvieron logros en los Juegos Panamericanos 2015 y que estén considerados en alguna de las categorías descritas en el presente Reglamento, podrán acceder a los beneficios del programa, una vez que entre en vigencia el presente decreto, la que se fija a partir del primer día hábil del mes siguiente a su publicación en el Diario Oficial.
+Los beneficios económicos consignados serán modificados de acuerdo al IPC a contar del 1 de enero del año correspondiente.
