@@ -1,0 +1,6 @@
+1. Modifícase la resolución exenta Nº 475, de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y de la Antártica Chilena, de fecha 3 de junio de 2015 , en la siguiente forma:
+1.1 Reemplázase en el Resuelvo 1, párrafo segundo, la expresión: "La selección se realizará en los meses de septiembre y noviembre de 2015 proyectos que cuenten con Certificado de Calificación hasta el 7 de septiembre de 2015 y hasta el último día hábil de octubre de 2015, respectivamente", por la siguiente: "La selección se realizará en los meses de septiembre y noviembre de 2015 proyectos que cuenten con Certificado de Calificación hasta el 7 de septiembre de 2015 y hasta el 6 de noviembre de 2015, respectivamente".
+1.2 Reemplázase el numeral 9.3, del Resuelvo 9 por el siguiente:
+"Los montos de Asistencia Técnica, Inspección Técnica de Obra y Plan de Habilitación Social será de acuerdo a siguiente tabla y su forma de pago, será la establecida en la resolución Nº 533 del año 1997.
+.
+2. Establécese que la resolución exenta Nº 475, de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y de la Antártica Chilena, de fecha 3 de junio de 2015, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución exenta.
