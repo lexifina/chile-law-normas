@@ -1,0 +1,1 @@
+Dispóngase de un nuevo plazo para efectuar la declaración jurada anual exigida en el artículo 6 de la resolución exenta Nº 1.139, de 2013, del Ministerio del Medio Ambiente. Dicho plazo comenzará a regir desde el día 10 de noviembre de 2015 y hasta el día 15 de diciembre del mismo año.
