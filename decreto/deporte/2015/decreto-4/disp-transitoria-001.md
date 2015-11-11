@@ -1,0 +1,1 @@
+Artículo primero transitorio: El presente Reglamento comenzará a regir desde su publicación en el Diario Oficial, sin perjuicio que los incentivos económicos otorgados al amparo del decreto supremo Nº 29, de 2012, se regirán según dicho cuerpo normativo, hasta que los beneficiarios deban ser objeto de la evaluación de permanencia en el programa.
