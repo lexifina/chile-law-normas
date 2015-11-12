@@ -1,0 +1,2 @@
+Nómbrase, a contar desde el 15 de octubre de 2015, a don Enrique Ignacio Marshall Rivera, RUT Nº 5.818.543-4, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile, y Vicepresidente de esa entidad bancaria.
+Por razones impostergables de buen servicio, el señor Marshall, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
