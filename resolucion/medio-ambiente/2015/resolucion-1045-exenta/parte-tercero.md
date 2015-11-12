@@ -1,0 +1,1 @@
+Artículo tercero. Destinatarios. Son destinatarios de estas instrucciones generales las personas naturales o jurídicas sujetas a la fiscalización de la Superintendencia, los organismos sectoriales en el ejercicio de actividades de fiscalización encomendadas por medio de un subprograma de fiscalización ambiental y las entidades técnicas sujetas al control de la Superintendencia.
