@@ -1,0 +1,1 @@
+Artículo primero. Objetivo. Estas instrucciones generales establecen el procedimiento para la elaboración y actualización permanente del compendio de métodos de medición, muestreos y análisis de la Superintendencia del Medio Ambiente.

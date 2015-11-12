@@ -1,0 +1,1 @@
+Artículo noveno. Propuesta final. Finalizado el periodo de consulta pública, la Superintendencia elaborará una propuesta final de compendio, la cual será remitida al Ministerio a fin de que emita el informe establecido en el artículo 48 bis de la ley 19.300.
