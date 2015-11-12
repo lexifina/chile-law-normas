@@ -1,0 +1,3 @@
+Artículo séptimo. Propuesta de compendio. Los organismos públicos consultados, deberán informar dentro del plazo indicado en el artículo anterior sobre los métodos de medición, muestreos y análisis considerados en el proceso de elaboración del compendio.
+Transcurrido dicho plazo, la Superintendencia deberá inmediatamente elaborar una propuesta de compendio sobre la base de los informes que hubiese recibido de los organismos públicos dentro del plazo y la información que hubiese recopilado para dichos efectos.
+El plazo para elaborar la propuesta de compendio no deberá exceder los sesenta días hábiles.
