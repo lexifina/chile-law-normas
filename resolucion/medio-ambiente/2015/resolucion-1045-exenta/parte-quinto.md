@@ -1,0 +1,1 @@
+Artículo quinto. Contenido del compendio. El compendio se estructurará en base a secciones, según componente ambiental, dentro de los cuales se organizarán los métodos de medición, muestreos y análisis para cada parámetro de interés según subcomponente ambiental o matriz y tipo de parámetro, con la finalidad de facilitar su consulta.
