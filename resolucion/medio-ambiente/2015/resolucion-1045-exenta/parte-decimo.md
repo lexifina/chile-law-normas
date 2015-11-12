@@ -1,0 +1,2 @@
+Artículo décimo. Aprobación del compendio. Recibido el informe del Ministerio a que se refiere el artículo anterior, el Superintendente dictará la resolución exenta que apruebe el compendio, cuyo extracto será publicado en el Diario Oficial.
+Sin perjuicio de lo anterior, el compendio estará disponible permanentemente en el sitio web de la Superintendencia indicando la fecha de la última actualización.

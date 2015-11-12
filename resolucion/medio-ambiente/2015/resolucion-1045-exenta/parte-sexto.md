@@ -1,0 +1,2 @@
+Artículo sexto. Inicio. El procedimiento de elaboración del compendio se iniciará con una resolución exenta del Superintendente, indicando los parámetros que serán considerados y los métodos de medición, muestreos y análisis respectivos.
+Asimismo, ordenará oficiar a los organismos públicos que estime pertinente para que informen dentro del plazo de quince días hábiles sobre la propuesta de la Superintendencia.
