@@ -1,0 +1,10 @@
+PONE EN EJECUCIÓN ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS -CAF-; DEJA SIN EFECTO RESOLUCIÓN (E) Nº 1.553, DE 2015 Y Nº 1.504, DE 2014 Y APRUEBA NUEVO REGLAMENTO "PROGRAMA DE APOYO A INVERSIÓN PRODUCTIVA PARA LA REACTIVACIÓN"
+Núm. 1.891 exenta.- Santiago, 4 de noviembre de 2015.
+Visto:
+1. El Acuerdo adoptado en Sesión Nº 10/2014, de 1 de septiembre de 2014, del Comité de Asignación de Fondos -CAF-, que aprobó la creación del instrumento denominado "Programa de Apoyo a la Inversión Productiva para la Reactivación -IPRO-".
+2. La resolución (E) Nº 1.553, de 7 de septiembre de 2015, que aprobó el Reglamento vigente del citado Programa.
+3. El Acuerdo del Comité de Asignación de Fondos -CAF- , adoptado en sesión de fecha 21 de octubre de 2015, que introdujo modificaciones al citado Programa, entre ellas, la incorporación de la normativa del Instrumento PROCIVE, como una tipología adicional de este instrumento.
+4. Que en atención a la entidad de los cambios introducidos, se ha estimado conveniente dejar sin efecto la resolución (E) Nº 1.553, de 2015, que aprobó el Reglamento del "Programa de Apoyo a la Inversión Productiva para la Reactivación - IPRO", y dictar una nueva normativa que lo regule; dejando sin efecto también el Reglamento del "Programa de Apoyo a la Inversión en Ciudades Innovadoras - PROCIVE", aprobado por resolución (E) Nº 1.504, de 2014.
+5. Lo dispuesto en el artículo 3º de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+6. Las facultades que me otorga la resolución (A) Nº 28, de 2013, del Vicepresidente Ejecutivo de CORFO, que ejecuta el Acuerdo de Consejo Nº 2.770, de 2013, y aprueba el Reglamento del Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:

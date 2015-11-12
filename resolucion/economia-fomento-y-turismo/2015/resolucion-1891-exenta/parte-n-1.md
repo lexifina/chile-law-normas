@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo adoptado por el Comité de Asignación de Fondos -CAF- en sesión celebrada el 21 de octubre de 2015, que introdujo modificaciones al Programa denominado "Programa de Apoyo a la Inversión Productiva para la Reactivación -IPRO-", y dejó sin efecto el "Programa de Apoyo a la Inversión en Ciudades Innovadoras -PROCIVE".
