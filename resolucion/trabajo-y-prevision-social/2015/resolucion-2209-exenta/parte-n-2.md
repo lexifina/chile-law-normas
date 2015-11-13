@@ -1,0 +1,1 @@
+2.- Establézcase que el procedimiento referido entrará en vigencia, con carácter obligatorio para todos los funcionarios/as de la Subsecretaría del Trabajo, a contar de la fecha de total tramitación de la presente resolución.
