@@ -1,0 +1,1 @@
+3.- Déjense sin efecto resolución exenta Nº1.137, del 22 de junio de 2015, de la Subsecretaría del Trabajo, así como cualquier otra instrucción anterior que se hayan impartido respecto de la materia que se instruye a través de este acto administrativo.
