@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974, enmendado (Convenio SOLAS), adoptadas por la Resolución MSC. 308(88), de 3 de diciembre de 2010, del Comité de Seguridad Marítima, MSC, de la Organización Marítima Internacional; cúmplanse y publíquense en la forma establecida en la ley Nº 18.158.
