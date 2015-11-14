@@ -1,0 +1,2 @@
+Artículo único.- Defínense las regiones en las cuales se implementará gradualmente en las respectivas Fiscalías Regionales, en un plazo de tres años, el Sistema de Análisis Criminal y Focos Investigativos a que se refiere el artículo 37 bis de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público, introducido por la ley Nº 20.861, de acuerdo a la siguiente puesta en funcionamiento sucesiva por año:
+.
