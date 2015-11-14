@@ -1,0 +1,1 @@
+2.- Por su extensión los Apartados VIII, IX y X, que contienen el Formato de Bases de Licitación y sus Anexos, y el Formato de contrato tipo para las concesiones directas, respectivamente, serán publicados en la página web del Ministerio de Bienes Nacionales (http://www.bienesnacionales.cl/), en forma conjunta con la Orden Ministerial Nº 6 de 2013.
