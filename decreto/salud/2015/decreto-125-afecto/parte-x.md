@@ -1,0 +1,2 @@
+1) Acéptase, a contar del día 1 de septiembre de 2015, la renuncia voluntaria presentada por don Hugo Pablo Unda Toledo, RUN 8.655.576-K, al cargo de Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, grado 2º de la EUS, de la Planta Directiva de dicho Servicio, de Primer Nivel Jerárquico.
+2) Déjase constancia que el citado funcionario no se encuentra sometido a investigación sumaria o sumario administrativo.
