@@ -1,0 +1,3 @@
+1º.- Modifícase el decreto exento Nº 31 (V. y U.), de 31 de enero de 2013 , que aprueba el Programa de Expropiaciones en la Región del Biobío para la ejecución del proyecto "Mejoramiento Accesos a la Ciudad de Sta. María de Los Ángeles - Acceso Sur", comuna de Los Ángeles, en el sentido de reemplazar en el cuadro inserto en el Resuelvo Nº 1 del referido decreto en la línea 16, relativa al Rol de avalúo Nº 00508-00004, en la columna "M2 Terreno" el guarismo "8,67" por "28,1", así como eliminar el lote indicado en la línea 7 relativo al Rol de avalúo 00525-00401.
+2º.- En todo lo no modificado se mantiene vigente el decreto exento Nº 31 (V. y U.), de 2013.
+3º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Biobío, si lo hubiere.
