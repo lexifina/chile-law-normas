@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descanso sanitario contenido en el artículo primero de la resolución Nº 2.082, de 2011 , citada en Vistos, en el sentido de reemplazar el período de la agrupación de concesiones Nº 47 A, en la forma que se indica a continuación:
+Modifícase el segundo período de descanso sanitario de la agrupación de concesiones Nº 47 A por el siguiente: "Diciembre 2015 y Enero - Febrero 2016".
