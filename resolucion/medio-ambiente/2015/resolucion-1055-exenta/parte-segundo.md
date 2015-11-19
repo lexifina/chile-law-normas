@@ -1,0 +1,1 @@
+Segundo: Ámbito de Aplicación. Los citados documentos aplican a los organismos que postulen a la autorización como Entidad Técnica de Fiscalización Ambiental de la Superintendencia, y a las personas naturales que postulen como Inspectores Ambiental, en los alcances de postulación que ésta establezca.
