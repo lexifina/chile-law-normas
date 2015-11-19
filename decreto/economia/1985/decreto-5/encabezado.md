@@ -1,3 +1,0 @@
-FIJA TARIFAS POR PRESTACION DE SERVICIOS QUE INDICA
-Núm 5.- Santiago, 09 de Enero de 1985.- Visto: El Oficio N° 3.261, de 27 de Diciembre de 1984, del Servicio Nacional de Pesca; lo dispuesto en el artículo 28 del DL N° 2.442, de 1978; en el DL N° 2.699, de 1979; en el decreto N° 209, de 1980, del Ministerio de Economía, Fomento y Reconstrucción; en el artículo 45 de la Ley N° 18.196; en el DFL N° 4, de 1983; en el decreto N° 238, de 1984, del Ministerio de Economía, Fomento y Reconstrucción; en el capítulo XI del Compendio de Normas de Exportación, modificado por el Acuerdo N° 144803-820629 del Comité Ejecutivo del Banco Central de Chile, en su Sesión N° 1.448, celebrada el 29 de Junio de 1982,
-Decreto:
