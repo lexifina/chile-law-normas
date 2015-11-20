@@ -1,0 +1,11 @@
+OTORGA A EMPRESA ANTOFAGASTA RAILWAY CO. P.L.C. (FERROCARRIL DE ANTOFAGASTA A BOLIVIA F.C.A.B.) CONCESIÓN PARA CONSTRUCCIÓN Y EXPLOTACIÓN DE DESVÍO FERROVIARIO DE ACCESO A TERMINAL MINA GABY
+Núm. 149.- Santiago, 18 de agosto de 2015.
+Vistos:
+El DL Nº 342 de 1925, que fija la Ley General de Ferrocarriles, cuyo texto definitivo fue fijado por decreto Nº 1.157 de 1931, del ex Ministerio de Fomento; el DS Nº 1.118 de 1943, del ex Ministerio de Obras Públicas y Vías de Comunicación, que fija el Reglamento para las Concesiones Ferroviarias; el DL Nº 557 de 1974, que crea el Ministerio de Transportes y Telecomunicaciones; la resolución Nº 1.600 de 2008, de la Contraloría General de la República que fija normas sobre exención del Trámite de Toma de Razón, y en la demás normativa que resulte aplicable.
+Considerando:
+1.- Que la Empresa Antofagasta Railway Co. P.L.C. (Ferrocarril Antofagasta Bolivia) ha solicitado mediante cartas 2405/2007/008 y 2405/2007/009, ambas de fecha 2 de mayo de 2007, la concesión de permiso para construcción y operación de un desvío ferroviario de acceso a las instalaciones de explotación de Codelco Chile en Sierra Gorda, denominado Mina Gaby.
+2. Que el Departamento de Transporte Ferroviario de este Ministerio ha emitido un informe favorable respecto de la solicitud de concesión, según se explica en minuta del 8 de abril de 2015.
+3. Que la Empresa Antofagasta Railway Co. P.L.C. (Ferrocarril Antofagasta a Bolivia) ha hecho llegar mediante carta de fecha 01 de julio de 2015, boleta bancaria Nº 2154857 del Banco BICE para garantizar la construcción de las obras del desvío, materia de esta solicitud.
+4. Que la solicitud de Empresa Antofagasta Railway Co. P.L.C. ha sido publicada en el Diario Oficial el día 24 de diciembre de 2012, publicada en extracto en el diario El Mercurio de Antofagasta entre los días 4 y 9 de octubre de 2012, ambos días inclusive y publicada en extracto en el diario El Mercurio de Santiago entre los días 2 y 7 de abril de 2013, ambos días inclusive.
+5. Que la Empresa Antofagasta Railway Co. P.L.C. (Ferrocarril Antofagasta a Bolivia) ha complementado la información según lo solicitado por el Departamento de Transporte Ferroviario en carta de fecha 25 de agosto de 2014, adjuntando memoria descriptiva y carta de fecha 2 de febrero de 2015.
+Decreto:
