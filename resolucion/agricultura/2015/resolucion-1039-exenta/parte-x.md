@@ -1,0 +1,3 @@
+1. Establécese, que se amplía, incorporando a la resolución exenta Nº2.725 de fecha 15 de mayo de 2012 del Director Nacional del SAG, nueva área para el control obligatorio de la plaga "Escama del Olivo", Parlatoria oleae (Hemiptera: Diaspididae), para la comuna de Ovalle, región de Coquimbo,
+2. Dispónese, la ejecución de todas aquellas medidas fitosanitarias contempladas en la resolución exenta Nº2.725 de fecha 15 de mayo de 2012 del Director Nacional del Servicio Agrícola y Ganadero, que declara Control Obligatorio para la Plaga "Escama del Olivo", Parlatoria oleae (Hemiptera: Diaspididae), y
+3. Que, las transgresiones o incumplimientos de las medidas que se dispone, serán sancionadas de acuerdo a lo indicado en el decreto ley Nº 3.557 sobre Protección Agrícola.
