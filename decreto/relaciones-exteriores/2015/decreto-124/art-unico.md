@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento de una democracia inclusiva, participativa y sostenible", suscrito en Santiago, el 10 de julio y 28 de agosto de 2015; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
