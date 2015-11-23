@@ -1,4 +1,4 @@
-1. Autorícense, en conformidad a lo dispuesto en el artículo 63 quáter de la Ley General de Pesca y Acuicultura , los puntos indicados en la nómina siguiente, los que podrán ser utilizados para el desembarque de recursos hidrobiológicos.
+1. Autorícense, en conformidad a lo dispuesto en el artículo 63 quáter de la Ley General de Pesca y Acuicultura, los puntos indicados en la nómina siguiente, los que podrán ser utilizados para el desembarque de recursos hidrobiológicos.
 REGIÓN DE ARICA Y PARINACOTA
 Comuna Arica:
 . Caleta Arica
@@ -202,12 +202,14 @@ Comuna Vichuquén:
 Comuna Licantén:
 . Duao
 . La Pesca
+. Pichibudi
 Comuna Curepto:
 . La Trinchera
 Comuna Constitución:
 . Río Maule
 . Maguillines
 . Los Pellines
+. El Parrón
 Comuna Chanco:
 . Loanco
 Comuna Pelluhue:
@@ -222,12 +224,9 @@ Comuna Arauco:
 . Los Piures
 . Punta Lavapié
 . Rumena
-. Tubul
+. Muelle Artesanal de Tubul
 . Yana
-Comuna Cañete:
-. Huentelolén
 Comuna Cobquecura:
-. Buchupureo
 . Cobquecura
 Comuna Coelemu:
 . Purema
@@ -242,13 +241,12 @@ Comuna Lebu:
 . Islote del Trabajo - Isla Mocha
 . Villarrica - Lebu (Ranquil)
 . La Hacienda - Isla Mocha
-. Lebu
+. Puerto Pesquero Artesanal de Lebu
 . Los Cazones
 . Millongue
 . Morguilla
 Comuna Lota:
 . Caleta Lota Bajo
-. Colcura
 . El Blanco
 . Pueblo Hundido
 . Puerto Nuevo
@@ -261,7 +259,6 @@ Comuna Penco:
 Comuna San Pedro de la Paz:
 Boca Sur
 Comuna Talcahuano:
-. Cantera
 . Chome
 . El Morro
 . El Soldado
@@ -277,7 +274,6 @@ Comuna Tirúa:
 . Quidico
 . Tirúa
 Comuna Tomé:
-. Cocholgue Caleta Chica
 . Cocholgue Caleta Grande
 . Coliumo
 . Dichato
