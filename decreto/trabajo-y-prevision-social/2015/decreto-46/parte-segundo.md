@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto supremo Nº 250, de 2001, del Ministerio del Trabajo y Previsión Social , que aprueba el Reglamento del artículo 28 de la ley Nº 19.728, sobre seguro obligatorio de cesantía.
