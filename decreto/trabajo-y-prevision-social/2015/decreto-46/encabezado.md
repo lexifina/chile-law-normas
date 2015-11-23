@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO DEL ARTÍCULO 28 DE LEY Nº 19.728, QUE ESTABLECE UN SEGURO DE DESEMPLEO
+Núm. 46.- Santiago, 11 de septiembre de 2015.
+Visto:
+Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; en el artículo 28 de la ley Nº 19.728, que establece un seguro de desempleo; en el decreto Nº 593 de 2015, del Ministerio del Interior y Seguridad Pública, que nombra Ministros de Estado en las carteras que se indican; en el decreto Nº 14 de 2014, del Ministerio del Trabajo y Previsión Social, que designa Subsecretario del Trabajo; en el decreto Nº 33 de 2015, del Ministerio del Trabajo y Previsión Social, que designa a doña Julia Georgina Urquieta Olivares en el cargo de Subsecretaria de Previsión Social; en la resolución Nº 1.600 del 2008, de la Controlaría General de la República, que establece normas sobre exención del trámite de Toma de Razón.
+Considerando:
+Que la ley Nº 20.829 modificó el artículo 28 de ley Nº 19.728, estableciendo que el beneficiario de prestaciones con cargo al Fondo de Cesantía Solidario no tendrá derecho a estas o cesarán las concedidas, según el caso y para cada evento de cesantía, si no busca de manera efectiva un empleo, señalando los casos en que se considera en que no lo busca de manera efectiva.
+Que el citado artículo también dispone que un reglamento expedido por el Ministerio del Trabajo y Previsión Social, que deberá ser suscrito por el Ministro de Hacienda, establecerá los criterios y condiciones para determinar la procedencia de las causas justificadas a que se refiere este artículo, así como los requisitos, procedimiento y mecanismos para acreditar su concurrencia y, en general, toda norma para la correcta aplicación de dicha disposición.
+Decreto:
