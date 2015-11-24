@@ -1,0 +1,2 @@
+1º. Prorróguese la fecha de cumplimiento del artículo 45º del decreto supremo 212/1992 Mintratel , establecida por resolución exenta 3.583/2007 y sus posteriores modificaciones, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, hasta el 30 de octubre de 2016.
+2º. La presente resolución entrará en vigencia a contar desde la fecha de su publicación.
