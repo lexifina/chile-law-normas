@@ -1,0 +1,10 @@
+APRUEBA NORMAS BÁSICAS DE FUNCIONAMIENTO DE LA UNIVERSIDAD DE O'HIGGINS Y DE LA UNIVERSIDAD DE AYSÉN
+Núm. 414.- Santiago, 29 de septiembre de 2015.
+Considerando:
+Que el artículo tercero transitorio de la Ley Nº 20.842 , que crea las Universidades Estatales de la Región de O'Higgins y de la Región de Aysén, faculta a la Sra. Presidenta de la República para "dictar las normas necesarias para el funcionamiento de la Universidad hasta la publicación de sus estatutos definitivos".
+Que para dar cumplimiento a lo señalado y poner en correcto y oportuno funcionamiento a las creadas instituciones de Educación Superior, durante la época previa a la publicación de sus estatutos, mediante el pertinente decreto con fuerza de ley, conforme lo dispuesto en el artículo primero transitorio del citado texto legal, es necesario proceder a la dictación de las normas transitorias y básicas que se señalarán.
+Visto:
+Lo dispuesto en los artículos 32 Nº 6 y 35 del decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en la Ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo; en la Ley Nº 20.842, que crea las Universidades estatales de la Región de O'Higgins y de la Región de Aysén, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República
+Decreto:
+Apruébanse las siguientes normas básicas de funcionamiento, las que regirán a la Universidad de O'Higgins y a la Universidad de Aysén, hasta la entrada en vigencia de sus estatutos definitivos.
+NORMAS BÁSICAS DE FUNCIONAMIENTO DE LA UNIVERSIDAD DE O'HIGGINS Y DE LA UNIVERSIDAD DE AYSÉN
