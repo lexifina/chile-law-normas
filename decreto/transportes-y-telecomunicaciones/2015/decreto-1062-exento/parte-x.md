@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Los Vilos, IV Región, señal distintiva XQA-473, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Empresa Nacional de Transmisiones y Duplexiones Limitada, RUT Nº 78.965.080-2.
