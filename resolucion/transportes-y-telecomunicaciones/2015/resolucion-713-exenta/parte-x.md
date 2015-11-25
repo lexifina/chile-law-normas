@@ -1,0 +1,2 @@
+1. Autorízase, la inscripción de minibuses en el Registro Nacional de Servicios de Transporte de Pasajeros, para operar servicios de transporte público, modalidad rural, en la Provincia de Tierra del Fuego de la Región de Magallanes y Antártica Chilena.
+2. Los minibuses, cuya inscripción se autoriza por la presente resolución, deberán cumplir con las exigencias contenidas en el D.S. Nº 212, de 1992, citado en el Visto y demás normativa aplicable, tanto para su inscripción como durante la prestación del servicio.
