@@ -1,0 +1,1 @@
+Artículo primero: Integra, por un nuevo período de cuatro años, a contar del 27 de septiembre de 2015, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas, la Sra. María Inés Sáez Jara, cédula nacional de identidad Nº 4.180.184-0.
