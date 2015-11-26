@@ -1,0 +1,10 @@
+PRORROGA DESIGNACIÓN EN CALIDAD DE PROVISIONAL Y TRANSITORIO A D. MARÍA VERÓNICA SILVA LATORRE COMO DIRECTORA DEL SERVICIO DE SALUD ARICA, CONFORME AL ARTÍCULO QUINCUAGÉSIMO NOVENO DE LA LEY Nº 19.882
+Núm. 129 afecto.- Santiago, 15 de septiembre de 2015.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10 y en el inciso primero del artículo 35 de la Constitución Política de la República de Chile; el DFL Nº 1, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo quincuagésimo noveno de la ley Nº 19.882, de 2003, que regula la nueva política de personal a los funcionarios públicos que indica; el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el libro I del DFL Nº 1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del DL Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469; el decreto Nº 33 de 19 de marzo de 2014, del Ministerio de Salud, que acepta la renuncia no voluntaria de D. Magdalena Gardilic Franulic al cargo de Directora del Servicio de Salud Arica, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1) Que mediante decreto Nº 33, citado en visto, se aceptó la renuncia voluntaria presentada por D. Magdalena Gardilic Franulic al cargo de Director del Servicio de Salud Arica, a partir del 13 de marzo de 2014.
+2) Que, atendido lo antes expuesto, se encuentra vacante el cargo aludido en el considerando precedente, a partir de la fecha antes indicada.
+3) Que se encuentra aprobado el perfil del cargo de Director del Servicio de Salud Arica por el Consejo de Alta Dirección Pública, según consta en acuerdo Nº 3.949 de la sesión ordinaria Nº 820, de agosto de 2014.
+4) Que D. María Verónica Silva Latorre, cumple los requisitos legales y el perfil exigido para el desempeño del cargo, conforme a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882.
+Decreto:
