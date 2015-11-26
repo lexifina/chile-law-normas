@@ -1,0 +1,1 @@
+Artículo segundo: Durante ese día se izará el pabellón nacional a media asta en las sedes de las oficinas y reparticiones públicas, en las unidades de las Fuerzas Armadas y Carabineros de Chile, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo, en la Región de Los Ríos.
