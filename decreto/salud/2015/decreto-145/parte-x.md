@@ -1,0 +1,2 @@
+1.- Acéptase a contar del día 1 de octubre de 2015, la renuncia voluntaria presentada por doña Beatriz Chamorro Arancibia, RUN 9.147.204-K, al cargo Directora del Servicio de Salud Chiloé, grado 2º EUS, provisional y transitorio, de la Planta Directiva de dicho Servicio de Primer Nivel Jerárquico.
+2.- Déjase constancia que la citada funcionaria en referencia no se encuentra sujeto a sumario administrativo ni acogida a reposo preventivo.
