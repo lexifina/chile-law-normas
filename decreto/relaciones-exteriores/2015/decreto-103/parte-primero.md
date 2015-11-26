@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución 2.178 (2014), aprobada por el Consejo de Seguridad de las Naciones Unidas, relativa a la Lucha contra el Terrorismo.
