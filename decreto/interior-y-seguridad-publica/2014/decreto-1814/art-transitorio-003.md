@@ -1,0 +1,1 @@
+Artículo 3º: La obligación respecto del blindaje de resistencia mínima a la penetración de un proyectil calibre 7.62 * 39 mm de los vehículos blindados establecida en el inciso segundo del artículo 10º, deberá implementarse en todas las nuevas unidades que se adquieran por las empresas transportadoras de valores, desde la publicación del presente decreto supremo modificatorio.
