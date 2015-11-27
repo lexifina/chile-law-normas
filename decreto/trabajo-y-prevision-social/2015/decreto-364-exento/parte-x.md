@@ -1,0 +1,1 @@
+Derógase el decreto exento Nº 135 de 7 de octubre de 2013, del Ministerio del Trabajo y Previsión Social , que dispone orden de subrogación de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región del Biobío en la forma que indica.
