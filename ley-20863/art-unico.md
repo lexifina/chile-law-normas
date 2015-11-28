@@ -1,0 +1,1 @@
+"Artículo único.- Denomínase "Aeropuerto Andrés Sabella" al actual aeropuerto nacional Cerro Moreno, situado en la ciudad de Antofagasta en la Segunda Región, con el objeto de rendir homenaje a la figura y obra del destacado poeta oriundo de dicha ciudad.".
