@@ -1,0 +1,1 @@
+Artículo transitorio: Déjase establecido que los estándares generales de probidad y transparencia comenzarán a ser exigibles a los prestadores transcurridos 30 días desde publicado el presente decreto.
