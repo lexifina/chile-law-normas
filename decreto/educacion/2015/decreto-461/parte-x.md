@@ -1,0 +1,8 @@
+I. Acéptese la renuncia al cargo de consejero a don José Weinstein Cayuela, designado a través del decreto supremo Nº 172, de 2012, de Educación , la que se hizo efectiva, a contar del 9 de abril de 2015.
+II. Desígnese a contar de la fecha del presente decreto, como miembros del Consejo Nacional de Educación, a las siguientes personas, de conformidad a las señaladas en la letra c) del artículo 89 del DFL Nº 2, de 2009, del Ministerio de Educación , que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 20.370, con las normas no derogadas del DFL Nº 1, de 2005, reglamentadas por el artículo 31, del decreto supremo Nº 70, de 2010, del Ministerio de Educación:
+1. Doña Cecilia Sepúlveda Carvajal, RUT Nº 5.718.147-8, en reemplazo de don José Weinstein Cayuela, por el periodo que restare a su nombramiento, el que expira el 9 de abril de 2018.
+2. Doña Lorena Andrea Meckes Gerard, RUT Nº 7.017.577-0, por un periodo de 6 años.
+3. Doña Loreto Fontaine Cox, RUT Nº 5.710.137-7, por un periodo de 6 años.
+III. Por razones impostergables de buen servicio, las personas antes individualizadas, deberán asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+IV. Tendrán derecho a percibir una dieta equivalente a 15 unidades de fomento por cada sesión a la que asistan, con un máximo de 60 de dichas unidades por mes calendario. Esta dieta será compatible con otros ingresos que perciba la Consejera.
+V. El gasto que demande el presente decreto, se imputará a la Partida 09, Capítulo 15, Programa 01, Subtítulo 21, Glosa 01, de Gastos de Personal del Consejo Nacional de Educación.
