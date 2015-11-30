@@ -1,0 +1,10 @@
+NOMBRA FISCAL REGIONAL DE LA FISCALÍA REGIONAL METROPOLITANA ORIENTE
+Núm. 5.- Santiago, 13 de noviembre de 2015.
+Considerando:
+1º Que por Acuerdo del Pleno de la I. Corte de Santiago, adoptado el 14 de octubre de 2015, se resolvió llamar a concurso público de antecedentes para la integración de la terna destinada a proveer el cargo de Fiscal Regional de la Fiscalía Regional Metropolitana Oriente, teniendo presente que el mismo se encuentra vacante desde el día 11 de octubre de 2015, fecha a partir de la cual cesó en sus funciones el Señor Alberto Ayala Gutiérrez, al ser designado en el cargo de Fiscal Regional de Antofagasta.
+2º Que por oficio Nº 358-2015 de 10 de noviembre de 2010, suscrito por Presidente de la I. Corte de Apelaciones de Santiago, Ministro Señor Carlos Gajardo Galdames y por su Secretaria, Señora Sonia Quilodrán Le-Bert, fue remitida a este Fiscal Nacional la correspondiente terna como resultado del Pleno extraordinario conjunto de las Iltmas. Cortes de Apelaciones de Santiago y de San Miguel, junto al expediente sobre concurso público abierto, terna en la que se incluyen los abogados señores Manuel Guerra Fuenzalida y Tufit Bufadel Godoy y la abogada señora Paula Falcón Cartes.
+3º Que conforme a lo previsto en el artículo 86 de la Constitución Política de la República, y 29 de la ley Nº 19.640, los fiscales regionales serán nombrados por el Fiscal Nacional, a propuesta en terna de la Corte de Apelaciones respectiva.
+4º Que con el mérito de los antecedentes de los abogados incluidos en la terna formada por las Iltmas. Cortes de Apelaciones de Santiago y de San Miguel, este Fiscal Nacional optará por designar como Fiscal Regional de la Fiscalía Regional Metropolitana Oriente a don Manuel Guerra Fuenzalida, a contar del 27 de noviembre del presente, y
+Vistos:
+Lo dispuesto en los artículos 86 y 87 de la Constitución Política de la República y en los artículos 29, 30, 71 y 74 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público
+Resuelvo:
