@@ -78,6 +78,18 @@ fenilpropan-1-ona
 4-METILAMINOREX (±) -cis-2-amino-4-
 metil-5-fenil-2-
 oxazolina
+Dimetilona o
+ßk-MDDMA N, N-dimetil-beta-
+ceto-3,4-metilen
+dioxianfetamina
+(incluye sus
+enantiomeros y
+mezcla racemica)
+Butilona o ßk-MBDB 1-(1,3-benzodioxol-
+5-il)-N-metilbutan-
+2-amina (incluye
+sus enantiomeros y
+mezcla racemica)
 Las sales de las sustancias enumeradas en esta Lista y toda sustancia alucinógena o de efectos nocivos análogos
 Sustancias derivadas de la feniletilamina y dimetiltriptamina con efecto alucinógenos contenidas en todo material o preparación, en cualquier cantidad de sustancias, sales, isómeros o mezclas que se indican a continuación:
 a) Derivados estructurales y análogos de la feniletilamina
@@ -162,10 +174,12 @@ fenetilamina
 AMINEPTINA (ácido 7 - [(10,
 11-dihidro 5 H -
 dibenzo [a, d]
-ciclohepteno-5 il)
-amino] heptanoico)
-KETAMINA ±2-(2-clorofenil)-2-
-(metilamino)-
+ciclohepteno-5
+il) amino]
+heptanoico)
+KETAMINA ±2-
+(2-clorofenil)
+-2-(metilamino)-
 ciclohexan-1-ona.
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
@@ -375,7 +389,8 @@ metilfenetil)-N-
 (fenilcarbamoil)
 sidnona)
 SIBUTRAMINA ±1-(4-clorofenil)-N,
-N-dimetil-alfa-(2-metilpropil)-
+N-dimetil-alfa-
+(2-metilpropil)-
 Ciclobutanometanamina.
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
