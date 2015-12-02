@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta Nº 8.661, (V. y U.), de 2015 , que agregó un artículo 12º transitorio a la resolución exenta Nº 1.820, (V. y U.) de 2003 , en el sentido de establecer que la numeración de dicho artículo es 11, quedando en definitiva como artículo 11º transitorio .
