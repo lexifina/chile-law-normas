@@ -1,0 +1,1 @@
+El 13 de noviembre de 2015, desde que me ausente del territorio nacional, hasta mi regreso, me subrogará en el mando supremo de la Nación, con el título de Vicepresidente de la República, el señor Ministro del Interior y Seguridad Pública, don Jorge Burgos Varela.
