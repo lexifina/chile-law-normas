@@ -1,0 +1,1 @@
+1º. Apruébase el Protocolo para la Medición de Humedad de Leña y Uso de Xilohigrómetro en Fiscalizaciones Ambientales, que se adjuntan a la presente resolución y que forman parte integrante de la misma.
