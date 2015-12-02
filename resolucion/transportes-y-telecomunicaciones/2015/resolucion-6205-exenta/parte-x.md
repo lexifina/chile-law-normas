@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de incluir en la misma la comuna de Freire, IX Región, la que en consecuencia no estará disponible en el concurso del Tercer Cuatrimestre de 2015.
