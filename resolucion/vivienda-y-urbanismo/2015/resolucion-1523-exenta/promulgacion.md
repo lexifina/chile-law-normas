@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese oportunamente.- Jaime Arévalo Núñez, Secretario Regional Ministerial del Biobío.
+Lo que transcribo a Ud. para su conocimiento y fines pertinentes.- Josefina Esparza Valenzuela, Encargada Unidad de Administración (S), Ministro de Fe.
