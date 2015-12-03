@@ -1,0 +1,1 @@
+Décimo.- La Junta Calificadora deberá constituirse el día 28 de abril o el día siguiente hábil si aquel no lo fuere, debiendo estar terminadas las calificaciones, en poder del Secretario de la Junta Calificadora para su notificación, antes del 20 de mayo de cada año.
