@@ -42,8 +42,8 @@ II) Que conforme a las facultades delegadas y señaladas en el numeral 1) el Dir
 4.- Supervisar el cumplimiento de la normativa vigente, respecto de remuneraciones, beneficios económicos, sociales y prevención de riesgos.
 III) En el orden financiero, presupuestario y patrimonial
 1.- Elaborar del proyecto de presupuesto de los respectivos Hospitales, para ser sometido a la aprobación de la Dirección del Servicio de Salud Atacama.
-2.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 5000 Unidades Tributarias Mensuales (UTM).
-En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley 19.886 de Bases sobre Contratos Administrativos de Suministros y Prestación de Servicios, como también en su reglamento.
+2.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 10.000 Unidades Tributarias Mensuales (UTM).
+En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley Nº 19.886 de Bases de Contratos Administrativos y Prestación de Servicios, como también su reglamento.
 3.- Declarar la exclusión, declaración de estar fuera de uso o dar de baja, los bienes muebles del establecimiento hospitalario, pudiendo utilizar cualquier mecanismo que asegure la publicidad y la libre e igualitaria participación de terceros en la enajenación;
 4.- Establecer para cada establecimiento, un arancel para atención de personas no beneficiarias de la ley Nº 18.469, el cual en ningún caso podrá ser inferior al arancel a que se refiere el artículo 28 de dicha ley;
 5.- Elaborar el Plan Anual de Compras de los respectivos establecimientos de acuerdo a lo establecido en el artículo 12 de la ley Nº 19.886, de Bases Sobre Contratos Administrativos de Suministro y Prestación de Servicios.
@@ -79,8 +79,8 @@ B) Que conforme a las facultades delegadas y señaladas en la letra A) los Direc
 3.- Autorizar descuentos voluntarios solicitados por funcionarios y asociaciones de funcionarios.
 4.- Supervisar el cumplimiento de la normativa vigente, respecto de remuneraciones, beneficios económicos, sociales y prevención de riesgos.
 C) En el orden financiero, presupuestario y patrimonial
-1.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 5000 Unidades Tributarias Mensuales (UTM).
-En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley 19.886 de Bases sobre Contratos Administrativos de Suministros y Prestación de Servicios, como también en su reglamento.
+1.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 10.000 Unidades Tributarias Mensuales (UTM).
+En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley Nº 19.886 de Bases de Contratos Administrativos y Prestación de Servicios, como también su reglamento.
 2.- Declarar la exclusión, declaración de estar fuera de uso o dar de baja, los bienes muebles del establecimiento hospitalario, pudiendo utilizar cualquier mecanismo que asegure la publicidad y la libre e igualitaria participación de terceros en la enajenación;
 3. Establecer para cada establecimiento, un arancel para atención de personas no beneficiarias de la ley Nº 18.469, el cual en ningún caso podrá ser inferior al arancel a que se refiere el artículo 28 de dicha ley;
 4. Elaborar el Plan Anual de Compras de los respectivos establecimientos de acuerdo a lo establecido en el artículo 12 de la ley Nº 19.886, de Bases Sobre Contratos Administrativos de Suministro y Prestación de Servicios.
