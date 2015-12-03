@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 2 de noviembre de 2015, al señor Patricio Rodrigo Aguilera Poblete, Cédula Nacional de Identidad Nº 9.482.486-9, Ingeniero Civil Industrial, en el cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear.
