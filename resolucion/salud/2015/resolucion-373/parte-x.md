@@ -1,0 +1,12 @@
+1.- Modifíquese, la resolución toma de razón número 251 de fecha 21 de julio de 2015 en su: Numeral 2, Punto III, Nº2 y 3, letra c) Nº1, quedando de la siguiente manera:
+"2.- Deléguese en el Director del Hospital Regional de Copiapó "San José del Carmen", las siguientes facultades:
+"2.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 10.000 Unidades Tributarias Mensuales (UTM).
+En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley Nº 19.886 de Bases de Contratos Administrativos y Prestación de Servicios, como también su reglamento".
+3.- Deléguese en el Director del Hospital Provincial del Huasco "Monseñor Fernando Ariztía Ruiz", las siguientes facultades:
+c) Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 10.000 Unidades Tributarias Mensuales (UTM).
+En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley Nº 19.886 de Bases de Contratos Administrativos y Prestación de Servicios, como también su reglamento".
+2.- Remítase a esta Dirección de Servicio, por parte del Hospital Regional de Copiapó "San José del Carmen" y del Hospital Provincial del Huasco "Monseñor Fernando Ariztía Ruiz" copia de las resoluciones en cada una de las facultades delegadas.
+3.- Déjase establecido, que la responsabilidad por las decisiones administrativas que se adopten o por las actuaciones que se ejecuten recaerá en los directores de los hospitales mencionados, sin perjuicio de las responsabilidades del delegante en el cumplimiento de sus obligaciones de dirección o fiscalización según lo establecido en el DFL Nº1/19.653-2000 del Ministerio Secretaría General de la Presidencia.
+4.- Agréguese, al pie de la firma de los Directores de los hospitales "San José del Carmen" de Copiapó y del Hospital Provincial del Huasco "Monseñor Fernando Ariztía Ruiz", la frase "Por delegación de facultades de la Directora del Servicio de Salud Atacama", cuando se actúe en virtud de esta delegación.
+5.- Déjese, constancia de la plena vigencia de la resolución toma razón 251 de fecha 21 de julio de 2015, en todo aquello no modificado por la presente resolución.
+6.- Publíquese, el presente acto administrativo en el Diario Oficial, una vez que se haya tomado razón, por la Contraloría Regional de Atacama.
