@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 8.244, de este Ministerio, de 2015 , en el sentido de reemplazar en su resuelvo 1º la locución "26 de noviembre de 2015" por "30 de noviembre de 2015" las veces que allí aparece.
