@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento Desarrollo Urbano, grado 5 EUR, dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de Tarapacá, con desempeño en la ciudad de Iquique, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2015.
