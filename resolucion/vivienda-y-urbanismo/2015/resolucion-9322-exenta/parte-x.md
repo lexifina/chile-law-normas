@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento Jurídico, grado 5 EUR, dependiente del Servicio de Vivienda y Urbanización, Región de Los Lagos, con desempeño en la ciudad de Puerto Montt, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de septiembre de 2015.
