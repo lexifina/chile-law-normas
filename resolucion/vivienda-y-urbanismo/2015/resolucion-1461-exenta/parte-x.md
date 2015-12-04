@@ -1,0 +1,6 @@
+Modifícase la resolución exenta Nº 720, de 04.06.2015 , de esta Secretaría Regional Ministerial, en el siguiente sentido:
+A).- Reemplácese el cuadro ubicado en el resuelvo 1º por el siguiente:
+B).- Incorpórase un tercer resuelvo, con el siguiente tenor:
+3.- En el caso de que, aplicando los factores de prelación indicados en el resuelvo precedente, dos o más proyectos quedasen empatados en el puntaje y no existiera disponibilidad presupuestaria para seleccionar a todos, el desempate deberá verificarse de acuerdo a los criterios indicados en la tabla que se indica a continuación, hasta completar los recursos disponibles.
+Conforme al cuadro anterior, se priorizará el proyecto con el puntaje más alto en el factor "Seleccionado por Programa de Recuperación de Barrios". De mantenerse el empate, se priorizará el proyecto con el puntaje más alto en el factor "Porcentaje de Familias Vulnerables". De mantenerse el empate, se priorizará el proyecto con el puntaje más alto en el factor "Participación Vecinal". De mantenerse el empate, si ninguno de los criterios anteriores genera la diferenciación necesaria, se priorizará el monto de subsidio MINVU total que más se acerque al monto disponible.
+En todo lo no modificado, mantiene vigencia la resolución exenta Nº 720, de 04.06.2015, de esta Secretaría Regional Ministerial.
