@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Pablo Badenier Martínez, Ministro del Medio Ambiente.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Carmen Castillo Taucher, Ministra de Salud.- Carlos Furche Guajardo, Ministro de Agricultura.- Aurora Williams Baussa, Ministra de Minería.- Máximo Pacheco Matte, Ministro de Energía.
+Lo que comunico para su conocimiento.- Marcelo Mena Carrasco, Subsecretario del Medio Ambiente.
