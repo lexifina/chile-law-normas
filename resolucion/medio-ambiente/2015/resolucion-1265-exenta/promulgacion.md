@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, en un diario o periódico de circulación nacional y en la página electrónica del Ministerio del Medio Ambiente; y archívese.- Marcelo Mena Carrasco, Subsecretario del Medio Ambiente.
