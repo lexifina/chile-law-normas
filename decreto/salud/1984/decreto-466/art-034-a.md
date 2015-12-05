@@ -1,0 +1,1 @@
+ARTÍCULO 34 A.- Para efectos del expendio, la Receta podrá ser extendida por médico cirujano, cirujano dentista, médico veterinario, matrona o cualquier otro profesional legalmente habilitado para hacerlo.
