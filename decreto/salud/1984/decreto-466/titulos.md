@@ -3,7 +3,7 @@ TITULO II De las Farmacias
 PARRAFO I Del Dominio, Instalación, Funcionamiento y Cierre.
 PARRAFO II De los Requisitos que Deben Reunir sus Instalaciones
 PARRAFO III Del Personal, sus Obligaciones y Responsabilidades
-PARRAFO IV De la Preparación y Expendio de Productos Farmacéuticos
+PARRAFO IV Del expendio, dispensación y fraccionamiento de productos farmacéuticos
 PARRAFO V Del Horario de Atención y Turnos
 TITULO III De las Droguerías
 TITULO IV De los Almacenes Farmacéuticos y de los Almacenes Farmacéuticos Complementarios
