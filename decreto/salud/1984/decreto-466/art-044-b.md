@@ -1,0 +1,1 @@
+ARTÍCULO 44 B.- En aquellos lugares donde no existan establecimientos de expendio de medicamentos al público, el Ministerio de Salud adoptará las medidas necesarias para la adecuada disponibilidad de fármacos, a través de los establecimientos de salud.
