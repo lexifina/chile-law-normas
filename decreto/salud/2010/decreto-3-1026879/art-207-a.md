@@ -1,0 +1,1 @@
+Artículo 207 A.- Serán responsables de la realización de publicidad no autorizada, además de los titulares de los registros, todas aquellas personas naturales o jurídicas que participen en la difusión de dicha publicidad y que, sin mediar su actuación, ésta no se hubiese podido llevar a cabo.
