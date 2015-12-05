@@ -1,0 +1,1 @@
+ARTÍCULO 39 A El propietario, el director técnico y el auxiliar de la farmacia en que se expenda un medicamento diferente al indicado en la receta, contraviniendo lo dispuesto en este Reglamento, serán sancionados conforme lo dispuesto en el Libro Décimo del Código Sanitario.
