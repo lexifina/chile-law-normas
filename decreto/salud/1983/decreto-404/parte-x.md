@@ -37,8 +37,7 @@ propionoxipiperidina)
 BUTIRATO DE
 DIOXAFETILO (etil 4-morfolín-2,2-
 difenilbutirato)
-CANNABIS (cáñamo índico) y su resina
-(resina de cáñamo índico)
+ELIMINADA
 CETOBEMIDONA (4-meta-hidroxifenil-1-metil-4-
 propionilpiperidina)
 CLONITACENO (2-para-clorobencil-1-(2-
@@ -236,6 +235,12 @@ Los ésteres y éteres de los estupefacientes enumerados en la presente Lista, s
 Las sales de los estupefacientes enumerados en esta Lista, incluso las sales de ésteres, éteres e isómeros en las condiciones antes expuestas.
 Lista II
 ACETILDIHIDROCODEINA (6-acetil-7,8-dihidrocodeína)
+Cannabis sumidades, floridas o con fruto,
+de la planta de cannabis (resina
+no extraída)
+Resina de Cannabis resina separada, en bruto o
+Extractos y Tinturas purificada, obtenida de la
+de Cannabis planta de cannabis
 CODEINA (3-metilmorfina)
 DEXTROPROPOXIFENO (alfa-(+)-4-dimetilamino-1,2-
 difenil-3-metil-2 butanol
