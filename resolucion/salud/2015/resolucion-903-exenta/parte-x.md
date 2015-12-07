@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora de Tabacos Nady Basti Ltda., para la comercialización en el país de la marca de produtos de tabaco MRed Bull, en la variedad Strawberry, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
