@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Aldeasa Chile Ltda., para la comercialización en Duty Free de los productos de tabaco de las marcas Glamour, Camel y Vegfina, en las variedades que se indican en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
