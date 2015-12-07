@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora de Russo e Hijos Ltda., para la comercialización en el país de las marcas de productos de tabaco Río Novo y Cerrito, en las variedades indicadas en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
