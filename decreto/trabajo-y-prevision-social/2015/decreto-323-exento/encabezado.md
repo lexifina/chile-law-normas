@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DE LA SUBSECRETARÍA PARA LAS FUERZAS ARMADAS, APROBADO POR DECRETO Nº43 EXENTO, DE 2012, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 323 exento.- Santiago, 15 de octubre de 2015.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley Nº11.764; en el artículo 24 de la ley Nº16.395; en el artículo único de la ley Nº17.538; en el decreto supremo Nº 28, de 1994; en el decreto supremo Nº 4 de 2013; en el decreto exento Nº43 de 2012, todos del Ministerio del Trabajo y Previsión Social; el decreto Nº19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; lo informado por Superintendencia de Seguridad Social; la facultad que me confiere el artículo 32 Nº6 de la Constitución Política de la República de Chile, y el acuerdo adoptado por el Consejo Administrativo del Servicio de Bienestar de la Subsecretaría para las Fuerzas Armadas en sesión extraordinaria con fecha 2 de junio de 2015,
+Decreto:
