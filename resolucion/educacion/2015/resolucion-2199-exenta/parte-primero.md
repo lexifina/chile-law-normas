@@ -1,0 +1,1 @@
+Artículo primero: Téngase por extraviada la carpeta correspondiente al proyecto, cuyo folio se desconoce, que el Fondo de la Música le asignó durante el año 2007 a la Municipalidad de Parral, por un monto de cuatro millones seiscientos cuarenta y cinco mil cuarenta y seis pesos ($4.645.046), para la "Renovación instrumentos Banda Liceo Federico Heise de Parral".
