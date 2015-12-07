@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 7 EUR / Delegado Provincial de Choapa, dependiente del Servicio de Vivienda y Urbanización, Región de Coquimbo, con desempeño en la ciudad de Illapel, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de septiembre de 2015.
