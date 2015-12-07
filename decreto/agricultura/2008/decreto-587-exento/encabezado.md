@@ -1,8 +1,0 @@
-AUTORIZA CIRCULACIÓN EN DÍAS Y HORAS INHÁBILES Y EXIME DE OBLIGACIÓN DE LLEVAR DISTINTIVO ESTATAL AL VEHÍCULO QUE SE INDICA Y DEJA SIN EFECTO AUTORIZACIÓN PARA OTRO VEHÍCULO
-Santiago, 7 de noviembre de 2008.- Hoy se decretó lo que sigue:
-Núm. 587 exento.- Visto: el oficio Nº 693, de 2008, de la Fiscalía de la Corporación Nacional Forestal; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el DFL Nº 294, de 1960; el decreto ley Nº 799, de 1974; la resolución Nº 520, de 1996, de la Contraloría General de la República y los artículos 32º, Nº 8 y 35º de la Constitución Política de la República.
-Considerando:
-Que el station wagon marca Mitsubishi, año 2008, Nº motor 4D56 LH2032, placa única BHRP.10-K, de propiedad de la Corporación Nacional Forestal, está destinado al uso privativo de la Directora Ejecutiva de dicha Corporación.
-Que es necesario que dicho vehículo pueda transitar debidamente autorizado, en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y exento del uso del disco distintivo. Lo anterior, para ser usado en actividades propias del cargo de la Directora Ejecutiva de dicha Corporación, tales como recepción y traslado de delegaciones de otros países y organismos internacionales de visita en Conaf, visitas a terreno con motivo de acciones de fiscalización de Conaf o trabajos de expertos extranjeros, visitas a terreno con motivo de actividades de prevención de incendios forestales, control de quemas y combate de incendios forestales y visitas a labores o actividades que se desarrollan en Parques Nacionales, Reservas Nacionales y Monumentos Naturales.
-Que la autorización requerida se refiere a un vehículo que reemplaza a otro anteriormente autorizado.
-Decreto:
