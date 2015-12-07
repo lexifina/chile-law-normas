@@ -1,0 +1,1 @@
+1. Autorízase a la empresa importadora de tabacos Nady Basti Ltda., para la comercialización en el país de las marcas de productos de tabaco Mac Baren, Barlovento y Natural American Spirit, en las variedades indicadas en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
