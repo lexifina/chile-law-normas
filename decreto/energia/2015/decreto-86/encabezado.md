@@ -1,0 +1,7 @@
+OTORGA A EMPRESA CGE DISTRIBUCIÓN S.A., CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN METROPOLITANA
+Núm. 86.- Santiago, 31 de Julio de 2015.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio ord. Nº 8599/ACC 1162613/DOC 953631, de 3 de julio de 2015; por la Dirección Nacional de Fronteras y Límites del Estado, a través de su oficio RR.EE. (Difrol) of. público Nº F14, de fecha 6 de enero de 2015; en lo dispuesto en los artículos 11º y 29º del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del DFL Nº1, de 1982, de Minería, en adelante, Ley General de Servicios Eléctricos y sus modificaciones posteriores; en el DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la Ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución Nº 1.600 de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio ord. Nº 8599/ACC 1162613/DOC 953631, de 3 de julio de 2015, el que pasa a formar parte del presente acto administrativo, y de acuerdo a lo dispuesto en el artículo 41º de la Ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
