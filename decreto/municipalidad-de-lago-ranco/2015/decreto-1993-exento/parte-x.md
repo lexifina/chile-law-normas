@@ -1,0 +1,1 @@
+Apruébese la Ordenanza Municipal de Sustitución de Bolsas Plásticas de la Comuna de Lago Ranco, según lo estipulado en los artículos 12, 22 y 65 de la Ley 18.695, Orgánica Constitucional de Municipalidades.
