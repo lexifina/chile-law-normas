@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Francesa relativo al Programa de "Vacaciones-Trabajo", suscrito en París, el 8 de junio de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
