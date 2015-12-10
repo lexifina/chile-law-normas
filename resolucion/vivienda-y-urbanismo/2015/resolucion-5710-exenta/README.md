@@ -1,6 +1,6 @@
 # Resolución 5710 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS Nº 105 (V. Y U.), DE 2014, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA OPERACIONES CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080067&idVersion=2015-12-02>
-- Date: 2015-12-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de diciembre de 2015 (2015-12-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080067&idVersion=2015-12-10>
+- Date: 2015-12-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de diciembre de 2015 (2015-12-10))
 - Text layer: html
 - Units: full text (no article headings found)
