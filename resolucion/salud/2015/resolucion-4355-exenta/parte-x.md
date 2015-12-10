@@ -1,0 +1,2 @@
+1.- Modifícase el primer párrafo del punto 1) de la parte resolutiva de la resolución exenta Nº2.301 del 6 de septiembre del 2012 , de modo que en adelante quedará redactado en el siguiente término:
+"1.- Dispónese que la información de seguridad de los folletos de información al paciente y al profesional, de todos los productos farmacéuticos que contengan doxiciclina deberán actualizarse de forma que contengan la información que a continuación se indica, a menos que se cuente con estudios farmacocinéticos y de seguridad que avalen una forma de administración diferente:".
