@@ -1,4 +1,4 @@
-1.- Dispónese que la información de seguridad de los folletos de información al paciente y al profesional, de todos los productos farmacéuticos que contengan Doxiciclina en su formulación, deberán actualizarse de forma que contengan la información que a continuación se indica:
+1.- Dispónese que la información de seguridad de los folletos de información al paciente y al profesional, de todos los productos farmacéuticos que contengan doxiciclina deberán actualizarse de forma que contengan la información que a continuación se indica, a menos que se cuente con estudios farmacocinéticos y de seguridad que avalen una forma de administración diferente:
 FOLLETO DE INFORMACIÓN AL PROFESIONAL Y PACIENTE:
 REACCIONES ADVERSAS
 Se ha descrito la aparición de disfagia, esofagitis y úlceras esofágicas, siendo mayor el riesgo si el medicamento se ingiere cuando el paciente está acostado o sin acompañarse de una suficiente cantidad de agua.
