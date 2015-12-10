@@ -1,0 +1,1 @@
+1. Delégase en don Claudio Marchant Lastra, contrata grado 6 E.U.S., profesional del Departamento de Recursos Humanos, la facultad de certificar la calidad de funcionarios públicos ante la Caja de Compensación Los Andes de todos los servidores de Planta y Contrata del Ministerio que así lo soliciten y llevar, para estos efectos, un registro de firmas.
