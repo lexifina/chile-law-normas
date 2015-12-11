@@ -1,0 +1,4 @@
+1.- Prohíbase la circulación de buses y vehículos destinados a la carga, cuyo peso bruto vehicular sea superior a 20 toneladas o que tengan más de 2 ejes, en el Camino Padre Hurtado G-45-H, entre el km. 35,9 y el 41,0 (límite regional), sector Cuesta Chada, de la comuna de Paine.
+2.- Corresponderá a la Dirección Regional de Vialidad la instalación y mantención de la señalización de tránsito correspondiente.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+4.- Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
