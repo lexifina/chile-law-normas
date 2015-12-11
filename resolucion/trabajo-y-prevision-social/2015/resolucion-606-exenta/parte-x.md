@@ -1,0 +1,1 @@
+Por resolución exenta Nº 606, de 6 de noviembre de 2015, se aprueba para el Instituto de Previsión Social, el instructivo denominado "Procedimiento Gestión de Casos Complejos", que describe la forma de operar en la gestión, escalamiento y seguimiento de casos complejos, que deben observar los funcionarios que trabajan en los canales de atención y telefónico del IPS.
