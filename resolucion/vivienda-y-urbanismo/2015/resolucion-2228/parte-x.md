@@ -1,12 +1,11 @@
 1. Reemplácese el resuelvo Nº1 de la resolución Nº1.084 de fecha 26 de mayo de 2015 de esta Secretaría Regional Ministerial, quedando en definitiva de la siguiente manera:
-1º Podrán postular a las respectivas selecciones de este llamado los proyectos que cuenten con Certificado de Calificación otorgado por el Serviu de la Región de La Araucanía, en las siguientes fechas:
+1º Podrán postular a las respectivas selecciones de este llamado los proyectos que cuenten con Certificado de Calificación otorgado por el Serviu de la Región de la Araucanía, en las siguientes fechas:
 1º Selección: 26 de junio de 2015
 2º Selección: 31 de julio de 2015
 3º Selección: 30 de octubre de 2015
 4º Selección: 30 de noviembre de 2015
-5º Selección: 29 de diciembre de 2015
-Las postulaciones ya efectuadas correspondientes a las 1º y 2º fechas señaladas precedentemente, serán reevaluadas de acuerdo a la mayoría de los parámetros técnicos establecidos en la presente resolución.
-Aquellas postulaciones que no se ajusten a los estándares técnicos vigentes, se tendrán como no presentadas a postulación para todos los efectos legales, debiendo incorporarse en las fechas posteriores.
+5º Selección: 15 de diciembre de 2015
+Las postulaciones ya efectuadas correspondientes a las 1º y 2º fechas señaladas precedentemente, serán reevaluadas de acuerdo a la mayoría de los parámetros técnicos establecidos en la presente resolución. Aquellas postulaciones que no se ajusten a los estándares técnicos vigentes, se tendrán como no presentadas a postulación para todos los efectos legales, debiendo incorporarse en las fechas posteriores.
 2. Reemplácese el resuelvo Nº 2 de resolución Nº1.084 de fecha 26 de mayo de 2015, quedando de la siguiente manera:
 2.- Para las familias que pertenezcan al I, II y III quintiles de vulnerabilidad medido según la ficha de protección social, de requerirse financiamiento adicional, éste será aportado por Serviu Araucanía, para viviendas de hasta 140 m² incrementándose el subsidio en hasta un máximo de 100 UF, además en casos excepcionales el subsidio podrá aumentar en 20 UF adicionales, las cuales podrán ser utilizadas para obras de regularización o bien, para cambio de cubierta solo cuando esta sea de asbesto en casos justificados, previa autorización de Serviu e informe técnico emitido por la Entidad Patrocinante respectiva, esta última opción es válida solo para viviendas que no optan a obras de regularización.
 Para los otros quintiles y/o para aquellas familias que no presenten Ficha de Protección Social, de requerirse cofinanciamiento, éste debe ser aportado por los beneficiarios, realizando un depósito en efectivo en la cuenta bancaria que para estos efectos Serviu Araucanía determine antes de ser postulado, debiendo dicho depósito cubrir la totalidad del copago, cuyo monto mínimo es de 3 UF.
@@ -26,7 +25,7 @@ Los valores correspondientes a estas tres etapas, se pagarán a la EP, por proye
 Los subsidios podrán ser cobrados en la medida que se certifique que las obras asociadas a dicho subsidio se encuentran terminadas, distinguiendo la siguiente forma de pago:
 Respecto al pago de constructoras, en caso que el proyecto haya contemplado un permiso de edificación se podrá pagar hasta el 70% del monto del proyecto terminado, previa recepción del Serviu de las obras, quedando el 30% restante retenido hasta la presentación del respectivo certificado de recepción de las obras emitido por la DOM.
 Si el proyecto contempla subsidio por manejo de asbesto cemento, estas se cancelarán con la presentación del plan de manejo de residuos tóxicos al final del proyecto.
-4. Reemplácese resuelvo Nº 11 de resolución Nº793, de fecha 21 de abril de 2015 , quedando de la siguiente manera:
+4. Reemplácese resuelvo Nº 11 de resolución Nº793, de fecha 21 de abril de 2015, quedando de la siguiente manera:
 11.- Se establecerán los siguientes requisitos de los postulantes:
 . No haber sido beneficiado con un mejoramiento térmico, excepcionando a los beneficiados en llamados antes del año 2008 inclusive, donde la envolvente térmica de las viviendas no haya sido intervenida en su totalidad según la normativa vigente.
 . Contar con el ahorro mínimo de postulación, o bien con el cofinanciamiento del proyecto.
