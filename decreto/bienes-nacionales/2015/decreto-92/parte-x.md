@@ -1,0 +1,2 @@
+Acéptese a contar del 11 de septiembre de 2015, la renuncia voluntaria de doña Lorena Patricia Escalona González (RUN. 8.167.390-K), Abogado, a su cargo como Secretaria Regional Ministerial de la Región Metropolitana, Grado 4º EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en Santiago.
+Se deja constancia que doña Lorena Patricia Escalona González, no se encuentra sujeta a Investigación Sumaria ni Sumario Administrativo.
