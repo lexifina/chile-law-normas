@@ -1,3 +1,0 @@
-FIJA TARIFAS DE PASAPORTES DIPLOMÁTICOS Y OFICIALES
-Núm. 511 exento.- Santiago, 25 de marzo de 2009.- Vistos: El artículo 32 Nº 6 de la Constitución Política de la República, el decreto con fuerza de ley Nº 161, de 1978, el artículo 97 del decreto con fuerza de ley Nº 33, de 1979, los decretos supremos Nos 232 y 233, de 2004, ambos del Ministerio de Relaciones Exteriores, el Nº 10 del párrafo I del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, el oficio Nº 14.022, de 18 de marzo de 2009 de la Contraloría General de la República y las necesidades del Servicio,
-Decreto:
