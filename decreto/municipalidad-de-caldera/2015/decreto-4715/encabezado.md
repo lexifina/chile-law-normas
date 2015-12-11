@@ -1,5 +1,5 @@
 MODIFICA DECRETO DE DELEGACIÓN DE FACULTADES ALCALDICIAS EN JEFA DE LA DIRECCIÓN DE ADMINISTRACIÓN DE LA EDUCACIÓN MUNICIPAL (DAEM) DE CALDERA
-Núm. 471.- Caldera, 2 de noviembre de 2015.
+Núm. 4715.- Caldera, 2 de noviembre de 2015.
 Vistos:
 El decreto alcaldicio Nº 4.705, de 30 de octubre de 2015, que nombra subrogancia de Alcaldesa; el decreto alcaldicio Nº 250, de fecha 19 de enero de 2015, que delega facultades en jefa de DAEM, publicado en el Diario Oficial de Chile con fecha 10 de febrero de 2015; lo dispuesto en el artículo 63 literal j) de la Ley 18.695; la Ley 19.880 y las atribuciones que me otorgan la Ley Nº 18.695 "Orgánica Constitucional de Municipalidades", y sus modificaciones.
 Considerando:
