@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de Lazo de Dama, a la escritora y profesora universitaria chilena, radicada en Argelia, doña Adriana Arriagada Lira, en reconocimiento a su brillante trayectoria profesional reconocida nacional e internacionalmente.
