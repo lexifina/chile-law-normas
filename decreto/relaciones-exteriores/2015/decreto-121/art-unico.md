@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Facultativo de la Convención sobre los Derechos del Niño relativo a un Procedimiento de Comunicaciones, adoptado por la Asamblea General de las Naciones Unidas, el 19 de diciembre de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
