@@ -1,0 +1,2 @@
+Segundo.- Los instrumentos básicos del sistema de calificaciones serán la hoja de informes de evaluación, hoja de precalificación, hoja de observaciones y hoja de calificaciones.
+Corresponderá al Subdepartamento Gestión de Personas de la Superintendencia, o quien haga sus veces, diseñar y aprobar mediante resolución los instrumentos antes señalados, como también de hojas de vida de los funcionarios y los instrumentos auxiliares del Sistema de Calificaciones.

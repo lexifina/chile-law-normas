@@ -1,0 +1,7 @@
+Cuarto.- La calificación evaluará los factores y subfactores que se señalan en el artículo tercero, por medio de notas que tendrán los siguientes valores y conceptos:
+.
+Las notas asignadas a los subfactores respectivos deberán expresarse en enteros, sin decimales, utilizando solo una nota por concepto, de las explicitadas con anterioridad, sin considerar cifras intermedias. Será la nota de cada factor el promedio aritmético de las notas asignadas a los subfactores respectivos.
+Para el cálculo del puntaje final, las notas asignadas a los factores se multiplicarán por el coeficiente que se establece a cada uno de ellos, dependiendo de la pauta de calificación que corresponda, y la suma de los mismos dará el puntaje final y la lista de calificación de cada funcionario.
+Tanto las notas asignadas a los factores como el puntaje resultante se expresarán hasta con dos decimales. En todo caso si el tercer decimal fuera igual o superior a cinco se subirá al decimal siguiente.
+La asignación de cada nota deberá ser fundada en circunstancias acaecidas exclusivamente durante el respectivo período de calificación y que consten en el Informe de Evaluación de Desempeño o en la Precalificación.
+El Servicio desarrollará una herramienta auxiliar, donde se detallará la conceptualización y operacionalización de las distintas notas, la que será aprobada por resolución exenta del Jefe de Servicio o en quien se delegue dicha facultad.
