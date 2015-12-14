@@ -1,0 +1,2 @@
+1. Rectifícase la resolución exenta Nº 8.265 (V. y U.), de fecha 28 de octubre de 2015 , en el sentido de reemplazar tanto en la tabla inserta en su resuelvo 3 como en la Nómina de Proyectos Seleccionados adjunta a la citada resolución, en las filas que aluden al proyecto código 112429, la comuna "Mulchén" por "Vilcún".
+2. Establécese que la resolución exenta Nº8.265 (V. y U.), de fecha 28 de octubre de 2015, se mantendrá vigente todo aquello que no ha sido modificado por la presente resolución.
