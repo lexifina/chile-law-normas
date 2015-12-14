@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 5.710 (V. y U.), de 2015 , en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 5.710 (V. y U.), de 2015, en el siguiente sentido:
 a) Reemplázase la tabla inserta en el resuelvo 4 por la siguiente:
 .
 2. Apruébase la nómina de proyectos colectivos seleccionados y los recursos respectivos para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Sitio Propio, para las regiones del Maule, Biobío, La Araucanía, Los Ríos, Aysén y Metropolitana de Santiago, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 31 de agosto de 2015, en el llamado efectuado por resolución exenta Nº 5.710 (V. y U.), de 2015, nómina que se adjunta y que forma parte integrante de la presente resolución.
