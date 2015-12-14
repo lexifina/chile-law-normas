@@ -1,0 +1,1 @@
+Primero.- Este reglamento establece las normas especiales sobre la calificación del personal de la Superintendencia, aplicándose en lo no previsto las normas contenidas en el Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo de la ley Nº 18.834, aprobado por el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior.
