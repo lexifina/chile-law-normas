@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio, la persona nombrada precedentemente asumirá sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del decreto.
