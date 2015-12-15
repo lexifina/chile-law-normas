@@ -1,0 +1,12 @@
+RECTIFICA RESOLUCIÓN EXENTA D.G.A. REGIÓN DE COQUIMBO Nº 1.147-2015
+Núm. 1.167 exenta.- La Serena, 8 de septiembre de 2015.
+Vistos:
+Oficio Nº 3.305 Contraloría General de la República Región de Coquimbo; Expediente VV-0402-293; las resoluciones DGA Nº 56 del 27/09/2013; Nº 3.453 de 18/12/13 y Nº 603 del 20/12/1994 que delega funciones y responsabilidades; y
+Considerando:
+Que, mediante la resolución exenta DGA Región de Coquimbo Nº 1.147-2015, se resolvió remitir los antecedentes al Juzgado de Letras de Turno de Ovalle y al Ministerio Público, por la extracción no autorizada de aguas subterráneas y la modificación del cauce natural de la Quebrada Cárcamo, asociadas al Fundo El Chañar en el sector de Los Tapias, en contra de la empresa Jaime Prohens V. y Cía. Ltda., Rut 78.061.420-k, en la comuna de Monte Patria, provincia de Limarí, Región de Coquimbo;
+Que, en la mencionada Resolución por un error involuntario, se consignó como parte de la identificación de la empresa Jaime Prohens V. y Cía. Ltda., que su Rut era 76.120.528-5; siendo el Rut correcto de la mencionada empresa el siguiente: 78.061.420-K;
+Que, asimismo en la mencionada Resolución por un error involuntario, se estableció en el Resuelvo Nº 3 que la infracción fue cometida por el señor Eduardo Galleguillos Contreras, Rut 6.649.253-2. Sin embargo, la empresa infractora corresponde a la denominada Jaime Prohens V. y Cía. Ltda., Rut 78.061.420-K, representada legalmente por el señor Jaime Prohens Villalón.
+Que, en dicha resolución de la misma forma se omitió el establecimiento de un plazo perentorio para dar cumplimiento a la acción ordenada en el Resuelvo Nº 1, por lo que corresponde complementar estableciendo un plazo que permita a esta Dirección Regional hacer seguimiento del cumplimiento de lo ordenado en la Resolución objeto de rectificación.
+Que, la jurisprudencia de la Contraloría General de La República ha expresado de manera constante y uniforme que en virtud del principio de la Juridicidad consagrado en los artículos 6º y 7º de la Carta Fundamental, los Órganos de la Administración del Estado, no sólo tienen la facultad sino el deber imperativo de rectificar o enmendar los actos formales expedidos con errores de hecho; y
+Que, en estas condiciones debe rectificarse la citada resolución exenta DGA Región de Coquimbo Nº 1.147-2015, para cual es menester expedir un acto administrativo en tal sentido.
+Resuelvo:
