@@ -1,6 +1,6 @@
 # Resolución 268 de 2013, Ministerio de las Culturas, las Artes y el Patrimonio: DELEGA FACULTADES EN FUNCIONARIOS QUE INDICA Y DEROGA ARTÍCULO SEGUNDO DE RESOLUCIÓN Nº 106, DE 2011
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1053708&idVersion=2015-11-06>
-- Date: 2015-11-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de noviembre de 2015 (2015-11-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1053708&idVersion=2015-12-16>
+- Date: 2015-12-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de diciembre de 2015 (2015-12-16))
 - Text layer: html
 - Units: full text (no article headings found)
