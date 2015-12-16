@@ -1,0 +1,1 @@
+Artículo único: Promúlgase las Líneas Directrices de la Organización para la Cooperación y el Desarrollo Económicos para Empresas Multinacionales Revisión 2011, de 25 de mayo de 2011; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
