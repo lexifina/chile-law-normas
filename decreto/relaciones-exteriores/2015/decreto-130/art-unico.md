@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la Unión Europea que Crea un Marco para la Participación de la República de Chile en las Operaciones de Gestión de Crisis de la Unión Europea y sus Declaraciones, suscrito en Bruselas, Bélgica, el 30 de enero de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
