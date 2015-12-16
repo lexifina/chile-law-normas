@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, don Andrés Claudio Pennycook Castro deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
