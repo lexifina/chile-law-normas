@@ -739,5 +739,4 @@ presentes y futuros, en que el/la jefe(a) de
 Servicio sea sido citado(a) para tal efecto, con
 excepción de las direcciones regionales de las
 regiones Metropolitana y de Valparaíso;
-43) Aprobar y modificar la estructura orgánica
-interna de la respectiva dirección regional.
+43) DEROGADO.
