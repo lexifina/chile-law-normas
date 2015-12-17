@@ -1,0 +1,1 @@
+1º Autorizase al señor Sandrino González Turra, RUT: 14.068.159-8, como profesional habilitado de Bureau Veritas Chile S.A., para firmar los certificados de conformidad de Plantas de Gas Natural Licuado, los cuales cumplen con la normativa legal vigente, y que se agregan a aquellos profesionales identificados en la resolución exenta Nº 1.151 de 2011, para tal efecto.
