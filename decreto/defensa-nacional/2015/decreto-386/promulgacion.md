@@ -1,0 +1,1 @@
+Tómese Razón, comuníquese, publíquese en el Diario Oficial y regístrese en el Ministerio de Bienes Nacionales.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Gabriel Gaspar Tapia, Subsecretario para las Fuerzas Armadas.
