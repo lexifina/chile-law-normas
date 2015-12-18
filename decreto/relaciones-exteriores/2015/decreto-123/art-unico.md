@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en Materias de Defensa entre el Gobierno de la República de Chile y el Consejo de Ministros de Bosnia y Herzegovina, suscrito en Sarajevo, el 23 de julio de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
