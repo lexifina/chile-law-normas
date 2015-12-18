@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia sobre Cooperación Bilateral en Defensa, suscrito en Santiago, República de Chile, el 27 de enero de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
