@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica o Pintoresca al "Sector 1 de la Villa Frei", ubicado en la comuna de Ñuñoa, Provincia de Santiago, Región Metropolitana.
+El área protegida relativa a la zona típica, tiene una superficie aproximada de 134.285,45 mts.2 (13,43 ha), como se grafica en el polígono con los números 1-2-3-4-5-6-7-8-9-10-1, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
