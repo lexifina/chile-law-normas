@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 17 de diciembre de 2015 y por el plazo establecido en el artículo 98 de la Constitución Política de la República, a don Jorge Andrés Bermúdez Soto, RUT Nº 8.366.993-4, en el cargo de Contralor General de la República.
