@@ -1,0 +1,2 @@
+1. Otórgase un nuevo plazo de vigencia para 129 subsidios habitacionales, correspondientes al Título II, Mejoramiento de la Vivienda, del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006 , destinados al financiamiento de materiales de construcción, hasta el día 30 de junio del año 2016, a las familias de la Región Metropolitana que se individualizan en las nóminas insertas a continuación:
+.
