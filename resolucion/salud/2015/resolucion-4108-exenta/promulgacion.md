@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en la página web ISP.- Helen Rosenbuth López, Jefa Subdepartamento Registro y Autorizaciones Sanitarias, Departamento Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
