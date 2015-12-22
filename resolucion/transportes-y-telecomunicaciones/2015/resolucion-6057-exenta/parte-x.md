@@ -1,0 +1,1 @@
+Modifícase el resuelvo Nº 1.- de la resolución exenta Nº 5.958, de fecha 3 de diciembre de 2015 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de remplazar en el cuadro inserto y en su párrafo segundo el guarismo "2014" por "2015".
