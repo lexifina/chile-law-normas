@@ -1,0 +1,2 @@
+Autorízase la circulación del siguiente vehículo fiscal de cargo de la Subsecretaría de Defensa, para que circule todos los días, sin restricción horaria, incluyendo sábados en la tarde, domingo y festivos, siempre y cuando medien para ello, alguno de los motivos indicados en los numerales 2 y 3 del considerando y se autoricen dichas comisiones mediante resolución exenta, firmada por el Subsecretario de Defensa, indicando su objeto, vehículo y antecedentes del o los conductores a emplear:
+.
