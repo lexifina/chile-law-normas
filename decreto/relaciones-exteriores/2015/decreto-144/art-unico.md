@@ -1,0 +1,1 @@
+Artículo Único: Promúlgase el Acuerdo de Prórroga del Acuerdo de Cooperación para la Promoción de la Ciencia y la Tecnología Nucleares en América Latina y el Caribe, adoptado por los Estados Partes del referido Acuerdo de Cooperación, en Viena, el 5 de junio de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
