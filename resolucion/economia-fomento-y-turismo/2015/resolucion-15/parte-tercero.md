@@ -1,0 +1,1 @@
+Artículo tercero: En consideración a la continuidad del Consejo Consultivo de Promoción Turística durante el año 2014, considérese válidamente celebradas las sesiones del Consejo Consultivo de Promoción Turística, celebrada los días 23 de octubre y 4 de diciembre, ambas de 2014.
