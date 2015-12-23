@@ -1,0 +1,102 @@
+APRUEBA "PLAN REGULADOR COMUNAL DE PIRQUE" EN CONFORMIDAD A LO INDICADO EN LA ORDENANZA Y EL PLANO PRCP-1
+Pirque, 17 de diciembre de 2015.- La alcaldía decreta hoy lo que sigue:
+Núm. 1.297.
+Vistos y considerando:
+1º. La sentencia de Calificación y Proclamación de la Comuna de Pirque, del segundo Tribunal Electoral de la Región Metropolitana, de fecha 19 de noviembre de 2012.
+2º. El decreto alcaldicio Nº124, de fecha 31 de enero de 2013, por el cual asume don Cristian Balmaceda Undurraga, como Alcalde de la Municipalidad de Pirque.
+3º. Que, sobre el particular el artículo 65, letra b) de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, dispone que corresponderá al Honorable Concejo Comunal aprobar el Plan Regulador Comunal, los Planes Seccionales y sus Planos de Detalle.
+4º. Que, por su parte, el artículo 2.1.9 del decreto Nº 47, de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones, establece de manera detallada el procedimiento al que debe ajustarse la aprobación de los Planes Reguladores Intercomunales.
+5º. El Ord. Nº 429/2011 de fecha 23 de diciembre de 2011 de Alcalde de la Ilustre Municipalidad de Pirque, se comunicó el inicio del proceso de Evaluación Ambiental Estratégica del Plan Regulador de Pirque al Ministro del Medio Ambiente.
+6º. El Ord. Nº 120424/2012 de fecha 8 de febrero de 2012 el Subsecretario del Medio Ambiente toma conocimiento del inicio del proceso de Evaluación Ambiental Estratégica del PRC de Pirque y formula recomendaciones al proceso.
+7º. El Ord. Nº 402/2012 de fecha 5 de diciembre de 2012 de Alcalde de la Ilustre Municipalidad de Pirque, se ingresa Informe Ambiental del Plan Regulador de Pirque al Ministerio del Medio Ambiente.
+8º. El Ord. Nº 130232/2013 de fecha 18 de enero de 2013 de Subsecretario del Ministerio del Medio Ambiente, remite primeras observaciones al Informe Ambiental del PRC de Pirque.
+9º. El Ord. Nº 66/2013 de fecha 19 de febrero de 2013 de Alcalde de la Ilustre Municipalidad de Pirque, se ingresa segunda versión de Informe Ambiental del Plan Regulador de Pirque al Ministerio del Medio Ambiente.
+10º. El Ord. Nº 131196/2013 de fecha 5 de abril de 2013 de Subsecretario del Ministerio del Medio Ambiente, remite observaciones a segunda versión de Informe Ambiental del PRC de Pirque.
+11º. El Ord. Nº 141/2013 de fecha 9 de mayo de 2013 de Alcalde de la Ilustre Municipalidad de Pirque, se ingresa tercera versión de Informe Ambiental del Plan Regulador de Pirque al Ministerio del Medio Ambiente.
+12º. El Ord. Nº 132074/2013 de fecha 5 de junio de 2013 de Subsecretario del Ministerio del Medio Ambiente, remite observaciones a tercera versión de Informe Ambiental del PRC de Pirque.
+13º. El Ord. Nº 323/2013 de fecha 12 de noviembre de 2013 de Alcalde de la Ilustre Municipalidad de Pirque, se ingresa cuarta versión de Informe Ambiental del Plan Regulador de Pirque al Ministerio del Medio Ambiente.
+14º. El Ord. Nº 134860/2013 de fecha 20 de diciembre de 2013 de Subsecretario del Ministerio del Medio Ambiente, remite conformidad a contenidos mínimos a cuarta versión de Informe Ambiental del PRC de Pirque.
+15º. El certificado Nº224/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica el Acta Ordinaria del Honorable Concejo Municipal la adjudicación del Plan Regulador Comunal a "Territorio y Ciudad Consultores".
+16º. Acta de Asistencia "Reunión PRC Pirque", de fecha 30 de agosto de 2011, de participación interna sobre avances del Plan Regulador Comunal de Pirque.
+17º. Acta de Asistencia "Comité PRC Pirque", de fecha 14 de abril de 2011, de participación interna sobre avances del Plan Regulador Comunal de Pirque.
+18º. Acta de Reunión "Proyecto Plan Regulador Comunal", de fecha 25 de marzo de 2011, de participación interna sobre avances del Plan Regulador Comunal de Pirque.
+19º. El certificado Nº226/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que consta en el Acta Ordinaria del Honorable Concejo Municipal Nº 112 de fecha 6 de enero de 2011, haberse efectuado la presentación al Concejo del Plan Regulador Comunal de Pirque.
+20º. El certificado Nº225/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que consta en el Acta Ordinaria del Honorable Concejo Municipal Nº 95 de fecha 15 de julio de 2011, haberse efectuado la presentación al Concejo de los avances de Plan Regulador Comunal.
+21º. El certificado Nº227/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que consta en el Acta Ordinaria del Honorable Concejo Municipal Nº 130 de fecha 6 de julio de 2012, haberse efectuado la exposición al Concejo del Plan Regulador Comunal de Pirque.
+22º. El certificado Nº228/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que consta en el Acta Ordinaria del Honorable Concejo Municipal Nº 4 de fecha 3 de enero de 2013, haberse efectuado la Presentación al Concejo del Plan Regulador Comunal de Pirque.
+23º. El certificado Nº150/2014 de fecha 28 de agosto de 2014, el Secretario Municipal certifica que en Sesión Ordinaria Nº6 del Concejo Municipal de Pirque, con fecha 31 de enero de 2013 se aprobó el inicio del proceso de "Aprobación del Plan Regulador Comunal de Pirque".
+24º. El certificado Nº216/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que en el Municipio de Pirque publicó una invitación a la comunidad a través del medio "Revista Todo Pirque", edición Nº188 de marzo de 2013, convocando a la Primera Audiencia Pública para el Plan Regulador Comunal de Pirque.
+25º. El certificado Nº217/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que en el Municipio de Pirque publicó una invitación a la comunidad a través del medio "Puente Alto al Día" de fecha 9 de marzo de 2013, convocando a la Primera Audencia Pública para el Plan Regulador Comunal de Pirque.
+26º. El certificado Nº218/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que en el Municipio de Pirque publicó una invitación a la comunidad a través del medio "Puente Alto al Día" de fecha 11 de mayo de 2013, convocando a la Segunda Audiencia Pública para el Plan Regulador Comunal de Pirque.
+27º. El certificado Nº219/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que en el Municipio de Pirque publicó una invitación a la comunidad a través del medio "Revista Todo Pirque", edición Nº190 de mayo de 2013, convocando a la Segunda Audiencia Pública para el Plan Regulador Comunal de Pirque.
+28º. El certificado Nº229/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que el Municipio de Pirque envió entre los días 4 al 12 de marzo de 2013, ambas fechas inclusive, invitaciones a los vecinos de la zona urbana, al Concejo Comunal de Organizaciones de la Sociedad Civil, para acudir a la Primera Audiencia del Plan Regulador Comunal de Pirque.
+29º. El certificado Nº230/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que el Municipio de Pirque envió entre los días 4 al 12 de mayo de 2013, ambas fechas inclusive, invitaciones a los vecinos de la zona urbana para acudir a la Segunda Audiencia del Plan Regulador Comunal de Pirque.
+30º. El certificado Nº220/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que a través del Ord. Nº 1881/2013 de fecha 27 de diciembre de 2013, enviado por el Secretario de Medio Ambiente al Sr. Alcalde de Pirque, se le informó la aprobación de la Evaluación Ambiental Estratégica (E.A.E.) al proyecto del Plan Regulador Comunal de Pirque.
+31º. El certificado Nº221/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica el Acta de Asistencia a la Primera Audiencia Pública del Plan Regulador Comunal de Pirque de fecha 14 de marzo de 2013.
+32º. El certificado Nº222/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica el Acta de Asistencia a la Segunda Audiencia Pública del Plan Regulador Comunal de Pirque de fecha 14 de mayo de 2013.
+33º. El certificado Nº231/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que el Plan Regulador Comunal de Pirque estuvo en exhibición pública desde el día 15 de marzo hasta el día 30 de mayo de 2013, en las oficinas de la Secretaria Comunal de Planificación.
+34º. El certificado Nº223/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que se recibieron durante los días 10 de abril de 2013 al 20 de junio de 2013, ambas fechas inclusive, consultas de parte de la comunidad con respecto a observaciones al PRC, mientras se efectuó la exhibición pública del Plan Regulador Comunal.
+35º. El certificado Nº232/2015 de fecha 31 de marzo de 2015, el Secretario Municipal certifica que el Acta de Concejo Municipal Nº 30 de fecha 26 de septiembre de 2013, se aprueba las respuestas a las cartas de vecinos consultando por observaciones al Plan Regulador Comunal de Pirque.
+36º. El Ord. Nº 281/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 409 enviada por la Sra. Alicia Ross Amunategui (de fecha 10 de abril de 2013).
+37º. El Ord. Nº 282/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 625 enviada por la Sra. Alicia Ross Amunategui (de fecha 27 de mayo de 2013).
+38º. El Ord. Nº 283/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 548 enviada por el Sr. Ventura Torres Laureda (de fecha 9 de mayo de 2013).
+39º. El Ord. Nº 284/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 759 enviada por el Sr. Pedro Elster Gevert (de fecha 20 de junio de 2013).
+40º. El Ord. Nº 285/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 572 enviada por el Sr. Pedro Elster Gevert (de fecha 14 de mayo de 2013).
+41º. El Ord. Nº 286/2013 de fecha 1 de octubre de 2013, del Sr. Alcalde de Pirque envía respuesta a la carta Nº 293 enviada por Fe Grande S.A. (de fecha 18 de marzo de 2013).
+42º. El certificado Nº149/2014 de fecha 28 de agosto de 2014, el Secretario Municipal certifica que en Sesión Ordinaria Nº45 del Concejo Municipal de Pirque, con fecha 28 de febrero de 2014 se adoptó el siguiente acuerdo: "El Honorable Concejo Municipal aprueba por unanimidad de sus integrantes presente, "Plan Regulador Comunal de Pirque".
+43º. El decreto alcaldicio Nº 452 de fecha 20 de abril de 2015, por el que se ratifica la Aprobación del Plan Regulador Comunal (PRC) de la Comuna de Pirque en los términos indicados en la Sesión Ordinaria Nº45 del Honorable Concejo Municipal.
+44º. El Ord. Nº 159/2014 de fecha 12 de mayo de 2014, del Sr. Alcalde de Pirque al Seremi Minvu RM, envía antecedentes técnicos para revisión oficial del proyecto Plan Regulador Comunal de Pirque.
+45º. El Ord. Nº 2762/2014 de fecha 12 de mayo de 2014, de Seremi Minvu RM al Sr. Alcalde de Pirque, informando acuso de recibo de proyecto PRC y solicitando antecedentes faltantes del proyecto PRC.
+46º. El Ord. Nº 484/2014 de fecha 17 de diciembre de 2014, del Sr. Alcalde de Pirque al Seremi Minvu RM, envía antecedentes técnicos faltantes para iniciar revisión oficial del proyecto Plan Regulador Comunal de Pirque.
+47º. El Ord. Nº 509/2015 de fecha 3 de febrero de 2015, de Seremi Minvu RM al Sr. Alcalde de Pirque, informando acuso de recibo de proyecto PRC y reitera solicitud de antecedentes faltantes del proyecto PRC.
+48º. El Ord. Nº 212/2015 de fecha 14 de julio de 2015, del Sr. Alcalde de Pirque al Seremi Minvu RM, envía antecedentes técnicos faltantes para iniciar revisión oficial del proyecto Plan Regulador Comunal de Pirque.
+49º. El Ord. Nº 4450/2015 de fecha 9 de septiembre de 2015, de Seremi Minvu RM al Sr. Alcalde de Pirque, emite observaciones al proyecto Plan Regulador Comunal de Pirque, correspondiente a la Revisión Oficial.
+50º. El Ord. Nº 349/2015 de fecha 29 de octubre de 2015, del Sr. Alcalde de Pirque al Seremi Minvu RM, envía antecedentes corregidos del proyecto Plan Regulador Comunal de Pirque.
+51º. El Ord. Nº 5961/2015 de fecha 9 de diciembre de 2015, del Sr. Secretario Regional Ministerial Metropolitano de Vivienda y Urbanismo envía al Sr. Alcalde de Pirque, el informe técnico favorable sobre el Proyecto "Plan Regulador Comunal de Pirque", indicando los pasos a seguir para su promulgación oficial.
+52º. Que, de conformidad al artículo 7 quáter de la Ley 19.300, se incorpora a la etapa de diseño del Plan, la participación de los demás organismos del Estado, la consulta pública realizada y la forma como ha sido considerada y el contenido del Informe Ambiental, en el presente decreto.
+El Plan Regulador Comunal de Pirque asumió tempranamente la dimensión ambiental desde una perspectiva sustentable, de modo que incorporó y evaluó los eventuales efectos ambientales de manera anticipada y expedita, lo cual dio paso para definir uso de suelo más óptimo del territorio en estudio en relación sus características físicas, sociales, ambientales patrimoniales y culturales.
+El Informe Ambiental contiene:
+. Normas, políticas, planes y convenios o tratados internacionales y otros estudios considerados en la elaboración del Plan.
+. Síntesis de los contenidos y objetivos del Plan Regulador de Pirque.
+. Órganos de la Administración del Estado convocados y participantes e información consultada.
+. Alcances de Órganos de la Administración del Estado.
+. Diagnóstico Ambiental Estratégico.
+. Criterios de Sustentabilidad y Objetivos Ambientales del Plan.
+. Alternativas de estructuración territorial y efectos ambientales del Plan.
+. Plan de Seguimiento.
+Los aspectos más relevantes del Informe Ambiental se resumen a continuación:
+a. Síntesis de Contenidos y Objetivos
+El territorio de la comuna de Pirque contaba desde 1952 con un Límite Urbano (LU), el que vino a ser ampliado en 1994 por el PRMS definiendo su actual área urbana y estructuración vial vigente, además de áreas de riesgo y otras definiciones que han regido su desarrollo urbano hasta la fecha. En consecuencia, el PRCP es el primer Instrumento de Planificación Territorial (IPT) de nivel local que viene a establecer normas urbanísticas diferenciadas para el territorio urbano de la comuna.
+El PRC de Pirque se compone de Ordenanza Local, Plano, Factibilidad sanitaria y Memoria Explicativa, la cual a su vez contienen Estudio de Equipamiento, Estudio de Capacidad Vial, Estudio de Riesgos y Estudio de Recurso Cultural con valor patrimonial.
+b. Órganos de administración de Estado convocados y participantes en la elaboración del Plan
+Se convocaron y asistieron al proceso: CONAF; DOH, MOP; DRV, MOP; Gob. Prov. Cordillera; GORE; ONEMI; SAG; Min.Desarrollo Social; SEREMI MINVU; SEREMI MMA; SEREMITT; SERNAGEOMIN; SERNATUR.
+c. Alcance de Órganos de la Administración del Estado
+Los alcances formulados por los cuatro Órganos del Estado que respondieron (DOH MOP, Gob. Provincial de Cordillera, SEREMI MMA y SEREMIT), fueron analizados y se incorporan al presente informe las respuestas pormenorizadas a cada observación, en cuanto a su consideración final en el Plan. Cabe señalar que la Seremi Minvu ha hecho sus alcances durante el proceso de formulación del Proyecto como miembro de la Comisión Técnica de éste, según convenio con la Municipalidad de Pirque.
+.
+d. Criterios de sustentabilidad
+o Mantenimiento del área urbana con una configuración espacial de centro poblado de baja densidad y altura en las zonas residenciales, mediante la definición de normas técnico-urbanísticas que faciliten dicha condición y que a su vez permitan una mayor intensidad de uso y alturas en los ejes troncales definidos en el PRMS, facilitando en estos sectores la concentración de las actividades económicas, protegiendo el patrimonio construido que aporta a la conservación del imaginario colectivo del Poblado de Pirque. De esta manera se interviene en el mercado de suelo de estos sectores, promocionando los valores de la configuración espacial que cuenta el centro poblado.
+o Incorporación de los aspectos de paisaje presentes en la comuna de Pirque, y que sean reconocidos en el área urbana como un valor natural, considerando las actividades productivas vinculadas a los espacios naturales y fomentado el desarrollo de aspectos culturales asociados a esta condición de espacio rururbano, fortaleciendo el reconocimiento de éstos dentro del área urbana, generando normas de áreas verdes que permitan dicha valorización al interior del área urbana.
+e. Objetivos Ambientales
+o Fortalecer los elementos y formas de habitar asociados a la ruralidad, considerando espacios de bajas densidades con una integración del paisaje natural presente en la comuna y que constituyen la identidad del lugar, estableciendo regulaciones para su conservación futura, permitiendo el desarrollo urbano de baja densidad y baja altura que conserve los elementos característicos de la ocupación del suelo urbano.
+o Incorporar las terrazas fluviales del Río Maipo como un elemento de paisaje que se integra al área urbana, mediante la definición de normas de valoración turística y ambiental tales como la zona recreacional deportiva, permitiendo el uso de equipamientos asociados a esta actividad.
+o Poner en valor el patrimonio natural con vistas a destacar la singular belleza paisajística local urbana, incorporando estos aspectos en la definición de los espacios de áreas verdes incorporando especies propias de estos paisajes.
+f. Alternativas de estructuración y Efectos Ambientales del Plan.
+El proceso de Evaluación de Alternativas de Estructuración Territorial, se realizó sobre el análisis de tres alternativas analizadas en el proceso de formulación del Plan Regulador Comunal, de tal manera de analizar las dimensiones de éste y el cumplimiento que presentan tanto los criterios de sustentabilidad, como los objetivos ambientales y los efectos ambientales detectados.
+La alternativa mejor evaluada resultó ser la denominada Metropolitana, concluyéndose en un solo centro urbano a la cabeza del sistema comunal de centros; alternativa que fue mejorada en aquellos aspectos más desfavorables, dando paso a la Imagen Objetivo Comunal y base del Anteproyecto del PRC (área urbana).
+Es destacable que esta Alternativa, aun ajustándose a los lineamientos del PRMS, se plantea bajar al mínimo los impactos que ese instrumento hoy permite en el área del Plan. Toda vez que actualmente el PRMS para Pirque no tiene límite de densidad habitacional máxima, o de altura de edificación, rigiéndose éstas por rasantes establecidas en la OGUC.
+Plan de Seguimiento
+Los siguientes son los Indicadores de seguimiento de la eficacia del Plan:
+.
+f. Criterios e indicadores de rediseño
+Estos criterios tienen que ver con la forma de pulsar la correspondencia entre la demanda esperada por el PRC en el uso de suelo y la opción real de los proyectos presentados al municipio, así como los materializados. En rigor el criterio es una pregunta de verificación y el indicador la base argumental de la respuesta.
+Los criterios se han diferenciado entre los de Pertinencia en la Zonificación y Normas Urbanísticas del PRC y los que apuntan a registrar la Previsión del Desarrollo Urbano esperado. En el primer caso se buscan luces que adviertan tendencias en de la demanda de ocupación respecto a las normas urbanísticas aplicadas y, en el segundo caso, se buscan indicadores que acusen la disponibilidad, suficiencia o velocidad de consumo del suelo urbano disponible en el Plan.
+.
+53º. Las facultades que me confiere la Ley Nº18.695 "Orgánica Constitucional de Municipalidades" y sus modificaciones, en su Artículo 3º letra b), Articulo 5º letra d), letra k); Artículo 56º; Artículo 63º letra f), Artículo 65º letra b) y Artículo 82º letra b).
+Decreto:
+Déjase establecido que el Plan Regulador Comunal de Pirque aprobado en sesión Ordinaria Nº45 del Honorable Concejo Municipal, con fecha 28 de febrero de 2014 e informado favorable por la Secretaria Regional Ministerial MINVU RM según Oficio Ordinario Nº 5961 de fecha 9 de diciembre de 2015, comprende los siguientes documentos:
+a) Memoria Explicativa Plan Regulador Comunal de Pirque
+b) Memoria Estudio de Factibilidad Sanitaria
+c) Ordenanza Local Plan Regulador Comunal de Pirque
+d) Plano PRC-1 Uso de Zonas de Suelo Zona Urbana Pirque
+Apruébase el "Plan Regulador Comunal de Pirque", en conformidad a lo indicado en la Ordenanza y el Plano PRCP-1
+Apruébase La Ordenanza Local del Plan Regulador Comunal de Pirque:
