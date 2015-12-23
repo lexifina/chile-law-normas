@@ -1,0 +1,1 @@
+Artículo 1º.- Los proyectos de alumbrado público en actual ejecución, deberán adaptarse a la presente ordenanza, en un plazo máximo de dos años. Para dichos efectos, deberán presentar un plan de reacondicionamiento ante la Dirección de Obras Municipales.
