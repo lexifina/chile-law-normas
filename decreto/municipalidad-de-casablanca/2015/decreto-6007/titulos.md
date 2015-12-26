@@ -1,0 +1,1 @@
+II.- Promúlgase el texto aprobatorio del Proyecto de Modificación del Plan Regulador Comunal vigente, aprobado por acuerdo número 3.046 adoptado en sesión extraordinaria número 1.016 del 17 de noviembre de 2015, del H. Concejo Municipal, e informado favorablemente por la SEREMI MINVU Región de Valparaíso, según oficio ordinario número 3.328, de fecha 14 de diciembre de 2015 :
