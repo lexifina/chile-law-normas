@@ -1,0 +1,1 @@
+Artículo primero.- El mayor gasto fiscal que irrogue la aplicación de esta ley se financiará con cargo a los recursos del Ministerio de Educación y en lo que faltare con cargo a la Partida Presupuestaria Tesoro Público.
