@@ -114,7 +114,7 @@ Zonas ZHM-3
 Usos permitidos: Vivienda; equipamiento de salud, educación, seguridad, culto, cultura, organización comunitaria, áreas verdes, deportes, esparcimiento y turismo, comercio minorista, servicios públicos, servicios profesionales, y servicios artesanales, todos ellos a escala vecinal y comunal; industrias y bodegajes de categoría inofensiva.
 Usos prohibidos: Todos aquellos no señalados precedentemente.
 Zonas ZHE
-Usos permitidos: Vivienda, áreas verdes.
+Usos permitidos: Vivienda, áreas verdes. Equipamiento de Salud.
 Usos prohibidos: Todos aquellos no señalados precedentemente.
 Zonas ZHV
 Usos permitidos: Vivienda, áreas verdes.
