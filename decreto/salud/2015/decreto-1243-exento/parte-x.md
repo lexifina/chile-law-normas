@@ -1,0 +1,5 @@
+1º Apruébanse a los siguientes establecimientos para formar parte de la red de prestadores que otorgarán las prestaciones cubiertas por el sistema de protección financiera de la ley Nº 20.850 .
+.
+2º Déjase establecido que los prestadores señalados en el resuelvo anterior deberán, previo a comenzar a otorgar las prestaciones, celebrar con el Fondo Nacional de Salud el convenio al que hace referencia el artículo 13º de la ley Nº 20.850.
+3º Publícase en cumplimiento de lo dispuesto en el inciso sexto del artículo 13, del decreto supremo Nº 54, del Ministerio de Salud, que aprueba el "Reglamento que establece normas para el otorgamiento y cobertura financiera de los diagnósticos y tratamientos incorporados al sistema establecido en la ley Nº 20.850" el Acta de Evaluación confeccionada por la Comisión Asesora para la Evaluación de Prestadores, en el sitio electrónico del Ministerio de Salud, dentro del plazo de 15 días, contados desde la fecha del acta.
+4º Instrúyase al Fondo Nacional de Salud publicar en su sitio electrónico el listado de los prestadores aprobados y con convenio suscrito para cada una de las prestaciones garantizadas por la ley.
