@@ -1,1 +1,0 @@
-Artículo segundo: Modifícase el decreto exento Nº 2.088, de fecha 22.05.2012 , en el sentido que se deja sin efecto la autorización de circulación que en él se otorga a los vehículos patente única DVZH-94 y DWPY-22, arrendados para uso de la Fiscalía Local de Puerto Montt y de la Fiscalía Local de Hualaihué, respectivamente.
