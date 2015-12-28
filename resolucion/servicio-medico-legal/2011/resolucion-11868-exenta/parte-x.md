@@ -1,2 +1,0 @@
-1º. Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, ambulancia placa patente CFHR-79, a cargo de la médico Claudia Delso Hernández, con asistencia y dependencia técnica para estos efectos del Servicio de Atención Primaria de Urgencia - SAPU, Colina, ubicado en Carretera San Martín Nº 077, comuna de Colina.
-2º. Ordénase la publicación de la presente resolución en el Diario Oficial.
