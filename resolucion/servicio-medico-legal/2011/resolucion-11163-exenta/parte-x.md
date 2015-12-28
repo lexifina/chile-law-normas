@@ -1,2 +1,0 @@
-1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, ambulancia placa patente CXGF11, a cargo del Médico Rodolfo Díaz Nájera, RUT 22.077.467-8, con asistencia y dependencia técnica para estos efectos del Servicio de Atención Primaria de Urgencia Carol Urzúa Ibáñez ubicado en Avenida Consistorial 1960, comuna de Peñalolén.
-2º Ordénase la publicación de la presente resolución en el Diario Oficial.
