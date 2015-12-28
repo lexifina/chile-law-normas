@@ -4,4 +4,4 @@
 3. Los recursos comprometidos conforme a los resuelvos 1 y 2 de la presente resolución, para los damnificados beneficiados con un subsidio habitacional del llamado especial establecido por resolución exenta Nº 556 (V. y U.), de 2015, cuyo cierre de postulación se efectuó el día 31 de julio de 2015, se detallan en el siguiente cuadro, considerando los montos de subsidio referenciales de los proyectos a los cuales se encuentran vinculados, incluidos sus respectivos servicios de asistencia técnica e inspección técnica de obras:
 .
 El monto definitivo a considerar para cada postulante seleccionado, será determinado al momento de la adscripción al proyecto, por parte del damnificado beneficiado.
-4. Los montos asignados mediante la presente resolución, ascendentes a 209.562 Unidades de Fomento, se imputarán a los recursos dispuestos para el año 2015, del Programa Fondo Solidario de Elección de Vivienda, de la Región de Tarapacá.
+4. Los montos asignados mediante la presente resolución, ascendentes a 207.726 Unidades de Fomento, se imputarán a los recursos dispuestos para el año 2015, del Programa Fondo Solidario de Elección de Vivienda, de la Región de Tarapacá.
