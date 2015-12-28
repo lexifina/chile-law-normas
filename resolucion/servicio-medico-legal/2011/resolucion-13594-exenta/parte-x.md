@@ -1,2 +1,0 @@
-1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, ambulancia placa patente CXGF.14, a cargo del médico Jonathan Vélez Cedeño, RUT 22.858.928-4, con asistencia y dependencia técnica para estos efectos del Servicio de Atención Primaria de Urgencia Rodrigo Rojas Denegri, ubicado en Avenida Pedro José Escobar Nº 483, comuna de Quilicura.
-2º Ordénase la publicación de la presente resolución en el Diario Oficial.
