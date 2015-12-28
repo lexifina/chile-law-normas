@@ -1,0 +1,1 @@
+Artículo segundo: Deróganse los decretos exentos 2.088, de fecha 22.05.2012 ,y 1.839 , de fecha 22.05.2015 , del Ministerio del Interior y Seguridad Pública, relativos a la circulación de los vehículos que en cada uno de ellos se individualizan.
