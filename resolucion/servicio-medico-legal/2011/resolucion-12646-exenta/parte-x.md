@@ -1,2 +1,0 @@
-1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, Ambulancia placa patente CLHG-91, a cargo del Médico Gustavo Munizaga Vega, con asistencia y dependencia técnica para estos efectos del Servicio de Atención Primaria de Urgencia Lo Barnechea, ubicado en Avenida El Rodeo Nº 15533, comuna de Lo Barnechea.
-2º Ordénase la publicación de la presente resolución en el Diario Oficial.
