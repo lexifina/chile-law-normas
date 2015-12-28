@@ -1,2 +1,0 @@
-1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, Ambulancia placa patente CFGD-10, a cargo de la profesional Médico, Dra. Marielly Ercolano Figueroa, con asistencia y dependencia técnica para estos efectos del Servicio de Atención Primaria de Urgencia, La Granja, ubicado en Sofía Eastman Nº 10009, comuna de La Granja.
-2º Ordénase la publicación de la presente resolución en el Diario Oficial.
