@@ -1,2 +1,0 @@
-1° Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, ambulancia placa patente CDXP-91, a cargo del médico Jhon Micke Leal, con asistencia y dependencia técnica para estos efectos del Consultorio Raúl Cuevas ubicado en San Alfonso N° 1210, comuna de San Bernardo.
-2° Ordénase la publicación de la presente resolución en el Diario Oficial.
