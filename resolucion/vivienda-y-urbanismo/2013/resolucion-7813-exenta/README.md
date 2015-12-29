@@ -1,6 +1,6 @@
 # Resolución 7813 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMO 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL CUARTO LLAMADO NACIONAL 2013, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO Y MODIFICA RESOLUCIÓN Nº 5.868 EXENTA, DE 2013, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1055808&idVersion=2013-11-04>
-- Date: 2013-11-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de noviembre de 2013 (2013-11-04); publicada en el Diario Oficial el 4 de noviembre de 2013, promulgada el 29 de octubre de 2013)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1055808&idVersion=2015-12-29>
+- Date: 2015-12-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de diciembre de 2015 (2015-12-29))
 - Text layer: html
 - Units: full text (no article headings found)
