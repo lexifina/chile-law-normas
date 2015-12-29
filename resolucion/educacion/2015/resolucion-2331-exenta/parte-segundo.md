@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que este acto administrativo se encuentra exento de toma de razón, de acuerdo a lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
