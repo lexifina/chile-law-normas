@@ -1,0 +1,1 @@
+Artículo cuarto: Una vez tramitada, publíquese la presente resolución, por la Sección Secretaría Documental, en el Diario Oficial, fecha desde la cual entrará en vigencia lo ordenado en este acto administrativo.
