@@ -1,0 +1,2 @@
+Otórgase un nuevo plazo de vigencia de 180 días a contar de la total tramitación de la presente resolución, para 97 subsidios habitacionales del Programa de Protección del Patrimonio Familiar, correspondientes al Título II, Mejoramiento de la Vivienda, destinados al financiamiento de materiales de construcción, a las familias de la Región de Arica y Parinacota que se individualizan en la nómina inserta a continuación:
+.
