@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense por la Sección Secretaría Documental de este Servicio, las medidas necesarias para adjuntar un ejemplar de la presente resolución totalmente tramitada, tanto al original como a todas las copias de la resolución Nº 268, de 2013, de este Servicio, y sus modificaciones, hayan sido estas distribuidas o no en los distintos Departamentos del CNCA.
