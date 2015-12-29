@@ -1,0 +1,2 @@
+1º.- Autorízase el cambio de Región de aplicación del Subsidio Habitacional de la beneficiaria individualizada en el considerando a), de la presente resolución, en el sentido de permitir su aplicación en la Región del Libertador General Bernardo O'Higgins.
+2º.- Emítase un nuevo Certificado de Subsidio Habitacional en favor de doña Bilma Ivón Guzmán García, Cédula de Identidad Nº 10.090.897-2, y anúlese el Certificado de Subsidio Habitacional consignado en la Región de Aysén.
