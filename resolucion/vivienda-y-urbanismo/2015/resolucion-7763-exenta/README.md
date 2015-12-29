@@ -1,6 +1,6 @@
 # Resolución 7763 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V.Y U.), DE 2006, PARA LA ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA REGIÓN DE COQUIMBO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1082610&idVersion=2015-12-02>
-- Date: 2015-12-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de diciembre de 2015 (2015-12-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1082610&idVersion=2015-12-29>
+- Date: 2015-12-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de diciembre de 2015 (2015-12-29))
 - Text layer: html
 - Units: full text (no article headings found)
