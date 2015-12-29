@@ -628,30 +628,41 @@ General de la República).
 29) Fijar lugar de aparcamiento de vehículos
 correspondientes a su dotación;
 30) Autorizar, suscribir y aprobar todos los actos
-administrativos y contratos necesarios para el
-suministro de bienes muebles y provisión de
-servicios que se requieran para el desarrollo de
-las funciones de la dirección regional respectiva
-efectuadas a través de cualquiera de los
-mecanismos de contratación contemplados en la ley
-Nº 19.886 y su reglamento, respecto de
-contrataciones cuya cuantía no exceda las 2.500
-UTM, incluida la facultad de modificar,
-rectificar dichos actos o contratos, poner
-término a estos últimos y de autorizar el pago a
-proveedores, cuando corresponda, en el evento de
-no darse estricto cumplimiento a dicha normativa,
-sin perjuicio de perseguir las eventuales
-sanciones administrativas a que ello diere lugar
-mediante procesos disciplinarios ordenados
-instruir por el/la director/a regional o por la
-jefatura superior del servicio, según corresponda
-al mérito de los antecedentes.
-Se excluye de la presente delegación el trato o
-contratación directa contemplada en el literal c)
-del artículo 8º de la ley Nº 19.886 y en el
-número 3 del artículo 10 del reglamento de dicho
-cuerpo legal;
+administrativos y contratos necesarios para
+el suministro de bienes muebles y provisión
+de servicios que se requieran para el
+desarrollo de las funciones de la Dirección
+Regional respectiva efectuadas a través de
+cualquiera de los mecanismos de contratación
+contemplados en la Ley Nº 19.886 y su
+reglamento, respecto de contrataciones cuya
+cuantía no exceda las 2.500 UTM, incluida
+la facultad de modificar, rectificar
+dichos actos o contratos, poner término a
+estos últimos y de autorizar el pago a
+proveedores, cuando corresponda, en el
+evento de no darse estricto cumplimiento
+a dicha normativa, sin perjuicio de
+perseguir las eventuales sanciones
+administrativas a que ello diere lugar
+mediante procesos disciplinarios
+ordenados instruir por el/la Director/a
+Regional o por la Jefatura Superior del
+Servicio, según corresponda al mérito
+de los antecedentes. En el caso que se
+trate de ejecución financiera del
+Programa de Fomento del Arte en la
+Educación, respecto de contrataciones
+que se efectúen mediante licitación
+pública, dicha delegación se aplicará
+respecto de aquellas cuya cuantía no
+exceda las 5.000 UTM.
+Se excluye de la presente delegación
+el trato o contratación directa
+contemplada en el literal c) del
+artículo 8º de la Ley Nº 19,886 y en
+el número 3 del artículo 10 del
+reglamento de dicho cuerpo legal.;
 31) Suscribir, aprobar, modificar y poner término a
 convenios de colaboración y cooperación regional
 hasta una cuantía no superior a 5.000 UTM;
