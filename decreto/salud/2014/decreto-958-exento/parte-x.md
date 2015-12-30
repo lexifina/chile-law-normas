@@ -4,7 +4,7 @@ María Pamela Chacaltana Silva
 RUT: 9.000.307-0
 Jefa (T y P) del Departamento de Compras.
 Segundo Orden de Subrogancia
-Alejandra Patricia Pizarro Guerrero
-RUT: 9.909.025-1
-Jefa Departamento Administración y Finanzas.
+D. Víctor Barberis Castex
+Rut: 10.328.389-2
+Jefe (T y P) Departamento de Administración, Finanzas y Servicio Interno CENABAST.
 2.- Declárase que la Directora subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
