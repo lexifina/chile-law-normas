@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno del Reino de Tailandia, suscrito el 4 de octubre de 2013, en Bangkok, Tailandia; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
