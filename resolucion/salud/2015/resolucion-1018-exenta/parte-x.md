@@ -1,0 +1,1 @@
+1. Autorízase a la empresa importadora de Tabacos Nady Basti Ltda., para la comercialización en el país de la marca de productos de tabaco Mac Baren, en las variedades indicadas en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
