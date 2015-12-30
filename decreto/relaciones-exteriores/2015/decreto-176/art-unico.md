@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Infancia y Desarrollo Humano", suscrito en Santiago, el 2 y 19 de noviembre de 2015; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
