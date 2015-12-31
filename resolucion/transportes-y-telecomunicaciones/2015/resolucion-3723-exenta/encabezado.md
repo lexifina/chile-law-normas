@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS DE TRANSPORTE DE CARGA DE 2 O MÁS EJES POR RUTA 68 EL DÍA 31 DE DICIEMBRE DE 2015 EN HORARIO Y TRAMO QUE INDICA
+Núm. 3.723 exenta.- Valparaíso, 28 de diciembre de 2015.
+Visto:
+Lo dispuesto en la ley Nº18.059; en los artículos 107 y 113, del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley 18.290 , de Tránsito; la resolución Nº 59/85, del Ministerio de Transportes y Telecomunicaciones; el ord. Nº 2.029 de fecha 28 de diciembre de 2015, del Coordinador de Concesiones de Obras Públicas; y demás normativa aplicable.
+Considerando:
+1. El ord. Nº 2.029 de fecha 28 de diciembre de 2015, del Coordinador de Concesiones de Obras Públicas, que solicita la posibilidad de autorizar la restricción del tránsito vehicular en la Ruta 68 de vehículos de transporte de carga de 2 o más ejes, en ambos sentidos de tránsito entre el Túnel Zapata (Km 57) y el Sector de Santos Ossa (Km 109,6), para el día 31 de diciembre del año en curso entre las 06:00 horas y las 24:00 horas, a causa de las festividades de fin de año 2015.
+2. Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer todas las medidas de gestión de tránsito necesarias con el objetivo de otorgar seguridad en el desplazamiento de vehículos con ocasión del ingreso masivo de vehículos el día 31 de diciembre del presente año hacia la ciudad de Valparaíso y demás zonas costeras.
+3. Que, en consecuencia, existe una causa justificada en los términos del artículo 113, del DFL Nº1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, para disponer la medida que se establece en la parte resolutiva del presente acto administrativo.
+Resuelvo:
