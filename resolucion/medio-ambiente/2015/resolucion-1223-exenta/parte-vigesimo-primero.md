@@ -1,0 +1,1 @@
+Artículo vigésimo primero. Subprograma de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Superintendencia de Electricidad y Combustibles. Durante el año 2016, la Superintendencia de Electricidad y Combustibles no considera actividades de fiscalización ambiental programadas, sin perjuicio de aquellas denuncias admitidas a trámite por la Superintendencia.

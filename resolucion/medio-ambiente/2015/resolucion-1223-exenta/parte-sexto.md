@@ -1,0 +1,2 @@
+Artículo sexto. Sectores económicos potencialmente fiscalizados mediante el programa y los subprogramas de fiscalización ambiental de Resoluciones de Calificación Ambiental del año 2016. Como resultado del proceso de priorización de proyectos o actividades que potencialmente serán fiscalizados durante el año 2016, el porcentaje de distribución de actividades de fiscalización ambiental de RCA, por sector económico, se encuentra representado de acuerdo a lo señalado en la siguiente tabla:
+.

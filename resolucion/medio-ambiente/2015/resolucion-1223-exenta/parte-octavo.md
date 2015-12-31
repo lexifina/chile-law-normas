@@ -1,0 +1,1 @@
+Artículo octavo. Subprograma de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Comisión Chilena de Energía Nuclear. Durante el año 2016, la Comisión Chilena de Energía Nuclear no considera actividades de fiscalización ambiental programadas. Sin perjuicio, de aquellas denuncias admitidas a trámite por la Superintendencia.
