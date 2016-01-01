@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El presente reglamento entrará en vigencia el primero de enero del año 2016, una vez totalmente tramitado. A contar de la fecha señalada, derógase el decreto supremo Nº 291, de 2006, del Ministerio de Planificación .
