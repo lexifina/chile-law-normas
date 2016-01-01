@@ -1,0 +1,1 @@
+Artículo Noveno. Subprograma de fiscalización ambiental de Planes de Prevención y/o Descontaminación de la Corporación Nacional Forestal. Durante el año 2016, la Corporación Nacional Forestal ejecutará las siguientes actividades de fiscalización, sobre la base de la asignación presupuestaria indicada.
