@@ -1,0 +1,1 @@
+Artículo decimoséptimo. Informe de resultados. Al finalizar el año (t), la Superintendencia procederá a elaborar un informe con los resultados de la ejecución de los programas y subprogramas, el cual será publicado en su página web y comunicado, resumidamente, en la cuenta pública institucional.
