@@ -1,0 +1,1 @@
+Artículo décimo. Subprograma de fiscalización ambiental de Planes de Prevención y/o Descontaminación de la Superintendencia de Electricidad y Combustibles. Durante el año 2016, la Superintendencia de Electricidad y Combustibles ejecutará las siguientes actividades de fiscalización, sobre la base de la asignación presupuestaria indicada.
