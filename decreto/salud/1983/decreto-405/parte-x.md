@@ -75,6 +75,12 @@ metil -3,4-
 fenetilamina
 METCATINONA 2-(metilamino)-1-
 fenilpropan-1-ona
+m-CPP o 1-(3-clorofenil)
+-piperazina
+5F-APINACA o o N-(1-adamantil)-
+5F-AKB48 1-(5-fluoropentil)-
+1H-indazol-
+3-carboxamida
 4-METILAMINOREX (±) -cis-2-amino-4-
 metil-5-fenil-2-
 oxazolina
@@ -174,9 +180,8 @@ fenetilamina
 AMINEPTINA (ácido 7 - [(10,
 11-dihidro 5 H -
 dibenzo [a, d]
-ciclohepteno-5
-il) amino]
-heptanoico)
+ciclohepteno-5 il)
+amino] heptanoico)
 KETAMINA ±2-
 (2-clorofenil)
 -2-(metilamino)-
