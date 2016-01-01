@@ -1,0 +1,3 @@
+Artículo décimo. Consulta a organismos sectoriales. La propuesta inicial de programas y subprogramas será objeto de consulta a nivel regional con los representantes de los organismos sectoriales que corresponda en base al cronograma de trabajo del ciclo de programación.
+El objetivo de esta consulta será ajustar la propuesta inicial de programas y subprogramas en base a la información actualizada que presenten los representantes de los organismos sectoriales sobre el estado o circunstancia de los proyectos.
+Al finalizar la reunión de coordinación, se levantará un acta con la asistencia de los representantes de cada organismo sectorial que hubiesen asistido y una enunciación de los temas tratados.
