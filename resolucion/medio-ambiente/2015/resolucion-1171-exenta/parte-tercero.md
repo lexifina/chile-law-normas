@@ -1,0 +1,1 @@
+Artículo tercero. Destinatarios. Son destinatarios de estas instrucciones generales los funcionarios de la Superintendencia y los organismos sectoriales que colaboren en el ejercicio de la potestad fiscalizadora de la Superintendencia por medio de un subprograma.
