@@ -1,0 +1,1 @@
+Artículo quinto. Uso de medio electrónicos. La Superintendencia podrá habilitar sistemas informáticos para las comunicaciones con los organismos sectoriales, en cuyo caso indicará la forma de hacer llegar la información, agregando en el expediente físico la constancia de la fecha y hora de su recepción.

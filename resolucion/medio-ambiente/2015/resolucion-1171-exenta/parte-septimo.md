@@ -1,0 +1,2 @@
+Artículo séptimo. Reunión de coordinación. Una vez iniciado el procedimiento descrito precedentemente, se citará a los organismos sectoriales pertinentes a una o más reuniones de coordinación, donde se presentarán los resultados de las actividades de fiscalización del añot-1 y el plan de trabajo anual de la Red Nacional de Fiscalización Ambiental.
+Al finalizar la reunión de coordinación se levantará un acta con la asistencia de los representantes de cada organismo sectorial que hubiesen participado y una enunciación de los temas tratados.

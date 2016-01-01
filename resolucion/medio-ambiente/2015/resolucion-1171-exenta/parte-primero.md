@@ -1,0 +1,1 @@
+Artículo primero. Objetivo. Estas instrucciones generales regulan el proceso continuo y cíclico de la programación de actividades de fiscalización ambiental de la Superintendencia del Medie Ambiente, el cual contempla la elaboración de los programas y subprogramas de fiscalización ambiental, su ejecución, evaluación y publicación de resultados.
