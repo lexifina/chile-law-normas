@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, notifíquese, archívese.- Por orden de la Alcaldesa, Andrés Arenas Vendrell, Jefe de Gabinete.- Luis Alberto Jorquera M., Director de Control.- Alejandro Niño de Zepeda M., Secretario Municipal.
