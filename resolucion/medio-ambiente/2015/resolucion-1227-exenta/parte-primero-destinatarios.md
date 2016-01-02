@@ -1,0 +1,2 @@
+Artículo primero. Destinatarios. Se aplicará la presente instrucción a los titulares actuales y futuros de las fuentes estacionarias emisoras sujetas al cumplimiento de las normas de emisión y planes de prevención y/o de descontaminación atmosféricos que se indican en el artículo tercero.
+Los titulares de las fuentes emisoras no sujetas a alguno de los instrumentos señalados en el inciso anterior, deberán remitir la información conforme a las instrucciones generales específicas que dicte la Superintendencia al efecto.
