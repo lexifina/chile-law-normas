@@ -1,0 +1,5 @@
+1. Aplíquese al infractor José Miguel Feliú Sanhueza una multa de 8 Unidades Tributarias Mensuales vigentes a la fecha del pago.
+2. Una vez comprobado por inspectores del Servicio que el producto Vino Pipeño Hualañé se encuentra inscrito en el Registro de Bebidas Alcohólicas del Servicio Agrícola y Ganadero, levántese la retención de los 7,5 litros dejados bajo responsabilidad de Supermercado Lider ubicado en Francisco de Aguirre Nº 02, La Serena, Región de Coquimbo.
+3. La infractora deberá cancelar la multa en las oficinas del Servicio ubicadas en Portales 3396, Estación Central, dentro del décimo día hábil de ejecutoriada la presente resolución.
+4. El señor Feliú, podrá recurrir por vía de revisión ante el Director Nacional del Servicio Agrícola y Ganadero para lo cual tendrá 10 días hábiles contados desde la notificación de la presente resolución.
+5. Si en el acto de la notificación no fuere habida la infractora, ésta se hará a cualquier persona mayor de edad que se encontrare en el domicilio.
