@@ -1,0 +1,5 @@
+DEJA SIN EFECTO LA RESOLUCIÓN EXENTA QUE SE SEÑALA Y CREA EL SERVICIO ADICIONAL "AM" DE LA EMPRESA DE CORREOS DE CHILE
+Núm. 106 exenta.- Santiago, 24 de diciembre de 2015.
+Vistos y considerando:
+El decreto con fuerza de ley Nº 10 de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el decreto Nº 5.037 de 1960, del Ministerio del Interior; la necesidad de simplificar la oferta comercial de la empresa, adecuando los servicios que actualmente se prestan; el Acuerdo Nº 89/2015, adoptado por el Directorio de la Empresa de Correos de Chile en la Sesión Novena Ordinaria, de fecha 24 de septiembre de 2015; la resolución exenta Nº 44 de 2005 y la resolución exenta Nº 91 de 2008, ambas de la Empresa de Correos de Chile; la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº 1 de 2002 y la resolución exenta Nº 70 de 2014, ambas de la Empresa de Correos de Chile, dicto lo siguiente
+Resolución:
