@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que, en todo lo no modificado, se mantienen plenamente vigentes los decretos exentos números 169, de 2014, y 1.358 y 1.363, ambos de 2011, todos del Ministerio de Educación.
