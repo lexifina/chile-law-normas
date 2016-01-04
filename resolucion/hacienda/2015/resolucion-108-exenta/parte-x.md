@@ -1,0 +1,3 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 108 del 24 de diciembre de 2015.
+Establece obligación de presentar "Declaración Jurada anual de empleadores y trabajadores de las artes y espectáculos, artículos 145 A y siguientes del Código del Trabajo, para fines previsionales (artículo 92 del decreto ley Nº 3.500)", por parte de los empleadores de trabajadores de las artes y espectáculos.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2015.
