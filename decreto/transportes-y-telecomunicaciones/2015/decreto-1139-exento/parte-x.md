@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía, señalada en la letra e) de los Vistos, otorgada a la empresa GTD Manquehue S.A., RUT 93.737.000-8, con domicilio en Av. del Cóndor Nº 796, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria a eliminar el radioenlace, según se indica a continuación:
+2. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
