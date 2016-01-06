@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 265, de 2015 .
+2.- Establécese que durante la ausencia o impedimento del Director Serviu Región de Tarapacá, grado 4 EUR, dicho cargo será subrogado en primer lugar por el Jefe(a) del Departamento Técnico, en segundo lugar por el Jefe(a) del Departamento Operaciones Habitacionales, y en tercer lugar por el Jefe(a) del Departamento Jurídico, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
