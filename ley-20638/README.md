@@ -1,6 +1,6 @@
 # Ley 20.638: ESTABLECE DÍA NACIONAL DE LAS COOPERATIVAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1046200&idVersion=2012-11-29>
-- Date: 2012-11-29 (LeyChile (BCN), versión «Texto Original» vigente desde el 29 de noviembre de 2012 (2012-11-29); publicada en el Diario Oficial el 29 de noviembre de 2012, promulgada el 22 de noviembre de 2012)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1046200&idVersion=2016-01-06>
+- Date: 2016-01-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de enero de 2016 (2016-01-06))
 - Text layer: html
 - Units: 1
