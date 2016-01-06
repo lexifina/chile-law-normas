@@ -1,0 +1,3 @@
+Artículo único: Decláranse Monumentos Nacionales en la categoría de Monumentos Históricos a las "Casas Dauelsberg y Cable West Coast", ubicadas en calle Bolívar Nos 318 y 320 esquina calle Washington Nos 2778, 2784, 2786, 2792 y 2796 la esquina de calles Bolívar y Washington de la comuna, provincia y Región de Antofagasta.
+El área protegida del polígono del Monumento Histórico, A-B-C-D-A, tiene una superficie aproximada total de 545,67 m2 y una superficie construida aproximada de 898 m2, como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
+.
