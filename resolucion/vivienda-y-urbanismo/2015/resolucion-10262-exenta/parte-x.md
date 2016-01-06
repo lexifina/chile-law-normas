@@ -1,0 +1,6 @@
+1º Apruébese la nómina de postulantes seleccionados correspondiente al proyecto singularizado en el considerando b) de la presente resolución, referido al Llamado dispuesto en el número 1º de la resolución exenta Nº 7.081 (V. y U.), de 2013 , y sus modificaciones, nómina que se entenderá forma parte integrante de esta resolución y fíjese el número de postulantes seleccionados por Programa de Subsidio, según se indica en la siguiente tabla:
+.
+2º Fíjase el monto de recursos comprometidos que se destinarán al financiamiento del subsidio directo para la atención de los postulantes seleccionados, según se indica en la siguiente tabla:
+.
+3º Los recursos para el financiamiento del subsidio directo, destinados a la atención de postulantes seleccionados a que se refiere el número 1º de esta resolución, se imputarán a los recursos autorizados en el año 2015 para el DS Nº 1 y para el DS Nº 49, respectivamente, ambos de este Ministerio, de 2011.
+4º Para la aplicación de los subsidios, cuyos montos se establecen en la presente resolución, deberá determinarse el valor real de pago conforme a lo establecido en el número 4º de la resolución exenta Nº 7.081 (V. y U.), de 2013, y sus modificaciones; considerando también las condiciones adicionales dispuestas por la resolución exenta Nº 6.924 (V. y U.), de 2014, y sus modificaciones, según corresponda.
