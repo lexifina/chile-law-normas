@@ -1,0 +1,1 @@
+Artículo segundo.- Las cooperativas de importancia económica deberán adecuar sus estatutos a lo establecido en esta ley dentro de un plazo de tres años, contado desde su entrada en vigencia; el resto de las cooperativas deberá hacerlo junto con la primera reforma de estatutos que acuerden.
