@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Montemar" en la comuna de Quemchi, provincia de Chiloé, X Región de Los Lagos, cuyo territorio jurisdiccional será: al Norte, línea recta imaginaria paralela, que pasa por el punto más alto del límite norte de la laguna Popetan, desde el borde costero por el Este, hasta el límite con la comuna de Dalcahue por el Oeste; al Sur, límite con la comuna de Dalcahue; al Este, borde costero comunal; y, al Oeste, límite con la comuna de Dalcahue.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Quemchi, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Montemar.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Montemar.
+4º Publíquese dentro de 5º día en el Diario Oficial.
