@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Lliuco" en la comuna de Quemchi, provincia de Chiloé, X Región de Los Lagos, cuyo territorio jurisdiccional será: al Norte, límite con la comuna de Ancud; al Este, borde costero comunal; al Sur, línea recta imaginaria paralela desde la desembocadura del estero Aucho en el borde costero por el Este, hasta el límite con la comuna de Ancud, por el Oeste, y, al Oeste, límite con la comuna de Ancud.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Quemchi, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Lliuco.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Lliuco.
+4º Publíquese dentro de 5º día en el Diario Oficial.
