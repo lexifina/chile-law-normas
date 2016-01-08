@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Carlos Furche Guajardo, Ministro de Agricultura.- Aurora Williams Baussa, Ministra de Minería.- Máximo Pacheco Matte, Ministro de Energía.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Katia Trusich Ortiz, Subsecretaria de Economía y Empresas de Menor Tamaño.
