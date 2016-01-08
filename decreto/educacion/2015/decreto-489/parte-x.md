@@ -1,0 +1,1 @@
+Acéptese la renuncia voluntaria presentada por don Francisco Brieva Rodríguez al cargo de Presidente del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt) a contar del 31 de octubre de 2015.
