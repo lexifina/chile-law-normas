@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Ana Isabel Vargas Valenzuela, Subsecretaria (S) de Economía y Empresas de Menor Tamaño.
