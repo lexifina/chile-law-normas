@@ -1,0 +1,1 @@
+Artículo segundo.- En todas aquellas materias no modificadas por el presente instrumento, mantienen su vigencia las normas del decreto supremo Nº 83, de 2010, del Ministerio de Agricultura, que declara clasificación de suelos agropecuarios y forestales en todo el país, los que indica.
