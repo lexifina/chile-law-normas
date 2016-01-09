@@ -1,0 +1,16 @@
+FIJA NORMA TÉCNICA QUE ESTABLECE REGULACIONES RELATIVAS AL DETALLE DE LOS PROYECTOS TÉCNICOS PARA LA MIGRACIÓN DE TECNOLOGÍA ANALÓGICA A DIGITAL DEL SERVICIO DE RADIODIFUSIÓN TELEVISIVA DIGITAL Y LA CALENDARIZACIÓN PARA SU PRESENTACIÓN
+Santiago, 29 de diciembre de 2015.- Con esta fecha se ha resuelto lo que sigue:
+Núm. 6.659 exenta.
+Vistos:
+a) La Ley Nº 18.168, General de Telecomunicaciones;
+b) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones;
+c) La ley Nº 18.838, de 1989, que creó el Consejo Nacional de Televisión, modificada por ley Nº 20.750, de 2014;
+d) El decreto supremo Nº 71, de 1989 , que aprobó el Plan de Radiodifusión Televisiva, modificado por decreto supremo Nº 167, de 2014 , ambos del Ministerio de Transportes y Telecomunicaciones;
+e) La resolución exenta Nº 3.518, de 2015 , de la Subsecretaría de Telecomunicaciones, que fijó la norma técnica relativa al detalle del método de cálculo de la zona de servicio para radiodifusión televisiva digital;
+f) La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y;
+Considerando:
+a) Que la disposición transitoria primera del decreto supremo Nº 167 de 2014, citado en la letra d) de los Vistos, señala que mediante resolución de la Subsecretaría de Telecomunicaciones, se establecerán las regulaciones relativas al detalle de los proyectos técnicos y la calendarización de su presentación para efectos de la migración análogo-digital de las concesiones analógicas, en banda VHF, existentes al momento de la entrada en vigencia de la ley 20.750 y las otorgadas en virtud de concursos llamados con anterioridad a la publicación de la ley Nº 20.750 cuyo otorgamiento concluya con posterioridad a ella.
+b) Que, en el mismo sentido, la disposición transitoria séptima del referido decreto establece que las titulares de concesiones de radiodifusión televisiva de libre recepción en la banda UHF al momento de entrada en vigencia de dicho decreto, deberán presentar una solicitud de modificación de su concesión acompañada del respectivo proyecto técnico, dentro del plazo que establezca la Subsecretaría, mediante resolución, y que las concesionarias dispondrán de un plazo máximo de veinticuatro meses, a contar de la fecha de publicación del citado decreto, para lograr la cobertura digital del 100% de las concesiones que sean titulares. Transcurrido dicho plazo de veinticuatro meses deberán cesar sus transmisiones analógicas;
+c) Que, a su turno, y a los efectos de la digitalización de las respectivas transmisiones analógicas, las concesionarias de servicios de radiodifusión televisiva de libre recepción que cuenten con infraestructura y sistemas para la transmisión en zonas fronterizas, extremas o apartadas del territorio nacional a que se refiere la disposición transitoria décima del reiterado decreto, deberán igualmente presentar los proyectos técnicos que resulten pertinentes; y, en uso de mis atribuciones legales.
+Resuelvo:
+Fíjase la siguiente norma técnica que establece regulaciones relativas al detalle de los proyectos técnicos para la migración de tecnología analógica a digital del servicio de radiodifusión televisiva digital y la calendarización para su presentación.
