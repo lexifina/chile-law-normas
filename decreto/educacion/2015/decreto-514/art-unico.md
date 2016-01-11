@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, a las Ruinas del Complejo Industrial Azufrero de Tacora, ubicadas en la comuna de General Lagos, provincia de Parinacota, región de Arica y Parinacota.
+El área protegida tiene una superficie aproximada de 4.701.392,49 mts.2, aproximadamente 470,14 ha, según se delimita por el polígono A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z-Z'-A de los planos adjuntos, que forman parte del presente decreto.
