@@ -1,0 +1,12 @@
+APRUEBA NORMA DE APLICACIÓN GENERAL DE PARTICIPACIÓN CIUDADANA EN EL ÁMBITO DE COMPETENCIA DEL SERVICIO NACIONAL DEL CONSUMIDOR Y DEJA SIN EFECTO RESOLUCIÓN QUE INDICA
+Núm. 1.875 exenta.- Santiago, 31 de diciembre de 2015.
+Vistos:
+El decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la Ley Nº 20.500 , sobre Asociaciones y Participación Ciudadana en la Gestión Pública; la Ley Nº 20.285 Sobre acceso a la información pública; el Instructivo Presidencial para la Participación Ciudadana en la Gestión Pública, Nº 007, de 2014; la Ley Nº19.496 sobre Protección de los Derechos de los Consumidores; el decreto Nº 283, de 2015, del Ministerio de Economía, Fomento y Turismo, que nombra a don Ernesto Muñoz Lamartine como Director Nacional del Servicio Nacional del Consumidor, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, la Ley Nº 20.500, sobre Asociaciones y Participación Ciudadana en la gestión Pública, introdujo un nuevo Título a la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, relativo a la participación ciudadana en la gestión pública.
+2.- Que, el artículo 70 de la Ley Nº 18.575, dispone que cada órgano de la Administración del Estado deberá establecer las modalidades formales y específicas de participación que tendrán las personas y organizaciones en el ámbito de su competencia, las que deberán mantenerse actualizadas y publicarse a través de los medios electrónicos u otros.
+4.- Que, por resolución exenta Nº 981/2011, este Servicio aprobó la norma de aplicación general de participación ciudadana en el ámbito de competencia del Servicio Nacional del Consumidor, indistintamente el Sernac.
+5.- Que, mediante Instructivo Presidencial Nº 007, de 2014, indicado en Vistos, se ha impartido la instrucción, entre otros, a este Servicio Público de revisar y actualizar la norma de participación ciudadana señalada en el considerando anterior, con el propósito de adecuar los mecanismos de participación de las personas y organizaciones contemplados.
+6.- Que, se ha considerado necesario encaminar esfuerzos para la sistematización de la norma que por este acto se dicta.
+7.- Las facultades que la ley confiere a este Director Nacional.
+Resuelvo:
