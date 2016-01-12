@@ -1,0 +1,2 @@
+Modifícase la resolución O-Nº 258, de fecha 22 de diciembre de 2015 , en el sentido de la Directiva Central provisional está conformada por los siguientes ciudadanos:
+Presidente: Alex Alonso Olivares Contreras; Secretario General: Luis Felipe Vergara Maldonado; Tesorero: Alexis Marcelo Barría Maldonado; Vicepresidentes: Carolina de los Ángeles Mayol Cotapos, Juan José Santa Cruz López, Juan Pablo de la Hoz Vargas, Patricio Francisco Arrau Pons, Patricio Valentín Artiagoitía Alti y Rodrigo José Chandía Soto.
