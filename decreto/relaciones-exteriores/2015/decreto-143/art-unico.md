@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Turquía sobre Cooperación en la Industria de Defensa, suscrito en Santiago, el 10 de mayo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
