@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de San Fernando, VI Región, señal distintiva XQK-201, individualizada en la letra f) de los Vistos, cuyo titular era el Centro Cultural Radiofónico Centinelas de San Fernando, RUT Nº 65.051.974-4.
