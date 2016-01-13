@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Chile Chico, XI Región, señal distintiva XQD-553, individualizada en la letra f) de los Vistos, cuyo titular era Sociedad de Comunicaciones El Shaddai Limitada, RUT Nº 77.860.310-1.
