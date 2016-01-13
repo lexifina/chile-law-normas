@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-649, para la localidad de Puerto Puyuhuapi, XI Región, por renuncia de su titular, Ilustre Municipalidad de Cisnes, RUT Nº 69.240.200-6, de conformidad con lo dispuesto en el artículo 23º de la ley.
