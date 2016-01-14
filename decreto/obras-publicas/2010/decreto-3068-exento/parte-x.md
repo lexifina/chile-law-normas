@@ -33,6 +33,7 @@ a- El Sistema Vial Urbano que interconecta las rutas 202 y 206 desde el límite 
 b- El tramo urbano de la Ruta 204, desde el límite urbano Norte hasta Av. Ramón Picarte, a través de Av. Nueva Circunvalación. Y su conexión al Norte con Av. Pedro Aguirre Cerda, a través de Av. Nueva Circunvalación y futuro puente.
 c- El Sistema Vial Urbano que interconecta las rutas S/R y T-350, desde el límite urbano Norte hasta el límite urbano Poniente, a través de Camino Cabo Blanco, Av. España, Manuel Agüero, Los Lingues y Ruta T-350.
 d- El tramo urbano de la Ruta T-340, desde el límite urbano Norte hasta Ruta T-350, a través de Ruta 340.
+. El Sistema Vial Urbano que interconecta las Rutas T-350 y T-424, desde la Ruta T-350 hasta el límite urbano suroriente a través de: Avenida Siete, Avenida Circunvalación Sur y Ruta T-424.
 4º Declárense caminos públicos en las áreas urbanas de las siguientes capitales de comuna, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 FUTRONO:
 . El tramo urbano de la Ruta T-55, desde el límite urbano Norponiente hasta el límite urbano Suroriente, a través de camino a Valdivia, Bernardo O'Higgins y camino a Llifén.
@@ -53,6 +54,8 @@ a- El tramo urbano de la Ruta 203 CH, desde el límite urbano Norponiente hasta 
 b- El tramo urbano de la Ruta T-39, desde el límite urbano Poniente hasta Bernardo O'Higgins, a través de Juan Pablo II.
 RÍO BUENO
 . El sistema vial urbano que interconecta la Ruta T-71 con la Ruta T-85, desde el límite urbano norte al límite urbano oriente a través de: 2 puentes sobre el Río Bueno; Avenida Prat; calle Carlos Condell; sistema formado por las calles Camino a Lago Ranco, Riquelme, San Martín y Camino a Lago Ranco.
+CORRAL
+. El tramo urbano de la Ruta T-450, desde el Puerto de Corral hasta el límite urbano norte a través de: Camino a Amargos, Avenida Amargos y Camino a San Carlos.
 5º Declárense Caminos Públicos en las áreas urbanas de las siguientes ciudades o pueblos, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 ANTILHUE:
 . El tramo urbano de la Ruta 204, desde el límite urbano Oriente hasta el límite urbano Poniente, a través de Av. Libertador Bernardo O'Higgins.
