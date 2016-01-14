@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto exento Nº 278, de 31 de diciembre de 2012, del Ministerio del Trabajo y Previsión Social , que autoriza la circulación de vehículos que indica en días sábados en la tarde, domingos y festivos.
