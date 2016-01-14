@@ -1,0 +1,1 @@
+El 9 de diciembre de 2015, desde que me ausente del territorio nacional y hasta mi regreso, me subrogará en el mando supremo de la Nación con el título de Vicepresidente de la República el señor Ministro de Defensa Nacional señor José Antonio Gómez Urrutia.
