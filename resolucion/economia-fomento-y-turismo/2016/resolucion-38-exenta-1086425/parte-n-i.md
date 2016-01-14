@@ -1,0 +1,1 @@
+I.- Ejecútase el acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la Sesión Nº 28/2015, celebrada el 30 de diciembre de 2015, que aprobó modificar la Tipología de Intervención "Par - Emergencia Coquimbo" en el marco del instrumento Programa de Apoyo a la Reactivación - PAR.
