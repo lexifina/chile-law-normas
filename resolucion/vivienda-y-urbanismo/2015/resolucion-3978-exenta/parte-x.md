@@ -1,0 +1,2 @@
+1.- Publíquese en el Diario Oficial la resolución exenta Nº 60, de fecha 14 de enero de 2015, del Serviu de la Región de O'Higgins, que Aprueba Norma General de Participación Ciudadana del Servicio de Vivienda y Urbanización de la Región del Libertador General Bernardo O'Higgins, y deja sin efecto resoluciones que indica;
+2.- Impútese el gasto que irrogue al cumplimiento de la presente resolución al Ítem 22.07.001 del presupuesto vigente del año 2015 del Serviu de la Región del Libertador General Bernardo O'Higgins.
