@@ -1,0 +1,3 @@
+1. Modifícase el decreto exento Nº 311, de 2015, del Ministerio de Hacienda , en el sentido de incorporar el siguiente número 5 nuevo, pasando el actual número 5 a ser número 6:
+"5.- Exclúyese de la aplicación de la salvaguardia provisional a las importaciones de alambrón de acero de calidad CHQ clasificado en los ítems 72132000, 72139110, 72139120, 72139190, 72271000, 72272000 y 72279000 del Arancel Aduanero de Chile.".
+2. Corresponderá al Servicio Nacional de Aduanas adoptar las medidas conducentes a controlar la correcta aplicación de la modificación establecida en el presente decreto y el mecanismo de devolución de los derechos pagados por importaciones realizadas de este producto.
