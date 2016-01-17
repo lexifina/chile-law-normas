@@ -1,0 +1,5 @@
+1º.- Apruébase el Reglamento Interno de la Comisión Ministerial de Ética de la Investigación en Salud (CMEIS), y cuyo texto es el siguiente: REGLAMENTO INTERNO
+COMISIÓN MINISTERIAL DE ÉTICA DE LA INVESTIGACIÓN EN SALUD (CMEIS)
+DE LA DECLARACIÓN DE CONFLICTO DE INTERESES
+DEL COMPROMISO DE CONFIDENCIALIDAD
+DE LAS NORMAS DE CONDUCTA ÉTICA
