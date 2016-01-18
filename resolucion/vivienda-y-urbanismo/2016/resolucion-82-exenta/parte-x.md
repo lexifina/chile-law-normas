@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta Nº 8.299 (V. y U.), de 2015 , en el sentido de reemplazar en la nómina de familias beneficiadas de la Región de Los Lagos, las filas de los beneficiarios que se indican a continuación:
+.
+2. Adóptense por la Seremi Los Lagos de Vivienda y Urbanismo y por el Serviu Región de Los Lagos, las medidas señaladas en el Convenio Marco firmado entre Seremi y PSAT, tendientes a determinar las responsabilidades administrativas derivadas de los hechos expuestos, aplicar las sanciones pertinentes e interponer las acciones que procedan para sancionar a los Prestadores de Asistencia Técnica de los daños producidos, si ello corresponde.
+3. Establécese que la resolución exenta Nº 8.299 (V. y U.), de 2015, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
