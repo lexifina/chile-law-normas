@@ -1,7 +1,8 @@
 1º.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
-NCh 819. Of 2009 Madera preservada - Pino radiata
-- Clasificación según uso y
-riesgo en servicio y muestreo.
+NCh819:2012 Madera preservada - Pino
+radiata - Clasificación
+según riesgo de deterioro
+en servicio de muestreo.
 NCh 1564. Of 2009 Hormigón - Determinación de la
 densidad aparente del hormigón
 fresco.
