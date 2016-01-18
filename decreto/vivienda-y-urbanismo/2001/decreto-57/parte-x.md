@@ -16,10 +16,11 @@ los ensayos mecánicos.
 NCh 2456. Of. 2001 Materiales de construcción -
 Determinación del coeficiente de
 absorción de agua.
-NCh 2457. Of. 2001 Materiales de construcción y
-aislación - Determinación de la
-permeabilidad al vapor de agua
-(humedad).
+NCh2457:2014 Prestaciones higrotérmicas de
+los productos y materiales
+para edificios - Determinación
+de las propiedades de
+transmisión de vapor de agua.
 NCh 2479. Of. 2001 Construcción - Recubrimientos
 textiles para pisos - Requisitos.
 NCh 2480/7. Of. 2001 Recubrimientos textiles para pisos
