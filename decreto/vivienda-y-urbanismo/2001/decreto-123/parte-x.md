@@ -2,10 +2,10 @@
 NCh 1171/1. Of. 2001 Hormigón - Testigos de hormigón
 endurecido - Parte 1: Extracción
 y ensayo.
-NCh 1171/2. Of. 2001 Hormigón - Testigos de hormigón
-endurecido - Parte 2: Evaluación
-de resultados de resistencia
-mecánica.
+NCh1171/1:2012 Hormigón - Testigos de
+hormigón endurecido -
+Parte 1: Extracción y
+ensayo.
 NCh 2095/3. Of. 2001 Protección contra incendios -
 Sistemas de rociadores - Parte
 3: Requisitos de los sistemas
