@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº5.407, de 29 de diciembre de 2015, del Servicio Nacional de Capacitación y Empleo, se deja sin efecto cese de inscripción en el Registro Nacional de Organismos Técnicos de Capacitación de la entidad "Instituto de Formación y Capacitación Popular Infocap", RUT Nº 72.251.100-K, contenida en la resolución exenta Nº4.355, de 21 de octubre de 2015 .
