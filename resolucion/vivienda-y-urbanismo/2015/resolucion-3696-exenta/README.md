@@ -1,6 +1,6 @@
 # Resolución 3696 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255, DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA COMUNA DE PUERTO OCTAY Y DE LA PROVINCIA DE LLANQUIHUE, REGIÓN DE LOS LAGOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1077961&idVersion=2015-07-31>
-- Date: 2015-07-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de julio de 2015 (2015-07-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1077961&idVersion=2016-01-18>
+- Date: 2016-01-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de enero de 2016 (2016-01-18))
 - Text layer: html
 - Units: full text (no article headings found)
