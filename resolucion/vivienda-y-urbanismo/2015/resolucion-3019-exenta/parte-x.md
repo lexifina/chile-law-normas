@@ -78,9 +78,9 @@ Los sistemas de Paneles Fotovoltaicos que se podrán aplicar en este llamado ser
 .
 6. El monto de los recursos que se destinarán para la selección de los proyectos presentados en los concursos establecidos en el resuelvo número 1 de esta resolución, se distribuirán regionalmente según el siguiente cuadro, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución del Ministerio de Vivienda y Urbanismo:
 REGIÓN TOTAL UF
-Antofagasta 142.000
-Atacama 860.000
-Total 1.002.000
+Antofagasta 69.406
+Atacama 683.783
+Total 753.189
 El número de proyectos seleccionados en cada región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles según las tablas precedentes, incluidos los servicios de asistencia técnica que correspondan.
 7. Exímese a los postulantes a que alude esta resolución de los requisitos exigidos en los siguientes artículos del DS Nº 255 (V. y U.), de 2006:
 7.1 De acreditar un ahorro mínimo, exigido en el artículo 9º, en el artículo 16 letra f) y artículo 21 letra f).
