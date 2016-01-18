@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Operaciones Habitacionales dependiente del Servicio de Vivienda y Urbanización, Región de Atacama, con desempeño en Ia ciudad de Copiapó, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de octubre de 2015.
