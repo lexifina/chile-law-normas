@@ -1,0 +1,2 @@
+Artículo único.- Reemplácese en el numeral i, del Nº 1, del artículo primero de la resolución Nº 6, de 2015, del Ministerio de Economía, Fomento y Turismo , la frase que viene a continuación del punto seguido (.), por la siguiente: "En caso de ausencia o impedimento será representada por Jorge Anís Chocair Santibáñez, cédula nacional de identidad Nº 4.180.961-2".
+Por razones de buen servicio, Jorge Anís Chocair Santibáñez deberá asumir sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del mismo.
