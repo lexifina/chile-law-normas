@@ -38,7 +38,8 @@ Los sistemas de Paneles Fotovoltaicos que se podrán aplicar en este llamado ser
 5.- Los montos, según los tipos de proyectos definidos en el punto anterior, serán los descritos en los siguientes cuadros:
 .
 6.- El monto de los recursos que se destinarán para la selección de los proyectos presentados en los concursos establecidos en el resuelvo número 1 de esta resolución, será el siguiente:
-.
+REGIÓN TOTAL UF
+Antofagasta 17.117
 El número de proyectos seleccionados alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles según el monto precedente, incluidos los servicios de asistencia técnica que correspondan.
 7.- Exímese a los postulantes a que alude esta resolución de los requisitos exigidos en los siguientes artículos del DS Nº 255 (V. y U.), de 2006:
 7.1 De acreditar un ahorro mínimo, exigido en el artículo 9º, en el artículo 16, letra f) y artículo 21, letra f).
