@@ -1,0 +1,10 @@
+MODIFICA DECRETO SUPREMO Nº 74, DE 2012, DEL MINISTERIO DE ENERGÍA, QUE CREA EL COMITÉ INTERMINISTERIAL DE EFICIENCIA ENERGÉTICA
+Núm. 72.- Santigao, 10 de julio de 2015.
+Visto:
+Lo dispuesto en la Ley Nº 19.880, que establece bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en el decreto supremo Nº 74, de 20 de julio de 2012, del Ministerio de Energía; en la resolución exenta Nº 19, de 17 de abril de 2015, del Ministerio de Energía; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1º Que, corresponde al Ministerio de Energía, de acuerdo a su Ley Orgánica, elaborar y coordinar los planes, políticas y normas para el buen funcionamiento y desarrollo del sector energético, función que incluye el desarrollo de iniciativas que apoyen el fomento de la eficiencia energética.
+2º Que, mediante decreto supremo Nº 74, de 20 de julio de 2012, del Ministerio de Energía, se creó el Comité Interministerial de Eficiencia Energética, con la misión de asesorar al Presidente de la República en la promoción e implementación coordinada de planes y programas sectoriales que contribuyan a incrementar los indicadores de reducción del consumo energético.
+3º Que, dicho Comité Interministerial sesionó con fecha 27 de mayo de 2014, 19 de agosto de 2014 y 23 de diciembre de 2014, y las actas de las referidas sesiones fueron aprobadas mediante la resolución exenta Nº 19, de 17 de abril de 2015, del Ministerio de Energía.
+4º Que, en la primera sesión del Comité Interministerial de Eficiencia Energética se acordó modificar el decreto supremo Nº 74, de 20 de julio de 2012, del Ministerio de Energía, con el objeto de incorporar en la constitución del Comité a los Ministros de Agricultura, de Salud y de Educación, y de alinear el trabajo del citado Comité con las prioridades actuales del gobierno respecto a la eficiencia energética establecidas en la Agenda de Energía.
+Decreto:

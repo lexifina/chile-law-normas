@@ -1,0 +1,1 @@
+Primero: Reemplázase en el artículo primero del decreto supremo Nº 74, de 20 de julio de 2012, del Ministerio de Energía , la frase "y al cumplimiento de la Estrategia Nacional de Energía en el sector público para el año 2020."; por la siguiente "alineándose con la Agenda de Energía del gobierno.".
