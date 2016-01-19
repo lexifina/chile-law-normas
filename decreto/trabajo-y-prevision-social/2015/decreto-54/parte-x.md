@@ -1,0 +1,2 @@
+1. Acéptese, a contar del día 16 de octubre de 2015, la renuncia voluntaria presentada por don Héctor Ferrada Gómez, cédula de identidad Nº 8.506.884-9, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región del Maule, Grado 4º de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2. Déjese establecido que don Héctor Ferrada Gómez, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
