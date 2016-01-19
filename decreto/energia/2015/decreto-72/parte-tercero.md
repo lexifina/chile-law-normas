@@ -1,0 +1,1 @@
+Tercero: Las modificaciones introducidas mediante el presente decreto, sólo regirán respecto de los aspectos mencionados, por lo que las demás materias contenidas en el decreto supremo Nº 74, de 20 de julio de 2012, del Ministerio de Energía, conservan su plena validez y vigencia,
