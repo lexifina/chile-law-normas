@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al Cementerio Católico, ubicado en calle Arzobispo Valdivieso Nº 555, de la comuna de Recoleta, provincia de Santiago, Región Metropolitana.
+El área protegida del polígono del Monumento Histórico, tiene una superficie aproximada de 42.532,98 mts.2, como se grafica en el plano adjunto con las letras A-B-C-D-E-F-A, el cual forma parte del presente decreto y cuyos límites son los siguientes:
