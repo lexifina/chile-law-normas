@@ -1,0 +1,1 @@
+Artículo único: Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica 18 (en formación), con el Nº 403, de fecha 14 de junio de 2013, organizado por la Corporación de Educación 18 de Septiembre, ubicado en calle Blanco Nº 1199, 3er piso, de la ciudad de Valparaíso.
