@@ -1,0 +1,10 @@
+1.- Modifícase la resolución exenta Nº 2.753 (V. y U.), de 2015 , en el sentido de reemplazar el cuadro de recursos señalado en su Resuelvo 5, por el siguiente:
+.
+2.- Apruébase la nómina de postulantes seleccionados con un subsidio habitacional, correspondiente al mes de diciembre de 2015, de acuerdo a lo dispuesto por la resolución citada en el Visto f) de la presente resolución, nómina que se adjunta y se entenderá forma parte integrante de ésta, correspondiente a las regiones de Antofagasta y Atacama, según lo señalado en la siguiente tabla:
+.
+3.- Fíjase el monto de recursos comprometidos para el financiamiento de subsidios de reparación de viviendas del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el Resuelvo 2, según se indica a continuación:
+.
+4.- Establécese que los recursos comprometidos conforme al resuelvo anterior por región, incluidos los correspondientes a la selección de la postulación del mes de diciembre de 2015, del llamado extraordinario para damnificados, ya citado, y los montos totales de recursos asignados durante el año 2015, es el que se detalla a continuación:
+.
+5.- Para los efectos de rebajar los recursos destinados a financiar los subsidios de las postulaciones del mes de diciembre, se utilizará para su conversión a Unidades de Fomento el valor de la UF correspondiente al 30 de abril de 2015 ($24.754,77), según lo establecido en el Resolutivo 14 de la resolución citada en el Visto f). En consecuencia, se debe imputar a la resolución exenta Nº 2.753 (V. y U.), de 2015, y sus modificaciones, un total de 15.713,35 UF, los que corresponden al subsidio directo.
+6.- Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados, conforme al número 2 de esta resolución, la que deberá contener a lo menos, la comuna y el nombre de cada postulante con su respectiva Cédula de Identidad.
