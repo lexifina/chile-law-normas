@@ -1,0 +1,1 @@
+Artículo 4º transitorio: Lo dispuesto en el inciso segundo del artículo 2º del presente decreto, no será aplicable a las solicitudes de reconocimiento oficial cuya resolución se encuentre pendiente al 1º de marzo de 2016.
