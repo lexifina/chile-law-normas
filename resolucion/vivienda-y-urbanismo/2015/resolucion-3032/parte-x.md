@@ -17,7 +17,7 @@ Los recursos asignados en la primera selección según la resolución Nº 793 de
 .
 6.- Los recursos asignados en la segunda y tercera selección se distribuyen de acuerdo a lo señalado en el siguiente cuadro:
 .
-7.- El balance general respecto a los recursos asignados para el año 2015 según circular Nº 17 del 26 de mayo 2015 y el Ord. 785 del 21 de septiembre 2015 ambos emanados del Ministerio de Vivienda y Urbanismo, se detalla en la siguiente tabla:
+7.- El balance general respecto a los recursos asignados para el año 2015 según circular Nº 17 del 26 de mayo 2015 y el Ord. 785 del 21 de septiembre 2015, ambos emanados del Ministerio de Vivienda y Urbanismo, se detalla en la siguiente tabla:
 .
 8.- Apruébense la nómina interna Nº 2 y Nº 3 correspondientes a los meses de julio y octubre 2015 respectivamente, con los postulantes seleccionados para el otorgamiento de subsidios de mejoramiento térmico correspondientes al llamado en condiciones especiales del Programa de Protección del Patrimonio Familiar Título II establecido en el DS Nº 255 (V y U) de 2006 y sus modificaciones, la cual se adjunta entendiéndose parte integrante de la presente resolución.
 9.- Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al número 5º de esta resolución, las que deberán contener a lo menos, la comuna, el Título del decreto del cual se trata, el nombre de cada postulante con su respectivo Nº de Cédula de Identidad y el puntaje obtenido por el grupo o postulante individual.
