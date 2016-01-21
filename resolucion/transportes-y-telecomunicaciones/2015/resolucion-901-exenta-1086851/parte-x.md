@@ -1,0 +1,5 @@
+1. Prohíbase a partir del día 1 de enero de 2016 y hasta el día 31 de diciembre de 2016, la circulación de los vehículos motorizados inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros en la modalidad de taxi colectivo y que presten servicio urbano en la comuna de Temuco y Padre Las Casas, de acuerdo al último dígito de su placa patente única, según se indica a continuación:
+.
+2. La prohibición señalada regirá de lunes a viernes, excepto festivos, entre las 7:00 y las 22:00 horas, y será extensiva a todas las vías públicas de las comunas de Temuco y Padre las Casas.
+3. Exceptúese de la prohibición a los vehículos que circulen en la condición de fuera de servicio en viajes que no signifiquen transporte público de pasajeros ni privado remunerado, debiendo exhibir un letrero que así lo indique.
+4. El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, inspectores fiscales y municipales conforme lo dispone el artículo 4º del DFL Nº 1/2007 citado en Visto.
