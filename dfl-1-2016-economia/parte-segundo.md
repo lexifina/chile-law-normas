@@ -1,0 +1,23 @@
+Artículo segundo.- Establézcanse los siguientes requisitos para el ingreso y promoción en las plantas y cargos de la Agencia de Promoción de la Inversión Extranjera:
+I.- PLANTA DE DIRECTIVOS:
+a) Director: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a siete años.
+b) Jefe de División grado II: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a seis años.
+c) Jefes de División grado III: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años.
+II.- PLANTA DE PROFESIONALES:
+a) Grados I y IA: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años.
+b) Grados II, IIA y IIB: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cuatro años.
+c) Grados IIC, III y IIIA: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a tres años.
+d) Grados IIIB y IIIC: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a dos años.
+e) Grados IV y IVA: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a un año.
+f) Grado IVB: Título profesional de una carrera de, a lo menos, 8 semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente.
+III.- PLANTA DE TÉCNICOS:
+a) Grado I: Título Técnico de Nivel Superior otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste y acreditar una experiencia laboral como Técnico de Nivel Superior no inferior a tres años.
+b) Grado IA: Título Técnico de Nivel Superior otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste y acreditar una experiencia laboral como Técnico de Nivel Superior no inferior a dos años.
+c) Grado II: Título Técnico de Nivel Superior y acreditar una experiencia laboral como Técnico de Nivel Superior no inferior a un año.
+IV.- PLANTA DE ADMINISTRATIVOS:
+a) Grado I: Licencia de Educación Media y acreditar una experiencia laboral no inferior a tres años.
+b) Grado II: Licencia de Educación Media y acreditar una experiencia laboral no inferior a dos años.
+V.- PLANTA DE AUXILIARES:
+a) Grado I: Licencia de Educación Media y acreditar una experiencia laboral no inferior a dos años.
+b) Grado II: Licencia de Educación Media.
+La expresión "validados", utilizada en los párrafos precedentes de este artículo, debe entenderse que comprende el reconocimiento, revalidación y convalidación de títulos profesionales que le corresponde efectuar a la Universidad de Chile, de acuerdo a lo establecido en el artículo 6º del decreto con fuerza de ley Nº 3, de 2006, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 153, de 1981, de la misma Secretaría de Estado que aprueba los Estatutos de esa Casa de Estudios Superiores, sin perjuicio de lo establecido en los Tratados Internacionales vigentes sobre la materia.
