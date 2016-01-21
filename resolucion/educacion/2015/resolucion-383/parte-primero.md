@@ -1,0 +1,1 @@
+Artículo primero: Designase en calidad de integrante del Consejo del Arte y la Industria Audiovisual y en reemplazo de don Juan Pablo Olmedo, a don Jaime Miranda Cordero, RUT 6.360.582-4, cuya designación será efectiva desde la total tramitación del presente acto hasta el día 5 de junio del año 2017.

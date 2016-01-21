@@ -1,0 +1,1 @@
+Artículo quinto: Notifíquese, dentro del plazo de 5 días hábiles administrativos a contar de la fecha de total tramitación del presente acto administrativo, por la Sección. Secretaría Documental, lo resuelto en esta resolución a don Jaime Miranda Cordero, vía carta certificada que contenga una copia de esta resolución en el domicilio indicado en la distribución de la misma.
