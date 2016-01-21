@@ -1,0 +1,1 @@
+3. Publíquese el presente decreto en el Diario Oficial, junto al texto aprobatorio de la Modificación Nº 30, aprobada por el decreto del punto 15 de los Vistos, en conformidad a lo dispuesto en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
