@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 30 al Plan Regulador Comunal de Vitacura "Líneas de Edificación de Vías Troncales", que comprende la modificación del artículo Nº 41 de la Ordenanza Local del Plan Regulador Comunal de Vitacura, referido a normas de Edificación.
