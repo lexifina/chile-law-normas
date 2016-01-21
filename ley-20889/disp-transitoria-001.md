@@ -1,0 +1,1 @@
+Artículo primero.- Los funcionarios y Consejeros que, en virtud de lo dispuesto en el número 1) del artículo único, deban realizar las declaraciones de patrimonio e intereses, deberán presentarlas dentro de los treinta días siguientes a la fecha de entrada en vigencia de la presente ley.
