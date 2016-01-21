@@ -1,0 +1,1 @@
+2. El texto que se transcribe es el siguiente: MODIFICACIÓN Nº 30 AL PRC - VITACURA LÍNEA DE EDIFICACIÓN DE VÍAS TRONCALES TEXTO APROBATORIO
