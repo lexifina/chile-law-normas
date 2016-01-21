@@ -1,0 +1,5 @@
+Artículo primero: Formalízanse las designaciones de las personas que a continuación se singularizan, como integrantes del Consejo Nacional del Libro y la Lectura, por el periodo que se indica, en su calidad de representantes de las asociaciones nacionales más representativas de los editores y de los distribuidores y libreros, vinculado uno a la edición y otro a la comercialización, respectivamente:
+. José Gabriel Feres Nazarala, cédula nacional de identidad Nº 5.055.712-K, efectuada por la Asociación de Editores Independientes, Universitarios y Autónomos.
+. Julio Sau Aguayo, cédula nacional de identidad Nº 3.855.859-K, efectuada por la Cámara Chilena del Libro.
+Se hace presente que por razones impostergables de buen servicio, don José Gabriel Feres Nazarala asume sus funciones por un plazo de 2 años a contar del día 24 de noviembre de 2015, sin esperar la total tramitación de la presente resolución.
+Se hace presente que por razones impostergables de buen servicio, don Julio Sau Aguayo asume sus funciones por un plazo de 2 años a contar del día 1 de diciembre de 2015, sin esperar la total tramitación de la presente resolución.
