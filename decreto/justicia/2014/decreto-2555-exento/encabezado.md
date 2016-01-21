@@ -1,7 +1,0 @@
-DESIGNA SUBROGANTES EN EL CARGO DE DIRECTOR/A NACIONAL DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN
-Santiago, 24 de noviembre de 2014.- Hoy se decretó lo que sigue:
-Núm. 2.555 exento.- Vistos: Estos antecedentes y lo dispuesto en el DFL Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; en el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en el decreto exento Nº700, de 11 de febrero de 2013, del Ministerio de Justicia, que Designa Subrogantes en el cargo de Director Nacional del Servicio de Registro Civil e Identificación; en la resolución Nº1.600, de 2008, de la Contraloría General de la República; y en el oficio D.N. Ord. Nº889, de 3 de noviembre de 2014, de la Directora Nacional (TyP) del Servicio de Registro Civil e Identificación.
-Considerando:
-1.- Que mediante decreto Nº700, de 11 de febrero de 2013, del Ministerio de Justicia, se designó el orden de subrogancia para el cargo de Director Nacional del Servicio de Registro Civil e Identificación.
-2.- Que en virtud del oficio D.N. Ord. Nº889, de 3 noviembre de 2014, la Directora Nacional del Servicio de Registro Civil e Identificación (TyP), solicitó modificar el orden de subrogancia para el cargo señalado.
-Decreto:
