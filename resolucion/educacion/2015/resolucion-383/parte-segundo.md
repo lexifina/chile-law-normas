@@ -1,0 +1,1 @@
+Artículo segundo: Cúmplase por el Consejero designado en el artículo primero anterior con las normas de probidad administrativa, velando por ello el Departamento de Fomento de la Cultura y las Artes, en coordinación con la Secretaría de Fomento Audiovisual.
