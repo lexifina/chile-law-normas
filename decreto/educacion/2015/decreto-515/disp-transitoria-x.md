@@ -1,0 +1,1 @@
+Artículo transitorio: Para la determinación de los alumnos preferentes del año 2016, el Ministerio de Educación utilizará la información del instrumento de caracterización socioeconómica a que se refiere el artículo 5º de la ley Nº 20.379 entregada por el Ministerio de Desarrollo Social durante el mes de enero de 2016.
