@@ -1,0 +1,3 @@
+Artículo primero: Formalízase la designación de la persona que a continuación se singulariza, como integrante del Consejo Nacional del Libro y la Lectura por el periodo que se indica, efectuada por el Colegio de Bibliotecarios de Chile A.G., en su calidad de asociación profesional de bibliotecólogos de carácter nacional más representativa:
+* Judith Riquelme Ríos, cédula nacional de identidad 10.286.250-3.
+Que se hace presente que por razones impostergables de buen servicio, la consejera asumirá sus funciones, por un plazo de 2 años a contar del día 1 de diciembre de 2015, sin esperar la total tramitación de la presente resolución.
