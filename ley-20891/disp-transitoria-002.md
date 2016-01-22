@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto que represente la aplicación de esta ley durante el primer año presupuestario de vigencia se financiará con cargo al presupuesto vigente de los órganos y servicios públicos correspondientes.".
