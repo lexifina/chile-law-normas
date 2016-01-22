@@ -1,0 +1,1 @@
+Certifícase, por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Intermedio de Telecomunicaciones, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Micarrier Telecomunicaciones S.A., R.U.T. Nº 96.548.490-6, con domicilio en Avda. Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana.
