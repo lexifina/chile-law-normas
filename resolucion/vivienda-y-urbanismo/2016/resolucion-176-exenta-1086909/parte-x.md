@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de tres meses la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, dispuesta por decreto Nº 1.456, de 20 de octubre de 2015, de la I. Municipalidad de Ñuñoa , publicado en el Diario Oficial de 24 de octubre de 2015, correspondiente a tres polígonos definidos y graficados en el Plano AU-24, "Plano de Zonas de Postergación Selectivas de Permisos de Edificación".
+2.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna de Ñuñoa.
