@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1º de diciembre de 2015, la renuncia voluntaria presentada por doña Amanda de Jesús Pérez Ahumada, RUT Nº 10.753.599-3, al cargo de Secretaria Regional Ministerial de Minería de la Región de Antofagasta, de la Planta Directiva, grado 5º de la EUS, en el que fue designada mediante decreto supremo (A) Nº 37 del 1º de abril de 2014, del Ministerio de Minería .
+2º Declárase que la funcionaria antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
