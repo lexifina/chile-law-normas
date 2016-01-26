@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1º de noviembre de 2015, la renuncia voluntaria presentada por doña Victoria Inés Fariña Concha RUT Nº 11.897.243-0, al cargo de Secretaria Regional Ministerial de Minería de la Región del Biobío, de la Planta Directiva, grado 5º de la EUS, en el que fue designada mediante decreto supremo (A) Nº 42 del 1º de abril de 2014, del Ministerio de Minería .
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
