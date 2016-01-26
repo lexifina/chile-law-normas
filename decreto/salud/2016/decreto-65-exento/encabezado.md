@@ -1,0 +1,5 @@
+PÓNESE TÉRMINO AL ORDEN DE SUBROGANCIA Y ESTABLECE UN NUEVO ORDEN AL CARGO DE SEREMI DE SALUD REGIÓN DE LOS LAGOS
+Núm. 65 exento.- Santiago, 19 de enero de 2016.
+Vistos:
+Considerando lo dispuesto en el artículo 35º de la Constitución Política de la República de Chile; lo establecido por la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y sus modificaciones; dictamen Nº 14164, de fecha 02.04.2008, de la Contraloría General de la República de Chile; Ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración Pública; lo dispuesto en el Nº I, 22 del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto con fuerza de ley Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834; decreto ley Nº 2.763, de 1979, del Ministerio de Salud, modificado por la Ley Nº 19.937, de 2004; decreto supremo Nº 136, publicado en el D.O. con fecha 21 de abril de 2005, del Ministerio de Salud
+Decreto:
