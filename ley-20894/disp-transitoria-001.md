@@ -1,0 +1,1 @@
+Artículo primero.- Las adecuaciones a los reglamentos de las leyes modificadas por los artículos permanentes de esta ley deberán ser efectuadas, en lo que corresponda, antes del 1 de febrero del año 2016.
