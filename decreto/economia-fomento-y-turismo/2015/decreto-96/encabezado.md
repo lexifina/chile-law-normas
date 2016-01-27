@@ -1,0 +1,9 @@
+ESTABLECE REGLAMENTO DE ACTIVIDADES DE ACUICULTURA EN ÁREAS DE MANEJO Y EXPLOTACIÓN DE RECURSOS BENTÓNICOS. DEJA SIN EFECTO D.S. Nº 314, DE 2004, DEL ACTUAL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO
+Núm. 96.- Santiago, 6 de julio de 2015.
+Visto:
+Lo informado mediante Informe Técnico (D.Ac.) Nº 275, de 15 de mayo de 2015, de la División de Acuicultura de la Subsecretaría de Pesca y Acuicultura; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL Nº 5 de 1983, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nos 10.336 y 19.300; el DS Nº 314, de 2004, del actual Ministerio de Economía, Fomento y Turismo; el acuerdo Nº 3 del Consejo de Ministros para la Sustentabilidad, adoptado en la sesión de 18 de mayo de 2015.
+Considerando:
+Que por DS Nº 314, de 2004, del actual Ministerio de Economía, Fomento y Turismo se estableció el reglamento de actividades de acuicultura en áreas de manejo y explotación de recursos bentónicos.
+Que se ha estimado conveniente dictar un nuevo reglamento que regule las actividades de acuicultura en áreas de manejo y explotación de recursos bentónicos, con el fin de: a) ajustar la superficie máxima para realizar tales actividades a la que actualmente autoriza la Ley General de Pesca y Acuicultura, citada en Visto; b) ampliar las especies hidrobiológicas sobre las cuales puede realizarse acuicultura en áreas de manejo; c) modificar el procedimiento de autorización de tales actividades de modo de agilizar el trámite; y d) regular el cultivo experimental en las áreas de manejo.
+Que se ha consultado esta medida al Consejo de Ministros para la Sustentabilidad como consta del acuerdo citado en Visto.
+Decreto:
