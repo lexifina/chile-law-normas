@@ -1,0 +1,1 @@
+Artículo segundo: Las presentes Pautas de Evaluación de Acreditación Institucional para la Acreditación de los Institutos Profesionales Autónomos, entrarán a regir una vez transcurridos seis meses contados desde la publicación de la presente resolución en el Diario Oficial.- Paula Beale Sepúlveda, Secretaria Ejecutiva, Comisión Nacional de Acreditación.
