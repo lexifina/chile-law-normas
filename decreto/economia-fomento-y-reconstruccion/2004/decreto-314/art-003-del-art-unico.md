@@ -1,2 +1,0 @@
-Artículo 3. Condiciones generales de la actividad de acuicultura en áreas de manejo. La actividad de acuicultura sólo podrá recaer sobre recursos bentónicos invertebrados o algas, que se encuentren dentro de su rango natural de distribución geográfica.
-No podrá realizarse actividad de acuicultura que afecte las especies naturales que habitan en el área de manejo, en el sentido de representar un peligro o poner en riesgo su existencia, que produzca alteraciones en perjuicio del medio ambiente o que cause o pueda causar un daño significativo en la comunidad bentónica del área.
