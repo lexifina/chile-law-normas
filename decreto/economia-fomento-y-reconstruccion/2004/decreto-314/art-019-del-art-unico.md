@@ -1,1 +1,0 @@
-Artículo 19. Fiscalización. La fiscalización del cumplimiento de las normas de este Reglamento corresponderá al Servicio y la autoridad marítima, de conformidad con lo dispuesto en la Ley General de Pesca y Acuicultura.
