@@ -1,7 +1,0 @@
-REGLAMENTO DE ACTIVIDADES DE ACUICULTURA EN AREAS DE MANEJO Y EXPLOTACION DE RECURSOS BENTONICOS
-Núm. 314.- Santiago, 24 de diciembre de 2004.- Visto: lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892, y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL Nº 5, de 1983; el DFL Nº 340, de 1960; los DS Nº 355, de 1995; Nº 572, de 2000; Nº 320, de 2001, y Nº 253, de 2002, todos del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº 660, de 1988, y Nº 475, de 1994, ambos del Ministerio de Defensa Nacional.
-Considerando:
-Que el artículo 48 d) de la Ley General de Pesca y Acuicultura estableció la medida de administración denominada áreas de manejo y explotación de recursos bentónicos, a las cuales pueden optar las organizaciones de pescadores artesanales legalmente constituidas.
-Que la citada norma establece que el proyecto de manejo y explotación podrá comprender actividades de acuicultura, siempre que ellas no afecten las especies naturales del área y cumplan con las normas establecidas al efecto en los reglamentos respectivos.
-Que de lo anterior surge la necesidad de regular los requisitos y características que deberá reunir la realización de este tipo de actividades, de conformidad con el mandato legal,
-Decreto:
