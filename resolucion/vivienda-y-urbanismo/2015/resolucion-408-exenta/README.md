@@ -1,0 +1,6 @@
+# Resolución 408 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 8.110 EXENTA (V. Y U.), DE 2015, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS Nº 1, DE 2011, Y EL DS. 49, DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS Nº 105, DE 2014, TODOS DE VIVIENDA Y URBANISMO, PARA LOS DAMNIFICADOS POR EL FRENTE DE MAL TIEMPO DE AGOSTO DE 2015 QUE AFECTÓ A LA COMUNA DE TOCOPILLA EN LA REGIÓN DE ANTOFAGASTA, Y APRUEBA NÓMINA DE FAMILIAS SELECCIONADAS, CORRESPONDIENTE AL CIERRE DEL 31 DE DICIEMBRE DE 2015
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1086965&idVersion=2016-01-27>
+- Date: 2016-01-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de enero de 2016 (2016-01-27); publicada en el Diario Oficial el 27 de enero de 2016, promulgada el 21 de enero de 2015)
+- Text layer: html
+- Units: full text (no article headings found)
