@@ -65,4 +65,6 @@ Huépil:
 . El tramo urbano de la Ruta Q-33-N, Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Sur, a través de: Yungay, Ecuador, San Francisco y Av. Tucapel.
 Antuco:
 . El tramo urbano de la Ruta Q-45, Los Angeles - Canteras - Laguna Laja, sector: Los Angeles - Canteras, desde el límite urbano Poniente hasta el límite urbano Oriente, a través de Los Carrera.
+NACIMIENTO
+. El sistema vial que conecta la Ruta 156 con la Ruta Q-340, a través de Camino Antiguo a Nacimiento, Pastor Lepe, puente Tavoleo y Camino a Millapoa Diuquín.
 6º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
