@@ -1,6 +1,6 @@
 # Resolución 8024 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DECRETO Nº 255, DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, PARA TODAS LAS REGIONES DEL PAÍS, EN LAS COMUNAS QUE INDICA, Y FIJA LA CANTIDAD DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056002&idVersion=2015-04-18>
-- Date: 2015-04-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de abril de 2015 (2015-04-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056002&idVersion=2016-01-28>
+- Date: 2016-01-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de enero de 2016 (2016-01-28))
 - Text layer: html
 - Units: full text (no article headings found)

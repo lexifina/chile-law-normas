@@ -376,9 +376,12 @@ Adicionalmente, en esta etapa la EP/PSAT podrá solicitar a Serviu el pago por e
 La segunda carga de la tarjeta sólo permitirá al beneficiario un máximo de 2 compras, vale decir, la cantidad de ventas no son acumulables si este último realizó sólo una en la primera etapa.
 Adicionalmente, si una vez realizada la segunda compra de la segunda etapa, quedase algún saldo de dinero en favor del beneficiario, éste no podrá ser utilizado.
 16. Una vez terminada la intervención en la vivienda y para acreditar la finalización de las obras, se exigirá a la EP/PSAT el cumplimiento de los siguientes requisitos y documentos:
-16.1 Visto bueno en el sistema informático del Minvu
-en un módulo especialmente habilitado para
-ello.
+16.1 Visto bueno del término del proceso,
+el cual podrá realizarse a través
+del sistema informático del Minvu,
+o en su defecto, mediante un
+documento escrito cuyo formato
+será proporcionado por Serviu.
 16.2 Informe Técnico a que se refiere el punto
 11.5 de la presente resolución, el cual
 deberá incorporar al final del proceso un
