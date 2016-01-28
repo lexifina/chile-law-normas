@@ -28,8 +28,7 @@
 4.11 De lo dispuesto en los artículos 33, 34, 35 y 36, que conforman el párrafo XV del Capítulo Primero, referido al Contratista o Constructor.
 4.12 De lo indicado en las letras a), b), c), d) y e) del inciso cuarto del artículo 37, referido a los documentos exigidos para el pago del subsidio.
 5. La cantidad de recursos que se destinará para financiar los proyectos de reparación a que se refiere el punto 1 de esta resolución, se distribuirán, según se indica a continuación:
-Región Unidades de Fomento
-Antofagasta 4.000
+.
 El número de familias beneficiadas en la región, alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles según la tabla precedente, efectuándose la asignación por orden de llegada, siempre que cumplan los requisitos que se establecen en esta resolución, hasta enterar el total de los recursos disponibles para la región.
 6. Apruébase el listado de materiales que podrán ser adquiridos mediante este subsidio, el cual se adjunta como anexo a esta resolución, pasando a formar parte integrante de la misma. Los materiales que podrán ser adquiridos con este subsidio serán aquellos indicados en la lista elaborada especialmente para estos efectos, a que se refiere el presente punto de la resolución. No obstante lo anterior, en caso de ser requerido, el Serviu mediante resoluciones fundadas podrá autorizar en cada región la incorporación a dicha nómina, de nuevos materiales o herramientas.
 7. Los materiales deberán ser adquiridos en los establecimientos comerciales señalados por Serviu, los cuales serán informados al beneficiario al momento de entrega de la tarjeta.
