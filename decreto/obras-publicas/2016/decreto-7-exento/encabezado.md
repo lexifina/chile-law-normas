@@ -1,0 +1,10 @@
+DECRETA Y DEROGA NORMAS OFICIALES DE LA REPÚBLICA DE CHILE
+Núm. 7 exento.- Santiago, 19 de enero de 2016.
+Vistos:
+El Oficio de la Superintendencia de Servicios Sanitarios Nº 3.621, de fecha 25 de agosto de 2015, en uso de sus facultades establecidas en el artículo 4 letra b) de la Ley Nº 18.902, de 1990 (Orgánica de la SISS); lo dispuesto en el artículo 5 letra e) del DFL MOP Nº 850, de 1997 (Ley Orgánica del MOP); la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y el DS Nº19, de fecha 22 de enero de 2001, del Ministerio Secretaría General de la Presidencia, y
+Considerando:
+1. Que conforme a la Ley 18.902, corresponde a la Superintendencia de Servicios Sanitarios (SISS) proponer las normas técnicas relativas al diseño, construcción y explotación de servicios sanitarios.
+2. Que las normas técnicas detalladas en el artículo 1º del presente decreto y que se proponen declararlas como Normas Chilenas Oficiales, han sido estudiadas en el Instituto Nacional de Normalización (INN), conforme a los procedimientos y etapas establecidos por ese Instituto y aprobadas por el Consejo del INN, según se explicita en el último párrafo del Preámbulo del texto de la norma.
+3. Que resulta necesario derogar algunas Normas Oficiales, en razón de que su contenido ya no es aplicable en el ámbito de los servicios sanitarios de agua potable y alcantarillado.
+4. Que a la materia que se decreta en este Acto Administrativo le es aplicable la normativa referente a la firma de los Ministros de Estado por "Orden del Presidente de la República", consagrada en el DS Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, puesto que su delegación se encuentra contemplada en el numeral 11 del artículo 1º; Acápite IV - Ministerio de Obras Públicas, de este cuerpo de normas sobre delegación entregada a los Secretarios de Estado, el cual fue incorporado por decreto supremo Nº 19, del 2015, de la misma Secretaría de Estado, y publicado en el Diario Oficial con fecha 20 de agosto de 2015.
+Decreto:
