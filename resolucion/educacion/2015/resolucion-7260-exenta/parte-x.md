@@ -1,0 +1,1 @@
+Por la presente resolución exenta se ha modificado la resolución exenta Nº 16.282, de 2001, del Ministerio de Educación, que aprobó plan y programas especiales de estudio de 4º año de Educación Media al Colegio Verbo Divino, comuna de Las Condes, provincia de Santiago, Región Metropolitana.
