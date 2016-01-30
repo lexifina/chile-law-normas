@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- Javiera Blanco Súarez, Ministra de Justicia.- Carmen Castillo Taucher, Ministra de Salud.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mahmud Aleuy Peña y Lillo, Subsecretario del Interior.
