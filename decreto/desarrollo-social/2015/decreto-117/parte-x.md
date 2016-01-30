@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 3 de noviembre de 2015, la renuncia voluntaria presentada por don Patricio Torres Castillo, RUN Nº 10.227.571-3, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región del Biobío.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
