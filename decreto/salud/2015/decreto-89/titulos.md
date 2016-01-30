@@ -1,0 +1,1 @@
+1º Apruébase el siguiente Reglamento que establece normas según las cuales deberá implementarse el sistema de información que permitirá el seguimiento, monitoreo y control del otorgamiento de las prestaciones contempladas en la Ley Nº 20.850 :
