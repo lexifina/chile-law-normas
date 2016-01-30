@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Mahmud Aleuy Peña y Lillo, Ministro del Interior y Seguridad Pública (S).- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Gregorio Flores Ferrando, Jefe División Administración y Finanzas (S).
