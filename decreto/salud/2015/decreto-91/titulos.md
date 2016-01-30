@@ -1,0 +1,1 @@
+1º Apruébase el siguiente Reglamento sobre registro de asociaciones o agrupaciones de pacientes de enfermedades o problemas de salud contemplados en el sistema de protección financiera de la ley Nº 20.850 :
