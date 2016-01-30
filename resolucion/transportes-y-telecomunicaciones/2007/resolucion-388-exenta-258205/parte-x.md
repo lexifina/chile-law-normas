@@ -22,36 +22,31 @@ Libertador
 Bernardo
 O'Higgins
 (Alameda)
-d) EJE COMPAÑÍA - MERCED
-VÍA DESDE HASTA SENTIDO VÍA
-EXCLUSIVA
-COMPAÑÍA Manuel Plaza de Habitual P-O
-MERCED Rodríguez Armas
-Plaza de Santa Habitual P-O
-Armas Lucía
-e) SANTO DOMINGO
+EJE COMPAÑÍA - MERCED
+Eliminado.
+d) SANTO DOMINGO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 SANTO DOMINGO Ismael Manuel Habitual
 Valdés Rodríguez O-P
 Vergara
-f) AV. JOSÉ JOAQUÍN PÉREZ
+e) AV. JOSÉ JOAQUÍN PÉREZ
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 AV. JOSÉ Av. Teniente Av. Walker Sólo calzada
 JOAQUÍN PÉREZ Cruz Martínez P-O
-g) SAN PABLO
+f) SAN PABLO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 SAN PABLO Av. La Barros Sólo calzada
 Estrella Arana P-O
-h) IRARRÁZAVAL
+g) IRARRÁZAVAL
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 AV. IRARRÁZAVAL Av. Ossa Av. General Sólo calzada
 Bustamante norte de
 O-P
-i) SAN MARTÍN
+h) SAN MARTÍN
 Vía Desde Hasta Sentido Vía
 Exclusiva
 San Martín Catedral Av. N-S
