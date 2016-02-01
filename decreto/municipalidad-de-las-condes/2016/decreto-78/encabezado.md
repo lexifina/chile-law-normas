@@ -1,0 +1,5 @@
+ESTABLECE EXTINCIÓN DE CONCESIÓN QUE INDICA
+Sección 1°; Núm. 78.- Las Condes, 15 de enero de 2016.
+Vistos y teniendo presente:
+El decreto alcaldicio Sección 1a Nº 4, de fecha 6 de enero de 1981, que dio en concesión a Inmobiliaria Interamericana Ltda. el subsuelo correspondiente a la franja de terreno de 6 metros de ancho por 44 metros de largo, ubicada en el frente de la propiedad de Avenida Apoquindo Nº 4100, por un plazo de 35 años a contar de la fecha de reducción a escritura pública de dicho decreto; la reducción a escritura pública del mencionado decreto, de fecha 14 de enero de 1981, en la Notaría de don Maximiliano Concha Rivas; el informe Nº 43, de fecha 19 de enero de 1981, de la Dirección Jurídica; el Inf. Secplan Nº 44, de fecha 15 de abril de 2014, de Secretario Comunal de Planificación; el Inf. Dom. Nº 235, de fecha 16 de mayo 2014, de Directora de Obras Municipales; el Ord. Alc. Nº 1/410, de fecha 28 de diciembre de 2015, de Administrador Municipal; el decreto alcaldicio Secc. 1a Nº 4.949, de 20 de diciembre 2010; y en uso de las facultades que me confieren los artículos 56 y 63 de la Ley Orgánica Constitucional de Municipalidades,
+Decreto:
