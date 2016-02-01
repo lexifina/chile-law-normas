@@ -1,0 +1,5 @@
+OTORGA PLAZO QUE SEÑALA PARA EFECTUAR LIMPIEZA E HIGIENE DE PROPIEDAD QUE INDICA
+Secc. 1ª Núm. 72.- Las Condes, 13 de enero de 2016.
+Vistos y teniendo presente:
+El ingreso DOM Nº 2359/2015; el ingreso Insp. Nº 1.768, de fecha 24 de septiembre de 2015; las visitas efectuadas por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Piacenza Nº 1237, Rol de Avalúo Nº 1232-14, perteneciente a Julia Reyes Pérez, RUT Nº 3.925.960-5, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada; el Inf. DOM Nº 503/2015, de fecha 9 de diciembre de 2015, de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley Nº 19.880, y en uso de las facultades que me confieren los Arts. 56 y 63 del DFL Nº 1, del Ministerio del Interior, de fecha 9 de mayo de 2006, publicado en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
