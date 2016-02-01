@@ -1,0 +1,3 @@
+1.- Agrégase un párrafo o inciso segundo al artículo 18 de la ordenanza municipal sobre cobro del servicio domiciliario de aseo, cuyo texto es el siguiente: Habiéndose instituido un nuevo Sistema de Medición de Vulnerabilidad, a partir del 1 de febrero de 2016, denominado Registro Social de Hogares, dispónese la aplicación de la tabla de segregación del beneficio de subsidio aseo domiciliario que a continuación se indica:
+.
+2.- Otórgase efecto retroactivo a esta resolución, a contar del 1 de febrero de 2016, por producir consecuencias favorables para los interesados y no lesionar derechos de terceros, de acuerdo al artículo 52 de la ley Nº19.880 de 2003, que estableció las bases de los procedimientos administrativos que rigen los actos de la Administración del Estado.
