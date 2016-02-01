@@ -1,0 +1,5 @@
+PROMULGA MODIFICACIÓN DEL PLAN REGULADOR COMUNAL
+Secc. 2a Núm. 138.- Santiago, 18 de enero de 2016.
+Vistos:
+Antecedentes, IDOC Nº 3010511; Acuerdo Nº 334, de fecha 8 de octubre de 2014, del Concejo de Santiago que autoriza a la Asesoría Urbana para dar inicio a la Modificación Complementaria al Regulador Comunal de Santiago; Oficio Ord. 143940/14, de fecha 17 de octubre de 2014, del Ministerio de Medio Ambiente que acredita la no pertinencia de ingreso a Evaluación Ambiental Estratégica, acuerdos Nº 178, de fecha 20 de mayo de 2015 y Nº 197, del 27 de mayo de 2015, del H. Concejo de Santiago; Certificado del Secretario Municipal de Santiago de 20 de julio de 2015, que acredita cumplimiento del proceso de modificación; Oficio Ord. Nº 213, de 14 de enero de 2016, de la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo que remite Informe Técnico Favorable, oficio Ord. Nº 06, de 18 enero del mismo año, de la Asesoría Urbana; y en el ejercicio de las atribuciones que me confiere la Ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades
+Decreto:
