@@ -1,0 +1,1 @@
+Artículo primero: Aclárase el decreto Nº 20T , de acuerdo a lo señalado en los considerandos sexto y séptimo del presente decreto, en el sentido que donde dice "Abengoa S.A.", debe decir "Abengoa Chile S.A.".
