@@ -1,0 +1,2 @@
+1. Iníciese el proceso de Evaluación Ambiental Estratégica de la Modificación del Plan Regulador Comunal de La Florida en el sector Avda. Departamental - Tobalaba, según Art. 50 LGUC, conforme a lo señalado en el artículo 7 Bis de la Ley Nº 19.300, sobre Bases del Medio Ambiente para los Instrumentos de Planificación Territorial, y el artículo 14 del Reglamento para la Evaluación Ambiental Estratégica.
+2. Notifíquese lo resuelto a la Secretaría Ministerial del Medio Ambiente de la Región Metropolitana, sirviendo la presente resolución, como atento oficio remisor.
