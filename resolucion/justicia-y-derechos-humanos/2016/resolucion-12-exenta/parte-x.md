@@ -1,0 +1,19 @@
+Fíjase como texto refundido de la resolución exenta Nº 68, de fecha 5 de enero de 2012, el siguiente:
+1. Créase a contar del 16 de febrero de 2012, la Unidad de Personas Jurídicas sin fines de lucro, que tendrá como misión la organización, operación y administración del Registro Nacional de Personas Jurídicas sin fines de lucro, facilitando el ejercicio de la libertad de asociación y la posibilidad de acceder a recursos públicos para el funcionamiento de sus múltiples iniciativas.
+2. La Unidad de Personas Jurídicas sin fines de lucro, tiene como sus Objetivos principales los siguientes:
+2.1.- La organización, operación y administración del Registro Nacional de Personas Jurídicas sin fines de lucro.
+2.2.- Gestionar el Registro y mantener las inscripciones de constitución, modificación y disolución o extinción de las personas jurídicas sin fines de lucro, establecidas en el artículo 9º de la ley Nº 20.500.
+2.3.- Registrar dentro del año siguiente a la entrada en vigencia de la ley, todos los antecedentes relativos a corporaciones y fundaciones preexistentes y que se encuentran actualmente incorporados en el Registro de Personas Jurídicas a cargo del Ministerio de Justicia.
+Dentro del mismo plazo, se deberá registrar copia de los antecedentes contenidos en los registros públicos correspondientes a las juntas de vecinos, organizaciones comunitarias y uniones comunales que actualmente se encuentren vigentes y que sean remitidas por los secretarios municipales a nuestro Servicio.
+2.4.- Gestionar la certificación, a petición de cualquier interesado la vigencia de las personas jurídicas registradas, así como la composición de sus órganos de dirección y administración.
+2.5.- Elaborar anualmente las estadísticas oficiales de las personas jurídicas inscritas en el Registro Nacional de Personas Jurídicas sin fines de lucro, de conformidad a lo establecido en el artículo 12 de la ley Nº 20.500.
+2.6.- Proporcionar apoyo especializado al interior de la organización y a los usuarios en todo lo concerniente a este Registro.
+3. Las Funciones principales de la Unidad de Personas Jurídicas sin fines de lucro son las siguientes:
+3.1.- Controlar y evaluar el ingreso automático de la información remitida por los secretarios municipales u otros organismos públicos, a través del Sistema Automatizado de Personas Jurídicas sin fines de lucro, como asimismo, de aquella información recibida directamente en las Oficinas del Servicio de Registro Civil e Identificación.
+3.2.- Gestionar el Registro y mantener las inscripciones de Personas Jurídicas sin fines de lucro, constituidas, modificadas, disueltas o extinguidas.
+3.3.- Informar a nivel nacional en todos los temas relativos a Personas Jurídicas sin fines de lucro en coordinación con los pronunciamientos de la Subdirección Jurídica del Servicio.
+3.4.- Gestionar correspondencia con los Tribunales de Justicia, Organismos Públicos, Municipalidades o con cualquier interesado respecto del contenido del Registro Nacional de Personas Jurídicas sin fines de lucro.
+3.5.- Colaborar con los Directores Regionales del Servicio de Registro Civil e Identificación, las Municipalidades, y otros organismos públicos, en todas aquellas materias relacionadas con el Registro Nacional de Personas Jurídicas sin fines de lucro.
+3.6.- Asesorar al Jefe de Departamento de Archivo General, y a la Dirección Nacional del Servicio de Registro Civil e Identificación, en las materias propias de su competencia.
+4. La Unidad de Personas Jurídicas sin fines de lucro, a contar de la fecha de la presente resolución, dependerá del Jefe de Departamento de Archivo General.
+5.- Déjese sin efecto el Nº 1.4 de la resolución exenta Nº 34, de fecha 11 de febrero de 2014, que actualiza funciones del Subdepartamento de Posesiones Efectivas dependiente del Departamento de Archivo General en el Servicio de Registro Civil e Identificación y deja sin efecto la resolución exenta Nº 60, de 2004 en lo que corresponda.
