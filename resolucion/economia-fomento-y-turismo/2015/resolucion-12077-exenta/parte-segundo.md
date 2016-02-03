@@ -1,0 +1,1 @@
+Artículo segundo: Los titulares de los centros de cultivo que no den cumplimiento al descanso fijado en el artículo primero precedente serán sancionados de conformidad con lo dispuesto en el artículo 118 ter de la Ley de General de Pesca y Acuicultura.
