@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descansos contenido en el inciso final del artículo tercero de la resolución exenta Nº 1.449, de 2009 , del Servicio Nacional de Pesca y Acuicultura, y sus modificaciones, que estableció medidas de manejo sanitario por área, hoy agrupaciones de concesiones, en el sentido siguiente:
+Sustitúyase el tercer periodo de descanso de la agrupación de concesiones Nº 22 C, ubicada en la XI Región, por el siguiente "Junio - Agosto 2016".
