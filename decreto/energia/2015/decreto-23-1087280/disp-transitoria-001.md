@@ -1,0 +1,1 @@
+Artículo Primero Transitorio: Durante el período que medie entre la publicación del presente decreto y el primer pago de peajes efectuado de acuerdo a lo dispuesto en el numeral 7. del artículo segundo del presente decreto, los pagos de peajes se deberán efectuar provisionalmente conforme a la metodología que se encuentre en aplicación a la fecha de su publicación.
