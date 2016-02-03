@@ -1,0 +1,4 @@
+Primero: Establécese, a contar de la fecha de la presente resolución, en caso de ausencia o impedimento de su titular, el siguiente orden de subrogación al cargo de Subdirector Nacional del Servicio Nacional de Pesca y Acuicultura:
+1. María Gabriela Ilabaca Toledo, Cédula Nacional de Identidad Nº 13.269.791-4, Subdirectora Jurídica, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, Grado 4º de la E.U.S.
+2. Alicia Lorena Gallardo Lagno, Cédula Nacional de Identidad Nº 8.547.152-K, Subdirectora de Acuicultura, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, Grado 4º de la E.U.S.
+3. Jorge Antonio Toro Da'Ponte, Cédula Nacional de Identidad Nº 9.941.108-2, Subdirector de Pesquerías, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, Grado 4º de la E.U.S.
