@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 6 EUR / Delegado Provincial de Curicó, dependiente del Servicio de Vivienda y Urbanización, Región del Maule, con desempeño en la ciudad de Curicó, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de septiembre de 2015.
