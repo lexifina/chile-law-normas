@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Políticas Públicas en Juventud", suscrito en Santiago, el 14 y 21 de octubre de 2015; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
