@@ -1,1 +1,0 @@
-Artículo 1°: Apruébanse las siguientes normas complementarias para la administración, distribución, inversión y rendición de cuentas de los recursos del Fondo Social, consultados en el Presupuesto del Ministerio del Interior.
