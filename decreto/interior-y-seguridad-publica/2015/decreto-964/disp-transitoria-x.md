@@ -1,0 +1,1 @@
+Artículo transitorio: Las disposiciones del presente decreto comenzarán a regir desde la fecha de su publicación en el Diario Oficial. Los proyectos del Fondo Social aprobados con anterioridad a la entrada en vigencia del presente decreto se regirán por las normas vigentes al momento de su aprobación.
