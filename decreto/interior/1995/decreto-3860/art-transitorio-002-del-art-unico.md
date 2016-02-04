@@ -1,1 +1,0 @@
-Artículo 2°: Los programas o proyectos aprobados con cargo al Fondo Social, podrán ejecutarse a través de los Servicios o Instituciones públicas o privadas y al respecto no regirán las limitaciones y restricciones vigentes para los organismos del sector público.

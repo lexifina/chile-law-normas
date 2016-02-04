@@ -1,1 +1,0 @@
-Artículo 1°: Las resoluciones dictadas con cargo al Fondo Social, se entenderán de ejecución inmediata una vez suscritas por el Subsecretario del Interior, sin perjuicio de la remisión de los originales a la Contraloría General de la República para su registro, toma de razón y control posterior.
