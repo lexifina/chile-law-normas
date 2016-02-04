@@ -1,2 +1,0 @@
-Artículo 11°: Los recursos del Fondo Social que se pongan a disposición de Instituciones u Organismos privados tendrán el carácter de subvención.
-Tratándose de Ministerios y Organismos o Instituciones Públicas, los recursos que se les entreguen para la ejecución de programas o proyectos que no sean obras públicas, tendrán el carácter de fondos en administración y no se incorporarán a sus presupuestos.
