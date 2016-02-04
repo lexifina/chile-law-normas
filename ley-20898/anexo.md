@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley sobre regularización de viviendas de autoconstrucción, otras viviendas y edificaciones destinadas a microempresas o equipamiento social, correspondiente a los boletines Nºs. 9939-14 y 10076-14, refundidos
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado de la República envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control preventivo de constitucionalidad respecto del inciso segundo del artículo 2º; el inciso cuarto; del artículo 3º; el inciso cuarto del artículo 7º; inciso primero del artículo 8º, y el inciso segundo del artículo 10 del proyecto de ley y, por sentencia de 21 de enero de 2016, en el proceso Rol Nº 2.945-I5-CPR.
+Se resuelve:
+Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el artículo 2º, inciso segundo; artículo 3º, inciso cuarto; artículo 7º, inciso cuarto; artículo 8º, inciso primero y artículo 10, inciso segundo, del proyecto de ley remitido, por no versar sobre materias propias de la ley orgánica constitucional.
+Santiago, 21 de enero de 2016.- Rodrigo Pica Flores, Secretario.
