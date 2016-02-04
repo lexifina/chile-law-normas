@@ -1,1 +1,0 @@
-Artículo 14°: Los Servicios e Instituciones del sector público o privado que reciban recursos del Fondo Social, deberán informar en las oportunidades y en la forma que lo determine el Ministerio del Interior, acerca del avance físico y financiero de los programas y proyectos que les correspondan.

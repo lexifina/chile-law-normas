@@ -1,1 +1,0 @@
-Artículo 6º: La identificación de los programas y proyectos será dispuesta mediante resoluciones firmadas por el Subsecretario del Interior, bajo la fórmula ''Por orden del Presidente de la República'', con informe periódico a la Dirección de Presupuestos del Ministerio de Hacienda.
