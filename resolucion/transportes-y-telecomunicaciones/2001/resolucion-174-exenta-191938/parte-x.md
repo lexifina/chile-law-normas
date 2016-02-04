@@ -1,5 +1,5 @@
 Fíjase las siguientes normas para el arreo de animales, que se efectúe por caminos públicos de la XI Región:
-1º Previo al traslado de los animales el propietario de éstos deberá proveer al arriero o conductor de dicho traslado, de toda la documentación y autorizaciones operativas que procedan, otorgadas por la autoridad competente y que lo habilitan para el ejercicio de la actividad.
+1º Previo al traslado de los animales, el propietario de estos deberá avisar y dejar constancia del mismo, en la Comisaría, Tenencia o Retén de Carabineros más próximo al lugar del arreo.
 2º El tránsito por vías públicas, de caballerías, ganado suelto, manadas y rebaños, podrá efectuarse únicamente cuando no existan otras vías utilizables que permitan realizarlo por ellas.
 Cuando existan vías pecuarias o caminos especiales destinados a su paso, no se permitirá el tránsito de los ganados sino en los sectores indispensables de calles o caminos y cumpliendo rigurosamente la normativa de la presente resolución.
 3º Cuando se trate de ganado bravío, los que lo conduzcan deben adoptar las necesarias medidas de seguridad. Los dueños serán responsables de los accidentes que el ganado cause.
