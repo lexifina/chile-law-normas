@@ -1,0 +1,5 @@
+Artículo sexto.- Para efectos de lo dispuesto en el artículo anterior, sólo podrán pasar a ser contratados bajo la modalidad a contrata los servidores a honorarios que reúnan las siguientes condiciones:
+1. Que cumplan con los requisitos de ingreso a la Administración Pública establecidos en el decreto con fuerza de ley Nº1/19.653, del año 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y en el estatuto de personal que rija el respectivo Servicio.
+2. Que cumplan con los requisitos específicos establecidos en la ley de plantas del servicio para el cargo en el cual serán contratados.
+3. Que tengan una antigüedad continua en el Servicio de a lo menos un año, contada al 1 de enero de 2016, a jornada completa, y tengan un contrato a honorarios vigente al momento del traspaso a la contrata.
+4. Que el servicio prestado sea un cometido específico de naturaleza habitual en la institución.
