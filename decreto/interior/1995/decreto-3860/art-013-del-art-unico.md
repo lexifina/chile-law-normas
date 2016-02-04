@@ -1,1 +1,0 @@
-Artículo 13º: Todos los Organismos o Instituciones Públicas y Privadas que reciban recursos del Fondo Social deberán rendir cuenta documentada de las inversiones a la Contraloría General de la República, conforme a los procedimientos que el organismo contralor tiene establecido para estos efectos; con copia a la Subsecretaría del Interior, para el registro contable del gasto.
