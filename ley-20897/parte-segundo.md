@@ -1,0 +1,1 @@
+Artículo segundo.- Respecto de las viviendas que hayan obtenido su recepción municipal final desde el 1 de enero de 2015 y hasta antes de la entrada en vigencia de esta ley, el derecho al crédito por cada vivienda equivalente a todo o parte del valor de los sistemas solares térmicos se imputará en el mes calendario siguiente al de su publicación.
