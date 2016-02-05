@@ -1,0 +1,2 @@
+Artículo único: Autorízase la extracción desde el territorio nacional a contar del 18 de abril y hasta el 30 de septiembre del año 2016, de tres obras, para su exhibición en la exposición "Space to dream: Recent Art from South America", a efectuarse en las dependencias de la Auckland Art Gallery, en Nueva Zelanda, entre los días 7 de mayo y 25 de septiembre de 2016.
+Las obras cuya salida se autoriza, son las que a continuación se individualizan:
