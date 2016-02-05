@@ -1,0 +1,1 @@
+Delégase en el Subsecretario de Transportes la facultad de autorizar excepcionalmente, en circunstancias calificadas como caso fortuito o de fuerza mayor el traslado, entre los Registros Regionales, de Servicios de Transporte de Pasajeros.
