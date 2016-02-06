@@ -24,7 +24,7 @@ b) Un representante del Ministerio de Economía, Fomento y Turismo, designado po
 c) Un representante del Ministerio de Hacienda, designado por el Ministro de Hacienda.
 d) Un representante del Ministerio Secretaría General de la Presidencia, designado por el Ministro Secretario General de la Presidencia, previa solicitud de CORFO.
 e) Un representante del Ministerio de Desarrollo Social, designado por el Ministro de Desarrollo Social.
-f) Un representante de la Subsecretaría de Desarrollo Regional y Administrativo, designado por el Ministro del Interior y Seguridad Pública, previa solicitud de CORFO.
+f) Un representante del Ministerio del Interior y Seguridad Pública, designado por el Ministro del Interior y Seguridad Pública, previa solicitud de Corfo.
 g) Un representante de la Dirección Nacional del Servicio Civil, designado por el Director Nacional del Servicio Civil, previa solicitud de CORFO.
 h) Tres miembros que tengan, respectivamente, las calidades de empresario, profesional y académico, designados por el Ministro de Economía, Fomento y Turismo, en acuerdo con el Vicepresidente Ejecutivo de la Corporación y el Ministro Secretario General de la Presidencia.
 Los miembros del Consejo Estratégico, o "Consejeros", elegirán, en su primera sesión, de entre ellos, un Presidente y un Vicepresidente.
