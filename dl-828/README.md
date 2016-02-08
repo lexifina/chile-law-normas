@@ -1,6 +1,6 @@
 # Decreto Ley 828: ESTABLECE NORMAS PARA EL CULTIVO, ELABORACION, COMERCIALIZACION E IMPUESTOS QUE AFECTAN AL TABACO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6372&idVersion=1975-01-01>
-- Date: 1975-01-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de enero de 1975 (1975-01-01); publicada en el Diario Oficial el 31 de diciembre de 1974, promulgada el 27 de diciembre de 1974)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6372&idVersion=2016-02-08>
+- Date: 2016-02-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de febrero de 2016 (2016-02-08))
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 24

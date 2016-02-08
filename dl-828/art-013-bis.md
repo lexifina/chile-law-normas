@@ -1,0 +1,2 @@
+Artículo 13 bis.- Los productores, fabricantes, importadores, elaboradores, envasadores, distribuidores y comerciantes de bienes afectos a los impuestos de esta ley, que el Servicio de Impuestos Internos determine mediante resolución, deberán implementar sistemas de trazabilidad en resguardo del interés fiscal que el Servicio podrá determinar en virtud de lo establecido en el artículo 60 quinquies del Código Tributario.
+INCISOS ELIMINADOS.
