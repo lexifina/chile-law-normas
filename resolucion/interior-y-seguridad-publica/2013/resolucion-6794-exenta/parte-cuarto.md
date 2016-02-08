@@ -1,1 +1,0 @@
-Artículo cuarto: Autorízase a la Subsecretaría del Interior para proceder, antes del 31 de diciembre de cada año, a revisar los valores señalados precedentemente, ajustándolos si fuera pertinente, en razón de cubrir adecuadamente los costos de producción del Diario Oficial.
