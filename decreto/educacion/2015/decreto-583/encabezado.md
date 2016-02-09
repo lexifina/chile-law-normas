@@ -1,0 +1,9 @@
+DESIGNA A DOÑA SOLANGE DÍAZ VALDÉS COMO REPRESENTANTE DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES ANTE EL CONSEJO DE MONUMENTOS NACIONALES
+Núm. 583.- Santiago, 29 de diciembre de 2015.
+Considerando:
+Que, mediante el oficio Nº 2.057, de 9 de diciembre de 2015, el señor Ministro Presidente del Consejo Nacional de la Cultura y las Artes ha informado de la designación como representante de dicha institución ante el Consejo de Monumentos Nacionales, a doña Solange Díaz Valdés, Arquitecta, Magister en Restauración de Sitios y Monumentos y Jefa del Departamento de Patrimonio del Consejo Nacional de la Cultura y las Artes;
+Que, la nueva designación, ha sido adoptada mediante el acuerdo unánime del Directorio Nacional del Consejo Nacional de la Cultura y las Artes, en la sesión ordinaria Nº 120, efectuada el 26 de noviembre de 2015;
+Que, si bien mediante el decreto supremo Nº 414, de 10 de octubre de 2014, se había designado a doña Paz Undurraga Castelblanco, como representante del Consejo Nacional de la Cultura y las Artes, ante el mencionado Consejo de Monumentos Nacionales, ella dejará de pertenecer a esta institución a contar del 1º de enero de 2016, circunstancia que hace necesario efectuar un nuevo nombramiento, y
+Visto:
+Lo dispuesto en los artículos 32 Nº 6, Nº 10 y 35 de la Constitución Política de la República, cuyo texto fue refundido, coordinado y sistematizado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; en el artículo 2º, letra t) de la ley Nº 17.288; en el artículo 37 de la ley Nº 19.891; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República; el oficio Ord. Nº 2.057, de 09/12/2015 del Ministro Presidente del Consejo Nacional de la Cultura y las Artes; el decreto supremo Nº 414, de 2014, del Ministerio de Educación y la resolución Nº 1.600, de 2008, de la Contraloría General de la República de Chile,
+Decreto:
