@@ -1,0 +1,4 @@
+1º Modifíquese la resolución Nº 680/06 de la Seremitt, en el siguiente sentido:
+Agréguese al resuelvo Nº 1 el siguiente inciso segundo:
+"Se exceptúan además de la restricción anterior, los vehículos de carga utilizados por la Ilustre Municipalidad de la comuna de Huasco para el traslado de desechos sanitarios desde y hacia el Sistema de Relleno Sanitario de la Provincia del Huasco, ubicado en la comuna de Vallenar. Para acreditar tal circunstancia, la Municipalidad referida entregará una identificación y/o acreditación al vehículo, que permita a la autoridad fiscalizadora, constatar en terreno que el vehículo se encuentra autorizado por el municipio para efectuar dicho servicio".
+2º En todo lo no modificado, se mantiene íntegramente vigente la resolución exenta Nº 680, de 10 de noviembre de 2006, de esta Secretaría Regional Ministerial.
