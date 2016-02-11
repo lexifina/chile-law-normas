@@ -1,0 +1,2 @@
+1. Desígnase al Sr. Álvaro Andrés Rojas Olmedo, RUT 8.535.466-3, como miembro suplente del titular de designación del Presidente de la República, del Consejo Técnico de Inversiones a que se refiere el Título XVI de la ley Nº 20.255, por el plazo establecido en el artículo 168 de dicho cuerpo legal.
+2. Por razones impostergables de buen servicio, el miembro antes designado asumirá sus funciones de manera inmediata, sin esperar la total tramitación de este decreto.
