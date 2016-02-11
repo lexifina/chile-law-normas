@@ -1,0 +1,2 @@
+Artículo primero: Desígnese a doña Paula Cecilia González Frías -en reemplazo de don Pablo Fernández Gumucio-, como miembro integrante del órgano colegiado de la Corporación de Fomento de la Producción, Corfo, a que se refiere el artículo 2º , inciso cuarto, de la ley Nº 20.241 y el artículo 14 del decreto Nº 1.523, de 2012, del Ministerio de Hacienda.
+La designación de la señora Paula Cecilia González Frías, será por el período de tiempo que falta para completar el lapso de dos años por el cual fue nombrado el señor Fernández Gumucio.
