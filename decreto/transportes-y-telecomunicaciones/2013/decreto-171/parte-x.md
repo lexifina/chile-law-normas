@@ -2,15 +2,18 @@
 2.- Apruébase el proyecto técnico, contenido en la solicitud de concesión presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 3.- Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-632, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de las instalaciones de la radioemisora serán los que a continuación se indican:
 ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
-- Tipo de servicio : Radiodifusión Sonora en Frecuencia Modulada.
+- Tipo de servicio : Radiodifusión Sonora en Frecuencia
+Modulada.
 - Zona de servicio : Localidad de Reigolil, IX Región.
-Superficie delimitada por una intensidad de
-campo mayor o igual que 54 dB (?V/m), referida
+Superficie delimitada por una
+intensidad de campo mayor o igual
+que 54 dB (μV/m), referida
 al punto de emisión de la señal.
 - Período de la concesión : 25 años.
 - Plazo inicio de obras : 20 días.
 - Plazo término de obras : 30 días.
-- Plazo inicio de transmisiones : 60 días.
+- Plazo inicio de
+transmisiones : 60 días.
 - Potencia : 150 W.
 - Frecuencia : 94,9 MHz.
 CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
@@ -19,18 +22,22 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Diagrama de Radiación : Direccional.
 - Ganancia : 4,58 dBd de ganancia máxima.
 - Polarización : Circular.
-- Tipo de antenas : Anillos con reflector de esquina.
+- Tipo de antenas : Anillos con reflector
+de esquina.
 - Nº Antenas : 4.
-- Altura del centro de radiación : 25 m.
-- Pérdidas en cables, conectores
-y otros : 1,4 dB.
+- Altura del centro
+de radiación : 25 m.
+- Pérdidas en cables,
+conectores y otros : 1,4 dB.
 - Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
 .
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio, Planta
-Transmisora y Sistema Radiante : Reigolil, comuna de Curarrehue, IX Región.
-- Coordenadas Geográficas : 39º 08' 13" Latitud Sur.
-71º 30' 05" Longitud Oeste.
+- Ubicación del Estudio,
+Planta Transmisora y
+Sistema Radiante : Reigolil, comuna de
+Curarrehue, IX Región.
+- Coordenadas Geográficas: 39º 11' 09" Latitud Sur.
+71º 28' 36" Longitud Oeste.
 Datum WGS84.
 Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 4.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
