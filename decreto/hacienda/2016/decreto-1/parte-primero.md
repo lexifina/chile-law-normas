@@ -1,0 +1,1 @@
+Artículo primero.- Fíjase, a contar del 1º de enero de 2016, la tasa del impuesto territorial a que se refiere la letra a) del artículo 7º de la Ley Nº17.235 , en 0,860% al año, aplicable a los bienes raíces agrícolas.
