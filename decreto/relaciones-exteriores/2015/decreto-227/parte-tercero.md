@@ -1,0 +1,1 @@
+Artículo tercero.- La Unidad de Análisis Financiero remitirá al Ministerio de Relaciones Exteriores, con el debido resguardo y protección, la información recabada sobre las personas, grupos, empresas o entidades identificados de acuerdo al párrafo precedente, y recomendará que se proponga su inclusión o exclusión en las listas elaboradas por los señalados Comités.
