@@ -1,0 +1,1 @@
+Primero.- Acéptese la renuncia voluntaria presentada por don Luis Eduardo Acevedo Quintanilla, RUN 10.821.243-8, al cargo de Director General del Crédito Prendario, a contar del 23 de octubre de 2015.
