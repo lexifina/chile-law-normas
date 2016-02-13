@@ -1,0 +1,4 @@
+1º Modifícase, la resolución Nº35, de 2009 , modificada por las resoluciones exentas Nº1.514, Nº1.866 y Nº1.867, de 2010, y Nº69, de 2011, todas del Ministerio de Transportes y Telecomunicaciones; reemplazándose el literal c) del Resuelvo 1º por el siguiente:
+"c) Tarifa Metro Pensionado:
+La Tarifa Metro Pensionado corresponderá a la Tarifa Escolar Superior y Media Metro Período Punta, Baja y Valle. Esta Tarifa regirá para las mujeres mayores de 60 años y los hombres mayores de 65 años que perciban una pensión previsional, asistencial o una jubilación, y se aplicará en Metro en período Valle, Baja y Punta, o en los períodos que los sustituyan, con un máximo de dos viajes diarios".
+2º Notifíquese al Administrador Financiero de Transantiago S.A. lo ordenado por el presente acto administrativo.
