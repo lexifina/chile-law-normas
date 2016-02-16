@@ -1,0 +1,1 @@
+Artículo segundo: Impútese a la partida 7, capítulo 25, programa 1, subtítulo 24, ítem 7, el valor del pago de la membresía, ascendente a la suma de £1,052 libras esterlinas anuales, una vez aprobada la modificación presupuestaria solicitada a la Dirección de Presupuestos del Ministerio de Hacienda.

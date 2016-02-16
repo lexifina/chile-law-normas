@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a la Superintendencia de Insolvencia y Reemprendimiento a afiliarse al Organismo "International Association of Insolvency Regulators" (IAIR), una vez aprobada la modificación presupuestaria solicitada a la Dirección de Presupuestos del Ministerio de Hacienda.
