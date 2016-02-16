@@ -1,0 +1,1 @@
+Artículo primero. Llámase a concurso público a organismos públicos y organizaciones privadas sin fines de lucro, con el fin de gestionar, administrar y organizar el Premio Nacional de Innovación para los años 2016 y 2017.
