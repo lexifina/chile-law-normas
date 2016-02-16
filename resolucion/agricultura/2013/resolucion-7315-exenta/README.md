@@ -1,6 +1,6 @@
 # Resolución 7315 EXENTA de 2013, Ministerio de Agricultura: ESTABLECE REGULACIONES PARA INGRESO DE MATERIAL VEGETAL A NIVEL DE CUARENTENA POSENTRADA PREDIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056656&idVersion=2013-12-02>
-- Date: 2013-12-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de diciembre de 2013 (2013-12-02); publicada en el Diario Oficial el 2 de diciembre de 2013, promulgada el 25 de noviembre de 2013)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056656&idVersion=2016-02-16>
+- Date: 2016-02-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de febrero de 2016 (2016-02-16))
 - Text layer: html
 - Units: full text (no article headings found)
