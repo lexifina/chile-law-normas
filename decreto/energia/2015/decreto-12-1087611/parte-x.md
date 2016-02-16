@@ -1,0 +1,4 @@
+1.- Nómbrase a contar del 01 de octubre de 2015, a don Héctor Derpich Castillo, cédula nacional de identidad Nº 11.722.060-5, Ingeniero Comercial, como Secretario Regional Ministerial de Energía de la Región Metropolitana de Tarapacá, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Iquique.
+2.- Por razones impostergables de buen servicio, el Sr. Derpich Castillo, asumió sus funciones en la fecha antes señalada, de conformidad con el artículo 16º del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3.- La persona señalada tiene sus antecedentes personales registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
