@@ -1,5 +1,0 @@
-1. Apruébase el "Instructivo técnico para el muestreo y diagnóstico de Pseudomonas syringae pv. actinidiae (PSA) en el marco del control oficial de la plaga en kiwi", código D-GF-CGP-PT-005 v03; el cual se entiende parte integrante de la presente resolución.
-2. Derógase la resolución exenta Nº 4.316, de fecha 25 de julio de 2013 , de la Dirección Nacional del SAG, que aprobó el "Instructivo técnico para el muestreo y diagnóstico de Pseudomonas syringae pv. actinidiae (PSA) en el marco del control oficial de la plaga en kiwi", código D-PD-PE-005 v02.
-3. La presente resolución y el instructivo técnico, regirán a contar del primer día hábil siguiente a su publicación en el Diario Oficial.
-4. Los laboratorios con autorización vigente, deberán ajustar su accionar de acuerdo al texto del instructivo aprobado por la presente resolución, con todas sus modificaciones, dentro de un plazo máximo de un (1) mes, a contar de la entrada en vigencia de la presente resolución.
-5. La presente resolución y el instructivo técnico, estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl).
