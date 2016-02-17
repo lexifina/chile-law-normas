@@ -1,0 +1,2 @@
+Por resolución exenta Nº 409, de 9 de febrero de 2016, de esta Subsecretaría, apruébase la Medida de Conservación y Ordenamiento MCO Nº 4.01 para Trachurus murphyi, adoptada por Comisión de la Convención sobre la Conservación y Ordenamiento de los Recursos Pesqueros en Alta Mar en el Océano Pacífico Sur, en su Cuarta Reunión, celebrada desde el 25 al 29 de enero de 2016, en Valdivia, Chile:
+El texto íntegro de las medidas antes señalas se encuentra disponible en el sitio de dominio electrónico de la Subsecretaria de Pesca y Acuicultura, www.subpesca.cl
