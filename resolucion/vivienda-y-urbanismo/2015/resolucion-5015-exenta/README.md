@@ -1,6 +1,6 @@
 # Resolución 5015 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMOS 1 Y 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL PRIMER LLAMADO NACIONAL 2015, CORRESPONDIENTE AL DS Nº 1 (V. Y U.), DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO; Y MODIFICA RESOLUCIÓN Nº 2.712, EXENTA (V. Y U.), DE 2015, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN, Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1079334&idVersion=2015-07-10>
-- Date: 2015-07-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de julio de 2015 (2015-07-10); publicada en el Diario Oficial el 10 de julio de 2015, promulgada el 7 de julio de 2015)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1079334&idVersion=2016-02-17>
+- Date: 2016-02-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de febrero de 2016 (2016-02-17))
 - Text layer: html
 - Units: full text (no article headings found)
