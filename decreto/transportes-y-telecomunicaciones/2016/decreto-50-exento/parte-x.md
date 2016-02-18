@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Celular, otorgada a la empresa Claro Chile S.A., RUT. Nº 96.799.250-K, con domicilio en Avenida El Salto Nº 5450, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar una (1) estación base, cuyas características técnicas se indican a continuación:
+.
+3. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La presente modificación debe entenderse sin perjuicio de la aplicación al caso de la normativa de Vivienda y Urbanismo correspondiente y vigente al momento del presente acto administrativo.
+5. La resolución exenta Nº 5.258 de 2015, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
