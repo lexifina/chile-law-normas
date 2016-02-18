@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 48, de 2014 .
+2.- Establécese que durante la ausencia o impedimento del Secretario Regional Ministerial de la Región del Maule, dicho cargo será subrogado en primer lugar por el/la Jefe/a del Departamento Desarrollo Urbano, y en segundo, lugar por el/la Jefe/a del Departamento Planes y Programas, ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
