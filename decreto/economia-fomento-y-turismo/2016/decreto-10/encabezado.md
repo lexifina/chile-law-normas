@@ -1,0 +1,13 @@
+NOMBRA A DON VICENTE ENRIQUE MIRA GUMUCIO COMO DIRECTOR, PROVISORIO Y TRANSITORIO, DE LA AGENCIA DE PROMOCIÓN DE LA INVERSIÓN EXTRANJERA
+Núm. 10.- Santiago, 22 de enero de 2016.
+Vistos:
+Lo dispuesto en el artículo 32, Nº 10, de la Constitución Política de la República de Chile; la Ley Nº 20.848, que creó la Agencia de Promoción de la Inversión Extranjera; la Ley Nº 19.882, que regula nueva política de personal a los funcionarios públicos; el decreto con fuerza de ley Nº 1, de 2015, del Ministerio de Economía, Fomento y Turismo, que fija planta de personal y fecha de iniciación de actividades de la Agencia de Promoción de la Inversión Extranjera y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, la ley 20.848, en su Título IV creó la Agencia de Promoción de la Inversión Extranjera, la cual se constituyó como la sucesora y continuadora legal del Comité de inversiones Extranjeras creado en virtud de lo dispuesto en el Título III, del decreto con fuerza de ley Nº 523, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 600, de 1974.
+2.- Que, el decreto con fuerza de ley Nº 1, de 2015, dispone en su artículo 4º que la fecha de iniciación de actividades de la Agencia de Promoción de la Inversión Extranjera y de la entrada en vigencia de su planta de personal, será a contar de la publicación de dicho decreto ley.
+3.- Que, con fecha 21 de enero de 2016 se publicó en el Diario Oficial el decreto con fuerza de ley Nº 1, de 2015, del Ministerio de Economía, Fomento y Turismo.
+4.- Que, el artículo 17 de la ley Nº 20.484 señala que la dirección superior, técnica y administrativa de la Agencia estará a cargo del "Director", que será nombrado por el Presidente de la República, conforme a las normas de Alta Dirección Pública.
+5.- Que, la ley Nº 19.882 en su artículo quincuagésimo noveno prescribe que de haber cargos de alta dirección vacantes, la autoridad facultada para hacer el nombramiento podrá proveerlos transitoria y provisionalmente, en tanto se efectúa el proceso de selección pertinente, con personas que cumplan con los requisitos legales y los perfiles exigidos para desempeñarlos.
+6.- Que, con fecha 20 de enero de 2016, el Consejo de Alta Dirección Pública aprobó el perfil para la selección del cargo de Director/a de la Agencia de Promoción de Inversión Extranjera.
+7.- Que, se debe proveer de manera transitoria y provisoria el cargo de Director de la Agencia de Promoción de la Inversión Extranjera, en tanto se efectúa el proceso de selección pertinente.
+Decreto:
