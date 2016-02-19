@@ -1,0 +1,6 @@
+1.- Desígnase, a contar del 29 de enero de 2016, a las personas que se indican, como subrogantes del Jefe/a de la División Jurídica, en el caso de la ausencia o impedimento del titular:
+1er Subrogante: Quien sirva en calidad de titular o suplente, en el cargo de Jefe/a del Departamento de Asesoría y Estudios, Planta, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
+2do Subrogante: Quien sirva en calidad de titular o suplente, en el cargo de Jefe/a del Departamento de Personas Jurídica, Planta, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
+3er Subrogante: Quien sirva en calidad de titular o suplente, en el cargo de Jefe/a de la División Judicial, Planta, Directivo, Grado 3º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
+Por razones impostergables de buen servicio, el orden de subrogancia que se establece en este numeral, regirá a contar del 29 de enero de 2016, sin esperar su total tramitación.
+2.- Déjase sin efecto el decreto exento Nº 4.822, de 26 de diciembre de 2013, del Ministerio de Justicia y Derechos Humanos, que establece nuevo orden de subrogancia para el Cargo de Jefe/a de la División Jurídica de la Subsecretaría de Justicia.
