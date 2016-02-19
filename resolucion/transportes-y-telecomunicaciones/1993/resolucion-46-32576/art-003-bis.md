@@ -16,7 +16,7 @@ xiii. Descripción del sistema sensor de distancias.
 xiv. Material de encapsulamiento del microprocesador y circuitos de memoria, si correspondiere.
 xv. Listado de funciones operacionales que no son requisitos, pero que son de utilidad para el operador, si cuenta con ellas, y su descripción de funcionamiento.
 xvi. Tipo y capacidad de los fusibles del taxímetro, de su instalación y su ubicación.
-xvii. Descripción técnica de cumplimiento de cada requisito establecido en el artículo 1º de la presente resolución.
+xvii. Descripción técnica de cumplimiento de cada requisito establecido en el artículo 1º y artículo 1º bis, en su caso, de la presente resolución.
 b. Manual del usuario.
 c. Un taxímetro completo, que se utilizará para verificar físicamente las características de diseño y componentes internos declarados en el informe técnico señalado en la letra a. anterior.
 En un plazo no superior a 10 días hábiles, contados desde la fecha de recepción de la solicitud, el Ministerio de Transportes y Telecomunicaciones emitirá un pronunciamiento respecto de los antecedentes presentados. De no existir observaciones, se comunicará la fecha en que el solicitante deberá presentar un segundo taxímetro, instalado en un vehículo del tipo taxi, para su verificación operacional. De haber observaciones, la verificación aludida se realizará una vez subsanadas éstas.
