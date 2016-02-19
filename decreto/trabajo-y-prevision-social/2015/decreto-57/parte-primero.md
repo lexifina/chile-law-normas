@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 16 de octubre del año 2015, a don Marcelo Ricardo Conde Pinto, RUT 10.140.973-2, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región del Maule, en grado 5 planta de la E.U.S., del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Talca.
