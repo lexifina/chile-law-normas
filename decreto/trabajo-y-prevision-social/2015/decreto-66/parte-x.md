@@ -1,0 +1,1 @@
+Declárese desierto el proceso de selección para proveer el cargo de Director/a General de la Dirección General de Crédito Prendario, convocado mediante resolución exenta Nº 1.123 del 2015, del Servicio Civil.
