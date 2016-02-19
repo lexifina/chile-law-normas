@@ -1,0 +1,1 @@
+Anótese, archívese y publíquese asimismo en el sitio electrónico de transparencia activa del Consejo para la Transparencia, en el apartado "Actos y contratos que tengan efectos sobre terceros".- Raúl Ferrada Carrasco, Director General, Consejo para la Transparencia.
