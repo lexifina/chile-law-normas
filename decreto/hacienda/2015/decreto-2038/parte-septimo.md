@@ -1,0 +1,1 @@
+Artículo séptimo. El Ministerio de Hacienda deberá pronunciarse sobre la solicitud dentro del plazo de sesenta días corridos contados desde la fecha en que se reciban todos los antecedentes necesarios para verificar el cumplimiento de los requisitos señalados, en la Oficina de Partes del Ministerio de Hacienda.
