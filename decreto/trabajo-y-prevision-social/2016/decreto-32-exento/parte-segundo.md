@@ -1,0 +1,1 @@
+Segundo: Derogáse el decreto exento Nº 239, de fecha 17 de agosto de 2015, del Ministerio del Trabajo y Previsión Social , que dispone orden de subrogación para el cargo de Jefe de División de Administración y Finanzas de la Subsecretaría del Trabajo.
