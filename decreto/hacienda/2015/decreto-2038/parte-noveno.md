@@ -1,0 +1,1 @@
+Artículo noveno. Para el ejercicio de la atribución establecida en el artículo 12, letra B, Nº 10 del decreto ley Nº 825, de 1974, el Ministerio de Hacienda podrá solicitar informes u opiniones a otros órganos del Estado.
