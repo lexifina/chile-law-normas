@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Aplicación del Convenio de Seguridad Social entre el Gobierno de la República de Chile y el Gobierno del Reino de Gran Bretaña e Irlanda del Norte, suscrito entre las mismas Partes, en Londres, el 26 de noviembre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
