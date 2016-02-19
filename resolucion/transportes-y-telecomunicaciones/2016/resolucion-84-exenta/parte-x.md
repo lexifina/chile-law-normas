@@ -1,0 +1,5 @@
+1. Prohíbase, desde el día 15 de febrero de 2016 hasta el día 15 de abril de 2016 inclusive, la circulación de todo tipo de vehículos motorizados en la calzada poniente de las calles: a) Valparaíso en el tramo comprendido entre las calles Tegualda y Antifil; b) Colima en el tramo comprendido entre las calles Valparaíso y Niágara; c) Antifil en el tramo comprendido entre las calles Valparaíso y Calpucura; y d) Calpucura en el tramo comprendido entre las calles Antifil y Catrihuala, en la comuna de Temuco.
+2. Los desvíos de transporte público son los que a continuación se indican:
+.
+3. Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con los trabajos de repavimentación y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento.
+4. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
