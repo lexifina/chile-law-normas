@@ -1,0 +1,1 @@
+Artículo primero. Modifícase el decreto supremo Nº 181, de 2015, del Ministerio de Transportes y Telecomunicaciones , en el sentido de reemplazar la oración "de 65 cm de largo por 18 cm de ancho" contenida en el literal c) del número 1., por la siguiente: "de 18 cm de largo por 6,5 cm de ancho".
