@@ -1,0 +1,1 @@
+Artículo Transitorio: Lo dispuesto en las letras b) y c) del número 1. y letra a) del número 2., precedentes, comenzará a regir 90 días corridos contados desde la publicación del presente decreto en el Diario Oficial.
