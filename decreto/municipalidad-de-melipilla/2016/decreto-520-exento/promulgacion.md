@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese el presente decreto en el Diario Oficial de la República de Chile.- Mario Gebauer Bringas, Alcalde, Ilustre Municipalidad de Melipilla.- Claudia Chiguay Silva, Secretaria Municipal (S).
