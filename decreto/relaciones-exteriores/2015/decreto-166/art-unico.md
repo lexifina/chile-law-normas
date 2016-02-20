@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco Cultural entre el Gobierno de la República de Chile y el Gobierno del Reino de Marruecos, hecho en Rabat, Marruecos, el 2 de diciembre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
