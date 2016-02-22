@@ -1,0 +1,8 @@
+REACTUALIZA LAS CANTIDADES QUE CONFORMAN LAS ESCALAS CONTENIDAS EN LOS ARTÍCULOS 23º Y 34º DE LA LEY DE LA RENTA
+Núm. 41 exento.- Santiago, 3 de febrero de 2016.
+Visto:
+Lo dispuesto en el artículo 32, Nº 6, de la Constitución Política de la República de Chile; en el artículo 25 de la Ley Nº18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado; el artículo 34, de la Ley sobre Impuesto a la Renta; en el decreto supremo Nº445, de 2014, del Ministerio de Hacienda; en el oficio Nº177, de 21 de enero de 2016, del Banco Central de Chile; en el oficio Ord. Nº188, de 22 de enero de 2016, del Servicio de Impuestos Internos; en el Nº13 del numeral VI "Ministerio de Hacienda"; del artículo 1º del decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1.- Que, el artículo 34, de la Ley sobre Impuesto a la Renta, dispone en la parte pertinente que: "Las cantidades expresadas en centavos de dólar de los Estados Unidos de Norteamérica, que conforman las escalas contenidas en los artículos 23 y en el presente artículo serán reactualizadas antes del 15 de febrero de cada año, mediante decreto supremo, de acuerdo con la variación experimentada por el índice de precios al consumidor en dicho país, en el año calendario precedente, según lo determine el Banco Central de Chile".
+2.- Que, de acuerdo a lo informado por el Banco Central de Chile, el Índice de Precio al Consumidor de los Estados Unidos de América tuvo durante el año calendario 2015 un incremento de un 0,7% (cero coma siete por ciento).
+Decreto:
