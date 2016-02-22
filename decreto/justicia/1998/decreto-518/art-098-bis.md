@@ -1,0 +1,1 @@
+Artículo 98 bis.- Sin perjuicio de lo dispuesto en el artículo anterior, para la concesión de permisos a las personas señaladas en el artículo 109 bis, se requerirá, además del informe favorable del Consejo Técnico y de la aprobación de la solicitud por parte del Jefe del Establecimiento, la ratificación de esta última por el Director Regional respectivo.
