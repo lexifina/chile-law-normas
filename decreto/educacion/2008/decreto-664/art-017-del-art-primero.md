@@ -25,7 +25,8 @@ en el país de destino, al inicio del
 curso de idioma y al término del
 curso de idioma, tanto para el
 becario como para sus hijos y
-cónyuge según corresponda. Este
+cónyuge o conviviente civil
+según corresponda. Este
 beneficio reemplaza el beneficio de
 pasaje de ida establecido en el
 artículo 15º.
@@ -57,23 +58,25 @@ este período no serán contabilizados
 para el período de duración del
 programa específico de estudios.
 iv. Asignación de manutención mensual
-por el cónyuge, establecida en el
-artículo 18º, correspondiente al
-país y ciudad de destino, por el
-período de vigencia del curso de
-idioma que no exceda de 6 meses u
-8 meses, según corresponda. En
-caso que ambos cónyuges ostenten la
-calidad de becarios, se perderá este
+por el cónyuge o conviviente civil,
+establecida en el artículo 18º,
+correspondiente al país y ciudad
+de destino, por el período de
+vigencia del curso de idioma que
+no exceda de 6 meses u 8 meses,
+según corresponda. En caso que
+ambos cónyuges o convivientes
+civiles ostenten la calidad de
+beneficiario, se perderá este
 beneficio. Con todo, el cónyuge
-deberá residir junto al becario por
-un período no inferior al 50% de la
-estadía completa del becario,
+o conviviente civil deberá
+residir junto al becario por
+un período no inferior al 50%
+de la estadía completa del becario,
 sumando el período del curso de
-idioma más el del programa
-específico de estudios del becario,
-financiada a través de la BECA
-CHILE.
+idioma más el del programa específico
+de estudios del becario financiada
+a través de la Beca Chile.
 v. Asignación de manutención mensual por
 cada hijo menor de 18 años,
 establecida en el artículo 18º,
@@ -98,8 +101,9 @@ becario por un monto máximo de US
 $800 (ochocientos dólares
 americanos), en la cual podrá
 incluir como cargas a los hijos y
-cónyuge que convivan con éste en el
-país de destino.
+cónyuge o conviviente civil que
+convivan con éste en el país de
+destino.
 vii. Asignación única de instalación
 correspondiente a US $500
 (quinientos dólares americanos).
