@@ -22,9 +22,10 @@ i. Mantener un seguimiento constante a
 los becarios que se encuentren
 realizando sus estudios en el
 extranjero, así como la permanencia
-de sus cónyuges e hijos en el
-exterior, a los cuales se les haya
-otorgado beneficios.
+de sus cónyuges o convivientes
+civiles e hijos en el exterior, a
+los cuales se les haya otorgado
+beneficios.
 ii. Verificar que los becarios que hayan
 finalizado sus estudios retornen a
 Chile y cumplan cabalmente con la
