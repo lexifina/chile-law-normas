@@ -11,9 +11,10 @@ estudio, y un pasaje de retorno a
 Chile, en clase económica al término
 del programa de postdoctorado, tanto
 para el becario, como para su
-cónyuge e hijos, cuando corresponda
-y de acuerdo a las disposiciones
-legales sobre migración de cada país
+cónyuge o conviviente civil e hijos,
+cuando corresponda y de acuerdo a
+las disposiciones legales sobre
+migración de cada país
 de destino.
 ii. Asignación única de instalación
 correspondiente a US $500
@@ -36,30 +37,33 @@ reglamento.
 iv. Asignación anual para compra de libros
 y/o materiales de US $300
 (trescientos dólares americanos).
-v. Asignación de manutención mensual por
-el cónyuge, establecida en el
-artículo 18, por el tiempo que el
-becario declare su compañía. En caso
-que ambos cónyuges ostenten la
-calidad de becarios, se perderá este
-beneficio. Con todo, el cónyuge
-deberá residir junto al becario por
-un período no inferior al 50% de la
-estadía completa del becario
-financiada a través de la BECA CHILE
+v. Asignación de manutención mensual
+por el cónyuge o conviviente civil,
+establecida en el artículo 18º, por
+el tiempo que el becario declare
+su compañía. En caso que ambos
+cónyuges o convivientes civiles
+ostenten la calidad de becarios, se
+perderá este beneficio. Con todo,
+el cónyuge o conviviente civil
+deberá residir junto al becario
+por un período no inferior al 50%
+de la estadía completa del becario
+financiada a través de la Beca Chile
 de postdoctorado. Este beneficio
-sólo se hará efectivo por cónyuges
-que posean nacionalidad chilena o
-extranjera con permanencia
-definitiva en Chile. En caso que el
-becario contraiga matrimonio con
-posterioridad a la adjudicación de
-la beca, éste deberá informar sobre
-dicha situación a la entidad
-ejecutora con el objeto de evaluar
-si se dan las condiciones exigidas
-en este numeral para percibir el
-beneficio.
+sólo se hará efectivo por cónyuges o
+convivientes civiles que posean
+nacionalidad chilena o extranjera con
+permanencia definitiva en Chile. En
+caso de que el becario contraiga
+matrimonio o celebre un acuerdo de
+unión civil con posterioridad a la
+adjudicación de la beca, éste deberá
+informar sobre dicha situación a la
+entidad ejecutora con el objeto de
+evaluar si se dan las condiciones
+exigidas en este numeral para
+percibir el beneficio.
 vi. Asignación de manutención
 mensual por cada hijo menor de 18
 años, establecida en el artículo 18,
@@ -86,8 +90,9 @@ becario por un monto máximo de US
 $800 (ochocientos dólares
 americanos), en la cual podrá
 incluir como cargas a los hijos y
-cónyuge que convivan con éste en el
-país de destino.
+cónyuge o conviviente civil que
+convivan con éste en el país de
+destino.
 viii.Asignación única de regreso por un
 valor de hasta US $500 (quinientos
 dólares americanos).
@@ -111,10 +116,11 @@ beneficiario inicie su programa de
 estudio, y un pasaje de retorno a
 Chile, en clase económica al término
 del programa de estudio, tanto para
-el becario, como para su cónyuge e
-hijos, cuando corresponda y de
-acuerdo a las disposiciones legales
-sobre migración de cada país de
+el becario, como para su cónyuge o
+conviviente civil e hijos, cuando
+corresponda y de acuerdo a las
+disposiciones legales sobre
+migración de cada país de
 destino.
 ii. Una suma equivalente al costo total de
 arancel y matrícula del programa de
@@ -144,29 +150,34 @@ reglamento.
 v. Asignación anual para compra de libros
 y/o materiales de US $300
 (trescientos dólares americanos).
-vi. Asignación de manutención mensual por
-el cónyuge, establecida en el
-artículo 18, por el tiempo que el
-becario declare su compañía. En caso
-que ambos cónyuges ostenten la
-calidad de becarios, se perderá este
-beneficio. Con todo, el cónyuge
-deberá residir junto al becario por
-un período no inferior al 50% de la
-estadía completa del becario
-financiada a través de la BECA
-CHILE. Este beneficio sólo se hará
-efectivo para cónyuges que posean
+vi. Asignación de manutención mensual
+por el cónyuge o conviviente civil,
+establecida en el artículo 18, por
+el tiempo que el becario declare
+su compañía. En caso que ambos
+cónyuges o convivientes civiles
+ostenten la calidad de becarios,
+se perderá este beneficio. Con
+todo, el cónyuge o conviviente
+civil deberá residir junto al
+becario por un período no inferior
+al 50% de la estadía completa
+del becario financiada a través de
+la Beca Chile. Este beneficio sólo
+se hará efectivo por cónyuges o
+convivientes civiles que posean
 nacionalidad chilena o extranjera
-con permanencia definitiva en Chile.
-En caso que el becario contraiga
-matrimonio con posterioridad a la
-adjudicación de la beca, éste deberá
-informar sobre dicha situación a la
-entidad ejecutora con el objeto de
-evaluar si se dan las condiciones
-exigidas en este numeral para
-percibir el beneficio.
+con permanencia definitiva en
+Chile. En caso de que el becario
+contraiga matrimonio o celebre un
+acuerdo de unión civil con
+posterioridad a la adjudicación
+de la beca, éste deberá informar
+sobre dicha situación a la entidad
+ejecutora con el objeto de evaluar
+si se dan las condiciones exigidas
+en este numeral para percibir el
+beneficio.
 vii. Asignación de manutención mensual por
 cada hijo menor de 18 años,
 establecida en el artículo 18, por
@@ -192,8 +203,9 @@ becario por un monto máximo de US
 $800 (ochocientos dólares
 americanos), en la cual podrá
 incluir como cargas a los hijos y/o
-cónyuge que residan con el becario
-en el país de destino.
+cónyuge o conviviente civil que
+residan con el becario en el país
+de destino.
 ix. Asignación única de regreso por un
 valor de hasta US $500 (quinientos
 dólares americanos).
@@ -214,8 +226,8 @@ acuerdo a los convenios o acuerdos
 internacionales celebrados.
 xii. Suma equivalente al costo de la
 obtención de los visados para el
-becario, su cónyuge e hijos, de
-corresponder
+becario, su cónyuge o conviviente
+civil e hijos, de corresponder
 3) Pasantías Doctorales:
 i. Un pasaje de ida, en clase económica,
 desde el aeropuerto más cercano a la
@@ -297,6 +309,6 @@ americanos).
 vi. Suma equivalente al costo de la
 obtención de los visados para
 el becario.
-Sin perjuicio de lo establecido anteriormente, el pasaje de ida y retorno para cónyuge e hijos, la asignación de manutención por el cónyuge e hijos y la extensión de la asignación de manutención mensual para becarias con permiso de pre y post natal serán otorgados solamente a aquellos becarios cuya duración de la beca sea igual o superior a los 12 meses y en caso que el cónyuge e hijos residan junto al becario por un período no inferior al 50% de la estadía completa del mismo financiada a través de la BECA CHILE.
+Sin perjuicio de lo establecido anteriormente, el pasaje de ida y retorno para cónyuge o conviviente civil e hijos, la asignación de manutención por el cónyuge o conviviente civil e hijos y la extensión de la asignación de manutención mensual para becarias con permiso de pre y post natal serán otorgados solamente a aquellos becarios cuya duración de la beca sea igual o superior a los 12 meses y en caso que el cónyuge o conviviente civil e hijos residan junto al becario por un período no inferior al 50% de la estadía completa del mismo financiada a través de la BECA CHILE.
 Los montos equivalentes a los beneficios entregados podrán ser pagados directamente al becario o a las instituciones educacionales extranjeras, de acuerdo a los convenios celebrados con estas últimas. Del monto de los beneficios se rebajarán todos aquellos similares que otorgue la institución de educación extranjera o le concedan convenios internacionales suscritos por Chile.
 Para todas las becas señaladas en el presente artículo, los pasajes de regreso que se señalan se harán efectivos una vez que el beneficiario haya finalizado su programa de estudios, sea por término total, anticipado o, fracaso del mismo.
