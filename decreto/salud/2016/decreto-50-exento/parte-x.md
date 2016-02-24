@@ -1,0 +1,2 @@
+1º Déjase sin efecto el decreto exento Nº 567, del 23 de diciembre de 2015, de la Ministra de Salud , que modifica el orden de subrogancia del cargo de Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, y
+2º Reestablézcase a contar del 15 de febrero de 2016 el orden de subrogancia establecido en el artículo 6º del decreto supremo Nº 78, de 1980, del Ministerio de Salud , que aprobó el Reglamento de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
