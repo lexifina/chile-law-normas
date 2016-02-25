@@ -1,0 +1,1 @@
+Acéptese a contar del día 2 de diciembre de 2015, la renuncia voluntaria de don Patricio Fernando Iglesias Tirapegui, cédula nacional de identidad Nº7.414.969-3, al cargo de Suplente del Presidente de la Comisión Ergonómica Nacional.
