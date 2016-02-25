@@ -1,0 +1,1 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Mahmud Aleuy Peña y Lillo, Ministro del Interior y Seguridad Pública (S).- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.
