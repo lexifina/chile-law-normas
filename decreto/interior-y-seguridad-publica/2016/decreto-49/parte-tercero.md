@@ -1,0 +1,2 @@
+Artículo tercero: El transporte terrestre necesario para el traslado de los recursos materiales a que se refieren los artículos anteriores, será proporcionado por un proveedor de la plataforma de Chilecompra, de acuerdo a las normas de la ley Nº 19.886 y su respectivo reglamento.
+El costo del transporte terrestre asciende a $20.230.000, IVA incluido, los que serán cancelados en su totalidad por el Ministerio del Interior y Seguridad Pública.
