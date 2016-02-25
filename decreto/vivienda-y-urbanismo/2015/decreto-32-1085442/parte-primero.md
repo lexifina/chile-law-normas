@@ -1,12 +1,10 @@
-Artículo Primero.- Modifícase el DS Nº 52 (V. y U.), de 2013 , en la siguiente forma:
+Artículo Primero.- Modifícase el DS Nº 52 (V. y U.), de 2013, en la siguiente forma:
 1. Modifícase el artículo 1º en el siguiente sentido:
 1.1 Insértase los siguientes numerales 1.3 y 1.4:
 "1.3 Beneficiado o beneficiario: Es el postulante que resultó seleccionado para la asignación del subsidio de arriendo.
 1.4 Contrato activo: Es aquel contrato de arrendamiento celebrado en conformidad al presente reglamento, que ha sido aprobado por el Servicio de Vivienda y Urbanización respectivo y en virtud del cual se ha realizado el primer copago por el beneficiario.".
 1.2 El actual numeral "1.3" pasa a ser "1.7"
-1.3 Los actuales numerales "1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13,
-1.14, 1.15y 1.16" pasan a ser " 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13,
-1.14, 1.15, 1.16, 1.17 y 1.18.".
+1.3 Los actuales numerales "1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15 y 1.16", pasan a ser "1.5, 1.6, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15, 1.16, 1.17 y 1.18.", respectivamente.".
 2. Sustitúyese el artículo 2º por el siguiente:
 "Artículo 2º.- Del subsidio de arriendo: El programa del subsidio de arriendo regulado por el presente reglamento está destinado a dar una solución habitacional transitoria, a familias pertenecientes hasta el tercer quintil de vulnerabilidad o su equivalente de acuerdo al Instrumento de Caracterización Socioeconómica vigente, pero capaces de realizar desembolsos mensuales destinados a pagar una renta de arrendamiento.
 Mediante resoluciones fundadas del Ministro de Vivienda y Urbanismo, se podrán señalar todas aquellas operaciones o actos que incidan en la aplicación práctica de este reglamento. Adicionalmente, mediante circulares del Subsecretario de Vivienda y Urbanismo, podrán impartirse instrucciones a los Servicios de Vivienda y Urbanización, en adelante también Serviu, para la aplicación y/o aclaración de las disposiciones del presente reglamento.".
@@ -32,7 +30,7 @@ b. El puntaje requerido para postular, de acuerdo a la información de vulnerabi
 "d. Contar con el número suficiente de dormitorios de manera de evitar hacinamiento. Para ello, en los casos en que se trate de Núcleo Familiar beneficiado, se verificará que el cuociente entre el número de personas que componen el Núcleo Familiar beneficiado y la cantidad de dormitorios de la vivienda no sea superior a 3.
 e. No ser aquella que habitaba, en calidad de allegado, el Núcleo Familiar beneficiado o el beneficiario en su caso, por el presente subsidio. La condición de allegado y el domicilio al momento de postular se verificará con el Instrumento de Caracterización Socioeconómica.".
 7. Suprímese en el inciso segundo del artículo 11 la frase "a más tardar 10 días hábiles antes del inicio del período de postulación,".
-8. Elimínase el inciso segundo del artículo 15 .
+8. Elimínase el inciso segundo del artículo 15.
 9. Modifícase el artículo 16 en el siguiente sentido:
 9.1. En su letra a. suprímanse la frase "y no tener más de 30 años en el año calendario del llamado respectivo", la expresión "Nacional" y la frase "y su fotocopia".
 9.2. Reemplázase su letra b. por la siguiente:
@@ -45,14 +43,14 @@ e. No ser aquella que habitaba, en calidad de allegado, el Núcleo Familiar bene
 10. Sustitúyese el inciso 2º del artículo 18 por el siguiente:
 "La certificación que acredite el ahorro mínimo, expresado en U.F., deberá ser extendida en formato proporcionado por el Serviu y su antigüedad no excederá de 30 días contados hacia atrás desde la fecha de su postulación.".
 11. En el artículo 19 reemplázase la expresión "Minvu" por "Serviu".
-12. Modifícase el artículo 21 , en el siguiente sentido:
+12. Modifícase el artículo 21, en el siguiente sentido:
 12.1. En su letra b. reemplázase la expresión "Minvu" por "Serviu" e incorpórese a continuación de la frase "a nombre del postulante o" la frase ", cuando corresponda,".
 12.2. Sustitúyese la letra e., por la siguiente:
 "e. Los titulares del beneficio del presente programa o su cónyuge. En el caso del conviviente y de otros integrantes de un Núcleo Familiar beneficiado por el subsidio de arriendo, que tenían 18 años o más al momento de la postulación, no podrán postular durante tres años, contados desde la fecha en que el Núcleo Familiar egresó del programa.".
 12.3. Insértase a continuación de la letra g., las siguientes letras h. e i.:
 "h. Las que hayan sido incorporadas en otro núcleo que haya resultado beneficiado en un proceso de selección anterior o mediante asignación directa, hasta por tres años contados desde la fecha de la resolución que apruebe la correspondiente nómina de seleccionados, salvo que el respectivo titular hubiere renunciado al subsidio antes del comienzo de su aplicación. Respecto de aquellos que hayan sido invocados en una declaración de núcleo siendo menores de edad, la presente limitación aplicará sólo hasta que cumplan su mayoría de edad. Para estos efectos, los integrantes del núcleo que hayan sido declarados serán registrados en los sistemas informáticos que al efecto disponga el Minvu.
 i. Las que no cuenten con un Núcleo Familiar. Se exceptúan los adultos mayores de 60 años de edad, considerando para estos efectos a las personas que cumplan esa edad durante el año calendario del ingreso de los antecedentes para la postulación.".
-13. Insértase los siguientes inciso cuarto y quinto en el artículo 22 :
+13. Insértase los siguientes inciso cuarto y quinto en el artículo 22:
 "Asimismo, tampoco se aplicará el impedimento establecido en el artículo 21 letra f. respecto de los adultos mayores que no cuenten con Núcleo Familiar, quienes podrán realizar su postulación a partir de los últimos 6 meses de vigencia de su subsidio.
 No regirá lo dispuesto en el artículo 21 letra g., respecto al impedimento de encontrarse postulando a cualquier otro programa habitacional, en el caso de los que se encuentren postulando al Programa del Sistema Integrado de Subsidio Habitacional, regulado por el DS Nº 1 (V. y U.), de 2011.".
 14. Modifícase el Artículo 25 en el siguiente sentido:
@@ -71,20 +69,19 @@ No regirá lo dispuesto en el artículo 21 letra g., respecto al impedimento de 
 "b. Si transcurrieren 8 años, contados desde la fecha de publicación de la nómina de seleccionados.
 c. Si han transcurrido 24 meses desde la fecha de publicación de la nómina de seleccionados y no se ha dado curso al primer pago del subsidio.
 d. Si han transcurrido 12 meses desde la fecha en que el beneficiario dio aviso al Serviu del término de un contrato de arrendamiento, sin que se haya reiniciado el pago del subsidio ni otorgado prórroga de su vigencia, según lo establece el artículo 33.".
-18. Reemplázase el artículo 33 , por el siguiente:
+18. Reemplázase el artículo 33, por el siguiente:
 "Artículo 33.- Prórroga de vigencia del subsidio: El Director del Serviu, mediante resoluciones fundadas, podrá otorgar prórroga de vigencia del subsidio de arriendo, siempre que no exceda el plazo a que se refiere la letra b. del artículo precedente, en alguno de los siguientes casos:
 a. Si han transcurrido 12 meses contados desde la fecha en que el beneficiario dio aviso del término de un contrato de arrendamiento y no ha presentado al Serviu uno nuevo para su aprobación. Esta solicitud deberá realizarse dentro de los 30 días anteriores al vencimiento del plazo antes señalado.
 b. Si se encuentra en trámite la designación de un sustituto por fallecimiento del titular del beneficio.".
 19. Modifícase el párrafo 8º del capítulo II en el siguiente sentido:
 19.1. Reemplázase el título de su párrafo 8º, por el siguiente:
 "Párrafo 8º: De la visita, fiscalización e infracciones"
-19.2. Sustitúyese el artículo 34 , por el siguiente:
+19.2. Sustitúyese el artículo 34, por el siguiente:
 "Artículo 34.- De la visita del Serviu: El Serviu visitará la vivienda arrendada, en el plazo de 60 días corridos, contados desde la fecha en que, se haya efectuado el primer copago por el beneficiario registrado en el sistema informático que provea el Minvu, de acuerdo a lo establecido en el Capítulo 1V del presente reglamento.
 La visita tendrá por objeto verificar el cumplimiento de las condiciones de la vivienda definidas en este reglamento, por consiguiente, el Serviu deberá constatar, a lo menos, la dirección de la vivienda arrendada, el número de integrantes del núcleo familiar beneficiado, en su caso, residentes en la vivienda arrendada, la cantidad de recintos utilizados exclusivamente como dormitorio, el número de baños y de otros recintos existentes y el tipo vivienda.
 En caso que se detecte incumplimiento de los requisitos de la vivienda conforme a lo establecido en el presente reglamento, se aplicará lo dispuesto en el artículo 36.".
 20. Modifícase el Artículo 37 en el siguiente sentido:
-20.1. En la letra b. insértese después de la locución
-"No" la frase "encontrarse beneficiado ni".
+20.1. En la letra b. insértese después de la locución "No" la frase "encontrarse beneficiado ni".
 20.2. Elimínase en su letra c. la frase "que sean mayores de 18 años".
 21. Modifícase el Artículo 38 de la siguiente forma:
 21.1. Reemplázase su inciso segundo por el siguiente:
@@ -99,7 +96,7 @@ En caso que se detecte incumplimiento de los requisitos de la vivienda conforme 
 24. En el inciso primero del artículo 45 elimínase la frase "el Minvu o".
 25. Modifícase el Capítulo IV en el siguiente sentido:
 25.1. Reemplázase el encabezado del párrafo por el siguiente:
-" Párrafo 1 º: Del pago del subsidio"
+"Párrafo 1º: Del pago del subsidio"
 25.2. En el inciso primero de su artículo 50 sustitúyese la frase "En caso de incumplimiento del arrendatario de efectuar el copago de renta" por la siguiente "En caso de incumplimiento del beneficiario de efectuar el copago de la renta", y la oración "de lo dispuesto en la letra d. del artículo 44" por "de la autorización a que se refiere el artículo 38".
 25.3. Insértese el siguiente inciso segundo al artículo 50, pasando el actual a ser inciso tercero:
 "Sin embargo, si dentro de los 3 meses siguientes a la suspensión, el beneficiario justifica el cumplimiento de los copagos pendientes, el Serviu reanudará el aporte que fue suspendido por el incumplimiento del beneficiario.".
