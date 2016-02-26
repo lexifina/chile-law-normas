@@ -1,0 +1,11 @@
+APRUEBA BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS PARA LA LICITACIÓN DE PROYECTOS PARA EL CONCURSO DE PROYECTOS DE REINSERCIÓN ESCOLAR
+Núm. 1.025 exenta.- Santiago, 23 de febrero de 2016.
+Considerando:
+Que, la ley Nº20.882 de Presupuestos del Sector Público para el año 2016, en su Partida 09, Capítulo 01, Programa 03, Subtítulo 24, Ítem 03, Asignación 902, Glosa 07, consigna recursos financieros para la asignación denominada "Educación de Adultos y Reinserción Escolar".
+Que, la Glosa 07, citada precedentemente, incluye recursos para apoyar iniciativas orientadas a la retención escolar de niños, niñas y jóvenes de la población escolar y financiar propuestas pedagógicas que presenten instituciones de carácter educacional, que tengan por finalidad la reinserción educativa de la población escolar que no asiste al sistema educacional, los que se ejecutarán de acuerdo decreto Nº32, del Ministerio de Educación, de 2011 y sus modificaciones.
+Que, el inciso final del artículo 1º del decreto Nº32, de Educación, de 2011 , que reglamenta la asignación de apoyo a la reinserción escolar, establece que los recursos financieros previstos para el apoyo a la reinserción escolar tienen el carácter de fondos concursables destinados al financiamiento de proyectos de sostenedores e instituciones y se asignarán conforme a las bases de los concursos dictadas por el Ministerio de Educación.
+Que, el Jefe de la División de Educación General, a través de ordinario Nº24, de 14 de enero de 2016, ha solicitado la aprobación de las Bases Administrativas, Bases Técnicas y Anexos, para el Concurso de Proyectos de Reinserción Escolar, año 2016, orientadas a la población infanto-juvenil en situación de exclusión y vulnerabilidad social, en todo el territorio nacional.
+Que, en virtud de lo anterior, es necesario proceder a dictar el acto administrativo que apruebe las Bases del Concurso precedentemente mencionado.
+Visto:
+Lo dispuesto en la ley Nº18.956, que Reestructura el Ministerio de Educación y sus modificaciones; en la ley Nº20.882, de Presupuestos de Sector Público para el año 2016; en el decreto supremo Nº32, de 2011, del Ministerio de Educación y sus modificaciones; en el ordinario Nº24, de 14 de enero de 2016, del Jefe de la División de Educación General, y en la resolución Nº1.600, de la Contraloría General de la República, de 2008
+Resuelvo:
