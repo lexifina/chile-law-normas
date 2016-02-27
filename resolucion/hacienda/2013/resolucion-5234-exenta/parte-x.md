@@ -6,7 +6,7 @@ II.- Establécese el siguiente "Procedimiento de Control de Destinaciones Aduane
 1.3 Las mediciones de combustibles, tanto iniciales como finales, deberán ser efectuadas por certificadoras externas, debidamente acreditadas ante el Servicio de Aduanas. Asimismo, estas empresas deberán comunicar a la respectiva Aduana, la nómina de las personas responsables de las mediciones en los terminales, cualquier cambio deberá ser informado a la aduana de control.
 Las empresas certificadoras (Surveyor) serán responsables de los datos contenidos en el Informe de Medición u Hoja de Medida entregados a la Aduana y a los importadores, por cuanto este Informe servirá como documento de base. Asimismo, estas mismas empresas responderán por sus eventuales infracciones reglamentarias o bien por infracciones constitutivas de delito.
 Tanto las empresas certificadoras, terminales e importadores podrán ser fiscalizadas, de conformidad a lo dispuesto en el artículo 22 de la Ley Orgánica del Servicio de Aduanas DFL Nº 329/1979.
-1.4 Las empresas importadoras de combustibles sujetas a medición en la descarga o bien en su depósito en estanques, deberán mantener a disposición de las Unidades de Fiscalización, por el plazo que establece la Ordenanza de Aduanas, a contar de la fecha de la importación, todos los antecedentes y documentación asociada a la importación, comercialización y de carácter contable del producto, que permita efectuar seguimientos de trazabilidad en toda la cadena logística.
+1.4 Los despachadores de aduanas intervinientes en estas operaciones de importación de combustibles, sujetas a medición en la descarga o bien en su depósito en estanques, deberán mantener a disposición de las Unidades de Fiscalización, la carpeta del despacho por el plazo establecido en el número 3 del artículo 201 de la Ordenanza de Aduanas. Además, en caso de requerimientos de una fiscalización a posteriori, la empresa importadora deberá conservar los documentos asociados al ingreso y despacho de las mercancías, desde los recintos de depósito. Además deberá mantener los registros contables, conforme al plazo establecido por el Servicio de Impuestos Internos.
 2. ALMACENAMIENTO Y MEDICIÓN DE ESTANQUES:
 2.1 Las empresas certificadoras (Surveyor), debidamente habilitadas por la Aduana, que efectúen mediciones de gráneles líquidos almacenados, tanto en los estanques calibrados de almacenamiento particular, como de los almacenistas ubicados dentro y/o fuera de la zona primaria, deberán someterse a los siguientes procedimientos de medición.
 2.1.1 Medición Inicial es la que debe realizarse
@@ -170,7 +170,7 @@ a) Que el exceso sea de hasta 5% de lo amparado en
 el respectivo Conocimiento de Embarque. En esta
 contingencia, el despachador que interviene
 deberá tramitar ante la respectiva Aduana, una
-SMDA manual que permita modificar la DIN,
+SMDA que permita modificar la DIN,
 conforme a lo dispuesto en el Manual de Pago. La
 diferencia de derechos e impuestos deberá pagarse
 mediante un Aviso de Recibo emitido por el
@@ -189,6 +189,19 @@ obstante, la Aduana formulará denuncia por
 infracción al artículo 174 de la Ordenanza de
 Aduanas, sobre el total excedido, por haberse
 sobrepasado el margen de tolerancia.
+c) No obstante lo anterior, cuando se trate de
+combustibles líquidos a granel, se podrá
+invocar el régimen preferencial aun cuando
+exista una diferencia entre la cantidad
+certificada como originaria y la cantidad
+resultante recepcionada según la Hoja de
+Medida. Para estos efectos se podrá acceder
+a la preferencia arancelaria hasta un 0,4%
+sobre el monto total consignado en el
+respectivo certificado de origen. El resto
+del exceso se deberá importar bajo régimen
+general.
+De igual forma, se deberá proceder para !a hulla bituminosa y ácido sulfúrico concentrado, presentados a gráneles sólidos, pero con una tolerancia del 0,3% sobre el monto total consignado en el respectivo certificado de origen, el resto del exceso se deberá importar bajo régimen general.
 8.1.3 La SMDA a que se alude en las letras a) y b),
 deberá presentarse dentro del plazo de tres
 días hábiles contados de la fecha de medición
@@ -199,26 +212,27 @@ entrega del resultado del análisis.
 A partir de la puesta en aplicación del nuevo sistema de control de los regímenes suspensivos, se contempla la exigencia de validar la declaración de ingreso tramitada, respecto de la declaración del régimen suspensivo, en cuanto a la cantidad de mercancías y su respectivo valor, por lo tanto en caso de producirse diferencias, se debe tramitar previamente una SMDA, que permita ajustar estos valores, de acuerdo al procedimiento establecido en el Manual de Pago.
 Estas diferencias, entre la DAPI y la DIN, generalmente se deben a variaciones en la cantidad de mercancías recepcionadas o bien por existencias de valores provisorios en los documentos de destinación aduanera.
 8.2.1 Tratándose de gráneles líquidos, los
-despachadores de Aduana deberán corregir los
-valores de los DAPI conforme al resultado de la
-medición final de las Hojas de Medida o
-Papeleta de Recepción, según corresponda, ya
-sea que éstas contemplen mercancías en exceso o
-en defecto, de manera que estas destinaciones
-aduaneras de régimen suspensivo amparen la
-cantidad de mercancías que efectivamente fueron
-recibidas. Esta modificación se deberá efectuar
-con la debida antelación a la tramitación de la
-declaración que abona o cancela el DAPI,
-mediante la presentación manual de una SMDA en
-que se deberá considerar como documento de
-base, la respectiva Hoja de Medida Final o
-Papeleta de Recepción y el Conocimiento de
-Embarque, los que se deberán acompañar a esta
-Solicitud de modificación. Estas SMDA no
-estarán sujetas a denuncia por infracción
-reglamentaria en la medida que las diferencias
-en la cantidad de mercancías no sobrepasen la
+despachadores de aduana deberán
+corregir los valores del DAPI, conforme
+al resultado de la medición de las Hojas de
+Medida o Papeleta de Recepción, según
+corresponda, ya sea que éstas contemplen
+mercancías en exceso o en defecto, de manera
+que esta destinación aduanera de régimen
+suspensivo ampare la cantidad de mercancía
+que efectivamente fueron recibidas. Esta
+modificación se deberá efectuar con la debida
+antelación a la tramitación de la declaración
+que cancela el DAPI, mediante la tramitación
+electrónica de una SMDA. Para estos efectos
+el despachador deberá contar como documento
+de base en la carpeta de despacho, para
+futuras fiscalizaciones, la Hoja de Medida
+Final o Papeleta de Recepción, además del
+Conocimiento de Embarque. Esta SMDA no estará
+sujeta a denuncia por infracción reglamentaria
+en la medida que las diferencias en la
+cantidad de mercancías no sobrepase la
 tolerancia del 5%.
 8.2.2 Respecto a las operaciones con valores
 provisorios contemplados en la letra c) del
@@ -257,6 +271,17 @@ descritos anteriormente, en lo pertinente.
 8.3.2 El Almacenista deberá hacer un detalle de
 mermas y/o de excesos a fin de prorratearlos
 entre los consignatarios.
+No obstante lo anterior, tratándose de
+combustibles descargados desde una misma
+nave para varios consignatarios, el
+Almacenista no considerará para efectos
+del prorrateo de mermas y/o excesos a las
+mercancías consignadas a las FF.AA.,
+Carabineros de Chile y Policía de
+Investigaciones, es decir, entregará el
+total del volumen, consignado en el
+respectivo conocimiento de embarque, a
+dichos consignatarios.
 8.3.3 Este tipo de almacenamiento es usado por
 importadores de aceites comestibles para
 refinar, particularmente. El retiro de la
