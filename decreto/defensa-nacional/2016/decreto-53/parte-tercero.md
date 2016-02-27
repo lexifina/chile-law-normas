@@ -1,0 +1,1 @@
+Artículo tercero. Autorízase al Director General de Aeronáutica Civil para encasillar a los funcionarios que ocupan cargos en la Planta de Profesionales de Controlador de Tránsito Aéreo grado 10, en el cargo de Controladores de Tránsito Aéreo grado 9.
