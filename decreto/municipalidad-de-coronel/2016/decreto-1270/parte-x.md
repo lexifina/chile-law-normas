@@ -1,0 +1,7 @@
+1. Promúlgase la Enmienda Nº 1 al Plan Regulador Comunal de Coronel elaborada por la Municipalidad de Coronel y aprobada por acuerdo del Concejo Municipal de Coronel en Sesión Ordinaria Nº 168 de fecha 17 de febrero de 2016, en virtud de lo dispuesto en el artículo 45 de la Ley General de Urbanismo y Construcciones y los artículos 2.1.11 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones, cuya Ordenanza es la siguiente:
+ORDENANZA ENMIENDA Nº 1 AL PLAN REGULADOR COMUNAL DE CORONEL
+Artículo único: Enmiéndese el Plan Regulador Comunal de Coronel, aprobado por decreto alcaldicio Nº 2.465/13 de fecha 27 de marzo de 2013 y publicado en el Diario Oficial con fecha 22 de abril de 2013, en el siguiente sentido:
+. Agréguese en el artículo 4.1 de la Ordenanza del Plan Regulador Comunal de Coronel, al final del cuadro de Normas de Subdivisión y Edificación correspondiente a la zona ZU-8, el siguiente cuadro:
+2. Publíquese el presente decreto alcaldicio que incluye la Ordenanza respectiva, en el Diario Oficial y en el sitio web del Municipio www.coronel.cl
+3. Archívese los originales de la Enmienda Nº 1 al Plan Regulador Comunal de Coronel, con todos sus antecedentes, en el Municipio, y en el Conservador de Bienes Raíces.
+4. Remítase una copia del presente decreto alcaldicio con su Ordenanza respectiva a la Secretaria Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío.
