@@ -1,6 +1,6 @@
 # Decreto 162 de 2005, Ministerio de Defensa Nacional: FIJA PLANTA DE PERSONAL DE LA DIRECCION GENERAL DE AERONAUTICA CIVIL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=248813&idVersion=2009-06-30>
-- Date: 2009-06-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de junio de 2009 (2009-06-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=248813&idVersion=2016-02-27>
+- Date: 2016-02-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de febrero de 2016 (2016-02-27))
 - Text layer: html
 - Units: 10
