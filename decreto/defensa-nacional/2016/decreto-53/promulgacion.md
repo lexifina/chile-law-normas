@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Paulina Vodanovic Rojas, Subsecretaria para las Fuerzas Armadas.
