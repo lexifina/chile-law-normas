@@ -1,6 +1,6 @@
 # Decreto 2465 de 2013, Municipalidad de Coronel: APRUEBA ORDENANZA DEL PLAN REGULADOR COMUNAL DE CORONEL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1050320&idVersion=2013-04-22>
-- Date: 2013-04-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de abril de 2013 (2013-04-22); publicada en el Diario Oficial el 22 de abril de 2013, promulgada el 27 de marzo de 2013)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1050320&idVersion=2016-02-27>
+- Date: 2016-02-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de febrero de 2016 (2016-02-27))
 - Text layer: html
 - Units: 17
