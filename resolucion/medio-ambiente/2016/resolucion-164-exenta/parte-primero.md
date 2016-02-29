@@ -1,0 +1,1 @@
+Artículo Primero. Destinatarios. Se aplicará la presente instrucción a los titulares de las fuentes emisoras, existentes y nuevas, afectas al cumplimiento de las disposiciones contenidas en el Capítulo IV del Plan de Descontaminación Atmosférica para el Valle Central de la Región del L.G.B. O'Higgins.

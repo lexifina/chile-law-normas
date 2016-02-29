@@ -1,0 +1,1 @@
+Primero: Apruébanse las siguientes instrucciones de carácter general sobre la forma y modo de presentación de los reportes de emisión de las fuentes fijas reguladas por el Plan de Descontaminación Atmosférica del Valle Central de la Región del Libertador General Bernardo O'Higgins:
