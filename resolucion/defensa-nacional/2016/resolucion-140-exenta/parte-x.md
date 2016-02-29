@@ -1,0 +1,5 @@
+1. Fíjase, a contar de la fecha del presente acto, los siguientes valores por los costos de reproducción relacionados con las solicitudes de acceso a la información que sean presentados en virtud de la ley Nº20.285 .
+.
+2. Déjase sin efecto la resolución exenta Nº3.350, de 13 de agosto de 2009, de esta Caja de Previsión, que fijó valores por los costos de reproducción para el periodo inmediatamente anterior al presente acto administrativo.
+3. Un ejemplar de la presente resolución deberá ser dispuesto para su consulta por parte de los requirentes en cada una de las dependencias da la Caja de Previsión de la Defensa Nacional y publicarse en la página web www.capredena.cl en el banner Gobierno Transparente.
+4. Déjese constancia que de conformidad con lo dispuesto en el artículo 18º, de la ley Nº20.285, y 13º, de su Reglamento, la obligación de la Caja de Previsión de la Defensa Nacional de entregar la información requerida por el medio solicitado se suspende en tanto el interesado no pague los valores precedentemente consignados en esta resolución.
