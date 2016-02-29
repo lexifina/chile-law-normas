@@ -1,0 +1,3 @@
+Artículo Segundo. Forma y modo de presentación de la información para fuentes fijas. Los titulares de calderas, secadores que procesan granos y semillas, fundiciones de hierro y acero, y panaderías, deberán remitir la información de sus emisiones a través de Ventanilla Única de RETC, mediante el módulo Sistema de Cumplimiento de Planes de Prevención y/o Descontaminación Ambiental, de acuerdo a lo establecido en la siguiente tabla:
+.
+Independiente del tipo de fuente, la siguiente medición deberá realizarse antes de que se cumpla el plazo de doce meses contados desde la medición anterior, esto es, no podrán transcurrir más de doce meses sin realizar al menos una medición.
