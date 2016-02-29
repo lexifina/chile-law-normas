@@ -1,0 +1,1 @@
+Artículo segundo: El Ministerio de Energía será el encargado de liderar la implementación de la Política Nacional de Energía, realizar su seguimiento y realizar un informe anual de sus avances al Consejo de la Sociedad Civil del Ministerio de Energía.
