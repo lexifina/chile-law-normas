@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la Política Nacional de Energía contenida en el documento denominado "Energía 2050: Política Energética de Chile", de fecha 30 de diciembre de 2015, adjunto al presente decreto y que se entiende formar parte de él. El texto íntegro de la Política se encuentra a disposición de la ciudadanía en el sitio web institucional del Ministerio de Energía.
