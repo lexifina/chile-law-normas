@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 29 de mayo de 2015.- MICHELLE BACHELET JERIA, Presidenta de la República.- Nicolás Eyzaguirre Guzmán, Ministro de Educación.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Jorge Insunza Gregorio De Las Heras, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente, Valentina Quiroga Canahuate, Subsecretaría de Educación.

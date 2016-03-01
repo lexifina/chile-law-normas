@@ -1,0 +1,2 @@
+Artículo decimosexto.- Pagada la última cuota del crédito bancario garantizado, la Corporación dictará, a requerimiento del respectivo sostenedor, una resolución en que conste ello.
+Los inmuebles adquiridos según las disposiciones de este Párrafo quedarán afectos a fines educativos y no podrán ser destinados a otro fin. Cualquier estipulación contractual o estatutaria en contrario no producirá efecto alguno.
