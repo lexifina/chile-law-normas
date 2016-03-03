@@ -1,0 +1,1 @@
+1. Apruébase los siguientes Planes Operacionales de Trabajo (POT) presentados por productores de áreas reglamentadas en conformidad lo dispone la resolución 4.287 de fecha 10.06.2014 correspondientes a la temporada 2015-2016 de acuerdo a las comunas que se detallan a continuación:
