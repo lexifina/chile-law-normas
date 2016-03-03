@@ -1,6 +1,6 @@
 1.- Apruébase el siguiente Programa del Fondo Único de Prestaciones Familiares y Subsidios de Cesantía para el ejercicio del año 2015.
-2.- De acuerdo con el artículo 21 del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social , el Fondo Único de Prestaciones Familiares y Subsidios de Cesantía se financia exclusivamente con los aportes fiscales contemplados en la Ley de Presupuestos.
-3.- Los montos de las asignaciones familiar y maternal para el año 2015, serán los establecidos en el número 1.- del artículo 1º de la ley Nº18.987 , modificada por el artículo 2º de la ley Nº20.763, durante el primer semestre, y en el número 2.- del mismo artículo 1º durante el segundo semestre del año.
+2.- De acuerdo con el artículo 21 del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, el Fondo Único de Prestaciones Familiares y Subsidios de Cesantía se financia exclusivamente con los aportes fiscales contemplados en la Ley de Presupuestos.
+3.- Los montos de las asignaciones familiar y maternal para el año 2015, serán los establecidos en el número 1.- del artículo 1º de la ley Nº18.987, modificada por el artículo 2º de la ley Nº20.763, durante el primer semestre, y en el número 2.- del mismo artículo 1º durante el segundo semestre del año.
 4.- Los recursos para gastos de administración para el año 2015, serán los siguientes para las instituciones que se indican:
 (miles de pesos)
 - Instituto de Previsión Social 120
