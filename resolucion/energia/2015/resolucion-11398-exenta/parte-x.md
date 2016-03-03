@@ -1,0 +1,4 @@
+1º Apruébese el Protocolo de Análisis y/o Ensayos que se indica en la siguiente Tabla:
+2º El texto íntegro del protocolo individualizado en la presente resolución, se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl
+3º Respecto de las autorizaciones, los Organismos de Certificación y Laboratorios de Ensayos que no se encuentren autorizados, para las normas señaladas en el resuelvo 1º podrán solicitar una autorización provisoria de acuerdo a lo indicado en la resolución exenta Nº 7.206, de fecha 20.02.2015.
+4º Los fabricantes nacionales e importadores de los productos eléctricos señalados en la Tabla del resuelvo 1º de la presente resolución, previo a su comercialización en el país, deberán contar con los respectivos certificados de aprobación de seguridad, a partir del 02.01.2017, según el protocolo indicado en dicha Tabla.
