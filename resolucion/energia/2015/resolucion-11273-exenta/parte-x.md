@@ -1,0 +1,3 @@
+1º Apruébase el protocolo de análisis y/o ensayos de seguridad que a continuación se indican, para la certificación del producto eléctrico que se señala en la Tabla siguiente:
+2º El texto íntegro del protocolo individualizado en el Resuelvo 1º de la presente resolución, se encuentra en esta Superintendencia a disposición de los interesados y puede ser consultado en el sitio web www.sec.cl.
+3º Los fabricantes nacionales e importadores de los productos eléctricos señalados en la Tabla del Resuelvo 1º de la presente resolución; previo a su comercialización en el país, deberán contar con los respectivos certificados de aprobación de seguridad, a partir del 01.06.2017, según el protocolo indicado en dicha Tabla.
