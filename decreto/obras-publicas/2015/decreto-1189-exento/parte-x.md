@@ -1,0 +1,5 @@
+1º Déjase sin efecto, a contar de esta fecha el decreto exento MOP Nº 3.037, de 23 de noviembre de 2010 , que autorizó la circulación del vehículo automóvil marca Renault Samsung, modelo SMS 2.0 Aut, año 2007, placa patente TW-6863, en días sábados en la tarde, domingos y festivos y sin disco estatal distintivo.
+2º Autorízase, a contar de esta fecha la circulación en días sábados en la tarde, domingos y festivos, al vehículo asignado para uso del Fiscal del Ministerio de Obras Públicas que a continuación se individualiza:
+3º Establécese, que en cumplimiento de las labores inherentes al cargo de Fiscal del Ministerio de Obras Públicas, el vehículo indicado podrá circular sin la obligación de llevar pintado el disco estatal distintivo a que se refiere el artículo Nº 3 del decreto ley Nº 799 de 1974.
+4º Establécese, que el vehículo indicado contará con un distintivo especial, de acuerdo a lo señalado en el artículo Nº 4 del decreto ley Nº 799 de 1974.
+5º Establécese, que una copia del presente decreto se deberá portar en el vehículo a que se refiere el decreto, a fin de ser presentado a las autoridades cuando así lo requieran.
