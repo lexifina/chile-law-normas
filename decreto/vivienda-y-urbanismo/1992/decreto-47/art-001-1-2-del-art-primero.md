@@ -1,4 +1,5 @@
 Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza el significado que se expresa:
+"Accesibilidad universal": la condición que deben cumplir los entornos, procesos, bienes, productos y servicios, así como los objetos o instrumentos, herramientas y dispositivos, para ser comprensibles, utilizables y practicables por todas las personas, en condiciones de seguridad y comodidad, de la forma más autónoma y natural posible.
 "Acera": parte de una vía destinada principalmente para circulación de peatones, separada de la circulación de vehículos.
 "Alteración": cualquier supresión o adición que afecte a un elemento de la estructura o de las fachadas de un edificio y las obras de restauración, rehabilitación o remodelación de edificaciones.
 "Altura de edificación": la distancia vertical, expresada en metros, entre el suelo natural y un plano paralelo superior al mismo.
@@ -51,6 +52,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densificación": DEROGADO.
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
+"Diseño universal": la actividad por la que se conciben o proyectan, desde el origen, entornos, procesos, bienes, productos, servicios, objetos, instrumentos, dispositivos o herramientas de forma que puedan ser utilizados por todas las personas o en su mayor extensión posible.
 "Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.".
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
@@ -86,6 +88,7 @@ a 100 personas.
 "Fachada": cualquiera de los paramentos exteriores de un edificio.".
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
+"Huella podotáctil": recorrido de pavimento con texturas en sobre relieve y contraste cromático respecto del pavimento circundante, destinada a guiar y/o alertar de los cambios de dirección o de nivel en una circulación peatonal.
 "Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
 "Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
@@ -131,7 +134,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Patrón Nacional de Información Territorial": ELIMINADO.
 "Patrón nacional para la representación de Instrumentos de Planificación Territorial": conjunto de parámetros para la representación de la información contenida en los planos que conforman los Instrumentos de Planificación Territorial, tanto en su versión impresa como digital.
 "Pendiente promedio de un terreno": porcentaje que señala la o las inclinaciones de un terreno con respecto al plano horizontal, calculado de acuerdo a un método geográfico o geométrico generalmente aceptado.
-"Persona con discapacidad": toda aquella persona que vea obstaculizada su movilidad o autonomía, su capacidad educativa, laboral o de integración social, como consecuencia de una o más deficiencias o limitaciones físicas, síquicas o sensoriales, congénitas o adquiridas, de carácter permanente o transitorio con independencia de la causa que las hubiera originado.
+"Persona con discapacidad": es aquella que, teniendo una o más deficiencias físicas, mentales, sea por causa psíquica o intelectual, o sensoriales, de carácter temporal o permanente, al interactuar con diversas barreras presentes en el entorno, ve impedida o restringida su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
 "Piso mecánico": el destinado a contener exclusivamente las instalaciones de un edificio, tales como ventilaciones, equipos de aire acondicionado, extractores, estanques y maquinaria de ascensores.
 "Piso subterráneo": planta o nivel de un edificio cuyos paramentos que la definen exteriormente se encuentran bajo la superficie del terreno circundante con el que están en contacto, correspondiente al suelo natural o al suelo resultante del proyecto, en caso que éste fuere más bajo que el suelo natural. Se considerará también como subterráneo aquel piso que emerge del terreno circundante en un porcentaje inferior al 50% de la superficie total de sus paramentos exteriores, aun cuando una o más de sus fachadas queden al descubierto parcial o totalmente.
 "Playa de mar": la extensión de tierra que las olas bañan y desocupan alternativamente hasta donde llegan en las más altas mareas.
@@ -165,8 +168,10 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Retranqueo": escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
 "Revisor de Proyecto de Cálculo Estructural": ingeniero civil o arquitecto, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que efectúa la revisión del proyecto de cálculo estructural. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de uno de dichos profesionales.
 "Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
+"Ruta accesible": parte de una vereda o de una circulación peatonal, de ancho continuo, apta para cualquier persona, con pavimento estable, sin elementos sueltos, de superficie homogénea, antideslizante en seco y en mojado, libre de obstáculos, gradas o cualquier barrera que dificulte el desplazamiento y percepción de su recorrido.
 "Saldo predial": sitio cuya superficie, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión predial mínima establecida en el Instrumento de Planificación Territorial respectivo.
 "Sector": DEROGADO.
+"Símbolo Internacional de Accesibilidad (SIA)": "Símbolo gráfico conforme a la NCh 3180, con silla de ruedas en blanco sobre un fondo azul, Pantone 294C.
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
 "Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.
 "Sistema de Información Geográfica" (SIG): Herramienta informática que permite el manejo de información planimétrica georreferenciada en interacción con bases de datos asociadas.
