@@ -1,0 +1,9 @@
+MODIFICA DECRETO SUPREMO Nº 74, DE 2009, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, EN EL SENTIDO QUE INDICA
+Núm. 160.- Santiago, 16 de septiembre de 2015.
+Visto:
+Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; los artículos 218, 219 y 220 del DFL Nº 1, de 2007, del Ministerio de Transportes y Telecomunicaciones y Ministerio de Justicia, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.290, de Tránsito; el artículo 21 de la ley Nº 18.483; la ley Nº 20.811; el decreto supremo Nº 74, de 2009, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y demás normativa aplicable.
+Considerando:
+1.- Que en cumplimiento de lo dispuesto en el Título XIX de la ley Nº 18.290, se dictó el decreto supremo Nº 74, de 2009, que aprobó el reglamento que fija normas sobre reconocimiento como vehículos antiguos o históricos y sobre designación de instituciones que informen sobre la procedencia de otorgar tal reconocimiento.
+2.- Que mediante la ley Nº 20.811 se modificó el artículo 21 de la ley Nº 18.483, agregando los incisos tercero y cuarto, nuevos, permitiendo por este último la importación de vehículos antiguos o históricos usados, de cincuenta años o más años, en los términos y conforme a las exigencias dispuestas en el citado Título XIX de la ley Nº 18.290, de Tránsito, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1, de 2009, del Ministerio de Transportes y Telecomunicaciones y del Ministerio de Justicia .
+3.- Que atendidas las consideraciones expuestas, resulta necesario adecuar el decreto supremo Nº 74, de 2009, a objeto de considerar el reconocimiento que como vehículo antiguo o histórico, usados, de cincuenta o más años, otorga este Ministerio a aquellos vehículos usados, importados al amparo de lo dispuesto en la ley Nº 18.483.
+Decreto:
