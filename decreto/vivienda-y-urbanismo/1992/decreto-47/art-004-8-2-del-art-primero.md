@@ -22,21 +22,61 @@ personas.
 b) Para atender las necesidades de personas
 con discapacidad, se deberá considerar,
 además de los estacionamientos especiales
-requeridos, el recorrido necesario desde
-éstos hasta un área que permita la
-ubicación de espectadores en silla de
-ruedas.
-c) Estarán dotados de servicios higiénicos,
-duchas y camarines para ambos sexos,
-además de servicio higiénico y ducha para
-personas con discapacidad, apto para el
-ingreso y circulación de una silla de
-ruedas, con artefactos adecuados.
-Las baterías de baños, para uso de
-espectadores con acceso directo desde el
-nivel donde se sitúen las personas con
-discapacidad, deberán contar con
-instalaciones adecuadas para ellos.
+requeridos, una ruta accesible desde
+éstos hasta el espacio libre destinado
+a los espectadores en silla de ruedas.
+c) Estarán dotados de camarines con
+vestidores, servicios higiénicos y
+duchas para ambos sexos, además de
+servicios higiénicos y duchas para
+personas con discapacidad, conforme
+a los requisitos y características
+que corresponda, establecidas en
+el numeral 6 del artículo 4.1.7. de
+esta Ordenanza, debiendo verificarse
+además lo siguiente:
+- Las puertas de acceso a los
+camarines deberán considerar un
+ancho libre de paso de 1,2 m,
+para permitir el paso de una
+silla de ruedas deportiva.
+- En su interior, el espacio
+destinado a circulación deberá
+permitir el giro en 360º de una
+silla de ruedas, debiendo contar
+para ello con una superficie libre
+de un diámetro de 1,50 m, separada
+del espacio de las duchas y de los
+asientos de los vestidores.
+- Las duchas podrán contar con
+dimensiones mínimas de 0,80 m por
+1,20 m y estarán preferentemente a
+nivel de piso. En caso de existir
+un desnivel con el nivel de piso
+terminado fuera de la ducha, la
+diferencia no será superior a 1
+cm. En este caso los rebordes que
+se produzcan en el encuentro de
+ambos niveles deberán ser de
+aristas romas y cantos
+redondeados. Asimismo deberán
+considerar un desnivel máximo
+hacia el desagüe de 0,5 cm,
+respecto del nivel de piso
+terminado de la ducha. Los
+módulos de ducha deberán permitir
+su uso de manera individual, como
+asimismo que un módulo de ducha
+sea utilizado como espacio de
+transferencia lateral hacia la
+silla de ruedas.
+- En caso que el área destinada
+a vestidores cuente con casilleros,
+al menos la mitad de éstos estarán
+ubicados a una altura que fluctúe
+entre 0,40 m y 1,20 m. pudiendo
+contemplarse otros casilleros
+sobre éstos.
 d) Dispondrán de un recinto de atención para
 primeros auxilios, cuando contemplen más
 de 100 espectadores.
@@ -53,5 +93,9 @@ separados de los recintos destinados al
 público.
 g) En locales cerrados deberá consultarse la
 aislación acústica necesaria conforme al
-D.S. Nº146, del Ministerio Secretaría
-General de la Presidencia, de 1997.
+D.S. Nº 38, del Ministerio del
+Medio Ambiente, de 2011.
+h) En caso de contar con piscina, deberán
+contemplar dispositivos adecuados para
+su utilización por personas con
+discapacidad.
