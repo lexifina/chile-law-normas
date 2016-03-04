@@ -1,0 +1,3 @@
+1. Establécese que el régimen que corresponde aplicar al producto Hub Clinic Parches Callicidas, presentado por el Subdepartamento Inspecciones, es el propio de los Productos Cosméticos.
+2. Por lo tanto, deberá regirse por las disposiciones del Reglamento del Sistema Nacional de Control de Cosméticos, decreto Nº 239 de 2002 del Ministerio de Salud.
+3. De acuerdo a lo señalado en el artículo 4º del decreto Nº 239 de 2002, del Ministerio de Salud, los productos cosméticos importados o fabricados en el país, para ser comercializados y distribuidos en el territorio nacional, deberán contar previamente con registro sanitario, ante este Instituto.
