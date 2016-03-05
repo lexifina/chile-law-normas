@@ -1,0 +1,1 @@
+Artículo primero: Créase el "Comité Asesor Ministerial sobre Migraciones y Asuntos Internacionales", en adelante "el Comité", de carácter permanente, que tendrá como objetivo proponer una agenda temática y proveer los insumos técnicos para la elaboración de planes, programas e iniciativas que el Ministerio del Trabajo y Previsión Social implemente sobre el particular.
