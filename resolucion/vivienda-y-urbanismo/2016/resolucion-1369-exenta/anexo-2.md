@@ -1,0 +1,7 @@
+ANEXO 2
+SOBRE EL PROCESO DE REVISIÓN DE LOS SISTEMAS CONSTRUCTIVOS NO TRADICIONALES
+1. Una vez ingresada la carpeta de antecedentes a la División Técnica de Estudio y Fomento Habitacional para su revisión, dicha División tendrá un plazo máximo de 30 días hábiles para emitir un informe respecto de la revisión (salvo fuerza mayor o caso fortuito).
+2. Si dicho informe determina que los antecedentes son suficientes para aprobar el sistema presentado, se procederá a emitir el certificado correspondiente, además de solicitar una (1) copia digital y una (1) copia en papel de los antecedentes.
+3. En caso contrario, el solicitante tendrá como máximo 60 días hábiles para subsanar las observaciones presentadas en el informe emitido por los profesionales de la División Técnica de Estudio y Fomento Habitacional. Dicho plazo podrá ser ampliado a petición del solicitante, presentando la solicitud al Jefe del Departamento de Tecnologías de la Construcción dependiente de dicha División, para su aprobación.
+4. Presentada por el solicitante la subsanación de observaciones, la División Técnica de Estudio y Fomento Habitacional tendrá un plazo máximo de 15 días hábiles para su revisión (salvo fuerza mayor o caso fortuito).
+5. Sin perjuicio de lo establecido en los incisos anteriores del presente anexo, los plazos e ingresos a los cuales está sometido el proceso de revisión de los sistemas constructivos no tradicionales, podrán ser ampliados, toda vez que la División Técnica de Estudio y Fomento Habitacional así lo requiera, lo justifique y lo informe al solicitante.
