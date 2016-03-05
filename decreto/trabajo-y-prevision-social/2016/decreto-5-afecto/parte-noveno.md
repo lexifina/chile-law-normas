@@ -1,0 +1,1 @@
+Artículo noveno: En la ejecución de las iniciativas planificadas, los servicios del artículo 2 de este decreto podrán generar metas e indicadores que permitan hacer operativos los ejes y lineamientos establecidos. Las metas deberán ser pertinentes, los indicadores sencillos y sus resultados comparables, con la finalidad de hacer pública la gestión en materia migratoria.
