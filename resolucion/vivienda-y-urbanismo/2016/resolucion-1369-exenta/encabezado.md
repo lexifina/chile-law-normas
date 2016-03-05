@@ -1,0 +1,5 @@
+REGLAMENTA APROBACIÓN DE SISTEMAS CONTRUCTIVOS NO TRADICIONALES PARA LOS EFECTOS DE INSCRIBIR EN EL REGISTRO NACIONAL DE CONTRATISTAS DEL MINISTERIO DE VIVIENDA Y URBANISMO Y DEROGA LA RESOLUCIÓN Nº 88, DE VIVIENDA Y URBANISMO, DE 1979
+Santiago, 2 de marzo de 2016.- Hoy se resolvió lo que sigue:
+Núm. 1.369 exenta.
+Visto:
+Lo dispuesto en la ley 16.391, que crea el Ministerio de Vivienda y Urbanismo; el decreto ley Nº 1.305, de 1975, que reestructura y regionaliza el Ministerio de la Vivienda y Urbanismo; en especial lo dispuesto en la letra d) del artículo 6º del DS Nº 127 (V. y U.), de 1977 , que define los Rubros del Registro de Nacional de Contratistas del Ministerio de Vivienda y Urbanismo, en el Rubro de Construcciones Industrializadas, y establece que los sistemas constructivos que empleen los productores de construcciones industrializadas deberán ser aprobados por la División Técnica de Estudio y Fomento Habitacional de este Ministerio, y ensayarse de acuerdo a las normas técnicas vigentes; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; dicto la siguiente
