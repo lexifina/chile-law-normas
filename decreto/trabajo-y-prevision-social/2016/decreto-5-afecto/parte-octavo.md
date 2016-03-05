@@ -1,0 +1,1 @@
+Artículo octavo: El Comité emitirá un informe anual, o en la oportunidad que acuerden sus miembros, en el cual se contemplen las acciones realizadas, identificando aquellas que hayan sido desarrolladas individualmente por cada servicio enumerado en el artículo 2 de este decreto y aquellas ejecutadas de manera conjunta, considerando además los programas propuestos por ejecutar.
