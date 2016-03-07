@@ -1,0 +1,2 @@
+1. Recházase la oposición deducida por el "Partido Izquierda Ciudadana de Chile", en contra del partido "Ciudadanos", ambos partidos en formación.
+2. Notifíquese la presente resolución por carta certificada a los Sres. Sergio Aguiló Melo, Presidente de la Directiva Central provisional del "Partido Izquierda Ciudadana de Chile", y Alex Alonso Olivares Contreras, en su calidad de Presidente de la Directiva Central provisional del partido "Ciudadanos", ambas colectividades en formación.
