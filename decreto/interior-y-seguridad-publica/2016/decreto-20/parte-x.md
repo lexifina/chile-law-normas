@@ -1,0 +1,5 @@
+1.- Acéptase, a contar del 10 de diciembre de 2015, la renuncia voluntaria presentada a su cargo de Gobernador Provincial de Limarí, grado 3º EUR, del Escalafón del Servicio de Gobierno Interior, por don Cristian Daniel Herrera Peña (CI 13.079.904-3).
+2.- Acéptase, a contar del 1 de noviembre de 2015, la renuncia voluntaria presentada a su cargo de Gobernador Provincial de Iquique, grado 3º EUR, del Escalafón del Servicio de Gobierno Interior, por don Gonzalo Andrés Prieto Navarrete (CI 15.002.272-K).
+3.- Ratifíquense, los actos producidos por los subrogantes legales en la Gobernación de Iquique entre los días 1 de noviembre de 2015 y 4 de enero de 2016; y en la Gobernación de Limarí entre los días 10 de diciembre de 2015 y 4 de enero de 2016.
+4.- Ratifíquense, los actos producidos por los gobernadores titulares de las provincias de Iquique y Limarí, entre el 5 de enero de 2015 y la fecha del presente decreto.
+5.- Se deja constancia, que las personas antes mencionadas no se encuentran sometidas a sumario administrativo.
