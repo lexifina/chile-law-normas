@@ -1,6 +1,6 @@
 # Resolución 4029 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN NACIONAL AL SEGUNDO LLAMADO 2012 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO N° 1, DE 2011, EN SUS CLASES REGULADAS POR EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES; TÍTULO II, DEL SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA TÍTULO Y SU FORMA DE DISTRIBUCIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040343&idVersion=2015-10-26>
-- Date: 2015-10-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de octubre de 2015 (2015-10-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040343&idVersion=2016-03-07>
+- Date: 2016-03-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de marzo de 2016 (2016-03-07))
 - Text layer: html
 - Units: full text (no article headings found)
