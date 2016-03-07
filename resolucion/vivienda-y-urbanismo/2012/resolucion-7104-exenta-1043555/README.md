@@ -1,6 +1,6 @@
 # Resolución 7104 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL SEGUNDO LLAMADO NACIONAL 2012, CORRESPONDIENTE AL DECRETO N° 1, DE 2011, DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO Y MODIFICA RESOLUCIÓN N° 4.029 EXENTA, DE 2012, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1043555&idVersion=2015-10-26>
-- Date: 2015-10-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de octubre de 2015 (2015-10-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1043555&idVersion=2016-03-07>
+- Date: 2016-03-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de marzo de 2016 (2016-03-07))
 - Text layer: html
 - Units: full text (no article headings found)
