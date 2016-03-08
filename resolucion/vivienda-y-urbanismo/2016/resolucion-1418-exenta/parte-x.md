@@ -1,0 +1,1 @@
+Selecciónase a los Conjuntos Habitacionales, condominios "San Pedro y Los Alcaldes" de la comuna de Valdivia, compuesto por 260 unidades de vivienda, como beneficiarios de las acciones de Regeneración de Condominios Sociales.
