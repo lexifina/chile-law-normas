@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la evaluación sanitaria del riesgo para la importación de ovas de salmón del Atlántico provenientes de Islandia, contenida en informe técnico referido en el considerando 10º de la presente resolución y cuyo texto forma parte integrante de la presente resolución.
