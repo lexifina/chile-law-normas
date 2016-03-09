@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el día 4 de marzo de 2016 y hasta el 11 de abril de 2016, la circulación de todo tipo de vehículos motorizados en Avenida Maipú, entre Mario Figueroa y Los Claveles, en la comuna de Pedro Aguirre Cerda.
+2.- Podrán circular excepcionalmente en el tramo señalado los vehículos de emergencia, los destinados a cumplir funciones en obras relacionadas con el proyecto mencionado y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento.
+3.- Adóptense, por parte del responsable de las obras, todas las medidas de seguridad y condiciones establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+5.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
