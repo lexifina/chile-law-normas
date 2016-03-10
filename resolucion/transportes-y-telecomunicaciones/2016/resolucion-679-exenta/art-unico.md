@@ -1,0 +1,1 @@
+Artículo único: Incorpórese en el inciso segundo del Artículo 1º , después de la expresión "frecuencias", el texto "2.400 - 2.483,5 MHz," y al final del mismo inciso el siguiente texto ", excluido el acceso a internet".
