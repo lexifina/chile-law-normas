@@ -1,0 +1,8 @@
+DESIGNA A DON LUIS CLAUDIO ALAIN WEBER ORELLANA, CORONEL DE EJÉRCITO, COMO REPRESENTANTE DEL MINISTERIO DE DEFENSA ANTE EL CONSEJO DE MONUMENTOS NACIONALES
+Núm. 50.- Santiago, 16 de febrero de 2016.
+Considerando:
+Que, mediante el oficio GMND (P) Nº 6070/189/2016, de 29 de enero de 2016, el señor Ministro de Defensa Nacional, José Antonio Gómez Urrutia, ha informado de la destinación del Coronel de Ejército, señor Jorge Andrés Morales Fernández, quien había sido designado como representante de dicha Secretaría de Estado, ante el Consejo de Monumentos Nacionales, mediante el decreto supremo Nº 27, de 2015, del Ministerio de Educación;
+Que, en mérito de lo anterior, ha propuesto en su reemplazo, designar al señor Luis Claudio Alain Weber Orellana, Coronel del Ejército, como el nuevo representante del Ministerio de Defensa Nacional ante dicho ente colegiado, y
+Visto:
+Lo dispuesto en los artículos 32 Nº 6, Nº 10 y 35 de la Constitución Política de la República, cuyo texto fue refundido, coordinado y sistematizado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; en el artículo 2º, letra I) de la ley Nº 17.288; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República; el decreto supremo Nº 632, de 1983 del Ministerio Educación; el oficio GMDN (P) Nº 6.070/189/2016, de 29 de enero de 2016, del Ministro de Defensa Nacional; el decreto supremo Nº 27, de 2015, del Ministerio de Educación, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República de Chile,
+Decreto:
