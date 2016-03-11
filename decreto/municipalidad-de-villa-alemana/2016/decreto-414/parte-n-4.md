@@ -1,0 +1,1 @@
+4.- Déjase sin efecto a contar de la fecha indicada en el Nº 1 de este decreto alcaldicio, el Reglamento del Consejo Comunal de Organizaciones de la Sociedad Civil de la Comuna de Villa Alemana, fijado por el decreto alcaldicio Nº 1.148 de fecha 11 de agosto del año 2011 .
