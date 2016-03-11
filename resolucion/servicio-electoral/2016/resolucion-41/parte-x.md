@@ -1,0 +1,2 @@
+1.- Recházase la oposición deducida por el "Partido Ecologista Verde", en contra del partido en formación "Fuerza Regional Norte Verde".
+2.- Notifíquese la presente resolución por carta certificada a los Sres. Félix Marcelo González Gatica, Presidente del "Partido Ecologista Verde", y Agapito Eduardo Santander Marín, Presidente de la Directiva Central provisional del partido "Fuerza Regional Norte Verde".
