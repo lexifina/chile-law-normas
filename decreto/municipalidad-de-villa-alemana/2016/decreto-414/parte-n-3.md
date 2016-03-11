@@ -1,0 +1,1 @@
+3.- Publíquese el texto refundido del Reglamento del Consejo Comunal de Organizaciones de la Sociedad Civil de la Comuna de Villa Alemana, fijado por el Nº 2 de este decreto alcaldicio, en la página web municipal y en el Diario Oficial.
