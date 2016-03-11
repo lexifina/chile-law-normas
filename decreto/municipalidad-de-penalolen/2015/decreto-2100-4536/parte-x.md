@@ -1,0 +1,2 @@
+1. Dispóngase los nombres de calle "Avellano" a la Cesión Vial 1, vía ubicada al norte del plano de la resolución Nº1.433 y "Espino" a la Cesión Vial 2 vía ubicada al sur del plano de la resolución Nº1.433. Forma parte integrante de este decreto el plano de la resolución Nº1.433 de modificación de loteo con construcción simultánea DFL Nº2 de fecha 24 de julio de 2014.
+2. Publíquese el presente decreto en el Diario Oficial por tratarse de un acto administrativo de aquellos a que se refiere el artículo 48 de la ley Nº 19.880 y, además, en la página web municipal.
