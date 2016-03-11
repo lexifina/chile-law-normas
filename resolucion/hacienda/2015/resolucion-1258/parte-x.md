@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 1 de diciembre de 2015, la renuncia voluntaria presentada por don Andrés Felipe Schiappacasse Rudolphy, RUT Nº 9.071.052-4, al cargo de Jefe de la Unidad, de la Planta Directivos de Exclusiva Confianza, grado 3 de la Escala Única de Sueldos, de la Administradora de los Tribunales Tributarios y Aduaneros, de la Subsecretaría de Hacienda, el cual ejercía en calidad de titular.
+2.- Declárese que el señor Andrés Schiappacasse Rudolphy no se encuentra sometido a sumario administrativo ni tiene cargos pendientes en su contra.
