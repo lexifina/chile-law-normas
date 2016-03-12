@@ -1,0 +1,1 @@
+Artículo único: Apruébase el texto del reglamento que establece los mecanismos, procedimientos, límites, gastos, y costos imputables al Fondo de Garantía de Infraestructura Escolar y fija las demás normas para su funcionamiento.
