@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia presentada al cargo de Director Administrativo, grado 2º E.U.R., de la planta de la Presidencia de la República, por don Cristian Gonzalo Riquelme Urra, Cédula Nacional de Identidad Nº 12.305.666-3.
