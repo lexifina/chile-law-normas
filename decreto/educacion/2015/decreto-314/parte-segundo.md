@@ -1,0 +1,2 @@
+Artículo segundo: El Ministerio de Educación financiará los gastos que demande la aplicación y ejecución de las actividades del Programa de Fomento a la Calidad de la Formación Inicial de Docentes con cargo a los recursos que anualmente se determinen en la Ley de Presupuestos del Sector Público.
+Para el año 2015, los gastos que genere la ejecución del mencionado Programa se imputarán a la partida 09, capítulo 01, programa 04, subtítulo 24, ítem 03, asignación 604, glosa 12, de la Ley Nº 20.798, de Presupuestos del Sector Público para el año 2015.
