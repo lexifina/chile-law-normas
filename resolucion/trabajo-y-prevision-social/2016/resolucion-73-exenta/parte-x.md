@@ -1,0 +1,1 @@
+Por resolución exenta N° 73, de 22 de febrero de 2016, se aprueba "Reglamento Interno Sala Cuna y Jardín Infantil", cuyo objetivo es establecer el marco regulatorio para el ejercicio del derecho al beneficio de Sala Cuna y Jardín Infantil por las madres funcionarias y todo servidor o funcionario que se desempeñe en el Instituto de Previsión Social.
