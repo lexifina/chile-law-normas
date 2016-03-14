@@ -1,0 +1,1 @@
+Artículo 2º.- Aquellos profesionales que a la fecha de entrada en vigencia del presente reglamento se desempeñan como físicos médicos sin contar con los requisitos para ello, tendrán el plazo de 3 años, contados desde esa fecha, para regularizar su situación.
