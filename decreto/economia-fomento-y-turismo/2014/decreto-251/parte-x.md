@@ -87,33 +87,49 @@ El cobro de este incremento tarifario será autorizado mediante resolución exen
 3.1. RESIDUOS LÍQUIDOS INDUSTRIALES (RILES)
 El valor por cada control directo de RILES será igual a la suma de los valores asociados a los conceptos de cantidad de horas de muestreo, tipos y cantidad de análisis efectuados y costo administrativo que se señalan más adelante. Los tipos de análisis a efectuar estarán en función de la actividad económica y al CIIU (Clasificación Industrial Internacional Uniforme) de la misma.
 3.1.1. Cobro por cada control directo
-Los valores y número máximo de muestras a cobrar al año se
-han determinado de acuerdo a la clasificación de las
-industrias según el nivel de contaminación del efluente
-evacuado, cuya definición se indica a continuación:
-Industrias con contaminación alta: Aquellas que presentan
-en su efluente evacuado alguno de los siguientes parámetros:
-Cadmio, cianuro, arsénico, cromo total, cromo hexavalente,
+Los valores y número máximo de
+muestras a cobrar al año se han
+determinado de acuerdo a la
+clasificación de las industrias
+según el nivel de contaminación
+del efluente evacuado, cuya
+definición se indica a
+continuación:
+Industrias con contaminación alta:
+Aquellas que presentan en su efluente
+evacuado alguno de los siguientes
+parámetros: Cadmio, cianuro, arsénico,
+cromo total, cromo hexavalente,
 mercurio, níquel, plomo y zinc.
-Industrias con contaminación media: Aquellas que presentan
-en su efluente evacuado alguno de los siguientes parámetros:
-Cobre, boro, aluminio, manganeso, aceites y grasas, DBO5,
-hidrocarburos, sulfatos, sulfuro y sólidos sedimentables.
-Industrias con contaminación baja: Aquellas que presentan en
-su efluente evacuado alguno de los siguientes parámetros:
-Nitrógeno amoniacal, fósforo, sólidos suspendidos, PH,
+Industrias con contaminación media:
+Aquellas que presentan en su efluente
+evacuado alguno de los siguientes
+parámetros: Cobre, boro, aluminio,
+manganeso, aceites y grasas, DBO5,
+hidrocarburos, sulfatos, sulfuro y
+sólidos sedimentables.
+Industrias con contaminación baja:
+Aquellas que presentan en su efluente
+evacuado alguno de los siguientes
+parámetros: Nitrógeno amoniacal,
+fósforo, sólidos suspendidos, PH,
 temperatura y poder espumógeno.
 .
-La identificación de las industrias a controlar en cada uno de
-estos subgrupos se realizará de acuerdo a las tablas Nº 5
-(Parámetros según actividad económica) y Nº 6 (Descripción de
-actividades según código CIIU) del punto Nº 6.2 de la Norma que
-establebe el DS MOP 609/98. En el caso de que alguna de las
-industrias presente más de un tipo de contaminación o
-parámetros, la frecuencia de muestreo corresponderá al tipo
-mayor que se seleccione medir.
-Los valores en pesos, referidos a riles se indexarán por el
-índice IN16 indicado en el punto 1.3 de este decreto.
+La identificación de las industrias a
+controlar en cada uno de estos subgrupos
+se realizará de acuerdo a las tablas Nº 5
+(Parámetros según actividad económica) y
+Nº 6 (Descripción de actividades según
+código CIIU) del punto Nº 6.2 de la Norma
+que establebe el DS MOP 609/98. En el caso
+de que alguna de las industrias presente
+más de un tipo de contaminación o
+parámetros, la frecuencia de muestreo
+corresponderá al tipo mayor que se
+seleccione medir.
+Los valores en pesos, referidos a riles se
+indexarán por el índice IN16 indicado en el
+punto 1.3 de este decreto.
 3.2. CARGO POR GRIFOS
 Se les aplicará a las Municipalidades que tengan grifos públicos contra incendio atendidos por la empresa un cargo mensual de:
 $ 1.133 x IN17 pesos por grifo.
@@ -152,47 +168,74 @@ La definición de las variables incorporadas en las fórmulas anteriores y sus r
 Los índices IN21, IN22, IN23 e IN24 corresponden a los definidos en el punto 1.3 de este decreto.
 4.3. COBRO DE LOS APORTES DE FINANCIAMIENTO REEMBOLSABLES
 Los aportes de financiamiento reembolsables a cobrar al interesado corresponderá al valor resultante de aplicar las fórmulas respectivas, definidas en el punto 4.1. Dichos aportes son los siguientes:
-4.3.1. Aportes de financiamiento reembolsables por capacidad de
-producción de agua potable ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRP pesos por
-metro cúbico de capacidad de producción de agua potable.
-En caso que se realice fluoruración, el costo de capacidad
-del sistema de producción se adicionará en 40,9 pesos por
-metro cúbico para el Sistema 1, en 98,8 pesos por metro
-cúbico para el Sistema 2, en 12,8 pesos por metro cúbico
-para el Sistema 3 y en 54,3 pesos por metro cúbico para el
-Sistema 4.
-Cuando se construya y entre en operación la planta de
-tratamiento de abatimiento de arsénico, el costo de capacidad
-de producción, para los Sistemas 1 y 2, aumentará en 129,3
-pesos por metro cúbico.
-4.3.2. Aportes de financiamiento reembolsables por capacidad de
-distribución de agua potable ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRD pesos por
-metro cúbico de capacidad de distribución de agua potable.
-4.3.3. Aportes de financiamiento reembolsables por capacidad de
-recolección de aguas servidas ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRR pesos por
-metro cúbico de capacidad de recolección de aguas servidas.
-4.3.4. Aportes de financiamiento reembolsables por capacidad de
-disposición de aguas servidas ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRT pesos por
-metro cúbico de capacidad de disposición de aguas servidas
-sin tratamiento.
-Para el Sistema 4 Pan de Azúcar y Sectores B1, C y D, si
-la empresa realiza el tratamiento de aguas servidas, el costo
-de capacidad se incrementará en 655,6 pesos por metro cúbico.
-Adicionalmente, cuando los lodos de las plantas de tratamiento
-de aguas servidas (PTAS) cumplan con lo dispuesto en el
-Reglamento de Lodos, el costo de capacidad de disposición se
-incrementará 0,3 pesos por metro cúbico.
-4.3.5. Valor máximo a cobrar por concepto de aportes de
-financiamiento reembolsable
-El valor máximo a cobrar por concepto de aportes de
-financiamiento reembolsable por capacidad será igual al
-producto de los metros cúbicos de capacidad, equivalentes
-a los consumos o descargas incurridos en el período punta,
-por los montos de aporte establecidos en el punto 4.3.
+4.3.1. Aportes de financiamiento reembolsables
+por capacidad de producción de agua
+potable ($/m3)
+Se podrá cobrar un aporte reembolsable
+de AFRP pesos por metro cúbico de
+capacidad de producción de agua potable.
+En caso que se realice fluoruración, el
+costo de capacidad del sistema de
+producción se adicionará en 40,9 pesos por
+metro cúbico para el Sistema 1, en 98,8
+pesos por metro cúbico para el Sistema 2,
+en 12,8 pesos por metro cúbico para el
+Sistema 3 y en 54,3 pesos por metro cúbico
+para el Sistema 4.
+Cuando se construya y entre en operación la
+planta de tratamiento de abatimiento de
+arsénico, el costo de capacidad de
+producción, para los Sistemas 1 y 2,
+aumentará en 129,3 pesos por metro
+cúbico.
+4.3.2. Aportes de financiamiento reembolsables por
+capacidad de distribución de agua potable
+($/m3)
+Se podrá cobrar un aporte reembolsable
+de AFRD pesos por metro cúbico de capacidad
+de distribución de agua potable.
+4.3.3. Aportes de financiamiento reembolsables por
+capacidad de recolección de aguas servidas
+($/m3)
+Se podrá cobrar un aporte reembolsable de
+AFRR pesos por metro cúbico de capacidad
+de recolección de aguas servidas.
+4.3.4. Aportes de financiamiento reembolsables por
+capacidad de disposición de aguas servidas
+($/m3)
+Se podrá cobrar un aporte reembolsable de
+AFRT pesos por metro cúbico de capacidad de
+disposición de aguas servidas sin
+tratamiento.
+Para el Sistema 4 Pan de Azúcar y Sectores
+B1, C y D, si la empresa realiza el
+tratamiento de aguas servidas, el costo de
+capacidad se incrementará en 655,6 pesos
+por metro cúbico.
+Adicionalmente, cuando los lodos de las
+plantas de tratamiento de aguas servidas
+(PTAS) cumplan con lo dispuesto en el
+Reglamento de Lodos, el costo de capacidad
+de disposición se incrementará
+0,3 pesos por metro cúbico.
+Para los sistemas 1 y 2, el aporte AFRT se
+incrementará de acuerdo a los aportes de
+interconexión que se estipulen en los
+respectivos decretos tarifarios de las
+empresas Aguas Cordillera S.A. y Aguas
+Andinas S.A., los cuales se agregarán al
+aporte de AFRT definido en el punto 4 de
+este decreto.
+4.3.5. Valor máximo a cobrar por concepto de
+aportes de financiamiento reembolsable
+El valor máximo a cobrar por concepto
+de aportes de financiamiento reembolsable
+por capacidad será igual al producto de
+los metros cúbicos de capacidad,
+equivalentes a los consumos o descargas
+incurridos en el período punta, por los
+montos de aporte etablecidos en el punto
+4.3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado, y aprobado por la empresa, en la forma que establece el reglamento y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo del período de punta del proyecto del interesado.
 5. FACTURACIONES ESPECIALES
 5.1. FACTURACIÓN A USUARIOS DE LOS SERVICIOS DE ALCANTARILLADO DE AGUAS SERVIDAS QUE TENGAN FUENTE PROPIA DE AGUA
@@ -220,7 +263,7 @@ Las fórmulas tarifarias a que se refiere este decreto tendrán una vigencia de 
 . Para el Sistema 3: 9 de septiembre año 2016
 . Para el Sistema 4: 1 de diciembre año 2015
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjanse sin efecto los siguientes decretos del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo:
-- Decreto Nº 274/2009 , que fija las tarifas para el Sistema 1, Lo Barnechea: a partir del 4 de agosto del año 2015;
-- Decreto N� 274/2009 , que fija las tarifas para el Sistema 2, Valle Escondido: a partir del 2 de noviembre del año 2014;
-- Decreto Nº 178/2009 , que fija las tarifas para el Sistema 3 Los Álamos: a partir del 9 de septiembre del año 2016;
-- Decretos Nº 262/2010 , Nº 739/1999 y Nº 173/2000 , que fija las tarifas para el Sistema 4 Pan de Azúcar y Sectores B1, C y D: a partir del 1 de diciembre del año 2015.
+- Decreto Nº 274/2009, que fija las tarifas para el Sistema 1, Lo Barnechea: a partir del 4 de agosto del año 2015;
+- Decreto Nº 274/2009, que fija las tarifas para el Sistema 2, Valle Escondido: a partir del 2 de noviembre del año 2014;
+- Decreto Nº 178/2009, que fija las tarifas para el Sistema 3 Los Álamos: a partir del 9 de septiembre del año 2016;
+- Decretos Nº 262/2010, Nº 739/1999 y Nº 173/2000, que fija las tarifas para el Sistema 4 Pan de Azúcar y Sectores B1, C y D: a partir del 1 de diciembre del año 2015.
