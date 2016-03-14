@@ -1,0 +1,1 @@
+Segundo: Modíficase el punto cuarto resolutivo , de la resolución exenta Nº 1.194, de 2015 , en orden a diferir la entrada en vigencia de dicho acto administrativo para el día 1º de octubre de 2016. En todo lo no modificado, rige íntegramente lo previsto en la aludida resolución exenta.
