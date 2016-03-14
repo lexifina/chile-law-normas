@@ -30,25 +30,5 @@ e) Desarrollar colaboraciones a nivel nacional y
 regional en el dominio de las enfermedades raras.
 2º. Las reuniones se realizarán en las dependencias del Ministerio de Salud, con la periodicidad y procedimientos que la Comisión determine.
 3º. La Comisión estará facultada para invitar a sus sesiones y para solicitar la información y asesoría que estime necesaria para el desarrollo de sus actividades, de personas especializadas en la materia.
-4º. La Comisión será presidida por la Jefa de Gabinete del Ministro de Salud, Sra. Angélica Altamira González y tendrá los siguientes integrantes:
-- Dr. Juan Cataldo, asesor del Ministro de Salud.
-- Dra. Marta Colombo, neuróloga infantil del Hospital Van Buren de Valparaíso.
-- Dra. Nancy Unanue, genetista del Hospital San Borja de Santiago.
-- Dr. Jury Hernández, pediatra broncopulmonar del Hospital de Los Ángeles.
-- Dr. Juan Francisco Cabello, neurólogo infantil del Instituto de Nutrición y Tecnologías de los Alimentos.
-- Dra. Claudia Amarales, neuróloga infantil del Hospital de Punta Arenas.
-- Dr. Patricio Guerra, neurólogo infantil del Hospital de Puerto Montt, experto en el tratamiento de MPS.
-- Dr. Pablo Reyes, neurólogo infantil del Hospital de Antofagasta, experto en el tratamiento de MPS.
-- Dra. Valeria Rojas, neuróloga infantil, experta en el tratamiento de MPS y enfermedad de Gaucher, del Hospital Gustavo Fricke de Viña del Mar.
-- Dra. Adriana Olivos, neuróloga infantil del Hospital de Arauco, experta en el tratamiento de MPS y enfermedad de Gaucher.
-- Dr. Ronald Weinstein, nefrólogo, experto en el tratamiento de enfermedad de Fabry, del Hospital Militar.
-- Dr. Luis Vásquez, del Hospital de Arica, experto en tratamiento de enfermedad de Fabry.
-- Dr. Hargoon Samtani, Internista del Hospital Regional de Iquique, experto en el tratamiento de enfermedad de Fabry.
-- Dra. Karin Kleinsteuber, neuróloga infantil del Hospital Roberto del Río.
-- Dra. Regina Moreno, genetista del Hospital de Temuco.
-- Dra. Carolina Cares, genetista del Hospital Luis Calvo Mackenna.
-- ELIMINADO.
-- Dra. Dolores Tohá, pediatra-neonatóloga, encargada de la Unidad Técnica AUGE de la División de Prevención y Control de Enfermedades del Ministerio de Salud.
-- Dr. Rodrigo Salinas Ríos, asesor del Gabinete del Sr. Ministro de Salud.
-- Se contará, además, con la asesoría jurídica y financiera de la Jefa del Departamento de Asesoría Jurídica del Ministerio de Salud, Sra. Adriana Maturana y de Pietro Cifuentes, Jefe del Subdepartamento de Plan de Beneficios del Departamento de Planificación Institucional del Fondo Nacional de Salud.
+4º. Eliminado.
 5º. Déjase sin efecto el decreto exento Nº 880, de 24 de octubre de 2006, de la Subsecretaría de Salud Pública.
