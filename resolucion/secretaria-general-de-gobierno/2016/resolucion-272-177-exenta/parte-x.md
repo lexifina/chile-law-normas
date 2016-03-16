@@ -1,0 +1,2 @@
+1.- Celébrese un nuevo proceso eleccionario para los cargos sin proveer de los consejeros nacionales y regionales del Fondo de Fortalecimiento de las Organizaciones de Interés Público, conforme a lo dispuesto en el artículo 15, inciso 6º, del decreto supremo Nº 1, citado precedentemente, en el plazo que esta Administración disponga de acuerdo al art. 26º de la ley 19.880.
+2.- Públíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin perjuicio de otras medidas de publicidad.
