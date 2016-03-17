@@ -1,1 +1,0 @@
-Artículo tercero: La Comisión Nacional de Investigación Científica y Tecnológica estará obligada a establecer los controles internos y de resguardo que procedan, de acuerdo a lo establecido en el artículo 6º del decreto ley Nº 799, de 1974.
