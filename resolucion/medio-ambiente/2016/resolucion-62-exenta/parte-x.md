@@ -1,0 +1,5 @@
+1. Iníciese el proceso de revisión de la norma de emisión para motocicletas contenida en el DS Nº 104, de 2000, del Ministerio de Transportes y Telecomunicaciones.
+2. Fórmese expediente electrónico para la tramitación del proceso de revisión de la referida norma.
+3. Incorpórese al nuevo expediente de revisión de la norma el antiguo que dio origen al DS Nº 26 de 2015, de este Ministerio.
+4. Fíjese como fecha límite para la recepción de antecedentes sobre los contenidos a normar, el día 20 de marzo del año 2016. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente, en las Secretarías Regionales Ministeriales del Medio Ambiente, o bien, en formato digital en la casilla electrónica revision.norma.motocicletas@mma.gob.cl habilitada para tales efectos.
+5. Publíquese la presente resolución en el Diario Oficial y el mismo día en el sitio electrónico del Ministerio del Medio Ambiente.
