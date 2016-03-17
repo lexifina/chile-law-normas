@@ -1,1 +1,0 @@
-Artículo cuarto: El Departamento de Administración y Finanzas de la Comisión Nacional de Investigación Científica y Tecnológica deberá mantener una nómina actualizada del chofer designado para la conducción del vehículo indicado precedentemente, y de su domicilio particular.
