@@ -1,0 +1,2 @@
+1. Modifícase resolución exenta Nº 62, de 27 de enero de 2016, del Ministerio del Medio Ambiente , que dio inicio al nuevo proceso de revisión de la norma de emisión para motocicletas contenida en el DS Nº 104, de 2000, del Ministerio de Transportes y Telecomunicaciones, en el sentido que la fecha límite que tienen las personas naturales o jurídicas para aportar antecedentes técnicos, científicos y sociales sobre la materia corresponde al día 20 de abril del año 2016.
+2. Publíquese la presente resolución en el Diario Oficial conjuntamente con la resolución modificada.
