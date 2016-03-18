@@ -1,0 +1,8 @@
+ESTABLECE SUBROGANCIA PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES REGIÓN DEL GENERAL LIBERTADOR BERNARDO O'HIGGINS
+Núm. 123 exento.- Santiago, 12 de febrero de 2016.
+Vistos:
+Las necesidades del Servicio; lo establecido en el artículo 24 de la Constitución Política de la República de Chile; el artículo 3º de la ley Nº18.575 de Bases Generales de la Administración del Estado; la ley 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en los artículos 79 y 81 letra a) del DFL 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido coordinado y sistematizado de la ley 18.834, Estatuto Administrativo; el artículo 1º, Nº22 del DS Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº1.600, de 2008 de la Contraloría General de la República y sus posteriores modificaciones;
+Considerando:
+El Ord. Nº100, de fecha 21 de enero de 2016, emitido por doña Claudia Guajardo Valenzuela, Seremi Región del General Libertador Bernardo O'Higgins; el conocimiento y aprobación del Sr. Subsecretario de Bienes Nacionales, para establecer la subrogancia del cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región del General Libertador Bernardo O'Higgins, en caso de ausencia o impedimento de éste en el desarrollo de sus funciones.
+Que es imprescindible establecer normas para la subrogación del cargo, del Secretario Regional Ministerial de Bienes Nacionales de la Región del General Libertador Bernardo O'Higgins, atendida la naturaleza de la función ejercida por esta autoridad,
+Decreto:
