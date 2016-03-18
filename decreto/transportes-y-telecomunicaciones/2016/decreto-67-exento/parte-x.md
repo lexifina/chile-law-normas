@@ -1,0 +1,1 @@
+Certifícase por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Público de Telefonía Móvil, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Redvoiss S.A., RUT Nº 76.040.896-4, con domicilio en calle Badajoz Nº 130, piso 16, comuna de Las Condes, Región Metropolitana.
