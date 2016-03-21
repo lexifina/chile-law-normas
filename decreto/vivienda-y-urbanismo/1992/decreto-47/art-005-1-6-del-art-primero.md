@@ -45,10 +45,9 @@ accesos peatonales y vehiculares desde la
 vía pública.
 c) Planta de todos los pisos, debidamente
 acotadas, señalando el o los
-destinos contemplados. Las cotas
-deberán ser suficientes para permitir
-calcular la superficie edificada de
-cada planta.
+destinos contemplados. Las cotas deberán
+ser suficientes para permitir calcular
+la superficie edificada de cada planta.
 d) Cortes y elevaciones que ilustren los
 puntos más salientes de la edificación,
 sus pisos y niveles interiores, la línea
@@ -78,11 +77,14 @@ consulte.
 10. Proyecto de cálculo estructural cuando corresponda de acuerdo con el artículo 5.1.7. de la presente Ordenanza.
 11.Especificaciones técnicas de las partidas contempladas en el proyecto, especialmente las que se refieran al cumplimiento de normas contra incendio o estándares previstos en esta Ordenanza.
 12.Levantamiento topográfico, debidamente acotado, con indicación de niveles, suscrito por un profesional o técnico competente y refrendado por el arquitecto proyectista, salvo que dicha información esté incorporada en las plantas de arquitectura.
-13.Estudio de Ascensores, cuando corresponda.
+13. Carpeta de Ascensores e Instalaciones similares, cuando el proyecto contemple dichas instalaciones, la que contendrá a su vez:
+a) Plano General de ascensores, montacargas, escaleras o rampas mecánicas, que individualiza cada una de estas instalaciones, en conformidad a lo dispuesto en el numeral 1 del artículo 5.9.5. de esta Ordenanza.
+b) Especificaciones técnicas de cada una de las instalaciones de ascensores, montacargas, escaleras o rampas mecánicas, que corresponda.
+c) Estudio de Ascensores, cuando corresponda.
 14. Plano de Accesibilidad en caso de edificios a los que se refiere el Artículo 4.1.7. de esta Ordenanza, a una escala adecuada, que grafique el cumplimiento de las normas de accesibilidad universal y discapacidad que correspondan, detallando en éste los datos usados para el cálculo de cada rampa del proyecto incluyendo esquemas en planta y corte, además del trazado y ancho de la ruta accesible, incorporando, según sea el caso, los accesos del edificio, los recintos y áreas del edificio que esta ruta conecta.
 Se incorporará además una Memoria de Accesibilidad del proyecto suscrita por el arquitecto a través de la cual se demuestre el cumplimiento de las disposiciones de accesibilidad universal y discapacidad que corresponda al proyecto y otras que se desee incorporar en éste, tendientes al mismo fin.
 Los niveles y superficies declaradas serán responsabilidad del profesional competente suscriptor del proyecto.
 En los dibujos de las plantas, cortes y elevaciones se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado se admitirán planos a otra escala.
-Respecto de los antecedentes identificados con los números 7., 8., 10. y 11. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso.
+Respecto de los antecedentes identificados con los números 7., 8., 10. y 11. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso. Igualmente y cuando el proyecto contemple ascensores y otras instalaciones similares, se agregarán dos copias adicionales de la carpeta señalada en el numeral 13 de este artículo, con todos sus antecedentes.
 Las solicitudes de permiso de edificación de las construcciones industriales, de equipamiento, turismo y poblaciones, ubicadas fuera de los límites urbanos, deberán acompañar además de los antecedentes que señala este artículo, los informes favorables de la Secretaría Regional del Ministerio de Vivienda y Urbanismo y del Servicio Agrícola Ganadero.
 Se entienden incluidos en el permiso de edificación todas las autorizaciones o los permisos necesarios para la ejecución de una obra, tales como permisos de demolición, instalación de faenas, instalación de grúas y similares, cuando se hayan adjuntado los antecedentes respectivos.
