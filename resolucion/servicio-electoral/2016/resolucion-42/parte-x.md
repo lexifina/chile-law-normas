@@ -1,0 +1,3 @@
+1. Acógese la solicitud de constitución legal del "Partido Regionalista Independiente", las Regiones III de Atacama, VII del Maule, XIV de Los Ríos y XII de Magallanes y la Antártica Chilena.
+2. Recházase la solicitud de inscripción en el Registro de Partidos Políticos de la colectividad denominada "Partido Regionalista de los Independientes", las Regiones IV de Coquimbo y XI de Aisén del General Carlos Ibáñez del Campo.
+3. Anótese en el Registro de Partidos Políticos, la constitución legal del Partido Regionalista Independiente en las Regiones III de Atacama, VII del Maule, XIV de Los Ríos y XII de Magallanes y la Antártica Chilena, en la oportunidad legal.
