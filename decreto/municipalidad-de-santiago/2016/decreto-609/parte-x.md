@@ -1,0 +1,1 @@
+1.- Rectifíquese el decreto Secc. 2a Nº138, de fecha 18 de enero de 2016 , publicado en el D.O., con fecha 1º de febrero de 2016, eliminando en el punto 1, el texto: "Sector 6 Club Hípico-Parque O'Higgins,".
