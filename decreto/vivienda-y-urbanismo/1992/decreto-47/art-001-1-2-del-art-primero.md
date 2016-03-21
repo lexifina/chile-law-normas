@@ -13,6 +13,10 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Area urbana": superficie del territorio ubicada al interior del límite urbano, destinada al desarrollo armónico de los centros poblados y sus actividades existentes y proyectadas por el instrumento de planificación territorial.
 "Area verde": superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.
 "Area verde pública": bien nacional de uso público que reúne las características de área verde.
+"Ascensor": aparato elevador, tanto vertical como inclinado o funicular, instalado en forma permanente en edificios privados o públicos, que cuenta a lo menos con una cabina, para trasladar personas entre distintos pisos o niveles.
+"Ascensor inclinado o funicular": ascensor que se desplaza sobre rieles guía inclinados. El ascensor inclinado está constituido por una sola cabina cuya tracción se realiza mediante adherencia o arrastre. El funicular está compuesto de dos cabinas unidas entre sí por uno o más cables tractores y donde el movimiento de subida y bajada se realiza por efecto de contrapeso.
+"Ascensor especial": ascensor vertical destinado preferentemente a personas con discapacidad o movilidad reducida, cuya cabina permite el ingreso de una silla de ruedas, soporta una carga nominal de hasta 400 kg y circula a una velocidad nominal no superior a 0,4 m/seg. ni inferior a 0,15 m/seg.
+"Ascensor vertical": ascensor que se desplaza a lo largo de rieles guía verticales.
 "Asentamiento humano": lugar donde habita en forma permanente un grupo de personas, generalmente conformado por viviendas y otras construcciones complementarias.
 "Avenida": DEROGADO.
 "Bandejón": superficie libre entre las calzadas, que forma parte de la vía a la que pertenece.
@@ -75,12 +79,13 @@ a 100 personas.
 "Elementos de construcción no combustibles": aquellos que no se encienden ni alimentan la combustión bajo la acción del fuego, o bien, tienen una base estructural incombustible cubierta por un revestimiento de menos de 3 mm de espesor en el cual la propagación de la llama tiene una velocidad inferior a 5 m/min.
 "Elementos industriales para la construcción": piezas preparadas en fábrica para ser empleadas en obras, como bloques de hormigón, de cal y arena, de yeso, u otros materiales, puertas y ventanas.
 "Equipamiento": construcciones destinadas a complementar las funciones básicas de habitar, producir y circular, cualquiera sea su clase o escala.
+"Escalera mecánica": escalera motorizada inclinada, utilizada para subir o bajar personas, en que la superficie de transporte permanece horizontal.
 "Espacio público": bien nacional de uso público, destinado a circulación y esparcimiento entre otros.
 "Espesor de un muro": la dimensión de la sección de un muro, medida en forma transversal al plano de éste.
 "Establecimiento de bodegaje": lugar destinado al acopio de insumos o productos.
 "Estación de intercambio modal": inmueble destinado al intercambio de pasajeros entre distintos modos de transporte, tipos de servicios y/o vehículos de transporte público.
 "Estación de servicio automotor": lugar destinado a servicios de lavado y lubricación de automóviles, con o sin venta minorista de combustibles líquidos.
-"Estudio de ascensores": evaluación de cargas, flujos y demás aspectos técnicos que determinan las características de diseño de la instalación de ascensores, para satisfacer las necesidades de un proyecto de edificación, suscrito por un profesional especialista o por el fabricante.
+"Estudio de ascensores": documento escrito que contiene la evaluación de cargas, flujos y demás aspectos técnicos que determinan la cantidad de ascensores, tanto verticales como inclinados o funiculares, su diseño y características requeridas para satisfacer las necesidades de un proyecto de edificación, realizado en base a una simulación de tráfico de estos y suscrito por un profesional especialista.
 "Estudio de carga combustible": evaluación de los materiales, elementos, componentes, instalaciones y contenidos de un edificio y su clasificación, realizada conforme a las normas NCh 1916 y NCh 1993, suscrito por un profesional especialista.
 "Estudio de evacuación": evaluación de los sistemas de evacuación de una edificación en caso de emergencia, que garantice la salida de las personas, conforme a la carga de ocupación del proyecto, suscrito por un profesional especialista.
 "Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.
@@ -103,12 +108,13 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Local": recinto cubierto, parcial o totalmente cerrado.
 "Lote": superficie de terreno continua resultante del proceso de división y urbanización del suelo, o de modificaciones, anexiones o sustracciones de la misma.
-"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de sitios resultantes, que requiere la ejecución de obras de urbanización.
+"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de predios resultantes, cuyo proyecto contempla la apertura de nuevas vías públicas, y su correspondiente urbanización.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
 "Mansarda": espacio habitable bajo los planos inclinados de la techumbre de una edificación.
 "Manzana": predio o conjunto de predios rodeados de bienes nacionales de uso público.
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
 "Modificación de proyecto": variantes, alteraciones o cambios que se solicite introducir a un proyecto o a una obra de construcción entre la fecha del permiso y la recepción definitiva de las obras, signifiquen o no un aumento de superficie, o cambios en la clasificación o destino de las construcciones.
+"Montacarga": aparato elevador, que se desplaza a lo largo de rieles guía, destinado exclusivamente al transporte de carga, provisto de una cabina, plataforma o similar, cuya botonera de control está fuera de ésta.
 "Monumento Nacional": edificio, conjunto o área declarada como tal conforme a la ley Nº 17.288 sobre Monumentos Nacionales, mediante decreto del Ministerio de Educación.
 "Muro cortafuego": el que cumple con la resistencia al fuego requerida según el caso, de acuerdo con el artículo 4.3.3. de esta Ordenanza.
 "Muro de separación": el que divide un predio o un edificio de un mismo dueño.
@@ -155,12 +161,14 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Proyecto residencial": aquel en que el destino habitacional es superior al 70% de la superficie total edificada.
 "Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
 "Puerta de escape": puerta de salida que forma parte de un sistema de evacuación.
+"Rampa mecánica": instalación motorizada para el trasporte de personas en que la superficie de transporte permanece paralela a la dirección del movimiento, y es ininterrumpida.
 "Rasante": recta imaginaria que, mediante un determinado ángulo de inclinación, define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.
 "Recinto": espacio abierto o cerrado destinado a una o varias actividades.
 "Reconstrucción": DEROGADO.
 "Reconstrucción de un inmueble": volver a construir total o parcialmente un edificio o reproducir una construcción preexistente o parte de ella que formalmente retoma las características de la versión original.
 "Red vial básica": conjunto de vías existentes, que por su especial importancia para el transporte urbano, pueden ser reconocidas como tales en los instrumentos de planificación territorial.
 "Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.
+"Registro de la Ley Nº 20.296": el Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, tanto verticales como inclinados o funiculares, montacargas y escaleras o rampas mecánicas, creado por la ley Nº 20.296.
 "Rehabilitación de un inmueble": recuperación o puesta en valor de una construcción, mediante obras y modificaciones que, sin desvirtuar sus condiciones originales, mejoran sus cualidades funcionales, estéticas, estructurales, de habitabilidad o de confort.
 "Remodelación de un inmueble": modificación interior o exterior de una construcción para adecuarla a nuevas condiciones de uso mediante transformación, sustracción o adición de elementos constructivos o estructurales, conservando los aspectos sustanciales o las fachadas del inmueble original.
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
