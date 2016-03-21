@@ -92,7 +92,7 @@ Instalaciones domiciliarias de agua potable y desagües.
 Instalaciones eléctricas interiores.
 Instalaciones interiores de gas.
 Calefacción central y agua caliente.
-Ascensores y montacargas.
+Ascensores, montacargas y escaleras o rampas mecánicas.
 Pavimentación de calzadas interiores.
 Instalaciones interiores de telecomunicaciones
 TITULO 6 REGLAMENTO ESPECIAL DE VIVIENDAS ECONOMICAS
