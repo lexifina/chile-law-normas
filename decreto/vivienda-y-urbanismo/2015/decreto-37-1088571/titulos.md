@@ -1,0 +1,1 @@
+Artículo segundo: Disposiciones Transitorias
