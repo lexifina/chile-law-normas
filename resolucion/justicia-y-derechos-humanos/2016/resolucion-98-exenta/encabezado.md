@@ -1,0 +1,10 @@
+DELÉGASE EN EL JEFE DE DEPARTAMENTO ARCHIVO GENERAL Y EN LOS/AS FUNCIONARIOS/AS DEL SUBDEPARTAMENTO DE REGISTROS DE VEHÍCULOS MOTORIZADOS QUE SE INDIVIDUALIZAN, LA FACULTAD PARA FIRMAR ÓRDENES DE SERVICIO Y OTROS DOCUMENTOS, Y DÉJASE SIN EFECTO EN SU PARTE PERTINENTE LA RESOLUCIÓN EXENTA QUE INDICA
+Santiago, 8 de marzo de 2016.- Hoy se resolvió lo que sigue:
+Núm. 98 exenta.
+Vistos:
+Lo dispuesto en el DFL Nº1/19.653 que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº19.477, Orgánica del Servicio de Registro Civil e Identificación, en su artículo 7º, letras k) y o); en la ley Nº19.880, que Establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; lo señalado en el dictamen Nº34.583 de 2009, sobre la posibilidad que los empleados a contrata de este Servicio puedan realizar labores de jefatura, y en la resolución Nº 1.600 de 2008, que establece normas sobre exención del trámite de toma de razón, estas últimas dos normativas de la Contraloría General de la República.
+Considerando:
+1. Que, por resolución exenta Nº373 de fecha 21 de enero de 2013, "Delégase a funcionarios del Departamento Archivo General la facultad para firmar Órdenes de Servicio y otros documentos, y déjase sin efecto resoluciones exentas que indica", se delegó en el Jefe del Departamento Archivo General y en las personas que se indican, la facultad de firmar Órdenes de Servicio y otros documentos con respecto a las materias que en la misma se describen;
+2. Que, durante la vigencia de la resolución citada en el considerando anterior, se han producido cambios de diversa naturaleza, los que hacen necesario actualizar su contenido, y
+3. Que, se ha estimado necesario dictar una resolución exenta separada, para cada uno de los Subdepartamentos y Unidades que dependen del Departamento Archivo General, a fin de dejar sin efecto, en el evento que se requiera, sólo aquella resolución exenta que debe ser objeto de actualización,
+Resuelvo:
