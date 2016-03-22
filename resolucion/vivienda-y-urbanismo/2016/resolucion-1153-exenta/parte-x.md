@@ -1,0 +1,4 @@
+1. Modifícase el Resuelvo Nº 2 de la resolución exenta Nº 2.577, de 29 de octubre de 2013 , de esta Secretaría Ministerial de Vivienda y Urbanismo, en el sentido de reemplazar en la tabla inserta, las filas correspondientes al Proyecto Habitacional, Las Canteras II Copropiedad G, código Rukan 65.044.006-4, de la comuna de Huechuraba, por la siguiente:
+.
+2. Modifícase en lo pertinente la nómina de postulantes mencionada en el Resuelvo 3, de la resolución exenta Nº 2.577, las que se entenderán formar parte integrante de la presente resolución, cuyas nóminas se adjuntan.
+3. Establécese que la resolución exenta Nº 2.577 de 29 de octubre de 2013, de esta Secretaría Ministerial y sus modificaciones posteriores, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
