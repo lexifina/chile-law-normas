@@ -275,3 +275,10 @@ de la Municipalidad de
 La Reina, respecto de
 situaciones de emergencia
 que ocurran en dicha comuna.
+1420 Fono Emergencia La recepción de llamadas
+Coquimbo atendidas por personal de
+la Dirección de Seguridad
+Ciudadana de la Municipalidad
+de Coquimbo, respecto de
+situaciones de emergencia que
+ocurran en dicha comuna.
