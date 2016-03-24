@@ -1,2 +1,2 @@
-Artículo 13°. La Solicitud de cualquier tipo de préstamo será suscrita, además del afiliado, por dos codeudores solidarios, que sean funcionarios de planta del Servicio Nacional de Geología y Minería con una remuneración igual o superior a la del solicitante. Uno de ellos, al menos, deberá ser afiliado al Bienestar.
-Para solicitar cualquier tipo de préstamo el afiliado deberá tener por lo menos seis meses de afiliación ininterrumpida al Bienestar.
+Artículo 13°. La Solicitud de cualquier tipo de préstamo será suscrita, además del afiliado, por un codeudores solidarios, que sean funcionarios de planta del Servicio Nacional de Geología y Minería con una remuneración igual o superior a la del solicitante. Uno de ellos, al menos, deberá ser afiliado al Bienestar.
+Para solicitar cualquier tipo de préstamo el afiliado deberá tener por lo menos tres meses de afiliación ininterrumpida al Bienestar.
