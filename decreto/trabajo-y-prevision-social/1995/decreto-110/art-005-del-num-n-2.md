@@ -1,3 +1,3 @@
 Artículo 5°. El Consejo Administrativo celebrará sesiones ordinarias y extraordinarias. En las sesiones extraordinarias sólo podrán tratarse las materias determinadas en la convocatoria o en el acuerdo que las origina.
-Las sesiones ordinarias se celebrarán una vez al mes, en el día y hora que fijen sus miembros.
+Las sesiones ordinarias se celebrarán cada dos meses, en el día y hora que fije el Consejo Administrativo
 Las sesiones extraordinarias se celebrarán cada vez que las convoque el Presidente, de oficio o a petición escrita de la mayoría de los miembros en ejercicio del Consejo Administrativo, o por acuerdo de éste. El Jefe del Bienestar efectuará las citaciones por escrito a las sesiones ordinarias y extraordinarias, previo acuerdo con los representantes de la Institución.
