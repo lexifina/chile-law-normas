@@ -1,0 +1,2 @@
+Artículo 20º bis. El Bienestar podrá suscribir convenios de cooperación con organizaciones, que sean de carácter social, deportivos, recreativos, educacional, salud y/o cultural, así como también con otros Servicios de Bienestar, en lo que respecta a casas de huésped, centros de veraneo, casinos, centros recreacionales, entre otros.
+Todos los beneficios y/o asignaciones descritas en el presente Reglamento y que otorgue el Bienestar serán entregados siempre y cuando sus recursos presupuestarios lo permitan (incluye bonos, asignaciones y préstamos).
