@@ -1,0 +1,17 @@
+1.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos, sin la obligación de llevar el disco estatal impreso, a los vehículos asignados a los Gabinetes del Sres. Ministro y Subsecretario de Obras Públicas, que a continuación se individualizan:
+- Vehículo : Automóvil
+- Marca : Hyundai
+- Modelo : Sonata NF GLS 2.4 Aut.
+- Año : 2008
+- Color : Plateado
+- Motor N° : G4KC7737012
+- Chasis : KMHEU41CP8A78115
+- Placa única : BKLF.22-6
+- Vehículo : Station Wagon
+- Marca : Chevrolet
+- Modelo : Captiva LT AWD 2.4
+- Año : 2015
+- Color : Gris Granito Metálico
+- Motor N° : LE9141490039
+- Chasis : KL1FC5DU8EB047114
+- Placa Única : GYSY.79-7
