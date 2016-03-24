@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención que Suprime la Exigencia de Legalización de Documentos Públicos Extranjeros, adoptada en La Haya, Países Bajos, el 5 de octubre de 1961; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
