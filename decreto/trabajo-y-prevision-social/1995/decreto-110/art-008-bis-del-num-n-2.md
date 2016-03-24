@@ -1,1 +1,1 @@
-Artículo 8º Bis.- El Bienestar podrá contratar seguros adicionales de salud a través de compañías de seguros, con el fin de otorgar mejores beneficios a sus afiliados, y además, podrá incluir seguros que cubran enfermedades catastróficas y de Vida.
+Artículo 8º Bis.- El Bienestar podrá contratar seguros adicionales de salud, vida y/o dental a través de compañías de seguros, con el fin de otorgar mejores beneficios a sus afiliados y/o cargas familiares reconocidas en la institución. Y además podrá incluir seguros que cubran enfermedades catastróficas.

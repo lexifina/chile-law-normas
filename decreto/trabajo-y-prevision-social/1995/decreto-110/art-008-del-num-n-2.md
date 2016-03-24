@@ -15,3 +15,4 @@ m) Atención de urgencia, primeros auxilios y enfermería;
 n) Atención obstétrica;
 ñ) Traslado de enfermos, y
 o) Insumos necesarios para el otorgamiento de las prestaciones de las letras b), d), g), h), i), j) y m), precedentes.
+p) Consulta de Nutricionista (con diagnóstico médico por obesidad o derivado de alguna enfermedad crónica) e insumos necesarios para el otorgamiento de esta prestación.
