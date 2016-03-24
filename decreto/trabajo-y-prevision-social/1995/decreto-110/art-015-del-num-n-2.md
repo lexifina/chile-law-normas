@@ -1,1 +1,1 @@
-Artículo 15°. Las cuotas que el afiliado adeude al Bienestar por préstamos o por concepto de crédito de casas comerciales, no podrán en ningún caso exceder del 40% de su remuneración imponible para pensiones.
+Artículo 15°. Las cuotas que el afiliado adeude al Bienestar por préstamo o por concepto de crédito de casas comerciales, no podrá en ningún caso exceder del 15% del total de la remuneración percibida en el mes.
