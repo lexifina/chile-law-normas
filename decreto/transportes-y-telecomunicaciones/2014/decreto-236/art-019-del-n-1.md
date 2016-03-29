@@ -1,0 +1,1 @@
+Artículo 19.- Durabilidad. El etilómetro evidencial deberá mantener la estabilidad de sus características metrológicas a lo largo de un período de tiempo no menor al período de verificación establecido para el equipo.
