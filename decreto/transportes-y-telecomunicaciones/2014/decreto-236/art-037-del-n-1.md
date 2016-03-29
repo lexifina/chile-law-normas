@@ -1,0 +1,3 @@
+Artículo 37.- Almacenamiento automático. Los datos de medición se deben almacenar automáticamente cuando se ha completado la medición. Cuando el valor final resulta de un cálculo, todos los datos necesarios para el cálculo se deben almacenar de forma automática con el resultado final.
+El dispositivo contará con suficiente memoria para almacenar al menos mil (1.000) pruebas y se deberá asegurar que los datos no se dañen bajo condiciones normales de almacenamiento.
+El equipo deberá contar con un mecanismo de alerta en caso que la capacidad de almacenamiento sea escasa, para proceder a descargar la información contenida en el equipo para su respaldo.
