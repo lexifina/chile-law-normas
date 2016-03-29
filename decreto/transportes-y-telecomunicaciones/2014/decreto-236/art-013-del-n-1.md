@@ -1,0 +1,1 @@
+Artículo 13.- Se entiende como pequeña diferencia en la concentración en masa de alcohol aquella que se presenta entre gases de prueba sucesivos de la Tabla Nº 6, y grandes diferencias a aquellas que se dan entre gases de pruebas no sucesivos de la Tabla Nº 6.

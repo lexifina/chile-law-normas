@@ -1,0 +1,2 @@
+Artículo 29.- Continuidad de la exhalación. El etilómetro evidencial deberá detectar la continuidad de la exhalación en las condiciones de operación y dará una indicación si se interrumpe el flujo de aire espirado entre el comienzo y el final de la toma de muestras. Una señal indicará la discontinuidad de la exhalación y el equipo no entregará ningún resultado.
+La exhalación se considerará interrumpida si el flujo es inferior al declarado en las condiciones de exhalación, señaladas en el artículo 16 precedente.

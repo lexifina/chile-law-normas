@@ -1,0 +1,2 @@
+Artículo 6.- Unidades de medida. El etilómetro evidencial expondrá e imprimirá los resultados de medición en términos de concentración en masa de alcohol en un volumen determinado de sangre. Para dichos efectos, las unidades empleadas corresponderán a gramos de alcohol por litro de sangre (g/L), de acuerdo a la correlación establecida para fines de este Reglamento.
+El marcador decimal indicado en la pantalla del instrumento o en la impresión que éste genere, deberá ser una coma (,) en la línea de lectura.
