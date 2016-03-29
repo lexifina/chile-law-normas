@@ -1,0 +1,1 @@
+Artículo 12.- Efecto de memoria con grandes o pequeñas diferencias en la concentración en masa. El efecto de memoria será menor que 0,010 mg/L de alcohol en aire espirado (equivalente a 0,020 g/L de alcohol en sangre) cuando la prueba se lleva a cabo de acuerdo con los valores de concentración referencial entregados en el Título III de este Reglamento.
