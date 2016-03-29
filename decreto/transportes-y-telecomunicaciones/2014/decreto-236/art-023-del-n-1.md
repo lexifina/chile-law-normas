@@ -1,0 +1,1 @@
+Artículo 23.- El instrumento debe contar con un sistema de conversión, de acuerdo al factor de correlación correspondiente, definido en el presente Reglamento, para expresar los resultados en gramos de alcohol por litro de sangre (g/L).
