@@ -1,0 +1,1 @@
+Artículo 55.- Historial del equipo. Se deberá tener para cada etilómetro evidencial su "Historial del equipo", en el cual se deberá consignar la información correspondiente a su identificación, descripción e historial de verificaciones a las cuales ha sido sometido, reparaciones o modificaciones autorizadas u otros, así como también su puesta en marcha, destinación y uso.

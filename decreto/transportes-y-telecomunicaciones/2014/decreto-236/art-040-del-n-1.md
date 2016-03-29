@@ -1,0 +1,2 @@
+Artículo 40.- Instrucciones adicionales. El equipo será capaz de usarse bajo condiciones de higiene satisfactorias. Debe estar equipado con boquillas desechables para cada medición, envasadas individualmente.
+El sistema de muestreo del etilómetro evidencial, incluyendo la boquilla, estará diseñado de modo que el sujeto de la medición evite la inhalación de aire contaminado procedente de usos anteriores e impida que se depositen gotas que entren en el equipo.
