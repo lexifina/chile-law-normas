@@ -1,0 +1,4 @@
+Artículo 32.- Protección contra el fraude del software. Los datos de medición, los programas informáticos necesarios para las características de las mediciones y los parámetros de importancia metrológica almacenados o transmitidos deberán ser protegidos adecuadamente contra cualquier tipo de intervención o adulteración, ya sea accidental o intencionada.
+La protección de software comprende el sellado apropiado por medios mecánicos, electrónicos y/o medios criptográficos, haciendo una intervención no autorizada imposible o evidente.
+El fabricante del instrumento de medición documentará todas las funciones del programa que pueden ser activadas a través de la interfaz de usuario. No existirán funciones ocultas.
+Para fines de verificación, los ajustes de parámetros actuales deben ser capaces de ser visualizados o impresos.

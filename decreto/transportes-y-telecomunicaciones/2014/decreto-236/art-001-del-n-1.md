@@ -1,0 +1,1 @@
+Artículo 1.- El presente Reglamento fija las características técnicas que deberán cumplir los instrumentos destinados a realizar pruebas respiratorias evidenciales, a fin de acreditar la presencia de alcohol en el organismo y su dosificación.

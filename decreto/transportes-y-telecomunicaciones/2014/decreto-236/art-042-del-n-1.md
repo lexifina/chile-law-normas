@@ -1,0 +1,1 @@
+Artículo 42.- Requerimientos metrológicos para la verificación y aprobación de modelo. Los equipos deberán satisfacer los requerimientos para las pruebas o ensayos de aprobación de modelo y verificaciones, señaladas en el presente Título.

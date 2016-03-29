@@ -1,0 +1,1 @@
+Artículo 30.- Alcohol en el tracto respiratorio superior. El etilómetro evidencial deberá estar equipado con una función que detecte y señale automáticamente si el resultado de la medición es influenciado por la presencia de alcohol en el tracto respiratorio superior.
