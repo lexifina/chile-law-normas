@@ -1,3 +1,0 @@
-1.- Desígnase a don Enrique Ignacio Marshall Rivera, RUT Nº 5.818.543-4, Vicepresidente del Consejo y del Banco Central de Chile, como Gobernador Suplente, en representación del Gobierno de Chile ante el Fondo Monetario Internacional, en remplazo de don José Manuel Marfán Lewis.
-2.- Déjase sin efecto el decreto supremo de Hacienda Nº 437 de 2010 , en la parte que designa a don José Manuel Marfán Lewis, como Gobernador Suplente, en representación del Gobierno de Chile, ante el Fondo Monetario Internacional.
-3.- Por razones impostergables de buen servicio, la persona que se designa deberá asumir sus funciones a contar de la fecha del presente decreto, sin esperar su total tramitación.
