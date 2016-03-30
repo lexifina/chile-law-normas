@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al sitio donde se encontraron los cuerpos de Víctor Jara, Littré Quiroga y otras tres personas que no han sido identificadas, ubicado en la comuna de Lo Espejo, provincia de Santiago, Región Metropolitana.
+El área del polígono protegido tiene una superficie aproximada de 16.772,33 mts.2, según se delimita por el polígono A-B-C-D-A del plano adjunto, que forma parte del presente decreto.
