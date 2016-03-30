@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 3.723, (V. y U.), de 2011 , y sus modificaciones, en el sentido de reemplazar los guarismos "11.734", "13.484" y "14.557" por "12.665", "14.235" y "14.596", respectivamente.
