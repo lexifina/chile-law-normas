@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al buque vapor "Amadeo" ubicado en el kilómetro 65 de la ruta CH-255, en el borde costero de la comuna de San Gregorio, provincia de Magallanes, Región de Magallanes y de la Antártica Chilena.
