@@ -1,0 +1,3 @@
+1. Acógese la solicitud de constitución legal del "Partido Izquierda Ciudadana de Chile", en formación, en las regiones XV de Arica y Parinacota; I de Tarapacá, VI del Libertador Bernardo O'Higgins y VII del Maule.
+2. Recházase la solicitud de inscripción en el Registro de Partidos Políticos de la colectividad denominada "Partido Izquierda Ciudadana de Chile", en formación, en las Regiones II de Antofagasta, III de Atacama y IX de la Araucanía.
+3. Anótese en el Registro de Partidos Políticos, la constitución legal del Partido Izquierda Ciudadana de Chile en las regiones XV de Arica y Parinacota; I de Tarapacá, VI del Libertador Bernardo O'Higgins y VII del Maule, en la oportunidad legal.
