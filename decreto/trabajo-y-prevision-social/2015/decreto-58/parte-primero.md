@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 1 de noviembre del año 2015, a doña Victoria Inés Fariña Concha, RUT 11.897.243-0, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región del Biobío, en grado 5 planta de la EUS, del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Concepción.
