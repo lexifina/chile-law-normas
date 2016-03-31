@@ -1,4 +1,4 @@
-1. Rectifíquense los montos indicados en las columnas "A.T.", "Total A.T. UF" y "Total UF" contenidas en la tabla inserta en el resuelvo Nº 2 de la resolución exenta Nº 649, de fecha 24.07.2015, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena , que aprobó la nómina de postulantes seleccionados del mes de junio de 2015, según lo siguiente:
+1. Rectifíquense los montos indicados en las columnas "A.T.", "Total A.T. UF" y "Total UF" contenidas en la tabla inserta en el resuelvo Nº 2 de la resolución exenta Nº 649, de fecha 24.07.2015, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados del mes de junio de 2015, según lo siguiente:
 .
 2. Rectifíquense los montos indicados en las columnas "Recursos Selección de Junio" y "Total Saldo Recursos 2015 UF" contenidas en la tabla inserta en el resuelvo Nº 3 de la resolución exenta Nº 649, de fecha 24.07.2015, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de junio de 2015, según lo siguiente:
 .
