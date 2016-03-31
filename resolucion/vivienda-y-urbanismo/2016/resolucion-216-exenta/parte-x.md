@@ -1,6 +1,0 @@
-1. Modifíquese los montos indicados en las columnas "A.T." y "Total UF", contenidas en la tabla inserta en el resuelvo Nº6, de la resolución exenta Nº153 de fecha 03.03.2016 , de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de diciembre de 2015, según lo siguiente:
-.
-2. Modifíquese el monto indicado en las columnas "Diciembre", "Recursos Asistencia Técnica año 2014 (UF)" y "Total Saldo Recursos 2015 (UF)" contenidas en la tabla inserta en el resuelvo Nº 7 de la resolución exenta Nº 153, de fecha 03.03.2016 , de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de diciembre de 2015, según lo siguiente:
-.
-3. Impútese la diferencia de recursos de 657 UF correspondientes a Asistencia Técnica del año 2014 y 498 UF de Asistencia Técnica del año 2015, producida con esta modificación, a los recursos autorizados en la Región de Magallanes y Antártica Chilena para el Programa de Protección del Patrimonio Familiar año 2016.
-4. Establécese que en todo lo no modificado, se mantiene vigente lo dispuesto en la resolución exenta Nº 153, de fecha 03.03.2016, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena.
