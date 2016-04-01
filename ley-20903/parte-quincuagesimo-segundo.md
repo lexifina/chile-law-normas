@@ -1,0 +1,1 @@
+Artículo quincuagésimo segundo.- El Presidente de la República enviará uno o más proyectos de ley que regulen la educación superior, los que incluirán normas particulares para la formación inicial docente.
