@@ -1,5 +1,5 @@
 "Título I Incremento de las remuneraciones docentes
-Capítulo I Aumento de la bonificación proporcional
+Capítulo I Aumento de la bonificación proporcional. Derogado.
 Capítulo II Remuneración total mínima
 Capítulo III
 Párrafo 1º Incrementos de la subvención
