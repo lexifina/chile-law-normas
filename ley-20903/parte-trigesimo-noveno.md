@@ -1,0 +1,1 @@
+Artículo trigésimo noveno.- El Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas deberá implementar el instrumento de evaluación señalado en el artículo anterior el año 2016, para los respectivos reconocimientos de tramo a partir del año 2017, de acuerdo al artículo trigésimo séptimo transitorio.
