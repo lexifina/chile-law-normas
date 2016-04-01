@@ -1,0 +1,1 @@
+Artículo sexagésimo primero.- La Agencia de la Calidad de la Educación comenzará a ejercer las facultades que le conceden los artículos 19 K y 19 L del decreto con fuerza de ley Nº1, de 1996, del Ministerio de Educación, a contar del inicio del año 2017.
