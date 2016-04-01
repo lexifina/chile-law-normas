@@ -1,0 +1,1 @@
+Primero. Apruébase el Plan Integrado de Fiscalización para la Gestión de Episodios Críticos del Plan de Prevención y Descontaminación Atmosférica de la Región Metropolitana, cuyo texto es del siguiente tenor.
