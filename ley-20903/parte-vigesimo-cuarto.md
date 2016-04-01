@@ -1,0 +1,1 @@
+Artículo vigésimo cuarto.- A los docentes que a la fecha de entrada en vigencia de esta ley se desempeñen en establecimientos particulares subvencionados, les será aplicable lo dispuesto en el artículo quinto transitorio, en lo que resulte pertinente.
