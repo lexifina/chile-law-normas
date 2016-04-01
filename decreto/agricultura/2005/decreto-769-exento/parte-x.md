@@ -28,8 +28,7 @@ Técnica ELISA
 Anticuerpo 0,1063
 18 Diarrea Viral Bovina (DVB)
 Antígeno 0,1294
-19 Síndrome Respiratorio Reproductivo
-Porcino (PRRS) 0,1210
+19 Eliminado.
 20 Leucosis Enzoótica Bovina 0,0727
 21 TGE-Gastroenteritis Transmisible
 Porcina 0,0967
@@ -86,8 +85,7 @@ el KIT ELISA de Diagnóstico) UTM
 09 Leucosis Aviar Cepa J 0,041
 10 Diarrea Viral Bovina (DVB) Anticuerpo 0,041
 11 Diarrea Viral Bovina (DVB) Antígeno 0,041
-12 Síndrome Respiratorio Reproductivo
-Porcino 0,041
+12 Eliminado.
 13 Leucosis Enzoótica Bovina 0,041
 14 TGE-Gastroenteritis Transmisible
 Porcina 0,041
