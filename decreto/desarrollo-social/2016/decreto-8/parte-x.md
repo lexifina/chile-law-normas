@@ -1,0 +1,1 @@
+Establécese como Subrogante de la Ministra Directora del Servicio Nacional de la Mujer, doña Claudia Pascual Grau, RUT Nº 12.238.818-2, al Presidente del Consejo de la Cultura y de las Artes, don Ernesto Ottone Ramírez, RUT Nº 12.248.027-5, entre los días 30 de enero al 12 de febrero del presente año, ambas fechas inclusive.
