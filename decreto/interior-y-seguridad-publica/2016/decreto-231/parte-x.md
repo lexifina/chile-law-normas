@@ -1,0 +1,3 @@
+1. Nómbrase como Intendenta de la Región del Libertador Bernardo O'Higgins Riquelme, en calidad de suplente, a contar del 4 de marzo de 2016 y mientras el cargo se mantenga vacante, a doña Teresa Mercedes del Carmen Núñez Cornejo, cédula nacional de identidad Nº 10.267.323-9, Gobernadora de la Provincia de Cardenal Caro.
+2. Por razones impostergables de buen servicio, la señora Núñez Cornejo deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
