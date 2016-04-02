@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de febrero de 2016, la renuncia voluntaria presentada por el Sr. Eduardo Lara Cornejo, RUN Nº 6.533.156-K, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región de Coquimbo.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
