@@ -1,0 +1,1 @@
+Confiérese el Patrocinio del Gobierno a la "2ª Feria Otoño Invierno - Araucanía 2016", organizada por la Sociedad de Fomento Agrícola de Temuco - Asociación Gremial, RUT Nº 81.389.900-0, que se llevará a efecto desde el 1 al 3 de abril de 2016, en el Parque de Exposiciones "Charles Caminondo Echart", ubicado en la comuna de Temuco, Región de la Araucanía.
