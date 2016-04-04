@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el año 2016, en forma extraordinaria, el Minvu podrá seleccionar localidades, que reúnan los requisitos señalados en el artículo 2° del presente decreto para ser atendidas por el Programa, sea que éstas cuenten o no con una propuesta de Plan de Desarrollo de la Localidad, en este último caso el referido Plan será elaborado con cargo al Programa.
