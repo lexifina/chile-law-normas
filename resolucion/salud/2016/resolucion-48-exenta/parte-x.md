@@ -1,0 +1,1 @@
+Por resolución exenta Nº 48, de 15 de enero de 2016, de este Instituto, se Determina la Estructura Orgánica del Instituto de Salud Pública de Chile y reemplaza las resoluciones exentas Núms. 335/2011 y 292/2014, y sus modificaciones posteriores, cuyo texto completo se encuentra disponible en la página web del Instituto www.ispch.cl.-
