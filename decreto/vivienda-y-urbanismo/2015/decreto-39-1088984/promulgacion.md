@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.- Luis F. Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Jaime Romero Álvarez, Subsecretario de Vivienda y Urbanismo.
