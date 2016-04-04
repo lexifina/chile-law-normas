@@ -2,7 +2,7 @@ I.- Declárase como nuevas áreas afectadas por marea roja la totalidad de las �
 . Cierre Completo al interior del Canal Lemuy desde Longitud 73°34'36" W hacia el W (Carta SHOA 7370)
 . Cierre Completo al interior del Canal Yal desde Longitud 73°31'09" W hacia el W (Carta SHOA 7430)
 . Segunda área afectada a todo el polígono dentro de las siguientes coordenadas del borde de la Isla Apiao: Bahía Pilcomayo desde Punta Huechupiao hasta Punta Sin Nombre, Latitud 42°37'04", Longitud 73°15'06" W, incluyendo el Estero Pellu (Carta SHOA 7430).
-II.- Manténgase vigente el numeral II de la resolución sanitaria N° 309, del 10 de marzo de 2016 , en el sentido de permitir la recolección, captura y extracción de mariscos de bancos naturales ubicados dentro del área de Auchemó, Provincia de Palena, establecida con las siguientes coordenadas geográficas:
+II.- Manténgase vigente el numeral II de la resolución sanitaria N° 309, del 10 de marzo de 2016, en el sentido de permitir la recolección, captura y extracción de mariscos de bancos naturales ubicados dentro del área de Auchemó, Provincia de Palena, establecida con las siguientes coordenadas geográficas:
 A: Latitud 42°57,5'00" Sur, Referencia Pta. Becerra, Longitud 72°50'00" Oeste.
 B: Latitud 43°02'00" Sur, Longitud 72°53'00" Oeste.
 III.- Aplíquese la medida sanitaria de prohibición de recolección y captura de todos los mariscos bivalvos (tales como cholga, chorito, choro, almejas, ostras, huepo o navaja de mar, navajuela, ostión, etc.), como así también picoroco y loco, provenientes de la totalidad del área geográfica definida en numeral I de la presente resolución.
