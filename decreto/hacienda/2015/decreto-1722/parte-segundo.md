@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 211, del Ministerio de Hacienda, de 2005 , que aprobó el reglamento para la tramitación y otorgamiento de permisos de operación de casinos de juego, sin perjuicio de lo dispuesto en el artículo primero transitorio de la ley 20.856.
