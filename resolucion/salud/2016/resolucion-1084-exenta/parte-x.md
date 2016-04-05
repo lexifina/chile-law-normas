@@ -1,0 +1,1 @@
+1. Establécese que el régimen que corresponde aplicar al producto Lypness Bebida, es el propio de los alimentos. Por lo tanto, deberá regirse por las disposiciones del Reglamento Sanitario de los Alimentos, DS N° 977 de 1996, del Ministerio de Salud.
