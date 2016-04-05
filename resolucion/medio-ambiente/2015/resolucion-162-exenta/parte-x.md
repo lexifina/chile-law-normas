@@ -1,0 +1,1 @@
+Poner término al procedimiento de elaboración de la norma de emisión de ruido generado por actividades de construcción iniciado por resolución exenta N° 1.477, de 6 de diciembre de 2002 , de la Comisión Nacional del Medio Ambiente.
