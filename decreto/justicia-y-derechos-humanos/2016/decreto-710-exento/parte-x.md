@@ -1,0 +1,1 @@
+Rectifíquese el decreto exento N° 295, de 25 de enero de 2016, de Justicia , en el sentido que en su párrafo N° 5, la expresión "bajo el número 552, Repertorio número 2866-2015", debe ser reemplazada por la siguiente: "bajo el número 551, Repertorio número 2865-2015".
