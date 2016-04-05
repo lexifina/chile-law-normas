@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al Teatro Victoria de Curicó, ubicado en calle Yungay Nº 620, comuna y provincia de Curicó, Región del Maule.
+El área protegida tiene una superficie aproximada de 624,81 mts.² y una superficie construida de 1.148 mts.² como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
