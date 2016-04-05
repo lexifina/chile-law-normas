@@ -1,9 +1,0 @@
-DA INICIO A LA ELABORACION DE NORMA DE EMISION DE MATERIAL PARTICULADO Y GASES PARA GRUPOS ELECTROGENOS EN LA REGION METROPOLITANA
-Núm. 761 exenta.- Santiago, 28 de marzo de 2006.- Vistos: Lo solicitado por oficio Nº 855, de 17 de marzo de 2006, del Director Regional de Conama RM, señor Pablo Badenier; lo dispuesto en la ley Nº 19.300, sobre Bases del Medio Ambiente; lo prescrito en el decreto supremo 93, de 1995, del Ministerio Secretaría General de la Presidencia, que aprueba el Reglamento para la Dictación de Normas de Calidad y de Emisión; lo dispuesto en el D.S. Nº 58, de 2003, del mismo Ministerio, que aprueba el Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana, y
-Considerando:
-Que en sesión de 16 de julio de 2004, el Consejo Directivo de la Comisión Nacional del Medio Ambiente aprobó el Noveno Programa Priorizado de Normas, propuesto por su Directora Ejecutiva.
-Que con fecha 1 de septiembre de 2004 se publicó un extracto del Noveno Programa Priorizado de Normas en el Diario Oficial.
-Que en sesión de fecha 28 de febrero de 2006, el Consejo Directivo de la Comisión Nacional del Medio Ambiente, reunido en sesión ordinaria, ha adoptado el acuerdo Nº 297/2006, por el cual se aprueba el cambio de denominación de la norma incluida en el Noveno Programa Priorizado de Normas Ambientales: "Norma de Emisión de gases para fuentes categorizadas como grupos electrógenos y turbinas a Gas", pasando a denominarse:
-"Norma de Emisión de Material Particulado y Gases para Grupos Electrógenos en la Región Metropolitana".
-Que de conformidad con lo preceptuado en el artículo 11º del D.S. Nº 93, de 1995, del Ministerio Secretaría General de la Presidencia, corresponde a esta Dirección Ejecutiva dictar la resolución pertinente que permita dar inicio al proceso de elaboración del anteproyecto de norma.
-R e s u e l v o:
