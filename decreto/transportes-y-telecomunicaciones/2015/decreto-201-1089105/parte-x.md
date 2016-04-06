@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de noviembre de 2015, la renuncia voluntaria a don Manuel Eduardo Morales González, RUN: 9.089.815-9, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
