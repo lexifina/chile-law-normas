@@ -1,0 +1,7 @@
+OTORGA A EMPRESA ANDES MAINSTREAM SpA, CONCESIÓN DEFINITIVA PARA ESTABLECER EN LA REGIÓN DE ANTOFAGASTA, PROVINCIA DE ANTOFAGASTA, COMUNA DE ANTOFAGASTA, LA LÍNEA DE TRANSMISIÓN DENOMINADA "CERRO TIGRE - TIGRE"
+Núm. 12.- Santiago, 3 de febrero de 2016.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 0802, ACC 1272803, DOC 106798, de fecha 20 de enero de 2016; lo dispuesto en el decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord Nº 0802, ACC 1272803, DOC 106798, de fecha 20 de enero de 2016, el que pasa a formar parte del presente acto administrativo, y de acuerdo a lo dispuesto en los artículos 19° y 41° de la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
