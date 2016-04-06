@@ -10,13 +10,10 @@ de O'Higgins
 Ovalle (Alameda)
 b) EJE SAN DIEGO - BANDERA
 Eliminado.
-c) EJE SAN ANTONIO - SAN FRANCISCO
+c) SAN FRANCISCO
 Vía Desde Hasta Sentido Vía
 Exclusiva
-San Antonio Ismael Av. Libertador Habitual N-S
-Valdés Bernardo
-Vergara O'Higgins
-(Alameda)
+Eliminado.
 San Francisco Av. Placer Habitual N-S
 Libertador
 Bernardo
