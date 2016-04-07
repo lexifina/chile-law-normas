@@ -1,0 +1,1 @@
+1°.- Ejecútase parcialmente el Acuerdo del CEC N°28.393, de 2015, modificado por los Acuerdos del CEC N°28.525, de 2015 y N°28.550, de 2016, numerales 1, 2, 4, 5, 6, 8, 9, 10 literales a) a d) ambos inclusive, 11 y 12, mediante el cual se aprobó la Creación del programa "Crédito Energías Renovables No Convencionales".
