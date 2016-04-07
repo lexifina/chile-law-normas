@@ -1,0 +1,1 @@
+3° Las normas precedentes y sus respectivos Anexos, entrarán en vigencia una vez se encuentre totalmente tramitada la resolución que lo ejecute, y se harán aplicables a las operaciones que presenten los Intermediarios Financieros que hayan suscrito el Contrato de Participación respectivo.
