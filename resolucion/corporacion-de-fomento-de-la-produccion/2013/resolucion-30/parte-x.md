@@ -152,26 +152,11 @@ capacitaciones y acompañarán a los emprendedores
 en todas aquellas actividades previas a la
 inversión.
 D. DELEGACIÓN DE FACULTADES
-El Gerente de Competitividad estará facultado para suscribir los Convenios Marco Nacionales con los Agentes Operadores Intermediarios, así como para dictar las resoluciones que los aprueben.
-Los Directores Regionales de la Corporación estarán facultados, en el marco de este Acuerdo y de su región, para:
-1. Suscribir Convenios de Desempeño con los Agentes
-Operadores Intermediarios y dictar las
-resoluciones que los aprueben;
-2. Transferir fondos a los Agentes Operadores
-Intermediarios y a las Unidades Coordinadoras
-Empresariales para la ejecución de Programas y
-Proyectos de Fomento aprobados por el CAZ o CAF,
-según corresponda, sin perjuicio de sus
-facultades para ejecutar directamente los
-Programas o Proyectos de Fomento, cuando
-circunstancias excepcionales así lo ameriten,
-previa aprobación del Comité de Asignación de
-Fondos - CAF;
-3. Velar por el cumplimiento de las disposiciones
-que regulan los instrumentos y por su correcta
-ejecución presupuestaria y técnica;
-4. En general, celebrar y ejecutar los actos que
-sean necesarios para la ejecución de los
-Programas y Proyectos de Fomento.
+El Gerente de Desarrollo Competitivo estará facultado para suscribir los Convenios Marco Nacionales con los Agentes Operadores Intermediarios, así como para dictar las resoluciones que los aprueben.
+Por su parte, los Directores Regionales de la Corporación y los Directores Ejecutivos de los Comités de Desarrollo Productivo Regional, según corresponda, estarán facultados en el marco de esta normativa y de su región, para:
+1. Suscribir Convenios de Desempeño con los Agentes Operadores Intermediarios y dictar las resoluciones que los aprueben;
+2. Transferir fondos a los Agentes Operadores Intermediarios y a las Unidades Coordinadoras Empresariales para la ejecución de Programas y Proyectos aprobados por el CAZ, CAF o Comités de Desarrollo Productivo Regional, según corresponda, sin perjuicio de sus facultades para ejecutar directamente los Programas o Proyectos, cuando circunstancias excepcionales así lo ameriten, previa aprobación del CAF o Comités de Desarrollo Productivo Regional;
+3. Velar por el cumplimiento de las disposiciones que regulan los instrumentos y su correcta ejecución presupuestaria y técnica;
+4. En general, celebrar y ejecutar los actos que sean necesarios para la ejecución de los Programas y Proyectos
 4º Disposiciones transitorias
 Las facultades que en virtud de la presente resolución han sido dejadas sin efecto, dejarán de ejercerse a contar de la publicación en el Diario Oficial del presente acto administrativo.
