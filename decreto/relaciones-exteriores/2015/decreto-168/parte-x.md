@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 3 días, a contar del 28 y hasta al 30 de noviembre del año 2015, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don José Antonio Gómez Urrutia, Ministro de Defensa Nacional y por el día 1 de diciembre de 2015 a don Rodrigo Valdés Pulido, Ministro de Hacienda.
