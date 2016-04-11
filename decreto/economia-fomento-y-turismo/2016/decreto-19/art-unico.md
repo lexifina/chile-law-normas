@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a contar del 4 de febrero de 2016, como Subsecretaria de Economía y Empresas de Menor Tamaño, a doña Natalia Alejandra Piergentili Domenech, cédula nacional de identidad Nº 10.055.396-1, quien por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
