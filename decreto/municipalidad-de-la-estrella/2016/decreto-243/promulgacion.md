@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones y Departamentos Municipales correspondientes y archívese.- Gastón Fernández Mori, Alcalde.- Alicia Abarzúa Camus, Secretario Municipal (S).
