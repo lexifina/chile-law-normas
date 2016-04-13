@@ -1,0 +1,2 @@
+Artículo único: Autorícese la enajenación a título oneroso del vehículo institucional motorizado que a continuación se individualiza, destinado a la oficina local de Isla de Pascua, dependiente de la Dirección Regional de Turismo de Valparaíso, por haber cumplido con su vida útil para los fines institucionales y no ser imprescindible para el cumplimiento de los fines de dicha Dirección Regional:
+.
