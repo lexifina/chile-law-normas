@@ -1,0 +1,12 @@
+LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS Nº 105 (V. Y U.), DE 2014, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS
+Santiago, 7 de abril de 2016.- Hoy se resolvió lo que sigue:
+Núm. 2.143 exenta.
+Visto:
+a) El DS Nº 49 (V. y U.), de 2011 , cuyo texto fue reemplazado por el Artículo Primero del DS Nº 105 (V. y U.), de 2014, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 32, de la Subsecretaría de Evaluación Social del Ministerio de Desarrollo Social, de fecha 29 de enero de 2016, que autoriza utilización de caracterización socioeconómica conforme a lo dispuesto en el artículo tercero transitorio del decreto supremo Nº 22, de 2015, del Ministerio de Desarrollo Social;
+d) El oficio Nº 261, de fecha 1 de febrero de 2016, de la Subsecretaria de Evaluación Social del Ministerio de Desarrollo Social, que responde a solicitud de autorización para continuar utilizando la caracterización socioeconómica obtenida de conformidad con la anterior normativa, según lo dispuesto en el artículo tercero transitorio del decreto supremo Nº 22, de 2015, del Ministerio de Desarrollo Social y generación de información complementaria, para los programas habitacionales del Minvu que se indican; y
+Considerando:
+a) La necesidad de establecer procesos de selección diferenciados según regiones y, según se indica, por provincia, con el objeto de garantizar una distribución equitativa en términos territoriales de los recursos dispuestos para el llamado;
+b) La necesidad de incorporar gradualmente a las regiones del país, a través de sucesivos procesos de selección, en la aplicación del Registro Social de Hogares del Ministerio de Desarrollo Social, como sistema de apoyo a la selección de beneficiarios, dicto la siguiente
+Resolución:
