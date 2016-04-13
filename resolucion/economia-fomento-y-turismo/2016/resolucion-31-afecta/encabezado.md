@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN (A) Nº 27, DE 2015, QUE APROBÓ EL NUEVO TEXTO DEL REGLAMENTO DEL "PROGRAMA DE SUBSIDIO PARA CRÉDITOS CORFO DE PREGRADO"
+Núm. 31 afecta.- Santiago, 16 de febrero de 2016.
+Visto:
+1. Que, mediante Acuerdo de Consejo Nº 2.838, de 2014, se modificó el Acuerdo de Consejo Nº 2.756, de 2012, que aprobó el "Programa de Subsidio para Créditos Corfo de Pregrado", el que fue puesto en ejecución por la resolución (A) Nº 27, de 2015, que además aprobó el texto refundido del Reglamento del Programa ya citado, modificada por la resolución (A) Nº 99, de 2015.
+2. Que, con el objeto de que el deudor pueda renunciar al período de gracia otorgado en la reprogramación de su crédito, junto con el propósito de incluir un mayor número de beneficiarios en el Programa y la necesidad de realizar evaluaciones de los antecedentes presentados por los intermediarios financieros que determinen más exactamente la elegibilidad de los deudores y las operaciones, es que se realizan las presentes modificaciones al instrumento, a fin de no perjudicar a los beneficiarios, otorgando condiciones más favorables para acceder a los beneficios del Programa.
+3. Lo dispuesto en la ley Nº 6.640; en el decreto Nº 360, de 1945, del Ministerio de Economía, que fija el Reglamento General de la Corporación; en el numeral 9º del Acuerdo de Consejo Nº 2.756, de 2012, de la Corporación; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
