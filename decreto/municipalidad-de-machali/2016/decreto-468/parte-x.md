@@ -1,0 +1,2 @@
+1. Apruébese el extracto del proceso de Evaluación Ambiental Estratégica, en el contexto de la Ampliación Límite Urbano y Modificación del Plan Regulador Comunal, Localidad de Coya, comuna de Machalí, siendo parte integrante del presente decreto alcaldicio.
+2. Publíquese en el Diario Oficial el presente decreto Alcaldicio y en la página web www.machali.cl, sobre proceso de Evaluación Ambiental Estratégica.
