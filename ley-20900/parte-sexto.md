@@ -1,0 +1,1 @@
+Artículo sexto.- Quien se encuentre desempeñando el cargo de Subdirector del Servicio Electoral en calidad de titular a la época de entrada en vigencia de la presente ley asumirá el cargo de Subdirector de la Subdirección de Registro, Inscripciones y Acto Electoral.
