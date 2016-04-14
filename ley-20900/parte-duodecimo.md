@@ -1,0 +1,1 @@
+Artículo duodécimo.- El primer aporte trimestral a que alude el artículo 33 bis de la ley Nº18.603, a que se refiere el número 2 del artículo 3°, correspondiente al mes de enero del año 2016, se entregará dentro de los quince días siguientes a la publicación de esta ley en el Diario Oficial.
