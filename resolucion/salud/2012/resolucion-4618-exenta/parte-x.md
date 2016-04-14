@@ -19,6 +19,7 @@ La solicitud de condonación de copagos MAI deberá hacerse por escrito, exclusi
 1.5.- Nombre completo del afiliado o beneficiario que recibió la atención de salud.
 1.6.- Nombre del establecimiento asistencial donde el paciente fue atendido, fecha de ingreso y fecha de egreso, monto de la deuda (copago) expresada en pesos.
 1.7.- Porcentaje de condonación que solicita.
+Las solicitudes de condonación de copagos MAI podrán tramitarse por medios electrónicos en los sistemas que al efecto disponga el Fondo Nacional de Salud. En estos casos, el solicitante suscribirá su petición mediante firma electrónica simple.
 2. ANTECEDENTES
 Conjuntamente con la Solicitud de Condonación Deuda MAI, deberán acompañarse los siguientes documentos en fotocopias:
 2.1.- Cédula de identidad del afiliado.
@@ -42,9 +43,6 @@ El funcionario de la sucursal del Fondo Nacional de Salud donde se presente la s
 Deberá realizar las siguientes acciones:
 . Ingresar la Solicitud de Condonación Deuda MAI al
 GGPF, Módulo de Condonación Resto MAI.
-. Ingresar la Solicitud de Condonación Deuda MAI al
-sistema de Solicitudes Ciudadanas de FONASA, el que
-indicará un folio.
 . El ejecutivo entregará al solicitante, copia
 impresa de la Solicitud de Condonación Deuda MAI, y
 de los antecedentes acompañados.
