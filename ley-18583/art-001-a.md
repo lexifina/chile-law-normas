@@ -1,9 +1,9 @@
 Artículo 1ºA.- Establécense los siguientes requisitos específicos para el ingreso y promoción en las plantas y cargos que a continuación se indican:
 I.- PLANTA DE DIRECTIVOS.
 Jefe Superior del Servicio:
-Director, grado 1C: Abogado con más de diez años de título y no haber desempeñado cargos de representación popular o de dirigente de partido político en los cinco años anteriores a su designación.
+Director, grado 1C: Título profesional de una carrera de, a lo menos, diez semestres de duración otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de conformidad a la legislación vigente, y acreditar una experiencia profesional de, a lo menos, diez años y no haber desempeñado cargos de representación popular o de dirigente de partido político en los cinco años anteriores a su designación.
 Directivos afectos al Título VI de la ley Nº 19.882:
-- Subdirector, grado 2°: Abogado con más de diez años de título y no haber desempeñado cargos de representación popular o de dirigente de partido político en los cinco años anteriores a su designación.
+- Subdirector, grado 2°: Título profesional de una carrera de, a lo menos, diez semestres de duración otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de conformidad a la legislación vigente, y acreditar una experiencia profesional de, a lo menos, diez años y no haber desempeñado cargos de representación popular o de dirigente de partido político en los cinco años anteriores a su designación.
 - Jefes de División, grado 3º:
 Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años en el sector público o privado.
 - Directores Regionales, grado 5º:
@@ -23,10 +23,13 @@ ii) Título profesional de una carrera de a lo menos, ocho semestres de duració
 II.- PLANTA DE PROFESIONALES.
 Profesionales, grado 4º:
 Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cuatro años en el sector público o privado.
-Profesionales, grados 5º, 6º y 7º:
-Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a tres años en el sector público o privado.
-Profesionales, grados 8º y 9º:
-Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a dos años en el sector público o privado.
+Profesionales, grados 5º, 6º y 7º, alternativamente:
+i) Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a tres años en el sector público o privado.
+iii
+ii) Título profesional de una carrera de, a lo menos, ocho semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años en el sector público o privado.
+Profesionales, grados 8º y 9º, alternativamente:
+i) Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a dos años en el sector público o privado.
+ii) Título profesional de una carrera de, a lo menos, ocho semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cuatro años en el sector público o privado.
 Profesionales, grados 10º y 11º, alternativamente:
 i) Título profesional de una carrera de, a lo menos, diez semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente, o,
 ii) Título profesional de una carrera de, a lo menos, ocho semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocidos por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a un año en el sector público o privado.
