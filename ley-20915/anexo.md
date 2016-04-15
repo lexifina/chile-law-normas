@@ -1,0 +1,8 @@
+Tribunal Constitucional
+Proyecto de ley que fortalece el carácter público y democrático de los partidos políticos y facilita su modernización, correspondiente al boletín Nº 10154-07
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, probado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto de la totalidad de las disposiciones contenidas en el proyecto de ley, y por sentencia de 24 de marzo de 2016, en los autos Rol Nº 2980-16-CPR,
+Se resuelve:
+1º. Que, el artículo 1º, en sus Nos 1º a 52, salvo sus numerales 16 y 36, este último, en lo que respecta al artículo 36 ter, nuevo; el artículo 2º; así como los artículos primero, segundo, tercero -con excepción de su numeral 11º, inciso segundo-, quinto, sexto, séptimo y octavo transitorios, del proyecto de ley, no son contrarios a la Constitución.
+2º. Que, el artículo 1º en sus numerales 16, 17, 19, 21, 22, 36, 37, así como los artículos segundo y tercero transitorios, del proyecto de ley, declarados como constitucionales, lo son en los entendidos consignados en los considerandos decimoquinto a cuadragesimoctavo;
+3º. Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el artículo 1º, Nº 16 y Nº 36, respecto del nuevo artículo 36 ter, así como de los artículos tercero numeral 11º, inciso segundo, y cuarto, transitorios, del proyecto de ley remitido, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 24 de marzo de 2016.- Rodrigo Pica Flores, Secretario.
