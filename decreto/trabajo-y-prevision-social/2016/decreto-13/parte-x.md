@@ -1,0 +1,1 @@
+Regularícese la designación en calidad de provisional y transitorio, a contar del día 2 de julio hasta el 23 de octubre de 2015, a don Luis Eduardo Acevedo Quintanilla, RUN N° 10.821.243-8, en el cargo de Director General, grado 3° de la EUS, de la Planta Directiva de la Dirección General del Crédito Prendario.
