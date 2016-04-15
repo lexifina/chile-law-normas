@@ -1,0 +1,1 @@
+Artículo quinto.- El Servicio Electoral deberá dictar todas las instrucciones a que se refiere esta ley, dentro de los sesenta días corridos siguientes a la fecha de su publicación en el Diario Oficial.
