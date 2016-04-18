@@ -1,0 +1,2 @@
+Por resolución DGTM. y MM. Ord. exenta N° 12.240/11 G.M. Antofagasta, de fecha 24 de marzo de 2016, delega facultades al Gobernador Marítimo de Antofagasta, para llamar a licitación pública, adjudicar y suscribir contrato por trabajos Plan PMET 2016.
+El texto íntegro de estas resoluciones están publicados en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
