@@ -1,7 +1,7 @@
-1. Pónese término al orden de subrogancia del cargo de Secretario Regional Ministerial de Salud de la Región de O'Higgins, dispuesto por decreto exento Nº 1.100, de 20 de octubre de 2015, del Ministerio de Salud .
+1. Pónese término al orden de subrogancia del cargo de Secretario Regional Ministerial de Salud de la Región de O'Higgins, dispuesto por decreto exento Nº 1.100, de 20 de octubre de 2015, del Ministerio de Salud.
 2. Establece el siguiente orden de Subrogancia del cargo de Secretario Regional Ministerial de Salud de la Región de O'Higgins, en caso de ausencia o impedimento de su titular:
 Primer Orden de Subrogancia
-D. Manuel Elizondo Pérez Caro, Cédula de Identidad Nº 14.325.065-2, Profesional, Contrata, grado 5º EUS (con facultades directivas).
+D. Manuel Alejandro Elizondo Pérez, Cédula de Identidad Nº 14.325.065-2, Profesional, Contrata, grado 5º EUS (con facultades directivas).
 Segundo Orden de Subrogancia
 D. Juan Eduardo Romero Espinoza, Cédula de Identidad Nº 13.099.005-3, Profesional, Contrata, grado 5º EUS (con facultades directivas).
 Tercer Orden de Subrogancia
