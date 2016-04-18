@@ -1,0 +1,1 @@
+1. Modifica decreto exento N° 122 de fecha 1 de abril de 2016 de la orden de subrogancia del Secretario Regional Ministerial de Salud Región de O'Higgins, primer subrogante, donde dice D. Manuel Elizondo Pérez Caro, Cédula de Identidad N° 14.325.065-2, Profesional, Contrata grado 5° E.U.S. debe decir D. Manuel Alejandro Elizondo Pérez.
