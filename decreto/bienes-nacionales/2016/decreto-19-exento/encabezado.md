@@ -1,0 +1,8 @@
+ESTABLECE SUBROGANCIA PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES REGIÓN DE ANTOFAGASTA
+Núm. 19 exento.- Santiago, 15 de enero de 2016.
+Vistos:
+Las necesidades del Servicio; lo establecido en el artículo 24 de la Constitución Política de la República de Chile; el artículo 3° de la ley N°18.575 de Bases Generales de la Administración del Estado; la ley 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en los artículos 79 y 81 letra a) del DFL 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, Estatuto Administrativo; el artículo 1°, N°22 del DS N°19, de 2001, del Ministerio Secretaría General de la Presidencia; y la resolución N°1.600, de 2008, de la Contraloría General de la República; el decreto exento N°305 de fecha 2 de marzo de 2015, que establece subrogancia para el cargo de Secretario Regional Ministerial de la Región de Antofagasta;
+Considerando:
+El Ord. SE02-005950, de fecha 17 de diciembre de 2015, emitido por don Arnaldo Gómez Ruiz, Seremi Región de Antofagasta; el conocimiento y aprobación del Sr. Subsecretario de Bienes Nacionales, para establecer la subrogancia del cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región de Antofagasta, en caso de ausencia o impedimento de éste en el desarrollo de sus funciones.
+Que es imprescindible establecer normas para la subrogación del cargo, del Secretario Regional Ministerial de Bienes Nacionales de la Región de Antofagasta, atendida la naturaleza de la función ejercida por esta autoridad;
+Decreto:
