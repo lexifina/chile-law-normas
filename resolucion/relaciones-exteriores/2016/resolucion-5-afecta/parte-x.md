@@ -1,0 +1,3 @@
+I. Desígnase a doña Cristina Andrea Bas Kana, RUT N° 17.269.531-0, funcionaria de la Dirección General de Relaciones Económicas Internacionales, como integrante, en calidad de segunda subrogante, de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, en representación del Ministerio de Relaciones Exteriores.
+Por razones de buen servicio, la designación de la persona antes individualizada regirá a contar de esta fecha, sin esperar la tramitación de la presente resolución.
+II. Déjese sin efecto la resolución exenta N° 508, de 18 de febrero de 2016, de la Subsecretaría de Relaciones Exteriores, sin tramitar.
