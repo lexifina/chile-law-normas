@@ -1,0 +1,4 @@
+1.- Promúlguese la modificación al Plan Regulador Comunal de San Joaquín: "Modificación de zonas entre calle Embajador Noel y Av. Presidente Salvador Allende", conforme a sus Antecedentes Técnicos, confeccionados por la Municipalidad de San Joaquín.
+2.- Publíquese el presente decreto y el texto aprobatorio de la Modificación al Plan Regulador Comunal de San Joaquín "Modificación de zonas entre calle Embajador Noel y Av. Presidente Salvador Allende" en el Diario Oficial.
+3.- Remítase copia de este decreto y copia del texto aprobatorio, que son parte de esta modificación, al Conservador de Bienes Raíces, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la Secretaría Regional Ministerial de este mismo Ministerio.
+4.- Archívese copia del expediente con los documentos de la presente modificación en Secretaría Comunal de Planificación.
