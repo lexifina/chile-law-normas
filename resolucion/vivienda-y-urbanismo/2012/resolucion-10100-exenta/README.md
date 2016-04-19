@@ -1,6 +1,6 @@
 # Resolución 10100 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL LLAMADO EN CONDICIONES ESPECIALES DEL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, CORRESPONDIENTE AL DECRETO N° 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO Y MODIFICA RESOLUCIÓN N° 7.924 EXENTA, DE 2012, EN SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1047402&idVersion=2013-01-17>
-- Date: 2013-01-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de enero de 2013 (2013-01-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1047402&idVersion=2016-04-19>
+- Date: 2016-04-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de abril de 2016 (2016-04-19))
 - Text layer: html
 - Units: full text (no article headings found)
