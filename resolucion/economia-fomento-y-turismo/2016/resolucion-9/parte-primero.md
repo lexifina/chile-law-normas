@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Natalia León Pardo, cédula nacional de identidad N° 16.042.962-3, como subrogante de la Subsecretaria de Economía y Empresas de Menor Tamaño en su calidad de miembro integrante del consejo del Comité de Minería No Metálica.
