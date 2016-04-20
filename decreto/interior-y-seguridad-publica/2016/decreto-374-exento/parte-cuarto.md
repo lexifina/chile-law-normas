@@ -1,0 +1,1 @@
+Artículo cuarto: Modifícase el decreto exento N° 5.370, de fecha 22.09.2014 , en el sentido que se deja sin efecto la autorización de circulación que se otorga en el número 32 de su artículo segundo al vehículo patente única GWCT-90, asignado a la Fiscalía Local de Peñalolén Macul.
