@@ -1,0 +1,1 @@
+Séptimo: Que de acuerdo a lo señalado en el considerando 15 del presente decreto, la empresa concesionaria, previo a la realización de cualquier labor en el área de concesión, en los casos de desarrollos verticales de infraestructura, deberán considerar las normas de señalizaciones aeronáuticas establecidas por la referida institución.
