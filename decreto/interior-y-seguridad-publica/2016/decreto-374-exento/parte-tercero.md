@@ -1,0 +1,1 @@
+Artículo tercero: Modifícase el decreto exento N° 1.988, de fecha 20.05.2011 , en el sentido que se deja sin efecto la autorización de circulación que se otorga en su artículo primero al vehículo patente única DBKW-25, asignado al Fiscal Regional del Maule.
