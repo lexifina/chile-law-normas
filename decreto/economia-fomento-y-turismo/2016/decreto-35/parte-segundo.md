@@ -1,0 +1,1 @@
+Artículo segundo: Por razones de buen servicio, los nuevos miembros del Consejo Directivo de la Comisión Nacional de Iniciativas Científicas para el Milenio, asumirán sus funciones a contar de la fecha de oficialización del presente decreto supremo, sin esperar su total tramitación.
