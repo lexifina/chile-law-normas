@@ -1,0 +1,4 @@
+LEY NÚM. 20.908
+MODIFICA LEY DE CONCESIONES DE OBRAS PÚBLICAS, PARA EXIMIR DEL PAGO DE PEAJE A LOS VEHÍCULOS DE EMERGENCIA DURANTE EL EJERCICIO DE SUS FUNCIONES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, originado en mociones refundidas de las diputadas señoras Karla Rubilar Barahona, Alejandra Sepúlveda Orbenes y Loreto Carvajal Ambiado, y los diputados señores Pedro Browne Urrejola, Joaquín Godoy Ibáñez, Germán Becker Alvear, René Manuel García García, Fernando Meza Moncada, Diego Paulsen Kehr, Jorge Rathgeb Schifferli, Germán Verdugo Soto, Gustavo Hasbún Selume, Javier Hernández Hernández, Joaquín Lavín León, Javier Macaya Danús, Celso Morales Muñoz, Iván Norambuena Farías, Leopoldo Pérez Lahsen y Joaquín Tuma Zedán
+Proyecto de ley:
