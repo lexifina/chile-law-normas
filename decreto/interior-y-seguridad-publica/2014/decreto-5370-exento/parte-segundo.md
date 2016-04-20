@@ -309,16 +309,7 @@ Chassis: MNTVCGD40E6601127
 Color: Blanco
 I.N.R.V.M.: GVZW.28-9
 Patente: GVZW.28
-32.- Fiscalía Local de Peñalolén-Macul
-Vehículo: Automóvil
-Marca: Peugeot
-Modelo: 301 Allure HDI 1.6
-Año: 2014
-Motor: 10JBFM3109712
-Chassis: VF3DD9HPOEJ520193
-Color: Gris aluminium
-I.N.R.V.M.: GWCT.90-8
-Patente: GWCT.90
+32.- Deja sin Efecto
 33.- Fiscalía Local de Delitos Flagrantes y Primeras Diligencias (Fiscalía Metropolitana Oriente)
 Vehículo: Automóvil
 Marca: Peugeot
