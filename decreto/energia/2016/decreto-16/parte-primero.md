@@ -1,0 +1,2 @@
+Primero: Otórguese a la empresa Energía Andina S.A., RUT Nº 76.039.634-6, por el plazo de dos años contados desde la publicación del presente decreto en el Diario Oficial, la concesión de exploración de energía geotérmica sobre el área denominada "Latarani 2", ubicada en la comuna de Colchane, Provincia del Tamarugal, Región de Tarapacá, sobre una superficie total de 800 hectáreas, cuyas coordenadas UTM de los vértices limitantes referidas al Sistema de Referencia Geocéntrico para las Américas (Sirgas), Datum WGS 84, expresadas en metros, son las siguientes:
+.
