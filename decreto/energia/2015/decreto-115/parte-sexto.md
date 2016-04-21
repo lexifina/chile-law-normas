@@ -1,0 +1,1 @@
+Sexto: Que de acuerdo a lo señalado en el considerando 12 del presente decreto, previo a la realización de cualquier labor en el área de concesión, la empresa concesionaria deberá coordinarse con la autoridad militar y aeronáutica respectiva.
