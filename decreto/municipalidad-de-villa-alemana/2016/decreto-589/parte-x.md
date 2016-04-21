@@ -1,0 +1,3 @@
+1. Establézcanse las normas urbanísticas a las áreas con frente a los terrenos desafectados identificadas en el "Listado de Aplicación Normas Urbanísticas terrenos desafectados - PRC de Villa Alemana", numerales 1 al 38; y graficados en los planos nominados "Aplicación Normas urbanísticas terrenos desafectados ley 20.791/14 - PRC Villa Alemana" lámina general y láminas A a la F, los cuales pasan a formar parte integrante del Plan Regulador de la comuna de Villa Alemana.
+2. Remítase copia del expediente del presente decreto alcaldicio a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso.
+3. Publíquese por la Dirección de Administración y Finanzas, el presente decreto en el Diario Oficial.
