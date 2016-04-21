@@ -1,0 +1,2 @@
+1. Establécese como subrogante del Sr. Presidente del Consejo Nacional de la Cultura y las Artes, don Ernesto Ottone Ramírez, RUT Nº 12.248.027-5, a la Directora del Servicio Nacional de la Mujer (SERNAM) doña Claudia Pascual Grau, RUT Nº 12.238.818-2, entre los días 28 y 31 de marzo de 2016, ambas fechas inclusive.
+2. Por razones impostergables de buen servicio, el presente decreto regirá a contar de esta fecha, sin esperar su total tramitación.
