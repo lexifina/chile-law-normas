@@ -1,0 +1,9 @@
+ESTABLECE NORMA ESPECÍFICA DE CERTIFICACIÓN DE MATERIAL DE PROPAGACIÓN DE LAS ESPECIES DE LOS GÉNEROS RIBES SPP., RUBUS SPP. Y VACCINIUM SPP. Y DEROGA RESOLUCIÓN N° 2.615, DE 1998
+Núm. 10.140 exenta.- Santiago, 30 de diciembre de 2015.
+Vistos:
+La Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley N° 1.764, que fija Normas para la Investigación, Producción y Comercio de Semillas; el decreto ley N° 3.557, sobre Protección Agrícola; el decreto N° 188, de 1978, que Aprueba el Reglamento General del decreto ley N° 1.764, para las Semillas de Cultivo y el decreto N° 195, de 1979, Reglamento del decreto ley N° 1.764 para Semillas y Plantas Frutales, ambos del Ministerio de Agricultura; y las resoluciones N° 2.615, de 1998, que Establece Normas Específicas de Certificación de las especies de los géneros Ribes spp., Rubus spp. y Vaccinium spp.; N° 981, de 2011, que Establece Normas para Viveros y Depósitos de Plantas y N° 372, de 2014, que Establece Normas Generales de Certificación de Semillas Agrícolas y de Plantas Frutales, todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que, corresponde al Servicio Agrícola y Ganadero dictar las normas generales y específicas sobre certificación de material de propagación vegetal de plantas frutales.
+2. Que, en virtud de esa facultad y teniendo en consideración los nuevos avances tecnológicos en multiplicación de plantas y en detección de plagas, se ha estimado necesario perfeccionar y actualizar la norma específica de certificación de material vegetal de propagación de las especies de los géneros Ribes spp., Rubus spp. y Vaccinium spp.
+3. Que, de acuerdo a lo previsto en el artículo 57 del decreto N° 188, citado en vistos, la norma específica que se establece por la presente resolución ha sido sometida a consideración del Comité Técnico Normativo, reunido con fecha 3 de noviembre del año en curso.
+Resuelvo:
