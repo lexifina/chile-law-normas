@@ -1,0 +1,6 @@
+# Decreto 158 de 2015, Ministerio de Hacienda: SUSTITUYE LOS TEXTOS DE LOS DECRETOS Nº 80, DE 1987, Y Nº 1.136, DE 2004, AMBOS DEL MINISTERIO DE HACIENDA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1089623&idVersion=2016-04-21>
+- Date: 2016-04-21 (LeyChile (BCN), versión «Única» vigente desde el 21 de abril de 2016 (2016-04-21); publicada en el Diario Oficial el 21 de abril de 2016, promulgada el 16 de febrero de 2015)
+- Text layer: html
+- Units: 31
