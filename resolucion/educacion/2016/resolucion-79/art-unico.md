@@ -1,0 +1,1 @@
+Artículo único: Delégase en la Subsecretaria de Educación, la facultad de suscribir bajo la fórmula "Por orden de la Ministra de Educación" las resoluciones relativas a las transferencias de recursos a que se refieren el artículo 11 de la ley N° 20.159, y los artículos 6° y 7° de la ley N° 20.822.
