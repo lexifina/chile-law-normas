@@ -1,0 +1,2 @@
+Artículo primero: Deléguese en doña Alejandra Dagnino Elissetche, funcionaria titular, grado 4º EUS, del estamento directivo de la Subsecretaría de Economía y Empresas de Menor Tamaño, la facultad de suscribir los certificados a que alude la ley Nº 20.659, y su reglamento mediante firma electrónica.
+En caso de ausencia o impedimento de la señora Dagnino Elissetche, ejercerá las funciones indicadas en el párrafo anterior doña Andrea Díaz Aranda, funcionaria a contrata asimilada a grado 4 EUS del estamento profesional de esta Subsecretaría.
