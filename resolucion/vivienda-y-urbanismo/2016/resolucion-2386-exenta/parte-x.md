@@ -1,0 +1,1 @@
+1. Dispónese un nuevo plazo para recibir solicitudes de inscripción al llamado especial efectuado por la resolución exenta Nº 1.293 (V. y U.), de 2016, permitiéndose una selección de beneficiados con los inscritos al último día hábil de los meses de abril y mayo de 2016.
