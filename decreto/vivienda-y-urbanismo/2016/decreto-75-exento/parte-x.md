@@ -1,0 +1,2 @@
+1º.- Apruébase el programa de expropiación de los inmuebles ya individualizados precedentemente, todos ubicados en la comuna de Santa Cruz, Región del Libertador General Bernardo O'Higgins, de una superficie aproximada total de 283,18 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Colchahua, Región del Libertador General Bernardo O'Higgins, si lo hubiere.
