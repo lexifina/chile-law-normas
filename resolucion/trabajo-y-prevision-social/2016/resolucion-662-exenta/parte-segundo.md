@@ -1,0 +1,1 @@
+Segundo: Instrúyese a la Oficina de Partes de la Subsecretaría del Trabajo para que las copias de las resoluciones dictadas de conformidad a lo establecido en los números 2 y 7 del numeral I de la presente resolución, se remitan a la Oficina de Auditoría Interna o la repartición que la reemplace.
