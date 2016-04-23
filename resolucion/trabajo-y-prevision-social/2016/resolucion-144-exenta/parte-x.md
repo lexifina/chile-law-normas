@@ -1,0 +1,1 @@
+Por resolución exenta N° 144, de 8 de abril de 2016, se aprueba Resumen Ejecutivo de la Cuenta Pública 2015 del Instituto de Previsión Social, IPS, a través del cual informa el desempeño de la gestión institucional, para el efecto de entregar información útil para la cooperación entre la ciudadanía y los organismos del Estado que promueve el Supremo Gobierno.
