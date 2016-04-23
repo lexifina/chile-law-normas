@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resoluciones 1989 (2011), 2161 (2014), 2170 (2014) y su anexo, y 2199 (2015), aprobadas por el Consejo de Seguridad de las Naciones Unidas, relativas a Al-Qaida, individuos y entidades asociadas.
