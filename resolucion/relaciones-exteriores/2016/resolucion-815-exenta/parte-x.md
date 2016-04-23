@@ -1,0 +1,1 @@
+Delégase en el Director General de Asuntos Consulares y de Inmigración del Ministerio de Relaciones Exteriores, o en quien lo subrogue legalmente, las facultades previstas en el artículo 4º Nº 6 de la ley Nº 18.340, que fija el Arancel Consular de Chile.
