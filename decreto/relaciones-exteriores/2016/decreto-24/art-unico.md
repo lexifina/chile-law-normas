@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional al Acuerdo Marco de la Alianza del Pacífico suscrito entre la República de Colombia, la República de Chile, los Estados Unidos Mexicanos y República del Perú, en Cartagena de Indias, República de Colombia, el 10 de febrero de 2014; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
