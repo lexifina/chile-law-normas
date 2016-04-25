@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República de Chile.- Edgardo Riveros Marín, Ministro de Relaciones Exteriores (S).- Rodrigo Valdés Pulido, Ministro de Hacienda.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Claudio Ternicier González, Ministro de Agricultura (S).
+Lo que transcribo a US. para su conocimiento.- Gustavo Ayares Ossandón, Embajador, Director General Administrativo.
