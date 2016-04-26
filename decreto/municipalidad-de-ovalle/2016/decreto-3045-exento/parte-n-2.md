@@ -1,0 +1,1 @@
+2.- Entiéndase derogadas, las normas pertinentes a esta materia respecto cualquier cuerpo normativo que regulara con anterioridad dicha materia, en especial las establecidas en la Ordenanza de Derechos Municipales vigente.
