@@ -1,0 +1,11 @@
+I.- Declárase como nuevas áreas afectadas por marea roja la totalidad de las áreas geográficas ubicada entre las siguientes coordenadas:
+. Cierre Completo al interior de Ensenada Codihue Longitud 73°20'00" W hacia el W (Carta Shoa 7310), sector Chayahue, comuna de Calbuco.
+. Canal Abtao desde 41° 48¨ 42,3" S hacia el N (Carta Shoa 7310).
+II.- Aplíquese la medida sanitaria de prohibición de recolección y captura de todos los mariscos bivalvos (tales como cholga, chorito, choro, almejas, ostras, huepo o navaja de mar, navajuela, ostión, etc.), como así también picoroco y loco, provenientes de la totalidad del área geográfica definida en numeral I de la presente resolución.
+III. Téngase presente que se mantiene vigente la prohibición de recolección, captura y extracción de productos afectos a Toxinas Marinas en los sectores establecidos por resolución N° 309 de fecha 10 de marzo de 2016 y modificada por la resolución N° 435 de fecha 7 de abril de 2016, ambas de esta Autoridad Sanitaria Regional.
+IV. Téngase presente que en todo lo demás, se mantiene vigente la resolución N° 375/2015 de esta Secretaría Regional Ministerial de Salud, sin perjuicio de las medidas que esta autoridad sanitaria adoptare en lo sucesivo para los efectos del resguardo y protección de la salud pública.
+V. Téngase presente que la presente resolución no afecta de manera alguna los recursos en veda o con restricciones contempladas en otras normas de carácter general o especial.
+VI. Dispóngase en caso necesario la adopción de barreras sanitarias y control carretero suficiente para garantizar el cumplimiento de la presente resolución.
+VII. Apercíbase que el cumplimiento de la presente resolución será fiscalizado, en lo que proceda por esta Autoridad Sanitaria, Autoridad Marítima y Carabineros de Chile, y en cumplimiento será sancionado de acuerdo a lo establecido en el Libro X del Código Sanitario, sin perjuicio de la denuncia respectiva en caso de que los hechos constatados revistan los caracteres de delito.
+VIII. Téngase presente que la resolución tiene vigencia a contar de esta fecha, sin perjuicio de su posterior publicación en el Diario Oficial, por razones de buen servicio.
+IX. Publíquese la presente resolución en la página web de la Seremi de Salud, Región de Los Lagos: www.seremisaludloslagos.cl y difúndase a través de los medios informativos.
