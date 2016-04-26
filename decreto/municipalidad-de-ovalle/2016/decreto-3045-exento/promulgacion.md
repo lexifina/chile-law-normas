@@ -1,0 +1,1 @@
+Anótese.- Comuníquese a Secretaría Municipal, Dirección de Administración y Finanzas, Unidad de Control, Unidad de Renta y Finanzas, Dirección de Asesoría Jurídica, interesados. Archívese.- Sergio Galleguillos Álvarez, Alcalde (S).- Ana María Araya Paris, Secretaria Municipal Suplente.
