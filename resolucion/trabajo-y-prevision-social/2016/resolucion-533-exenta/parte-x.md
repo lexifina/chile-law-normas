@@ -1,0 +1,2 @@
+Apruébese la Orden de Servicio que Imparte Instrucciones Sobre la Aplicabilidad y Procedimientos de los Recursos Contenidos en la ley N° 19.880, Respecto de las Resoluciones de Multa, de Reconsideración Administrativa, de Sustitución por Capacitación y Programa de Asistencia al Cumplimiento.
+Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el artículo 48 de la ley N° 19.880.
