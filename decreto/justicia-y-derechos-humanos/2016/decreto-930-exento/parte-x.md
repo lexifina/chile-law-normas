@@ -1,0 +1,3 @@
+1º.- Amplíase la Jurisdicción Territorial del Conservador de Llayllay, incorporando en ella la comuna de Catemu; oficio actualmente servido por don Fernando Cristian Laso Cordero, RUN 9.380.728-6.
+2º.- Como consecuencia de lo anterior, el Conservador de Llayllay, a contar de la fecha de la publicación en el Diario Oficial del presente decreto exento, además tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales, para el servicio de la comuna de Catemu.
+3º.- Por tanto, desde la referida publicación, los Conservadores de San Felipe quedarán al servicio de las comunas de San Felipe, Santa María y Panquehue.
