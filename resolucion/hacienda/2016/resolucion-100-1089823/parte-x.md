@@ -1,0 +1,2 @@
+Apruébase el aumento de capital de la Agencia en Chile del Banco de la Nación Argentina de $19.247.960.489 a $20.772.560.489, que consta en la escritura pública de Declaración de Aumento de Capital, suscrita con fecha 25 de febrero de 2016, ante don René Benavente Cash, Notario Público Titular de la Cuadragésima Quinta Notaría de Santiago.
+Inscríbase esta resolución en el Registro de Comercio de Santiago y publíquese en el Diario Oficial, todo ello en el plazo de sesenta días contados desde su fecha.-
