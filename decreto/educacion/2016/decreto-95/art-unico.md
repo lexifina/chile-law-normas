@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico a la "Casa de los Derechos Humanos - Residencia Beaulier", ubicada en Avenida Cristóbal Colón Nº 636, comuna de Punta Arenas, provincia de Magallanes, Región de Magallanes y Antártica Chilena.
+El área protegida del polígono del Monumento Histórico, tiene una superficie aproximada de 681,53 mts.2, y cuenta con una superficie construida de 1.004,98 mts.2, como se grafica en el plano adjunto con las letras A-B-C-D-A, el que forma parte del presente decreto y cuyos límites son los siguientes:
