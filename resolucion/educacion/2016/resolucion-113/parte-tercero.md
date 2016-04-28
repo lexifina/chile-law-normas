@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la las personas cuya designación se formaliza en el artículo primero, con las normas de probidad administrativa, velando por ello la Secretaria Ejecutiva de Donaciones Culturales.
