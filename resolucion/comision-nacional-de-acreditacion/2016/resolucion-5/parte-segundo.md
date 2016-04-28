@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado por la presente resolución, el contenido del Reglamento que Fija el Procedimiento para la Autorización de Funcionamiento de Agencias de Acreditación, Condiciones de Operación y Supervisión, establecidas en la ley Nº 20.129, aprobado mediante la resolución exenta DJ Nº 13-4, de 7 de noviembre de 2014.
