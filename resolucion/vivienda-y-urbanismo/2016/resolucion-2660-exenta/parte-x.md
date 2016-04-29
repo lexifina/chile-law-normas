@@ -1,0 +1,2 @@
+1. Modificase la resolución exenta Nº 2.143 (V. y U.), de 2016 , en el sentido de reemplazar en la tabla inserta en su Resuelvo 2., las filas correspondientes a las Regiones de Biobío, La Araucanía, Los Lagos, Aysén, Metropolitana y Total País, por las siguientes:
+2. Establécese que la resolución exenta Nº 2.143 (V. y U.), de 2016, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
