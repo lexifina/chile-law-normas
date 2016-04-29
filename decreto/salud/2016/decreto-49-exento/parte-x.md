@@ -1,2 +1,0 @@
-1º Modifícase el decreto exento Nº 48, del 11 de febrero de 2016 , del Ministro de Salud (S), que pone término y establece nuevo orden de subrogancia del cargo de Subsecretario de Redes Asistenciales, para reemplazar en su 2º numeral el Primer orden de subrogancia, por el siguiente:
-Dr. Jorge Antonio Martínez Jiménez, RUN 6.025.433-8, directivo, titular, grado 2, Director del Servicio de Salud Metropolitano Central.
