@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Lo dispuesto en el artículo 263º bis será aplicable a las instalaciones de abastecimiento de CL cuya fecha de solicitud de permiso de edificación sea posterior a la fecha de entrada en vigencia de la modificación introducida por el presente decreto supremo.
