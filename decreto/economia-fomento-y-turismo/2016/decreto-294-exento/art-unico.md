@@ -1,0 +1,1 @@
+Artículo único: Llévese a efecto acuerdo 02/2015 del Comité de Ministros del Turismo, convenido en sesión ordinaria Nº 10, de 16 de noviembre de 2015, en virtud del cual se aprobó la propuesta de la Subsecretaría de Turismo de priorizar, para efectos de lo dispuesto en el título V de la ley Nº 20.423, el Parque Nacional Alerce Costero.
