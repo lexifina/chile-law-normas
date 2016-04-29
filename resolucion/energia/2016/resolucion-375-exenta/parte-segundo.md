@@ -1,0 +1,5 @@
+Artículo segundo: Modifícase el texto del Anexo de la Norma Técnica de Seguridad y Calidad de Servicio, denominado "Determinación de Mínimos Técnicos en Unidades Generadoras", en el siguiente sentido:
+A) Intercálase, en el artículo 7, el siguiente nuevo inciso primero, pasando el actual inciso primero a ser el inciso segundo:
+"Las Empresas Generadoras deberán informar a la DO, el Mínimo Técnico de las unidades generadoras que incorporen al SI, en forma previa a su entrada en operación. Solo estarán habilitadas para entrar en operación, aquellas unidades generadoras para las cuales se haya presentado el Informe Técnico al que se refiere el Artículo 9 del presente Anexo Técnico y que éste haya sido publicado en el sitio web del CDEC de manera de dar inicio al proceso de aprobación del Mínimo Técnico informado.".
+B) Sustitúyase, en el inciso cuarto del Artículo 14, la primera vez que aparece la expresión "podrá seleccionar" por "seleccionará y contratará".
+C) Intercálese, en el inciso cuarto del Artículo 14, a continuación de la expresión "podrá elegir", la expresión "y contratar".
