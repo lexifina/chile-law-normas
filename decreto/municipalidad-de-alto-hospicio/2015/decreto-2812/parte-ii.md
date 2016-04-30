@@ -1,0 +1,1 @@
+II.- La presente ordenanza comenzará a regir desde su publicación en la página web de la Municipalidad de Alto Hospicio, lo cual será certificado por el Secretario Municipal en calidad de ministro de fe.
