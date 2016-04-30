@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese a don Bernardo Ramírez de Arellano como representante suplente, en caso de ausencia o impedimento de la representante titular, doña Natalia Piergentili Domenech, en el Consejo Directivo del Comité Innova Chile.
