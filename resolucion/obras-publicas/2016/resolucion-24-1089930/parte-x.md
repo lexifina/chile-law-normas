@@ -1,0 +1,4 @@
+1.- Declárase el agotamiento de la cuenca del río Huasco y sus afluentes, para los efectos de la concesión de nuevos derechos de aprovechamiento de aguas consuntivos permanentes.
+2.- Déjase establecido que, a contar de la fecha de la presente resolución, no podrán concederse nuevos derechos de aprovechamiento de aguas consuntivos permanentes en la cuenca del río Huasco y sus afluentes.
+3.- Desígnase Ministros de Fe a los funcionarios de este Servicio, individualizados en la resolución D.G.A. Nº 1.205 (exenta), de 16 de abril de 2013, para que cualquiera de ellos proceda, separada e indistintamente, a notificar la presente resolución a la solicitante, a su domicilio ubicado en Avenida Apoquindo N° 3910, Las Condes, Santiago.
+4.- Publíquese la presente resolución por una vez en el Diario Oficial, atendida la importancia que ésta reviste para el público en general.
