@@ -1,0 +1,4 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados por René Olivares Becerra, entre Astro Rey y Cuatro Poniente, en la comuna de Maipú, a partir del 25 de abril de 2016 y hasta el 27 de junio de 2016.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras del mencionado corredor y, aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+2. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+3. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
