@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN VÍA Y TRAMO QUE INDICA
+Núm. 243 exenta.- Copiapó, 8 de abril de 2016.
+Visto:
+Lo dispuesto en los artículos 107º y 113º del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.290 de Tránsito; la ley Nº 18.059; las resoluciones N° 59 de 1985 y Nº 39 de 1992, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución Nº 1.600, de 2008 de la Contraloría General de la República; la solicitud de la empresa Constructora V&G S.A. de 5 de abril de 2016 y la demás normativa vigente que resulte aplicable;
+Considerando:
+1.- Que mediante solicitud de fecha 5 de abril de 2016, ingresada en oficina de partes de esta Secretaría Regional el 6 del mismo mes, la empresa Constructora V&G S.A. ha informado a esta autoridad, que en el contexto de trabajos de conservación y reposición de vías de la Comuna de Copiapó se realizarán obras que requieren el cierre temporal de una vía pública, solicitando se disponga la prohibición de circulación para vehículos motorizados en calle Ramón Freire entre Av. Centenario y Rotonda Cancha Rayada de la comuna de Copiapó.
+2.- Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+3.- Que, en consecuencia, existe una causa justificada en los términos del artículo 113, del DFL Nº1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo,
+Resuelvo:
