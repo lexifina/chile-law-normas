@@ -1,1 +1,1 @@
-Artículo 22 N. Derogado.
+Artículo 22 N. Todos los equipos que sean empleados en las diversas actividades realizadas en los centros de cultivo deberán encontrarse en adecuadas condiciones de mantención conforme a las recomendaciones del fabricante y deberán ser utilizados de acuerdo con estas últimas.
