@@ -1,0 +1,1 @@
+Acéptase a contar 1 de marzo de 2016, la renuncia voluntaria a don Patricio José Cannobbio Opazo, RUN 8.999.967-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
