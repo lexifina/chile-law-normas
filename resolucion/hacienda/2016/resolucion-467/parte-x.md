@@ -1,0 +1,3 @@
+1° Desígnase a doña Sonia Adriazola Ovando, RUT N° 12.678.473-2, Jefa del Subdepartamento de Programación Financiera de la Dirección de Presupuestos, como representante titular del Ministerio de Hacienda en el Comité Educacional, de la Corporación de Fomento de la Producción.
+2° Desígnase a doña Pilar Contreras García, RUT N° 7.746.750-5, Jefa del Subdepartamento de Inversiones de la Dirección de Presupuestos, como representante suplente del Ministerio de Hacienda, en el Comité Educacional, de la Corporación de Fomento de la Producción.
+3° Por razones impostergables de buen servicio, las personas designadas precedentemente asumirán sus funciones a contar desde la fecha de este decreto, sin esperar la total tramitación del mismo.
