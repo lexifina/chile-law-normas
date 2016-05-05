@@ -1,0 +1,1 @@
+Determínase, para las Elecciones Primarias de Alcaldes que se celebrarán el domingo 19 de junio de 2016, el funcionamiento de 40 (cuarenta) Colegios Escrutadores, que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en nómina anexa, ordenada por regiones, y que forma parte integrante de la presente resolución.
