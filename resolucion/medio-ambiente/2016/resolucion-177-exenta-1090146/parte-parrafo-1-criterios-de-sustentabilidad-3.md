@@ -1,0 +1,3 @@
+Párrafo 1
+Criterios de sustentabilidad
+La priorización de políticas y planes en materia de biodiversidad responderá a los siguientes criterios de sustentabilidad: contribuir al compromiso internacional establecido bajo el marco del Convenio sobre Diversidad Biológica, de conservar al año 2020, al menos el 17% de las zonas terrestres y de aguas continentales, y el 10% de las zonas marinas y costeras, especialmente aquellas de particular importancia para la diversidad biológica y los servicios de los ecosistemas, y reducir la pérdida de biodiversidad a una situación aceptable, de manera que no se ponga en riesgo la permanencia de los servicios ecosistémicos y el bienestar humano.

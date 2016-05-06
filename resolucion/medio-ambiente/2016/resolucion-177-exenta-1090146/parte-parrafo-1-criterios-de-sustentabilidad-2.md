@@ -1,0 +1,3 @@
+Párrafo 1
+Criterios de sustentabilidad
+La priorización de políticas, planes y programas en materia de asuntos hídricos y ecosistemas acuáticos responderá a los siguientes criterios: regulación de cuencas hidrográficas y los ecosistemas acuáticos que sustentan, a fin de mantener las condiciones que permitan la conservación de sus bienes y servicios ecosistémicos; cantidad y calidad de la información ambiental disponible las cuencas hidrográficas del país; valoración regional de los servicios ecosistémicos que prestan las distintas cuencas hidrográficas; amenazas y grados de deterioro actual y latente que presentan las cuencas hidrográficas.
