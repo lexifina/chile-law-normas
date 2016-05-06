@@ -1,0 +1,3 @@
+Párrafo 1
+Criterios de sustentabilidad
+La priorización de políticas, planes y programas en materia de aire y cambio climático responderá a los siguientes criterios de sustentabilidad: actualizar el conjunto de normas de calidad primaria de aire, acorde a criterios de eficiencia y efectividad, completar el marco de normas de emisión para diferentes sectores económicos, completar y actualizar las normas de emisión para el sector transporte, implementar la agenda de cambio climático definida en el Programa de Gobierno y cumplir los compromisos internacionales asumidos por Chile en esta materia en los últimos años.
