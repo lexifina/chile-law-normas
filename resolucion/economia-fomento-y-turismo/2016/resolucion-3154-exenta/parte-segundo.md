@@ -1,0 +1,1 @@
+Artículo segundo: La infracción a las disposiciones de la presente resolución serán sancionadas de conformidad con lo dispuesto en los títulos IX y X de la Ley General de Pesca y Acuicultura y aplicadas por los tribunales de justicia o la Superintendencia del Medio Ambiente, según corresponda.
