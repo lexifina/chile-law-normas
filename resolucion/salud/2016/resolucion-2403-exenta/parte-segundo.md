@@ -1,0 +1,4 @@
+Segundo: Se delegan al Subdirector de Recursos Físicos y Financieros, las siguientes facultades:
+1.- La facultad de autorizar el pago de multas en dinero, ordenadas en procesos administrativos sustanciados por otros Organismos del Estado.
+2.- La facultad de autorizar el pago de obligaciones de dinero derivadas del cumplimiento de sentencias judiciales o que se generen en transacciones judiciales o avenimientos destinados a poner fin a un litigio pendiente o evitar un litigio eventual.
+De igual forma, la facultad de autorizar el pago de obligaciones de dinero derivadas del cumplimiento de transacciones extrajudiciales cuyo monto no exceda de 1.000 unidades tributarias mensuales, como asimismo aquellas transacciones extrajudiciales acordadas conforme al procedimiento de Mediación previsto en el Párrafo II del Título III de la ley N° 19.966, que no excedan de 2.000 unidades tributarias mensuales.
