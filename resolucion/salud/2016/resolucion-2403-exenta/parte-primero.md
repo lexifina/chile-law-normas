@@ -1,0 +1,4 @@
+Primero: Para los efectos de nombrar investigadores o fiscales ajenos a los respectivos establecimientos que inicien o prosigan la sustanciación de procesos disciplinarios, se delega en todos los directores de Hospitales de este Servicio de Salud, sean o no autogestionados, la facultad de designar como investigadores o fiscales a funcionarios con desempeño en el Departamento Jurídico de la Dirección del Servicio.
+La delegación incluye la facultad de ordenar que cumplan las referidas labores bajo el régimen de comisión de servicios.
+La delegación incluye facultades para poner fin al nombramiento, autorizar prórrogas, resolver sobre recusaciones e implicancias y controlar que el funcionario desempeñe su labor oportunamente.
+Los directores de Hospital solicitarán al Jefe del Departamento Jurídico del Servicio la redacción de la resolución que nombre al fiscal o investigador y disponga la comisión de servicios.
