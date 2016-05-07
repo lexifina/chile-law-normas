@@ -8,6 +8,12 @@ Se exceptúa el traslado de peces y crustáceos sólo cuando éstas sean usadas 
 3.- Definiciones
 Para efectos de este programa se aplicarán las definiciones contenidas en el artículo 3 del D.S. Nº 345, de 2005, Reglamento sobre Plagas Hidrobiológicas.
 4. Seguimiento y Vigilancia
+4.1 Monitoreo de Bodegas
+El Servicio realizará el monitoreo de las aguas de las bodegas de los wellboats que transportan cosecha viva a las plantas ubicadas en la Región de Los Lagos, según lo señalado en el punto 7.B.2.2.
+Este monitoreo será realizado por Sernapesca o por certificadores de la desinfección o muestreadores del Programa de Sanidad de Moluscos Bivalvos (PSMB) o personal dependiente de la Autoridad Sanitaria, acreditados por Sernapesca, conforme sus competencias. La acreditación se realizará mediante aprobación de un curso oficial para la identificación de Alexandrium Catenella, de costo del interesado.
+La metodología de muestreo y análisis aplicables a este monitoreo serán las contenidas en el documento denominado "Protocolo de muestreo de fitoplancton y análisis para detección de Alexandrium catenella" elaborado y aprobado mediante resolución del Servicio.
+Para efectos de verificación de los resultados obtenidos en el monitoreo de bodegas, el Servicio enviará contramuestras al laboratorio de verificación de A. catenella, que será el Centro Regional de Análisis de Recursos y Medioambiente (CERAM) de la Universidad Austral de Chile, sede Puerto Montt.
+4.2 Monitoreo de agua en la ruta de navegación
 Se establece un programa de seguimiento y vigilancia de Alexandrium catenella en el área declarada FAN, según resolución Nº 177, del 15 de enero de 2009, de la Subsecretaría de Pesca. El programa estará a cargo del Instituto de Fomento Pesquero (IFOP) y los muestreos serán realizados con una periodicidad de entre 25-35 días en el Área FAN.
 El programa de seguimiento y vigilancia será ejecutado por el Instituto de Fomento Pesquero (IFOP) y por el Servicio Nacional de Pesca. El IFOP ejecutará un programa de monitoreo en un amplio sector que cubre desde la Región de Los Lagos a la Región de Magallanes (área FAN de Alexandrium catenella), con una frecuencia de entre 25 y 35 días. Este programa tendrá como objetivo principal verificar la condición de plaga FAN en el área, a fin de ver si ésta se mantiene o puede ser modificada.
 Por su parte, el Servicio, a través de las estaciones dispuestas por la Subsecretaría, efectuará un monitoreo en la zona geográfica comprendida entre el sur de Quellón y el norte de la Región de Aysén, en adelante zona de vigilancia. La frecuencia promedio de este monitoreo será cada 30 días durante el período comprendido entre el 1 de junio y el 31 de agosto, y cada 10 días en el período comprendido entre el 1 de septiembre y el 31 de mayo, pudiendo el Servicio modificarla por motivos fundados, entre otros, por la alta frecuencia de eventos de Florecimiento Algal Nocivo. El objetivo de este monitoreo será contar con información oportuna para la autorización de los traslados de especies hidrobiológicas.
@@ -84,95 +90,17 @@ a. Transvasar agua de mar con residuos (pseudoheces, arena, etc.) procedente del
 b. En el centro de cultivo, el re-encordado deberá hacerse utilizando cuelga que no haya sido utilizada o que previamente se haya usado en el mismo centro.
 4. En caso de recolecta desde un banco natural, deberán separarse los individuos y limpiarlos, eliminando toda adherencia, según lo señalado en el numeral 2 anterior. El procedimiento para traslado y reingreso al medio es el mismo descrito para las semillas.
 Traslado de peces
-1. En caso de traslados desde un centro de mar a otro centro con fines de acopio o engorda, o para la mantención de reproductores, o el traslado de adultos vivos cuyo destino es una planta de proceso, el medio de transporte puede ser de tipo wellboat con sistema abierto, cerrado o mixto.
-2. La autorización de traslado sólo se otorgará previa evaluación, caso a caso, de la información de la ruta de navegación que la embarcación utilizará y los resultados del programa de monitoreo que se ejecuta, en particular, en la zona de vigilancia. No obstante, para la evaluación se podrá considerar la información disponible de monitoreos de Alexandrium catenella realizados por otras instituciones en la zona de vigilancia, siempre y cuando se aplique la metodología, identificación, determinación de abundancia relativa y expresión de resultados contenida en el informe técnico N° 2.168 ya referido.
-3. El Servicio podrá condicionar el traslado a que la embarcación aplique algún método de inactivación de la microalga y sus quistes. Además, si fuese necesario, el Servicio podrá requerir muestreo de agua en el wellboat en destino.
-4. Cuando la embarcación cuente con un sistema cerrado RSW (Refrigerated sea water), la carga de los peces en el centro de origen se realice en seco y no se efectúe ningún intercambio de agua durante su trayecto, deberá aplicar lo siguiente:
-a. La empresa solicitante deberá informar al Servicio el lugar en el cual se realizará la carga del agua para el traslado. Para autorizar la carga de agua, la empresa deberá contratar los servicios de un muestreador autorizado para la realización de dos muestreos de agua para análisis de fitoplancton tomadas con dos días de diferencia entre una y otra. Las metodologías de muestreo y análisis serán las indicadas en el Informe Técnico N° 2168/2008 de la Subsecretaría de Pesca, que sirvió de base a la declaración del área FAN. Si los resultados de ambas muestras son negativos a la presencia de Alexandrium catenella, se autorizará la carga del agua. Si son positivos, se rechazará el traslado, pudiendo buscarse otro punto de carga y proceder a un nuevo muestreo.
-b. La empresa deberá informar al Servicio, con una antelación de 24 horas, el momento en que realizará la carga del agua en la embarcación, de manera de permitir la supervisión por parte del Servicio de estimarse necesario.
-c. La carga de los peces en el centro de origen deberá ser un sistema de presión vacío que garantice la carga en seco.
-d. El establecimiento que recibe los peces deberá contar, por parte de la oficina de Sernapesca que corresponda a la jurisdicción, con aprobación previa de lo siguiente:
--sistema de bombeo directo para cada wellboat y
--sistema de desinfección adecuado para la eliminación FAN.
-e. Cuando el tiempo de navegación sea superior a 8 horas y existan antecedentes de presencia de la plaga Alexandrium catenella en alguna de las estaciones de monitoreo de la zona de vigilancia, el Servicio requerirá muestreos en los estanques de los wellboats a su llegada a destino y previo al bombeo de los peces hacia la planta, así como también en la bahía, a fin de verificar que el procedimiento aplicado en el traslado es efectivo para prevenir la dispersión de la plaga FAN.
-f. En caso de incumplimiento de lo establecido en este numeral, sin perjuicio de la presentación de la correspondiente denuncia, el Servicio realizará una investigación a objeto de determinar si, como consecuencia de ese incumplimiento, se ha producido propagación de Alexandrium catenella o cualquier otro efecto nocivo.
-5. Cuando la embarcación cuente con un sistema cerrado, no realice ningún intercambio de agua durante su trayecto, pero la carga de los peces en el centro de origen se realice con agua del centro, se deberá aplicar lo siguiente:
-a. Deberá realizarse muestreo en el centro de origen, el cual consistirá en dos muestras de agua para determinación de fitoplancton tomadas con dos días de diferencia una de otra. Este muestreo debe ser realizado la semana inmediatamente anterior a la fecha en que se realizará la carga de los peces. Las metodologías de muestreo y análisis serán las indicadas en el aludido Informe Técnico N° 2168/2008 de la Subsecretaría de Pesca.
-b. Si los resultados son negativos, se autorizará la carga de los peces en el wellboat, debiendo realizarse el traslado, necesariamente, con sistema cerrado.
-c. Si los resultados de los muestreos en el centro de origen son positivos, se podrá cargar los peces sólo en caso que el desembarque en destino se realice por bombeo directo a la planta de proceso y el sistema de tratamiento de RILes de la planta cuente con un método de inactivación para Alexandrium catenella, aprobado por el Servicio.
-d. Cuando el tiempo de navegación sea superior a 8 horas y existan antecedentes de presencia de la plaga Alexandrium catenella en alguna de las estaciones de monitoreo de la zona de vigilancia, el Servicio requerirá muestreos en los estanques de los wellboats a su llegada a destino y previo al bombeo de los peces hacia la planta, así como también en la bahía, a fin de verificar que el procedimiento aplicado en el traslado es efectivo para prevenir la dispersión de la plaga FAN.
-e. En caso de incumplimiento de lo establecido en este numeral, sin perjuicio de la presentación de la correspondiente denuncia, el Servicio realizará una investigación a objeto de determinar si, como consecuencia de ese incumplimiento, se ha producido propagación de Alexandrium catenella o cualquier otro efecto nocivo.
-6. Si el sistema de transporte es de tipo mixto o abierto, y el destino de los peces es una planta de proceso de la bahía de Quellón, la autorización de traslado se evaluará en base a los resultados disponibles de las estaciones de monitoreo de la zona de vigilancia, con particular énfasis en las abundancias relativas de las estaciones distribuidas en la zona de la salida del Canal Moraleda y Melinka, la zona del Golfo de Corcovado y las estaciones de las rutas de navegación de Canal Yelcho y Canal Laitec, considerando, además, la información de recambio del volumen de agua de las bodegas del wellboat en función de la distancia y velocidad de navegación.
-De acuerdo a lo anterior, se considerarán los siguientes escenarios para la autorización de traslados desde el área de FAN hasta la bahía de Quellón, como punto de descarga principal, y a descargas al norte de la Isla Tranqui (paralelo 43°03'):
-a. Cuando las estaciones de los canales Laitec y
-Yelcho (L20, L23 y L20N1) tengan resultados
-positivos y las estaciones del Golfo del
-Corcovado (L19N3 y L19N4) se encuentren con
-resultados negativos en el 100% de las
-estaciones, la autorización de movimiento estará
-supeditada al cierre de compuertas en el límite
-del Área de FAN (43°22'S).
-b. Cuando las estaciones de los canales Laitec y
-Yelcho (L20, L23 y L20N1) tengan resultados
-positivos y las estaciones ubicadas en la zona
-de salida del canal Moraleda y Melinka (A04N1 y
-A04) se encuentren con resultados positivos en
-niveles de abundancia relativa entre los valores
-3 y 4, y resultados menores a éstos en las
-estaciones del Golfo de Corcovado (L19N3 y
-L19N4), la autorización de movimiento estará
-supeditada al cierre de compuertas en el límite
-del Área de FAN. Además, la frecuencia de
-muestreo se aumentará a 4 días y los wellboats
-deberán realizar muestreo de bodegas y en bahía
-al 100% de las recaladas.
-c. Cuando las estaciones de los canales Laitec y
-Yelcho (L20, L23 y L20N1) tengan resultados
-positivos y las estaciones ubicadas en la zona
-del Golfo de Corcovado (L19N3 y L19N4) se
-encuentren con resultados positivos en niveles
-de abundancia relativa entre los valores 3 y 4,
-y resultados negativos o menores a 3 en las
-estaciones de salida del canal Moraleda y
-Melinka (A04N1 y A04), la autorización de
-movimiento estará supeditada al cierre de
-compuertas en el límite del Área de FAN. Además,
-se exigirá descarga directa a plantas de
-proceso, se aumentará la frecuencia de muestreo
-a 4 días y los wellboats deberán realizar
-muestreo de bodegas y bahía al 100% de las
-recaladas.
-d. Cuando las estaciones de los canales Laitec y
-Yelcho (L20, L23 y L20N1) presenten resultados
-negativos y las estaciones de las zonas del
-Golfo de Corcovado y de la salida del canal
-Moraleda y Melinka (L19N3, L19N4, A04N1 y A04)
-estén positivas, la autorización de movimiento
-estará supeditada al cierre de compuertas en el
-límite del Área de FAN. Además, se exigirá
-descarga directa a plantas de proceso, se
-aumentará la frecuencia de muestreo a 4 días y
-los wellboats deberán realizar muestreo de
-bodegas y bahía al 100% de las recaladas.
-No obstante lo antes dispuesto, el Servicio, de
-acuerdo a la evolución de la plaga, podrá
-modificar los sectores antes indicados o
-determinar otras condiciones para el traslado de
-peces.
-Si el sistema de transporte es de tipo mixto o abierto, y el destino de los peces es una planta de proceso o centro de faenamiento ubicado al norte de la Isla Tranqui, la autorización de traslado se evaluará en base a los resultados disponibles de las estaciones de monitoreo, con particular énfasis en las abundancias relativas de las estaciones distribuidas en la zona de la salida del Canal Moraleda y Melinka, la zona del Golfo de Corcovado y las estaciones de las rutas de navegación de Canal Yelcho y Canal Laitec, considerando, además, la información de recambio del volumen de agua de las bodegas del wellboat en función de la distancia y velocidad de navegación.
-De acuerdo al análisis de la información anteriormente descrita, las medidas que el Servicio podrá aplicar en este caso serán:
-a. Cierre de compuertas en el límite del Área de
-FAN o en sector indicado por el Servicio para
-cada caso y posterior apertura de compuertas en
-una zona al norte de Quellón.
-b. Muestreo en bodega y bahía para el 30% de
-recaladas en Compu, Castro, Calbuco, Puerto
-Montt para wellboats provenientes del Área de
-FAN.
-7. Si el sistema de tratamiento del agua de la embarcación (wellboats abiertos o cerrados) cuenta con un método de inactivación aprobado por el Servicio, podrá exceptuarse del cumplimiento de las medidas indicadas en los puntos 4 y 5, quedando supeditado al siguiente control:
-a. Supervisión por parte del Servicio de los registros del sistema de inactivación.
-b. Muestreo aleatorio por parte del Servicio en destino, antes del desembarque de los peces.
-c. En caso de incumplimiento de lo establecido en este numeral, sin perjuicio de la presentación de la correspondiente denuncia, el Servicio realizará una investigación a objeto de determinar si, como consecuencia de ese incumplimiento, se ha producido propagación de Alexandrium catenella o cualquier otro efecto nocivo.
+No se establecerán restricciones de ningún tipo para el traslado de peces provenientes desde un área FAN en la medida que cumpla con los siguientes requisitos de carácter copulativos:
+. Hayan sido cargados en el origen con agua libre de A. catenella, lo cual deberá ser acreditado a través de un análisis oficial efectuado en un laboratorio de Sernapesca.
+. No realicen intercambio de agua con el medio durante todo el track de navegación, y
+. Demuestren nuevamente la condición de libre de A. catenella mediante análisis oficial, en forma previa al ingreso a la Bahía de Quellón, en un laboratorio de Sernapesca ubicado en Melinka.
+En caso que el traslado no cumpla con los requisitos establecidos previamente, se aplicarán las siguientes medidas:
+1. Traslado de peces provenientes desde un área FAN, cuyo destino es una planta de proceso de la Región de Los Lagos, para autorizar descarga a acopio, de las embarcaciones tipo wellboats:
+a. Deberán ingresar cerrados a la Bahía de Quellón (desde la línea FAN), para lo cual las embarcaciones tendrán que acreditar esta condición a la recalada.
+b. Tener resultados negativos a A. catenella, posterior al muestreo, al momento de la recalada, en cada una de las bodegas de almacenamiento de peces, según lo señalado en el numeral 4.1.
+c. Si el resultado de este análisis es positivo, es decir se detectaron células de Alexandrium catenella, la embarcación sólo podrá descargar con bombeo directo a planta, para lo cual deberá tener previamente validado su sistema de acople, ante el Servicio. La planta debe tener una sistema de inactivación o retención de A. Catenella validado por el Servicio para que se autorice el bombeo directo. Además, dicho sistema debe asegurar que todo el contenido de las bodegas, exceptuados los peces, sean tratados para eliminación o retención completa de A. Catenella.
+El establecimiento que recibe los peces deberá contar con un sistema aprobado por Sernapesca de retención o inactivación adecuado para A. catenella.
+2. Si el sistema de tratamiento del agua de la embarcación tipo wellboat cuenta con un método de retención o inactivación aprobado por el Servicio, podrá exceptuarse del cumplimiento de las medidas indicadas en el numeral 1 precedente, quedando supeditado a la supervisión por parte del Servicio de los registros del sistema de retención o inactivación.
 Traslado de especies hidrobiológicas para uso como carnada
 Para la autorización de traslados de especies hidrobiológicas para su uso como carnada dentro del Mar Territorial, el Servicio solicitará el uso de algún método de inactivación de la microalga y sus quistes, además de análisis de agua en origen, si fuese necesario.
 Traslado de mortalidades de peces
