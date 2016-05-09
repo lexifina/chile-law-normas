@@ -1,0 +1,1 @@
+Artículo primero: Desígnese al servidor a honorarios de este ministerio, don Etienne Choupay Magna, cédula nacional de identidad N° 12.849.333-6, como representante del Jefe de la División de Innovación del Ministerio de Economía, Fomento y Turismo, ante el Comité de Programas e Iniciativas Estratégicas, en calidad de miembro.
