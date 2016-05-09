@@ -1,0 +1,1 @@
+Artículo segundo: Asígnase para uso de la Secretaría Regional Ministerial de Economía, Fomento y Turismo de La Araucanía, el vehículo que a continuación se individualiza, para el desarrollo de sus labores operativas:

@@ -1,0 +1,1 @@
+Artículo tercero: El vehículo previamente indicado, será conducido por los señores Álvaro Sáez Vargas, Cédula de Identidad N° 11.907.647-1 y Cristian Salas Sanhueza, Cédula de Identidad N° 13.111.880-5, quienes deberán rendir caución, de acuerdo a lo establecido en el artículo 7 del decreto ley N° 799, de 1974, del Ministerio del Interior.
