@@ -2,7 +2,7 @@
 NODOS PARA LA COMPETITIVIDAD
 NODOS - PLATAFORMA PARA LA PESCA ARTESANAL
 1. OBJETO:
-Los "Nodos - Plataforma para el Desarrollo de la Pesca Artesanal", creados como Caso Especial, en el marco del instrumento Nodos para la Competitividad, tienen por objeto desarrollar proyectos que permitan apoyar la articulación y coordinación de actores asociados a la pesca artesanal y facilitar la incorporación de capacidades y competencias de gestión, metodologías, herramientas y buenas prácticas en las unidades productivas y en la cadena productiva para acceder a mercados de mayor valor, contribuyendo a mejorar su competitividad.
+Los "Nodos - Plataforma para el Desarrollo de la Pesca Artesanal", también denominados "Nodos - Plataforma para la Pesca Artesanal", tienen por objeto desarrollar proyectos que permitan apoyar la articulación y coordinación de actores asociados a la pesca artesanal y facilitar la incorporación de capacidades y competencias de gestión, metodologías, herramientas y buenas prácticas en las unidades productivas y en la cadena productiva para acceder a mercados de mayor valor, contribuyendo a mejorar su competitividad.
 Los objetivos específicos de estos proyectos son:
 . Identificar oportunidades de desarrollo y problemáticas comunes en las unidades productivas y en la cadena productiva, susceptibles de ser trabajadas en el marco de un Nodo.
 . Apoyar la articulación y coordinación de actores asociados a la pesca artesanal -públicos y privados- para diseñar e implementar acciones que contribuyan a mejorar la competitividad de la cadena productiva.
