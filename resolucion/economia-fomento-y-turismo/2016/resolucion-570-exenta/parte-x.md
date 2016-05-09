@@ -1,0 +1,5 @@
+I. Ejecútase el Acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la sesión Nº 9/2016, celebrada el 19 de abril de 2016.
+II. Modifícase la resolución (E) Nº 1.489 , modificada por la resolución (E) Nº 2.206, ambas de 2015 y del Gerente de Desarrollo Competitivo, que aprobó crear la Tipología de Intervención "Nodos - Plataforma para el Desarrollo de la Pesca Artesanal", en el marco del instrumento Nodos para la Competitividad, en los términos siguientes:
+a) Postergando la fecha máxima para la aprobación de estos proyectos hasta el 30 de junio de 2016.
+b) Reemplazando el primer párrafo de su numeral 1, por el siguiente:
+"Los "Nodos - Plataforma para el Desarrollo de la Pesca Artesanal", también denominados "Nodos - Plataforma para la Pesca Artesanal", tienen por objeto desarrollar proyectos que permitan apoyar la articulación y coordinación de actores asociados a la pesca artesanal y facilitar la incorporación de capacidades y competencias de gestión, metodologías, herramientas y buenas prácticas en las unidades productivas y en la cadena productiva para acceder a mercados de mayor valor, contribuyendo a mejorar su competitividad".
