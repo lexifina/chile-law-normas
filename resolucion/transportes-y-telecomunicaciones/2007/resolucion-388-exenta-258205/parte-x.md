@@ -51,80 +51,45 @@ Libertador
 Bernardo
 O'Higgins
 (Alameda)
-Si durante la vigencia de una Alerta Sanitaria por concentración ambiental de material particulado fino MP 2.5, se declara, por la Secretaría Regional Ministerial Metropolitana de Salud, condición de preemergencia o emergencia ambiental, de conformidad con el artículo 5 del DS Nº 12, de 2011, del Ministerio del Medio Ambiente; salvo en días sábados, domingos y festivos; en forma adicional a las vías ya indicadas, funcionarán extraordinariamente entre las 7:30 hrs. y las 10:00 hrs. y, entre las 17:00 y las 21:00 hrs., como vías exclusivas y, mientras persista dicha condición ambiental, aquellas que se indican en el siguiente cuadro, según sus tramos y sentidos de tránsito:
-VÍA EXCLUSIVA DESDE HASTA SENTIDO
-Av. Los Av. Américo Av. 5 de Ambos
-Pajaritos Vespucio Abril sentidos
-Gran Avenida Placer Av. Ambos
-José Miguel Departamen- sentidos
-Carrera tal
-San Diego Placer Tarapacá Sur-Norte
-Nataniel Cox Padre BioBío Norte-Sur
-Miguel de
-Olivares
-Amunátegui Av. General Sur-Norte
-Libertador Mackenna
-Bernardo
-O' Higgins
-(Alameda)
-Av. Vicuña Barón Av. Sur-Norte
-Mackenna Pierre de Libertador
-Coubertin Bernardo
-O' Higgins
-(Alameda)
-Av. Vicuña Anahi Av. Sur-Norte
-Mackenna Departamen-
-Oriente tal
-Av. Vicuña Av.
-Mackenna Departamen- Don Pepe Norte-Sur
-Poniente tal
-Av. Santa Av. Av. Ambos
-Rosa Lo Ovalle Américo sentidos
-Vespucio
-Av. Tobalaba Av. Troncos Norte-Sur
-Providencia Viejos
-Av. Tobalaba Troncos Av. Sur-Norte
-Viejos Apoquindo
-San Pablo Matucana Teatinos Poniente-
-Oriente
-Francisco Román Tobalaba Poniente-
-Bilbao Diaz Oriente
-Francisco Tobalaba Av. Oriente-
-Bilbao Vicuña Poniente
-Mackenna
-Eje Los Lota Sucre Norte-Sur
+Si durante el período de vigencia de una Alerta o Emergencia Sanitaria por concentración ambiental de material particulado fino respirable MP 2.5 u otro contaminante atmosférico que ponga en riesgo la salud de la población, o bien, durante el período de aplicación del plan operacional de gestión de episodios críticos, dispuesto en el DS N° 66 del Ministerio Secretaría General de la Presidencia, que revisa, reformula y actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA), se declara, por la autoridad competente, condición de preemergencia o emergencia, operarán también como vías exclusivas de transporte público, en horarios de 7:30 a 10:00 horas y de 17:00 a 21:00 horas, aquellas que se indican en el siguiente cuadro, según sus tramos y sentidos de tránsito:
+N° VÍA EXCLUSIVA DESDE HASTA SENTIDO
+General José Av. Av. Sur-Norte
+Artigas-Av. Sucre Providencia
+Los Leones
+1
+Av Los Lota Sucre Norte-Sur
 Leones-
 General
 José
 Artigas
-Eje Los Sucre Av. Sur-Norte
-Leones- Providencia
-General
-José
-Artigas
-Recoleta Dorsal Av. Ambos
-Cardenal sentidos
-José
-María
-Caro
-Independencia Dorsal Aníbal Norte-Sur
-Pinto
-Independencia Echeverría Dorsal Sur-Norte
-Puente Padre Santa Av. Norte-Sur
-Hurtado- María Cardenal
-Bandera José
-María
-Caro
-Puente Av. Av. Santa Sur-Norte
-La Paz Cardenal María
-José
-María
-Caro
-Av. La Paz Santa Echeverría Sur-Norte
-María
-Echeverría Av. Independen- Oriente-
-La Paz cia Poniente
-Sin perjuicio de lo anterior, el Secretario Regional, en la misma resolución que disponga restricción vehicular, según último dígito de placa patente, durante los aludidos episodios de preemergencia y emergencia ambiental por PM 2.5, podrá disponer que sólo parte de las vías, tramos y/o sentidos de tránsito indicados en el cuadro, funcionen como vías exclusivas, como asimismo, podrá asignarles horarios de funcionamiento distintos a los ya señalados.
+2 San Diego Av. Tarapacá Sur-Norte
+Manuel
+Antonio
+Matta
+3 Nataliel Tarapacá Av. Norte-Sur
+Cox Manuel
+Antonio
+Matta
+Matucana San Pablo Erasmo Norte-Sur
+Escala
+4
+Matucana Av. San Pablo Sur-Norte
+Libertador
+Bernardo
+O'Higgins
+(Alameda)
+5 Chacabuco Erasmo Av. Norte-Sur
+Escala Libertador
+Bernardo
+O'Higgins
+(Alameda)
+6 Av. Barón Av. Sur-Norte
+Vicuña Pierrede Libertador
+Mackenna Coubertin Bernardo
+O'Higgins
+(Alameda)
+Las referidas vías exclusivas funcionarán sólo mientras persista la declaración ambiental correspondiente, de lunes a viernes, excepto festivos.
+Sin perjuicio de lo anterior, el Secretario Regional, en la misma resolución que disponga la restricción vehicular que corresponda, según último dígito de placa patente, durante los aludidos episodios de preemergencia y emergencia ambiental, podrá disponer que sólo parte de las vías y tramos indicados en el cuadro anterior, funcionen como vías exclusivas, como asimismo, podrá asignarles horarios de funcionamiento distintos a los establecidos.
 2.- Los vehículos que podrán circular por estas
 vías exclusivas serán los siguientes:
 a) Buses de servicios de transporte público urbano
