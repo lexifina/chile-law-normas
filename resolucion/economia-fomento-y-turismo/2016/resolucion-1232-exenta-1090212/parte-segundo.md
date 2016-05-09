@@ -1,0 +1,1 @@
+Artículo segundo: El vehículo previamente indicado, será conducido por los señores Mauricio Chanalet Jeria, Cédula de Identidad Nº 15.360.165-8 y Valerio Silva González, Cédula de Identidad Nº 9.902.826-2, quienes deberán rendir caución, de acuerdo a lo establecido en el artículo 7 del decreto ley Nº 799, de 1974, del Ministerio del Interior.
