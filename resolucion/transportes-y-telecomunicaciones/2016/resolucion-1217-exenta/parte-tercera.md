@@ -1,0 +1,1 @@
+Tercera.- En forma previa a la distribución del referido kit, la concesionaria deberá remitir, para la aprobación de la Subsecretaría, una propuesta señalando la composición detallada del kit autoinstalable, incluido el manual y video de instalación correspondiente el que después quedará disponible en el sitio internet de las respectivas concesionarias.
