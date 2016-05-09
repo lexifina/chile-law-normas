@@ -1,0 +1,1 @@
+Artículo segundo: Asígnase para uso del Gabinete de la Subsecretaria de Economía y Empresas de Menor Tamaño, el vehículo que a continuación se individualiza, para el cumplimiento y desarrollo de sus labores propias:
