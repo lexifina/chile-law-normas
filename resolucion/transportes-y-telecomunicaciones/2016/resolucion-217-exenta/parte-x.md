@@ -1,4 +1,4 @@
-1.- Prohíbase la circulación de todo tipo de vehículos motorizados hasta el 9 de abril de 2016, en calle Los Aromos entre calle Van Buren y Avda. Luis Flores, de la comuna de Copiapó
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados hasta el 06 de mayo de 2016, en calle Los Aromos entre calle Van Buren y Avda. Luis Flores, de la comuna de Copiapó
 2.- Los servicios de transporte público, que en su recorrido tengan como vías las señaladas en el Resuelvo N° 1 anterior, deberán adoptar alguna de las vías alternativas que se indican a continuación:
 2.1 Alternativa 1: Avda. Luis Flores, Las Amollacas, Van Buren, reintegrándose a su trazado habitual.
 2.2 Alternativa 2: Avda. Luis Flores, Avda. Copayapu, Van Buren, reintegrándose a su trazado habitual.
