@@ -1,0 +1,1 @@
+Artículo primero: Declárase a la zona costera de la Región de Los Lagos, a contar de esta fecha, como afectada por la catástrofe derivada de la aparición del fenómeno comúnmente denominado "marea roja".
