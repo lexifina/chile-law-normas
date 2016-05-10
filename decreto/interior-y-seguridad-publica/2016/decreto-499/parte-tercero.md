@@ -1,0 +1,1 @@
+Artículo tercero: Las acciones, planes y programas decididos por la autoridad designada en el artículo precedente se aplicarán de manera específica en las zonas afectadas por el fenómeno mencionado, las cuales serán declaradas por la Autoridad Sanitaria.
