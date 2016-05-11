@@ -1,0 +1,3 @@
+1°. Prorrógase la designación de D. Alfonso Jorquera Rojas, RUN N° 4.892.083-7, en el cargo de Director del Servicio de Salud Metropolitano Norte, primer nivel jerárquico, grado 2° EUS, de la Planta Directiva de dicho Servicio, en calidad de transitoria y provisional, a contar del 25 de diciembre de 2015 hasta el 25 de junio de 2016 o hasta que se resuelva el nombramiento del titular del citado Servicio.
+2°. Por razones impostergables de buen servicio el designado asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto.
+3°. Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto vigente del "Servicio de Salud Metropolitano Norte".
