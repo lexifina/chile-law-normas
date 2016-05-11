@@ -1,0 +1,4 @@
+1. Delégase en la Jefa del Departamento Financiero y de Administración, doña Katherinn Mitchell Rebolledo, funcionaria de planta, grado 2 de la EOF, RUT Nº 12.702.623-8, la facultad de designar a los integrantes de la Comisión Evaluadora en aquellos procesos de licitación pública individualizados en la resolución exenta Nº 297, de 15 de enero de 2016, y firmar "por orden del Superintendente de Insolvencia y Reemprendimiento" las resoluciones exentas que contengan la referida designación.
+2. Establécese que la facultad delegada en la Jefa del Departamento Financiero y de Administración podrá ejercerse, ante la ausencia o impedimento de ésta, por quien la subrogue.
+3. Notifíquese la presente resolución a la Jefa del Departamento Financiero y de Administración.
+4. Publíquese un extracto de la presente resolución en el Diario Oficial y en el banner de Gobierno Transparente de la página web www.superir.gob.cl.
