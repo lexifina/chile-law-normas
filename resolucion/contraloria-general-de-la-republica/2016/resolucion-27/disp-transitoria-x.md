@@ -1,0 +1,1 @@
+Artículo transitorio.- "Las modificaciones a la resolución Nº 510, de 2013, contenidas en la presente resolución, se aplicarán a contar de la fecha de su publicación en el Diario Oficial. Sin embargo, los términos que hubieren empezado a correr y las actuaciones y diligencias que ya estuvieren iniciadas se regirán por la norma vigente al tiempo de su iniciación".
