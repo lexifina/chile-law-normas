@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado Internacional sobre los Recursos Fitogenéticos para la Alimentación y la Agricultura y sus dos Anexos, adoptado por la Conferencia de la Organización de las Naciones Unidas para la Alimentación y la Agricultura, el 3 de noviembre de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
