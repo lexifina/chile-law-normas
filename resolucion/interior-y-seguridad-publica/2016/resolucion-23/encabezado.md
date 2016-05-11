@@ -1,0 +1,11 @@
+APRUEBA REGLAMENTO REGIONAL DE GASTOS, TRASLADOS PARA LOS CONSEJEROS REGIONALES Y SU REEMBOLSO
+Núm. 23.- Antofagasta, 9 de marzo de 2016.
+Vistos:
+Lo dispuesto en la Ley Nº18.575, sobre Bases Generales de la Administración del Estado; Ley Nº19.175, Orgánica Constitucional del Estado; Ley Nº19.880 sobre Bases que Rigen los Procedimientos Administrativos; Acuerdo Nº12586-15, adoptado en Sesión Ordinaria Nº552 de 18 de diciembre de 2015; y la resolución Nº1.600 de la Contraloría General de la República, del año 2008; resolución Nº30 de la Contraloría General de la República, del año 2015; oficio Nº730, de 16 de febrero de 2016, de la Contraloría Regional; Acuerdo Nº12695, adoptado en Sesión Ordinaria Nº556, de 26 de febrero de 2016; oficio Nº546, de 9 de marzo de 2016;
+Considerando:
+1.- Que la glosa Presupuestaria 04 de la partida 05, capítulo 62 para el Programa 01 común a todos los Gobiernos Regionales de la Ley de Presupuestos Nº 20.882 para el Sector Público del año 2016 dispone que los gastos de los Consejeros Regionales de traslado y su reembolso cuando correspondiese se aprobarán mediante Reglamento Regional. De este modo, dicha glosa ha dado expresamente el carácter de norma general en los términos del artículo 16 letra d) de la ley Nº 19.175 por medio de la asimilación que ha hecho el legislador al emplear el concepto de "reglamento regional".
+2.- Que, de este modo al entender dicha norma como un Reglamento Regional se aprobó el texto de conformidad al artículo 24 letra f) de la ley Nº19.175 por el Consejo Regional.
+3.- Que, el nuevo artículo 30 ter en su letra j) en relación con la letra i) Nº 7 de la tantas veces mencionada Ley Orgánica dispone que el Presidente del Consejo Regional debe suscribir el acto administrativo que apruebe el Reglamento Regional para ratificar el acuerdo correspondiente.
+4.- Que mediante oficio Nº730, de 16 de febrero de 2016, de Contraloría Regional, se representó el Reglamento Regional sobre Gastos de Traslados para los Consejeros Regionales y su Reembolso, aprobado por resolución Nº11, de 25 de enero de 2016.
+5.- Que en virtud al oficio antes mencionado, se adoptó el Acuerdo Nº 12.695 en Sesión Ordinaria Nº556, de 26 de febrero de 2016, del Consejo Regional de Antofagasta, a fin de levantar las observaciones señaladas.
+Resuelvo:
