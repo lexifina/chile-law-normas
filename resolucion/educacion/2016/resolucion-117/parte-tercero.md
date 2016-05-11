@@ -1,0 +1,1 @@
+Artículo Tercero: Cúmplase por la Consejera cuya designación se formaliza en el artículo primero, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de la Cultura y las Artes, en coordinación con la Secretaría del Fondo de Fomento Audiovisual.
