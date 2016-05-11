@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y archívese.- Valentín Volta Valencia, Intendente Región de Antofagasta.- Mario Acuña Villalobos, Presidente Consejo Regional Región de Antofagasta.- Christian Arenas Gutiérrez, Abogado Gobierno Regional.
