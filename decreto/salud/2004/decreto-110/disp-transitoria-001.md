@@ -1,0 +1,1 @@
+Artículo primero transitorio.- En tanto no se determine el tramo de Calificación Socioeconómica al que hace referencia el decreto Nº 22, de 2015, del Ministerio de Desarrollo Social, seguirá vigente el corte de puntaje original.
