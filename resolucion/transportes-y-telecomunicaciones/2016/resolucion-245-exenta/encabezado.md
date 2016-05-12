@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN VÍAS Y TRAMOS QUE INDICA
+Núm. 245 exenta.- Copiapó, 11 de abril de 2016.
+Visto:
+Lo dispuesto en los artículos 107° y 113° del DFL N° 1 de 2007, de los Ministerios de Justicia, y de Transportes y Telecomunicaciones, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.290 de Tránsito; la ley N° 18.059; las resoluciones N° 59 de 1985 y N° 39 de 1992 ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; solicitud de fecha 6 de abril de 2016 de la empresa constructora V & G; la resolución N° 1.600, de 2008 de la Contraloría General de la República, y la demás normativa vigente que resulte aplicable,
+Considerando:
+1° Que, con fecha 6 de abril de 2016, mediante formulario solicitud de suspensión y desvío de tránsito con antecedentes, la empresa constructora V & G ha informado en esta Secretaría la extensión de los trabajos de reconstrucción de calzada existente de la Comuna de Copiapó, obras que requieren el cierre temporal de una vía pública, requiriendo se disponga la prohibición de circulación para vehículos motorizados en Avda. Centenario calzada poniente entre calles Juan Martínez y Ramón Freire, y calle El Pino calzada completa entre Av. Centenario y calle Ayacucho, ambas de la comuna de Copiapó.
+2° Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+3° Que, en consecuencia, existe una causa justificada en los térmi nos del artí culo 1 13, del DFL N°1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo,
+Resuelvo:
