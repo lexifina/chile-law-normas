@@ -1,0 +1,7 @@
+OTORGA A TRANSMISORA ELÉCTRICA DEL NORTE S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA "SUBESTACIÓN UNIÓN" EN LA REGIÓN DE ATACAMA, PROVINCIA Y COMUNA DE COPIAPÓ
+Núm. 40.- Santiago, 22 de marzo de 2016.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 2.740, Acc 1297572, Doc 1093591, de fecha 7 de marzo de 2016; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos" y sus modificaciones posteriores; en el decreto ley N° 1.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley N° 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 2740, Acc 1297572, Doc 1093591, de fecha 7 de marzo de 2016, el que pasa a formar parte del presente acto administrativo, y de acuerdo a lo dispuesto en los artículos 19 y 41 de la ley N° 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado,
+Decreto:
