@@ -1008,6 +1008,7 @@ El Salitre
 12 Casa Astoreca Pasaje La Paz 1301 130-002
 13 Iglesia de Piedra Subida 810 485-001
 Lusitania
+15 Casa Losada Av. Libertad 702 138-1
 ARTICULO 15 ANTENAS. Para la instalación de antenas se deberá dar cumplimiento a:
 - Lo estipulado en la Ordenanza General de Urbanismo y Construcciones;
 - Lo señalado en la "Norma Técnica Sobre Requisitos de Seguridad Aplicables a las Instalaciones de Servicios de Telecomunicaciones que Generan Ondas Magnéticas". Resolución Nº505 Exenta; publicada en el Diario Oficial el día Lunes 08.05.de 2000;
@@ -1032,7 +1033,7 @@ Jardín del
 Mar.
 V6 N S6 Villanelo
 V6-a M S7 Uno Oriente
-V6-b Restricción S8 Vial Central
+Restricción S8 Vial Central
 Esteros Oriente.
 V7 S9 Vistas de Agua
 Santa
@@ -1043,7 +1044,7 @@ S11 Linea Oficial
 calle Viana
 E1 S12 A.E.U.B-14d
 Universidad
-E2 Viña del Mar
+Viña del Mar
 E3
 E3a Seccionales
 P.I.V.
@@ -1558,81 +1559,7 @@ superficie predial.
 Capítulo V y Tabla Dotaciones Mínimas de
 Estacionamiento Vehicular de la presente
 Ordenanza.
-Zona V6 - b.
-1. Usos del suelo:
-1.1. Usos permitidos.
-1.1.1. Residencial:
-Vivienda.
-Hoteles, Hosterías.
-1.1.2. Equipamiento:
-Comercio: Restaurante, Local Comercial.
-Culto; Cultura: Museo, Biblioteca, Sala de
-Concierto, Teatro, Casa de la Cultura, Cine.
-Deporte: Cancha, Piscina, Centro deportivo
-y Gimnasio;
-Educación;
-Salud: clínica, posta, dispensario y
-consultorio;
-Seguridad;
-Servicios: Oficinas de profesionales, Correo,
-Telégrafo y servicios de utilidad pública.
-Servicios artesanales inofensivos.
-Social;
-1.1.3. Espacio Público;
-1.1.4. Area Verde: Parques Plazas Jardines y Juegos
-Infantiles.
-1.1.5. En el área comprendida entre las calles 12
-Norte,-14 Norte, y 1 Oriente-límite Oriente
-de Zona V6-B, se autorizará Centro Comercial,
-Grandes Supermercados, y Grandes Multitiendas.
-Para ello las condiciones de edificación y
-subdivisión predial aplicables a estos
-destinos serán los definidos para la Zona E5.
-1.2. Usos prohibidos: Todos los no consignados en
-los numerales anteriores.
-2. Condiciones de subdivisión y edificación:
-2.1. Superficie predial mínima: 500 m2.
-2.2. Frente predial mínimo: 16 m.
-2.3. Coeficiente máximo de ocupación del suelo:
-a) Para edificaciones de hasta 9 metros de
-altura: 0,50.
-b) Para edificaciones de más de 9 metros de
-altura: 0,30.
-2.4. Coeficiente máximo de constructibilidad:
-Se determinará de acuerdo a la Tabla Nº1
-incluida en el Artículo 6 de la presente
-Ordenanza
-2.5. Tipo de agrupamiento: Aislado y Pareado. La
-edificación pareada no podrá sobrepasar el
-30% de la longitud del deslinde común.
-2.6. Altura máxima: se determinará de acuerdo a las
-rasantes establecidas en la Ordenanza de la
-Ley General de Urbanismo y Construcciones.
-2.7. Distanciamientos y rasantes: se deberá aplicar
-lo establecido en la Ordenanza de la Ley
-General de Urbanismo y Construcciones.
-2.8. Antejardín de Tipo A con los siguientes anchos
-mínimos:
-- Para edificaciones de hasta 9 metros de
-altura: 3 m
-- Para edificaciones de más de 9 metros de
-altura: 6 m
-La aplicación de esta condición deberá impedir
-que edificaciones o parte de ellas con una
-altura menor a 9 metros se construyan a menos
-de 3 metros de distancia de la línea oficial
-de la propiedad y edificaciones o parte de
-ellas con una altura mayor a 9 metros se
-construyan a menos de 6 metros de dicha línea
-oficial.
-2.9. Densidad neta máxima: se determinará de
-acuerdo a la Tabla Nº1 incluida en el
-Artículo 6 de la presente Ordenanza,
-dependiendo de la superficie predial.
-2.10. Estacionamientos: Según se establece en
-Capítulo V y Tabla Dotaciones Mínimas de
-Estacionamiento Vehicular de la presente
-Ordenanza.
+Zona V6 - b. Eliminado.
 Zona V 7.
 1. Usos del suelo:
 1.1. Usos permitidos.
@@ -1888,105 +1815,7 @@ en artículo 6.
 Capítulo V y Tabla Dotaciones Mínimas de
 Estacionamiento Vehicular de la presente
 Ordenanza.
-Zona E2.
-1. Usos del suelo:
-1.1. Usos permitidos.
-1.1.1. Residencial:
-Vivienda.
-Hoteles, Moteles, Residenciales, Hospederías,
-Hosterías.
-1.1.2. Equipamiento:
-Comercio;
-Nota: Las Estaciones de Servicio Automotor,
-sólo se permitirán las existentes legalmente
-autorizadas.
-Culto; Cultura: Museo, Biblioteca, Sala de
-Concierto, Teatro, Auditorio, Casa de la
-Cultura, Cine.
-Deporte: Centro Deportivo, cancha, piscina
-y gimnasio;
-Educación;
-Esparcimiento: Casino;
-Salud: clínica, posta, dispensario,
-consultorio;
-Seguridad;
-Servicios: Servicios Públicos, Servicios
-Profesionales; Servicios artesanales
-inofensivos;
-Social;
-1.1.3. Actividades Productivas "inofensivas":
-Talleres.
-1.1.5. Espacio Público;
-1.1.6. Area Verde: Parques, Plazas, Jardines y Juegos
-Infantiles.
-1.2. Usos prohibidos: Todos los no consignados en
-los numerales anteriores.
-2. Condiciones de subdivisión y edificación:
-2.1. Superficie predial mínima: 500 m2
-2.2. Frente predial mínimo: 20 m.
-2.3. Coeficiente máximo de ocupación del suelo:
-0.50
-2.4. Coeficiente máximo de constructibilidad:
-se determinará de acuerdo a la Tabla Nº1
-incluida en el Artículo 6 de la presente
-Ordenanza.
-2.5. Tipo de agrupamiento: a) Continuo: hasta 10.50
-metros y sobre dicha altura, sólo se permitirá
-edificación aislada. b) Aislado.
-2.6. Altura máxima:
-a) Para edificación continua 10.50 metros.
-b) Para edificación aislada se determinará
-de acuerdo a las rasantes establecidas en la
-Ordenanza de la Ley General de Urbanismo y
-Construcciones incluyendo la edificación sobre
-la edificación continua.
-2.7. Distanciamientos y rasantes: para edificación
-aislada y continua se aplicará lo establecido
-en la Ordenanza General de Urbanismo y
-Construcciones, incluyendo edificación aislada
-sobre edificación continua, donde las rasantes
-y distanciamientos se aplicarán a partir de
-los 10.50 m.
-2.8. Antejardín: de Tipo A o B con un ancho mínimo
-de 6 metros.
-2.9. Cuerpos Salientes.
-En la edificación aislada, sobre la
-edificación continua, sólo se permitirán
-cuerpos salientes, destinados a balcones,
-terrazas, jardineras u otros elementos
-ornamentales análogos, cuya área de fachada,
-no podrá exceder, más de un 50% de la
-superficie de la fachada. Dichos cuerpos
-salientes podrán sobresalir hasta 1,3 m como
-máximo a partir de la línea de edificación y
-a una altura no inferior a 14,00 m medidos
-desde el nivel del piso de la acera.
-2.10. Densidad neta máxima: se determinará de
-acuerdo a la Tabla Nº1, incluida en el
-Artículo 6 de la presente Ordenanza,
-dependiendo de la superficie predial.
-2.11. Estacionamientos: Según se establece en
-Capítulo V y Tabla Dotaciones Mínimas de
-Estacionamiento Vehicular de la presente
-Ordenanza.
-2.12. Para Estaciones de Servicio Automotor, locales
-de exhibición y venta de vehículos livianos,
-así como las obras de ampliación y/o
-reconstrucción de locales preexistentes
-requerirán para su aprobación de un standard
-de calidad mínima, para ello constructivamente
-deberán ser clasificadas en la tabla de
-valores unitarios de construcción MINVU-S.I.I.
-en la clasificación A,B,C, y/o D, en las
-categorías (1) Superior (2) Buena.
-Para Estaciones de Servicio Automotor y
-Centros de Mantención y Reparación Automotor,
-les será aplicable lo señalado en el Capítulo
-VII de la presente Ordenanza.
-Para locales con destino exhibición de
-vehículos livianos, deberá dar cumplimiento a
-lo establecido en el Artículo 33 del Capítulo
-VI de la presente Ordenanza.
+Zona E2. Eliminado.
 Zona E3.
 1. Usos del suelo:
 1.1. Usos permitidos.
@@ -2946,21 +2775,21 @@ Se exceptúan de mantener su ancho entre líneas, aquellos casos en que se consi
 ARTICULO 19. Diseño de las Vías. Los perfiles geométricos de la vialidad, así como el ancho definitivo de sus calzadas, la forma de sus empalmes, cruces y demás elementos de diseño, serán definidos en los respectivos proyectos de loteo, en Planos Seccionales o en proyectos de vialidad, según corresponda.
 Para aquellas vías existentes en las que el presente Plan Regulador Comunal considera ensanches o aperturas de nuevas vías, la referencia para medir dichos ensanches será siempre el eje entre líneas oficiales, el cual deberá coincidir con el eje del nuevo ancho proyectado.
 El trazado de las vías emplazadas en las Zonas de Extensión Urbana graficadas en el plano Plano PR-VM-03A, en calidad de proyectadas, será definida mediante Planos Seccionales. En las propiedades afectadas por los trazados de las vías mencionadas, no podrán otorgarse permisos de edificación y/o subdivisiones hasta que se desarrollen y aprueben los Planos citados.
-Artículo 20. Clasificación de la Vialidad de la Red Vial Pública.
+ARTICULO 20. Clasificación de la Vialidad de la Red Vial Pública.
 a) Vías Proyectadas.
 Las vías que integrarán la vialidad pública se clasificarán y regirán por los estándares establecidos en la Ordenanza General de Urbanismo y Construcciones, con la siguiente excepción para las vías locales proyectadas:
 Vías locales proyectadas. Las condiciones y estándar de diseño, para las vías locales, se determinan según lo señalado en la Ordenanza General de Urbanismo y Construcciones, con excepción de las características indicadas a continuación:
 1) La distancia entre líneas oficiales no debe ser inferior a 12 metros;
 2) Deberán existir aceras a ambos costados de la calzada, cada una de ellas de 2,5 metros de ancho como mínimo.
 b) Vías Existentes.
-Todas las vías públicas existentes de la comuna con tránsito vehicular, que tengan un ancho entre líneas oficiales de menos de 12 metros y hasta 8 metros o aquellas cuya calzada no sea inferior a 6 metros, serán clasificadas como vías locales.
+Todas las vías públicas existentes de la comuna con tránsito vehicular, que tengan un ancho entre líneas oficiales de menos de 12 metros y hasta 8 metros, cuya calzada no sea inferior a 6 metros, serán clasificadas como vías locales.
 c) Vialidad Estructurante.
 La clasificación de las vías que integran la vialidad estructurante reconoce las siguientes categorías definidas en la Ordenanza General de Urbanismo y Construcciones:
 a. Troncal, derivadas del instrumento de planificación territorial del nivel superior.
 b. Colectora, existentes, proyectadas y con ensanches.
 c. Servicio, existentes.
 Se declaran de utilidad pública los ensanches de las vías existentes y las fajas de vías proyectadas, las que en ambos casos se identifican en el listado de la Vialidad Estructurante de la comuna y en el Plano PR-VM-03A.
-En la faja de terreno comprendida entre la Playa de Mar y los fondos de los predios que deslindan al Oriente de la vialidad que se emplaza en el borde costero, entre el límite comunal Sur-Poniente (Punto 21) y el límite comunal Nor-Poniente (Punto 1), no se permitirá ningún tipo de aviso o propagand a, ya sea est o en la vía m isma, en terreno público o particular, salvo propaganda en locales comerciales que enfrenten la vialidad del Borde Costero.
+En la faja de terreno comprendida entre la Playa de Mar y los fondos de los pr edios que deslin dan al Oriente de l a vialidad que se emplaza en el borde costero, entre el límite comunal Sur-Poniente (Punto 21) y el límite comunal Nor-Poniente (Punto 1), no se permitirá ningún tipo de aviso o propaganda, ya sea esto en la vía misma, en terreno público o particular, salvo propaganda en locales comerciales que enfrenten la vialidad del Borde Costero.
 La Vialidad Estructurante del área urbana de Viña del Mar es la conformada por las vías que se identifican en el Listado de Vialidad Estructurante que se incluye a continuación y que se encuentran graficadas en el Plano PR-VM-03A Vialidad Estructurante:
 .
 .
