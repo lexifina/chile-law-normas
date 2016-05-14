@@ -21,7 +21,7 @@ III. Sección Unidad GES
 III. Sección Asesoría Médica
 III. Sección Apoyo a la Gestión
 IX. DEPARTAMENTO DE PLANIFICACIÓN INSTITUCIONAL
-X. DEPARTAMENTO DE TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN
+X. DEPARTAMENTO DE TECNOLOGÍAS DE LA INFORMACIÓN
 XI. DEPARTAMENTO GESTIÓN TERRITORIAL
 I. Subdepartamento de Proyectos y Gestión de Calidad
 II. Subdepartamento Gestión Canales de Atención
