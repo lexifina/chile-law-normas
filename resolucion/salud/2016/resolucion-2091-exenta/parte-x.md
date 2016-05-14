@@ -1,0 +1,2 @@
+1. Modifícanse los artículos 6° , 55° , 56º , 57 y el Epígrafe X de la R.E. 4A/Nº 35, de 8 de enero de 2016 , en el sentido de sustituir las expresiones "Departamento de Tecnologías de Información y Comunicación" o "Departamento de Tecnologías de Información y Comunicaciones" por "Departamento de Tecnologías de la Información".
+2. Elimínanse, de los artículos 58 letra i), 59 letra i), 60 letra j), 62 letra c), 64 letra b) y 65 letras c), d) y f), las expresiones (TIC) o TIC.
