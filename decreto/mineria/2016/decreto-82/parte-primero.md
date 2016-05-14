@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por el periodo de cuatro (4) años a contar del 12 de mayo de 2016, como Director de la Corporación Nacional de Cobre de Chile y en virtud de lo dispuesto en el artículo 8º letra (b) del decreto ley Nº 1.350 de 1976, al señor Raimundo del Carmen Espinoza Concha, RUT Nº 6.512.182-4.
