@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por el período de dos (2) años, a contar del 1 de mayo de 2016, como miembro integrante del Consejo de la Comisión Chilena del Cobre, en representación de S.E. la Presidenta de la República, a don Patricio Alejandro Aroca González, ingeniero comercial, cédula nacional de identidad número 8.144.337-8.
