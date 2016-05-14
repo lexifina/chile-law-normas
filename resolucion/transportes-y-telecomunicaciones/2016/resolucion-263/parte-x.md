@@ -1,0 +1,9 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, hasta el 25 de mayo de 2016, en las siguientes vías públicas de la Comuna de Vallenar:
+1.1 Tramo 1: Sargento Aldea entre Brasil y Alonso de Ercilla y
+1.2 Tramo 2: Colchagua entre Sargento Aldea y Serrano.
+2.- Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el Resuelvo Nº 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público de pasajeros, deberán adoptar las vías alternativas que se indican a continuación:
+Para tramos 1.1 y 1.2: Brasil - Sargento Aldea - Santiago - Ramírez - Aconcagua - Faez - San Ambrosio.
+3.- Podrán circular excepcionalmente en los tramos señalados en considerando Nº 1, los vehículos de emergencia, los destinados a cumplir funciones en las obras de las vías públicas antes señaladas, y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+4.- La Empresa Vecchiola que estará a cargo de las obras, deberá respetar estrictamente el periodo de cierre de las vías y tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5.- Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+6.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
