@@ -3,6 +3,7 @@ Artículo tercero. Organismos Sectoriales que participan en la implementación d
 . Subsecretaría de Salud Pública.
 . Corporación Nacional Forestal.
 . Superintendencia de Electricidad y Combustibles.
+. Servicio Nacional de Geología y Minería.
 Los organismos públicos que tienen asignada una o más medidas en planes de prevención y/o descontaminación, para lo cual actúan de acuerdo al ejercicio de atribuciones legales propias, y que informarán a la Superintendencia su estado de avance para efectos de su función de verificación, son los siguientes:
 . Dirección de Obras Municipales.
 . Gobierno Regional.
