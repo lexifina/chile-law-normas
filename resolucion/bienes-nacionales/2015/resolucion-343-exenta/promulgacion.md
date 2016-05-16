@@ -1,0 +1,1 @@
+Anótese, regístrese en la Secretaría Regional Ministerial de Bienes Nacionales Región de Atacama, notifíquese y archívese. Por orden del señor Subsecretario, Marcela Cepeda González, Secretaria Regional Ministerial de Bienes Nacionales, Región de Atacama.
