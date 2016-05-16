@@ -1,0 +1,10 @@
+APRUEBA REGLAMENTO DE ROTULACIÓN DEL CEMENTO
+Núm. 248.- Santiago, 28 de noviembre de 2014.
+Visto:
+Lo dispuesto en la Ley Nº 19.496, sobre Protección de los Derechos de los Consumidores; el DFL Nº 458, de 1976, Ley General de Urbanismo y Construcciones, y sus modificaciones; la Ordenanza General de Urbanismo y Construcciones, aprobada por DS Nº 47 (V. y U.), de 1992, y sus modificaciones; el DS Nº 446 del Ministerio de Obras Públicas, del año 1969, que oficializó la NCh 148; el DS Nº 835 del Ministerio de Vivienda y Urbanismo, de 2012, que oficializó la NCh 3121; el DS Nº 530 del Ministerio de Economía, Fomento y Reconstrucción, de 1941; el DS Nº 288 del Ministerio de Economía, Fomento y Reconstrucción, de 2006; DS Nº 10 del Ministerio de Vivienda y Urbanismo, del año 2002; el DS Nº 77, de 2004, del Ministerio de Economía, Fomento y Reconstrucción; los artículos 24, 32 Nº 6 y 35 de la Constitución Política de la República de Chile, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que la letra b) del artículo 3º de la Ley Nº 19.496 establece el derecho de los consumidores a una información veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes de los mismos, y el deber de informarse responsablemente de ellos.
+2. Que dado lo anterior, existe la necesidad de informar, a través de la rotulación, la información relevante y características del cemento que se comercializa en el país, de manera de estandarizar y fortalecer la calidad de la información que se entrega a los consumidores en relación a las características técnicas que este material debe cumplir para su uso.
+3. Que la falta de información y características del cemento que se comercializa en el país puede afectar la seguridad de las personas, de sus bienes y la calidad de las edificaciones construidas con dicho material.
+4. Que en Chile se comercializa una gran variedad de cementos nacionales e importados, fabricados con diferentes componentes que generan productos aparentemente iguales, pero cuyas características técnicas son diferentes,
+Decreto:
