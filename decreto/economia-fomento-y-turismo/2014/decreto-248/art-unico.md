@@ -1,0 +1,1 @@
+Artículo único.- El presente decreto entrará en vigencia después de 180 días de su publicación en el Diario Oficial. El cemento importado que haya ingresado al país con anterioridad a la vigencia de este decreto le serán aplicables las disposiciones del mismo al momento de su comercialización al consumidor final.
