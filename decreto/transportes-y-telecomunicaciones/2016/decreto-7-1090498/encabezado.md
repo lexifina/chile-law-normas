@@ -1,0 +1,9 @@
+MODIFICA DECRETO SUPREMO Nº 155, DE 2014, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, SUBSECRETARÍA DE TRANSPORTES
+Núm. 7.- Santiago, 28 de enero de 2016.
+Visto:
+Lo dispuesto en los artículos 32º Nº 6 y 35º de la Constitución Política de la República; la ley Nº 18.059; el decreto con fuerza de ley Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que contiene el texto refundido, coordinado y sistematizado de la Ley Nº 18.290, de Tránsito; los decretos supremos Nº 176, de 2006, Nº 155, de 2014, y Nº 182, de 2015, todos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes y demás normativa aplicable.
+Considerando:
+1. Que, el decreto supremo Nº 176, de 2006, citado en visto, establece diversos requisitos que deben cumplir las sillas para niños menores de 4 años de edad que viajen en los asientos traseros de los vehículos livianos.
+2. Que, el decreto supremo Nº 155, de 2014, modificado por el decreto supremo Nº 182, en cuanto a su entrada en vigencia, introduce cambios al decreto supremo Nº 176, todos citados en visto, disponiendo, entre otras cosas, que los sistemas o asientos de seguridad para niños deben cumplir con las condiciones de las pruebas o ensayos establecidos en el Reglamento Nº 44 de la Comisión Económica para Europa de las Naciones Unidas (CEPE/ONU); prescripciones uniformes relativas a la homologación de dispositivos de retención de niños ocupantes de vehículos de motor ("sistemas de retención infantil"), o en el CFR 49-571 National Highway Traffic Safety Administration, Department of Transportation (NHTSA) Unites States of America; Standard Nº 213; Child Restraint System.
+3. Que, por lo anterior, es necesario adecuar los términos del decreto supremo Nº 176 en orden a compatibilizar las exigencias que se contienen en las normas internacionales aludidas, modificando para tales efectos el reseñado decreto supremo Nº 155.
+Decreto:
