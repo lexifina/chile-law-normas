@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional, en la categoría de Monumento Histórico, a la "Casa de André Jarlan y Pierre Dubois", ubicada en calle Ranquil N° 4721, Población La Victoria, comuna de Pedro Aguirre Cerda, provincia de Santiago, Región Metropolitana.
+El área protegida del polígono del Monumento Histórico, A-B-C-D-E-F-A, tiene una superficie aproximada total de 180,88 m2 y una superficie construida aproximada de 165,62 m2, como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
