@@ -1,0 +1,1 @@
+Artículo único: Fíjase el día 20 de mayo de 2016 como plazo para que los estudiantes beneficiarios de la asignación "Financiamiento del acceso gratuito a las Instituciones de Educación Superior 2016" puedan renunciar ante el Ministerio de Educación al mencionado beneficio.
