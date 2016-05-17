@@ -1,0 +1,3 @@
+1. Autorízase como experiencia de prueba en el marco del proyecto "Vías prioritarias para el transporte público en el sector centro de la ciudad de La Serena", en el eje Colón entre calle Rengifo y calle Pedro Pablo Muñoz, la utilización de la siguiente señalización de tránsito vertical y demarcaciones:
+.
+2. Dentro de un plazo no superior a 6 meses, contados desde la fecha de recepción de las obras de señalización y demarcación, la Coordinación de Planificación y Desarrollo de la Región de Coquimbo, informará a la Subsecretaría de Transportes, de los resultados y conclusiones del proyecto piloto autorizado mediante la presente resolución.
