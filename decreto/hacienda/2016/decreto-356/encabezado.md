@@ -1,0 +1,5 @@
+NOMBRA PRESIDENTES TITULARES Y SUPLENTES EN LOS TRIBUNALES ESPECIALES DE ALZADA DE LOS BIENES RAÍCES DE LA PRIMERA Y SEGUNDA SERIE CON JURISDICCIÓN EN EL TERRITORIO DE LA ILUSTRÍSIMA CORTE DE APELACIONES DE PUNTA ARENAS
+Núm. 356.- Santiago, 24 de marzo de 2016.
+Vistos:
+Lo dispuesto en el artículo 121 del Código Tributario; oficio Nº 693, de 18 de marzo de 2016, de Director del Servicio de Impuestos Internos; oficio Nº2.912, de diciembre 31 de 2015 del Presidente de la Ilustrísima Corte de Apelaciones de Punta Arenas, que comunica designación de Ministros Tribunal Especial de Alzada Bienes Raíces Primera y Segunda Serie y remite copia del acuerdo Nº 212-2015, de la I. Corte de Apelaciones de Punta Arenas; Ord. Nº DAV 12.00.21, de 17 de febrero de 2016, del Director Regional (S) de Magallanes y la Antártica Chile, del Servicio de Impuestos Internos; el Nº 25 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; y, la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República.
+Decreto:
