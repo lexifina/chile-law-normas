@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Italiana sobre Cooperación en el Sector de la Defensa, hecho en Roma, el 25 de julio de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
