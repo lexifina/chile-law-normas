@@ -1,0 +1,1 @@
+Primero transitorio: En el evento que la institución actualmente este registrada en el Registro Central de Colaboradores del Estado, con el solo mérito de dicha certificación se podrá proceder o requerir la inscripción en el Registro de Personas Jurídicas receptoras de fondos públicos de la Subsecretaría del Trabajo, sin necesidad de adicionar documento alguno.
