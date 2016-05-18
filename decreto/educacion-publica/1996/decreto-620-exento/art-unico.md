@@ -1,1 +1,2 @@
 Artículo único: Amplíase la declaración de Monumento Histórico de la Biblioteca Nacional a los sectores indicados I, II y III del plano que se adjunta y que forma parte del presente decreto, sectores que actualmente ocupan los jardines de dicho edificio.
+El área protegida por el presente decreto se encuentra incorporada al polígono a que alude el inciso segundo del artículo único del decreto supremo N° 1.290, de 1976, del Ministerio de Educación Pública.
