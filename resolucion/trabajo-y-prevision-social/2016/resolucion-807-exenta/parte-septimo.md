@@ -1,0 +1,2 @@
+Séptimo: Las Instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Subsecretaría del Trabajo toda modificación que se produzca en alguno de los datos ahí contenidos.
+En el evento de producirse una variación en la información incorporada al Registro, la institución afectada tendrá un plazo de 10 días hábiles para informarlo a la Subsecretaría, la cual, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el Registro y otorgar a la institución respectiva el comprobante de haberse efectuado tal actualización.
