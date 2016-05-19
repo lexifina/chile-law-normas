@@ -1,0 +1,7 @@
+1. Prohíbase, desde el día 9 de mayo de 2016 hasta el día 8 de julio de 2016, inclusive, la circulación de todo tipo de vehículos motorizados en la calzada completa de las vías que a continuación se detallan, en la comuna de Angol.
+.
+2. Por no existir servicio de transporte público, no es necesario realizar desvíos en las calles antes mencionadas.
+3. Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con los trabajos de repavimentación y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento.
+4. La empresa a cargo de las obras, deberá respetar estrictamente el período de cierre de las vías en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+6. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
