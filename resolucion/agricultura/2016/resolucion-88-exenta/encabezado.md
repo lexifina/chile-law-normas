@@ -1,0 +1,9 @@
+AMPLÍA TERRITORIO SUJETO AL CONTROL OBLIGATORIO DE SIREX NOCTILIO EN LA REGIÓN DE AYSÉN
+Núm. 88 exenta.- Coyhaique, 10 de abril de 2016.
+Vistos:
+Lo dispuesto en la Ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, y sus modificaciones posteriores, el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, la resolución Nº 2.758 del 27 de mayo de 2009, del Director Nacional del Servicio Agrícola y Ganadero , que declara el Control Obligatorio de la avispa de la madera del pino Sirex noctilio Fabricius, modificada por resolución Nº 8.060 de 27 de diciembre de 2010, por resolución Nº 1.407 de 16 de marzo de 2012, y por resolución Nº 6.951 del 7 de septiembre de 2015, lo señalado en resolución Nº 1.406 de 16 de marzo de 2012, modificada por resolución Nº 6.951 de 2015, todas del Director Nacional del Servicio, las resoluciones Nº 147 de 2012 y Nº 87 de 2013, de esta Dirección Regional, lo señalado en la resolución Nº 2.110 de fecha 25 de marzo de 2015 del Director Nacional del Servicio y resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante las resoluciones Nº 147 de 2012 y Nº 87 de 2013, de esta Dirección Regional, se estableció el área cuarentena para el control de Sirex noctilio en la Región de Aysén.
+2. Que, como resultado de las actividades de vigilancia forestal asociadas a una denuncia fitosanitaria, se ha detectado la presencia de un árbol de Pinus sylvestris infestado en el área libre por Sirex noctilio en la comuna de Coyhaique en la Región de Aysén, según el informe fitosanitario Nº 37671-13 del 05-04-2016.
+3. Que, de acuerdo a las evaluaciones de la situación actual de Sirex noctilio en la Región, se hace necesario implementar las medidas fitosanitarias establecidas en las resoluciones señaladas en los vistos.
+Resuelvo:
