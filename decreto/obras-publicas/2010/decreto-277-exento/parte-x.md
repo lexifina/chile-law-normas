@@ -41,7 +41,7 @@ K-25 Molina - Punta de Diamante - Cruce 115 CH.
 Ruta Costera:
 S/R Nuevo Trazado, Sector: Boyeruca - Puente
 Llico.
-J-956 Lipim�vida - Llico por El Alto.
+J-956 Lipimávida - Llico por El Alto.
 J-840 Pichibudi - Variante El Aquelarre.
 S/R Nuevo Trazado, Sector: Cruce Ruta J-60 -
 Puente Huenchullamí.
@@ -62,6 +62,7 @@ CAUQUENES:
 . El sistema vial urbano que interconecta la Ruta 128 y la Ruta M-50, desde el límite urbano Oriente hasta el límite urbano Norte, a través de Camino a Parral, Maipú, Avenida Sótero del Río Gundián, Bombero Venegas, Luis Manríquez y Camino a Chanco.
 CURICÓ:
 . El tramo urbano de la Ruta 5, desde el límite urbano Norte hasta el límite urbano Sur, a través de Ruta 5 Sur.
+. El tramo urbano de la Ruta J-615, desde la Ruta 5 hasta el límite urbano oriente, a través de: Camino a Zapallar.
 ELIMINADO
 4º Declárense Caminos Públicos en las áreas urbanas de las siguientes Ciudades, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 CUREPTO:
