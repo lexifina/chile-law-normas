@@ -1,0 +1,1 @@
+Por decreto exento Nº 200, de 30 de marzo de 2016, del Ministerio de Educación, se han aprobado programas de estudio para la Religión Anglicana, en los Niveles de Transición de Educación Parvularia, Básica y Media.
