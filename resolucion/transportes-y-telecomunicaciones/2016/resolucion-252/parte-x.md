@@ -1,0 +1,10 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados hasta el 20 de mayo de 2016, en las siguientes vías públicas de la Comuna de Vallenar:
+1.1 Tramo 1: Calzada completa en calle Arturo Prat, en el tramo entre Avda. Matta y Aconcagua, y
+1.2 Tramo 2: Calzada completa en calle Alonso de Ercilla, en el tramo entre Marañón y Sargento Aldea.
+2.- Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el resuelvo N° 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público de pasajeros, deberán adoptar las vías alternativas que se indican a continuación:
+2.1 Para el tramo 1: Carlos Dittborn - Avda. Matta - Merced - Atacama - Ramírez o bien, Atacama - Serrano - Avda. Matta.
+2.2 Para el tramo 2: Sargento Aldea - Avda. Matta - Atacama - Faez.
+3.- Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras de las vías públicas antes señaladas, y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+4.- La Empresa Vecchiola que estará a cargo de las obras, deberá respetar estrictamente el período de cierre de la avenida en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+6.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
