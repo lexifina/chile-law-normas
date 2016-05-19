@@ -1,0 +1,3 @@
+Artículo segundo: Las obras y estudios que se autorizan realizar a la Dirección de Obras Hidráulicas en las comunas Ovalle, Monte Patria, Punitaqui, Combarbalá, y Río Hurtado, de la Región de Coquimbo, con exención del trámite de propuesta o subasta pública o privada, son las siguientes:
+a) Estudio de impacto ambiental para plantas desalinizadoras para los sistemas de Agua Potable Rural (APR) de las comunas de Ovalle, Monte Patria, Punitaqui, Combarbalá, y Río Hurtado.
+b) Estudio de factibilidad y estudio ambiental para plantas desalinizadoras para los sistemas de riego de las comunas de Ovalle, Monte Patria, Punitaqui, Combarbalá, y Río Hurtado.
