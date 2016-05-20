@@ -1,0 +1,1 @@
+Artículo tercero: En cumplimiento de lo previsto en el artículo 48 de la ley Nº 19.880, una vez que se encuentre totalmente tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental, en el Diario Oficial.
