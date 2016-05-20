@@ -1,0 +1,1 @@
+Transfiérase el inmueble de propiedad del Servicio Nacional de Salud inscrito a fojas 201, número 274, correspondiente al año 1980 del Registro de Propiedad del Conservador de Bienes de San Javier, a la Municipalidad de Villa Alegre.
