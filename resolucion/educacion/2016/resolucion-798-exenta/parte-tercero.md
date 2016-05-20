@@ -1,0 +1,1 @@
+Artículo tercero: Adóptese por el Departamento de Administración y Finanzas las medidas pertinentes a objeto de eliminar del Registro de Deudores (SIGFE) al responsable del proyecto que se individualiza en la presente resolución.
