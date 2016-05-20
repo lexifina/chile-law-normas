@@ -1,0 +1,1 @@
+Artículo tercero: Remítase una copia del presente decreto y de la Norma Técnica Nº 163, Norma Técnica para Procuramiento, Preservación e Implante de Córnea que se aprueba mediante este acto administrativo.
