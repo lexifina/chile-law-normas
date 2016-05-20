@@ -1,0 +1,1 @@
+1º.- Rectifíquese el artículo 1º de la resolución exenta Nº 2.709 (V. y U.), de 2016 , en el sentido de señalar que el epígrafe de su numeral 1.2.- es "Sustitúyese el encabezado del numeral 8, del Título II, por el siguiente:", y no como se indica en dicha resolución.
