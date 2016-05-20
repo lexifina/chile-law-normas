@@ -1,0 +1,1 @@
+Artículo primero: Ratifíquese la resolución exenta Nº 521, de 11 de abril de 2014, suscrita por la Ministra de Salud de la época, que aprobó la Norma Técnica Nº 163, para Procuramiento, Preservación e Implante de Córnea.
