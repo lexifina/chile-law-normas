@@ -1,0 +1,1 @@
+Artículo Segundo: Restitúyase al responsable del proyecto individualizado en el artículo primero, la garantía entregada para asegurar la completa ejecución del proyecto financiado y el fiel cumplimiento de las obligaciones del convenio suscrito.
