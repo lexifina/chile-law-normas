@@ -1,0 +1,2 @@
+Desígnase en calidad de Ministro de Fe, para actuar en las localidades de Arrayán, Mantilhue, Crucero, Illahuape y Rupumeica, de la Agencia de Área de Río Bueno, Región de Los Ríos, donde no hay Notario Público u Oficial del Registro Civil, en conformidad a las disposiciones del decreto ley N° 2.974 de 1979, al funcionario:
+Juan Carlos Garrido Vergara, cédula de identidad N° 8.477.313-1, grado 9 EUR, Profesional, Contrata, quien desempeña actualmente labores en la Agencia de Área de Río Bueno, Región de Los Ríos.
