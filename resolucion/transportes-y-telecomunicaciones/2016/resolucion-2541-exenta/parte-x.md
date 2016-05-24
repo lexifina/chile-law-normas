@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el día 23 de mayo de 2016 y hasta el día 31 de agosto de 2016, la circulación de todo tipo de vehículos motorizados en calle Los Raulíes, entre Observatorio y Santa Elena, en la comuna de El Bosque.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con la construcción del proyecto "Conservación de Vías Transantiago, calle Los Raulíes" y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento habitual.
+2.- Dese estricto cumplimiento a las especificaciones establecidas en el Ord. SM/AGD/N° 3.470, de 13 de mayo de 2016, de esta Secretaría Regional Ministerial.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
