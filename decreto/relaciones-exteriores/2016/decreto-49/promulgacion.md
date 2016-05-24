@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Pablo Badenier Martinez, Ministro del Medio Ambiente.
+Lo que transcribo a US. para su conocimiento.- Gustavo Ayares Ossandón, Embajador, Director General Administrativo.
