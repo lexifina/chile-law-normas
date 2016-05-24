@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora de Tabacos Nady Basti Ltda., para la comercialización en el país de las marcas de productos de tabaco La Rica Hoja, Flor de Canaria, Fayal, El Guajiro Nº 5, Don Julián y Mac Baren, en las variedades indicadas en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
