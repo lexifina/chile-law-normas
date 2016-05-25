@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución interna Nº 2.997, de 8 de octubre de 2014 , publicada en el Diario Oficial el 3 de febrero de 2015, a partir de la fecha de la presente resolución, sin esperar su total tramitación.
