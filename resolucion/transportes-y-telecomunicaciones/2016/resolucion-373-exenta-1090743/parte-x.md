@@ -1,0 +1,5 @@
+1. Fíjense al interior de la zona urbana de la ciudad de Temuco los siguientes trazados que deberán utilizar los servicios de transporte público rural, para el ingreso de los terminales que se señalan:
+2. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
+3. Para dar cumplimiento a lo estipulado en el numeral anterior, una vez notificadas de la presente resolución, las empresas que prestan servicios desde o hacia la comuna de Temuco, deberán presentar la documentación respectiva en esta Secretaría Regional Ministerial para modificar y regularizar sus certificados de inscripción en el Registro Nacional de Servicios de Transporte Público, de modo de incluir las vías de acceso y egreso, establecidas en esta resolución.
+4. Carabineros de Chile e inspectores municipales y del Ministerio de Transportes y Telecomunicaciones fiscalizarán el fiel cumplimiento de lo dispuesto en la presente resolución.
+5. Déjese sin efecto la resolución exenta N° 123, de 2006, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Araucanía.
