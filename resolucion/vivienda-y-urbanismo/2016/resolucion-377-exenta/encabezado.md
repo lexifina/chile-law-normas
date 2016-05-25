@@ -1,0 +1,11 @@
+LLAMA A POSTULACIÓN REGIONAL PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA; Y FIJA EL MONTO DE RECURSOS DISPONIBLE
+Núm. 377 exenta.- Punta Arenas, 29 de abril de 2016.
+Vistos:
+1. El DS N° 255, de 2006 (V. y U.) , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su Artículo 6 bis , sobre Acondicionamiento Térmico de las Viviendas y su Artículo 13, sobre los Llamados a Postulación.
+2. La resolución exenta N° 9.987, del Ministerio de Vivienda y Urbanismo, de fecha 22 de diciembre de 2015, que autoriza llamados a postulación para subsidios habitacionales en sistemas y programas habitacionales que indica.
+3. La circular N° 4, del Sr. Subsecretario de Vivienda y Urbanismo, de fecha 20 de enero de 2016, que distribuye regionalmente el Programa Habitacional del año 2016.
+4. El oficio Ord. N° 239, del Sr. Ministro de Vivienda y Urbanismo Subrogante, de fecha 6 de abril de 2016, que autoriza la realización de un llamado regional extraordinario del Programa de Protección del Patrimonio Familiar, en su Título II, Mejoramiento de la Vivienda para el acondicionamiento térmico, año 2016, asignándole a la Región de Magallanes y Antártica Chilena 400 subsidios equivalentes a 50.720 Unidades de Fomento, y
+5. Las facultades que me confiere el DS N° 397 (V. y U.), de 1976.
+Considerando:
+La necesidad de atender a las familias que requieren acondicionar térmicamente sus viviendas para lograr el estándar de transmitancia térmica definida en el Articulo 4.1.10 de la Ordenanza General de Urbanismo y Construcciones, a pesar de que éstas no cumplan todos los requisitos de postulación definidos en el DS N° 255/2006, que regula el Programa de Protección del Patrimonio Familiar, así como también, colaborar con la medida presidencial 27 A, en especial la importancia que tiene para este Ministerio complementar la intervención integral de los barrios, incorporando el componente habitacional en el mejoramiento de las viviendas ubicadas al interior de los polígonos trabajados por el Programa de Recuperación de Barrios, dicto la siguiente
+Resolución:
