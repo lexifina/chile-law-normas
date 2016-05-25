@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que modifica disposiciones aplicables a los funcionarios municipales y entrega nuevas competencias a la Subsecretaría de Desarrollo Regional y Administrativo, correspondiente al boletín N° 10057-06
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto de sus artículos 1° a 7° permanentes, y primero a decimocuarto transitorios, y por sentencia de 12 de mayo de 2016, en los autos ROL N° 3023-16-CPR,
+Se resuelve:
+1º.- Que las disposiciones contenidas en los artículos 3° y 4° permanentes, en los numerales 1 a 5 del artículo 5° permanente, y en los artículos primero, segundo, tercero, cuarto, quinto, noveno, decimotercero y decimocuarto Transitorios del proyecto de ley remitido, son constitucionales.
+2°.- Que este Tribunal no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en los artículos 1° y 2° permanentes, numerales 6 y 7 del artículo 5° permanente, artículos 6° y 7° permanentes, y en los artículos sexto, séptimo, octavo, décimo, undécimo y duodécimo transitorios del proyecto de ley remitido, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 12 de mayo de 2016.- Rodrigo Pica Flores, Secretario.

@@ -1,0 +1,2 @@
+Artículo quinto.- Los cambios de grado que determine la aplicación de los artículos primero a tercero transitorios de esta ley no serán considerados como ascensos para los efectos previstos en la letra g) del artículo 97 de la ley N° 18.883.
+Los funcionarios conservarán, en consecuencia, el número de bienios que estuvieren percibiendo, como asimismo, mantendrán el tiempo de permanencia en el grado para tal efecto.
