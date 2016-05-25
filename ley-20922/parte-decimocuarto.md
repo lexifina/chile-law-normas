@@ -1,0 +1,1 @@
+Artículo decimocuarto.- Los funcionarios que hayan ingresado a las respectivas plantas cumpliendo los requisitos exigidos al momento de su nombramiento de conformidad a lo dispuesto en el artículo 1° transitorio de la ley N° 19.280 mantendrán su derecho a ser encasillados y al ascenso en las mismas plantas en que se encontraban a la fecha de publicación de esta ley.".
