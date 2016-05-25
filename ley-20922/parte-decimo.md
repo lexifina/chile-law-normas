@@ -1,0 +1,1 @@
+Artículo décimo.- Deróganse las correspondientes normas que fijaron las plantas de personal de las municipalidades del país, a contar de la fecha de entrada en vigencia del primer reglamento que fije para cada municipalidad la nueva planta de personal establecida en virtud de los artículos 49 bis y 49 ter de la ley N° 18.695, según corresponda.
