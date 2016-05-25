@@ -1,9 +1,0 @@
-FIJA TRAZADOS A LOS SERVICIOS DE LOCOMOCIÓN COLECTIVA RURAL AL INTERIOR DE LA ZONA URBANA DE LA COMUNA DE TEMUCO
-Núm. 123 exenta.- Temuco, 16 de febrero de 2006.- Visto: Las facultades que me confiere el artículo 53º del D.S. 212/92, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; Oficio Ordinario Nº 2.393 del Alcalde I. Municipalidad de Temuco; Informe Técnico Nº 07-D-2005 de la SIAT de Carabineros de Chile IX Región de la Araucanía.
-Considerando:
-1º Que, las vías de acceso fijadas en la resolución Nº 107 de fecha 2 de abril de 1996 de esta Secretaría Regional Ministerial se encuentran obsoletas y es necesario actualizarlas.
-2º Que, la migración desde las áreas rurales al radio urbano de Temuco produce, congestión y un deterioro en las condiciones de seguridad vial, y es necesario realizar gestiones de tránsito que apunten principalmente a manejar el problema descrito, jerarquizando la estructura vial.
-3º Que, atendiendo a la entrada en vigencia del nuevo sistema de registro, resulta necesario contar con las vías urbanas que utilizará el transporte rural, ya que éstas serán impresas en los nuevos Certificados de Inscripción en el Registro Nacional de Servicios de Transporte Público de la IX Región.
-4º Que, los oficios sin números de las empresas: Minibuses Las Colinas (Ing. 3227/ 19.04.05), Nar Bus e Igi Llaima (Ing. 3263 / 20.04.05); Nueva Araucaria Express (Ing. 3225 / 19.04.05), Buses Bío Bío Ltda.
-(Ing. 3923 / 19.05.05), Intercomunal Sur (Ing. 3911 / 19.05.05), Buses JAC Ltda. (Ing. 3883 / 18.05.05) Burma Express, Terra Tour Express y Patagonia Travel (Ing. 3280 / 20.04.05);Terminal Socobuste (Ing. 3271 / 20.04.05) dan su respaldo y apoyo a las medidas que se desean implementar para el ordenamiento del transporte Rural en Temuco,
-Resuelvo :
