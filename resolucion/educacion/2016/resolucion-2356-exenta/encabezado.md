@@ -1,0 +1,11 @@
+ESTABLECE CALENDARIZACIÓN DEL PROCESO DE EVALUACIÓN DOCENTE PARA EL AÑO 2016 E IDENTIFICA COMUNAS Y NIVELES QUE SERÁN EVALUADOS DURANTE EL PRESENTE AÑO
+Núm. 2.356 exenta.- Santiago, 17 de mayo de 2016.
+Visto:
+Lo dispuesto en la ley Nº 18.956, que Reestructuró el Ministerio de Educación; en la ley Nº 20.882 de Presupuestos para el Sector Público para el año 2016; en la ley Nº 19.933, que otorga un mejoramiento especial a los Profesionales de la Educación; en las leyes Nos 19.961 y 19.997, sobre Evaluación Docente; en el DFL Nº 1, de Educación, de 1996, que fija el texto refundido, coordinado y sistematizado de la ley Nº 19.070; en el decreto supremo de Educación Nº 192, del 30 de agosto de 2004, que aprueba el Reglamento sobre Evaluación Docente y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que, el artículo 70 del decreto con fuerza de ley Nº 1, de 1996, del Ministerio de Educación que fija el texto refundido, coordinado y sistematizado de la Ley Nº 19.070, que aprobó el estatuto de los Profesionales de la Educación, y de las leyes que la complementan y modifican, establece un sistema de evaluación de los profesionales de la educación que se desempeñen en funciones de docencia de aula, de carácter formativo, orientado a mejorar su labor pedagógica y promover su desarrollo profesional continuo.
+Que, la ley Nº 19.961, estableció las normas que regulan la evaluación de dichos profesionales de la educación, modificando y complementando el artículo 70 señalado;
+Que, el decreto supremo de Educación Nº 192, de 30 de agosto de 2004 , que aprueba el Reglamento sobre Evaluación Docente, establece que corresponde al Ministerio de Educación, a través del Centro de Perfeccionamiento Experimentación e Investigaciones Pedagógicas, realizar la coordinación técnica para la adecuada aplicación de los procesos de evaluación y fijar su calendarización a más tardar el 30 de junio de cada año.
+Que, considerando la disponibilidad presupuestaria establecida por la Ley Nº 20.882 , de Presupuestos para el Sector Público para el año 2016, es necesario identificar las comunas, los sectores y niveles que serán evaluados durante el presente año;
+Que, por lo anterior, es necesario dictar el acto administrativo correspondiente, y
+Resuelvo:
