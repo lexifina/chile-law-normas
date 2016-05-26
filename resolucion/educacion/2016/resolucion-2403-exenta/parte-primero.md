@@ -1,0 +1,1 @@
+Artículo primero: Delégase en el Jefe del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas la facultad de firmar las resoluciones exentas que concedan la respectiva certificación de cursos o programas a las instituciones señaladas.
