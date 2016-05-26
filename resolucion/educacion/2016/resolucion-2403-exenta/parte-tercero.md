@@ -1,0 +1,1 @@
+Artículo tercero: La responsabilidad por las decisiones administrativas que se adopten por las actuaciones que se ejecuten en virtud de esta delegación, se ajustarán a lo dispuesto en el artículo 41 letra d) del DFL N° 1-19.653, de 2000, de la Secretaría General de la Presidencia de la República, y en todo lo no previsto, supletoriamente por la ley N° 19.880.
