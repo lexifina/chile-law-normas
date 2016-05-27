@@ -1,0 +1,1 @@
+Artículo segundo: El presente decreto entrará en vigencia al momento de su publicación en el Diario Oficial. Además, deberá ser publicado en la página web del Ministerio de Salud y del Instituto de Salud Pública, para su conocimiento y difusión.
