@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio 189 sobre el Trabajo Decente para las Trabajadoras y los Trabajadores Domésticos, adoptado el 16 de junio de 2011 por la Organización Internacional del Trabajo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
