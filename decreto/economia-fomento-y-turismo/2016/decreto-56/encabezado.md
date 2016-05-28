@@ -1,0 +1,10 @@
+NOMBRA A DOÑA MARCELA LUZ CABEZAS KELLER COMO DIRECTORA NACIONAL DEL SERVICIO NACIONAL DE TURISMO, EN CARÁCTER TRANSITORIO Y PROVISIONAL, DE CONFORMIDAD A LO DISPUESTO EN EL ARTÍCULO QUINCUAGÉSIMO NOVENO DE LA LEY Nº 19.882
+Núm. 56.- Santiago, 14 de abril de 2016.
+Visto:
+Lo dispuesto en el artículo 32, Nº 10, de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la ley Nº 18.834 sobre Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; en la ley Nº 19.882, que regula nueva política de personal a los funcionarios públicos que indica; en el decreto ley Nº 1.224, de 1975, que creó el Servicio Nacional de Turismo; decreto con fuerza de ley Nº 1, de 2011, del Ministerio de Economía, Fomento y Turismo, que fijó la planta del Servicio Nacional de Turismo; en el decreto Nº 246, de 2014, del Ministerio de Economía, Fomento y Turismo; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, el artículo quincuagésimo noveno de la ley Nº 19.882 señala -en lo que interesa- que de haber cargos de alta dirección vacantes, la autoridad facultada para hacer el nombramiento podrá proveerlos transitoria y provisionalmente, en tanto se efectúa el proceso de selección pertinente, con personas que cumplan con los requisitos legales y los perfiles exigidos para desempeñarlos.
+2. Que, el cargo de Director Nacional del Servicio Nacional de Turismo se encuentra vacante, en atención a la renuncia presentada por don Omar Hernández Alcayaga, a contar del 11 de abril de 2016.
+3. Que, con fecha 2 de abril de 2013, el Consejo de Alta Dirección Pública aprobó el perfil del cargo de Director/a Nacional del Servicio Nacional de Turismo.
+4. Que, mediante oficio Nº 1.629 de 2016, esta cartera ministerial ha solicitado al Servicio Civil que dé inicio al concurso público destinado a proveer el referido cargo.
+Decreto:
