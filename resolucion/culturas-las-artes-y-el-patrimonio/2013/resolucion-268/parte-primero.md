@@ -18,21 +18,23 @@ la planta del Servicio;
 5) Aprobar y resolver nombramientos por concursos
 de promoción y/o ascensos;
 6) Aprobar y resolver las prórrogas de contratas;
-7) Suscribir y aprobar contrataciones, modificaciones,
-prórrogas y términos de contratos a honorarios,
-salvo si se cumple a su respecto alguna cualquiera
-de las siguientes condiciones:
-a) Que estén sometidos a toma de razón de acuerdo a
-la normativa de la Contraloría General de la
-República, o
-b) Se refieran a asesores/as directos/as del/la
+7) Suscribir y aprobar contrataciones,
+modificaciones, prórrogas y términos de
+contratos a honorarios, salvo si se cumple a
+su respecto alguna cualquiera de las siguientes
+condiciones:
+a) asimilados a grado;
+b) que se paguen por mensualidades, cuando
+alguna de éstas exceda de 75 UTM;
+c) a suma alzada o cualquier otra modalidad
+de pago cuyo monto total exceda de 150 UTM, o
+d) se refieran a asesores/as directos/as del/la
 Ministro/a Presidente/a o de su Gabinete, o
 tengan la calidad de agente público cualquiera
 sea su dependencia.
 Lo anterior, sin perjuicio de la facultad delegada
-en la Jefatura del Departamento de Recursos Humanos
-señalada en el numeral 2 de la letra C del presente
-artículo.
+en virtud de lo dispuesto en el numeral 2 de la
+letra C del presente artículo.
 8) Autorizar designaciones en Comisión de Servicio
 dentro del territorio nacional de conformidad al
 artículo 75 del DFL Nº 29/2004, del Ministerio
