@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de País Sede entre el Gobierno de la República de Chile y el Instituto Internacional para la Democracia y la Asistencia Electoral, suscrito en Santiago, Chile, el 13 de abril de 2015; cúmplase y publíquese copia de su texto en el Diario Oficial.
