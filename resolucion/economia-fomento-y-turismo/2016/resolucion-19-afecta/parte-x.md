@@ -66,3 +66,4 @@ n) Proponer a CORFO anualmente el presupuesto para el año respectivo.
 o) Rectificar los errores de hecho de que puedan adolecer los Acuerdos del Consejo.
 p) Comunicar a peticionarios y a terceros las resoluciones, acuerdos, y en general, todas las actuaciones y decisiones emanadas de los distintos órganos del Comité que requieran o se disponga sean informadas.
 q) Ejercer las demás funciones y cumplir los otros deberes que el Consejo del Comité estime conveniente encomendarle.
+El Vicepresidente Ejecutivo de Corfo podrá contratar por el Comité o designar a un funcionario de la Corporación, en calidad de Director Ejecutivo interino, para que ejerza y cumpla las funciones señaladas en este numeral, en tanto el Consejo no designe al Director Ejecutivo en conformidad con lo dispuesto en el párrafo primero de este numeral.
