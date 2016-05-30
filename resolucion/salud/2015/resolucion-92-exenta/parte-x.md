@@ -1,0 +1,1 @@
+1º Autorícese a la sociedad Aldeasa Chile Limitada, RUT Nº 96.751.080-7, para la comercialización en el país de la marca de producto de tabaco Amber Leaf, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
