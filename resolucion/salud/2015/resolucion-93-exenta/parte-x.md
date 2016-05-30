@@ -1,0 +1,1 @@
+1º Autorícese al contribuyente Philip Morris Chile Comercializadora Limitada, RUT Nº 77.619.830-7, para la comercialización en el país de la marca de cigarrillos Philips Morris Caps, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
