@@ -1,7 +1,0 @@
-DELEGA FACULTAD QUE INDICA EN LA SUBSECRETARIA DE EDUCACIÓN
-Núm. 702 exento.- Santiago, 15 de septiembre de 2014.- Considerando:
-Que, el decreto con fuerza de ley Nº 2, de 2009, del Ministerio de Educación, fija el texto refundido, coordinado y sistematizado de la ley Nº 20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005;
-Que, en el artículo 47 del citado DFL, señala en su inciso tercero que si la solicitud de reconocimiento oficial fuere rechazada, de manera fundada, se podrá reclamar ante el Ministro de Educación;
-Que, atendidos los principios de eficiencia, eficacia e inmediatez que deben observar los órganos de la Administración del Estado, tal función se encuentra radicada en el Ministro (a) de Educación, siendo necesario desconcentrar su ejercicio para satisfacer oportunamente la demanda de los usuarios, y
-Visto: Lo dispuesto en la ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley Nº 2, de 2009, que fija el texto refundido, coordinado y sistematizado de la ley Nº 20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Educación; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
-Decreto:
