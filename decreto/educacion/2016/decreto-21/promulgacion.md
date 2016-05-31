@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Adriana Delpiano Puelma, Ministra de Educación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Vivien Villagrán Acuña, Subsecretaria de Educación (S).
