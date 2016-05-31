@@ -64,6 +64,8 @@ Las actividades de apoyo que pueden integrar el Programa son las siguientes:
 i. Gestión del acceso a Garantías Corfo.
 ii. Gestión de donaciones previstas efectuar a Corfo por la contraparte o por terceros.
 iii. Gestión de acceso a otras herramientas de apoyo, tales como, uso de la ley Nº20.241, que establece un Incentivo Tributario a la Inversión Privada en Investigación y Desarrollo o subsidios del Comité Innova Chile o de Corfo.
+D.- FINANCIAMIENTO DEL AGENTE OPERADOR INTERMEDIARIO
+En los casos que la supervisión, seguimiento y administración de uno o más Programas, nuevos o en ejecución, sea entregada a un Agente Operador Intermediario (AOI), Corfo aportará con un monto máximo total de hasta $1.500.000.- (un millón quinientos mil pesos) mensuales, por Agente Operador Intermediario, para la ejecución de esa actividad.
 III.2. Formulación del Programa
 La formulación de un Programa constará de las siguientes etapas:
 a) Diagnóstico de la iniciativa
@@ -132,7 +134,7 @@ Los componentes de inversiones y gastos que Corfo seleccione para fines de la re
 En el evento de tratarse de Iniciativas Fomento Integradas (IFI) u otros modelos de articulación o encadenamiento, mediante alianzas, consorcios o joint-ventures con otras unidades productivas y que conformen un plan estratégico global, los componentes que Corfo estime relevantes para entender materializada la inversión podrán ser referidos tanto a la empresa beneficiaria como a otras unidades integrantes del plan estratégico.
 Corfo se reserva el derecho de decidir sobre qué componentes de la inversión, estimados relevantes o no, se deberá efectuar la rendición de gastos.
 III.7. Celebración del Contrato de Subsidio.
-El contrato de subsidio se celebrará entre Corfo y la empresa beneficiaria, o la mandataria, según corresponda, una vez definido el subsidio y el hito de materialización.
+El contrato de subsidio se celebrará entre Corfo y la empresa beneficiaria, o la mandataria, una vez definido el subsidio y el hito de materialización. En el evento de agenciarse a un AOI, el contrato se celebrará entre el Agente Operador Intermediario y la empresa beneficiaria, en cuyo caso se aplicarán las normas contenidas en el numeral IV.7 y siguientes, en lo que le fuere aplicable.
 El contrato deberá contemplar, a lo menos, objeto, monto, plazo de vigencia, hito de materialización de la inversión, individualización del documento de garantía, el derecho de supervisión de Corfo respecto de las actividades y la obligación para la beneficiaria o mandataria de entregar a Corfo, si ésta lo requiere, información periódica que le permita efectuar un adecuado control del avance del proyecto.
 Además, se deberá adjuntar una copia del Plan de Negocios del proyecto firmado por el representante de la empresa beneficiaria o mandataria. El Plan de Negocios sólo podrá modificarse por causa justificada, calificada privativamente por Corfo.
 En caso de incumplimiento total o parcial del Plan de Negocios, que ocurra dentro de los dos primeros años de ejecución del proyecto, Corfo podrá adoptar las medidas que estime oportunas en resguardo de sus intereses, las que podrán incluir el término del contrato y la ejecución de la garantía de fiel cumplimiento y por el anticipo otorgado.
@@ -141,6 +143,11 @@ En el caso de entrega del subsidio a título de anticipo, y de no efectuarse la 
 Corfo deberá, al momento de suscribir el contrato, exigir al beneficiario la entrega de una boleta de garantía bancaria, pagadera a la vista, tomada a favor de Corfo, un stand by letter of credit o una póliza de seguro de ejecución inmediata o a primer requerimiento, a favor de Corfo, por una suma equivalente al 3% del monto total del subsidio y con vencimiento no inferior a noventa días corridos posteriores a la fecha de término del contrato, la que tendrá por objeto garantizar el fiel cumplimiento de las obligaciones establecidas en el mismo.
 Esta caución podrá ser constituida por la empresa, la entidad beneficiaria o un tercero.
 En el caso de existir anticipos de recursos, se deberá entregar una garantía de las mismas características indicadas anteriormente, por el monto total de lo anticipado.
+III.8 ASIGNACIÓN DEL PROGRAMA A UN AOI
+Una vez aprobado el programa por el CAF, éste podrá ser administrado por un Agente Operador Intermediario (AOI), el cual será seleccionado mediante una convocatoria realizada por la Gerencia de Desarrollo Competitivo.
+Corfo transferirá los recursos aprobados para la ejecución de las actividades encomendadas al AOI, previa dictación del acto administrativo respectivo.
+El AOI deberá constituir garantía en conformidad a las normas que rigen a los Agentes Operadores Intermediarios de Corfo. Con todo, la garantía podrá ser constituida por el AOI o un tercero.
+El AOI podrá constituir garantías generales e imputar con cargo a tales garantías las cauciones correspondientes al Programa.
 IV.- PROGRAMA DE APOYO A INICIATIVAS DE IMPACTO ESTRATÉGICO
 IV.1. Definición
 Consiste en un conjunto de acciones implementadas por Corfo, o encomendadas total o parcialmente a un Agente Operador Intermediario (AOI), para su supervisión, seguimiento y administración, cuyo objeto es fomentar la competitividad, reducir brechas y generar externalidades positivas en sectores productivos o territorios determinados estimados relevantes por Corfo.
@@ -287,8 +294,8 @@ VII.- RENDICIONES
 Para el caso de los instrumentos de subsidio o apoyo ya existentes que considere una IFI, las rendiciones se realizarán conforme a la normativa de tales instrumentos.
 Las rendiciones de cuentas se regirán por las disposiciones de la Contraloría General de la República, las que actualmente se encuentran contenidas en la resolución Nº759, de 2003, y por las instrucciones impartidas por la Gerencia de Desarrollo Competitivo. Si alguna de estas fuere reemplazada, las rendiciones deberán realizarse de conformidad con la normativa que se dictare en su lugar.
 VIII.- SEGUIMIENTO
-Para el caso del Programa de Apoyo a Proyectos de Inversión Tecnológica, el seguimiento será efectuado por la Gerencia de Desarrollo Competitivo.
-En el caso del Programa de Apoyo a Iniciativas de Impacto Estratégico, la supervisión, seguimiento y administración será realizada por el AOI, cuando corresponda, sin perjuicio de las facultades de supervisión y control de Corfo para requerir antecedentes respecto de su desempeño.
+Para el caso del Programa de Apoyo a Proyectos de Inversión Tecnológica, el seguimiento será efectuado por la Gerencia de Desarrollo Competitivo, cuando éste no fuere asignado a un AOI.
+En el caso del Programa de Apoyo a Iniciativas de Impacto Estratégico o de Apoyo a Proyectos de Inversión Tecnológica, fuere asignado a un AOI, la supervisión, seguimiento y administración será realizado por éste, sin perjuicio de las facultades de supervisión y control de Corfo para requerir antecedentes respecto de su desempeño.
 IX.- SUPERVISIÓN DEL PROGRAMA
 La supervisión, coordinación y orientación del Programa será efectuada por la Gerencia de Desarrollo Competitivo de Corfo.
 X.- VIGENCIA
