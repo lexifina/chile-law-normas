@@ -1,0 +1,4 @@
+1. Desígnese a contar de esta fecha, en el cargo de Presidente del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica, al Dr. Mario Hamuy Wackenhut, RUN N° 7.199.610-7.
+2. El nombramiento de la persona señalada precedentemente, regirá a contar del 21 de marzo de 2016 y, por razones impostergables de buen servicio, tendrá vigencia sin esperar su total tramitación.
+3. Por el desempeño de la función anteriormente expuesta, la persona indicada, tendrá derecho a percibir una dieta, cuyo monto está establecido en el artículo 52, de la ley N° 20.883 y corresponde al equivalente al grado 2° en la EUS, excluida la asignación de modernización de la ley N° 19.553.
+4. El gasto que demande el presente decreto, se imputará a la Partida 09, Capítulo 08, Programa 01, Subtítulo 21, ítem 03, Asignación 999, de la Comisión Nacional de Investigación Científica y Tecnológica, contemplados en la Ley de Presupuestos para el Sector Público, actualmente vigente.
