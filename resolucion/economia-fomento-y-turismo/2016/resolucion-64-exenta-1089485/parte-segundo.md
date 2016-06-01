@@ -1,2 +1,0 @@
-Artículo segundo: Reemplácese el primer párrafo del artículo primero de la resolución ministerial exenta Nº 46, de 2016, del Ministerio de Economía, Fomento y Turismo por el siguiente:
-"Artículo primero: Deléguese en doña Ana Vargas Valenzuela, funcionaria de planta, grado 4 E.U.S. del Estamento Directivo de la Subsecretaría de Economía, Fomento y Turismo, la facultad de firmar, bajo la fórmula "Por orden del Ministro", los actos que a continuación se indican:"
