@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jorge Bunster Betteley, Ministro de Energía.- Loreto Silva Rojas, Ministra de Obras Públicas.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento. Saluda atte. a Ud. Hernán Moya Bruzzone, Jefe División Jurídica Subsecretaría de Energía.
