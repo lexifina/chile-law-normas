@@ -1,2 +1,0 @@
-Artículo segundo: Reemplácese el primer párrafo del artículo primer o de la resolución administrativa exenta Nº 819, de 2016, de la Subsecretaría de Economía y Empresas de Menor Tamaño por el siguiente:
-"Artículo primero: Deléguese en doña Ana Vargas Valenzuela, funcionaria de planta, grado 4 E.U.S. del Estamento Directivo de la Subsecretaría de Economía, Fomento y Turismo, la facultad de firmar, bajo la fórmula "Por orden de la Subsecretaria", los actos que a continuación se indican:"
