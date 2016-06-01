@@ -1,4 +1,0 @@
-Artículo primero: Deléguese en doña Ana Vargas Valenzuela, funcionaria de planta, grado 4 E.U. S. del Estamento Directivo de la Subsecretaría de Economía, Fomento y Turismo, la facultad de firmar, bajo la fórmula "Por orden de la Subsecretaria", los actos que a continuación se indican:
-a) Las enumeradas en el Capítulo IV del decreto con fuerza de ley Nº 5, de 2003, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, concordado y sistematizado de la Ley General de Cooperativas;
-b) Solicitar la disolución de las cooperativas, conforme lo dispone el artículo 43 del decreto con fuerza de ley Nº 5, de 2003, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, concordado y sistematizado de la Ley General de Cooperativas;
-Por razones de buen servicio la presente delegación comenzará a regir a contar del 22 de marzo del 2016.
