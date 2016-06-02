@@ -1,0 +1,1 @@
+Artículo octavo.- Los órganos de la Administración del Estado y sus funcionarios deberán prestar, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que el Ministro coordinador y/o el Comité Interministerial requieran para el cumplimiento de sus cometidos.
