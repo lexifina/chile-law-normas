@@ -1,0 +1,3 @@
+Mediante decreto (exento), Nº 248 de 25 de mayo de 2016, el Ministerio de Bienes Nacionales autorizó a "Hydrochile S.A.", RUT Nº 76.778.250-0, nuevo plazo para suscribir escritura pública de concesión onerosa directa, de inmueble fiscal ubicado en la Región de Atacama, para ejecutar un proyecto de energía renovable no convencional, de conformidad a lo dispuesto en el decreto (exento) Nº 758, de 6 de julio de 2015 del Ministerio de Bienes Nacionales .
+El respectivo contrato de Concesión deberá suscribirse dentro del plazo de 30 días, contado desde la fecha de la publicación en el Diario Oficial, del presente extracto. Los decretos mencionados con sus textos íntegros, se encuentran disponibles en el sitio web del Ministerio de Bienes Nacionales.
+Autoriza extracto.-
