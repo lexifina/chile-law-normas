@@ -1,1 +1,0 @@
-Artículo transitorio.- Las autoridades y funcionarios en actual servicio a quienes corresponda efectuar declaración de intereses, deberán presentarla dentro del plazo de 60 días contados desde la entrada en vigencia de este reglamento.
