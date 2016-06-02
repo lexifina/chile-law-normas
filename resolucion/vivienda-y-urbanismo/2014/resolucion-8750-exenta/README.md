@@ -1,6 +1,6 @@
 # Resolución 8750 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMOS 1 Y 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL TERCER LLAMADO NACIONAL 2014, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO; Y MODIFICA RESOLUCIÓN Nº 6.324 EXENTA, DE 2014, Y SUS MODIFICACIONES, EN EL SENTIDO QUE INDICA; DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN, Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1072945&idVersion=2016-02-23>
-- Date: 2016-02-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de febrero de 2016 (2016-02-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1072945&idVersion=2016-06-02>
+- Date: 2016-06-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de junio de 2016 (2016-06-02))
 - Text layer: html
 - Units: full text (no article headings found)
