@@ -1,4 +1,4 @@
-1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 11 de julio de 2015 y hasta el 31 de julio de 2016, por Av. Vicuña Mackenna en los tramos que se indican:
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 11 de julio de 2015 y hasta el 28 de noviembre de 2016, por Av. Vicuña Mackenna en los tramos que se indican:
 .
 2.- Establécese como medida de gestión de tránsito, en forma excepcional, en el mismo período anterior, que los tramos de Av. Vicuña Mackenna que se indican en el siguiente cuadro, sean destinados como vía exclusiva para el uso de buses de transporte público urbano de pasajeros y taxis, en cualquiera de sus modalidades, con o sin pasajeros en su interior, con sentido de circulación bidireccional.
 .
