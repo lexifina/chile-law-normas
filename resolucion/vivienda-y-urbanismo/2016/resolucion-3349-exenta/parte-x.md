@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento Jurídico, grado 5 EUR, dependiente del Servicio de Vivienda y Urbanización, Región del Maule, con desempeño en la ciudad de Talca, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de febrero de 2016.
