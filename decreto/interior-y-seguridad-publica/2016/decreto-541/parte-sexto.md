@@ -1,0 +1,1 @@
+Artículo sexto.- Para el adecuado cumplimiento de las tareas de coordinación que se le encomiendan, el Ministro de Economía, Fomento y Turismo contará con la colaboración de los Intendentes Regionales, en cuyo caso éstos efectuarán las coordinaciones con los servicios públicos que ejecuten acciones en materia del fenómeno denominado "marea roja" en la respectiva región.
