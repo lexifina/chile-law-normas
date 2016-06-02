@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paulina Veloso Valenzuela, Ministra Secretaria General de la Presidencia.- Andrés Zaldívar Larraín, Ministro del Interior.- Isidro Solís Palma, Ministro de Justicia.- Ricardo Lagos Weber, Ministro Secretario General de Gobierno.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
