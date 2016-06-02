@@ -1,0 +1,12 @@
+MODIFÍQUESE LOS PROTOCOLOS DE ANÁLISIS Y/O ENSAYOS PC Nos 6/1 Y 6/1-2, AMBOS DE FECHA 14/09/2011, OFICIALIZADOS MEDIANTE LA RESOLUCIÓN Nº 2.717 EXENTA, DE FECHA 30/09/2011, DE LA SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES, Y SUS MODIFICACIONES, PARA CERTIFICAR Y ENSAYAR CALEFONES, POR MOTIVO QUE INDICA
+Núm. 12.244 exenta.- Santiago, 4 de febrero de 2016.
+Visto:
+Lo dispuesto en la ley Nº 18.410, orgánica de esta Superintendencia; el decreto supremo Nº 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para la Certificación de Productos Eléctricos y de Combustibles; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º Que mediante resolución exenta Nº 2717, de fecha 30/09/2011 , se estableció que para poder comercializar en el país los productos denominados "calefones que utilizan combustibles gaseosos", los importadores, fabricantes y comercializadores de los mismos, deberían contar con sus respectivos Certificados de Aprobación de Seguridad y Eficiencia Energética.
+.
+2º Que mediante la resolución exenta Nº 72, de fecha 30.12.2014, del Ministerio de Energía, se aprobó la Especificación Técnica para el diseño de la Etiqueta de Eficiencia Energética para los productos denominados "calefones que utilizan combustibles gaseosos".
+3º Que la Especificación Técnica antes señalada, cumplió con el periodo de consulta pública e internacional establecido en el decreto supremo Nº 77, de 2004, del Ministerio de Economía, Fomento y Reconstrucción.
+4º Que, de acuerdo a lo dispuesto en el artículo 3º, Nº 14, de la ley Nº 18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos, señaladas en los protocolos, que deben realizar los laboratorios o entidades de control de seguridad y calidad, para otorgar los Certificados de Aprobación a los productos, máquinas e instrumentos, equipos, artefactos, aparatos y materiales eléctricos, de gas y de combustibles líquidos que cumplan con las especificaciones de seguridad, eficiencia energética y, o calidad establecidas y no constituyan peligro para las personas o cosas.
+5º Que, dado lo anterior, existe la necesidad de modificar los Protocolos de Análisis y/o Ensayos señalados en el Considerando 1º, de la presente resolución, con el fin de ajustarse a lo resuelto por el Ministerio de Energía.
+Resuelvo:
