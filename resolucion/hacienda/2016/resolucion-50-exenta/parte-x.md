@@ -1,0 +1,2 @@
+Autoriza a Nals Asesorías y Servicios Informáticos SPA, RUT 76.274.256-K, a emitir boletas de servicios de ingreso a espectáculos públicos, por cuenta de terceros, en la forma y condiciones que indica.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de mayo de 2016.
