@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido de los Criterios de Evaluación para la Acreditación de Carreras Profesionales, Carreras Profesionales con Licenciatura y Programas de Licenciatura, aprobado por medio de la resolución exenta DJ 9-4, de 3 de agosto de 2015.
