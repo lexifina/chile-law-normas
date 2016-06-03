@@ -52,6 +52,7 @@ i. Permiso de Edificación aprobado por la Dirección de Obras Municipales.
 ii. Presupuesto de obras, incorporando labores de demolición, retiro de escombros, habilitación, y en general, todas aquellas que sean necesarias para la correcta ejecución del proyecto.
 iii. Proyecto de mitigaciones de riesgo, si corresponde.
 iv. Contrato de Construcción en formato tipo provisto por el Serviu, entre la familia y la empresa constructora, pudiendo agruparse familias integrantes del mismo territorio en un solo contrato.
+En el caso de los proyectos regulados por el DS N° 49 (V. y U.), de 2011, el contratista estará eximido de lo establecido en el inciso séptimo del artículo 29 de dicho decreto, respecto a estar inscrito en el Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo o en el Registro Nacional de Constructores de Viviendas Sociales, Modalidad Privada.
 e) Las obras de construcción deberán iniciarse a más tardar en 15 días corridos después de la fecha de otorgado el Permiso de Edificación.
 10. Las empresas proveedoras de vivienda industrializada deberán además realizar las tareas y servicios que se indican a continuación, por las que recibirán un subsidio adicional de hasta 70 Unidades de Fomento:
 a) Elaboración, tramitación y aprobación de los proyectos de arquitectura, estructuras, especialidades, obras de mitigación de riesgos, de habilitación del terreno, especificaciones técnicas, presupuestos y todos los antecedentes requeridos para la correcta ejecución del proyecto y obtención de las recepciones correspondientes.
