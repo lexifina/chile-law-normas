@@ -1,14 +1,1 @@
-Artículo 11 bis.- El Departamento de Planes y Programas de Ciudad estará encargado de colaborar con el Secretario Ministerial, para lo cual ejercerá las siguientes funciones:
-a) Asesorar, informar, intervenir y consultar, a solicitud del Secretario Ministerial, en todo lo relativo a la gestión de la inversión de las obras de infraestructura urbana en la región;
-b) Proponer al Secretario Ministerial, en materias de inversión en obras de infraestructura urbana y previo informe del Serviu, el presupuesto anual de inversión, los programas financieros asociados y sus prioridades;
-c) Mantener una permanente relación con otros departamentos de la Seremi, con el Serviu, con el Minvu y con otras entidades u organismos del Estado, y realizar las gestiones necesarias para la concepción, formulación y ejecución de los programas de obras y proyectos de infraestructura urbana;
-d) Designar un profesional encargado de coordinar las acciones entre organismos regionales y del nivel central para el desarrollo de los proyectos urbanos en la región;
-e) Llevar a cabo, con el apoyo del Serviu, la formulación de proyectos de inversión de obras de infraestructura urbana y la obtención de las recomendaciones de inversión correspondientes;
-f) Supervigilar las gestiones que realice el Serviu para la identificación de recursos asociados a los programas de obras de infraestructura urbana en el presupuesto del Servicio;
-g) Supervigilar al Serviu en la redacción y preparación de bases de licitación y términos de referencia para la contratación de servicios asociados a la implementación de planes y programas de infraestructura urbana, integrando a sus miembros en las comisiones de evaluación y técnicas correspondientes;
-h) Realizar la coordinación con los organismos correspondientes para el financiamiento y la ejecución de las obras de vialidad urbana contenida en los instrumentos de planificación;
-i) Monitorear, a solicitud del Secretario Ministerial, el avance físico y financiero de la cartera de proyectos de inversión en programas de obras y proyectos de infraestructura urbana y elaborar los informes y evaluaciones correspondientes;
-j) Supervigilar al Serviu en la formulación y cumplimiento de presupuestos y cronogramas asociados al avance físico y financiero de los programas de obras y proyectos de infraestructura urbana;
-k) Velar por la realización de todas aquellas gestiones destinadas a la obtención de las autorizaciones necesarias para la correcta ejecución de los estudios, diseños y obras asociados a programas de infraestructura urbana;
-l) Preparar los programas de adquisición de terrenos y emitir los informes favorables a las expropiaciones que proponga el Serviu, conforme a lo dispuesto en el inciso segundo del artículo 51º de la ley 16.391, asociados a los proyectos de obras de infraestructura;
-m) Proponer modificaciones a las leyes, reglamentos o normativas asociadas al desarrollo de programas de obras y proyectos de infraestructura urbana.
+Artículo 11 bis.- Derogado
