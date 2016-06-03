@@ -1,0 +1,1 @@
+Segundo: Nómbrase liquidador de los bienes de la organización disuelta a don Jorge Tambley Romero, funcionario Jefe de la Unidad de Relaciones Laborales de la Inspección Provincial de Santiago o a quien legalmente lo subrogue o suceda en su cargo.
