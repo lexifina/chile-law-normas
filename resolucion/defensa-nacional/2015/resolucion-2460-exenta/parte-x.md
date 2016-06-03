@@ -25,7 +25,7 @@ instrumentos del Banco Central de Chile y la Tesorería General de la
 República en moneda nacional (pesos o UF).
 Para la materialización de las inversiones en dichos instrumentos financieros, éstas podrán ser realizadas exclusivamente a través de Bancos, con clasificaciones de riesgo N 1 +, tanto del instrumento como del Banco, de acuerdo a las clasificaciones de riesgo otorgadas por al menos dos de las siguientes clasificadoras: Fitch, Féller Rate, Humphreys o ICR.
 2.3. Las inversiones que se realicen respecto de cada uno de los Fondos que administra la Caja, no podrán significar la postergación de los beneficios y pagos legales.
-2.4. Para evaluar cada inversión se consultarán a lo menos 10 cotizaciones. Sin embargo, el mínimo de cotizaciones acordadas podrá ser menor a las dispuestas, si las condiciones del mercado no permiten su cumplimiento.
+2.4. Para evaluar cada inversión, se consultarán, a lo menos, siete cotizaciones. Sin embargo, el mínimo de cotizaciones podrá ser menor a las dispuestas, si las condiciones del mercado no permiten su cumplimiento en el siguiente sentido:
 2.5 El Vicepresidente Ejecutivo deberá informar al Honorable Consejo respecto a las inversiones realizadas, para su ratificación y orientaciones o políticas futuras a seguir. Para tal efecto acompañará la respectiva Acta de Fiscalización de la División o Departamento encargado de la Auditoría Interna.
 3. Otorgar préstamos habitacionales en conformidad a los Reglamentos respectivos.
 En el caso del personal en servicio activo de las Fuerzas Armadas, el delegado actuará de acuerdo a las proposiciones hechas por los respectivos Servicios de Bienestar, y sancionados por el Honorable Consejo.
