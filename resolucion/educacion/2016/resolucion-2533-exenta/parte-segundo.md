@@ -1,0 +1,1 @@
+Artículo segundo: Aplícase el presente calendario de admisión escolar para el primer y segundo nivel de transición de Educación Parvularia, para el primer y séptimo año del nivel de Educación Básica y para el primer año del nivel de Educación Media, según lo determinado en el artículo 3º del decreto con fuerza de ley Nº 1, de 2016, del Ministerio de Educación.
