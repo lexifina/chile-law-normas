@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN Nº 7.188 EXENTA (V. Y U.), DE 2015, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADA A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA COMUNA DE TOCOPILLA, REGIÓN DE ANTOFAGASTA
+Santiago, 1 de junio de 2016.- Hoy se resolvió lo que sigue:
+Núm. 3.443 exenta.
+Visto:
+a) El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) El DS Nº 104, de Interior, de 1977, y sus modificaciones, que fija el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282;
+c) La resolución exenta Nº 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS Nº 255 (V. y U.), de 2006;
+c) El DS Nº 1.035, del Ministerio del Interior y Seguridad Pública, de fecha 9 de agosto de 2015, que señala a la comuna de Tocopilla como zona afectada por la catástrofe y dispone medidas de carácter extraordinario que indica;
+d) La resolución exenta Nº 7.188 (V. y U.), de 2015 y sus modificaciones, que Llama a Postulación Extraordinaria para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en su Título II, Mejoramiento de la Vivienda, regulado por el DS Nº 255 (V. y U.), de 2006, destinada a la atención de los damnificados de la comuna de Tocopilla, Región de Antofagasta;
+Considerando:
+Que el proceso de contratación de obras asociado al llamado singularizado en el la letra d) de los Visto de la presente resolución, ha sido lento y dificultoso para el Serviu de la Región de Antofagasta, dado que dentro de las obras que se deben contratar existen partidas asociadas a subsidios de eficiencia energética, que requieren de empresas constructoras con experiencia en dicha materia, difíciles de conseguir o interesar para estos proyectos. Por tal motivo se requieren hacer adecuaciones a la operatoria del llamado que permitan agilizar los procesos de contratación y pagos de subsidios a las empresas constructoras involucradas en el proceso de reconstrucción, dicto la siguiente
+Resolución:
