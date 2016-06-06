@@ -1,0 +1,1 @@
+ARTÍCULO 45 E.- Tratándose de medicamentos de venta directa, ubicados en estanterías u otros dispositivos similares de acceso directo al público, los establecimientos deberán informar además de su precio, el valor por unidad de medida, ya sea en el mismo producto o junto a él.
