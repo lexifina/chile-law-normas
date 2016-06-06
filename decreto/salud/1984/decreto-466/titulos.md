@@ -5,6 +5,7 @@ PARRAFO II De los Requisitos que Deben Reunir sus Instalaciones
 PARRAFO III Del Personal, sus Obligaciones y Responsabilidades
 PARRAFO IV Del expendio, dispensación y fraccionamiento de productos farmacéuticos
 PARRAFO V Del Horario de Atención y Turnos
+Párrafo VI De la Información de precios
 TITULO III De las Droguerías
 TITULO IV De los Almacenes Farmacéuticos y de los Almacenes Farmacéuticos Complementarios
 PARRAFO I

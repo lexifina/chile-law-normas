@@ -1,0 +1,1 @@
+ARTÍCULO 45 A.- Las Farmacias deberán garantizar en materia de expendio de productos farmacéuticos, la transparencia, el acceso a la información y la veracidad de la misma. Para estos efectos, informarán los precios de los productos y las demás características relevantes que más adelante se regulan.
