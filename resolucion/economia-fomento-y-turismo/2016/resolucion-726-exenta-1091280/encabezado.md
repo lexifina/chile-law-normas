@@ -1,0 +1,8 @@
+PONE EN EJECUCIÓN ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS -CAF-, Y MODIFICA REGLAMENTO DEL "PROGRAMA DE APOYO A LA INVERSIÓN EN ZONAS DE OPORTUNIDADES"
+Núm. 726 exenta.- Santiago, 31 de mayo de 2016.
+Visto:
+1. El Acuerdo del H. Consejo Nº 2.675, de 2011, modificado por los Acuerdos de Consejo Nº 2.709, de 2011 y Nº 2.768, de 2013, mediante el cual se deja sin efecto el Acuerdo del H. Consejo Nº 2.421, de 2006 y sus modificaciones, y se crea el "Programa de Apoyo a la Inversión en Zonas de Oportunidades", cuyo actual Reglamento se contiene en la resolución (E) Nº1.212, de 2013, modificada por las resoluciones (exentas) Nº 16 y Nº 883, ambas de 2015.
+2. El Acuerdo del Comité de Asignación de Fondos -CAF- , adoptado en sesión de fecha 24 de mayo de 2016, que introdujo modificaciones al citado Programa.
+3. Lo dispuesto en el artículo 3º de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+4. Las facultades que me otorga la resolución (A) Nº 91, de 2015, que aprueba el Reglamento del Comité de Asignación de Fondos -CAF- y Comité de Asignación Zonal de Fondos -CAZ-; la mencionada resolución (E) Nº 1.212, de 2013, y sus modificaciones; la resolución (E) de Personal Nº 219, de 2015, modificada por la Resolución de Personal (E) Nº 255, Nº 293, Nº 300, de 2015 y Nº 19, de 2016, todas de Corfo, mediante la cual se me asigna la función de Gerente de Desarrollo Competitivo, y lo establecido en la resolución Nº 1.600 de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
