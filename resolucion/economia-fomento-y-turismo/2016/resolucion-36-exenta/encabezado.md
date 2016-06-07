@@ -1,0 +1,12 @@
+PONE EN EJECUCIÓN ACUERDO DEL COMITÉ DE DESARROLLO PRODUCTIVO REGIONAL DE LOS RÍOS QUE CREA INSTRUMENTO "MEJORA NEGOCIOS, FONDO DE ASESORÍAS EMPRESARIALES" Y APRUEBA SU REGLAMENTO
+Núm. 36 exenta.- Valdivia, 23 de mayo de 2016.
+Visto:
+1. La resolución (A) N° 51 de fecha 7 de mayo de 2015 , tomada razón por la Contraloría General de la República el día 5 de junio del mismo año, que aprobó el Reglamento del Comité de Desarrollo Productivo Regional de la Región de Los Ríos, en adelante "el Comité", y su modificación mediante la Res. (A) N° 143 de 2015, de Corfo.
+2. La resolución (E) N° 1.709 de 2015, de la Vicepresidencia Ejecutiva de Corfo, por la cual, en armonía con lo dispuesto en el artículo primero transitorio del Reglamento del Comité precitado, el Vicepresidente Ejecutivo determina la fecha de inicio de funciones del Comité, el día 6 de octubre de 2015.
+3. El Acuerdo alcanzado por el Comité de Desarrollo Productivo Regional de Los Ríos, en sesión N° 7 de su Consejo Directivo, de 19 de mayo de 2016, que aprobó por unanimidad la creación del instrumento "Mejora Negocios, Fondo de Asesorías Empresariales".
+4. La visación entregada por el VPE de Corfo para la creación del instrumento de referencia.
+5. Que las asignaciones para estos proyectos son inferiores a 5.000 Unidades Tributarias Mensuales.
+6. Lo dispuesto en el artículo 3° de la Ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+7. Lo dispuesto en la letra b) del art. 13 del Reglamento del Comité antes referido, que señala que los acuerdos adoptados por el Consejo Directivo, ya sea en pleno o en subcomité, serán ejecutados por el Director Ejecutivo.
+8. Las facultades que me otorga la resolución (A) N° 51, de 2015, del Vicepresidente Ejecutivo de Corfo, ya citada; la resolución (E) N° 274, de 5 de octubre de 2015, por la cual se me designa Director Ejecutivo del Comité de Desarrollo Productivo Regional, designación realizada por el Vicepresidente Ejecutivo de Corfo, previa consulta con el Intendente Regional; en relación con la resolución TRA N° 121498/1/2016, que aprueba contrato de trabajo por el cual se le asigna la función de Director Ejecutivo; y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
