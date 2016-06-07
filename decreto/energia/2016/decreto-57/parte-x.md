@@ -1,0 +1,1 @@
+Artículo 1°.- Otórgase a empresa eléctrica Chilquinta Energía S.A., en adelante Chilquinta, concesión definitiva para establecer, operar y explotar en la Región de Valparaíso, provincia de Valparaíso, comuna de Valparaíso, las instalaciones de servicio público de distribución de energía eléctrica constitutivas del siguiente proyecto:
