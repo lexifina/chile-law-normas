@@ -1,2 +1,2 @@
 12. EJECUCIÓN DE LOS ACUERDOS
-Los Directores Regionales de las regiones correspondientes dictarán las resoluciones y suscribirán los contratos que permitan formalizar los subsidios aprobados en virtud de este Programa.
+Los Directores Regionales o los Directores Ejecutivos de los Comités de Desarrollo Productivo Regional correspondientes, según lo señalado en el numeral 3.3 precedente, dictarán las resoluciones y suscribirán los contratos que permitan formalizar los subsidios aprobados por el Comité, incluidos, en el caso de los Directores Ejecutivos mencionados, aquellos que deban imputarse o pagarse con recursos del presupuesto de la Corporación o que le hayan sido transferidos en administración, para ser ejecutados en la Región respectiva.
