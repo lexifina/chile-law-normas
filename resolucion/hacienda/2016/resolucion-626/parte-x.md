@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de junio de 2016, la renuncia presentada por don Jorge Cristián Rodríguez Cabello, RUT Nº 10.534.458-9, al cargo de Director de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
