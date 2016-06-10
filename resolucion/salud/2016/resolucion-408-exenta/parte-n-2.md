@@ -1,0 +1,1 @@
+2.- La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial, oportunidad en la que quedarán derogadas la resolución exenta Nº 714, de 2002 , que establece la Lista de Sustancias Peligrosas para la Salud y la Circular 15AF/23, de 2002, ambas del Ministerio de Salud, y demás actos administrativos complementarios.
