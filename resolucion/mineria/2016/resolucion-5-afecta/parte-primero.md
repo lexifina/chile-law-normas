@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a doña Valentina Alejandra Durán Medina, cédula nacional de identidad Nº 7.931.778-0, como subrogante del Subsecretario de Minería, en su calidad de miembro integrante del Consejo del Comité de Minería No Metálica de Corfo.
