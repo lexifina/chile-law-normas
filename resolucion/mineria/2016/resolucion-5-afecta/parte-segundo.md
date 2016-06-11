@@ -1,0 +1,1 @@
+Artículo segundo: Por razones de buen servicio, doña Valentina Alejandra Durán Medina, cédula nacional de identidad Nº 7.931.778-0, asumirá sus funciones a contar de la fecha de este acto administrativo, sin esperar su total tramitación.
