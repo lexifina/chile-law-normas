@@ -1,0 +1,1 @@
+Sexto: El incumplimiento a las medidas establecidas precedentemente será sancionado de conformidad a lo dispuesto en el Libro X del Código Sanitario, previa sustanciación del respectivo sumario sanitario.
