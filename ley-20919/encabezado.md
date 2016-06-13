@@ -1,0 +1,4 @@
+LEY NÚM. 20.919
+OTORGA BONIFICACIÓN POR RETIRO VOLUNTARIO AL PERSONAL REGIDO POR LA LEY N° 19.378, QUE ESTABLECE ESTATUTO DE ATENCIÓN PRIMARIA DE SALUD MUNICIPAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
