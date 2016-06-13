@@ -1,0 +1,4 @@
+1° Iníciese el proceso de formulación de la norma de emisión para grupos electrógenos.
+2° Fórmese un expediente electrónico para la tramitación del proceso de formulación de la referida norma.
+3° Fíjase el plazo de tres meses contados desde la fecha de publicación de la presente resolución en el Diario Oficial para la recepción de antecedentes sobre la materia a normar. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en las oficinas del Ministerio o en sus Secretarías Regionales Ministeriales, o bien, en formato digital en la casilla electrónica gruposelectrogenos@mma.gob.cI.
+4° Publíquese la presente resolución en el Diario Oficial y, el mismo día, en el sitio electrónico del Ministerio.
