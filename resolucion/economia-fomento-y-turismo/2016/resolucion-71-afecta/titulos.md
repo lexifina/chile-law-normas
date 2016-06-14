@@ -1,0 +1,1 @@
+3° Apruébase las Bases para la Incorporación de nuevos Agentes Operadores Intermediarios de Corfo, cuyo tenor es el siguiente: BASES PARA LA INCORPORACIÓN DE NUEVOS AGENTES OPERADORES INTERMEDIARIOS DE CORFO
