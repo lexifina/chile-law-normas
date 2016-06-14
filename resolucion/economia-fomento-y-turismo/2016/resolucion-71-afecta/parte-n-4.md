@@ -1,0 +1,1 @@
+4° Efectúense las publicaciones en un diario de circulación nacional y en la página web de la Corporación, determinándose allí las fechas para presentación de las ofertas, en los lugares y horario señalados en el artículo 4° de estas Bases.
