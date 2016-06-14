@@ -1,0 +1,1 @@
+1° Ejecútase el Acuerdo adoptado en Sesión N° 10/2016 del Comité de Asignación de Fondos - CAF, celebrada el 3 de mayo de 2016, por el Comité de Asignación de Fondos - CAF, que dejó sin efecto acuerdo que indica; aprobó bases para la incorporación de Agentes Operadores Intermediarios; y dispuso llamar a concurso público para designar nuevos Agentes Operadores Intermediarios.
