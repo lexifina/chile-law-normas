@@ -1,6 +1,6 @@
 # Resolución 8836 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: APRUÉBASE LA NÓMINA DE DAMNIFICADOS ASIGNADOS CON SUBSIDIO HABITACIONAL DEL MES DE OCTUBRE DE 2015, CORRESPONDIENTES AL LLAMADO ESPECIAL DISPUESTO POR LA RESOLUCIÓN Nº 2.822 EXENTA (V. Y U.), DE 2015, PARA LA ATENCIÓN DE LOS DAMNIFICADOS DE LA CATÁSTROFE DERIVADA DE MAL TIEMPO DEL MES DE MARZO DE 2015, QUE AFECTÓ A LA REGIÓN DE ATACAMA Y A LAS COMUNAS DE ANTOFAGASTA Y TALTAL DE LA REGIÓN DE ANTOFAGASTA. DISPONE ASIGNACIÓN DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1084153&idVersion=2016-02-18>
-- Date: 2016-02-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de febrero de 2016 (2016-02-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1084153&idVersion=2016-06-16>
+- Date: 2016-06-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de junio de 2016 (2016-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
