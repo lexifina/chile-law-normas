@@ -1,1 +1,0 @@
-Artículo 23.- Las Concesionarias podrán subdividir cada Bloque de Suministro en sub-bloques, todos de igual cantidad anual, fecha de inicio y vencimiento, de forma que los proponentes realicen sus ofertas para cada sub-bloque o grupos de sub-bloques. Estos últimos se podrán ofertar en forma inseparable por el proponente.
