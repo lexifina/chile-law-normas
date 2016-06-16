@@ -1,1 +1,0 @@
-Artículo 1º Transitorio.- Las disposiciones contenidas en el presente reglamento serán aplicables a los procesos de Licitación que se inicien con posterioridad a la fecha de publicación en el Diario Oficial del decreto supremo que lo aprueba.
