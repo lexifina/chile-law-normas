@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 25 de abril de 2016, la renuncia voluntaria presentada por don Gonzalo Reyes Lobos, cédula de identidad Nº 12.422.425-K, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, grado 5º de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Gonzalo Reyes Lobos no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
