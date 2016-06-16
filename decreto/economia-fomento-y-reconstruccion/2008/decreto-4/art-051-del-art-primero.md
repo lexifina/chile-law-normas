@@ -1,2 +1,0 @@
-Artículo 51.- Los Proponentes deberán ofertar los precios de la energía del Suministro en los respectivos Puntos de Oferta señalados en las Bases. Los precios ofertados se expresarán en dólares de los Estados Unidos de Norteamérica por cada Megawatthora, esto es, US$/MWh. Los valores ofertados no incluirán IVA.
-El precio ofertado de la potencia será para todos los Proponentes el mismo valor indicado en el Artículo 69 del presente reglamento.

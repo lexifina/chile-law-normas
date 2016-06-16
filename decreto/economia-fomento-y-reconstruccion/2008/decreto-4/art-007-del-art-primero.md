@@ -1,3 +1,0 @@
-Artículo 7º.- Las Bases especificarán, a lo menos, el o los puntos del sistema eléctrico en el cual se efectuará el suministro, la cantidad a licitar y el período de suministro que cubre la oferta.
-En todo caso, las licitaciones que las Concesionarias efectúen para abastecer sus consumos destinados a clientes regulados no podrán incluir consumos de clientes no sometidos a regulación de precios de sus zonas de concesión.
-Para estos efectos, el consumo de clientes no sometidos a regulación de precios deberá entenderse como el retiro de electricidad que se realiza desde el sistema de distribución para abastecer a dicho cliente más las pérdidas eléctricas correspondientes a distribución asociadas a dicho retiro.
