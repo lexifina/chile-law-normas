@@ -1,0 +1,2 @@
+Autorízase la circulación en días sábados, domingos y festivos sin restricción de horario, del vehículo fiscal del Instituto de Previsión Social, marca Hyundai, modelo Sonata GL 2.0, año 2016, número de motor G4NAFA419740, número de chasis KMHE241CAFA124801, color Plateado, placa patente HRYR-25-3.
+Exímase al vehículo del Instituto de Previsión Social, ya individualizado, del uso del distintivo fiscal a que se refiere el artículo 3º del DL Nº 799, de 1974.
