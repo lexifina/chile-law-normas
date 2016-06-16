@@ -1,0 +1,3 @@
+Artículo primero: Llévase a efecto el acuerdo adoptado por el Directorio Nacional, en sesión ordinaria de fecha 29 de abril de 2016, según consta del certificado de la Subdirectora Nacional de este Servicio, de la misma fecha, en que se designó, entre otras, a las personalidades regionales de la cultura que integrarán el Consejo Regional de la Cultura y las Artes de la Región del Biobío, según detalla a continuación:
+.
+Se hace presente que por razones impostergables de buen servicio, los Consejeros Regionales recién individualizados asumen sus funciones por un plazo de 4 años a contar del día 29 de abril de 2016, sin esperar la total tramitación de la presente resolución.
