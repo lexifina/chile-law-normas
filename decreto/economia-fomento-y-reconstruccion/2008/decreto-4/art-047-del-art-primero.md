@@ -1,2 +1,0 @@
-Artículo 47.- Las ofertas administrativas que entreguen los Proponentes deberán incluir aquellos antecedentes legales, comerciales, financieros y tributarios que sirvan para identificar al Proponente, comprobar su existencia legal, establecer garantías para cumplir con el requisito de ser una persona jurídica de giro de generación de electricidad, según corresponda, acreditar la experiencia en el rubro y su solvencia financiera.
-Las Bases establecerán los documentos y antecedentes mínimos que se exigirán a los Proponentes en su oferta administrativa.

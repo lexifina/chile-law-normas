@@ -1,1 +1,0 @@
-Artículo 35.- En Licitaciones conjuntas o individuales, las Bases deberán definir un representante de la Licitación y su suplente, denominado Encargado del Proceso, el cual tendrá amplias facultades para responder las consultas de los proponentes, dirigir los procesos de apertura y evaluación de propuestas, y comunicar la Adjudicación de la Licitación.

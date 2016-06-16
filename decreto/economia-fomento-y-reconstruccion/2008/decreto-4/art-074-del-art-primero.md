@@ -1,1 +1,0 @@
-Artículo 74.- Si la parte con derecho a ejercer una acción en contra de la otra por cualquier incumplimiento de las obligaciones estipuladas en el Contrato, no la ejerciere por cualquier motivo, no podrá interpretarse como renuncia a la acción en sí, mientras esté vigente el Contrato del cual emana.

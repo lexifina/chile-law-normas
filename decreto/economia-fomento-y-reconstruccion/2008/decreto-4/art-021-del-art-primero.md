@@ -1,1 +1,0 @@
-Artículo 21.- El plazo de los Bloques de Suministro a contratar por una Concesionaria en una misma licitación deberá coordinarse de manera que el año de vencimiento de cada bloque sea distinto, esto, en concordancia con lo indicado en el artículo anterior y lo dispuesto en el inciso final del artículo 132º de la Ley.

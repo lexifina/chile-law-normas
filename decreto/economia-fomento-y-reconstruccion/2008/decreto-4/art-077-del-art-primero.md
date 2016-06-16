@@ -1,1 +1,0 @@
-Artículo 77.- Los plazos de días que establece el presente reglamento serán de días corridos, salvo que expresamente se señale lo contrario. En caso que un plazo venza un día sábado, domingo o festivo, se prorrogará al día hábil siguiente.
