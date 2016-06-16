@@ -1,6 +1,6 @@
 # Resolución 144 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMOS 1 Y 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL SEGUNDO LLAMADO NACIONAL 2015, CORRESPONDIENTE AL D.S. Nº 1 (V. Y U.), DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO, Y MODIFICA RESOLUCIÓN Nº 8.244 EXENTA (V. Y U.), DE 2015, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN, Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1086687&idVersion=2016-05-30>
-- Date: 2016-05-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de mayo de 2016 (2016-05-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1086687&idVersion=2016-06-16>
+- Date: 2016-06-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de junio de 2016 (2016-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
