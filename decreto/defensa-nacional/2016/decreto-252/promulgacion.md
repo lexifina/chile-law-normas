@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Jorge Burgos Varela, Ministro del Interior y Seguridad Pública.
+Lo que se transcribe para su conocimiento.- Paulina Vodanovic Rojas, Subsecretaria para las Fuerzas Armadas
