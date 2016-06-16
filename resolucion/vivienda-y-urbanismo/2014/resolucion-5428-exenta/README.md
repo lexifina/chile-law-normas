@@ -1,6 +1,6 @@
 # Resolución 5428 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMOS 1 Y 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL SEGUNDO LLAMADO NACIONAL 2014, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO, Y MODIFICA RESOLUCIÓN Nº 3.543 EXENTA, DE 2014, DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN, Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066263&idVersion=2016-02-18>
-- Date: 2016-02-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de febrero de 2016 (2016-02-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066263&idVersion=2016-06-16>
+- Date: 2016-06-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de junio de 2016 (2016-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
