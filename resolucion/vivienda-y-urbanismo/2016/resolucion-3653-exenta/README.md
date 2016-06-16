@@ -1,0 +1,6 @@
+# Resolución 3653 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.293 EXENTA (V. Y U.), DE 2016, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS N° 1, DE 2011, Y EL DS N° 49, DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS N° 105, DE 2014, TODOS DE VIVIENDA Y URBANISMO, PARA LOS DAMNIFICADOS POR LOS TEMPORALES DEL MES DE MARZO DE 2015 QUE AFECTARON A LA REGIÓN DE ATACAMA, Y APRUEBA NÓMINA DE FAMILIAS SELECCIONADAS CORRESPONDIENTE AL CIERRE DEL 31 DE MAYO DE 2016
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1091678&idVersion=2016-06-16>
+- Date: 2016-06-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de junio de 2016 (2016-06-16); publicada en el Diario Oficial el 16 de junio de 2016, promulgada el 13 de junio de 2016)
+- Text layer: html
+- Units: full text (no article headings found)
