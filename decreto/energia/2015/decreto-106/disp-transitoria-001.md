@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las disposiciones contenidas en el presente reglamento serán aplicables a los procesos de Licitación que se hayan convocado con anterioridad a la entrada en vigencia del presente decreto y cuyo plazo máximo para la modificación de las Bases del respectivo proceso licitatorio no haya vencido a dicha fecha.
