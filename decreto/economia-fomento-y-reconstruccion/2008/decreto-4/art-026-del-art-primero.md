@@ -1,1 +1,0 @@
-Artículo 26.- Las Bases establecerán que todos los contratos de Suministro resultantes, de la adjudicación deberán cumplir con la seguridad y calidad de servicio conforme a lo dispuesto en la normativa vigente.

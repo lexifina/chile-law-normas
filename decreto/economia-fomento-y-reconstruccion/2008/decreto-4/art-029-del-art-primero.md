@@ -1,2 +1,0 @@
-Artículo 29.- Cuando exista a lo menos un Punto de Suministro o Compra no establecido como Punto de Oferta y exista más de un Adjudicatario de la Licitación, el total de las ofertas adjudicadas será distribuido entre los diferentes Adjudicatarios en los respectivos Puntos de Suministro o Compra, en proporción a la cantidad de energía activa adjudicada a cada proponente.
-Sin perjuicio de lo anterior, la distribución señalada deberá incluir tanto Puntos de Oferta como Puntos de Suministro o Compra, según corresponda.

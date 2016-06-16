@@ -1,2 +1,0 @@
-Artículo 65.- Una vez adjudicada la Licitación, los Adjudicatarios deberán suscribir un contrato de suministro, en adelante, el "Contrato", con cada una de las Concesionarias.
-Las Bases deberán incluir el modelo de Contrato que deberán suscribir el o los Adjudicatarios con las Concesionarias, señalando claramente los derechos y obligaciones de cada parte, y cómo se incorporará el conjunto mínimo de materias que se señala en el presente reglamento.
