@@ -1,1 +1,0 @@
-Artículo 61.- El Encargado del Proceso notificará formalmente por escrito al o a los Proponentes que resultaron adjudicados en la Licitación, dentro de las 48 horas siguientes de finalizada la evaluación de las ofertas económicas, mediante carta firmada en conjunto con el Ministro de Fe designado al efecto, acompañando a dicha carta copia del Acta de Adjudicación respectiva.

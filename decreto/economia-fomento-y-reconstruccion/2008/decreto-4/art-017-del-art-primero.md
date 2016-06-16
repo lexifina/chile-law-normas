@@ -1,1 +1,0 @@
-Artículo 17.- Se entenderá por suministro eléctrico para clientes regulados, en adelante, el "Suministro", a la energía y potencia activa, requeridas por las Concesionarias para proporcionarlo a sus clientes regulados durante un período determinado, conforme a las condiciones de seguridad y calidad de servicio que establezca la normativa vigente.

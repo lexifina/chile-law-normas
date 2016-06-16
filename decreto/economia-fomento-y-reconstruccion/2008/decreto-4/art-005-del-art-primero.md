@@ -1,1 +1,0 @@
-Artículo 5º.- Las licitaciones de suministro serán públicas, abiertas, no discriminatorias y transparentes. Además, la información contenida en las ofertas de los proponentes será de dominio público a través de un medio electrónico que deberá habilitar la Concesionaria para este efecto desde el llamado a Licitación.
