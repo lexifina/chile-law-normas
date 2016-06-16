@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 4, de 2008, del Ministerio de Economía, Fomento y Reconstrucción , que aprueba reglamento sobre licitaciones de suministro de energía para satisfacer el consumo de los clientes regulados de las empresas concesionarias del servicio público de distribución de energía eléctrica.
