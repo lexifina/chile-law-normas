@@ -1,6 +1,6 @@
 # Resolución 6368 EXENTA de 2015, Ministerio de Vivienda y Urbanismo: APRUÉBASE LA NÓMINA DE DAMNIFICADOS ASIGNADOS CON SUBSIDIO HABITACIONAL DEL MES DE JULIO DE 2015 CORRESPONDIENTE AL LLAMADO ESPECIAL DISPUESTO POR LA RESOLUCIÓN Nº 556 EXENTA (V. Y U.), DE 2015, PARA LOS DAMNIFICADOS POR EL SISMO DEL MES DE ABRIL DE 2014 QUE AFECTÓ LAS REGIONES DE ARICA Y PARINACOTA Y DE TARAPACÁ. DISPONE ASIGNACIÓN DE RECURSOS POR MODALIDAD DE APLICACIÓN DEL SUBSIDIO QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080929&idVersion=2016-02-16>
-- Date: 2016-02-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de febrero de 2016 (2016-02-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1080929&idVersion=2016-06-16>
+- Date: 2016-06-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de junio de 2016 (2016-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
