@@ -1,0 +1,1 @@
+Primero: Por este acto se modifica la resolución afecta 593 de 2015 , de esta Dirección de Servicio, publicada en el Diario Oficial con fecha 16 de septiembre de 2015, en la forma que a continuación se expresa.
