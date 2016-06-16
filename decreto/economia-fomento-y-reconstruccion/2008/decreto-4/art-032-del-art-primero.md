@@ -1,1 +1,0 @@
-Artículo 32.- Las Bases deberán incluir los antecedentes históricos y técnicos de la proyección de consumo de los usuarios finales sujetos a regulación de precios de la Concesionaria para el plazo que duren los Bloques de Suministro licitados, que justifiquen las características y tamaño de dichos bloques.
