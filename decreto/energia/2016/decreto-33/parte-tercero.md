@@ -1,0 +1,1 @@
+Artículo tercero transitorio: En tanto no se haya dictado la norma técnica del Ministerio de Energía señalada en el numeral 4 del artículo 32 del reglamento, los sistemas de acumulación deberán cumplir con las condiciones indicadas en los numerales 1, 2 y 3 de dicho artículo.
