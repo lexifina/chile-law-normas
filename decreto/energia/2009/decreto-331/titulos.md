@@ -31,4 +31,5 @@ TÍTULO SEXTO Sistema de regulación y control
 TÍTULO SÉPTIMO Sistema de medida
 TÍTULO OCTAVO Recepción
 CAPÍTULO VII DE LA INSPECCIÓN
+CAPÍTULO VIII De los reclamos
 DISPOSICIONES TRANSITORIAS
