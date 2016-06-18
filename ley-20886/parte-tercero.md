@@ -1,0 +1,1 @@
+Artículo tercero.- Limitación a los artículos 12 y 13. Las modificaciones introducidas en el Código de Procedimiento Civil y en el Código Orgánico de Tribunales mediante los artículos 12 y 13, respectivamente, no se aplicarán a las causas tramitadas en tribunales distintos de los comprendidos en el artículo 1º.".
