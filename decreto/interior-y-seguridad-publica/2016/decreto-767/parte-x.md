@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 8 de junio de 2016, como Ministro del Interior y Seguridad Pública a don Mario Adolfo Fernández Baeza, RUN Nº 4.822.724-4, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
