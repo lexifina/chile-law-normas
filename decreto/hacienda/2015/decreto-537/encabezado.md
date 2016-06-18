@@ -1,5 +1,0 @@
-NOMBRA PRESIDENTE TITULARES Y SUPLENTES EN LOS TRIBUNALES ESPECIALES DE ALZADA DE LOS BIENES RAÍCES DE LA PRIMERA Y SEGUNDA SERIE CON JURISDICCIÓN EN EL TERRITORIO DE LA ILUSTRÍSIMA CORTE DE APELACIONES DE CONCEPCIÓN
-Núm. 537.- Santiago, 30 de abril de 2015.
-Vistos:
-Lo dispuesto en el artículo 121 del Código Tributario ; oficio Nº 964, de 8 de abril de 2015, de Director del Servicio de Impuestos Internos; oficio Nº 112-15, de 3 de febrero de 2015 y Nº 115-15, de 2 de febrero del mismo año, ambos de la Ilustrísima Corte de Apelaciones de Concepción, que transcriben Acuerdos de Pleno del día 29 de enero de 2015; oficio Ord. 08 Nº49, de 5 de marzo de 2015, del Jefe del Departamento Jurídico de la VIII Dirección Regional, Concepción, del Servicio de Impuestos Internos; el Nº 25 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; y, la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República.
-Decreto:
