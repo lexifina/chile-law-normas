@@ -1,0 +1,2 @@
+Compleméntase el Resuelvo Nº 1 de la resolución exenta Nº 452, de 11.04.2016 , agregando, a continuación del cuadro incluido en dicho considerando, lo siguiente:
+Si por razones inimputables a los PSAT, los expedientes presentados al llamado extraordinario 2016 de Condominios de Viviendas Sociales no son revisados dentro de los plazos respectivos, excepcionalmente serán incorporados de oficio para el siguiente proceso de selección dispuesto por la referida resolución exenta, sin necesidad de que los PSAT ingresen nuevamente los expedientes en la Seremi.
