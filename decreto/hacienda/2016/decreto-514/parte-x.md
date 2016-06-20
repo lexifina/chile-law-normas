@@ -1,0 +1,1 @@
+Exímese, a la "Fundación de Formación para el Trabajo, Romanos XII", RUT N°65.692.700-3, de la obligación de pagar el Impuesto de Primera Categoría de la Ley de Impuesto a la Renta, de acuerdo con lo establecido en el N°4 del artículo 40 de la mencionada ley.
