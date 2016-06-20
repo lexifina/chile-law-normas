@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 3 de junio de 2016, como Ministra de la Mujer y la Equidad de Género, a doña Claudia Pascual Grau, cédula nacional de identidad Nº 12.238.818-2, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
