@@ -1,0 +1,11 @@
+1. Establécense los requisitos fitosanitarios para la importación, admisión temporal y tránsito de maquinaria usada.
+2. Entiéndase por maquinaria usada lo siguiente: maquinaria, equipos, implementos y sus partes, de uso agrícola, forestal, jardinería, movimiento de tierra, compactadoras de basura y cualquiera otra que el Servicio determine, según el riesgo fitosanitario asociado.
+3. La maquinaria usada que ingrese al territorio nacional, ya sea como importación o admisión temporal, deberá encontrarse limpia, libre de suelo, restos vegetales y plagas reglamentadas, para lo cual deberá ser sometida a una limpieza interna y externa en el país de origen, utilizando hidrolavado, vapor, aire forzado, aspirado u otro método adecuado, desmontando sus partes si es necesario.
+4. La maquinaria usada que ingrese en tránsito por el territorio nacional hacia un tercer país en contenedores cerrados y que no será desconsolidada, deberá permanecer sellada durante su traslado por territorio nacional, situación que será verificada por los inspectores del Servicio. En aquellos casos en que la maquinaria usada no ingrese en contenedores cerrados o deba ser desconsolidada en territorio chileno, deberá cumplir con los mismos requisitos establecidos para la maquinaria usada de importación.
+5. El importador será responsable de:
+a) Cumplir los requisitos indicados en la presente resolución.
+b) Hacerse cargo de los costos por concepto de aplicación de las medidas fitosanitarias que el Servicio determine, producto del no cumplimiento de lo establecido en la presente resolución.
+c) El reembarque de la maquinaria usada que se rechace dentro de los plazos que establezca el Servicio.
+6. La madera de embalaje y material de acomodación, deberán cumplir con las regulaciones fitosanitarias específicas establecidas para su ingreso al país.
+7. Los envíos serán inspeccionados a su arribo al país por inspectores del Servicio en el punto de ingreso, para la verificación física del cumplimiento de los requisitos fitosanitarios. Si durante la inspección se detecta el no cumplimiento de los requisitos establecidos o plagas no reglamentadas, se aplicarán las medidas fitosanitarias de manejo del riesgo, acorde con el riesgo identificado.
+8. Deróguese la resolución Nº 2.979, de 2001 , que "Dispone regulaciones fitosanitarias para el ingreso de maquinaria agrícola usada".
