@@ -1,1 +1,0 @@
-Artículo tercero.- Cuando correspondiera, los inspectores del Servicio deberán disponer el rechazo al ingreso al país de la maquinaria o su tratamiento cuarentenario, en aquellos casos en que se encuentre con presencia de suelo, restos vegetales o de plagas cuarentenarias.
