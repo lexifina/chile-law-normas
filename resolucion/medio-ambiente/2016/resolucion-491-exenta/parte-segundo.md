@@ -1,0 +1,1 @@
+Segundo. Ámbito de aplicación. Los requisitos contenidos en el documento señalado en el punto resolutivo primero son aplicables a todas las fuentes emisoras de ruido reguladas por el decreto supremo Nº 38, de 2011, del Ministerio del Medio Ambiente.
