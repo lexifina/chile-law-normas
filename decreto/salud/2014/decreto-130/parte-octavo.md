@@ -1,0 +1,1 @@
+Octavo. La Subsecretaría de Salud Pública, podrá financiar los pasajes y hospedaje de los miembros de la Comisión y colaboradores externos requeridos, que concurran desde regiones diferentes a la Metropolitana, y proveerá de almuerzo y/o colación, cuando sea pertinente
