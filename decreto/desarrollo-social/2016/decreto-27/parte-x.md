@@ -1,0 +1,4 @@
+1°. Remuévase a contar del día 10 de mayo de 2016, sin esperar la total tramitación del presente acto, de sus calidades de Consejeros Nacionales de la Corporación Nacional de Desarrollo Indígena (CONADI), a doña Diva Isolda Millapán González, Cédula Nacional de Identidad N° 9.506.236-9 y a doña Inés Vicenta Flores Huanca, Cédula Nacional de Identidad N° 9.802.962-1, ambas designadas mediante el decreto supremo N° 68, de fecha 14 de mayo de 2014 del Ministerio de Desarrollo Social .
+2°. Desígnense, a contar de la total tramitación del presente acto, en calidad de nuevos consejeros del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena (CONADI), en conformidad a lo dispuesto en la letra c) del artículo 41° de la ley N° 19.253, a las siguientes personas:
+1. María Heichaqueo Epulef, Cédula Nacional de Identidad N° 10.840.962-2.
+2. Sofía del Carmen Painiqueo Tragnolao, Cédula Nacional de Identidad N° 7.399.716-K.
