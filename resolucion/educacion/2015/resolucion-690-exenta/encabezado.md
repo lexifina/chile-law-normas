@@ -1,8 +1,0 @@
-COMPLEMENTA RESOLUCIÓN Nº691 EXENTA, DE 2014, EN LOS TÉRMINOS QUE INDICA
-Núm. 690 exenta.- Santiago, 9 de junio de 2015.
-Visto:
-Lo dispuesto en el decreto con fuerza de Ley Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto,refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en la ley Nº 19.880, de 2003, del Ministerio Secretaría General de la Presidencia, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la ley Nº 20.529, de 2011, del Ministerio de Educación, sobre el Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvularia, Básica y Media y su Fiscalización; en el decreto Nº571, de 2014, del Ministerio de Educación, que nombra al Superintendente de Educación; en la resolución exenta Nº 691, de 2014, de la Superintendencia de Educación; en la ley Nº20.798, de 2014, del Ministerio de Hacienda, que Fija el Presupuesto del Sector Público para el año 2015, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
-Considerando:
-1º Que, con fecha 14 de julio de 2014, la Superintendencia de Educación dicta la resolución exenta Nº691, "Delega facultades del Superintendente de Educación, en funcionarios que indica", la que fue debidamente publicada en el Diario Oficial.
-2º Que, en atención a la necesidad de mejorar y hacer más eficiente la gestión de los procesos administrativos en la Dirección Nacional, procede complementar la resolución señalada precedentemente, en relación a las facultades otorgadas a la Fiscal de la Superintendencia de Educación,
-Resuelvo:
