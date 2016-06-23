@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que la persona individualizada en el artículo precedente, desempeñará sus funciones desde la dictación de la presente resolución y hasta el día 5 de junio de 2017 inclusive y no percibirá remuneración alguna en el ejercicio de sus funciones.
