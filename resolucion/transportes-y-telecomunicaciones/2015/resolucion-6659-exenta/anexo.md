@@ -16,18 +16,9 @@ La predicción de la zona de servicio, la zona de cobertura y el respectivo cont
 Dicho certificado debe ser extendido a nombre de la concesionaria y contener las coordenadas geográficas donde se ubicará la planta transmisora y la altura de la torre. La concesionaria deberá presentar copia impresa del certificado emitido vía electrónica por la Dirección General de Aeronáutica Civil, cuya validez será verificada directamente por la Subsecretaría de Telecomunicaciones.
 En caso que la concesionaria desee utilizar una torre de alguna estación ya autorizada por la Subsecretaría de Telecomunicaciones, podrá reemplazar el citado certificado por la referencia al decreto o resolución que haya autorizado el último emplazamiento de la torre. Si el decreto o resolución que autorizó la torre no señala las coordenadas geográficas, deberá adjuntar el Certificado de la Dirección General de Aeronáutica Civil actualizado, señalando las coordenadas autorizadas.
 El certificado deberá acompañarse en original o copia simple y no deberá tener una antigüedad mayor a 60 días, contados desde la fecha de recepción de los antecedentes.
-7. Plazo de inicio del servicio.
-Todos los plazos contados desde la fecha en que se notifique al interesado de la total tramitación de la respectiva resolución del Consejo que otorgue la concesión.
-8. De las construcciones e instalaciones.
+7. De las construcciones e instalaciones.
 Las construcciones e instalaciones relativas a las obras civiles (torre de antena, edificios, etc.) deberán cumplir con la Ordenanza Municipal respectiva y con la normativa de urbanismo y construcción.
 En cuanto a las obras eléctricas, deberá cumplirse con la normativa de la Superintendencia de Electricidad y Combustibles.
-9. Categoría de concesionaria (nacional, regional o local), según corresponda de conformidad a las concesiones analógicas de que es titular la concesionaria al momento de presentar su solicitud de migración.
+8. Categoría de concesionaria (nacional, regional o local), según corresponda de conformidad a las concesiones analógicas de que es titular la concesionaria al momento de presentar su solicitud de migración.
+CÁLCULOS CON 72 RADIALES FORMULARIO PROYECTO TÉCNICO PARA LA TRANSICIÓN ANÁLOGO-DIGITAL DEL SERVICIO DE RADIODIFUSIÓN TELEVISIVA
 . .
-.
-.
-.
-.
-.
-.
-.
-.
