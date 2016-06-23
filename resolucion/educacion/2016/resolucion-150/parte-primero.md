@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de don Rodrigo Soto Villarroel, como integrante del Consejo del Arte y la Industria Audiovisual en representación de los actores o actrices audiovisuales, haciéndose efectiva desde el día 7 de julio de 2015, de conformidad a lo dispuesto en el artículo 5° de la Ley N° 19.981 sobre Fomento Audiovisual.
