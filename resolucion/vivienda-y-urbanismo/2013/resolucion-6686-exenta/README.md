@@ -1,6 +1,6 @@
 # Resolución 6686 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMO 1, ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, DEL TERCER LLAMADO NACIONAL 2013, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO. FIJA MONTO DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1054182&idVersion=2016-03-22>
-- Date: 2016-03-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de marzo de 2016 (2016-03-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1054182&idVersion=2016-06-24>
+- Date: 2016-06-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de junio de 2016 (2016-06-24))
 - Text layer: html
 - Units: full text (no article headings found)
