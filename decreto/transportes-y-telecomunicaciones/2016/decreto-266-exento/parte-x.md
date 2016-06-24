@@ -1,0 +1,1 @@
+Certifícase, por expiración de su plazo de vigencia, a contar del 21 de febrero de 2014, de conformidad con lo dispuesto en el artículo 23º de la ley, la extinción de la concesión de radiodifusión sonora individualizada en la letra j) de los Vistos.
