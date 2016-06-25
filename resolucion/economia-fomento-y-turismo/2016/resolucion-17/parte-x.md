@@ -1,0 +1,1 @@
+Desígnase como Secretario Ejecutivo del Comité Pro Inversión, creado por decreto supremo Nº 202/2015, del Ministerio de Economía, Fomento y Turismo, a don Julio Alfredo Valladares Muñoz, RUT Nº 8.009.233-4.
