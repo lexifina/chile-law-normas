@@ -1,0 +1,1 @@
+Artículo 1º.- El presente decreto entrará en vigencia 12 meses después de su publicación en el Diario Oficial, salvo lo dispuesto en su artículo 2º que entrará en vigencia al momento de la referida publicación.
