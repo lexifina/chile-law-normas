@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Máximo Pacheco M., Ministro de Energía.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Pablo Badenier Martínez, Ministro del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Hernán Moya Bruzzone, Jefe División Jurídica, Subsecretaría de Energía.
