@@ -1,0 +1,12 @@
+FIJA A CONTAR DE FECHA QUE INDICA VALOR DE PATENTE MUNICIPAL EN ZONA QUE SEÑALA
+Rancagua, 15 de junio de 2016.- Con esta fecha la Alcaldía decretó lo siguiente:
+Núm. 2.513 exento.
+Considerando:
+1.- El artículo 2º transitorio del decreto ley 3.063, de 1979, "Ley de Rentas Municipales", que fijó la tasa de la patente a que se refiere el artículo 24, de dicha ley en un cinco por mil durante 1980, y hasta tanto las respectivas Municipalidades no hagan uso de la facultad que les concede el último inciso de dicho artículo.
+2.- Lo establecido en el inciso segundo del artículo Nº24 del decreto ley Nº3.063 , de 1979 "Ley de Rentas Municipales", que establece que el valor por doce meses de la patente será de un monto equivalente entre el dos y medio por mil y el cinco por mil del capital propio de cada contribuyente, la que no podrá ser inferior a una Unidad Tributaria Mensual ni superior a ocho mil Unidades Tributarias Mensuales, anual de las Patentes Municipales se determina por una tasa que varía entre el 2,5/1000 y el 5/1000 del capital propio que declare el contribuyente.
+3.- Lo establecido en el inciso segundo del artículo Nº 24 del decreto ley Nº 3.063, de 1979, "Ley de Rentas Municipales", que establece que al efecto, el Alcalde, con acuerdo del concejo, podrá, dentro del rango señalado, fijar indistintamente una tasa única de la patente para todo el territorio comunal, como asimismo tasas diferenciadas al interior de la comuna, en aquellas zonas definidas en el respectivo instrumento de planificación urbana, mediante la dictación del correspondiente decreto alcaldicio, el cual deberá publicitarse debidamente al interior de la comuna.
+4.- El inciso sexto del artículo Nº24 de la ley Nº3.063, de 1979, "Ley de Rentas Municipales", que establece que las Municipalidades podrán modificar la tasa de la patente vigente en la respectiva comuna, dictando una resolución que debe ser publicada en el Diario Oficial con una anticipación de, al menos, seis meses al inicio del año calendario en que debe entrar en vigencia la nueva tasa.
+5.- Lo informado y aprobado por el Honorable Concejo Municipal en Sesión Ordinaria Nº 159, de fecha 14 de junio de 2016, por el Jefe del Depto. de Rentas y del Asesor Urbanista en relación a la aplicación de rebaja de tasas en zona del Plan Regulador que se indica, por Sociedades de Inversión.
+Vistos:
+Las facultades que me confieren la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, y el artículo 24º de la Ley 3.063 de Rentas Municipales.
+Decreto:
