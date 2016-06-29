@@ -1,2 +1,0 @@
-Reemplázase el número 8.1, del numeral 8, denominado "Normas Transitorias", del "Reglamento del Comité Seguros del Agro - Agroseguros y el otorgamiento del Subsidio General", aprobado por resolución (A) N° 13, de 2015, de Corfo , por el siguiente:
-"8.1 Hasta el día 30 de abril de 2017, el monto total del subsidio del Estado que cada beneficiario reciba por la contratación de cada póliza de seguro agrícola de cualquier tipo, y/o contratos de cobertura de precios y tipo de cambio, no podrá ser superior a UF 80.".
