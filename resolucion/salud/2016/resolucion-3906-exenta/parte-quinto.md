@@ -1,0 +1,1 @@
+Quinto: Los tratos directos deben aprobarse sólo en los casos que fija la ley, con estricto apego al régimen de compra pública, dictando la resolución fundada que exige la ley y remitiendo copia de dicha resolución al Departamento de Auditoría, dentro del plazo de treinta días corridos.
