@@ -1,0 +1,1 @@
+Segundo: Esta Línea se aplicará a los beneficiarios del Programa Inversión en la Comunidad, en cuanto cumplan los requisitos de participación establecidos en el decreto N° 101 ya individualizado, con excepción del señalado en su artículo tercero letra b), para mejorar sus condiciones de empleabilidad.
