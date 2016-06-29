@@ -1,0 +1,1 @@
+Cuarto: La facultad de ceder en comodato espacios físicos del correspondiente establecimiento para organizaciones de voluntariado o para facilitar el trabajo de Carabineros, la Policía de Investigaciones o el Cuerpo de Bomberos.
