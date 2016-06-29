@@ -1,0 +1,1 @@
+3º Déjanse sin efecto las resoluciones (A) Nº 13, de 2015 , y (A) Nº 47, de 2016 , ambas de Corfo, que aprueba y modifica el "Reglamento del Comité Seguros del Agro - Agroseguros y el otorgamiento del Subsidio General", respectivamente.
