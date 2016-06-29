@@ -1,0 +1,1 @@
+Sexto: Todos los actos jurídicos emitidos o pactados en base a facultades delegadas en virtud de esta resolución, deben ser visados previamente por el Jefe del Departamento Jurídico de la Dirección del Servicio; sujetarse a las instrucciones y lineamientos emanados de la Subdirección de Recursos Físicos y Financieros; y, a los Manuales de Procedimientos vigentes.
