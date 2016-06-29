@@ -1,0 +1,1 @@
+Tercero: La facultad de ceder en arrendamiento espacios físicos del correspondiente establecimiento para quioscos, máquinas expendedoras de agua o productos de aplicación sanitaria que auxilien al cumplimiento de los fines propios del establecimiento. Todo ello, siempre que no se trate de actos administrativos sujetos al trámite de toma de razón.

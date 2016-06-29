@@ -1,0 +1,2 @@
+Séptimo: Se dejan sin efecto, a partir de la fecha de publicación en el Diario Oficial de la presente resolución, las delegaciones previamente conferidas a los directores de los hospitales citados en la cláusula primera, mediante resoluciones exentas de esta Dirección que llevan los números 2.800, 2.801, 2.802, 2.803, 2.804, 2.805, 2.806, 2.807, todas del año 2012.
+Con todo, las licitaciones que ya se hubieren iniciado a la fecha de la publicación señalada, proseguirán conforme a la normativa previamente existente.
