@@ -4,7 +4,7 @@ a1) Entre Buena Esperanza y Chañarcillo, media calzada.
 a2) Entre Atacama e Infante, media calzada.
 a3) Entre Chañarcillo y Atacama, calzada completa.
 a4) Entre Infante y Avenida Circunvalación, calzada completa.
-b) FECHA DE SUSPENSIÓN: A partir del 15 de febrero de 2016, hasta el 9 de junio de 2016.
+b) FECHA DE SUSPENSIÓN: A partir del 15 de febrero de 2016, hasta el 11 de julio de 2016.
 c) DESVÍOS LOCOMOCIÓN COLECTIVA:
 c1) Los taxis colectivos Urbanos, que originalmente tienen trazado autorizado por calle Maipú, en el tramo comprendido entre avenida Circunvalación y calle Buena Esperanza, deberán utilizar los siguientes circuitos:
 - Avenida Circunvalación - Chacabuco - La Paz, reintegrándose a su trazado habitual, o bien;
