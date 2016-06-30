@@ -1,4 +1,0 @@
-1.- Déjese sin efecto las resoluciones exentas Nos 3.592, de 21 de agosto de 2013 y 3.688, de 28 de agosto de 2013 , de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
-2.- Prohíbase la circulación de todo tipo de vehículos motorizados en Av. Costanera Sur, en el tramo comprendido desde Av. Andrés Bello y calle Isabel Montt, los días domingos y festivos, desde las 00:00 hasta las 24:00 horas.
-Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicados en dicho tramo.
-3.- Adóptense, por parte de la Dirección de Vialidad del Ministerio de Obras Públicas, las adecuaciones y complementaciones necesarias a la señalética instalada en el sector.
