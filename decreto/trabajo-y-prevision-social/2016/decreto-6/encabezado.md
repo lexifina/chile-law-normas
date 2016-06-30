@@ -1,0 +1,5 @@
+MODIFICA DS N° 67, DE 2008, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL, QUE REGLAMENTA INCORPORACIÓN DE LOS TRABAJADORES INDEPENDIENTES QUE INDICA AL SEGURO SOCIAL CONTRA RIESGOS POR ACCIDENTES DEL TRABAJO Y ENFERMEDADES PROFESIONALES ESTABLECIDO EN LA LEY N° 16.744, DE CONFORMIDAD CON LO DISPUESTO EN LA LEY N° 20.894
+Núm. 6.- Santiago, 29 de enero de 2016.
+Vistos:
+Lo dispuesto en la ley N° 16.744, sobre Seguro Social contra Riesgos de Accidentes del Trabajo y Enfermedades Profesionales; en la ley N° 20.255, en especial en sus artículos 88 y 89 y artículos trigésimo y trigésimo primero transitorios, modificados por la ley N° 20.894; en el DS N° 67, de 2008 y en el DS N° 33, de 2015, ambos del Ministerio del Trabajo y Previsión Social; en el DS N° 593, de 2015, del Ministerio del Interior y Seguridad Pública; en el artículo 35 de la Constitución Política de la República; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; y la facultad que me concede el N° 6 del artículo 32 de la Constitución Política de la República,
+Decreto:
