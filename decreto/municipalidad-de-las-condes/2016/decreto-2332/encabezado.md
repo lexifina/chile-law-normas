@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA LIMPIEZA E HIGIENE DE PROPIEDAD QUE INDICA
+Secc. 1ª Núm. 2.332.- Las Condes, 6 de junio de 2016.
+Vistos y teniendo presente:
+El Ingreso Insp. N° 809 de fecha 5 de mayo de 2016; las visitas efectuadas por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Limavida N° 13951, Rol de Avalúo 2486-1, perteneciente a la Sociedad de Inversiones Las Perdices, RUT 96.793.790-8, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada; el Inf. DOM N° 85/2016 de fecha 4 de mayo de 2016 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley N° 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL N° 1, del Ministerio del Interior, de fecha 9 de mayo de 2006, publicado en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
