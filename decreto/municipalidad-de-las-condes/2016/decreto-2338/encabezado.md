@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS CORRIDOS A PROPIETARIO PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE EN INMUEBLE QUE SEÑALA
+Secc. 1ª Núm. 2.338.- Las Condes, 6 de junio de 2016.
+Vistos y teniendo presente:
+El Ingreso Insp. Nº2036/2015, Ingreso DOM Nº 2653/2015, Providencia Nº10351/2015; las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en calle Donatello Nº7504, con Rol de Avalúo 2012-17; de propiedad del Sr. Hans Bugge Olsen, RUT 2.712.005-9; las fotografías del predio en que se constan el estado del predio; el certificado de avalúo, el Inf. DOM. Nº 56 de fecha 29 de marzo de 2016 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3º, 48 letra c) e inciso final y 49 de la ley 19.880; y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
