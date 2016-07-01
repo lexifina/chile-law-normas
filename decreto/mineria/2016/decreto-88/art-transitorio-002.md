@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Déjase sin efecto, a contar de esta fecha, el Decreto Supremo Nº 6, del Ministerio de Minería, de 2005 . Al mismo tiempo, déjase sin efecto, a contar de esta fecha, el decreto supremo Nº 21, del Ministerio de Minería , de 2015.
