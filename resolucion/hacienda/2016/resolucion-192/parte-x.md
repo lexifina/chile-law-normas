@@ -1,0 +1,1 @@
+Fíjese el horario de atención de la Oficina de Partes de la Superintendencia de Bancos e Instituciones Financieras, el que será de 9:00 a 14:00, de lunes a viernes, con excepción de los días festivos.
