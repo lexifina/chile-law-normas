@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS CORRIDOS A PROPIETARIA PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE EN INMUEBLE QUE SEÑALA
+Secc. 1ª Núm. 2.333 Secc. 1ª.- Las Condes, 6 de junio de 2016.
+Vistos y teniendo presente:
+El Ingreso Insp. N° 642/2016, el ingreso Solnet N° 06883/2016; las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en calle Isabel La Católica N° 5989, con Rol de Avalúo 798-14; de propiedad de la Sra. Germaine Jeannet Iriarte Andreu, RUT 9.452.772-4; las fotografías en que consta el estado del predio; el certificado de avalúo, el Inf. Dom. N° 74, de fecha 13 de mayo de 2016 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley N° 19.880, y en uso de las facultades que me confieren los Arts. 56 y 63 del DFL N° 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
