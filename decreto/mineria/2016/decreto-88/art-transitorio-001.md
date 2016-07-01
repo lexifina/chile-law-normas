@@ -1,0 +1,1 @@
+Artículo 1º transitorio: El presente Reglamento entrará a regir a contar de esta fecha. No obstante lo anterior, la obligación de efectuarse la publicación del Boletín Oficial de Minería en conformidad con las disposiciones del presente texto reglamentario, comenzará a regir el 2 de enero de 2017, manteniéndose hasta esa fecha el actual régimen de publicaciones.
