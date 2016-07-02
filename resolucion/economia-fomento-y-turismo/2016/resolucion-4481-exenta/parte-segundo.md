@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que, en todo lo no modificado por el presente acto administrativo, rige plenamente la resolución exenta Nº 2.030, de fecha 17 de abril de 2015, del Servicio Nacional de Pesca y Acuicultura.
