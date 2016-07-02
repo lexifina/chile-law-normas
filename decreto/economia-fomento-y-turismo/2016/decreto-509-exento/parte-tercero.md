@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto decreto exento Nº 215, de fecha 25 de abril de 2014 , modificado por decreto exento Nº 410, de fecha 29 de mayo de 2015, ambos del Ministerio de Economía, Fomento y Turismo.
