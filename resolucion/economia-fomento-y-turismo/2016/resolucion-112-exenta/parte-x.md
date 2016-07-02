@@ -1,0 +1,2 @@
+Por res. exenta N° 112, de 17 de junio de 2016, de este Ministerio, se oficializa designación conjunta consejeros titulares y suplentes, representantes de los pescadores artesanales, en Consejo de Fomento Pesca Artesanal, macrozona pesquera norte (XV y IV regiones), macrozona pesquera centro (V a IX regiones), y macrozona pesquera sur (XIV y XII regiones).
+El texto íntegro de la citada resolución se publicará en los sitios de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.
