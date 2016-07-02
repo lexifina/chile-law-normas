@@ -1,0 +1,2 @@
+1°.- Modifíquese la resolución exenta Nº 904, de 2009, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el nombre de las marcas Indie Box Rojo e Indie Box Azul, reemplazándose por su nombre correcto es "Indy Box Rojo" e "Indy Box Azul", respectivamente.
+2º.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 904, de 2009, del Ministerio de Salud.
