@@ -116,8 +116,8 @@ Phillip Morris
 - South Partners: Golden Deer Azul cajetilla dura de 20 unidades.
 - South Partners: Golden Deer Rojo cajetilla dura de 20 unidades.
 - South Partners: Liqun cajetilla dura de 20 unidades.
-- Tabacos Apolo: Indie Box Azul.
-- Tabacos Apolo: Indie Box Rojo.
+- Tabacos Apolo: Indy Box Azul.
+- Tabacos Apolo: Indy Box Rojo.
 - Tabacos Apolo: Latino Box Azul 20.
 - Tabacos Apolo: Latino Box Rojo 20.
 - Tabacos Apolo: Latino KS Azul 10.
