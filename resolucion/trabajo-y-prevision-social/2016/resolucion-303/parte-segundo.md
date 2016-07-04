@@ -1,0 +1,1 @@
+Segundo: Téngase presente, que una vez transcurrido el plazo establecido en resuelvo numeral 1, los valores del avalúo por el gramo de metales nobles, vuelven a los establecidos por resolución Nº 26, del 26 de enero de 2016.
