@@ -1,0 +1,1 @@
+Cuarto: Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.800 sobre procedimientos administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
