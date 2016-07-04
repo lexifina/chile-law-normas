@@ -1,0 +1,8 @@
+Artículo primero: Apruébese la Modificación de la Ordenanza Nº 6, de fecha 13 de mayo de 2002, aprobada mediante Acuerdo Nº 507, de fecha 8 de junio de 2016, cuyo texto es el siguiente:
+"El tenor definitivo del citado artículo sería el siguiente:
+"Artículo 6º: La Municipalidad, previo informe de la Dirección de Administración y Finanzas, podrá otorgar facilidades hasta de un año, para el pago de contribuciones, patentes, permisos y derechos municipales adeudados, a aquellos contribuyentes que lo soliciten fundadamente.
+Estas facilidades se establecerán en un convenio de pago, que será suscrito por el interesado y el Sr. Alcalde.
+El Alcalde podrá delegar la firma del convenio en el Tesorero Municipal.
+Estos convenios establecerán la obligatoriedad del pago al contado de una suma no inferior a 5% ni superior al 20% del monto adeudado incluidos multas, intereses y reajustes, atendidas las condiciones socioeconómicas del deudor y el monto del capital adeudado.
+En casos excepcionales, se permitirá celebrar un segundo convenio de pago a aquellos contribuyentes que por situaciones socioeconómicas no han podido pagar las cuotas pactadas en el convenio de pago original, previo Informe Social emitido por la Dirección de Desarrollo Comunitario de esta Municipalidad. Este segundo convenio de pago deberá incluir las cuotas pendientes de pagos, así como los intereses, reajustes y multas correspondientes de acuerdo a la legislación vigente.
+La periodicidad de las cuotas se determinará por la Tesorería Municipal a propuesta de la Dirección de Administración y Finanzas, atendiendo el monto de lo adeudado y su naturaleza".
