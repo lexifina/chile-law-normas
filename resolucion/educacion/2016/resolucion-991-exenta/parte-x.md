@@ -1,0 +1,5 @@
+1.- Rectifíquese la resolución exenta Nº 866 , que "Modifica resolución exenta Nº 691, de fecha 14 de julio de 2014 y deja sin efecto resolución exenta Nº 690, de fecha 9 de junio de 2015, ambas de la Superintendencia de Educación", de fecha 15 de junio de 2016, de esta Superintendencia de Educación, en lo que indica:
+. En el Resuelvo 4.- déjese:
+- Donde dice: 4.- Déjese sin efecto, a contar de la total tramitación de la presente resolución, la resolución exenta Nº 691, que "Complementa resolución exenta Nº 691, de 2014, en los términos que indica", de fecha 9 de junio de 2015, de esta Superintendencia de Educación.
+- Debe decir: 4.- Déjese sin efecto, a contar de la total tramitación de la presente resolución, la resolución exenta Nº 690, que "Complementa resolución exenta Nº 691, de 2014, en los términos que indica", de fecha 9 de junio de 2015, de esta Superintendencia de Educación.
+2.- Establézcase que en todo lo no rectificado por el presente acto administrativo, se mantiene plenamente vigente la resolución exenta Nº 866, de fecha 15 de junio de 2016, de esta Superintendencia de Educación.
