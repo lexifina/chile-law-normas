@@ -1,0 +1,4 @@
+LEY NÚM. 20.931
+FACILITA LA APLICACIÓN EFECTIVA DE LAS PENAS ESTABLECIDAS PARA LOS DELITOS DE ROBO, HURTO Y RECEPTACIÓN Y MEJORA LA PERSECUCIÓN PENAL EN DICHOS DELITOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

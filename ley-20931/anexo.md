@@ -1,0 +1,11 @@
+Tribunal Constitucional
+Proyecto de ley que facilita la aplicación efectiva de las penas establecidas para los delitos de robo, hurto y receptación, y mejora la persecución penal en dichos delitos, correspondiente al boletín Nº 9885-07
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envío el proyecto de ley enunciado en el rubro, aprobado por el Congrego Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto de los artículos 11, 14 y 15 del proyecto de ley y, por sentencia de 14 de junio de 2016, en el proceso Rol Nº 3.081-16-CPR,
+Se declara:
+1º. Que, el artículo 2º, numeral 15 del proyecto de ley, que intercala un nuevo inciso segundo al artículo 170 del Código Procesal Penal, es constitucional.
+2º. Que, el artículo 11 permanente del proyecto de ley, es constitucional.
+3º. Que, el artículo 14, numeral 2º del proyecto de ley, que modifica el artículo 64 de la Ley Orgánica Constitucional Nº 19.640, del Ministerio Público, es constitucional.
+4º. Que, el artículo 15 del proyecto de ley, que modifica el artículo 12 ter de la ley Nº 19.665, que reforma el Código Orgánico de Tribunales, en los nuevos incisos séptimo y noveno del referido artículo, es conforme con la Constitución Política.
+5º. Que, este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, de las disposiciones contenidas en los artículos 1º; 2º, -con excepción de su Nº 15, conforme el numeral 1º resolutivo-; 3º; 4º; 5º; 6º; 7º; 8º; 9º; 10; 12; 13; 15, en lo que respecta a los nuevos incisos octavo, décimo y decimoprimero del artículo 12 ter de la ley Nº 19.665, que reforma el Código Orgánico de Tribunales; 16, y, artículos primero y segundo transitorios, por no versar sobre materias propias de Ley Orgánica Constitucional.
+6º. Que, la disposición contenida en el artículo 14, numeral 1º del proyecto de ley, que modifica el artículo 3º de la ley Nº 16.640, Orgánica Constitucional del Ministerio Público, es inconstitucional, y, en consecuencia, debe eliminarse del texto del proyecto de ley sometido a control de constitucionalidad.
+Santiago, 14 de junio de 2016.- Rodrigo Pica Flores, Secretario.
