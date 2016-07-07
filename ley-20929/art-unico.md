@@ -1,0 +1,1 @@
+"Artículo único.- Declárase el 11 de julio de cada año como "Día de la Dignidad Nacional", en conmemoración de la fecha en que se aprobó la ley N° 17.450 , que permitió la nacionalización de la Gran Minería del Cobre.".
