@@ -1,0 +1,1 @@
+Por resolución D.G.T.M. y M.M. exenta Ord. Nº 12.240/16 G.M. Antofagasta, de fecha 10 de mayo de 2016, delega facultades al Gobernador Marítimo de Antofagasta, para llamar a licitación pública, adjudicar y suscribir contrato para efectuar trabajos de reparación de emergencia de la LSG. "Antofagasta".
