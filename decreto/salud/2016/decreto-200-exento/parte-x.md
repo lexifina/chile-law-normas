@@ -1,0 +1,3 @@
+1º Apruébase la Guía Clínica para la búsqueda, diagnóstico y tratamiento de la enfermedad celíaca.
+2º Establécese que el texto que se aprueba en virtud del presente acto administrativo consta en un documento de cuarenta y siete (47) páginas que forma parte integrante del presente decreto, cuyo original será visado por el Sr. Subsecretario de Salud Pública y conservado por la División de Prevención y Control de Enfermedades.
+3º Publíquese para su adecuado conocimiento y difusión en la página web del Ministerio de Salud, www.minsal.cl, el texto que contiene Guía Clínica para la búsqueda, diagnóstico y tratamiento de la enfermedad celíaca.
