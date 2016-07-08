@@ -1,2 +1,2 @@
 1.- Amplíese el plazo en dos meses, contados desde la total tramitación del presente decreto, para que los regantes del Embalse Puclaro suscriban las respectivas escrituras de reembolso y acciones del Embalse.
-2.- En todo aquello no modificado por el presente decreto supremo modificatorio, permanecerán plenamente vigentes todas y cada una de las disposiciones contenidas en el DS N° 191, de 28 de febrero de 2006 y DS N° 566, de 9 de agosto de 2007 .
+2.- En todo aquello no modificado por el presente decreto supremo modificatorio, permanecerán plenamente vigentes todas y cada una de las disposiciones contenidas en el DS N° 191, de 28 de febrero de 2006 y DS N° 566, de 9 de agosto de 2007.
