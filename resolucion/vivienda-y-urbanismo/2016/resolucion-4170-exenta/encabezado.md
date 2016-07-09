@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN Nº 3.139 EXENTA, DE FECHA 17 DE MAYO DE 2016, QUE LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, EN EL MARCO DEL PLAN DE DESCONTAMINACIÓN ATMOSFÉRICA, PARA LAS COMUNAS QUE INDICA, EN LAS REGIONES DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, DEL MAULE, DEL BIOBÍO, DE LA ARAUCANÍA, DE LOS LAGOS Y DE AYSÉN
+Santiago, 6 de julio de 2016.- Hoy se resolvió lo que sigue:
+Núm. 4.170 exenta.
+Visto:
+a) El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su artículo 13;
+b) La resolución exenta Nº 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS Nº 255 (V. y U.), de 2006;
+c) La resolución exenta Nº 3.139 (V. y U.), de fecha 17 de mayo de 2016, que llama a postulación en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, correspondientes al Título II, Mejoramiento de la Vivienda, destinados al Acondicionamiento Térmico de Viviendas, en el marco de los Planes de Descontaminación Atmosférica, para comunas de las regiones del Libertador General Bernardo O'Higgins, del Maule, del Biobío, de la Araucanía, de Los Lagos y de Aysén, y
+Considerando:
+La necesidad de aclarar la aplicación en el Programa de Protección del Patrimonio Familiar del Nuevo Registro Social de Hogares que reemplazó a la Ficha de Protección Social como Instrumento de Caracterización Socioeconómica vigente en el país, dicto la siguiente
+Resolución:
