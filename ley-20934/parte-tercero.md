@@ -1,0 +1,1 @@
+Artículo tercero.- La primera programación estratégica del Servicio se fijará a más tardar el 30 de noviembre de 2016, mediante decreto expedido bajo la fórmula "por orden del Presidente de la República", por intermedio del Ministerio de Justicia y Derechos Humanos.
