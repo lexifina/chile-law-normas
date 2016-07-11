@@ -1,0 +1,1 @@
+Por resolución exenta Nº 283, de 16 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba "Modificación de Convenio de Incorporación a la Plataforma Escritorio Empresa", de fecha 31 de marzo de 2016, suscrito entre el Instituto de Previsión Social y la Corporación de Fomento de la Producción (Corfo).
