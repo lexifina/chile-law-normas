@@ -1,0 +1,1 @@
+Por resolución exenta Nº 292, de 21 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba "Convenio de Transferencia de Recursos Bonos Artículo 2º Transitorio, ley 19.949", suscrito con fecha 6 de enero de 2016, entre el Ministerio de Desarrollo Social y el Instituto de Previsión Social.
