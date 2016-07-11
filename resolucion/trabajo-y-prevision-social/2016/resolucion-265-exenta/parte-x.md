@@ -1,0 +1,1 @@
+Por resolución exenta Nº 265, de 13 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba para el Instituto de Previsión Social, el Instructivo Institucional denominado "Manual Proceso de Inducción".
