@@ -1,0 +1,1 @@
+Por resolución exenta Nº 284, de 16 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba la Política de Administración de Activos de Información, inserta en el Sistema de Seguridad de la Información del Instituto de Previsión Social, aprobada por resolución exenta Nº 657, de 2015.
