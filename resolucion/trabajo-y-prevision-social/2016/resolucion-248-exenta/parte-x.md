@@ -1,0 +1,1 @@
+Por resolución exenta Nº 248, de 31 de mayo de 2016, del Director Nacional del Instituto de Previsión Social, Delega Facultad para Operar Cuentas Corrientes del Nivel Central del Banco BBVA Nº 0504-0019-0100459438 denominada "IPS - Recaudadora Nacional Previred Cotizaciones ISL" y Nº 0504-0019-0100459446 denominada "IPS - Recaudadora Nacional Previred Cotizaciones Fonasa".
