@@ -1,0 +1,1 @@
+Por resolución exenta Nº 256, de 6 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba para el Instituto de Previsión Social, el Instructivo Institucional denominado "Ingreso de las Planillas de Cotizaciones declaradas y/o Pagadas en Forma Automática", con aprobación legal de fecha 18 de mayo de 2016.
