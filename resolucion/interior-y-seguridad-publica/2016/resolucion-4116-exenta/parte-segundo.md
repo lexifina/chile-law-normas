@@ -1,0 +1,1 @@
+Artículo segundo: El pago de las cantidades antes referidas será cursado por la Subsecretaría de Prevención del Delito a las Proveedoras, contra la presentación de la correspondiente factura o boleta según corresponda.
