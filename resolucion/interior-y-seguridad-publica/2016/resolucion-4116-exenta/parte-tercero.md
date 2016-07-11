@@ -1,0 +1,1 @@
+Artículo tercero: El pago que se autoriza a regularizar, se financiará con cargo a los recursos consultados en la Partida 05.08.01.24.03.041.000. del Presupuesto del año 2016 de la Subsecretaría de Prevención del Delito del Ministerio del Interior y Seguridad Pública.
