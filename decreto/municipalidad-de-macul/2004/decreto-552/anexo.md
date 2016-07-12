@@ -774,6 +774,104 @@ supermercados o centros comerciales.
 una superficie mínima de 300 m2, pudiendo
 aumentarse el coeficiente de ocupación del suelo
 hasta 0.7 en los dos primeros pisos.
+. ZM-6 - ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
+USOS PERMITIDOS:
+VIVIENDA UNIFAMILIAR, MULTIFAMILIAR
+HOSPEDAJE RESIDENCIA ESTUDIANTES Y ADULTO MAYOR
+-- ÁREAS VERDES
+-- ESPACIO PÚBLICO
+-- EQUIPAMIENTO:
+CLASES:
+CIENTÍFICO ESTABLECIMIENTOS DE INVESTIGACIÓN, DIVULGACIÓN
+Y FORMACIÓN CIENTÍFICA.
+COMERCIO CENTROS COMERCIALES, LOCALES COMERCIALES,
+HOSTERÍAS, RESIDENCIALES, HOSPEDERÍAS,
+RESTAURANTES, FUENTES DE SODA.
+CULTO Y CULTURA TEMPLOS, PARROQUIAS, CAPILLAS, BIBLIOTECAS,
+AUDITORIOS, CASA DE LA CULTURA.
+DEPORTES GIMNASIOS, CENTROS DE CULTURA FÍSICA,
+MULTICANCHAS.
+EDUCACIÓN LICEOS, ACADEMIAS, INSTITUTOS, COLEGIOS, ESCUELAS
+BÁSICAS, JARDINES, INFANTILES, PARVULARIOS,
+ESCUELAS ESPECIALES.
+ESPARCIMIENTO CLUBES SOCIALES.
+SALUD CLÍNICAS, POSTAS, CONSULTORIOS, HOGAR DE
+ANCIANOS, CASAS DE REPOSO.
+SEGURIDAD COMISARÍAS, TENENCIAS, RETENES, CUARTEL DE
+BOMBEROS.
+SERVICIOS SERVICIOS PROFESIONALES: DE UTILIDAD PÚBLICA,
+OFICINAS, PROFESIONALES, SERVICIOS ARTESANALES:
+PANADERÍAS, PELUQUERÍA, TALLERES DE MODAS,
+JOYERÍA, COMPUTACIÓN Y ARTÍCULOS ELECTRÓNICOS.
+SOCIAL SEDE SOCIAL, JUNTAS DE VECINOS, CENTROS DE
+MADRES, CENTROS ABIERTOS.
+USOS PROHIBIDOS:
+. EQUIPAMIENTOS:
+. Comercio: Mall, grandes tiendas, supermercados, tabernas, bares, cabaret, discoteques, pubs, peñas, estaciones de servicio automotor, depósito y venta de gas y materiales de construcción.
+. SALUD: HOSPITALES.
+. ACTIVIDADES PRODUCTIVAS:
+. Industrial de todo tipo, talleres y almacenamiento.
+. Talleres molestos calificados por Minsal.
+. Plantas de revisión técnica
+. Talleres mecánicos, bodegas de mercaderías y aparcaderos de vehículos motorizados.
+. INFRAESTRUCTURA
+. Infraestructura de transporte: Terminales de buses, rodoviarios y paraderos de taxis en cualquiera de sus modalidades.
+CUADRO DE NORMAS URBANÍSTICAS:
+.
+LOTEOS Y SUBDIVISIONES:
+Superficie Subdivisión Predial mínima (M2) 300
+DISPOSICIONES COMPLEMENTARIAS:
+-- Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26° de esta misma Ordenanza (AR-2).
+-- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26° de esta misma Ordenanza (AR-3).
+. ZM-7 - ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
+USOS PERMITIDOS:
+-- RESIDENCIAL
+VIVIENDA UNIFAMILIAR, MULTIFAMILIAR
+HOSPEDAJE RESIDENCIA ESTUDIANTES Y ADULTO MAYOR
+-- ÁREAS VERDES
+-- ESPACIO PÚBLICO
+-- EQUIPAMIENTO:
+CLASES:
+CIENTÍFICO ESTABLECIMIENTOS DE INVESTIGACIÓN,
+DIVULGACIÓN Y FORMACIÓN CIENTÍFICA.
+COMERCIO CENTROS COMERCIALES, LOCALES COMERCIALES,
+HOSTERÍAS, RESIDENCIALES, HOSPEDERÍAS,
+RESTAURANTES, FUENTES DE SODA.
+CULTO Y CULTURA TEMPLOS, PARROQUIAS, CAPILLAS, BIBLIOTECAS,
+AUDITORIOS, CASA DE LA CULTURA.
+DEPORTES GIMNASIOS, CENTROS DE CULTURA FÍSICA.
+EDUCACIÓN LICEOS, ACADEMIAS, INSTITUTOS, COLEGIOS,
+ESCUELAS BÁSICAS, JARDINES, INFANTILES,
+PARVULARIOS, ESCUELAS ESPECIALES.
+ESPARCIMIENTO CLUBES SOCIALES.
+SALUD CLÍNICAS, CONSULTORIOS, HOGAR DE ANCIANOS,
+CASAS DE REPOSO.
+SEGURIDAD COMISARÍAS, TENENCIAS, RETENES, CUARTEL DE
+BOMBEROS.
+SERVICIOS SERVICIOS PROFESIONALES: DE UTILIDAD PÚBLICA,
+OFICINAS PROFESIONALES, SERVICIOS ARTESANALES:
+PANADERÍAS, PELUQUERÍA, TALLERES DE MODAS,
+JOYERÍA, COMPUTACIÓN Y ARTÍCULOS ELECTRÓNICOS.
+SOCIAL SEDE SOCIAL, JUNTAS DE VECINOS, CENTROS DE
+MADRES, CENTROS ABIERTOS.
+USOS PROHIBIDOS:
+. EQUIPAMIENTOS:
+. Comercio: Mall, grandes tiendas, supermercados, tabernas, bares, cabaret, discoteques, pubs, peñas, estaciones de servicio automotor, depósito y venta de gas y materiales de construcción.
+. Salud: Hospitales.
+. ACTIVIDADES PRODUCTIVAS:
+. Industrial de todo tipo, talleres y almacenamiento.
+. Talleres molestos calificados por Minsal.
+. Plantas de revisión técnica
+. Talleres mecánicos, bodegas de mercaderías y aparcaderos de vehículos motorizados
+. INFRAESTRUCTURA
+. Infraestructura de transporte: terminales de buses, rodoviarios y paraderos de taxis en cualquiera de sus modalidades.
+CUADRO DE NORMAS URBANÍSTICAS:
+.
+LOTEOS Y SUBDIVISIONES:
+Superficie Subdivisión Predial mínima (M2) 300
+DISPOSICIONES COMPLEMENTARIAS:
+-- Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26° de esta misma Ordenanza (AR-2).
+-- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26° de esta misma Ordenanza (AR-3).
 ZR-6 - ZONA RESIDENCIAL, DENSIDAD BAJA
 Usos permitidos:
 v RESIDENCIAL,
