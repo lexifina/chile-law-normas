@@ -1,0 +1,8 @@
+Artículo primero: Modifíquese la resolución administrativa exenta N° 3.113, de 18 de noviembre de 2014, de esta Subsecretaría, en los siguientes términos:
+a) Modifíquese el artículo 2° en los siguientes términos:
+i. Sustitúyase en el punto 3), lo siguiente: "El (la) jefe(a) de las Áreas Operativas y Administración o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
+ii. Sustitúyase en el punto 4), lo siguiente: "El (la) encargado(a) de Innovación o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
+iii. Sustitúyase en el punto 6), lo siguiente: "El (la) encargado(a) del Departamento de Tecnología, Información y Comunicación o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
+iv. Agréguese el punto 10), que dice: "El (la) jefe(a) de Política Comercial e Industrial o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
+v. Agréguese el punto 11), que dice: "El (la) jefe(a) de Iniciativa Científica Milenio o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
+vi. Agréguese el punto 12), que dice: "El (la) jefe(a) de Economía Digital o la persona a quien éste(a) designe para tales efectos, quien lo(a) representará en todas las facultades y responsabilidades asumidas en dicho Comité.
