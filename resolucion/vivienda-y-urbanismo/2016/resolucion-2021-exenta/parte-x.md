@@ -1,0 +1,3 @@
+1.- Modifícase el Resuelvo N° 2 de la resolución exenta N° 2.577, de 29 de octubre de 2013 , de esta Secretaría Ministerial de Vivienda y Urbanismo, en el sentido de reemplazar en la tabla inserta, las filas correspondientes al Proyecto Habitacional "Manzana B-1", código grupo Rukan N° 99483, de la comuna de Maipú, por la siguiente:
+2.- Modifícase, en lo pertinente, la nómina de postulantes mencionada en el Resuelvo 3, de la resolución exenta N° 2.577, la que se entenderá formar parte integrante de la presente resolución, cuya nómina se adjunta.
+3.- Establécese que la resolución exenta N° 2.577, de 29 de octubre de 2013, de esta Secretaría Ministerial, y sus modificaciones posteriores, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
