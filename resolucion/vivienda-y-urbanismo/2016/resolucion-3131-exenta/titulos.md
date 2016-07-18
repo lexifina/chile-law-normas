@@ -1,0 +1,1 @@
+Artículo Único.- Apruébense las siguientes disposiciones que regulan el procedimiento para la prestación de los Servicios de Asistencia Técnica, Jurídica y Social y la Fiscalización Técnica de Obras al Programa de Habitabilidad Rural, regulado por el DS N° 10 (V. y U.), de 2015:
