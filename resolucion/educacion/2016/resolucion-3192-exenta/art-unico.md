@@ -1,0 +1,1 @@
+Artículo único: Elimínase del Libro de Registro de Institutos Profesionales en que se encuentra inscrito el Instituto Profesional Marítimo Cicerón (en formación), con el Nº 138 de fecha 30 de septiembre de 2011, organizado por la Sociedad Instituto Profesional Marítimo Cicerón S.A. o IPM Cicerón S.A., ubicado en calle General Vidaurre Nº 95, de la ciudad de Valparaíso.
