@@ -1,6 +1,6 @@
 # Resolución 2382 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS N° 105 (V. Y U.), DE 2014, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA PERSONAS QUE FORMEN PARTE DEL REGISTRO DE FAMILIAS DEL PROGRAMA CAMPAMENTOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, DE LAS REGIONES QUE INDICA, EN EL MES DE MAYO DE 2016
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1089689&idVersion=2016-05-10>
-- Date: 2016-05-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de mayo de 2016 (2016-05-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1089689&idVersion=2016-07-18>
+- Date: 2016-07-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de julio de 2016 (2016-07-18))
 - Text layer: html
 - Units: full text (no article headings found)
