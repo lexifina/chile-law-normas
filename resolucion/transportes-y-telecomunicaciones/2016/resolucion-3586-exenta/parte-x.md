@@ -1,0 +1,6 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 13 de julio de 2016 hasta el 14 de noviembre de 2016, por la calzada norte de la calle Camino a Rinconada, entre las calles Las Naciones y Pangal, de la comuna de Maipú.
+Podrán circular excepcionalmente en el tramo señalado los vehículos de emergencia, los destinados a cumplir funciones en obras relacionadas con el proyecto mencionado y aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento.
+2.- Las señaladas pistas y calzadas se deberán señalizar y demarcar, según sentido de tránsito, de conformidad con el Manual de Señalización de Tránsito.
+3.- Dese cumplimiento a las medidas de seguridad y otras condicionantes establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+5.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
