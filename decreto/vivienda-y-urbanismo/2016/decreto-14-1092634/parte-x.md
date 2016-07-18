@@ -1,0 +1,4 @@
+1.- Nómbrase a don Manuel Enrique León Saa, Run Nº 14.431.742-4, en forma transitoria y provisional, en el cargo de Director del Servicio Vivienda y Urbanización de la Subsecretaría de Vivienda y Urbanismo grado 3º Escala Única de Sueldos, correspondiente a la Alta Dirección Pública, 1º Nivel de la Planta de Directivos de dicho Servicio, con jornada de 44 horas semanales, a contar del 25 de mayo de 2016 y hasta 24 de noviembre de 2016 o hasta que se resuelva el nombramiento del titular del citado Servicio.
+2.- Por razones de buen servicio la persona indicada deberá asumir sus funciones en la fecha antes indicada.
+3.- La persona antes señalada no deberá rendir caución.
+4.- Impútese el gasto que corresponda al Subtítulo 21-01-001, del presupuesto del servicio de la Subsecretaría de Vivienda y Urbanismo, del año presupuestario vigente.
