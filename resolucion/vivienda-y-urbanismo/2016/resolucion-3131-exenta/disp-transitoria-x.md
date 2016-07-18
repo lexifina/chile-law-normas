@@ -1,0 +1,2 @@
+Artículo Transitorio
+Las Entidades Patrocinantes en el marco del DS N° 49 (V. y U.), de 2011 o los Prestadores de Servicios de Asistencia Técnica, en el marco del DS N° 255 (V. y U.), de 2006, o del Reglamento que lo suceda, que a la fecha de la publicación del decreto DS N° 10 (V. y U.), de 2015, tengan Convenio Marco Regional vigente, podrán actuar como Entidades de Gestión Rural, siempre que suscriban, para tal efecto, un Addéndum al Convenio referido con la SEREMI MINVU respectiva.
