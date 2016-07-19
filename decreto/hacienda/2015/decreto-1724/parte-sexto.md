@@ -1,0 +1,1 @@
+Artículo sexto: Las instituciones que se integren a la mesa intersectorial sobre Prevención y Combate al Lavado de Activos y al Financiamiento del Terrorismo y sus funcionarios, colaborarán dentro del ámbito de sus respectivas competencias y atribuciones, para el cumplimiento de los objetivos previstos en el presente decreto.
