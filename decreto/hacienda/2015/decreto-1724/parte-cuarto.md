@@ -1,0 +1,2 @@
+Artículo cuarto: Existirá una instancia ejecutiva a cargo de la Unidad de Análisis Financiero, que llevará a cabo las funciones de facilitación y coordinación de labores para el adecuado cumplimiento de la función asesora de la mesa intersectorial, y proveerá a ésta de informes periódicos sobre el nivel de avances en el cumplimiento de las medidas comprometidas por las instituciones integrantes.
+Los requerimientos materiales para el funcionamiento de esta mesa intersectorial serán puestos a disposición por la Unidad de Análisis Financiero.
