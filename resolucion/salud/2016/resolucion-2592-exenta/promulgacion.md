@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en la página web del Instituto de Salud Pública de Chile.- Helen Rosenbluth López, Jefa Subdepartamento Registro y Autorizaciones Sanitarias, Departamento Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
