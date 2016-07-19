@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Carmen Castillo Taucher, Ministra de Salud.
+Transcribo para su conocimiento decreto afecto Nº 27, de 14-07-2016.- Saluda atentamente a Ud., Tito Pizarro Quevedo, Subsecretario de Salud Pública (S).
