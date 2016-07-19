@@ -1,0 +1,3 @@
+1.- Autorízase el funcionamiento del Terminal no Urbano, de propiedad de Inversiones Colina S.A., RUT Nº 96.520.470-9, representada por Jacob Nasif Sedan Améstica, ubicado en Av. La Paz 302-350, comuna de Independencia.
+2.- El propietario antes individualizado deberá dar cumplimiento a lo establecido en el decreto alcaldicio exento Nº 2.285, de 2014, citado en el Visto, que aprueba "Ordenanza Municipal sobre Terminales de Locomoción no Urbanos como indica", de la comuna de Independencia.
+3.- Manténgase el presente documento en lugar visible en el terminal, para cuando sea requerido por las autoridades competentes.
