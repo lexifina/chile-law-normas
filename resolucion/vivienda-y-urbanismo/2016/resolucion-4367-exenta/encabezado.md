@@ -1,0 +1,14 @@
+LLAMA A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE FAMILIAS CON VIVIENDAS EMPLAZADAS EN SUELOS SALINOS, DE LAS REGIONES DE ARICA Y PARINACOTA Y DE LA REGIÓN DE TARAPACÁ
+Santiago, 13 de julio de 2016.- Hoy se resolvió lo que sigue:
+Núm. 4.367 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) La resolución exenta N° 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 255 (V. y U.), de 2006;
+c) El ordinario N° 851, de fecha 17 de marzo de 2016, del Director del Serviu de la Región de Arica y Parinacota, mediante el cual solicita un llamado especial a través del Programa de Protección del Patrimonio Familiar, para atender a familias con viviendas emplazadas en suelo salino, afectadas por socavones;
+d) El ordinario N° 660, de fecha 22 de marzo de 2016, de la Directora (P. y T.) del Serviu de la Región Tarapacá, mediante el cual solicita autorización para efectuar un llamado regional, a través del Programa de Protección del Patrimonio Familiar, para atender a familias con viviendas emplazadas en suelo salino, afectadas por socavones;
+e) El ordinario N° 715, de fecha 29 de marzo de 2016, de la Directora (P. y T.) del Serviu de la Región Tarapacá, mediante el cual solicita rectificar el monto de recursos destinados al llamado bi-regional de socavones, y
+Considerando:
+a) Que existen familias en las regiones de Arica y Parinacota y de Tarapacá, cuyas viviendas se emplazan en suelos salinos, los cuales al entrar en contacto con el agua pierden su condición mecánica de soporte, produciendo desestabilizaciones de terrenos y asentamientos de las viviendas;
+b) Que producto del sismo de gran magnitud ocurrido el año 2014 en las regiones de Arica y Parinacota y de Tarapacá, la situación descrita precedentemente se acrecentó producto de las filtraciones de las redes sanitarias dañadas, lo que ha generado situaciones de riesgo para las familias que habitan esas viviendas, por lo cual se requiere generar con urgencia medidas que permitan mitigar el riesgo y mejorar la calidad de vida de las familias afectadas;
+c) Que el carácter de urgencia que requieren estas intervenciones impide que algunas de las familias, para quienes se realiza el llamado, cumplan con la totalidad de los requisitos a que se refiere el DS N° 255 (V. y U.), de 2006, dicto la siguiente:
+Resolución:
