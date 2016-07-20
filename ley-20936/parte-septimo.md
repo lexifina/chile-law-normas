@@ -1,0 +1,1 @@
+Artículo séptimo.- Para los efectos laborales y previsionales, el Coordinador es el continuador legal de las personas jurídicas o entidades que sirven de soporte al CDEC SIC y del CDEC SING. En especial se aplicará lo dispuesto en el artículo 4° del Código del Trabajo.
