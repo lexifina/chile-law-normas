@@ -1,0 +1,1 @@
+Artículo tercero.- El presupuesto del Coordinador para el año 2018, será financiado de acuerdo a lo dispuesto en el artículo 212º-13. Para tal efecto, el cargo único por servicio público que se establece en dicho artículo, deberá ser incorporado en las boletas o facturas emitidas a partir del mes de septiembre de 2017.

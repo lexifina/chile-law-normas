@@ -1,0 +1,1 @@
+Artículo decimoséptimo.- Para efectos de dar inicio al primer proceso de calificación de instalaciones de transmisión y al primer proceso de cálculo de la tasa de descuento a que hacen referencia los artículos 100° y 119°, respectivamente, el plazo señalado en dichos artículos para iniciar los respectivos procesos deberá contabilizarse a partir de 1° de enero de 2018.

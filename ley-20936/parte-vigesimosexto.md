@@ -1,0 +1,1 @@
+Artículo vigesimosexto.- Lo dispuesto en los incisos tercero y siguientes del artículo 158° de la ley General de Servicios Eléctricos regirá para todos los contratos vigentes a partir de la publicación de la presente ley.
