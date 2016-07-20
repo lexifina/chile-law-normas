@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de mayo de 2016, la renuncia voluntaria presentada por doña Stefanía Alejandra Carvajal Tabilo, RUT: 16.467.298-0, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Antofagasta, funcionaria de planta, grado 5 de la EUS.
