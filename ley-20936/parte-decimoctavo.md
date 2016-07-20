@@ -1,0 +1,1 @@
+Artículo decimoctavo.- Los servicios complementarios que se estén prestando a la fecha de publicación de la presente ley, se seguirán prestando y remunerando en conformidad a las normas que la presente ley deroga, hasta el 31 de diciembre de 2019.
