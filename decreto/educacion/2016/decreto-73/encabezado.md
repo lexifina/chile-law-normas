@@ -1,0 +1,9 @@
+MODIFICA DECRETO Nº 40, DE 2015, DEL MINISTERIO DE EDUCACIÓN, QUE ESTABLECE FORMA Y CONDICIONES DE ASIGNACIÓN DE LOS RECURSOS BASAL POR DESEMPEÑO UNIVERSIDADES ART. 1° DFL (ED.) Nº 4 DE 1981
+Núm. 73.- Santiago, 10 de marzo de 2016.
+Considerando:
+Que, la Ley Nº 20.882, de Presupuestos del Sector Público para el año 2016, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 218 y Subtítulo 33, Ítem 03, Asignación 409, consigna recursos Basal por Desempeño Universidades Art. 1° DFL. (Ed). Nº 4 de 1981.
+Que, la glosa 11 del Programa 30, antes mencionado, señala que estos recursos se asignarán a las universidades privadas incluidas en el artículo 1° del decreto con fuerza de ley (Ed.) N° 4, de 1981, y a lo menos el 75% de ellos se asignarán a las instituciones cuya casa central esté localizada fuera de la Región Metropolitana de Santiago, en los términos establecidos en el decreto Nº 40, de 2015, del Ministerio de Educación y sus modificaciones.
+Que, en virtud de lo anterior, y con la finalidad de ejecutar la asignación presupuestaria "Basal por Desempeño Universidades Art. 1º DFL. (Ed.) Nº 4 de 1981", es necesario modificar la normativa que la regula, con el objeto de adecuarla a nuevas necesidades, recoger cambios legales y, de esa manera, contribuir al desarrollo de la educación superior chilena, y;
+Visto:
+Lo dispuesto en el artículo 32 Nº 6 y en el artículo 35 de la Constitución Política de la República de Chile; en la Ley Nº 20.882, de Presupuestos del Sector Público para el año 2016, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 218 y Subtítulo 33, Ítem 03, Asignación 409; en el decreto Nº 40, de 2015, del Ministerio de Educación; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón,
+Decreto:
