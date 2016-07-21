@@ -1,0 +1,1 @@
+Artículo segundo: Doña Bernardita Escobar Andrae reemplazará a don Carlos Álvarez Voullieme, y será la Presidente de dicho Comité, de acuerdo a lo dispuesto en el citado 2º.- A, letra a) de la citada resolución Nº 381, de 2012, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
