@@ -1,0 +1,1 @@
+1º Promúlgase la actualización del Plan Regulador Comunal de Chillán, aprobado por el decreto alcaldicio Nº 1.039, del 02.02.2016, que sanciona el acuerdo que aprueba la modificación al plan regulador comunal de Chillán, integrado por la Memoria Explicativa, Informe Ambiental, Estudio de Factibilidad Sanitaria, Ordenanza Local y Plano PRCCH-1 a escala 1:10.000.
