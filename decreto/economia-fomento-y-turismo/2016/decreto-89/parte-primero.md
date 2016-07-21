@@ -1,0 +1,1 @@
+Artículo primero: Desígnese, a contar del 1 de julio de 2016, a doña Bernardita Escobar Andrae, cédula nacional de identidad Nº 8.542.244-8, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
