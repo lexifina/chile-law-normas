@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Edwin Patricio Bustos Streeter, cédula de identidad Nº 5.906.296-4, al cargo de Director Nacional del Servicio Médico Legal, en forma transitoria y provisional, a contar del 1 de junio de 2016.
