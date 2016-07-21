@@ -1,0 +1,1 @@
+Artículo tercero: Déjese constancia que, por razones impostergables de buen servicio, la señora Escobar Andrae asumirá sus funciones sin esperar la total tramitación del presente decreto, a contar de la fecha antes anotada.
