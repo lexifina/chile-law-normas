@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Marcelo Díaz Díaz, Ministro Secretario General de Gobierno.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Flores Ferrando, Jefe División Administración y Finanzas (S).
