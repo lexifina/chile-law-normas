@@ -1,0 +1,3 @@
+1.- Desígnase, a contar desde la fecha del presente decreto, a doña María del Pilar Fernández Vial, Carnet de Identidad N° 15.639.833-0, como representante del Ministerio de Hacienda, en la Comisión a que se refiere el artículo 4° del decreto ley N° 3.059, de 1979, y artículo 21 del decreto N° 237, de 2000, del Ministerio de Transportes y Telecomunicaciones.
+2.- Por razones de buen servicio, la designación que se efectúa mediante el presente decreto, regirán a contar desde la fecha del mismo, sin esperar su total tramitación.
+3.- Déjase sin efecto el decreto N° 1.094, del Ministerio de Hacienda, de 4 de agosto de 2015.
