@@ -1,0 +1,6 @@
+# Resolución 2113 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: LLAMADO ESPECIAL REGIONAL 2016 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO I Y II, MEJORAMIENTO DE LA VIVIENDA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA CITÉS Y VIVIENDAS ANTIGUAS CON CARACTERÍSTICAS DE CITÉS DE LAS COMUNAS DE ESTACIÓN CENTRAL, QUINTA NORMAL, INDEPENDENCIA, RECOLETA, SANTIAGO, ÑUÑOA, PROVIDENCIA, SAN JOAQUÍN, SAN MIGUEL, PEDRO AGUIRRE CERDA Y RENCA, Y FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y CRITERIOS DE FOCALIZACIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092846&idVersion=2016-07-22>
+- Date: 2016-07-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de julio de 2016 (2016-07-22); publicada en el Diario Oficial el 22 de julio de 2016, promulgada el 15 de julio de 2016)
+- Text layer: html
+- Units: full text (no article headings found)
