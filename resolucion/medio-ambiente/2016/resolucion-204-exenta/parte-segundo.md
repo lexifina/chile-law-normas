@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Los requisitos contenidos en el documento señalado en el punto resolutivo primero son aplicables a todas las personas jurídicas que postulen a la autorización como Entidad Técnica de Fiscalización Ambiental de la Superintendencia y a aquellas ETFA autorizadas de manera provisoria que soliciten su traspaso al régimen normal.
