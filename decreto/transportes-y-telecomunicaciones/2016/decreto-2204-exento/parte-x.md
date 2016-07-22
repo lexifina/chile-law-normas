@@ -1,0 +1,6 @@
+1° Establézcase a contar de la fecha del presente decreto, el siguiente orden de subrogación del cargo de Secretario/a Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo, en caso de ausencia o impedimento del titular para desempeñar su cargo:
+a) Primer Subrogante: Secretario/a Regional Ministerial de Desarrollo Social de la Región de Aysén del General Carlos Ibáñez del Campo.
+b) Segundo Subrogante: Secretario/a Regional Ministerial de Gobierno de la Región de Aysén del General Carlos Ibáñez del Campo.
+c) Tercer Subrogante: Secretario/a Regional Ministerial de Vivienda y Urbanismo de la Región de Aysén del General Carlos Ibáñez del Campo.
+2° Déjase sin efecto a contar de la fecha del presente acto administrativo, el decreto exento N° 2.455, de 10 de julio de 2014, del Ministerio de Transportes y Telecomunicaciones, citado en el Visto.
+3° Por razones impostergables de buen servicio, los funcionarios que ocupan los cargos señalados anteriormente, según el orden de prelación establecido, asumirán de inmediato sus funciones, en caso de producirse algún impedimento para la Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región.
