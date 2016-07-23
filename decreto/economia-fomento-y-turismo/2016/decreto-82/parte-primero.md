@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 1 de julio de 2016, a don Carlos Eduardo Álvarez Voullieme, cédula nacional de identidad N° 8.970.274-7, en el cargo de Director Nacional de la Agencia de Promoción de la Inversión Extranjera.
