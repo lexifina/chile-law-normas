@@ -1,0 +1,1 @@
+Cuarto: Impútese el gasto que demande el presente decreto a la partida 27, capítulo 02, programa 01, subtítulo 21, ítem 01, del presupuesto vigente del Servicio Nacional de la Mujer y la Equidad de Género, para el año 2016.
