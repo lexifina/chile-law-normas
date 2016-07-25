@@ -1,0 +1,2 @@
+Por resolución D.G.T.M. y M.M. Ord. N° 8330/04/3 Vrs., de fecha 29 de junio de 2016, amplía prórroga de plazo para cumplir con exigencia de acumulador de aire fabricado en acero inoxidable, en equipo de buceo semiautónomo liviano, para trabajos de buceo extractivo realizado por buzos mariscadores básicos.
+Los textos íntegros de estas resoluciones están publicados en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
