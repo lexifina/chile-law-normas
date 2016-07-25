@@ -1,0 +1,1 @@
+Tercero: Déjase establecido que por razones de buen servicio doña Laura Echeverría Correa asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el artículo 16 del DFL N° 29, del año 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834.
