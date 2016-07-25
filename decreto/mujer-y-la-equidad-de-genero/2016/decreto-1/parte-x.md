@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 3 de junio de 2016, como Subsecretaria de la Mujer y la Equidad de Género, a doña Bernarda Teresa Pérez Carillo, cédula nacional de identidad N° 10.905.038-5, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
