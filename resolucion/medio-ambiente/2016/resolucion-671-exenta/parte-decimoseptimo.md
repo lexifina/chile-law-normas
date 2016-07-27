@@ -1,0 +1,1 @@
+Artículo decimoséptimo. Remisión de los reportes técnicos. El organismo responsable de la campaña de monitoreo deberá remitir el reporte técnico dentro de los veinte días hábiles siguientes a la entrega de los resultados de los análisis, en la forma y modo establecido por la Superintendencia del Medio Ambiente.
