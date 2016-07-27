@@ -1,0 +1,2 @@
+Artículo decimoctavo. Metodología de cálculo de la concentración media por área de vigilancia. La concentración media de un parámetro en un área de vigilancia, para cada campaña de monitoreo, corresponde a la integración de los resultados obtenidos en las diferentes profundidades del Lago Villarrica, según el porcentaje del volumen de agua del punto donde se obtiene la muestra, de acuerdo a lo indicado en las tablas 10 y 11.
+.

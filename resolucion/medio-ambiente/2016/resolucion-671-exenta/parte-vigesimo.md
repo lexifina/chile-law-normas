@@ -1,0 +1,3 @@
+Artículo vigésimo. Evaluación de cumplimiento. La evaluación de las normas de calidad de las aguas continentales superficiales del Lago Villarrica será realizada por la Superintendencia del Medio Ambiente, considerando los reportes remitidos por los organismos responsables de las campañas de monitoreo.
+Mientras no se complete el periodo de evaluación establecido en la norma secundaria de calidad ambiental o cuando en un periodo no se cuente con los resultados de alguna campaña de monitoreo, la Superintendencia del Medio Ambiente realizará una evaluación referencial.
+En ningún caso, la Superintendencia podrá sustituir datos no existentes o que no pudiesen ser validados.
