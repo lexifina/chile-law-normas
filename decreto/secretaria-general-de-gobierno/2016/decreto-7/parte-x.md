@@ -1,0 +1,2 @@
+1.- Desígnese en calidad de suplente, a don Javier Antonio Mancilla Lorca, RUT: 16.143.266-0, a contar del día 5 de mayo de 2016 al día 9 de junio de 2016, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Valparaíso, en la planta Directivos del Ministerio Secretaría General de Gobierno, grado 4 de la E.U.S.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
