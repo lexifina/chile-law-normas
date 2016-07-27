@@ -1,0 +1,3 @@
+Artículo decimocuarto. Frecuencia de las campañas de monitoreo. El programa de medición y control de la calidad ambiental de las aguas continentales superficiales del Lago Villarrica considera dos campañas de monitoreo al año, una en primavera y otra en verano.
+La campaña de medición de primavera se ejecutará entre los meses de octubre a diciembre, mientras que la campaña de verano se ejecutará entre los meses de febrero a marzo.
+Se exceptúan de lo anterior los parámetros Diplodon chilensis, con un monitoreo anual que se realizará preferentemente entre los meses de marzo a abril, y macrófitas acuáticas, con un monitoreo anual que se realizará preferentemente entre los meses de octubre a enero.

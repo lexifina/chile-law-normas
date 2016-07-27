@@ -1,0 +1,1 @@
+Artículo decimoquinto. Aviso previo. El organismo responsable de la campaña de monitoreo deberá informar a la Superintendencia del Medio Ambiente, con quince días de anticipación, la fecha de realización de la campaña de monitoreo.
