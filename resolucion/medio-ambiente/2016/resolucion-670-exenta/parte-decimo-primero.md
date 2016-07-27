@@ -1,0 +1,1 @@
+Artículo décimo primero. Plazo y frecuencia de entrega de la información requerida. La información requerida deberá ser remitida, directamente a la Superintendencia del Medio Ambiente, dentro del plazo y frecuencia establecidos en la resolución que establece el programa de medición y control de la calidad ambiental del agua respectivo.
