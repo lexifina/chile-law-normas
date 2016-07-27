@@ -1,0 +1,9 @@
+Artículo decimonoveno. Criterios de validación de datos. Para los efectos de la evaluación de la norma por parte de la Superintendencia del Medio Ambiente, se utilizarán los siguientes criterios para analizar y validar los datos reportados por el organismo responsable de la campaña de monitoreo:
+a) Si el resultado de un parámetro es menor al límite de detección (LD), los datos serán validados en base a lo siguiente:
+- Si el LD amp;ge; al 80% del límite normativo, se considerará que el resultado corresponde a un valor no válido para efectos de la evaluación de cumplimiento.
+- Si LD &lt; al 80% del límite normativo, se considerará que el valor es válido para efectos de la evaluación de cumplimiento y que el resultado es igual al LD.
+b) Para los parámetros que corresponden a la suma de sus fracciones orgánicas, inorgánicas o disueltas, los datos serán validados en base a lo siguiente:
+- Los análisis de todas las fracciones deben ser realizados por un mismo laboratorio de ensayo.
+- El dato será válido si y solo si la suma de las fracciones es menor o igual al valor del resultado del parámetro total.
+c) Solo se considerarán válidos los datos obtenidos en campañas de monitoreo realizadas conforme a la frecuencia anual y profundidades de medición establecidas en el presente programa de medición y control de la calidad ambiental de las aguas continentales superficiales del Lago Villarrica. Se exceptúan de lo anterior, aquellos casos donde las muestras o campañas que han sido calificadas fundadamente como no representativas por la Dirección General de Aguas, en los términos establecidos en el artículo 8 del decreto supremo N° 19, de 2013, del Ministerio del Medio Ambiente.
+d) Para el parámetro Saturación de Oxígeno del área pelagial en el fondo, solo serán válidos los datos que correspondan a mediciones puntuales realizadas en el fondo del lago, esto es, en el rango de profundidad superior a 85 metros.
