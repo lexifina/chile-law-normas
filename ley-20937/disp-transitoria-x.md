@@ -1,0 +1,1 @@
+Artículo transitorio.- El Director del Servicio Electoral deberá, dentro de los tres días siguientes a la fecha de publicación de esta ley, dictar las resoluciones necesarias para adecuar los límites de aporte personal que los candidatos a concejal pueden efectuar en sus propias campañas, de conformidad a lo establecido en la presente ley.".
