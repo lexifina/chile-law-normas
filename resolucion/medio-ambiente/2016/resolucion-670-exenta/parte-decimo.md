@@ -1,0 +1,1 @@
+Artículo décimo. Anexos. En la sección final del reporte técnico se deberá incluir, a lo menos, los medios de verificación que permitan realizar una trazabilidad de los resultados obtenidos, tales como informes de ensayo y copia de la cadena de custodia de cada muestra.
