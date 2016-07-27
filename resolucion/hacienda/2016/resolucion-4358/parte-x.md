@@ -1,0 +1,1 @@
+1. Autorízase, a partir del 1 de agosto del año 2016, como una forma de presentación adicional de operaciones aduaneras mediante Declaraciones de Ingreso, la transmisión electrónica de las mismas en formato XML.
