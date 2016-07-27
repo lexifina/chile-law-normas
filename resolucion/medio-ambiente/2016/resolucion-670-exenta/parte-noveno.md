@@ -1,0 +1,1 @@
+Artículo noveno. Resultados. Los resultados de la campaña de monitoreo se presentarán en tablas con los valores de las mediciones de los parámetros consideradas en los monitoreos. En caso que la campaña de monitoreo no hubiese podido ser realizada por motivos de fuerza mayor u otra causa, se dejará constancia en el reporte junto a los antecedentes que lo respalden.
