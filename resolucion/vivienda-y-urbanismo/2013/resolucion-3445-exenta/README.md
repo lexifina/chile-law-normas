@@ -1,6 +1,6 @@
 # Resolución 3445 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL PRIMER LLAMADO NACIONAL 2013, CORRESPONDIENTE AL DECRETO N° 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO Y MODIFICA RESOLUCIÓN N° 716 EXENTA, DE 2013, EN EL SENTIDO QUE INDICA Y DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1051306&idVersion=2016-05-20>
-- Date: 2016-05-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de mayo de 2016 (2016-05-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1051306&idVersion=2016-07-29>
+- Date: 2016-07-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de julio de 2016 (2016-07-29))
 - Text layer: html
 - Units: full text (no article headings found)
