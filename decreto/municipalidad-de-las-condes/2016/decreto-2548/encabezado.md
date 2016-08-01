@@ -1,0 +1,5 @@
+OTORGA PLAZO DE 30 DÍAS PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE A PROPIETARIO QUE INDICA
+Secc. 1ª Núm. 2.548.- Las Condes, 28 de junio de 2016.
+Vistos y teniendo presente:
+El Ingreso Insp. N° 2332/15/2015; el ingreso Solnet N° 29143/2015; las visitas efectuadas por Profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en Avda. Cristóbal Colón N° 8910, con Rol de Avalúo 1428-23; de propiedad del Sr. Cristóbal Andrés Valenzuela Aedo, RUT 13.669.148-1, con domicilio en Avda. El Cerro N° 0238, comuna de Providencia; las fotografías del predio en que constan el estado del predio; el certificado de avalúo, el Inf. Dom. N° 50 de fecha 24.03.2016 de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones y en uso de las facultades que me confieren los Arts. 56 y 63 del DFL N° 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
