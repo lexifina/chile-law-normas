@@ -1,0 +1,10 @@
+APRUEBA BASES Y ANEXOS QUE REGIRÁN EL PROCESO DE POSTULACIÓN AÑO 2016, PARA PASANTÍAS DE PERFECCIONAMIENTO EN COMPETENCIAS TÉCNICAS EN EL EXTRANJERO PARA FORMADORES DE TÉCNICOS DE EDUCACIÓN MEDIA TÉCNICO-PROFESIONAL Y FORMULARIOS RELACIONADOS, DEL PROGRAMA TÉCNICOS PARA CHILE
+Núm. 3.558 exenta.- Santiago, 27 de julio de 2016.
+Considerando:
+1. Que la Ley N° 20.882, de Presupuestos del Sector Público para el año 2016, en la Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 204, Glosa 07, consigna recursos para financiar pasantías para Técnicos de Nivel Superior, los que se ejecutarán conforme al decreto N° 664, de 2008, del Ministerio de Educación , y sus modificaciones.
+2. Que la mencionada glosa presupuestaria dispone que se asignarán beneficios a los profesionales que cuenten con licenciatura o hayan cursado carreras de más de ocho semestres, que se desempeñen como formadores de técnicos en el ámbito de nivel técnico superior y educación media técnico-profesional, por un período de al menos un año previo a la postulación al beneficio, y que se obliguen a mantener dicha calidad por un plazo mínimo de un año luego de haber hecho uso del mismo.
+3. Que el referido decreto N° 664, en su artículo 4º, establece entre los tipos de estudios que se financiarían con los recursos que contempla Becas Chile, las denominadas Pasantías de Perfeccionamiento para Técnicos de Nivel Superior, y regula la forma en que este beneficio se otorgaría, entre cuyos requisitos se prescribe un proceso concursal.
+4. Que, en razón de lo anterior, es necesario proceder a dictar el acto administrativo que apruebe las Bases del Concurso de becas para Pasantía de Perfeccionamiento en Competencias Técnicas en el Extranjero, para Formadores de Técnicos de Educación Media Técnico-Profesional.
+Visto:
+Lo dispuesto en la ley N° 18.956, que reestructura el Ministerio de Educación; en la ley N° 20.882, de Presupuestos del Sector Público para el año 2016; en el decreto supremo N° 664, de 2008, del Ministerio de Educación, y sus modificaciones, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Resuelvo:
