@@ -1,0 +1,1 @@
+Artículo sexto: Infórmese a los profesionales de la educación, que se encuentren a diez o menos años de cumplir la edad legal para jubilar, el derecho que les asiste para optar por no regirse por las normas del título III del decreto con fuerza de ley N° 1, de 1996, del Ministerio de Educación, según lo establecido en el artículo quinto transitorio, de la ley N° 20.903.
