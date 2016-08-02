@@ -1,0 +1,1 @@
+Artículo quinto: Comuníquese individualmente, el tramo asignado y el correspondiente bienio, mediante la página web www.politicanacionaldocente.cl, al día siguiente hábil de su publicación en el Diario Oficial.
