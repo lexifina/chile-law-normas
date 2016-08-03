@@ -1,0 +1,5 @@
+I. Modifícase, el Compendio de Normas Aduaneras, establecido por la resolución Nº 1.300/2006 , como se indica:
+a. Agrégase, en el Apéndice I, Capítulo 3, numeral 4.12 como último párrafo lo siguiente:
+Para aquellos productos correspondientes a exportaciones de litio, sea como concentrados, derivados o compuestos, clasificadas en las partidas arancelarias: 25309000 (cuando la mercancía declarada sea "Solución de Cloruro de Litio o "Salmuera de Litio"), 28252000, 28273930, 28369100, y que deben contar con las respectivas autorizaciones o VºBº otorgados por la CCHEN, se deberá consignar en el recuadro de "Observaciones Generales" del DUS(AT) o primer mensaje y DUS(LEG) o segundo mensaje, el número de carta de solicitud de autorización y el número de Orden de Compra/Contrato/Solicitud de Venta que figure en dicha autorización o VºB otorgados por la CCHEN.
+II. La presente resolución entrará en vigencia a partir de su fecha de publicación en el Diario Oficial.
+III. Como consecuencia de lo anterior, sustitúyase la hoja Nº CAP III-122 del Apéndice I del Capítulo III del Compendio de Normas, por la que se adjunta a la presente resolución.
