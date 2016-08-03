@@ -1,0 +1,2 @@
+Anótese y comuníquese la presente resolución a los organismos involucrados, mediante la entrega de un ejemplar o el envío de éste por correo electrónico institucional y cúmplase con lo dispuesto. Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de la Dirección General para su registro y archivo.
+Anótese, comuníquese y archívese.- Esteban Guarda Barros, Director General de Movilización Nacional.- Carlos A. Bravo Auladell, Coronel de Carabineros, Jefe Depto. Control de Armas y Explosivos.
