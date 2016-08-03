@@ -1,0 +1,1 @@
+Artículo tercero: La entrada en vigencia de este Reglamento no afectará a los representantes electos titulares y suplentes de los afiliados del Consejo actual, quienes mantendrán sus cargos hasta el término de su período.
