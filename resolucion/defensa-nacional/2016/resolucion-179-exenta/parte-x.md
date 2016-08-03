@@ -1,0 +1,11 @@
+Modifíquese la resolución exenta N° 4.162 de 07.Dic.2015 que complementa disposiciones sobre requisitos de seguridad para la custodia de armas de fuego inscritas en los registros de armas, en el siguiente sentido:
+1. En el número 4 del resuelvo:
+Donde dice:
+4. Las personas que posean entre 3 y 10 armas de fuego inscritas sin importar su registro, deberán custodiarlas en una caja metálica con candado y en un lugar que cuente con chapa de seguridad y se encuentre fuera del alcance de menores o personas inexpertas.
+Debe decir:
+4. Las personas que posean entre 3 y 10 armas de fuego inscritas sin importar su uso, deberán custodiarlas en una caja metálica con candado y en un lugar que cuente con chapa de seguridad y se encuentre fuera del alcance de menores o personas inexpertas, lo que se acreditará ante la Autoridad Fiscalizadora por medio de la entrega de una fotografía de la caja de seguridad con candado y de la puerta del lugar que cuente con chapa metálica, además de una declaración simple, que declare cumplir con los requisitos de seguridad para la custodia de dichas armas de acuerdo a estas instrucciones, haciéndose responsable de ello, por lo que no se requerirá el trámite de informe de inspección por parte de la Autoridad Fiscalizadora competente.
+2. En el número 5 del resuelvo:
+Donde dice:
+5. Las personas que posean hasta 2 armas de fuego inscritas, independiente de su clasificación en la que se encuentren inscritas, deberán custodiarlas en un lugar seguro, con llave y se encuentre fuera del alcance de menores o personas inexpertas.
+Debe decir:
+5. Las personas que posean hasta 2 armas de fuego inscritas, independiente de su uso, deberán custodiarlas en un lugar seguro, con llave y se encuentre fuera del alcance de menores o personas inexpertas, lo que se acreditará ante la Autoridad Fiscalizadora por medio de la entrega de una fotografía de la puerta del lugar que cuente con llave, además de una declaración simple, que declare cumplir con los requisitos de seguridad para la custodia de dichas armas según estas instrucciones, haciéndose responsable de ello, por lo que no se requerirá el trámite de informe de inspección por parte de la Autoridad Fiscalizadora competente.
