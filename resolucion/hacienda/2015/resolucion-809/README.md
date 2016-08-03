@@ -1,6 +1,6 @@
 # Resolución 809 de 2015, Ministerio de Hacienda: ASIGNA A FUNCIONARIOS QUE INDICA EN CARGO DE DIRECTOR REGIONAL TESORERO SUBROGANTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1078886&idVersion=2015-06-30>
-- Date: 2015-06-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de junio de 2015 (2015-06-30); publicada en el Diario Oficial el 30 de junio de 2015, promulgada el 3 de junio de 2015)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1078886&idVersion=2016-08-03>
+- Date: 2016-08-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de agosto de 2016 (2016-08-03))
 - Text layer: html
 - Units: full text (no article headings found)
