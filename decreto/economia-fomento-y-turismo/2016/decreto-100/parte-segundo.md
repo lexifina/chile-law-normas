@@ -1,0 +1,1 @@
+Artículo segundo: Déjese constancia que, por razones impostergables de buen servicio, el señor Grunberg Pilowsky asumirá sus funciones sin esperar la total tramitación del presente decreto, a contar de la presente fecha.
