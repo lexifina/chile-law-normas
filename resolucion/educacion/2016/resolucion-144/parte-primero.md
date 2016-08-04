@@ -1,0 +1,2 @@
+Artículo primero: Modifícase la resolución N° 67, de 2016, del Ministerio de Educación , en el siguiente sentido:
+Reemplázase en la Categoría III, del numeral 1, del artículo 3° , la frase "No cuentan con programas de doctorados propios acreditados ante la Comisión Nacional de Acreditación ni asociados acreditados por al menos 5 años; y cuentan con publicaciones Scopus anuales."; por "En esta Categoría se encontrarán las universidades beneficiarias que no se hayan podido situar ni en la Categoría I ni en la Categoría II, antes señaladas.".
