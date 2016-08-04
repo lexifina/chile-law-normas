@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Jorge David Grunberg Pilowsky, cédula nacional de identidad N° 13.830.903-7, en calidad de representante del Ministerio de Economía, Fomento y Turismo, en la comisión del artículo 4° del decreto ley N° 3.059, de 1979 .
