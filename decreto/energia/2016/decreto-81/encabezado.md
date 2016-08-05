@@ -1,0 +1,7 @@
+OTORGA A ANDES MAINSTREAM SPA CONCESIÓN DEFINITIVA PARA ESTABLECER LAS INSTALACIONES DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA CORRESPONDIENTES AL PROYECTO "S/E TIGRE Y SECCIONAMIENTO LÍNEA ATACAMA - DOMEYKO", EN LA REGIÓN DE ANTOFAGASTA
+Núm. 81.- Santiago, 14 de junio de 2016.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en el oficio Ord. N° 6538/ ACC 1332770/ DOC 1130900, de 31 de mayo de 2016; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente la "Ley General de Servicios Eléctricos"; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la Ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 6538/ ACC 1332770/ DOC 1130900, de 31 de mayo de 2016, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la Ley Nº 19.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
