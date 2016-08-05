@@ -1,0 +1,9 @@
+1. Prohíbase la circulación de todo tipo de vehículos motorizados en media calzada, a contar de las 09:30 h del día viernes 15 de julio de 2016, hasta las 13:00 h del mismo día, en las siguientes vías públicas y tramos de la comuna de Copiapó:
+. Callejón Francisco de Aguirre, entre la calle Leonidas Pérez y la avenida Copayapu.
+. Avenida Copayapu calzada norte, entre los callejones Pedro de Valdivia y Francisco de Aguirre.
+. Avenida Copayapu calzada sur, entre los callejones Francisco de Aguirre y Diego de Almagro.
+2. Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3. Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el Resuelvo N° 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público de pasajeros, no serán afectados con la medida.
+4. El responsable de la actividad deberá respetar estrictamente el periodo de cierre de la vía en el tramo indicado en la presente resolución, debiendo además señalizar el sector donde se realizará el cierre temporal según lo señala el Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl).
+5. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+6. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
