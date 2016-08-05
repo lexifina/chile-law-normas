@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por la Sección de Secretaría Documental, las medidas conducentes a la publicación de la presente resolución en el Diario Oficial, en cumplimiento de lo dispuesto en el artículo 48 de la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración Pública.
