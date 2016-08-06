@@ -1,0 +1,30 @@
+1° Créase, con esta fecha, el "Comité Técnico Público - Privado de Exportación de Servicios", en adelante "el Comité", instancia asesora, radicado en el Ministerio de Hacienda, que tendrá como objetivo principal emitir opiniones, propuestas o sugerencias para la toma de decisiones y el seguimiento de las políticas públicas, planes o medidas asociadas a la exportación de servicios para los organismos que se relacionan con esta actividad económica.
+Asimismo, el Comité será una instancia permanente de coordinación público - privado, cuya misión será diagnosticar y proponer soluciones a diferentes limitaciones o medidas que obstaculicen el desarrollo del sector exportación de servicios y proponer medidas para facilitar, perfeccionar y potenciar dicha área productiva en conformidad con las atribuciones de los organismos sectoriales que participan en este Comité como de otros organismos e instituciones, según sea el caso.
+2° El Comité estará integrado por los siguientes servicios públicos y representantes del sector privado:
+A) Representantes de los principales organismos públicos relacionados con el sector exportador de servicios, quienes participarán de manera permanente, debiendo incluir al menos a:
+i. Un representante del Ministerio de Hacienda.
+ii. Un representante del Ministerio de Economía, Fomento y Turismo.
+iii. Un representante de la Corporación de Fomento de la Producción (Corfo).
+iv. Un representante de la Dirección General de Relaciones Económicas Internacionales (Direcon), del Ministerio de Relaciones Exteriores.
+v. Un representante de la Dirección de Promoción de Exportaciones (ProChile), de la Dirección General de Relaciones Económicas Internacionales.
+vi. Un representante del Servicio de Impuestos Internos (SIl).
+vii. Un representante del Servicio Nacional de Aduanas.
+viii. Un representante de la Agencia de Promoción de la Inversión Extranjera, y
+ix. Un representante del Banco Central de Chile.
+Los organismos que se refiere la letra A), deberán comunicar a la Subsecretaría de Hacienda la nominación de los correspondientes representantes, junto con la designación de los representantes alternos para los miembros titulares antes referidos. Sin perjuicio de lo anterior, el Subsecretario de Hacienda podrá convocar a otros organismos públicos a participar en esta instancia de cooperación y diálogo, quienes concurrirán de forma permanente o accidental, según se determine en el correspondiente acto administrativo que se dicte al afecto.
+B) Representantes del sector privado exportador de servicios y sus respectivos suplentes, quienes serán nombrados por el Subsecretario de Hacienda, atendiendo a su vinculación con el sector.
+Para este propósito, en este acto se incorporan dos instituciones del sector privado, de forma permanente:
+i. Un representante de la Sociedad de Fomento Fabril Asociación Gremial, Sofofa A.G.
+ii. Un representante de la Cámara de Comercio de Santiago Asociación Gremial, CCS A.G.
+Sin perjuicio de lo anterior, el Subsecretario de Hacienda, podrá convocar a otras instituciones a participar de esta instancia de diálogo, previo acuerdo del Comité, siendo oficializado su nombramiento mediante resolución exenta, organización que tendrá derecho a participar por el período de un año, desde la fecha de su designación, entendiéndose renovada su designación por igual período de tiempo, a menos que con 30 días de anticipación al término del período respectivo, se designe a otra institución en su reemplazo.
+3° Los miembros del Comité desempeñarán sus funciones ad-honórem y su designación no constituirá creación de cargos públicos.
+4° La Subsecretaría de Hacienda se encargará de prestar asesoría técnica y de apoyo al Comité. Para estos efectos, se constituirá una Secretaría Ejecutiva a cargo del Subsecretario de Hacienda o la persona que éste designe, que tendrá la función de velar por el cumplimiento de las medidas acordadas por el Comité.
+En este contexto, la Subsecretaría de Hacienda coordinará la labor del Comité con cualquiera otra instancia similar de participación, ya sea pública, privada o mixta, a objeto de contar con un adecuado y efectivo funcionamiento de los propósitos que se le han entregado y encomendado al Comité que por este acto se crea.
+Con especial atención, este Comité se relacionará con el Consejo Público-Privado para la Competitividad Exportadora radicado en el Ministerio de Economía, Fomento y Turismo.
+5° El Ministerio de Hacienda podrá, dentro de sus posibilidades presupuestarias y conforme a las normas legales y administrativas vigentes, aportar los recursos y gastos necesarios para su adecuado funcionamiento.
+6° En su primera sesión, el Comité elegirá un Presidente y acordará las normas para su funcionamiento y aprobará su plan de trabajo con el voto favorable de la mayoría de sus integrantes. En caso de empate dirimirá su Presidente.
+El Presidente del Comité durará un año en sus funciones, de no mediar renuncia a su cargo.
+7° El Comité se reunirá ordinariamente en forma mensual o bimensual y sesionará con los miembros que asistan. Adicionalmente, podrá reunirse en forma extraordinaria cuando así lo determine.
+8° El Comité funcionará con la simple mayoría de sus integrantes, y tomará sus acuerdos por la mayoría de sus miembros presentes, los que deberán ser consignados en un acta que al efecto se levante. En caso de empate dirimirá su Presidente.
+9° El Comité, a través de la Secretaría Ejecutiva o de la Subsecretaría de Hacienda, podrá, dentro de sus posibilidades, requerir información y solicitar resolución de problemas a los distintos órganos de la Administración del Estado que intervienen en materia de exportación de servicios. Las autoridades y directivos deberán, dentro del ámbito de sus respectivas competencias, responder a sus solicitudes y prestar toda la colaboración que el Comité les solicite.
+10° El Comité deberá publicar sus actas de sesión y emitir informes de sus actividades, funcionamiento y avances, al menos semestralmente. Para estos efectos deberá contar con un sitio en internet de acceso público.
