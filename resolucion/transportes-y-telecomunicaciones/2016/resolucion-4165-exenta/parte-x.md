@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el 9 de agosto de 2016 hasta el 23 de septiembre de 2016, la circulación de todo tipo de vehículos motorizados en Av. Eyzaguirre, entre Av. Santa Rosa y calle Quitalmahue, comuna de Puente Alto.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en obras relacionadas con las obras de conservación señaladas y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual.
+2.- Dese estricto cumplimiento a las especificaciones establecidas en el Ord. SM/AGD/N° 5594, de 29 de julio de 2016, de esta Secretaría Regional Ministerial.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en Vistos.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
