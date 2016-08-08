@@ -1,0 +1,1 @@
+Artículo único: Declárase que se han desestimado las ofertas presentadas en el proceso de licitación de la obra pública fiscal denominada "Hospital Sótero del Rio", mediante resolución exenta N° 769, de 2 de marzo de 2016, de la Dirección General de Obras Públicas.
