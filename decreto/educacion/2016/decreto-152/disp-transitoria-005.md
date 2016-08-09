@@ -1,0 +1,1 @@
+Artículo Quinto: Para la admisión del año 2017, y su respectiva postulación a realizarse durante el año 2016, las escuelas especiales realizarán procedimientos determinados por ellos, considerando la normativa vigente, enviando al Ministerio, las listas completas de los postulantes con expresa indicación de los admitidos en la fecha que determine el calendario.
