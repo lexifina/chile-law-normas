@@ -1,0 +1,1 @@
+Artículo Séptimo: Los establecimientos deberán informar a la Secretaria Regional Ministerial de Educación correspondiente, las fechas y requisitos de los procedimientos que establezcan conforme a los artículos sexto transitorio y siguientes del presente reglamento.
