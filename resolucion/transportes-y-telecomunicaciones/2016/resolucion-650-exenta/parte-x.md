@@ -1,0 +1,7 @@
+1. Determínese como radio urbano de la ciudad de Villarrica, que regirá exclusivamente para los servicios urbanos de locomoción colectiva que se realizan en la comuna de Villarrica, los límites comprendidos al interior de una figura geométrica, trazada mediante rectas imaginarias entre los vértices "A", "B", "C", "D", "E" y "A", de las coordenadas geográficas siguientes:
+a) Vértice "A" al Sur Poniente de la ciudad de Villarrica, latitud 39°19'48"S y longitud 72°15'03"O; correspondiente a la Ruta S-807, a la altura del extremo poniente del Puente Collico, Sector Relún.
+b) Vértice "B" al Oriente de la ciudad de Villarrica, latitud 39°18'37"S y longitud 72°11'52"O; correspondiente al Km. 3,2 de la Ruta S-839, Segunda Faja Al Volcán.
+c) Vértice "C" al Oriente de la ciudad de Villarrica, latitud 39°17'38"S y longitud 72°12'06"O; correspondiente a la Ruta CH-199, Villarrica - Pucón, a la altura del acceso al Complejo Turístico La Puntilla.
+d) Vértice "D" al Norte de la ciudad de Villarrica, latitud 39°15'34"S y longitud 72°13'13"O; correspondiente a la Ruta S-69, a la altura del acceso del Condominio Jardines de Villarrica.
+e) Vértice "E" al Poniente de la ciudad de Villarrica, latitud 39°16'25"S y longitud 72°20'05"O; correspondiente a intersección de la Ruta S-91 y la Ruta S-747, en las cercanías de la localidad de Ñancul.
+2. La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
