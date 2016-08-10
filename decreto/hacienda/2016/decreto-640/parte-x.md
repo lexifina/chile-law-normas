@@ -1,0 +1,2 @@
+Nómbrase, a contar de la fecha de total tramitación del presente decreto y por el plazo de cinco años, a don Jorge Humberto Medina Cuevas, Cédula Nacional de Identidad N° 2.975.551-5, en el cargo de Abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley N° 19.886, en calidad de suplente.
+Cárguese el gasto correspondiente al ítem: 08 07 01 24 03 032, de la Dirección de Compras y Contratación Pública.
