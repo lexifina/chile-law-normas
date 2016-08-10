@@ -1,0 +1,3 @@
+1. Desígnase a don Juan de Dios Gerardo Alfredo Reyes Magallanes, RUN N° 6.973.922-9, en el cargo de Director Nacional del Servicio Médico Legal, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de 1 año, a contar del 1 de junio de 2016.
+2. Déjase constancia que el desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio la persona en referencia asume sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto correspondiente a la partida 10, capítulo 03, programa 01, subtítulo 21 Gastos en Personal de Planta del Presupuesto del Servicio Médico Legal.
