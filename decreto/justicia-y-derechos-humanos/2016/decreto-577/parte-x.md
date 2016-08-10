@@ -1,0 +1,1 @@
+Acéptase, a contar del día 14 de julio de 2016, la renuncia voluntaria presentada por don Tulio César Arce Araya, RUN N° 10.473.439-1, al cargo de Director Nacional de Gendarmería de Chile, Directivo Superior, grado 1C°, de la Escala Única de Sueldos de ese Servicio.
