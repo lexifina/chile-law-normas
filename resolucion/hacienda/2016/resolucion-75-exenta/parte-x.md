@@ -1,0 +1,2 @@
+Extracto de resolución Ex. del Servicio de Impuestos Internos, N° 75, de 5 de agosto de 2016, que autoriza a la institución sin fines de lucro, Fundación Centro de Apoyo Familiar, RUT N°65.098.836-1, como receptora en forma gratuita de alimentos, cuya comercialización sea inviable.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de agosto de 2016.
