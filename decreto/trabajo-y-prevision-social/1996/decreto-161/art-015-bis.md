@@ -1,0 +1,1 @@
+Artículo 15 bis.- El Servicio de Bienestar, con cargo a sus propios recursos y de acuerdo a sus disponibilidades presupuestarias, podrá adquirir productos farmacéuticos e insumos de uso médico, para su venta a sus afiliados y/o cargas familiares.
