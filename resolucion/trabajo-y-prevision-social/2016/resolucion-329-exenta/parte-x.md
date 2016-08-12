@@ -1,0 +1,1 @@
+Por resolución exenta N° 329, de 6 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba la "Modificación de Convenio de Colaboración", suscrito con fecha 21 de junio de 2016, entre este Instituto de Previsión Social y la Caja de Previsión de la Defensa Nacional, (Capredena).
