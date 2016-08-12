@@ -1,0 +1,1 @@
+Por resolución exenta N° 250, de 31 de mayo de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba pauta de evaluación socioeconómica para la concesión de los beneficios del Fondo de Ayudas, artículo 58° EY N° 8.569 , de la ex Caja Bancaria de Pensiones para el período 1° abril de 2016 - 31 de marzo de 2017.
