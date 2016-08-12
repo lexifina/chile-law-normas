@@ -1,0 +1,2 @@
+1.- Declárase Internacional la Feria "World Latin Trends 2016", organizada por la sociedad Producciones con Concepto SpA, RUT Nº 76.198.886-7, que se llevará a efecto desde el día 17 al 21 de agosto de 2016.
+2.- Habilítase como recinto ferial en la ciudad de Santiago, para el desarrollo de la exposición que se menciona en este decreto, el centro comercial "Parque Arauco", en su tercer nivel, tercer piso, denominado "Espacio Diseño", ubicado en Cerro Colorado 5240, comuna de Las Condes, Región Metropolitana, donde se instalarán 20 stands, cuyos deslindes particulares son:
