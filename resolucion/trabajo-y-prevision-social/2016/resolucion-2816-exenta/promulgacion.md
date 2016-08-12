@@ -1,1 +1,0 @@
-Santiago, 6 de julio de 2016.- Pablo Soto Araya, Jefe del Departamento de Desarrollo y Regulación de Mercado (PT), Servicio Nacional de Capacitación y Empleo.
