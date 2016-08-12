@@ -1,0 +1,1 @@
+Por resolución exenta N° 341, de 13 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba la "Política de Adquisición, Desarrollo y Mantenimiento de los Sistemas de Información", inserta en el Sistema de Seguridad de la Información del Instituto de Previsión Social, aprobada por resolución exenta N° 657, de 2015 .
