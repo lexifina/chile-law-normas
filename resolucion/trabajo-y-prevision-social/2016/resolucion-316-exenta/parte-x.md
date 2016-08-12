@@ -1,0 +1,1 @@
+Por resolución exenta N° 316, de 1 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba para el Instituto de Previsión Social, el Instructivo Institucional denominado "Procedimiento de Gestión de Incidentes de Seguridad de la Información".
