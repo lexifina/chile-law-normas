@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 2.891, de 8 de julio de 2016, del Servicio Nacional de Capacitación y Empleo, se deja sin efecto cese de inscripción en el Registro Nacional de Organismos Técnicos de Capacitación de la entidad "QSL Capacitación Limitada" RUT Nº76.743.350-6, contenida en la resolución exenta Nº2.373 , de 14 de junio de 2016.
