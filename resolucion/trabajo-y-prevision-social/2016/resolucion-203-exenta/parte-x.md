@@ -1,0 +1,1 @@
+Por resolución exenta N° 203, de 10 de mayo de 2016, del Director Nacional del Instituto de Previsión Social, se designa responsables y delega facultades cuenta corriente N° 280062, del Banco del Estado de Chile, denominada "IPS Fondo Único de Prestaciones Familiares y Subsidios de Cesantía".
