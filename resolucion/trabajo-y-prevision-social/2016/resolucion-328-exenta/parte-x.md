@@ -1,0 +1,1 @@
+Por resolución exenta N° 328, de 6 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba la "Modificación de Convenio de Colaboración", suscrito con fecha 28 de abril de 2016, entre este Instituto de Previsión Social y el Servicio Nacional de Capacitación y Empleo (Sence).
