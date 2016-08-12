@@ -1,0 +1,1 @@
+Por resolución exenta N° 359, de 27 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se concede bono extraordinario del artículo 1° de la ley N° 20.134, a don Rubén Darío Ojeda Moraga, por el monto único que se señala.
