@@ -1,0 +1,1 @@
+Por resolución exenta N° 266, de 13 de junio de 2016, del Director Nacional del Instituto de Previsión Social, se delega facultad para operar cuenta corriente del Nivel Central N° 10660372, del Banco de Crédito e Inversiones, denominada "IPS - Administración Pagos en el Extranjero".
