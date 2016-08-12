@@ -1,0 +1,4 @@
+Artículo único: Modifícase el Reglamento Particular del Servicio de Bienestar del Servicio de Salud Metropolitano Norte, aprobado por DS Nº 161, de 1996, del Ministerio del Trabajo y Previsión Social , en el siguiente sentido:
+1) Reemplácese el literal a) del artículo 9º por el siguiente: a) Matrimonio y Acuerdo de Unión Civil: Cuando el afiliado contraiga matrimonio o celebre un Acuerdo de Unión Civil en los términos de la ley 20.830. Si ambos contrayentes fuesen afiliados, la ayuda se pagará a cada uno de ellos en forma independiente.
+2) Agrégase, a continuación del artículo 15º, un artículo 15º bis del siguiente tenor:
+"Artículo 15 bis.- El Servicio de Bienestar, con cargo a sus propios recursos y de acuerdo a sus disponibilidades presupuestarias, podrá adquirir productos farmacéuticos e insumos de uso médico, para su venta a sus afiliados y/o cargas familiares".
