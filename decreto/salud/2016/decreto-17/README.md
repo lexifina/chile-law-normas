@@ -1,6 +1,6 @@
 # Decreto 17 de 2016, Ministerio de Salud: DECRETA ALERTA SANITARIA Y OTORGA FACULTADES EXTRAORDINARIAS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090375&idVersion=2016-05-14>
-- Date: 2016-05-14 (LeyChile (BCN), versión «Texto Original» vigente desde el 14 de mayo de 2016 (2016-05-14); publicada en el Diario Oficial el 14 de mayo de 2016, promulgada el 11 de mayo de 2016)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090375&idVersion=2016-08-17>
+- Date: 2016-08-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de agosto de 2016 (2016-08-17))
 - Text layer: html
 - Units: 4
