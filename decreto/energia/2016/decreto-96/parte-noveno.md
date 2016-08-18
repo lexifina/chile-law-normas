@@ -1,0 +1,3 @@
+Noveno: Los bienes nacionales de uso público, que serán objeto de ocupación y/o cruzamiento por las redes de distribución secundaria y terciaria de gas natural, corresponden a calles y caminos públicos de la comuna de Osorno, según se señala en la Tabla.
+La presente tabla no contempla el largo de la tubería de 200 mm al interior de la Planta, igual a 19 mt.
+Los trabajos a ejecutar en la red de distribución terciaria de gas natural para la zona de concesión solicitada, serán tendidos de redes subterráneas con ocupación o cruzamiento de bienes nacionales de uso público y se ajustarán a la legislación vigente sobre pago de derechos municipales y reposición de pavimentos.
