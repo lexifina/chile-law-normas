@@ -1,0 +1,5 @@
+DESIGNA EN CARGO DE SECRETARIA REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA VI REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS A PROFESIONAL QUE SE INDICA
+Núm. 203.- Santiago, 16 de junio de 2016.
+Visto:
+Las facultades previstas en el Art. 32°, N° 10, de la Constitución Política de la República, lo establecido en los Arts. 26° y 49°, incisos segundo y final de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo previsto en los Arts. 4°, 7°, letra b), 14° y 16°, inciso segundo, de la ley N° 18.834, según textos fijados por el DFL Minsegpres N° 1-19.653, de 2000, y DFL N° 29, de 2004, del Ministerio de Hacienda, respectivamente; lo señalado en los Arts. 61° y 62°, del DFL N° 1-19.175, de 2005, del Ministerio del Interior; las facultades previstas en el DFL MOP N° 850, de 1997, Orgánica del Ministerio de Obras Públicas; el oficio reservado N° 10 de 13-06-2016, del Intendente de la Región de O'Higgins; y habiéndose oído la opinión del Ministro de Obras Públicas respecto a la proposición emitida por el Sr. Intendente,
+Decreto:
