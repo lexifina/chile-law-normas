@@ -1,0 +1,1 @@
+Séptimo: La red estructurante de diámetros 200 mm, 160 mm y 110 mm, tendrá una longitud aproximada de 14.303 metros en tubería de polietileno, la cual contempla 19 metros de tubería de 200 mm de diámetro al interior de la Planta de Empresas Lipigas. Por otra parte, a red de distribución, de diámetro 90 mm, tendrá una longitud aproximada de 1.984 metros.
