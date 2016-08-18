@@ -1,0 +1,1 @@
+Décimo quinto: La inversión total estimada por Empresas Lipigas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de la comuna de Valdivia, asciende a un total de US$12.681.644.
