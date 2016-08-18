@@ -1,0 +1,17 @@
+1.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos, con la obligación de llevar el logo estatal impreso, a los móviles de propiedad fiscal que se indican, a cargo del Pool Vehículos de la Subsecretaría:
+- Vehículo : Camioneta
+- Marca : Chevrolet
+- Modelo : S10 Apache 2.4
+- Año : 2008
+- Color : Blanco
+- Motor N° : 6Y0025845
+- Chasis : 9BG138AX08C433542
+- Placa única : BLHC.71-K.
+- Vehículo : Camioneta
+- Marca : Nissan
+- Modelo : Terrano AX 4x4 D.C
+- Año : 2007
+- Color : Plateado Metálico
+- Motor N° : KA24823328Y
+- Chasis : JN1CDUD22Z0037727
+- Placa única : WY.3767-2.
