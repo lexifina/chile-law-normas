@@ -1,0 +1,2 @@
+Décimo: La materialización del proyecto en la zona de servicio solicitada, en la comuna de Osorno, comprometerá durante la construcción de las siguientes obras e instalaciones existentes, que se detallan en la Tabla 6:
+Además, el proyecto de red de distribución terciaria contempla en todo el trazado, el cruce y paralelismo con instalaciones subterráneas de las empresas de servicios básicos en la comuna de Osorno: ESSAL, SAESA y empresas de telecomunicaciones.
