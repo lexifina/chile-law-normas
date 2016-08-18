@@ -1,0 +1,1 @@
+Primero. Otórgase a Empresas Lipigas S.A., RUT 96.928.510-K, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en la comuna de Copiapó, Región de Atacama, en la zona definida en el artículo quinto de este decreto.
