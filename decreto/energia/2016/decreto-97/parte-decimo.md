@@ -1,0 +1,2 @@
+Décimo: La materialización del proyecto en la zona de servicio solicitada, en la comuna de Valdivia, comprometerá durante la construcción de las siguientes obras e instalaciones existentes, que se detallan en la Tabla 7.
+Además, el proyecto de red de distribución terciaria contempla, en todo su trazado, el cruce y paralelismo con instalaciones subterráneas de las empresas de servicios básicos en la comuna de Valdivia: Aguas Décima y SAESA; y empresas de telecomunicaciones.

@@ -1,0 +1,1 @@
+Vigésimo: Toda desviación del proyecto originalmente presentado deberá ser informada a la autoridad para su evaluación y pronunciamiento correspondiente en forma previa a su ejecución. Vigésimo primero: El presente decreto deberá ser reducido a escritura pública dentro de los treinta días siguientes a la fecha de su publicación en el Diario Oficial.
