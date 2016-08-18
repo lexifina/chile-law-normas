@@ -1,0 +1,6 @@
+# Resolución 2108 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES BENEFICIADOS, PRIMER PROCESO DE SELECCIÓN AÑO 2016, LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, CORRESPONDIENTE AL TÍTULO II MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, EN EL MARCO DEL PLAN DE DESCONTAMINACIÓN ATMOSFÉRICA, COMUNAS DE TEMUCO Y PADRE LAS CASAS, REGIÓN DE LA ARAUCANÍA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1093906&idVersion=2016-08-18>
+- Date: 2016-08-18 (LeyChile (BCN), versión «Única» vigente desde el 18 de agosto de 2016 (2016-08-18); publicada en el Diario Oficial el 18 de agosto de 2016, promulgada el 28 de julio de 2016)
+- Text layer: html
+- Units: full text (no article headings found)
