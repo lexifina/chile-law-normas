@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta Nº 3.623, de 4 de agosto de 2015 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de reemplazar en sus Resuelvos 1.- y 2.- la frase: "31 de julio de 2016" por: "30 de julio de 2017".
+2.- En lo no modificado, se mantienen íntegramente las demás disposiciones contenidas en la resolución exenta Nº 3.623, de 4 de agosto de 2015, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+3.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
