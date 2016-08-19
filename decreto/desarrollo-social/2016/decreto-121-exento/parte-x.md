@@ -1,0 +1,3 @@
+1°.- Derógase a contar de esta fecha el decreto exento N° 163 de fecha 26 de octubre de 2015 , de este Ministerio, que fijó orden de subrogancia para el cargo de Secretario Regional Ministerial de Desarrollo Social de la Región del Bío - Bío.
+2°.- Determínase a contar del 22 de julio de 2016, como subrogante del cargo de Secretario Regional Ministerial de Desarrollo Social de la Región del Bío - Bío, para el caso de ausencia o impedimento del titular:
+Víctor Alejandro Silva Villena, Cédula de Identidad N° 10.865.610-7, asimilado al grado 08 de la E.U.S., Planta de Profesionales perteneciente a la Subsecretaría de Servicios Sociales.
