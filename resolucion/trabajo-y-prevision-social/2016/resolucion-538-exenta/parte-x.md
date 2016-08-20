@@ -1,1 +1,0 @@
-Mediante resolución exenta Nº 538, de 11 de febrero de 2016, del Servicio Nacional de Capacitación y Empleo, se canceló del Registro de Organismos Técnicos de Capacitación, "Otec PCS Limitada", RUT Nº 76.391.464-k y, por ende, quedó sin efecto su correspondiente personalidad jurídica, en virtud de lo dispuesto en el artículo 77 letra a) y letra c) de la ley Nº 19.518.
