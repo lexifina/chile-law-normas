@@ -1,0 +1,1 @@
+Apruébese cambio de sentido unidireccional a bidireccional en el tramo de la calle Paraíso entre Aviadores y Avenida Sur, según memorándum Nº 700/156, de fecha 6 de julio de 2016, instrumento que forma parte integrante del presente decreto.
