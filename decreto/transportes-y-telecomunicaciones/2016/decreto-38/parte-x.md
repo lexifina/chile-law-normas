@@ -77,6 +77,10 @@ El nivel de las tarifas del servicio de adecuación de la red para incorporar y 
 De acuerdo a lo establecido en el artículo 24° bis de la ley y el artículo 23° del decreto supremo N° 189, de 1994, que establece el Reglamento para el Sistema de Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia, en adelante, Reglamento Multiportador, la Concesionaria deberá ofrecer, dar y proporcionar a todos los concesionarios de servicios intermedios que presten servicios de larga distancia, así como a proveedores de servicios complementarios, en igualdad de condiciones económicas, comerciales, técnicas y de información, las facilidades que sean necesarias para establecer y operar el sistema multiportador discado y contratado.
 Además, en atención a lo establecido por el artículo 24° bis inciso 5° de la ley y por el artículo 42° del Reglamento Multiportador, la Concesionaria deberá prestar las funciones de medición, tasación, facturación y cobranza por el servicio de larga distancia a aquellos portadores que así lo requieran, contratando todas o parte de tales funciones. La contratación integrada de las funciones administrativas corresponderá a la agregación de los servicios individuales necesarios para el cumplimiento de la normativa indicada.
 .
+2.4. Facilidades Necesarias para Establecer y Operar el Sistema Multiportador.
+.
+.
+.
 II. Las tarifas fijadas en el numeral I. anterior están expresadas en valores netos, en pesos ($) al 31 de diciembre de 2014, y tienen el carácter de máximas, no pudiendo discriminarse entre usuarios de una misma categoría en su aplicación, en conformidad a lo dispuesto en el artículo 30° H de la ley.
 III. Las tarifas, expresadas en pesos por segundo, sólo podrán ser aplicadas a comunicaciones completadas.
 IV. Las tarifas máximas señaladas en el presente decreto supremo están sujetas a reajustabilidad, de acuerdo a las fórmulas de indexación establecidas en el punto 3 precedente, previa comunicación escrita a la Subsecretaría de Telecomunicaciones.
