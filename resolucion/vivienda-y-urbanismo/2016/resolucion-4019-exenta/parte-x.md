@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 360 (V. y U.), de 2016 , y sus modificaciones, en el siguiente sentido:
+1. Modifícase la resolución exenta N° 360 (V. y U.), de 2016, y sus modificaciones, en el siguiente sentido:
 1.1. Reemplázase en el inciso 4 del punto 9.2 del resuelvo 9, la locución "A través de cada carga podrán efectuarse 4 compras" por "A través de cada carga podrán efectuarse 2 compras".
 1.2. Agrégase en el punto 14.2 del resuelvo 14, a continuación del vocablo "autorizada", la locución "por SERVIU".
 1.3. Agrégase en el punto 15.4 del resuelvo 15, a continuación del vocablo "aprobado", la locución "por SERVIU".
