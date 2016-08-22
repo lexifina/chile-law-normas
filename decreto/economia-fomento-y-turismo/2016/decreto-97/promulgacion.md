@@ -1,0 +1,2 @@
+Anótese, comuníquese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Ximena Rincón González, Ministra del Trabajo y Previsión Social.
+Lo que transcribe para su conocimiento.- Saluda atentamente a Usted, Natalia Piergentili Domenech, Subsecretaria de Economía y Empresas de Menor Tamaño.
