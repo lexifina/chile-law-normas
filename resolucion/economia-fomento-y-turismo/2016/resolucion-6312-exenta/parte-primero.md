@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descansos contenido en el artículo primero de la resolución exenta Nº 7.296, de 2015, del Servicio Nacional de Pesca y Acuicultura , que estableció el período de descansos para la agrupación de concesiones de acuicultura de Salmónidos (ACS) 1, 2, 7, 12 A, 17 B, 9 A, 9 C y 4 B, en la X Región de Los Lagos, en el sentido siguiente:
+Modifícase, solo por el año 2017, el período de descanso de la agrupación de concesiones Nº 7, ubicada en la X Región, por el siguiente: "Febrero - Marzo 2017".
