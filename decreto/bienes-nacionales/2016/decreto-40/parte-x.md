@@ -1,0 +1,2 @@
+Acéptese, a contar del 26 de abril de 2016, la renuncia voluntaria de don Jorge Arturo Dip Calderón, (RUN 13.767.718-0), Abogado, a su cargo como Secretario Regional Ministerial de la Región de Valparaíso, Grado 5° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Valparaíso.
+Se deja constancia que don Jorge Arturo Dip Calderón, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
