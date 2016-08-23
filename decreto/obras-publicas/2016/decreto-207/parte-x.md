@@ -1,0 +1,3 @@
+1°.- Desígnase, por un período de hasta tres (3) años, a contar del 20 de junio de 2016, a don Ronaldo Antonio Bruna Villena, RUN N° 11.740.133-2, Ingeniero Comercial, en el cargo de Superintendente de Servicios Sanitarios, grado 1°, de la Escala de Remuneraciones de Organismos Fiscalizadores, de la Planta de la Superintendencia de Servicios Sanitarios, con residencia en Santiago.
+2°.- Establécese, que por imprescindible necesidad del Servicio, el Sr. Bruna Villena asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3°.- Páguense las remuneraciones correspondientes con cargo al Subtítulo 21 de la Superintendencia de Servicios Sanitarios, contemplados en la Ley de Presupuestos año 2016.
