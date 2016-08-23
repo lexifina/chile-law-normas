@@ -1,1 +1,3 @@
-Artículo 58 J. DEROGADO.
+Artículo 58 J. El titular de una o más concesiones dentro de una agrupación de concesiones podrá suscribir un programa de manejo aplicable a todos sus centros de cultivo que se encuentren dentro de la misma agrupación, adoptando, por uno o más de un período productivo, el porcentaje de reducción de siembra individual cuya determinación se regirá por los artículos 59 a 64 de este reglamento.
+Podrá incorporarse además al programa de manejo individual la medida de aumento de hasta un 3% en el número de peces por período productivo, en el caso que su o sus centros de cultivo obtengan una clasificación de bioseguridad alta.
+El programa de manejo será suscrito por el titular mediante instrumento autorizado ante Notario y deberá ser aprobado por la Subsecretaría.
