@@ -1,0 +1,1 @@
+Por resolución exenta Nº 345, de 18 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba la "Política de Control de Acceso a la Información Física y Digital", inserta en el Sistema de Seguridad de la Información del Instituto de Previsión Social, aprobada por resolución exenta Nº 657, de 2015 .
