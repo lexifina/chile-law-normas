@@ -1,0 +1,4 @@
+1.- Déjese sin efecto resolución N° 65, de fecha 24 de marzo de 2016, del Gobierno Regional de Región del Biobío, en razón de los reparos formulados por el órgano Contralor Regional, conforme a oficio N° 7718, de fecha 2 de mayo de 2016.
+2.- Apruébase y promúlgase la Modificación del Plan Regulador Comunal de Tirúa, que fue aprobado mediante decreto alcaldicio N° 21, de fecha 5 de enero de 2012, y publicado en el Diario Oficial de fecha 29 de agosto de 2012, que modifica el área de riesgo de inundación de Tsunami y crea la Zona mixta ZH3a, comprendida entre las calles Atahualpa, Ruta P-70 y Pasaje Lafkenmapu, conformada por los siguientes documentos: Memoria Explicativa; Modificación al Estudio de Riesgos Naturales; Anexo a la Memoria Explicativa; Plano PU-01 y Ordenanza Local, la que incorpora el siguiente cuadro de normas urbanísticas para la Zona ZH3a:
+.
+.
