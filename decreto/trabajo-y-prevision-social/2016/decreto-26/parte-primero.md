@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 25 de abril del año 2016, a don Claudio Andrés Villanueva Uribe, RUT 12.592.487-5, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Los Lagos, en grado 5 planta de la EUS, del Estamento Directivo de este Servicio, quien realizará sus funciones en la ciudad de Puerto Montt.
