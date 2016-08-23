@@ -1,0 +1,1 @@
+Por resolución exenta Nº 319, de 1 de julio de 2016, del Director Nacional del Instituto de Previsión Social, se Autoriza a Jefaturas que indica, para suscribir y remitir a la Superintendencia de Pensiones, oficios sobre expedientes de reevaluación fuera de plazo de Pensión Básica Solidaria de Invalidez (PBSI) y de Aporte Previsional de Invalidez (APSI).
