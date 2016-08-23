@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 755 EXENTA, DE 2005, DE LA SUBSECRETARÍA DE TELECOMUNICACIONES
+Santiago, 16 de agosto de 2016.- Con esta fecha se ha resuelto lo que sigue:
+Núm. 1.878
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones;
+b) La ley Nº 18.168, de 1982, General de Telecomunicaciones;
+c) La resolución exenta Nº 755, de 2005, modificada por las resoluciones exentas Nº 840, de 2007, Nº 666, de 2008, Nº 110, de 2010; Nº 3.403 de 2010, Nº 7.232 de 2010, Nº 4.099 de 2011, Nº 2.094 de 2013, Nº 4.758 de 2014 y Nº 5.591 de 2015, todas de la Subsecretaría de Telecomunicaciones, que fijó la norma técnica de equipos de alcance reducido;
+d) La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fijó normas sobre exención del trámite de toma de razón; y
+Considerando:
+a) Que es necesario actualizar la resolución exenta Nº 755, de 2005, citada en la letra c) de los vistos, con el objeto de permitir el uso, en nuestro país, de aplicaciones que operan con características técnicas no consideradas en la citada resolución;
+b) La necesidad de administrar eficientemente la utilización del Espectro Radioeléctrico; y, en uso de mis atribuciones legales,
+Resuelvo:
