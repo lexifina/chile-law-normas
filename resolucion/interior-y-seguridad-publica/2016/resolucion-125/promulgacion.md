@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Rodrigo Díaz Wörner, Intendente Regional Gobierno Regional del Biobío.- Hugo Cautivo Baltierra, Presidente Consejo de Gobierno Regional de la Región del Biobío.
