@@ -282,3 +282,10 @@ Ciudadana de la Municipalidad
 de Coquimbo, respecto de
 situaciones de emergencia que
 ocurran en dicha comuna.
+1421 Fono Emergencia La recepción de llamadas
+Lampa atendidas por personal del
+Departamento de Seguridad de
+la Municipalidad de Lampa,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
