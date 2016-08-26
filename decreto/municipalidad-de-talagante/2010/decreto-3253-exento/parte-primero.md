@@ -1,1 +1,0 @@
-Artículo primero: Asígnanse nuevas normas urbanísticas en las fajas de los predios cuyas declaratorias de utilidad pública caducaron, en virtud de lo dispuesto en el Art. 59 de la Ley General de Urbanismo y Construcciones, de acuerdo al siguiente cuadro:
