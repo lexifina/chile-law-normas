@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Técnica en Materia de Defensa entre la República de Chile y la República de Guatemala, suscrito en la Ciudad de Guatemala, el 17 de septiembre de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
