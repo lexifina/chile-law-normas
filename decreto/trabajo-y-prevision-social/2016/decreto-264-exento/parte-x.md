@@ -1,0 +1,2 @@
+1°.- Desígnase beneficiario de los bienes del ex "Sindicato de Trabajadores N° 2 de la Empresa Pesquera Guanaye S.A. Fábrica de Aceite y Harina de Pescado" al "Sindicato Interempresa de Oficiales de Máquinas N° 2 de Arica", Registro Sindical Único N° 15.01.0093 y que cuenta con personalidad jurídica vigente.
+2°.- Déjase constancia que por sentencia del Juzgado de Letras del Trabajo de Arica dictada en la causa RIT O-197-2015 de fecha 28 de enero de 2016, se nombró liquidador de los bienes de la organización disuelta al Inspector Provincial del Trabajo de Arica.
