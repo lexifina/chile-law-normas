@@ -1,2 +1,0 @@
-Anótese, regístrese, notifíquese y publíquese en el Diario Oficial.- Por orden de la Presidenta de la República, Víctor Osorio Reyes, Ministro de Bienes Nacionales.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Jorge Maldonado Contreras, Subsecretario de Bienes Nacionales.
