@@ -1,0 +1,10 @@
+1. Modifíquese como se indica el Anexo 18 del Compendio de Normas Aduaneras, cuando hace las veces de Declaración de Importación y Declaración de Importación y Pago Simultáneo:
+1.1. Agréguese al numeral 8.10 Manifiesto, Fecha, el siguiente párrafo:
+"Tratándose de importaciones desde Zona Franca o desde Zona Franca de Extensión, deje en blanco estos recuadros".
+1.2. Sustitúyase el cuarto párrafo del numeral 8.11 Documento de Transporte, Fecha, por los siguientes párrafos cuarto y quinto:
+"Indique, en caso de mercancías importadas desde Zona Franca, el número y fecha de la factura extendida por el usuario con motivo de la venta de las mercancías en zona franca. No obstante, tratándose de la Zona Franca de Iquique y de la Zona Franca Industrial de Arica, señale el número y fecha de visación de la Factura de Importación o Declaración de Salida de Zona Franca. En caso de mercancías importadas desde Zona Franca de Extensión, provenientes de Zona Franca, señale el número y fecha de la factura comercial extendida por el comerciante de la zona franca de extensión que efectuó la venta de las mercancías.
+Si la importación es realizada por la misma persona que adquirió las mercancías en la Zona Franca, señale el número y fecha del documento que amparó la salida de las mercancías desde la Zona Franca, SRF o Declaración de Salida de Zona Franca. En el caso de la Zona Franca de Iquique y Zona Franca Industrial de Arica, señale el número de visación de dichos documentos otorgado por la Sociedad Administradora".
+1.3. Agréguese al numeral 8.12 Emisor Documento de Transporte, RUT, el siguiente párrafo:
+"En el caso de mercancías importadas desde Zona Franca o de Zona Franca de Extensión, señale el nombre y Rol Único Tributario del emisor de la factura de venta de las mercancías".
+2. Las instrucciones contempladas en los números 1.2. y 1.3. de esta resolución entrarán en vigencia a contar del 1 de agosto de 2016.
+3. Como consecuencia de las modificaciones anteriores, sustitúyanse por las que se adjuntan a esta resolución, las hojas Anexo 18-7; Anexo 18-8 y Anexo 18-26 del Compendio de Normas Aduaneras.
