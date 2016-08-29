@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Comunicaciones y Telefonía Rural S.A., RUT Nº 96.756.060-K, con domicilio en Avenida del Valle Nº 928, oficina Nº 101, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar la dirección de las estaciones denominadas "Co. Mulchén" y "Trapi", autorizadas mediante decreto supremo Nº 72, de 2001 , modificado por decreto supremo Nº 635, de 1999 y el decreto exento Nº 156, de 1996, respectivamente, todos del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación.
+.
+Las demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad a los decretos que otorgaron y/o modificaron la concesión.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
