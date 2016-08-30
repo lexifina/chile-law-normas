@@ -1,0 +1,1 @@
+Artículo primero: Las autoridades a que se refieren los artículos 6º y 7º que se encuentren en el ejercicio de sus funciones con anterioridad a la entrada en vigencia del presente Reglamento, deberán proceder de conformidad con el artículo 8º.
