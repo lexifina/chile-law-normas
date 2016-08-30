@@ -1,0 +1,1 @@
+Artículo segundo: Las disposiciones del presente Reglamento entrarán en vigencia una vez que entre a regir en el país la Convención de La Haya que Suprime la Exigencia de Legalización de Documentos Públicos Extranjeros.
