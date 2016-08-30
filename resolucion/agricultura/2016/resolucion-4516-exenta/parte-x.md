@@ -1,0 +1,21 @@
+1. Dispónese que los laboratorios de producción farmacéutica, establecimientos importadores, establecimientos de expendio, laboratorios de diagnóstico, equipos de muestreo y unidades productivas, deberán remitir mensualmente al Servicio la información que se identifica en el numeral siguiente, respecto a los productos biológicos asociados al Programa Nacional de Erradicación de Brucelosis bovina y Plan Nacional de Control y Erradicación de Tuberculosis bovina.
+Para efecto de lo señalado en esta resolución se entenderá por unidad productiva los predios en los cuales se mantienen los animales que serán objeto de aplicación de los productos biológicos que se mencionan en esta resolución.
+2. La información que deberá remitirse al Servicio respecto de los productos biológicos que se identifican, será la siguiente:
+2.1. Antígeno Rosa de Bengala
+a) Laboratorio de producción farmacéutica nacional: Número de unidades fabricadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+b) Establecimiento importador: Número de unidades importadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+c) Establecimiento de expendio: Número de unidades comercializadas de cada presentación autorizada, con indicación del número de partida o serie, y fecha de vencimiento; nombre, razón social y/o RUP (Registro Único Pecuario) del comprador y, nombre y RUT del médico veterinario que prescribe.
+d) Laboratorios de diagnóstico, equipos de muestreo y unidades productivas: Resultados obtenidos, identificando los animales testeados mediante el número del Dispositivo de Identificación Individual Oficial (DIIO).
+2.2. Vacuna RB-51
+a) Laboratorio de producción farmacéutica nacional: Número de unidades fabricadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+b) Establecimiento importador: Número de unidades importadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+c) Establecimiento de expendio: Número de unidades comercializadas de cada presentación autorizada, con indicación del número de partida o serie, y fecha de vencimiento; nombre, razón social y/o RUP (Registro Único Pecuario) del comprador y, nombre y RUT del médico veterinario que prescribe.
+d) Unidades productivas: RUP, región, nombre del productor o dueño de los animales; nombre del veterinario que prescribe, e identificación de los animales vacunados mediante el número del Dispositivo de Identificación Individual Oficial (DIIO).
+2.3. Tuberculina PPD Bovina y Aviar
+a) Laboratorio de producción farmacéutica nacional: Número de unidades fabricadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+b) Establecimiento importador: Número de unidades importadas de cada presentación autorizada, con indicación del número de partida o serie y fecha de vencimiento.
+c) Establecimiento de expendio: Número de unidades comercializadas de cada presentación autorizada, con indicación del número de partida o serie, y fecha de vencimiento; nombre, razón social y/o RUP (Registro Único Pecuario) del comprador y, nombre y RUT del médico veterinario que prescribe.
+d) Unidades productivas: RUP, región, nombre del productor o dueño de los animales; nombre del veterinario que prescribe, e identificación de los animales testeados mediante el número del Dispositivo de Identificación Individual Oficial (DIIO).
+3. La información referida en el numeral precedente deberá ser remitida vía correo electrónico a la casilla laboratorio.diagnostico@sag.gob.cl, dentro de los primeros 5 días hábiles de cada mes. Lo anterior, es sin perjuicio que el Servicio determine otro soporte informático para la remisión de dicha información, lo que deberá ser comunicado formalmente a los usuarios.
+4. El incumplimiento de lo dispuesto en la presente resolución será sancionado de acuerdo a lo dispuesto en el DFL RRA Nº 16, de 1963, del Ministerio de Hacienda, de conformidad con el procedimiento establecido en la ley Nº 18.755.
+5. Lo dispuesto en la presente resolución comenzará a regir a contar del 1º de octubre del año en curso.
