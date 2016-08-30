@@ -1,0 +1,1 @@
+Artículo segundo.- La legalización de un instrumento público que se realice según lo dispuesto en el artículo 345 del Código de Procedimiento Civil , y que se encuentre pendiente a la fecha de la entrada en vigencia de esta ley, quedará sujeta al procedimiento descrito en el citado precepto, hasta su total tramitación.
