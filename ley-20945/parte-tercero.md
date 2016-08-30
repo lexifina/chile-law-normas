@@ -1,0 +1,1 @@
+Artículo tercero.- A quienes se encuentren desempeñando los cargos de integrante del Tribunal de Defensa de la Libre Competencia a la época de entrada en vigencia de esta ley, no les será aplicable lo dispuesto en el inciso octavo del artículo 6º .
