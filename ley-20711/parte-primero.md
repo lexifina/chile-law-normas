@@ -1,0 +1,1 @@
+Artículo primero.- Las disposiciones de esta ley entrarán en vigencia una vez que entre a regir en el país la Convención de La Haya que Suprime la Exigencia de Legalización de Documentos Públicos Extranjeros.
