@@ -1,0 +1,1 @@
+Artículo tercero.- La Comisión estará integrada por la/el Subsecretaria/o General de la Presidencia, quien la presidirá, y por las personas que ésta/e designe. Corresponderá a la/al Presidenta/e de la Comisión impulsar las actividades necesarias para el cumplimiento de sus tareas.
