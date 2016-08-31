@@ -1,0 +1,2 @@
+Artículo sexto.- Las autoridades y directivos de los órganos de la Administración del Estado deberán prestar a la Comisión, dentro del ámbito de sus respectivas competencias, toda la colaboración que ésta les solicite.
+Para todos los efectos legales, la Comisión Asesora Ministerial para la Promoción y Respeto de los Derechos de las Personas en la Administración del Estado, será la continuadora de la Comisión creada por el decreto supremo N° 86, de 2013, del Ministerio Secretaría General de la Presidencia.
