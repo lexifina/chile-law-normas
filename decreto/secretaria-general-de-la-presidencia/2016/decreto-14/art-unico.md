@@ -1,0 +1,1 @@
+Artículo único.- Deróguese el decreto supremo N° 86, de 2013 del Ministerio Secretaría General de la Presidencia que crea la Comisión Asesora Presidencial para la Defensa de las Personas y de la Probidad y Transparencia Administrativa.
