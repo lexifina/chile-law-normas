@@ -1,0 +1,1 @@
+Artículo cuarto.- La Comisión contará con un/a Secretario/a Ejecutivo/a, designado/a por la/el Subsecretaria/o General de la Presidencia, encargado/a de proporcionar el apoyo técnico y administrativo para el cumplimiento de las funciones encargadas y las demás que la Comisión le encomiende dentro del ejercicio de las atribuciones señaladas en el artículo 2° del presente decreto.
