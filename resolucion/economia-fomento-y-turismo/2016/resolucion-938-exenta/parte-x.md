@@ -1,0 +1,3 @@
+1.- Iníciase el procedimiento administrativo sancionatorio en contra de Sergio Fernando Oyarzo Ampay, José Javier Caico Caucamán, miembros de la tripulación de la nave "Perlorr; y Juan Domingo Nelson Venegas González, miembro de la tripulación de la nave "Viking", por infracción a los artículos 66 bis, 115 bis y 134 A de la Ley N° 18.892 General de Pesca y Acuicultura.
+2.- Ofíciese a la Dirección Generar del Territorio Marítimo y Marina Mercante para que emita informe a esta Subsecretaría, conforme lo establecido en los artículos 115 bis inciso 3° y 134 C, ambas de la Ley N° 18.892 General de Pesca y Acuicultura.
+3.- Remítase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca y Acuicultura.

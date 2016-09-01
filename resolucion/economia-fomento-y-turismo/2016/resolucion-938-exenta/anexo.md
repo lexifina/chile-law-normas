@@ -1,0 +1,1 @@
+En virtud de lo que dispone el artículo 17 letra f) de la Ley N° 19.880, tienen el derecho de formular alegaciones y descargos, y aportar documentos, los cuales deberán ser tomados en consideración por parte de esta Subsecretaría, al momento de resolver. Dicha documentación debe ser remitida a Bellavista N° 168, piso 16, Valparaíso.
