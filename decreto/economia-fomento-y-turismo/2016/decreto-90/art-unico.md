@@ -1,0 +1,1 @@
+Artículo único: Acéptese, a contar del 1 de julio de 2016, la renuncia voluntaria presentada por don Vicente Enrique Mira Gumucio, cédula nacional de identidad N° 13.657.570-8, al cargo de Director, Provisorio y Transitorio, de la Agencia de Promoción de la Inversión Extranjera.
