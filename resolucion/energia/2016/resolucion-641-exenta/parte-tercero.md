@@ -1,0 +1,1 @@
+Artículo tercero : Para efectos del cálculo de los pagos por peajes, cargos únicos e ingreso tarifario esperado por tramo para el período tarifario correspondiente, se entenderá que la Dirección de Peajes deberá emplear las bases de cálculo utilizadas para la elaboración del informe técnico de precios de nudo vigente a la fecha de publicación de la presente resolución.
