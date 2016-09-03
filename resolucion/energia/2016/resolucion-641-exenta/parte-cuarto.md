@@ -1,0 +1,1 @@
+Artículo cuarto: Los demás plazos, requisitos y condiciones asociados a la fijación de precios de nudo serán regulados oportunamente, a fin de dar cabal cumplimiento al artículo vigésimo transitorio de la ley N° 20.936.
