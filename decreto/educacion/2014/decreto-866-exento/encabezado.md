@@ -1,4 +1,0 @@
-ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA REGIÓN DE LOS RÍOS
-Núm. 866 exento.- Santiago, 10 de octubre de 2014.- Vistos: Estos antecedentes y lo dispuesto en los Arts. 79º al 81º del DFL Nº 29/2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834; el DS 19/2001 del Ministerio Secretaría General de la Presidencia; la ley Nº 18.956/1990 y sus modificaciones del Ministerio de Educación, y la resolución Nº 1.600, de 2008, Contraloría General de la República.
-Considerando: Que, mediante oficio ordinario Nº 890 del 22 de agosto de 2014, de la Secretaria Ministerial de Educación de la Región de Los Ríos, se solicita designar como subrogante de ese cargo de exclusiva confianza, a las personas que se indican de acuerdo al periodo que se señala a continuación.
-Decreto:
