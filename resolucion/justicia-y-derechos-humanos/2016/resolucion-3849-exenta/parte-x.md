@@ -1,0 +1,3 @@
+I.- Apruébase el siguiente texto sobre "Norma General Técnica para la Atención de Víctimasde Violencia Sexual".
+II.- Publíquese la presente resolución, conforme lo prescribe la letra "b" del artículo 48 de la ley Nº 19.880 que Establece Bases de Procedimientos que Rigen los Actos de los Órganos de la Administración del Estado, en la edición del Diario Oficial más próxima.
+El texto de la norma técnica general y sus anexos será difundido según lo prescribe el Art. 7 letra g) de la ley Nº 20.285 en la página Web Institucional. Asimismo, copia de esta resolución, texto de la norma técnica y sus anexos serán remitidos al Ministerio de Salud para su divulgación y entrega a los Hospitales, Clínicas y establecimientos de salud semejantes, sean públicos o privados.
