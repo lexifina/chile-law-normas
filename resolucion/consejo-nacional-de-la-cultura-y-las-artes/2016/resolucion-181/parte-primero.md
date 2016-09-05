@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de la Consejera Regional de Antofagasta, doña Arlette Ibarra Valenzuela designada por el Directorio Nacional, en sesión ordinaria de fecha 29 de abril de 2016, según consta en resolución Nº 162, de 2016, de este Servicio, haciéndose efectiva a contar del 26 de julio de 2016.
