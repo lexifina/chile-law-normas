@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, otorgada a la empresa Servicios de Telecomunicaciones BT Global Networks Chile Limitada, RUT Nº 77.111.200-5, con domicilio en Miraflores Nº 222, piso 28, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar un nodo de conmutación, cuyas características se indican a continuación:
+2. Las demás características técnicas, se mantendrán inalterables de acuerdo al decreto supremo Nº 186 de 2013, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+3. Los plazos máximos son los que a continuación se indican:
+4. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
