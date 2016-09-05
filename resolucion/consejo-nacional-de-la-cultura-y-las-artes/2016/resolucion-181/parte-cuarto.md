@@ -1,0 +1,1 @@
+Artículo cuarto: Adóptense, por la Sección Secretaría Documental de este Servicio, las medidas necesarias para adjuntar un ejemplar de la presente resolución totalmente tramitada, tanto al original de la resolución Nº 162, de 2016, de este Servicio, como a todas sus copias, hayan sido éstas distribuidas o no en los distintos Departamentos de este Servicio.
