@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia de que, por razones de buen servicio, los miembros indicados en el artículo anterior deberán asumir sus funciones en la fecha de dictación del presente acto administrativo, sin esperar su total tramitación.
