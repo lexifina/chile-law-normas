@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación de Programas de Postgrado, aprobado por medio de la resolución exenta DJ N° 10-4, de 13 de octubre de 2014.
