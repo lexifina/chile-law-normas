@@ -1,0 +1,11 @@
+APRUEBA MODIFICACIONES AL REGLAMENTO QUE FIJA EL PROCEDIMIENTO PARA EL DESARROLLO DE LOS PROCESOS DE ACREDITACIÓN INSTITUCIONAL
+Núm. DJ 9-4 exenta.- Santiago, 7 de junio de 2016.
+Vistos:
+Lo dispuesto en la ley N° 20.129/2006, que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior; la ley N°19.880/2003, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; la resolución exenta DJ N° 9-4, de 13 de octubre de 2014, que aprueba el Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación Institucional; la resolución exenta DJ N° 17-4, de 22 de diciembre de 2014; el Acuerdo Interno N° 427, de la Sesión Ordinaria N° 973, de 27 de abril de 2016; y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que los artículos 6° y siguientes de la Ley N° 20.129, que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior, crea la Comisión Nacional de Acreditación, como un organismo autónomo, con personalidad jurídica y patrimonio propio, cuya función será verificar y promover la calidad de las Universidades, Institutos Profesionales y Centros de Formación Técnica Autónomos y, de las carreras y programas que ellos ofrecen.
+Que de acuerdo a lo previsto en los artículos 15° y 16° de la referida ley N° 20.129, un reglamento de la Comisión establecerá la forma, condiciones y requisitos para el desarrollo de los procesos de acreditación institucional.
+Que, en ese sentido, la CNA mediante la resolución exenta DJ N° 9-4, de 13 de octubre de 2014, aprobó el Reglamento que Fija el Procedimiento para el Desarrollo de los Procesos de Acreditación Institucional (en adelante también el Reglamento de Acreditación Institucional).
+Que, por medio de la resolución exenta DJ N°17-4, de 22 de diciembre de 2014, la Comisión aprobó la modificación al Reglamento de Acreditación Institucional, específicamente a su artículo tercero, en lo que concierne con el ingreso de las instituciones de educación superior al proceso de acreditación.
+Que la Comisión, mediante Acuerdo Interno N° 427, adoptado en la Sesión Ordinaria N° 973, de 27 de abril del presente año, acordó modificar el citado Reglamento.
+Resuelvo:
