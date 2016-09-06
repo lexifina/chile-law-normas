@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación Institucional, aprobado por medio de la resolución exenta DJ N° 9-4, de 13 de octubre de 2014, y su modificación aprobada mediante la resolución exenta DJ N°17-4, de 22 de diciembre de 2014.
