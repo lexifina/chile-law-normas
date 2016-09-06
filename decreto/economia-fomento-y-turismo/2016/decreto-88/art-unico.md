@@ -1,0 +1,2 @@
+Artículo único: Nómbrese en el cargo de Ministro Titular del Tribunal de Propiedad Industrial, a don Juan Cristóbal Guzmán Lagos, cédula nacional de identidad Nº 7.006.865-6, por el período de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley Nº 19.039 .
+Por razones de buen servicio, la persona nombrada precedentemente asumirá sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del decreto.
