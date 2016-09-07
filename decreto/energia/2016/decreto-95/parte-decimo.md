@@ -1,0 +1,2 @@
+Décimo: La materialización de proyecto en la zona de servicio solicitada, en las comunas de Curicó y Romeral, comprometerá durante la construcción de las siguientes obras e instalaciones existentes, que se detallan en la Tabla 9:
+Además, el proyecto de red de distribución terciaria contempla, en todo su trazado, el cruce y paralelismo con instalaciones subterráneas de las empresas de servicios básicos en la Comuna de Curicó: Aguas Nuevo Sur y CGE Distribución; y empresas de telecomunicaciones.
