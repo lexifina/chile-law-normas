@@ -1,0 +1,2 @@
+Sexto: La red de distribución de gas no cuenta con red secundaria. Por otra parte, la red de distribución terciaria considera la instalación de tubería de polietileno PE 80 de 200, 160, 110, 90 y 63 mm, la cual operará a una presión máxima de 4 bar, de acuerdo a lo definido en la Norma Chilena NCh2296/1:2002 "Tuberías de polietileno (PE) enterradas para redes de distribución de combustibles gaseosos - Requisitos - Parte 1: Serie métrica".
+Lipigas S.A. mantendrá equipos técnicos para patrullaje, mantenimiento y operación de estas nuevas redes.
