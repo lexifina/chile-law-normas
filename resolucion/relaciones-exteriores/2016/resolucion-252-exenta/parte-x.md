@@ -1,0 +1,3 @@
+1.- Modifícase a contar de esta fecha, la designación de los funcionarios subrogantes del Jefe del Departamento de Administración y Finanzas, quedando en el siguiente orden: Sra. Ana Patricia Cárcamo Urrutia, profesional grado 9° EUS y Sra. Perla Verónica Jaque Aldana, Profesional © grado 9° EUS.
+2.- Déjase constancia que en todo lo no modificado por el presente acto administrativo, rige íntegramente la delegación de facultad de firmar del Director Nacional en materias que indica en el Jefe del Departamento de Administración y Finanzas, aprobada por resolución exenta N° 56, de 2016, del INACH.
+3.- Remítase copia digital a las funcionarias indicadas, a la Oficina de Personal y Jefes de Departamentos del Servicio.
