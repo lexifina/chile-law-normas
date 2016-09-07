@@ -1,0 +1,1 @@
+Décimo quinto: La inversión total estimada por Empresas Lipigas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de las comunas de Curicó y Romeral, asciende a un total de US$ 17.554.250.
