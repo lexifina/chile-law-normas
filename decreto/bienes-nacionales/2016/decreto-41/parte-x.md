@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 3 de mayo del año 2016, a don Rodrigo Esteban Vergara Toledo (RUT 13.335.429-8), Licenciado en Ciencias Jurídicas, en el cargo de Secretario Regional Ministerial de la Región de Valparaíso, grado 5° EUR, de la Planta de Directivos, con residencia en Valparaíso.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada, tendrá derecho a percibir el monto establecido en el artículo 19° de la ley N° 19.185, de 1992.
+4. El gasto que demande el presente contrato con cargo a la asignación presupuestaria 21.02.001, Gastos de Personal del Programa 01, Subsecretaría de Bienes Nacionales del Ministerio de Bienes Nacionales, para el año 2016.
