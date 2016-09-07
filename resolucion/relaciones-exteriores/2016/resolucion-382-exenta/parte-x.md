@@ -1,0 +1,9 @@
+1. Delégase, a contar de la fecha de este instrumento, en el Jefe del Departamento Expedición Científica Antártica del Instituto Antártico Chileno, INACH, la facultad de suscribir bajo la fórmula "Por orden del Director", los documentos e instrumentos de mero trámite y las resoluciones exentas referidas a las siguientes materias:
+i) Autorizar las Cartas de Apoyo Logístico que se remiten anualmente a los investigadores principales, para la ejecución de las actividades de sus proyectos en la Expedición Científica Antártica correspondiente.
+ii) Autorizar las Cartas de Término del Apoyo en Terreno, para los proyectos que hayan cumplido las temporadas de trabajo comprometidas por el INACH.
+iii) Autorizar las Cartas de Suspensión de Actividades por motivos externos, para informar a los investigadores principales de los proyectos cuando éstas afecten el desarrollo de su programación en terreno.
+iv) Otorgar la correspondiente carta de certificación logística, en el marco de los llamados a concurso de la Comisión Nacional de Investigación Científica y Tecnológica, CONICYT, en convenio con el INACH, y en llamados a concurso de otras instituciones, que requieran desarrollo de actividades en la Antártica.
+2. Déjase constancia que en ausencia o impedimento del Jefe del Departamento Expedición Científica Antártica, las facultades que por medio de esta resolución se delegan, serán ejercidas por el Subdirector Nacional del INACH.
+3. Notifíquese al Jefe del Departamento Expedición Científica Antártica y al Subdirector Nacional del INACH, entregándoles copia de esta resolución, para su debido conocimiento y cumplimiento.
+4. Difúndase el contenido de esta resolución, remitiendo copia de la misma a los Jefes de Departamento y Unidad del INACH, para conocimiento.
+5. Déjase sin efecto a contar de esta fecha la resolución exenta N°430, de fecha 26 de junio de 2015, del INACH.
