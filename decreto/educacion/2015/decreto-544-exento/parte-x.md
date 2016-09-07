@@ -1,1 +1,0 @@
-Desígnese como representante del Sr. Ministro de Educación, al tenor de lo dispuesto en el artículo 7° letra e) del decreto supremo N° 491, de 1971, del Ministerio de Educación, a don Francisco Javier Martínez Concha, Jefe de la División de Educación Superior de esta Cartera de Estado, para que integre el Consejo de la Comisión Nacional de Investigación Científica y Tecnológica.
