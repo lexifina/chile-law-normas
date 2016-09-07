@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 3 días, a contar del 30 de marzo al 1 de abril del año 2016, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don José Antonio Gómez Urrutia, Ministro de Defensa Nacional.
