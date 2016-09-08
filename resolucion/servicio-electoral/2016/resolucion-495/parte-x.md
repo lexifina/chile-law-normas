@@ -1,0 +1,1 @@
+Determínase, para las Elecciones Municipales que se celebrarán el domingo 23 de octubre de 2016, el funcionamiento de 424 (cuatrocientos veinticuatro) Colegios Escrutadores, que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en nómina anexa, ordenada por regiones, y que forma parte integrante de la presente resolución.
