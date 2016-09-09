@@ -1,6 +1,6 @@
 # Resolución 3973 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 334 EXENTA, DE 2016, Y SUS MODIFICACIONES, CORRESPONDIENTE AL LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES PARA LA CONSTRUCCIÓN EN SITIO PROPIO REGULADOS POR EL DS Nº 49, DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DE DS Nº 105, DE 2014, Y EL DS Nº 1, DE 2011, TODOS DE VIVIENDA Y URBANISMO, PARA LOS DAMNIFICADOS POR EL SISMO Y POSTERIOR TSUNAMI DEL DÍA 16 DE SEPTIEMBRE DE 2015, QUE AFECTÓ A LA REGIÓN DE COQUIMBO, Y FIJA EL MONTO DE RECURSOS QUE DESTINARÁ AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092007&idVersion=2016-07-01>
-- Date: 2016-07-01 (LeyChile (BCN), versión «Texto Original» vigente desde el 1 de julio de 2016 (2016-07-01); publicada en el Diario Oficial el 1 de julio de 2016, promulgada el 24 de junio de 2016)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092007&idVersion=2016-09-09>
+- Date: 2016-09-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de septiembre de 2016 (2016-09-09))
 - Text layer: html
 - Units: full text (no article headings found)
