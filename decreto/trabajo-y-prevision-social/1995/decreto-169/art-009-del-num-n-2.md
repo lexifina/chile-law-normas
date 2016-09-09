@@ -11,5 +11,8 @@ e) Becas de Estudio: En caso de extrema necesidad económica, así calificada po
 f) Ayuda Médica: Se concederá en caso de enfermedad grave y tratamiento médico prolongado de alto costo, así calificada por el Consejo Administrativo, a fin de complementar las prestaciones contempladas en el artículo 8°;
 g) Catástrofe: Se concederá en caso de daños graves a consecuencia de incendio, terremoto, inundación u otras catástrofes. Es requisito la comprobación de los hechos por parte del Jefe del Servicio de Bienestar; y
 h) Desgravamen: El fallecimiento de un afiliado extingue automáticamente las deudas que tuviere pendiente para con el Servicio por concepto de préstamos que éste le hubiere otorgado.
+i) Acuerdo unión civil: Se concederá una ayuda, por una sola vez, cuando el afiliado contraiga un acuerdo de unión civil.
+Si ambos contrayentes fueren afiliados, cada uno de ellos tendrá derecho a la ayuda.
+j) Ayuda social: Se concederá a los afiliados que no tengan posibilidad alguna de resolver sus problemáticas urgentes con recursos propios, este beneficio será previamente evaluado por la asistente social y autorizado por el Consejo de Administración.
 El monto de las ayudas contempladas en las letras a), b), c), d), e), f) y g) será determinado por el Consejo Administrativo, conforme a lo señalado en la letra g) del artículo 29 del Reglamento General.
 Sin perjuicio de lo que se dispone en el artículo siguiente, en todos los casos que las circunstancias lo justifiquen, el Consejo podrá encomendar la comprobación de los hechos a que se refiere esta disposición al Jefe del Servicio de Bienestar.
