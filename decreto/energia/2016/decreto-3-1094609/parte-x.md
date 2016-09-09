@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 9 de agosto de 2016, a don Hermann Alfred Balde Sepúlveda, cédula nacional de identidad N° 15.312.131-1, ingeniero en recursos naturales renovables, como Secretario Regional Ministerial de Energía de la Región de Valparaíso, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Energía, en calidad de suplente, con asiento en la ciudad de Valparaíso.
+2.- Don Hermann Alfred Balde Sepúlveda, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
