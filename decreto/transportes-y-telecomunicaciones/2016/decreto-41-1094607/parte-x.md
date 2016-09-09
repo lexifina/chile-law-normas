@@ -1,0 +1,1 @@
+Acéptase a contar 20 de abril de 2016, la renuncia voluntaria a don Enrique Ernesto Cárdenas Inostroza, RUN 10.983.150-6, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
