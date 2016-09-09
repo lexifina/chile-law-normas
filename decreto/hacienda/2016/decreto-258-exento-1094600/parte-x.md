@@ -1,0 +1,4 @@
+1.- Establécese el siguiente orden de subrogación del cargo de Secretario Regional Ministerial de Hacienda de la IX Región de la Araucanía, Directivo de planta grado 4° de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda:
+Primer subrogante: Don Marco Antonio Vásquez Ulloa, RUT N° 11.500.760-2, Tesorero Regional de la IX Región de la Araucanía, Directivo de planta grado 6° de la Escala Única de Sueldos;
+Segundo subrogante: Doña Lidia del Carmen Castillo Alarcón, RUT N° 6.761.772-K, Directora Regional del Servicio de Impuestos Internos IX Región de la Araucanía, Directivo de planta grado 5° de la Escala de Sueldos de las Instituciones Fiscalizadoras.
+2.- Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior regirá a contar desde la fecha del presente decreto sin esperar la total tramitación del mismo.
