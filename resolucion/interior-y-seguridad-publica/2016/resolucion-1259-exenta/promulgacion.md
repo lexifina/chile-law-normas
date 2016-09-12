@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en sitio web de Gobierno Transparente ley Nº 20.285, sobre Acceso a la Información Pública.- Andrés Jouannet Valderrama, Intendente Región de la Araucanía.- Nelson Hadad Abuhadba, Abogado, Jefe Departamento Jurídico, Intendencia Región de la Araucanía.
