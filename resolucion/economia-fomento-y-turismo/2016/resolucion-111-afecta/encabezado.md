@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS - CAF, QUE MODIFICA "PROGRAMA DE RECONSTRUCCIÓN URBANA Y PRODUCTIVA SUSTENTABLES", APRUEBA REGLAMENTO DE DICHO PROGRAMA Y DEJA SIN EFECTO RESOLUCIÓN (A) N° 72, DE 2016, DE CORFO (SIN TRAMITAR)
+Núm. 111 afecta.- Santiago, 19 de julio de 2016.
+Visto:
+1. El Acuerdo de Consejo N°2.869, de 2015, adoptado por el Honorable Consejo de esta Corporación en su Sesión de 5 de mayo de 2015, por la cual aprobó la creación de "Programa de Reconstrucción Urbana y Productiva Sustentables", ejecutado por resolución (E) N° 803, de 2015, del Vicepresidente Ejecutivo de Corfo.
+2. La resolución (E) N° 871, de 2015, del Gerente de Desarrollo Competitivo de Corfo, que aprobó el Reglamento del Programa citado en el visto anterior.
+3. El Acuerdo del Comité de Asignación de Fondos - CAF, adoptado en Sesión N° 15/2016, de 5 de julio de 2016, por el cual aprobó dejar sin efecto Acuerdo que indica y modificar el "Programa de Reconstrucción Urbana y Productiva Sustentables" o "Programa ChileReconstruye".
+4. Lo dispuesto en el artículo 3° de la Ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+5. Las facultades que me otorga la resolución (A) N° 91, de 2015, que aprueba el Reglamento del Comité de Asignación de Fondos - CAF y de los Comités de Asignación de Fondos Zonales - CAZ; la resolución (E) de Personal N° 219, de 2015, modificada por la resolución (E) de Personal N° 255, N° 293 y N° 300, todas de 2015 y N° 19 de 2016, que me asignó funciones como Gerente de Desarrollo Competitivo y lo establecido en la resolución N°1.600 de 2008, de la Contraloría General de la República.
+Resuelvo:
