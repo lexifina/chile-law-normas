@@ -1,0 +1,5 @@
+1. Apruébase la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondiente a la selección del mes de agosto, del llamado extraordinario del Programa de Protección del Patrimonio Familiar, Título II, Mejoramiento de la Vivienda, dispuesto en el resuelvo Nº 1 de la resolución exenta Nº 360 (V. y U.), de 2016 y sus modificaciones, la que se adjunta y se entenderá formar parte integrante de esta resolución. Fíjase además el número de postulantes seleccionados, de acuerdo a la distribución de recursos efectuada en el resuelvo número 2 de la presente resolución, para la Región de Coquimbo, según se indica en la siguiente tabla:
+.
+2. Apruébase el monto de los recursos asignados en la selección del mes de agosto, del llamado dispuesto por la resolución exenta Nº 360 (V. y U.), de 2016, conforme al cuadro siguiente:
+.
+3. Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al resuelvo Nº 1 de esta resolución.
