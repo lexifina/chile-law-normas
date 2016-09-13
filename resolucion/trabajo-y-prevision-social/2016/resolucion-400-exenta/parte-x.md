@@ -1,0 +1,1 @@
+Por resolución exenta Nº 400, de 23 de agosto de 2016, del Director Nacional del Instituto de Previsión Social, se aprueba para el Instituto de Previsión Social, el Instructivo Institucional denominado "Procedimiento de Seguridad Desarrollo de Aplicaciones Informáticas", que consta de (30) páginas, que se adjunta como parte integrante de la presente resolución exenta.
