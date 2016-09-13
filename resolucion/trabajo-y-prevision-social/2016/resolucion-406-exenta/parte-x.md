@@ -1,0 +1,1 @@
+Por resolución exenta Nº 406, de 24 de agosto de 2016, del Director Nacional del Instituto de Previsión Social, se califica como Trabajo Pesado, la labor de "Técnico Paramédico", desempeñada para el empleador "Servicio de Salud Osorno - Hospital Base San José Osorno", por doña Patricia Edith Kahler Andrade.
