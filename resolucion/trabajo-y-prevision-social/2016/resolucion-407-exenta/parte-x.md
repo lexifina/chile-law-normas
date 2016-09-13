@@ -1,0 +1,1 @@
+Por resolución exenta Nº 407, de 24 de agosto de 2016, del Director Nacional del Instituto de Previsión Social, se califica como Trabajo Pesado, la labor de "Operador Máquina Lavadora de Electrodos" y de "Operador Máquina Lavadora de Cátodos", desempeñada para el empleador "Codelco Chile, División Potrerillos", por don José Jofré Díaz.
