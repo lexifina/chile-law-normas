@@ -1,0 +1,1 @@
+Por resolución exenta Nº 408, de 24 de agosto de 2016, del Director Nacional del Instituto de Previsión Social, se califica como Trabajo Pesado, la labor de "Operario Subterráneo", "Operario Mina" y "Minero", desempeñada para el empleador "Compañía Minera Zaldívar Limitada", por don Carlos Alexis Veragua Zepeda.
