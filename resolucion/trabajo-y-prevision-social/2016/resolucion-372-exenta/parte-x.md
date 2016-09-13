@@ -1,0 +1,1 @@
+Por resolución exenta Nº 372, de 2 de agosto de 2016, del Director Nacional del Instituto de Previsión Social, se dispone "Décima Tercera Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio del Artículo 1º Ley Nº 20.874", por el monto único y total que en dicha nómina se consigna.
