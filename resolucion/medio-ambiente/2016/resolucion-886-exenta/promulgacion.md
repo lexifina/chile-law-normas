@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, en un diario de circulación nacional y en la página electrónica del Ministerio del Medio Ambiente y archívese.- Paloma Infante Mujica, Subsecretaria (S) del Medio Ambiente.
