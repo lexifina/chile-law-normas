@@ -1,0 +1,2 @@
+Artículo primero: Reemplácese el inciso final del artículo 1° , del artículo primero, de la resolución exenta N° 571, de 2016 , de la CNE por el siguiente:
+"Sin perjuicio de lo señalado precedentemente, tratándose de los miembros señalados en las letras b, c, y d del inciso segundo, una vez designados, podrán ser subrogados por otros integrantes del Consejo, Panel o Tribunal, respectivamente, lo que será informado al Presidente del Comité.".
