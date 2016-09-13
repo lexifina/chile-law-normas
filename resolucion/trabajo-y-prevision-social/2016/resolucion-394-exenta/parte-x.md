@@ -1,0 +1,1 @@
+Por resolución exenta Nº 394, de 19 de agosto de 2016, se califica como Trabajo Pesado, la labor de "Oficial Motorista Embarcado", desempeñada para el empleador "Camanchaca Pesca Sur S.A.", por don Luis Flores Tapia.
