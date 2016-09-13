@@ -1,0 +1,1 @@
+Artículo segundo: Notifíquese la presente resolución a los miembros del Comité Especial de Nominaciones, al Presidente del Directorio del CDEC-SIC y CDEC-SING, mediante correo electrónico y publíquese en el Diario Oficial y en el sitio de dominio electrónico de la Comisión Nacional de Energía, www.cne.cl.
