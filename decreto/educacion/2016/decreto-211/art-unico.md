@@ -1,0 +1,3 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica o Pintoresca al "Conjunto Habitacional Lastarria", ubicado entre calle Caupolicán por el suroriente, Avenida 18 de Septiembre por el surponiente, calle Pedro Aguirre Cerda por el norponiente y Avenida José Victorino Lastarria por el noroeste, en la comuna y provincia de Arica, región Arica y Parinacota.
+El área protegida relativa a la zona típica, tiene una superficie aproximada de 15.038,64 m2 (1,5 ha), como se grafica en el polígono con los números 1 - 2 - 3 - 4 - 5 - 1, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
+.
