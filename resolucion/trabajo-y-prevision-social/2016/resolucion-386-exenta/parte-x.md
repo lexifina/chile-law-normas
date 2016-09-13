@@ -1,0 +1,1 @@
+Por resolución exenta Nº 386, de 11 de agosto de 2016, se aprueba Contrato de Comodato entre la Ilustre Municipalidad de Paredones y el Instituto de Previsión Social, respecto de inmueble ubicado en calle Doctor Moore Nº 15, de la comuna de Paredones, suscrito el 26 de julio de 2016.
