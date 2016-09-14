@@ -1,0 +1,10 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO/A REGIONAL MINISTERIAL DE JUSTICIA DE LA REGIÓN DE VALPARAÍSO Y DEJA SIN EFECTO DECRETO EXENTO QUE INDICA
+Santiago, 5 de septiembre de 2016.- Hoy se decretó lo que sigue:
+Núm. 1.899 exento.
+Vistos:
+En lo dispuesto en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que Fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en el decreto Nº 337, de 22 de abril de 2014; y en el decreto exento Nº 2.538, de 23 de julio de 2015, ambos del Ministerio de Justicia y Derechos Humanos; y en el oficio ordinario Nº 724, de 14 de julio de 2016, del Intendente Regional de la Región de Valparaíso.
+Considerando:
+1.- Que mediante el citado decreto exento Nº 2.538, de 23 de julio de 2015, de esta Cartera de Estado, se designó el correspondiente orden de subrogancia para el cargo del Secretario/a Regional Ministerial de Justicia de la Región de Valparaíso.
+2.- Que en virtud del decreto Nº 337, de 22 de abril de 2014, del Ministerio de Justicia y Derechos Humanos, se nombró en el cargo de Secretario/a Regional Ministerial de Justicia de la Región de Valparaíso, a doña Paz Alexandra Anastasiadis Le Roy, RUN Nº 15.383.827-5.
+3.- Que por medio del oficio ordinario Nº 724, de 14 de julio de 2016, del Intendente Regional de la Región de Valparaíso, se autorizó una nueva terna de subrogación para el cargo señalado, por lo cual resulta necesario dejar sin efecto el decreto exento Nº 2.538, de 23 de julio de 2015, del Ministerio de Justicia y Derechos Humanos.
+Decreto:
