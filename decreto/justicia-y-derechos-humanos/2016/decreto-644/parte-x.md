@@ -1,0 +1,1 @@
+Exclúyase a don Farah del Carmen Abueid Charad, RUN Nº 7.765.440-2, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 467, de 2003, del Ministerio de Justicia , por la causal contemplada en el artículo 22 número 10 del Libro IV del Código de Comercio.
