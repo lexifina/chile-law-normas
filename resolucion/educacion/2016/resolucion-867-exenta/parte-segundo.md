@@ -1,1 +1,0 @@
-Artículo segundo: Establézcase que todas las facultades que se han delegado por medio de la presente resolución exenta incluyen la de suscribir, rectificar, modificar, complementar, invalidar, revocar y, en general, dictar todos los actos administrativos que se deriven y/o sean relativos al acto principal.
