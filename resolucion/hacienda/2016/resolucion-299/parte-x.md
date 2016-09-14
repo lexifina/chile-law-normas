@@ -1,0 +1,2 @@
+Apruébase la disolución anticipada de la empresa bancaria denominada Deutsche Bank (Chile), desde que quede legalizada esta Resolución, el nombramiento de la comisión liquidadora individualizada en el numeral 5º de los vistos y revóquese la resolución Nº 115, de 29 de agosto de 2000 . Elimínese el Código 052 asignado a Deutsche Bank (Chile).
+Cúmplase con lo previsto en el inciso segundo del artículo 31 del DFL Nº 3 que fija el texto refundido, sistematizado y concordado de la Ley General de Bancos.-
