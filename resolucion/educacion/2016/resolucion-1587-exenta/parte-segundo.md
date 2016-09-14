@@ -1,0 +1,9 @@
+Artículo segundo: Deléguense en el/la Jefe/a de la División Fiscalía, o en quien lo subrogue, las siguientes funciones:
+1. Conocer y resolver los recursos de reclamación administrativa, en los casos de sobreseimientos o aquellos en que las sanciones a aplicar correspondan a las dispuestas en las letras a), b) y c) del artículo 73 de la ley Nº 20.529.
+2. Interpretar administrativamente, en materias de su competencia, las leyes, reglamentos y normas técnicas que rigen a las entidades y materias fiscalizadas, elaborar instrucciones de general aplicación y dictar órdenes para su cumplimiento, en el ámbito propio de la División de Fiscalía, conforme lo dispuesto en el artículo 100 letra g) de la ley Nº 20.529.
+3. Emitir oficios necesarios para el retiro de actos administrativos de la Superintendencia de Educación, desde la Contraloría General de la República.
+4. Solicitar pronunciamientos o informes a instituciones públicas.
+5. Responder solicitudes o requerimientos que presenten instituciones públicas y/o privadas a la Superintendencia de Educación.
+6. Conocer y resolver los recursos ordinarios y extraordinarios que dispone la ley Nº 19.880, que se relacionen con sobreseimientos o con las sanciones señaladas en el numeral 1 precedente, incluidos aquellos recursos que se pronuncien únicamente sobre la procedencia o no del reintegro.
+7. Conocer y resolver los recursos ordinarios y extraordinarios que dispone la ley Nº 19.880, en materias relativas al procedimiento de fiscalización de uso de recursos, según lo establecido en el artículo 100, letra h), de la ley Nº 20.529.
+8. Conocer y resolver los recursos ordinarios y extraordinarios que dispone la ley Nº 19.800, en el marco del procedimiento dispuesto en el artículo 6 letra d) del decreto con fuerza de ley Nº 2, de 1998, del Ministerio de Educación.

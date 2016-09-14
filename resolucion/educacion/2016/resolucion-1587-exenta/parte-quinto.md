@@ -1,0 +1,1 @@
+Artículo quinto: Las facultades a que se refiere la presente resolución exenta y que impliquen gastos, solo podrán ejercerse cuando exista disponibilidad presupuestaria certificada por el Departamento de Administración y Finanzas.
