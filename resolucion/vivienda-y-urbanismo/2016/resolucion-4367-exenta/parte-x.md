@@ -5,7 +5,7 @@ Tercera selección: 30 de septiembre de 2016.
 Cuarta selección: 28 de octubre de 2016.
 2.- La postulación a este llamado se podrá realizar en forma colectiva o individual.
 3.- En el llamado se distinguirán 2 etapas:
-a) Etapa preventiva: Cuyas postulaciones serán cada dos meses, iniciando en el mes de agosto del presente año, el cual está destinado a la reparación de los daños leves de las viviendas y se podrán presentar los siguientes tipos de proyectos:
+a) Etapa preventiva: Cuyas postulaciones serán mensuales, iniciando en el mes de agosto del presente año, el cual está destinado a la reparación de los daños leves de las viviendas y se podrán presentar los siguientes tipos de proyectos:
 3.1 Proyecto de Habitabilidad de la Vivienda:
 3.1.1 Calicata destinada a evaluar el daño existente por suelo salino, la cual será parte del informe diagnóstico.
 3.1.2 Obras de instalaciones destinadas a modificar y/o reparar instalaciones domiciliarias sanitarias dañadas, tanto en las redes de agua potable como de alcantarillado según estándar desarrollado por Serviu.
@@ -16,7 +16,7 @@ b) Etapa de reparación: Con postulaciones mensuales, al cual sólo podrán post
 3.3 Proyectos de Habitabilidad de la Vivienda: Serán los señalados en los puntos 3.1.2, 3.1.3, 3.1.4 cuando esas partidas requieran mayores obras.
 3.4 Proyecto de Mantención de la Vivienda: Serán los señalados en el punto 3.2 cuando esas partidas requieran mayores obras.
 3.5 Proyectos de Seguridad de la Vivienda: Reparaciones estructurales de más del 25% de los elementos soportantes de la vivienda, en casos de grietas, fisuras, desniveles, desaplomes, entre otros.
-Incremento de Subsidio para Regularización: Las modalidades de proyectos descritas anteriormente tendrán un incremento de hasta 20 UF adicionales para financiar las obras relacionadas con las adecuaciones constructivas exigidas por la DOM al momento de aprobar el permiso de edificación y recepcionar las obras.
+Incremento de Subsidio para Regularización: Las modalidades señaladas en la letra a), descritas anteriormente, tendrán un incremento de hasta 20 UF adicionales para financiar las obras relacionadas con las adecuaciones constructivas exigidas por la DOM al momento de aprobar el permiso de edificación y recepcionar las obras.
 4.- Los montos de recursos que se destinarán para la selección de los proyectos presentados en los concursos establecidos en el resuelvo número 1 de esta resolución, serán los dispuestos en la siguiente Tabla:
 El número de proyectos seleccionados en las regiones alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles, incluidos los servicios de asistencia técnica que correspondan.
 En caso que en alguna de las selecciones los recursos definidos no alcanzaren para atender la totalidad de las postulaciones ingresadas, la selección se efectuará considerando el orden de prelación que determine el puntaje de los postulantes, hasta enterar el total de los recursos disponibles.
