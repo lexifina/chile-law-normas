@@ -1,0 +1,1 @@
+Artículo primero: Establécense los plazos, requisitos y condiciones para declarar en construcción las nuevas instalaciones de generación y transmisión que se interconecten al sistema eléctrico en los términos del artículo 72º-17 de la Ley General de Servicios Eléctricos:
