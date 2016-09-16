@@ -1,0 +1,1 @@
+Modifícase el inciso cuarto del resuelvo 37 de la resolución exenta N° 3.823 (V. y U.), de fecha 1 de junio de 2015 , y sus modificaciones, en el sentido de reemplazar la locución "artículo 60" por la expresión "artículo 69, letra c)".
