@@ -1,0 +1,1 @@
+Artículo segundo: Las etapas siguientes del proceso declaración en construcción, relativas a la interconexión, puesta en servicio y operación de las Instalaciones Eléctricas serán reguladas oportunamente, a fin de dar cabal cumplimiento del artículo 72º-17 y vigésimo transitorio de la Ley Nº20.936.
