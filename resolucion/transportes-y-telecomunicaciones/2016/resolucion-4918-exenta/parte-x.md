@@ -1,0 +1,3 @@
+1.- Prohíbase el 16 de septiembre de 2016, entre las 13:00 y las 24:00 horas y el 17 de septiembre de 2016, entre las 08:00 y las 13:00 horas, la circulación de vehículos de carga de dos o más ejes, en las vías, tramos y sentidos de tránsito que se indican a continuación:
+2. Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y de los tramos de vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+3. Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
