@@ -1,0 +1,1 @@
+1°. Apruébese la "Ordenanza para la extracción de Áridos en Cauces y Álveos de Cursos Naturales de Agua que constituyen Bienes Nacionales de Uso Público y en Pozos Lastreros de Propiedad Particular en la comuna de Panquehue" y sus respectivos anexos.
