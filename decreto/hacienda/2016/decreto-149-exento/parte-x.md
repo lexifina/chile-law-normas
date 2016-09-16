@@ -3,7 +3,7 @@ REGIÓN METROPOLITANA
 Arquitectos:
 - Makarena Sofía Castro Grell.
 - María Teresa Valdivia Moya.
-- Sergio Rodrigo Henríquez Mondaca.
+- Sergio Rodrigo Henríquez Moncada.
 - Ana Carolina Zamorano Cáceres.
 - Juan Pablo Ollarzú Alcaíno.
 - Christian Walter Gabriel Dmytriw.
