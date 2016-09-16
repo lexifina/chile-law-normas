@@ -1,0 +1,9 @@
+APRUEBA Y OFICIALIZA CLASIFICACIÓN DE ESPECIES SEGÚN ESTADO DE CONSERVACIÓN, DUODÉCIMO PROCESO
+Núm. 16.- Santiago, 3 de junio de 2016.
+Visto:
+El artículo 32 N° 6 de la Constitución Política de la República; la ley N° 19.300 sobre Bases Generales del Medio Ambiente; el DS N° 29 de 2011, del Ministerio del Medio Ambiente , Reglamento para la Clasificación de Especies Silvestres según Estado de Conservación; el acuerdo N° 3/2016, de 16 de mayo de 2016, del Consejo de Ministros para la Sustentabilidad; los antecedentes que conforman el expediente del duodécimo proceso de clasificación de especies silvestres; la resolución N° 1.600, de 2008, que fija normas sobre exención del trámite de toma de razón, y la demás normativa aplicable, y
+Considerando:
+1. Que de conformidad con lo dispuesto en el artículo 30 del DS N° 29, de 2011, del Ministerio del Medio Ambiente, con el pronunciamiento del Consejo de Ministros para la Sustentabilidad, la propuesta de clasificación de especies silvestres según su estado de conservación será elevada al Presidente de la República para su aprobación y se oficializará mediante decreto supremo.
+2. Que, por acuerdo N° 3/2016, de 16 de mayo de 2016, el Consejo de Ministros para la Sustentabilidad se pronunció favorablemente respecto a la propuesta definitiva de clasificación de especies elaborada en el marco del duodécimo proceso de clasificación, la que fue sometida a consideración de la Presidenta de la República por intermedio de este Ministerio.
+3. Que la referida propuesta de clasificación de especies fue elaborada en conformidad a los criterios y siguiendo el procedimiento previsto al efecto por el Reglamento para la Clasificación de Especies Silvestres, aprobado por el DS N° 29, de 2011, del Ministerio del Medio Ambiente, en conformidad a lo dispuesto en el artículo 37 de la ley 19.300,
+Decreto:
