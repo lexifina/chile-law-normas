@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 15 de julio de 2016, la renuncia voluntaria presentada por doña Tarcila Piña Riquelme, cédula de identidad Nº 12.842.840-2, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Coquimbo, Grado 5º de la EUS, planta del estamento directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Tarcila Piña Riquelme no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
