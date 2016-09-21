@@ -1,0 +1,9 @@
+ESTABLECE PERIODO DE DESCANSO PARA LA AGRUPACIÓN DE CONCESIONES DE ACUICULTURA DE SALMÓNIDOS ACS Nº 44, EN LA XII REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA
+Núm. 7.428 exenta.- Valparaíso, 8 de septiembre de 2016.
+Vistos:
+La H.E/DSA/Nº089083, de la Jefa de Departamento de Salud Animal; la solicitud de fecha 29 de julio de 2016 de los representantes de las empresas integrantes de la ACS Nº 44, y antecedentes acompañados a la misma, lo dispuesto en el DFL Nº 5, de 1983; el DS 430, de 1991 , que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.892, Ley General de Pesca y Acuicultura y sus modificaciones; el DS Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo; la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los actos de los órganos de la Administración del Estado; las resoluciones exentas Nº 2.473 y 1.064, ambas de la Subsecretaría de Pesca y Acuicultura y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1º Que de conformidad con lo dispuesto en el numeral Nº 52) del artículo 2º de La Ley General de Pesca y Acuicultura, la Subsecretaría de Pesca y Acuicultura estableció por las resoluciones exentas N os 2.473 y 1.064, citadas en Vistos, las agrupaciones de concesiones de acuicultura de salmónidos en las Regiones X, XI y XII.
+2º Que de acuerdo con lo señalado en las disposiciones legales antes citadas, este Servicio debe fijar por resolución los periodos de descanso para dichas agrupaciones de concesiones.
+3º Que en virtud del artículo 58 G del DS Nº 319 , mencionado en Vistos, los descansos sanitarios en las agrupaciones de concesiones serán de tres meses entre periodos de producción coordinados.
+Resuelvo:
