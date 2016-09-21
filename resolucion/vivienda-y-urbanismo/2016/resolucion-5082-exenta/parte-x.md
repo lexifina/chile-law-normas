@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 2.977 (V. y U.), de fecha 9 de mayo de 2016 , mediante la cual se realiza el primer llamado a postulación nacional en condiciones especiales del año 2016, en la siguiente forma:
+1. Modifícase la resolución exenta Nº 2.977 (V. y U.), de fecha 9 de mayo de 2016, mediante la cual se realiza el primer llamado a postulación nacional en condiciones especiales del año 2016, en la siguiente forma:
 1.1 Sustitúyese en el resuelvo 3 la locución "hasta el 17 de junio de 2016,", por la siguiente: "hasta los días 17 de junio, 14 de septiembre y 30 de noviembre de 2016.".
 1.2 Agrégase a continuación de la tabla existente en el resuelvo 4 la siguiente, suprimiendo la nota que aparece a continuación de la tabla antes aludida.
 .
