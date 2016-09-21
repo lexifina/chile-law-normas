@@ -1,8 +1,0 @@
-Por resolución Nº 3.008 exenta, de 11 de noviembre de 2014, de esta Subsecretaría, autorízase a Cecilia Aurora Salinas Álvarez E.I.R.L. para continuar desarrollando las actividades pesqueras extractivas con la nave "CHRISTINA S", cuyas características náuticas son las siguientes:
-Matrícula 1787
-Eslora de arqueo (m) 16.56
-T.R.G (nacional) 48.22
-Manga (m) 6.60
-La peticionaria podrá desarrollar actividades extractivas con la nave individualizada precedentemente, en las áreas marítimas comprendidas desde la XV a X Regiones, Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández, por fuera del área de reserva artesanal, donde podrá capturar, con palangre y enmalle, el recurso hidrobiológico Albacora o Pez espada.
-Autorízase a Cecilia Aurora Salinas Álvarez E.I.R.L. para ampliar actividades pesqueras extractivas con la nave antes individualizada, en el área marítima comprendida entre la XV a X Regiones, Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández, por fuera del área de reserva artesanal, con palangre y enmalle, sobre los recursos hidrobiológicos Marlín azul, Zuncho o Agujas, Marlín negro, Marlín rayado, Marlín trompa corta, Marlín, Pez vela o agujas, Atún aleta amarilla, Atún aleta larga, Atún chauchera, Atún de aleta azul, Atún de aleta azul amarilla, Atún ojos grandes, Peto, Tollo, Tiburón o Fume o Peje humo o Cazón, Marrajo dentudo, Tiburón sardinero, Azulejo, Pejezorro, Dorado de altura, Pez sol, Pez luna, Oilfish, Vidriola.
-Déjanse sin efecto las resoluciones exentas Nº 1.076, de 1998 , Nº 204, de 2000 , Nº 3.095, de 2003 , Nº 2.609 de 2007 y Nº 3.337, de 2010 .
