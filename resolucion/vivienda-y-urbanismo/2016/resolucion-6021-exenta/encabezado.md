@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN N° 2.143 EXENTA (V. Y U.), DE 2016, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS Y APRUEBA NÓMINA DE PROYECTOS SELECCIONADOS CORRESPONDIENTE AL MES DE JULIO DEL AÑO 2016
+Santiago, 15 de septiembre de 2016.- Hoy se resolvió lo que sigue:
+Núm. 6.021 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N° 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones;
+c) La resolución exenta N° 2.143 (V. y U.), de fecha 7 de abril de 2016, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos, y
+Considerando:
+a) Que mediante la resolución señalada en el Visto c) precedente, se llamó a concurso en condiciones especiales, a nivel nacional, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de Postulación Colectiva, a proyectos de Construcción en Nuevos Terrenos, que obtuvieran su calificación hasta el último día hábil de los meses de abril, mayo, junio y julio de 2016, que para este caso corresponde al día 29 de julio de 2016;
+b) La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el Visto c) precedente, dicto la siguiente:
+Resolución:
