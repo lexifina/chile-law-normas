@@ -1,0 +1,2 @@
+1º Desígnase a don Rodrigo Aranda Lagos, RUT Nº 7.560.656-7, a contar desde la fecha de la presente resolución, integrante subrogante del Subsecretario de Hacienda en el Comité de Minería No Metálica, de la Corporación de Fomento de la Producción.
+2º Por razones impostergables de buen servicio, el señor Aranda Lagos asumirá sus funciones a contar desde la fecha antes señalada, sin esperar la total tramitación de la presente resolución.
