@@ -1,0 +1,1 @@
+Segundo: El objeto del proyecto de explotación es implementar un sistema de calefacción y agua caliente sanitaria para el Hotel Termas de Puyehue en base a un proyecto de energía geotérmica de baja entalpía.
