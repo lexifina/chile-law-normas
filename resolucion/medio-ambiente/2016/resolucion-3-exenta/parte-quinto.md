@@ -1,1 +1,0 @@
-Artículo quinto. Efectos del incumplimiento de las instrucciones y normas de carácter general. El incumplimiento de la presente instrucción será sancionada de acuerdo a lo dispuesto en la Ley Orgánica de la Superintendencia del Medio Ambiente.
