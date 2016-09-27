@@ -1,0 +1,1 @@
+Artículo segundo : En todo lo no modificado mediante el presente acto administrativo, continúan vigentes las Bases Administrativas, Técnicas y Anexos aprobados mediante resolución exenta N° 3.904, de 2016, del Ministerio de Educación.
