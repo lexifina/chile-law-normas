@@ -1,1 +1,0 @@
-Artículo primero. Destinatarios. Se aplicará la presente instrucción a las fuentes afectas al decreto supremo Nº 28, de 2013, del Ministerio del Medio Ambiente, y a las fuentes afectas al decreto supremo Nº 37 de 2013, del Ministerio del Medio Ambiente.
