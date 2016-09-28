@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 11 de agosto de 2016, por el plazo que le resta, hasta cumplirse el día 12 de mayo de 2018, a don Jaime Arancibia Mattar, abogado, cédula nacional de identidad N° 10.448.842-0, en el cargo de Ministro Titular Abogado, en el Tribunal de Defensa de la Libre Competencia.
