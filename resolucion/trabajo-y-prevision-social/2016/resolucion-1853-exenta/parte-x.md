@@ -1,0 +1,1 @@
+Declárase que a contar del día 11 de junio de 2016, se incorporan como miembros del Consejo Técnico de Inversiones, designados por el Banco Central de Chile, el Sr. Rodrigo Andrés Cerda Norambuena, en calidad de Consejero Titular, y la Sra. Catherine Carolina Tornel León, en calidad de Consejero Suplente.
