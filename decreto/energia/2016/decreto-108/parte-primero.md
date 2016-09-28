@@ -1,0 +1,1 @@
+Primero. Otórgase a Empresas Lipigas S.A., RUT 96.928.510-K, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en las comunas de Puerto Montt y Puerto Varas, Región de Los Lagos, en la zona definida en el artículo quinto del presente decreto.

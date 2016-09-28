@@ -1,0 +1,2 @@
+Tercero. El punto de inyección de suministro a la red de distribución se proyecta ejecutar en la comuna de Puerto Montt, de acuerdo con lo indicado en los Planos LP_PM/PV_003, Rev. C, Lámina 05 de 07, y LP_PM/PV_005, Rev. C. El lugar donde se proyecta el punto de inyección se indica en la Tabla 3, en coordenadas UTM, Datum WGS84-Huso 18 Sur, referidas a la Carta del Instituto Geográfico Militar H-051.
+.
