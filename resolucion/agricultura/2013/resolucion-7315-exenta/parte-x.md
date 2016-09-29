@@ -7,12 +7,10 @@ Temporada de crecimiento: Período del año en que las plantas tienen un crecimi
 2.1. Las siguientes especies deberán cumplir con Cuarentena Predial, independiente del origen, en Estación Cuarentenaria 2, bajo las condiciones de aislamiento artificial y físico establecidas por el Servicio y por el periodo de cuarentena mínimo que a continuación se señala, y es extensiva a todas aquellas especies que como resultado del Análisis de Riesgo de Plagas califiquen para la aplicación de esta medida del manejo del riesgo:
 2.1.1. Plantas, excepto semillas:
 .
-2.2. Cumplirán Cuarentena Predial aquellos envíos correspondientes a:
+2.2. Cumplirán Cuarentena Predial aquellos envíos
+correspondientes a:
 a. Las especies establecidas en el número 2.1. de esta resolución.
-b. El remanente del envío fraccionado y destinado a Cuarentena de
-Filtro: De acuerdo a los criterios definidos en la normativa
-vigente que establece regulaciones para ingreso de material vegetal
-a Nivel de Cuarentena Posentrada Absoluta y de Filtro.
+b. El remanente del envío fraccionado y destinado a Cuarentena de Filtro: De acuerdo a los criterios definidos en la normativa vigente que establece regulaciones para ingreso de material vegetal a Nivel de Cuarentena Posentrada Absoluta y de Filtro.
 2.3. Una vez verificada la normativa general y si las plantas para plantar deben cumplir con Cuarentena Predial, el Importador deberá entregar una Solicitud de Evaluación del Lugar de Cuarentena sujeto a consideración, en formato original, en la Oficina del Servicio bajo cuya jurisdicción se encuentre ubicada la estructura de confinamiento postulante, una vez que se dé cumplimiento a todas las disposiciones establecidas por el Servicio. En la solicitud se debe incluir un croquis de la ubicación del lugar de cuarentena y la disposición del material en contenedores dentro de la nave.
 2.4. El Importador deberá dar cumplimiento a las siguientes condiciones o características del Lugar de Cuarentena Predial propuesto, a objeto de mantener condiciones óptimas de aislamiento y resguardo, considerando para tal efecto todas las vías de transferencia y diseminación, para:
 a. Prevenir y evitar en forma permanente el escape de cualquier plaga cuarentenaria asociada,
@@ -39,12 +37,12 @@ En la estructura soportante se podrán usar los siguientes materiales en forma a
 . Madera, cepillada, impregnada, seca -con humedad menor al 20%-, pintada con pintura para exterior blanca,
 U otros materiales que garanticen el aislamiento, evaluados y autorizados previamente por la División técnica del Servicio.
 b. Revestimiento y Cubierta: se podrán usar en forma alternativa o combinados los siguientes materiales:
-b.1. Malla antiáfido de una densidad de 50 mesh como mínimo (20x10
-hebras/cm²).
-b.2. Cobertores de materiales impermeables y continuos que cumplan con:
-Resistencia física, superior a la duración de la cuarentena
-establecida, en prevención de la necesidad de prolongar el tiempo
-de cuarentena.
+b.1. Malla antiáfido de una densidad de 50 mesh como mínimo
+(20x10 hebras/cm²).
+b.2. Cobertores de materiales impermeables y continuos que
+cumplan con: Resistencia física, superior a la duración
+de la cuarentena establecida, en prevención de la
+necesidad de prolongar el tiempo de cuarentena.
 . Vidrio,
 . Plásticos rígidos (Policarbonato, PVC),
 . Plásticos flexibles (Polietileno de un grosor de a lo menos 0,2 micrones y con tratamiento UV)
@@ -62,8 +60,9 @@ g.1. Puertas: Debe contar con dos puertas, exterior-antecámara y antecámara-na
 . Metal liso, pintado con pintura lavable e impermeable,
 . Aluminio liso,
 . Policarbonato,
-. U otros materiales que garanticen el aislamiento, evaluados y
-autorizados previamente por la División técnica del Servicio.
+. U otros materiales que garanticen el aislamiento,
+evaluados y autorizados previamente por la División
+técnica del Servicio.
 El resto del cuerpo de las puertas deberá estar conformado por algunos de los materiales descritos en 2.4.3.1.b. Revestimientos y cubierta.
 g.2. Marcos: Deben tener la misma materialidad que el borde perimetral de las puertas, y estar constituidos por dos piezas dispuestas en un ángulo de 90º formando una "L" en toda su extensión.
 g.3. Cierre Hidráulico: Debe contar con un quicio hidráulico o sistema para que las puertas vuelvan a su posición de cierre.
@@ -81,84 +80,99 @@ b. Solución Desinfectante: Corresponde a:
 . Otras evaluadas y autorizadas por la División técnica del Servicio.
 No se encuentra autorizado el uso de hipoclorito de sodio.
 2.4.3.4. Nave: Zona donde se encuentran establecidos los materiales cuarentenados; siendo ésta de uso exclusivo para cada envío, disponiéndose de una superficie que permita:
-. Establecer la totalidad del material cuarentenado (incluidos los
-posteriores incrementos).
-. Facilitar la inspección por parte del Servicio, permitiendo el
-libre acceso a cada una de las unidades que conforman la cuarentena.
-. Disponer en hileras y con pasillos de acceso los materiales
-cuarentenados, considerando la/s especie/s establecida/s, de
-acuerdo a lo descrito en la resolución que Autoriza Cuarentena
+. Establecer la totalidad del material cuarentenado
+(incluidos los posteriores incrementos).
+. Facilitar la inspección por parte del Servicio,
+permitiendo el libre acceso a cada una de las
+unidades que conforman la cuarentena.
+. Disponer en hileras y con pasillos de acceso los
+materiales cuarentenados, considerando la/s
+especie/s establecida/s, de acuerdo a lo descrito
+en la resolución que Autoriza Cuarentena
 Posentrada.
-. Disponer de una zona de acceso a la nave correspondiente a un
-espacio libre de material cuarentenado y contiguo a la zona de
-ingreso a la nave, de a lo menos 5 m. de ancho por 2 m. de
-profundidad. En esta zona se debe ubicar un gabinete que contenga
-las herramientas, vestimenta desechable e implementos; y un mesón
-para uso del personal SAG.
-a. Contenedores definitivos: Considerando el desarrollo del
-material durante todo el periodo de cuarentena, con excepción
-de aquellos que requieran ser establecidos en su fase inicial
-en condiciones de almácigo (speedling). El Servicio podrá
-solicitar la utilización de mesones o plataformas para ubicar
-los contenedores en atención a las características específicas
-del desarrollo vegetativo de los materiales cuarentenados, de
-forma de facilitar las inspecciones fitosanitarias, y cumplir
-con las disposiciones establecidas para las plagas bajo Control
-Oficial en el país.
-b. Sistema de riego tecnificado: Que evite el escurrimiento del
-agua hacia fuera de la nave de cuarentena, previniendo la
-infiltración de agua al perfil del suelo. Se debe disponer de
-una fuente de suministro de agua ubicada en la nave de
-cuarentena, a objeto de contar con agua para realizar algunos
-manejos, de ser requeridos.
-c. Herramientas: Serán utilizadas para la toma de muestra por
-parte del Servicio y que deben incluir a lo menos tijera de
-podar y pala; de uso exclusivo para la cuarentena y
-desinfectadas periódicamente con los productos descritos
-2.4.3.3.b. o Hipoclorito de Sodio al 7%.
-d. Vestimenta: Buzos y guantes desechables para las personas
-autorizadas que ingresen a la Estación Cuarentenaria 2; y botas
-de goma u otro calzado adecuado para los Operadores de la
-cuarentena (dispuestas en la ante cámara). Para el caso de los
-materiales vegetales establecidos sobre mesones, se autorizará
-el uso de delantales desechables.
+. Disponer de una zona de acceso a la nave
+correspondiente a un espacio libre de material
+cuarentenado y contiguo a la zona de ingreso a
+la nave, de a lo menos 5 m. de ancho por 2 m.
+de profundidad. En esta zona se debe ubicar
+un gabinete que contenga las herramientas,
+vestimenta desechable e implementos; y un
+mesón para uso del personal SAG.
+a. Contenedores definitivos: Considerando el desarrollo
+del material durante todo el periodo de cuarentena,
+con excepción de aquellos que requieran ser
+establecidos en su fase inicial en condiciones de
+almácigo (speedling). El Servicio podrá solicitar
+la utilización de mesones o plataformas para ubicar
+los contenedores en atención a las características
+específicas del desarrollo vegetativo de los
+materiales cuarentenados, de forma de facilitar
+las inspecciones fitosanitarias, y cumplir con las
+disposiciones establecidas para las plagas bajo
+Control Oficial en el país.
+b. Sistema de riego tecnificado: Que evite el
+escurrimiento del agua hacia fuera de la nave de
+cuarentena, previniendo la infiltración de agua al
+perfil del suelo. Se debe disponer de una fuente
+de suministro de agua ubicada en la nave de
+cuarentena, a objeto de contar con agua para
+realizar algunos manejos, de ser requeridos.
+c. Herramientas: Serán utilizadas para la toma de
+muestra por parte del Servicio y que deben incluir
+a lo menos tijera de podar y pala; de uso exclusivo
+para la cuarentena y desinfectadas periódicamente
+con los productos descritos 2.4.3.3.b. o Hipoclorito
+de Sodio al 7%.
+d. Vestimenta: Buzos y guantes desechables para las
+personas autorizadas que ingresen a la Estación
+Cuarentenaria 2; y botas de goma u otro calzado
+adecuado para los Operadores de la cuarentena
+(dispuestas en la ante cámara). Para el caso de los
+materiales vegetales establecidos sobre mesones, se
+autorizará el uso de delantales desechables.
 e. Implementos:
-e.1 Dispositivo asperjador portátil, con solución desinfectante
-para manos (Alcohol al 70%, Alcohol gel) y para herramientas
-(las soluciones desinfectantes descritas para pediluvio en el
+e.1 Dispositivo asperjador portátil, con solución
+desinfectante para manos (Alcohol al 70%, Alcohol
+gel) y para herramientas (las soluciones
+desinfectantes descritas para pediluvio en el
 resuelvo 2.4.3.3.b).
-e.2 Depósito para restos vegetales, con tapa y de capacidad
-adecuada para contener materiales vegetales provenientes de la
-cuarentena.
-e.3 Depósito para ropa desechable, con tapa, para contener ropa
-utilizada en la cuarentena.
+e.2 Depósito para restos vegetales, con tapa y de
+capacidad adecuada para contener materiales
+vegetales provenientes de la cuarentena.
+e.3 Depósito para ropa desechable, con tapa, para
+contener ropa utilizada en la cuarentena.
 e.4 Libro de manejo, foliado.
-e.5 Materiales para toma de muestra, bolsas plásticas (medianas y
-grandes), papel absorbente, tubos de vidrio, alcohol al 70%,
-marcador permanente, entre otros.
-Los materiales clasificados en las letras c, d y e, deberán
-encontrarse descritos, inventariados, identificados en forma
-permanente, en buen estado y limpios.
-f. Sustratos (no incluye suelo): Aptos nematológicamente a través
-de Informe Fitosanitario Oficial, de acuerdo a la legislación
-de viveros vigente y para otras plagas bajo Control Oficial,
-cuando corresponda; pudiendo obviar el análisis nematológico y
-otros bajo Control Oficial para el caso de sustratos inertes,
-previa evaluación del Inspector SAG.
-g. Portainjertos e injertos: En cantidad requerida y encontrándose
-libre de plagas descritas en la reglamentación fitosanitaria de
-viveros de plantas nacional y la relacionada con los Controles
+e.5 Materiales para toma de muestra, bolsas plásticas
+(medianas y grandes), papel absorbente, tubos de
+vidrio, alcohol al 70%, marcador permanente,
+entre otros.
+Los materiales clasificados en las letras c, d y e,
+deberán encontrarse descritos, inventariados,
+identificados en forma permanente, en buen estado y
+limpios.
+f. Sustratos (no incluye suelo): Aptos
+nematológicamente a través de Informe Fitosanitario
+Oficial, de acuerdo a la legislación de viveros
+vigente y para otras plagas bajo Control Oficial,
+cuando corresponda; pudiendo obviar el análisis
+nematológico y otros bajo Control Oficial para el
+caso de sustratos inertes, previa evaluación del
+Inspector SAG.
+g. Portainjertos e injertos: En cantidad requerida
+y encontrándose libre de plagas descritas en la
+reglamentación fitosanitaria de viveros de plantas
+nacional y la relacionada con los Controles
 Oficiales vigentes, si corresponde.
-h. Desinfección de la Estación Cuarentenaria 2: Cuando ésta haya
-mantenido otra cuarentena en forma previa, o para las
-instalaciones que vayan a albergar especies adscritas a Control
-Oficial, cuando corresponda. Las desinfecciones deberán ser
-realizadas bajo la supervisión de personal del Servicio y con
-los productos descritos en 2.4.3.3.b.
+h. Desinfección de la Estación Cuarentenaria 2:
+Cuando ésta haya mantenido otra cuarentena en forma
+previa, o para las instalaciones que vayan a
+albergar especies adscritas a Control Oficial,
+cuando corresponda. Las desinfecciones deberán ser
+realizadas bajo la supervisión de personal del
+Servicio y con los productos descritos en 2.4.3.3.b.
 2.4.3.5. Cámara Frigorífica y lugares destinados a almacenar materiales vegetales por un determinado tiempo: Son aquellos lugares en los cuales por requerimiento del material y del Importador, deben disponerse bajo ciertas condiciones medioambientales especiales, manteniéndose bajo aislamiento y resguardo durante todo este período, la cual podrá ubicarse fuera de la Estación Cuarentenaria.
 2.4.3.6. El Servicio podrá establecer otras disposiciones específicas de operación, manejo, aislamiento y resguardo de las Estaciones Cuarentenarias, y/o para dar cumplimiento a la normativa de Controles Oficiales vigente, en consideración a las condiciones de los lugares donde las estaciones se encuentran ubicadas, quedando establecido en la resolución que autoriza la Cuarentena Posentrada.
-2.5. Una vez que la Solicitud de Evaluación de Lugar de Cuarentena
-Predial se ha recepcionado conforme, el personal del Servicio concurrirá al lugar propuesto por el Importador a objeto de inspeccionar y verificar que se cumpla con las condiciones de aislamiento establecidas en el número 2.4. de la presente resolución.
+2.5. Una vez que la Solicitud de Evaluación de Lugar de Cuarentena Predial se ha recepcionado conforme, el personal del Servicio concurrirá al lugar propuesto por el Importador a objeto de inspeccionar y verificar que se cumpla con las condiciones de aislamiento establecidas en el número 2.4. de la presente resolución.
 En caso que la solicitud de evaluación no se encuentre correctamente emitida, deberá ser rechazada a través de la dictación de la resolución correspondiente por el Jefe Oficina SAG.
 2.6. La emisión del Informe de Evaluación del Lugar de Cuarentena será de responsabilidad de la Oficina del Servicio correspondiente, luego de verificado en terreno el cumplimiento de las condiciones de aislamiento, condiciones fitosanitarias del sustrato y del material vegetal que se usará como portainjerto.
 Si el lugar de cuarentena es aprobado o rechazado se deberá dictar en ambos casos la resolución fundada que corresponda por el Director Regional. Una vez superado el incumplimiento detectado, el importador deberá reiniciar el proceso según lo descrito en el resuelvo número 2.3.
@@ -178,7 +192,7 @@ Si el lugar de cuarentena es aprobado o rechazado se deberá dictar en ambos cas
 2.20. La Contraparte Técnica y Operadores de la cuarentena, en representación del Importador, tienen la obligación de permitir el acceso a los Inspectores del Servicio, dando las facilidades necesarias para la inspección del material, así como dar cumplimiento a las medidas fitosanitarias y de manejo ordenadas por el SAG, las cuales quedarán establecidas en el Informe de Inspección y serán consideradas como una notificación para el cumplimiento de las medidas, en los plazos establecidos. Este documento deberá ser firmado por el Inspector del Servicio y por la Contraparte Técnica.
 2.21. El término de las restricciones cuarentenarias para el material sometido a Cuarentena Predial, se hará efectivo una vez que se cumpla con el período de cuarentena requerido para la/s especie/s y cuando todos los análisis de laboratorio realizados a la cuarentena demuestren la fitosanidad del material respecto a las plagas reglamentadas.
 El término de las restricciones cuarentenarias será requerido oficialmente por la oficina SAG a través de una solicitud de término, y será analizado y resuelto por el Director Regional, por medio de la Resolución de Término respectiva.
-2.22. La detección de plaga cuarentenaria durante el desarrollo de la Cuarentena Predial, implicará la destrucción de todo el envío, la cual se instruye mediante Resolución de Destrucción dictada por el Director Regional.
+2.22. La detección de plaga cuarentenaria durante el desarrollo de la Cuarentena Predial, esté o no asociada a la especie vegetal en la normativa vigente, podrá implicar la destrucción de todo el envío o parte de éste, y la adopción de otras medidas fitosanitarias necesarias para evitar el escape y dispersión al medio de la plaga detectada, medidas que serán determinadas previo análisis y evaluación de cada caso por parte del Servicio, siendo la ejecución de estas medidas de cargo del importador. La medida de destrucción deberá ser instruida mediante resolución emitida por el Servicio.
 2.23. Los procesos de término de las restricciones cuarentenarias, así como de las eliminaciones a solicitud de la Contraparte Técnica o destrucción por detección de plaga cuarentenaria, se encuentran descritos en la normativa vigente que establece los requisitos para el ingreso de material vegetal a Cuarentena Posentrada.
 2.24. Los envíos de materiales vegetales positivos a plaga cuarentenaria presente en Chile, serán resueltos por medio de la dictación de resoluciones emitidas por la División Técnica respectiva, siguiendo el mismo procedimiento descrito en la presente resolución y lo dispuesto en la normativa vigente que establece los requisitos para ingreso de material vegetal a Cuarentena Posentrada.
 3. La presente resolución entrará en vigencia para los nuevos ingresos de material bajo Cuarentena Posentrada Predial una vez publicada en el Diario Oficial, salvo las siguientes disposiciones que entrarán en vigencia 6 meses después de su publicación: 2.4.2.2. perímetro de seguridad; 2.4.3.1.a partes estructurales, en relación a materiales utilizados; 2.4.3.1.e. piso; 2.4.3.1.f. sistema colector y decantación de agua; 2.4.3.1.g.1. puertas, en relación a distancia mínima entre ellas; 2.4.3.1.g.2. marcos, en relación al ángulo perimetral; 2.4.3.1.g.3. cierre hidráulico; 2.4.3.3. dimensión ante cámara, 2.4.3.3.a. pediluvio, en relación a su dimensión. Durante la vacancia de esta normativa deberá aplicarse lo dispuesto en la resolución Nº 3.280, de 1999, en todo aquello que está normado relativo a estas materias.
