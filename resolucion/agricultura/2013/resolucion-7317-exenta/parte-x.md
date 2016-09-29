@@ -18,38 +18,44 @@ Centro de Producción Reconocido Oficialmente (CPRO): Centro de Producción de m
 2.4.3. Estación Cuarentenaria 4: corresponde a una cuarentena al aire libre, formada por dos zonas independientes entre si, las que corresponden a zona de acceso y zona de cuarentena. La estación es de uso exclusivo para cada envío, disponiéndose de una superficie que permita que los materiales cuarentenados sean ubicados de forma de facilitar una mejor observación, inspección, pruebas y/o tratamientos a las plantas.
 Las características y condiciones que debe cumplir la Estación Cuarentenaria 4 son las siguientes.
 a. Cierre perimetral: delimita claramente la estación,
-b. Puerta de acceso: debe disponer de un sistema de cierre con llave.
-c. Zona de acceso a la zona de cuarentena: corresponde a una zona
-seca, techada, con puerta, donde se ubican: la vestimenta
-desechable, las herramientas e implementos y el pediluvio para
-acceder a la zona de cuarentena,
-d. Pediluvio/Solución Desinfectante: sistema de desinfección para
-calzado que permita el paso expedito por él; conteniendo en forma
-permanente una solución desinfectante. Debe estar dispuesto
-inmediatamente frente a la puerta ubicada en la zona de acceso,
-cubriendo todo el ancho de ésta, por 1.0 m. de largo y 2 cm. de
-profundidad efectiva.
+b. Puerta de acceso: debe disponer de un sistema de cierre
+con llave.
+c. Zona de acceso a la zona de cuarentena: corresponde a
+una zona seca, techada, con puerta, donde se ubican: la
+vestimenta desechable, las herramientas e implementos y
+el pediluvio para acceder a la zona de cuarentena,
+d. Pediluvio/Solución Desinfectante: sistema de
+desinfección para calzado que permita el paso expedito
+por él; conteniendo en forma permanente una solución
+desinfectante. Debe estar dispuesto inmediatamente
+frente a la puerta ubicada en la zona de acceso,
+cubriendo todo el ancho de ésta, por 1.0 m. de largo
+y 2 cm. de profundidad efectiva.
 La solución desinfectante podrá corresponder a:
 * Productos desinfectantes yodados
 * Productos en base a sales de amonio cuaternarias.
-* Otros evaluados y autorizados previamente por la División técnica
-del Servicio.
+* Otros evaluados y autorizados previamente por la
+División técnica del Servicio.
 No se encuentra autorizado el uso de hipoclorito de sodio.
-e. Señalética: ubicada en la puerta de acceso a la estación,
-identificando la cuarentena e indicando medidas de resguardo
-permanentes, de acuerdo a las disposiciones del Servicio.
-f. Sistema de Riego tecnificado: que evite el escurrimiento del agua
-hacia fuera del sitio de cuarentena. Se debe disponer de una fuente
-de suministro de agua ubicada en la zona de cuarentena, a objeto de
-contar con agua para realizar manejos, de ser requeridos.
-g. Herramientas: Serán utilizadas para la toma de muestra por parte
-del Servicio y que deben incluir a lo menos tijera de podar y
-pala', de uso exclusivo para la cuarentena y desinfectadas
-periódicamente con los productos descritos en el número 2.4.3.d. de
+e. Señalética: ubicada en la puerta de acceso a la
+estación, identificando la cuarentena e indicando
+medidas de resguardo permanentes, de acuerdo a las
+disposiciones del Servicio.
+f. Sistema de Riego tecnificado: que evite el escurrimiento
+del agua hacia fuera del sitio de cuarentena. Se debe
+disponer de una fuente de suministro de agua ubicada en
+la zona de cuarentena, a objeto de contar con agua para
+realizar manejos, de ser requeridos.
+g. Herramientas: Serán utilizadas para la toma de muestra
+por parte del Servicio y que deben incluir a lo menos
+tijera de podar y pala', de uso exclusivo para la
+cuarentena y desinfectadas periódicamente con los
+productos descritos en el número 2.4.3.d. de
 la presente resolución,
-h. Vestimenta: buzos y guantes desechables para las personas
-autorizadas que ingresen a la estación; y botas de goma u otro
-calzado adecuado para los Operadores de la cuarentena (dispuestas
+h. Vestimenta: buzos y guantes desechables para las
+personas autorizadas que ingresen a la estación; y
+botas de goma u otro calzado adecuado para los
+Operadores de la cuarentena (dispuestas
 en la zona de acceso).
 i. Implementos:
 i.1. Dispositivo asperjador portátil, con solución desinfectante para manos (Alcohol al 70%, Alcohol gel) y para herramientas (las soluciones desinfectantes descritas para pediluvio en el resuelvo 2.4.3.d).
@@ -58,17 +64,20 @@ i.3. Depósito para ropa desechable, con tapa, para contener ropa utilizada en l
 i.4. Libro de manejo, foliado.
 i.5. Materiales para toma de muestra, bolsas plásticas (medianas y grandes), papel absorbente, tubos de vidrio, alcohol al 70%, marcador permanente, entre otras.
 Los materiales clasificados en las letras g., h. e i. deberán encontrarse descritos, inventariados, identificados en forma permanente, en buen estado y limpios, según corresponda.
-j. Suelo: apto nematológicamente a través de Informe Fitosanitario
-Oficial, de acuerdo a la legislación de viveros vigente y para
-otras plagas bajo Control oficial, cuando corresponda, pudiendo
-obviar el análisis nematológico y otros bajo Control Oficial para
-el caso de sustratos inertes, previa evaluación del Inspector SAG.
-k. Portainjertos e injertos: en cantidad requerida y encontrándose
-libre de plagas descritas en la reglamentación fitosanitaria de
-viveros de plantas nacional y la relacionada con los Controles
+j. Suelo: apto nematológicamente a través de Informe
+Fitosanitario Oficial, de acuerdo a la legislación
+de viveros vigente y para otras plagas bajo Control
+oficial, cuando corresponda, pudiendo obviar el
+análisis nematológico y otros bajo Control Oficial
+para el caso de sustratos inertes, previa evaluación
+del Inspector SAG.
+k. Portainjertos e injertos: en cantidad requerida y
+encontrándose libre de plagas descritas en la
+reglamentación fitosanitaria de viveros de plantas
+nacional y la relacionada con los Controles
 Oficiales vigentes, cuando corresponda.
-l. Libre de malezas, para lo cual se deberá realizar los controles en
-forma periódica y permanente.
+l. Libre de malezas, para lo cual se deberá realizar
+los controles en forma periódica y permanente.
 2.4.4. El Servicio, podrá establecer otras disposiciones específicas de operación, manejo, aislamiento y resguardo de la Estación Cuarentenaria, y/o para dar cumplimiento a la normativa de Controles Oficiales vigente, en consideración a las condiciones de los lugares donde la estación se encuentra ubicada, quedando establecido en la Resolución que Autoriza Cuarentena Posentrada.
 2.5. Una vez que la Solicitud de Evaluación de Lugar de Cuarentena Predial 4, en formato original, se ha recepcionado conforme, el personal del Servicio concurrirá al lugar presentado por el Importador a objeto de inspeccionar y verificar que se cumpla con las condiciones de aislamiento establecidas en el número 2.4. de esta resolución.
 En caso que la solicitud de evaluación no se encuentre correctamente emitida, deberá ser rechazada a través de la dictación de la resolución correspondiente por el Jefe Oficina SAG.
@@ -89,6 +98,6 @@ En caso que la solicitud de evaluación no se encuentre correctamente emitida, d
 2.20. El Importador o Contraparte Técnica, deberá contar con un libro de manejo de la cuarentena donde registre por fecha en forma clara y detallada, el desglose de todas las labores que se realizan en la cuarentena, así como el recuento del material por especie y variedad,
 2.21. El Importador o la Contraparte Técnica tiene la obligación de permitir el acceso de los Inspectores del Servicio, dando las facilidades necesarias para la inspección del material, así como dar cumplimiento a las medidas fitosanitarias y de manejo ordenadas por el Inspector SAG, las cuales quedarán establecidas en el Informe de Inspección y serán consideradas obligatorias contado desde la notificación del informe, en los plazos establecidos en este. El documento deberá ser firmado por el Inspector del SAG y por la Contraparte Técnica ante el Servicio.
 2.22. El término de las restricciones cuarentenarias para el material sometido a Cuarentena de Centros, se hará efectivo una vez que se hayan realizado todos los análisis de laboratorio que demuestren la fitosanidad del material cuarentenado respecto a las plagas reglamentadas. Este será solicitado oficialmente por la Oficina SAG a través de la solicitud de término, y será analizado y resuelto por el Director Regional, par medio de la dictación de la Resolución de Término respectiva.
-2.23. La detección de plaga cuarentenaria durante el desarrollo de la Cuarentena de Centros, implicará la destrucción de todo el envío, mediante Resolución de Destrucción dictada por el Director Regional.
+2.23. La detección de plaga cuarentenaria durante el desarrollo de la Cuarentena de Centros, esté o no asociada a la especie vegetal en la normativa vigente, podrá implicar la destrucción de todo el envío o parte de éste, y la adopción de otras medidas fitosanitarias necesarias para evitar el escape y dispersión al medio de la plaga detectada, medidas que serán determinadas previo análisis y evaluación de cada caso por parte del Servicio, siendo la ejecución de estas medidas de cargo del importador. La medida de destrucción deberá ser instruida mediante resolución emitida por el Servicio.
 2.24. El proceso de término de las restricciones cuarentenarias, así como de las eliminaciones a solicitud de la Contraparte Técnica o destrucción por detección de plaga cuarentenaria se encuentran descritos en la normativa vigente que establece las requisitos para el ingreso de material vegetal a Cuarentena Posestrada.
 3. Las infracciones a las normas y procedimientos de la presente resolución, serán sancionadas en conformidad al decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, y la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero.
