@@ -565,22 +565,7 @@ parte de ella como muestra, según corresponda.
 Si los Depósitos Particulares corresponden a laboratorios, los materiales se deberán mantener en condiciones de resguardo, separados y claramente delimitados de cualquier otro material vegetal existente en él, debiéndose mantener el envío en bandejas o repisas de uso exclusivo, de manera de conservar la identificación del material. El envío deberá mantenerse separado por especie y variedad/clon y cada envase, tanto del material original como del derivado del mismo, rotulado e identificado. Los antecedentes requeridos para la identificación del material son: número del CDA, nombre o código de la variedad (ambos antecedentes deberán ir necesariamente en la etiqueta del frasco), fecha y número del repique, como mínimo.
 18. En los Depósitos Particulares no podrán realizarse multiplicaciones o repiques, destrucción de material u otras labores de manejo, sin la autorización del Servicio, para lo cual el importador o responsable técnico deberá solicitarlo a la Oficina del Servicio correspondiente, con 24 horas de anticipación. El importador deberá llevar un libro de registro foliado de todas las labores (multiplicaciones, repiques, destrucciones, etc.), el cual deberá contar con los siguientes antecedentes: Número de CDA, fecha de recepción, especie, variedad, cantidad inicial de plantas y envases, tipo de labor, fecha de ejecución de la labor, material resultante y nombre de la persona que registra el evento.
 18 bis. La destrucción del material vegetal proveniente de la Cuarentena In Vitro/Laboratorio, ya sea por muerte o debilitamiento, así como los medios de cultivo, envases y otros elementos utilizados, deberán ser autoclavados en presencia del Servicio. Para los materiales establecidos en Estación Cuarentenaria 2, deberá procederse de acuerdo a lo descrito en la resolución que establece regulaciones para ingreso de material vegetal a Nivel de Cuarentena Posentrada Predial
-19. Si los análisis efectuados al material resultaran positivos a cualquiera de las plagas cuarentenarias exigidas en la presente resolución u otras, que después de realizado el Análisis de Riesgo de Plagas respectivo califiquen como tal, se procederá de la siguiente forma, de acuerdo al tipo de Cuarentena In Vitro:
-19.1 Si la Cuarentena In Vitro se encuentra
-establecida en una Estación Cuarentenaria
-3 (laboratorio), se deberá destruir la
-totalidad de la especie afectada, en la
-forma que determine el Servicio, en
-presencia de un Inspector del Servicio
-y con costo del Importador.
-19.2 Si corresponde a una estructura de
-confinamiento, se deberá destruir la variedad
-involucrada, la especie o la totalidad del
-envío, dependiendo de la plaga detectada, en
-la forma que determine el Departamento de
-Protección Agrícola, en presencia de un
-inspector del Servicio y con costo del
-importador.
+19. La detección de plaga cuarentenaria durante el desarrollo de la Cuarentena In Vitro, esté o no asociada a la especie vegetal en la normativa vigente, podrá implicar la destrucción de todo el envío o parte de éste, y la adopción de otras medidas fitosanitarias necesarias para evitar el escape y dispersión al medio de la plaga detectada, medidas que serán determinadas previo análisis y evaluación de cada caso por parte del Servicio, siendo la ejecución de estas medidas de cargo del importador. La medida de destrucción deberá ser instruida mediante resolución emitida por el Servicio.
 20. Frente a la detección de una plaga cuarentenaria, en el material mantenido en Cuarentena In Vitro, deberá dictarse una resolución de Destrucción por el Director Regional correspondiente.
 21. Si los análisis de laboratorio determinan la ausencia de plagas cuarentenarias, el Servicio emitirá la resolución de término respectiva, la cual deberá ser notificada al Importador.
 22. Si el material de importación se destina a reproducción, el interesado deberá estar inscrito o inscribirse como viverista en la Oficina del Servicio correspondiente, debiendo dar cumplimiento a la normativa vigente para criaderos, viveros y depósitos de plantas.
