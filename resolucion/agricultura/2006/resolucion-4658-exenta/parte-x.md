@@ -11,9 +11,11 @@ raíces adicional
 recortadas
 Apium graveolens Tallos con Sin declaración
 hojas adicional
-Asparagus
-officinalis Turiones Sin declaración
-adicional
+Asparagus Turiones El envío ha sido
+officinalis inspeccionado y
+encontrado libre
+de Elasmopalpus
+lignosellus
 Beta vulgaris
 var. vulgaris Raíz sin hojas Sin declaración
 adicional
