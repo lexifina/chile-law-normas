@@ -13,10 +13,6 @@ frescos de Bemisia
 argentifolii
 (Hemip.:
 Aleyrodidae).
-Asparagus
-officinalis Turiones de
-espárrago Sin declaraciones
-adicionales.
 Musa spp. Hojas frescas Sin declaraciones
 adicionales.
 Phaseolus
