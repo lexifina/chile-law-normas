@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el inciso segundo del artículo 6° del artículo único de la resolución N° 22, de 2015, del Ministerio de Educación , en el siguiente sentido:
+Intercálase entre la palabra "recursos" y el punto final ".", la siguiente frase: ", a excepción de que la generación de excedentes se deba a la pérdida del reconocimiento oficial o receso de algún establecimiento educacional del sostenedor respectivo".
