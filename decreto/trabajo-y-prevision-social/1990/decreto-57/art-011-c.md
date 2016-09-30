@@ -9,11 +9,19 @@ declaradas y pagadas, y declaradas y
 no pagadas por el o los empleadores,
 durante todo el año calendario anterior,
 de sus afiliados.
-c) La nómina de todos sus afiliados activos
+c) Los montos pendientes de pago de los saldos
+por cotizar positivos de años anteriores,
+correspondientes a la cotización obligatoria
+para pensiones, esto es, aquella destinada a
+la cuenta de capitalización individual, más
+la comisión destinada al financiamiento de la
+Administradora de acuerdo a lo señalado en el
+artículo 28 de la ley.
+d) La nómina de todos sus afiliados activos
 y pensionados, señalando además del RUT,
 el tipo de pensión que reciben, cuando
 corresponda.
-d) El valor promedio de su comisión, de
+e) El valor promedio de su comisión, de
 acuerdo a lo señalado en el artículo
 11 L siguiente.
 Adicionalmente, las administradoras adjudicatarias de la licitación para la administración de cuentas de capitalización individual, a que se refiere el Título XV de la ley, deberán comunicar su calidad de tal al Servicio de Impuestos Internos, en la forma que establezca la Superintendencia.
