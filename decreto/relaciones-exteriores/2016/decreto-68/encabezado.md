@@ -1,0 +1,8 @@
+PROMULGA EL ACUERDO CON LA ORGANIZACIÓN DE LAS NACIONES UNIDAS PARA LA AGRICULTURA Y LA ALIMENTACIÓN (FAO) RELATIVO AL PROYECTO: APOYAR AL INSTITUTO DE DESARROLLO AGROPECUARIO (INDAP) EN SU CONTRIBUCIÓN AL DESARROLLO DE LA AGRICULTURA FAMILIAR CAMPESINA DE CHILE (AFC), EN EL MARCO DE SUS NUEVOS LINEAMIENTOS ESTRATÉGICOS 2014-18
+Núm. 68.- Santiago, 3 de junio de 2016.
+Vistos:
+Los Artículos 32, Nº 15, y 54, N° 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 5 y 23 de mayo de 2016 se suscribió, en Santiago, entre el Gobierno de la República de Chile y la Organización de las Naciones Unidas para la Agricultura y la Alimentación (FAO) el Acuerdo relativo al Proyecto: Apoyar al Instituto de Desarrollo Agropecuario (INDAP) en su contribución al desarrollo de la Agricultura Familiar Campesina de Chile (AFC), en el marco de sus nuevos lineamientos estratégicos 2014-18.
+Que dicho Acuerdo fue adoptado en el marco de la Convención sobre Prerrogativas e Inmunidades de los Organismos Especializados y su Anexo II referido a la FAO , publicado en el Diario Oficial de 12 de noviembre de 1951; el Convenio con la FAO para regular las condiciones de funcionamiento en Chile de la Sede de esta Organización , publicado en el Diario Oficial de 3 de febrero de 1955; la Declaración Complementaria a Convenios entre el Gobierno de Chile y la FAO, publicada en el Diario Oficial de 21 de enero de 1959; y el Acuerdo Básico sobre Asistencia Técnica suscrito con las Naciones Unidas y sus Agencias Especializadas , publicado en el Diario Oficial de 24 de octubre de 1960,
+Decreto:
