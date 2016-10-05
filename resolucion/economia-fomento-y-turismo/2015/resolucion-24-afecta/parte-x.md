@@ -1,124 +1,109 @@
 1º Ejecútase el Acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la Sesión Nº03/2015, de 12 de febrero de 2015, que aprobó la creación del instrumento "Programas de Formación para la Competitividad - PFC", y el Acuerdo del mismo Comité, adoptado en Sesión Nº6/2015, de 19 de marzo de 2015, que modifica el primero de los acuerdos citados.
 2º Apruébase el siguiente Reglamento para los "Programas de Formación para la Competitividad - PFC":
-1. CARACTERÍSTICAS GENERALES
-1.1. OBJETIVO DEL INSTRUMENTO.
+PROGRAMAS DE FORMACIÓN PARA LA COMPETITIVIDAD - PFC
+1. Objetivo del Instrumento.
 El objetivo general es contribuir a aumentar, en calidad y/o cantidad, el trabajo calificado de la fuerza laboral del país, produciendo mejoras en la productividad y, por lo tanto, en el crecimiento y competitividad de las empresas y economía nacional, a través del cierre de brechas de competencias laborales específicas.
 Los objetivos específicos asociados al Programa de Formación para la Competitividad son los siguientes:
 a) Contribuir oportunamente a la especialización de una fuerza laboral calificada, acorde a los estándares que requieren los mercados.
-b) Contribuir a consolidar la política de descentralización y desarrollo territorial del país, a través del fortalecimiento de la capacitación del capital humano local, en materias ligadas a su productividad para mercados actuales y/o potenciales.
+b) Contribuir a consolidar la política de descentralización y desarrollo territorial del país, a través del fortalecimiento de la capacitación del capital humano local, en materias ligadas a productividad para mercados actuales y/o potenciales.
 c) Dar acceso o facilitar, a la población en condición de formar parte de la fuerza laboral, el acceso a capacitación o certificación de alto costo.
-1.2. ACTIVIDADES EJECUTABLES.
+2. Actividades Ejecutables.
 En el ámbito de los objetivos del Programa antes señalado, podrán realizarse todas, una o algunas de las siguientes actividades:
 a) Diagnóstico: Actividades o acciones que permitan establecer, determinar o describir la existencia de brechas de capital humano calificado, levantamiento de perfiles ocupacionales, estudios de oferta de capacitación y/o certificación, y el diseño de planes formativos.
-b) Desarrollo de Competencias: Actividades o acciones que permitan formar o mejorar las competencias laborales requeridas.
+b) Desarrollo de Competencias: Actividades o acciones que permitan formar, mejorar o desarrollar las competencias laborales requeridas.
 c) Certificación de Competencias: Actividades o acciones que permitan certificar las competencias laborales adquiridas o existentes en materias asociadas al fomento de la productividad y la competitividad, por los organismos correspondientes de conformidad con el ordenamiento jurídico.
-1.3. PROGRAMAS DE FORMACIÓN PARA LA COMPETITIVIDAD PFC NACIONALES, MESOREGIONALES Y REGIONALES.
+3. Programas de Formación para la Competitividad - PFC Nacionales, Mesoregionales y Regionales.
 Estos Programas podrán ser de tres categorías: Nacionales, Mesoregionales o Regionales, atendiendo a uno o más de los siguientes criterios: su alcance territorial, los sectores económicos y/o plataformas habilitantes consideradas estratégicas para el país, ya sea por su cobertura, su incipiente nivel de desarrollo, y/o alta concentración de actores.
-Los PFC Nacionales son aquellos de alcance territorial nacional, en sectores económicos y/o plataformas habilitantes consideradas estratégicas para el país, por su cobertura nacional, su incipiente nivel de desarrollo, y/o alta concentración de actores. Se originan en la Gerencia de Desarrollo Competitivo de CORFO, en adelante, indistintamente, denominada "GDC", y son supervisados por dicha Gerencia.
-Los PFC Mesoregionales son aquellos que tienen un alcance territorial, que abarca a más de una región, en sectores económicos y/o plataformas habilitantes considerados estratégicos para el país. Se definen desde la Gerencia de Desarrollo Competitivo, a partir del interés de las regiones involucradas y son supervisados por la misma Gerencia.
+Los PFC Nacionales son aquellos de alcance territorial nacional, en sectores económicos y/o plataformas habilitantes consideradas estratégicas para el país, ya sea por su cobertura nacional, su incipiente nivel de desarrollo, y/o alta concentración de actores. Se originan en la Gerencia de Desarrollo Competitivo, en adelante, indistintamente, denominada "GDC", y son supervisados por dicha Gerencia.
+Los PFC Mesoregionales son aquellos que tienen un alcance territorial que abarca a más de una región, en sectores económicos y/o plataformas habilitantes considerados estratégicos para el país. Se definen desde la Gerencia de Desarrollo Competitivo, a partir del interés de las regiones involucradas, y son supervisados por la misma Gerencia.
 Los PFC Regionales son aquellos que abordan sectores económicos y/o plataformas habilitantes considerados estratégicos por cada región del país. Tienen su origen y se supervisan por la Dirección Regional respectiva.
-1.4. PARTICIPANTES.
+4. Participantes.
 En la ejecución de los Programas se distinguen los siguientes participantes:
-a) Entidad Gestora: Su función será administrar todas las acciones necesarias para cumplir las actividades y objetivos del PFC. Podrán actuar como Entidades Gestoras los Agentes Operadores Intermediarios y entidades consultoras.
-b) Entidad Experta: Persona natural o jurídica que cumple con el perfil definido por CORFO, seleccionada conforme los Términos de Referencia definidos por CORFO y contratada por la Entidad Gestora para ejecutar las actividades de Diagnóstico, Desarrollo de Competencias y/o Certificación de Competencias. Podrán actuar como tales, simultáneamente, en uno o más PFC.
-1.5. DE LAS ENTIDADES GESTORAS.
-La administración de este instrumento se encuentra externalizada, a través de entidades públicas o privadas, denominadas Entidades Gestoras.
-Las Entidades Gestoras son personas jurídicas, cuya función, capacidades y objeto les permite el desarrollo de actividades compatibles con la gestión y administración de recursos públicos y privados para efectuar la supervisión, seguimiento y administración de Programas de Formación para la Competitividad - PFC, sin perjuicio de la supervisión que le corresponde a CORFO en la materia.
-Para actuar como Entidad Gestora se evaluará en primer término a los Agentes Operadores Intermediarios, en adelante AOI. En su defecto, se seleccionará, mediante las normas de contratación pública, una consultora que cumpla dichas funciones.
-Asignación de un PFC a un AOI.
-El proceso se iniciará con una resolución del Gerente de Desarrollo Competitivo o el Director Regional, según el caso, que ordena invitar a todas los AOI habilitados para presentar sus antecedentes para administrar dicho PFC, y designa una Comisión Evaluadora, compuesta por no menos de 3 funcionarios de la Corporación.
-Estarán habilitados para la administración de un PFC Nacional todos los AOI con Convenio Marco Nacional vigente con la Gerencia de Desarrollo Competitivo. Tratándose de los PFC Mesoregionales, estarán habilitados para su administración aquellos que tienen un Convenio de Desempeño vigente con al menos una de las regiones que lo integran. Tratándose de los PFC Regionales estarán habilitados para su administración aquellos que tienen un Convenio de Desempeño Vigente en la región respectiva.
-Los AOI deberán presentar todos los antecedentes que permitan realizar la evaluación, según los criterios para la asignación de los PFC que se señalan más adelante.
-Evaluada la propuesta, el Gerente de Desarrollo Competitivo o el Director Regional, teniendo como antecedente la evaluación realizada por la Comisión Evaluadora, designará el AOI que actuará como Entidad Gestora.
-Los criterios para seleccionar a una Entidad Gestora de un PFC, sea un AOI u otra consultora, son los siguientes:
-CRITERIOS PONDERACIÓN
-Experiencia Sectorial y de articulación y gestión de programas del postulante.
-Se evaluará su experiencia en el sector y/o plataforma habilitante
-con la cual se relaciona el Programa, así como su experiencia en 40%
-articulación y gestión de programas relativos a capital humano.
-Presencia y/o cobertura del postulante.
-Se evaluará su presencia actual y ofrecida en el área de influencia 30%
-del Programa.
-Experiencia del Jefe de Proyecto propuesto por la Entidad
-Gestora.
-Se evaluará la experiencia previa y dedicación del profesional que 30%
-el postulante designe como Jefe de Proyecto.
-La Evaluación se realizará de conformidad con los citados criterios, a los que se les asignará una nota de 1 a 7, donde 1 es la más baja y 7 la más alta. La evaluación se realizará asignando notas de números enteros.
-No podrán ser recomendados Agentes Operadores Intermediarios que obtengan una evaluación total inferior a 5 o aquellos que en uno o más de sus criterios obtengan una calificación inferior a 4.
-Asignación de un PFC a una Consultora.
-Si no se hubieran presentado antecedentes por los AOI o, habiéndolo hecho, éstos no hubieren recibido la calificación mínima, el Gerente de Desarrollo Competitivo o el Director Regional, según el caso, dejará constancia de esa circunstancia en un acto administrativo, disponiendo además iniciar el proceso de contratación pública y aprobando las Bases al efecto, si correspondiere.
-Asimismo, cuando circunstancias excepcionales así lo ameriten, el Comité de Asignación de Fondos - CAF podrá resolver que uno o más de los programas sean supervisados y administrados directamente por CORFO, determinando los procedimientos respectivos.
-La operación de los programas deberá ajustarse a las instrucciones que imparta la Gerencia de Desarrollo Competitivo de CORFO en relación a los procedimientos.
-2. MONTO DE COFINANCIAMIENTO DE CORFO.
-El financiamiento para las actividades comprendidas en un PFC será el siguiente:
-a) Actividades de Diagnóstico: El financiamiento será de hasta $60.000.000.- (sesenta millones de pesos).
-b) Actividades de Desarrollo de Competencias: El cofinanciamiento será de hasta $2.500.000.- (dos millones quinientos mil pesos) por beneficiario, con un tope para los PFC Nacionales y Mesoregionales de hasta $2.000.000.000.- (dos mil millones de pesos) y de hasta $500.000.000.- (quinientos millones de pesos) para los PFC Regionales.
-c) Actividades de Certificación de Competencias: El cofinanciamiento será de hasta $500.000.- (quinientos mil pesos) por beneficiario, con un tope para los PFC Nacionales y Mesoregionaies de hasta $500.000.000.- (quinientos millones de pesos) y de hasta $100.000.000.- (cien millones de pesos) para los PFC Regionales.
-El porcentaje de cofinanciamiento otorgado por CORFO para las "Actividades de Desarrollo de Competencias" y "Actividades de Certificación de Competencias", será de hasta un 90% de su costo total.
-Asimismo, en estas actividades, sólo hasta el 15% del aporte de CORFO para la ejecución del Programa podrá destinarse, por la Entidad Gestora, y conforme el Plan de Trabajo, a actividades de promoción y difusión, entendiendo por tales aquellas actividades o acciones tendientes a facilitar la confluencia de los requerimientos de capital humano calificado que demandan las empresas, con la oferta existente en el mercado.
-3. COSTOS DE ADMINISTRACIÓN.
-La administración del Programa estará entregada a las Entidades Gestoras, a las que CORFO pagará adicionalmente hasta un 15% del cofinanciamiento otorgado para la ejecución del Programa, según decida el CAF o el CAZ respectivo.
-Si un Programa terminare anticipadamente o la Entidad Gestora incumpliere sus obligaciones, el Director Regional o el Gerente de la Gerencia de Desarrollo Competitivo, según la categoría, deberán determinar fundadamente el monto o porcentaje de pago por este concepto que deberá efectuarse a la Entidad Gestora.
-4. PROCESOS, PLAZOS Y CRITERIOS.
-El plazo para la ejecución de estos Programas no podrá superar los 2 (dos) años, siendo prorrogables, en casos extraordinarios, hasta por 6 (seis) meses, por el GDC/Dirección Regional, según el caso.
-Un PFC se inicia con la presentación que efectúa la GDC/Dirección Regional al CAF/CAZ, según el caso, solicitando su aprobación respecto a las siguientes materias:
-a. La justificación para la ejecución de un PFC: antecedentes que indiquen escasez de fuerza de trabajo con las competencias laborales requeridas por un sector productivo y/o una plataforma habilitante priorizada por CORFO, que para ser resuelta requiera ser abordada sectorialmente y/o con articulación entre la industria y la oferta formativa.
-b. La asignación de recursos para su ejecución y costos de administración.
-c. Términos de referencia para la ejecución de las Actividades del Programa.
-d. Requisitos que deberá reunir la/las Entidad/es Experta/s.
-e. Requisitos que deberán cumplir los Beneficiarios. Cuando un PFC contenga la Actividad de Diagnóstico, este requisito será un producto de la misma.
-Aprobado un PFC, la GDC/Dirección Regional dará inicio al proceso de selección de Entidad Gestora.
-Proceso de selección de la Entidad Gestora:
-Este proceso se inicia con la resolución de la Gerencia de Desarrollo Competitivo o de la Dirección Regional, según el caso, que ejecuta el Acuerdo del CAF/CAZ e invita a los AOI habilitados para presentar sus antecedentes para administrar dicho PFC y termina con la resolución de la misma autoridad que designa quién actuará como Entidad Gestora, conforme se ha señalado en el numeral 1.5 precedente.
-Terminado dicho proceso, la Entidad Gestora seleccionará y contratará la/las Entidad/es Experta/s que desarrollarán el Programa aprobado por el CAF/CAZ.
-Proceso de selección de la/de las Entidad/es Experta/s:
-Este proceso se efectuará separada y secuencialmente, conforme las Actividades aprobadas para el PFC: Diagnóstico, Desarrollo de Competencias y Certificación de Competencias.
-La EG seleccionará la/las Entidad/es Experta/s, debiendo informar previo a su contratación, el procedimiento utilizado y los fundamentos que justifican su selección a la GDC/DR, quien se pronunciará al efecto.
-Para la selección del/ de la/s Entidad/es Experta/s deberá considerarse su experiencia, equipo de trabajo y aquellos otros factores que sean definidos previamente por la GDC o la DR, según la categoría del Programa.
-La disconformidad con dicho proceso por parte de la GDC/DR obligará a la Entidad Gestora a repetir dicho proceso respecto a la/las Entidad/es Experta/s cuestionadas.
-Contratada/s la/las Entidad/es Experta/s se dará inicio a las actividades, las que deberán llevarse a cabo dentro de los plazos definidos en el contrato que celebren, dentro de los plazos señalados en el párrafo primero de este numeral.
-La/las Entidad/es Experta/s deberán entregar el/los Informe/s de Avance, si éstos le fueren exigibles, y el Informe Final, a la Entidad Gestora, en los plazos definidos en el contrato celebrado, debiendo esta última pronunciarse por su aprobación, aprobación con observaciones o rechazo.
-Los plazos para la revisión por la Entidad Gestora de los Informes, sean de Avance o Finales de las actividades, serán de 10 días hábiles. Si se formularan observaciones, el plazo de la/s Entidad/es Experta/s para solucionarlas será de 5 días hábiles.
-Recibidas las correcciones o complementaciones por parte de la/s Entidad/es Experta/s, la Entidad Gestora tendrá un plazo de 5 días hábiles para pronunciarse por la aprobación o rechazo de los Informes de Avance y Final.
-Proceso de selección de Beneficiarios:
-Los Beneficiarios de los PFC Nacionales, Mesoregionales o Regionales serán personas naturales, de nacionalidad chilena o con residencia definitiva en el país. Cada PFC podrá definir requisitos objetivos adicionales para los beneficiarios, con el objeto de localizar su acción.
-Cuando un PFC contenga actividades de Desarrollo de Competencias y de Certificación de Competencias, la Entidad Gestora deberá iniciar el proceso conducente a la selección de Beneficiarios, conforme los Términos de Referencia proporcionados por la GDC/DR.
+a) Entidad Experta: Persona natural o jurídica que cumple con el perfil definido por Corfo, y es contratada/s por el Agente Operador Intermediario para ejecutar las actividades de Diagnóstico, Desarrollo de Competencias y/o Certificación de Competencias. Podrán actuar como tales, simultáneamente, en uno o más Programas.
+b) Becarios: También llamados beneficiarios, son personas naturales chilenas o extranjeras con residencia definitiva en el país. Cada Proyecto podrá establecer requisitos objetivos adicionales que deberán cumplir, dependiendo de la naturaleza del PFC. Materializarán su derecho a participar del Programa a través del pago del cofinanciamiento exigido.
+5. Modelo de Administración.
+La supervisión, administración y seguimiento de estos Programas estará entregada a los Agentes Operadores Intermediarios (AOI). Ellos, en conformidad a este reglamento, son los habilitados para administrar los Proyectos, además, son los responsables de velar por el cumplimiento de las actividades y objetivos del Proyecto, así como de las obligaciones financieras y el seguimiento técnico de los Proyectos.
+Estarán habilitados para la administración de un PFC Nacional todos los Agentes Operadores Intermediarios con Convenio Marco Nacional vigente con la Gerencia de Desarrollo Competitivo. Tratándose de los PFC Mesoregionales, estarán habilitados para su administración aquellos que tienen un Convenio de Desempeño vigente con al menos una de las regiones que lo integran. Tratándose de los PFC Regionales, estarán habilitados para su administración aquellos que tienen un Convenio de Desempeño Vigente en la región respectiva.
+Además de las obligaciones señaladas anteriormente, el Agente Operador Intermediario será responsable del monitoreo permanente de la asistencia de los beneficiarios a las actividades de Desarrollo de Competencias o Certificación de Competencias, para lo cual deberá implementar un sistema de registro de asistencia.
+Los requisitos para ser Agente Operador Intermediario, su incorporación, mantención, pagos, obligación y causales de pérdida de su calidad, se encuentran reguladas en su Reglamento, cuyo texto vigente fue aprobado por resolución (A) N° 29, de 2013, del Vicepresidente Ejecutivo de Corfo, disponible en el sitio web de Corfo, www.corfo.cl.
+La operación de los Proyectos deberá ajustarse a las instrucciones que imparta la Gerencia de Desarrollo Competitivo de Corfo en relación a los procedimientos.
+Asimismo, cuando circunstancias excepcionales así lo ameriten, el Comité de Asignación de Fondos - CAF podrá resolver que uno o más Proyectos, Nacionales. Mesoregionales o Regionales, sean supervisados y administrados directamente por Corfo, determinando los procedimientos respectivos.
+6. Monto de Financiamiento y Cofinanciamiento de Corfo.
+El financiamiento y cofinanciamiento para las actividades comprendidas en un PFC será el siguiente.
+a) Actividades de Diagnóstico: El financiamiento Corfo será de hasta $100.000.000.- (cien millones de pesos).
+b) Actividades de Desarrollo de Competencias: El cofinanciamiento Corfo será de hasta $2.500.000.- (dos millones quinientos mil pesos) por Becario, con un tope para los PFC Nacionales y Mesoregionales de hasta $190.000.000.- (ciento noventa millones de pesos), y de hasta $100.000.000 - (cien millones de pesos) para los PFC Regionales.
+c) Certificación de Competencias: El cofinanciamiento Corfo será de hasta $500.000.- (quinientos mil pesos) por Becario, con un tope para los PFC Nacionales y Mesoregionales de hasta $38.000.000.- (treinta y ocho millones de pesos), y con un tope para los PFC Regionales de hasta $20.000.000.- (veinte millones de pesos).
+Los Becarios deberán cofinanciar al menos el 10% (diez por ciento) del costo total previsto inicialmente para los ítems "Gastos de Contratación de Cursos" y "Gastos de Certificación", pago mediante el cual materializarán su derecho a participar del Proyecto. El aporte realizado por los Becarios deberá ser de naturaleza pecuniaria.
+Corfo podrá financiar la totalidad de los demás Gastos de Capacitación y Gastos de Operación contemplados en el Proyecto, de forma tal de asegurar la publicidad del proceso y la concurrencia de los interesados.
+Los Gastos de Operación asociados a los ítems de Difusión y Promoción no podrán superar el 15% (quince por ciento) del aporte total realizado por Corfo para la Actividad de Desarrollo de Competencias y/o Actividad de Certificación de Competencias
+7. Costos de Administración.
+La administración estará entregada a los Agentes Operadores Intermediarios, a los que Corfo pagará adicionalmente hasta un 15% del financiamiento y/o cofinanciamiento otorgado para la ejecución del Proyecto, según decida el CAF o el CAZ.
+Si un Proyecto terminare anticipadamente, o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Regional o el Gerente de Desarrollo Competitivo, según la categoría del Proyecto, deberán determinar fundadamente el monto o porcentaje de pago que por este concepto deberá efectuarse.
+8. Procesos, Criterios y Plazos.
+El plazo para la ejecución de un Proyecto no podrá superar los 2 (dos) años, siendo prorrogables, en casos extraordinarios, hasta por 6 (seis) meses, por el Gerente de Desarrollo Competitivo o el Director Regional, según la categoría del Programa.
+Este plazo se inicia con la total tramitación de la resolución que ejecuta el Acuerdo del CAF/CAZ que aprobó el Proyecto, según corresponda, y termina una vez que Corfo dé su aprobación al Informe Final, y el Agente Operador Intermediario haya restituido los recursos anticipados y no utilizados, los surgidos de gastos rechazados y ajustes de proporcionalidad, como resultado de las revisiones de informes financieros del PFC, encontrándose los saldos pendientes en cero.
+8.1 Postulación de Proyectos.
+Este Instrumento operará mediante la modalidad de ventanilla abierta, pudiendo postular Proyectos en cualquier momento del año, siempre que exista disponibilidad presupuestaria para ello.
+La iniciativa para postular PFC Nacionales y Mesoregionales estará radicada en el Gerente de Desarrollo Competitivo y, para el caso de los PFC Regionales, estará radicada en los Directores Regionales.
+8.2 Formulación de los Programas.
+La formulación de los Proyectos a postular deberá contemplar a lo menos la siguiente información:
+a. La justificación para su ejecución: antecedentes que indiquen escasez de fuerza de trabajo con las competencias laborales requeridas por un sector productivo y/o una plataforma habilitante priorizada por Corfo.
+b. Objetivos del Proyecto.
+c. Cronograma de Actividades.
+d. Resultados esperados, con sus respectivos indicadores.
+e. La asignación de recursos para su ejecución y costos de administración.
+f. Requisitos que deberá(n) reunir la(s) Entidad(es) Experta(s).
+g. Requisitos que deberán cumplir los Becarios (cuando corresponda).
+Aprobado un Proyecto, el Gerente de Desarrollo Competitivo o el Director Regional, según corresponda de acuerdo a la categoría del PFC, dará inicio al proceso de selección del Agente Operador Intermediario.
+8.3 Proceso de Selección del Agente Operador Intermediario.
+Este proceso se inicia con la total tramitación de la resolución del Gerente de Desarrollo Competitivo o el Director Regional, según la categoría del Programa, que ejecuta el Acuerdo del CAF/CAZ que aprobó el Proyecto, designa la Comisión Evaluadora e invita a los Agentes Operadores Intermediarios habilitados a presentar sus antecedentes para administrarlo.
+El Gerente de Desarrollo Competitivo o el Director Regional, conforme la categoría del Proyecto, invitará a los Agentes Operadores Intermediarios habilitados a presentar sus antecedentes, adjuntando la información necesaria para que este/estos pueda/n hacer llegar sus postulaciones.
+Los Agentes Operadores Intermediarios deberán presentar todos los antecedentes que permitan realizar la evaluación, según los criterios para la asignación de los PFC que se señalan a continuación.
+Los criterios para seleccionar a un Agente Operador Intermediario de un PFC son los siguientes:
+.
+La evaluación se realizará de conformidad con los citados criterios, a los que se les asignará una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará asignando notas de números enteros.
+No podrán ser recomendados Agentes Operadores Intermediarios que obtengan una evaluación total inferior a 7, o aquellos que en uno o más de sus criterios obtengan una calificación inferior a 5.
+Esta fase termina con la total tramitación de la resolución del Gerente de Desarrollo Competitivo o del Director Regional, conforme la categoría del Programa, que selecciona al Agente Operador Intermediario y dispone la transferencia de los recursos.
+8.4 Proceso de Selección de la/de las Entidad/es Experta/s.
+Este proceso se inicia con la total tramitación de la resolución que seleccionó al Agente Operador Intermediario y dispuso se le transfieran los recursos asignados al Programa.
+El Agente Operador Intermediario seleccionará la/las Entidad/es Experta/s, debiendo informar previo a su contratación, a Corfo, los criterios de evaluación utilizados así como su ponderación, el procedimiento desarrollado y los fundamentos que justifican su selección.
+La disconformidad con dicho proceso obligará al Agente Operador Intermediario a repetirlo respecto a la/las Entidad/es Experta/s cuestionadas.
+El Agente Operador Intermediario deberá informar, previo a su contratación, a Corfo, los cambios de Entidad Experta que se realicen en el marco del Programa.
+8.5 Proceso de Selección de Becarios.
+Cuando un PFC contenga actividades de Desarrollo de Competencias y/o de Certificación de Competencias, el Agente Operador Intermediario deberá iniciar el proceso conducente a la selección de Becarios.
+Este proceso se inicia con la total tramitación de la resolución del Gerente de Desarrollo Competitivo o el Director Regional, según la categoría del Proyecto, que regula las condiciones generales del proceso de postulación y selección de los Becarios, las actividades y condiciones que deberán realizar y cumplir los postulantes, el número mínimo de vacantes y ciudades en que se realizarán los cursos y/o certificaciones, la descripción general del curso, los requisitos de postulación, los procesos de selección y matrícula, los plazos, obligaciones de los Becarios, así como otras materias que se estimen necesarias para que el proceso se desarrolle adecuadamente.
 El proceso de selección debe llevarse a cabo respetando principios de:
 i. Transparencia: Deberán establecerse requisitos claros y precisos para la postulación de los interesados, otorgándose los plazos necesarios para que éstos puedan preparar y presentar sus antecedentes, los que deberán ser aquellos estrictamente conducentes a su debida selección.
-ii. Confidencialidad: Toda información relativa a CORFO o a terceros a la que la Entidad Gestora tenga acceso con motivo del PFC, tendrá el carácter de confidencial. La Entidad Gestora deberá mantener estricta confidencialidad sobre la información, antecedentes o base de datos a que tenga acceso en la administración del Programa, así como deberá tomar las medidas oportunas para garantizar que sus dependientes y que los terceros con que contrate (Entidad Experta) le den cumplimiento.
-Ni la Entidad Gestora ni la(s) Entidad(es) Experta(s) podrán utilizar los datos personales entregados por los postulantes o beneficiarios, en fines distintos al desarrollo del Programa dentro de los términos establecidos en la ley Nº 19.628 y su normativa relacionada, no pudiendo hacer ningún tipo de tratamientos, de acuerdo a lo establecido en el artículo 2 literal o) de la ley citada.
-iii. Publicidad: El proceso de llamado para la selección de beneficiarios deberá darse a conocer a través de los medios de comunicación establecidos en los términos de referencia del Programa.
-Efectuado el llamado a los postulantes para que presenten sus antecedentes y cumplidos los plazos, la GDC/DR resolverá quiénes serán los seleccionados, teniendo presente la recomendación que hará la Entidad Gestora, conforme a su proceso de verificación de cumplimiento de los requisitos establecidos por CORFO y su evaluación.
-5. ASIGNACIÓN Y TRANSFERENCIAS DE FONDOS.
-Este Programa comprende los siguientes procesos:
-La iniciativa de los PFC Nacionales y Mesoregionales estará radicada en el Gerente de Desarrollo Competitivo. En el caso los PFC Regionales, estará radicada en los Directores Regionales.
-La aprobación de un Programa y la asignación de los recursos para los PFC Nacionales y Mesoregionales, le corresponderá al Comité de Asignación de Fondos - CAF, por mayoría de sus miembros presentes, previa propuesta del Gerente de Desarrollo Competitivo.
-Para los PFC Regionales, se requerirá la unanimidad en el CAZ. Si no existe unanimidad para su aprobación, el proyecto se remitirá para ser resuelto por el CAF.
-Respecto de los PFC Regionales, las resoluciones que ejecuten los Acuerdos que los aprueben y asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos proyectos, serán dictadas por los Directores Regionales respectivos.
-Tratándose de los PFC Nacionales y Mesoregionales, las resoluciones que ejecuten los Acuerdos que los aprueben y le asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos proyectos, serán dictadas por el Gerente de Desarrollo Competitivo.
-Los Directores Regionales y el Gerente de Desarrollo Competitivo, según el Programa, tendrán facultades para modificarlos en todos aquellos aspectos que no sean sustanciales.
-Para estos efectos se considerarán aspectos sustanciales el cambio de la Entidad Gestora, de los objetivos específicos del proyecto, el plazo máximo de ejecución fijado en el Reglamento y/o el aumento del financiamiento total asignado al proyecto.
-La aprobación de estos proyectos, la asignación de recursos y su ejecución deberán ajustarse a las disposiciones del presente Reglamento y a las instrucciones que imparta la Gerencia de Desarrollo Competitivo de CORFO, en relación a los procedimientos.
-Los gastos imputables al financiamiento otorgado por CORFO deberán detallarse, guardar relación con los resultados esperados y rendir cuenta, en conformidad a las instrucciones que emanen de la Gerencia de Desarrollo Competitivo y la resolución Nº 759, de 2003, de la Contraloría General de la República o la norma que la reemplace, primando en todo caso esta última, en caso de ser contradictorias.
-6. ANTICIPOS, GARANTÍAS Y RENDICIONES.
-El Gerente de la GDC o cada Director Regional, según el tipo de Programa, podrá autorizar anticipos de recursos a las Entidades Gestoras para la ejecución y administración de los Programas aprobados, previa entrega de una boleta de garantía bancaria pagadera a la vista o una póliza de seguro de ejecución inmediata o a primer requerimiento, por el total de los fondos anticipados.
-No será obligación el garantizar los recursos anticipados en los casos en que la Entidad Gestora sea un órgano de la Administración del Estado.
-La Entidad Gestora deberá preparar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas.
-7. NORMAS APLICABLES A LAS ENTIDADES GESTORAS.
-Si la Entidad Gestora fuere un Agente Operador Intermediario, éste se regirá por el "Reglamento de los Agentes Operadores Intermediarios de Corfo", aprobado por la resolución (A) Nº 29, de 2013, de CORFO la norma que la reemplace, que se encuentra disponible en el sitio web de CORFO, www.corfo.cl.
-Si la Entidad Gestora no tuviere el carácter antes señalado, sus obligaciones serán:
-a) Ser el responsable ante CORFO del correcto desarrollo y el cumplimiento de los objetivos del PFC, así como de la correcta utilización de los recursos otorgados, para lo cual deberá dar cumplimiento a todas y cada una de las disposiciones contenidas en la normativa vigente.
-b) Ajustar sus procedimientos conforme las instrucciones impartidas por la Gerencia de Desarrollo Competitivo.
-c) Adoptar las medidas necesarias para que en toda actividad pública que se efectúe para difundir el proyecto, ya sea a su inicio, durante su ejecución o término, así como también en medios escritos o audiovisuales, deberá señalar expresamente que el proyecto es cofinanciado por CORFO.
-d) Adoptar las medidas necesarias para que sus datos estén actualizados y disponibles en los medios de difusión que determine CORFO.
-e) Dar todas las facilidades necesarias tanto para que CORFO, como quien ésta designe y/o la Contraloría General de la República, revisen la documentación de respaldo de la rendición de cuentas presentada, como también a entregar a la Corporación los antecedentes que solicite.
-f) Velar por la ausencia de conflicto de interés en el desempeño de sus funciones.
-g) Velar por la correcta administración de los recursos transferidos por CORFO.
-h) Realizar todas las actividades para mantener actualizados los sistemas de información que determine la Gerencia de Desarrollo Competitivo de CORFO.
-i) Preparar oportuna y periódicamente los informes y rendiciones de cuentas, conforme las instrucciones establecidas por CORFO, y sin perjuicio de lo dispuesto en la resolución Nº 759, de 2003, de la Contraloría General de la República o la norma que la reemplace, la que prevalecerá respecto de las instrucciones de CORFO, en caso de disconformidad.
-j) Remitir a CORFO toda la documentación emanada del Programa, dentro de los 6 meses inmediatos a la aprobación de su último Informe.
-k) Mantener la confidencialidad de la información que le proporcionen los beneficiarios, salvo que éstos expresamente lo faculten para excepcionarse total o parcialmente de esta obligación. En todo caso, esta obligación no será obstáculo para las acciones de supervisión y seguimiento que desarrolle CORFO o quien ésta designe.
-8. ACCIONES DE SEGUIMIENTO.
-La GDC/Dirección Regional, conjuntamente con la postulación de cada Programa, informará al Comité de Asignación de Fondos o al Comité de Asignación de Fondos Zonal - CAZ, según el caso, del programa de seguimiento que desarrollará durante la ejecución de las actividades de Capacitación y Certificación, conforme los mínimos requeridos en el Manual de Operaciones.
-9. VIGENCIA.
+ii. Confidencialdad: Toda información relativa a Corfo o a terceros a la que el Agente Operador Intermediario tenga acceso con motivo del Proyecto, tendrá el carácter de confidencial. El Agente Operador Intermediario deberá mantener estricta confidencialidad sobre la información, antecedentes o base de datos a que tenga acceso en la administración del Programa, así como a tomar las medidas oportunas para garantizar que sus dependientes y que los terceros con que contrate (Entidad/es Experta/s) le den cumplimiento.
+Ni el Agente Operador Intermediario ni la(s) Entidad(es) Experta(s) podrán utilizar los datos personales entregados por los postulantes o Becarios para fines distintos al desarrollo del Proyecto, dentro de los términos establecidos en la ley N° 19.628 y su normativa relacionada, no pudiendo hacer ningún tipo de tratamientos, de acuerdo a lo establecido en el artículo 2 literal o) de la ley citada.
+iii. Publicidad: El proceso de llamado para la selección de Becarios deberá darse a conocer a través de los medios de comunicación establecidos por Corfo, de acuerdo a la naturaleza de cada Proyecto.
+Efectuado el llamado a postulación y cumplidos los plazos del mismo, el Agente Operador Intermediario elaborará, conforme a su proceso de verificación de cumplimiento de los requisitos establecidos por Corfo, un listado con los seleccionados y postulantes en Lista de Espera, el que será puesto a disposición de los interesados en la página web de Corfo.
+Serán Becarios aquellos postulantes que, habiendo sido seleccionados, paguen el cofinanciamiento establecido para el Proyecto. En caso que su número sea insuficiente, conforme los cupos definidos para el Proyecto, se hará correr la Lista de Espera, hasta completar el número de cupos requerido.
+Completado el número mínimo de Becarios establecido, el Gerente de Desarrollo Competitivo o el Director Regional, según la categoría del PFC, los dará a conocer mediante resolución.
+Cuando para una convocatoria de Desarrollo de Competencias o Certificación de Competencias no se lograsen asignar todas las vacantes disponibles, el Gerente de Desarrollo Competitivo o el Director Regional, según la categoría del PFC, podrá abrir, en el marco del mismo Proyecto, nuevas convocatorias que permitan asignar dichos cupos de acuerdo a la demanda real, conforme las características del Proyecto.
+8.6 Ejecución de las Actividades.
+Contratada/s la/las Entidad/es Experta/s, se podrá dar inicio a las actividades, las que deberán llevarse a cabo dentro de los plazos definidos en el contrato que se celebre.
+La/las Entidad/es Experta/s deberá/n entregar el/los Informe/s de Avance, si éstos le fueren exigibles, y el Informe Final, al Agente Operador Intermediario, en los plazos definidos en el contrato celebrado, debiendo este último pronunciarse por su aprobación, aprobación con observaciones o rechazo.
+El Agente Operador Intermediario deberá entregar el/los Informe/s de Avance, si éstos le fueren exigibles, y el Informe Final a Corfo, de acuerdo a los plazos e instrucciones que imparta la Gerencia de Desarrollo Competitivo de Corfo, en relación a los procedimientos.
+Corfo podrá poner término anticipado al Proyecto, por iniciativa propia o a solicitud del Agente Operador Intermediario, cuando advierta que no alcanzará los resultados esperados, o no pueda ejecutarse dentro de parámetros razonables.
+9. Asignación y Transferencias de Fondos.
+La aprobación de un Proyecto y la asignación de los recursos para los PFC Nacionales y Mesoregionales, le corresponderá al Comité de Asignación de Fondos - CAF, por mayoría de sus miembros presentes. Para los PFC Regionales, se requerirá mayoría en el CAZ.
+Respecto de los PFC Regionales, las resoluciones que ejecuten los Acuerdos que los aprueben y asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos Programas, serán dictadas por los Directores Regionales respectivos.
+Tratándose de los PFC Nacionales y Mesoregionales, las resoluciones que ejecuten los Acuerdos que los aprueben y le asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos Programas, serán dictadas por el Gerente de Desarrollo Competitivo.
+Los Directores Regionales y el Gerente de Desarrollo Competitivo, según el PFC, tendrán facultades para modificarlos en todos aquellos aspectos que no sean sustanciales.
+Para estos efectos se considerarán aspectos sustanciales el cambio del Agente Operador Intermediario, el plazo máximo de ejecución fijado en el Reglamento y/o el aumento del financiamiento total asignado al Proyecto.
+La aprobación de estos Proyectos, la asignación de recursos y su ejecución deberán ajustarse a las disposiciones del presente Reglamento y a las instrucciones que imparta la Gerencia de Desarrollo Competitivo de Corfo, en relación a los procedimientos.
+Los gastos imputables al financiamiento otorgado por Corfo deberán detallarse, guardar relación con los resultados esperados y rendir cuenta, en conformidad a las instrucciones que emanen de la Gerencia de Desarrollo Competitivo y a la resolución N° 30, de 2015, de la Contraloría General de la República, o la norma que la reemplace, primando en todo caso esta última, en caso de ser contradictorias.
+10. Anticipos, Garantías y Rendiciones.
+El Gerente de Desarrollo Competitivo o cada Director Regional, según la categoría del PFC, podrá autorizar anticipos de recursos al Agente Operador Intermediario para la ejecución y administración de los Programas aprobados, previa entrega de un documento de garantía que caucione el total de los fondos anticipados.
+No será obligación el garantizar los recursos anticipados en los casos en que el Agente Operador Intermediario sea un órgano de la Administración del Estado.
+El Agente Operador Intermediario deberá preparar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas.
+El Agente Operador Intermediario podrá anticipar recursos a la/las Entidad/es Experta/s que desarrolle/n las actividades de un Proyecto, hasta un 30% del monto total del financiamiento o cofinanciamiento Corfo otorgado para el Proyecto. La decisión de otorgar el anticipo, así como de la exigencia de documentos de garantías, será de exclusiva responsabilidad del Agente Operador Intermediario.
+Los aportes de los Becarios podrán ser recaudados por la/s Entidad/es Experta/s, para su posterior rendición por parte del Agente Operador Intermediario.
+11. Acciones de Seguimiento.
+El Gerente de Desarrollo Competitivo o el Director Regional, según corresponda, conjuntamente con la postulación de cada Proyecto, informará al Comité de Asignación de Fondos - CAF o al Comité de Asignación de Fondos Zonal - CAZ, según el caso, del Programa de seguimiento que desarrollará durante la ejecución de las actividades.
+El seguimiento, control y cierre de los PFC Nacionales y Mesoregionales corresponderá al Gerente de Desarrollo Competitivo y, para el caso de los PFC Regionales, corresponderá a los Directores Regionales y a los Directores Ejecutivos de los Comités de Desarrollo Productivo Regional.
+12. Vigencia.
 Este reglamento entrará en vigencia una vez que se encuentre totalmente tramitada la presente resolución.
+13. Norma transitoria.
+Las modificaciones aprobadas en virtud del presente acuerdo podrán ser aplicadas a los Proyectos en desarrollo.
