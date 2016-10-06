@@ -1,0 +1,3 @@
+Extracto de resolución Ex. del Servicio de Impuestos Internos Nº 96, de 29 de septiembre de 2016, que dispone nueva Declaración Jurada, Formulario 1928, denominada "Declaración Jurada Mensual sobre Determinación del Crédito por Sistemas Solares Térmicos Establecido por la ley Nº 20.365 , modificada por la ley Nº 20.897" para ser presentada ante el Servicio de Impuestos Internos, por los contribuyentes que utilizaron dicho crédito en sus declaraciones de impuestos e imparte instrucciones de diseño y requisitos de contenido y llenado de dicha declaración.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos
+Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de septiembre de 2016.
