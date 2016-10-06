@@ -289,3 +289,12 @@ la Municipalidad de Lampa,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
+1423 Fono Emergencia La recepción de llamadas
+Viña del Mar atendidas por personal
+del Departamento
+de Seguridad Ciudadana
+de la Municipalidad de
+Viña del Mar,respecto
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
