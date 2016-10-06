@@ -1,0 +1,1 @@
+Artículo sexto. Informe sectorial. Dentro del plazo de veinte días hábiles contados desde la recepción de la propuesta de la Superintendencia, el servicio público respectivo presentará las observaciones que estime pertinentes para definir un indicador, medios de verificación y registros que permitan una evaluación cuantitativa del estado de avance del plan.
