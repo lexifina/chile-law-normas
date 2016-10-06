@@ -1,0 +1,1 @@
+Artículo octavo. Modificación formulario de registro. La Superintendencia podrá modificar el formulario de registro, de oficio o a solicitud del servicio respectivo, para lo cual se elaborará una nueva propuesta en forma conjunta. La implementación del formulario modificado comenzará a partir del año siguiente al de su aprobación.

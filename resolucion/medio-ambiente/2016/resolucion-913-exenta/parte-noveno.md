@@ -1,0 +1,1 @@
+Artículo noveno. Remisión de información. Finalizado el periodo de registro considerado en la resolución a que se refiere el artículo séptimo, el servicio público deberá reportar la información de acuerdo al formulario de registro establecido por la Superintendencia.
