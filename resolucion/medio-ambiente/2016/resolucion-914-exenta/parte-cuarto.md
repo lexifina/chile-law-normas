@@ -1,0 +1,1 @@
+Cuarto: Revocación. A contar de la entrada en vigencia de esta resolución, se deja sin efecto la resolución exenta Nº 202, de 9 de marzo de 2016 , de conformidad con lo establecido en el artículo 61 de la ley Nº 19.880.
