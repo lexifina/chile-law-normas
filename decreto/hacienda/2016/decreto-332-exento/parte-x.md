@@ -1,0 +1,1 @@
+Determínanse, de conformidad a lo dispuesto en el artículo 2º, incisos séptimo y noveno, de la ley Nº 20.765, que el número de semanas para calcular el precio de paridad de importación para la gasolina automotriz será de dos semanas, para los precios que se establezcan al menos durante las próximas cuatro semanas, a partir del día jueves 6 de octubre de 2016.
