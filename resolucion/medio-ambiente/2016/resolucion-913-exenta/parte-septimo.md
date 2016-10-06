@@ -1,0 +1,1 @@
+Artículo séptimo. Aprobación formulario de registro. Vencido el plazo establecido en el artículo anterior, la Superintendencia fijará, por medio de una resolución exenta, el formulario de registro de la medida respectiva, el periodo de registro y la fecha de remisión de la información. Dicha resolución será comunicada al servicio respectivo y al Ministerio del Medio Ambiente.
