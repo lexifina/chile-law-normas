@@ -1,0 +1,1 @@
+Artículo cuarto. Registro de actividades. El registro anual de actividades de fiscalización o implementación, según corresponda, se realizará de acuerdo al formulario de registro que establezca la Superintendencia en conjunto con los Organismos Sectoriales para cada medida, de acuerdo a lo dispuesto en estas instrucciones generales.
