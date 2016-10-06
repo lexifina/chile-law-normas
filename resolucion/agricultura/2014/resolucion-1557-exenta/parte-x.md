@@ -326,11 +326,11 @@ a. De contenido mayor o igual a 1 g/kg, si no tienen
 efectos adversos, indicar su contenido máximo en
 g/kg.
 El límite máximo para las impurezas relevantes también debe estar respaldado por datos analíticos de lote de fabricación (mínimo cinco lotes típicos) y el proponente debe establecer las bases estadísticas para los límites de fabricación.
-b. De cualquier contenido, si tienen efectos adversos
-(aclarar y especificar esos efectos observados, por
-ej., efectos toxicológicos, ecotoxicológicos o
-medioambientales, o efectos sobre la estabilidad de
-la sustancia activa).
+b. De cualquier contenido, para impurezas relevantes
+(aclarar y especificar los efectos adversos
+observados, por ejemplo, efectos toxicológicos,
+ecotoxicológicos o medioambientales, o efectos
+sobre la estabilidad de la sustancia activa).
 8.1.13. Aditivos (ej.: estabilizantes).
 a. Identificación, Nombre químico UIQPA y CAS; nombre
 común, si existe; su fórmula empírica y estructural;
@@ -339,7 +339,7 @@ En caso que el aditivo sea una mezcla, señalar nombre y Nº CAS y CE de cada co
 b. Contenido máximo en g/kg.
 La información de los puntos 8.1.10-11-12-13, deberá venir respaldada con certificado de composición cualicuantitativo, emitido por el fabricante o productor, y por el perfil analítico de lotes.
 8.1.14. Perfil analítico de lotes.
-El solicitante analizará muestras representativas de la sustancia activa para determinar el contenido de sustancia activa pura, isómeros inactivos, impurezas y aditivos, según proceda, hechos por o para el fabricante o productor. Los resultados analíticos comunicados deberán recoger datos cuantitativos, en términos de g/kg de contenido, de todos los componentes presentes en cantidades superiores a 1 g/kg. Típicamente la fracción no identificada y/o no contable del TC o TK no debe exceder de 20 g/kg. Se determinará e indicará el contenido real de los componentes que sean peligrosos por sus propiedades toxicológicas, ecotoxicológicas o medioambientales. Los datos facilitados deberán recoger los resultados de los análisis de muestras individuales y resumen de dichos datos, para mostrar el contenido mínimo o máximo y el contenido normal de cada uno de los componentes pertinentes, si procede.
+El solicitante analizará muestras representativas de la sustancia activa para determinar el contenido de sustancia activa pura, isómeros inactivos, impurezas y aditivos, según proceda, hechos por o para el fabricante o productor. Los resultados analíticos comunicados deberán recoger datos cuantitativos, en términos de g/kg de contenido, de todos los componentes presentes en cantidades iguales o superiores a 1 g/kg. Típicamente la fracción no identificada y/o no contable del TC o TK no debe exceder de 20 g/kg. Se determinará e indicará el contenido real de los componentes que sean peligrosos por sus propiedades toxicológicas, ecotoxicológicas o medioambientales. Los datos facilitados deberán recoger los resultados de los análisis de muestras individuales y resumen de dichos datos, para mostrar el contenido mínimo o máximo y el contenido normal de cada uno de los componentes pertinentes, si procede.
 En caso que una sustancia activa se produzca en distintas plantas, estos datos deberán facilitarse para cada planta.
 Los estudios de los 5 lotes de fabricación que son realizados después de entrar en vigencia esta normativa requieren ser con BPL. En el caso que se presenten análisis de 5 lotes efectuados sin BPL, estos deberán dar cumplimiento a lo establecido en el numeral 6.2.2.
 Las bases estadísticas para los límites de fabricación deben explicarse (por ejemplo: nivel máximo encontrado en la práctica; la media, más 3 veces la desviación estándar de niveles encontrados en la práctica; etc.).
@@ -350,31 +350,35 @@ Esta información deberá venir respaldada con las determinaciones hechas por o 
 Cuando la sustancia activa es una mezcla de diastereoisómeros, la información fisicoquímica deberá enviarse para cada uno de ellos, si la misma está disponible.
 Para la determinación de las propiedades fisicoquímicas se deberá utilizar las directrices de la OCDE o metodología CICAP, correspondiente. Cuando dicha evaluación no esté cubierta por éstas, podrá utilizarse metodología de la UE, OCSPP de la EPA, según corresponda, o protocolos que cumplan con lo establecido en el inciso tercero del numeral 4.3.
 Al finalizar las determinaciones fisicoquímicas deberá indicarse el grado de cumplimiento de las especificaciones pertinentes de la FAO por parte de las sustancias activas objeto de la solicitud. Se enumerará detalladamente los parámetros y se justificarán las diferencias entre uno y otro.
-Para el caso de usar la sustancia activa pura, se debe informar el (los) método(s) de purificación y la pureza, que debe ser la más alta posible. Se justificará cuando ésta sea &lt; 980 g/kg, debiendo demostrar que se agotaron las posibilidades técnicas de obtener una mayor pureza.
+Para el caso de usar la sustancia activa pura, se debe informar el (los) método(s) de purificación y la pureza, que debe ser la más alta posible. Se justificará cuando ésta sea &lt; 980 g/kg, debiendo fundamentar que se agotaron las posibilidades técnicas de obtener una mayor pureza.
 Las informaciones de aspectos fisicoquímicos comprenden:
 8.2.1. Aspecto:
 a. Estado físico (activo puro (p), activo grado técnico
 (t)).
 b. Color (p y t).
 c. Olor (p y t).
-8.2.2. Punto de fusión o congelamiento (p). En caso que
-la sustancia activa sublime, señalar la
-temperatura a la que sublima (Punto de
-sublimación), o el proceso contrario. En caso
-que la sustancia activa se descomponga, señalar
-la temperatura a la que se descompone (Punto
-de descomposición).
-Punto de fusión (t), para sustancias activas que
-sean sólidas sobre 0ºC. En caso que la sustancia
-activa sublime, señalar la temperatura a la que
-sublima (Punto de sublimación). En caso que la
-sustancia activa se descomponga, señalar la
-temperatura a la que se descompone (Punto de
+8.2.2. Punto de fusión o congelamiento (p). En
+caso que la sustancia activa sublime,
+señalar la temperatura a la que sublima
+(Punto de sublimación), o el proceso
+contrario. En caso que la sustancia
+activa se descomponga, señalar la
+temperatura a la que se descompone
+(Punto de descomposición).
+Punto de fusión (t), para sustancias
+activas que sean sólidas sobre 0ºC. En
+caso que la sustancia activa sublime,
+señalar la temperatura a la que
+sublima (Punto de sublimación). En
+caso que la sustancia activa se
+descomponga, señalar la temperatura a
+la que se descompone (Punto de
 descomposición).
 8.2.3. Punto de ebullición (p) para líquidos a
-temperatura ambiente. En caso que la sustancia
-activa se descomponga, señalar la temperatura a
-la que se descompone (Punto de descomposición).
+temperatura ambiente. En caso que la
+sustancia activa se descomponga,
+señalar la temperatura a la que se
+descompone (Punto de descomposición).
 8.2.4. Densidad (p y t).
 8.2.5. Presión de vapor (Pa) (p).
 8.2.6. Volatilidad (p) (constante de Henry,
@@ -410,7 +414,7 @@ del pH (de 4 a 10).
 8.2.12. Inflamabilidad (t), para líquidos inflamables
 o combustibles, y para sólidos, gases o
 sustancias que desprendan gases inflamables.
-8.2.13. Tensión superficial (t).
+8.2.13. Tensión superficial (p).
 8.2.14. Propiedades explosivas (t).
 8.2.15. Propiedades oxidantes o comburentes (t), para
 sólidos o líquidos.
@@ -454,7 +458,7 @@ c.2. Límite de detección y cuantificación,
 c.3. Especificidad,
 c.4. Exactitud y repetibilidad
 8.4.2. Métodos para la determinación de residuos.
-Los métodos deberán permitir la determinación de la sustancia activa y/o de los metabolitos pertinentes. Deberá determinarse empíricamente e indicarse la especificidad, precisión, recuperación y límite de cuantificación y detección.
+Los métodos deberán permitir la determinación de la sustancia activa y/o de los metabolitos relevantes. Deberá determinarse empíricamente e indicarse la especificidad, precisión, recuperación y límite de cuantificación y detección.
 a. Residuos en o sobre plantas, productos vegetales,
 alimentos(de origen vegetal y animal) y alimentos
 de animales.
@@ -510,7 +514,8 @@ activo grado técnico).
 b. Administración oral (90 días, activo grado
 técnico).
 b.1. en roedores (ratas).
-b.2. en no roedores (perros).
+b.2. en no roedores (especie determinada
+en los protocolos OCDE u OCSPP de la EPA).
 c. Otras vías:
 c.1. Inhalación (28 días, ratas, activo
 grado técnico,(sustancias volátiles)).
@@ -528,11 +533,15 @@ cromosómicas in vitro en mamíferos).
 a.3. Ensayo de mutación génica en células de
 mamífero.
 b. Estudio in vivo en células somáticas.
-Si los ensayos in vitro resultan negativos, considerando información de sustancia activa, seleccionar entre ensayo in vivo o ensayo in vitro que utilice un sistema de metabolización distinto a anteriores.
-Si el ensayo citogenético in vitro resulta positivo, realizar ensayo in vivo en célula somática (análisis de metafase de médula ósea de roedores o ensayo de micronúcleos en roedores).
-Si el ensayo de mutación génica in vitro resulta positivo, realizar ensayo in vivo para investigar síntesis no programada de ADN o ensayo de la mancha en ratón.
+Si todos los estudios in vitro son negativos, se deberá realizar un estudio in vivo en células somáticas (ensayo de mutación genética, aberraciones cromosómicas o efectos en el ADN), con demostración de la exposición del tejido de ensayo.
+En el caso que en los ensayos in vitro se obtengan resultados equívocos o positivos, la selección de los ensayos in vivo a realizar deberá continuar con la línea de evaluación de mutagenicidad presentada en el estudio in vitro.
+Si el resultado del ensayo citogénico in vitro resulta positivo, se deberá llevar a cabo un ensayo in vivo de micronúcleos o en médula ósea. Si el resultado del ensayo de mutación génica in vitro resulta positivo, se deberá llevar a cabo un ensayo in vivo que analice la síntesis no programada de ADN.
+Al realizar los estudios de genotoxicidad in vivo, deberá haber pruebas convincentes de que con la vía de exposición y el método de aplicación escogidos se llegará al tejido pertinente.
+Deberá evaluarse la posibilidad de realizar un estudio in vivo, como parte de uno de los estudios de toxicidad a corto plazo.
 c. Estudio in vivo en células germinales, cuando corresponda.
-Si resulta positivo algún ensayo in vivo en células somáticas, realizar un ensayo in vivo en células germinales. Considerando información de sustancia activa seleccionar estudios, tal como la interacción con el ADN, mediante ensayos como el de letalidad dominante, para estudiar potencialidad de producir efectos hereditarios, y en casos muy justificados cuantificarlos.
+Con respecto a la mayoría de las sustancias activas reconocidas como mutágenos de células somáticas in vivo, no serán necesarios más ensayos de genotoxicidad, pues se considerará que son potenciales carcinógenos genotóxicos y potenciales mutágenos de células germinales.
+Sin embargo, cuando algún resultado de los estudios in vivo en células somáticas sea positivo, podrá requerirse llevar a cabo ensayos in vivo en células germinales para determinar si es mutágeno de este tipo de célula.
+La necesidad de realizar estos ensayos deberá decidirse caso a caso, teniendo en cuenta la información disponible sobre toxicocinética, uso, exposición prevista o la necesidad de demostrar si es un mutágeno de célula somática o de célula germinal.
 8.7.5. Efectos sobre la Reproducción.
 a. Teratogenicidad.
 b. Estudio sobre, por lo menos, dos generaciones
@@ -548,7 +557,8 @@ b. Estudio Toxicocinético (ratas, administración
 dérmica).
 b.1. Absorción dérmica.
 c. Explicación de las rutas metabólicas.
-8.7.7. Estudios de neurotoxicidad o neurotoxicidad retardada.
+8.7.7. Estudios de neurotoxicidad o
+neurotoxicidad retardada.
 Para el caso de la neurotoxicidad retardada, deberán someterse las sustancias similares o estructuras afines a las capaces de producir fenómenos de neurotoxicidad retardada.
 8.7.8. Información Médica Obligatoria.
 a. Diagnóstico y síntomas de intoxicación.
@@ -607,13 +617,10 @@ para una especie (Trucha arcoíris) De
 contar con estudios de una segunda
 especie, estos deberán ser presentados
 al Servicio.
-8.9.2.2. Toxicidad crónica y de largo plazo de
-peces.
-a. Ensayo de toxicidad en las primeras fases
-de vida de los peces.
-b. Ensayo sobre el ciclo vital completo
-de los peces.
-8.9.2.3. Propiedades de interferencia endocrina.
+8.9.2.2. Ensayo de toxicidad en las primeras
+fases de vida de los peces.
+8.9.2.3. Ensayo sobre el ciclo vital completo
+de los peces
 8.9.2.4. Bioacumulación en peces.
 8.9.2.5. Toxicidad aguda para los invertebrados
 acuáticos. Estudio para una especie
@@ -713,6 +720,7 @@ b. Contenido.
 c. Función.
 d. Información toxicológica, ecotoxicológica o ambiental.
 Respaldar con HDS del proveedor del coformulante.
+El Servicio mediante resolución podrá restringir o prohibir la utilización de coformulantes que tengan efectos mutagénicos, teratogénicos, cancerígenos, neurotóxicos o inmunotóxico
 9.3. Propiedades físicas y químicas
 Utilizar e indicar en cada caso, la metodología de determinación siguiente, según corresponda: OCDE, UE, OCSPP de la EPA, CICAP, o protocolos que cumplan con lo establecido en el inciso tercero del numeral 4.3.
 Esta información deberá venir respaldada con las determinaciones hechas por el fabricante del producto formulado o un laboratorio que preste el servicio, o bien, con Certificado Original, emitido por éste, donde se incluya la propiedad física y química, su valor y la metodología de determinación de dicha propiedad.
@@ -725,7 +733,8 @@ Al finalizar las determinaciones fisicoquímicas deberá indicarse el grado de c
 de la temperatura respecto de su
 composición y de las propiedades físicas
 relacionadas con el uso) y la vida útil.
-9.3.3. Densidad relativa y densidad aparente.
+9.3.3. Densidad relativa (D20°C4°C), densidad
+absoluta (þ) y densidad aparente.
 9.3.4. Inflamabilidad
 9.3.4.1 Para líquidos inflamables o combustibles.
 9.3.4.2 Para sólidos, gases o sustancias que
@@ -747,7 +756,7 @@ Al finalizar las determinaciones fisicoquímicas deberá indicarse el grado de c
 9.4.7. Corrosividad.
 9.4.8. Incompatibilidad con otros productos (ej:
 fitosanitarios y fertilizantes).
-9.4.9. Densidad a 20ºC en g/ml.
+9.4.9. Densidad relativa a 20°C (D20°C20°C).
 9.4.10. Punto de inflamación.
 9.4.11. Viscosidad.
 9.4.12. Índice de sulfonación.
@@ -832,20 +841,18 @@ formulado).
 formulado)
 9.9.3. Sensibilización cutánea. (Si no se indicó para
 el técnico)
-9.9.4. Mutagenicidad (para productos hechos con
-mezclas)
-9.9.5. Informaciones Médicas Obligatorias.
-9.9.5.1 Diagnóstico y síntomas de intoxicación.
-9.9.5.2 Tratamientos propuestos.
-9.9.5.2.1 Primeros auxilios.
-9.9.5.2.2. Antídoto.
-9.9.5.2.3 Tratamiento médico.
-9.9.6 Informaciones médicas complementarias (cuando
+9.9.4. Informaciones Médicas Obligatorias.
+9.9.4.1 Diagnóstico y síntomas de intoxicación.
+9.9.4.2 Tratamientos propuestos.
+9.9.4.2.1 Primeros auxilios.
+9.9.4.2.2. Antídoto.
+9.9.4.2.3 Tratamiento médico.
+9.9.5 Informaciones médicas complementarias (cuando
 estén disponibles).
-9.9.6.1 Observación sobre efectos de la exposición de
+9.9.5.1 Observación sobre efectos de la exposición de
 la población no laboralmente expuesta y
 estudios epidemiológicos.
-9.9.6.2 Observación directa de casos clínicos,
+9.9.5.2 Observación directa de casos clínicos,
 accidentales y deliberados.
 9.10 Datos de los efectos sobre el ambiente
 Debe respaldarse a través de los estudios generados por o para el fabricante del producto formulado que va a ser evaluado, y cuando corresponda, con la autorización del titular de dicha información para usarla para la autorización que se solicita; identificando claramente la identidad del laboratorio, el protocolo del ensayo, y adjuntando las principales observaciones y el resultado de la determinación. Todos los estudios deben corresponder al producto que va a ser evaluado. Se deberá utilizar las directrices de la OCDE u OCSPP de la EPA o protocolos que cumplan con lo establecido en el inciso tercero del numeral 4.3.
@@ -882,7 +889,8 @@ esa sustancia.
 b. Cuando la sustancia activa grado técnico cambia de
 escala laboratorio/piloto a escala comercial, para
 un mismo fabricante de la sustancia activa.
-c. Cuando cambia el proceso de fabricación de la
+c. Cuando cambia una o más de las siguientes
+situaciones: el proceso de fabricación de la
 sustancia activa, o de calidad de los materiales
 iniciales, o el lugar de fabricación de la sustancia
 activa, o la adición de uno o más lugares de
@@ -902,16 +910,17 @@ fabricación usado, del perfil de impurezas y de la
 prueba de mutagenicidad (bacterias, in vitro),
 indican que los perfiles cumplen los requisitos
 del numeral 12.2.b.
-b. La Equivalencia de los perfiles de impureza de las
-sustancias activas grado técnico se determinará de
-acuerdo a lo siguiente:
-b.1. Que los límites para todas las impurezas no
-relevantes, tal cual han sido certificadas en el
-patrón de referencia, no excedan los siguientes
-niveles:
-i.) Más del 50% con relación al máximo de los perfiles
-del producto técnico de referencia, o; más de 3
-g/kg se incremente en el nivel máximo absoluto.
+b. La equivalencia de los perfiles de impureza de
+las sustancias activas grado técnico se determinará
+por comparación de los límites de especificación
+de fabricación.
+b.1. La sustancia activa grado técnico generalmente
+se considerará equivalente cuando:
+i) El límite máximo de cada una de las impurezas
+no relevante no exceda más del 50% en relación
+al nivel máximo en el perfil de referencia, o
+el nivel máximo absoluto no supere más de
+3 g/kg, lo que represente el mayor aumento.
 ii) Que no se presenten nuevas impurezas relevantes,
 y;
 iii) Que no se incrementaron los límites de impurezas
@@ -1003,7 +1012,7 @@ Cuando fuera necesario, el perfil ecotoxicológico (numerales 14.2.2.e. y 14.2.2
 El solicitante deberá proceder de acuerdo al numeral 4.6 y, presentar la siguiente documentación para la evaluación del plaguicida:
 a. En relación al solicitante y titular, según corresponda, la información solicitada en el numeral 4.1.
 b. En relación a la Sustancia Activa Equivalente, la información solicitada en los numerales 14.1 y 5.1.
-12.4 Verificación, evaluación y autorización por equivalencia de la sustancia activa grado técnico.
+12.4. Verificación, evaluación y autorización por equivalencia de la sustancia activa grado técnico.
 12.4.1. Verificación documental de sustancia activa grado técnico candidata a equivalente y verificación analítica de perfil de pureza e impureza.
 El Servicio verificará que la documentación de respaldo presentada corresponda a lo exigido en la presente Resolución. De ser así y, además cumplir con lo declarado por el solicitante en el formulario de solicitud de autorización, el Servicio informará al solicitante la conformidad de la etapa de verificación documental. Si la solicitud no reúne los requisitos señalados en la presente Resolución, se aplicará a lo dispuesto en el artículo 31 de la ley Nº 19.880.
 12.4.2. Verificación analítica.
@@ -1083,9 +1092,9 @@ l.1. De contenido mayor o igual a 1 g/kg, si no tienen
 efectos adversos, indicar su contenido máximo en
 g/kg.
 El límite máximo para las impurezas relevantes también debe estar respaldado por datos analíticos de lote (mínimo cinco lotes de fabricación típicos) y el proponente debe establecer las bases estadísticas para los límites de fabricación de la sustancia activa.
-l.2. De cualquier contenido, si tienen efectos adversos
-(aclarar y especificar esos efectos observados,
-por ejemplo, efectos toxicológicos,
+l.2. De cualquier contenido, para impurezas relevantes
+(aclarar y especificar los efectos adversos
+observados, por ejemplo, efectos toxicológicos,
 ecotoxicológicos o medioambientales, o efectos
 sobre la estabilidad de la sustancia activa).
 m. Aditivos (ej.: estabilizantes).
@@ -1106,7 +1115,7 @@ El solicitante deberá analizar muestras de sustancia activa producidas en labor
 La información deberá venir respaldada con las determinaciones hechas por o para el fabricante de la sustancia activa, donde se incluya la propiedad física o química, su valor, la metodología y las condiciones utilizadas para la determinación de dicha propiedad
 Para la determinación de las propiedades fisicoquímicas, se deberá utilizar las directrices de la OCDE o metodología CICAP, correspondiente. Cuando no esté cubierta por éstas, podrá utilizarse metodología de la UE, OCSPP de la EPA, según corresponda, o protocolos que cumplan con lo establecido en el inciso tercero del numeral 4.3.
 Al finalizar las determinaciones fisicoquímicas deberá indicarse el grado de cumplimiento de las especificaciones pertinentes de la FAO por parte de las sustancias activas objeto de la solicitud. Se enumerará detalladamente los parámetros y se justificarán las diferencias entre uno y otro.
-Para el caso de usar la sustancia activa pura, se debe informar el (los) método(s) de purificación y la pureza, que debe ser la más alta posible. Se justificará cuando ésta sea &lt; 980 g/kg, debiendo demostrar que se agotaron las posibilidades técnicas de obtener una mayor pureza.
+Para el caso de usar la sustancia activa pura, se debe informar el (los) método(s) de purificación y la pureza, que debe ser la más alta posible. Se justificará cuando ésta sea &lt; 980 g/kg, debiendo fundamentar que se agotaron las posibilidades técnicas de obtener una mayor pureza.
 Notas específicas sobre propiedades fisicoquímicas que deben presentarse para la determinación de la equivalencia:
 (i) Los estudios y los datos sobre las propiedades
 fisicoquímicas de la sustancia activa pura se
@@ -1213,69 +1222,50 @@ c.4. Exactitud y repetibilidad.
 14.1.4. Mutagenicidad.
 a. Estudios in vitro.
 a.1. Ensayo de mutación inversa en bacterias.
-14.1.5. Deberán presentarse referencias para las
-evaluaciones del Servicio, de toxicología,
-comportamiento medioambiental y
-ecotoxicología, si las hubiera. Los datos
-toxicológicos y ecotoxicológicos presentados
-al Servicio para evaluación, deberán presentar
-la información de datos de análisis del lote
-de la sustancia activa utilizada en esos
-estudios.
-14.1.6. Deberá presentarse declaraciones para la
-identificación de relación entre la
-información de pureza e impurezas y la
-información toxicológica, ecotoxicológica y
-medio ambiental.
-(i) Para la información toxicológica, ecotoxicológica
-y medio ambiental, de la sustancia activa que no
-fue generada para la Sustancia Activa Grado
-Técnico objeto de la solicitud, se debe
-establecer la fuente de información y explicar la
-relevancia de ésta.
-(ii) Identificar cualquier información toxicológica,
-ecotoxicológica y medio ambiental, generada de
-lotes de sustancia activa que fueron
-especialmente purificados o en los cuales la
-concentración de impurezas exceden el límite de
-pureza, impurezas e impurezas relevantes de la
-sustancia activa grado técnico, objeto de la
-solicitud. Explicar la relevancia de los datos.
-(iii) Confirmar que la producción actual cumple con los
-límites de pureza, impurezas e impurezas
-relevantes.
-14.1.7. Información adicional.
-Se deberá presentar la siguiente información para la evaluación de las impurezas distintas al perfil del patrón de referencia:
-a. Identificación de la impureza
-a.1. Nombre químico de la impureza (aceptado o
-propuesto por UIQPA, CAS).
-a.2. Fórmula empírica, fórmula estructural (incluyendo
-estereoquímica de isómeros activos si
-corresponde) y masa molecular de la impureza.
-a.3. Nº CAS y Nº CE (para cada isómero o mezcla de
-isómeros si corresponde) de la impureza.
+14.1.5. Información adicional.
+Se deberá presentar la siguiente información a
+solicitud del Servicio, si en base a la evaluación
+de la información presentada por el solicitante
+se identifica la existencia de nueva(s) impureza(s)
+distinta(s) a las del perfil del patrón de
+referencia, con el objeto de determinar si es(son)
+relevante(s):
+a. Identificación de la impureza.
+a.1. Nombre químico de la impureza
+(aceptado o propuesto por UIQPA, CAS).
+a.2. Fórmula estructural incluyendo
+estereoquímica de isómeros activos
+si corresponde).
+a.3. Nº CAS y Nº CE (para cada isómero
+o mezcla de isómeros si corresponde)
+de la impureza.
 a.4. Espectros de la impureza (p): UV/VIS, IR,
-RMN- 1H, RMN-13C, EM.
-b. Información respecto a los efectos adversos de
-la impureza. Esta información deberá proveerse
-dependiendo de los efectos adversos de la
-impureza, incluyendo información cuantitativa
-tal como los puntos finales de los estudios o
-los valores de los parámetros medidos cuando
-corresponda.
+RMN1H, RMN13C, EM.
+b. Información respecto a los efectos adversos de la
+impureza. Esta información deberá proveerse dependiendo
+de los efectos adversos de la impureza, incluyendo
+información cuantitativa tal como los puntos finales
+de los estudios o los valores de los parámetros medidos
+cuando corresponda.
 b.1. Información toxicológica de la impureza.
 b.2. Información medio ambiental de la impureza.
 b.3. Información ecotoxicológica de la impureza.
 b.4. Información fisicoquímica de la impureza
-(respecto a los efectos en la estabilidad de
-la sustancia activa grado técnico).
-c. Ocurrencia de la Impureza.
-c.1. Determinación del perfil de impurezas de lotes de
-producción antes y después de almacenamiento de
-la sustancia activa grado técnico.
-c.2. Determinación del perfil de impurezas de lotes de
-producción antes y después de almacenamiento del
-producto formulado.
+(respecto a los efectos en la estabilidad
+de la sustancia activa grado técnico).
+c. Ocurrencia de la Impureza. En el caso que la
+evaluación del Servicio determine que existen
+peligros asociados a la impureza distinta, en
+base a la información aportada por el solicitante,
+de tipo toxicológico, ecotoxicológico, medio
+ambiental o por su estructura química, se deberá
+presentar:
+c.1. Determinación del perfil de impurezas de lotes
+de producción antes y después de almacenamiento
+de la sustancia activa grado técnico.
+c.2. Determinación del perfil de impurezas de lotes
+de producción antes y después de almacenamiento
+del producto formulado.
 14.2. Segundo nivel de evaluación de Equivalencia.
 14.2.1. Toxicidad aguda.
 El solicitante deberá acreditar a través de copias de los ensayos generados por o para el fabricante de la sustancia activa que va a ser evaluada, y cuando corresponda, autorización del titular de dicha información para usarla para la autorización que se solicita, debiendo identificar claramente el laboratorio, indicando las fechas de inicio y de término de los estudios, los responsables técnicos y de calidad del estudio, las declaraciones de confidencialidad de la información y de aseguramiento de calidad, el protocolo del ensayo, y adjuntando las observaciones, el resultado de la determinación, incluyendo las tablas resúmenes, los puntos finales, y la conclusión, y para cada estudio en particular, lo señalado por el protocolo utilizado. Todos los estudios deben corresponder a la sustancia activa que va a ser evaluada. Se deberá utilizar las directrices de la OCDE u OCSPP de la EPA o protocolos que cumplan con lo establecido en el inciso tercero del numeral 4.3.
@@ -1304,7 +1294,8 @@ activo grado técnico).
 a.2. Administración oral (90 días, activo grado
 técnico):
 a.2.1. en roedores (ratas) y,
-a.2.2. en no roedores (perros).
+a.2.2. en no roedores (especie determinada en
+los protocolos OCDE u OCSPP de la EPA).
 a.3. Otras vías:
 a.3.1. Inhalación (28 días, ratas, activo grado técnico
 con presión de vapor p &gt; 10-2 Pa (sustancias
@@ -1996,7 +1987,7 @@ El Servicio fiscalizará la fabricación, importación, exportación, distribuci
 Los procedimientos de toma de muestra correspondientes para estas fiscalizaciones, estarán sujetos a lo establecido en la Resolución de este Servicio que aprueba procedimientos de internación y formulación nacional de plaguicidas de uso agrícola, lo establecido en la Resolución de este Servicio que fija tolerancias para la interpretación de los análisis de contenidos de plaguicidas y a otras que el Servicio dicte a este respecto. En caso de no cumplir con los requisitos que permitieron su autorización, el Servicio podrá ordenar la retención, comiso, reexportación o eliminación del plaguicida, según corresponda.
 Con el objeto de llevar a cabo la verificación analítica, como parte del proceso de fiscalización, el Servicio podrá solicitar patrones analíticos de la sustancia activa, incluyendo sinergizantes, protectores, coadyuvantes y sustancias naturales o de las impurezas relevantes, u otros cuando corresponda, en cantidades suficientes para la determinación analítica. En caso que la sustancia activa posea isómeros activos, u otras formas químicas o biológicas, los patrones analíticos se solicitarán según corresponda el caso.
 Las verificaciones se realizarán en laboratorios del Servicio o en los que éste determine.
-En el caso de la autorización por equivalencia, el Servicio podrá verificar en las sustancias activas grado técnico que se fabrican, produzcan o se importan para producir los plaguicidas autorizados, correspondan a la pureza mínima, según proceda. Cuando la especificación del Servicio lo señale, considerará el contenido de impurezas relevantes.
+El Servicio podrá verificar en las sustancias activas grado técnico que se fabrican, produzcan o se importan para producir los plaguicidas autorizados, correspondan a la pureza mínima, según proceda. Cuando la especificación del Servicio lo señale, considerará el contenido de impurezas relevantes.
 30. Otras disposiciones
 30.1 La autorización de estaciones experimentales para comprobar eficacia, estará sujeta a la Resolución de este Servicio que establece normas para autorizar estaciones experimentales destinadas a probar plaguicidas. La autorización de laboratorios de ensayos y otros cuyos estudios respalden los requisitos técnicos para evaluar los plaguicidas, estará sujeta a la Resolución que el Servicio dicte para estos efectos.
 30.2 Los fabricantes de sustancias activas, productores, importadores, fabricantes de productos formulados, fraccionadores, exportadores y distribuidores de plaguicidas, deberán informar el inicio de sus actividades mediante el Formulario establecido por el Servicio, en un plazo máximo de 30 días de acontecido para la verificación del cumplimiento de las obligaciones contenidas en la presente Resolución; cualquier cambio de lo informado a través del Formulario, deberá comunicarlo al Servicio dentro de los 30 días siguientes a su ocurrencia.
