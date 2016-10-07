@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre el Gobierno de la República de Chile y el Consejo Federal Suizo relativo a la Readmisión de Personas en Situaciones Irregulares (Acuerdo de Readmisión) y su Protocolo, suscrito en Santiago, el 23 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
