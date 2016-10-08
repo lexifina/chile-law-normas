@@ -6,6 +6,6 @@ Febrero 59
 Marzo 39
 Abril 82
 TOTAL 207
-3. Apruébase el monto de los recursos asignados en la selección del mes de abril y modifícase el monto asignado en el mes de febrero, del llamado dispuesto por la resolución exenta Nº 360 (V. y U.), de 2016 , conforme al cuadro siguiente:
+3. Apruébase el monto de los recursos asignados en la selección del mes de abril y modifícase el monto asignado en el mes de febrero, del llamado dispuesto por la resolución exenta Nº 360 (V. y U.), de 2016, conforme al cuadro siguiente:
 .
 4. Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al Resuelvo Nº 2 de esta resolución.
