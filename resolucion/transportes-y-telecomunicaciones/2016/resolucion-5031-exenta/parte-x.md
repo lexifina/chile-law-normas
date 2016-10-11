@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el día 24 de septiembre de 2016 y hasta el día 8 de febrero de 2017, la circulación de todo tipo de vehículos motorizados en calle Santo Domingo, entre José Miguel de la Barra y Manuel Rodríguez, en la comuna de Santiago.
+2.- Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con el proyecto de remodelación mencionado y, aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3.- Dese cumplimiento a todas las medidas de seguridad y condicionantes establecidas en el Ord. SM/AGD Nº 6934, de 15 de septiembre de 2016, el que se entiende formar parte integrante del presente instrumento.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+5.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
