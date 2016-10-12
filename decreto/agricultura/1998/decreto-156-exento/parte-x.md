@@ -16,6 +16,7 @@ Chile)
 . Puerto de Antofagasta
 . Paso Sico
 . Aeropuerto Internacional Cerro Moreno
+. Complejo Portuario Mejillones, Terminal 1.
 III Región
 . Paso San Francisco
 . Puerto de Caldera
