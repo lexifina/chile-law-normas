@@ -1,0 +1,1 @@
+Segundo: Apruébase el Anexo 1 que instruye el formato de reporte para la declaración de horas de funcionamiento de los Grupos Electrógenos afectos al decreto supremo N° 8, de 2015, del Ministerio del Medio Ambiente, el cual forma parte de esta resolución.
