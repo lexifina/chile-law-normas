@@ -81,14 +81,14 @@ VER DIARIO OFICIAL DE 24.04.2009, PÁGINA 16.
 Dicha franja de protección deberá considerar una accesibilidad adecuada y/o una vía de borde apta para el tránsito vehicular en ambos sentidos, según lo permitan las condiciones topográficas y una red hídrica que contemple grifos, piscinas u otro sistema de almacenamiento de agua, emplazados a no más de 100 metros al interior del loteo.
 Las construcciones aisladas colindantes con áreas de vegetación continua deberán considerar en todos sus elementos constructivos exteriores y revestimiento una resistencia al fuego no menor a F-180. Las condiciones de emplazamiento de estas construcciones aisladas deberán presentar una adecuada accesibilidad, tal que permita tránsito en ambos sentidos y contar con suministro de agua en la forma de grifos, piscinas u otro sistema de almacenamiento.
 Para las áreas de contacto señaladas en este artículo se deberá considerar una franja de 100 metros de ancho mínimo, cuyas condiciones serán normadas por una ordenanza municipal específica de protección para prevenir y mitigar riesgos de incendios forestales, que contemple al menos lo siguiente:
-• Reducción de combustible seco en áreas exteriores.
-• Mantener cercos y techos de las casas colindantes limpios de vegetación y basuras.
-• Eliminación de posibles fuentes generadoras de incendios forestales.
-• Implementación de planes vecinales de emergencia.
-• Prohibición del uso del fuego para la eliminación de residuos vegetales provenientes de cualquier actividad, entre los meses de noviembre y abril.
-• Franja de a lo menos 3 metros de ancho, sin vegetación, en las calles o vías colindantes con vegetación continua.
-• Franja cortafuego de a lo menos 6 metros de ancho, libre de bosques y matorrales, en las calles o vías colindantes con vegetación continua.
-• Franja de a lo menos 5 m de ancho de bosque podado y libre de residuos, en las calles o vías colindantes con vegetación continua.
+. Reducción de combustible seco en áreas exteriores.
+. Mantener cercos y techos de las casas colindantes limpios de vegetación y basuras.
+. Eliminación de posibles fuentes generadoras de incendios forestales.
+. Implementación de planes vecinales de emergencia.
+. Prohibición del uso del fuego para la eliminación de residuos vegetales provenientes de cualquier actividad, entre los meses de noviembre y abril.
+. Franja de a lo menos 3 metros de ancho, sin vegetación, en las calles o vías colindantes con vegetación continua.
+. Franja cortafuego de a lo menos 6 metros de ancho, libre de bosques y matorrales, en las calles o vías colindantes con vegetación continua.
+. Franja de a lo menos 5 m de ancho de bosque podado y libre de residuos, en las calles o vías colindantes con vegetación continua.
 ARTÍCULO 18. Construcciones en predios existentes que quedan fuera de norma. Los proyectos de construcción, reconstrucción, reparación, alternación y ampliación que se emplacen en predios existentes y que no cumplan con las superficies y/o frentes prediales mínimos establecidos, podrán ser aprobados dándose cumplimiento a las demás normas definidas en el artículo 22 de la presente Ordenanza Local.
 ARTÍCULO 19. Usos de Suelo. Las disposiciones de la presente Ordenanza Local se refieren a los seis usos de suelo definido por la O.G.U.C. en sus artículos 2.1.24 al 2.1.31. o sus modificaciones. Éstos son: Residencial, Equipamiento, Actividades Productivas, Infraestructura, espacio Público y Área Verde, siendo estos tres últimos usos siempre permitidos.
 ARTÍCULO 20. Condiciones Especiales para Proyectos de Vivienda Social. Se permitirá el desarrollo de Proyectos de Vivienda Social en los terrenos urbanos que permiten el uso residencial, propuestos por el presente Plan Regulador Comunal.
@@ -138,7 +138,8 @@ ZONA A1: Zona Residencial Mixta - 1
 USOS DE SUELO PERMITIDOS:
 Residencial: Vivienda unifamiliar y vivienda
 colectiva.
-Equipamiento: Comercio, Culto y Cultura, Deporte, Educación, Esparcimiento (sólo juegos
+Equipamiento: Salud, excepto Cementerios y Crematorios;
+Comercio, Culto y Cultura, Deporte, Educación, Esparcimiento (sólo juegos
 electrónicos, mecánicos y
 similares), Seguridad (Excepto
 cárceles y centros de detención),
@@ -147,7 +148,7 @@ Actividades
 Productivas: Talleres, bodegas y actividades
 productivas inofensivas.
 USOS DE SUELO PROHIBIDOS:
-Equipamiento Científico y Salud; se prohíben expresamente las industrias y actividades productivas molestas.
+Equipamiento Científico; se prohíben expresamente las industrias y actividades productivas molestas.
 NORMAS DE EDIFICACIÓN:
 Terreno
 Subdivisión predial mínima: 120 m2
@@ -236,8 +237,8 @@ Constructibilidad : 1,6
 Coeficiente de
 Ocupación de Suelo : 0,4
 CONDICIONES ESPECIALES:
-• Toda edificación sobre dos pisos en el borde mar de Boca Lebu Norte requerirá de un proyecto de mejoramiento de suelos.
-• Queda prohibido el movimiento o extracción de área de arenas y dunas de la zona para uso de rellenos de otras áreas de la comuna. El movimiento de arena en la zona sólo será permitido para la edificación propia del lugar, previo informe técnico del proyectista ante la Dirección de Obras Municipales.
+. Toda edificación sobre dos pisos en el borde mar de Boca Lebu Norte requerirá de un proyecto de mejoramiento de suelos.
+. Queda prohibido el movimiento o extracción de área de arenas y dunas de la zona para uso de rellenos de otras áreas de la comuna. El movimiento de arena en la zona sólo será permitido para la edificación propia del lugar, previo informe técnico del proyectista ante la Dirección de Obras Municipales.
 ZONA A4C: Zona Residencial Mixta - 4 Condicionada por Pendiente I
 USOS DE SUELO PERMITIDOS:
 Residencial: Vivienda unifamiliar.
@@ -289,11 +290,11 @@ Laderas de cerro
 CONDICIONES ESPECIALES:
 La Zona de Extensión Condicionada por Pendiente, ZA4C, corresponde a las laderas de cerros, en las que, por su topografía y pendientes, valor paisajístico, importancia estructural en la definición de las áreas urbanizables e identidad propia del área sur de la localidad de Lebu, no se permite el desarrollo urbano intensivo, con el fin de preservar sus atributos. Estos atributos son la morfología del terreno, los riesgos naturales asociados a sus altas pendientes, la vegetación existente y el marco paisajístico que posee esta zona.
 La ocupación y uso del suelo de esta zona deberá contemplar las siguientes condiciones especiales:
-• Arborización con especies ornamentales y/o nativas.
-• Prohibición de movimientos de tierra que alteren significativamente las características topográficas del terreno, debiendo velar por la mantención del valor paisajístico del sector. Para los proyectos viales los taludes que se generen deberán considerar las obras de protección necesarias para evitar sus derrumbes o deslizamientos.
-• Los sectores de los predios no ocupados por construcciones, deberán mantenerse arborizados.
-• Los proyectos de edificación emplazados en terrenos de pendientes superiores a 30%, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados y suscritos por profesionales especialista.
-• Los proyectos de proyectos de loteo , estará sujeta al desarrollo de estudios de riesgo respecto de los terrenos involucrados. Dichos estudios deberán contemplar, a lo menos, la mecánica de suelo, recomendaciones sobre tratamiento de taludes y determinar las obras de mitigación necesaria para garantizar la seguridad de los asentamientos y de las futuras obras, elaborados y suscritos por profesionales especialista.
+. Arborización con especies ornamentales y/o nativas.
+. Prohibición de movimientos de tierra que alteren significativamente las características topográficas del terreno, debiendo velar por la mantención del valor paisajístico del sector. Para los proyectos viales los taludes que se generen deberán considerar las obras de protección necesarias para evitar sus derrumbes o deslizamientos.
+. Los sectores de los predios no ocupados por construcciones, deberán mantenerse arborizados.
+. Los proyectos de edificación emplazados en terrenos de pendientes superiores a 30%, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados y suscritos por profesionales especialista.
+. Los proyectos de proyectos de loteo , estará sujeta al desarrollo de estudios de riesgo respecto de los terrenos involucrados. Dichos estudios deberán contemplar, a lo menos, la mecánica de suelo, recomendaciones sobre tratamiento de taludes y determinar las obras de mitigación necesaria para garantizar la seguridad de los asentamientos y de las futuras obras, elaborados y suscritos por profesionales especialista.
 ZONA A5C: Zona Residencial Mixta - 5 Condicionada por Pendiente II
 USOS DE SUELO PERMITIDOS:
 Residencial: vivienda unifamiliar y vivienda en
@@ -322,7 +323,7 @@ Constructibilidad: 0,8
 Coeficiente de
 Ocupación de Suelo: 0,4 %
 CONDICIONES ESPECIALES:
-• La aprobación de proyectos de loteo en esta zona estará sujeta al desarrollo de estudios de riesgo respecto de los terrenos involucrados. Dichos estudios deberán contemplar a lo menos la mecánica de suelo, recomendaciones sobre tratamiento de taludes y determinar las obras de mitigación necesaria para garantizar la seguridad de los asentamientos y de las futuras obras, elaborados y suscritos por profesionales especialistas. Además, deberán presentar un estudio de aguas lluvia, los que deberán contar con la aprobación de los organismos técnicos correspondientes.
+. La aprobación de proyectos de loteo en esta zona estará sujeta al desarrollo de estudios de riesgo respecto de los terrenos involucrados. Dichos estudios deberán contemplar a lo menos la mecánica de suelo, recomendaciones sobre tratamiento de taludes y determinar las obras de mitigación necesaria para garantizar la seguridad de los asentamientos y de las futuras obras, elaborados y suscritos por profesionales especialistas. Además, deberán presentar un estudio de aguas lluvia, los que deberán contar con la aprobación de los organismos técnicos correspondientes.
 Esta condición especial sólo se aplicará en los proyectos que su materialización involucre movimientos de tierra.
 ZONA B1: Zona Equipamiento - 1
 USOS DE SUELO PERMITIDOS:
@@ -760,8 +761,8 @@ Zonas o inmuebles de conservación histórica, zonas típicas y monumentos nacio
 26.1.- No existen en la comuna de Lebu Zonas Típicas. Tampoco se han definido Zonas de Conservación Históricas. Los inmuebles de Conservación Histórica son los que se señalan en el artículo 26.4 y su ubicación está graficada en el plano PRCLB-01. Su evaluación técnica está contenida en las correspondientes fichas de evaluación consignadas en la Memoria del Plan. Sólo existen declarados Monumentos Históricos Nacionales dos cañones en Plaza de Armas mediante Decreto N° 464 de fecha 02.08.1995.
 26.2.- La declaración del inmueble de Conservación Histórica se efectuará de conformidad a lo prescrito en el segundo inciso del articulo 60 de la Ley General de Urbanismo y Construcciones, y de acuerdo con esta norma, los permisos que se otorguen para estos inmuebles, sea para la habilitación, reconstrucción, demolición o modificación de cualquier índole, solo podrán ser otorgados por la Dirección de Obras Municipales con la autorización previa de la Secretaria Ministerial de Vivienda y Urbanismo. Lo anterior , siempre que las condiciones urbanísticas y constructivas de excepción a aplicar en ellos sean las establecidas en la presente Ordenanza.
 26.3.- En función del grado de intervención posible, los inmuebles de Conservación Histórica se clasifican en ICH-0N°, y las disposiciones que les rigen son las siguientes:
-• ICH- 0N° : La intervención no podrá alterar lo esencial del valor patrimonial del inmueble. En ellos se podrá realizar intervenciones que modifiquen aspectos parciales de sus características morfológicas, asegurándose la conservación de los valores y atributos patrimoniales.
-• En el caso que se requiera realizar obras con una intervención mayor de un 50% de modificación por demolición se deberán presentar estudios de aprobación que identifiquen las obras que no se encuentran en condiciones estructurales y de edificación para su uso. Estos estudios deberán ser aprobados por la Dirección de Obras Municipales.
+. ICH- 0N° : La intervención no podrá alterar lo esencial del valor patrimonial del inmueble. En ellos se podrá realizar intervenciones que modifiquen aspectos parciales de sus características morfológicas, asegurándose la conservación de los valores y atributos patrimoniales.
+. En el caso que se requiera realizar obras con una intervención mayor de un 50% de modificación por demolición se deberán presentar estudios de aprobación que identifiquen las obras que no se encuentran en condiciones estructurales y de edificación para su uso. Estos estudios deberán ser aprobados por la Dirección de Obras Municipales.
 26.4.- Los inmuebles de conservación histórica de la comuna de Lebu son los siguientes:
 ICH-01 Casa Ebensperger (1914), ubicado en calle J.J Pérez N° 714 esquina Andrés Bello
 ICH-02 Casa Rocha (1914), ubicada en Latorre N° 548
