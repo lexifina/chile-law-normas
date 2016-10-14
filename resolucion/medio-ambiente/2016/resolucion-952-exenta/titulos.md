@@ -1,0 +1,1 @@
+Primero : Apruébanse las siguientes instrucciones de carácter general sobre el procedimiento, plazo y condiciones para que los titulares afectos al artículo 51 del decreto supremo N° 8, de 2015, del Ministerio del Medio Ambiente, informen los antecedentes de los grupos electrógenos.
