@@ -1,0 +1,1 @@
+Artículo cuarto .- Los primeros planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público que se elaboren en cada comuna o territorio intercomunal o metropolitano deberán, antes de iniciarse su proceso de aprobación, ser sometidos por la autoridad que los elabore a una consulta pública durante treinta días.
