@@ -1,0 +1,1 @@
+Artículo segundo : Déjase sin efecto la autorización otorgada en el artículo primero del decreto exento 620, de fecha 11 de febrero 2013 , para circular en días sábado en la tarde, domingo y festivos, a los vehículos que en esa norma se individualizan.
