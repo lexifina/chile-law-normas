@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Las resoluciones que, con anterioridad a la entrada en vigencia del presente reglamento, se encuentren vigentes y hayan autorizado planes de seguridad de espectáculos de fútbol profesional para un recinto deportivo, mantendrán su vigencia por 90 días hábiles, a partir de la fecha de la entrada en vigencia del presente reglamento.
