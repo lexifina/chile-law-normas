@@ -1,0 +1,1 @@
+Artículo sexto transitorio.- La entidad superior del fútbol profesional implementará el protocolo de ejercicio del derecho de admisión a que se refiere el artículo 60° de este reglamento en un plazo de 30 días hábiles, a partir de la fecha de la entrada en vigencia del presente reglamento.

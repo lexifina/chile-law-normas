@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Las resoluciones que, con anterioridad a la entrada en vigencia del presente reglamento, se encuentren vigentes y hayan autorizado el uso de recintos deportivos para espectáculos de fútbol profesional, mantendrán su vigencia por 90 días hábiles, a partir de la fecha de la entrada en vigencia del presente reglamento.
