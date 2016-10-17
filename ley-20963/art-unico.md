@@ -1,0 +1,1 @@
+"Artículo único.- Declárase el 3 de mayo de cada año como Día Nacional del Trabajador Forestal. Los establecimientos educacionales podrán programar, como actividad complementaria, acciones relacionadas con este día.".
