@@ -1,0 +1,1 @@
+Artículo séptimo transitorio.- Se habilitará el acceso a consultar el Registro a que se refiere el título X de este reglamento en un plazo de 90 días hábiles, a partir de la fecha de la entrada en vigencia del presente reglamento, sin perjuicio de las solicitudes de acceso a la información de conformidad con la ley N° 20.285.
