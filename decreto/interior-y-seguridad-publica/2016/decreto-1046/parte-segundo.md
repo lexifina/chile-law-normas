@@ -1,0 +1,1 @@
+Artículo Segundo.- Deróguese a contar de la fecha de la entrada en vigencia del presente reglamento, el decreto N° 225, del 7 de marzo de 2013, del Ministerio del Interior y Seguridad Pública , que establece el reglamento de la ley N° 19.327.
