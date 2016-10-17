@@ -1,1 +1,0 @@
-Artículo final.- Derógase, a contar de la fecha de la entrada en vigencia del presente reglamento, el decreto Nº 296, de fecha 16 de mayo de 2012, del Ministerio del Interior y Seguridad Pública , que establece el Reglamento de la ley Nº 19.327.
