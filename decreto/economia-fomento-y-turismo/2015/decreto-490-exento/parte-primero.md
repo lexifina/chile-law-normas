@@ -1,3 +1,0 @@
-Artículo primero: Fíjase el siguiente orden de subrogación para el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Magallanes y la Antártica Chilena:
-1º Don Roberto Alejandro Vargas Santana, RUN Nº 9.759.393-0, Director Regional de la Corporación de Fomento de la Proena del Carmen Araya Guarda, RUN Nº 14.497.218-K, Directora Regional del Servicio Nacional de Turismo (Sernatur), Región de Magallanes y la Antártica Chilena.
-3º Don Gonzalo Andrés Rubilar Díaz, RUN Nº 15.337.000-1, Director Zonal de Pesca y Acuicultura, Región de Magallanes y la Antártica Chilena.
