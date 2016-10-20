@@ -1,0 +1,4 @@
+1.- Establécese el siguiente orden de subrogación del cargo de Secretario Regional Ministerial de Hacienda de la XII Región de Magallanes y la Antártica Chilena, Directivo de planta grado 4º de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda:
+Primer subrogante: Don Ricardo Gómez Peña, RUT Nº 12.224.959-K, Director Regional de Aduana de Punta Arenas, Directivo de planta grado 4º de la Escala Única de Sueldos;
+Segundo subrogante: Don Jorge Altamirano Figueroa, RUT Nº 8.920.624-3, Director Regional Tesorero Tesorería Regional de Magallanes y Antártica Chilena, Directivo de Planta grado 6º de la Escala Única de Sueldos.
+2.- Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior regirá a contar desde la fecha del presente decreto sin esperar la total tramitación del mismo.
