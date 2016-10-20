@@ -1,0 +1,17 @@
+1.- Autorízase la circulación en los días sábado en la tarde, domingo y festivos, con la obligación de llevar impreso el logo estatal, conforme a lo dispuesto en el ordinario SOP, N° 2286, de fecha 04-08-2009, a los vehículos asignados a la Secretaría Regional Ministerial de Obras Públicas de la Región de Los Lagos, durante el período comprendido entre los meses de marzo a octubre de 2016, que a continuación se individualizan:
+- Vehículo : Camioneta
+- Marca : Mitsubishi
+- Modelo : L200 Katana CRT 4x4 2.5
+- Año : 2012
+- Color : Blanco Fairy
+- Motor Nº : 4D56UCCY3904
+- Chasis : MMBJNKB40CD006742
+- Placa Única : DRTG.92-6
+- Vehículo : Camioneta
+- Marca : Nissan
+- Modelo : Terrano D Cab 4x4 2.5
+- Año : 2008
+- Color : Blanco
+- Motor Nº : YD25240305A
+- Chasis : JN1CPUD22Z0089043
+- Placa Única : BHHG.92-8
