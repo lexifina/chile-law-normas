@@ -1,0 +1,1 @@
+Artículo decimocuarto.- El artículo sexagésimo sexto bis de la ley N° 19.882, incorporado por el numeral 29 del artículo 1 de esta ley, se aplicará respecto de las convocatorias a concursos que se realicen con posterioridad a la publicación de la misma.".
