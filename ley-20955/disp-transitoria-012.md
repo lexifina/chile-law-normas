@@ -1,0 +1,1 @@
+Artículo duodécimo.- Dentro del plazo de un año desde la publicación de esta ley, el Presidente de la República deberá enviar al Congreso Nacional un proyecto de ley que incorpore mecanismos de reclutamiento y selección basados en el mérito en el ámbito municipal.
