@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones introducidas en el inciso quinto del artículo quincuagésimo séptimo de la ley N° 19.882 se aplicarán respecto de los nombramientos en cargos de alta dirección pública que se realicen a contar de la fecha de publicación de esta ley.
