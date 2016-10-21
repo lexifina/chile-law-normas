@@ -1,0 +1,1 @@
+Artículo único: Declárase zona seca la comuna de Andacollo, provincia de Elqui, Región de Coquimbo, los días domingo 2 de octubre y lunes 26 de diciembre, de 2016, entre las 00:00 horas y las 24 horas.
