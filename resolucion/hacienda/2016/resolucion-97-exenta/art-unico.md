@@ -1,5 +1,5 @@
-Artículo único: Ratifica y sanciona las siguientes modificaciones al Reglamento de Carreras de Chile, correspondiente al texto refundido aprobado por acuerdo del Consejo Superior de la Hípica Nacional, en sesión Nº 826, de fecha 7 de septiembre de 1994, publicado en el Diario Oficial el 17 de marzo de 1995 , y sus modificaciones publicadas hasta la fecha en el referido diario:
-1) Sustitúyese el texto del artículo 265º , por el siguiente:
+Artículo único: Ratifica y sanciona las siguientes modificaciones al Reglamento de Carreras de Chile, correspondiente al texto refundido aprobado por acuerdo del Consejo Superior de la Hípica Nacional, en sesión Nº 826, de fecha 7 de septiembre de 1994, publicado en el Diario Oficial el 17 de marzo de 1995, y sus modificaciones publicadas hasta la fecha en el referido diario:
+1) Sustitúyese el texto del artículo 265º, por el siguiente:
 "Artículo 265º: En caso de comprobarse el suministro a un caballo de cualquier sustancia prohibida perteneciente a alguna de las clases a que se refiere el artículo 255 de este Reglamento, el Consejo Superior de la Hípica Nacional aplicará al preparador a cuyo cargo se encuentra el caballo, dependiendo de la clase de sustancia comprobada, las siguientes sanciones:
 1.- Tratándose de cualquiera de las sustancias prohibidas pertenecientes a la Clase I, se aplicarán las siguientes sanciones:
 A.- Suspensión de la patente de preparador por el plazo de 13.5 meses;
@@ -41,7 +41,7 @@ A.- Suspensión de la patente de preparador por el tiempo que corresponda, segú
 i.- Si, al menos, una de las cuatro infracciones correspondiere a las clases I o II, se suspenderá la patente de preparador por el plazo de 7.5 años;
 ii.- Si las cuatro infracciones correspondieren a sustancias pertenecientes a las clases III, IV o V, se suspenderá la patente de preparador por el plazo de 3 años;
 B.- Pérdida del premio obtenido por el caballo en la carrera pública en la cual participó y se detectó la presencia de sustancias prohibidas;
-C.- Suspensión del caballo para participar en cualquier carrera pública por un plazo de 60 años corridos;
+C.- Suspensión del caballo para participar en cualquier carrera pública por el plazo de 60 días corridos;
 D.- Multa al preparador por una suma equivalente al cuádruple del monto establecido en el inciso primero de este artículo para la clase a que corresponde esta cuarta infracción.
 Se considerará que existe una segunda, tercera o cuarta infracción a las normas del presente capítulo, siempre que no hubieren transcurrido más de 2,25 años entre la primera y la segunda infracción, más de 3,75 años entre la segunda y tercera infracción y más de 7,5 años entre la tercera y cuarta infracción. Estos plazos se contarán desde la fecha en que se detectó la presencia de la sustancia prohibida motivo de la infracción.
 El Consejo Superior de la Hípica Nacional, previo a aplicar cualquier sanción, citará al preparador para que éste efectúe sus descargos mediante declaración verbal o escrita. Si el preparador no concurre a la citación, se niega a declarar o no presenta sus descargos por escrito, el Consejo Superior de la Hípica Nacional actuará en rebeldía del afectado.
