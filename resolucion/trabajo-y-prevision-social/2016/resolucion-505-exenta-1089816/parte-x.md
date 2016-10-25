@@ -7,19 +7,19 @@ c. Evaluar los resultados y dar seguimiento a los planes y actividades aprobados
 . Sub Director(a) del Trabajo
 . Jefe(a) del Departamento de Inspección
 . Jefe(a) del Departamento de Relaciones Laborales
-. Jefe(a) del Departamento Jurídico
-. Jefe(a) del Departamento Atención de Usuarios
+. Jefe(a) del Departamento Jurídico . Jefe(a) del Departamento Atención de Usuarios
 . Jefe(a) del Departamento de Tecnologías de la Información
 . Jefe(a) del Departamento de Administración y Finanzas
 . Jefe(a) del Departamento de Gestión y Desarrollo
-. Especialista convocado por el (la) Director(a) en función de lo que se discuta en cada sesión.
+. Jefe del Departamento de Estudios.
+. Especialista convocado por el(la) Director(a) en función de lo que se discuta en cada sesión.
 4.- Las funciones generales del Comité serán las siguientes:
 a. Análisis del Plan Informático Institucional y proyectos preparados por el Departamento de Tecnologías de la Información.
 b. Asesorar al Director del Trabajo, respecto de la priorización de las iniciativas que consideren el uso de TIC.
 c. Verificar que exista disponibilidad presupuestaria para la adquisición de los recursos tecnológicos necesarios para la ejecución de los proyectos priorizados por el Servicio y que, a su vez, estos sean utilizados de manera eficiente.
 d. Asesorar al Director del Trabajo, respecto de la estrategia de Gestión del Cambio que será utilizada en cualquier implementación tecnológica, así como respecto de los cambios de prioridad en las iniciativas que se encuentren en ejecución o bien se encuentren planificadas.
 5.- Las sesiones del Comité Tecnológico Institucional, serán convocadas por el Jefe de Servicio, quien también podrá citar a los integrantes del mismo o algún especialista, a solicitud de alguno de ellos, de manera especial.
-6.- El Comité Tecnológico contará con una Secretaría Técnica, integrada por los Jefes de la Unidad de Desarrollo; Ingeniería de Procesos; Encargado de Gestión y por el (la) Subjefe del Departamento de Tecnologías de la Información.
+6.- El Comité Tecnológico contará con una Secretaría Técnica, integrada por los Jefes de la Unidad de Desarrollo; Ingeniería de Procesos; Encargado de Gestión; el Jefe(a) de la Unidad de Análisis Estadístico del Departamento de Estudios y por el (la) Subjefe del Departamento de Tecnologías de la Información.
 Esta secretaría tendrá, entre otras, las siguientes funciones:
 a) Elaborar la agenda para las sesiones a solicitud del Presidente del Comité.
 b) Citar a las sesiones del Comité Tecnológico Institucional.
