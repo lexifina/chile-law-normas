@@ -1,0 +1,1 @@
+Artículo segundo.- La modificación introducida por el numeral 2 del artículo 1 de la presente ley se aplicará a los servicios que, cumpliendo con las condiciones que se establecen, hayan sido prestados a partir del 1 de enero del año 2016.
