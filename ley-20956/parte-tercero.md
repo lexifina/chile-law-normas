@@ -1,0 +1,1 @@
+Artículo tercero.- La modificación introducida por el numeral 3 del artículo 1 y las incorporadas por los artículos 3, 4 y 14, todos de la presente ley, entrarán en vigencia el primer día del mes siguiente al de su publicación en el Diario Oficial.
