@@ -1,0 +1,5 @@
+Artículo segundo : La remuneración bruta mensualizada, a la cual se refiere el inciso tercero del artículo 3° de la ley N° 20.905, se calculará durante el año 2016 en la oportunidad y de la forma siguiente:
+1.- Se considerará para la determinación de la asignación correspondiente a los meses de marzo a junio de 2016 el promedio de las remuneraciones mensuales de los meses de enero y febrero del mismo año.
+2.- Se considerará para la determinación de la asignación correspondiente a los meses de julio a diciembre del año 2016, el promedio de las remuneraciones mensuales de los meses de enero a junio del mismo año.
+3.- Para el caso de los trabajadores cuyos contratos o nombramientos cumplan 4 meses de antigüedad con posterioridad al 1 de marzo de 2016, la renta bruta mensualizada se calculará de acuerdo a las reglas establecidas en los incisos quinto y sexto del artículo 5° del presente reglamento.
+Para el cálculo de la remuneración mensual a que se refieren los numerales anteriores se estará a lo dispuesto en el artículo 5º de este reglamento.
