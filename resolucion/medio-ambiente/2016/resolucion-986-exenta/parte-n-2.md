@@ -1,0 +1,3 @@
+2º Reemplázase el párrafo primero del artículo único de la resolución exenta Nº37, de 2013 que "Dicta e Instruye Normas de Carácter General sobre Entidades de Inspección Ambiental y Validez de Reportes" por el siguiente:
+"Artículo único. En todos aquellos casos en que no exista un alcance autorizado, las actividades de muestreo, análisis y/o medición podrán ser ejecutadas por una entidad autorizada por un organismo de la Administración del Estado para llevar a cabo tales actividades, en la medida que tal autorización se encuentre vigente al momento de iniciar la actividad de que se trate."
+En lo no modificado, rige íntegramente lo dispuesto en la citada resolución, conforme la modificación indicada precedentemente.
