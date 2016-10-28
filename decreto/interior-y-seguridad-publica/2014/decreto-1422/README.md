@@ -1,6 +1,6 @@
 # Decreto 1422 de 2014, Ministerio del Interior y Seguridad Pública: DECLARA COMO AFECTADAS POR LA CATÁSTROFE A LAS COMUNAS QUE INDICA DE LA PROVINCIA DE PETORCA, DE LA REGIÓN DE VALPARAÍSO. EXTIENDE VIGENCIA DE PLAZO PARA LA APLICACIÓN DE MEDIDAS ADOPTADAS POR LA DECLARACIÓN DE ZONA AFECTADA POR LA CATÁSTROFE DISPUESTA POR LOS DECRETOS NºS 856, DE 2012, 105, DE 2013, Y 675, DE 2013, DEL MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA, DERIVADA DE LA SEQUÍA QUE AFECTA A LA REGIÓN DE COQUIMBO. AUTORIZA MEDIDAS DE ALIVIO TRIBUTARIO PARA EL PAGO DE PATENTE ANUAL POR PEQUEÑOS MINEROS Y MINEROS ARTESANALES DE LAS REGIONES DE COQUIMBO Y VALPARAÍSO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066776&idVersion=2014-11-24>
-- Date: 2014-11-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de noviembre de 2014 (2014-11-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066776&idVersion=2016-10-28>
+- Date: 2016-10-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de octubre de 2016 (2016-10-28))
 - Text layer: html
 - Units: full text (no article headings found)
