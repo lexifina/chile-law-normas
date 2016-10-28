@@ -1,6 +1,6 @@
 # Decreto 2487 EXENTO de 2010, Ministerio del Interior: AUTORIZA CIRCULACIÓN DE VEHÍCULO EN LOS TÉRMINOS QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1016953&idVersion=2010-09-10>
-- Date: 2010-09-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de septiembre de 2010 (2010-09-10); publicada en el Diario Oficial el 10 de septiembre de 2010, promulgada el 26 de julio de 2010)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1016953&idVersion=2016-10-28>
+- Date: 2016-10-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de octubre de 2016 (2016-10-28))
 - Text layer: html
 - Units: 1
