@@ -298,3 +298,10 @@ Viña del Mar,respecto
 de situaciones de
 emergencia que ocurran
 en dicha comuna.
+1424 Fono Emergencia La recepción de llamadas
+Parral atendidas por personal del
+Departamento de Seguridad
+Ciudadana de la Municipalidad
+de Parral, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
