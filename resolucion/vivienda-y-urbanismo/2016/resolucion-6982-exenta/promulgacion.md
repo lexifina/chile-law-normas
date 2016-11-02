@@ -1,0 +1,3 @@
+Anótese, publíquese en el Diario Oficial y archívese.- Paulina Saball Astaburuaga, Ministra
+Lo que transcribo para su conocimiento.- Jaime Romero Álvarez, Subsecretario de Vivienda de Vivienda y Urbanismo.
+y Urbanismo.
