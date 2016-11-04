@@ -1,0 +1,1 @@
+Artículo único.- Apruébense las siguientes disposiciones que regulan el procedimiento para la Ejecución del Plan de Integración Social, aplicable a las familias beneficiadas a través del Programa de Integración Social y Territorial, regulado por el DS Nº 19 (V. y U.), de 2016, en adelante también el Programa.
