@@ -1,0 +1,1 @@
+Exclúyase a don Raúl Andrés Cornejo Mendoza, RUN N° 10.006.116-3, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto N° 176, de 2010, del Ministerio de Justicia . Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
