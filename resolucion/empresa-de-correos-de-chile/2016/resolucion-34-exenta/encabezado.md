@@ -1,5 +1,0 @@
-FIJA TARIFAS PARA EL SERVICIO PAQUETE EXPRESS DOMICILIO, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, PAQUETE EXPRESS SUCURSAL, SERVICIO OPCIONAL DE EMBALAJE, EMS, ENCOMIENDA INTERNACIONAL, DOCUMENTO EXPRESS, CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DE LA EMPRESA DE CORREOS DE CHILE, Y DEJA SIN EFECTO LA RESOLUCIÓN EXENTA QUE SE SEÑALA
-Núm. 34 exenta.- Santiago, 25 de abril de 2016.
-Vistos y considerando:
-El D.F.L. Nº 10 de 1981 y el artículo 5º del decreto Nº 642 de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 33/2016 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Tercera Ordinaria de fecha 31 de marzo de 2016; la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución Nº 1 de 2002 y la resolución exenta Nº 70 de 2014, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-Resolución
