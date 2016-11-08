@@ -1,0 +1,1 @@
+Artículo tercero: Lo dispuesto en la presente resolución es sin perjuicio de la plena exigibilidad de lo previsto en otros reglamentos o disposiciones legales vigentes, por lo que se requerirá expresamente de la autorización del Servicio para disponer de las mortalidades mediante mecanismos excepcionales.
