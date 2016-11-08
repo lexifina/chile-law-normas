@@ -1,0 +1,3 @@
+Artículo segundo: Los titulares de los centros de cultivo en operación o que vaya a sembrar ejemplares dentro del año 2016, deberá remitir una copia del Plan de Acción ante Mortalidades Masivas a la Dirección Regional del Servicio Nacional de Pesca y Acuicultura que corresponda según su ubicación y cumpliendo con los plazos establecidos en la siguiente tabla:
+.
+Los Centros de Cultivo sin operación y que tengan programada la siembra de ejemplares, si no lo han hecho antes, deberán entregar una copia de su Plan de Acción ante Mortalidades Masivas al momento de la presentación de su Declaración de Siembra.
