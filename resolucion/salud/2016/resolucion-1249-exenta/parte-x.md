@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora D&R SpA, para la comercialización en el país de los productos de tabaco de la marca Verso Euphoria en los formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
