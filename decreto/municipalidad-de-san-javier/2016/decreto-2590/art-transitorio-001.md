@@ -1,0 +1,1 @@
+Artículo 1° : A contar de la publicación de la presente ordenanza, el mobiliario urbano desmontable existente que cuente o no con permiso y/o autorización municipal, deberá regularizarse por los propietarios de locales comerciales y obtener los permisos municipales respectivos, en un plazo no superior a 6 meses.
