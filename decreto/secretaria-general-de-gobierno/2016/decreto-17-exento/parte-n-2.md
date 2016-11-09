@@ -1,0 +1,1 @@
+2°.- Déjese sin efecto cualquier otro orden de subrogación establecido anteriormente a través de acto administrativo de esta Secretaría de Estado para el cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador General Bernardo O'Higgins.
