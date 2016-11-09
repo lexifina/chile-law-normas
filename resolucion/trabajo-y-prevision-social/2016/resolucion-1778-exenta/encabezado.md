@@ -1,0 +1,16 @@
+CREA COMITÉ DE ARCHIVO INSTITUCIONAL EN LA DIRECCIÓN DEL TRABAJO, DETERMINA SUS RESPONSABILIDADES, ESTABLECE FUNCIONAMIENTO Y DESIGNA INTEGRANTES
+Núm. 1.778 exenta.- Santiago, 28 de octubre de 2016.
+Vistos:
+1. Las facultades que otorga el Art. N° 5 , letra f), del DFL N° 2, de 1967, del Ministerio del Trabajo y Previsión Social , que dispone la reestructuración y fija funciones de la Dirección del Trabajo.
+2. Lo dispuesto en la Ley N° 18.575, de 1986, Orgánica Constitucional de Bases Generales de la Administración del Estado, del Ministerio del Interior.
+3. El decreto ley N° 1.939, de 1977, que dicta normas sobre adquisición, administración y disposición de bienes del estado y su reglamento decreto supremo N° 577, de 1978, ambos del ex Ministerio de Tierras y Colonización, actual Ministerio de Bienes Nacionales.
+4. El DFL N° 5.200, de 1929, del Ministerio de Educación, que regula la Dirección de Bibliotecas, Archivos y Museos; Biblioteca Nacional.
+5. La ley N° 20.285, de 2008, Ministerio Secretaría General de la Presidencia, sobre acceso a la información pública.
+6. La resolución N° 1.600, de 2008, de la Contraloría General de la República, fija normas sobre exención del trámite de toma de razón.
+7. La circular N° 51, de 2009, de la Dirección de Bibliotecas, Archivos y Museos, cada institución debe mantener un repositorio de documentos electrónicos.
+8. La orden de servicio N° 5, de 2013, de la Dirección del Trabajo, que deroga Orden de Servicio N° 2, de 12/01/1990 e instruye sobre plazos y procedimientos de conservación de documentos y eliminación de archivos en desuso.
+9. La circular N° 114, de 2015, de la Dirección del Trabajo, que actualiza instrucciones sobre eliminación de archivos y aprueba Manual de Procedimientos Gestión de Documentos de Archivo de la Dirección del Trabajo.
+Considerando:
+1. Que las buenas prácticas en archivos, suponen el conjunto de actividades o acciones que permiten lograr una mejora sustantiva en los procesos archivísticos, y que pueden ser aplicadas con éxito en diversos ámbitos de la gestión de los archivos públicos, mejorando su disposición institucional, su vinculación con la ciudadanía y cooperando en forma activa al desarrollo de un buen gobierno;
+2. Que, en razón de lo anterior, la Dirección del Trabajo ha estimado pertinente y oportuno contar con una "Política de Gestión de Documentos", de manera de orientar el quehacer en materias vinculadas al ciclo vital de los documentos que forman parte del patrimonio documental de la institución, por lo tanto, el manejo y proceder respecto de la documentación generada por las distintas oficinas del servicio es de responsabilidad de todas las Jefaturas, es decir, Directores/as Regionales, Inspectores/as Provinciales, Inspectores/as Comunales, Jefes/as de Centros de Conciliación y Mediación, Jefaturas de Departamento, Oficinas y Unidades del Nivel Central del país, quienes tienen la obligación legal de custodiar los documentos que generen, conserven o reúnan por el tiempo que en cada caso establece la ley, ejerciendo un control jerárquico permanente del funcionamiento y de la actuación del personal de su dependencia, extendiéndose dicho control tanto a la eficiencia y eficacia en el cumplimiento de los fines establecidos, como a la legalidad y oportunidad de las actuaciones.
+Resuelvo:
