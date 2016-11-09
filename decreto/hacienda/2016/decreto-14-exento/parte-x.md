@@ -1,8 +1,0 @@
-1.- Establécese el siguiente orden de subrogación del cargo de Tesorero General de la República, para el caso de ausencia o impedimento del titular:
-(a) Primer subrogarte: don Sergio Cristián Palma Arancibia, cédula nacional de identidad Nº 7.016.527- 9, Jefe de la División Finanzas Públicas del Servicio de Tesorerías, grado 3 de la Escala Única de Sueldos, estamento directivo.
-(b) Segundo subrogante: don Rubén Marcelo Burgos Acuña, cedula nacional de identidad Nº 9.313.682-9, Jefe de la División Jurídica del Servicio de Tesorerías, grado 3º de la Escala Única de Sueldos, estamento directivo.
-(c) Tercer subrogante: don Jaime Alberto Fuentes Palma, cédula nacional de identidad Nº 12.588.570-5, Jefe de la División de Cobranzas y Quiebras del Servicio de Tesorerías, grado 3 de la Escala Única de Sueldos, estamento directivo.
-(d) Cuarto subrogante: doña María Elena Parada Oyarzún, cédula nacional de identidad Nº 9.136.723-8, Jefa de la División de Operaciones (T y P) del Servicio de Tesorerías, grado 3 de la Escala Única de Sueldos, estamento directivo.
-2.- En el caso de ausencia o impedimento de la totalidad de los subrogantes señalados en el punto anterior, desempeñará la función de subrogante del Tesorero General de la República, el funcionario que corresponda conforme a lo dispuesto por el artículo 80 de la Ley Nº 18.834, sobre Estatuto Administrativo, en relación con el artículo 8 del DFL Nº 1, de 1994, del Ministerio de Hacienda.
-3.- Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral 1.- regirá a contar de la fecha del presente decreto, sin esperar la total tramitación del mismo.
-4.- Déjase sin efecto el decreto supremo exento Nº 134 , de 6 de mayo de 2015, del Ministerio de Hacienda.
