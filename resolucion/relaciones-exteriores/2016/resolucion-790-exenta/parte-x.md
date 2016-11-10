@@ -1,4 +1,4 @@
 Delégase la facultad conferida al Director General de Asuntos Consulares y de Inmigración, en el artículo 3° del Reglamento de Pasaportes Diplomáticos y Oficiales, aprobado por decreto supremo N° 232, de 2004, del Ministerio de Relaciones Exteriores; de otorgar los pasaportes a que se refiere dicho decreto, en los siguientes funcionarios:
 1. Señora Constanza Mabel Figueroa Sepúlveda (RUN N° 10.167.345-6), Consejero o Cónsul General de 2a Clase, 3ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores.
 2. Señor Pablo Ignacio Selamé Marchant (RUN N° 13.857.177-7), Segundo Secretario o Cónsul de 3ª Clase, 5ª Categoría Exterior, de la Planta de Servicio Exteriores del Ministerio de Relaciones Exteriores.
-3. Con esta fecha se deroga la resolución exenta N° 2.158, de 8 de septiembre del año 2014 .
+3. Con esta fecha se deroga la resolución exenta N° 2.158, de 8 de septiembre del año 2014.
