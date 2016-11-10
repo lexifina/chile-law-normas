@@ -1,7 +1,0 @@
-MODIFICA DECRETO Nº 169 EXENTO, DE 2014, EN LA FORMA QUE INDICA
-Núm. 310 exento.- Santiago, 29 de mayo de 2014.- Considerando:
-Que el decreto supremo Nº 614, de 24 de diciembre de 2013, del Ministerio de Educación, estableció las Bases Curriculares para 7º a 2º año de Enseñanza Media;
-Que el decreto exento Nº 169, de 10 de marzo de 2014, del Ministerio de Educación, modificó el plan de estudio de séptimo a segundo año de enseñanza media y programas que indica;
-Que se ha estimado necesario modificar la gradualidad establecida en los artículos 1º y 2º del decreto exento Nº 169, de 2014, del Ministerio de Educación, y
-Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; en la ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley Nº 2, de 2009, que fija el texto refundido, coordinado y sistematizado de la ley Nº 20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Educación; el decreto supremo Nº 614, de 2013, del Ministerio de Educación; los decretos exentos Nos 1.358 y 1.363, ambos de 2011, y 169, de 2014, todos del Ministerio de Educación, y la resolución Nº 1.600, de 2008, ambos de la Contraloría General de la República.
-Decreto:
