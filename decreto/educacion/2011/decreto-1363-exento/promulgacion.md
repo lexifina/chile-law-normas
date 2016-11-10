@@ -1,2 +1,0 @@
-Anótese y publíquese.- Por orden del Presidente de la República, Joaquín Lavín Infante, Ministro de Educación.
-Lo que transcribo a usted para su conocimiento.- Saluda a usted, Fernando Rojas Ochagavía, Subsecretario de Educación.
