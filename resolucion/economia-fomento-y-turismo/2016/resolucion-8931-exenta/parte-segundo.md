@@ -1,0 +1,5 @@
+Segundo: Las Direcciones Regionales del Servicio velarán por el estricto cumplimiento de los procedimientos señalados precedentemente, los que se aplicarán a cada una de las acreditaciones realizadas para los recursos merluza del sur (Merluccius australis), raya volantín (Zearaja chilensis), raya espinosa (Dipturus trachyderma), centolla (Lithodes santolla), centollón (Paralomis granulosa) y congrio dorado (Genypterus blacodes), y/o sus productos derivados, dentro de su jurisdicción.
+Para lo anterior, la totalidad de las acreditaciones realizadas se registrarán electrónicamente en la aplicación institucional ReVisa, debiendo adjuntar en cada caso, al menos, lo siguiente:
+1. Copia digital, por ambos lados, del o los documentos tributarios originales y su respectiva visación;
+2. Copia de la declaración de abastecimiento, debidamente recepcionada por el Servicio, con nombre, timbre y fecha de recepción;
+3. Copia digital del o los formularios de operación de desembarque debidamente recepcionado por el Servicio.
