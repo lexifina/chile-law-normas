@@ -1,1 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- Ximena Rincón González, Presidente Consejo Regional Metropolitano de Santiago.- Francisco Fernández Muena, Secretario Ejecutivo Consejo Regional Metropolitano de Santiago.
