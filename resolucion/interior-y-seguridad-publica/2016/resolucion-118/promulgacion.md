@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Claudio Orrego Larraín, Intendente Región Metropolitana de Santiago.- Carlos Escobar Paredes, Presidente Consejo Regional Metropolitano de Santiago.- Jorge Caro Fernández, Secretario Ejecutivo Consejo Regional Metropolitano de Santiago.
