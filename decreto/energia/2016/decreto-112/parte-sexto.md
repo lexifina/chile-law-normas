@@ -1,0 +1,1 @@
+Sexto: El concesionario de exploración geotérmica deberá dar cumplimiento íntegro a las medidas propuestas por la autoridad ambiental para dar adecuada protección a los glaciares existentes cercanos al área de concesión, las cuales se encuentran referidas en el considerando número doce del presente decreto.

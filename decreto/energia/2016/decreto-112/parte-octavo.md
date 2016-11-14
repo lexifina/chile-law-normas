@@ -1,0 +1,1 @@
+Octavo: En atención a lo señalado en el considerando catorce del presente decreto, se recomienda que para el desarrollo del proyecto de exploración geotérmica asociado a la concesión que por este acto se otorga, el concesionario haga uso y aplicación de la "Guía de Estándares de Participación para el Desarrollo de Proyectos de Energía".
