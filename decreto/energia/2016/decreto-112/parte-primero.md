@@ -1,0 +1,2 @@
+Primero: Otórguese de conformidad a la ley Nº 19.657, la concesión de exploración de energía geotérmica denominada "El Encuentro", a Empresa Generadora Egengeo S.A., RUT 76.413.896-1 ubicada en la Región Metropolitana, provincia Cordillera, comuna de San José de Maipo, sobre una superficie total de 15.600 hectáreas, cuyas coordenadas UTM de los vértices limitantes referidas al Sistema de Referencia Geocéntrico para las Américas (SIRGAS), Datum WGS 84, son respectivamente, las siguientes:
+.
