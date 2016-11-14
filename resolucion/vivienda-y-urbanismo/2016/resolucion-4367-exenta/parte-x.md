@@ -3,6 +3,7 @@ Primera selección: 10 de agosto de 2016.
 Segunda selección: 31 de agosto de 2016.
 Tercera selección: 30 de septiembre de 2016.
 Cuarta selección: 28 de octubre de 2016.
+Quinta selección: 28 de noviembre de 2016.
 2.- La postulación a este llamado se podrá realizar en forma colectiva o individual.
 3.- En el llamado se distinguirán 2 etapas:
 a) Etapa preventiva: Cuyas postulaciones serán mensuales, iniciando en el mes de agosto del presente año, el cual está destinado a la reparación de los daños leves de las viviendas y se podrán presentar los siguientes tipos de proyectos:
