@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 360, de 2016 , y sus modificaciones, en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 360, de 2016, y sus modificaciones, en el siguiente sentido:
 1.1 Reemplázase lo señalado antes del punto seguido, en el punto Resolutivo 11.2, por lo siguiente:
 "Serviu, entregará a las familias la tarjeta de Banco de Materiales sin activar, asociada a un subsidio base de 120 UF, valor que será distribuido en un 60% para la compra de materiales y un 40% para la contratación de los servicios de construcción. Para la entrega de esta tarjeta, Serviu deberá asegurarse de que la familia beneficiada cuente con una Entidad Patrocinante que se encuentre trabajando en un proyecto de reparación de su vivienda, con quien deberá suscribir un contrato para la prestación de servicios de asistencia técnica. Las familias con tarjetas entregadas y asociadas a una Entidad Patrocinante, serán beneficiadas a través de selecciones quincenales, según lo dispuesto en el Resuelvo 1 de la presente resolución.".
 1.2 Reemplázase lo señalado en el punto Resolutivo 11.3, por lo siguiente:
@@ -10,4 +10,4 @@ Coquimbo 896
 3. Fíjese el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el Resuelvo 2, según la siguiente tabla:
 REGIÓN SUBSIDIOS TÍTULO II
 UF
-Coquimbo 129.920
+Coquimbo 132.967
