@@ -1,0 +1,1 @@
+Artículo cuarto: La exigencia porcentual para el ingreso a los programas de preparación y acceso de estudiantes de enseñanza media para continuar estudios de pedagogía en la educación superior, establecida en la parte final del numeral iv), del artículo 10 y del artículo 17, literal i), del presente reglamento, comenzará a regir a contar de proceso de admisión para el año 2023.
