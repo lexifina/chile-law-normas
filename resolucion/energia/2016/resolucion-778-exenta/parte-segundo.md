@@ -1,0 +1,4 @@
+Artículo segundo: Para efectos de la primera implementación de las modificaciones introducidas por la ley Nº 20.936 respecto del proceso de fijación de precios de nudo promedio, el informe técnico preliminar elaborado por la Comisión será enviado al Ministerio y a las empresas eléctricas el 18 de noviembre de 2016.
+Las empresas eléctricas podrán enviar a la Comisión sus observaciones al referido informe técnico preliminar en un plazo no superior a tres días hábiles, contados desde la recepción de dicho informe.
+La Comisión comunicará el informe técnico definitivo de cálculo de los precios de nudo promedio al Ministerio y a las empresas eléctricas, a más tardar, el 12 de diciembre de 2016.
+Los nuevos precios de nudo promedio de cada empresa concesionaria de distribución entrarán en vigencia a contar del 1° de enero de 2017.
