@@ -1,0 +1,1 @@
+Artículo primero: Créase un Programa Especial de Pasantías para Capacitación y Perfeccionamiento, para el personal señalado en el artículo 5º de la ley Nº 19.378 y que se desempeñe en los establecimientos indicados en el artículo 2º del mismo cuerpo legal, que establece el Estatuto de Atención Primaria de Salud Municipal.
