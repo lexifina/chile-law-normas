@@ -1,0 +1,1 @@
+Tercero. Fiscalización y Sanción. Requiérase bajo apercibimiento de sanción el cumplimiento de los deberes y de entregar en tiempo y forma los antecedentes requeridos en este instructivo, debiéndose adoptar de inmediato las medidas que procedan para el cumplimiento fiel de lo mandatado por la ley Nº 20.780.

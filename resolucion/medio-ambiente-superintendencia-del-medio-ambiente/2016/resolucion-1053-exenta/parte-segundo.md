@@ -1,0 +1,1 @@
+Segundo. Destinatarios y ámbito de aplicación. Son destinatarios de la presente instrucción todos aquellos establecimientos cuyas fuentes fijas, conformadas por calderas o turbinas, individualmente o en su conjunto sumen una potencia térmica mayor o igual a 50 MWt (megavatios térmicos), y produzcan emisiones de NOx, SO2, MP y CO2.
