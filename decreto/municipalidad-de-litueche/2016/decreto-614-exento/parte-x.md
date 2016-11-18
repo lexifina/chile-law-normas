@@ -1,0 +1,1 @@
+Rebájase la tasa de cálculo de Patentes Municipales Comerciales, Industriales, Profesionales y de Alcoholes, al 2 y medio por mil del capital propio declarado por los contribuyentes a contar del año 2017, para todas las actividades que se ejerzan en la comuna y que queden afectas a patentes municipales según lo establece la Ley de Rentas Municipales.
