@@ -1,0 +1,1 @@
+Artículo tercero: Los demás plazos, requisitos y condiciones asociados a la fijación de precios de nudo serán regulados oportunamente, a fin de dar cabal cumplimiento al artículo vigésimo transitorio de la ley Nº 20.936.
