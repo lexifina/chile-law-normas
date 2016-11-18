@@ -1,0 +1,10 @@
+DESIGNA EN CALIDAD DE PROVISIONAL Y TRANSITORIO A D. JORGE RAMOS VARGAS COMO DIRECTOR DEL SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA CONFORME AL ARTÍCULO QUINCUAGÉSIMO NOVENO DE LA LEY Nº 19.882
+Núm. 17 afecto.- Santiago, 7 de julio de 2016.
+Visto:
+Lo dispuesto en el artículo 32 Nº10 y en el inciso primero del artículo 35 de la Constitución Política de la República de Chile; el DFL Nº 1, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo quincuagésimo noveno de la ley Nº 19.882 , que regula la nueva política de personal a los funcionarios públicos que indica; el artículo 14º del DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el Libro I del DFL Nº1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del DL Nº 2.763, de 1979, y de las leyes Nº 18.933 y Nº 18.469; la renuncia no voluntaria de D. Francisco Acevedo Toro al cargo de Director del Servicio de Salud Viña del Mar-Quillota, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1) Que mediante carta de fecha 24.06.2016, se aceptó la renuncia no voluntaria presentada por D. Francisco Acevedo Toro al cargo de Director del Servicio de Salud Viña del Mar - Quillota, a partir del 1 de julio de 2016.
+2) Que, atendido lo expuesto, se encuentra vacante el cargo aludido en el considerando precedente, a partir del 1 de julio de 2016.
+3) Que se encuentra aprobado el perfil del cargo de Director del Servicio de Salud Viña del Mar- Quillota por el Consejo de Alta Dirección Pública.
+4) Que, D. Jorge Ramos Vargas, RUN 8.908.073-8 cumple los requisitos legales y el perfil exigido para el desempeño del cargo, conforme a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882.
+Decreto:
