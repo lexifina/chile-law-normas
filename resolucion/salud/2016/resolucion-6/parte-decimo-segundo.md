@@ -1,0 +1,9 @@
+Artículo décimo segundo: Las postulaciones serán calificadas sobre la base de los siguientes factores:
+a) Fundamentación de la postulación a la modalidad de perfeccionamiento presentada por el interesado, considerándose tanto la relación entre sus funciones actuales y el contenido del programa al que postula, como su previsible impacto en el área de su desempeño;
+b) Prioridad asignada por su empleador a la postulación del interesado;
+c) Compromiso de la institución empleadora de apoyar, de acuerdo a sus posibilidades presupuestarias, la implementación de mejorías o proyectos que, como resultado de su perfeccionamiento, le proponga el pasante a su retorno;
+d) Antigüedad en atención primaria de salud;
+e) Condiciones de dificultad en el desempeño de las funciones del postulante;
+f) Última evaluación obtenida por la unidad en la que se desempeña el postulante;
+g) Condiciones de salud compatibles con la realización de la actividad de capacitación o perfeccionamiento a que se postula, según lo prescrito en el literal e) del artículo séptimo de esta normativa; y
+h) Otros antecedentes personales, funcionarios y curriculares del postulante.
