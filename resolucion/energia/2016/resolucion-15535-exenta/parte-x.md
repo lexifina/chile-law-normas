@@ -1,0 +1,3 @@
+1º Apruébase la Instrucción Técnica RGR Nº 03/2016, de diseño y ejecución de las instalaciones de generación eólicas conectadas a redes de distribución eléctrica.
+2º El texto íntegro de la Instrucción Técnica RGR Nº 03/2016, de diseño y ejecución de las instalaciones de generación eólicas conectadas a redes de distribución eléctrica, forma parte de este documento y se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º La aplicación de la instrucción general señalada en el resuelvo 1º de la presente resolución comenzará a regir a partir de su fecha de su publicación en el Diario Oficial.
