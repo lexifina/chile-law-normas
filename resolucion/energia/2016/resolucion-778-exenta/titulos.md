@@ -1,0 +1,1 @@
+Artículo primero: Establécense los plazos, requisitos y condiciones a los que deberá sujetarse el proceso de fijación de precios de nudo promedio regulado en los artículos 155º y siguientes de la Ley General de Servicios Eléctricos, respecto de las materias que se regulan en la parte resolutiva de la presente resolución.
