@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébense los formularios de solicitud de inscripción a que se refiere el artículo 95 del Reglamento. Para estos efectos, las personas naturales o jurídicas interesadas en incorporarse al Registro deberán acompañar los formularios adjuntos y la documentación requerida, según la naturaleza del solicitante.
