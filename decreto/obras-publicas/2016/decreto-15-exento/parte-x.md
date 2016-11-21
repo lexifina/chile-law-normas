@@ -1,5 +1,0 @@
-1º.- Déjese sin efecto, a contar del 18 de enero de 2016, la primer y segunda Subrogancia del Subsecretario de Obras Públicas, dispuestas en el decreto MOP exento Nº 413 del 16 de junio de 2015.
-2º.- Fíjase, a contar del 18 de enero de 2016, la calidad de primer Subrogante del Subsecretario de Obras Públicas al Sr.(a) Director General de Obras Públicas, Titular de la Planta de la Dirección General de Obras Públicas, con residencia en Santiago.
-3º.- Fíjase, a contar del 18 de enero de 2016, la calidad de segundo Subrogante del Subsecretario de Obras Públicas al Sr.(a) Director Nacional de Vialidad, Titular o Transitorio y Provisional de la Planta de la Dirección de Vialidad, con residencia en Santiago.
-4º.- Fíjase, a contar del 18 de enero de 2016, la calidad de tercer Subrogante del Subsecretario de Obras Públicas al Sr.(a) Director Nacional de Contabilidad y Finanzas, Titular o Transitorio y Provisional de la Planta de la Dirección de Contabilidad y Finanzas, con residencia en Santiago.
-5º.- Por razones de imprescindible necesidad del Servicio, el presente decreto surtirá todos sus efectos legales, a contar de la fecha señalada precedentemente.
