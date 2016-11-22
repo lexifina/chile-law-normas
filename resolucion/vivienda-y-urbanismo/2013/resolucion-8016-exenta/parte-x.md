@@ -1,2 +1,0 @@
-1.- Apruébase el "Manual de Procedimiento para la Calificación Energética de Viviendas en Chile", el que se acompaña y se entenderá formar parte integrante de la presente resolución.
-2.- Déjase sin efecto, a partir de la vigencia del presente acto administrativo, la resolución exenta Nº 1.798 (V. y U.), de 2012 , que Aprueba Manual de Procedimientos del Sistema de Calificación Energética de Viviendas en Chile.
