@@ -1,0 +1,2 @@
+1. Apruébese el Manual de Procedimientos para Viviendas Nuevas del "Sistema de Calificación Energética de Viviendas en Chile", el que se acompaña y se entenderá forma parte integrante de la presente resolución.
+2. Déjese sin efecto a partir de la vigencia del presente acto administrativo, la resolución exenta N° 8.016 (Ministerio de Vivienda y Urbanismo), de 2013, que aprueba Manual de Procedimientos para la Calificación Energética de Viviendas en Chile.
