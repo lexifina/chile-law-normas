@@ -53,5 +53,5 @@ Grado E.F. Nº de Cargos
 Primer Nivel Jerárquico
 Fiscal Nacional Económico 1º 1
 Segundo Nivel Jerárquico
-Subfiscal Nacional 3º 1
-Jefe Departamento 3º 4
+Subfiscal Nacional 2º 1
+Jefe Departamento 3º 7
