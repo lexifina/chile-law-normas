@@ -1,0 +1,1 @@
+Artículo transitorio : Las señales existentes de "PARE" y "Cruz de San Andrés" en los actuales cruces ferroviarios públicos a nivel, deberán adecuarse al literal a) del artículo 1° al momento de su reposición, instalándose en un único poste.
