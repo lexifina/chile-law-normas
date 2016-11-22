@@ -257,11 +257,51 @@ Gestión Directiva de a lo menos
 90 horas.
 PLANTA PROFESIONALES
 --------------------
-Cargos de grados Título Profesional de Abogado,
-4° al 5° Ingeniero Civil o comercial y
-tres años de experiencia.
-Cargos de grados Título Profesional
-6° al 14° Universitario de 10 semestres.
+Grados 4° y 5°:
+Alternativamente: Título profesional de una carrera
+de, a lo menos, diez semestres de duración otorgado por
+una Universidad o Instituto Profesional del Estado o
+reconocida por éste, o aquellos títulos validados en
+Chile de acuerdo a la legislación vigente, y acreditar
+una experiencia profesional no inferior a cinco años; o
+Título profesional de una carrera de, a lo menos,
+ocho semestres de duración otorgado por una Universidad
+o Instituto Profesional del Estado o reconocido por
+éste, o aquellos títulos validados en Chile de acuerdo
+a la legislación vigente y, acreditar una experiencia
+profesional no inferior a seis años.
+Grados 6° al 8°:
+Alternativamente: Título profesional de una carrera
+de, a lo menos, diez semestres de duración otorgado por
+una Universidad o Instituto Profesional del Estado o
+reconocido por éste, o aquellos títulos validados en
+Chile de acuerdo a la legislación vigente y, acreditar
+una experiencia profesional no inferior a cuatro años; o
+Título profesional de una carrera de, a lo menos,
+ocho semestres de duración otorgado por una Universidad
+o Instituto Profesional del Estado o reconocido por éste,
+o aquellos títulos validados en Chile de acuerdo a la
+legislación vigente y, acreditar una experiencia
+profesional no inferior a cinco años.
+Grados 9° al 12°:
+Alternativamente: Título profesional de una carrera
+de, a lo menos, diez semestres de duración otorgado por
+una Universidad o Instituto Profesional del Estado o
+reconocido por éste, o aquellos títulos validados en Chile
+de acuerdo a la legislación vigente y, acreditar una
+experiencia profesional no inferior a tres años; o
+Título profesional de una carrera de, a lo menos,
+ocho semestres de duración otorgado por una Universidad
+o Instituto Profesional del Estado o reconocido por éste,
+o aquellos títulos validados en Chile de acuerdo a la
+legislación vigente y, acreditar una experiencia
+profesional no inferior a cuatro años.
+Grados 13° y 14°:
+Título profesional de una carrera de, a lo menos,
+ocho semestres de duración otorgado por una Universidad
+o Instituto Profesional del Estado o reconocido por
+éste, o aquellos títulos validados en Chile de acuerdo
+a la legislación vigente.
 PLANTA TECNICOS
 ---------------
 Cargos de grado Título de Técnico otorgado por
@@ -274,14 +314,20 @@ un establecimiento de Educación
 Media Técnico-Profesional.
 PLANTA ADMINISTRATIVOS
 ----------------------
-Los cargos de esta planta
-requerirán Licencia de Educación Media o equivalente.
-Los siguientes cargos además requerirán:
-Cargos de grados 10° Título de Secretaria Ejecutiva,
-y experiencia de 4 años.
-Cargos de grados 11° Título de Secretaria Ejecutiva
-Cargos de Grados 12° Curso de Secretariado de 500
-y 13° horas a lo menos.
+Grados 10° y 11°:
+Licencia de Educación Media o equivalente y acreditar
+una experiencia laboral de, a lo menos, cinco años.
+Grados 12° y 13°:
+Licencia de Educación Media o equivalente y acreditar
+una experiencia laboral de, a lo menos, cuatro años.
+Grados 14° y 15°:
+Licencia de Enseñanza Media o equivalente y
+acreditar una experiencia laboral de, a lo menos, tres años.
+Grados 16° y 17°:
+Licencia de Enseñanza Media o equivalente y
+acreditar una experiencia laboral de, a lo menos, dos años.
+Grados 18° al 20°:
+Licencia de Enseñanza Media o equivalente.
 PLANTAS AUXILIARES
 -----------------
 Los cargos de esta planta requerirán haber aprobado la Educación Básica. Además, requerirá el cargo de grado 19° 4 años de experiencia y los cargos de grado 20°: Licencia de Conducir.
