@@ -1,5 +1,0 @@
-Por Resolución Nº 34, de 16 de enero de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA BIO-BIO S.A., para ampliar
-actividades pesqueras extractivas autorizadas mediante Resolución Nº 322, de 1996, de esta Subsecretaría.
-La peticionaria podrá operar la nave "Bonn", individualizada en la Resolución citada precedentemente, en el litoral de la IV a IX Regiones, por fuera del área de reserva artesanal, donde podrá extraer con arrastre, los siguientes recursos hidrobiológicos: Besugo, Cabrilla común, Cojinoba del sur, Congrio colorado, Congrio dorado, Congrio negro, Lenguado de ojos chicos, Lenguado de ojos grandes, Merluza de cola, Pejegallo, Raya y Tollo.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Deniégase la autorización solicitada por la peticionaria respecto de las áreas de pesca y recursos hidrobiológicos no contemplados en la presente Resolución, en virtud de los informes técnicos y normas legales y reglamentarias.
