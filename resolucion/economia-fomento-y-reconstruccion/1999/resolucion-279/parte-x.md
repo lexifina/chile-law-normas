@@ -1,5 +1,0 @@
-Por resolución Nº 279, de 3 de febrero de 1999, de esta Subsecretaría, autorízase a PESQUERA BIO BIO S.A., para ampliar las actividades pesqueras extractivas con la nave ''Bonn'', matrícula 2827, en la forma y condiciones que a continuación se indican.
-La interesada podrá realizar actividades pesqueras con la nave ''Bonn'' en el área marítima que a continuación se indica, donde podrá extraer, con red de arrastre, el siguiente recurso hidrobiológico:
-a) Litoral comprendido entre la IV Región y el paralelo 41°28,6' L.S., por fuera del área de reserva artesanal: Alfonsino.
-b) Litoral comprendido entre los paralelos 41°28,6' L.S., y 44° L.S., al oeste de las 60 millas marinas medidas desde las líneas de base recta: Alfonsino.
-Deniégase la autorización solicitada para ampliar actividades pesqueras extractivas respecto del recurso Alfonsino en el litoral comprendido entre los paralelos 41°28,6' L.S. y 44° L.S., en el área de las unidades de pesquería de los recursos Merluza del sur y Congrio dorado, en virtud de lo dispuesto en el artículo 19 letra c) de la Ley General de Pesca y Acuicultura.
