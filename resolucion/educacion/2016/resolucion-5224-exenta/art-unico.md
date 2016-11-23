@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Jefe de la División de Educación General de la Subsecretaría de Educación, la facultad de suscribir convenios, bajo la fórmula "Por orden de la Subsecretaria de Educación", respecto al concurso de Proyectos de Iniciativas Juveniles en Liceos Municipales, en el marco de la asignación presupuestaria "Asesoría y Apoyo de la Educación Escolar".
