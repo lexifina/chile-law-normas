@@ -1,6 +1,6 @@
 # Resolución 2548 de 2002, Ministerio de Economía, publicado el 22 de noviembre de 2002
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=204911&idVersion=2002-11-22>
-- Date: 2002-11-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de noviembre de 2002 (2002-11-22); publicada en el Diario Oficial el 22 de noviembre de 2002, promulgada el 8 de noviembre de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=204911&idVersion=2016-11-23>
+- Date: 2016-11-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de noviembre de 2016 (2016-11-23))
 - Text layer: html
 - Units: full text (no article headings found)
