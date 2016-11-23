@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.784 de 6 de agosto de 2003, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.254 de 1994 de esta Subsecretaría, que autorizó a Sociedad Pesquera Bío Bío Limitada hoy PESQUERA BIO BIO S.A., para realizar actividades pesqueras extractivas con la nave "Biomar IV", en el sentido de incorporar la siguiente característica náutica de esta:
-Capacidad de bodega 556,05 m3.
