@@ -1331,6 +1331,7 @@ Referencia a NICSP
 CAPÍTULO III: PLAN DE CUENTAS PARA EL SECTOR PÚBLICO
 .
 .
+.
 CAPÍTULO IV: ESTADOS FINANCIEROS
 Concepto
 1. Los estados financieros constituyen una representación estructurada de la situación financiera y del rendimiento financiero de una entidad. El objetivo de los estados financieros es proporcionar información de una determinada entidad, acerca de su posición financiera (balance general), su desempeño (estado de situación presupuestaria), de los cambios en la posición financiera (estado de flujos de efectivo) y acerca de su gestión (estado de resultados).
@@ -1366,6 +1367,17 @@ Pasivo No Corriente
 5. En el Pasivo No Corriente deben clasificarse todas las obligaciones que, por su naturaleza y características, no son exigibles de dentro de los doce meses siguientes a la fecha del balance general.
 Patrimonio
 6. Se considera Patrimonio el valor residual de los activos de una entidad, una vez deducidas todas las obligaciones con terceros.
+FORMATO
+El Balance General deberá presentarse de acuerdo con el siguiente formato:
+.
+.
+ESTADO DE RESULTADOS
+Concepto
+1. El Estado de Resultados, tiene como objetivo mostrar el desempeño de la gestión económico-financiera de una entidad pública, en un período contable determinado. Ello, a través de las variaciones indirectas del patrimonio, esto es, evaluando los elementos reconocidos como ingresos y gastos patrimoniales habituales.
+FORMATO
+El Estado de Resultados deberá presentarse de acuerdo con el siguiente formato:
+.
+.
 ESTADO DE SITUACIÓN PRESUPUESTARIA
 Concepto
 1. El Estado de Situación Presupuestaria, tiene por objeto informar sobre el resultado en la ejecución del presupuesto autorizado para una entidad pública por las instancias administrativas pertinentes, sancionado a través de los instrumentos que correspondan en cada caso, tales como la Ley de Presupuestos del Sector Público, incluyéndose las modificaciones presupuestarias que afectan a dicho periodo. Del análisis de dicho estado, resulta factible medir el grado de desempeño o nivel de ejecución de los recursos que las entidades administran para satisfacer las necesidades públicas, implícitas en el cumplimiento de sus cometidos.
@@ -1380,6 +1392,9 @@ Contenido
 9. El reconocimiento de un ingreso como percibido supone la materialización de su cobro en forma de efectivo o de otros recursos disponibles o en una disminución de una obligación presupuestaria.
 10. El gasto se reconocerá de acuerdo al principio de devengo y la normativa contable y presupuestaria aplicable. Supone el reconocimiento de la obligación presupuestaria, y simultáneamente el de un activo, o de un gasto, o bien la disminución de otro pasivo.
 11. El reconocimiento de un gasto como pagado supone la materialización de su desembolso en forma de efectivo o de otros recursos disponibles o en una disminución de un deudor presupuestario.
+FORMATO
+El Estado de Situación Presupuestaria deberá presentarse de acuerdo con el siguiente formato:
+.
 ESTADO DE FLUJOS DE EFECTIVO
 Concepto
 1. La información acerca de los flujos de efectivo proporciona a la entidad y los usuarios de los estados financieros las bases para evaluar la capacidad que tiene la entidad para generar efectivo, así como la necesidad de utilización de esos flujos de efectivo que ésta tiene.
@@ -1422,6 +1437,9 @@ Actividades de financiamiento
 . Cobros por endeudamiento.
 . Pagos por amortización de la deuda pública.
 . Pagos para reducir la deuda pendiente de un arrendamiento financiero.
+FORMATO
+El Estado de Flujos de Efectivo deberá presentarse de acuerdo con el siguiente formato:
+.
 ESTADO DE CAMBIOS EN EL PATRIMONIO NETO
 Concepto
 1. El Estado de Cambios en el Patrimonio, tiene por objeto reflejar las variaciones directas al patrimonio en el transcurso de un período contable determinado. Incluye, tanto el resultado del ejercicio, como aquellas variaciones que, por su naturaleza, no deben formar parte del Estado de Resultados. Entre estas últimas, se pueden destacar:
@@ -1433,6 +1451,8 @@ Concepto
 . El resultado del período.
 . Los efectos de los cambios en la normativa contable y en la corrección de errores.
 . El saldo de los resultados acumulados al principio del período y en la fecha del balance, así como los movimientos del mismo durante el período.
+FORMATO
+.
 ESTADOS FINANCIEROS CONSOLIDADOS
 Concepto
 1. El Gobierno Central tiene los siguientes tipos de Estados Financieros:
