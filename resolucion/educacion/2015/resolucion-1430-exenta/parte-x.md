@@ -1,8 +1,8 @@
 1. Dispóngase, un nuevo orden de subrogancia para el cargo de Director Regional de Los Ríos, de la Superintendencia de Educación, en caso de ausencia o impedimento de su titular:
 PRIMER ORDEN DE SUBROGANCIA:
-El Encargado Regional de Fiscalía; Marcial Cofre Monsalve, RUT: 12.993.999-0, Profesional Grado 11 E.O.F.
+La Encargada Regional de Coordinación Administración, Cruz González Carrasco, RUT: 11.396.375-1, profesional, grado 13 EOF.
 SEGUNDO ORDEN DE SUBROGANCIA:
-La Encargada Regional de Coordinación Administración; Cruz González Carrasco, RUT: 11.396.375-1, Profesional Grado 13 E.O.F.
+Encargado Regional Fiscalización, Roberto Uribe Huenchur, RUT: 12.539.482-5, grado 11 EOF.
 2. Dispóngase, un nuevo orden de subrogancia para el cargo de Director Regional de Atacama, de la Superintendencia de Educación, en caso de ausencia o impedimento de su titular:
 PRIMER ORDEN DE SUBROGANCIA:
 El Encargado Regional de Fiscalización; Félix Castro Villalobos, RUT: 11.383.258-4, Fiscalizador Grado 11 E.O.F.
