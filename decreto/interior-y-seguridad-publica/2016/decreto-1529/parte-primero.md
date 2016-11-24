@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar de 26 de octubre de 2016, la renuncia presentada por don Mariano Marcelo Montenegro Corona, RUT Nº 9.773.237-K, al cargo de Director Nacional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol.
