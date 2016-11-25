@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta Nº 345, de 18 de enero de 2016, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de reemplazar en su Resuelvo 1.- la frase: "31 de octubre de 2016" por: "30 de noviembre de 2016".
+2.- En todo lo no modificado por el presente acto administrativo, continuará vigente la resolución exenta Nº 345/2016 que fue modificada por la resolución exenta Nº 3.879, de 26 de julio de 2016, ambas de esta Secretaría Regional.
+3.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
