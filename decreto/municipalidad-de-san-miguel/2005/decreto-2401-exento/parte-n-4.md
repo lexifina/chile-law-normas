@@ -1,1 +1,0 @@
-4º Derógase el Plan Regulador Comunal de San Miguel, aprobado por D. S. Nº 916, del Ministerio de Obras Públicas de 16 de mayo de 1951, sus Modificaciones y Seccionales, a contar de la fecha de entrada en vigencia del nuevo Plan Regulador Comunal de San Miguel que se aprueba por el presente decreto.
