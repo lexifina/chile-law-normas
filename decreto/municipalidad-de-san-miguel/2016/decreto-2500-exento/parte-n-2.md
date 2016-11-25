@@ -1,0 +1,1 @@
+2° Apruébanse los planos M5-PRSM-1 de Zonificación, y el plano M5-PRSM-2 de Vialidad Estructurante, escala 1:5.000, que grafican los cambios dispuestos por el proyecto, pasando a ser parte integrante del presente decreto.
