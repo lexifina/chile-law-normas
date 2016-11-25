@@ -1,0 +1,1 @@
+4° La comunidad puede obtener la documentación del expediente de la presente modificación del Plan Regulador Comunal de San Miguel en la Asesoría Urbana, ubicada en el Edificio Consistorial, Gran Avenida 3418, segundo piso.
