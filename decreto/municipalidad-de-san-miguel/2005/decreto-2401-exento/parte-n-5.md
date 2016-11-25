@@ -1,1 +1,0 @@
-5º Archívense el presente decreto, los planos y la Ordenanza Local en el Conservador de Bienes Raíces de San Miguel, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en la Municipalidad de San Miguel.
