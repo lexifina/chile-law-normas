@@ -1,0 +1,1 @@
+Artículo único: Desígnase a las siguientes personas como integrantes de los grupos de expertos para la creación de indicadores de impacto positivo en el aumento de la cobertura algal de conformidad a lo dispuesto en la ley Nº 20.925:
