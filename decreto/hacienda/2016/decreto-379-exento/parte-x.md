@@ -1,0 +1,3 @@
+1.- Establécese subrogación del cargo de Secretario Regional Ministerial de Hacienda de la VIII Región del Biobío, Directivo de planta grado 4º de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda:
+Subrogante: Don Iván Valenzuela Díaz, RUT Nº 9.248.228-6, Seremi de Economía, Región del Biobío, Directivo de planta grado 5º de la Escala Única de Sueldos.
+2.- Por razones impostergables de buen servicio, la subrogación que se establece en el numeral anterior regirá a contar desde la fecha del presente decreto sin esperar la total tramitación del mismo.
