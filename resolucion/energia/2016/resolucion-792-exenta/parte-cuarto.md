@@ -1,0 +1,1 @@
+Artículo cuarto: El resto de los contenidos, materias y etapas de los procedimientos para el desarrollo de las normas técnicas, que se contemplan en el artículo 72º-19 de la ley, serán regulados en una o más resoluciones exentas, dictadas de conformidad al artículo vigésimo transitorio de la ley Nº 20.936.
