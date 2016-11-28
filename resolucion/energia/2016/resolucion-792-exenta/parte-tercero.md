@@ -1,0 +1,1 @@
+Artículo tercero: Todas las referencias realizadas al Coordinador en la presente resolución, se entenderán efectuadas a los Centros de Despacho Económicos de Carga, CDEC, según corresponda, hasta que el Coordinador comience a ejercer las funciones que la ley Nº 20.936 le asigna, en conformidad al artículo primero transitorio de dicha ley.
