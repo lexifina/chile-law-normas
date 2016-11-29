@@ -26,6 +26,9 @@ Oryza sativa Uruguay
 Avena Argentina, Sin declaraciones
 adicionales
 (Avena sativa) Canadá
+Bixa orellana) Perú Sin declaraciones
+(Bixa adicionales
+orellana)
 Cacao Cualquier
 origen Sin declaraciones
 adicionales
@@ -50,7 +53,7 @@ adicionales
 cardamomum)
 Comino Cualquier origen Sin declaraciones
 adicionales
-(Cuminum cyminum)
+(Cuminum cyminu m)
 Frejol
 Mungo Trogoderma rium y contra insectos de
 la Familia
@@ -89,6 +92,10 @@ resolución.
 Maíz Paraguay La partida se encuentra libre de
 (Zea mays) la plaga Cathartus quadricollis
 (Coleóptera: Silvanidae)
+Maíz
+Zea
+mays) Uruguay Sin declaraciones
+adicionales
 Maní Argentina Sin declaraciones
 adicionales
 (Arachis
@@ -147,11 +154,14 @@ Moscada Cualquier origen Sin declaraciones
 adicionales
 (Myristica fragans)
 Pimienta Cualquier origen Sin declaraciones
-adicionales
-(Piper nigrum)
+(Piper adicionales
+nigrum)
 Quinoa Bolivia, Perú Sin declaraciones
-adicionales
-(Chenopodium quinoa)
+(Chenopodium adicionales
+quinoa)
+Quínoa Ecuador Sin declaraciones
+(Chenopodium adicionales
+quinoa)
 Schinus Cualquier Sin declaraciones
 terebinthifolius origen adicionales
 Sésamo Cualquier origen Sin declaraciones
