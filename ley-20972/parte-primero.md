@@ -1,0 +1,1 @@
+Artículo primero.- La primera resolución a que se refiere el inciso primero del artículo 1º de la ley Nº 19.264 , incorporada mediante el artículo 1 de esta ley, se dictará dentro de los tres meses siguientes a la fecha de publicación de esta ley.
