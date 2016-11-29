@@ -1,0 +1,4 @@
+1º.- Déjase sin efecto, a contar del 21 de noviembre de 2016, el decreto exento Nº 15, de 2016, del Ministerio de Obras Públicas .
+2º.- Fíjase a contar del 21 de noviembre de 2016, la calidad de primer Subrogante del Subsecretario de Obras Públicas, al Sr.(a) Director General de Obras Públicas Titular de la Planta de la Dirección General de Obras Públicas, con residencia en Santiago.
+3º.- Fíjase, a contar del 21 de noviembre de 2016, la calidad de segundo Subrogante del Subsecretario de Obras Públicas, al Sr.(a) Director General de Aguas Titular de la Planta de la Dirección General de Aguas, con residencia en Santiago.
+4º.- Fíjase, a contar del 21 de noviembre de 2016, la calidad de tercer Subrogante del Subsecretario de Obras Públicas, al Sr.(a) Director Nacional de Vialidad, Titular de la Planta de la Dirección Nacional de Vialidad, con residencia en Santiago.
