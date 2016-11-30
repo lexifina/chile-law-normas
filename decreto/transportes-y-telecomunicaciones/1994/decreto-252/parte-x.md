@@ -299,18 +299,12 @@ ELIMINADO
 178,577 La Parroquia 2 Línea Yungay/Puerto
 182,700 Portales Línea Yungay/Puerto
 185,080 Simón Bolívar Línea Yungay/Puerto
-0,182 San Pedro R. San Pedro/
-Ventanas
-1,040 Troncal R. San Pedro/
-Ventanas
-2,170 Morandé R. Llay Llay/
-Los Andes
-26,760 Nuevo Palomar R. Llay Llay/
-Los Andes
-43,704 El Laberinto Ramal Llay Llay-
-Los Andes
-5,560 El Sauce R. Los Andes/Río
-Blanco
+0,182 San Pedro R. San Pedro/Ventanas
+1,040 Troncal R. San Pedro/Ventanas
+2,170 Morandé R. Llay Llay/Los Andes
+26,760 Nuevo Palomar R. Llay Llay/Los Andes
+43,704 El Laberinto Ramal Llay Llay- Los Andes
+5,560 El Sauce R. Los Andes/Río Blanco
 3,380 ELIMINADO
 3,990 ELIMINADO
 4,980 ELIMINADO
@@ -319,42 +313,24 @@ Blanco
 6,766 ELIMINADO
 7,012 ELIMINADO
 7,613 ELIMINADO
-2,466 B. del Mercado R. Alameda/
-Barrancas
-9,390 La Capilla R. Alameda/
-Barrancas
-11,800 Pajaritos R. Alameda/
-Barrancas
-18,950 Valparaíso R. Alameda/
-Barrancas
-19,640 Sta. Cruz R. Alameda/
-Barrancas
-24,100 Miraflores R. Alameda/
-Barrancas
-33,300 Peñaflor R. Alameda/
-Barrancas
-34,200 Eyzaguirre R. Alameda/
-Barrancas
-39,600 Los Carreras R. Alameda/
-Barrancas
-45,086 El Paico R. Alameda/
-Barrancas
-56,015 Pomaire R. Alameda/
-Barrancas
-61,200 Los Cruceros R. Alameda/
-Barrancas
-89,200 San Juan R. Alameda/
-Barrancas
-109,000 La Barraca R. Alameda/
-Barrancas
-110,000 Juan Aspee R. Alameda/
-Barrancas
-112,000 Gobernación R. Alameda/
-Barrancas
-24,810 O'Higgins R. Paine/
-Talagante
-99,038 Sin Nombre R. Rucapequén/
-Concepción
+2,466 B. del Mercado R. Alameda/Barrancas
+9,390 La Capilla R. Alameda/Barrancas
+11,800 Pajaritos R. Alameda/Barrancas
+18,950 Valparaíso R. Alameda/Barrancas
+19,640 Sta. Cruz R. Alameda/Barrancas
+24,100 Miraflores R. Alameda/Barrancas
+33,300 Peñaflor R. Alameda/Barrancas
+34,200 Eyzaguirre R. Alameda/Barrancas
+39,600 Los Carreras R. Alameda/Barrancas
+45,086 El Paico R. Alameda/Barrancas
+56,015 Pomaire R. Alameda/Barrancas
+61,200 Los Cruceros R. Alameda/Barrancas
+89,200 San Juan R. Alameda/Barrancas
+109,000 La Barraca R. Alameda/Barrancas
+110,000 Juan Aspee R. Alameda/Barrancas
+112,000 Gobernación R. Alameda/Barrancas
+24,810 O'Higgins R. Paine/Talagante
+99,038 Eliminado
 127,650 Paicaví R. Rucapequén/
 Concepción
 128,415 Aníbal Pinto R. Rucapequén/
@@ -367,16 +343,14 @@ Concepción
 Concepción
 129,340 Andalién R. Rucapequén/
 Concepción
-34,100 Sin Nombre Ramal San Rosendo/
-Talcahuano
+34,100 Sin Nombre Ramal San
+Rosendo/Talcahuano
 39,065 Cruce Nº1 Ramal San Rosendo-
-Talcahuano
-Variante
+Variante Talcahuano
 Hualqui -
 Quilacoya
 41,625 Cruce Nº2 Ramal San Rosendo-
-Talcahuano
-Variante
+Variante Talcahuano
 Hualqui -
 Quilacoya
 45,500 Hualqui Ramal San Rosendo/
@@ -405,10 +379,9 @@ Concepción
 Traiguén y
 Traiguén/Púa
 0,200 Los Sauces
-Guadaba Ramal Los
-Sauces/Lebu
-2,821 Panamericana Ramal Temuco/
-Carahue
+Guadaba Ramal Los Sauces/
+Lebu
+2,821 Panamericana Ramal Temuco/Carahue
 24,635 Circunvalación Ramal Antilhue/
 Valdivia
 Valdivia
@@ -653,8 +626,8 @@ Montt L.C.S.
 23,678 Con Con San Pedro/Ventanas
 37,510 Ritoque San Pedro/Ventanas
 38,925 Viña del Mar San Pedro/Ventanas
-39,150 Estrella San Pedro/Ventanas
-de Chile
+39,150 Estrella
+de Chile San Pedro/Ventanas
 6,914 Chagres Ramal Llay Llay/
 Los Andes
 19,464 Panquehue Ramal Llay Llay/
@@ -694,20 +667,13 @@ Río Blanco
 60,400 La Feria Ramal a Barrancas
 68,200 Esmeralda Ramal a Barrancas
 108,200 Llolleo Ramal a Barrancas
-4,350 Victoria Ramal Paine/
-Talagante
-5,950 Viluco Ramal Paine/
-Talagante
-8,010 Campusano Ramal Paine/
-Talagante
-9,110 Estancillla Ramal Paine/
-Talagante
-15,650 Sin Nombre Ramal Paine/
-Talagante
-15,860 Sin Nombre Ramal Paine/
-Talagante
-19,460 Sin Nombre Ramal Paine/
-Talagante
+4,350 Victoria Ramal Paine/Talagante
+5,950 Viluco Ramal Paine/Talagante
+8,010 Campusano Ramal Paine/Talagante
+9,110 Estancillla Ramal Paine/Talagante
+15,650 Sin Nombre Ramal Paine/Talagante
+15,860 Sin Nombre Ramal Paine/Talagante
+19,460 Sin Nombre Ramal Paine/Talagante
 0,240 Centinela Ramal a Pichilemu
 4,120 Peñuelas Ramal a Pichilemu
 7,670 La Tuna Ramal a Pichilemu
@@ -766,44 +732,25 @@ Concepción
 Concepción
 19,100 Nueva Aldea R. Rucapequén/
 Concepción
-28,370 Ñipas R. Rucapequén/
-Concepción
-38,570 Sin Nombre R. Rucapequén/
-Concepción
-48,825 Coelemu Oriente R. Rucapequén/
-Concepción
-49,340 Coelemu R. Rucapequén/
-Poniente Concepción
-50,943 Sin Nombre R. Rucapequén/
-Concepción
-53,547 Sin Nombre R. Rucapequén/
-Concepción
-59,910 Sin Nombre R. Rucapequén/
-Concepción
-62,290 Ranguelmo R. Rucapequén/
-Concepción
-97,882 Sin Nombre R. Rucapequén/
-Concepción
-68,110 Sin Nombre R. Rucapequén/
-Concepción
-73,890 Sin Nombre R. Rucapequén/
-Concepción
-80,047 Menque R. Rucapequén/
-Concepción
-80,705 Dichato R. Rucapequén/
-Concepción
-86,047 Sin Nombre R. Rucapequén/
-Concepción
-88,968 Dichato R. Rucapequén/
-Concepción
-89,360 Dichato Oriente R. Rucapequén/
-Concepción
-93,090 Sin Nombre R. Rucapequén/
-Concepción
-95,815 Sin Nombre R. Rucapequén/
-Concepción
-99,300 Sin Nombre R. Rucapequén/
-Concepción
+28,370 ELIMINADO
+38,570 ELIMINADO
+48,825 ELIMINADO
+49,340 ELIMINADO
+50,943 ELIMINADO
+53,547 ELIMINADO
+59,910 ELIMINADO
+62,290 ELIMINADO
+97,882 ELIMINADO
+68,110 ELIMINADO
+73,890 ELIMINADO
+80,047 ELIMINADO
+80,705 ELIMINADO
+86,047 ELIMINADO
+88,968 ELIMINADO
+89,360 ELIMINADO
+93,090 ELIMINADO
+95,815 ELIMINADO
+99,300 ELIMINADO
 112,130 Sin Nombre R. Rucapequén/
 Concepción
 113,690 Sin Nombre R. Rucapequén/
@@ -881,9 +828,9 @@ Curanilagüe
 28,024 Escuadrón R. Concepción/
 Coronel Curanilagüe
 28,151 Sin Nombre R. Concepción/
-28,302 Escuadrón Curanilagüe
-Coronel R. Concepción/
 Curanilagüe
+28,302 Escuadrón R. Concepción/
+Coronel Curanilagüe
 28,750 Coronel/Lota R. Concepción/
 Curanilagüe
 36,462 Lota R. Concepción/
@@ -1132,15 +1079,24 @@ Oriente Ramal a Panguipulli
 45,538 Sin Nombre Ramal a Panguipulli
 45,731 Sin Nombre Ramal a Panguipulli
 52,897 Panguipulli Ramal a Panguipulli
-0,480 Antilhue Ramal Antilhue/Valdivia
-1,193 Circ. Antilhue Ramal Antilhue/Valdivia
-4,210 Sin Nombre Ramal Antilhue/Valdivia
-5,230 Chincuín Ramal Antilhue - Valdivia
-9,635 Pishuinco Ramal Antilhue/Valdivia
-16,180 Huellelhue Ramal Antilhue/Valdivia
-22,665 Sin Nombre Ramal Antilhue/Valdivia
-25,820 Sin Nombre Ramal Antilhue/Valdivia
-27,787 Valdivia Ramal Antilhue/Valdivia
+0,480 Antilhue Ramal Antilhue/
+Valdivia
+1,193 Circ. Antilhue Ramal Antilhue/
+Valdivia
+4,210 Sin Nombre Ramal Antilhue/
+Valdivia
+5,230 Chincuín Ramal Antilhue -
+Valdivia
+9,635 Pishuinco Ramal Antilhue/
+Valdivia
+16,180 Huellelhue Ramal Antilhue/
+Valdivia
+22,665 Sin Nombre Ramal Antilhue/
+Valdivia
+25,820 Sin Nombre Ramal Antilhue/
+Valdivia
+27,787 Valdivia Ramal Antilhue/
+Valdivia
 ELIMINADO
 ELIMINADO
 ELIMINADO
