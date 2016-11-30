@@ -1,0 +1,1 @@
+Acéptase a contar del 8 de agosto de 2016 la renuncia voluntaria presentada por el señor Ricardo Antonio Herrera Saldías, en el cargo afecto al Sistema de Alta Dirección Pública de Director Ejecutivo de la Agencia de Cooperación Internacional de Chile, grado 1C° de la Escala Única de Sueldos.
