@@ -1,0 +1,16 @@
+MODIFICA RESOLUCIÓN N° 360 EXENTA (V. Y. U.), DE 2016, Y SUS MODIFICACIONES Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DE LA PRIMERA Y SEGUNDA QUINCENA DEL MES DE OCTUBRE CORRESPONDIENTE AL LLAMADO EXTRAORDINARIO DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, PARA EL DESARROLLO DE PROYECTOS EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y. U.), DE 2006, MODALIDAD DE BANCO DE MATERIALES CON SERVICIOS DE CONSTRUCCIÓN, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA REGIÓN DE COQUIMBO
+Santiago, 25 de noviembre de 2016.- Hoy se resolvió lo que sigue:
+Núm. 7.562 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) El DS N° 104, de Interior, de 1977, y sus modificaciones, que fija el texto refundido, coordinado y sistematizado del Título I de la Ley 16.282, Disposiciones Permanentes para casos de Sismos y Catástrofes;
+c) El decreto supremo N° 1.227, del Ministerio del Interior y Seguridad Pública, de fecha 16 de septiembre de 2015, que señala como zona afectada por catástrofe a la provincia de Choapa y a la comuna de Coquimbo;
+d) El DS N° 1.240, del Ministerio del Interior y Seguridad Pública, de fecha 21 de septiembre de 2015, que señala como zona afectada por catástrofe a la provincia de Limarí;
+e) El DS N° 1.254, del Ministerio del Interior y Seguridad Pública, de fecha 25 de septiembre de 2015, que señala como zona de catástrofe a la provincia de Elqui;
+f) La resolución exenta N° 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 255 (V. y U.), de 2006;
+g) La resolución exenta N° 360 (V. y U.), y sus modificaciones, de fecha 21 de enero de 2016, que Llama a Postulación Extraordinaria para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en su Título II, Mejoramiento de la Vivienda, regulado por el DS N° 255 (V. y U.), de 2006, destinada a la atención de los damnificados de la Región de Coquimbo, cuyas viviendas presenten daño moderado y/o mayor
+h) El ordinario 4.998, del Director (S) de la Región de Coquimbo, mediante el cual solicita la extensión del presente llamado, considerando que aún hay familias que no han sido atendidas, y
+Considerando:
+1) Que, para poder asignar todos los recursos destinados al llamado, es necesario extender el periodo de postulación definido en la resolución señalada en el Visto g).
+2) Que, a través de la resolución citada en el Visto g), se llamó a postulación extraordinaria para la atención de damnificados de la Región de Coquimbo, para distintas modalidades de reparación de las viviendas afectadas, pudiendo las familias damnificadas optar a estos subsidios a través de la modalidad de Banco de Materiales con contratación de servicios de construcción y reparación o bajo la modalidad de reparación de vivienda a través de proyectos que contemplen la contratación de una empresa constructora o profesional del área de la construcción, que será responsable de la totalidad de la ejecución del proyecto, dicto la siguiente
+Resolución:
