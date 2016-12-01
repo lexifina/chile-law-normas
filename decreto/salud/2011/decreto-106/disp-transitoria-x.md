@@ -1,2 +1,0 @@
-Artículo transitorio: El primer período calificatorio que se evaluará de acuerdo a las normas de este decreto, incluirá el mes de noviembre que le precede, debiendo incorporarse éste al informe de desempeño, precalificación y calificación que trata el artículo 8º del presente decreto.
-Deróguese expresamente el decreto supremo Nº 192, del 21 de junio de 2002 , y el Nº 122, del 10 de mayo de 2005, del Ministerio de Salud .
