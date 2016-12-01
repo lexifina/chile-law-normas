@@ -1,5 +1,0 @@
-APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DEL FONDO NACIONAL DE SALUD AFECTO AL ESTATUTO ADMINISTRATIVO
-Núm. 106.- Santiago, 26 de octubre de 2010.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; en el DFL Nº 1/19.653, de 2001, que aprueba el texto refundido, coordinado y sistematizado de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en los artículos 32 y siguientes de DFL Nº 29, de 2004, que fija texto refundido coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; decreto Nº 1.825, de 1998, que aprueba el Reglamento General de Calificaciones para los Funcionarios de la Administración Pública, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Decreto:
-Apruébase el Reglamento Especial de Calificaciones del personal del Fondo Nacional de Salud afecto al Estatuto Administrativo.
-REGLAMENTO ESPECIAL DE CALIFICACIONES FONDO NACIONAL DE SALUD
