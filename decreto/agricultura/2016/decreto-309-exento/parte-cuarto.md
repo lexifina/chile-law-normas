@@ -1,0 +1,1 @@
+Artículo cuarto: Las tarifas precedentemente establecidas, por no corresponder a actividades establecidas en los números 3º y 4º de artículo 20 del DL Nº 824, de 1974, Ley sobre Impuesto a la Renta, no están afectas al Impuesto al Valor Agregado (IVA).
