@@ -1,0 +1,2 @@
+1º. Proclámese, mediante la presente resolución, a los representantes de las organizaciones de interés público electos para los Consejos Regionales, tanto titulares como suplentes, según la individualización que a continuación se detalla:
+2º. Convóquese a nuevas elecciones a fin de proveer los cargos vacantes de los Consejos Regionales del Fondo de Fortalecimiento de las Organizaciones de Interés Público.
