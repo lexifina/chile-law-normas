@@ -1,6 +1,6 @@
 # Decreto 315 de 2010, Ministerio de Educación: REGLAMENTA REQUISITOS DE ADQUISICIÓN, MANTENCIÓN Y PÉRDIDA DEL RECONOCIMIENTO OFICIAL DEL ESTADO A LOS ESTABLECIMIENTOS EDUCACIONALES DE EDUCACIÓN PARVULARIA, BÁSICA Y MEDIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1026910&idVersion=2016-01-20>
-- Date: 2016-01-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de enero de 2016 (2016-01-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1026910&idVersion=2016-12-02>
+- Date: 2016-12-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de diciembre de 2016 (2016-12-02))
 - Text layer: html
 - Units: 43
