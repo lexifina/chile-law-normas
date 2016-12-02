@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Andes Tabacos Ltda. para la comercialización en el país de los productos de tabaco de las marcas Apache, Look Out, Red Field y Flandria, en las variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
