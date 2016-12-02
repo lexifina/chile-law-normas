@@ -1,6 +1,0 @@
-EXCEPTÚA DE USO DISCO DISTINTIVO "ESTATAL" A VEHÍCULO QUE SEÑALA DE LA DIRECCIÓN NACIONAL DEL SERVICIO CIVIL
-Núm. 836.- Santiago, de 12 de octubre de 2010.- Vistos: El decreto ley Nº 799, de 1974; el decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 22 de enero de 2001; la resolución Nº 1.600, de 30 de octubre 2008, que fija normas sobre exención del trámite de toma de razón, de la Contraloría General de la República; los oficios Ord. Nº 717, de 5 de agosto y Nº 838, de 21 de septiembre ambos de 2010, de la Dirección Nacional del Servicio Civil; el oficio circular Nº 26 de 15 de abril de 2003, de los Ministros de Hacienda y de Interior; y
-Considerando:
-Que, el vehículo a que se refiere el presente decreto se encuentra asignado al uso exclusivo del Director de la Dirección Nacional del Servicio Civil para el desempeño de las funciones propias de su cargo, sin perjuicio de que excepcionalmente sea utilizado para fines generales de dicho servicio público.
-Que, en tal situación, se ha estimado atendible que se exima al referido vehículo de utilizar el disco distintivo "Estatal", de conformidad a lo establecido en el artículo 3º, del decreto ley Nº 799, de 1974.
-Decreto:
