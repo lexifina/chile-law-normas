@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Los establecimientos que deseen cambiar de régimen de financiamiento compartido a gratuito, en los términos del artículo 6º, inciso segundo del presente reglamento, deberán presentar su solicitud de cambio de financiamiento hasta el último día hábil de diciembre del año escolar 2016.
