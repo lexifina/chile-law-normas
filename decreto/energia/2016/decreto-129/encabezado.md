@@ -1,0 +1,7 @@
+OTORGA A EMPRESA ELÉCTRICA CGE DISTRIBUCIÓN S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA EN LA REGIÓN DEL MAULE, PROVINCIA DE CURICÓ, COMUNA DE HUALAÑÉ
+Núm. 129.- Santiago, 27 de septiembre de 2016.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 11647, ACC 1371840, DOC 1175268, de fecha 2 de septiembre de 2016; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos" y sus modificaciones posteriores; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su Ord. N° 11647, ACC 1371840, DOC 1175268, de fecha 2 de septiembre de 2016; el que pasa a formar parte del presente acto administrativo, y de acuerdo a lo dispuesto en los artículos 19 y 41 de la ley N° 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
