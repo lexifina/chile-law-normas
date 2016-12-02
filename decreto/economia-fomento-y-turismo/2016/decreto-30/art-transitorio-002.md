@@ -1,0 +1,1 @@
+Artículo 2°.- Revocación de las Zonas de Interés Turísticos del decreto ley N° 1.224, de 1975. En caso de no presentarse las solicitudes a que alude el artículo anterior, o si éstas no cumplieran los requisitos contemplados en el presente reglamento, el Servicio Nacional de Turismo deberá emitir una resolución que declare la revocación de la misma.
