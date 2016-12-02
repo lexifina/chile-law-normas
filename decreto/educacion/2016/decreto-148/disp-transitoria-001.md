@@ -1,0 +1,1 @@
+Artículo primero transitorio: Las solicitudes que a la fecha de publicación de este reglamento se encuentren en trámite para el año escolar 2017, se regirán por lo dispuesto en el artículo 8º del DFL Nº 2, de 1998, del Ministerio de Educación y, en lo que les sea aplicable, por el procedimiento que regula el presente decreto.
