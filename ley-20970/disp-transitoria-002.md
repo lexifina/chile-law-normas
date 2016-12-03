@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que represente la aplicación de esta ley durante el año 2017 se financiará con cargo a la Partida Presupuestaria Tesoro Público de la Ley de Presupuestos del Sector Público de dicho año.".
