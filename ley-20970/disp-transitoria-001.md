@@ -1,0 +1,1 @@
+Artículo primero.- Para efectos de la aplicación de lo dispuesto en el artículo 2 de esta ley, quienes sean beneficiarios de aporte previsional solidario de vejez al 31 de diciembre de 2016 quedarán sujetos a la regla de cálculo que les rija a dicha fecha.
