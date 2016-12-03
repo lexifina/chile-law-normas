@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Intercambio de Información en Materia Tributaria entre la República de Chile y los Estados de Guernesey, suscrito en St. Peter Port, Guernesey, el 4 de abril de 2012, y en Santiago, Chile, el 24 de septiembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
