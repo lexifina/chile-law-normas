@@ -1,0 +1,1 @@
+Anótese, notifíquese, archívese y publíquese en el Diario Oficial y en el sitio web de la Superintendencia de Electricidad y Combustibles.- Luis Ávila Bravo, Superintendente de Electricidad y Combustibles.
