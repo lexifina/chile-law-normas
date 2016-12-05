@@ -1,5 +1,0 @@
-1.- Desígnanse como representantes del Ministro de Economía, Fomento y Reconstrucción en la Comisión Técnica a que se refiere el artículo 6º de la ley Nº 18.480, a los siguientes profesionales:
-a) Don Jorge Gerardo Soto Solar, profesional de la Subsecretaría de Economía, Fomento y Reconstrucción, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de titular;
-b) Don Óscar Rojas Vega, profesional de la Subsecretaría de Economía, Fomento y Reconstrucción, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de alterno.
-2.- Déjanse sin efecto las resoluciones Nº 40, de 13 de abril de 1992 , y 61, de 11 de agosto de 2003 , todas del Ministerio de Economía, Fomento y Reconstrucción.
-3.- Impútese el gasto de la publicación de la presente resolución ministerial exenta a la partida 07, capítulo 01, programa 01, subtítulo 22, ítem 07 y asignación 001 del presupuesto de la Subsecretaría de Economía, Fomento y Reconstrucción del año 2009.
