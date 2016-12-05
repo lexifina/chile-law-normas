@@ -1,6 +1,6 @@
 # Resolución 2977 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2016, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS, Y FIJA LA DISTRIBUCIÓN DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090292&idVersion=2016-09-21>
-- Date: 2016-09-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de septiembre de 2016 (2016-09-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090292&idVersion=2016-12-05>
+- Date: 2016-12-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de diciembre de 2016 (2016-12-05))
 - Text layer: html
 - Units: full text (no article headings found)
