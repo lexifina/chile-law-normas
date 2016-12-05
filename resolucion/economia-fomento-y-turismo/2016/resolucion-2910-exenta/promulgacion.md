@@ -1,0 +1,1 @@
+Anótese, notifíquese por carta certificada, notifíquese por aviso en el Diario Oficial por cuenta de esta Subsecretaría, comuníquese y archívese.- Raúl Súnico Galdames, Subsecretario de Pesca y Acuicultura.
