@@ -1,0 +1,12 @@
+EJECUTA ACUERDO DE CONSEJO N° 2.934, DE 2016, QUE MODIFICA EL ACUERDO DE CONSEJO N° 2.891, DE 2015, MODIFICADO POR ACUERDO DE CONSEJO N° 2.905, DE 2016, QUE "CREA COMITÉ DE FINANCIAMIENTO Y DERECHO EDUCACIONAL - COMITÉ EDUCACIONAL Y FIJA LAS NORMAS POR LAS CUALES DEBERÁ REGIRSE"
+Núm. 169 afecta.- Santiago, 7 de noviembre de 2016.
+Visto:
+1. Que, la ley N° 20.845 de "Inclusión Escolar que Regula la Admisión de los y las Estudiantes, Elimina el Financiamiento Compartido y Prohíbe el Lucro en Establecimientos Educacionales que reciben Aportes del Estado", en su artículo undécimo transitorio, creó un "Fondo de Garantía de Infraestructura Escolar", el cual será administrado por la Corporación de Fomento de la Producción.
+2. Que, mediante Acuerdo de Consejo N° 2.891, de 2015, de Corfo, se creó el "Comité de Financiamiento y Derecho Educacional - Comité Educacional", y fijó normas por las cuales deberá regirse, el que fue ejecutado parcialmente por la resolución (A) N° 154, de 2015, acto administrativo que aprobó, además, el Reglamento de dicho Comité.
+3. El Acuerdo de Consejo N° 2.905, de 2016, que modificó el ya citado Acuerdo de Consejo N° 2.891, de 2015, ejecutado por la resolución (A) N° 64, de 2016, de Corfo.
+4. Que, el Reglamento del Comité contempla entre sus órganos, al Consejo Directivo, cuya integración, atribuciones, quórum para sesionar y adoptar acuerdos están reguladas en el Párrafo 1°, del Título II de dicho Reglamento, sin que se haya contemplado la existencia de un Secretario para ese órgano colegiado.
+5. El Acuerdo de Consejo N° 2.934, de 2016, que Modifica el Acuerdo de Consejo N° 2.891, de 2015, modificado por Acuerdo de Consejo N° 2.905, de 2016, que "Crea Comité de Financiamiento y Derecho Educacional - Comité Educacional y Fija las Normas por las Cuales Deberá Regirse".
+6. Que, conforme a lo dispuesto en el artículo 3° de la ley N°19.880, las decisiones de los órganos administrativos colegiados deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva correspondiente.
+7. La facultad otorgada al Vicepresidente Ejecutivo de Corfo, en el numeral 2 del Acuerdo individualizado en el visto 5.
+8. Las facultades que me confiere la ley N° 6.640, el decreto con fuerza de ley N° 211, de 1960, el Reglamento General de la Corporación aprobado por decreto N° 360, de 1945, del Ministerio de Economía, y la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
