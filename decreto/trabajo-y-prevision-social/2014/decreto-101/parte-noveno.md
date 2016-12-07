@@ -1,2 +1,3 @@
-Artículo noveno: Regulación del Programa.
-El Ministerio del Trabajo y Previsión Social, o el Servicio Nacional de Capacitación y Empleo, podrán emitir uno o más decretos o resoluciones adicionales, para regular determinados aspectos que sean necesarios para la correcta ejecución del programa.
+Artículo noveno: Mecanismos de Control
+El Sence realizará las supervisiones pertinentes, para verificar el cumplimiento de la normativa señalada en el presente decreto y en las instrucciones que el Director Nacional del Sence dicte al efecto, de acuerdo con el Plan Anual de Fiscalización, Supervigilancia y Auditoría interna del Sence a que se hace referencia en la letra h) del artículo segundo del presente decreto.
+Los Organismos Ejecutores deberán adoptar las medidas conducentes a permitir el libre acceso de los auditores y supervisores del Sence sin restricciones, prestando la colaboración que se requiera en este sentido.
