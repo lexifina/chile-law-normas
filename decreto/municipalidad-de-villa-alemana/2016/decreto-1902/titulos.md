@@ -1,0 +1,1 @@
+1.- Apruébese la siguiente Ordenanza Municipal "Autorización de Transporte de Basuras, Desechos, Escombros o Residuos de Cualquier Tipo", que a continuación se transcribe: AUTORIZACIÓN DE TRANSPORTE DE BASURAS, DESECHOS, ESCOMBROS O RESIDUOS DE CUALQUIER TIPO
