@@ -1,0 +1,1 @@
+Artículo único: Apruébanse las adecuaciones al plan y programas de estudios de la carrera de Intérprete e Instructor en Danza Espectáculo del Centro de Formación Técnica Estudio Profesor Valero, antes aprobadas por decreto exento Nº 2.741, de 9 de septiembre de 2008, del Ministerio de Educación, las que podrán aplicarse a contar del año 2015.
