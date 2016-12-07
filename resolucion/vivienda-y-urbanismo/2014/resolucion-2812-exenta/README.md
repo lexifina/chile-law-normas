@@ -1,6 +1,6 @@
 # Resolución 2812 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TRAMOS 1 Y 2, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL PRIMER LLAMADO NACIONAL 2014, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011; DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO, Y MODIFICA RESOLUCIÓN Nº 953 EXENTA, DE 2014, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR TRAMO, ALTERNATIVA DE POSTULACIÓN, Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1062395&idVersion=2016-05-25>
-- Date: 2016-05-25 (LeyChile (BCN), versión «Intermedio» vigente desde el 25 de mayo de 2016 (2016-05-25))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1062395&idVersion=2016-12-07>
+- Date: 2016-12-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de diciembre de 2016 (2016-12-07))
 - Text layer: html
 - Units: full text (no article headings found)
