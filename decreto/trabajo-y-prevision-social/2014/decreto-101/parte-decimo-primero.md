@@ -1,0 +1,3 @@
+Artículo décimo primero: Obligaciones de los organismos ejecutores.
+Los organismos ejecutores deberán dar cumplimiento a la normativa del Programa, y especialmente verificar el cumplimiento de los requisitos de acceso al Programa por parte de los/las participantes, cuando su constatación le corresponda a éstos, debiendo poner en conocimiento de Sence cualquier situación de la cual tomen conocimiento que constituya una vulneración a la normativa del programa.
+Aquellos ejecutores que permitan la participación de personas que no cumplan con los requisitos exigidos en el Programa, no continuarán ejecutando las acciones previstas en éste, sin perjuicio de las demás sanciones o acciones legales que correspondan.
