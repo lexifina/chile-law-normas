@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que los antecedentes de los funcionarios que postulan a un cupo para el año 2017, se analizarán en el proceso correspondiente a dicha anualidad conforme a lo que disponga el reglamento de la ley.
