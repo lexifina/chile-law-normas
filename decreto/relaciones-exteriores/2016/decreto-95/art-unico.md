@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Diseño e implementación de medidas de probidad y transparencia en los servicios públicos", suscrito en Santiago, el 27 de mayo y 24 de junio de 2016; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
