@@ -1,0 +1,12 @@
+APRUEBA REGLAMENTO QUE FIJA PROCEDIMIENTO PARA EL DESARROLLO DE LOS PROCESOS DE ACREDITACIÓN DE CARRERAS PROFESIONALES Y TÉCNICAS DE NIVEL SUPERIOR Y PROGRAMAS DE PREGRADO
+Núm. DJ 13-4 exenta.- Santiago, 24 de noviembre de 2016.
+Vistos:
+La Ley Nº 20.129/2006 que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior; el documento Normas y Procedimientos de Acreditación de Pregrado, de la CNA; las Actas de las Sesiones Ordinarias Nos 833, 951 y 955, de 3 de diciembre de 2014, 29 de febrero de 2016 y 9 de marzo de 2016, respectivamente; la circular Nº 20 de la Comisión Nacional de Acreditación, del 21 de agosto de 2013; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que, los artículos 6º y siguientes de la Ley Nº 20.129, crea la Comisión Nacional de Acreditación, cuya función es verificar y promover la calidad de las Universidades, Institutos Profesionales y Centros de Formación Técnica Autónomos y, de las carreras y programas que ellos ofrecen.
+Que, de acuerdo a lo previsto en el artículo 31º de la referida ley, en los casos en que no exista ninguna agencia autorizada para acreditar carreras profesionales y técnicas o programas de pregrado en una determinada área del conocimiento, a solicitud de una institución de educación superior, corresponderá a la Comisión desarrollar directamente tales procesos de acreditación, conforme al reglamento que dictará para ese efecto.
+Que, actualmente los procesos de evaluación de dichos programas, se han desarrollado conforme al documento de la CNA denominado Normas y Procedimientos de Acreditación de Pregrado, de 2007, actualizado el 2010.
+Que, en la Sesión Ordinaria Nº 833 del 3 de diciembre de 2014, la Comisión aprobó el nuevo Reglamento que Fija el Procedimiento para el Desarrollo de los Procesos de Acreditación de Carreras Profesionales y Técnicas de Nivel Superior y Programas de Pregrado, encomendando a la Secretaría Ejecutiva la introducción de modificaciones para la posterior redacción final y firma.
+Que, en las sesiones Nos 951 y 955, de 29 de febrero y 9 de marzo de 2016, respectivamente, la Comisión aprobó las modificaciones propuestas por la Secretaría Ejecutiva a dicho Reglamento.
+Que, conforme a lo expuesto, corresponde por el presente acto aprobar el Reglamento que Fija el Procedimiento para el Desarrollo de los Procesos de Acreditación de Carreras Profesionales y Técnicas de Nivel Superior y Programas de Pregrado.
+Resuelvo:

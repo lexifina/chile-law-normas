@@ -1,0 +1,1 @@
+Artículo décimo quinto: El Informe de Autoevaluación deberá ajustarse a los requisitos mínimos que fije la Comisión. En tanto, para los formularios es requisito indispensable que existan documentos separados por cada sede, jornada y modalidad en que se imparta la carrera o programa de pregrado.
