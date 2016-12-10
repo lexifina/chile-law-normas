@@ -1,0 +1,5 @@
+Artículo décimo: Para incorporarse al proceso, las carreras y programas de pregrado deberán presentar lo siguiente:
+- Una Solicitud de Incorporación suscrita por el representante legal de la institución, informando acerca del nombre de la Institución que imparte la carrera o programa; nombre de la carrera o programa que se presenta a acreditación; títulos y grados que otorga; jornada(s), sede(s), mención(es) y modalidad(es) en que se imparte. La solicitud de incorporación deberá incluir el correo electrónico definido por la institución a través del cual se realizará el intercambio de correspondencia durante todas las etapas del proceso de acreditación de pregrado.
+- Informe de autoevaluación, de acuerdo a las pautas que establezca o autorice la CNA.
+- Formularios, definidos o autorizados por la CNA.
+La información solicitada debe ser entregada en formato digital, salvo que la Comisión o las agencias exijan copias impresas como respaldo, lo que será informado oportunamente por las agencias o la Comisión, según corresponda.

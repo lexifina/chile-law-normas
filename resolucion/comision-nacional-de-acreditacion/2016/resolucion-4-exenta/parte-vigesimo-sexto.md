@@ -1,0 +1,1 @@
+Artículo vigésimo sexto: Dentro de los 30 días hábiles siguientes al término de la visita, el informe mencionado en el punto anterior será remitido a la institución, la que contará con un plazo de 10 días hábiles para responder aquellos aspectos que considere pertinentes, a través de un documento que constituirá las Observaciones de la carrera o programa.

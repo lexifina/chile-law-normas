@@ -1,0 +1,1 @@
+Artículo cuarto: Las carreras y programas que puedan acogerse a este proceso en forma voluntaria, deberán contar con, a lo menos, una cohorte de titulados o graduados, según corresponda. Respecto de las carreras de acreditación obligatoria, deberán iniciar el proceso en el momento que la normativa lo exija.

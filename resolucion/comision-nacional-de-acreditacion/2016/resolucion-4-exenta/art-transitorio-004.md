@@ -1,0 +1,1 @@
+Artículo 4°: El presente Reglamento entra en vigencia a partir de la fecha de su publicación en el Diario Oficial. Se deja sin efecto el documento de la CNA denominado "Normas y Procedimientos de Acreditación de Pregrado", versión 2007, actualizada el año 2010 y la circular N°20 de 21 de agosto de 2013.

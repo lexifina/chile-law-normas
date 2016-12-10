@@ -1,0 +1,1 @@
+Artículo vigésimo noveno: Dentro de los 30 días hábiles siguientes a la adopción de la decisión, la institución será notificada/o del acto jurídico que contiene los fundamentos del juicio adoptado, de acuerdo a las formas que la Ley permita. Todas las resoluciones adoptadas por la CNA y las agencias acreditadoras serán de público conocimiento.
