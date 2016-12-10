@@ -1,0 +1,1 @@
+Artículo vigésimo primero: Un profesional del organismo acreditador actuará en calidad de Secretario Técnico y Ministro de Fe del proceso. Las visitas deberán realizarse siempre con la compañía de este profesional. Para resguardar la correcta realización de la visita, el Secretario Técnico será el apoyo para la aplicación de los criterios y el procedimiento de acreditación.

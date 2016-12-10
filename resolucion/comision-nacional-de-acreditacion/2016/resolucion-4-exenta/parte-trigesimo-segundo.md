@@ -1,0 +1,1 @@
+Artículo trigésimo segundo: En el caso que la CNA o la agencia acreditadora no otorgue la acreditación, la carrera o programa no podrá someterse a un nuevo proceso de acreditación antes del plazo de dos años, contado desde el primer pronunciamiento negativo de la Comisión o Consejo de Acreditación de la Agencia.

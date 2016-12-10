@@ -1,0 +1,1 @@
+Artículo primero: La acreditación tiene por objeto fomentar y dar garantía pública de la calidad de las instituciones de educación superior, carreras profesionales y técnicas de nivel superior, programas de pregrado y programas de postgrado a través de ejercicios sistemáticos de evaluación.
