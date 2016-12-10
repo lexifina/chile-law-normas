@@ -1,0 +1,1 @@
+Artículo sexto: Las carreras profesionales y técnicas de nivel superior y programas de pregrado que se incorporen al proceso de acreditación, serán evaluados sobre la base de los criterios de evaluación aprobados por la CNA, para los procesos que ella realice directamente; y, los que utilicen las agencias acreditadoras, previamente aprobados por la CNA.
