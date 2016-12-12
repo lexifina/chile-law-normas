@@ -1,8 +1,5 @@
 1. Establécese como área bajo cuarentena, para el control de la plaga Sirex noctilio un radio de 20 km. respecto del lugar de detección de la plaga que se indica:
 .
-.
-.
-.
 2. Aplíquense en forma inmediata las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la resolución Nº 2.758 de 27.05.2009, modificada por resolución Nº 8.060 de 27.12.2010, ambas del Director Nacional del SAG, en el área definida en la presente resolución y por los respectivos propietarios, arrendatarios o tenedores de los predios afectados, desde el momento de su notificación.
 2.1 Inmovilización del material vegetal hospedero de Sirex noctilio, de los géneros botánicos Pinus, Abies, Picea y Larix.
 2.2 Corta de árboles infestados por Sirex noctilio o sospechosos de estarlo, y su eliminación mediante incineración, picado o enterramiento, o inoculación y/o liberación de agentes de control biológico, si de acuerdo a las condiciones técnicas del lugar el Servicio así lo dispone.
