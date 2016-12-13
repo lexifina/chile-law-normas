@@ -1,6 +1,7 @@
 1. Llámase a postulación a los Condominios de Viviendas Económicas emplazados en las regiones de Valparaíso, del Maule, del Biobío, y Metropolitana de Santiago para el otorgamiento de subsidios del Programa de Protección del Patrimonio Familiar correspondientes al Título I: Equipamiento Comunitario y/o Mejoramiento del Entorno, destinados a reparar, mantener y/o mejorar el equipamiento comunitario y las áreas comunes de la copropiedad; y del Título II Mejoramiento de la Vivienda, letras b. 4) y b. 5) del artículo 5º del DS Nº 255 (V. y U.), de 2006, destinados al desarrollo de proyectos de Mejoramiento de Bienes Comunes Edificados y Obras de Innovaciones de Eficiencia Energética y Acondicionamiento Térmico, incluyendo las redes de servicio.
 2. Las comunidades postulantes podrán ser seleccionadas por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo (Seremi), mediante resoluciones exentas, en los siguientes plazos del proceso dispuesto a continuación:
 .
+Únicamente podrán digitarse en el Sistema RUKAN los proyectos previamente calificados por el Serviu
 3. Exímese a los postulantes de este llamado de cumplir con los siguientes requisitos, condiciones y antecedentes establecidos en el decreto supremo Nº 255 (V. y U.) de 2006:
 a) Del máximo de integrantes de un grupo organizado para la Postulación Colectiva, definida en el artículo 3º.
 b) Del monto de ahorro contenido en el artículo 9º.
