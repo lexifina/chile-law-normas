@@ -7,9 +7,9 @@ d. De lo establecido en los artículos 25 y 28, referentes a la forma de selecci
 e. De lo establecido en el artículo 32 de la letra a) del artículo 37, sobre el otorgamiento de un Certificado de Subsidio y su endoso para efectuar pagos, y de la letra d) del artículo 37, en cuanto a lo específicamente indicado, respecto al requerimiento de Certificado de Subsidio y a la boleta de garantía, en lo que sea incompatible con lo descrito en este llamado.
 3. Podrán postular al presente llamado: Propietarios y asignatarios de inmuebles Serviu o de sus antecesores legales.
 4. Exímase al presente llamado de dar cumplimiento al plazo de publicación en el Diario Oficial de la resolución exenta que lo convoca, establecido en el inciso tercero del artículo 13 del decreto supremo Nº 255 (V. y U.), de 2006, debiendo publicarse hasta con 3 días corridos de antelación a la fecha de inicio de la postulación.
-5. El presupuesto inicial disponible para este Llamado Especial Regional PPPF para el Sector de Bajos de Mena, comuna de Puente Alto, corresponde a 68.500 UF. Dicho presupuesto global incluye el monto del subsidio, más los servicios de asistencia técnica respectiva.
+5. El presupuesto inicial disponible para este Llamado Especial Regional PPPF para el sector de Bajos de Mena, comuna de Puente Alto, corresponde a 128.098 UF. Dicho presupuesto global incluye el monto del subsidio más los servicios de asistencia técnica respectiva
 Región UF
-Metropolitana 68.500
+Metropolitana 128.098
 6. Para este llamado se definen las siguientes condiciones especiales:
 a. Los beneficiarios de algún tipo de subsidio de mejoramiento del Programa de Protección del Patrimonio Familiar u otro similar, obtenido a través de programas del Ministerio de Vivienda y Urbanismo, que pertenezcan a la zona prioritaria del Sector Bajos de Mena, indicado en el resuelvo Nº 1, podrán postular en el presente llamado regional, siempre y cuando el beneficio anterior se encuentre pagado.
 b. Los beneficiados en este llamado podrán postular nuevamente a subsidios de mejoramiento de vivienda, siempre y cuando éste sea aplicado en obras y partidas distintas a las que se ejecuten con motivo del presente llamado, y que no hayan sido beneficiadas a través del DS Nº 255/2006 (V. y U.), con anterioridad al presente llamado.
