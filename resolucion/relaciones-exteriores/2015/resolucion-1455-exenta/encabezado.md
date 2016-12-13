@@ -1,5 +1,0 @@
-DELEGA FACULTADES EN EL DIRECTOR GENERAL ADMINISTRATIVO
-Núm. 1.455 exenta.- Santiago, 19 de mayo de 2015.
-Vistos:
-La ley Nº 16.436; los artículos 24 y 41 del DFL Nº 1/19.653, de 2000, de la Secretaría General de la Presidencia, aprobatorio del texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 53, de 1979, del Ministerio de Relaciones Exteriores, que crea la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores y establece su Estatuto Orgánico; la Ley Nº 16.592 , de 1966, que crea la Dirección Nacional de Fronteras y Límites del Estado; el DFL Nº 82, de 1979, del Ministerio de Relaciones Exteriores, que aprueba el Estatuto Orgánico del Instituto Antártico Chileno; el DFL Nº 161, de 1978, de Relaciones Exteriores, aprobatorio del Estatuto Orgánico de esta Secretaría de Estado, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón,
-Resuelvo:
