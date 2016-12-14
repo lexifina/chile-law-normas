@@ -1,3 +1,0 @@
-1) Derógase el decreto supremo Nº 116, de 2012, del Ministerio Secretaría General de la Presidencia , mediante el cual se designó a don Gonzalo Andrés Guerrero Valle como Autoridad Coordinadora del programa establecido en la ley Nº 20.590.
-2) Desígnase, a contar del 11 de marzo de 2014, a la Subsecretaria del Ministerio Secretaría General de la Presidencia, doña Patricia Silva Meléndez, Cédula Nacional de Identidad Nº 8.944.520-5, como Autoridad Coordinadora del programa establecido en la ley Nº 20.590.
-3) La persona nombrada, por razones impostergables de buen servicio, debió asumir sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
