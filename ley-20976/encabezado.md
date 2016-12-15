@@ -1,0 +1,4 @@
+LEY NÚM. 20.976
+PERMITE A LOS PROFESIONALES DE LA EDUCACIÓN QUE INDICA, ENTRE LOS AÑOS 2016 Y 2024, ACCEDER A LA BONIFICACIÓN POR RETIRO VOLUNTARIO ESTABLECIDA EN LA LEY N° 20.822
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
