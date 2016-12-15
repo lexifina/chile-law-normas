@@ -13,6 +13,9 @@ Precios de nudo promedio aplicables a clientes regulados
 Para efectos de la determinación de los precios de nudo promedio a utilizar en las fórmulas tarifarias de las concesionarias, según se establece en el decreto 1T, se considerarán los precios que se presentan en la tabla subsiguiente, donde se indican los AR y los CD RGL correspondientes, para cada concesionaria, sector de nudo asociado a sistema de subtransmisión y comunas en donde se ubica el cliente respectivo, considerando la siguiente clasificación para las empresas distribuidoras presentes en más de un sector de nudo:
 * En el caso de las comunas que están asociadas a dos sectores de subtransmisión, la concesionaria deberá asignar el cliente al sistema que le corresponda de acuerdo la información que sustenta el proceso anual de "Ingresos de Explotación" entregado a la SEC.
 Los precios de nudo de energía y potencia promedio en nivel de distribución para cada concesionaria fueron calculados de acuerdo a las fórmulas, parámetros y definiciones considerados en los Informes Técnicos de la Comisión.
+.
+.
+.
 * Todas aquellas comunas que no se encuentren individualizadas en la tabla y que son suministradas por la respectiva empresa concesionaria en el sistema de subtransmisión indicado.
 Donde:
 Pe: Precio de nudo de la energía en nivel de distribución, en [$/kWh].
