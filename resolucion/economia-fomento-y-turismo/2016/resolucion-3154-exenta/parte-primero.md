@@ -1,4 +1,4 @@
-Artículo primero: Modifícase la resolución exenta Nº 529 , citada en Visto, que aprobó el Programa de Vigilancia, Detección y Control de Plaga, en el siguiente sentido:
+Artículo primero: Modifícase la resolución exenta Nº 529, citada en Visto, que aprobó el Programa de Vigilancia, Detección y Control de Plaga, en el siguiente sentido:
 1) Modifícase el artículo primero numeral 4 sobre "Seguimiento y Vigilancia", en el siguiente sentido:
 1.1) Incorpórase antes del primer párrafo del texto vigente el siguiente numeral 4.1 denominado "Monitoreo de Bodegas" del siguiente tenor:
 El Servicio realizará el monitoreo de las aguas de las bodegas de los wellboats que transportan cosecha viva a las plantas ubicadas en la Región de Los Lagos, según lo señalado en el punto 7.B.2.2.
@@ -19,7 +19,7 @@ c. Si el resultado de este análisis es positivo, es decir se detectaron célula
 El establecimiento que recibe los peces deberá contar con un sistema aprobado por Sernapesca de retención o inactivación adecuado para A. catenella.
 2. Si el sistema de tratamiento del agua de la embarcación tipo wellboat cuenta con un método de retención o inactivación aprobado por el Servicio, podrá exceptuarse del cumplimiento de las medidas indicadas en el numeral 1 precedente, quedando supeditado a la supervisión por parte del Servicio de los registros del sistema de retención o inactivación.
 3) Incorpórase la siguiente norma transitoria:
-Artículo transitorio : Las medidas contenidas en los numerales 4.1 y letra B.2.2., referida a "Condiciones específicas", acápite concerniente al "Traslado de peces", del Artículo Primero, numeral 7, denominado "Protocolo de Traslado", se harán exigibles de manera progresiva, en dos etapas:
+Artículo transitorio: Las medidas contenidas en los numerales 4.1 y letra B.2.2., referida a "Condiciones específicas", acápite concerniente al "Traslado de peces", del Artículo Primero, numeral 7, denominado "Protocolo de Traslado", se harán exigibles de manera progresiva, en dos etapas:
 - En una primera etapa que se extenderá durante 6 meses a partir de la fecha de su publicación en el Diario Oficial, sólo será aplicable a los wellboats que descarguen en la Bahía de Quellón, pudiendo prorrogarse, previo informe técnico, por una sola vez por el mismo período.
 Sin perjuicio de lo anterior, durante igual período, las embarcaciones que transporten peces cuyo destino sean acopios o plantas de proceso que se ubiquen al norte de Quellón, deberán cerrar las compuertas en la línea FAN hasta Isla Tranqui (43º3'), pudiendo el Servicio muestrear, en forma aleatoria, las bodegas y hacer aplicables las citadas medidas.
 - La segunda etapa, inmediatamente concluida la primera, será aplicable a toda la Región de Los Lagos, sin excepción.
