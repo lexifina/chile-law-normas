@@ -1,0 +1,6 @@
+# Resolución 7893 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN NACIONAL EXTRAORDINARIA, EN CONDICIONES ESPECIALES, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA DESTINADO A LOS ADULTOS MAYORES, FAMILIAS CON 2 O MÁS HIJOS MENORES DE 15 AÑOS Y FAMILIAS CON AL MENOS UNO DE SUS INTEGRANTES CON DISCAPACIDAD, EN LA MODALIDAD DE ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN Y CONTRATACIÓN DE SERVICIOS DE CONSTRUCCIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1098028&idVersion=2016-12-16>
+- Date: 2016-12-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de diciembre de 2016 (2016-12-16); publicada en el Diario Oficial el 16 de diciembre de 2016, promulgada el 12 de diciembre de 2016)
+- Text layer: html
+- Units: full text (no article headings found)
