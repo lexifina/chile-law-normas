@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.726, 5 de septiembre de 2016, de esta Subsecretaría, amplíese por doce meses, a contar del 10 de agosto de 2016, el plazo otorgado en el numeral 7º de la resolución exenta Nº 2.061 de 2015 , a Deris S.A., para iniciar actividades pesqueras extractivas con la nave fábrica "Saint Pierre", en virtud de haberse acreditado una circunstancia de fuerza mayor.
