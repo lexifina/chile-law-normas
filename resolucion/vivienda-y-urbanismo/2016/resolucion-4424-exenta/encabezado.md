@@ -2,7 +2,7 @@ LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE 
 Santiago, 18 de julio de 2016.- Hoy se resolvió lo que sigue:
 Núm. 4.424 exenta.
 Visto:
-a) El DS N° 49 (V. y U.), de 2011 , y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+a) El DS N° 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
 b) La resolución exenta N° 9.987 (V. y U.), de fecha 22 de diciembre de 2015, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2016 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.), de 2011;
 c) La resolución exenta N° 32, de la Subsecretaría de Evaluación Social del Ministerio de Desarrollo Social, de fecha 29 de enero de 2016, que autoriza utilización de caracterización socioeconómica conforme a lo dispuesto en el artículo tercero transitorio del decreto supremo N° 22, de 2015, del Ministerio de Desarrollo Social;
 d) El oficio N° 261, de fecha 1 de febrero de 2016, de la Subsecretaría de Evaluación Social del Ministerio de Desarrollo Social, que responde a solicitud de autorización para continuar utilizando la caracterización socioeconómica obtenida de conformidad con la anterior normativa, según lo dispuesto en el artículo tercero transitorio del decreto supremo N° 22, de 2015, del Ministerio de Desarrollo Social y generación de información complementaria, para los programas habitacionales del MINVU que se indican; y
