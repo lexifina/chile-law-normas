@@ -1,0 +1,1 @@
+Autorízase a la Mutualidad de Carabineros Compañía de Seguros, RUT N° 99.024.000-0, para emitir pólizas de seguros de fianza o de responsabilidad personal, en los términos señalados en el artículo 73, letra d), de la ley N°10.336, a las personas señaladas en el artículo 1° del decreto ley N° 1.092, de 1975.
