@@ -1,0 +1,1 @@
+5. Los antecedentes de la presente Actualización y Modificación del Plan Regulador Comunal de Ovalle, estarán disponibles a la comunidad en la Dirección de Obras Municipales y en la Secretaría Comunal de Planificación de la I. Municipalidad de Ovalle.

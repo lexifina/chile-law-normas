@@ -1,0 +1,1 @@
+4. Archívese en los términos señalados en la Ordenanza General de Urbanismo y Construcciones, los antecedentes del Plan Regulador Comunal de Ovalle en el Conservador de Bienes Raíces de Ovalle, la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Coquimbo y en la I. Municipalidad de Ovalle.

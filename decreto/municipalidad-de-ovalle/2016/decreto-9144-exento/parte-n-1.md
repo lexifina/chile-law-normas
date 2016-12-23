@@ -1,0 +1,1 @@
+1. Deróguese la resolución (GORE) N°21, de fecha 20 de enero de 2004 , que Promulga la Modificación y Actualización del Plan Regulador Comunal de Ovalle, publicado en el Diario Oficial de fecha 25 de junio de 2004.
