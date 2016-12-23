@@ -1,7 +1,7 @@
 I.- Modifícase y prohíbase la extracción de todos los recursos afectos a toxinas marinas existentes al interior de las áreas geográficas ubicada:
 A. Chiloé Norte, Sector Mutrico y Río Pihuio, comuna de Ancud:
 . Punto A: 41º 49' 55.71" S y 73º 51' 14.42" W
-. Punto B: 41º 51' 40.83" S y 73º48' 15.98" W
+. Punto B: 41º 51' 40.83" S y 73º 48' 15.98" W
 . Punto C: 41º 52' 12.03" S y 73º 48' 10.36" W
 . Punto D: 41º 52' 10.34" S y 73º 47' 59.71" W (Datum WGS-84)
 II.- Dísponese el análisis toxicológico obligatorio de los mariscos extraídos para su posterior comercialización (uso industrial) de acuerdo a los procedimientos actualmente vigentes, que deberán ser comunicados a esta Secretaría Regional Ministerial de Salud.
