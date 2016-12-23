@@ -1,4 +1,4 @@
-I.- Modifícase el numeral I de la resolución exenta N° 1.204, de fecha 25 de agosto de 2016 , incluyendo en la prohibición de extracción de recursos hidrobiológicos, además de los recursos tumbaos y culengues, las especies navajuelas y navajas.
+I.- Modifícase el numeral I de la resolución exenta N° 1.204, de fecha 25 de agosto de 2016, incluyendo en la prohibición de extracción de recursos hidrobiológicos, además de los recursos tumbaos y culengues, las especies navajuelas y navajas.
 II.- Prohíbase la extracción de choritos y ostras provenientes de Centros de Cultivo adscritos al PSMB ubicados en Punta Queler (Área 10432) e Isla Aulin (Área 10385), ambas de la comuna de Quemchi.
 III.- Manténgase la autorización para la extracción de todos los recursos afectos a toxinas marinas exceptuando el recurso cholgas al interior del Estero Tubildad, fijado en las siguientes coordenadas:
 Estero Tubildad, comuna de Quemchi
