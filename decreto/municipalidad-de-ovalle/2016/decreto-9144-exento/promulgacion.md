@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Dirección de Administración y Finanzas, Dirección de Control, Secplan, Dirección de Obras, Dirección de Asesoría Jurídica, Transparencia, Archívese. - Claudio Rentería Larrondo, Alcalde. - Ana María Araya Paris, Secretaria Municipal Suplente.
