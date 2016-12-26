@@ -1,0 +1,5 @@
+Artículo primero: Los funcionarios y funcionarias que al 9 de abril de 2016, fecha de publicación de la ley N°20.909, sirvan en calidad de titulares los cargos establecidos en el numeral 1.5 del artículo 1° de los decretos con fuerza de ley Nos 9 al 37, de 2008, del Ministerio de Salud, tendrán derecho a la asignación establecida en la referida, siempre que cumplan con los siguientes requisitos copulativos:
+a) Perciban la asignación del artículo 3° del decreto ley N° 479, de 1974.
+b) Se encuentren regidos por el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo, y por el decreto ley N° 249, de 1973, que fija Escala Única de Sueldos para personal que señala.
+c) Cumplan con los demás requisitos que establece la ley.
+A este personal no le será exigible el requisito de un título profesional de una carrera de al menos 8 semestres, señalado en la letra b) del artículo 1° del presente reglamento.
