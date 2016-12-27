@@ -1,5 +1,0 @@
-Artículo segundo transitorio.- No obstante lo dispuesto en el presente reglamento, el Servicio de Impuestos Internos podrá establecer los siguientes niveles de implementación del SITRAF (TAB) para un período de tiempo determinado:
-a. Nivel Básico: corresponde a la incorporación en el sistema de gestión de la información, hasta los datos de activación en línea de la producción e importación.
-En este nivel no se aplicará lo dispuesto en las letras f. y g. del numeral 1 del a número I. del artículo 6º.
-b. Nivel Avanzado: incluye en el sistema de gestión de la información la relación de producción e importación con el impuesto pagado, es decir, entregando en forma automática y remota información de la comercialización de los productos del tabaco.
-El proveedor autorizado por el SII debe ser capaz de poner en marcha el sistema básico, en un plazo máximo de 6 meses, contados desde la notificación de la correspondiente resolución del SII que autorice el inicio de la implementación del SITRAF (TAB) para un determinado contribuyente.
