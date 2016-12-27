@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y los Emiratos Árabes Unidos para Evitar la Doble Imposición en Materia de Impuestos sobre la Renta y el Patrimonio del Transporte Aéreo Internacional y de las Empresas Navieras, suscrito en Santiago, Chile, el 25 de abril de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
