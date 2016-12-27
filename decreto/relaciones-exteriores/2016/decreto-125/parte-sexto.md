@@ -1,0 +1,1 @@
+Artículo sexto.- Las autoridades y directivos de los órganos de la Administración del Estado deberán otorgar al Comité y a su Secretaría Ejecutiva, dentro del ámbito de sus competencias, toda la información, estudios y demás antecedentes para el adecuado cumplimiento de sus funciones.
