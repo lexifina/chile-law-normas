@@ -1,0 +1,1 @@
+Artículo quinto.- La Secretaría Técnica citará a la primera sesión del Comité dentro de los diez días siguientes a la publicación del presente decreto en el Diario Oficial. El Comité fijará, en la primera sesión, las normas necesarias para su funcionamiento.
