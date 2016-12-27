@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile y la República de Sudáfrica para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y al Patrimonio y su Protocolo, suscritos en Pretoria, el 11 de julio de 2012; cúmplanse y publíquese copias autorizadas de sus textos en el Diario Oficial.
