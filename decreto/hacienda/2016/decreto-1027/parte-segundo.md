@@ -1,0 +1,1 @@
+Artículo segundo. Derógase el decreto supremo N° 19, de 20 de enero de 2015, del Ministerio de Hacienda , que establece el Reglamento del Sistema de Trazabilidad Fiscal establecido en el artículo 13 bis del decreto ley N° 828, de 1974, que establece normas para el cultivo, elaboración, comercialización e impuestos que afectan al tabaco.
