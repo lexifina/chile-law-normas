@@ -1,0 +1,4 @@
+LEY NÚM. 20.982
+FORTALECE EL PROCESO DE INGRESO Y FORMACIÓN DE ESPECIALIDADES MÉDICAS Y ODONTOLÓGICAS Y OTORGA BENEFICIOS AL PERSONAL QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
