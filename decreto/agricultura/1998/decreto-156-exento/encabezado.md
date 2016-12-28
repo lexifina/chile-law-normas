@@ -1,5 +1,0 @@
-HABILITA PUERTOS PARA LA IMPORTACION DE VEGETALES, ANIMALES, PRODUCTOS Y SUBPRODUCTOS E INSUMOS AGRICOLAS Y PECUARIOS, AL TERRITORIO NACIONAL
-Santiago, 22 de octubre de 1998.- Hoy se decretó lo que sigue:
-Núm. 156 exento.- Vistos: Lo dispuesto en el artículo 4º de la ley Nº18.755 de 1989, modificada por la ley Nº19.283 de 1994; lo dispuesto en el Nº15 del artículo 1 del decreto Nº186, de 1994, y el decreto Nº73, de 1985, ambos del Ministerio de Agricultura; la adhesión de la República de Chile a la Oficina Internacional de Epizootias y a la Convención Internacional de Protección Fitosanitaria de las Naciones Unidas para la Agricultura y la Alimentación y el Acuerdo sobre la Aplicación de Medidas Sanitarias y Fitosanitarias en la Organización Mundial del Comercio.
-Considerando: Que, la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional, sólo puede efectuarse por puertos habilitados al efecto por la autoridad competente.
-D e c r e t o:
