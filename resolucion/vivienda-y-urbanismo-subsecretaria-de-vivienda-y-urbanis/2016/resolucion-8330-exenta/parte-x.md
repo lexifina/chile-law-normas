@@ -1,0 +1,4 @@
+1 Apruébase la nómina de postulantes seleccionados al 16 de diciembre, para el otorgamiento de subsidios habitacionales correspondiente al llamado extraordinario del Programa de Protección del Patrimonio Familiar, Título II, Mejoramiento de la Vivienda, para financiar la adquisición de materiales y la contratación de servicios de construcción y reparación, dispuesto en el Resuelvo N° 3.1 de la resolución exenta N° 360 (V y U.), de 2016 y sus modificaciones, la que se adjunta y se entenderá formar parte integrante de esta Resolución. Fíjase además el número de postulantes seleccionados, correspondientes al 16 de diciembre de 2016, para la Región de Coquimbo, según se indica en la siguiente tabla:
+.
+2 Fíjase el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el Resuelvo 3, según la siguiente tabla:
+.
