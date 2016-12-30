@@ -1,0 +1,1 @@
+Artículo 128 bis.- Los concesionarios no podrán incluir o acompañar a las boletas o facturas de los consumos, publicidad referida a los servicios o productos que presten, sean o no sujetos a regulación de precios.
