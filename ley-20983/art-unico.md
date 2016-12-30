@@ -1,0 +1,1 @@
+"Artículo único.- Declárase feriado el día viernes 17 de septiembre, cada vez que el 18 y el 19 de septiembre de aquel año coincidan con sábado y domingo, respectivamente. Del mismo modo, al recaer el 1 de enero en día domingo, el lunes 2 siguiente será feriado.".
