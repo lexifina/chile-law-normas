@@ -1,0 +1,2 @@
+Establece obligación de presentar declaración jurada formulario N° 1931 por contribuyentes que paguen rentas del artículo 42 N° 2 de la ley sobre impuesto a la renta, por servicios prestados en la Isla de Pascua.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2016.
