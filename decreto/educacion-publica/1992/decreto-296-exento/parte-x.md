@@ -1,1 +1,0 @@
-Por decreto exento N° 296 de fecha 07 de Septiembre de 1992 del Ministerio de Educación, se reemplazaron a contar del año 1992, las normas de evaluación, promoción y titulación del Centro de Formación Técnica CRECIC de Concepción, que fueran aprobadas por resolución exenta N° 1.546 de 1988.-
