@@ -1,1 +1,0 @@
-Por decreto exento Nº 758 de fecha 16 de abril de 2007 del Ministerio de Educación, se reemplaza a contar del año 2007, las normas de evaluación, promoción y titulación del Centro de Formación Técnica CEPA de la III Región, que fueran aprobadas por decreto exento de Educación Nº 2 del 8 de enero de 1998.
