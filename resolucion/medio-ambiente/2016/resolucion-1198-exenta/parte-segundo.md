@@ -1,0 +1,2 @@
+Artículo segundo. Actividades de fiscalización ambiental. Durante el año 2017, la Superintendencia del Medio Ambiente ejecutará el siguiente número de actividades de fiscalización ambiental a nivel nacional, sobre la base de la siguiente asignación presupuestaria.
+* Se podrán ejecutar actividades de fiscalización ambiental, en la medida que se dicten los programas de medición y control de la calidad ambiental respectivos, y que los organismos encargados de levantar la información cuenten con presupuestos para efectuar campañas de monitoreo durante el año 2017.
