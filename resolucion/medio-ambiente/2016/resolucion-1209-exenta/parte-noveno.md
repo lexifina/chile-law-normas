@@ -1,0 +1,1 @@
+Artículo noveno. Subprograma de fiscalización ambiental de Planes de Prevención y/o Descontaminación del Servicio Nacional de Geología y Minería. Durante el año 2017, el Servicio Nacional de Geología y Minería ejecutará las siguientes actividades de fiscalización, sobre la base de la asignación presupuestaria indicada:
