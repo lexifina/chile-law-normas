@@ -1,4 +1,0 @@
-Por resolución exenta N° 1.579 de fecha 25 de Junio de 1985 del Subsecretario de Educación Pública Subrogante, se aprobó a contar del año 1985, el plan y programas de estudio de la carrera que se indica, al término de la cual se otorgará el título que se señala, para el Centro de Formación Técnica "Centro Regional de Computación e Informática" de Concepción - CRECIC, cuyo funcionamiento fue autorizado por decreto exento de Educación N° 27 de 1985, inscrito en el Registro correspondiente bajo el N° 118:
-Area: Servicios Carrera: Programación
-Título: Técnico Programador.
-Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por la citada resolución para el centro mencionado.
