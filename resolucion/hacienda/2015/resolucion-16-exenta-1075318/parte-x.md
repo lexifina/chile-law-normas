@@ -1,4 +1,0 @@
-Extracto de resolución exenta SII Nº 16, de 3 de marzo de 2015, que reemplaza los formatos y las instrucciones de las declaraciones juradas formularios Nos 1.851, 1.852 y 1.853, y modifica la obligación de presentar dichas declaraciones, de acuerdo a los contenidos en los anexos Nos 1 al 6 de la referida resolución.
-Deroga las resoluciones exentas SII Nº 6, de 2003 , y N º 109, de 2004 .
-Los nuevos diseños de los Formularios Nos 1.851, 1.852 y 1.853 regirán respecto de la información de las operaciones correspondientes al año comercial 2014. Tratándose de contribuyentes que declaren a través de internet, los nuevos formatos de los referidos formularios estarán disponibles a contar del año tributario 2015, y, en consecuencia, regirán a partir de esa fecha.
-El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (sii.cl) y, además, aparecerá en el Boletín del SII del mes de marzo de 2015.
