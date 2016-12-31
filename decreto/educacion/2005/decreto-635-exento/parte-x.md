@@ -1,1 +1,0 @@
-Por decreto exento Nº 635 de fecha 24 de mayo de 2005, del Ministerio de Educación, se reemplazan a contar del año 2005, las normas de evaluación, promoción y titulación del Centro de Formación Técnica CRECIC, que fueran aprobadas por decreto exento de Educación Nº 296 del 7 de septiembre de 1992.
