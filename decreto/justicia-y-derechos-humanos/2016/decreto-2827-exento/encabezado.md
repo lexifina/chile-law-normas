@@ -1,0 +1,9 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SUBSECRETARIO/A DE JUSTICIA
+Santiago, 27 de diciembre de 2016.- Hoy se decretó lo que sigue:
+Núm. 2.827 exento.
+Vistos:
+Estos antecedentes y lo dispuesto en el decreto supremo Nº 100, de 2005, que fija Texto Refundido, Coordinado y Sistematizado de la Constitución Política de la República; en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que Fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto ley Nº 1.028, que Precisa Atribuciones y Deberes de los Subsecretarios de Estado; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en el decreto ley Nº 3.346, que establece la Ley Orgánica del Ministerio de Justicia; en el decreto supremo de Justicia Nº 1.597, de 1980, Reglamento Orgánico del Ministerio de Justicia; en el decreto exento Nº 2.999, de 26 de agosto de 2015, del Ministerio de Justicia y Derechos Humanos, que Designó Subrogantes en el Cargo de Subsecretario/a de Justicia, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que mediante decreto exento Nº 2.999, de 26 de agosto de 2015, del Ministerio de Justicia y Derechos Humanos, se estableció el correspondiente orden de Subrogación para el cargo Subsecretario/a de Justicia.
+2.- Que, por razones de buen servicio, resulta necesario ajustar el orden de subrogancia para el cargo señalado precedentemente, con el fin de mantener la continuidad de la función pública.
+Decreto:
