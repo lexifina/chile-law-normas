@@ -1,2 +1,0 @@
-Por decreto exento Nº 287, de fecha 7 de agosto de 2000 del Ministerio de Educación, se aprueban las modificaciones introducidas al plan y programas de estudios de la carrera de Secretariado Ejecutivo con especialización en Automatización de Oficinas del Centro de Formación Técnica Crecic, para ser impartida a contar del año 2000, en la Sede Central de Concepción, con la siguiente denominación:
-Carrera : Secretariado Ejecutivo Computacional Título : Secretario(a) Ejecutivo(a) Computacional
