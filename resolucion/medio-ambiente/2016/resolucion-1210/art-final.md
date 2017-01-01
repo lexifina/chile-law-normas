@@ -1,0 +1,1 @@
+Artículo final. Vigencia. La ejecución del programa y subprogramas de fiscalización ambiental corresponde al periodo equivalente al año presupuestario, es decir, el periodo de ejecución que corresponde desde el 1 de enero hasta el 31 de diciembre del año 2017.
