@@ -1,0 +1,2 @@
+Artículo cuarto. Actividades de fiscalización ambiental totales comprendidas en el programa y subprogramas de fiscalización ambiental de resoluciones de Calificación Ambiental. Durante el año 2017, la Superintendencia en conjunto con los Organismos Sectoriales que han considerado actividades de fiscalización ambiental para el año 2017 en el marco de un subprograma de fiscalización, ejecutarán el siguiente número de actividades a nivel nacional.
+.
