@@ -1,9 +1,0 @@
-ASIGNA FUNCIONES DIRECTIVAS Y DEJA SIN EFECTO LA RESOLUCIÓN ADMINISTRATIVA N° 1.773 EXENTA, DE 2014, DE ESTE ORIGEN
-Núm. 1.832 exenta.- Santiago, 8 de junio de 2016.
-Visto:
-Las facultades que me confieren los artículos 5, 24 y 41 del decreto con fuerza de ley N°1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en la Ley N° 20.882, de Presupuesto del Sector Público para el año 2016; en el decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda; en el decreto supremo N° 747, de 1953, del Ministerio de Economía; en la resolución administrativa exenta N° 1.773, de 2014, de esta Subsecretaría y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de Toma de Razón.
-Considerando:
-1. Que, de acuerdo a lo dispuesto en el artículo 41 de la ley N° 18.575, prevé la posibilidad de delegar el ejercicio de las atribuciones y facultades propias, en los términos y requisitos allí señalados.
-2. Que, de acuerdo a lo dispuesto en la glosa 02 de la partida 07, capítulo 01, programa 01, del presupuesto de este Ministerio para el año 2016, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del jefe de servicio, en la que deberá precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios.
-3. Que, don Bernardo Ramírez de Arellano Donoso, es funcionario a contrata asimilado a grado 2 EUS, del estamento profesional, de esta Subsecretaría.
-Resuelvo:
