@@ -1,0 +1,4 @@
+1º.- Apruébese, la modificación de la tasa de cobro de patentes municipales a tres coma cinco por mil, para todo el territorio de la comuna de Máfil. La que entrará en vigencia a contar del 1 de enero de 2017.
+2º.- La presente tasa regirá para empresas que establezcan su casa Matriz en la comuna de Máfil. En este contexto, y considerando que la patente municipal abarca el periodo comprendido entre el 1 de julio del año al 30 de junio del año siguiente; para las empresas que pagan actualmente su patente comercial en la comuna, esta tasa comenzará a regir a contar del 1 de julio de 2017.
+3º.- Impútense estos ingresos al ítem 115-03-01-001-001, de beneficio Municipal.
+4º.- Publíquese la modificación de tasa en el Diario Oficial y en la página web municipal con un plazo de 6 meses anteriores al inicio del año calendario 2017.
