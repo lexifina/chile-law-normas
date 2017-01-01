@@ -13,42 +13,114 @@ reservado. KB L
 0001.9900 Otros. KB L
 Las mercancías
 comprendidas en la
-Posición 00.01 serán
-clasificadas en
+posición 00.01
+serán clasificadas en
 ella cualesquiera
-otras sean las Posi-
-ciones del Arancel
+otras sean las
+posiciones del Arancel
 Aduanero que las
-especifiquen. Sin
-embargo, las de la
-Subposición 0001.0100
-serán desaduana-
-das sin sujeción a lo
-dispuesto en los
-artículos 93, 108,
-110 y 223 de la
-Ordenanza de Aduana
-u otro trámite
-aduanero o portuario,
-bastando para
-ello la simple
-petición escrita de la
-Institución
+especifiquen.
+El Director Regional
+o el Administrador de
+Aduana respectivo ordenará
+practicar las operaciones
+de examen físico, revisión
+documental o aforo de
+aquellos despachos que
+la institución
+beneficiaria haya
+calificado de carácter
+reservado, cuando lo
+estime conveniente.
+Cuando se disponga la
+práctica de alguna de
+estas operaciones se
+comunicará este hecho
+a la correspondiente
+institución, con el
+objeto de que ésta
+designe especialmente
+una persona que
+presencie la
+inspección que se
+haga.
+Tratándose de las
+mercancías de la
+subposición
+00.01.01 los
+funcionarios que
+intervengan en las
+operaciones señaladas
+en el inciso anterior,
+aun cuando dejaren de
+serlo, deberán mantener
+secreto de las mismas
+y de su contenido, sin
+perjuicio de las
+decisiones que en uso
+de sus atribuciones
+adopte el Servicio
+Nacional de Aduanas.
+El funcionario de
+Aduanas que divulgue,
+entregue o comunique
+a personas no
+autorizadas, información,
+antecedentes,
+documentos o escritos
+de las operaciones a
+que se refiere el inciso
+segundo de esta
+disposición; o que
+divulgue, entregue o
+comunique a personas
+no autorizadas datos,
+noticias o informaciones
+extraídos de ellos, que
+le hayan sido confiados
+o que de ellos haya
+tomado conocimiento
+con motivo de las
+funciones que ejerza o
+haya ejercido
+anteriormente, será
+castigado con la pena
+de reclusión menor
+en su grado medio
+a reclusión mayor en
+su grado mínimo e
+inhabilitación especial
+temporal de cargos
+y oficios públicos.
+En caso de decretarse
+por el Presidente de la
+República los estados
+de asamblea o de
+sitio, y mientras
+duren dichos estados
+de excepción
+constitucional, las
+mercancías de la
+subposición 00.01.01
+serán desaduanadas
+sin sujeción a
+trámite aduanero o
+portuario alguno,
+bastando para ello la
+simple petición
+escrita de la persona
+autorizada de la
+institución
 correspondiente.
-Con respecto a la
-mercancías de la Sub-
-posición 0001.9900,
-deberán presentarse
-los respectivos
-documentos de impor-
-tación, pudiendo el
-Director Regional o
-Administrador de
-Aduana autorizar su
-despacho con
-aplicación de lo
-dispuesto en el
-inciso anterior.
+Asimismo, no se
+exigirán dichos
+trámites en caso de
+que así lo disponga
+fundadamente el Ministro
+de Defensa Nacional,
+basado en especiales
+razones de seguridad
+nacional.
 00.02 0002.00 ARREOS MILITARES
 Y ARTICULOS DESTINADOS
 A LA FABRICACION
@@ -95,11 +167,8 @@ CIVIL. KB 5
 00.04 EFECTOS PERSONALES,
 MENAJE DE CASA,
 EQUIPO Y HERRAMIENTAS
-DE TRABAJO, UNA
-EMBARCACION DEPORTIVA
-Y UN VEHICULO
-TERRESTRE, DE
-FUNCIONARIOS O
+DE TRABAJO, DE
+FUNCIONARIOS Y
 EMPLEADOS CHILENOS,
 QUE PRESTEN SUS
 SERVICIOS EN
@@ -172,138 +241,20 @@ Legal de esta
 Posición
 arancelaria.
 Nota Legal Nacional No. 1
-1. La liberación establecida
-por la Posición 00.04, procederá
-cuando se acredite haber prestado
-servicios en el exterior por un
-período de un año o más, y siempre
-que las mercancías no excedan en
-valor FOB del 50% del total de
-las remuneraciones en dólares
-percibidas por el beneficiario
-durante su permanencia en el
-extranjero, con un mínimo de
-US$ 5.000 y un máximo de
-US$ 25.000.
-Los funcionarios que por resolución
-del Supremo Gobierno cesen en sus
-funciones en el exterior antes del
-plazo señalado en le inciso anterior,
-gozarán de estos beneficios.
-La franquicia establecida en
-esta Posición no será aplicable a
-los funcionarios o empleados que
-regresen al país después de
-cumplida una comisión de servicios
-a excepción del personal a que se
-refiere la Subpartida 0004.0500.
-2. Los beneficios respectivos
-deberán ser solicitados al Jefe
-Superior del Ministerio, Empresa
-u Organismo al cual pertenezca el
-interesado, o directamente al
-Director de Aduanas, dentro del
-plazo de sesenta días contados
-desde la fecha del cese de sus
-funciones en el extranjero, y
-una vez concedidos, las
-mercaderías deberán llegar al
-país a más tardar dentro del
-plazo de noventa días contados
-desde la fecha de la total
-tramitación de la resolución
-correspondiente, salvo casos de
-fuerza mayor en que ambos plazos
-podrán prorrogarse.
-3. La importación de los bienes
-afectos a la franquicia de esta
-Partida, podrá raalizarse antes
-del término de la misión en el
-extranjero, por fallecimiento del
-funcionario favorecido o regreso
-previo de su familia. En este
-último caso la liberación
-concedida se imputará al monto
-total a que tiene derecho a su
-regreso definitivo.
-4. Una misma persona no podrá
-acogerse nuevamente a estas
-franquicias, sin que haya
-transcurrido a los menos un
-plazo de tres años, contados
-desde la fecha de la última
-importación efectuada a su amparo.
-No se aplicará esta limitación
-a los funcionarios de la Planta
-del Servicio Exterior del Ministerio
-de Relaciones Exteriores y a los
-dependientes del Ministerio de
-Defensa Nacional que deban ser
-trasladados al país como consecuencia
-de situaciones que esos Ministerios,
-respectivamente califiquen de
-fuerza mayor.
-Los funcionarios o empleados a
-que se refiere la Subpartida
-0004.0300 podrán gozar de los
-beneficios establecidos en esta
-Posición una sola vez.
-5. las mercancías gozarán de las
-franquicias de la Posición
-00.04 cuando venga del país de
-residencia del beneficiario y
-hayan sido adquiridas antes del
-cese de sus funciones, salvo
-casos calificados o de fuerza
-mayor en los que la Dirección
-Nacional de Aduanas podrá no
-exigir el cumplimiento de estos
-requisitos.
-El requisito de procedencia
-establecido en el inciso anterior
-no será exigible en el caso de
-los vehículos automóviles.
-6. No regirán para las mercancías
-favorecidas con estas franquicias,
-las prohibiciones u otras
-limitaciones a la importación y
-estarán exentas de la obligación
-de Informes ante el Banco
-Central de Chile.
-7. Dichas mercancías no podrán ser
-objeto de negociación de ninguna
-especie, tales como compraventa,
-arrendamiento, comodato o cualquier
-acto jurídico que signifique la
-tenencia, posesión o dominio de
-ellas por persona extraña al
-beneficiario de la franquicia,
-antes de transcurrido el plazo
-de tres años contados desde la
-fecha de su importación al país,
-sin que se haya enterado en arcas
-fiscales la totalidad de los
-gravámenes vigentes a la fecha de
-numeración de la solicitud
-de pago.
-Los gravámenes a que se refiere
-el inciso anterior serán reducidos
-al 75% y 50%, después de
-transcurridos más de uno o
-dos años, respectivamente,
-contados desde la fecha de
-su importación.
-Las franquicias de la Posición,
-serán otorgadas por resolución
-de la Dirección Nacional de
-Aduanas, a excepción de la
-Subposición 0004.0500, que será
-impetrada directamente a los
-Directores Regionales de Aduana
-o Administradoras de Aduana y
-concedida por ellos en el
-documento de destinación
-correspondiente.
+1. La liberación establecida por la Posición 00.04, procederá cuando se acredite haber prestado servicios en el exterior por un período de un año o más, y siempre que las mercancías no excedan en valor FOB del 50% del total de las remuneraciones en dólares percibidas por el beneficiario durante su permanencia en el extranjero, con un mínimo de US$ 5.000 y un máximo de US$ 25.000.
+Los funcionarios que por resolución del Supremo Gobierno cesen en sus funciones en el exterior antes del plazo señalado en le inciso anterior, gozarán de estos beneficios.
+La franquicia establecida en esta Posición no será aplicable a los funcionarios o empleados que regresen al país después de cumplida una comisión de servicios a excepción del personal a que se refiere la Subpartida 0004.0500.
+2. Los beneficios respectivos deberán ser solicitados al Jefe Superior del Ministerio, Empresa u Organismo al cual pertenezca el interesado, o directamente al Director de Aduanas, dentro del plazo de sesenta días contados desde la fecha del cese de sus funciones en el extranjero, y una vez concedidos, las mercaderías deberán llegar al país a más tardar dentro del plazo de noventa días contados desde la fecha de la total tramitación de la resolución correspondiente, salvo casos de fuerza mayor en que ambos plazos podrán prorrogarse.
+3. La importación de los bienes afectos a la franquicia de esta Partida, podrá raalizarse antes del término de la misión en el extranjero, por fallecimiento del funcionario favorecido o regreso previo de su familia. En este último caso la liberación concedida se imputará al monto total a que tiene derecho a su regreso definitivo.
+4. Una misma persona no podrá acogerse nuevamente a estas franquicias, sin que haya transcurrido a los menos un plazo de tres años, contados desde la fecha de la última importación efectuada a su amparo.
+No se aplicará esta limitación a los funcionarios de la Planta del Servicio Exterior del Ministerio de Relaciones Exteriores y a los dependientes del Ministerio de Defensa Nacional que deban ser trasladados al país como consecuencia de situaciones que esos Ministerios, respectivamente califiquen de fuerza mayor.
+Los funcionarios o empleados a que se refiere la Subpartida 0004.0300 podrán gozar de los beneficios establecidos en esta Posición una sola vez.
+5. Las mercancías gozarán de las franquicias de la Posición 00.04 cuando venga del país de residencia del beneficiario y hayan sido adquiridas antes del cese de sus funciones, salvo casos calificados o de fuerza mayor en los que la Dirección Nacional de Aduanas podrá no exigir el cumplimiento de estos requisitos.
+INCISO DEROGADO
+6. No regirán para las mercancías favorecidas con estas franquicias, las prohibiciones u otras limitaciones a la importación y estarán exentas de la obligación de Informes ante el Banco Central de Chile.
+7. Dichas mercancías no podrán ser objeto de negociación de ninguna especie, tales como compraventa, arrendamiento, comodato o cualquier acto jurídico que signifique la tenencia, posesión o dominio de ellas por persona extraña al beneficiario de la franquicia, antes de transcurrido el plazo de tres años contados desde la fecha de su importación al país, sin que se haya enterado en arcas fiscales la totalidad de los gravámenes vigentes a la fecha de numeración de la solicitud de pago.
+Los gravámenes a que se refiere el inciso anterior serán reducidos al 75% y 50%, después de transcurridos más de uno o dos años, respectivamente, contados desde la fecha de su importación.
+Las franquicias de la Posición, serán otorgadas por resolución de la Dirección Nacional de Aduanas, a excepción de la Subposición 0004.0500, que será impetrada directamente a los Directores Regionales de Aduana o Administradoras de Aduana y concedida por ellos en el documento de destinación correspondiente.
 00.05 0005.00 EFECTOS PARA LOS
 JEFES DE MISION
 (EMBAJADORES,
@@ -335,7 +286,8 @@ VALOR ADUANERO,
 EN PERIODOS DE
 DOCE MESES, UNA
 CANTIDAD QUE NO
-EXCEDA DE SESENTA MIL
+EXCEDA DE CIENTO
+VEINTE MIL
 DOLARES DURANTE EL
 PRIMERO -CUOTA DE INS-
 TALACION, INCLUYENDO
@@ -343,8 +295,7 @@ AUTOMOVILES- Y DE
 QUINCE MIL EN LOS
 SIGUIENTES, PARA LOS
 JEFES DE MISION, Y
-DE TREINTA Y OCHO
-MIL Y CINCO MIL
+OCHENTA MIL Y CINCO MIL
 RESPECTIVAMENTE, PARA
 EL PERSONAL DE LAS
 EMBAJADAS Y LEGACIO-
@@ -431,34 +382,11 @@ DE LOS REPRESENTANTES
 DE LA REPUBLICA EN
 AQUELLOS PAISES KB L
 Nota Legal No. 1.
-La presente franquicia
-se concederá previa calificación y
-autorización otorgada por el Ministerio
-de Relaciones Exteriores.
+La presente franquicia se concederá previa calificación y autorización otorgada por el Ministerio de Relaciones Exteriores.
 Nota Legal No. 2.
-"El retiro de las especies,
-a que se refiere esta partida, podrá
-solicitarse mediante una simple petición
-escrita del representante, acompañada del
-Formulario de Liberación y de los
-documentos de embarque, tales como el
-conocimiento, guía aérea, guía de transporte
-o aviso de correo, no rigiendo para estos
-efectos lo dispuesto en los artículos 93,
-108, 110 y 223 de la Ordenanza de Aduanas.
-Antes de la entrega,
-la Aduana hará una revisión externa de
-los bultos para determinar la
-correspondencia de éstos, con lo
-consignado en el formulario y
-documentación anexa. No obstante, la
-Aduana podrá revisar el contenido de
-ellos cuando lo estime conveniente.
-Cuando se trata de
-vehículos, un Fiscalizador de Aduana
-verificará y certificará las
-características y valor aduanero
-de los mismos".
+"El retiro de las especies, a que se refiere esta partida, podrá solicitarse mediante una simple petición escrita del representante, acompañada del Formulario de Liberación y de los documentos de embarque, tales como el conocimiento, guía aérea, guía de transporte o aviso de correo, no rigiendo para estos efectos lo dispuesto en los artículos 93, 108, 110 y 223 de la Ordenanza de Aduanas.
+Antes de la entrega, la Aduana hará una revisión externa de los bultos para determinar la correspondencia de éstos, con lo consignado en el formulario y documentación anexa. No obstante, la Aduana podrá revisar el contenido de ellos cuando lo estime conveniente.
+Cuando se trata de vehículos, un Fiscalizador de Aduana verificará y certificará las características y valor aduanero de los mismos".
 00.08 PAPELES, DOCUMENTOS,
 CATALOGOS,
 PROSPECTOS Y FOLLETOS.
@@ -514,106 +442,362 @@ a lo dispuesto en
 el artículo 223
 de la Ordenanza
 de Aduanas.
-00.09 EQUIPAJE DE
-VIAJEROS, MERCANCIAS
-(EXCEPTO VEHICULOS
-DE LA PARTIDA
-87.02), SOLO LAS
-QUE SE IMPORTEN
-SUJETAS AL
-CUMPLIMIENTO
-COPULATIVO
-DE LAS SIGUIENTES
-CONDICIONES:
-A) QUE VENGAN
-ACOMPAÑADOS DE
-VIAJEROS QUE
-PROVENGAN DEL
-EXTRANJERO,
-DE ZONAS FRANCAS
-O DE TRATAMIENTO
-ADUANERO ESPECIAL;
-B) HASTA POR UN
-MONTO DE US$ 1.500
-FOB; C) QUE NO
-REQUIERAN DE INFORME
-DE IMPORTACION
-U OTRO DOCUMENTO
-QUE HAGA SUS VECES.
-0009.0100 Equipaje de
-viajero. KB L
+0009.0000 Mercancías, excepto
+vehículos, sin
+carácter comercial de
+propiedad de
+viajeros que
+provengan del
+extranjero o
+zona franca o
+zona franca
+de extensión.
+0009.0100 Equipaje KB L
 0009.0200 Mercancías de
-propiedad de cada
-viajero proveniente
-de Zona Franca
-de Extensión, de
-un valor aduanero
-de hasta
-US$ 500. KB L
-0009.8900 Otras mercancías
+propiedad de
+cada viajero
+proveniente de
+Zona Franca o
+Zona Franca de
+Extensión, hasta
+por un valor
+aduanero de
+US$ 500. De igual
+beneficio gozarán
+los pasajeros
+provenientes del
+extranjero, que
+adquieran mercancías
+en los Almacenes de
+Venta Libre del
+Aeropuerto Arturo
+Merino Benítez,
+para su ingreso
+al país. KB L
+0009.0300 Mercancías que
+porten los
+viajeros con
+residencia en
+localidades
+fronterizas
+nacionales, hasta
+por un valor
+de US$ 150 FOB,
+por cada
+mes calendario. KB L
+0009.0400 Menaje y/o útiles
+de trabajo
+de chilenos.
+0009.0401 Menaje de
+chilenos con
+permanencia de
+seis meses
+a un año en el
+extranjero,
 hasta por un
 valor de
-US$ 1.500 FOB. KB 15
-Nota Legal No. 1: Se comprenderán en
-la demoninación "equipajes de
-viajeros":
-a) Los artículos de viaje, prendas
-de vestir, artículos eléctricos
-de tocador y artículos de uso
-personal o de adorno, gastado o
-usados, y que sean apropiados al
-uso y necesidades ordinarias de
-la persona que los importe y
-no para su venta.
-Quedan expresamente excluidos
-de la enumeración anterior, el
-mobiliario de casa de toda orden,
-servicio de mesa, mantelería,
-lencería, cuadros, instrumentos
-musicales, aparatos o plazas de
-radiotelegrafía o telefonía,
-instrumentos o aparatos para
-reproducir la voz, la música y
-la visión, las instalaciones
-de oficinas, repuestos y
-artefactos eléctricos y, en
-general, todo aquellos que
-pueda reputarse como mercancía
-susceptible de vender, como
-las piezas enteras de cualquier
-tejido u otros artículos.
-b) Los objetos de uso exclusivo
-para el ejercicio de profesiones
-u oficios, usados.
-c) Hasta una cantidad que no exceda,
-por persona adulta de 400 unidades
-de cigarrillos; 500 gramos de
-tabaco de pipa; 50 unidades de
-puros y 2.500 centímetros cúbicos
-de bebidas alcóholicas.
-Podrán importarse al amparo de
-esta Partida, el equipaje y la
-mercancías que cumpliendo con los
-requisitos en ella señaladas
-ingresan conjuntamente con el
-viajero. Dichas especies,
-tendrán igual tratamiento,
-cuando su ingreso se produzca
-dentro del plazo de 120 días,
-con anterioridad o posterioridad
-al del pasajero y siempre que
-vengan consignadas a su nombre
-en el manifiesto o guía
+US$ 500 FOB. KB L
+0009.0402 Menaje y/o útiles
+de trabajo
+de chilenos
+con permanencia
+de más de uno a
+cinco años
+en el extranjero,
+hasta por
+un valor de
+US$ 3.000 FOB. KB L
+0009.0403 Menaje y/o útiles
+de trabajo
+de chilenos
+con permanencia
+en el extranjero
+de mas de cinco
+años, hasta por un
+valor de
+US$ 5.000 FOB. KB L
+0009.0500 Menaje y/o útiles
+de trabajo de
+extranjero que
+ingresen al
+país con visa
+de residencia
+temporal o sujeta
+a contrato por
+un período
+de un año o más.
+0009.0501 Menaje hasta por
+un valor de
+US$ 5.000 FOB. KB L
+0009.0502 Utiles de
+trabajo hasta
+por un valor
+de US$
+1.500 FOB. KB 6%
+0009.8900 Otras mercancías de
+viajeros hasta
+por un valor
+de US$ 1.500 FOB KB 11%
+Notas Legales
+N° 1. Las mercancías
+de propiedad de
+viajeros que se
+importen al amparo
+de esta partida no
+deben tener
+carácter comercial,
+entendiéndose que
+lo tienen cuando
+se traigan en
+cantidades que
+excedan el uso y
+necesidades ordinarias
+del viajero.
+N° 2. El menaje y/o
+útiles de trabajo
+a que se refiere
+esta partida deben
+cumplir con los
+siguientes requisitos:
+a) Deberán ser usados
+y estar manifiestamente
+destinados, por su
+naturaleza y cantidad,
+a satisfacer las
+necesidades normales
+del interesado y
+de su familia.
+b) Deberán haberse
+adquirido con
+anterioridad al
+ingreso al país
+del interesado.
+N° 3. La familia a
+que se refiere
+la nota legal
+anterior, estará
+constituida por el
+núcleo familiar que
+dependa del
+beneficiario, y
+que normalmente
+comprende al
+cónyuge y los hijos
+menores de edad,
+que hayan vivido en
+el extranjero a
+sus expensas.
+El núcleo familiar
+podrá estar
+constituido, además,
+por otras personas
+unidas por vínculos
+de parentesco con
+el beneficiario,
+pero en este caso
+deberá acreditarse
+que han vivido en
+el extranjero a
+expensas del
+beneficiario y que
+no tienen rentas
+propias.
+N° 4. Podrán
+importarse al
+amparo de esta
+partida el
+equipaje y las
+mercancías que,
+cumpliendo con los
+requisitos en ella
+señalados, ingresen
+conjuntamente con
+el viajero. Dichas
+especies tendrán
+igual tratamiento,
+cuando su ingreso
+se produzca dentro
+del plazo de 120
+días, con anterioridad
+o posterioridad al del
+beneficiario y
+siempre que vengan
+consignadas a su
+nombre en el
+manifiesto o guía
 correspondiente.
-Nota Legal No. 2.- La importación de
-las mercancías a que se refiere
-la Subpartida 0009.8900 estará
-afecta además, al pago de los
-derechos específicos que les
-afecta de acuerdo a la
-clasificación que les corresponde
-dentro de los capítulos 1 al
-98 del Arancel General.
+El Director Nacional
+de Aduanas podrá,
+en casos calificados
+y por una sola vez,
+prorrogar el plazo
+señalado en el
+inciso anterior.
+N° 5. Las personas
+que se acojan a
+la presente partida,
+no podrán hacer uso
+de ninguna otra
+posición de este
+capítulo, con la
+sola excepción de
+la partida 0033.
+N° 6. Se comprenderá
+en la denominación
+"equipaje" de la
+subpartida 0009.01:
+a) Los artículos, nuevos
+o usados, que porte un
+viajero para su uso
+personal o para obsequios,
+con exclusión de mercancías
+que por su cantidad o valor
+hagan presumir su
+comercialización.
+b) Los objetos de
+uso exclusivo para
+el ejercicio de
+profesiones y
+oficios, usados.
+c) Hasta una cantidad
+que no exceda,
+por persona
+adulta, de 400
+unidades de
+cigarrillos;
+500 gramos de
+tabaco de pipa;
+50 unidades de
+puros y 2.500
+centímetros
+cúbicos de
+bebidas alcohólicas.
+El Director Nacional de
+Aduanas determinará,
+mediante una resolución
+de aplicación general,
+los objetos que pueden
+ser incluidos dentro del
+concepto de equipaje,
+cuando son portados por
+residentes o no residentes,
+tales como prismáticos,
+teléfonos celulares o móviles,
+cámaras fotográficas u otros
+objetos que habitualmente
+portan los viajeros.
+N° 7. Las mercancías de
+la subpartida 0009.03,
+deberán consistir
+en productos
+alimenticios,
+farmacéuticos,
+vestuario o
+combustible de
+uso doméstico
+destinados a ser
+usados o consumidos
+por el beneficiario
+y su grupo familiar.
+La presente subpartida
+se aplicará a
+los viajeros
+que desarrollen
+actividades laborales
+en localidades
+extranjeras
+colindantes al lugar
+de residencia o que
+deban concurrir a
+éstas por razones
+de abastecimiento.
+El cumplimiento de
+estas condiciones
+será determinado
+por el Servicio
+Nacional de Aduanas.
+N° 8. Una misma
+persona no podrá
+acogerse nuevamente
+a los beneficios de
+las subpartidas
+0009.04 y 0009.05,
+sin que haya
+transcurrido, a lo
+menos, un plazo
+de tres años,
+contados desde la
+fecha de la última
+importación
+efectuada a su amparo.
+No obstante, en
+casos calificados
+y por resolución
+fundada, el Director
+Nacional de Aduanas
+podrá exceptuar
+del plazo antes
+señalado.
+N° 9. El menaje y
+los útiles de
+trabajo de las
+subpartidos 0009.04
+y 0009.05 no podrán
+ser objeto de
+negociación de
+ninguna especie,
+tales como compraventa,
+arrendamiento,
+comodato o cualquier
+otro acto jurídico
+que signifique la
+tenencia, posesión
+o dominio de ellas
+por persona extraña
+al beneficiario,
+antes del transcurso
+de un año, contado
+desde la fecha de su
+importación, salvo
+que se enteren en
+arcas fiscales los
+derechos e impuestos
+que, conforme al
+régimen general,
+se hubieren dejado
+de percibir.
+N° 10. La importación
+de las mercancías
+a que se refiere
+la subpartida
+0009.8900 estará
+efecta, además,
+al pago de los
+derechos específicos
+correspondientes de
+acuerdo con la
+clasificación que
+les corresponda dentro
+de los capítulos
+1 al 97 del Arancel
+General.
+N° 11. Los plazos de
+permanencia en
+el extranjero a
+que se refiere la
+subpartida 0009.0400
+se contarán hacia
+atrás desde la fecha
+de regreso del
+beneficiario a Chile
+y dichos plazos
+deberán ser
+ininterrumpidos,
+salvo en casos
+debidamente calificados
+por el Director
+Nacional de
+Aduanas.
 00.10 EFECTOS NUEVOS
 DE LOS SEÑALADOS
 EN LA LETRA A),
@@ -919,36 +1103,12 @@ los cuales hayan
 obtenido la máxima
 distinción.
 Nota Legal Nº 1.
-Las franquicias anteriores
-deberán ser autorizadas en cada caso
-por el Directorio Nacional de Aduanas,
-salvo las correspondientes a la
-Subpartida 0012.0300, que serán
-autorizadas directamente por los
-Directores Regionales o por los
-Administradores de Aduana.
-Las mercancías que se importan
-al amparo de la Subpartida 0012.0100,
-deberán contar con informes de
-Importación aprobado por el Banco
-Central de Chile, salvo las
-destinadas al Gobierno o a las
-Municipalidades.
+Las franquicias anteriores deberán ser autorizadas en cada caso por el Directorio Nacional de Aduanas, salvo las correspondientes a la Subpartida 0012.0300, que serán autorizadas directamente por los Directores Regionales o por los Administradores de Aduana.
+Las mercancías que se importan al amparo de la Subpartida 0012.0100, deberán contar con informes de Importación aprobado por el Banco Central de Chile, salvo las destinadas al Gobierno o a las Municipalidades.
 Nota Legal No. 2.
-Las Competencias y Concursos
-a que se refiere la Subpartida
-0012.0500, por su difusión deberán
-tener connotación internacional que
-los hagan de interés para el país.
-Los Ministerios del Interior
-y Hacienda calificarán en forma
-conjunta las circunstancias de
-procedencia de la franquicia que
-determinan esta Subpartida.
-El monto máximo de la
-franquicia se regirá por las
-disposiciones aplicables a la
-partida 00.04 de esta sección.
+Las Competencias y Concursos a que se refiere la Subpartida 0012.0500, por su difusión deberán tener connotación internacional que los hagan de interés para el país.
+Los Ministerios del Interior y Hacienda calificarán en forma conjunta las circunstancias de procedencia de la franquicia que determinan esta Subpartida.
+El monto máximo de la franquicia se regirá por las disposiciones aplicables a la partida 00.04 de esta sección.
 00.13 MATERIALES Y
 ARTEFACTOS PARA LA
 ENSEÑANZA CON
@@ -1233,7 +1393,16 @@ al resto del país.
 de uso doméstico. c/u 1
 0024.0199 Las demás. c/u 6
 0024.8900 Otras. c/u 9
-0025. 0025.00 DEROGADA.
+00.25 0025.00 Servicios considerados
+exportación de
+conformidad al artículo
+17 y siguientes de la
+Ley N° 18.634; artículo
+1° de la Ley N° 18.708 y
+artículos 12, letra E N°
+16) y 36, inciso cuarto,
+del Decreto Ley N° 825,
+de 1974. L
 00.26 0026.00 MEDICAMENTOS DE LA
 PARTIDA 30.04, SIN
 CARACTER COMERCIAL,
@@ -1250,9 +1419,9 @@ DE 100 DOLARES. KB L
 Y OXIGENADORES
 DE SANGRE, ARTICULOS
 Y APARATOS DE LA
-POSICION 90.19 DEL
+POSICION 90.21 DEL
 ARANCEL, COMO ASI-
-MISMO, LOS REPUESTOS,
+MISMO LOS REPUESTOS
 ELEMENTOS Y
 ACCESORIOS NECESARIOS
 PARA SU INSTALA-
@@ -1571,3 +1740,66 @@ ART. 2° DEL DECRETO
 DE HACIENDA No. 393
 DO 11.05.79 CUANDO
 SEA PROCEDENTE.
+K.B. L L
+00.34 Mercancías
+destinadas
+al uso o consumo
+de las bases
+ubicadas en el
+Territorio
+Antártico
+Chileno o del
+personal
+que en forma
+permanente o
+temporal realice
+trabajos en ellas,
+o las destinadas
+al uso o consumo
+de las expediciones
+antárticas.
+Nota Legal El
+desaduanamiento de
+estas mercancías se
+perfeccionará mediante
+la simple petición
+escrita al Director
+Regional o
+Administrador de
+Aduanas respectivo,
+en el formulario que,
+para estos efectos,
+determine el Director
+Nacional de Aduanas.
+0035.0000 Objetos de arte
+originales ejecutados
+por artistas
+chilenos en el
+extrajero e
+importados por
+ellos.
+0035.0100 Cuadros y
+pinturas U L
+0035.0200 Dibujos U L
+0035.0300 Esculturas U L
+Nota Legal
+Esta partida se
+aplicará previa
+certificación y
+calificación de
+la Dirección de
+Bibliotecas,
+Archivos y
+Museos, en la que
+se acredite la
+individualización del
+artista, su
+nacionalidad chilena,
+nombre de la obra y
+procedencia de la
+franquicia, en
+mérito de que la
+difusión o connotación
+de la creación
+son de interés
+para el país.
