@@ -1,7 +1,0 @@
-DELEGA FUNCIONES DIRECTIVAS QUE INDICA EN FUNCIONARIO QUE SEÑALA Y DEJA SIN EFECTO RESOLUCIÓN QUE INDICA
-Núm. 2.194 exenta.- Santiago, 7 de agosto de 2015.
-Visto:
-Las facultades que me confieren los artículos 5, 24 y 41 del decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en la Ley Nº 20.798, de Presupuestos del Sector Público para el año 2015; en el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; en el decreto supremo Nº 747, de 1953, del Ministerio de Economía; en la resolución administrativa exenta Nº 2.191, de 16 de septiembre de 2014, de esta Subsecretaría, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de toma de razón.
-Considerando:
-Que de acuerdo a lo dispuesto en la Glosa 02 de la Partida 07, Capítulo 01, Programa 01, del Presupuesto del Ministerio de Economía, Fomento y Turismo para el año 2015, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del Jefe de Servicio, en la que deberán precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios,
-Resuelvo:
