@@ -1,6 +1,6 @@
 # Resolución 1831 EXENTA de 2016, Ministerio de Economía, Fomento y Turismo: ASIGNA FUNCIONES DIRECTIVAS QUE INDICA A FUNCIONARIO DE LA SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1091639&idVersion=2016-06-01>
-- Date: 2016-06-01 (LeyChile (BCN), versión «Texto Original» vigente desde el 1 de junio de 2016 (2016-06-01); publicada en el Diario Oficial el 16 de junio de 2016, promulgada el 8 de junio de 2016)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1091639&idVersion=2017-01-01>
+- Date: 2017-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 2017 (2017-01-01))
 - Text layer: html
 - Units: 1
