@@ -1,1 +1,0 @@
-Artículo tercero: Déjense sin efecto, a contar de la fecha anteriormente señalada, las resoluciones administrativas exentas Nos 819 y 961 , ambas de 2016, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
