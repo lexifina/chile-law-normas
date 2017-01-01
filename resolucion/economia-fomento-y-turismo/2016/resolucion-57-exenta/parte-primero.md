@@ -1,2 +1,0 @@
-Artículo primero: Modifíquese, a contar del 18 de marzo y hasta el 31 de diciembre de 2016, la resolución exenta Nº 4, de 2016 , del Instituto Nacional de Propiedad Industrial, en el sentido de reemplazar el numeral 2 del artículo segundo por el siguiente:
-"2.- Alejandra Zalazar Berríos, Coordinadora de Examen de Forma de la Subdirección de Marcas, funcionaria a contrata asimilada a Grado 11º E.F. de la planta profesional, respecto de los funcionarios que se desempeñen en el área de Examen de forma de dicha Subdirección".
