@@ -1,0 +1,6 @@
+1. Establécese el sistema de identificación para los ovinos y caprinos del país, que permite mantener la trazabilidad grupal o por lote de los animales, mediante señal u otro método reconocido por el Servicio.
+2. El Servicio podrá, por razones sanitarias específicas, establecer sistemas especiales de identificación individual para los ovinos y caprinos, los que deberán ser identificados con un Dispositivo de Identificación Individual Oficial (DIIO) con sistema de radiofrecuencia (RFID).
+3. Todo movimiento o transporte de ovinos y caprinos, a que se refiere el numeral primero, se debe realizar por lote y debe estar acompañado por el Formulario de Movimiento Animal (FMA).
+4. Sin perjuicio de lo establecido en la presente resolución, se debe dar estricto cumplimiento a las disposiciones contenidas en el Programa Oficial de Trazabilidad Animal aprobado por la resolución exenta N° 6.774, de 2015, o la que la reemplace.
+5. Las infracciones a las normas del Programa Oficial de Trazabilidad Animal serán sancionadas conforme a lo dispuesto en el DFL RRA N° 16, de 1963; la ley N° 18.755, la ley N° 19.162 y la ley 20.596, según corresponda.
+6. La presente resolución regirá a contar del 1 de enero del año 2017.
