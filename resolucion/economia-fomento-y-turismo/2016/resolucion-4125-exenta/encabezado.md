@@ -1,0 +1,7 @@
+ASIGNA FUNCIONES DIRECTIVAS QUE INDICA A FUNCIONARIA QUE SEÑALA Y DEJA SIN EFECTO LAS RESOLUCIONES ADMINISTRATIVAS EXENTAS QUE SE ANOTAN
+Núm. 4.125 exenta.- Santiago, 26 de diciembre de 2016.
+Visto:
+Lo dispuesto en los artículos 5° y 41 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; la Ley N° 20.981, de Presupuestos del Sector Público para el año 2017; el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; el decreto con fuerza de ley N° 1/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción, y lo dispuesto en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que, de acuerdo a lo dispuesto en la Glosa 02 de la Partida 07, Capítulo 01, Programa 01, del presupuesto del Ministerio de Economía, Fomento y Turismo para el año 2017, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del jefe de servicio, en la que deberán precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios.
+Resuelvo:
