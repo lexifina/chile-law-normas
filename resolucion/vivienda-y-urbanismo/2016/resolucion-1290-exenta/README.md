@@ -1,6 +1,6 @@
 # Resolución 1290 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2016 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO II, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, COQUIMBO, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS, AYSÉN, MAGALLANES Y METROPOLITANA. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1088118&idVersion=2016-12-22>
-- Date: 2016-12-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de diciembre de 2016 (2016-12-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1088118&idVersion=2017-01-04>
+- Date: 2017-01-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de enero de 2017 (2017-01-04))
 - Text layer: html
 - Units: full text (no article headings found)
