@@ -1,2 +1,0 @@
-Anótese, publíquese y archívese.- Por orden de la Presidenta de la República, Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.
-Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Matías Sime Zegarra, Jefe División Administración y Finanzas.
