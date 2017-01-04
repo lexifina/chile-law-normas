@@ -1,0 +1,6 @@
+# Resolución 8397 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DE SUBSIDIOS AL 22 DE DICIEMBRE DE 2016, DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS SEGÚN LO DISPUESTO EN LA RESOLUCIÓN N° 333 EXENTA (V. Y U.), DE 2016, CORRESPONDIENTE AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, PARA LA ATENCIÓN DE DAMNIFICADOS DE LA REGIÓN DE COQUIMBO Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1098708&idVersion=2017-01-04>
+- Date: 2017-01-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de enero de 2017 (2017-01-04); publicada en el Diario Oficial el 4 de enero de 2017, promulgada el 28 de diciembre de 2016)
+- Text layer: html
+- Units: full text (no article headings found)
