@@ -1,2 +1,0 @@
-1º Modifícase, a contar de la fecha del presente decreto, el orden de subrogancia del cargo de Secretario/a Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, previsto en el decreto exento Nº2.467, de 14 de julio de 2014, del Ministerio de Transportes y Telecomunicaciones , en el sentido de incorporar como tercer subrogante al Secretario Regional Ministerial de Vivienda y Urbanismo, de la Región de Atacama.
-2. Remítase copia del presente decreto a la Sra. Ministra de Vivienda y Urbanismo.
