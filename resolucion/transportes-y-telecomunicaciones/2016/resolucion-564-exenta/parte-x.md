@@ -1,0 +1,12 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, en calzada completa, en las vías y tramos de la comuna de Copiapó que se señalan a continuación:
+2.- Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3.- Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el Resuelvo Nº 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público de pasajeros, deberán tomar las siguientes vías alternativas:
+Durante trabajos en:
+. Calle Rahue, los servicios que posean recorrido por esta vía deberán utilizar como alternativa calle Collipulli retornando a su circuito habitual.
+. Calle Collipulli, los servicios que posean recorrido por esta vía deberán utilizar como alternativa calle Rahue retornando a su circuito habitual.
+. Calle Juan López, los servicios que posean recorrido por esta vía deberán utilizar como alternativa Francisco Cortés - Ana Vallejos retomando circuito habitual.
+. Calles Francisco Cortés y Ana Vallejos, los servicios que posean recorrido por esta vía deberán utilizar como alternativa Juan López - Ana Vallejos retornando a su circuito habitual.
+. Calle 21 de Mayo, los servicios que circulen por esta vía tendrán como alternativas las calles Arturo Prat y Melgarejo, retornando a su recorrido habitual.
+4.- El responsable a cargo de las obras, deberá respetar estrictamente el periodo de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5.- Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+6.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
