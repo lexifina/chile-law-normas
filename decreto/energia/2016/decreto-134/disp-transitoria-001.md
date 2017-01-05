@@ -1,0 +1,1 @@
+Artículo único transitorio: Las disposiciones contenidas en el presente decreto supremo serán aplicables, en lo que resulte pertinente, al proceso de planificación energética de largo plazo que se haya iniciado con anterioridad a la entrada en vigencia del mismo.".
