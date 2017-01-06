@@ -1,0 +1,6 @@
+1° Ejecútanse los Acuerdos de Consejo N° 2.924 y N° 2.940, ambos de 2016, que modifican el Acuerdo de Consejo N° 2.826, de 2014, modificado a su vez por los Acuerdos de Consejo N° 2.859, N° 2.867 y N° 2.895, todos de 2015, que creó el "Comité de Innovación en el Sector Público".
+2° Modifícase la resolución (A) N° 50, de 2014 , que "Ejecuta Acuerdo de Consejo N° 2.826, de 2014, Crea el "Comité de Innovación en el Sector Público" y Aprueba Texto del Reglamento por el que Deberá Regirse", modificada por las resoluciones (A) N° 7; (A) N° 20; (A) N° 44 y (A) N° 141, todas de 2015, en el siguiente sentido:
+a) Incorpórase el siguiente párrafo final al numeral 10°, del Párrafo II. denominado "Órganos y Atribuciones":
+"El Vicepresidente Ejecutivo de la Corporación podrá designar uno o más subrogantes del Director Ejecutivo, quienes actuarán en ausencia del titular, con todas sus facultades, lo que no será necesario acreditar ante terceros, previa aprobación del Consejo Estratégico del Comité".
+b) Reemplázase la letra b), del numeral 3°, del Párrafo II. denominado "Órganos y Atribuciones", por la que sigue:
+"b) El Ministro de Economía, Fomento y Turismo o un representante de éste, designado por él".
