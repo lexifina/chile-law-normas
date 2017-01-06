@@ -1,0 +1,1 @@
+Modifíquese el Resuelvo Nº 2 de la resolución exenta Nº 432, de fecha 9 de abril de 2015 , de esta Dirección del Trabajo, que fija la implementación electrónica del Sistema de Control de Cumplimiento de la Normativa Laboral Portuaria (SCCNLP) quedando, en un plazo no superior al 31 de diciembre de 2017.
