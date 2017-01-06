@@ -20,7 +20,7 @@ Para la consecución de los objetivos previamente señalados, el Comité deberá
 II. ÓRGANOS Y ATRIBUCIONES
 3º El Comité estará dirigido por un Consejo Estratégico integrado por:
 a) Un funcionario de la Corporación o de sus Comités, designado por el Vicepresidente Ejecutivo de CORFO.
-b) Un representante del Ministerio de Economía, Fomento y Turismo, designado por el Ministro de Economía, Fomento y Turismo.
+b) El Ministro de Economía, Fomento y Turismo o un representante de éste, designado por él.
 c) Un representante del Ministerio de Hacienda, designado por el Ministro de Hacienda.
 d) Un representante del Ministerio Secretaría General de la Presidencia, designado por el Ministro Secretario General de la Presidencia, previa solicitud de CORFO.
 e) Un representante del Ministerio de Desarrollo Social, designado por el Ministro de Desarrollo Social.
@@ -130,6 +130,7 @@ de recursos.
 u) Comunicar a los postulantes, beneficiarios, peticionarios y a terceros las resoluciones, acuerdos, y en general, todas las actuaciones y decisiones emanadas de los distintos órganos del Comité que requieran o se disponga sean informadas.
 v) Ejercer las demás funciones y cumplir los otros deberes que el Consejo Estratégico del Comité estime conveniente encomendarle.
 El Vicepresidente Ejecutivo de Corfo podrá designar a un funcionario en calidad de interino, para que ejerza y cumpla las funciones antes señaladas, en tanto el Consejo Estratégico no designe al Director Ejecutivo en conformidad con el procedimiento establecido en el párrafo primero de este numeral.
+El Vicepresidente Ejecutivo de la Corporación podrá designar uno o más subrogantes del Director Ejecutivo, quienes actuarán en ausencia del titular, con todas sus facultades, lo que no será necesario acreditar ante terceros, previa aprobación del Consejo Estratégico del Comité.
 11º El Comité tendrá dos Subdirecciones permanentes, las cuales dependerán directamente del Director Ejecutivo, las que tendrán la denominación y objetivos que se señalan a continuación:
 a) Subdirección GobLab: su función será crear espacios que permitan la interacción y co-creación entre los usuarios, funcionarios públicos, ciudadanos, emprendedores e innovadores en general, para la generación de soluciones a pequeña escala, a problemas públicos que tengan impacto en la productividad y competitividad del país, a través de prototipos y proyectos pilotos potencialmente escalables, y la transferencia de proyectos exitosos a otros órganos de la Administración del Estado.
 b) Subdirección de Promoción de la Cultura de la Innovación Pública: su función será promover, de manera transversal, la cultura de innovación pública tanto a nivel interno -referido a los agentes que conforman el aparato público- como externo - ciudadanos, empresas, emprendedores, entre otros, y las interacciones entre ambos.
