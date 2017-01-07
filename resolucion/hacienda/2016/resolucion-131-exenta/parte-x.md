@@ -1,0 +1,3 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 131, del 30 de diciembre de 2016 que señala:
+Establece forma y plazo para que las entidades relacionadas informen a la empresa o sociedad respectiva, el monto total de los ingresos de su giro percibidos o devengados en el ejercicio respectivo, para determinar si se cumplen los límites de ingresos para efectos de acogerse y/o permanecer en el régimen simplificado de la letra A., del artículo 14 ter o en el régimen de renta presunta del artículo 34 , ambos de la Ley sobre Impuesto a la Renta .
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2016.
