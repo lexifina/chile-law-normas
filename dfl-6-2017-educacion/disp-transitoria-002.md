@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- El (la) primer(a) Rector(a), nombrado(a) en conformidad al artículo segundo transitorio de la ley Nº 20.910, deberá efectuar todas las gestiones tendientes a la designación de los integrantes del primer Directorio.
