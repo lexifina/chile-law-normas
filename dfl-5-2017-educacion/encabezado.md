@@ -1,0 +1,5 @@
+ESTABLECE ESTATUTOS DEL CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE LA ARAUCANÍA
+Núm. 5.- Santiago, 7 de junio de 2016.
+Visto:
+Lo dispuesto en el artículo 64 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia y la facultad que me ha conferido el artículo primero transitorio de la Ley Nº 20.910 que Crea Quince Centros de Formación Técnica Estatales;
+Decreto con fuerza de ley:
