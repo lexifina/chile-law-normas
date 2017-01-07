@@ -1,3 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 126, del 31 de diciembre de 2015.
-Establece obligación de dar aviso y presentar antecedentes que se indican para los contribuyentes acogidos al régimen de renta presunta que a partir del 1 de enero de 2016 deban abandonar obligatoria o voluntariamente dicho régimen y declarar la renta efectiva de su actividad según contabilidad completa de acuerdo al artículo 14 , o bien, conforme al régimen de la letra A) del artículo 14 ter , de la Ley sobre Impuesto a la Renta .
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, se incluirá en el Boletín del SII correspondiente al mes de diciembre de 2015.
