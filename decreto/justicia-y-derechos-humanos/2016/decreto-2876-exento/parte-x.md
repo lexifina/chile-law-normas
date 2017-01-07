@@ -1,0 +1,2 @@
+1°. Fíjase el nuevo arancel máximo que pueden percibir los mediadores inscritos en el Registro de Mediadores que establece la ley N° 19.968 y su Reglamento, en la suma de $87.078 (ochenta y siete mil setenta y ocho pesos), por cada sesión realizada durante un proceso de mediación.
+2°. Derógase el decreto exento N° 4.264, de 2015, del Ministerio de Justicia y Derechos Humanos , que Fija nuevo arancel máximo que podrán percibir los mediadores inscritos en el registro de mediadores de la ley N° 19.968.
