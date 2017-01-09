@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) el territorio de la comuna de Castro, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo Nº 1, denominado "Coordenadas ZOIT territorio de la comuna de Castro".
