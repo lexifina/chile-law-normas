@@ -1,4 +1,0 @@
-1.- Iníciase la elaboración del anteproyecto de la Norma Secundaria de Calidad Ambiental para la Protección de las Aguas del Río Elqui.
-2.- Fórmese un expediente para la tramitación del proceso de elaboración de la Norma Secundaria de Calidad Ambiental para la Protección de las Aguas del Río Elqui, el cual será administrado por la Comisión Nacional del Medio Ambiente.
-3.- Fíjase como fecha límite para la recepción de los antecedentes sobre los contaminantes contenidos en la norma de calidad señalada en el numeral anterior, el día número 70, contado desde la fecha de publicación de la presente resolución en un diario o periódico de circulación regional o nacional. Cualquier persona natural o jurídica podrá, dentro del plazo antes señalado, aportar antecedentes técnicos, científicos y sociales sobre la materia a normar.
-4.- Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación regional o nacional.
