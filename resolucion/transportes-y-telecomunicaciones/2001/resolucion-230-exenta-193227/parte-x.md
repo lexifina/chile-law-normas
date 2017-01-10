@@ -1,2 +1,0 @@
-1.- Apruébanse los planes y programas presentados por la Escuela de Conductores Profesionales denominada sociedad Instituto de Administración y Ciencias de la Informática Limitada, nombre de fantasía "IACI LTDA.", representada por José Yarko Guajardo Hidalgo, correspondientes a la obtención de licencia profesional Clases A1, A2 y A3.
-2.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará la Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
