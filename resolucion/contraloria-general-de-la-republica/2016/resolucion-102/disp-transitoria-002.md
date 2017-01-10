@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Las Contralorías Regionales Metropolitanas de Santiago gestionarán el ingreso y salida de la documentación pertinente a través de la Oficina General de Partes de la Contraloría General, hasta que no se instalen y entren en funciones sus propias Oficinas de Partes.
