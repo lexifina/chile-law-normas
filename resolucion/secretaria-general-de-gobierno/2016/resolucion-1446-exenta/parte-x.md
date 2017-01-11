@@ -1,4 +1,4 @@
-1.- Adjudícanse a los proyectos locales y regionales que se individualizan, con el detalle de las organizaciones y los recursos que a continuación se señalan, correspondientes al "Fondo de Fortalecimiento de las Organizaciones de Interés Público, año 2016":
+1.- Adjudícanse a los proyectos locales y regionales que se individualizan, con el detalle de las organizaciones y los recursos que a continuación se señalan, correspondientes al "Fondo de Fortalecimiento de las Organizaciones de Interés Público, año 2016"NOTA 1:
 REGIÓN DE LOS RÍOS
 - Proyectos locales:
 - Proyectos regionales:
