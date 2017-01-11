@@ -1,0 +1,3 @@
+La Secretaría Regional Ministerial de Vivienda y Urbanismo de Aysén informa que con fecha 4 de enero de 2017 se ha emitido resolución exenta N° 4 que indica:
+Aprueba nómina de postulantes individuales y colectivos seleccionados para el desarrollo de proyectos del Programa Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006 , Título II - Mejoramiento de la Vivienda para la realización de obras de acondicionamiento térmico enmarcado en el Plan de Descontaminación Atmosférica en la comuna de Coyhaique y fija la distribución de recursos.
+Dicha resolución y sus respectivas nóminas se encuentran disponibles en dependencias de la Secretaría Regional Ministerial de Vivienda y Urbanismo de Aysén, ubicada en calle Freire N° 3, Coyhaique.-
