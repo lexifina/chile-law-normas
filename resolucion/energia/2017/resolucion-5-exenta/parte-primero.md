@@ -1,0 +1,4 @@
+Artículo primero: Deléguese en el Jefe/a del Departamento Jurídico de la Comisión Nacional de Energía, la facultad de firmar "por orden del Secretario Ejecutivo", todos los actos administrativos que materialicen o se vinculen, directa o indirectamente, con las normas del Título IV de la ley N° 20.285, independiente de su naturaleza.
+Por excepción, se excluyen del ámbito de esta delegación, los actos administrativos vinculados a las siguientes facultades o atribuciones:
+i. La facultad de calificar si respecto a la información solicitada concurre alguna de las causales de secreto o reserva establecidas en la ley N° 20.285, comprendiendo, en este caso, la facultad para denegar total o parcialmente el acceso a la información solicitada.
+ii. La facultad de presentar descargos y observaciones en recursos de amparo que se presenten ante el Consejo para la Transparencia, conforme al artículo 25 de la ley N° 20.285.
