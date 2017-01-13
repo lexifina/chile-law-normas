@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase constancia que la vigencia de la resolución exenta Nº 4 , y de la resolución exenta Nº 57 , que la modifica, ambas de 2016, expiraron conjuntamente con la vigencia de la Ley de Presupuestos del Sector Público del año 2016.
