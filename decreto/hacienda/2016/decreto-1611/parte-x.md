@@ -1,0 +1,1 @@
+Acéptase, a contar desde el día 11 de diciembre de 2016, la renuncia presentada por don Rodrigo Vergara Montes, Cédula Nacional de Identidad Nº 7.980.977-2, al cargo de Consejero, del Consejo del Banco Central de Chile.
