@@ -1,0 +1,1 @@
+Artículo primero: Establece las siguientes normas procedimentales estrictamente necesarias para el primer proceso de planificación anual de la transmisión regulado en el nuevo Capítulo II de la Ley General de Servicios Eléctricos, correspondiente al año 2017.
