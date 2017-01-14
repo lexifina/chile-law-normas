@@ -1,0 +1,1 @@
+Artículo cuarto: Tanto la declaración de zona afectada por catástrofe como las medidas dispuestas en este acto, regirán durante el plazo de tres meses desde la fecha de la total tramitación del presente decreto, sin perjuicio de la evaluación que haga la autoridad en orden a prorrogar u reducir dicho término.
