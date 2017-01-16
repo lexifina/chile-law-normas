@@ -1,0 +1,1 @@
+Cuarto: De acuerdo a lo establecido en el artículo 21 de la ley Nº 19.657, la concesión de energía geotérmica que por este acto se otorga, entrará en vigencia en la fecha de publicación en el Diario Oficial del presente decreto.
