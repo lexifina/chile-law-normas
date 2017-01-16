@@ -1,0 +1,5 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 2 de enero de 2017 hasta el 30 de junio de 2017, en calle San Diego, entre Isabel Riquelme y Centenario, comuna de Santiago.
+2.- Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con el proyecto mencionado y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicados en dicho tramo.
+3.- Dese cumplimiento a todas las medidas de seguridad y condicionantes establecidas en el Ord. SM/AGD Nº 8515, de 2 de diciembre de 2015, el que se entiende formar parte integrante del presente instrumento.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+5.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
