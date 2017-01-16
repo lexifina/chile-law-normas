@@ -1,0 +1,2 @@
+Primero: Otórguese de conformidad a la ley Nº 19.657, la concesión de explotación de energía geotérmica denominada "Trinidad III", a la empresa Inversiones Puyehue Limitada, RUT 78.897.510-4 ubicada en la Región de Los Lagos, provincia de Osorno, comuna de Puyehue, sobre una superficie total de 40 hectáreas, cuyas coordenadas UTM de los vértices limitantes referidas al Sistema de Referencia Geocéntrico para las Américas (Sirgas), Datum WGS 84, son respectivamente, las siguientes:
+.
