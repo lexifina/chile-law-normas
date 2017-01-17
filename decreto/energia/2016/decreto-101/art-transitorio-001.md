@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- El Reglamento Especial de Calificaciones del personal de la Subsecretaría de Energía, que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicia con posterioridad a su publicación en el Diario Oficial.
