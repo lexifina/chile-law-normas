@@ -1,0 +1,12 @@
+AUTORIZA POSTERGACIÓN DE PERMISOS DE SUBDIVISIÓN, LOTEO O URBANIZACIÓN PREDIAL Y DE CONSTRUCCIONES POR PLAZO QUE INDICA
+Núm. 6.209.- Puerto Varas, 30 de diciembre de 2016.
+Vistos:
+a) Lo dispuesto en el Art. 117 de la Ley General de Urbanismo y Construcciones ; y teniendo presente las facultades que me confieren los artículos 5 letra d) y k), 6, 12 y 63 letra i) de la ley 18.695, Orgánica Constitucional de Municipalidades.
+b) El decreto Ex. Nº 381, de fecha 22/01/2015, que adjudicó la ejecución del estudio "Diagnóstico y Actualización Plan Regulador Puerto Varas" ID Nº 2852-122-LP14 a la empresa Surplan Ltda., RUT 77.150.350-0, por un monto de $74.100.000.- IVA incluido.
+c) El decreto Ex. Nº 4.020, de fecha 16/08/2016, que promulgó el acuerdo Nº 792 adoptado en el desarrollo de la centésima trigésima quinta (135º) sesión extraordinaria del Honorable Concejo Municipal, el cual acuerda aprobar dar inicio a la tramitación para la postergación de permisos de edificación, subdivisión o urbanización predial asociado al estudio de Actualización del Plan Regulador Comunal de Puerto Varas.
+Considerando:
+a) Que mediante Oficio Ord Nº 1095, de fecha 27.10.2016, que solicita informe favorable conforme al Art. Nº 117 de la Ley General de Urbanismo y Construcciones, el cual permita la postergación por 3 meses de los permisos de subdivisión, loteo o urbanización predial y de construcciones de los terrenos ubicados dentro de las zonas ahí especificadas.
+b) El Oficio Ord Nº 2254, de fecha 23.11.2016, mediante el cual el Secretario Regional Ministerial de Vivienda y Urbanismo de Los Lagos solicita mayores antecedentes respecto a los procesos y etapas en los cuales se encuentra el proceso de Actualización del PRC con sus respectivos plazos, previa emisión de informe y en cumplimiento a lo señalado en la Circular DDU Nº 175, de 2006, específicamente a su literal a) del numeral 3).
+c) El Oficio Ord Nº 1284, de fecha 15.12.2016, el cual da respuesta a Ord Nº 2254 de la Seremi de Vivienda y Urbanismo de Los Lagos, a través del cual se entregan los antecedentes solicitados respecto a los plazos y estado de avance del proceso de Actualización del Plan Regulador Comunal de Puerto Varas.
+d) Finalmente, el Oficio Ord Nº 2501, de fecha 23.12.2016, de la Secretaría Regional Ministerial de Vivienda y Urbanismo de Los Lagos, mediante el cual informa favorablemente la postergación solicitada por el plazo inicial de tres (03) meses.
+Decreto:
