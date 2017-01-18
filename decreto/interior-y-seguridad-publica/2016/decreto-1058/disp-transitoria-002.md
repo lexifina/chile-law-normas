@@ -1,0 +1,1 @@
+Artículo segundo. Carabineros de Chile tendrá un plazo máximo de 30 días a partir de la publicación en el Diario Oficial del decreto supremo que dicta el presente Reglamento, para dictar la resolución que se señala en el artículo 5° de este Reglamento, la cual podrá tener vigencia hasta el 31 de diciembre de 2017.
