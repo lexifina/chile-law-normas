@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de doña Lissy Corrales Revilla, ejercerá las funciones precedentemente señaladas doña Macarena Sánchez Fierro, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 6° EUS.
