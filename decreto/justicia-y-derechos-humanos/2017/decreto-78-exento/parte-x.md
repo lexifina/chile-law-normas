@@ -1,0 +1,6 @@
+1.- Desígnase, a contar del 1 de enero de 2017, a las personas que se indican, como subrogantes del/de la Subsecretario/a de Derechos Humanos, en el caso de la ausencia o impedimento del titular:
+1er Subrogante: Quien sirva en calidad de titular, en el cargo de Subsecretario/a de Justicia, Planta, Directivo, Grado C° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia y Derechos Humanos.
+2do Subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División de Protección, Planta, Directivo, Grado 3° de la E.U.S., de la Subsecretaría de Derechos Humanos, del Ministerio de Justicia y Derechos Humanos.
+3er Subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División de Promoción, Planta, Directivo, Grado 3° de la E.U.S., de la Subsecretaría de Derechos Humanos, Ministerio de Justicia y Derechos Humanos.
+4to Subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División de Administración y Finanzas, Planta, Directivo, Grado 3° de la E.U.S., de la Subsecretaría de Derechos Humanos, del Ministerio de Justicia y Derechos Humanos.
+Por razones impostergables de buen servicio, el orden de subrogancia que se establece en este numeral, regirá a contar del 1 de enero de 2017, sin esperar su total tramitación.
