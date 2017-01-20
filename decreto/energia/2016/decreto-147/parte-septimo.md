@@ -1,0 +1,1 @@
+Séptimo. La red de distribución estructural de diámetro 200 mm tendrá una longitud aproximada de 5.335 metros en tubería de polietileno PE 80-SDR 11. Por otra parte, la red de distribución terciaria de diámetro 50 mm, tendrá una longitud aproximada de 36.235 metros en tubería de polietileno PE 80-SDR 11.
