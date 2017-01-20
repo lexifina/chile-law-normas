@@ -1,0 +1,5 @@
+Segundo. El proyecto contempla la distribución de gas natural proveniente de dos PSR de gas natural licuado, las cuales estarán ubicadas en Camino Villarrica - Lican Ray km 0,2 S/N, Fundo Huifquenco, comuna de Villarrica, y en Lo Codiciado Parcela 38 Ruta Variante Internacional, comuna de Pucón, respectivamente.
+La ubicación de la PSR a instalar en la comuna de Villarrica se muestra en el plano 2936-PJ01-006 "Plano General de las Obras Zona de Servicio Distribución de Gas Villarrica", en Revisión 1. Los vértices que definen el área de instalación de la PSR en la comuna de Villarrica, se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 18 Sur.
+.
+La ubicación de la PSR a instalar en la comuna de Pucón se muestra en el plano 2936-PJ01-005 "Plano General de las Obras Zona de Servicio Distribución de Gas Pucón", en Revisión 1. Los vértices que definen el área de instalación de la PSR en la comuna de Pucón, se indican en la Tabla 2, en coordenadas UTM, Datum WGS84 - Huso 18 Sur.
+.
