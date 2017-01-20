@@ -1,0 +1,3 @@
+Tercero. El punto de inyección de suministro a la red de distribución se proyecta ejecutar en la comuna de Valdivia, de acuerdo con lo indicado en los planos Nº MG-V-003 "Proyecto de Distribución de Gas Natural Plano Trazado Red Comuna Valdivia", Lámina Nº 03 de 03, Revisión en D y Nº MG-V-005: "Proyecto de Distribución de Gas Natural, Layout General PSR Nº 1 Comuna Valdivia", Lámina Nº 01 de 01, en Revisión D. El lugar donde se proyecta el punto de inyección se indica en la Tabla 2, en coordenadas UTM, Datum WGS84 - Huso 18 Sur.
+Tabla 2. Cuadro de coordenadas - Punto de inyección proyectado
+.
