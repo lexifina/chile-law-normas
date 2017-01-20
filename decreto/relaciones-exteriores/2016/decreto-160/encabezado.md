@@ -1,0 +1,5 @@
+NOMBRA A DOÑA PAULINA NAZAL ARANDA EN EL CARGO DE DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RELACIONES ECONÓMICAS INTERNACIONALES
+Núm. 160.- Santiago, 24 de octubre de 2016.
+Vistos:
+El artículo 32 N° 10 de la Constitución Política de la República de Chile; el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la ley N°18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; la ley 20.882, de Presupuestos del Sector Público para el año 2016; el artículo 36 de la ley N° 19.882; los decretos con fuerza de ley. Nos 53 y 105, de 1979, y N° 280, de 1990, todos del Ministerio de Relaciones Exteriores; el decreto supremo N° 154, de 2016, del Ministerio de Relaciones Exteriores, y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
