@@ -1,0 +1,3 @@
+Segundo. El proyecto contempla la distribución de gas natural licuado (en adelante GNL) gasificado proveniente de una Planta Satélite de Regasificación (en adelante PSR) de GNL, la cual estará ubicada en el Lote E-4, Fundo El Castillo, Loteo Frolich, de la comuna de Osorno, según se muestra en los planos N° 2936-PJ01-003, "Plano General de las Obras Zona de Servicio Distribución de Gas Osorno" y N° 2936-PP01-003, Red Terciaria de la Zona de Servicio de la Comuna de Osorno, ambos en Revisión 1. Los vértices que definen el predio donde se proyecta la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 18 Sur.
+Tabla 1: Cuadro de Ubicación Predio - PSR Proyectada
+.
