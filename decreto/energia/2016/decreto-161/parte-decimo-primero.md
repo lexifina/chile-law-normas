@@ -1,0 +1,1 @@
+Décimo primero. El proyecto de distribución de gas de red en la comuna de Valdivia se emplaza en su totalidad en BNUP, por lo tanto, no se requieren servidumbres de paso en predios fiscales, municipales ni particulares.

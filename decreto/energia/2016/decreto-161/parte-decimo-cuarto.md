@@ -1,0 +1,1 @@
+Décimo cuarto. La inversión total estimada por Metrogas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de la Región de Los Ríos, asciende a un total de UF 196.887, proyectada a 20 años.
