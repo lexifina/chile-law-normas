@@ -1,0 +1,1 @@
+Séptimo. La red de distribución estructural tendrá una longitud aproximada de 4.419 metros en la comuna de Villarrica y 1.722 metros en la comuna de Pucón. Por otra parte, la red de distribución terciaria de 50 mm de diámetro, tendrá una longitud aproximada de 15.728 metros en la comuna de Villarrica y de 12.940 metros en la comuna de Pucón.

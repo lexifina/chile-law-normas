@@ -1,0 +1,1 @@
+Décimo primero. El proyecto de distribución de gas de red en las comunas de Villarrica y Pucón se emplaza en su totalidad en BNUP, por lo tanto, no se requieren servidumbres de paso en predios fiscales, municipales ni particulares.
