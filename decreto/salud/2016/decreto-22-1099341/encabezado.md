@@ -1,0 +1,10 @@
+DESIGNA EN CALIDAD DE PROVISIONAL Y TRANSITORIO A D. MARÍA PAULA VERA ZAMORA COMO DIRECTORA DEL SERVICIO DE SALUD IQUIQUE, CONFORME AL ARTÍCULO QUINCUAGÉSIMO NOVENO DE LA LEY N° 19.882
+Núm. 22.- Santiago, 5 de septiembre de 2016.
+Visto:
+Lo dispuesto en el artículo 32 N°10 y en el inciso primero del artículo 35 de la Constitución Política de la República de Chile; el DFL N°1, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado en la ley N°18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo quincuagésimo noveno de la ley N°19.882, de 2003, que regula la nueva política de personal a los funcionarios públicos que indica; el DFL N°29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N°18.834, sobre Estatuto Administrativo; el Libro I del DFL N°1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del DL N°2.763, de 1979, y de las leyes N° 18.933 y N° 18.469; el decreto N°20, del 25 de agosto de 2016, del Ministerio de Salud, que acepta la renuncia no voluntaria de D. Mirian Georgina Escobar Alaniz al cargo de Directora del Servicio de Salud Iquique, y la resolución N°1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1) Que mediante decreto N°20, citado en visto, se aceptó la renuncia no voluntaria presentada por D. Mirian Georgina Escobar Alaniz al cargo de Directora del Servicio de Salud Iquique, a partir del 1 de septiembre de 2016.
+2) Que, atendido lo antes expuesto, se encuentra vacante el cargo aludido en el considerando precedente, a partir de la fecha antes indicada.
+3) Que se encuentra aprobado el perfil del cargo de Director del Servicio de Salud Iquique por el Consejo de Alta Dirección Pública.
+4) Que D. María Paula Vera Zamora cumple los requisitos legales y el perfil exigido para el desempeño del cargo, conforme a lo dispuesto en el artículo quincuagésimo noveno de la ley N°19.882.
+Decreto:
