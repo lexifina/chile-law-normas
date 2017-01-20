@@ -1,0 +1,1 @@
+Décimo sexto. La inversión total estimada por Metrogas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de la Región de la Araucanía, asciende a un total de 204.333 UF, proyectada a 20 años.
