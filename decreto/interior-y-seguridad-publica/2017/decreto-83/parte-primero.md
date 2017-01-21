@@ -1,0 +1,1 @@
+Artículo primero: Declárense las provincias de Colchagua y Cardenal Caro, ambas de la Región de O'Higgins, así como a las comunas de Vichuquén y Cauquenes, ambas de la Región del Maule, como zonas afectadas por catástrofe derivada de la multiplicidad de incendios que se han producido en dichos territorios.
