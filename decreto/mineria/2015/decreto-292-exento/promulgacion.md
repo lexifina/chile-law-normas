@@ -1,2 +1,0 @@
-Anótese, notifíquese y publíquese.- Por orden de S.E. la Presidenta de la República, Aurora Williams Baussa, Ministra de Minería.- Javiera Blanco Suárez, Ministra de Justicia.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.
-Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted.- Ignacio Moreno Fernández, Subsecretario de Minería.
