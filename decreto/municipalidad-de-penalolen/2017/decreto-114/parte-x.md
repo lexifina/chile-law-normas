@@ -1,0 +1,4 @@
+1.- Asígnese nueva norma urbanística de acuerdo a la Zona SM-1 del Plan Regulador Comunal vigente y según lo dispuesto en el DS N°857 del 3 de agosto del año 2000 del Ministerio de Bienes Nacionales, a la propiedad ubicada en Av. San Luis de Macul N°4751 correspondiente al Lote A resultante de la Fusión resolución N° 1.477 de fecha 13-03-2016, según lo que a continuación se señala:
+.
+2.- Publíquese el presente decreto alcaldicio en el Diario Oficial.
+3.- Archívense copias del decreto alcaldicio y publicación en Diario Oficial, en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo y en la Dirección de Obras de la Ilustre Municipalidad de Peñalolén.
