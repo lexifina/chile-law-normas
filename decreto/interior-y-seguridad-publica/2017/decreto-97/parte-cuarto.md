@@ -1,0 +1,1 @@
+Artículo cuarto: Dese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al estado de excepción constitucional de catástrofe, por calamidad pública en la comuna de Bulnes, Región del Biobío, declarado mediante decreto supremo Nº 88, de 2016, del Ministerio del Interior y Seguridad Pública.
