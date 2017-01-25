@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de la Defensa Nacional en la Región del Maule, al General de Brigada del Ejército, señor Javier Eduardo Iturriaga del Campo, cédula nacional de identidad número 9.362.159-K, en los mismos términos señalados en los artículos segundo y tercero del decreto Nº 84, de 20 de enero de 2017.
