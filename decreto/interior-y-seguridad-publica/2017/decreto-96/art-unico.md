@@ -1,0 +1,1 @@
+Artículo único: Amplíese a todas las comunas de la Región del Maule la declaración de zona afectada por catástrofe por incendios, en los mismos términos establecidos en el decreto Nº 83, de fecha 20 de enero de 2017, del Ministerio del Interior y Seguridad Pública.
