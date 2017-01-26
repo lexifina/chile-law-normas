@@ -1,0 +1,1 @@
+Segundo: Déjese establecido que esta subrogación regirá para todas las regiones del país, exceptuándose la Metropolitana, cuyo orden de subrogación se encuentra establecido en el decreto exento Nº 39, de 16 de mayo de 2013, del Ministerio del Trabajo y Previsión Social.
