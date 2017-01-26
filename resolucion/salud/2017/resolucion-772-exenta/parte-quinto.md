@@ -1,0 +1,5 @@
+Quinto: Téngase presente que el cumplimiento de la presente resolución será realizado con la colaboración de los demás Servicios Públicos con competencia en el monitoreo y reporte de la presencia de Hidrozoo Physalia physalis (Carabela o Fragata Portuguesa):
+a) Capitanía de Puerto Carahue, reforzando las actividades de vigilancia, tanto por vía marítima como terrestre, acciones de información a la población sobre los riesgos de contacto con la especie, protección y comunicación diaria frente a hallazgos.
+b) Servicio Nacional de Pesca, alertando al sector productivo sobre los riesgos asociados a la especie, medidas de prevención y protección.
+c) Municipalidad de Puerto Saavedra, recolectando y eliminando de manera inmediata en el sitio de disposición final autorizado, los ejemplares detectados, adoptando todas las medidas de prevención respecto de quienes desarrollen dichas acciones.
+d) Servicio de Salud Araucanía Sur, para la difusión en los establecimientos públicos y privados de salud, del protocolo de Atención Clínica a los casos de exposición con el Hidrozoo Physalia physalis (Carabela o Fragata Portuguesa).
