@@ -1,0 +1,1 @@
+Tercero: Derógase el decreto exento Nº 306, de 30 de diciembre de 2010, del Ministerio del Trabajo y Previsión Social , que deroga decreto Nº 288 exento, de 2007, y dispone nuevo orden de subrogancia de los Secretarios Regionales Ministeriales del Trabajo y Previsión Social.
