@@ -1,0 +1,1 @@
+Artículo tercero: Establézcase que la emergencia de plaga que se decreta por la presente resolución podrá prorrogarse por una sola vez y por el período máximo de 30 días corridos, mediante resolución fundada y previo informe del Comité Consultivo a que hace referencia el Título VI del DS Nº 345, citado en vistos.
