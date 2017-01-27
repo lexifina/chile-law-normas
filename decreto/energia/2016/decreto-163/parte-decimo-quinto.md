@@ -1,0 +1,1 @@
+Décimo quinto. La inversión total estimada por Metrogas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en la zona solicitada de la Región de Los Lagos, asciende a un total de 560.355 UF, proyectada a un horizonte de 20 años.
