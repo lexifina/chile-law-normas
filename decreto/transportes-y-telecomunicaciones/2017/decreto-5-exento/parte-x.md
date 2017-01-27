@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento N° 878 , de 2015, que modificó la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Stel Chile S.A., RUT Nº 96.966.130-6, con domicilio en Agustinas Nº 1490, piso 10, comuna de Santiago, Región Metropolitana.
