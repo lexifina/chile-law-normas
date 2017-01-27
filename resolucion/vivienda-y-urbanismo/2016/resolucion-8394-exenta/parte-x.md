@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 6.086 (V. y U.), de fecha 20 de septiembre de 2016 , en el siguiente sentido:
+1. Modifícase la resolución exenta N° 6.086 (V. y U.), de fecha 20 de septiembre de 2016, en el siguiente sentido:
 a. Reemplázase la tabla inserta en el resuelvo 2., por la siguiente:
 b. Sustitúyese en su resuelvo 9., la expresión "Hogares." por "Hogares, o en su defecto, en caso que no se cuente con dicha información, se utilizará la información contenida en la Ficha de Protección Social al 31 de diciembre de 2015, cuando corresponda.".
 2. Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, incluyendo los servicios de asistencia técnica y fiscalización técnica de obras, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en las Regiones de Valparaíso y Metropolitana de Santiago, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 30 de noviembre de 2016, del llamado efectuado por resolución exenta N° 6.086 (V. y U.), de 2016:
