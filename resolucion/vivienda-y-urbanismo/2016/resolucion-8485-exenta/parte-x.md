@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 4.424 (V. y U.), de fecha 18 de julio de 2016 , en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 4.424 (V. y U.), de fecha 18 de julio de 2016, en el siguiente sentido:
 a. Reemplázase el resuelvo 8, por la siguiente:
 "8. Las personas participantes de este llamado, pertenecientes al Registro de Familias del Programa de Campamentos están autorizadas a postular con un ahorro mínimo de 7 Unidades de Fomento, pudiendo enterar las 3 Unidades de Fomento que restan para completar el monto establecido en el artículo 37 del DS Nº 49 (V. y U.), de 2011, y sus modificaciones y el subsidio adicional, en caso que corresponda, según lo establecido en la letra c) del decreto antes citado, con anterioridad a la firma del acta de entrega del terreno."
 2. Establécese que la resolución exenta Nº 4.424 (V. y U.), de fecha 18 de julio de 2016, y sus modificaciones se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
