@@ -1,0 +1,1 @@
+Décimo primero. El proyecto de distribución de gas de red en las comunas de Puerto Montt y Puerto Varas se emplaza en su totalidad en Bienes Nacionales de Uso Público, por lo tanto, no se requieren servidumbres de paso en predios fiscales, municipales ni particulares.
