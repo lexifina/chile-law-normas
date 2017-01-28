@@ -1,6 +1,6 @@
 # Resolución 6582 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1095557&idVersion=2016-12-21>
-- Date: 2016-12-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de diciembre de 2016 (2016-12-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1095557&idVersion=2017-01-28>
+- Date: 2017-01-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de enero de 2017 (2017-01-28))
 - Text layer: html
 - Units: full text (no article headings found)
