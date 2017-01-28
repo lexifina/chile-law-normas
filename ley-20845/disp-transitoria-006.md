@@ -7,3 +7,4 @@ Para efectos de lo dispuesto en el inciso segundo, no se aplicará la prohibici�
 El pago de lo dispuesto en este artículo se considerará una operación que cumple con los fines educacionales, de conformidad a lo dispuesto en el artículo 3º del decreto con fuerza de ley Nº2, de 1998, del Ministerio de Educación.
 El sostenedor deberá remitir copia del o los contratos que corresponda por la aplicación del presente artículo a la Superintendencia de Educación.
 El Ministerio de Educación, mediante un reglamento que deberá ser firmado por el Ministro de Hacienda, regulará las materias señaladas en este artículo.
+Con todo, aquellos sostenedores que se acojan a lo dispuesto en el inciso cuarto del artículo cuarto transitorio, podrán celebrar el contrato señalado en el inciso primero durante la extensión de plazo indicada en dicho artículo.
