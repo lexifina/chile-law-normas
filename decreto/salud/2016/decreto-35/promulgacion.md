@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Alejandro Micco Aguayo, Ministro de Hacienda Subrogrante.
+Transcribo para su conocimiento decreto Af. Nº 35, de 26-12-2016.- Saluda atentamente a Ud., Tito Pizarro Quevedo, Subsecretario de Salud Pública (S).
