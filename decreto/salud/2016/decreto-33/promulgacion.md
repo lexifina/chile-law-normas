@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud. Transcribo para su conocimiento decreto Af. Nº 33, de 23-12-2016.- Saluda atentamente a Ud., Tito Pizarro Quevedo, Subsecretario de Salud Pública (S)
