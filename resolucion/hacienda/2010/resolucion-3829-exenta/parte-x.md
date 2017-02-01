@@ -17,6 +17,7 @@ II. Deléganse las facultades que a continuación se indican en las autoridades 
 3.5 Designar al reemplazante ocasional de un Agente de Aduana, de conformidad con el artículo 204 de la Ordenanza de Aduanas.
 3.6 Autorizar la entrada en funciones del reemplazante ocasional de un Agente de Aduana cuando deban ausentarse por más de 30 días.
 3.7 Autorizar a los Agentes de Aduana para que se desempeñen como agentes de naves, de conformidad con el artículo 207 de la Ordenanza de Aduanas.
+3.8 suscribir resoluciones de reconocimiento para actuar como agentes de carga, transitarios, agentes de nave, aeronave o líneas aéreas, agentes de estiba o desestiba y proveedores de nave, modificar este tipo de resoluciones y resolver solicitudes de cancelación voluntaria de la inscripción, en el registro.
 4. Deléganse en el Jefe del Departamento de Secretaría General las siguientes facultades:
 4.1 Firmar, por orden del Director Nacional, los requerimientos para que se subsanen las faltas de las solicitudes de acceso a la información que no reúnan los requisitos legales, en conformidad a lo dispuesto en el artículo 12 de la ley de transparencia de la función pública y de acceso a la información de la Administración del Estado.
 4.2 Firmar, por orden del Director Nacional, las comunicaciones que deriven las solicitudes de acceso a la información al órgano competente para ocuparse de la solicitud, en conformidad a lo establecido en el artículo 13 de la ley de transparencia de la función pública y de acceso a la información de la Administración del Estado.
