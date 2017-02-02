@@ -1,0 +1,1 @@
+Artículo primero transitorio: El reglamento aprobado en el artículo primero del presente decreto supremo, entrará en vigencia a los 180 días corridos contados desde su publicación en el Diario Oficial.
