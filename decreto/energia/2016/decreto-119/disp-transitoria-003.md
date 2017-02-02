@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Las obligaciones contenidas en el artículo 43 del reglamento aprobado en el artículo primero del presente decreto supremo, serán exigibles sesenta días corridos después de autorizado el primer organismo de certificación a que dicha disposición se refiere, debiendo publicarse el respectivo acto administrativo en el Diario Oficial.
