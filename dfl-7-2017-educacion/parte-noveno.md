@@ -1,0 +1,1 @@
+Artículo noveno.- Las unidades académicas existentes a la fecha de entrada en vigencia del presente decreto con fuerza de ley mantendrán su composición, jerarquía, dependencia, funciones, y características y se ajustarán a las nuevas disposiciones aprobadas de acuerdo a lo dispuesto en el inciso final del artículo 32.
