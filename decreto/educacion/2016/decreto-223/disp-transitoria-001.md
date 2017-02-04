@@ -1,0 +1,2 @@
+Artículo único transitorio.- Las solicitudes de declaratoria de zonas típicas o pintorescas, que se encuentren en tramitación ante el Consejo de Monumentos Nacionales con anterioridad a la fecha de publicación del presente reglamento, adecuarán su procedimiento a las disposiciones del presente decreto.
+Las zonas típicas ya declaradas con anterioridad a la publicación del presente decreto, deberán tener aprobados sus lineamientos de intervención dentro del plazo de dos años, contado desde la publicación del presente decreto.
