@@ -1,0 +1,9 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO/A REGIONAL MINISTERIAL DE JUSTICIA Y DERECHOS HUMANOS DE LA REGIÓN DE ANTOFAGASTA Y DEJA SIN EFECTO DECRETO EXENTO QUE INDICA
+Santiago, 31 de enero de 2017.- Hoy se decretó lo que sigue:
+Núm. 374 exento.
+Vistos:
+En lo dispuesto en el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; en el decreto exento N° 2.379, de 24 de octubre de 2014, del Ministerio de Justicia y Derechos Humanos; y en el oficio ordinario N° 48, de 12 de enero de 2017, del Intendente Regional de la Región de Antofagasta.
+Considerando:
+1.- Que mediante el citado decreto exento N° 2.379, de 24 de octubre de 2014, de esta Cartera de Estado, se designó el correspondiente orden de subrogancia para el cargo del Secretario/a Regional Ministerial de Justicia de la Región de Antofagasta.
+2.- Que por medio del oficio ordinario N° 48, de 12 de enero de 2017, del Intendente Regional de la Región de Antofagasta, se propuso un nuevo orden de subrogancia para el cargo Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Antofagasta, por lo cual resulta necesario dejar sin efecto el decreto exento N° 2.379, de 24 de octubre de 2014, del Ministerio de Justicia.
+Decreto:
