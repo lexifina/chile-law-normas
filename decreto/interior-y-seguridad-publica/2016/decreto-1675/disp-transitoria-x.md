@@ -1,0 +1,1 @@
+Artículo transitorio.- La Subsecretaría de Desarrollo Regional y Administrativo, procederá a publicar en el mes de junio del año 2017, los primeros cálculos y los valores de intervalos a que se refiere el artículo 5° precedente, indicando la categoría en que ha sido clasificado cada municipio, para los efectos de lo dispuesto en el artículo noveno transitorio de la ley N° 20.922.
