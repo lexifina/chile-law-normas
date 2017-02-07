@@ -53,16 +53,15 @@ c) Poseer una política de provisiones que sea consistente con los niveles de ri
 d) Tener implementadas políticas y procesos de prevención del lavado de activos, del financiamiento del terrorismo y del cohecho.
 e) Poseer planes de negocio de mediano plazo acordes con el desarrollo y expansión del negocio de crédito productivo o comercial orientado a micro, pequeñas y medianas empresas, según corresponda, aprobados formalmente por las instancias que correspondan dentro de cada IFNB.
 f) El Intermediario no debe encontrarse constituido en mora en sus obligaciones de pago, con CORFO.
-g) No haber tenido deudas con mora superior a 30 días en los últimos 12 meses.
-h) En caso de tener pérdida patrimonial, esta debe ser menor al 15% en el último año (ejercicio enero-diciembre). Además en caso que exista una pérdida, CORFO revisará que el resultado final negativo, no corresponda a un efecto de deterioro permanente del negocio del Intermediario.
-i) Tener una tasa de morosidad mayor a 90 días más castigos1, inferior al 10% del stock de colocaciones en el último año (ejercicio enero-diciembre).
+g) No haber tenido deudas con mora superior a 30 días en los últimos 12 meses. h) En caso de tener pérdida patrimonial, esta debe ser menor al 15% en el último año (ejercicio enero-diciembre). Además en caso que exista una pérdida, CORFO revisará que el resultado final negativo, no corresponda a un efecto de deterioro permanente del negocio del Intermediario.
+i) Tener una tasa de morosidad mayor a 90 días más castigos netos (1), inferior al 15% del stock de colocaciones en el último año (ejercicio enero-diciembre).
 En el caso que el Comité Ejecutivo de Créditos de la Corporación, en adelante también "CEC", haya autorizado un financiamiento al IFNB, éste deberá acompañar los poderes de sus representantes debidamente autorizados para actuar frente a CORFO. No será necesario cumplir con esta exigencia si ella ha sido cumplida en otros programas de coberturas o subsidios contingentes, instrumentos o líneas de refinanciamiento o intermediación financiera de CORFO y las representaciones señaladas resultan suficientes y se mantienen vigentes, lo que deberá ser previamente acreditado por el IFNB.
 Sin perjuicio de la naturaleza de las operaciones objeto de este Programa, se entenderá que los Intermediarios deberán encontrarse habilitados para efectuar las respectivas operaciones de conformidad a la legislación nacional vigente.
 6.2.2 Requisitos Modalidad especial Agropecuaria. Los Intermediarios que operen en esta modalidad, deberán cumplir con los siguientes requisitos:
 a) Tener más de 100 clientes y/o socios. b) Entregar a sus clientes capacitaciones y/o asesoría técnica agronómica, en ámbitos tales como innovación y desarrollo de productos, programas fítosanitarios, entre otras.
 c) Tener activos superiores a $1.000.000.000 (mil millones de pesos) y de hasta $100.000.000.000 (cien mil millones de pesos), al momento de la postulación al Programa.
 -----------------------------------------
-1 La tasa de mora se calcula considerando la aceleración de todo el saldo del crédito a la cuota en mora más antigua. Forma de Cálculo: (Mora mayor a 90 días + Castigos) / Total Colocaciones Brutas.
+(1) La tasa de mora se calcula considerando la aceleración de todo el saldo del crédito a la cuota en mora más antigua. Forma de Cálculo: (Mora mayor a 90 días + Castigos) / Total Colocaciones Brutas.
 6.2.3 Requisitos Modalidad especial Indígena.
 Los intermediarios que operen en esta modalidad, deberán cumplir con los siguientes requisitos:
 a) Tener más de 100 clientes y/o socios.
