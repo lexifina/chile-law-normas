@@ -1,0 +1,1 @@
+Artículo segundo: Se deja expresa constancia de que el decreto exento Nº 633, de fecha 19 de agosto de 2016, del Ministerio de Economía, Fomento y Turismo, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente rectificado.
