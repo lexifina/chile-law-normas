@@ -1,0 +1,3 @@
+Por resolución exenta N° 382, de 31 de enero de 2017, de esta Subsecretaría, otórgase a Pesca Fina SpA un permiso extraordinario de pesca para la unidad de pesquería del recurso hidrobiológico Langostino colorado, fijada en el inciso 3° del artículo 4° transitorio del DS N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Este permiso extraordinario tendrá vigencia para la temporada de pesca de la especie Langostino colorado que se fije en el año 2017 y faculta a su titular para pescar anualmente el 0,5% fijo de la cuota global anual de captura que se establezca.
+Déjase sin efecto resolución exenta N° 1.268, de 2011 , de esta Subsecretaría de Pesca y Acuicultura.
