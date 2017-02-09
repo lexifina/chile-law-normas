@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 31 de enero de 2017.- MICHELLE BACHELET JERIA, Presidenta de la República.- Andrés Rebolledo Smitmans, Ministro de Energía.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Paula Narváez Ojeda, Ministra Secretaria General de la Presidencia (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Loreto Cortés Alvear, Jefa División Jurídica (S), Subsecretaría de Energía.
