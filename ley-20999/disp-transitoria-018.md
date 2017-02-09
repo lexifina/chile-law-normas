@@ -1,0 +1,1 @@
+Artículo decimoctavo .- Lo dispuesto en el nuevo artículo decimosexto del decreto con fuerza de ley N° 1, de 1978, del Ministerio de Minería, no se aplicará a los contratos de exportación de gas natural suscritos con anterioridad a la entrada en vigencia de la presente ley.".
