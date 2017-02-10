@@ -50,14 +50,14 @@ La ponderación que se otorgará a cada criterio en la nota final de la evaluaci
 3.2 Línea de Recuperación de Inversiones
 3.2.1 Cofinanciamiento
 Este subsidio tiene por objeto específico apoyar la reactivación de la actividad económica de empresas que hayan resultado dañadas o destruidas por desastres o emergencias naturales, mediante un cofinanciamiento para la adquisición de activo fijo, rehabilitación de infraestructura productiva y/o capital de trabajo.
-El subsidio consistirá en un cofinanciamiento de hasta $20.000.000.- (veinte millones de pesos) por proyecto de inversión.
-El cofinanciamiento no podrá exceder el 40% del monto total de cada proyecto de inversión.
+El subsidio consistirá en un cofinanciamiento de hasta $40.000.000.- (cuarenta millones de pesos) por proyecto de inversión.
+El cofinanciamiento no podrá exceder el 50% del monto total de cada proyecto de inversión.
 Para la determinación final de los montos de subsidio a otorgar, se considerará un tope de hasta un 40% del total de la inversión, por concepto de capital de trabajo. De excederse este porcentaje, CORFO lo reducirá al máximo del 40% señalado y reducirá proporcionalmente el monto total de la inversión prevista para fines del cofinanciamiento.
 CORFO, durante la evaluación del proyecto, podrá ajustar el monto total antes referido, si considera que éste contiene gastos e inversiones que no son pertinentes para el proyecto.
 3.2.2 Criterios de Elegibilidad
 Se verificará que el proyecto cumpla con los requisitos reglamentarios respecto de los objetivos, del beneficiario y costos de administración si corresponde, además de los siguientes aspectos:
 a) Nivel de ventas
-Empresas cuyas ventas netas anuales sean superiores a UF 10.000.- (diez mil Unidades de Fomento) y no excedan de UF 40.000.- (cuarenta mil Unidades de Fomento).
+Empresas cuyas ventas netas anuales sean superiores a UF 10.000.- (diez mil unidades de fomento) y no excedan de UF 100.000.- (cien mil unidades de fomento).
 b) Tipo de proyectos
 Serán considerados elegibles los proyectos que correspondan a inversiones productivas y de servicios.
 Para los efectos de este instrumento se excluyen de esta línea sólo las inversiones de recuperación o rehabilitación de infraestructura no destinada a una actividad productiva o de servicios en funcionamiento a la fecha del siniestro, emergencia o catástrofe.
