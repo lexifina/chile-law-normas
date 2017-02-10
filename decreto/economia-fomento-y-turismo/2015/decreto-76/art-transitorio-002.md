@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Las resoluciones del Servicio Nacional de Pesca y Acuicultura contempladas en el artículo 10 del presente Reglamento deberán dictarse dentro del plazo de seis meses contados desde la fecha de publicación del presente decreto en el Diario Oficial.
