@@ -1,0 +1,2 @@
+I. Aclárase la resolución exenta N° 8.561 , citada en visto, en los siguientes términos:
+"Artículo primero Numeral I: la referida resolución será aplicable, cuando las mortalidades que se generen en el centro de cultivo alcancen o superen las 15 (quince) toneladas, ya sea causadas por un evento aislado o por la suma de varios eventos de mortalidades, en cualquier momento, dentro de un periodo de 7 días corridos.
