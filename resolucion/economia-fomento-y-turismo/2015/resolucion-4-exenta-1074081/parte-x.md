@@ -350,7 +350,6 @@ Comuna Ancud:
 . Piñihuil
 . Pudeto
 . Pulelo
-. Pullinque
 . Punta Chilén
 . Quetalmahue
 . Quilo
