@@ -1,0 +1,2 @@
+Primero: Modifícase la resolución exenta Nº 4 de fecha 7 de enero del año 2015, del Servicio Nacional de Pesca y Acuicultura, que autoriza puntos o puertos de desembarque de recursos hidrobiológicos, publicada en el Diario Oficial con fecha 21 de enero del mismo año, de la manera que a continuación se indica.
+En el resuelvo 1, Región de Los Lagos, en la comuna de Ancud, elimínase el punto de desembarque "Pullinque";
