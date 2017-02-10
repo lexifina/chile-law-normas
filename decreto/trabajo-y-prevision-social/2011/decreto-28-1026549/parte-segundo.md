@@ -1,26 +1,26 @@
 Artículo segundo: Requisitos de los(as) beneficiarios(as):
 La asignación de los recursos del Programa se orientará a fomentar la contratación de las siguientes personas:
 a) Hombres y mujeres, cesantes crónicos o
-desempleados que buscan trabajo por primera vez,
-de entre 25 y 65 años de edad y que pertenezcan
-al 60% de la población más vulnerable de acuerdo
-al instrumento de medición Ficha de Protección
-Social (FPS) u otro que lo reemplace.
-Se entenderá por cesantes crónicos a aquellas
-personas que cumplan copulativamente los
-siguientes requisitos:
-1. Que acrediten su situación de desempleados,
-por un mínimo de 12 (doce) meses de
-cesantía continuos, mediante la
-certificación de los últimos 12 (doce)
-meses de cotizaciones previsionales, por la
-entidad previsional que corresponda, o por
-la Administradora de Fondos de Cesantía
-(AFC), y
-2. Que se encuentren inscritos en alguna
-Oficina Municipal de Información Laboral
-(OMIL) o en la Bolsa Nacional de Empleo que
-establece la ley Nº 19.728.
+desempleados que buscan trabajo por
+primera vez, de entre 25 y 65 años de
+edad y que pertenezcan al 60% de la
+población más vulnerable de acuerdo al
+instrumento de calificación socioeconómica
+vigente.
+Se entenderá por cesantes crónicos a
+aquellas personas que cumplan
+copulativamente los siguientes requisitos:
+1. Que acrediten su situación de
+desempleados, por un mínimo de 12
+(doce) meses de cesantía continuos,
+mediante la certificación de los
+últimos 12 (doce) meses de cotizaciones
+previsionales, por la entidad previsional
+que corresponda, o por la Administradora
+de Fondos de Cesantía (AFC), y
+2. Que se encuentren inscritos en la Bolsa
+Nacional de Empleo que establece la
+ley Nº 19.728.
 Se entenderá que buscan trabajo por primera vez, aquellas personas que no se encuentran afiliadas a ninguna Administradora de Fondos de Pensiones o régimen antiguo, o que estando afiliadas, no registran cotizaciones.
 b) Hombres y mujeres, de entre 25 y 65 años de
 edad, que se encuentren desempleados a
@@ -62,3 +62,22 @@ mínima sea un mes, y
 4. Que el contrato de trabajo contemple una
 remuneración mensual de hasta el equivalente
 a 1,5 Ingreso Mínimo Mensual.
+d) Hombres y mujeres mayores de 18 años de edad que
+se encuentren desempleadas(os), o en riesgo de
+perder su fuente laboral, a consecuencia de
+alguna catástrofe que afecte a la zona
+determinada del país en que habitan.
+La situación de desempleo se acreditará
+mediante el respectivo finiquito o un certificado
+emitido por la Inspección del Trabajo
+respectiva. La determinación del riesgo de
+perder la fuente laboral será realizada por
+el Secretario Regional Ministerial del Trabajo
+y Previsión Social respectivo mediante informe
+fundado, en base al análisis de la destrucción
+o inutilización de infraestructura y/o capital
+de trabajo de la entidad empleadora
+respectiva. Copia de dicho informe deberá ser
+remitida al Subsecretario del Trabajo dentro
+de los dos días hábiles siguientes a su emisión.
+Todas las personas desempleadas que accedan al Programa deberán encontrarse inscritas en la Bolsa Nacional de Empleo, BNE.
