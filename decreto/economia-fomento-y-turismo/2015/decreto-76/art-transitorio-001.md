@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Las obligaciones contenidas en el presente Reglamento serán exigibles para los armadores de las embarcaciones artesanales de una eslora igual o superior a 15 metros, en el plazo de tres años contado desde la publicación en el Diario Oficial del presente decreto, de conformidad con lo dispuesto en el artículo 6° letra b) de la Ley N° 20.657.
