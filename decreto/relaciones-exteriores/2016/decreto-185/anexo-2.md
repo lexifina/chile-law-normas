@@ -1,0 +1,3 @@
+PROTOCOLO DEL CONVENIO ENTRE LA REPÚBLICA DE CHILE Y LA REPÚBLICA ORIENTAL DEL URUGUAY PARA EL INTERCAMBIO DE INFORMACIÓN EN MATERIA TRIBUTARIA
+Al momento de la firma del Convenio entre la República de Chile y la República Oriental del Uruguay para el Intercambio de información en Materia Tributaria, los signatarios han convenido lo siguiente, que forma parte integrante del presente Convenio:
+La disposición contenida en el párrafo 3 del Artículo 13, sobre Entrada en vigor, coincide con el entendimiento con carácter general sobre el texto de dicho Artículo por parte de la República Oriental del Uruguay, en el sentido de que las Partes Contratantes no estarán obligadas a intercambiar información cuya fecha sea anterior a la fecha en que el Convenio entre en vigor.
