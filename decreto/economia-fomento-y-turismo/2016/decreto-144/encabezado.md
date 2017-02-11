@@ -1,0 +1,20 @@
+FIJA FÓRMULAS TARIFARIAS DE LOS SERVICIOS DE PRODUCCIÓN Y DISTRIBUCIÓN DE AGUA POTABLE Y RECOLECCIÓN Y DISPOSICIÓN DE AGUAS SERVIDAS PARA LA EMPRESA DE SERVICIOS SANITARIOS DEL BÍO BÍO S.A. (ESSBIO S.A.)
+Núm. 144.- Santiago, 25 de agosto de 2016.
+Vistos:
+1.- El DFL N° 70 de 1988, del Ministerio de Obras Públicas, Ley de Tarifas de Servicios Sanitarios, en adelante e indistintamente, "DFL MOP Nº 70/88";
+2.- La Ley N°18.902, Orgánica de la Superintendencia de Servicios Sanitarios (en adelante e indistintamente, la ''Superintendencia" o "SISS");
+3.- El decreto supremo N° 453 del 12 de diciembre de 1989, del Ministerio de Economía, Fomento y Reconstrucción, que contiene el Reglamento de la Ley de Tarifas de Servicios Sanitarios, en adelante e indistintamente, el "Reglamento";
+4.- El artículo 100° del decreto supremo N° 1.199 de 2004, del Ministerio de Obras Públicas, en adelante e indistintamente. "DS MOP Nº 1.199/04";
+5.- El decreto supremo N° 20, de fecha 2 de febrero de 2012, publicado en el Diario Oficial el 9 de marzo de 2012, del Ministerio de Economía, Fomento y Turismo, que fija fórmulas tarifarias de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Servicios Sanitarios del Bío Bío S.A. (ESSBIO S.A.); y el decreto supremo N° 86 de fecha 8 de febrero de 2001, publicado en el Diario Oficial el 19 de marzo 2001, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba fórmulas tarifarias de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la localidad de Lomas Coloradas de la comuna de San Pedro de la Paz, VIII Región, Empresa de Servicios Sanitarios del Bío Bío S.A.;
+6.- El Ord. SISS N° 6.267 de fecha 19 de diciembre de 2014 que suspende la tramitación del proceso de determinación de tarifas de ESSBIO S.A. - Lomas Coloradas, Periodo 2015-2020, y la renuncia manifestada por ESSBIO S.A. en carta N° 86 de fecha 7 de noviembre de 2014;
+7.- Discrepancias de la empresa ESSBIO S.A. de fecha 15 de abril de 2016; Acta de Acuerdo entre esta empresa y la Superintendencia de Servicios Sanitarios, de fecha 29 de abril de 2016, aprobada mediante resolución exenta SISS N° 2.409 de fecha 5 de julio de 2016;
+8.- El estudio tarifario realizado por la Superintendencia de Servicios Sanitarios, sus fundamentos, antecedentes de cálculo y resultados;
+9. Estos antecedentes.
+Considerando:
+1.- Que, en conformidad con el artículo 2° de la Ley de Tarifas de Servicios Sanitarios, la fijación de las fórmulas tarifarias de los servicios públicos sanitarios se realiza mediante decreto expedido por el Ministerio de Economía, Fomento y Turismo;
+2.- Que, el procedimiento administrativo realizado para la fijación de las tarifas de los servicios públicos sanitarios de la empresa ESSBIO S.A., correspondientes al quinquenio 2016-2021, cumple con las etapas en la forma y plazos dispuestas por la mencionada Ley de Tarifas;
+3.- Que, dicho procedimiento administrativo incluyó el sector de Lomas Coloradas de la comuna de San Pedro de la Paz, en cumplimiento de lo resuelto mediante Ord. SISS N° 6.267/14. Asimismo, cabe dejar constancia que esta decisión no genera perjuicio a la prestadora ni a sus clientes, pues ESSBIO S.A. renunció a cobrar a los clientes de dicha localidad cualquier saldo en su favor que resultase de la reliquidación prevista en los incisos segundo y tercero del artículo 12° de la Ley de Tarifas.
+4.- Que, dentro del mismo procedimiento, la empresa ESSBIO S.A. hizo valer, en tiempo y forma, discrepancias a determinados parámetros del estudio tarifario de la Superintendencia de Servicios Sanitarios, resueltas mediante acuerdo directo con dicha Superintendencia y el prestador, formalizado mediante Acta de Acuerdo de fecha 29 de abril de 2016; las que fueron
+5.- Que el Acta de Acuerdo directo se aprobó mediante resolución exenta de la Superintendencia de Servicios Sanitarios N° 2.409 del 5 de julio de 2016;
+6.- Que la determinación de tarifas ha cumplido además con las Bases, normas y actos de procedimiento establecidos en el DFL MOP N° 70/88 y su Reglamento.
+Decreto:
