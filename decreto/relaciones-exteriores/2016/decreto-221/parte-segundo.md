@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que el gasto que irrogue el presente Acuerdo será de cargo del Ministerio de Salud, el cual dictará el acto administrativo respectivo, de conformidad a lo dispuesto en el inciso primero del Artículo 56 de la Ley 10.336.
