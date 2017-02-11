@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia relativo a un Programa de Vacaciones y Trabajo, suscrito en Estocolmo, el 10 de mayo de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
