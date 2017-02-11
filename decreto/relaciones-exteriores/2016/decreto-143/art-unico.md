@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Checa relativo a un Programa de Vacaciones y Trabajo, suscrito en Praga, el 7 de octubre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
