@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre la República de Chile y la República Oriental del Uruguay para el Intercambio de Información en Materia Tributaria y su Protocolo, suscrito en Montevideo, República Oriental del Uruguay, el 12 de septiembre de 2014; cúmplanse y publíquese copia autorizadas de sus textos en el Diario Oficial.
