@@ -1,0 +1,1 @@
+Por resolución exenta N° 27, de 12 de enero de 2017, del Director Nacional que aprueba para el Instituto de Previsión Social, nuevo Procedimiento de Solicitudes de Pago con Subrogación para efectos de la ley N° 19.234, que tiene por objetivo establecer las normas para la revisión, acogimiento o rechazo, de las solicitudes presentadas por exonerados políticos.
