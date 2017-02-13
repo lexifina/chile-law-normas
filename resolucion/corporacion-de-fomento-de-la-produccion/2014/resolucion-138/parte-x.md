@@ -11,7 +11,7 @@ La Corporación ofrece financiamiento de largo plazo a los Fondos dispuestos a i
 1.2. Definiciones.
 Para los efectos del siguiente Programa, se entenderá por:
 a) Comité de Capital de Riesgo: En adelante indistintamente "CCR". Comité de CORFO creado en virtud del Artículo 7º del DFL 211, de 1960, de la Corporación, que tiene a su cargo el desarrollo de los Programas de Capital de Riesgo de la Corporación de Fomento de la Producción.
-b) Patrimonio de una empresa: Se entenderá como patrimonio de la empresa lo consignado en la cuenta respectiva del balance de la empresa receptora, el que deberá acreditarse mediante un certificado de Auditores Externos consignando el cumplimiento de dicha condición, cuando el Balance no se encuentre auditado. Para empresas de menos de un año de antig&amp;uuml;edad se tendrá como su patrimonio el capital estatutario, sin considerar el aumento estatutario de capital necesario para la materialización de la inversión del Fondo.
+b) Patrimonio de una empresa: Se entenderá como patrimonio de la empresa lo consignado en la cuenta respectiva del balance de la empresa receptora, el que deberá acreditarse mediante un certificado de Auditores Externos consignando el cumplimiento de dicha condición, cuando el Balance no se encuentre auditado. Para empresas de menos de un año de antigüedad se tendrá como su patrimonio el capital estatutario, sin considerar el aumento estatutario de capital necesario para la materialización de la inversión del Fondo.
 c) Tasa de interés BCU 10 años: Tasa informada cada día hábil bancario por la Asociación de Bancos e Instituciones Financieras de Chile A.G., conforme al Reglamento de las Tasas Bancarias Nominales, CERO, BCP y BCU, cuyo Texto refundido fue acordado en sesión de Directorio de la Asociación de Bancos e Instituciones Financieras de Chile A.G, el día 23 de junio del año 2005, y que pretende reflejar el promedio de las tasas de interés de compra y venta de este tipo de papeles en el mercado secundario.
 d) Inversionistas institucionales: Aquéllos definidos como tales en el Artículo 4º bis de la ley Nº 18.045 de Mercado de Valores.
 e) Etapas Tempranas Tecnológicas: Corresponde a un emprendimiento nacional que utiliza conocimientos dentro de su propuesta de valor central, relacionados a una innovación basada en ciencia o tecnología para producir bienes o servicios nuevos de alto valor agregado, en consecuencia, el modelo de negocio propuesto considera un riesgo asociado a esta novedad. También corresponde a aquellos emprendimientos que no proponen el desarrollo de una innovación novel en Chile, sin embargo, su propuesta de valor es la representación de un avance científico o tecnológico considerado emergente globalmente, es decir, son tecnologías o avances que están difundiéndose en el mundo.
@@ -21,15 +21,20 @@ Los recursos del Fondo deberán ser invertidos en aportes de capital en empresas
 Sociedades Anónimas, Sociedades por Acciones, o sociedades regidas por el Código de Minería.
 Adicionalmente, los recursos del Fondo podrán invertirse en bonos, efectos de comercio, y otras modalidades de deuda convertible u otros títulos de deuda emitidos por las empresas elegibles, o entregarse a ellas en mutuos u operaciones de crédito. Sin embargo, las operaciones de crédito que no sean convertibles en Capital, solo podrán otorgarse a empresas en las que el Fondo previamente haya realizado aportes de capital, pero en un monto menor a dichos aportes.
 i) Para efectos de lo dispuesto en el presente Programa, son empresas de etapas tempranas tecnológicas, y por lo tanto empresas elegibles para invertir los recursos del Fondo las que se enmarquen dentro de la definición de etapas tempranas tecnológicas señalada anteriormente, y que cumplan los siguientes requisitos copulativos:
-- Aquella cuyas ventas no excedan las UF 5.000.- anuales al momento
-de la primera inversión concretada con recursos del Fondo.
-- Que posea una antig&amp;uuml;edad no superior a los 36 meses,
-contados desde la fecha de inicio de actividades en el Servicio
-de Impuestos Internos.
-- En el caso que la empresa tenga un Controlador o pertenezca a un
-Grupo Empresarial, el controlador o el grupo empresarial
-respectivo, deberán contar con un promedio anual de ingresos
-percibidos o devengados por ventas y servicios no superiores a
+- Aquella cuyas ventas no excedan las UF 5.000.-
+anuales al momento de la primera inversión concretada
+con recursos del Fondo.
+- Que no hayan transcurrido más de 36 meses desde la
+emisión de la primera factura o boleta de ventas
+o servicios, al momento de la solicitud del
+desembolso de la línea de crédito de Corfo,
+para materializar la inversión del Fondo en la
+empresa
+- En el caso que la empresa tenga un Controlador o
+pertenezca a un Grupo Empresarial, el controlador
+o el grupo empresarial respectivo, deberán contar
+con un promedio anual de ingresos percibidos o
+devengados por ventas y servicios no superiores a
 las UF 600.000.-, los últimos tres años comerciales.
 Para estos efectos, se entenderán como Controlador y Grupo Empresarial, los que cumplan con lo dispuesto en los artículos 96 y 97 de la ley Nº18.045 sobre Mercado de Valores.
 ii) La inversión en aportes de capital, podrá efectuarse en:
@@ -105,7 +110,7 @@ a) Si se procede a la liquidación del Fondo antes de la fecha de vencimiento pa
 b) Si hubiere transcurrido el plazo de dos años, contado desde la expiración del plazo original de duración del Fondo o de la última de sus renovaciones o desde que se hubiere verificado el hecho o causa que provocó su disolución anticipada, sin que hubiere terminado la liquidación del Fondo.
 - Procederá el prepago parcial del préstamo que corresponda, si no se acreditare en tiempo y forma la inversión de los recursos de la manera indicada en el Nº6. Para este caso, procederá el pago del interés del crédito y el capital correspondiente, calculado a la fecha efectiva del prepago.
 6. Formalización y desembolso de los créditos.
-Los Fondos a los que se les comunique por carta y/o correo electrónico la aprobación de la Línea con cargo a este Programa, deberán suscribir con CORFO, en un plazo que no podrá superar los 90 días corridos contados desde la total tramitación de la resolución que ejecuta el Acuerdo del Comité de Capital de Riesgo que autorizó la respectiva Línea, desde la comunicación, salvo que se otorgue una prórroga por el CCR de hasta 30 días adicionales, y previo a la primera solicitud de desembolso; un Contrato de Apertura de Línea de Crédito, mediante escritura pública, que regulará las condiciones y obligaciones derivadas de la utilización de los recursos respectivos.
+Los Fondos a los que se les comunique por carta y/o correo electrónico la aprobación de la Línea con cargo a este Programa, deberán suscribir con Corfo un Contrato de Apertura de Línea de Crédito, en un plazo que no podrá superar los 90 días corridos contados desde la comunicación de la total tramitación de la resolución que ejecuta el Acuerdo del Comité de Capital de Riesgo que autorizó la respectiva Línea, cuyo plazo podrá prorrogarse por el Comité hasta por 30 días adicionales. El Contrato de Apertura de Línea de Crédito se formalizará mediante escritura pública previo a cualquier solicitud de desembolso, y regulará las condiciones y obligaciones derivadas de la utilización de los recursos respectivos.
 A partir de la fecha del Contrato de Apertura de Línea de Crédito, el Fondo tendrá derecho a solicitar desembolsos con cargo a esa Línea para financiar las inversiones o préstamos en empresas elegibles, hasta completar el monto que resulte de aplicar la razón deuda capital considerada en la respectiva postulación, salvo que haya operado lo dispuesto en el numeral 3.3, en el que se aplicará la razón fijada por el Comité de Capital de Riesgo, a la suma de los aportes enterados en dinero efectivo al Fondo.
 En el caso de los Fondos que optaron por la modalidad de aportes no enterados, pero con compromisos de aportes debidamente suscritos, mediante contratos de promesas de suscripción y pago de cuotas, junto a la solicitud de desembolso deberán certificar por sus auditores externos que se han enterado en dinero efectivo al Fondo aportes por un monto que se encuentre acorde a la relación línea de crédito y aportes privados, autorizada por CORFO.
 CORFO efectuará los desembolsos, contra suscripción de un Contrato de Mutuo y la acreditación de la inversión o préstamo, adecuadamente formalizado con una empresa receptora final de los recursos, elegible de acuerdo a estas Normas, o en su defecto, de la acreditación del compromiso de pago a una empresa receptora final del monto correspondiente a las acciones suscritas o al desembolso del préstamo, según sea el caso y siempre que se acredite la existencia de dicha empresa receptora final.
@@ -115,12 +120,10 @@ En el caso de Fondos que inviertan en empresas elegibles a través de sociedades
 Los desembolsos de los créditos los efectuará CORFO en pesos, aplicándose para el efecto, según corresponda, el valor de la Unidad de Fomento vigente a la fecha de cada desembolso.
 CORFO efectuará los desembolsos en una cuenta corriente a nombre del Fondo de Inversión, en un plazo máximo de diez días hábiles bancarios contados desde la fecha de la recepción conforme de la respectiva solicitud, efectuada mediante carta dirigida a la Gerencia de Inversión y Financiamiento, según formato similar al que se acompaña como Anexo Nº 2 a las presentes normas.
 En dicho plazo, CORFO podrá solicitar aclaraciones y antecedentes adicionales, relativos a la elegibilidad de la empresa receptora final de la inversión y su formalización, en acuerdo con estas Normas. El plazo de diez días mencionado se extenderá en el número de días que se demore la Administradora en dar respuesta satisfactoria a dichos requerimientos de información.
-7. Plazos para realizar las inversiones con cargo a la Línea en las empresas receptoras finales de los recursos de los Fondos.
-Dentro de un plazo máximo de 24 meses, contado desde la fecha del Contrato de Apertura de Línea de Crédito, el Fondo deberá haber acreditado las inversiones finales con cargo a ella, por un monto no inferior al 40% de la Línea de Crédito aprobada por el Comité de Capital de Riesgo.
-Vencido ese plazo sin haber ocurrido lo anterior, el monto no utilizado de dicho 40% se considerará caducado para todos los efectos legales.
-Cumplidos 48 meses, contados desde la fecha del Contrato de Apertura de Línea de Crédito, el Fondo deberá haber acreditado las inversiones finales con cargo a ella, por un monto no inferior al 80% de la Línea de Crédito aprobada por el Comité de Capital de Riesgo, menos los eventuales montos caducados, derivados de lo establecido en los dos párrafos anteriores.
-Vencido este plazo sin haber ocurrido lo anterior, el saldo no utilizado, determinado según lo señalado, se considerará caducado para todos los efectos legales.
-En caso de haber sido modificado el monto de la Línea de Crédito, al tenor de lo dispuesto por los numerales 3.1, 3.2 y 3.3 de la presente normativa, el cómputo de los plazos y montos caducados se realizará respecto de la línea de crédito originalmente autorizada por el Comité de Capital de Riesgo.
+7. Plazo para realizar las inversiones con cargo a la Línea en las empresas receptoras finales de los recursos de los Fondos.
+Dentro de un plazo máximo de 60 meses, contado desde la fecha de celebración del Contrato de Apertura de Línea de Crédito, el Fondo deberá haber acreditado las inversiones finales con cargo a ella, por un monto no inferior al 60% de la Línea de Crédito aprobada por el Comité de Capital de Riesgo.
+Vencido el plazo sin haber ocurrido lo anterior, el monto no utilizado de dicho 60% se considerará caducado para todos los efectos legales.
+En caso de haber sido modificado el monto de la Línea de Crédito, al tenor de lo dispuesto en los numerales 3.1, 3.2 y 3.3 de la presente normativa, el cómputo del plazo y monto caducado se realizará respecto de la línea de crédito originalmente autorizada por el Comité de Capital de Riesgo.
 8. Obligación de información a CORFO.
 Los Fondos a los cuales se les aprueben Líneas y su respectiva Administradora, deberán enviar a la Corporación, durante la vigencia de los créditos, los siguientes antecedentes:
 i) Copia de la información que están obligados a presentar a la SVS, en los casos que corresponda.
@@ -208,7 +211,7 @@ Los compromisos de aportes podrán ingresar como cartas de compromiso al momento
 Sin embargo, a efectos de certificar la elegibilidad de un Fondo para ser presentado al Comité de Capital de Riesgo, deberán acompañarse aportes comprometidos mediante contratos de promesas de suscripción y pago de cuotas. Dichos contratos de promesa podrán estar sujetos a la condición de que CORFO otorgue la línea de crédito solicitada por el Fondo, pero deberán representar siempre la base de cálculo sobre la cual se calculará el máximo de la línea aprobada por CORFO.
 e) Reglamento Interno del Fondo Protocolizado o en Borrador.
 f) Copia del Acta de la Sesión de Directorio en la que se acuerde la creación del Fondo de Inversión.
-g) Copia de los últimos tres estados financieros de la Administradora, en los casos que corresponda, por antig&amp;uuml;edad.
+g) Copia de los últimos tres estados financieros de la Administradora, en los casos que corresponda, por antigüedad.
 h) Plan de Negocios del Fondo con los contenidos señalados en el numeral anterior.
 TÍTULO TERCERO: DE LA ELIGIBILIDAD Y EVALUACIÓN DEL FONDO
 17. De la elegibilidad del Fondo.
@@ -237,7 +240,7 @@ b. Lógica y calidad del análisis de las áreas o sectores en los que se priori
 c. Política de diversificación o concentración de las inversiones;
 d. Estrategias y proceso de desinversión.
 IV. Operación de la Administradora:
-a. Copia de los últimos tres estados financieros de la Administradora, en los casos que corresponda, por antig&amp;uuml;edad;
+a. Copia de los últimos tres estados financieros de la Administradora, en los casos que corresponda, por antigüedad;
 b. Experiencia en administración de fondos de terceros;
 c. Sistemas y políticas de administración, control y monitoreo de las inversiones;
 d. Sistemas y políticas de información a los aportantes del Fondo;
