@@ -1,0 +1,1 @@
+Artículo primero: Establécese el siguiente procedimiento para la entrega de información pública por parte del Coordinador Independiente del Sistema Eléctrico Nacional, en adelante, "el Coordinador", de conformidad al inciso tercero del artículo 212°-2 de la Ley General de Servicios Eléctricos.
