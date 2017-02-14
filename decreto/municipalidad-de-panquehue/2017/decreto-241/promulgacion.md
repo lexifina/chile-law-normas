@@ -1,0 +1,1 @@
+4º Anótese, comuníquese, cúmplase y dese cuenta a la Contraloría Regional de Valparaíso para el trámite de registro correspondiente y archívese.- Luis Pradenas Morán, Alcalde.- Jorge Lautaro Silva Saa, Secretario Municipal (S).
