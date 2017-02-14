@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Marrakech para Facilitar el Acceso a las Obras Publicadas a las Personas Ciegas, con Discapacidad Visual o con Otras Dificultades para Acceder al Texto Impreso, adoptado por la Organización Mundial de la Propiedad Intelectual (OMPI), el 27 de junio de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
