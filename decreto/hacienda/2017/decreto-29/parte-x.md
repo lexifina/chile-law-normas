@@ -1,0 +1,2 @@
+Desígnase, a contar desde el 30 de enero de 2017, a doña Rosanna María Assunta Costa Costa, Cédula Nacional de Identidad N° 7.234.724-2, en el cargo de Consejera del Consejo del Banco Central de Chile, en reemplazo del señor Rodrigo Vergara Montes, por el tiempo que a este último faltaba para completar el período legal de duración en el cargo.
+Por razones de buen servicio, la señora Costa asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
