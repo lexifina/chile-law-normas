@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Seguridad Social entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, suscrito en Santiago, el 22 de abril de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
