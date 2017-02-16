@@ -56,8 +56,8 @@ Para la determinación final de los montos de subsidio a otorgar, se considerar�
 CORFO, durante la evaluación del proyecto, podrá ajustar el monto total antes referido, si considera que éste contiene gastos e inversiones que no son pertinentes para el proyecto.
 3.2.2 Criterios de Elegibilidad
 Se verificará que el proyecto cumpla con los requisitos reglamentarios respecto de los objetivos, del beneficiario y costos de administración si corresponde, además de los siguientes aspectos:
-a) Nivel de ventas
-Empresas cuyas ventas netas anuales sean superiores a UF 10.000.- (diez mil unidades de fomento) y no excedan de UF 100.000.- (cien mil unidades de fomento).
+a) Nivel de ventas:
+Empresas cuyas ventas netas anuales sean superiores a UF 2.400.- (dos mil cuatrocientas Unidades de Fomento) y no excedan de UF 100.000.- (cien mil Unidades de Fomento).
 b) Tipo de proyectos
 Serán considerados elegibles los proyectos que correspondan a inversiones productivas y de servicios.
 Para los efectos de este instrumento se excluyen de esta línea sólo las inversiones de recuperación o rehabilitación de infraestructura no destinada a una actividad productiva o de servicios en funcionamiento a la fecha del siniestro, emergencia o catástrofe.
