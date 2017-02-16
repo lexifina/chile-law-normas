@@ -1,4 +1,4 @@
-RECONOCE CENTRO DE PRODUCCIÓN MICRO PARADOX, PARA EL ENVIO DE PLANTAS DE NOGAL PARADOX (JUGLANS REGIA X JUGLANS HINDSII), DESDE EL ESTADO DE CALIFORNIA, ESTADOS UNIDOS DE NORTEAMÉRICA A CHILE
+RECONOCE CENTRO DE PRODUCCIÓN MICRO PARADOX INC, PARA EL ENVIO DE PLANTAS DE NOGAL DE LAS ESPECIES QUE INDICA.
 Núm. 10.162 exenta.- Santiago, 30 de diciembre de 2015.
 Vistos:
 Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557 de 1980 del Ministerio de Agricultura sobre Protección Agrícola; el decreto Nº 156 ,de 1998, del Ministerio de Agricultura que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional; y las resoluciones Nos 558 de 1999; 3.080 de 2003; 3.815 de 2003; 2.878 de 2004; 133 de 2005; 5.695 de 2006; 3.589 de 2012; 6.383 de 2013; 6.036 de 2014, todas del Servicio Agrícola y Ganadero.
