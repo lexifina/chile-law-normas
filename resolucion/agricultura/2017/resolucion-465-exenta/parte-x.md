@@ -1,0 +1,12 @@
+1. Modifíquese la resolución N° 10.162 del 30 de diciembre de 2015 en lo siguiente:
+a) Reemplácese el epígrafe por el siguiente:
+Reconoce Centro de Producción Micro Paradox Inc. para el envío de plantas de Nogal de las especies que indica.
+b) Reemplácese el resuelvo N° 1 por el siguiente:
+Reconócese el Centro de Producción Micro Paradox Inc., ubicado en 3556 Sankey Road de Pleasant Grove, Estado de California, registrado y aprobado por la Autoridad Fitosanitaria de los Estados Unidos de Norteamérica para la producción y envío de plantas clonales dormantes de nogal Paradox (Juglans regia x Juglans hindsii) y RX1 (Juglans regia x Juglans microcarpa) hacia Chile, el cual fue verificado in situ por el SAG en conjunto con USDA/APHIS, CDFA y SCDA.
+c) Reemplácese el resuelvo N° 6 por el siguiente:
+Para su ingreso al país, el envío de plantas clonales dormantes de nogal provenientes del Centro de Producción Micro Paradox Inc., deberá estar amparado por un Certificado Fitosanitario Oficial, presentado en original, emitido por la autoridad fitosanitaria del país de origen, indicando las siguientes declaraciones adicionales:
+Juglans regia x Juglans hindsii:
+"Las plantas provienen del Centro de Producción Micro Paradox Inc., reconocido oficialmente por SAG Chile, y cumplen con las medidas de manejo del riesgo establecidas para: Brevipalpus lewisi, Tetranychus pacificus, Euzophera semifuneralis, Hyphantria cunea, Chrysobothris mali, Quadraspidiotus juglansregiae, Parlatoria oleae, Parthenolecanium pruinosum, Epiphyas postvittana, Brenneria rubrifaciens, Xylella fastidiosa, Cherry leaf roll virus, Phytophthora cambivora, Xiphinema americanum sensu stricto y Xiphinema americanum sensu lato (excepto poblaciones chilenas)".
+Juglans regia x Juglans microcarpa:
+"Las plantas provienen del Centro de Producción Micro Paradox Inc., reconocido oficialmente por SAG Chile, y cumplen con las medidas de manejo del riesgo establecidas para: Archips argyrospila, Brevipalpus lewisi, Tetranychus pacificus, Euzophera semifuneralis, Hyphantria cunea, Quadraspidiotus juglansregiae, Parlatoria oleae, Parthenolecanium pruinosum, Epiphyas postvittana, Brenneria rubrifaciens, Xylella fastidiosa, Cherry leaf roll virus, Phytophthora cambivora, Xiphinema americanum sensu stricto y Xiphinema americanum sensu lato (excepto poblaciones chilenas)".
+2. El resto de las disposiciones establecidas en la resolución N° 10.162 de 2015 permanecen inalterables, incluida su vigencia hasta el 30 de diciembre de 2017.
