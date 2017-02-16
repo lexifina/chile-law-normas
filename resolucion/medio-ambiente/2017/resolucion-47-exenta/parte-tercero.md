@@ -1,0 +1,2 @@
+Artículo tercero . El Sistema SMA-OS. Créase el "Sistema SMA-OS", plataforma electrónica desarrollada y administrada por la Superintendencia del Medio Ambiente para la gestión de las actividades de fiscalización ambiental.
+La Superintendencia será la encargada de generar los manuales de usuario del Sistema SMA-OS, entregando las indicaciones de forma clara y precisa para acceder al sistema y completar de forma adecuada los distintos formularios que lo componen.
