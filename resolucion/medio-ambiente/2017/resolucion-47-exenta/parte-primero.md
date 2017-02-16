@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Las presentes instrucciones generales están dirigidas a los organismos de la Administración del Estado que integran la Red Nacional de Fiscalización Ambiental (RENFA) que, de conformidad al respectivo subprograma anual de fiscalización ambiental, tengan asignadas actividades de fiscalización ambiental.

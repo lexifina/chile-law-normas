@@ -1,0 +1,2 @@
+Artículo sexto. Asignación de actividades de fiscalización ambiental. El Sistema SMA-OS será el principal medio por el cual se asignarán, durante el año calendario respectivo, las actividades de fiscalización específicas a organismos sectoriales que participan en la ejecución de los programas y subprogramas de fiscalización ambiental.
+La asignación de actividades y los reportes técnicos de sus resultados se registrarán en el Sistema SMA-OS a fin de llevar un control de la ejecución de las actividades de fiscalización programadas y no programadas.
