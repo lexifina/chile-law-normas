@@ -1,0 +1,8 @@
+Artículo segundo . Definiciones. Para efectos de lo establecido en estas instrucciones generales, se entenderá por:
+a) Examen de información: Actividad de fiscalización que consiste en la revisión documental de la información incluida en reportes, informes de seguimiento ambiental u otros;
+b) Ley: Ley orgánica de la Superintendencia del Medio Ambiente, cuyo texto fue fijado por el artículo segundo de la ley 20.417;
+c) Organismo sectorial: Órgano de la administración del Estado al cual la Superintendencia le ha encomendado actividades de fiscalización ambiental por medio de un subprograma de fiscalización ambiental y es parte de la Red Nacional de Fiscalización Ambiental (RENFA);
+d) Reporte técnico: Documento elaborado por un usuario que consolida los resultados obtenidos de las actividades de fiscalización ambiental;
+e) Sistema electrónico de seguimiento ambiental: Plataforma electrónica administrada por la Superintendencia donde los titulares de proyectos o actividades que hayan ingresado al Sistema de Evaluación de Impacto Ambiental y que hayan obtenido la resolución de calificación ambiental respectiva, ingresan los informes de seguimiento ambiental y, en general, cualquier otra información destinada al seguimiento del proyecto o actividad, según las obligaciones establecidas en dicha resolución;
+f) Superintendencia: Superintendencia del Medio Ambiente;
+g) Usuarios del sistema: Funcionarios públicos de la Superintendencia u organismo sectorial que se encuentran registrados en el Sistema SMA-OS y que cumplen labores de coordinación y/o ejecución de actividades de fiscalización ambiental.
