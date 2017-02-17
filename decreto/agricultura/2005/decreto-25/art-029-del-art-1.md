@@ -1,1 +1,1 @@
-Artículo 29: El Servicio verificará las características de calidad de los productos por medio de inspecciones selectivas en los establecimientos de fabricación, de distribución o de análisis de muestras de productos, en cualquiera de las etapas de elaboración, distribución o expendio.
+Artículo 29: El Servicio verificará las características de calidad de los productos por medio de fiscalizaciones selectivas en los establecimientos de fabricación, de importación, de expendio o de distribución, mediante el análisis de muestras de productos.

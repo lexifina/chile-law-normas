@@ -1,0 +1,1 @@
+Artículo 22 bis: Tratándose de laboratorios de acondicionamiento, el profesional a cargo de la dirección técnica podrá asumir, además, las funciones y responsabilidades del jefe de producción; por su parte el jefe de control de calidad podrá asumir las del jefe de aseguramiento de la calidad.
