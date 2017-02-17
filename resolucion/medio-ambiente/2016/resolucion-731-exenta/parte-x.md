@@ -1,5 +1,5 @@
 1. Delégase en la Jefatura de la División de Sanción y Cumplimiento, el ejercicio de la facultad de dictar las resoluciones y los demás actos administrativos que se establecen a continuación:
-a) Eliminado.
+a) Solicitar al denunciante antecedentes, de conformidad con el artículo 31 de la Ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado, y tener por desistida la denuncia, cuando el denunciante no cumpla con el apercibimiento de dicha norma.
 b) Remitir los antecedentes a la autoridad que deba conocer según el ordenamiento jurídico, en aquellos casos en que la Superintendencia no sea competente para intervenir, informando para ello, al interesado, según lo prescrito en el artículo 14 de la Ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
 c) Requerir de información a los sujetos sometidos a la fiscalización de esta Superintendencia, como también a los organismos sectoriales que cumplan con labores de fiscalización, para el debido cumplimiento de sus funciones, en los términos de la letra e), del artículo 3º de la Ley Orgánica de la Superintendencia del Medio Ambiente. Exceptúase de esta delegación la facultad de requerir información relacionada con la gestión de denuncias.
 d) Requerir de información bajo apercibimiento de sanción, a los titulares de fuentes sujetas a Planes de Manejo, Prevención, y, o Descontaminación, y Normas de Emisión, a fin de acreditar el cumplimiento de las medidas de los respectivos planes y las obligaciones que en dichos actos se indican, de conformidad con la letra m), del artículo 3º de la Ley Orgánica de la Superintendencia del Medio Ambiente y para las materias propias de su división. Exceptúase de esta delegación la facultad de requerir información relacionada con la gestión de denuncias.
@@ -20,5 +20,6 @@ r) Eliminado.
 s) Eliminado.
 t) Eliminado.
 u) Eliminado.
+Las facultades indicadas en los literales a), b), c), d) y e) antes señaladas sólo podrán ser ejercidas respecto de las denuncias que hayan sido ingresadas a la Superintendencia con anterioridad a la dictación de la resolución exenta N° 40 de 20 de enero de 2017, de esta Superintendencia.
 2. Se deja constancia que, para el aseguramiento de la continuidad del Servicio, el presente acto administrativo comenzará a regir de inmediato y de manera previa a su publicación en el Diario Oficial de la República.
 3. Déjase sin efecto la resolución exenta Nº 374, de 7 de mayo de 2015, dictada por la Superintendencia del Medio Ambiente, que delega facultades en la Jefatura de la División de Sanción y Cumplimiento.
