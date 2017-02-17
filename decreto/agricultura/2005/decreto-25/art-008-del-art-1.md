@@ -1,1 +1,1 @@
-Artículo 8: En el caso que no existan referencias oficiales para un caso particular, el Servicio calificará la información utilizada y proporcionada por el interesado.
+Artículo 8: Cuando una determinada materia prima y material de envase no esté contenida en las referencias mencionadas en el artículo anterior, el Servicio calificará la monografía interna o monografía de la farmacopea propuesta por el interesado.
