@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de don Arturo Peraldi López, como integrante del Consejo del Arte y la Industria Audiovisual en representación de los técnicos de la producción audiovisual, haciéndose efectiva desde el día 20 de octubre de 2015, de conformidad a lo dispuesto en el artículo 5º de la ley Nº 19.981 sobre Fomento Audiovisual.
