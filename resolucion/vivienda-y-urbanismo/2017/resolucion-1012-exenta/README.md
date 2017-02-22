@@ -1,0 +1,6 @@
+# Resolución 1012 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2017, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS Y FIJA LA DISTRIBUCIÓN DE RECURSOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100485&idVersion=2017-02-22>
+- Date: 2017-02-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de febrero de 2017 (2017-02-22); publicada en el Diario Oficial el 22 de febrero de 2017, promulgada el 16 de febrero de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
