@@ -1,0 +1,9 @@
+DESIGNA NUEVO ORDEN DE SUBROGACIÓN PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE GOBIERNO DE LA REGIÓN DE ATACAMA
+Núm. 4 exento.- Santiago, 2 de febrero de 2017.
+Vistos:
+Lo dispuesto en la Ley N° 19.032; en el DFL N° 1 (ley N° 19.032) del Ministerio Secretaría General de Gobierno, de 1992, que Modifica Organización del Ministerio Secretaría General de Gobierno; en la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el DFL N° 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; en el DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el Ord. Nº 6, de 5 de enero de 2017, del Secretario Regional Ministerial de Gobierno de la Región de Atacama; en el oficio N° 91, de 18 de enero de 2017, del Intendente de la Región de Atacama; en el Ord Nº 17, de 19 de enero de 2017, del Secretario Regional Ministerial de Gobierno de la Región de Atacama; en el memorándum Nº 82, de 26 de enero de 2017, de la División de Administración y Finanzas del Ministerio Secretaría General de Gobierno y; en la resolución N° 1.600, del año 2008, de la Contraloría General de la República.
+Considerando:
+1°.- Que mediante Ord. Nº 6 singularizado, el Secretario Regional Ministerial de Gobierno de la Región de Atacama, propone orden de subrogación de su cargo, indicando orden de prelación de la misma.
+2°.- Que mediante oficio Nº 91, ya citado, el Intendente de la Región de Atacama manifestó su aprobación del orden de subrogación propuesto, según indica el considerando anterior.
+3°.- Que, de acuerdo a lo ya señalado, y por razones de buen servicio, se hace necesario establecer un orden de subrogación para el cargo de Secretario Regional Ministerial de Gobierno de la Región de Atacama.
+Decreto:
