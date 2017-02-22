@@ -1,0 +1,20 @@
+PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2017, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS Y FIJA LA DISTRIBUCIÓN DE RECURSOS
+Santiago, 16 de febrero de 2017.- Hoy se resolvió lo que sigue:
+Núm. 1.012 exenta.
+Visto:
+1. El DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006.
+3. La Circular N° 6 (V. y U.), de fecha 3 de febrero de 2017, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi Minvu y Directores Serviu de todas las Regiones, mediante la cual informa el Programa de Subsidios Habitacionales del año 2017, y
+Considerando:
+1. La Importancia que tiene para este Ministerio apoyar a los Adultos Mayores en especial a aquellos con dependencia económica y/o física.
+2. Lo dispuesto en la letra d) del artículo 13 del DS N° 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan los llamados fijarán las condiciones de postulación y todas aquellas operaciones que incidan con la aplicación práctica del programa ya señalado.
+3. La importancia que tiene para este Ministerio apoyar la Accesibilidad Universal de personas con capacidades diferentes, en especial las que requieren el uso permanente de sillas de ruedas.
+4. Que, se deben potenciar las obras de Eficiencia Energética, en especial aquellas destinadas a fomentar el ahorro energético en las viviendas de sectores más vulnerables.
+5. La necesidad de atender a las familias que requieren acondicionar térmicamente sus viviendas para mejorar su estándar de confort térmico y con el objeto de asegurar la eficiente entrega de los subsidios asignados a cada región para este tipo de proyectos, se ha estimado necesario establecer condiciones especiales para el otorgamiento de dichos subsidios, las que serán calificadas por el Serviu respectivo.
+6. La necesidad de atender a las familias cuyas viviendas tengan cubiertas en mal estado, en especial aquellas de asbesto cemento, debido al peligro de salud que ello reviste y de acuerdo a los protocolos de seguridad que ha sugerido el Ministerio de Salud en cuanto a su manipulación.
+7. La necesidad de apoyar a familias cuyas viviendas y/o barrios tienen problemas de plagas de xilófagos, para controlarlos y/o para evitar los daños que estos insectos ocasionan en la vivienda, ya sea de sus elementos verticales u horizontales, requiriéndose para lo anterior montos incrementados de subsidio para pagar reparaciones más complejas.
+8. La importancia de dar solución a las familias que tienen problemas en sus instalaciones de redes ya sean eléctricas, sanitarias o de gas y así evitar los problemas producidos por fallas en sus servicios.
+9. Que, es necesario dar prioridad en solucionar los problemas de hacinamiento en las viviendas, y también de entregar una mejor calidad de vida a las familias que viven en 30 o menos metros cuadrados, priorizando construir las ampliaciones en altura para evitar que las viviendas se transformen irregulares.
+10. El fin del período de transición del cambio entre la Ficha de Protección Social y el Nuevo Registro Social de Hogares.
+11. La necesidad de entregar prioridad en la atención al denominado Plan Arauco, de la Región del Biobío, en lo referente a entregar soluciones de mejoramiento de las viviendas, mediante la atención de familias por medio del Programa de Protección del Patrimonio Familiar, dicto la siguiente
+Resolución:
