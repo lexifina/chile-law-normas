@@ -1,0 +1,1 @@
+Cuarto: Déjase constancia que, por razones de buen servicio, los funcionarios Ruth Eugenia Alarcón Gatica, Paulina Cecilia Isler García y Miguel Leonardo Jarpa Méndez asumen las funciones directivas que por este acto se les asignan y encomiendan, a contar de la fecha señalada en el Resuelvo Primero de la presente resolución, sin esperar su total tramitación.
