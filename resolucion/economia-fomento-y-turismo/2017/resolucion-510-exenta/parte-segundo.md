@@ -1,0 +1,5 @@
+Artículo segundo: Dispónense, acorde con lo dispuesto en el artículo 13 del Reglamento sobre Plagas Hidrobiológicas, citado en Vistos, las medidas señaladas en las letras b), e), e i), del artículo 11 del referido Reglamento y que pasa a indicar:
+1.- Restricción del transporte marítimo de peces desde y hacia la Región de Magallanes, el cual sólo podrá realizarse con sistemas cerrados que no realicen recambio de aguas.
+2.- La realización de un crucero científico de prospección en una acción conjunta con la Autoridad Marítima y expertos en la materia, para estudiar la presencia de las microalgas productoras de floraciones algales nocivas.
+3.- Los centros de cultivo que se encuentren en el área de la declaración de emergencia, deberán realizar muestreos de agua diarios e informarlos a este Servicio con la misma periodicidad, sin perjuicio que en cualquier momento el Servicio pueda disponer otra u otras medidas.
+4.- Monitoreo Sernapesca, a través del sistema satelital (VMS), de las embarcaciones que transporten peces por el Golfo de Penas, y por toma de muestra de agua en wellboat con certificadores Sernapesca en el mismo sector.
