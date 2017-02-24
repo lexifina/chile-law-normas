@@ -1,0 +1,1 @@
+Artículo tercero: Modifíquese el decreto supremo Nº 170, de 1985 , Ministerio de Transportes y Telecomunicaciones en el sentido de reemplazar en el inciso primero del artículo 5º la oración "el decreto supremo Nº 123, publicado en el Diario Oficial de 29 de diciembre de 1984" por "el decreto supremo Nº 23, de 2000, del Ministerio de Transportes y Telecomunicaciones".
