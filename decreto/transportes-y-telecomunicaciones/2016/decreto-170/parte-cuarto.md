@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese sin efecto el decreto supremo Nº 189, de 2013 , del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, lo cual se hará efectivo a contar de la publicación del presente decreto en el Diario Oficial.
