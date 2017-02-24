@@ -1,0 +1,27 @@
+PÁRRAFO 5°: De los requisitos técnicos del proyecto
+12. El proyecto de Acondicionamiento Térmico elaborado por el PSAT deberá considerar que la vivienda, una vez intervenida, dé cumplimiento a todas las exigencias contenidas en los Planes de Descontaminación Atmosférica a que se refieren los decretos citados en los Visto d), e), f), g), h) e i) de esta resolución, y de los criterios de cálculo que el Minvu defina para estos efectos, a través de la División Técnica de Estudios y Fomento Habitacional. Además, en el caso de la Región de O'Higgins, cuyo Plan no contempla exigencias específicas para viviendas existentes, estas serán las que se definian en esta resolución.
+12.1. Las exigencias y alternativas de acreditación para las comunas de la Región de O'Higgins, indicadas en la tabla del punto 3, del Párrafo 1° de la presente resolución, son las siguientes:
+Transmitancia Térmica de la envolvente:
+.
+Alternativas de Acreditación:
+a) Mediante la especificación y colocación de un material aislante térmico, incorporado o adosado al complejo de techumbre, al complejo de muro o al complejo de piso ventilado, cuyo R100 mínimo rotulado cumpla con los valores establecidos en la tabla anterior.
+b) Mediante un Certificado de Ensaye en base a la Norma NCh851, otorgado por un laboratorio con inscripción vigente en el Registro Oficial de Laboratorios de Control Técnico de Calidad de la Construcción del Ministerio de Vivienda y Urbanismo, demostrando el cumplimiento de la transmitancia o resistencia térmica total de la solución del complejo de techumbre, muro y piso ventilado.
+c) Mediante cálculo, el que deberá ser realizado de acuerdo a lo señalado en las Normas NCh853 y NCh3117, según corresponda, demostrando el cumplimiento de la transmitancia o resistencia térmica total de la solución del complejo de techumbre, muro y piso ventilado. Dicho cálculo deberá ser efectuado por un profesional competente.
+d) Mediante una solución constructiva específica para el complejo de techumbre, muro y piso ventilado que corresponda a alguna de las soluciones inscritas en el Listado Oficial de Soluciones Constructivas para Acondicionamiento Térmico, confeccionado por el Ministerio de Vivienda y Urbanismo.
+Corresponderá al profesional competente o al Prestador de Servicio de Asistencia Técnica (PSAT), informar la alternativa adoptada al momento del ingreso del proyecto al Serviu.
+12.2 Infiltraciones de aire:
+Los proyectos de Acondicionamiento Térmico de viviendas existentes deberán verificar el estándar para la vivienda que se señala en la siguiente tabla.
+.
+Nota: El cumplimiento de la clase de infiltración de aire está referido principalmente a partidas de sellos de puertas y ventanas, sello de uniones en encuentros entre distintos elementos, sello de canalizaciones y perforaciones de instalaciones.
+Alternativas de Acreditación:
+a) Mediante un Certificado de Ensaye otorgado por un laboratorio con inscripción vigente en el Registro Oficial de Laboratorios de Control Técnico de Calidad de la Construcción del Ministerio de Vivienda y Urbanismo, efectuado a una vivienda o una muestra representativa de un conjunto de viviendas, en terreno, en base a la Norma NCh3295 y según el procedimiento de muestreo que el referido Ministerio defina para ello.
+b) Mediante Especificaciones Técnicas Mínimas, a falta de laboratorios acreditados en la certificación de ensaye para el cumplimiento de este estándar.
+Corresponderá al profesional competente o al Prestador de Servicio de Asistencia Técnica (PSAT), si lo hubiere, informar la alternativa adoptada al momento del ingreso del proyecto al Serviu.
+12.3. Ventilación:
+Las viviendas deberán contar con un sistema de ventilación que garantice la calidad del aire interior.
+Acreditación:
+Lo anterior será acreditado por el PSAT mediante el cumplimiento de las NCh 3308 o 3309 según corresponda.
+Lo anterior será acreditado por el PSAT o responsable del proyecto al momento del ingreso del proyecto al Serviu, según lo establecido en las Normas NCh3308 y NCh3309, según corresponda. El sistema de ventilación deberá considerar sistemas mecánicos de salida del aire al exterior, pudiendo ser las entradas de aire natural o mecánica, con al menos dos puntos de extracción de aire ubicados en baño y cocina con encendido mediante control de higrostato.
+13. Los proyectos deberán contemplar que la solución de aislación térmica de los muros se proyecte por la cara exterior del elemento muro, a fin de evitar la disminución de la superficie útil de los recintos de la vivienda. Sin embargo, en aquellos casos que por razones constructivas esto no sea factible, Serviu podrá autorizar excepcionalmente soluciones constructivas alternativas.
+14. El monto de subsidio solicitado deberá destinarse en su totalidad al proyecto de acondicionamiento térmico de la vivienda, a excepción del incremento por regularización a que se refiere el punto 4.2.2 de la presente regularización el cual podrá destinarse a la ejecución de partidas que permitan que la vivienda, una vez aplicado el subsidio, pueda contar con la recepción definitiva emitida por la Dirección de Obras Municipales respectiva.
+No obstante lo anterior, en aquellos casos en que el costo de la intervención de la vivienda sea inferior al monto base del subsidio, se podrá completar la utilización del mismo mediante la incorporación de otras partidas que contribuyan a mejorar las condiciones de seguridad, habitabilidad o mantención de la vivienda.
