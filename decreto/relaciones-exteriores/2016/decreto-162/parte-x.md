@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada a su cargo de Consejero de designación presidencial, del Consejo de la Agencia de Cooperación Internacional de Chile (AGCI), al Sr. Carlos Parker Almonacid, RUT N° 6.396.721-1.
+2°.- Desígnase a doña María del Carmen Domínguez Álvarez, RUT 7.936.312-K, en su calidad de Directora de Planificación Estratégica del Ministerio de Relaciones Exteriores, como Consejera de la Agencia de Cooperación Internacional de Chile (AGCI), en reemplazo del Sr. Parker Almonacid.
+3°.- Por razones de buen servicio, la persona señalada asumirá su cargo en la fecha del presente decreto sin esperar su total tramitación.
