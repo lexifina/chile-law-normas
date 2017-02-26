@@ -1,0 +1,1 @@
+2.- Establécese que en todo lo que no contravenga las disposiciones de la resolución cuyo texto íntegro se aprueba por el presente acto administrativo, rige el contenido de las resoluciones arancelarias dictadas con anterioridad.
