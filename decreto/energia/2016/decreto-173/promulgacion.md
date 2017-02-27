@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Andrés Rebolledo Smitmans, Ministro de Energía.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Loreto Cortés Alvear, Jefa División Jurídica (S), Subsecretaría de Energía.
