@@ -1,10 +1,10 @@
 Artículo primero: Asígnese a contar del 1 de enero de 2017, a don Héctor Alegría Cáceres, contrata, asimilado a grado 2° de la E.U.S, quien estará a cargo del Departamento Administrativo, las siguientes funciones directivas:
-a) Coordinar las labores desarrolladas por las Unidades Funcionales de Administración y Finanzas, Servicios Generales y Abastecimiento, de Gestión y Desarrollo de Personas, de Tecnología de la Información y Comunicaciones, y del personal a cargo del Sistema Integral de Atención Ciudadana.
+a) Coordinar las labores desarrolladas por las Unidades Funcionales de Administración, Finanzas, Servicios Generales, Abastecimiento, de Gestión y Desarrollo de Personas, de Tecnología de la Información y Comunicaciones, y del personal a cargo del Sistema Integral de Atención Ciudadana.
 b) Coordinar los procesos de gestión presupuestaria institucional, incluyendo la asesoría en la preparación del proyecto de presupuesto y su presentación a las autoridades pertinentes.
 c) Gestionar y administrar los recursos físicos y financieros de la Subsecretaría, de acuerdo al marco jurídico, legal y reglamentario vigente, y a las políticas institucionales.
 d) Apoyar la toma de decisiones, suministrando información oportuna y confiable y apoyo técnico en materias de su competencia para la satisfacción a los requerimientos institucionales de la Subsecretaría.
 e) Coordinar la estrategia de gestión de personas, destinada a promover un óptimo clima laboral y una adecuada administración de los diferentes procesos que dicen relación con las personas que se desempeñan en esta Subsecretaría.
-f) Gestionar el uso de los bienes de la Subsecretaría, velando por su correcta utilización.
+f) Gestionar el uso de los bienes de la Subsecretaría velando por su correcta utilización.
 g) Coordinar la gestión de abastecimiento de la institución.
 h) Colaborar con las autoridades institucionales en la toma de decisión respecto de los avances y cumplimiento de las metas y compromisos institucionales.
 i) Supervisar el adecuado funcionamiento de todos los procesos y sistemas que le toca utilizar y conocer en sus labores de coordinación.
@@ -23,5 +23,6 @@ u) Firmar las resoluciones que aprueben contrataciones de bienes y servicios, cu
 v) Suscribir convenios o contratos para la mantención y reparación de los bienes muebles e inmuebles, equipos, instalaciones y otros servicios que utilice la Subsecretaría.
 w) Solicitar autorización para la adquisición de moneda extranjera al Ministerio de Hacienda, según lo dispuesto en el numeral 9 del oficio circular N° 57, de 23 de diciembre de 2011.
 x) Aprobar la adquisición de bienes y servicios contratados por esta Subsecretaría, incluyendo los informes correspondientes a las consultorías, previo visto bueno de la contraparte técnica, en su caso.
-y) Autorizar los gastos de representación, protocolo y ceremonial en que incurra la Subsecretaría de Economía y Empresas de Menor Tamaño.
+y) Autorizar los gastos de representación, protocolo y ceremonial en que incurra la Subsecretaria de Economía y Empresas de Menor Tamaño.
 z) Efectuar, notificar y firmar el primer y segundo Informe de Desempeño y la Precalificación de los funcionarios que dependen directamente del Departamento Administrativo, autorizar sus cometidos funcionarios, permisos facultativos, feriado legal, programación y confirmación de horas extraordinarias y solicitar la contratación de personal.
+aa) Aprobar el plan anual de compras.
