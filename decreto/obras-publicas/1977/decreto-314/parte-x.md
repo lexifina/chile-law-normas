@@ -4,19 +4,14 @@ Requisitos.
 NCh 1159. n76 Acero estructural de alta
 resistencia y baja aleación para
 construcción.
-NCh 218. Of76 Acero. Mallas de alta resistencia
-para hormigón armado.
-Especificaciones.
+NCh 218. Of76 Derogado.
 NCh 219. Of76 Construcción. Mallas de acero de
 alta resistencia condiciones de uso
 en el hormigón armado.
 NCh 1137. Of76 Acero. Piezas estampadas en
 caliente. Tolerancia en las
 dimensiones.
-NCh 1173. Of76 Acero. Alambre liso o con
-entalladuras, de grado AT-56-5OH,
-para uso en hormigón armado.
-Especificaciones.
+NCh 1173. Of76 DEROGADO.
 NCh 1174. Of76 Construcción. Alambre de acero, liso
 o con entalladuras, de grado
 AT-56-5OH, en forma de barras
