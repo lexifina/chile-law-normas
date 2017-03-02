@@ -1,0 +1,10 @@
+LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS
+Santiago, 23 de febrero de 2017.- Hoy se resolvió lo que sigue:
+Núm. 1.535 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones;
+c) La resolución exenta N° 6.086 (V. y U.), de fecha 20 de septiembre de 2016, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011 y sus modificaciones, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terreno, y
+Considerando:
+La necesidad de establecer procesos de selección diferenciados según regiones y, según se indica, por provincia, con el objeto de garantizar una distribución equitativa en términos territoriales de los recursos dispuestos para el llamado, dicto la siguiente
+Resolución:
