@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Los miembros señalados en las letras a), b) y c), como también uno de los indicados en la letra d) y uno de los señalados en la letra e), designados para el primer Consejo durarán un período de dos años en sus cargos. Los demás durarán cuatro años en sus cargos.
