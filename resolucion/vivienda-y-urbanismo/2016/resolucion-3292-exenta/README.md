@@ -1,6 +1,6 @@
 # Resolución 3292 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE DAMNIFICADOS BENEFICIADOS DEL LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, CUYO TEXTO FUE REEMPLAZADO POR EL ARTÍCULO PRIMERO DEL DS Nº 105 (V. Y U.), DE 2014, PARA LOS DAMNIFICADOS POR LOS TEMPORALES DEL MES DE MARZO DE 2015 QUE AFECTARON A LA REGIÓN DE ATACAMA, EN LAS MODALIDADES DE CONSTRUCCIÓN EN SITIO PROPIO MEDIANTE OFERTA DE VIVIENDA INDUSTRIALIZADA Y DE CONSTRUCCIÓN EN SITIO PROPIO CON PAGO POR AVANCE DE OBRAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090815&idVersion=2016-09-07>
-- Date: 2016-09-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de septiembre de 2016 (2016-09-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1090815&idVersion=2017-03-08>
+- Date: 2017-03-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de marzo de 2017 (2017-03-08))
 - Text layer: html
 - Units: full text (no article headings found)
