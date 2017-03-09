@@ -1,0 +1,5 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados por ramal sur de Av. Libertador Bernardo O'Higgins (Alameda), entre Av. Libertador Bernardo O'Higgins (Alameda) y calle Exposición, de la comuna de Estación Central, a partir del 14 de enero de 2017.
+2.- Podrán circular excepcionalmente, durante la etapa de construcción del proyecto, los vehículos de emergencia y aquellos destinados a cumplir funciones en obras relacionadas con el mismo.
+3.- Dese cumplimiento a todas las medidas y condicionantes establecidas en el Ord. SM/AGD Nº 9778, de 28 de diciembre de 2016, el que se entiende formar parte integrante del presente instrumento.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+5.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
