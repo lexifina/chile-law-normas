@@ -1,6 +1,6 @@
 # Resolución 231 EXENTA de 2017, Ministerio de Salud: APLICA MEDIDAS SANITARIAS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100764&idVersion=2017-03-07>
-- Date: 2017-03-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de marzo de 2017 (2017-03-07); publicada en el Diario Oficial el 7 de marzo de 2017, promulgada el 22 de febrero de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100764&idVersion=2017-03-10>
+- Date: 2017-03-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de marzo de 2017 (2017-03-10))
 - Text layer: html
 - Units: full text (no article headings found)
