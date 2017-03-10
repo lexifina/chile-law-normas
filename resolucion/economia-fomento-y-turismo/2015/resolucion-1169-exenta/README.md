@@ -1,6 +1,6 @@
 # Resolución 1169 EXENTA de 2015, Ministerio de Economía, Fomento y Turismo: EJECUTA ACUERDO DEL COMITÉ DE ASIGNACIÓN DE FONDOS - CAF QUE COMPLEMENTA ACUERDO DE CONSEJO Nº 2.682, DE 2011, CON SUS MODIFICACIONES POSTERIORES, QUE REGULA SISTEMA DE FOMENTO A LA CALIDAD Y A LA PRODUCTIVIDAD, ESTABLECIENDO NUEVAS REGULACIONES PARA EL INSTRUMENTO "PROYECTOS ASOCIATIVOS DE FOMENTO - PROFO"; DEJA SIN EFECTO LAS RESOLUCIONES QUE INDICAN Y APRUEBA NUEVO REGLAMENTO DEL PROGRAMA "PROYECTOS ASOCIATIVOS DE FOMENTO - PROFO"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1079733&idVersion=2017-02-10>
-- Date: 2017-02-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de febrero de 2017 (2017-02-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1079733&idVersion=2017-03-10>
+- Date: 2017-03-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de marzo de 2017 (2017-03-10))
 - Text layer: html
 - Units: full text (no article headings found)
