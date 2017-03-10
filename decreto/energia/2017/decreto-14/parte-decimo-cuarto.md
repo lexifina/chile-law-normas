@@ -1,0 +1,1 @@
+Décimo cuarto. La inversión total estimada por Metrogas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de la comuna de Arica, asciende a un total de UF 298.816, proyectada a un horizonte de 20 años.
