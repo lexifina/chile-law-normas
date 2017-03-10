@@ -1,0 +1,1 @@
+Cuarto. Los equipos de la PSR, que incluyen la odorización del gas y las Estaciones de Medición y Regulación de Presión, en adelante EMR, serán operados por personal de Metrogas S.A. y tendrá un sistema de telecomunicaciones SCADA para el control de las variables relevantes.
