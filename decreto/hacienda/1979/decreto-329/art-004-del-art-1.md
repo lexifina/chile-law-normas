@@ -18,8 +18,7 @@ El Director Nacional tiene la autoridad, atribuciones y deberes inherentes a su 
 16.- ELIMINADO.
 17.- Determinar la naturaleza y cuantía de las cauciones que estime conveniente exigir en las tramitaciones, actuaciones y gestiones aduaneras y dictar las normas para hacerlas efectivas.
 18.- Delegar en los funcionarios directivos que estime pertinentes, las facultades que le confieren las leyes o reglamentos, cuando las necesidades del Servicio lo requieran.
-19.- Atender la publicación de un Boletín Oficial de Aduanas en que se inserten disposiciones y normas relacionadas con el Servicio, como asimismo, las materias de divulgación aduanera que se consideren de interés. Su director responsable será el Subdirector que determine el Jefe Superior del Servicio.
-La propiedad intelectual de este Boletín Oficial pertenecerá al Fisco, sin necesidad de cumplir con los requisitos que establece la Ley N° 17.336.
+19.- Eliminado.
 20.- Presentar al Ministerio de Hacienda, en la fecha que éste indique, el presupuesto de gastos del Servicio Nacional de Aduanas, como, asimismo, planes y programas para el siguiente año.
 21.- Constituir comités internos de trabajo.
 22.- Establecer en las Zonas Secundarias, perímetros fronterizos de vigilancia especial, en los cuales las existencias y tráfico de mercancías estarán sujetos a las prohibiciones y restricciones que se establezcan para dicho efecto.
@@ -30,3 +29,4 @@ Asimismo, podrá celebrar contratos de concesión y arrendamiento respecto de lo
 26.- Administrar los bienes del Servicio y velar por su buen uso y conservación, sometiéndose, en todo caso, a las normas que rigen la materia.
 27.- Ejercer las demás facultades y atribuciones que la Ordenanza de Aduanas y otras leyes entregaban a la Junta General de Aduanas, que no hayan sido asignadas a otros órganos.
 28.- Representar al Servicio en todos los asuntos, incluidos los judiciales, en que la ley le asigne la calidad de parte, o de víctima en los delitos aduaneros, y en los recursos extraordinarios que se interpongan en contra del mismo Servicio con motivo de actuaciones administrativas o jurisdiccionales como, asimismo, deducir, querellas o denuncias por los delitos contemplados en el artículo 7° de la ley N° 18.480, artículo 7° de la ley N° 18.708 y artículos 29, 30 y 31 de la ley N° 18.634, para cuyo efecto podrá, cuando lo estime necesario, requerir la intervención del Consejo de Defensa del Estado.
+29.- Ordenar la inserción en extracto de las resoluciones, oficios y cualquier otro acto administrativo que, de conformidad con la ley, deba publicarse en el Diario Oficial, debiendo quedar el texto íntegro publicado en la página web del Servicio.
