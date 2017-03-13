@@ -1045,18 +1045,45 @@ Este formulario deberá ser confeccionado por el
 Servicio Nacional de Aduanas -como consecuencia de
 un acto de fiscalización- en los siguientes casos:
 O Errores detectados en un documento de
-destinación aduanera después de su
-legalización, cuando se determine que se
-cobraron menores derechos, impuestos, tasas o
-gravámenes que los que correspondía aplicar
-(artículo 92 Ordenanza de Aduanas). Estos
-cargos deberán ser formulados y notificados
-dentro del plazo de un año contado desde la
-fecha de legalización del documento de
-destinación respectivo, o de tres años, en caso
-de constatarse la existencia de dolo o uso de
-documentación maliciosamente falsa en las
-declaraciones presentadas al Servicio.
+destinación aduanera después de su legalización,
+cuando se determine que se cobraron menores
+derechos, impuestos, tasas o gravámenes que
+los que correspondía aplicar (artículo 92 bis
+Ordenanza de Aduanas).
+Estos cargos deberán ser formulados y
+notificados dentro del plazo de dos años,
+contado desde la fecha de la legalización de
+la declaración, salvo tratándose de cargos que
+resulten de la verificación de origen para
+la aplicación de regímenes arancelarios
+preferenciales contemplados en convenios o
+tratados internacionales, en cuyo caso los
+cargos podrán formularse hasta por el plazo
+que los distintos acuerdos o convenios
+consideren para la conservación de los
+documentos que sirven de base al origen
+preferencial de las mercancías. Asimismo, en
+el caso de importación de mercancías que
+tengan la condición de bienes de capital
+conforme a lo dispuesto en la ley Nº 18.634,
+y en todos aquellos casos en que una ley
+especial establezca requisitos cuyo
+incumplimiento implique la formulación de
+cargos, ésta podrá ser efectuada en el plazo
+que dichas leyes especiales contemplen. En
+caso de declaraciones que amparen regímenes
+suspensivos de derechos, el plazo se contará
+desde la fecha de legalización de la
+declaración definitiva que cancela la
+declaración suspensiva.
+En el caso que se constatare la existencia de
+dolo o uso de documentación maliciosamente
+falsa en las declaraciones presentadas al
+Servicio, el plazo de dos años se ampliará a
+cinco.
+Estos cargos tendrán mérito ejecutivo y su
+cobro se sujetará a las normas procesales
+establecidas en el Código Tributario.
 O Cobro de reintegros ley 18.480, ley 18.708 y
 ley 19.420 indebidamente percibidos. Los cargos
 confeccionados de conformidad a estas leyes
@@ -1222,21 +1249,24 @@ Director Regional o Administrador de Aduana para su
 firma, la que deberá materializarse dentro del
 plazo de tres días hábiles.
 Notificación del Cargo.
-Diariamente los funcionarios del Subdepartamento de
-Revisión de Cargos y Denuncias que actuarán con el
-perfil "departamento técnico" en el sistema DECARE,
-deberán ingresar al sistema para notificar los
-cargos que se encuentren en el estado "aprobados
-con resolución". La notificación se realizará por
-carta certificada, mediante el envío al afectado de
-un ejemplar del formulario de cargo y demás
-documentos del expediente digital que lo fundan. La
-notificación deberá efectuarse dentro de los quince
-días hábiles siguientes a la fecha de la resolución
-que aprueba el cargo, la cual se entenderá
-practicada al tercer día de expedida dicha carta,
-debiendo registrarse la fecha de su envío en el
-sistema.
+Diariamente los funcionarios del Subdepartamento
+de Revisión de Cargos y Denuncias que actuarán con
+el perfil "departamento técnico" en el sistema
+Decare, deberán ingresar al sistema para notificar
+los cargos que se encuentren en el estado
+"aprobados con resolución".
+La notificación del cargo se deberá realizar por
+carta certificada, mediante el envío, al
+consignatario o importador, de un ejemplar del
+formulario de cargo y demás documentos del
+expediente digital que lo fundan dirigida al
+domicilio señalado en el documento de destinación
+aduanera, debiendo remitirse además una copia del
+cargo referido al despachador. La notificación
+deberá efectuarse dentro de los quince días hábiles
+siguientes a la fecha de la resolución que aprueba
+el cargo y se entenderá practicada al tercer día de
+expedida dicha carta.
 Por otra parte, si el cargo tiene denuncia asociada
 por concepto del artículo 174 de la Ordenanza de
 Aduanas, el encargado de audiencia con perfil
@@ -1244,13 +1274,16 @@ Aduanas, el encargado de audiencia con perfil
 al infractor, de acuerdo a lo regulado en el
 numeral 2.3.1.4 y 2.3.2.7 de este capítulo.
 Reclamación del Cargo.
-Los cargos formulados por el Servicio, de
-conformidad al artículo 117º de la Ordenanza de
-Aduanas, podrán ser reclamados dentro del plazo de
-90 días hábiles contados desde la fecha de
-notificación, para cuyos efectos el interesado
-deberá presentar ante el correspondiente Tribunal
-Tributario y Aduanero su reclamación.
+Los cargos formulados por el Servicio podrán ser
+reclamados de conformidad a lo dispuesto en el
+artículo 117º de la Ordenanza de Aduanas, no siendo
+preciso para interponer la reclamación, el pago
+previo de los derechos, impuestos, tasas o
+gravámenes. Estos cargos deberán ser reclamados
+dentro del plazo de 90 días hábiles, contados desde
+la fecha de notificación, para cuyos efectos, el
+interesado deberá presentar su reclamación ante
+el correspondiente Tribunal Tributario y Aduanero.
 La tramitación de ésta se deberá realizar de
 acuerdo a las normas contempladas en el Título VI
 del Libro II de la Ordenanza de Aduanas.
@@ -2486,8 +2519,8 @@ exceso, como consecuencia de la modificación de una
 Declaración de Ingreso,
 a) El Despachador deberá:
 o Presentar ante la Aduana de tramitación del
-documento respectivo, dentro del plazo de un
-año a contar de la fecha de legalización de la
+documento respectivo, dentro del plazo de dos
+años a contar de la fecha de legalización de la
 declaración correspondiente, una Solicitud de
 Modificación a Documento Aduanero mediante la
 cual solicita la corrección del documento de
