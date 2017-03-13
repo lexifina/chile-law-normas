@@ -1,0 +1,1 @@
+Artículo cuarto.- Las sociedades de agentes de aduanas constituidas a la fecha de publicación de esta ley deberán dar cumplimiento a lo dispuesto en la letra b) del artículo 198 de la Ordenanza de Aduanas, modificado por el presente texto legal, dentro del plazo de tres años desde su entrada en vigencia.
