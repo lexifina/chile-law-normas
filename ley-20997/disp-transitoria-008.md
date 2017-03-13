@@ -1,0 +1,1 @@
+Artículo octavo.- Facúltase al Presidente de la República para dictar, en el plazo de un año, un decreto con fuerza de ley que contenga el texto refundido, coordinado y sistematizado de la Ordenanza de Aduanas."

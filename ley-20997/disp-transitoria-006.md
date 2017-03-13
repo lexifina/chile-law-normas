@@ -1,0 +1,2 @@
+Artículo sexto.- Las modificaciones a la partida 00.33 del Arancel Aduanero introducidas por esta ley entrarán en vigencia tres meses después de su publicación.
+A su vez, las normas sobre franquicias de tripulantes que por esta ley se establecen regirán un año después de su publicación. Dentro de dicho plazo, el Servicio Nacional de Aduanas deberá implementar el sistema electrónico necesario para su control.
