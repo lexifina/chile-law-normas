@@ -1,0 +1,2 @@
+1º Desígnase a doña Gloria Andrea Pinto-Agüero Corominas, RUT Nº 11.476.783-2, a contar desde la fecha de la presente resolución, como representante titular en el Comité Técnico Público-Privado de Exportación de Servicios y a don Rodrigo Aranda Lagos, RUT Nº 7.560.656-7, a contar desde la fecha de la presente resolución, como alterno en el mismo Comité.
+2º Por razones de buen servicio, las personas designadas asumirán sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
