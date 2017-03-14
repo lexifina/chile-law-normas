@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto N° 7, de 2016, del Ministerio de Agricultura , que establece tabla de costos para el año 2016, que fija los valores de las actividades que se bonificarán en el marco del Sistema de Incentivo para Sustentabilidad Agroambiental de los Suelos Agropecuarios.
