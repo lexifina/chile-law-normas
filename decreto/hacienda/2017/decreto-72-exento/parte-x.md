@@ -1,0 +1,2 @@
+1°.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la Ley N° 18.502 , que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3° de la ley N° 20.765 :
+4°.- Publíquese en la web institucional del Ministerio de Hacienda, a través de un informe técnico, lo decretado a través de este acto, de conformidad a lo dispuesto en el artículo 5° de la ley N° 20.765.
