@@ -1,0 +1,10 @@
+LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS, INTEGRADOS POR PERSONAS DEL REGISTRO DE FAMILIAS DEL PROGRAMA CAMPAMENTOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, DE LAS REGIONES QUE INDICA, EN LOS MESES DE MAYO, AGOSTO Y SEPTIEMBRE DE 2017
+Santiago, 10 de marzo de 2017.- Hoy se resolvió lo que sigue:
+Núm. 2.200 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011 , y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda.
+b) La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones.
+c) La resolución exenta N°4.424 (V. y U.), de fecha 18 de junio de 2016, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos, integrado por familias del Registro de Familias del Programa de Campamentos del Ministerio de Vivienda y Urbanismo, de las regiones que indica, en los meses de septiembre, octubre, noviembre y diciembre, de 2016, y
+Considerando:
+La necesidad de dar pronta solución habitacional a las familias que forman parte del Registro de Familias del Programa Campamentos del Ministerio de Vivienda y Urbanismo, de las regiones de Antofagasta, de Atacama, de Valparaíso, Metropolitana de Santiago, del Biobío, de Los Ríos y de Los Lagos, dicto la siguiente
+Resolución:
