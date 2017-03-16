@@ -1,6 +1,6 @@
 # Decreto 487 de 1999, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESION DE SERVICIO PUBLICO TELEFONICO A WILL S.A.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146191&idVersion=1999-10-27>
-- Date: 1999-10-27 (LeyChile (BCN), versión «Texto Original» vigente desde el 27 de octubre de 1999 (1999-10-27); publicada en el Diario Oficial el 27 de octubre de 1999, promulgada el 13 de septiembre de 1999)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146191&idVersion=2017-03-16>
+- Date: 2017-03-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de marzo de 2017 (2017-03-16))
 - Text layer: html
 - Units: full text (no article headings found)
