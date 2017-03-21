@@ -1,0 +1,1 @@
+Artículo 2° transitorio. La tasa de costo de capital aplicable a los chequeos de rentabilidad económica correspondientes al ejercicio de los años calendario 2016 y 2017, será la fijada mediante resolución por la Comisión y se encontrará incluida en el informe técnico para el primer cuatrienio a que se refiere el artículo 32 de la Ley de Servicios de Gas.
