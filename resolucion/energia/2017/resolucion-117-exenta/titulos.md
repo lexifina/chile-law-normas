@@ -1,0 +1,10 @@
+Artículo primero. Establézcanse las siguientes normas para la determinación de la Tasa de Costo Anual de Capital, y especialmente del factor individual por zona de concesión, referidos en el artículo 32 de la Ley de Servicios de Gas:
+1. ALCANCE GENERAL
+2. RIESGO SISTEMÁTICO
+3. TASA DE RENTABILIDAD LIBRE DE RIESGO
+4. PREMIO POR RIESGO DE MERCADO
+5. FACTOR INDIVIDUAL POR ZONA DE CONCESIÓN
+6. INFORME TÉCNICO TASA DE COSTO ANUAL DE CAPITAL
+7. ACTUALIZACIÓN TASA DE COSTO ANUAL DE CAPITAL PARA CHEQUEO DE RENTABILIDAD
+8. TASA DE COSTO DE CAPITAL PARA FIJACIÓN DE PRECIOS
+9. DISPOSICIONES TRANSITORIAS
