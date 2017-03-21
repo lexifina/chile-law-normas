@@ -1,0 +1,1 @@
+Artículo 3° transitorio. Los componentes de premio por riesgo y riesgo sistemático de la tasa de costo de capital para los dos años señalados en el artículo precedente, se determinarán mediante la misma metodología utilizada para determinar la tasa de costo de capital del primer cuatrienio, pero considerando una fecha base de referencia de cálculo al 31 de diciembre de 2015.
