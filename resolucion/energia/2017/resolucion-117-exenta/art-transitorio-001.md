@@ -1,0 +1,1 @@
+Artículo 1° transitorio. Antes del 31 de julio de 2017, la Comisión deberá emitir el informe técnico preliminar que fija la tasa de costo de capital aplicable al cuatrienio 2018-2021, de conformidad a lo dispuesto en el artículo 32 de la Ley de Servicios de Gas.
