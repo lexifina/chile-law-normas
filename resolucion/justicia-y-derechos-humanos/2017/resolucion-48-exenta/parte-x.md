@@ -1,4 +1,4 @@
-1.- Créase, a contar del 10 de febrero de 2017, la Oficina de Registro Civil e Identificación Placilla, dentro de la circunscripción de Placilla, ubicada en Calle Óscar Gajardo Nº 2250, Placilla, provincia de Colchagua y Región del Libertador Bernardo O'Higgins.
+1.- Créase la Oficina de Registro Civil e Identificación Placilla, dentro de la circunscripción de Placilla, ubicada en calle Óscar Gajardo N° 2250, Placilla, Provincia de Colchagua y Región del Libertador Bernardo O'Higgins, debiendo iniciar sus funciones a contar del 1 de mayo de 2017.
 2.- Fíjanse los límites de la circunscripción de Registro Civil de Placilla, y modifíquense los de la circunscripción de Nancagua en la forma que se indica a continuación:
 A) Circunscripción de Placilla.- Cuyos límites son:
 Al Norte: La línea de cumbres que limita por el norte la hoya del río Tinguiririca, desde el trigonométrico cerro El Tigre hasta la loma del Pangalillo, pasando por el morro El Águila, el trigonométrico Ortigas y los portezuelos Quilicura y de La Higuera.
