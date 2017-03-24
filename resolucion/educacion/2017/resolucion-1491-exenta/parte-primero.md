@@ -1,0 +1,2 @@
+Artículo primero: Apruébase el siguiente calendario de admisión escolar para la postulación del año 2017 y admisión del año 2018, de establecimientos que reciben subvención o aportes del Estado de la I Región de Tarapacá, IV Región de Coquimbo, VI Región del Libertador General Bernardo O'Higgins, X Región de Los Lagos y XII Región de Magallanes y la Antártica Chilena, según lo dispuesto en el decreto con fuerza de ley Nº 1, de 2016, del Ministerio de Educación, según las actividades, fechas y períodos que comprende y que a continuación se detallan:
+.
