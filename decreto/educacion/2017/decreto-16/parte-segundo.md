@@ -1,0 +1,1 @@
+Artículo segundo: Impútase el gasto que irroguen los respectivos actos administrativos que transfieran los recursos antes señalados a la partida 09.01.20.24.01.265 de la Ley N° 20.981 de Presupuestos del Sector Público para el año 2017.
