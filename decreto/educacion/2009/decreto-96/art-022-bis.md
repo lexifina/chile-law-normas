@@ -1,1 +1,1 @@
-Artículo 22º bis: Facúltase al jefe del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas para suscribir los convenios, señalados en los artículos 13º y 17º del presente reglamento, y los actos administrativos que los aprueben.
+Artículo 22º bis: Derogado
