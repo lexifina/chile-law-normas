@@ -1,0 +1,1 @@
+Artículo transitorio: Las derogaciones dispuestas en los numerales 13, 14 b y 15 del artículo único del presente decreto regirán, a partir de la entrada en vigencia del reglamento que regule el Título II del decreto con fuerza de ley Nº 1 de 1996, del Ministerio de Educación.
