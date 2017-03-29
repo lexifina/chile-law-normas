@@ -1,0 +1,7 @@
+1.- Apruébase, en todas sus partes, Modificación Nº 1 del Plan Regulador Comunal de Quinta de Tilcoco , en el siguiente sentido;
+Modifíquese e incorpórese en el artículo 26 de la Ordenanza Local del Plan Regulador Comunal de Quinta de Tilcoco, la descripción de las nuevas vías que se incorporan como parte de la vialidad estructurante, según se describe a continuación:
+TEMA: AJUSTES A LA DESCRIPCIÓN DE LA VIALIDAD ESTRUCTURANTE
+.
+2.- Publíquese en el Diario Oficial, el texto íntegro del presente decreto, y el texto Modificatorio de la Ordenanza Local del Plan Regulador Comunal de la "Modificación N° 1 del Plan Regulador Comunal de Quinta de Tilcoco", que modifica la Ordenanza Local del Plan Regulador vigente.
+3.- Inscríbase, por parte del Asesor Jurídico, el presente decreto y el Texto Modificatorio de la Ordenanza Local, que contiene la modificación del Plan Regulador Comunal de Quinta de Tilcoco, correspondiente a la "Modificación N° 1 del Plan Regulador Comunal de Quinta de Tilcoco" en el Registro correspondiente del Conservador de Bienes Raíces de Rengo.
+4.- Remítase, para su correspondiente archivo, por parte de la Directora de Obras, el texto modificatorio que componen la "Modificación N° 1 del Plan Regulador Comunal de Quinta de Tilcoco", a la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Libertador Bernardo O'Higgins, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, a la Dirección de Obras Municipales y a la Secretaría de Planificación Comunal.
