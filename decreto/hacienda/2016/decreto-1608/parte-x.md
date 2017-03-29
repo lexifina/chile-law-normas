@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 14 de noviembre de 2016, la renuncia voluntaria presentada por don Renzo Galgani Fonseca, RUT Nº 15.175.890-8, al cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la VIII Región del Biobío.
+2º. Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
