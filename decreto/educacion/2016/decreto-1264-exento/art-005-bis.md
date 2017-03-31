@@ -1,0 +1,1 @@
+Artículo 5º bis: Deróganse las disposiciones contenidas en los decretos exentos Nos 77, de 1999; 83, de 2000; 1.358, de 2011; 169, de 2014 y 2.398, de 2015, todos del Ministerio de Educación, relativas a los programas de estudio señalados en los artículos 2º bis y 2º ter del presente decreto, para 1º y 2º año de educación media.
