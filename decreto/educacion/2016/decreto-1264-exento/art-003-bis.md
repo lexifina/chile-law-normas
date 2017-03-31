@@ -1,0 +1,1 @@
+Artículo 3º bis: Declárese oficial la versión de los programas de estudio para 1º y 2º año de Educación Media, correspondientes a las asignaturas indicadas en los artículos 2º bis y 2º ter del presente decreto, que el Ministerio de Educación pondrá a disposición de todos los establecimientos educacionales, a través de su página web (www.mineduc.cl).
