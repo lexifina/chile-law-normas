@@ -1,0 +1,1 @@
+Artículo primero.- La presente ley entrará en vigencia el día primero del séptimo mes posterior a su publicación en el Diario Oficial, sin perjuicio de las excepciones que se contemplan en las normas siguientes.
