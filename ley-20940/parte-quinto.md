@@ -1,0 +1,1 @@
+Artículo quinto.- El delegado del personal que hubiere sido elegido antes de la publicación de esta ley podrá permanecer en sus funciones hasta expirar el período para el cual fue elegido y gozará del fuero a que se refiere el artículo 243 del Código del Trabajo.
