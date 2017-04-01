@@ -1,0 +1,1 @@
+Artículo séptimo.- El reglamento señalado en el artículo 385 del Código del Trabajo y los reglamentos señalados en los artículos 2° y 11 de esta ley deberán dictarse dentro del plazo de seis meses contado desde su publicación en el Diario Oficial.
