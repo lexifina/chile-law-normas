@@ -1,5 +1,5 @@
 TÍTULO PRELIMINAR Normas comunes
-TÍTULO I Decretos y resoluciones relativos a personal
+TÍTULO I Decretos y resoluciones relativos a personal Derogado.
 TÍTULO II Decretos y resoluciones relativos a materias financieras y económicas
 TÍTULO III Decretos y resoluciones relativos a contrataciones
 TÍTULO IV Decretos y resoluciones relativos a atribuciones generales
