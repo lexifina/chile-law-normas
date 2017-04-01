@@ -1,0 +1,1 @@
+Artículo sexto.- Otórgase el plazo de un año, a contar de la fecha de entrada en vigencia de la presente ley, para que las organizaciones sindicales vigentes a dicha fecha procedan a adecuar sus estatutos a las disposiciones contenidas en ella.
