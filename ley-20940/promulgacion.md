@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 29 de agosto de 2016.- MICHELLE BACHELET JERIA, Presidenta de la República.- Ximena Rincón González, Ministra del Trabajo y Previsión Social.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Javiera Blanco Suárez, Ministra de Justicia y Derechos Humanos.
+Lo que transcribo a usted para su conocimiento.- Francisco Javier Díaz Verdugo, Subsecretario del Trabajo.
