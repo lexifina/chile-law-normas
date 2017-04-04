@@ -1,0 +1,1 @@
+Artículo segundo.- En caso de contradicción entre las disposiciones de la presente ley y lo establecido en los respectivos Convenios de Igualdad de Oportunidades y Excelencia Educativa, primarán las disposiciones de ésta. Los convenios vigentes a la fecha de la publicación de esta ley deberán adecuarse a sus disposiciones.
