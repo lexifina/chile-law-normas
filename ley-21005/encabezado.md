@@ -1,0 +1,4 @@
+LEY NÚM. 21.005
+MODERNIZA EL CONSEJO NACIONAL DE TELEVISIÓN, CONCEDE LAS ASIGNACIONES QUE INDICA Y DELEGA FACULTADES PARA FIJAR SU PLANTA DE PERSONAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
