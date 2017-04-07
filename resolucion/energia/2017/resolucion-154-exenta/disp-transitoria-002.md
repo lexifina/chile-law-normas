@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución se aplicará, de acuerdo a lo establecido en el artículo vigésimo transitorio de la ley N° 20.936, hasta la entrada en vigencia del respectivo reglamento de la Ley General de Servicios Eléctricos.
