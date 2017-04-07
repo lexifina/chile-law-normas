@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Reconocimiento Mutuo de Títulos Profesionales y Grados Académicos de Educación Superior entre la República de Chile y la República del Ecuador, suscrito en la Ciudad de Quito, República del Ecuador, el 15 de octubre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
