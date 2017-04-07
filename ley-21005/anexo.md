@@ -1,0 +1,8 @@
+Tribunal Constitucional
+Proyecto de ley que Moderniza el Consejo Nacional de Televisión, concede las asignaciones que indica y delega facultades para fijar su planta de personal, correspondiente al boletín Nº 10922-05
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del inciso segundo del artículo 3 permanente y del artículo séptimo transitorio del proyecto de ley, y por sentencia de 16 de marzo de 2017, en los autos Rol Nº 3347-17-CPR.
+Se resuelve:
+1º. Que las disposiciones contenidas en el artículo 3 permanente, inciso segundo, y en el artículo tercero transitorio del proyecto de ley remitido por el Congreso Nacional, no son contrarias a la Constitución Política.
+2º. Que las disposiciones contenidas en el artículo séptimo transitorio, letra b), inciso segundo; letra d), y letra e), inciso segundo, del proyecto de ley remitido por el Congreso Nacional, no son contrarias a la Constitución Política, en el entendido expresado en los considerandos decimoprimero a vigesimoprimero de esta sentencia.
+3º. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el artículo séptimo transitorio, letra a), letra b), inciso primero, letra c), letra e), inciso primero, y letra f) del proyecto de ley, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 16 de marzo de 2017.- Rodrigo Pica Flores, Secretario.
