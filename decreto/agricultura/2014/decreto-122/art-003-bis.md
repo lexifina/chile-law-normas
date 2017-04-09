@@ -1,0 +1,3 @@
+Artículo 3° bis: De las transacciones
+Cuando el agroindustrial o intermediario afirme que el producto transado no corresponde a una primera transacción, deberá proporcionar información que permita comprobar sus dichos. En su defecto, se entenderá que se trata de la primera transacción.
+Para los efectos indicados en el inciso precedente, se estimará que es información suficiente, un documento que acredite el lugar de recepción o el lugar de determinación de cantidad, masa o volumen, tal como la guía de recepción del agroindustrial o intermediario que realizó la primera transacción, la liquidación del pago al productor, la guía de despacho que declare que es segunda transacción e incluya el lugar de recepción y/o acopio del intermediario, u otros.
