@@ -1,0 +1,1 @@
+Artículo segundo: El Ministerio del Deporte será el encargado de liderar y articular la implementación la Política Nacional de Actividad Física y Deporte, realizar su seguimiento e informar anualmente de sus avances al Consejo Nacional del Deporte y al Consejo de la Sociedad Civil del Ministerio del Deporte.
