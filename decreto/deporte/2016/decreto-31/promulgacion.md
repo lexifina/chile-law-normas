@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Natalia Riffo Alonso, Ministra del Deporte.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Adriana Delpiano Puelma, Ministra de Educación.- Ximena Rincón González, Ministra del Trabajo y Previsión Social.- Carmen Castillo Taucher, Ministra de Salud.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Nicole Sáez Pañero, Subsecretaria del Deporte.
