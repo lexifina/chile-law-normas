@@ -1,0 +1,1 @@
+Artículo cuarto: Será competencia del Ministerio del Deporte articular y desarrollar un Sistema Nacional de Actividad Física y Deporte, vinculando las distintas acciones del conjunto de actores públicos y privados en el corto, mediano y largo plazo, proyectando estratégicamente el trabajo interministerial, intersectorial e interinstitucional a nivel nacional, regional y comunal.
