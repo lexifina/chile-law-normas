@@ -1,0 +1,1 @@
+Por resolución exenta N° 126, de 3 marzo de 2017, el Director Nacional del Instituto de Previsión Social, delega en funcionarios del Centro de Atención Previsional Integral IPS Chaitén, la facultad de operar la Cuenta Corriente Giradora Local N° 83800004805, del Banco del Estado de Chile, Sucursal Chaitén.
