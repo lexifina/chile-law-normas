@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile y Japón para Eliminar la Doble Imposición con Relación a los Impuestos sobre la Renta y para Prevenir la Evasión y Elusión Fiscal y su Protocolo, suscritos en Santiago, el 21 de enero de 2016; cúmplanse y publíquense copias autorizadas de sus textos en el Diario Oficial.
