@@ -1,0 +1,2 @@
+Artículo único.- Declárase Monumento Nacional en la categoría de Monumento Histórico, al "Sitio de Memoria Cuartel Borgoño de la Central Nacional de Informaciones", ubicado en calle General Borgoño N° 1052, 1054 y 1154, comuna de Independencia, provincia de Santiago, Región Metropolitana.
+El área protegida relativa al monumento histórico, tiene una superficie aproximada de 9.613,55 mts.2 como se grafica en el polígono A - B - C - D - A del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
