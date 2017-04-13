@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Arrau-Méndez" en la comuna de Parral, provincia de Linares, VII Región del Maule, cuyo territorio jurisdiccional será: Al Norte, límite comuna Cauquenes; al Sur, desde intersección de línea férrea con estero Parral. Siguiendo por línea férrea hasta su intersección con ruta L816 (cruce L836 Torca). Por ruta L816 (cruce L836 Torca), hasta su fin y prolongando con línea imaginaria hasta límite con comuna Ñiquén; al Este, Estero Parral, y al Oeste, límite con comuna Cauquenes.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Parral, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Arrau-Méndez.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Arrau-Méndez.
+4º Publíquese dentro del 5º día en el Diario Oficial.
