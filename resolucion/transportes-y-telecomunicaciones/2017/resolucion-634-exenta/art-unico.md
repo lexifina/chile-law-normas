@@ -1,0 +1,4 @@
+Artículo único.- Reemplácese el texto de la Disposición Única Transitoria de la resolución exenta Nº 1.474, de 2016 , y sus modificaciones, por el siguiente:
+"Las exigencias establecidas en la presente resolución comenzarán a regir el 1º de julio de 2017, considerando el procedimiento de homologación establecido en la resolución exenta Nº 1.463 de 2016.
+Para efectos de lo anterior, la sala común o lugar físico destinado a la ejecución de la Homologación SAE, a cargo de las concesionarias de servicio público telefónico móvil y/o de transmisión de datos móviles, deberá estar en condiciones de ser utilizada para la ejecución de las pruebas correspondientes a más tardar el 14 de abril de 2017.
+El sello previsto en el artículo 6º de la resolución exenta Nº 3.261 de 2012, permanecerá vigente, en caso de ser procedente de conformidad a la citada resolución, hasta la entrada en vigencia del sello definitivo establecido en la resolución exenta Nº 1.463.".
