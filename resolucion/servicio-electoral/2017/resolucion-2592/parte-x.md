@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Buenos Aires" en la comuna de Parral, provincia de Linares, VII Región del Maule, cuyo territorio jurisdiccional será: Al Norte, límite comunal con comuna de Retiro; al Sur, Estero Parral hasta su intersección con el límite de comuna de Retiro; al Este, límite comunal con comuna Retiro, y al Oeste, Estero Parral.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Parral, en el sentido que ésta será competente en todo su territorio definido excepto, en el asignado a la nueva circunscripción Buenos Aires.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Buenos Aires.
+4º Publíquese dentro del 5º día en el Diario Oficial.
