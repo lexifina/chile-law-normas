@@ -1,0 +1,20 @@
+1. Llámase a postulación en condiciones especiales a la población adulto mayor para el otorgamiento de subsidios habitacionales del Programa Habitacional para el Arriendo de Vivienda, conforme a las disposiciones del DS N° 52 (V. y U.), de 2013 .
+2. Las postulaciones se recibirán a partir del 2 de mayo y hasta el 31 de julio de 2017, ambas fechas inclusive, período en que los Servicios de Vivienda y Urbanización (Serviu) de todas las regiones procederán directamente a la recepción de solicitudes de postulación e ingreso al sistema computacional respectivo con los documentos que deban acompañarlas.
+3. La selección se realizará con las personas que hubieren efectuado válidamente su postulación en las fechas indicadas en el número precedente.
+4. Para postular al llamado a que se refiere el número 1 de esta resolución exenta, los postulantes deberán cumplir las siguientes condiciones especiales:
+4.1. Ser adulto mayor de más de 60 años al momento de postular, o cumplirlos durante este año calendario. Lo anterior se acreditará presentando Cédula de Identidad vigente.
+4.2. Los postulantes al presente llamado serán eximidos de los siguientes requisitos y liberados de las condiciones que se indican, establecidos en el DS N° 52 (V. y U.), de 2013:
+4.2.1. De contar con el ahorro mínimo dispuesto en el artículo 6°.
+4.2.2. De contar con el mínimo de ingresos que dispone la resolución exenta a que se refiere el artículo 7°, exigiéndose a los postulantes la acreditación de un ingreso mínimo equivalente a 3,8 Unidades de Fomento.
+4.2.3. De los montos y límites en el valor del subsidio establecidos en el artículo 5°.
+4.2.4. De la necesidad de egresar del Programa de Subsidio de Arriendo y del plazo para postular al Programa Fondo Solidario de Elección de Vivienda dispuesto en el artículo 54.
+4.2.5. De la prohibición relativa a estar postulando a otro programa habitacional, respecto del Programa Fondo Solidario de Elección de Vivienda, establecida en la letra g. del artículo 21.
+5. Establécese que, junto con los factores de puntaje dispuestos en el artículo 25 del DS N° 52 (V. y U.), de 2013, se otorgará un puntaje adicional conforme lo señala la siguiente tabla:
+.
+6. El valor máximo del subsidio destinado a cada beneficiado se definirá conforme al porcentaje de vulnerabilidad indicado en su Registro Social de Hogares acreditado al postular. En consecuencia, los montos de subsidio que se les otorgarán y el valor del copago que tendrán que realizar los beneficiados, son los definidos en la siguiente tabla:
+.
+7. Adicionalmente a los montos antes indicados, los postulantes seleccionados, tendrán 1 Unidad de Fomento destinada al pago de gastos operacionales a que se refiere el artículo 50 bis, del DS N° 52 (V. y U.), de 2013.
+8. El monto total que se destinará al financiamiento del subsidio en el presente llamado, conforme a las disposiciones del DS N° 52 (V. y U.), de 2013, será de 233.472 Unidades de Fomento correspondientes a 1.191 subsidios.
+9. Exímese al presente llamado del cumplimiento de la condición establecida en la letra b. del artículo 15 del DS N° 52 (V. y U.), de 2013, relativa a la necesidad de distribuir regionalmente el número de personas que se podrán seleccionar.
+10. El monto mensual de la renta de arrendamiento que se podrá acordar en los contratos que se celebren por los beneficiarios del presente llamado en todo el país, no podrá superar las 8,6 Unidades de Fomento, según el valor que tenga ésta a la fecha de la suscripción del contrato, a excepción de los contratos que se celebren en las comunas de Arica, Iquique, Alto Hospicio, Antofagasta, Calama, Copiapó, Isla de Pascua, Juan Fernández, Coyhaique, Aysén y Punta Arenas, en que el monto de la renta de arrendamiento podrá ser de hasta 10 Unidades de Fomento.
+11. Establécese que en todo aquello que no se encuentre regido por el presente llamado, prevalecerá lo dispuesto en el DS N° 52 (V. y U.), de 2013, y sus modificaciones, que regula el Programa de Subsidio de Arriendo de Vivienda.
