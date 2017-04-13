@@ -1,0 +1,17 @@
+1.- Derógase la resolución exenta Nº 176 de fecha 11 de marzo de 2015.
+2.- Fíjense los valores que a continuación se indican por concepto de costos directos de reproducción para atender las solicitudes de acceso a la información, los que se reajustarán anualmente de acuerdo a la variación del IPC.
+.
+Solo se cobrarán las impresiones, cuando el número a reproducir sea superior a 10 fotocopias.
+3.- El procedimiento para el cobro y registro de costos asociados a las solicitudes de información, será el siguiente:
+3.1 Recibida la solicitud de información por el SIAC, esta será remitida vía mail al Departamento que corresponda derivar, según el contenido de la solicitud, el que calculará los costos involucrados en cada solicitud de información.
+3.2 Una vez determinados los costos asociados a la solicitud de información, por el Departamento correspondiente, esta será derivada a la oficina OIRS.
+3.3 El encargado de SIAC deberá notificar dicho valor al peticionario de la información, el que tendrá un plazo de 10 días hábiles contados desde la fecha de notificación, para efectuar el pago del valor indicado. Si en dicho plazo no se efectúa el pago correspondiente, la obligación de entregar la información solicitada se suspende en tanto el interesado no cancele los costos y valores.
+3.4 Los costos de reproducción deberán ser pagados de la forma que sigue:
+. Directamente en Caja del Serviu, ubicada en Departamento de Administración y Finanzas.
+. Depósito bancario, a nombre de Serviu Región de Atacama, cuenta corriente N° 12109055717 del Banco Estado.
+. Transferencia electrónica, a nombre de Serviu Región de Atacama, RUT N° 61.815.000-3, cuenta corriente N° 12109055717 del Banco Estado.
+3.5 Realizado el pago del valor establecido, el Departamento de Administración y Finanzas entregará un comprobante de pago al requirente, documentos el cual debe constar el número de solicitud de información, cuya exhibición bastará para la entrega de los antecedentes solicitados por parte de oficina OIRS, a partir de la fecha indicada más adelante.
+3.6 Las copias de la documentación requerida se encontrarán a disposición del solicitante a partir del quinto día hábil siguiente a contar de la exhibición en la oficina OIRS del comprobante de pago emitido por el Departamento de Administración y Finanzas.
+3.7 El solicitante tendrá un plazo de 30 días hábiles para retirar la información solicitada. Si se dispuso su entrega en forma personal, deberá manifestar su conformidad por escrito en el acta de entrega de información respectiva.
+3.8 Déjese constancia que conforme al artículo 18 de la Ley N° 20.285, sobre acceso a la información pública, y el artículo 20 del decreto supremo N° 13, de 2009, de la Secretaría General de la Presidencia, la obligación del Servicio de Vivienda y Urbanización de la Región de Atacama de entregar la información requerida por el medio solicitado se suspende en tanto el interesado no pague los valores a que se refiere el resuelvo anterior, quedando sin efecto la solicitud de acceso si los valores finalmente no se pagan dentro del plazo señalado en el punto 3.3.
+3.9 No se solicitará pago alguno cuando la información sea remitida al solicitante telefónicamente (ejemplo: correo electrónico), excepto cuando para su envío se requiera fotocopiar la información para posteriormente escaneada, cobrándose en este valor de la fotocopia, según tabla que señala en resuelvo anterior; o cuando el solicitante aporte el medio para su almacenamiento (como CD, DVD, pendrive, etc.).
