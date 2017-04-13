@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Huertos Familiares" en la comuna de Tiltil, provincia de Chacabuco, Región Metropolitana, cuyo territorio jurisdiccional será: Al Norte, Tranque ovejería en su borde sur en línea recta hacia la Ruta 5 Norte y límite con la comuna de Colina; al Sur, Límite comunal comuna de Colina; al Este, Límite comunal comuna de Colina; al Oeste, Ruta 5 Norte.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Tiltil, en el sentido que ésta será competente en todo su territorio definido, excepto, en el asignado a la nueva circunscripción Huertos Familiares.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Huertos Familiares.
+4º Publíquese dentro del 5° día en el Diario Oficial.
