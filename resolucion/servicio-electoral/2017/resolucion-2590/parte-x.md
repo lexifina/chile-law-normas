@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Pencahue-Batuco" en la comuna de Pencahue, provincia de Talca, VII Región del Maule, cuyo territorio jurisdiccional será: Al Norte, límite con la comuna de Curepto; al Sur, línea de Altas Cumbres de Serranía Sur; al Este, línea de Altas Cumbres de Serranía Este, y al Oeste, límite con las comunas de Curepto y Constitución.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Pencahue, en el sentido que ésta será competente en todo su territorio definido, excepto en el asignado a la nueva circunscripción Pencahue-Batuco.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Pencahue-Batuco.
+4º Publíquese dentro del 5º día en el Diario Oficial.
