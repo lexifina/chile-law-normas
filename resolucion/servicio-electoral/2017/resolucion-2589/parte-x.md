@@ -1,0 +1,1 @@
+Determínase el número total de Consejeros Regionales por Circunscripción Provincial, para la Elección de Consejeros Regionales a realizarse el día 19 de noviembre de 2017, según cantidades que se indican en el anexo adjunto, que forma parte integrante de la presente resolución.
