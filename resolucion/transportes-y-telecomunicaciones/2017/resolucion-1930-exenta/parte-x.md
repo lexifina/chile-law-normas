@@ -1,0 +1,5 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 25 de marzo de 2017 y hasta el 27 de junio de 2017, entre el Km. 2,640 al Km 3,270, de Ruta G-654 (Camino Chocalán - Carmen Bajo), sector Puente La Vega, comuna de Melipilla.
+Podrán circular excepcionalmente en el tramo señalado los vehículos de emergencia, los destinados a cumplir funciones en obras relacionadas con el proyecto mencionado y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento.
+2.- Dese estricto cumplimiento a las observaciones y especificaciones establecidas en el Ord. SM/AGD/Nº 1863, de 6 de marzo de 2017, de esta Secretaría Regional.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
