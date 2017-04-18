@@ -1,0 +1,1 @@
+Artículo 22º bis. Las instituciones u organismos mencionados en el artículo 2º del presente Reglamento, deberán comunicar a las otras instituciones de hechos que den lugar a la inhabilidad sobreviniente, suspensión o eliminación que afecte a alguno de sus proveedores registrados, tan pronto tomen conocimiento de estos, para que adopten las medidas pertinentes.
