@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Extradición entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito en Washington, el 5 de junio de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
