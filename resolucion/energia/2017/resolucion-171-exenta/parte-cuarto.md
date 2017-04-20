@@ -1,0 +1,1 @@
+Artículo cuarto: Comunica nuevos valores del CFLD producto de la indexación de los valores base, establecidos en el artículo segundo de la presente resolución, para el SIC, SING y SSMM, por los siguientes:

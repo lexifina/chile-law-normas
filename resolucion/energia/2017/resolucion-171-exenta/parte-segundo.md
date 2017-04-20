@@ -1,0 +1,1 @@
+Artículo segundo: Comunica valores base del CFLD determinados a partir del estudio denominado "Costo de Falla de Corta y Larga Duración SIC, SING y SSMM". Los valores base para el SIC, SING y SSMM corresponden a los siguientes:
