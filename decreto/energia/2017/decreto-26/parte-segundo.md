@@ -1,0 +1,2 @@
+Segundo. El proyecto contempla la distribución de GNL gasificado proveniente de una PSR, la cual estará ubicada en la Avenida La Playa N° 79, sector Barrancas, Rol N° 5326-5, de la comuna de San Antonio, según se muestra en plano N° ZS-SANT-4 "Plano General de las Obras Sector 2 Zona de Servicio para Distribución de Gas Comuna de San Antonio", en Revisión 5. Los vértices que definen el área de instalación de la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+.
