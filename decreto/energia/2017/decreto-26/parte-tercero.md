@@ -1,0 +1,2 @@
+Tercero. El punto de inyección de suministro a la red de distribución se proyecta ejecutar en la comuna de San Antonio, de acuerdo con lo indicado en el plano N° ZS-SANT-4 "Plano General de Obras Sector 2 Zona de Servicio para Distribución de Gas Comuna de San Antonio", en Revisión 5. El lugar donde se proyecta el punto de inyección se indica en la Tabla 2, coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+.
