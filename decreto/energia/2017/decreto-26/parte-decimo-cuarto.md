@@ -1,0 +1,1 @@
+Décimo cuarto. La inversión total estimada por Metrogas S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en la zona solicitada en la comuna de San Antonio, asciende a un total de UF 129.421, proyectada a un horizonte de 20 años.
