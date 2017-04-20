@@ -1,0 +1,1 @@
+Séptimo. La red de distribución estructurante de 160 mm y 110 mm de diámetro tendrá una longitud aproximada de 5.570 metros, en tubería de polietileno PE 80. Por otra parte, la red de distribución terciaría de 50 mm de diámetro tendrá una longitud aproximada de 25.950 metros, en tubería de polietileno PE 80.
