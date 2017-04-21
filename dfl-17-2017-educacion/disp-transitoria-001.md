@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El Centro de Formación Técnica de la Región de Magallanes y la Antártica Chilena entrará en funcionamiento dentro de los 240 días corridos siguientes al 1 de enero de 2019 y, dentro de los siete meses siguientes a que ello ocurra, deberá comenzar sus actividades académicas.
