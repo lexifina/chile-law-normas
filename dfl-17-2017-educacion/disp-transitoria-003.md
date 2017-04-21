@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- El (la) primer(a) Rector(a) podrá fijar una planta provisoria hasta la dictación del (de los) reglamento(s) que fije(n) la planta definitiva, de conformidad a lo establecido en los presentes estatutos.
