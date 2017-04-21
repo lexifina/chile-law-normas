@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El Centro de Formación Técnica de la Región de Valparaíso entrará en funcionamiento dentro de los 240 días corridos siguientes al 1 de enero de 2018 y, a más tardar, el primer día hábil del mes de marzo de 2020 deberá comenzar sus actividades académicas.
