@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (Zoit) "Lago Colbú - Rari" al territorio conformado por parte de las comunas de San Clemente y Colbún, cuyos límites están determinados por los puntos y vértices que demilitan el polígono de la Zoit, según detalle contenido en Anexo N° 1, denominado "Coordenadas Zoit Lago Colbún - Rari".
