@@ -1,0 +1,4 @@
+1° Créase la Circunscripción Electoral denominada "Rahue Sur" en la comuna de Osorno, provincia de Osorno, X Región de Los Lagos, cuyo territorio jurisdiccional será: Al Norte, desde la intersección del Río Rahue con Av. República, siguiendo por Av. República en la línea recta imaginaria hasta la intersección del límite con la comuna de San Juan de la Costa; Al Sur, límite con la comuna de Río Negro; Al Este, límite con Estero Cinco y al Oeste, Límite con la comuna de San Juan de la Costa.
+2° Modifícase el territorio jurisdiccional de la Circunscripción Electoral Rahue, en el sentido que ésta será competente en todo su territorio definido excepto, en el asignado a la nueva circunscripción Rahue Sur.
+3° Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Rahue Sur.
+4° Publíquese dentro del 5° día en el Diario Oficial.
