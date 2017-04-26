@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DE ARBITRAJE LABORAL
+Núm. 16.- Santiago, 14 de febrero de 2017.
+Visto:
+Lo dispuesto en el artículo 32 N° 6 de la Constitución Política de la República; en el decreto con fuerza de ley N° 1 de 1967, del Ministerio del Trabajo y Previsión Social, que establece la Reestructuración y Funciones de la Subsecretaría del Trabajo; en la Ley N° 20.940 , que Moderniza el Sistema de Relaciones Laborales; en el decreto N° 178, de 2006, que fija orden de subrogancia del cargo de Ministro del Trabajo y Previsión Social; en el decreto supremo N° 14, de 2014, del Ministerio del Trabajo y Previsión Social, que designa Subsecretario del Trabajo; en el decreto exento N° 16 de 2017, del Ministerio del Trabajo y Previsión Social, que aprueba orden de subrogación del Subsecretario del Trabajo; en el decreto TRA N° 285/115/2016 de 2016; que designa a contrata a Pablo Chacón Cancino; y en la resolución N° 1.600 de la Contraloría General de la República, y
+Considerando:
+Que el numeral 36) del artículo 1° de la ley N° 20.940 incorporó un nuevo Libro IV al Código del Trabajo, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1, de 2002, del Ministerio del Trabajo y Previsión Social , estableciendo en el inciso segundo de su artículo 385 que un reglamento dictado por el Ministerio del Trabajo y Previsión Social y suscrito también por el Ministro de Hacienda determinará las condiciones, plazos y formas por las cuales se llevará a cabo la designación del tribunal arbitral, la contratación de los árbitros, la supervigilancia del Registro Nacional de Árbitros Laborales y demás normas necesarias para el funcionamiento del arbitraje de que trata el Capítulo III del Título VII del referido Libro IV.
+Decreto:
+1° Apruébase el siguiente Reglamento de Arbitraje Laboral:
+REGLAMENTO DE ARBITRAJE LABORAL
