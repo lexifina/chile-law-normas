@@ -1,0 +1,1 @@
+Artículo transitorio: Dentro de los primeros 30 días corridos contados desde la publicación del presente Reglamento, el Director del Trabajo fijará el arancel de los servicios de los árbitros correspondientes al año 2017, previa visación de la Dirección de Presupuestos.
