@@ -169,4 +169,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122º del DS MOP Nº 1.199/04.
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias contenidas en este decreto tendrán un período de vigencia de cinco años contados desde su publicación en el Diario Oficial, aplicándose a los consumos que se determinen de las lecturas realizadas a contar de ese día.
-Déjese sin efecto a partir de dicha publicación el decreto supremo Nº 58/2010, del Ministerio de Economía, Fomento y Reconstrucción , actual Ministerio de Economía, Fomento y Turismo.
+Déjese sin efecto a partir de dicha publicación el decreto supremo Nº 58/2010, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo.
