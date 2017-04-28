@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto exento Nº 186, de 23 de octubre de 2014, del Ministerio del Trabajo y Previsión Social, que dispone orden de subrogación del Director del Servicio Nacional de Capacitación y Empleo.
