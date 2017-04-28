@@ -1,0 +1,1 @@
+Artículo sexto.- La fuente de información para los temas relacionados con el proceso de entrega del aporte será la Subdirección Administrativa del Instituto Nacional de Estadísticas. Sin perjuicio de ello, el Ministerio de Economía, Fomento y Turismo podrá colaborar con la difusión de esta información a través de su página web.

@@ -1,0 +1,2 @@
+Artículo quinto.- El aporte se pagará en una sola cuota, a partir del mes de junio del año 2017, y se efectuará a través del Banco del Estado de Chile, mediante el cobro en ventanilla, con la sola presentación de la cédula de identidad por el interesado, hasta el 31 de diciembre del 2017 o mediante depósito en la cuenta vista del mismo banco, siempre que el voluntario cuente con este tipo de cuenta y ésta se encuentre activa.
+En caso que el aporte no sea requerido dentro del plazo señalado, se entenderá que el voluntario renuncia a éste.
