@@ -146,4 +146,4 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 15 de enero del año 2014, las que tendrán una vigencia de cinco años.
 Sin perjuicio de las reliquidaciones que sean procedentes conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el siguiente decreto del Ministerio de Economía, Fomento y Reconstrucción:
-- Decreto Nº 395/2008 , a partir del 15 de enero del año 2014.
+- Decreto Nº 395/2008, a partir del 15 de enero del año 2014.
