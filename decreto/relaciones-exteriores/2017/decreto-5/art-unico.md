@@ -1,0 +1,1 @@
+Artículo único : Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la Federación de San Cristóbal y Nieves sobre Exención de Requisito de Visa para Titulares de Pasaportes Diplomáticos y Oficiales, suscrito en Basseterre el 26 de junio de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
