@@ -1,0 +1,1 @@
+Artículo segundo: Lo dispuesto en el nuevo inciso final del artículo 13º de la resolución exenta Nº 778, se aplicará sobre las facturaciones entre empresas efectuadas con posterioridad a la publicación de la presente resolución en el Diario Oficial, y que correspondan a consumos realizados a partir del primer día del mes de la referida publicación.
