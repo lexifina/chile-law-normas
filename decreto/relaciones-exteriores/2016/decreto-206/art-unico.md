@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y la República Checa para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y al Patrimonio, suscrito en Santiago, Chile, el 2 de diciembre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
