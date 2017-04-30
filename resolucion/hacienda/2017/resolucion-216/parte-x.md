@@ -1,0 +1,6 @@
+1º Apruébase la división de Rabobank Chile. Producto de la división nace una nueva sociedad anónima cerrada denominada RaboFinance Chile S.A., la cual no es una sociedad anónima bancaria y en consecuencia no queda sujeta a fiscalización de esta Superintendencia.
+2º Apruébase la reforma introducida a los estatutos de Rabobank Chile, consistente en una disminución de su capital social como consecuencia de la división que se autoriza en este mismo acto. De esa forma, el capital social del banco disminuye de la suma de $108.858.891.562 pesos a la suma de $166.604.572, dividido en 14.524 acciones nominativas, de una misma serie y sin valor nominal, las que se encuentran totalmente suscritas y pagadas.
+3º Apruébese la disolución de la empresa bancaria denominada Rabobank Chile y el nombramiento de la comisión liquidadora individualizada en el numeral 5° de los vistos.
+Revóquese la autorización de existencia otorgada por la resolución Nº 64 señalada en los vistos y elimínese el Código 054 asignado a Rabobank Chile.
+4º Esta resolución surtirá efectos a partir del 30 de abril de 2017.
+5º Inscríbase esta resolución en el Registro de Comercio y publíquese en el Diario Oficial, en conformidad a lo dispuesto en el inciso segundo del artículo 31 del DFL Nº 3 que fija el texto refundido, sistematizado y concordado de la Ley General de Bancos.-
