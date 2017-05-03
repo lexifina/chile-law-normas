@@ -433,6 +433,12 @@ Inspección Provincial del Trabajo de Tierra del Fuego
 Ciudad : Porvenir
 Jurisdicción : Porvenir, Primavera, Timaukel
 Mod. atención : Permanente
+Centro de Conciliación y Mediación de la Región de Magallanes y la Antártica Chilena
+Ciudad : Punta Arenas
+Jurisdicción
+conciliación : Punta Arenas
+Mediación : Punta Arenas
+Mod. atención : permanente.
 XIII REGIÓN METROPOLITANA ORIENTE
 Inspección Comunal del Trabajo Santiago Sur
 Ciudad : Santiago
