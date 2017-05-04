@@ -1,0 +1,4 @@
+LEY NÚM. 21.011
+MODIFICA LA FECHA DE LA CUENTA QUE DEBE RENDIR EL PRESIDENTE DE LA REPÚBLICA ANTE EL CONGRESO PLENO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de reforma constitucional, originado en mociones refundidas de los Honorables diputados señores Renzo Trisotti Martínez, Osvaldo Urrutia Soto, Jorge Ulloa Aguillón, Aldo Cornejo González, Joaquín Godoy Ibáñez, Rodrigo González Torres, Hugo Gutiérrez Gálvez, Juan Antonio Coloma Álamos, Javier Hernández Hernández, Patricio Melero Abaroa, Romilio Gutiérrez Pino, Joaquín Lavín León, Gustavo Hasbún Selume, Issa Kort Garriga, Iván Norambuena Farías, Jorge Rathgeb Schifferli, Víctor Torres Jeldes, Osvaldo Andrade Lara, Marcos Espinosa Monardes, Germán Becker Alvear, Marcelo Chávez Velásquez y Gabriel Silber Romo, Ramón Farías Ponce; y de las Honorables diputadas señoras María José Hoffmann Opazo y Daniella Cicardini Milla,
+Proyecto de reforma constitucional:
