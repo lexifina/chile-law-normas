@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en el Área de la Artesanía entre el Gobierno de la República de Chile y el Gobierno del Reino de Marruecos, suscrito en Nueva York, el 20 de septiembre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
