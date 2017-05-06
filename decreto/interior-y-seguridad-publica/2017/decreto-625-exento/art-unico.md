@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del decreto exento Nº 1.504, de fecha 04.04.2011 , en el sentido que la autorización de circulación del vehículo marca Samsung, modelo SM5 2.0, Sedán PE AT 4x2, patente única CYBD 43-2, que en él se otorga, incluye la exención de uso de disco fiscal.
