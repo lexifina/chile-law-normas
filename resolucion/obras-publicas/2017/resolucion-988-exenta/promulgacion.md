@@ -1,0 +1,1 @@
+Anótese, comuníquese a las Divisiones de Concesiones, Fiscalización y Fiscalía, al Ministerio de Economía, Fomento y Turismo y notifíquese a Aguas del Altiplano S.A. por carta certificada.- Ronaldo Bruna Villena, Superintendente de Servicios Sanitarios.
