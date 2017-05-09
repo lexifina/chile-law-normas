@@ -1,0 +1,1 @@
+Artículo segundo: Se deja expresa constancia de que la resolución administrativa exenta Nº 1.574, de fecha 19 de mayo de 2016, de esta Subsecretaría, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificada.
