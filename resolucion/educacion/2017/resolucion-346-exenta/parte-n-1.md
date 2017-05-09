@@ -1,0 +1,1 @@
+1.- Déjese sin efecto la resolución exenta Nº 933, de fecha 15 de septiembre de 2014 , de esta Superintendencia, que "Instruye normas generales para la mediación de reclamos ante la Superintendencia de Educación y establece el registro de mediadores".
