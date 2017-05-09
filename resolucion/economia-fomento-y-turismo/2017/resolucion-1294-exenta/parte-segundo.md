@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de doña Francisca Urbina Yévenes, ejercerá las funciones precedentemente señaladas doña Jacqueline Alvarado Matus, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 6º del estamento técnico, EUS.
