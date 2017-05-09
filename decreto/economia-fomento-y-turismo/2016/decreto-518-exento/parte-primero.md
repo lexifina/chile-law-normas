@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la circulación del vehículo individualizado en el considerando 1 del presente acto administrativo, los días sábado en la tarde, domingo y festivos, para el desarrollo y cumplimento de las labores operativas del Ministerio de Economía, Fomento y Turismo.
