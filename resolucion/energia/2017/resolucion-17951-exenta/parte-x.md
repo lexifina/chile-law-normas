@@ -1,0 +1,3 @@
+1º Apruébase la Instrucción Técnica RGR Nº 04/2017, de diseño y ejecución de las instalaciones de centrales hidroeléctricas conectadas a la red de distribución.
+2º El texto íntegro de la Instrucción Técnica RGR Nº 04/2017, de diseño y ejecución de las instalaciones de centrales hidroeléctricas conectadas a la red de distribución, forma parte de este documento y se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º La aplicación de la instrucción general señalada en el resuelvo 1º de la presente resolución comenzará a regir a partir de su fecha de publicación en el Diario Oficial.
