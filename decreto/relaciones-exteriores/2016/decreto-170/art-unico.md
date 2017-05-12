@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Internacional sobre el Control de los Sistemas Antiincrustantes Perjudiciales en los Buques, suscrito en Londres, el 5 de octubre de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
