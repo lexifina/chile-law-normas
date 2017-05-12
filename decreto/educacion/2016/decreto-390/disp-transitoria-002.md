@@ -1,0 +1,2 @@
+Artículo segundo: Para los años escolares 2017 y 2018, las horas docentes de aula semanal, no podrán exceder de 30 horas con 45 minutos cronológicos, excluidos los recreos, cuando el profesional de la educación sea designado o contratado con una jornada de trabajo semanal de 44 horas cronológicas.
+En el caso que la jornada de trabajo semanal fuere inferior a 44 horas cronológicas semanales, se determinará por medio de una proporción al 70% de su jornada.

@@ -1,0 +1,1 @@
+Artículo tercero: Las modificaciones introducidas por el artículo único del presente reglamento al artículo 129 del decreto Nº 453, de 1991, del Ministerio de Educación, respecto de los incisos segundo, cuarto y quinto entrarán en vigencia al inicio del año escolar 2019.
