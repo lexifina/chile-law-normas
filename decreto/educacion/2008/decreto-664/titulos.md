@@ -11,5 +11,5 @@ Párrafo 6° De la duración de la beca.
 Párrafo 7° De las prórrogas, suspensiones, cambios de programa y/o términos anticipados de las BECAS CHILE, entre otras.
 Párrafo 8° De las obligaciones del becario.
 Párrafo 9° Del retorno y la retribución.
-TÍTULO III DE LOS CONVENIOS DE TRANSFERENCIA DE RECURSOS CON LAS ENTIDADES EJECUTORAS DE LAS BECAS CHILE
+TÍTULO III DE LAS ENTIDADES EJECUTORAS DE LAS BECAS CHILE
 TÍTULO FINAL DE LOS CONVENIOS INTERNACIONALES
