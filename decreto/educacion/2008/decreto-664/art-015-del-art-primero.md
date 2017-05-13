@@ -1,5 +1,5 @@
 Artículo 15°.- Beneficios.-
-Los beneficios de las BECAS CHILE, sin perjuicio de aquellos particulares que se establezcan en los convenios que serán firmados por los becarios y que en ningún caso podrán ser mayores a los señalados en el presente decreto, son los siguientes:
+Las entidades ejecutoras de Becas Chile, entregarán como máximo los siguientes beneficios, sin perjuicio que alguno(s) de éstos podrán excluirse en las correspondientes bases concursales.
 1) Postdoctorado:
 i. Un pasaje de ida, en clase económica,
 desde el aeropuerto más cercano a la
@@ -44,17 +44,7 @@ el tiempo que el becario declare
 su compañía. En caso que ambos
 cónyuges o convivientes civiles
 ostenten la calidad de becarios, se
-perderá este beneficio. Con todo,
-el cónyuge o conviviente civil
-deberá residir junto al becario
-por un período no inferior al 50%
-de la estadía completa del becario
-financiada a través de la Beca Chile
-de postdoctorado. Este beneficio
-sólo se hará efectivo por cónyuges o
-convivientes civiles que posean
-nacionalidad chilena o extranjera con
-permanencia definitiva en Chile. En
+perderá este beneficio. En
 caso de que el becario contraiga
 matrimonio o celebre un acuerdo de
 unión civil con posterioridad a la
@@ -71,12 +61,7 @@ por el tiempo que el becario declare
 su compañía. En caso que ambos
 padres ostenten la calidad de
 becarios, sólo uno de ellos
-percibirá esta asignación. Con todo,
-los hijos deberán residir junto al
-becario por un período no inferior
-al 50% de la estadía completa del
-becario financiada a través de la
-BECA CHILE de postdoctorado. En caso
+percibirá esta asignación. En caso
 que el becario tenga un hijo con
 posterioridad a la adjudicación de
 la beca, éste deberá informar sobre
@@ -99,13 +84,12 @@ dólares americanos).
 ix. Extensión de la asignación de
 manutención mensual para becarias
 con permiso de pre y post natal
-hasta por cuatro meses en total,
-para lo cual deberán informar sobre
-dicha situación a la correspondiente
-entidad ejecutora con el objeto de
-evaluar si se dan las condiciones
-exigidas en este literal para
-percibir el beneficio.
+hasta por seis meses en total. Los
+meses utilizados por este motivo, no
+se considerarán para el cómputo del
+período original de la beca. Este
+beneficio sólo podrá solicitarse
+durante la vigencia de la beca.
 2) Doctorado, Doctorado con Acuerdo Bilateral, Magíster, Magíster para Profesionales de la Educación, Subespecialidades Médicas, Pasantías para Técnicos de Nivel Superior y Cotutela de Doctorado:
 i. Un pasaje de ida, en clase económica,
 desde el aeropuerto más cercano a la
@@ -138,8 +122,8 @@ correspondiente a US $500
 iv. Asignación de manutención mensual para
 el becario durante el programa de
 estudio, correspondiente al país y
-ciudad de destino, por 12 meses,
-renovable anualmente hasta un máximo
+ciudad de destino, renovable
+anualmente hasta un máximo
 de cuatro años contados desde el
 ingreso del becario al programa de
 estudios. Los montos de las
@@ -157,18 +141,8 @@ el tiempo que el becario declare
 su compañía. En caso que ambos
 cónyuges o convivientes civiles
 ostenten la calidad de becarios,
-se perderá este beneficio. Con
-todo, el cónyuge o conviviente
-civil deberá residir junto al
-becario por un período no inferior
-al 50% de la estadía completa
-del becario financiada a través de
-la Beca Chile. Este beneficio sólo
-se hará efectivo por cónyuges o
-convivientes civiles que posean
-nacionalidad chilena o extranjera
-con permanencia definitiva en
-Chile. En caso de que el becario
+se perderá este beneficio.
+En caso de que el becario
 contraiga matrimonio o celebre un
 acuerdo de unión civil con
 posterioridad a la adjudicación
@@ -185,13 +159,8 @@ el tiempo que éste declare su
 compañía. En caso que ambos padres
 ostenten la calidad de becarios,
 sólo uno de ellos percibirá esta
-asignación. Con todo, los hijos
-deberán residir junto al becario por
-un período no inferior al 50% de la
-estadía completa del mismo
-financiada a través de la BECA
-CHILE. En caso que el becario tenga
-un hijo con posterioridad a la
+asignación. En caso que el becario
+tenga un hijo con posterioridad a la
 adjudicación de la beca, éste deberá
 informar sobre dicha situación a la
 entidad ejecutora con el objeto de
@@ -212,13 +181,12 @@ dólares americanos).
 x. Extensión de la asignación de
 manutención mensual para becarias
 con permiso de pre y post natal
-hasta por cuatro meses en total,
-para lo cual deberán informar sobre
-dicha situación a la correspondiente
-entidad ejecutora con el objeto de
-evaluar si se dan las condiciones
-exigidas en este literal para
-percibir el beneficio.
+hasta por seis meses en total. Los
+meses utilizados por este motivo,
+no se considerarán para el cómputo
+del período original de la beca. Este
+beneficio sólo podrá solicitarse
+durante la vigencia de la beca.
 xi. Beneficios asociados al curso de
 idioma, tanto en Chile como en el
 país de destino, de corresponder, de
@@ -309,6 +277,6 @@ americanos).
 vi. Suma equivalente al costo de la
 obtención de los visados para
 el becario.
-Sin perjuicio de lo establecido anteriormente, el pasaje de ida y retorno para cónyuge o conviviente civil e hijos, la asignación de manutención por el cónyuge o conviviente civil e hijos y la extensión de la asignación de manutención mensual para becarias con permiso de pre y post natal serán otorgados solamente a aquellos becarios cuya duración de la beca sea igual o superior a los 12 meses y en caso que el cónyuge o conviviente civil e hijos residan junto al becario por un período no inferior al 50% de la estadía completa del mismo financiada a través de la BECA CHILE.
-Los montos equivalentes a los beneficios entregados podrán ser pagados directamente al becario o a las instituciones educacionales extranjeras, de acuerdo a los convenios celebrados con estas últimas. Del monto de los beneficios se rebajarán todos aquellos similares que otorgue la institución de educación extranjera o le concedan convenios internacionales suscritos por Chile.
+Sin perjuicio de lo establecido anteriormente, el pasaje de ida y retorno para cónyuge o conviviente civil e hijos, la asignación de manutención por el cónyuge o conviviente civil e hijos y la extensión de la asignación de manutención mensual para becarias con permiso de pre y post natal serán otorgados solamente a aquellos becarios cuya duración de la beca sea igual o superior a los 12 meses.
+Los montos equivalentes a los beneficios entregados podrán ser pagados directamente al becario o a las instituciones educacionales extranjeras.
 Para todas las becas señaladas en el presente artículo, los pasajes de regreso que se señalan se harán efectivos una vez que el beneficiario haya finalizado su programa de estudios, sea por término total, anticipado o, fracaso del mismo.
