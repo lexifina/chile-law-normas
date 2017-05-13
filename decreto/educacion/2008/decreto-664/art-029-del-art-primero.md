@@ -1,5 +1,5 @@
 Artículo 29º.- Funciones de las entidades ejecutoras.-
-Las entidades ejecutoras, de acuerdo a las políticas, estrategias y planes de trabajo establecidos por el Comité de Ministros, y en virtud de los convenios señalados en el artículo anterior, tendrán como funciones mínimas para la ejecución de las BECAS CHILE, las siguientes:
+Las entidades ejecutoras tendrán como funciones mínimas para la ejecución de las Becas Chile las siguientes:
 a) La elaboración de las bases de postulación al programa específico de BECAS CHILE, en las materias de su competencia.
 b) La difusión, atención de consultas, y promoción de los concursos, que comprenderá, entre otras, la entrega de una completa y adecuada información, tanto los postulantes, como a los que resulten seleccionados con las BECAS CHILE.
 c) La realización de los proceso de postulación, evaluación y selección. Éste comprenderá entre otras, las siguientes etapas:
@@ -41,5 +41,5 @@ entregados en virtud de la beca,
 aunque éstos no hayan sido
 consignados directamente a los
 becarios.
-h) Coordinar con la Secretaría Ejecutiva las etapas que comprendan el proceso de postulación y selección de los becarios que hayan postulado a una BECAS CHILE.
-i) Entregar en forma oportuna, toda la información solicitada, ya sea por el Comité de Ministros o por la Secretaría Ejecutiva del Programa BECAS CHILE.
+h) Eliminada.
+i) Eliminada.
