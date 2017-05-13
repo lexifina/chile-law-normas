@@ -21,29 +21,25 @@ O'Higgins
 (Alameda)
 EJE COMPAÑÍA - MERCED
 Eliminado.
-d) SANTO DOMINGO
-VÍA DESDE HASTA SENTIDO VÍA
-EXCLUSIVA
-SANTO DOMINGO Ismael Manuel Habitual
-Valdés Rodríguez O-P
-Vergara
-e) AV. JOSÉ JOAQUÍN PÉREZ
+SANTO DOMINGO
+Eliminado.
+d) AV. JOSÉ JOAQUÍN PÉREZ
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 AV. JOSÉ Av. Teniente Av. Walker Sólo calzada
 JOAQUÍN PÉREZ Cruz Martínez P-O
-f) SAN PABLO
+e) SAN PABLO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 SAN PABLO Av. La Barros Sólo calzada
 Estrella Arana P-O
-g) IRARRÁZAVAL
+f) IRARRÁZAVAL
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 AV. IRARRÁZAVAL Av. Ossa Av. General Sólo calzada
 Bustamante norte de
 O-P
-h) SAN MARTÍN
+g) SAN MARTÍN
 Vía Desde Hasta Sentido Vía
 Exclusiva
 San Martín Catedral Av. N-S
