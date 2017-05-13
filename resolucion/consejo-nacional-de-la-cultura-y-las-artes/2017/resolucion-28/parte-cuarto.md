@@ -1,0 +1,1 @@
+Artículo cuarto: Cúmplase por la persona individualizada en el artículo primero y por don Jorge Springinsfeld Vergara con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio de conformidad con la normativa vigente.
