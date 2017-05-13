@@ -1,0 +1,1 @@
+1.- Promúlgase la modificación al Plan Regulador Comunal de Padre Hurtado, denominada "Relocalización de Áreas Verdes y Vialidad Sector San Ignacio", aprobado por acuerdo Nº 578/2016 de la Segunda Sesión Ordinaria de fecha 12.01.2016 del Concejo Municipal. El texto que se aprueba es el siguiente: TEXTO APROBATORIO

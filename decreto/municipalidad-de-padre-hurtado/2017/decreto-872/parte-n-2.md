@@ -1,0 +1,1 @@
+2.- Publíquese el presente decreto alcaldicio en el Diario Oficial, junto con el Texto Aprobatorio, en conformidad con lo dispuesto en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
