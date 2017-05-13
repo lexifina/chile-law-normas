@@ -1,2 +1,2 @@
-Artículo 5°.- Número de becas.-
-Corresponderá al Comité de Ministros, determinar, el rango del número de becas disponibles para cada tipo de estudio, dependiendo de los recursos asignados al Programa en la Ley de Presupuestos para el Sector Público. El referido rango deberá quedar establecido en los respectivos convenios de transferencia que se firmen con las entidades ejecutoras.
+Artículo 5º .- Número de becas.-
+Los respectivos Comités de Selección de las entidades ejecutoras, señaladas en el artículo 13º del presente reglamento, sobre la base de las evaluaciones efectuadas por los Comités de Evaluación, propondrán a las entidades ejecutoras una lista de seleccionados, y por consiguiente, la propuesta del número de becas a otorgar. En base a estas propuestas, las entidades ejecutoras determinarán el número definitivo de seleccionados en conformidad con el artículo 14º del presente reglamento.
