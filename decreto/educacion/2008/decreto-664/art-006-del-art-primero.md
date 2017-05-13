@@ -92,30 +92,25 @@ del país, así como los otorgados por
 instituciones académicas extranjeras
 debidamente validados en Chile.
 7) Subespecialidades Médicas:
-i. Ser chileno. Tratándose de
-extranjeros, éstos podrán postular
-en caso que cuenten con permanencia
-definitiva en Chile.
-ii. Poseer el título de Médico Cirujano y
-licenciatura en medicina.
-iii. En el caso de los postulantes
-extranjeros, estar habilitado para
-ejercer legalmente la profesión de
-médico en Chile.
-iv. Poseer al momento de la postulación
-la certificación de la especialidad
-médica correspondiente.
+i. Ser chileno. Tratándose de extranjeros,
+éstos podrán postular en caso que
+cuenten con permanencia definitiva en
+Chile.
+ii. Poseer el título de Médico Cirujano.
+iii. Estar habilitado para ejercer legalmente
+la profesión de médico en Chile
+iv. Poseer al momento de la postulación la
+certificación de la especialidad médica
+correspondiente.
 v. Poseer al menos dos años de experiencia
-laboral, jornada completa, en alguna
-de las siguientes instituciones:
-Servicios de Salud Pública;
-establecimientos de salud municipal;
-las Fuerzas Armadas y Carabineros de
-Chile; Universidades del Estado
-reconocidas por éste y sus
-respectivos hospitales
-universitarios; servicios de la
-Administración del Estado, empresas
+laboral, en jornada de al menos 22 horas,
+en alguna de las siguientes instituciones
+públicas: Servicios de Salud Pública;
+establecimientos de salud municipal; las
+Fuerzas Armadas y/o Carabineros de Chile;
+Universidades del Estado y sus respectivos
+hospitales universitarios; servicios de
+la Administración del Estado, empresas
 fiscales e instituciones autónomas.
 8) Estudios de un Semestre en el Extranjero de Alumnos de Pedagogía en Inglés:
 i. Ser chileno. Tratándose de
