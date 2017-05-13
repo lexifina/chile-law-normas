@@ -1,0 +1,3 @@
+1. Modifícase a partir de la total tramitación del respectivo decreto supremo, el decreto supremo MDN.SSG. (S) Nº 258, de fecha 14.may.1999, en cuanto a la denominación y dependencia de la Jefatura de Guerra Electrónica, la que pasará a denominarse Regimiento de Inteligencia del Ejército Nº 2 "Llaitún'', dependiente de la Dirección de Inteligencia del Ejército.
+2. Las referencias que en disposiciones legales o reglamentarias se hagan a la Jefatura de Guerra Electrónica, se entenderán hechas al Regimiento de Inteligencia del Ejército Nº 2 "Llaitún".
+3. Lo establecido en el presente decreto supremo no afectará las plantas autorizadas del Ejército y no originará mayores gastos.
