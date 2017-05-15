@@ -1,0 +1,2 @@
+1. Reemplácese al señor Leonardo Núñez Montaner en su calidad de representante titular del Servicio Nacional de Pesca y Acuicultura ante el Comité de Clasificación de Especies, por el señor Antonio Palma Inostroza, y nómbrese al señor Ricardo Sáez Palma en calidad de representante suplente del mismo Servicio ante el Comité de Clasificación de Especies.
+2. Reemplácese al señor Claudio Cunazza Paliuri en su calidad de representante suplente de la Corporación Nacional Forestal ante el Comité de Clasificación de Especies, por el señor Moisés Grimberg Pardo.
