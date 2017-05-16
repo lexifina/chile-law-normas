@@ -1,0 +1,8 @@
+1. Aprobar las nóminas de 5 postulantes seleccionadas a que se refieren los Considerando b) de esta resolución, para el proyecto "Loteo John Williams", Código 116584, para el subsidio establecido en el DS Nº 116 (V. y U.), de 2014, que corresponden a 5 familias de sectores medios;
+2. Conforme a los porcentajes indicados en los Considerandos a) de esta resolución, las beneficiarias de subsidio DS Nº 116 (V. y U.), de 2014, a que se refiere el resuelvo anterior aplicarán el subsidio habitacional en el proyecto singularizado en el visto b) de esta resolución, en los plazos establecidos en el DS Nº 116 (V. y U.), de 2014, obtendrán los siguientes Bonos, con los montos en Unidades de Fomento (UF) que se señalan a continuación:
+2.1. Bono de integración Social
+2.1.1. Familias de sectores medios: 100 UF.
+2.2. Bono de Captación de subsidio para familias de sectores medios: 50 UF.
+3. Los montos de subsidio se determinarán de acuerdo a lo señalado en las letras a) y b) del artículo 5º del DS Nº 116 (V. y U.), de 2014, los que se complementarán con los Bonos a que se refiere el resuelvo 2.
+Los montos del subsidio, los respectivos Bonos y el monto total del subsidio, quedarán consignados en la respectiva escritura de compraventa.
+4. Formarán parte integrante de esta resolución, singularizado como anexo Nº 1, la Nómina de familias beneficiarias de un subsidio habitacional de llamados efectuados hasta el 31 de diciembre de 2015 de los Programas de Subsidio indicados en el artículo 2º del DS Nº 116 (V. y U.), de 2014, que hayan reservado una vivienda hasta la fecha de la recepción municipal del proyecto singularizado en el visto c), de esta resolución y las nóminas de familias beneficiadas a que se refiere el resuelvo Nº 1.
