@@ -1,0 +1,1 @@
+Exclúyase a don Marcelo Enrique Villalobos González, RUN Nº 8.651.377-3, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 113, de 2003, del Ministerio de Justicia.
