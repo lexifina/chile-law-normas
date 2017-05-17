@@ -1,1 +1,0 @@
-Artículo 4°: De conformidad a la Ley General de Urbanismo y Construcciones, le corresponde a la Dirección de Obras Municipales de la I. Municipalidad de Concón, la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Ministerial de Vivienda y Urbanismo de la Vª Región, la supervigilancia de su cumplimiento y la interpretación técnica de ellas.

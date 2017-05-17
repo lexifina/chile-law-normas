@@ -1,1 +1,0 @@
-5. Notifíquese y remítase copia del presente decreto, por parte de la Secretaría Municipal, según distribución, a las Direcciones y Unidades Municipales competentes, para los fines que les correspondan.

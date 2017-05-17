@@ -1,2 +1,0 @@
-Artículo 1°: La presente Ordenanza establece el Límite del Instrumento y las Normas referentes a zonificación, usos de suelo, subdivisión predial, edificación y vialidad que deberán observarse dentro del área territorial de la modificación.
-Esta Ordenanza en conjunto con la Memoria Explicativa y los Planos BC - 1 y BC - 2, constituyen un solo cuerpo legal, en los términos establecidos por el Artículo 42º de la Ley General de Urbanismo y Construcciones.
