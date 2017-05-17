@@ -1,1 +1,0 @@
-Artículo 38°: El ancho de vías o ancho entre líneas oficiales en toda la vialidad estructurante y no estructurante, existente en el área del Instrumento, será el que actualmente tienen, de acuerdo a los planos de loteos originales, salvo expresa indicación contenida en el cuadro del Artículo 39° de la presente Ordenanza.
