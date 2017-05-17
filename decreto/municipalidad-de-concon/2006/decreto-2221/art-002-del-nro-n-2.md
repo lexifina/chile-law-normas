@@ -1,2 +1,0 @@
-Artículo 2°: El área territorial sobre la cual se aplicarán las presentes disposiciones queda determinada por el límite del Instrumento, constituido por la línea poligonal cerrada determinada por los números: 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10 - 11 - 12 - 13 - 14 - 1, graficada en el Plano BC - 1.
-La descripción de los puntos y tramos de la poligonal descrita, se indica en el Art. 6° de la presente Ordenanza.

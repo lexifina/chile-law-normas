@@ -1,1 +1,0 @@
-Artículo 17°: Camino Costero Se entenderá por Camino Costero, la Avenida Borgoño desde el límite comunal sur con Viña del Mar hasta la intersección de Avenida Maroto con la Avenida Borgoño, en la actual Rotonda (punto contiguo al límite de la desembocadura del río Aconcagua).

@@ -1,7 +1,0 @@
-Artículo 35°: Para la aplicación de la Tabla de Cálculo de Estacionamientos, se entenderá que las superficies indicadas corresponden a metros cuadrados útiles.
-La superficie útil de la edificación se obtiene de la suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común.
-Si de la aplicación de la Tabla de Cálculo de Estacionamientos, resulta un número fraccionado de estacionamientos a construir, se aproximará en cada destino al entero superior toda fracción igual o mayor a 0,50.
-La Dirección de Obras Municipales podrá autorizar rebajar la cantidad mínima de estacionamientos exigibles en la presente Ordenanza hasta un 50% que resulte de aplicar la Tabla de Cálculo, en los casos de edificios emplazados en terrenos de topografía irregular con accidentes naturales.
-En los edificios colectivos de habitaciones, la Dirección de Obras Municipales podrá aceptar que hasta un 25% de los estacionamientos que se habiliten dentro del predio tengan una dimensión inferior a los 13.00 (m2) de superficie, pero superior a 10.00 (m2) cada unidad de aparcamiento. En el caso de optar a un número mayor de estacionamientos de los exigidos por la aplicación de la Tabla de Cálculo, éstos podrán tener superficies inferiores a 13.00 (m2), pero superiores a los 10.00 (m2) cada unidad de estacionamiento.
-La cantidad mínima de estacionamientos exigibles se determinará aplicando la siguiente Tabla de Cálculo:
-NOTA: VER DIARIO OFICIAL DE 21.09.2006. PAGINAS 9-10
