@@ -1,1 +1,0 @@
-Artículo Nº 28: Las estaciones de servicio automotriz para ser autorizadas por la Dirección de Obras Municipales deberán presentar un completo proyecto que determine las condiciones de los accesos y las medidas de seguridad adoptadas para su funcionamiento.
