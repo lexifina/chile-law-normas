@@ -1,1 +1,0 @@
-ARTICULO 1: La presente Ordenanza contiene normas referentes a zonificación, uso de suelo condiciones de subdivisión predial, de edificación y vialidad que regirán dentro del área territorial del presente Plan Seccional graficado en el Plano BM1 en adelante el Plano, con el cual conforma un solo cuerpo legal. Este cuerpo normativo complementa las disposiciones gráficas del Plano.
