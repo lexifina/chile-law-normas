@@ -1,0 +1,1 @@
+2. Apruébese el Plan Regulador Comunal de Concón, instrumento de planificación territorial que regula el proceso de desarrollo físico y funcional de las áreas urbanas de la comuna de Concón, integrado por Memoria Explicativa y sus estudios especiales, Estudio de Factibilidad Sanitaria, Ordenanza y Plano PRC-CONCON-ZUS-01 y PRC-CONCON-ZUS-02.
