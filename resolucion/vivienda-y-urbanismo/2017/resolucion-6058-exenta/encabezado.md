@@ -1,0 +1,10 @@
+LLAMA A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADA A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA REGIÓN DE COQUIMBO
+Santiago, 11 de mayo de 2017.- Hoy se resolvió lo que sigue:
+Núm. 6.058 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006;
+c) El ordinario N° 1.676, de fecha 11 de abril de 2017, del Director del Serviu de la Región de Coquimbo, mediante el cual solicita efectuar un llamado especial dirigido a familias damnificadas de la Región de Coquimbo, afectadas por el terremoto ocurrido en septiembre de 2015 de esa región, a través de la modalidad de Banco de Materiales con contratación de servicios de construcción y reparación, y bajo la modalidad de reparación de vivienda a través de proyectos que contemplen la contratación de una empresa constructora o profesional del área de la construcción, que será responsable de la totalidad de la ejecución del proyecto, y
+Considerando:
+Que, aún existen familias pertenecientes a varias comunas de la Region de Coquimbo que resultaron afectadas por el terremoto del mes de septiembre de 2015, y cuyas viviendas registraron daños calificados como "daño reparable moderado" y "daño reparable mayor", según la clasificación establecida en la ficha de catastro de este Ministerio, que requieren de atención y reparación y que no pudieron ser atendias durante el llamado del año 2016, dicto la siguiente
+Resolución:
