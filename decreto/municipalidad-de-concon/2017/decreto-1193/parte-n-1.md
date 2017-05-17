@@ -1,0 +1,6 @@
+1. Deróguese el Plan Regulador Comunal vigente a la fecha en la comuna de Concón que proviene de la comuna de Viña del Mar, aprobado por D.S. Nº329 (MINVU) del 20.11.1980, D.O. 17.12.1980 , y sus modificaciones posteriores, contenidas en los actos administrativos que se individualizan a continuación:
+. DS Nº107 (MINVU) del 27.06.1988 , D.O. 27.07.1988, Modificación Plan Regulador Comunal de Viña del Mar en conformidad al Seccional Bosques de Montemar.
+. Resolución Afecta Nº 31/453 (Gobierno Regional de Valparaíso) del 30.08.1996 , D.O. 20.11.1996, Modificación al Plan Regulador Comunal de Viña del Mar, Seccional Zona H-7, Sector "Pinares de Montemar".
+. Resolución Afecta Nº 31-4/049 (Gobierno Regional de Valparaíso) del 23.04.2001 , D.O. 04.06.2001, Modificación al Plan Regulador Comunal de Viña del Mar, Seccional Lomas de Montemar, Comuna de Concón.
+. Decreto Alcaldicio Nº 1.443 (Municipalidad de Concón) del 20.09.2001 , D.O. 17.01.2003, modifica ordenanza local del Plan Regulador Comunal de Viña del Mar, Seccional Lomas de Montemar, Comuna de Concón.
+. Decreto Alcaldicio Nº 2.221 (Municipalidad de Concón) del 12.09.2006 , D.O.21.09.2006, Modificación Parcial al Plan Regulador - Sector Borde Costero Comuna de Concón.
