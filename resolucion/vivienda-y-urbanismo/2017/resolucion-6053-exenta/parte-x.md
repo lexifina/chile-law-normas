@@ -1,0 +1,2 @@
+Modifícanse las resoluciones exentas Nº 3.052, de 2014 , y Nº 554, de 2015 , ambas de Vivienda y Urbanismo, en el sentido de reemplazar sus respectivos resuelvos 13 por el siguiente:
+"13. El Certificado de Subsidio Habitacional tendrá una vigencia de veintiún meses, contados desde la fecha de su emisión consignada en el respectivo Certificado, plazo que podrá ser ampliado en doce meses más por resolución fundada del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso.".
