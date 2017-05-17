@@ -1,0 +1,1 @@
+Artículo primero: Integra, por un nuevo período de cuatro años, a contar del 16 de marzo de 2017, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación del Colegio Médico de Chile A.G., don David Lagos Donoso, cédula nacional de identidad Nº 6.224.084-9.
