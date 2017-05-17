@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don José Senén Conejeros Ampuero, cédula nacional de identidad Nº 4.176.608-5, en representación del Colegio de Periodistas de Chile A.G. por un nuevo período de cuatro años.
