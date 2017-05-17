@@ -1,2 +1,0 @@
-Artículo 22°: Restricción de acceso por talud de borde costero.
-En la zona de talud de terraza marina con influencia directa del borde costero, frente a Costa Brava desde el límite norte del Loteo Costa Brava hasta el límite comunal sur, no se podrá acceder vehicularmente desde la Avenida Borgoño. Se permitirá ingreso peatonal y acceso eventual de vehículos de emergencia. Esto, sin perjuicio de que se mantiene el acceso vehicular al sector de Costa Brava por la Avenida Pimpinelas.

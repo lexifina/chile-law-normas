@@ -1,1 +1,0 @@
-Artículo 11°: Miradores Los miradores o puntos visuales relevantes, son aquellos sitios desde los cuales un observador puede tener vistas parciales o totales del entorno, más allá de los primeros planos; es decir, aquellos puntos en los cuales se tienen vistas panorámicas con fuga hacia el horizonte.
