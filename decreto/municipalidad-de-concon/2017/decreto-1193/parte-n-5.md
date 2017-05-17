@@ -1,0 +1,1 @@
+5. Archívese el presente Decreto Alcaldicio, los Planos y la Ordenanza en el Conservador de Bienes Raíces de Concón, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Regional Ministerial de Vivienda y Urbanismo de Valparaíso, en la Secretaría Regional Ministerial de Medio Ambiente de Valparaíso y en esta Municipalidad.
