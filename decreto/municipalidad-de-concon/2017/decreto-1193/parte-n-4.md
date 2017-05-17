@@ -1,0 +1,1 @@
+4. Publíquese el presente Decreto Alcaldicio en el Diario Oficial de la República de Chile y en la página web del Municipio conforme al artículo 12 de la Ley 18.695 y en actos con efectos sobre terceros según artículo 7 de la Ley 20.285.
