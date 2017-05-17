@@ -1,3 +1,0 @@
-Artículo 23°: Preservación de peñones rocosos patrimoniales.
-Se deberá respetar en su estado natural, en todo el fondo correspondiente a los 7.0 (m) de antejardín, que se medirán a partir de los 12.50 (m) desde el eje de la Avenida Borgoño; todos los peñones rocosos enfrentados al Camino Costero, con valor paisajístico patrimonial, en el tramo de talud de terraza marina con influencia directa del borde costero. En plano BC - 2 se indica la ubicación de los peñones reconocidos con valor patrimonial que se deberán mantener en su estado natural y su identificación específica se expone en ANEXO 3 -
-PEÑONES ROCOSOS, de la Memoria Explicativa del instrumento.
