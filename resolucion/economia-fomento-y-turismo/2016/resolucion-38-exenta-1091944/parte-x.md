@@ -43,12 +43,11 @@ a) Grupo de micro y/o pequeñas empresas, personas naturales y jurídicas, que d
 b) Grupo de asociaciones empresariales y/o gremiales ya existentes, constituidas por micro y pequeñas empresas, que deseen formar una federación o confederación regional. Al menos un 50% de los integrantes de cada organización deberá ser micro y/o pequeño empresario y contar con inicio de actividades ante el Servicio de Impuestos Internos.
 c) Cumplir con la cantidad de participantes mínimo que para cada caso exige la ley.
 d) Que al menos el 50% de los postulantes no hayan sido beneficiarios de este instrumento, ni del instrumento "Fortalecimiento Gremial y Cooperativo", antes denominado "Creación y Fortalecimiento de Asociaciones Mipes", de Sercotec.
-De resultar adjudicado, antes de la transferencia de los recursos, los beneficiarios/as deberán acreditar el cumplimiento de las normas laborales y tributarias aplicables al Comité de Desarrollo Productivo Regional para la entrega de subsidios.
-El Comité podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrumento.
+Los beneficiarios/as deberán acreditar el cumplimiento de las normas laborales y tributarias aplicables al Comité de Desarrollo Productivo Regional para la entrega de subsidios.
+Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el solo hecho de la postulación al instrumento.
 4. MODELO DE ADMINISTRACIÓN
-La administración de este instrumento se encuentra externalizada, a través de entidades públicas o privadas, denominadas Agentes Operadores Intermediarios (AOI) de Corfo y/o Sercotec. Ellos, en conformidad a este Reglamento, son los habilitados para postular y administrar los proyectos de los interesados, además, son los responsables de velar por el cumplimiento de las obligaciones financieras, de las actividades y objetivos del Instrumento.
-Cuando circunstancias excepcionales así lo ameriten, el Consejo Directivo del Comité de Desarrollo Productivo Regional podrá resolver que uno o más de estos Proyectos sean evaluados, supervisados y administrados directamente por él mismo, determinando los procedimientos respectivos.
-La operación del Instrumento deberá ajustarse a las instrucciones que imparta el Consejo del Comité de Desarrollo Productivo Regional en relación a los procedimientos.
+La administración del instrumento "Fortalecimiento Gremial y Cooperativo" será, por regla general, mediante la modalidad agenciada.
+La operación de los proyectos deberá ajustarse a las instrucciones que imparta el Consejo Directivo del Comité de Desarrollo Productivo Regional en relación a los procedimientos.
 5. COFINANCIAMIENTO
 El cofinanciamiento del Comité de Desarrollo Productivo Regional no podrá exceder el 85% del costo total, con los topes que para cada caso se indica:
 Línea Cooperativas:
@@ -59,7 +58,7 @@ Modalidad 1 de Creación: tope máximo de $3.000.000 (tres millones de pesos) po
 Modalidad 2 de Fortalecimiento: tope máximo de hasta $8.000.000 (ocho millones de pesos) por proyecto.
 Modalidad 3 de Creación y Desarrollo: tope máximo de hasta $10.000.000 (diez millones de pesos) por proyecto.
 6. COSTOS DE ADMINISTRACIÓN
-Por la evaluación, supervisión, y administración de cada Proyecto, además se pagará un monto máximo del 15% del costo total del cofinanciamiento otorgado por el Comité de Desarrollo Productivo Regional.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración de cada Proyecto, un monto máximo de 15% del costo total del cofinanciamiento otorgado por éste.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 7. CRITERIOS DE EVALUACIÓN
 Las evaluaciones se realizarán de conformidad con los criterios que se indicarán más adelante, asignándosele una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
@@ -67,18 +66,17 @@ No podrán ser recomendados para su aprobación aquellos que obtengan una evalua
 imagen
 8. POSTULACIÓN, ASIGNACIÓN Y TRANSFERENCIAS DE FONDOS
 Este instrumento opera mediante el mecanismo de ventanilla abierta.
-Los interesados postularán a través de un Agente Operador Intermediario de su elección.
-El Agente Operador Intermediario, analizará los requisitos de elegibilidad, determinando si los postulantes cumplen con lo establecido en el numeral 3 de este Reglamento, emitiendo además una recomendación con respecto al cumplimiento de los criterios de evaluación.
-La evaluación del Proyecto se realizará por el Comité de Desarrollo Productivo Regional, para cuyos efectos podrá contar con la colaboración de entidades externas.
+En el marco del Plan de Acción Anual del Comité, aprobado por su Consejo Directivo, los interesados postularán a través de un Agente Operador Intermediario. El Agente Operador Intermediario, analizará los requisitos de elegibilidad, determinando si los postulantes cumplen con lo establecido en los numerales 2 y 3 de este Reglamento, emitiendo además una recomendación respecto al cumplimiento de los criterios evaluación.
+Sercotec revisará la labor de análisis realizada por el Agente Operador Intermediario, evaluará los proyectos, y remitirá su recomendación técnica al Consejo Directivo del Comité de Desarrollo Productivo Regional para su conocimiento y decisión.
 El Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o subcomité, según corresponda, podrá aprobar por mayoría simple el Proyecto y asignar su cofinanciamiento, aprobarlo con condiciones de adjudicación, enviarlo a reformulación o rechazarlo.
-El Director Ejecutivo dictará la resolución que ejecuta el acuerdo y dispone la transferencia de los recursos al Agente Operador Intermediario, lo que marca el cierre del proceso de postulación y el inicio de su ejecución, en la modalidad correspondiente.
-Una vez aprobado el Proyecto, el/los beneficiario/s deberá/n firmar un contrato con una de la/s empresa/s consultora/s individualizadas en la postulación.
+El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados, lo que marca el cierre del proceso de postulación y el inicio de su ejecución, en la modalidad correspondiente.
+Una vez aprobado el Proyecto, el/los beneficiario/s deberán firmar un contrato con una de la/s empresa/s consultora/s individualizadas en la postulación.
 No se podrá modificar el objetivo general de un Proyecto.
 El Director Ejecutivo del Comité tendrá facultades para modificar los proyectos en todos aquellos aspectos que no sean sustanciales.
-Para estos efectos se considerarán aspectos sustanciales el aumento del monto o porcentaje de financiamiento y/o cofinanciamiento asignado al Proyecto, cualquier aumento en los gastos de operación, el cambio de Agente Operador, la modificación de sus objetivos específicos y las modificaciones en gastos de recursos humanos. Las modificaciones de estas materias corresponderá al Consejo Directivo del Comité, actuando en pleno o en Subcomité, según corresponda.
+Para estos efectos se considerarán aspectos sustanciales el aumento del monto o porcentaje de financiamiento y/o cofinanciamiento asignado al Proyecto, cualquier aumento en los gastos de operación, el cambio de Agente Operador, la modificación de sus objetivos específicos y las modificaciones en gastos de recursos humanos. Las modificaciones de estas materias corresponderán al Consejo Directivo del Comité, actuando en pleno o en Subcomité, según corresponda.
 9. ANTICIPOS, GARANTÍAS Y RENDICIONES
-El Director Ejecutivo podrá autorizar anticipos a los Agentes Operadores Intermediarios para la ejecución de los Proyectos en su región. Los anticipos a los Agentes Operadores Intermediarios sólo podrán autorizarse previa entrega de una boleta de garantía bancaria pagadera a la vista o una póliza de seguro de ejecución inmediata o a primer requerimiento, por el total de los fondos anticipados.
-Los AOI deberán preparar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas, conforme las instrucciones entregadas por el Comité y, sin perjuicio de las normas dictadas al respecto por la Contraloría General de la República.
+Sercotec podrá autorizar anticipos a los Agentes Operadores Intermediarios para la ejecución y administración de los Proyectos. Los anticipos a los Agentes Operadores Intermediarios sólo podrán autorizarse previa entrega de una boleta de garantía bancaria pagadera a la vista o una póliza de seguro de ejecución inmediata o a primer requerimiento, por el total de los fondos anticipados.
+El Agente Operador Intermediario deberá presentar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas a Sercotec, conforme las instrucciones establecidas por el Comité de Desarrollo Productivo Regional, y sin perjuicio de aquellas que imparta la Contraloría General de la República.
 10. MANUALES DE INSTRUMENTOS
 El Director Ejecutivo del Comité de Desarrollo Productivo Regional, en uso de sus facultades, podrá dictar instrucciones de carácter general, en el marco del presente Reglamento, las que formarán parte de uno o más Manuales.
 11. VIGENCIA
