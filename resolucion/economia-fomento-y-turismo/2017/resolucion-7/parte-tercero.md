@@ -1,0 +1,1 @@
+Artículo tercero: Se deja expresa constancia que don Etienne Choupay Magna, C.I. 12.849.333-6, se mantendrá como representante suplente de doña Paula González Frías, en el Consejo Directivo del Comité Innova Chile.
