@@ -1,0 +1,10 @@
+DELEGA FACULTADES QUE INDICA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE VIVIENDA Y URBANISMO, Y DEROGA DECRETO N° 673 EXENTO (V. Y U.), DE 2010, Y RESOLUCIÓN N° 593 EXENTA (V. Y U.), DE 2016
+Santiago, 11 de mayo de 2017.- Hoy se resolvió lo que sigue:
+Núm. 6.042 exenta.
+Visto:
+La ley N° 16.391, que crea el Ministerio de Vivienda y Urbanismo; el DL N° 1.305, de 1975, que reestructura y regionaliza el Ministerio de Vivienda y Urbanismo; la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; DS N° 174, de 2005 ; el DS N° 255, de 2006 ; el decreto ex. N° 673 (V. y U.), de 2010; el DS N° 1, de 2011 , el DS N° 49, de 2011 , el DS N° 52, de 2013 y el DS N° 10, de 2015 , todos de Vivienda y Urbanismo; la resolución N° 1.600, de 2008, de la Contraloría General de la República; la resolución exenta N° 593 (V. y U.), de 2016 y sus modificaciones, y
+Considerando:
+a) Que por decreto exento N° 673 (V. y U.), de 2010, se delegó en los Secretarios Regionales Ministeriales de Vivienda y Urbanismo la facultad de firmar Por orden del Ministro de Vivienda y Urbanismo los instrumentos que conceden una segunda prórroga u otorgan un nuevo plazo para el inicio de obras, y aquellos que autorizan una nueva prórroga o un nuevo plazo de vigencia a los certificados de subsidio del Programa de Protección al Patrimonio Familiar, de conformidad con lo establecido en el inciso final de la letra l) del artículo 21, y en el inciso final del artículo 38, ambos del DS N° 255 (V. y U.), de 2006, respectivamente.
+b) Que por resolución exenta N° 593 (V. y U.), de 2016, modificada por resolución exenta N° 1.882 (V. y U.), del mismo año, se delegó en los Secretarios Regionales Ministeriales de Vivienda y Urbanismo la facultad de asignar directamente subsidios de la alternativa individual, a que se refieren los decretos supremos N° 255 de 2006, N° 1 de 2011, N° 49 de 2011, N° 52 de 2013, y N° 10 de 2015.
+c) Que se ha estimado necesario complementar la delegación singularizada en el literal anterior, y regular en un mismo acto las facultades que se refieren a materias de similar naturaleza, dicto la siguiente
+Resolución:
