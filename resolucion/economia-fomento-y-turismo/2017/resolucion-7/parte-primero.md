@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Paula González Frías, C.I. 13.336.382-3, y a don Bernardo Ramírez de Arellano Donoso, C.I. 13.190.054-6, como representantes titulares del Ministerio de Economía, Fomento y Turismo, en el Consejo Directivo del Comité Innova Chile.
