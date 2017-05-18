@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese a doña Natalia León Pardo, C.I. 16.042.962-3, como representante suplente, en caso de ausencia o impedimento del representante titular, don Bernardo Ramírez de Arellano, en el Consejo Directivo del Comité Innova Chile.
