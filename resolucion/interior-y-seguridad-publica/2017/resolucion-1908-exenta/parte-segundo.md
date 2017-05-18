@@ -1,0 +1,1 @@
+Artículo segundo: Manténgase inalterable en todo lo demás, lo dispuesto mediante resolución exenta Nº 590, de 13 de febrero del año 2017, que aprueba el Programa de Promoción y Asistencia Social de inmigrantes en situación de vulnerabilidad, año 2017.
