@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-684, para la localidad de Aysén, XI Región, por renuncia de su titular, Inversiones Rapel Limitada, RUT N° 76.400.118-4, de conformidad con lo dispuesto en el artículo 23º de la ley.
