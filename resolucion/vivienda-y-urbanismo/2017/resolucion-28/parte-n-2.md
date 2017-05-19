@@ -1,0 +1,1 @@
+2. El gasto que demande el cumplimiento del presente convenio, que asciende a la suma de $87.600.000.- (ochenta y siete millones seiscientos mil pesos), se imputará a la Partida 18, Capítulo 01, Programa 04, Subtítulo 33, Ítem 03, Asignación 002, Glosa 05, de ley Nº 20.981, de Presupuestos del Sector Público, correspondiente al año 2017.
