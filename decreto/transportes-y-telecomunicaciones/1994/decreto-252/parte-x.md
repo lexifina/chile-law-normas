@@ -299,12 +299,17 @@ ELIMINADO
 178,577 La Parroquia 2 Línea Yungay/Puerto
 182,700 Portales Línea Yungay/Puerto
 185,080 Simón Bolívar Línea Yungay/Puerto
-0,182 San Pedro R. San Pedro/Ventanas
-1,040 Troncal R. San Pedro/Ventanas
-2,170 Morandé R. Llay Llay/Los Andes
-26,760 Nuevo Palomar R. Llay Llay/Los Andes
+0,182 San Pedro R. San Pedro/
+Ventanas
+1,040 Troncal R. San Pedro/
+Ventanas
+2,170 Morandé R. Llay Llay/
+Los Andes
+26,760 Nuevo Palomar R. Llay Llay/
+Los Andes
 43,704 El Laberinto Ramal Llay Llay- Los Andes
-5,560 El Sauce R. Los Andes/Río Blanco
+5,560 El Sauce R. Los Andes/
+Río Blanco
 3,380 ELIMINADO
 3,990 ELIMINADO
 4,980 ELIMINADO
@@ -331,68 +336,47 @@ ELIMINADO
 112,000 Gobernación R. Alameda/Barrancas
 24,810 O'Higgins R. Paine/Talagante
 99,038 Eliminado
-127,650 Paicaví R. Rucapequén/
-Concepción
-128,415 Aníbal Pinto R. Rucapequén/
-Concepción
-128,675 Calle Rengo R. Rucapequén/
-Concepción
-128,930 Calle Angol R. Rucapequén/
-Concepción
-129,050 Calle Prat R. Rucapequén/
-Concepción
-129,340 Andalién R. Rucapequén/
-Concepción
-34,100 Sin Nombre Ramal San
-Rosendo/Talcahuano
-39,065 Cruce Nº1 Ramal San Rosendo-
-Variante Talcahuano
+127,650 Paicaví R. Rucapequén/Concepción
+128,415 Aníbal Pinto R. Rucapequén/Concepción
+128,675 Calle Rengo R. Rucapequén/Concepción
+128,930 Calle Angol R. Rucapequén/Concepción
+129,050 Calle Prat R. Rucapequén/Concepción
+129,340 Andalién R. Rucapequén/Concepción
+34,100 Sin Nombre Ramal San Rosendo/Talcahuano
+39,065 Cruce Nº1 Ramal San Rosendo- Talcahuano
+Variante
 Hualqui -
 Quilacoya
-41,625 Cruce Nº2 Ramal San Rosendo-
-Variante Talcahuano
+41,625 Cruce Nº2 Ramal San Rosendo- Talcahuano
+Variante
 Hualqui -
 Quilacoya
-45,500 Hualqui Ramal San Rosendo/
-Talcahuano
-49,200 Periquillo R. San Rosendo/
-Talcahuano
-68,530 O'Higgins R. San Rosendo/
-Talcahuano
-72,960 Corhabit R. San Rosendo/
-Talcahuano
-76,070 Los Perales R. San Rosendo/
-Talcahuano
-80,695 La Higuera R. San Rosendo/
-Talcahuano
-82,300 Hualpén R. San Rosendo/
-Talcahuano
-83,390 Bilbao R. San Rosendo/
-Talcahuano
-84,200 La Unión R. San Rosendo/
-Talcahuano
-85,026 Blanco R. San Rosendo/
-Talcahuano
-50,978 Forestal R. Curanilahue/
-Concepción
-20,710 O'Higgins R. Renaico/
-Traiguén y
+45,500 Hualqui Ramal San Rosendo/Talcahuano
+49,200 Periquillo R. San Rosendo/Talcahuano
+68,530 O'Higgins R. San Rosendo/Talcahuano
+72,960 Corhabit R. San Rosendo/Talcahuano
+76,070 Los Perales R. San Rosendo/Talcahuano
+80,695 La Higuera R. San Rosendo/Talcahuano
+82,300 Hualpén R. San Rosendo/Talcahuano
+83,390 Bilbao R. San Rosendo/Talcahuano
+84,200 La Unión R. San Rosendo/Talcahuano
+85,026 Blanco R. San Rosendo/Talcahuano
+50,978 Forestal R. Curanilahue/Concepción
+20,710 O'Higgins R. Renaico/Traiguén y
 Traiguén/Púa
 0,200 Los Sauces
-Guadaba Ramal Los Sauces/
-Lebu
+Guadaba Ramal Los Sauces/Lebu
 2,821 Panamericana Ramal Temuco/Carahue
-24,635 Circunvalación Ramal Antilhue/
+24,635 Circunvalación Ramal Antilhue/Valdivia
 Valdivia
-Valdivia
-27,280 Collico Ramal Antilhue/
-Valdivia
-13,360 Intersección Ramal Alameda-
-San
+27,280 Collico Ramal Antilhue/Valdivia
+13,360 Intersección Ramal Alameda-San
 Calle Tres Antonio
 Poniente con
 Camino Melipilla
 22,940 Cerro El Plomo Ramal Concepción -
+Curanilahue
+23,080 Volcán Villarrica Sub Ramal Concepción-
 Curanilahue
 24,190 Los Molineros Ramal Concepción-
 Curanilahue
@@ -667,13 +651,20 @@ Río Blanco
 60,400 La Feria Ramal a Barrancas
 68,200 Esmeralda Ramal a Barrancas
 108,200 Llolleo Ramal a Barrancas
-4,350 Victoria Ramal Paine/Talagante
-5,950 Viluco Ramal Paine/Talagante
-8,010 Campusano Ramal Paine/Talagante
-9,110 Estancillla Ramal Paine/Talagante
-15,650 Sin Nombre Ramal Paine/Talagante
-15,860 Sin Nombre Ramal Paine/Talagante
-19,460 Sin Nombre Ramal Paine/Talagante
+4,350 Victoria Ramal Paine/
+Talagante
+5,950 Viluco Ramal Paine/
+Talagante
+8,010 Campusano Ramal Paine/
+Talagante
+9,110 Estancillla Ramal Paine/
+Talagante
+15,650 Sin Nombre Ramal Paine/
+Talagante
+15,860 Sin Nombre Ramal Paine/
+Talagante
+19,460 Sin Nombre Ramal Paine/
+Talagante
 0,240 Centinela Ramal a Pichilemu
 4,120 Peñuelas Ramal a Pichilemu
 7,670 La Tuna Ramal a Pichilemu
@@ -807,8 +798,12 @@ Talcahuano
 Curanilahue
 5,270 Bío Bío L. Ramal Concepción/
 Coloradas Curanilahue
-6,680 Bío Bío Ramal Concepción/
-L. Coloradas Curanilahue
+6,680 Bío Bío
+L. Coloradas Ramal Concepción/
+Curanilahue
+12,240 Portal
+San Pedro Sub Ramal Concepción-
+Curanilahue
 26,615 Sin Nombre Ramal Concepción/
 Curanilahue
 27,260 Cruz Mora Ramal Concepción/
@@ -876,17 +871,12 @@ ELIMINADO
 ELIMINADO
 ELIMINADO
 ELIMINADO
-59,690 Santa Bárbara R. Sta. Fe/
-Sta. Bárbara
-0,230 Sin Nombre R. Coigüe/
-Nacimiento
-2,060 Sin Nombre R. Coigüe/
-Nacimiento
-5,040 Sin Nombre R. Coigüe/
-Nacimiento
+59,690 Santa Bárbara R. Sta. Fe/Sta. Bárbara
+0,230 Sin Nombre R. Coigüe/Nacimiento
+2,060 Sin Nombre R. Coigüe/Nacimiento
+5,040 Sin Nombre R. Coigüe/Nacimiento
 6,600 Est. Coigüe
-Norte Ramal Coigüe/
-Mulchén
+Norte Ramal Coigüe/Mulchén
 ELIMINADO
 ELIMINADO
 ELIMINADO
