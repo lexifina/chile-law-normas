@@ -1,0 +1,1 @@
+Reemplázase en el primer párrafo del Resuelvo 1 de la resolución exenta N°5.231 de fecha 25 de abril de 2017 , la frase "hasta el día 31 de mayo del año en curso", por la frase "hasta el día 9 de junio del año en curso".
