@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo de París, adoptado en la Vigésimo Primera Reunión de la Conferencia de las Partes de la Convención Marco de las Naciones Unidas sobre Cambio Climático, en París, el 12 de diciembre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
