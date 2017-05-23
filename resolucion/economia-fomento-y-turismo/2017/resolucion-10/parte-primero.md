@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrese a doña Verónica Mies Moreno, RUT 10.715.198-2, como integrante de la Comisión Nacional de Productividad, en reemplazo de la Sra. Rosanna María Assunta Costa Costa, en calidad de representante del sector privado.
