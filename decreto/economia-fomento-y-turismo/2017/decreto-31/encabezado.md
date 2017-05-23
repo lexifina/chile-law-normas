@@ -1,0 +1,11 @@
+DESIGNA REPRESENTANTE DE LAS INSTITUCIONES DE EDUCACIÓN SUPERIOR, PARA INTEGRAR EL CONSEJO NACIONAL CONSULTIVO DE LA EMPRESA DE MENOR TAMAÑO
+Núm. 31.- Santiago, 27 de febrero de 2017.
+Visto:
+Lo dispuesto en el artículo 32, Nº 6, de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la ley Nº 18.834 sobre Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; en la ley Nº 20.416, que fijó normas especiales para las Empresas de Menor Tamaño; en el decreto Nº 76, de 2010, de este origen, que estableció el Reglamento del Consejo Nacional Consultivo de la Empresa de Menor Tamaño; en el oficio Nº 221, de 6 de febrero de 2017, de la Presidencia de la República; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, el artículo cuarto letra g) de la ley Nº 20.416 indica que el Consejo Nacional Consultivo de la Empresa de Menor Tamaño estará integrado por un representante de las instituciones de educación superior, designado por la Presidenta de la República.
+2. Que, el artículo 8º del decreto Nº 76, de 2010, de este origen, señala que el representante de las instituciones de educación superior, será designado por la Presidenta de la República, de conformidad a una terna elaborada por este Ministerio.
+3. Que, el inciso cuarto del artículo cuarto de la ley Nº 20.416, indica que los miembros del Consejo a que se refieren las letras e), f), g), h), i) y j) durarán dos años en sus cargos y podrán renovarse hasta por dos períodos consecutivos.
+4. Que, mediante decreto Nº 4, de 2015, de esta procedencia, se designó a Gianni Romani Chocce por el período comprendido entre el 1º de enero de 2015 al 31 de diciembre de 2016.
+5. Que, por oficio Nº 221, de 2017, la Presidenta de la República comunicó al Ministerio de Economía, Fomento y Turismo, que ha decidido seleccionar a Gianni Romani Chocce, como representante de las instituciones de educación superior, para integrar el órgano colegiado en cuestión.
+Decreto:
