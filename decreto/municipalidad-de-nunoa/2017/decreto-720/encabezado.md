@@ -1,0 +1,28 @@
+PROMULGA APROBACIÓN DE MODIFICACIÓN Nº 15 DEL PLAN REGULADOR COMUNAL DE ÑUÑOA
+Núm. 720.- Ñuñoa, 17 de mayo de 2017.
+Teniendo presente:
+a) El decreto N° 699, fecha 18 de mayo de 2016, que aprueba el inicio de la propuesta de Modificación N° 15 al Plan Regulador Comunal, basado en el acuerdo unánime del Concejo Municipal adoptado en la sesión ordinaria N° 13 celebrada el 03.05.16, en términos de bajar la altura de edificación en sector Nor-Oriente de la comuna.
+b) Certificado del Secretario Municipal de 12.01.2017, que acredita envío de carta certificada a los dirigentes sociales, donde el Sr. Alcalde da a conocer la Modificación N° 15 del PRC de Ñuñoa.
+c) Las publicaciones efectuadas en el diario "Hoyxhoy", los días 06.05.2016 y 11.05.2016, que informa a la comunidad sobre el inicio del proceso Modificación N° 15 al PRC e invita a la 1a Audiencia Pública en tres lugares distintos y en las siguientes fechas: 12.05.16, 17.05.16, 18.05.16 y a la Exposición al público del Proyecto por un plazo de 30 días a contar de 19 de mayo hasta el 17 de junio de 2016.
+d) El Secretario Municipal acredita la 1ª Audiencia Pública, de acuerdo al siguiente detalle:
+- Certificado fecha 11.01.17, por sesión extraordinaria N° 3 del Concejo Municipal citada para el 12 de mayo de 2016. Que no hubo quórum.
+- Certificado fecha 18.05.16 por sesión extraordinaria N° 4 del Concejo Municipal realizada con fecha 17 de mayo de 2016.
+- Certificado fecha 19.05.16 por sesión extraordinaria N° 5 del Concejo Municipal realizada con fecha 18 de mayo de 2016.
+e) Certificado de Secmun de 05.05.16, que acredita la convocatoria del Consejo Comunal de Organizaciones de la Sociedad Civil (Cosoc) según sesión extraordinaria N° 1 celebrada el día 04.05.16, que se expone y consulta la opinión respecto de la Modificación N° 14 del Plan Regulador Comunal.
+f) Certificado del Secretario Municipal de 12.01.17, que acredita que se expuso a la comunidad el Proyecto de Modificación N° 15 al PRC cuyos documentos son Memoria Explicativa, Texto Aprobatorio y plano por un plazo de treinta días desde 19.05.16 hasta el 17.06.16 en el hall Central del Edificio Consistorial.
+g) Certificado del Secretario Municipal de 24.06.16, que acredita la 2ª Audiencia Pública realizada con fecha 21 de junio de 2016, en sesión extraordinaria N° 6 del Concejo Municipal.
+h) Certificado del Secretario Municipal de 12.01.17, que acredita sesión extraordinaria N° 5 del Cosoc realizada con fecha 27 de julio de 2016.
+i) Certificado del Secretario Municipal de 12.01.17, que acredita que durante el periodo de recepción de observaciones, entre el 22.06.2016 y 06.07.2016 se recibieron 132 cartas con observaciones relativas a la modificación N° 15 del Plan Regulador Comunal.
+j) Las publicaciones efectuadas en el diario "Hoyxhoy", los días 16.06.2016 y 20.06.2016, que informan a la comunidad sobre la Modificación N° 15 al PRC, invita a la 2a Audiencia Pública a realizarse con fecha 21.06.16 e indica periodo de recepción de observaciones fundadas.
+k) Estudios de Especialidad:
+- Ord. RRNN. N° 358, de 06.05.16, de la Seremi del Medio Ambiente, que indica que la Modificación al Plan Regulador de Ñuñoa, no se enmarca en lo establecido en el artículo 29 del DS N° 32, de 2015, no corresponde la aplicación de Evaluación Estratégica.
+- Informe técnico 02 fecha 19.12.16 del Ingeniero de Tránsito de la Dirección de Tránsito de Ñuñoa, referido a capacidad vial.
+- Informe técnico 01 fecha 12.12.16 del Director de Obras Municipales, por los Servicios de Agua Potable, Alcantarillado de Aguas Servidas y de Aguas Lluvia, elaborado en base al Informe de Factibilidad oficio N° 022055, fecha 23 de octubre de 2006, de la Empresa Aguas Andinas.
+l) Acta del Concejo Municipal, sesión ordinaria N° 22, realizada el 02.08.16, donde se revisó y emitió pronunciamiento a las 132 cartas recibidas por motivo de la participación ciudadana, incluye acuerdos del Concejo Municipal.
+m) Certificado del Secretario Municipal de 12.01.17, que acredita que el Concejo Municipal en la sesión ordinaria N° 22 celebrada el día 2 de agosto de 2016, acordó aprobar la Modificación N° 15 al Plan Regulador Comunal, con las excepciones que se señalan en los acuerdos adoptados en sesión del Concejo Municipal, la que contiene memoria explicativa, texto aprobatorio, planos y documentos, que forman parte de los acuerdos, al igual que las cartas votadas en esta sesión. Resolviendo las observaciones de la comunidad.
+n) Certificado del Secretario Municipal de 12.01.17, que acredita que los oficios de respuesta a las 132 cartas que contenían observaciones formuladas por la comunidad, al Proyecto de "Modificación N° 15 al Plan Regulador Comunal de Ñuñoa, sector Nor-Oriente" fueron despachadas por correo certificado, adjunta listado correlativo de cartas con N° de oficios respuesta y fechas de despacho.
+o) Decreto N° 48, de 13.01.17, que ratifica lo acordado por el Concejo Municipal en sesión ordinaria N° 22, de fecha 02.08.16, en el sentido de aprobar la propuesta de Modificación N° 15 al Plan Regulador Comunal, con las excepciones derivadas de los acuerdos sobre las respuestas a las observaciones.
+p) El Ord. N° 2008, de 11.05.17, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, que emite informe técnico favorable sobre los antecedentes administrativos y técnicos que conforman el proyecto Modificación N° 15 al PRC de Ñuñoa.
+Vistos:
+Lo dispuesto en el artículo 43° de la Ley General de Urbanismo y Construcciones y artículo 2.1.11 del decreto N° 47, de 1992, que contiene la Ordenanza General de Urbanismo y Construcciones y las facultades que me confieren los Artículos 56° y 63° de la Ley 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
