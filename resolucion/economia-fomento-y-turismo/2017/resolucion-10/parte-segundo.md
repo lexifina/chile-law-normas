@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio, la persona individualizada en el artículo primero de esta resolución deberá asumir sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del mismo y sus funciones se extenderán por el periodo que le restaba a doña Rossanna Costa Costa, es decir, hasta el 26 diciembre de 2017.
