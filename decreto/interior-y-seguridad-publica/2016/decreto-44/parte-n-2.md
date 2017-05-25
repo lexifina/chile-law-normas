@@ -1,0 +1,1 @@
+2.- Promúlgase el Plan Regulador Comunal de la Comuna de Romeral, aprobado por el Consejo Regional del Maule en Sesión Ordinaria Nº 638, de 16 de mayo de 2016, según consta del Acta de la referida sesión y de los oficios que a que se ha hecho referencia en el número 55 de los Vistos;
