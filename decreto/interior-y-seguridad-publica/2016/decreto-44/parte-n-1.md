@@ -1,0 +1,1 @@
+1.- Déjanse sin efecto las resoluciones afectas Nº UGD 96 de 28 de junio de 2013 y Nº 128 de 23 de octubre de 2014, de Intendente Regional del Maule, en su calidad de ejecutivo del Gobierno Regional; las que se reemplazan por la presente resolución afecta que promulga el Plan Regulador Comunal de la Comuna de Romeral;
