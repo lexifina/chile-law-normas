@@ -1,0 +1,4 @@
+1º Apruébase la Instrucción Técnica RGR Nº 01/2017, procedimiento de comunicación de energización de generadoras residenciales.
+2º El texto íntegro de la Instrucción Técnica RGR Nº 01/2017, procedimiento de comunicación de energización de generadoras residenciales, forma parte de este documento y se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º La aplicación de la instrucción general señalada en el resuelvo 1º de la presente resolución comenzará a regir a partir de su fecha de su publicación en el Diario Oficial.
+4º Déjese sin efecto la Instrucción Técnica RGR Nº 01/2014, procedimiento de comunicación de puesta en servicio de generadoras residenciales, incorporada al ordenamiento mediante la resolución exenta Nº 5.537, de fecha 17.10.2014 .
