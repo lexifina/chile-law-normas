@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la comuna de Aysén, XI Región, señal distintiva XQD-668, individualizada en la letra f) de los Vistos, cuyo titular era Telecomunicaciones Rienzi Nicolás Guzmán Aravena E.I.R.L., RUT Nº 76.196.679-0.
