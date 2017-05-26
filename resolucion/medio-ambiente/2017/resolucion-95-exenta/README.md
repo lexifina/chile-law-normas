@@ -1,6 +1,0 @@
-# Resolución 95 EXENTA de 2017, Ministerio del Medio Ambiente: RECTIFICA RESOLUCIÓN N° 40 EXENTA, DE 20 DE ENERO DE 2017, Y MODIFICA LAS RESOLUCIONES EXENTAS QUE SEÑALA
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100365&idVersion=2017-05-26>
-- Date: 2017-05-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de mayo de 2017 (2017-05-26))
-- Text layer: html
-- Units: full text (no article headings found)
