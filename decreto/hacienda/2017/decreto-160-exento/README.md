@@ -1,0 +1,6 @@
+# Decreto 160 EXENTO de 2017, Ministerio de Hacienda: AMPLÍA LISTADO DE PERITOS QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1103287&idVersion=2017-05-27>
+- Date: 2017-05-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de mayo de 2017 (2017-05-27); publicada en el Diario Oficial el 27 de mayo de 2017, promulgada el 28 de abril de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
