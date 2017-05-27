@@ -1,0 +1,1 @@
+Artículo cuarto.- Las funciones entregadas en el decreto Nº 14 a los Centros de Despacho Económico de Carga deberán ser desarrolladas por el Coordinador, de conformidad a lo dispuesto en el artículo primero transitorio de la ley Nº 20.936.
