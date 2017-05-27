@@ -1,0 +1,4 @@
+1º Desígnase a doña Pilar del Carmen Contreras García, RUT Nº 7.746.750-5, Jefa del Sub-departamento de Inversiones de la Dirección de Presupuestos, como representante titular del Ministerio de Hacienda, en el Comité Educacional, de la Corporación de Fomento de la Producción.
+2º Desígnase a don Iván Francisco Gómez Raipán, RUT Nº 10.792.884-7, Profesional del Sub-departamento de Inversiones de la Dirección de Presupuestos, como representante suplente del Ministerio de Hacienda, en el Comité Educacional, de la Corporación de Fomento de la Producción.
+3º Por razones impostergables de buen servicio, las personas designadas precedentemente asumirán sus funciones a contar desde la fecha de este decreto, sin esperar la total tramitación del mismo.
+4º Déjase sin efecto, el decreto Nº 467, del Ministerio de Hacienda, de 2016.
