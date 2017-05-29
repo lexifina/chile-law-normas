@@ -4,7 +4,7 @@ DISPOSICIONES GENERALES
 Artículo 1.1.- Documentos que conforman el Plan Regulador Comunal
 El Plan Regulador Comunal de Penco ( PRCP ) está conformado por los siguientes documentos: Memoria Explicativa, Estudio de Factibilidad, la presente Ordenanza Local y el Plano PRCP-01, documentos que son complementarios y que para los efectos de su aplicación, constituyen un solo cuerpo legal.
 Artículo 1.2.- Deroga Instrumentos Anteriores
-El presente PRCP reemplaza al Plan Regulador Comunal de Penco aprobado por D.S. Nº 188 del MINVU de 2 de noviembre de 1982 y sus respectivas modificaciones y al Plan Seccional de Lirquén, aprobado por Resolución Nº 3 del Gobierno Regional, de 20 de febrero de 1996 .
+El presente PRCP reemplaza al Plan Regulador Comunal de Penco aprobado por D.S. Nº 188 del MINVU de 2 de noviembre de 1982 y sus respectivas modificaciones y al Plan Seccional de Lirquén, aprobado por Resolución Nº 3 del Gobierno Regional, de 20 de febrero de 1996.
 Artículo 1.3.- Campo de Acción del PRCP
 Las disposiciones contenidas en esta Ordenanza Local se refieren a las siguientes materias: Límite Urbano; Zonificación; Usos de Suelo; Condiciones de Subdivisión; Urbanización y Edificación, y Vialidad Estructurante.
 Las disposiciones de esta Ordenanza prevalecen sobre la información gráfica contenida en el plano PRCP - 01.
@@ -17,9 +17,9 @@ Las disposiciones contenidas en leyes especiales y sus reglamentos, relativas a 
 Artículo 1.6.- Reglamentación Complementaria
 Todas aquellas materias atinentes al desarrollo urbano que no se encontraren normadas por las disposiciones de la presente Ordenanza, se regirán por las disposiciones establecidas en el Plan Regulador Metropolitano de Concepción (PRMC) por la Ley General de Urbanismo y Construcciones ( L G.U.C.) y su Ordenanza General ( O.G.U.C.), por la Ley 19.300 ( Ley de Bases del Medio Ambiente), por la Ley 18.892 (Ley General de Pesca y Acuicultura) y demás disposiciones legales y reglamentarias vigentes sobre la materia.
 Artículo 1.7.- Trámite de Proyectos con Informe Previo
-Los proyectos de subdivisión predial, loteo, urbanización, edificación y demás obras de construcción que requieran informe de la Secretaría Regional Ministerial de Vivienda y Urbanismo, deberán presentarse en la Dirección de Obras Municipales de Penco, cumpliendo con los requisitos señalados en la presente Ordenanza, en el PRMC y/o en la O.G.U.C.
+Los proyectos de subdivisión predial, loteo, urbanización, edificación y demás obras de construción que requieran informe de la Secretaría Regional Ministerial de Vivienda y Urbanismo, deberán presentarse en la Dirección de Obras Municipales de Penco, cumpliendo con los requisitos señalados en la presente Ordenanza, en el PRMC y/o en la O.G.U.C.
 Artículo 1.8.- Aplicación, Supervigilancia e Interpretación del PRCP
-De conformidad a los Artículos 4° y 5° de la L G.U.C. corresponde a la Dirección de Obras Municipales de Penco ( D.O.M.), la aplicación de las normas de la presente Ordenanza Local y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío, la supervigilancia de su cumplimiento e interpretación.
+De conformidad a los Artículos 4° y 5° de la L.G.U.C. corresponde a la Dirección de Obras Municipales de Penco ( D.O.M.), la aplicación de las normas de la presente Ordenanza Local y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío, la supervigilancia de su cumplimiento e interpretación.
 Artículo 1.9.- Sanciones y Responsabilidades Cualquier incumplimiento, inobservancia y/o transgresión a las normas contenidas en la presente Ordenanza Local, será sancionada de acuerdo a lo previsto en los artículos 20º al 25º de la L G.U.C.
 TITULO II
 AMBITO TERRITORIAL DEL PLAN
@@ -109,7 +109,7 @@ los puntos 8 y 9
 los puntos 9 y 1
 TITULO III
 DEFINICIONES Y NORMAS GENERALES
-Artículo 3.1.- Conceptos Utilizados El significado de los términos Coeficiente de Ocupación de Suelo, Coeficiente de Constructibilidad, Densidad, Edificación Aislada, Pareada y Continua, Antejardín y otros términos técnicos, es el establecido en la Ordenanza General de Urbanismo y Construcciones.
+Artículo 3.1.- Conceptos Utilizados El significado de los términos Coeficiente de Ocupación de Suelo, Coeficiente de Constructibilidad, Densidad, Edificación Aislada, Pareada y Continua, Antejardín y otros términos técnicos, es el establecido en la Ordenanza General de Urbanismo y construcciones.
 Artículo 3.2.- Disposiciones Generales
 En materia de Rasantes, Distanciamientos, Adosamientos, Declaratoria de Utilidad Pública y Usos de Suelo, será aplicable lo dispuesto en la L G.U C y su Ordenanza General.
 Artículo 3.3.- Bienes Nacionales de Uso Público En los Bienes Nacionales de Uso Público, con excepción de las áreas verdes, no podrán realizarse construcciones de ningún tipo, salvo aquellas que sean complementarias a su destino específico, tales como : embarcaderos; fuentes de agua, juegos infantiles; servicios higiénicos y otras similares según corresponda.
@@ -213,6 +213,7 @@ Los antejardines del área de Extensión Urbana son los establecidos para cada z
 Con todo, se prohíbe la construcción en el antejardín, a excepción de cobertizos ligeros y transparentes y kioscos.
 Artículo 3.25.- Proyectos en Predios Existentes Los proyectos de construcción, reconstrucción, reparación, alteración, ampliación y demás obras de edificación que se emplacen en predios existentes que no cumplan con las superficies prediales mínimas establecidas en esta Ordenanza, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella.
 Artículo 3.26.- Disposiciones sobre antenas Las antenas de telecomunicaciones en el área urbana del PRCP se estarán a lo establecido en el artículo 2.6.3 de la Ordenanza General de Urbanismo y Construcciones.
+Artículo 3.27.- Zona Área Verde (ZAV): Corresponde a las zonas destinadas al uso de suelo de área verde, que pueden ser terrenos particulares como fiscales, que no son bienes nacionales de uso público, de acuerdo a lo señalado en la Ordenanza General de Urbanismo y Construcciones.
 TITULO IV
 PLANTACIONES Y OBRAS DE ORNATO
 Artículo 4.1.- Tipos de Áreas Verdes
@@ -244,53 +245,8 @@ Todo nuevo loteo que se desarrolle frente a una vía expresa y troncal, deberá 
 Artículo 5.5.- Zonificación El área urbana de Penco, se divide en las 50 zonas graficadas en el plano PRCP-01, agrupadas en Área Urbana Consolidada ; Área de Extensión Urbana y Áreas de Protección y de Restricción.
 Las diferentes zonas, atendiendo a sus características de usos de suelo permitidos y prohibidos, condiciones de subdivisión predial, de intensidad de ocupación del suelo y de urbanización y edificación, se describen a continuación:
 AREA URBANA CONSOLIDADA
-ZONA RESIDENCIAL DE DENSIDAD ALTA ZR - 1
-Usos permitidos: Residencial
-Equipamiento de todo tipo excepto
-Cementerios, Crematorios, Cárceles,
-Estadios y Zoológicos
-Usos prohibidos: Todos los usos de suelo no
-mencionados expresamente como usos
-permitidos y los indicados en el
-Artículo 3.4 de esta Ordenanza.
-Condiciones de Subdivisión y edificación
-Superficie predial mínima 200 m2
-Coeficiente de ocupación
-máximo de suelo 0.8
-Coeficiente máximo
-de constructibilidad 4,0
-Sistema de agrupamiento Aislado, pareado y continuo
-Altura máxima de
-la edificación 21,0 m
-Antejardín mínimo No es obligatorio, sin
-perjuicio de lo señalado en
-el Art. 3.23
-Densidad habitacional
-bruta máxima 720 hab/há
-ZONA RESIDENCIAL DE DENSIDAD MEDIA ZR - 2
-Usos permitidos: Residencial
-Equipamiento de todo tipo excepto
-Cementerios, Crematorios y Cárceles
-Usos prohibidos: Todos los usos de suelo no
-mencionados expresamente como usos
-permitidos y los indicados en el
-Artículo 3.4 de esta Ordenanza.
-Condiciones de Subdivisión y edificación
-Superficie predial mínima 200 m2
-Coeficiente de ocupación
-máximo de suelo 0.8
-Coeficiente máximo
-de constructibilidad 1.6
-Sistema de agrupamiento Aislado, pareado y continuo
-Altura máxima de
-la edificación Pareado y continuo 10,5 m.
-Aislado, según rasante y
-distanciamiento
-Antejardín mínimo: No es obligatorio, sin
-perjuicio de lo señalado en
-el Art. 3.23
-Densidad habitacional
-bruta máxima 480 hab/há
+ZONA RESIDENCIAL DE DENSIDAD ALTA (ZR-1)
+ZONA RESIDENCIAL DE DENSIDAD MEDIA (ZR -2)
 ZONA RESIDENCIAL CENTRAL DE PENCO ZR - 3
 Usos permitidos: Residencial
 Equipamiento de todo tipo excepto
@@ -416,6 +372,7 @@ perjuicio de lo señalado en
 el Art. 3.23
 Densidad habitacional
 bruta máxima 600 hab/há
+ZONA RESIDENCIAL 7 (ZR-7)
 ZONA DE EQUIPAMIENTO COMERCIAL PREFERENTE ZE - 1
 Usos permitidos: Residencial
 Equipamiento de todo tipo, excepto
@@ -441,31 +398,7 @@ perjuicio de lo señalado
 en el Art. 3.23
 Densidad habitacional
 bruta máxima 960 hab/há
-ZONA DE EQUIPAMIENTO DEPORTIVO ZE - 2
-Usos permitidos: Equipamiento de Deportes
-Construcciones complementarias,
-tales como la vivienda del cuidador,
-camarines, baños, pequeños locales
-de venta, graderías y otros
-similares calificados por la D.O.M.
-Usos prohibidos: Todos los usos de suelo no
-mencionados expresamente como usos
-permitidos y los indicados en el
-Artículo 3.4 de esta Ordenanza y
-expresamente el uso residencial.
-Condiciones de Subdivisión y edificación
-Superficie predial mínima 2.500 m2
-Coeficiente de ocupación
-máximo de suelo 0,2
-Coeficiente máximo
-de constructibilidad 0,3
-Sistema de agrupamiento Aislado
-Altura máxima de
-la edificación Libre, según rasante y
-distanciamiento
-Antejardín mínimo 5,0 m
-Densidad habitacional
-bruta máxima No se consulta
+ZONA DE EQUIPAMIENTO DEPORTIVO (ZE-2)
 Condiciones especiales:
 Cumplir la normativa del Plan Regulador Metropolitano de Concepción, en sus artículos 3.4.7 y 3.4.13
 ZONA DE EQUIPAMIENTO PREFERENCIAL ZE - 3
@@ -1269,31 +1202,7 @@ distanciamiento
 Antejardín mínimo 4,0 m
 Densidad habitacional
 bruta máxima No se consulta
-ZONA DE EXTENSION DE EQUIPAMIENTO Y ACTIVIDADES PRODUCTIVAS 1 ZEE - 3
-Usos permitidos Actividades productivas inofensivas
-Equipamiento de comercio, culto y
-cultura, deporte, educación,
-esparcimiento, salud, seguridad,
-servicios y social.
-Usos prohibidos: Todos los usos de suelo no
-mencionados expresamente como usos
-permitidos y los indicados en el
-Artículo 3.4 de esta Ordenanza.
-Condiciones de Subdivisión y edificación
-Superficie predial mínima 1.000 m2
-Coeficiente de ocupación
-máximo de suelo 0,5
-Coeficiente máximo
-de constructibilidad 2,0
-Sistema de agrupamiento Aislado
-Longitud máxima de pareo 30%
-Altura máxima de pareo 7,0 m
-Altura máxima de
-la edificación Libre, según rasante y
-distanciamiento
-Antejardín mínimo 5,0 m
-Densidad habitacional
-bruta máxima No se consulta
+ZONA DE EXTENSIÓN DE EQUIPAMIENTO Y ACTIVIDADES PRODUCTIVAS 1 ZEE - 3
 ZONA DE EXTENSION DE EQUIPAMIENTO Y ACTIVIDADES PRODUCTIVAS 2 ZEE- 4
 Usos permitidos Residencia
 Almacenamiento, acopio, bodegaje y
@@ -1415,8 +1324,7 @@ evitar la contaminación del suelo y del
 agua.
 c. Deberá estarse a lo dispuesto en el Art.
 3.5 de esta Ordenanza
-ZONA RESIDENCIAL CONDICIONADA POR PENDIENTES ZEC - 5
-Los usos de suelo y las normas urbanísticas para esta zona serán las mismas de la Zona ZR-1, con excepción del antejardín, el cual se regirá por el Art. 3.24. Además, la densidad se disminuye a 400Hab/há en esta zona.
+ZONA RESIDENCIAL EN PENDIENTE (ZEC-5)
 Condiciones especiales:
 a. Se deberán efectuar obras de
 accesibilidad adecuadas
@@ -1447,7 +1355,7 @@ evitar la contaminación del suelo y del
 agua.
 c. Deberá estarse a lo dispuesto en el Art.
 3.5 de esta Ordenanza
-AREAS DE PROTECCIÓN Y DE RESTRICCION
+ÁREAS DE PROTECCIÓN Y DE RESTRICCIÓN
 ZONA DE PROTECCIÓN DE PLAYA ZP - 1
 Usos permitidos: Terreno de Uso Público, sólo se
 permite lo indicado en el Artículo
@@ -1508,7 +1416,7 @@ distanciamiento
 Antejardín mínimo 5,0 m
 Densidad habitacional
 bruta máxima No se consulta
-ZONA DE PROTECCION POR PENDIENTES Y QUEBRADAS ZP - 4
+ZONA DE PROTECCIÓN POR PENDIENTES Y QUEBRADAS ZP - 4
 Usos permitidos: Acciones de Protección de laderas y
 quebradas.
 Forestación preferentemente con
@@ -1524,7 +1432,7 @@ especiales: Se debe evitar la erosión y los
 procesos de remoción en masa, por
 medio del mantenimiento adecuado de
 la vegetación.
-ZONA DE PROTECCION DE CAUCES NATURALES ZP - 5
+ZONA DE PROTECCIÓN DE CAUCES NATURALES ZP - 5
 Identificación
 de la zona: Se refiere a los cursos de agua,
 correspondientes al Estero Penco,
@@ -1560,7 +1468,7 @@ atendiendo la existencia de
 edificaciones anteriores. En dicha
 faja se permitirá la construcción de
 áreas verdes y paseos.
-ZONA DE PROTECCION DE AREAS DE VALOR NATURAL ZP - 6
+ZONA DE PROTECCIÓN DE ÁREAS DE VALOR NATURAL ZP - 6
 Identificación
 de la Zona: Se refiere a la terraza baja del Río
 Andalién y a las zonas de interés
