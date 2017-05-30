@@ -1,0 +1,1 @@
+Artículo primero: Establécense los plazos, requisitos y condiciones a los que deberá sujetarse el presupuesto del Panel de Expertos correspondiente al año 2018, de conformidad a lo dispuesto en los artículos 212º y 212º-13 de la Ley General de Servicios Eléctricos y en los artículos tercero y vigésimo transitorios de la ley Nº 20.936.
