@@ -1,0 +1,1 @@
+Artículo segundo: Los demás plazos, requisitos y condiciones asociados al financiamiento del presupuesto del Panel de Expertos, así como su procedimiento de recaudación y pago, serán regulados oportunamente, a fin de dar cabal cumplimiento a lo dispuesto en el artículo vigésimo transitorio de la ley Nº 20.936.
