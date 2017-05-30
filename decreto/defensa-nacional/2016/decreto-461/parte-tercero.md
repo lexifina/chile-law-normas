@@ -1,0 +1,1 @@
+Artículo tercero. Derógase, a partir de la publicación en el Diario Oficial del presente Reglamento, el Decreto Supremo (G) Nº19, de 2005, que aprueba el DNL 907 "Reglamento para el otorgamiento y uso de condecoraciones, medallas y sus distintivos en las Fuerzas Armadas".
