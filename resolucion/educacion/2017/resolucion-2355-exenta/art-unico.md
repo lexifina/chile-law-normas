@@ -1,0 +1,1 @@
+Artículo único: Fíjase en 15.397 los cupos correspondientes al año 2017 para el ingreso al Sistema de Desarrollo Profesional Docente de los profesionales de la educación que forman parte de los establecimientos del sector particular subvencionado y establecimientos regidos por el decreto ley Nº 3.166, de 1980.
