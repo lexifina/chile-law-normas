@@ -1,0 +1,5 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados en calzada norte de Av. Presidente Kennedy (expresa) entre calle Pedro Canisio y Puente Vespucio Oriente, comuna de Vitacura, a partir del 15 de mayo de 2017 y hasta el 8 de diciembre de 2017.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y los destinados a cumplir funciones en las obras del aludido "Programa Santiago Centro Oriente Etapa 2".
+2.- Dese cumplimiento a todas las medidas y condicionantes establecidas en el Ord. SM/AGD Nº 3297, de 17 de abril de 2017, citado en Visto, el que se entiende formar parte integrante del presente instrumento.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
