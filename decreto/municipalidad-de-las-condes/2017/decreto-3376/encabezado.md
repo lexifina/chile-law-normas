@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR LIMPIEZA E HIGIENE DE PROPIEDAD QUE INDICA
+Núm. 3.376 Secc. 1ª.- Las Condes, 15 de mayo de 2017.
+Vistos y teniendo presente:
+El ingreso Insp. Nº 458 de fecha 8 de marzo de 2017; las visitas efectuadas por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle León Nº 3601, Rol de Avalúo Nº 328-44, perteneciente al Sr. Andrés Coo Espinoza, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada; el Inf. DOM Nº 81/2017 de fecha 13 de abril de 2017 de la Directora de Obras; el decreto alcaldicio sección 1a Nº 4.949 de fecha 20.12.2010; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley Nº 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
