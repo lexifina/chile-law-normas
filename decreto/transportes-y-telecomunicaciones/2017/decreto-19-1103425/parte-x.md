@@ -1,0 +1,2 @@
+I. Auméntese la dotación del programa de Subsidio Nacional al Transporte Público, en 8 cupos, con cargo a la disminución de la dotación de la Secretaría y Administración General de Transportes, ambos programas dependientes del Ministerio de Transportes y Telecomunicaciones.
+II. Como resultado de lo anterior, la dotación máxima del programa de Subsidio Nacional al Transporte Público alcanza a 51, y la dotación máxima de la Secretaría y Administración General de Transportes alcanza a 443.
