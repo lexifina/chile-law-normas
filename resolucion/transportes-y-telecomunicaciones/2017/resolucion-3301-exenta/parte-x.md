@@ -1,0 +1,9 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados, desde el 20 de mayo de 2017 y hasta el 30 de septiembre de 2017, por Av. Vicuña Mackenna en los tramos y sectores de la calzada que se indican:
+.
+2.- Establécese como medida de gestión de tránsito, en forma excepcional, en el mismo período anterior, que los tramos y sectores de calzada de Av. Vicuña Mackenna que se indican en el siguiente cuadro, sean destinados como pistas de uso exclusivo para el uso de buses de transporte público urbano de pasajeros y taxis, en cualquiera de sus modalidades, con o sin pasajeros en su interior.
+.
+Podrán circular, además, en las referidas pistas de uso exclusivo, los vehículos de emergencia, de Gendarmería de Chile; los adscritos al Programa Nacional de Fiscalización de la Subsecretaría de Transportes que se encuentren desempeñando labores de control; los vehículos municipales destinados a cumplir funciones de apoyo a la función policial que se encuentren debidamente identificados; los destinados a cumplir funciones en las obras relacionadas con el proyecto "Construcción Corredor de Transporte Público Avda. Vicuña Mackenna Norte. Tramo III"; y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia.
+3.- Las señaladas pistas de uso exclusivo se encontrarán debidamente señalizadas de conformidad con el Manual de Señalización de Tránsito.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+5.- Dese estricto cumplimiento a las observaciones y especificaciones establecidos en el Ord. SM/AGD/Nº6128, de 18 de agosto de 2016, de esta Secretaría Regional.
+6.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
