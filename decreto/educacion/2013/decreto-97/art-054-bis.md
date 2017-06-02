@@ -1,0 +1,4 @@
+Artículo 54 bis.- Previo al vencimiento del plazo de 7 años para cumplir la obligación de retribuir, el beneficiario podrá solicitar una prórroga para cumplir con la obligación en los siguientes casos:
+a) Realización de estudios de posgrado inmediatamente a continuación de la obtención del título profesional, de manera previa a desempeñarse como Profesor en establecimientos educacionales.
+b) Imposibilidad material de dar cumplimiento a la obligación de retribución en el plazo de 7 años, por hechos que no le sean imputables.
+La solicitud de prórroga debe presentarse ante el Ministerio de Educación, acompañando los documentos que justifiquen el requerimiento. El Ministerio de Educación calificará el mérito de la solicitud, aprobándola o rechazándola, mediante el acto administrativo que corresponda.
