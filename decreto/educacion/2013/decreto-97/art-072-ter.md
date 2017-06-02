@@ -1,3 +1,3 @@
 Artículo 72 ter.- Los requisitos específicos para acceder a este beneficio, junto con los establecidos en el artículo 11 del presente reglamento, son los siguientes:
 1) Tener matrícula vigente al 31 de diciembre de 2012 en la Universidad del Mar, lo que se acreditará a través de las bases de datos con que cuenta el Ministerio de Educación, y subsidiariamente, a través de un documento presentado por el mismo alumno que dé cuenta de encontrarse matriculado a esa época.
-2) Matricularse en alguna Institución de educación superior con acreditación institucional vigente al 31 de diciembre de 2014, conforme a la Ley Nº 20.129.
+2) Matricularse en alguna Institución de educación superior con acreditación institucional vigente al 31 de diciembre de 2015, conforme a la Ley Nº 20.129.
