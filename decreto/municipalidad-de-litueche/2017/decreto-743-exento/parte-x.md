@@ -1,0 +1,2 @@
+Rebájase, la tasa de cálculo de Patentes Municipales Comerciales, Industriales, Profesionales y de Alcoholes, al dos y medio por mil del capital propio declarado por los contribuyentes a contar del año 2018, para todas actividades que se ejerzan en la comuna y que queden afectas a patentes municipales según lo establece la Ley de Rentas Municipales.
+Déjase, sin efecto el decreto N° 614, de fecha 23 de mayo de 2016 , y publicado en el Diario Oficial de la República con fecha 18 de noviembre de 2016.
