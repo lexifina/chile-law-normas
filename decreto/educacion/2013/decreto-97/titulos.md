@@ -1,7 +1,7 @@
 Artículo único: Déjase sin efecto el decreto supremo Nº 337, de 2010 , y sus modificaciones y reglaméntase el Programa de Becas de Educación Superior, en el sentido que se indica a continuación:
 TÍTULO I Normas Generales
 TÍTULO II De los requisitos para acceder al Programa de Becas
-TÍTULO III Del Procedimiento de Postulación
+TÍTULO III Del Procedimiento de Postulación y Asignación
 TÍTULO IV De la Beca Bicentenario
 TÍTULO V De la Beca Juan Gómez Millas
 TÍTULO VI De la Beca Nuevo Milenio
@@ -24,4 +24,5 @@ TÍTULO XIV Del cambio de carrera y/o institución
 TÍTULO XV Suspensiones y otras situaciones de excepción
 TÍTULO XVI De la exclusión del proceso de asignación y pérdida de los beneficios
 TÍTULO XVII Del control, supervisión y sanciones
-TÍTULO XVIII Artículos Transitorios
+TÍTULO XVIII Del Procedimiento de Restitución
+TÍTULO XIX Artículos Transitorios
