@@ -1,0 +1,1 @@
+Artículo segundo: Regularízase, mediante el presente decreto exento, la existencia y conformación de los comités consultivos para el desarrollo profesional docente, denominados "Comités Locales de Desarrollo Profesional Docente", que se encuentren en funcionamiento con anterioridad a fecha de publicación del presente acto administrativo.
