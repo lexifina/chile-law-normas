@@ -1,0 +1,5 @@
+DESIGNA A DON CRISTIÁN ARANCIBIA SANTIBÁÑEZ COMO REPRESENTANTE DEL FISCO DE CHILE EN LAS JUNTAS GENERALES ORDINARIAS Y EXTRAORDINARIAS DE ACCIONISTAS DE LA SOCIEDAD PUERTO MADERO IMPRESORES S.A.
+Núm. 5.- Santiago, 3 de abril de 2017.
+Vistos:
+Lo establecido en el artículo 32 N° 10 y disposición cuarta transitoria del decreto supremo N° 100 del Ministerio Secretaría General de la Presidencia del año 2005 que establece el texto refundido, coordinado y sistematizado de la Constitución Política de la República; el artículo 6° del DFL N° 1-19.653, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el decreto supremo N° 1.531 del Ministerio de Hacienda del año 1934, que autoriza la existencia y aprueba los estatutos de la Sociedad Anónima "Empresa Periodística La Nación"; el artículo 55 de la Ley N° 18.046 sobre Sociedades Anónimas; los estatutos vigentes de la referida sociedad, y, la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
