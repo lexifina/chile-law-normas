@@ -1,0 +1,2 @@
+Artículo único: Modifíquese a contar del 17 de abril de 2017, la resolución administrativa exenta N° 4, de 2017 , de este origen, en el sentido de reemplazar la letra a) del artículo primero, por la que se anota a continuación:
+a) Coordinar las labores desarrolladas por las Unidades Funcionales de Finanzas, Servicios Generales, Control y Rendiciones, Abastecimiento, de Gestión y Desarrollo de Personas, de Tecnología de la Información y Comunicaciones, y del personal a cargo del Sistema Integral de Atención Ciudadana.
