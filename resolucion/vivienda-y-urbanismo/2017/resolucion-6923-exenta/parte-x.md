@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Planes y Programas dependiente de la Secretaría Regional Ministerial Región del Libertador General Bernardo O'Higgins, con desempeño en la ciudad de Rancagua, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de marzo de 2017.
