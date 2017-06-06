@@ -1,0 +1,1 @@
+4° La imputación del gasto por la ejecución del proyecto es a los Fondos en Administración, y de la presente publicación a que se refiere la presente resolución es al Ítem 114.05.04.006, cuenta Nº 9005714 del Banco Estado.
