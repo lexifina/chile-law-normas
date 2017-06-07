@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) el territorio conformado por parte de la comuna de Corral denominado "Corral", cuyos límites están determinados por la delimitación del polígono de la ZOIT, según detalle contenido en anexo N° 1, denominado "Mapa ZOIT Corral".
