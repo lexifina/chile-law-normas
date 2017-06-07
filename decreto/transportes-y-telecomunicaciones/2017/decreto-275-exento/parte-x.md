@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CC-144, para la localidad de Chillán, VIII Región, por renuncia de su titular Obispado de Chillán, RUT N°70.220.900-5, de conformidad con lo dispuesto en el artículo 23º de la ley.
