@@ -1,0 +1,1 @@
+Primero: Modifíquese el artículo 2° del decreto supremo N° 1, de 2011, del Ministerio de Relaciones Exteriores , incorporándose un miembro adicional al Consejo Asesor para Marcas Sectoriales, bajo la siguiente redacción: "7) Un representante del Instituto Nacional de Propiedad Industrial (INAPI)".
