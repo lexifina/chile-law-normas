@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Cauquenes, VII Región, señal distintiva XQC-295, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Industrial Santa Marta Limitada, RUT Nº 77.014.820-0.
