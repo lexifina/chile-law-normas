@@ -1,10 +1,10 @@
 1. Establece exigencias técnicas para los Dispositivos de Identificación Individual Oficial (DIIO) con sistema de radiofrecuencia y define los requisitos que deberán cumplir los interesados en habilitarse como proveedores y las exigencias a cumplir por los distribuidores.
 2. Definiciones:
-a. Baja de DIIO: Procedimiento mediante el cual se inhabilita un DIIO en el Sistema de Información Pecuaria Oficial, debido a extravío, robo o hurto, fallas de plástico o de tinta, ruptura u otras anomalías.
+a. Baja de DIIO: Procedimiento mediante el cual se invalida un DIIO en el Sistema de Información Pecuaria Oficial, debido a extravío, robo o hurto, fallas de plástico o de tinta, ruptura u otras anomalías que puedan alterar la trazabilidad de los animales.
 b. Venta final: Es la acción de comercializar un DIIO cuyo fin es su aplicación en el animal.
 c. Distribución o traspaso: Es la acción de comercializar o traspasar DIIO a un distribuidor perteneciente al Listado Oficial de Distribuidores de DIIO.
 d. Comprador: Corresponde a toda persona natural o jurídica registrada en el Sistema de Información Pecuaria Oficial, que adquiere DIIO de un Distribuidor o Proveedor.
-e. Dispositivo de Identificación Individual Oficial (DIIO): Corresponde a un "arete" o "bolo ruminal" de material plástico donde se registra un número oficial único e irrepetible. El DIIO con sistema de radiofrecuencia (RFID), puede incluir dos componentes: un dispositivo visual tipo paleta (macho-hembra) y un dispositivo tipo botón (macho-hembra), que debe contener un chip con radiofrecuencia (RFID), o bien, sólo un dispositivo tipo botón (macho-hembra), que debe contener un chip con radiofrecuencia (RFID), según las especificaciones técnicas y especies que determine el Servicio. El DIIO tipo bolo ruminal, está conformado por un dispositivo visual tipo paleta (macho-hembra), un dispositivo tipo botón (macho-hembra) que debe contener un chip con radiofrecuencia (RFID) y un dispositivo tipo bolo ruminal con RFID.
+e. Dispositivo de Identificación Individual Oficial (DIIO): Corresponde a un "arete" de material plástico o un "bolo ruminal", donde se registra un número oficial único e irrepetible y posee un sistema de radiofrecuencia (RFID). Este debe cumplir con especificaciones técnicas, de acuerdo a cada especie animal que determine el Servicio. El DIIO tipo "arete", puede incluir dos componentes: un dispositivo visual tipo paleta (macho - hembra) y un dispositivo tipo botón (macho - hembra), que debe contener un chip con radiofrecuencia (RFID), o bien incluir sólo un componente tipo botón (macho - hembra), que debe contener un chip con radiofrecuencia (RFID). El DIIO tipo "bolo ruminal", está conformado por un dispositivo visual tipo paleta (macho - hembra), y un dispositivo tipo bolo ruminal que debe contener dentro un chip de radiofrecuencia (RFID).
 f. Distribuidor: Corresponde a toda persona natural o jurídica incorporada en el Listado Oficial de Distribuidores de DIIO, que adquiere DIIO de un proveedor o distribuidor.
 g. Formulario de distribución y control de DIIO: Documento por medio del cual proveedores o distribuidores informan la distribución o traspaso, compra y bajas de DIIO.
 h. Formulario de solicitud de habilitación como proveedores de DIIO: Documento por medio del cual el interesado presenta su solicitud al Director Nacional del Servicio para habilitarse como proveedor de DIIO.
@@ -12,9 +12,10 @@ i. Formulario de solicitud para distribuidores de DIIO: Documento por medio del 
 j. Formulario de solicitud de rango de números oficiales: Documento mediante el cual un proveedor presenta su solicitud al Servicio para solicitar rango de números oficiales de DIIO.
 k. Proveedor: Corresponde a toda persona natural o jurídica habilitada por resolución del Servicio para comercializar DIIO en Chile a un distribuidor o comprador.
 I. Sistema de Información Pecuaria Oficial: Corresponde a un sistema de información oficial, de carácter nacional, en el cual se ingresan, almacenan y administran los registros del programa, de forma continua. La información se obtiene mediante formularios en papel o en funcionalidad electrónica.
+m. Inhabilitación: Procedimiento mediante el cual se invalida la numeración de un DIIO o un rango de DIIO en el Sistema de Información Pecuaria Oficial asociado a un acto administrativo del Servicio, producto de extravío, robo o hurto, fallas de plástico o de tinta, ruptura u otras anomalías que puedan alterar la trazabilidad de los animales.
 3. Las especificaciones técnicas que deberán cumplir los DIIO con RFID, serán las siguientes:
 3.1 Se basarán en una combinación numérica única.
-3.2 El color a utilizar será en su totalidad amarillo, con números y letras en color negro impresas en láser, tinta o la combinación de ambas.
+3.2 El color a utilizar lo determinará el Servicio y dependerá de la especie que se desea identificar, con números y letras en color negro impresas en láser, tinta o la combinación de ambas, que permita mantener la información del animal en el dispositivo durante toda su vida.
 3.3 El tipo de letra utilizado en todos los casos deberá ser arial resaltado en negrita y no cursiva.
 3.4 Los DIIO deberán ser plásticos, homologables a las normas del International Committee for Animal Recording, (ICAR), International Agreement of Recording Practices, disponible en la dirección web: http://www.icar.org, es decir, cumplir con las siguientes exigencias:
 a. Resistencia a líquidos.
@@ -32,8 +33,8 @@ h. Durabilidad en el rango de temperatura, sin presentar deformación o alteraci
 3.9 Los DIIO deberán incluir los siguientes componentes dependiendo del tipo de dispositivo habilitado:
 i. DIIO con sistema de radiofrecuencia (RFID), incluye un dispositivo visual tipo paleta (macho-hembra), el cual debe contener un número de 9 dígitos y un dispositivo tipo botón (macho-hembra) que debe contener un chip con radiofrecuencia (RFID), cuya codificación de RFID debe ser de 15 dígitos, correspondiendo los últimos 9 dígitos al mismo número de identificación contenido en el dispositivo visual tipo paleta (macho-hembra).
 Sin perjuicio de lo anterior, se podrá habilitar un solo dispositivo tipo botón (macho-hembra) según las especificaciones técnicas y en las especies que determine el Servicio, cuya codificación de RFID debe ser de 15 dígitos, correspondiendo los últimos 9 dígitos al número oficial asignado por el Servicio.
-ii. El DIIO tipo bolo ruminal, se conformará por un dispositivo visual tipo paleta (macho-hembra), el cual debe contener un número de 9 dígitos; un dispositivo tipo botón (macho-hembra) que debe contener un chip con radiofrecuencia (RFID) y un dispositivo tipo bolo ruminal con RFID. En estos últimos dos dispositivos, la radiofrecuencia (RFID) debe tener una codificación de 15 dígitos, correspondiendo los últimos 9 dígitos al mismo número de identificación contenido en el dispositivo visual tipo paleta (macho-hembra).
-3.10 Los porcentajes de pérdidas anuales de DIIO aplicados por fallas de fabricación, deberán ser como máximo 3% para el componente visual tipo paleta (macho-hembra) y 1 % para el componente tipo botón (macho-hembra).
+ii. El DIIO tipo bolo ruminal, se conformará por un dispositivo visual tipo paleta (macho - hembra), el que debe contener un número de nueve (9) dígitos y un (1) dispositivo tipo bolo ruminal que debe contener un chip con radiofrecuencia (RFID). La codificación de RFID será de 15 dígitos, correspondiendo los últimos nueve (9) dígitos al mismo número de identificación contenido en el dispositivo visual tipo paleta (macho - hembra).
+3.10 Por cada rango de DIIO importado, los porcentajes de pérdida por fallas de fabricación deberá ser cómo máximo 1%, calculado en base a cada partida ingresada al país.
 3.11 Cada uno de los componentes del DIIO (paleta-botón), deberá contar con la siguiente información impresa:
 a. Cara frontal:
 - Identificación del país de origen con la sigla CL.
@@ -41,37 +42,61 @@ a. Cara frontal:
 - Identificación del animal mediante el número único de 9 dígitos.
 b. Cara posterior:
 - Fecha de manufactura, indicando como mínimo el cuatrimestre y año de fabricación. Nombre de la marca habilitada escrita en sobre relieve.
-3.12 El componente visual tipo paleta (macho-hembra), deberá permitir la identificación visual del animal y contener la información impresa con las siguientes características:
-a. En caso de bovinos:
-i. La identificación del país de origen será mediante la sigla CL, con las siguientes dimensiones mínimas: 8 mm de alto y un grosor de letra de 2 mm, legible a simple vista, a una distancia de 1 metro.
-ii. Identificación del Servicio Agrícola y Ganadero, mediante la sigla SAG, utilizando las mismas dimensiones descritas en el punto i) precedente.
-iii. Identificación del animal mediante el número único de 9 dígitos, separados en 2 segmentos de 3 bloques:
-- Primer Segmento: Tendrá un bloque de dos dígitos y otro de tres dígitos, con números de un alto mínimo de 8 mm y un grosor mínimo de letra de 2 mm, legible a simple vista, a una distancia de 1 metro.
-- Segundo Segmento: Tendrá un bloque de cuatro dígitos de un alto mínimo de 20 mm y un grosor mínimo de letra de 3 mm.
-iv. En la cara posterior de cada DIIO se deberá indicar:
+3.12 El componente visual tipo paleta (macho - hembra) deberá permitir la identificación visual del animal y contener la información impresa (cada uno de los datos de impresión estarán en cuatro líneas horizontales ordenados desde el límite superior al límite inferior del DIIO), con la siguiente información de acuerdo a cada especie:
+a. En caso de Bovinos:
+i. El color de DIIO a utilizar será amarillo (Utilizar dentro de la siguiente gama de PANTONE: 394, 395, 3965 U, Yellow U, 604 o sus equivalentes).
+ii. Primera línea o superior. La identificación del país de origen será mediante la sigla CL, con las siguientes dimensiones: 8 mm de alto (+/-1 mm) y un grosor de letra de 2 mm, legible a simple vista, a una distancia de un (1) metro.
+iii. Segunda línea. La identificación del Servicio Agrícola y Ganadero, mediante la sigla SAG, utilizando las mismas dimensiones descritas en el punto ii. precedente.
+iv. Tercera y cuarta línea. Entrega la identificación del animal mediante un número único de 9 dígitos, el cual está separado en tres bloques, dos ubicados en la tercera línea y uno en la cuarta línea:
+- El primer bloque, ubicado en la tercera línea, es de dos dígitos y el segundo bloque de la misma línea es de tres dígitos. Los números de ambos bloques deben ser, de un alto de 9 mm (+/- 1 mm) y un grosor de número de 2 mm, legible a simple vista, a una distancia de un (1) metro.
+- El tercer bloque, ubicado en la cuarta línea o inferior es de cuatro dígitos de un alto de 20 mm (+/- 1 mm) y un grosor de número de 3 mm.
+v. En la cara posterior de cada DIIO se deberá indicar:
 - Fecha de manufactura, indicando como mínimo el cuatrimestre y año de fabricación.
-- Nombre de la marca habilitada escrita en sobrerelieve.
-b. En caso de ovinos:
-i. La identificación del país de origen será mediante la sigla CL, con las siguientes dimensiones mínimas: 6 mm de alto y un grosor de letra de 1 mm, legible a simple vista, a una distancia de 1 metro.
-ii. Identificación del Servicio Agrícola y Ganadero, mediante la sigla SAG, utilizando las mismas dimensiones descritas en el punto i) precedente.
-iii. Identificación del animal mediante el número único de 9 dígitos, separados en 2 segmentos de 3 bloques.
-- Primer Segmento: Tendrá un bloque de dos dígitos y otro de tres dígitos, con números de un alto mínimo de 6 mm y un grosor mínimo de letra de 1 mm, legible a simple vista a una distancia de 1 metro.
-- Segundo Segmento: Tendrá un bloque de cuatro dígitos de un alto mínimo de 15 mm y un grosor mínimo de letra de 3 mm.
-iv. En la cara posterior de cada DIIO se deberá indicar:
+- Nombre de la marca habilitada escrita en sobre relieve.
+.
+.
+b. En caso de Ovinos:
+i. El color del DIIO a utilizar será celeste (Utilizar dentro de la siguiente gama de PANTONE: 305 U, 306 U, 297 U, 297 C o sus equivalentes).
+ii. Primera línea o superior. La identificación del país de origen será mediante la sigla CL, con las siguientes dimensiones: 6 mm de alto (+/-1 mm) y un grosor de letra de 1mm, legible a simple vista, a una distancia de un (1) metro.
+iii. Segunda línea. La identificación del Servicio Agrícola y Ganadero, mediante la sigla SAG, utilizando las mismas dimensiones descritas en el punto ii. precedente.
+iv. Tercera y cuarta línea. Entrega la identificación del animal mediante un número único de 9 dígitos, el cual está separado en tres bloques, dos ubicados en la tercera línea y uno en la cuarta línea:
+- El primer bloque, ubicado en la tercera línea, es de dos dígitos y el segundo bloque de la misma línea es de tres dígitos. Los números de ambos bloques deben ser de un alto de 6 mm (+/- 1 mm) y un grosor de número de 1 mm, legible a simple vista, a una distancia de un (1) metro.
+- El tercer bloque, ubicado en la cuarta línea o inferior es de cuatro dígitos de un alto de 15 mm (+/- 1 mm) y un grosor de número de 3 mm.
+v. En la cara posterior de cada DIIO se deberá indicar:
 - Fecha de manufactura, indicando como mínimo el cuatrimestre y año de fabricación.
-- Nombre de la marca habilitada escrita en sobrerelieve.
-3.13 El peso total del componente visual tipo paleta (macho-hembra):
-a. En caso de bovinos:
-i. No deberá superar los 14 gramos, y deberán medir como mínimo 55 mm de ancho y 50 mm de alto.
-b. En caso de ovinos:
-i. No deberá superar los 7 gramos, y deberán medir como mínimo 35 mm de ancho y 45 mm de alto.
-3.14 El diámetro del componente tipo botón (macho-hembra) con sistema de radiofrecuencia (RFID):
-a. En caso de bovinos:
-i. Deberá ser de un máximo de 35 mm.
-b. En caso de Camélidos Sudamericanos Domésticos:
-i. Deberá ser de un máximo de 35 mm.
-c. En caso de ovinos:
-i. Deberá ser de un máximo de 26 mm.
+- Nombre de la marca habilitada escrita en sobre relieve.
+.
+.
+c. En caso de Caprinos
+i. El color del DIIO a utilizar será verde (Utilizar dentro de la siguiente gama de PANTONE: 365 U, 366 U, 372 U, 373 U o sus equivalentes).
+ii. Primera línea o superior. La identificación del país de origen será mediante la sigla CL, con las siguientes dimensiones: 6 mm de alto (+/- 1 mm) y un grosor de letra de 1 mm, legible a simple vista, a una distancia de un (1) metro.
+iii. Segunda línea. La identificación del Servicio Agrícola y Ganadero, mediante la sigla SAG, utilizando las mismas dimensiones descritas en el punto ii. precedente.
+iv. Tercera y cuarta línea. Entrega la identificación del animal mediante el número único de 9 dígitos, el cual está separado en tres bloques, dos ubicados en la tercera línea y uno en la cuarta línea.
+- El primer bloque, ubicado en la tercera línea, es de dos dígitos y segundo bloque de la misma línea es de tres dígitos. Los números de ambos bloques deben ser de un alto de 6 mm (+/- 1 mm) y un grosor de número de 1 mm, legible a simple vista, a una distancia de un (1) metro.
+- El tercer bloque, ubicado en la cuarta línea o inferior tendrá un bloque de cuatro dígitos de un alto de 15 mm (+/- 1 mm) y un grosor de número de 3 mm.
+v. En la cara posterior de cada DIIO se deberá indicar:
+- Fecha de manufactura, indicando como mínimo el cuatrimestre y año de fabricación.
+- Nombre de la marca habilitada escrita en sobre relieve.
+.
+3.13 El peso total del componente visual paleta (macho - hembra) y sus dimensiones:
+a. En caso de Bovinos:
+i. No deberá superar los 14 gramos, y deberá medir 60 mm de ancho (+/- 5 mm) y 80 mm de alto (+/- 5 mm). Considerar que las dimensiones establecidas rigen para el componente macho y hembra. Sin embargo, se aceptará sólo en el componente paleta macho un alto de 10 a 15 mm menos que el componente paleta hembra, debiendo mantener el ancho.
+b. En caso de Ovinos:
+i. No deberá superar los 7 gramos, y deberá medir 37 mm de ancho (+/- 3 mm) y 43 mm de alto (+/- 1 mm).
+c. En caso de Caprinos:
+i. No deberá superar los 7 gramos, y deberá medir 37 mm de ancho (+/- 3 mm) y 43 mm de alto (+/- 1 mm).
+3.14 El diámetro del componente tipo botón (macho - hembra) con sistema de radiofrecuencia (RFID):
+a. En caso de Bovinos:
+- Deberá ser de 30 mm (+/- 2 mm).
+b. En caso de Ovinos:
+- Deberá ser de 25 mm (+/- 1 mm)
+c. En caso de Caprinos:
+- Deberá ser de 25 mm (+/- 1 mm)
+d. En caso de Camélidos Sudamericanos Domésticos (CSD):
+- Deberá ser de 30 mm (+/- 2 mm)
+- El color del DIIO a utilizar será rojo (Utilizar dentro de la siguiente gama de PANTONE: 485 U, 1787 o sus equivalentes).
+- Y deberá cumplir con lo dispuesto en el punto 3.11 precedente.
+.
 3.15 El peso del componente tipo bolo ruminal:
 a. En caso de bovinos:
 i. Deberá ser como mínimo de 71 gramos, con un diámetro máximo de 20 mm y largo máximo de 70 mm.
@@ -95,18 +120,19 @@ iv. Informe de laboratorio con los resultados de los análisis realizados a sus 
 v. Especificaciones técnicas de los lectores que se comercializarán con los dispositivos respectivos.
 vi. Cadena de distribución que utilizarán en Chile, indicando nombre, Rut, dirección, teléfono, persona de contacto, correo electrónico y página web si tuviere.
 b) En caso de corresponder a una persona jurídica, deberá presentar:
-i. Copia autorizada ante notario de la escritura de constitución de la empresa y sus modificaciones, si las hubiere, e inscripción en el Registro de Comercio correspondiente.
-ii. Certificado de vigencia del poder del Registro de Comercio.
-iii. Fotocopia simple de la cédula de identidad del representante legal.
+i. Copia autorizada ante notario de la escritura de constitución de la persona jurídica y sus modificaciones, si las hubiere, e inscripción en el Registro de Comercio correspondiente.
+ii. Certificado de vigencia de la respectiva sociedad, de no más de noventa días.
+iii. Certificado de vigencia de la personería del representante legal de la sociedad de no más de noventa días.
+iv. Fotocopia simple de la cédula de identidad del representante legal.
 c) En caso de corresponder a una persona natural, deberá presentar:
 i. Inicio de actividades en el Servicio de Impuestos Internos.
 ii. Fotocopia simple de la cédula nacional de identidad.
 d) Proporcionar al Servicio, durante el proceso de evaluación, si éste lo solicita, las aclaraciones sobre la documentación presentada.
 4.1. En caso de cumplir con todos los requisitos establecidos, el Servicio emitirá una resolución firmada por el Director Nacional que habilita al interesado como proveedor de DIIO con sistema de radiofrecuencia.
 4.2. En caso de rechazarse la solicitud del interesado como Proveedor de DIIO con sistema de radiofrecuencia, el Servicio comunicará la decisión y las causales de ésta, mediante carta certificada.
-4.3. Si un proveedor ya habilitado, requiere ampliar su habilitación, deberá presentar un nuevo formulario de solicitud, cumpliendo con lo señalado en los numerales anteriores.
+4.3. Si un proveedor ya habilitado, requiere ampliar su habilitación ya sea para otra tecnología u otra especie animal, deberá presentar un nuevo formulario de solicitud, cumpliendo con lo señalado en los numerales anteriores.
 4.4. Informar al Servicio mediante carta dirigida al Director Nacional, cualquier modificación respecto del numeral 4, letra a, dentro de los diez días hábiles de ocurrido el hecho.
-5. Los Proveedores de DIIO habilitados por el Servicio sólo podrán solicitar la asignación de números oficiales para la fabricación de DIIO con sistema de radiofrecuencia para los cuales se encuentren habilitados.
+5. Los proveedores de DIIO habilitados por el Servicio sólo podrán solicitar la asignación de números oficiales para la fabricación de DIIO con sistema de radiofrecuencia para los cuales se encuentren habilitados y para la especie inscrita.
 5.1. Los Proveedores de DIIO con sistema de radiofrecuencia habilitados podrán solicitar la asignación de números oficiales mediante el formulario de asignación de rango de números oficiales, dirigido al Jefe de División de Protección Pecuaria del Servicio.
 5.2. El Servicio podrá solicitar a los proveedores de DIIO las aclaraciones que estime conveniente, en relación a los antecedentes presentados durante el proceso de asignación.
 5.3. La asignación de números oficiales se realizará mediante emisión de una resolución firmada por el Director Nacional del Servicio.
@@ -161,7 +187,9 @@ a. Número o rango de DIIO a dar de baja.
 b. Motivo baja de DIIO.
 c. Fecha baja de DIIO.
 d. Especie.
-9. En caso de devolución por fallas de fabricación del DIIO, la baja debe ser realizada por el Proveedor en el Sistema de Información Pecuaria Oficial, dentro de las 24 horas de ocurrido el hecho.
+9. En caso que los DIIO presenten fallas de fabricación y sean devueltos, la baja deberá ser realizada en el Sistema de Información Pecuaria Oficial, por cualquier usuario de la cadena, proveedor o distribuidor que detecte el problema, dentro de las 24 horas de ocurrido el hecho.
+El Servicio podrá verificar los DIIO importados al país mediante el procedimiento que estime pertinente. Esta verificación no exime al proveedor de la responsabilidad en el cumplimiento de las exigencias técnicas de los dispositivos.
 10. En caso de presentarse irregularidades en la conectividad del Sistema de Información Pecuaria Oficial que impidan registrar las distribuciones, ventas o bajas de DIIO, se deberá completar el Formulario de Distribución y Control de Dispositivos de Identificación Individual Oficial. Dicha información deberá regularizarse una vez restablecido el Sistema.
 11. El Servicio podrá instruir a los proveedores o distribuidores el retiro o reemplazo de los DIIO anómalos que se encuentren en su cadena de distribución, sin perjuicio de las determinaciones que el Servicio pueda adoptar respecto de estos DIIO.
+Se mantendrá vigente la habilitación a los proveedores de DIIO mientras cumplan con lo dispuesto en la presente resolución.
 12. Las infracciones a la presente resolución serán sancionadas según lo establecido en el DFL RRA Nº 16 de 1963, del Ministerio de Hacienda y la ley Nº19.162, de acuerdo a dispuesto en la ley Nº 18.755.
