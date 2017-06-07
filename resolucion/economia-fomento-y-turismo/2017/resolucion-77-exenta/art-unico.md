@@ -1,0 +1,2 @@
+Artículo único: Desígnese como consejero representante del Ministerio de Economía, Fomento y Turismo en el Consejo Superior Laboral, a don Guillermo Miranda Rojas, cédula nacional de identidad N° 5.566.910-4.
+La designación en cuestión, conforme a lo dispuesto en el artículo tercero transitorio del decreto N° 6, de 2017, tendrá una duración de dos años que -por razones de buen servicio- regirá a partir de la presente fecha, sin esperar la total tramitación de este documento.
