@@ -1,0 +1,1 @@
+Artículo segundo: Apruébense las nuevas tablas que se adjuntan, relativas a las condiciones urbanísticas del artículo 11 , Título V, Normas de las Zonas, de la Ordenanza Local del Plan Regulador Comunal de Tirúa , correspondientes a las zonas: ZH3 - ZEQ3, con las modificaciones incorporadas.
