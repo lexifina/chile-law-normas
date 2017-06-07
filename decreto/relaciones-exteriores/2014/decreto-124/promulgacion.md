@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y archívese.- Por orden de la Presidenta de la República, Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- Alberto Arenas de Mesa, Ministro de Hacienda.- Luis Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Us. para su conocimiento.- José Miguel Cruz Sánchez, Director General Administrativo.
