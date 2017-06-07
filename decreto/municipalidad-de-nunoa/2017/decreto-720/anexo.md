@@ -1,6 +1,6 @@
 TEXTO APROBATORIO
 MODIFICACIÓN N° 15 DEL PLAN REGULADOR COMUNAL DE ÑUÑOA
-Artículo único: Modifícase el Plan Regulador Comunal de Ñuñoa aprobado por DS N° 129 (V. y U.) , de 1989, publicado en el Diario Oficial del 11 de diciembre de 1989, y sus modificaciones posteriores, en el sector Nor-Oriente de la comuna, correspondiente al polígono definido por los siguientes vértices 1 al 64-1, excluido el polígono 65-66-67-68-65. En el sentido de cambiar las normas técnico-urbanísticas del sector y bajar las alturas, de acuerdo a lo graficado en el plano AU-25, escala 1:5.000, que se aprueba en el presente acto, junto al texto aprobatorio y a la memoria explicativa del proyecto.
+Artículo único: Modifícase el Plan Regulador Comunal de Ñuñoa aprobado por DS N° 129 (V. y U.), de 1989 , publicado en el Diario Oficial del 11 de diciembre de 1989, y sus modificaciones posteriores, en el sector Nor-Oriente de la comuna, correspondiente al polígono definido por los siguientes vértices 1 al 64-1, excluido el polígono 65-66-67-68-65. En el sentido de cambiar las normas técnico-urbanísticas del sector y bajar las alturas, de acuerdo a lo graficado en el plano AU-25, escala 1:5.000, que se aprueba en el presente acto, junto al texto aprobatorio y a la memoria explicativa del proyecto.
 Modifícase la Ordenanza Local en lo siguiente:
 1. Modifícase el Artículo 24°. El territorio urbano de Ñuñoa estará configurado por las siguientes Zonas; agréguese en el cuadro del primer inciso lo siguiente:
 1.1. En la fila de la Zona Z-4, reemplácese la "y" por una "coma" y agréguese al final lo siguiente: ", Zona Z-4C"
@@ -36,7 +36,7 @@ Uso Residencial
 - Superficie de subdivisión predial mínima 300 m²
 Coeficiente máximo de ocupación de suelo: 0,5
 - En terrenos mayores a 300m² 0,6
-- En terrenos de superficie ? a 300m²
+- En terrenos de superficie ≤ a 300m²
 - Coeficiente de constructibilidad 1,5
 - Sistemas de agrupamiento Aislado y Pareado
 - Porcentaje máximo de pareo
