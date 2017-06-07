@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) el territorio conformado por parte de la comuna de Valdivia denominado "Valdivia", cuyos límites están determinados por el polígono de la ZOIT, según detalle contenido en Anexo N° 1, denominado "Mapa ZOIT Valdivia".
