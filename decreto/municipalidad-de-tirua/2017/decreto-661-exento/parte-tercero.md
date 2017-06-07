@@ -1,0 +1,5 @@
+Artículo tercero: Enmiéndese el artículo 11 del Instrumento de Planificación Territorial. Aprobado por el Concejo Municipal de Tirúa, en resolución Nº 39, de fecha 10 de abril de 2017, certificado original emitido por la Secretaria Municipal (S), Sra. Maribel Molina Obreque. Previa publicación en el Diario Oficial.
+Publíquese: En el Diario Oficial el presente decreto alcaldicio y las tablas correspondientes a las zonas modificadas: ZH3 - ZEQ3.
+Archívese: El presente decreto alcaldicio y tablas de zonas modificadas en el Conservador de Bienes Raíces Cañete y en la Municipalidad de Tirúa.
+Remítase copia oficial: Del presente decreto alcaldicio a la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Biobío, específicamente a la Dirección de Desarrollo Urbano de dicha Secretaría.
+Las personas que sientan afectados sus derechos con la dictación del presente decreto podrán interponer los recursos de Reposición y Reclamo de Ilegalidad ante el Alcalde, dentro de los plazos que señala la legislación vigente, sin perjuicio de su derecho a interponer los recursos que le franquea la justicia ordinaria.
