@@ -1,0 +1,1 @@
+Artículo primero: Establécense los siguientes términos y condiciones estrictamente necesarios para la realización de los procesos de licitación de las obras de ejecución obligatoria de expansión zonal, a que se refiere el artículo decimotercero transitorio de la ley 20.936:
