@@ -1,0 +1,1 @@
+Artículo único.- Derógase el decreto supremo N° 105 de Vivienda y Urbanismo de fecha 28 de marzo de 1980, que reglamenta artículo 2° del DL N° 2.552, d 1979, y complementa decretos supremos N° 268 (V. y U.) de 1975, y N° 188 (V. y U.) de 1978.
