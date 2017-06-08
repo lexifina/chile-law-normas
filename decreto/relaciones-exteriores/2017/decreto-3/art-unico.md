@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asistencia Administrativa Mutua para la Prevención, Investigación y Represión de las Infracciones Aduaneras entre el Gobierno de la República de Chile y el Gobierno de la República Italiana, suscrito en Bruselas, el 6 de diciembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
