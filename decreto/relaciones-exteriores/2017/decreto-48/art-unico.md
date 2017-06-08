@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio sobre Seguridad Social entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, suscrito en Santiago y Seúl el 19 y 23 de enero de 2017, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
