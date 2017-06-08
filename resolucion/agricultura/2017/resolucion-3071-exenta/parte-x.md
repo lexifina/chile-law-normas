@@ -1,0 +1,11 @@
+1. Establézcanse los siguientes requisitos fitosanitarios de importación para plantines de Ranunculus asiaticus procedentes de los Estados Miembros de la Comunidad Europea.
+2. Se entenderá como plantines, planta joven herbácea con raíz, hojas y tallos, sin flores.
+3. El envío de plantines deberá venir amparado por un Certificado Fitosanitario emitido por la autoridad fitosanitaria del Estado Miembro de la Comunidad Europea correspondiente, en el que consten las siguientes declaraciones adicionales:
+3.1. El envío deriva de plantas madres que fueron inspeccionadas y analizadas (indicar método de diagnóstico) en el momento óptimo para la detección de la plaga y encontradas libres de Tobacco necrosis virus.
+3.2. El envío se encuentra libre de los nematodos Aphelenchoides fragariae y Ditylenchus dipsaci (excepto poblaciones chilenas), de acuerdo con el resultado del análisis oficial de laboratorio.
+4. El material a importar debe proceder de un programa de producción bajo certificación oficial o de Viveros o Centros Repositorios de germoplasma, que se encuentren bajo el control del organismo fitosanitario oficial del país exportador.
+5. El envío deberá estar libre de suelo.
+6. Los sustratos y/o materiales acompañantes destinados a amortiguar o conservar la humedad deberán dar cumplimiento a lo establecido en la normativa vigente que establece requisitos fitosanitarios para el ingreso de sustratos inertes para vegetales.
+7. Los envases deberán ser de primer uso, no permitiéndose el reenvase, cerrados, resistentes a la manipulación y etiquetados o rotulados de acuerdo a normativa SAG vigente.
+8. Para los Materiales Modificados Genéticamente por Biotecnología Moderna, el importador deberá declarar su condición genética y cumplir con las normativas del Servicio Agrícola y Ganadero, que establecen los requisitos para la internación e introducción al medio ambiente de estos materiales.
+9. A su arribo al país, el envío será inspeccionado por los profesionales del Servicio Agrícola y Ganadero presentes en el puerto habilitado de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias y, con la documentación adjunta, resolverán la pertinencia de su internación o la adopción de las medidas que sean procedentes de acuerdo con la legislación vigente.
