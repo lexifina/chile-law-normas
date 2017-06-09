@@ -1,0 +1,6 @@
+# Resolución 1831 EXENTA de 2017, Ministerio de Economía, Fomento y Turismo: ESTABLECE DISTRIBUCIÓN CUOTA DE LOS RECURSOS HUIRO NEGRO, HUIRO PALO Y HUIRO FLOTADOR EN LA IV REGIÓN, AÑO 2017
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1103802&idVersion=2017-06-09>
+- Date: 2017-06-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de junio de 2017 (2017-06-09); publicada en el Diario Oficial el 9 de junio de 2017, promulgada el 1 de junio de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
