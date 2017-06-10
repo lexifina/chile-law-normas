@@ -1,0 +1,2 @@
+Artículo tercero transitorio. Los plazos y mecanismos establecidos en la disposición transitoria precedente, serán válidos mientras no concurra alguna circunstancia fortuita o de fuerza mayor u otro evento no imputable, que impida la normal operación del Sistema.
+Las Direcciones Regionales de Pesca y Acuicultura respectivas, podrán establecer excepciones a la obligatoriedad y a los plazos de implementación, respecto del usuario o usuarios en los cuales se presenten las causales indicadas en el párrafo precedente, lo cual se deberá realizar mediante resolución fundada.
