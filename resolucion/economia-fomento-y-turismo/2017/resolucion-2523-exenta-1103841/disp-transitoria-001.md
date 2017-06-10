@@ -1,0 +1,1 @@
+Artículo primero transitorio. Los usuarios que, a la fecha de la entrada en vigencia de la presente resolución, ya fueron habilitados para utilizar el Sistema de Trazabilidad, conservarán su habilitación, debiendo en todo caso adecuarse a lo dispuesto en el presente acto administrativo.

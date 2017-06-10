@@ -1,0 +1,1 @@
+Artículo cuarto transitorio. A partir de las fechas indicadas en la letra h) del artículo segundo transitorio, los titulares de plantas de proceso y/o transformación, deberán dejar de presentar sus declaraciones con la información a que hace referencia el DS Nº 129, de 2013, a través del sistema Cyrus.
