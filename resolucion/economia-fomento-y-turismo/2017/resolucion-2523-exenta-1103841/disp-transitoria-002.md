@@ -1,0 +1,10 @@
+Artículo segundo transitorio. El uso obligatorio del Sistema de Trazabilidad, será gradual y progresivo, para lo cual, se les otorgará a los usuarios los siguientes plazos para acceder al Sistema:
+a) Los armadores pesqueros industriales y los titulares, arrendatarios o meros tenedores de Licencias Transables de Pesca y/o Permisos Extraordinarios de Pesca, hasta el décimo día hábil siguiente, de la fecha de publicación de la presente resolución.
+b) Los titulares de embarcaciones transportadoras hasta el 31 de diciembre de 2017.
+c) Los armadores pesqueros artesanales sujetos a la obligación de certificación, de conformidad con el artículo 64 E de la LGPA, que efectúen desembarques entre la XV Región de Arica y Parinacota y la IX Región de la Araucanía, hasta el décimo día hábil siguiente, de la fecha de publicación de la presente resolución; y los que efectúen desembarques entre la XIV Región de Los Ríos y la XII Región de Magallanes y la Antártica Chilena, hasta el 31 de julio del año 2017.
+d) Los armadores pesqueros artesanales de pesquerías pelágicas, no sujetos a la obligación de certificación, hasta el décimo día hábil siguiente de la fecha de publicación de la presente resolución, con excepción de la Región de Los Lagos, cuya fecha límite para acceder al sistema será hasta 31 de diciembre de 2017.
+e) Los demás armadores artesanales, hasta el 1º de septiembre del año 2017, con excepción de la Región de Los Lagos, cuya fecha límite será el 31 de diciembre de 2017.
+f) Los recolectores de orilla, algueros o buzos apnea y los buzos, hasta el 1º de septiembre del año 2017, con excepción de la Región de Los Lagos, cuya fecha límite para acceder al sistema será hasta 31 de diciembre de 2017.
+g) Las organizaciones de pescadores artesanales asignatarias de áreas de manejo, hasta el 30 de septiembre del año 2017.
+h) Respecto de los titulares de plantas de proceso y/o de transformación y las personas que realicen actividades de comercialización de recursos hidrobiológicos y/o sus productos derivados, se segmentará la entrada en vigencia del Sistema por tipo de recurso procesado, de acuerdo a la siguiente tabla:
+.
