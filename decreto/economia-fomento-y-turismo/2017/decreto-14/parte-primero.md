@@ -1,0 +1,1 @@
+Artículo primero: Acéptese a contar del 23 de enero de 2016, la renuncia voluntaria presentada por el señor Raúl Súnico Galdames, cédula nacional de identidad Nº 9.331.921-4, al cargo de Subsecretario de Pesca y Acuicultura.
