@@ -1,0 +1,4 @@
+1. Apruébese el Gabinete Técnico de la I. Municipalidad de Colbún, por cumplir con los requisitos exigidos.
+2. Autorízase a la I. Municipalidad de Colbún para otorgar licencias de conductor, conforme a las disposiciones del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia , que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.290, de Tránsito, y sus reglamentos.
+3. La I. Municipalidad precedentemente individualizada, de conformidad al artículo 11º del DS 97, de 1984, del Ministerio de Transportes y Telecomunicaciones, deberá suspender el otorgamiento de licencias de conductor, en el evento de faltarle alguno de los requisitos que hicieron posible la presente autorización.
+4. La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.

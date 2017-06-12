@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial por cuenta del municipio solicitante.- Patricia Miranda Salas, Secretaria Regional Ministerial de Transportes y Telecomunicaciones Región del Maule.
