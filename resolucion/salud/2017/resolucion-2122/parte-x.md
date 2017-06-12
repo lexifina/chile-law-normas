@@ -1,0 +1,3 @@
+1.- Declárase el alzamiento de las medidas sanitarias aplicadas por resolución exenta N° 1.708 de 30 de abril de 2017, que prohíbe el baño y actividades recreativas en las áreas indicadas, por haberse constatado la ausencia de Hidrozoo Physalia physalia (medusa Fragata o Carabela Portuguesa), en las áreas marítimas y playas de Calfuco y de Curiñanco, comuna de Valdivia, Región de Los Ríos.
+2.- Téngase presente que esta resolución rige a contar de esta fecha, sin esperar su total tramitación y publicación en el Diario Oficial, por razones de buen servicio.
+3.- Publíquese la presente resolución sanitaria en el Diario Oficial y en la página web de la Secretaría Regional Ministerial de Salud: http://www.seremisaludlosrios.cl.
