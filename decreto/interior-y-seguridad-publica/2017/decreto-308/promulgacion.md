@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese, comuníquese y archívese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mahmud Aleuy Peña y Lillo, Subsecretario del Interior.
