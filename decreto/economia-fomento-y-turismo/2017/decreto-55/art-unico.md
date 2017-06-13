@@ -1,0 +1,1 @@
+Artículo único: Nómbrese a contar del 10 de abril de 2017, como Subsecretario de Pesca y Acuicultura, a don Pablo Antonio Berazaluce Maturana, cédula nacional de identidad Nº 14.120.792-K, quien, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente acto.
