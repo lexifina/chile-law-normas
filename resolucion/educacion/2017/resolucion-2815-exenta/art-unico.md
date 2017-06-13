@@ -1,0 +1,1 @@
+Artículo único: Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica Mar Futuro (en formación), con el Nº 411, de fecha 28 de junio de 2016, organizado por la Sociedad Centro de Formación Técnica Francisco Javier Miranda Suárez y Otro Limitada, ubicado en calle Freire Nº 520, de la ciudad de Valparaíso.
