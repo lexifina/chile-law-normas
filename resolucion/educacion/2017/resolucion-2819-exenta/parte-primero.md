@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don Diego Hernando Rougier, cédula nacional de identidad Nº 21.881.880-3, en representación de la Asociación de Directores y Guionistas de Chile por un período de cuatro años.
