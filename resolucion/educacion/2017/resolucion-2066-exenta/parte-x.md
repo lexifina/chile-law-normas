@@ -1,0 +1,1 @@
+Por la presente resolución exenta, se han actualizado planes y programas especiales de estudio de 3º y 4º año de educación media, al Colegio The Mackay School, RBD 1788-4, comuna de Viña del Mar, provincia y Región de Valparaíso.
