@@ -1,0 +1,1 @@
+Artículo tercero: Los gastos que sean requeridos a otras entidades públicas para dar cumplimiento a las labores antes señaladas, podrán ser contratados con cargo a los recursos del ítem Para Atender Situaciones de Emergencia 05.10.01.24.03.002 de la Subsecretaría del Interior y podrán ser puestos a disposición de las referidas entidades.
