@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a la Dirección de Vialidad del Ministerio de Obras Públicas para destinar su maquinaria y equipos de administración directa a realizar los trabajos de despeje de todo el material necesario de retirar desde quebradas, cauces naturales, laderas y cortafuegos, de las regiones indicadas.
