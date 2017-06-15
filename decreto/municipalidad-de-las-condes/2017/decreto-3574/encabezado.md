@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR LIMPIEZA E HIGIENE DE PROPIEDAD QUE INDICA
+Núm. 3.574 Secc. 1ª.- Las Condes, 20 de mayo de 2017.
+Vistos y teniendo presente:
+El ingreso Insp. Nº 315 de fecha 14 de febrero de 2017; las visitas efectuadas por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Los Alpes Nº 927, Rol de Avalúo Nº 1062-4, perteneciente al Sr. Rafael Gonzalo Mendoza Townsend, con domicilio desconocido, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada, el Inf. DOM Nº 62/2017 de fecha 22 de marzo de 2017 del Director de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; el decreto alcaldicio Sección 1a Nº 4.949 de fecha 20.12.2010; lo dispuesto en el inciso 3º del artículo 45, inciso final y letra c) del artículo 48, y artículo 49, todos de la ley Nº 19.880, y en uso de las facultades que me confieren los artículos 56 y 63 de la ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
