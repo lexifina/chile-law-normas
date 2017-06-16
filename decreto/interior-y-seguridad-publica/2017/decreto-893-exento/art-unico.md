@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del decreto exento 1.504, de fecha 4 de abril de 2011, del Ministerio del Interior y Seguridad Públic a, en el sentido que el vehículo marca Samsung, año 2011, placa fiscal CYBD 43-2, en el individualizado, podrá circular exento del uso de disco fiscal.
