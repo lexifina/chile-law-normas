@@ -1,0 +1,5 @@
+1. Prohíbase, desde el día 2 de junio de 2017 y hasta el día 4 de diciembre de 2017, la circulación de todo tipo de vehículos motorizados en calle San Pedro entre Av. Chiloé y Santa Rosa, comuna de Puente Alto.
+2. Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con la construcción del proyecto antes mencionado y aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento habitual.
+3. Dese estricto cumplimiento a las especificaciones establecidas en el Ord. SM/AGD/Nº 4.310, de 19 de mayo de 2017, de esta Secretaría Regional Ministerial.
+4. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+5. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
