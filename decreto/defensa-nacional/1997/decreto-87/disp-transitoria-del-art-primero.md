@@ -1,1 +1,0 @@
-Artículo transitorio.- Las Licencias Deportivas Náuticas que se encuentren vigentes a la fecha de publicación del presente reglamento, mantendrán su vigencia hasta la fecha en ellas indicada. Sin embargo, deberán substituirse de conformidad con las disposiciones del presente reglamento, por la licencia deportiva náutica equivalente.
