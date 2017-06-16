@@ -1,0 +1,1 @@
+Séptimo: La presente resolución entrará en vigencia sin esperar su publicación en el Diario Oficial, en razón de la urgencia requerida para adoptar las medidas necesarias a fin de hacer frente a la presencia de Hidrozoo Physalia physalis (Carabela o Fragata Portuguesa).
