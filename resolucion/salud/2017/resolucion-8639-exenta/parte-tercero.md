@@ -1,0 +1,1 @@
+Tercero: Téngase presente que en las playas declaradas afectadas por la presencia del Hidrozoo Physalia physalis (Carabela o Fragata Portuguesa), podrán efectuarse y desarrollarse únicamente actividades extractivas y productivas, debiendo contarse con los elementos de protección personal que evite su exposición y contacto con él.
