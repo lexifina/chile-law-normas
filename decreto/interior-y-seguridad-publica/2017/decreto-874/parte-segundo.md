@@ -1,0 +1,1 @@
+Artículo segundo : Desígnase como Jefe de la Defensa Nacional en la zona señalada, correspondiente a la comuna de Chile Chico, Región de Aysén, al General de Brigada del Ejército de Chile, señor Fernando San Cristóbal Schott, cédula nacional de identidad número 8.590.378-0.
