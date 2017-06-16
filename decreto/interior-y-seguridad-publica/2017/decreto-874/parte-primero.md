@@ -1,0 +1,1 @@
+Artículo primero: Declárase estado de excepción constitucional de catástrofe en la comuna de Chile Chico, de la Región de Aysén, por un plazo de 90 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8° de la Ley N° 18.415 .
