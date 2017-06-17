@@ -1,0 +1,6 @@
+I. Requiérase administrativamente a todos los ocupantes y cualquier tercera persona extraña que pudiese estar ocupando indebidamente el bien inmueble fiscal de calle Vallejos número 786 de la ciudad y comuna de Copiapó, provincia de Copiapó, Región de Atacama, de quienes se ignora mayores antecedentes para su exacta ubicación, así como su número, a fin de que efectúen su restitución inmediatamente después de realizada la notificación de la presente resolución, por carecer de derecho alguno para tal beneficio:
+En caso de no cumplir con lo ordenado, se actuará debida y seguidamente, con el auxilio de la fuerza pública, si fuere necesario y/o hubiere oposición de los actuales ocupantes, a fin de obtener la entrega del inmueble.
+II. Notifíquese la presente resolución en conformidad a lo establecido en el artículo 48 letra b la ley Nº 19.880.
+III. Notifíquese a la Seremi de Bienes Nacionales, para que preste la colaboración y facilite los medios materiales adecuados y necesarios para proceder al desalojo decretado.
+IV. Ofíciese, a este respecto, a Carabineros de Chile, Prefectura de Copiapó, para que proceda a realizar la notificación correspondiente y cumpla forzadamente, en su caso, con el desalojo requerido, si hubiere.
+V. Déjese establecido que contra la presente resolución, proceden los recursos establecidos en la ley.
