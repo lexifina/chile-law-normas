@@ -1,0 +1,1 @@
+Suprímese en el inciso final del decreto supremo Nº 36, del Ministerio de Hacienda, de 2016 , la frase "y se reajustarán, a contar del 1º de enero de 2017, conforme a las mismas disposiciones que rigen el reajuste general de remuneraciones de los funcionarios del Sector Público", y la coma (,) que le antecede.
