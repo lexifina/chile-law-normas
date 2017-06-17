@@ -1,0 +1,3 @@
+1. Establécese que durante la ausencia, impedimento o vacancia del cargo de Jefe de la División de Sanción y Cumplimiento, ésta será subrogada por don Ariel Espinoza Galdames, Abogado, asimilado a grado 7º, profesional, de la Planta de Personal de la Superintendencia del Medio Ambiente.
+2. Asígnase funciones directivas al funcionario individualizado en el punto resolutivo primero de este acto administrativo, a fin que ejerza -cuando corresponda- el cargo de jefe subrogante de la División de Sanción y Cumplimiento de la Superintendencia del Medio Ambiente, en los términos precedentemente descritos.
+3. Déjase sin efecto parcialmente, en lo que corresponde, al punto 11 del resuelvo primero de la resolución exenta Nº 102, de 3 de febrero de 2016.
