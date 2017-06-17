@@ -1,0 +1,3 @@
+1. Establécese que durante la ausencia, impedimento o vacancia del cargo de Jefe de la División de Fiscalización, éste será subrogado por doña Claudia Pastore Herrera, Ingeniero Civil Químico, asimilado a grado 6°, profesional, de la Planta de Personal de la Superintendencia del Medio Ambiente.
+2. Asígnanse funciones directivas a la funcionaria individualizada en el punto resolutivo primero de este acto administrativo, a fin que ejerza -cuando corresponda- el cargo de jefe subrogante de la División de Fiscalización de la Superintendencia del Medio Ambiente, en los términos precedentemente descritos.
+3. Déjase sin efecto parcialmente, en lo que corresponde, al punto 12 del resuelvo primero de la resolución exenta N° 102, de 3 de febrero de 2016.
