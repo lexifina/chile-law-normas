@@ -1,0 +1,4 @@
+Artículo único: Asígnese a don Rodrigo Alfaro Godoy, contrata asimilado a grado 13º de la EUS, de la planta profesional de la Subsecretaría de Economía y Empresas de Menor Tamaño, quien estará a cargo de la Unidad Funcional de Servicios Generales, las siguientes funciones directivas:
+1) Asegurar el adecuado funcionamiento operativo de la Unidad Funcional de Servicios Generales.
+2) Efectuar, notificar y firmar el primer y segundo Informe de Desempeño y la Precalificación de los funcionarios asignados a la Unidad Funcional de Servicios Generales de la Subsecretaría de Economía y Empresas de Menor Tamaño, autorizar sus cometidos funcionarios, permisos facultativos, feriado legal, programación y confirmación de horas extraordinarias.
+Por razones de buen servicio, el presente acto administrativo comenzará a regir desde el 19 de junio de 2017.
