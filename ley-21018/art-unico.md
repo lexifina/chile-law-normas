@@ -1,0 +1,2 @@
+"Artículo único.- Reemplázase la letra f) del artículo 420 del Código del Trabajo , por la siguiente:
+"f) los juicios iniciados por el propio trabajador o sus causahabientes, en que se pretenda hacer efectiva la responsabilidad contractual del empleador por los daños producidos como consecuencia de accidentes del trabajo o enfermedades profesionales. Respecto de la responsabilidad extracontractual se seguirán las reglas del artículo 69 de la ley Nº 16.744, y".".
