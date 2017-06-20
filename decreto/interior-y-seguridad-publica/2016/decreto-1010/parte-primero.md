@@ -1,0 +1,1 @@
+Artículo primero. La vigencia de los convenios celebrados con anterioridad a la publicación de este reglamento, mantendrán su vigencia hasta el 31 de diciembre del año en que el decreto supremo que lo apruebe sea publicado en el Diario Oficial, o hasta que la fecha que fue convenida.
