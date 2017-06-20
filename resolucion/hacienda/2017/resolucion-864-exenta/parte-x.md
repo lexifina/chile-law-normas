@@ -1,0 +1,1 @@
+Déjense sin efecto las medidas actualmente vigentes, individualizadas en los numerales 1º y 2º de la parte resolutiva de la resolución exenta Nº 225, de 2017 , modificada por la resolución exenta Nº 424, de 2017, y por la resolución exenta Nº 674, de fecha 21 de abril de 2017.
