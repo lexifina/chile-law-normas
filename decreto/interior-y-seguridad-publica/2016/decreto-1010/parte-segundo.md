@@ -1,0 +1,1 @@
+Artículo segundo. La Policía de Investigaciones tendrá un plazo máximo de treinta días, a partir de la publicación en el Diario Oficial del decreto supremo que aprueba el presente reglamento, para que el Director General de la institución dicte la resolución que se señala en el artículo 5º de este reglamento, la cual podrá tener vigencia hasta el 31 de diciembre de 2017.
