@@ -1,0 +1,2 @@
+1. Reconócese el Sistema de Prevención y Control de la Encefalopatía Espongiforme Bovina (EEB) de Nicaragua, para efectos de intercambio de carne de bovino, productos y subproductos de origen bovino.
+2. El presente reconocimiento permanecerá vigente en la medida en que se mantengan las condiciones sanitarias, de prevención y control implementadas por Nicaragua y, que a su vez, éstas sean evaluadas conformes por este Servicio.
