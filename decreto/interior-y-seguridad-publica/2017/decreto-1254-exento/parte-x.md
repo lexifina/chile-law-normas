@@ -1,0 +1,3 @@
+1.- Declárase duelo oficial en la Región del Libertador General Bernardo O'Higgins, los días 7 y 8 de junio de 2017, con motivo del sensible fallecimiento de don Luis Díaz Salís.
+2.- Durante los días señalados se izará el Pabellón Nacional a media asta en la sede de la Intendencia de la Región del Libertador Bernardo O'Higgins y demás reparticiones públicas de dichas regiones y se suspenderán los actos y ceremonias de gobierno que revistan el carácter de festejo.
+3.- Facúltase a las personas y entidades particulares para izar el Pabellón Nacional en igual forma y oportunidad, en todos los edificios, residencias o establecimientos de carácter privado.
