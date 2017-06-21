@@ -1,0 +1,2 @@
+Artículo primero transitorio: Lo señalado en los números 16.1 y 19 del Artículo 2° de este decreto que modifica el DS N° 49, (V. y U.), de 2011, regirá para proyectos que ingresen al Banco de Postulaciones y personas reemplazantes, a partir del 30 de junio de 2018. Las familias que ingresen en proyectos en el intertanto, acreditarán el monto de ahorro que se señala a continuación, según su tramo de calificación socioeconómica:
+.
