@@ -1,0 +1,3 @@
+Artículo tercero transitorio: En el Programa contenido en el DS N° 49 (V. y U.), de 2011, a que alude el Artículo 2° del presente Decreto, los reemplazos de postulantes, a partir del Certificado de Proyecto Ingresado, y/o beneficiarios que se hagan respecto a un integrante de un grupo organizado, que fue registrado con Ficha de Protección Social (FPS), se ajustarán al siguiente esquema:
+.
+Con todo, deberá velarse porque el ahorro del reemplazante sea el mismo acreditado por el reemplazado, o acreditarse otra alternativa que asegure la completitud del financiamiento del proyecto, tales como aportes de terceros, o ajustes al presupuesto.
