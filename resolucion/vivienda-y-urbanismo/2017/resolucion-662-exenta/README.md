@@ -1,6 +1,6 @@
 # Resolución 662 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMADO ESPECIAL PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES REGULADOS POR EL DS N° 1 (V. Y U.), DE 2011, PARA LOS DAMNIFICADOS POR LA CATÁSTROFE DERIVADA DE LOS INCENDIOS DE ENERO DE 2017 OCURRIDOS EN VALPARAÍSO. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1099993&idVersion=2017-02-24>
-- Date: 2017-02-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de febrero de 2017 (2017-02-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1099993&idVersion=2017-06-22>
+- Date: 2017-06-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de junio de 2017 (2017-06-22))
 - Text layer: html
 - Units: full text (no article headings found)
