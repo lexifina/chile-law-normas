@@ -1,0 +1,2 @@
+Acéptese a contar del 21 de marzo de 2017, la renuncia voluntaria de don Felipe Antonio Morales Meneses (RUN 15.340.610-3), abogado, a su cargo como Secretario Regional Ministerial de la Región Metropolitana, Grado 4° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Santiago.
+Se deja constancia que don Felipe Antonio Morales Meneses, no se encuentra sujeto a Investigación Sumaria ni Sumario Administrativo.
