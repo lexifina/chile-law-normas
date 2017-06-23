@@ -1,0 +1,2 @@
+1. Reemplázase, el "Itemizado Técnico de Construcción", adjunto a la resolución exenta Nº 6.624, (V. y U.), de fecha 13 de octubre de 2016 , y sus modificaciones, de acuerdo a lo indicado en el resuelvo 2., por el documento adjunto a la presente resolución.
+2. Establécese que la resolución exenta Nº 6.624 (V. y U.), de fecha 13 de octubre 2016, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
