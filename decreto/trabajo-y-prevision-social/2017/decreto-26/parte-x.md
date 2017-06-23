@@ -1,0 +1,2 @@
+1° Desígnese a doña Claudia Lorena Donaire Gaete, Cédula de Identidad 9.313.535-0, como Consejera del Consejo Superior Laboral, designada por el Ministerio del Trabajo y Previsión Social, a contar de la fecha del acto administrativo que constituya el Consejo Superior Laboral, por el plazo de dos años.
+2° Por razones impostergables de buen servicio, la persona designada asumirá sus funciones en la fecha de constitución del correspondiente Consejo Superior Laboral, sin esperar la total tramitación del presente decreto.
