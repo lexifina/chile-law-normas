@@ -1,0 +1,1 @@
+Artículo cuarto: Las medidas que se disponen por el presente decreto regirán en la misma zona declarada como afectada por catástrofe conforme al decreto N° 875 de los vistos y mientras la referida declaración se encuentre vigente.
