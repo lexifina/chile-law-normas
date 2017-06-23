@@ -1,0 +1,1 @@
+Artículo tercero: Ratifíquense todas las medidas que con ocasión de la referida catástrofe hubieren podido adoptar al margen de las normas legales y reglamentarias vigentes, en el territorio señalado en los decretos supremos N° 874 y N° 875 de los vistos y en las materias referidas en los artículos anteriores, las autoridades competentes y que hayan requerido norma de excepción.
