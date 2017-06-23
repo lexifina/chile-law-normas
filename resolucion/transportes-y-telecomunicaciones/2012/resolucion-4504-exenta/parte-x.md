@@ -1,4 +1,5 @@
 1.- Establécense pistas de uso exclusivo para buses de transporte público urbano de pasajeros en calzada central del eje Av. Vicuña Mackenna - Av. Concha y Toro, de las comunas de Santiago, Providencia, Ñuñoa, La Florida y Puente Alto, en los tramos y sentidos de tránsito que se indican en el siguiente cuadro:
+.
 Podrán también excepcionalmente circular en las referidas pistas los vehículos de emergencia, de Gendarmería de Chile, los adscritos al Programa de Fiscalización de la Subsecretaría de Transportes que se encuentren desempeñando labores de control, y aquellos vehículos municipales destinados a cumplir funciones de apoyo a la función policial, que se encuentren debidamente identificados.
 2.- Las señaladas pistas se encontrarán debidamente segregadas del resto de la vía y señalizadas de conformidad con el Manual de Señalización de Tránsito.
 3.- Deróganse las resoluciones exentas Nº 989, de 22 de abril de 2008, Nº2.522, de 20 de noviembre de 2008 y Nº 922, de 14 de mayo de 2009, todas de esta Secretaría Regional.
