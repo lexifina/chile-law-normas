@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de marzo de 2017, la renuncia voluntaria a don Jean Paul Jouannet Valderrama RUN: 11.354.436-8, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
