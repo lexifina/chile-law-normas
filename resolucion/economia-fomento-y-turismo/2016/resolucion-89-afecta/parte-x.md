@@ -15,21 +15,20 @@ f) Monitorear, evaluar y sistematizar los resultados de los instrumentos de fome
 g) Gestionar las consultas de agentes públicos o privados, que digan relación con programas de investigación, nuevos emprendimientos, prototipos y soluciones basadas en energía solar, y canalizar las distintas instancias que tiene el Estado.
 II. ÓRGANOS Y ATRIBUCIONES:
 El Comité de Desarrollo de la Industria de la Energía Solar estará dirigido por un Consejo Directivo, y tendrá además un Director Ejecutivo, sin perjuicio del personal que requiera para el cumplimiento de sus fines.
-II.1 Consejo Directivo:
+II.1. Consejo Directivo:
 II.1.A. Miembros, sesiones y quórum para sesionar.
 El Consejo Directivo del Comité estará integrado por los siguientes miembros:
-a) El Ministro de Energía o un representante designado por él.
-b) El Ministro de Economía, Fomento y Turismo o un representante designado por él.
+a) El Ministro de Energía o un representante designado por él, previa solicitud de Corfo.
+b) El Ministro de Economía, Fomento y Turismo o un representante designado por él, previa solicitud de Corfo.
 c) El Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción o un representante designado por él.
-d) El Subsecretario de Minería o un representante designado por él.
-e) El Subsecretario del Medio Ambiente o un representante designado por él.
+d) El Subsecretario de Minería o un representante designado por él, previa solicitud de Corfo.
+e) El Subsecretario del Medio Ambiente o un representante designado por él, previa solicitud de Corfo.
 f) Un representante de la Corporación de Fomento de la Producción, designado por su Vicepresidente Ejecutivo.
-g) Dos miembros que tengan, respectivamente, las calidades de empresario y/o académico destacado en manufactura, energía y/o industria, designados por el Vicepresidente Ejecutivo de la Corporación.
-h) Un representante, que tenga la calidad de directivo, de una corporación o fundación de derecho privado relacionada con el área de la industria solar, ambiental y/o manufacturera, designado por el Vicepresidente Ejecutivo de la Corporación.
-En caso de ausencia o impedimento de las personas a que se refieren las letras g) y h), éstas serán reemplazadas por las personas designadas al efecto en calidad de suplentes por el Vicepresidente Ejecutivo de Corfo, en el orden que éste determine en el respectivo acto administrativo.
-Los Consejeros deberán dar cumplimiento al principio de probidad administrativa y al deber de abstención que derivan del ejercicio de una función pública. Asimismo, les resultarán aplicables las normas sobre inhabilidades de ingreso contenidas en el Título III de la ley N° 18.575, en atención a que ejercerán un cargo o función pública en la Administración del Estado.
-El Consejo Directivo se reunirá las veces y en la forma que el mismo determine, de acuerdo a las necesidades que se presenten.
-El quórum para sesionar será de, a lo menos, la mayoría de los miembros designados, y los acuerdos se adoptarán por mayoría absoluta de los presentes en la sesión,
+g) Tres miembros representantes de órganos de la Administración del Estado, del ámbito empresarial, científico, de entidades gremiales, organismos no gubernamentales y/o instituciones de educación superior, con competencias o ámbitos de acción que se relacionen con el sector energía, medio ambiente, industria y/o con el área científico-tecnológica, designados por la autoridad respectiva en el caso de ser representante de un órgano de la Administración del Estado, previa solicitud de Corfo, y por el Vicepresidente Ejecutivo de la Corporación en los demás casos.
+En caso de ausencia o impedimento de las personas a que se refiere la letra g), éstas serán reemplazadas por las personas designadas al efecto en calidad de suplentes por el Vicepresidente Ejecutivo de Corto, o por la autoridad que haya designado al titular en caso de ser representante de un órgano de la Administración del Estado, en el orden que éstos determinen en el respectivo acto administrativo.
+Los Consejeros deberán dar cumplimiento al principio de probidad administrativa y al deber de abstención que derivan del ejercicio de una función pública. Asimismo, les resultarán aplicables las normas sobre inhabilidades de ingreso contenidas en el Título III de la ley Nº 18.575, en atención a que ejercerán un cargo o función pública en la Administración del Estado.
+El Consejo Directivo se reunirá las veces y en la forma que él mismo determine, de acuerdo a las necesidades que se presenten.
+El quórum para sesionar será de, a lo menos, la mayoría de los miembros designados, y los acuerdos se adoptarán por mayoría absoluta de los presentes en la sesión.
 Se entenderá que participan en las sesiones de su Consejo Directivo aquellos miembros que a pesar de no encontrarse presentes, estén comunicados simultánea y permanentemente a través de conferencia telefónica o de videoconferencia, debiendo dejarse constancia de dicha forma de participación en el Acta correspondiente, bajo certificación de quien presidió la sesión y del Secretario del Consejo Directivo. Sólo será procedente esta modalidad cuando en la sesión correspondiente hubiere quórum presencial.
 II.1.B. Atribuciones del Consejo Directivo.
 El Consejo Directivo tendrá, entre otras, las siguientes facultades:
