@@ -1,0 +1,1 @@
+Artículo segundo: Facúltase al Ministerio de Obras Públicas para colaborar o ejecutar las acciones de intervención, despeje y limpieza de canales, cauces, lagunas, quebradas, vías y caminos, así como traslado de maquinaria destinada a contratos de obra pública en las zonas afectadas, por ser ello imprescindible dada la magnitud de la catástrofe.
