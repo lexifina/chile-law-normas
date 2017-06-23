@@ -1,0 +1,2 @@
+Párrafo 3º: Operatoria
+15. Podrán participar en este Llamado familias cuyos expedientes de postulación se encuentren aprobados en el Banco de Postulaciones, a la fecha considerada en el cronograma definido para el Llamado Regional, por el Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins. La totalidad de las familias que integra el grupo deberá encontrarse inscrita en la tipología de proyecto Construcción de Conjunto Habitacional.
