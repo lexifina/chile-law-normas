@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por el periodo de cuatro (4) años a contar de la fecha dictación del presente acto administrativo, como director de la Corporación Nacional del Cobre de Chile y en virtud de lo dispuesto en el artículo 8º letra (b) del decreto ley Nº 1.350, de 1976, a don Ghassan Dayoub Pseli, RUT Nº 14.695.762-5.
