@@ -1,0 +1,3 @@
+I.- Declárase el alzamiento de las medidas sanitarias aplicadas por resolución N° 738, de fecha 17 de mayo de 2017 , por haberse constatado la ausencia de la medusa Fragata o Carabela Portuguesa (Hidrozoo Pyhsalia physalis) en las áreas marítimas y terrestres de los sectores de Playa Maicolpué Central y Maicolpué Río Sur, ambas de la comuna de San Juan de la Costa.
+II.- Téngase presente que la presente resolución rige a contar desde esta fecha, sin esperar su total tramitación y publicación en el Diario Oficial, por razones de buen servicio.
+III.- Publíquese la presente Resolución Sanitaria en el Diario Oficial y en la página web de la Secretaría Regional Ministerial de Salud: www.seremisaludloslagos.cl.
