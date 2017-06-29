@@ -1,1 +1,0 @@
-Artículo 6°.- Además de las indicadas en el Reglamento General, será atribución del Consejo Administrativo, publicar una Memoria Anual en la que debe dar cuenta de la marcha del Servicio y del Balance Anual, en el mes de marzo de cada año.
