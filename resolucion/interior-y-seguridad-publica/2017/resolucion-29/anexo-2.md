@@ -1,0 +1,6 @@
+ANEXO N° 2.
+CÁLCULO DE VARIABLES
+.
+.
+.
+.
