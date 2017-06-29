@@ -1,0 +1,3 @@
+Artículo 8°.- Los Fondos del Servicio serán depositados en cuentas corrientes bancarias y contra ellas podrán girar conjuntamente el Jefe del Servicio y un funcionario designado al efecto por el Superintendente, de entre los miembros del Consejo Administrativo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso anterior, éstos serán reemplazados por los funcionarios que el Superintendente haya designado en calidad de suplentes para tales efectos.
+Sin perjuicio de lo anterior, y actuando las mismas personas citadas en los incisos anteriores, también podrán invertirse los fondos en el mercado de capitales, en conformidad a las autorizaciones que otorgue el Ministerio de Hacienda, de acuerdo a las normas legales vigentes.

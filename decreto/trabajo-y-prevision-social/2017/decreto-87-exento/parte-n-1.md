@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Superintendencia de Valores y Seguros, aprobado por decreto supremo N° 82, de 1995 , y modificado por decreto supremo N° 47, de 2007, ambos del Ministerio del Trabajo y Previsión Social.
