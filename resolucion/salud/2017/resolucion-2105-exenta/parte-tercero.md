@@ -1,0 +1,1 @@
+Tercero: Los Actos Administrativos ejecutados en virtud de las delegaciones especificadas en los números anteriores, deberán ser suscritos bajo la fórmula "Por Orden del Secretario Regional Ministerial de Salud Región del Maule", por el funcionario delegado.

@@ -1,0 +1,1 @@
+Séptimo: Téngase presente que en lo no modificado y/o rectificado rige plenamente la resolución exenta Nº 2.544, de fecha 15 de junio de 2016 y sus posteriores modificaciones, rectificaciones y complementaciones, entendiéndose el presente acto administrado parte integrante de los mismos.
