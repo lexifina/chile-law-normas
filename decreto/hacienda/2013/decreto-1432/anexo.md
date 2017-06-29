@@ -2,16 +2,15 @@ ANEXO
 CERTIFICADO DE ORIGEN
 INSTRUCCIONES:
 I.- Para los efectos del artículo 11 del presente decreto, la emisión del certificado de origen deberá sujetarse a las siguientes instrucciones:
-1. En cuanto a su formato, deberá seguir la distribución y el orden del certificado de origen incluido en este Anexo.
-2. Sin perjuicio de lo anterior, el Servicio Nacional de Aduanas podrá aceptar otros formatos, cuando, en su contenido, el certificado contenga a lo menos la siguiente información:
-- Número de Certificado
-- Nombre y dirección del Exportador
-- Nombre y dirección del productor de las mercaderías, si es conocido
-- Nombre y dirección del Importador
-- Descripción detallada de las mercancías
-- Criterio de Origen (conforme a los artículos 4, 5 y 6)
-- Declaración del exportador en el sentido de señalar que las mercancías designadas en el certificado cumplen las condiciones exigidas para su emisión. Indicar fecha y lugar de la declaración, estampando firma del exportador
-- Fecha y lugar de emisión del certificado de origen por la autoridad competente, estampando su firma y sello. Esta información no será obligatoria para el caso contemplado en el inciso segundo del artículo 11 del decreto.
+1. En cuanto a su formato, podrá seguir la distribución y el orden del certificado de origen incluido en este anexo.
+2. Sin perjuicio de lo anterior, el Servicio Nacional de Aduanas podrá aceptar otros formatos, cuando, en su contenido, el certificado contemple a lo menos la siguiente información:
+- Número de Certificado.
+- Nombre y dirección del Exportador.
+- Nombre y dirección del productor de las mercaderías, si es conocido. Nombre y dirección del Importador.
+- Descripción detallada de las mercancías, incluyendo el código arancelario a nivel de subpartida
+- Criterio de Origen (conforme a los artículos 4, 5 y 6).
+- Declaración del productor, exportador o importador, según corresponda, en el sentido de señalar que las mercancías designadas en el certificado cumplen las condiciones exigidas para su emisión. Indicar fecha y lugar de la declaración, estampando firma del productor, exportador o importador, según corresponda.
+- Fecha y lugar de emisión del certificado de origen por la Autoridad Competente, o por el exportador, productor o importador de las mercancías según corresponda conforme a lo dispuesto en el artículo 11 del decreto.
 FORMATO CERTIFICADO DE ORIGEN
 Número de Certificado:
 .
