@@ -1,0 +1,5 @@
+APRUEBA EL REGLAMENTO DEL SERVICIO DE BIENESTAR DE LA SUPERINTENDENCIA DE VALORES Y SEGUROS, Y DEROGA EL REGLAMENTO PARTICULAR DEL MISMO SERVICIO DE BIENESTAR, CUYO TEXTO FUE APROBADO POR EL DS N° 82, DE 1995, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 87 exento.- Santiago, 24 de abril de 2017.
+Visto:
+Lo dispuesto en el artículo 134 de la ley N° 11.764; en el artículo 24 de ley N° 16.395; en la ley N° 17.538; en el decreto supremo N° 28, de 1994, del Ministerio del Trabajo y Previsión Social; en el decreto supremo N° 4, de 2013, en el decreto supremo N° 82, de 1995, y en el decreto supremo N° 47, de 2007, todos del Ministerio del Trabajo y Previsión Social; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; en lo informado por la Superintendencia de Seguridad Social, en la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile, el decreto supremo N° 1.727, de 2016, del Ministerio del Interior y Seguridad Pública, y en el decreto supremo N° 61, de 2016, del Ministerio del Trabajo y Previsión Social.
+Decreto:
