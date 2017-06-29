@@ -1,0 +1,1 @@
+Cuarto: La responsabilidad por las Autorizaciones efectuadas en ejercicio de la facultad delegada, recaerá en el funcionario a quien se efectuó la delegación, sin perjuicio de la responsabilidad del delegante por negligencia en el cumplimiento de sus funciones de dirección o fiscalización.
