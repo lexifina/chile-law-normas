@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón, publíquese en el Diario Oficial y archívese.- Ricardo Millán Gutiérrez, Intendente Gobierno Regional de Los Ríos.- Luis Cuvertino Gómez, Presidente Consejo Regional de Los Ríos.
