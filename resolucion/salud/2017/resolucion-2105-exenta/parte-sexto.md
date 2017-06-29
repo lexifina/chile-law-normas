@@ -1,0 +1,1 @@
+Sexto: La presente resolución comenzará a regir a contar desde la fecha de su publicación en el Diario Oficial, sin perjuicio de su publicación en la página web de esta Secretaría Regional Ministerial de Salud del Maule de conformidad a los artículos 6, 7 de Ley 20.285 sobre Sobre Acceso a la Información Pública y 51 de su respectivo reglamento.
