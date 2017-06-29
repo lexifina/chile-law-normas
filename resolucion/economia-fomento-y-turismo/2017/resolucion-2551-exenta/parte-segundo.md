@@ -1,0 +1,1 @@
+Artículo segundo: Establécese el tercer descanso sanitario coordinado para la agrupación de concesiones de acuicultura de salmónidos número 25 B, de la XI Región de Aysén del General Carlos Ibáñez del Campo en los siguientes términos:
