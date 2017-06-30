@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese, notífiquese a la interesada y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Carlos Cruz Lorenzen, Ministro de Transportes y Telecomunicaciones.
-Lo que transcribo para su conocimiento, saluda atentamente a Ud., Edgardo Mimica Miranda, Jefe División Concesiones.
