@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, el señor Mario Eduardo Pereira Arredondo deberá asumir sus funciones en forma inmediata, sin esperar la total tramitación de este decreto.
