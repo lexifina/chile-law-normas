@@ -1,0 +1,1 @@
+Artículo único transitorio.- Modifíquense, en lo pertinente, las disposiciones transitorias de las resoluciones exentas Nº 1.463 y Nº 1.474 , ambas de 2016, de modo que las exigencias ahí establecidas para la comercialización de equipos telefónicos comenzarán a regir el 23 de septiembre de 2017.
