@@ -1,0 +1,2 @@
+Acéptase, a contar del 19 de enero de 2017, la renuncia voluntaria presentada por don Raúl Bodvar Jesús Montoya Olivares, cédula de identidad Nº 13.213.618-1, al cargo de Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota, grado 4º EUS de la Planta de Directivos de la Subsecretaría de Energía, sin esperar la total tramitación del presente acto administrativo por parte de la Contraloría General de la República.
+Establécese que el señor Montoya Olivares no registra deudas pendientes ni se encuentra sometido a proceso disciplinario.
