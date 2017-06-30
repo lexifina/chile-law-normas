@@ -1,0 +1,1 @@
+Artículo segundo: Establézcase que lo establecido en el artículo anterior entrará en vigencia en el mes de julio de 2017, en virtud del artículo 19Q del decreto con fuerza de ley N° 1, de 1996, del Ministerio de Educación.
