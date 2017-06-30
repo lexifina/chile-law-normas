@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar de la fecha del presente acto administrativo, a don Mario Eduardo Pereira Arredondo, RUT 7.093.567-8, geólogo, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería.
