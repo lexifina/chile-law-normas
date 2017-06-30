@@ -1,0 +1,1 @@
+Artículo quinto: Comunícase de manera personal el tramo asignado y el correspondiente bienio, mediante la página web www.politicanacionadocente.cl, al día siguiente hábil de la publicación en el Diario Oficial.
