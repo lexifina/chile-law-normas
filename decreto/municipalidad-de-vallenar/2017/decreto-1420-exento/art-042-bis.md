@@ -1,0 +1,4 @@
+Artículo 42 bis: Se crea la fijación de un nuevo derecho municipal, que corresponde a la contraprestación de los beneficiarios del Programa Social denominado "Farmacia Comunitaria Municipal Nicolás Naranjo", aprobado por decreto exento Nº 489, de fecha 9 de febrero de 2016, que de acuerdo a la normativa que regula las rentas municipales, debe quedar establecido en la presente ordenanza, como un nuevo derecho municipal.
+El derecho municipal establecido, contempla la fórmula que permite determinar cuál es el indicador de necesidad manifiesta de los pacientes, en el acceso al medicamento, por lo cual se ocupará la siguiente Tabla, para la fijación del indicador con su correspondiente fórmula:
+.
+Una vez determinado el valor de subvención dada por el municipio el beneficiario deberá realizar el co-pago del medicamento en la caja habilitada en el Edificio Nicolás Naranjo en los días y horarios habilitados.

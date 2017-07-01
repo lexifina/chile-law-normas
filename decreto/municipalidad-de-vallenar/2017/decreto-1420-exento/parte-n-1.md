@@ -1,0 +1,2 @@
+1.- Modifíquese el Párrafo 3º "Del Mercado Municipal", artículo 19, en el sentido de agregar una nueva tabla de cobros, en donde se identifican los nuevos módulos que se instalarán en el Mercado Municipal, y se fijan los valores a pagar por los derechos de arriendo mensual de tales módulos, en 0,37 UTM, más los gastos generales que equivalen al 10% del canon de arriendo, se agrega a continuación de la tabla de cobros de la Plaza de Artesanos, quedando de la siguiente forma:
+.
