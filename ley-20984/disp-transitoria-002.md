@@ -1,0 +1,1 @@
+Artículo segundo.- Será aplicable a los puestos de trabajo calificados como trabajo pesado con anterioridad a la entrada en vigencia de esta ley, lo dispuesto en el inciso sexto del artículo 3º de la ley Nº 19.404, incorporado por la presente ley, a partir de la fecha de su entrada en vigencia.".
