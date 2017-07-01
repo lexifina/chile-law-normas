@@ -1,0 +1,1 @@
+3.- Publíquese el texto actualizado de la Ordenanza sobre derechos Municipales por Permisos, Concesiones y Servicios que presta la Ilustre Municipalidad de Vallenar, en el Diario Oficial y en la página web de la Municipalidad.
