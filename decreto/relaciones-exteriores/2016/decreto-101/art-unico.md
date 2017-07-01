@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de Barbados, suscrito en ciudad de Bridgetown, el 29 de noviembre de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
