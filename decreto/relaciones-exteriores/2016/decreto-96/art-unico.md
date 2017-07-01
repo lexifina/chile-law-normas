@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Asistencia Judicial en Materia Penal entre la República de Chile y la Confederación Suiza, suscrito en Santiago, el 24 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
