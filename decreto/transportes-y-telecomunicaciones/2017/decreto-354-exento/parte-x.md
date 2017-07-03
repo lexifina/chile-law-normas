@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-627, para la localidad de Caserones, III Región, por renuncia de su titular, Larraín y Asociados Limitada, RUT 79.654.650-6, de conformidad con lo dispuesto en el artículo 23° de la ley.
