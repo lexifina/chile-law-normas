@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Protección del Patrimonio Familiar dependiente de la División Política Habitacional, Región Metropolitana, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 2 de mayo de 2017.
