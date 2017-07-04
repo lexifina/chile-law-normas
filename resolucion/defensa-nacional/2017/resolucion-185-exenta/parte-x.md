@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. Ord. exenta N° 12600/185 Vrs., de fecha 24 de mayo de 2017, aprueba convenio de cooperación entre la Agencia de Cooperación Internacional de Chile y la Dirección General del Territorio Marítimo y de Marina Mercante.
+El texto íntegro de estas resoluciones y circular se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
