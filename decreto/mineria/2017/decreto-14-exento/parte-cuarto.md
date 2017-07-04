@@ -1,0 +1,1 @@
+Artículo cuarto: Déjense sin efecto, los decretos supremos Nº 110, de 30 de agosto de 2010 ; Nº 312, de 6 de octubre de 2014 ; Nº 376, de 12 de noviembre de 2014 ; y Nº 112, de 23 de marzo de 2015 , todos del Ministerio de Minería.
