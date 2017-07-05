@@ -3,7 +3,7 @@ Núm. 171 exenta.- Santiago, 10 de abril de 2017.
 Vistos:
 a) Lo dispuesto en el decreto con fuerza de ley N° 4, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, del Ministerio de Minería, de 1982, Ley General de Servicios Eléctricos, en adelante e indistintamente "la ley";
 b) Lo dispuesto en el artículo 9° letra h) del DL N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión";
-c) El decreto supremo N° 86, de 2012, del Ministerio de Energía , que Aprueba Reglamento para la Fijación de Precios de Nudo, en adelante e indistintamente "Reglamento de Precio de Nudo";
+c) El decreto supremo N° 86, de 2012, del Ministerio de Energía, que Aprueba Reglamento para la Fijación de Precios de Nudo, en adelante e indistintamente "Reglamento de Precio de Nudo";
 d) La resolución exenta CNE N° 321, de 21 de julio de 2014, que Dicta la Norma Técnica con Exigencias de Seguridad y Calidad de Servicio para el Sistema Interconectado del Norte Grande y para el Sistema Interconectado Central, publicada en el Diario Oficial con fecha 25 de julio de 2014, y sus respectivas modificaciones;
 e) El estudio denominado "Costo de Falla de Corta y Larga Duración SIC, SING y SSMM", en adelante e indistintamente "el Estudio" publicado por la Comisión en su sitio web con fecha 30 de noviembre de 2016; y
 f) La resolución N°1.600, de 2008, de Contraloría General de la República.
