@@ -1,6 +1,0 @@
-Por decreto exento Nº 16 de fecha 15 de enero de 2004 del Ministerio de Educación, se aprueban las adecuaciones a los planes y programas de estudios de las carreras de Secretariado Ejecutivo Bilingüe y Secretariado Ejecutivo Traductor Bilingüe del Centro de Formación Técnica Instituto de Secretariado INSEC que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento de Educación Nº 335 del 20 de marzo de 1997, en el sentido de incorporar dichas adecuaciones:
-Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2004, en todas las sedes que antes contaban con su autorización.
-Asimismo, se aprueban las modificaciones introducidas al plan y programas de estudios del Centro de Formación Técnica Instituto de Secretariado INSEC, de la carrera y título técnico de nivel superior que se indica, para ser impartida a contar del año 2004, en todas las sedes que antes contaban con su autorización, con la siguiente denominación:
-Carrera: Secretariado Ejecutivo Computacional (decreto exento Nº 183 del 9 de julio de 1999), cambia por:
-Carrera: Secretariado Ejecutivo Gerencial.
-Título : Secretario(a) Ejecutivo(a) Gerencial.
