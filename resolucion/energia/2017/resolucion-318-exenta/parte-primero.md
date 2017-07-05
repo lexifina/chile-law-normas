@@ -1,0 +1,1 @@
+Artículo primero: Comunícase valor base del CFCD determinado a partir del estudio denominado "Costo de Falla de Corta y Larga Duración SIC, SING y SSMM". El valor base para el Sistema Eléctrico Nacional, en adelante e indistintamente "SEN", integrando al SIC y SING, corresponde a 11,03 [US$/kWh].
