@@ -1,1 +1,0 @@
-Por decreto exento Nº 67, de fecha 22 de marzo de 1999, del Ministerio de Educación, se registró la nueva redistribución administrativa del Centro de Formación Técnica Instituto de Secretariado INSEC, modificando el registro del nuevo domicilio de la Casa Central y de la Sede Nº 3 de Santiago.
