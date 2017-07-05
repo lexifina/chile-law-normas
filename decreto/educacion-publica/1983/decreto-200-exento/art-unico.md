@@ -40,8 +40,7 @@ VI REGION:
 Sede N° 2 del registro N° 8
 Ciudad: Rancagua
 Fecha: A contar del año 1982
-5.- Instituto de Secretariado "INSEC".
-Decreto exento N° 29 de 2 de Febrero de 1982.
+5.- DEROGADO.
 V REGION:
 Sede N° 1 del registro N° 10
 Ciudad: Viña del Mar
