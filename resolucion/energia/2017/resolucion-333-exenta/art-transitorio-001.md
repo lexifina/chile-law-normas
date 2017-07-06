@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Lo dispuesto en el artículo 3º regirá desde el año 2017, debiendo verificarse la correspondiente provisión equivalente al 6,7% del monto global del presupuesto vigente al 30 de septiembre de 2017.
