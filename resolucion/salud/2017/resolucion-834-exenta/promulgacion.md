@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden de la Secretaria Regional Ministerial de Salud de la Región de Los Lagos, Sofía Torres Mansilla, Jefa Departamento de Acción Sanitaria, Secretaría Regional Ministerial de Salud Región de Los Lagos.
