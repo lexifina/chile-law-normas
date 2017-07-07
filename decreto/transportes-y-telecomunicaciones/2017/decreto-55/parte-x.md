@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Transmisión de datos, señalada en la letra e) de los vistos, otorgada a la empresa Telefónica Larga Distancia S.A., RUT Nº 96.672.160-K, en el sentido que su nuevo titular es la empresa Telefónica Chile S.A., RUT N° 90.635.000-9, ambas con domicilio para estos efectos en Av. Providencia N° 111, piso 24, comuna de Providencia, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+3. Déjese sin efecto el decreto supremo Nº 173, de 18.10.2016, del Ministerio de Transportes y Telecomunicaciones.
