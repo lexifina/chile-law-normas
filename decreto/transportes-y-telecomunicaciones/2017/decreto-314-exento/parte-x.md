@@ -1,0 +1,1 @@
+Certifícase por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Intermedio de Telecomunicaciones, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Desarrollos Electrónicos Dofox Limitada, RUT Nº 77.332.300-3, con domicilio en calle Miguel Claro 2001, comuna de Providencia, Región Metropolitana.
