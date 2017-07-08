@@ -1,0 +1,2 @@
+1º. Apruébase el "Protocolo técnico sobre procedimientos de medición de ruido de vehículos livianos, medianos y motocicletas, para ensayos dinámico y estacionario", que se adjunta a la presente resolución y forma parte integrante de la misma.
+2º. Publíquese la presente resolución en el Diario Oficial, quedando disponible el documento que se aprueba mediante la presente resolución, en la página web: http://www.sma.gob.cl.
