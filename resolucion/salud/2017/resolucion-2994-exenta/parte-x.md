@@ -1,0 +1,3 @@
+1.- Suspéndese, a contar de la entrada en vigencia de esta resolución, la importación, fabricación, distribución y venta, de los registros sanitarios que contienen Nimesulida y que se mencionan a continuación:
+2.- Establécese que los titulares de registros sanitarios de productos farmacéuticos en cuya formulación esté contenida nimesulida deberán informar al ISP, mediante notificación al Subdepartamento de Fiscalización, mediante correo electrónico con la referencia enviado a fiscalizaciones@ispch.cl, en un plazo máximo de 20 días hábiles desde su vigencia, de todas las partidas, series o lotes disponibles en sus bodegas y de los retirados a sus distribuidores.
+3.- Dispónese que esta resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
