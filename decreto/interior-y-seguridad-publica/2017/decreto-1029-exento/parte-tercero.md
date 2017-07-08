@@ -1,0 +1,1 @@
+Artículo tercero: Deróganse las autorizaciones otorgadas al vehículo placa patente DCBB-37, mediante decreto exento 1988, de fecha 20.05.2011 , y las otorgadas a los vehículos patentes únicas GBLY.28, GBLY.27 y GBLY.26, por decreto exento 3.705, de fecha 19.06.2014 .
