@@ -1,3 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos N° 24 de 23 de marzo de 2016.
-Establece que los Códigos de Autorización de Folios (CAF), tendrán una validez de dieciocho meses contados desde la fecha de su autorización. En los casos en que hayan sido otorgados con anterioridad a la publicación de la presente resolución, tendrán validez de dieciocho meses contados desde el 1 de enero de 2016.
-El texto íntegro de esta resolución está publicado en la oficina virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de marzo de 2016.
