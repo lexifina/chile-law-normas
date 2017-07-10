@@ -1,0 +1,1 @@
+Artículo único : Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Corea sobre Cooperación en los Ámbitos de la Industria de Defensa y el Apoyo Logístico, suscrito en Santiago, el 22 de abril de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
