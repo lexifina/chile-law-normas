@@ -1,0 +1,2 @@
+Artículo único: Modifíquese a contar del 12 de junio de 2017, el artículo segundo de la resolución administrativa exenta Nº 4.125, de 2016 , de este origen, en el sentido de reemplazarlo por el que a continuación se transcribe:
+"Artículo segundo: En caso de ausencia o impedimento de doña Lydia Núñez Aguayo ejercerá las funciones precedentemente asignadas doña Gladys Sepúlveda Puga, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 6º EUS.".
