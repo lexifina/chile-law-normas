@@ -1,0 +1,1 @@
+Tercero: Exíjase a los generadores de residuos industriales líquidos y sólidos del sector Alto Los Verdes, comuna de Iquique, Región de Tarapacá que en la disposición de sus residuos se rijan con estricto apego a la normativa sanitaria vigente, esto es DS Nº 594/99 , Título II, Párrafo III De la disposición de Residuos Industriales Líquidos y Sólidos, Arts. 16 al 20.
