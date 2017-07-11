@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento Nº 465, de 2014 , que modificó la Concesión de Servicio Público de Telefonía Móvil Digital 1900, a la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Avenida Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana.
