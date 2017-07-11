@@ -1,0 +1,5 @@
+Artículo primero: Modifícase la resolución administrativa exenta N° 1.230, de fecha 28 de abril de 2016 , de esta Subsecretaría, en los siguientes términos:
+1.- Reemplácese el artículo tercero , por el siguiente:
+"El vehículo previamente indicado será conducido por los señores Jorge Fuenzalida Berríos, cédula de identidad N° 10.837.675-9; Juan Luis Muñoz López, cédula de identidad N° 9.204.737-7; Valerio Silva González, cédula de identidad N° 9.902.826-2; Mauricio Chanalet Jeria, cédula de identidad N° 15.360.165-8; Mario Matamala Molina, cédula de identidad N° 7.629.680-4, y César Piña Magñin, cédula de identidad N° 13.484.894-4; quienes deberán rendir caución, de acuerdo a lo establecido en el artículo 7° del decreto ley N° 799, de 1974, del Ministerio del Interior".
+2.- Reemplácese el numeral tercero del inciso primero del artículo cuarto , por el siguiente:
+"Domicilio conductor Juan Luis Muñoz López, ubicado en pasaje Cerro Chena N° 1321, El Mirador de Maipo, comuna de Puente Alto, ciudad de Santiago; y Domicilio conductor César Piña Magñin, ubicado en John Kennedy N° 168, comuna de La Florida, ciudad de Santiago".

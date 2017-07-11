@@ -1,0 +1,1 @@
+Artículo Segundo: Se deja expresa constancia de que la resolución administrativa exenta N° 1.230, de fecha 28 de abril de 2016, de esta Subsecretaria, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificada.
