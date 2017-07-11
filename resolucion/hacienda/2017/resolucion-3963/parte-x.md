@@ -1,0 +1,3 @@
+1.- Apruébase el uso de la información del sistema informático de transmisión electrónica de despachos aduaneros utilizado por los Agentes de Aduana, como fuente de información equivalente al libro registro circunstanciado.
+2.- Mantiénese el uso del Libro Registro Circunstanciado, para aquellos Agentes de Aduana, que voluntariamente así lo decidan, de conformidad con la resolución exenta Nº 962/2015, de la Dirección Nacional de Aduanas.
+3.- Notifíquese la presente resolución a todas las Subdirecciones de la Dirección Nacional de Aduanas; a las distintas Aduanas del país; a la Cámara Aduanera de Chile-A.G.; y, a la Asociación Nacional de Agentes de Aduana.
