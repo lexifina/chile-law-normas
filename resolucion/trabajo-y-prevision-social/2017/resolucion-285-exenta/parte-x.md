@@ -1,0 +1,1 @@
+Por resolución exenta Nº 285, de 16 de junio de 2017, el Director Nacional del Instituto de Previsión Social, se formaliza el término del contrato de comodato que se suscribiera con la Superintendencia de Seguridad Social, otorgándose recíprocamente las partes el más amplio y completo finiquito, declarando no tener otras observaciones posteriores que formularse.
