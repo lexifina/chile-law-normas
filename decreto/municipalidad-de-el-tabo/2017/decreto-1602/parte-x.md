@@ -1,0 +1,3 @@
+1. Apruébese "La Enmienda Zona Z5 del Plano Regulador Comunal El Tabo para el Lote A-1 Fundo La Laguna". En conformidad al Art. 45 inciso segundo numeral 3 de la Ley General de Urbanismo y Construcción y a lo indicado en el inciso cuarto del Art. 2.1.13 de la Ordenanza General de Urbanismo y Construcción (Oguc) en lo referido a la letra h) que indica: disminuir los distanciamientos mínimos a los medianeros hasta los márgenes establecidos en el inciso octavo del Art. 2.6.3 de la Ordenanza General de Urbanismo y Construcción (Oguc).
+2. Dicha enmienda será parte integrante del Plano Regulador y su Ordenanza.
+3. Publíquese en Diario Oficial.
