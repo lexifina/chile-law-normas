@@ -2,6 +2,7 @@
 2.- Prohíbase el ingreso a la ciudad de Antofagasta de los siguientes vehículos cargados o vacíos por la Ruta B-26 y Av. Salvador Allende:
 2.1.- Vehículos que transporten sustancias peligrosas, cualquiera sea su tonelaje
 2.2.- Camiones de peso bruto vehicular igual o superior a 3.500 kg.
+2.3.- Se exceptúan de la prohibición la flota de camiones recolectores de depósitos domiciliarios que ingresan a la ciudad vacíos, provenientes del centro de tratamiento y disposición final de residuos sólidos domiciliarios y asimilables, los cuales deberán estar registrados en esta Secretaría Regional Ministerial.
 3.- Prohíbase el ingreso a la ciudad de Antofagasta de los vehículos que transporten sustancias peligrosas y los tipificados en el punto 2.2 anterior, cargados o vacíos, cuyo destino final no sea la ciudad de Antofagasta, autorizándose las siguientes rutas alternativas.
 Sur a Norte: Ruta 5 - Ruta B-400 - Ruta 1 Norte a Sur: Ruta 1 - Ruta B-400 - Ruta 5
 4.- Autorízanse las siguientes rutas para el tránsito de vehículos que transporten sustancias peligrosas, cuyo origen o destino sea la ciudad de Antofagasta, excepto en el siguiente horario punta.
