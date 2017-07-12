@@ -1,0 +1,2 @@
+Ha lugar a lo solicitado.
+Conforme a la facultad delegada en el Director Regional, dispositivo N° 13 de la resolución exenta N° 86 del 24 de agosto de 2016, otórgase la Calidad de Agente Retenedor a Recipar Sociedad Anónima, RUT N° 76.081.906-9, del cambio de sujeto de derecho del Impuesto al Valor Agregado, que afecta la actividad de ventas de chatarra, en conformidad con las normas establecidas en la res. ex. N° 86, de 24.08.2016.
