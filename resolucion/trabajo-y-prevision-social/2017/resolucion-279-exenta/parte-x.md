@@ -1,0 +1,1 @@
+Por resolución exenta Nº 279, de 9 de junio de 2017, el Director Nacional del Instituto de Previsión Social, se designan los funcionarios de la Dirección Regional IPS Región Metropolitana que en calidad de gestores energéticos tendrán como principal función el monitoreo del consumo energético de los edificios e instalaciones institucionales que en cada caso singulariza.
