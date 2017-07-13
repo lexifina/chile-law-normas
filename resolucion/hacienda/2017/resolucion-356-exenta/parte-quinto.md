@@ -1,0 +1,1 @@
+Quinto: Las instituciones empleadoras deberán dictar los actos administrativos que conceden los beneficios de la ley Nº 20.948 respecto del personal que cumpla los requisitos y siempre que se les haya asignado un cupo año 2017 conforme al resuelvo primero de la presente resolución.
