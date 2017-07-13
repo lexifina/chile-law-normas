@@ -1,0 +1,9 @@
+REGLAMENTA LA ASIGNACIÓN Y USO DE LOS RECURSOS DE LA ASIGNACIÓN PRESUPUESTARIA "EDUCACIÓN SUPERIOR REGIONAL"
+Núm. 36.- Santiago, 24 de mayo de 2017.
+Considerando:
+Que, la Ley N° 20.981 , de Presupuestos para el Sector Público correspondiente al año 2017, en la Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 05 y Programa 30, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 08, contempla recursos para "Educación Superior Regional".
+Que las glosas 05 y 08, del programa 29 y 30 respectivamente, disponen que estos recursos se entregarán para financiar convenios de desempeño para potenciar a la Instituciones de Educación Superior estatales y privadas respectivamente, referidas en el artículo 1° del DFL (Ed.) N° 4, de 1981 , que se encuentren acreditadas en conformidad a la ley N° 20.129 y cuya casa central esté localizada fuera de la Región Metropolitana y para el pago de cuotas de los convenios de desempeño aprobados en años anteriores. Mediante resolución del Ministerio de Educación, se reglamentará la asignación y uso de estos recursos.
+Que, por todo lo anterior, es necesario dictar el acto administrativo señalado en el considerando anterior, y;
+Visto:
+Lo dispuesto en la ley N° 18.956, que Reestructura el Ministerio de Educación; en la ley N° 20.981 de Presupuestos del Sector Público para el año 2017, Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 05 y Programa 30, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 08; en el DFL (Ed.) N° 4, de 1981; en la ley N° 20.129 y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón.
+Resuelvo:
