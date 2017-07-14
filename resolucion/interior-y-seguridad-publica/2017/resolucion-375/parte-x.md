@@ -1,0 +1,2 @@
+Suprímese en la planta de la Subsecretaría del Interior, del Ministerio del Interior y Seguridad Pública, el siguiente cargo, correspondiente al personal titular traspasado a contar del 1 de enero de 2017, desde la Subsecretaría del Interior, del Ministerio del Interior y Seguridad Pública a la Subsecretaría de Derechos Humanos, del Ministerio de Justicia y Derechos Humanos.
+Directivo, grado 4° EUS, Planta. Catalina Adriana Lagos Tschorne, Cédula Nacional de Identidad N° 15.382.969-1.
