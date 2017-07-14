@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación del presente decreto, el consejero don Nicolás Casanova Graf, cédula nacional de identidad N° 13.551.596-5, en representación del Ministerio de Educación, por un nuevo período de cuatro años.
