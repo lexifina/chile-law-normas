@@ -1,0 +1,3 @@
+1. Modifícase el resuelvo primero, párrafo final, de la resolución exenta Nº 962, de fecha 19 de julio de 2016 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región de Antofagasta, en el sentido de reducir las dimensiones de las señales de nombre y numeración de calles (IV-3) que se utilizarán en el casco histórico de la comuna de Taltal, correspondiendo las siguientes medidas: largo de placa 110 cm y ancho de la placa 30 cm.
+2. Déjase establecido que la resolución exenta Nº 962, de 2016, ya citada, mantiene plena vigencia en todo lo que no ha sido modificado por el presente acto administrativo.
+3. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
