@@ -1,6 +1,6 @@
 CERTIFICA EXTINCIÓN DE CONCESIONES DE SERVICIO DE RADIODIFUSIÓN SONORA DE MÍNIMA COBERTURA QUE INDICA
 Santiago, 6 de junio de 2017.- Con esta fecha se ha decretado lo que sigue:
-Núm. 365 exento.
+Núm. 305 Exento.
 Vistos:
 a) El decreto ley N° 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría;
 b) La Ley N° 18.168, General de Telecomunicaciones, en adelante la ley;
