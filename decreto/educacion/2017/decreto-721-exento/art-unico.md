@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de Comendador, al escritor y académico chileno, radicado en Francia, don Luis Eduardo Mizón Morales, en reconocimiento a su brillante trayectoria profesional reconocida a nivel nacional e internacional.
