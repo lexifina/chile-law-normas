@@ -1,0 +1,1 @@
+Artículo primero: Establécense los plazos, requisitos y condiciones aplicables a la interconexión de instalaciones de transmisión al sistema eléctrico sin que formen parte de la planificación de que trata el artículo 87º de la Ley General de Servicios Eléctricos, en conformidad a lo establecido en el inciso segundo del artículo 102º de dicha ley.
