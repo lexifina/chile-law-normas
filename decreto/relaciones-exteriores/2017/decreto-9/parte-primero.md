@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 2.087 (2013), de 22 de enero de 2013, 2.270 (2016) de 2 de marzo de 2016 y 2.321 (2016) de 30 de noviembre de 2016, aprobadas por el Consejo de Seguridad de las Naciones Unidas, relativas a la República Democrática de Corea, individuos y entidades asociadas.
