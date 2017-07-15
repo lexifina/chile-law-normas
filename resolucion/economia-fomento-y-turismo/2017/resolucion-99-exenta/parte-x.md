@@ -1,0 +1,1 @@
+Por R. M. Ex. Nº 99 de 30 de junio de 2017 de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Jorge Carimoney Vargas en contra de la R. Ex. Nº 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura. Santiago, 30 de junio de 2017.-
