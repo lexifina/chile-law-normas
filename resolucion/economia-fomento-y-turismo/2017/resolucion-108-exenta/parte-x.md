@@ -1,0 +1,1 @@
+Por R. M. Ex. Nº 108 de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Rudy Hidalgo Cádiz en contra de la R. Ex. Nº 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura.
