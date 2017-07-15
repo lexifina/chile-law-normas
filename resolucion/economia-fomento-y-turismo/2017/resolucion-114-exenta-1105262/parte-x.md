@@ -1,0 +1,1 @@
+Por R.M. Ex. Nº 114, de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Carlos Aguilar Melipillán en contra de la R. Ex. Nº 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura.
