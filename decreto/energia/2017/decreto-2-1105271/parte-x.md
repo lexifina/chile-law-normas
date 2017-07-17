@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 27 de enero de 2017, a don Samuel José Pozo Alfaro, cédula nacional de identidad N°15.693.707-K, trabajador social, como Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Arica.
+2.- Don Samuel José Pozo Alfaro, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
