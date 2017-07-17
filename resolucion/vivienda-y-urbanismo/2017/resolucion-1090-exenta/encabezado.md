@@ -1,8 +1,8 @@
 APRUEBA 9 POSTULANTES SELECCIONADOS, BONO DE INTEGRACIÓN SOCIAL Y BONO POR CAPTACIÓN DE SUBSIDIOS, PARA EL PROYECTO "LOTEO JOHN WILLIAMS", CÓDIGO 116584, SELECCIONADO EN EL LLAMADO A PRESENTACIÓN DE PROYECTOS HABITACIONALES, PROGRAMA DE SUBSIDIO HABITACIONAL EXTRAORDINARIO PARA PROYECTOS DE INTEGRACIÓN SOCIAL
 Núm. 1.090 exenta.- Punta Arenas, 7 de junio de 2017.
 Visto:
-a) Lo dispuesto en el DS Nº 116 (V. y U.), de 2014 , que regula el Programa de Subsidio Habitacional Extraordinario para Proyectos de Integración Social.
-b) La resolución exenta N° 3.017 (V. y U.), de 2015 , publicada en el Diario Oficial de 08/03/2015, que aprobó los proyectos seleccionados en el segundo cierre del llamado a presentación de proyectos habitacionales, para el subsidio habitacional extraordinario para proyectos de integración social, DS N° 116 (V. y U.), de 2014, entre otros, el proyecto que se individualiza a continuación para la Región de Magallanes y Antártica Chilena:
+a) Lo dispuesto en el DS Nº 116 (V. y U.), de 2014, que regula el Programa de Subsidio Habitacional Extraordinario para Proyectos de Integración Social.
+b) La resolución exenta N° 3.017 (V. y U.), de 2015, publicada en el Diario Oficial de 08/03/2015, que aprobó los proyectos seleccionados en el segundo cierre del llamado a presentación de proyectos habitacionales, para el subsidio habitacional extraordinario para proyectos de integración social, DS N° 116 (V. y U.), de 2014, entre otros, el proyecto que se individualiza a continuación para la Región de Magallanes y Antártica Chilena:
 .
 c) Las facultades que me confiere el decreto supremo Nº 355, de 1976, del Minvu; la resolución toma de razón N °691 de fecha 30/12/2014 y decreto exento N°2 de fecha 08/01/2015, ambos de Vivienda y Urbanismo;
 Considerando:
