@@ -1,0 +1,3 @@
+I. Apruébese, plan de trabajo elaborado por el terminal portuario "San Antonio Terminal Internacional", presentado mediante carta GAF 069/2017 remitida al Subdepartamento de Procesos y Normativa Aduanera, con la finalidad de desarrollar las actividades necesarias para su integración al nuevo sistema de control de ingreso de mercancías de exportación a zona primaria.
+II. Fíjase, como fecha de inicio al plan piloto en San Antonio Terminal Internacional del nuevo control de ingreso de carga de exportación a zona primaria con integración Aduana-Terminal el 2 de octubre de 2017.
+III. La presente resolución comenzará a regir desde la fecha de publicación de la misma en la página web del Servicio.
