@@ -1,0 +1,2 @@
+1º Desígnase a don Joaquín Mariano Piña González, RUT Nº 8.859.351-0, a contar desde la fecha de la presente resolución, como representante titular en el Comité Técnico Público-Privado de Exportación de Servicios y a don George John Lever Diban, RUT Nº 9.072.835-0, a contar desde la fecha de la presente resolución, como alterno en el mismo Comité,
+2º Por razones de buen servicio, las personas designadas asumirán sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
