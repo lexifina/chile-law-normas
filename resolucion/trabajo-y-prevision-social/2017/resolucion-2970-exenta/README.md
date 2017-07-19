@@ -1,0 +1,6 @@
+# Resolución 2970 EXENTA de 2017, Ministerio del Trabajo y Previsión Social: EXTRACTO DE RESOLUCIÓN Nº 2.970 EXENTA, DE 10 DE JULIO DE 2017
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105504&idVersion=2017-07-19>
+- Date: 2017-07-19 (LeyChile (BCN), versión «Única» vigente desde el 19 de julio de 2017 (2017-07-19); publicada en el Diario Oficial el 19 de julio de 2017, promulgada el 10 de julio de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
