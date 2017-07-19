@@ -1,0 +1,1 @@
+Por la presente resolución exenta se autoriza la readecuación del plan y programas de estudio de primer año de educación media al Liceo A-1 "Javiera Carrera, RBD 8487-5, de la comuna y provincia de Santiago, de la Región Metropolitana, por los que se indican en la presente resolución exenta.
