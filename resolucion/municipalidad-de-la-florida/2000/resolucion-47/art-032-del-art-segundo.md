@@ -597,5 +597,7 @@ Sistema de
 agrupamiento Aislado, pareado y continuo
 Densidad Neta
 Máxima Libre
-10. Disposiciones sobre Propaganda
+10. Zonas Residenciales Mixtas
+.
+11. Disposiciones sobre Propaganda
 La instalación de propaganda y publicidad en la propiedad pública y/o privada dentro del límite urbano comunal, deberá ceñirse a lo establecido en el artículo 2.7.10 de la Ordenanza General de Urbanismo y Construcciones, y a los procedimientos que señala la Ordenanza Local sobre Publicidad y Propaganda, respetando las exigencias estipuladas para la solicitud de permisos, diseño, instalación y mantención, en la medida que esta Ordenanza Local de Publicidad y Propaganda no contravenga lo dispuesto por la OGUC.
