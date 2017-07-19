@@ -1,0 +1,8 @@
+APRUEBA LA NÓMINA DE DAMNIFICADOS SELECCIONADOS PARA LA ASIGNACIÓN DE UN SUBSIDIO HABITACIONAL DEL MES DE JUNIO DE 2017, CORRESPONDIENTE AL LLAMADO ESPECIAL DISPUESTO POR LA RESOLUCIÓN N° 7.236 EXENTA (V. Y U.), DE 2017, PARA LA ATENCIÓN DE LOS DAMNIFICADOS DE TRES POLÍGONOS DEL SECTOR BAQUEDANO, COMUNA DE COQUIMBO, AFECTADOS POR LA CATÁSTROFE DERIVADA DEL SISMO Y POSTERIOR TSUNAMI DEL DÍA 16 DE SEPTIEMBRE DE 2015, QUE AFECTÓ A LA REGIÓN DE COQUIMBO Y DISPONE ASIGNACIÓN DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
+Santiago, 13 de julio de 2017.- Hoy se resolvió lo que sigue:
+Núm. 8.529 exenta.
+Visto:
+a) Lo dispuesto en el DS N° 1 (V. y U.), de 2011 , y sus modificaciones, que aprueba el Reglamento del Sistema Integrado de Subsidio Habitacional;
+b) La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 1 (V. y U.), de 2011;
+c) La resolución exenta N° 7.236 , de este Ministerio, de fecha 7 de junio de 2017, publicada en el Diario Oficial del 12 de junio de 2017, que dispuso el Llamado Especial para el otorgamiento de Subsidios Habitacionales regulados por el DS N° 1 (V. y U.), de 2011, para los damnificados de tres polígonos del Sector Baquedano, comuna de Coquimbo, afectados por la catástrofe derivada del sismo y posterior tsunami del día 16 de septiembre de 2015, que afectó a la Región de Coquimbo, en especial lo dispuesto en su resuelvo 2., dicto la siguiente,
+Resolución:
