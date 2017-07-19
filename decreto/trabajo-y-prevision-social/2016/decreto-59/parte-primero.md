@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 25 de octubre del año 2016, a doña Elia Carol del Carmen Piedras Garrido, RUT 12.521.572-6, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región del Maule, en grado 4 planta de la EUS, del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Talca.
