@@ -1,0 +1,1 @@
+Valparaíso, 14 de julio 2017.- Pablo Berazaluce Maturana, Subsecretario de Pesca y Acuicultura.
