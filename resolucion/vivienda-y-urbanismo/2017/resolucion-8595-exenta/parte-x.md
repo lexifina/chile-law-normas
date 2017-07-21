@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta Nº 8.254 (V. y U.), de 2017 , en el siguiente sentido:
+1.1 Reemplázase la frase inserta en el resuelvo 6 "Registro Social de Hogares.", por "Registro Social de Hogares, siéndoles exigibles 10 Unidades de Fomento como ahorro mínimo".
+1.2. Agrégase el siguiente resuelvo 7., pasando los actuales resuelvos 7., 8. y 9., a ser 8., 9. y 10., respectivamente:
+"7. Establécese para efectos de acreditar el ahorro, en los casos en que la entidad captadora de ahorro tenga convenio de traspaso electrónico con el Minvu, que sólo será necesario que el postulante presente algún documento que acredite que es el titular de la cuenta y en el cual pueda visualizarse su número respectivo. Esta acreditación podrá ser con la cartola obtenida directamente de la página de internet de la entidad bancaria o del dispensador automático que la misma entidad disponga La información respecto el saldo existente será obtenida y verificada directamente por el sistema informático de postulación."
+2. Establécese que la resolución exenta Nº 8.254 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
