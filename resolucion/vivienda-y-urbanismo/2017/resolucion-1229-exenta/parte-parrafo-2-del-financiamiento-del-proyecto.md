@@ -8,16 +8,18 @@ Esta misma condición aplicará cuando el postulante o su cónyuge, cuenten con 
 4.2 De los montos de subsidio
 4.2.1 Los montos de subsidio para el presente llamado, por cada región, serán los indicados en la tabla inserta a continuación:
 .
-*Las familias que hayan sido beneficiadas con un subsidio de acondicionamiento térmico el año 2008 o 2009. sólo podrán postular a:
+*Las familias que hayan sido beneficiadas con un subsidio de acondicionamiento térmico el año 2008 o 2009, sólo podrán postular a:
 - El subsidio base para alcanzar el estándar que se define en el respectivo PDA, lo cual se aplicará completando la solución constructiva existente.
 - Al Incremento por Regularización que se indica en la tabla precedente.
-**Al monto de subsidio de regularización se le podrán adicionar hasta 50 UF en casos de viviendas que no tengan ningún recinto con recepción final.
-***Este monto puede duplicarse cuando el elemento de la cubierta contenga asbesto, para realizar el recambio completo de este.
+* En casos de Viviendas con Pisos Ventilados, estos montos se podrán aumentar en 40 UF.
+** Al monto de subsidio de regularización se le podrán adicionar hasta 50 UF en casos de viviendas que no tengan ningún recinto con recepción final.
+*** Este monto puede duplicarse cuando el elemento de la cubierta contenga asbesto, para realizar el recambio completo de este.
 4.2.2 Para efectos de una correcta interpretación de la tabla precedente, deberán tenerse en consideración las definiciones que a continuación se indican:
 . Subsidio Base:
 Corresponde al monto de subsidio mínimo que se otorgará por cada beneficiario según la región a la que pertenezca.
-. Incremento por Complejidad Técnica:
-Corresponde a un monto de subsidio máximo, adicional al subsidio base, al que podrán optar los postulantes que pertenezcan hasta el tramo del 70% de Caracterización Socioeconómica, en los casos en que por las características técnico-constructivas de la vivienda supera las características de la vivienda tipo o modelo utilizada para la definición y cálculo del monto del subsidio base, que informa la DITEC para efectos del llamado, por lo que el proyecto requeriría un monto superior. Este subsidio adicional será diferenciado según el tramo de Caracterización Socioeconómica al que pertenezca la familia.
+* Incremento por Complejidad Técnica:
+Corresponde a un monto de subsidio máximo, adicional al subsidio base, al que podrán optar los postulantes que pertenezcan hasta el tramo del 70% de Caracterización Socioeconómica, en los casos en que por las características técnico-constructivas de la vivienda se superan las características de la vivienda tipo o modelo utilizada para la definición y cálculo del monto del subsidio base, conforme a lo informado por la División Técnica de Estudio y Fomento Habitacional (Ditec) para efectos del llamado, por lo que el proyecto requeriría un monto superior. Este subsidio adicional será diferenciado según el tramo de Caracterización Socioeconómica al que pertenezca la familia.
+Además, tratándose de viviendas que requieran la aislación de piso ventilado, al monto anterior se le podrán adicionar 40 UF para financiar el costo adicional que signifique la implementación de esta partida.
 . Incremento por Regularización:
 Corresponde a un monto de subsidio máximo, adicional al subsidio base y al incremento por Complejidad Técnica, al que podrá optar el postulante cuando la vivienda requiera la realización de partidas que en forma simultánea a la ejecución del subsidio, permitan que la vivienda pueda optar a la obtención de la recepción municipal definitiva.
 . Incremento por Cambio de Techumbre:
