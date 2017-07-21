@@ -1,0 +1,5 @@
+Párrafo 5º: Recursos disponibles
+22. Los recursos involucrados para la selección ascienden a un total de 617.170 UF, según lo señalado en la Res. (E) Nº 8.168 (V. y U.), de fecha 29 de junio de 2017 y, para efectos de la prelación por tipo de expediente se considerará la siguiente distribución por modalidad o tipología, según corresponda, la cual podrá ser modificada en función de las postulaciones efectivas que se produzcan en las fechas de cierre programadas:
+.
+26. El número de postulantes seleccionados alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en el resuelvo anterior, incluidos sus respectivos servicios de asistencia técnica, fiscalización de obras y los subsidios complementarios, si corresponden.
+27. Mediante resolución de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de la Araucanía, que se publicará en el Diario Oficial, se aprobará la nómina de seleccionados. La difusión de la nómina será en un periódico de circulación regional o nacional, u otro medio de comunicación pública.
