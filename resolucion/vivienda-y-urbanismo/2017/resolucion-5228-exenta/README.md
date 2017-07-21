@@ -1,6 +1,6 @@
 # Resolución 5228 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL PRIMER PROCESO DE POSTULACIÓN DEL LLAMADO NACIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, EN EL MARCO DEL PLAN DE DESCONTAMINACIÓN ATMOSFÉRICA, PARA LAS COMUNAS DE LA REGIÓN DE O'HIGGINS, DE TALCA Y MAULE, DE CHILLÁN Y CHILLÁN VIEJO, DE TEMUCO Y PADRE LAS CASAS, OSORNO Y DE COYHAIQUE, EFECTUADO POR RESOLUCIÓN N° 1.229 EX., DE FECHA 21 DE FEBRERO DE 2017
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1102321&idVersion=2017-04-28>
-- Date: 2017-04-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de abril de 2017 (2017-04-28); publicada en el Diario Oficial el 28 de abril de 2017, promulgada el 25 de abril de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1102321&idVersion=2017-07-21>
+- Date: 2017-07-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de julio de 2017 (2017-07-21))
 - Text layer: html
 - Units: full text (no article headings found)
