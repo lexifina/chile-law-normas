@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de marzo de 2017, la renuncia voluntaria presentada por el señor Gustavo Nelson Ayares Ossandón (RUN Nº 6.069.159-2), al cargo de Director General Administrativo, con rango de Embajador, grado 03 de la EUS, de la Planta de Secretaría y Administración General del Ministerio de Relaciones Exteriores.
