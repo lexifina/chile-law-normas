@@ -1,0 +1,3 @@
+I.- Declárase el alzamiento de las medidas sanitarias aplicadas por resolución N° 917 de fecha 13 de junio de 2017 , por haberse constatado la ausencia de la medusa Fragata o Carabela Portuguesa (Hidrozoo Physalia Physalis) en las áreas marítimas y terrestres de los sectores de Playa La Pasada, de la comuna de Maullín.
+II.- Téngase presente que la presente resolución rige a contar desde esta fecha, sin esperar su total tramitación y publicación en el Diario Oficial, por razones de buen servicio.
+III.- Publíquese la presente Resolución Sanitaria en el Diario Oficial y en la página web de la Secretaría Regional Ministerial de Salud: www.seremisaludloslagos.cl.
