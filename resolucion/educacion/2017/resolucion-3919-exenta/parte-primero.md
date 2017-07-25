@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, en calidad de representante del H. Consejo de Rectores de las Universidades Chilenas, la académica Sra. Pamela Claudia Pequeño de la Torre, RUT N° 6.777.129-K, por un nuevo periodo de cuatro años.
