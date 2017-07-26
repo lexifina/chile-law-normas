@@ -1,0 +1,1 @@
+Artículo primero: Establece criterios y metodología aplicable al primer proceso de planificación anual de la transmisión a realizarse conforme a lo dispuesto en los nuevos artículos 87º y siguientes de la Ley General de Servicios Eléctricos correspondiente al año 2017:
