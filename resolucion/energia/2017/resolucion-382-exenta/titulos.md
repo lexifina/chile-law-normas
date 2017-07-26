@@ -1,0 +1,1 @@
+Artículo primero: Establécense las siguientes normas para la adecuada implementación del Registro de Participación Ciudadana a que se refiere el artículo 90° de la Ley General de Servicios Eléctricos :
