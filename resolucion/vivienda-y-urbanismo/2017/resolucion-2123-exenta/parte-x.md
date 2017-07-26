@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de cinco meses la postergación de permisos de edificación dispuesta por decreto exento Nº 324 , Sección 2ª de 20 de abril de 2016, de la I. Municipalidad de Estación Central, publicado en el Diario Oficial de 26 de abril de 2017, correspondiente al polígono definido y graficado en el Plano Ilustrativo de Postergación de Permisos denominado "PPP-EC-01/2017", de abril 2017.
+2.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna de Estación Central.
