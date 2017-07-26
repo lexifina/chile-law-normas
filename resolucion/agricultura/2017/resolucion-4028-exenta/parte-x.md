@@ -1,0 +1,2 @@
+1. Derógase el Reconocimiento Sanitario de Colombia como Libre de Fiebre Aftosa con vacunación otorgado mediante las resoluciones exentas Nº 5.538 y Nº 5.533 , citadas en los vistos, que establecen zonas libres de Fiebre Aftosa con vacunación y que en conjunto conforman la totalidad del territorio colombiano, ambas de este Servicio.
+2. Adóptese provisionalmente la medida sanitaria de suspensión de la importación a Chile de carnes de bovino frescas, refrigeradas y congeladas, desde Colombia, proveniente de animales faenados a partir del 28 de mayo de 2017.
