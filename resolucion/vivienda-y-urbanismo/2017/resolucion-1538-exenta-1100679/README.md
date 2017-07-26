@@ -1,6 +1,6 @@
 # Resolución 1538 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2017 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO II, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, COQUIMBO, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS, AYSÉN, MAGALLANES Y METROPOLITANA. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100679&idVersion=2017-03-02>
-- Date: 2017-03-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de marzo de 2017 (2017-03-02); publicada en el Diario Oficial el 2 de marzo de 2017, promulgada el 23 de febrero de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1100679&idVersion=2017-07-26>
+- Date: 2017-07-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de julio de 2017 (2017-07-26))
 - Text layer: html
 - Units: full text (no article headings found)
