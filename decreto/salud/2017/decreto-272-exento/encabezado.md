@@ -1,0 +1,5 @@
+PÓNESE TÉRMINO AL ORDEN DE SUBROGANCIA Y ESTABLECE UN NUEVO ORDEN, AL CARGO SUBSECRETARIO DE SALUD PÚBLICA
+Núm. 272 exento.- Santiago, 18 de julio de 2017.
+Vistos:
+Considerando lo dispuesto en los artículos 24° y 32° N° 19 de la Constitución Política de la República de Chile; lo establecido por la resolución N° 1.600 de 2008, de la Contraloría General de la República, y sus modificaciones; Dictamen N° 014164 de fecha 02.04.2008 de la Contraloría General de la República de Chile; ley N° 19.880 que establece Bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración Pública; lo dispuesto en el N° I, 22 del artículo 1° del decreto supremo N° 19 de 2001 del Ministerio Secretaría General de la Presidencia; decreto con fuerza de ley N° 29 de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; decreto ley N° 2.763 de 1979 del Ministerio de Salud, modificado por la ley N° 19.937 de 2004; decreto supremo N° 136 publicado en el D.O. con fecha 21 de abril de 2005 del Ministerio de Salud;
+Decreto:
