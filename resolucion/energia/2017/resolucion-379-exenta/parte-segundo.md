@@ -1,0 +1,1 @@
+Artículo segundo: Los demás plazos, requisitos y condiciones aplicables al cálculo, recaudación y pago del Cargo por Servicio Público serán regulados oportunamente, a fin de dar cabal cumplimiento a lo dispuesto en el artículo vigésimo transitorio de la ley N° 20.936.
