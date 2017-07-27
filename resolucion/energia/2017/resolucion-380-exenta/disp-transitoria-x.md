@@ -1,0 +1,1 @@
+Artículo transitorio.- Para la primera aplicación de lo dispuesto en el artículo 104º de la ley, la Comisión comunicará, a más tardar el 15 de marzo de 2018, a los participantes y usuarios e instituciones interesadas un informe técnico preliminar que contenga las vidas útiles de los elementos de transmisión, el que será publicado en su sitio web.
