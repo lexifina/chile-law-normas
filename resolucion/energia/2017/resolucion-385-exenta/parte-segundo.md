@@ -1,0 +1,1 @@
+Artículo segundo.- Para efectos de remunerar las obras existentes de transmisión zonal, definidas en los decretos a que hace referencia el artículo decimosegundo transitorio, letras g) y h) de la ley 20.936, se considerará para su primera implementación que los Ingresos Tarifarios son iguales a cero.
