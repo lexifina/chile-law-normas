@@ -1,0 +1,1 @@
+Cuarto: Instrúyase que en la documentación que suscriban los servidores De la Parra Vera y Ahumada Becker, en uso de sus facultades delegadas o asignadas, según corresponda, deberá hacerse mención del presente acto administrativo, anteponiendo a su firma la fórmula "Por orden del Director Nacional de Pesca y Acuicultura".
