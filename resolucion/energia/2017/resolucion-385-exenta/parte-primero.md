@@ -1,0 +1,1 @@
+Artículo primero.- Para efectos de la aplicación del artículo 5º de la presente resolución, el Coordinador deberá efectuar el primer envío de información el día 25 de septiembre de 2017, la que deberá considerar la información del período enero a agosto de 2017.

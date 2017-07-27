@@ -1,0 +1,1 @@
+Artículo tercero.- Para efectos de remunerar las obras existentes de transmisión zonal, definidas en el decreto a que hace referencia el artículo decimotercero transitorio de la ley 20.936 y que hayan entrado en operación con posterioridad al 31 de octubre de 2016, se considerará para su primera implementación que los Ingresos Tarifarios son iguales a cero.

@@ -1,0 +1,1 @@
+Artículo cuarto.- Para efectos de remunerar las obras de transmisión nacional asociadas a la interconexión SIC-SING, de acuerdo a lo establecido en el artículo vigésimo quinto transitorio A. de la ley 20.936, se considerará para su primera implementación que los Ingresos Tarifarios son iguales a cero.
