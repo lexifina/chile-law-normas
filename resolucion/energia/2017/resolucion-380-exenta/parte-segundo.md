@@ -1,0 +1,1 @@
+Artículo segundo: Las notificaciones y comunicaciones se efectúen en el proceso de valorización de las instalaciones de los sistemas de transmisión nacional, zonal, para polos de desarrollo, y de las instalaciones de sistemas de transmisión dedicada utilizadas por usuarios sometidos a regulación de precios, se efectuarán a través de medios electrónicos.

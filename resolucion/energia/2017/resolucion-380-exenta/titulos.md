@@ -1,0 +1,1 @@
+Artículo primero: Establécense los plazos, requisitos y condiciones aplicables al proceso de valorización de las instalaciones de los sistemas de transmisión nacional, zonal, para polos de desarrollo, y de las instalaciones de sistemas de transmisión dedicada utilizadas por usuarios sometidos a regulación de precios.
