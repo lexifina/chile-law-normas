@@ -1,0 +1,5 @@
+1. Apruébase la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondiente a la selección del mes de junio del llamado extraordinario del Programa de Protección del Patrimonio Familiar Título II, dispuesto en el Resuelvo N° 3.2 de la resolución exenta N° 6.058 (V. y U.), de 2017, la que se adjunta y se entenderá formar parte integrante de esta resolución. Fíjase además el número de postulantes seleccionados, de acuerdo a la asignación de recursos efectuada en el Resuelvo número 2 de la presente resolución, para la Región de Coquimbo, según se indica en la siguiente tabla:
+.
+2. Apruébase el monto de los recursos asignados en la selección del mes de junio, del llamado dispuesto por la resolución exenta N° 6.058 (V. y U.), de 2017, conforme al cuadro siguiente:
+.
+3. Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al Resuelvo N° 1 de esta resolución.
