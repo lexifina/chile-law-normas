@@ -1,0 +1,3 @@
+I.- Fíjase como deslindes del cauce del Río de Las Minas, sector aguas arriba del Puente Presidente Eduardo Frei Montalva, en la ciudad y comuna de Punta Arenas, provincia de Magallanes, Región de Magallanes y de la Antártica Chilena, individualizado en el plano Nº 12101-1326-CU, en el singularizado vértice o punto 364 a 397 ribera Norte y 338 a 363 Ribera Sur, y cuyos deslindes son:
+.
+II.- Cualquier interesado tendrá un plazo de sesenta (60) días, contados desde la fecha de la publicación en el Diario Oficial, de la presente resolución, para pedir administrativamente la modificación del mismo, formulando el correspondiente reclamo en la Secretaría Regional Ministerial de Bienes Nacionales de la Región de Magallanes y de la Antártica Chilena.
