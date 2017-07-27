@@ -1,0 +1,1 @@
+Tercero: Déjase constancia que, por razones de buen servicio, el funcionario Dionisio Rolando de la Parra Vera asumirá las funciones directivas que por este acto se le delegan, a contar de la fecha señalada en el dispositivo Primero, sin esperar la total tramitación de la presente resolución.
