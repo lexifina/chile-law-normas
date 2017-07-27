@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden de la Presidenta de la República, Víctor Eduardo Igor Hess, Secretario Regional Ministerial de Bienes Nacionales Región de Magallanes y Antártica Chilena.
