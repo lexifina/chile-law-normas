@@ -1,1 +1,0 @@
-Modifícase la resolución ministerial exenta Nº 84, de 15 de mayo de 2001 de esta Secretaría de Estado, en el sentido de designar a don Juan Eduardo Chackiel Torres, como titular en la Comisión Técnica a que se refiere el artículo 6º de la ley Nº 18.480, en representación del Banco Central.
