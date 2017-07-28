@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don Federico Gana Johnson, cédula nacional de identidad N° 4.661.063-6, en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas de Chile, por un período de cuatro años.
