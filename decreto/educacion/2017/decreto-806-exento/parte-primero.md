@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación del presente decreto, la consejera doña Mónica Basaure Espinosa, cédula nacional de identidad N° 9.980.919-1, en representación del Ministerio de Educación, por un nuevo período de cuatro años.
