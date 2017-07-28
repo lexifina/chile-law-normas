@@ -1,1 +1,0 @@
-Modifícase la resolución ministerial exenta Nº 40, de 13 de abril de 1992, de esta Secretaría de Estado, en el sentido de designar a la señora Gloria Peña Tapia, como titular, y al señor Germán Moya Rojas, como alterno, en representación del Banco Central en la Comisión Técnica a que se refiere el artículo 6º de la ley 18.480.
