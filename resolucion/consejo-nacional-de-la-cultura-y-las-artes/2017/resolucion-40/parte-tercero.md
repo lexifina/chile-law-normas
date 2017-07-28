@@ -1,0 +1,1 @@
+Artículo tercero: Con los recursos correspondientes a la citada Asignación 002 del Ítem 33 sobre "Programa de Financiamiento de Infraestructura Cultural Pública y/o Privada", se pagarán todos aquellos gastos que permitan la ejecución del referido programa y, en especial, los que se indican en los artículos sexto y séptimo siguientes.
