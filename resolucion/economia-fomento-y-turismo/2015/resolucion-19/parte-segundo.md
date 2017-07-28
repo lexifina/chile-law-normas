@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- a la servidora doña María Isabel Méndez Ferrada, como miembro alterno representante del Banco Central en la referida Comisión Técnica, en reemplazo de don Germán Moya Rojas.
