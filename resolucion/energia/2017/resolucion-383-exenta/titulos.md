@@ -1,0 +1,1 @@
+Artículo primero: Establécense los siguientes plazos, requisitos y condiciones para la interconexión y modificación relevante de instalaciones eléctricas a que se refiere la Ley General de Servicios Eléctricos .
