@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a la servidora doña Ivette Alejandra Fernández Delgado, como miembro titular representante del Banco Central en la Comisión Técnica referida en el artículo 6° de la ley N° 18.480, en reemplazo de don Juan Eduardo Chackiel Torres.
