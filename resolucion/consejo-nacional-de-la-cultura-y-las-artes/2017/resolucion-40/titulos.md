@@ -1,0 +1,1 @@
+Artículo primero: Reemplázase, para efectos de ejecución del Programa de Financiamiento de Infraestructura Cultural Pública y/o Privada, la totalidad de los artículos señalados en la resolución exenta N° 684, de 2016, por los siguientes:
