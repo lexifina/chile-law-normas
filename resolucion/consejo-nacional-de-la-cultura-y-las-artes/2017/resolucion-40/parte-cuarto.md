@@ -1,0 +1,3 @@
+Artículo cuarto: La asignación señalada en el artículo primero de esta resolución se ejecutará por medio de dos mecanismos:
+. Convocatoria Pública que entregará financiamiento a proyectos de Infraestructura Cultural Pública o Privada de carácter fijo, conforme a los requisitos y procedimiento que se indican en el artículo sexto.
+. Convenios de transferencia de recursos que se celebrarán con Municipalidades de comunas de menos de cincuenta mil habitantes para la construcción y/o habilitación de infraestructuras culturales, conforme a las definiciones, requisitos y procedimiento que se indican en el artículo séptimo.
