@@ -1,0 +1,1 @@
+Confiérese el patrocinio del Gobierno a la sexta versión de la exposición sectorial "Expoláctea", organizada por la Asociación Gremial de Productores de Leches de la Región de Los Ríos, Aproval-Leche A.G., RUT Nº 75.482.400-K, que se llevará a efecto desde el 19 al 21 de enero de 2018, en el Parque Saval, ubicado en Avenida Miguel Agüero S/N, Isla Teja, Valdivia.
