@@ -51,6 +51,7 @@ Bergenia cordifolia Saxifragaceae
 Calceolaria crenatiflora
 (Sin.: C. herbeohybrida) Scrophulariaceae
 Calendula officinalis Asteraceae
+Calibrachoa spp. Solanaceae
 Campanula spp. Campanulaceae
 Carex commans Cyperaceae
 Catharanthus roseus
@@ -86,6 +87,7 @@ Coleus x hybridus Lamiaceae
 Cordyline indivisa (Sin.:
 Dracaena indivisa) Agavaceae
 Coreopsis grandiflorum Asteraceae
+Cortaderia selloana Poaceae
 Cosmos spp. Asteraceae
 Crossandra infundibuliformis Acanthaceae
 Cuphea aequipetala
@@ -124,6 +126,7 @@ Echinocereus spp. Cactaceae
 Echinops ritro Asteraceae
 Ensete spp. Musaceae
 Eryngium alpinum Apiaceae
+Euphorbia hypericifolia Euphorbiaceae
 Eustoma russellianum (Sin.:
 Eustoma grandiflorum,
 Lisianthus grandiflorum) Gentianaceae
@@ -261,6 +264,8 @@ Solenostemon scutettariodes Lamiaceae
 Spathyphyllum spp. Araceae
 Stachys byzantina Lamiaceae
 Strelitzia spp. Strelitziaceae
+Sutera cordata
+(Sin.: Chaenostoma cordatum) Scrophulariaceae
 Tagetes erecta
 Tagetes patula
 Tagetes tenuifolia Asteraceae
