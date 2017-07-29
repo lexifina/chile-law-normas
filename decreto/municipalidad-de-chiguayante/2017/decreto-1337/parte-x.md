@@ -1,0 +1,2 @@
+1.- Postérguese el otorgamiento de permisos de subdivisión, loteo o urbanización predial y de construcciones en las zonas: ZU2-A y ZR1, del Plan Regulador Comunal de Chiguayante Vigente por un plazo de tres meses, a partir de la fecha de su publicación en el Diario Oficial de la República.
+2.- Publíquese el presente decreto en el Diario Oficial de la República y en un diario de los de mayor circulación en la comuna.-
