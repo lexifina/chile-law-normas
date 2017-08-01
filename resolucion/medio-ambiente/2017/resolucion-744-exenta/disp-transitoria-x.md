@@ -1,0 +1,1 @@
+Artículo transitorio. En forma transitoria, y mientras la Superintendencia del Medio Ambiente dicte los criterios específicos de instalación y funcionamiento de las estaciones de monitoreo de calidad del aire, se considerarán las indicaciones contenidas en el decreto supremo N° 61, de 2008, del Ministerio de Salud .
