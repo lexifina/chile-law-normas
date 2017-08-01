@@ -50,6 +50,8 @@ II. Deléganse las facultades que a continuación se indican en las autoridades 
 5.21 Conceder prórrogas a los plazos dispuestos en la ley Nº 18.708, tanto para presentar dichas solicitudes al Servicio, como aquel que debe mediar entre la declaración de exportación y los respectivos documentos de importación, hasta por 30 días.
 5.22 Constituir comités de trabajo en su correspondiente jurisdicción.
 5.23 Conceder prórroga del plazo general de depósito establecido en el artículo 32 del decreto supremo Nº 1.114/97 del Ministerio de Hacienda.
+5.24 Dictar, en cada caso y una vez cumplidos los requisitos legales y reglamentarios, una resolución concediendo a los Cuerpos de Bomberos y la Junta Nacional de Cuerpos de Bomberos de Chile, la franquicia establecida en la Partida 00.36 de la Sección 0 del Arancel Aduanero.
+5.25 Calificar el plazo de interrupción del plazo de permanencia en el extranjero a que se refiere la Partida 00.33 de la Sección 0 del Arancel Aduanero.
 6. Deléganse en el Director Regional de la Aduana de Arica las siguientes facultades:
 6.1 Prorrogar el plazo de almacenaje de mercancías en tránsito, desde y hacia Bolivia.
 6.2 Autorizar la suscripción de declaración de tránsito de mercancías acogidas a Convenio Chile-Bolivia, contemplada en Convención de Tránsito de 1937.
