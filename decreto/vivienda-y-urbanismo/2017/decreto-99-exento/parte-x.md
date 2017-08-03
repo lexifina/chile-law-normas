@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiaciones para el año 2017 y siguientes en la Región de Los Ríos, para la adquisición del retazo lote A-1, Rol de Avalúo 100-22, ubicado en Camino T-450 San Carlos, comuna de Corral, de propiedad de la Sucesión Epelde-Aguirre Montoya, a ser destinado a la ejecución del Proyecto Habitacional Campamento San Carlos, conforme al plano de expropiación GDS-015/2017, elaborado a escala 1:1.5.000 y 1:1.000, por el Serviu Región de Los Ríos.
+Superficie aproximada inmuebles a expropiar: 8.500 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia, si lo hubiere.
