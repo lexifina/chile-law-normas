@@ -1,0 +1,2 @@
+Acéptese, a contar del 3 de mayo de 2017, la renuncia voluntaria de don Christian Andrés Pozas Valenzuela (RUN14.423.795-1), Ingeniero Civil Industrial, a su cargo como Secretario Regional Ministerial de la Región de Los Ríos, grado 4° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Valdivia.
+Se deja constancia que don Christian Andrés Pozas Valenzuela no se encuentra sujeto a investigación sumaria ni sumario administrativo.
