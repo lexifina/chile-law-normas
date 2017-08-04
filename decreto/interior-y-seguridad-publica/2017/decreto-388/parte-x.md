@@ -1,0 +1,1 @@
+Nómbrase, a contar del 20 de marzo de 2017, como Ministro del Medio Ambiente, a don Marcelo Andrés Mena Carrasco, RUN 10.289.036-1, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
