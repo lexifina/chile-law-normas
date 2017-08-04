@@ -1,0 +1,3 @@
+1.- Declárase duelo oficial en la Región de Valparaíso, por dos días, a contar del 28 de julio de 2017, con motivo del sensible fallecimiento de don Guillermo Hurtado Calderón.
+2.- Durante los días señalados se izará el Pabellón Nacional a media asta en la sede de la Intendencia Regional de Valparaíso y demás reparticiones públicas de la región y se suspenderán los actos y ceremonias de gobierno regional que revistan el carácter de festejo.
+3.- Facúltase a las personas y entidades particulares para izar el Pabellón Nacional en igual forma y oportunidad, en todos los edificios, residencias o establecimientos de carácter privado.
