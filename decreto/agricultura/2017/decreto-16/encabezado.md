@@ -1,0 +1,9 @@
+MODIFICA DECRETO N° 188, DE 1978, DEL MINISTERIO DE AGRICULTURA, EN SENTIDO QUE INDICA
+Núm. 16.- Santiago, 10 de mayo de 2017.
+Vistos:
+Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República de Chile; lo previsto en el decreto con fuerza de ley Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 1.764, de 1977, que fija normas para la investigación, producción y comercio de semillas; el decreto Nº 188, de 1978, del Ministerio de Agricultura, que aprueba el Reglamento General del decreto ley Nº 1.764, de 1977, para las semillas de cultivo, y la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+Que corresponde al Ministerio de Agricultura fomentar, orientar y coordinar la industria agropecuaria del país, mediante acciones destinadas a obtener el aumento de la producción nacional y la protección de los recursos naturales renovables del ámbito silvoagropecuario, sin perjuicio de las atribuciones de Ministerio del Medio Ambiente.
+Que, a su turno, el artículo 4 del citado DL 1.764, de 1977, dispone que corresponderá al Ministerio de Agricultura formular la política nacional de semillas y la elaboración de los planes y programas, dentro de la orientación que fije el Gobierno. De la misma manera, le corresponderá la tuición, dirección, supervigilancia y coordinación de las actividades que comprende el proceso semillero nacional.
+Que, en el ámbito de las precitadas atribuciones, se ha estimado necesario perfeccionar y actualizar el tenor del artículo 89 del aludido decreto Nº 188, de 1978, a fin de que los adquirentes de semillas, conozcan la información referida al porcentaje de germinación y pureza.
+Decreto:
