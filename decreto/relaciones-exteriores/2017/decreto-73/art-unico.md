@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República Popular China sobre el Establecimiento del Centro Cultural de China en Santiago, Chile", firmado en Santiago, el 22 de noviembre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
