@@ -1,0 +1,2 @@
+1. Autorízase al Comité de Vivienda Los Almendros, RUT 65.572.760-4, personalidad jurídica N° 720 del Registro Público de Organizaciones Comunitarias de la comuna de Quillota, a participar en llamados nacionales a postulación, permitiéndose que el proyecto a desarrollar esté compuesto por no más de 76 viviendas.
+2. Déjase constancia que los demás requisitos y condiciones que regulan los Llamados a Postulación en Condiciones Especiales, del DS N° 10 (V. y U.), de 2015, y sus modificaciones, deberán ser cumplidos a cabalidad por las 76 familias que integran este Comité.
