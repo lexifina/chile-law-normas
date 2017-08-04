@@ -305,3 +305,20 @@ Ciudadana de la Municipalidad
 de Parral, respecto de
 situaciones de emergencia
 que ocurran en dicha comuna.
+1425 Fono Emergencia La recepción de llamadas
+Conchalí atendidas por personal
+de la Municipalidad
+de Conchalí respecto
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
+1426 Fono Emergencia La recepción de llamadas
+Buin atendidas por personal
+de la Unidad de Inspección
+y Vigilancia del
+Departamento de Seguridad
+Vecinal, denominado "BUIN
+SEGURO", de la Municipalidad
+de Buin, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
