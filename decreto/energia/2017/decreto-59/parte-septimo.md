@@ -1,0 +1,1 @@
+Séptimo. La red de distribución estructural tendrá una longitud aproximada de 6.690 metros en tubería de polietileno PE 80 SDR 11. Por otra parte, la red de distribución terciaria tendrá una longitud aproximada de 41.610 metros en tubería de polietileno PE 80 SDR 11. En total, la red de distribución tendrá una longitud de 48.300 metros.
