@@ -1,0 +1,1 @@
+Sexto. La red de distribución considera la instalación de tuberías de polietileno PE 80, las cuales operarán a una presión máxima de 4,0 bar, según la Norma Chilena NCh2296/1:2002 "Tuberías de polietileno (PE) enterradas para redes de distribución de combustibles gaseosos - Requisitos - Parte 1: Serie métrica".
