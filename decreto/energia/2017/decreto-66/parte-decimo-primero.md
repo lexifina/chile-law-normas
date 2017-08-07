@@ -1,0 +1,1 @@
+Décimo Primero. El proyecto de distribución de gas de red en la comuna de Curicó se emplaza en su totalidad en Bienes Nacionales de Uso Público, por lo tanto, no se requieren servidumbres de paso en predios fiscales, municipales ni particulares.

@@ -1,0 +1,1 @@
+Séptimo. La red de distribución estructural de diámetros 200 mm y 160 mm tendrá una longitud aproximada de 6.907 metros. La red de distribución terciaria de 50 mm de diámetro, tendrá una longitud aproximada de 42.693 metros, por lo que en total, la red de distribución tendrá una longitud de 49.600 metros.
