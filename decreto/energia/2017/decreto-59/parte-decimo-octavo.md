@@ -1,0 +1,1 @@
+Décimo octavo. La concesión queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre esta materia. El concesionario deberá asimismo dar cumplimiento a las normas técnicas y de calidad de servicio establecidas o que se establezcan en el futuro en conformidad al DFL N° 323, de 1931, del Ministerio del Interior.
