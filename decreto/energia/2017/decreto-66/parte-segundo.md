@@ -1,0 +1,2 @@
+Segundo. El proyecto contempla la distribución de GNL gasificado proveniente de una PSR, la cual estará ubicada en Sector A Maquehua Bajo, Rol N° 00509-00063, de la comuna de Curicó, la cual se muestra en los planos N°ZC-CURICÓ-01 "Plano Zona de Concesión Solicitada" y N°ZS-CURICÓ-03 "Plano Curicó-Romeral Zona de Servicio Sector 1", ambos en revisión 3. Los vértices que definen el área de instalación de la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+.
