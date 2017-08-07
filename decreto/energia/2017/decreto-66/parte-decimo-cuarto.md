@@ -1,0 +1,1 @@
+Décimo Cuarto. La inversión total estimada por Abastible S.A. para desarrollar el proyecto de distribución de gas de red en el área solicitada de la comuna de Curicó, asciende a un total de US$ 5.681.672., proyectada a un horizonte de 20 años.
