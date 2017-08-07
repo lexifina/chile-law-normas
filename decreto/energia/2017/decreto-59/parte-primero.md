@@ -1,0 +1,1 @@
+Primero. Otórgase a Abastible S.A., RUT 91.806.000-6, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en las comunas de Talca, Maule y Pelarco, Región del Maule, en la zona definida en el artículo quinto del presente decreto.
