@@ -1,0 +1,2 @@
+Segundo. El proyecto contempla la distribución de GNL gasificado proveniente de una PSR, la cual estará ubicada en Longitudinal Sur s/n, de la comuna de Talca, la cual se muestra en los Planos ZC-TALCA-01 "Plano General Zona de Concesión Solicitada" y ZS-TALCA-04 "Plano Talca Zona de Servicio Sector 2", ambos en Revisión 1. Los vértices que definen el área de instalación de la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+.
