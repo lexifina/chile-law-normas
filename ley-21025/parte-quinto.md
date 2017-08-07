@@ -1,0 +1,1 @@
+Artículo quinto.- Con posterioridad a la publicación de esta ley y, al menos, dentro de los cuarenta y cinco días siguientes a la entrada en vigencia de esta ley se deberá dictar el decreto supremo que adapte a ella los estatutos de la Empresa.
