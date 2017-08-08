@@ -1,6 +1,6 @@
 # Resolución 2868 EXENTA de 2016, Ministerio de Transportes y Telecomunicaciones: PRORROGA RESTRICCIÓN VEHICULAR DISPUESTA MEDIANTE RESOLUCIÓN Nº 2.179 EXENTA, DE 2003
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1097700&idVersion=2016-12-10>
-- Date: 2016-12-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de diciembre de 2016 (2016-12-10); publicada en el Diario Oficial el 10 de diciembre de 2016, promulgada el 22 de noviembre de 2016)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1097700&idVersion=2017-08-08>
+- Date: 2017-08-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de agosto de 2017 (2017-08-08))
 - Text layer: html
 - Units: full text (no article headings found)
