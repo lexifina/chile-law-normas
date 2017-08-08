@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al "Archivo Técnico de la Dirección de Arquitectura del Ministerio de Obras Públicas", cuyas colecciones o fondos se encuentran ubicados en Calle Morandé N° 59, comuna de Santiago, y en Avenida María Rozas Velásquez N° 50, comuna de Lo Prado, provincia de Santiago, Región Metropolitana.
