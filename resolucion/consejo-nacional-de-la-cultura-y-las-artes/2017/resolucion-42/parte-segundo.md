@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente, desempeñará sus funciones a contar de la dictación de este acto administrativo y no percibirá remuneración alguna en el ejercicio de ellas.
