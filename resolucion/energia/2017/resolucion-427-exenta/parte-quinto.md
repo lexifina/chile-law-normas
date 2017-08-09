@@ -1,0 +1,1 @@
+Artículo quinto: La NT y sus Anexos deberán estar disponibles a más tardar el día hábil siguiente a la publicación de la presente resolución exenta en el Diario Oficial, en forma permanente y gratuita para todos los interesados en formato Portable Document Format (*.pdf), en el sitio web de la Comisión Nacional de Energía www.cne.cl.
