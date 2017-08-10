@@ -1,6 +1,6 @@
 # Resolución 2551 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL PERÍODO AGOSTO-SEPTIEMBRE DEL LLAMADO EXTRAORDINARIO DE CONDOMINIOS SOCIALES 2014, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1076105&idVersion=2016-05-06>
-- Date: 2016-05-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de mayo de 2016 (2016-05-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1076105&idVersion=2017-08-10>
+- Date: 2017-08-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de agosto de 2017 (2017-08-10))
 - Text layer: html
 - Units: full text (no article headings found)
