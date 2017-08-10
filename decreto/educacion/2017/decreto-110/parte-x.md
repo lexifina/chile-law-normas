@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 31 de marzo de 2017, la renuncia voluntaria presentada por don Domingo David Montalvo Villalba, RUN N° 5.808.064-0, como representante de la Presidenta de la República ante la Junta Directiva de la Universidad de Tarapacá.
