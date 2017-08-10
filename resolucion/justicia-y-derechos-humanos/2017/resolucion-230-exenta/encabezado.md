@@ -1,0 +1,12 @@
+DELEGA EN EL JEFE DEL DEPARTAMENTO DESARROLLO DE LAS PERSONAS DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN LAS FACULTADES QUE INDICA Y DEJA SIN EFECTO RESOLUCIONES QUE SEÑALA
+Santiago, 31 de julio de 2017.- Hoy se resolvió lo que sigue:
+Núm. 230 exenta.
+Vistos:
+Lo dispuesto en el DFL N° 1 de 2001, que fija el texto Refundido, Coordinado y Sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el DFL N° 29, de 2004, del Ministerio de Justicia, que fija texto Refundido, Coordinado y Sistematizado de la Ley N° 18.884, sobre Estatuto Administrativo; el artículo 7° letra k) de la Ley N° 19.477, Orgánica del Servicio de Registro Civil e Identificación; el decreto N° 2.128 Aprueba Reglamento Orgánico del Servicio de Registro Civil e Identificación, de 1930; en la resolución N° 1.600, de 2008, y la resolución N° 10, de 2017, que fijan normas sobre exención del trámite de toma de razón de materias de personal, y la resolución N° 18, de 2017, que fija normas sobre tramitación en línea de decretos y resoluciones relativos a las materias de personal, todas de la Contraloría General de la República, y
+Considerando:
+1. La importancia que reviste hacer aplicable el principio de desconcentración de funciones, con el propósito de agilizar los procesos administrativos, en materia de personal, que firma el Director Nacional, resultando para ello necesario delegar ciertas facultades en el Jefe del Departamento Desarrollo de las Personas.
+2. La necesidad de recopilar y distribuir de manera armónica las delegaciones de facultades del Director Nacional en el Jefe del Departamento Desarrollo de las Personas, en un texto único.
+3. Los principios de la eficacia y la eficiencia, que deben inspirar la actuación de todos los Órganos del Estado.
+4. Que a contar del 15 de septiembre de 2014, este Servicio está sujeto al sistema de toma de razón electrónica, mediante la plataforma SIAPER de la Contraloría General de la República para la tramitación y control de juricidad de los actos administrativos en materias de personal, lo cual implica el uso de firma electrónica avanzada.
+5. Que la resolución N° 18, de 2017, de la Contraloría General de la República de Chile, establece que "La toma de razón y el registro de los decretos y resoluciones relativos a las materias de personal, se realizará a través de un procedimiento en línea, en la plataforma web de la Contraloría General, denominada "Sistema de Información y Control del Personal de la Administración del Estado", en adelante SIAPER:
+Resuelvo:
