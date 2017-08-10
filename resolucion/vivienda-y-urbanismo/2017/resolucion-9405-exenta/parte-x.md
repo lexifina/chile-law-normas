@@ -1,0 +1,3 @@
+1. Modifícanse las resoluciones exentas Nº 1.230 y Nº 1.538 (V. y U.), de fechas 21 y 23 de febrero de 2017, respectivamente, en el sentido de agregar al final del inciso primero de los correspondientes resuelvos 22 y 28, la siguiente oración, reemplazando el punto con que finalizan por una coma:
+"salvo aquellos PSAT (Prestadores Sociales de Asistencia Técnica) que encontrándose en la antedicha situación, sean autorizados a actuar como tales por resolución fundada del Seremi.".
+2. Establécese que las resoluciones exentas Nº 1.230 y Nº 1.538 (V. y U.), de fechas 21 y 23 de febrero de 2017, respectivamente, se mantendrán vigentes en todo lo que no ha sido modificado por la presente resolución.
