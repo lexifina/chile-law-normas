@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN N° 1.012 EXENTA (V. Y U.), DE FECHA 16 DE FEBRERO DE 2017, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2017, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS
+Santiago, 8 de agosto de 2017.- Hoy se resolvió lo que sigue:
+Núm. 9.492 exenta.
+Visto:
+1. El DS N° 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución exenta N° 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006.
+3. La resolución exenta N° 1.012 (V. y U.), de fecha 16 de febrero de 2017, y sus modificaciones llamado, que llama a postulación nacional en condiciones especiales año 2017, para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en sus clases reguladas por los Títulos I, II y III, especialmente para proyectos que consideren ampliaciones para adultos mayores, mejoramiento de viviendas de personas con discapacidad, eficiencia energética, acondicionamiento térmico, cambio de techumbre con asbesto.
+Considerando:
+La necesidad de efectuar cambios a la resolución del llamado a postulación nacional en condiciones especiales del año 2017, para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar, con el fin de incorporar modificaciones que permitan mejorar los subsidios de ampliación que se otorgan para asegurar que las viviendas tras ser intervenidas lleguen a una superficie mínima de 48 m2, dicto la siguiente
+Resolución:
