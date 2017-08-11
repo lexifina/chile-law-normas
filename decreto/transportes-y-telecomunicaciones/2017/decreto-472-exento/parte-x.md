@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Huasco, III Región, señal distintiva XQA-578, individualizada en la letra f) de los Vistos, cuyo titular era Empresa Mas Telecom Ingeniería y Telecomunicaciones SpA, RUT Nº 76.232.867-4.
