@@ -1,0 +1,2 @@
+1.- Autorízase la circulación en días y horas inhábiles, esto es, los días sábado por la tarde, domingos y festivos, de los vehículos de propiedad de la Subsecretaría de Salud Pública, asignados a la Secretaría Regional Ministerial de Salud de Antofagasta que a continuación se detallan:
+2.- Autorízase el uso privativo de los vehículos indicados precedentemente, por aquellos a quienes fueron asignados.
