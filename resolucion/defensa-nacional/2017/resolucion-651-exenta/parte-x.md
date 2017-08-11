@@ -1,0 +1,2 @@
+Derógase la resolución exenta N° 137 de 3 de febrero de 2017, que aprueba la Primera Edición del DAP 11 133, "Criterios y requisitos para implementar y efectuar aproximaciones RNAV (GNSS) en pistas de vuelo visual en aeródromos fuera de espacio aéreo controlado".
+Apruébase la Segunda Edición del DAP 11 133, "Criterios y requisitos para el diseño, implementación y utilización de procedimientos RNAV (GNSS) en pistas de vuelo visual en aeródromos fuera de espacio aéreo controlado".
