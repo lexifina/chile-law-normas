@@ -1,0 +1,7 @@
+Desígnese en comisión de servicios al extranjero, de 29 al 31 de marzo de 2017, a doña Jeannette Jara Román, Subsecretaria de Previsión Social, Planta, Directiva, grado C E.U.S. cédula de identidad N° 12.654.261-5, para asistir al "XVI Congreso Iberoamericano de Seguridad Social", organizado por el Ministerio de Trabajo, Empleo y Seguridad Social de Argentina y la Organización Iberoamericana de Seguridad Social, a realizarse en la ciudad de Buenos Aires, Argentina, entre los días 29, 30 y 31 de marzo de 2017.
+Se declara que doña Jeannette Jara Román, tendrá derecho a percibir las remuneraciones propias de su cargo durante el desempeño de esta Comisión; pasajes aéreos, tasas de embarque, y a un viático correspondiente a USD 70 diarios, incrementados en un 526,95%, equivalente a USD 438,87 diarios, por los días 29 y 30 de marzo de 2017, y a un 40% de un viático normal, equivalente a USD 175,55 por el día 31 de marzo de 2017, resultando un total de USD 1.053,29.
+Por razones de buen desempeño, doña Jeannette Jara Román, deberá dar cumplimiento a la presente comisión de servicios, sin esperar la total tramitación de este decreto.
+Impútese el gasto que demanda el presente decreto a los siguientes Ítem del Presupuesto Corriente para el año 2017, de la Subsecretaría de Previsión Social:
+21-01-004-007.- Viáticos, comisiones de servicios al extranjero, personal de planta.
+22-08-007.- Pasajes aéreos internacionales.
+22-10-999.- Seguros - Otros.
