@@ -1,0 +1,1 @@
+Artículo único: Se pone término, a contar del 1 de agosto de 2017, al estado de excepción constitucional de catástrofe, por calamidad pública, declarado mediante decreto supremo Nº 874, de 15 de junio de 2017, del Ministerio de Interior y Seguridad Pública , en la comuna de Chile Chico, Región de Aysén.
