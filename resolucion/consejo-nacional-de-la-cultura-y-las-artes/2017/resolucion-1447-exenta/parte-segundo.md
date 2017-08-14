@@ -1,0 +1,1 @@
+Segundo: En todo lo no modificado expresamente por este acto administrativo, manténgase inalterado el tenor de lo dispuesto en la resolución Nº 268, de 2013, del Consejo Nacional de la Cultura y las Artes.
