@@ -1,0 +1,2 @@
+1.- Prorrógase, por el plazo de seis meses, la postergación de permisos dispuesta por decreto Nº 690, de 12.05.2017, de la I. Municipalidad de Ñuñoa, publicado en el Diario Oficial de 18.05.2017, correspondiente a los tres polígonos definidos y graficados en el Plano AU-30, "Modificación Nº 17 Plano de Áreas con Postergación Selectiva de Permiso de Edificación" escala 1:7.500, de marzo 2017.
+2.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna de Ñuñoa.
