@@ -1,0 +1,1 @@
+Artículo segundo: Elimínase en la resolución exenta Nº 641, de la Comisión, de fecha 30 de agosto de 2016, que establece plazos, requisitos y condiciones para la fijación de precios de nudo de corto plazo, el literal c) del artículo 13º .
