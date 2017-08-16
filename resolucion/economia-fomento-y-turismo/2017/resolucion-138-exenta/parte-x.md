@@ -1,0 +1,1 @@
+Por R. M. Ex. Nº 138 de 31 de julio de 2017 de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Isaac Salvador Leal Loyola en contra de la R. Ex. Nº 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura.
