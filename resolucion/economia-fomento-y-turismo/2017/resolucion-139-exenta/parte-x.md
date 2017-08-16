@@ -1,0 +1,1 @@
+Por R. M. Ex. Nº 139, de 31 de julio de 2017, de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Jorge Arias Núñez en contra de la R. Ex. Nº 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura.
