@@ -1,0 +1,2 @@
+Artículo primero transitorio: Para la elaboración del Informe de Rentabilidad Anual Preliminar del chequeo de rentabilidad correspondiente al año 2016 se considerará el Informe Técnico Cuatrienal Preliminar al que se refiere el artículo 33 bis de la ley.
+Sin perjuicio de lo anterior, el Informe Anual de Rentabilidad que se deberá emitir antes del 31 de diciembre de 2017, deberá considerar el Informe Técnico Cuatrienal Final a que se refiere el artículo 33 bis de la ley.
