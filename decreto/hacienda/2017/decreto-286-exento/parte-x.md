@@ -1,0 +1,1 @@
+Rectifícase la nómina del decreto exento de Hacienda Nº 243, de 19 de junio de 2017 , publicado en el Diario Oficial de 4 de julio de 2017, en el acápite Ingenieros Agrónomos, de la Región de Valparaíso, en el sentido de excluir el nombre de don "Maximiliano Cortez Caiozzi" e incluir el nombre de don "Francisco Covarrubias Noé".
