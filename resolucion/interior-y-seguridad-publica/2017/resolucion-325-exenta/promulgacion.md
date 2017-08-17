@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Sr. Intendente Regional, Patricia Morano Büchner, Gobernadora Provincial de Valdivia.- Christian Pozas Valenzuela, Seremi de Bienes Nacionales Región de Los Ríos.
