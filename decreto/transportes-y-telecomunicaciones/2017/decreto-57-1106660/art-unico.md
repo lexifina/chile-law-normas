@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº 170, de 2016, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes, en el sentido de reemplazar, en el Artículo quinto , la expresión "seis" por la expresión "doce".
