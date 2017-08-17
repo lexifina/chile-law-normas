@@ -1,0 +1,1 @@
+Por resolución exenta Nº 304, de 3 de julio de 2017, del Director Nacional del Instituto de Previsión Social, se aprueba nuevo Reglamento eleccionario del Consejo de la Sociedad Civil, del Instituto de Previsión Social, cuyo objetivo es establecer las normas que regulan la integración, estructura, renovación y funcionamiento de este Consejo.
