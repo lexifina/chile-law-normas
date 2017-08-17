@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR / Delegado Provincial de Quillota, dependiente del Servicio de Vivienda y Urbanización Región de Valparaíso, con desempeño en la ciudad de Quillota, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de marzo de 2017.
