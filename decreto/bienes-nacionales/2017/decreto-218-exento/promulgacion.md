@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Nivia Palma Manríquez, Ministra de Bienes Nacionales.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.- Carlos Furche Guajardo, Ministro de Agricultura.- Marcelo Mena Carrasco, Ministro del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Ud., Jorge Maldonado Contreras, Subsecretario de Bienes Nacionales.
