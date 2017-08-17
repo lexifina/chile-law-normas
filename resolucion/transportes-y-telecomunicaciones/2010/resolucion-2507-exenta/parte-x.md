@@ -1,6 +1,17 @@
-1º Fíjanse al interior de la zona urbana de la comuna de Quillota, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva interurbanos que utilizan la Ruta 60CH:
-Acceso: Ruta 60CH - Rotonda la Palma - Ariztía - Av. Condell - Ahumada - Freire - Rotonda San Isidro - Ruta 60CH.
-Salida: Ruta 60CH - Rotonda San Isidro - Freire - Arauco - Av. Condell - Herboso - Vicuña Mackenna - Ariztía - Rotonda la Palma - Ruta 60CH.
+1° Fíjanse al interior de la zona urbana de la comuna de Quillota, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva interurbana para ingresar y salir del Terminal no Urbano ubicado en Teniente Serrano Nº 550 lote 3b:
+Servicios desde y hacia el acceso norte de la Ruta F-62:
+Acceso: Ruta F-62 - Avenida 21 de Mayo - Teniente Ignacio Serrano - Terminal no Urbano.
+Salida: Terminal no Urbano - Teniente Ignacio Serrano - Avenida 21 de Mayo - Ruta F-62.
+Servicios desde y hacia el acceso sur de la Ruta F-62:
+Acceso: Ruta F-62 - Avenida Juan Bautista Alberdi - Hermano Fernando de la Fuente - Avenida Carlos Condell - Francisco Herboso - Avenida Benjamín Vicuña Mackenna - Rafael Ariztía - Avenida Doctor Fernando Monckeberg - Teniente Ignacio Serrano - Terminal no Urbano.
+o
+Acceso: Ruta F-62 - Avenida Juan Bautista Alberdi - Hermano Fernando de la Fuente - Avenida Carlos Condell - Teniente Ignacio Serrano - Terminal no Urbano.
+Salida: Terminal no Urbano - Teniente Ignacio Serrano - Avenida Doctor Fernando Monckeberg - Rafael Ariztía - Avenida Carlos Condell - Hermano Fernando de la Fuente - Avenida Juan Bautista Alberdi - Ruta F-62.
+o
+Salida: Terminal no Urbano - Teniente Ignacio Serrano - Avenida 21 de Mayo - Avenida Carlos Condell - Hermano Fernando de la Fuente - Avenida Juan Bautista Alberdi - Ruta F-62.
+Servicios desde y hacia la Ruta 60CH:
+Acceso: Ruta 60CH - Rotonda La Palma - Rafael Ariztía - Avenida Doctor Fernando Monckeberg - Teniente Ignacio Serrano - Rodoviario.
+Salida: Rodoviario - Teniente Ignacio Serrano - Avenida Doctor Fernando Monckeberg - Rafael Ariztía - Rotonda La Palma - Ruta 60CH.
 2º Fíjanse al interior de la zona urbana de la comuna de Quillota, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural que no utilizan terminal o recinto para iniciar y/o finalizar el servicio en la comuna de Quillota:
 a) Servicios desde y hacia las comunas o localidades ubicadas al sur de la ciudad de Quillota: Ruta F-62, Alberdi, Hermano de la Fuente, Av. Condell, 21 de Mayo, Simón Álamos, Merced, M. Rodríguez, 21 de Mayo, Av. Condell, Hermano de la Fuente, Alberdi, Ruta F-62, o bien, Ruta F-62, Alberdi, Av. Valparaíso, Pudeto, Av. Condell, 21 de Mayo, Simón Álamos, Merced, Serrano, Molinare, 18 de Septiembre, Carrera, La Concepción, Av. Valparaíso, Ruta F-62.
 b) Servicios desde y hacia las comunas o localidades ubicadas al norte de la ciudad de Quillota:
