@@ -1,0 +1,1 @@
+Artículo tercero: Entiéndase en las resoluciones exentas anteriores, dictadas en el marco de la gestión colectiva de derechos de autor, la denominación "Sociedad Chilena del Derecho de Autor", por "Sociedad Chilena de Autores e Intérpretes Musicales".
