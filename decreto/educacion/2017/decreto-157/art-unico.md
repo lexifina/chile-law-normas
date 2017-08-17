@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al "Monumento a los Mártires de la Aviación Militar Chilena" ubicado en la Escuela de Aviación "Capitán Manuel Ávalos Prado", paradero 34 de la Gran Avenida, de la comuna de El Bosque, provincia de Santiago, Región Metropolitana.
+El área protegida tiene una superficie de 66,42 m2, como se grafica en el polígono con las letras A - B - C - D - A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
