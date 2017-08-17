@@ -1,0 +1,4 @@
+1) Asígnese, en este primer proceso de selección, subsidios del Programa de Protección del Patrimonio Familiar en su modalidad regulada por el Capítulo II de la atención a Condominios de Viviendas Sociales, a las copropiedades indicadas en el siguiente cuadro, con los montos que en cada caso corresponden:
+.
+.
+2) Los subsidios asignados mediante el resuelvo 1, de la presente resolución, ascendentes a un total de 66.418 UF, se imputarán a los recursos asignados a la Región de la Araucanía, dispuestos en la resolución exenta Nº 8.710 (V. y U.), que modifica la Res. Ex. Nº 1.538 (V. y U.), que llama a postulación extraordinaria para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en su modalidad regulada por el Capítulo II de la atención a Condominios de Viviendas Sociales, para el año 2017.
