@@ -207,12 +207,9 @@ Punto Habilitado Habilitación Operaciones aduaneras
 todo tipo de opera-
 ciones aduaneras.
 2.Puerto de Caldera Permanente Paso de personas y
-operaciones
-de importación de
-combustibles
-líquidos; exporta-
-ción y rancho
-de naves.
+todo tipo
+de operaciones
+aduaneras.
 3.Puerto de Huasco Permanente Paso de personas
 y operaciones
 de importación
