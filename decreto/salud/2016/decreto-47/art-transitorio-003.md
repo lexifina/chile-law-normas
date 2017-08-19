@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- El Reglamento Especial de Calificaciones establecido bajo decreto N° 106, publicado el 29 de octubre de 2011, del Ministerio de Salud, será derogado una vez que el período calificatorio que éste establece se encuentre firme y ejecutoriado.
