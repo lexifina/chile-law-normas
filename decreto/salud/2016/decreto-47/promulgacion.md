@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto N° 47, de 30-11-2016.- Saluda atentamente a Ud., Cristian Herrera Riquelme, Subsecretario de Salud Pública (S).

@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- La primera aplicación del presente decreto será excepcionalmente desde el 1 de diciembre del año que entra en vigencia el presente Reglamento, al 30 de septiembre del año siguiente, debiendo emitirse por única vez una Calificación que contemple 10 meses de duración.
