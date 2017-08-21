@@ -1,0 +1,1 @@
+Desígnase a los integrantes del Consejo de la Caja de Previsión de la Defensa Nacional, en calidad de Consejeros de libre designación de S.E. la Presidenta de la República, desde el 05.May.2016 al 05.May.2017:
