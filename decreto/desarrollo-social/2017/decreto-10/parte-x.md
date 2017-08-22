@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril de 2017, la renuncia voluntaria presentada por don Andrés Antonio Santander Ortega, cédula nacional de identidad N° 10.134.643-9, al cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, grado 1C° de la Escala Única de Sueldos.
+Déjase constancia que la persona antes citada no se encuentra sometida a investigación sumaria o a sumario administrativo.
