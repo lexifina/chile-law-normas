@@ -8,6 +8,7 @@ Párrafo 3: De los proyectos, requisitos y antecedentes a presentar
 6.1.1.5. Todas las viviendas de los proyectos deberán considerar pavimento de terminación, detallando el producto específico, el que deberá corresponder a un revestimiento.
 6.1.2. En el diseño de los conjuntos habitacionales y sus viviendas podrán incluirse además, elementos de pertinencia geográfica y/o de eficiencia energética, así como también equipamientos básicos de uso comercial o de servicios, según la Ordenanza General de Urbanismo y Construcciones (OGUC). Las unidades que se destinen al equipamiento señalado anteriormente deberán quedar consignadas en el respectivo permiso de edificación.
 En caso de incluir elementos de eficiencia energética, estos deberán ser evaluados de acuerdo a la siguiente tabla:
+.
 Otras soluciones de eficiencia energética serán revisadas por la Comisión Evaluadora, que podrá otorgar el puntaje, asimilándolas a los tipos indicados en la tabla precedente, según corresponda.
 6.1.3. En caso que el proyecto incluya unidades de vivienda acondicionadas para recibir a personas con discapacidad, asociadas a movilidad reducida, estas deberán emplazarse de manera estratégica en el conjunto, considerar preferentemente sólo una planta en el caso de viviendas unifamiliares, o emplazarse en pisos con acceso a nivel de la calle, en caso de vivienda colectiva y considerar como mínimo lo indicado en la resolución exenta N° 6.625 (V. y U.), de 2016, que Aprueba Cuadro Normativo y Tabla de Espacios y Usos mínimos para el Mobiliario, para Proyectos del Programa Fondo Solidario de Elección de Vivienda, en el ítem II. Requerimientos por recintos, Punto 1. Espacios y usos mínimos para viviendas y edificios, punto 1.7 Circulaciones, y 1.9 Puertas, así como también lo indicado en el Punto 2. Espacios y usos mínimos para viviendas para personas con discapacidad que apliquen subsidio de movilidad reducida, 2.2. Dormitorios, 2.4. Cocina, 2.5. Baño, 2.6 Escaleras y 2.7. Rampas de acceso.
 Las unidades de viviendas acondicionadas para recibir a personas con discapacidad, asociadas a movilidad reducida, deberán destinarse a familias vulnerables y de sectores medios; en caso de considerar solo una vivienda de este tipo, esta deberá asignarse a una familia vulnerable.
@@ -17,6 +18,8 @@ Esta modalidad de condominio deberá otorgar una respuesta arquitectónica y urb
 6.1.6. El proyecto de equipamiento y áreas verdes deberá considerar el diseño y ejecución de la totalidad de la superficie destinada a ello. No podrá haber espacios sin tratamiento de pavimentos peatonales, pavimentos blandos, vegetación o paisajismo.
 7. Requisitos Regionales
 7.1. Los criterios especiales que deberán cumplir los proyectos que se presenten en cada uno de los terrenos, singularizados en el Resuelvo 1, serán los dispuestos en la siguiente tabla:
+.
+.
 8. Antecedentes a presentar
 8.1. Ingresados los datos del proyecto, las Entidades Desarrolladoras deberán presentar el expediente del proyecto habitacional al Serviu, hasta la fecha indicada en el Resuelvo 2. de la presente resolución, acompañando los siguientes antecedentes:
 8.1.1. Formulario de ingreso al sistema computacional con los datos del proyecto, firmado por el representante legal de la entidad desarrolladora.
@@ -29,7 +32,7 @@ Esta modalidad de condominio deberá otorgar una respuesta arquitectónica y urb
 8.1.8. Corte transversal y longitudinal del terreno, que grafique claramente sus pendientes, en especial aquellas más complejas.
 8.1.9. Planos de Arquitectura de las viviendas (por tipología), plantas, cortes, elevaciones y detalles en que se expresen gráficamente las exigencias del DS N° 19.
 8.1.10. Planos de proyecto de equipamiento, áreas verdes y espacios comunes: plantas, cortes, elevaciones y detalles, que incluyan las exigencias del DS N° 19.
-8.1.11. Especificaciones técnicas del proyecto que incluyan el detalle exigido en el DS N� 19 para viviendas, equipamiento, cierros y áreas verdes. En caso que corresponda, se deberán detallar en las especificaciones técnicas, los aspectos adicionales al mínimo exigido que presente el proyecto.
+8.1.11. Especificaciones técnicas del proyecto que incluyan el detalle exigido en el DS N° 19 para viviendas, equipamiento, cierros y áreas verdes. En caso que corresponda, se deberán detallar en las especificaciones técnicas, los aspectos adicionales al mínimo exigido que presente el proyecto.
 9. Convenio Serviu - Entidad Desarrolladora
 9.1. Una vez sancionada la selección de los proyectos, la entidad desarrolladora deberá suscribir un convenio con el Serviu respectivo que señalará las condiciones y plazos establecidos en el artículo 14° del DS N° 19 y aquellas que se definan para la entrega del terreno.
 10. Inicio de las Obras
