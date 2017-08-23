@@ -1,0 +1,2 @@
+Artículo único.- Modifíquese la resolución Nº 1.002, de 2011, de la Contraloría General de la República , sobre Organización y Atribuciones de las Contralorías Regionales, en el sentido de agregar en su artículo 9º la siguiente letra o):
+"o) Suscribir convenios con municipalidades que se encuentren dentro de su cobertura, para la revisión previa de juridicidad de los actos que dicten, conforme a las orientaciones que imparta el Contralor General y a lo que se pacte en dichos convenios; y aprobar mediante resolución tales convenios.".
