@@ -1,0 +1,4 @@
+1° Modifícanse las fechas de aplicación de los protocolos de ensayos de Seguridad para la certificación de los productos señalados en la Tabla 2.
+.
+2° Los fabricantes nacionales, importadores y comercializadores de los productos individualizados en el resuelvo 1°, de la presente resolución, previo a su comercialización en el país, deberán contar con los respectivos Certificados de Aprobación según las fechas indicadas en la Tabla 2.
+Sin perjuicio de lo anterior, las empresas podrán solicitar autorización de comercialización por un plazo de 18 meses, de acuerdo al artículo 9° del DS 298, del Ministerio de Economía, Fomento y Reconstrucción. La solicitudes de autorización deberán cumplir con el formato establecido en resolución exenta N° 2.118, de 2010, o la disposición que la reemplace (Sitio web SEC > Productos > Reglamentos y Certificación).
