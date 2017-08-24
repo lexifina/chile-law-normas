@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1º de junio de 2017, la renuncia voluntaria presentada por la señorita Ana Verónica Valdés Durán, RUT Nº 12.720.154-4, al cargo de Secretaria Regional Ministerial de Minería de la Región de Aysén, de la Planta Directiva, grado 5° de la EUS, en el que fue designada mediante decreto supremo (A) Nº 43, de 1º de abril de 2014, del Ministerio de Minería.
+2º Declárase que la funcionaria antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
