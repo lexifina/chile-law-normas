@@ -1,0 +1,2 @@
+1. Modifíquese la resolución exenta N° 1.605, de fecha 20 de julio de 2017 de esta Secretaría Regional Ministerial, en el sentido de reemplazar en la referencia y en el numeral 2, letra a., del resuelvo, lo siguiente: donde se expresa: "la comuna de Castro", deberá señalar: "la Provincia de Chiloé".
+2. Se deja expresa constancia que la resolución exenta N° 1.605 de fecha 20 de julio de 2017 de esta Secretaría Regional Ministerial, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
