@@ -1,7 +1,7 @@
 1. Autorízase a la Secretaria Regional Ministerial de la Región de Los Lagos para llamar a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, en la alternativa de postulación individual para operaciones de adquisición de vivienda construida, o para la asociación o adscripción a una vivienda de la nómina de oferta, por un monto total de hasta 34.600 Unidades de Fomento, a realizarse durante el mes de agosto de 2017.
 2. Establécese que para participar del llamado que por este acto se autoriza, los postulantes:
-a. Deberán provenir de la comuna de Castro, Región de Los Lagos, información que se tomará directamente del Registro Social de Hogares de cada postulante.
-b. Deberán cumplir todos los requisitos y condiciones establecidos en el DS N° 49 (V. y U.), de 2011 .
+a. Deberán provenir de cualquier comuna de la Provincia de Chiloé, Región de Los Lagos, información que se tomará directamente del Registro Social de Hogares de cada postulante.
+b. Deberán cumplir todos los requisitos y condiciones establecidos en el DS N° 49 (V. y U.), de 2011.
 c. Deberán completar satisfactoriamente el formulario de ingreso en el sistema computacional, adjuntando en los casos que corresponda los antecedentes respectivos.
 3. El número de familias seleccionadas alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el presente concurso, incluidos sus respectivos servicios de asistencia técnica, inspección técnica de obra y los subsidios complementarios, si corresponde.
 Para los efectos de determinar el número de subsidios a entregar, el monto a considerar para la imputación del subsidio será de hasta 692 Unidades de Fomento.
