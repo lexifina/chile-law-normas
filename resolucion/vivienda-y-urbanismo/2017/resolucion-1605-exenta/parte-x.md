@@ -1,6 +1,6 @@
-1. Llámase a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011 , y sus modificaciones, en la alternativa de postulación individual para la adquisición de vivienda construida, o para la asociación o adscripción a una vivienda de la nómina de oferta.
+1. Llámase a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación individual para la adquisición de vivienda construida, o para la asociación o adscripción a una vivienda de la nómina de oferta.
 2. Para participar de este llamado, se establece que los postulantes:
-a. Deberán provenir de la comuna de Castro, Región de Los Lagos, información que se tomará directamente del Registro Social de Hogares de cada postulante.
+a. Deberán provenir de la Provincia de Chiloé, Región de Los Lagos, información que se tomará directamente del Registro Social de Hogares de cada postulante.
 b. Deberán cumplir todos los requisitos y condiciones establecidos en el DS N° 49 (V. y U.), de 2011, y sus modificaciones.
 c. Deberán completar satisfactoriamente el formulario de ingreso en el sistema computacional, adjuntando en los casos que corresponda los antecedentes respectivos.
 d. El ahorro requerido, según lo establecido en el DS N° 49 (V. y U.), de 2011, y sus modificaciones, debe estar enterado al 31 de julio de 2017.
