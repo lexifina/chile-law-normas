@@ -1,0 +1,2 @@
+Párrafo 2°: Condiciones Especiales de Postulación
+2. Agréguense al final del párrafo 2° de la resolución exenta N° 1.823 (V. y U.), de fecha 17 de julio de 2017 , identificada en el visto c) de la presente resolución, las consideraciones señaladas en la resolución exenta N° 2.013 (V. y U.), de 2017, de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de la Araucanía, que exime de algunos requisitos o condiciones de postulación para el Llamado Regional a Proceso de Selección en Condiciones Especiales.
