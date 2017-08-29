@@ -1,0 +1,2 @@
+1. Modifícase el Resuelvo N° 1 del Párrafo N° 1, de la resolución exenta N° 733 , de esta Seremi, de fecha 20 de julio de 2017, en el sentido de establecer como fecha máxima para contar con Expediente de Postulación aprobado por Serviu, el día 25 de septiembre del presente año.
+2. Manténgase vigente la resolución singularizada en el resuelvo anterior, en todo lo no modificado por el presente acto administrativo.
