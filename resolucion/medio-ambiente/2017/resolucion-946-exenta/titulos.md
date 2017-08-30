@@ -1,0 +1,1 @@
+1. Díctense instrucciones generales sobre registro y reporte del estado de avance del plan de prevención y/o descontaminación atmosférica de la ciudad de Coyhaique y su zona circundante, en los términos establecidos a continuación:
