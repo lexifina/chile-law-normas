@@ -1,6 +1,6 @@
 1. Deléganse en los jefes de las siguientes oficinas regionales, las funciones correspondientes a las regiones que a continuación se señalan:
 i. En el jefe de la oficina regional de Tarapacá, las funciones correspondientes a la Región de Arica y Parinacota.
-ii. En el jefe de la oficina regional de Atacama, las funciones correspondientes a la Región de Coquimbo.
+ii. Eliminado.
 iii. En el jefe de la oficina regional de Los Ríos, las funciones correspondientes a las regiones de La Araucanía y Magallanes y la Antártica Chilena.
 Las funciones delegadas serán las siguientes:
 a) Organizar y ejecutar las acciones de fiscalización ambiental y seguimiento de los instrumentos de carácter ambiental, incluidos los programas de cumplimiento y planes de reparación establecidos en la ley orgánica de la Superintendencia del Medio Ambiente, con excepción de la fiscalización ambiental de las normas de emisión, de calidad y de las resoluciones de calificación ambiental interregionales.
