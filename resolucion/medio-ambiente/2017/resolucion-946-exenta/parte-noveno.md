@@ -1,0 +1,6 @@
+Artículo noveno. Seremi de Agricultura. A la Seremi de Agricultura le corresponderá registrar y reportar el estado de avance respecto de las siguientes medidas, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medidas no regulatorias
+.
+1 De acuerdo a lo señalado en Ord. Nº 297, de fecha 21 de julio de 2017, "la Seremi de Agricultura en coordinación con Indap y Conaf implementará a través de los programas Transferencia Técnica en Desarrollo Leña (Dendroenergía) y Productos Forestales No Madereros, y Transferencia Manejo Bosque Nativo como eje Producción Dendroenergía un Manual de Buenas Prácticas Agrícolas tendientes a generar alternativas a las quemas".
+2 De acuerdo a lo señalado en Ord. Nº 297, de fecha 21 de julio de 2017, "la Seremi de Agricultura en coordinación con Conaf realizará un Plan de difusión a través de charlas sobre las prohibiciones relativas al uso del fuego".
+3 De acuerdo a lo señalado en Ord. Nº 297, de fecha 21 de julio de 2017, "la Seremi de Agricultura en coordinación con Conaf, implementará a través del programa "Más árboles para Chile" la arborización urbana y/o utilización de otras coberturas vegetales dentro del radio urbano de la zona saturada".
