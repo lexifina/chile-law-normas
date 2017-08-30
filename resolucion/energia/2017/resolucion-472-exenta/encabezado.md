@@ -1,0 +1,17 @@
+MODIFICA RESOLUCIÓN N° 269 EXENTA, DE 2017, QUE ESTABLECE TÉRMINOS Y CONDICIONES ESTRICTAMENTE NECESARIOS PARA LA REALIZACIÓN DE LOS PROCESOS DE LICITACIÓN DE LAS OBRAS DE EJECUCIÓN OBLIGATORIA DE EXPANSIÓN ZONAL, A QUE SE REFIERE EL ARTÍCULO DECIMOTERCERO TRANSITORIO DE LA LEY N° 20.936
+Núm. 472 exenta.- Santiago, 24 de agosto de 2017.
+Vistos:
+a) Las facultades establecidas en la letra h) del artículo 9° del DL N° 2.224, de 1978, del Ministerio de Minería, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión";
+b) Lo dispuesto en el decreto con fuerza de ley N° 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de 1982, del Ministerio de Minería, en adelante "Ley General de Servicios Eléctricos" o "la Ley", modificada por la ley N° 20.936;
+c) Lo señalado en el artículo decimotercero transitorio de la ley N° 20.936, de 2016, que Establece un nuevo Sistema de Transmisión Eléctrica y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante "ley N° 20.936";
+d) Lo dispuesto en la resolución exenta CNE N° 269, de 31 de mayo de 2017, que Establece términos y condiciones estrictamente necesarios para la realización de los procesos de licitación de las obras de ejecución obligatoria de expansión zonal, a que se refiere el artículo decimotercero transitorio de la ley N° 20.936, en adelante e indistintamente "Resolución CNE N° 269";
+e) Lo señalado en el decreto exento N° 418, de 4 de agosto de 2017, del Ministerio de Energía, que Fija Listado de Instalaciones de Transmisión Zonal de Ejecución Obligatoria, necesarias para el abastecimiento de la demanda, en adelante e indistintamente "Decreto N° 418", y
+f) Lo señalado en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+a) Que, con fecha 20 de julio de 2016, se publicó en el Diario Oficial la ley N° 20.936, que establece un nuevo Sistema de Transmisión Eléctrica y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional;
+b) Que, de acuerdo a lo dispuesto en el artículo decimotercero transitorio de la ley N° 20.936, el Ministerio de Energía, previa resolución exenta de la Comisión, fijará mediante decreto supremo expedido bajo la fórmula por orden del Presidente de la República, el listado de instalaciones de transmisión zonal de ejecución obligatoria;
+c) Que, en cumplimiento a lo señalado en los considerandos anteriores, el Ministerio de Energía dictó el decreto N° 418;
+d) Que, de acuerdo a lo dispuesto en el inciso octavo del ya citado artículo decimotercero transitorio de la ley N° 20.936, las obras nuevas y ampliaciones contenidas en el decreto señalado en el considerando precedente, serán licitadas por el Coordinador Independiente del Sistema Eléctrico Nacional;
+e) Que, en este contexto, mediante resolución exenta N° 269, de fecha 31 de mayo de 2017, se establecieron los términos y condiciones estrictamente necesarios para la realización de los procesos de licitación de las obras de ejecución obligatoria de expansión zonal, a que se refiere el artículo decimotercero transitorio de la ley N° 20.936, y
+f) Que, esta Comisión ha estimado pertinente introducir algunas modificaciones a la resolución citada en el considerando precedente, de manera de dotar a los procesos de licitación a que ella se refiere de mayor eficiencia y competencia en su ejecución.
+Resuelvo:
