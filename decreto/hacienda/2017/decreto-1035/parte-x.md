@@ -1,0 +1,1 @@
+Derógase el decreto supremo N° 554, del año 1968, que otorgó exención de impuesto de primera categoría al contribuyente "Clínica Alemana de Valdivia Institución de Beneficiencia" hoy "Clínica Alemana de Valdivia", RUT N° 81.949.300-6, debiendo tributar hacia el futuro, conforme a las reglas generales.
