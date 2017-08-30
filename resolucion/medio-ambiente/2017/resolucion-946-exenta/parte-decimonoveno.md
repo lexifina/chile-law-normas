@@ -1,0 +1,1 @@
+Artículo decimonoveno. Criterios de recambio de caldera en el sector público. Con relación a la medida establecida en el artículo 45, los órganos de la Administración del Estado deberán informar a la Superintendencia del Medio Ambiente sobre los criterios utilizados para el recambio de caldera, una vez que éste haya sido realizado.
