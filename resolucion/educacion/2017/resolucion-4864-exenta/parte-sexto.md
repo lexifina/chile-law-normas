@@ -1,0 +1,1 @@
+Artículo sexto: Comunícase la suspensión de la asignación de tramo de desarrollo profesional, mediante la página web www.politicanacionadocente.cl, al día siguiente hábil de la publicación en el Diario Oficial.
