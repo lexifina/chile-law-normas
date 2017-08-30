@@ -1,0 +1,1 @@
+Primero: Aprueba Instrucción de Carácter General denominada "Procedimiento para el control de las boletas de garantía bancaria recibidas en oficina de partes ET-PRO-03", cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma.
