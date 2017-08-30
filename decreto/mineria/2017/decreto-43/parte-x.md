@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1º de julio de 2017, la renuncia voluntaria presentada por el señor Paulo César Cañas Campillay, RUT Nº 13.463.540-1, al cargo de Secretario Regional Ministerial de Minería de la Región Metropolitana, de la Planta Directiva, grado 5° de la EUS, en el que fue designado mediante decreto supremo (A) Nº 5 de 8 de febrero de 2017, del Ministerio de Minería.
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
