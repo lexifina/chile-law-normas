@@ -1,1 +1,0 @@
-Por decreto exento Nº 2.537 de fecha 26 de diciembre de 2007 del Ministerio de Educación, se reemplaza a contar del año 2008, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Magnos, que fueran aprobadas por decreto supremo de Educación Nº 2055 del 24 de octubre de 2007.
