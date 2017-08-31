@@ -1,0 +1,11 @@
+FIJA TABLA DE VALORES PARA EL AÑO 2018, QUE DETERMINA MONTO MÁXIMO DE LAS BONIFICACIONES PARA LAS ACTIVIDADES A QUE SE REFIERE EL ARTÍCULO 22º DE LA LEY Nº 20.283, SOBRE RECUPERACIÓN DEL BOSQUE NATIVO Y FOMENTO FORESTAL
+Núm. 24.- Santiago, 1 de agosto del 2017.
+Visto:
+Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República, el DFL Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; la Ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal; el Decreto Nº95, de 2009, del Ministerio de Agricultura, que aprueba el Reglamento del Fondo de Conservación, Recuperación y Manejo Sustentable del Bosque Nativo; y la Resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que la Ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal tiene como objetivos la protección, la recuperación y el mejoramiento de los bosques nativos, con el fin de asegurar la sustentabilidad forestal y la política ambiental.
+Que la ley antes mencionada dispone que existirá un fondo concursable destinado a la conservación, recuperación o manejo sustentable del bosque nativo.
+Que conforme a la legislación vigente la Corporación Nacional Forestal (CONAF) es el organismo encargado de administrar el fondo concursable antes mencionado.
+Que, conforme lo dispone la Ley Nº 20.283, para determinar los montos a bonificar para las actividades que favorezcan la regeneración, recuperación o protección de formaciones xerofíticas de alto valor ecológico, o de bosques nativos de preservación; las actividades silviculturales dirigidas a la obtención de productos no madereros; y las actividades silviculturales destinadas a manejar y recuperar bosques nativos para fines de producción maderera, deberá fijarse una tabla mediante decreto supremo expedido por intermedio del Ministerio de Agricultura, previo informe de la Corporación Nacional Forestal, el que además deberá llevar la firma del Ministerio de Hacienda.
+Que mediante Oficio Nº448, de 2017, el Director Ejecutivo de CONAF, en cumplimiento de lo establecido en la norma ya señalada, informó respecto de los valores a bonificar para las actividades descritas en el considerando precedente.
+Decreto:
