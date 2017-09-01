@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento N° 742 de 2013 , que modificó la Concesión de Servicio Público de Telefonía Móvil Celular, a la empresa Claro Chile S.A., RUT. N° 96.799.250-K, con domicilio Avenida Del Cóndor N° 820, comuna de Huechuraba, Región Metropolitana.
