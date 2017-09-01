@@ -1,0 +1,1 @@
+Por R.M. Ex. N° 151, de 16 de agosto de 2017, de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don José Villegas Almonacid en contra de la R. Ex. N° 5.135, de 2016 , del Servicio Nacional de Pesca y Acuicultura.
