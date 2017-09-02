@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Jaime Campos Quiroga, Ministro de Justicia y Derechos Humanos.- Carmen Castillo Taucher, Ministra de Salud.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Mahmud Aleuy Peña y Lillo, Subsecretario del Interior.
