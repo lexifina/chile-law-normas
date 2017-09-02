@@ -1,0 +1,1 @@
+Artículo tercero: Custódiese el disco versátil digital que contiene la nómina de los profesionales de la educación de que trata el artículo primero de la presente resolución exenta, número de serie DVD-R 130109-S2, por el Jefe del Centro.
