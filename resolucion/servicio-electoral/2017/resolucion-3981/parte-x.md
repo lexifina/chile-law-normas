@@ -1,0 +1,2 @@
+1. Déjase sin efecto en el Numeral 2 de la resolución "O" N° 3.965, de fecha 31 de agosto 2017 , en el Distrito N° 4, el rechazo de la candidatura de don Nicolás Noman Garrido.
+2. Acéptase la declaración de la candidatura por el Pacto Chile Vamos, Partido Unión Demócrata Independiente, de don Nicolás Noman Garrido por el Distrito 4°, Región de Atacama, por cumplir los requisitos legales y constitucionales.
