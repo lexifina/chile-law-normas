@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al señor Intendente Regional de la XI Región, transcríbase a las unidades municipales y archívese.- Cristian Alvarado Oyarzo, Alcalde.- Alonso Ponce Jara, Secretario Municipal.
