@@ -1,0 +1,8 @@
+1. Modifíquese la resolución (E) Nº 6.643 (V. y U.), de 2017 , en el siguiente sentido:
+1.1 Reemplázase en su Visto 3, el año "2016", por "2017".
+1.2 Reemplázanse los Considerandos 1 y 2 por el siguiente:
+"Que cerrado el primer proceso de postulación en el mes de abril de 2017 del Llamado Nacional en Condiciones Especiales del Programa de Protección del Patrimonio Familiar, efectuado por la resolución exenta Nº 1.012 (V. y U.), de 2017, y sus modificaciones, se procedió a seleccionar a los beneficiarios de acuerdo a lo señalado en dicha resolución y en el DS Nº 255 (V. y U.), de 2006, y a los recursos disponibles del Programa de Protección Familiar".
+1.3 Reemplázase en el resuelvo 2, la locución "tercera" por "primera".
+1.4 Reemplázase el primer párrafo del Resuelvo 3 por lo siguiente:
+"2. Comprométense los recursos disponibles para la primera selección del mes de abril de 2017, del Llamado Nacional en Condiciones Especiales de 2017 del Programa de Protección del Patrimonio Familiar en sus Títulos I, II y III, especialmente para proyectos que consideren ampliaciones para adultos mayores, mejoramiento de viviendas de personas con discapacidad, eficiencia energética, acondicionamiento térmico, cambios de techumbres con asbesto cemento, entre otros, los que se destinarán al financiamiento de los subsidios y al pago de los servicios de Asistencia Técnica, según la distribución por título y por región, señalada en el siguiente cuadro:".
+2. Establécese que la resolución exenta Nº 6.643 (V. y U.), de 2017, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
