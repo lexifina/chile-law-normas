@@ -1,0 +1,1 @@
+Artículo transitorio.- Los establecimientos o centros que otorgan prestaciones de hemodiálisis y peritoneodiálisis que se encuentren autorizados a la fecha de publicación del presente decreto en el Diario Oficial, tendrán el plazo de 2 años, a contar de esa misma fecha, para dar cumplimiento a las exigencias que en él se contienen.
