@@ -1,8 +1,8 @@
-Artículo 1º. A los ascensores verticales, inclinados o funiculares, montacargas y escaleras o rampas mecánicas, instalados en edificios privados o públicos, que hubiesen sido recepcionados con anterioridad a la fecha de entrada en vigencia del presente decreto, sólo les serán aplicables las disposiciones contenidas en los numerales 3 y 4 del artículo 5.9.5. de la Ordenanza General de Urbanismo y Construcciones, referidas a la mantención y certificación de dichas instalaciones, debiendo ajustarse para estos efectos a las especificaciones técnicas de sus fabricantes y a las especificaciones contenidas en el respectivo permiso de edificación, cuando las hubiere. Con todo, para esas certificaciones se deberá dar cumplimiento a lo que señalen para dicho efecto las respectivas normas técnicas vigentes.
+Artículo 1º. A los ascensores verticales, inclinados o funiculares, montacargas y escaleras o rampas mecánicas, instalados en edificios privados o públicos, que hubiesen sido recepcionados con anterioridad a la fecha de entrada en vigencia del presente decreto, sólo les serán aplicables las disposiciones contenidas en los numerales 3 y 4 del artículo 5.9.5. de la Ordenanza General de Urbanismo y Construcciones, referidas a la mantención y certificación de dichas instalaciones, debiendo ajustarse para estos efectos a las especificaciones técnicas de sus fabricantes y a las especificaciones contenidas en el respectivo permiso de edificación, cuando las hubiere. Con todo, para esas certificaciones se deberá dar cumplimiento a lo que señalen para dicho efecto las respectivas normas técnicas oficiales vigentes.
 La certificación deberá efectuarse en el mes que corresponda al último dígito del número municipal asignado al acceso principal del edificio donde se encuentran instalados los ascensores y otras instalaciones similares, conforme al siguiente cuadro:
 ÚLTIMO DÍGITO DEL NÚMERO MES
 MUNICIPAL ASIGNADO AL PREDIO
-0 Marzo
+0 Enero -Febrero - Marzo
 1 Abril
 2 Mayo
 3 Junio
