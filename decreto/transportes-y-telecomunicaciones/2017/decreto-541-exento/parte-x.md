@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Pumanque, VI Región, señal distintiva XQC-526, individualizada en la letra f) de los Vistos, otorgada a Sociedad Comunicaciones Rapel Limitada, RUT Nº 78.760.700-4, transferida a su actual titular sociedad Nibaldo Fuenzalida Briones y Compañía Limitada, RUT Nº 76.518.130-5.
