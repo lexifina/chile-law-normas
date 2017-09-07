@@ -1,0 +1,6 @@
+# Resolución 10761 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS, Y LOS RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE LOS SUBSIDIOS CORRESPONDIENTES AL LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES AÑO 2017, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, PARA FAMILIAS DE LAS REGIONES DE O'HIGGINS, MAULE, BIOBÍO Y ARAUCANÍA, EFECTUADO POR RESOLUCIÓN N° 3.820 EX. (V. Y U.), DE 2017
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1107676&idVersion=2017-09-07>
+- Date: 2017-09-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de septiembre de 2017 (2017-09-07); publicada en el Diario Oficial el 7 de septiembre de 2017, promulgada el 1 de septiembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
