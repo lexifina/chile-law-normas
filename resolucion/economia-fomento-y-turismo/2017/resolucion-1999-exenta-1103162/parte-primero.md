@@ -6,3 +6,6 @@ Primero: Desígnase en calidad de sujetos pasivos de la ley Nº 20.730, a los si
 5. Subdirector(a) de Acuicultura.
 6. Subdirector(a) de Pesquerías.
 7. Subdirector(a) de Comercio Exterior.
+8. Subdirector(a) Administrativo
+9. Subdirector(a) Jurídico(a)
+10. Secretario(a) Ejecutivo del Fondo de Fomento para la Pesca Artesanal
