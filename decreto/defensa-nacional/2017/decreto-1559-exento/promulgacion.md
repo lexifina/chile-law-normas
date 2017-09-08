@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- Por orden de la Presidenta de la República, José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Paulina Vodanovic Rojas, Subsecretaria para las Fuerzas Armadas.
