@@ -1,0 +1,1 @@
+Artículo primero: Téngase presente, para todos los efectos legales, que la Sociedad de Gestión de Derechos de Obras Audiovisuales y Teatrales de Chile (Gesatch), posteriormente conocida como "Sociedad de Autores Nacionales de Teatro, Cine y Audiovisuales-ATN", actualmente se denomina "Sociedad de Directores Audiovisuales, Guionistas y Dramaturgos" manteniéndose la sigla ATN.
