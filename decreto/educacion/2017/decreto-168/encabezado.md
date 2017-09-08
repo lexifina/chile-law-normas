@@ -1,0 +1,9 @@
+MODIFICA DECRETO SUPREMO N° 499, DE 1981, DEL MINISTERIO DE EDUCACIÓN PÚBLICA, EN LA FORMA QUE INDICA
+Núm. 168.- Santiago, 1 de agosto de 2017.
+Considerando:
+Que, por decreto supremo N° 499, de 12 de febrero de 1981, del Ministerio de Educación Pública, se declararon como Monumentos Históricos ocho inmuebles ubicados en la ciudad de La Serena y como Zona Típica, el área correspondiente a la ciudad tradicional de la Serena, ambos ubicados en la comuna de La Serena, provincia de El Elqui, Región de Coquimbo;
+Que, el Consejo de Monumentos Nacionales informó en su sesión de 11 de noviembre de 2015, la graficación de los límites del polígono de protección de la Zona Típica Área de la Ciudad Tradicional de La Serena, en atención a que su declaratoria anterior no la consideraba;
+Que, los requerimientos de la planificación territorial y el manejo correcto de información sobre las áreas protegidas por la Ley de Monumentos Nacionales, hacen necesaria la dictación del presente acto administrativo, y
+Visto:
+Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; la ley N° 17.288 de Monumentos Nacionales; el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República; el decreto supremo N° 499, de 12/02/1981, del Ministerio de Educación Pública; el oficio Ord. N° 2.913, de 28/06/2017, del Vicepresidente Ejecutivo del Consejo de Monumentos Nacionales; las Actas de la Sesión Ordinaria de 8 de julio de 2015 (punto 82) y de 11 de noviembre de 2015 (punto 51), ambas del Consejo de Monumentos Nacionales, y la resolución N° 1.600, de 2008, de la Contraloría General de la República;
+Decreto:
