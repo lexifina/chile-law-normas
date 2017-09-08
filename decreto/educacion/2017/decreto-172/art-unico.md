@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, a la "Iglesia de San Nicolás de Tolentino", ubicada en la Hijuela N° 23, de la localidad de La Poza, comuna de Hualaihué, provincia de Palena, Región de Los Lagos.
+El área protegida tiene una superficie aproximada de 3.250 mts.2, como se grafica en el polígono con las letras A - B - C - D - A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
