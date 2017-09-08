@@ -1,0 +1,2 @@
+1° Desígnase a don Raúl Ciudad de la Cruz, RUT N° 6.231.670-5, como representante titular en el Comité Técnico Público-Privado de Exportación de Servicios y a don Manuel José Prieto Troncoso, RUT N° 9.489.450-6, como suplente en el mismo Comité, y a doña Magdalena María Muller Dell'Oro, RUT N° 18.021.871-8, como suplente en el referido Comité.
+2° Por razones de buen servicio, las personas designadas asumieron sus labores el 26 de octubre de 2016, sin esperar la total tramitación de la presente resolución.
