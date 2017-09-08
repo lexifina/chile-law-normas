@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de Canadá sobre Asistencia Mutua Administrativa en Materias Aduaneras, hecho en Puerto Natales, República de Chile, el 13 de abril de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
