@@ -1,0 +1,2 @@
+1.- Iníciese el proceso de Evaluación Ambiental Estratégica asociado a las modificaciones al Plan Regulador Comunal de Temuco, en base a lo establecido en el decreto Nº 32, del 17 de agosto de 2015, del Ministerio del Medio Ambiente que aprueba el Reglamento para la Evaluación Ambiental Estratégica.
+2.- Publíquese en el Diario Oficial, en el sitio electrónico institucional y en un diario o periódico de circulación masiva el presente decreto alcaldicio, según lo establecido en el artículo 16 del reglamento vigente para la Evaluación Ambiental Estratégica.
