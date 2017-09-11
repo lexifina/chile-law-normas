@@ -1,0 +1,1 @@
+Artículo segundo: El Secretario Regional Ministerial, Región de la Araucanía, suscribirá las resoluciones que dicte y la suscripción de los convenios y contratos bajo la fórmula "Por orden de la Subsecretaria de Educación".
