@@ -1,0 +1,7 @@
+Desígnese en comisión de servicios al extranjero, del 12 al 18 de junio de 2017, a doña Jeannette Jara Román, Subsecretaria de Previsión Social, Planta, Directiva, Grado C EUS, cédula de identidad Nº 12.654.261-5, para participar en la 106º Conferencia Internacional del Trabajo (CIT), organizada por la Organización Internacional del Trabajo (OIT), a desarrollarse en el Palacio de las Naciones y en la sede de la OIT, entre los días 5 y 16 de junio de 2017, en Ginebra, Suiza.
+Se declara que doña Jeannette Jara Román, tendrá derecho a percibir las remuneraciones propias de su cargo durante el desempeño de esta Comisión; pasajes aéreos, gastos de traslado, tasas de embarque, y a un viático correspondiente a USD 70 diarios, incrementados en un 689,00%, equivalente a USD 552,30 diarios, por los días 13, 14, 15 y 16 de junio de 2017, y a un 40% de un viático normal, equivalente a USD 220,92 por el día 17 de junio de 2017, resultando un total de USD 2.430,12.
+Por razones de buen desempeño, doña Jeannette Jara Román, deberá dar cumplimiento a la presente comisión de servicios, sin esperar la total tramitación de este decreto.
+Impútese el gasto que demanda el presente decreto a los siguientes Ítem del Presupuesto Corriente para el año 2017, de la Subsecretaría de Previsión Social:
+21-01-004-007.- Viáticos, comisiones de servicios al extranjero, personal de planta.
+22-08-007.- Pasajes y fletes.
+22-10-999.- Seguros - Otros.
