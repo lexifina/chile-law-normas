@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que la persona individualizada en el artículo segundo, desempeñará sus funciones por el tiempo que falte hasta completar el periodo de dos años por el cual fue designado su antecesor a contar de la tramitación de la presente resolución y hasta el 25 de noviembre del año 2017, y no percibirá remuneración alguna en el ejercicio de sus funciones.
