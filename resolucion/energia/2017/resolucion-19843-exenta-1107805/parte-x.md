@@ -1,0 +1,6 @@
+1º.- Concede a empresa Eléctrica Chaica SpA prórroga de plazo de la concesión eléctrica provisional para efectuar los estudios del proyecto denominado "Central Hidroeléctrica de Pasada Chaica".
+2º.- La presente prórroga de plazo de la concesión provisional se otorga en conformidad con la Ley General de Servicios Eléctricos, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+3º.- La prórroga de la concesión provisional se concede por el plazo de 2 años, el que se contará desde el vencimiento del plazo establecido en la solicitud de concesión otorgada por resolución Nº 43, de fecha 29.04.2015 , de esta Superintendencia, publicada en el Diario Oficial con fecha 26.06.2015.
+Por su parte, se hace presente que se mantienen los estudios que se autorizaron mediante la citada resolución Nº 43, los cuales se continuarán ejecutando durante el periodo de prórroga que se concede por este acto.
+4º.- La prórroga de la concesión provisional que por este acto se otorga no exime del cumplimiento de las demás obligaciones legales, como lo es acatamiento de la legislación ambiental.
+5º.- La presente resolución deberá ser reducida a escritura pública por el interesado, dentro de treinta días contados desde su publicación en el Diario Oficial.
