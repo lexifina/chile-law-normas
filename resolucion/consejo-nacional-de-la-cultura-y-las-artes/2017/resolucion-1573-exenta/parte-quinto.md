@@ -1,0 +1,1 @@
+Artículo quinto: Cúmplase por las personas individualizadas en los artículos primero y segundo con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio conforme la normativa vigente.
