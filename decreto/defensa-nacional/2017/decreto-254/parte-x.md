@@ -1,0 +1,3 @@
+1.- Créase, a contar de la total tramitación del presente decreto supremo, la Jefatura Administrativa y Logística de la División Logística, con guarnición en Santiago, dependiente de la División Logística.
+2.- La Jefatura Administrativa y Logística, tendrá por misión planificar, ejecutar y controlar en forma centralizada, las actividades administrativas, logísticas y de seguridad militar correspondientes a las unidades acantonadas en el edificio corporativo de la División Logística y División Mantenimiento.
+3.- Lo establecido en el presente decreto supremo, no afectará las plantas autorizadas del Ejército y no originará mayores gastos.
