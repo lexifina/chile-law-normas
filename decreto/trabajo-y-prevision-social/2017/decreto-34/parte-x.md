@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 1 de junio de 2017, la renuncia voluntaria presentada por doña Dissa Castellani Martínez, cédula de identidad Nº 12.635.070-8, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Atacama, grado 5º de la E.U.S, Planta del estamento directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Dissa Castellani Martínez no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
