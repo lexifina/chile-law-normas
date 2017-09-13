@@ -1,0 +1,1 @@
+Artículo primero: Declárase duelo oficial durante los días 7 y 8 de septiembre de 2017, en la comuna de Los Lagos, con motivo del fallecimiento del ex Alcalde y Concejal, don Gustavo Fernández Obreque.
