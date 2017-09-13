@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 29 de mayo del año 2017, a doña Karen Lorena Pérez Varas, RUT 14.098.235-0, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región de Tarapacá, en grado 4 planta de la EUS, del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de Iquique.
