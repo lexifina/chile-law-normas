@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JAIME HIP HIDALGO AL CARGO DE SEREMI DEL TRABAJO Y PREVISIÓN SOCIAL DE LA REGIÓN DE TARAPACÁ
+Núm. 75.- Santiago, 13 de diciembre de 2016.
+Visto:
+Lo dispuesto en el artículo 32 N° 10 de la Constitución Política de la República de Chile; en los artículos 146 y siguientes del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, aprobatoria del Estatuto Administrativo; decreto supremo N° 593 de fecha 11 de mayo de 2015 del Ministerio del Interior y Seguridad Pública que nombra a Ministra del Trabajo y Previsión Social; decreto supremo N° 14, de fecha 11 de marzo de 2014, del Ministerio del Trabajo y Previsión Social, que nombra al Subsecretario del Trabajo; el decreto supremo N° 32, de 2014, del Ministerio del Trabajo y Previsión Social , que nombra a Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Tarapacá; y la renuncia voluntaria presentada por don Jaime Hip Hidalgo.
+Decreto:

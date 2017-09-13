@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 7 de diciembre de 2016, la renuncia voluntaria presentada por don Jaime Hip Hidalgo, cédula de identidad N° 10.315.631-9, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Tarapacá, grado 4° de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Jaime Hip Hidalgo no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
