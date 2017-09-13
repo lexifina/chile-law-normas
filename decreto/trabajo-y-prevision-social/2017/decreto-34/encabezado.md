@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA DISSA CASTELLANI MARTÍNEZ AL CARGO DE SEREMI DEL TRABAJO Y PREVISIÓN SOCIAL DE LA REGIÓN DE ATACAMA
+Núm. 34.- Santiago, 1 de junio de 2017.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en los artículos 146 y siguientes del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, aprobatoria del Estatuto Administrativo; decreto supremo Nº 1.727, de fecha 18 de noviembre de 2016, del Ministerio del Interior y de Seguridad Pública, que nombra a Ministra del Trabajo y Previsión Social; decreto supremo Nº 14, de fecha 11 de marzo de 2014, del Ministerio del Trabajo y Previsión Social, que nombra al Subsecretario del Trabajo; el decreto supremo Nº 49, de 2014, del Ministerio del Trabajo y Previsión Social , que nombra a Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Atacama, y la renuncia voluntaria presentada por doña Dissa Castellani Martínez.
+Decreto:
