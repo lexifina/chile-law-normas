@@ -1,0 +1,6 @@
+1. Modifíquense los montos indicados en las columnas "A.T.", "Total A.T. UF" y "Total UF", contenidas en la tabla inserta en el resuelvo N° 2, de la resolución exenta N° 553, de fecha 18.07.2017 , de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de junio de 2017, según lo siguiente:
+.
+2. Modifíquese el monto indicado en las columnas "Junio" y "Total Saldo Recursos 2017 (UF)" contenidas en la tabla inserta en el resuelvo N° 3, de la resolución exenta N° 553, de fecha 18.07.2017, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, que aprobó la nómina de postulantes seleccionados en el mes de junio de 2017, según lo siguiente:
+.
+3. Impútese la diferencia de recursos de 4 UF correspondientes a la Asistencia Técnica del mes de junio de 2017, producida con esta modificación, a los recursos autorizados en la Región de Magallanes y Antártica Chilena para el Programa de Protección del Patrimonio Familiar año 2017.
+4. Establécese que en todo lo no modificado, se mantiene vigente lo dispuesto en la resolución exenta N° 553, de fecha 18.07.2017, de la Seremi de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena.
