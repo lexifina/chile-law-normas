@@ -24,9 +24,8 @@ AR-3 Riesgo de Derrumbes y Asentamiento del Suelo
 Corresponde al ex pozo de extracción de áridos Santa Adela, y las normas que se le aplican, y los usos de suelo permitidos son las definidas por el Art.
 8.2.1.2. del Plan Regulador Metropolitano de Santiago.
 Para esta zona se define un buffer de restricción de 20 metros, medidos desde el borde superior del talud de la excavación hacia el exterior del pozo, en el cual no podrá ejecutarse construcciones permanentes, y la que deberá contemplar arborización con el fin de mejorar las condiciones de estabilidad del terreno que bordea el pozo. Esta restricción podrá ser levantada una vez rellenado el pozo y toda vez que se compruebe la estabilidad del terreno circundante mediante estudios técnicos especiales.
-AR-4 De Terminales y Plantas de Combustible de Maipú
-Se regirán según lo dispuesto por el Art. 8.2.2.2. del PRMS. Se grafican en los planos PRCM-1B, PRCM-1C y PRCM-3 los predios correspondientes, y además las áreas de restricción de estanques definidas a la fecha por la Superintendencia de Electricidad y Combustibles, en las cuales. Las áreas de restricción de los nuevos estanques serán las indicadas por el organismo competente.
-Para el área y predios que queda en radio de influencia de 800 metros por BLEVE graficado en plano MPRCM-3, el uso permitido es Equipamiento clase salud sólo cementerios y áreas verdes complementarias y las indicadas como permitidas en Plan Regulador Metropolitano de Santiago según artículo 8.2.2.2 según proyecto aprobado por el Ministerio de Salud.
+Áreas de Restricción AR-4 De Terminales y plantas Combustible de Maipú" el siguiente inciso:
+Para el área y predios que queda en radio de influencia de 800 metros por BLEVE graficado en plano MPRCM-3, el uso permitido es el indicado como permitido en Plan Regulador Metropolitano de Santiago según artículo 8.2.2.2 según proyecto aprobado por el Ministerio de Salud.
 AR-5 De Resguardo de Infraestructura de Transporte y Comunicaciones
 AR-5A Fajas de Resguardo de Vías Ferroviarias. Según Art. 8.4.1.1. del Plan Regulador Metropolitano de Santiago y lo indicado en los artículos 34°, 35°, 36°, 42° y 43° de la Ley General de Ferrocarriles.
 AR-5B De Aeropuertos, Aeródromos y Radioayudas, y Área de Peligro Aviario.
