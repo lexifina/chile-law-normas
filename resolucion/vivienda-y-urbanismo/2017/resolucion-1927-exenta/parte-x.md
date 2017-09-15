@@ -1,0 +1,3 @@
+1. Suprímase el Resuelvo 5° de la citada resolución exenta N° 1.677 (V. y U.), de fecha 31 de julio de 2017 ;
+2. Incorpórese un Resuelvo 5°, en el siguiente tenor: "Se deja expresa constancia que las nóminas de beneficiarios seleccionados, se entenderán formar parte integrante de la presente resolución, y que el Serviu mediante un aviso en al menos un periódico de circulación regional, pondrá en conocimiento de los postulantes el lugar y la fecha en que serán publicadas las nóminas de los proyectos y beneficiarios seleccionados";
+3. Déjese constancia que en lo no modificado de la resolución exenta N° 2.601 (V. y U.), del 13.12.2016, se mantendrá vigente en todas sus partes.
