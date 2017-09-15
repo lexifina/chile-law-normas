@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento N° 1.053, de 2012 , que modificó la Concesión de Servicio Público de Telefonía Móvil Digital 1900, a la empresa Claro Chile S.A., RUT Nº 96.799.250-K, con domicilio Avenida del Cóndor N° 820, comuna de Huechuraba, Región Metropolitana.
