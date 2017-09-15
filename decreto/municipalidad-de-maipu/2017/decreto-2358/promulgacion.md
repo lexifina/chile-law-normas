@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Asesoría Jurídica, Administración Municipal, Secretaría Comunal de Planificación, Obras Municipales, Secretaría Municipal y hecho, archívese.- Cathy Barriga Guerra, Alcaldesa.- José Gustavo Ojeda Espinoza, Secretario Municipal.
