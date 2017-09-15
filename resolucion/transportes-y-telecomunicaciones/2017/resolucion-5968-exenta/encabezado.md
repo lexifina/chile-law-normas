@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS DE CARGA DE DOS O MÁS EJES EN TRAMO DE VÍA QUE INDICA
+Núm. 5.968 exenta.- Santiago, 30 de agosto de 2017.
+Visto:
+La ley N° 18.059; los artículos Nos 107, 112 y 113 del DFL N° 1, de 2007 de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones Nos 39, de 1992, y 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; el Ord. N° 23, de 22 de agosto de 2017, del Jefe de División de Participación - Territorio, de la Coordinación de Concesiones de Obras Públicas del Ministerio de Obras Públicas, y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante Ord. N° 23, de Jefe de División de Participación y Territorio de Coordinación de Concesiones de Obras Públicas citado en el Visto, como parte de las medidas de gestión vial destinadas a evitar congestión vehicular durante el fin de semana de Fiestas Patrias de 2017, se expone a esta Secretaría Regional Ministerial, necesidad de restringir la circulación de vehículos de carga de dos o más ejes en tramos que indica de la Ruta 5 Sur y acceso sur a Santiago.
+2.- Que, como es de público conocimiento, en años anteriores, se ha constatado una gran congestión vehicular en la Ruta 5, debido a la gran cantidad de vehículos que egresan de la ciudad de Santiago hacia la Sexta Región, lo que hace del todo necesario adoptar medidas que tiendan a reducir esta situación.
+3.- Que, la circulación de vehículos de carga en horarios de mayor flujo de salida, dadas sus características dimensionales y de operación, genera una interacción con el resto de los vehículos, que aumenta los riesgos de accidentes y disminuye la velocidad promedio de circulación, lo que provoca o agrava la situación de congestión.
+4.- Que, en consecuencia, existe una causa justificada en los términos del artículo N° 113, del DFL N° 1, de 2007, citado en los Vistos, para disponer la prohibición de circulación de vehículos en las vías afectadas.
+Resuelvo:
