@@ -1,6 +1,6 @@
-Artículo único. "Modifíquese el actual Plan Regulador Comunal de Maipú aprobado mediante decreto alcaldicio Nº 6.383 de fecha 05.11.04 , publicado en el Diario Oficial el 13 de noviembre 2004 y sus modificaciones posteriores, en el sentido de corregir nombre de capítulo V vialidad; actualizar parte de los cuadros del artículo 51º, incorporar guarismo en columna de distancia entre líneas oficiales de vialidad Expresa; incorporar información, sobre líneas oficiales y columna de observación de vialidad de categoría Troncal, incorporar a la vialidad Colectora vías de categorías de Troncal y Servicios materializadas; en virtud de lo establecido en artículo 2.3.1 OGUC incorporar a la vialidad de categoría local calles materializadas por loteos con perfiles de 10 y 9 metros; eliminar tramo en vías Colectora y Local; actualizar mediante el reemplazo de guarismos los artículos 48º, 49º, 50º, 51º y 52º; incorporar a capítulo III "Definiciones y Normas Generales" de la ordenanza, nuevos artículos sobre canales, publicidad, antejardín, normas y usos en pisos subterráneos de predios y bienes nacionales de uso público; incorporar nuevos artículos al capítulo IV "Zonificación, Usos de Suelo y Normas Específicas" referidos a ochavos, profundidad y altura máxima de edificación continua; reemplazar cuadro de condiciones de subdivisión y edificación y "Nota" del artículo 41º; reemplazar de la zona de uso especial ZE-9 guarismo "44" por "37"; reemplazar toda la fila del cuadro Zonas de Uso Especial Zona ZE-8; incorporar a las zonas de uso especial ZE-4 y ZE-3 la clase seguridad; incorporar al cuadro de zonas de uso especial del artículo 41º columna de Condiciones Especiales zonas ZE-5 y ZE-6 párrafo que permite plantas de agua potable; incorporar nuevo inciso en capitulo de Áreas de Riesgos, Restricción y Protección AR-4; reemplazar último inciso de artículo 37°; reemplazar fila de uso infraestructura del punto 4.2 clase sanitaria de las zonas habitacional ZH-1, ZH-2 y ZH-3; reemplazar fila de Uso Equipamiento del punto 2.6 clase Educación de la zona habitacional ZC-I; reemplazar artículo 39º por el que se propone; reemplazar del artículo 44º fila Nº 65; cambiar parte de artículos y cuadros de zonas industriales ZI-3; incorporar segundo artículo transitorio para viviendas existentes de zonas ZE-6 y ZI-3, incorporar tercer artículo transitorio que complementa los cuadros de condiciones de edificación y subdivisión dispuestos en artículo 34º; incorporar cuarto artículo transitorio que indica antejardín para un predio ZE-6; incorporar quinto artículo transitorio para viviendas existentes en zonas AR-4; modificar zonificaciones de los planos PRCM-1A, PRCM-1B y PRCM-1C, corregir nombre de vialidad aprobada según acuerdo de concejo, precisar tramo de vía de servicio entre lo materializado por proyecto de loteo y lo establecido en la ordenanza todos graficados en los planos PRCM-2A, PRCM-2B y PRCM-2C, modificar plano de áreas de riesgos, restricción o protección según polígono sector Parque Intercomunal La Aguada, según lo establecido en el texto de la Memoria Explicativa, el presente texto aprobatorio y lo graficado en los planos MPRCM2-1, MPRCM2-2 y MPRCM2-3 que por el presente decreto se aprueban, en la forma que a continuación se señala:"
+Artículo único. "Modifíquese el actual Plan Regulador Comunal de Maipú aprobado mediante decreto alcaldicio Nº 6.383 de fecha 05.11.04, publicado en el Diario Oficial el 13 de noviembre 2004 y sus modificaciones posteriores, en el sentido de corregir nombre de capítulo V vialidad; actualizar parte de los cuadros del artículo 51º, incorporar guarismo en columna de distancia entre líneas oficiales de vialidad Expresa; incorporar información, sobre líneas oficiales y columna de observación de vialidad de categoría Troncal, incorporar a la vialidad Colectora vías de categorías de Troncal y Servicios materializadas; en virtud de lo establecido en artículo 2.3.1 OGUC incorporar a la vialidad de categoría local calles materializadas por loteos con perfiles de 10 y 9 metros; eliminar tramo en vías Colectora y Local; actualizar mediante el reemplazo de guarismos los artículos 48º, 49º, 50º, 51º y 52º; incorporar a capítulo III "Definiciones y Normas Generales" de la ordenanza, nuevos artículos sobre canales, publicidad, antejardín, normas y usos en pisos subterráneos de predios y bienes nacionales de uso público; incorporar nuevos artículos al capítulo IV "Zonificación, Usos de Suelo y Normas Específicas" referidos a ochavos, profundidad y altura máxima de edificación continua; reemplazar cuadro de condiciones de subdivisión y edificación y "Nota" del artículo 41º; reemplazar de la zona de uso especial ZE-9 guarismo "44" por "37"; reemplazar toda la fila del cuadro Zonas de Uso Especial Zona ZE-8; incorporar a las zonas de uso especial ZE-4 y ZE-3 la clase seguridad; incorporar al cuadro de zonas de uso especial del artículo 41º columna de Condiciones Especiales zonas ZE-5 y ZE-6 párrafo que permite plantas de agua potable; incorporar nuevo inciso en capitulo de Áreas de Riesgos, Restricción y Protección AR-4; reemplazar último inciso de artículo 37°; reemplazar fila de uso infraestructura del punto 4.2 clase sanitaria de las zonas habitacional ZH-1, ZH-2 y ZH-3; reemplazar fila de Uso Equipamiento del punto 2.6 clase Educación de la zona habitacional ZC-I; reemplazar artículo 39º por el que se propone; reemplazar del artículo 44º fila Nº 65; cambiar parte de artículos y cuadros de zonas industriales ZI-3; incorporar segundo artículo transitorio para viviendas existentes de zonas ZE-6 y ZI-3, incorporar tercer artículo transitorio que complementa los cuadros de condiciones de edificación y subdivisión dispuestos en artículo 34º; incorporar cuarto artículo transitorio que indica antejardín para un predio ZE-6; incorporar quinto artículo transitorio para viviendas existentes en zonas AR-4; modificar zonificaciones de los planos PRCM-1A, PRCM-1B y PRCM-1C, corregir nombre de vialidad aprobada según acuerdo de concejo, precisar tramo de vía de servicio entre lo materializado por proyecto de loteo y lo establecido en la ordenanza todos graficados en los planos PRCM-2A, PRCM-2B y PRCM-2C, modificar plano de áreas de riesgos, restricción o protección según polígono sector Parque Intercomunal La Aguada, según lo establecido en el texto de la Memoria Explicativa, el presente texto aprobatorio y lo graficado en los planos MPRCM2-1, MPRCM2-2 y MPRCM2-3 que por el presente decreto se aprueban, en la forma que a continuación se señala:"
 1. Modifícase la Ordenanza del Plan Regulador Comunal de Maipú de la siguiente forma:
-1.1. Modifíquense del actual Capítulo V "Vialidad", Artículo 51º , las columnas de observación, distancia entre líneas oficiales, códigos y tramos como a continuación se indica:
+1.1. Modifíquense del actual Capítulo V "Vialidad", Artículo 51º, las columnas de observación, distancia entre líneas oficiales, códigos y tramos como a continuación se indica:
 1.1.1. Agréguese en Capítulo V "Vialidad" Artículo
 51º, columna distancia entre L.O. (líneas
 oficiales) S (sur) de la Vía E4S el guarismo
@@ -74,7 +74,7 @@ actual Capítulo V "Vialidad", Artículo 51º,
 cuadro de vialidad Local las vías y
 condiciones que están en el cuadro siguiente:
 1.2. Modifíquese el actual Capítulo III "Definiciones y Normas Generales", incorporando, reemplazando o eliminando como se indica a continuación:
-1.2.1. Incorpórense al actual artículo Nº 7 , punto Nº
+1.2.1. Incorpórense al actual artículo Nº 7, punto Nº
 1 definiciones, después de Ciclobanda los
 siguientes párrafos:
 La Propaganda y Publicidad, en tanto no esté
@@ -122,36 +122,24 @@ el antejardín de la vía de mayor jerarquía.
 1.3. Modifíquese el actual Capítulo IV "Zonificación, usos de suelo y normas específicas", incorporando, reemplazando o eliminando como se indica a continuación:
 1.3.1 Incorpórese a Capítulo IV, después de artículo
 46º de la actual ordenanza, lo siguiente:
-1.3.1.1 Reemplácese actual artículo 47 que pasa a ser
-51º, e incorpórese a capítulo de zonificación
-y normas específicas:
-ARTÍCULO 47º
+1.3.1.1 Reemplácese actual artículo 47 que pasa a ser 51º, e incorpórese a capítulo de zonificación y normas específicas:
+Artículo 47º
 Sobre sistema de agrupamiento continuo:
-En aquellas zonas o subzonas habitacionales en
-que no se especifique la altura máxima de
-edificación continua y se permita como sistema
-de agrupamiento "continuo", ésta será para uso
-habitacional la que se indica o establece para
-cada zona como altura de edificación máxima,
-medida en la misma forma que establece el Nº
-3, del inciso 2º, del artículo 2.6.2. de la
-Ordenanza General de la Ley General de
-Urbanismo y Construcciones para los
-adosamientos, y 15 metros para los otros usos.
-Para las zonas ZC1, ZC4 la altura máxima será
-de 15 metros para todos los usos.
+En aquellas zonas o subzonas habitacionales
+en que no se especifique la altura máxima
+de edificación continua y se permita como
+sistema de agrupamiento "continuo", ésta será
+para uso habitacional la que se indica o
+establece para cada zona como altura de
+edificación máxima, medida en la misma
+forma que se establece el Nº 3, del inciso
+2º, del artículo 2.6.2 de la Ordenanza General
+de la Ley General de Urbanismo y Construcciones
+para los adosamientos, y 15 metros para los
+otros usos.
 Sobre la edificación continua se permitirá
 construcción aislada, en los casos que no se
-indique lo contrario.
-Sin perjuicio del cumplimiento de otras
-disposiciones de esta ordenanza, la
-edificación continua para uso habitacional
-(residencial) no podrá tener una profundidad
-mayor de 12 metros de longitud como tampoco
-podrá abarcar la totalidad de la longitud del
-deslinde común; para otros usos la profundidad
-y adosamiento máximos es la indicada en la
-Ordenanza de Urbanismo y Construcciones.
+indique lo contrario".
 1.3.1.2 Reemplácese actual artículo 48º que pasa a
 ser 52º, e incorpórese a capítulo de
 zonificación y normas específicas:
@@ -232,35 +220,29 @@ condiciones de edificación y subdivisión de
 las Zonas ZI Zonas Industriales ZI-1, ZI-2 y
 ZI-4 por el siguiente:
 1.3.2.3 Reemplácese cuadro de condiciones de
-edificación y subdivisión artículo 41 º "Zonas
+edificación y subdivisión artículo 41º "Zonas
 de Uso Especial" por el siguiente:
 1.3.2.4 Reemplácese del artículo 41º inciso adjunto
-como "Nota" a la tabla de condiciones de
-edificación y subdivisión de las zonas de uso
-especial, por los siguientes incisos:
-"Nota: En los predios correspondientes a ZE-5
-y/o ZE-6 que se emplacen frente a Av. Américo
-Vespucio, Santa Elena entre el límite comunal
-norte y Costanera FFCC San Antonio o en Av.
-Pajaritos al norte del Zanjón de la Aguada, se
-podrá aplicar el coeficiente de
-constructibilidad y la altura de edificación
-correspondientes a la ZH-8.
-En los predios correspondientes a zonas ZE-2
-que se emplacen entre las intersecciones de
-las Avenidas Primera Transversal, Esquina
-Blanca y 5 de Abril, podrán aplicar todos los
-usos, coeficiente de constructibilidad,
-ocupación de suelo y altura de edificación
-correspondiente a la zona ZC-3".
+como "nota" a la tabla de condiciones de
+edificación y subdivisión de las zonas de
+uso especial, por los siguientes incisos:
+"Nota: En los predios correspondientes a
+ZE-5 y/o ZE-6, que se emplacen frente a
+Av. Américo Vespucio, Santa Elena entre
+el límite comunal norte y costanera FFCC
+San Antonio o en Av. Pajaritos al norte
+del Zanjón de la Aguada, se podrá aplicar
+el coeficiente de constructibilidad y la
+altura de edificación correspondientes
+a la ZH-8."
 Para aquellos proyectos destinados a clase
 seguridad que se emplacen en la zona ZE-3
 emplazados en la intersección de las Avenidas
-Parque El Rosal con Isabel Riquelme (Costanera
-Norte Zanjón de la Aguada) la
-constructibilidad será de 0,7; la ocupación de
-suelo y pisos superiores será 0,5.
-1.3.2.5 Reemplácese del artículo 37º , después de la
+Parque El Rosal con Isabel Riquelme
+(Costanera Norte Zanjón de la Aguada) la
+constructibilidad será de 0,7; la ocupación
+de suelo y pisos superiores será de 0,5.
+1.3.2.5 Reemplácese del artículo 37º, después de la
 coma (,) la última frase del inciso por la
 siguiente:
 "una vez descontadas las de circulaciones
@@ -339,24 +321,22 @@ básica, casetas de seguridad; prohibiéndose
 expresamente cárceles, centros de detención y
 rehabilitación conductual)".
 1.4. Modifíquese el actual Capítulo V "ÁREAS DE RIESGOS, RESTRICCIÓN Y PROTECCIÓN", incorporando, reemplazando o eliminando como se indica a continuación:
-1.4.1. Incorpórese al actual artículo 47º que pasa a
-ser 51º, "Áreas de Restricción AR-4 De
-Terminales y plantas de Combustible de Maipú"
+1.4.1. Incorpórese al actual artículo 47º que pasa
+a ser 51º, "Áreas de Restricción AR-4 De
+Terminales y plantas Combustible de Maipú"
 el siguiente inciso:
-Para el área y predios que queda en radio de
-influencia de 800 metros por BLEVE graficado
-en plano MPRCM-3, el uso permitido es
-Equipamiento clase salud sólo cementerios y
-áreas verdes complementarias y las indicadas
-como permitidas en Plan Regulador
+Para el área y predios que queda en radio
+de influencia de 800 metros por BLEVE
+graficado en plano MPRCM-3, el uso permitido
+es el indicado como permitido en Plan Regulador
 Metropolitano de Santiago según artículo
 8.2.2.2 según proyecto aprobado por el
 Ministerio de Salud.
 1.5. Modifíquese el actual Capítulo V "Vialidad", incorporando, reemplazando o eliminando como se indica a continuación:
 1.5.1 Reemplácese título de Capítulo V de Vialidad,
 por el siguiente:
-Capítulo VI "Vialidad ".
-1.5.2. Reemplácese la frase " Artículo 51º " por
+Capítulo VI "Vialidad".
+1.5.2. Reemplácese la frase "Artículo 51º" por
 "Artículo 55º".
 1.5.3. Reemplácese la frase "Artículo 52º" por
 "Artículo 56º".
@@ -397,14 +377,14 @@ los cuales modifican parte del plano de
 PRCM-3.
 1.10. Artículos Transitorios:
 1.10.1.- Incorpórese a la ordenanza local lo
-siguiente: " Segundo Artículo Transitorio ,
+siguiente: "Segundo Artículo Transitorio,
 permítase en las viviendas existentes de
 las zonas ZE-6 y ZI-3 un aumento de
 constructibilidad y altura hasta un 20% de
 lo aprobado por proyecto de loteo".
 1.10.2.- Incorpórese a la ordenanza local actual
 tercer artículo transitorio, que indica lo
-siguiente: Tercer artículo transitorio :
+siguiente: Tercer artículo transitorio:
 Cuando en los cuadros de condiciones de
 edificación y subdivisión dispuestos en el
 artículo 34º, se indica "no", esto es de
@@ -412,7 +392,7 @@ carácter prohibitivo, es decir significa
 que no se permite.
 1.10.3.- Incorpórese a la ordenanza local actual
 cuarto artículo transitorio, que indica lo
-siguiente: Cuarto artículo transitorio :
+siguiente: Cuarto artículo transitorio:
 Para el sector ZE-6, ubicado en las
 intersecciones de las Vías Avenida
 Pajaritos y El Descanso, se aplicará
@@ -420,7 +400,7 @@ antejardín de 12 metros por vía El Descanso
 (S89M).
 1.10.4.- Incorpórese a la ordenanza local actual
 quinto artículo transitorio, que indica lo
-siguiente: Quinto Artículo Transitorio :
+siguiente: Quinto Artículo Transitorio:
 Para las viviendas existentes inscritas en
 el Área de Riesgo AR-4 (BLEVE), se
 permitirá la ampliación de su superficie
