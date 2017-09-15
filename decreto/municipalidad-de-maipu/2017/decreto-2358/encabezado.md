@@ -1,0 +1,13 @@
+MODIFICA DECRETO ALCALDICIO N° 6.971, DE 2012
+Maipú, 16 de agosto de 2017.- Con esta fecha se decreta lo que sigue:
+Núm. 2.358.
+Vistos:
+El decreto alcaldicio Nº 6.971 de 6 de noviembre de 2012; el dictamen Nº 23.458 de 27 de junio de 2017; el certificado de defunción de fecha 11 de agosto de 2017, donde consta fallecimiento de la Sra. Lola Frenkel Schuhfeld; la ley 19.880 sobre Bases de los Procedimientos Administrativos; y, en virtud de las facultades conferidas mediante el artículo número 63° del DFL 1 de 2006, del Ministerio de Interior, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, y
+Considerando:
+1.- Que, la Contraloría General de la República mediante dictámen Nº 23.458, de fecha 27 de junio de 2017, ha ordenado a la Ilustre Municipalidad de Maipú "(...) dejar sin efecto el acto en análisis (decreto alcaldicio Nº 6.971, de 2012), en los aspectos objetados", es decir en lo relativo a los usos de suelo autorizados para el área de riesgo conocida como BLEVE y las variaciones introducidas a la zona ZC4, en que se aumenta la altura máxima y una parte de la zona ZE-2, en que se aumenta la densidad y el coeficiente de constructibilidad.
+2.- Que, dicho dictamen surge a raíz de una serie de reconsideraciones presentadas por este municipio, las cuales fueron resueltas por los dictámenes Nº 99.760, de 2014, 61.369, de 2015 y 50.839 y 92.335, de 2016.
+3.- Que, a fin de poder dar cumplimiento a lo indicado por el órgano contralor, es necesario invalidar las normas señaladas por Contraloría General de la República en los dictámenes señalados anteriormente.
+4.- Que el artículo 53 de la ley Nº 19.880 sobre Bases de Procedimiento Administrativo, señala que la autoridad podrá invalidar los actos contrarios a derecho.
+5.- Que dicha invalidación requiere que se cite previamente al interesado, en este caso la Sra. Lola Frenkel Schuhfeld, interesada que interpuso reclamo ante la Contraloría General de la República, el cual dio origen al dictamen Nº 35.229, de 2014. Sin embargo, es menester señalar que la interesada, se encuentra fallecida, tal como consta en certificado de defunción otorgado por el Registro Civil e Identificación, por tanto, se hace imposible cumplir con el requisito establecido por la ley.
+6.- Que, los pronunciamientos de la Contraloría General de la República son obligatorios y vinculantes para los servicios sometidos a su fiscalización de modo que su inobservancia significa la infracción de los deberes funcionarios de los servidores involucrados, comprometiendo su responsabilidad administrativa.
+Decreto:
