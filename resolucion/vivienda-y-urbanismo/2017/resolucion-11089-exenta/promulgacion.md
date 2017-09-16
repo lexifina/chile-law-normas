@@ -1,0 +1,1 @@
+Anótese, publíquese y archívese.- Jocelyn Figueroa Yousef, Jefa División Técnica de Estudio y Fomento Habitacional. Lo que transcribo para su conocimiento.- Pablo Zambrano Jorquera, Ministro de Fe, Ministerio de Vivienda y Urbanismo.
