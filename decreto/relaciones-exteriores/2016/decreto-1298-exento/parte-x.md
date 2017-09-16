@@ -1,0 +1,3 @@
+1° Modifícase el decreto exento N° 124, de 2013, del Ministerio de Relaciones Exteriores , en el sentido que el uso del vehículo institucional identificado en el considerando a) de este decreto, deberá entenderse asignado, a contar del 8 de agosto de 2016, al Director Ejecutivo Transitorio y Provisional de AGCI, don Juan Pablo Lira Bianchi o a quien lo subrogue.
+2° En todo lo no modificado por el presente decreto, permanecerán vigentes las disposiciones contenidas en el decreto N° 124, de 2013, del Ministerio de Relaciones Exteriores de Chile.
+3° Una copia del presente decreto deberá mantenerse en el vehículo, a fin de ser presentada a las autoridades, en el evento que así se requiera.
