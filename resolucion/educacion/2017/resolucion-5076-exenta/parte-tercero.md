@@ -1,0 +1,1 @@
+Artículo tercero: Custódiese el disco compacto que contiene la nómina de los Jefes de Administración de Educación Municipal y Directores de Educación Municipal de que trata el artículo primero de la presente resolución exenta, número de serie LH3110 JH31 7044 D1, por el Jefe del Centro.
