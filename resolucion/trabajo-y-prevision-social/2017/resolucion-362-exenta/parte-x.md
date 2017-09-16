@@ -1,0 +1,1 @@
+Por resolución exenta N° 362, de 31 de julio de 2017, del Director Nacional del Instituto de Previsión Social, se autoriza la apertura y delega facultad para operar la cuenta corriente bancaria bipersonal, subsidiaria de la Cuenta Única Fiscal, número 919-0-900082-9, en funcionarios de dicho Centro de Atención Previsional Integral IPS Punta Arenas.
