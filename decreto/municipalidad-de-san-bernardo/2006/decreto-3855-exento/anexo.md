@@ -2,8 +2,8 @@ ORDENANZA LOCAL
 PLAN REGULADOR DE SAN BERNARDO
 TITULO I
 DISPOSICIONES GENERALES
-Artículo 1.- El Plan Regulador de San Bernardo y localidad de Lo Herrera, en adelante el Plan, está conformado por la presente Ordenanza, los planos PRC-SB-01 y PRC-SB-02, escala 1:10.000, y la Memoria Explicativa, que le complementan y que para los efectos de su aplicación constituyen un solo cuerpo legal.
-Artículo 2.- Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, de Edificación, de Urbanización y Vialidad, todas las cuales regirán dentro del área territorial del Plan graficada en los Planos PRC-SB-01 y PRC-SB-02.
+Artículo 1.- El Plan Regulador de San Bernardo y localidad de Lo Herrera, en adelante el Plan, está conformado por la presente Ordenanza, los planos PRC-SB-01 y PRC-SB-02, escala 1:10.000, PRC-SB-03/2017, escala 1:2.000, y la Memoria Explicativa, que le complementan y que para los efectos de su aplicación constituyen un solo cuerpo legal.
+Artículo 2.- Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, de Edificación, de Urbanización y Vialidad, todas las cuales regirán dentro del área territorial del Plan graficada en los Planos PRC-SB-01, PRC-SB-02 y PRC-SB-03/2017.
 Artículo 3.- El área territorial de aplicación del Plan corresponde al área urbana comprendida y delimitada por tres poligonales cerradas cuya descripción se encuentra en el Artículo 7 de esta Ordenanza y que constituye el límite urbano de la ciudad de San Bernardo, la localidad de Lo Herrera y la industria Coats Cadena, respectivamente.
 Artículo 4.- Todas las materias relativas al desarrollo urbano y aquellas que no se encontraren normadas en esta Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, en adelante Ley General; por la Ordenanza General de Urbanismo y Construcciones, en adelante OGUC; por el Plan Regulador Metropolitano de Santiago, en adelante PRMS, y demás disposiciones legales y reglamentarias vigentes sobre la materia.
 Artículo 5.- Corresponde a la Dirección de Obras Municipales de la comuna de San Bernardo la responsabilidad en la aplicación y observancia de las normas de la presente Ordenanza, sin perjuicio de las facultades legales de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región Metropolitana.
@@ -1393,6 +1393,28 @@ Artículo 36 de la presente
 Ordenanza.
 b.8 Densidad Bruta Máxima: 450
 Hab./Ha.
+SUBZONA ZU5-2 EL MARISCAL
+CONDICIONES DE USO DE SUELO
+a.1 Usos Permitidos:
+Residencial, equipamiento, áreas verdes, espacio público.
+a.2 Usos Prohibidos:
+En el uso Residencial, hotel, motel, apart - hotel, residencial, pensión, hospedería, casa de acogida, albergues y hostales o similares.
+En el uso equipamiento de clase comercio las discotecas, pub y ferias libres.
+Actividades Productivas.
+Se prohíben todos los usos de suelo que no están expresamente permitidos.
+CONDICIONES DE SUBDIVISIÓN Y EDIFICACIÓN
+b.1 Superficie de Subdivisión Predial Mínima: 80 m2
+b.2 Coeficiente de Constructibilidad: 2,0
+b.3 Coeficiente de Ocupación de Suelo: 0,6
+b.4 Sistema de Agrupamiento:
+Residencial: Aislado y pareado
+Equipamiento: Aislado
+b.5 Altura Máxima de Edificación: 17,5 m (5 pisos)
+b.6 Rasantes y distanciamientos según OGUC.
+b.7 Antejardín: 3 m
+b.8 Estacionamiento: Según artículo 36 de la presente
+Ordenanza
+b.9 Densidad bruta máxima: 350 hab./ha.
 Artículo 62.-
 ZU 6 ESTACION SAN BERNARDO
 CONDICIONES DE USO DEL SUELO
@@ -1497,6 +1519,27 @@ b.13 Norma especial:
 Los sitios ubicados dentro del proyecto de Maestranza, se regirán por las condiciones de edificación fijadas en el seccional Maestranza aprobado por el Gobierno Regional Metropolitano según la Resolución Nº 37/97, publicada en el Diario Oficial de fecha 05 de enero de 1998, hasta completar la materialización del proyecto.
 En la zona de Equipamiento ZE del seccional Maestranza, se permitirá el uso vivienda desde el primer piso.
 No se permitirá la construcción de planos inclinados resultantes por las rasantes en los edificios, es decir, las rasantes se resuelven con planos de 90 grados respecto al suelo natural.
+SUBZONA ZU7-1 PADRE HURTADO
+CONDICIONES DE USO DE SUELO
+a.1 Usos Permitidos:
+Residencial, equipamiento, áreas verdes, espacio público.
+a.2 Usos Prohibidos:
+En el uso Residencial, hotel, motel, apart - hotel, residencial, pensión, hospedería, casa de acogida, albergues y hostales o similares.
+En el uso equipamiento de clase comercio las discotecas, pub y ferias libres. Actividades Productivas.
+Se prohíben todos los usos de suelo que no están expresamente permitidos.
+CONDICIONES DE SUBDIVISIÓN Y EDIFICACIÓN
+b.1 Superficie de Subdivisión Predial Mínima: 500 m2
+b.2 Coeficiente de Constructibilidad: 3,0
+b.3 Coeficiente de Ocupación de Suelo: 0,8
+b.4 Sistema de agrupamiento:
+Residencial: Aislado
+Equipamiento: Aislado y continuo
+b.5 Altura Máxima de Edificación: 49 m (14 pisos)
+Altura Máxima de Edificación Continua: 10,5 m (3 pisos)
+b.6 Rasantes y distanciamientos según OGUC.
+b.7 Antejardín: 3 m
+b.8 Estacionamiento: Según artículo 36 de la presente Ordenanza
+b.9 Densidad bruta máxima: 700 hab./ha.
 Artículo 64.-
 ZU 8 LA SELVA
 CONDICIONES DE USO DEL SUELO
@@ -2197,16 +2240,21 @@ ZE7 ZONA DE DERRUMBE Y ASENTAMIENTO DE SUELOS
 Corresponde a todos los sectores identificados como áreas susceptibles de derrumbes, hundimientos de terreno natural y que en general presentan una gran inestabilidad por causa de excavaciones, producto de faenas mineras y/o empréstito que se encuentren en operación o extintas.
 Estas zonas se regirán por las normas establecidas en el Artículo 8.2.1.2. del PRMS.
 TITULO V
+CIRCULACIONES, PLAZAS Y PARQUES
+PLAZAS Y PARQUES
+Artículo 82 bis.- Terrenos consultados para ser destinados a Plazas y Parques, de acuerdo a lo graficado en Plano PRC-SB-03/2017, y singularizados en la siguie nte tabla:
+.
 VIALIDAD
 Artículo 83.- Las avenidas, calles, pasajes y, en general, todas las vías públicas del Plan Regulador son las actualmente existentes, manteniendo sus anchos entre Líneas Oficiales, salvo aquellos casos en que expresamente se dispongan ensanches o aperturas de nuevas vías.
 Artículo 84.- Los perfiles geométricos viales, así como el ancho de sus calzadas, el diseño de sus empalmes, cruces a distinto nivel, etc., serán definidos en los respectivos proyectos de loteos, en seccionales o en estudios o proyectos de vialidad, según corresponda, con la aprobación de la autoridad competente. Se tendrá en consideración, cuando proceda, las disposiciones del Artículo 7.1.1.3. del PRMS.
 Artículo 85.- Los árboles valiosos existentes en los bandejones, así calificados por la Dirección de Aseo y Ornato del Municipio, deberán ser respetados por las modificaciones que se aplican a la vialidad. La Dirección de Obras Municipales podrá exigir las modificaciones pertinentes en un proyecto a fin de cumplir este objetivo.
-Artículo 86.- La vialidad estructurante del área urbana está constituida por las vías que se grafican en el Plano PRC-SB-02 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en la siguiente tabla, con excepción de las vías locales como tales:
+Artículo 86.- La vialidad estructurante del área urbana está constituida por las vías que se grafican en el Plano PRC-SB-02 y PRC-SB-03/2017 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en la siguiente tabla:
 CUADRO DE VIALIDAD ESTRUCTURANTE.
 Simbología: Tipo de Vías EX: Vía Expresa
 TR: Vía Troncal
 COL: Vía Colectora
 SR: Vía de Servicio.
+LO: Vía Local.
 VIALIDAD INTERCOMUNAL
 VER DIARIO OFICIAL DE 13.06.2006, PÁGINAS 25, 26, y 27.
 NOTA: Las Avenidas Parque que no forman parte del PRMS y que son incorporadas en la presente Ordenanza, en particular en el cuadro anterior, tendrán un tratamiento paisajístico en los bandejones existentes, ya sean éstos centrales o laterales, según corresponda. En el caso de las aperturas, las Avenidas Parque tendrán un tratamiento paisajístico en el diseño de la vía que deberá ser desarrollado a través del proyecto vial específico, una vez contemplada su materialización.
