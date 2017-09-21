@@ -1,0 +1,2 @@
+1. Instrúyase, al Departamento de Tecnologías de la Información corregir y actualizar en el sistema informático DTPlus el estado de las comisiones que se indican en Anexo, que forma parte integrante de la presente resolución, al estado consistente en: revisada/visada, en un plazo no superior a 10 días hábiles, contado desde la recepción de la presente resolución.
+2. Infórmese, al Departamento de Inspección, por parte del Departamento de Tecnologías de la Información, una vez que se haya finalizado ejecutar lo instruido en el punto anterior.
