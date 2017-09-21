@@ -1,0 +1,4 @@
+Artículo único: Institúyase, a nivel nacional, el 5 de octubre como el "Día de la Dirección de Vialidad y sus Trabajadores".
+Ese día, el Director Nacional de Vialidad y los Directores Regionales de Vialidad, podrán realizar actos dedicados a relevar políticas, programas y/o acciones sectoriales, de importancia Nacional y Regional, que sirvan para resaltar el quehacer de la Institución.
+Las manifestaciones de celebración y/o camaradería, podrán realizarse el 5 de octubre o en una fecha distinta, próxima a ella, anterior o posterior.
+Los gastos que irroguen los actos y las activades de conmemoración, se financiarán a través de los gastos de representación de la Dirección de Vialidad del Ministerio de Obras Públicas, en la medida que concurran los requisitos establecidos en el clasificador presupuestario para los efectos.
