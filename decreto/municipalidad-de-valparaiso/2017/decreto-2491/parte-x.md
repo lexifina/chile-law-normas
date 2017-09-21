@@ -1,0 +1,3 @@
+I. Se acogen los reclamos de ilegalidad interpuestos por don Miguel Ángel Hernández Dinamarca, RUT N° 15.070.593-2, y otros, solo en cuanto se ordena:
+I.1.- Déjese sin efecto la resolución DOM N° 301, de fecha 30 de marzo de 2015, publicada en el Diario Oficial de fecha 7 de julio de 2017, dictada por don Matías Valdés Bowen, Director de Obras Municipales de Valparaíso, la cual otorgó permiso de edificación al proyecto que se ubica en calle Estadio N° 101 de esta comuna, cuyo rol de avalúo es: 6129-2, de propiedad de Inmobiliaria del Puerto SpA.
+I.2.- Notifíquese, mediante su publicación en el Diario Oficial, el presente decreto alcaldicio. ello conforme lo dispuesto por el artículo 48 letras a) y b) de la ley N° 19.880.
