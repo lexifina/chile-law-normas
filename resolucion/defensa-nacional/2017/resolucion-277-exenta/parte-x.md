@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. Ord. exenta N° 12.600/277 Vrs., de fecha 14 de julio de 2017, autoriza la suscripción del convenio de intercambio de información electrónica, entre la Dirección General del Territorio Marítimo y de Marina Mercante y la empresa Ultramar agencia marítima.
+El texto íntegro de estas resoluciones y circular se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
