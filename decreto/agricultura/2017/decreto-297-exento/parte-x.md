@@ -1,0 +1,3 @@
+1.- Modifícase el artículo 2º del decreto exento Nº 510, de 2016, del Ministerio de Agricultura , en el sentido de incorporar en el apartado referido a la Región de los Lagos, a continuación del Puerto Punta de Caullahuapi S.A., el siguiente nuevo punto: "Muelle en Isla Quihua (Puerto San José de Calbuco).".
+2.- En lo no modificado por el presente acto administrativo, se mantiene vigente el decreto exento Nº 510, de 2016, del Ministerio de Agricultura.
+3.- Derógase el decreto exento Nº 64, de 2017, del Ministerio de Agricultura , que habilita temporalmente el puerto que indica, para la importación de mercancías de competencia del Servicio Agrícola y Ganadero.
