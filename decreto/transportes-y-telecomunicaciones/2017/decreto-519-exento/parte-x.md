@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, otorgada a la empresa Netland Chile S.A., RUT Nº 99.518.830-9, con domicilio en Teatinos Nº 251, oficina 304, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Modificar las ubicaciones de tres (3) Puntos de Acceso, según se indica a continuación:
+Las características no señaladas en la presente modificación se mantendrán inalterables de acuerdo al decreto supremo Nº 171, de 2015, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+2. Los plazos serán conforme a lo señalado en decreto supremo Nº 171, de 2015, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+3. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La resolución exenta Nº 300, de 2017, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
