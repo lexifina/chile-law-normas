@@ -1,0 +1,1 @@
+Tercero: Derógase para todos los efectos la resolución exenta N° 662, de 19 de abril de 2016, de la Subsecretaría del Trabajo , que aprueba delegación de facultades respecto del Jefe División Administración y Finanzas de la Subsecretaría del Trabajo.
