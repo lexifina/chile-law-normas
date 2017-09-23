@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 14 de septiembre de 2017.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Gabriel de la Fuente Acuña, Ministro Secretario General de la Presidencia.- Jaime Campos Quiroga, Ministro de Justicia y Derechos Humanos.- Claudia Pascual Grau, Ministra de la Mujer y Equidad de Género.
+Transcribo para su conocimiento Ley Nº 21.030, 14-09-2017.- Saluda atentamente a Ud., Jaime Burrows Oyarzún, Subsecretario de Salud Pública.
