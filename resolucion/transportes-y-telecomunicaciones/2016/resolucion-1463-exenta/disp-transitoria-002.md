@@ -1,0 +1,1 @@
+DISPOSICIÓN SEGUNDA TRANSITORIA. La Subsecretaría de Telecomunicaciones establecerá oportunamente el procedimiento de inscripción de las empresas certificadoras referidas en el inciso primero del artículo 4º de la presente norma.
