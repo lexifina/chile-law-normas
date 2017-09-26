@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial, junto con la presente resolución, el texto del alcance formulado por la Contraloría General de la República, mediante oficio N° 22.766/21.06.2017, al tomar razón de la resolución afecta N° 56/13.04.2017, del Director Nacional de Aduanas , publicada en el Diario Oficial N° 41.806, del 12.07.2017.
