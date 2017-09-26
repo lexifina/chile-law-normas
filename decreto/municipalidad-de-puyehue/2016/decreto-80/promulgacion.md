@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en la página de Transparencia Activa Municipal y transcríbase a Unidades Municipales correspondientes.- José Luis Queipul Vidal, Alcalde.- Raúl Navarrete Castillo, Secretario Municipal.
