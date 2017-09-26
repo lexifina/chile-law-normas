@@ -1,0 +1,15 @@
+FIJA EL TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DEL REGLAMENTO DE ESTRUCTURA, FUNCIONES Y COORDINACIÓN DE LA MUNICIPALIDAD DE PUYEHUE
+Núm. 6.563 exento.- Entre Lagos, 24 de diciembre de 2015.
+Vistos:
+1. Lo dispuesto y las atribuciones que me confieren los Artículos 15º al 31 y letra j) del Artículo 63º de la ley 18.695, Orgánica Constitucional de Municipalidades.
+2. La necesidad de readecuar la estructura; asignar y complementar funciones; establecer la necesaria coordinación, reubicar unidades para un mejor aprovechamiento del personal, los recursos materiales, como asimismo, crear nuevas unidades en las cuales se deben radicar funciones muchas de las cuales actualmente el municipio las efectúa, y que sólo requiere de describirlas y reconocerlas en la actual estructura, para actuar en coordinación con la organización interna; establecer el respectivo organigrama de acuerdo a las jerarquías y nueva realidad institucional; regular y establecer un estricto orden cronológico y numérico de todas las normas dictadas por el Municipio, que permita su única e inequívoca individualización de Reglamentos y Ordenanzas Municipales; Señalar, establecer y precisar funciones en las unidades respectivas, servicios incorporados; implementar acciones para la transparencia activa de la función pública, como asimismo establecer algunas exigencias mínimas, para la prestación de los servicios municipales ceñidos a los principios rectores de la función pública tales como: legalidad, probidad, transparencia con estándares de calidad correspondientes.
+3. El Acuerdo N°198 adoptado de Sesión Ordinaria N°42 del Concejo Municipal, ambos de fecha 23 de diciembre de 2015, que aprueba el Texto Refundido, Coordinado, Sistematizado y Actualizado del Reglamento de Estructura, Funciones y Coordinación de la Municipalidad de Puyehue.
+4. Las demás facultades que me confiere la ley N°18.695, Orgánica Constitucional de Municipalidades.
+Considerando:
+a. La necesidad de otorgar el adecuado respaldo jurídico-administrativo a la estructura organizacional de la I. Municipalidad de Puyehue.
+b. La obligación de asignar funciones a las respectivas Unidades que conforman la Municipalidad de Puyehue, con el fin de procurar su efectiva y coordinada gestión, creando y reglamentando su funcionamiento tendiente a cumplir los objetivos que le fija la ley.
+c. La necesidad de implementar adecuadamente la prestación de los servicios estructurando manuales de funciones y formas mediante las cuales se puedan difundir y dar a conocer los servicios que el municipio ofrece a los usuarios.
+d. El imperativo de derogar cualquier otro texto que haya regido hasta esta fecha, refundir en un único texto todas las sistematizaciones del Reglamento atendiendo las actuales obligaciones que por ley le han sido asignadas al Municipio y que se establecen en el presente texto.
+Decreto:
+Apruébase el siguiente:
+"TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DEL REGLAMENTO DE ESTRUCTURA, FUNCIONES Y COORDINACIÓN DE LA MUNICIPALIDAD DE PUYEHUE"
