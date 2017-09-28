@@ -1,0 +1,1 @@
+Artículo segundo.- Para efectos de la primera asignación de las caletas a que hace referencia el artículo precedente, la o las organizaciones de pescadores artesanales deberán encontrarse constituidas con anterioridad al 31 de diciembre de 2014 y cumplir con los demás requisitos indicados en el artículo 3.
