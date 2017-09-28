@@ -1,0 +1,1 @@
+Artículo primero: Apruébese el siguiente reglamento que establece las fechas en que se entenderán cumplidos los requisitos de edad de ingreso al primer y segundo nivel de transición de la educación parvularia, a la educación básica y media tradicional por las que deberán regirse todos los establecimientos educacionales reconocidos oficialmente por el Ministerio de Educación:
