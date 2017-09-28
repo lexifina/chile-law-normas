@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 12 de septiembre de 2017.- MICHELLE BACHELET JERIA, Presidenta de la República.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Turismo.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Paulina Saball Astaburuaga, Ministra de Vivienda y Urbanismo.- Nivia Palma Manríquez, Ministra de Bienes Nacionales.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Pablo A. Berazaluce Maturana, Subsecretario de Pesca y Acuicultura.
