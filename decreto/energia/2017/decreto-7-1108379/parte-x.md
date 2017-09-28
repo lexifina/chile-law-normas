@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 2 de junio de 2017, a don Sergio Lyubo Germán Versalovic Quiroga, cédula nacional de identidad N° 13.423.651-5, ingeniero en recursos naturales renovables, como Secretario Regional Ministerial de Energía de la Región Metropolitana de Santiago, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Santiago.
+2.- Don Sergio Lyubo Germán Versalovic Quiroga, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
