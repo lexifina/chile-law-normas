@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Mientras no se implemente el Portal Normativo al que se refiere el presente reglamento, todas las comunicaciones y notificaciones se deberán efectuar a través de correo electrónico, debiendo la Comisión publicar en su sitio web toda la información referida a los Procedimientos Normativos en desarrollo".
