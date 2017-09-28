@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Doñihue, VI Región, señal distintiva XQK-219, individualizada en la letra f) de los Vistos, cuyo titular era la Ilustre Municipalidad de Doñihue, RUT N° 69.080.600-2.
