@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 31 de agosto de 2017, la renuncia presentada por don Alejandro Javier Micco Aguayo, RUT Nº 8.374.703-K, al cargo de Subsecretario de Hacienda, del Escalafón Autoridades de Gobierno, grado C de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda.
