@@ -1,0 +1,5 @@
+Artículo primero: Desígnese por un periodo de dos años, a las siguientes entidades gremiales y sus representantes que integrarán el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, en virtud de la letra e) del artículo cuarto de la ley N° 20.416 y el artículo 5° del decreto N° 76, de 2010, de este origen:
+a) Unión Nacional de Organizaciones Gremiales de Micro, Pequeña, Mediana Empresa y Empresarios Trabajadores por Cuenta Propia o Autónomos de Chile, Unapyme, representada por don Héctor Tejada, cédula nacional de identidad N° 3.299.495-4.
+b) Asociación de Emprendedores de Chile, Asech AG, representada por doña Alejandra Mustakis Sabal, cédula nacional de identidad N° 9.612.708-1.
+c) Consejo Nacional de la Micro, Pequeña y Mediana Empresa de Chile, Conapyme, representada por don Juan Araya Jofré, cédula nacional de identidad N° 5.108.294-K.
+d) Confederación Gremial Nacional Unida de la Mediana, Pequeña Microindustria, Servicios y Artesanado de Chile, Conupia, representada por don Roberto Rojas Puga, cédula nacional de identidad N° 7.140.147-2.
