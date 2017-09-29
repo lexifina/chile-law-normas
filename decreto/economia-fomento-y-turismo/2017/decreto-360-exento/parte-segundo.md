@@ -1,0 +1,4 @@
+Artículo segundo: Desígnese por un período de dos años, a las siguientes entidades gremiales y sus representantes que integrarán el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, en virtud de la letra e) del artículo cuarto de la ley N° 20.416 y del referido artículo 5° del decreto N° 76, de 2010:
+a) Asociación de Industriales de Antofagasta, representada por doña Carmen Luisa Gómez Muñoz, cédula nacional de identidad N° 7.099.163-2.
+b) Cámara Regional del Comercio de Valparaíso (CRCP), representada por don Pier Paolo Zaccarelli Fasce, cédula nacional de identidad N° 8.334.529-2.
+Al respecto, cumple indicar que las entidades gremiales anotadas en este artículo corresponden a las señaladas en la letra b) del artículo 5° del decreto N° 76, de 2010, es decir, de idénticas características a las del previo artículo, pero con domicilio en una región distinta a la Metropolitana
