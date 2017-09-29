@@ -1,0 +1,3 @@
+1. Deléguese: en el Gobernador Provincial de Cautín, la facultad para suscribir Convenio Mandato con la Dirección Regional de Arquitectura de la Región de la Araucanía, para el desarrollo y ejecución del proyecto "Conservación Complejo Fronterizo Mamuil Malal - Puesco. BIP 30483014-0". Aprobado por decreto Nº 695, de Ministerio de Hacienda.
+2. El gasto que irroguen los actos que se delegan en esta resolución se harán con cargo a la disponibilidad de fondos presupuestarios transferidos a la Gobernación Provincial de Cautín.
+3. De conformidad con lo establecido en el artículo 48 letra b) de la ley 19.880, y la jurisprudencia de la Contraloría General de la República, procédase la publicación de la presente resolución en Diario Oficial, una vez tramitada.
