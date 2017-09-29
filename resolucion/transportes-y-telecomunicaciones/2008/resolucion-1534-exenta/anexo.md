@@ -339,3 +339,11 @@ Dalcahue, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
+La recepción de llamadas
+atendidas por personal de
+1429 Fono Emergencia la Dirección de Seguridad
+Vicuña Pública de la Municipalidad
+de Vicuña, respecto
+de situaciones de emergencia
+que ocurran en dicha
+comuna.
