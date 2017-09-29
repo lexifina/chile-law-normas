@@ -25,6 +25,8 @@ Para los efectos del presente Programa, se entenderá por:
 3.14 Sistema de tratamiento por inmersión con lona cerrada: Tratamiento aplicado en la balsa-jaula, con la red pecera elevada y contenida dentro de una lona completamente cerrada por sus costados y cara inferior.
 3.15 Sistema de tratamiento por inmersión en compartimento estanco: Tratamiento de los peces dentro de un contenedor situado en una nave o artefacto naval.
 3.16 Uso extraetiqueta: Uso de un producto farmacológico de manera distinta a la indicada en el Registro de Productos Farmacéuticos de Uso exclusivamente Veterinario.
+3.17 Diagnóstico General por Jaula Anual (DGJA): Proceso anual en que todas las jaulas de cada centro de cultivo marino, incluidos los estuarios, que contenga peces de especies salmónidas son muestreadas a fin de contabilizar el número de Caligus presentes en tales peces.
+3.18 Diagnóstico General por Jaula de Ingreso (DGJI): Este proceso corresponde al mismo realizado en el DGJA, el que deberá ser ejecutado una vez cumplidos treinta (30) días del término de la siembra.
 Abreviaturas
 Servicio: Servicio Nacional de Pesca y Acuicultura.
 SIFA: Sistema de Información para la Fiscalización de Acuicultura.
@@ -75,6 +77,9 @@ Aquellos centros que a la fecha de publicación del presente programa, hubieren 
 6.2.6 Los centros de baja vigilancia deberán realizar el muestreo de cargas parasitarias con una frecuencia mensual durante la última semana del mes, dentro de un plazo que se extenderá entre el día jueves y hasta el día domingo de la última semana del mes.
 6.2.7 Los centros de acopio deberán realizar el muestreo de cargas parasitarias con una frecuencia semanal, según lo establecido en el instructivo de monitoreo de centros de acopio, publicado en la página web del Servicio.
 6.2.8 Los titulares de los centros de cultivo y de centros de acopio deberán reportar semanal y mensualmente, según corresponda, las cargas parasitarias monitoreadas. Dicha información deberá remitirse al Servicio el primer día hábil de la semana siguiente a la muestreada, en el formato disponible en el Sistema de Información para la Fiscalización de Acuicultura (SIFA) o el que la Institución determine.
+6.2.9 Todo centro de cultivo de la Región de Magallanes y Antártica Chilena deberá realizar un Diagnóstico General por Jaula Anual (DGJA) por centro de cultivo, a fin de conocer el estatus de la región, fijándose como fecha límite de entrega de la información el día 30 de septiembre de 2017. Posteriormente a esta fecha, los centros que finalicen sus siembras deberán realizar el Diagnóstico General por Jaula de Ingreso (DGJI).
+6.2.10 Todos los titulares de centros de cultivo de la Región de Magallanes y Antártica Chilena deberán enviar muestras de ejemplares de Caligus rogercresseyi al laboratorio de referencia de Caligus correspondiente al Centro Interdisciplinario de Investigación en Acuicultura, INCAR, para evaluar aspectos morfológicos y genéticos de los parásitos.
+6.2.11 Ante la detección de cargas parasitarias > 0 caligus, en cualquier estadio, los titulares de los referidos centros deberán enviar al Servicio la encuesta epidemiológica disponible en la página web.
 7. CONTROL DE LA CALIGIDOSIS
 7.1 Generalidades
 7.1.1 La estrategia de control del presente programa considera la aplicación de medidas oportunas y coordinadas ante la detección de centros de alta diseminación, considerando vigilancia intensiva, tratamientos coordinados, rotación de principios activos, control de la diseminación y cosecha anticipada de la biomasa infestada.
@@ -117,6 +122,7 @@ e) Esquema de rotación de principios activos.
 La aplicación de la referida medida, estará sujeta a un análisis de la evolución de la condición sanitaria del centro de cultivo.
 7.4.4 Aquellos centros de cultivo que durante un período máximo de 6 evaluaciones consecutivas, presenten 3 categorizaciones como centro de alta diseminación, quedarán sujetos a la medida de cosecha anticipada de un porcentaje de la biomasa infestada. La aplicación de la referida medida estará sujeta a un análisis de la evolución de la condición sanitaria del centro de cultivo.
 7.4.5 Los centros de cultivo podrán realizar limpieza in situ de redes aun habiéndose constatado la presencia de Caligus rogercresseyi, o encontrarse en alguna de las categorías establecidas por el presente Programa.
+7.4.6 Los centros de cultivo de la Región de Magallanes y Antártica Chilena serán categorizados semanalmente de acuerdo a las cargas parasitarias informadas, por un periodo de 6 meses desde la publicación de la presente resolución.
 7.5 Consideraciones en el uso de acopios
 7,5.1 Los centros de cultivo de alta vigilancia, que se encuentren en proceso de cosecha, estén categorizados como centros de alta diseminación y cuyo destino sea algún centro de acopio, deberán adoptar medidas de reducción de cargas parasitarias a fin de evitar la diseminación del parásito.
 7.5.2 Las medidas de reducción de cargas parasitarias deberán ser informadas a través del envío de un correo electrónico a tratamientocaligus@sernapesca.cl.
