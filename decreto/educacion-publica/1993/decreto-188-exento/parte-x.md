@@ -1,1 +1,0 @@
-Por Decreto Exento N° 188 de fecha 21 de Abril de 1993 del Ministerio de Educación, se aprobaron al Centro de Formación Técnica Los Leones de Santiago, las adecuaciones al Plan y Programas de Estudios de la Carrera de Turismo, las que se insertaron en la Resolución Exenta N° 92 de 1983. Dichas adecuaciones podrán aplicarse en su Sede de Santiago, a contar del año 1993.-
