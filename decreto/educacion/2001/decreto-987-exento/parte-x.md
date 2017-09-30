@@ -1,2 +1,0 @@
-Por decreto exento Nº 987, de fecha 29 de noviembre de 2001, del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudios de la carrera de Secretariado Ejecutivo Computacional del Centro de Formación Técnica Los Leones, que se encuentran anexas y forman parte del decreto. Modifícase, en consecuencia, el decreto exento del Ministerio de Educación Nº 133 del 29 de marzo de 1994, en el sentido de incorporar dichas adecuaciones.
-Las adecuaciones que se aprueban, podrán aplicarse a contar del año 2002.
