@@ -1,3 +1,0 @@
-Por resolución exenta No. 676 de fecha 06 de Abril de 1987, del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica Centro de Estudios Los Leones de Santiago, de la carrera y título técnico que se indica, para impartirse a contar del año 1987:
-Carrera: Asistente de Educador de Párvulos.
-Título: Asistente del Educador(a) de Párvulos. Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas que contempla el plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por la resolución exenta de Educación No. 92 de 1983, para el centro mencionado.
