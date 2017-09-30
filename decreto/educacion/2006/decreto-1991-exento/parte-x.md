@@ -1,2 +1,0 @@
-Por decreto exento Nº 1.991 de fecha 4 de diciembre de 2006 del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudio de la carrera Laboratorista Dental del Centro de Formación Técnica Los Leones, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, la resolución exenta de Educación Nº 3.076 del 20 de noviembre de 1984, en el sentido de incorporar dichas adecuaciones.
-Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2007.
