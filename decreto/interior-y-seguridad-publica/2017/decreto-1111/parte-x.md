@@ -1,0 +1,1 @@
+Declárase a las regiones de Coquimbo, Valparaíso, Metropolitana, del Libertador Bernardo O'Higgins, El Maule, Biobío, La Araucanía, Los Ríos, Los Lagos, en estado preventivo de emergencia los meses de septiembre, octubre, noviembre y diciembre de 2017.
