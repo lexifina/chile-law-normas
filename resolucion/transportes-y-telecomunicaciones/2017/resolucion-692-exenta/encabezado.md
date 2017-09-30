@@ -1,0 +1,11 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN VÍA QUE INDICA PERTENECIENTE A LAS COMUNAS DE LA ESTRELLA Y LITUECHE
+Núm. 692 exenta.- Rancagua, 8 de septiembre de 2017.
+Visto:
+Lo dispuesto en la ley Nº 18.059; artículos 96 , 113 y 161 del DFL Nº 1, de 2007 , que Fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.290 de Tránsito; en la resolución Nº 1.600 de 2008, que Fija Normas sobre Exención del Trámite de Toma de Razón de la Contraloría General de la República; en el decreto 78, de 2012, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; en la solicitud de la empresa Maserco S.A., de fecha ingreso a esta Secretaría Regional Ministerial 22 de junio de 2017; y la demás normativa aplicable;
+Considerando:
+1. Que, a través de la solicitud de fecha 22 de junio de 2017, la empresa Maserco S.A. solicita a esta Secretaría Regional Ministerial la prohibición de circulación de vehículos en la Ruta I-120, entre el Km 5,0 y el Km 13,0, con motivo de la ejecución de la obra "Mejoramiento Caminos Básicos Intermedios (CBI) Ruta I-120, Km 0,000 al Km 19,970, comunas de La Estrella y Litueche, Provincia de Cardenal Caro, Región de O'Higgins", desde el 11 de septiembre y hasta el 1 de diciembre de 2017.
+2. Que, junto con la solicitud, la empresa presentó Plan de Señalización y Seguridad Tránsito, el cual será exigido, con el objeto de mitigar los impactos que generará la ejecución de la obra; plan que se encuentra detallado en la presente resolución exenta y plano que la acompañan.
+3. Que, el DFL Nº 1, de 2007, citado en vistos señala en su artículo Nº 113, inciso primero, que:
+"El Ministerio de Transportes y Telecomunicaciones podrá prohibir, por causa justificada, la circulación de todo vehículo o de tipos específicos de éstos, por determinadas vías públicas. Esta facultad será ejercitada de oficio o a petición de las Municipalidades o de la Dirección de Vialidad, según corresponda".
+4. Que, en consecuencia, existe una causa justificada en los términos del artículo 113 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo.
+Resuelvo:
