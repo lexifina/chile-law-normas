@@ -1,0 +1,3 @@
+I.- Amplíase para efectos de la tercera fecha de selección de postulantes beneficiarios, el plazo para postular al presente llamado, en 30 días corridos adicionales contados desde el día 26 de septiembre de 2017, entendiéndose prorrogado el vencimiento de este nuevo plazo en caso que recayere en día sábado o inhábil, al día siguiente hábil.
+II.- Fíjese como nueva fecha de selección de beneficiarios al llamado extraordinario para postulación de subsidios habitacionales del Programa de Protección al Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, correspondiente a su Título II Mejoramiento de la Vivienda, el día 30 de octubre de 2017.
+III.- Publíquese el presente acto administrativo en el Diario Oficial.
