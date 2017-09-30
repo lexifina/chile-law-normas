@@ -1,1 +1,0 @@
-Por decreto exento Nº 550 de fecha 5 de marzo de 2007 del Ministerio de Educación, se reemplazan, a contar del año 2007, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Los Leones, que fueran aprobadas por resolución exenta de Educación Nº 92 de fecha 14 de enero de 1983.
