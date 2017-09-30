@@ -1,2 +1,0 @@
-Por decreto exento Nº 1.083, de fecha 12 de diciembre de 2001, del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudios de la carrera de Turismo del Centro de Formación Técnica Los Leones, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento de Educación Nº 188, del 21 de abril de 1993, en el sentido de incorporar dichas adecuaciones.
-Las adecuaciones que se aprueban mediante este decreto podrán aplicarse a contar del año 2002.
