@@ -43,6 +43,13 @@ con cualquiera de los siguientes
 productos fungicidas en forma
 alternativa: Carboxín + Thiram
 o Chlorothalonil.
+El envío proviene de un semillero
+que fue inspeccionado durante el
+período de crecimiento activo,
+y en el caso de encontrar síntomas
+fue analizado (indicar técnica de
+diagnóstico) y encontrado libre
+de Wheat streak mosaic virus (WSMV).
 Triticum spelta El lugar de producción fue
 inspeccionado durante
 (especificar el periodo) y las
