@@ -1,0 +1,3 @@
+1. Modifícase la resolución Nº 1.012, de 2004 , que establece requisitos fitosanitarios de ingreso para semillas de cereales, en específico agregando en el resuelvo número 1 el siguiente requisito de ingreso especificado en certificado fitosanitario para semillas de Triticum aestivum y Triticum durum:
+"El envío proviene de un semillero que fue inspeccionado durante el período de crecimiento activo, y en el caso de encontrar síntomas fue analizado (indicar técnica de diagnóstico) y encontrado libre de Wheat streak mosaic virus (WSMV).".
+2. La presente resolución entrará en vigencia para semillas de trigo cosechadas a contar del 1º de octubre de 2017.
