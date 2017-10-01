@@ -1,0 +1,1 @@
+5°.- El representante de las Asociaciones de Funcionarios en el Consejo Administrativo, conforme a lo dispuesto en el artículo 6° del presente Reglamento, mantendrá su representación luego de la fecha en que el presente Reglamento entre en vigencia, y se contabilizará su permanencia de dos años, considerando la fecha de su última designación.

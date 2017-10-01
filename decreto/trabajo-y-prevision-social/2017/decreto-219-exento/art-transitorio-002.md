@@ -1,0 +1,1 @@
+2°.- El presente Reglamento comenzará a regir desde el día primero del mes siguiente a la fecha de publicación en el Diario Oficial del decreto supremo del Ministerio del Trabajo y Previsión Social que lo apruebe.
