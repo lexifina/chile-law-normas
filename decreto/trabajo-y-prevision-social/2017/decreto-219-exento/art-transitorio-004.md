@@ -1,0 +1,1 @@
+4°.- Los representantes titulares y suplentes de los funcionarios en el Consejo Administrativo, mantendrán su representación luego de la fecha en que el presente Reglamento entre en vigencia, y se contabilizará su permanencia de dos años en el Consejo, considerando la fecha de su elección.
