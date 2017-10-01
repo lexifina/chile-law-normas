@@ -1,0 +1,1 @@
+3°.- Los beneficios otorgados bajo la vigencia del reglamento aprobado por el decreto supremo N° 2, de 1997, del Ministerio del Trabajo y Previsión Social, continuarán rigiendo en las condiciones en que fueron otorgados hasta su total extinción.
