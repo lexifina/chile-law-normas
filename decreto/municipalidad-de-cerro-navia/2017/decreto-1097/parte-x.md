@@ -1,0 +1,4 @@
+1.- Apruébese la liquidación del contrato celebrado con MTV Transporte Limitada, empresa encargada de ejecutar la obra "Recuperación Plaza Galo González", elaborada por la Dirección de Obras Municipales, aprobada por la Dirección de Asesoría Jurídica y Secpla, de acuerdo al siguiente detalle:
+2.- Notifíquese por el Secretario Municipal a la empresa MTV Transporte Limitada la presente resolución.
+3.- Notifíquese a la Dirección de Administración y Finanzas de realizar el cobro de multa, notificada a empresa MTV Transporte Limitada. Según Memo N° 219 del Secretario Municipal, de fecha 11 de julio de 2017.
+4.- Antes de cursar el estado de pago que corresponde pagar al contratista, éste debe cancelar las multas indicadas e incorporar una copia del comprobante de pago de multas a los antecedentes del Estado de Pago de la liquidación de contrato.-
