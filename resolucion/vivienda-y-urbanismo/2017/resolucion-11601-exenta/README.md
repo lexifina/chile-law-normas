@@ -1,0 +1,6 @@
+# Resolución 11601 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL SEGUNDO PROCESO DE POSTULACIÓN DEL LLAMADO EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DE LOS TÍTULOS I Y II, MEJORAMIENTO DEL ENTORNO Y MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, PARA ATENDER FAMILIAS QUE RESIDAN EN CITÉS Y VIVIENDAS ANTIGUAS DE LAS COMUNAS DE LAS REGIONES DE COQUIMBO, VALPARAÍSO Y REGIÓN METROPOLITANA, EFECTUADO POR RESOLUCIÓN N° 4.525 EXENTA (V. Y U.), DE FECHA 10 DE ABRIL DE 2017
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1108625&idVersion=2017-10-03>
+- Date: 2017-10-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de octubre de 2017 (2017-10-03); publicada en el Diario Oficial el 3 de octubre de 2017, promulgada el 27 de septiembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
