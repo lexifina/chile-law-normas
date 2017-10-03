@@ -1,6 +1,6 @@
 # Resolución 8584 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: AUTORIZA AL SECRETARIO MINISTERIAL DE VIVIENDA Y URBANISMO DE LA REGIÓN DE LOS LAGOS PARA LA REALIZACIÓN DE LLAMADO REGIONAL A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO I PROYECTOS DE ASOCIACIÓN TERRITORIAL, EN LAS TIPOLOGÍAS CONSTRUCCIÓN EN SITIO DEL RESIDENTE, MEJORAMIENTO DE LA VIVIENDA, AMPLIACIÓN DE LA VIVIENDA, MEJORAMIENTO DEL ENTORNO INMEDIATO Y CONSTRUCCIÓN Y/O MEJORAMIENTO DE EQUIPAMIENTO Y ENTORNO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105584&idVersion=2017-07-21>
-- Date: 2017-07-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de julio de 2017 (2017-07-21); publicada en el Diario Oficial el 21 de julio de 2017, promulgada el 14 de julio de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105584&idVersion=2017-10-03>
+- Date: 2017-10-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de octubre de 2017 (2017-10-03))
 - Text layer: html
 - Units: full text (no article headings found)
