@@ -1,5 +1,0 @@
-1. Apruébase la nómina de postulantes seleccionados correspondiente al mes de agosto, para el otorgamiento de subsidios habitacionales correspondiente al llamado extraordinario del Programa de Protección del Patrimonio Familiar, Título II, Mejoramiento de la Vivienda, para financiar la adquisición de materiales y la contratación de servicios de construcción y reparación, dispuesto en el Resuelvo N° 1 de la resolución exenta N° 8.990 (V. y U.), de 2017 , la que se adjunta y se entenderá formar parte integrante de esta resolución.
-2. Fíjase el número de postulantes seleccionados, de acuerdo a la distribución de recursos efectuada en el Resuelvo N° 3 de la presente resolución, para la Región de Atacama, según se indica en la siguiente tabla:
-.
-3. Fíjase el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el Resuelvo 1, según la siguiente tabla:
-.
