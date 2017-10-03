@@ -1,0 +1,2 @@
+1.- Apruébase la siguiente obra específica, de naturaleza pública, que puede financiarse con donaciones susceptibles de acogerse a los beneficios tributarios a que se refiere la ley Nº 20.444:
+2.- El decreto en cuestión, al producir consecuencias favorables a los interesados y no lesionar derechos de terceros, regirá en forma retroactiva, surtiendo sus efectos desde el día 12 de julio del año 2017, de acuerdo al artículo 52 de la ley Nº 18.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
