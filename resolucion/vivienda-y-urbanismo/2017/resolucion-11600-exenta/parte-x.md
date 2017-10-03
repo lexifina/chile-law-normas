@@ -1,0 +1,1 @@
+Sustitúyase en el resuelvo 1 de las resoluciones exentas Nº 6.308 , Nº 7.709 , Nº 8.169 , Nº 8.168 , Nº 8.170 y Nº 8.584 , citadas en el visto de esta resolución, la frase "tendrán que estar concluidos en el mes de septiembre del presente año", por la frase "tendrán que estar concluidos en el mes de noviembre del presente año".
