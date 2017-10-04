@@ -1,0 +1,1 @@
+1°. Acéptase a contar del día 2 de diciembre de 2016, la renuncia no voluntaria presentada por D. Fernando Troncoso Reinbach, RUN 10.790.054-3, al cargo de Director del Servicio de Salud Libertador General Bernardo O'Higgins, grado 2° EUS, de la Planta Directiva de dicho Servicio, de Primer Nivel Jerárquico.
