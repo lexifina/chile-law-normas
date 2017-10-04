@@ -1,6 +1,6 @@
 # Resolución 298 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMADO EN CONDICIONES ESPECIALES, A POSTULACIÓN A PROCESO DE SELECCIÓN, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES, TÍTULO I PROYECTOS DE ASOCIACIÓN TERRITORIAL, EN LA TIPOLOGÍA DE CONSTRUCCIÓN SITIO DEL RESIDENTE Y EN LA MODALIDAD DE MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDA EXISTENTE Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, EN LA REGIÓN DE LOS RÍOS, DESTINADO A FAMILIAS QUE RESIDAN EN LAS COMUNAS DE LAGO RANCO Y CORRAL, SEGÚN SE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106905&idVersion=2017-08-25>
-- Date: 2017-08-25 (LeyChile (BCN), versión «Texto Original» vigente desde el 25 de agosto de 2017 (2017-08-25); publicada en el Diario Oficial el 25 de agosto de 2017, promulgada el 26 de julio de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106905&idVersion=2017-10-04>
+- Date: 2017-10-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de octubre de 2017 (2017-10-04))
 - Text layer: html
 - Units: full text (no article headings found)
