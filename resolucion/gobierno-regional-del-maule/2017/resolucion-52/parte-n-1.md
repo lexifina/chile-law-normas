@@ -1,0 +1,1 @@
+1. No habiendo alcanzado su total tramitación, déjase sin efecto la resolución Afecta N°UGD 18 de 30 de marzo de 2016 del Gobierno Regional del Maule, que promulgaba el Plan Regulador Comunal de Teno.
