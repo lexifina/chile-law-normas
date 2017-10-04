@@ -1,6 +1,6 @@
 # Resolución 1951 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.900 EXENTA/01.09.2017 QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO I PROYECTOS DE ASOCIACIÓN TERRITORIAL, EN LAS TIPOLOGÍAS CONSTRUCCIÓN EN SITIO DEL RESIDENTE, MEJORAMIENTO DE LA VIVIENDA, AMPLIACIÓN DE LA VIVIENDA, MEJORAMIENTO DEL ENTORNO INMEDIATO Y CONSTRUCCIÓN Y/O MEJORAMIENTO DE EQUIPAMIENTO Y ENTORNO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, DESTINADOS A FAMILIAS RESIDENTES EN LOS TERRITORIOS DEFINIDOS SEGÚN RESOLUCIÓN DE LA SEREMI MINVU DE LA REGIÓN DE LOS LAGOS, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS, SEGÚN SE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1107824&idVersion=2017-09-14>
-- Date: 2017-09-14 (LeyChile (BCN), versión «Texto Original» vigente desde el 14 de septiembre de 2017 (2017-09-14); publicada en el Diario Oficial el 14 de septiembre de 2017, promulgada el 8 de septiembre de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1107824&idVersion=2017-10-04>
+- Date: 2017-10-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de octubre de 2017 (2017-10-04))
 - Text layer: html
 - Units: full text (no article headings found)
