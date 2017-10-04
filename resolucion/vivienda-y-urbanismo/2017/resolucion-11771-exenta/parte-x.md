@@ -1,0 +1,1 @@
+Dispóngase a contar del 30 de septiembre del año en curso, el cierre temporal del Banco de Postulaciones correspondiente al Título II del Programa de Habitabilidad Rural, conforme a las facultades establecidas en el inciso segundo del artículo 41 del DS Nº 10 (V. y U.), de 2015 , citado en el visto de la presente resolución.
