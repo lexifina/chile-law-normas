@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN N° 8.605 EXENTA (V. Y U.), DE 2017, QUE LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DE HABITABILIDAD DE LA VIVIENDA DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DESTINADOS A MEJORAR LAS INSTALACIONES DE GAS EN VIVIENDAS DE FAMILIAS DE LA REGIÓN DE MAGALLANES Y LA ANTÁRTICA CHILENA, Y FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y CRITERIOS DE FOCALIZACIÓN
+Santiago, 29 de septiembre de 2017.- Hoy se resolvió lo que sigue:
+Núm. 11.773 exenta.
+Visto:
+1. El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo señalado en su Artículo 13.
+2. La resolución exenta Nº 8.605 (V. y U.), de 2017, que llama a postulación en condiciones especiales para el desarrollo de proyectos de Habitabilidad de la Vivienda del Título II, Mejoramiento de la Vivienda del Programa de Protección del Patrimonio Familiar, destinados a mejorar las instalaciones de gas en viviendas de familias de la Región de Magallanes y la Antártica Chilena, y fija condiciones para su aplicación, el monto de recursos disponibles y criterios de focalización.
+3. El ordinario Nº 1865, de fecha 8 de septiembre de 2017, de la Directora Serviu de Magallanes y Antártica Chilena, en el cual solicita incrementar los montos de Asistencia Técnica base y las UF adicionales por concepto de regularización de las viviendas, además de extender el plazo para el ingreso de los proyectos por parte de los PSAT, dado que a la fecha no se ha logrado presentar ningún proyecto a pesar de la alta demanda por parte de las familias de Punta Arenas interesadas en postular y que a la fecha no han sido acogidas por los Prestadores regionales, y
+Considerando:
+a) Que, la Directora Serviu de la Región de Magallanes y Antártica Chilena a través del ordinario señalado en el visto 3 de la presente resolución exenta, indica que es necesario incrementar los montos a pagar a los PSAT para la atención de estas viviendas y por su regularización, según corresponda.
+b) La necesidad de dar un mayor plazo al Serviu y a los PSAT de la región para desarrollar los proyectos que participarán en el llamado a que se refiere el visto 2, dicto la siguiente:
+Resolución:
