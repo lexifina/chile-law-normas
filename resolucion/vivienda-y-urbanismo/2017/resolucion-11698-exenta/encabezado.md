@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN N° 8.254 EXENTA (V. Y U.), DE 2017, QUE LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDA O PARA LA ASOCIACIÓN O ADSCRIPCIÓN A UNA VIVIENDA DE LA NÓMINA DE OFERTA, EN LAS REGIONES QUE INDICA, Y APRUEBA NÓMINA DE PERSONAS SELECCIONADAS
+Santiago, 28 de septiembre de 2017.- Hoy se resolvió lo que sigue:
+Núm. 11.698 exenta.
+Visto:
+a) El DS Nº 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 8.254 (V. y U.), de fecha 5 de julio de 2017, que llama a concurso en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual para operaciones de Adquisición de Vivienda o para la asociación o adscripción a una vivienda de la nómina de oferta, en las regiones que indica, y
+Considerando:
+a) Que mediante la resolución señalada en el Visto c) precedente, se llamó a proceso de selección, en las regiones de Atacama, Valparaíso, Los Ríos, Aysén, Magallanes y Metropolitana de Santiago, para el otorgamiento de subsidios del Programa habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual para operaciones de adquisición de vivienda o para la asociación o adscripción a una vivienda de la nómina de oferta;
+b) La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el Visto c) precedente;
+c) Que, conforme lo establecido en los artículos 22, 23 y 24 del DS Nº 49 (V. y U.), de 2011, y, practicada la evaluación y selección de postulantes, han resultado los siguientes puntajes de corte regional o de grupo de provincias, según corresponda, interesando para efectos de dirimir la prelación de los postulantes los factores de: Puntaje Total y Puntaje Núcleo Familiar, en orden de importancia:
+.
+Resolución:
