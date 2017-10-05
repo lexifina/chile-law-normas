@@ -1,0 +1,6 @@
+# Resolución 782 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL CONDOMINIO SOCIAL LAS VERTIENTES, CORRESPONDIENTES A LA POSTULACIÓN DEL MES DE AGOSTO, DEL LLAMADO EXTRAORDINARIO 2017 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DE MAGALLANES Y LA ANTÁRTICA CHILENA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1108734&idVersion=2017-10-05>
+- Date: 2017-10-05 (LeyChile (BCN), versión «Única» vigente desde el 5 de octubre de 2017 (2017-10-05); publicada en el Diario Oficial el 5 de octubre de 2017, promulgada el 27 de septiembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
