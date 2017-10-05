@@ -1,0 +1,6 @@
+1. Comprométanse los recursos para la selección del mes de agosto de 2017, para el desarrollo de proyectos en Condominios de Viviendas Sociales, que se destinarán al financiamiento de los subsidios y al pago de los servicios de Asistencia Técnica y Plan de Habilitación Social, según la distribución que se señala a continuación:
+.
+2. Apruébase la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondientes al mes de agosto de 2017, de acuerdo con lo dispuesto en el resuelvo número 1 de la resolución exenta Nº 1.538 (V. y U.), de fecha 23.02.2017. Esta nómina se adjunta y se entenderá forma parte de la presente resolución exenta.
+3. Fíjase el número de postulantes seleccionados en la Región de Magallanes y Antártica Chilena de acuerdo a lo dispuesto en los resuelvos Nº 16 y Nº 17, de la resolución exenta Nº 1.538 (V. y U.), de fecha 23.02.2017, según se indica en la tabla inserta a continuación:
+.
+4. Publíquese, en un periódico de circulación regional, sin perjuicio de la posterior publicación en el Diario Oficial, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes y proyectos seleccionados, de acuerdo al resuelvo Nº 3 precedente.
