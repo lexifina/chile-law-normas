@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 2 días, a contar del 6 y hasta el 7 de julio del año 2017, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a la señora Paula Narváez Ojeda, Ministra Secretaria General de Gobierno.
