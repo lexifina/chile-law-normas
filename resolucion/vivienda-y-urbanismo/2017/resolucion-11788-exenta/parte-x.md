@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 9.865 (V. y U.), de 2017 , reemplazando su resuelvo 13 por el siguiente:
+"13. No se aplicará a las entidades que resulten beneficiadas conforme a lo dispuesto en la presente resolución lo establecido en el Título III del DS Nº 1, que regula los créditos hipotecarios complementarios para el financiamiento del precio de adquisición o de construcción de la vivienda, salvo lo dispuesto en el inciso final del artículo 69 del DS Nº 1.".
+2. Establécese que la resolución exenta Nº 9.865 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
