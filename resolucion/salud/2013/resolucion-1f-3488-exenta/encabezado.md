@@ -1,8 +1,0 @@
-ESTABLECE PROCEDIMIENTO PARA LA APLICACIÓN DE SANCIONES POR INFRACCIONES A LAS NORMAS QUE REGULAN LA MODALIDAD DE LIBRE ELECCIÓN, Y DEJA SIN EFECTO RESOLUCIONES EXENTAS QUE INDICA
-Núm. 1F/3.488 exenta.- Santiago, 21 de octubre de 2013.- Visto: Lo dispuesto en el Libro I del DFL Nº 1, de 2005, del Ministerio de Salud; el decreto exento Nº 707, de 2013, del Ministerio de Salud; la resolución exenta 3A Nº 1.455, de 2002, y sus modificaciones, del Fondo Nacional de Salud; lo previsto en el artículo 41 del DFL Nº 1, de 2001, del Ministerio Secretaría General de Gobierno, y la resolución exenta Nº 1.600, de 2008, de la Contraloría General de la República, y
-Considerando:
-1. Que el artículo 143 del Libro II del DFL Nº1, de 2005, del Ministerio de Salud, establece que el Fondo Nacional de Salud tiene la tuición y fiscalización de la modalidad de libre elección.
-2. Que la misma disposición legal le confiere potestad sancionatoria a Fonasa, respecto de los prestadores inscritos en la modalidad libre elección, que cometan infracciones, incumplimientos y vulneraciones de las disposiciones que regulan la modalidad, y que están contenidas en el DFL Nº 1, de Salud, de 2005, en el DS Nº 369, de Salud, de 1985, en las normas técnico administrativas que regulan el arancel de la modalidad de libre elección, y en las normas de carácter general que imparta el Fondo Nacional de Salud, debidamente publicada.
-3. Que para el ejercicio de la potestad sancionatoria del Fondo es necesario contar con un procedimiento estandarizado de aplicación nacional, y
-4. Que dicho procedimiento asegure a los prestadores de salud contar con garantías de adecuada defensa, en caso de encontrarse sometidos a este proceso administrativo, por lo que dicto la siguiente:
-Resolución:
