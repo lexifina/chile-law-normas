@@ -1,1 +1,0 @@
-III. Déjese sin efecto la resolución exenta 1F/Nº 135, del 31 de enero de 2008, la resolución exenta 1F/Nº 1.137, del 1 de abril de 2008, y la resolución exenta 1F/Nº 613, del 20 de febrero de 2013, todas del Fondo Nacional de Salud.
