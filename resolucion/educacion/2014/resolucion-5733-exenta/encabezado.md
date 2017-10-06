@@ -1,0 +1,9 @@
+APRUEBA TABLA DE EQUIVALENCIAS DE SISTEMAS DE CALIFICACIÓN DE VIDEOJUEGOS
+Núm. 5.733 exenta.- Santiago, 1 de septiembre de 2014.- Considerando:
+1º Que la Ley Nº 20.756 que reguló la venta y arriendo de videojuegos excesivamente violentos a menores de 18 años y exige el control parental a consolas, modificó el artículo 11 bis de la Ley Nº 19.846 , ordenando al Consejo de Calificación Cinematográfica dictar una resolución que reconozca la equivalencia con los respectivos sistemas de calificación del país de origen de los videojuegos.
+2º Que internacionalmente existen dos grandes sistemas de calificación de videojuegos. El denominado Entretainment Sofware Rating Board (E.S.R.B) utilizado en Estados Unidos de Norteamérica, México y Canadá, entre otros países, y; el Pan European Game Information (P.E.G.I) utilizado principalmente en Europa.
+3º La necesidad de dictar una resolución que establezca una Tabla de Equivalencias entre los distintos Sistemas Internacionales de Calificación de Videojuegos con el nuevo sistema Chileno.
+4º Que, con fecha 5 de agosto de 2014, sesionó el Consejo de Calificación Cinematográfica, en pleno, aprobando, entre otros puntos, la presente Tabla de Equivalencias.
+5º El Principio del Interés Superior del Niño, establecido en la Convención Internacional de los Derechos del Niño/a y del Adolescente, Tratado Internacional ratificado y vigente por el Estado de Chile.
+Visto: Lo dispuesto en las leyes Nºs. 18.956, que Reestructura el Ministerio de Educación; Nº 20.756 que Regula la Venta y Arriendo de Videojuegos Excesivamente Violentos a Menores de 18 años y Exige el Control Parental a Consolas; y Nº 19.846, sobre Calificación Cinematográfica; el Tratado Internacional sobre los Derechos del Niño/a y Adolescente; el decreto supremo Nº 18, del Ministerio de Educación, de 6 de enero de 2003, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Resuelvo:
