@@ -1,1 +1,0 @@
-II. Al Dpto. Control y Calidad de Prestaciones le corresponderá proponer la actualización del presente procedimiento, cada vez que se requiera, y de definir los formularios y formatos estandarizados de comunicación a los prestadores de salud fiscalizados en la Modalidad de Libre Elección.
