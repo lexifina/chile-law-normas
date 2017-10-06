@@ -1,4 +1,4 @@
-Artículo único: Determínese que las empresas o corporaciones en las que no se podrá ejercer el derecho a huelga, de conformidad al artículo 362 del Código del Trabajo , son las siguientes:
+Artículo único: Determínese que las empresas o corporaciones en las que no se podrá ejercer el derecho a huelga, de conformidad al artículo 362 del Código del Trabajo, son las siguientes:
 . Aguas Andinas S.A.
 . Aguas Araucanía S.A.
 . Aguas Chañar S.A.
@@ -16,7 +16,8 @@ Artículo único: Determínese que las empresas o corporaciones en las que no se
 . Empresa de Servicios Sanitarios de Los Lagos ESSAL S.A.
 . Empresa de Servicios Sanitarios Lo Prado SEPRA S.A.
 . Empresa de Servicios Sanitarios San Isidro ESSI S.A.
-. Empresa Particular de Agua Potable y Alcantarillado La Leonera S.A.
+. Empresa Particular de Agua Potable y Alcantarillado La
+Leonera S.A.
 . Essbio S.A.
 . Esval S.A.
 . Novaguas S.A.
@@ -36,7 +37,8 @@ Artículo único: Determínese que las empresas o corporaciones en las que no se
 . Compañía Eléctrica de Osorno S.A.
 . Compañía General de Electricidad S.A.
 . Compañía Nacional de Fuerza Eléctrica S.A.
-. Cooperativa de Consumo de Energía Eléctrica de Chillán Ltda.
+. Cooperativa de Consumo de Energía Eléctrica de
+Chillán Ltda.
 . Compañía Eléctrica Charrúa Ltda.
 . Cooperativa Eléctrica Los Ángeles Ltda.
 . Cooperativa Rural Eléctrica Llanquihue Ltda.
@@ -70,13 +72,13 @@ Artículo único: Determínese que las empresas o corporaciones en las que no se
 . Colbún S.A.
 . Gas Sur S.A.
 . Gas Valpo S.A.
-. Empresa Gasco S.A.
+. Empresas Gasco S.A
 . Metrogas S.A.
 . Intergas S.A.
 . GNL Mejillones S.A.
 . GNL Quintero S.A.
 . Innergy Transportes S.A.
-. Gas Andes S.A.
+. Gasoducto GasAndes S.A.
 . Gasoducto NorAndino S.A.
 . Gasoducto del Pacífico S.A.
 . Sociedad Agrícola y Servicios Isla de Pascua SpA
@@ -90,7 +92,8 @@ Artículo único: Determínese que las empresas o corporaciones en las que no se
 . Centro de Diálisis Villarica Ltda.
 . Centro Médico de Diálisis Diaseal Ltda.
 . Centro Renal SpA
-. Centro de Diálisis y Especialidades Médicas Puerto Varas Ltda.
+. Centro de Diálisis y Especialidades Médicas
+Puerto Varas Ltda.
 . Diálisis Colina S.A.
 . Diálisis Norte S.A.
 . Nephrocare Chile S.A.
