@@ -1,0 +1,1 @@
+Artículo tercero: Encomiéndase a la Subsecretaria de Educación y Presidenta del Consejo de Calificación Cinematográfica la resolución de casos particulares de equivalencia de videojuegos que se sometan a conocimiento del Consejo y no se encontraren comprendidos en la presente tabla, que por este acto se aprueba.
