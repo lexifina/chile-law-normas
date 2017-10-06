@@ -1,2 +1,0 @@
-TRIGESIMO:
-Las entidades asistenciales para su inscripción presentarán la documentación administrativa, sanitaria y legal que se detalla en el presente título para respaldo de las prestaciones de salud que se otorgarán por convenio, sin embargo cuando la entidad traspase la ejecución de prestaciones individuales o grupos de prestaciones asociadas a servicios específicos de apoyo diagnóstico terapéutico, hacia otras entidades naturales o jurídicas, deberá informarlo a FONASA para efectuar la modificación del convenio original.
