@@ -1,2 +1,0 @@
-CUADRAGESIMO SEXTO:
-Los prestadores que mediante convenio se incorporan al rol de la Modalidad de Libre Elección, se comprometen y obligan al cumplimiento de las disposiciones establecidas en el Arancel de Prestaciones de Salud dictado por resolución conjunta de los Ministerios de Salud y Hacienda, y de las Normas Técnico Administrativas (N.T.A.) dictada por resolución del Ministerio de Salud para regular la aplicación del arancel de la modalidad.

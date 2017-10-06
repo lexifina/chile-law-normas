@@ -1,2 +1,0 @@
-CUADRAGÉSIMO SEPTIMO:
-En materia de estándares de calidad, el Fondo implementará gradualmente los mecanismos que incorporen las condiciones de certificación establecidas en el DS Nº 57/2007 "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales de salud y de las entidades que la otorgan" y del DS Nº 15/2007 "Reglamento del sistema de Acreditación para los prestadores institucionales de salud", ambos del Ministerio de Salud.
