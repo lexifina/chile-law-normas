@@ -1,3 +1,0 @@
-DECIMO SEXTO:
-En el caso de una solicitud de inscripción profesional, con prestaciones que requieren uso de equipos, instalaciones, personal y que se efectuarán en una institución sin convenio de inscripción en la modalidad de libre elección, el Fondo exigirá la presentación de documentación técnica y sanitaria que permitan evaluar las condiciones que den seguridad técnica, sanitaria y calidad de la atención que se entregará a los beneficiarios.
-Evaluados los antecedentes, el Fondo podrá autorizar o no el convenio, sin embargo en caso de autorización, se asegurará de que la entidad sin inscripción en la modalidad, facilite la fiscalización de las prestaciones de salud otorgadas a los beneficiarios.

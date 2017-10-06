@@ -1,2 +1,0 @@
-TRIGESIMO PRIMERO:
-Los prestadores jurídicos al momento de llenar su solicitud de inscripción o estando inscritos en el rol de la MLE, podrán optar a emisión electrónica de Bonos de Atención de Salud, para lo cual, además de cumplir los requisitos técnico sanitarios y legales descritos en esta resolución, deben firmar un adendum al convenio de inscripción y un contrato adicional con la empresa proveedora de este servicio. El Fondo autorizará o denegará esta solicitud adicional.

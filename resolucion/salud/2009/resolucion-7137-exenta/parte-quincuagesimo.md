@@ -1,3 +1,0 @@
-QUINCUAGÉSIMO: Restricción de prestaciones del convenio.
-Se aplicará ésta medida administrativa como facultad de la Dirección Regional, cuando, como resultado de programas de fiscalización realizadas por los Subdptos. de Control Regionales, se establezca que determinadas prestaciones de salud que están autorizadas por convenio, no disponen del equipamiento, instalaciones o el personal técnico idóneo para la ejecución de las mismas.
-En ese caso se podrá restringir fundadamente y por Resolución del Director Regional, dichas prestaciones, la que tendrá efecto en tanto el prestador no acredite la modificación técnica requerida.
