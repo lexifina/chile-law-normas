@@ -1,3 +1,0 @@
-CUADRAGÉSIMO CUARTO:
-Con los antecedentes proporcionados por el solicitante, el Fondo podrá efectuar modificaciones a la nómina original de prestaciones de salud detalladas en el formulario respectivo, entendiéndose que dichas modificaciones han sido aceptadas por el prestador, en tanto no se reciba de su parte una comunicación escrita que manifieste su desacuerdo.
-Asimismo, en el caso de profesionales o entidades, que no expliciten la nómina de prestaciones de acuerdo a sus competencias y capacidades técnicas, el Fondo incorporará las prestaciones de salud que corresponda incluir según los antecedentes técnicos enviados.

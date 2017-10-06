@@ -1,2 +1,0 @@
-SEPTIMO:
-El rol de prestadores de salud que administra el Fondo, dispondrá de una base de datos con información de sistema que incluye, entre otros, la identificación de los prestadores, la individualización de los convenios, el tipo y caracterización de los prestadores, las prestaciones de salud autorizadas, el estado de vigencia del convenio. La información de la base de datos se interrelacionará con los sistemas informatizados de FONASA para las operaciones del Seguro Público de Salud.
