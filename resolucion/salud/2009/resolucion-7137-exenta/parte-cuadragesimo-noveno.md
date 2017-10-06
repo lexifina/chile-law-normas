@@ -1,2 +1,0 @@
-CUADRAGÉSIMO NOVENO: Suspensión transitoria de convenio.
-Corresponde a la medida administrativa adoptada por el Director Regional de FONASA, quién en conocimiento de situaciones de infracción o que revelen claro incumplimiento de las cláusulas establecidas en el convenio suscrito por el prestador y que han sido acreditadas en procesos de fiscalización, emite una resolución de suspensión de convenio por un tiempo definido.

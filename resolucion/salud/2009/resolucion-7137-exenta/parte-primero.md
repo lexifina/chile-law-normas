@@ -1,2 +1,0 @@
-PRIMERO:
-En el marco de la legislación que regula la Modalidad de Libre Elección y al amparo de las atribuciones conferidas al Fondo Nacional de Salud en cuanto a la tuición, administración y fiscalización de dicha modalidad, el Fondo, tiene el deber de resguardar los derechos y obligaciones de beneficiarios y prestadores, en el otorgamiento de las prestaciones de salud, atendiendo a las exigencias técnico sanitarias, condiciones de acceso y de calidad, que se establezcan mediante normas e instrucciones del Ministerio de Salud.

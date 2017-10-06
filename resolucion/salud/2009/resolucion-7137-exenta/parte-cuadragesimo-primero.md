@@ -1,3 +1,0 @@
-CUADRAGÉSIMO PRIMERO:
-Para los casos de solicitudes de actualización de inscripción referidas a la modificación de la nómina de prestaciones originalmente autorizadas, el Fondo cautelará que la nueva lista de códigos corresponda efectivamente a la competencia y capacidad técnica del prestador, no pudiendo éste, efectuar eliminaciones de códigos autorizados en tanto disponga de las instalaciones, planta de personal o equipamiento para realizarlas.
-La nueva nómina de prestaciones se entenderá incorporada al convenio original y entrará en vigencia a partir de la fecha que se establezca mediante la resolución respectiva.
