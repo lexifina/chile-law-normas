@@ -1,2 +1,0 @@
-QUINTO:
-Para acceder a un convenio en la modalidad, los profesionales y entidades interesados firmarán y presentarán los formularios dispuestos para el efecto, adjuntarán la documentación legal y los antecedentes técnicos sanitarios definidos en esta resolución, en los lugares de contacto presencial implementados en las Direcciones Regionales del Fondo o a través de canales virtuales si es el caso.

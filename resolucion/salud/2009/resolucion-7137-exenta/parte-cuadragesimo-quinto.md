@@ -1,2 +1,0 @@
-CUADRAGÉSIMO QUINTO:
-El Fondo Nacional de Salud, se reserva el derecho de rechazar las solicitudes que contengan documentación incompleta, de la misma forma, que podrá posponer su decisión, cuando el solicitante o alguno de los integrantes de la persona jurídica o de su planta de personal, se encuentre en proceso de fiscalización con presencia probable de alguna de las infracción que señala la legislación de la modalidad de libre elección.

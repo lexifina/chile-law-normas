@@ -1,1 +1,0 @@
-II. Forman parte de la presente resolución, los anexos N°1 Solicitud de Inscripción y Formularios; N°2 Convenios prestador y Adendum Emisión electrónica; Anexo N°3 Guía Apoyo técnico inscripción M.L.E.

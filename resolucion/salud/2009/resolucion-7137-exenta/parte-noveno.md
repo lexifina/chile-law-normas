@@ -1,2 +1,0 @@
-NOVENO:
-Las entidades asistenciales de salud, personas jurídicas, tales como, sociedades anónimas (S.A.), sociedades de responsabilidad limitada (LTDA.), empresas individuales de responsabilidad limitada (E.I.R.L.), otras sociedades, cuyo objeto principal de constitución sea el otorgamiento de prestaciones de salud, podrán inscribirse en el rol y suscribir un convenio para atención a beneficiarios en la modalidad de libre elección, de acuerdo a las instalaciones, recurso humano, equipamiento y autorizaciones sanitarias que acredite ante el Fondo.
