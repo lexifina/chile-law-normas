@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución entrará en vigencia conjuntamente con la entrada en vigor del acto administrativo emanado del Ministerio de Economía Fomento y Turismo que establezca las condiciones en que deberá hacerse el etiquetado a que se refiere el artículo 1º de la ley Nº 20.756.
