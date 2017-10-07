@@ -91,7 +91,7 @@ i. Plaguicidas biológicos, basados en agentes de
 control de biológico (microorganismos y
 macroorganismos) nativos o exóticos,
 y extractos de fermentación microbiológica;
-ii . Plaguicidas naturales químicos, basados en
+ii. Plaguicidas naturales químicos, basados en
 extractos de origen vegetal, animal o mineral;
 iii. Plaguicidas semioquímicos, basados en feromonas
 que actúan entre miembros de una especie, y en
@@ -371,14 +371,14 @@ caso que la sustancia activa sublime,
 señalar la temperatura a la que
 sublima (Punto de sublimación). En
 caso que la sustancia activa se
-descomponga, señalar la temperatura a
-la que se descompone (Punto de
+descomponga, señalar la temperatura
+a la que se descompone (Punto de
 descomposición).
-8.2.3. Punto de ebullición (p) para líquidos a
-temperatura ambiente. En caso que la
-sustancia activa se descomponga,
-señalar la temperatura a la que se
-descompone (Punto de descomposición).
+8.2.3. Punto de ebullición (p) para líquidos
+a temperatura ambiente. En caso que la
+sustancia activa se descomponga, señalar
+la temperatura a la que se descompone
+(Punto de descomposición).
 8.2.4. Densidad (p y t).
 8.2.5. Presión de vapor (Pa) (p).
 8.2.6. Volatilidad (p) (constante de Henry,
@@ -557,8 +557,7 @@ b. Estudio Toxicocinético (ratas, administración
 dérmica).
 b.1. Absorción dérmica.
 c. Explicación de las rutas metabólicas.
-8.7.7. Estudios de neurotoxicidad o
-neurotoxicidad retardada.
+8.7.7. Estudios de neurotoxicidad o neurotoxicidad retardada.
 Para el caso de la neurotoxicidad retardada, deberán someterse las sustancias similares o estructuras afines a las capaces de producir fenómenos de neurotoxicidad retardada.
 8.7.8. Información Médica Obligatoria.
 a. Diagnóstico y síntomas de intoxicación.
@@ -896,7 +895,8 @@ iniciales, o el lugar de fabricación de la sustancia
 activa, o la adición de uno o más lugares de
 producción.
 d. ELIMINADO.
-12.2. Criterios de equivalencia de sustancia activa grado técnico
+12.2. Criterios de equivalencia de sustancia activa
+grado técnico
 La equivalencia se determinará mediante los siguientes criterios:
 Primer nivel de evaluación de equivalencia.
 a. La equivalencia de las sustancias activas grado
@@ -1012,7 +1012,7 @@ Cuando fuera necesario, el perfil ecotoxicológico (numerales 14.2.2.e. y 14.2.2
 El solicitante deberá proceder de acuerdo al numeral 4.6 y, presentar la siguiente documentación para la evaluación del plaguicida:
 a. En relación al solicitante y titular, según corresponda, la información solicitada en el numeral 4.1.
 b. En relación a la Sustancia Activa Equivalente, la información solicitada en los numerales 14.1 y 5.1.
-12.4. Verificación, evaluación y autorización por equivalencia de la sustancia activa grado técnico.
+12.4 Verificación, evaluación y autorización por equivalencia de la sustancia activa grado técnico.
 12.4.1. Verificación documental de sustancia activa grado técnico candidata a equivalente y verificación analítica de perfil de pureza e impureza.
 El Servicio verificará que la documentación de respaldo presentada corresponda a lo exigido en la presente Resolución. De ser así y, además cumplir con lo declarado por el solicitante en el formulario de solicitud de autorización, el Servicio informará al solicitante la conformidad de la etapa de verificación documental. Si la solicitud no reúne los requisitos señalados en la presente Resolución, se aplicará a lo dispuesto en el artículo 31 de la ley Nº 19.880.
 12.4.2. Verificación analítica.
@@ -1231,14 +1231,13 @@ distinta(s) a las del perfil del patrón de
 referencia, con el objeto de determinar si es(son)
 relevante(s):
 a. Identificación de la impureza.
-a.1. Nombre químico de la impureza
-(aceptado o propuesto por UIQPA, CAS).
-a.2. Fórmula estructural incluyendo
-estereoquímica de isómeros activos
-si corresponde).
-a.3. Nº CAS y Nº CE (para cada isómero
-o mezcla de isómeros si corresponde)
-de la impureza.
+a.1. Nombre químico de la impureza (aceptado o
+propuesto por UIQPA, CAS).
+a.2. Fórmula estructural
+(incluyendo estereoquímica de isómeros
+activos si corresponde).
+a.3. Nº CAS y Nº CE (para cada isómero o mezcla
+de isómeros si corresponde) de la impureza.
 a.4. Espectros de la impureza (p): UV/VIS, IR,
 RMN1H, RMN13C, EM.
 b. Información respecto a los efectos adversos de la
@@ -1991,6 +1990,11 @@ El Servicio podrá verificar en las sustancias activas grado técnico que se fab
 30. Otras disposiciones
 30.1 La autorización de estaciones experimentales para comprobar eficacia, estará sujeta a la Resolución de este Servicio que establece normas para autorizar estaciones experimentales destinadas a probar plaguicidas. La autorización de laboratorios de ensayos y otros cuyos estudios respalden los requisitos técnicos para evaluar los plaguicidas, estará sujeta a la Resolución que el Servicio dicte para estos efectos.
 30.2 Los fabricantes de sustancias activas, productores, importadores, fabricantes de productos formulados, fraccionadores, exportadores y distribuidores de plaguicidas, deberán informar el inicio de sus actividades mediante el Formulario establecido por el Servicio, en un plazo máximo de 30 días de acontecido para la verificación del cumplimiento de las obligaciones contenidas en la presente Resolución; cualquier cambio de lo informado a través del Formulario, deberá comunicarlo al Servicio dentro de los 30 días siguientes a su ocurrencia.
+30.3. El plaguicida se identificará mediante un código de lote, esto es, una clave que permita individualizarlo en cualquiera de las etapas de fabricación, producción, importación, exportación, fraccionamiento, distribución y venta.
+Las claves estarán formadas por números o por combinaciones de letras y números, debiendo incluir, a lo menos, el mes y el año de fabricación y el número correspondiente a la partida.
+30.4. El proceso de fabricación o fraccionamiento de cada lote de producto formulado o fabricación o producción de una sustancia activa grado técnico, según corresponda, deberá quedar consignado en documentos foliados o archivos digitales, los que deberán mantenerse respecto de cada lote fabricado, por tres años a contar de la fecha de fabricación, producción o fraccionamiento, según corresponda.
+30.5. Todo local de venta de plaguicidas deberá mantener un documento foliado o archivo digital, en el que se consigne, a lo menos, el nombre comercial, número de autorización del SAG, código del lote y cantidad del producto vendido y el nombre y dirección del comprador.
+30.6. Los fabricantes de sustancias activas, productores, importadores, fabricantes de producto formulados, fraccionadores, exportadores y distribuidores de plaguicidas autorizados deberán mantener un documento foliado o archivo digital, en el que se consigne, a lo menos, el nombre comercial, número de autorización del SAG, código del lote y cantidad del producto vendido y el nombre y dirección del comprador.
 31. De las responsabilidades sobre los plaguicidas autorizados.
 31.1. Los fabricantes de sustancias activas, productores, importadores, fabricantes de productos formulados, fraccionadores y exportadores de plaguicidas autorizados, deberán asumir la responsabilidad de los resultados que el plaguicida produjera, derivados de factores atribuibles a su responsabilidad. Esta autorización, no podrá usarse como garantía de eficacia del plaguicida autorizado ni podrá hacerse al Servicio partícipe de la responsabilidad que con respecto al mismo, le cabe al titular de la autorización o al fabricante de sustancia activa, productor, importador, fabricante de producto formulado, fraccionador, exportador o distribuidor del plaguicida, según corresponda.
 31.2. Cada fabricante de sustancia activa, productor, importador, fabricante de producto formulado y distribuidor, será responsable, según lo determine el Servicio, de la recuperación oportuna y expedita de un lote en cualquier parte de la cadena de comercialización o producción, cuando los plaguicidas no correspondan con lo autorizado, o se encuentren vencidos, suspendidos, prohibidos o cancelados, adulterados, falsificados o alterados.
