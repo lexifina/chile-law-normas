@@ -1,0 +1,2 @@
+Anótese, publíquese y archívese.- Jaime Campos Quiroga, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo para su conocimiento.- Le saluda atentamente, Lorena Fries Monleón, Subsecretaria de Derechos Humanos.
