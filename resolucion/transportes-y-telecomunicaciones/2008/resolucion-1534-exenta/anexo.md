@@ -347,3 +347,11 @@ de Vicuña, respecto
 de situaciones de emergencia
 que ocurran en dicha
 comuna.
+1440 Fono Emergencia La recepción de llamadas
+Recoleta atendidas por personal
+del Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Recoleta,
+respecto de situaciones de
+emergencia que ocurran
+en dicha comuna.
