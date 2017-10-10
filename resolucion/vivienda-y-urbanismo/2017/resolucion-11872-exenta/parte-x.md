@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta N° 9.967 (V. y U.), de fecha 21 de agosto de 2017, en el siguiente sentido:
+1.1.- Reemplázase el resuelvo 1), por el siguiente:
+"Autorízase a la Seremi de Vivienda y Urbanismo de la Región del Maule, realizar un llamado extraordinario en condiciones especiales, a través del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, correspondiente al Título III, Ampliación de la Vivienda, artículo 5, en sus letras C.1), C.4) y C.5), destinado a la atención de viviendas sociales, cuya superficie sea inferior a los 45 m2, emplazadas en las comunas de Talca y Maule, Región del Maule, por un monto máximo de 53.850 Unidades de Fomento".
+2. Establécese que la resolución exenta Nº 9.967 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
