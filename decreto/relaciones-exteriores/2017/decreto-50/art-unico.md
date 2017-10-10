@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Enmienda del Acuerdo de Marrakech por el que se Establece la Organización Mundial del Comercio (OMC), que incorpora el Acuerdo sobre Facilitación del Comercio a su Anexo 1A, hecho en Ginebra, Suiza, el 27 de noviembre de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
