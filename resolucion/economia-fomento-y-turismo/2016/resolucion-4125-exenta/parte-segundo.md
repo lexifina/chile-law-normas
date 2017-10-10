@@ -1,1 +1,0 @@
-Artículo segundo: En caso de ausencia o impedimento de doña Lydia Núñez Aguayo ejercerá las funciones precedentemente asignadas doña Gladys Sepúlveda Puga, funcionaria de esta Subsecretaría en calidad de contrata, asimilada a grado 6º EUS.
