@@ -1,0 +1,6 @@
+# Resolución 11884 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, ALTERNATIVA DE POSTULACIÓN COLECTIVA, EN LA TIPOLOGÍA CONSTRUCCIÓN EN SITIO DEL RESIDENTE, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, A FAMILIAS PERTENECIENTES A COMUNIDADES INDÍGENAS BENEFICIADAS POR EL PROGRAMA FONDO DE TIERRAS DE LA CORPORACIÓN NACIONAL DE DESARROLLO INDÍGENA EN LAS REGIONES DEL BIOBÍO, ARAUCANÍA, LOS RÍOS Y LOS LAGOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1108837&idVersion=2017-10-10>
+- Date: 2017-10-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de octubre de 2017 (2017-10-10); publicada en el Diario Oficial el 10 de octubre de 2017, promulgada el 4 de octubre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
