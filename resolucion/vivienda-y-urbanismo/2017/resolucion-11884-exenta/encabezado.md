@@ -1,0 +1,14 @@
+LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, ALTERNATIVA DE POSTULACIÓN COLECTIVA, EN LA TIPOLOGÍA CONSTRUCCIÓN EN SITIO DEL RESIDENTE, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, A FAMILIAS PERTENECIENTES A COMUNIDADES INDÍGENAS BENEFICIADAS POR EL PROGRAMA FONDO DE TIERRAS DE LA CORPORACIÓN NACIONAL DE DESARROLLO INDÍGENA EN LAS REGIONES DEL BIOBÍO, ARAUCANÍA, LOS RÍOS Y LOS LAGOS
+Santiago, 4 de octubre de 2017.- Hoy se resolvió lo que sigue:
+Núm. 11.884 exenta.
+Visto:
+a) El DS Nº 10 (V. y U.), de 2015 y sus modificaciones, que Reglamenta el Programa de Habitabilidad Rural;
+b) La ley Nº 19.253 que Establece Normas sobre Protección, Fomento y Desarrollo de los Indígenas y Crea la Corporación Nacional de Desarrollo Indígena, particularmente respecto a lo establecido en sus artículos 9 y 10, referidos a comunidades indígenas constituidas conforme a las disposiciones de esta ley y a su artículo 20, que crea el Fondo de Tierras Indígenas;
+c) La resolución exenta Nº 3.129 (V. y U.), de fecha 16 de mayo de 2016, que aprueba Cuadro Normativo de Estándar Técnico de Habitabilidad Rural, dando cumplimiento a lo establecido en el artículo 47 del Párrafo I del Capítulo V del DS Nº 10 (V. y U.), de 2015;
+d) La resolución exenta Nº 3.130 (V. y U.), de fecha 16 de mayo de 2016, que establece factores multiplicadores del monto de subsidio base y grados de aislamiento, para las comunas del país, dando cumplimiento a lo establecido en el artículo 9 del DS Nº 10 (V. y U.), de 2015;
+e) La resolución exenta Nº 3.131 (V. y U.), de fecha 16 de mayo de 2016, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social a Programa de Habitabilidad Rural que regula el DS Nº 10 (V. y U.), de 2015;
+f) La resolución exenta Nº 3.771 (V. y U.), de fecha 20 de junio de 2016, que establece factores multiplicadores del monto de subsidio base de asistencia técnica y fiscalización técnica de obras, para proyectos emplazados en comunas y/o localidades con distintos grados de aislamiento;
+g) La resolución exenta Nº 8.315 (V. y U.), de fecha 23 de diciembre de 2016, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa habitacional regulado por el DS Nº 10 (V. y U.), de 2015 y sus modificaciones.
+Considerando:
+La necesidad de establecer en el marco del Programa de Habitabilidad Rural condiciones de postulación, selección y operación específicas para familias pertenecientes a comunidades indígenas beneficiadas por el Programa Fondo de Tierras de la Corporación Nacional de Desarrollo Indígena (Conadi), dicto la siguiente:
+Resolución:
