@@ -1,0 +1,1 @@
+Artículo único: Pónese término, a contar del 20 de septiembre de 2017, a la resolución administrativa exenta N° 4.129, de 26 de diciembre de 2016, que delega funciones directivas a doña Montserrat Castro Hermosilla, abogada de la División Jurídica, funcionaria a contrata, asimilada a grado 4° de la EUS del estamento profesional.
