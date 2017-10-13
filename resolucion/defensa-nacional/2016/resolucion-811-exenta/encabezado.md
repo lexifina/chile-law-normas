@@ -18,6 +18,8 @@ n) Resolución Nº 695, de 2017, aprueba primera enmienda a la quinta edición, 
 ñ) Resolución exenta N° 185, de 2016, Aprueba el Programa Nacional de Control de Calidad de Seguridad de la Aviación Civil.
 o) Resolución exenta N° 1.504 de 29 de octubre 2010, que aprueba Enmienda 1 Tercera Edición PRO ADM 02.
 p) Oficio Depto. Jurídico (O) N° 05/0/1066 del 22 de noviembre de 2016, que emite informe sobre modificaciones a la DAN 17 02.
+n) Resolución exenta Nº 811, de 2016, que aprueba la DAN 17 02 Servicios de Seguridad Privada en los Recintos Aeronáuticos.
+o) Resolución exenta Nº 729, de 2017, que aprueba la primera enmienda a la segunda edición de la DAN 17 02 Servicios de Seguridad Privada en los Recintos Aeronáuticos.
 Considerando:
 La necesidad de mantener actualizadas las normas que regulan el funcionamiento de los servicios de seguridad privada en los aeropuertos y en otros espacios sometidos al control de la autoridad aeronáutica,
 Resuelvo:
