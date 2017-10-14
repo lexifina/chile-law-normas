@@ -1,0 +1,3 @@
+1.- Modifícase la resolución (A) Nº 27, de 2016 , modificada por la resolución (A) Nº 10, de 2017, sobre creación de nuevo Programa denominado "Crédito Energías Renovables No Convencionales (ERNC)" y aprobó las Normas para la Utilización del Programa de Créditos para Financiamiento de Inversiones de Empresas "Crédito Corfo Energías Renovables No Convencionales", en el sentido de suprimir del numeral 2, denominado "Empresas Beneficiarias", el párrafo final.
+2.- En lo demás se mantiene vigente y sin alteraciones la mencionada resolución (A) Nº 27.
+3.- Esta modificación comenzará a regir a partir de la publicación de la presente resolución de 2016 en el Diario Oficial.
