@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de agosto de 2017, la renuncia voluntaria presentada por doña Katherine Patricia Araya Matus, RUT 14.201.964-7, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Valparaíso, funcionaria de planta, grado 4 de la EUS.
