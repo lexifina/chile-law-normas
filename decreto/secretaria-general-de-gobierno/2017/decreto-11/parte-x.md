@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de agosto de 2017, la renuncia voluntaria presentada por don Jorge Washington Hidalgo Hidalgo, RUT 16.132.311-K, al cargo de Secretario Regional Ministerial de Gobierno de la Región de Atacama, funcionario de planta, grado 6 de la EUS.
