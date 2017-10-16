@@ -1,0 +1,5 @@
+OTORGA PLAZO QUE INDICA PARA EFECTUAR LIMPIEZA E HIGIENE DE PROPIEDAD QUE SEÑALA
+Núm. 7.095 Secc. 1ª.- Las Condes, 28 de septiembre de 2017.
+Vistos y teniendo presente:
+El ingreso Insp. N° 1055, de fecha 19 de junio de 2017; la visita efectuada por profesionales del Departamento de Inspección de la Dirección de Obras a la propiedad ubicada en calle Rapallo N° 4322, Rol de Avalúo 306-076, verificando el estado de abandono, poca higiene y limpieza de la propiedad antes mencionada, el Inf. Dom N° 121/2017, de fecha 20 de junio de 2017, de la Directora de Obras; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; el decreto alcaldicio sección 1 a N° 4.949, de fecha 20.12.2010; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley N° 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL N° 1 del Ministerio del Interior, de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
