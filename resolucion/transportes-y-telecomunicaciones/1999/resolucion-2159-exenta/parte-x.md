@@ -5,23 +5,21 @@ Dirección : Rengo 538, Ñuñoa
 Teléfono : 2052115
 Marca del taxímetro : EKO MAIKO
 Modelo : EM-700
-Fabricante o prove
-edor : Electrónica SAM.
-Direcci�n : Fermín Vivaceta 467.
+Fabricante o proveedor : Electrónica SAM.
+Dirección : Fermín Vivaceta 467.
 Comuna : Santiago.
 Teléfono : 7322422.
 Marca del Taxímetro : SAM.
 Modelo : SC-12
 Fabricante o prove
-edor : Clinitaxi.
+edor: Clinitaxi.
 Dirección : Los Angeles 1749.
 Comuna : Independencia.
 Teléfono : 09-2371568.
 Marca del taxímetro : Clinitaxi.
 Modelo : Metrix FR.
 Fabricante o prove
-edor : ENAC (Electrónica
-Nacional S.A.)
+edor: ENAC (Electrónica Nacional S.A.)
 Dirección : Lira 353
 Comuna : Santiago
 Teléfono : 2222222
@@ -35,7 +33,7 @@ Teléfono : 6391905-6390543
 Marca del Taxímetro : Coppola
 Modelo : LK-93P
 Fabricante o prove
-edor : Taxicom Chile
+edor: Taxicom Chile
 Dirección : Pedro de Valdivia 5261
 Comuna : Ñuñoa
 Teléfono : 2372777
@@ -56,8 +54,15 @@ Comuna : Santiago
 Teléfono : 7322422
 Marca del taxímetro : SAM
 Modelo : SC-122
-Fabri
-cante : Industria Electrónica Eko-Maiko Limitada.
+Fabric
+ante : Industria Electrónica Eko-Maiko Limitada.
 Dirección : Rengo 538, Ñuñoa, Santiago, Chile. Teléfono: 2-2205-2115.
 Marca y modelo del Taxímetro: Eko-Maiko, modelo EM-800.
 Código de Acreditación: 3CV-ATX-EM-EM8-2014-001.
+Fabricante : Industria Electrónica Eko-Maiko
+Limitada.
+Dirección : Rengo 538, Ñuñoa, Santiago, Chile.
+Teléfono: 2-2205-2115
+Marca y modelo del
+Taxímetro : Eko-Maiko, modelo EM-850.
+Código de Acreditación : 3CV-ATX-EM-E85-2017-002.
