@@ -1,2 +1,0 @@
-1º.- Autorízase la circulación en los días sábados en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Aysén, marca Jeep, modelo Patriot 4x4 2.4 Aut, año 2013, PPU FDFR.30-5.
-2º.- Exceptúese de la utilización del distintivo que señala el artículo 3º del citado DL Nº 799, de 1974, al vehículo asignado a la Defensoría Penal Pública, individualizado precedentemente.
