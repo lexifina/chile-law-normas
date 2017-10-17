@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiación para el año 2017, en la Región de Los Ríos, para la adquisición del lote ubicado en la comuna de Valdivia, a ser destinado a la ejecución del proyecto "Adquisición Terrenos Habitacionales en Valdivia Sector Las Ánimas", conforme a Plano de Expropiación Lote 8 Rol Matriz 2574-3, de agosto de 2017, adjunto al oficio Ord. N° 2.080, de 31 de agosto de 2017, del Director del SERVIU de la Región de Los Ríos, y que se singulariza a continuación:
+Superficie aproximada inmuebles a expropiar: 31.537,2 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia, si lo hubiere.
