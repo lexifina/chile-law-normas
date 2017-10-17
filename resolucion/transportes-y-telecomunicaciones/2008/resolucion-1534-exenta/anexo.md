@@ -355,3 +355,10 @@ Municipalidad de Recoleta,
 respecto de situaciones de
 emergencia que ocurran
 en dicha comuna.
+1441 Fono Emergencia La recepción de llamadas
+La Pintana atendidas por personal
+de la Municipalidad
+de La Pintana,respecto
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
