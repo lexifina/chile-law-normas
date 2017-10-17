@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe Departamento Desarrollo Urbano e Infraestructura, grado 5 EUR, de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de Atacama, con desempeño en la ciudad de Copiapó, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2017.
