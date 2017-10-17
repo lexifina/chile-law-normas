@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, página web de esta Dirección General y remítase la resolución original con sus antecedentes a la Ayudantía General (centro de mensajes) de la Dirección General de Movilización Nacional, para su registro y control posterior.- Carlos Ricotti Velásquez, General de Brigada, Director General de Movilización Nacional.
