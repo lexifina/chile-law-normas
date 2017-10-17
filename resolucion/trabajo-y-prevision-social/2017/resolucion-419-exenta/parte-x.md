@@ -1,0 +1,1 @@
+Por resolución exenta Nº 419, de 30 de agosto de 2017, del Director Nacional del Instituto de Previsión Social, se aprueba Convenio de Colaboración y Convenio Complementario al Convenio de Colaboración, suscrito entre el Instituto de Previsión Social (IPS) y la Organización Iberoamericana de Seguridad Social (OISS).
