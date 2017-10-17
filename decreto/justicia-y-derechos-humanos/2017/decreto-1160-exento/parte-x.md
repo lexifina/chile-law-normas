@@ -1,0 +1,1 @@
+Revócase autorización para circular los días sábado en la tarde, domingo y festivos, al vehículo de la Defensoría Penal Pública asignado a la Región de Aysén, automóvil Station Wagon, marca Jeep, modelo Patriot 4x4 2.4 Automático, color blanco, número de chasis 1C4NJRAB7DD189980, número de patente FDFR-30-5, año 2013.
