@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del decreto supremo 964, de fecha 5 de julio de 2017, del Ministerio del Interior y Seguridad Pública , en el sentido que la fecha "domingo 8 de octubre" se sustituye por "domingo 1 de octubre".
