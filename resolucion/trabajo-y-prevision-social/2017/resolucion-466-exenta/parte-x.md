@@ -1,0 +1,1 @@
+Por resolución exenta Nº 466, de 29 de septiembre de 2017, del Director Nacional del Instituto de Previsión Social, se aprueba el documento "Modificación de Convenio de Colaboración", suscrito con fecha 21 de agosto de 2017, entre este Instituto de Previsión Social y la Caja de Previsión de la Defensa Nacional.
