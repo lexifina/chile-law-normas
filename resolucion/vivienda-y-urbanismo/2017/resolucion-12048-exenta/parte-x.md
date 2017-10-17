@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer un cargo de Jefe Departamento Jurídico, grado 5 EUR, del Servicio de Vivienda y Urbanización de la Región de Atacama, con desempeño en la ciudad de Copiapó, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de marzo de 2017.
