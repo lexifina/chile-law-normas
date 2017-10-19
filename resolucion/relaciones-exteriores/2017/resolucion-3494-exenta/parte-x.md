@@ -1,0 +1,3 @@
+1.- Deléguese en el profesional a contrata asimilado a grado 3º de la EUS, don Pablo Fernando González Quiroz, cédula de identidad Nº 15.663.200-7, o en quien lo subrogue, la facultad de autentificar las copias o fotocopias de los documentos originales de las rendiciones de cuentas que efectúen las entidades externas que hubieran recibido transferencias de esta Secretaría de Estado y respecto de las cuales la Contraloría General de la República hubiere autorizado que mantengan en su poder la documentación original relativa a tales rendiciones.
+La delegación de facultades dispuesta en esta resolución regirá a contar de su publicación en el Diario Oficial.
+2.- La presente resolución no irrogará gastos para el Ministerio de Relaciones Exteriores.
