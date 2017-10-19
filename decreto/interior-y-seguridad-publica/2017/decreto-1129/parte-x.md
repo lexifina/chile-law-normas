@@ -1,0 +1,1 @@
+Nómbrase, a contar del 31 de agosto de 2017, como Ministro Secretario General de la Presidencia, a don Gabriel Ángel de la Fuente Acuña, RUN Nº 8.219.945-4, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
