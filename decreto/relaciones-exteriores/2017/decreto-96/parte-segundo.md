@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que los gastos que irrogue la ejecución del presente Acuerdo son de cargo del Ministerio Secretaría General de la Presidencia, el cual dictará el acto administrativo respectivo, de conformidad a lo dispuesto en el inciso primero del artículo 56 de la ley N° 10.336.
