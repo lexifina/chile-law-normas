@@ -1,0 +1,1 @@
+Nómbrase, a contar del 31 de agosto de 2017, como Ministro de Hacienda, a don Nicolás Eyzaguirre Guzmán, RUN Nº 5.894.609-5, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
