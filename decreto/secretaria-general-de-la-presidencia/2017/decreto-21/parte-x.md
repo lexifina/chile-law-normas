@@ -1,0 +1,1 @@
+Acéptase, a contar del día 31 de agosto de 2017, la renuncia presentada por don Gabriel de la Fuente Acuña, cédula nacional de identidad Nº 8.219.945-4, al cargo de Subsecretario General de la Presidencia.
