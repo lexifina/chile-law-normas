@@ -1,0 +1,1 @@
+Artículo tercero.- El artículo 3° entrará en vigencia a partir del primer día del mes siguiente al de su publicación en el Diario Oficial, salvo lo dispuesto en el número 1) del referido artículo 3° que entrará en vigencia transcurrido un año contado desde la precitada fecha.
