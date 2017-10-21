@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 8.254 (V. y U.), de 2017 , en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 8.254 (V. y U.), de 2017, en el siguiente sentido:
 a. Reemplázase la tabla inserta en su Resuelvo 4. por la siguiente:
 .
 b. Incorpórase el siguiente párrafo al final de su Resuelvo 6:
