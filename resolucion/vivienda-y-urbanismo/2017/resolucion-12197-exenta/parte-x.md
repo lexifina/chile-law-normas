@@ -1,0 +1,8 @@
+1. Modifícase la resolución exenta Nº 1.850 (V. y U.), de 2017, en el sentido de reemplazar el inciso primero de la letra b) del resuelvo 6 por lo siguiente:
+"b) La obtención de un subsidio a través del presente llamado, no será impedimento para obtener otros subsidios correspondientes al Título II, siempre que se participe en el marco de los Llamados Nacionales del Programa de Protección del Patrimonio Familiar, y que las partidas a realizar sean distintas a las realizadas.
+Además, las personas que ya hayan sido asignatarias anteriormente de un subsidio de Mejoramiento de la Vivienda, del Título II del Programa de Protección del Patrimonio Familiar, no tendrán impedimento para postular y ser beneficiados en este llamado especial, siempre que no se trate del mismo tipo de partidas ya ejecutadas.
+Las personas interesadas a participar en este llamado no podrán postular simultáneamente a ningún llamado de los otros programas habitacionales de este Ministerio.".
+2. Sustitúyese en la letra c) del resuelvo 11 la locución "hasta el 31 de octubre.", por la locución "hasta el 10 de noviembre".
+3. Reemplázase la nota que aparece al pie de la tabla inserta en el resuelvo 13 por la siguiente:
+"(*) La Comuna de Arica, correspondiente a la Región de Arica y Parinacota será considerada como tramo 3 para efectos de la aplicación de los montos de subsidio base, incrementos y asistencia técnica del presente llamado.".
+4. Establécese que la resolución exenta Nº 1.850 (V. y U.) de fecha 3 de marzo de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
