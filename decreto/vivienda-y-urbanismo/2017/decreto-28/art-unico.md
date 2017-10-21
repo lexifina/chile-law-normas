@@ -1,0 +1,1 @@
+Artículo único. Modifícase el artículo 15º del DS Nº 19 (V. y U.), de 2016 , en el sentido de reemplazar en sus incisos primero y tercero, los guarismos "60" y "150", por "90" y "180", respectivamente.
