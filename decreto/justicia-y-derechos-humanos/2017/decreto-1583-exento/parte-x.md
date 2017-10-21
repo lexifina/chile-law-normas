@@ -1,0 +1,2 @@
+1°.- Autorízase la circulación en los días sábados en la tarde, domingos y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Aysén, vehículo camioneta, marca Nissan, modelo NP 300 SE 4WD D CAB 4x4, año 2016, color negro, número de chasis 3N6BD33B3GK867971, número motor YS23007292C, número de patente JPFL.27-7.
+2°.- Exceptúese de la utilización del distintivo que señala el artículo 3° del citado DL N° 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Penal Pública descrito en el numeral precedente.
