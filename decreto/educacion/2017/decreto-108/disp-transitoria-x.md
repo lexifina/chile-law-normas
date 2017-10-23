@@ -1,0 +1,1 @@
+Artículo transitorio: Los sostenedores que deseen solicitar la fusión de sus establecimientos para el año 2018, tendrán el plazo de 60 días corridos para realizarla, contados desde la publicación del presente reglamento.
