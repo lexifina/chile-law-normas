@@ -14,3 +14,6 @@ TÍTULO IV DE LAS EXCEPCIONES AL CUMPLIMIENTO DEL REQUISITO ESTABLECIDO EN EL AR
 § 3. De la celebración del contrato de arrendamiento para aquellos sostenedores que acrediten un título de mera tenencia sobre el inmueble donde funciona el establecimiento educacional distinto al de arriendo.
 § 4. Del contrato de arrendamiento vigente al inicio del año escolar 2014, de aquellos sostenedores que gestionen establecimientos educacionales con una matrícula total de su o sus establecimientos no superior a los 400 alumnos.
 § 5. Del contrato de uso de infraestructura para fines educacionales.
+TÍTULO V RÉGIMEN AL QUE SE SOMETERÁN LOS APORTES, DONACIONES O VENTAS DE LOS BIENES INMUEBLES DE LOS ESTABLECIMIENTOS EDUCACIONALES
+§ 1. Tratamiento tributario de los aportes o donaciones
+§ 2. Tratamiento tributario de las ventas
