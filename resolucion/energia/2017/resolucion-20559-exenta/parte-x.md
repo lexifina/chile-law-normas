@@ -1,0 +1,3 @@
+1° Apruébase la Instrucción Técnica RGR Nº 05/2017, de diseño y ejecución de las instalaciones de cogeneración eficiente conectadas a redes de distribución.
+2º El texto íntegro de la Instrucción Técnica RGR Nº 05/2017, de diseño y ejecución de las instalaciones de cogeneración eficiente conectadas a redes de distribución, forma parte de este documento y se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º La aplicación de la instrucción general señalada en el resuelvo 1º de la presente resolución comenzará a regir a partir de su fecha de su publicación en el Diario Oficial.
