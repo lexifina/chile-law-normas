@@ -1,0 +1,1 @@
+Artículo transitorio: Las solicitudes a que se refiere el artículo tercero numerales 1) y 2) del presente decreto, realizadas por los establecimientos educacionales para el año escolar 2018, tendrán un plazo de 30 días hábiles contados desde la publicación del presente reglamento para su presentación en la Secretaría Regional Ministerial de Educación respectiva.
