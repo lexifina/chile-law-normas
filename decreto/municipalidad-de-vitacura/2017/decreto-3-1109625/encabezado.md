@@ -1,0 +1,11 @@
+POSTERGA OTORGAMIENTO DE PERMISOS DE CONSTRUCCIÓN
+Núm. 3/2.170 Sección 1ª.- Vitacura, 12 de octubre de 2017.
+Vistos y considerando:
+1. La personería del Alcalde para representar al Municipio a partir del día 6 de diciembre de 2016, emanada de la Sentencia de Calificación y Escrutinio de la Comuna de Vitacura, de fecha 22 de noviembre de 2016 y Acta Complementaria de Proclamación de fecha 28 de noviembre de 2016, dictada por el 2º Tribunal Electoral de la Región Metropolitana y el decreto alcaldicio Sección 1a Nº 10/1.928 de fecha 13 de mayo de 2014, que establece el orden de subrogancia del Sr. Alcalde.
+2. La aprobación del Plan Regulador Comunal de Vitacura por resolución Nº 59 del 7 de diciembre del 1999 del Consejo Regional Metropolitano, publicado en el Diario Oficial del 30 de diciembre de 1999 y sus modificaciones posteriores.
+3. La aprobación del inicio de la tramitación de la Modificación al Plan Regulador Comunal "Actualización Artículo 43", por parte del Concejo Municipal en la Sesión Ordinaria Nº 916 de fecha 9 de agosto de 2017, singularizado en el acuerdo Nº 5077, y ratificado mediante decreto alcaldicio Nº 3/1.743 de fecha 16 de agosto de 2017.
+4. La necesidad de impedir transitoriamente la aprobación de permisos de construcción para usos de Equipamiento que contradigan sustancialmente lo propuesto por la Modificación "Actualización Artículo 43" en proceso.
+5. El ordinario alcaldicio Nº 3/470 de fecha 24 de agosto de 2017 mediante el cual el Alcalde solicita al Secretario Ministerial Metropolitano de Vivienda y Urbanismo, la postergación selectiva de los permisos de construcción solicitado para las zonas y Tipo de Uso señalados, según se indica en Plano Ilustrativo de Postergación Selectiva de Permisos que forma parte de esta solicitud.
+6. El ordinario Nº 4154 de fecha 2 de octubre de 2017 del Secretario Regional Ministerial de Vivienda y Urbanismo, mediante el cual informa favorablemente la Solicitud de Postergación de permisos en dos zonas de la comuna Z1 y Z2 por Modificación al PRC-Vitacura "Actualización Artículo 43" según Plano Ilustrativo de Postergación Selectiva de Permisos.
+7. Lo dispuesto en los artículos 117 de la Ley General de Urbanismo y Construcciones y 1.4.18 de la Ordenanza General de Urbanismo y Construcciones .
+Decreto:
