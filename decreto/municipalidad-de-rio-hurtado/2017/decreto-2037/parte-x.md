@@ -1,0 +1,4 @@
+1. Procédase a iniciar estudio de expropiación sobre una parte del inmueble rural ubicado en la localidad de Tabaqueros, inscrito a fojas 2298, Nº3272 del registro de propiedad del Conservador de Bienes Raíces de Ovalle, correspondiente al año 2015, rol de avalúo Nº3004-10 de la comuna de Río Hurtado;
+2. Establécese que la superficie a expropiar corresponde a 6.093 metros cuadrados;
+3. Publíquese el presente acto, en extracto, en el Diario Oficial;
+4. Procédase a requerir la anotación de la presente resolución al margen de la respectiva inscripción de dominio e inscríbase en el Registro de Interdicciones y Prohibiciones de enajenar del Conservador de Bienes Raíces de Ovalle, bastando la presentación de copia autorizada de ésta, de conformidad con lo establecido en el artículo 2º inciso tercero del decreto ley Nº2.186 de 1978.
