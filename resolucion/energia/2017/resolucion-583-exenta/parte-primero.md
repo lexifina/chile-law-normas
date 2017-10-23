@@ -1,0 +1,2 @@
+Artículo primero: Modifícase la resolución exenta CNE Nº 18, de 10 de enero de 2017 , que establece normas procedimentales estrictamente necesarias para el primer proceso de planificación anual de la transmisión a realizarse conforme a lo dispuesto en la ley Nº 20.936, correspondiente al año 2017, modificada por las resoluciones exentas Nº 187, de fecha 18 de abril de 2017 y Nº 440, de 11 de agosto del mismo año, en el siguiente sentido:
+- Reemplázase en su artículo 7º , la fecha "31 de octubre de 2017", por "15 de noviembre de 2017".
