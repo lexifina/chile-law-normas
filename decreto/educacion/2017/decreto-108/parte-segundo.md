@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto Nº 8.143, de 1980, del Ministerio de Educación Pública , que Reglamenta Requisitos de Adquisición y Pérdida del Reconocimiento de Cooperador de la Función Educacional del Estado a Establecimientos de Educación Particular.
