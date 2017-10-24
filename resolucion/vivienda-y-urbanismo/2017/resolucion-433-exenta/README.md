@@ -1,0 +1,6 @@
+# Resolución 433 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: SELECCIONA; DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DE LOS RÍOS; AUTORIZA SUBSIDIO BASE MÁS COMPLEMENTARIOS Y ADICIONALES; APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS; FIJA NÚMERO DE COPROPIEDADES, CORRESPONDIENTE AL SEGUNDO PROCESO DE SELECCIÓN, DEL LLAMADO EXTRAORDINARIO 2017, A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN AL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1109715&idVersion=2017-10-24>
+- Date: 2017-10-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de octubre de 2017 (2017-10-24); publicada en el Diario Oficial el 24 de octubre de 2017, promulgada el 13 de octubre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
