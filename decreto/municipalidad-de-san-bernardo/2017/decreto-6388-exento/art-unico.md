@@ -1,0 +1,10 @@
+Artículo único:
+Enmiéndese el Plan Regulador Comunal de San Bernardo y Localidad de Lo Herrera, aprobado por Acuerdo del Concejo Municipal Nº 724, de fecha 27 de julio de 2004, promulgado por decreto alcaldicio Nº 3.855, de fecha 2 de mayo de 2006 , y publicado en el Diario Oficial con fecha 13 de junio de 2006, sus modificaciones y enmiendas posteriores, en el sentido de aplicar la enmienda al artículo 56 de su Ordenanza Local, en el siguiente sentido:
+1°.- Reemplácese en el Título IV, Capítulo 2 "Zonificación y Normas Específicas del Área Urbana de la Comuna de San Bernardo", artículo 56, Zona ZU 1.2 Centro, en el Título sobre "Condiciones de Subdivisión y Edificación", los parámetros que se indican por los siguientes valores:
+b.2 Coeficiente Constructibilidad:
+Residencial: 2,1
+Equipamiento: 1,47
+b.6 Rasantes y distanciamiento: El ángulo de las
+rasantes con respecto al plano horizontal,
+expresado en grados sexagesimales, será de 60º.
+b.10 Densidad Bruta Máxima: 1.120 Hab/Ha.
