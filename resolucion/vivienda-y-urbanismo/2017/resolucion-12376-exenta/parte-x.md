@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer un cargo de Jefe de Departamento Provincial Linares, grado 6 EUR, dependiente del Servicio de Vivienda y Urbanización Región del Maule, con desempeño en la ciudad de Linares, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de diciembre de 2016.
