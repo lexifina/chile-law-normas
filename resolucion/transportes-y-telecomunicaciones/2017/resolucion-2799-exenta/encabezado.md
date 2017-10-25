@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIÓN Nº 613 EXENTA, DE 2007, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, QUE FIJA LAS PAUTAS GENERALES PARA LA ACREDITACIÓN DE LAS CONDICIONES DE SEGURIDAD Y CRITERIOS DE CONSTRUCCIÓN DE LAS CARROCERÍAS DE BUSES DESTINADOS A PRESTAR SERVICIOS INTERURBANOS DE TRANSPORTE PÚBLICO DE PASAJEROS
+Núm. 2.799 exenta.- Santiago, 4 de octubre de 2017.
+Visto:
+Lo dispuesto en el artículo 32° número 6° de la Constitución Política de la República de Chile; en la ley Nº 18.059; en el artículo 3° de la ley Nº 18.696; en el artículo 62 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.290, de Tránsito; en los decretos Nº 212 de 1992, Nº 80 de 2004, Nº 175 de 2006, Nº 158 de 2013 y Nº 190 de 2017, en la resolución exenta Nº 613 de 2007, todos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; en la resolución N° 1.600, de 2008, de la Contraloría General de la República y demás normativa aplicable.
+Considerando:
+1. Que la resolución exenta Nº 613, de 2007, señalada en el Visto, fija las pautas generales para la acreditación de las condiciones de seguridad y criterios de construcción de las carrocerías de buses destinados a prestar servicios interurbanos de transporte público de pasajeros.
+2. Que el decreto supremo Nº 158, de 2013, señalado en el visto, fue modificado por el decreto supremo Nº 190, de 2017, estableciéndose requisitos técnicos mínimos para los buses con que se presten servicios interurbanos de transporte público de pasajeros, cuya longitud exceda los 14,00 m de largo sin superar los 15,00 m, y que sean distintos de aquellos buses denominados de dos pisos.
+3. Que, en virtud de lo anterior, resulta necesario actualizar las pautas indicadas en la resolución exenta Nº 613, de 2007.
+Resuelvo:
