@@ -1,0 +1,1 @@
+2º.- Remítase copia de este decreto, y copia del Texto Aprobatorio, que son parte de esta modificación, al Conservador de Bienes Raíces, a la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región Metropolitana de Santiago y a su respectiva División de Desarrollo Urbano.
