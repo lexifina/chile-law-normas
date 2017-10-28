@@ -24,9 +24,9 @@ Primer Orden de Subrogancia: Ríos Canepa Rodrigo, RUT: 9.601.432-5, Contrata, P
 Segundo Orden de Subrogancia: Pérez Espinoza Denise de los Ángeles, RUT: 9.124.920-0, Contrata, Fiscalizador, Grado 11° EOF.
 Tercer Orden de Subrogancia: Núñez Córdova Pablo Ananías, RUT: 9.856.324-5, Contrata, Profesional, Grado 11° EOF.
 Dirección Regional del Maule:
-Primer Orden de Subrogancia: Romero Meza Hernán Rodrigo, RUT: 13.373.345-0, Contrata, Profesional, Grado 11° EOF.
-Segundo Orden de Subrogancia: Arenas Caroca Paola Andrea, RUT: 13.304.518-K, Contrata, Profesional, Grado 11° EOF.
-Tercer Orden de Subrogancia: Alarcón Martínez Mahlon Booz, RUT: 13.721.973-5, Contrata, Profesional, Grado 12° EOF.
+Primer Orden de Subrogancia: Araya Valenzuela, Carolina Alejandra, RUT: 15.137.954-0, Contrata, Profesional, grado 11° E.O.F.
+Segundo Orden de Subrogancia: Arenas Caroca, Paola Andrea, RUT: 13.304.518-K, Contrata, Profesional, grado 11° E.O.F.
+Tercer Orden de Subrogancia: Alarcón Martínez, Mahlon Booz, RUT: 13.721.973-5, Contrata, Profesional, grado 12° E.O.F.
 Dirección Regional del Biobío:
 Primer Orden de Subrogancia: Hyde Toro Geraldine Eunice, RUT: 9.836.047-6, Contrata, Profesional, Grado 11° EOF.
 Segundo Orden de Subrogancia: Castillo Castillo Eduardo Antonio, RUT: 11.900.376-8, Contrata, Fiscalizador, Grado 11° EOF.
@@ -52,14 +52,14 @@ Primer Orden de Subrogancia: Pollard Santander Paola Alejandra, RUT: 11.940.095-
 Segundo Orden de Subrogancia: Espinaza Díaz Isabel del Carmen, RUT: 12.545.232-9, Contrata, Fiscalizador, Grado 11° EOF.
 Tercer Orden de Subrogancia: Farfán Garrido Álvaro Patricio, RUT: 15.939.322-4, Contrata, Profesional, Grado 11º EOF.
 Dirección Regional de Los Ríos:
-Primer Orden de Subrogancia: González Carrasco Cruz Yoana, RUT: 11.396.375-1, Contrata, Profesional, Grado 12° EOF.
-Segundo Orden de Subrogancia: Cárdenas Fuentealba Herta Elizabeth, RUT: 12.747.209-2, Contrata, Profesional, Grado 11° EOF.
-Tercer Orden de Subrogancia: Cofré Monsalve Marcial Edgardo, RUT: 12.993.999-0, Contrata, Profesional, Grado 11° EOF.
+Primer Orden de Subrogancia: Cárdenas Fuentealba, Herta Elizabeth, RUT: 12.747.209-2, Contrata, Profesional, grado 11° E.O.F.
+Segundo Orden de Subrogancia: Cofré Monsalve, Marcial Edgardo, RUT: 12.993.999-0, Contrata, Profesional, grado 11° E.O.F.
+Tercer Orden de Subrogancia: González Carrasco, Cruz Yoana, RUT: 11.396.375-1, Contrata, Profesional, grado 12° E.O.F.
 Dirección Regional de Arica y Parinacota:
 Primer Orden de Subrogancia: Manzano Manzano Gloria Virginia, RUT: 13.411.506-8, Contrata, Fiscalizador, Grado 11° EOF.
 Segundo Orden de Subrogancia: Díaz Valenzuela Raúl Ignacio, RUT: 13.441.369-7, Contrata, Profesional, Grado 11° EOF.
 Tercer Orden de Subrogancia: Meza Olivares Luis Marcelo, RUT: 10.760.633-5, Contrata, Profesional, Grado 12° E.O.F.
 2° Déjese constancia que quienes son designados en calidad de subrogantes para los cargos de Directores Regionales de esta Superintendencia, actualmente cuentan con funciones directivas, según consta en la resolución exenta N° 57, de fecha 11 de enero de 2017, de la Superintendencia de Educación, pudiendo ejercer todas las facultades propias y delegadas que correspondan al cargo y mientras dure la subrogancia.
 3° Dispóngase que el nuevo orden de subrogancia comenzará a regir a contar de la fecha de la presente resolución.
-4° Déjase sin efecto todas las resoluciones exentas N° 863/2013; 1.430/2015 ; 162/2015; 1.796/2015; 1.207/2016 y 2.358/2016.
+4° Déjase sin efecto todas las resoluciones exentas N° 863/2013; 1.430/2015; 162/2015; 1.796/2015; 1.207/2016 y 2.358/2016.
 5° Publíquese, la presente resolución exenta en el Diario Oficial.
