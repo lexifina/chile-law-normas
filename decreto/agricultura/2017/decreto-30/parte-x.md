@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 17 de agosto de 2017, la renuncia voluntaria presentada por don Jorge Céspedes Pozo, RUT 13.350.724-8, a su cargo de Secretario Regional Ministerial de Agricultura de la Región del Maule, titular de la Planta Directivos, grado 4º EUS, aprobado mediante decreto Nº 59, de 2014, del Ministerio de Agricultura.
+2.- Déjese establecido que la persona citada en el párrafo precedente, no se encuentra sometida a Sumario Administrativo.
