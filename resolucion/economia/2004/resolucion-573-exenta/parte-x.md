@@ -1,1 +1,0 @@
-Por resolución exenta Nº 573, de 26 de febrero de 2004 de esta Subsecretaría, autorízase a CORPESCA S.A. para ampliar actividades pesqueras extractivas con la nave "Eperva 56", en el área marítima de la I y II Regiones, por fuera del área de reserva artesanal, con cerco, sobre el recurso hidrobiológico Jibia Dosidicus gigas.
