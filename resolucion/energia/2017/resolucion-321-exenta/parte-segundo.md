@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución deberá publicarse en el Diario Oficial y estar disponible en forma permanente y gratuita para todos los interesados en formato Portable Document Format (*.pdf), en el sitio web de la Comisión Nacional de Energía (www.cne.cl).
