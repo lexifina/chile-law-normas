@@ -1,0 +1,3 @@
+Extracto publicado en Diario Oficial
+Por decreto exento Nº 1.971, de 20 de octubre de 2017, del Ministerio de Transportes y Telecomunicaciones se modificaron, en los términos que indica, los artículos 1º, 2º bis y 7º, y se incorporó un nuevo artículo 8º al decreto Nº 122, de 1991, del mismo origen, que "Fija requisitos dimensionales y funcionales a vehículos que presten servicios de locomoción colectiva urbana que indica". Texto íntegro del decreto extractado se publicará en la página web del Directorio de Transporte Público Metropolitano www.dtpm.gob.cl.-
+Paola Tapia Salas, Ministra de Transportes y Telecomunicaciones.
