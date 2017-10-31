@@ -1,0 +1,1 @@
+ARTÍCULO TRANSITORIO: lo dispuesto en el punto N° 2 de la letra i); el literal a5.7), incorporado por el punto N° 11, del literal m) y los requisitos del punto N° 4 de la letra r), todos del artículo único, entrarán en vigencia en el plazo de 3 meses contado desde la publicación del presente decreto.
