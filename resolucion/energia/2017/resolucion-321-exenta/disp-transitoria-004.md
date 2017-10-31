@@ -1,0 +1,1 @@
+Artículo cuarto.- Las empresas distribuidoras deberán remitir en la fecha de entrada en vigencia la presente resolución, el primer listado de lugares de acopio por región a que se refiere el artículo 23º de la presente resolución.
