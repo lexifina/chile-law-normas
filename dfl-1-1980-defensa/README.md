@@ -1,6 +1,6 @@
 # DFL 1: ESTATUTO DEL PERSONAL DE POLICIA DE INVESTIGACIONES DE CHILE.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3393&idVersion=2015-01-01>
-- Date: 2015-01-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de enero de 2015 (2015-01-01))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3393&idVersion=2017-10-31>
+- Date: 2017-10-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de octubre de 2017 (2017-10-31))
 - Text layer: html
-- Units: 176
+- Units: 177
