@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de voz sobre internet, otorgada a la empresa Connectus Limitada, RUT Nº 76.517.351-5, con domicilio en Hernando de Magallanes Nº 973, Local 14F de la comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar la ubicación del nodo a la dirección Hernando de Magallanes Nº 973, Local 14F, comuna de Las Condes, Región Metropolitana, de la concesión otorgada por decreto supremo Nº 22 de 2016.
+Las demás características técnicas, no consideradas en la presente solicitud de modificación permanecerán inalterables, de conformidad a lo autorizado en el decreto supremo del Ministerio de Transportes y Telecomunicaciones señalado en párrafo precedente.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
