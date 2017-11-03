@@ -1,0 +1,1 @@
+Artículo segundo. Entiéndase incorporado al presente Reglamento el Apéndice N° 1, que contiene todas las figuras a que hacen referencia el artículo precedente, y el Apéndice N° 2, en que se incluyen los anexos referidos en los mismos. Ambos apéndices se publicarán en una edición especial de los Boletines Oficiales de las respectivas instituciones de las Fuerzas Armadas.
