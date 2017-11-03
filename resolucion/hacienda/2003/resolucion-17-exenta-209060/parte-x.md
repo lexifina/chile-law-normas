@@ -1,4 +1,0 @@
-1.- Agrégase, la siguiente frase en el segundo párrafo del resolutivo Nº12, y en el primer párrafo del resolutivo Nº13, ambos de la Res. Ex. Nº1, publicada en extracto en el Diario Oficial del 09.01.2003, después del punto aparte de cada uno de tales párrafos:
-"Excepcionalmente para el Año Tributario 2003, esta declaración podrá presentarse hasta el día 18 de abril de 2003".
-2.- Sustitúyese el anexo Nº2 de la resolución exenta Nº1, publicada en el Diario Oficial del 09.01.2003, sobre "Instrucciones Formulario 1854 Declaración Jurada de Exención de Impuesto Adicional Art. 59 Nº2", por el anexo Nº1 de la presente resolución.
-3.- El texto íntegro de esta resolución está publicado en extenso en la página Web del Servicio de Impuestos Internos en Internet www.sii.cl y será publicado en el Boletín del Servicio del mes de abril del año 2003.-
