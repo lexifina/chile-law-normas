@@ -1,3 +1,4 @@
+Sobre instituciones nacionales patrimoniales dependientes del Servicio Nacional del Patrimonio Cultural
 Núm. 5,200.- Santiago, 18 de Noviembre de 1929.- En uso de las facultades que me confiere la ley N.o 4,659 de 17 de Setiembre del presente año y considerando:
 1.o- Que las bibliotecas, los archivos y los museos tienen funciones semejantes y finalidades comunes, ya que coleccionan, ordenan y dan a conocer los elementos destinados a la investigación y a la divulgación de la cultura;
 2.o- Que estos servicios, en su conjunto constituyen el núcleo oficial de los conocimientos que acumula un pueblo;
