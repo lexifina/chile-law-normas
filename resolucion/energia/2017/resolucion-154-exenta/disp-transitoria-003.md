@@ -1,1 +1,1 @@
-Artículo tercero: La presente resolución deberá estar disponible a más tardar el día hábil siguiente al de su publicación en el Diario Oficial, en forma permanente y gratuita para todos los interesados en formato portable Document Format (*.pdf), en el sitio web de la Comisión Nacional de Energía www.cne.cl.
+Artículo tercero: La presente resolución se aplicará, de acuerdo a lo establecido en el artículo vigésimo transitorio de la ley N° 20.936, hasta la entrada en vigencia del respectivo reglamento de la Ley General de Servicios Eléctricos.
