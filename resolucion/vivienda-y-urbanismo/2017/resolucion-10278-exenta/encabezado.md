@@ -1,0 +1,10 @@
+REVOCA RESOLUCIÓN N° 3.392 EXENTA (V. Y U.), DE 2015, Y RESOLUCIÓN N° 4.162 EXENTA (V. Y U.), DE 2016, Y APRUEBA PROCEDIMIENTO DE APLICACIÓN PRÁCTICA DEL PROGRAMA DE CONSERVACIÓN DE PARQUES URBANOS REGLAMENTADO POR EL DECRETO SUPREMO N° 112 (V. Y U.), DE 2014
+Santiago, 28 de agosto de 2017.- Hoy se resolvió lo que sigue:
+Núm. 10.278 exenta.
+Vistos:
+Lo dispuesto en la ley N° 16.391 que crea el Ministerio de Vivienda y Urbanismo; el DL N° 1.305 de 1976, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo; artículo 61 de la Ley N° 19.880, sobre Bases de los Procedimientos Administrativos; el DS N° 112 (V. y U.), de 2014 , que reglamenta el Programa de Conservación de Parques Urbanos; la resolución exenta N° 3.392 (V. y U.), de 2015 que Fija el Procedimiento de Aplicación Práctica del Programa de Conservación de Parques Urbanos, y sus modificaciones; la resolución N° 1.600 de Contraloría General de la República, que fija normas de exención de trámite de toma de razón, y
+Considerando:
+1° Que en cumplimiento a lo dispuesto en el artículo 7 del DS N° 112 (V. y U.), de 2014, mediante la resolución exenta N° 3.392 (V. y U.), de 2015, modificada por la resolución exenta N° 4.162 (V. y U.), de 2016, se aprobó el Procedimiento de Aplicación Práctica del Programa de Conservación de Parques Urbanos, estableciéndose los requisitos de postulación a las iniciativas, los criterios de selección, la determinación de los antecedentes requeridos para las postulaciones, y todos aquellos actos y operaciones necesarios para la aplicación práctica del Programa;
+2° Que en la aplicación práctica del procedimiento indicado en el considerando precedente, se han observado aspectos que dan cuenta de la conveniencia de mejorar los procesos de postulación, de selección e implementación del Programa de Conservación de Parques Urbanos;
+3° Que, por lo antes expuesto, queda debidamente justificado el ejercicio de la potestad revocatoria por parte de este Ministerio, debiendo proceder en consecuencia, a dictar la siguiente
+Resolución:
