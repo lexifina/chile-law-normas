@@ -1,2 +1,0 @@
-Extracto de resolución Ex. SII Nº 28 del 5 de abril de 2016, que establece la forma y oportunidad en que los contribuyentes que invoquen la exención de Impuesto Adicional establecida en el Nº 2 del inciso cuarto del artículo 59 de la Ley sobre Impuesto a la Renta , deberán informar sus operaciones por los años tributarios 2011 al 2015; y modifica resolución Ex. SII Nº 1, de 2003.
-El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el boletín del SII del mes de abril, de 2016.
