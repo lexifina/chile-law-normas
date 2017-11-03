@@ -1,0 +1,1 @@
+Artículo tercero. Autorízase al Estado Mayor Conjunto en su calidad de órgano de coordinación y de trabajo del Consejo de Condecoraciones para las Fuerzas Armadas y la Defensa Nacional, para editar texto actualizado, coordinado, concordado y sistematizado del DS (G) N° 461, de 2016, y sus anexos.
