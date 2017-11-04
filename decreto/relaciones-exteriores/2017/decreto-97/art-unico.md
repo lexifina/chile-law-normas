@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Protocolo por el que se Enmienda el Acuerdo sobre los Aspectos de los Derechos de Propiedad Intelectual Relacionados con el Comercio", adoptado en Ginebra, el 6 de diciembre de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
