@@ -1,0 +1,6 @@
+# Resolución 12682 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 6.356 EXENTA, DE FECHA 18 DE MAYO DE 2017, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES A LAS REGIONES QUE INDICA, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES A FAMILIAS QUE CUENTEN CON PROYECTO APROBADO, EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, DEL TÍTULO II DEL PROGRAMA DE HABITABILIDAD RURAL REGULADO POR EL DS 10 (V. Y U.), DE 2015, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1110188&idVersion=2017-11-04>
+- Date: 2017-11-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de noviembre de 2017 (2017-11-04); publicada en el Diario Oficial el 4 de noviembre de 2017, promulgada el 26 de octubre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
