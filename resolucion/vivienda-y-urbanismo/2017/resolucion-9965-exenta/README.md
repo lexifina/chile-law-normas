@@ -1,6 +1,6 @@
 # Resolución 9965 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.535 EXENTA (V. Y U.), DE 2017, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS, Y LAS RESOLUCIONES N° 5.834, 7.548 Y 8.969, TAMBIÉN DE VIVIENDA Y URBANISMO DEL AÑO 2017, QUE APRUEBAN SELECCIONES DE MARZO, ABRIL Y MAYO RESPECTIVAMENTE, Y APRUEBA PROYECTOS SELECCIONADOS, CORRESPONDIENTE AL MES DE JUNIO DEL AÑO 2017
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106935&idVersion=2017-08-26>
-- Date: 2017-08-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de agosto de 2017 (2017-08-26); publicada en el Diario Oficial el 26 de agosto de 2017, promulgada el 21 de agosto de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106935&idVersion=2017-11-04>
+- Date: 2017-11-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de noviembre de 2017 (2017-11-04))
 - Text layer: html
 - Units: full text (no article headings found)
