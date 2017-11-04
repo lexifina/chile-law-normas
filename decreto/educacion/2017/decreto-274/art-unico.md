@@ -1,0 +1,1 @@
+Artículo único.- Declárase monumento nacional en la categoría de monumento histórico, las 42 obras artísticas de Violeta Parra, ubicadas en el Museo de Violeta Parra, situado en Avenida Vicuña Mackenna Nº 37, comuna y provincia de Santiago, Región Metropolitana, que a continuación se indican:
