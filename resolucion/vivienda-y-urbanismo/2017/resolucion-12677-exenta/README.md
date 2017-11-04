@@ -1,0 +1,6 @@
+# Resolución 12677 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 1.012 EXENTA (V. Y U.), DE FECHA 16 DE FEBRERO DE 2017, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2017, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1110183&idVersion=2017-11-04>
+- Date: 2017-11-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de noviembre de 2017 (2017-11-04); publicada en el Diario Oficial el 4 de noviembre de 2017, promulgada el 26 de octubre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
