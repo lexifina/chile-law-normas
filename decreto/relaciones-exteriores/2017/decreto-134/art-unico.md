@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y Hungría relativo a un Programa de Vacaciones y Trabajo, suscrito en Budapest, el 18 de agosto de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
