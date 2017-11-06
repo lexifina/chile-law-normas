@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el día 31 de octubre de 2017 hasta el día 31 de marzo de 2018, la circulación de todo tipo de vehículos motorizados en calle Violeta Parra, entre Av. Santa Rosa y Almirante Latorre, comuna de La Pintana.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con la construcción del proyecto "Reposición de calzadas calle General Francisco Franco (actual Violeta Parra), La Pintana" y, aquellos vehículos que requieran ingresar o egresar hacia o desde su lugar de residencia o estacionamiento habitual.
+2.- Dese estricto cumplimiento a todas las especificaciones establecidas en el Ord. SM/AGD/Nº 8.086, de 12 de octubre de 2017, de esta Secretaría Regional Ministerial.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
