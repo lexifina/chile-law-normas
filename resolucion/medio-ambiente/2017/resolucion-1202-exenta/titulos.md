@@ -1,0 +1,1 @@
+1. Díctense Instrucciones generales sobre registro y reporte del estado de avance del Plan de Descontaminación Atmosférica por MP2,5 y MP10 para las comunas de Temuco y Padre Las Casas, en los términos establecidos a continuación:
