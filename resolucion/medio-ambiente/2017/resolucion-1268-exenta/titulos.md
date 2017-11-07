@@ -1,0 +1,1 @@
+1. Díctese Instrucciones generales sobre registro y reporte del estado de avance del Plan de Descontaminación Atmosférica para las comunas de Chillán y Chillán Viejo, en los términos establecidos a continuación:
