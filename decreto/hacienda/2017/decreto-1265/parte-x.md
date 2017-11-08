@@ -1,0 +1,2 @@
+Nómbrase, a contar desde la fecha del presente decreto, a doña Macarena del Carmen Lobos Palacios, RUT N° 10.315.314-K, en el cargo de Subsecretaria de Hacienda, del Escalafón Autoridades de Gobierno, grado C de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda.
+Por razones impostergables de buen servicio, la persona antes individualizada asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
