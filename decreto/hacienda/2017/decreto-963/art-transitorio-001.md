@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Derógase el decreto supremo Nº 690, de 2012, del Ministerio de Hacienda , que estableció el Reglamento Especial de Calificaciones de la Dirección de Compras y Contratación Pública una vez finalizado el proceso calificatorio que se encuentre en curso.
