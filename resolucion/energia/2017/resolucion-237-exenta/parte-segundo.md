@@ -1,1 +1,0 @@
-Artículo segundo: Comuníquese la presente resolución al Ministerio de Energía, a las empresas concesionarias de servicio público de distribución y a los usuarios no sometidos a regulación de precios que hagan uso del servicio de transporte mediante instalaciones de distribución o tengan interés en él, y publíquese en forma íntegra en el Diario Oficial.
