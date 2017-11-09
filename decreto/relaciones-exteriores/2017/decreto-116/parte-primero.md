@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución 2.356 (2017), de 2 de junio de 2017 y sus anexos I y II, aprobada por el Consejo de Seguridad de la Organización de las Naciones Unidas, relativa a la República Democrática de Corea.
