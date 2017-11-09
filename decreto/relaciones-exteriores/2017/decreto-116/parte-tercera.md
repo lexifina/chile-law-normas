@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de la resolución 2.356 (2017), del Consejo de Seguridad de la Organización de las Naciones Unidas, de 2 de junio de 2017, y sus anexos I y II, se publicará en el Diario Oficial.
