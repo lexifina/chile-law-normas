@@ -1,0 +1,1 @@
+Artículo segundo: Para los efectos del cumplimiento de lo dispuesto en el nuevo artículo primero transitorio que esta resolución incorpora, notifícase la presente resolución al Director Ejecutivo del Coordinador Independiente del Sistema Eléctrico Nacional mediante su envío por correo electrónico.
