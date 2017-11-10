@@ -1,0 +1,3 @@
+Modifiquese la resolución exenta Nº 4.460, de 2013 , citada en la letra c) de los Vistos, en el siguiente sentido:
+Artículo 1º: Elimínese, en el primer inciso del artículo 1º , el texto ", sobre 3.000 metros respecto del suelo, en el espacio aéreo nacional".
+Artículo 2º: En el artículo 2º , elimínese en el primer inciso el texto ", en ambos casos por encima de 3.000 metros de altura sobre el nivel del suelo y" y reemplácese el texto del tercer inciso por "Además, en la banda 14,0 - 14,5 GHz, las estaciones terrenas de aeronave del servicio móvil aeronáutico por satélite con categoría secundaria pueden funcionar con estaciones espaciales del servicio fijo por satélite.".
