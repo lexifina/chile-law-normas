@@ -9,7 +9,11 @@ Organismo Fitosanitario Oficial (Senasa).
 siguientes artrópodos: Pseudaulacaspis
 pentagona y Parlatoria oleae (Hem.
 Diaspididae).
-1.3 ELIMINADO.
+1.3 El material vegetal procede de plantas madres que
+fueron inspeccionadas y analizadas (especificar
+técnica de diagnóstico) en el momento óptimo para
+la detección de la plaga y encontrado libre de
+Xylella fastidiosa.
 2. Además, el material deberá venir libre de suelo y haber sido sometido a un tratamiento de desinfectación contra insectos y ácaros, con productos efectivos para estas plagas, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizada.
 3. Cada partida será inspeccionada por el Servicio en el puerto de ingreso para la verificación física y documental de los requisitos fitosanitarias establecidos. Si durante la inspección se detectan plagas distintas a las mencionadas en esta resolución, se evaluará mediante un Análisis de Riesgo de Plagas (ARP), si las mismas cumplen con el criterio de Plaga Reglamentada, aplicándose las medidas fitosanitarias de manejo de riesgo, acordes con el riesgo identificado.
 4. La totalidad del material deberá cumplir con régimen de Cuarentena de Post-Entrada, instancia en que se realizarán los controles oficiales tendientes a la verificación de ausencia de Plagas Reglamentadas.
