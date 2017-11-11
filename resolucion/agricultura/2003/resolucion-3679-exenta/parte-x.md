@@ -24,6 +24,12 @@ Scirtothrips citri (Thys. Tripidae),
 Pseudococcus comstocki (Hem. Pseudococcidae),
 Aleurocanthus woglumi (Hem. Aleyrodidae),
 Eotetranychus yumensis (Ac. Tetranychidae).
+2.5 El material vegetal procede de plantas
+madres que fueron inspeccionadas y
+analizadas mediante (especificar técnica
+de diagnóstico) en el momento óptimo para
+la detección de la plaga, y encontradas
+libres de Xylella fastidiosa.
 3. Las ramillas o púas deben haber sido
 sometidas a un tratamiento de desinfestación
 contra insectos y ácaros, con productos
