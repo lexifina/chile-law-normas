@@ -3,6 +3,7 @@
 2.1. El material procede de un programa de producción bajo certificación oficial o de Viveros o Centros Repositorios de germoplasma, que se encuentren bajo el control del organismo fitosanitario oficial del país exportador.
 2.2. Además, se debe indicar en el Certificado Fitosanitario las siguientes declaraciones adicionales, que a continuación se señalan:
 .
+- El material vegetal procede de plantas madres que fueron inspeccionadas y analizadas mediante (especificar técnica de diagnóstico) en el momento óptimo para la detección de la plaga, y encontradas libres de Xylella fastidiosa.
 3. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente al tratamiento, el producto, tipo de aplicación y dosis utilizadas.
 4. Adicionalmente. el material deberá cumplir con los siguientes requisitos fitosanitarios que se verificarán en la inspección fitosanitaria en el puerto de ingreso:
 . Libre de suelo.
