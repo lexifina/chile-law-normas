@@ -1,0 +1,4 @@
+1. Modifíquese la resolución Nº 2.297, de 2005 que establece regulaciones para la importación de plantas, estacas y ramillas de Juglans regia (Nogal europeo), procedente de Argentina, en lo siguiente:
+1.1 Agréguese en el resuelvo Nº 1, el nuevo punto 1.3: "1.3 El material vegetal procede de plantas madres que fueron inspeccionadas y analizadas (especificar técnica de diagnóstico) en el momento óptimo para la detección de la plaga y encontrado libre de Xylella fastidiosa.".
+2. La presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
+Sin perjuicio de lo anterior, exceptúense de su cumplimiento aquellos envíos que al momento de la publicación de la presente resolución se encontraban en viaje hacia Chile, en cuyo caso deberán cumplir con los análisis respectivos durante el desarrollo de la cuarentena de posentrada.
