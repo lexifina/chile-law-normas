@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- como miembro suplente representante de este ministerio en el aludido consejo, a doña Alejandra Dagnino Elissetche, cédula nacional de identidad Nº 8.701.042-2, por un período de dos años a contar de esta fecha.
