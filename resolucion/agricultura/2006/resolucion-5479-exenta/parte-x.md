@@ -205,11 +205,17 @@ Estacas sin adecuados o métodos equivalentes y
 enraizar encontradas libres de Peach rosette mosaic
 virus, indicando la técnica analítica
 utilizada en el diagnóstico de la plaga.
+. El material vegetal procede de plantas
+madres que fueron inspeccionadas y
+analizadas mediante (especificar
+técnica de diagnóstico) en el momento
+óptimo para la detección de la plaga,
+y encontradas libres de Xylella
+fastidiosa.
 * El material procede de plantas madres que
 han sido inspeccionadas durante el último
 período de crecimiento activo y
-encontradas libres de Guignardia bidwellii
-yXylella fastidiosa.
+encontradas libres de Guignardia bidwellii.
 * El lugar de producción fue oficialmente
 inspeccionado durante el último período
 de crecimiento activo y encontrado libre
@@ -254,6 +260,8 @@ identificando el nombre del Condado y
 Estado de Estados Unidos y además indicará
 que el envío se encuentra libre de Lobesia
 botrana (Lep: Tortricidae).
+. Arándano (Vaccinium corymbosum)
+. Palto (Persea americana).
 2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
 3. Adicionalmente, el material deberá cumplir con los siguientes requisitos sanitarios que se verificarán en la inspección fitosanitaria en el Puerto de ingreso:
 * Libre de suelo y desprovisto de flores y restos de frutos.
