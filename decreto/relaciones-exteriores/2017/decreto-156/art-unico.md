@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Reino de Marruecos sobre el Establecimiento del "Centro Cultural Mohammed VI para el Diálogo de las Civilizaciones" en Coquimbo, Chile", firmado en Santiago, el 24 de agosto de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
