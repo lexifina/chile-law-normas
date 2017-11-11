@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Rodrigo Krell Loy como representante del Ministerio de Economía, Fomento y Turismo en la Comisión Técnica de conformidad a lo dispuesto en el artículo 4º de la ley Nº 18.634.
