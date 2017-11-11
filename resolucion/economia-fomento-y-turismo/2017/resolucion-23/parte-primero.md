@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Jorge Rodríguez Grossi, cédula nacional de identidad Nº 5.141.013-0 -en reemplazo de don Luis Felipe Céspedes Cifuentes-, como miembro titular representante de este ministerio ante el referido Consejo Estratégico del Comité de Innovación en el Sector Público, por un período de dos años a contar de esta fecha.
