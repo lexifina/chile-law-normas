@@ -1,0 +1,4 @@
+1.- Modifíquese la resolución 272/1.049, de 28 de junio de 2017 , en el siguiente sentido:
+a. En la letra c) del numeral 2, reemplácese la frase "la elaboración" por "el estudio".
+b. Agréguese a la nómina de instituciones convocadas del numeral 3, a continuación del Servicio de Evaluación Ambiental, un o una representante del Ministerio de Agricultura, un o una representante del Ministerio de Vivienda, Urbanismo y Reconstrucción, un o una representante del Ministerio de Obras Públicas y un o una representante de la Unidad de Participación Ciudadana del Ministerio Secretaría General de Gobierno.
+2.- Ofíciese al Ministerio de Agricultura, al Ministerio de Vivienda, Urbanismo y Reconstrucción y al Ministerio de Obras Públicas, a fin de solicitar la designación de los respectivos representantes, quienes serán convocados a la próxima sesión ordinaria.
