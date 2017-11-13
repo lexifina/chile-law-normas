@@ -1,0 +1,4 @@
+1° Autorízase a la empresa EDT Servicios Industriales Ltda., RUT: 76.671.960-0, representada legalmente por el Sr. Eliseo Díaz Torres, domiciliada en Parcela 39, Los Suspiros Lote 1, Rancagua, como Organismo Técnico de Inspección para la inspección periódica de estanques de presión para almacenamiento de GLP, en servicio.
+2° El profesional del Organismo Técnico responsable ante la SEC, es:
+. Miguel Yáñez Rojas, RUT: 5.586.623-6
+3° La presente resolución sólo será válida mientras el Organismo Técnico de Inspección cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes y con los antecedentes tenidos a la vista por esta Superintendencia, y que se señalan en el cuerpo de ésta. Cualquier modificación sobre el particular, deberá ser informada oportunamente a esta Superintendencia, por el interesado, para su evaluación.
