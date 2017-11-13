@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 4 de abril de 2017, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Los Ríos de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 4 de la EUS a don Enrique Leonardo Cáceres Mendoza, RUT 9.599.639-6.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
