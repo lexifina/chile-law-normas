@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de julio de 2017, la renuncia voluntaria presentada por don Mario Hernán González Rebolledo, RUT 9.226.795-4, al cargo de Secretario Regional Ministerial de Gobierno de la Región de La Araucanía, funcionario de planta, grado 6 de la EUS.
