@@ -2,7 +2,7 @@
 2.- Serán objetivos de esta mesa de trabajo:
 a. Promover la creación de marcos y la debida coordinación intersectorial para que las actividades económicas públicas o privadas presentes en los territorios aporten a un desarrollo sustentable de éstos a través de procesos de participación, aportes al desarrollo local y respeto de los derechos de las comunidades y los pueblos indígenas.
 b. Identificar, comunicar y difundir las actividades que cada una de las instituciones integrantes desarrolla en los territorios a fin de favorecer espacios de acción común, conjunto y estratégicamente alineados.
-c. Trabajar en la elaboración de estándares comunes de acción en el reconocimiento de los derechos y deberes de los distintos actores en torno a las actividades económicas, respecto a la participación, aportes al desarrollo local y respeto de los derechos de las comunidades y los pueblos indígenas.
+c. Trabajar en el estudio de estándares comunes de acción en el reconocimiento de los derechos y deberes de los distintos actores en torno a las actividades económicas, respecto a la participación, aportes al desarrollo local y respeto de los derechos de las comunidades y los pueblos indígenas.
 d. Generar convenios de colaboración, herramientas tecnológicas y otros instrumentos que permitan mejorar la coordinación intersectorial y compartir información institucional atingente al cumplimiento de estos objetivos.
 3.- La Mesa de Trabajo Interinstitucional para el Diálogo Social y la Participación Ciudadana estará integrada por:
 a. Un o una representante de la División de Organizaciones Sociales del Ministerio Secretaría General de Gobierno, quien la presidirá;
