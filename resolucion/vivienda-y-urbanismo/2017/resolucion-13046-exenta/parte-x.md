@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta N° 8.576 , en la forma dispuesta mediante resolución exenta N° 9.966, ambas de Vivienda y Urbanismo, de 2017, en el sentido de reemplazar en su resuelvo 4., la locución "con fecha 29 de septiembre de 2017" por la expresión "con fecha 30 de noviembre de 2017".
+2. Establécese que la Seremi de Vivienda y Urbanismo de la Región de Los Lagos, deberá modificar la resolución indicada en el visto c) precedente, adecuándola en función de lo establecido en este acto.
+3. Establécese que la resolución exenta N° 8.576 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
