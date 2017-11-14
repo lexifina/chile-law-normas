@@ -1,0 +1,5 @@
+Artículo décimo. Seremi de Deportes. A la Seremi de Deportes le corresponderá registrar y reportar el estado de avance respecto de la siguiente medida, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medida no regulatoria
+.
+------------------------------------------------------------
+1 De acuerdo a lo establecido en el Ord. Nº 19, de fecha 31 de julio de 2017, la Seremi de Deportes señaló que "es necesario aclarar que en el artículo Nº 70 se menciona que '..., en aquellos días en que declare un episodio crítico en nivel de preemergencia y emergencia, se suspendan las actividades deportivas al aire libre'. En la práctica es el Ministerio del Medio Ambiente el que comunica a las organizaciones deportivas vía e-mail masivo, de la suspensión de Actividad Física en preemergencia y emergencia. Lo anterior de acuerdo a listado proporcionado por este servicio al inicio del Plan Operacional, ya que no se cuenta con la atribución para suspender actividades que no son de directa ejecución de nuestro Ministerio".
