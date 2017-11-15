@@ -1,0 +1,9 @@
+Otórgase una concesión de Servicio Público de Transmisión de Datos, a la empresa Internet y Comunicaciones Wispo Limitada, RUT Nº 76.292.439-0, con domicilio en calle Federico Errázuriz Nº 9, Villa Varmontt, comuna de Puerto Varas, X Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar:
+1.1 Nodo Central, ubicado en Avenida Alberto Hurtado Nº 1090, comuna de Estación Central, coordenadas geográficas Lat. Sur 33º27'44,69" y Long. Oeste 70º41'15,28", Datum-WGS-84, Etapa 1.
+.
+El periodo de vigencia de la concesión será de 30 años, contados desde la publicación en el Diario Oficial del presente decreto.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Las transmisiones de los equipos de radiocomunicaciones autorizados en el presente decreto, no deben causar interferencia a los equipos de cobro electrónico automático de peaje que operan en la banda de 5.795 - 5.815 MHz, los que tendrán prioridad independientemente de la fecha de instalación. Por lo tanto, quien provoque interferencias al sistema de cobro electrónico automático de peaje, deberá suspender inmediatamente sus transmisiones hasta subsanar dicha situación, informando a la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+6. Déjese sin efecto el decreto supremo Nº 153, de 07.09.2016, del Ministerio de Transportes y Telecomunicaciones.
