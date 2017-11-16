@@ -1,0 +1,10 @@
+MODIFICA DECRETO SUPREMO N° 27, DE 2017, DE LA SUBSECRETARÍA DE PREVISIÓN SOCIAL
+Núm. 40.- Santiago, 16 de junio de 2017.
+Vistos:
+El DFL. N° 25 de 1959, del Ministerio de Hacienda, lo dispuesto en los artículos 75, 76, 77 y 78 del DFL N° 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, Estatuto Administrativo; en la ley N° 20.981, de Presupuesto para el año 2017; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; en el DS N° 208, de 2016, del Ministerio de Relaciones Exteriores; en el DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto supremo N° 1.727, de 2016, del Ministerio del Interior y Seguridad Pública; en el decreto supremo N° 61, de 2016, decreto exento N° 3, de 2017, y decreto supremo N° 27, de 2017, todos del Ministerio del Trabajo y Previsión Social, y
+Teniendo presente:
+1.- Que, mediante decreto supremo N° 27, de fecha 19 de mayo de 2017, del Ministerio del Trabajo y Previsión Social, se designó en comisión de servicios al extranjero a doña Jeannette Jara Román, Subsecretaria de Previsión Social, desde el 12 al 18 de junio de 2017, a Ginebra, Suiza, con un viático total de USD 2.430,12.
+2.- Que, por compromisos ineludibles de la Sra. Ministra y que desde Presidencia la obligan a estar aquí en Santiago el 19 de junio, le será imposible encabezar la delegación tripartita chilena en Estocolmo, cuyo objetivo es conocer en detalle el funcionamiento del mercado laboral sueco y el rol que asume cada uno de los actores en los procesos de negociaciones colectivas. Lo anterior se enmarca en una línea de cooperación en los temas del mercado de trabajo que comenzó el año 2016.
+3.- Que, en razón de lo anterior, la Subsecretaria deberá realizar las actividades que estaban agendadas para la Sra. Ministra en Estocolmo, todo ello después de su participación en la 106° Reunión de la Conferencia Internacional del Trabajo que se realiza en Ginebra, Suiza.
+4.- Que, en virtud de lo expuesto se procede a la modificación del decreto antes señalado.
+Decreto:
