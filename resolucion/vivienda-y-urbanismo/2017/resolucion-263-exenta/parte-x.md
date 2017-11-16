@@ -3,7 +3,7 @@
 Si por razones inimputables a los PSAT, los expedientes presentados al Llamado Extraordinario 2017 de Condominios de Viviendas Sociales no son revisados dentro de los plazos, excepcionalmente serán incorporados de oficio para el siguiente proceso de selección, sin necesidad de que los PSAT ingresen nuevamente los expedientes en la Seremi.
 2.- Distribúyanse los recursos disponibles para el año 2017, en el citado Llamado Extraordinario, en las cantidades señaladas en el cuadro siguiente:
 .
-En caso de existir saldos de recursos no utilizados durante el 1° o 2° proceso de selección, éstos serán sumados al proceso de selección siguiente.
+En caso de existir excedentes del 2° proceso de selección, deberán ser incorporados en el 3° proceso, conforme a la línea de financiamiento que corresponda.
 3.- Defínanse los siguientes factores regionales de prelación, de acuerdo a lo dispuesto en el resuelvo N° 17 de la resolución exenta N° 1.538 (V. y U.), de 2017:
 .
 Es posible encontrar las zonas prioritarias que han sido definidas por el Ministerio de Vivienda y Urbanismo en el siguiente link: http://www.minvu.cl/opensite 20120720105920.aspx
