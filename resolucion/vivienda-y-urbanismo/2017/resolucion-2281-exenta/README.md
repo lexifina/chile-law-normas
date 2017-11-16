@@ -1,0 +1,6 @@
+# Resolución 2281 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE PERSONAS SELECCIONADAS, SEGÚN RESOLUCIÓN N° 1.605 EXENTA/20.07.2017 DE LA SEREMI MINVU REGIÓN DE LOS LAGOS QUE LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL PARA ADQUISICIÓN DE VIVIENDA CONSTRUIDA, PARA FAMILIAS DE LA PROVINCIA DE CHILOÉ, EN LA REGIÓN DE LOS LAGOS Y MODIFICA RESOLUCIÓN N° 1.605 EXENTA/20.07.2017, EN EL SENTIDO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1110894&idVersion=2017-11-16>
+- Date: 2017-11-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de noviembre de 2017 (2017-11-16); publicada en el Diario Oficial el 16 de noviembre de 2017, promulgada el 10 de noviembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
