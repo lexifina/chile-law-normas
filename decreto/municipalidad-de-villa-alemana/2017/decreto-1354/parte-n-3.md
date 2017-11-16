@@ -1,0 +1,1 @@
+3.- Establécese que las modificaciones a la Ordenanza Municipal "Sobre Explotación Comercial de Máquinas de Habilidad, de Destreza o Juegos Similares en la Comuna de Villa Alemana", aprobadas por el Nº 1 del presente decreto alcaldicio, regirán a contar del día siguiente al de su publicación en la página web del Municipio.
