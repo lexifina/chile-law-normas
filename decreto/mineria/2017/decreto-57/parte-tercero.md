@@ -1,0 +1,1 @@
+Artículo tercero: Por razones impostergables de buen servicio, la persona mencionada anteriormente asumirá sus funciones a contar de la fecha señalada, sin esperar el término de la total tramitación del presente decreto.
