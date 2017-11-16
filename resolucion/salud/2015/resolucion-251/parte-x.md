@@ -42,7 +42,7 @@ II) Que conforme a las facultades delegadas y señaladas en el numeral 1) el Dir
 4.- Supervisar el cumplimiento de la normativa vigente, respecto de remuneraciones, beneficios económicos, sociales y prevención de riesgos.
 III) En el orden financiero, presupuestario y patrimonial
 1.- Elaborar del proyecto de presupuesto de los respectivos Hospitales, para ser sometido a la aprobación de la Dirección del Servicio de Salud Atacama.
-2.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales, hasta el monto máximo de 10.000 Unidades Tributarias Mensuales (UTM).
+2.- Ejecutar y celebrar toda clase de actos y contratos sobre bienes muebles e inmuebles y sobre cosas corporales e incorporales.
 En la presente delegación se entenderán incluidas las materias que se encuentran reguladas por la Ley Nº 19.886 de Bases de Contratos Administrativos y Prestación de Servicios, como también su reglamento.
 3.- Declarar la exclusión, declaración de estar fuera de uso o dar de baja, los bienes muebles del establecimiento hospitalario, pudiendo utilizar cualquier mecanismo que asegure la publicidad y la libre e igualitaria participación de terceros en la enajenación;
 4.- Establecer para cada establecimiento, un arancel para atención de personas no beneficiarias de la ley Nº 18.469, el cual en ningún caso podrá ser inferior al arancel a que se refiere el artículo 28 de dicha ley;
