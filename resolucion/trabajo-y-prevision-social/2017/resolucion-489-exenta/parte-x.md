@@ -1,0 +1,1 @@
+Por resolución exenta Nº 489, de 12 de octubre de 2017, del Director Nacional del Instituto de Previsión Social, se dispone "Vigésima Séptima Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio del artículo 1º ley Nº 20.874", por el monto único y total que en dicha nómina se consigna.
