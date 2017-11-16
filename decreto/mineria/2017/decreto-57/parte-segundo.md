@@ -1,0 +1,1 @@
+Artículo segundo: El señor Hernández Núñez tendrá derecho a percibir el porcentaje de asignación de Alta Dirección Pública para el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, que corresponde al primer nivel jerárquico, el cual asciende a 16%, de acuerdo a lo establecido en el decreto supremo N° 1.188, del Ministerio de Hacienda, de 27 de octubre de 2010.
