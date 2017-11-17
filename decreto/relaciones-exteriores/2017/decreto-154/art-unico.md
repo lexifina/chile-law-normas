@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Federal de Alemania sobre el Proyecto "Energías renovables para el autoconsumo en Chile", adoptado por Cambio de Notas, fechadas en Santiago el 22 de junio y 11 de agosto de 2017, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
