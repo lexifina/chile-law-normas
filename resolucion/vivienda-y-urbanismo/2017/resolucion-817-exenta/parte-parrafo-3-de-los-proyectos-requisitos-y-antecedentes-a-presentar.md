@@ -9,7 +9,8 @@ Todos los proyectos deberán cumplir como mínimo con las condiciones señaladas
 Todos los tramos de las redes, al interior de la vivienda, deberán ser embutidos o dispuestos dentro de vigas falsas, nunca a la vista, salvo en el caso de logias en departamentos.
 3.4. Todas las viviendas de los proyectos deberán considerar pavimento de terminación, detallando el producto específico, el que deberá corresponder a un revestimiento.
 3.5. En el diseño de los conjuntos habitacionales y de sus viviendas podrán incluirse, además, elementos de pertinencia geográfica y/o de eficiencia energética, así como también equipamientos básicos de uso comercial o de servicios, según la Ordenanza General de Urbanismo y Construcciones (OGUC). Las unidades que se destinen al equipamiento señalado anteriormente deberán quedar consignadas en el respectivo permiso de edificación.
-3.6. En caso de incluir elementos de eficiencia energética, éstos deberán ser evaluados de acuerdo a la siguiente Tabla:
+3.6. En caso de incluir elementos de eficiencia energética deberán ser evaluados de acuerdo a la siguiente tabla:
+.
 3.7. En caso que el proyecto incluya unidades de vivienda acondicionadas para recibir a personas con discapacidad, asociada a movilidad reducida, estas deberán:
 3.7.1. Emplazarse de manera estratégica en el conjunto,
 3.7.2. Considerar preferentemente sólo una planta, en el caso de viviendas unifamiliares o emplazarse en los primeros pisos, en caso de vivienda colectiva y
