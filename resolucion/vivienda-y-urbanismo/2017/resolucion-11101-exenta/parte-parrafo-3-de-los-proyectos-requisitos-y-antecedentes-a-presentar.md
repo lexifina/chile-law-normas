@@ -2,10 +2,12 @@ Párrafo 3: De los proyectos, requisitos y antecedentes a presentar
 4. Proyectos y requisitos generales.
 4.1. Los proyectos habitacionales presentados deberán cumplir como mínimo con las condiciones señaladas en el artículo 10º del DS Nº 19 referido y en la presente resolución, considerando lo siguiente:
 4.1.1. Conforme al numeral 5 del artículo 10º del DS Nº 19, todas las viviendas de los proyectos deberán cumplir con las exigencias mínimas establecidas para el Título I del DS Nº 1 (V. y U.), de 2011; en la resolución exenta Nº 4.832 (V. y U.), de 2012, que aprueba la Tabla de Espacios y Usos Mínimos Para Mobiliario del DS Nº 1, incluyendo los requisitos mínimos de habitabilidad y las partidas generales de dicho Itemizado. Adicionalmente, los proyectos deberán cumplir con lo siguiente:
-4.1.1.1. Los departamentos destinados a familias de sectores medios que consideren solo un dormitorio podrán eximirse del recinto logia, en cuyo caso deberán contemplar el espacio para un artefacto lavadora en los recintos cocina o baño, así como también las correspondientes conexiones de agua fría-caliente y evacuación de aguas servidas.
-4.1.1.2. Todos los recintos conformados deben considerar puertas. 4.1.1.3. En escaleras interiores se debe considerar pasamanos, con desarrollo a lo largo de toda la escalera.
-4.1.1.4. Todos los tramos de las redes, al interior de la vivienda, deberán ser embutidos o dispuestos dentro de vigas falsas, nunca a la vista.
-4.1.1.5. Todas las viviendas de los proyectos deberán considerar pavimento de terminación, detallando el producto específico, el que deberá corresponder a un revestimiento.
+4.1.1.1. Los departamentos destinados a familias de sectores medios deberán considerar una superficie edificada igual o superior a 52 m2.
+4.1.1.2. Los departamentos destinados a familias de sectores medios que consideren solo un dormitorio podrán eximirse del recinto logia, en cuyo caso deberán contemplar el espacio para un artefacto lavadora en los recintos cocina o baño, así como también las correspondientes conexiones de agua fría-caliente y evacuación de aguas servidas.
+4.1.1.3. Todos los recintos conformados deben considerar puertas.
+4.1.1.4. En escaleras interiores se debe considerar pasamanos, con desarrollo a lo largo de toda la escalera.
+4.1.1.5. Todos los tramos de las redes, al interior de la vivienda, deberán ser embutidos o dispuestos dentro de vigas falsas, nunca a la vista.
+4.1.1.6. Todas las viviendas de los proyectos deberán considerar pavimento de terminación, detallando el producto específico, el que deberá corresponder a un revestimiento.
 4.1.2. En el diseño de los conjuntos habitacionales y sus viviendas podrán incluirse además, elementos de pertinencia geográfica y/o de eficiencia energética, así como también equipamientos básicos de uso comercial o de servicios, según la Ordenanza General de Urbanismo y Construcciones (OGUC). Las unidades que se destinen al equipamiento señalado anteriormente deberán quedar consignadas en el respectivo permiso de edificación.
 En caso de incluir elementos de eficiencia energética, estos deberán ser evaluados de acuerdo a la siguiente tabla:
 Otras soluciones de eficiencia energética serán revisadas por la Comisión Evaluadora, que podrá otorgar el puntaje asimilándolas a los tipos indicados en la tabla precedente, según corresponda.
@@ -19,7 +21,11 @@ Otras soluciones de eficiencia energética serán revisadas por la Comisión Eva
 Esta modalidad de condominio deberá otorgar una respuesta arquitectónica y urbana al o los Bienes Nacionales de Uso Público colindantes al proyecto, evitando muros medianeros o cierros opacos que superen el 20% de extensión en cada frente.
 4.1.5. Respecto de los cierros indicados en el artículo 10º, punto 5, del DS Nº 19, alternativamente se podrán considerar parámetros distintos a los señalados, manteniendo como mínimo una altura de 1,20 m, en casos debidamente justificados y con aprobación de Serviu.
 4.1.6. El proyecto de equipamiento y áreas verdes deberá considerar el diseño y ejecución de la totalidad de la superficie destinada a ello. No podrá haber espacios sin tratamiento de pavimentos peatonales, pavimentos blandos, vegetación o paisajismo.
+4.1.7. La cuota mínima de estacionamientos a considerar para el desarrollo del proyecto será de 1 cada 2 viviendas, los que deberán asignarse aplicando esta cuota sobre el total de las viviendas, destinadas tanto a familias vulnerables como a familias de sectores medios. Las viviendas destinadas a familias vulnerables deberán incorporar el estacionamiento dentro del precio de la vivienda, el que no deberá superar las 1.100 UF.
 5. Requisitos Regionales. Los criterios especiales que deberán cumplir los proyectos que se presenten en cada uno de los terrenos singularizados en el Resuelvo 1, serán los dispuestos en la siguiente tabla:
+.
+.
+.
 6. Antecedentes a presentar.
 6.1. Ingresados los datos del proyecto, las Entidades Desarrolladoras deberán presentar el expediente del proyecto habitacional al Serviu, hasta la fecha indicada en el resuelvo 2 de la presente resolución, acompañando los siguientes antecedentes:
 6.1.1. Formulario de ingreso al sistema computacional con los datos del proyecto, firmado por el representante legal de la Entidad Desarrolladora.
