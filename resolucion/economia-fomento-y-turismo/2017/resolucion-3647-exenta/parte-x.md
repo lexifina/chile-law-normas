@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.647, de 8 de noviembre de 2017, de esta Subsecretaría, modifica resolución Nº 1.185, de 2017 , de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 7, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que se indica en la resolución extractada.
