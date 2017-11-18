@@ -1,0 +1,1 @@
+Artículo primero: Establécese el mecanismo de reliquidación de las diferencias de facturación entre empresas concesionarias de distribución, según lo dispuesto en el artículo 191º de la Ley General de Servicios Eléctricos.
