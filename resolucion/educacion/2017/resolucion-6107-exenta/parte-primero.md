@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don Cristián Gustavo Pinto Cortez, cédula nacional de identidad N° 13.007.343-3, en representación del Consejo de Rectores de Universidades Chilenas, por un período de cuatro años.
