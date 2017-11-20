@@ -1,0 +1,10 @@
+1. Complementa resuelvo N° 1 de la resolución exenta N° 2.256, de fecha 31 de julio del año 2017 , incorporando al resuelvo en comento el siguiente cuadro que asigna los ahorros correspondientes a viviendas de propiedad Serviu, en conformidad a lo establecido en el artículo 7 bis, del decreto supremo N° 255 (V. y U.), de 2006, y que se transcribe a continuación:
+.
+Se deja constancia que los montos correspondientes para asignación de subsidio, asistencia técnica y plan de habilitación social de estas unidades, se encuentran incluidos en el total especificado para cada uno de sus grupos en cuadro inserto en el resuelvo 1, letra b, de la resolución exenta N° 2.256.
+2. Rectifica resuelvo N° 1, letra a), de la resolución exenta N° 2.256, de fecha 31 de julio del año 2017, según planilla que se transcribe a continuación y que se entiende reemplaza al literal en comento:
+.
+3. Rectifica resuelvo 1, letra d, de la resolución exenta N° 2.256, de fecha 31 de julio del año 2017, que establece tabla de resumen de asignación de recursos para este primer llamado, según tabla que se transcribe a continuación y que se entiende reemplaza al literal en comento:
+.
+4. Rectifica resuelvo N° 4, de la resolución exenta N° 2.256, de fecha 31 de julio del año 2017, sólo en lo que dice relación con las copropiedades Condominio San Enrique N° 963, 971 y 989, Título I, y total, y la sumatoria de beneficiarios para Título I y total indicadas en la última fila del cuadro contenido en resuelvo N° 4; de conformidad a lo que se indica a continuación y se entiende reemplaza la parte pertinente del resuelvo en comento:
+5. Rectifica planilla adjunta a resolución exenta N° 2.256, de fecha 31 de julio del año 2017, al referirse al monto de Título I y Título II, de los proyectos habitacionales, Condominio San Enrique 963, Condominio San Enrique 971 y Condominio San Enrique 989. Planilla rectificada que se entiende formar parte de la presente resolución.
+6. Publíquese la presente resolución en el Diario Oficial.
