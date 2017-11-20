@@ -1,8 +1,11 @@
 1. Comprométanse los recursos asignados a la Región de Valparaíso, mediante resolución exenta Nº 1.538 de fecha 23 de febrero de 2017, a la selección efectuada en el mes de julio del presente año, para el desarrollo de proyectos en Condominios de Viviendas Sociales, los que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
 a.) Copropiedades ubicadas dentro de polígonos del Programa Quiero Mi Barrio y que cuentan con un financiamiento especial diferenciado que asciende a la suma de 85.016 UF, de conformidad a Resuelvo 17 de la resolución exenta Nº 1.538, de fecha 23 de febrero del año 2017; y lo establecido en el Directorio Regional del Programa de Mejoramiento de Condominios Sociales, sancionado mediante resolución exenta Nº 823, de fecha 22 de marzo del año 2017:
+.
 b.) Copropiedades seleccionadas de acuerdo al presupuesto regional para la asignación de subsidios, correspondientes a la postulación modalidad Subsidio a la comunidad de Copropietarios.
 c.) Copropiedades seleccionadas de acuerdo al presupuesto regional para la asignación de subsidios, correspondientes a la postulación modalidad Subsidio a la Familia.
+.
 d.) Establece tabla de resumen de asignación de recursos para este primer llamado.
+.
 2. Fíjese el pago de honorarios por concepto de Asistencia Técnica, de acuerdo a lo indicado en los resuelvos 30 y 31 de la Res. Ex. Nº 1.538 (V. y U.), de 23 de febrero de 2017, según la distribución que se señala a continuación:
 3. Apruébense las nóminas de postulantes y copropiedades seleccionadas para el otorgamiento de subsidios habitacionales correspondientes al mes de julio de 2017, de acuerdo con lo dispuesto en el resuelvo número 1 de la resolución exenta Nº 1.538 (V. y U.), de 2017. Estas nóminas se transcriben a continuación y se adjuntan a esta resolución entendiéndose que forman parte de la misma.
 4. Fíjese el número de postulantes seleccionados en la Región de Valparaíso de acuerdo a la distribución regional de recursos consignada en el resuelvo número 16º de la resolución exenta Nº 1.538, de fecha 23 de febrero de 2017, para los proyectos que se financiarán conforme lo dispone el resuelvo 17 de la Resolución ya indicada, según se indica en la tabla que a continuación se inserta:
