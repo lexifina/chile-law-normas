@@ -1,0 +1,6 @@
+# Resolución 3291 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: COMPLEMENTA Y RECTIFICA RESOLUCIÓN N° 2.256 EXENTA, DE FECHA 31 DE JULIO DE 2017, QUE DISPUSO ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DE VALPARAÍSO Y APROBÓ NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE JULIO DEL LLAMADO EXTRAORDINARIO 2017, DESTINADO AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, MODALIDAD REGULADA POR CAPÍTULO II DE ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1111061&idVersion=2017-11-20>
+- Date: 2017-11-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de noviembre de 2017 (2017-11-20); publicada en el Diario Oficial el 20 de noviembre de 2017, promulgada el 31 de octubre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
