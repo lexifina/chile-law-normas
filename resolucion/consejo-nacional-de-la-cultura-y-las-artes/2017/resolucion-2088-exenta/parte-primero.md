@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de doña Miriam Salinas Pozo al cargo de Consejera Regional del Consejo Regional de la Región de Tarapacá del Consejo Nacional de la Cultura y las Artes, a partir del día 1 de septiembre de 2017.
