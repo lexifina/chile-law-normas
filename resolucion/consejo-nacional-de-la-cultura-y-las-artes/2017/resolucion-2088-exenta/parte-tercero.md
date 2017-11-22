@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la persona individualizada en el artículo primero con la obligación legal de realizar las respectivas declaraciones de intereses y de patrimonio conforme la normativa vigente.
