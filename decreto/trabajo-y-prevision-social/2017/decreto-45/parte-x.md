@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 10 de agosto de 2017, la renuncia voluntaria presentada por don Sergio Salazar Meza, cédula de identidad Nº 8.683.571-1, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de O'Higgins, grado 5º de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Sergio Salazar Meza no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
