@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al "Mural de Filiación, bienvenida igualdad", ubicado en el hall del Ministerio de Justicia y Derechos Humanos, ubicado en calle Morandé Nº 107, comuna y provincia de Santiago, Región Metropolitana.
