@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Comercial Dacaf Ltda. para la comercialización en el país de los productos de tabaco de la marca Stanley, variantes Watermelon Canteloupe, Vanilla Caramel, Grape, Licorice, Raspberry Pineapple y Mango, en su formato de bolsa de 40 gramos, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
