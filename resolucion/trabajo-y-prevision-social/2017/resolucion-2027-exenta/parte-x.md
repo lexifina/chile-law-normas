@@ -1,0 +1,1 @@
+Delégase en las/os Inspectoras/es Provinciales y Comunales del Trabajo la facultad de declarar, mediante resolución fundada, si una determinada labor es de carácter continuo o no, para los efectos de la procedencia o no del descanso dentro de la jornada destinado para la colación.
