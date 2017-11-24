@@ -1,0 +1,4 @@
+1.- Apruébese el "Manual de Usuario de Sistema Informático de la Dirección del Trabajo" que se encuentra publicado y disponible en la intranet institucional, dentro de la sección de "documentos" del Departamento de Tecnología de la Información.
+2.- Establécese que el "Manual de Usuario de Sistema Informático de la Dirección del Trabajo" pasa a ser instrumento oficial de consulta y asistencia para todos aquellos usuarios internos a lo largo del país que requieran conocer, resolver y operar el sistema informático de la Institución.
+3.- Déjese constancia que este "manual" será objeto de actualizaciones y modificaciones, según lo requieran las necesidades del Servicio o las modificaciones a la plataforma informática que se implemente.
+4.- Fíjese como fecha de entrada en vigencia del contenido total del "Manual de Usuario de Sistema Informático de la Dirección del Trabajo" el día 1 de diciembre del año 2017.
