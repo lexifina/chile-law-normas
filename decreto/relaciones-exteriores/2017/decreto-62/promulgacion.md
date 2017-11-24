@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y archívese.- Por orden de la Presidenta de la República, Edgardo Riveros Marín, Ministro de Relaciones Exteriores (S).- Rodrigo Valdés Pulido, Ministro de Hacienda.- Natalia Piergentili Domenech, Ministra de Economía, Fomento y Turismo (S).- Adriana Delpiano Puelma, Ministra de Educación.- Carlos Furche Guajardo, Ministro de Agricultura.
+Lo que transcribo a Us. para su conocimiento.- Hernán Núñez Montenegro, Director General Administrativo (S).
