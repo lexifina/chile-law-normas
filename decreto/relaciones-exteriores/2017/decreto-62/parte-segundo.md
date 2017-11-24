@@ -1,0 +1,1 @@
+Segundo: Modifíquese, respecto del decreto supremo N° 1, de 2011, del Ministerio de Relaciones Exteriores, agregando la frase "o la Unidad que lo reemplace", a continuación de la referencia al Departamento Subdirección de Marcas Sectoriales de ProChile.
