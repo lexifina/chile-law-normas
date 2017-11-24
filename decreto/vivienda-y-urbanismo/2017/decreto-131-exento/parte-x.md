@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiaciones para el año 2017 y siguientes, en la Región de Magallanes y Antártica Chilena, para la adquisición de 3 lotes ubicados en la comuna de Punta Arenas, a ser destinados a la ejecución del proyecto "Construcción Prolongación Av. Manuel Rodríguez Sur" (Código BIP Nº 30134358-0), y que se singularizan en el Plano "Diseño de Ingeniería y Especialidades Prolongación Avenida Manuel Rodríguez Sur, Punta Arenas", lámina 1 de 1, a escala 1:500 elaborado por Serviu Región de Magallanes y Antártica Chilena, que se indican a continuación:
+Superficie aproximada inmuebles a expropiar: 7.569 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Magallanes, si lo hubiere.
