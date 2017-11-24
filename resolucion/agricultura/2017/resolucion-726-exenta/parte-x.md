@@ -1,0 +1,5 @@
+1. Modifíquese el Polígono Nº 4 del resuelvo Nº 2 de la resolución exenta Nº 916 de fecha 10 de noviembre de 2010 de Director Regional del SAG, Región de Coquimbo, que Establece Área Regulada por Polilla del Racimo de la Vid (Lobesia botrana) en la Región de Coquimbo, que refiere a incorporar parcialmente a la comuna de Ovalle (La Feria), por un Polígono de 41 vértices, determinado por las siguientes coordenadas UTM:
+.
+.
+2.- Aplíquense las medidas fitosanitarias, establecidas en resolución exenta Nº 5.916 del 21 de octubre de 2016, del Director Nacional del Servicio Agrícola y Ganadero, y su posterior modificación mediante resolución exenta Nº 3.213 de fecha 25 de mayo de 2017, del Director Nacional (S) del Servicio Agrícola y Ganadero, en forma inmediata en el área definida en la presente resolución y,
+3.- Que en lo no modificado en la resolución exenta Nº 916 de fecha 10 de noviembre de 2010 de Director Regional del SAG, Región de Coquimbo, que Establece Área Regulada por Polilla del Racimo de la Vid (Lobesia botrana) en la Región de Coquimbo, sigue totalmente vigente.
