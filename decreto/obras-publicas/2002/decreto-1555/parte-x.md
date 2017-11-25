@@ -79,4 +79,7 @@ TOMÉ
 . El sistema vial que interconecta la Ruta O-274 con las rutas O-14 y O-250, a través de Enrique Molina, Vicente Palacios, Daniel Vera, Bilbao, Juan Antonio Ríos, Daniel Vera y Camino de Vegas de Itata.
 CAÑETE
 . El sistema vial que conecta la Ruta P-60-R con la Ruta P-500, a través de las calles Ignacio Carrera Pinto, Saavedra y su par vial Villagrán, Sargento Aldea, Arturo Pérez Canto y su par vial Séptimo de Línea, O'Higgins, Manuel Rodríguez y Bajada Tucapel.
+Coronel - Lota
+. El tramo urbano de la Ruta O-852, desde la Ruta O-846 hasta la Ruta 156, a través de Ruta Patagual.
+. El tramo urbano de la Ruta O-846, desde la Ruta 160 hasta la Ruta O-852, a través de Ruta Patagual Sur.
 6º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
