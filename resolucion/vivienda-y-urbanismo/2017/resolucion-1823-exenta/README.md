@@ -1,6 +1,6 @@
 # Resolución 1823 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: DISPONE REALIZACIÓN DE LLAMADO REGIONAL A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO I, EN LAS MODALIDADES DE PROYECTOS "CONSTRUCCIÓN DE VIVIENDAS NUEVAS", "MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES" Y "MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO", DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.) DE 2015, REGIÓN DE LA ARAUCANÍA, DESTINADO A FAMILIAS QUE RESIDAN EN CUALQUIER LUGAR DE LOS TERRITORIOS DEFINIDOS, EXCLUIDAS LAS LOCALIDADES URBANAS DE 5.000 O MÁS HABITANTES, PARA EL MES DE AGOSTO Y SEPTIEMBRE DEL AÑO 2017
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105590&idVersion=2017-08-29>
-- Date: 2017-08-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de agosto de 2017 (2017-08-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105590&idVersion=2017-11-27>
+- Date: 2017-11-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de noviembre de 2017 (2017-11-27))
 - Text layer: html
 - Units: full text (no article headings found)
