@@ -1,0 +1,1 @@
+Artículo primero: Téngase por conformado, a partir del 21 de noviembre de 2017, el Sistema Eléctrico Nacional por interconexión del Sistema Interconectado del Norte Grande con el Sistema Interconectado Central, para todos los efectos legales.
