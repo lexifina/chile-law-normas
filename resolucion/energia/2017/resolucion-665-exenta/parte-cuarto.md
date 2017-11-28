@@ -1,0 +1,1 @@
+Artículo cuarto: En todo lo no modificado por la presente resolución, se mantiene plenamente vigente lo establecido en la resolución exenta N° 318 de la Comisión, de fecha 22 de junio de 2017, que informa y comunica nuevos valores del costo de falla de corta y larga duración del Sistema Eléctrico Nacional.
