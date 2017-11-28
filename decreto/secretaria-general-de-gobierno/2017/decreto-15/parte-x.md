@@ -1,0 +1,1 @@
+Acéptase, a contar del día 22 de agosto de 2017, la renuncia voluntaria presentada por don Mauricio Valderrama Álvarez, RUT 12.692.372-4, al cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, funcionario de planta, grado 5 de la EUS.
