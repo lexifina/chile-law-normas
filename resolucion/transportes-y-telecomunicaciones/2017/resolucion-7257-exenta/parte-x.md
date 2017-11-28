@@ -1,0 +1,6 @@
+1.- Establécese como medida de gestión de tránsito extraordinaria y transitoria, el uso de dos pistas de uso exclusivo para buses de transporte público urbano de pasajeros, una por sentido de tránsito, en Av. Vicuña Mackenna, entre Av. Manuel Antonio Matta y calle Ñuble, comunas de Santiago y Ñuñoa.
+2.- Excepcionalmente podrán circular en las referidas pistas los vehículos de emergencia, de Gendarmería de Chile, los adscritos al Programa Nacional de Fiscalización de la Subsecretaría de Transportes que se encuentren desempeñando labores de control y aquellos vehículos municipales destinados a cumplir funciones de apoyo a la función policial que se encuentren debidamente identificados.
+3.- Las señaladas pistas deberán encontrarse debidamente segregadas y señalizadas de conformidad con el Manual de Señalización de Tránsito.
+4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en Vistos.
+5.- La presente medida tendrá una vigencia de 120 días corridos, contados desde su fecha de publicación.
+6.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
