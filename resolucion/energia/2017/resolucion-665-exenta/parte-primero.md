@@ -1,0 +1,2 @@
+Artículo primero: Reemplázase el valor del índice denominado "Índ Salt", correspondiente al mes de marzo de 2017, contenido en la segunda tabla del artículo sexto de la resolución exenta N° 318 de la Comisión, de fecha 22 de junio de 2017 , que informa y comunica nuevos valores del costo de falla de corta y larga duración del Sistema Eléctrico Nacional, por el valor que se indica a continuación:
+.
