@@ -1,6 +1,6 @@
 # Resolución 1978 EXENTA de 2005, Ministerio de Economía, publicado el 13 de julio de 2005
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=240015&idVersion=2005-07-13>
-- Date: 2005-07-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de julio de 2005 (2005-07-13); publicada en el Diario Oficial el 13 de julio de 2005, promulgada el 28 de junio de 2005)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=240015&idVersion=2017-11-29>
+- Date: 2017-11-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de noviembre de 2017 (2017-11-29))
 - Text layer: html
 - Units: full text (no article headings found)
