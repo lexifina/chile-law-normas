@@ -1,0 +1,5 @@
+1° Apruébense los protocolos de análisis y/o ensayos que a continuación se indican, para ser utilizados por los Organismos de Certificación y Laboratorios de Ensayos, en la certificación y ensayo del producto de combustibles en cuestión.
+Tabla II
+2° Los protocolos individualizados en la Tabla II precedente, entrarán en vigencia con fecha 02.01.2019, cuyo texto íntegro se encuentra en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio web www.sec.cl.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar estos protocolos, antes de su entrada en vigencia, podrán hacerlo cuando existan Organismos de Certificación autorizados para tales efectos.
+3° Respecto de las autorizaciones, los Organismos de Certificación y Laboratorios de Ensayos podrán solicitar una autorización provisoria, de acuerdo con lo dispuesto en la resolución exenta Nº 7.206, de fecha 20.02.2015, adjuntando la solicitud de acreditación ante el INN, y dependiendo de los resultados de la visita técnica por parte de esta Superintendencia, serán autorizados provisoriamente por un plazo de 24 meses.
