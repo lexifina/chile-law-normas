@@ -1,0 +1,9 @@
+APRUEBA ARSENAL FARMACOLÓGICO BÁSICO PARA ESTABLECIMIENTOS DE LA RED DE ATENCIÓN PRIMARIA DE SALUD UBICADOS EN EL TERRITORIO DE COMPETENCIA DEL SERVICIO DE SALUD METROPOLITANO NORTE
+Núm. 56.304 exenta.- Santiago, 7 de noviembre de 2017.
+Vistos: Estos antecedentes:
+La presentación N° 30714, ingresada el 3 de octubre de 2017, mediante oficio N° 1645/2017, por el Director del Servicio de Salud Metropolitano Norte, en que solicita a esta Secretaría Regional Ministerial de Salud Región Metropolitana, la actualización del Arsenal Farmacológico Básico de los Establecimientos de la Red de Atención Primaria de Salud ubicados en su jurisdicción.
+Considerando:
+La necesidad de determinar los productos farmacéuticos que deben estar disponibles para las atenciones de salud que se otorgan en los Establecimientos de Atención Primaria de Salud, situados dentro del territorio de competencia del Servicio de Salud Metropolitano Norte; y
+Teniendo presente:
+La resolución exenta N° 757, de 2 de mayo de 1997, que delega en los Secretarios Regionales Ministeriales de Salud la facultad de aprobar por resolución los Arsenales Farmacológicos Básicos de los consultorios de atención primaria, ubicados en el territorio de competencia de los Servicios de Salud, situados en la respectiva región; la resolución exenta N° 1.717, de 31 de diciembre de 1985, que determina el porcentaje de contribución del Estado al financiamiento de las Prestaciones de la Modalidad Institucional del Régimen de Prestaciones de Salud, creado por la ley N° 18.469 y en uso de las facultades que me confiere el DFL N° 1, de 2005, que fija el texto refundido, coordinado y sistematizado del DL N° 2.763/79 y otras normas; y el decreto supremo de Salud N° 136/2004, que aprueba el Reglamento Orgánico del Ministerio de Salud, dicto la siguiente:
+Resolución:
