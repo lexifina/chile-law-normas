@@ -13,8 +13,8 @@ Herramientas eléctricas manuales
 - Sierra circular IEC 60745-2-5
 - Cuchillo circular IEC 60745-2-5
 - Martillo IEC 60745-2-6
-- Orilladora IEC 60745-2-15
-- Cortadora de césped IEC 60745-2-15
+- Orilladora Derogado
+- Cortadora de césped Derogado
 Herramientas calefactoras móviles y
 aparatos análogos: IEC 60335-2-45
 - Herramientas marcadoras
