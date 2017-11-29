@@ -1,0 +1,7 @@
+1° Modifícase el Protocolo individualizado en el Considerando 2º, por los siguientes:
+.
+2° El texto íntegro de los protocolos individualizados en la presente resolución, se encuentran en esta Superintendencia a disposición de los interesados, y pueden ser consultados en el sitio web www.sec.cl.
+3° Los nuevos protocolos dejan sin efecto y reemplazan al protocolo PE N°6/07, de fecha 08.01.2007, norma IEC 60745-2-15, oficializado mediante la resolución exenta N° 74 del año 2007 , de la Superintendencia de Electricidad y Combustibles.
+4° Los fabricantes e importadores de los productos eléctricos señalados en la presente resolución; previo a su comercialización en el país, deberán contar con los respectivos Certificados de Aprobación de Seguridad, a partir de la fecha de aplicación, según lo indicado en el Resuelvo 1° de la presente resolución.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar estos nuevos protocolos, antes de su entrada en aplicación, podrán hacerlo cuando existan Organismos de Certificación autorizados para tales efectos.
+5° Respecto de las autorizaciones, los Organismos de Certificación y Laboratorios de Ensayos podrán solicitar una autorización provisoria, de acuerdo con lo dispuesto en la resolución exenta N° 7.206, de fecha 20.02.2015, adjuntando la solicitud de acreditación ante el INN, y dependiendo de los resultados de la visita técnica por parte de esta Superintendencia, serán autorizados provisoriamente por un plazo de 24 meses.
