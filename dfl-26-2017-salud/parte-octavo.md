@@ -1,0 +1,1 @@
+Artículo octavo. El primer proceso de encasillamiento a que se refiere el artículo segundo transitorio del presente decreto con fuerza de ley se iniciará dentro del plazo dispuesto en el inciso primero del artículo décimo transitorio de la ley N°20.972.
