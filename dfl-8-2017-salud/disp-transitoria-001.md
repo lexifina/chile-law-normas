@@ -1,0 +1,1 @@
+Artículo primero. La planta de personal fijada de acuerdo al artículo 1° del presente decreto con fuerza de ley se proveerá mediante dos procesos de encasillamiento, que se regirán conforme a los artículos siguientes.
