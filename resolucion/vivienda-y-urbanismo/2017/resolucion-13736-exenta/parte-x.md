@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 12.432 (V. y U.), de fecha 20 de octubre de 2017 , en el sentido de intercalar en el inciso cuarto del numeral 6.5 del resuelvo 6, a continuación del vocablo "Mobiliario", la expresión ", Itemizado Técnico de Construcción".
+2. Establécese que la resolución exenta Nº 12.432 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
