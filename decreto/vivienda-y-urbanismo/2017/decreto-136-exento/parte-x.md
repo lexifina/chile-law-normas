@@ -1,0 +1,5 @@
+1°.- Apruébase y declárase como Norma Oficial de la República de Chile, la norma que se singulariza a continuación, cuyo texto se adjunta al presente decreto:
+NCh1198:2014 Madera - Construcciones en Madera - Cálculo.
+2°.- En virtud de la aprobación realizada en el resuelvo anterior, déjase sin efecto a partir de esta fecha el decreto Nº 3, de fecha 16 de enero de 2007, del Ministerio de Vivienda y Urbanismo , publicado en el Diario Oficial el 19 de febrero de 2007, que declaró como Norma Oficial de la República, la norma NCh1198.Of2006 - Madera - Construcciones en Madera - Cálculo.
+3°.- El presente decreto se publicará en el Diario Oficial, y la norma aprobada en él tendrá vigencia a partir de la fecha de dicha publicación. El texto íntegro de la norma será publicado en documento del Instituto Nacional de Normalización.
+4°.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo y a la Biblioteca Nacional.
