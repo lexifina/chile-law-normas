@@ -1,0 +1,1 @@
+Artículo segundo.- A partir del mes de marzo de 2018, el Ministerio de Educación informará anualmente a la Comisión de Educación de la Cámara de Diputados y a la Comisión de Educación y Cultura del Senado de las medidas implementadas para dar cumplimiento a lo dispuesto en el artículo 25 del decreto con fuerza de ley N° 2, de 2009, del Ministerio de Educación.".
