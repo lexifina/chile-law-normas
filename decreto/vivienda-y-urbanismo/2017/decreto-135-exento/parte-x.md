@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiaciones para el año 2017 y siguientes, en la Región del Libertador General Bernardo O'Higgins, para la adquisición de los lotes ubicados en la comuna de Rancagua, a ser destinados a la ejecución del proyecto "Construcción Apertura Calle La Victoria" (Código BIP Nº 30134179), que se singularizan en el Plano Proyecto de Expropiaciones "Diseño de Apertura Avenida La Victoria Comuna de Rancagua", lámina 01 de 01, elaborado a escala 1:500, en noviembre de 2014, por la I. Municipalidad de Rancagua y que se indican a continuación:
+Superficie aproximada inmuebles a expropiar: 12.905 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cachapoal si lo hubiere.
