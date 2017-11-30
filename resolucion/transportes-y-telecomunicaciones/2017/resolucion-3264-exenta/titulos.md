@@ -1,0 +1,1 @@
+1. Apruébase un "Programa de fomento para la Instalación de Validadores de Pases Escolares y Pases de Educación Superior" en los buses y taxibuses que presten servicios de transporte público urbano en la conurbación denominada Gran Concepción, con una vigencia de 18 meses:
