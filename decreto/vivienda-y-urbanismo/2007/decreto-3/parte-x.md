@@ -1,8 +1,7 @@
 1º.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
 Nch 204.Of2006 Acero-Barras laminadas en caliente
 para hormigón armado.
-Nch 1.198.Of2006 Madera-Construcciones en madera
-Cálculo.
+Nch 1.198.Of2006 Derogada.
 2°.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo, que la declara norma oficial de la República.
 3°.- Se derogan las siguientes normas declaradas Norma Oficial de la República de Chile:
 Nch 204.Of.1977 Acero-Barras laminadas en caliente
