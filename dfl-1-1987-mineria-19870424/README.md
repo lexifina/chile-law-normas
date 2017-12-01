@@ -1,6 +1,6 @@
 # DFL 1: FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY N° 9.618, QUE CREA LA EMPRESA NACIONAL DEL PETROLEO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3427&idVersion=1987-04-24>
-- Date: 1987-04-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de abril de 1987 (1987-04-24); publicada en el Diario Oficial el 24 de abril de 1987, promulgada el 4 de diciembre de 1986)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3427&idVersion=2017-12-01>
+- Date: 2017-12-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de diciembre de 2017 (2017-12-01))
 - Text layer: html
-- Units: 9
+- Units: 17
