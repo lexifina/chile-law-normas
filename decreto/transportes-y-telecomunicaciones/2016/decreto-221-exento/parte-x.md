@@ -9,7 +9,7 @@ Longitud Oeste.
 ESTUDIO ALTERNATIVO Y PLANTA TRANSMISORA:
 - Dirección : Damián Heredia Nº 849, Ovalle,
 IV Región.
-- Coordenadas Geográficas : 30°35'32"Latitud Sur; 71°11'22"
+- Coordenadas Geográficas : 30°35'0.7" Latitud Sur; 71°11'10,5"
 Longitud Oeste.
 SISTEMA RADIANTE:
 - Polarización : Circular.
