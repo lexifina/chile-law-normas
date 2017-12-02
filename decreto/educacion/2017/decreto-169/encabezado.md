@@ -1,0 +1,9 @@
+MODIFICA DECRETO N° 48, DE 2015, DEL MINISTERIO DE EDUCACIÓN, Y SUS MODIFICACIONES, QUE REGLAMENTA LA EJECUCIÓN DE LA ASIGNACIÓN PRESUPUESTARIA "CONVENIO MARCO UNIVERSIDADES ESTATALES" Y FIJA SU TEXTO REFUNDIDO
+Núm. 169.- Santiago, 2 de agosto de 2017.
+Considerando:
+Que, la Ley N° 20.981, de Presupuestos del Sector Público para el año 2017, en su Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 807 y Subtítulo 33, Ítem 03, Asignación 410, consigna recursos para "Convenio Marco Universidades Estatales".
+Que la glosa 07 del Programa 29, antes mencionado, indica que estos recursos se entregarán a las universidades estatales en conformidad al decreto N° 48, de 2015, del Ministerio de Educación, y sus modificaciones. Sin perjuicio de lo anterior, hasta un 40% de estos recursos serán entregados durante el primer semestre, en proporción a lo asignado a cada institución el año 2016 por este concepto.
+Que, en virtud de lo anterior, y con la finalidad de ejecutar la asignación presupuestaria "Convenio Marco Universidades Estatales", es necesario modificar la normativa que la regula, con el objeto de adecuarlo a nuevas necesidades, recoger cambios legales y, de esa manera, contribuir al desarrollo de la educación superior chilena, y;
+Visto:
+Lo dispuesto en el artículo 32 N° 6 y en el artículo 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la Ley N° 20.981, de Presupuestos del Sector Público para el año 2017, en su Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 807 y Subtítulo 33, Ítem 03, Asignación 410; en los decretos N° 48, de 2015, y N° 69, de 2016, ambos del Ministerio de Educación; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República que fija Normas sobre Exención del Trámite de Toma de Razón.
+Decreto:
