@@ -1,0 +1,1 @@
+Mediante resolución exenta N° 5.185 de 27 de noviembre de 2017 del Servicio Nacional de Capacitación y Empleo, se Aprueba "Manual de Procedimientos para Solicitud de Autorización de Cursos de Capacitación en Modalidad a Distancia".
