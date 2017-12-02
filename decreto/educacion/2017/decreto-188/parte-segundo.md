@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el párrafo III del Título II del decreto Nº 453, de 1991, del Ministerio de Educación , que aprueba Reglamento de la Ley Nº 19.070, Estatuto de los Profesionales de la Educación.
