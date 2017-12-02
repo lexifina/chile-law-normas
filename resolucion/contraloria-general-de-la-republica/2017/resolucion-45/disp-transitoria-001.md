@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las modificaciones a la resolución Nº 510, de 2013, contenidas en el presente acto administrativo, se aplicarán a contar de la fecha de su publicación en el Diario Oficial.
