@@ -1,0 +1,1 @@
+Mediante resolución exenta N° 5.184 de 27 de noviembre de 2017 del Servicio Nacional de Capacitación y Empleo, se "Fija valor hora máximo por participante, diferenciado, para franquiciar cursos de capacitación en modalidad a distancia, Nivel N° 1 y Nivel N° 2, para el año 2017".
