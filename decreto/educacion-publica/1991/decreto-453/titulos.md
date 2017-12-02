@@ -4,7 +4,7 @@ PARRAFO II Profesionales de la Educación
 TITULO II ASPECTOS PROFESIONALES
 PARRAFO I Funciones Profesionales
 PARRAFO II Año Laboral Docente y Año Escolar.
-PARRAFO III Formación
+PARRAFO III Formación Derogado.-
 PARRAFO IV Perfeccionamiento
 PARRAFO V Acreditación
 PARRAFO VI Registro Público
