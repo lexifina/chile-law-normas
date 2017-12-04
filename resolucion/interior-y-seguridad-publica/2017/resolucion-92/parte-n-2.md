@@ -1,0 +1,1 @@
+2. Promúlgase el Plan Regulador Comunal de Linares, aprobado por el Consejo Regional del Maule en Sesión Ordinaria N° 666, de 18 de julio de 2017, según consta del Acta respectiva y oficio del Presidente del Consejo Regional del Maule, a que se ha hecho referencia en el número 70 de los Vistos de la presente resolución;
