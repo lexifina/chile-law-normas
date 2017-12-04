@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por Contraloría General de la República, publíquese y archívese en la forma señalada.- Pablo Meza Donoso, Intendente Región del Maule, Ejecutivo Gobierno Regional.- Carlos Gajardo Yáñez, Presidente Consejo Regional del Maule.

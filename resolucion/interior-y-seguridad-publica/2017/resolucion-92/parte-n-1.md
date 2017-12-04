@@ -1,0 +1,1 @@
+1. Déjanse sin efecto las resoluciones afectas N° UGD 01, de 10 de enero de 2013; N° 95, de 4 de septiembre de 2015, y N° 62, de 31 de agosto de 2016, de Intendente Región del Maule en su calidad de Ejecutivo del Gobierno Regional que, en su oportunidad, promulgaban el Plan Regulador Comunal de Linares, ninguna de las cuales alcanzó su total tramitación;
