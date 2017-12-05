@@ -1,0 +1,1 @@
+Pronunciada por los señores Ministros del Excelentísimo Tribunal Calificador de Elecciones, don Patricio Valdés Aldunate, quien presidió, don Haroldo Brito Cruz, don Juan Eduardo Fuentes Belmar, don Jorge Dahm Oyarzún y don Luis Pareto González.- Autoriza la Secretaria Relatora, doña Carmen Gloria Valladares Moyano.
