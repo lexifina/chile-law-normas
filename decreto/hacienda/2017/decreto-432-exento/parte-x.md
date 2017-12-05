@@ -1,0 +1,1 @@
+Declárase oficial la XL Cuadragésima Exposición Ganadera, Agrícola y Artesanal Agroexpo San Carlos 2018, organizada por la Asociación Gremial de Agricultores de San Carlos, RUT N° 70.908.900-5, que se llevará a efecto desde el 22 al 25 de marzo de 2018, en el recinto de exposición ubicado Luis Cruz Martínez esquina Avenida Baena, ciudad de San Carlos, Provincia de Ñuble.
