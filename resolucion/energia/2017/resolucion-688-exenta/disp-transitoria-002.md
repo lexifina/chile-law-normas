@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Los indicadores referidos en el artículo 19º de la presente resolución se actualizarán, tratándose del primer proceso de emisión del Informe de Valorización, con un plazo máximo de cinco días hábiles posteriores a la emisión de dicho Informe.
