@@ -1,0 +1,5 @@
+I.- Que ha concluido el proceso de calificación de la votación para elegir Presidente de la República en los comicios celebrados el 19 de noviembre de 2017, el que se desarrolló conforme a la ley y que los resultados oficiales y definitivos son los establecidos en esta sentencia, y
+II.- Que debe procederse a una segunda votación para elegir Presidente de la República, en el plazo y forma establecido por la ley entre los candidatos señores Sebastián Piñera Echenique y Alejandro Guillier Álvarez.
+Guárdense en Secretaría los Cuadros Oficiales de Resultados que forman el Escrutinio General, manténganse a disposición del público e insértense en la página electrónica del Tribunal.
+Publíquese esta resolución en el Diario Oficial de 5 de diciembre de 2017, conforme con lo establecido en el inciso primero del artículo 27 de la Constitución Política de la República.
+Regístrese, comuníquese a la Presidencia de la República, al Senado de la República, a la Cámara de Diputados y al Servicio Electoral; hecho, archívese.
