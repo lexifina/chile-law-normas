@@ -1,0 +1,3 @@
+1. Apruébase el documento denominado "Norma de Seguridad del Paciente y Calidad de la Atención respecto a: Mantenimiento Preventivo de Equipamiento Médico Crítico", cuyo texto se adjunta y forma parte de la presente resolución, el que consta de 4 páginas, todas ellas visadas por la Subsecretaría de Redes Asistenciales.
+2. Publíquese, por el Departamento de Calidad y Seguridad de la Atención, el texto íntegro de la presente resolución en el sitio www.minsal.cl, a contar de la total tramitación de esta última.
+3. Remítase un ejemplar de "Norma de Seguridad del Paciente y Calidad de la Atención respecto a: Mantenimiento Preventivo de Equipamiento Médico Crítico", a los Servicios de Salud y a las Secretarías Regionales Ministeriales del país.
