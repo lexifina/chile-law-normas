@@ -1,0 +1,2 @@
+Artículo tercero. Dirección de Obras Municipales. A la Dirección de Obras Municipales de las municipalidades de Chimbarongo, Codegua, Coinco, Coltauco, Doñihue, Graneros, Machalí, Malloa, Mostazal, Olivar, Placilla, Quinta de Tilcoco, Rancagua, Rengo, Requínoa, San Fernando y San Vicente de Tagua Tagua (DOM) les corresponderá registrar y reportar el estado de avance respecto de las siguientes medidas, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medidas regulatorias
