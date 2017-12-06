@@ -1,0 +1,2 @@
+1.- Apruébase la Postergación de Permisos de Edificación con destino residencial, acogidos a la Ley 19.537 de Copropiedad Inmobiliaria, que consideren dotación de estacionamientos mínima inferior a dos por cada vivienda, con excepción de las viviendas sociales, por un periodo de tres meses, en todo el territorio de la comuna de La Cisterna.
+2.- Publíquese el presente decreto alcaldicio en el Diario Oficial y en el diario Las Últimas Noticias.
