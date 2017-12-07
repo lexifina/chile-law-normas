@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Nicolás Eyzaguirre Guzmán, Ministro Secretario General de la Presidencia.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Rodrigo Valdés Pulido, Ministro de Hacienda.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud., Víctor Maldonado Roldán, Subsecretario de la Presidencia.
