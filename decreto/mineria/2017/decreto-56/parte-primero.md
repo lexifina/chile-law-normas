@@ -1,0 +1,1 @@
+Artículo primero: Modifíquense los artículos primero y segundo del decreto supremo N° 26, de fecha 20 de mayo de 2013, del Ministerio de Minería , en el sentido que las designaciones decretadas de los señores Juan Gerardo Jofré Miranda y Radomiro Blas Tomic Errázuriz, comenzaron a contar del día 11 de mayo de 2013.
