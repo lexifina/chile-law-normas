@@ -1,0 +1,1 @@
+"Artículo único.- Declárase feriado el 17 de enero de 2018 para la Región de la Araucanía y el 18 de enero de 2018 para la Región de Tarapacá, con motivo de la visita de Su Santidad el Papa Francisco.".
