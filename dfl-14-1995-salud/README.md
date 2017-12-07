@@ -1,6 +1,6 @@
 # DFL 14: FIJA PLANTA DE PERSONAL PARA EL SERVICIO DE SALUD TALCAHUANO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3931&idVersion=1995-10-06>
-- Date: 1995-10-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de octubre de 1995 (1995-10-06); publicada en el Diario Oficial el 6 de octubre de 1995, promulgada el 26 de junio de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3931&idVersion=2017-12-07>
+- Date: 2017-12-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de diciembre de 2017 (2017-12-07))
 - Text layer: html
 - Units: 1
