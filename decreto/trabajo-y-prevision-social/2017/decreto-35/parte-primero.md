@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 1 de junio del año 2017, a don Pablo Marcial Zenteno Muñoz, RUT 15.776.718-6, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Atacama, en grado 5 planta de la EUS, del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Copiapó.
