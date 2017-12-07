@@ -1,6 +1,6 @@
 # DFL 1: FIJA PLANTA DE PERSONAL DE LA SUBSECRETARÍA DE PREVISIÓN SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=273619&idVersion=2008-07-04>
-- Date: 2008-07-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de julio de 2008 (2008-07-04); publicada en el Diario Oficial el 4 de julio de 2008, promulgada el 20 de mayo de 2008)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=273619&idVersion=2017-12-07>
+- Date: 2017-12-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de diciembre de 2017 (2017-12-07))
 - Text layer: html
 - Units: 6
