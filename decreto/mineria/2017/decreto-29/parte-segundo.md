@@ -1,0 +1,1 @@
+Artículo segundo: Las personas precedentemente designadas, por razones de necesidad del funcionamiento de la empresa, asumirán sus cargos a contar de la fecha indicada en el numeral anterior, sin esperar a la total tramitación del presente decreto.
