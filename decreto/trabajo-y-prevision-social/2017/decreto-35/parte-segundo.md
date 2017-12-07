@@ -1,0 +1,1 @@
+Segundo: Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16° de la ley N° 18.834, sin esperar la total tramitación del presente decreto.
