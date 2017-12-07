@@ -1,0 +1,18 @@
+DECLARA ZONA DE ESCASEZ A LAS COMUNAS DE LA HIGUERA, LA SERENA, COQUIMBO, PAIHUANO, VICUÑA, RÍO HURTADO, MONTE PATRIA, OVALLE, PUNITAQUI, COMBARBALÁ, CANELA, ILLAPEL, LOS VILOS Y SALAMANCA, REGIÓN DE COQUIMBO
+Núm. 120.- Santiago, 2 de noviembre de 2017.
+Vistos:
+1. El oficio Ord. N° 1675, de 21 de septiembre de 2017, del Director Regional de la Dirección de Obras Hidráulicas de la Región de Coquimbo;
+2. El oficio Ord. N° 1208, de 22 de septiembre de 2017, del Intendente de la Región de Coquimbo;
+3. El Informe Técnico, denominado "Informe Condiciones Hidrometeorológicas en las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Monte Patria, Ovalle, Punitaqui, Combarbalá, Canela, Illapel, Los Vilos y Salamanca", de 10 de octubre de 2017, de la Dirección General de Aguas;
+4. El oficio Ord. DGA N° 465, de 31 de octubre de 2017, del señor Director General de Aguas;
+5. El decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+6. La resolución DGA N° 1674, de 12 de junio de 2012, que deja sin efecto la resolución DGA N° 39, de 1984, y establece los criterios para calificar épocas de extraordinaria sequía;
+7. Las facultades que me concede el artículo 314 inciso 1° del Código de Aguas, y
+Considerando:
+1. Que, de acuerdo a lo señalado en el oficio Ord N° 1208, de 22 de septiembre de 2017, del Intendente de la Región de Coquimbo, la lenta recuperación de las napas subterráneas de los diferentes acuíferos existentes en las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Monte Patria, Ovalle, Punitaqui, Combarbalá, Canela, Illapel, Los Vilos y Salamanca, ha afectado los sistemas de captación de agua potable rural, ya que en 53 sistemas se evidencia una explotación inferior al 50% de los derechos de aprovechamiento de agua constituidos, situación que afecta al normal abastecimiento de la población de estas localidades rurales.
+2. Que, debido a las razones señaladas, y con el objeto de implementar medidas extraordinarias -y de carácter temporal- que contribuyan a superar la escasez del recurso hídrico, es que solicita la dictación de un decreto de escasez hídrica que abarque las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Monte Patria, Ovalle, Punitaqui, Combarbalá, Canela, Illapel, Los Vilos y Salamanca.
+3. Que, las comunas antes señaladas se encuentran afectadas por una sequía de carácter extraordinaria, según la calificación previa realizada en el Informe Técnico denominado "Informe Condiciones Hidrometeorológicas en las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Monte Patria, Ovalle, Punitaqui, Combarbalá, Canela, Illapel, Los Vilos y Salamanca", de 10 de octubre de 2017, de la División de Estudios y Planificación de la Dirección General de Aguas.
+4. Que, el Director General de Aguas mediante el oficio Ord. DGA N° 465, de 31 de octubre de 2017, solicita se declare zona de escasez a las comunas señaladas anteriormente, todas correspondientes a la Región de Coquimbo.
+5. Que, el artículo 314 inciso 1° del Código de Aguas, dispone que el Presidente de la República, a petición o con informe de la Dirección General de Aguas, podrá, en épocas de extraordinaria sequía, declarar zonas de escasez por períodos máximos de seis meses, no prorrogables.
+6. Que, teniendo presente los antecedentes previamente indicados, procede declarar zona de escasez a las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Monte Patria, Ovalle, Punitaqui, Combarbalá, Canela, Illapel, Los Vilos y Salamanca, todas de la Región de Coquimbo.
+Decreto:
