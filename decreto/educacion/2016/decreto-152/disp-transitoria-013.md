@@ -1,0 +1,1 @@
+Artículo décimo tercero: Las solicitudes para autorizar procedimientos especiales, para el proceso de admisión del año 2019, cuya postulación se verificará el año 2018, podrán presentarse dentro de los 60 días siguientes a la publicación del presente decreto.

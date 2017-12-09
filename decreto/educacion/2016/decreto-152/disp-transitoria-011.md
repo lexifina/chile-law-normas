@@ -1,0 +1,1 @@
+Artículo décimo primero: Los establecimientos autorizados de manera transitoria a realizar pruebas de admisión, no podrán hacer efectivo al mismo tiempo el procedimiento especial de admisión descrito en el Título VI precedente, pudiendo renunciar a la gradualidad autorizada en cualquier momento, acogiéndose de esta manera, a los Títulos II y VI, de este reglamento.
