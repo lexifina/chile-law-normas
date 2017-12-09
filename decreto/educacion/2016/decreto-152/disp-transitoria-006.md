@@ -1,6 +1,8 @@
-Artículo Sexto: Por su parte, los establecimientos educacionales regulares con proyectos de integración escolar podrán disponer, de manera voluntaria, de hasta dos cupos reservados por grupo curso para la admisión de estudiantes con necesidades educativas especiales que requieren apoyos de carácter permanente asociados a una discapacidad, en caso de que los cupos de integración reservados para dichos estudiantes, no estuviesen cubiertos con estudiantes ya matriculados.
-Para estos efectos, la expresión "grupo curso" hace referencia a cada uno de los cursos de naturaleza paralela que conforman un curso en los términos del artículo 3º, número 3 de este reglamento.
-Los establecimientos deberán enviar al Ministerio, antes del período de postulación, las listas completas de los postulantes con expresa indicación de los admitidos en la fecha que determine el calendario.
-Los postulantes que, en virtud de este procedimiento se hayan matriculado en el establecimiento, no podrán participar del procedimiento general de admisión que regula este reglamento.
-Si los cupos reservados voluntariamente para este procedimiento no se completasen a través del mismo, serán completados mediante el procedimiento general de admisión que corresponda.
-La presente disposición también se aplicará para la admisión del año 2017, y su respectiva postulación a realizarse durante el año 2016.
+Artículo sexto: Solo aquellos establecimientos que cuenten con una resolución otorgada por el Ministerio, que certifique el cumplimiento de los requisitos señalados en el artículo siguiente, podrán seleccionar a partir de séptimo año de la educación general básica o el equivalente que determine la ley, y solo para su menor curso, de acuerdo a la gradualidad territorial definida por los decretos con fuerza de ley Nº 3 de 2015, y Nº 1 y Nº 4, de 2016, todos del Ministerio de Educación.
+Dichos establecimientos educacionales podrán admitir a sus estudiantes realizando sus pruebas de admisión de la siguiente forma:
+i) El primer año para el 85% de sus vacantes.
+ii) El segundo año para el 70% de sus vacantes.
+iii) El tercer año para el 50% de sus vacantes.
+iv) El cuarto año para el 30% de sus vacantes.
+v) El quinto año no se podrán realizar pruebas de admisión.
+Para efectos de calcular las vacantes disponibles se estará a la definición establecida en el artículo 3º, número 6 del presente reglamento. De las vacantes, se reservará para estos efectos el porcentaje que corresponda según la gradualidad en vigencia.
