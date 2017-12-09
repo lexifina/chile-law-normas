@@ -1,0 +1,2 @@
+Artículo noveno: Dichos establecimientos podrán realizar sus pruebas de admisión una vez terminado el procedimiento de postulación regular. Los establecimientos deberán entregar información sobre los alumnos admitidos y la lista de espera, según lo estipulado en el calendario de admisión.
+En caso de no reportarse los estudiantes admitidos en la fecha estipulada, se entenderá que todas las vacantes se completarán mediante el procedimiento descrito en el Título II del presente reglamento.
