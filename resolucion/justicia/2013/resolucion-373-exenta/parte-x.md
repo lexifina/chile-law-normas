@@ -40,9 +40,7 @@ i. Informe de Inscripción del Registro Nacional de Testamentos
 10.- Derogado.
 11.- Derogado.
 12.- Derogado.
-13.- Certificados del Registro Nacional de Personas Jurídicas sin Fines de Lucro
-i.- Certificado de Vigencia de Persona Jurídica sin Fines de Lucro
-ii.- Certificado de Directorio de Persona Jurídica sin Fines de Lucro".
+13.- Derogado.
 14.- Otros Documentos
 i. Informes de Domicilio
 ii. Informes de Estado de Vigencia y Bloqueo de Documentos
