@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º , número 3º, del decreto exento 1.623, de 13 de marzo de 2014 , que determina el orden de subrogación en el cargo de Subsecretario de Desarrollo Regional y Administrativo, en el sentido de reemplazar su Nº 3º por el siguiente:
+"3º.- Rodrigo Suazo Chávez, cédula nacional de identidad Nº 13.691.758-7, directivo, grado 3º de la E.U.S., Jefe de la División de Desarrollo Regional de la Subsecretaría de Desarrollo Regional y Administrativo.".
