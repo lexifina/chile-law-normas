@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta Nº 796, de fecha 05.10.2017 , de esta Seremi, en el siguiente sentido:
+1.1. Reemplázase el resuelvo 1., por el siguiente:
+"1. Llámase a postulación regional, para el otorgamiento de subsidios del Título II del Programa de Protección del Patrimonio Familiar, destinados al acondicionamiento térmico de la vivienda, conforme a lo indicado en el artículo 6 bis del DS Nº 255 (V. y U.), de 2006, y sus modificaciones, para seleccionar mensualmente proyectos, que cuenten con Certificado de Calificación, a partir del mes de abril y hasta el día 13 de diciembre del año 2017.
+2. Establécese que las resoluciones exentas Nº 796, de fecha 05.10.2017 y Nº 293, de fecha 12 04.2017 , ambas de esta Seremi, se mantendrán vigentes en todo lo que no ha sido modificado por la presente resolución.
