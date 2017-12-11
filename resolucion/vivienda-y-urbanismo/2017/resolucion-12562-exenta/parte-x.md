@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 9.150 (V. y U.), de fecha 31 de julio de 2017 , y sus modificaciones, en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 9.150 (V. y U.), de fecha 31 de julio de 2017, y sus modificaciones, en el siguiente sentido:
 a. Reemplázase en el primer inciso del resuelvo 1., la expresión "los días 25 de septiembre de 2017 y 31 de octubre de 2017" por "los días 25 de septiembre de 2017, 31 de octubre de 2017 y 15 de diciembre de 2017".
 b. Reemplázase la tabla inserta en el resuelvo 2 por la siguiente:
 .
@@ -10,4 +10,3 @@ b. Reemplázase la tabla inserta en el resuelvo 2 por la siguiente:
 Dichos montos fueron calculados conforme a la resolución exenta Nº 1.875 (V. y U.), de 2015, mencionada en el visto d) de la presente resolución: (1) en el caso de los Servicios de Asistencia Técnica, de acuerdo al número de familias postulantes que se beneficiarán por esta resolución, considerando los recursos para Asistencia Técnica Base Serviu y EP, y los incrementos por concepto de Densificación en Altura o Habilitación, Factibilización, Territorios Especiales, Discapacidad y Movilidad Reducida, conforme lo define la referida resolución; (2) en el caso de la Fiscalización Técnica de Obras, de acuerdo a la totalidad de viviendas del proyecto y según mecanismo expresado en el artículo 4º número 17 de la resolución exenta Nº 1.875 ya citada.
 Mediante resolución del Director del Serviu respectivo, se determinarán los montos definitivos de Asistencia Técnica, cuando corresponda otorgar los incrementos que la resolución exenta Nº 1.875 (V. y U.), de 2015, establece en las letras e), g), h), i) y j) del número 3 de su artículo 3º.
 5. Los recursos comprometidos en el resuelvo 2. de la presente resolución, para los proyectos seleccionados en el concurso a que se llamó por resolución exenta Nº 9.150 (V. y U.), de 2017, cuyo cierre de postulación se efectuó el día 25 de septiembre de 2017, se detallan en el siguiente cuadro para cada región del país, considerando los montos de subsidio de los proyectos, incluidos sus respectivos servicios de asistencia técnica y fiscalización técnica de obras:
-.
