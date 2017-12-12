@@ -1,0 +1,3 @@
+1°) Desígnase a don Leonardo Andrés Baño Oyarce, RUN 9.270.334-7, a contar del 4 de mayo de 2017, en el cargo de Secretario Regional Ministerial del Deporte de la Región del Biobío, en el grado 4 planta de la EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2°) Por razones impostergables de buen servicio, la persona que se designa por este acto, asumirá sus funciones en la fecha antes indicada, de conformidad a lo dispuesto por el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3°) Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (sueldos y sobresueldos) del Presupuesto de Entradas y Gastos de esta Institución.
