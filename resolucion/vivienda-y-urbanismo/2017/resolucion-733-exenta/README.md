@@ -1,6 +1,6 @@
 # Resolución 733 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: DISPONE REALIZACIÓN DE LLAMADO REGIONAL A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES TÍTULO I, PROYECTOS DE ASOCIACIÓN TERRITORIAL DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, DESTINADO A FAMILIAS QUE RESIDAN EN CUALQUIER LUGAR DE LOS TERRITORIOS DEFINIDOS, EXCLUIDAS LAS LOCALIDADES URBANAS DE 5.000 O MÁS HABITANTES DE LA REGIÓN DEL BIOBÍO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105735&idVersion=2017-08-29>
-- Date: 2017-08-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de agosto de 2017 (2017-08-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105735&idVersion=2017-12-12>
+- Date: 2017-12-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de diciembre de 2017 (2017-12-12))
 - Text layer: html
 - Units: full text (no article headings found)
