@@ -1,0 +1,1 @@
+Artículo único: Declárase zona seca la comuna de Graneros, Región del Libertador General Bernardo O'Higgins, los días jueves 7 y viernes 8 de diciembre del año 2017, entre las 00 horas y las 24 horas.
