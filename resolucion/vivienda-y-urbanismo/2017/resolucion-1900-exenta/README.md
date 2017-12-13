@@ -1,6 +1,6 @@
 # Resolución 1900 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO I PROYECTOS DE ASOCIACIÓN TERRITORIAL, EN LAS TIPOLOGÍAS CONSTRUCCIÓN EN SITIO DEL RESIDENTE, MEJORAMIENTO DE LA VIVIENDA, AMPLIACIÓN DE LA VIVIENDA, MEJORAMIENTO DEL ENTORNO INMEDIATO Y CONSTRUCCIÓN Y/O MEJORAMIENTO DE EQUIPAMIENTO Y ENTORNO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, DESTINADOS A FAMILIAS RESIDENTES EN LOS TERRITORIOS DEFINIDOS SEGÚN RESOLUCIÓN DE LA SEREMI MINVU DE LA REGIÓN DE LOS LAGOS, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1107667&idVersion=2017-10-04>
-- Date: 2017-10-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de octubre de 2017 (2017-10-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1107667&idVersion=2017-12-13>
+- Date: 2017-12-13 (LeyChile (BCN), versión «Última Versión» vigente desde el 13 de diciembre de 2017 (2017-12-13))
 - Text layer: html
 - Units: full text (no article headings found)
