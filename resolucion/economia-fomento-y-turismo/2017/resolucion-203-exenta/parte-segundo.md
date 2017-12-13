@@ -1,0 +1,1 @@
+Artículo segundo: Impútese a la partida 07, capítulo 06, programa 01, subtítulo 24, ítem 03, asignación 069, del presupuesto de la Corporación de Fomento de la Producción correspondiente al año 2017, el valor del pago de la membresía, ascendente a la suma de US$2.050 (dos mil cincuenta dólares de los Estados Unidos de Norteamérica).
