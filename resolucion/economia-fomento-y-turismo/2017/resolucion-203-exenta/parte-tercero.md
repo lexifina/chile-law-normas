@@ -1,0 +1,1 @@
+Artículo tercero: Requiérase la visación de la presente resolución al Ministerio de Relaciones Exteriores y al Ministerio de Hacienda, de acuerdo con lo dispuesto en el artículo 17 de la ley N° 20.981, de Presupuestos del Sector Público correspondiente al año 2017.
