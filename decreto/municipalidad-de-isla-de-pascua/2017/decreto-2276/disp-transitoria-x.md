@@ -1,0 +1,1 @@
+Artículo transitorio: Toda propaganda o publicidad actualmente instalada y que contravenga las disposiciones de la presente ordenanza, deberá ajustarse a la presente normativa, a más tardar, dentro de 30 días, contados desde su publicación en el Diario Oficial.
