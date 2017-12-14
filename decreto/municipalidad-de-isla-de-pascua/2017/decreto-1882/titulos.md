@@ -1,0 +1,1 @@
+1.- Apruébese e impleméntese la siguiente Ordenanza Municipal de Oficialización del Idioma Rapa Nui, cuyo tenor literal es el siguiente: "ORDENANZA DE OFICIALIZACIÓN DEL IDIOMA RAPA NUI (VÃNAŊA RAPA NUI)"
