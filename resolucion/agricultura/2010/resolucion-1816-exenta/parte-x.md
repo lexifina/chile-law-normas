@@ -1,4 +1,0 @@
-1.- Establécese condición de venta bajo receta médico veterinaria retenida con control de saldo para los productos farmacéuticos de uso exclusivamente veterinarios que contengan Ketamina.
-2.- La fabricación, importación, expendio y prescripción de los productos farmacéuticos de uso exclusivamente veterinarios que contengan Ketamina deberá realizarse de acuerdo a lo establecido mediante resolución Nº 667 de 2010 del Servicio Agrícola y Ganadero.
-3.- Los titulares del registro de los productos farmacéuticos de uso veterinario que contengan Ketamina, deberán normalizar el rotulado gráfico de sus productos y presentar los rótulos modificados en un plazo no superior a 90 días, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
-4.- Derógase la resolución Nº 2.464 de 1999 del Servicio Agrícola y Ganadero que establece condición de venta de receta retenida para productos farmacéuticos de uso veterinario que contienen Ketamina.
