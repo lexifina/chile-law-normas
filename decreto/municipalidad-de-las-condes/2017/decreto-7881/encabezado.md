@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE A PROPIEDAD
+Núm. 7.881 Secc. 1ª.- Las Condes, 15 de noviembre de 2017.
+Vistos y teniendo presente:
+El Ingreso Insp. N° 1664/2017; las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en calle Reina Astrid N° 842, con Rol de Avalúo 1691-33; de propiedad del Sr. Eduardo Martínez García Huidobro, RUT 10.483.655-0; las fotografías en que consta el estado del predio; el certificado de avalúo, el Inf. DOM N° 176 de fecha 5 de octubre de 2017 de la Directora de Obras; el decreto alcaldicio sección 1a Nº 4.949 de fecha 20.12.2010, el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones, lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la Ley N° 19.880, y en uso de las facultades que me confieren los Art. 56 y 63 del DFL N° 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
