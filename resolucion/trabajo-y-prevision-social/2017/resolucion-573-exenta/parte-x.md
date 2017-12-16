@@ -1,0 +1,1 @@
+Por resolución exenta N° 573, de 17 de noviembre de 2017, el Director Nacional del Instituto de Previsión Social y la I. Municipalidad de Santiago, con fecha 26 de octubre de 2017, acuerdan poner término al Convenio de Colaboración y Contrato de Comodato que celebraran el 15 de abril de 2016.
