@@ -1,0 +1,1 @@
+Por resolución exenta N° 529, de 2 de noviembre de 2017, del Director Nacional del Instituto de Previsión Social, se aprueba política institucional de la referencia, con la finalidad de difundir buenas prácticas a los funcionarios de la Institución, respecto del uso de teléfonos y banda ancha móvil.
