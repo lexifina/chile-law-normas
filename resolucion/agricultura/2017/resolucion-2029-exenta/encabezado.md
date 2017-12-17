@@ -1,0 +1,11 @@
+ESTABLECE REQUISITOS Y CONTENIDOS DEL CURSO GENERAL DE CAPACITACIÓN SOBRE MANEJO Y USO DE PLAGUICIDAS AGRÍCOLAS
+Núm. 2.029 exenta.- Santiago, 3 de abril de 2017.
+Vistos:
+Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557 de 1981, que establece disposiciones sobre Protección Agrícola; la resolución Nº1.600 de 2008 de la Contraloría General de la República; y las resoluciones Nº 2.195 de 2000; Nº 2.147 de 2002 y Nº 1.557 de 2014 todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que según lo dispuesto en el artículo 2º de la Ley 18.755 , el Servicio Agrícola y Ganadero, en adelante SAG o el Servicio, tiene por objeto contribuir al desarrollo agropecuario del país mediante la protección, mantención e incremento de la salud animal y vegetal, la protección y conservación de los recursos naturales que inciden en el ámbito de la producción agropecuaria y el control de insumos de productos agropecuarios sujetos a regulación en normas legales y reglamentarias.
+2. Que para estos efectos, y en uso de las facultades que le confiere el título III del decreto ley Nº3.557 de 1981, el Servicio ha dictado numerosas resoluciones que regulan, restringen o prohíben la fabricación, importación, exportación, distribución, venta, tenencia y aplicación de plaguicidas, regulaciones que han permitido disponer de la información que deben contener las etiquetas de los plaguicidas de uso agrícola y su clasificación toxicológica.
+3. Que la ocurrencia de incumplimientos a las disposiciones citadas anteriormente, pueden ser disminuidas o anuladas, si las personas que aplican plaguicidas cuentan con los conocimientos necesarios para tal efecto, disminuyendo los riesgos para la salud humana o animal y del medio ambiente asociadas al manejo y uso de plaguicidas agrícolas.
+4. Que la resolución de la Dirección Nacional del Servicio Nº 2.147 de 2002 , que instituye el Reconocimiento de Aplicadores de Plaguicidas, establece que la temática y los programas de los cursos de capacitación en el buen manejo y uso de plaguicidas serán definidos por el SAG, de acuerdo con los avances que se hayan experimentado.
+5. Que en atención a lo señalado en el punto anterior, resulta oportuno y necesario actualizar los requisitos y contenidos del curso general de capacitación.
+Resuelvo:
