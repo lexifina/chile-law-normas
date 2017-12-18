@@ -1,0 +1,1 @@
+Artículo primero: Llámese a Concurso Público a organismos públicos y organizaciones privadas sin fines de lucro, con el fin de gestionar, administrar y organizar el proceso de premiación del Premio Nacional de Innovación para el año 2018.
