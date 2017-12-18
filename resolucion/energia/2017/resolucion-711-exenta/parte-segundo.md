@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto la resolución exenta CNE Nº 384 de la Comisión Nacional de Energía , de 20 de julio de 2017, que establece criterios y metodología aplicable al primer proceso de planificación anual de la transmisión a realizarse conforme a lo dispuesto en la Ley Nº 20.936, correspondiente al año 2017.
