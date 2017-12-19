@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto la autorización para circular en días sábados en la tarde, domingos y festivos, otorgada en el artículo primero del decreto exento 2.064, de fecha 01.04.2014 , a los vehículos que en esa norma se individualizan.
