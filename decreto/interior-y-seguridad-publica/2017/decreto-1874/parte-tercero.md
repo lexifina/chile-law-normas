@@ -1,0 +1,2 @@
+Artículo tercero: Las medidas que se disponen por el presente decreto regirán en la comuna de Chaitén, provincia de Palena, Región de Los Lagos; declarada como afectada por la catástrofe derivada del evento hidrometeorológico, en virtud del decreto supremo Nº 1.873, de 16 de diciembre de 2017; del Ministerio del Interior y Seguridad Pública .
+Las facultades dispuestas en artículos precedentes podrán extenderse hasta la fecha en que esté vigente la correspondiente declaratoria de zona de catástrofe en la comuna indicada.
