@@ -1,0 +1,1 @@
+Sexto: Téngase presente que las infracciones a lo dispuesto en la presente resolución, serán sancionadas de conformidad con lo dispuesto en la Ley General de Pesca y Acuicultura, citada en vistos, o en el texto normativo que la modifique o reemplace.
