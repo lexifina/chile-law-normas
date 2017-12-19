@@ -1,0 +1,1 @@
+Artículo sexto: Infórmese la presente resolución a los sostenedores y administradores de los establecimientos educacionales de que tratan los artículos primero y segundo, a través de la "Zona Privada" de la página web del Ministerio de Educación "www.comunidadescolar.cl", y por medio del Centro.
