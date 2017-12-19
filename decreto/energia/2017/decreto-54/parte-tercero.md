@@ -1,0 +1,2 @@
+Tercero. El punto de inyección de suministro a la red de distribución se proyecta ejecutar en la comuna de San Felipe, de acuerdo con lo indicado en el plano FH_MTG-SF-002 "Plano General de la Obra y Zona de Servicio", en Revisión 0. El lugar donde se proyecta el punto de inyección se indica en la Tabla 2, coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+Tabla 2: Cuadro de coordenadas - Punto de Inyección Proyectado.

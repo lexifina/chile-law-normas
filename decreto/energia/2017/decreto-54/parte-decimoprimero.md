@@ -1,0 +1,1 @@
+Décimo primero. El proyecto de distribución de gas de red en la comuna de San Felipe se emplaza en su totalidad en bienes nacionales de uso público, por lo tanto, no se requieren servidumbres en predios fiscales, municipales ni particulares.

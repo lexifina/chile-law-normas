@@ -1,0 +1,1 @@
+Primero. Otórgase a Metrogas S.A., RUT. 96.722.460-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en las comunas de San Felipe, Putaendo y Panquehue, Región de Valparaíso, en la zona de concesión definida en el artículo quinto del presente decreto.
