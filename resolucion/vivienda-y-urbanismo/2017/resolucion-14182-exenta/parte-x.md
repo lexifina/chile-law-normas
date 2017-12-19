@@ -1,0 +1,8 @@
+1°. Modifíquese la resolución exenta Nº 1.555 (V. y U.), de 2017 , en el siguiente sentido:
+1.1. En el resuelvo 3º sustitúyese el guarismo "1.420.690" por "1.494.640".
+1.2. En el resuelvo 4º reemplázase el cuadro inserto por el siguiente:
+.
+2°. Apruébanse las nóminas de postulantes seleccionados que corresponderán a los meses de octubre y de noviembre, del llamado nacional dispuesto en el número 1 de la resolución exenta Nº 1.555, de este Ministerio, de 2017, del programa de Subsidio de Arriendo de Vivienda regulado por el DS Nº 52 (V. y U.), de 2013, y en particular según lo establecido en su artículo 27, nóminas que se entenderán formar parte integrante de esta resolución, y fíjase en 900 el número de postulantes seleccionados de todo el país, los que se distribuyen regionalmente de acuerdo a la siguiente tabla:
+.
+3°. El monto de recursos comprometidos en la selección de postulantes que por este acto se aprueba, del total destinado al financiamiento del llamado nacional dispuesto en el número 1 de la resolución exenta Nº 1.555, de este Ministerio, del programa de Subsidio de Arriendo de Vivienda, es de 153.000 Unidades de Fomento, no quedando remanente de los recursos dispuestos en la resolución exenta antes indicada.
+4°. Publíquese en un periódico de circulación nacional y en el sitio web de este Ministerio, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes seleccionados conforme al número 2 de esta resolución, las que deberán contener a lo menos el puntaje y el nombre de cada postulante beneficiado con su respectiva cédula de identidad y exhíbanse dichas nóminas en las oficinas de los Serviu.
