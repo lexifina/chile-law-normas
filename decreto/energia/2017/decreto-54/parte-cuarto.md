@@ -1,0 +1,1 @@
+Cuarto. Los equipos de las PSR, que incluyen la odorización del gas y las estaciones de medición y regulación de presión serán operadas por personal de Metrogas S.A. y tendrá un sistema de telecomunicaciones "SCADA" para el control de las variables relevantes.
