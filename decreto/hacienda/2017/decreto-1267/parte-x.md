@@ -1,0 +1,2 @@
+1.- Desígnase a la Subsecretaria de Hacienda, doña Macarena Lobos Palacios, RUT Nº 10.315.314-K, como Gobernadora Suplente por Chile ante el Banco Interamericano de Desarrollo y la Corporación Interamericana de Inversiones, a contar desde la fecha del presente decreto.
+2.- Por razones impostergables de buen servicio, la señorita Lobos Palacios deberá asumir las funciones en que se le nombra en la fecha que se señala, sin esperar la total tramitación del presente decreto.
