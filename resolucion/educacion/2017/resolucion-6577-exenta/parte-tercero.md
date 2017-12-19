@@ -1,0 +1,1 @@
+Artículo tercero: Custódiese el disco versátil digital que contiene las nóminas de establecimientos educacionales de que tratan los artículos primero y segundo de la presente resolución exenta, por el Jefe del Centro.
