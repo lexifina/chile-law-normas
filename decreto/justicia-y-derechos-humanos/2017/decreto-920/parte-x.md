@@ -1,0 +1,1 @@
+Redúcese la competencia territorial de don Jorge Luis Mislej Musalem, RUN N° 5.035.143-2, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, con excepción de las regiones XV de Arica y Parinacota, XI de Aysén y XII de Magallanes y la Antártica Chilena, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
