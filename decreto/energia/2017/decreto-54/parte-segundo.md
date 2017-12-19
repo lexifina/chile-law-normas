@@ -1,0 +1,2 @@
+Segundo. El proyecto contempla la distribución de GNL gasificado proveniente de una PSR, la cual estará ubicada en la calle Coronel Santiago Bueras N° 180, Rol N° 225-01, de la comuna de San Felipe, según se muestra en planos FH_MTG-SF-001 "Plano Zona de Concesión" y FH_MTG-SF-002 "Plano General de la Obra y Zona de Servicio", ambos en Revisión 0. Los vértices que definen el área de instalación de la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 19 Sur.
+Tabla 1: Cuadro de Ubicación - Predio PSR Proyectada
