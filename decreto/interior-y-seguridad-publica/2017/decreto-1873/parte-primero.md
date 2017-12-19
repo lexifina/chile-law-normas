@@ -1,0 +1,1 @@
+Artículo primero: Declárese la comuna de Chaitén, de la Región de Los Lagos, como zona afectada por catástrofe, derivada de las intensas precipitaciones que han azotado a dicho sector y provocado una remoción de masa en el sector de Villa Santa Lucía con las consecuencias que se han expresado en la parte considerativa del presente acto.
