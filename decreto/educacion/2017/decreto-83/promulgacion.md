@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Adriana Delpiano Puelma, Ministra de Educación.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Rodrigo Valdés Pulido, Ministro de Hacienda.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Alejandra Krauss Valle, Ministra del Trabajo y Previsión Social.
+Lo que transcribo para su conocimiento.- Valentina Karina Quiroga Canahuate, Subsecretaria de Educación.
