@@ -1,0 +1,13 @@
+FIJA PLAZO PARA QUE LOS SERVICIOS RURALES PRESTADOS CON BUSES O MINIBUSES INICIEN O TERMINEN SUS SERVICIOS DESDE TERMINALES Y DEJA SIN EFECTO LA RESOLUCIÓN N° 32 EXENTA, DE 2002, DE ESTA SECRETARÍA REGIONAL MINISTERIAL
+Núm. 1.240 exenta.- Temuco, 21 de noviembre de 2017.
+Vistos:
+Lo dispuesto en la ley 18.059; el decreto supremo N° 212, de 1992 y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones; el DS N° 94, de 1984, que aprueba política nacional de terminales para servicios de locomoción colectiva no urbana, del Ministerio de Transportes y Telecomunicaciones; resolución exenta N° 32, de 19 de febrero de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de la Araucanía; y demás normativa aplicable.
+Considerando:
+1. Que los terminales de buses rurales generan un ordenamiento en el funcionamiento de los Servicios de Transporte Público de Pasajeros, permitiendo un mejoramiento en las condiciones de seguridad y comodidad a los usuarios de servicios de transporte, evitando además efectos negativos en la gestión de transporte y tránsito de la Región.
+2. Que esta Secretaría Regional, como medida de gestión, ha aprobado y autorizado en varias comunas de la Región, a través de resoluciones respectivas, el funcionamiento de terminales no urbanos.
+3. Que el artículo 54 del citado DS 212, de 1992, faculta al Secretario Regional para que por resolución fundada, determine, por ciudades y tipos de vehículos, que los servicios rurales deben iniciarse o terminarse desde recintos especialmente habilitados fuera de la vía pública o desde terminales.
+4. Que mediante resolución exenta N° 32, de 2002, citada en el Visto, esta Secretaría Regional Ministerial fijó en 10 de las 32 comunas que forman parte de la Región de la Araucanía, fecha de cumplimiento del artículo 54 del DS N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones.
+5. Que se hace necesario fijar nuevas fechas para las 32 comunas de la Región de la Araucanía, atendiendo a que s�lo en algunas de ellas existen terminales no urbanos debidamente autorizados para su operación y funcionamiento.
+6. Que este tipo de infraestructura realiza un gran aporte a la jerarquía vial de cada una de las ciudades, en donde las vías de la red serán claramente categorizadas para los flujos principales, transporte público y carga, y flujos secundarios en vías locales.
+7. Que, en base a lo anterior, se hace necesario emitir un nuevo acto administrativo que reúna las 32 comunas de la Región de la Araucanía, fijando fechas para el inicio o término desde recintos especialmente habilitados fuera de la vía pública o desde terminales.
+Resuelvo:
