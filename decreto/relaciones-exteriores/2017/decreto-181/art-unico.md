@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de Jamaica sobre Cooperación Bilateral en el Ámbito de los Deportes, suscrito en la ciudad de Santiago, el 30 de agosto de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
