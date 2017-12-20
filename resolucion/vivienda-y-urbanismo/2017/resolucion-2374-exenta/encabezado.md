@@ -1,0 +1,12 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL LLAMADO EXTRAORDINARIO A POSTULACIÓN REGIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A LA ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN, MEDIANTE EL SISTEMA TARJETA BANCO DE MATERIALES, EN LAS COMUNAS QUE INDICA
+Núm. 2.374 exenta.- Puerto Montt, 11 de diciembre de 2017.
+Vistos:
+1. El DS Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución exenta Nº 8.315 (V. y U.), de fecha 23.12.2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS Nº 255, (V. y U.), de 2006.
+3. La Res. Ex. 2.181, del 20.10.2017, de la Seremi Minvu Región de Los Lagos, correspondiente a llamado extraordinario a postulación regional en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, correspondientes al Título II, Mejoramiento de la Vivienda, destinados a la adquisición de materiales de construcción, mediante el sistema tarjeta banco de materiales, en las comunas que indica.
+4. El Ord. Nº 4.398, de fecha 7.12.2017 del Serviu Región de Los Lagos, que solicita seleccionar postulantes hábiles del Llamado Regional Banco de Materiales, y adjunta nómina de familias hábiles.
+5. El decreto supremo Nº 48, de fecha 28 de marzo del 2014, que designa al suscrito en el cargo de Secretario Ministerial de Vivienda y Urbanismo Región de Los Lagos.
+Considerando:
+1. Que, cerrado el proceso de postulación del Llamado Extraordinario a postulación regional en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, efectuado por la R. exenta Nº 2.181/20.10.2017, señalada en los vistos que preceden, se procedió a seleccionar a los beneficiarios de acuerdo a lo señalado en dicha resolución y en el DS Nº 255 (V. y U.), de 2006, y a los recursos disponibles del Programa de Protección al Patrimonio Familiar;
+2. Que, en mérito de lo anterior, dicto la siguiente
+Resolución:
