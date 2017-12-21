@@ -1,3 +1,0 @@
-1) Derógase el decreto supremo Nº 22, de 2014, del Ministerio Secretaría General de la Presidencia , mediante el que se designó a doña Patricia Silva Meléndez como Autoridad Coordinadora del programa establecido en la ley Nº 20.590.
-2) Desígnase como Autoridad Coordinadora del programa establecido en la ley Nº 20.590, a contar de la fecha del presente decreto, al Subsecretario General de la Presidencia, don Gabriel Ángel de la Fuente Acuña, Cédula Nacional de Identidad Nº 8.219.945-4, o a quien ejerza dicho cargo.
-3) La persona nombrada, por razones impostergables de buen servicio, asumirá sus funciones a contar de esta fecha sin esperar la total tramitación del presente decreto.
