@@ -1,6 +1,6 @@
 # Resolución 8991 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106045&idVersion=2017-12-14>
-- Date: 2017-12-14 (LeyChile (BCN), versión «Intermedio» vigente desde el 14 de diciembre de 2017 (2017-12-14))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106045&idVersion=2017-12-21>
+- Date: 2017-12-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de diciembre de 2017 (2017-12-21))
 - Text layer: html
 - Units: full text (no article headings found)
