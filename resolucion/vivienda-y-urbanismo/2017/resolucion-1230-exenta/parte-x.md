@@ -42,7 +42,12 @@ La Seremi dispondrá, mediante resolución, los plazos para efectuar la presenta
 10. Aquellas copropiedades que hayan sido beneficiadas anteriormente con proyectos financiados en virtud de las resoluciones exentas Nº 3.239 (V. y U.), de 2011, Nº 3.448 (V. y U), de 2012, Nº 739 (V. y U.), de 2013, Nº 955 (V. y U.), de 2014 y Nº 923 (V. y U.), de 2015 y Nº 3.663 (V. y U.), de 2016, no podrán postular al llamado regulado por la presente resolución exenta.
 11. El Serviu revisará las factibilidades técnicas, administrativas, legales y sociales de los proyectos postulantes que cuenten con certificación de la Seremi, y los calificará de acuerdo a los criterios establecidos en el decreto supremo Nº 255 (V. y U.), de 2006, y en este Llamado Extraordinario.
 12. La ejecución de los proyectos seleccionados, los gastos de asistencia técnica, las obras correspondientes, así como los incrementos de subsidio, en los casos que proceda, serán financiados por las regiones con los recursos disponibles para este llamado, conforme a lo establecido en el siguiente cuadro:
-.
+Región Monto Total (UF)
+Tarapacá 5.000
+Valparaíso 49.822
+Maule 2.508
+Metropolitana 44.990
+Total 102.320
 A partir del mes de julio de 2017, la Subsecretaría de Vivienda y Urbanismo podrá, mediante resoluciones, reasignar estos recursos entre las regiones de este llamado, a fin de garantizar la completa asignación de los recursos destinados a este llamado.
 13. De no haber recursos suficientes para seleccionar a la totalidad de los proyectos postulados, se deberá elaborar una lista de prelación, por una Comisión Evaluadora que convocará el Secretario Regional Ministerial, integrada por a lo menos 2 profesionales representantes de la Seremi y el Serviu respectivo, hasta enterar el total de los recursos disponibles.
 Dicha lista de prelación se elaborará en base a los factores descritos a continuación y a aquellos que defina la Seremi mediante resolución:
