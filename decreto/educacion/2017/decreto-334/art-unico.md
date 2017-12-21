@@ -1,0 +1,3 @@
+Artículo único.- Modifíquense los límites de la Zona Típica "Villa García", ubicada en la comuna de Cunco, provincia de Cautín, Región de la Araucanía, declarada por el decreto supremo N° 552, de 2015 , de este Ministerio, en el sentido de reemplazar el inciso segundo del artículo 2° del decreto anteriormente señalado, por el que continuación se indica:
+"El área del polígono tiene una superficie aproximada de 250.377 mts.² (25,03 hectáreas), según se delimita por el polígono 1-2-3-4-5-6-7-8-9-10-11-1 del plano adjunto N° 028-2017, de 14/09/2017, visado por el Consejo de Monumentos Nacionales, que forma parte del presente decreto y cuyos límites son los siguientes:
+.
