@@ -1,0 +1,1 @@
+Tercero: Ámbito de aplicación. El "Anexo Nº 2 (Versión 02) Métodos de Muestreo, Medición y Análisis para Emisiones Atmosféricas de Fuentes Fijas" es aplicable a toda persona jurídica que autorizada como Entidad Técnica de Fiscalización Ambiental de la Superintendencia y a aquellas ETFA autorizadas de manera provisoria que soliciten su traspaso al régimen normal.
