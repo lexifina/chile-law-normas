@@ -1,0 +1,8 @@
+APRUEBA NUEVO REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA OFICINA DE ESTUDIOS Y POLÍTICAS AGRARIAS
+Núm. 298.- Santiago, 13 de octubre de 2016.
+Visto:
+Lo dispuesto en el artículo 47 del DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 32 al 52 del DFL N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; la Ley N° 19.147, Orgánica de la Oficina de Estudios y Políticas Agrarias; el decreto N° 1.825, de 1998, del Ministerio del Interior, que aprueba Reglamento General de Calificaciones del Personal Afecto al Estatuto Administrativo; el decreto N° 83, de 2010, que aprobó el Reglamento Especial de Calificaciones para el personal de la Oficina de Estudios y Políticas Agrarias, modificado por el decreto N° 38, de 2013, y el decreto N° 37, de 2014, todos del Ministerio de Agricultura; la resolución N° 1.600, de 2008, de Contraloría General de la República, y el numeral 6 del artículo 32 de la Constitución Política de la República.
+Considerando:
+Que la Oficina de Estudios y Políticas Agrarias requiere contar con un nuevo Reglamento Especial de Calificaciones, destinado a actualizar la normativa aplicable al proceso de evaluación del desempeño de su personal.
+Decreto:
+Apruébase el siguiente nuevo Reglamento Especial de Calificaciones del Personal de la Oficina de Estudios y Políticas Agrarias.
