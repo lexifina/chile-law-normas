@@ -1,1 +1,0 @@
-Artículo tercero: Las modificaciones que se hagan en el Reglamento Especial para su personal de Odepa que se aprueben por el presente decreto entrarán en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
