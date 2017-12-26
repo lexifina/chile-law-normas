@@ -554,7 +554,7 @@ Mod. atención : Intermitente
 Inspección Comunal del Trabajo de Panguipulli
 Ciudad : Panguipulli
 Jurisdicción : Panguipulli
-Mod. atención : Intermitente
+Mod. atención : Permanente
 XV REGIÓN DE ARICA Y PARINACOTA
 Inspección Provincial del Trabajo de Arica
 Ciudad : Arica
