@@ -1,0 +1,6 @@
+1° Apruébase el protocolo de análisis y/o ensayos que a continuación se indica, para ser utilizado por los Organismos de Certificación y Laboratorios de Ensayos, en la certificación y ensayo del producto eléctrico en cuestión.
+.
+2° El texto íntegro del protocolo individualizado en la presente resolución, se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3° Los fabricantes e importadores del producto eléctrico señalado en la presente resolución, previo a su comercialización en el país, deberán contar con el respectivo Certificado de Aprobación de Seguridad, a partir de la fecha de aplicación, según lo indicado en el resuelvo 1º de la presente resolución.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar este protocolo, antes de su entrada en vigencia, podrán hacerlo cuando existan Organismos de Certificación autorizados para tal efecto.
+4° Respecto de las autorizaciones, los Organismos de Certificación y Laboratorios de Ensayos podrán solicitar una autorización provisoria, de acuerdo con lo dispuesto en la resolución exenta Nº 7.206, de fecha 20.02.2015, adjuntando la solicitud de acreditación ante el INN, y dependiendo de los resultados de la visita técnica por parte de esta Superintendencia, serán autorizados provisoriamente por un plazo de 24 meses.
