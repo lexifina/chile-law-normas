@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 360 (V. y U.), de 2016 , y sus modificaciones en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 360 (V. y U.), de 2016, y sus modificaciones en el siguiente sentido:
 1.1 Reemplázase en el Resuelvo 1, la locución "hasta el día 31 de mayo del presente año" por el siguiente, "hasta el 30 de noviembre del presente año o hasta que se agoten los recursos".
 1.2 Modifícase en el Resuelvo 3, lo siguiente:
 a) Reemplázase en el inciso segundo del punto resolutivo 3.1 la expresión "máximo" por la expresión "mínimo".
@@ -45,11 +45,17 @@ Será responsabilidad de las EP que participen de este llamado, la realización 
 15.9 Velar por la correcta aplicación del subsidio por parte del beneficiario, en caso contrario, informar al Serviu respecto a cualquier anomalía.
 15.10 Una vez terminada la intervención en la vivienda, y para acreditar la finalización de las obras, se exigirá a la EP el cumplimiento de lo siguiente:
 a) Visto bueno en el sistema informático del Minvu en un módulo especialmente habilitado para ello.
-b) Preparar un Informe Técnico, el cual deberá incorporar al final del proceso un anexo firmado por la EP que certifique que los materiales adquiridos por el beneficiario fueron utilizados en la obra y que �stas se desarrollaron de acuerdo al apoyo técnico que él proporcionó.
+b) Preparar un Informe Técnico, el cual deberá incorporar al final del proceso un anexo firmado por la EP que certifique que los materiales adquiridos por el beneficiario fueron utilizados en la obra y que éstas se desarrollaron de acuerdo al apoyo técnico que él proporcionó.
 c) Acompañar un documento suscrito por el beneficiario que indique su conformidad con el trabajo realizado, según documento tipo proporcionado por el Serviu para estos efectos.
 En caso de no contar con el documento a que se refiere el literal c) precedente o de que hubiese discrepancias respecto a lo señalado por el beneficiario, el Serviu tendrá la facultad de emitir su conformidad con el término del proceso, siempre que a juicio de dicho Servicio se cumplan con las condiciones establecidas para este subsidio.
 2. Apruébase la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondiente a la selección del mes de marzo del llamado extraordinario del Programa de Protección del Patrimonio Familiar Título II, dispuesto en el Resuelvo Nº 1 de la resolución exenta Nº 360 (V y U.), de 2016 y sus modificaciones, la que se adjunta y se entenderá formar parte integrante de esta resolución. Fíjase además el número de postulantes seleccionados, de acuerdo a la distribución de recursos efectuada en el Resuelvo número 3 de la presente resolución, para la Región de Coquimbo, según se indica en la siguiente tabla:
-.
+Nº Beneficiarios seleccionados
+Enero 27
+Febrero 59
+Marzo 36
+TOTAL 122
 3. Apruébase el monto de los recursos asignados en la selección del mes de marzo del llamado dispuesto por la resolución exenta Nº 360 (V. y U.), de 2016, conforme al cuadro siguiente:
-.
+U.F del U.F selección U.F selección U.F selección Saldo en
+llamado Enero Febrero Marzo U.F
+1.000.000 5.263 9.581 6.261 978.895
 4. Publíquese en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al Resuelvo Nº 4 de esta resolución.
