@@ -10,6 +10,13 @@
 3.2 Reemplázase la tabla inserta en el punto resolutivo 3, por la siguiente:
 .
 4.- Apruébase la nómina de postulantes seleccionados correspondiente a la segunda quincena de septiembre, para el otorgamiento de subsidios habitacionales correspondiente al llamado extraordinario del Programa de Protección del Patrimonio Familiar, Título II, Mejoramiento de la Vivienda, para financiar la adquisición de materiales y la contratación de servicios de construcción y reparación, dispuesto en el resuelvo Nº 3.1 de la resolución exenta Nº 360 (V. y U.), de 2016 y sus modificaciones, la que se adjunta y se entenderá formar parte integrante de esta resolución. Fíjase además el número de postulantes seleccionados, correspondientes a la segunda quincena de septiembre para la Región de Coquimbo, según se indica en la siguiente tabla:
-.
+N° Beneficiarios Seleccionados
+Mes N°
+Julio 65
+Agosto 15
+Complementaria Agosto 896
+1° quincena septiembre 54
+2° quincena septiembre 32
+TOTAL 1.162
 5.- Fíjase el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el resuelvo 1, según la siguiente tabla:
 .
