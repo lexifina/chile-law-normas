@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar desde la fecha del presente decreto, a don Enrique Ignacio Marshall Rivera, RUT Nº 5.818.543-4, actual miembro del Consejo Directivo y Vicepresidente del Banco del Estado de Chile, en el cargo de Presidente de dicha entidad bancaria.
+2.- Nómbrase, a contar desde la fecha del presente decreto, a don Juan Harold Foxley Rioseco, RUT Nº 6.267.131-9, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile, y Vicepresidente de esa entidad bancaria.
+3.- Por razones impostergables de buen servicio, el señor Marshall y el señor Foxley asumirán sus funciones en la fecha a contar de la cual se les nombra, sin esperar la total tramitación de este decreto.
