@@ -8,8 +8,8 @@ Enero 27
 Febrero 59
 Marzo 39
 Abril 82
-Mayo 131
-TOTAL 338
+Mayo 130
+TOTAL 337
 3. Apruébase el monto de los recursos asignados en la selección del mes de mayo y modifícase el monto asignado en el mes de febrero, del llamado dispuesto por la resolución exenta N° 360 (V. y U.) de 2016, conforme al cuadro siguiente:
 .
 4. Publíquese en un periódico de circulación regional un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al Resuelvo N° 2 de esta resolución.
