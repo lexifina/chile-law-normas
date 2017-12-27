@@ -6,7 +6,7 @@
 1.3 Reemplázase en el resuelvo 12, el vocablo "recibida" por el vocablo "activada".
 2. Apruébase como selección extraordinaria, la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondiente al llamado extraordinario del Programa de Protección del Patrimonio Familiar, Título II, Mejoramiento de la Vivienda, para financiar la adquisición de materiales y la contratación de servicios de construcción y reparación, dispuesto en el Resuelvo Nº 1 de la resolución exenta Nº 360 (V y U.), de 2016, y sus modificaciones, la que se adjunta y se entenderá formar parte integrante de esta resolución. Fíjase, además, el número de postulantes seleccionados, de acuerdo a la distribución de recursos efectuada en el Resuelvo número 4 de la presente resolución, para la Región de Coquimbo, según se indica en la siguiente tabla:
 REGIÓN Nº FAMILIAS
-Coquimbo 896
+Coquimbo 864
 3. Fíjese el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el Resuelvo 2, según la siguiente tabla:
 REGIÓN SUBSIDIOS TÍTULO II
 UF
