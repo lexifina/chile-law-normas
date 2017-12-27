@@ -1,6 +1,6 @@
 # Resolución 4019 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 360 EXENTA (V. Y U.), DE 2016, Y SUS MODIFICACIONES, EN EL SENTIDO QUE INDICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL MES DE MAYO, CORRESPONDIENTE A LA POSTULACIÓN EXTRAORDINARIA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL DESARROLLO DE PROYECTOS EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LA REGIÓN DE COQUIMBO, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092211&idVersion=2017-11-08>
-- Date: 2017-11-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de noviembre de 2017 (2017-11-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092211&idVersion=2017-12-27>
+- Date: 2017-12-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de diciembre de 2017 (2017-12-27))
 - Text layer: html
 - Units: full text (no article headings found)
