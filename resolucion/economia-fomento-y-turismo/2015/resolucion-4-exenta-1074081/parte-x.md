@@ -36,11 +36,13 @@ Comuna Tocopilla:
 . El Fierro
 . Punta Arenas
 . Punta Atala
+. Caleta Indígena
 Comuna Mejillones:
 . Muelle Mejillones
 . Caleta Hornitos
 . Bahía Corpesca
 . Caleta Michilla
+. Caleta Gualaguala
 Comuna Antofagasta:
 . Muelle Antofagasta
 . Caleta Coloso
@@ -51,10 +53,15 @@ Comuna Antofagasta:
 . Caleta Abtao (Juan López)
 . Caleta Blanco Encalada
 . El Cobre
+. Caleta Bolfin
+. Caleta Botija
 Comuna Taltal:
 . Muelle Taltal
 . Caleta Cifuncho
 . Caleta Paposo
+. La Colorada
+. Punta Plata
+. Huanillo
 REGIÓN DE ATACAMA
 Comuna Caldera:
 . Bahía Salada
@@ -275,7 +282,7 @@ Comuna Tirúa:
 . Tirúa
 Comuna Tomé:
 . Cocholgue Caleta Grande
-. Coliumo
+. Muelle Artesanal de Coliumo
 . Dichato
 . Los Bagres
 . Montecristo
@@ -520,42 +527,39 @@ Comuna San Juan de la Costa:
 REGIÓN DE AYSÉN
 Comuna Aysén:
 . Caleta Andrade
-. Puerto Aguirre
-. Puerto Aysén
 . Puerto Chacabuco
-. Playa Blanca
-. Isla Costa
-. Muelle Oxxean
+. Muelle Aguas Quietas Puerto Aysén
+. Muelle Emporcha Puerto Chacabuco
+. Muelle Oxxean Puerto Chacabuco
 Comuna Cisnes:
 . Caleta Puerto Gala
-. Estero Gato
 . Puerto Raúl Marín Balmaceda
 . Puerto Cisnes
 . Puerto Gaviota
 . Puerto Puyuhuapi
 Comuna Guaitecas:
 . Puerto Melinka
-. Repollal
+. Repollal Bajo
+. Repollal Alto
 Comuna Tortel:
-. Tortel
+. Muelle Tortel
+. Muelle Aeropuerto
+. Puerto Yungay
 REGIÓN DE MAGALLANES Y LA ANTÁRTIDA CHILENA
 Comuna Cabo de Hornos:
 . Puerto Williams
-. Navarino
+. Terminal Pesquero Puerto Williams
 Comuna Porvenir
 . Bahía Chilota
-. Porvenir
-. Terminal Pesquero Corpesgo
 . Santa María
 . Fortuna
 . Dalmacia
+. Terminal Pesquero Porvenir
 Comuna Puerto Natales:
-. Puerto Natales (Terminal Pesquero)
-. Puerto Natales
 . Puerto Edén
 . Muelle EPA
+. Terminal Pesquero de Puerto Natales
 Comuna Punta Arenas:
-. Punta Arenas
 . Bahía Mansa (Punta Arenas)
 . Los Pinos
 . Muelle Artesanal Barranco Amarillo
@@ -563,13 +567,11 @@ Comuna Punta Arenas:
 . Muelle Arturo Prat
 . Muelle Mardones
 . Punta Carrera
-. Río Canelo
 . Agua fresca
+. Muelle de Puerto Edén
 Comuna Río Verde:
 . Río Canelo
 . Muelle cruce canal Fitz Roy
-Comuna de Puerto Edén:
-. Muelle de Puerto Edén
 2. Asimismo a las embarcaciones de transporte autorizadas por la Ley General de Pesca y Acuicultura, se les reconocerá como puntos de desembarques de las capturas que se les entreguen, las que deberán cumplir con todas las medidas de administración establecidas para el efecto.
 3. En conformidad a lo indicado en el artículo 63 quáter de la Ley General de Pesca y Acuicultura, sólo se podrán desembarcar recursos hidrobiológicos en los puntos o puertos de desembarque identificados en el numeral precedente y cumpliendo todas las medidas de administración establecidas para el efecto.
 4. Las infracciones a lo dispuesto en la presente resolución serán sancionadas en conformidad a lo establecido en la ley 18.892, Ley General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo.
