@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.- José Miguel Burgos González, Director Nacional, Servicio Nacional de Pesca y Acuicultura.
