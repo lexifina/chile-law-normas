@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Para efectos de la realización del proceso de calificación de instalaciones de transmisión correspondiente al período 2020 - 2023, la información a que se refiere el inciso final del artículo 100º de la Ley considerará el listado de instalaciones que hubiesen sido informadas al Coordinador hasta el día 1 de octubre de 2017.
