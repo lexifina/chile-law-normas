@@ -1,0 +1,1 @@
+Artículo tercero: Una vez tramitada, publíquese la presente resolución, por la Sección Secretaría Documental, en el Diario Oficial. Sin perjuicio de su publicación, por razones de buen servicio, esta resolución entrará en vigencia a contar de la fecha de su dictación.
