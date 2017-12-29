@@ -1,1 +1,0 @@
-Artículo segundo: Adóptense por el Departamento de Patrimonio Cultural, a través de su Sección de Patrimonio Cultural Inmaterial, las medidas pertinentes para la correcta implementación y funcionamiento del Comité Asesor en Patrimonio Cultural Inmaterial.
