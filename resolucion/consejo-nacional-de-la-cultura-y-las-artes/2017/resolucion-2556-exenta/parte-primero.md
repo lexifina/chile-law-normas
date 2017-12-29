@@ -1,0 +1,2 @@
+Artículo primero: Agrégase en la letra G) del artículo primero de la resolución N° 268, de 2013, del Consejo Nacional de la Cultura y las Artes , a continuación de los dos párrafos existentes -los que pasarán a ser el numeral 1)- el siguiente numeral 2):
+2) Suscribir y modificar acuerdos de cooperación sin transferencia de recursos, con personas naturales y/o jurídicas públicas o privadas para la realización de actividades sin fines de lucro en el espacio que ocupa el Centro de Extensión.
