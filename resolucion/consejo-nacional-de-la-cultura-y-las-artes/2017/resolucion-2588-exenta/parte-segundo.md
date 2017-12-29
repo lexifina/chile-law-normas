@@ -1,0 +1,1 @@
+Segundo: Todas las referencias al Consejo Nacional de la Cultura y las Artes o al Departamento de Patrimonio Cultural contenidas en esta resolución, se entenderán hechas respecto de éstos o de su continuador legal.
