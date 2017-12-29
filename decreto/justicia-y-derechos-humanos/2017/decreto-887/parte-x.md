@@ -1,0 +1,1 @@
+1. Acéptase, a contar del día 20 de octubre de 2017, la renuncia voluntaria presentada por don Juan de Dios Gerardo Alfredo Reyes Magallanes, RUN N° 6.973.922-9, al cargo de Director Nacional del Servicio Médico Legal, grado 2° de la Escala Única de Sueldos de ese Servicio.
