@@ -1,0 +1,1 @@
+1°. Acéptase, a contar del día 16 de agosto de 2017, la renuncia voluntaria presentada por D. Patricio Eduardo Rosas Barrientos, RUN 7.460.994-5, al cargo de Director del Servicio de Salud Valdivia, grado 2° EUS de la Planta Directiva de dicho Servicio, de primer nivel jerárquico.
