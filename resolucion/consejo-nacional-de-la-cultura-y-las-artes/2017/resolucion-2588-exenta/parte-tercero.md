@@ -1,0 +1,1 @@
+Tercero: Adóptense por el Departamento de Patrimonio Cultural todas las medidas pertinentes para el correcto y oportuno cumplimiento de lo dispuesto en los artículos 1° a 11 del resuelvo primero de este acto administrativo.
