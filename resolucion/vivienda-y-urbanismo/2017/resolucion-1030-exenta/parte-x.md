@@ -1,0 +1,4 @@
+1. Reemplácese en la resolución exenta Nº 801, de fecha 29.09.2017, individualizada en el visto b) precedente, en su resuelvo Nº 1, el cuadro de asignación de recursos por el siguiente:
+.
+2. Déjese sin efecto la resolución exenta Nº 918, de fecha 06.11.2017, que modifica la resolución exenta Nº 801, de fecha 29.09.2017, que selecciona condominios de viviendas económicas y aprueba nómina de beneficiarios correspondientes al llamado extraordinario 2017, dirigido a la atención de condominios de viviendas económicas, dispuesto por la resolución exenta Nº 1.230 (V. y U.), de 2017, y sus modificaciones y aclara resolución exenta Nº 649 de esta Seremi.
+3. Déjese establecido que en todo lo no modificado por este acto administrativo, se mantiene vigente la resolución exenta Nº 801, de fecha 29.09.2017, en todas sus partes.
