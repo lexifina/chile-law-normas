@@ -1,0 +1,3 @@
+Artículo tercero. Actividades de fiscalización ambiental. Durante el año 2018, la Superintendencia del Medio Ambiente ejecutará el siguiente número de actividades de fiscalización ambiental a nivel nacional, sobre la base de la siguiente asignación presupuestaria.
+.
+El resultado de las actividades de fiscalización programadas para cada red de monitoreo constará de un informe técnico de cumplimiento de normas de calidad ambiental, elaborado por la Superintendencia del Medio, que será remitido al Ministerio del Medio y publicado en el Sistema Nacional de Información de Fiscalización Ambiental (SNIFA).
