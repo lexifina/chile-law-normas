@@ -1,0 +1,1 @@
+Declárese desierto llamado del Programa de Integración Social y Territorial regulado por el DS N° 19 (V. y U.) realizado a través de la resolución exenta N° 817, de fecha 5 de octubre de 2017, de esta Seremi.
