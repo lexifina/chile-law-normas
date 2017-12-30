@@ -1,0 +1,3 @@
+Artículo tercero. Actividades de Fiscalización Ambiental comprendidas en el programa y subprogramas de Planes de Prevención y/o Descontaminación Ambiental. Durante el año 2018, la Superintendencia, en conjunto con los organismos sectoriales que han considerado actividades de fiscalización ambiental para el año 2018 en el marco de un subprograma de fiscalización ambiental, ejecutará el siguiente número de actividades, según sea el caso, en las regiones del país en las cuales se encuentra vigente un Plan de Prevención y/o Descontaminación, respecto de aquellas medidas regulatorias sujetas a fiscalización y sanción de la Superintendencia.
+.
+.
