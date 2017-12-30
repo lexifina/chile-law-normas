@@ -1,0 +1,1 @@
+Certifícase la extinción, por renuncia presentada por su titular, la concesión de Servicio Público de Transmisión de Datos, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Interwins S.A., RUT Nº 85.275.900-3, con domicilio en Av. Francisco Bilbao Nº 2168, comuna de Providencia, Región Metropolitana.
