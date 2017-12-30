@@ -1,0 +1,2 @@
+Artículo decimoctavo. Subprograma de fiscalización ambiental de resoluciones de calificación ambiental de la Subsecretaría de Salud Pública. Durante el año 2018, la Subsecretaría de Salud Pública, por medio de las Secretarías Regionales Ministeriales respectivas, realizará actividades de fiscalización ambiental respecto del siguiente número de unidades fiscalizables, sobre la base de la asignación presupuestaria indicada.
+.
