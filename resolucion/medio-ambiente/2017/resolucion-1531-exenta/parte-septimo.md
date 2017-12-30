@@ -1,0 +1,2 @@
+Artículo séptimo. Subprograma de fiscalización ambiental de Planes de Prevención y/o Descontaminación del Servicio Agrícola y Ganadero. Durante el año 2018, el Servicio Agrícola y Ganadero ejecutará las siguientes actividades de fiscalización, sobre la base de la asignación presupuestaria indicada, respecto de aquellas medidas regulatorias sujetas a fiscalización y sanción de la Superintendencia.
+.
