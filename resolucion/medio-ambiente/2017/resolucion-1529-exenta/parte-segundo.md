@@ -1,0 +1,6 @@
+Artículo segundo. Definiciones. Para efectos de la presente resolución, se entenderá por:
+a) Programa de Fiscalización Ambiental: Instrumento de gestión administrativa donde, en función del presupuesto asignado a la Superintendencia del Medio Ambiente, se definen el número de actividades de fiscalización ambiental que se ejecutarán en un año calendario junto al indicador de desempeño respectivo;
+b) Unidad fiscalizable: Unidad física en la que se desarrollan obras, acciones o procesos, relacionados entre sí y que se encuentran regulados por uno o más instrumentos de carácter ambiental de competencia de la Superintendencia;
+c) Actividad de Fiscalización Ambiental: Acción o acciones realizadas, por uno o varios fiscalizadores, con la finalidad de constatar el estado y circunstancias de una unidad fiscalizable, tales como inspección ambiental, examen de información y/o medición, muestreo y análisis;
+d) Entidad Técnica de Fiscalización Ambiental (ETFA): Persona jurídica autorizada para realizar actividades de fiscalización ambiental, según el alcance de la autorización que le ha otorgado la Superintendencia, de acuerdo a las normas del reglamento DS 38/2013 MMA (Reglamento ETFA);
+e) Superintendencia: Superintendencia del Medio Ambiente.
