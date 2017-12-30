@@ -1,0 +1,2 @@
+Artículo sexto. Sectores económicos potencialmente fiscalizados mediante el programa y los subprogramas de fiscalización ambiental de resoluciones de calificación ambiental del año 2018. Como resultado del proceso de priorización de unidades fiscalizables que potencialmente serán fiscalizados durante el año 2018, el porcentaje de distribución de estos, por sector económico, se encuentra representado de acuerdo a lo señalado en la siguiente tabla.
+.

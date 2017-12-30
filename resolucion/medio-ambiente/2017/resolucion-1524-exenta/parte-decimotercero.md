@@ -1,0 +1,2 @@
+Artículo decimotercero. Subprograma de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Dirección General del Territorio Marítimo y Marina Mercante. Durante el año 2018, la Dirección General del Territorio Marítimo y Marina Mercante realizará actividades de fiscalización ambiental respecto del siguiente número de unidades fiscalizables, sobre la base de la asignación presupuestaria indicada.
+.
