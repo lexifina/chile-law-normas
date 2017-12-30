@@ -1,0 +1,3 @@
+1.- Prohíbese el día lunes 1 de enero de 2018, desde las 16:00 horas y hasta las 20:00 horas, la circulación de vehículos de carga de dos o más ejes, por la calzada con sentido oriente-poniente de la Ruta 68, entre el Enlace María Pinto (km. 33,54) y el Túnel Zapata (kilómetro 55,00).
+2.- Carabineros de Chile podrá disponer la ampliación o disminución del horario y tramos de la vía objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+3.- Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
