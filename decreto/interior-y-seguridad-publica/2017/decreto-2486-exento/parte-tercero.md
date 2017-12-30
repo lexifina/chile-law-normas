@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto la autorización de circulación en días sábado en la tarde, domingo y festivos, otorgada por decreto exento 5.370, de fecha 22 de septiembre de 2014 , para los vehículos tomados en arriendo y asignados al uso de las Fiscalías Locales de la Región Metropolitana Oriente, individualizados en los numerales 32 al 44.
