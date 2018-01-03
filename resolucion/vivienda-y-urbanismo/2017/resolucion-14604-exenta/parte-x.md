@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer un cargo de Jefe de Departamento, grado 5 EUR, Programación Física y Control, dependiente del Servicio de Vivienda y Urbanización, Región de Aysén del General Carlos Ibáñez del Campo, con desempeño en la ciudad de Coyhaique, cuya convocatoria se publicó en el Diario Oficial de fecha 2 de mayo de 2017.
