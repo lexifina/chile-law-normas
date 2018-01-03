@@ -1,0 +1,11 @@
+Otórgase una concesión de Servicio Público de Transmisión de Datos, a la empresa Fullsignal SpA, RUT N° 76.108.633-2, con domicilio en Abdón Fuentealba s/n, comuna de Chanco, VII Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para instalar, operar y explotar diez (10) radioenlaces punto a punto, cuyas características se indican a continuación:
+2. Instalar, operar y explotar quince (15) estaciones base punto-multipunto, cuyas características se indican a continuación:
+Los medios que soportan el servicio podrán ser propios o de terceros debidamente autorizados.
+La zona de servicio será de 15 Km en torno a cada estación base.
+3. Los plazos serán los que se indican a continuación:
+4. Las concesionarias que utilicen las bandas de 2.400 - 2.450 MHz, 5.470 - 5.725 MHz y 5.725 - 5.850 MHz, las compartirán sin reclamar protección contra interferencia que produzcan otros usuarios de estas bandas, debidamente autorizados, y las aplicaciones industriales, científicas y médicas.
+5. Las transmisiones de equipos de radiocomunicaciones autorizados en conformidad con la resolución exenta N° 517, de 2001, de la Subsecretaría de Telecomunicaciones, no deben causar interferencias a los equipos de cobro electrónico automático de peaje que operan en la banda de 5.795 - 5.815 MHz, que tienen prioridad independiente de su fecha de instalación. Quien provoque interferencias al sistema de cobro automático de peaje, deberá suspender inmediatamente sus transmisiones hasta susbsanar dicha situación, informando a la Subsecretaría de Telecomunicaciones.
+6. En caso de eventuales interferencias entre equipos de radiocomunicación autorizados, las respectivas concesionarias deberán coordinarse, directamente entre ellas, para efectos de eliminarlas, informando del resultado a la Subsecretaría de Telecomunicaciones.
+7. El período de vigencia de la presente concesión será de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+8. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
