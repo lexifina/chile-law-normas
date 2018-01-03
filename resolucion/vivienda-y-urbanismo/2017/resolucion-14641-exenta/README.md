@@ -1,0 +1,6 @@
+# Resolución 14641 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 4.525 EX. (V. Y U.), DE FECHA 10 DE ABRIL DE 2017, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL TERCER PROCESO DE POSTULACIÓN DEL LLAMADO EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DE LOS TÍTULOS I Y II, MEJORAMIENTO DEL ENTORNO Y MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, PARA ATENDER FAMILIAS QUE RESIDAN EN CITÉS Y VIVIENDAS ANTIGUAS DE LAS COMUNAS DE LAS REGIONES DE COQUIMBO, VALPARAÍSO Y REGIÓN METROPOLITANA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113189&idVersion=2018-01-03>
+- Date: 2018-01-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de enero de 2018 (2018-01-03); publicada en el Diario Oficial el 3 de enero de 2018, promulgada el 27 de diciembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
