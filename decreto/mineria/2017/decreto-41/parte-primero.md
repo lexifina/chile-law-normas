@@ -1,0 +1,1 @@
+Artículo primero : Renuévase por un nuevo periodo de dos años, a contar del día 24 de julio de 2017, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. la Presidenta de la República, a don Juan Pablo Vargas Norambuena, Ingeniero Civil en Minas, cédula de identidad número 12.664.474-4.
