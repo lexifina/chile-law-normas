@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR, Jurídico, dependiente del Servicio de Vivienda y Urbanización Región de la Araucanía, con desempeño en la ciudad de Temuco, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2017.
