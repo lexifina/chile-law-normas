@@ -1,6 +1,7 @@
 1. Llámase a postulación en condiciones especiales a familias residentes en viviendas colectivas de la tipología de cités y viviendas antiguas, emplazadas en las regiones de Coquimbo, Valparaíso y Metropolitana, para el otorgamiento de subsidios del Programa de Protección del Patrimonio Familiar correspondientes al Título I, letra a.1) y a.3) Proyectos de Mejoramiento del Espacio Público y en el terreno de la Copropiedad respectivamente; y Título II Mejoramiento de la Vivienda, letras b.1) y b.2) destinados a Proyectos de Seguridad de la Vivienda y Habitabilidad de la Vivienda, respectivamente, del artículo 5° del DS N° 255 (V. y U.), de 2006, pudiendo los proyectos de este último Título contemplar partidas de mantención, siempre y cuando se hayan financiado primero las señaladas anteriormente de ese Título.
 Este llamado contempla 3 selecciones, en las cuales podrán postular los proyectos que estén aprobados hasta el último día hábil de los meses de mayo, agosto y noviembre.
 2. Los recursos totales comprometidos por cada región para este Llamado Especial se detallan en el cuadro siguiente, e incluyen el monto del subsidio más la asistencia técnica respectiva.
+.
 3. El proceso del llamado comprenderá las siguientes etapas:
 a. Gestión de la demanda con municipios, organizaciones comunitarias y vecinos. Esta tarea estará a cargo de la Seremi respectiva.
 b. Invitación a los PSAT a trabajar con las familias que en la etapa anterior hayan expresado su interés en participar en este llamado.
