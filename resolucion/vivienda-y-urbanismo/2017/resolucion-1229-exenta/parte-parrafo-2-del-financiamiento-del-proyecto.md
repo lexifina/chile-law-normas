@@ -8,12 +8,11 @@ Esta misma condición aplicará cuando el postulante o su cónyuge, cuenten con 
 4.2 De los montos de subsidio
 4.2.1 Los montos de subsidio para el presente llamado, por cada región, serán los indicados en la tabla inserta a continuación:
 .
-*Las familias que hayan sido beneficiadas con un subsidio de acondicionamiento térmico el año 2008 o 2009, sólo podrán postular a:
-- El subsidio base para alcanzar el estándar que se define en el respectivo PDA, lo cual se aplicará completando la solución constructiva existente.
-- Al Incremento por Regularización que se indica en la tabla precedente.
-* En casos de Viviendas con Pisos Ventilados, estos montos se podrán aumentar en 40 UF.
-** Al monto de subsidio de regularización se le podrán adicionar hasta 50 UF en casos de viviendas que no tengan ningún recinto con recepción final.
-*** Este monto puede duplicarse cuando el elemento de la cubierta contenga asbesto, para realizar el recambio completo de este.
+* En casos de Viviendas con Pisos Ventilados se podrá aumentar en 40 UF estos montos.
+** Al monto de subsidio de regularización se le podrán adicionar hasta 50 UF en casos de viviendas que
+no tengan ningún recinto con recepción final.
+*** Este monto puede duplicarse cuando el elemento de la cubierta contenga asbesto, para realizar el
+recambio completo de este.
 4.2.2 Para efectos de una correcta interpretación de la tabla precedente, deberán tenerse en consideración las definiciones que a continuación se indican:
 . Subsidio Base:
 Corresponde al monto de subsidio mínimo que se otorgará por cada beneficiario según la región a la que pertenezca.
