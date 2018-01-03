@@ -362,3 +362,29 @@ de La Pintana,respecto
 de situaciones de
 emergencia que ocurran
 en dicha comuna.
+1442 Fono Emergencia Metrogas La recepción de llamadas
+atendidas por
+personal del Centro de
+Control y Atención de
+Emergencias de Metrogas
+S.A., respecto de
+situaciones de
+emergencia de gas que
+ocurran a nivel
+nacional.
+1443 Fono Emergencia Machalí La recepción de llamadas
+atendidas por
+personal de la Municipalidad
+de Machalí
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
+1444 Fono Emergencia Macul La recepción de llamadas
+atendidas por personal del
+Área de Emergencias y
+Seguridad Pública de la
+Municipalidad
+de Macul, respecto de
+situaciones de
+emergencia que ocurran
+en dicha comuna.
