@@ -1,4 +1,0 @@
-DETERMINA ORDEN DE SUBROGACIÓN QUE INDICA, PARA LA OFICINA NACIONAL DE EMERGENCIA
-Santiago, 26 de enero de 2012.- Hoy se decretó lo que sigue:
-Núm. 362 exento.- Vistos: Lo dispuesto en los artículos 14 y 16 inciso segundo, 81 y 82 del DFL Nº 29, de Hacienda, de 2004, que Fija el Texto Refundido Coordinado y Sistematizado de la ley Nº 18.834, que aprueba el Estatuto Administrativo; el artículo 32 de Nº 10, de la Constitución Política de la República de Chile; el decreto ley Nº 369 que crea la Oficina Nacional de Emergencia, y su Reglamento aprobado mediante el decreto supremo Nº 509, de 1983, del Ministerio del Interior; el número 22, del acápite I "Delegación de Carácter General", del artículo 1º, del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y la resolución Nº 1.600, de la Contraloría General de la República, de 2008, dicto el siguiente:
-Decreto:
