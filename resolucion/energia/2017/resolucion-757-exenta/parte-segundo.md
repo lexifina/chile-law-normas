@@ -1,0 +1,1 @@
+Artículo segundo: Todas las comunicaciones o notificaciones que sean necesarias para dar curso al Procedimiento Normativo de que trata la presente resolución, podrán llevarse a cabo mediante publicaciones en el sitio web institucional, comunicaciones por correo electrónico, o medios presenciales, de conformidad a lo dispuesto en el Reglamento.
