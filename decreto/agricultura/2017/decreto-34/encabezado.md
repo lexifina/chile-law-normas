@@ -1,0 +1,5 @@
+NOMBRA A DON ÓSCAR VEGA GUTIÉRREZ EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE AGRICULTURA DE LA REGIÓN DEL MAULE
+Núm. 34.- Santiago, 5 de octubre de 2017.
+Visto:
+Los artículos 32º y 35º de la Constitución Política de la República; el DFL Nº 294, de 1960, del Ministerio de Hacienda, que Establece funciones estructura del Ministerio de Agricultura; el DFL 29, de 2004, del Ministerio de Hacienda, Fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley Nº 20.981, de Presupuesto del Sector Público correspondiente al año 2017; el oficio Nº 964, de 12 de septiembre de 2017, del Intendente Región del Maule, que Informa terna para designación de la Secretaría Regional Ministerial de Agricultura y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
