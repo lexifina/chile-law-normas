@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la Unión Europea sobre el Comercio de Productos Orgánicos/Ecológicos, suscrito en Bruselas el 27 de abril de 2017; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
