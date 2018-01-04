@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de Chile y el Gobierno de los Estados Unidos de América en Materia de Incremento de la Cooperación en la Prevención y Combate del Delito Grave, suscrito en Washington D.C., el 30 de mayo de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
