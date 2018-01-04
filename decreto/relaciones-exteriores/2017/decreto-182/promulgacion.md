@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República de Chile.- Edgardo Riveros Marín, Ministro de Relaciones Exteriores Subrogante.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Jaime Campos Quiroga, Ministro de Justicia y Derechos Humanos
+Lo que transcribo a Us. para su conocimiento.- Hernán Núñez Montenegro, Ministro Consejero, Director General Administrativo (S).
