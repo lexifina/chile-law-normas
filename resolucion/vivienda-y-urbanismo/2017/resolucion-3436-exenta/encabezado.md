@@ -1,0 +1,19 @@
+DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE OCTUBRE DEL LLAMADO EXTRAORDINARIO 2017, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN AL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES
+Núm. 3.436 exenta.- Santiago, 20 de diciembre de 2017.
+Vistos:
+1. El decreto supremo Nº 255 (V. y U.), de 2006 , que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución Nº 533 (V. y U.), de 1997, que Fija Procedimiento para Prestación de Servicios de Asistencia Técnica a Programas de Viviendas que indica y deroga la resolución Nº 241 (V. y U.), de 1996.
+3. La circular Nº 6, de la Subsecretaría de Vivienda y Urbanismo, de 13 de febrero de 2017, que fija programa habitacional correspondiente al año 2017 y sus modificaciones.
+4. La resolución Nº 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza llamados a postulación para subsidios habitacionales en sistema y programas habitacionales que indica para el año 2017, entre ellos, el Programa de Protección del Patrimonio Familiar.
+5. La resolución exenta Nº 1.538 (V. y U.), de 2017, que dispone Llamado Extraordinario 2017 a postulación para el desarrollo de proyectos del Programa Protección del Patrimonio Familiar en su modalidad regulada por el Capítulo II, de la atención a Condominios de Viviendas Sociales y sus modificaciones.
+6. La resolución exenta Nº 973, de 15 de marzo de 2017, Seremi (V. y U.) que establece las variables regionales de apreciación de la Comisión Evaluadora Llamado Extraordinario 2017 del Programa Protección del Patrimonio Familiar, capítulo II de la atención a Condominios de Viviendas Sociales del DS Nº 255 (V. y U.), de 2006, y sus modificaciones.
+7. La resolución exenta Nº 974, de 15 de marzo de 2017, Seremi Metropolitana (V. y U.) aprueba el documento "Focalización Intervención Regional CCSS, Llamado de CCSS 2017" y establece los Conjuntos Habitacionales de Interés Regional, Llamado Extraordinario 2017.
+8. El Ord. Nº 13.833, de fecha 26 de octubre de 2017, de Subdirector de Vivienda y Equipamiento Serviu Metropolitano y correo electrónico de fecha 5 de diciembre de 2017 de Carolina Contreras, Encargada de Depto. de Estudios de proyectos PPPF de Condominios Sociales, que rectifica y complementa información de montos aprobados de proyectos calificados del mes de octubre del Llamado Extraordinario de Condominios Sociales 2017.
+9. Las facultades que me confiere el DS Nº 397 (V. y U.), de 1976.
+10. El decreto Nº 42 (V. y U.), de fecha 28 de marzo 2014, que nombra al suscrito como Secretario Ministerial Metropolitano de Vivienda y Urbanismo, y
+11. Lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- El memorándum Nº 997 de fecha 29 de noviembre de 2017, de Encargado de Equipo Supervigilancia Seremi Metropolitana de V. y U. que informa capacidad de atención de beneficiarios de Entidades Patrocinantes con proyectos calificados por Serviu Metropolitano.
+2.- El orden de prelación de copropiedades con proyectos aprobados, correspondiente al proceso de postulación del mes de octubre del Llamado Extraordinario de Condominios Sociales 2017, definida por la Comisión Evaluadora que indica el Resuelvo Nº 17 de la Res. Ex. Nº 1.538, de 23.02.2017, y aprobada mediante acto administrativo.
+3.- Que, habiéndose cerrado el proceso de postulación al mes de octubre de 2017, del Llamado Extraordinario de proyectos del Programa de Protección del Patrimonio Familiar, en su modalidad regulada por el Capítulo II, de la atención de Condominios de Viviendas Sociales, se procedió a seleccionar a los beneficiarios de acuerdo a lo señalado en la resolución exenta Nº 1.538 (V. y U.), de 23.02.2017, y al DS 255/2006, dicto la siguiente:
+Resolución:
