@@ -1,0 +1,1 @@
+Apruébese el procedimiento común de certificación de compatibilidad de los receptores de la solución complementaria de tipo satelital del servicio de radiodifusión televisiva digital terrestre, presentado por ingreso Subtel N° 158.300, de 28.11.2017, anexo a la presente resolución.
