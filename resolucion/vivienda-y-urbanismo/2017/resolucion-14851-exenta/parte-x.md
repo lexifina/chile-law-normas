@@ -1,0 +1,1 @@
+1. Invalídase el llamado a concurso interno para proveer el cargo de Jefe de Departamento, grado 5 EUR, con desempeño en el Departamento Programación Física y Control, dependiente del Servicio de Vivienda y Urbanización Región de Los Lagos, publicado, entre otros, en el Diario Oficial de fecha 2 de agosto de 2017.
