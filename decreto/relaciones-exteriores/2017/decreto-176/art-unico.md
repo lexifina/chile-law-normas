@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tercer Protocolo Adicional al Acuerdo de Complementación Económica N° 42, entre la República de Chile y la República de Cuba, suscrito en la ciudad de Montevideo, el 8 de mayo de 2017; cúmplase y publíquese copia autorizada del Acuerdo. Los Anexos del Acuerdo se publicarán en la forma establecida en la ley N° 18.158.
