@@ -1,0 +1,1 @@
+2. Publíquese la ordenanza municipal "Para la Visitación Responsable y Protección del Medioambiente de la Zona", aprobada por el Nº 1 de este decreto alcaldicio, en la página web de la Municipalidad de Pinto, como asimismo, en el Diario Oficial de la República de Chile.
