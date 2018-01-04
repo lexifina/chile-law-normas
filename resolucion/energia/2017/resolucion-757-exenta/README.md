@@ -1,0 +1,6 @@
+# Resolución 757 EXENTA de 2017, Ministerio de Energía: RESOLUCIÓN DE INICIO DEL PROCEDIMIENTO DE ELABORACIÓN DEL ANEXO TÉCNICO DISEÑO DE INSTALACIONES DE TRANSMISIÓN DE LA NORMA TÉCNICA SEGURIDAD Y CALIDAD DE SERVICIO, EN CONFORMIDAD CON LO DISPUESTO EN LA RESOLUCIÓN CNE N° 23 EXENTA, MODIFICADA POR LAS RESOLUCIONES CNE N° 424 Y N° 469, TODAS DE 2017, QUE APRUEBA PLAN DE TRABAJO ANUAL PARA LA ELABORACIÓN Y DESARROLLO DE LA NORMATIVA TÉCNICA CORRESPONDIENTE AL AÑO 2017, DE CONFORMIDAD A LO DISPUESTO EN EL ARTÍCULO 72°-19 DE LA LEY GENERAL DE SERVICIOS ELÉCTRICOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113226&idVersion=2018-01-04>
+- Date: 2018-01-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de enero de 2018 (2018-01-04); publicada en el Diario Oficial el 4 de enero de 2018, promulgada el 27 de diciembre de 2017)
+- Text layer: html
+- Units: full text (no article headings found)
