@@ -1,0 +1,3 @@
+Artículo único: Apruébase la siguiente modificación al decreto supremo N° 28, de 2017, del Ministerio de Hacienda , que contiene el reglamento para el otorgamiento de la bonificación adicional y otros beneficios de incentivo al retiro para los funcionarios de los servicios públicos que se indican establecidos en la ley N° 20.948, para los años 2017 y 2018:
+Agréguese el siguiente literal e) en el artículo 3° :
+"e) Los funcionarios y funcionarias que cumplan los requisitos establecidos en los literales ii), iii), y iv) de la letra d) del artículo 2° del presente reglamento, siempre que hayan obtenido u obtengan pensión de invalidez regulada en el decreto ley N° 3.500, de 1980, a contar del 1° de abril de 2017".
