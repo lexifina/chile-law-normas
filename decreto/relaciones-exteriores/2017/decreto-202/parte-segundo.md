@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que los gastos que irrogue el cumplimiento del Proyecto referido en el presente Tratado serán de cargo de la Subsecretaría de Desarrollo Regional y Administrativo, la cual dictará el acto administrativo respectivo, de conformidad a lo dispuesto en el inciso primero del artículo 56 de la Ley Nº 10.336.
