@@ -1,2 +1,0 @@
-Artículo 3°.- Los integrantes del Panel serán designados por el Tribunal de Defensa de la Libre Competencia, mediante un concurso público de antecedentes fundado en condiciones objetivas, transparentes y no discriminatorias, cuya convocatoria sea publicada, a lo menos, en un diario de cada región, con cargo al presupuesto del Panel de Expertos.
-Los integrantes designados por el Tribunal de Defensa de la Libre Competencia de acuerdo al inciso anterior, serán nombrados mediante resolución del Ministerio de Economía, Fomento y Reconstrucción.

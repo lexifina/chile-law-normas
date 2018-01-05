@@ -1,1 +1,0 @@
-Artículo 14.- El abogado designado por el Tribunal de la Libre Competencia para desempeñarse como secretario abogado del Panel, será nombrado mediante resolución del Ministerio de Economía, Fomento y Reconstrucción.

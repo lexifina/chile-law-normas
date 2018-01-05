@@ -1,1 +1,0 @@
-Artículo 19.- Los integrantes del Panel, el secretario abogado y el personal auxiliar se consideran comprendidos en el artículo 260 del Código Penal, para los efectos de la aplicación de las disposiciones del Título V del mismo cuerpo legal, sobre delitos de los empleados públicos, disposiciones que también les son aplicables.
