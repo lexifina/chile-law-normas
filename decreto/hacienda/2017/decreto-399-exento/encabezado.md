@@ -1,0 +1,9 @@
+SUSTITUYE LISTA DE BIENES DE CAPITAL ESTABLECIDA POR EL DECRETO N° 365, DEL MINISTERIO DE HACIENDA, DE 26 DE MARZO DE 2012
+Núm. 399 exento.- Santiago, 2 de noviembre de 2017.
+Visto:
+El artículo 42, de la Ley N°18.768, que reemplaza a contar desde el 1 de enero de 1990, la nomenclatura utilizada en el Arancel Aduanero por la del Convenio Internacional del Sistema Armonizado de Designación y Codificación de Mercancías; el D.F.L. N°2, del Ministerio de Hacienda, de 1989, que aprueba y tiene como oficial de la República de Chile el Arancel Aduanero basado en la Nomenclatura del Sistema Armonizado de Designación y Codificación de Mercancías; el Decreto de Hacienda N°365, de 2012, que sustituye la lista de bienes de capital establecida por el Decreto de Hacienda N°55, de 2007; el Decreto Exento N°514, del Ministerio de Hacienda, de 2016, publicado en el Diario Oficial el 28 de diciembre de 2016, que modifica el Arancel Aduanero Nacional, a contar del día 1 de enero de 2017; el Decreto Exento N°334, del Ministerio de Hacienda, de 2017, que modifica el Arancel Aduanero Nacional; el Oficio N°3243, del Director Nacional de Aduanas, de 23 de marzo de 2017, mediante el cual propone la lista de bienes de capital que se sanciona por el presente decreto, complementado por el Oficio N°10.291, de fecha 31 de agosto de 2017 y el Oficio Ord. N°13533, y sus antecedentes, de fecha 25 de octubre de 2017; el Decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; la Resolución N°1.600, de 2008, y el oficio N°22.253, de 2017, ambos de la Contraloría General de la República, y
+Considerando:
+La necesidad de adecuar los desgloses arancelarios y la designación de las mercancías comprendidas en la lista de bienes de capital establecida por el Decreto de Hacienda N° 365, de 26 de marzo de 2012, y
+Teniendo presente:
+Lo dispuesto en el inciso 1°, del artículo 4° de la Ley N° 18.634,
+Decreto:
