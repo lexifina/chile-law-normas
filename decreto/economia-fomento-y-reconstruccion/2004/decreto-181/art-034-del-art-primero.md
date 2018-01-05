@@ -1,1 +1,0 @@
-Artículo 34.- Tratándose de discrepancias que dos o más empresas eléctricas sometan de común acuerdo al dictamen del Panel, el plazo de quince días a que se refiere el artículo 32 para su presentación, se contará desde la fecha de suscripción del instrumento público o privado en que conste la discrepancia.
