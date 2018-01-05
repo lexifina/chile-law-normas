@@ -1,0 +1,16 @@
+APRUEBA REGLAMENTO DE ALIMENTOS PARA ANIMALES Y DEROGA DECRETOS QUE INDICA
+Núm. 4.- Santiago, 17 de febrero de 2016.
+Vistos:
+Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile; lo previsto en el DFL Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; Ley Nº 20.380, sobre Protección de Animales; el DFL R.R.A. Nº 16, de 1963, del Ministerio de Hacienda, sobre Sanidad y Protección Animal; el decreto Nº 307, de 1979, del Ministerio de Agricultura, que aprueba Reglamento de Alimentos para Animales; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, el decreto Nº 16, de 1995, del Ministerio de Relaciones Exteriores, y los decretos Nº 25, de 2005, y Nº 29, de 2012, ambos del Ministerio de Agricultura.
+Considerando:
+Que el Ministerio de Agricultura es el encargado de fomentar, orientar y coordinar la industria agropecuaria del país, con el objeto de obtener, aumentar la producción nacional y mejorar las condiciones de nutrición de la población.
+Que el Servicio Agrícola y Ganadero es la institución responsable de proteger, mantener e incrementar el patrimonio zoosanitario del país, debiendo, entre otros, velar por el control de los alimentos para animales en el país.
+Que la inocuidad de los alimentos de origen animal destinados al consumo humano, comienza con la inocuidad de los alimentos para animales.
+Que los alimentos para animales pueden constituirse en portadores de agentes de enfermedades o de contaminantes químicos, físicos o microbiológicos, los que pueden transferirse a los alimentos para consumo humano.
+Que es necesario informar adecuadamente a la población acerca de las características y propiedades que poseen los alimentos para animales que se comercian libremente en el país.
+Que para garantizar la salud animal, inocuidad y trazabilidad de los alimentos para animales es necesario obtener y utilizar alimentos procedentes de establecimientos nacionales bajo control oficial o alimentos importados autorizados por el Servicio Agrícola y Ganadero.
+Que la implementación de programas de trazabilidad en los diferentes eslabones de la cadena alimentaria animal, desde la producción y su circulación en el mercado, es indispensable para eventuales emergencias que puedan comprometer la salud animal y salud pública.
+Que quienes producen alimentos para animales son los principales responsables que éstos sean inocuos y que no tengan un impacto negativo en la salud animal, para lo cual las buenas prácticas de fabricación, sistemas de aseguramiento de calidad, análisis de peligros y puntos críticos de control, entre otros, son herramientas de programas de autocontrol y su exigencia e implementación en las plantas donde éstos se obtienen, refuerza tal carácter.
+Que en la producción de alimentos medicados se debe velar por que éstos sean aptos para los fines de tratamiento o prevención y cuyo uso no cause un impacto negativo en la salud humana y animal.
+Que es necesario actualizar, mediante nuevas regulaciones, las exigencias que deben cumplir en el ámbito de la inocuidad y salud animal, quienes participan en cada eslabón de la cadena alimentaria animal.
+Decreto:

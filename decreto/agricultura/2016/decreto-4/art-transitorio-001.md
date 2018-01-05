@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Las solicitudes de autorización de alimentos para animales que se encuentren en trámite ante el Servicio al momento de la entrada en vigencia del presente Reglamento, se regirán por las norman vigentes al tiempo de la presentación de la solicitud.
