@@ -39,14 +39,14 @@ UBICACIÓN DE LAS INSTALACIONES
 Principal : Independencia N° 129, piso
 3, comuna de Independencia,
 Región Metropolitana.
-- Coordenadas Geográficas : 33º25'49" Latitud Sur.
-70º39'09" Longitud Oeste.
-Datum: PSAD56.
+- Coordenadas Geográficas : 33º 25' 50" Latitud Sur.
+70º 39' 10" Longitud Oeste.
+Datum: WGS 84.
 - Ubicación de la Planta Transmisora
 y Sistema Radiante : Cerro Las Tórtolas, comuna
 de Combarbalá, IV Región.
-- Coordenadas Geográficas : 31º10'29" Latitud Sur.
-71º01'17" Longitud Oeste.
+- Coordenadas Geográficas : 31º 09' 05,2" Latitud Sur.
+70º 58' 40,3" Longitud Oeste.
 Datum: WGS84.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
