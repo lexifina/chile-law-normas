@@ -1,0 +1,1 @@
+1.- Autorízase conforme a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, la circulación en horario inhábil y los días sábados en la tarde, domingos y festivos de los vehículos del Hospital del Salvador que a continuación se indican:
