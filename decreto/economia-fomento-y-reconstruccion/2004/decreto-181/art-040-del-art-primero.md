@@ -1,1 +1,0 @@
-Artículo 40.- Los dictámenes del Panel de expertos son vinculantes para todos los que participen en el procedimiento respectivo y no procederá a su respecto, ninguna clase de recursos, jurisdiccionales o administrativos, de naturaleza ordinaria o extraordinaria.

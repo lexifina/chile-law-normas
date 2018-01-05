@@ -1,3 +1,0 @@
-Artículo 5°.- La función de integrante del Panel es incompatible con la condición de funcionario público y también con la calidad de director, gerente, trabajador dependiente, asesor independiente, o la condición de tenedor, poseedor o propietario de acciones o derechos, por sí o a través de una persona jurídica, de empresas generadoras, transmisoras, comercializadoras y distribuidoras de energía eléctrica, sean o no concesionarias, o de sus matrices, filiales o coligadas.
-Las incompatibilidades contenidas en este artículo se mantendrán hasta un año después de haber terminado el período del integrante de que se trate.
-En todo caso, el desempeño como integrante del Panel es compatible con funciones y cargos docentes.
