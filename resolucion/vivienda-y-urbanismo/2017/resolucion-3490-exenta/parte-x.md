@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de seis meses la postergación de permisos de edificación dispuesta por decreto exento Nº 2.516, Sección 1ª de 28.09.2017, publicado en el Diario Oficial de 06.10.2017, correspondiente al polígono definido en el considerando 1 que antecede.
+2.- La presente resolución deberá ser publicada por el municipio solicitante en el Diario Oficial a más tardar el último día del plazo de la postergación inicial, es decir, hasta el día 6 de enero de 2018, así como también en uno de los diarios de mayor circulación de esa comuna.
