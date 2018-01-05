@@ -1,2 +1,0 @@
-Artículo 28.- La Secretaría Ejecutiva de la Comisión rendirá cuenta de los gastos del Panel, en el plazo de 60 días de cerrado el ejercicio anual, al Consejo Directivo de la Comisión, para su examen y conformidad, y para información a las empresas que contribuyen en su financiación.
-El superávit que se produjere en la ejecución anual del presupuesto aprobado para el Panel de Expertos se imputará al presupuesto del año siguiente y será descontado a las empresas del monto en que deban concurrir para su financiamiento, en las proporciones ya referidas.

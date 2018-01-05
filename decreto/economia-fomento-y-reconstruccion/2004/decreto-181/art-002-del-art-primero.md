@@ -1,1 +1,0 @@
-Artículo 2°.- El Panel se integrará por siete profesionales de amplia trayectoria profesional o académica y que han acreditado, en materias técnicas, económicas o jurídicas del sector eléctrico, dominio y experiencia laboral mínima de tres años. Cinco de ellos, serán ingenieros o licenciados en ciencias económicas, nacionales o extranjeros, y dos serán abogados.
