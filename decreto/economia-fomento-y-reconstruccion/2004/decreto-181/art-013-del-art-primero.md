@@ -1,2 +1,0 @@
-Artículo 13.- El Panel contará con un secretario abogado, designado por el Tribunal de Defensa de la Libre Competencia mediante un concurso público de antecedentes sujeto a las mismas condiciones establecidas para los integrantes del Panel.
-Para ser designado secretario abogado, se requiere estar en posesión del título de abogado y acreditar, en materias jurídicas del sector eléctrico, dominio y experiencia laboral mínima de dos años.
