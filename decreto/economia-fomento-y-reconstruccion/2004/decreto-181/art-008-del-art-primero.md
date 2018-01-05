@@ -1,3 +1,0 @@
-Artículo 8°.- Sin perjuicio de lo previsto en el artículo anterior, las partes de una discrepancia o conflicto podrán solicitar directamente al Panel la inhabilitación de alguno de sus integrantes.
-En estos casos, el secretario abogado deberá emitir un informe sobre la procedencia de la inhabilidad solicitada y convocar al Panel, con exclusión del integrante de que se trate, a una sesión que se desarrollará dentro de los dos días siguientes a la convocatoria. En esta sesión, el Panel examinará la causal invocada y el informe del secretario abogado, y se pronunciará inmediatamente, acogiendo o denegando la solicitud.
-La decisión adoptada será comunicada a las partes, dejándose constancia escrita en el expediente.

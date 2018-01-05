@@ -1,1 +1,0 @@
-Artículo 29.- Corresponderá al Panel de Expertos emitir dictamen respecto de las materias de su competencia expresamente previstas en el artículo 71°-35 y en los numerales 1) a 11) e inciso final del artículo 130, ambos de la Ley, desarrolladas en el presente título, que le sean sometidos en la forma y oportunidad que para cada caso se establece reglamentariamente.
