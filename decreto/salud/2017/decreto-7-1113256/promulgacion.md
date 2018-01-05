@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Paula Narváez Ojeda, Ministra Secretaria General de la Presidencia (S).
+Transcribo para su conocimiento decreto Afecto N° 7, de 01-02-2017.- Saluda atentamente a Ud., Jaime Burrows Oyarzún, Subsecretario de Salud Pública.
