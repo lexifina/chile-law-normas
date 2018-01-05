@@ -1,1 +1,0 @@
-Artículo 15.- El secretario abogado permanecerá seis años en su cargo, pudiendo ser nombrado para un nuevo período y estará sujeto a las mismas incompatibilidades e inhabilidades previstas para los integrantes del Panel.

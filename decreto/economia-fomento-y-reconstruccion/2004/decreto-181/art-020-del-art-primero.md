@@ -1,1 +1,0 @@
-Artículo 20.- Para los efectos de hacer efectiva la responsabilidad en que incurrieren los integrantes del Panel, el secretario abogado o el personal administrativo, corresponderá a la Secretaría Ejecutiva de la Comisión o al Ministerio Público ejercer la acción que corresponda, según se trate de infracciones administrativas o penales.

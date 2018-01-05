@@ -1,6 +1,0 @@
-Artículo 22.- Los costos de funcionamiento del Panel comprenden los siguientes ítems, los que se considerarán y estimarán desagregadamente en el presupuesto anual:
-a) Gastos en honorarios profesionales y
-remuneraciones, comprensivo de los honorarios de los expertos y del secretario abogado, de los honorarios y remuneraciones del personal administrativo del Panel;
-b) Gastos para contratación de estudios o consultorías especializadas, necesarios para el funcionamiento del Panel, expresamente previstos en el presupuesto. La contratación será ejecutada por la Comisión una vez comunicada la designación efectuada por el Panel, acompañada de las propuestas económicas que se hubieren presentado para el desarrollo de los respectivos estudios o consultorías especializadas;
-c) Gastos administrativos, comprensivos de gastos tales como servicios informáticos, impresos, publicaciones legales, incluidas las necesarias para su instalación, servicios de telecomunicaciones, servicio de correo, arrendamiento u otra modalidad análoga de tenencia del bien raíz de asiento del Panel, gastos comunes, servicios sanitarios, servicios eléctricos, aseo, seguridad, según procediere, y demás de similar naturaleza; y
-d) Gastos de operación en que incurra la Comisión en su función de coordinación descrita en el artículo 21 de este reglamento.
