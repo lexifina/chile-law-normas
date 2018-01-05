@@ -1,1 +1,0 @@
-Artículo 11.- El Panel sesionará al menos una vez por semana para efectos de proveer el despacho de mero trámite, además de las sesiones que establezca en los programas de trabajo que determine para cada discrepancia sometida a su conocimiento.

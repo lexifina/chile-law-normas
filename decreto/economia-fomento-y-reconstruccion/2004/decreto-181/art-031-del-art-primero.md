@@ -1,1 +1,0 @@
-Artículo 31.- Las demás discrepancias que se susciten entre dos o más empresas eléctricas con motivo de la aplicación técnica o económica de la normativa del sector eléctrico, que no correspondan a las comprendidas en el artículo anterior, podrán someterse al dictamen del Panel, de común acuerdo por las empresas divergentes.

@@ -1,2 +1,0 @@
-Artículo 26.- La obligación particular de contribución de las empresas se realizará en la forma y plazos que se fijen en la resolución de la Comisión referida en el artículo anterior, mediante depósito en la cuenta corriente bancaria que se señalará en la misma resolución.
-La Comisión deberá hacer entrega de recibos o comprobantes a cada empresa contra el cumplimiento de la obligación de contribución. El recibo o comprobante de pago indicará la fuente legal de la obligación cumplida.

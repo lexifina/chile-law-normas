@@ -1,1 +1,0 @@
-Artículo 32.- Siempre que la Ley o este reglamento no establezcan expresamente un plazo diferente, las discrepancias y conflictos deberán presentarse al Panel de Expertos dentro del término de quince días contado desde que se verifica el hecho o acuerdo al que se refieran, y el dictamen deberá evacuarse dentro del término de treinta días contado desde la respectiva presentación.
