@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 181, de 2004, del Ministerio de Economía, Fomento y Reconstrucción , que aprueba reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos.
