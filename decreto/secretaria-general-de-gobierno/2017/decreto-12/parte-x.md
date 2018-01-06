@@ -1,0 +1,1 @@
+Acéptase, a contar del día 12 de agosto de 2017, la renuncia voluntaria presentada por don Ernesto Eleodoro Paillán Hernández, RUT: 11.411.434-0, al cargo de Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, funcionario de planta, grado 6 de la EUS.
