@@ -1,0 +1,1 @@
+1.- Delegar, en forma única y excepcional en la Directora Regional (S) de O'Higgins, la facultad para que proceda a la Contratación de Servicios de Aseo para oficinas del Servicio de Registro Civil e Identificación por un monto hasta las 3.000 UTM, para el año 2018.
