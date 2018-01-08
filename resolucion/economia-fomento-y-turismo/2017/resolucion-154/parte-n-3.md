@@ -1,0 +1,1 @@
+3° Ejecútanse los Acuerdos de Consejo Nº 2.962 y Nº 2.979, ambos de 2017, sobre Normas por las que Deberán Regirse el Comité de Asignación de Fondos - CAF y los Comités de Asignación Zonal de Fondos - CAZ.
