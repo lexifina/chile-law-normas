@@ -1,0 +1,1 @@
+1° Déjase sin efecto la resolución (A) Nº 91, de 2015 , de Corfo, que "Ejecuta Parcialmente Acuerdo de Consejo Nº 2.874, de 2015, que Deja sin Efecto Acuerdo de Consejo Nº 2.681, de 2011, y sus modificaciones, y Dicta Nuevo Texto que Consolida Disposiciones para el Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ".
