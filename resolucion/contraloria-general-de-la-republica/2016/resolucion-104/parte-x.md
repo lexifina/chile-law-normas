@@ -18,7 +18,9 @@
 14. Aprobación de bases administrativas, y cualquier acto que las modifique, salvo las relativas a concesiones para el uso de vías, servicios complementarios, plantas de revisión técnica, y las que correspondan a un formato tipo.
 15. Concesiones del sector telecomunicaciones, gas, eléctrico y sanitario, su modificación y terminación.
 16. Modificación de recintos portuarios.
-17. Planes Maestros de Aguas Lluvia. 18. Oficios que se abstienen de revisar la legalidad de los actos administrativos por tratarse de materias exentas de toma de razón.
+17. Planes Maestros de Aguas Lluvia.
+18. Oficios que se abstienen de revisar la legalidad de los actos administrativos por tratarse de materias exentas de toma de razón.
+19. Delegaciones de las Direcciones del Ministerio de Obras Públicas.
 3.- Delégase en los Jefes de los Comité y de Departamento de la División de la División de Infraestructura y Regulación la facultad de firmar "Por orden del Contralor General", los oficios que a continuación se indican:
 1. Oficios relativos a solicitudes de informe, reiteraciones que no impliquen apercibimiento, complementaciones y prórrogas de plazo.
 2. Oficios de transcripción.
