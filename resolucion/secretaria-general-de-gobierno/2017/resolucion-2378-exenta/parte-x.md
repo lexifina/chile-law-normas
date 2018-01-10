@@ -1,0 +1,1 @@
+1.- Rectifíquese el monto adjudicado en la resolución exenta Nº 272/2.053, de fecha 11 de noviembre de 2017 , en el resuelvo 1°, respecto de la organización Fundación Datos Protegidos, RUT Nº 65.105.482-6, proyecto denominado "Fortalecimiento a niños, niñas y adolescentes sobre la protección de datos y privacidad en internet", por el siguiente monto, $9.799.989.
