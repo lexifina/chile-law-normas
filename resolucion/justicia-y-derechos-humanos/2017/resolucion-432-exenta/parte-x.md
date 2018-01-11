@@ -1,0 +1,1 @@
+1.- Delegar, en forma única y excepcional en la Directora Regional (S) de O'Higgins, la facultad para que proceda a la Contratación de Servicios de Mantención y de Reparación de Edificios, Inmuebles Propios e Inmuebles en Arriendo y Comodato, Equipamiento en General y Otros del Servicio de Registro Civil e Identificación por un monto de hasta 2.000 UTM, para el año 2017.
