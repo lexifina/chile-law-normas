@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Aysén Patagonia Queulat" al territorio conformado por parte de las comunas de Lago Verde y Cisnes, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo N° 1, denominado "Coordenadas ZOIT Aysén Patagonia Queulat".
