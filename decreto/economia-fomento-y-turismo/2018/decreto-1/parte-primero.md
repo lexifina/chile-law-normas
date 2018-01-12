@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Lago Lanalhue" al territorio conformado por parte de las comunas de Cañete y Contulmo, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en anexo Nº 1, denominado "Coordenadas ZOIT Lago Lanalhue".
