@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO PARA LA CERTIFICACIÓN DE OPERADOR ECONÓMICO AUTORIZADO (OEA), QUE ESTABLECE LAS ACTIVIDADES SUSCEPTIBLES DE SER CERTIFICADAS Y LOS REQUISITOS, LAS CONDICIONES, PRERROGATIVAS Y OBLIGACIONES DE LAS PERSONAS QUE ACCEDAN A LA CERTIFICACIÓN
+Núm. 1.140.- Santiago, 31 de julio de 2017.
+Vistos:
+Lo dispuesto en el artículo 1° N° 1 y artículo quinto transitorio de la Ley N° 20.997, de 2017, que Moderniza la Legislación Aduanera, incorporando, entre otros, el artículo 23 bis al decreto con fuerza de ley N° 30, de 2004 , que aprueba el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 213, de 1953, ambos del Ministerio de Hacienda, sobre Ordenanza de Aduanas; lo dispuesto en el artículo 23 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia, y la resolución N° 1.600, de la Contraloría General de la República, de 2008, dicto el siguiente,
+Decreto:
+Apruébase el siguiente Reglamento para la Certificación de Operador Económico Autorizado (OEA), que establece las actividades susceptibles de ser certificadas y los requisitos, las condiciones, prerrogativas y obligaciones de las personas que accedan a la certificación
