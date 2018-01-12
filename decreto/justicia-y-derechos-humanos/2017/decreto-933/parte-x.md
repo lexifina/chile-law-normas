@@ -1,0 +1,1 @@
+Exclúyase a don Francisco Javier Alvarado Álvarez, RUN Nº 7.314.659-3, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.089, de 2009, del Ministerio de Justicia .
