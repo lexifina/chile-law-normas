@@ -1,0 +1,5 @@
+1) Prohíbase el tránsito de vehículos de carga superior a 3.860 Kg., en los tramos, fechas y horas que se indican:
+2) Prohíbase el tránsito de vehículos de cargas especiales que requieran permisos de sobredimensión o sobrepeso, los días 17, 18 y 19 de enero de 2018. Esta restricción se establece para toda la red de caminos públicos de la Región de Antofagasta.
+3) El tránsito de vehículos de carga desde San Pedro de Atacama hacia Complejo Fronterizo Hito Cajón y viceversa estará siempre habilitado al tránsito.
+4) La Dirección Regional de Vialidad de Antofagasta, la Dirección de Tránsito y Transporte Público de las Municipalidades de Calama y San Pedro de Atacama, deberán instalar las señalizaciones de tránsito que correspondan conforme al Manual de Señalización del Ministerio de Transportes y Telecomunicaciones para llevar a buen término la restricción del tránsito vehicular, y asegurar la protección de los peatones, pasajeros, conductores y vehículos.
+5) El cumplimiento de la presente resolución deberá ser fiscalizada por Carabineros de Chile, inspectores fiscales y municipales.
