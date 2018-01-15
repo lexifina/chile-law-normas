@@ -1,0 +1,6 @@
+I. Requiérase administrativamente todo ocupante ilegal bien inmueble emplazado en calle Vallejo 786, comuna y provincia de Copiapó de quienes se ignoran mayores antecedentes para su exacta ubicación, a fin de que efectúen su restitución, inmediatamente luego de realizada la notificación de la presente resolución, por carecer de derecho alguno para ocupar el inmueble.
+II. Considerando que se ignora el número de personas a quienes afectará este acto administrativo, corresponde notificar esta resolución conforme al artículo 48 letra c de la ley número 19.880.
+III. En caso de no cumplir con lo ordenado, se actuará debida y seguidamente al vencimiento del plazo otorgado, con el auxilio de la fuerza pública, si fuere necesario y/o hubiere oposición de los actuales ocupantes, a fin de obtener la entrega del inmueble.
+IV. Notifíquese, a la Secretaria Regional Ministerial de Bienes Nacionales de la Región de Atacama para que preste la colaboración y facilite los medios materiales adecuados y necesarios para proceder al desalojo decretado.
+V. Ofíciese, a este respecto a Carabineros de Chile, Prefectura de Copiapó, para que proceda a realizar la ejecución de este desalojo en el evento de no cumplirse con la entrega del inmueble.
+Déjese establecido que contra la presente resolución, proceden los recursos establecidos en la ley.
