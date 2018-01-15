@@ -1,0 +1,17 @@
+1. Reconócese la siguiente instalación registrada por Autoridad Fitosanitaria de Francia y verificada en conjunto por el Servicio Regional de la Alimentación SRAL de la Región de Aquitania y el Servicio Agrícola y Ganadero (SAG), cuya información se detalla en el cuadro siguiente:
+2. Para su ingreso al país, los envíos de ramillas de las especies de carozo autorizadas deberán estar amparados por un certificado fitosanitario oficial, presentado en original, emitido por la autoridad fitosanitaria del país de origen, indicando la siguiente declaración adicional:
+"Las ramillas de las especies que a continuación se indican:
+a) Provienen de CTIFL Lanxade, Centro Reconocido oficialmente por SAG, para exportar material de propagación a Chile.
+b) Han sido extraídas de plantas madres que han cumplido con dos años de verificaciones fitosanitarias en la etapa de Plantas Pre-base en invernaderos insect proof.
+c) Cumplen con las medidas de manejo del riesgo establecidas para:
+Para otorgar la declaración adicional de hongos y bacterias, en complemento a las inspecciones visuales de rutina, los lotes exportados han sido objeto de muestreos en plantas madres (sintomáticas y asintomáticas), en el momento óptimo para la detección de cada plaga, por medio de métodos de diagnóstico apropiados para cada caso, siendo los resultados de los análisis todos negativos."
+3. Todos los envíos de las especies vegetales mencionadas deberán cumplir además con los siguientes requisitos fitosanitarios:
+a. El material debe haber sido sometido a un tratamiento de desinfestación por aspersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente al tratamiento, el producto, tipo de aplicación y dosis utilizada.
+b. El material está libre de suelo.
+c. El material está libre de hojas, flores y restos de frutos.
+d. Embalados en envases nuevos de primer uso y etiquetados o rotulados de acuerdo a normativa vigente, cerrados, resistentes a la manipulación y factibles de sellar.
+4. El período de vigencia del reconocimiento del Centro de Producción CTIFL Lanxade, código AQ 00221, tendrá una validez de dos años y podrá ser prorrogada basándose en informes periódicos con evaluación positiva enviados por la ONPF de Francia y a los resultados de conformidad de las inspecciones fitosanitarias del Servicio en el Punto de ingreso.
+5. Cualquier cambio en el estatus fitosanitario de las plagas de interés para Chile o cualquier cambio en el sistema de producción de las plantas madres en el Centro de Producción Reconocido, deberán ser informados oficialmente por la DGAL/ SDQSPV al SAG a la brevedad, para su evaluación y adopción de medidas si correspondiere.
+6. El Centro de producción podrá perder su condición de Reconocido, hecho que se establecerá mediante Resolución fundada, en caso que la inspección de rutina en el punto de ingreso detecte la presencia de plagas calificadas como cuarentenarias e identificadas mediante Análisis Oficial de Laboratorio, u otra que el Servicio determine.
+7. El restablecimiento de la condición de Centro Reconocido deberá ser evaluada por este Servicio contra informe Oficial de la ONPF que explique las razones de lo ocurrido y las medidas adoptadas y conforme a lo anterior se considerará la necesidad de una evaluación in sito por parte del Servicio.
+8. El Servicio podrá efectuar auditorías al Centro de producción, si se estima pertinente, comunicando con 30 días de anticipación a la ONPF de Francia.
