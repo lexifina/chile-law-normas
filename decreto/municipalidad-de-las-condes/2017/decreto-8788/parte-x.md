@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de no renovación a contar del 1° de julio de 2015 de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular, la sociedad Inversiones Emporio Sabor a Sur Limitada, RUT N° 76.089.235-1, no ejerce la actividad en el local de Av. Las Condes N° 12751, Local 7, para la cual le fue otorgada la patente:
+Rol N° 401460-K Depósito de Bebidas Alcohólicas
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, la patente de alcoholes singularizada en el N° 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial, de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley N° 19.880, Ley de Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
