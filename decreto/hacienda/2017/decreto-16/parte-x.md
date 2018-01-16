@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 28 de agosto de 2017, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Atacama de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, a don Cristián Rodrigo Cortés Olivares, RUT 15.471.497-9.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto. 3.- Impútese el gasto correspondiente con cargo al Ítem: 21-01-001.
