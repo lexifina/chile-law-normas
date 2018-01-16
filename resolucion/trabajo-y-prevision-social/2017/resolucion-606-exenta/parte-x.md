@@ -1,0 +1,1 @@
+Por resolución exenta Nº 606, de 12 de diciembre de 2017, del Director Nacional del Instituto de Previsión Social, se dispone "Vigésima Novena Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio del articulo 1º Ley Nº 20.874 ", por el monto único y total que en dicha nómina se consigna.
