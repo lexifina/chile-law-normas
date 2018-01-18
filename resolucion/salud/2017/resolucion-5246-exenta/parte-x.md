@@ -1,4 +1,0 @@
-I.- Modifíquese en la resolución exenta Nº 1.145, de fecha 17 de marzo de 2017 , en el punto primero de lo resolutivo, letra a), lo siguiente: Agréguese, a continuación de la frase "... a proceso industrial de elaboración de conservas...", la frase "y congelados..." manteniéndose el resto de lo indicado en dicha letra sin mayores modificaciones.
-II.- Manténgase, en todo lo no modificado en el punto anterior ni en resoluciones posteriores, lo establecido en la resolución exenta Nº 1.145, de fecha 17 de marzo de 2017.
-III.- Téngase presente que esta modificación de resolución tiene vigencia a contar de esta fecha, sin perjuicio de su posterior publicación en el Diario Oficial, por razones de buen servicio.
-IV.- Publíquese la presente modificación de la resolución en el Diario Oficial, en la página web de la Seremi de Salud de la Región de Los Ríos: www.seremisaludlosrios.cl; y difúndase a través de los medios informativos.
