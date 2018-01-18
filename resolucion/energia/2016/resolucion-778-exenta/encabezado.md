@@ -2,7 +2,7 @@ ESTABLECE PLAZOS, REQUISITOS Y CONDICIONES PARA LA FIJACIÓN DE PRECIOS DE NUDO 
 Núm. 778 exenta.- Santiago, 15 de noviembre de 2016.
 Vistos:
 a) Lo dispuesto en el artículo 9º letra h) del DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente, "la Comisión", modificado por ley Nº 20.402 que crea el Ministerio de Energía;
-b) Lo dispuesto en el DFL Nº 4 del Ministerio de Economía, Fomento y Reconstrucción, de 2006 , que fija el texto refundido, coordinado y sistematizado del DFL Nº 1 de Minería de 1982, Ley General de Servicios Eléctricos, modificada por la ley Nº 20.936, en adelante e indistintamente "la ley o Ley General de Servicios Eléctricos";
+b) Lo dispuesto en el DFL Nº 4 del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1 de Minería de 1982, Ley General de Servicios Eléctricos, modificada por la ley Nº 20.936, en adelante e indistintamente "la ley o Ley General de Servicios Eléctricos";
 c) Lo dispuesto en el artículo vigésimo transitorio de la ley Nº 20.936, de 2016, que Establece un Nuevo Sistema de Transmisión Eléctrica y Crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante e indistintamente "Ley Nº 20.936";
 d) Lo dispuesto en el decreto supremo Nº 86, de 2012, del Ministerio de Energía, que Aprueba Reglamento para la Fijación de Precios de Nudo, en adelante e indistintamente "Reglamento de Precios de Nudo"; y,
 e) Lo señalado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
