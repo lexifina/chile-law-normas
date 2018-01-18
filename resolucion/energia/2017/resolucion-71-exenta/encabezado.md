@@ -2,9 +2,9 @@ ESTABLECE PROCEDIMIENTO PARA LA ENTREGA DE INFORMACIÓN PÚBLICA POR PARTE DEL C
 Núm. 71 exenta.- Santiago, 7 de febrero de 2017.
 Vistos:
 a) Las facultades conferidas en la letra h) del artículo 9° del DL N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión", modificada por la ley N° 20.402, que crea el Ministerio de Energía;
-b) Lo establecido en el decreto con fuerza de Ley N° 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de Ley N° 1, de 1982, del Ministerio de Minería, en adelante, "Ley General de Servicios Eléctricos" o "la Ley", modificada por la ley N° 20.936, de 2016, en particular, el inciso tercero de su artículo 212°-2 ;
+b) Lo establecido en el decreto con fuerza de Ley N° 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de Ley N° 1, de 1982, del Ministerio de Minería, en adelante, "Ley General de Servicios Eléctricos" o "la Ley", modificada por la ley N° 20.936, de 2016, en particular, el inciso tercero de su artículo 212°-2;
 c) Lo señalado en la ley N° 20.936, de 2016, que Establece un nuevo Sistema de Transmisión Eléctrica y Crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante, "Ley N° 20.936";
-d) Lo indicado en la ley N° 20.285 , de 2008, Sobre Acceso a la Información Pública y su reglamento, decreto supremo N° 13, de 2009, del Ministerio Secretaría General de la Presidencia, y
+d) Lo indicado en la ley N° 20.285, de 2008, Sobre Acceso a la Información Pública y su reglamento, decreto supremo N° 13, de 2009, del Ministerio Secretaría General de la Presidencia, y
 e) Lo dispuesto en resolución N° 1.600, de 2008, de la Contraloría General de la República y sus modificaciones.
 Considerando:
 a) Que con fecha 20 de julio de 2016, se publicó en el Diario Oficial, la ley N° 20.936, que introduce modificaciones en la Ley General de Servicios Eléctricos y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante, "el Coordinador";
