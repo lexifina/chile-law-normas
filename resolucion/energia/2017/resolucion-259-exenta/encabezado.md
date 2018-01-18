@@ -3,7 +3,7 @@ Núm. 259 exenta.- Santiago, 24 de mayo de 2017.
 Vistos:
 a) Lo dispuesto en el artículo 9º letra h) del DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente, "la Comisión", modificado por Ley Nº 20.402, que crea el Ministerio de Energía;
 b) Lo dispuesto en el DFL Nº 4, del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1, de Minería de 1982, Ley General de Servicios Eléctricos, modificada por la Ley Nº 20.936, en adelante e indistintamente la "Ley" o "Ley General de Servicios Eléctricos".
-c) Lo dispuesto en el decreto supremo Nº 181, de 2004, del Ministerio de Economía, Fomento y Reconstrucción , que aprueba reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos;
+c) Lo dispuesto en el decreto supremo Nº 181, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos;
 d) Lo señalado en los artículos tercero y vigésimo transitorios de la Ley Nº 20.936, que Establece un Nuevo Sistema de Transmisión Eléctrica y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional;
 e) Lo establecido en el artículo 4 de la Ley Nº 20.999, que modifica la Ley de Servicios de Gas y otras disposiciones legales que indica; y
 f) Lo señalado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
