@@ -1,5 +1,0 @@
-I.- Modifíquese en la resolución exenta N° 1.145, de fecha 17 de marzo de 2017 , en el punto primero de lo resolutivo, lo siguiente:
-1. Reemplácese la frase "..., que sean provenientes de los sectores comprendidos entre los puntos georeferenciales 39°56' 9" Latitud Sur, correspondiente al Sector Caleta Chaihuín, ..." por la frase ""..., que sean provenientes de los sectores comprendidos entre los puntos georeferenciales 40° 01' 00" Latitud Sur, correspondiente al norte de Playa Colún, ...".
-II.- Manténgase, en todo lo no modificado en el punto anterior, lo establecido en la resolución exenta N° 1.145, de fecha 17 de marzo de 2017.
-III.- Téngase presente que esta modificación de resolución tiene vigencia a contar de esta fecha, sin perjuicio de su posterior publicación en el Diario Oficial, por razones de buen servicio.
-IV.- Publíquese la presente modificación de la resolución en el Diario Oficial, en la página web de la Seremi de Salud de la Región de Los Ríos: www.seremisaludlosrios.cl; y difúndase a través de los medios informativos.
