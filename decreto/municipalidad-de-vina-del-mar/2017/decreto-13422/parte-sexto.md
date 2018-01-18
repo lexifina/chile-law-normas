@@ -1,0 +1,1 @@
+Sexto: El servicio de transporte de pasajeros en Coches Victorias debe contar con el Seguro Obligatorio de accidente de pasajeros. Será obligación del propietario del Coche mantener vigente dicho seguro, todo el tiempo que cuente con el permiso.
