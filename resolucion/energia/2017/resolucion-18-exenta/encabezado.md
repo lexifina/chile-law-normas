@@ -2,7 +2,7 @@ ESTABLECE NORMAS PROCEDIMENTALES ESTRICTAMENTE NECESARIAS PARA EL PRIMER PROCESO
 Núm. 18 exenta.- Santiago, 10 de enero de 2017.
 Vistos:
 a) Lo dispuesto en el artículo 9º letra h) del DL Nº 2.224 de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión", modificado por Ley Nº 20.402, que crea el Ministerio de Energía;
-b) Lo dispuesto en el DFL Nº 4 del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1 de Minería de 1982, Ley General de Servicios Eléctricos, modificada por la Ley Nº 20.936 , en adelante e indistintamente "la Ley" o "Ley General de Servicios Eléctricos";
+b) Lo dispuesto en el DFL Nº 4 del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1 de Minería de 1982, Ley General de Servicios Eléctricos, modificada por la Ley Nº 20.936, en adelante e indistintamente "la Ley" o "Ley General de Servicios Eléctricos";
 c) Lo dispuesto en la Ley Nº 20.936, que Establece un Nuevo Sistema de Transmisión Eléctrica y Crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante e indistintamente "Ley Nº 20.936", y
 d) Lo señalado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
 Considerando:
