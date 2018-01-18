@@ -1,0 +1,10 @@
+DETERMINA NÚMERO MÁXIMO DE CUPOS POR REGIÓN PARA EL PROGRAMA PAGO DE CUIDADORES DE PERSONAS CON DISCAPACIDAD, PARA EL AÑO 2018, SEGÚN LA LEY N° 21.053, DE PRESUPUESTOS DEL SECTOR PÚBLICO, AÑO 2018, PARTIDA 21, CAPÍTULO 01, PROGRAMA 01, SUBTÍTULO 24, ÍTEM 03, ASIGNACIÓN 352, GLOSA N° 13
+Santiago, 11 de enero de 2018.- Hoy se resolvió lo que sigue:
+Núm. 32 exenta.
+Visto:
+Lo dispuesto en la Ley Nº 21.053, de Presupuestos para el Sector Público, correspondiente al año 2018; la resolución exenta Nº 435, de 2016, del Ministerio de Salud, que aprueba Programa Atención Domiciliaria a Personas con Dependencia Severa; en el decreto supremo Nº 28, de 2016, del Ministerio de Desarrollo Social, que aprueba el Reglamento para la ejecución de la Asignación "Programa Pago Cuidadores de Personas con Discapacidad"; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre excepción del trámite de toma de razón.
+Considerando:
+1°.- Qu, la Ley Nº 21.053, de Presupuestos del Sector Público, correspondiente al año 2018, en la Partida 21, Capítulo 01, Programa 01, Subtítulo 24, Ítem 03, Asignación 352, "Programa Pago de Cuidadores de Personas con Discapacidad" considera recursos para solventar el componente del pago a cuidadores del Programa Atención Domiciliaria a Personas con Dependencia Severa, de acuerdo a lo previsto en el decreto supremo Nº 28, de 2016, del Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
+2°.- Que, en conformidad al artículo 7º del citado decreto supremo, que aprueba el Reglamento para la Ejecución de la Asignación Programa Pago de Cuidadores de Personas con Discapacidad, el monto máximo mensual resultante del estipendio para el año 2018, corresponderá a la suma de $27.500 (veintisiete mil quinientos pesos).
+3°.- Que, el artículo 8º del mencionado decreto previene que anualmente la Subsecretaría de Servicios Sociales, a través de uno o más actos administrativos, determinará los cupos máximos de estipendio a pagar por Región, según los recursos considerados en la Ley de Presupuestos del Sector Público.
+Resuelvo:
