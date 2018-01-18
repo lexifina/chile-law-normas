@@ -2,7 +2,7 @@ FIJA PLAZOS, REQUISITOS Y CONDICIONES PARA DECLARAR EN CONSTRUCCIÓN LAS NUEVAS 
 Núm. 659 exenta.- Santiago, 12 de septiembre de 2016.
 Vistos:
 a) Las facultades establecidas en la letra h) del artículo 9º del DL Nº2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión", modificado por la ley Nº20.402 que crea el Ministerio de Energía;
-b) Lo establecido en el artículo 72º-17 del decreto con fuerza de ley Nº4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº1, de 1982, del Ministerio de Minería, en adelante, "Ley General de Servicios Eléctricos" o "la ley", modificada por la ley Nº 20.936;
+b) Lo establecido en el artículo 72º-17 del decreto con fuerza de ley Nº4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº1, de 1982, del Ministerio de Minería, en adelante, "Ley General de Servicios Eléctricos" o "la ley", modificada por la ley Nº 20.936;
 c) Lo señalado en el artículo vigésimo transitorio de la ley Nº20.936 de 2016, que Establece un nuevo Sistema de Transmisión Eléctrica y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante "ley Nº20.936", y
 d) Lo señalado en la resolución Nº1.600, de 2008, de la Contraloría General de la República.
 Considerando:
