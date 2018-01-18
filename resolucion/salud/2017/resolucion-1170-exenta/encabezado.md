@@ -1,9 +1,0 @@
-MODIFICA RESOLUCIÓN Nº 1.145 EXENTA, DE 17 DE MARZO DE 2017
-Núm. 1.170 exenta.- Valdivia, 21 de marzo de 2017.
-Vistos y teniendo presente:
-Las facultades legales y reglamentarias que me confiere el DFL Nº 1, de 2005, del Ministerio de Salud, que fijó el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763/79 y de las leyes 18.933 y 18.469; los artículos 1, 3, 5, 9 letra b) 67 y 104 del DFL Nº 725/1967 Código Sanitario; la ley Nº 19.880/2003; los artículos 102 y 333 del DS Nº 977, 1996, del Ministerio de Salud, Reglamento Sanitario de los Alimentos; DS Nº 136 del 2004, Reglamento Orgánico del Ministerio de Salud; DS Nº 9 de 4 de abril de 2016, y Dto. exento Nº 545, de 5 de diciembre de 2016, ambos del Ministerio de Salud, resolución exenta Nº 24/2009 del Ministerio de Salud, Programa Nacional de Marea Roja; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en el artículo 333 del Reglamento Sanitario de los Alimentos, y en la resolución exenta Nº 1.145, de 17.03.2017, de esta Seremi de Salud, y
-Considerando:
-1.- La necesidad de establecer un procedimiento de control sanitario para la jurisdicción de la Autoridad Sanitaria de la Región de Los Ríos, manteniendo la vigilancia a fin de evitar el riesgo de consumo de productos bivalvos y otros contaminados por el fenómeno de Marea Roja del tipo Paralizante.
-2.- Que en la resolución exenta Nº 1.145, de 17.03.2017, de esta Seremi de Salud se han detectado errores de redacción o tipeo, se requiere modificar la misma en los sentidos indicados en lo resolutivo.
-3.- Que, es deber fundamental de esta Autoridad el velar por la integridad de la salud de la población de toda la Región de Los Ríos, existiendo actualmente un inminente riesgo para la salud de la misma, por lo que dicto la siguiente,
-Resolución:
