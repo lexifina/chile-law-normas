@@ -2,7 +2,7 @@ ESTABLECE TÉRMINOS Y CONDICIONES DE APLICACIÓN DEL RÉGIMEN DE ACCESO ABIERTO 
 Núm. 154 exenta.- Santiago, 30 de marzo de 2017.
 Vistos:
 a) Las facultades establecidas en la letra h) del artículo 9° del DL N° 2.224 de 1978, del Ministerio de Minería, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión";
-b) Lo establecido en los artículos 79° y 80° del decreto con fuerza de ley N° 4 de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1 de 1982, del Ministerio de Minería, en adelante "Ley General de Servicios Eléctricos" o "la Ley", modificada por la ley N° 20.936 ;
+b) Lo establecido en los artículos 79° y 80° del decreto con fuerza de ley N° 4 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1 de 1982, del Ministerio de Minería, en adelante "Ley General de Servicios Eléctricos" o "la Ley", modificada por la ley N° 20.936;
 c) Lo señalado en el artículo vigésimo transitorio de la Ley N° 20.936 de 2016, que Establece un nuevo Sistema de Transmisión Eléctrica y crea un Organismo Coordinador Independiente del Sistema Eléctrico Nacional, en adelante "ley N° 20.936"; y
 d) Lo señalado en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
 Considerando:
