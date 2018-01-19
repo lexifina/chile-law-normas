@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y las Naciones Unidas para la Asistencia Técnica en la Adquisición de Productos y Servicios Relativos a la Salud Reproductiva, suscrito en Santiago el 6 y 25 de septiembre de 2017; cúmplase y publíquese copia de su texto en el Diario Oficial.
