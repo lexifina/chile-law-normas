@@ -1,0 +1,1 @@
+Artículo segundo: Publícase la presente resolución en el sitio web institucional de la Comisión Nacional de Energía, y publíquese el aviso al que se refiere el artículo 8 del DS N° 11 en el Diario Oficial.
