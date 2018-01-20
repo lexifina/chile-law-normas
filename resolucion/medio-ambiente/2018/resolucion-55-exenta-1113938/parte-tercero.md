@@ -1,0 +1,1 @@
+Tercero. Homologación. Se entenderá que las resoluciones vigentes de esta Superintendencia que aprueban metodologías de cuantificación de emisiones, se encuentran dictadas de conformidad a la presente instrucción, homologándose a las denominaciones, exigencias y requerimientos de esta resolución, sin necesidad de una modificación expresa de estas.
