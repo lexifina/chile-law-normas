@@ -1,1 +1,0 @@
-Primero. Apruébense las siguientes reglas de carácter general para la verificación de las emisiones de fuentes fijas afectas al impuesto del artículo 8º de la ley Nº 20.780, cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma, al igual que sus respectivos anexos.
