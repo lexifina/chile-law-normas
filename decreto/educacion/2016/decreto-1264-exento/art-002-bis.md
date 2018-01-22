@@ -8,3 +8,4 @@ Artículo 2º bis: Apruébanse los siguientes programas de estudio para 1º año
 7. Orientación.
 8. Artes Visuales.
 9. Música.
+10. Tecnología.
