@@ -1,0 +1,4 @@
+Acéptase la renuncia voluntaria, a contar del 16 de octubre de 2017, presentada por don Mario Silva Álvarez, RUT Nº 7.993.146-2, al nombramiento dispuesto por decreto Nº 96, de 20 de marzo de 2014, al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Atacama, grado 5º EUS, de la planta de Directivos en la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Déjase constancia que:
+Don Mario Silva Álvarez no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
+La persona anteriormente individualizada presenta, al momento de su renuncia, cargos pecuniarios con el Servicio por un monto de $415.759.- (cuatrocientos quince mil setecientos cincuenta y nueve pesos), por concepto de reducción de licencia médica, la que se encuentra en proceso de apelación ante el sistema de salud respectivo, según consta en certificado adjunto.
