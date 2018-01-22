@@ -5,3 +5,5 @@ Artículo 2º ter: Apruébanse los siguientes programas de estudio para 2º año
 4. Ciencias Naturales.
 5. Educación Física y Salud.
 6. Orientación.
+7. Lengua y Literatura.
+8. Artes Visuales.
