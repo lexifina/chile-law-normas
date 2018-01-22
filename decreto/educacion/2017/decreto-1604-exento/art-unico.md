@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en el grado de Caballero, al poeta, ensayista y crítico literario chileno, don Jaime Quezada Ruiz, en reconocimiento a su brillante trayectoria profesional reconocida a nivel nacional e internacional.
