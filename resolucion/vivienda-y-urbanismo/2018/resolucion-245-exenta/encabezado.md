@@ -1,0 +1,16 @@
+MODIFICA RESOLUCIÓN N° 9.150 EXENTA (V. Y U.), DE 2017, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS EN LAS COMUNAS Y EN LOS MESES QUE INDICA, Y LA RESOLUCIÓN N° 12.562 EXENTA (V. Y U.), DE 2017, EN EL SENTIDO QUE INDICA Y APRUEBA PROYECTOS SELECCIONADOS, CORRESPONDIENTES AL MES DE DICIEMBRE DE 2017
+Santiago, 17 de enero de 2018.- Hoy se resolvió lo que sigue:
+Núm. 245 exenta.
+Vistos:
+a) El DS Nº 49 (V. y U.), de 2011 , y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 1.875 (V. y U.), de 2015, y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda;
+c) La resolución exenta Nº 8.315 (V. y U.), de fecha 23 de diciembre de 2016, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2017 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+d) La resolución exenta Nº 9.150, modificada por resoluciones exentas Nº 9.867, Nº 12.562 y Nº 14.024, todas de Vivienda y Urbanismo, de 2017, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación colectiva para proyectos de construcción en nuevos terrenos en las comunas y en los meses que indica;
+e) La resolución exenta Nº 12.562 (V. y U.), de 2017, modificada por resolución exenta Nº 14.024 (V. y U.), de 2017, que aprobó nómina de proyectos seleccionados del llamado efectuado por resolución exenta Nº 9.150 (V. y U.), de 2017, y
+Considerando:
+1. Que se ha detectado un error en la resolución exenta Nº 12.562 (V. y U.), de 2017, en su forma modificada por la resolución exenta Nº 14.024 (V. y U.), de 2017, necesaria de corregir;
+2. La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el Visto d) precedente;
+3. Que, mediante la resolución señalada en el Visto d) precedente, se llamó a concurso en condiciones especiales, en las Regiones de Valparaíso, Biobío y Metropolitana, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de Postulación Colectiva, a proyectos de Construcción en Nuevos Terrenos, ubicados total o parcialmente en los territorios de las comunas o áreas que se indican en la siguiente tabla, y cuyos proyectos habitacionales obtuvieran su Calificación hasta el día 25 de septiembre, 31 de octubre y 15 de diciembre de 2017, correspondiendo en este caso al cierre del día 15 de diciembre de 2017:
+.
+4. Que, por lo expuesto precedentemente, dicto la siguiente
+Resolución:
