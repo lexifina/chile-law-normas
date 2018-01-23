@@ -1,0 +1,1 @@
+Rectifíquese el numeral 2 del decreto exento Nº 3.715, de 24 de agosto de 2011 , de este ministerio, en el sentido que el número "27" con que allí se indica el día de otorgamiento de la escritura pública de julio de 2011, debe ser reemplazado por el número "26".
