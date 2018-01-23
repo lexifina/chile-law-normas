@@ -1,0 +1,3 @@
+1° Apruébase la Instrucción Técnica RGR N° 02/2017, de diseño y ejecución de las instalaciones fotovoltaicas conectadas a redes de distribución.
+2° El texto íntegro de la Instrucción Técnica RGR N° 02/2017, de diseño y ejecución de las instalaciones fotovoltaicas conectadas a redes de distribución, forma parte de este documento y se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3° La aplicación de la instrucción general señalada en el resuelvo 1° de la presente resolución comenzará a regir a partir de su fecha de publicación en el Diario Oficial.
