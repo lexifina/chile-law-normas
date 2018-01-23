@@ -1,0 +1,1 @@
+Tómese conocimiento del nuevo domicilio en Chile de la entidad denominada "Asociación Interciencia", el cual, de acuerdo a lo informado por don Víctor Manuel Iciarte Herrera, en calidad de representante de dicha organización, se encuentra ubicado en Camino El Alba Nº 9500, oficina 323, Torre B, comuna de Las Condes.
