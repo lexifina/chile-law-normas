@@ -1,0 +1,2 @@
+Artículo tercero. Las personas naturales o jurídicas que soliciten la realización de la actividad de buceo recreativo en la zona de Reserva Marina, deberán contar con embarcaciones autorizadas por la Autoridad Marítima para realizar la actividad de buceo recreativo o deportivo.
+Condiciones y requisitos que rigen las actividades de buceo recreativo que se desarrollen al interior de la Reserva Marina Isla Chañaral
