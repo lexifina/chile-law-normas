@@ -1,0 +1,2 @@
+Resolución C.P. Lirquén Ord. N° 12000/605/2017, de fecha 14 de diciembre de 2017, habilita Playa Dichato de la comuna de Tomé, para la temporada estival 2017/2018.
+Los textos íntegros de estas resoluciones están publicados en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante www.directemar.cl - usuario marítimo - resoluciones locales.
