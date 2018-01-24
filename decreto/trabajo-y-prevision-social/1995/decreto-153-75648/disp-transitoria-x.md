@@ -1,1 +1,0 @@
-Artículo transitorio: El Consejo Administrativo actualmente en funciones mantendrá su integración hasta el cumplimiento del período de dos años ya iniciado. Cumplido este plazo, en la nueva elección de representantes de los afiliados, entrará en vigencia el nuevo artículo 10º.
