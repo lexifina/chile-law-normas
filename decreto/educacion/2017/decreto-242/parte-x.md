@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 17 de enero de 2017, la renuncia voluntaria presentada por doña Victoria Jeanette Espinosa Santos, RUN N° 6.047.778-7, como representante de la Presidenta de la República ante la Junta Directiva de la Universidad de La Frontera.
