@@ -1,0 +1,1 @@
+Artículo octavo: Comuníquese la presente resolución, personalmente, a través del Centro, mediante sesión privada en la página web www.politicanacionaldocente.cl, al día siguiente hábil de su publicación en el Diario Oficial.
