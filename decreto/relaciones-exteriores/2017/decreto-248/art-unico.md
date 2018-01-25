@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado que Modifica el Acuerdo de Sede entre el Gobierno de la República de Chile y la Organización de Estados Iberoamericanos para la Educación, la Ciencia y la Cultura , suscrito en Andorra, el 12 de septiembre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
