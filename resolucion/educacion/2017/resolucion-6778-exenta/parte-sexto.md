@@ -1,0 +1,1 @@
+Artículo sexto: Custódiese el disco compacto que contiene los listados que modifican las resoluciones exentas N° 3.724, de 2016, N° 3.263, N° 4.864 y N° 5.076, todas de 2017, del Ministerio de Educación, que tratan los artículos precedentes de esta resolución exenta, número de serie "LH3110 JH031 7047 06", de nombre "SGD 51.981", por el Jefe del Centro.
