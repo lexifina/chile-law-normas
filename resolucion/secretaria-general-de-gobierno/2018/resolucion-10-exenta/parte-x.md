@@ -1,0 +1,1 @@
+Desígnese, como Coordinador Regional del Fondo de Fortalecimiento de las Organizaciones de Interés Público, de la Región de Los Ríos, a don Tito Cañulef Pinol, RUN 11.411.875-3, funcionario a contrata Grado 13 de la EUS, de esta Secretaría Regional Ministerial de Gobierno, a contar de esta fecha.
