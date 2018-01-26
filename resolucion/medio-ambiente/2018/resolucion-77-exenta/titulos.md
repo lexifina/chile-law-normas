@@ -1,0 +1,1 @@
+1. Díctese Instrucciones generales sobre registro y reporte del estado de avance del Plan de Descontaminación Atmosférica para la localidad de Andacollo y sectores aledaños, en los términos establecidos a continuación:
