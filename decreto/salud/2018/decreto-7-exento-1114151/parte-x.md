@@ -1,0 +1,3 @@
+1° Modifícase el decreto supremo exento Nº 420, de 29 de noviembre de 2016 , de este Ministerio que "Crea el Centro Metropolitano de Atención Prehospitalaria de alta complejidad, y modifica resolución Nº 1, de 1984, del Ministerio de Salud que determina y clasifica establecimientos asistenciales del Servicio de Salud Metropolitano Central", en la forma que sigue:
+- Modifica en lo resolutivo, la expresión "Anótese y comuníquese", por la expresión "Anótese, comuníquese y publíquese".
+2° Publíquese el presente decreto, conjuntamente con el decreto supremo Nº 420, ya singularizado en el numeral anterior.
