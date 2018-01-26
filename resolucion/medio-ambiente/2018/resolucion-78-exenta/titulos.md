@@ -1,0 +1,1 @@
+1. Díctese instrucciones generales sobre registro y reporte del estado de avance del Plan de Descontaminación Atmosférica para la ciudad de Tocopilla y su zona circundante, en los términos establecidos a continuación:
