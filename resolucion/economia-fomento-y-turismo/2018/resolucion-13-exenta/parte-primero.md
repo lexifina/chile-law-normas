@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Abel Ignacio Benítez Calderón, cédula nacional de identidad N° 15.514.157-3, como miembro suplente representante de este Ministerio ante el Consejo Estratégico del Comité de Innovación en el Sector Público -en caso de ausencia o impedimento del miembro titular, don Jorge Rodríguez Grossi- por un período de dos años a contar de esta fecha.
