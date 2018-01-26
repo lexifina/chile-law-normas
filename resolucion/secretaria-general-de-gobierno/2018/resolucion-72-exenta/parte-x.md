@@ -1,0 +1,5 @@
+1. Apruébase la propuesta de Bases Administrativas y Técnicas del "Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales año 2018" y sus anexos, que serán sometidos a la consideración y aprobación de los respectivos Consejos regionales, provinciales y comunales, cuyos textos pasan a formar parte integrante de la presente resolución exenta;
+2. Ejerzan los Secretarios Regionales Ministeriales de Gobierno las facultades que les entrega el Reglamento del Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales, sin necesidad de actos delegatorios por parte de esta Secretaría de Estado;
+3. Impútese el gasto efectivamente irrogado al Subtítulo 24, ítem 03, asignación 316, del presupuesto vigente para este Ministerio;
+4. Publíquese, la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimaren procedentes.
+5. Dispónganse para libre acceso en el sitio web www.fondodemedios.gob.cl, la propuesta de bases administrativas y técnicas, y sus anexos, que se aprueba por este acto.
