@@ -1,0 +1,9 @@
+Artículo primero: Rectifíquese la resolución exenta CNE N° 380, de 20 de julio de 2017 , que "Establece plazos, requisitos y condiciones aplicables al proceso de valorización de las instalaciones de los sistemas de transmisión nacional, zonal, para polos de desarrollo, y de las instalaciones de sistemas de transmisión dedicada utilizadas por usuarios sometidos a regulación de precios", modificada y complementada por resolución exenta N° 743, de 22 de diciembre de 2017, en el siguiente sentido:
+1. Reemplázase en el inciso tercero de su artículo 26° la frase "Si las empresas participantes" por la frase "Si las empresas del respectivo segmento".
+2. Reemplázase en el inciso tercero de su artículo 26° la frase "empresas participantes que obtengan" por la frase "empresas que obtengan".
+3. Elimínese en el inciso sexto de su artículo 26° la expresión "participante".
+4. Elimínese en el inciso séptimo de su artículo 26° la expresión "participantes".
+5. Reemplázase el inciso segundo de su artículo 33° por el siguiente:
+"Las proporciones serán determinadas e informadas a la Comisión por el Coordinador, dentro de un plazo de quince días, contados a partir de la aprobación por parte de la Comisión del informe técnico definitivo de calificación de instalaciones a que se refiere el artículo 101° de la Ley.".
+6. Reemplázase en el inciso segundo de su artículo 34° , la frase "a los participantes y usuarios e instituciones interesadas", por la frase "a las empresas de los sistemas de transmisión nacional, zonal y de sistemas de transmisión para polos de desarrollo".
+7. Reemplázase en el inciso segundo de su artículo 35° , la frase "a los participantes y usuarios e instituciones interesadas", por la frase "a las empresas de los sistemas de transmisión nacional, zonal y de sistemas de transmisión para polos de desarrollo".
