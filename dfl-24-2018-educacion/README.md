@@ -1,0 +1,6 @@
+# DFL 24: ESTABLECE EL PROCESO DE INDUCCIÓN Y MENTORÍA Y EL SISTEMA DE DESARROLLO PROFESIONAL DOCENTE APLICABLE A LOS PROFESIONALES QUE CUMPLAN FUNCIONES DE DIRECCIÓN O PEDAGÓGICA EN LOS ESTABLECIMIENTOS DE EDUCACIÓN PARVULARIA DE LA JUNTA NACIONAL DE JARDINES INFANTILES Y REGULA OTRAS MATERIAS A QUE SE REFIERE EL ARTÍCULO CUADRAGÉSIMO QUINTO TRANSITORIO DE LA LEY N° 20.903
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1114182&idVersion=2018-01-27>
+- Date: 2018-01-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de enero de 2018 (2018-01-27); publicada en el Diario Oficial el 27 de enero de 2018, promulgada el 27 de marzo de 2017)
+- Text layer: html
+- Units: 30
