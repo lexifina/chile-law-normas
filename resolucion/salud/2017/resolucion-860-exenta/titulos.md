@@ -1,0 +1,1 @@
+1. Apruébase la siguiente "Norma General Técnica N° 191 sobre directrices nutricionales para los mensajes que se utilicen para declarar propiedades saludables y funcionales de los alimentos", consistentes en la asociación entre un alimento, un nutriente o un factor alimentario y una condición de salud:

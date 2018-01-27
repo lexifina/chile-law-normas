@@ -1,0 +1,1 @@
+3. Déjase sin efecto la resolución Nº 764, de 2009 y su modificación contenida en la resolución exenta N° 24, de 2011 , ambas de este Ministerio de Salud, a contar de la entrada en vigencia de la presente resolución.
