@@ -1,0 +1,6 @@
+1. Acéptese la renuncia voluntaria presentada por don Bernabé Santelices González, al cargo de Vicepresidente del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), a contar del 30 de septiembre de 2016.
+2. Desígnese, en el cargo de integrante del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica, a doña Mariane Hildegard Krause Jacob, RUN Nº 7.034.615-K, sicóloga.
+3. Desígnese en calidad de Vicepresidenta del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica, a doña Alejandra Mizala Salces, RUN Nº 6.904.041-1, economista.
+4. La designación de las personas señaladas precedentemente, regirá a contar de la fecha del presente decreto y, por razones impostergables de buen servicio, tendrá vigencia sin esperar su total tramitación.
+5. Por el desempeño de la función anteriormente expuesta, las personas indicadas, tendrán derecho a percibir los beneficios que les correspondan de conformidad al artículo 13 del decreto supremo Nº 491, de 1971, de Educación.
+6. El gasto que demande el presente decreto, se imputará a la Partida 09, Capítulo 08, Programa 01, Subtítulo 21, Ítem 04, Asignación 003, de la Comisión Nacional de Investigación Científica y Tecnológica, contemplados en la Ley de Presupuestos para el Sector Público, actualmente vigente.
