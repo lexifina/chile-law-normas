@@ -1,0 +1,1 @@
+Primero: Renuévase, a contar del 24 de octubre de 2017, el nombramiento de don Pedro Tomás Goic Boroevic, Cédula Nacional de Identidad Nº 8.124.186-4, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, calidad de titular, Grado 2º de la EUS de la Planta de dicha institución.
