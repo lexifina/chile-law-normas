@@ -1,0 +1,1 @@
+Cuarto: Entiéndase la presente resolución como parte integrante de la resolución exenta Nº 2.544, de fecha 15 de junio de 2016, y resolución exenta Nº 3.913, de fecha 15 de septiembre de 2016, y toda complementación, adición o rectificación que se les haya efectuado.
