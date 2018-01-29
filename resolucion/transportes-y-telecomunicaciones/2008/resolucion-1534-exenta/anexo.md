@@ -388,3 +388,24 @@ de Macul, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
+1445 Fono Emergencia La recepción de llamadas
+Ñuñoa atendidas por personal de la
+Municipalidad de Ñuñoa,
+respecto de situaciones de
+emergencia que ocurran
+en dicha comuna.
+1446 Fono Emergencia La recepción de llamadas
+La Granja atendidas por personal de la
+Unidad de Seguridad Pública
+de la Municipalidad de La
+Granja, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
+1447 Fono Emergencia La recepción de llamadas
+Santa María atendidas porpersonal de la
+Central de Monitoreo de
+Seguridad y Emergencia de la
+Municipalidad de Santa
+María, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
