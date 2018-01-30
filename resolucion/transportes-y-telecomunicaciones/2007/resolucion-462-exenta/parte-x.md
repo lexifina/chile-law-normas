@@ -31,11 +31,15 @@ Cotapo
 Av.
 Independencia Dr. Asenjo Av. Américo Sentido S-N
 Vespucio
-Eje Gran
-Avenida -
-Av. José
-Miguel Placer Balmaceda Ambos
-Carrera sentidos
+Gran Avenida
+Jose Miguel
+Carrera Balmaceda Riquelme S-N
+Gran Avenida
+Jose Miguel
+Carrera Goycolea Placer S-N
+Gran Avenida
+Jose Miguel
+Carrera Placer Balmaceda S-N
 ELIMINADA
 Av. Las Condes Av. Manquehue Pastor
 Fernández Ambos
@@ -146,6 +150,7 @@ Bernardo O'Higgins N-S
 Matucana Av. Libertador
 Bernardo O'Higgins Santo Domingo S-N
 (Alameda)
+No obstante lo anterior, en el eje Gran Avenida José Miguel Carrera, entre calle Riquelme y Goycolea, se establecerá adicionalmente una pista de uso exclusivo para buses de transporte público, en el costado izquierdo de la calzada, con sentido sur-norte
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
