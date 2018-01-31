@@ -1,0 +1,6 @@
+1° Modifíquese el Protocolo de Análisis y/o Ensayos indicado en el Considerando 3°, de la presente resolución, por el que a continuación se indica, para ser utilizados por los Organismos de Certificación y Laboratorios de Ensayos, en la certificación y ensayo del producto de combustibles en cuestión.
+.
+2° El protocolo individualizado en la Tabla II precedente, entrará en vigencia con fecha 30/10/2018, cuyo texto íntegro se encuentra en esta Superintendencia a disposición de los interesados y puede ser consultado en el sitio web www.sec.cl.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar este protocolo, antes de su entrada en vigencia, podrán hacerlo cuando existan Organismos de Certificación autorizados para tales efectos.
+3° Modifíquese la fecha de entrada en vigencia del Protocolo de Análisis y/o Ensayos PC Nº 6/1-2, de fecha 30/09/2016 , y del Etiquetado de Eficiencia Energética, para el 30/06/2018.
+4° Respecto de las autorizaciones, los Organismos de Certificación y Laboratorios de Ensayos podrán solicitar una autorización provisoria, de acuerdo con lo dispuesto en la resolución exenta Nº 7.206, de fecha 20.02.2015, adjuntando la solicitud de acreditación ante el INN, y dependiendo de los resultados de la visita técnica por parte de esta Superintendencia, serán autorizados provisoriamente por un plazo de 24 meses.
