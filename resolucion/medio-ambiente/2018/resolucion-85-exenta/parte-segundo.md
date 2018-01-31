@@ -1,0 +1,1 @@
+Segundo: Ámbito de aplicación. Las "Bases Metodológicas para la Determinación de Sanciones Ambientales - Actualización" serán aplicables a todos los procedimientos sancionatorios incoados por esta superintendencia.
