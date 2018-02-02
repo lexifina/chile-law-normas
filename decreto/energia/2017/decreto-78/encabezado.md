@@ -1,0 +1,8 @@
+OTORGA A EMPRESA TRANSMISORA CONTINENTAL BÍO BÍO SPA CONCESIÓN DEFINITIVA PARA ESTABLECER EL TRAMO 1.1 DE LA LÍNEA DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADA "LÍNEA DE TRANSMISIÓN 1X66 KV EL PINAR B" EN LA REGIÓN DEL BIOBÍO, PROVINCIA DE ÑUBLE, COMUNA DE YUNGAY
+Núm. 78.- Santiago, 31 de julio de 2017.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 11653/ ACC 1589506/DOC 1401321, de 10 de julio de 2017; lo dispuesto en los artículos 11° y 29° del DFL N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del DFL N° 1, de Minería, de 1982, en adelante Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la ley Nº 18.410; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 11653/ ACC 1589506 / DOC 1401321, de 10 de julio de 2017, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley N° 19.880.
+2. Que mediante resolución exenta Nº 18.419, de fecha 4 de mayo de 2017, de la Superintendencia de Electricidad y Combustibles, se acogió la petición de división de la concesión eléctrica definitiva para el proyecto denominado "Línea de Transmisión 1x66 kV El Pinar B", presentada por Transmisora Continental Bío Bío SpA, con fecha 24 de febrero de 2015, correspondiendo el presente acto administrativo al "Tramo 1.1".
+Decreto:
