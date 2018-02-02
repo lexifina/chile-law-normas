@@ -149,6 +149,10 @@ Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus serotina Cherry leaf roll virus (CLRV)
 (Cerezo oriental) Plum pox virus (PPV)
+Prunus spinosa Candidatus Phytoplasma prunorum
+Xylella fastidiosa
+Little cherry virus
+plum pox virus
 Prunus virginiana Peach X disease phytoplasma
 Plum pox virus (PPV)
 Prunus armeniaca X P. Apricot chlorotic leaf roll
@@ -305,6 +309,8 @@ Zapallo, Zapallo
 italiano)
 Cynara scolymus Sin Declaración Adicional
 (Alcachofa)
+Duboisia myoporoides Sin Declaración Adicional
+Duboisia leichhardtii Sin Declaración Adicional
 Humulus lupulus Sin Declaración Adicional
 (Lúpulo)
 Ipomoea batatas Potato spindle tuber viroid
@@ -385,10 +391,13 @@ Dahlia spp. (Dalia) Petunia spp. (Petunia)
 Dendrobium spp.
 (Orquídea) Phalaenopsis spp. (Orquídea)
 Disa spp. (Orquídea) Phychopsis spp. (Orquídea)
+Dionaea muscipula Sin declaración adicional
+Echinacea spp. Sin declaración adicional
 Epidendrum spp.
 (Orquídea) Phragmipedium spp. (Orquídea)
 Epipactis spp. (Orquidea) Primula spp. (Prímula) Eulophia spp. (Orquídea) Rhododendron spp.
 (Rododendro, Azalea)
+Eucomis spp. Sin declaración adicional
 Fuchsia spp. (Fucsia) Saintpaulia spp. (Violeta
 africana)
 Gerbera spp. (Gerbera) Spathiphyllum spp.
@@ -487,6 +496,7 @@ Prunus besseyi Peach mosaic virus
 (Cerezo de Peach X disease
 la arena) phytoplasma
 Plumpox virus (PPV).
+Scilla spp Sin declaración adicional
 5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
 6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
 7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
