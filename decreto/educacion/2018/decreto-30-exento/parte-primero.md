@@ -1,0 +1,1 @@
+Artículo primero: Compleméntase la tabla establecida en la letra b), del numeral 7°, del artículo único del decreto exento N° 1.353, de 2017 , agregándose los siguientes sectores económicos, especialidades y menciones:
