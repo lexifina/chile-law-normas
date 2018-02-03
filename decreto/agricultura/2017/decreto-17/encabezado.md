@@ -1,0 +1,9 @@
+MODIFICA DECRETOS Nos 20, DE 2013, REGLAMENTO ESPECIAL PARA EL MAÍZ, Y 122, DE 2014, REGLAMENTO ESPECIAL PARA LA UVA VINÍFERA, AMBOS DEL MINISTERIO DE AGRICULTURA, EN EL SENTIDO QUE INDICA
+Núm. 17.- Santiago, 10 de mayo de 2017.
+Visto:
+Lo dispuesto en el artículo 32, N° 6, de la Constitución Política de la República de Chile; el DFL N° 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; la ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley N° 20.656, que regula las Transacciones Comerciales de Productos Agropecuarios; el decreto N° 20, de 2013, del Ministerio de Agricultura, que aprueba el Reglamento Especial para el Maíz, en el marco de la ley N° 20.656, que regula las Transacciones Comerciales de Productos Agropecuarios; el decreto N° 122, de 2014, del Ministerio de Agricultura, que aprueba el Reglamento Especial para la Uva Vinífera, en el marco de la ley N° 20.656, que regula las Transacciones Comerciales de Productos Agropecuarios, y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que por decreto N° 20, de 2013, del Ministerio de Agricultura, se aprobó el Reglamento Especial para el Maíz, en el marco de la ley N° 20.656 , que regula las Transacciones Comerciales de Productos Agropecuarios.
+Que se ha estimado necesario disponer la modificación del decreto N° 20, de 2013, de este Ministerio que aprueba el Reglamento precedentemente citado, en orden a readecuar algunas de sus disposiciones.
+Que por decreto N° 122, de 2014, del Ministerio de Agricultura, se aprobó el Reglamento Especial para la Uva Vinífera, en el marco de la ley N° 20.656, que regula las Transacciones Comerciales de Productos Agropecuarios, respecto del cual se ha estimado necesario modificar el concepto de "primera transacción", en orden a precisar su sentido y alcance.
+Decreto:
