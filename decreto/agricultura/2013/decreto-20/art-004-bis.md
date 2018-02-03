@@ -1,0 +1,4 @@
+Artículo 4° bis: Recepción del producto y determinación de la masa.
+Realizada la recepción del lote y entregada la guía de despacho, factura o cualquier otro documento similar aceptado por el Servicio de Impuestos Internos para el transporte de carga, por el responsable del medio de transporte, se procederá a realizar la determinación de la cubicación y/o pesaje.
+El pesaje podrá realizarse dentro o fuera del recinto del agroindustrial.
+Para determinar la cantidad, masa o volumen del maíz recepcionado, serán utilizados instrumentos de pesaje y medición que cuenten con certificado de calibración, con vigencia máxima de un año, emitido por un laboratorio de calibración, de conformidad con lo dispuesto en la Ley de Pesos y Medidas, de fecha 29 de enero de 1848, que establece las bases para el desarrollo y homologación de magnitudes básicas de metrología o cualquiera que la modifique.
