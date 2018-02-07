@@ -1,0 +1,6 @@
+1. Prohíbase la circulación de camiones de más de 2 ejes cuyo peso bruto total sea superior a los 8.000 kilos, por Avenida Costanera Arturo Prat entre acceso Puerto de Iquique hasta la Rotonda Eppido Lucano (ex Rotonda Chipana).
+2. Los vehículos señalados en el Resuelvo Nº 1, deberán circular por Avenida La Tirana (actual) o por la Costanera Avenida Arturo Prat hasta Avenida Ramón Pérez Opazo, luego deben dirigirse hacia el oriente y tienen opciones de circular por Avenida Salvador Allende Gossens, calle Rancagua, o calle Cerro Dragón.
+3. Derógase la resolución exenta Nº 16, del 13 de enero de 2017 , de esta Secretaría RegionalMinisterial de Transportes y Telecomunicaciones de Tarapacá.
+4. La Dirección de Tránsito y Transporte Público de la Ilustre Municipalidad de Iquique, deberá instalar la señalización de tránsito que corresponda, en ambos accesos al área de restricción de la Av. Costanera Arturo Prat, conforme al Manual de Señalización del Ministerio de Transportes y Telecomunicaciones.
+5. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
+6. La presente resolución entrará en vigencia con su publicación en el Diario Oficial.
