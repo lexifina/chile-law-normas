@@ -1,0 +1,28 @@
+Modifícase la resolución exenta número 61, de 2003 , que Programa Sanitario Específico de Vigilancia Activa para Enfermedades de Alto riesgo en Peces de Cultivo, en los términos que pasa a indicar:
+En el Artículo primero , numeral III. DEFICIONES:
+Reemplázase el numeral 1.- por lo siguiente: Caso sospechoso: centro de cultivo en que, con arreglo a lo dispuesto en el presente programa, se presume la presencia de una EAR Lista 1.
+Reemplázase el numeral 2.- por lo siguiente: Caso confirmado: centro de cultivo en que, con arreglo a lo dispuesto en el presente programa, se confirma la presencia de una EAR Lista 1. Los actuales numerales uno y dos pasan a ser numerales 3 y 4 y así sucesivamente hasta el numeral 8 que pasa a ser el numeral 9.
+En el Artículo primero, numeral IV. VIGILANCIA ACTIVA 1. Aspectos Generales:
+Reemplázase la letra a) por lo siguiente: Todos los centros de cultivo de peces serán objeto de 2 (dos) visitas sanitarias anuales en las que se deberá confirmar la ausencia de EAR Lista 1, de acuerdo a la lista señalada en la resolución exenta número 1.741/13 de la Subsecretaría de Pesca y Acuicultura. Lo anterior en base a la evaluación de la signología clínica y la toma de muestras para realizar exámenes en laboratorio de diagnóstico.
+Reemplázase la letra b) por lo siguiente: Para la vigilancia de las enfermedades virales EAR lista 1, los laboratorios de diagnóstico deberán utilizar como técnica diagnóstica de elección, el RT-PCR en tiempo real específico para cada enfermedad según la LABD-NT2 2 vigente. En el caso de obtener resultados positivos, la confirmación deberá ser realizada por el Laboratorio de Referencia según lo establece la resolución exenta Nº 1.448/11, de Sernapesca.
+Reemplázase la letra c) por lo siguiente:
+Criterios para clasificación de centro de cultivo sospechoso y confirmado:
+Caso sospechoso: la presencia de enfermedades virales EAR Lista 1 debe sospecharse si al menos una de las siguientes condiciones se cumple:
+a) La presencia de hallazgos en la necropsia compatibles con alguna de las enfermedades virales EAR Lista 1, con o sin signos clínicos característicos en uno o más peces de cualquiera de sus unidades de cultivo.
+b) Presenten resultado positivo al RT-qPCR en muestras provenientes de uno más peces de confirmado o sospechoso.
+c) Si una investigación revele relaciones epidemiológicas con algún centro de cultivo cualquiera de sus unidades de cultivo.
+Caso confirmado: la presencia de enfermedades virales EAR Lista 1 se considera confirmada cuando se cumple con la condición c) más la condición a) y/o b):
+a) La presencia de hallazgos en la necropsia compatibles con alguna de las enfermedades virales EAR Lista 1, con o sin signos clínicos característicos en uno o más peces de cualquiera de sus unidades de cultivo.
+b) Presenten resultado positivo al RT-qPCR en muestras provenientes de uno más peces de cualquiera de sus unidades de cultivo.
+c) Presenta, en los cultivos celulares, efecto citopático característico de la enfermedad, seguido por una secuenciación.
+Reemplázase en la letra l) donde dice Oficina Internacional de Epizootias (OIE) por Organización Mundial de Sanidad Animal (OIE) y a continuación del punto aparte, que pasa a ser seguido, agrégase lo siguiente: En los casos en que las EAR lista 1 no se encuentren listadas por la OIE, el Servicio desarrollará dicha ficha técnica.
+En el numeral IV. VIGILANCIA ACTIVA 2. Procedimientos de inspección y muestreo:
+En la letra d) donde dice: por la Oficina Internacional de Epizootias en el Manual de Diagnóstico para Enfermedades de Animales Acuáticos, reemplázase por: en Anexo.
+En la letra d) elimínase la frase final: El número de muestras por tipo de centro se indica en el Anexo.
+En la letra f), en las especificaciones y a propósito de Peces de más de 6cm reemplázase encéfalo por corazón.
+En la letra f), en las especificaciones y a propósito de reproductores, reemplázase encéfalo por corazón.
+En la letra g) luego del punto seguido, reemplázase todo el párrafo por: Asimismo, las muestras deberán ser mantenidas en condiciones de refrigeración (4 - 10ºC ± 0.5ºC), agregando una cantidad suficiente de hielo o de bloques refrigerantes en contenedores adecuados que cuenten con un sistema de registro de temperatura, que permita garantizar la mantención de la cadena de frío. Se deberá evitar la congelación.
+Reemplázase la letra h) por: El procedimiento de muestreo deberá efectuarse según lo descrito en la Norma Técnica número 1 (LABD-NT1), que establece los procedimientos para el muestreo de animales acuáticos.
+Reemplázase el Artículo Segundo por lo siguiente: La utilización de RT-PCR en tiempo real específico para cada enfermedad como técnica diagnóstica para la vigilancia de las enfermedades virales EAR lista 1 comenzará a regir a partir del sexto (6º) mes desde la publicación de la presente resolución en el Diario Oficial, a excepción de la técnica RT-PCR en tiempo real para EHN, la que comenzará a regir a partir de 1 año desde publicada la presente resolución en el Diario Oficial.
+El actual artículo segundo pasa ser artículo tercero , el actual artículo tercero pasa ser artículo cuarto y el actual artículo cuarto pasa a ser artículo quinto .
+La presente resolución podrá ser impugnada por la interposición de los recursos de reposición y jerárquico, contemplados en el artículo 59 de la ley 19.880, ante este Servicio y dentro del plazo de 5 días hábiles contado desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que correspondan de acuerdo con la normativa vigente.
