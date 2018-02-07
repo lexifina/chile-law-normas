@@ -1,5 +1,0 @@
-1°.- Prohíbase la circulación de camiones de más de dos ejes y/o peso bruto vehicular superior a 3.860 kilos por Av. Costanera Arturo Prat entre acceso puerto hasta la Rotonda de Bajo Molle.
-2°.- Los camiones de más de dos ejes y/o peso bruto vehicular superior a 3.860 kilos podrán transitar por las vías urbanas alternativas para el tránsito de camiones de alto tonelaje que unen el Puerto de Iquique, con el barrio Industrial y la Ruta 1 que une Iquique con Antofagasta.
-3°.- La Dirección de Tránsito y Transporte Público de la Ilustre Municipalidad de Iquique, deberá instalar la señalización de tránsito que corresponda en ambos accesos al área de restricción de la Av. Costanera Arturo Prat, conforme al Manual de Señalización del Ministerio de Transportes y Telecomunicaciones.
-4°.- Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
-5°.- La presente resolución entrará en vigencia con su publicación en el Diario Oficial.
