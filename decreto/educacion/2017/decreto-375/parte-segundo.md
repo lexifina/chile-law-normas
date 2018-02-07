@@ -1,0 +1,1 @@
+Artículo segundo. Mientras no entre en funcionamiento la Dirección de Educación Pública, las funciones y atribuciones establecidas en este reglamento serán ejercidas por la Subsecretaría de Educación, a través de sus Divisiones de Planificación y Presupuesto, y de Administración General, según corresponda.".
