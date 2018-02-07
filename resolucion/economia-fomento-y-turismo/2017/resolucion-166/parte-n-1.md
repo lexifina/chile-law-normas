@@ -1,0 +1,1 @@
+1° Ejecútanse parcialmente los Acuerdos de Consejo N° 2.868, N° 2.883 y N° 2.894, todos de 2015, y N° 2.950, de 2017, estos últimos que modifican el primero de los Acuerdos individualizados, y que crea los denominados "Comités de Desarrollo Productivo Regional" en cada una de las regiones del país.
