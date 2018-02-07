@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público Telefónico, cuyo actual titular es la empresa GTD Manquehue S.A., RUT N° 93.737.000-8, con domicilio en Avenida del Valle N° 819, Ciudad Empresarial, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para eliminar un (1) nodo, denominado "Manquehue II", autorizado por decreto supremo N° 122, de 1990, del Ministerio de Transportes y Telecomunicaciones .
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
