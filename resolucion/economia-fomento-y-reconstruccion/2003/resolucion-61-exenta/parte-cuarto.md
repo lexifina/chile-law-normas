@@ -1,1 +1,1 @@
-Artículo cuarto: Las medidas, obligaciones y prohibiciones contenidas en el Programa que por esta resolución se aprueban, son sin perjuicio de las demás que impongan las leyes y reglamentos.
+Artículo cuarto: La infracción de las prohibiciones e incumplimiento de las obligaciones y medidas establecidas en el Programa que por esta resolución se aprueba, será sancionado conforme a las normas de los Títulos IX y X de la Ley General de Pesca y Acuicultura.
