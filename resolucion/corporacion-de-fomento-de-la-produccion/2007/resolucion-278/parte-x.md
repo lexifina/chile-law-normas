@@ -8,15 +8,26 @@ Se entenderá para estos efectos como Zona de Arauco aquella que comprende las c
 Asimismo, podrán postular al Fondo aquellos alumnos egresados de enseñanza media de otras comunas distintas, siempre y cuando los alumnos se hayan encontrado cursando su enseñanza media en alguna de las localidades de la Zona de Arauco, al tiempo de empezar a cumplir con su Servicio Militar de conformidad con lo dispuesto en el decreto ley Nº2.306, de 1978, que dicta normas sobre Reclutamiento y Movilización de las Fuerzas Armadas.
 También podrán postular al Fondo aquellos alumnos egresados de enseñanza media de otras comunas, siempre y cuando hayan cursado parcialmente su enseñanza media en alguna de las comunas de la Zona de Arauco, y por causas de necesidad, no hayan podido culminarla, situación que deberá ser acreditada ante el CFT Lebu.
 Sin perjuicio de lo anterior, la cantidad de alumnos que se encuentren en alguna de las situaciones descritas en los dos párrafos anteriores no podrá exceder de veinte en total por período académico y deberán cumplir con todos los procesos y requisitos comunes exigibles a los postulantes.
-B.- Total de Subsidios al Semestre
-Con cargo al Fondo de Subsidios de Becas, Corfo financiará hasta 400 subsidios semestralmente, que beneficiarán tanto a alumnos nuevos como alumnos regulares.
-Para el caso en que la demanda no permitiere asignar el número de subsidios señalados, el saldo disponible de recursos podrá ser destinado a financiar un último semestre de titulación o un quinto semestre para cursar asignaturas pendientes, previa autorización del Director Ejecutivo del "Comité de Desarrollo Productivo Regional de la Región del Bío-Bío".
-En ningún caso el número de subsidios otorgados podrá ser inferior a 300. Si la demanda no permitiere asignar este número, sólo podrá utilizarse para los fines señalados en el párrafo anterior, el saldo de recursos que exceda el cálculo del financiamiento de las 300 becas, o la matrícula real si ésta fuere superior a ese número, y los 400 subsidios contemplados, más los recursos derivados de deserciones u otra causa.
-C.- Tipo de Subsidios
-SUBSIDIOS PARA BECAS DE EXCELENCIA ACADÉMICA
-Se financiarán hasta 200 subsidios por semestre académico, equivalentes hasta al 100% del arancel fijado por el Centro de Formación Técnica, que beneficiarán a alumnos cuya excelencia académica lo amerite.
-SUBSIDIOS PARA BECAS POR SITUACIÓN SOCIO-ECONÓMICA
-Se financiarán hasta 200 subsidios por semestre académico, equivalentes hasta al 85% del arancel fijado por el Centro de Formación Técnica, que beneficiarán a alumnos cuya situación socioeconómica lo amerite.
+B.- TOTAL DE SUBSIDIOS AL SEMESTRE
+Con cargo al Fondo de Subsidios de Becas, Corfo financiará hasta 400 subsidios semestrales, que beneficiarán tanto a alumnos nuevos como alumnos regulares.
+A partir del año 2018 y hasta el año 2021, Corfo sólo financiará los subsidios que se indican a continuación, y que beneficiarán tanto a alumnos nuevos como a alumnos regulares, con el tope establecido al porcentaje señalado sobre el número de alumnos correspondiente a la matrícula total del Centro de Formación Técnica:
+AÑO NÚMERO DE SUBSIDIOS SEMESTRALES Y PORCENTAJE SOBRE
+LA MATRÍCULA:
+2018 Hasta 300 subsidios semestrales, siempre que no exceda el
+50% del total de los alumnos matriculados.
+2019 Hasta 200 subsidios semestrales, siempre que no exceda el
+30% del total de los alumnos matriculados.
+2020 Hasta 100 subsidios semestrales, siempre que no exceda el
+15% del total de los alumnos matriculados.
+2021 Hasta 100 subsidios semestrales, siempre que no exceda el
+15% del total de los alumnos matriculados
+En caso que la demanda no permitiere asignar el número de subsidios señalados, considerando el tope de alumnos, el saldo disponible de recursos podrá ser destinado a financiar un último semestre de titulación o un quinto semestre para cursar asignaturas pendientes, previa autorización del Director Ejecutivo del "Comité de Desarrollo Productivo Regional del Biobío".
+C.- TIPOS DE SUBSIDIO
+- Subsidio para Becas de Excelencia Académica: Se financiará hasta la mitad del número de subsidios considerados para el año correspondiente, por semestre académico, equivalente hasta el 100% del arancel fijado por el Centro de Formación Técnica, que beneficiará a alumnos cuya excelencia académica lo amerite.
+Para mantener el subsidio otorgado, el alumno deberá mantener un rendimiento académico de excelencia.
+- Subsidio para Becas por Situación Socioeconómica: Se financiará hasta la mitad del número de subsidios considerados para el año correspondiente, por semestre académico, equivalente hasta el 85% del arancel fijado por el Centro de Formación Técnica, que beneficiará a alumnos cuya situación socioeconómica lo amerite.
+Para mantener el subsidio otorgado, el alumno deberá acreditar que se mantiene la situación socioeconómica que lo justifica, y deberá mantener el rendimiento académico que el respectivo reglamento determine como suficiente.
+Un mismo alumno no podrá ser beneficiado por ambos subsidios, en forma simultánea.
 I.2 Condiciones Generales
 El costo de formación cubierto por el Fondo de Subsidios para Becas será el correspondiente al arancel fijado por el CFT de Lebu, determinado en la licitación pública indicada en el punto I.1, el que debe comprender los siguientes conceptos: matrícula, mensualidad, derecho a práctica y derecho a titulación de la carrera que haya de cursar el beneficiario.
 El monto máximo a subvencionar a través de este Fondo por alumno será, tratándose de la beca por excelencia académica, de 50 unidades de fomento anuales y de 25 UF por semestre académico y, en lo que se refiere a la beca por situación socio-económica, de 42,5 unidades de fomento anuales y de 21,25 UF por semestre académico. En el caso de ambas becas, y siempre que existan fondos disponibles para ello, de acuerdo a lo que se señala más adelante, los alumnos beneficiarios de los subsidios podrán recibir una subvención suplementaria de hasta 12,5 UF, para un último semestre de titulación la que no importará una transferencia adicional por parte de CORFO.
@@ -107,4 +118,4 @@ El Director Ejecutivo del "Comité de Desarrollo Productivo Regional del Bío-B�
 VI. Atribuciones del Director Ejecutivo del Comité de Desarrollo Productivo Regional del Bío-Bío
 Al Director Ejecutivo del "Comité de Desarrollo Productivo Regional del Bío-Bío" le corresponderá verificar si un alumno cumple con los requisitos para acceder a una de las becas reguladas en el presente reglamento; fijará el monto de las transferencias y, en general, podrá adoptar todas las medidas que sean necesarias y convenientes para la adecuada, transparente y eficiente operación del Fondo
 VII. DURACIÓN DEL PROGRAMA
-El Programa tendrá una vigencia de 10 años a partir de la total tramitación del presente Reglamento. Esto implica que no deberá haber ingreso de nuevos alumnos a partir del año 9. Durante su sexto año de ejecución CORFO someterá el Programa a una evaluación externa de sus resultados e impactos, para los efectos de efectuar adecuaciones y/o resolver acerca de la continuidad del mismo.
+El Programa tendrá vigencia desde la fecha de total tramitación de la resolución que reglamente el "Fondo de Subsidios para Becas de Alumnos del CFT de Lebu", y hasta el 31 de diciembre de 2021, sujeto a la condición de que el Centro de Formación Técnica se mantenga acreditado por la Comisión Nacional de Acreditación y/o la entidad que la sustituya y/o reemplace. Corfo someterá a una evaluación externa el desempeño del Centro de Formación Técnica para determinar sus resultados e impactos, la cual permitirá decidir acerca de la continuidad del Programa.
