@@ -1,0 +1,5 @@
+Modifícase la resolución exenta N° 6.924 (V. y U.), de 2014 , y sus modificaciones, en el siguiente sentido:
+1. Sustitúyase en el inciso primero del resuelvo 13.- el guarismo "18" por "36".
+2. Reemplázase el resuelvo 19.- por el siguiente:
+"19.- Los Proyectos seleccionados en los llamados dispuestos por las resoluciones exentas N° 681, de 2013; N° 7.081, de 2013 y N° 952, de 2014, todas de este Ministerio, podrán aplicar los montos de subsidio establecidos en el número 6.- de la presente resolución, siempre que se mantenga el precio máximo de vivienda para familias vulnerables de hasta 800 U.F., y los montos de subsidio señalados en el inciso segundo del número 5.- de esta resolución, para los efectos de determinar el número de Certificados de Subsidio susceptibles de financiar, a través del DS N° 1 (V. y U.), de 2011. Además, las entidades patrocinantes podrán desarrollar un Plan de Integración Social, conforme a lo dispuesto en el inciso segundo del número 7.- de esta resolución.".
+3. Sustitúyase en el inciso tercero del resuelvo 20.- el guarismo "18" por "36".
