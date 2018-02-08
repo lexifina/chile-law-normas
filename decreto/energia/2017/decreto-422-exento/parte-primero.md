@@ -112,15 +112,15 @@ Valor de inversión (V.I.) y costo de operación, mantenimiento y administració
 El V.I. referencial del Proyecto es de 427 mil dólares, moneda de los Estados Unidos de América. El COMA referencial se establece en 7 mil dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
 Licitación conjunta.
 El proyecto deberá ser licitado y adjudicado para su construcción, coordinadamente y en conjunto con la obra descrita en el numeral 2.2. del presente artículo, en una misma licitación, con el objeto de que sean adjudicadas a un mismo oferente.
-3. ACTUALIZACIÓN DE LOS VALORES DE INVERSIÓN REFERENCIAL DE LAS OBRAS DE AMPLIACIÓN.
-Las fórmulas de indexación aplicables a los V.I. y COMA referenciales de las obras de ampliación contenidas en el Plan de Expansión son las siguientes:
-Para actualizar el COMA referencial de las obras de ampliación contenidas en el presente decreto, se utilizará la siguiente fórmula, no obstante su valor final deberá considerar la aplicación de los porcentajes respecto de los correspondientes V.I. establecidos en numerales 1 y 2 del presente artículo. Para el caso del A.V.I. se utilizará la misma estructura y los mismos coeficientes del presente numeral.
+3. ACTUALIZACIÓN DE LOS VALORES DE INVERSIÓN REFERENCIAL DE LAS OBRAS DE AMPLIACI\ufffdN.
+Las fórmulas de indexación aplicables a los V.I. y COMA referenciales de las obras de ampliación contenidas en el Plan de Expansión son las siguient es:
+Para actualizar el COMA referencial de las obras de ampliación contenidas en el presente decreto, se utilizará la siguiente fórmula, no obstante su valor final deberá considerar la aplicación de los porcentajes respecto de los correspondientes V.I. establecidos en numerales 1 y 2 del presente artículo. Para el caso del A.V.I. se utilizará la misma estructura y los mismos coeficientes del presente numer al.
 Donde, para todas las fórmulas anteriores:
 a) VIn,k: Valor del V.I. de la obra de ampliación n para el mes k.
 b) IPCk: Valor del Índice de Precios al Consumidor en el segundo mes anterior al mes k, publicado por el Instituto Nacional de Estadísticas (INE).
 c) DOLk: Promedio del Precio Dólar Observado, en el segundo mes anterior al mes k, publicado por el Banco Central de Chile.
 d) CPIk: Valor del índice Consumer Price índex (All Urban Consumers), en el segundo mes anterior al mes k, publicado por el Bureau of Labor Statistics (BLS), del Gobierno de Estados Unidos de América (Código BLS: CUUR0000SAO).
-Los valores base para los índices antes definidos corresponden a los que a continuación se indican:
+Los valores base para los índices antes definidos corresponden a los que a continuación se indica n:
 4. CONDICIONES Y TÉRMINOS PARA LA LICITACIÓN, EJECUCIÓN Y EXPLOTACIÓN DE LAS OBRAS DE AMPLIACIÓN
 4.1 Del Proceso de licitación.
 4.1.1 Condiciones Generales del Proceso de licitación.
