@@ -1,0 +1,2 @@
+Artículo tercero.- Mientras el plazo a que se refiere el artículo anterior, se encuentre pendiente, y en relación a los establecimientos a que dicho artículo se refiere, la Superintendencia de Educación los fiscalizará en los mismos términos en que lo hace actualmente la Junta Nacional de Jardines Infantiles.
+Las certificaciones otorgadas por la Junta Nacional de Jardines Infantiles mantendrán su validez, mientras el plazo indicado en el artículo segundo transitorio de este reglamento se encuentre pendiente.
