@@ -1,0 +1,2 @@
+Artículo segundo.- Los establecimientos de educación parvularia que se encontraban funcionando con anterioridad al 1 de enero de 2017, deberán contar con reconocimiento oficial o autorización de funcionamiento antes del vencimiento del plazo señalado en el artículo decimoquinto transitorio de la ley Nº 20.529, conforme al artículo tercero transitorio de la ley Nº 20.832, esto es el 27 de agosto de 2019.
+Dichos establecimientos podrán continuar prestando el servicio educativo mientras se encuentre pendiente el plazo señalado en el inciso anterior.
