@@ -1,0 +1,3 @@
+1. Reemplázase en el nuevo título "B.1.01 Cirugía y traumatología buco maxilofacial", del "Anexo - Tabla 1 - Actividades en Cirugía y Traumatología Buco Maxilofacial", la actividad de "Cirugía Ortopédica", por la siguiente:
+2. Reemplázase en la norma Técnica Nº 195, la tabla sobre "Composición de las Comisiones de elaboración de las NTO de Cirugía Bucal, Ginecología Pediátrica y de la Adolescencia y Medicina Materno Fetal.2016", por la siguiente:
+3° El presente acto se encontrará disponible a todo público para su consulta en la División de Gestión y Desarrollo de las Personas y en el sitio electrónico del Ministerio de Salud, www.minsal.cl, para su adecuado conocimiento y difusión.
