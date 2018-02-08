@@ -1,2 +1,0 @@
-1.- Establécese que los montos mensuales de subsidio a pagar, según el valor de la renta de arrendamiento aplicable en la comuna en la que se ubica la vivienda arrendada, será de 3 Unidades de Fomento en todas las comunas del país; y en aquellas en que el valor de la renta es superior, será de 3,5 Unidades de Fomento, hasta completar, en ambos casos, el total del monto del subsidio otorgado al beneficiario, conforme al Programa de Subsidio de Arriendo de Vivienda regulado por el DS N° 52 (V. y U.), de 2013.
-2.- Derógase la resolución exenta N° 453 (V. y U.), de 2016 .
