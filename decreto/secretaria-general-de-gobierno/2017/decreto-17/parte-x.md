@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del día 7 de septiembre de 2017, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Valparaíso de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 4 de la EUS, a don Mario Jorge Lagomarsino Montoya, RUT 12.136.082-9.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
+3.- Don Mario Jorge Lagomarsino Montoya, optó por las remuneraciones propias del nuevo cargo señalado precedentemente, conservando la propiedad del cargo Directivo, de exclusiva confianza, grado 8 de la EUS, en el escalafón de servicio administrativo de la planta del Gobierno Regional de la Región de Valparaíso, según lo establecido en los artículos 87 letra e) y 88 inciso 2º del DFL Nº 29, de 2004.
+4.- Impútese el gasto correspondiente con cargo al Ítem 21 - 01 - 001.
