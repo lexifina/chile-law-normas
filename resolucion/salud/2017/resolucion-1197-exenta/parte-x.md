@@ -126,7 +126,7 @@ a) Planificación.
 b) Compras.
 c) Gestión de Contratos.
 d) Bodega Central.
-7. Subdepartamento Gestión de las Personas compuesto de las siguientes Secciones y Unidades:
+7. Subdepartamento Gestión y Desarrollo de Personas compuesto de las siguientes Secciones y Unidades:
 a) Unidad de Control de Gestión de Recursos Humanos.
 b) Servicio de Bienestar.
 c) Compensaciones.
@@ -161,4 +161,4 @@ IX.- El Departamento Dispositivos Médicos será dirigido por una Jefatura de De
 3. Subdepartamento Dispositivos Médicos.
 4. Subdepartamento Registro Dispositivos Médicos.
 5. Subdepartamento Tecnovigilancia.
-2.- Déjase sin efecto la resolución exenta Nº 48, de 2016 , y sus modificaciones, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Déjase sin efecto la resolución exenta Nº 48, de 2016, y sus modificaciones, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
