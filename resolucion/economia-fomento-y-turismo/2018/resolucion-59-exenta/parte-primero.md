@@ -1,0 +1,1 @@
+Artículo primero: Declárase emergencia de plaga Alexandrium Catenella, a contar de la fecha del presente acto administrativo, sin perjuicio de su publicación en el Diario Oficial, en la Región de Aysén del General Carlos Ibáñez del Campo, conforme establece el artículo 13 del decreto supremo número 345, citado en Vistos.
