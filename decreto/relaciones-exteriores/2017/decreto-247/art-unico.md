@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Reino de Camboya sobre Exención de Visas para Titulares de Pasaportes Diplomáticos y Oficiales/de Servicio, suscrito en Nom Pen, el 27 de noviembre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
