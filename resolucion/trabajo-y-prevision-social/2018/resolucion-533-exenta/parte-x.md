@@ -1,0 +1,1 @@
+Mediante resolución exenta N° 533, de 1 de febrero de 2018, el Servicio Nacional de Capacitación y Empleo, deja sin efecto el cese de inscripción en el Registro Nacional de Organismos Técnicos de Capacitación de la entidad "Centro de Liderazgo e Innovación en Capacitación S.A., Clic S.A., RUT 76.026.369-9, contenida en la resolución exenta N° 3.406, de1 28 /05/2009.
