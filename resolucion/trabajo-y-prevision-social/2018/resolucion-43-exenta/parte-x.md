@@ -1,0 +1,1 @@
+Por resolución exenta N° 43, de 26 de enero de 2018, el Director Nacional del Instituto de Previsión Social aprueba el Convenio de Colaboración suscrito entre el Instituto de Previsión Social, el Ministerio de Salud y la Caja de Compensación de Asignación Familiar Los Héroes, en los términos que indica, para campaña la vacunación que señala.
