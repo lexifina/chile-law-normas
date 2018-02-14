@@ -1,0 +1,1 @@
+Por resolución exenta N° 37, de 26 de enero de 2018, el Director Nacional del Instituto de Previsión Social fija el Monto del Beneficio del Desahucio del Artículo 38° , de la Ley N° 15.386 , año 2018, para los Imponentes del Régimen de Previsión de Empleados Particulares, que administra el Instituto de Previsión Social.
