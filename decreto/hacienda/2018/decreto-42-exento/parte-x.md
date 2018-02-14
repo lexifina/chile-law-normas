@@ -1,0 +1,1 @@
+Modifícase el decreto exento Nº 3, de 3 de enero de 2018, del Ministerio de Hacienda, en su Nº 1, que declaró Internacional la feria "Expo Mercado Público", sólo en cuanto a la fecha de su realización, debiendo reemplazar la expresión "18 y 19 de octubre de 2018", por "3 y 4 de octubre de 2018". En todo lo demás, el referido decreto exento Nº 3, de 2018, se mantiene vigente.
