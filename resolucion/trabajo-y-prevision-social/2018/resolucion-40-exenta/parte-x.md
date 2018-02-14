@@ -1,0 +1,1 @@
+Por resolución exenta N° 40, de 26 de enero de 2018, el Director Nacional del Instituto de Previsión Social aprueba el Convenio de Colaboración y Contrato de Comodato suscritos entre el Instituto de Previsión Social y la Universidad de Chile, respecto de parte de inmueble de propiedad del IPS, ubicado en Avenida Vicuña Mackenna N° 37, Santiago.
