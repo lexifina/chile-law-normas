@@ -1,0 +1,1 @@
+Por resolución exenta N° 18, de 12 de enero de 2018, el Director Nacional del Instituto de Previsión Social dispone la Trigésima Emisión de Otorgamiento del Aporte Único de carácter Reparatorio Ley N° 20.874 , a las personas que se individualizan y por los montos que en cada caso se indican.
