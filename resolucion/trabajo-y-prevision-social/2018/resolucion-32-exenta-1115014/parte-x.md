@@ -1,0 +1,1 @@
+Por resolución exenta N° 32, de 23 de enero de 2018, el Director Nacional del Instituto de Previsión Social califica como Trabajo Pesado la labor de "Celador Operación Redes Distribución", desarrollada para el empleador "Empresa Eléctrica de Antofagasta S.A.".
