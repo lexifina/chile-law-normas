@@ -1,0 +1,1 @@
+Por resolución exenta N° 33, de 23 de enero de 2018, el Director Nacional del Instituto de Previsión Social califica como Trabajo Pesado la Actividad "Auxiliar de Mantenimiento", desarrollada para el empleador "Hospital San Juan de Dios de Curicó".
