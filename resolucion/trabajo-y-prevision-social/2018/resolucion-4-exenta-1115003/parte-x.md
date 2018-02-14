@@ -1,0 +1,1 @@
+Por resolución exenta N° 4, de 5 de enero de 2018, el Director Nacional del Instituto de Previsión Social califica como Trabajo Pesado la labor de "Movilizador Portuario, Estibador y Desestibador", desarrollada para el empleador "Recursos Portuarios y Estibas Ltda.".
