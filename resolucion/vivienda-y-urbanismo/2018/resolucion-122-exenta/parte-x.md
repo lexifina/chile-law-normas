@@ -1,0 +1,5 @@
+1.- Declarar como Admisibles las propuestas presentadas por las comunas de Coltauco, Mostazal, Olivar, Rancagua (1 expediente), Rengo, Requínoa, San Vicente de Tagua Tagua y Santa Cruz al concurso de Barrios 2017, conforme a lo establecido en las actas señaladas en la letra o) de los vistos de la presente resolución.
+2.- Declarar como Elegibles las propuestas presentadas por las comunas de Coltauco, San Vicente de Tagua Tagua, Rengo, Mostazal y Requínoa al concurso de Barrios 2017, conforme a lo establecido en las actas señaladas en la letra q) de los vistos de la presente resolución.
+3.- Declarar seleccionadas las propuestas de Barrios, según lo regulado por la resolución exenta mencionada en la letra j) de los vistos, para la ejecución del Programa Recuperación de Barrios, que se señalan en el cuadro que sigue:
+.
+4.- Suscribir con las Municipalidades de Coltauco y San Vicente de Tagua Tagua, respectivamente, un Convenio por cada Barrio seleccionado, en el que se dejará constancia de las acciones, condiciones, compromisos y obligaciones que asumirá cada parte en el proceso de desarrollo y ejecución del Programa en el Barrio.
