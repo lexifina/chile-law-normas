@@ -1,0 +1,1 @@
+Por resolución exenta N° 39, de 26 de enero de 2018, el Director Nacional del Instituto de Previsión Social aprueba para el Instituto de Previsión Social el "Procedimiento Proceso Elaboración y Actualización documentos de Aplicación en los Canales de Atención de la Subdirección Servicio al Cliente".
