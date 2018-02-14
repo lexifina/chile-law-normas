@@ -1,0 +1,1 @@
+Por resolución exenta N° 608, de 13 de diciembre de 2017, el Director Nacional del Instituto de Previsión Social aprueba la modificación de Convenio de Colaboración para el Uso del Casino Institucional entre el Instituto de Seguridad Laboral y el Instituto de Previsión Social.
