@@ -1,0 +1,1 @@
+Por resolución exenta N° 30, de 19 de enero de 2018, el Director Nacional del Instituto de Previsión Social aprueba para el Instituto de Previsión Social documento denominado "Procedimiento Unidad de Exonerados Políticos".
