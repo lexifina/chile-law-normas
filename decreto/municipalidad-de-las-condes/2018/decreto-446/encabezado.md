@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE EN PROPIEDAD QUE INDICA
+Núm. 446 Secc. 1ª.- Las Condes, 1 de febrero de 2018.
+Vistos y teniendo presente:
+El ingreso Insp. N° 2030/2017 y las visitas efectuadas por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en Av. Las Condes N° 14235, con Rol de Avalúo 2422-1, de propiedad de la Sra. Miryam Valdés Ruz, RUT 5.755.855-5; el Inf. Dom. N° 229 de fecha 5 de diciembre de 2017 de la Directora de Obras; el decreto Sección 1ª N° 4.949, de fecha 20.12.2010; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones, lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la Ley N° 19.880, y en uso de las facultades que me confieren los Arts. 56 y 63 del DFL N° 1 del Ministerio del Interior, de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
