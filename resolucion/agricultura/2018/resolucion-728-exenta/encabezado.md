@@ -1,0 +1,11 @@
+ESTABLECE NORMA ESPECÍFICA DE CERTIFICACIÓN DE SEMILLAS DE PAPA Y DEROGA RESOLUCIÓN N° 8.413, DE 2011
+Núm. 728 exenta.- Santiago, 30 de enero de 2018.
+Vistos:
+La ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 1.764, de 1977, que fija Normas para la Investigación, Producción y Comercio de Semillas, el decreto Nº 188, de 1978, del Ministerio de Agricultura, reglamento del anterior; la resolución Nº 372, de 2014, que Establece Normas Generales de Certificación de Semillas y Plantas Frutales y deroga resoluciones Nº 6.559, de 2006, y Nº 2.754, de 1996; resolución 3.276, de 2016, que declara área libre de plagas cuarentenarias de la papa la comprendida por el territorio continental de la Provincia de Arauco, Región del Biobío y el territorio insular y continental de las regiones de La Araucanía, de Los Ríos, de Los Lagos, de Aysén del Gral. Carlos Ibáñez del Campo y de Magallanes y la Antártica Chilena, inclusive y establece medidas sanitarias y deroga resoluciones que indica; la resolución Nº 2.433, de 2012, del Servicio Agrícola y Ganadero que delega atribuciones en autoridades del Servicio Agrícola y Ganadero y deroga resoluciones que indica.
+Considerando:
+1. Que le corresponde al Servicio Agrícola y Ganadero dictar las normas generales y específicas sobre certificación de semillas.
+2. Que, en el marco de las obligaciones contraídas como Estado se deben mantener coherente y armonizado su marco jurídico interno en materia de certificación de semillas.
+3. Que en cumplimiento de las nuevas directrices y estándares se ha requerido regular, conforme a éstas, el proceso de certificación varietal de semillas, específicamente en lo referido a la necesidad de establecer sistemas claros en la mantención y trazabilidad del material parental.
+4. Que además este Servicio ha estimado necesario establecer nuevas exigencias que nos permitan mejorar la trazabilidad del proceso de certificación de semillas, como herramienta para la fiscalización de competencia de este Servicio.
+5. Que la presente Norma Específica de Certificación de Semillas de Papa, ha sido sometida a consideración del comité Técnico Normativo, reunido el día 5 de octubre 2016.
+Resuelvo:
