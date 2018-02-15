@@ -1,1 +1,1 @@
-Artículo 2.- La primera fijación de tarifas, conforme con los procedimientos que establece esta ley, deberá efectuarse dentro de los dieciocho meses siguientes a la fecha de publicación de este cuerpo legal.
+Artículo 2.- DEROGADO
