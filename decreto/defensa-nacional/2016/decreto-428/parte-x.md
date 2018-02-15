@@ -1,0 +1,3 @@
+1. Deja sin efecto el numeral 37, de la letra "A", del decreto supremo MDN.SSG. (R) Nº 418, de fecha 8.MAR.1990, suprimiendo a contar de la total tramitación de este decreto, el Regimiento de Telecomunicaciones Nº 4 "Membrillar", del General José Francisco Gana, de guarnición en Valdivia, dependiente de la III División de Montaña.
+2. Deja sin efecto el numeral 55, de la letra "A" del decreto supremo MDN.SSG. (R) Nº 418, de fecha 8.MAR.1990, suprimiendo a contar de la total tramitación de este decreto, el Regimiento de Telecomunicaciones Nº 6 "Tarapacá", con asiento en la guarnición de Pozo Almonte, dependiente de la VI División de Ejército.
+3. Lo establecido en el presente decreto supremo, no afectará las plantas autorizadas del Ejército y no originará mayores gastos.
