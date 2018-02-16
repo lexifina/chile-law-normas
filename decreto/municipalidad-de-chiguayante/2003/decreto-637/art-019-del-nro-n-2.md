@@ -1,2 +1,0 @@
-Artículo 19. Terminales de servicio de locomoción colectiva urbana: Constituyen el uso del tipo infraestructura de transporte y deberán cumplir con lo establecido en la Ordenanza General de Urbanismo y Construcciones y demás normas vigentes sobre la materia. Su localización en el territorio urbano se condicionará a los usos definidos para cada zona en el Artículo 26 de la presente Ordenanza.
-INCISO ELIMINADO
