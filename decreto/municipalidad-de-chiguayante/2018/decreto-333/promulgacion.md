@@ -1,0 +1,2 @@
+Publíquese el presente decreto en el Diario Oficial de la República.
+Archívese el Plano PRCH-7, "Plan Regulador Comunal de Chiguayante, Modificación, crea subzonas: ZU2-A1; ZR1-A; ZU2-A2; Modificación nomenclatura zonas: ZIa; ZIb; ZR2a; ZR2b; ZR2c", y texto modificado de la Ordenanza Local, en el Conservador de Bienes Raíces de Chiguayante.- Lissette Allaire Soto, Alcaldesa (S).- Lisandro Tapia Sandoval, Secretario Municipal.
