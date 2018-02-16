@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de un año contado desde la publicación de esta ley en el Diario Oficial, deberán modificarse los reglamentos complementarios del decreto ley N° 2.222, de 1978, que sustituye la Ley de Navegación, en todo aquello que resulte necesario para adecuarlos a las disposiciones de su articulado permanente.".
