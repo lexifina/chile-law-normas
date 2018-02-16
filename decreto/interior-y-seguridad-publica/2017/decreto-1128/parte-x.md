@@ -1,0 +1,1 @@
+Nómbrase, a contar del 31 de agosto de 2017, como Ministro de Economía, Fomento y Turismo, a don Jorge Horacio Rodríguez Grossi, RUN Nº 5.141.013-0, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
