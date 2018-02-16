@@ -1,1 +1,0 @@
-Artículo 22. Edificaciones en predios existentes: En los predios existentes y aprobados con anterioridad a la fecha de promulgación del Decreto que aprueba el presente Plan Regulador Comunal, se podrá construir, reconstruir, reparar, alterar, ampliar y/o ejecutar obras menores, sin que éstos cumplan con las superficies prediales mínimas establecidas en la presente Ordenanza.
