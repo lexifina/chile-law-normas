@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Avenida Costanera Sur Río Mapocho Nº 2760, Torre C Parque Titanium, piso 2, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para rectificar las coordenadas de dos (2) estaciones base autorizada por los decretos supremos N° 93 y N° 141 , ambos de 2000, quedando la ubicación como se indica a continuación:
+.
+La dirección y demás características técnicas, no consideradas en la presente solicitud modificación, permanecerán inalterables, de conformidad a los decretos señalados precedentemente, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
