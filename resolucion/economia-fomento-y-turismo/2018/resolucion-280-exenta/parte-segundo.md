@@ -1,0 +1,1 @@
+Artículo segundo: Se deja expresa constancia de que la resolución administrativa exenta Nº 1.230, de fecha 28 de abril de 2016, de la Subsecretaría de Economía y Empresas de Menor Tamaño, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificada.
