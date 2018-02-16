@@ -1,1 +1,0 @@
-Artículo 24. Para los efectos de la aplicación de la presente Ordenanza, el área territorial del Plan Regulador Comunal de Chiguayante se divide en 29 zonas, graficadas en el Plano PRCH 1, a escala 1:10.000.
