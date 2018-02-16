@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don René Naranjo Sotomayor, cédula nacional de identidad N° 7.817.346-7, en representación del Consejo Nacional de la Cultura y las Artes, por un período de cuatro años.
