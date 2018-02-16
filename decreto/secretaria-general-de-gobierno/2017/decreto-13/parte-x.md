@@ -1,0 +1,1 @@
+Acéptase, a contar del día 20 de agosto de 2017, la renuncia voluntaria presentada por don Francisco Javier Reyes Castro, RUT: 13.117.745-3, al cargo de Secretario Regional Ministerial de Gobierno de la Región de Los Lagos, funcionario de planta, grado 4 de la EUS.
