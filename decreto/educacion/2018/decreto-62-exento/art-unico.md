@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en el grado de Comendador, a don Patricio Manns de Folliot, en reconocimiento a su brillante trayectoria musical reconocida a nivel nacional e internacional.
