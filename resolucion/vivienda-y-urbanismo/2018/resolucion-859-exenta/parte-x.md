@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer cargo de Jefe Departamento Planificación y Control de Gestión, Grado 5 EUR, de la División Finanzas, del Ministerio de Vivienda y Urbanismo, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de diciembre de 2017.
