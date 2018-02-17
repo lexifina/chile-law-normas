@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno pare proveer cargo de Jefe Departamento Técnico, Grado 5 EUR, del Servicio de Vivienda y Urbanización de la Región de Valparaíso, con desempeño en la ciudad de Valparaíso, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de diciembre de 2017.
