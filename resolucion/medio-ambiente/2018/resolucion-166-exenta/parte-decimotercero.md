@@ -1,0 +1,1 @@
+Artículo decimotercero. Vigencia. Esta resolución entrará en vigencia para los programas de cumplimiento cuya resolución de aprobación sea emitida a partir del día 23 de febrero de 2018. Los Programas de Cumplimiento que hayan sido aprobados con anterioridad a la entrada en vigencia de la presente resolución, podrán ser cargados voluntariamente en el sistema por el infractor.

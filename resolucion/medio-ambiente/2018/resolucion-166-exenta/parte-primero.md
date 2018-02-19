@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Las presentes instrucciones generales están dirigidas a los infractores que, habiendo presentado un programa de cumplimiento dentro del procedimiento sancionatorio de la Superintendencia del Medio Ambiente, hubiesen obtenido su aprobación y se encuentran sujetos a reportar su ejecución.
