@@ -1,0 +1,1 @@
+Artículo undécimo. Reporte de avance. Según la periodicidad establecida en el programa de cumplimiento, el interesado cargará en el sistema los reportes de avance, en los cuales informará documentadamente sobre las acciones realizadas a la fecha del reporte respectivo.
