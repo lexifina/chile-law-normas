@@ -1,0 +1,1 @@
+Artículo noveno. Plazo y frecuencia de entrega de los reportes. Los reportes deberán ser cargados en el sistema dentro del plazo y frecuencia fijados en la resolución que aprueba el programa de cumplimiento.
