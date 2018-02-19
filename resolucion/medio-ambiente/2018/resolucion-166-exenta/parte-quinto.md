@@ -1,0 +1,1 @@
+Artículo quinto. Finalidad. El sistema requerirá que el infractor cargue el contenido del programa de cumplimiento aprobado por la Superintendencia para que, en base a ello, y previa validación, ingrese los reportes del programa de cumplimiento conforme a la frecuencia establecida en tal instrumento.
