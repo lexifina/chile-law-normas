@@ -1,0 +1,1 @@
+Artículo décimo. Reporte inicial. Dentro del plazo fijado en el programa de cumplimiento, el interesado deberá cargar al sistema, el reporte de programa de cumplimiento inicial, donde se informa documentadamente sobre las acciones realizadas en forma previa a la aprobación del programa.

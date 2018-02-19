@@ -1,0 +1,1 @@
+Artículo duodécimo. Informe final de cumplimiento. Una vez implementadas las acciones establecidas en el programa de cumplimineto, el infractor cargará al sistema el informe final de cumplimineto a que se refiere el artículo 28 del DS MMA Nº 30/2013 o aquel que lo reemplace, junto a los medios de verificación que correspondan.

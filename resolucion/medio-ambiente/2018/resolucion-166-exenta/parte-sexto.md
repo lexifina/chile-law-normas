@@ -1,0 +1,1 @@
+Artículo sexto. Carga del programa de cumplimiento. Aprobado el programa de cumplimiento por la Superintendencia, el infractor tendrá un plazo de 10 días hábiles para cargar su contenido en el sistema, contados desde la notificación de la resolución que aprueba el programa de cumplimiento.
