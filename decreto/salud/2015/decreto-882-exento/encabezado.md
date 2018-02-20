@@ -1,9 +1,0 @@
-MODIFÍCASE DECRETO Nº 38 EXENTO, DE 22 DE ENERO DE 2015, DEL MINISTERIO DE SALUD
-Núm. 882.- Santiago, 24 de septiembre de 2015.
-Visto:
-Lo dispuesto en memorándum B43/003617 de fecha 3 de agosto de 2015 del Jefe de Departamento de Administración y Servicios; el decreto ley Nº 799 de 1974, en el decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado a firmar "Por orden de la Presidenta de la República"; en oficio ordinario Nº 779 de 2001, del Ministerio del Interior, que imparte instrucciones sobre autorización de circulación de vehículos en días y horas inhábiles y sobre exención de uso de disco distintivo fiscal; en oficio circular Nº 26 de 2003, del Ministerio de Hacienda e Interior, que imparten instrucciones sobre dotaciones máximas y uso de vehículos institucionales en la administración del estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República;
-Considerando:
-1. Que, las actividades que desarrolla el Ministerio de Salud, y sus Subsecretarías son de carácter continuo y permanente.
-2. Que, mediante decreto exento Nº 38, de fecha 22 de enero del presente año, se autorizó la circulación de vehículos fiscales en los términos que indica, que incluye un vehículo adicional para ser utilizado como apoyo a las autoridades, sin embargo, y debido a las restricciones vehiculares que afectan a los vehículos catalíticos, ya sea por preemergencias y emergencias ambientales, resulta necesario incorporar un segundo vehículo que cumpla esta función, cuando alguno de los vehículos asignados a las Autoridades Ministeriales, o el vehículo alternativo se encuentre imposibilitado de circular.
-3. Que, en vista de lo explicitado en los párrafos anteriores, y las facultades que me franquea la ley, dicto el siguiente
-Decreto:
