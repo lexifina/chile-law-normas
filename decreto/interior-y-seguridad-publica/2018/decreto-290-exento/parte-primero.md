@@ -1,0 +1,8 @@
+Artículo primero: Apruébese la Modificación al Plan Estratégico Nacional para la Gestión del Riesgo de Desastres, metas y plazos inicialmente propuestos en este instrumentos nacional, para 39 Acciones Estratégicas y sus respectivos indicadores de logro, exclusivamente en el sentido que se indica a continuación:
+MODIFICACIÓN AL PLAN ESTRATÉGICO NACIONAL PARA LA GESTIÓN DEL RIESGO DE DESASTRES 2015-2018
+ANTECEDENTES:
+Teniendo presente que el Plan Estratégico Nacional para la Gestión del Riesgo de Desastres, es un instrumento que busca promover la gestión del riesgo de desastres en el país de una manera transversal y prioritaria, encausando diversas iniciativas tendientes a una efectiva reducción del riesgo de desastres, invitando a contribuir a diversos sectores del país y distintos niveles territoriales, el cual por definición tiene indicadores para medir su cumplimiento.
+Considerando que en la implementación del Plan Estratégico Nacional para la Gestión del Riesgo de Desastres, y dada la naturaleza dinámica de la gestión de riesgo de desastres, se debió realizar un proceso de evaluación integral por parte de la Plataforma Nacional para la Reducción del Riesgo de Desastres, lo que concluyó en la necesidad de realizar modificaciones en algunas metas, para dar cuenta de la realidad existente del país,
+Que los indicadores, metas y plazos mencionados a continuación corresponden estrictamente a aquellos que fueron modificados, en conjunto con la Plataforma Nacional para la Reducción del Riesgo de Desastres, durante el primer semestre del año 2017, por lo que aquellos no contemplados, no son sujeto de variaciones.
+MODIFICACIONES:
+.
