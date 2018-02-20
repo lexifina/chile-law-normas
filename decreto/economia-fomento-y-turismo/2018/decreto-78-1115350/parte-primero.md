@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Comuna de Pica" al territorio conformado por parte de la comuna de Pica, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo N° 1, denominado "Coordenadas ZOIT Comuna de Pica".
