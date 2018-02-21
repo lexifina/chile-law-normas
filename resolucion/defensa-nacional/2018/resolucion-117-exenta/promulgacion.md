@@ -1,0 +1,1 @@
+Anótese, regístrese, publíquese la presente resolución en el Diario Oficial y en la página web de la Institución y comuníquese a quienes corresponda, para su conocimiento y cumplimiento.- Lorenzo Villalón del Fierro, General de Aviación, Comandante en Jefe Subrogante.
