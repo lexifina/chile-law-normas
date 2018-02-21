@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta N° 633, de 2012 , de esta Secretaría Regional Ministerial, en el sentido de incluir, a continuación de la expresión "- Para camiones que acceden por el sur de la Ruta 5 - Bypass - Ruta A 65 al oriente o Ruta 5 al norte", en un punto aparte lo siguiente:
+"- Quedan excluido de esta prohibición los camiones que se utilicen para realizar mantenciones periódicas y de emergencia de las instalaciones de la red de agua potable y alcantarillado de la Localidad de Pozo Almonte.".
+2. En lo no modificado, se mantiene vigente lo dispuesto por resolución exenta N° 633, de 2012, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá.
