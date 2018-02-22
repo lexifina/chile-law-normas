@@ -1,3 +1,3 @@
-Art. 50 Función Básica
-Certificar y fiscalizar mediante un proceso de vigilancia continua a: Las empresas que realizan operaciones de transporte aéreo en aeronaves que tengan una capacidad sobre 19 pasajeros y un peso máximo de despegue sobre 5.700 Kg.; la aeronavegabilidad de sus aeronaves y los centros de mantenimiento asociados.
-Lo anterior incluye a empresas que operan en Chile (nacionales y extranjeras); todas las aeronaves que operan en el territorio nacional (independiente de su matrícula); empresas chilenas y aeronaves de matrícula chilena que operan en el extranjero; centros de mantenimiento en el territorio nacional y en el extranjero a aquellos que le dan servicio a aeronaves de matrícula chilena.
+Artículo 50: Función Básica: Certificar y fiscalizar a las empresas aéreas que realizan operaciones de transporte aéreo con aeronaves que tengan una capacidad sobre 19 pasajeros.
+Certificar y fiscalizar la aeronavegabilidad de sus aeronaves y las Organizaciones de Mantenimiento Aeronáutico.
+Lo anterior, incluye a empresas aéreas que operan en Chile, nacionales o extranjeras; a todas las aeronaves que operan en el territorio nacional, independiente de su matrícula; a empresas aéreas chilenas y aeronaves de matrícula chilena que operan en el extranjero y a Organizaciones de Mantenimiento Aeronáutico.

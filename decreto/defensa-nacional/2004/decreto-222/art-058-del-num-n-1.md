@@ -1,1 +1,4 @@
-Art. 58. Función básica: Materializar el control y la fiscalización de los aeródromos públicos y privados. Administrar los aeródromos públicos de dominio fiscal; revisar y aprobar los antecedentes necesarios para la autorización y certificación de los aeródromos públicos y privados del país y fiscalizar las instalaciones que puedan afectar a la navegación aérea, velando por el funcionamiento eficaz de los servicios aeroportuarios.
+Artículo 58: Función Básica: Autorizar y habilitar los aeródromos del país.
+Fiscalizar los aeródromos privados y los aeródromos públicos de dominio particular.
+Administrar los aeródromos públicos de dominio fiscal.
+Fiscalizar las instalaciones aeronáuticas y los obstáculos a la navegación aérea.
