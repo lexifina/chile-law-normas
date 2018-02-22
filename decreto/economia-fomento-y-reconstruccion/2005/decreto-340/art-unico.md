@@ -1,1 +1,0 @@
-Artículo único.- Modifícase el DS Nº 100 de 1993, modificado mediante DS Nº 177 de 2003, ambos del Ministerio de Economía, Fomento y Reconstrucción, que estableció normas para asignar los proyectos de investigación y los fondos para su ejecución pertenecientes al Fondo de Investigación Pesquera, en el sentido de eliminar los incisos primero y segundo de su artículo 3º.
