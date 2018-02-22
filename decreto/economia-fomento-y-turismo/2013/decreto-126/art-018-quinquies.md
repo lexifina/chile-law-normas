@@ -1,0 +1,2 @@
+Artículo 18º quinquies.- Corresponderá al Director Ejecutivo tomar de oficio las medidas que estime pertinentes para informar a los consultores de proyectos sobre los plazos de envío de sus respectivos informes, así como también comunicar oportunamente a los consultores su eventual atraso.
+El Director Ejecutivo informará al Consejo sobre los avisos enviados a los consultores y las acciones adoptadas en relación con ello, durante la sesión inmediatamente siguiente a la fecha de aviso al consultor.

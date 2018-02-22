@@ -1,0 +1,3 @@
+Artículo 18º bis.- La elaboración de los Términos Técnicos de Referencia, en adelante Bases Técnicas, de los proyectos financiados con cargo al Fondo, podrá ser encomendada a un experto, debiendo ajustarse para esto a lo señalado en el artículo 96 de la ley Nº 18.892.
+Corresponderá al Director Ejecutivo entregar a los consejeros las Bases Técnicas en la estructura y formato que para estos efectos haya definido el Consejo, incluyendo además toda la información que éste solicite y que sea necesaria para su análisis. Las bases técnicas deberán ser suficientes para comprender el alcance y naturaleza del proyecto.
+Los consejeros evaluarán las Bases Técnicas propuestas calificándolas como:

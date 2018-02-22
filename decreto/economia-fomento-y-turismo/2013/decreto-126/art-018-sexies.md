@@ -1,0 +1,1 @@
+Artículo 18º sexies.- El Consejo podrá delegar, de acuerdo a lo dispuesto en la letra a) del artículo 96 A de la ley Nº 18.892, al Director Ejecutivo la función de resolver las solicitudes presentadas por los Consultores, cuando sea necesario por temas de oportunidad y con la finalidad de dar una respuesta expedita al consultor.
