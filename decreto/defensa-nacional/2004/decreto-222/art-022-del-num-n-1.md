@@ -10,3 +10,4 @@ h.- Informar las solicitudes de concesión de personalidad jurídica a los clube
 i.- Ejercer las atribuciones legales delegadas por el Director General de Aeronáutica Civil.
 j.- Administrar los recursos humanos, materiales, financieros e informáticos bajo su responsabilidad, velando por su empleo eficiente y oportuno.
 k.- Determinar los requerimientos de capacitación de su personal, considerando las necesidades del servicio y de desarrollo profesional.
+l.- Tramitar los procedimientos administrativos por infracciones al Código Aeronáutico, a leyes y reglamentos sobre aeronáutica y a las instrucciones que la Dirección General de Aeronáutica Civil dicte en el ejercicio de sus atribuciones; elaborar los cargos y proponer las sanciones correspondientes para resolución del Director General.
