@@ -3,9 +3,10 @@ a.- Asesorar al Director General en todas las materias del quehacer instituciona
 b.- Gestionar y coordinar en materias de su competencia, y en concordancia con los objetivos y políticas institucionales, con los departamentos internos, los organismos gubernamentales y con los usuarios del sistema aeronáutico.
 c.- Elaborar y proponer objetivos y políticas institucionales que permitan orientar el desarrollo de las actividades de la DGAC, en el ámbito nacional e internacional.
 d.- Verificar que el Plan de Desarrollo institucional sea coherente con las políticas y planes nacionales que dicen relación con el poder aéreo y el control y vigilancia del espacio aéreo.
+dd.- Certificar los aeropuertos y aeródromos públicos conforme al Decreto Supremo Nº 173 de 2005, del Ministerio de Defensa Nacional, DAR 14.
 e.- Elaborar planes y programas institucionales, y controlar el cumplimiento de las tareas asignadas en la Directiva Anual de Actividades.
 f.- Determinar las necesidades de instrucción institucional en coordinación con las distintas áreas funcionales de la DGAC visando la directiva de instrucción anual.
-g.- Determinar e incorporar a la planificación las necesidades de recursos humanos, materiales, financieros y de información que requieren las unidades subordinadas para cumplir los objetivos institucionales.
+g.- Determinar e incorporar a la planificación las necesidades de recursos humanos, materiales, financieros y de información que requiera la DGAC. para cumplir los objetivos institucionales.
 h.- Determinar la asignación de recursos para la elaboración del Anteproyecto de Presupuesto Anual Institucional y controlar su cumplimiento, conforme a los objetivos de la Institución.
 i.- Verificar el cumplimiento de los acuerdos de la Junta de Aeronáutica Civil que incidan en las funciones de la DGAC.
 j.- Evaluar los proyectos que requiera la Institución para su funcionamiento y desarrollo, determinando las prioridades de inversión. Además, controlar el cumplimiento de los programas definidos para cada uno de los proyectos en ejecución.
