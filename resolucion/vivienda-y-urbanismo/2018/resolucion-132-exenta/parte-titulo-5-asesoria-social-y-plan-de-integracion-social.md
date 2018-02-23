@@ -1,0 +1,2 @@
+Título 5: Asesoría Social y Plan de Integración Social
+9.- El Plan de Integración Social, considerará Asesoría Social, de acuerdo a lo establecido en el artículo 62 del DS Nº 1 (V. y U.), de 2011, y el artículo 3 de la resolución exenta Nº 620 (V. y U.), de 2011, para todas las familias beneficiadas que apliquen su subsidio habitacional en este proyecto. La entidad patrocinante, recibirá un pago de hasta 2 UF por beneficiario de subsidio habitacional, una vez acreditadas las actividades en dicho plan.
