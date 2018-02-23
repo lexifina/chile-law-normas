@@ -1,0 +1,13 @@
+Título 1: Disposiciones Generales
+1.- Llámese a partir de la fecha de publicación de la presente resolución en el Diario Oficial y hasta las 13:30 horas del día 20 de marzo de 2018, a postulación en condiciones especiales para el Sistema Integrado de Subsidio Habitacional conforme a las disposiciones del DS Nº 1 (V. y U.), de 2011 , para Proyectos de Integración Social, período en que el Serviu Región de Coquimbo procederá directamente a la recepción de proyectos habitacionales con la documentación exigida.
+2.- Los proyectos serán seleccionados por una Comisión Evaluadora, que estará constituida por dos representantes del Serviu y por dos representantes de la Seremi de Vivienda y Urbanismo de la Región de Coquimbo. Dicha selección se realizará, de acuerdo a lo establecido en la "Pauta de Condiciones Mínimas y de Selección de Proyectos Habitacionales de Integración Social", que forma parte de esta resolución, y a la cantidad de recursos destinados al llamado. Si la comisión evaluadora formula observaciones, las entidades desarrolladoras tendrán diez días hábiles para subsanarlas, contados desde la notificación de las observaciones por parte del Serviu Región de Coquimbo. En caso que no se cumpla con dicho plazo, los proyectos se entenderán rechazados y no participarán del proceso de selección. La Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Coquimbo, dictará la resolución que aprueba la selección de los proyectos seleccionados en el llamado.
+3.- Una vez seleccionado el proyecto, en un plazo de 15 días hábiles, la entidad patrocinante deberá suscribir un convenio con el Serviu Región de Coquimbo, en el cual se dejará constancia, como mínimo lo siguiente:
+3.1.- Si cuenta o no con el correspondiente permiso de edificación
+3.2.- Nombre de la empresa constructora encargada de la construcción del proyecto.
+3.3.- La obligación de iniciar las obras dentro del plazo, señalado en el numeral 10.3 del Título 6, denominado "Antecedentes para la presentación de Proyectos Habitacionales".
+3.4.- Comunicar por escrito al Serviu Región de Coquimbo el inicio de obras.
+3.5.- Cumplir con el plazo de ejecución del proyecto.
+3.6.- La obligación de incorporar a las familias de la comuna de Salamanca que obtuvieron un subsidio en la modalidad de postulación colectiva sin proyecto, en el marco del DS Nº 1 (V. y U.), de 2011, modalidad actualmente derogada.
+3.7.- Rango de precio y superficie de las viviendas.
+3.8.- Efectos y sanciones en caso de infracciones o la no ejecución del proyecto.
+Dicho convenio, será sancionado por una resolución exenta del Serviu, Región de Coquimbo, dentro del plazo de 10 días hábiles contados desde su suscripción.
