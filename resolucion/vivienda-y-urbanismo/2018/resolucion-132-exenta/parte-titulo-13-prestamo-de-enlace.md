@@ -1,0 +1,11 @@
+Título 13: Préstamo de Enlace
+21.- Una vez que se comunique al Serviu Región de Coquimbo el inicio de las obras, éste último podrá otorgarle, por una sola vez y hasta por un plazo máximo de 2 años un préstamo de enlace a la empresa constructora que desarrolla el proyecto.
+Previo a otorgarse el referido préstamo, se deberán presentar los siguientes antecedentes:
+a) copia del Permiso de Edificación.
+b) la programación de avance mensual de las obras.
+c) contrato de construcción, y
+Este préstamo no podrá exceder de 300 UF por cada vivienda que integre el proyecto. Tanto su otorgamiento como su restitución se expresarán en Unidades de Fomento. No se concederá más de un préstamo para el financiamiento de viviendas de un mismo proyecto.
+La empresa constructora, deberá caucionar la correcta inversión y oportuna y total devolución del préstamo mediante boleta bancaria de garantía, o una póliza de garantía de ejecución inmediata, o un Certificado de Fianza, todas ellas extendida a favor del Serviu Región de Coquimbo, nominativa y pagadera a la vista, previo aviso de 30 días, por un monto igual al del préstamo que garantiza, expresada en Unidades de Fomento, con un plazo de vigencia indefinido o que exceda a lo menos en 60 días el plazo de los dos años señalado.
+Estos préstamos, se otorgarán mediante resoluciones del Director Serviu Región de Coquimbo, y se formalizarán mediante la correspondiente escritura, otorgada de conformidad al artículo 61 de la ley Nº 16.391, siendo de cargo del prestatario los gastos que ello irrogue.
+El préstamo podrá restituirse contra el pago del subsidio habitacional, siempre que dicho pago se efectúe dentro del plazo máximo de 2 años señalado anteriormente, descontado el monto de restitución del subsidio a pagar.
+Si encontrándose próxima la expiración de la vigencia de la boleta bancaria de garantía, o una póliza de garantía de ejecución inmediata, o un Certificado de Fianza, que cauciona el préstamo, la restitución no se hubiere efectuado, el prestatario deberá renovar la vigencia de tales instrumentos, por el monto adeudado del préstamo; de no hacerlo, aquellos podrán hacerse efectivos. Transcurrido el plazo de 2 años desde el otorgamiento del préstamo, sin que se haya restituido en su totalidad, se harán efectivas las cauciones.

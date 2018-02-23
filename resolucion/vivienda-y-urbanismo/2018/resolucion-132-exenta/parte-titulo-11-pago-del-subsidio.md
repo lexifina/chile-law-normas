@@ -1,0 +1,4 @@
+Título 11: Pago del Subsidio
+17.- Los Certificados de Subsidio correspondientes al DS Nº 1 y al DS Nº 49, ambos de Vivienda y Urbanismo, de 2011; se pagarán según lo dispuesto en los artículos 32 y 33 del DS Nº 1 (V. y U.), de 2011.
+18.- Los Certificados de Subsidio Habitacional correspondientes a beneficiarios que formen parte de estos Proyectos de Integración Social, podrán ser presentados a cobro en un plazo máximo de 18 meses, contados desde la fecha de otorgamiento de la Recepción definitiva Municipal, por parte de la Dirección de Obras Municipales de Salamanca.
+En caso que el Certificado de Subsidio no se encuentre vigente, o que el plazo que le reste sea inferior al plazo para presentar a cobro el subsidio señalado anteriormente, el subsidio se prorrogará automáticamente por un plazo de 12 meses, contados desde la fecha de otorgamiento de la Recepción definitiva Municipal, por parte de la Dirección de Obras Municipales de Salamanca.
