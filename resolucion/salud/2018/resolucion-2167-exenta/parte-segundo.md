@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución entrará en vigencia a contar del primer día hábil posterior a la fecha de su publicación en el Diario Oficial. El Fondo Nacional de Salud pondrá a disposición de los usuarios (prestadores públicos privados y asegurados), la presente resolución a través de su página web, www.fonasa.cl.
