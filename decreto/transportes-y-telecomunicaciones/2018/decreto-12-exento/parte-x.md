@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Cauquenes, VII Región, señal distintiva XQC-588, individualizada en la letra f) de los Vistos, otorgada a sociedad Inversiones, Desarrollos y Telecomunicaciones Limitada, RUT 76.831.230-3.
