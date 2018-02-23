@@ -1,4 +1,4 @@
-1. Exímase conforme a la facultad otorgada en el resuelvo 8º de resolución exenta Nº 5.929 (V. y U.), de fecha 7 de agosto de 2015, del cumplimiento de los siguientes requisitos, condiciones o impedimentos establecidos en el DS Nº 49 (V. y U.), de 2011 , a los 3 beneficiarios damnificados que integrarán el Conjunto Habitacional "San Lorenzo":
+1. Exímase conforme a la facultad otorgada en el resuelvo 8º de resolución exenta Nº 5.929 (V. y U.), de fecha 7 de agosto de 2015, del cumplimiento de los siguientes requisitos, condiciones o impedimentos establecidos en el DS Nº 49 (V. y U.), de 2011, a los 3 beneficiarios damnificados que integrarán el Conjunto Habitacional "San Lorenzo":
 a) Los relativos al ahorro, establecidos en sus Arts. 3 letra c), 37, 38 y 39;
 b) El relativo a contar con Ficha de Protección Social, conforme a su Art. 3 letra g);
 c) Del requisito de presentar declaración de núcleo familiar, establecido en la letra h) del Art. 3;
