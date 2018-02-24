@@ -1,0 +1,6 @@
+# Resolución 127 EXENTA de 2018, Ministerio del Medio Ambiente: AMPLÍA EL PLAZO PARA PRESENTAR LAS POSTULACIONES PARA INTEGRAR LOS COMITÉS OPERATIVOS AMPLIADOS QUE PARTICIPARÁN DE LA ELABORACIÓN DEL DECRETO SUPREMO QUE ESTABLECE METAS DE RECOLECCIÓN Y VALORIZACIÓN Y OTRAS OBLIGACIONES ASOCIADAS DE NEUMÁTICOS Y DEL DECRETO SUPREMO QUE ESTABLECE METAS DE RECOLECCIÓN Y VALORIZACIÓN Y OTRAS OBLIGACIONES ASOCIADAS DE ENVASES Y EMBALAJES, Y REGULA UN SISTEMA DE DEPÓSITO Y REEMBOLSO DE ENVASES DE BEBIDAS RETORNABLES DE UN SOLO USO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1115579&idVersion=2018-02-24>
+- Date: 2018-02-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de febrero de 2018 (2018-02-24); publicada en el Diario Oficial el 24 de febrero de 2018, promulgada el 19 de febrero de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
