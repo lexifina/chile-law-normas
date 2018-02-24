@@ -125,19 +125,20 @@ Los edificios que se construyan, habiliten, cambien de destino, o se regularicen
 Cuando en un mismo proyecto se consulten dos o más destinos, el número total de estacionamientos que se exija será el que resulte de aplicar los estándares correspondientes a cada uno de los destinos.
 Las rampas de acceso y salida de estacionamientos situados a distintos nivel que el de la calzada, deberán consultar, dentro del predio y a partir de la línea oficial, un tramo horizontal de un largo no inferior a 5 m. o 10 m. según se trate de automóviles o buses, camiones y similares respectivamente.
 Con frente a las vías estructurantes establecidas en el artículo N°25 de la presente Ordenanza, cuyos flujos vehiculares sean iguales o superiores a 300 vehículos hora por pista, el emplazamiento de proyectos que generan la obligación de 50 o más unidades de estacionamiento, sólo se autorizará si junto con la respectiva solicitud de aprobación se acompaña un estudio que justifique y resuelva los accesos y salidas de vehículos con sus respectivos flujos, debidamente dimensionados y compatibilizados con los flujos de la red estructurante en que se inserten. Para los efectos de la medición de los flujos se estará a lo dispuesto en la descripción contenida en la Sección 3.404 del Manual de Vialidad Urbana, aprobado por D.S. N° 12, del MINVU, de 1984.
-Tratándose de departamentos ubicados en primer piso, los estacionamientos que se emplacen en ese mismo nivel no podrán adosarse a las ventanas, debiendo mantener una distancia mínima de 5 m de aquellas.
-Además, en los edificios de apartamentos y de oficinas que requieren más de 20 estacionamientos, deberá contemplarse un 15% adicional para visitas, los que podrán ubicarse en el antejardín siempre que no ocupe más del 30% del mismo.
+Tratándose de departamentos ubicados en primer piso, los estacionamientos que se emplacen en ese mismo nivel no podrán adosarse a las ventanas, debiendo mantener una distancia mínima de 5 m de aquellas. Además, en los edificios de apartamentos y de oficinas que requieren más de 20 estacionamientos, deberá contemplarse un 15% adicional para visitas, los que podrán ubicarse en el antejardín siempre que no ocupe más del 30% del mismo.
 Los estándares de estacionamiento serán los que se indican en el cuadro siguiente, según el destino de las edificaciones. Las cifras con decimales se aproximarán al entero superior.
 ESTANDARES DE ESTACIONAMIENTO
 Destino de la edificación Número de estacionamientos
 exigidos
-VIVIENDAS COLECTIVAS O ACOGIDAS A
-LA LEY DE COPROPIEDAD INMOBILIARIA
-- Sociales no se exige
-- De 0 Hasta 50 m2 1 por cada 5 viviendas
-- De más de 50 hasta 100 m2 1 por cada 4 viviendas
-- De más de 100 hasta 150 m2 1 por cada vivienda
-- Sobre 150 m2 2 por cada vivienda
+VIVIENDAS COLECTIVAS O ACOGIDAS A LA LEY DE COPROPIEDAD INMOBILIARIA
+- Sociales Se exige lo establecido en
+la ley N° 19.537 de
+Copropiedad Inmobiliaria
+1 por cada 2 viviendas
+- De 0 hasta 50 m2 3 por cada vivienda
+- De más de 50 hasta 100 m2 3 por cada vivienda
+- De más de 100 hasta 150 m2 3 por cada vivienda
+- Sobre 150 m2 3 por cada vivienda
 EQUIPAMIENTO DE SALUD
 - Unidades Hospitalización 0,2 por cada cama
 - Unidades de tratamiento 1 por cada 120 m2 útiles
@@ -163,8 +164,7 @@ espectadores
 - Canchas de football, rugby 2 por cada cancha
 - Piscinas 1 por cada 12 m2 de
 piscina
-EQUIPAMIENTO TURISTICO Y DE
-ESPARCIMIENTO
+EQUIPAMIENTO TURISTICO Y DE ESPARCIMIENTO
 - Cines, teatros, auditorios 1 por cada 50
 espectadores
 - Restaurantes, discotecas 1 por cada 75 m2 útiles
@@ -195,8 +195,7 @@ automóviles, Estación de
 Servicio Automotriz. 1 por cada 150 m2 de
 recinto con un mínimo
 de 3.
-SERVICIOS PUBLICOS, PROFESIONALES
-Y ARTESANALES
+SERVICIOS PUBLICOS, PROFESIONALES Y ARTESANALES
 - Oficinas en general 1 por cada 50 m2 útiles
 con mínimo 3
 estacionamientos.
@@ -264,8 +263,7 @@ Se consideran Talleres:
 Aquellos que no ocupen más de 10 operarios ni tengan una superficie superior a 200 m2 construidos. Los que exceden esos límites serán considerados como actividades de Servicio de Carácter Similar al Industrial o Actividad Industrial. Esta disposición constituye una exigencia adicional a lo establecido en el artículo 1.1.2 de la Ordenanza General de Urbanismo y Construcciones.
 Garage:
 Los talleres de reparación de vehículos y garajes mecánicos deberán, adicionalmente a la superficie construida, disponer de un patio mínimo libre de 200 m2. La clasificación de las actividades productivas, inofensivas, molestas, insalubres o peligrosas, será efectuada por el Servicio de Salud del Medio Ambiente (SESMA) de la Región Metropolitana, de conformidad a lo dispuesto en el artículo 83 del Código Sanitario, D.F.L. N° 725 de 1968, del Ministerio de Salud Pública, modificado por la Ley 18.796 publicada en el Diario Oficial de 24 de Mayo de 1989.
-Artículo 17° Establecimientos de Venta Minorista de Combustibles Líquidos y Centros de Servicio Automotriz.
-Las normas para el funcionamiento de estos establecimientos serán las establecidas en el artículo 7.1.3 de la Ordenanza del P.R.M.S.
+Artículo 17° Establecimientos de Venta Minorista de Combustibles Líquidos y Centros de Servicio Automotriz. Las normas para el funcionamiento de estos establecimientos serán las establecidas en el artículo 7.1.3 de la Ordenanza del P.R.M.S.
 Se entiende por Establecimientos de Venta Minorista de Combustibles Líquidos a los locales destinados principalmente al expendio de bencina, petróleo diesel, parafinas, lubricantes y otros productos de similar naturaleza y que generan desplazamiento de vehículos.
 Los Centros de Servicios Automotriz son los locales destinados al expendio de bencina, petróleos diesel, parafinas y lubricantes y otros productos de similar naturaleza y que además en lo que corresponda presta servicios de lavado, lubricación y/o diagnóstico automotriz o locales que prestan sólo estos últimos servicios.
 Las actividades comerciales de venta minorista de petróleo, bencina, parafina, lavado, lubricación, engrase y/o diagnóstico automotriz deberán emplazarse en predios de superficie mínima de 1.000 m2 y podrán ubicarse sólo en las zonas ZU-2, ZU-3, ZU-6 y ZU-9 cumpliendo además en lo que corresponda con las disposiciones de Art. 7.1.3.4 de la Ordenanza del Plan Regulador Metropolitano de Santiago.
@@ -313,32 +311,19 @@ B. USOS DE SUELO PROHIBIDOS.
 - Equipamiento de:
 ° Salud: Cementerios, crematorios, hospitales
 ° Deporte: Estadios, medialunas, coliseos
-° Esparcimiento: Hipódromos, circos, parques de
-entretenciones, casinos
-° Comercio: Grandes tiendas, terminales de
-distribución, venta minorista combustible
-líquido y centros de servicio automotriz.
+° Esparcimiento: Hipódromos, circos, parques de entretenciones, casinos
+° Comercio: Grandes tiendas, terminales de distribución, venta minorista combustible líquido y centros de servicio automotriz.
 ° Seguridad
-- Actividades productivas y de servicio de carácter
-similar al industrial inofensivas, molestas o
-peligrosas
-- Infraestructura: De transporte, sanitaria y
-energética.
+- Actividades productivas y de servicio de carácter similar al industrial inofensivas, molestas o peligrosas
+- Infraestructura: De transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 7.
 A: aislado
-O.G.U.C : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C : Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
-- El desarrollo del centro cívico será supervisado
-por el Municipio y evaluado de acuerdo a las
-normas antes señaladas.
-- En los predios que enfrentan a Gran Avenida José
-Miguel Carrera no se exigirá antejardín.
-- En relación con la ocupación del suelo, el área
-libre resultante de la aplicación del porcentaje
-respectivo, podrá usarse para estacionamiento en
-un 50%.
+- El desarrollo del centro cívico será supervisado por el Municipio y evaluado de acuerdo a las normas antes señaladas.
+- En los predios que enfrentan a Gran Avenida José Miguel Carrera no se exigirá antejardín.
+- En relación con la ocupación del suelo, el área libre resultante de la aplicación del porcentaje respectivo, podrá usarse para estacionamiento en un 50%.
 ZONA ZU - 2 Preferentemente Comercial
 A. USOS DE SUELO PERMITIDOS
 - Vivienda, sólo en pisos superiores.
@@ -359,32 +344,21 @@ B. USOS DE SUELO PROHIBIDOS
 - Equipamiento de:
 ° Salud: Cementerios, crematorios
 ° Deporte: Estadios, medialunas, coliseos
-° Esparcimiento: Hipódromos, circos, parques
-de entretenciones, casinos
+° Esparcimiento: Hipódromos, circos, parques de entretenciones, casinos
 ° Seguridad: Bases militares, cuarteles, cárceles
-- Actividades productivas y de servicio de carácter
-similar al industrial inofensivas, molestas o
-peligrosas
-- Infraestructura: De transporte, sanitaria y
-energética.
+- Actividades productivas y de servicio de carácter similar al industrial inofensivas, molestas o peligrosas
+- Infraestructura: De transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 7.
 A: aislado P: pareado C: continuo
-O.G.U.C. : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C. : Ordenanza General de Urbanismo y Construcciones.
 D.- DISPOSICIONES COMPLEMENTARIAS:
 - Densidad mínima: 200 Hab/has.
-- Sobre los 9 m. de altura el sistema de
-agrupamiento será aislado.
-- La profundidad de la continuidad puede ser hasta
-de un 70% del fondo del predio.
-- El porcentaje correspondiente a área libre podrá
-utilizarse para estacionamiento.
-- Las propiedades que enfrenten la gran Avda.
-J.M. Carrera están exentas de cumplir con la
-normativa de antejardín.
-- Las construcciones pareadas no podrán sobrepasar
-los 3 pisos.
+- Sobre los 9 m. de altura el sistema de agrupamiento será aislado.
+- La profundidad de la continuidad puede ser hasta de un 70% del fondo del predio.
+- El porcentaje correspondiente a área libre podrá utilizarse para estacionamiento.
+- Las propiedades que enfrenten la gran Avda. J.M. Carrera están exentas de cumplir con la normativa de antejardín.
+- Las construcciones pareadas no podrán sobrepasar los 3 pisos.
 ZONA ZU - 3 RenovaciOn Mixta.
 A. USOS DE SUELO PERMITIDOS
 - Vivienda.
@@ -405,25 +379,17 @@ B. USOS DE SUELO PROHIBIDOS
 - Equipamiento de:
 ° Salud: Cementerios, crematorios
 ° Deporte: Estadios, medialunas, coliseos
-° Esparcimiento: Hipódromos, circos, parques
-de entretenciones, casinos
+° Esparcimiento: Hipódromos, circos, parques de entretenciones, casinos
 ° Seguridad: Bases militares, cuarteles, cárceles
-- Actividades productivas y de servicio de carácter
-similar al industrial inofensivas, molestas o
-peligrosas
-- Infraestructura: de transporte, sanitaria y
-energética.
+- Actividades productivas y de servicio de carácter similar al industrial inofensivas, molestas o peligrosas
+- Infraestructura: de transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 8.
 A: aislado P: pareado
-O.G.U.C. : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C. : Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
 - Densidad mínima: 300 Hab/ há.
-- Los estacionamientos a nivel de 1º piso sólo
-podrán usar el 50 % del área libre y no podrán
-acercarse a menos de 5 metros de las fachadas
-de los edificios de apartamentos.
+- Los estacionamientos a nivel de 1º piso sólo podrán usar el 50 % del área libre y no podrán acercarse a menos de 5 metros de las fachadas de los edificios de apartamentos.
 ZONA ZU - 4 Renovación Residencial.
 A. USOS DE SUELO PERMITIDOS
 - Vivienda.
@@ -441,50 +407,26 @@ B. USOS DE SUELO PROHIBIDOS
 - Equipamiento de:
 ° Salud: Cementerios, crematorios, hospitales
 ° Educación: Universidades
-° Culto y Cultura: Catedrales, santuarios,
-museos, salas de concierto, teatros,
-auditoriums
-° Deporte: Estadios, centros deportivos,
-medialunas, coliseos, gimnasios, piscinas
-° Comercio: Centros comerciales, supermercados,
-grandes tiendas, terminales de distribución,
-mercados, servicentros, playas y edificios
-de estacionamiento, teatros, restaurants,
-discotecas, hoteles, moteles, quintas de
-recreo, cabarets, juegos electrónicos, ventas
-minoristas de combustibles líquidos y centro
-de servicio automotriz.
+° Culto y Cultura: Catedrales, santuarios, museos, salas de concierto, teatros, auditoriums
+° Deporte: Estadios, centros deportivos, medialunas, coliseos, gimnasios, piscinas
+° Comercio: Centros comerciales, supermercados, grandes tiendas, terminales de distribución, mercados, servicentros, playas y edificios de estacionamiento, teatros, restaurants, discotecas, hoteles, moteles, quintas de recreo, cabarets, juegos electrónicos, ventas minoristas de combustibles líquidos y centro de servicio automotriz.
 ° Seguridad: Bases militares, cuarteles, cárceles
 ° Servicios
 ° Esparcimiento
 ° Científico
-- Actividades productivas y de servicio de carácter
-similar al industrial inofensivas, molestas o
-peligrosas
-- Infraestructura: De transporte, sanitaria, y
-energética.
+- Actividades productivas y de servicio de carácter similar al industrial inofensivas, molestas o peligrosas
+- Infraestructura: De transporte, sanitaria, y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 8.
 A: aislado P: pareado C: Continuo
-O.G.U.C.: Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C.: Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
 - Densidad mínima: 500 hab/há.
-- Los antejardines no pueden utilizarse para
-estacionamientos de vehículos.
-- Los estacionamientos a nivel de terreno no podrán
-ocupar más del 20% del área libre.
-- Los sitios en que se instale equipamiento
-comercial deberán tener una superficie mínima de
-500 m2 y cumplir la norma de estacionamiento
-señalada en el Art. 12.
+- Los antejardines no pueden utilizarse para estacionamientos de vehículos.
+- Los estacionamientos a nivel de terreno no podrán ocupar más del 20% del área libre.
+- Los sitios en que se instale equipamiento comercial deberán tener una superficie mínima de 500 m2 y cumplir la norma de estacionamiento señalada en el Art. 12.
 SUBSECTOR A
-- En este subsector, son aplicables, además, las
-normas de restricción aérea para las áreas "b" y
-"f", según el señalado D.S.N. Nº 146, el plano
-D.G.A.C. PP91-01 y lo dispuesto en el artículo
-8.4.1.3 del P.R.M.S indicados en la letra c) del
-presente artículo.
+- En este subsector, son aplicables, además, las normas de restricción aérea para las áreas "b" y "f", según el señalado D.S.N. Nº 146, el plano D.G.A.C. PP91-01 y lo dispuesto en el artículo 8.4.1.3 del P.R.M.S indicados en la letra c) del presente artículo.
 ZONA ZU - 5 Residencial, Baja Densidad.
 A. USOS DE SUELO PERMITIDOS
 - Vivienda.
@@ -504,58 +446,30 @@ B. USOS DE SUELO PROHIBIDOS
 - Equipamiento de:
 ° Salud: Cementerios, crematorios, hospitales
 ° Educación: Universidades
-° Culto y Cultura: Catedrales, santuarios,
-museos, salas de concierto, teatros,
-auditoriums
-° Deporte: Estadios, centros deportivos,
-medialunas, coliseos
-° Comercio: Centros comerciales, supermercados,
-grandes tiendas, terminales de distribución,
-mercados, servicentros, hoteles, moteles,
-quintas de recreo, discotecas, cabarets, ventas
-minoristas de combustibles líquidos y centro
-de servicio automotriz.
-° Esparcimiento: Hipódromos, circos, parques de
-entretenciones, casinos.
+° Culto y Cultura: Catedrales, santuarios, museos, salas de concierto, teatros, auditoriums
+° Deporte: Estadios, centros deportivos, medialunas, coliseos
+° Comercio: Centros comerciales, supermercados, grandes tiendas, terminales de distribución, mercados, servicentros, hoteles, moteles, quintas de recreo, discotecas, cabarets, ventas minoristas de combustibles líquidos y centro de servicio automotriz.
+° Esparcimiento: Hipódromos, circos, parques de entretenciones, casinos.
 ° Seguridad: Bases militares, cuarteles, cárceles
-° Servicios: Ministerios, intendencias, cortes
-de justicia, servicios artesanales, garajes,
-talleres.
+° Servicios: Ministerios, intendencias, cortes de justicia, servicios artesanales, garajes, talleres.
 ° Científico
-- Actividades productivas y de servicio de carácter
-similar al industrial inofensivas, molestas o
-peligrosas
-- Infraestructura: De transporte, sanitaria y
-energética.
+- Actividades productivas y de servicio de carácter similar al industrial inofensivas, molestas o peligrosas
+- Infraestructura: De transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 8.
 A: aislado P: pareado C: continuo
-O.G.U.C : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C : Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
 - Densidad mínima en general: 160 Hab/Há.
-- Densidad máxima en el sector afectado por el área
-de restricción aérea graficada en plano
-P.R.C. -3 del aeródromo El Bosque (entre Inés
-Rivas y Trinidad Ramírez): 100 Hab/Há.
-- Los terrenos para equipamiento comercial deberán
-disponer de un patio mínimo de 100 m2 para carga
-y descarga de los camiones proveedores.
-- Los sitios en que se instale equipamiento,
-tendrán una superficie mínima de 500 m2 y deberán
-enfrentar calles de un ancho mínimo de 15 mts.
+- Densidad máxima en el sector afectado por el área de restricción aérea graficada en plano P.R.C. -3 del aeródromo El Bosque (entre Inés Rivas y Trinidad Ramírez): 100 Hab/Há.
+- Los terrenos para equipamiento comercial deberán disponer de un patio mínimo de 100 m2 para carga y descarga de los camiones proveedores.
+- Los sitios en que se instale equipamiento, tendrán una superficie mínima de 500 m2 y deberán enfrentar calles de un ancho mínimo de 15 mts.
 SUBSECTOR A
-- En este subsector, son aplicables, además, las
-normas de restricción aérea para las áreas "b"
-y "f", según el señalado D.S.N. Nº 146, el plano
-D.G.A.C. PP91-01 y lo dispuesto en el artículo
-8.4.1.3 del P.R.M.S indicados en la letra c) del
-presente artículo.
+- En este subsector, son aplicables, además, las normas de restricción aérea para las áreas "b" y "f", según el señalado D.S.N. Nº 146, el plano D.G.A.C. PP91-01 y lo dispuesto en el artículo 8.4.1.3 del P.R.M.S indicados en la letra c) del presente artículo.
 ZONA ZU - 6 Industria INOFENSIVA.
 A. USOS DE SUELO PERMITIDOS
 - Vivienda.
-- Actividades productivas y servicio de carácter
-similar al industrial inofensivas.
+- Actividades productivas y servicio de carácter similar al industrial inofensivas.
 - Equipamiento de:
 ° Social
 ° Deporte
@@ -569,23 +483,18 @@ B. USOS DE SUELO PROHIBIDOS
 ° Salud
 ° Educación
 ° Culto y Cultura
-° Servicios: Servicios profesionales, públicos
-o privados
+° Servicios: Servicios profesionales, públicos o privados
 ° Deporte: Estadios, medialunas, coliseos
-° Comercio: Terminales de distribución, playas
-y edificios de estacionamiento
+° Comercio: Terminales de distribución, playas y edificios de estacionamiento
 ° Esparcimiento
 ° Seguridad: Bases militares, cuarteles, cárceles
-- Actividades productivas y de servicio de carácter
-similar al industrial molestas o peligrosas
+- Actividades productivas y de servicio de carácter similar al industrial molestas o peligrosas
 - Guarderías o depósito de camiones
-- Infraestructura: De transporte, sanitaria y
-energética.
+- Infraestructura: De transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 9.
 A: aislado
-O.G.U.C. : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C. : Ordenanza General de Urbanismo y Construcciones.
 ZONA ZU - 7 mixta de talleres y viviendas.
 A. USOS DE SUELO PERMITIDOS
 - Vivienda
@@ -601,54 +510,31 @@ A. USOS DE SUELO PERMITIDOS
 ° Seguridad
 - Áreas verdes
 - Espacios Públicos
-- Actividades productivas y servicios de carácter
-similar al industrial inofensivas.
+- Actividades productivas y servicios de carácter similar al industrial inofensivas.
 B. USOS DE SUELO PROHIBIDOS
 - Equipamiento de:
-° Salud: Cementerios, crematorios, hospitales,
-clínicas
+° Salud: Cementerios, crematorios, hospitales, clínicas
 ° Educación: Universidades, liceos, institutos
-° Culto y Cultura: Catedrales, santuarios,
-museos, salas de concierto, teatros,
-auditóriums
-° Servicios: Ministerios, intendencias, cortes
-de justicia, juzgados, municipios
+° Culto y Cultura: Catedrales, santuarios, museos, salas de concierto, teatros, auditóriums
+° Servicios: Ministerios, intendencias, cortes de justicia, juzgados, municipios
 ° Deporte: Estadios, medialunas, coliseos
-° Comercio: Venta minorista combustibles líquidos
-y centros de servicio automotriz.
-° Esparcimiento: Hipódromos, circos, parques
-de entretenciones
+° Comercio: Venta minorista combustibles líquidos y centros de servicio automotriz.
+° Esparcimiento: Hipódromos, circos, parques de entretenciones
 ° Seguridad: Bases militares, cuarteles, cárceles
 ° Científico
-- Actividades productivas y de servicio de carácter
-similar al industrial molestas o peligrosas
+- Actividades productivas y de servicio de carácter similar al industrial molestas o peligrosas
 - Guarderías o depósito de camiones
-- Infraestructura: De transporte, sanitaria y
-energética.
+- Infraestructura: De transporte, sanitaria y energética.
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 9.
 A: aislado
-O.G.U.C. : Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C. : Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
-- Las guarderías o depósitos de vehículos sólo
-podrán instalarse en predios superiores a 1000
-m2 y frente a calles de 20 o más metros de ancho.
-En caso de enfrentar dos calles deberán acceder
-y salir por aquella de 20 m.
-- El sistema de agrupamiento de las viviendas será
-siempre el aislado. Los talleres deberán
-mantenerse aislados de las viviendas colindantes,
-pero podrán construirse pareados o continuos
-entre ellos siempre que cumplan con las normas
-de prevención contra incendios.
+- Las guarderías o depósitos de vehículos sólo podrán instalarse en predios superiores a 1000 m2 y frente a calles de 20 o más metros de ancho.
+En caso de enfrentar dos calles deberán acceder y salir por aquella de 20 m.
+- El sistema de agrupamiento de las viviendas será siempre el aislado. Los talleres deberán mantenerse aislados de las viviendas colindantes, pero podrán construirse pareados o continuos entre ellos siempre que cumplan con las normas de prevención contra incendios.
 SUBSECTOR A
-- En este subsector, son aplicables, además, las
-normas de restricción aérea para las áreas "b"
-y "f", según el señalado D.S.N. Nº 146, el plano
-D.G.A.C. PP91-01 y lo dispuesto en el artículo
-8.4.1.3 del P.R.M.S indicados en la letra c)
-del presente artículo.
+- En este subsector, son aplicables, además, las normas de restricción aérea para las áreas "b" y "f", según el señalado D.S.N. Nº 146, el plano D.G.A.C. PP91-01 y lo dispuesto en el artículo 8.4.1.3 del P.R.M.S indicados en la letra c) del presente artículo.
 ZONA ZU - 8 ZONA DEPORTIVA Y RECREATIVA.
 A. USOS DE SUELO PERMITIDOS
 - Equipamiento de:
@@ -661,24 +547,15 @@ B. USOS DE SUELO PROHIBIDOS
 C. CUADRO DE NORMAS URBANISTICAS Y DE EDIFICACION:
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 9.
 A: aislado
-O.G.U.C.: Ordenanza General de Urbanismo y
-Construcciones.
+O.G.U.C.: Ordenanza General de Urbanismo y Construcciones.
 D. DISPOSICIONES COMPLEMENTARIAS:
-- Las canchas deportivas, piscinas y graderías de
-público no se contabilizan para el cálculo de la
-ocupación del suelo.
+- Las canchas deportivas, piscinas y graderías de público no se contabilizan para el cálculo de la ocupación del suelo.
 ZONA ZU - 9 INDUSTRIAL EXCLUSIVA.
 A. USOS DE SUELO PERMITIDOS.
-- Industrias, talleres, almacenamiento y
-actividades de servicio de carácter similar al
-Industrial molestas existentes acogidas a lo
-dispuesto en el artículo 6.1.3.4 de la Ordenanza
-del Plan Regulador Metropolitano de Santiago
-(PRMS) o inofensivas.
+- Industrias, talleres, almacenamiento y actividades de servicio de carácter similar al Industrial molestas existentes acogidas a lo dispuesto en el artículo 6.1.3.4 de la Ordenanza del Plan Regulador Metropolitano de Santiago (PRMS) o inofensivas.
 - Equipamiento de:
 ° Servicios de salud de atención ambulatoria
-° Educación de formación técnico - profesional
-y jardines infantiles
+° Educación de formación técnico - profesional y jardines infantiles
 ° Culto
 ° Servicios
 ° Social
@@ -686,10 +563,7 @@ y jardines infantiles
 ° Comercio
 ° Seguridad
 ° Científico
-- Actividades Complementarias al transporte
-molestas existentes acogidas a lo dispuesto
-en el articulo 6.1.3.4 de la Ordenanza del
-P.R.M.S. o inofensivas.
+- Actividades Complementarias al transporte molestas existentes acogidas a lo dispuesto en el articulo 6.1.3.4 de la Ordenanza del P.R.M.S. o inofensivas.
 - Vivienda de cuidador
 - Áreas verdes
 - Espacios públicos
@@ -701,8 +575,7 @@ B. USOS PROHIBIDOS.
 ° Cultura
 ° Esparcimiento
 - Vivienda, salvo la señalada como permitida.
-- Infraestructura de transporte, sanitaria y
-energética.
+- Infraestructura de transporte, sanitaria y energética.
 CONDICIONES DE EDIFICACION Y URBANIZACION.
 VER DIARIO OFICIAL DE 07.08.2004, PÁGINA 10.
 ( * ) De la superficie no construida, sin perjuicio de que se instalen en el borde del sitio, manteniendo expedito el tráfico de emergencia.
