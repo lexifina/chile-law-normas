@@ -111,8 +111,11 @@ Excepcionalmente y sólo para el caso de los proyectos específicos que se consi
 - Postulación electrónica (digital): La organización ingresará la postulación vía página web, eligiendo la opción "Digital", la que permite enviar toda la documentación indicada en las presentes Bases (revisar por tipo de proyecto), y generar una ficha de postulación. Será responsabilidad de la organización que los documentos sean legibles y estén completos.
 - Postulación Semi-Presencial: La organización ingresará la postulación vía página web, eligiendo la opción "semi-presencial", la que permite generar una ficha de postulación, que será enviada automáticamente a la plataforma del fondo social y al mail dispuesto por la organización, una vez recibida la ficha debe enviarla a las oficinas del Fondo Social juntamente con los antecedentes del proyecto. El plazo máximo para la fecha de envío de estos antecedentes, será de 5 días hábiles contados desde la fecha del registro del formulario electrónico, esto se verificará con timbre de envío o recepción directa por el Fondo Social. Toda la documentación enviada debe tener fecha de emisión anterior o igual al día de la postulación; si la organización envía a la Gobernación o Intendencia correspondiente sus antecedentes, se considerará la fecha que estipule cada Servicio como recepción del documento. Si cualquiera de las condiciones antes mencionadas no se cumpliera, el proyecto quedará en estado "Rechazado sin documentación".
 Al finalizar la postulación el sistema arrojará automáticamente un NÚMERO DE POSTULACIÓN, el que permitirá su identificación y consulta durante todo el proceso
-2.3 PLAZOS DE POSTULACIÓ
+2.3 PLAZOS DE POSTULACIÓN
 El plazo para ingresar proyectos al Fondo Social:
+COMPOSICIÓN APERTURA DE POSTULACIONES CIERRE DE POSTULACIONES
+FONDES Lunes 26 de febrero de 2018 Viernes 25 de mayo a las 23:59 horas
+FONDO NACIONAL Lunes 26 de febrero de 2018 Viernes 25 de mayo a las 23:59 horas
 Excepcionalmente, podrán existir nuevas convocatorias de postulación del Fondo Social, según lo establezca el Subsecretario del Interior, en el ejercicio de su facultad de administrador de estos Fondos y teniendo en consideración razones como emergencias nacionales, transferencia de recursos provenientes de otra administración del Estado y/o un número insuficiente de proyectos postulados, aprobados o de proyectos que califiquen para ser admitidos a tramitación, entre otras, debidamente establecidos en la resolución correspondiente.
 2.4 OTRAS DISPOSICIONES
 De las consultas a la postulación
@@ -178,9 +181,9 @@ Los requisitos exigidos para acreditar el lugar de funcionamiento de la organiza
 -Dominio: Copia de inscripción de dominio con certificado de dominio vigente, ambos deberán ser emitidos por el conservador respectivo con 120 días de anticipación a la fecha de la postulación.
 -Comodato: Tanto el comodante como el comodatario deberán ser personas jurídicas. En el caso de personas jurídicas de derecho privado, el contrato debe estar suscrito ante notario.
 Dicho contrato deberá contener la individualización de las partes (debe indicar claramente el nombre de quien otorga el comodato y el nombre de la organización beneficiada), bien inmueble objeto del comodato (indicar claramente qué bien se entrega en comodato y su dirección), plazo de duración (tiempo que durará el préstamo), y que dicho acuerdo de voluntades se realice a título gratuito (no debe existir un pago en dinero por este comodato).
-1.- Si el contrato de comodato es celebrado por un organismo público, se debe acompañar el acto administrativo que lo aprueba. Solicitar acta del consejo y decreto municipal que aprueba otorgamiento del comodato.
-2.- Si el comodato es de fecha inferior a un año, considerando la fecha de postulación al proyecto, se deberá presentar sólo la copia del contrato de comodato.
-3.- Si el comodato es de fecha superior a un año, se deberá acompañar al contrato, una carta simple emitida por el comodante en donde certifique que el comodato se encuentra vigente, además de acreditar su calidad de representación legal.
+1.- Si el contrato de comodato es celebrado por un organismo público, se debe acompañar el acto administrativo que lo aprueba, en el caso que dicho comodato es de fecha superior a un año, se deberá acompañar al contrato carta emitida por la autoridad competente que acredite la vigencia del comodato.
+2.- En el caso de organismos privados, si el comodato es de fecha inferior a un año, considerando la fecha de postulación al proyecto, se deberá presentar sólo copia del contrato de comodato, en caso contrario, si el comodato es de fecha superior a un año, se deberá acompañar al contrato, una carta simple emitida por el representante legal de la organización comodante en donde certifique que el comodato se encuentra vigente, debiendo acreditar su representación.
+.
 Otro título de uso del bien raíz, sólo cuando la institución que otorga los derechos sea un órgano público: Se deberá adjuntar el acto administrativo (decreto o resolución) que lo autorice (no sirve anexo 2).
 3.3.6.1 Casos especiales:
 - Para los casos de inversión social o deportiva, a ejecutarse en inmuebles que constituyan bienes comunes, de acuerdo lo señalado en lasleyes N°s. 15.020 Min. Hacienda (ReformaAgraria), 16.640 Min. Agricultura (Ref. Agraria) y 19.253 Min. Planificación y Cooperación (Ley Indígena), la certificación respecto de su tenencia o posesión será efectuada por el alcalde de la Municipalidad respectiva.
@@ -262,9 +265,9 @@ La acreditación del lugar de funcionamiento dependerá del título que se invoq
 -Dominio: Copia de inscripción de dominio con certificado de dominio vigente, ambos documentos deberán ser emitidos por el conservador respectivo con 120 días de anticipación a la fecha de la postulación.
 -Comodato: Tanto el comodante como el comodatario deberán ser personas jurídicas. En el caso de personas jurídicas de derecho privado, el contrato debe estar suscrito ante notario.
 Dicho contrato deberá contener la individualización de las partes (debe indicar claramente el nombre de quien otorga el comodato y el nombre de la organización beneficiada), bien inmueble objeto del comodato (indicar claramente qué bien se entrega en comodato y su dirección), plazo de duración (tiempo que durará el préstamo), y que dicho acuerdo de voluntades se realice a título gratuito (No debe existir un pago en dinero por este comodato).
-1.- Si el contrato de comodato es celebrado por un organismo público, se debe acompañar el acto administrativo que lo aprueba.
-2.- Si el comodato es de fecha inferior a un año, considerando la fecha de postulación al proyecto, se deberá presentar sólo la copia del contrato de comodato.
-3.- Si el comodato es de fecha superior a un año, se deberá acompañar al contrato, una carta simple emitida por el comodante en donde certifique que el comodato se encuentra vigente, además deberá acreditar su representación legal.
+1.- Si el contrato de comodato es celebrado por un organismo público, se debe acompañar el acto administrativo que lo aprueba, en el caso que dicho comodato es de fecha superior a un año, se deberá acompañar al contrato carta emitida por la autoridad competente que acredite la vigencia del comodato.
+2.- En el caso de organismos privados, si el comodato es de fecha inferior a un año, considerando la fecha de postulación al proyecto, se deberá presentar sólo copia del contrato de comodato, en caso contrario, si el comodato es de fecha superior a un año, se deberá acompañar al contrato, una carta simple emitida por el representante legal de la organización comodante en donde certifique que el comodato se encuentra vigente, debiendo acreditar su representación.
+.
 Otro título de uso del bien raíz, sólo cuando la institución que otorga los derechos sea un órgano público: Se deberá adjuntar el acto administrativo (decreto o resolución) que lo autorice (no sirve anexo 2).
 4.3.6.3.1 Casos especiales:
 - Para los casos de inversión social o deportiva, a ejecutarse en inmuebles que constituyan bienes comunes, de acuerdo lo señalado en lasleyes N°s. 15.020 Min. Hacienda (ReformaAgraria), 16.640 Min. Agricultura (Ref. Agraria) y 19.253 Min. Planificación y Cooperación (Ley Indígena), la certificación respecto de su tenencia o posesión será efectuada por el Alcalde de la Municipalidad respectiva.
@@ -300,7 +303,7 @@ ANTECEDENTES OBLIGATORIOS A TODO PROYECTO:
 -Copia de cédula de identidad del representante legal
 -Copia RUT organización
 -Acreditación de Lugar, mediante comodato, dominio u otro título de uso
--Presupuestos mínimo 2 (Anexos N° 2, página web)
+-Presupuestos mínimo 2 (Anexos Nº 2.1 y Nº 2.2, página web)
 ANTECEDENTES OBLIGATORIOS DE INFRAESTRUCTURA:
 -Especificaciones Técnicas (Anexo N° 3 página web)
 -Planimetría (Anexos N° 4, y página web)
@@ -312,7 +315,8 @@ ANTECEDENTES ADICIONALES
 -Inscripción ley 19.862 Receptores de Fondos Públicos (requisito obligatorio para recibir fondos) Copia de libreta bancaria de la organización postulante, sea cuenta de ahorro, vista o Corriente.
 5.3 DETALLE REQUISITOS OBLIGATORIOS POSTULACIÓN / ANTECEDENTES COMUNES A TODO PROYECTO:
 5.3.1. DECLARACIÓN JURADA SIMPLE
-Declaración Jurada simple firmada por la Directiva de la organización postulante (Representante legal, Secretario/a y Tesorero/a), en la que se declara el conocimiento y aceptación del proyecto postulado y de las Instrucciones del Fondo Social 2018, según el formato disponible en el Anexo N° 1. Sólo podrá exceptuarse la firma de toda la directiva, en casos específicos y justificados, por ejemplo: Organizaciones que hayan delegado funciones en una persona específica en su reglamento de atribución de funciones, Municipalidades u otros organismos públicos, etc.)
+Declaración Jurada simple firmada por el Representante Legal de la organización postulante, en la que se declara el conocimiento y aceptación del proyecto postulado y de las Instrucciones del Fondo Social 2018, según el formato disponible en el Anexo Nº 1.
+Sólo podrá exceptuarse la firma de toda la directiva, en casos específicos y justificados, por ejemplo: Organizaciones que hayan delegado funciones en una persona específica en su reglamento de atribución de funciones, Municipalidades u otros organismos públicos, etc.)
 5.3.2. CERTIFICADO DE VIGENCIA PERSONALIDAD JURÍDICA Y DIRECTORIO
 Este Certificado debe ser extendido por el organismo o funcionario competente, durante el año de la fecha de postulación del proyecto. Además, el documento debe señalar el nombre, número de cédula de identidad de los integrantes de la directiva de la organización y la fecha desde y/o hasta la cual ésta se encuentra vigente.
 Si el documento no cuenta con la fecha de vigencia del período de directiva, se aceptará la copia del Acta de la última elección de la directiva, la cual debe contar con el timbre de recepción municipal, y sólo servirá para acreditar el plazo de vigencia de ésta. En ningún caso acreditará la vigencia de la Personalidad Jurídica de la Organización.
@@ -362,7 +366,7 @@ Nota: Independientemente del caso particular cuyo lugar de funcionamiento se pre
 5.4 DETALLE REQUISITOS POSTULACIÓN / ANTECEDENTES OBLIGATORIOS PARA PROYECTOS DE INFRAESTRUCTURA:
 Adicionalmente a lo requerido obligatoriamente para todo proyecto, para la postulación de proyectos de infraestructura se exigirá lo siguiente:
 IMPORTANTE: DE NO ADJUNTAR ALGUNO DE LOS DOCUMENTOS SEÑALADOS A CONTINUACIÓN, LOS PROYECTOS SERÁN AUTOMÁTICAMENTE DECLARADOS COMO 'NO VÁLIDOS', SIN DERECHO A RÉPLICA POR PARTE DE LAS ORGANIZACIONES.
-5.4.1. PRESUPUESTOS: VER ANEXO N° 2 - INFRA
+5.4.1. PRESUPUESTOS: VER ANEXO N° 2.1 y 2.2 - INFRA
 Organismos Privados (Organizaciones comunitarias, Juntas de Vecinos, Corporaciones, etc.):
 Se deberán adjuntar dos (2) presupuestos por obra vendida. De no enviar ambos antecedentes, el proyecto será declarado "No Válido", sin derecho alguno a réplica por parte de las organizaciones postulantes.
 Los presupuestos deberán estar emitidos por contratistas que posean su situación tributaria al día (iniciación de actividades, giro respectivo a las obras y primera categoría tributaria). Los dos contratistas deben estar debidamente individualizados en los presupuestos (indicando claramente el contratista seleccionado), señalando su nombre, firma y RUT). Ambos presupuestos deben corresponder al mismo proyecto, ser comparables entre sí (Deberán señalar la misma numeración y descripción de Ítems o partidas).
@@ -413,7 +417,7 @@ La organización deberá enviar fotografías claras del lugar en el que se ejecu
 -Proyectos de construcción de sedes sociales u otras infraestructuras sociales: Se solicita adjuntar Certificado de Zonificación o Certificado de Informes Previos (en el que se indiquen los Usos de suelo permitidos) u otro antecedente emitido por la Dirección de Obras Municipales, en el que se señale claramente que es factible ejecutar el proyecto en el terreno presentado por la organización.
 -Proyectos que contemplen la construcción, mejoramiento o ampliación de un sistema de agua potable rural (APR): Ver Anexo N° 5 - INFRA.
 - Requisitos comunes a todo APR:
--Para la postulación de APR, se debe considerar proyectos cuyos montos fluctúen entre $2.000.000 y $30.000.000.- No se considera la adquisición exclusivamente de materiales, por lo que, en todo caso, deberá postularse el proyecto como obra vendida.
+-Para la postulación de APR, se debe considerar proyectos cuyos montos fluctúen entre $2.000.000 y 28.000.000.- No se considera la adquisición exclusivamente de materiales, por lo que, en todo caso, deberá postularse el proyecto como obra vendida.
 -Se deben considerar en los presupuestos los costos asociados a la tramitación y obtención de la Resolución Sanitaria que aprueba el proyecto emitida por el Servicio de Salud del Ambiente correspondiente, en el caso que proceda. La entrega del certificado al Fondo Social se hará exigible en la rendición de cuentas, una vez ejecutado el proyecto. En el caso de que el proyecto contemple el mejoramiento o ampliación de APR ya construido, se considerará la Resolución Sanitaria ya existente.
 -Se deben considerar en los presupuestos, los valores por concepto de las tramitaciones en la Superintendencia de Electricidad y Combustibles del Certificado TE1 (Declaración de Instalación Eléctrica Interior), para el funcionamiento del APR, en el caso que corresponda. La entrega del Certificado al Fondo Social se hará exigible una vez ejecutado el proyecto, en la rendición de cuentas.
 -Todo Proyecto de APR, ya sea solución individual o colectiva, deberá adjuntar un listado indicando nombre y RUT de cada beneficiario.
@@ -448,7 +452,7 @@ Este documento busca garantizar la correcta y oportuna ejecución del proyecto y
 Boleta de Garantía:
 - Deberá ser pagadera a la vista, tomada por el contratista a nombre de la organización beneficiaria y con la siguiente leyenda: "Para garantizar en tiempo y forma el cumplimiento íntegro de todas y cada una de las obligaciones del contrato y hasta su término".
 - Podrá ser hecha efectiva y cobrada por el citado organismo, sin más trámite y ante su sola presentación y/o cobro.
-- Dicha boleta deberá tener una vigencia de 12 meses, contados desde la fecha de la celebración del contrato.
+Dicha boleta deberá tener una vigencia de 12 meses, contados desde su emisión
 -Vale Vista, Depósito a la Vista o Certificado de Fianza:
 - Deberá ser nominativo, individualizando al beneficiario del documento. Deben estar tomados por el contratista.
 -Contrato de Obras Notarial
