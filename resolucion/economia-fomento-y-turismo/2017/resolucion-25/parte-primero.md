@@ -1,0 +1,1 @@
+Artículo primero: Pónese término anticipado, a contar de la total tramitación de la presente resolución, al nombramiento de don Ranulfo Romo, como miembro del Comité de Programa de la Comisión Nacional de Iniciativas Científicas para el Milenio.
