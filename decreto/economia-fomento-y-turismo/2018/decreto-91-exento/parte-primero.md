@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Pinto" al territorio conformado por parte de la comuna de Pinto, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la Zoit, según detalle contenido en Anexo Nº 1, denominado "Coordenadas Zoit Pinto".
