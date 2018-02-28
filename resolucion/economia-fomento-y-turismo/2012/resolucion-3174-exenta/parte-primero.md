@@ -263,6 +263,17 @@ Servicio, restricciones al tiempo máximo de
 permanencia en centros de acopio. Ejecutado el
 plan aprobado, el centro será notificado como
 Centro en Alerta.
+5.4 En Magallanes:
+Caso sospechoso: Jaula que presenta detección del
+agente, signología de la enfermedad o mortalidad asociada
+a Piscirickettsiosis. Ante la detección de una jaula
+sospechosa, el titular del centro debe completar y
+enviar al Servicio una encuesta epidemiológica
+(disponible en página web del Servicio).
+Caso confirmado: Jaula que presente, al menos en
+conjunto dos de las siguientes condiciones, detección
+del agente, signología de la enfermedad o mortalidad
+semanal por piscirickettsiosis &gt; 0,1%.
 6. VIGILANCIA DE LA PISCIRICKETTSIOSIS
 6.1. Vigilancia regular
 a) En un plazo máximo de 30 días, previo al
@@ -301,11 +312,22 @@ peces que presenten signología sugerente de
 la enfermedad, mayor presencia de peces
 moribundos, de mala condición y/o con
 mortalidad sin causa aparente.
-d) Los centros emplazados en la Región de
-Magallanes y de la Antártica Chilena,
-deberán realizar los referidos muestreos y
-análisis cada 4 meses.
-e) Los centros de cultivo que hayan realizado
+Para los centros de cultivo emplazados
+en la Región de Magallanes:
+Deberá realizar el primer muestreo post
+siembra considerando 30 peces, con un máximo
+de 1 pool por jaula.
+Ante la detección del agente se establece un
+incremento de la frecuencia de muestreo, cada
+15 días (3 muestreos) considerando un n=15
+(máximo 1 pool por jaula).
+Si alguno de los muestreos sale positivo, el
+centro deberá continuar con muestreos
+mensuales o, si en 3 muestreos quincenales
+consecutivos el centro obtiene resultados
+negativos, el centro vuelve a vigilancia
+regular.
+d) Los centros de cultivo que hayan realizado
 muestreos con una frecuencia superior a la
 establecida en el presente programa, podrán
 usar el resultado de los referidos
@@ -313,7 +335,7 @@ análisis, para efectos de esta vigilancia
 regular, siempre y cuando se hayan
 realizado según lo establecido en la letra
 f) del punto 6.1.
-f) Para efectos de la realización del muestreo
+e) Para efectos de la realización del muestreo
 y análisis, el tamaño muestreal deberá
 considerar un mínimo de 15 peces y la
 técnica a utilizar deberá ser PCR, de
@@ -427,6 +449,27 @@ moribundos, desdobles con fines sanitarios,
 cosecha o eliminación parcial o total de la(s)
 jaula(s) afectada(s) y tratamientos
 farmacológicos.
+Los titulares de los centros de cultivo emplazados
+en la Región de Magallanes, tratándose de jaulas
+confirmadas con Piscirickettsiosis deberán:
+. Notificar dentro de 24 horas al correo
+srs@sernapesca.cl.
+. Entregar un plan de acción por jaula que contemple
+y describa a lo menos alguna de las siguientes
+acciones: extracción de peces moribundos,
+desdobles con fines sanitarios, cosecha o
+eliminación parcial o total de las jaulas
+afectadas y tratamientos farmacológicos.
+. Este plan contará con un seguimiento por 6 semanas,
+al final de las cuales, si presenta mortalidad
+total &gt; 0,15%, deberá cosechar la(s) jaula(s)
+afectada(s), dentro de un plazo no superior a 7
+días corridos.
+. Los centros con mortalidades por piscirickettsiosis
+inferior a 0,1% se mantendrán en vigilancia hasta
+que no se detecten resultados positivos o
+mortalidad por piscirickettsiosis, y deberán
+continuar con las medidas del plan de acción.
 7.2. Todo centro de cultivo que realice tratamientos
 farmacológicos para el control de la
 Piscirickettsiosis deberá cumplir con lo
