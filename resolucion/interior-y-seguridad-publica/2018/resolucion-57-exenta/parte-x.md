@@ -1,0 +1,6 @@
+Dejar sin efecto la resolución exenta número 8, de fecha 8 de enero de 2018 , dictada por la Gobernación Provincial de Copiapó que ordenó el desalojo administrativo al Sindicato de Trabajadores Independientes del Terminal Pesquero de Caldera, a Wilson Michea Pinto, Eric Cortés Orbenes, Héctor Sanhueza Novoa, Andrés Arancibia Andrades, Bianca Huysane Moya, Juan Gómez Bizuela, Osvaldo Navarro Ávalos, Hugo Varas López, Jaime Cavieres Leiva, Patricio Peña Callejas, Paola Andrades Rivera, Irma Ávalos Ávalos, Carlos Cortés Orbenes, Carolina Oro Gajardo, Rosenda Castro Contreras, Jaqueline Andrade Rivera y Jaqueline Méndez Becerra, y a todo ocupante ilegal bien inmueble emplazado en Terminal Pesquero de Caldera, comuna de Caldera, provincia de Copiapó, Región de Atacama. Cuyas coordenadas son las siguientes:
+.
+I. Considerando que se ignora el número de personas a quienes afectará este acto administrativo, corresponde notificar esta resolución conforme al artículo 48 letra c de la ley número 19.880.
+II. Notifíquese a la Capitanía de Puerto de Caldera.
+III. Ofíciese, a este respecto, a Carabineros de Chile, Prefectura de Copiapó.
+Déjese establecido que contra la presente resolución, proceden los recursos establecidos en la ley.
