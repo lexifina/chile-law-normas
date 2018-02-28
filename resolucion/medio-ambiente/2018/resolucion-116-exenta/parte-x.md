@@ -1,0 +1,3 @@
+1. Concédese Audiencia a cualquier interesado para el día jueves 22 de marzo de 2018, a las 10 de la mañana, en las dependencias de este Ministerio ubicadas en San Martín 73, piso 8, comuna de Santiago, a fin de que puedan realizar presentaciones, formular observaciones y aportar documentos y antecedentes que estimen pertinentes.
+2. Deléganse en la jefa del Departamento de Legislación Ambiental, Lorna Püschel, y en las abogadas del mismo departamento, Alejandra Guerra e Isidora Infante, facultades suficientes para comparecer y dirigir la referida audiencia.
+3. Notifíquese la presente resolución por carta certificada, en el domicilio designado al efecto y publíquese en el Diario Oficial.
