@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Arica, Casco Histórico y Borde Costero" al territorio conformado por parte de la comuna de Arica, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo Nº 1, denominado "Coordenadas ZOIT Arica, Casco Histórico y Borde Costero".
