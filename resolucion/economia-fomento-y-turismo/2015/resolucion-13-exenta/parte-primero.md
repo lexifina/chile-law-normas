@@ -122,7 +122,13 @@ e) Esquema de rotación de principios activos.
 La aplicación de la referida medida, estará sujeta a un análisis de la evolución de la condición sanitaria del centro de cultivo.
 7.4.4 Aquellos centros de cultivo que durante un período máximo de 6 evaluaciones consecutivas, presenten 3 categorizaciones como centro de alta diseminación, quedarán sujetos a la medida de cosecha anticipada de un porcentaje de la biomasa infestada. La aplicación de la referida medida estará sujeta a un análisis de la evolución de la condición sanitaria del centro de cultivo.
 7.4.5 Los centros de cultivo podrán realizar limpieza in situ de redes aun habiéndose constatado la presencia de Caligus rogercresseyi, o encontrarse en alguna de las categorías establecidas por el presente Programa.
-7.4.6 Los centros de cultivo de la Región de Magallanes y Antártica Chilena serán categorizados semanalmente de acuerdo a las cargas parasitarias informadas, por un periodo de 6 meses desde la publicación de la presente resolución.
+7.4.6 Los centros de cultivo de la Región de Magallanes y Antártica Chilena serán categorizados semanalmente de acuerdo a las cargas parasitarias informadas.
+7.4.7 En base a lo anterior se establecen las siguientes definiciones de caso, para los centros de cultivo emplazados en la Región de Magallanes:
+a) Caso sospechoso: toda jaula de centro de alta vigilancia (S. salar u O. mykiss), que durante el muestreo semanal de carga parasitaria, presente cargas promedio > 0 Caligus, en cualquier estadio.
+b) Caso Confirmado: toda jaula de centros de alta vigilancia (S. salar u O. mykiss), que durante el muestreo semanal de cargas parasitarias, presente carga promedio > 1,5 hembra ovígera (H.O).
+Control:
+a) Caso sospechoso: El titular del centro debe completar y enviar al Servicio una encuesta epidemiológica (disponible en página web del Servicio).
+b) Caso confirmado: Todo centro confirmado deberá presentar un plan de acción por jaula para disminuir las cargas parasitarias, esta contará con un seguimiento de 4 semanas consecutivas posterior a la cual quedará afecto a la medida de cosecha inmediata de las jaulas involucradas. Una vez cosechadas el 50% de las jaulas (acumulativamente) deberá realizar la cosecha total del resto del centro.
 7.5 Consideraciones en el uso de acopios
 7,5.1 Los centros de cultivo de alta vigilancia, que se encuentren en proceso de cosecha, estén categorizados como centros de alta diseminación y cuyo destino sea algún centro de acopio, deberán adoptar medidas de reducción de cargas parasitarias a fin de evitar la diseminación del parásito.
 7.5.2 Las medidas de reducción de cargas parasitarias deberán ser informadas a través del envío de un correo electrónico a tratamientocaligus@sernapesca.cl.
