@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y el Reino de España sobre Cooperación en Materia de Lucha Contra la Delincuencia y Seguridad, suscrito en ciudad de Madrid, el 30 de octubre de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
