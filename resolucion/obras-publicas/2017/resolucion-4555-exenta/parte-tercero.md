@@ -1,0 +1,1 @@
+Tercero: Los actos administrativos que se dicten en ejercicio de las facultades delegadas, deberán señalar que se hacen "Por orden del Superintendente de Servicios Sanitarios", con indicación de esta resolución delegatoria.
