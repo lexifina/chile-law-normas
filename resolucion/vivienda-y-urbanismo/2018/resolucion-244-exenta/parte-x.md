@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 10.166 (V. y U.), de fecha 24 de agosto de 2017 , en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
+1. Modifícase la resolución exenta Nº 10.166 (V. y U.), de fecha 24 de agosto de 2017, en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
 .
 2. Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso, O'Higgins, Maule, Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén, Magallanes y Metropolitana de Santiago, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 21 de diciembre de 2017, del llamado efectuado por resolución exenta Nº 10.166 (V. y U.), de 2017. El desglose de este monto, se detalla en los resuelvos 4. y 5. subsiguientes:
 .
