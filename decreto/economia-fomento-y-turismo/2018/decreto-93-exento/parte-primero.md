@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Valle de Elqui" al territorio conformado por parte de las comunas de Vicuña y Paihuano, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo N° 1, denominado "Coordenadas ZOIT Valle de Elqui".
