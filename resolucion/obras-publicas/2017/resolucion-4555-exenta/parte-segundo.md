@@ -1,0 +1,1 @@
+Segundo: Las responsabilidades delegadas por la presente resolución recaerán en el delegado o su subrogante en su caso, sin perjuicio de la responsabilidad del delegante en cuanto a su supervisión y control. El ejercicio de las facultades delegadas podrá ser reasumido en cualquier momento por el Superintendente, sin que medie revocación de la misma.
