@@ -37,60 +37,46 @@ Elqui, Limarí y Choapa.
 b. Fiscalía Militar Letrada de Los Andes
 - Territorio Jurisdiccional: Provincias de
 San Felipe de Aconcagua y Los Andes.
-c. Primera Fiscalía Militar Letrada de Valparaíso
+c. Primera Fiscalía Militar Letrada de
 - Territorio Jurisdiccional: provincias de
-Valparaíso, San Antonio, Petorca y Quillota.
-d. Segunda Fiscalía Militar Letrada de Valparaíso
-- Territorio Jurisdiccional: provincias de
-Valparaíso, San Antonio, Quillota y Petorca:
-e. Primera, Segunda, Tercera, Cuarta,
-Quinta y Sexta Fiscalías Militares Letradas
-de Santiago
+Valparaíso, San Antonio, Petorca, Marga Marga, Quillota e Isla de Pascua.
+d. Suprimida.
+e. Primera, Segunda y Tercera, Fiscalías
+Militares Letradas de Santiago
 - Territorio Jurisdiccional: Provincias de
 Santiago, Chacabuco, Cordillera, Maipo,
 Melipilla y Talagante.
 f. Fiscalía Militar Letrada de Rancagua
 - Territorio Jurisdiccional: Provincias de
-Cachapoal y Cardenal Caro.
-g. Fiscalía Militar Letrada de San Fernando
-- Territorio Jurisdiccional: Provincias de
-Colchagua y Curicó.
+Cachapoal, Cardenal Caro, Colchagua y Curicó.
+g. Suprimida.
 h. Fiscalía Militar Letrada de Talca
 - Territorio Jurisdiccional: Provincia de
-Talca.
-i. Fiscalía Militar Letrada de Linares
-- Territorio Jurisdiccional: Provincias de
-Linares y Cauquenes.
+Talca, Cauquenes y Linares.
+i. Suprimida.
 D. Tercer Juzgado Militar (III D.E.).
 1) Territorio Jurisdiccional: VIII, IX y X
 Regiones (excepto Provincia de Palena)
 2) Asiento del Juzgado: Ciudad de Valdivia
 3) Fiscalías Militares Letradas Dependientes:
-a. Fiscalía Militar Letrada de Chillán
-- Territorio Jurisdiccional: Provincia de
-Ñuble.
-b. Primera y Segunda Fiscalías Militares
-Letradas de Concepción
+a. Suprimida.
+b. Fiscalía Militar Letrada de Concepción
 - Territorio Jurisdiccional: Provincias de
 Concepción y Arauco.
-c. Fiscalía Militar Letrada de Los Angeles
-- Territorio Jurisdiccional: Provincia de
-Bío-Bío.
+c. Suprimida.
 d. Fiscalía Militar Letrada de Angol
-- Territorio Jurisdiccional: Provincia de
-Malleco.
+- Territorio Jurisdiccional: Provincias de
+Bío-Bío y Malleco.
 e. Fiscalía Militar Letrada de Temuco
 - Territorio Jurisdiccional: Provincia de
 Cautín.
 f. Fiscalía Militar Letrada de Valdivia
-- Territorio Jurisdiccional: Provincia de
-Valdivia.
-g. Fiscalía Militar Letrada de Osorno
-- Territorio Jurisdiccional: Provincia de
-Osorno.
+- Territorio Jurisdiccional: Provincias de
+Valdivia y Ranco.
+g. Suprimida.
 h. Fiscalía Militar Letrada de Puerto Varas
 - Territorio Jurisdiccional: Provincias de
-Llanquihue y Chiloé.
+Osorno, Llanquihue y Chiloé.
 E. Cuarto Juzgado Militar (IV D.E.).
 1) Territorio Jurisdiccional: XI Región y
 Provincia de Palena.
