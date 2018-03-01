@@ -1,0 +1,2 @@
+1.- Modifícase, la Tasa para el Cálculo de las Patentes Municipales dentro de la Jurisdicción Comunal, del 4 al 5 por mil del Capital Propio de los Contribuyentes, a partir del 1° de julio de 2018, con el propósito de recaudar mayores recursos financieros para satisfacer las necesidades de la comunidad local.
+2.- La oficina de Patentes Municipales, deberá adoptar las medidas administrativas de rigor.
