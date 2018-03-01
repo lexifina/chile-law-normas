@@ -1,0 +1,1 @@
+Artículo único: Apruébense los requisitos, términos y condiciones que deberá cumplir el contrato especial de operación para la exploración, explotación y beneficio de yacimientos de litio, en adelante "el contrato", que el Estado de Chile suscriba con el contratista, respecto del salar de Maricunga y sus alrededores, ubicado en la Región de Atacama, cuyo tenor es el siguiente:
