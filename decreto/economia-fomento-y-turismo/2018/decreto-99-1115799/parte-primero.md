@@ -1,0 +1,1 @@
+Artículo primero: Apruébase y actualízase el Plan de Acción de la Zona de Interés Turístico (ZOIT) "Lago Ranco - Futrono", propuesto por la Dirección Regional del Servicio Nacional de Turismo, Región de Los Ríos, cuyo texto se encuentra contenido en Anexo No 1, denominado "Plan de Acción, ZOIT Lago Ranco - Futrono".
