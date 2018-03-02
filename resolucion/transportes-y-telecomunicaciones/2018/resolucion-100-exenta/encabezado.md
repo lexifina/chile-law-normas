@@ -1,0 +1,9 @@
+DELEGA FACULTAD DE FIRMAR EN MATERIAS QUE INDICA, EN LA SECRETARÍA REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
+Núm. 100 exenta.- Rancagua, 2 de febrero de 2018.
+Vistos:
+Lo dispuesto en el artículo 41 del DFL N° 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; Ley N° 19.880, que Establece las Bases de los Procedimientos Administrativos; DFL N° 29/2004, que fija Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.834 sobre Estatuto Administrativo; DS N° 212, de 1992, DS N° 80, de 2004 y DS 156, de 1990, todos del Ministerio de Transportes y Telecomunicaciones; la resolución exenta N° 1.600, de 2008, de Contraloría General de la República y demás normativa pertinente que resulte aplicable.
+Considerando:
+1. Que, en la actualidad existe un volumen considerable de documentos vinculados a reemplazos de taxis y respuestas de solicitudes de inscripción, que son sometidos a conocimiento y resolución del Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Libertador General Bernardo O'Higgins.
+2. Que, por razones de buen servicio, hacer más expedita la labor de esta Entidad y disminuir los tiempos de respuesta a los usuarios, resulta necesario y preciso delegar la firma del Secretario Regional en don Rubén Patricio Garrido Castillo, cédula nacional de identidad N° 17.113.135-9, Profesional a contrata, grado 15° de la EUS, funcionario de esta Secretaría Regional Ministerial.
+3. Que, la contratación del funcionario aludido en el considerando anterior, consta en la resolución exenta RA N° 288/99/2017, del año 2017, del Ministerio de Transportes y Telecomunicaciones.
+Resuelvo:
