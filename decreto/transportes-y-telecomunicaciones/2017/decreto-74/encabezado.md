@@ -1,0 +1,10 @@
+MODIFICA EL DECRETO SUPREMO N° 170, DE 1985, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, SUBSECRETARÍA DE TRANSPORTES
+Núm. 74.- Santiago, 1 de agosto de 2017.
+Visto:
+Lo dispuesto en los artículos 32° N° 6° y 35° de la Constitución Política de la República; la ley N° 18.059; el decreto con fuerza de ley N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que contiene el Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.290, de Tránsito; los decretos supremos Nos 170, de 1985, y 105, de 2013, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; Oficio Ordinario B2/N° 3441, de 19 de octubre de 2016, del Ministerio de Salud; la resolución N° 1.600, de 2008, de la Contraloría General de la República; y demás normativa aplicable, y
+Considerando:
+1. Que, el decreto supremo N° 170, de 1985, citado en el visto, establece, entre otros, los estándares para la evaluación teórica, médica y práctica de los postulantes a licencia de conductor, y las enfermedades o alteraciones físicas o psíquicas que inhabilitan para conducir vehículos.
+2. Que, dados los avances de la medicina, algunas de las enfermedades o condiciones de salud establecidas no necesariamente constituyen un factor de riesgo para los conductores que las presentan.
+3. Que, en este mismo sentido y considerando que la medicina es un área del conocimiento de carácter dinámico, resulta necesario introducir algunas adecuaciones a los grupos de enfermedades establecidas y disponer la posibilidad de que el Ministerio de Transportes y Telecomunicaciones, en conjunto con el Ministerio de Salud, emitan instructivos técnicos para el apoyo a la gestión del médico del Gabinete Técnico Municipal y para el adecuado proceso de examinación de los postulantes a licencias.
+4. Que, mediante oficio ordinario B2/N° 3441, de 2016, el Ministerio de Salud ha remitido un informe técnico en el que se estudian experiencias comparadas en materia de evaluación de enfermedades que pueden incidir en una conducción segura, a partir del cual se realizan recomendaciones de modificaciones que se abordan en el presente decreto.
+Decreto:
