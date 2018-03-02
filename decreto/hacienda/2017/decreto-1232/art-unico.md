@@ -1,0 +1,3 @@
+Artículo único: El presente reglamento entrará en vigencia de acuerdo a lo siguiente:
+El proceso de formulación de los Programas de Mejoramiento de la Gestión del año 2018 de las Instituciones Públicas se regirá por el decreto supremo Nº 334, de 2012, del Ministerio de Hacienda, hasta su total aprobación mediante decreto expedido a más tardar el 31 de diciembre de 2017. Las etapas posteriores a la formulación así como los Programas de Mejoramiento de la Gestión de los años 2019 y siguientes, se regirán por el presente reglamento.
+Por su parte, la etapa de evaluación de los Programas de Mejoramiento de la Gestión del año 2017 de las Instituciones Públicas, se realizará conforme a las normas del decreto supremo Nº 334, de 2012, del Ministerio de Hacienda,
