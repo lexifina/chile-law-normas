@@ -1,0 +1,17 @@
+DECLARA ZONA DE ESCASEZ A LAS PROVINCIAS DE QUILLOTA, MARGA-MARGA Y PETORCA, Y A LAS COMUNAS DE LLAY LLAY, CONCÓN Y SAN ANTONIO, DE LA REGIÓN DE VALPARAÍSO
+Núm. 4.- Santiago, 5 de enero de 2018.
+Vistos:
+1. El oficio Ord. Nº 1333, de 22 de noviembre de 2017, del Intendente de la Región de Valparaíso;
+2. El informe técnico, denominado "Informe Condiciones Hidrometeorológicas, Provincias de Quillota, Marga-Marga, Petorca, y las comunas de Llay Llay, Concón y San Antonio, V Región de Valparaíso", de 27 de diciembre de 2017, de la Dirección General de Aguas;
+3. El oficio Ord. DGA Nº 6, de 5 de enero de 2018, del Director General de Aguas;
+4. El decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+5. La resolución DGA Nº 1.674, de 12 de junio de 2012, que deja sin efecto la resolución DGA Nº 39, de 1984, y establece los criterios para calificar épocas de extraordinaria sequía;
+6. Las facultades que me concede el artículo 314 inciso 1º del Código de Aguas; y
+Considerando:
+1. Que, el oficio Ord. Nº 1333, de 22 de noviembre de 2017, del Intendente de la Región de Valparaíso, señala que en virtud de la baja acumulación de nieve en la cordillera y el pronóstico de deshielos realizado por la Dirección General de Aguas, el cual indica una importante disminución de los caudales superficiales en el período estival, así como también la situación de las fuentes subterráneas que se encuentran operando en un rendimiento bajo lo normal, solicita hacer uso de las facultades dispuestas en el artículo 314 del Código de Aguas, a fin de decretar zonas de escasez a las provincias de Petorca, Quillota, Marga-Marga y las comunas de Llay Llay, Concón y San Antonio, Región de Valparaíso.
+2. Que, el "Informe Condiciones Hidrometeorológicas Provincias de Quillota, Marga-Marga, Petorca y las comunas de Llay Llay, Concón y San Antonio, V Región de Valparaíso", de 27 de diciembre de 2017, de la Dirección General de Aguas, señala que los índices de escasez asociados a caudales superficiales (IPE e ICE) se ubican por sobre el umbral de escasez establecido, no obstante, la región ha estado sometida a una escasez prolongada, por lo que una mejora puntual de estos índices no refleja la situación de mediano y largo plazo, por lo que se puede concluir que la región continúa con una fuerte escasez hídrica.
+3. Que, además, el referido informe precisa que los sistemas de extracción de agua potable de la empresa sanitaria presentan un rendimiento inferior al 50%, tanto en las provincias de Quillota, Marga-Marga y Petorca, como también en las comunas de Llay Llay, Concón y San Antonio.
+4. Que, el Director General de Aguas mediante el oficio Ord. DGA Nº 6, de 5 de enero de 2018, solicita se declare zona de escasez a las provincias de Quillota, Marga-Marga y Petorca, y a las comunas de Llay Llay, Concón y San Antonio, Región de Valparaíso.
+5. Que, el artículo 314 inciso 1º del Código de Aguas , dispone que el Presidente de la República, a petición o con informe de la Dirección General de Aguas, podrá, en épocas de extraordinaria sequía, declarar zonas de escasez por períodos máximos de seis meses, no prorrogables.
+6. Que, teniendo presente los antecedentes previamente indicados, procede declarar zona de escasez a las provincias de Quillota, Marga-Marga y Petorca, y a las comunas de Llay Llay, Concón y San Antonio, Región de Valparaíso.
+Decreto:
