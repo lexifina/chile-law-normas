@@ -1,0 +1,1 @@
+Artículo tercero: El transporte aéreo necesario para el traslado de los recursos materiales a que se refieren los artículos anteriores y lo indicado en el Considerando 4.- precedente, será proporcionado por la Fuerza Aérea de Chile y su costo asumido por el Ministerio del Interior y Seguridad Pública.
