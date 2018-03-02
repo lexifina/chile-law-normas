@@ -1,0 +1,1 @@
+Artículo primero: Apruébase y actualízase el Plan de Acción de la Zona de Interés Turístico (ZOIT) "Lago Rapel", propuesto por la Dirección Regional del Servicio Nacional de Turismo, Región de O'Higgins, cuyo texto se encuentra contenido en Anexo Nº 1, denominado "Plan de Acción, ZOIT Lago Rapel".
