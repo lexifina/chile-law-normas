@@ -1,0 +1,1 @@
+Artículo 3° bis.- El Ministerio de Transportes y Telecomunicaciones, en conjunto con el Ministerio de Salud, emitirán los instructivos técnicos para el apoyo a la gestión del médico del Gabinete Técnico Municipal y para el adecuado proceso de examinación de los postulantes a licencia de conductor.
