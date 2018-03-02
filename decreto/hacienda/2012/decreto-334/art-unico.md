@@ -1,1 +1,0 @@
-Artículo único: Para efectos de la aplicación del incremento por desempeño institucional del artículo 6° de la ley N°19.553, durante los años 2011 y 2012 han regido y regirán las ponderaciones de los objetivos de gestión y demás requerimientos contenidos en el Programa Marco, de los Programas de Mejoramiento de la Gestión, correspondientes a dichos períodos.
