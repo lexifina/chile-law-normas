@@ -1,0 +1,1 @@
+Artículo segundo: Publíquese el anexo mencionado en el artículo primero, en la página institucional, www.subturismo.gob.cl, quedando a disposición al público para consulta a partir de la dictación del presente acto.

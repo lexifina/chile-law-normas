@@ -1,0 +1,1 @@
+Artículo primero: Apruébase y actualízase el Plan de Acción de la Zona de Interés Turístico (ZOIT) "Casablanca", propuesto por la Dirección Regional del Servicio Nacional de Turismo, Región de Valparaíso, cuyo texto se encuentra contenido en Anexo N° 1, denominado "Plan de Acción, ZOIT Casablanca".
