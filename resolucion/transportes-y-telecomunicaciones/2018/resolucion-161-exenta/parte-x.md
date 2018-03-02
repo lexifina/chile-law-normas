@@ -1,0 +1,9 @@
+1. Establécese como medida de gestión de tránsito en la conurbación de Temuco - Padre Las Casas, de lunes a viernes, excepto festivos, de 07:00 horas a 20:00 horas, según sentido de circulación, vía exclusiva con prioridad para los vehículos de transporte público de pasajeros que se indica en el resuelvo 2, en la vía y tramo que a continuación se indica:
+Eje Portales
+.
+2. Sólo podrán circular por estas vías exclusivas, los siguientes vehículos:
+a. Buses de servicios de transporte público urbano de pasajeros, que se encuentren inscritos y prestando servicios en el Registro Nacional de Servicios de Transporte Público de Pasajeros.
+b. Vehículos inscritos en la modalidad de Taxi colectivo que se encuentren prestando servicio en el Registro Nacional de Servicios de Transporte Público de Pasajeros, exclusivamente en el tramo inscrito en el certificado de recorrido.
+3. Además, de forma excepcional podrán transitar los siguientes vehículos: servicios de emergencia (Bomberos, Carabineros, ambulancias, etc.), del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales. Adicionalmente, los vehículos no contemplados en los párrafos precedentes y que deban necesariamente utilizar esta vía exclusiva, con el objeto de ingresar o egresar desde sus lugares de residencia o estacionamiento habitual podrán hacerlo siempre y cuando lo realicen por un trayecto menor o igual a 2 cuadras.
+4. El presente acto administrativo entrará en vigencia a contar del jueves 1 de marzo de 2018.
+5. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida antes señalada de conformidad al DFL Nº 1, de 2007, ya citado.
