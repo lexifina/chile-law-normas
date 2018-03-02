@@ -1,0 +1,11 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO/A REGIONAL MINISTERIAL DE JUSTICIA Y DERECHOS HUMANOS DE LA REGIÓN DE ANTOFAGASTA Y DEJA SIN EFECTO DECRETO EXENTO QUE INDICA
+Santiago, 23 de febrero de 2018.- Hoy se decretó lo que sigue:
+Núm. 442 exento.
+Vistos:
+En lo dispuesto en el DFL N° 29, de 2004, del Ministerio de Hacienda, que Fija el Texto Refundido, Coordinado y Sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el Decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en la resolución N° 1.600, de 2008, y en la resolución N° 10, de marzo de 2017, ambas de la Contraloría General de la República; en el decreto N° 589, de 17 de agosto de 2015; y en el decreto exento N° 374, de 31 de enero de 2017, ambos del Ministerio de Justicia y Derechos Humanos; y en el Oficio Ordinario N° 106, de 17 de enero de 2018, del Intendente Regional de Antofagasta.
+Considerando:
+1.- Que mediante decreto exento N° 374, de 31 de enero de 2017, de esta Cartera de Estado, se designó el correspondiente orden de subrogancia para el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Antofagasta.
+2.- Que en virtud del decreto N° 589, de 17 de agosto de 2015, se nombró en el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Antofagasta a don Marcelo Ricardo Encina Muñoz.
+3.- Que por medio del oficio Ordinario N° 106, de 17 de enero de 2018, del Intendente Regional de Antofagasta, se autorizó propuesta de nuevo orden de subrogación para el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Antofagasta, por lo cual resulta necesario dejar sin efecto decreto exento N° 374, de 31 de enero de 2017, del Ministerio de Justicia y Derechos Humanos.
+4.- Que, por razones de buen servicio, resulta necesario ajustar el orden de subrogancia para el cargo señalado precedentemente, con el fin de mantener la continuidad de la función pública.
+Decreto:
