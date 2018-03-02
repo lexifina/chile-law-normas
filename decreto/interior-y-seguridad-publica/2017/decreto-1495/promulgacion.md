@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- MARIO FERNÁNDEZ BAEZA, Vicepresidente de la República.- Mahmud Aleuy Peña y Lillo, Ministro del Interior y Seguridad Pública (S).- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Luis Correa Bluas, Subsecretario del Interior (S).

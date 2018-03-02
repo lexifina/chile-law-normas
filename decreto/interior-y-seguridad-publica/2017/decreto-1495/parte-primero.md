@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la donación al Estado Libre Asociado de Puerto Rico consistente en 576 kit de higiene personal hombre, 720 kit de aseo personal mujer, 440 cajas de alimentos no perecibles y su transporte, valorizados en $39.980.832.
