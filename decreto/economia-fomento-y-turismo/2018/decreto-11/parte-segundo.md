@@ -1,0 +1,1 @@
+Artículo segundo: La persona nombrada precedentemente asumirá sus funciones conforme a lo señalado en el artículo 17 bis K, esto es, una vez que preste juramento o promesa de guardar la Constitución y las leyes de la República, ante el Presidente del Tribunal, actuando como ministro de fe el Secretario del mismo.
