@@ -1,6 +1,0 @@
-Artículo tercero: De las condiciones para la certificación. Previa constatación de los datos conforme al informe de Sernapesca que fiscalizó el desembarque, podrá el armador realizar su declaración en el sistema de trazabilidad, en el cual posteriormente el Servicio concretará el acto de certificación.
-Los armadores que presenten declaración de operación en formato papel deberán exhibir a Sernapesca, su copia del comprobante de Acreditación Legal a objeto de certificar el desembarque declarado, dando cumplimiento a los procedimientos de excepción establecidos en la resolución exenta Nº 2.523 de 2017.
-Los titulares de plantas elaboradoras deberán dar las facilidades de acceso, a los puntos de descarga, pontón y área de pesaje, así como garantizar condiciones de seguridad personal, de higiene y seguridad al personal del Servicio Nacional de Pesca y Acuicultura que concurra a sus instalaciones, otorgando además las facilidades necesarias para el cumplimiento de su labor fiscalizadora.
-Tratándose de descargas indirectas, los titulares de plantas elaboradoras, deberán disponer de un registro de los camiones que transporten la pesca entre el punto de desembarque y la planta, el cual deberá indicar al menos la siguiente información:
-a) Patente y tara del vehículo.
-b) Fecha, hora de salida y planta de destino de la carga.
