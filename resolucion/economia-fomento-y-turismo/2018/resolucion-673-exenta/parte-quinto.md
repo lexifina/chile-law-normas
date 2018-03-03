@@ -1,0 +1,1 @@
+Quinto: Déjase sin efecto la resolución exenta N° 4.831, de 13 de octubre de 2017 , que Aprueba implementación del sistema de certificación de desembarques de recurso sardina común y anchoveta en el marco de la aplicación del artículo 3° letra f) de la Ley General de Pesca y Acuicultura.
