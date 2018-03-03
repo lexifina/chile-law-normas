@@ -1,0 +1,3 @@
+I. Autorízase, por este acto, prórroga de tres meses a contar del 23.01.18 para la postergación de los permisos de construcción, subdivisión, loteo o urbanización predial, en la comuna de Rancagua, conforme a los Planos de Postergación mencionados en el Punto N° 11 de este documento, en virtud de los argumentos contenidos en la presente resolución exenta.
+II. Publíquese el presente acto administrativo en el Diario Oficial y en el Diario El Rancagüino, de acuerdo a lo dispuesto en el inciso segundo del artículo 117° de la Ley General de Urbanismo y Construcciones,
+III. Dese copia a la Ilustre Municipalidad de Rancagua de la presente resolución exenta, debidamente autorizada por Ministro de fe.
