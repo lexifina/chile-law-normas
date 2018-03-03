@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese en el cargo de Ministra Titular del Tribunal de Propiedad Industrial, a doña Carmen Iglesias Muñoz, cédula nacional de identidad Nº 8.619.096-6, por el período de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley Nº 19.039 .
