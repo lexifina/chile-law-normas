@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese en el cargo de Ministro Titular del Tribunal de Propiedad Industrial, a don Andrés Álvarez Piñones, cédula nacional de identidad Nº 10.142.876-1, por el período de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley Nº 19.039 .
