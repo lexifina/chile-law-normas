@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- Carmen Castillo Taucher, Ministra de Salud.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Macarena Lobos Palacios, Ministra de Hacienda (S).
+Transcribo para su conocimiento decreto afecto N° 29, de 26-12-2017.- Saluda atentamente a Ud., Jaime Burrows Oyarzún, Subsecretario de Salud Pública.
