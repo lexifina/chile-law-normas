@@ -1,0 +1,1 @@
+Artículo quinto: Una vez tramitada, publíquese la presente resolución en el portal web de Gobierno Transparente del Consejo Nacional de la Cultura y las Artes, en el banner "Marco Normativo Aplicable".

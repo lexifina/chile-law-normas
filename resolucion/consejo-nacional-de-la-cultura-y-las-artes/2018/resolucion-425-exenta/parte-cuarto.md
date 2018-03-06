@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase establecido que la participación en el Comité es una instancia formal de participación, por lo que las respectivas jefaturas deberán disponer y coordinar de manera oportuna con sus equipos de trabajo la asistencia de sus funcionarios a las sesiones que se determinen, procurando las facilidades administrativas al efecto.
