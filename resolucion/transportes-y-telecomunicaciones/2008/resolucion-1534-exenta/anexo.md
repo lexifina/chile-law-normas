@@ -409,3 +409,11 @@ Municipalidad de Santa
 María, respecto de
 situaciones de emergencia
 que ocurran en dicha comuna.
+1448 Fono Emergencia La recepción de llamadas
+Pucón atendidas por personal del
+Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Pucón,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
