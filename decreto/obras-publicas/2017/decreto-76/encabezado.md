@@ -1,0 +1,5 @@
+DESIGNA EN CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA REGIÓN DEL MAULE A PROFESIONAL QUE SE INDICA
+Núm. 76.- Santiago, 4 de julio de 2017.
+Vistos:
+Las facultades previstas en el Art. 32°, N° 10, de la Constitución Política de la República, lo establecido en los Arts. 26° y 49°, incisos segundo y final de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del estado, lo previsto en los Arts. 4°, 7°, letra b), 14° y 16°, inciso segundo de la ley N° 18.834, según textos fijados por el DFL MINSEGPRES N° 1-19.653, de 2000, y DFL N° 29, de 2004, del Ministerio de Hacienda, respectivamente; lo señalado en los Arts. 61° y 62º, del DFL N° 1-19.175, de 2005, del Ministerio del Interior, las facultades previstas en el DFL MOP N° 850, de 1997, Orgánica del Ministerio de Obras Públicas, el Ord. N° 600, de 19.06.2017, del Intendente de la Región del Maule y habiéndose oído la opinión del Sr. Ministro de Obras Públicas respecto a la proposición emitida por el Sr. Intendente.
+Decreto:
