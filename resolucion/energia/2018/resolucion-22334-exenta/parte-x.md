@@ -1,0 +1,2 @@
+1° Los cargadores de celulares (fuentes conmutadas) que se comercialicen en el país y que por su geometría o tamaño el marcado de certificación no pueda cumplir con las dimensiones mínimas de diseño, podrán ser marcados en el cuerpo del producto con un tamaño de etiqueta inferior al descrito en el resuelvo tercero de la RE N° 2.142, de fecha 31.10.2012, (manteniendo las proporciones) cuyas dimensiones no podrán ser inferiores a las siguientes:
+.
