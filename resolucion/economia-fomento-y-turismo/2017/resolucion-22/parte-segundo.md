@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia que, por razones de buen servicio, los nombramientos de la especie regirán a contar de la presente fecha, sin esperar la total tramitación del presente acto administrativo.
