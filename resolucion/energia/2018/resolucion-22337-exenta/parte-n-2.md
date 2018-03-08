@@ -1,0 +1,1 @@
+2° La obligación contenida en el resuelvo 3 letra f) del presente procedimiento, sólo será exigible para las nuevas instalaciones y sesenta días después de autorizado el primer Organismo de Certificación a que dicho resuelvo se refiere.
