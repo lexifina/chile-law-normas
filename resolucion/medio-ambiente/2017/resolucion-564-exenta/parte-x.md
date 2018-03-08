@@ -1,3 +1,0 @@
-1. Establécese que durante la ausencia, impedimento o vacancia del cargo de la Fiscal, ésta será subrogada por don Osvaldo de la Fuente Castro, abogado, asimilado a grado 6°, profesional, de la Planta de Personal de la Superintendencia del Medio Ambiente.
-2. Asígnanse funciones directivas al funcionario individualizado en el punto resolutivo primero de este acto administrativo, a fin que ejerza -cuando corresponda- el cargo de jefe subrogante de Fiscalía de la Superintendencia del Medio Ambiente, en los términos precedentemente descritos.
-3. Déjase sin efecto parcialmente, en lo que corresponde, al punto 13 del resuelvo primero de la resolución exenta N° 102, de 3 de febrero de 2016.
