@@ -1,0 +1,1 @@
+Artículo segundo: El Servicio deberá revisar la evaluación efectuada cada dos años, contados desde la fecha de notificación de la resolución de aprobación de la evaluación sanitaria anterior, solicitando los antecedentes que estime pertinentes.
