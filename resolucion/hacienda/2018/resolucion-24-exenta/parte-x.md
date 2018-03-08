@@ -1,0 +1,2 @@
+Deja sin efecto delegación en los casos que indica, y señala que el Director Regional firmará electrónicamente los certificados que se emitan en el caso de determinación y pago del Impuesto a las Herencias Intestadas.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de marzo de 2018.
