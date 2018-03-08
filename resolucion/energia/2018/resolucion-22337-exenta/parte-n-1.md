@@ -1,0 +1,1 @@
+1° La obligación contenida en el resuelvo 1 del presente procedimiento para el registro de plantas de biogás a través de un instalador de gas clase 4, será exigible solo una vez que esta Superintendencia haya autorizado al primer instalador clase 4.
