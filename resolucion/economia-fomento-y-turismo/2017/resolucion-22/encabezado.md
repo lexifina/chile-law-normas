@@ -1,0 +1,9 @@
+DESIGNA SECRETARIA REGIONAL MINISTERIAL DE ECONOMÍA DE ANTOFAGASTA, COMO MIEMBRO DEL COMITÉ DE DESARROLLO PRODUCTIVO REGIONAL DE LA REGIÓN DE ANTOFAGASTA
+Núm. 22.- Santiago, 15 de septiembre de 2017.-
+Visto:
+Lo dispuesto en la ley N° 20.981, Ley de Presupuestos del Sector Público 2017; el decreto con fuerza de ley N° 211, de 1960, del Ministerio de Hacienda; el decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; los acuerdos Nos 2.868 y 2.950, de 2015 y 2017, respectivamente, del Consejo de la Corporación de Fomento de la Producción, en adelante Corfo; las resoluciones N°s 49, 50 y 51, todas de 2015, de la Vicepresidencia Ejecutiva de Corfo; y en la resolución N° 10, de 2017, de la Contraloría General de la República.
+Considerando:
+1. Que, el acuerdo de Consejo N° 2.868, de 23 de marzo de 2015 -que modificó el Acuerdo de Consejo N° 2.550, de 2009, referido al "Fondo de Innovación Tecnológica de la Región del Biobío" o "Comité Innova Biobío"-, creó los Comités denominados "Comités de Desarrollo Productivo Regional" en cada una de las regiones del país, cuyo ámbito de acción estará definido por el respectivo territorio regional de la división política administrativa del país.
+2. Que, el documento precitado fue modificado por el acuerdo N° 2.950, de 2017, el cual fue ejecutado mediante la resolución N° 50, de 2017, de la Vicepresidencia Ejecutiva de Corfo.
+3. Que, conforme a las modificaciones introducidas, cabe señalar que en el artículo 3° del reglamento del Comité de Desarrollo Productivo Regional de Antofagasta, se establece que estos organismos tendrán un Consejo Directivo integrado por, entre otros, el Seremi de Economía de la región correspondiente, previa solicitud de Corfo, y que será reemplazado, en caso de ausencia o impedimento, por una persona designada por la misma autoridad.
+Resuelvo:
