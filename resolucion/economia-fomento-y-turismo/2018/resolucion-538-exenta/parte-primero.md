@@ -1,0 +1,2 @@
+Artículo primero: Compleméntase la resolución exenta número 59 , complementada por resolución exenta número 300, ambas citadas en Vistos, en el siguiente sentido:
+Declárase emergencia de toda especie de plaga de las establecidas en la resolución exenta número 2.198, de 2017, de la Subsecretaría de Pesca y Acuicultura y a cualquier otra especie de microalga que pueda tener efectos nocivos en la X Región de Los Lagos y XI Región de Aysén del General Carlos Ibáñez del Campo.
