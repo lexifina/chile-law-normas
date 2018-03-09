@@ -1,5 +1,10 @@
-Artículo único: Sustitúyese la lista de bienes de capital establecida po r el decreto de Hacienda N° 365, de 26 de marzo de 2012, por la siguiente:
+Artículo único: Sustitúyese la lista de bienes de capital establecida por el decreto de Hacienda N° 365, de 26 de marzo de 2012, por la siguiente:
 A) Bienes de Capital que pueden acogerse al sistema de pago previsto en la letra a), del artículo 9° la ley N° 18.634, de 1987:
+.
+.
+.
+.
+.
 .
 .
 .
