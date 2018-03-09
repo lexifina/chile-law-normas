@@ -1,0 +1,1 @@
+Artículo segundo. El gasto que genere la ejecución de la Política de Ciberdefensa deberá ser asumido por las respectivas instituciones responsables de su implementación y deberá ser incorporado en sus presupuestos institucionales anuales, salvo aquellas medidas que formen parte de la ejecución de proyectos de inversión financiados con cargo a la ley Nº 13.196.
