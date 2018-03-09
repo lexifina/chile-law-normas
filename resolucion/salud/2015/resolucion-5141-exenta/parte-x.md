@@ -1,1 +1,0 @@
-Por resolución exenta Nº 5.141, de 17 de noviembre de 2015, ambas de este Instituto, se aprueba Guía Técnica para el Diagnóstico Serológico de Sífilis, cuyo texto completo se encuentra disponible en la página web del Instituto www.ispch.cl.
