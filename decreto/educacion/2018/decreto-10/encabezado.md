@@ -1,5 +1,5 @@
 DELEGA EN EL DIRECTOR DE EDUCACIÓN PÚBLICA, LA FACULTAD PARA REPRESENTAR EXTRAJUDICIALMENTE AL FISCO
-Núm. 8.- Santiago, 17 de enero de 2018.
+Núm. 10.- Santiago, 17 de enero de 2018.
 Considerando:
 Que, de acuerdo con lo dispuesto en el artículo 59 de la ley Nº 21.040, que crea el Sistema de Educación Pública y modifica diversos cuerpos legales, la Dirección de Educación Pública, es un servicio público centralizado, dependiente del Ministerio de Educación.
 Que el objeto de la Dirección de Educación Pública es la conducción estratégica y la coordinación del Sistema de Educación Pública, velando porque los Servicios Locales provean una educación de calidad en todo el territorio nacional.
