@@ -1,2 +1,0 @@
-1. Suspéndanse provisoriamente la importación a Chile de aves vivas provenientes de España.
-2. La presente resolución regirá a contar de su publicación en el Diario Oficial y estará vigente hasta la evaluación por parte de este Servicio de las aclaraciones oficiales que efectúe la Autoridad Competente de España y desaparezcan las condiciones de riesgo señaladas en la presente resolución y todas aquellas que determine el Servicio.
