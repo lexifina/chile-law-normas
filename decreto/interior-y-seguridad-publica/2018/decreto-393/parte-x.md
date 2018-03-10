@@ -1,0 +1,1 @@
+Nómbrase, a contar del 8 de marzo de 2018, como Subsecretario del Interior a don Rodrigo Ubilla Mackenney, RUN Nº 7.128.930-3, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
