@@ -1,0 +1,1 @@
+Artículo segundo: Durante los días señalados, en la Región de Tarapacá se izará el Pabellón Nacional a media asta en la sede de la Municipalidad y demás oficinas y reparticiones municipales y se suspenderán los actos y ceremonias comunales que revistan el carácter de festejo.
