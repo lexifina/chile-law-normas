@@ -1,0 +1,8 @@
+Artículo vigésimo sexto. Criterios de validación de datos. Para los efectos de la evaluación de la norma por parte de la Superintendencia del Medio Ambiente, se utilizarán los siguientes criterios para analizar y validar los datos reportados por el organismo responsable de la campaña de monitoreo:
+a) Si el resultado de un parámetro es menor al límite de detección (LD), los datos serán validados en base a lo siguiente:
+- Si el LD ≥ al 80% del límite normativo, se considerará que el resultado corresponde a un valor no válido para efectos de la evaluación de cumplimiento.
+- Si LD < al 80% del límite normativo, se considerará que el valor es válido para efectos de la evaluación de cumplimiento y que el resultado es igual al LD.
+b) Para los parámetros que corresponden a la suma de sus fracciones orgánicas, inorgánicas o disueltas, los datos serán validados en base a lo siguiente:
+- Los análisis de todas las fracciones deben ser realizados por un mismo laboratorio de ensayo.
+- El dato será válido si y solo si la suma de las fracciones es menor o igual al valor del resultado del parámetro total.
+c) Solo se considerarán válidos los datos obtenidos en campañas de monitoreo realizadas conforme a la representatividad estacional definida en el artículo vigésimo cuarto anterior. Se exceptúan de lo anterior, aquellos casos donde la representatividad de las muestras analizadas se vea afectada por fenómenos excepcionales y/o transitorios tales como inundaciones, sequías o catástrofes naturales, en los términos establecidos en el artículo 8 del decreto supremo Nº 53, de 2014, del Ministerio del Medio Ambiente.

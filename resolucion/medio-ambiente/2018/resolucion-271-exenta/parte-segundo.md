@@ -1,0 +1,1 @@
+Artículo segundo. Ámbito de aplicación. El programa de medición y control de la calidad ambiental de las aguas continentales superficiales de la cuenca del Río Maipo establece las condiciones bajo las cuales se realizará el monitoreo destinado a caracterizar, medir, controlar y evaluar la variación de las aguas en un periodo de tiempo y en un espacio determinado.
