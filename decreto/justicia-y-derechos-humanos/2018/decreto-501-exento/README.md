@@ -1,0 +1,6 @@
+# Decreto 501 EXENTO de 2018, Ministerio de Justicia y Derechos Humanos: APRUEBA TEXTO OFICIAL DEL CÓDIGO PENAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1116043&idVersion=2018-03-13>
+- Date: 2018-03-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de marzo de 2018 (2018-03-13); publicada en el Diario Oficial el 13 de marzo de 2018, promulgada el 6 de marzo de 2018)
+- Text layer: html
+- Units: 3
