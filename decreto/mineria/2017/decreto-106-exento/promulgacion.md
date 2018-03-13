@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden de S.E. la Presidenta de la República, Aurora Williams Baussa, Ministra de Minería.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Turismo.- Pablo Squella Serrano, Ministro del Deporte.- Paula Narváez Ojeda, Ministra Secretaria General de Gobierno.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Erich Schnake Walker, Subsecretario de Minería.
