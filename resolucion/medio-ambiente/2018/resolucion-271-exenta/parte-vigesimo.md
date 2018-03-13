@@ -1,0 +1,1 @@
+Artículo vigésimo. Campañas de monitoreo. Cada campaña de monitoreo comprende el aviso previo del organismo responsable a la Superintendencia del Medio Ambiente, la ejecución de las actividades de muestreo y análisis, y la remisión del reporte técnico.

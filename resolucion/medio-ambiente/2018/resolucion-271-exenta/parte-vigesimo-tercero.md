@@ -1,0 +1,2 @@
+Artículo vigésimo tercero. Metodología de muestreo y análisis. Para la ejecución de las actividades de muestreo y análisis deberá seguirse lo establecido en el compendio de métodos de medición, muestreo y análisis de la Superintendencia del Medio Ambiente.
+La ejecución de las actividades de muestreo y análisis deberán ser realizadas por entidades técnicas autorizadas por la Superintendencia del Medio Ambiente u organismos del Estado competentes.

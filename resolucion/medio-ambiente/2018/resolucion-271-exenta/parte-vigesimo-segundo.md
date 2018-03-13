@@ -1,0 +1,1 @@
+Artículo vigésimo segundo. Aviso previo. El organismo responsable de la campaña de monitoreo deberá informar a la Superintendencia del Medio Ambiente, dentro del primer mes de cada año, el programa anual de ejecución de las campañas.
