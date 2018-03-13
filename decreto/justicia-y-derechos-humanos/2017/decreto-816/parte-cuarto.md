@@ -1,0 +1,1 @@
+Artículo cuarto. Serán responsabilidades de la Presidencia del Comité realizar las convocatorias a las sesiones ordinarias y extraordinarias, según sea el caso, y dirigir el desarrollo de las sesiones.
