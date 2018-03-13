@@ -1,4 +1,4 @@
-1º Déjase sin efecto el decreto Nº 65, de 2012, del Ministerio de Salud .
+1º Déjase sin efecto el decreto Nº 65, de 2012, del Ministerio de Salud.
 2º Créase una nueva Comisión Técnica Asesora sobre Enfermedades Raras o Poco Frecuentes, en adelante "la Comisión", con las siguientes características:
 I. PROPÓSITO DE LA COMISIÓN:
 Proporcionar asesoría experta al Ministerio de Salud, en materia de las enfermedades raras o poco frecuentes, y especialmente a sus características, evolución clínica, historia natural y tratamientos, en base a la evidencia disponible y experiencia nacional e internacional en la materia.
@@ -37,5 +37,5 @@ Además de las personas designadas anteriormente, formarán parte de la Comisió
 - El Jefe de la División Jurídica.
 - Un representante de Fonasa, designado por el/la director/a de Fonasa.
 - Un representante de la División de Prevención y Control de Enfermedades, que actuará como Coordinador Suplente de la Comisión, designado por su jefatura.
-4º Déjase sin efecto el decreto Nº 78, de 2016, del Ministerio de Salud , que designó los integrantes de la antigua Comisión de Enfermedades Raras y Poco Frecuentes.
+4º Déjase sin efecto el decreto Nº 78, de 2016, del Ministerio de Salud, que designó los integrantes de la antigua Comisión de Enfermedades Raras y Poco Frecuentes.
 5º Notifíquese a los integrantes designados de la Comisión.
