@@ -1,0 +1,1 @@
+1. Autorízase a la empresa British American Tobacco Chile, para la comercialización en el país de los productos de tabaco de la marca Richmond, en el formato señalado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
