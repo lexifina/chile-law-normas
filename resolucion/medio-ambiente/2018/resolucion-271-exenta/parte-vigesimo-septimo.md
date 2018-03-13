@@ -1,0 +1,3 @@
+Artículo vigésimo séptimo. Evaluación de cumplimiento. La evaluación de las normas de calidad de las aguas continentales superficiales de la cuenca del Río Maipo será realizada por la Superintendencia del Medio Ambiente, considerando los reportes técnicos remitidos por los organismos responsables de las campañas de monitoreo.
+Mientras no se complete el periodo de evaluación establecido en la norma secundaria de calidad ambiental o cuando en un periodo no se cuente con los resultados de campañas que permitan la obtención de un dato representativo estacional, la Superintendencia del Medio Ambiente realizará una evaluación referencial.
+En ningún caso la Superintendencia podrá sustituir datos no existentes o que no pudiesen ser validados.
