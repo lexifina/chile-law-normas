@@ -1,0 +1,5 @@
+1°.- Apruébase el "Catálogo de Prestaciones del Programa de Apoyo al Desarrollo Biopsicosocial".
+2°.- El catálogo que se aprueba por el presente acto administrativo se expresa en un documento de 47 páginas.
+3°.- El original de este catálogo, debidamente visado por el Jefe de la División de Atención Primaria, de la Subsecretaría de Redes Asistenciales, se mantendrá en dependencias de la Oficina de Partes del Ministerio de Salud.
+4°.- La División de Atención Primaria, de la Subsecretaría de Redes Asistenciales, será responsable de su publicación en la página web del Ministerio de Salud, www.minsal.cl. Todas las copias del referido instrumento deberán guardar estricta concordancia con su texto original.
+5°.- El acta de acuerdo de fecha 11 de diciembre de 2017 entre el Ministerio de Desarrollo Social y el Ministerio de Salud, que da por aprobado el Catálogo de Prestaciones del Programa de Apoyo al Desarrollo Biopsicosocial, se entiende formar parte de la presente resolución para todos los efectos legales.
