@@ -1,0 +1,20 @@
+LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN LA LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
+Santiago, 6 de marzo de 2018.- Hoy se resolvió lo que sigue:
+Núm. 1.484 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su artículo 13.
+b) La resolución exenta N° 30 (V. y U.), de fecha 4 de enero de 2018, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2018 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006.
+c) El decreto N° 39, de fecha 30 de octubre de 2012, del Ministerio del Medio Ambiente, que aprueba reglamento para la dictación de Planes de Prevención y de Descontaminación Atmosférica.
+d) El decreto N° 15, de fecha 2 de mayo de 2013, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para el valle central de la Región del Libertador General Bernardo O'Higgins.
+e) El decreto N° 46, de fecha 28 de octubre de 2015, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para la ciudad de Coyhaique y su zona circundante.
+f) El decreto N° 47, de fecha 28 de octubre de 2015, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para la comuna de Osorno.
+g) El decreto N° 48, de fecha 28 de octubre de 2015, del Ministerio del Medio Ambiente, que establece Plan de Prevención y Descontaminación Atmosférica para las comunas de Chillán y Chillan Viejo.
+h) El decreto N° 49, de fecha 28 de octubre de 2015, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para las comunas de Talca y Maule.
+i) El decreto N° 8, de fecha 27 de febrero de 2015, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para las comunas de Temuco y Padre Las Casas.
+j) El decreto N° 25, de fecha 2 de septiembre de 2016, del Ministerio del Medio Ambiente, que establece Plan de Descontaminación Atmosférica para la comuna de Valdivia, y
+Considerando:
+1. La importancia que tiene para este Ministerio potenciar las obras de Eficiencia Energética, en especial aquellas destinadas a fomentar el ahorro energético en las viviendas de sectores más vulnerables.
+2. La necesidad de atender a las familias que requieren acondicionar térmicamente sus viviendas para mejorar su estándar de confort térmico y con el objeto de asegurar la eficiente entrega de los subsidios asignados a cada región para este tipo de proyectos, se ha estimado necesario establecer condiciones especiales para el otorgamiento de dichos subsidios, las que serán calificadas por el Serviu respectivo.
+3. La alta contaminación atmosférica presente en algunas comunas de la Región del Libertador Bernardo O'Higgins, como también en las comunas de Talca y Maule, Región del Maule; Chillán y Chillán Viejo, Región del Biobío; Temuco y Padre Las Casas, Región de la Araucanía; Valdivia, Región de Los Ríos; Osorno, Región de Los Lagos y Coyhaique, Región de Aysén, requiriendo mejorar el acondicionamiento térmico de las viviendas con el fin de reducir el consumo de combustibles y contribuir a rebajar los gastos fijos de las familias.
+4. La necesidad de atender el máximo de familias que requieran acondicionar térmicamente sus viviendas para mejorar su eficiencia energética y estándar de confort térmico, en especial aquellas que residen en zonas que se encuentran saturadas de material particulado, dicto la siguiente
+Resolución:
