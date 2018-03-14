@@ -59,6 +59,8 @@ Almagro:
 Barros Arana:
 . El tramo urbano de la Ruta S-60, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de 4 Sur.
 . El tramo urbano de la Ruta S-488, desde Calle 4 Sur hasta el límite urbano norte, a través de calle 3 Oriente.
+Cajón
+. El Sistema Vial que interconecta las rutas 5, S-215 y S-31, a través de: Acceso Sur, viaducto sobre el Río Cautín, nuevo puente y sus accesos.
 Capitán Pastene:
 . El tramo urbano de la Ruta R-90-P, desde el límite urbano Sur hasta el límite urbano Oriente; a través de: Camino a Tirúa, Av. Circunvalación, Manuel Rodríguez y Camino a Lumaco.
 Carahue:
@@ -90,7 +92,7 @@ Hualpín
 Labranza:
 . El tramo urbano de la Ruta S-30, desde el límite urbano poniente hasta el límite urbano oriente, a través del par vial calle 1 Norte y calle 1 Sur.
 Las Hortensias:
-. El tramo urbano de la Ruta S-61, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Freire.
+. El tramo urbano de la Ruta S-61, desde el límite rbano Poniente hasta el límite urbano Oriente; a través de Av. Freire.
 Lautaro:
 . El tramo urbano de la Ruta S-11-R, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: Jequier, O'Higgins, Carrera, Barros Arana y San Patricio.
 Lican Ray:
