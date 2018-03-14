@@ -1,0 +1,1 @@
+El 6 de enero de 2018, desde que me ausente del territorio nacional y hasta mi regreso, me subrogará en el mando supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior y Seguridad Pública señor Mario Fernández Baeza.
