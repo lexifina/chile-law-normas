@@ -518,8 +518,8 @@ acuerdo a la sumatoria de los
 registros diarios que el centro
 mantiene.
 2. Dicha información deberá remitirse
-al Servicio como máximo el tercer
-día hábil de la semana siguiente,
+al Servicio como máximo el primer día
+hábil de la semana siguiente,
 en el formato disponible en el
 Sistema de Información y Fiscalización
 de Acuicultura, SIFA, o el que el
