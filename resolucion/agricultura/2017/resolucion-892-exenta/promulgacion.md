@@ -1,0 +1,1 @@
+Firmó: Óscar Enrique Concha Díaz, Director Regional SAG Región Metropolitana. El documento íntegro del presente extracto se encuentra disponible en todas las oficinas del Servicio Agrícola y Ganadero a lo largo del país, o en el siguiente url: http://firmaelectronica.sag.gob.cl/SignServerEsign/visualizadorXML/787EE0CB1945B2D9192FCB08B07319A5CAC84245.
