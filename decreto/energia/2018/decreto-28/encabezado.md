@@ -1,0 +1,9 @@
+OTORGA A PARQUE EÓLICO RENAICO SPA, CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER EL TRAMO 3 DEL PROYECTO DE TRANSMISIÓN ELÉCTRICA DENOMINADO "LÍNEA 1X220 KV PER - MULCHÉN", EN LA REGIÓN DEL BIOBÍO, PROVINCIA DEL BIOBÍO, COMUNA DE MULCHÉN
+Núm. 28.- Santiago, 2 de febrero de 2018.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 604/ ACC 1835940/ DOC 1629821, de 15 de enero de 2018; lo dispuesto en los artículos 11° y 29° del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que Fija el texto refundido, coordinado y sistematizado del DFL Nº 1, de Minería, de 1982, en adelante Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la ley Nº 18.410; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord Nº 604/ ACC 1835940/ DOC 1629821, de 15 de enero de 2018, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880.
+2. Que la resolución exenta Nº 18.092, de fecha 06.04.2017 y la resolución exenta Nº 19.867, de fecha 04.08.2017, ambas de la Superintendencia de Electricidad y Combustibles, acogieron las peticiones de división de la concesión eléctrica definitiva para el proyecto denominado "Línea 1x220 kV PER - Mulchén", presentada por Parque Eólico SpA, con fecha 24.06.2017.
+3. Que las aceptaciones de la Superintendencia de Electricidad y Combustibles, señaladas en el considerando anterior, se efectuaron de acuerdo a lo dispuesto en el artículo 29º de la Ley General de Servicios Eléctricos, dividiéndose materialmente la concesión solicitada en diversos tramos, correspondiendo el presente acto administrativo al "Tramo 3".
+Decreto:
