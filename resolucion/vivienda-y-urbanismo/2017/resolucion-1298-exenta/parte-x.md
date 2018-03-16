@@ -1,4 +1,4 @@
-1. Reemplázase el Resuelvo N° 10, correspondiente al Párrafo 4° Recursos Disponibles, de la resolución exenta N° 733 , de esta Seremi, de fecha 20.07.2017, por el siguiente:
+1. Reemplázase el Resuelvo N° 10, correspondiente al Párrafo 4° Recursos Disponibles, de la resolución exenta N° 733, de esta Seremi, de fecha 20.07.2017, por el siguiente:
 "10.- Los recursos involucrados para la selección ascienden a un total de 285.025,17 U.F. y su distribución territorial será la siguiente":
 .
 2. Apruébanse las nóminas de Comités seleccionados en el proceso de postulación del Llamado Regional en Condiciones Especiales de 2017, realizado a través de la resolución exenta N° 733 de esta Seremi, de fecha 20.07.2017, cuyos expedientes fueron aprobados hasta el día 25.09.2017. Estas nóminas se entenderán formar parte integrante de la presente resolución, fijándose el número de postulantes seleccionados por territorio, de acuerdo a las siguientes tablas:
