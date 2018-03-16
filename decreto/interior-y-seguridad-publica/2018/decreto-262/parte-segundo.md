@@ -1,0 +1,2 @@
+Artículo segundo: Para el efectivo cumplimiento de lo dispuesto en el artículo 60 del Reglamento de Documentación, Nº 22, de Carabineros de Chile, aprobado por el decreto Nº 3.612, de 1961, del Ministerio del Interior, Carabineros deberá remitir al Ministerio del Interior y Seguridad Pública el primer compendio actualizado de normas legales, reglamentarias y de órdenes generales de la Institución, sesenta días después de la fecha de entrada en vigencia del presente decreto.
+La remisión de los restantes compendios se ceñirá a lo dispuesto en el artículo mencionado.
