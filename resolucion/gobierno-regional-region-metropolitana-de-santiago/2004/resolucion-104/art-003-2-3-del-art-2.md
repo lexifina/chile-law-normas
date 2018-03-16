@@ -1,2 +1,1 @@
-Artículo 3.2.3.- Uso preferente de vivienda en pasajes.
-En los predios que enfrentan vías de ancho menor a 8 m. entre líneas oficiales, ubicadas en cualquiera de las zonas de uso de suelo definidas en esta Ordenanza, el uso de suelo será exclusivamente de vivienda, cuando más de un 50% de los predios de la cuadra tengan este mismo destino. Esta condición prevalece en el caso de fusiones y/o predios que enfrentan además otra vía.
+Artículo 3.2.3.- Derogado.

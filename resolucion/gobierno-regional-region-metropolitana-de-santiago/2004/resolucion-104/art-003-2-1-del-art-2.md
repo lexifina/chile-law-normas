@@ -1,2 +1,1 @@
-Artículo 3.2.1.- Concordancia entre Patentes Municipales y Usos de suelo.
-Al emitir el informe a que se refiere el artículo 58 de la Ley General de Urbanismo y Construcciones, para el otorgamiento de patentes municipales, el Director de Obras tendrá en consideración los usos de suelo fijados para cada zona y las condiciones que se establecen en particular para servicios artesanales, actividades productivas, almacenamiento y transporte en la presente Ordenanza, como pueden ser anchos de calles, dimensiones mínimas de terreno, u otras.
+Artículo 3.2.1.- Derogado.
