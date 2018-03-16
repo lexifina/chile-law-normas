@@ -1,4 +1,4 @@
-1. Llámese a postulación a los Condominios de Viviendas Sociales emplazados en las regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Biobío, de La Araucanía, de Los Ríos, de Aysén del General Carlos Ibáñez del Campo y Metropolitana de Santiago, para el otorgamiento de subsidios del Programa de Protección del Patrimonio Familiar correspondientes al Título I: Equipamiento Comunitario y/o Mejoramiento del Entorno, destinados a reparar, mantener y/o mejorar el equipamiento comunitario y las áreas comunes de la copropiedad; del Título II Mejoramiento de la Vivienda, letras b.4) y b.5) del artículo 5° del DS N° 255 (V. y U.), de 2006, destinados al desarrollo de proyectos de Mejoramiento de Bienes Comunes Edificados y Obras de Innovaciones de Eficiencia Energética y Acondicionamiento Térmico, incluyendo las redes de servicio, y del Título III correspondientes a Ampliación de la Vivienda.
+1. Llámese a postulación a los Condominios de Viviendas Sociales emplazados en las regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Biobío, de Los Ríos, de Aysén del General Carlos Ibáñez del Campo y Metropolitana de Santiago, para el otorgamiento de subsidios del Programa de Protección del Patrimonio Familiar correspondientes al Título I: Equipamiento Comunitario y/o Mejoramiento del Entorno, destinados a reparar, mantener y/o mejorar el equipamiento comunitario y las áreas comunes de la copropiedad; del Título II Mejoramiento de la Vivienda, letras b.4) y b.5) del artículo 5° del DS N° 255 (V. y U.), de 2006, destinados al desarrollo de proyectos de Mejoramiento de Bienes Comunes Edificados y Obras de Innovaciones de Eficiencia Energética y Acondicionamiento Térmico, incluyendo las redes de servicio, y del Título III correspondientes a Ampliación de la Vivienda.
 2. Los postulantes podrán ser seleccionados por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo (Seremi), mediante resoluciones exentas, de acuerdo a los siguientes plazos:
 .
 Únicamente podrán digitarse en el Sistema Rukan los proyectos previamente calificados por Serviu.
@@ -41,7 +41,15 @@ Las copropiedades beneficiadas en virtud de las resoluciones exentas N° 3.239 (
 En el caso de los proyectos correspondientes a la modalidad de Subsidio a la Familia, las PSAT deberán identificar en la presentación del Plan de Habilitación Social, al técnico o profesional del área jurídica que será responsable y estará a cargo de conducir las acciones correspondientes al proceso de formalización de la copropiedad. Alternativamente, podrá identificarse a un profesional de otra área, que acredite competencia y experiencia previa en procesos de formalización de copropiedades.
 12. La ejecución de los proyectos seleccionados y los gastos de asistencia técnica correspondientes, serán financiados con los recursos disponibles para este llamado, conforme a lo establecido en el resuelvo 13 de la presente resolución exenta.
 13. Los recursos disponibles para efectuar la selección de proyectos en Condominios Sociales que se encuentren certificados como Copropiedades Objeto del Programa, de acuerdo a lo establecido en el resuelvo 6, letra a), de la presente resolución, serán los siguientes:
-.
+Regiones CVS
+Valparaíso 300.000
+Región Metropolitana 350.000
+O'Higgins 19.016
+Maule 27.160
+Biobío 150.000
+Los Ríos 78.152
+Aysén 25.058
+Total 949.386
 14. De no haber recursos suficientes para seleccionar a la totalidad de los proyectos postulados, se deberá realizar un proceso de prelación, por parte de una Comisión Evaluadora que convocará el Secretario Regional Ministerial, integrada por a lo menos 2 profesionales representantes de la Seremi y Serviu respectivo hasta enterar el total de los recursos disponibles.
 Dicha prelación, se realizará en base a los factores descritos a continuación:
 .
@@ -80,7 +88,7 @@ c) Que, encontrándose la obra en ejecución, se registra un avance de obras igu
 Extraordinariamente, la Seremi podrá definir un plazo de prórroga mayor a la vigencia del subsidio e/o identificar una causal distinta a las indicadas en las letras a), b) y c) del presente resuelvo.
 Por su parte, en los casos en que una PSAT inicie la tramitación de la prórroga de vigencia de subsidios, con posterioridad a la fecha de su vencimiento, la Seremi deberá adoptar las medidas sancionatorias que corresponda en virtud del Convenio Marco vigente y definir la aplicación de un nuevo plazo de vigencia de subsidios.
 20. El inicio de las obras se realizará en un plazo máximo de 60 días corridos desde la fecha de la resolución exenta de selección de beneficiarios emitida por la Seremi. La empresa constructora en conjunto con el PSAT deberá realizar, dentro de los 15 días corridos desde la fecha de dicha resolución exenta, una Asamblea de Copropietarios y Residentes, donde se informen las características técnicas del proyecto, el plazo de su ejecución, la planificación general del proyecto y sus partidas, los encargados de la obra y de la inspección técnica de obras, las características, objetivos y planificación general del PHS y sus encargados.
-Excepcionalmente, en las regiones de Biobío, Araucanía, Los Ríos y Aysén, la Seremi podrá establecer, mediante la resolución exenta de selección correspondiente, un plazo máximo de hasta 240 días para el inicio de las obras de los proyectos seleccionados en este llamado, a fin de cautelar la buena ejecución de las obras en relación a las condiciones climáticas.
+Excepcionalmente, en las regiones de Biobío, Los Ríos y Aysén, la Seremi podrá establecer, mediante la resolución exenta de selección correspondiente, un plazo máximo de hasta 240 días para el inicio de las obras de los proyectos seleccionados en este llamado, a fin de cautelar la buena ejecución de las obras en relación a las condiciones climáticas.
 21. El monto de ahorro mínimo exigido, dependiendo del tipo de proyecto y postulación, será el siguiente:
 .
 A fin de optar al subsidio adicional para el financiamiento de Obras de Acondicionamiento Térmico y/o Eficiencia Energética, las postulaciones deberán incrementar el monto de ahorro mínimo respecto a lo descrito en el cuadro precedente, según lo dispuesto en el resuelvo 17 de la presente resolución.
