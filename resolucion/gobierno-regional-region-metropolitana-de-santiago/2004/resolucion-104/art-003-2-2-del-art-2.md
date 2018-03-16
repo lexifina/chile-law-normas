@@ -1,4 +1,1 @@
-Artículo 3.2.2.- Usos de suelo condicionados al ancho de la vía.
-Cuando un predio enfrente dos calles de distinto ancho y opte por el uso de suelo que le permita sólo una de ellas, deberá tener en ésta última todos sus accesos peatonales principales y vehiculares. Se exceptúan aquellos proyectos que se emplacen en vías estructurantes que justifiquen técnicamente a través de un estudio de tránsito la conveniencia de redistribuir sus accesos hacia vías secundarias, que no obstante no podrán ser pasajes de uso exclusivo de vivienda.
-Para efecto de establecer el ancho de la vía a que se condiciona un uso, el ancho a considerar será el predominante en la longitud total de la vía. No se consideran en este caso ensanchamientos parciales de vías secundarias, que tienen como objeto la formación de áreas verdes.
-En el caso de que el predio que opta por un uso de suelo condicionado al ancho de la vía se encuentra afecto a expropiación, para autorizar dicho uso el proyecto deberá contemplar la materialización de la vialidad proyectada.
+Artículo 3.2.2.- Derogado.

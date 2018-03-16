@@ -1,1 +1,1 @@
-Artículo 3.1.1.- Cesiones y obras de urbanización. Según corresponda a cada proyecto, se deberán efectuar las cesiones u obras de urbanización necesarias, que resulten de lo dispuesto por la LGU y C, la OGU y C y la Ley Nº19.537 sobre Copropiedad Inmobiliaria.
+Artículo 3.1.1.- Derogado.
