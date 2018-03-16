@@ -1,3 +1,1 @@
-Artículo 3.2.8.- Impacto acústico y aplicación de los niveles de presión sonora por zonas de usos de suelo.
-Para efecto de la aplicación de los niveles de presión sonora por zonas de usos de suelo, fijados en el Decreto Supremo Nº146197 del Ministerio Secretaría General de la República, CONAMA, u otros que se decrete, se atendrá a la concordancia de zonas de usos de suelo establecidas en la Ordenanza Municipal correspondiente, y en su falta al informe de Asesoría Urbana.
-Para la instalación de actividades que generan un impacto acústico en el entorno, como discotecas, cabarets, salas de espectáculos y eventos, se deberán adoptar las medidas de control acústico necesarias para el cumplimiento de la norma señalada en el inciso anterior, lo cual será certificado por un profesional competente.
+Artículo 3.2.8.- Derogado.
