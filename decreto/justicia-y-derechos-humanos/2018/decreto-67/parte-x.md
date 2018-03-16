@@ -1,0 +1,3 @@
+1° Desígnase a don Jean Pierre Matus Acuña, RUN 10.866.403-7 como abogado integrante de la Excma. Corte Suprema, por el trienio marzo 2018 - marzo 2021.
+2° Modifícase el decreto supremo Nº 63 del Ministerio de Justicia y Derechos Humanos de fecha 26 de enero de 2018 , en el sentido de incorporar a la persona mencionada en el numeral anterior en el tercer lugar del listado de abogados integrantes de la Excma. Corte Suprema, pasando el tercero a ocupar el cuarto lugar del orden de precedencia y así sucesivamente.
+3° La persona nombrada, por razones de buen servicio, deberá asumir sus funciones el 1 de marzo del año en curso, previo juramento de rigor, sin necesidad de esperar la total tramitación del presente decreto.
