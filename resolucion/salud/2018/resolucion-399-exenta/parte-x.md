@@ -1,0 +1,1 @@
+1°.- Declárense la existencia de razones de salud pública que justifican el otorgamiento de licencias no voluntarias relacionadas con derechos patentarios que afecten a sofosbuvir y cualquiera de sus asociaciones con otros antivirales de acción directa.
