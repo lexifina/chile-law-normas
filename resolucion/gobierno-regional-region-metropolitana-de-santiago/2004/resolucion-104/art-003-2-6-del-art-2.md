@@ -1,3 +1,1 @@
-Artículo 3.2.6.- Servicios artesanales.
-Para efecto de su localización en las distintas zonas se clasificarán como servicios artesanales de escala vecinal, básicamente las actividades señaladas en el Cuadro Nº1, realizadas mediante un proceso predominantemente manual, por un máximo de tres personas y cuando se desarrollan en un recinto máximo de 50m2 construidos, que puede ser complementario a la vivienda o un local comercial.
-Las actividades que no respondan a las características antes señaladas para los Servicios Artesanales, se clasificarán como talleres, garajes, industrias o almacenamiento, según corresponda, debiendo cumplir con las condiciones que se establecen para dichos usos.
+Artículo 3.2.6.- Derogado.

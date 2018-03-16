@@ -1,2 +1,5 @@
-Artículo 3.3.3.- Continuidad y pareo en predios de frentes menores a 15 m.
-El Director de Obras podrá autorizar la edificación continua o pareada, construida simultáneamente o diferida en el tiempo, por ambos costados, en sitios de frente igual o menor a 10m; y por un costado en sitios de 15m o menos de frente. Dicha continuidad o pareo, podrá autorizarse hasta dos pisos, con una altura máxima de 6 m, considerando se obtenga una correcta armonía y asoleamiento para las edificaciones colindantes involucradas. La extensión y profundidad de esta edificación se determinará teniendo en cuenta las características de las edificaciones colindantes, considerando conjuntamente un máximo del 60% del deslinde común y una profundidad máxima de 15 m. a la línea de edificación, prevaleciendo la condición más restrictiva.
+Artículo 3.3.3.- Continuidad.
+Excepciones a la continuidad:
+Las edificaciones continuas podrán generar excepciones al plano de continuidad en hasta un tercio del plano de fachada, medidos en forma horizontal, desde uno de los deslindes prediales. La altura de la edificación continua será la definida por cada una de las zonas de edificación descritas en el presente instrumento de planificación territorial.
+. Posibilidades de retranqueos:
+Se podrán generar hasta un máximo de tres (3) retranqueos a partir de la línea de edificación y desde la altura máxima de continuidad, definida para la zona de edificación.

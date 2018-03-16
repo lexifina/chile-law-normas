@@ -1,3 +1,1 @@
-Artículo 3.1.3.- Evacuación de aguas lluvias.
-En el sector norte de la comuna, desde las calles Av. Dorsal - Pedro Donoso al norte, donde de acuerdo al estudio de Factibilidad de Aguas Lluvias de este PRC, no existe un sistema público de evacuación de aguas lluvias, hasta que éste no se implemente, el proyecto deberá considerar una solución de absorción de las aguas al interior del predio. Para ello deberá considerarse como mínimo un 30% de terreno permeable y en los casos de proyectos ubicados en predios de superficie mayor a 1000 m², presentar un proyecto de absorción, el cual podrá basarse en el Manual "Técnicas Alternativas para Soluciones de Aguas Lluvias en Sectores Urbanos. Guía de Diseño.", Ministerio de Vivienda y Urbanismo, 1996.
-Sin perjuicio de lo anterior, la evacuación de aguas lluvias en toda la comuna deberá ceñirse a lo establecido en el artículo 4.1.6 de la 0.G. U. y C.
+Artículo 3.1.3.- Derogado.
