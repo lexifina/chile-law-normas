@@ -1,0 +1,3 @@
+1. Apruébase el documento denominado "Orientaciones Técnicas para la Visita Domiciliaria Integral", cuyo texto se adjunta y forma parte de la presente resolución, el que consta de 116 páginas, todas ellas visadas por la Jefa de la División de Prevención y Control de Enfermedades.
+2. Publíquese, por el Departamento de Ciclo Vital, el texto íntegro de "Orientaciones Técnicas para la Visita Domiciliaria Integral", y el de la presente resolución en el sitio www.minsal.cl, a contar de la total tramitación de esta última.
+3. Remítase un ejemplar de "Orientaciones Técnicas para la Visita Domiciliaria Integral", a los Servicios de Salud y a las Secretarías Regionales Ministeriales del país.
