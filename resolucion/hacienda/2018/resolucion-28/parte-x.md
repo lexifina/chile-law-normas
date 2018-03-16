@@ -1,0 +1,3 @@
+Refunde y complementa instrucciones referidas al proceso de Reavalúo de los Bienes Raíces de la Segunda Serie no Agrícola con vigencia al 01.01.2018.
+Fija Valores de Terrenos y Construcciones para el Reavalúo de los Bienes Raíces de la Segunda Serie no Agrícola, Montos de Avalúo Exento y de Avalúo para Cambio de Tasa del Impuesto Territorial, para predios no Agrícolas destinados a la Habitación y, Exención de Pleno Derecho, para predios no Agrícolas, todos reavaluados con vigencia 1º de enero de 2018.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (sii.cl) y, además, aparecerá en el Boletín del SII en marzo de 2018.
