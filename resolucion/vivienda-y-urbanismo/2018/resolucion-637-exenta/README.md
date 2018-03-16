@@ -1,6 +1,6 @@
 # Resolución 637 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2018 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO SEGUNDO, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES DE VALPARAÍSO, DEL LIBERTADOR BERNARDO O'HIGGINS, DEL MAULE, DEL BIOBÍO, DE LOS RÍOS, DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO Y METROPOLITANA DE SANTIAGO. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1114887&idVersion=2018-02-10>
-- Date: 2018-02-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de febrero de 2018 (2018-02-10); publicada en el Diario Oficial el 10 de febrero de 2018, promulgada el 6 de febrero de 2018)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1114887&idVersion=2018-03-16>
+- Date: 2018-03-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de marzo de 2018 (2018-03-16))
 - Text layer: html
 - Units: full text (no article headings found)
