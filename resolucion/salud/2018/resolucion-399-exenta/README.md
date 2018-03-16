@@ -1,0 +1,6 @@
+# Resolución 399 EXENTA de 2018, Ministerio de Salud: DECLARA RAZONES DE SALUD PÚBLICA, EN EL CONTEXTO DEL NUMERAL 2° DEL ARTÍCULO 51° DEL DECRETO CON FUERZA DE LEY N° 3, DE 2006, DEL MINISTERIO DE ECONOMÍA, QUE FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY DE PROPIEDAD INDUSTRIAL, QUE JUSTIFICAN PRONUNCIAMIENTO EN MATERIA DE OTORGAMIENTO DE LICENCIAS NO VOLUNTARIAS RELACIONADAS CON DERECHOS PATENTARIOS QUE AFECTEN A SOFOSBUVIR Y CUALQUIERA DE SUS ASOCIACIONES CON OTROS ANTIVIRALES DE ACCIÓN DIRECTA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1116217&idVersion=2018-03-16>
+- Date: 2018-03-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de marzo de 2018 (2018-03-16); publicada en el Diario Oficial el 16 de marzo de 2018, promulgada el 9 de marzo de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
