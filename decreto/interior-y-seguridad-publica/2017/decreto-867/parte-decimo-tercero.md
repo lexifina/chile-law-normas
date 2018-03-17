@@ -1,0 +1,14 @@
+Artículo décimo tercero. Obligaciones: Las empresas de seguridad privada deberán cumplir con las siguientes obligaciones:
+1. Mantener bajo reserva toda la información de que dispongan o que les sea proporcionada en razón de los servicios que prestan y velar porque su personal guarde igual reserva. Se exceptuarán de lo anterior las solicitudes de información efectuadas tanto por las autoridades dentro del ámbito de sus respectivas competencias, así como aquellos requerimientos de información realizados por el Ministerio Público o los Tribunales de Justicia del país.
+Así también, de conformidad con la ley N° 20.502, podrá requerir esta información la Subsecretaría del Interior del Ministerio del Interior y Seguridad Pública.
+2. Cumplir las directrices u obligaciones que le imponga la Autoridad Fiscalizadora en materia de Seguridad Privada respectiva, en el ámbito de sus respectivas competencias, mediante resolución fundada.
+3. Elaborar y enviar un informe a la Autoridad Fiscalizadora en materia de Seguridad Privada respectiva, dentro de los últimos cinco días hábiles de los meses de mayo y noviembre de cada año, que dé cuenta de lo siguiente:
+a) El cumplimiento de los requisitos exigidos para actuar como empresa de seguridad privada.
+En caso de que la Autoridad Fiscalizadora en materia de Seguridad Privada respectiva verifique que se han perdido alguno de los requisitos, podrá revocar la autorización concedida, mediante resolución fundada.
+b) El cumplimiento de los requisitos establecidos en el presente reglamento, por parte de quienes se desempeñan bajo su dependencia, en la forma señalada en el artículo tercero.
+c) La celebración de los contratos de prestación de los distintos servicios de seguridad privada, los que deberán, en todo caso, formalizarse por escrito.
+La falta de entrega de los antecedentes indicados anteriormente, o la prestación de servicios regulados por este reglamento sin un contrato suscrito por las partes, será motivo suficiente para revocar la autorización concedida.
+4. Remitir cualquier antecedente o información que sea solicitada por la Subsecretaría del Interior o la Autoridad Fiscalizadora en materia de Seguridad Privada, dentro del plazo que dichas instituciones determinen, con la finalidad de verificar el cumplimiento de las exigencias establecidas en este reglamento.
+5. Poner a disposición de sus clientes, y público en general, medios de comunicación expeditos que permitan atender solicitudes y consultas.
+6. Informar de manera veraz y oportuna al cliente que contrate servicios de seguridad privada sobre la naturaleza de estos, su precio, condiciones de contratación y otras características relevantes de los mismos, debiendo prestarlos en los términos convenidos en el contrato respectivo.
+7. Las demás que determine la ley y la reglamentación sobre seguridad privada.
