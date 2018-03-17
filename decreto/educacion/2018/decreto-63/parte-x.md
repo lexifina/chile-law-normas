@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al Sitio Histórico y Arqueológico "Corrales de Chalaco" ubicado en la comuna de Putaendo, provincia de San Felipe de Aconcagua, Región de Valparaíso.
+El área protegida tiene una superficie de 797.831 mts2, como se grafica en el polígono con las letras A-B-C-D-E-F-G-H-I-J-K-L-M-N-Ñ-A, del plano adjunto N° 030-2017, de 24/11/2017, visado por el Consejo de Monumentos Nacionales que forma parte del presente decreto y cuyos límites son los siguientes:
