@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Los requisitos que establecen las letras a) y b) del nuevo artículo 11 del decreto N° 1.773, de 1994, del Ministerio del Interior, que aprueba el reglamento del decreto ley N° 3.607, no serán exigibles a aquellos vigilantes privados que a la época de la publicación de este reglamento, se encuentren autorizados para ejercer sus funciones.
