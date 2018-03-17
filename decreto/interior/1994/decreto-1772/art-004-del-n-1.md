@@ -1,1 +1,1 @@
-Artículo 4°: La notificación del decreto supremo antes referido, la hará Carabineros de Chile de acuerdo con el procedimiento señalado en el inciso 2° del artículo 3° de la Ley N° 19.303, levantando el acta correspondiente.
+Artículo 4°: La notificación del decreto supremo antes referido, se realizará por conducto de la Intendencia Regional respectiva.
