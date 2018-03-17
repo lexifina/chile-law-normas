@@ -7,3 +7,5 @@ Artículo 2º ter: Apruébanse los siguientes programas de estudio para 2º año
 6. Orientación.
 7. Lengua y Literatura.
 8. Artes Visuales.
+9. Música.
+10. Tecnología.
