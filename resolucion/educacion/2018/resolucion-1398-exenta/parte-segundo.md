@@ -1,0 +1,1 @@
+Artículo segundo: Delégase en el Director de Educación Pública, la facultad de firmar, "Por orden de la Ministra de Educación", los actos administrativos que aprueban convenios de desempeño que suscribe el Director de Educación Pública, en el marco del Fondo de Apoyo a la Educación Pública.
