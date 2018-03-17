@@ -1,0 +1,1 @@
+Décimo: Modifícase el artículo 15 del decreto N° 93, de 1985, del Ministerio de Defensa Nacional , que aprueba reglamento del artículo 5 bis del DL N° 3.607, modificado por el DL N° 3.636, ambos de 1981, y por la ley N° 18.422, suprimiéndose la siguiente frase ", tipo de uniforme".
