@@ -1,0 +1,3 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, a la "Iglesia Nuestra Señora de Lourdes de Reumén", ubicada en calle Arauco Nº 287, Esquina Malaquías Concha, comuna de Paillaco, provincia de Valdivia, Región de Los Ríos.
+El área protegida tiene una superficie de 1.369 mts2, la superficie construida asciende a 270 mts2, como se grafica en el polígono con las letras A-B-C-D-E-A, del plano Nº 045-1-2017, de los planos Nº 045-2-2017 y Nº 045-3-2017, todos de 04/10/2017, visados por el Consejo de Monumentos Nacionales y que forman parte del presente decreto y cuyos límites son los siguientes:
+.
