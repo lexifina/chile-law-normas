@@ -1,0 +1,2 @@
+Séptimo: Agrégase al artículo 5 del decreto N° 93, de 1985, del Ministerio de Defensa Nacional , que aprueba reglamento del artículo 5 bis del DL N° 3.607, modificado por el DL N° 3.636, ambos de 1981, y por la ley N° 18.422, a continuación del punto final, lo siguiente:
+"Para el caso de las personas naturales o jurídicas que sean empresas de seguridad privada, dicha autorización será entregada de conformidad con lo dispuesto en el Título Tercero del reglamento que se aprueba mediante el decreto N° 867, de fecha 13 de junio de 2017".
