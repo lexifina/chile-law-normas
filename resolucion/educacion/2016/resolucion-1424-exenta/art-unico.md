@@ -1,1 +1,0 @@
-Artículo único: Delégase en la Subsecretaria de Educación, la facultad de suscribir, bajo la fórmula "Por orden de la Ministra de Educación", los actos administrativos que aprueben convenios en el marco del Fondo de Apoyo a la Educación Pública.
