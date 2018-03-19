@@ -1,0 +1,1 @@
+Concédese el retiro voluntario en el carácter de absoluto de la Institución, a contar del 12 de marzo de 2018, al General Director de Carabineros, don Bruno Arnoldo Villalobos Krumm, RUN Nº 7.667.700-K, el que se hará efectivo a contar de esta fecha.
