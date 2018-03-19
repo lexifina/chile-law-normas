@@ -1,0 +1,8 @@
+1° Ejecútase el Acuerdo de Consejo N° 2.989, de 2018, que "Modifica Acuerdo de Consejo N° 2.892, de 2015, Modificado por Acuerdos de Consejo N° 2.906 y N° 2.935, ambos de 2016, que crea el "Comité de Minería No Metálica"."
+2° Modifícase la resolución (A) N° 19 , que aprueba el Reglamento por el cual deberá regirse el "Comité de Minería No Metálica", modificada por resolución (A) N° 63 y N° 167, todas de 2016 y de Corfo, en el siguiente sentido:
+a) Incorpórase en el numeral 3°, del Título II "Órganos y Atribuciones", la siguiente letra m):
+"m) Dos representantes de comunidades indígenas, constituidas en conformidad con lo dispuesto en la ley N° 19.253, que "Establece Normas sobre Protección, Fomento y Desarrollo de los Indígenas, y Crea la Corporación Nacional de Desarrollo Indígena", designados por el Vicepresidente Ejecutivo de Corfo".
+b) Reemplázase el párrafo final del numeral 3°, del Título II "Órganos y Atribuciones", por el que sigue:
+"Los Consejeros deberán dar cumplimiento al principio de probidad administrativa y al deber de abstención que derivan del ejercicio de una función pública. Asimismo, les resultarán aplicables las normas sobre inhabilidades de ingreso contenidas en el Título III de la ley N° 18.575, en atención a que ejercerán un cargo o función pública en la Administración del Estado".
+c) Reemplázase el párrafo primero del numeral 6°, del Título II "Órganos y Atribuciones", por el siguiente:
+"El Consejo se reunirá las veces y en la forma que el mismo determine. Convocado el Consejo por el Presidente, las citaciones las hará el Secretario. El quórum para que sesione el Consejo será de siete miembros. Los Acuerdos se adoptarán por la simple mayoría de los miembros presentes".
