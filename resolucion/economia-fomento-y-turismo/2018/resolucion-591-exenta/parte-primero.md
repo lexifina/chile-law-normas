@@ -1,5 +1,5 @@
 Artículo primero: Incorpórase al Programa Sanitario General de Vigilancia y Control para la Región de Magallanes y Antártica Chilena, aprobado por este Servicio mediante resolución exenta número 6.246, citada en Vistos, las siguientes medidas para cuyo establecimiento procede modificar los programas sanitarios específicos de Piscirickettsiosis y de Caligidosis, en los términos que pasa a indicar:
-I.- Modifícase el Programa Sanitario Específico de piscirickettsiosis, contenido en resolución exenta número 3.174 , citada en Vistos, en los siguientes términos:
+I.- Modifícase el Programa Sanitario Específico de piscirickettsiosis, contenido en resolución exenta número 3.174, citada en Vistos, en los siguientes términos:
 . Incorpórase en el artículo primero numeral 5. Criterios para la clasificación de centros de cultivo, el numeral 5.4 en los siguientes términos:
 5.4 En Magallanes:
 Caso sospechoso: Jaula que presenta detección del agente, signología de la enfermedad o mortalidad asociada a Piscirickettsiosis. Ante la detección de una jaula sospechosa, el titular del centro debe completar y enviar al Servicio una encuesta epidemiológica (disponible en página web del Servicio).
@@ -16,7 +16,7 @@ Los titulares de los centros de cultivo emplazados en la Región de Magallanes, 
 . Entregar un plan de acción por jaula que contemple y describa a lo menos alguna de las siguientes acciones: extracción de peces moribundos, desdobles con fines sanitarios, cosecha o eliminación parcial o total de las jaulas afectadas y tratamientos farmacológicos.
 . Este plan contará con un seguimiento por 6 semanas, al final de las cuales, si presenta mortalidad total > 0,15%, deberá cosechar la(s) jaula(s) afectada(s), dentro de un plazo no superior a 7 días corridos.
 . Los centros con mortalidades por piscirickettsiosis inferior a 0,1% se mantendrán en vigilancia hasta que no se detecten resultados positivos o mortalidad por piscirickettsiosis, y deberán continuar con las medidas del plan de acción.
-II.- Modifícase el Programa Sanitario Específico de Caligidosis, contenido en resolución exenta número 13 , citada en Vistos, en los siguientes términos:
+II.- Modifícase el Programa Sanitario Específico de Caligidosis, contenido en resolución exenta número 13, citada en Vistos, en los siguientes términos:
 . Elimínase en el artículo primero numeral 7.4.6 Control de Caligidosis sólo lo siguiente "(...) por un periodo de 6 meses desde la publicación de la presente resolución"
 . Incorpórase en el artículo primero el numeral 7.4.7 Control de Caligidosis lo siguiente: En base a lo anterior se establecen las siguientes definiciones de caso, para los centros de cultivo emplazados en la Región de Magallanes:
 a) Caso sospechoso: toda jaula de centro de alta vigilancia (S. salar u O. mykiss), que durante el muestreo semanal de carga parasitaria, presente cargas promedio > 0 Caligus, en cualquier estadio.
