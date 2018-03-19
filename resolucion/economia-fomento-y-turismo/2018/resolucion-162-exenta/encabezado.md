@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN N° 1.459 (E), DE 2017, QUE APROBÓ EL REGLAMENTO DEL "PROGRAMA DE APOYO A LA INVERSIÓN PRODUCTIVA PARA LA REACTIVACIÓN - IPRO"
+Núm. 162 exenta.- Santiago, 12 de febrero de 2018.
+Visto:
+1.- La resolución (E) N° 1.459, de 20 de noviembre de 2017 , que aprobó el actual Reglamento del instrumento denominado "Programa de Apoyo a la Inversión Productiva para la Reactivación" y sus modificaciones, y que incorporó la denominada "Línea de Apoyo a la Inversión de los Pueblos Originarios".
+2.- Que el Comité de Asignación de Fondos -CAF-, en su sesión celebrada el 25 de enero de 2018, aprobó, por Acuerdo N° 1, de 2018, efectuar una modificación al Programa citado precedentemente, en orden a permitir la concurrencia de subsidios de similar naturaleza para el exclusivo caso de la citada línea.
+3.- Lo dispuesto en el artículo 3° de la Ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+4.- Las facultades que me otorga la resolución (E) N° 1.459, de 2017, ya citada; la resolución (A) N° 154, de 2017 que establece las atribuciones del Comité de Asignación de Fondos -CAF- y Comités de Asignación Zonal de Fondos -CAZ-; la resolución (E) de Personal N° 58 de 2018, que establece orden de subrogación de la Gerencia de Desarrollo Competitivo, y lo establecido en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
