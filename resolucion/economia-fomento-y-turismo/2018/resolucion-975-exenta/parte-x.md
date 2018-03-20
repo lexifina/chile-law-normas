@@ -1,0 +1,1 @@
+Por resolución exenta N° 975, de 9 de marzo de 2018, de esta Subsecretaría, recházanse las solicitudes señaladas en la resolución extractada y publicada íntegramente en el sitio web www.subpesca.cl, en virtud del artículo 142 letra e) de la Ley General de Pesca y Acuicultura.
