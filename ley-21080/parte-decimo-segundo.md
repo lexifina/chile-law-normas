@@ -1,0 +1,1 @@
+Artículo décimo segundo.- Las oficinas comerciales y direcciones regionales de la Dirección General de Relaciones Económicas Internacionales existentes a la fecha de entrada en funcionamiento de la Dirección General de Promoción de Exportaciones, se mantendrán en operaciones en este último servicio.
