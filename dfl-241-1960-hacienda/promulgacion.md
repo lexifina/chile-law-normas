@@ -1,1 +1,1 @@
-Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.- J. ALESSANDRI R.- Carlos Vial I.- Roberto Vergara H.- Enrique Ortúzar E.- Pablo Pérez Z.
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.- JORGE ALESSANDRI RODRIGUEZ.- Carlos Vial.- Roberto Vergara.- Enrique Ortúzar.- Pablo Pérez.
