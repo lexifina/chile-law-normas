@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 7 de marzo de 2018.- MICHELLE BACHELET JERIA, Presidenta de la República.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores.- José Antonio Gómez Urrutia, Ministro de Defensa Nacional.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Turismo.- Marcos Barraza Gómez, Ministro de Desarrollo Social.- Jorge Canals de la Puente, Ministro del Medio Ambiente (S).
+Lo que transcribo a Us. para su conocimiento.- José Miguel Cruz Sánchez, Director General Administrativo.
