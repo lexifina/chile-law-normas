@@ -1,0 +1,6 @@
+1°.- Concede a Hidro Trilaleo SpA prórroga de plazo de la concesión eléctrica provisional para efectuar los estudios del proyecto denominado "Central Hidroeléctrica Trilaleo 4".
+2°.- La presente prórroga de plazo de la concesión provisional se otorga en conformidad con la Ley General de Servicios Eléctricos, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+3°.- La prórroga de la concesión provisional se concede por el plazo de 2 años, el que se contará desde el vencimiento del plazo establecido en la solicitud de concesión otorgada por resolución N° 1, de fecha 11.01.2016 , de esta Superintendencia, publicada en el Diario Oficial con fecha 04.03.2016.
+Por su parte, se hace presente que se mantienen los estudios que se autorizaron mediante la citada resolución N° 1, los cuales se continuarán ejecutando durante el periodo de prórroga que se concede por este acto.
+4°.- La prórroga de la concesión provisional que por este acto se otorga no exime del cumplimiento de las demás obligaciones legales, como lo es acatamiento de la legislación ambiental.
+5°.- La presente resolución deberá ser reducida a escritura pública por el interesado, dentro de treinta días contados desde su publicación en el Diario Oficial.
