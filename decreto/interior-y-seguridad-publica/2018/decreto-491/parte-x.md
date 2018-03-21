@@ -1,0 +1,2 @@
+Acéptase, a contar del 9 de marzo de 2018, la renuncia presentada a su empleo, por el General Inspector de Carabineros, don Gonzalo Alfonso Blu Rodríguez, RUN N° 8.545.616-4, la que se hará efectiva a contar de esa fecha.
+Dispóngase, el retiro temporal de la institución del General Inspector de Carabineros, don Gonzalo Alfonso Blu Rodríguez, RUN N° 8.545.616-4, el que se hará efectivo a contar de esta fecha.
