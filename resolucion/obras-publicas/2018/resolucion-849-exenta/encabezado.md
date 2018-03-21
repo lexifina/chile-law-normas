@@ -1,0 +1,10 @@
+DÉJASE SIN EFECTO RESOLUCIONES QUE INDICA, Y ASÍGNASE ROLES A CAMINOS DE USO PÚBLICO DE LAS PROVINCIAS DE CHILOÉ Y PALENA, DE LA X REGIÓN DE LOS LAGOS
+Núm. 849 exenta.- Santiago, 21 de febrero de 2018.
+Vistos:
+El decreto MOP Nº 301, de 2011, que deja sin efecto el decreto MOP Nº 556, del 13/06/1969, y el decreto MOP Nº 3, del 07/01/2011 (sin tramitar), y aprueba nuevo decreto que establece normas para la numeración y clasificación de caminos; el decreto MOP Nº 436, del 02/04/2014, que modifica el decreto MOP Nº 301; la resolución Nº 2.136, de 2000, que ratifica roles de caminos públicos: el decreto Nº 166, de 1985, que asigna roles a caminos de las regiones X y XI; el decreto Nº 61, de 1994, que declara camino nacional que indica; la resolución DV (exenta) Nº 1.815, de 1996, que asigna Rol a caminos Décima Región; el decreto MOP Nº 1.055, de 1997, que declara caminos nacionales con carácter de internacionales; el decreto MOP Nº 121, de 2009, que declara caminos nacionales; lo dispuesto en el DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la ley 15.840, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, Ley de Caminos y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1) Que la Dirección de Vialidad debe servir con objetividad a los intereses generales, y actuar de acuerdo con los principios de eficacia y coordinación que rigen a la Administración Pública.
+2) Que se requiere mantener actualizado el catastro de caminos de la Red Vial Nacional que atiende la Dirección de Vialidad.
+3) Que para el óptimo cumplimiento de lo precitado y a fin de estimular el diligente funcionamiento de la organización estatal, se ha desarrollado la labor de unificar los antecedentes de la red vial con que trabajan las Direcciones Regionales de Vialidad e incluirlos en los antecedentes de la Red Vial que se encuentra en la base de datos del Nivel Central.
+4) Que se requiere actualizar y modificar roles de caminos existentes en el catastro de la Red Vial de las Provincias de Chiloé y Palena de la X Región de Los Lagos.
+Resuelvo:
