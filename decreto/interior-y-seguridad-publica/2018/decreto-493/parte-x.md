@@ -1,0 +1,2 @@
+1°.- Desígnase, a contar del 14 de marzo de 2018, General Director de Carabineros (Grado 1), al General Inspector (Grado 2) del Escalafón de Orden y Seguridad don Hermes Eugenio Soto Isla, RUN 9.119.938-6, quien a contar de igual fecha, asume el Mando de Carabineros de Chile.
+2°.- Otórgase la condecoración "Presidente de la República", en el grado de "Collar de la Gran Cruz", extiéndase el diploma respectivo al General Director Hermes Eugenio Soto Isla.
