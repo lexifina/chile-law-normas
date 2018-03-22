@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público Móvil de Radiocomunicaciones Especializado, señalada en la letra e) de los vistos, otorgada a la empresa Iceblink Comunicaciones S.A., RUT Nº 96.960.660-7, en el sentido que su nuevo titular es la empresa Rentatel S.A., RUT Nº 88.179.500-0, ambas con domicilio en Américo Vespucio Norte Nº 2760-E, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
