@@ -27,21 +27,20 @@ III.- El Departamento Agencia Nacional de Medicamentos será dirigido por una Je
 7. Subdepartamento de Registro y Autorizaciones Sanitarias, compuesto por las siguientes Secciones:
 a) Productos Nuevos.
 b) Registros Farmacéuticos.
-c) Productos Cosméticos.
+c) Autorizaciones de Establecimientos.
 d) Estudios Clínicos.
 e) Productos Biológicos.
 f) Biofarmacia.
 8. Subdepartamento de Fiscalización, constituido por las siguientes Secciones:
 a) Buenas Prácticas.
-b) Autorizaciones de Establecimientos.
-c) Inspecciones Sanitarias.
-d) Validación de Procesos.
-e) Farmacia y Recetario Magistral.
+b) Control Sanitario.
+c) Validación de Procesos.
+d) Farmacia y Recetario Magistral.
 9. Subdepartamento Laboratorio Nacional de Control, compuesto por las siguientes secciones:
 a) Fisicoquímico.
 b) Pruebas Biológicas.
 c) Microbiología Farmacéutica.
-d) Física Médica.
+d) Calidad Farmacéutica.
 e) Calidad Farmacéutica.
 10. Subdepartamento Farmacovigilancia, compuesto por las siguientes Secciones:
 a) Farmacovigilancia.
@@ -51,6 +50,7 @@ c) Vacunas.
 a) Comercio Exterior
 b) Estupefacientes y Psicotrópicos.
 c) Vigilancia y Coordinación.
+12. Subdepartamento Productos Cosméticos.
 IV.- El Departamento Laboratorio Biomédico Nacional y de Referencia será dirigido por una Jefatura de Departamento y tendrá los siguientes Coordinadores y Subdepartamentos:
 1. Coordinador de Calidad.
 2. Coordinador de Gestión.
