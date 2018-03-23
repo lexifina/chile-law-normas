@@ -1,0 +1,7 @@
+1.- Modifícase la resolución exenta Nº 1.197, del 8 de mayo de 2017 , que determina la estructura orgánica del Instituto de Salud Pública de Chile, específicamente el número uno de la parte resolutiva, en los siguientes aspectos:
+A) Reemplázase en el número 7 del apartado III, relativo al Subdepartamento de Registro y Autorizaciones Sanitarias del Depto. Agencia Nacional de Medicamentos, donde dice "c) Productos Cosméticos" por "c) Autorizaciones de Establecimientos".
+B) Elimínase en el número 8 del apartado III, relativo al Subdepartamento de Fiscalización del Depto. Agencia Nacional de Medicamentos, la letra b) correspondiente a la Sección Autorizaciones de Establecimientos, pasando las actuales letras c), d) y e) del mismo número a ser b), c) y d), respectivamente.
+C) Reemplázase en el número 8 del apartado III, relativo al Subdepartamento de Fiscalización del Depto. Agencia Nacional de Medicamentos, la nueva letra b) correspondiente a Inspecciones sanitarias por "b) Control sanitario".
+D) Reemplázase en el número 9 del apartado III, relativo al Subdepartamento Laboratorio Nacional de Control del Depto. Agencia Nacional de Medicamentos, la letra d) correspondiente a Física Médica por "Calidad Farmacéutica".
+E) Créase un nuevo número 12 en el apartado III, relativo al Departamento Agencia Nacional de Medicamentos, del siguiente tenor: "12. Subdepartamento Productos Cosméticos".
+2.- Téngase presente que en todo lo no modificado por este acto, rige plenamente lo establecido en la resolución exenta Nº 1.197, del 8 de mayo de 2017, de este Instituto.
