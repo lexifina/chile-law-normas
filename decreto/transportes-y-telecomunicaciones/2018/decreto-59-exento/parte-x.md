@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Melipilla, Región Metropolitana, señal distintiva XQJ-176, individualizada en la letra f) de los Vistos, cuyo titular era el Centro Social y Cultural Culiprán, RUT N° 65.055.507-4.
