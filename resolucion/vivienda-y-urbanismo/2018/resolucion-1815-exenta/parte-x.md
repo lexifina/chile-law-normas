@@ -1,0 +1,1 @@
+1. Déjase sin efecto la resolución exenta N° 6.683 (V. y U.), de 24 de mayo de 2017. 2. Desígnase sujetos pasivos de la ley N° 20.730 , a los siguientes funcionarios en razón del cargo que en cada caso se indica:
