@@ -1,0 +1,4 @@
+1. Apruébese, Enmienda al Plan Regulador vigente de la Comuna de Quellón, en los siguientes términos:
+Permítase el uso de suelo "Equipamiento, clase Deporte: Solo Rodeo" en la categoría "Menor" correspondiente a la Zona de extensión especial N° 4 (ZEx-4); e incorpórese en el artículo 12° de la Ordenanza Local, en lo correspondiente a clase de equipamiento deportivo, la "Zona de extensión especial Nº 4 (ZEx-4)" y especifíquese la cantidad de 1 estacionamiento cada 20 asientos.
+2. Incorpórese, las indicaciones anteriores a la Ordenanza Local de Quellón en lo concerniente a la Zona de extensión especial Nº 4 (ZEx-4) y el artículo 12.
+3. Instrúyase a la Secretaria Comunal de Planificación a finalizar el procedimiento administrativo según indica la Ley General de Urbanismo y Construcciones y la Ordenanza General de Urbanismo y Construcción.
