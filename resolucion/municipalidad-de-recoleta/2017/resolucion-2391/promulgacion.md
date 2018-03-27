@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase, hecho, archívese.- Lo que transcribo a Ud. conforme a su original, Alfredo Parra Silva, Director de Obras Municipales.- Horacio Novoa Medina, Secretario Municipal.
