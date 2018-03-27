@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la total tramitación del presente decreto, la renuncia voluntaria presentada por don Jaime Eduardo Andrade Guenchocoy, RUN Nº 7.773.521-6, como representante de la Presidenta de la República ante la Junta Directiva de la Universidad de Atacama.
