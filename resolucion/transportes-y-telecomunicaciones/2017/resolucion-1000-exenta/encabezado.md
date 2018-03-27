@@ -1,8 +1,0 @@
-MODIFICA RESOLUCIÓN N° 470 EXENTA, DE 2013, QUE FACULTA A LOS JEFES DE DIVISIÓN Y DE DEPARTAMENTO PARA FIRMAR "POR ORDEN DEL SUBSECRETARIO DE TELECOMUNICACIONES" Y DELEGA LAS FACULTADES QUE INDICA
-Santiago, 29 de mayo de 2017.- Con esta fecha se ha resuelto lo que sigue:
-Núm. 1.000 exenta.
-Visto:
-Lo establecido en los artículos 5° y 41 del DFL N° 1/19.653, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL. (H) N° 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el DL N° 1.028, de 1975, sobre atribuciones de los Subsecretarios de Estado; el DL N° 1.762, de 1977, que crea la Subsecretaría de Telecomunicaciones; el decreto supremo N° 175, de 2016, que designa Subsecretario de Telecomunicaciones; la resolución exenta N° 470, de 2013, complementada por las resoluciones exentas Nos 3.044, de 2014, y 685, de 2017, y modificada por la resolución exenta N° 2.587, de 2015, todas de la Subsecretaría de Telecomunicaciones, que Faculta a los Jefes de División y de Departamento para firmar "Por Orden del Subsecretario de Telecomunicaciones" y delega las facultades que indica; la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
-Considerando:
-Que, producto de cambios internos que dicen relación con la dirección de esta Subsecretaría, se ha estimado necesario modificar la delegación de facultades vigente del Subsecretario de Telecomunicaciones, en materias relativas a contrataciones de bienes y servicios.
-Resuelvo:
