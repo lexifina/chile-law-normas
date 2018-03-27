@@ -1,0 +1,1 @@
+Exclúyase a doña Daniela Valdebenito Montenegro, RUN N° 11.947.401-9, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto N° 142, de 2012, del Ministerio de Justicia . Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
