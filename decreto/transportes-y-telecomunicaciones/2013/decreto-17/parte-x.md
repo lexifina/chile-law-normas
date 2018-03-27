@@ -53,9 +53,9 @@ CARACTERÍSTICAS TÉCNICAS DEL RADIOENLACE ESTUDIO - PLANTA TRANSMISORA
 - Antena : Yagi de 5 elementos, abertura
 lóbulo principal 45º.
 - Coordenadas etapa
-transmisora : 45º34'15" Latitud Sur.
-72º03'54" Longitud Oeste.
-Datum: WGS84.
+transmisora : 45º34'17,2" Latitud Sur.
+72º03'07" Longitud Oeste.
+Datum: PSAD 56.
 - Coordenadas etapa
 receptora : 45º34'10" Latitud Sur.
 72º03'34" Longitud Oeste.
