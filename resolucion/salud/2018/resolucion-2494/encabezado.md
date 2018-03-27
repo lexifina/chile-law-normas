@@ -1,0 +1,8 @@
+MODIFÍCASE LA RESOLUCIÓN 4A/3.766 EXENTA, DE 6 DE DICIEMBRE DE 2017, QUE ESTABLECE SU ESTRUCTURA Y ORGANIZACIÓN Y ORGANIZACIÓN INTERNA
+Núm. 4A/2.494.- Santiago, 27 de febrero de 2018.
+Vistos:
+Lo dispuesto en los artículos 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 y 35 de la ley N° 18.575; las facultades que me confieren los artículos 52, 53 letra a) y 54 del Libro I del DFL N° 1, de 2005, del Ministerio de Salud; el DS N° 46, de 2014, del Ministerio de Salud; la resolución exenta 4A/N° 3.766, de 2017, del Fondo Nacional de Salud; y la resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Considerando:
+La necesidad de sistematizar, actualizar y adecuar la estructura y organización del Fondo Nacional de Salud, a los nuevos objetivos y requerimientos derivados de la normativa vigente;
+Que, según lo establecen los artículos 53 letra c) y 54 del DFL N° 1, de 2005, del Ministerio de Salud, la estructura y organización interna del Fondo será determinada por su Director, por lo que atendidas las atribuciones y funciones conferidas por la ley, dicto la siguiente
+Resolución:
