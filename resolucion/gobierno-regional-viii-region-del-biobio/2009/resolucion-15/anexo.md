@@ -47,12 +47,12 @@ Las áreas de quebradas y pendientes mayores a 60%, deberán ser reforestadas co
 Las obras de infraestructura que se contemplen en estas zonas, deberán adoptar todos los resguardos en su diseño para evitar afectar la continuidad del sistema de drenaje y evacuación de aguas lluvias. En caso de intervenciones de cauces naturales o artificiales se deberá cumplir con lo estipulado en los artículos 41 y 171 del Código de Aguas.
 CAPÍTULO II DE LOS USOS DE SUELO
 ARTÍCULO 15.- DEFINICIONES. Para los efectos de la aplicación del presente plan regulador comunal los destinos o usos de suelo y sus definiciones son los establecidos en la OGUC, y se asignan a cada una de las zonas descritas en los Artículos 16 al 21 de la presente Ordenanza y se clasifican en los seis tipos siguientes:
-• Residencial
-• Equipamiento
-• Actividades productivas
-• Infraestructura
-• Espacios públicos
-• Áreas verdes
+. Residencial
+. Equipamiento
+. Actividades productivas
+. Infraestructura
+. Espacios públicos
+. Áreas verdes
 ARTÍCULO 16.- RESIDENCIAL. El destino Residencial es el definido en el art. 2.1.25 de la OGUC, en el cual podrán funcionar pequeños comercios según lo indicado en el art. 2.1.26 de la OGUC. La localización del uso de suelo residencial se efectuará según lo indicado en el presente PRCN.
 ARTÍCULO 17.- EQUIPAMIENTO. La definición será el establecido en el art. 2.1.27 de la OGUC. Su localización y emplazamiento se efectuará de acuerdo a la tipología y escala definidas en los artículos: art. 2.1.32, art. 2.1.33 y art. 2.1.36 de la OGUC.
 Sin perjuicio de lo establecido para cada una de las zonas descritas en el Artículo 39 de la presente Ordenanza, a su vez se tendrá en consideración que los equipamientos se dispondrán preferentemente en los Microcentros indicados en el plano PRCN-01.
@@ -79,27 +79,27 @@ ARTÍCULO 22.- USOS PERMITIDOS. Los usos de suelo permitidos en la Comuna de Nac
 A su vez los usos de suelo de Espacios Públicos, de Áreas Verdes públicas, fiscales, municipales o privadas, e infraestructura sanitaria, de aguas lluvia, energética, y de transporte, se entenderán siempre permitidos en todas las zonas, por lo que no es necesario mencionarlos en cada una de ellas, salvo que expresamente se señalen como prohibidos.
 Asimismo, todos los destinos no indicados como permitidos se entenderán prohibidos.
 ARTÍCULO 23.- USOS PROHIBIDOS. Quedan prohibidos dentro del área urbana reglamentada por el presente Plan Regulador Comunal, los siguientes usos de suelo:
-• Infraestructura Sanitaria de vertederos y/o
+. Infraestructura Sanitaria de vertederos y/o
 rellenos sanitarios.
-• Infraestructura Sanitaria de plantas de
+. Infraestructura Sanitaria de plantas de
 transferencia de residuos domésticos e
 industriales
-• Infraestructura Energética de centrales de
+. Infraestructura Energética de centrales de
 generación o distribución de energía, y
 similares, con excepción de subestaciones
 eléctricas.
-• Actividades Productivas Peligrosas, excepto las
+. Actividades Productivas Peligrosas, excepto las
 existentes.
-• Equipamiento de Seguridad correspondiente a
+. Equipamiento de Seguridad correspondiente a
 cárceles o centros de detención.
 CAPÍTULO III CONDICIONES ESPECÍFICAS
 ARTÍCULO 24.- CENTROS DE SERVICIO AUTOMOTOR Y VENTA DE COMBUSTIBLE. Los centros o estaciones de servicio automotor constituyen destino de equipamiento de comercio y deberán regirse por lo establecido en el artículo 2.1.36 y en lo dispuesto en el Capítulo 11 del Título 4 de la OGUC.
 Sin perjuicio de lo anterior deberán cumplir con las siguientes condiciones, las cuales prevalecerán sobre las estipuladas en las condiciones de subdivisión, urbanización y edificación de las zonas en que este destino se permite, según el Artículo 37 y 39 de la presente Ordenanza:
 Superficie predial mínima:
-• Para establecimientos de venta
+. Para establecimientos de venta
 minorista de combustibles líquidos. 500 m².
-• Para estaciones de servicio automotor 800 m².
-• Sistema de Agrupamiento: Aislado.
+. Para estaciones de servicio automotor 800 m².
+. Sistema de Agrupamiento: Aislado.
 Cuando se permitan los adosamientos, sólo podrán construirse adosadas las edificaciones correspondientes a oficinas de ventas, administración y cobertizos para estacionamiento de vehículos. Se prohíbe el adosamiento de instalaciones que produzcan emanaciones, ruidos, trepidaciones o vibraciones, calificadas como molestas por el servicio competente. Los adosamientos permitidos deberán cumplir con lo dispuesto en la Ordenanza General de Urbanismo y Construcciones.
 Distanciamientos: El distanciamiento mínimo entre los deslindes de las propiedades vecinas y las instalaciones o edificaciones deberá ser de 3,00 m, sin perjuicio de cumplir con las superficies de rasantes previstas en la Ordenanza General de Urbanismo y Construcciones.
 La faja resultante de este distanciamiento deberá mantenerse con vegetación arbórea o arbustiva.
