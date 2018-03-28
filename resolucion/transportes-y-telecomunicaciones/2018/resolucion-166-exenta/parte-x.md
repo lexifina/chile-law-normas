@@ -1,0 +1,3 @@
+1. Determínase, para efectos de la operación de los servicios de locomoción colectiva urbana, el radio urbano de la conurbación o conglomerado de ciudades de Iquique-Alto Hospicio, cuyos límites estarán definidos por las vías del área terrestre comprendidas dentro de la unión imaginaria de los siguientes vértices, en base al sistema de referencias de coordenadas geográficas WGS84:
+2. Déjase sin efecto la resolución exenta Nº 28, de 18 de junio de 1999 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá.
+3. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
