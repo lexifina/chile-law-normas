@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS DE CARGA EN TRAMOS DE VÍAS QUE SE INDICAN
+Núm. 1.761 exenta.- Santiago, 23 de marzo de 2018.
+Visto:
+La Ley Nº 18.059; los artículos Nos 107 , 112 y 113 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia , que fija el texto Refundido, Coordinado y Sistematizado de la Ley de Tránsito; las resoluciones N os 39, de 1992, y 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; el Ord. Nº 031, de 19 de marzo de 2018, de Jefe de División de Operación de Obras Concesionadas; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante Ord. Nº 031, de 19 de marzo de 2018, de Jefe de División de Operación de Obras Concesionadas, citado en el Visto, con motivo de fin de semana largo correspondiente a Semana Santa 2018, se expone a esta Secretaría Regional necesidad de restringir circulación de vehículos de carga de dos o más ejes, los días 29, 30, 1 y 2 de abril de 2018, en tramos y horarios que se indican, de Ruta G79, Ruta 5 Sur y Ruta 68, como medida de gestión para evitar congestión vehicular en horarios de mayor demanda de vehículos en dichas vías de acceso y salida de la Región Metropolitana.
+2.- Que, como es de público conocimiento, en feriados similares, se ha constatado una gran congestión vehicular en las rutas aludidas debido a la gran cantidad de vehículos que egresan e ingresan a la ciudad de Santiago, lo que hace del todo necesario adoptar medidas que puedan enfrentar esta condición.
+3.- Que, la circulación de vehículos de carga en horarios de mayor flujo, dadas sus características dimensionales y de operación, genera una interacción con el resto de los vehículos, que aumenta los riesgos de accidentes y disminuye la velocidad promedio de circulación, lo que provoca o agrava la situación de congestión.
+4.- Que, en consecuencia, existe una causa justificada en los términos del artículo Nº 113, del DFL Nº 1, de 2007, citado en los Vistos, para disponer la prohibición de circulación de vehículos en las vías afectadas.
+Resuelvo:
