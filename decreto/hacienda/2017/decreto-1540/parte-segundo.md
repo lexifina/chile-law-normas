@@ -1,0 +1,1 @@
+Artículo segundo.- La Dirección Nacional del Servicio Civil, en el plazo de 60 días hábiles contado desde la entrada en vigencia de este reglamento, deberá elaborar y publicar en su página web institucional la nómina de encargados institucionales.
