@@ -1,0 +1,1 @@
+Artículo tercero.- Las funcionarias que, a la fecha de entrada en vigencia de este reglamento, estén haciendo uso del derecho establecido en el artículo 203 del Código del Trabajo, les será aplicable lo establecido en el presente reglamento.
