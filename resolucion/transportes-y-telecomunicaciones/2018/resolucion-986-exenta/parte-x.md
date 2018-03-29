@@ -1,0 +1,3 @@
+1.- Prohíbase la circulación de vehículos de carga de dos o más ejes en la Ruta 68, desde las 10:00 horas del domingo 1 de abril de 2018 hasta las 1:00 horas del lunes 2 de abril de 2018, en el tramo comprendido entre Km. 56 Límite Regional (sector Túnel Zapata) y Km. 99,8 (sector de Placilla).
+2.- Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y de los tramos de vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+3.- Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
