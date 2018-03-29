@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 11 de marzo de 2018, como Ministro del Interior y Seguridad Pública, a don Andrés Pío Bernardino Chadwick Piñera, RUN 6.615.850-0, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente decreto.
