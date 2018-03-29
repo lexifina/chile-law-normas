@@ -1,0 +1,1 @@
+Artículo segundo: El presente reglamento entrará en vigencia una vez que se publique en el Diario Oficial el "Reglamento de Licencias para Pilotos y sus Habilitaciones" denominado en la reglamentación aeronáutica como DAR 61.
