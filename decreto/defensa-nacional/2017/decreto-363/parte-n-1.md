@@ -1,0 +1,1 @@
+1. Para la obtención de las licencias de Piloto de UL y Piloto Privado de ULM, los titulares de una credencial aeronáutica otorgada en conformidad a la resolución DGAC (E) Nº 487, de 16 de marzo de 2001, que aprueba la Norma Aeronáutica "Operación de Vehículos Ultralivianos", DAN 31 01, tendrán un período de 12 meses desde la entrada en vigencia del presente Reglamento.
