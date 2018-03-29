@@ -1,0 +1,1 @@
+Artículo único: Pónese término a contar del 11 de marzo de 2018, a la resolución exenta RA N° 8, de 10 de enero de 2018, que delega funciones directivas a don Bernardo Ramírez de Arellano Donoso, RUT 13.190.054-6, Jefe Gabinete Subsecretaria, a contrata, asimilado a grado 2° de la EUS, del estamento profesional.
