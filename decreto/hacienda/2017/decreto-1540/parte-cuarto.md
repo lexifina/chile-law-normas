@@ -1,0 +1,1 @@
+Artículo cuarto.- Los ministerios o servicios públicos que dependan o se relacionen con el Gobierno a través de los mismos deberán dictar el protocolo de funcionamiento de las salas cunas a que se refiere el artículo 4° dentro de los 30 días hábiles contados desde la publicación en el Diario Oficial del presente reglamento.
