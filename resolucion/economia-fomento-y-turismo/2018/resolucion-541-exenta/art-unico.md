@@ -1,0 +1,1 @@
+Artículo único: Pónese término a contar del 11 de marzo de 2018, a la resolución exenta RA N° 31, de 12 de febrero de 2018, que delega funciones directivas a don Tomás Monsalve Egaña, RUT 8.829.988-4, Jefe Gabinete Ministro, a contrata, asimilado a grado 2° de la EUS, del estamento profesional.
