@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 14 de junio de 2017, la renuncia de don Jaime Tohá González, cédula nacional de identidad Nº 4.093.207-0, a su nombramiento como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en que fuera designado mediante decreto supremo Nº 11A, de 26 de septiembre de 2014, del Ministerio de Energía.
+2. Desígnase, a contar del día 6 de septiembre de 2017, como Presidenta del Consejo Directivo de la Comisión Chilena de Energía Nuclear, a doña Jimena Jara Quilodrán, cédula nacional de identidad Nº 12.325.879-7, abogada, por un período de tres años.
+3. La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
