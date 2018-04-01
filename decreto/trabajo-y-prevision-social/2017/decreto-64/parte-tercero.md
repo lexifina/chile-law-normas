@@ -1,0 +1,1 @@
+Artículo tercero: Las empresas de 100 y hasta 199 trabajadores estarán sujetas a la obligación de contratación establecida en el artículo 157 bis del Código del Trabajo, a partir del primer día del año siguiente a la entrada en vigencia de la obligación establecida para las empresas de 200 y más trabajadores.
