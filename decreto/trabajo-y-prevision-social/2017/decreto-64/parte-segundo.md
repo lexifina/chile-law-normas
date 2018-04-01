@@ -1,0 +1,1 @@
+Artículo segundo: Las empresas de 200 o más trabajadores estarán sujetas a la obligación de contratación establecida en el artículo 157 bis del Código del Trabajo, a partir del primer día del mes subsiguiente a la publicación del presente reglamento en el Diario Oficial.
