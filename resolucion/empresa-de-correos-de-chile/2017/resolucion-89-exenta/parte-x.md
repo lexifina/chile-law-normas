@@ -26,5 +26,5 @@ k) EMS:
 .
 l) Servicios Adicionales:
 .
-II.- Deróguese la resolución exenta N° 31, de 2017 , y en lo pertinente, deróguense la resolución exenta N° 4, de 2009, y la resolución exenta N° 6, de 2009 , todas de la Empresa de Correos de Chile.
+II.- Deróguese la resolución exenta N° 31, de 2017, y en lo pertinente, deróguense la resolución exenta N° 4, de 2009, y la resolución exenta N° 6, de 2009, todas de la Empresa de Correos de Chile.
 III.- Las tarifas aprobadas por la presente resolución exenta se encuentran exentas de IVA, y comenzarán a regir a contar del día de publicación de la presente resolución, en el Diario Oficial.
