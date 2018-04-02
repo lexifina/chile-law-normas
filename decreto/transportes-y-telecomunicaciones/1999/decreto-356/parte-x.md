@@ -32,13 +32,11 @@ Radiación : Omnidireccional.
 -Altura del
 centro de radiación : 37,67 metros.
 -Altura torre : 42 metros
-Ubicación de la radioemisora
--Dirección del
-Estudio, Planta
-Transmisora y
-Sistema Radiante : Sector Bélgica, Renaico, IX
-Región.
--Coordenadas
-Geográficas : 37°45'15" Latitud Sur
-72°35'00" Longitud Oeste
+Estudio y Planta Transmisora:
+- Dirección : Julio Sepúlveda Nº 1193, Angol,
+X Región.
+- Coordenadas
+Geográficas : 37º 47' 20" Latitud Sur;
+72º 42' 30" Longitud Oeste.
+Datum WGS 84.
 4.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
