@@ -1,0 +1,1 @@
+Exímase de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la ley Nº 19.882 , al cargo de Director Nacional de la Dirección del Trabajo, de Primer Nivel Jerárquico, afecto al Sistema de Alta Dirección Pública.
