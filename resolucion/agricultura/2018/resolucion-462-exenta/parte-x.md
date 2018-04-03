@@ -1,0 +1,4 @@
+1. Compleméntese el numerando primero de la parte resolutiva de la resolución exenta N° 444 de fecha 9 de marzo de 2018 de la Directora Regional del Servicio Agrícola y Ganadero, Región de Valparaíso, incorporando parcialmente a la comuna de Santa María, dentro del área reglamentada, conforme al polígono de 61 vértices, determinado por las coordenadas UTM, indicadas en el acto administrativo en comento.
+2. Dispóngase la ejecución de las medidas fitosanitarias individualizadas en el resuelvo segundo y tercero de la resolución indicada precedentemente.
+3. Las transgresiones o incumplimientos de las medidas que sean dispuestas, serán sancionadas de acuerdo a lo indicado en el decreto ley N° 3.557, de 1980, sobre Protección Agrícola.
+4. Dispóngase la notificación de la presente resolución en el Diario Oficial y en los periódicos de mayor circulación de la Región.
