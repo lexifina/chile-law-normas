@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 14 de agosto de 2017, la renuncia voluntaria presentada por doña Victoria Fariña Concha, cédula de identidad N° 11.897.243-0, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Biobío, Grado 5° de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Victoria Fariña Concha no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
