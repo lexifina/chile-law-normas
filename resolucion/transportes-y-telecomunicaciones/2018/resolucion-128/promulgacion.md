@@ -1,0 +1,1 @@
+Arturo Gómez González, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región de Arica y Parinacota.
