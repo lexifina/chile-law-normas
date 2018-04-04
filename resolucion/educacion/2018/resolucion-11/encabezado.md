@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 36, DE 2017, DEL MINISTERIO DE EDUCACIÓN, QUE REGLAMENTA LA ASIGNACIÓN Y USO DE LOS RECURSOS DE LA ASIGNACIÓN PRESUPUESTARIA "EDUCACIÓN SUPERIOR REGIONAL"
+Núm. 11.- Santiago, 15 de febrero de 2018.
+Considerando:
+Que, mediante resolución N° 36, de 2017, del Ministerio de Educación, se reglamentó la asignación y uso de los recursos de la asignación presupuestaria "Educación Superior Regional".
+Que, por su parte, la ley N° 21.053, de Presupuestos para el Sector Público correspondiente al año 2018, en la Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 07, incorporó, dentro de las Instituciones beneficiarias de los recursos consignados en la asignación presupuestaria Educación Superior Regional, a aquellas creadas mediante la ley N° 20.910.
+Que, la citada Glosa 07 establece que la mencionada asignación presupuestaria se entregará de acuerdo a lo establecido en la resolución N° 36, de 2017, del Ministerio de Educación, y sus modificaciones.
+Que, en consecuencia, es necesario proceder a la modificación de la resolución N° 36, de 2017, del Ministerio de Educación, a fin de dar cumplimiento a lo establecido en la Ley N° 21.053, de Presupuestos para el Sector Público correspondiente al año 2018, en su Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 07, en el sentido de incorporar a las instituciones creadas mediante la ley N° 20.910.
+Que, asimismo, y en virtud de lo anterior, deben ajustarse otras normas de la citada resolución, para adecuarlas a los mencionados cambios.
+Que, por todo lo anterior, es necesario dictar el acto administrativo que proceda a modificar la resolución N° 36, de 2017, de esta Secretaría de Estado, y;
+Visto:
+Lo dispuesto en la ley N° 18.956, que Reestructura el Ministerio de Educación; en la ley N° 21.053 de Presupuestos del Sector Público para el año 2018, Partida 09, Capítulo 01, Programa 29, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 07 y Programa 30, Subtítulo 24, Ítem 03, Asignación 213 y Subtítulo 33, Ítem 03, Asignación 404, Glosa 08; en el DFL (Ed.) N° 4, de 1981; en la ley N° 20.129; en la ley N° 20.910; en la resolución N° 36, de 2017, del Ministerio de Educación, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón.
+Resuelvo:
