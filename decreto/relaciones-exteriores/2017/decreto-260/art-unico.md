@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Plan de Gestión para la Eliminación de HCFC en Chile - Fase II", suscrito en Santiago, el 2 y 28 de noviembre de 2017; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
