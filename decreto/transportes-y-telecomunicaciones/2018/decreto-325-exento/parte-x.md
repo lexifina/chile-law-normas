@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión radiodifusión comunitaria ciudadana, para la comuna de La Serena, IV Región, señal distintiva XQI-34, individualizada en la letra f) de los Vistos, otorgada a Centro Cultural Manquehua, RUT N° 65.036.545-3.
