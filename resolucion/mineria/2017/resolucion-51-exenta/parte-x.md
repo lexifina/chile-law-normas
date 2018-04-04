@@ -1,0 +1,6 @@
+1° Deniégase la solicitud de acceso a la información pública Folio AS002T0000127, formulada por don Sergio Izquierdo Salgado, individualizada en el Considerando 1º de la presente resolución.
+2° Decláranse reservados o secretos, por mandato legal, los documentos solicitados por don Sergio Izquierdo Salgado, en virtud de lo establecido en el artículo 21 Nº 2 de la Ley Nº 20.285, sobre Acceso a la Información Pública.
+3° Notifíquese la presente resolución al requirente al correo electrónico izquierdo.sergio@gmail.com.
+4° Incorpórese la presente resolución al índice de actos y documentos calificados como secretos o reservados, una vez que se encuentre firme, en conformidad a lo dispuesto en la Instrucción General Nº 3, del Consejo para la Transparencia.
+En contra de esta resolución, procede el amparo al derecho de acceso a la información pública, ante el Consejo para la Transparencia dentro del plazo de 15 días hábiles contados desde la notificación de la misma.
+La presente respuesta, se realiza por el Fiscal de la Comisión Chilena del Cobre, por orden del Vicepresidente Ejecutivo, conforme a lo dispuesto en la resolución exenta Nº 1.190, de 10 de noviembre de 2010, la cual fuera modificada por resolución exenta Nº 165, de 23 de febrero de 2012.
