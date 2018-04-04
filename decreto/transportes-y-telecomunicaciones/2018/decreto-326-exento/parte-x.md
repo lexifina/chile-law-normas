@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de San Pedro, Región Metropolitana, señal distintiva XQB-275, individualizada en la letra f) de los Vistos, otorgada a sociedad Comunicaciones del Valle Limitada, RUT N° 77.152.820-1.
