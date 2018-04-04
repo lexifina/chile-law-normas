@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Vallenar, III Región, señal distintiva XQA-328, individualizada en la letra f) de los Vistos, cuyo actual titular es sociedad Radiodifusora Romance Holding Limitada, RUT N° 77.678.510-5.
