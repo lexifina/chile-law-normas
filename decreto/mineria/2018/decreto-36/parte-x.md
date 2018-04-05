@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 11 de marzo de 2018, como Subsecretario de Minería, a don Pablo Enrique Terrazas Lagos, cédula nacional de identidad N° 9.587.229-8, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
