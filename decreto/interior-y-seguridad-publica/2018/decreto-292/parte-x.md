@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2018, la renuncia presentada al cargo de Director Administrativo, grado 2° EUR, de la planta de la Presidencia de la República, por don Óscar Sandoval Navarrete, cédula nacional de identidad N° 10.230.979-0.
