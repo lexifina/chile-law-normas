@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Reconocimiento Mutuo de Títulos y Grados entre la República de Chile y el Reino Unido de Gran Bretaña e Irlanda del Norte, suscrito en Londres, el 13 de mayo de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
