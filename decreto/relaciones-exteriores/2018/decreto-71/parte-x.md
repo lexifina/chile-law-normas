@@ -1,0 +1,1 @@
+1. Acéptase a contar del 11 de marzo del año 2018, la renuncia voluntaria presentada por el señor Edgardo Sebastián Riveros Marín (RUN Nº 6.212.668-K), al cargo de Subsecretario de Relaciones Exteriores, de la Planta de Secretaría y Administración General, del Ministerio de Relaciones Exteriores.
