@@ -1,0 +1,2 @@
+En virtud de lo dispuesto en la resolución exenta Nº 48, de 28-04-2006, del Director del Servicio de Impuestos Internos, la suscrita ha dictado la resolución exenta Nº 212, de 28-03-2018, delegando en los funcionarios indicados en lo resolutivo la facultad de autorizar a contribuyentes que lo soliciten, el pago diferido de los impuestos de la Ley de la Renta Año Tributario 2018 y deroga la resolución exenta Nº 136, de fecha 21-03-2017 .
+El texto íntegro de esta resolución se ha publicado en la oficina virtual del Servicio de Impuestos Internos en internet (www.sii.cl).
