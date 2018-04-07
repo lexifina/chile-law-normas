@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese en el cargo de Ministro Suplente del Tribunal de Propiedad Industrial, a don Jorge Hernán Rojas Neira, cédula nacional de identidad N° 9.941.960-1, por el período de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley N° 19.039 .
