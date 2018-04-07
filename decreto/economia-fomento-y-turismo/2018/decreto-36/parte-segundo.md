@@ -1,0 +1,1 @@
+Artículo segundo: La persona nombrada precedentemente asumirá sus funciones a contar de la presente fecha, sin esperar la total tramitación del presente acto, una vez que preste juramento o promesa de guardar la Constitución y las leyes de la República, ante el Presidente del Tribunal, actuando como ministro de fe el Secretario del mismo.
