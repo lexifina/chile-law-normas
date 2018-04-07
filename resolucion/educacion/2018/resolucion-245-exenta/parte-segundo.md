@@ -1,0 +1,1 @@
+Artículo segundo: Las facultades que por el presente acto administrativo se delegan comprenden además las de dictar los actos administrativos que complementen, rectifiquen, dejen sin efecto, revoquen o invaliden los actos administrativos que suscriba el Director Regional respectivo.
