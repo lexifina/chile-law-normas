@@ -1,0 +1,4 @@
+1. Apruébese el Gabinete Técnico creado e instalado en la I. Municipalidad de Galvarino, de la provincia de Cautín, por cumplir con los requisitos exigidos en la normativa.
+2. Autorízase, a la Ilustre Municipalidad de Galvarino de la provincia de Cautín, para otorgar Licencias de Conductor de acuerdo a lo señalado en el decreto con fuerza de ley Nº 1, de 29 de octubre de 2007 , que fija texto refundido, coordinado y sistematizado de la Ley de Tránsito Nº 18.290 y sus reglamentos.
+3. En todo caso, la I. Municipalidad precedentemente individualizada deberá suspender el otorgamiento de Licencias de Conductor, en el evento de faltarle alguno de los requisitos que hicieron posible la presente autorización.
+4. La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial, en extracto, a costas de la respectiva Municipalidad, lo anterior, según lo establecido mediante el dictamen Nº 26.412, de 1986, de la Contraloría General de la República.
