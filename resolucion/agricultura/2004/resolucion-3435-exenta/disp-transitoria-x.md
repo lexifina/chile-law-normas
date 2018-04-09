@@ -1,0 +1,2 @@
+Disposición transitoria:
+En relación a la declaración adicional sobre la plaga Xylella fastidiosa establecida en el Resuelvo 2, numeral 2.3, para las especies Prunus dulcis, Prunus cerasus, Prunus avium, Prunus mahaleb, Prunus cerasifera, Prunus domestica, Prunus salicina, Prunus armeniaca, Prunus persica y Prunus persica var. nucipersica, esta obligación comenzará a regir a partir del 1 de septiembre de 2018.
