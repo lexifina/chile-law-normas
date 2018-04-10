@@ -1,0 +1,1 @@
+Artículo quinto: Una vez que se encuentre totalmente tramitada, publíquese la presente resolución en el sitio electrónico de Gobierno Transparente del Ministerio de las Culturas, las Artes y el Patrimonio, por la sección Secretaría Documental, con la tipología "Otras Resoluciones" en la categoría "Actos con efectos sobre terceros" de la sección "Actos y resoluciones".
