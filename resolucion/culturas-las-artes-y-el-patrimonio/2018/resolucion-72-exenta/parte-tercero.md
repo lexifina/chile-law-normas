@@ -1,0 +1,1 @@
+Artículo tercero: Delégase en los Secretarios Regionales Ministeriales de las Culturas, las Artes y el Patrimonio, la facultad de otorgar el auspicio del Subsecretario de las Culturas y las Artes a los espectáculos o reuniones a que se refiere el artículo primero, cuando dichos eventos se realicen únicamente en su región de asiento respectiva.
