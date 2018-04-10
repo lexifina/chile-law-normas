@@ -42,10 +42,9 @@ Planta Transmisora y
 Sistema Radiante. : Sector Afunalhue s/n°,
 comuna de Villarrica, IX
 Región.
-- Coordenadas Geográficas : 39° 27' 15" Latitud Sur
-72° 10' 22" Longitud
-Oeste
-Datum: Provisorio
+- Coordenadas Geográficas : 39° 27' 25'' Latitud Sur
+72° 10' 25'' Longitud Oeste
+Datum: WGS 84
 Sudamericano 1956.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado producirá la extinción de la concesión por el solo ministerio de la ley.
