@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la modificación con respecto al artículo XII (c)(ii) del Acuerdo Relativo a la Organización Internacional de Telecomunicaciones por Satélite, suscrita en París, Francia, el 23 de marzo de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
