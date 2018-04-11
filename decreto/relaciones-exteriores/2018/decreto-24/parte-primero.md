@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización para la Cooperación y el Desarrollo Económicos para Realizar un Análisis de Política en el Área de Salud Pública en Chile, suscrito en París, el 16 de enero de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
