@@ -1,4 +1,0 @@
-1.- Establécese, una duración de 5 años para la vigencia de la Tarjeta de Identificación de Carabineros de Chile, otorgada al personal en situación de retiro.
-2.- Delégase, en el Director de Gestión de Personas, de la Dirección Nacional de Personal, la facultad de resolver sobre la aprobación o denegación de los acreditativos, así como el retiro de aquellos mal empleados, en los términos del considerando cuarto de la presente resolución, pudiendo requerir los antecedentes que estime necesarios para un mejor resolver.
-3.- Contrólese, el cumplimiento de la presente resolución por parte de la Dirección Nacional de Personal.
-4.- Dispónese que las tarjetas de identificación otorgadas al personal en situación de retiro con anterioridad a la presente resolución, caducarán en el plazo de un año contado desde la publicación de esta resolución en el Diario Oficial, pudiendo solicitar los interesados su renovación a la Dirección de Gestión de Personas de Carabineros de Chile.
