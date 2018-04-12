@@ -1,0 +1,4 @@
+LEY NÚM. 21.086
+PERFECCIONA LOS BENEFICIOS OTORGADOS A BOMBEROS POR ACCIDENTES Y ENFERMEDADES Y LA DEMÁS LEGISLACIÓN APLICABLE A DICHAS INSTITUCIONES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
