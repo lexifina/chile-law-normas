@@ -1,0 +1,5 @@
+MODIFICA DECRETO N° 793, DE 2004, QUE AUTORIZA A CORFO PARA CONTRAER OBLIGACIONES INDIRECTAS, COBERTURAS O SUBSIDIOS CONTINGENTES QUE SE INDICAN CUYO TEXTO REFUNDIDO SE ENCUENTRA APROBADO POR EL DECRETO N° 1.426, DE 2012, Y SUS MODIFICACIONES
+Núm. 17.- Santiago, 11 de enero de 2018.
+Visto:
+Lo solicitado por la Corporación de Fomento de la Producción contenida en oficio Nº 15.697, de 13 de diciembre de 2017, el artículo 25 de la ley 6.640, el artículo 10 letra I) del decreto supremo 360, de 1945, del ex Ministerio de Economía y Comercio, el artículo 44 del DL Nº 1.263, de 1975; el artículo 32 número 6 de la Constitución Política de la República de Chile, y el artículo 3 del DL 1.056, de 1975; el decreto supremo Nº 793, de 2004, cuyo texto refundido fue aprobado mediante decreto supremo Nº 1.426, de 2012, y modificado por decretos supremos Nº 1.651, de 2014, y Nº 160, de 2015, y por decreto supremo Nº 1.607, de 2016, todos del Ministerio de Hacienda, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
