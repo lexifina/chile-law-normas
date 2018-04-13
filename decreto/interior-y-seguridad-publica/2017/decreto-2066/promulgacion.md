@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y comuníquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Mario Fernández Baeza, Ministro del Interior y Seguridad Pública.- Macarena Lobos Palacios, Ministra de Hacienda (S).
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente, Nicolás Farrán Figueroa, Jefe División de Administración y Finanzas, Subsecretaría de Desarrollo Regional y Administrativo.
