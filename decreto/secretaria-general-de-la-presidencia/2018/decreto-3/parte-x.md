@@ -1,0 +1,1 @@
+Desígnase, a contar del día 11 de marzo de 2018, a don Claudio Patricio Alvarado Andrade, cédula nacional de identidad N° 6.998.818-0, en el cargo de Subsecretario General de la Presidencia, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
