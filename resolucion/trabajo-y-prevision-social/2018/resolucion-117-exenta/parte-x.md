@@ -1,0 +1,1 @@
+Por resolución exenta N° 117, de 14 de marzo de 2018, el Director Nacional del Instituto de Previsión Social, dispuso la concesión y pago, en su totalidad y en un solo acto, a los beneficiarios individualizados el Aporte Único Reparatorio, establecido en el Art. 1° , de la ley 20.874 .
