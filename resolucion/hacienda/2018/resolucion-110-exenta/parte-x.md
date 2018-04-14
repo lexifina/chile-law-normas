@@ -1,0 +1,2 @@
+Desígnase a don Rafael Eugenio Sánchez Fernández, RUT Nº 10.910.246-6, a contar de la fecha de la presente resolución exenta y hasta el 30 de marzo de 2019, como Consejero del Consejo Superior Laboral, designado por el Ministro de Hacienda.
+Por razones impostergables de buen servicio, la persona antes designada asumirá sus funciones en la fecha de esta resolución exenta, sin esperar la total tramitación del presente acto administrativo.
