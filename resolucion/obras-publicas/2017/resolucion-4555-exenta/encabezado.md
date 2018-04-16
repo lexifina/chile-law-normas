@@ -1,5 +1,5 @@
 DELEGA FACULTADES EN JEFATURA DE DIVISIÓN DE CONCESIONES
-Núm. 4.555 exenta.- Santiago, 11 de diciembre de 2018.
+Núm. 4.555 exenta.- Santiago, 11 de diciembre de 2017.
 Vistos:
 Los artículos 4º y 5ºa Ley Nº 18.902 "Ley de la Superintendencia de Servicios Sanitarios"; la Ley Nº 19.880, que "Establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado"; el Estatuto Administrativo, el DS MOP Nº 207/2016 y la resolución Nº 1.600/08 de la Contraloría General de la República.
 Considerando:
