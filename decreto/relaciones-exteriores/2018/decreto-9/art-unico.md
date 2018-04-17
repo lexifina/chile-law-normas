@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia relativo a un Programa de Vacaciones y Trabajo, suscrito en Varsovia, el 28 de abril de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
