@@ -1,0 +1,1 @@
+Desígnase, a contar del 11 de marzo de 2018, a don Guillermo Ismael Rolando Vicente, RUN 10.691.187-8, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
