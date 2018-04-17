@@ -1,0 +1,7 @@
+FIJA SUBROGACIÓN DEL SUBSECRETARIO DE HACIENDA EN CASO QUE INDICA Y DEJA SIN EFECTO DECRETO QUE SEÑALA
+Núm. 120 exento.- Santiago, 11 de abril de 2018.
+Vistos:
+Lo dispuesto en el artículo 32 N° 7 de la Constitución Política de la República de Chile; el artículo 40 del DFL N° 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 1°, párrafo 1, N° 22, del decreto supremo N° 19, del Ministerio Secretaría General de la Presidencia, de 2001; el artículo 16 de la Ley N° 18.827; los artículos 4, 16 inciso segundo, 79, 81 letra a), 82, 87 y 88 del DFL N° 29, de Hacienda, de 2004, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; el decreto exento N° 9, del Ministerio de Hacienda, de 13 de enero de 2016; la resolución N° 10, de la Contraloría General de la República, de 2017.
+Considerando:
+La conveniencia de establecer un orden especial de subrogación del Subsecretario de Hacienda en las oportunidades coincidentes con aquellas en que el Ministro de Hacienda titular esté también ausente o impedido para desempeñar su cargo, todo ello sin perjuicio de que en los demás casos opere el orden de subrogación establecido de conformidad a los artículos 80 u 81 de la ley N° 18.834.
+Decreto:
