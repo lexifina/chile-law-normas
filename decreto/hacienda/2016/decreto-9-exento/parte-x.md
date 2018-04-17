@@ -1,4 +1,0 @@
-1.- Establécese que, a contar desde la fecha del presente decreto, don Sergio Granados Aguilar, RUT Nº 6.221.645-K, Director de Presupuestos, subrogará al Subsecretario de Hacienda en caso de que la ausencia o impedimento del titular coincida con las oportunidades que también el Ministro de Hacienda titular esté ausente o impedido efectivamente de desempeñar su cargo.
-Por razones impostergables de buen servicio, la subrogación que se establece precedentemente producirá sus efectos a contar desde la fecha señalada, sin esperar la total tramitación del mismo.
-2.- En los demás casos operará el orden de subrogación establecido por el artículo 80 o de conformidad al artículo 81 de la ley Nº 18.834.
-3.- Déjase sin efecto, el decreto supremo Nº 118, exento , del Ministerio de Hacienda, de 11 de abril de 2014.
