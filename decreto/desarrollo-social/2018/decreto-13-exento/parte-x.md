@@ -1,0 +1,7 @@
+1°.- Identifíquese como cobertura anual del Subsistema Seguridades y Oportunidades durante el año 2018, la siguiente:
+a) La cobertura anual de nuevos usuarios a que se refiere el artículo 3° de la ley N° 20.595 corresponderá a cuarenta y cinco mil (45.000) personas o familias.
+b) La cobertura anual de nuevos usuarios de "Otros usuarios del Subsistema" a que se refiere el artículo 4° inciso 2° de la ley N° 20.595, corresponderá a quince mil setecientos cuarenta y dos (15.742) personas, que se distribuye de la siguiente manera:
+i.- Programa de intervención destinado a adultos mayores que tengan 65 o más años de edad, vivir solo o con una persona y estar en situación de pobreza: once mil doscientos cuarenta y dos (11.242) usuarios.
+ii.- Programa de intervención destinado a Personas en situación de Calle: dos mil (2.000) usuarios.
+iii.- Programa de intervención destinado a menores de edad, cuyo adulto significativo se encuentre privado de libertad. También serán beneficiarios los cuidadores de tales menores: dos mil quinientos (2.500) usuarios.
+2°.- Remítase copia digital del presente decreto a la División de Promoción y Protección Social, a la Subsecretaría de Servicios Sociales, a la División de Administración y Finanzas de dicha Subsecretaría, a la Fiscalía del Ministerio y copia impresa al Sr. Ministro de Hacienda, a la Dirección de Presupuestos, al Fondo de Solidaridad e Inversión Social y a la Oficina de Partes.
