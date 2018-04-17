@@ -1,0 +1,2 @@
+Artículo único: Dispóngase, como requisito para el ingreso al país con fines de recreo, deportivos, religiosos u otros similares, la obtención de Visto Consular de Turismo Simple con derecho a ingreso y permanencia en Chile en tal calidad, por el periodo legal que corresponda, a todo ciudadano haitiano que desee ingresar al país, sin propósito de inmigración, residencia o desarrollo de actividades remuneradas.
+Lo dispuesto comenzará a regir a contar de la total tramitación del presente decreto.
