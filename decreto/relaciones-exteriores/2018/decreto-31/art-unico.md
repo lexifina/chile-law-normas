@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Sede entre el Gobierno de la República de Chile y la Entidad Binacional para el Proyecto "Túnel Internacional Paso de Agua Negra" (Ebitan), suscrito en Santiago, el 6 y 9 de enero de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
