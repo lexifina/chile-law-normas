@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que derive del ejercicio de la facultad del artículo primero transitorio de la presente ley, considerando su efecto año completo, no podrá exceder la cantidad de $1.062 millones.
