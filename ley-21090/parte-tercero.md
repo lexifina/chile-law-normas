@@ -1,0 +1,1 @@
+Artículo tercero.- En tanto no se constituya el Servicio de Bienestar de la Subsecretaría de la Niñez, todos sus funcionarios podrán afiliarse o continuar afiliados al del Ministerio de Desarrollo Social.
