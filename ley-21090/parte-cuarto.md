@@ -1,0 +1,1 @@
+Artículo cuarto.- El Presidente de la República, por decreto expedido por intermedio del Ministerio de Hacienda, conformará el primer presupuesto de la Subsecretaría de la Niñez necesario para que cumpla sus funciones, pudiendo, al efecto, crear, suprimir o modificar los capítulos, programas, asignaciones, ítems y glosas presupuestarias que sean pertinentes.
