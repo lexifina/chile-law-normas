@@ -1,1 +1,0 @@
-Artículo segundo: Deróganse las resoluciones exentas Nº 10, de 2008, del Jefe del Departamento de Propiedad Industrial y Nº 763, de fecha 29 de diciembre de 2010, del Director Nacional del Instituto Nacional de Propiedad Industrial.
