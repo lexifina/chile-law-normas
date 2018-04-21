@@ -1,12 +1,8 @@
-I.- Modifíquese la resolución Nº 300, de fecha 14 de febrero de 2018 , y prohíbase la extracción de todos los recursos bentónicos afectos a toxinas marinas en los sectores de Lar, Río Chepu, Chepu A, Chepu B, Chepu C, Tongoy, Punta Mala, Mar Brava, todos de la comuna de Ancud, ubicados al interior del polígono formado por las siguientes coordenadas:
+I.- Modifíquese la resolución Nº 300, de fecha 14 de febrero de 2018, y prohíbase la extracción de todos los recursos bentónicos afectos a toxinas marinas en los sectores de Lar, Río Chepu, Chepu A, Chepu B, Chepu C, Tongoy, Punta Mala, Mar Brava, todos de la comuna de Ancud, ubicados al interior del polígono formado por las siguientes coordenadas:
 . Punto A: 41º50'6.10" S y 74º3'34.10" W (Ref. terrestre, Mar Brava)
 . Punto B: 41º50'6.10" S y 74º11'49.95" W
 . Punto C: 42º30'49" S y 74º11'52" W (Datum WGS-84)
-II.- Prohíbase la extracción de todos los recursos bentónicos afectos a toxinas marinas en sectores de la comuna de Queilén, sector San José, y Estero Compu, entre otros ubicados al interior del polígono formado por las siguientes coordenadas:
-. Punto A: 42º53'12.52" S y 73º34'58.60" W
-. Punto B: 42º54'51.46" S y 73º34'24.80" W
-. Punto C: 43º1'0.0" S y 73º20'00" W (Ref. terrestre Punta Centinela, Isla Tranqui)
-. Punto D: 43º1'0.0" S y 73º33'0.0" W (Datum WGS-84)
+II.- Derogada.
 III.- Téngase presente que se mantienen vigentes las resoluciones exenta Nº 238, de fecha 6 de febrero de 2018, y la resolución exenta Nº 245, de fecha 7 de febrero de 2018, de esta Secretaría Regional Ministerial, sobre la prohibición de extracción en sectores ubicados en la comuna de Quellón, Queilén y Chonchi, Provincia de Chiloé.
 IV.- Dispónese el análisis toxicológico obligatorio de los mariscos extraídos para su posterior comercialización de acuerdo a los procedimientos actualmente vigentes, que deberán ser comunicados a esta Secretaría Regional Ministerial de Salud.
 V.- Téngase presente que cualquier cambio de toxicidad de los mariscos sobre la norma será causal suficiente para modificar la presente resolución.
