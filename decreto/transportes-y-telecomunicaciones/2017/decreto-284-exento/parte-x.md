@@ -2,10 +2,16 @@
 2.- Apruébase el proyecto técnico, contenido en la solicitud de concesión presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 3.- Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión comunitaria ciudadana, señal distintiva XQL-119, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de las instalaciones de la radioemisora serán los que a continuación se indican:
 ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
-- Tipo de servicio : Radiodifusión Comunitaria Ciudadana.
-- Zona de servicio : Comuna de Río Negro, X Región.
-Superficie delimitada por una intensidad de campo mayor o igual
-que 66 dB (µV/m), referida al punto de emisión de la señal.
+- Tipo de servicio : Radiodifusión Comunitaria
+Ciudadana.
+- Zona de servicio : Comuna de Río Negro,
+X Región.
+Superficie delimitada
+por una intensidad de
+campo mayor o igual
+que 66 dB (µV/m),
+referida al punto de
+emisión de la señal.
 - Período de la concesión : 10 años.
 - Plazo inicio de obras : 10 días.
 - Plazo término de obras : 30 días.
@@ -23,20 +29,26 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Nº Antenas : 1.
 - Altura del centro de
 radiación : 18 m.
-- Restricción : La altura del terreno sobre el nivel del mar,
-donde se ubicará el sistema radiante,
-no debe ser mayor a 160 m.
+- Restricción : La altura del terreno
+sobre el nivel del mar,
+donde se ubicará el
+sistema radiante, no debe
+ser mayor a 160 m.
 - Pérdidas en cables,
 conectores y otros : 1 dB.
-- Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
+- Diagrama de radiación horizontal de acuerdo a la
+siguiente tabla:
 Sin perjuicio de la potencia máxima radiada de 25 W autorizada a esta concesión, en cuanto elemento de su esencia, y a fin de cumplir con los requisitos previstos en el artículo 4º de la ley 20.433, la concesionaria deberá operar con una potencia máxima en el transmisor de 25 W, atendidas la actual ubicación de su planta transmisora y demás instalaciones y el conjunto de las restantes características técnicas del sistema radiante autorizadas en el presente decreto.
 UBICACIÓN DE LAS INSTALACIONES
 - Ubicación del Estudio,
 Planta Transmisora y
-Sistema Radiante : Sector 3 Esteros s/n Km 24, comuna de Río Negro, X Región.
-- Coordenadas Geográficas : 40º 44' 09'' Latitud Sur.
-73º 16' 05'' Longitud Oeste.
-Datum WGS84.
+Sistema Radiante : Sector 3 Esteros s/n
+Km 24, comuna de Río
+Negro, X Región.
+- Coordenadas Geográficas : 40º 44' 55'' Latitud Sur;
+73º 15' 55'' Longitud
+Oeste,
+datum WGS 84
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por el Ministerio de Transportes y Telecomunicaciones. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
 6.- La concesionaria no podrá iniciar los servicios, sin que las obras e instalaciones hayan sido previamente autorizadas por la Subsecretaría. Para tales efectos, la concesionaria deberá solicitar por escrito la recepción de sus obras e instalaciones, la que se otorgará al comprobarse que éstas se encuentran correctamente ejecutadas y que corresponden al respectivo proyecto técnico aprobado.
