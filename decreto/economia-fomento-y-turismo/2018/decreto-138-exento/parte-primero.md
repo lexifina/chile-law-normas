@@ -1,0 +1,5 @@
+Artículo primero: Fíjese, a contar del 17 de abril de 2018, en caso de ausencia o impedimento de su titular, el siguiente orden de subrogación al cargo de Director Nacional de Pesca y Acuicultura, la que será ejercida por los funcionarios que se individualiza.
+1°. Doña Alicia Lorena Gallardo Lagno, cédula de identidad Nº 8.3547.152-K, Subdirectora de Acuicultura, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
+2°. Doña Jessica Cecilia Fuentes Olmos, cédula de identidad Nº 10.414.228-1, Subdirectora Jurídico, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
+3°. Don Alfredo Germán Iglesias Veloso, cédula de identidad Nº 9.124.561-2, Subdirector Nacional, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
+4°. Don Jorge Antonio Toro Da' Ponte, cédula de identidad Nº 9.941.108-2, Subdirector de Pesquerías, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
