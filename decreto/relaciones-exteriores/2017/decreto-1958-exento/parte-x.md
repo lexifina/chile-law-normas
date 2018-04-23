@@ -1,0 +1,5 @@
+1° Autorízase a circular, en días sábados en la tarde, domingos y festivos, desplazándose por todo el territorio nacional, a los automóviles de la Dirección General de Relaciones Económicas Internacionales, que a continuación se singularizan, asignados al uso de las Direcciones Regionales de Tarapacá, Antofagasta y Atacama para ser conducidos por los señores Directores Regionales y los funcionarios de dicha Dirección Regional que cumplan con las cauciones correspondientes:
+.
+2° Déjase constancia que los señalados vehículos fiscales deben ser guardados, una vez finalizada la jornada diaria de trabajo, en el estacionamiento institucional, y en caso excepcional debidamente informado por la autoridad administrativa respectiva, podrá estacionarse en la residencia particular del funcionario que tenga a su cargo la conducción habitual del mismo o donde se disponga por dicha autoridad.
+3° Una copia del presente decreto deberá mantenerse en cada vehículo, a fin de ser presentado a las autoridades cuando así se requiera.
+4° La presente autorización rige desde la fecha de la publicación de este decreto.
