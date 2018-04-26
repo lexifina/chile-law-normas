@@ -1,0 +1,4 @@
+Artículo primero: Fíjese a contar de esta fecha, en caso de ausencia o impedimento del titular, el siguiente orden de subrogación para el cargo de Subsecretario de Economía y Empresas de Menor Tamaño:
+1°. Don Felipe Commentz Silva, cédula de identidad N° 11.633.033-4, Jefe de División, grado 4° de la EUR de la Planta Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+2°. Doña Ximena Vial Valdivieso, cédula de identidad N° 8.772.603-7, Jefa de División, grado 4° de la EUR de la Planta Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+3°. Don Benjamín Vivanco del Río, cédula de identidad N° 17.354.454-5, Secretario Regional Ministerial de Economía, Fomento y Turismo, de la Región Metropolitana, grado 5° de la EUR de la Planta Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
