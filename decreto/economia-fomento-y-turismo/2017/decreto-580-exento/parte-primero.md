@@ -1,4 +1,0 @@
-Artículo primero: Fíjese a contar de esta fecha, en caso de ausencia o impedimento del titular, el siguiente orden de subrogación para el cargo de Subsecretaria de Economía y Empresas de Menor Tamaño:
-1º. Ana Isabel Vargas Valenzuela, cédula nacional de identidad Nº 12.725.337-4, Jefa de División, grado 4º de la EUR de la Planta Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
-2º. María Alejandra Dagnino Elissetche, cédula nacional de identidad Nº 8.701.042-2, Jefa de División, grado 4º de la EUR de la Planta Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
-3º. Velanok Aristóteles Yampiero Vásquez Vásquez, cédula nacional de identidad Nº 17.401.207-5, Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana, grado 5º de la EUR de la Planta Directivos del Ministerio de Economía, Fomento y Turismo
