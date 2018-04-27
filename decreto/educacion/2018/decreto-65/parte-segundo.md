@@ -1,0 +1,1 @@
+Artículo segundo: Impútase el gasto que irroguen los respectivos actos administrativos que transfieran los recursos antes señalados a las partidas 09.01.20.24.01.265 y 09.01.20.24.02.001, de la Ley Nº 21.053 de Presupuestos del Sector Público para el año 2018.
