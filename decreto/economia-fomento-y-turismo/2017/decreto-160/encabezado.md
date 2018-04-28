@@ -1,0 +1,10 @@
+RENUEVA DESIGNACIÓN DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE PESCA Y ACUICULTURA
+Núm. 160.- Santiago, 20 de diciembre de 2017.
+Visto:
+Lo dispuesto en el artículo 32º Nº 10 de la Constitución Política de la República; en el DFL Nº 1/2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; Ley Nº 19.882; en los artículos 7º, 12º y 13º del DFL Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; DFL Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción; decreto supremo Nº 282, de 2017, del Ministerio de Economía, Fomento y Turismo; y las resoluciones Nº 1.600, de 2008, y Nº 10, de 2017, ambas de la Contraloría General de la República.
+Considerando:
+1. Que mediante decreto supremo Nº 282, de 26 de diciembre de 2017, de este Ministerio, se designó como Director Nacional del Servicio Nacional de Pesca y Acuicultura a don José Miguel Burgos González, a contar del 24 de diciembre de 2014.
+2. Que, en cumplimiento a las disposiciones de la ley 19.882, el designado Director procedió a suscribir un convenio de desempeño que estableció las metas estratégicas anuales del desempeño del cargo durante el período, y los objetivos de resultados anuales a alcanzar en el área de responsabilidad directiva, con los correspondientes indicadores, medios de verificación y supuestos básicos en que se basa el cumplimiento del mismo.
+3. Que las evaluaciones realizadas a la fecha dan cuanta de un correcto cumplimiento de los objetivos propuestos y de los compromisos asumidos en la gestión de don José Miguel Burgos González.
+4. Que el inciso segundo, del artículo quincuagésimo séptimo de la ley Nº 19.882, faculta a la autoridad competente a renovar el nombramiento de un alto directivo público, considerando sus evaluaciones.
+Decreto:
