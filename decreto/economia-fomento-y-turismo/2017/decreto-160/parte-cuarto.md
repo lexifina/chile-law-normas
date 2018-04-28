@@ -1,0 +1,1 @@
+Artículo cuarto: Don José Miguel Burgos González tendrá derecho a los beneficios establecidos en el Estatuto Administrativo que correspondan. Asimismo, tendrá derecho a percibir una asignación de Alta Dirección Pública de un 83% de acuerdo a lo establecido en el decreto Nº 1.332, de 2014, del Ministerio de Hacienda.
