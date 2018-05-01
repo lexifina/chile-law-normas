@@ -13,8 +13,8 @@ AUTORIDADES DE GOBIERNO
 Ministro B 1
 Subsecretario C 1
 DIRECTIVOS SUPERIORES
-Director General de Política
-Exterior II 3 1
+Director General de
+Política Exterior II 3 1
 (Rango de Embajador)
 Director General
 Administrativo II 3 1
@@ -127,8 +127,8 @@ AUTORIDADES DE GOBIERNO
 Ministro B 1
 Subsecretario C 1
 CARGOS DE EXCLUSIVA CONFIANZA
-Director General de Política
-Exterior 3 1
+Secretario General de Política
+Exterior 2 1
 (Rango de Embajador)
 Director General Administrativo 3 1
 (Rango de Embajador)
@@ -138,8 +138,10 @@ Director de Asuntos Jurídicos 3 1
 (Rango de Embajador)
 Director Academia Diplomática 3 1
 (Rango de Embajador)
+Director de Comunicaciones 3 1
+Estratégicas
 ___
-TOTAL 5
+TOTAL 6
 Para todos los efectos legales los cargos de Directores Generales y Directores tienen la calidad de Jefes de División conforme lo establece el artículo 7° de la Ley N° 18.834.
 PLANTA DE DIRECTIVOS
 CARGOS DE EXCLUSIVA CONFIANZA
