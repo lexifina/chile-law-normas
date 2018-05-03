@@ -1,0 +1,1 @@
+Artículo segundo: Asimismo, déjase constancia que el porcentaje de recursos a entregar durante el primer semestre del 2018, de acuerdo a lo consignado en el inciso segundo, de la Glosa 15, de la asignación citada en el artículo anterior, será de un 10%.
