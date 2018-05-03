@@ -1,0 +1,1 @@
+Artículo sexto .- Mientras entren en vigencia los nuevos cargos de gobernador regional, delegado presidencial regional y delegado presidencial provincial, las referencias se deben entender realizadas a los cargos de intendente y gobernador.".
