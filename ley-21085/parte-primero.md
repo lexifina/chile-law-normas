@@ -1,0 +1,1 @@
+Artículo primero.- Las modificaciones introducidas por el artículo único de la presente ley entrarán en vigencia en el plazo de treinta días contado desde su publicación en el Diario Oficial, sin perjuicio de las excepciones que se contemplan en los artículos siguientes.
