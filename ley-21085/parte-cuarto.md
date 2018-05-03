@@ -1,0 +1,1 @@
+Artículo cuarto .- Televisión Nacional de Chile deberá publicar la primera versión del "Compromiso para el cumplimiento de la Misión Pública" dentro de los ciento ochenta días siguientes a la publicación de esta ley.
