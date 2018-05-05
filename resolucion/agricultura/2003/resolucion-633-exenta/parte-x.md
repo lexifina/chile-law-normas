@@ -204,6 +204,9 @@ cerasifera Peach X disease phytoplasma
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
+Prunus pseudocerasus Xanthomonas arboricola pv.pruni
+Xylella fastidiosa
+Plum Pox Virus
 Pyrus communis Apple stem grooving virus
 (Peral eurpopeo) (ASGV)
 Pear decline phytoplasma
