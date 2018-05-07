@@ -1,0 +1,5 @@
+DESIGNACIONES ANTE EL BANCO INTERNACIONAL DE RECONSTRUCCIÓN Y FOMENTO, BANCO INTERAMERICANO DE DESARROLLO Y CORPORACIÓN INTERAMERICANA DE INVERSIONES
+Núm. 418.- Santiago, 12 de marzo de 2018.
+Visto:
+Lo dispuesto en el artículo 32 Nº 8, de la Constitución Política de la República.
+Decreto:
