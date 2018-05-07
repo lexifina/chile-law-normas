@@ -1,5 +1,0 @@
-DESIGNACIÓN ANTE EL BANCO INTERAMERICANO DE DESARROLLO, CORPORACIÓN INTERAMERICANA DE INVERSIONES Y BANCO INTERNACIONAL DE RECONSTRUCCIÓN Y FOMENTO
-Núm. 637.- Santiago, 15 de mayo de 2015.
-Vistos:
-Lo dispuesto en el artículo 32 Nº 8, de la Constitución Política de la República,
-Decreto:
