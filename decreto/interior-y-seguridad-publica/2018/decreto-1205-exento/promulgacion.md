@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Por orden del Presidente de la República, Rodrigo Ubilla Mackenney, Ministro del Interior y Seguridad Pública (S).- Ximena Risco Fuentes, Subsecretaria del Interior Subrogante.
