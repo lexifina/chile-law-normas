@@ -1,0 +1,3 @@
+1.- Modifíquese el orden de subrogación legal para el cargo de Director Nacional de la Dirección de Previsión de Carabineros de Chile, designando como Director Nacional Subrogante a don Juan Francisco Hernández Rivera, RUN 7.261.295-7, perteneciente al segundo nivel jerárquico, grado 7, del escalafón directivo de la planta de Dipreca, con función efectiva como Administrador General.
+2.- Por razones impostergables de buen servicio, el presente decreto regirá a contar del día 2 de mayo de 2018, sin esperar la total tramitación del presente acto administrativo.
+3.- Remítase una copia del presente decreto exento a la Dirección Nacional del Servicio Civil.
