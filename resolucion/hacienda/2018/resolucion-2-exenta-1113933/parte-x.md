@@ -1,3 +1,0 @@
-Extracto de resolución Ex. del Servicio de Impuestos Internos Nº 2, de 12.01.18, que deroga resolución Ex. SII Nº 39, de 2008, y sus modificaciones realizadas por resoluciones Ex. Nº 102, de 2014, y Nº 55, de 2016.
-Deroga resolución Ex. SII Nº 39, de fecha 27.03.2008 , que excepciona de las retenciones por cambio de sujeto de derecho del IVA a las operaciones respaldadas con documentos tributarios electrónicos emitidos por contribuyentes, y sus modificaciones realizadas por resoluciones exentas SII Nº 102, de fecha 04.11.2014 , y Nº 55, de fecha 17.06.2016 .
-El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de enero de 2018.
