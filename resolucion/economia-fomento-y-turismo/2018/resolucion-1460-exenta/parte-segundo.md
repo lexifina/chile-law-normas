@@ -1,0 +1,1 @@
+Artículo segundo: Aquellas embarcaciones que se encuentren en la situación prevista en el numeral 3 y 4 de la referida resolución número 850, citada en Visto, deberán acreditarlo mediante un certificado expedido por la Capitanía de Puerto respectiva.
