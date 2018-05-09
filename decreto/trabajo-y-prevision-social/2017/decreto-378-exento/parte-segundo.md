@@ -1,1 +1,0 @@
-Segundo: Derógase el decreto exento N° 2, de 3 de enero de 2017, del Ministerio del Trabajo y Previsión Social, que dispone orden de subrogación de la jefatura de la División Jurídica de la Subsecretaría del Trabajo.
