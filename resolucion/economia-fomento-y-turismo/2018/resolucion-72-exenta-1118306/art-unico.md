@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia de don Juan Luis Monsalve Egaña, como miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 31 de marzo de 2018.
