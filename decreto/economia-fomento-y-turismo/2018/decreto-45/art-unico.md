@@ -1,0 +1,1 @@
+Artículo único: Nómbrese a contar del 11 de marzo de 2018, como Subsecretario de Pesca y Acuicultura, a don Eduardo Enrique Riquelme Portilla, cédula nacional de identidad N° 10.998.587-2, quien, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente acto.
