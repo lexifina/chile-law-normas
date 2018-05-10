@@ -1,0 +1,2 @@
+Desígnase, a contar del 19 de marzo de 2018, a don Joaquín Indalicio Cortez Huerta, cédula nacional de identidad Nº 6.493.230-6, en el cargo de comisionado y Presidente del Consejo de la Comisión para el Mercado Financiero.
+Por razones impostergables de buen servicio, el señor Cortez Huerta asumirá las funciones del cargo en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto.
