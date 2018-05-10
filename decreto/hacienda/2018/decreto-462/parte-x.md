@@ -1,0 +1,1 @@
+Acéptanse, a contar del 11 de marzo de 2018, las renuncias presentadas por doña Andrea Repetto Lisboa, RUT N° 8.795.355-6, y por los señores Sergio Páez Verdugo, RUT N° 2.740.652-1, Francisco Vidal Salinas, RUT N° 6.551.646-2 y Pedro Ariel Neira Asenjo, RUT N° 14.272.701-3, todos en el cargo de Director del Consejo Directivo del Banco del Estado de Chile.
