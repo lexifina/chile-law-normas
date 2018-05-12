@@ -1,0 +1,2 @@
+Artículo único: Apruébase la Política Oceánica Nacional, contenida en el documento denominado "Política Oceánica Nacional de Chile", de fecha 28 de febrero de 2018, cuyo texto se acompaña al presente decreto, formando parte del mismo.
+A partir de la fecha de la total tramitación del presente acto administrativo, el texto íntegro de la Política Oceánica Nacional, se encontrará a disposición de la ciudadanía en el sitio web institucional del Ministerio de Relaciones Exteriores.
