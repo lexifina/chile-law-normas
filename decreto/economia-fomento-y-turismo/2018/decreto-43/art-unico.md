@@ -1,0 +1,1 @@
+Artículo único: Nómbrese a contar del 11 de marzo de 2018, como Subsecretario de Economía y Empresas de Menor Tamaño, a don Ignacio Guerrero Toro, cédula nacional de identidad Nº 13.882.663-5, quien, por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente acto.
