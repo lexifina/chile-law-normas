@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 11 de marzo de 2018, como Subsecretaria de la Mujer y la Equidad de Género a doña María Carolina Cuevas Merino, cédula nacional de identidad Nº 9.577.240-4 quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
