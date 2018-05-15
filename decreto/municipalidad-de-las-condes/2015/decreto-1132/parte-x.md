@@ -1,9 +1,10 @@
 1. Elimínase en el artículo 45, de la Ordenanza Local del Plan Regulador Comunal, cuadro de "Vialidad Comunal", la afectación a utilidad pública, para la siguiente nómina de vías y/o tramos de vías clasificadas como colectoras de servicio y locales, que a continuación se detallan:
 . Calle Alcántara, entre calle Vaticano y calle Isabel La Católica.
-. Calle Alcántara, entre calle Vaticano y Avda. Francisco Bilbao.
+. Calle Alcántara entre Isabel la Católica y Avda. Francisco Bilbao.
 . Calle Bocaccio, entre calle Padre Errázuriz y Av. Chesterton.
 . Calle Fray León, en el tramo entre calle La Cabaña y calle Camino San Antonio.
 . Calle Fray Jorge, en el tramo entre Avda. Las Condes y el límite norte del lote individualizado en el plano S-6481.
+. Calle Fray Jorge entre Avda. Camino La Posada y calle Camino La Viña.
 . Juan de Austria, en el tramo entre calle Vaticano y calle Fernando de Aragón.
 . La Piedad, en el tramo entre calle Nuestra Señora del Rosario y calle Los Militares.
 . Av. Presidente Errázuriz, en el tramo entre Av. Mariano Sánchez Fontecilla y calle San Crescente.
