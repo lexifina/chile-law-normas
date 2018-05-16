@@ -1,0 +1,1 @@
+En la Aduana de Arica, elimínase la presentación del manifiesto de carga de ingreso por vía marítima en soporte papel, respecto a las naves cuya fecha estimada de arribo esté programada a contar del 1 de junio del año en curso.
