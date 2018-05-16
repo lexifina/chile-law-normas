@@ -30,11 +30,10 @@ b) Registros Farmacéuticos.
 c) Autorizaciones de Establecimientos.
 d) Estudios Clínicos.
 e) Productos Biológicos.
-f) Biofarmacia.
 8. Subdepartamento de Fiscalización, constituido por las siguientes Secciones:
 a) Buenas Prácticas.
 b) Control Sanitario.
-c) Validación de Procesos.
+c) Eliminado.
 d) Farmacia y Recetario Magistral.
 9. Subdepartamento Laboratorio Nacional de Control, compuesto por las siguientes secciones:
 a) Fisicoquímico.
@@ -51,6 +50,10 @@ a) Comercio Exterior
 b) Estupefacientes y Psicotrópicos.
 c) Vigilancia y Coordinación.
 12. Subdepartamento Productos Cosméticos.
+13. Subdepartamento Biofarmacia y Equivalencia terapéutica, compuesto por las siguientes Secciones:
+a) Equivalencia terapéutica.
+b) Validación y trazabilidad de proceso productivo.
+c) Calidad y equivalencia farmacéutica.
 IV.- El Departamento Laboratorio Biomédico Nacional y de Referencia será dirigido por una Jefatura de Departamento y tendrá los siguientes Coordinadores y Subdepartamentos:
 1. Coordinador de Calidad.
 2. Coordinador de Gestión.
