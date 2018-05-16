@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M. M. Ord. exenta N° 12.240/13 G.M. (PMO.), de fecha 12 de abril de 2018, delega facultades al Gobernador Marítimo de Puerto Montt para los efectos que se indican.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
