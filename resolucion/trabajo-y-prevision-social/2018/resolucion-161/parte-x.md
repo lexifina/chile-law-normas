@@ -1,0 +1,1 @@
+Por resolución exenta Nº 161, de 16 de abril de 2018, el Director Nacional del Instituto de Previsión Social, delega en funcionarios del Centro de Atención Previsional Integral IPS Rengo, la facultad de operar la Cuenta Corriente Giradora Local Nº 39109000136, del Banco del Estado de Chile, sucursal Rengo.
