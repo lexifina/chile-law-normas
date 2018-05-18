@@ -232,22 +232,25 @@ j) Realizar examen de mérito y seriedad de las denuncias presentadas, procedien
 k) Cumplir con las labores de asistencia, orientación y promoción al cumplimiento, en lo referente a las acciones de fiscalización ambiental que estén radicadas en la respectiva región.
 l) Dictar los actos administrativos destinados a requerir información conforme lo dispuesto en la letra e) y m) del artículo 3 de la ley orgánica de la Superintendencia, en el marco de las acciones de fiscalización ambiental que estén radicadas en la región correspondiente.
 Las oficinas regionales serán las siguientes:
-i. Oficina Regional de Tarapacá
-ii. Oficina Regional de Antofagasta
-iii. Oficina Regional de Atacama
-iv. Oficina Regional de Coquimbo
-v. Oficina Regional de Valparaíso
-vi. Oficina Regional Región Metropolitana
-vii. Oficina Regional de O'Higgins
-viii. Oficina Regional del Maule
-ix. Oficina Regional del Biobío
-x. Oficina Regional de Los Ríos
-xi. Oficina Regional de Los Lagos
-xii. Oficina Regional de Aysén
-En las regiones de Arica-Parinacota, de la Araucanía y de Magallanes y la Antártica Chilena existirá al menos un profesional de la Superintendencia encargado de desempeñar las actividades de fiscalización ambiental que correspondan. En tanto estas oficinas regionales no se creen, la gestión de las denuncias se delegará en las ya existentes, mediante acto posterior.
+I. Oficina Regional de Arica y Parinacota
+II. Oficina Regional de Tarapacá
+III. Oficina Regional de Antofagasta
+IV. Oficina Regional de Atacama
+V. Oficina Regional de Coquimbo
+VI. Oficina Regional de Valparaíso
+VII. Oficina Regional Región Metropolitana
+VIII. Oficina Regional de O'Higgins
+IX. Oficina Regional del Maule
+X. Oficina Regional del Bío Bío
+XI. Oficina Regional de la Araucanía
+XII. Oficina Regional de Los Ríos
+XIII. Oficina Regional de Los Lagos
+XIV. Oficina Regional de Aysén
+XV. Oficina Regional de Magallanes y de la Antártica Chilena
+En las regiones de Arica y Parinacota y de la Araucanía existirá un profesional de la Superintendencia encargado de desempeñar las funciones antes detalladas, en lo que corresponda, hasta que se designe al respectivo jefe de oficina regional.
 Para el cumplimiento de las funciones aquí establecidas las oficinas regionales dependerán directamente del superintendente. No obstante, en cuanto a los aspectos técnicos, propios de la fiscalización, dependerán del jefe de la División de Fiscalización.
 Las menciones hechas a las Macrozona Norte; Macrozona Centro y Macrozona Sur deben entenderse e interpretarse de acuerdo al alcance funcional y territorial que corresponda a cada oficina regional o al encargado regional al que competa directamente la labor o tarea de que se trate.
 La delegación de facultades efectuada en los jefes de las oficinas Macro Zonales Norte y Sur deben entenderse realizadas en los jefes de las oficinas regionales de Antofagasta y Los Ríos, respectivamente.
 3. Adviértese que la gestión de las denuncias ingresadas hasta el 1 de enero de 2017 y respecto de las cuales se hayan realizado gestiones distintas al mero envío de la información consignada en el artículo 21 de la ley orgánica y en el artículo 65 de la ley Nº 19.300, estará radicada en la División de Sanción y Cumplimiento hasta su total tramitación.
-4. Déjanse sin efecto las resoluciones exentas Nº 332, de 2015; Nº 906, de 2015; Nº 461, de 2016; Nº 157, de 2015 ; Nº 731, de 2016 ; Nº 21, de 2017 ; Nº 40 de 2017 ; y Nº 95, de 2017 .
+4. Déjanse sin efecto las resoluciones exentas Nº 332, de 2015; Nº 906, de 2015; Nº 461, de 2016; Nº 157, de 2015; Nº 731, de 2016; Nº 21, de 2017; Nº 40 de 2017; y Nº 95, de 2017.
 5. Publíquese la presente resolución en el Diario Oficial y en www.sma.gob.cl.
