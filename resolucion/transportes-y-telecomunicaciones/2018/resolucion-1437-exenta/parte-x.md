@@ -1,0 +1,8 @@
+1. Prohíbase la circulación de vehículos de carga de dos o más ejes en Ruta 68, en el sector comprendido entre el km. 56 límite regional (Sector Túnel Zapata) hasta el Km. 99,8, Sector Placilla, en los siguientes días, horarios y sentidos:
+1.1 Día sábado 19 de mayo de 2018, a partir de las 9:00 hrs. hasta las 16:00 hrs. en sentido hacia el poniente (costa).
+1.2 Día lunes 21 de mayo de 2018, a partir de las 10:00 hrs. hasta las 01:00 hrs. del día martes 22 de mayo de 2018, en ambos sentidos.
+2. Durante los días y horarios restringidos la ruta alternativa para dirigirse desde y hacia Santiago será Ruta 5 Norte - Ruta 60 CH Quillota - Troncal Sur - vía Las Palmas.
+3. Prohíbase la circulación de vehículos de carga de dos o más ejes en Ruta 5 Norte (Santiago - Los Vilos), en el sector comprendido entre el km. 66 (Sector La Cumbre) hasta el km. 89 (Enlace Ruta 60 CH), en sentido de tránsito hacia el Norte, los días viernes 18 de mayo de 2018, a partir de las 12:00 hrs. hasta las 23:00 hrs. y el sábado 19 de mayo de 2018, a partir de las 9:00 hrs. hasta las 16:00 hrs.
+4. Durante los días y horarios restringidos la ruta alternativa para dirigirse hacia el Norte del país será Camino Lo Pinto - Autopista Los Libertadores.
+5. Carabineros de Chile dispondrá de las medidas y desvíos necesarios que aseguren el buen desplazamiento de peatones y vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución. También podrá disponer la ampliación o disminución de los horarios y tramos de corte de tránsito, en caso de que la situación del momento así lo amerite.
+6. Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
