@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA DE SECRETARIO REGIONAL MINISTERIO DE HACIENDA
+Núm. 453.- Santiago, 21 de marzo de 2018.
+Vistos:
+Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; el artículo 26, del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 62 del DFL N° 1/19.175, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; los artículos 146 letra a) y 147 del DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; la resolución Nº 10, de la Contraloría General de la República, de 2017; el DFL Nº 1, de Hacienda, de 1990, que Adecúa Plantas y Escalafones de la Secretaría y Administración General del Ministerio de Hacienda y sus modificaciones; el decreto N° 549, de 7 de abril de 2014 , del Ministerio de Hacienda; y la renuncia adjunta, dicto el siguiente,
+Decreto:
