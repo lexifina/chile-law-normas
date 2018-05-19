@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del 12 de marzo de 2018, la renuncia voluntaria presentada por don Christian García Castillo, RUT Nº 12.226.320-7, en el cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la Región de Magallanes y Antártica Chilena.
+2°. Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
