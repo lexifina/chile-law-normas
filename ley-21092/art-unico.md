@@ -1,0 +1,3 @@
+"Artículo único.- Incorpórase en el numeral 2) del artículo 30 de la ley N° 20.370, General de Educación, la siguiente letra m):
+"m) Conocer y aplicar conceptos y técnicas financieras básicas, así como desarrollar actitudes, conductas y prácticas que favorezcan la toma de decisiones ciudadanas y le permitan ejercer acciones eficaces para mejorar su bienestar económico, personal y familiar.".".
+Habiéndose cumplido con lo establecido en el N° 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
