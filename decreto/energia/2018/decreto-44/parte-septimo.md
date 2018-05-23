@@ -1,0 +1,1 @@
+Séptimo: La red de distribución estructural, que incluye tuberías de 200, 160, 110 y 90 mm, tendrá una longitud aproximada de 14.047 metros en tubería de polietileno. Por otra parte, la red de distribución terciaria, con tuberías de 50 mm, tendrá una longitud aproximada de 20.857 metros. En total, la red de distribución tendrá una longitud de 34.904 metros.
