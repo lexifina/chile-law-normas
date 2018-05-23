@@ -1,0 +1,1 @@
+Décimo cuarto: La inversión total estimada por Abastible S.A. para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada, asciende a un total de US $5.291.011, proyectados a 20 años.
