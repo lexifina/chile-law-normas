@@ -1,0 +1,3 @@
+Segundo: El proyecto contempla la distribución de GNL gasificado proveniente de una PSR, la cual estará ubicada en calle Picarte 4027, comuna de Valdivia, según se muestra en los Planos ZC Valdivia-01 "Plano Área de Concesión Solicitada" en Revisión 5, ZS-Valdivia-02 "Plano Índice para Distribución de Gas comuna de Valdivia", en Revisión 5 y ZS-Valdivia-03 "Plano General de las Obras Sector 1 Zona de Servicio para Distribución de Gas comuna de Valdivia" en Revisión 4. Los vértices que definen el área de instalación de la PSR se indican en la Tabla 1, en coordenadas UTM, Datum WGS84 - Huso 18 Sur.
+Tabla 1: Cuadro de Ubicación - PSR Proyectada.
+.
