@@ -1,0 +1,1 @@
+Vigésimo primero: El presente decreto deberá publicarse por el concesionario en el Diario Oficial, en el plazo de treinta días corridos contado desde la fecha de su total tramitación y reducirse a escritura pública dentro de los treinta días siguientes a la fecha de su publicación.
