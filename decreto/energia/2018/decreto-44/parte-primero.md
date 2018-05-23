@@ -1,0 +1,1 @@
+Primero: Otórgase a Abastible S.A., RUT 91.806.000-6, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en la comuna de Valdivia, Región de Los Ríos, en la zona definida en el artículo quinto del presente decreto.
