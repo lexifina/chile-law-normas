@@ -1,0 +1,1 @@
+Acéptase a contar del 9 de abril de 2018, la renuncia voluntaria presentada por el señor José Miguel Cruz Sánchez (RUN N° 5.789.663-9) al cargo de Director General Administrativo, con rango de Embajador grado 3 de la EUS, de la Planta de Secretaría y Administración General del Ministerio de Relaciones Exteriores.
