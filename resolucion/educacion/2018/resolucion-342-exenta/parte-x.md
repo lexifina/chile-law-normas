@@ -1,0 +1,8 @@
+1.- Déjese sin efecto la resolución exenta N° 270, de fecha 7 de abril de 2017 , de la Superintendencia de Educación.
+2.- Modifíquese resolución exenta N° 255 , que "Delega facultades del Superintendente de Educación en el funcionario que indica", de fecha 19 de febrero de 2015, solo en lo que indica:
+Sustitúyase, en el resuelvo primero, lo siguiente:
+Donde dice: "1.- Deléguese, en la Coordinadora de la Unidad de Transparencia, doña Valeska Puentes Venegas, Profesional, grado 12, y para estos efectos como su subrogante a doña Petricia Barra Cárcamo, Profesional, grado 12; la facultad de firmar 'Por orden del Superintendente de Educación', las materias que se señalan a continuación:".
+Debe decir: "1.- Deléguese, en el Coordinador de la Unidad de Transparencia, doña Rocío Mendoza Schlenkert, Profesional, grado 11, y para estos efectos como su subrogante a doña Petricia Barra Cárcamo, Profesional, grado 10; la facultad de firmar 'Por orden del Superintendente de Educación', las materias que se señalan a continuación:".
+3.- Dispóngase que en todo lo no modificado se mantiene plenamente vigente la resolución exenta N° 255, que "Delega facultades del Superintendente de Educación en el funcionario que indica", de fecha 19 de febrero de 2015.
+4.- Establézcase, que por razones de buen servicio y con la finalidad de continuar con el normal funcionamiento de la Unidad de Transparencia, la presente resolución exenta entrará en vigencia a partir de esta misma fecha, sin esperar la total tramitación del presente acto administrativo.
+4.- Publíquese, la presente resolución exenta en el Diario Oficial.
