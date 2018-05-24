@@ -1,0 +1,1 @@
+Delégase en D. María Soledad Mena Noriega, funcionaria Contratada, Grado 3° EUS, la facultad de representar al Director del Fondo Nacional de Salud en la Comisión de Adquisiciones de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, Cenabast.
