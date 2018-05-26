@@ -1,1 +1,0 @@
-Artículo primero: Déjese sin efecto la resolución exenta Nº 867, de fecha 15 de junio de 2016 , de la Superintendencia de Educación, que "Delega facultades del Superintendente de Educación, en funcionarios que indica".
