@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Leopoldo Reyes Aranis, RUT N° 5.892.838-0, a contar del 1° de abril de 2018, al cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
