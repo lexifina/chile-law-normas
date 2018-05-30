@@ -1,0 +1,2 @@
+Nómbrase a doña María Isabel Constanza Burr Fabres, RUT N° 5.891.220-4, a contar del 4 de mayo de 2018 y por el período de dos años, en el cargo de Consejera del Consejo Superior de la Hípica Nacional en representación del Presidente de la República.
+Por razones impostergables de buen servicio, el nombramiento regirá a contar desde la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
