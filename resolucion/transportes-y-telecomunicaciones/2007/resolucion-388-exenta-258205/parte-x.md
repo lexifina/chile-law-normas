@@ -47,43 +47,7 @@ Libertador
 Bernardo
 O'Higgins
 (Alameda)
-Si durante el período de vigencia de una Alerta o Emergencia Sanitaria por concentración ambiental de material particulado fino respirable MP 2.5 u otro contaminante atmosférico que ponga en riesgo la salud de la población, o bien, durante el período de aplicación del plan operacional de gestión de episodios críticos, dispuesto en el DS N° 66 del Ministerio Secretaría General de la Presidencia, que revisa, reformula y actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA), se declara, por la autoridad competente, condición de preemergencia o emergencia, operarán también como vías exclusivas de transporte público, en horarios de 7:30 a 10:00 horas y de 17:00 a 21:00 horas, aquellas que se indican en el siguiente cuadro, según sus tramos y sentidos de tránsito:
-N° VÍA EXCLUSIVA DESDE HASTA SENTIDO
-General José Av. Av. Sur-Norte
-Artigas-Av. Sucre Providencia
-Los Leones
-1
-Av Los Lota Sucre Norte-Sur
-Leones-
-General
-José
-Artigas
-2 San Diego Av. Tarapacá Sur-Norte
-Manuel
-Antonio
-Matta
-3 Nataliel Tarapacá Av. Norte-Sur
-Cox Manuel
-Antonio
-Matta
-Matucana San Pablo Erasmo Norte-Sur
-Escala
-4
-Matucana Av. San Pablo Sur-Norte
-Libertador
-Bernardo
-O'Higgins
-(Alameda)
-5 Chacabuco Erasmo Av. Norte-Sur
-Escala Libertador
-Bernardo
-O'Higgins
-(Alameda)
-6 Av. Barón Av. Sur-Norte
-Vicuña Pierrede Libertador
-Mackenna Coubertin Bernardo
-O'Higgins
-(Alameda)
+Si durante el período de aplicación del plan operacional de gestión de episodios críticos (GEC), conforme el DS N° 31, de 11 de octubre de 2016, del Ministerio del Medio Ambiente, que Establece Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana de Santiago, se declara, por la autoridad competente, condición de emergencia ambiental, operaran también como vías exclusivas de transporte público, las señaladas en el cuadro siguiente, conforme los tramos, sentidos de tránsito y horarios que allí se indican:
 Las referidas vías exclusivas funcionarán sólo mientras persista la declaración ambiental correspondiente, de lunes a viernes, excepto festivos.
 Sin perjuicio de lo anterior, el Secretario Regional, en la misma resolución que disponga la restricción vehicular que corresponda, según último dígito de placa patente, durante los aludidos episodios de preemergencia y emergencia ambiental, podrá disponer que sólo parte de las vías y tramos indicados en el cuadro anterior, funcionen como vías exclusivas, como asimismo, podrá asignarles horarios de funcionamiento distintos a los establecidos.
 2.- Los vehículos que podrán circular por estas
