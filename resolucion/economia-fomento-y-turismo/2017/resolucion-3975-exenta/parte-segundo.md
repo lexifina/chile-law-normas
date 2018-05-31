@@ -1,1 +1,0 @@
-Segundo: Déjase establecido que, en todo lo no modificado por el presente acto administrativo, rige plenamente la resolución exenta Nº 1.999, de fecha 8 de mayo de 2017, del Servicio Nacional de Pesca y Acuicultura.
