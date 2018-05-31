@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Chillán.
+Orden de subrogación N° 1, Javier Enrique Valdés Jiménez, RUN N° 8.652.415-5, a contar del 18 de enero de 2018, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Chillán.
+Orden de subrogación N° 2, Carmen Gloria Zúñiga Araneda, RUN N° 6.734.302-6, a contar del 18 de enero de 2018, quien se desempeña como Jefe de Oficina grado 12° de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Chillán.
+Orden de subrogación N° 3, Daniel Hernán Pérez Gutiérrez, RUN N° 12.969.852-7, a contar del 18 de enero de 2018, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
