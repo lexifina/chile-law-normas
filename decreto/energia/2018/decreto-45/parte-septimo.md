@@ -1,0 +1,1 @@
+Séptimo. La red de distribución tendrá una longitud aproximada de 7.946 metros en tubería de 160 mm y de 1.022 metros en tubería de 63 mm. En total, la red de distribución tendrá una longitud de 8.968 metros.
