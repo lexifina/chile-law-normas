@@ -1,0 +1,10 @@
+Quinto. La zona de concesión se indica en el Plano 3028-PJ01-011 "Plano Zona de Concesión Distribución de Gas Temuco", en Revisión 1, demarcada con una línea de color rojo con sus respectivas coordenadas. La zona de servicio de distribución de gas de red para gas natural se indica en el mismo plano, demarcada con una línea de color azul, en conformidad al artículo 24° del DFL N° 323, de 1931, del Ministerio del Interior.
+Asimismo, la zona de servicio de la comuna de Temuco se muestra en los Planos 3028-PJ01-012 "Plano General de las Obras Zona de Servicio Distribución de Gas Temuco"; y N° 3028-PJ01-013_1, 3028-PJ01-013_2, 3028-PJ01-013_3, 3028-PJ01-013_4, 3028-PJ01-013_5, 3028-PJ01-013_6, todos denominados "Red Terciaria de la Zona de Servicio de la Comuna de Temuco" y en Revisión 0, e indican las coordenadas de los vértices de la zona de servicio.
+La ubicación del punto de inyección al sistema y a la red de distribución de gas, se indica en el Plano Nº 3028-PJ01-012 "Plano General de las Obras Zona de Servicio Distribución de Gas Temuco", en Revisión 0.
+El trazado de la red de distribución de gas se muestra en los Planos N° 3028-PJ01-011 "Plano Zona de Concesión Distribución de Gas Temuco" en Revisión 1 y N° 3028-PJ01-013_1, 3028-PJ01-013_2, 3028-PJ01-013_3, 3028-PJ01-013_4, 3028-PJ01-013_5, 3028-PJ01-013_6, todos denominados "Red Terciaria de la Zona de Servicio de la Comuna de Temuco" y en Revisión 0, la cual se compone de las redes de color rojo y negro, denominadas red de distribución terciaria de 160 mm y 63 mm, respectivamente.
+La zona de concesión definitiva solicitada para la distribución de gas natural en la comuna de Lautaro, corresponde al área interior del perímetro formado por los límites que se detallan en la Tabla 3.
+Tabla 3: Cuadro de Coordenadas - Zona Concesión comuna de Lautaro
+.
+La zona de concesión definitiva solicitada para la distribución de gas natural en la comuna de Temuco, corresponde al área interior del perímetro formado por los límites que se detallan en la Tabla 4.
+Tabla 4: Cuadro de Coordenadas - Zona Concesión comuna de Temuco
+.
