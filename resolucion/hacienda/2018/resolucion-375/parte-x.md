@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Regional, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 1, Félix Andrés Santander Meersohn, RUN N° 9.978.588-8, a contar del 5 de febrero de 2018, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Regional, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 2, Mario Fernando Fuentes Espinoza, RUN N° 10.064.112-7, a contar del 5 de febrero de 2018, quien se desempeña como Jefe de Sección grado 8° de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Tesorero Regional, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 3, Juan Gabriel Carreño Rodríguez, RUN N° 12.261.180-9, a contar del 5 de febrero de 2018, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
