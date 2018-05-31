@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional, grado 6°, nivel 2, categoría No aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación N° 1, Jacquelinne Mary Fuentelzar Zeballos, RUN N° 9.319.780-1 a contar del 2 de enero de 2018, quien se desempeña como Técnico grado 10° de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación N° 2, Oriana Allareli Villanueva Díaz, RUN N° 16.133.821-4 a contar del 2 de enero de 2018, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación N° 3, Marcela Alejandra Salinas Castillo, RUN N° 10.082.444-2 a contar del 2 de enero de 2018, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
