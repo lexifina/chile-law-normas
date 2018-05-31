@@ -1,0 +1,1 @@
+Primero. Otórgase a Gas Sur S.A., RUT 96.853.490-4, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en las comunas de Lautaro y Temuco, Región de la Araucanía, en la zona definida en el artículo quinto del presente decreto.
