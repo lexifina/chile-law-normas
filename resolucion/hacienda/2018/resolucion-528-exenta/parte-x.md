@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 1, Claudio Víctor Caneo Marfull, RUN Nº 9.468.433-1, a contar del 2 de enero de 2018, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8º, nivel No Aplica Nivel, Categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 2, Eliana Lorena Paz Olivares, RUN Nº 12.734.454-K, a contar del 2 de enero de 2018, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 3, José Ricardo Molina Herrera, RUN Nº 6.643.995-K, a contar del 2 de enero de 2018, quien se desempeña como Administrativo grado 14º de la planta de Administrativos en Servicio de Tesorerías.
