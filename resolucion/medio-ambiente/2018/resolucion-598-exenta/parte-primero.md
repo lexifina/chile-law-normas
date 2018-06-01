@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Están obligados por las presentes normas e instrucciones generales, todos los titulares de fuentes estacionarias tipo calderas, procesos con y sin combustión y hornos panaderos ubicados en la Región Metropolitana.
