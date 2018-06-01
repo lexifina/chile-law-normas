@@ -1,0 +1,2 @@
+Artículo tercero. Forma y modo de presentación de la información. Los destinatarios de la presente resolución deben acceder al archivo Excel disponible en el sitio web de la Superintendencia del Medio Ambiente, al cual se podrá acceder por medio del link "Catastro Fuentes Estacionarias RM" ubicado en la sección "Regulados" del sitio web de la Superintendencia del Medio Ambiente.
+Para un mejor entendimiento de los antecedentes solicitados en el formulario electrónico, en dicho enlace se encuentra disponible una guía explicativa para el uso del mismo.
