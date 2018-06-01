@@ -1,0 +1,1 @@
+Artículo quinto. Plazo. Los destinatarios de la presente resolución tendrán de plazo hasta el 30 de septiembre de 2018 para contestar el formulario electrónico, identificado en el artículo tercero de la presente resolución.
