@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la Ley de Tránsito y la ley N° 18.287, con el fin de adoptar medidas de seguridad y control en lo relativo a los medios de pago del transporte público remunerado de pasajeros, establecer sanciones, crear un Registro de Pasajeros Infractores y modificar normas procedimentales, correspondiente al Boletín N° 10.125-15
+El Secretario (S) del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado de la República envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto del numeral 1 del artículo 2, y del inciso tercero del artículo 22 bis que se incorpora por el numeral 3 del artículo 2, del proyecto referido y, que esta Magistratura, por sentencia de fecha 1 de marzo de 2018, en el proceso Rol Nº 4.291-18-CPR.
+Se resuelve:
+Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el numeral 1 del artículo 2, y en el inciso tercero del artículo 22 bis que se incorpora por el numeral 3 del artículo 2, del proyecto, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 2 de marzo de 2018.- José Francisco Leyton Jiménez, Secretario (S).
