@@ -1,0 +1,2 @@
+Desígnase, a contar del 30 de mayo de 2018, a don Hermann Esteban González Bravo, RUT N° 13.565.713-1, en el cargo de Director de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
+El señor González Bravo, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha señalada precedentemente, sin esperar la total tramitación de la presente resolución exenta.
