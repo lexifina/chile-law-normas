@@ -24,7 +24,7 @@ determine el Emisor, por semestres vencidos
 o anticipados, a una tasa que no podrá exceder
 el 4,75%.
 i) Plazo de
-Colocación : Hasta el 31 de marzo del año 2018.
+Colocación : Hasta el 30 de junio del año 2018.
 j) Garantía : República de Chile.
 k) Objetivo : La Empresa Nacional de Aeronáutica destinará
 la totalidad de los recursos provenientes de
@@ -32,7 +32,7 @@ la colocación de bonos al refinanciamiento de
 pasivos de la compañía.
 3. La Empresa Nacional de Aeronáutica de Chile deberá dar cumplimiento a todas las disposiciones legales, reglamentarias y administrativas que regulan la materia a que se refiere la presente autorización.
 4. El Servicio de la deuda y otros gastos que se originen por la emisión de bonos que se autoriza por el presente decreto, se hará con recursos propios de la citada Empresa consignados en su presupuesto anual respectivo.
-5. El plazo de validez de la presente autorización vence el 31 de marzo de 2018.
+5. El plazo de validez de la presente autorización vence el 30 de junio del año 2018.
 6. Autorízase al Tesorero General de la República para que otorgue la garantía estatal a la presente emisión de bonos, conforme a lo establecido en el artículo 16° de la ley N° 20.981, de 2016.
 7. Los documentos de deuda pública que se emitan conforme a la presente autorización deberán ser refrendados por el Contralor General de la República, según lo dispuesto en el artículo 46° del DL N° 1.263, de 1975.
 8. La Empresa Nacional de Aeronáutica de Chile deberá destinar la totalidad de los recursos obtenidos en la colocación de bonos autorizados en el presente decreto al refinanciamiento de pasivos actuales de la compañía.
