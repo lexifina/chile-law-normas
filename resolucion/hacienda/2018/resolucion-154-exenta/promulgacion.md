@@ -1,0 +1,2 @@
+Anótese, regístrese, publíquese y archívese.- Francisco Moreno Guzmán, Ministro de Hacienda (S).
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Francisco Moreno Guzmán, Subsecretario de Hacienda.
