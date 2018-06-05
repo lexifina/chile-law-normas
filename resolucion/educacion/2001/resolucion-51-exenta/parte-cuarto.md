@@ -1,1 +1,0 @@
-Artículo cuarto: Cualquier dificultad producida en la aplicación de la presente resolución exenta, será resuelta por la División de Educación General a través del Departamento de Educación Extraescolar.
