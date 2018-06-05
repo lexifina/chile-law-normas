@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha de la presente resolución exenta, la renuncia presentada por don Cristián Fernando Trucco Aray, RUT N° 6.355.071-K, al cargo de Director de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
