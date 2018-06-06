@@ -1,0 +1,4 @@
+1.- Apruébase el "Protocolo de Vigilancia para Trabajadores y Trabajadoras Expuestos a Condiciones Hiperbáricas", documento que consta de treinta y nueve (39) páginas, que se entiende formar parte integrante de la presente resolución.
+2.- El original del protocolo que se aprueba por el presente acto administrativo, debidamente visado por el Sr. Subsecretario de Salud Pública, se mantendrá en el Departamento de Salud Ocupacional de la División de Políticas Públicas Saludables y Promoción de este Ministerio.
+3.- Publíquese la presente resolución y el protocolo que se aprueba mediante ella en la página web del Ministerio de Salud, www.minsal.cl, correspondiéndole a la División de Políticas Públicas Saludables y Promoción la responsabilidad de dicha publicación, debiendo velar por su estricta concordancia con el texto original aprobado.
+4.- El presente protocolo de vigilancia entrará en vigencia en el plazo de 6 meses contado desde su publicación en el Diario Oficial.
