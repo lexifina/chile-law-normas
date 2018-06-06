@@ -1,9 +1,0 @@
-APRUEBA NUEVO ARSENAL FARMACOLÓGICO DE PRIMER NIVEL DE ATENCIÓN PARA ESTABLECIMIENTOS ASISTENCIALES PÚBLICOS DE LA JURISDICCIÓN DEL SERVICIO DE SALUD ACONCAGUA Y ESTABLECE SU VIGENCIA POR PERIODO QUE INDICA
-Núm. 62.- Valparaíso, 1 de febrero de 2016.
-Vistos:
-La solicitud efectuada mediante el Ord. N° 2115, de fecha 10 de noviembre de 2015, por la Directora del Servicio de Salud Aconcagua, mediante el cual solicita la aprobación del Arsenal farmacológico para establecimientos de Atención Primaria de los establecimientos pertenecientes a la jurisdicción del Servicio de Salud Aconcagua;
-Considerando:
-La resolución N° 396, de 6 de febrero de 2013, de la Secretaría Regional Ministerial de Salud de la Región de Valparaíso, y
-Teniendo presente:
-Lo dispuesto en los artículos 5 y 9 del Código Sanitario; en el DL N° 2.763/79 modificado por la Ley N° 19.937; en el DS N° 136/04 que aprueba el Reglamento Orgánico del Ministerio de Salud; en la resolución exenta N° 757/1997; en la resolución N° 504/09 que aprueba Norma General Técnica N° 113 sobre Organización y Funcionamiento de los Comités de Farmacia y Terapéutica para la Red Asistencial de Salud Pública; en la Guía Organización y Funcionamiento de la Atención Farmacéutica en Hospitales del SNSS; en el D.S. 194/04 que aprueba el Formulario Nacional de Medicamentos; en la resolución N° 135/06 que Establece Normas Técnico Administrativas para la Aplicación del Arancel del Régimen de Prestaciones de Salud de la Ley N° 18.469 en la Modalidad de Atención Institucional; en la Ley N° 19.880 que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la Ley N° 19.966 Ley Auge; en el DS N° 4/2013 que Aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud, y en uso de las facultades que me confiere el DS N° 48, de 27 de marzo de 2014, del Ministerio de Salud, dicto la siguiente:
-Resolución:
