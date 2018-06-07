@@ -15,3 +15,19 @@ Tercero: Delégase en el Jefe de la División Concesiones, la facultad de suscri
 14. Certificados que acrediten el hecho de haber sido presentada una solicitud de otorgamiento o modificación de concesión de un servicio de telecomunicaciones, cuyo proyecto técnico establezca que los sistemas y equipos respectivos se emplazarán en la torre cuyo permiso de instalación se solicita.
 15. Oficios que formulen reparos, observaciones, soliciten antecedentes adicionales, a peticionarios, concesionarios y permisionarios de servicios de telecomunicaciones, salvo en el contexto de procedimientos concursales establecidos en el artículo 13 c) de la Ley General de Telecomunicaciones.
 16. Oficios que den respuesta a la solicitud de información pública que se presenten en el marco de la ley Nº 20.285, sobre transparencia y acceso a la información de la Administración del Estado, que digan relación a materias de su competencia.
+17. Resoluciones de otorgamiento o modificación de permisos limitados de Televisión Satelital.
+18. Resoluciones de otorgamiento o modificación de permisos experimentales provisorios de Televisión Digital.
+19. Resoluciones de autorización previa de transferencia, arriendo o cesión de concesiones de servicios de radiodifusión.
+20. Resoluciones que aprueban o modifican bases de concursos para el servicio de radiodifusión sonora.
+21. Resoluciones que excluyen solicitudes presentadas en el marco de concursos de radiodifusión sonora.
+22. Resoluciones que rechazan solicitudes de modificación de concesiones de radiodifusión sonora, conforme lo dispuesto en el inciso tercero del artículo 16 de la Ley N° 18.168, General de Telecomunicaciones.
+23. Resoluciones que otorgan o renuevan permisos experimentales de servicios limitados de telecomunicaciones.
+24. Informes relativos a los reclamos de oposición deducidos en contra de la solicitud de otorgamiento o modificación de concesiones de radiodifusión sonora.
+25. Oficios que informan la evaluación obtenida en concursos de Televisión.
+26. Oficios que informan la evaluación obtenida por una solicitud de migración de Televisión Digital.
+27. Oficios que informan factibilidad de bases técnicas de concursos de Televisión al Consejo Nacional de Televisión.
+28. Resoluciones de modificación de concesiones de servicios públicos e intermedios de telecomunicaciones.
+29. Resoluciones de autorización previa de transferencia, arriendo o cesión de concesiones de servicios públicos o intermedios de telecomunicaciones.
+30. Resoluciones de autorizaciones experimentales en materias de servicios públicos o su modificación.
+31. Oficios que confieren traslado respecto de la oposición a las solicitudes de concesiones de servicios públicos o intermedios de telecomunicaciones.
+32. Resoluciones de autorizaciones temporales en servicios públicos.
