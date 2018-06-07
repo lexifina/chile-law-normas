@@ -1,0 +1,1 @@
+Anótase, comuníquese, publíquese en el portal de transparencia municipal activa y derívense los antecedentes a la Dirección de Administración y Finanzas - Sección Rentas Municipales, y archívese.- Héctor Flores Peñaloza, Alcalde.- Juan Cáceres Espinosa, Secretario Municipal.
