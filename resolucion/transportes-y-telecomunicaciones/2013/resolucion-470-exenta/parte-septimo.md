@@ -3,3 +3,5 @@ Séptimo: Delégase en el Jefe de la División Fiscalización, la facultad de su
 2. Oficios que autorizan o no las obras e instalaciones a permisionarios de servicios limitados de telecomunicaciones, licenciatarios de servicios de telecomunicaciones, o concesionarios de servicios de libre recepción o de radiodifusión o de servicios públicos e intermedios de telecomunicaciones.
 3. Oficios que autorizan la suspensión de un servicio de telecomunicaciones de libre recepción o de radiodifusión sonora o servicio limitado de televisión, a requerimiento expreso de su titular.
 4. Oficios de homologación de equipos de telecomunicaciones.
+5. Oficios que requieran de adecuación a nivel Industrial.
+6. Oficios circulares de instrucciones sobre materias de competencia de la División Fiscalización.
