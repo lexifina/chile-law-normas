@@ -1,21 +1,21 @@
 Décimo tercero: Delégase en el Jefe de la División Administración y Finanzas, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
 1. Resoluciones que autorizan financiamiento y asistencia a cursos y/o talleres de capacitación de los funcionarios y del personal a honorarios de la Subtel, en atención al Plan Anual de Capacitación y/o a requerimiento del Jefe de la División respectiva. Lo anterior se resolverá en función del presupuesto asignado a cada División y con conocimiento del Jefe del Departamento de Gestión de Personas y del Jefe del Departamento de Finanzas.
-2. ELIMINADO.
-3. Permisos sin goce de remuneraciones según lo preceptuado por el artículo 110 del DFL (H) Nº 29 de 2004 que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, que hayan sido autorizados por la jefatura correspondiente y otros permisos otorgados en virtud de leyes especiales.
+2. Oficios que solicitan la inscripción, ante la Dirección de Presupuestos del Ministerio de Hacienda, de los funcionarios responsables de efectuar la tramitación de la solicitud bono post laboral.
+3. "Certificado de expertise para los efectos establecidos en el artículo 11 de la ley N° 18.834, sobre Estatuto Administrativo.
 4. Resoluciones que autorizan la realización de trabajos extraordinarios con derecho a descanso o pago, siempre que hayan sido debidamente autorizados por la jefatura pertinente y que exista disponibilidad presupuestaria.
-5. Resoluciones que autorizan la devolución de horas compensatorias por trabajos extraordinarios y las que disponen su compensación en dinero.
+5. "Resoluciones que otorgan el beneficio de co-financiamiento y sus modificaciones.
 6. Resoluciones que aprueban, modifican o dejan sin efecto las Políticas de Seguridad de la Información y procedimientos relacionados.
-7. ELIMINADO.
-8. ELIMINADO.
+7. Resoluciones que establecen dependencia de los funcionarios de la Subsecretaría y las que la modifiquen.
+8. Resoluciones que autoricen o modifiquen la acumulación de feriados a funcionarios de la Subsecretaría, debidamente autorizados por la jefatura pertinente en el sistema de personal.
 9. Resoluciones que determinen descuentos por atrasos e inasistencias de los funcionarios de la Subsecretaría. Lo anterior se resolverá sobre la base de la información proporcionada por el Departamento de Gestión de Personas y el Departamento de Finanzas.
 10. Oficios de tramitación y/o término de fianzas de fidelidad funcionaria, respecto de los funcionarios y los contratados a honorarios de la Subsecretaría que hayan sido requeridos por la División respectiva.
 11. Resoluciones exentas de llamado a licitación pública y aprobación de Bases, para el suministro de bienes muebles y/o la contratación de servicios, cuyo monto sea igual o superior a 50 unidades tributarias mensuales y con un tope de 100 unidades tributarias mensuales; aprueben las respuestas a las consultas realizadas por los oferentes en las licitaciones descritas; Resoluciones exentas que adjudiquen o declaren desierta las licitaciones públicas señaladas; Órdenes de compras y Resoluciones exentas que autoricen el gasto en bienes muebles y/o prestación de servicios, por montos iguales o superiores a 50 y con tope de 100 unidades tributarias mensuales, sin fraccionar las partidas que se adquieran en uso de esta delegación y las Resoluciones exentas que modifiquen a las anteriores.
 12. Resoluciones fundadas que autoricen la procedencia de licitación privada o del trato o contratación directa, junto con sus respectivos Términos de Referencia, para el suministro de bienes muebles y/o la prestación de servicios, cuyo monto sea igual o superior a 50 unidades tributarias mensuales y con un tope de 100 unidades tributarias mensuales y las resoluciones que modifiquen a las anteriores.
-13. ELIMINADO.
-14. Resoluciones fundadas que autorizan el pago por prestaciones de servicios, asociados a gastos de representación, por un valor igual o superior a 50 unidades tributarias mensuales y con un tope de 100 unidades tributarias mensuales, sin fraccionar las partidas que se adquieran en uso de esta delegación que hayan sido debidamente autorizadas.
+13. Resoluciones que disponen el pago de la bonificación por retiro contemplada en el Título II de la ley Nº 19.882 y de la bonificación adicional prevista en la ley N° 20.948 y sus modificaciones.
+14. Oficios que informan ejecución en avisaje y publicaciones.
 15. Resoluciones fundadas que autoricen la baja de bienes muebles, con y sin enajenación.
 16. Resoluciones exentas que dispongan las destinaciones, según corresponda.
-17. Cartas de notificación de término anticipado de convenios a honorarios de personas naturales, que no sean asimilados a grado, y bajo cualquier otra modalidad de pago y monto.
+17. Resoluciones que autorizan el pago de sala cuna a funcionarias de la Subsecretaría y/o contratadas a honorarios que gocen de ese derecho y las que las modifiquen o dejen sin efecto.
 18. Oficios conductores que remitan al Archivo Nacional los documentos de que trata el artículo 14 del decreto con fuerza de ley Nº 5.200, de 1929, del Ministerio de Educación Pública.
 19. Oficios dirigidos al Registro Nacional de Vehículos Motorizados solicitando información atinente a los vehículos del Servicio.
 20. Oficios conductores dirigidos al Diario Oficial solicitando la publicación de avisos, resoluciones y decretos, cuando dicha publicación sea de cargo del Servicio, o remitiendo copia autorizada de decretos o resoluciones, para que el interesado disponga su publicación.
