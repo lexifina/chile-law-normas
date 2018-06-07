@@ -14,3 +14,7 @@ Décimo cuarto: Delégase en el Jefe del Departamento Gestión de Personas, la f
 13. Resoluciones que autoricen permisos de día hábil entre dos feriados que hayan sido debidamente autorizados por la jefatura pertinente en el sistema de personal.
 14. Resoluciones que autoricen permisos laborales por fallecimiento de un hijo, aún en período de gestación, del cónyuge, del padre o la madre del trabajador, y permiso paternal por nacimiento o adopción de un hijo.
 15. Notificación al personal a contrata, a través de cualquier medio de comunicación escrito, sobre la prórroga de la contratación, conforme al artículo 10 DFL (H) Nº 29 de 2004.
+16. Otorgar certificados de antigüedad a solicitud de los funcionarios y personas contratadas a honorarios.
+17. Resoluciones que otorguen permisos sin goce de remuneraciones según lo preceptuado por el artículo 110 del DFL (H) N°29, de 2004, que fija texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo, que hayan sido autorizados por la jefatura correspondiente y otros permisos otorgados en virtud de leyes especiales, y las que las modifiquen o dejen sin efecto.
+18. Resoluciones que autorizan la devolución de horas compensatorias por trabajos extraordinarios y las que disponen su compensación en dinero y las que las modifiquen o dejen sin efecto.
+19. Cartas de notificación de término anticipado de convenios a honorarios de personas naturales, que no sean asimilados a grados, y bajo cualquier otra modalidad de pago y monto.
