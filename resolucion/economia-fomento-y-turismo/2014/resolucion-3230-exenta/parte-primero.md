@@ -1,1 +1,0 @@
-Artículo primero: Derogado.
