@@ -1,7 +1,0 @@
-DELEGA FACULTAD QUE SEÑALA EN MATERIAS QUE INDICA Y DEJA SIN EFECTO RESOLUCIÓN Nº 408 EXENTA, DE 2010
-Núm. 2.191 exenta.- Santiago, 16 de septiembre de 2014.- Visto: Lo dispuesto en los artículos 5, 24 y 41 del decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley Nº 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; en el artículo 8º de la ley Nº 18.827 y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de toma de razón.
-Considerando:
-1. Que, el artículo 41 del decreto con fuerza de ley Nº 1/19.653, prevé la posibilidad de delegar el ejercicio de las atribuciones y facultades propias, en los términos y con los requisitos allí señalados.
-2. Que, mediante la resolución exenta Nº 408, de 15 de abril de 2010, de esta Subsecretaría se delegó la facultad de firmar, bajo la fórmula "Por orden del Subsecretario" los actos que se señalan.
-3. Que, resulta necesario actualizar las delegaciones efectuadas mediante la citada resolución a fin de velar por la eficiente e idónea administración de los medios públicos y por el debido cumplimiento de la función pública.
-Resuelvo:
