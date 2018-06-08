@@ -1,1 +1,0 @@
-Artículo primero: Fíjase y apruébase el siguiente texto refundido, coordinado y sistematizado de la resolución administrativa exenta Nº 2.191, de fecha 16 de septiembre de 2014 , de esta Subsecretaría, que delegó facultades que señala en materias que indica:
