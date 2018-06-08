@@ -1,0 +1,2 @@
+1. Desígnase, a contar de la fecha del presente decreto supremo, como director de la Empresa Nacional del Petróleo a don Marcos Mauricio Varas Alvarado, cédula de identidad Nº 10.409.044-3, hasta el 1 de abril de 2019.
+2. Déjase presente que la persona designada en el numeral anterior del presente decreto supremo, por razones de buen servicio, asumirá sus funciones en la fecha del presente acto administrativo, sin esperar su total tramitación.
