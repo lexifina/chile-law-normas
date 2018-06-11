@@ -45,7 +45,8 @@ Av. Las Condes Av. Manquehue Pastor
 Fernández Ambos
 sentidos
 Av. Los
-Pajaritos Anunciación 5 de Abril Ambos
+Pajaritos Av. Américo
+Vespucio 5 de Abril Ambos
 sentidos
 ELIMINADA
 Av. Recoleta Av. Américo Mario Neira Sentido N-S
