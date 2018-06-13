@@ -2,15 +2,15 @@
 2. Créase, a contar del 1 de enero de 2004, las Fiscalías Militares Letradas de Quillota, Rancagua, Linares, Los Angeles y Puerto Varas.
 3. Establécese, a contar del 1 de enero de 2004, que los Juzgados Militares de la República y sus respectivas Fiscalías Militares Letradas tendrán el territorio jurisdiccional que a continuación se indica:
 A. Sexto Juzgado Militar (VI D.E.)
-1) Territorio Jurisdiccional: I Región
+1) Territorio Jurisdiccional: I y XV Región
 2) Asiento del Juzgado: Ciudad de Iquique.
 3) Fiscalías Militares Letradas Dependientes:
 a. Fiscalía Militar Letrada de Arica
 - Territorio Jurisdiccional: Provincias de
 Arica y Parinacota.
 b. Fiscalía Militar Letrada de Iquique
-- Territorio Jurisdiccional: Provincia de
-Iquique.
+- Territorio Jurisdiccional: Provincias de
+Iquique y Tamarugal.
 B. Primer Juzgado Militar (I D.E.)
 1) Territorio Jurisdiccional: II y III
 Región.
@@ -37,7 +37,7 @@ Elqui, Limarí y Choapa.
 b. Fiscalía Militar Letrada de Los Andes
 - Territorio Jurisdiccional: Provincias de
 San Felipe de Aconcagua y Los Andes.
-c. Primera Fiscalía Militar Letrada de
+c. Fiscalía Militar Letrada de Valparaíso
 - Territorio Jurisdiccional: provincias de
 Valparaíso, San Antonio, Petorca, Marga Marga, Quillota e Isla de Pascua.
 d. Suprimida.
@@ -55,7 +55,7 @@ h. Fiscalía Militar Letrada de Talca
 Talca, Cauquenes y Linares.
 i. Suprimida.
 D. Tercer Juzgado Militar (III D.E.).
-1) Territorio Jurisdiccional: VIII, IX y X
+1) Territorio Jurisdiccional: VIII, IX, XIV, XVI y X
 Regiones (excepto Provincia de Palena)
 2) Asiento del Juzgado: Ciudad de Valdivia
 3) Fiscalías Militares Letradas Dependientes:
