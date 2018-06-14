@@ -1,0 +1,1 @@
+Reconózcase, en el marco del Convenio de reconocimiento mutuo de Títulos Profesionales y Licenciaturas y Títulos de Grados Universitarios entre la República de Chile y la República del Argentina", suscrito el 16 de marzo de 2012, los títulos de grado obtenidos en las universidades argentinas que se indican a continuación:
