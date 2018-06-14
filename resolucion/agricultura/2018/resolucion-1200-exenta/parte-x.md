@@ -1,0 +1,9 @@
+1. Establézcase:
+a) A partir del 30 de mayo de 2018, como área reglamentada para el mercado de China el polígono de 62 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
+.
+.
+b) El polígono que determina el área reglamentada incorpora completamente la comuna de La Pintana, El Bosque, Puente Alto, San Ramón, La Granja, La Cisterna, Lo Espejo, La Florida, San Miguel, Pedro Aguirre Cerda, Cerrillos, San Joaquín, Macul, Peñalolén, Estación Central, Lo Prado, Ñuñoa, La Reina, Santiago, Cerro Navia, Quinta Normal, Providencia, Independencia, Renca, Recoleta, Conchalí, Las Condes, Vitacura, Huechuraba, Quilicura y parcialmente las siguientes comunas: Peñaflor, Pirque, Calera de Tango, San Bernardo, Padre Hurtado, Maipú, Pudahuel, Lampa, Lo Barnechea, San José de Maipo, Colina, Buin.
+2. Dispóngase la ejecución de todas aquellas medidas fitosanitarias en el área reglamentada ya contempladas en la Res. exenta N° 447, de fecha 8 de marzo de 2018, y las resoluciones exentas N° 493/2018, N° 802/2018, N° 1.073/2018 y N° 1.174/2018 que amplían el área reglamentada.
+3. Déjese establecido que los inspectores del SAG podrán fiscalizar la aplicación de las medidas fitosanitarias dispuestas en este control obligatorio, revisar documentación relacionada con las medidas implementadas, realizar inspección de los cultivos, colectar muestras, entre otras, a fin de dar cumplimiento a lo dispuesto precedentemente.
+4. Déjese establecido que las transgresiones o incumplimientos de las medidas dispuestas, serán sancionadas de acuerdo a lo indicado en el decreto ley N° 3.557, de 1980, sobre Protección Agrícola y al procedimiento establecido en la ley N° 18.755 orgánica del Servicio Agrícola y Ganadero.
+5. Publíquese la presente resolución conforme lo dispuesto en el Art. 6 del DL 3.557, de 1980, y en especial a lo dispuesto en su Inc. 3°, publicándose en el Diario Oficial y en los periódicos de mayor circulación de la región.
