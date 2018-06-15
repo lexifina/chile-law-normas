@@ -1,0 +1,2 @@
+Artículo décimo quinto.- A contar de la fecha del traspaso del establecimiento al Servicio de Salud Metropolitano Sur Oriente, de conformidad al artículo 1 de esta ley, el Director del Hospital Padre Alberto Hurtado pasará a pertenecer al segundo nivel jerárquico.
+A contar de la fecha a que se refiere el inciso anterior, el personal del establecimiento que se encuentre desempeñando cargos de Alta Dirección Pública, mantendrá su nombramiento y continuará rigiéndose por las normas vigentes a la fecha de su designación.
