@@ -1,0 +1,1 @@
+Artículo único: Nómbrese a contar del 11 de marzo de 2018, como Subsecretaria de Turismo, a doña Mónica Beatriz Zalaquett Said, cédula nacional de identidad N° 6.978.402-K, quien, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de presente acto.
