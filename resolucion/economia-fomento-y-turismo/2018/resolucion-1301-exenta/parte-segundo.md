@@ -1,0 +1,1 @@
+Artículo segundo: Asígnase para uso de la Unidad de Servicios Generales de la Subsecretaría de Economía y Empresas de Menor Tamaño, el vehículo que a continuación se individualiza, para el desempeño de las labores propias de la unidad.
