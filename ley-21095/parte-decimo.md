@@ -1,0 +1,1 @@
+Artículo décimo .- El mayor gasto fiscal que derive del ejercicio de las disposiciones transitorias de esta ley durante su primer año de vigencia no podrá exceder de $199,2 millones, mientras que en régimen, considerando su efecto año completo, no podrá exceder de $104,3 millones.
