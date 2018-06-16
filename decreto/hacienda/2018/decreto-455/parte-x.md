@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del 12 de marzo de 2018, la renuncia voluntaria presentada por don Juan Antonio Señor Ledesma, RUT N° 7.229.996-5, en el cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la Región del Biobío.
+2°. Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
