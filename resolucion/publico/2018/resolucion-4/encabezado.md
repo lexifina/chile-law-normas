@@ -1,0 +1,10 @@
+NOMBRA FISCAL REGIONAL DE LA FISCALÍA REGIONAL METROPOLITANA CENTRO NORTE
+Núm. 4 TR.- Santiago, 2 de abril de 2018.
+Considerando:
+1° Que el Tribunal Pleno de la Iltma. Corte de Apelaciones de Santiago, de fecha 17 de enero de 2018, en autos Rol Nº 103-2018, acordó abrir, por el término de diez días a contar de su última publicación, concurso para proveer el cargo de Fiscal Regional de la Fiscalía Regional Metropolitana Centro Norte, vacante por renuncia de don Andrés Montes Cruz, la que fue aceptada por esta autoridad a contar del día 12 de enero de 2018.
+2° Que por oficio Nº 91-2018, de fecha 27 de marzo de 2018, suscrito por la Presidenta de la Ilustrísima Corte de Apelaciones de Santiago, doña Dobra Lusic Nadal, y por su Secretaria, doña Sonia Quilodrán Le-Bert, fue remitida a este Fiscal Nacional la correspondiente terna como resultado del Pleno extraordinario conjunto de las Iltmas. Cortes de Apelaciones de Santiago y San Miguel, junto al expediente de concurso público abierto, terna en la que se incluyen a los abogados don Tufit Bufadel Godoy, don Raúl Guzmán Uribe y don Xavier Armendáriz Salamero.
+3° Que conforme a lo previsto en el artículo 86 de la Constitución Política de la República, y 29 de la ley Nº 19.640, los Fiscales Regionales serán nombrados por el Fiscal Nacional, a propuesta en terna de la Corte de Apelaciones de la respectiva región. En este caso, tratándose de la Región Metropolitana, al existir más de una Corte de Apelaciones, a propuesta en terna del pleno conjunto de las Iltmas. Cortes de Apelaciones de Santiago y San Miguel.
+4° Que con el mérito de los antecedentes de los abogados incluidos en la terna formada por el pleno conjunto de las Iltmas. Cortes de Apelaciones de Santiago y San Miguel, este Fiscal Nacional optará por designar como Fiscal Regional de la Fiscalía Regional Metropolitana Centro Norte, a don Xavier Ignacio Armendáriz Salamero, y
+Vistos:
+Lo dispuesto en los artículos 86 y 87 de la Constitución Política de la República y en los artículos 29, 30, 71 y 74 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público;
+Resuelvo:
