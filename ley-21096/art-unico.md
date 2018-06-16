@@ -1,0 +1,1 @@
+"Artículo único.- Agrégase, en el numeral 4° del artículo 19 de la Constitución Política de la República , a continuación de la expresión "y su familia", lo siguiente: ", y asimismo, la protección de sus datos personales. El tratamiento y protección de estos datos se efectuará en la forma y condiciones que determine la ley".".
