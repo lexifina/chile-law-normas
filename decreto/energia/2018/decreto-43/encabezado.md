@@ -1,0 +1,7 @@
+OTORGA A COMPAÑÍA GENERAL DE ELECTRICIDAD S.A. CONCESIÓN ELÉCTRICA DEFINITIVA PARA LA LÍNEA DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADA "LÍNEA DE TRANSMISIÓN ELÉCTRICA 66 KV FÁTIMA - ISLA DE MAIPO, TRAMO 1", EN LA REGIÓN METROPOLITANA, PROVINCIA DE MAIPO, COMUNAS DE BUIN Y PAINE
+Núm. 43.- Santiago, 7 de marzo de 2018.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 02705, ACC 1857992, DOC 1647448, de fecha 14 de febrero 2018; lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la Ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 02705, ACC 1857992, DOC 1647448, de fecha 14 de febrero 2018, el cual pasa a formar parte del presente acto administrativo, y de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
