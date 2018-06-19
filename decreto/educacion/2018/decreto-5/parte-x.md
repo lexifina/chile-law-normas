@@ -1,0 +1,5 @@
+I. Desígnase, de conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, a contar del 1 de enero de 2018, a don Jaime Mario Tohá Lavanderos, RUT Nº 8.351.791-3, ingeniero agrónomo, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas (Junaeb), Directivo Grado 4° EUS, con residencia en Santiago.
+II. La anterior designación, será por un periodo de tres años, de conformidad a lo establecido en el inciso segundo, del artículo quincuagésimo séptimo, de la ley Nº 19.882.
+III. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+IV. Tendrá derecho a percibir un 89% de asignación de Alta Dirección Pública, de conformidad al decreto Nº 539, de 2011, del Ministerio de Hacienda.
+V. El gasto que demande el presente decreto, se imputará a la Partida 09, Capítulo 09, Programa 01, Subtítulo 21, Ítem 01, Asignación 001 de Gastos de Sueldos y Sobresueldos del Personal de Planta de la Junta Nacional de Auxilio Escolar y Becas (Junaeb).
