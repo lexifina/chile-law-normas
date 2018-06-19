@@ -1,0 +1,1 @@
+Artículo transitorio. - Durante su primer año de instalación, los Servicios Locales de Educación de Chinchorro, Gabriela Mistral y Andalién Sur, podrán tener su domicilio en cualquiera de las comunas correspondientes a su ámbito de competencia territorial.
