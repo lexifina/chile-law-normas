@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de don Gerardo Sanz de Undurraga, ejercerá las funciones precedentemente asignadas doña Lissy Corrales Revilla, cédula de identidad número Nº 14.714.268-4, funcionaria a contrata, asimilada a grado 2° EUS, del Estamento Profesional.
