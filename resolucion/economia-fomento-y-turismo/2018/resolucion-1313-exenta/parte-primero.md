@@ -1,0 +1,6 @@
+Artículo primero: Asígnese a contar del 12 de marzo de 2018, a don Gerardo Sanz de Undurraga, cédula de identidad número 17.083.680-4, funcionario a contrata, asimilado a grado 2° EUS, en su calidad de Jefe de Gabinete del Subsecretario de Economía y Empresas de Menor Tamaño las siguientes facultades directivas:
+1. Realizar, notificar y firmar el primer y segundo Informe de Desempeño y la Precalificación de los funcionarios que dependan directamente del Subsecretario de Economía y Empresas de Menor Tamaño.
+2. Autorizar sus cometidos funcionarios, permisos facultativos, feriado legal, programación y confirmación de horas extraordinarias de los funcionarios que dependan directamente del Subsecretario de Economía y Empresas de Menor Tamaño.
+3. Firmar la solicitud de contratación de personal que se desempeñará bajo dependencia directa del Subsecretario de Economía y Empresas de Menor Tamaño.
+4. Aprobar la adquisición de bienes y la contratación de servicios contratados por esta Subsecretaría, incluyendo los informes correspondientes a las consultorías, previo visto bueno de la Contraparte Técnica, en su caso.
+5. Autorizar los cometidos funcionarios que no cumplan con el plazo de tramitación establecido en el Oficio Presidencial Nº 2, sobre austeridad y eficiencia en el uso de los recursos públicos, de fecha 4 de abril de 2018.
