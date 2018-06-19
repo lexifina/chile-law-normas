@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad -1 de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Tarapacá.
+Orden de subrogación N° 1, Gabriel Eduardo Estay Ortiz, RUN N° 13.009.670-0 a contar del 20 de abril de 2018, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad -1 de Escala Única de Sueldos, con 44 horas semanales, funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Tarapacá.
+Orden de subrogación N° 2, Marcelo Alejandro Lagos Vodanovic, RUN N° 8.902.192-8 a contar del 20 de abril de 2018, quien se desempeña como Profesional grado 8° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad -1 de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Tarapacá.
+Orden de subrogación N° 3, Ivis del Carmen Sepúlveda Leiva, RUN N° 7.751.527-5 a contar del 20 de abril de 2018, quien se desempeña como Técnico grado 11° de la planta de Técnicos en Servicio de Tesorerías.
