@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de junio de 2018, a doña Patricia Alejandra Muñoz García, cédula nacional de identidad Nº 13.321.950-1, en el cargo de Defensora de la Niñez, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
