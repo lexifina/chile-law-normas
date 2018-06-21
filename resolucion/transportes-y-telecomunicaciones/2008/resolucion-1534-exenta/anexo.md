@@ -417,3 +417,12 @@ Municipalidad de Pucón,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
+1449 Fono Emergencia Padre La recepción de llamadas
+Hurtado atendidas por personal
+de Dirección de
+Seguridad Pública
+de la Municipalidad
+de Padre Hurtado,
+respecto de situaciones
+de emergencia que ocurran
+en dicha comuna.
