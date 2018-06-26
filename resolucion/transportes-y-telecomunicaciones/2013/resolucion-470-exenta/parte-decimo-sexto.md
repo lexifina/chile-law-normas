@@ -12,3 +12,5 @@ Décimo sexto: Delégase en el Jefe del Departamento de Finanzas, la facultad de
 11. Oficios a instituciones de salud, solicitando el reembolso por subsidio de licencias médicas.
 12. Oficios dirigidos a la Tesorería General de la República, remitiendo los certificados de pago de subsidios del Fondo de Desarrollo de las Telecomunicaciones.
 13. Resoluciones exentas que autorizan pago por concepto de servicios prestados por receptores judiciales requeridos para el cumplimiento de las funciones del Servicio.
+14. Oficios dirigidos a las Cajas de Compensación solicitando bonificación a retiro.
+15. Oficios que den respuesta a requerimientos de información en materia de SIGFE.
