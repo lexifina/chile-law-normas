@@ -1,0 +1,1 @@
+1°.- Nómbrase, a contar del 11 de marzo de 2018, como Subsecretario General de Gobierno en calidad de Titular, grado "C" de la EUS, a don Emardo Christian Hantelmann Godoy, RUN 13.055.922-0, quien por razones impostergable de buen servicio deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
