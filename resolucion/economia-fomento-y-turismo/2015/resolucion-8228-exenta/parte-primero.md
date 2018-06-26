@@ -24,7 +24,7 @@ b. Podrán elaborar y mantener stock de alimento medicado, siempre que cumplan c
 - La planta podrá liberar y distribuir el alimento ante la presentación de una PMV emitida por el médico veterinario de la empresa de cultivo, en conformidad a lo señalado en la normativa.
 2. Titulares de centros de cultivo:
 a. Solo se podrán usar productos farmacéuticos antimicrobianos debidamente registrados o autorizados conforme la normativa vigente.
-b. El uso de productos farmacéuticos antimicrobianos deberá ser prescrito por un médico veterinario.
+b. El uso de productos farmacéuticos antimicrobianos deberá ser prescrito por un médico veterinario. A través del sistema que el Servicio determine.
 c. Se prohíbe la aplicación de antimicrobianos en forma preventiva y todo uso que resulte perjudicial para la salud humana y animal;
 d. Los centros de cultivo deberán llevar un registro de los tratamientos efectuados.
 e. Los tratamientos deberán ser informados mensualmente al Servicio a través del Sistema de Fiscalización de la Acuicultura (SIFA).
