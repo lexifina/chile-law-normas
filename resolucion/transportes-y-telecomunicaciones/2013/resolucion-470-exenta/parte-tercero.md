@@ -31,3 +31,7 @@ Tercero: Delégase en el Jefe de la División Concesiones, la facultad de suscri
 30. Resoluciones de autorizaciones experimentales en materias de servicios públicos o su modificación.
 31. Oficios que confieren traslado respecto de la oposición a las solicitudes de concesiones de servicios públicos o intermedios de telecomunicaciones.
 32. Resoluciones de autorizaciones temporales en servicios públicos.
+33. Resoluciones que designa Comisión de Apertura de Sobres en Concurso de Radiodifusión Sonora.
+34. Resoluciones que designa Comisión de Sorteo de los Concursos de Radiodifusión Sonora.
+35. Resoluciones que Rechazan las solicitudes de autorizaciones previas de transferencia, arriendo, cesión u otro derecho de concesión de servicio de radiodifusión.
+36. Las resoluciones que modifiquen o dejen sin efecto cualquiera de las resoluciones de los numerales anteriores del presente artículo.
