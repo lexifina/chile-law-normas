@@ -1,6 +1,6 @@
 Décimo cuarto: Delégase en el Jefe del Departamento Gestión de Personas, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
 1. Resoluciones de reconocimiento a las funcionarias del derecho de disponer de al menos una hora al día, para dar alimento a sus hijos menores de dos años, de acuerdo a lo contemplado en el artículo 206 del Código del Trabajo.
-2. Resoluciones que conceden el derecho de asignación de antigüedad.
+2. Resoluciones que conceden, modifican y regularizan el derecho de asignación de antigüedad para los funcionarios de la Subsecretaría.
 3. Resoluciones que reconocen el derecho de asignación familiar o maternal.
 4. Resoluciones que reconocen el beneficio de bono de escolaridad.
 5. Resoluciones que conceden el derecho a licencia médica, incluidas las relativas al pre y post natal.
