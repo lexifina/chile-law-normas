@@ -1,0 +1,1 @@
+Cuarto: Por razones impostergables de buen servicio, la persona cuyo nombramiento se renueva deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente decreto.
