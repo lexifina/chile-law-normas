@@ -1,0 +1,1 @@
+Primero: Renuévase, a contar del 10 de febrero de 2018, el nombramiento de don Patricio Alejandro Coronado Rojo, cédula nacional de identidad N° 8.775.371-9, en el cargo de Director Nacional del Instituto de Previsión Social, calidad de titular, grado 1B de la EUS de la Planta de dicha repartición.
