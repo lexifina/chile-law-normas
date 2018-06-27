@@ -1,0 +1,1 @@
+Desígnase a contar del 11 de marzo de 2018 a don Ricardo Eduardo Irarrázabal Sánchez, cédula de identidad Nº 9.266.656-5, en el cargo de Subsecretario de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
