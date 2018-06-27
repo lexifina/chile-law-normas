@@ -1,0 +1,1 @@
+Tercero: La persona cuyo nombramiento se renueva tendrá derecho a los beneficios establecidos en el Estatuto Administrativo que correspondan. Asimismo, y en conformidad a lo dispuesto en el artículo sexagésimo quinto de la ley N° 19.882, tendrá derecho a percibir una Asignación de Alta Dirección Pública equivalente a un 100%.
