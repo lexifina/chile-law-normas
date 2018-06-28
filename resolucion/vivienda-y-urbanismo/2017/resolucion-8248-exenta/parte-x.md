@@ -1,4 +1,4 @@
-1°.- Modifícase la resolución exenta N° 4.770 (V. y U.) de 2017 , en el siguiente sentido:
+1°.- Modifícase la resolución exenta N° 4.770 (V. y U.) de 2017, en el siguiente sentido:
 1.1. Sustitúyese en el Resuelvo 1. las locuciones "hasta el 30 de junio de 2017" y "hasta el último día hábil del mes de junio de 2017" por la expresión "hasta el último día hábil del mes de agosto de 2017".
 1.2. Reemplázase en la letra d) del Resuelvo 22 el guarismo "10" por "100".
 1.3. Agrégase la siguiente oración a continuación del punto con que finaliza la letra e) del Resuelvo 28:
@@ -9,4 +9,4 @@ La empresa constructora o el contratista que construya la vivienda, deberá cauc
 2°.- Apruébase la nómina de damnificados seleccionados del mes de mayo de 2017, para la asignación de subsidios habitacionales regulados por el DS N° 1 (V. y U.), de 2011, correspondientes al llamado especial dispuesto por el Resuelvo 1. de la resolución exenta N° 4.770, de este Ministerio, de 2017, nómina que se adjunta a la presente Resolución y se entenderá forma parte integrante de la misma.
 3°.- Fíjase el número de damnificados asignados con subsidios regulados por el DS N° 1 (V. y U.), de 2011, en la Región de Coquimbo, en la modalidad de Construcción en Sitio Propio, mediante contratista, con pago contra recepción municipal correspondientes al llamado especial dispuesto por el Resuelvo 1. de la resolución exenta N° 4.770, ya citada, según se indica en la siguiente tabla:
 4°.- Fíjase el monto de Unidades de Fomento comprometidas para el financiamiento del subsidio para la atención de los damnificados a que se refieren los numerales anteriores, en la Región de Coquimbo, según se indica en la siguiente tabla:
-5°.- Los montos asignados mediante la presente resolución, ascendentes a 70.550 Unidades de Fomento, se imputarán a los recursos autorizados para el año 2017 en la Región de Coquimbo para el Sistema Integrado de Subsidio Habitacional.
+5°.- Los montos asignados mediante la presente resolución, ascendentes a 69.700 Unidades de Fomento, se imputarán a los recursos autorizados para el año 2017 en la Región de Coquimbo para el Sistema Integrado de Subsidio Habitacional.
