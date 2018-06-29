@@ -1,0 +1,1 @@
+4.- Dispónese que el Servicio de Tesorerías, en el plazo de 60 días contados desde la total tramitación del presente decreto, deberá dictar, en el marco de sus respectivas competencias, la o las instrucciones necesarias para el correcto funcionamiento del fondo.

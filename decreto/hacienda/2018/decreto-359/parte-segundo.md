@@ -1,0 +1,1 @@
+Artículo segundo.- El Servicio de Tesorerías dispondrá de un periodo de 6 meses contados desde la total tramitación del presente acto administrativo para implementar los sistemas de información y control establecidos en el artículo 11 de este decreto.
