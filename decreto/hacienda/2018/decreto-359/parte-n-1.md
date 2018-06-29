@@ -1,0 +1,1 @@
+1.- Determínase que la administración del fondo para la bonificación por retiro, en adelante "el fondo", establecido en el Título II de la ley N° 19.882 , será realizada por el Servicio de Tesorerías.
