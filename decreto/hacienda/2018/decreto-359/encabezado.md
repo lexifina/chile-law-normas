@@ -1,0 +1,12 @@
+DETERMINA QUE EL FONDO PARA LA BONIFICACIÓN POR RETIRO ESTABLECIDO POR EL TÍTULO II DE LA LEY N° 19.882, SEA ADMINISTRADO POR EL SERVICIO DE TESORERÍAS Y ESTABLECE NORMAS PARA LA REALIZACIÓN DE LOS DESCUENTOS QUE INDICA Y AQUELLAS NECESARIAS PARA LA ADMINISTRACIÓN QUE REALICE EL SERVICIO DE TESORERÍAS
+Núm. 359.- Santiago, 7 de marzo de 2018.
+Visto:
+El Título II de la Ley N° 19.882, que Regula Nueva Política de Personal a los funcionarios públicos que indica y sus modificaciones; el artículo 33 de la ley N° 21.050; y la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+1°.- Que, el Título II de la ley N° 19.882 establece una bonificación por retiro para los funcionarios de carrera y a contrata de las entidades señaladas en el artículo octavo de dicha ley, que hicieren dejación voluntaria de sus cargos y que cumplan con los demás requisitos establecidos en el referido cuerpo legal;
+2°.- Que, el inciso cuarto del artículo décimo tercero de la ley N° 19.882, incluido mediante el artículo 33 de la ley N° 21.050, estableció que el Ministro de Hacienda determinará si la administración del fondo para la bonificación por retiro se realizará por intermedio de una persona jurídica de derecho privado constituida en Chile o por el Servicio de Tesorerías, en virtud de lo que disponga mediante decreto dictado bajo la fórmula "Por orden del Presidente de la República";
+3°.- Que, con arreglo a lo previsto en el inciso cuarto del artículo décimo tercero de la ley N° 19.882, se ha determinado que la administración del fondo para la bonificación por retiro establecido en el Título II de la ley N° 19.882, sea realizada por el Servicio de Tesorerías;
+4°.- Que, por expresa disposición de la ley, los costos de administración del fondo para la bonificación por retiro, en que incurra el Servicio de Tesorerías, serán descontados de los recursos del fondo y no podrán, en cada año calendario, exceder de un 0,2% del monto promedio de los recursos del mismo en el año anterior;
+5°.- Que, es preciso establecer las normas necesarias tanto para efectuar los descuentos antedichos como para la administración del fondo que ha de realizar el Servicio de Tesorerías;
+6°.- Que, adicionalmente, en razón de lo que por este acto se determina, deberán disponerse las medidas necesarias para el adecuado traspaso de la administración del fondo desde la actual entidad administradora al Servicio de Tesorerías.
+Decreto:
