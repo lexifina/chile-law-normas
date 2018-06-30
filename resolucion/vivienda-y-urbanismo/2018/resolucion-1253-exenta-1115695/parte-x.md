@@ -1,4 +1,4 @@
-1. Llámase a postulación nacional en condiciones especiales, para el otorgamiento de los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, regulados por el DS N° 255 (V. y U.), de 2006 , y sus modificaciones:
+1. Llámase a postulación nacional en condiciones especiales, para el otorgamiento de los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, regulados por el DS N° 255 (V. y U.), de 2006, y sus modificaciones:
 1.1 Título I, Equipamiento Comunitario y/o Mejoramiento del Entorno: Podrán postular en este llamado Proyectos de Mejoramiento de Espacios Públicos, proyectos de construcción o mejoramiento de inmuebles destinados a Equipamiento Comunitario y se incluye una línea especial para atender barrios afectados con plagas de xilófagos. Este último tipo de proyecto se regirá por las condiciones especiales del resuelvo 6 de la presente resolución exenta.
 1.2 Título II, Mejoramiento de la Vivienda: Podrán postular en este llamado los Proyectos de Seguridad de la Vivienda y de Habitabilidad de la Vivienda que cumplan con todo lo definido en el DS N° 255 (V. y U.), de 2006, y además los siguientes proyectos con condiciones especiales:
 1.2.1 Proyectos de Seguridad de la Vivienda:
@@ -36,8 +36,8 @@ No obstante que los proyectos de Mantención no son parte de los tipos de proyec
 2° Proceso de Selección 4 de octubre de 2018.
 4. Los recursos involucrados para la primera selección de los proyectos postulantes se distribuirán regionalmente según el siguiente cuadro:
 .
-Nota:
-*De los recursos asignados a la Región del Biobío en cuadro precedente, se deberá destinar en las selecciones de este llamado como mínimo un 20%, para atender a la Provincia de Arauco.
+Nota.
+*De los recursos asignados a la Región del Biobío en cuadro precedente, se deberá destinar en las selecciones de este llamado como mínimo un 20%, para atender a la provincia de Arauco.
 5. El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles destinados a este llamado, según la tabla precedente, incluidos los Servicios de Asistencia Técnica que correspondan.
 Se podrán disminuir los recursos del presente llamado o aumentarlos con cargo a los recursos asignados para el Programa de Protección del Patrimonio Familiar del año 2018, por resolución de la Ministra de Vivienda y Urbanismo, como también determinar la redistribución de recursos por títulos y/o por región, de acuerdo a la necesidad de cada región.
 6. Para los Proyectos de Mejoramiento del Entorno destinados a controlar la acción de plagas de insectos xilófagos (como termitas o larvas de coleópteros) en un sector de viviendas de un mismo barrio, se tendrán las siguientes consideraciones especiales:
