@@ -1,0 +1,1 @@
+Artículo único: Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica Minero IBH Chile (en formación), con el N° 404, de fecha 11 de octubre de 2013, organizado por la Sociedad Centro de Formación Técnica para la Minería de Chile Limitada, ubicado en calle Patricio Lynch Nº 770, de la ciudad de Arica.
