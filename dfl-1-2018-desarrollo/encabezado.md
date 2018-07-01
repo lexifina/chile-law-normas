@@ -1,0 +1,7 @@
+FIJA PLANTA DE PERSONAL DE LA SUBSECRETARÍA DE LA NIÑEZ DEL MINISTERIO DE DESARROLLO SOCIAL, DETERMINA FECHA DE INICIO DE ACTIVIDADES Y REGULA OTRAS MATERIAS A QUE SE REFIERE EL ARTÍCULO PRIMERO TRANSITORIO DE LA LEY N° 21.090
+DFL Núm. 1.- Santiago, 5 de junio de 2018.
+Visto:
+Lo dispuesto en el artículo 64 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, y la facultad que me ha conferido el artículo primero transitorio de la ley Nº 21.090 .
+Considerando:
+Que, la ley Nº 21.090, que Crea la Subsecretaría de la Niñez, modifica la ley Nº 20.530, sobre Ministerio de Desarrollo Social, y modifica cuerpos legales que indica, en su artículo primero transitorio facultó al Presidente de la República para que, dentro del plazo de un año, contado desde la fecha de la publicación de dicha ley, se establezcan mediante uno o más decretos con fuerza de ley, expedidos por medio del Ministerio de Desarrollo Social y suscritos, además, por el Ministro de Hacienda, las normas necesarias para fijar la planta de la Subsecretaría de la Niñez, determinar fecha de inicio de actividades y las demás normas necesarias para su adecuada estructuración y funcionamiento, entre otras materias. En virtud de la norma antes indicada, dicto el siguiente:
+Decreto con fuerza de ley:
