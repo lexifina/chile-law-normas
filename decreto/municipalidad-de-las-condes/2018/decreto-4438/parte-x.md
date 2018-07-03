@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación a contar del 1º de julio de 2018 de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular la sociedad Supermercado y Distribución Unomarket Limitada, RUT Nº 76.593.210-6 no ejerce la actividad en el local de Av. Apoquindo Nº 4900, local 54, para la cual le fueran otorgadas las patentes:
+Rol N° 401281-K Depósito de Bebidas Alcohólicas
+2. El Departamento de Patentes Municipales, practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, Ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
