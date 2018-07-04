@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- Felipe Ward Edwards, Ministro de Bienes Nacionales.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Ignacio Guerrero Toro, Subsecretario de Economía y Empresas de Menor Tamaño.
