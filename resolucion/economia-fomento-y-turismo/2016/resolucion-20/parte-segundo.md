@@ -1,1 +1,0 @@
-Artículo segundo: Desígnase -en caso de ausencia o impedimento del miembro titular- a don Esteban Rojas Pinochet, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo en el Comité de Incentivo Tributario I+D.
