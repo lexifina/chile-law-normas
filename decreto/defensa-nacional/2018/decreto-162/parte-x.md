@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2018, como Subsecretario para las Fuerzas Armadas al Sr. Juan Francisco Galli Basili, RUN Nº 10.993.470-4, quien por razones impostergables del servicio deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
