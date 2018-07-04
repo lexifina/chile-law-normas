@@ -1,0 +1,4 @@
+1. Prohíbase, desde el día 20 de junio de 2018 hasta el día 20 de julio de 2018 inclusive, la circulación de todo tipo de vehículos motorizados en ambas calzadas de la calle A. Pinto, en el tramo comprendido entre las calles Andrés Bello y Manuel Blanco Encalada, de la comuna de Gorbea.
+2. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+3. La presente resolución de prohibición de circulación de vehículos, deberá darse a conocer por medios de avisos, que se deberán difundir a través de los diferentes medios de comunicación audiovisual, tales como radios, periódicos, u otros de mayor circulación o sintonía en la comuna.
+4. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
