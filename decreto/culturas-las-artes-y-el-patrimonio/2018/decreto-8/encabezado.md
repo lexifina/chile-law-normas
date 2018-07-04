@@ -1,0 +1,10 @@
+REGLAMENTO PARA LA DESIGNACIÓN DE LOS INTEGRANTES DEL CONSEJO NACIONAL Y DE LOS CONSEJOS REGIONALES DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO
+Núm. 8.- Valparaíso, 2 de abril de 2018.
+Visto:
+Lo dispuesto en el artículo 32 N° 6 y 35 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto N° 100 de 2005, del Ministerio Secretaría General de la Presidencia; en la ley N° 21.045 , que crea el Ministerio de las Culturas, las Artes y el Patrimonio; en el DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el Texto Refundido, Coordinado y Sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que el Ministerio de las Culturas, las Artes y el Patrimonio es la Secretaría de Estado encargada de colaborar con el Presidente de la República en el diseño, formulación e implementación de políticas, planes y programas para contribuir al desarrollo cultural y patrimonial armónico y equitativo del país en toda su diversidad, reconociendo y valorando las culturas de los pueblos indígenas, la diversidad geográfica y las realidades e identidades regionales y locales.
+Que dicha ley crea en el referido Ministerio el Consejo Nacional de las Culturas, las Artes y el Patrimonio, el cual se desconcentrará territorialmente a través de los Consejos Regionales, los que tendrán su domicilio en la respectiva capital regional o en alguna capital provincial.
+Que asimismo, la ley dispone que un reglamento determinará el procedimiento mediante el cual se harán efectivas las propuestas o designaciones de los miembros de los Consejos mencionados precedentemente, por tanto
+Decreto:
+Apruébase el Reglamento para la designación de los integrantes del Consejo Nacional de las Culturas, las Artes y el Patrimonio y de los Consejos Regionales de las Culturas, las Artes y el Patrimonio, cuyo texto es el siguiente:
