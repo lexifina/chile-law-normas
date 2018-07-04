@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 11 de marzo de 2018, la renuncia de doña Jimena Jara Quilodrán, cédula de identidad Nº 12.325.879-7, a su nombramiento como Presidenta del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en que fuera designada mediante decreto supremo Nº 9A, de 4 de septiembre de 2017, del Ministerio de Energía .
+2. Desígnase, a contar del día 21 de marzo de 2018, como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, a don Ricardo Irarrázabal Sánchez, cédula de identidad Nº 9.266.656-5, abogado, por un período de tres años.
+3. La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
