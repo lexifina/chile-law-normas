@@ -1,0 +1,1 @@
+Artículo transitorio: El Reglamento Especial de Calificaciones del Personal de la Comisión Nacional de Energía que se aprueba por el presente decreto, entrará en vigencia para el periodo calificatorio que se inicie con posterioridad a su fecha de publicación en el Diario Oficial.

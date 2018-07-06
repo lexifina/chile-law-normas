@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA COMISIÓN NACIONAL DE ENERGÍA
+Núm. 22.- Santiago, 25 de enero de 2018.
+Lo dispuesto en el artículo 32 N° 6 de la Constitución Política de la República; en la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado está contenido en el DFL N°1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en el decreto con fuerza de ley N° 29, de 16 de junio de 2004, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado sobre Estatuto Administrativo, aprobado por la ley N° 18.834; en el decreto N° 1.825, de 1998, del Ministerio del Interior , que aprueba el Reglamento de Calificaciones del personal afecto al Estatuto Administrativo, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República y sus modificaciones,
+Decreto:
