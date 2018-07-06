@@ -1,1 +1,0 @@
-Artículo 8º.- La Junta Calificadora deberá constituirse dentro de cualquiera de los días comprendidos entre el 21 y el 30 de septiembre o el último día hábil del mismo mes, iniciándose el proceso calificatorio al día hábil siguiente al de su constitución, debiendo estar terminadas las calificaciones para efectos de notificación del personal antes del 30 de octubre de cada año.
