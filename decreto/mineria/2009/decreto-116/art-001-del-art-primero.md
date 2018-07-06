@@ -1,1 +1,0 @@
-Artículo 1º.- Este reglamento establece las normas especiales sobre la calificación del personal de la Comisión Nacional de Energía, aplicándose en lo no previsto las normas contenidas en el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior, que contiene el Reglamento de Calificaciones del Personal Afecto al Estatuto Administrativo.
