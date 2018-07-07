@@ -4,14 +4,16 @@
 Estudio:
 - Dirección : Diego Portales Nº 1425,
 Lonquimay, IX Región.
-- Coordenadas geográficas: 38°27'14" Latitud Sur.
-71°22'25" Longitud Oeste.
+- Coordenadas geográficas: 38º27'14" Latitud Sur.
+71º22'24,8" Longitud Oeste.
+datum WGS 84.
 Planta Transmisora:
 - Dirección : Hijuela Nº 138, El
 Naranjo, Lonquimay, IX
 Región.
-- Coordenadas geográficas: 38°26'28" Latitud Sur.
-71°22'52" Longitud Oeste.
+- Coordenadas geográficas: 38º26'28,3" Latitud Sur.
+71º22'51,4" Longitud Oeste.
+datum WGS 84.
 Sistema Radiante:
 - Polarización : Circular.
 - Tipo de antena : Dipolos en V.
