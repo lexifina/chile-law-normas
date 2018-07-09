@@ -1,0 +1,1 @@
+Artículo primero.- Créase un cargo de Secretario Regional Ministerial de Salud, grado 2°, en la planta de personal de Directivos de Exclusiva Confianza de la Subsecretaría de Salud Pública, fijada en el artículo 1° del decreto con fuerza de ley N° 5, de 2004, del Ministerio de Salud .
