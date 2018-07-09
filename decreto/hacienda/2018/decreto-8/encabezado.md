@@ -1,0 +1,6 @@
+ESTABLECE LAS CONDICIONES Y REQUISITOS PARA LA HABILITACIÓN Y FUNCIONAMIENTO DE LOS RECINTOS DE DEPÓSITO ADUANERO DE EMPRESAS DE ENVÍO DE ENTREGA RÁPIDA O EXPRESO INTERNACIONAL
+Núm. 8.- Santiago, 9 de enero de 2018.
+Visto:
+Lo dispuesto en el artículo 1 N° 6 y artículo quinto transitorio de la ley N° 20.997, de 2017, que Moderniza la Legislación Aduanera, incorporando, entre otros, el artículo 91 bis al decreto con fuerza de ley N° 30, de 2004 , que aprueba el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 213, de 1953, ambos del Ministerio de Hacienda, sobre Ordenanza de Aduanas; lo dispuesto en el artículo 23 de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; el artículo 32 N° 6 de la Constitución Política de la República, y la resolución N° 1.600, de la Contraloría General de la República, de 2008, dicto el siguiente,
+Decreto:
+Apruébanse las siguientes condiciones y requisitos para la habilitación y funcionamiento de los recintos de depósito aduanero de empresas de envío de entrega rápida o expreso internacional:
