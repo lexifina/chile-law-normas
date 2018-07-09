@@ -201,7 +201,7 @@ _______________________________________________________
 |Choferes |Choferes | II | 26° | 7 |
 |Choferes |Choferes | III | 27° | 4 |
 |Auxiliares |Auxiliares | II | 31° |107 |
-| | | | | |
+| | | | |
 |TOTAL | | | |123 |
 |________________|_________________|_____|_____|______|
 _______________________________________________
@@ -220,11 +220,9 @@ a) Título Profesional de una carrera de a lo menos 8 semestres de duración, ot
 b) Título Profesional de una carrera de a lo menos 6 semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste, y desempeño de a lo menos un año en la Administración del Estado en cargos de la Planta de Profesionales, o en cargos que hubieren pertenecido a escalafones que han pasado a integrar esta Planta.
 c) Título de Técnico o equivalente de una carrera de duración inferior a 6 semestres, otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste y desempeño de a lo menos 2 años en la Administración del Estado en cargos de la Planta de Técnicos, o en cargos de escalafones que han pasado a integrar esta Planta.
 d) Desempeño de a lo menos 8 años en la Administración del Estado en cargos de la Planta de Técnicos, o en cargos que hubieren pertenecido a escalafones que han pasado a integrar esta Planta, más un curso de Gestión Directiva de 90 horas a lo menos.
-e) Desempeño de a lo menos 10 años en la Administración del Estado en cargos de la Planta Administrativa o en cargos que hubieren pertenecido a escalafones que han pasado a integrarla, uno de los cuales debe ser en cargos topes de esta planta, más un curso de Gestión Directiva de a lo menos 90 horas.
-No obstante, para los cargos de exclusiva confianza no se exigirán otros requisitos que los necesarios para el desempeño de la función.
+e) Desempeño de a lo menos 10 años en la Administración del Estado en cargos de la Planta Administrativa o en cargos que hubieren pertenecido a escalafones que han pasado a integrarla, uno de los cuales debe ser en cargos topes de esta planta, más un curso de Gestión Directiva de a lo menos 90 horas. No obstante, para los cargos de exclusiva confianza no se exigirán otros requisitos que los necesarios para el desempeño de la función.
 2.- Planta de Profesionales: Alternativamente:
-a) Título Profesional de una carrera con un
-curriculum de a lo menos 6 semestres de duración otorgado por una Universidad o instituto Profesional del Estado o reconocido por éste.
+a) Título Profesional de una carrera con un curriculum de a lo menos 6 semestres de duración otorgado por una Universidad o instituto Profesional del Estado o reconocido por éste.
 b) Grado académico de licenciado, magister o doctor, otorgado por una Universidad del Estado o reconocida por éste.
 No obstante el cargo de Profesional, Grado 6° EUS.
 requerirá Título de Abogado y un cargo de Profesional, Grado 12° EUS., el Título de Asistente Social.
