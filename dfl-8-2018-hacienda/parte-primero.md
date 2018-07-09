@@ -1,0 +1,1 @@
+Artículo primero.- Créase un cargo de Secretario Regional Ministerial, grado 3°, en la planta de personal de Directivos de Exclusiva Confianza de la Subsecretaría de Obras Públicas, fijada en el artículo 1° del decreto con fuerza de ley N° 135, de 1991, del Ministerio de Obras Públicas .
