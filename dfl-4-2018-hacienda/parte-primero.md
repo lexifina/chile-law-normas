@@ -1,0 +1,1 @@
+Artículo primero.- Créase un cargo de Secretario Regional Ministerial, grado 4°, en la planta de personal del Ministerio Secretaría General de Gobierno, fijada por el artículo 1° del decreto con fuerza de ley N° 17, de 1990, del Ministerio Secretaría General de Gobierno .
