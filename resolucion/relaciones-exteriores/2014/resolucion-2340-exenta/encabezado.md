@@ -1,3 +1,0 @@
-DELEGA FACULTADES EN EL DIRECTOR GENERAL ADMINISTRATIVO
-Núm. 2.340 exenta.- Santiago, 29 de septiembre de 2014.- Vistos: La ley Nº 16.436; los artículos 24 y 41 del DFL Nº 1/19.653, de 2000, de la Secretaría General de la Presidencia, aprobatorio del texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 8º del DFL Nº 161, de 1978, de Relaciones Exteriores, aprobatorio del Estatuto Orgánico de esta Secretaría de Estado y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón:
-Resuelvo:
