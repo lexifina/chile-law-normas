@@ -1,0 +1,6 @@
+APRUEBA LOS REQUISITOS, EXIGENCIAS Y GARANTÍAS QUE DEBERÁN CUMPLIRSE CON EL OBJETO DE AUTORIZAR LA DESTINACIÓN ADUANERA DE DEPÓSITO
+Núm. 52.- Santiago, 24 de enero de 2018.
+Vistos:
+Lo dispuesto en los artículos 32 N° 6 y 35, ambos de la Constitución Política de la República; lo dispuesto en el artículo 1 número 12 y el artículo quinto transitorio de la ley N° 20.997, de 2017, que Moderniza la Legislación Aduanera, incorporando, entre otros, el artículo 111 bis del decreto con fuerza de ley N° 30, de 2004, del Ministerio de Hacienda , que aprueba el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 213, de 1953, del Ministerio de Hacienda, sobre Ordenanza de Aduanas; lo dispuesto en el artículo 23 de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, y la resolución N° 1.600, de la Contraloría General de la República, de 2008.
+Decreto:
+Apruébanse los requisitos, exigencias y garantías que deberán cumplirse con el objeto de autorizar la destinación aduanera de depósito:
