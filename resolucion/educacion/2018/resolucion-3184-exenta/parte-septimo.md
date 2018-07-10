@@ -1,0 +1,1 @@
+Artículo séptimo: Comuníquese de manera personal el tramo asignado, los años de experiencia profesional, los bienios y los resultados de los instrumentos rendidos, mediante la página web www.politicanacionaldocente.cl, al día siguiente hábil de la publicación de esta resolución en el Diario Oficial.
