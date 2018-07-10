@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 5 días, a contar del 24 y hasta el 28 de marzo del año 2018, para que reemplace al señor Roberto Ampuero Espinoza, Ministro de Relaciones Exteriores, al señor Hernán Larraín Fernández, Ministro de Justicia.
