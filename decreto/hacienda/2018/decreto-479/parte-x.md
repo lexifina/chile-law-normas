@@ -1,0 +1,2 @@
+Nómbrase a contar del 21 de marzo de 2018, a don Patrick Lewis Dungan Alvear, RUT N° 8.519.999-4, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la Región de la Araucanía.
+El Sr. Dungan Alvear por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
