@@ -1,0 +1,1 @@
+Vigésimo primero: El presente decreto deberá publicarse en el Diario Oficial en el plazo de 30 días corridos desde la fecha de su total tramitación y, asimismo, deberá reducirse a escritura pública dentro de los 30 días siguientes a la fecha de su publicación.

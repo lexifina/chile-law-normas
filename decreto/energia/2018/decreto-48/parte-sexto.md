@@ -1,0 +1,1 @@
+Sexto: El gasoducto contará también con un sistema de comunicaciones entre las unidades y la sala de controles mediante fibra óptica, utilizando el sistema de control tipo SCADA, permitiendo la operación del gasoducto.
