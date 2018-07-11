@@ -1,3 +1,0 @@
-1.- Desígnase a don Sebastián Claro Edwards, RUT N° 12.456.030-6, Vicepresidente del Consejo y del Banco Central de Chile, como Gobernador Suplente, en representación del Gobierno de Chile ante el Fondo Monetario Internacional, en reemplazo de don Enrique Ignacio Marshall Rivera.
-2.- Déjase sin efecto el decreto supremo de Hacienda N° 464, de 2014 , en la parte que designa a don Enrique Ignacio Marshall Rivera, como Gobernador Suplente, en representación del Gobierno de Chile, ante el Fondo Monetario Internacional.
-3.- Por razones impostergables de buen servicio, la persona que se designa deberá asumir sus funciones a contar de la fecha del presente decreto, sin esperar su totalidad tramitación.
