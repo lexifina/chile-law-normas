@@ -1,0 +1,3 @@
+Décimo primero: Las servidumbres se constituirán previa determinación del monto de la indemnización a pagar por todo perjuicio que se cause al dueño del inmueble indicado en el artículo 4 del presente decreto.
+La constitución de la servidumbre, su ejercicio y las indemnizaciones correspondientes, se determinarán por acuerdo de los interesados que conste en escritura pública, o por resolución judicial. Se podrá convenir o resolver que la indemnización se pague de una sola vez o en forma periódica.
+Para que la servidumbre sea oponible a terceros, se deberán inscribir en el registro de Hipotecas y Gravámenes del Conservador de Bienes Raíces correspondiente a la ubicación de los inmuebles respectivos.
