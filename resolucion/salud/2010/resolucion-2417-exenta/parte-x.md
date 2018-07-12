@@ -246,13 +246,11 @@ nocturnas, en días sábado,
 domingo y/o días festivos al personal
 de la Dirección de Servicio.
 d) DEROGADO.
-e) Visar los certificados de competencia
-laboral de las personas que postulan
-por primera vez al cargo de asistente
-de educación, con el fin de acreditar
-la idoneidad psicológica de conformidad
-a la ley 20.244/(art. 1º Nº3 letra
-c).
+e) Visar los certificados de idoneidad psicológica
+de las personas que postulan por primera vez al
+cargo de asistente de la educación, con el fin
+de acreditar esa idoneidad en conformidad al
+artículo 1 Nº 3 letra c) de la ley 20.244.
 f) Contratar reemplazos por periodos
 inferiores a 15 días, en la Dirección
 del Servicio como establecimiento, hasta
@@ -321,7 +319,7 @@ e) Emitir certificados de antigüedad,
 relación de servicios y otros
 atingentes al personal de la
 Dirección de Servicio.
-8º JEFA DEL DEPARTAMENTO DE FORMACIÓN Y CAPACITACIÓN
+8º Jefe (a) del Departamento de Formación y Capacitación
 a) En base a los procedimientos
 de selección vigentes, autorizar
 la asistencia y/o participación
