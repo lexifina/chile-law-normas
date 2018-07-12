@@ -1,0 +1,7 @@
+OTORGA A TRANSELEC S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA SUBESTACIÓN ELÉCTRICA DENOMINADA "NUEVA S/E SECCIONADORA QUILLAGUA 220 KV", EN LA COMUNA DE MARÍA ELENA, PROVINCIA DE TOCOPILLA, REGIÓN DE ANTOFAGASTA
+Núm. 49.- Santiago, 9 de marzo de 2018.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 3282/ACC 1865276/DOC 1652594, de fecha 22 de febrero de 2018; lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 3282/ACC 1865276/DOC 1652594, de fecha 22 de febrero de 2018; los cuales pasan a formar parte del presente acto administrativo; y de acuerdo a lo dispuesto en el artículo 41 de la Ley N° 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado,
+Decreto:
