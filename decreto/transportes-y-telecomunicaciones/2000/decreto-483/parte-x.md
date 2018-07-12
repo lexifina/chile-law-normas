@@ -28,8 +28,9 @@ Metropolitana.
 Planta Transmisora.
 - Dirección : Pasaje Las Rosas Nº 1662,
 Villarrica, IX Región.
-- Coordenadas Geográficas : 39°17'24" Latitud Sur;
-72°13'22" Longitud Oeste.
+- Coordenadas Geográficas : 39º18'03,7" Latitud Sur;
+72º13'51,1" Longitud Oeste.
+datum WGS 84
 4.- La publicación del presente decreto de modificación en el Diario Oficial, deberá efectuarse dentro del plazo de 30 días hábiles, contados desde la notificación del decreto a la concesionaria. La no publicación de éste dentro del plazo indicado, producirá la extinción de dicho acto administrativo por el solo ministerio de la ley sin necesidad de declaración alguna.
 5. El plazo para iniciar la construcción de las obras será de 30 días y para su término de 60 días. Asimismo, el plazo para iniciar el servicio será de 90 días.
 6. La concesionaria no podrá iniciar servicios sin que sus obras e instalaciones hayan sido previamente autorizadas por la Subsecretaría; para estos efectos deberá solicitar, por carta certificada, que se verifique que dichas obras e instalaciones se encuentren correctamente ejecutadas y que correspondan al proyecto aprobado.
