@@ -1,0 +1,3 @@
+Artículo 19 bis. La INFA será elaborada por el Servicio, por cuenta y costo de los titulares de los centros de cultivo, de conformidad con el artículo 122 bis de la Ley. Para tales efectos, el Servicio podrá encomendar esta labor, previa licitación, a personas naturales o jurídicas, inscritas en el registro a que se refiere el artículo 122 letra k) de la ley.
+El Servicio podrá solicitar al titular o a quien tenga un derecho inscrito en el registro de concesiones para operar el centro de cultivo, la información que sea necesaria para la elaboración de la INFA.
+El Servicio deberá remitir copia de las INFA que elabore a la Subsecretaría.
