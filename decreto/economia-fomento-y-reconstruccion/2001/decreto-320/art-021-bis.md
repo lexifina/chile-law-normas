@@ -1,1 +1,1 @@
-Artículo 21 bis. Sin perjuicio de lo señalado en los artículos anteriores, en ejercicio de la función fiscalizadora, el Servicio realizará las INFA de los centros de cultivo que determine anualmente, de acuerdo a las metodologías establecidas de conformidad con el artículo 16 del presente reglamento. En este caso, los titulares de dichos centros de cultivo estarán eximidos de presentar la INFA correspondiente a ese período.
+Artículo 21 bis. Derogado.
