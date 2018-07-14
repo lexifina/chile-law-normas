@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don Sebastián Eugenio Herrera Larraín, cédula nacional de identidad Nº 16.097.213-0, abogado, como Secretario Regional Ministerial de Energía de la Región Metropolitana de Santiago, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Santiago.
+2.- Don Sebastián Eugenio Herrera Larraín, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
