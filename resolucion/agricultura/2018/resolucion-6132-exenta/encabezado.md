@@ -1,0 +1,14 @@
+ACTUALIZA Y CONSOLIDA LAS MEDIDAS FITOSANITARIAS PARA EL CONTROL OBLIGATORIO DE LA PLAGA PSEUDOMONAS SYRINGAE PV. ACTINIDIAE (PSA), Y DEROGA RESOLUCIONES 2.151 Y 2.152, DE 2013, Y SUS MODIFICACIONES CORRESPONDIENTES
+Núm. 6.132 exenta.- Santiago, 4 de octubre de 2017.
+Vistos:
+Lo dispuesto en la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, de 1989; el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y las resoluciones del Servicio Agrícola y Ganadero Nº 3.080, de 2003, y sus modificaciones, y Nº 2.151 y 2.152, de 2013, y sus modificaciones y Nº 769, de 2016.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero es la autoridad oficial encargada de velar por el patrimonio fitosanitario del país y establecer las medidas fitosanitarias para la prevención de la dispersión de plagas cuarentenarias presentes en el territorio nacional.
+2. Que, la vigilancia fitosanitaria realizada desde el 2011 al 2016 ha permitido identificar la bacteria Pseudomonas syringae pv. actinidiae (Psa) y determinar su presencia en muestras provenientes de huertos ubicados en las regiones Valparaíso, Metropolitana, O'Higgins, Maule y Biobío.
+3. Que, derivado de su detección y después de su correspondiente evaluación de riesgo, en el año 2011 se declaró el control obligatorio de la plaga Pseudomonas syringae pv. actinidiae (Psa) en kiwi (Actinidia spp.), en todo el territorio nacional.
+4. Que, una de las principales vías de dispersión de la bacteria es el material vegetal infectado y se ha determinado que las medidas fitosanitarias más apropiadas para su control son aquellas relacionadas con la selección de plantas madres, el resguardo de las plantas terminadas en los viveros, de todas las especies y variedades del género Actinidia, las buenas prácticas en la disposición de los restos vegetales en los huertos positivos y el manejo de los artículos reglamentados que faciliten la dispersión de la bacteria, tanto en áreas bajo cuarentena como hacia áreas en peligro.
+5. Que, el polen de kiwi no es considerado como una de las principales vías de dispersión de la bacteria.
+6. Que, la fruta fresca de kiwi no se estima que sea una vía de diseminación de la plaga, pero que los bins de cosecha, al incluir restos vegetales, sí constituyen un posible medio de dispersión.
+7. Que, para propósitos de comprensión y facilitar el acceso a la información se ha considerado necesario actualizar y consolidar las normas vigentes de control oficial que establecen medidas para las áreas bajo cuarentena o reglamentadas y para las áreas en peligro.
+8. Que, debido a la amplia dispersión de la bacteria en las regiones del Maule y Biobío, considerando que más del 80% de la superficie plantada con kiwis se encuentra en área bajo cuarentena, en éstas regiones es fundamental la implementación de medidas de contención por sobre algunas medidas de prevención.
+Resuelvo:
