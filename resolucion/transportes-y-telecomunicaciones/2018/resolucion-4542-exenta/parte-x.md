@@ -1,0 +1,5 @@
+1.- Prohíbase, desde el 9 de julio de 2018 hasta el 9 de mayo de 2019, la circulación de todo tipo de vehículos motorizados en Ruta G-45 Camino Padre Hurtado, sector Cuesta Chada, entre Km 37.500 y Km 41.012, comuna de Paine.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con el proyecto "Mejoramiento Ruta G-45, Camino Padre Hurtado, Sector Cuesta Chada" y, aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia.
+2.- Dese estricto cumplimiento a todas las especificaciones establecidas en el Ord. SM/AGD/N° 5862, de 4 de julio de 2018, de esta Secretaría Regional Ministerial.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+4.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
