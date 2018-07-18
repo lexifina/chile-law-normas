@@ -1,6 +1,6 @@
 Artículo 21º bis B.- El cierre de una Planta Revisora procederá en caso de que se verifique alguno de los siguientes incumplimientos:
 a) Cuando no se cumpla con el plazo de puesta en marcha de los servicios, de acuerdo a lo previsto en las Bases de Licitación respectivas;
-b) Cuando se infrinja el régimen tarifario presentado en la Oferta Económica, de conformidad a la metodología de reajustabilidad establecida en las Bases de Licitación respectivas;
+b) Cuando se infrinjan las tarifas que resulten de la aplicación de los reajustes que se establecen en las Bases de Licitación respectivas;
 c) Cuando no se cumpla con la obligación de establecer un sistema de transferencia electrónica de datos previsto en las Bases de Licitación respectivas, en el plazo fijado en éstas, sin causa justificada, en cualquiera de las Plantas que formen parte de la concesión;
 d) Cuando en un año calendario, cualquiera de las Plantas que forman parte de la concesión haya totalizado más de quince días de suspensión;
 e) Cuando el concesionario desarrolle actividades incompatibles con el cumplimiento o ejecución del contrato, de conformidad a lo señalado en el presente decreto y en las Bases de Licitación respectivas.
