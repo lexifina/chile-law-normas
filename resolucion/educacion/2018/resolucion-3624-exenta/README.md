@@ -1,0 +1,6 @@
+# Resolución 3624 EXENTA de 2018, Ministerio de Educación: DELEGA EN EL SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN DE LA REGIÓN DEL MAULE, LA FACULTAD DE APROBAR BASES TÉCNICAS Y ADMINISTRATIVAS, EFECTUAR LA SELECCIÓN DE DOCENTES Y ALUMNOS, ADJUDICAR LA PASANTÍA Y SUSCRIBIR LOS CONVENIOS O CONTRATOS CELEBRADOS EN EL MARCO DE EJECUCIÓN DEL PROGRAMA DENOMINADO "TRANSFERENCIA PROGRAMA DE MEJORAMIENTO DE LA EDUCACIÓN REGIONAL EN EL ÁMBITO DEL INGLÉS", PROYECTO CÓDIGO BIP 30.477.484-0
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1120767&idVersion=2018-07-18>
+- Date: 2018-07-18 (LeyChile (BCN), versión «Única» vigente desde el 18 de julio de 2018 (2018-07-18); publicada en el Diario Oficial el 18 de julio de 2018, promulgada el 12 de julio de 2018)
+- Text layer: html
+- Units: 1
