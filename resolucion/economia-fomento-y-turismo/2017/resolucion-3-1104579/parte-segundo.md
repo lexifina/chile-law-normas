@@ -1,1 +1,0 @@
-Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- como miembro suplente representante en el aludido comité, a don Julio Salas Gutiérrez, cédula nacional de identidad Nº 8.536.442-1, conforme a lo dispuesto en el Nº 1 del artículo 4º del Reglamento de este órgano
