@@ -1,1 +1,0 @@
-Artículo primero: Desígnese en calidad de titular, a don Bernardo Elías Ramírez de Arellano Donoso, cédula nacional de identidad Nº 13.190.054-6, como representante de la Subsecretaría de Economía y Empresas de Menor Tamaño, en el Comité de Industrias Inteligentes, conforme a lo dispuesto en el Nº 1 del artículo 4º del Reglamento de este órgano.
