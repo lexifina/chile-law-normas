@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Reconocimiento Mutuo de Títulos Profesionales y Grados Académicos de Educación Superior Universitaria entre la República de Chile y el Reino de España, suscrito en Santiago, República de Chile, el 23 de junio de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
