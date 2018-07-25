@@ -1,0 +1,4 @@
+1.- Desígnase a don Omar Alfredo Farías Castillo, RUN: 16.874.756-K, Cientista Político, en el cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región de Antofagasta, grado 4° EUR, de la Planta de Directivos, con residencia en la ciudad de Antofagasta, a contar del 20 de marzo del año 2018.
+2.- Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3.- Asimismo, la persona antes señalada tendrá derecho a percibir la asignación establecida en el artículo 19° de la ley N° 19.185, de 1992.
+4.- El gasto que demande el presente nombramiento será con cargo a la asignación presupuestaria 21.01.001, Presupuesto de la Subsecretaría de Bienes Nacionales del Ministerio de Bienes Nacionales, para el año 2018.
