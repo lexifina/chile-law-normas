@@ -1,0 +1,1 @@
+Artículo tercero: Nómbrese, a contar del 3 de mayo de 2018, a doña Cecilia Alejandra Aranda Hernández, cédula nacional de 9.007.376-1, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, en reemplazo de don Juan Carlos Latorre Carmona, cédula nacional de identidad Nº 5.864.125-1.
