@@ -1,0 +1,1 @@
+Artículo segundo.- Los Tribunales Tributarios y Aduaneros en materia de viáticos se regirán por el decreto con fuerza de ley N° 262, de 1977, del Ministerio de Hacienda, que aprueba el reglamento de viáticos para el personal de la Administración Pública.
