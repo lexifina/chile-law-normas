@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El sistema de remuneraciones establecido en el artículo primero y el artículo segundo, entrarán en vigencia a contar del día 1° de enero del año siguiente al de la publicación del presente decreto con fuerza de ley en el Diario Oficial.
