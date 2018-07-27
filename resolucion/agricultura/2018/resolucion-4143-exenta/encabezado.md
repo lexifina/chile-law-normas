@@ -1,0 +1,11 @@
+ESTABLECE REQUISITOS FITOSANITARIOS DE IMPORTACIÓN PARA FRUTOS SECOS DE MANÍ (ARACHIS HYPOGEA) CON CÁSCARA PROCEDENTE DE TODO ORIGEN
+Núm. 4.143 exenta.- Santiago, 10 de julio de 2018.
+Vistos:
+Lo dispuesto en la ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley N° 3.557, de 1980, del Ministerio de Agricultura sobre Protección Agrícola; el decreto N° 510, de 2016, del Ministerio de Agricultura que habilita puertos para la importación de mercancías sujetas a revisión del Servicio Agrícola y Ganadero (SAG); la resolución N° 1.600, de 2008, de la Contraloría General de la República; las resoluciones Nos 3.080, de 2003; 3.815, de 2003; 133, de 2005; 3.589, de 2012, todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero, en adelante indistintamente el Servicio, es la autoridad nacional encargada de proteger el patrimonio fitosanitario del país.
+2. Que, el Servicio está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+3. Que, el Servicio Agrícola y Ganadero ha recibido solicitudes de usuarios interesados en importar al país frutos secos de maní (Arachis hipogea) con cáscara, el cual corresponde a una vaina de cubierta coriácea que contiene en su interior de 2 a 4 semillas comestibles, artículo que no tenía establecido a la fecha requisitos fitosanitarios para su importación desde todo origen.
+4. Que, de acuerdo a lo previsto en la resolución N° 3.815, de 2003, de este Servicio, se ha realizado el Análisis de Riesgo de Plagas para plagas cuarentenarias de frutos secos de maní con cáscara, procedentes de todo origen, lo que ha permitido establecer los requisitos fitosanitarios correspondientes respecto de plagas que podrían introducirse al territorio a través de este fruto seco.
+5. Que, establecidas las plagas posibles de ingreso por esta vía, se ha considerado que el tratamiento de fumigación establecido para Trogoderma granarium es el apropiado para mitigar la presencia de Corcyra cephalonica (Lep., Tortricidae), Caryedon serratus (Col., Bruchidae), Callosobruchus analis (Col., Bruchidae), Callosobruchus theobromae (Col., Bruchidae).
+Resuelvo:
