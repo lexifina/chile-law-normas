@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Los años de servicio efectivos que se considerarán para efectos del otorgamiento de la asignación de antigüedad establecida en el artículo 5° del presente decreto con fuerza de ley, se empezarán a computar a contar de la entrada en vigencia del sistema de remuneraciones establecido en el artículo primero.
