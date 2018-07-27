@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrese, a contar del 3 de mayo de 2018, a don Domingo Cruzat Amunátegui, cédula nacional de identidad 6.989.304-K, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, en reemplazo de don Christian Larraín Pizarro, cédula nacional de identidad Nº 7.015.275-4.
