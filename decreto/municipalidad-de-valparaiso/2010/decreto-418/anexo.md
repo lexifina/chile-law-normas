@@ -497,7 +497,7 @@ Para los efectos de lo dispuesto en el inciso 2° del artículo 2.3.1. de la Ord
 a) Todas las vías existentes superiores a 8 m de ancho e inferiores a 15 metros de ancho, con longitud mayor de 200 metros, insertas en la Zona de Conservación Histórica ZCHLF, a la categoría de Vía Local.
 b) Todas las actuales vías a través de las cuales circula movilización colectiva que accede a los diferentes cerros, a la categoría de Vías de Servicio, cualquiera sea su ancho y longitud.
 Art 13º.-
-Agréganse al cuadro del Art 27º las siguientes vías que tendrán el carácter de Vías Colector as:
+Agréganse al cuadro del Art 27º las siguientes vías que tendrán el carácter de Vías Colectoras:
 Art 14º.-
 Agréganse a la declaratoria de Conjuntos Planificados y Conjuntos ICH los identificados en el listado anexo de la presente Memoria Explicativa, graficados en el Plano PRV-02 y que cuentan con sus respectivas Fichas de Valoración e Intervención.
 Art 15º.-
@@ -509,7 +509,7 @@ Roles 2002-13 al 2002-19
 Rol 2002-37 y
 Rol 2012-8.
 ICH PLAYA ANCHA FASE 2
-LISTADO FICHAS INMUEBLES CONSERVACIÓN HISTÓRICA (ICH) ARMADA DE CHILE, UNIVERSIDAD CATÓLICA VALPARAÍSO Y SECTOR CARAMPANGU E
+LISTADO FICHAS INMUEBLES CONSERVACIÓN HISTÓRICA (ICH) ARMADA DE CHILE, UNIVERSIDAD CATÓLICA VALPARAÍSO Y S ECTOR CARAMPANGUE
 PLAN REGULADOR COMUNAL DE VALPARAÍSO
 ORDENANZA LOCAL REFUNDIDA
 INDICE GENERAL
@@ -631,8 +631,8 @@ El Asesor Urbanista de la I. Municipalidad de Valparaíso, de acuerdo a lo estip
 ARTICULO 5º. La inobservancia de las normas de la presente Ordenanza será sancionada de acuerdo con lo previsto en los Artículos 20 al 26 de la Ley General de Urbanismo y Construcciones, y demás normas legales y reglamentarias vigentes.
 CAPITULO II
 DESCRIPCIÓN DEL AREA URBANA DE LA COMUNA DE VALPARAÍSO
-ARTICULO 6º. Los límites urbanos de la Ciudad de Valparaíso y de la Localidad de Placilla se definen por las líneas poligonales señaladas en el Articulo 2º de la presente Ordenanza, cuyos puntos y tramos se describen a continuació n.
-b) Localidad de Placilla. (Límite de la Localidad de Placilla modificado por Seccional Placilla y Tranque la Luz, PRP-04), cuyos puntos y tramos se describen a continuació n:
+ARTICULO 6º. Los límites urbanos de la Ciudad de Valparaíso y de la Localidad de Placilla se definen por las líneas poligonales señaladas en el Articulo 2º de la presente Ordenanza, cuyos puntos y tramos se describ en a continuación.
+b) Localidad de Placilla. (Límite de la Localidad de Placilla modificado por Seccional Placilla y Tranque la Luz, PRP-04), cuyos puntos y tramos se describ en a continuación:
 a) LOS PUNTOS Y TRAMOS ENTRE EL 16 Y 23 DEL PRP-01 SE ELIMINARON AL AMPLIARSE EL LÍMITE URBANO EN SECTOR TRANQUE LA LUZ (PRP-04).
 CAPITULO III
 DEFINICIONES GENERALES.
@@ -784,7 +784,7 @@ Excepción:
 Mirador La Cruz: Las edificaciones que se construyan en la avenida Matta entre la Plaza La Conquista y el hito conformado por una cruz cristiana emplazada en el eje de avenida Matta, deberán inscribirse dentro de una rasante de 50º, trazada hacia ambos lados.
 A3). Respecto a los ascensores funiculares, que se consideran miradores en movimiento, se aplicará la rasante de 20° establecida en el inciso 1° a nivel de la estación superior y rasantes de 45° hacia los costados de la faja vía ocupada por el ascensor, medida desde el deslinde con el predio vecino.
 B.- Restricciones con Áreas V desde Paseos Miradores:
-Para resguardar las vistas desde los Paseos Miradores del Borde Acantilado y similares enumerados en la Memoria y graficados en el plano PRV-02 modificado, se definen Áreas V de alturas máximas las que también se grafican en el plano PRV- 02.
+Para resguardar las vistas desde los Paseos Miradores del Borde Acantilado y similares enumerados en la Memoria y graficados en el plano PRV-02 modificado, se definen Áreas V de alturas máximas las que también se g rafican en el plano PRV-02.
 C .-Protección de vistas desde espacios de uso público singulares:
 Areas de Restricciones: RV
 Las áreas de restricciones RV se encuentran afectas a las limitaciones de altura que se indican y se grafican para cada caso en el Plano PRV-02a. Se describen en el anexo de la Memoria Explicativa.
@@ -1995,8 +1995,8 @@ b) A Vía de Servicio todas las actuales vías de acceso de vehículos de transp
 ARTICULO 27º. La Red Vial Estructurante de Valparaíso está conformada por las vías indicadas en el cuadro del presente artículo, las que se encuentran identificadas gráficamente en el Plano PRV-01. Los anchos mínimos entre líneas de edificación serán los indicados en dicho cuadro y el distanciamiento desde la línea de edificación al eje de cada vía, no podrá ser inferior a la mitad del ancho señalado.
 Decláranse de utilidad pública los espacios destinados a las Ventanas Urbanas (plazas), de avenida Argentina y avenida Francia, Paseo Costanera y la vialidad interior, conformada por la prolongación de la calle Simón Bolívar hasta avenida Bicentenario, el Paseo Costanera y la avenida Bicentenario, graficados en el plano PSPB -01 y sus perfiles.
 Sólo para los efectos de determinar la escala de los equipamientos que enfrenten a las vías, y en conformidad a lo dispuesto por el Art. 2.1.36. de la OGU y C. se considerará que ellas tienen la categoría de vía troncal.
-CUADRO DE VIALIDAD ESTRUCTURANTE.
-a) Ciudad de Va lparaíso.
+CUADRO DE VIALIDAD ESTR UCTURANTE.
+a) Ciudad de Valparaíso.
 Sector Portales: - El ensanche de la vía 113, calle Numancia se ejecutará hacia su costado Sur Poniente.
 - En la vía 67, avenida Los Placeres, costado Nor-Oriente, se permitirá volados de 2 m como máximo.
 Nudo vehicular A: Cruce a desnivel en intersección de avenida España con calle Pellé. Este cruce se diseñará conforme a proyecto de ingeniería que sea aprobado en principio por la Dirección de Obras Municipales y en definitiva por los servicios competentes.
