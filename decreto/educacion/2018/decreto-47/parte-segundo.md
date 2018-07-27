@@ -1,0 +1,3 @@
+Artículo segundo.- Al proceso de postulación año 2024 le serán aplicables los plazos siguientes:
+a) Las universidades del Estado enviarán a la Subsecretaría de Educación, a través de la División de Educación Superior, copia de la resolución que contenga la nómina de todos los postulantes que cumplen con los requisitos legales para acceder a la bonificación adicional, señalada en el inciso segundo del artículo 8 del presente reglamento, a más tardar, el 10 de marzo de 2025, y
+b) La Subsecretaría de Educación dictará, a través de la División de Educación Superior, la resolución que establecerá la distribución de cupos señalada en el inciso primero del artículo 9 del presente reglamento, a más tardar, el 17 de abril de 2025.
