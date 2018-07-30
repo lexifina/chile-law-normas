@@ -1327,14 +1327,14 @@ U. y C. U. y C.
 Adosamientos O. Gral de O. Gral de
 U. y C. U. y C.
 1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
-2. ELIMINADO.
-Zona E "Equipa miento Educacional"
-Esta zona está constituida por los sitios numerados del I. al VIII. en el l istado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
+2. ELIMINAD O.
+Zona E "Equipamiento Educacional"
+Esta zona está constituida por los sitios numerados del I. a l VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
 EQUIPAMIENTO DE EDUCACIÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1 Equipamiento:
-Nota: Se permitirán todas aquellas actividades complementarias al destino educacion al.
+ANota: Se permitirán todas aquellas actividades complementarias al destino edu cacional.
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos.
 CONDICIONES DE EDIFICACIÓN
@@ -1543,7 +1543,7 @@ vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
 a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
-En el área denominada "La Dehesa Antigua", cuyo s límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
 CONDICIONES DE EDIFICACIÓN
 a.1.2) Subzona J2 de Densificación
 En el área destinada a Densificación signada como "J2", cuyos límites se grafican en el plano MPRC-LB-24, se podrá:
@@ -1619,13 +1619,13 @@ Sistema de agrupamiento Aislada
 Altura máxima 10.50 mts (2 pisos)
 Densidad bruta máxima 19 h/h
 Rasante y distanciamiento O. Gral de U. y C.
-Adosamientos No
-Zo na L "Circunvalación Vial"
+Adosami entos No
+Zona L "Circunvalación Vial"
 CONDICIONES DE USO DE SUELO
 a.) Usos permitidos y restringidos
 a.1) Residencial
 a.2) Equipamiento:
-El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y activida des, según los tramos que a continuación se indican:
+El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
 i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
 .
 ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
@@ -1640,16 +1640,16 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivis ión, loteo o división afecta de un d eterminado predio.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la su bdivisión, loteo o división afecta d e un determinado predio.
 .
 CONDICIONES DE EDIFICACIÓN
 .
 Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
-a.) Usos Permitidos
+a.) Usos Permiti dos
 a.1) Residencial
-CONDICION ES DE SUBDIVISIÓN
+CON DICIONES DE SUBDIVISIÓN
 .
 CONDICIONES DE EDIFICACIÓN
 .
@@ -1657,7 +1657,7 @@ b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíbe el uso de suelo equipamiento.
 Zona LL "Equipamiento de Culto"
 Esta zona está constituida por los sitios numerados del 1 al 6 en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-20.
-EQUIPAMIENTO DE C ULTO
+EQUIPAMIENT O DE CULTO
 .
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
@@ -1665,10 +1665,10 @@ a.1 Equipamiento:
 TIPO EQUIPAMIENTO
 Culto-Cultura Templos, santuarios, sinagogas, mezquitas, Museos,
 Bibliotecas
-Nota: Se permitirán todas aquellas actividades complementarias al destino culto-cultura.
+ANota: Se permitirán todas aquellas actividades complementarias al destino culto-cultura.
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos.
-CONDICIONES DE EDIFIC ACIÓN
+CONDICIONES DE EDIFICACIÓN
 .
 ZONA M "AVDA. LA DEHESA"
 CONDICIONES DE USO DE SUELO
