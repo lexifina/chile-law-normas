@@ -10,7 +10,7 @@ CAPÍTULO IV: Zonificación y Normas Específicas
 1.- Ordenamiento Territorial y su Sectorización
 2.- Condiciones para Áreas de Restricción
 3.- Condiciones de Edificación por Áreas
-4.- USOS DEL SUELO PERMITIDOS POR ZONAS
+4.- USOS DE SUELO POR ZONAS Y SUBZONAS
 CAPÍTULO V: Vialidad
 CAPÍTULO VI: PUBLICIDAD
 1.- DE LA PUBLICIDAD EN ESPACIO PÚBLICO
