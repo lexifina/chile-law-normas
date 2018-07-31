@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Philip Morris Comercializadora Ltda., para la comercialización en el país de los productos de tabaco de la marca Marlboro en la variante Touch Clear Caps, en el formato señalado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
