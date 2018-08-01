@@ -1,0 +1,2 @@
+1°. Nómbrase, a don Felipe Riesco Eyzaguirre, cédula de identidad Nº 15.382.722-2, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, Grado C EUS, con residencia en la ciudad de Santiago, a contar del día 19 de junio de 2018.
+2°. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
