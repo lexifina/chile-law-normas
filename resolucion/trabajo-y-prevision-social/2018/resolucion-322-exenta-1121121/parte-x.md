@@ -1,0 +1,5 @@
+1. Incorpórese dentro de los datos de individualización del empeñante en el Sistema de Operaciones de Crédito Prendario (OCP), la mención a una cuenta bancaria de éste, debiendo contener esta individualización: el tipo de cuenta, número de cuenta, Banco de la cuenta y número de cédula de identidad del empeñante;
+2. Incorpórese dentro de los datos de individualización del empeñante en la póliza de empeño, la mención a una cuenta bancaria de éste, debiendo contener esta individualización: el tipo de cuenta, número de cuenta, Banco de la cuenta y número de cédula de identidad del empeñante;
+3. Téngase presente que en aquellas pólizas que aún no cuenten con un campo impreso respecto a datos del resuelvo N° 2 de esta resolución, estos deben ser incorporados en el campo de "observaciones" de estas pólizas;
+4. Contrólese el cumplimiento de esta resolución por parte del Departamento de Crédito de DICREP;
+5. Publíquese en el Diario Oficial, conforme a lo dispuesto en la letra a) del artículo 48 de la ley 19.880;
