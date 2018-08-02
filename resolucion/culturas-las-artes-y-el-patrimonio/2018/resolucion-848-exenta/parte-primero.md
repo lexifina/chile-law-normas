@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación, como integrante del Consejo Nacional del Libro y la Lectura, de don Roberto Leonardo Rivera Vicencio, RUN 6.198.891-2, por la Sociedad de Escritores de Chile, en tanto asociación de carácter nacional más representativa de los escritores nacionales, de conformidad a lo dispuesto en el artículo 5º de la ley Nº 19.227.
