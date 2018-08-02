@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 2 de mayo de 2018, a don André Sougarret Larroquette, cédula nacional de identidad Nº 9.617.644-9, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, quien, por razones impostergables de buen servicio, asumirá sus funciones en dicha fecha, sin esperar la total tramitación del presente decreto.
