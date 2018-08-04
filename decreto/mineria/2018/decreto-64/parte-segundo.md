@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del 25 de mayo de 2018, de entre los directores de la Corporación Nacional del Cobre de Chile, en calidad de Presidente del Directorio de la misma, al señor Juan Maximiliano Benavides Feliú, cédula nacional de identidad número 5.633.221-9.
