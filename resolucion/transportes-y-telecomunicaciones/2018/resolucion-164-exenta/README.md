@@ -1,0 +1,6 @@
+# Resolución 164 EXENTA de 2018, Ministerio de Transportes y Telecomunicaciones: PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN VÍAS Y TRAMOS QUE INDICA, DE LA COMUNA DE COPIAPÓ
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1121462&idVersion=2018-08-06>
+- Date: 2018-08-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de agosto de 2018 (2018-08-06); publicada en el Diario Oficial el 6 de agosto de 2018, promulgada el 4 de julio de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
