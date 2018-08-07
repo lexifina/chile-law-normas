@@ -1,0 +1,1 @@
+Encomiéndese a: Carlos Patricio Lagos Kaechele, RUN Nº 8.888.345-4, quien se desempeña como Profesional grado 9° de la Escala Única de Remuneraciones de la planta de Profesionales en el Servicio de Tesorerías, para ejercer funciones directivas de Tesorero/a Provincial a contar del 3 de julio de 2018 y hasta el 31 de diciembre de 2018.
