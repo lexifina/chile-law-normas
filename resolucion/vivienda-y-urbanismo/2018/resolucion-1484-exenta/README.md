@@ -1,6 +1,6 @@
 # Resolución 1484 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN LA LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1116105&idVersion=2018-06-30>
-- Date: 2018-06-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de junio de 2018 (2018-06-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1116105&idVersion=2018-08-07>
+- Date: 2018-08-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de agosto de 2018 (2018-08-07))
 - Text layer: html
 - Units: full text (no article headings found)
