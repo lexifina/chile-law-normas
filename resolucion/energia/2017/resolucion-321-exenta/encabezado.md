@@ -2,7 +2,7 @@ FIJA NORMAS PARA EL PROCEDIMIENTO DE CAMBIO DE EMPRESAS DISTRIBUIDORAS DE GAS, A
 Núm. 321 exenta.- Santiago, 23 de junio de 2017.
 Vistos:
 a) Lo dispuesto en el artículo 9º letra h) del D.L. Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente, "la Comisión", modificado por la Ley Nº 20.402, que crea el Ministerio de Energía;
-b) Lo dispuesto en el D.F.L. Nº 323, de 1931 , Ley de Servicios de Gas, del Ministerio del Interior y sus modificaciones, en adelante e indistintamente "la Ley";
+b) Lo dispuesto en el D.F.L. Nº 323, de 1931, Ley de Servicios de Gas, del Ministerio del Interior y sus modificaciones, en adelante e indistintamente "la Ley";
 c) Lo dispuesto en la ley Nº 20.999, de 2017, que modifica la Ley de Servicios de Gas y otras disposiciones legales que indica, en adelante "Ley Nº 20.999", publicada en el Diario Oficial con fecha 9 de febrero de 2017, y
 d) Lo señalado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
 Considerando:
