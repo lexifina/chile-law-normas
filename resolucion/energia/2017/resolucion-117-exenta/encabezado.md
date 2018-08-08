@@ -2,7 +2,7 @@ ESTABLECE NORMAS PARA LA DETERMINACIÓN DE LA TASA DE COSTO ANUAL DE CAPITAL, Y 
 Núm. 117 exenta.- Santiago, 15 de marzo de 2017.
 Vistos:
 a) Lo dispuesto en el artículo 9° letra h) del DL N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente, "la Comisión" o "CNE", modificado por ley N° 20.402 que crea el Ministerio de Energía;
-b) Lo señalado en el DFL N° 323, de 1931, Ley de Servicios de Gas, del Ministerio del Interior y sus modificaciones, en adelante e indistintamente "Ley de Servicios de Gas" o la "ley", especialmente, en el nuevo artículo 32 ;
+b) Lo señalado en el DFL N° 323, de 1931, Ley de Servicios de Gas, del Ministerio del Interior y sus modificaciones, en adelante e indistintamente "Ley de Servicios de Gas" o la "ley", especialmente, en el nuevo artículo 32;
 Lo dispuesto en la ley N° 20.999, de 2017, que modifica la Ley de Servicios de Gas y otras disposiciones legales que indica, en adelante "ley N° 20.999", publicada en el Diario Oficial con fecha 9 de febrero de 2017; y
 c) Lo señalado en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
 Considerando:
