@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 12 de marzo de 2018, la renuncia voluntaria presentada por don Ricardo Alejandro Solari Saavedra, RUN Nº 7.104.027-5, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso.
