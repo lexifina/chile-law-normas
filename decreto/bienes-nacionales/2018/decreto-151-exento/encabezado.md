@@ -1,0 +1,8 @@
+MODIFICA DECRETO N° 416 EXENTO, DE 2014, QUE ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES REGIÓN DE AYSÉN
+Núm. 151 exento.- Santiago, 19 de junio de 2018.
+Vistos:
+Las necesidades del Servicio; lo establecido en el artículo 24 de la Constitución Política de la República de Chile; el artículo 3° de la ley N° 18.575 de Bases Generales de la Administración del Estado; la ley N° 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en los artículos 79 y 81 letra a) del DFL 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, Estatuto Administrativo; el artículo 1°, N° 22 del DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución N° 1.600, de 2008, de la Contraloría General de la República; el decreto exento N° 416, de fecha 26 de mayo de 2014.
+Considerando:
+Que según lo solicitado en Ord. N° SE11-940, de fecha 8 de mayo de 2018, del Secretario Regional Ministerial de Bienes Nacionales de la Región de Aysén, el conocimiento y aprobación de la Sra. Subsecretaria de Bienes Nacionales, para establecer la subrogancia del cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región de Aysén, en caso de ausencia o impedimento de éste en el desarrollo de sus funciones.
+Que es imprescindible establecer normas para la subrogación del cargo, respecto del Secretario Regional Ministerial de Bienes Nacionales de la Región de Aysén, atendida la naturaleza de la función ejercida por esta autoridad,
+Decreto:
