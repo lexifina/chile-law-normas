@@ -1,0 +1,2 @@
+Nómbrase, a contar del 23 de abril de 2018, a doña Lil Andrea Garcés Eyraud, RUT N° 13.550.307-K, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la Región de Magallanes y Antártica Chilena.
+Doña Lil Garcés Eyraud, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
