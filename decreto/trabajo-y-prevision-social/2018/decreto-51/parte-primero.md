@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a doña Victoria Margarita Cortés Shiattino, abogada, RUT Nº 15.310.086-1, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de Magallanes y de la Antártica Chilena, grado 5º EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Punta Arenas.
