@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018 a don Patricio Hardy Sáenz Cofré, contador auditor, RUT N° 9.442.921-8, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de la Araucanía, grado 5° EUS, planta del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de Temuco.
