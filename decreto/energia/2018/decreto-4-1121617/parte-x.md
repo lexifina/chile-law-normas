@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don Cristián Eduardo Fuentes Tirapegui, cédula nacional de identidad N° 11.963.582-9, ingeniero civil químico, como Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Arica.
+2.- Don Cristián Eduardo Fuentes Tirapegui, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
