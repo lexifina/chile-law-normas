@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a doña Anita Claudia Prizant Serón, cédula nacional de identidad N° 7.049.459-4, ingeniera agrónoma, como Secretaria Regional Ministerial de Energía de la Región del Maule, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Talca.
+2.- Doña Anita Claudia Prizant Serón, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
