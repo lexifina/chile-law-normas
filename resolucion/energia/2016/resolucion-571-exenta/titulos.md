@@ -1,3 +1,0 @@
-Artículo primero: Apruébanse las siguientes normas sobre funcionamiento del Comité Especial de Nominaciones y el procedimiento para la primera elección de los miembros del Consejo Directivo del Coordinador Independiente del Sistema Eléctrico Nacional y de su Presidente. "DEL COMITÉ ESPECIAL DE NOMINACIONES Y DEL PROCEDIMIENTO PARA LA PRIMERA ELECCIÓN DE LOS MIEMBROS DEL CONSEJO DIRECTIVO DEL COORDINADOR INDEPENDIENTE DEL SISTEMA ELÉCTRICO NACIONAL Y DE SU PRESIDENTE"
-I. Del Comité Especial de Nominaciones
-II. Del procedimiento para la primera elección de los miembros del Consejo Directivo del Coordinador Independiente del Sistema Eléctrico Nacional y de su Presidente
