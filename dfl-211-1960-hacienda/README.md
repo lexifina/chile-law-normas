@@ -1,6 +1,6 @@
 # DFL 211: FIJA NORMAS POR QUE SE REGIRA LA CORPORACION DE FOMENTO DE LA PRODUCCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5060&idVersion=1999-05-28>
-- Date: 1999-05-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de mayo de 1999 (1999-05-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5060&idVersion=2018-08-13>
+- Date: 2018-08-13 (LeyChile (BCN), versión «Última Versión» vigente desde el 13 de agosto de 2018 (2018-08-13))
 - Text layer: html
 - Units: 31
