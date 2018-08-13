@@ -1,0 +1,1 @@
+Artículo 20 bis.- La asistencia financiera que otorgue la Corporación de Fomento de la Producción a los adquirentes de naves o artefactos navales que se construyan en astilleros nacionales, se entenderá que cumple con las finalidades propias de esa institución.
