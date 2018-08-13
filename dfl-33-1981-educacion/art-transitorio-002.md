@@ -1,1 +1,1 @@
-Artículo 2°.- Para constituir el Consejo Superior de Desarrollo Tecnológico el Presidente de la República designará, por una vez, directamente a los tres miembros correspondientes que indica el artículo 7°.
+Artículo 2°.- Derogado.
