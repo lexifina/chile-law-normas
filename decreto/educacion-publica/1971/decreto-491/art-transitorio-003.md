@@ -1,2 +1,0 @@
-Art. 3º.- El Presidente, el Secretario Ejecutivo y el Prosecretario Ejecutivo de la Comisión, en actual ejercicio, seguirán desempeñándose como tales en la calidad y condiciones que establece el presente decreto.
-El actual Director de Asuntos Internacionales, cargo previsto en el artículo 28º del decreto de Educación Nº 3.119, de 1970, pasará a desempeñarse como Director de Operaciones y Desarrollo de Programas, empleo contemplado en el artículo 27º precedente, por el sólo ministerio del presente Estatuto.
