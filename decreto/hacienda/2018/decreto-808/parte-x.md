@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 1 de julio de 2018, la renuncia presentada por don Hernán Andrés Frigolett Córdova, RUT N° 6.367.513-K, en el cargo de Tesorero General de la Planta de Directivos del Servicio de Tesorerías, grado 1°B de la Escala Única de Sueldos.
+2.- Déjase establecido que el Sr. Frigolett Córdova no se encuentra sujeto a sumario administrativo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del citado DFL N° 29, de 2004, del Ministerio de Hacienda.
+Los gastos que demande lo señalado precedentemente, se cargarán al Presupuesto del Servicio de Tesorerías.
