@@ -338,7 +338,7 @@ máxima de L = 1.000 metros por postulación.
 El puntaje por magnitud o importancia urbana del proyecto será entonces el resultado de PA + PL.
 c) Antigüedad del conjunto habitacional: corresponderá 0,5 punto por cada año completo y fracción superior a nueve meses, con los límites que señala la letra c) del número 8º de la presente resolución.
 d) Grado de cobertura o eficacia del proyecto: En el caso de postulaciones de calzadas exclusivamente o, bien, de calzadas en conjunto con sus respectivas aceras, este factor corresponderá al puntaje que resulte de dividir la cantidad de viviendas beneficiadas por los metros cuadrados de calzada a construir, multiplicado por quinientos.
-En el caso de postulaciones de aceras exclusivamente, este factor corresponderá al puntaje que resulte de dividir la cantidad de viviendas beneficiadas por los metros cuadrados de acera a construir, multiplicado por ciento setenta.
+En el caso de postulaciones de aceras exclusivamente, este factor corresponderá al puntaje que resulte de dividir la cantidad de viviendas beneficiadas por los metros cuadrados de aceras a construir, multiplicado por ochocientos.
 Si la postulación exclusiva de aceras considera sólo un costado de la vía, la cantidad de viviendas a contabilizar corresponderá sólo al costado intervenido.
 En caso de postulaciones que provengan de programas financiados o construidos por el Estado o por instituciones de ayuda social sin fines de lucro, el puntaje correspondiente al grado de cobertura será incrementado según la categoría en que se clasifica el proyecto, de la siguiente forma:
 Categoría 1: Se multiplica el puntaje por el factor
@@ -370,7 +370,7 @@ La calzada que postule a repavimentación deberá cumplir las siguientes condici
 - Porcentaje de superficie, respecto de la superficie total evaluada, que requiera repavimentación mayor o igual a 60%.
 - Las dos condiciones anteriores deberán cumplirse para tramos de calzada de longitud máxima 100 metros o entre cruces de vías, cuando sea superior a 100 metros, independiente de la longitud total que se evalúe en el contexto del proyecto.
 Si la postulación a repavimentación es de aceras exclusivamente, deberá cumplir la siguiente condición técnica que dé cuenta de su alto nivel de deterioro:
-- al menos un 60% de la superficie de aceras presenta un alto nivel de deterioro, respaldado por una monografía.
+- Al menos un 40% de la superficie de aceras presenta un alto nivel de deterioro, respaldado por una monografía.
 De acuerdo a lo anterior, podrán postular a repavimentación calzadas o aceras continuas, en donde se cumplan las condiciones señaladas en tramos independientes de 100 metros de largo o entre cruces de vías.
 h) Vulnerabilidad del Comité: Obtendrá 30 puntos el "Comité de Pavimentación muy Vulnerable", según lo dispuesto en el inciso tercero de la letra d) del número 3º de la presente Resolución. Los restantes Comités que no cumplan con esta condición tendrán cero puntos por este factor.
 i) Ingreso de Postulación o Repostulación: Se obtendrá 2 puntos por cada mes de anticipo del ingreso de la postulación a la Seremi por parte del Municipio, con respecto a la fecha de cierre de postulaciones en la Seremi. El período de anticipo debe corresponder al año correspondiente al Proceso.
