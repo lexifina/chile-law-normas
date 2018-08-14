@@ -1,0 +1,2 @@
+1°.- Desígnase, a contar de esta fecha, a don Francisco Orrego Bauzá, RUT: 7.472.934-7 como Presidente del Directorio de la Empresa Nacional de Televisión, de acuerdo a lo establecido en la letra a) del artículo 4° de la ley N° 19.132 .
+2°.- Por razones impostergables de buen servicio, la persona designada asumirá sus funciones el día 11 de abril del presente año, sin esperar la total tramitación del presente decreto.
