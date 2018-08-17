@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Felipe Ward Edwards, Ministro de Bienes Nacionales.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- Susana Jiménez Schuster, Ministra de Energía.- Marcela Cubillos Sigall, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Ud. Alejandra Bravo Hidalgo, Subsecretaria de Bienes Nacionales.
