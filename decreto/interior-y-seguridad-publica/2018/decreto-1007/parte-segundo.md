@@ -1,0 +1,1 @@
+Artículo segundo. La obligación de cumplir con el requisito de contar con el informe sanitario en conformidad a los artículos 55 y 60 del presente reglamento, comenzará a regir en el plazo de un año desde la publicación en el Diario Oficial del presente reglamento.
