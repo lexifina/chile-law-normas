@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA SECRETARIO(A) REGIONAL MINISTERIAL DE EDUCACIÓN EN LAS REGIONES QUE SE INDICAN
+Núm. 143.- Santiago, 13 de abril de 2018.
+Vistos:
+Lo dispuesto en el artículo 32°, N° 10, de la Constitución Política de la República de Chile; el DFL N°29, promulgado en 2004 y publicado en el Diario Oficial en 2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley N°18.834; el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 2, de 2016, de Educación, que fija la planta del Ministerio de Educación; la Ley de Presupuesto del Sector Público vigente; el artículo 61° de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 1° del DL N° 786, de 1974; la resolución N° 1.600 de 2008 y N° 10, de 2017, ambas de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón de las materias de personal que se indican; y demás normativa aplicable y antecedentes adjuntos,
+Decreto:
