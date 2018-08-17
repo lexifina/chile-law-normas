@@ -1,0 +1,1 @@
+Artículo primero. La obligación de inscribirse en los registros señalados en los párrafos Nºs. 2, 3, 5, 6 y 7 del Título VII, será exigible a contar de los ciento ochenta días corridos contados desde la publicación en el Diario Oficial del presente reglamento.
