@@ -1,0 +1,1 @@
+Artículo segundo: Las personas que ejerzan los cargos antes mencionados en calidad de subrogantes o suplentes, serán considerados sujetos pasivos en aquellos períodos en que desempeñen el cargo respectivo.
