@@ -1,0 +1,1 @@
+Por resolución exenta Nº 303, de 13 de julio de 2018, el Director Nacional del Instituto de Previsión Social, que dispone "Trigésima Sexta Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio del artículo 1º ley Nº 20.874 ", por el monto único y total que en dicha nómina se consigna.
