@@ -1,0 +1,4 @@
+I. Nómbrase a don Sebastián Izquierdo Ramírez, RUT N° 15.638.989-7, de profesión Ingeniero Comercial, mención en Economía, en el cargo de Superintendente de Educación, Directivo Grado 1 de la Escala Fiscalizadora de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago, de conformidad a lo dispuesto en el artículo trigésimo sexto bis de la ley N° 19.882, a contar del 1 de abril de 2018.
+II. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+III. Tendrá derecho a percibir un 1% de asignación de Alta Dirección Pública, de conformidad al decreto N° 1.486, de 2012, del Ministerio de Hacienda.
+IV. Páguense las remuneraciones correspondientes con cargo a los fondos de la Superintendencia de Educación, contemplados en la ley de presupuestos del sector público vigente.
