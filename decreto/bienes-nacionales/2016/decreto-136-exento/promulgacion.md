@@ -1,2 +1,0 @@
-Anótese, regístrese, comuníquese y publíquese.- Por orden de la Presidenta de la República.- Jorge Maldonado Contreras, Ministro de Bienes Nacionales (S).- Ximena Rincón González, Ministra del Trabajo y Previsión Social.- Carlos Furche Guajardo, Ministro de Agricultura.- Jimena Jara Quilodrán, Ministra de Energía (S).
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Óscar Manquilef Parra, Subsecretario de Bienes Nacionales Subrogante.
