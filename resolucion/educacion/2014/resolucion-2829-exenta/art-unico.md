@@ -1,1 +1,0 @@
-Artículo único: Desígnase como representante de la Subsecretaria de Educación ante el Consejo Nacional de la Corporación Nacional de Desarrollo a doña Alejandra Carimán Davis, Coordinadora Nacional de Programa Intercultural Bilingüe (PEIB).
