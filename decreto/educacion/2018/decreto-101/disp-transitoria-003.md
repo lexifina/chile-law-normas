@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Mientras no existan gobernadores regionales en ejercicio, las funciones que les otorga este reglamento serán ejercidas por el intendente respectivo. Asimismo, las incompatibilidades establecidas respecto del delegado presidencial regional y del delegado presidencial provincial entiéndase hechas al intendente y al gobernador, respectivamente.
