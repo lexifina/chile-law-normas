@@ -1,0 +1,4 @@
+Párrafo 3°: Requisitos de postulación
+1. Los postulantes deberán dar cumplimiento a los requisitos establecidos en el DS N° 1 (V. y U.), de 2011, para el Título I, Tramo 1 y Título I, Tramo 2.
+2. Las familias interesadas en postular al presente llamado, deberán acreditar un ahorro mínimo de 30 Unidades de Fomento, según lo indicado en el artículo 10° del DS N° 1 (V. y U.), de 2011, debiendo estar depositado como saldo disponible al último día hábil del mes de agosto.
+3. La nómina de familias seleccionadas se aprobará mediante resolución de esta Seremi de Vivienda y Urbanismo, y será publicada en el Diario Oficial e informada a la División Política Habitacional del Minvu. La difusión de la nómina podrá ser realizada por Serviu Región de Los Lagos en un periódico de circulación regional o nacional u otro medio de comunicación pública.
