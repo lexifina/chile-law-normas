@@ -1,0 +1,1 @@
+Artículo 1° transitorio. El Reglamento Especial de Calificaciones del personal de la Agencia de Calidad de la Educación, que se aprueba por el presente decreto, entrará en vigencia para el periodo calificatorio que se inicia con posterioridad a su publicación en el Diario Oficial.
