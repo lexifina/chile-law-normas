@@ -1,0 +1,1 @@
+Artículo 2° transitorio. La primera aplicación del presente Reglamento será excepcionalmente desde el 1 de septiembre del año que entra en vigencia al 30 de septiembre del año siguiente debiendo emitirse por única vez una calificación que contemple 13 meses de duración.
