@@ -1,0 +1,1 @@
+Artículo 12 bis: Las universidades en coordinación con el CPEIP, deberán llevar a cabo los procesos de difusión, postulación, inscripción y selección de las y los profesores participantes, e informarles sobre su aceptación o rechazo en el programa de postítulo. Todo lo anterior, sin perjuicio de la difusión de carácter general que podrá realizar el Ministerio de Educación.
