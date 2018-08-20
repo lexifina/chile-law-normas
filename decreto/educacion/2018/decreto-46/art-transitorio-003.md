@@ -1,0 +1,1 @@
+Artículo 3° transitorio. El Informe de Desempeño, mencionado en el artículo 12 de este Reglamento, respecto del primer periodo calificatorio que se evalúe de acuerdo al mismo abarcará, por única vez, un periodo de 7 meses, comprendido entre el 1 de septiembre del año en que entra en vigencia al 31 de marzo del año siguiente.
