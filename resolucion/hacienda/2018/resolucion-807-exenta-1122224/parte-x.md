@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Metropolitano Santiago Sur, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación Nº 1, Antonio Blas Tapia Pinto, RUN Nº 10.275.719-K, a contar del 25 de julio de 2018, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Metropolitano Santiago Sur, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación Nº 2, Ruth María Yáñez González, RUN Nº 11.519.310-4, a contar del 25 de julio de 2018, quien se desempeña como Profesional grado 13º de la planta de Profesionales en Servicio de Tesorerías.
