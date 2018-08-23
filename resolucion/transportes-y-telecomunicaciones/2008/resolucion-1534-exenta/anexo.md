@@ -426,3 +426,18 @@ de Padre Hurtado,
 respecto de situaciones
 de emergencia que ocurran
 en dicha comuna.
+1450 Fono Emergencia La recepción de llamadas
+Pichilemu atendidas por personal
+del Departamento de Seguridad
+Ciudadana de la Municipalidad
+de Pichilemu, respecto de
+situaciones de emergencia que
+ocurran en dicha comuna.
+1451 Fono Emergencia Valdivia La recepción de llamadas
+atendidas por personal
+del Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Valdivia,
+respecto de situaciones
+de emergencia que ocurran
+en dicha comuna.
