@@ -1,0 +1,1 @@
+Primero: Nómbrase, a contar del 20 de marzo de 2018, a don Mauro Daniel González Villarroel, abogado, RUT N° 16.136.292-1, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Los Lagos, en 5° EUS, planta del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de Puerto Montt.
