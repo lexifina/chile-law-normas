@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 21 de marzo de 2018, a don Álvaro Mauricio Le Blanc Tapia, abogado, RUT N° 13.413.614-6, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Antofagasta, grado 4° EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Antofagasta.
