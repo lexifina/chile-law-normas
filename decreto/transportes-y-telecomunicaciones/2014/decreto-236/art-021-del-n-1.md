@@ -1,1 +1,1 @@
-Artículo 21.- Pantalla. Las pantallas podrán ser o no iluminadas. Si los caracteres en la pantalla no están iluminados, ésta deberá disponer de un dispositivo de iluminación para facilitar su visualización.
+Artículo 21.- Pantalla. Las pantallas podrán ser o no iluminadas. Si los caracteres en la pantalla no están iluminados, esta deberá tener un dispositivo de iluminación para facilitar su visualización.
