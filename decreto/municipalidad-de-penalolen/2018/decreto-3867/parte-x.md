@@ -1,0 +1,2 @@
+1.- Déjese sin efecto el decreto alcaldicio N° 1200/3.326, de fecha 20 de julio de 2016 , que aprobó el texto de la Modificación Parcial al Plan Regulador Comunal de Peñalolén, denominado sectores Antupirén, Las Perdices, Oriental, Cancha Tres, El Sauzal.
+2.- Publíquese el presente decreto alcaldicio en el Diario Oficial y en la página web institucional una vez totalmente tramitada, de conformidad a lo dispuesto en la ley N° 20.285, Artículo 7°.
