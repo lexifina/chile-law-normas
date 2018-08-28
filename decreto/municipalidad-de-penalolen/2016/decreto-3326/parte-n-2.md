@@ -1,1 +1,0 @@
-2.- La documentación del expediente que conforma la presente "Modificación Parcial al Plan Regulador Comunal de Peñalolén, Sectores Antupirén, Las Perdices, Oriental, Cancha Tres, El Sauzal", estará a disposición de la comunidad en dependencias de Asesoría Urbana de este municipio y en la página web www.penalolen.cl.
