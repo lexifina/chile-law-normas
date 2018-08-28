@@ -1,0 +1,1 @@
+Autorízase la Postergación Selectiva de Permisos de Edificación para Proyectos y Anteproyectos que se presenten en la Dirección de Obras Municipales, correspondiente a la Zona ZC-1, que contemplen el Uso de Suelo Equipamiento de la actividad relacionada a la Instalación de Estaciones de Intercambio Modal y Terminales Externos, por un plazo de tres meses.
