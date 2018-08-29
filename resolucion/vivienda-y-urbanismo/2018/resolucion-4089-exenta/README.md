@@ -1,6 +1,6 @@
 # Resolución 4089 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.484 EX. (V. Y U.), DE FECHA 6 DE MARZO DE 2018, Y SUS MODIFICACIONES, MEDIANTE LA CUAL SE REALIZA EL LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES DEL AÑO 2018 PARA PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DESTINADOS A PROYECTOS DE OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, DE ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN SU LÍNEA GENERAL, COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL PRIMER PROCESO DE POSTULACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1120187&idVersion=2018-06-30>
-- Date: 2018-06-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de junio de 2018 (2018-06-30); publicada en el Diario Oficial el 30 de junio de 2018, promulgada el 26 de junio de 2018)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1120187&idVersion=2018-08-29>
+- Date: 2018-08-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de agosto de 2018 (2018-08-29))
 - Text layer: html
 - Units: full text (no article headings found)
