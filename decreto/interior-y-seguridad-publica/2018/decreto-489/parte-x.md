@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2018, como Subsecretaria de Prevención del Delito, grado C° EUS, a doña Katherine Denisse Martorell Awad, cédula nacional de identidad N° 15.376.753-K, quien, por razones impostergables de buen servicio, deberá iniciar sus funciones en la fecha antes indicada sin esperar la total tramitación del presente acto administrativo.
