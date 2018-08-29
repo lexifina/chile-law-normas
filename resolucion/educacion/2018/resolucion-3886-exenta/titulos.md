@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Procedimiento para la Aplicación del Acuerdo de Reconocimiento Mutuo de Títulos Profesionales y Grados Académicos de Educación Superior Universitaria entre la República de Chile y el Reino de España, que se transcribe a continuación:
