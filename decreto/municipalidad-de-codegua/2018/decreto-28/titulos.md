@@ -1,0 +1,6 @@
+3. Apruébase; la Ordenanza Local del Plan Regulador de la comuna de Codegua, cuyo texto íntegro se reproduce a continuación:
+CAPÍTULO I. DISPOSICIONES GENERALES
+CAPÍTULO II. LÍMITE URBANO
+CAPÍTULO III. VIALIDAD URBANA
+CAPITULO IV. NORMAS URBANÍSTICAS GENERALES
+CAPÍTULO V. ZONIFICACIÓN Y ÁREAS RESTRINGIDAS AL DESARROLLO URBANO
