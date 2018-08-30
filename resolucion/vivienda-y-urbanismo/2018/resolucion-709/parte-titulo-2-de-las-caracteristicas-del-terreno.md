@@ -1,0 +1,3 @@
+TÍTULO 2
+De las características del terreno
+2. Las características de los terrenos de propiedad del Servicio de Vivienda y Urbanización Región de Coquimbo, singularizados en el Resuelvo 1. de la presente resolución y los proyectos que se desarrollen en el Lote resultante de la fusión de todos los predios indicados en el Resuelvo 1, deberán considerar la información en base a la documentación técnica que será proporcionada por el Servicio de Vivienda y Urbanización Región de Coquimbo, la que deberá ser retirada por las Entidades interesadas en el Departamento de Operaciones Habitacionales de dicho servicio, ubicado en calle Almagro 372, La Serena, entre las 08:30 horas y las 13:30 horas; a partir de la fecha de publicación del presente llamado.
