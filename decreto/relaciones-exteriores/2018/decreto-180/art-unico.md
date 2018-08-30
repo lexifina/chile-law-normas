@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y los Estados Unidos de América Respecto a la Asignación de Oficiales de Seguridad de a Bordo y su Anexo, suscrito en Santiago, el 11 de agosto de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
