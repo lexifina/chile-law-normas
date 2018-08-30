@@ -1,0 +1,5 @@
+1º Nómbrase a contar del 20 de marzo de 2018, a don Juan Segundo Fuentes Isla, RUN 6.196.342-1, como Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Coquimbo, grado 4º de la EUS de la Planta de la Subsecretaría de Transportes.
+2º Se deja constancia, que de acuerdo a lo estipulado en los artículos 86 y 87, letra e), del Estatuto Administrativo, el Sr. Fuentes Isla conservará su cargo en propiedad de Profesional, grado 6º de la EUS de la Planta de la Subsecretaría de Transportes y opta por las remuneraciones inherentes al cargo que se refiere el resuelvo primero.
+3º La persona que por este decreto se nombra, percibirá asignación profesional correspondiente al grado 4º de la EUS, y asumirá sus funciones a contar de la fecha indicada en el numeral anterior, sin esperar la total tramitación del presente documento, por razones impostergables de buen servicio.
+4º El señor Fuentes Isla está obligado a rendir fianza equivalente a dos años de sueldo.
+5º Impútese el presente gasto al ítem 19-01-01-21-01, de la Secretaría y Administración General de Transportes, del Ministerio de Transportes y Telecomunicaciones.
