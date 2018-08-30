@@ -1,4 +1,4 @@
-1.- Prohíbase la circulación de todo tipo de vehículos motorizados en media calzada en la comuna de Copiapó de las vías que se indican a continuación hasta el día 31 de agosto de 2018, en los siguientes tramos:
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados en media calzada en la comuna de Copiapó de las vías que se indican a continuación hasta el día 31 de diciembre de 2018, en los siguientes tramos:
 Ruta Tramo (km a km)
 Ruta 5 785,000 - 810,000
 C-391 0,00 - 13,9
