@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS
+Núm. 1.- Santiago, 4 de enero de 2018.
+Vistos:
+Lo dispuesto en el artículo 47 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos Nº 32º al 52º del DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la Ley Nº 15.720 que crea la Junta Nacional de Auxilio Escolar y Becas; el decreto supremo Nº 5.311 de 1968, del Ministerio de Educación, Reglamento General de la Junta Nacional de Auxilio Escolar y Becas; el decreto ley Nº 180 de 1973, que declara en reorganización a la Junta Nacional de Auxilio Escolar y Becas; en el decreto supremo Nº 1.825 de 1998, del Ministerio del Interior, que fijó el Reglamento General de Calificaciones del Personal Afecto al Estatuto Administrativo; en el decreto supremo Nº 291 de 2001, del Ministerio de Educación, que aprobó el Reglamento Especial de Calificaciones del Personal de la Junta Nacional de Auxilio Escolar y Becas; y las resoluciones exentas Nos 10 y 18 de 2017, de la Contraloría General de la República; y la facultad que me confiere el artículo 32, Nº 6 de la Constitución Política de Chile.
+Considerando:
+La necesidad de adecuar el sistema de calificaciones del personal de la Junta Nacional de Auxilio Escolar y Becas, a las nuevas necesidades institucionales, y de esta manera agregar valor a la Gestión y Desarrollo de las Personas.
+Decreto:
