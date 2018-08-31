@@ -1,0 +1,1 @@
+Artículo primero: Deléganse en el Jefe de la División de Educación Superior las facultades conferidas en el Título I de la ley Nº 20.800 , al Subsecretario de Educación, así como la resolución de los recursos administrativos que en dicho contexto se interpongan.
