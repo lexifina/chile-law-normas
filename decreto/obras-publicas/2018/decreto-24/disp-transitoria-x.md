@@ -1,0 +1,1 @@
+Artículo transitorio.- El Reglamento Especial de Calificaciones del Personal del Ministerio de Obras Públicas que se aprueba por el presente decreto supremo, entrará en vigencia para el período calificatorio que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
