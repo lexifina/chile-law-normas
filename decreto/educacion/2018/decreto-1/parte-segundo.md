@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 291 de 2001, del Ministerio de Educación, que aprobó el Reglamento Especial de Calificaciones del Personal de la Junta Nacional de Auxilio Escolar y Becas, una vez que culmine la calificación del periodo al que se alude en el artículo segundo transitorio del presente reglamento.
