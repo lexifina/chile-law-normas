@@ -1,0 +1,1 @@
+Artículo segundo: Establézcase que las facultades delegadas en el artículo primero de la presente resolución tendrán vigencia hasta la entrada en funcionamiento de la Superintendencia de Educación Superior.
