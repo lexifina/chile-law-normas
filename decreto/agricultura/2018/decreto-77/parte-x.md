@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2018, la renuncia presentada por don Alberto Hofer Meyer, RUT Nº 6.489.558-3, a su cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don Alberto Hofer Meyer no se encuentra sometido a Sumario Administrativo.
