@@ -1,0 +1,1 @@
+II. Derógase el decreto supremo Nº 1.467 de 1998, del Ministerio de Obras Públicas , una vez que culmine la calificación del periodo en curso, a la fecha de publicación del presente Reglamento, sin perjuicio de lo dispuesto en el artículo transitorio.
