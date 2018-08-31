@@ -1,0 +1,1 @@
+Artículo 1º transitorio: El Reglamento Especial de Calificaciones del personal de la Junta Nacional de Auxilio Escolar y Becas, que se aprueba por el presente decreto, entrará en vigencia para el período calificatorio que se inicie con posterioridad al periodo señalado en el artículo 2º transitorio del presente decreto.
