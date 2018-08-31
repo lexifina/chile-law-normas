@@ -1,0 +1,4 @@
+1.- Desígnase a don Juan Pablo Gálvez Lillo, RUN: 13.749.316-0, abogado, en el cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región de Coquimbo, Grado 5° EUR, de la Planta de Directivos, con residencia en la ciudad de La Serena, a contar del 20 de marzo del año 2018.
+2.- Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3.- Asimismo, la persona antes señalada tendrá derecho a percibir la asignación establecida en el artículo 19° de la ley N°19.185, de 1992.
+4.- El gasto que demande el presente nombramiento será con cargo a la asignación presupuestaria 21.01.001, presupuesto de la Subsecretaría de Bienes Nacionales del Ministerio de Bienes Nacionales, para el año 2018.
