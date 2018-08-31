@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Raúl Figueroa Salas, Subsecretario de Educación.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Raúl Figueroa Salas, Subsecretario de Educación.
