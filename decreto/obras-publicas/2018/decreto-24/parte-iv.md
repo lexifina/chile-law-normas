@@ -1,0 +1,1 @@
+IV. Comuníquese el presente decreto supremo a todos los Servicios dependientes del Ministerio de Obras Públicas y al Instituto Nacional de Hidráulica, Asociaciones de Funcionarios del MOP, Dirección Nacional de Servicio Civil y demás Servicios que corresponda.
