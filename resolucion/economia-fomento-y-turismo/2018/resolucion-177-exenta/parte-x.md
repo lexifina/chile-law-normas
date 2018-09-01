@@ -1,0 +1,1 @@
+Por R.M. Ex. Nº 177, de 20 de agosto de 2018, de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Claudio Cárdenas Ruiz en contra de la R. Ex. Nº 2.967, de 2017 , del Servicio Nacional de Pesca y Acuicultura.
