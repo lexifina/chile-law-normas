@@ -1,0 +1,1 @@
+Por R.M. Ex. Nº 175, de este Ministerio, acógese el recurso extraordinario de revisión interpuesto por don Armín Campos Mancilla en contra de la R. Ex. Nº 2.967, de 2017 , del Servicio Nacional de Pesca y Acuicultura.
