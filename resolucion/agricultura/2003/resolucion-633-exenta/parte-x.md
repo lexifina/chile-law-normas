@@ -71,6 +71,9 @@ Carica spp. Sin Declaración Adicional
 (Papayo)
 Carya spp. Sin Declaración Adicional
 (Pecano)
+Carya illinoinensis Xylella fastidiosa
+Catya spp. excepto Carya
+Illinoinensis (Pecario) Sin Declaraciones Adicionales.
 Castanea spp. Sin Declaración Adicional
 (Castaño)
 Citrus spp. e híbridos Citrus tristeza virus (CTV)
@@ -84,12 +87,15 @@ Cydonia oblonga Pear decline phytoplasma
 (Membrillo)
 Diospyros kaki Sin Declaración Adicional
 (Caqui - Kaki)
-Ficus carica Sin Declaración Adicional
+Ficus carica Xylella fastidiosa
 (Higuera)
 Fragaria spp. Raspberry ringspot
 (Frutilla) virus (RpRSV)
 Tomato black ring
 virus (TBRV)
+Fragaria spp. excepto Raspberry ringspot virus (RpRSV)
+Fragaria yesca Tomato black ring virus (TBRV)
+(Frutilla) Xylella fastidiosa
 Juglans regia Cherry leaf roll
 (Nogal) virus (CLRV)
 Litchi chinensis Sin Declaración Adicional
@@ -100,12 +106,10 @@ Apple stem grooving
 virus (ASGV)
 Manguifera indica Sin Declaración Adicional
 (Mango)
-Olea europaea Sin Declaración Adicional
-(Olivo)
 Opuntia ficus - indica Sin declaraciones
 Adicionales
-Persea americana Avocado sun blotch viroid
-(Palto) (ASBVd)
+Persea americana Avocado sun blotch viroid (ASBVd)
+(Palto) Xylella fastidiosa
 Prunus armeniaca Apricot chlorotic leaf roll
 (Damasco) phytoplasma
 Peach X disease phytoplasma
@@ -113,12 +117,11 @@ Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus avium Cherry leaf roll virus (CLRV)
-(Cerezo dulce) Cherry necrotic rusty mottle
-disease
-Peach X disease phytoplasma
+(Cerezo dulce) Cherry rasp leaf virus
 Plum pox virus (PPV)
-Tomato bushy stunt virus
-(TBSV)
+Peach X disease phytoplasma
+Tomato bushy stunt virus (TBSV)
+Xylella fastidiosa
 Prunus cerasifera Cherry leaf roll virus (CLRV)
 (Ciruelo Myrobalan) Plum pox virus (PPV)
 Xylella fastidiosa
@@ -135,8 +138,10 @@ Prunus domestica sub sp.
 Insititia
 (Ciruelo europeo) Plum pox virus (PPV)
 Xylella fastidiosa
-Prunus mahaleb Peach X disease phytoplasma
-(Cerezo Mahaleb) Plum pox virus (PPV)
+Prunus mahaleb Cherry rasp leaf virus
+(Cerezo Mahaleb) Peach X disease phytoplasma
+Plum pox virus (PPV)
+Xylella fastidiosa
 Prunus persica Peach X disease phytoplasma
 Prunus persica var Peach yellows phytoplasma
 nucipersica
@@ -148,13 +153,17 @@ Peach X disease phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus serotina Cherry leaf roll virus (CLRV)
-(Cerezo oriental) Plum pox virus (PPV)
+(Cerezo oriental) Cherry rasp leaf virus
+Plum pox virus (PPV)
+Xylella fastidiosa
 Prunus spinosa Candidatus Phytoplasma prunorum
 Xylella fastidiosa
 Little cherry virus
 plum pox virus
-Prunus virginiana Peach X disease phytoplasma
+Prunus virginiana Cherry rasp leaf virus
+Peach X disease phytoplasma
 Plum pox virus (PPV)
+Xylella fastidiosa
 Prunus armeniaca X P. Apricot chlorotic leaf roll
 domestica (Plumcot) phytoplasma
 Peach X disease phytoplasma
@@ -162,28 +171,36 @@ Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus avium X P. Cherry leaf roll virus (CLRV)
-canescens X P. tomentosa Cherry necrotic rusty mottle
-disase
+canescens X P. tomentosa Cherry rasp leaf virus
 Peach X disease phytoplasma
 Plum pox virus (PPV)
 Tomato bushy stunt virus
 (TBSV)
+Xylella fastidiosa
 Prunus avium X P. Cherry leaf roll virus (CLRV)
-canescens X P. kurilensis Cherry necrotic rusty mottle
-disase
+canescens X P. kurilensis Cherry rasp leaf virus
 Peach X disease phytoplasma
 Plum pox virus (PPV)
 Tomato bushy stunt virus
 (TBSV)
-Prunus besseyi X P.
-salicina Apricot chlorotic leaf roll
-phytoplasma
-Plum pox virus (PPV)
+Xylella fastidiosa
+Prunus cerasus Cherry leaf roll virus (CLRV)
+Cherry rasp leaf virus
 Peach X disease phytoplasma
+Plum pox virus (PPV)
+Xylella fastidiosa
+Prunus besseyi X P.
+salicina
+Cherry rasp leaf virus
+Peach mosail virus
+Peach X disease phytoplasma
+Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus cerasus X P. Cherry leaf roll virus (CLRV)
-kursar Peach X disease phytoplasma
+kursar Chery rasp leaf virus
+Peach X disease phytoplasma
 Plum pox virus (PPV)
+Xylella fastidiosa
 Prunus cerasifera X P. Cherry leaf roll virus (CLRV)
 munsoniana Plum pox virus (PPV)
 (Híbrido Maridon) Xylella fastidiosa
@@ -197,8 +214,15 @@ persica Peach X disease phytoplasma
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
-Prunus mahaleb X P. Peach X diasease phytoplasma
-serrulata Plum pox virus (PPV)
+Prunus cerasus x Cherry leaf roll virus (CLRV)
+Prunus canescens Chery rasp leaf virus
+Plum pox virus (PPV)
+Peach X disease phytoplasma
+Xylella fastidiosa
+Prunus mahaleb X P. Cherry rasp leaf virus
+serrulata Peach X diasease phytoplasma
+Plum pox virus (PPV)
+Xylella fastidiosa
 Prunus persica X P. Cherry leaf roll virus (CLRV)
 cerasifera Peach X disease phytoplasma
 Peach yellows phytoplasma
@@ -210,65 +234,99 @@ Plum Pox Virus
 Pyrus communis Apple stem grooving virus
 (Peral eurpopeo) (ASGV)
 Pear decline phytoplasma
+Xylella fastidiosa
 Pyrus calleryana Pear decline phytoplasma
-Pyrus betulaefolia
-Pyrus elaeagrifolia
-Pyrus pyrifolia
-Pyrus serotinia
-Pyrus ussuriensis
+Xylella fastidiosa
+Pyrus betulaefolia Pear decline phytoplasma
+Xylella fastidiosa.
+Pyrus elaeagrifolia Pear decline phytoplasma
+Xylella fastidiosa
+Pyrus pyrifolia Pear decline phytoplasma
+Xylella fastidiosa
+Pyrus serotinia Pear decline phytoplasma
+Xylella fastidiosa
+Pyrus ussuriensis Pear decline phytoplasma
+Xylella fastidiosa
 Ribes nigrum Raspberry ringspot virus
 (Zarzaparrilla) (RpRSV)
 Tomato black ring virus
 (TBRV)
 Ribes rubrum
 (Grosellero rojo)
-Rubus idaeus Cherry leaf roll virus (CLRV)
-(Frambueso rojo) Raspberry leaf curl virus
-(RLCV)
-Rubus procerus Raspberry ring spot virus
-RpRSV)
-Rubus fruticosus Cherry leaf roll virus (CLRV)
-(Mora europea) Raspberry leaf curl virus
-(RLCV)
-Rubus occidentalis
-(Frambueso negro)
-Rubus ursinus
-(Mora californiana)
-Rubus neglectus
-Rubus phoenicolasius
-Rubus sachalinensis Cherry leaf roll virus (CLRV)
+Rubus idaeus Cherry leaf roil virus (CLRV)
+(Frambueso rojo) Raspberry leaf curl virus (RLCV)
 Raspberry ring spot virus (RpRSV)
+Xylella fastidiosa
+Rubus procerus Cherry leaf roll virus (CLRV)
+Raspberry leaf curl virus (RLCV)
+Raspberry ring spot virus (RpRSV)
+Xylella fastidiosa
+Rubus fruticosus Cherry leaf roil virus
+(Mora europea) Raspberry leaf curl virus (RLCV)
+Xylella fastidiosa
+Rubus occidentalis Cherry leaf roll virus
+Raspberry leaf curl virus (RLCV)
+Xylella fastidiosa
+(Frambueso negro)
+Rubus ursinus Cherry leaf roll virus
+(Mora californiana) Raspberry leaf curl virus (RLCV)
+Xylella fastidiosa
+Rubus neglectus Cherry leaf roll virus
+Raspberry leaf curl virus (RLCV)
+Xylella fastidiosa
+Rubus phoenicolasius Cherry leaf roll virus
+Raspberry leaf curl virus (RLCV)
+Xylella fastidiosa
+Rubus sachalinensis Cherry leaf roll virus
+Raspberry ring spot virus (RpRSV)
+Xylella fastidiosa
 Vaccinium corymbosum Blueberry leaf mottle virus
 (Arándano Alto) (BLMV)
 Blueberry shock virus
 Blueberry stunt phytoplasma
 Blueberry scorch virus
-Vaccinium angustifolium Blueberry leaf mottle virus
-(Arándano Bajo) (BLMV)
+Xylella fastidiosa
+Vaccinium angustifoliu Blueberry leaf mottle virus(BLMV)
+(Arándano Bajo) Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
 Blueberry shock virus
 Blueberry stunt phytoplasma
 Vaccinium altomontanum Blueberry shock virus
-Vaccinium amoenum Blueberry stunt phytoplasma
-Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
+Vaccinium amoenum Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
 Vaccinium atrococcum Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
 Vaccinium ashei Reade Blueberry shock virus
 (Arándano Ojo de Conejo) Blueberry stunt phytoplasma
+Xylella fastidiosa
 Vaccinium elliottii Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
 Vaccinium myrtilloides Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
 Vaccinium stamineum Blueberry shock virus
-Vaccinium macrocarpon Sin Declaración Adicional
-(Cranberry) Blueberry shock virus
-Vaccinium vitis-idaea
-(Lingonberry) Blueberry shock virus
+Blueberry stunt phytoplasma
+Xylella fastidiosa
+Vaccinium macrocarpon Blueberry shock virus
+(Cranberry) Xylella fastidiosa
+Vaccinium vitis-idaea Blueberry shock virus
+(Lingonberry) Xylella fastidiosa
 Vitis spp. Grapevine flavescence
 (Vid) dorée phytoplasma
 Xylella fastidiosa
-Juglans californica,
-Juglans Sin Declaración Adicional
-cinerea, Juglans
-hindsii,
-Juglans major,
-Juglans nigra.
+Juglans californica,Xylella fastidiosa
+Juglans cinerea Xylella fastidiosa
+Juglans hindsii Xylella fastidiosa
+Juglans major Xylella fastidiosa
+Juglans nigra Xylella fastidiosa
+Juglans regia (Nogal) Cherry leaf roll virus (CLRV)
+Xylella fastidiosa
 Prunus cerasus X
 Prunus Cherry leaf roll virus (CLRV)
 canescens Plum pox virus (PPV)
@@ -293,6 +351,7 @@ Xylella fastidiosa
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
+Olea europea (Olivo) Xylella fastidiosa
 CULTIVOS Y HORTALIZAS:
 Especie Fitopatógenos a Certificar
 Asparagus officinalis Sin Declaración Adicional
@@ -327,7 +386,7 @@ Nicotiana tabacum Sin Declaración Adicional
 Solanum tuberosum Potato spindle tuber viroid
 (Papa) (PSTVd)
 Brassica oleracea var.
-botrytis Sin declaraciones adicionales
+botrytis Xylella fastidiosa
 Cichorium endivia Sin declaraciones adicionales
 Cichorium intybus
 Mentha piperita Sin declaraciones adicionales
@@ -339,17 +398,21 @@ Allium porrum (Puerro) Sin declaración adicional
 Allium sativum (Ajo) Sin declaración adicional
 FORESTALES :
 Especie Fitopatógenos a Certificar
-Acer spp. Sin Declaración Adicional
+Acer spp. Xylella fastidiosa
 (Acer)
 Betula spp. Sin Declaración Adicional
 (Abedul)
 Eucalyptus spp. Sin Declaración Adicional
 (Eucalipto)
-Liquidambar spp. Sin Declaración Adicional
+Liquidambar spp. Xylella fastidiosa
 (Liquidambar)
+Liquidambar spp. excepto Sin Declaración Adicional
+Liquidambar styraciflua Xylella fastidiosa
 Paulownia spp. Sin Declaración Adicional
 (Paulonia)
-Pinus radiata Sin Declaración Adicional
+Pinus rad
+Pinus taeda Xytella fastidiosa
+iata Sin Declaración Adicional
 (Pino insigne)
 Populus spp. Sin Declaración Adicional
 (Alamo)
@@ -357,18 +420,25 @@ Salix spp. Sin Declaración Adicional
 (Sauce)
 Sequoia sempervirens Sin Declaración Adicional
 (Sequoia)
-Pinus taeda Sin Declaración Adicional
 ORNAMENTALES :
 A. CON DECLARACION ADICIONAL:
 Especie Fitopatógenos a Certificar
 Dianthus spp. Carnation ringpot virus
 (CRSV)
+Magnolia grandiflora Xylella fastidiosa
 Miltoniopsis Cymbidium mosaic virus
+Morus alba, Morus nigra, Xylella fastidiosa
+Morus rubra
+Nandina domestica Xylella fastidiosa
 phalaenopsis Odontoglossum ringspot virus
+Pelargonium graveolens, Xylella fastidiosa
+Pelargonium hortorum
 Zigopelatum Cymbium mosaic virus
 brachypetalum Odontoglossum ringspot virus
 Aronia melanocarpa Apple stem grooving virus
 (ASGV)
+Verbena lotoralis Xylella fastidiosa
+Vinca spp. Xylella fastidiosa
 B. SIN DECLARACION ADICIONAL:
 Aster spp. (Aster) Laelia spp. (Orquídea)
 Bletia spp. (Orquídea) Lavandula spp. (Lavándula)
@@ -377,9 +447,13 @@ Brassolaeliocattleya spp.
 (Orquídea) Lobelia spp. (Lobelia)
 Catasetum spp. (Orquídea) Lycaste spp. (Orquídea)
 Cattleya spp. (Orquídea) Magnolia spp. (Magnolia)
+Magnolia spp. excepto Magnolia
+grandiflora (Magnolia)
 Chrysanthemun Miscanthus x giganteus
 morifolium,
 Ch. frutescens, Morus spp. (Morera)
+Morus spp. excepto Morus alba,
+Morus nigra, Morus rubra (Morera)
 Ch. parthenium,
 Ch. maximun (Crisantemo) Musa spp. (Plátano)
 Cypripedium spp.
@@ -393,6 +467,8 @@ Dactylorhiza spp.
 Dahlia spp. (Dalia) Petunia spp. (Petunia)
 Dendrobium spp.
 (Orquídea) Phalaenopsis spp. (Orquídea)
+Pelargonium spp, excepto Pelargonium
+graveolens, Pelargonium hortorum
 Disa spp. (Orquídea) Phychopsis spp. (Orquídea)
 Dionaea muscipula Sin declaración adicional
 Echinacea spp. Sin declaración adicional
@@ -500,12 +576,22 @@ Prunus besseyi Peach mosaic virus
 la arena) phytoplasma
 Plumpox virus (PPV).
 Scilla spp Sin declaración adicional
+Lavandula spp. excepto Lavandula Sin Declaraciones Adicionales
+angustifolia, Lavandula
+dentata, Lavandula stoechas
+(Lavándula)
+Lanadula angustifolia, Lavandula dentata, Xylella fastidiosa
+Lavandula stoechas
+Verbena spp.excepto Verbena lotoralis Sin Declaraciones Adicionales
 5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
+5.1 En caso de envíos que procedan de países que de acuerdo a su sistema de vigilancia se encuentran libres de Xylella fastidiosa, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que "Las plantas se encuentran libres de Xylella fastidiosa, de acuerdo a los resultados de acciones de vigilancia llevadas a cabo en (indicar país)
 6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
 7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
 Para aquellos híbridos en que al menos una de las especies que lo constituyen no estén contempladas en esta resolución, se procederá conforme al número 6 precedente.
 8. Cumplirán con Nivel de Cuarentena Posentrada para Material Vegetal como Cultivo de Tejido In Vitro aquellos envíos correspondientes a las especies vegetales que requieren Declaración Adicional como condición de ingreso, previa emisión de la resolución que autoriza Cuarentena Posentrada.
 Se entenderá por Cuarentena Posentrada para Material Vegetal como Cultivo de Tejido In Vitro (Cuarentena In Vitro) al Nivel de Cuarentena Posentrada aplicada a un envío correspondiente a material vegetal producido bajo técnicas de cultivo in vitro, que contemple Declaraciones Adicionales que requieran verificación fitosanitaria mediante técnicas específicas de laboratorio y que al momento del ingreso mantienen esta condición in vitro. Estos ingresarán a una Estación Cuarentenaria 2 o 3, en un lugar presentado por el Importador y autorizado por el Servicio, hasta que éste compruebe, mediante técnicas de diagnóstico oficial, la ausencia de las plagas solicitadas como Declaración Adicional.
+8.1 Las especies cuyo patógeno a certificar sea Xylella fastidiosa, deberán cumplir con la medida de Cuarentena Posentrada (in vitro y ex vitro), las que serán autorizadas mediante resolución caso a caso, de acuerdo a lo establecido en las resoluciones del proceso de Cuarentena de Posentrada.
+8.2 La duración del período de cuarentena ex vitro dependerá del tiempo necesario para que el material vegetal alcance el desarrollo vegetativo adecuado y necesario para realizar las pruebas de diagnóstico de laboratorio para la detección de Xylella fastidiosa.
 9. La Cuarentena In Vitro deberá ingresar y establecerse en una Estación Cuarentenaria 3, correspondiente a un laboratorio de cultivo in vitro, o a una Estación Cuarentenaria 2, correspondiente a fase de aclimatación en invernadero, dando cumplimiento para este último caso con las condiciones descritas en la resolución que establece regulaciones para ingreso de material vegetal a Nivel de Cuarentena Posentrada Predial, con excepción al área de seguridad, aplicable, en este caso, al aislamiento requerido respecto de especies fitosanitariamente afines, de acuerdo a lo definido por el Servicio.
 Los procedimientos para la emisión de la resolución que autoriza Cuarentena Posentrada y su ingreso bajo esta medida fitosanitaria, serán los descritos en la resolución que establece regulaciones para ingreso de material vegetal a Nivel de Cuarentena Posentrada Predial, con excepción de las especies y tipo de envíos señalados en dicha normativa, y al cumplimiento de los aspectos generales descritos en la resolución que "establece los requisitos para el ingreso de material vegetal a Cuarentena Posentrada.
 9 bis. Cuando la Cuarentena in vitro se establezca en una Estación Cuarentenaria 3, correspondiente a un laboratorio de cultivo in vitro, deberá dar cumplimiento a las siguientes condiciones:
