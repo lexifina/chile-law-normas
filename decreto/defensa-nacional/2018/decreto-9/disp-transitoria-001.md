@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las concesiones marítimas otorgadas al momento de la entrada en vigencia del presente Reglamento, se continuarán rigiendo por el Reglamento vigente en la fecha de su otorgamiento. Con todo, cualquier modificación, renovación, transferencia o arriendo o cesión de uso se regirán por las reglas del presente Reglamento.
