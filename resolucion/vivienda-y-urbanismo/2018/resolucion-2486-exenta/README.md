@@ -1,0 +1,6 @@
+# Resolución 2486 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN EX. N° 2.715 DE 2 DE OCTUBRE DE 2017, QUE DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE SEPTIEMBRE DEL LLAMADO EXTRAORDINARIO 2017, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN AL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES DE PLAN INTEGRAL DE BAJOS DE MENA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1122587&idVersion=2018-09-03>
+- Date: 2018-09-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de septiembre de 2018 (2018-09-03); publicada en el Diario Oficial el 3 de septiembre de 2018, promulgada el 20 de agosto de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
