@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- La Norma Técnica a que se refiere el Título IV del presente Reglamento deberá dictarse por la Subsecretaría de Telecomunicaciones dentro de los diez días a contar de la publicación del presente Reglamento en el Diario Oficial.
