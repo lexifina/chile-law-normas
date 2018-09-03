@@ -1,0 +1,4 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Celular, señaladas en la letra f) de los Vistos otorgadas a la empresa Telefónica Móviles Chile S.A., RUT N°87.845.500-2, en el sentido que su nuevo titular es la empresa Inversiones Telefónica Móviles Holding S.A., ahora llamada Telefónica Móviles Chile S.A., RUT N°76.124.890-1, ambos con domicilio en Av. Providencia N°111, comuna de Providencia, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en las concesiones, de acuerdo a lo establecido en los decretos que otorgaron las concesiones.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+3. Déjese sin efecto el decreto supremo N°17 de 12 de febrero de 2018, no tramitado por la Contraloría General de la República.
