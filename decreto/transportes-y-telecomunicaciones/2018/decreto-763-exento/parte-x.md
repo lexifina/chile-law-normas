@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Público de Transmisión de Datos Fijo y/o Móvil, a la empresa Telefónica Móviles Chile S.A., RUT Nº 87.845.500-2, con domicilio en Avenida Providencia Nº 111, comuna de Providencia, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria a modificar las direcciones y las coordenadas geográficas las estaciones base; autorizadas por el decreto supremo Nº 176 de 2012 , que a continuación se indica:
+.
+2. El cambio de ubicación de las estaciones base antes señaladas, no altera bajo aspecto alguno, la zona de servicio, bandas de frecuencias, ancho de banda o potencias máximas autorizadas, mediante el decreto supremo Nº 176 de 2012.
+3. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
