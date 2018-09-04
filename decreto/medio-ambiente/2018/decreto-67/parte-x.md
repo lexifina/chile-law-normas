@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 9 de junio de 2018, la renuncia presentada por la señora Vera Natalia Rebeco Flores, cédula de identidad Nº 16.030.721-8, Directivo de Exclusiva Confianza, Planta, Grado 5º EUS, con residencia en Coyhaique, al cargo de Secretaria Regional Ministerial del Medio Ambiente de la Región de Aysén del General Carlos Ibáñez del Campo.
+2. Establécese que la señora Vera Natalia Rebeco Flores no se encuentra sometida a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que, por razones impostergables de buen servicio, el presente acto entra en vigencia desde su dictación, sin esperar su total tramitación.
