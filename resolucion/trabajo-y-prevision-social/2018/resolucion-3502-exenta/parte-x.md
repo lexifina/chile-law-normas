@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 3.502, de 24 de agosto de 2018, del Servicio Nacional de Capacitación y Empleo, aprueba Plan Formativo denominado "Curso Convencional Conducente a Licencia de Conducir Clase B", con su respectivo módulo, para acciones de capacitación ejecutadas en conformidad a la ley 19.518.
