@@ -1,0 +1,2 @@
+I.- Autorícese la prórroga del llamado a Postulación en Condiciones Especiales, efectuada por resolución exenta N° 124, de 2018 , para el otorgamiento de Subsidios Habitacionales del Programa del Sistema Integrado de Subsidio Habitacional del DS N° 1 (V. y U.), de 2011, correspondiente al Título II del Sistema Integrado de Subsidio Habitacional para la comuna de Antofagasta, hasta el 28 de diciembre de 2018, bajo las mismas condiciones establecidas en la resolución citada.
+II.- Téngase presente para todos los efectos legales.
