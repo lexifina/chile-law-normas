@@ -1,0 +1,1 @@
+Artículo segundo: Retrotráigase el Proceso Cuadrienal de Calificación de las Instalaciones de los Sistemas de Transmisión para el Período 2020-2023 a la etapa de preparación del Informe Técnico Preliminar, debiendo la Comisión Nacional de Energía proceder a emitir un nuevo Informe Técnico Preliminar.
