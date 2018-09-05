@@ -1,0 +1,1 @@
+Apruébase el documento denominado "Instrucciones para el Fondo para la Bonificación por Retiro establecido por el Título II de la ley N° 19.882 " el cual se adjunta a la presente resolución, y que forma parte integrante de la misma.
