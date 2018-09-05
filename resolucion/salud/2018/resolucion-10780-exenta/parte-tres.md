@@ -1,0 +1,1 @@
+Tres. Deróganse las funciones establecidas en las letras c), d) y e) del artículo 39 de resolución exenta 4A/N°3.766, de 6 de diciembre de 2017 , publicada en el Diario Oficial el 14 de diciembre de 2017.
