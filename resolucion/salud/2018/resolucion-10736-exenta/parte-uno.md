@@ -1,0 +1,1 @@
+Uno. Delégase en el Jefe(a) de la División de Comercialización la facultad de autorizar la inscripción, denegar la inscripción o aprobar la renuncia a la inscripción de los prestadores en el Rol de la Modalidad de Libre Elección.
