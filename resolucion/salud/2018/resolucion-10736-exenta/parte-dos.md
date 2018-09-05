@@ -1,0 +1,1 @@
+Dos. Delégase en el Jefe(a) del Subdepartamento Gestión de Prestadores Modalidad Libre Elección la facultad de aprobar o denegar las actualizaciones realizadas por los prestadores inscritos en el Rol en la Modalidad de Libre Elección.
