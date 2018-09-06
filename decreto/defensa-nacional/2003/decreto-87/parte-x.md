@@ -62,7 +62,7 @@ Regiones (excepto Provincia de Palena)
 a. Suprimida.
 b. Fiscalía Militar Letrada de Concepción
 - Territorio Jurisdiccional: Provincias de
-Concepción y Arauco.
+Concepción, Arauco, Diguillín, Punilla e Itata.
 c. Suprimida.
 d. Fiscalía Militar Letrada de Angol
 - Territorio Jurisdiccional: Provincias de
