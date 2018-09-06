@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQK-237, para la comuna de Tomé, Región del Biobío, por renuncia de su titular, Junta de Vecinos Nº 18 Rafael, RUT Nº 73.161.800-3, de conformidad con lo dispuesto en el artículo 23º de la ley.
