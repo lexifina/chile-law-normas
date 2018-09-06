@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto N° 1.439, del año 2010, del Ministerio del Interior , mediante el cual se determinó un sistema de codificación única para las regiones, provincias y comunas del país, en el sentido de incorporar a la Región de Ñuble y sus respectivas provincias al sistema que estableció el mencionado decreto y en adecuar la codificación de las comunas que la integran, en la forma siguiente:
+Lo anterior regirá a contar del 6 de septiembre de 2018.
