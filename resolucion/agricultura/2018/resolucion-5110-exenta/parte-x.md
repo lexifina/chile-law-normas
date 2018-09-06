@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 4.382 de 2013 , de este Servicio, que establece exigencias sanitarias para la internación a Chile de pequeños rumiantes (ovinos y caprinos) para la reproducción, en el sentido de incorporar un nuevo numeral 7 bis.
+"7 Bis. Adicionalmente a lo dispuesto en la presente resolución, se deberá cumplir con los requisitos específicos que se establecen por el Servicio para las zonas declaradas oficialmente libres de enfermedades ovinas existentes en el territorio nacional."
