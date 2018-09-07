@@ -1,0 +1,4 @@
+1° Nómbrase a contar del 20 de marzo de 2018, a don Vittorio Fernando Ghiglino Bianchi, RUN: 16.559.282-4, como Secretario Regional Ministerial de Transportes y Telecomunicaciones, de la Región de Atacama, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
+2° La persona que por este decreto se nombra, percibirá asignación profesional correspondiente al grado 4º de la EUS, y asumirá sus funciones a contar de la fecha indicada en el numeral anterior, sin esperar la total tramitación del presente documento, por razones impostergables de buen servicio.
+3º El señor Ghiglino Bianchi, está obligado a rendir fianza equivalente a dos años de sueldo.
+4º Impútese el presente gasto al ítem 19-01-01-21-01, de la Secretaría y Administración General de Transportes, del Ministerio de Transportes y Telecomunicaciones.
