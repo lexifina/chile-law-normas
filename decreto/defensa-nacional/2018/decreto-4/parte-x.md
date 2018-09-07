@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2018, como Subsecretario de Defensa al Sr. Cristián de la Maza Riquelme, RUN N° 7.669.875-9, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
