@@ -1,0 +1,2 @@
+Cuarto: Asistencia Técnica.
+Para el debido cumplimiento del convenio, el Instituto, a través del Departamento Agencia Nacional de Medicamentos, entregará a la Seremi toda la información y asistencia técnica, de aplicación de la normativa aplicable a las funciones y atribuciones que asumirá y que sea requerida, así como desarrollar actividades de coordinación conjunta con los funcionarios de cada Seremi, en materias técnicas, programas de fiscalización, etc.

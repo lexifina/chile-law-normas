@@ -1,0 +1,2 @@
+Quinto: Programas de fiscalización.
+La Seremi aplicará los programas de fiscalización que se acuerden con el Instituto, de conformidad con las normas y planes aprobados por el Ministerio de Salud para tal efecto, y mantendrá como información pública un listado actualizado de los establecimientos del área farmacéutica autorizados y fiscalizados en su región, que incluya al menos, la identificación del establecimiento, su domicilio, Director Técnico y línea de actividades.
