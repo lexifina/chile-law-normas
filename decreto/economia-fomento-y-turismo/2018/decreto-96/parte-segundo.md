@@ -1,0 +1,1 @@
+Artículo segundo: Que, de conformidad a lo dispuesto en el inciso tercero del artículo quincuagésimo octavo de la ley Nº 19.882, el señor Burgos González tendrá derecho a percibir la indemnización contemplada en el artículo 148 del Estatuto Administrativo.
