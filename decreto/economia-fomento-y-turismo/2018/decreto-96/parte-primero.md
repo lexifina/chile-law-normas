@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 20 de abril de 2018, la renuncia no voluntaria presentada por don José Miguel Burgos González, cédula de identidad Nº 8.663.391-4, en el cargo de Director Nacional del Servicio Nacional de Pesca y Acuicultura, grado 3 EUS, plaza afecta al Sistema de Alta Dirección Pública.
