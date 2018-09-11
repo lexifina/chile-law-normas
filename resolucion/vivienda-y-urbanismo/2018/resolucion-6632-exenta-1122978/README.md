@@ -1,0 +1,6 @@
+# Resolución 6632 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 709 EXENTA (V. Y U.), DE FECHA 8 DE FEBRERO DE 2018, EN EL SENTIDO QUE INDICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS, CORRESPONDIENTE AL PROCESO DE POSTULACIÓN DEL MES DE JULIO DEL LLAMADO A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE FAMILIAS CON VIVIENDAS EMPLAZADAS EN SUELOS SALINOS, DE LAS REGIONES DE ARICA Y PARINACOTA Y DE LA REGIÓN DE TARAPACÁ
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1122978&idVersion=2018-09-11>
+- Date: 2018-09-11 (LeyChile (BCN), versión «Única» vigente desde el 11 de septiembre de 2018 (2018-09-11); publicada en el Diario Oficial el 11 de septiembre de 2018, promulgada el 6 de septiembre de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
