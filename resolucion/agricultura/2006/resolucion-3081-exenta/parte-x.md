@@ -56,5 +56,5 @@ presentaciones y derivados
 presentaciones y derivados tales como
 Margarinas en diversas presentaciones y
 derivados.
-2.- En el caso de los productos incluidos en los números I, II y III no será exigible certificación sanitaria; no obstante deberá acompañarse certificación del Ministerio de Salud que acredite que son aptos para el consumo.
+2.- En el caso de los productos incluidos en los números I, II y III no será exigible certificación sanitaria.
 3.- Para el ingreso al país de los productos incluidos en los números IV, V, VI, VII y VIII, se deberá dar cumplimiento a las exigencias sanitarias específicas, lo que debe constar en la certificación sanitaria correspondiente, extendida por la autoridad sanitaria del país de origen.
