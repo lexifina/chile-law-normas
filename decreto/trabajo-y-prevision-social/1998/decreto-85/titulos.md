@@ -1,2 +1,0 @@
-Disposiciones Generales
-Artículos transitorios
