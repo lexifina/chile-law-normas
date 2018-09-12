@@ -1,0 +1,3 @@
+1°.- Modifícase la resolución exenta N° 74, de 19 de enero de 2018 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá, en el sentido de incluir en el resuelvo 1°, a continuación de la expresión "-por Avenida Costanera Arturo Prat entre acceso Puerto de Iquique hasta la Rotonda Eppido Lucano (ex Rotonda Chipana)", en un punto aparte lo siguiente:
+"Quedan excluidos de esta prohibición los camiones recolectores de desechos domiciliarios, camiones de tipo betoneros y camiones distribuidores de combustibles.".
+2°.- En lo no modificado, se mantiene vigente lo dispuesto en la resolución exenta N° 74, de 2018, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá.
