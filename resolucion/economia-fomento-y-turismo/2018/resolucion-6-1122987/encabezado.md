@@ -1,0 +1,13 @@
+DESIGNA REPRESENTANTE DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO EN COMITÉ NACIONAL PARA LAS MONTAÑAS (CNM)
+Núm. 6.- Santiago, 27 de junio de 2018.
+Visto:
+Lo dispuesto en la Ley N° 19.300, sobre Bases Generales del Medio Ambiente; Ley N° 20.423, que crea el Sistema Institucional para el Desarrollo del Turismo; Ley N° 21.053, de Presupuestos del sector público para el año 2018; en el decreto N° 108 de 21 de abril de 2014 , que crea el Comité Nacional para las Montañas; en el oficio N° 105 de 16 de abril de 2018, del Ministerio de Relaciones Exteriores; en la circular N° 154 de 30 de mayo de 2018, del Ministerio de Relaciones Exteriores, y en la resolución N° 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante decreto N° 108, de 21 de abril de 2014, se creó el Comité Nacional para las Montañas (CNM), cuya misión es asesorar al Ministro de Relaciones Exteriores y servir de instancia de coordinación a los distintos órganos del Estado e instituciones vinculados con el cumplimiento de los objetivos de la "Alianza para las Montañas".
+2. Que, uno de los objetivos de la "Alianza para las Montañas" es el mejoramiento de la calidad de vida de las poblaciones humanas en las montañas y la gestión sustentable de los ecosistemas montañosos.
+3. Que, el artículo 2° del decreto previamente citado, establece que el Comité estará integrado por representantes de determinadas instituciones y entidades, entre las cuales se encuentra el Ministerio de Economía, Fomento y Turismo.
+4. Que, asimismo, el artículo 3° del decreto N° 108 de 2014, señala que cada institución deberá designar un representante oficial y uno alterno, quien actuará en ausencia del oficial, nominado por la autoridad máxima de la institución.
+5. Que, en este contexto, mediante oficio N° 105 de 16 de abril de 2018, el Ministerio de Relaciones Exteriores solicitó informar el nombre del representante oficial y alterno, del Ministerio de Economía.
+6. Que, además, mediante Circular N° 154 de 30 de mayo de 2018, el Ministerio de Relaciones Exteriores extendió invitación a esta Secretaría de Estado para una Reunión General del Comité Nacional para las Montañas (CNM), con el objeto de retomar el trabajo interinstitucional propuesto en dicho marco.
+7. Que, en consecuencia, por todo lo anteriormente expuesto, resulta necesario dictar el presente acto administrativo con la finalidad de designar al representante oficial y al alterno, ante el Comité Nacional para las Montañas (CNM).
+Resuelvo:
