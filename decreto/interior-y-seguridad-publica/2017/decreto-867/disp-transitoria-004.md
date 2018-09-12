@@ -1,0 +1,1 @@
+Artículo cuarto transitorio: Las modificaciones dispuestas en los artículos sexto y octavo del presente decreto, sólo comenzarán a regir una vez que haya entrado en vigencia el cuerpo reglamentario contenido en el artículo primero de este decreto
