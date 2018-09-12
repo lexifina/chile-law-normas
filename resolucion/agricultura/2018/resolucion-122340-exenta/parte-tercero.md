@@ -1,0 +1,1 @@
+Tercero: El Director Regional de la Región de Ñuble creada en la presente resolución, tendrá todas las facultades establecidas en la ley N° 18.910 y sus modificaciones posteriores; asimismo, se le entenderán delegadas las facultades que por resolución de la Dirección Nacional, se hayan delegado genéricamente en las Direcciones Regionales.
