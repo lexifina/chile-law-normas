@@ -1,0 +1,1 @@
+Artículo séptimo: De los cables de conexión para transmisión de datos e información. Se deberán utilizar cables resistentes al agua, a la corrosión y seguridad eléctrica, para la transmisión de imágenes entre las cámaras de video y el DVR, en tiempo real, a larga distancia y sin ninguna pérdida.

@@ -1,0 +1,1 @@
+Artículo décimo: De la carcasa contenedora del DVR, UPS y GPS. La carcasa deberá ser de construcción resistente y poseer protección contra posibles impactos mecánicos, producto de las distintas actividades que se desarrollan en la nave.

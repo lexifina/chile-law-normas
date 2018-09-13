@@ -1,0 +1,2 @@
+Artículo quinto: Del Dispositivo de Posicionamiento Satelital Global o GPS. El GPS deberá estar integrado en el video grabador digital, de modo que permita calcular la posición geográfica en base a la constelación de satélites GPS con una frecuencia mínima de un segundo y un error referencial inferior a 50 metros.
+Además, deberá proporcionar un flujo de datos digital de tiempo, ubicación de la nave (Lat/Long), velocidad, rumbo y precisión de posición.
