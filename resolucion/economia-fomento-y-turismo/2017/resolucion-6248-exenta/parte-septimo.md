@@ -15,3 +15,4 @@ l) Política de mantenimiento de equipos.
 m) Verificación diaria y regular de las condiciones del tiempo y estado del mar (apreciación del cliente, evaluación de las condiciones meteorológicas y similares).
 n) Medios de comunicación (teléfono público más cercano, radio y otros).
 o) Procedimiento para el tratamiento de incidentes y accidentes.
+En todo aquello que no sea incompatible con lo dispuesto en la presente resolución, se deberá cumplir con los límites y obligaciones que se establecen en la cláusula 4.6 de la norma técnica vigente NCh2958 Of2005 en el desarrollo de la actividad guiada de Buceo Recreativo.
