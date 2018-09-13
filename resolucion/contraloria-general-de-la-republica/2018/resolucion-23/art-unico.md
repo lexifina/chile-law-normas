@@ -1,0 +1,2 @@
+Artículo único: Modifíquese la resolución Nº 1.002, de 2011 , de la Contraloría General de la República, que establece Organización y Atribuciones de las Contralorías Regionales, en el sentido de agregar en su artículo 9º la siguiente letra p):
+"Resolver las solicitudes de establecimiento de sistemas excepcionales de distribución de jornadas de trabajo y descansos, con sujeción al artículo 38, inciso séptimo, del Código del Trabajo".
