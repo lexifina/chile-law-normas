@@ -1,0 +1,2 @@
+Artículo noveno: Pantalla. La pantalla deberá estar conectada al DVR, y deberá permitir visualizar los registros de las cámaras instaladas a bordo, configurar los distintos dispositivos, alarmas y, en general, ver el estado de funcionamiento del DRI.
+La pantalla deberá ser compatible con la fuente de energía de las naves pesqueras y conexiones o puertos de interface del DVR y además, deberá mostrar el nivel en porcentaje (%) de espacio utilizado en el disco duro externo durante los viajes de pesca.
