@@ -1,8 +1,8 @@
-1. Modifícase la resolución exenta Nº 5.714 (V. y U.), de 2016 , en el sentido de incrementar el monto de Asistencia Técnica a 25 familias beneficiadas, según el siguiente detalle:
+1. Modifícase la resolución exenta Nº 5.714 (V. y U.), de 2016, en el sentido de incrementar el monto de Asistencia Técnica a 25 familias beneficiadas, según el siguiente detalle:
 .
 1.1 Reemplázase la tabla inserta en el punto resolutivo 4, por la siguiente:
 .
-2. Modifícase la resolución exenta Nº 5.726 (V. y U.), de 2016 , en el sentido de incrementar el monto de Asistencia Técnica a 41 familias según el siguiente detalle:
+2. Modifícase la resolución exenta Nº 5.726 (V. y U.), de 2016, en el sentido de incrementar el monto de Asistencia Técnica a 41 familias según el siguiente detalle:
 .
 .
 2.1 Reemplázase la tabla inserta en el punto resolutivo 2 por la siguiente:
