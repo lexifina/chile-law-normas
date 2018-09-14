@@ -1,0 +1,2 @@
+Por resolución exenta N° 3.224, de 7 de septiembre de 2018 de esta Subsecretaría, modifica resolución N° 1.503, de 2013 , reemplazando en ella los cuadros y datos que se indican en la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
+Amplía por 5 días hábiles el plazo para entregar y/o adecuar las intenciones de siembra del artículo 24 del DS N° 319, de 2001, de este Ministerio.
