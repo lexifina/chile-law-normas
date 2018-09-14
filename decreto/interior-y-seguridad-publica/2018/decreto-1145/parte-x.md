@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministra de Estado en la cartera de Educación, a doña Marcela Cubillos Sigall, RUN 6.370.431-8, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
