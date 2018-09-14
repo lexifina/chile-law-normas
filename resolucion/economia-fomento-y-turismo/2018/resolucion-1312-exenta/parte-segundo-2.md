@@ -1,0 +1,1 @@
+Segundo: De la vigencia. La presente resolución entrará en vigencia a contar de dos meses de su publicación en el Diario Oficial. Asimismo, la presente resolución deberá publicarse en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.
