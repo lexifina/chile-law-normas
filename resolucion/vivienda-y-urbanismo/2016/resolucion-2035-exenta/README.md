@@ -1,6 +1,6 @@
 # Resolución 2035 EXENTA de 2016, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DE SUBSIDIOS AL 15 DE FEBRERO DE 2016, DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS SEGÚN LO DISPUESTO EN LA RESOLUCIÓN Nº 333 EXENTA (V. Y U.), DE 2016, CORRESPONDIENTE AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1089129&idVersion=2016-06-16>
-- Date: 2016-06-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de junio de 2016 (2016-06-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1089129&idVersion=2018-09-14>
+- Date: 2018-09-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de septiembre de 2018 (2018-09-14))
 - Text layer: html
 - Units: full text (no article headings found)
