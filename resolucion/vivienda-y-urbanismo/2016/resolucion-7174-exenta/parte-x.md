@@ -16,7 +16,7 @@ Julio 65
 Agosto 15
 Complementaria Agosto 896
 1° quincena septiembre 54
-2° quincena septiembre 32
-TOTAL 1.162
+2° quincena septiembre 52
+TOTAL 1.182
 5.- Fíjase el monto de recursos comprometidos para el financiamiento de subsidios de reparación del Programa de Protección al Patrimonio Familiar, Título II, para la atención de los postulantes seleccionados a que se refiere el resuelvo 1, según la siguiente tabla:
 .
