@@ -1,0 +1,5 @@
+1.- Déjase sin efecto el decreto alcaldicio Sección 1ª Nº 3.904 de 30 mayo de 2018 , que declaró "Propiedad Abandonada", la vivienda ubicada en Martín de Zamora Nº 6181, comuna de Las Condes, Rol 1056-101, de propiedad del Sr. Santiago Tobar Valenzuela, RUT: 4.750.651-4, con domicilio desconocido.
+2.- Lo anterior se debe a que el dueño de la vivienda ha procedido a realizar la limpieza de la propiedad, lo anterior verificado por profesionales del Departamento Inspección de la DOM.
+3.- Notifíquese al Servicio de Impuestos Internos, para dejar sin efecto el cumplimiento de lo dispuesto en el artículo 8 de la Ley Nº 17.235 sobre impuesto territorial y de la aplicación de multa a beneficio municipal del 5% calculado sobre el avalúo fiscal, de conformidad al artículo 58 bis de la Ley de Rentas Municipales.
+4.- Publíquese el presente decreto en el Diario Oficial, los días 1º o 15 de cada mes o al día siguiente, si fuese inhábil.
+5.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
