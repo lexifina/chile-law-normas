@@ -1,5 +1,5 @@
-Introdúcense las siguientes modificaciones al DS Nº 4, de 7 de enero de 1994, del Ministerio de Transportes y Telecomunicaciones , que establece Normas de Emisión de Contaminantes Aplicables a los Vehículos Motorizados y Fija los Procedimientos para su Control:
-Artículo primero.- Reemplácese la letra b.2) del artículo 3º , por la siguiente:
+Introdúcense las siguientes modificaciones al DS Nº 4, de 7 de enero de 1994, del Ministerio de Transportes y Telecomunicaciones, que establece Normas de Emisión de Contaminantes Aplicables a los Vehículos Motorizados y Fija los Procedimientos para su Control:
+Artículo primero.- Reemplácese la letra b.2) del artículo 3º, por la siguiente:
 b.2) La opacidad en flujo parcial medida en los vehículos Diésel, en el ensayo de aceleración libre, en todo el territorio nacional, deberá ser inferior o igual al valor que, en la tabla siguiente se indica:
 TIPO DE VEHÍCULO Coeficiente
 de Extinción
@@ -77,7 +77,7 @@ Nº 54, de 1994, ambos del Ministerio de 2.5
 Transportes y Telecomunicaciones y cuya
 primera inscripción en el Registro de
 Vehículos Motorizados se haya solicitado
-hasta el 28 de marzo de 2013.
+hasta el 28 de septiembre de 2013.
 Vehículos motorizados livianos y medianos no
 afectos al cumplimiento de la norma de emisión
 establecida en el DS Nº 211, de 1991, o al DS 2.8
@@ -91,6 +91,6 @@ Ministerio de Transportes y
 Telecomunicaciones inscritos y cuya primera
 inscripción en el Registro de Vehículos
 Motorizados se haya solicitado a partir
-del 29 de marzo de 2013.
-Artículo segundo.- Reemplácese el inciso final del artículo 3º , por el siguiente:
+del 29 de septiembre de 2013.
+Artículo segundo.- Reemplácese el inciso final del artículo 3º, por el siguiente:
 "La medición de opacidad en flujo parcial medida en el ensayo de aceleración libre, será obligatoria para los vehículos con motor Diésel que circulen en todo el país.".
