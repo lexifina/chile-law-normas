@@ -1,0 +1,2 @@
+1° Desígnase, a contar del 3 de junio de 2018, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años, al Sr. Francisco Mac-Kay Imboden, Capitán de Corbeta, cédula nacional de identidad N° 12.882.895-8, en representación del Comandante en Jefe de la Armada.
+2° Déjase constancia que el Sr. Francisco Mac-Kay Imboden, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
