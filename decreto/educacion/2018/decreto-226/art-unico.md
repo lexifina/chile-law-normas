@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Fernando Marcelo Coloma Amaro, RUN N° 6.490.842-1, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Talca.
