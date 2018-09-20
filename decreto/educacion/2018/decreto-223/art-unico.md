@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Omar Leonel Jara Aravena, RUN Nº 9.078.072-7, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso.
