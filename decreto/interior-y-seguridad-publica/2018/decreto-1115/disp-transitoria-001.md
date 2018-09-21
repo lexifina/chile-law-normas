@@ -1,0 +1,2 @@
+Artículo único transitorio: Considerando lo dispuesto en el artículo 16 de la ley Nº 21.033, que crea la Región de Ñuble, en su caso, los códigos únicos territoriales establecidos en el artículo segundo de este decreto, entrarán en vigencia el día 6 de septiembre de 2018.
+En el tiempo que medie entre la publicación del presente decreto y el 5 de septiembre de 2018, las comunas y provincias que componen dicha región mantendrán los códigos únicos territoriales que se indican a continuación:
