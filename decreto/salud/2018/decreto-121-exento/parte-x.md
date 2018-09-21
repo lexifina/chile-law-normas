@@ -1,0 +1,2 @@
+1.- Modifícase la resolución N° 25, de 27 de enero de 1984, del Ministerio de Salud, que determina y clasifica los establecimientos asistenciales del Servicio de Salud Osorno, en el resuelvo 1° letra A), en cuanto a la denominación del Hospital Misión San Juan de la Costa, la que cambia por la de "Hospital Futa Srüka Lawenche Kunko Mapu Mo".
+2.- El presente decreto entrará en vigencia a contar de la fecha de su total tramitación.
