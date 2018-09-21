@@ -1,0 +1,1 @@
+Artículo único: Nómbrese, a contar del 2 de mayo de 2018, a don Sebastián Iglesias Sichel Ramírez, cédula nacional de identidad Nº 10.273.010-0, en el cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción, quien, por razones de buen servicio, deberá asumir sus funciones sin esperar la total tramitación de este acto administrativo.
