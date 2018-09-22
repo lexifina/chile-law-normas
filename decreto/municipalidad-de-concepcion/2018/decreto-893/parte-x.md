@@ -1,0 +1,1 @@
+Apruébese Plano PL-DET-07/2018, correspondiente a Plano de Detalle de Vías Bonilla Norte, Torres de Andalién y Costanera Andalién Sur, según lo establecido en Art. 28 bis de Ley General de Urbanismo y Construcciones .
