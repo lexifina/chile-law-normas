@@ -1,0 +1,4 @@
+1.- El retiro del cierre ubicado en el bien nacional de uso público en calle Los Caities esquina Muñoz Gamero, en un plazo de 30 días a contar de la notificación del presente acto, retirando todos los elementos relacionados a dicho elemento.
+2.- El retiro del cierre será de costo exclusivo de quien resulte ser el o los responsables de su instalación ilegal, con domicilio en el Conjunto Lago Chungará, comuna de Recoleta.
+3.- Los propietarios y/o moradores del conjunto, deberán adoptar mientras se proceda al retiro, todas las medidas precautorias que garanticen la seguridad a los predios vecinos y vía pública, los que deberán ser informados previamente a la Dirección de Obras Municipales.
+4.- Notifíquese de la presente resolución a los propietarios del área descrita por el sector cerrado a través de publicación en el Diario Oficial para conocimiento público de lo decretado.
