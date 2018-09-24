@@ -1,0 +1,3 @@
+MODIFICA LA LEY Nº 8.946, QUE FIJA TEXTO DEFINITIVO DE LAS LEYES DE PAVIMENTACIÓN COMUNAL, EN MATERIA DE EJECUCIÓN DE OBRAS PROVISORIAS DE EMERGENCIA POR PARTE DE LOS MUNICIPIOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al proyecto de ley originado en una moción de los H. Diputados señores Leonardo Soto Ferrada, René Manuel García García, Carlos Abel Jarpa Wevar e Iván Norambuena Farías, de las H. Diputadas señoras Jenny Álvarez Vera, Maya Fernández Allende y Alejandra Sepúlveda Órbenes, y los exdiputados señores Claudio Arriagada Macaya, Guillermo Ceroni Fuentes y Jaime Pilowsky Greene,
+Proyecto de ley:
