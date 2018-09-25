@@ -1,0 +1,1 @@
+Artículo segundo.- Los traspasos que se disponen conforme al artículo anterior, se harán efectivos una vez que entre en vigencia la ley Nº 21.033, conforme a lo prescrito en su artículo 16 o a contar de la fecha de publicación de este decreto con fuerza de ley si esta última fuera posterior.
