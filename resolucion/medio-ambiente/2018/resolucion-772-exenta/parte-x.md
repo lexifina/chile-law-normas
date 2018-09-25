@@ -1,0 +1,2 @@
+1. Oficialícese la designación en representación del Servicio Nacional de Pesca y Acuicultura en el Comité de Clasificación de Especies del señor Ricardo Sáez Palma como integrante titular y del señor Christian Sánchez Medina como integrante suplente.
+2. Oficialícese la designación en representación de la Corporación Nacional Forestal en el Comité de Clasificación de Especies del señor Ricardo Andrés Díaz Silva como integrante titular y del señor Moisés Patricio Grimberg Pardo como integrante suplente.
