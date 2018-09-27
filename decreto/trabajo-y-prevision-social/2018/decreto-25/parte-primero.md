@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 15 de marzo de 2018, a don Mauricio Peñaloza Cifuentes, abogado, Rut Nº 10.545.922-K, en el cargo de Director del Trabajo, grado 1º de la escala de remuneraciones del decreto ley Nº 3.551, de 1980, Jefe Superior del Servicio, en calidad de titular, en virtud de lo señalado en el artículo trigésimo sexto bis antes citado.
