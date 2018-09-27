@@ -1,0 +1,1 @@
+Tercero: Se deja constancia que por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, sin necesidad de esperar la total tramitación del presente decreto.
