@@ -1,0 +1,1 @@
+Artículo tercero.- Las obligaciones establecidas en la presente ley, salvo lo dispuesto en el inciso segundo del artículo primero transitorio, entrarán en vigencia a partir de la publicación y vigencia de los decretos tarifarios que incorporen los mayores costos en la prestación del servicio público eléctrico asociados a las exigencias de esta ley.".
