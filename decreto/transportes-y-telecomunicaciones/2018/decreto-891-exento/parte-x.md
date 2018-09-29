@@ -1,0 +1,1 @@
+Certifícase, de conformidad con lo dispuesto en el artículo 23°, número 1, de la ley, la extinción de la concesión de Radiodifusión Sonora Comunitaria Ciudadana individualizada en la letra k) de los Vistos.
