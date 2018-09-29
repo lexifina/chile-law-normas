@@ -13,8 +13,7 @@ Además de lo anterior, las comunidades de copropietarios deben cumplir con las 
 5.- Al momento de su presentación en la Seremi, el Expediente deberá contener los siguientes antecedentes:
 a) Ficha de Presentación de la Copropiedad.
 b) Ficha de Diagnóstico Constructivo firmado por un Ingeniero Civil o Ingeniero Constructor. Este diagnóstico debe abordar la calidad de suelo salino, calidad y cumplimiento normativo de instalaciones sanitarias respecto a la Norma Chilena NCh3394/2016, antigüedad del condominio y afectación de elementos estructurales por asentamiento de suelo por disolución de sales o socavones.
-c) Proyecto de nuevas instalaciones sanitarias en cumplimiento a la Norma Chilena NCh3394/2016, firmadas por un instalador sanitario acorde al perfil definido en el RIDAA (Reglamento de Instalaciones Domiciliarias de Agua Potable y de Alcantarillado) y registro de la SISS (Superintendencia de Servicios Sanitarios).
-d) Ficha de Diagnóstico Socio jurídico, firmado por un profesional perteneciente al ámbito de las Ciencias Sociales.
+c) Eliminado.
 e) Plano del Conjunto Habitacional, archivado en el Conservador de Bienes Raíces respectivo. Si por caso fortuito o de fuerza mayor, debidamente justificado, dicho plano no se encontrara en el archivo, excepcionalmente se podrá acompañar un plano visado por el Director de Obras Municipales. De presentarse expedientes de copropiedades pertenecientes al mismo Conjunto Habitacional, se podrá adjuntar una sola copia de este documento, singularizando cada una de las copropiedades representadas.
 f) Carta firmada por los ocupantes regulares de las viviendas, que representen, a lo menos al 60% de las unidades de la copropiedad postulante, en la que declaren conocer y aceptar los alcances del programa, los antecedentes del Expediente, el diagnóstico y la priorización de partidas entregados por la Municipalidad, la PSAT, el Serviu o la Seremi, según corresponda.
 g) Certificado que acredite la condición de Condominio de Vivienda Social o Vivienda Social, otorgado por la Dirección de Obras Municipales, o bien, el Certificado de Recepción de Obras, cuando en él se indique expresamente la condición de Condominio de Vivienda Social o que las viviendas fueron construidas o financiadas por Serviu o sus antecesores legales. Alternativamente, podrá utilizarse cualquier documento oficial que indique que las viviendas fueron construidas o financiadas por Serviu o sus antecesores legales.
@@ -25,7 +24,12 @@ k) Contrato o compromiso con un PSAT, firmado por el representante legal de la c
 1) Los expedientes deberán presentarse con la totalidad de los documentos señalados. De no ser así, serán devueltos al respectivo PSAT.
 6.- Las comunidades de copropietarios que cumplan con los requisitos y antecedentes enunciados en los resuelvo 2, 4 y 5 de la presente resolución exenta, serán certificadas por la Seremi como copropiedades objeto del presente llamado, mediante resolución, habilitándolas para la postulación al subsidio.
 7.- Los postulantes serán seleccionados por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo (Seremi), mediante resoluciones, a partir de los procesos dispuestos para ese fin, de acuerdo a los siguientes plazos:
-.
+Hitos del proceso Fecha
+Plazo máximo de calificación 5 de noviembre de 2018
+de proyectos Serviu
+Período de digitalización en 6 al 9 de noviembre de 2018
+Sistema Rukan
+Plazo máximo de selección 30 de noviembre de 2018
 El proceso de selección empleará las etapas que describe el Párrafo XI, del DS Nº 255 (V. y U.), de 2006, y únicamente podrán digitarse en el Sistema RUKAN los proyectos previamente calificados por Serviu.
 El PSAT estará encargado de presentar al Serviu la correspondiente Carpeta del Proyecto dentro de los plazos estipulados para ello, la cual deberá contener el conjunto de antecedentes técnicos, jurídicos, sociales y administrativos señalados en el Anexo 1 de esta resolución, con el objeto de que Serviu efectúe su revisión.
 Una vez sancionada la resolución de selección correspondiente, la Seremi deberá publicar un extracto de las resoluciones en el Diario Oficial. En tanto, Serviu, mediante un aviso en al menos un periódico de circulación regional, pondrá en conocimiento de los postulantes el lugar y la fecha en que serán publicadas las nóminas de los proyectos y beneficiarios seleccionados.
