@@ -1,0 +1,1 @@
+Artículo noveno: Notifíquese la presente resolución a las instituciones de educación superior adscritas al Programa de Acceso a la Educación Superior, al Sistema Único de Admisión del Consejo de Rectores de Universidades Chilenas y al Departamento de Evaluación, Medición y Registro Educacional de la Universidad de Chile.
