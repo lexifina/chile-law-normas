@@ -1,0 +1,1 @@
+Artículo único: Fíjanse los ámbitos de competencia territorial de los Servicios Locales de la segunda etapa de instalación a que se refiere el inciso tercero del artículo sexto transitorio de la ley N° 21.040 .
