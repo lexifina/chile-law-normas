@@ -1,0 +1,1 @@
+Artículo quinto: Los cupos del Programa deberán ser distribuidos en proporción a las vacantes de primer año de las carreras y programas de admisión regular ofertadas por las Instituciones de educación superior para el año respectivo. Asimismo, deberá tenerse en consideración la viabilidad de implementar el componente de Acompañamiento en la Educación Superior.
