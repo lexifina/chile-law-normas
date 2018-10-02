@@ -776,102 +776,62 @@ aumentarse el coeficiente de ocupación del suelo
 hasta 0.7 en los dos primeros pisos.
 . ZM-6 - ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
 USOS PERMITIDOS:
-VIVIENDA UNIFAMILIAR, MULTIFAMILIAR
-HOSPEDAJE RESIDENCIA ESTUDIANTES Y ADULTO MAYOR
--- ÁREAS VERDES
--- ESPACIO PÚBLICO
--- EQUIPAMIENTO:
-CLASES:
-CIENTÍFICO ESTABLECIMIENTOS DE INVESTIGACIÓN, DIVULGACIÓN
-Y FORMACIÓN CIENTÍFICA.
-COMERCIO CENTROS COMERCIALES, LOCALES COMERCIALES,
-HOSTERÍAS, RESIDENCIALES, HOSPEDERÍAS,
-RESTAURANTES, FUENTES DE SODA.
-CULTO Y CULTURA TEMPLOS, PARROQUIAS, CAPILLAS, BIBLIOTECAS,
-AUDITORIOS, CASA DE LA CULTURA.
-DEPORTES GIMNASIOS, CENTROS DE CULTURA FÍSICA,
-MULTICANCHAS.
-EDUCACIÓN LICEOS, ACADEMIAS, INSTITUTOS, COLEGIOS, ESCUELAS
-BÁSICAS, JARDINES, INFANTILES, PARVULARIOS,
-ESCUELAS ESPECIALES.
-ESPARCIMIENTO CLUBES SOCIALES.
-SALUD CLÍNICAS, POSTAS, CONSULTORIOS, HOGAR DE
-ANCIANOS, CASAS DE REPOSO.
-SEGURIDAD COMISARÍAS, TENENCIAS, RETENES, CUARTEL DE
-BOMBEROS.
-SERVICIOS SERVICIOS PROFESIONALES: DE UTILIDAD PÚBLICA,
-OFICINAS, PROFESIONALES, SERVICIOS ARTESANALES:
-PANADERÍAS, PELUQUERÍA, TALLERES DE MODAS,
-JOYERÍA, COMPUTACIÓN Y ARTÍCULOS ELECTRÓNICOS.
-SOCIAL SEDE SOCIAL, JUNTAS DE VECINOS, CENTROS DE
-MADRES, CENTROS ABIERTOS.
+. RESIDENCIAL
+.
+. ÁREAS VERDES - ESPACIO PÚBLICO.
+. EQUIPAMIENTO:
+TIPOS:
+.
 USOS PROHIBIDOS:
-. EQUIPAMIENTOS:
-. Comercio: Mall, grandes tiendas, supermercados, tabernas, bares, cabaret, discoteques, pubs, peñas, estaciones de servicio automotor, depósito y venta de gas y materiales de construcción.
-. SALUD: HOSPITALES.
+. EQUIPAMIENTOS
+TIPOS:
+.
 . ACTIVIDADES PRODUCTIVAS:
-. Industrial de todo tipo, talleres y almacenamiento.
-. Talleres molestos calificados por Minsal.
-. Plantas de revisión técnica
-. Talleres mecánicos, bodegas de mercaderías y aparcaderos de vehículos motorizados.
-. INFRAESTRUCTURA
-. Infraestructura de transporte: Terminales de buses, rodoviarios y paraderos de taxis en cualquiera de sus modalidades.
+. INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
+. INFRAESTRUCTURA:
+. TRANSPORTES
+. SANITARIA
+. ENERGÉTICA
+. TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
 CUADRO DE NORMAS URBANÍSTICAS:
+Vivienda:
+.
+Equipamiento:
 .
 LOTEOS Y SUBDIVISIONES:
-Superficie Subdivisión Predial mínima (M2) 300
+.
 DISPOSICIONES COMPLEMENTARIAS:
--- Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26° de esta misma Ordenanza (AR-2).
--- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26° de esta misma Ordenanza (AR-3).
-. ZM-7 - ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
+- Densidad bruta máxima: 650 hab/ha.
+- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la Ordenanza Local del P.R.C. de Macul (AR-3).
+ZM-7 ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
 USOS PERMITIDOS:
--- RESIDENCIAL
-VIVIENDA UNIFAMILIAR, MULTIFAMILIAR
-HOSPEDAJE RESIDENCIA ESTUDIANTES Y ADULTO MAYOR
--- ÁREAS VERDES
--- ESPACIO PÚBLICO
--- EQUIPAMIENTO:
-CLASES:
-CIENTÍFICO ESTABLECIMIENTOS DE INVESTIGACIÓN,
-DIVULGACIÓN Y FORMACIÓN CIENTÍFICA.
-COMERCIO CENTROS COMERCIALES, LOCALES COMERCIALES,
-HOSTERÍAS, RESIDENCIALES, HOSPEDERÍAS,
-RESTAURANTES, FUENTES DE SODA.
-CULTO Y CULTURA TEMPLOS, PARROQUIAS, CAPILLAS, BIBLIOTECAS,
-AUDITORIOS, CASA DE LA CULTURA.
-DEPORTES GIMNASIOS, CENTROS DE CULTURA FÍSICA.
-EDUCACIÓN LICEOS, ACADEMIAS, INSTITUTOS, COLEGIOS,
-ESCUELAS BÁSICAS, JARDINES, INFANTILES,
-PARVULARIOS, ESCUELAS ESPECIALES.
-ESPARCIMIENTO CLUBES SOCIALES.
-SALUD CLÍNICAS, CONSULTORIOS, HOGAR DE ANCIANOS,
-CASAS DE REPOSO.
-SEGURIDAD COMISARÍAS, TENENCIAS, RETENES, CUARTEL DE
-BOMBEROS.
-SERVICIOS SERVICIOS PROFESIONALES: DE UTILIDAD PÚBLICA,
-OFICINAS PROFESIONALES, SERVICIOS ARTESANALES:
-PANADERÍAS, PELUQUERÍA, TALLERES DE MODAS,
-JOYERÍA, COMPUTACIÓN Y ARTÍCULOS ELECTRÓNICOS.
-SOCIAL SEDE SOCIAL, JUNTAS DE VECINOS, CENTROS DE
-MADRES, CENTROS ABIERTOS.
+. RESIDENCIAL
+.
+. ÁREAS VERDES - ESPACIO PÚBLICO.
+. EQUIPAMIENTO:
+TIPOS:
+.
 USOS PROHIBIDOS:
-. EQUIPAMIENTOS:
-. Comercio: Mall, grandes tiendas, supermercados, tabernas, bares, cabaret, discoteques, pubs, peñas, estaciones de servicio automotor, depósito y venta de gas y materiales de construcción.
-. Salud: Hospitales.
+. EQUIPAMIENTOS
+TIPOS:
+.
 . ACTIVIDADES PRODUCTIVAS:
-. Industrial de todo tipo, talleres y almacenamiento.
-. Talleres molestos calificados por Minsal.
-. Plantas de revisión técnica
-. Talleres mecánicos, bodegas de mercaderías y aparcaderos de vehículos motorizados
+. INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
 . INFRAESTRUCTURA
-. Infraestructura de transporte: terminales de buses, rodoviarios y paraderos de taxis en cualquiera de sus modalidades.
+. TRANSPORTES
+. SANITARIA
+. ENERGÉTICA
+. TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
 CUADRO DE NORMAS URBANÍSTICAS:
+Vivienda:
+.
+Equipamiento:
 .
 LOTEOS Y SUBDIVISIONES:
-Superficie Subdivisión Predial mínima (M2) 300
+.
 DISPOSICIONES COMPLEMENTARIAS:
--- Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26° de esta misma Ordenanza (AR-2).
--- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26° de esta misma Ordenanza (AR-3).
+- Densidad bruta máxima: 450 hab/ha.
+- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la Ordenanza Local del P.R.C. de Macul (AR-3).
 ZR-6 - ZONA RESIDENCIAL, DENSIDAD BAJA
 Usos permitidos:
 v RESIDENCIAL,
@@ -969,6 +929,33 @@ DISPOSICIONES COMPLEMENTARIAS:
 -- Los dos pisos de altura indicados, incluyen éstos más la mansarda, la que deberá corresponder a la habilitación de la techumbre, considerándose ésta como un piso más, debiendo cumplir con todo el resto de la reglamentación.
 -- Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26º de la ordenanza local del P.R.C de Macul. (AR-2).
 -- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la ordenanza local del P.R.C. de Macul. (AR-3).
+ZR-8 - ZONA RESIDENCIAL, DENSIDAD BAJA
+USOS PERMITIDOS:
+. RESIDENCIAL
+.
+. ÁREAS VERDES - ESPACIO PÚBLICO.
+. EQUIPAMIENTO:
+TIPOS:
+.
+USOS PROHIBIDOS:
+. EQUIPAMIENTOS
+TIPOS:
+.
+. ACTIVIDADES PRODUCTIVAS:
+. INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
+. INFRAESTRUCTURA:
+. TRANSPORTES
+. SANITARIA
+. ENERGÉTICA
+. TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
+CUADRO DE NORMAS URBANÍSTICAS:
+.
+LOTEOS Y SUBDIVISIONES:
+.
+DISPOSICIONES COMPLEMENTARIAS:
+- Densidad bruta máxima: 100 hab/ha.
+- Los dos pisos de altura indicados, incluyen éstos más la mansarda, la que deberá corresponder a la habilitación de la techumbre, considerándose ésta como un piso más, debiendo cumplir con todo el resto de la reglamentación.
+- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la Ordenanza Local del P.R.C. de Macul (AR-3).
 ZI e - ZONA INDUSTRIAL EXCLUSIVA
 Usos permitidos:
 v INDUSTRIAL, ALMACENAMIENTO Y ACTIVIDADES DE
@@ -1510,6 +1497,28 @@ Usos prohibidos:
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
 12.
+ZE-C - ZONA DE EQUIPAMIENTO COMUNAL
+USOS PERMITIDOS:
+. ÁREAS VERDES - ESPACIO PÚBLICO.
+. EQUIPAMIENTO:
+TIPOS:
+.
+USOS PROHIBIDOS:
+. RESIDENCIA
+. EQUIPAMIENTOS
+TIPOS:
+.
+. ACTIVIDADES PRODUCTIVAS:
+. INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
+. INFRAESTRUCTURA:
+.TRANSPORTES
+. SANITARIA
+. ENERGÉTICA
+. TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
+CUADRO DE NORMAS URBANÍSTICAS:
+.
+LOTEOS Y SUBDIVISIONES:
+.
 ZE-d ZONAS DE Equipamiento ReCREACIONAL y dePORTIVO
 Corresponde a las siguientes:
 * Estadio Monumental David Arellano.
