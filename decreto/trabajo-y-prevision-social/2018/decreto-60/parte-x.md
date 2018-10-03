@@ -1,0 +1,3 @@
+1. Acéptese, a contar del día 11 de marzo de 2018, la renuncia voluntaria de doña Regina Clark Medina, cédula nacional de identidad N° 6.201.037-1, como Abogado integrante de la Comisión Médica de Reclamos de Accidentes del Trabajo y Enfermedades Profesionales.
+2. Desígnese a doña María Carolina Vargas Viancos, abogado, cédula nacional de identidad N° 7.413.410-6, como Abogado integrante de la Comisión Médica de Reclamos de Accidentes del Trabajo y Enfermedades Profesionales, por el período de cuatro años, a contar de la presente fecha.
+3. Por razones de buen desempeño la persona designada deberá asumir sus funciones sin esperar la total tramitación de este decreto.
