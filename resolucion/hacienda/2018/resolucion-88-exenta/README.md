@@ -1,0 +1,6 @@
+# Resolución 88 EXENTA de 2018, Ministerio de Hacienda: ARTÍCULOS 3, 10, 11, 14, 21, 38, 58, 59, 60, 62, 63, 74, 79, 82 Y 101 DE LA LEY SOBRE IMPUESTO A LA RENTA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1123581&idVersion=2018-10-04>
+- Date: 2018-10-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de octubre de 2018 (2018-10-04); publicada en el Diario Oficial el 4 de octubre de 2018, promulgada el 28 de septiembre de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
