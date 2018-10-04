@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Sergio Mariano Ruiz-Esquide Jara, RUN Nº 2.880.094-0, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación.
