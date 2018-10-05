@@ -1,0 +1,4 @@
+1.- Acéptase, a contar del 1 de abril de 2018, la renuncia no voluntaria de don Andrés Romero Celedón, abogado, cédula nacional de identidad N° 14.417.464-K, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, afecto al Sistema de Alta Dirección Pública.
+2.- Déjase presente que la persona antes citada no se encuentra sujeta a investigación sumaria o sumario administrativo.
+3.- Déjase presente que de conformidad a lo dispuesto en el inciso segundo del artículo quincuagésimo octavo de la ley N° 19.882, el señor Andrés Romero Celedón tendrá derecho a percibir la indemnización contemplada en el artículo 154 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley N° 18.834, Estatuto Administrativo, del Ministerio de Hacienda.
+4.- El gasto que demande este decreto se imputará al presupuesto de la Comisión Nacional de Energía para el año 2018.
