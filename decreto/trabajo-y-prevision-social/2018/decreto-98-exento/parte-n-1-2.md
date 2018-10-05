@@ -1,0 +1,1 @@
+1º.- Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, al momento de la aprobación del presente Reglamento y que hayan sido electos por votación abierta, permanecerán en el Consejo Administrativo hasta el término de su período.
