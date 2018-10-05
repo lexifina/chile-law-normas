@@ -1,0 +1,2 @@
+Deléganse las facultades propias del Superintendente de Pensiones que suscribe para realizar todos los actos de instrucción en el ámbito de un proceso de fiscalización e investigación de las Entidades de Asesoría Previsional y los Asesores Previsionales del DL Nº 3.500, de 1980, previos a la resolución sancionatoria, en el Intendente de Fiscalización de Prestadores Públicos y Privados, señor Jorge Ricardo Mastrangelo, o en quien lo subroga en su cargo.
+La presente resolución exenta de delegación de facultades entrará en vigencia una vez publicada en el Diario Oficial.
