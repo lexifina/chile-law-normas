@@ -1,0 +1,1 @@
+Artículo segundo: El presente decreto entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial, sin perjuicio de que, conforme lo dispuesto en el artículo duodécimo transitorio de la ley N° 20.936, los valores establecidos en él tendrán una vigencia que se extenderá desde el 1 de enero de 2018 hasta el 31 de diciembre de 2019.
