@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a doña Paola Beatriz del Carmen Vidal Vergara, abogada, Rut Nº 10.441.700-0, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social Metropolitana, grado 4º EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Santiago.
