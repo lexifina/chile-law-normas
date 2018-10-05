@@ -1,0 +1,1 @@
+Primero: Nómbrase, desde el 20 hasta el 28 de marzo de 2018, a don Javier Andrés Valenzuela Clavero, abogado, RUT N° 10.932.009-9, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Valparaíso, en grado 4° EUS, planta del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de Valparaíso.
