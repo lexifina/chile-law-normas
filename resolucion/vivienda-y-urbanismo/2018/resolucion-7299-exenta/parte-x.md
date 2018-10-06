@@ -1,0 +1,1 @@
+Remplázase el inciso segundo del Resuelvo 2, de la resolución exenta N° 1.484 (V. y U.) de 2018 , y sus modificaciones, citada en la letra b) de los Visto, por el siguiente "Sólo podrán participar de estas selecciones las familias con proyectos calificados hasta el último día hábil del mes de abril y hasta el 12 de octubre.".
