@@ -5,7 +5,7 @@ Parrafo 1°: Disposiciones Generales
 1.3. Proyectos de Acondicionamiento Térmico de la Vivienda, los que se regirán por lo señalado en el resuelvo 6 de esta resolución exenta.
 1.4. Proyectos de Acondicionamiento Térmico de la Vivienda para viviendas emplazadas en zonas de las comunas vinculadas a los Planes de Descontaminación Atmosférica (PDA) a que se refieren los decretos citados en los Vistos d), e), f), g), h), i) y j) de la presente resolución, excepto en la Región de O'Higgins, donde sólo se abordarán las comunas o partes de éstas emplazadas en la zona térmica 3, los que se regirán por lo señalado en el resuelvo 7 de esta resolución exenta.
 2. Los cierres de las postulaciones de este llamado serán los meses de abril y septiembre, pudiendo cada Serviu definir en cuáles de estas selecciones participará.
-Sólo podrán participar de estas selecciones las familias con proyectos calificados hasta el último día hábil del mes correspondiente al cierre de postulación.
+Sólo podrán participar de estas selecciones las familias con proyectos calificados hasta el último día hábil del mes de abril y hasta el 12 de octubre.
 En el caso de Proyectos de Acondicionamiento Térmico de Viviendas para viviendas ubicadas en zonas con Planes de Descontaminación Atmosférica, además de las postulaciones en las fechas señaladas precedentemente, podrán postular en los meses de agosto y octubre, los proyectos de este tipo que estén calificados antes del último día hábil del mes correspondiente al cierre de la postulación.
 3. Los montos por tipo de proyecto para cada región serán los que se indican en la tabla inserta a continuación:
 Primera selección llamado
