@@ -1,0 +1,2 @@
+Modifícase el Resuelvo 1 de la resolución exenta N° 4.126 (V. y U.), de 2018 , que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011 y sus modificaciones, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos, en el siguiente sentido:
+Donde dice "27 de septiembre", debe decir "2 de octubre".
