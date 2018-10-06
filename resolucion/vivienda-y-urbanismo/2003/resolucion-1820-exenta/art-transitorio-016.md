@@ -1,0 +1,1 @@
+Artículo 16º Transitorio: Durante el año 2018 la recepción de postulaciones municipales en el Servicio de Vivienda y Urbanización para participar en el 28º Proceso de Selección de Proyectos tendrá como fecha de cierre el día martes 16 de octubre.
