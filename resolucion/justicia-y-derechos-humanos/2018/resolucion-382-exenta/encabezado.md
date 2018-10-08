@@ -1,0 +1,14 @@
+SUPRIME LA OFICINA DE NEHUENTÚE, ANEXA TERRITORIO DE SU COMPETENCIA A LA CIRCUNSCRIPCIÓN DE CARAHUE, COMUNA DEL MISMO NOMBRE, REGIÓN DE LA ARAUCANÍA Y MODIFICA LÍMITES DE LA CIRCUNSCRIPCIÓN OFICINA DE CARAHUE, REGIÓN DE LA ARAUCANÍA
+Santiago, 25 de septiembre de 2018.- Hoy se resolvió lo que sigue:
+Núm. 382 exenta.
+Vistos:
+Lo dispuesto en los artículos 7º letra t) y 21 y 22 de la Ley Nº 19.477 , Orgánica del Servicio de Registro Civil e Identificación; lo informado por el Encargado de Operaciones de la Dirección Regional de la Araucanía de la época, señor Jacob Cid Rivera, mediante e-mail de fecha 22 de mayo del 2018; oficio Ord. Nº 1354, del instituto Nacional de Estadísticas, de fecha 24 de agosto de 2018, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1.- Que, con fecha 22 de agosto de 2011, a través de resolución exenta Nº 3.459 , de la Dirección Nacional del Servicio, la Oficina del Servicio de Registro Civil e Identificación de Nehuentúe, fue suprimida producto de las bajas actuaciones experimentadas los tres años anteriores a la de su cierre.
+No obstante lo anterior, con posterioridad, a través de resolución exenta Nº 4.892, de fecha 3 diciembre de 2011 , dicho acto administrativo fue dejado sin efecto.
+2.- Que, la oficina de Nehuentúe dejó de funcionar el 22 de junio de 2015, fecha en que mediante resolución exenta Nº 72, se trasladaron los registros de nacimiento, matrimonio y defunción, a la oficina de Nueva Imperial. Ello, en atención a las malas condiciones estructurales en que se encontraba la oficina de Nehuentúe, lo que impedía un adecuado resguardo de sus registros, perjudicando tanto la atención de nuestros/as usuarios/as como el bienestar de los/as funcionarios/as, sumado ello a la ausencia prolongada del Oficial Civil Adjunto de la citada oficina.
+3.- Que, a través de resolución exenta Nº 31, de fecha 29 de mayo de 2017, los Registros de Nacimiento, Matrimonio y Defunción de Nehuentúe, que se encontraban en la oficina de Nueva Imperial, son trasladados a la oficina de Carahue.
+4.- Que, la citada oficina de Nehuentúe se encuentra aproximadamente a 26,3 kilómetros de distancia de la oficina de Carahue, por lo que no afecta mayormente a la comunidad de Nehuentúe, el desplazamiento hasta la oficina de Carahue.
+5.- Que, a través de Ord Nº 343, de fecha 24 de enero de 2018, el Director (S) del Servicio de Vivienda y Urbanismo, institución dueña del inmueble ocupado por la oficina del Registro Civil e Identificación de Nehuentúe, según consta en la inscripción del Registro de Propiedad del Conservador de Bienes Raíces de Carahue a fojas 2 vuelta Nº 2, del año 1984, solicita la entrega del referido inmueble.
+6.- Que, con fecha 30 de mayo de 2018, el Director Regional de La Araucanía, efectúa la entrega formal del citado inmueble al Servicio de Vivienda y Urbanismo.
+Resuelvo:
