@@ -1,0 +1,3 @@
+1°.- Modifícase el decreto supremo N° 29, de 2013, del Ministerio de Desarrollo Social , que aprobó el Reglamento del Artículo 4° de la ley N° 20.595, sobre otros usuarios del Subsistema de Protección Social y Promoción "Seguridades y Oportunidades", en el siguiente sentido:
+Sustitúyase en el inciso segundo de su artículo único transitorio la frase "Durante los años 2013, 2014, 2016 y 2017", por el siguiente texto nuevo: "Durante los años 2013, 2014, 2016, 2017, 2018, 2019 y 2020".
+2°.- En todo lo no modificado por el presente acto, permanecerá vigente lo dispuesto en el decreto supremo N° 29, de 2013, del Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
