@@ -1,0 +1,4 @@
+1° Nómbrase, a contar de la fecha del presente decreto, a don Felipe José Bettancourt Guglielmetti, RUT N° 15.936.678-2, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, en calidad de titular, grado 1° C de la Escala Única de Remuneraciones de dicha repartición.
+2° Por razones de buen servicio, el nombramiento del señor Felipe José Bettancourt Guglielmetti producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3° El Sr. Felipe José Bettancourt Guglielmetti tendrá derecho a percibir una asignación de alta dirección pública ascendente al 90%.
+4° El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-02-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Fondo de Solidaridad e Inversión Social.
