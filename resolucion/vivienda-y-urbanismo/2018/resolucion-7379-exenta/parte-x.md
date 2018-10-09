@@ -1,0 +1,1 @@
+Modifícanse las resoluciones exentas N° 3.052, de 2014 , y N° 554, de 2015 , ambas de Vivienda y Urbanismo, en el sentido de sustituir en sus respectivos resuelvos 9 las expresiones "29 de diciembre de 2017" por "31 de diciembre de 2018"; y "31 de diciembre de 2018" por "1 de julio de 2019".
