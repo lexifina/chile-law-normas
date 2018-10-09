@@ -1,0 +1,7 @@
+OTORGA A KELAR S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA LÍNEA DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADA "LÍNEA DE TRANSMISIÓN ELÉCTRICA 2X220 KV KELAR - KAPATUR" EN LA REGIÓN DE ANTOFAGASTA, PROVINCIA DE ANTOFAGASTA, COMUNA DE MEJILLONES
+Núm. 91.- Santiago, 19 de julio de 2018.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 13682/ACC 1982919/DOC 1757793/ de fecha 28 de junio de 2018; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos" y sus modificaciones posteriores; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 13682/ACC 1982919/DOC 1757793, de fecha 28 de junio de 2018, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley N° 19.880.
+Decreto:
