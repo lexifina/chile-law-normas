@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2018, la renuncia presentada por don José Guajardo Reyes, RUT Nº 8.996.223-4, a su cargo de Secretario Regional Ministerial de Agricultura Región del Libertador Bernardo O'Higgins, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don José Guajardo Reyes no se encuentra sometido a Sumario Administrativo.
