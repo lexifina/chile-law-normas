@@ -1,0 +1,3 @@
+1° Desígnase a don Santiago Vicuña Fuenzalida, cédula de identidad N° 14.121.291-5, Jefe de la División de Participación y Diálogo Social de la Subsecretaría de Energía, como representante titular del Ministerio de Energía en el Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.
+En caso de ausencia o impedimento del representante titular, su suplente será don Francisco Merino Jofré, cédula de identidad N° 15.637.980-8, funcionario a contrata de la División de Participación y Diálogo Social de la Subsecretaría de Energía.
+2° Por razones de buen servicio, los representantes designados asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
