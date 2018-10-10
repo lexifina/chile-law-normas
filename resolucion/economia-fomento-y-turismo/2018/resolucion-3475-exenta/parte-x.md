@@ -1,0 +1,4 @@
+Por resolución exenta Nº 3.475, de 3 de octubre de 2018, de esta Subsecretaría, modifícase el numeral 1º de la resolución exenta Nº 4.505, de 2017 , que estableció la distribución de la fracción artesanal de la cuota anual de captura de Anchoveta en la Región de Coquimbo, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, en el sentido de reemplazar la tabla de la letra A), por la siguiente:
+A) Pesquería artesanal de Anchoveta:
+.
+El texto íntegro de la presente resolución extractada se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
