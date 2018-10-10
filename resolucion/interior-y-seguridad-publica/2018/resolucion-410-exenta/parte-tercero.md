@@ -1,0 +1,1 @@
+Artículo tercero: Dispóngase que, por razones impostergables de buen servicio, el presente acto delegatorio comenzará a regir desde la fecha de su dictación, sin que sea necesaria su total tramitación.
