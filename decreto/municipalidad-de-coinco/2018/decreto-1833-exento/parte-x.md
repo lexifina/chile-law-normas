@@ -1,0 +1,5 @@
+1. Apruébese la Ordenanza Municipal sobre Derechos Municipales por Cobro de Concesiones, Permisos y Servicios de la Ilustre Municipalidad de Coinco, que se adjunta a este decreto y se entiende parte integrante del mismo;
+2. Publíquese la Ordenanza Municipal ya indicada en el Diario Oficial, en la forma que indica el inciso tercero, del artículo 42, del decreto N° 2.385, de 1996, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales;
+3. Publíquese, ya hecha la publicación en el Diario Oficial indicada, en la plataforma de transparencia activa, relativa a "actos y documentos publicados en el Diario Oficial";
+4. Establézcase que esta Ordenanza entrará en vigencia, una vez publicada en el Diario Oficial, a partir del mes de enero del año 2019;
+5. Déjese sin efecto la Ordenanza Municipal de Cobro de Derechos Municipales aprobada por el decreto alcaldicio N° 391, de fecha 3/04/2013, una vez iniciado el mes de enero del año 2019.
