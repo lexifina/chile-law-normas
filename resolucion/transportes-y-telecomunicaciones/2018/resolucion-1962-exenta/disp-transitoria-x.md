@@ -1,0 +1,1 @@
+Artículo transitorio.- Los radioenlaces autorizados en bandas de frecuencias reguladas por la presente normativa, antes de la fecha de publicación de la presente resolución en el Diario Oficial, podrán seguir operando hasta la fecha de vencimiento de la correspondiente autorización.
