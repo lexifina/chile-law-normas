@@ -1,0 +1,1 @@
+IV. La eventual interposición de los recursos administrativos señalados en el párrafo precedente, no suspenderá los efectos del acto que se impugna, sin perjuicio de la facultad del interesado de requerir a la autoridad dicha suspensión, en los términos previstos en el artículo 57 de la ley 19.880.
