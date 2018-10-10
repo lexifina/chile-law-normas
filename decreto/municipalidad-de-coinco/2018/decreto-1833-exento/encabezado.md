@@ -1,0 +1,13 @@
+APRUEBA ORDENANZA SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Coinco, 25 de septiembre de 2018.- Con esta fecha se decreta lo siguiente:
+Núm. 1.833 exento.
+Vistos:
+Lo dispuesto en el DFL N° 1-19.653 que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en el DFL Nº 1, de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.695, Orgánica Constitucional de Municipalidades; lo señalado en el decreto N° 2.385, del Ministerio del Interior y Seguridad Pública, que fija el texto refundido y sistematizado del decreto ley N° 3.063, de 1979, sobre Rentas Municipales; y lo prescrito en la resolución N° 1.600, de 2008, de la Contraloría General de la República;
+Considerando:
+1. Lo indicado por la Ley Orgánica Constitucional de Municipalidades en su artículo 1°, en el sentido que la administración local de cada comuna o agrupación de comunas corresponde a una municipalidad; y que de acuerdo al artículo 2º de la Ley Orgánica Constitucional de Municipalidades la máxima autoridad del municipio será el alcalde;
+2. Lo indicado en el artículo 12 de la Ley Orgánica Constitucional de Municipalidades que prescribe que la manifestación de la voluntad del municipio se traduce en ordenanzas, reglamentos municipales, decretos alcaldicios o instrucciones;
+3. Que se tiene que dar fuerza a lo señalado por el artículo 56 de la Ley Orgánica Constitucional de Municipalidades en el sentido de que el alcalde es la autoridad máxima del municipio y en tal calidad le corresponderá su dirección y administración superior y la supervigilancia de su funcionamiento;
+4. Que el artículo 3° de la Ley de Bases de la Administración del Estado indica que la Administración del Estado deberá observar los principios de responsabilidad, eficiencia, eficacia, coordinación, probidad y control, entre otros;
+5. Que se hace necesario actualizar la Ordenanza Municipal de Cobro de Derechos Municipales aprobada por decreto alcaldicio Nº 391, de fecha 3/04/2013, debido a las nuevas necesidades de ciudadanos y emprendedores locales y a los nuevos campos de acción entre el municipio y la comunidad, respecto del uso de servicios, concesiones y permisos;
+6. Lo dispuesto en el artículo 42 de la Ley de Rentas Municipales; 7. El comunicado N° 28/18, de 14/09/2018, de la Secretaría Municipal de Coinco, que establece la aprobación de la nueva ordenanza por el Concejo Municipal en sesión ordinaria N° 1.047, de fecha 13/09/2018 y el cumplimiento del condicionamiento establecido por éste para su aprobación, lo que en definitiva permite cumplir con lo contemplado en el artículo 65, letras d) y l), de la ley Nº 18.695;
+Decreto:
