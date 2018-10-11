@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministra de Estado en la cartera del Medio Ambiente, a doña María Carolina Schmidt Zaldívar, RUN 7.052.890-8, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
