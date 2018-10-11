@@ -1,0 +1,3 @@
+1.- Nómbrese, a contar del 20 de marzo de 2018, a doña Andrea Magdalena Ponce Olivares, RUT 10.335.642-3, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Aysén, en grado 4° planta de la EUS, del estamento directivo de este Servicio , quien realizará sus funciones en la ciudad de Coyhaique.
+2.- Dispóngase que, por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto en el artículo 16 de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al Ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de 2018 de la Subsecretaría del Trabajo.
