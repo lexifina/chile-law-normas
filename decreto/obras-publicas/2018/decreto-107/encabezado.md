@@ -1,0 +1,9 @@
+NOMBRA FISCAL NACIONAL DEL MINISTERIO DE OBRAS PÚBLICAS A PERSONA QUE SE INDICA
+Núm. 107.- Santiago, 4 de julio de 2018.
+Visto:
+La facultad prevista en el artículo 32 N°10 de la Constitución Política de la República; lo dispuesto en el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo establecido en la ley N° 19.882 que Regula nueva política de personal a los funcionarios públicos que indica; lo señalado en el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, Estatuto Administrativo; el DFL N° 138 de 1991 y el DFL N° 275 de 2010, ambos del Ministerio de Obras Públicas; y la resolución N° 10, de 2017, de la Contraloría General de la República,
+Considerando:
+Que, mediante decreto MOP N° 96, de fecha 6 de junio de 2018, fue aceptada la renuncia voluntaria, a contar del 3 de julio de 2018, a don Álvaro Andrés Villanueva, a su cargo de Fiscal Nacional de la Fiscalía del Ministerio de Obras Púbicas.
+Que, mediante decreto N° 690, del 4 de junio de 2018, del Ministerio de Hacienda, se ha eximido de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la ley N° 19.882, al cargo de Fiscal del Ministerio de Obras Públicas, Primer Nivel Jerárquico, afecto al sistema de Alta Dirección Pública.
+Que, para el desempeño del cargo de Fiscal Nacional de la Fiscalía del Ministerio de Obras Públicas, doña Francisca Morandé Errázuriz, cumple con los requisitos legales y con el perfil aprobado por el Consejo de Alta Dirección Pública, conforme lo previene el inciso segundo del artículo trigésimo sexto bis, de la ley N° 19.882.
+Decreto:
