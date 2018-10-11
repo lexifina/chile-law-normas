@@ -46,7 +46,7 @@ Presidente Eduardo Frei Montalva, Carretera Panamericana Norte y Av. Presidente 
 . El tramo urbano de la Ruta 57 CH, desde Av.
 Américo Vespucio hasta el límite urbano Norte;
 a través de Carretera General San Martín.
-. El tramo urbano de la Ruta 68, desde Pajaritos hasta el límite urbano Poniente; a través de Camino a Valparaíso.
+. El tramo urbano de la Ruta 68, desde 520 metros al Poniente del nudo Pajaritos (extremo Poniente de la pasarela peatonal Pajaritos) hasta el límite urbano Poniente; a través de Camino a Valparaíso".
 . El tramo urbano de la Ruta 70, en toda su extensión.
 . El tramo urbano de la Ruta 72, desde Av. Américo Vespucio hasta el Acceso al Aeropuerto Arturo Merino Benítez; a través de Acceso Aeropuerto A.M.B.
 . El tramo urbano de la Ruta 78, desde Av.
