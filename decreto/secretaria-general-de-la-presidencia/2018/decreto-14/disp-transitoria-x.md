@@ -1,0 +1,1 @@
+Artículo transitorio.- A la fecha de entrada en vigencia de este decreto, el Secretario Ejecutivo de la Comisión Asesora Ministerial para la Probidad Administrativa y la Transparencia de la Función Pública, asumirá el cargo de Secretario Ejecutivo de la Comisión Asesora Presidencial para la Integridad Pública y Transparencia creada por el presente decreto.
