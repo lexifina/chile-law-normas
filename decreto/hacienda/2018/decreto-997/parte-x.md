@@ -1,0 +1,2 @@
+1.- Nómbrase a contar del 1 de agosto de 2018, a don Pablo Rodrigo Arancibia Mattar, RUT Nº 10.448.839-0, en el cargo de Secretario Regional Ministerial de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4° de la Escala Única de Sueldos, destinado en la Región de Arica y Parinacota.
+2.- Determínase que don Pablo Rodrigo Arancibia Mattar, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
