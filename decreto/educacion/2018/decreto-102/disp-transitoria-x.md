@@ -1,0 +1,1 @@
+Artículo transitorio: Los Servicios Locales que, a la fecha de publicación del presente decreto, se encuentren en funcionamiento y con el servicio educacional traspasado deberán, dentro de los 30 días hábiles contados desde dicha fecha, realizar las respectivas convocatorias establecidas en este reglamento.
