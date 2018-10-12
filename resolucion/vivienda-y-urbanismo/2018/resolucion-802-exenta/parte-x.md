@@ -1,0 +1,1 @@
+Aprueba, la selección de la localidad de Paihuano, para la intervención del programa de pequeñas localidades, normado por el DS 39 (V. y U.), de 2015, conforme consta en acta de Mesa Regional de fecha 27 de septiembre de 2018.
