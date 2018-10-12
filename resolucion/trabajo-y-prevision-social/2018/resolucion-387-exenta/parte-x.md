@@ -1,0 +1,1 @@
+Por resolución exenta N° 387, de 24 de septiembre de 2018, el Director Nacional del Instituto de Previsión Social, aprueba para el Instituto de Previsión Social, documento denominado "Plan Anual de Auditoría del Instituto de Previsión Social Año 2018".
