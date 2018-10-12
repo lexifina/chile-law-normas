@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a doña Cibel Margorie Jiménez Vergara, abogada, RUT N° 14.491.273-K, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región de Tarapacá, grado 4° EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Iquique.
