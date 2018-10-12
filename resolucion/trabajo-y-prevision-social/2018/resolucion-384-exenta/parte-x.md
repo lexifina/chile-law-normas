@@ -1,0 +1,1 @@
+Por resolución exenta N° 384, de 14 de septiembre de 2018, el Director Nacional del Instituto de Previsión Social, concedió y pagó a los beneficiarios que se individualizan en dicho instrumento, el Aporte Único Reparatorio establecido en el artículo 1°, de la ley N° 20.874, por el monto único y total que en cada caso se consigna.
