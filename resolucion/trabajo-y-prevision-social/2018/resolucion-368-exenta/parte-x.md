@@ -1,0 +1,1 @@
+Por resolución exenta N° 368, de 4 de septiembre de 2018, el Director Nacional del Instituto de Previsión Social, aprobó el Contrato de Comodato suscrito el 10 de agosto de 2018 entre el Instituto de Previsión Social y el Fondo Nacional de Salud, por el que este último Servicio entrega en comodato los Dispositivos POS de su propiedad.
