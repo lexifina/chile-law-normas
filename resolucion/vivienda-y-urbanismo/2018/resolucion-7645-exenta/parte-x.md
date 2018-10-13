@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer cargo de Jefe/a Departamento grado 5 EUR, con desempeño en el Departamento Jurídico, dependiente del Servicio de Vivienda y Urbanización de la Región de Magallanes y la Antártica Chilena, con desempeño en la ciudad de Punta Arenas, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de mayo de 2018.
