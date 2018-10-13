@@ -1,0 +1,1 @@
+Artículo quinto: Infórmase que las fórmulas de ajuste que indexan el CFCD y CFLD del SEN y SSMM corresponden, respectivamente, a las siguientes:
