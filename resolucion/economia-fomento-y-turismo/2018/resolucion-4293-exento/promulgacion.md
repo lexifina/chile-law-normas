@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.- Alicia Gallardo Lagno, Directora Nacional (S), Servicio Nacional de Pesca y Acuicultura.
