@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don Nolberto Domingo Sáez Bastías, cédula nacional de identidad N° 4.507.027-1, ingeniero civil electricista, como Secretario Regional Ministerial de Energía de la Región de Magallanes y de la Antártica Chilena, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Punta Arenas.
+2.- Don Nolberto Domingo Sáez Bastías, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
