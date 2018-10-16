@@ -1,0 +1,2 @@
+1. Exclúyanse del concurso público correspondiente al Tercer Cuatrimestre de 2018, en virtud de lo señalado en los considerandos, las frecuencias correspondientes a las concesiones de radiodifusión sonora para las localidades y comunas que a continuación se indican:
+2. En las demás las localidades y comunas incluidas en el llamado a concurso correspondiente al Tercer Cuatrimestre de 2018 se encuentran disponibles a lo menos una de las frecuencias solicitadas. El detalle de las mismas se contendrá en las bases del concurso.
