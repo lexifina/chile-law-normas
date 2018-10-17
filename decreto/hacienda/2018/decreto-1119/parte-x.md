@@ -1,0 +1,1 @@
+Impleméntase el Sistema de Análisis Criminal y Focos Investigativos, a que se refiere el artículo 37 bis de la Ley N° 19.640, Orgánica del Ministerio Público , para la Región de Ñuble, a partir del 6 de septiembre de 2018, o desde la publicación de este decreto en el Diario Oficial, si esta última fuera posterior.
