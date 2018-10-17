@@ -1,0 +1,1 @@
+1. Selecciona a la localidad de Chonchi, comuna de Chonchi, provincia de Chiloé, Región de los Lagos, para la intervención del Programa Pequeñas Localidades, de conformidad a lo establecido en el DS N° 39 (V. y U.), de 2015 y resolución exenta N° 5.430, del 10.08.2018 (V. y U.).
