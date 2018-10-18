@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Sin perjuicio de su publicación en el Diario Oficial, este decreto deberá publicarse en la página web de la Gobernación de Isla de Pascua, Municipalidad de Isla de Pascua, Ministerio del Interior y Seguridad Pública y Ministerio del Medio Ambiente.
