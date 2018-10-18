@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Mientras no asuman los Gobernadores Regionales electos, conforme a la disposición vigésimo octava transitoria de la Constitución Política de la República, las normas que establece el presente decreto referida a la Delegación Presidencial Provincial serán aplicables a la Gobernación Provincial de Isla de Pascua.
