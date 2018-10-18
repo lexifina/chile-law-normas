@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Roberto Ampuero Espinosa, Ministro de Relaciones Exteriores.- Emilio Santelices Cuevas, Ministro de Salud.- Baldo Prokurica Prokurica, Ministro de Minería.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Us. para su conocimiento.- Ricardo G. Rojas, Director General Administrativo.
