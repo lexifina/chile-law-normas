@@ -1,0 +1,1 @@
+1.- Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Pencahue, Región del Maule, señal distintiva XQC-473, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular es Sociedad Radiodifusora Colorina Limitada, RUT Nº 77.636.120-8.
