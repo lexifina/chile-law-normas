@@ -1,0 +1,1 @@
+Tercero: Delégase en los Secretarios Regionales Ministeriales del Ministerio de Energía la facultad para dictar las resoluciones de convocatoria para postular a integrar el Cosoc Regional, nombrar sus integrantes titulares y suplentes, declarar desierta dicha convocatoria y dictar aquella resolución que, eventualmente, materialice la destitución de uno o más de sus integrantes.
