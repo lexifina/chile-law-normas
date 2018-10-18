@@ -1,0 +1,1 @@
+Artículo primero transitorio: Para efectos de determinar el IPA inicial, se considerarán los resultados -para cada una de las variables- indicados por el "Estudio de Capacidad de Carga Demográfica para el Territorio de Isla de Pascua", aplicados a las fórmulas de cálculo descritas en los artículos 10 y 11, a partir del mes siguiente al de la publicación de este decreto.
