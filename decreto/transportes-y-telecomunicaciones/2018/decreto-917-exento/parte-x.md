@@ -1,0 +1,6 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada, cuyo titular se indica, según consta en la letra f) de los vistos, en el sentido de cambiar las frecuencias de la concesión según el siguiente detalle:
+.
+2. Es obligación de las concesionarias, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
+3. El plazo máximo para ejecutar la modificación solicitada es de 4 meses a partir de la publicación en el Diario Oficial del presente decreto.
+4. La concesionaria no podrá iniciar los servicios correspondientes a la modificación, sin que las obras e instalaciones modificadas hayan sido previamente autorizadas por la Subsecretaría. Para tales efectos, deberá solicitar por escrito la recepción de sus obras e instalaciones, la que se otorgará al comprobarse que éstas se encuentran correctamente ejecutadas y que corresponden a la modificación autorizada.
+5. En caso que para efectuar el cambio de frecuencia se requiera de la suspensión de las transmisiones por plazo superior a 3 días, la concesionaria afectada deberá solicitar previamente el correspondiente permiso de la Subsecretaría.
