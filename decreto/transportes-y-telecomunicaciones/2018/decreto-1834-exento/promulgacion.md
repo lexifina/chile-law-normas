@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Antonio Walker Prieto, Ministro de Agricultura.- Baldo Prokurica Prokurica, Ministro de Minería.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Mónica Wityk Peluchonneau, Jefe División Administración y Finanzas.
