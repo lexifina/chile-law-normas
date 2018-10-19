@@ -1,0 +1,6 @@
+1º Déjase sin efecto a contar de la fecha del presente acto administrativo, el decreto exento Nº 210, de 16 de enero de 2015 y decreto exento RA Nº 288/366/2018, de 9 de febrero de 2018, ambos del Ministerio de Transportes y Telecomunicaciones.
+2º Establézcase, a contar de la fecha del presente decreto, el siguiente orden de subrogación del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de la Araucanía, en caso de ausencia o impedimento del titular para desempeñar su cargo:
+a) Primer subrogante : Secretario Regional Ministerial de Justicia y Derechos Humanos de la Región de la Araucanía.
+b) Segundo subrogante : Secretario Regional Ministerial de Energía de la Región de la Araucanía.
+c) Tercer subrogante : Secretario Regional Ministerial de Desarrollo Social de la Región de la Araucanía.
+3º Por razones impostergables de buen servicio, los funcionarios que ocupan los cargos señalados anteriormente, según el orden de prelación establecido, asumirán de inmediato sus funciones, en caso de producirse algún impedimento para el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de La Araucanía, en conformidad con la normativa y jurisprudencia administrativa aplicable.
