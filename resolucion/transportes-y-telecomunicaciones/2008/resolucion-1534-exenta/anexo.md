@@ -441,3 +441,25 @@ Municipalidad de Valdivia,
 respecto de situaciones
 de emergencia que ocurran
 en dicha comuna.
+1452 Fono Emergencia La recepción de llamadas
+Melipilla atendidas por personal
+de seguridad y emergencias
+de la Municipalidad de
+Melipilla, respecto de
+situaciones de emergencia
+que ocurran en dicha comuna.
+1453 Fono Emergencia La recepción de llamadas
+Renca atendidas por personal de
+seguridad y emergencias de
+la Municipalidad de Renca,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
+1454 Fono Emergencia La recepción de llamadas
+Panguipulli atendidas por personal del
+Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Panguipulli,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
