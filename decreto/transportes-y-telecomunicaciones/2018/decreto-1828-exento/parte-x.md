@@ -1,0 +1,6 @@
+1°.- Déjase sin efecto a contar de la fecha del presente acto administrativo, el decreto exento N° 2.204, de 6 de junio de 2016, del Ministerio de Transportes y Telecomunicaciones .
+2°.- Establézcase, a contar de la fecha del presente decreto, el siguiente orden de subrogación del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo, en caso de ausencia o impedimento del titular para desempeñar su cargo:
+a) Primer subrogante : Secretario Regional Ministerial de Minería de la Región de Aysén del General Carlos Ibáñez del Campo.
+b) Segundo subrogante : Secretario Regional Ministerial de Economía de la Región de Aysén del General Carlos Ibáñez del Campo.
+c) Tercer subrogante : Secretario Regional Ministerial de Bienes Nacionales de la Región de Aysén del General Carlos Ibáñez del Campo.
+3°.- Por razones impostergables de buen servicio, los funcionarios que ocupan los cargos señalados anteriormente, según el orden de prelación establecido, asumirán de inmediato sus funciones, en caso de producirse algún impedimento para el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo, en conformidad con la normativa y jurisprudencia administrativa aplicable.
