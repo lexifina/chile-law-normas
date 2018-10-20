@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Angol.
+Orden de subrogación N° 1, María Gabriela Díaz Hernández, RUN N° 14.344.977-7, a contar del 1 de agosto de 2018, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Angol.
+Orden de subrogación N° 2, Alejandro Héctor Espinoza Concha, RUN N° 7.901.455-9 a contar del 1 de agosto de 2018, quien se desempeña como Profesional grado 14º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Angol.
+Orden de subrogación N° 3, Mabel Viviana Venegas Rojas, RUN N° 11.779.488-1 a contar del 1 de agosto de 2018, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
