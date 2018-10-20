@@ -1,0 +1,9 @@
+REGLAMENTA LOS PROCEDIMIENTOS PARA LA APLICACIÓN DE LA FACULTAD DE NO CONSIDERAR LA ASISTENCIA MEDIA PROMEDIO EN LOS CASOS QUE CONTEMPLA LA LEY N° 21.053
+Núm. 306.- Santiago, 9 de octubre de 2018.
+Visto:
+Lo dispuesto en la Constitución Política de la República de Chile; en la ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en la ley Nº 21.053, de Presupuestos del sector público para el año 2018; en el decreto con fuerza de ley Nº 2, de 1998, del Ministerio de Educación, que fija texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 2, de 1996, sobre subvención del Estado a establecimientos educacionales; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y,
+Considerando:
+1º Que, la Ley Nº 21.053 , de Presupuestos del Sector Público para el año 2018, faculta en la Partida 09, Capítulo 01, Programa 20, Subtítulo 24, Glosa 02, al Ministerio de Educación para que, mediante resolución del Subsecretario de Educación, autorice a no considerar la asistencia media promedio registrada por curso, en el cálculo de la subvención mensual del o de los establecimientos educacionales que hayan experimentado una baja considerable, motivada por factores climáticos, epidemiológicos o desastres naturales.
+2º Que, por las razones antes mencionadas, los días cuya asistencia no sea considerada no podrán superar los 15 días en el año escolar 2018.
+3º Que, la glosa antes señalada faculta al Presidente de la República a establecer los procedimientos para la aplicación de esta norma y a las subvenciones a las que les será aplicable, por medio de un decreto supremo del Ministerio de Educación.
+Decreto:
