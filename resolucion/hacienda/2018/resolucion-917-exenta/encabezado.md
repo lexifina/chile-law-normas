@@ -1,0 +1,7 @@
+ESTABLECIMIENTO DE ORDEN DE SUBROGACIÓN
+Núm. 258/917/2018 exenta.- RM Región Metropolitana, 08/10/2018.
+Vistos:
+El Art. 5° del DFL N° 1, de 1994, del Ministerio de Hacienda, sobre Estatuto Orgánico del Servicio de Tesorerías, el DH N° 1.257, de 2002, el Art. 21° N° 1 de la ley N° 19.738 y las resoluciones N° 1.600, de 2008 y N° 10, de 2017, ambas de la Contraloría General de la República y el decreto supremo N° 812, de 27 de junio de 2018, del Ministerio de Hacienda.
+Considerando:
+Los funcionarios que se indican en el presente acto administrativo, cumplirán la función de Subrogante Tesorero/a Provincial de Angol, déjese sin efecto resolución interna N° 1.470 del 07/12/2016 .
+Resuelvo:
