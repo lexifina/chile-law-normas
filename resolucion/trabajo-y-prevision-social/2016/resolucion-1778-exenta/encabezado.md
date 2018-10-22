@@ -1,7 +1,7 @@
-CREA COMITÉ DE ARCHIVO INSTITUCIONAL EN LA DIRECCIÓN DEL TRABAJO, DETERMINA SUS RESPONSABILIDADES, ESTABLECE FUNCIONAMIENTO Y DESIGNA INTEGRANTES
+CREA COMITÉ DE GESTIÓN DOCUMENTAL EN LA DIRECCIÓN DEL TRABAJO, DETERMINA SUS RESPONSABILIDADES, ESTABLECE FUNCIONAMIENTO Y DESIGNA INTEGRANTES
 Núm. 1.778 exenta.- Santiago, 28 de octubre de 2016.
 Vistos:
-1. Las facultades que otorga el Art. N° 5 , letra f), del DFL N° 2, de 1967, del Ministerio del Trabajo y Previsión Social , que dispone la reestructuración y fija funciones de la Dirección del Trabajo.
+1. Las facultades que otorga el Art. N° 5, letra f), del DFL N° 2, de 1967, del Ministerio del Trabajo y Previsión Social, que dispone la reestructuración y fija funciones de la Dirección del Trabajo.
 2. Lo dispuesto en la Ley N° 18.575, de 1986, Orgánica Constitucional de Bases Generales de la Administración del Estado, del Ministerio del Interior.
 3. El decreto ley N° 1.939, de 1977, que dicta normas sobre adquisición, administración y disposición de bienes del estado y su reglamento decreto supremo N° 577, de 1978, ambos del ex Ministerio de Tierras y Colonización, actual Ministerio de Bienes Nacionales.
 4. El DFL N° 5.200, de 1929, del Ministerio de Educación, que regula la Dirección de Bibliotecas, Archivos y Museos; Biblioteca Nacional.
