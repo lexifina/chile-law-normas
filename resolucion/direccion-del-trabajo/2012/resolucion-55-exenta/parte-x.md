@@ -240,13 +240,7 @@ Jurisdicción : Concepción, Hualqui, Chiguayante, San
 Pedro de la Paz, Florida, Penco
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Ñuble
-Ciudad : Chillán
-Jurisdicción : Chillán, Coihueco, Pinto, San Ignacio, El
-Carmen, Pemuco, Yungay, Bulnes, Quillón,
-Ranquil, Portezuelo, Treguaco, Cobquecura,
-Quirihue, Ninhue, Chillán Viejo y San
-Nicolás
-Mod. atención : Permanente.
+Eliminado.
 Inspección Provincial del Trabajo de Biobío
 Ciudad : Los Ángeles
 Jurisdicción : Los Ángeles, Cabrero, Tucapel, Antuco,
@@ -262,18 +256,15 @@ Inspección Comunal de Talcahuano
 Ciudad : Talcahuano
 Jurisdicción : Talcahuano, Hualpén
 Mod. atención : Permanente
-Inspección Comunal del Trabajo de Tomé
-Ciudad : Tomé
-Jurisdicción : Tomé, Coelemu
-Mod. atención : Permanente
+Inspección
+Comunal del Trabajo de Tomé
+Eliminado.
 Inspección Comunal del Trabajo de Coronel
 Ciudad : Coronel
 Jurisdicción : Coronel, Lota, Santa Juana
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de San Carlos
-Ciudad : San Carlos
-Jurisdicción : San Carlos, Ñiquén, San Fabián
-Mod. atención : Permanente
+Eliminado.
 Inspección Comunal del Trabajo de Curanilahue
 Ciudad : Curanilahue
 Jurisdicción : Curanilahue, Arauco
@@ -291,9 +282,7 @@ Ciudad : Cañete
 Jurisdicción : Cañete, Contulmo, Tirúa
 Mod. atención : Intermitente
 Inspección Comunal del Trabajo de Coelemu
-Ciudad : Coelemu
-Jurisdicción : Coelemu
-Mod. atención : Intermitente
+Eliminado.
 CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA VIII REGIÓN
 Ciudad : Concepción
 Jurisdicción
@@ -571,7 +560,7 @@ Mod. atención : Intermitente.
 XVI REGIÓN DE ÑUBLE
 Inspección Provincial del Trabajo de Ñuble
 Ciudad : Chillán.
-Jurisdicción : Chillán, Coihueco, Pinto, San Ignacio,
+Jurisdicción : Chillán, Coihueco, Coelemu, Pinto, San Ignacio,
 El Carmen, Pemuco,Yungay, Bulnes, Quillón,
 Ránquil, Portezuelo, Treguaco, Cobquecura,
 Quirihue, Ninhue, Chillán Viejo y San
