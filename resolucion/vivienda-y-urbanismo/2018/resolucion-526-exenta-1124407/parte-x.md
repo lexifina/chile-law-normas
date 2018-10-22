@@ -1,0 +1,1 @@
+Sanciónese a la localidad de San Gregorio, de la Comuna de San Gregorio, Provincia de Magallanes, y Región de Magallanes y Antártica Chilena, como seleccionada, según lo dispuesto en numeral 8 de la resolución exenta Nº 5.430, del 10 de agosto de 2018, del Ministro de Vivienda y Urbanismo .
