@@ -1,0 +1,1 @@
+Artículo transitorio.- El Reglamento Especial de Calificaciones del personal de la Subsecretaría de Agricultura, que se aprueba por el presente decreto, entrará en vigor automáticamente para el período calificatorio posterior a su publicación en el Diario Oficial.
