@@ -1,0 +1,5 @@
+1°.- Autorízase la inscripción de minibuses en el Registro Nacional de Servicios de Transporte Público de Pasajeros, de la Región de Los Ríos, en la modalidad Rural, para cubrir exclusivamente la siguiente ruta en la comuna de Corral:
+- Cadillal Alto - Cadillal Bajo - Chaihuín y viceversa.
+2°.- Los minibuses cuya inscripción se autoriza por la presente resolución, deberán cumplir con las exigencias contenidas en el decreto supremo N° 212, de 1992, citado en el Visto y demás normativa aplicable, tanto para su inscripción como durante la prestación del servicio.
+3°.- Esta Secretaría Regional autorizará la prestación de los servicios respectivos a prestarse con minibuses, por medio del acto administrativo correspondiente, considerando el número de minibuses que se requiera para la prestación del servicio indicado.
+4°.- Cualquier incumplimiento en la prestación de los servicios autorizados, dará origen a las sanciones que se contemplan en el decreto supremo N° 212, de 1992, citado en el Visto, previo el procedimiento administrativo allí reglamentado.
