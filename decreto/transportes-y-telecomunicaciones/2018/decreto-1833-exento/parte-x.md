@@ -1,0 +1,5 @@
+1° Déjase sin efecto a contar de la fecha del presente acto administrativo, la resolución exenta N° 499, de 24 de junio de 2010, del Ministerio de Transportes y Telecomunicaciones.
+2° Establézcase, a contar de la fecha del presente decreto, el siguiente orden de subrogación del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y la Antártica Chilena, en caso de ausencia o impedimento del titular para desempeñar su cargo:
+a) Primer subrogante: Secretario Regional Ministerial de Obras Públicas de la Región de Magallanes y la Antártica Chilena.
+b) Segundo subrogante: Secretario Regional Ministerial de Energía de la Región de Magallanes y la Antártica Chilena.
+3° Por razones impostergables de buen servicio, los funcionarios que ocupan los cargos señalados anteriormente, según el orden de prelación establecido, asumirán de inmediato sus funciones, en caso de producirse algún impedimento para el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y la Antártica Chilena, en conformidad con la normativa y jurisprudencia administrativa aplicable.
