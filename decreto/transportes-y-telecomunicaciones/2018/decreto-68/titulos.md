@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente reglamento que establece las condiciones de operación, administración y condiciones técnicas de acceso del Registro de Pasajeros Infractores del Transporte Público:
