@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Vigencia. El Reglamento Especial de Calificaciones del Personal afecto al Estatuto Administrativo de la Dicrep, que se aprueba por el presente decreto, entrará en vigencia una vez que se inicie el período calificatorio siguiente desde su publicación en el Diario Oficial y una vez que culmine la ejecución total del proceso calificatorio en curso.
