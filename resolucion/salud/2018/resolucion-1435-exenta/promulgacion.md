@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Paula Daza Narbona, Subsecretaria de Salud Pública. Transcribo para su conocimiento resolución Ex. N° 1.435 de 11-10-2018.- Saluda atentamente a Ud., Paula Daza Narbona, Subsecretaria de Salud Pública.
