@@ -1,0 +1,7 @@
+Desígnese en comisión de servicios al extranjero, del 17 al 21 de abril de 2018, a doña María José Zaldívar Larraín, Subsecretaria de Previsión Social, Planta, Directiva, grado C EUS, cédula de identidad N° 8.770.449-1, para participar en el 75° Aniversario de la Conferencia Interamericana de Seguridad Social (CISS), en la Reunión de Planeación Operativa de las Subregiones y en la Asamblea General Extraordinaria, actividades a desarrollarse en la ciudad de Cancún, México, entre los días 18 y 20 de abril de 2018.
+Se declara que doña María José Zaldívar Larraín tendrá derecho a percibir las remuneraciones propias de su cargo durante el desempeño de esta Comisión; pasajes aéreos, gastos de traslado, tasas de embarque, seguro, y a un viático correspondiente a USD 70 diarios, incrementados en un 525,14%, equivalente a USD 437,60 diarios, por los días 17, 18 y 19 de abril de 2018, y a un 40% de un viático normal, equivalente a USD 175,04 por el día 20 de abril de 2018, con un viático total de USD 1.487,84.
+Por razones de buen desempeño, doña María José Zaldívar Larraín deberá dar cumplimiento a la presente comisión de servicios, sin esperar la total tramitación de este decreto.
+Impútese el gasto que demanda el presente decreto a los siguientes Ítem del Presupuesto Corriente para el año 2018, de la Subsecretaría de Previsión Social:
+21-01-004-007.- Viáticos, comisiones de servicios al extranjero, personal de planta.
+22-08-007.- Pasajes y fletes.
+22-10-999.- Seguros - Otros.
