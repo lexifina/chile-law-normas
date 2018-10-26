@@ -134,15 +134,7 @@ Nº Motor: D4HADU851656
 Chassis Nº: KMHJT81VCEU789467
 I.R.N.V.M.: GFCY 74-2
 Destinación: Dirección Regional Aduana de Talcahuano
-16. Vehículo: Station Wagon
-Marca: Mahindra
-Modelo: Scorpio GLX 4x4 2.2
-Año: 2013
-Color: Plateado plata
-Nº Motor: HGC4M11086
-Chassis Nº: MA1TM4HGND2064785
-I.R.N.V.M.: FTXT 83-K
-Destinación: Administración Aduana de Osorno
+16. Eliminado.
 17. Vehículo: Camioneta
 Marca: Chevrolet
 Modelo: D Max E4 CC2.5D 4WD DA AB IN
@@ -171,7 +163,7 @@ Chassis Nº: MPATFS86HDT002079
 I.R.N.V.M.: FWRW 21-4
 Destinación: Dirección Regional Aduana de Punta Arenas
 2º Elimínanse del listado de vehículos autorizados, por los decretos que se señalan, para transitar los días sábados en la tarde, domingos y festivos y exceptuados de llevar pintado el disco distintivo estatal:
-a) Del decreto exento de Hacienda, Nº 195/2007 , aquel vehículo individualizado en el número 41 del numeral 1 del decreto;
+a) Del decreto exento de Hacienda, Nº 195/2007, aquel vehículo individualizado en el número 41 del numeral 1 del decreto;
 b) Del decreto exento de Hacienda, Nº 912/2008, aquellos vehículos individualizados en los números 9, 14, 15, 18, 19, 20 y 22, del numeral 1 del decreto;
-c) Del decreto exento de Hacienda, Nº 943/2009 , aquel vehículo individualizado en el segundo lugar, del numeral 1 del decreto.
-d) Del decreto exento de Hacienda, Nº 885/2011 , aquellos vehículos individualizados en los numerales 8 y 9 del numeral 1 del decreto.
+c) Del decreto exento de Hacienda, Nº 943/2009, aquel vehículo individualizado en el segundo lugar, del numeral 1 del decreto.
+d) Del decreto exento de Hacienda, Nº 885/2011, aquellos vehículos individualizados en los numerales 8 y 9 del numeral 1 del decreto.
