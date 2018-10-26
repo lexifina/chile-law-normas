@@ -1,0 +1,10 @@
+AUTORIZA CIRCULACIÓN EN DÍAS QUE INDICA, EXCEPTÚA DE USO DISTINTIVO ESTATAL A VEHÍCULOS QUE SEÑALA DEL SERVICIO NACIONAL DE ADUANAS Y ELIMINA DEL LISTADO VEHÍCULOS QUE SE INDICAN
+Núm. 97 exento.- Santiago, 16 de marzo de 2018.
+Vistos:
+Lo dispuesto en el decreto ley Nº 799, de 1974; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en los oficios ordinarios Nº 888, de 17 de enero de 2018 y Nº 1.763, de 31 de enero de 2018, ambos del Servicio Nacional de Aduanas, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, el Servicio Nacional de Aduanas ha adquirido recientemente siete vehículos, en el marco del programa de renovación 2017 de la flota institucional del Servicio.
+2.- Que, la naturaleza de las funciones del Servicio Nacional de Aduanas demanda la realización de actividades en días sábado en la tarde, domingo y festivos, debiendo considerarse en todas esas oportunidades el desplazamiento de sus funcionarios en el vehículo institucional, cuando ello sea requerido. Por lo tanto, es necesario eximir los vehículos recientemente adquiridos de la prohibición de circular en días sábado en la tarde, domingo y festivos.
+3.- Que, por su parte, el Servicio Nacional de Aduanas es un ente eminentemente fiscalizador, que debe cubrir o mantener la vigilancia del ingreso y salida de las mercancías a través de las fronteras, puertos y aeropuertos del país, así como también efectuar fiscalización del tráfico de drogas, por lo que es imprescindible que los vehículos destinados para esta labor se eximan de la obligación del uso del disco y/o logo estatal.
+4.- Que, asimismo, dado que la ley Nº 21.053 de Presupuestos para el Sector Público del año 2018 establece una dotación máxima de 99 vehículos motorizados para el Servicio Nacional de Aduanas, es necesario eliminar del listado de vehículos exentos de la prohibición de circular en días inhábiles y de la obligación de portar el distintivo estatal, a los vehículos que se indica.
+Decreto:
