@@ -1,0 +1,6 @@
+1.- Renuévase el nombramiento de Vicepresidente Ejecutivo en la Caja de Previsión de la Defensa Nacional, en el nivel 1 Gr. 2 EUS, de la Caja de Previsión de la Defensa Nacional, al Sr. Cristian Alfonso Rojas Gruzmacher, RUN N° 12.018.537-3, a contar del 11.Oct.2017.
+2.- En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, la presente renovación se extenderá por un plazo de tres años contados desde la fecha señalada en el número anterior, sin perjuicio de la facultad de renovarlo en los términos previstos en dicha ley.
+3.- Don Cristian Alfonso Rojas Gruzmacher, tendrá derecho a percibir los beneficios estatutarios que correspondan, como asimismo, una Asignación de Alta Dirección Pública que ascenderá a un 75%, de conformidad a lo señalado en el decreto de la letra g) de vistos.
+4.- Por razones impostergables de buen servicio, don Cristian Alfonso Rojas Gruzmacher, continuará en sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto supremo.
+5.- Don Cristian Alfonso Rojas Gruzmacher, deberá rendir caución, en conformidad al artículo 68º, de la ley Nº 10.336.
+6.- Cárguese el gasto del presente decreto al Subtítulo 21 ítem 01-001, del presupuesto vigente de la Caja de Previsión de la Defensa Nacional.
