@@ -8,15 +8,7 @@ Nº Motor : G4KE9A205071
 Nº Chasis : KMHS81BAAU-553507
 I.R.N.V.M. : CGDG. 14-9
 Ciudad : Iquique.
-2.-Vehículo : Station Wagon
-Marca : Nissan
-Modelo : X-Trail 4x4 2.5
-Año : 2010
-Color : Plateado Metálico
-Nº Motor : QR25891607A
-Nº Chasis : JN1TBNT30Z0146784
-I.R.N.V.M. : CHZJ. 26-2
-Ciudad : Antofagasta.
+2.-Eliminado.
 3.-Vehículo : Furgón
 Marca : Hyundai
 Modelo : New H-1 GL TCI 2.5
@@ -35,15 +27,7 @@ Nº Motor : QR25942116A
 Nº Chasis : JN1TBNT30Z0148144
 I.R.N.V.M. : CHGV. 63-2
 Ciudad : Los Andes.
-5.-Vehículo : Furgón
-Marca : Hyundai
-Modelo : New H1 GL TCI Turbo 2.5
-Año : 2011
-Color : Blanco Perla
-Nº Motor : D4BHA035309
-Nº Chasis : KMFWBX7HABU276495
-I.R.N.V.M. : CWWZ. 13-7
-Ciudad : Los Andes.
+5.-Eliminado.
 6.-Vehículo : Station Wagon
 Marca : Nissan
 Modelo : X-Trail 4x4 2.5
@@ -63,16 +47,8 @@ Nº Chasis : KMJWA37HAA196110
 I.R.N.V.M. : CGJR. 29-K
 Ciudad : Valparaíso.
 8.- ELIMINADO.
-9.- ELIMINADO.
-10.Vehículo : Station Wagon
-Marca : Nissan
-Modelo : X-Trail 4X4 2.5
-Año : 2010
-Color : Beige Metálico
-Nº Motor : QR25900243A
-Nº Chasis : JN1TBNT30Z0147077
-I.R.N.V.M. : CJBZ. 87-8
-Ciudad : Talcahuano.
+9.- Eliminado.
+10. Eliminado.
 11.Vehículo : Station Wagon
 Marca : Suzuki
 Modelo : Grand Nomade 2.4 GLX Sport
@@ -92,15 +68,7 @@ Nº Chasis : MNTCCUD40Z0011857
 I.R.N.V.M. : DDKJ. 56-9
 Ciudad : Coyhaique.
 13.Eliminado.
-14.Vehículo : Camioneta
-Marca : Nissan
-Modelo : Navara DCab SE 4x4 2.5
-Año : 2010
-Color : Gris Perlado Metálico
-Nº Motor : YD25230340T
-Nº Chasis : MNTCCUD40Z0007107
-I.R.N.V.M. : CSLP. 37-K
-Ciudad : Punta Arenas.
+14. Eliminado.
 2.- Elimínanse los vehículos que se individualizan en los siguientes lugares de los listados que se indican, que fueran autorizados para transitar los días sábados en la tarde, domingos y festivos y exceptuados de llevar pintado el disco distintivo estatal:
 a) Nºs 13, 18, 20, 21, 33, 47, 48, 58, 59 y 61 del listado contenido en el número 1, del decreto exento Nº 195, del Ministerio de Hacienda, de 2007, y
 b) Nº 24 del listado contenido en el número 1, del decreto exento Nº 912, del Ministerio de Hacienda, de 2008.
