@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención sobre el Estatuto de los Apátridas, adoptada en Nueva York, Estados Unidos, el 28 de septiembre de 1954; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
