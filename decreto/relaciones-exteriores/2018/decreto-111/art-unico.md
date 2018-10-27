@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención para Reducir los Casos de Apatridia, adoptada en Nueva York, Estados Unidos, el 30 de agosto de 1961; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
