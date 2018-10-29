@@ -1,6 +1,6 @@
 # Resolución 244 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 10.166 EXENTA (V. Y U.), DE 2017, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS Y APRUEBA PROYECTOS SELECCIONADOS, CORRESPONDIENTE AL MES DE DICIEMBRE DEL AÑO 2017
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113982&idVersion=2018-07-06>
-- Date: 2018-07-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de julio de 2018 (2018-07-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113982&idVersion=2018-10-29>
+- Date: 2018-10-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de octubre de 2018 (2018-10-29))
 - Text layer: html
 - Units: full text (no article headings found)
