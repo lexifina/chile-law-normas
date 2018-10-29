@@ -13,7 +13,7 @@
 5. El valor máximo del subsidio que obtendrán los postulantes seleccionados en el presente llamado, será de 192 Unidades de Fomento, el que se pagará en montos mensuales de hasta 8 Unidades de Fomento. Además, el valor mensual del subsidio podrá coincidir con el monto de la renta acordada.
 6. El monto total que se destinará al financiamiento del subsidio en el presente llamado, conforme a las disposiciones del DS Nº 52 (V. y U.), de 2013, será de 39.168 Unidades de Fomento, las que se distribuirán regionalmente según la tabla que se presenta a continuación:
 .
-7. La cantidad de subsidios destinados al presente llamado será de 795 unidades, los que se distribuirán regionalmente según la tabla que se presenta a continuación:
+7. La cantidad de subsidios destinados al presente llamado será de 204 unidades, los que se distribuirán regionalmente según la tabla que se presenta a continuación:
 .
 8. El monto mensual de la renta de arrendamiento que se podrá acordar en los contratos que se celebren por los beneficiarios del presente llamado, no podrá superar las 8 Unidades de Fomento, según el valor que tenga ésta a la fecha de la suscripción del contrato.
 9. Establécese que en todo aquello que no se encuentre regido por el presente llamado, prevalecerá lo dispuesto en el DS Nº 52 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
