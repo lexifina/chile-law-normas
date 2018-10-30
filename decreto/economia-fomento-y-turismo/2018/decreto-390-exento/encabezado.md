@@ -1,0 +1,8 @@
+FIJA NUEVO ORDEN DE SUBROGACIÓN DE LA SECRETARÍA REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE TARAPACÁ
+Núm. 390 exento.- Santiago, 30 de agosto de 2018.
+Visto:
+Lo dispuesto en el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley N° 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; y en las resoluciones N° 1.600, de 2008, y N° 10, de 2017, de la Contraloría General de la República.
+Considerando:
+1. Que, atendido el oficio Ord. N° 957, de fecha 27 de agosto de 2018, de don Miguel Ángel Quezada Torres, Intendente de la Región de Tarapacá, en el cual se contiene la nómina de los funcionarios públicos que subrogarán el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de dicha región.
+2. Que, dada la facultad contemplada en el artículo 81 del Estatuto Administrativo, y en el artículo 1°, Capítulo I, N° 22, del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; que permite a la autoridad determinar el orden de subrogación en los casos de cargos de exclusiva confianza.
+Decreto:
