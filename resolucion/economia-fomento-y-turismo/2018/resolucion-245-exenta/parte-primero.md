@@ -1,0 +1,2 @@
+Artículo primero: Desígnase en calidad de representante del Ministerio de Economía, Fomento y Turismo ante la Comisión Técnica contemplada en el artículo 4º de la ley Nº 18.634 , a doña Michèle Labbé Cid, Cédula de Identidad: Nº 12.265.582-2, prestadora de servicios, Subsecretaría de Economía y Empresas de Menor Tamaño.
+Por razones de buen servicio, el presente nombramiento regirá a contar de la presente fecha, sin esperar la total tramitación del presente acto.
