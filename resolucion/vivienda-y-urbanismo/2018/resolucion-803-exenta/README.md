@@ -1,6 +1,6 @@
 # Resolución 803 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL DS N° 1 (V. Y U.), DE 2011, CORRESPONDIENTES AL TÍTULO I, TRAMO 1, POSTULACIÓN INDIVIDUAL, EN LA MODALIDAD DE ADQUISICIÓN DE VIVIENDA NUEVA O USADA, PARAS LAS COMUNAS DE OSORNO Y CASTRO, Y TÍTULO I, TRAMO 2, EN LA MODALIDAD DE CONSTRUCCIÓN EN SITIO PROPIO, PARA LAS PROVINCIAS DE OSORNO, LLANQUIHUE Y CHILOÉ, DE LA REGIÓN DE LOS LAGOS, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1122087&idVersion=2018-08-18>
-- Date: 2018-08-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de agosto de 2018 (2018-08-18); publicada en el Diario Oficial el 18 de agosto de 2018, promulgada el 10 de agosto de 2018)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1122087&idVersion=2018-10-30>
+- Date: 2018-10-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de octubre de 2018 (2018-10-30))
 - Text layer: html
 - Units: full text (no article headings found)
