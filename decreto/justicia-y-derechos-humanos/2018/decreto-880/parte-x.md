@@ -1,0 +1,1 @@
+Acéptase, a contar del día 26 de septiembre de 2018, la renuncia voluntaria presentada por doña Claudia Andrea Bendeck Inostroza, RUN Nº 12.464.332-5, al cargo de Directora Nacional de Gendarmería de Chile, grado 1º C de la Escala Única de Sueldos de ese Servicio.
