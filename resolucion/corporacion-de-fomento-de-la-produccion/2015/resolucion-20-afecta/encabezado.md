@@ -1,8 +1,0 @@
-EJECUTA ACUERDO DE CONSEJO Nº2.859, DE 2015, Y MODIFICA RESOLUCIÓN (A) Nº 50, DE 2014, MODIFICADA POR RESOLUCIÓN (A) Nº 7, DE 2015, QUE APRUEBA REGLAMENTO POR EL QUE DEBERÁ REGIRSE EL COMITÉ DE INNOVACIÓN EN EL SECTOR PÚBLICO
-Núm. 20 afecta.- Santiago, 11 de febrero de 2015.- Visto:
-1. La resolución (A) Nº 50, de 2014, de Corfo, que Ejecuta Acuerdo de Consejo Nº2.826, de 2014, que Crea el "Comité de Innovación en el Sector Público" y Aprueba Texto del Reglamento por el que deberá regirse.
-2. La resolución (A) Nº 7, de 2015, de Corfo, que modifica el Reglamento aprobado por la resolución citada en el Visto anterior.
-3. El Acuerdo de Consejo Nº 2.859, de 2015, que modifica el Acuerdo de Consejo Nº2.826, antes citado.
-4. Que, en virtud de las facultades otorgadas al Vicepresidente Ejecutivo de Corfo en el numeral 12º del Acuerdo de Consejo Nº 2.826, de 2014, en el Reglamento aprobado por la resolución (A) Nº 50, de 2014, ya citada, se contempló una redacción distinta a propósito del proceso de designación del Director Ejecutivo del Comité, la que ha sido igualada con la adopción del Acuerdo individualizado en el Visto anterior, con el objeto de guardar la coherencia entre el Acuerdo que fija las normas de funcionamiento del Comité y su Reglamento.
-5. Las facultades que me confiere el inciso tercero del artículo 7º del DFL Nº 211, de 1960; el decreto supremo del Ministerio de Economía Nº 360, de 1945 y sus modificaciones, que fija el reglamento de la Corporación; y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
-Resuelvo:
