@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Gonzalo Blumel Mac-Iver, Ministro Secretario General de la Presidencia.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
