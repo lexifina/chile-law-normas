@@ -1,0 +1,7 @@
+NOMBRA SECRETARIA REGIONAL MINISTERIAL DEL MEDIO AMBIENTE REGIÓN DE VALPARAÍSO
+Núm. 52.- Santiago, 20 de marzo de 2018.
+Vistos:
+Lo dispuesto en los artículos 7, 12, 13 y 14 del DFL N° 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en los artículos 61, 62 y 63 del DFL N° 1, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en la ley Nº 19.300, sobre Bases Generales del Medio Ambiente; en el DFL Nº 4, de 2010, del Ministerio Secretaría General de la Presidencia, que Fija Planta del Personal del Ministerio del Medio Ambiente; en la Ley Nº 21.053, de Presupuestos del Sector Público para el año 2018; en el DS Nº 413, de fecha 11 de marzo de 2018, del Ministerio del Interior y Seguridad Pública, que nombra Ministros de Estado en las Carteras que Indica; en el oficio N° 280, de 19 de marzo de 2018, del Intendente de la Región de Valparaíso; en la resolución N° 10, de 2017, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón;
+Considerando:
+Que, la Sra. Tania del Carmen Bertoglio Caballero, RUT 12.226.719-9, Directivo, Planta, grado 4º, con residencia en la Región de Valparaíso, ha presentado su renuncia voluntaria al cargo de Secretaria Regional Ministerial de la Región de Valparaíso, del Ministerio del Medio Ambiente, a partir del 11 de marzo de 2018.
+Decreto:
