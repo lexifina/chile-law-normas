@@ -1,0 +1,7 @@
+NOMBRA SECRETARIO REGIONAL MINISTERIAL DEL MEDIO AMBIENTE REGIÓN DE ARICA Y PARINACOTA
+Núm. 47.- Santiago, 20 de marzo de 2018.
+Vistos:
+Lo dispuesto en los artículos 7, 12, 13 y 14 del DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en los artículos 61, 62 y 63 del DFL Nº 1, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en la Ley Nº 19.300, sobre Bases Generales del Medio Ambiente; en el DFL Nº 4, de 2010, del Ministerio Secretaría General de la Presidencia, que Fija Planta del Personal del Ministerio del Medio Ambiente; en la Ley Nº 21.053, de Presupuestos del Sector Público para el año 2018; en el DS Nº 413, de fecha 11 de marzo de 2018, del Ministerio del Interior y Seguridad Pública, que nombra Ministros de Estado en las Carteras que indica; en el oficio Nº 654, de 19 de marzo de 2018, de la Intendenta de la Región de Arica y Parinacota; en la resolución Nº 10, de 2017, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón;
+Considerando:
+Que, el Sr. Cristian Mauricio Cruces Galarce, RUT 12.209.064-7, Directivo, Planta, grado 5°, con residencia en Arica, ha presentado su renuncia voluntaria al cargo de Secretario Regional Ministerial de la Región de Arica y Parinacota, del Ministerio del Medio Ambiente, a partir del 11 de marzo de 2018.
+Decreto:
