@@ -1,0 +1,1 @@
+2º Déjanse sin efecto las resoluciones (A) Nº 50, de 2014 ; (A) Nº 20 , (A) Nº 44 y (A) Nº 141 , todas de 2015; resolución (A) Nº 216 , de 2016; y resolución (A) Nº 87, de 2017 (sin tramitar); todas de Corfo.
