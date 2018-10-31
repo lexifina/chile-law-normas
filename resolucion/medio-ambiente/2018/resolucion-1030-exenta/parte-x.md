@@ -1,0 +1,1 @@
+Artículo 44. Desde la publicación del Plan en el Diario Oficial, se prohíbe en toda la zona sujeta al plan el uso de fuego para la combustión abierta de rastrojos, hojas secas y de cualquier residuo de origen vegetal o forestal, residuos agroindustriales, urbanos, domiciliarios, u otros de cualquier naturaleza.
