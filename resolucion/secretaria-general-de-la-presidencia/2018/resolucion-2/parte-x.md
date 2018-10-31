@@ -1,0 +1,3 @@
+1.- Desígnase, a contar de esta fecha, a don José Raimundo Monge Valdés, RUT Nº 16.098.769-3, como miembro titular en representación del Ministerio Secretaría General de la Presidencia en el Consejo Estratégico del Comité de Innovación en el Sector Público.
+2.- Desígnase, a contar de esta fecha, a don Cristián Loewe Valdés, RUT Nº 16.213.751-4, como miembro suplente en representación del Ministerio Secretaría General de la Presidencia en el Consejo Estratégico del Comité de Innovación en el Sector Público.
+3.- La persona designada, por necesidades del servicio, deberá asumir sus funciones a contar de la fecha de nombramiento, sin esperar la total tramitación de esta resolución.
