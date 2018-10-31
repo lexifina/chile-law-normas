@@ -1,0 +1,10 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2.997, DE 2018, QUE DEJA SIN EFECTO ACUERDOS DE CONSEJO Nº 2.826, DE 2014; Nº 2.859, Nº 2.867 Y Nº 2.895, TODOS DE 2015; Nº 2.924 Y Nº 2.940, AMBOS DE 2016; Y Nº 2.956, DE 2017; CREA EL "COMITÉ DE INNOVACIÓN EN EL SECTOR PÚBLICO"; Y APRUEBA REGLAMENTO DEL COMITÉ
+Núm. 100.- Santiago, 27 de junio de 2018.
+Visto:
+1. El Acuerdo de Consejo Nº 2.826, de 2014, que creó el "Comité de Innovación en el Sector Público", puesto en ejecución por la resolución (A) Nº 50, de 2014, de Corfo, acto administrativo que, además, aprobó el Reglamento del mencionado Comité.
+2. Que, el Acuerdo de Consejo citado en el Visto anterior fue modificado por los Acuerdos de Consejo Nº 2.859, Nº 2.867 y Nº 2.895, todos de 2015, puestos en ejecución por las resoluciones (A) Nº 20, Nº 44 y Nº 141, respectivamente, todas de 2015 y de Corfo; por el Acuerdo de Consejo Nº 2.924 y Nº 2.940, ambos de 2016, puestos en ejecución por la resolución (A) Nº 216, de 2016, de Corfo; y por el Acuerdo de Consejo Nº 2.956, de 2017, sin ejecutar.
+3. El Acuerdo de Consejo Nº 2.997, de 2018, que "Deja Sin Efecto Acuerdos de Consejo Nº 2.826, de 2014; Nº 2.859, Nº 2.867 y Nº 2.895, todos de 2015; Nº 2.924 y Nº 2.940, ambos de 2016; y Nº 2.956, de 2017; Crea el "Comité de Innovación en el Sector Público" y Aprueba Normas por las que Deberá Regirse".
+4. El artículo 3º de la ley Nº 19.880, que dispone que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+5. La facultad otorgada al Vicepresidente Ejecutivo de la Corporación en el numeral 3º del Acuerdo de Consejo citado en el Visto 3.
+6. Las facultades que me confiere la ley Nº 6.640; el decreto con fuerza de ley Nº 211, de 1960; el Reglamento General de la Corporación, aprobado por decreto Nº 360, de 1945, del Ministerio de Economía; y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:

@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.997, de 2018, que "Deja Sin Efecto Acuerdos de Consejo Nº 2.826, de 2014; Nº 2.859, Nº 2.867 y Nº 2.895, todos de 2015; Nº 2.924 y Nº 2.940, ambos de 2016; y Nº 2.956, de 2017; Crea el "Comité de Innovación en el Sector Público" y Aprueba Normas por las que Deberá Regirse".
