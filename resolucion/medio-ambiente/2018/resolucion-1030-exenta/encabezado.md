@@ -1,0 +1,7 @@
+APRUEBA ANTEPROYECTO PLAN DE PREVENCIÓN Y DESCONTAMINACIÓN ATMOSFÉRICA PARA LAS COMUNAS DE CONCÓN, QUINTERO Y PUCHUNCAVÍ
+Núm. 1.030 exenta.- Santiago, 30 de octubre de 2018.
+Vistos:
+Lo dispuesto en la ley N°19.300, sobre Bases Generales del Medio Ambiente; en el D.S. N°39 de 2012, del Ministerio del Medio Ambiente, que Aprueba el Reglamento para la Dictación de Planes de Prevención y de Descontaminación; en el D.S. N° 10, de 2015, del Ministerio del Medio Ambiente, que declara zona saturada por material particulado fino respirable MP2,5 como concentración anual, zona latente por el mismo contaminante como concentración 24 horas, y como zona latente por material particulado respirable MP10, como concentración anual la zona geográfica que comprende las comunas de Concón, Quintero y Puchuncaví, de la Región de Valparaíso; en la Resolución Exenta N°907 de 2 de octubre de 2018, del Ministerio del Medio Ambiente , que dio inicio al proceso de elaboración del Plan de Prevención y de Descontaminación Atmosférica para las Comunas de Concón, Quintero y Puchuncaví y Dispone se Aplique Tramitación de Urgencia; y en la Resolución N°1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que el Plan de Prevención y Descontaminación es un instrumento de gestión ambiental que tiene por finalidad recuperar los niveles señalados en las normas primarias y/o secundarias de calidad ambiental de una zona latente o saturada por uno o más contaminantes.
+Resuelvo:
