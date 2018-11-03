@@ -1,0 +1,1 @@
+5. Comuníquese la presente resolución a los Sres. Jefes de División, Departamento y Unidades de la Dirección General de Aguas; al Sr. Director Regional de Aguas de la Región de Valparaíso, y a las demás oficinas de la Dirección General de Aguas que corresponda.
