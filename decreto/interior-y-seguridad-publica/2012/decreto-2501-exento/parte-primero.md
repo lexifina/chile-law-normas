@@ -1,5 +1,5 @@
 Artículo primero: Autorízase la circulación en horario inhábil y días sábados en la tarde, domingos y festivos, exentos del uso de Disco Fiscal, a los vehículos que se individualizan, propiedad del Ministerio Público, y asignados a los Fiscales Regionales de la Región de Atacama, de La Araucanía y de Los Lagos, de acuerdo a lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974:
-Fiscal Regional III Región de Atacama
+Fiscal Regional de la Región Metropolitana Sur
 Vehículo : Automóvil
 Marca : Subaru
 Modelo : All New Legacy AWD Limited 2.5I
