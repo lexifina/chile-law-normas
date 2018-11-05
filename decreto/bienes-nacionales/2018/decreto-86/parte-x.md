@@ -1,0 +1,2 @@
+Acéptese a contar del 9 de agosto de 2018, la renuncia voluntaria de don Juan Pablo Gálvez Lillo (RUN 13.749.316-0), a su cargo como Secretario Regional Ministerial de la Región de Coquimbo, grado 5° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de La Serena.
+Se deja constancia que don Juan Pablo Gálvez Lillo no se encuentra sujeto a Investigación Sumaria ni Sumario Administrativo.
