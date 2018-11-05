@@ -1,0 +1,11 @@
+Artículo primero: Modifícase la norma que define los criterios destinados a establecer la equivalencia terapéutica en productos farmacéuticos en Chile, aprobada por el decreto exento Nº 27 de 2012 , en el sentido de sustituir su numeral 4.2 por el siguiente:
+"4.2 Productos farmacéuticos que deben demostrar su equivalencia terapéutica mediante estudios abreviados los productos farmacéuticos que, conteniendo al menos un principio activo, reúnan alguna de las características que a continuación se indican, deberán demostrar su equivalencia terapéutica de la forma que más adelante se señala:
+a. Los productos están formulados como "soluciones acuosas" para ser administrados por "vía parenteral", por ejemplo intravenosa, intramuscular, subcutánea, o intratecal,
+b. Los productos están formulados como "soluciones acuosas" para ser administrados por "vía oral",
+c. Los productos están formulados como "polvos para reconstituir como solución acuosa", y la solución resultante cumple con el criterio y requisitos antes señalados en los primeros puntos de este listado,
+d. Los productos son gases medicinales,
+e. Los productos están formulados como "soluciones acuosas" para ser administrados por vía "ótica" u "oftálmica" sin efecto sistémico,
+f. Los productos están formulados como "soluciones acuosas" para ser administrados por "vía tópica" sin efecto sistémico,
+g. Los productos están formulados como soluciones acuosas para nebulización o spray nasal.
+Sin perjuicio de lo dispuesto en el inciso anterior y en los casos contenidos en las letras b), c), e), f), y g), el titular de registro sanitario deberá acreditar que los excipientes de su formulación, y dispositivos de aplicación, según proceda, no afectan la absorción, eficacia y seguridad del producto, según corresponda. Para estos efectos, el titular podrá comparar su producto con otro equivalente farmacéutico que haya demostrado eficacia y seguridad.
+Se excluyen de este numeral, aquellos productos farmacéuticos que, cumpliendo con las condiciones anotadas, corresponda a alguna de las clases de especialidades farmacéuticas contempladas en las letras b), c), d) y e) del artículo 10º del Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano, aprobado por el decreto supremo Nº 3, de 2010, del Ministerio de Salud."
