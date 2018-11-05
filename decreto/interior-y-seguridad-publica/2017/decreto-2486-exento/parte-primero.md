@@ -280,15 +280,7 @@ Color Gris Grafito
 I.N.R.V.M. JDDP.56-1
 Patente JDDP-56
 29.- Fiscalía Local de Peñalolén - Macul
-Vehículo Automóvil
-Marca Nissan
-Modelo Versa Sense MT
-Año 2017
-Motor HR16094612T
-Chassis 94DBCAN17JB101407
-Color Plateado Plata
-I.N.R.V.M. JXDW.74-6
-Patente JXDW-74
+Derogado.
 30.- Fiscalía Local de Flagrancia - La Florida
 Vehículo Automóvil
 Marca Nissan
