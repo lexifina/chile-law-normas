@@ -1,0 +1,1 @@
+Artículo tercero: Ratifíquense todas las medidas que, con ocasión de la referida catástrofe cuyos efectos subsisten hasta la fecha, hubieran tomado las autoridades administrativas regionales, provinciales o comunales de Coquimbo y Valparaíso, al margen de normas legales y reglamentarias vigentes, y que hubieran requerido norma de excepción.
