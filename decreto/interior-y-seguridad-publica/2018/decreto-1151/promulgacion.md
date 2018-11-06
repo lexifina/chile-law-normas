@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Gonzalo Blumer Mac Iver, Ministro Secretario General de la Presidencia.- Cecilia Pérez Jara, Ministra Secretaria General de Gobierno.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Rodrigo Ubilla Mackenney, Subsecretario del Interior.
