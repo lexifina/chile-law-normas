@@ -1,0 +1,1 @@
+Segundo: Remítase copia digital de la presente resolución, al Gabinete del Sr. Subsecretario de Servicios Sociales, a la División de Promoción y Protección Social, a la Fiscalía, a Oficina de Partes y a las Secretarías Regionales Ministeriales de Desarrollo Social, y distribúyase según infrascrito.
