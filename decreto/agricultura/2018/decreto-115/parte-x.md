@@ -1,0 +1,5 @@
+1. Nómbrase a doña María Emilia Undurraga Marimón, RUT N° 10.309.223-K, en el cargo de Directora Nacional de la Oficina de Estudios y Políticas Agrarias, Odepa, grado 1° C de la escala única de sueldos, a contar del 30 de agosto de 2018 y hasta el 30 de agosto de 2021.
+2. Por razones impostergables de buen servicio, la funcionaria nombrada precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. El presente nombramiento otorga a la funcionaria asignada el derecho a recibir los beneficios del Estatuto Administrativo, cuando corresponda, y la asignación de alta dirección pública, contemplada en la ley N° 19.882, cuyo porcentaje será de un 70%, de acuerdo con lo establecido en el decreto N° 442, de fecha 15 de marzo de 2018, del Ministerio de Hacienda.
+4. Declárase que doña María Emilia Undurraga Marimón deberá rendir la fianza correspondiente.
+5. El gasto que irrogue el presente decreto se imputará al presupuesto vigente de la Oficina de Estudios y Políticas Agrarias, Odepa.
