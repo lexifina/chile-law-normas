@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el N° 18 del listado señalado en el artículo primero de la resolución exenta N° 5.033 de 5 de octubre de 2018 , en la parte que dice "Cepeda Armensariz", debiera decir "Cepeda Armendáriz".
