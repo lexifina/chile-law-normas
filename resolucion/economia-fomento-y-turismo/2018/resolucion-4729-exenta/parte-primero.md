@@ -1,0 +1,1 @@
+Primero: Modifícase la resolución exenta N° 1.312, de 10 de abril de 2018 , publicada en el Diario Oficial el 24 de abril del mismo año, que implementó el sistema de bitácora de captura para el sector artesanal en su resuelvo segundo, en sentido de indicar que la entrada en vigencia del acto administrativo será a partir del 30 de noviembre de 2018.
