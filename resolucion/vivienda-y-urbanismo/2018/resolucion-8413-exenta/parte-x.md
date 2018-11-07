@@ -1,0 +1,2 @@
+1. Modifícase el resuelvo 3 de la resolución exenta N° 1.253 (V. y U.) del año 2018 , en el sentido de prorrogar la fecha de cierre del 2° proceso de selección del llamado Nacional del Programa de Protección del Patrimonio Familiar 2018, hasta el día 9 de noviembre de 2018.
+2. Establécese que la resolución exenta N° 1.253 (V. y U.), del año 2018, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
