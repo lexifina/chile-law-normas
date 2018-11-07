@@ -1,2 +1,0 @@
-Por decreto exento Nº 254 de fecha 7 de marzo de 2006, se declara que la carrera profesional de Orientación Familiar impartida por el Instituto Profesional de Enac, ha cumplido con los requisitos necesarios para la liberación de ésta, según lo certifica la Pontificia Universidad Católica de Chile, quien actuó como entidad examinadora de dicha carrera.
-Asimismo, de conformidad con el artículo anterior, el Instituto Profesional de Enac queda en condiciones de otorgar independientemente el título profesional de Orientador Familiar, a contar del año 2006.
