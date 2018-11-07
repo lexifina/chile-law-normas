@@ -1,0 +1,3 @@
+1.- Acéptese la renuncia no voluntaria, a contar del 13 de junio de 2018, presentada por doña Jocelyn del Carmen Fernández Zenteno, RUN N° 7.548.651-0, Geógrafa, al cargo de Directora Nacional de Planeamiento, Jefe Superior de Servicio, cargo de Exclusiva Confianza, Grado 1°C de la EUS, de la planta de la Dirección Nacional de Planeamiento del Ministerio de Obras Públicas, con residencia en Santiago.
+2.- Déjese constancia, que la persona antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3.- Comuníquese, el presente decreto, a la interesada, a la Dirección Contabilidad y Finanzas del Ministerio de Obras Públicas, a la Dirección Nacional de Planeamiento, a la División de Recursos Humanos SOP, y a la Unidad Jurídica SOP.
