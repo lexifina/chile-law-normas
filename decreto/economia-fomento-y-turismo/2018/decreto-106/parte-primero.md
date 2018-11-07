@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 30 de mayo de 2018, a don Guillermo Pattillo Álvarez, cédula nacional de identidad N° 6.543.728-7, en el cargo de Director Nacional del Instituto Nacional de Estadísticas, grado 2° EUS.
