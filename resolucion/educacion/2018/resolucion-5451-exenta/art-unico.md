@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Subsecretario de Educación la facultad de suscribir bajo la fórmula "Por orden de la Ministra de Educación" las resoluciones que fijen los montos de las transferencias de recursos a que se refiere la ley N° 20.964, y el artículo 39 del decreto N° 366, de 2016, del Ministerio de Educación.
