@@ -1,0 +1,3 @@
+I. Apruébase como presupuesto para financiar la operación y administración del Panel de Expertos para el período enero - diciembre del año 2019, la suma de $1.929.723.024.- (mil novecientos veintinueve millones setecientos veintitrés mil veinticuatro pesos chilenos), desglosado y explicado como sigue:
+II. Publíquese la presente resolución en el sitio web institucional y en el Diario Oficial de conformidad a lo establecido en el artículo 23 del Reglamento.
+III. Remítase la presente resolución a la Comisión Nacional de Energía dentro de los cinco días siguientes a su dictación, para efectos de la fijación del cargo por servicio público al que se refiere el artículo 212-13 de la Ley General de Servicios Eléctricos, ya singularizada.
