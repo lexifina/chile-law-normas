@@ -1,0 +1,7 @@
+MODIFICA DECRETO N° 500 EXENTO, DE 2012, DEL MINISTERIO DE SALUD, QUE APRUEBA NORMA GENERAL TÉCNICA N° 136, QUE "DETERMINA LOS PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACÉUTICOS QUE DEBEN DEMOSTRAR SU EQUIVALENCIA TERAPÉUTICA Y LISTA DE PRODUCTOS FARMACÉUTICOS QUE SIRVEN DE REFERENCIA DE LOS MISMOS"
+Núm. 115 exento.- Santiago, 31 de octubre de 2018.
+Visto:
+Lo dispuesto en el DFL N° 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del DL N° 2.763, de 1979, y de las leyes N° 18.469 y 18.933; en la ley N° 20.724; en el DFL N° 725, de 1967, Código Sanitario; en el artículo 221 del decreto supremo N° 3, de 2010, del Ministerio de Salud, Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano; en el decreto supremo N° 28, de 2009, del Ministerio de Salud; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; lo informado por la División de Políticas Públicas Saludables y Promoción, mediante memorando B35 N° 880, de 2018, y
+Considerando:
+Lo solicitado por el Instituto de Salud Pública de Chile, mediante oficios N° 913 y N° 1054, ambos de 2018, en los que propone un listado de principios activos contenidos en formas farmacéuticas sólidas que deben demostrar equivalencia terapéutica, así como un listado de referentes de dichos principios y de otros contenidos en el decreto exento N° 500, de 2012, del Ministerio de Salud; dicto el siguiente
+Decreto:
