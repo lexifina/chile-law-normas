@@ -1,0 +1,4 @@
+Nómbrase a contar del 11 de junio de 2018, a doña María Angélica Teresa Cañas Precht, cédula nacional de identidad N° 9.310.115-4, de profesión Educadora de Párvulos, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Atacama, grado 5° EUS, de la Planta de Directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+Déjase constancia que la funcionaria María Angélica Teresa Cañas Precht, por razones de buen servicio, asumirá sus funciones con esta misma fecha, sin esperar la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto para el año 2018 del Ministerio de la Mujer y la Equidad de Género.
