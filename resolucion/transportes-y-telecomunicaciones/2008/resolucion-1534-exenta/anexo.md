@@ -463,3 +463,24 @@ Municipalidad de Panguipulli,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
+1455 Fono Emergencia La recepción de llamadas
+Servicio Nacional para orientación a víctimas
+de la Mujer y la de violencia contra la mujer
+Equidad de Género difundido por el
+Servicio Nacional de la
+Mujer y la Equidad de
+Género, a nivel nacional.
+1456 Fono Emergencia San La recepción de llamadas
+Miguel atendidas por personal de
+la Corporación Municipal de
+San Miguel, respecto de
+situaciones de emergencia
+que ocurran en dicha
+comuna.
+1466 Fono Emergencia La recepción de llamadas
+Parque Metropolitano atendidas por personal de
+de Santiago la Central de Cámaras del
+Parque Metropolitano de
+Santiago, respecto de
+situaciones de emergencia
+que ocurran en dicho parque.
