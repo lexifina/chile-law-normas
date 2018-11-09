@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria presentada por doña María Fernanda González Hidalgo, cédula de identidad Nº 13.789.791-1, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Atacama, a contar del día 6 de junio de 2018.
+Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
