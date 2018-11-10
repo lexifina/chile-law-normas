@@ -1,0 +1,1 @@
+Artículo cuarto.- Comprobante AOL. Los agentes comercializadores o elaboradores de recursos hidrobiológicos o sus productos derivados adscritos al sistema Trazabilidad, deberán acreditar la legalidad de estos mediante el comprobante de Acreditación Legal de Origen (AOL) que emite el Módulo AOL, toda vez que traslade los recursos o productos disponibles como stock.

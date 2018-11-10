@@ -1,0 +1,1 @@
+Artículo décimo cuarto.- Visación en relación a la talla mínima. Con respecto a la talla mínima legal en el trámite de visación, ésta podrá ser verificada en cualquier etapa de su traslado, no necesariamente en el lugar de origen.
