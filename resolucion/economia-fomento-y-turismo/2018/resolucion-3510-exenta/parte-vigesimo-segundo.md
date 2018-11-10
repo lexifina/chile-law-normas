@@ -1,0 +1,1 @@
+Artículo vigésimo segundo.- Respecto de la autorización de Agentes Elaboradores de materia prima importada. Los Agentes Elaboradores de productos hidrobiológicos obtenidos de materia prima importada deberán contar con autorización para las líneas de elaboración específicas utilizadas, otorgadas por el Servicio Nacional de Pesca y Acuicultura y abastecerse mediante el módulo AOL.

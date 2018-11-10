@@ -1,0 +1,1 @@
+Séptimo: Déjase sin efecto, a contar de la fecha de publicación en el Diario Oficial de este acto administrativo, la resolución exenta N° 11.228, de fecha 7 de diciembre de 2015 , del Servicio Nacional de Pesca y Acuicultura, que establece procedimiento único para la acreditación de origen legal de los productos harina y/o aceite, proveniente de recursos hidrobiológicos.
