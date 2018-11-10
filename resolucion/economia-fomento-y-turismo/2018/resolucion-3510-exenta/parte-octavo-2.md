@@ -1,0 +1,1 @@
+Octavo: Déjase sin efecto, a contar del 1 de octubre de 2018, la resolución exenta N° 1.319, de fecha 6 de mayo de 2014, del Servicio Nacional de Pesca y Acuicultura, que establece el procedimiento, las condiciones y requisitos generales que se deben cumplir para acreditar el origen legal de los recursos hidrobiológicos y sus productos derivados.
