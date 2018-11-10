@@ -1,1 +1,1 @@
-Décimo segundo: El Servicio fiscalizará a los agentes comercializadores y a las plantas de proceso a fin de controlar la medida de administración referida a la talla mínima legal de los recursos. Para este efecto las plantas deberán respaldar sus abastecimientos acreditando el origen legal mediante los procedimientos establecidos por el Servicio.
+Décimo segundo: Eliminado.
