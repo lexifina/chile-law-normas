@@ -1,0 +1,2 @@
+Artículo décimo.- De la Exclusión del Módulo AOL. El Servicio podrá excluir a un usuario del sistema de acreditación de origen legal electrónico o Módulo AOL, en caso que el usuario registre más de 4 incumplimientos en el plazo de un año contado de la primera suspensión.
+El usuario podrá solicitar nuevamente su inclusión en el sistema siempre que, durante el plazo de un año a contar de la exclusión, no registre incumplimiento alguno.
