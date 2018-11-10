@@ -1,0 +1,7 @@
+TÍTULO PRELIMINAR
+Objetivo
+Mejorar la calidad de vida de los adultos mayores de la comuna, entregándoles una atención, orientación o respuesta a sus requerimientos de manera eficiente y certera, basada siempre en el buen trato, entendiendo sus necesidades y teniendo en consideración las características de este grupo etario a través de una escucha activa, centrada en la persona y respetando sus derechos, entregando así una atención igualitaria con los otros grupos que residen en esta comuna.
+Así mismo, la Ordenanza busca fortalecer las redes de apoyo para el buen trato, de los sectores públicos y privados de la comuna de Talagante para fortalecer que los adultos mayores permanezcan activos y presentes en la comunidad.
+En este sentido, la presente Ordenanza pretende propender a un trato adecuado en el acceso a los Servicios, generando dignidad y bienestar en la vejez, etapa entendida como un proceso normal en el desarrollo de la vida.
+Además del aspecto normativo, se pretende capacitar al personal de los diversos Servicios y/o instituciones públicas y privadas y a los propios Adultos Mayores en los aspectos del buen trato.
+Los principios fundamentales para la presente ordenanza para la protección del adulto mayor son: a) La valoración y reconocimiento individual, comunitario e institucional de cada uno de ellos; b) La comunicación centrada en "escuchar, conocer y empatizar"; c) La igualdad; d) La dignidad; e) La calidad de vida y f) El bienestar y adaptación.
