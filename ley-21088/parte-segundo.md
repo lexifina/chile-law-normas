@@ -1,0 +1,1 @@
+Artículo segundo.- Las ciclovías existentes al momento de la publicación de esta ley deberán adecuarse a las condiciones de gestión y seguridad de tránsito que defina el Ministerio de Transportes y Telecomunicaciones en el plazo de tres años, contado desde la dictación del reglamento a que se refiere el artículo 221.
