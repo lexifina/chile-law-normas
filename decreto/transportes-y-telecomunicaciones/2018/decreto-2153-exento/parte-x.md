@@ -1,0 +1,2 @@
+1º Modifícase, a contar de la fecha del presente acto administrativo, el decreto exento Nº 2.368, de 2014, del Ministerio de Transportes y Telecomunicaciones , en el sentido de incorporar un literal e), en el numeral 1º del decreto, designándose como quinto subrogante al Jefe del Departamento de Asuntos Internacionales, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
+2º Por razones impostergables de buen servicio, la presente modificación producirá sus efectos de inmediato, sin esperar la total tramitación de este decreto.
