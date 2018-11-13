@@ -1,0 +1,3 @@
+1. Desígnase a don Francisco Antonio Matte Risopatrón, RUT Nº 6.925.290-7, en calidad de representante titular del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile, a contar de la fecha de la presente resolución, y a don Cristóbal Peña Liberona, RUT Nº 15.621.320-9, en calidad de representante suplente en el mismo Consejo, a contar de la fecha de la presente resolución.
+Por razones impostergables de buen servicio, el señor Matte Risopatrón y el señor Peña Liberona asumirán sus funciones a contar de la fecha antes señalada, sin esperar la total tramitación de la presente resolución.
+2. Déjanse sin efecto las resoluciones Nos 232 y 807, ambas de 2014, y Nº 1.166, de 2016 , todas del Ministerio de Hacienda.
