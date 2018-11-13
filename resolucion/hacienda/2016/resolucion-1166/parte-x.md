@@ -1,3 +1,0 @@
-1° Desígnase a doña María Paz Sandoval Bravo, RUT N° 16.120.827-2, a contar desde la fecha de la presente resolución, Primer Integrante Suplente de la representación titular del Ministerio de Hacienda en el Consejo Directivo del Comité Innova Chile y a don Rodrigo Aranda Lagos, RUT N° 7.560.656-7, a contar desde la fecha de la presente resolución, Segundo Integrante Suplente en el mismo consejo,
-2° Déjase sin efecto la designación de Rodrigo Ajenjo Martínez como primer integrante suplente de la representación referida en el numeral 1.
-3° Por razones impostergables de buen servicio, la señora Sandoval Bravo y el señor Aranda Lagos asumirán sus funciones a contar desde la fecha antes señalada, sin esperar la total tramitación de la presente resolución.
