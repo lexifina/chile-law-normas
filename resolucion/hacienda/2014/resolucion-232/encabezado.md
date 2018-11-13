@@ -1,7 +1,0 @@
-NOMBRA REPRESENTANTE EN EL CONSEJO DIRECTIVO DEL COMITÉ INNOVA CHILE DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN
-Núm. 232.- Santiago, 28 de mayo de 2014.- Vistos: La resolución Nº 31, de la Corporación de Fomento de la Producción, que aprueba el texto del Reglamento del Comité Innova Chile, de 2013; el decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la resolución Nº 145, de 2010, modificada por las resoluciones Nºs. 257 de 2011 y 382, de 2013, todas del Ministerio de Hacienda; la resolución Nº 1.600, de la Contraloría General de la República de 2008, y
-Considerando:
-Que, el artículo 3º del Reglamento del Comité Innova Chile, de la Corporación de Fomento de la Producción, establece el Consejo Directivo de dicho Comité y señala sus integrantes, entre los cuales se contemplan dos representantes del Ministerio de Hacienda, designados por el Ministro de Hacienda.
-Que por la resolución Nº 145, de 2010, modificada por las resoluciones Nºs. 257 de 2011, 113 de 2012 y 382 de 2013, todas del Ministerio de Hacienda, se designaron a los representantes del Ministerio de Hacienda en el referido Comité.
-Que, el Ministerio de Hacienda ha decidido actualizar la representación en el Consejo Directivo del Comité Innova Chile, de la Corporación de Fomento de la Producción, dicto la siguiente,
-Resolución:
