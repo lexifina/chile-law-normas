@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el Anexo a la referida resolución en el sentido de establecer un nuevo canal digital de reemplazo para la migración de tecnología analógica a digital, para las estaciones que se indican en Anexo adjunto a la presente resolución.
