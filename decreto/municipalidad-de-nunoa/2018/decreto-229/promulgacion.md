@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones Municipales respectivas, notifíquese por parte de la Dirección de Tránsito al interesado.- Cúmplase y hecho, archívese en el Repositorio Digital.- Andrés Zarhi Troy, Alcalde.- Miguel Ángel Ponce de León González, Secretario Municipal.
