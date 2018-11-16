@@ -1,0 +1,1 @@
+1º.- Ejecútase el Acuerdo de Consejo Nº 3.001, de 2018, que "Crea "Comité de Supervisión de Contratos sobre Concesiones Mineras ubicadas en el Salar de Atacama", y Modifica Acuerdo de Consejo Nº 2.892, de 2015, que Crea "Comité de Minería No Metálica" y sus Modificaciones".
