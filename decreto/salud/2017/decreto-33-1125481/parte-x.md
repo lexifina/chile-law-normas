@@ -1,0 +1,4 @@
+1°. Renuévase el nombramiento al Dr. Marcelo Yévenes Soto, RUN 8.329.754-9, en el cargo de Director del Servicio de Salud Concepción, grado 2 EUS, 100% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años a contar del 2 de enero de 2018.
+2°. Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo Nº 206 del 31 de diciembre de 2014, del Ministerio de Salud.
+3°. El desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio, el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4º Impútese el gasto correspondiente al Subtítulo 21, gastos en personal, del presupuesto del Servicio de Salud Concepción.
