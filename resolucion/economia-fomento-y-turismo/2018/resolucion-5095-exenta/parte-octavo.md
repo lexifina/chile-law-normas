@@ -1,0 +1,1 @@
+Artículo octavo: Informe de Ensayo. El Laboratorio del Organismo Certificador habilitado deberá detallar los resultados de las pruebas funcionales, de verificación y ensayos a los que ha sido sometido un DRI, y consignarlo en un Informe de Ensayo, que una vez finalizado, deberá ser entregado al Organismo para que respalde la emisión del Certificado de Aprobación del DRI.
