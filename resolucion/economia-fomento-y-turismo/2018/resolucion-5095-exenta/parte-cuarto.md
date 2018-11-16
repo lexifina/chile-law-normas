@@ -1,0 +1,1 @@
+Artículo cuarto: Tipos de pruebas a realizar en el DRI. Las pruebas que el Laboratorio de ensayo deberá realizar respecto de las características y componentes del DRI, se clasifican en funcionales, de verificación y de ensayo.

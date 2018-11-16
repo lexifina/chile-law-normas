@@ -1,0 +1,1 @@
+Primero: Los Dispositivos de Registro de Imágenes (DRI), independiente de su origen y previo a su comercialización en el país, deberán ser acreditados por el o los organismos de Certificación habilitados por el Servicio, ya sea por medio de Laboratorios de Ensayo propios o subcontratados y deberán sujetarse al procedimiento que a continuación se indica:
