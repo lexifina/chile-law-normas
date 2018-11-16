@@ -1,0 +1,1 @@
+Artículo noveno: Emisión del Certificado de Acreditación. Una vez que el Laboratorio ensaya la muestra, y verifica que cumple con todas las exigencias establecidas en el presente Procedimiento, el Organismo de Certificación habilitado emitirá un Certificado de Aprobación/Acreditación, por cada marca y modelo de DRI, el cual tendrá respaldo en el Informe de Ensayo.
