@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden de S.E. el Presidente de la República, Baldo Prokurica Prokurica, Ministro de Minería.- Nicolás Monckeberg Díaz, Ministro del Trabajo y Previsión Social.- Juan Andrés Fontaine Talavera, Ministro de Obras Públicas.- Susana Jiménez Schuster, Ministra de Energía.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Jenny Nicolás Turrys, Subsecretaria de Minería (S).
