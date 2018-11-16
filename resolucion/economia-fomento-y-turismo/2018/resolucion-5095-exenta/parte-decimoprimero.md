@@ -1,0 +1,2 @@
+Artículo décimo primero: Del Rechazo del DRI. El Organismo Certificador habilitado podrá rechazar un DRI, en la eventualidad que no cumpla con alguna de las pruebas de certificación comprendidas en el presente acto, en cualquier caso, el Organismo Certificador habilitado deberá detallar el motivo del rechazo en el Informe de Ensayo.
+Sin perjuicio de lo anterior, el proveedor del DRI podrá solicitar las certificaciones la cantidad de veces que sean necesarias hasta obtener su correspondiente Certificado de Aprobación o Acreditación.
