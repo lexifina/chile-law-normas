@@ -1,0 +1,3 @@
+3º.- Modifícase la resolución (A) Nº 19, de 2016 , que aprueba el Reglamento por el cual deberá regirse el "Comité de Minería No Metálica", modificada por las resoluciones (A) Nº 63 y (A) Nº 167, ambas de 2016, y por la resolución (A) Nº 29, de 2018, todas de Corfo, en el siguiente sentido:
+a) Agrégase, a continuación del punto final, de la letra g), del numeral 2º, que pasa a ser coma, la siguiente frase: "con excepción de las pertenencias OMA, Rigo, Sal y Salar, ubicadas en el Salar de Atacama".
+b) Agrégase, a continuación del punto final, de la letra h), del numeral 2º, que pasa a ser coma, la siguiente frase: "salvo que digan relación con las pertenencias OMA, Rigo, Sal y Salar, ubicadas en el Salar de Atacama".
