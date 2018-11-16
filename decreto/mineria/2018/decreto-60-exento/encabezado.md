@@ -1,0 +1,7 @@
+ESTABLECE ORDEN DE SUBROGACIÓN DE LA SECRETARÍA REGIONAL MINISTERIAL DE MINERÍA DE LA REGIÓN DE ANTOFAGASTA
+Núm. 60 exento.- Santiago, 17 de octubre de 2018.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 1/19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el DFL Nº 1/19.653, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de Administración del Estado; en el artículo 1º Nº 22 del decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; en el DFL Nº 302 de 1960, del Ministerio de Hacienda, que aprueba las disposiciones orgánicas del Ministerio de Minería; en la resolución Nº 10, de 2017, de la Contraloría General de la República y en uso de las facultades que me confiere la ley.
+Considerando:
+Que, para hacer frente a eventuales ausencias del Secretario(a) Regional Ministerial de Minería de la Región de Antofagasta, es necesario dictar un acto administrativo en el que se designe, en forma permanente, un orden de subrogación en la referida Secretaría Regional Ministerial, con el fin de mantener la continuidad de la función pública.
+Decreto:
