@@ -1,0 +1,1 @@
+Por resolución exenta Nº 412 de 24 de octubre de 2018, el Director Nacional del Instituto de Previsión Social, califica como trabajo pesado, las actividades que se indican en la referencia, desarrolladas para los empleadores que se señalan en la reseña.

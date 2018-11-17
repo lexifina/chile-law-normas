@@ -1,0 +1,6 @@
+# Resolución 412 EXENTA de 2018, Ministerio del Trabajo y Previsión Social: SE CALIFICAN COMO TRABAJO PESADO, LAS ACTIVIDADES DE "OPERADOR DE GRÚA HORQUILLA", "OPERADOR DE EQUIPOS MÓVILES", "OPERADOR DE CARGA FRONTAL", "OPERADOR Y CONDUCTOR DE EQUIPOS Y MAQUINARIA PESADA" Y "OPERADOR Y CONDUCTOR DE CAMIÓN BETONERO" DESARROLLADAS PARA LOS EMPLEADORES "EMPRESA ALGAS MARINAS ALGAMAR", "EMPRESA ULTRA PORT LTDA.", "EMPRESA DEL MAR CONTAINERS S.A.", "MINERA CERRO NEGRO", "CONSTRUCTORA DEFLUV LTDA.", "EMPRESA MOVITEC LTDA.", "CÍA. MINERA MAIPO", "EMPRESA TRANSPORTES TAMAYA", "EMPRESA INVERSIONES MALLOCO", "COMERCIAL MAIPO", "EMPRESA RUPERTO VÁSQUEZ ESTAY" Y "SOCIEDAD PÉTREOS S.A."
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1125569&idVersion=2018-11-17>
+- Date: 2018-11-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de noviembre de 2018 (2018-11-17); publicada en el Diario Oficial el 17 de noviembre de 2018, promulgada el 24 de octubre de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
