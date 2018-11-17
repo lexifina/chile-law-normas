@@ -1,0 +1,1 @@
+Artículo cuarto .- Dentro del plazo de ocho meses contado desde la publicación de la presente ley en el Diario Oficial, se deberá dictar el reglamento que establezca las disposiciones necesarias para su ejecución.".
