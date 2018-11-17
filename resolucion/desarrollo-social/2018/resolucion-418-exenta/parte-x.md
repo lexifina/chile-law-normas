@@ -1,4 +1,4 @@
-1° Modifícase, resolución exenta Nº 262, de fecha 11 de abril de 2017 , en el sentido que se incorpora como nuevo sujeto pasivo bajo la letra J) Asesor/a Jefe del Gabinete de Servicios Sociales y letra K) Asesores/as de Niñez.
+1° Modifícase, resolución exenta Nº 262, de fecha 11 de abril de 2017, en el sentido que se incorpora como nuevo sujeto pasivo bajo la letra J) Asesor/a Jefe del Gabinete de Servicios Sociales y letra K) Asesores/as de Niñez.
 2° Establécese, como sujetos pasivos de la ley Nº 20.730 que regula el lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios, a los siguientes funcionarios de la Subsecretaría de Servicios Sociales:
 A) Jefe/a de División de Promoción y Protección Social, Sr. Camilo Herrera Barros.
 B) Jefe/a de División de Administración y Finanzas, Sr. Juan de Solminihac Castro.
