@@ -1,0 +1,1 @@
+Artículo sexto: Certifíquese por el Departamento de Fomento de la Cultura y las Artes, a través de la Secretaría del Fondo para el Fomento de la Música Nacional, el domicilio de Rodrigo Velasco Alessandri para efectos de proceder a la notificación ordenada en esta resolución.
