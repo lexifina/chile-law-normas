@@ -1,0 +1,1 @@
+Artículo tercero: Archívese copia de la presente resolución exenta, junto con la resolución exenta Nº 846, modificada por la resoluciones exentas Nºs 3.344 y 4.481, todas de 2018 y de la Subsecretaría de Educación.
