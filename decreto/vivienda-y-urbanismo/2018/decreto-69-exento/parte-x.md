@@ -1,0 +1,4 @@
+1°.- Apruébase el siguiente Programa de Expropiaciones para el año 2018 y siguientes, en la Región de Atacama, para la adquisición de los lotes ubicados en la comuna de Copiapó, a ser destinados a la ejecución del proyecto "Construcción Prolongación Doble Vía Avda. El Palomar, Copiapó" (Código BIP N° 30124586-0) y que se grafican en los Planos de Expropiación, denominados "Construcción Prolongación Doble Vía Avenida El Palomar, Copiapó", código EP-EXP-01/02-v4 y EP-EXP-02/02-v4, láminas 1 y 2 de 2, elaborados a escala 1:500, por la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Atacama y que se singularizan a continuación:
+.
+Superficie aproximada inmueble a expropiar: 11.467,81 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Copiapó si lo hubiere.
