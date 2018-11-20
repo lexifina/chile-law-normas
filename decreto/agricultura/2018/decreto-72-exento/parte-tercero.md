@@ -1,0 +1,1 @@
+Artículo tercero: Exímase del uso del disco distintivo establecido en el inciso 1° del artículo 3, del decreto ley N° 799, de 1974, del Ministerio del Interior, al vehículo individualizado en el artículo primero.
