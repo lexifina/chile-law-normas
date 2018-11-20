@@ -1,8 +1,0 @@
-FIJA NUEVO ORDEN DE SUBROGACIÓN DEL SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE LA ARAUCANÍA
-Núm. 84 exento.- Santiago, 15 de febrero de 2018.
-Visto:
-Lo dispuesto en los artículos 7 y 81 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo, en adelante Estatuto Administrativo; en el artículo 62 del decreto con fuerza de ley 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley N° 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en las resoluciones N° 1.600, de 2008, y 10, de 2017, ambas de la Contraloría General de la República.
-Considerando:
-1. Que, atendido el oficio ordinario N° 83, de 16 de enero de 2018, del Intendente de la Región de la Araucanía, en el que consta su conformidad con la terna de subrogantes al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de dicha región, propuesta por esta última autoridad mediante el oficio ordinario N° 3, de 5 de enero de 2018.
-2. Y dada la facultad contemplada en el artículo 81 del Estatuto Administrativo, y en el artículo 1, Capítulo I, N° 22, del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que permite a la autoridad determinar el orden de subrogación en los casos de cargos de exclusiva confianza.
-Decreto:
