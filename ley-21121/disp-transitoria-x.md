@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones contempladas en la presente ley sólo se aplicarán a los hechos cometidos con posterioridad a su entrada en vigencia. En consecuencia, las disposiciones legales que son modificadas por esta ley seguirán vigentes para todos los efectos relativos a la persecución de los delitos cometidos con anterioridad a su publicación.".
