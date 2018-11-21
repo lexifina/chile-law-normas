@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 18 de abril de 2018, a don Aldo Alexander Erazo Aracena, cédula nacional de identidad N° 15.010.965-5, como Secretario Regional Ministerial de Energía de la Región de Antofagasta, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Antofagasta.
+2.- Déjase presente que don Aldo Erazo Aracena, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
