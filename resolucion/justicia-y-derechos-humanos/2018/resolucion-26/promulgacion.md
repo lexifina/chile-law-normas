@@ -1,0 +1,1 @@
+El texto completo de dicha resolución se encuentra a disposición del público, para su consulta, en las dependencias de la Defensoría Penal Pública y en su página web www.dpp.cl, en la Sección Licitaciones.- Andrés Mahnke Malschafsky, Defensor Nacional.
