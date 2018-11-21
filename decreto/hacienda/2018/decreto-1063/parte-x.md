@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de agosto de 2018, la renuncia voluntaria de don Francisco Javier Orellana Rivera, RUT Nº 10.987.628-3, al cargo titular de Juez del Tribunal Tributario y Aduanero de la Región de Valparaíso, con asiento en la comuna de Valparaíso, grado V equivalente a la Escala de Sueldos Bases Mensuales del Personal Superior del Poder Judicial.
