@@ -1,0 +1,2 @@
+1° Apruébase la cancelación de la sucursal establecida en Chile del Banco de la Nación Argentina.
+2° Inscríbase esta resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días contados desde la fecha de esta resolución, anotándose al margen de la inscripción de la resolución que autorizó la instalación de la Sucursal.
