@@ -1,0 +1,2 @@
+Autorízase la circulación en días sábado, domingo y festivos sin restricción de horario, de la camioneta fiscal del Instituto de Previsión Social, marca Nissan, modelo NP 300 DC XE 2.5 MT, año 2018, número de motor QR25004577P, número de chasis 3N6AD33U1JK847142, color Blanco, placa patente KCDW-18-6.
+Díctese el acto administrativo correspondiente a fin de asignar el vehículo ya descrito al Director del Instituto de Previsión Social.
