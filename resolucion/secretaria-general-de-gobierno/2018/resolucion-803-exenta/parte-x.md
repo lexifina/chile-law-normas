@@ -1,0 +1,2 @@
+Desígnese como Coordinadora Regional del Fondo de Fortalecimiento de las Organizaciones de Interés Público y del Fondo de Medios de Comunicación Social Regionales, Provinciales y Comunales, de la Región de la Araucanía, a doña Blanca Daniela Silva Olea, RUN: 16.151.918-9, funcionaria a contrata, grado 11 EUS, de esta Secretaría Regional Ministerial de Gobierno, a contar de esta fecha.
+Déjese sin efecto la resolución exenta N° 201, del 16 de marzo de 2016, de esta Secretaría Regional Ministerial.
