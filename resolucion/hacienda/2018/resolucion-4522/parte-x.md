@@ -1,0 +1,1 @@
+Por resolución Ex. SII Nº 4.522, del 19 de noviembre de 2018, se aceptó la renuncia de don Álvaro Nicolás Droguett Cornejo, RUT Nº 13.503.745-1, en el cargo de Secretario Suplente en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Santiago.
