@@ -1,0 +1,2 @@
+1. Iníciase el proceso de Evaluación Ambiental Estratégica asociado a la Actualización del Plan Regulador Comunal (PRC) de Curacautín, en base a lo establecido en el decreto N° 32 de 17 de agosto de 201, del Ministerio del Medio Ambiente que aprueba el reglamento para la Evaluación Ambiental Estratégica.
+2. Publíquese en el Diario Oficial, en el sitio electrónico institucional y en un diario o periódico de circulación masiva el presente decreto alcaldicio, según lo establecido en el artículo 16 del reglamento vigente para la Evaluación Ambiental Estratégica.
