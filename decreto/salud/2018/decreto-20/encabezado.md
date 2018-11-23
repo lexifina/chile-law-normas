@@ -1,0 +1,11 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA SUPERINTENDENCIA DE SALUD
+Núm. 20.- Santiago, 7 de marzo de 2018.
+Vistos:
+Lo dispuesto en el artículo 32 N° 6 de la Constitución Política de la República de Chile; en el artículo 47 del DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en los artículos 32 al 52 del DFL N° 29, de 2004, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el decreto N° 1.825, de 1998, del Ministerio del Interior , que aprueba el Reglamento General de Calificaciones del personal afecto al Estatuto Administrativo; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+1° Que, el Instructivo Presidencial Sobre Buenas Prácticas Laborales en Desarrollo de Personas en el Estado (en adelante IP), firmado por la Presidenta de la República el 26 de enero de 2015, señala que las instituciones públicas deberán generar las condiciones necesarias para promover servicios de calidad, de modo que los funcionarios y funcionarias se desempeñen en condiciones de dignidad, eficiencia, mérito, e innovación.
+2° Que, en este sentido, se debe buscar desarrollar acciones y prácticas para mejorar distintos procesos, dentro de los cuales se encuentra la gestión del desempeño.
+3° Que, en relación a esta materia, las orientaciones del IP señalan que los servicios deberán incorporar en su reglamento, instrumentos y prácticas, los aspectos necesarios para propender a que el resultado del proceso de evaluación del desempeño, sea lo más informado y transparente posible y permita fundar decisiones de gestión.
+4° Que, en base a esto, la Superintendencia de Salud (en adelante Superintendencia) requiere contar con un Reglamento Especial de Calificaciones para su personal, alineado a la estrategia institucional y orientado a fortalecer la gestión de desempeño de sus funcionarios y funcionarias.
+Decreto:
+Apruébase el siguiente Reglamento Especial de Calificaciones del personal de la Superintendencia:
