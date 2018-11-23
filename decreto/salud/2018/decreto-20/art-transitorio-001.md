@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- El Reglamento Especial de Calificaciones del personal de la Superintendencia, que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicia con posterioridad a su publicación en el Diario Oficial.
