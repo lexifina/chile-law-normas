@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de las Culturas, las Artes y el Patrimonio, a don Mauricio José Rojas Mullor, RUN 4.435.722-4, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
