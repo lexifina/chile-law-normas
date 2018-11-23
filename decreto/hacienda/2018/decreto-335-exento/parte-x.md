@@ -1,0 +1,1 @@
+Declárase oficial la "XLI Cuadragésima Primera Exposición Ganadera, Agrícola y Artesanal", organizada por la Asociación Gremial de Agricultores de San Carlos, RUT N° 70.908.900-5, a realizarse los días 7, 8, 9 y 10 de marzo de 2019, en el recinto Exposición, ubicado en Luis Cruz Martínez esquina Avenida Baena, ciudad de San Carlos, Provincia de Punilla, Región de Ñuble.
