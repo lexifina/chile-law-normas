@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministra de Estado en la cartera de las Culturas, las Artes y el Patrimonio, a doña Consuelo Valdés Chadwick, RUN 4.944.145-2, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
