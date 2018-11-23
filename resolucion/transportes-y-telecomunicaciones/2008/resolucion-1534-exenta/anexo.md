@@ -484,3 +484,11 @@ Parque Metropolitano de
 Santiago, respecto de
 situaciones de emergencia
 que ocurran en dicho parque.
+1457 Fono Emergencia La recepción de llamadas
+La Serena atendidas por personal de la
+Sala Espejo de la Central de
+Cámaras de Televigilancia de
+la Municipalidad de La Serena,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
