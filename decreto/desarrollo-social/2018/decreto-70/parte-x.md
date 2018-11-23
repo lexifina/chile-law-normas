@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 5 de abril de 2018, la renuncia voluntaria presentada por doña Claudia Díaz Morales, RUN Nº 14.201.839-K, Profesional, en el cargo de Secretaria Regional Ministerial de Desarrollo Social, Región del Libertador General Bernardo O'Higgins.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
+3º.- Rebájese el menor gasto que demande el cumplimiento del presente acto administrativo a la Partida 21, Capítulo 09, Programa 01, Subtítulo 21-01 "Persona Planta" del Presupuesto del Ministerio de Desarrollo Social para el año 2018.
