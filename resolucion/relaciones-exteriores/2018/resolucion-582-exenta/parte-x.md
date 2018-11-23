@@ -1,0 +1,4 @@
+1.- Apruébase el Convenio de Desempeño Individual del Alto Directivo Público, por un segundo período, a don Edgardo Gabriel Vega Artigues, cédula nacional de identidad N° 8.635.675-9, Subdirector Nacional del Instituto Antártico Chileno, grado 4° de la Escala Única de Sueldos, por el período comprendido entre el 2 de septiembre de 2018 hasta el 2 de septiembre de 2021, ambas fechas inclusive.
+2.- Que el Convenio en comento, forma parte integrante de la presente resolución exenta.
+3.- Remítase copia íntegra de la presente resolución con los antecedentes adjuntos, al señor Director de la Dirección Nacional del Servicio Civil, DNSC, y al Sistema Informático de Convenios de Desempeño (SICDE) del mismo organismo, para su registro y trámites administrativos correspondientes.
+4. Notifíquese copia de la presente resolución a las Jefaturas de Departamento y Unidades del Instituto para su debido conocimiento y cabal cumplimiento, según corresponda.
