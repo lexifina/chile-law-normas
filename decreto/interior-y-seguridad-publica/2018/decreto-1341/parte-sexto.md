@@ -1,0 +1,1 @@
+Artículo sexto: Las actividades del Consejo se desarrollarán en dependencias del Ministerio del Interior y Seguridad Pública, Cartera que a través de la Secretaría Técnica aportará los elementos logísticos y de apoyo para su adecuada realización, con cargo a su presupuesto, y con plena observancia del principio de legalidad del gasto público.
