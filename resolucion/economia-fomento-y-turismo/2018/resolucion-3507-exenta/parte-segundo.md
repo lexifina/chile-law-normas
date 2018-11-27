@@ -1,0 +1,1 @@
+Artículo segundo: Deróguese la resolución administrativa exenta N° 2.308, de 30 de septiembre de 2014, que aprobó las Políticas de Riesgo de la Subsecretaría de Economía y Empresas de Menor Tamaño, y la resolución administrativa exenta N° 2.191, de 6 de julio de 2016 , que modificó la resolución administrativa exenta N° 2.308 previamente señalada.
