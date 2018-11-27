@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de octubre de 2018, la renuncia voluntaria presentada por don Claudio Enrique Antonio Sepúlveda Valenzuela, RUT Nº 6.732.278-9, en el cargo de Director Nacional, grado 1 de la Escala de Servicios Fiscalizadores, de la Planta Directiva Exclusiva Confianza, del Servicio Nacional de Aduanas.
