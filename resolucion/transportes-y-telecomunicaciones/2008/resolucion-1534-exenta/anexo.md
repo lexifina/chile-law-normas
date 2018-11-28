@@ -492,3 +492,14 @@ la Municipalidad de La Serena,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
+1488 Fono Emergencia La recepción de llamadas
+Metro de Santiago atendidas por personal del
+Centro Integrado de Control
+de la Empresa de Transportes
+de Pasajeros Metro S.A.,
+respecto de situaciones que
+revistan carácter de abusos
+deshonestos al interior de
+la red del Metro de Santiago,
+en la Región Metropolitana
+de Santiago.
