@@ -1,0 +1,1 @@
+Décimo Tercero.- Normas supletorias. En todo lo no previsto por el presente Reglamento Especial de Calificaciones del Personal, se aplicarán las normas del Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo de la ley N° 18.834, aprobado por el decreto supremo N° 1.825 de 1998, del Ministerio del Interior.
