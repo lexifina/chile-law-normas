@@ -1,0 +1,1 @@
+Segundo.- Formatos. Corresponderá al Director/a Ejecutivo/a de Conicyt aprobar mediante resolución los modelos de Hoja de Vida, Hoja de Informes de Evaluación, Hoja de Precalificación, Hoja de Calificaciones y los Instrumentos Auxiliares del Sistema de Calificaciones (Autoevaluación, Compromiso de Desempeño Individual, Entrevistas de Retroalimentación).
