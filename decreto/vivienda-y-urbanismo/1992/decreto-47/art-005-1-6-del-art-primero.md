@@ -45,9 +45,10 @@ accesos peatonales y vehiculares desde la
 vía pública.
 c) Planta de todos los pisos, debidamente
 acotadas, señalando el o los
-destinos contemplados. Las cotas deberán
-ser suficientes para permitir calcular
-la superficie edificada de cada planta.
+destinos contemplados. Las cotas
+deberán ser suficientes para permitir
+calcular la superficie edificada de
+cada planta.
 d) Cortes y elevaciones que ilustren los
 puntos más salientes de la edificación,
 sus pisos y niveles interiores, la línea
@@ -83,6 +84,7 @@ b) Especificaciones técnicas de cada una de las instalaciones de ascensores, mo
 c) Estudio de Ascensores, cuando corresponda.
 14. Plano de Accesibilidad en caso de edificios a los que se refiere el Artículo 4.1.7. de esta Ordenanza, a una escala adecuada, que grafique el cumplimiento de las normas de accesibilidad universal y discapacidad que correspondan, detallando en éste los datos usados para el cálculo de cada rampa del proyecto incluyendo esquemas en planta y corte, además del trazado y ancho de la ruta accesible, incorporando, según sea el caso, los accesos del edificio, los recintos y áreas del edificio que esta ruta conecta.
 Se incorporará además una Memoria de Accesibilidad del proyecto suscrita por el arquitecto a través de la cual se demuestre el cumplimiento de las disposiciones de accesibilidad universal y discapacidad que corresponda al proyecto y otras que se desee incorporar en éste, tendientes al mismo fin.
+15. Proyecto de telecomunicaciones junto con sus planos y respectivas especificaciones técnicas, suscritos por el proyectista de telecomunicaciones, cuando se trate de proyectos de edificación que deban registrarse en el Registro de Proyectos Inmobiliarios.
 Los niveles y superficies declaradas serán responsabilidad del profesional competente suscriptor del proyecto.
 En los dibujos de las plantas, cortes y elevaciones se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado se admitirán planos a otra escala.
 Respecto de los antecedentes identificados con los números 7., 8., 10. y 11. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso. Igualmente y cuando el proyecto contemple ascensores y otras instalaciones similares, se agregarán dos copias adicionales de la carpeta señalada en el numeral 13 de este artículo, con todos sus antecedentes.

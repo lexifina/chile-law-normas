@@ -1,1 +1,1 @@
-Artículo 5.9.7. Los edificios que consulten instalaciones interiores tales como teléfonos o televisión por cable, deberán contemplar ductos independientes para contener los cables, cuya sección admita la prestación de dichos servicios por más de un proveedor.
+Artículo 5.9.7. En las edificaciones que deban contar con proyecto de telecomunicaciones, conforme al Reglamento al que se refiere el artículo 7° quáter de la ley N° 18.168, las respectivas instalaciones de telecomunicaciones deberán cumplir con las especificaciones técnicas señaladas en dicho Reglamento
