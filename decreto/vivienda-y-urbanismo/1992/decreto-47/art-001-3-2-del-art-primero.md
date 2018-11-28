@@ -10,4 +10,5 @@ Artículo 1.3.2. De conformidad con lo dispuesto en la Ley General de Urbanismo 
 9. La falta de Revisor de Proyecto de Cálculo Estructural, cuando corresponda su contratación.
 10. La inexistencia de Libro de Obras, las adulteraciones de éste, la omisión de las firmas correspondientes en las instrucciones y observaciones, o el incumplimiento de tales instrucciones sin justificación.
 11. Emplear materiales o elementos industriales defectuosos que contravengan las disposiciones de esta Ordenanza.
+12. Ejecución de una obra en disconformidad con los planos, especificaciones y demás antecedentes del permiso aprobado.
 Las multas se aplicarán a quienes resulten responsables de la infracción, de acuerdo a la sentencia dictada al efecto por el Juez de Policía Local correspondiente.
