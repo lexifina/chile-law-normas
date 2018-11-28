@@ -90,7 +90,7 @@ a 100 personas.
 "Estudio de evacuación": evaluación de los sistemas de evacuación de una edificación en caso de emergencia, que garantice la salida de las personas, conforme a la carga de ocupación del proyecto, suscrito por un profesional especialista.
 "Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.
 "Estudio de seguridad": evaluación de las condiciones de seguridad que ofrece una construcción o un proyecto de construcción a sus posibles ocupantes, suscrito por un profesional competente.
-"Fachada": cualquiera de los paramentos exteriores de un edificio.".
+"Fachada": cualquiera de los paramentos exteriores de un edificio.
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 "Huella podotáctil": recorrido de pavimento con texturas en sobre relieve y contraste cromático respecto del pavimento circundante, destinada a guiar y/o alertar de los cambios de dirección o de nivel en una circulación peatonal.
@@ -123,7 +123,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Muro medianero": el que pertenece en común a los dueños de dos predios colindantes.
 "Muro soportante": aquel que forma parte de la estructura de un edificio y resiste una carga determinada, además de su propio peso.
 "Norma oficial": DEROGADO.
-"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).".
+"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).
 "Norma Técnica Oficial": la elaborada por el Instituto Nacional de Normalización, aprobada por decreto supremo.
 "Normas urbanísticas": todas aquellas disposiciones de carácter técnico derivadas de la Ley General de Urbanismo y Construcciones de esta Ordenanza y del Instrumento de Planificación Territorial respectivo aplicables a subdivisiones, loteos y urbanizaciones tales como, ochavos, superficie de subdivisión predial mínima, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o que afecten a una edificación tales como, usos de suelo, sistemas de agrupamiento, coeficientes de constructibilidad, coeficientes de ocupación de suelo o de los pisos superiores, alturas máximas de edificación, adosamientos, distanciamientos, antejardines, ochavos y rasantes, densidades máximas, exigencias de estacionamientos, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o cualquier otra norma de este mismo carácter, contenida en la Ley General de Urbanismo y Construcciones o en esta Ordenanza, aplicables a subdivisiones, loteos y urbanizaciones o a una edificación.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
@@ -169,6 +169,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Red vial básica": conjunto de vías existentes, que por su especial importancia para el transporte urbano, pueden ser reconocidas como tales en los instrumentos de planificación territorial.
 "Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.
 "Registro de la Ley Nº 20.296": el Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, tanto verticales como inclinados o funiculares, montacargas y escaleras o rampas mecánicas, creado por la ley Nº 20.296.
+"Registro de Proyectos Inmobiliarios" : Registro público y electrónico, contemplado en el artículo 7° quáter de la ley N° 18.168, implementado y mantenido por la Subsecretaría de Telecomunicaciones en su página web, para efectos de la inscripción de los proyectos inmobiliarios.
 "Rehabilitación de un inmueble": recuperación o puesta en valor de una construcción, mediante obras y modificaciones que, sin desvirtuar sus condiciones originales, mejoran sus cualidades funcionales, estéticas, estructurales, de habitabilidad o de confort.
 "Remodelación de un inmueble": modificación interior o exterior de una construcción para adecuarla a nuevas condiciones de uso mediante transformación, sustracción o adición de elementos constructivos o estructurales, conservando los aspectos sustanciales o las fachadas del inmueble original.
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
@@ -190,9 +191,9 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Suelo natural": estado natural del terreno anterior a cualquier modificación artificial practicada en él.
 "Suelo urbano": DEROGADO.
 "Superficie común": superficie edificada de uso común calculada hasta el eje de los muros o línea que la separa de la superficie útil.
-"Superficie edificada": superficie de una construcción calculada horizontalmente por pisos, sin incluir los vacíos, los ductos verticales y las escaleras de evacuación, medida hasta la cara exterior de los muros perimetrales.
-"Superficie servida": superficie útil que se sirve de los sistemas de evacuación.
-"Superficie útil": suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común.
+"Superficie edificada": superficie de una construcción calculada horizontalmente por pisos, sin incluir los vacíos, los ductos verticales y las escaleras de evacuación, medida hasta la cara exterior de los muros perimetrales.".
+"Superficie servida": superficie útil que se sirve de los sistemas de evacuación.".
+"Superficie útil": suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común.".
 "Supermercado": edificación cerrada destinada a la venta al público de productos diversos, mediante el sistema de autoservicio generalmente en una misma sala de venta.
 "Supervisor": autor del proyecto de arquitectura de una obra o el profesional competente que lo reemplace, cuya misión es velar por que el proyecto de arquitectura se materialice en la forma concebida y de acuerdo con el correspondiente permiso de edificación.
 "Tabique no soportante": elemento vertical de separación no estructural.
