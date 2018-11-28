@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en el grado de Lazo de Dama, a doña Sagrario de los Ángeles Portillo Banegas y en el grado de Caballero, a don Abner Rodil Castillo Hernández, ambos ciudadanos hondureños, en reconocimiento a su brillante trayectoria profesional.
