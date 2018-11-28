@@ -1,0 +1,1 @@
+Comuníquese al Sr. Intendente de la Novena Región de la Araucanía, publíquese en el Diario Oficial de la República, infórmese a todas las Direcciones y Unidades Municipales y Servicios traspasados.- Alfredo Riquelme Arriagada, Alcalde.- Ernestina Alvarado Mella, Secretaria Municipal.
