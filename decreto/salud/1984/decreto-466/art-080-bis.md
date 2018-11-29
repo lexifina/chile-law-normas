@@ -1,0 +1,1 @@
+Artículo 80 bis: Los depósitos de vacunas e inmunoglobulinas deberán ser dirigidos técnicamente por un químico farmacéutico o enfermera(o), durante el horario indispensable y compatible con la complejidad del establecimiento, y serán los responsables de las actividades que en ellos se realicen
