@@ -1,0 +1,3 @@
+CERTIFICADO N° 606
+Certifico: Que por escritura pública de fecha 5 de julio de 2018 y escritura complementaria de 27 de septiembre de 2018, ambas otorgadas ante el Notario de Santiago de don Andrés Felipe Rieutord Alvarado, con domicilio en La Concepción N° 65, piso 2, Providencia, se redujo el acta de la junta extraordinaria de accionistas de Colmena Compañía de Seguros de Vida S.A., celebrada con fecha 3 de julio de 2018, en la cual se acordó por la unanimidad de las acciones emitidas el saneamiento de la nulidad del vicio formal incurrido en la omisión de la inscripción en el Registro de Comercio del certificado N° 97 de la Comisión para el Mercado Financiero emitido con fecha 16 de febrero de 2018, que es del siguiente tenor:
+"CERTIFICADO 97
