@@ -11,7 +11,7 @@ TITULO IV De los Almacenes Farmacéuticos y de los Almacenes Farmacéuticos Comp
 PARRAFO I
 PARRAFO II Del Personal, sus Obligaciones y Responsabilidades
 TITULO V De los Botiquines
-TITULO VI De los Depósitos de Productos Farmacéuticos, Humanos Veterinarios y Dentales
+TITULO VI De los Depósitos de Productos Farmacéuticos Humanos, Veterinarios, Dentales y Cámaras de Vacunas e Inmunoglobulinas
 TITULO VII De la Subasta de Productos Farmacéuticos y Alimento de Uso Médico
 TITULO VIII De las Sanciones y Otras Disposiciones
 TITULO IX Petitorio de Farmacia
