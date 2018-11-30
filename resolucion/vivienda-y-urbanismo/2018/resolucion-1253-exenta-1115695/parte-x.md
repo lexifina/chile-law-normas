@@ -39,6 +39,9 @@ No obstante que los proyectos de Mantención no son parte de los tipos de proyec
 .
 Nota.
 *De los recursos asignados a la Región del Biobío en cuadro precedente, se deberá destinar en las selecciones de este llamado como mínimo un 20%, para atender a la provincia de Arauco.
+CUADRO DE RECURSOS PARA ÚLTIMA SELECCIÓN(*)
+.
+(*) Estos montos pueden variar producto de ajustes de recursos para atender otros requerimientos ya sean regionales o nacionales.
 5. El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles destinados a este llamado, según la tabla precedente, incluidos los Servicios de Asistencia Técnica que correspondan.
 Se podrán disminuir los recursos del presente llamado o aumentarlos con cargo a los recursos asignados para el Programa de Protección del Patrimonio Familiar del año 2018, por resolución de la Ministra de Vivienda y Urbanismo, como también determinar la redistribución de recursos por títulos y/o por región, de acuerdo a la necesidad de cada región.
 6. Para los Proyectos de Mejoramiento del Entorno destinados a controlar la acción de plagas de insectos xilófagos (como termitas o larvas de coleópteros) en un sector de viviendas de un mismo barrio, se tendrán las siguientes consideraciones especiales:
