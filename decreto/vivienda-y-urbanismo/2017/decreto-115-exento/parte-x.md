@@ -2,5 +2,5 @@
 .
 .
 .
-Superficie total aproximada inmuebles a expropiar: 3.289,92 metros cuadrados.
+Superficie total aproximada inmuebles a expropiar: 3.719,04 m² (tres mil setecientos diecinueve coma cero cuatro metros cuadrados).
 2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Antofagasta, si lo hubiere.
