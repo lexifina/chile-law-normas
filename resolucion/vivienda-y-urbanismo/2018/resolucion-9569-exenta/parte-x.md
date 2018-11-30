@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta Nº 12.687 (V. y U.), de fecha 26 de octubre de 2017 , en el sentido de sustituir los montos correspondientes al subsidio base de 2 personas beneficiarias, por aquellos que se señalan a continuación, en la nómina de seleccionados de la Región del Biobío denominada "Región del Biobío Complementa 2da Selección Llamado PPPF Barrios (Res. Int. Nº 1214)" para las siguientes personas:
+.
+2. Impútase la diferencia de 70 unidades de fomento, correspondiente a los incrementos por concepto de Accesibilidad Universal reflejada en la tabla inserta en el resuelvo 1 de la presente resolución exenta, a los recursos autorizados a la Región del Biobío para el Programa de Protección del Patrimonio Familiar del año 2018.
+3. Establécese que la resolución exenta Nº 12.687 (V. y U.), de fecha 26 de octubre de 2017, y su modificación, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
