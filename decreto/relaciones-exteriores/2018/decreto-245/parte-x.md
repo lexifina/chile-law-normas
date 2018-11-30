@@ -1,0 +1,1 @@
+Acéptase, a contar del 10 de agosto de 2018, la renuncia voluntaria presentada por el señor Óscar Alfonso Silva Navarro (RUN N° 5.424.401-0), al cargo de Subsecretario de Relaciones Exteriores, de la Planta de Secretaría y Administración General, del Ministerio de Relaciones Exteriores.
