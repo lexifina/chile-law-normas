@@ -1,0 +1,2 @@
+1° Acéptase, a contar del día 11 de marzo de 2018, la renuncia no voluntaria presentada por la señora Nora Inés Araya Valenzuela, Rut N° 9.313.907-0, al cargo de Secretaria Regional Ministerial de Minería de la Región de Tarapacá, de la Planta Directiva, grado 5° de la EUS, en el que fue designada mediante decreto supremo (A) N° 36, de fecha 1° de abril de 2014, del Ministerio de Minería.
+2° Declárase que la funcionaria antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
