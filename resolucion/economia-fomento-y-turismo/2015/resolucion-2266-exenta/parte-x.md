@@ -1,5 +1,5 @@
 Iº.- Ejecútase el Acuerdo adoptado por el Comité de Asignación de Fondos - CAF, en su sesión Nº 24, de 17 de noviembre de 2015.
-IIº.- Déjase sin efecto la resolución (E) Nº 1.156, de 2015 , del Gerente de Desarrollo Competitivo, que regula los Programas de Desarrollo de Proveedores - PDP.
+IIº.- Déjase sin efecto la resolución (E) Nº 1.156, de 2015, del Gerente de Desarrollo Competitivo, que regula los Programas de Desarrollo de Proveedores - PDP.
 IIIº.- Aprúebase el nuevo Reglamento del Programa de Desarrollo de Proveedores, en adelante también denominado "PDP", cuyo texto es del siguiente tenor:
 REGLAMENTO DEL PROGRAMA DE DESARROLLO DE PROVEEDORES - PDP
 1.- OBJETO
@@ -32,10 +32,9 @@ Una o más empresas públicas, sociedades en las que el Estado o un órgano de l
 Para empresas con un tiempo de operación inferior a un año, aplicará la proyección de rentas o ventas netas, a fin de establecer el cumplimiento de las ventas señalado.
 El Demandante co-ejecutor deberá ser una empresa que actúe en el mismo ámbito de la Demandante o en una actividad complementaria, y ser parte de la cadena productiva.
 5.- COFINANCIAMIENTO
-El cofinanciamiento de Corfo a un PDP no podrá exceder el 50% del costo total en cada Etapa.
-Los montos máximos por cada Etapa son:
-. El cofinanciamiento total de Corfo para la Etapa de Diagnóstico no podrá exceder a $10.000.000.- (diez millones de pesos).
-. El cofinanciamiento anual de Corfo para la Etapa de Desarrollo no podrá exceder a $60.000.000.- (sesenta millones de pesos).
+Los porcentajes y montos máximos de cofinanciamiento por cada Etapa, son los siguientes:
+. El cofinanciamiento total de Corfo para la Etapa de Diagnóstico no podrá exceder el 50% de costo total del proyecto, con un tope de $10.000.000.- (diez millones de pesos).
+. El cofinanciamiento anual de Corfo para la Etapa de Desarrollo no podrá exceder el 40% del costo total del proyecto, con un tope de $50.000.000.- (cincuenta millones de pesos). Para aquellos proyectos que incorporen componentes de sustentabilidad, en los términos establecidos en el "Cuestionario de Evaluación de Sustentabilidad", contenido en el "Formulario de Postulación", el cofinanciamiento anual de Corfo para la Etapa de Desarrollo no podrá exceder el 50% del costo total del proyecto, con un tope de $60.000.000.- (sesenta millones de pesos).
 Con estos recursos podrá cofinanciarse todas aquellas actividades necesarias para el desarrollo de cada Etapa del Programa, tales como el diagnóstico de las empresas Proveedoras y Demandante, la elaboración del Plan de Trabajo y su implementación a través de la contratación de consultorías, contratación del Coordinador, asistencia técnica, capacitación y acciones de promoción y difusión, según corresponda.
 Concurriendo un Demandante Co-ejecutor al proyecto, su aporte será de al menos un 10% del costo total del proyecto; de concurrir dos o más Demandantes Co-ejecutores, su aporte en conjunto deberá ser de al menos un 20% del costo total del proyecto. El aporte del/de los Demandante/s Co-ejecutor/es no podrá superar el 25% del costo total del proyecto.
 Se aceptará como aporte valorado, única y exclusivamente, la remuneración del coordinador del proyecto, si éste fuere dependiente del Demandante. Este monto no podrá ser superior al 50% del cofinanciamiento empresarial.
