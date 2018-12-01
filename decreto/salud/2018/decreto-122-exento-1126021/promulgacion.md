@@ -1,0 +1,1 @@
+Anótese y publíquese.- Emilio Santelices Cuevas, Ministro de Salud. Transcribo para su conocimiento decreto exento N° 122 de 26-11-2018.- Saluda atentamente a Ud., Paula Daza Narbona, Subsecretaria de Salud Pública.
