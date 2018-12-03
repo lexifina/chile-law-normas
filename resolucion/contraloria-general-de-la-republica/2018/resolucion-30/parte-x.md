@@ -1,0 +1,3 @@
+1. Déjese sin efecto la resolución N° 25, de 2018 , de este origen, de manera que la delegación de la facultad de firmar las materias allí detalladas y de las atribuciones allí descritas, serán ejercidas desde la total tramitación del presente acto por el Contralor General.
+2. Reitérese la orden de dejar sin efecto todas las disposiciones que deleguen o modifiquen delegaciones, ya sea de firma o de atribuciones, en el cargo de Subcontralor, dictadas con anterioridad a la total tramitación del presente acto administrativo.
+3. Establécese que lo dispuesto en la presente resolución no afecta las delegaciones realizadas al Jefe y al Subjefe de la División Jurídica con anterioridad a la dictación de la citada resolución N° 25, de 2018.
