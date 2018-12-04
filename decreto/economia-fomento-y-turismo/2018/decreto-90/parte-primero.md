@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 23 de abril de 2018, a don Lucas Ignacio del Villar Montt, cédula nacional de identidad Nº 13.433.119-4, en el cargo de Director Nacional del Servicio Nacional del Consumidor, grado 3º EUS.
