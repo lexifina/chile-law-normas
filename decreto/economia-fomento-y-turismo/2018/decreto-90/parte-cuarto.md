@@ -1,0 +1,1 @@
+Artículo cuarto: Por razones impostergables de buen servicio, don Lucas Ignacio del Villar Montt deberá asumir las funciones en la fecha indicada, sin esperar la total tramitación del presente acto administrativo.

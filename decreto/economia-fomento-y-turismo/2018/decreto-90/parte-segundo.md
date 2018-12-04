@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia que la persona que se nombra por el presente acto, cumple con los requisitos legales y los perfiles del cargo para desempeñarlo, aprobados por el Consejo de Alta Dirección Pública, conforme lo previene el inciso segundo del artículo trigésimo sexto bis, de la ley Nº 19.882.
