@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por este acto, se mantiene plenamente vigente la resolución exenta N° 858, de fecha 2 de febrero del año 2018, de la Subsecretaría del Interior, que Establece Política de Aprobación de Proyectos, Áreas Prioritarias de Inversión e Instrucciones del Fondo Social Presidente de la República, año 2018, y sus modificaciones.
