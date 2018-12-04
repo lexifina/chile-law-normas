@@ -1,0 +1,5 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE TARAPACÁ A MARÍA DEL PILAR BARRIENTOS HERNÁNDEZ
+Núm. 51.- Santiago, 22 de marzo de 2018.
+Vistos:
+La ley N° 19.548 que fija la Planta del Personal del Ministerio de Bienes Nacionales; lo dispuesto en el DFL N° 29 del año 2004 del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley N°18.834 de 1989, sobre Estatuto Administrativo; el artículo 61 y siguientes del DFL N° 1-19.175, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la resolución N° 1.600 de 2008 de la Contraloría General de la República; la resolución N° 10 de 2017 de la Contraloría General de la República; la carta de fecha 19 de marzo de 2018, del Intendente de la Región de Tarapacá, y teniendo presentes las facultades que me confiere el artículo 32° N° 10 de la Constitución Política de la República de Chile,
+Decreto:
