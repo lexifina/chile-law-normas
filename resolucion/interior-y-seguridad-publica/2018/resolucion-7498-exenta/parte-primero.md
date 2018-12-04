@@ -1,0 +1,2 @@
+Artículo primero: Apruébase un proceso adicional de postulación al Fondo Social Presidente de la República, al establecido en la resolución exenta N° 858, de 2 de febrero de 2018 , de la Subsecretaría del Interior, para el ingreso de proyectos que contemplen el mejoramiento o ampliación de sistemas de agua potable rural (APR), para la Región del Biobío.
+El plazo adicional que por este acto se establece, se extenderá desde el 30 de noviembre de 2018 hasta el 4 de diciembre del mismo año.
