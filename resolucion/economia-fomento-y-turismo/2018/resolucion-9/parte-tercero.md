@@ -1,0 +1,1 @@
+Artículo tercero: Por razones de buen servicio, el representante designado en el artículo primero de la presente resolución asumirá sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
