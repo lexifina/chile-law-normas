@@ -1,0 +1,1 @@
+Encomiéndese a María Alicia Brito Rodríguez, RUN N° 8.774.507-4, quien se desempeña como Profesional grado 12° de la Planta de Profesionales en el Servicio de Tesorerías, para ejercer funciones directivas de Tesorera Provincial a contar del 21 de agosto de 2018 y hasta el 31 de diciembre de 2018.
