@@ -1,6 +1,6 @@
 # Decreto 68 de 2014, Ministerio de Vivienda y Urbanismo: AMPLÍA INTEGRACIÓN DEL CONSEJO NACIONAL DE DESARROLLO URBANO Y DESIGNA SUS INTEGRANTES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1065892&idVersion=2014-08-29>
-- Date: 2014-08-29 (LeyChile (BCN), versión «Texto Original» vigente desde el 29 de agosto de 2014 (2014-08-29); publicada en el Diario Oficial el 29 de agosto de 2014, promulgada el 29 de abril de 2014)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1065892&idVersion=2018-12-05>
+- Date: 2018-12-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de diciembre de 2018 (2018-12-05))
 - Text layer: html
 - Units: 2
