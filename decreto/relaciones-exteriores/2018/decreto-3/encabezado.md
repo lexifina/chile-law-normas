@@ -1,0 +1,7 @@
+APRUEBA NUEVO REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA DIRECCIÓN GENERAL DE RELACIONES ECONÓMICAS INTERNACIONALES
+Núm. 3.- Santiago, 5 de enero de 2018.
+Vistos:
+Lo dispuesto en el artículo 47 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el párrafo 4º del Título II de la ley Nº 18.834, sobre Estatuto Administrativo, según el texto refundido, coordinado y sistematizado fijado por el DFL Nº 29, de 2004, del Ministerio de Hacienda; en el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior , que fijó el Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo; en el DFL Nº 53 de 1979, del Ministerio de Relaciones Exteriores, que crea la Dirección General de Relaciones Económicas Internacionales y establece su Estatuto Orgánico; en el decreto supremo Nº 1.049, de 1999, del Ministerio de Relaciones Exteriores, que aprobó el Reglamento Especial de Calificaciones del Personal de la Dirección General de Relaciones Económicas Internacionales; en la resolución Nº 1.600 de 2008 de la Contraloría General de la República, y la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República.
+Considerando:
+La necesidad de actualizar el sistema de calificaciones del personal de la Dirección General de Relaciones Económicas Internacionales de acuerdo a las nuevas necesidades institucionales, agregando valor a la gestión de personas e integrándolo con los procesos de Desarrollo Organizacional.
+Decreto:
