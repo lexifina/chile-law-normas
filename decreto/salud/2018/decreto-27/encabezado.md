@@ -1,0 +1,11 @@
+DESIGNA DIRECTOR DEL FONDO NACIONAL DE SALUD A DON MARCELO ANDRÉS MOSSO GÓMEZ
+Núm. 27.- Santiago, 15 de marzo de 2018.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; en la ley Nº 19.882, que regula nueva política de personal a los funcionarios públicos que indica; en los números 4 y 5 del artículo 1 de la ley Nº 20.955, que perfecciona el Sistema de Alta Dirección pública y Fortalece la Dirección Nacional del Servicio Civil; en el decreto con fuerza de ley Nº 1, de 2017, del Ministerio de Hacienda, que determina para el Fondo Nacional de Salud, los cargos que tendrán la calidad de altos directivos públicos y,
+Considerando:
+1. Que, a partir de la entrada en vigencia de la ley Nº 20.955, que perfecciona el Sistema de Alta Dirección Pública y fortalece la Dirección Nacional del Servicio Civil, y modificó la ley Nº 19.882, el Fondo Nacional de Salud dejó de estar exceptuado del Sistema de Alta Dirección Pública.
+2. Que, en virtud de dicha modificación, el artículo único del decreto con fuerza de ley Nº 1, de 2017, del Ministerio de Hacienda, otorgó al cargo de director del Fondo Nacional de Salud, la calidad de alto directivo público, grado 2º EUS.
+3. Que, la citada ley Nº 20.955 agregó un nuevo artículo a la ley Nº 19.882, que pasa a denominarse trigésimo sexto bis, que faculta al Presidente de la República para eximir de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la misma ley, hasta doce cargos de jefes superiores de servicio que se encuentren afectos al Sistema de Alta Dirección Pública, añadiendo su inciso tercero, que esta facultad podrá ejercerse una sola vez respecto del cargo que se viene disponiendo en el presente decreto.
+4. Que, mediante decreto supremo Nº 419, de 2018, del Ministerio de Hacienda, el Presidente de la República eximió de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la ley Nº 19.882, al cargo de Director del Fondo Nacional de Salud.
+5. Que, en base a las consideraciones precedentemente anotadas,
+Decreto:
