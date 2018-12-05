@@ -1,0 +1,4 @@
+1. Desígnase a don Marcelo Andrés Mosso Gómez, RUN Nº 9.086.743-1, en el cargo de Director del Fondo Nacional de Salud, grado 2º EUS, 40% de asignación de responsabilidad superior y 95% de asignación de Alta Dirección, en calidad de titular, a contar del 13 de marzo de 2018.
+Se deja constancia que la persona que se nombra por el presente acto, cumple con los requisitos legales y los perfiles del cargo para desempeñarlo, aprobados por el Consejo de Alta Dirección Pública, conforme lo previene el inciso segundo del artículo trigésimo sexto bis, de la ley Nº 19.882.
+2. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. El gasto que irrogue esta designación deberá imputarse al Subtítulo 21 Gastos en Personal del Presupuesto del Fondo Nacional de Salud.
