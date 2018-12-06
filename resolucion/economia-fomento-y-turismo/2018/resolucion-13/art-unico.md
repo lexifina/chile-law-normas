@@ -1,0 +1,2 @@
+Artículo único: Desígnase en calidad de representante del Ministro de Economía, Fomento y Turismo ante el Consejo Nacional de las Culturas, las Artes y el Patrimonio, a doña Mónica Zalaquett Said, Subsecretaria de Turismo, sin perjuicio de reasumir cuando lo estime pertinente el Ministro de Economía, Fomento y Turismo.
+Por razones de buen servicio, el presente nombramiento regirá a contar de la presente fecha, sin esperar la total tramitación del presente acto.
