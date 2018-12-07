@@ -1,0 +1,1 @@
+1º.- Apruébase en todas sus partes la Ordenanza Municipal que regula las actividades que admiten el otorgamiento de Patentes Provisorias conforme con lo dispuesto por el artículo Nº 1 literal c) de la ley Nº 20.494 del año 2011.
