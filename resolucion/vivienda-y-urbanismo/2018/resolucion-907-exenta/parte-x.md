@@ -1,0 +1,1 @@
+Modifica resolución exenta N° 709, de fecha 24 de agosto de 2017 , de la Seremi Región de Coquimbo, respecto del Resuelvo número (1), que fuera reemplazado por resolución exenta N° 821 de fecha 18 de octubre de 2018, que dice: "hasta las 13:30 horas del 7 de diciembre de 2018", debiendo decir: "hasta las 13:30 horas del día 21 de diciembre de 2018".
