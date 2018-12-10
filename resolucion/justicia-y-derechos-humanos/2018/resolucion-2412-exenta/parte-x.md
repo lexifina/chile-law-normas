@@ -1,0 +1,2 @@
+1º.- Delégase en quien ocupe el cargo de Jefe del Departamento de Personas Jurídicas de la Subsecretaría de Justicia o en quien lo subrogue o reemplace, la función de emitir el informe a través del cual se verifica el cumplimiento de los requisitos que deben cumplir las instituciones donatarias, para los efectos tributarios a que se refiere el decreto con fuerza de Ley Nº 1, de 1986, del Ministerio de Hacienda, que Fija Requisitos para Descuento Tributario de las Donaciones a Instituciones que Indica.
+2º.- Publíquese la presente resolución en el Diario Oficial.
