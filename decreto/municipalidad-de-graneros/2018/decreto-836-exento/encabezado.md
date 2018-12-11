@@ -1,0 +1,11 @@
+APRUEBA LA ORDENANZA LOCAL DE TRÁNSITO DE VEHÍCULOS, ADMINISTRACIÓN, USO, EXPLOTACIÓN DE ZONAS DE ESTACIONAMIENTO, RESGUARDO DE PEATONES, VEHÍCULOS ABANDONADOS Y CICLISTAS EN LA COMUNA DE GRANEROS
+Graneros, 30 de noviembre de 2018.- La Alcaldía decretó hoy lo que sigue:
+Núm. 836 exento.
+Vistos:
+Lo dispuesto en la ley N° 18.695 Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fuera aprobado por DFL N° 1, de 2006, del Ministerio del Interior; la Ley de Tránsito N° 18.290, cuyo texto refundido, coordinado y sistematizado fuere aprobado por el DFL N° 1, de 2007, Ministerio de Transportes y Telecomunicaciones; lo dispuesto en la ley N° 19.880, que establece Bases de Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la Ley N° 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado.
+Considerando:
+1.- Que el Artículo N° 3 literal d) de la ley N° 18.695, citada en el visto, entrega a las Municipalidades, en el ámbito de su territorio, la función privativa de aplicar las disposiciones sobre Transporte y Tránsito Públicos, en la forma que determinen las leyes y las normas técnicas de carácter general que dicte el Ministerio de Transportes y Telecomunicaciones.
+2.- Que el Artículo N° 4 del citado cuerpo legal en su literal f) encarga a las municipalidades para desarrollar, en el ámbito de su territorio directamente o con otros Órganos de la Administración del Estado, la función de Vialidad Urbana y Rural, y en su literal h), las funciones relacionadas con Transporte y Tránsito Públicos.
+3.- Que la necesidad por parte de la Municipalidad de Graneros de establecer normas locales, para materias específicas de Tránsito, respecto: Tránsito de Vehículos; Estacionamientos; Administración, uso, explotación de Zonas de Estacionamiento; Vehículos de Carga; Tránsito y Venta Gas Licuado; Estacionamiento de Taxis; Resguardo de Peatones; Señalética Transitoria; Actividades y Conductas en Espacio Público; Camiones y Maquinarias en Faenas; Retiro de Vehículos; Tránsito de Bicicletas.
+4.- Que de acuerdo a certificado N° 101 del Secretario Municipal, se certifica que en Sesión Ordinaria N° 88, de fecha 28 de noviembre de 2018, del Concejo Municipal, se aprobó la Ordenanza de Tránsito y Transporte Público de la Comuna de Graneros.
+Decreto:
