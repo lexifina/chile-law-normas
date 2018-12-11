@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Ward Edwards, Ministro de Bienes Nacionales.- Alfonso Vargas Lyng, Ministro de Agricultura (S).- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., José Barría Bustamante, Subsecretario de Bienes Nacionales Subrogante.
