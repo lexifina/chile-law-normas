@@ -1,0 +1,3 @@
+1.- Acéptese, a contar del 9 de abril de 2018, la renuncia presentada por el señor Eduardo Alberto Mauret Galilea, RUT 7.671.546-7, Directivo de Exclusiva Confianza, Planta, grado 5° EUS, con residencia en Coyhaique, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Establécese que el señor Eduardo Alberto Mauret Galilea no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3.- Establécese que por razones impostergables de buen servicio, el presente acto entrará en vigencia desde su dictación, sin esperar su total tramitación.
