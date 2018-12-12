@@ -3,11 +3,11 @@ Artículo décimo primero.- De la acreditación del dominio del recurso o produc
 a. Nombre común del recurso, estado y/o tipo de presentación.
 b. Tipo de envase o embalaje.
 c. Cantidad de envases secundarios, expresado en números, si el recurso es a granel, sólo se expresará en kilogramos.
-d. Peso físico del total del recurso expresado en kilogramos.
+d. Peso físico del total del recurso expresado kilogramos.
 e. Identificación del lugar de origen y de destino de la carga.
 2) Producto Pesquero:
 a. Nombre común del recurso utilizado, tipo de producto y presentación.
-b. Tipo de envase secundario
+b. Tipo de envase secundario.
 c. Cantidad de envases secundario, expresado en número.
 d. Peso físico total del producto, expresado en kilos, descrito en números y palabras.
 e. Identificación del lugar de origen y de destino de la carga.
