@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente, desempeñará sus funciones por el periodo de dos años a contar de la tramitación de la presente resolución, y tendrá derecho a percibir la dieta señalada en el artículo 10 de la ley N° 21.045, en caso que corresponda.
