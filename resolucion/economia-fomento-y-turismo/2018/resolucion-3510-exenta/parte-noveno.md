@@ -1,4 +1,4 @@
-Artículo noveno.- De la Suspensión del Módulo AOL. En los casos de incumplimiento que se indican en este artículo, el Servicio suspenderá por un plazo de 30 días al usuario de la posibilidad de obtener el comprobante AOL a través del módulo del sistema de trazabilidad, en caso de reincidencia, el plazo podrá será de 90 días.
+Artículo noveno.- De la Suspensión del Módulo AOL. En los casos de incumplimiento que se indican en este artículo, el Servicio suspenderá por un plazo de 30 días al usuario de la posibilidad de obtener el comprobante AOL a través del módulo del Sistema de Trazabilidad, en caso de reincidencia, el plazo podrá será de 90 días.
 Durante la suspensión el requirente deberá obtener su acreditación de origen legal en forma presencial en oficinas del Servicio.
 Son incumplimientos que justifican la suspensión los siguientes:
 1. Haber declarado información no fidedigna.
