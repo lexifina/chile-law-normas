@@ -1,0 +1,1 @@
+Séptimo: "El Servicio efectuará el procedimiento de acreditación de origen legal mediante la visación de los respectivos recursos en la oficina de Melinka o el documento tributario más el comprobante AOL del sistema trazabilidad.".
