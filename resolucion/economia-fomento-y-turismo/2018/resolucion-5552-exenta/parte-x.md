@@ -1,0 +1,2 @@
+1. Modifícase, en el sentido de rectificar, la resolución exenta Nº 3.963, de fecha 27 de mayo de 2016 , en el Resuelvo Primero donde dice "y las solicitudes de modificación", debe decir "y las solicitudes de modificación -excepto aquellas que correspondan a solicitudes de modificación de titularidad de persona jurídica a persona natural y viceversa-".
+2. Déjase establecido que en todo lo no modificado rige íntegramente la resolución exenta Nº 3.963, de fecha 27 de mayo de 2016.
