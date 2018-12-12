@@ -1,7 +1,7 @@
 Primero: Apruébase, el siguiente procedimiento electrónico de acreditación de origen legal para agentes adscritos al sistema trazabilidad:
-TÍTULO I Definiciones y Normas Generales de Acreditación de Origen Legal
-TÍTULO II De la Visación de Documentos y la Declaración de Stock
-TÍTULO III De las Exportaciones e Importaciones
-TÍTULO IV Sistema Simplificado de Acreditación de Origen (SIMAOL)
-TÍTULO V Casos especiales
-TÍTULO VI Normas transitorias
+TÍTULO I DEFINICIONES Y NORMAS GENERALES DE ACREDITACIÓN DE ORIGEN LEGAL
+TÍTULO II DE LA VISACIÓN DE DOCUMENTOS Y LA DECLARACIÓN DE STOCK
+TÍTULO III DE LAS EXPORTACIONES E IMPORTACIONES
+TÍTULO IV SISTEMA SIMPLIFICADO DE ACREDITACIÓN DE ORIGEN (SIMAOL)
+TÍTULO V CASOS ESPECIALES
+TÍTULO VI NORMAS TRANSITORIAS
