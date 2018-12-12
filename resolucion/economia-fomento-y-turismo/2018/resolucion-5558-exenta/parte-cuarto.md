@@ -1,0 +1,1 @@
+Cuarto: En todo lo no modificado por el presente acto administrativo, rige plenamente la resolución exenta N° 3.510, de fecha 14 de agosto de 2018, publicada en el Diario Oficial el 10 de noviembre de 2018 y la resolución exenta N° 2.796, de fecha 24 de diciembre de 2009, publicada en el Diario Oficial el 4 de enero de 2010.
