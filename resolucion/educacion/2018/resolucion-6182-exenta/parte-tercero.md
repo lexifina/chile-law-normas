@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente, que los profesionales de la educación, que se encontraren en la situación antes descrita, podrán rendir los instrumentos del Sistema Nacional de Reconocimiento del Desarrollo Profesional docente, durante el proceso correspondiente al año en que se les suspende dicha asignación.
