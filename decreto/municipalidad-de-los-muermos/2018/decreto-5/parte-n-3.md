@@ -1,0 +1,1 @@
+3.- Envíese un ejemplar del presente Reglamento a la Contraloría Regional de Los Lagos, para trámites de toma de razón, de conformidad al inciso 2º del artículo 49 bis, de la ley 18.695, Orgánica Constitucional de Municipalidades.
