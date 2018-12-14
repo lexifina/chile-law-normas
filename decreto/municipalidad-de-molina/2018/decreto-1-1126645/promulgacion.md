@@ -1,0 +1,1 @@
+Anótese, comuníquese y remítase a la Contraloría Regional del Maule para la toma de razón, luego publíquese en el Diario Oficial y archívese.- Priscilla Elena Castillo Gerli, Alcaldesa.- Roberto Bernardo Martínez Concha, Secretario Municipal (S).
