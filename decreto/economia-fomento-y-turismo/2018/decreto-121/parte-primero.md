@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 27 de agosto de 2018, a doña Andrea Verónica Wolleter Eyheramendy, cédula nacional de identidad Nº 12.660.238-3, en el cargo de Directora Nacional de Turismo, quien por razones de buen servicio deberá asumir en sus funciones a contar de la data señalada, sin esperar la total tramitación del presente acto administrativo.
