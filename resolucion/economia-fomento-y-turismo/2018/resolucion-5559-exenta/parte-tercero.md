@@ -1,0 +1,1 @@
+Tercero: A partir de la fecha de publicación en el Diario Oficial de la presente resolución, los armadores de las flotas indicadas contarán con un plazo de 30 días corridos para remitir sus protocolos al Servicio a través de correo electrónico.
