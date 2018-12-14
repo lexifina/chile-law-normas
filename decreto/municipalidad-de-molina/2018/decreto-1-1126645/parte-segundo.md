@@ -1,0 +1,19 @@
+Artículo segundo: Sin perjuicio de lo dispuesto en el artículo 8 del Estatuto Administrativo de Funcionarios Municipales, ley Nº 18.883, se disponen los siguientes requisitos específicos para los cargos que se señalan:
+1. Planta Directivos, cargo de Secretario(a) Municipal, grado 6: Requerirá título de Abogado, Administrador Público, Contador Auditor o Ingeniería Civil Industrial.
+2. Planta Directivos, Cargo de Director(a) de Administración y Finanzas, grado 6: Requerirá título profesional de Ingeniería Comercial o Contador Auditor.
+3. Planta Directivos, cargo Director(a), grado 6: Requerirá título profesional de Ingeniería en Medio Ambiente, Ingeniera Ambiental, Ingeniería Civil en Energía y Medio Ambiente o Ingeniería Civil Industrial.
+4. Planta Directivos, 2 cargos de Director(a) grado 7: Requerirán título profesional de Abogado, Ingeniería Comercial, Ingeniería Civil Industrial, Contador Auditor, Ingeniería en Prevención de Riesgos, Administrador Público, Asistente Social, Trabajador Social, Periodista o Comunicador Social.
+5. Planta Directivos, cargo Director(a) de Tránsito, grado 7: Requerirá título profesional de Ingeniería en Tránsito y Transporte Público, Ingeniería Civil Industrial o Ingeniería Comercial.
+6. Planta Directivos, cargo Director(a), grado 7: Requerirá título profesional de Ingeniería en Recursos Humanos, Asistente Social, Trabajador Social, Psicólogo o Ingeniería Comercial.
+7. Planta Profesionales, cargo Asesor(a) Urbanista, grado 8: Requerirá título profesional de Arquitecto, Ingeniero Civil, Constructor Civil o Ingeniero en Construcción.
+8. Planta Profesionales, 2 cargos Profesionales, grado 9: Requerirán título de Arquitecto, Constructor Civil, Ingeniero en Construcción o Ingeniero Civil.
+9. Planta Profesionales, 1 cargo Profesional, grado 9: Requerirá título profesional de Periodista, Comunicador Social o Relacionador Público.
+10. Planta Jefaturas, 2 Jefatura, grado 9: Requerirán título profesional de Contador Auditor, Ingeniero Comercial, Ingeniero en Administración, Administrador Público, Técnico en Administración Pública o Técnico en Administración de Empresas.
+11. Planta Jefaturas, 1 Jefatura grado 10: Requerirá título profesional de Asistente Social, Trabajo Social, Técnico en Trabajo Social o Técnico en Servicio Social.
+12. Planta Jefaturas, 2 cargos de Jefatura, grado 10: Requerirán título profesional de Contador Auditor, Ingeniero Comercial, Ingeniero en Administración, Administrador Público, Técnico en Administración Pública o Técnico en Administración de Empresas.
+13. Planta Técnicos, 1 cargo Técnico, grado 9: Requerirá título técnico de nivel superior en el área de Prevención de Riesgos.
+14. Planta Técnicos, 1 cargo Técnico, grado 9: Requerirá título Técnico en Administración Pública, Técnico en Comunicación y Relaciones Públicas, Técnico de Secretaria(o) Administrativa(o), Técnico en Contabilidad o Contador.
+15. Planta Técnicos, 2 cargos Técnicos, grado 10: Requerirán título Técnico en Construcción Habitacional, Técnico en Topografía, Técnico en Diseño Gráfico, Técnico en Dibujo en Arquitectura y Obras Civiles, Técnico en Administración Pública, Técnico en Secretaria(o) Administrativa(o), Técnico en Contabilidad, Contador o Técnico en Computación.
+16. Planta Técnicos, 1 cargo Técnico, grado 12: Requerirá título de Técnico Agrícola, Técnico en Turismo, Técnico en Medio Ambiente, Técnico en Gestión de Residuos, Técnico en Paisajismo, Técnico en Topografía o Técnico en Administración Pública.
+17. Planta Técnicos, 3 cargos Técnicos, grado 13: Requerirán título Técnico en Contabilidad, Contador, Técnico en Trabajo Social, Técnico en Servicio Social, Técnico Jurídico, Técnico en Administración Pública, Técnico en Administración de Empresas, Técnico en Administración Financiera o Técnico en Administración de Recursos Humanos.
+18. Planta Auxiliares, 1 cargo de Auxiliar grado 14: Requerirá licencia de conducir clase D.
