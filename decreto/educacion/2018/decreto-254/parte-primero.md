@@ -1,0 +1,1 @@
+Artículo primero.- La Comisión de Selección de Proyectos señalada en el artículo 7 del presente reglamento podrá constituirse desde la fecha total tramitación del presente reglamento para efectos de evaluar y proponer proyectos a seleccionar.
