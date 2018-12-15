@@ -1,0 +1,8 @@
+LLAMA A CONCURSO DE ANTECEDENTES PARA PROVEER EN CALIDAD DE TITULARES CARGOS QUE INDICA
+Núm. 4.652 exenta.- Santiago, 5 de diciembre del año 2018.
+Vistos:
+La ley N°21.053 que aprueba el Presupuesto del Sector Público para el 2018; DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado del Estatuto Administrativo; la ley N° 21.080 de esta Secretaría, que modifica diversos cuerpos legales, con el objeto de modernizar el Ministerio de Relaciones Exteriores y el DFL N° 33, de 1979, que fija el Estatuto del Personal del Ministerio de Relaciones Exteriores; el decreto N° 463 de 2001, del Ministerio de Relaciones Exteriores; la resolución N°1.600 de 2008 y resolución N°10 de 2017.
+Considerando:
+1. Que, para ingresar a la Planta de Servicio Exterior, del Ministerio de Relaciones Exteriores, se deberá cumplir con las exigencias establecidas en el artículo N°12 del DFL N°33, de 1979, esto es: a) Tener título profesional universitario o grado académico; b) Situación Militar al día; c) Salud compatible con las normas del Servicio; d) Haber sido aprobado en los exámenes a que se refiere el artículo 13°, y e) Haber cumplido los requisitos establecidos en el Estatuto Administrativo y en este Estatuto.
+2. Que, resulta necesario proveer en calidad de Titulares 14 (catorce) cargos de Tercer Secretario de 2ª Clase, 7ª Categoría Exterior, grado 14° de la EUS, de la Planta de Servicio Exterior, Planta "B" Moneda Nacional, del Ministerio de Relaciones Exteriores.
+Resolución:
