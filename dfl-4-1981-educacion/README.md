@@ -1,6 +1,6 @@
 # DFL 4: FIJA NORMAS SOBRE FINANCIAMIENTO DE LAS UNIVERSIDADES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3621&idVersion=1981-01-20>
-- Date: 1981-01-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de enero de 1981 (1981-01-20); publicada en el Diario Oficial el 20 de enero de 1981, promulgada el 14 de enero de 1981)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3621&idVersion=2018-12-17>
+- Date: 2018-12-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de diciembre de 2018 (2018-12-17))
 - Text layer: html
-- Units: 1
+- Units: full text (no article headings found)
