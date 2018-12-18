@@ -1,0 +1,2 @@
+I.- Compleméntese la resolución N° 23, de 13 de mayo de 1998, del Ministerio de Bienes Nacionales , en el sentido que se delegan las facultades en ella contenidas, en los Secretarios Regionales Ministeriales de Bienes Nacionales de las regiones de Los Ríos, Arica y Parinacota, y Ñuble, respectivamente.
+II.- La presente resolución formará parte integrante de la que se complementa, para todos los efectos legales, la que mantendrá su vigencia en todo lo demás.
