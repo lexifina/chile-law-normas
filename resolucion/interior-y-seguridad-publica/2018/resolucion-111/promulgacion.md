@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón, publíquese en el Diario Oficial y archívese.- César Asenjo Jerez, Intendente, Gobierno Regional de Los Ríos.- Elías Sabat Acleh, Presidente, Consejo Regional de Los Ríos.
