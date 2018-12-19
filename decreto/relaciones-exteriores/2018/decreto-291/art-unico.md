@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre el Estatus y las Funciones de la Comisión Internacional sobre Personas Desaparecidas, suscrito en Bruselas el 15 de diciembre de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
