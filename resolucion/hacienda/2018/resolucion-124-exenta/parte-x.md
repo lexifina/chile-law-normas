@@ -1,0 +1,2 @@
+Extracto de resolución Ex. del Servicio de Impuestos Internos Nº 124, de 14 de diciembre de 2018, que autoriza a instituciones que se indican, como receptoras de pañales cuya comercialización se ha vuelto inviable.
+El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2018.
