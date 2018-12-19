@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República del Perú sobre Reconocimiento Recíproco y Canje de Licencias de Conducir, Suscrito en Lima, el 7 de julio de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
