@@ -1,0 +1,4 @@
+1°.- Nómbrase, a contar de la fecha del presente decreto, a don Octavio Gustavo Amaro Vergara Andueza, RUT Nº 15.644.687-4, en el cargo de Director Nacional del Servicio Nacional del Adulto Mayor, en calidad de titular, grado 2º de la Escala Única de Remuneraciones de dicha repartición.
+2°.- Por razones de buen servicio, el nombramiento del señor Octavio Gustavo Amaro Vergara Andueza producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3º.- El Sr. Octavio Gustavo Amaro Vergara Andueza tendrá derecho a percibir una asignación de alta dirección pública ascendente al 50%.
+4º.- El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-08-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Servicio Nacional del Adulto Mayor.
