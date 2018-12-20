@@ -1,0 +1,3 @@
+DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DE VALPARAÍSO Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+Mediante la resolución exenta N°885, de fecha 29 de marzo y su rectificación contenida en la resolución exenta N° 3.196, de fecha 11 de octubre, ambas del año 2018, se dispuso la asignación de recursos para la Región de Valparaíso y se aprobó Nómina de Postulantes seleccionados correspondiente al mes de marzo del Llamado Extraordinario 2018, destinado al financiamiento de subsidios para el desarrollo de proyectos habitacionales del Programa de Protección del Patrimonio Familiar, modalidad regulada por capítulo II de atención a condominios de viviendas sociales.
+Se resolvió lo siguiente:
