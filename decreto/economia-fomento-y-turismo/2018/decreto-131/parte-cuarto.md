@@ -1,0 +1,1 @@
+Artículo cuarto: Por razones impostergables de buen servicio, el señor Rodríguez Chiffelle deberá asumir las funciones en la fecha indicada en el artículo primero del presente decreto, sin esperar su total tramitación.
