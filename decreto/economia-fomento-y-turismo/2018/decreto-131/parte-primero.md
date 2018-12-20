@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del día 31 de octubre de 2018, a don Cristian Hernán Rodríguez Chiffelle, cédula nacional de identidad Nº 9.941.875-3, en el cargo de Director de la Agencia de Promoción de la Inversión Extranjera.
