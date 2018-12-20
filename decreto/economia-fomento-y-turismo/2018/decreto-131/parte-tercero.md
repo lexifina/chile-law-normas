@@ -1,0 +1,1 @@
+Artículo tercero: Don Cristian Rodríguez Chiffelle tendrá derecho a percibir los beneficios que correspondan, establecidos en el Estatuto Administrativo. Asimismo, tendrá derecho a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en la ley Nº 19.882.
