@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del lunes 20 de agosto de 2018, a don José Agustín Alberto Venegas Maluenda, cédula nacional de identidad Nº 7.893.919-2, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía.
