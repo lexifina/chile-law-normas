@@ -1,6 +1,6 @@
 # Resolución 2550 EXENTA de 2016, Ministerio de Justicia y Derechos Humanos: FIJA ESTACIONAMIENTO DE VEHÍCULOS DEL MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092778&idVersion=2016-07-21>
-- Date: 2016-07-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de julio de 2016 (2016-07-21); publicada en el Diario Oficial el 21 de julio de 2016, promulgada el 15 de julio de 2016)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1092778&idVersion=2018-12-20>
+- Date: 2018-12-20 (LeyChile (BCN), versión «Última Versión» vigente desde el 20 de diciembre de 2018 (2018-12-20))
 - Text layer: html
 - Units: full text (no article headings found)
