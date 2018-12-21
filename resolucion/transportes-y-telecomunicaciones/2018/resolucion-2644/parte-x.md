@@ -1,0 +1,1 @@
+Apruébase el procedimiento común de entrega de kits autoinstalables de receptores de la solución complementaria de tipo satelital del servicio de radiodifusión televisiva digital terrestre, presentado por ingreso Subtel N° 135.946, de 12 de septiembre de 2019, anexo a la presente resolución.
