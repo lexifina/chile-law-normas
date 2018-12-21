@@ -1,0 +1,2 @@
+I.- Compleméntese respectivamente la resolución N° 107 y la resolución N° 108 , ambas de fecha 28 de noviembre de 1996, de la Subsecretaría de Bienes Nacionales, en el sentido que se delegan todas las facultades en ellas contenidas, en los Secretarios Regionales Ministeriales de Bienes Nacionales de las regiones de Los Ríos, Arica y Parinacota, y Ñuble, respectivamente.
+II.- La presente resolución formará parte integrante de las resoluciones que se complementan, para todos los efectos legales, las que mantendrán su vigencia en todo lo demás.
