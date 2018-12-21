@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Carmen Castillo Taucher, Ministra de Salud. Transcribo para su conocimiento resolución Ex. N° 162, de 30-01-2018.- Saluda atentamente a Ud., Paula Daza Narbona, Subsecretaria de Salud Pública.
