@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la Consejera cuya designación se formaliza en el artículo primero, con las normas de probidad administrativa, debiendo velar por ello la Unidad de Auditoría Interna, de este Ministerio.
