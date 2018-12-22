@@ -1,0 +1,1 @@
+Artículo segundo: Determínese por el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas, las bonificaciones o asignaciones que le correspondan en derecho y su fecha de devengo y pago, al profesional de la educación señalado en el artículo anterior.
