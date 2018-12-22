@@ -1,0 +1,1 @@
+Artículo primero: Elimínase del artículo primero de la resolución exenta Nº 4.864, de 2017, del Ministerio de Educación , que suspende asignación por tramo de desarrollo profesional, al profesional de la educación que se encuentra individualizado en documento de formato portátil, bajo el título de "Rex4864_modificaciones".
