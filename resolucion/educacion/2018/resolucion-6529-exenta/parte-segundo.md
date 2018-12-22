@@ -1,0 +1,1 @@
+Artículo segundo: Elimínase, en el artículo primero de la resolución exenta Nº 3.184, de 2018, del Ministerio de Educación , que asigna tramos para los profesionales de la educación que indica, al profesional de la educación individualizado en el artículo precedente de esta resolución exenta.
