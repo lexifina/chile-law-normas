@@ -1,0 +1,1 @@
+Artículo cuarto: Cúmplase por la persona individualizada en el artículo primero con la obligación legal de realizar o actualizar, según corresponda, la declaración de intereses y patrimonio, de conformidad a la normativa vigente.
