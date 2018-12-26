@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Javier Muñoz Riquelme, Alcalde.- Germán Aliaga Bustamante, Secretario Municipal (S).
