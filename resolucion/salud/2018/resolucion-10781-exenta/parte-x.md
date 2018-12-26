@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta N° 17.790 de 25 de septiembre de 2013 , emanada de esta Autoridad Sanitaria Regional, en la siguiente forma:
+1.1 Revócase la delegación de firma contenida en la resolución exenta N° 17.790 de 25 de septiembre de 2013, modificada entre otras por la resolución exenta 5.672 de 27 de junio de 2018, todas emanadas de esta Autoridad Sanitaria Regional.
+1.2 Deléguese en don Luis Yávar Riffo, RUN N° 8.863.733-K, la facultad de suscribir bajo la fórmula: "Por orden del Secretario Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins", las resoluciones y actos administrativos consignados en la resolución exenta N° 17.790 de 25 de septiembre de 2013, emanada de esta Autoridad Sanitaria Regional.
+2. Déjase establecido que en lo no modificado expresamente por este acto administrativo, se mantienen vigentes en todas sus partes las resoluciones exentas individualizadas en el párrafo precedente.
