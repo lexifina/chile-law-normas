@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese, el presente reglamento, sin perjuicio de quedar éste a disposición y para conocimiento público, en Secretaría Municipal.- Marcelo Poveda Lavado, Alcalde (S).- Ida Lagos Mella, Secretario Municipal.
