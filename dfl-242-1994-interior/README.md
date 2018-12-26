@@ -1,6 +1,6 @@
 # DFL 242: ADECUA, MODIFICA Y ESTABLECE PLANTA DE PERSONAL DE LA MUNICIPALIDAD DE LAUTARO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5169&idVersion=1994-09-20>
-- Date: 1994-09-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de septiembre de 1994 (1994-09-20); publicada en el Diario Oficial el 20 de septiembre de 1994, promulgada el 8 de agosto de 1994)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5169&idVersion=2018-12-26>
+- Date: 2018-12-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de diciembre de 2018 (2018-12-26))
 - Text layer: html
 - Units: 5
