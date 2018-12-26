@@ -1,0 +1,1 @@
+Artículo final. A partir de la entrada en vigencia del presente reglamento, y de acuerdo al artículo décimo transitorio de la ley Nº 20.922 deróguense todas las normas que fijaron la planta de personal de la Municipalidad de Coltauco, especialmente la planta definida en el DFL 168-19.321 del 29 de septiembre de 1994.
