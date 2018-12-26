@@ -1,6 +1,6 @@
 # Resolución 529 EXENTA de 2017, Ministerio del Trabajo y Previsión Social: APRUEBA PARA EL INSTITUTO DE PREVISIÓN SOCIAL, EL DOCUMENTO DENOMINADO "POLÍTICA DE TELÉFONOS MÓVILES Y BANDA ANCHA MÓVIL (BAM) CÓDIGO: POL-15"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1112551&idVersion=2017-12-16>
-- Date: 2017-12-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de diciembre de 2017 (2017-12-16); publicada en el Diario Oficial el 16 de diciembre de 2017, promulgada el 2 de noviembre de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1112551&idVersion=2018-12-26>
+- Date: 2018-12-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de diciembre de 2018 (2018-12-26))
 - Text layer: html
 - Units: full text (no article headings found)
