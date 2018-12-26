@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón y publíquese.- La Secretaria Municipal publicará en la página web municipal, el presente Reglamento una vez que se encuentre totalmente tramitado por los Organismos Competentes.- René Alejandro Concha González, Alcalde.- Luis Evaristo Navarro Reyes, Secretario Municipal.
