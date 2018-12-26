@@ -1,0 +1,2 @@
+1. Desígnase a contar del 14 de septiembre de 2018, como Director de la Empresa Nacional del Petróleo, a don Fernando Rodolfo Massú Tare, cédula de identidad N° 6.783.826-2, ingeniero comercial, hasta el 1 de abril de 2022.
+2. Déjase presente que la persona designada en el numeral anterior del presente decreto supremo, por razones de buen servicio asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
