@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Luis Curumilla Sotomayor, Alcalde.- Ximena Delgado Díaz, Secretario Municipal.
