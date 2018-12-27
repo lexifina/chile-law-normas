@@ -1,0 +1,1 @@
+Artículo segundo.- Para efectos de lo previsto en el artículo precedente, todos los IMEI registrados temporalmente entre el 10 de noviembre de 2018 y el 9 de diciembre de 2018, se considerarán como parte del tráfico histórico, debiendo incorporarse a la base correspondiente. Por su parte, el registro temporal se deberá iniciar desde cero a partir del 10 de diciembre de 2018.
