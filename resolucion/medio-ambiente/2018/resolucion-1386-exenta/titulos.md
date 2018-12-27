@@ -1,0 +1,1 @@
+1° Apruébese el Anteproyecto de Revisión de la Norma de Emisión de Ruido para Vehículos Livianos, Medianos y Motocicletas, contenida en el decreto supremo N° 7, de 2015, del Ministerio del Medio Ambiente, cuyo texto corresponde al siguiente:
