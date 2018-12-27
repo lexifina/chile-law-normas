@@ -1,0 +1,1 @@
+Remítase a la Subsecretaría de Desarrollo Regional y Administrativo, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial, anótese, comuníquese y archívese en su oportunidad.- Raúl Salas Aguilera, Alcalde.- Armando Ossandón Varas, Secretario Municipal (S).
