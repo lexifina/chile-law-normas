@@ -1,0 +1,1 @@
+Exclúyase a don Herman Chadwick Larraín, RUN N° 7.010.991-3, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto N° 593, de 2000, del Ministerio de Justicia, por la causal contemplada en el artículo 22 número 2, en relación con el artículo 17 N° 2, ambos del Libro IV del Código de Comercio.
