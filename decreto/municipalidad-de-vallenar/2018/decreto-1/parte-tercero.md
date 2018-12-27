@@ -1,0 +1,4 @@
+Artículo tercero: Fíjanse los siguientes requisitos específicos para el desempeño de los cargos que se mencionan:
+2.- Remítase a la Subsecretaría de Desarrollo Regional y Administrativo para toma de conocimiento del presente Reglamento.
+3.- Remítase a la Contraloría General de la República para toma de razón.
+4.- Apruébese el presente Reglamento, una vez tramitada totalmente la toma de razón por la Contraloría General de la República, que contiene el Reglamento de Planta de Personal de la Municipalidad de Vallenar, de conformidad a lo prescrito en los artículos Nº 49 bis y Nº 49 quáter, de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, sin perjuicio de su publicación en la página web de la Municipalidad de Vallenar, de acuerdo a lo señalado en la letra a) del artículo 3º de la Ley Nº 20.922, que modifica disposiciones aplicables a los funcionarios municipales y entrega nuevas competencias a la Subsecretaría de Desarrollo Regional y Administrativo.
