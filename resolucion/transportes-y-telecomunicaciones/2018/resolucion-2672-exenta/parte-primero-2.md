@@ -1,0 +1,1 @@
+Artículo primero.- La inhabilitación para seguir operando en las redes móviles de todos los equipos no incluidos oportunamente en la base de datos centralizada, prevista en el Artículo 3º bis de la resolución exenta Nº1.463, de 2016, comenzará a aplicarse a partir del 8 de enero de 2019 en adelante.

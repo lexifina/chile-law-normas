@@ -1,0 +1,1 @@
+Artículo cuarto.- Las concesionarias deberán efectuar una campaña comunicacional informando a sus usuarios acerca de las obligaciones que impone esta norma, y en particular respecto de las consecuencias de adquirir equipos no homologados o registrados, divulgando a tal efecto su sistema de búsqueda y consulta de IMEI.
