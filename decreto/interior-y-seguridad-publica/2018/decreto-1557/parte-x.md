@@ -1,0 +1,2 @@
+1°.- Desígnase, a contar del 24 de diciembre de 2018, General Director de Carabineros (Grado 1), al General Inspector (Grado 2) del Escalafón de Orden y Seguridad don Mario Alberto Rozas Córdova (RUN 10.943.125-7), quien a contar desde igual fecha, asume el Mando de Carabineros de Chile.
+2°.- Otórgase la condecoración "Presidente de la República", en el grado de "Collar de la Gran Cruz", extiéndase el diploma respectivo al General Director Mario Alberto Rozas Córdova.
