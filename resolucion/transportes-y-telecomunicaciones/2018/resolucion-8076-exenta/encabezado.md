@@ -1,0 +1,13 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS DE CARGA DE DOS O MÁS EJES EN TRAMOS DE VÍAS QUE SE INDICAN
+Núm. 8.076 exenta.- Santiago, 24 de diciembre de 2018.
+Visto:
+La ley N° 18.059; los artículos N°s. 107, 112 y 113 del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia , que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones N° 39, de 1992, y N° 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; oficios N° 90, N° 91 y N° 92, todos de 20 de diciembre de 2018, de la Jefa de División de Operaciones de Obras Concesionadas (S); la resolución N° 1.600, de 2008, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante oficios N° 90, N° 91 y N° 92, todos de 20 de diciembre de 2018, de la Jefa de División de Operaciones de Obras Concesionadas (S), citados en el Visto, y en el marco de un conjunto de medidas tendientes a optimizar la capacidad de las distintas rutas de acceso y salida de la Región Metropolitana, frente al proyectado incremento de flujo vehicular con motivo del fin de semana largo, correspondiente al "Año Nuevo 2019", se ha expuesto la necesidad de restringir la circulación de vehículos de carga de dos ejes y más de dos ejes, en las rutas, días, horarios y tramos que a continuación se indican:
+.
+2.- Que, cabe hacer presente que, en relación a la Ruta 68, la ruta alternativa hacia Santiago corresponde a ruta costera a Nogales Puchuncaví o troncal sur empalme Ruta 60CH, empalme La Calera Ruta 5 Norte.
+3.- Que, como es de público conocimiento, en años anteriores, se han constatado altos niveles de saturación de las Rutas antes referidas, debido a la gran cantidad de vehículos que egresan e ingresan de la ciudad de Santiago con motivo de las festividades de fin de año, lo que hace del todo necesario adoptar medidas que tiendan a reducir esta situación.
+4.- Que, la circulación de vehículos de carga en horarios de mayor flujo, dadas sus características dimensionales y de operación, genera una interacción con el resto de los vehículos, que aumenta los riesgos de accidentes y disminuye la velocidad promedio de circulación, lo que provoca o agrava la situación de congestión.
+5.- Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+6.- Que, en consecuencia, existe una causa justificada en los términos del artículo N° 113, del DFL N° 1, de 2007, citado en los Vistos, para disponer la prohibición de circulación de vehículos en las vías afectadas.
+Resuelvo:
