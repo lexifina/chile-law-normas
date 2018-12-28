@@ -1,0 +1,1 @@
+Artículo cuarto: Establécese que, en virtud del principio de economía procedimental, los anexos a que se refieren los artículos primero y segundo de esta resolución exenta, se distribuirán por copias del disco versátil digital individualizado en los artículos primero, segundo y tercero.
