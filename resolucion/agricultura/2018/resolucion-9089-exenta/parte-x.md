@@ -1,0 +1,3 @@
+1. Reconócese como zonas libres de Fiebre Aftosa con vacunación a los estados Tocantins y de Mato Grosso do Sul de la República Federativa de Brasil.
+2. El presente reconocimiento permanecerá vigente en la medida en que se mantengan las condiciones sanitarias, de prevención y control implementadas por la República Federativa de Brasil y, que a su vez, éstas sean evaluadas conformes por este Servicio.
+3. Derógase la resolución Nº 1.172, de 2010 , que reconoce zona libre de Fiebre Aftosa con vacunación al estado de Tocantins y a parte del estado de Mato Grosso do Sul, de la República Federativa de Brasil y deroga resolución que indica.
