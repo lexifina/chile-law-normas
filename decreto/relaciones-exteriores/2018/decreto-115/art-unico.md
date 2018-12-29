@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Sudáfrica sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos u Oficiales, suscrito en Pretoria, el 1 de septiembre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
