@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Kirguisa sobre Exención de Visas para Titulares de Pasaportes Diplomáticos, Oficiales o de Servicio, suscrito en la ciudad de Moscú, el 10 de noviembre de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
