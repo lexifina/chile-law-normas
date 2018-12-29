@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Reino de Marruecos sobre Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales, Especiales y de Servicio, suscrito en Nueva York, el 20 de septiembre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
