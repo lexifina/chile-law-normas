@@ -1,0 +1,2 @@
+1. Desígnase a don Joaquín Echenique Rivera, RUT Nº 6.447.057-4, como miembro titular del Consejo Técnico de Inversiones, a que se refiere el Título XVI de la ley Nº 20.255, por el plazo establecido en el artículo 168 de dicho cuerpo legal, y a don Hernán Eugenio Burdiles Allende, RUT Nº 6.677.845-2, como miembro suplente.
+2. Establézcase, que por razones impostergables de buen servicio, los miembros antes designados asumirán sus funciones de manera inmediata, sin esperar la total tramitación del presente acto administrativo.
