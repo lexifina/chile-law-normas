@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia sobre Exención de Visas para Portadores de Pasaportes Diplomáticos, Oficiales y de Servicio, suscrito en Yakarta, el 12 de mayo de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
