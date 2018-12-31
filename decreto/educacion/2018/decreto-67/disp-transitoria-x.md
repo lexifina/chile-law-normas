@@ -1,0 +1,1 @@
+Artículo transitorio: Los establecimientos educacionales deberán ajustar sus correspondientes reglamentos de evaluación, calificación y promoción a las normas mínimas establecidas por el presente decreto, al inicio del año escolar 2020.
