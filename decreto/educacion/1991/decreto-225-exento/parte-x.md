@@ -1,1 +1,0 @@
-Por Decreto Exento Nº 225 de fecha 05 de Agosto de 1991 del Ministerio de Educación, se insertó en la resolución exenta Nº 762 de 1986 del Centro de Formación Técnica Fundación DUOC, las adecuaciones introducidas a las carreras de Secretariado Ejecutivo con mención en Computación y Asistente del Educador de Párvulos con mención en Trastornos del Aprndizaje.
