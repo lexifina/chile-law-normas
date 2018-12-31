@@ -1,8 +1,0 @@
-ESTABLECE DISPOSICIONES PARA QUE ESTABLECIMIENTOS EDUCACIONALES ELABOREN REGLAMENTO DE EVALUACION Y REGLAMENTA PROMOCION DE ALUMNOS DE 1º Y 2º AÑO DE ENSEÑANZA MEDIA, AMBAS MODALIDADES
-Núm. 112 exento.- Santiago, 20 de abril de 1999.- Considerando:
-Que, los nuevos lineamientos curriculares establecidos en el decreto supremo de Educación Nº 220 de 1998 y sus modificaciones, hacen necesario actualizar las disposiciones de evaluación, calificación y promoción escolar de alumnos de 1º y 2º año de Enseñanza Media, ambas modalidades;
-Que, es propósito del Ministerio de Educación dar mayor flexibilidad al Sistema Educacional y a la conducción del proceso educativo por parte de los establecimientos educacionales;
-Que, es necesario aumentar la responsabilidad pedagógica de los establecimientos educacionales respecto a los resultados de aprendizaje de sus alumnos, facultándolos para que, en el marco de la Reforma Educacional, tomen sus propias decisiones en materias referidas a su proceso de evaluación del aprendizaje y las oficialicen en su Reglamento de Evaluación;
-Que, la evaluación es un proceso permanente cuya finalidad es proporcionar información al profesor para apoyar a los estudiantes en su proceso de aprendizaje, involucrando a ambos en el logro de los objetivos educacionales propios de cada nivel.
-Visto: Lo dispuesto en las leyes Nºs. 16.526, 18.956 y 18.962, Orgánica Constitucional de Enseñanza, artículos 18 y 86; Nº 19.070 de 1991, artículo 15; decretos supremos de Educación Nºs. 9.555 de 1980, 220 de 1998; resolución Nº 520 de 1996 de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile.
-D e c r e t o:
