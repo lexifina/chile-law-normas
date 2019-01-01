@@ -1,0 +1,1 @@
+Artículo transitorio: El presente Reglamento, estará sometido al trámite de Toma de Razón de la Contraloría General de la República y una vez que esto ocurra, deberá ser publicado en el Diario Oficial y entrará en vigencia el 1° de enero del año siguiente al de su publicación en el Diario Oficial, sin perjuicio de lo señalado en el Artículo 49° quáter de la ley N° 20.922.
