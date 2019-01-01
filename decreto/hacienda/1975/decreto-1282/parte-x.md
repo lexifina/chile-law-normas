@@ -90,6 +90,7 @@ B. ACTUACIONES NO GRAVADAS
 3. Certificado de la declaración de supervivencia, viudez o soltería para los efectos del cobro de asignación familiar. (Oficial Civil - Notario).
 4. Certificados, informes o copias de documentos solicitados por organismos públicos en carácter "Oficial".
 5. Certificados de nacimiento, matrimonio o defunción con o sin subinscripciones y sin distingo alguno, solicitados exclusivamente para tramitaciones de Asignación Familiar en la Administración Pública, en el Servicio de Seguro Social y en las Cajas de Previsión; o que estén destinados a la matricula de estudiantes o al trámite del Servicio Militar obligatorio. En estos certificados debe dejarse constancia de los fines para los cuales son solicitados y tendrán validez sólo para los efectos mencionados.
+5 bis. Certificados de nacimiento, matrimonio, acuerdo de unión civil, antecedentes, discapacidad y defunción, todos con o sin subinscripciones y sin distingo alguno, siempre que sean otorgados en soporte digital o en módulos de autoatención.
 6. Fichas dactiloscópicas otorgadas a petición de los Oficiales Civiles para los efectos de inscribir nacimientos o celebrar matrimonios.
 7. Filiación de personas sin otorgamiento de cédula, ya sea voluntariamente o en virtud de decreto judicial.
 8. Informes que se expidan a petición de los Tribunales de Justicia.
