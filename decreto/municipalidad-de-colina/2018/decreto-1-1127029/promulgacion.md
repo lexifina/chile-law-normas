@@ -1,0 +1,1 @@
+Anótese, tómese razón por parte de la Contraloría General de la República, comuníquese, publíquese en su oportunidad y archívese.- Mario Olavarría Rodríguez, Alcalde.- Aníbal Calderón Arriagada, Secretario Municipal.
