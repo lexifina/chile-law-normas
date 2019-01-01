@@ -1,0 +1,1 @@
+X.- Anótese, tómese razón por parte de la Contraloría General de la República y publíquese en el Diario Oficial en su oportunidad.- Rodrigo Martínez Roca, Alcalde I. Municipalidad de Casablanca.- Jorge Rivas Carvajal, Secretario Municipal (S) I. Municipalidad de Casablanca.
