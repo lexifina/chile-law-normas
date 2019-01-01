@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón en Contraloría Regional de Los Lagos, publíquese en el Diario Oficial, cúmplase, transcríbase a todas las unidades y archívese.- Fernando Oyarzún Macías, Alcalde.- Luis Paulone Álvarez, Secretario Municipal.
