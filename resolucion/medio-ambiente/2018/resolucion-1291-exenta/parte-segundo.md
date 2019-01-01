@@ -1,0 +1,1 @@
+Segundo: La aplicación de la presente resolución será obligatoria para todas las fuentes emisoras afectas al decreto supremo Nº 37, de 2013, del Ministerio del Medio Ambiente, que establece norma de emisión de compuestos TRS, generadores de olor, asociados a la fabricación de pulpa kraft o al sulfato.
