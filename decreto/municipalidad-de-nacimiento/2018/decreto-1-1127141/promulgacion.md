@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Hugo Inostroza Ramírez, Alcalde.- Raúl Neira Fuentealba, Secretario Municipal.
