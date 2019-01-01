@@ -1,6 +1,6 @@
 # DFL 207, de 26 de septiembre de 1994
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5042&idVersion=1994-09-26>
-- Date: 1994-09-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de septiembre de 1994 (1994-09-26); publicada en el Diario Oficial el 26 de septiembre de 1994)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5042&idVersion=2019-01-01>
+- Date: 2019-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 2019 (2019-01-01))
 - Text layer: html
 - Units: 5
