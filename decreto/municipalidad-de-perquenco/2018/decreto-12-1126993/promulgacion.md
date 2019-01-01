@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial de Chile y archívese.- Luis Alberto Muñoz Pérez, Alcalde.- Rubén Millar Ettori, Secretario Municipal.
