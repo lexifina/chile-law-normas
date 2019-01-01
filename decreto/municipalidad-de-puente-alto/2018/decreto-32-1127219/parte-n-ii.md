@@ -1,0 +1,1 @@
+II.- Remítase este Reglamento a la Contraloría General de la República para el trámite de Toma de Razón, una vez que se estampe timbre de la Oficina de Partes de la Subsecretaría de Desarrollo Regional.

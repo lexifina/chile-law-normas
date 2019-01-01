@@ -1,0 +1,1 @@
+IV.- Déjese constancia que de conformidad al artículo 49 quáter de la Ley Orgánica Constitucional de Municipalidades , este Reglamento sólo entrará en vigor desde el 1º de enero siguiente al de la fecha de publicación en el Diario Oficial.
