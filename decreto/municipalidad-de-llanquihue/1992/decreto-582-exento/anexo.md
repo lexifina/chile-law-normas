@@ -41,8 +41,8 @@ Artículo 8°.- Los exámenes y servicios que a continuación se señalan, pagar
 11.- Empadronamiento de vehículos de tracción humana y animal: 10% UTM
 12.- Certificado de antigüedad de Licencia de Conductor: 5% UTM
 13.- Señalización solicitadas por particulares, sin perjuicio del valor de la señal: 20% UTM
-14.- Autorización para conducir vehículos de la Clase D en Licencias Clase A-1, A-2 y B por la duración de la Licencia: 30% UTM
-15.- Autorización para conducir vehículos de la Clase C y E en Licencias Clase A-1, A-2 y B por la duración de la Licencia: 25% UTM
+14.- Eliminado
+15.- Eliminado
 16.- Otros Permisos no especificados por 5 días: 5% UTM
 17.- Otros Permisos no especificados por 30 días: 15% UTM
 18.- Empadronamiento de Carros y Remolques:
@@ -90,9 +90,7 @@ Artículo 12°.- Toda propaganda que se realice en la vía pública o que sea vi
 8.- Vehículos anunciadores:
 a) Con altoparlante, mensualmente: 1 UTM
 b) Sin altoparlante, mensualmente: 1 UTM
-9. Los derechos a cobrar por las guías de libre tránsito serán los siguientes:
-a) Para bovinos y equinos, por cada uno: $ 20.-
-b) Para ovinos, porcinos, caprinos, por cada uno: $ 20.-
+9. Eliminado
 Derechos por comercio ambulante
 Artículo 13°.- El permiso para el ejercicio del comercio ambulante pagará los siguientes derechos municipales:
 1.- Ambulante a domicilio, diario : 2% UTM
@@ -162,8 +160,6 @@ c) Copias autorizadas en general : 2% UTM
 2. Derechos de Cementerio:
 a) Ocupación definitiva de terreno por cada metro cuadrado:
 20% UTM b) Ocupación definitiva de terreno para construcción de mausoleo, por cada metro cuadrado: 30% UTM
-3.- Inscripción de marcas y señales para ganados:
-a) Marca de hierro : 1/2 UTM
-b) Señal : 1/2 UTM
+3.- Eliminado
 Artículo 18°.- Las infracciones a la presente Ordenanza serán denunciadas por Carabineros o Inspectores Municipales al Juzgado de Policía Local, quien aplicará multas desde un 25% de la UTM hasta 5 UTM.
 Artículo 19°.- Deróguese toda disposición Municipal que verse sobre esta misma materia.
