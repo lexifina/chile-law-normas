@@ -1,0 +1,4 @@
+Artículo cuarto. Procesos totales de fiscalización ambiental comprendidos en el programa y subprogramas de fiscalización ambiental de resoluciones de calificación ambiental. Durante el año 2019, la Superintendencia en conjunto con los Organismos Sectoriales fiscalizarán, a nivel nacional, el siguiente número de unidades fiscalizables:
+.
+.
+Se hace presente que cada proceso de fiscalización será objeto de al menos una actividad de fiscalización ambiental. El número total de actividades de fiscalización realizadas dependerá de la complejidad de la Unidad Fiscalizable y la etapa operacional en que se encuentra, y, por ello, será determinado al momento de la planificación de la fiscalización, siendo luego registrado en el informe técnico respectivo y, los números globales, serán comunicados en los resultados del programa y subprogramas al final del período.
