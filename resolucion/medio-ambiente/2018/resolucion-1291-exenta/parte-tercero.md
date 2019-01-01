@@ -1,0 +1,1 @@
+Tercero: Requiérase bajo apercibimiento de sanción de entregar en tiempo y forma los antecedentes requeridos en esta resolución, debiéndose de adoptar las medidas que procedan en virtud de las facultades legales que le asisten a esta Superintendencia.
