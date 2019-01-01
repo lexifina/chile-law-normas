@@ -1,0 +1,1 @@
+Primero: Apruébese la "Guía para el reporte y la evaluación del cumplimiento normativo del DS 37/2013 MMA", cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma.

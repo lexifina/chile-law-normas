@@ -1,0 +1,1 @@
+Sexto: El texto original de la "Guía para el reporte y la evaluación del cumplimiento normativo del DS 37/2013 MMA" que se aprueba mediante la presente resolución será archivado en la Oficina de Partes de la Superintendencia del Medio Ambiente, además estará accesible al público en la siguiente página web: http://www.sma.gob.cl/index.php/normas-de-emision.
