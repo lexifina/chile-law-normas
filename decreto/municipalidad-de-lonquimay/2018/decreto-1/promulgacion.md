@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Nibaldo Alegría Alegría, Alcalde.- Doris Concha Fritz, Secretario Municipal (S).
