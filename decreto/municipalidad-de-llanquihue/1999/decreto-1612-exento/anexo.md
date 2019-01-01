@@ -37,15 +37,15 @@ Artículo 7º: Toda propaganda que se realice en la vía pública o que sea vist
 U.T.M.
 2.- No están afectos al pago de derecho de propaganda aquellos de carácter religioso ni la que realiza la autoridad pública ni los rótulos de los establecimientos de salud, educación, bomberos y tampoco estarán afectos los avisos interiores en los establecimientos comerciales.
 3.- Los letreros o propagandas pintadas en la pared o muro, por metro cuadrado o fracción ocupado, anual 20% U.T.M.
-4.- Papeleros y otros elementos de servicio público 10% U.T.M.
+4.- Eliminado
 TITULO VII
 Derechos por comercio ambulante
 Artículo 8º: El permiso para el ejercicio del comercio ambulante, tendrá los siguientes derechos municipales:
 1.- Ambulantes a domicilio, diario 5% U.T.M.
 2.- Ambulantes en la vía pública, diario 10% U.T.M.
-3.- Ambulantes venta de pescado y mariscos, de a pie, diario 3% U.T.M.
+3.- Eliminado
 4.- Ambulantes en vehículos, camionetas, furgones u otros, diario 20% U.T.M.
-5.- Derecho por comercio en feria libre, diario 3% U.T.M.
+5.- Eliminado
 6.- Ambulantes a domicilio, sin residencia en la comuna, diario 7,5% U.T.M.
 7.- Ambulantes en la vía pública, sin residencia en la comuna, diario 15% U.T.M.
 TITULO VIII
@@ -63,10 +63,7 @@ Los servicios, conexiones o permisos especiales relativos a la urbanización y c
 TITULO X
 Derechos por venta terreno y servicios de sepultación en el Cementerio Municipal
 Artículo 11º:
-a) Valor terreno:
-Sector A-1 0,75% U.T.M. por mt2.
-Sector C-1 0,40% U.T.M. por mt2.
-Sector D, indigentes, liberado con informe social.
+a) Eliminado
 b) Derechos sepultación: 0,10% U.T.M.
 TITULO XI
 Derechos municipales varios
@@ -81,16 +78,9 @@ Derechos municipales por decreto alcaldicio
 Artículo 13º:
 a) No cumplimiento de embanderamiento 50% U.T.M.
 b) Fiestas u otros que causen ruido y molestias 50% U.T.M.
-c) Otorgamiento patente para supermercado se exige como mínimo:
-- Capital $5.000.000.
-- Superficie 50 mt2.
-- Sistema autoservicio.
-- Sistema de caja pagadora (Check Out).
+c) Eliminado
 TITULO XIII
 Derechos a cobrar por las guías de libre tránsito
-Artículo 14º:
-a) Bovinos y equinos 0,5% U.T.M. por unidad.
-b) Ovinos, porcinos, caprinos 0,5% U.T.M. por unidad.
-c) Guía libre tránsito 0,5% U.T.M. por unidad.
+Artículo 14º: Eliminado
 Lo no modificado queda plenamente vigente.-
 Walterio Vargas Gómez, Alcalde.- Alfredo Marín Watkins, Secretario Municipal.
