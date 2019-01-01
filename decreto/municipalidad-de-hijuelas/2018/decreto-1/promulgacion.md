@@ -1,0 +1,1 @@
+Anótese, tómese razón por parte de la Contraloría General de la República, comuníquese y publíquese en su oportunidad.- Verónica Rossat Arriagada, Alcaldesa.- Carlos Campos Vicencio, Secretario Municipal.
