@@ -1,0 +1,1 @@
+1.- Apruébese el siguiente Reglamento que Fija la Nueva Planta de Personal de la Municipalidad de Pichilemu, cuyo texto fue aprobado mediante el acuerdo del Concejo Municipal de Pichilemu adoptado en la sesión extraordinaria N°16 de fecha 10 de diciembre de 2018, y que es del tenor siguiente: REGLAMENTO QUE FIJA LA PLANTA DEL PERSONAL DE LA MUNICIPALIDAD DE PICHILEMU
