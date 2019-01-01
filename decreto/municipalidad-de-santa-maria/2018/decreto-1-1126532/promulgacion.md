@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese y archívese.- Claudio Zurita Ibarra, Alcalde I. Municipalidad de Santa María.- Luis Basaul Craviolatti, Secretario Municipal I. Municipalidad de Santa María.- Rodrigo Arellano León, Director de Control I. Municipalidad de Santa María.
