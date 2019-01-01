@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Gustavo Lobos Marín, Alcalde.- Elizabeth Guala Antecao, Secretaria Municipal (S).
