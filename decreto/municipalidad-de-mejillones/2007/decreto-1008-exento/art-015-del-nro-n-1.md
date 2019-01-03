@@ -1,1 +1,0 @@
-Artículo 15: Los propietarios de perros serán responsables de las molestias provocadas a los vecinos a causa de los ruidos molestos por ladridos o aullidos excesivos y malos olores generados por la presencia de estos animales (Falta Grave).
