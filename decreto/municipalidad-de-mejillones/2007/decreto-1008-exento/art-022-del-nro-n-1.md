@@ -1,1 +1,0 @@
-Artículo 22: Se establece acción pública para formular denuncios, al Municipio, Autoridad Sanitaria o Carabineros, por la presencia de animales abandonados, vagabundos o en condiciones de peligro para la sanidad de las personas o riesgo físico de las mismas, existentes en espacios públicos.

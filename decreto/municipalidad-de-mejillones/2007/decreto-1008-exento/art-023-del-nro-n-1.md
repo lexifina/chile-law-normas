@@ -1,1 +1,0 @@
-Artículo 23: Las infracciones a la presente ordenanza serán denunciadas al Juzgado de Policía Local de Mejillones y sancionadas con una multa de 1 a 5 U.T.M. de conformidad a lo dispuesto en el artículo 12 de la Ley 18.695.
