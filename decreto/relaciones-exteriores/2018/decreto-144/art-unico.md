@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado sobre el Comercio de Armas, adoptado por la Asamblea General de las Naciones Unidas, en Nueva York, el 2 de abril de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
