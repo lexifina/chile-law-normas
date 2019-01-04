@@ -1,0 +1,1 @@
+Artículo primero.- El Reglamento Especial de Calificaciones para los funcionarios de la Subsecretaría de Educación que se aprueba por el presente acto, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
