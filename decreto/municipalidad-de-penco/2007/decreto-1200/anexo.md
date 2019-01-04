@@ -247,6 +247,7 @@ Las diferentes zonas, atendiendo a sus características de usos de suelo permiti
 AREA URBANA CONSOLIDADA
 ZONA RESIDENCIAL DE DENSIDAD ALTA (ZR-1)
 ZONA RESIDENCIAL DE DENSIDAD MEDIA (ZR -2)
+.
 ZONA RESIDENCIAL CENTRAL DE PENCO ZR - 3
 Usos permitidos: Residencial
 Equipamiento de todo tipo excepto
@@ -373,6 +374,7 @@ el Art. 3.23
 Densidad habitacional
 bruta máxima 600 hab/há
 ZONA RESIDENCIAL 7 (ZR-7)
+.
 ZONA DE EQUIPAMIENTO COMERCIAL PREFERENTE ZE - 1
 Usos permitidos: Residencial
 Equipamiento de todo tipo, excepto
