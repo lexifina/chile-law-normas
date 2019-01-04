@@ -1,0 +1,1 @@
+Artículo tercero.- Deróguense los decretos N°s. 308, de 1998 , y 91, de 2001 , ambos del Ministerio de Educación, una vez culmine la total evaluación del período calificatorio en curso a la fecha de publicación del presente decreto en el Diario Oficial.
