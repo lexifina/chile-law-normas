@@ -1,0 +1,1 @@
+Artículo segundo.- Durante el período de transición, mientras no entre en vigencia el presente Reglamento, se aplicará lo establecido en el decreto N° 308, de 1998, modificado por los decretos N °s. 91, de 2001, y 77, de 2005, todos del Ministerio de Educación y por lo dispuesto en el decreto supremo N° 1.825, de 1998, del Ministerio del Interior.
