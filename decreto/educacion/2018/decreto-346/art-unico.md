@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 31 de octubre de 2018, la renuncia voluntaria presentada por don Mario Hamuy Wackenhut, RUN Nº 7.199.610-7, al cargo de Presidente del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica.
