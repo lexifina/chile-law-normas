@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y transcríbase el presente decreto a los Departamentos Municipales; hecho, archívese.- Carlos Cuadrado Prats, Alcalde de Huechuraba.- Carlos Tapia Sieglitz, Secretario Municipal.
