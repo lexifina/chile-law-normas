@@ -1,0 +1,2 @@
+1° Acéptase, a contar del día 1º de octubre de 2018, la renuncia voluntaria presentada por el señor Andrés Emilio Pérez Rivas, RUT Nº 9.665.051-5, al cargo de Secretario Regional Ministerial de Minería de la Región de Tarapacá, de la Planta Directiva, grado 5° de la EUS.
+2º Déjese constancia que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
