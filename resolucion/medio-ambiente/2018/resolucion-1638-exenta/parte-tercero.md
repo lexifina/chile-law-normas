@@ -1,0 +1,5 @@
+Artículo tercero: Procesos de fiscalización ambiental. Durante el año 2019, la Superintendencia del Medio Ambiente ejecutará el siguiente número de procesos de fiscalización ambiental a nivel nacional, sobre la base de la siguiente asignación presupuestaria.
+.
+El resultado de las actividades de fiscalización programadas para cada red de monitoreo constará de un informe técnico de cumplimiento de normas de calidad ambiental, elaborado por la Superintendencia del Medio Ambiente, que será remitido al Ministerio del Medio Ambiente y publicado en el Sistema Nacional de Información de Fiscalización Ambiental (SNIFA).
+----------------------------
+* Se podrán ejecutar los procesos de fiscalización ambiental, en la medida que la Superintendencia apruebe, a solicitud del Ministerio del Medio Ambiente, el Programa de Medición y Control de la Calidad Ambiental respectivo, y que los organismos encargados de levantar la información cuenten con presupuestos para efectuar campañas de monitoreo durante el año 2019.
