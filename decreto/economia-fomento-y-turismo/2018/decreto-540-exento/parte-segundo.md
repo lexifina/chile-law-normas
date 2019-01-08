@@ -1,0 +1,1 @@
+Artículo segundo: Impútese a la Partida 07, Capítulo 07, Programa 01, Subtítulo 24, Ítem 03, Asignación 600, con cargo al Programa de Modernización del Estado-BID del presupuesto que el Instituto Nacional de Estadísticas asigne a la OCDE, el gasto que demande su participación como miembro de la Comunidad de Colaboración de Sistemas de Información Estadística (SIS-CC).
