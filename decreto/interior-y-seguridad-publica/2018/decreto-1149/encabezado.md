@@ -1,0 +1,5 @@
+NOMBRA GOBERNADOR TITULAR EN LA PROVINCIA DE CHOAPA
+Núm. 1.149.- Santiago, 9 de agosto de 2018.
+Visto:
+Lo dispuesto en el artículo 32º, Nº 7 y en la disposición vigésima octava transitoria de la Constitución Política de la República; en el artículo 3º de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo primero transitorio de la ley Nº 21.073, que Regula la elección de gobernadores regionales y realiza adecuaciones a diversos cuerpos legales; en el decreto con fuerza de ley Nº 62, de 1960, del Ministerio de Hacienda, que fija la planta del Servicio de Gobierno Interior; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y que en el decreto Nº 1.132, del 1 de agosto de 2018, del Servicio de Gobierno Interior, se aceptó la renuncia, a contar del 31 de julio de 2018, de don Rodolfo Daniel Zúñiga Salinas, RUN Nº 11.631.793-1, al cargo de Gobernador Provincial de Choapa, grado 3 EUS, en la planta del Servicio de Gobierno Interior;
+Decreto:
