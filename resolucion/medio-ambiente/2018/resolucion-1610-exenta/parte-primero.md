@@ -1,0 +1,1 @@
+Artículo primero. Objeto. Las presentes instrucciones tienen por objeto, recabar información de relevancia para la programación y coordinación de las actividades de fiscalización ambiental, la gestión de emergencias ambientales, así como para la preparación ante eventuales contingencias, de conformidad a las atribuciones y funciones de la Superintendencia del Medio Ambiente.
