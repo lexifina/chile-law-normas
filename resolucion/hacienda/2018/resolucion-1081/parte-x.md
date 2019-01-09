@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación Nº 1, Mario Fernando Orellana Urzúa, RUN Nº 7.274.078-5 a contar del 5 de octubre de 2018, quien se desempeña como Jefe de Sección grado 8° de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación Nº 2, Óscar Alfredo Navia Mancilla, RUN Nº 6.148.712-3 a contar del 5 de octubre de 2018, quien se desempeña como Profesional grado 8° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación Nº 3, Felipe Pablo Vargas Kaltwasser, RUN Nº 14.141.795-9 a contar del 5 de octubre de 2018, quien se desempeña como Profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
