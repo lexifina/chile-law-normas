@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 9º, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial del Maipo.
+Orden de subrogación Nº 1, Sylvia del Carmen Blanco Barraza, RUN Nº 9.102.137-4 a contar del 18 de octubre de 2018, quien se desempeña como Profesional grado 15º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9º, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial del Maipo.
+Orden de subrogación Nº 2, Mónica del Carmen Tabilo Herrera, RUN Nº 8.682.821-9 a contar del 18 de octubre de 2018, quien se desempeña como Técnico grado 16º de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9º, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial del Maipo.
+Orden de subrogación Nº 3, Juan Luis Rodrigo Fuentealba Díaz, RUN Nº 10.394.181-4 a contar del 18 de octubre de 2018, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
