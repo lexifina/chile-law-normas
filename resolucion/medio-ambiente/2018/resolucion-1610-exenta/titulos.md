@@ -1,0 +1,1 @@
+Primero: Dicta "Instrucción de carácter general sobre deberes de actualización de Planes de Prevención de Contingencias y Planes de Emergencias, y remisión de antecedentes de competencia de la Superintendencia del Medio Ambiente, a través del Sistema de RCA", cuyo contenido es el siguiente:

@@ -1,0 +1,2 @@
+Artículo sexto. Plazo. El término para remitir los antecedentes requeridos por la presente instrucción, es de 90 días hábiles, contados desde de la publicación de la presente Instruccción.
+En caso que los Planes de Prevención de Contingencias y/o de Emergencia sean actualizados y/o modificados, la versión actualizada y/o modificada deberá ser remitida a la Superintendencia del Medio Ambiente, dentro del plazo de 10 días hábiles, a contar de la fecha de la actualización o modificación.
