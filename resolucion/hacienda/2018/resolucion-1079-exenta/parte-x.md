@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Las Condes.
+Orden de subrogación N° 1, José Antonio Aguilera Fernández, RUN N° 14.073.138-2, a contar del 7 de noviembre de 2018, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Las Condes.
+Orden de subrogación N° 2, Aracelli Alejandra Lavín de Juan, RUN N° 9.215.493-9, a contar del 7 de noviembre de 2018, quien se desempeña como Tesorero Provincial grado 8° de la planta de Directivos en Servicio de Tesorerías.
