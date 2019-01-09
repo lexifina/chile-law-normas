@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación Nº 1, Antonio Blas Tapia Pinto, RUN Nº 10.275.719-K a contar del 25 de julio de 2018, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación Nº 2, Claudia Verónica Uribe Siciliano, RUN Nº 13.690.050-1 a contar del 31 de octubre de 2018, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación Nº 3, Jorge Andrés Chilcovsky Jiménez, RUN Nº 14.121.271-0 a contar del 31 de octubre de 2018, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
