@@ -1,0 +1,2 @@
+1.- Agrégase, al punto N° 2 de la resolución exenta N° 837, de 23 de noviembre de 2017 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Tarapacá, donde se señalan los vehículos que pueden circular en las Pistas Exclusivas, después de la palabra "municipal" agregar la frase "vehículos de transporte de valores".
+2.- La presente resolución entrará en vigencia a contar de la publicación en el Diario Oficial.
