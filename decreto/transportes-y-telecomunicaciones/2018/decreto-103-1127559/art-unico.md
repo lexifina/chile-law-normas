@@ -1,0 +1,2 @@
+Artículo único.- Agrégase en el artículo 13 del decreto Nº 156, de 1990, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes, el siguiente inciso segundo nuevo:
+"Se exceptuarán de la obligación de adherir el distintivo anteriormente referido las Plantas Revisoras, y en tal caso de portarlos en el parabrisas, los vehículos a que se refiere el inciso segundo del artículo 7º del presente reglamento.".
