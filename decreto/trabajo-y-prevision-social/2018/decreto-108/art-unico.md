@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto supremo conjunto N° 19, de 2013, de los Ministerios del Trabajo y Previsión Social y de Hacienda, que establece forma de cálculo de la tasa de interés a utilizar para el cálculo de los retiros programados y las rentas temporales, de la siguiente forma:
+Reemplázanse en el inciso primero del artículo 4°, las expresiones "AA", "AA+" y "AA-" por las expresiones "A", "A+" y "A-", respectivamente.
