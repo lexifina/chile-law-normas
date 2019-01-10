@@ -1,0 +1,6 @@
+I.- Requiérase administrativamente, a don Daniel Enrique Silva Ceballos RUT Nº12.858.893-0 y a todo ocupante ilegal del bien inmueble emplazado en el Barrio Transitorio de Emergencia Nantoco, singularizado como casa 99, comuna de Tierra Amarilla, Provincia de Copiapó, Región de Atacama.
+Del mismo modo deberá requerirse a todos quienes se encuentren en calidad de ocupantes ilegales, a fin de que efectúen la restitución del inmueble, inmediatamente después de efectuada la publicación de la presente resolución, por carecer de derecho alguno para ocupar el inmueble.
+II.- Considerando que se ignora el número de personas a quienes afectará este acto administrativo, corresponde notificar esta resolución conforme al artículo 48 letra b de la ley número 19.880.
+III.- En caso de no cumplir con lo ordenado, se actuará debida y seguidamente al vencimiento del plazo otorgado, con el auxilio de la fuerza pública, si fuere necesario y/o hubiere oposición de los actuales ocupantes, a fin de obtener la entrega del inmueble.
+IV.- Ofíciese, a este respecto a Carabineros de Chile, Prefectura de Copiapó, para que proceda a realizar la ejecución de este desalojo en el evento de no cumplirse con la entrega del inmueble.
+V.- Déjese establecido que contra la presente resolución, proceden los recursos establecidos en la ley.
