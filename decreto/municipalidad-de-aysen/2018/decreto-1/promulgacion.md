@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a Gobernación Provincial de Aysén, Juzgado de Policía Local, Comisaría de Carabineros de Aysén, Policía de Investigaciones, Cámara de Comercio de Puerto Aysén y a todas las Direcciones y Delegaciones Comunales de la Ilustre Municipalidad de Aysén.- Óscar Catalán Sánchez, Alcalde.- Nancy A. Contreras Hernández, Secretaria Municipal.
