@@ -1,0 +1,11 @@
+1. Selecciónese, para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar para viviendas en el marco del Llamado en Condiciones Especiales 2018, regulado por la resolución exenta citada en la letra j) de los vistos, modificada por las señaladas en las letras k) y l) de los vistos, al Condominio de Vivienda Social que se detalla a continuación:
+.
+2. Asigna los recursos para la selección, correspondientes al Llamado 2018, para el desarrollo de proyectos en Condominios de Viviendas Sociales, que se destinarán al financiamiento de los subsidios, pago de servicios de Asistencia Técnica y Plan de Habilitación Social, según la distribución que se señala a continuación:
+.
+3. Autorícese la asignación de subsidio base de hasta 80 UF por unidad que conforme la copropiedad según lo dispuesto en los resuelvos 20, 21 y 22 de la resolución exenta citada en la letra j) de los vistos, modificada por las resoluciones exentas individualizadas en las letras k) y l) de los vistos, para la copropiedad seleccionada indicada en el resuelvo Nº 1 de la presente resolución.
+4. Apruébense las nóminas de postulantes correspondiente al proyecto seleccionado, de acuerdo a las siguientes tablas:
+.
+5. Fíjese el número de copropiedades seleccionadas en la Región de Los Ríos de acuerdo a la distribución regional de recursos consignada en el resuelvo número 17º para los proyectos que se financiarán conforme lo dispone el resuelvo 16º, ambos de la resolución exenta citada en la letra j) de los vistos, modificada por las resoluciones exentas individualizadas en las letras k) y l) de los vistos, según se indica en la siguiente tabla:
+.
+6. Impútese el monto total de 19.665 Unidades de Fomento asignados en esta resolución, a los recursos autorizados a la Región de Los Ríos, para el Programa de Protección del Patrimonio Familiar del año 2018, para Condominios Sociales.
+7. Publíquese extracto de la presente resolución en el Diario Oficial y, de acuerdo a lo establecido en el decreto supremo señalado en la letra f) de los vistos, el Servicio de Vivienda y Urbanización Región de Los Ríos deberá publicar en al menos un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes y proyectos beneficiados, de acuerdo al resuelvo Nº 4 de la presente resolución.
