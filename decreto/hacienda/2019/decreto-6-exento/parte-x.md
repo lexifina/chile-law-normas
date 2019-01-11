@@ -1,4 +1,4 @@
-1°.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la ley N° 18.502 , que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3° de la ley N° 20.765 :
+1°.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la ley N° 18.502, que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3° de la ley N° 20.765:
 .
 2°.- Aplícanse a contar del día 10 de enero de 2019, los componentes variables expuestos en la tabla precedente, del numeral anterior.
 3°.- Determínanse, como consecuencia de lo anterior, las tasas de los Impuestos Específicos de los Combustibles establecidos en la Ley N° 18.502, los cuales serán iguales a su componente base, considerando además el componente variable, que puede ser sumado o restado según lo previsto en el artículo 3° de la ley 20.765 y lo dispuesto en el artículo 8° de su Reglamento.
