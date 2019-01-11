@@ -1,0 +1,21 @@
+Artículo único: Fíjase el arancel regulado para los programas impartidos por las instituciones de educación superior adscritas a gratuidad, así como de aquellas que recibirán recursos públicos en virtud del artículo 114 de la ley Nº21.091 , de conformidad al contenido de la siguiente tabla:
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
