@@ -1,0 +1,2 @@
+Regístrese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfonso Silva Navarro, Ministro de Relaciones Exteriores (S).
+Lo que transcribo a US. para su conocimiento.- Ricardo G. Rojas, Director General Administrativo.
