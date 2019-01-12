@@ -1,0 +1,2 @@
+Exímese a los 36 postulantes identificados a continuación, de los requisitos establecidos en la letra a) del resuelvo 11 de la resolución exenta Nº 9.520 (V. y U.) de fecha 22 de noviembre de 2018, referidos a la presentación de un Informe de Título y de los certificados de acreditación de dominio vigente, emitidos por el Conservador de Bienes Raíces, requisitos que deberán ser cumplidos al momento de ingresar los proyectos a la evaluación del Serviu:
+.
