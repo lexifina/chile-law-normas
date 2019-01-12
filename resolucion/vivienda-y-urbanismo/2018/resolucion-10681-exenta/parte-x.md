@@ -1,0 +1,1 @@
+Apruébase el "Protocolo de Fiscalización del Cumplimiento de las Obligaciones establecidas en el Convenio suscrito entre el Minvu y los Calificadores Energéticos de Vivienda para la Calificación Energética de Viviendas en Chile", el que se adjunta y se entenderá formar parte integrante de la presente resolución.
