@@ -1,0 +1,3 @@
+1. Exímese del requisito de acreditar el ahorro mínimo al momento de postular, establecido en el resuelvo 6 de la resolución exenta Nº 9.520 (V. y U.) de fecha 22 de noviembre de 2018 , a las personas individualizadas a continuación, quienes deberán acreditar dicho ahorro una vez seleccionadas y al momento de ingresar los proyectos a la evaluación del Serviu:
+.
+2. Exímese a la Sra. Miriam Soledad Muñoz Villagrán, RUT 17.324.270-0, de los requisitos establecidos en la letra f) del artículo 23 del DS Nº 10 (V. y U.) de 2015 referidos a la restricción de postular compartiendo el mismo registro social de hogares.
