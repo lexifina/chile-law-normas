@@ -1,0 +1,6 @@
+# Resolución 10732 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 709 EXENTA, DE 2018, EN EL SENTIDO QUE INDICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS, CORRESPONDIENTE AL PROCESO DE POSTULACIÓN DEL MES DE NOVIEMBRE DEL LLAMADO A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE FAMILIAS CON VIVIENDAS EMPLAZADAS EN SUELOS SALINOS, DE LAS REGIONES DE ARICA Y PARINACOTA Y DE TARAPACÁ
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1127628&idVersion=2019-01-12>
+- Date: 2019-01-12 (LeyChile (BCN), versión «Única» vigente desde el 12 de enero de 2019 (2019-01-12); publicada en el Diario Oficial el 12 de enero de 2019, promulgada el 28 de diciembre de 2018)
+- Text layer: html
+- Units: full text (no article headings found)
