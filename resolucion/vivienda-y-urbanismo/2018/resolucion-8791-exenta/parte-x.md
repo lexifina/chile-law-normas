@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 6.631 (V. y U.), de fecha 6 de septiembre de 2018 , de la siguiente manera:
+1. Modifícase la resolución exenta N° 6.631 (V. y U.), de fecha 6 de septiembre de 2018, de la siguiente manera:
 a) Agrégase al final del Resuelvo 12 la siguiente frase: "Delégase en los respectivos Secretarios Regionales Ministeriales de Vivienda y Urbanismo, la facultad para asignar a través de una resolución, los subsidios complementarios a que se refiere el artículo 10 del DS N° 10 (V. y U.), de 2015, tomando como base la aprobación técnica, jurídica y económica de cada proyecto, proporcionada por Serviu".
 b) Sustitúyase en la oración inicial del resuelvo 21 el guarismo "1.106.500" por "3.084.795,34", y la tabla inserta en el resuelvo 21 por la siguiente:
 .
