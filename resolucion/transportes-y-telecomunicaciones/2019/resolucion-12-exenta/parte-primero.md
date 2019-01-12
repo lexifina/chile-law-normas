@@ -1,0 +1,13 @@
+Artículo primero.- Reemplácense los literales f) e i) del artículo 4º, por los siguientes:
+" f) Canalización troncal:
+Su construcción y características se sujetarán a lo previsto en el artículo 27º, letra f) del Reglamento, en función del tipo de proyecto inmobiliario, debiendo tener la capacidad necesaria para albergar el cableado de las diferentes redes de acceso.
+Cuando por el diseño del proyecto resulte más conveniente, esta canalización troncal podrá subdividirse, debiendo partir cada subdivisión en las salas de operaciones de telecomunicaciones.
+En los proyectos en extensión, su despliegue deberá ser horizontal y soterrado, de preferencia a través de los espacios comunes y/o de fácil acceso.
+De estar constituida por ductos, éstos deberán ser de X 50 mm como mínimo, con paredes interiores lisas y su dimensionamiento se calculará en base al número de unidades del proyecto inmobiliario, cuyo mínimo será el siguiente:
+.
+(*) Nota: En el caso de proyectos en extensión y loteos, se podrá prescindir de este ducto siempre y cuando dicha función sea asumida por la canalización de enlace superior de cada unidad.
+De estar constituida por ductos accesibles, su cálculo también dependerá del número de unidades del proyecto inmobiliario y de la sección de los cables desplegados en dichos ductos, de tal forma que la sección útil debe ser mayor o igual que el doble de la sección del cable instalado. En todo caso, siempre deberán dejarse cuatro compartimentos separados, uno para cada tipo de cable que aloje y uno de reserva, los cuales deberán estar correctamente identificados.
+i) Caja de terminación de red:
+Su construcción y características dependerán de las necesidades particulares de cada proyecto inmobiliario, para efectos de lo previsto en el artículo 27º, letra i) del Reglamento.
+Se ubicarán, preferiblemente, cerca de la puerta de acceso principal a las unidades y sus dimensiones mínimas deberán ser 500 x 600 x 80 mm, debiendo contar con acceso a dos tomas de corriente para equipos activos. Sin embargo, en el caso de aquellas unidades en las que el número de conexiones de usuario sea igual o inferior a cuatro, las dimensiones mínimas de la caja podrán ser 300 x 400 x 80 mm, debiendo también contar con acceso a dos tomas de corriente para equipos activos.
+Tratándose de proyectos de loteo sin edificación simultánea, éstos deberán contemplar el diseño e instalación de los elementos que componen la infraestructura física de la RIT desde la cámara de acceso hasta la caja o cámara de distribución en el caso en que las unidades correspondan a macrolotes, y en caso contrario, esto es, proyectos con edificación simultánea, hasta la caja de terminación de red para cada uno de los lotes resultantes.".
