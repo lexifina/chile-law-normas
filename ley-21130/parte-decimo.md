@@ -1,0 +1,1 @@
+Artículo décimo.- Los funcionarios de la Superintendencia de Bancos e Instituciones Financieras que sean traspasados a la Comisión para el Mercado Financiero podrán conservar su afiliación a las asociaciones de funcionarios de la señalada Superintendencia.
