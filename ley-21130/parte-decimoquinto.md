@@ -1,0 +1,1 @@
+Artículo decimoquinto.- Los procedimientos sancionatorios iniciados por la Superintendencia de Bancos e Instituciones Financieras con anterioridad a la fecha en que la Comisión para el Mercado Financiero asuma las funciones de dicha Superintendencia seguirán tramitándose conforme a las normas vigentes a la fecha de iniciación de los mismos.
