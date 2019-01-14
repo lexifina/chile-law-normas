@@ -1,0 +1,17 @@
+1º.- Ejecútase el Acuerdo de Consejo Nº 3.007, de 2018, que "Modifica Acuerdo de Consejo Nº 2.815, de 2014, modificado por Acuerdo de Consejo Nº 2.864, de 2015, sobre Comités de Asignación Regional - CAR"".
+2º.- Modifícase el Reglamento del "Comité de Asignación Regional - CAR", aprobado en el Resuelvo 3º de la resolución (A) Nº 43, de 2014 , modificada por la resolución (A) Nº 40, de 2015, ambas de Corfo, en el siguiente sentido:
+a) Incorpórase, en el numeral 1.2, letra c, referido al "CAR Sur", el siguiente numeral ii., pasando el actual ii., a ser iii., y así sucesivamente:
+"ii. Director Regional de Corfo, Región de Ñuble".
+b) Modifícase el numeral 1.2, de la siguiente forma:
+- En el literal a, subnumeral iii., reemplázase la expresión "Director Regional de Corfo, Región de Antofagasta" por "Director Regional de Corfo, Región de Antofagasta, o Director Ejecutivo del Comité de Desarrollo Productivo Regional de la Región de Antofagasta".
+- En el literal c, subnumeral i., reemplázase la expresión "Director Regional de Corfo, Región del Biobío" por "Director Regional de Corfo, Región del Biobío, o Director Ejecutivo del Comité de Desarrollo Productivo Regional de la Región del Biobío".
+- En el literal c, subnumeral iv., y luego de la modificación efectuada en el literal a) anterior, reemplázase la expresión "Director Regional de Corfo, Región de Los Ríos" por "Director Regional de Corfo, Región de Los Ríos, o Director Ejecutivo del Comité de Desarrollo Productivo Regional de la Región de Los Ríos".
+c) Reemplázase, en el penúltimo párrafo del numeral 1, la frase "Subrogarán a los Directores Regionales de Corfo, los Jefes de Departamento de planta que se desempeñan en las Direcciones Regionales" por "Subrogarán a los Directores Regionales de Corfo, los Jefes de Departamento de planta que se desempeñan en la respectiva Dirección Regional, y a los Directores Ejecutivos de los Comités de Desarrollo Productivo Regional, los subrogantes de éstos en el respectivo Comité".
+d) Reemplázanse los párrafos segundo y tercero, del numeral 5, por los que siguen: "Los CAR Centro y Sur sesionarán con la asistencia de, a lo menos, cinco de sus miembros, y se reunirán cada vez que sean convocados por su Presidente, o por, al menos, cuatro de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de, al menos, cinco de sus miembros.
+El CAR Austral sesionará con la asistencia de, a lo menos, cuatro de sus miembros, y se reunirá cada vez que sea convocado por su Presidente, o por, al menos, tres de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de, al menos, cuatro de sus miembros".
+e) Reemplázase el cuadro contenido en el párrafo quinto, del numeral 5, por el siguiente:
+.
+f) Reemplázase en el párrafo primero, del numeral 7, la expresión "Directores Regionales de Corfo" por "Directores Regionales de Corfo o por los Directores Ejecutivos de los Comités de Desarrollo Productivo Regional".
+g) Reemplázase en el párrafo tercero, del numeral 7, la expresión "Directores Regionales de Corfo" por "Directores Regionales de Corfo o Directores Ejecutivos de los Comités de Desarrollo Productivo Regional".
+h) Reemplázase en el numeral 8, la expresión "Dirección Regional de Corfo" por "Dirección Regional de Corfo o del Comité de Desarrollo Productivo Regional".
+i) Reemplázase en el numeral 9, la expresión "Direcciones Regionales de Corfo" por "Direcciones Regionales de Corfo o de los Comités de Desarrollo Productivo Regional", las dos veces en que aparece.
