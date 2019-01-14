@@ -1,0 +1,1 @@
+Mediante resolución exenta N° 5.496, de 28 de diciembre de 2918, el Servicio Nacional de Capacitación y Empleo, fija el valor de inscripción y actualización de cursos en el Registro Nacional de Cursos.
