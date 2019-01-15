@@ -1,0 +1,4 @@
+1.- Establecer el programa de auditorías periódicas para el período 2019, siendo estas, las que se individualizan en el Anexo de la presente resolución exenta, en conformidad a lo establecido en el artículo 44 del Reglamento de la ley 20.551.
+2.- Téngase presente que las empresas individualizadas en el Anexo deben informar tanto el auditor elegido como el programa de su respectiva auditoría 30 días antes de la auditoría que debe realizarse en la oportunidad señalada en el Anexo, en conformidad a lo dispuesto en el artículo 46 del Reglamento de la ley 20.551.
+3.- Publíquese en la página web del Servicio Nacional de Geología y Minería, la presente resolución exenta.
+4.- Publíquese, en el Diario Oficial, la presente resolución exenta, en conformidad al artículo 48 de la ley 19.880, sobre Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado.
