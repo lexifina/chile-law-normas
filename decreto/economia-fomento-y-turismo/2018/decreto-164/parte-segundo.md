@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase al Ministro de Economía, Fomento y Turismo a participar, en mi representación, en el órgano de dirección de la persona jurídica de derecho privado sin fines de lucro que se constituya, así como, eventualmente, en su modificación, retiro, disolución, extinción y liquidación, con arreglo a sus estatutos.
