@@ -503,3 +503,13 @@ deshonestos al interior de
 la red del Metro de Santiago,
 en la Región Metropolitana
 de Santiago.
+La recepción de llamadas
+1458 Fono Emergencia atendidas por
+Santo Domingo personal de la
+Central de Cámaras de
+Vigilancia de la
+Municipalidad de Santo
+Domingo, respecto de
+situaciones de
+emergencia que ocurran
+en dicha comuna.
