@@ -1,0 +1,2 @@
+1.- Recházase la solicitud de cambio de uso del producto Muncare, guante de látex para examen médico, registro sanitario DM/10GE/0002/05, ingresada con fecha 11 de octubre de 2018.
+2.- Notifíquese la presente resolución a Mauricio Tapia Donoso al domicilio ubicado en Avenida San Ignacio 1000, comuna de Quilicura, sea personalmente por un funcionario del Instituto de Salud Pública de Chile o por carta certificada, en cuyo caso se entenderá notificada al tercer día hábil siguiente contado desde la recepción de la carta certificada por la Oficina de Correos que corresponda.
