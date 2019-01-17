@@ -1,0 +1,4 @@
+1.- Desígnase a D. Rosa Ester Oyarce Suazo, RUN N° 8.169.353-6, en el cargo de Secretario Regional Ministerial de Salud de la Región Metropolitana de Santiago, grado 2° EUS, con 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19° de la ley N° 19.185, a contar del 20 de marzo de 2018.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que la persona individualizada anteriormente, dio cumplimiento en su oportunidad al artículo 12° del decreto con fuerza de ley N° 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo.
+4.- Impútese el gasto correspondiente al Ítem 21-01-001, del presupuesto del Ministerio de Salud.
