@@ -1,0 +1,1 @@
+Artículo primero: El Diario Oficial, perteneciente al Ministerio del Interior y Seguridad Pública, e integrante de la estructura orgánica de la Subsecretaría del Interior, se encuentra a cargo de su Director, quien depende jerárquicamente de manera directa del Subsecretario del Interior.
