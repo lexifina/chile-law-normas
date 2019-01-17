@@ -1,0 +1,1 @@
+Artículo segundo: Déjense sin efecto las instrucciones de orden interno, que establecen el organigrama y el manual de funciones a que se hace mención en el artículo segundo , de la resolución exenta Nº 9.336, de 2017, de la Subsecretaría del Interior .
