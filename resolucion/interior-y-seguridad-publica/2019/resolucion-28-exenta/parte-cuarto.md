@@ -1,0 +1,1 @@
+Artículo cuarto: Lo dispuesto en las resoluciones exentas Nos 6.793, de 2013, y 9.336, de 2017, ambas de la Subsecretaría del Interior, se mantendrá vigente únicamente en cuanto a aquellos aspectos que no sean contrarios o incompatibles con lo dispuesto en el presente acto administrativo, o en sus anexos.
