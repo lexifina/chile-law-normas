@@ -1,0 +1,1 @@
+Artículo segundo: En tanto el Ministro a cargo del sector de Ciencia y Tecnología sea el Ministro de Educación, concurrirá en calidad de invitado permanente a las sesiones del Consejo y a las del Comité del Plan de Fortalecimiento, el Director Ejecutivo de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), o quien éste designe especialmente al efecto.
