@@ -1,0 +1,1 @@
+Artículo segundo: Asimismo, déjase constancia que el porcentaje de recursos a entregar durante el primer semestre del año 2019, de acuerdo con lo consignado en el inciso segundo de la Glosa 17, será de un 40% del total de recursos contemplados en la Ley de Presupuestos del año 2019 para la asignación "Aporte para Fomento de Investigación".
