@@ -1,2 +1,2 @@
 Artículo 64. En los casos en que se aplique el porcentaje de reducción de siembra individual, no se aplicará la reducción de siembra prevista en el artículo 24 A para los centros de cultivo sometidos a dicho porcentaje.
-Todos los centros de cultivo de un titular dentro de una misma agrupación deberán quedar sometidos a idéntico régimen, sea de densidad de cultivo o de porcentaje de reducción de siembra individual.
+Todos los centros de cultivo de un titular dentro del mismo semestre deberán quedar sometidos a idéntico régimen, sea de densidad de cultivo o de porcentaje de reducción de siembra individual.
