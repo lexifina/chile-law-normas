@@ -1,0 +1,1 @@
+Acéptase, a contar del día 20 de julio de 2018, la renuncia voluntaria de don Gonzalo Esteban Míguez Núñez, RUT Nº 13.508.013-6, al cargo titular de Secretario Abogado del Tribunal Tributario y Aduanero de la X Región de Los Lagos, con asiento en la comuna de Puerto Montt, grado VII equivalente a la Escala de Sueldos Bases Mensuales del Personal Superior del Poder Judicial.
