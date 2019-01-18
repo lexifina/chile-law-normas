@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de 9 meses la postergación de permisos de edificación dispuesta por decreto alcaldicio Nº 1.320, de fecha 9 de octubre de 2018, publicado en el Diario Oficial el día sábado 20 de octubre de 2018, correspondiente a las zonas definidas mediante los polígonos descritos en el considerando 1 que antecede.
+2.- La presente resolución deberá ser publicada por el municipio solicitante en el Diario Oficial a más tardar el último día del plazo de la postergación inicial, así como también en uno de los diarios de mayor circulación de esa comuna.
