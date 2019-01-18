@@ -1,0 +1,1 @@
+Artículo 1º transitorio. Hasta el plazo de un año contado desde la fecha de publicación del presente decreto en el Diario Oficial, se podrá continuar con el traslado de ejemplares de las especies Oncorhynchus kisutch y Oncorhynchus mykiss desde centros de engorda hacia pisciculturas con fines de reproducción.
