@@ -1,0 +1,11 @@
+DETERMINA DELEGACIÓN DE FACULTADES EN EL INSTITUTO DE SALUD PÚBLICA DE CHILE
+Núm. 56 exenta.- Santiago, 11 de enero de 2019.
+Vistos:
+La resolución exenta N° 2.194, del 12 de noviembre de 2010, de este Instituto, que determina delegación de facultades, y sus modificaciones posteriores, y
+Considerando:
+Primero: Que, el Instituto de Salud Pública de Chile es un servicio público funcionalmente descentralizado, dotado de personalidad jurídica y patrimonio propio, cuyas funciones se encuentran reguladas en los artículos 57 y siguientes del decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N° 18.933 y N° 18.469;
+Segundo: Que el artículo 41 del decreto con fuerza de ley N° 1-19.653, del año 2002, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, dispone que el ejercicio de las atribuciones y facultades propias que se entregan a distintas autoridades podrá ser delegado, sobre las bases que en dicha norma se indican, estableciendo en su inciso final que "Podrá igualmente, delegarse la facultad de firmar, por orden de la autoridad delegante, en determinados actos sobre materias específicas";
+Tercero: Que, mediante la resolución exenta N° 2.194 de 2010, se realizó una serie de delegaciones de facultades y firmas, conforme las normas precitadas. No obstante, se hace necesario actualizar dicha estructura de frente a los nuevos desafíos y necesidades del Instituto.
+Y teniendo presente:
+Lo dispuesto en el decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N° 18.933 y N° 18.469; el decreto con fuerza de ley N° 1-19.653, del año 2002, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la resolución N° 1.600, de 2008, de la Contraloría General de la República, y las facultades que me confiere el decreto N° 54, del año 2018, del Ministerio de Salud, dicto la siguiente
+Resolución:
