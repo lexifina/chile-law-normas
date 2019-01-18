@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA Y NOMBRA SUPERINTENDENTE DE BANCOS E INSTITUCIONES FINANCIERAS
+Núm. 591.- Santiago, 7 de mayo de 2018.
+Vistos:
+Lo dispuesto en el artículo 32 N° 10, de la Constitución Política de la República; el DFL N° 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 3° del DFL N° 3, del Ministerio de Hacienda, de 1997, que Fija Texto Refundido, Sistematizado y Concordado de la Ley General de Bancos y de otros cuerpos legales que se indican; los artículos 4°, 16 inciso segundo, 147 y 162, del DFL N° 29, del Ministerio de Hacienda, de 2004, que Fija Texto Refundido, Coordinado y Sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el decreto supremo Nº 447, del Ministerio de Hacienda, de 2014 ; la renuncia adjunta; y, la resolución Nº 10, de la Contraloría General de la República, de 2017.
+Decreto:
