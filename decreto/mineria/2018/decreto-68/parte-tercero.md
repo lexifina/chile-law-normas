@@ -1,0 +1,1 @@
+Artículo tercero: Desígnase por un período de dos años, a contar desde el 21 de agosto de 2018, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el Presidente de la República, a doña María Cristina Betancour Muñoz, Ingeniera Comercial, cédula de identidad número 10.709.643-4.
