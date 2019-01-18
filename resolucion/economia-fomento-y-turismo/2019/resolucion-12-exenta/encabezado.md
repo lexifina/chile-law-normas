@@ -1,0 +1,11 @@
+ASIGNA VEHÍCULO, CONDUCTOR Y ESTACIONAMIENTO A SUBSECRETARIO DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO
+Núm. 12 exenta.- Santiago, 11 de enero de 2019.
+Visto:
+Lo dispuesto en la ley N° 19.880; en el decreto ley N° 799, de 1974, del Ministerio del Interior; en las resoluciones administrativas exentas N° 1.253, N° 3.340 y N° 3.733, todas de 2018, de la Subsecretaría de Economía y Empresas de Menor Tamaño; en el dictamen N° 35.593, de 1995, y en la resolución N° 1.600, de 2008, ambos de la Contraloría General de la República.
+Considerando:
+1. Que, con fecha 6 de agosto de 2018, la Subsecretaría de Economía y Empresas de Menor Tamaño y la empresa Williamson Balfour Motors SpA, RUT N° 96.695.420-5, celebraron un contrato de comodato, cuyo objeto es un vehículo, que se individualizará más adelante, para uso exclusivo del Sr. Ministro de Economía, Fomento y Turismo. Dicho contrato fue aprobado mediante la resolución administrativa exenta N° 3.340, de 6 de noviembre de 2018, de esta Subsecretaría.
+2. Que, con fecha 7 de noviembre de 2018, las partes individualizadas en el considerando anterior suscribieron una modificación al contrato de marras, cuyo objetivo fue permitir al Sr. Ministro designar otra autoridad para que pueda utilizar el vehículo. Dicha modificación fue aprobada mediante la resolución administrativa exenta N° 3.733, de 12 de diciembre de 2018, de esta Subsecretaría.
+3. Que, el Sr. Ministro ha designado al Sr. Subsecretario de Economía y Empresas de Menor Tamaño, a la Sra. Subsecretaria de Turismo, al Sr. Subsecretario de Pesca y Acuicultura y al Sr. Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana como las autoridades habilitadas para utilizar el vehículo en cuestión.
+4. Que, mediante memorándum N° 470069918, de fecha 26 de diciembre de 2018, el Encargado de la Unidad de Servicios Generales de la Subsecretaría solicitó la tramitación necesaria para la incorporación de dicho vehículo a la nómina correspondiente, junto con la respectiva designación de conductor y lugar de estacionamiento.
+5. Que, en consecuencia, resulta necesario dictar el presente acto administrativo, con el objeto de incorporar el vehículo aludido anteriormente a la nómina institucional de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Resuelvo:
