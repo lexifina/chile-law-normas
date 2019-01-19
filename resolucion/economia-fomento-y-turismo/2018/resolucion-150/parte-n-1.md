@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 3.006, de 2018, que "Deja Sin Efecto Acuerdos de Consejo Nº 2.547, de 2009; Nº 2.715, de 2012; Nº 2.835 y Nº 2.843, ambos de 2014; Nº 2.916, Nº 2.926 y Nº 2.941, todos de 2016; y Nº 2.948, de 2017; y Aprueba Normas del "Comité Solar e Innovación Energética" que Regularán su Funcionamiento".
