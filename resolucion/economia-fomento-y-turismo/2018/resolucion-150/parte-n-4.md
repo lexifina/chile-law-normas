@@ -1,0 +1,1 @@
+4º Para todos los efectos a que haya lugar, el "Comité Solar e Innovación Energética" será el continuador del ''Comité de Desarrollo de la Industria de la Energía Solar'', y todos los derechos y obligaciones contraídos por este último, serán ejercidos por el "Comité Solar e Innovación Energética" a contar de la total tramitación de la presente resolución.

@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DE CONSEJO Nº 3.006, DE 2018, QUE "DEJA SIN EFECTO ACUERDOS DE CONSEJO Nº 2.547, DE 2009; Nº 2.715, DE 2012; Nº 2.835 Y Nº 2.843, AMBOS DE 2014; Nº 2.916, Nº 2.926 Y Nº 2.941, TODOS DE 2016; Y Nº 2.948, DE 2017; Y APRUEBA NORMAS DEL "COMITÉ SOLAR E INNOVACIÓN ENERGÉTICA" QUE REGULARÁN SU FUNCIONAMIENTO"
+Núm. 150.- Santiago, 21 de noviembre de 2018.
+Visto:
+1. El Acuerdo de Consejo Nº 2.547, de 2009, que "Crea Comité Centro de Energías Renovables y Fija Normas Mínimas de Funcionamiento".
+2. Los Acuerdos de Consejo N° 2.715, de 2012; Nº 2.835 y Nº 2.843, ambos de 2014; Nº 2.916, Nº 2.926 y Nº 2.941, todos de 2016; y Nº 2.948, de 2017; que modificaron el Acuerdo de Consejo Individualizado en el Visto anterior, referidos al "Comité de Desarrollo de la Industria de la Energía Solar" (antes denominado "Comité Centro de Energías Renovables"), que pasará a denominarse "Comité Solar e Innovación Energética".
+3. El Acuerdo de Consejo Nº 3.006, de 2018, que "Deja Sin Efecto Acuerdos de Consejo Nº 2.547, de 2009; N° 2.715, de 2012; Nº 2.835 y Nº 2.843, ambos de 2014; Nº 2.916, Nº 2.926 y Nº 2.941, todos de 2016; y Nº 2.948, de 2017; y Aprueba Normas del "Comité Solar e Innovación Energética" que Regularán su Funcionamiento".
+4. El artículo 3º de la ley Nº 19.880, que dispone que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+5. Las facultades que me otorga la ley Nº 6.640; el decreto con fuerza de ley Nº 211, de 1960; el Reglamento General de la Corporación, aprobado por decreto Nº 360, de 1945, del Ministerio de Economía; y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
