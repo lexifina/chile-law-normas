@@ -1,0 +1,12 @@
+1.- Fíjanse como costo directo de reproducción de la información solicitada al Ministerio de Defensa Nacional, en el ejercicio del derecho de acceso a la información pública, los siguientes montos, de acuerdo al detalle que a continuación se indica:
+SOPORTE O FORMATO VALOR (peso chileno)
+FOTOCOPIA CARTA U OFICIO B/N $50.-
+FOTOCOPIA CARTA U OFICIO COLOR $100.-
+CD $700.-
+DVD $1.000.-
+Las resoluciones que resuelvan las solicitudes de acceso a la información pública deberán señalar el valor de los costos directos de reproducción, que deberá ser pagado por el interesado si correspondiere, de acuerdo a lo indicado en la tabla precedente, expresando, asimismo, la forma de pago y los mecanismos para acreditar dicha circunstancia.
+Mientras no se efectúe el pago antes referido, se suspenderá la obligación de la Subsecretaría para las Fuerzas Armadas de entregar la documentación requerida. Si el solicitante de la información no paga los costos directos de reproducción dentro del plazo de 30 días, esta repartición de Estado no estará obligada a reproducir la información y quedará sin efecto la solicitud de acceso, sin perjuicio de la posibilidad de presentar una nueva solicitud o de la aceptación, por parte del órgano de un pago posterior.
+2.- Establécese la gratuidad de la solicitud cuando el costo directo de reproducción de la información requerida sea inferior a mil pesos chilenos ($1.000.- pesos chilenos), sin perjuicio de que en el caso de superar dicho monto, deberá la parte solicitante pagar por el total del costo directo de reproducción de la documentación solicitada, incluyendo los mil pesos mencionados. La remisión de la información que se realice telemáticamente será gratuita, salvo que el documento no se encuentre digitalizado y sea necesario fotocopiarlo para su posterior escaneo. En este último caso se cobrará el valor de las fotocopias conforme los valores señalados en el numeral anterior.
+3.- Déjese constancia que los ingresos provenientes de estos cobros constituirán ingresos propios de la Subsecretaría para las Fuerzas Armadas.
+4.- Déjese sin efecto la resolución exenta ministerial exenta Nº 1.757, de fecha 21 de febrero de 2014, del Ministerio de Defensa Nacional, Subsecretaría para las Fuerzas Armadas.
+5.- Publíquese la presente resolución ministerial exenta en el Diario Oficial y en la respectiva página web de la Subsecretaría para las Fuerzas Armadas, en el banner Portal de Transparencia Activa.
