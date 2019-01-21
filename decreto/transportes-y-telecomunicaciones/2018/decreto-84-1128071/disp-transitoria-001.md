@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El Reglamento Especial de Calificaciones para el Personal de la Junta de Aeronáutica Civil que se aprueba por el presente decreto, entrará en vigencia para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
