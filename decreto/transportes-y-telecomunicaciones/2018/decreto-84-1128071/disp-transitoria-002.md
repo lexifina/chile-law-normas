@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Excepción del primer período calificatorio. Por una única vez para el primer período regido por este reglamento los meses de septiembre y octubre se sumarán al informe de desempeño, abarcando desde septiembre hasta abril.
