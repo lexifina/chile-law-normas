@@ -282,8 +282,8 @@ Si los antecedentes cumplen con lo establecido en la presente Resolución y demu
 Una vez recepcionada y considerada conforme la documentación solicitada, el Servicio emitirá la resolución de autorización del producto formulado en base a su sustancia activa grado técnico, y será notificada al solicitante.
 Cada plaguicida autorizado, será numerado correlativamente, debiendo el número incluirse en la etiqueta respectiva.
 De no cumplirse con lo dispuesto en la presente Resolución, el Servicio emitirá una resolución de rechazo, la que se notificará al solicitante.
-7. Vigencia de la autorización por Identidad.
-El plaguicida será autorizado para una combinación específica cultivo-plaga y el período de vigencia de éste será de 5 años.
+7. Vigencia de la autorización de identidad.
+El plaguicida será autorizado por primera vez, para las combinaciones específicas plaga-cultivo y bajo las condiciones indicadas en ésta, con una vigencia de 10 años, los que podrán ser renovables, por igual período, si cumple con las disposiciones establecidas del Servicio.
 8. Requisitos técnicos para la evaluación de sustancias activas.
 Se deberán presentar los siguientes antecedentes:
 8.1. Identidad de la Sustancia Activa
@@ -1047,8 +1047,8 @@ Habiéndose determinado la equivalencia, el Servicio solicitará que, en un plaz
 Una vez recepcionada la documentación que por este numeral se solicita, el Servicio emitirá una resolución de la sustancia activa equivalente, la cual será notificada al solicitante. En caso contrario, el Servicio emitirá una Resolución de rechazo notificándola al solicitante.
 A cada sustancia activa grado técnico, autorizada por equivalencia, el Servicio le otorgará un código correlativo.
 En el caso de solicitar autorización de un producto formulado, se procede de acuerdo con el numeral 6 de la presente Resolución, en lo que respecta al producto formulado.
-13. Vigencia de los plaguicidas autorizados en base a la sustancia activa grado técnico equivalente.
-El producto formulado en base a una sustancia activa grado técnico equivalente, será autorizado por un período de vigencia de 5 años.
+13. Vigencia de los plaguicidas autorizados en base a una sustancia activa grado técnico equivalente.
+El producto formulado en base a la sustancia activa grado técnico equivalente será autorizado por primera vez, para las combinaciones plagas-cultivo específicas y bajo las condiciones indicadas en ésta, con una vigencia de 10 años, los que podrán ser renovables, por igual período, si cumple con las disposiciones del establecidas por Servicio.
 PÁRRAFO SUPRIMIDO
 14. Requisitos técnicos para la evaluación de sustancias activas equivalentes.
 14.1. Primer nivel de evaluación.
@@ -1586,17 +1586,8 @@ indique, de acuerdo al análisis técnico y
 aprobación de las unidades técnicas respectivas
 del Servicio.
 TITULO VI. RECHAZO, CANCELACIÓN, SUSPENSIÓN O PROHIBICIÓN DE LA AUTORIZACIÓN
-23. El Servicio, podrá rechazar la solicitud de
-autorización de un plaguicida, suspender, restringir,
-prohibir o cancelar una autorización ya otorgada, si
-por motivos de calidad, eficacia, toxicidad aguda o
-crónica, ecotoxicidad o medioambientales, debidamente
-fundamentados, lo hacen necesario. También, podrá
-someter a revisión una autorización ya otorgada, si
-considera que los avances tecnológicos o científicos la
-hacen necesario, para evaluar información adicional que
-se haya recibido referida al plaguicida autorizado o si
-razones de carácter técnico así lo ameritan.
+23. El Servicio podrá rechazar la solicitud de autorización de un plaguicida, suspender, restringir, prohibir o cancelar una autorización ya otorgada, si por motivos de calidad, eficacia, toxicológicos, ecotoxicológicos o medioambientales, debidamente fundamentados, lo hacen necesario.
+El Servicio podrá someter a revisión, de oficio o por solicitud, una o más autorizaciones ya otorgadas; si considera que los avances tecnológicos y/o la información técnica y científica lo hacen necesario por afectar la calidad, eficacia, seguridad y/o la salud de las personas, los animales y el medio ambiente. La revisión por solicitud tendrá que ser fundada en antecedentes técnicos de estudios, literatura científica, informes u otros, los que deberán ser presentados ante el Servicio para su evaluación. El Servicio, durante esta revisión, podrá suspender la o las autorizaciones para evaluar la información que se haya recibido referida a la sustancia activa o al producto formulado autorizado, o si por razones de carácter técnico lo hacen necesario. Finalmente, y una vez evaluado, podrá restituir la autorización, modificar la vigencia de ésta, cancelarla, o restringir o prohibir la sustancia activa o la formulación correspondiente.
 24. El Servicio podrá rechazar, suspender o cancelar la
 autorización de un plaguicida, si se determina que la
 documentación presentada para la autorización es falsa,
@@ -1620,17 +1611,12 @@ lo establecido en los numerales 9.2.2, 9.6, 9.7,
 señalado en el numeral 5.2.a.
 26. Modificaciones a la autorización de un plaguicida.
 26.1. Obligación del titular de informar nuevos antecedentes técnicos.
-El titular de una autorización, estará obligado a informar al Servicio, mediante carta, sobre los nuevos antecedentes técnicos, que haya tomado conocimiento y que afecten la eficacia del plaguicida autorizado o su seguridad en el uso, adjuntando el Resumen Ejecutivo actualizado y los siguientes antecedentes técnicos:
-a. Para Sustancia Activa: Lo indicado en los
-numerales, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9; cuando
-corresponda 8.10; y lo señalado en el numeral
-5.1.a.
-b. Para el Producto Formulado: Lo indicado en los
-numerales 9.2.2, 9.6, 9.7, 9.8, 9.9, 9.10; cuando
-corresponda 9.11; y lo señalado en el numeral
-5.2.a.
-c. Para la Sustancia Activa Equivalente: Lo indicado
-en los numerales 14.1.3 y 5.1.a
+El titular de una autorización otorgada de acuerdo a la presente resolución o normas anteriores, estará obligado a informar al Servicio, mediante carta, sobre los nuevos antecedentes técnicos, que haya tomado conocimiento o que se originen y que afecten la eficacia del plaguicida autorizado, seguridad en el uso, su calidad, o aspectos toxicológicos, ecotoxicológicos y medioambientales, que afecten la salud de las personas, los animales o el medioambiente. En caso de que el titular no presente los antecedentes correspondientes, el Servicio podrá suspender la autorización hasta que se presente, evalúe y se resuelva, cuando los motivos técnicos así lo ameriten.
+Para esto el titular deberá adjuntar el Resumen Ejecutivo actualizado y los siguientes antecedentes técnicos:
+a. Para Sustancia Activa: Lo indicado en los numerales, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9; cuando corresponda 8.10; y lo señalado en el numeral 5.1.a.
+b. Para el Producto Formulado: Lo indicado en los numerales 9.2.2, 9.6, 9.7, 9.8, 9.9, 9.10; cuando corresponda 9.11; y lo señalado en el numeral 5.2.a.
+c. Para la Sustancia Activa Equivalente: Lo indicado en los numerales 14.1.3 y 5.1.a.
+El Servicio evaluará los antecedentes, y tomará las medidas correspondientes, como la inclusión de los nuevos antecedentes en el expediente, restricciones en el uso, o la cancelación de la autorización, u otras de acuerdo al caso. En caso que se requiera, la modificación de algún aspecto de la etiqueta, el titular tendrá que solicitarlo de acuerdo a los numerales 26.2 y 27.5.1.
 26.2. Modificaciones a solicitud del titular
 Una vez autorizado un plaguicida, el titular de la autorización podrá solicitar modificaciones a esta autorización.
 Para modificar la autorización de un plaguicida, deberá proceder de acuerdo al numeral 4.6, adjuntar el Resumen Ejecutivo debidamente actualizado en los numerales correspondientes y siguientes antecedentes:
@@ -2013,5 +1999,5 @@ agudos y crónicos, ecotoxicológicos, ambientales,
 de residuos, de seguridad, métodos analíticos y de
 uso, si corresponde; y
 d. Resumen Ejecutivo debidamente actualizado.
-36. El titular de una autorización de plaguicida autorizado de acuerdo a la resolución Nº 3.670, de 1999, de este Servicio, estará obligado a informar al Servicio, por escrito, las novedades, debidamente fundamentadas, que se originen o conozcan, que afecten la eficacia del plaguicida autorizado o su seguridad en el uso, tanto desde el punto de vista toxicológico como ecotoxicológico, ambiental, de residuos, de metodología analítica y envases. El Servicio dispondrá las medidas restrictivas o las modificaciones que correspondan, incluyendo cambios en la etiqueta del plaguicida.
+36. El titular de una autorización de plaguicida autorizado de acuerdo a la resolución Nº 3.670, de 1999, de este Servicio, estará obligado a informar al Servicio, por escrito, las novedades, debidamente fundamentadas, que se originen o conozcan, que afecten la eficacia del plaguicida autorizado o su seguridad en el uso, tanto desde el punto de vista toxicológico como ecotoxicológico, ambiental, de residuos, de metodología analítica y/o envases. En caso de que el titular no presente los antecedentes correspondientes, el Servicio podrá suspender la autorización hasta que se presente, evalúe y se resuelva, cuando los motivos técnicos así lo ameriten. Para esto, el titular deberá adjuntar el Resumen Ejecutivo actualizado y los antecedentes técnicos de metodología analítica, residuos, seguridad, toxicología, medio ambiente, ecotoxicología y/o envases, según corresponda. El Servicio evaluará los antecedentes, y tomará las medidas correspondientes, como la inclusión de los nuevos antecedentes en el expediente, restricciones en el uso, o la cancelación de la autorización, u otras de acuerdo al caso. En caso que se requiera, la modificación de algún aspecto de la etiqueta, el titular tendrá que solicitarlo de acuerdo a los numerales 26.2 y 27.5.1.
 Los plaguicidas autorizados de acuerdo a la resolución antes indicada podrán solicitar su modificación, de acuerdo a los requisitos establecidos en el numeral 27 de esta resolución.
