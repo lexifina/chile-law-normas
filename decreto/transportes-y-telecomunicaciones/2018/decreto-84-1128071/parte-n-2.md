@@ -1,0 +1,1 @@
+2.- Derógase el decreto supremo Nº 129, de 1999, del Ministerio de Transportes y Telecomunicaciones , que aprobó el Reglamento Especial de Calificaciones para funcionarios del Personal de la Junta de Aeronáutica Civil del Ministerio de Transportes y Telecomunicaciones, una vez que culmine la total tramitación del proceso calificatorio en curso.
