@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN Nº 5.365 EXENTA (V. Y U.), DE 2018, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS EN LAS REGIONES QUE INDICA Y APRUEBA PROYECTOS SELECCIONADOS EN EL CIERRE DEL 6 DE DICIEMBRE DE 2018
+Santiago, 15 de enero de 2019.- Hoy se resolvió lo que sigue:
+Núm. 257 exenta.
+Vistos:
+a) El DS Nº 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 30 (V. y U.), de fecha 4 de enero de 2018, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2018 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 5.365 (V. y U.), de fecha 9 de agosto de 2018, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos en las regiones que indica;
+d) La resolución exenta Nº 1.875 (V. y U.), de 2015 y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda, y
+Considerando:
+1. La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el visto c) precedente;
+2. Que, mediante la resolución señalada en el visto c) precedente, se llamó a concurso en condiciones especiales, a las regiones de Arica y Parinacota, Tarapacá, Antofagasta, Atacama, Aysén y Magallanes, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de Postulación Colectiva a proyectos de construcción en Nuevos Terrenos, que obtengan su calificación los días 30 de agosto, 30 de octubre y 6 de diciembre de 2018, siendo para este caso la selección correspondiente al cierre del día 6 de diciembre, dicto la siguiente
+Resolución:
