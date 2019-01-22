@@ -1,0 +1,1 @@
+Artículo primero: Asígnase para uso del Sr. Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana, el vehículo que a continuación se individualiza, para el desempeño de las labores propias de su cargo:
