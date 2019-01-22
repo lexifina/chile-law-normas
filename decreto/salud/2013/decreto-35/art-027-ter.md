@@ -1,0 +1,1 @@
+Artículo 27 ter.- Los órganos provenientes del donante vivo a que se refiere el artículo 9 bis de este reglamento, se destinarán a alguna de las personas del Registro Nacional de Potenciales Receptores de Órganos.
