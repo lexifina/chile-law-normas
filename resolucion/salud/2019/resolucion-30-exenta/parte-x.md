@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Sociedad Comercial Montecristo Ltda., para la comercialización en el país de los productos de tabaco de la marca Madison, variantes Classic, Virginia, Natural, Uva, Chocolate, Vainilla, Menta, Cherry, Mango, Arándano, Caramel y Manzana Golden, en su formato de bolsa de 45 gramos, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
