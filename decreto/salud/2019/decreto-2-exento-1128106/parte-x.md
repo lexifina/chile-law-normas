@@ -1,0 +1,1 @@
+1º.- Dispóngase la vacunación obligatoria contra el Sarampión, Rubéola y Parotiditis, mediante la aplicación de una dosis de la vacuna SRP al grupo objetivo constituido por hombres y mujeres entre 20 y 24 años, 11 meses y 29 días, a contar del 2 de enero de 2019 y hasta alcanzar una cobertura de un 80% de la población objetivo.
