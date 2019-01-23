@@ -1,0 +1,1 @@
+Artículo segundo: Las Bases y sus Anexos, deberán publicarse en el Sitio Web www.tecnicos.mineduc.cl una vez que estén totalmente tramitadas y el aviso de la convocatoria con fecha de la etapa de postulación, debe publicarse en un diario de circulación nacional.
