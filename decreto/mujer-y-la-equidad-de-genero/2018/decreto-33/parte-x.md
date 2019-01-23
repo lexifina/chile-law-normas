@@ -1,0 +1,4 @@
+Nómbrase a contar del 22 de marzo de 2018, a doña Marissa Antonella Barro Queirolo, cédula nacional de identidad Nº 8.551.165-3; de profesión abogada; como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Biobío, grado 4º EUS, de la planta de Directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19º de la ley Nº 19.185.
+Déjase constancia que la funcionaria Marissa Antonella Barro Queirolo, por razones de buen servicio, asumirá sus funciones con esta misma fecha, sin la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto para el año 2018 del Ministerio de la Mujer y la Equidad de Género.
