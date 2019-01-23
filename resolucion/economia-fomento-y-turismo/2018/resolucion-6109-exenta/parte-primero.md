@@ -1,0 +1,1 @@
+Artículo primero: Extiéndese, conforme al mérito de lo expresado en los considerandos de la presente resolución, el período productivo de la Agrupación de Concesiones de la ACS Nº 25 A a 32 meses, esto es entre los meses de enero de 2019 y agosto de 2021.
