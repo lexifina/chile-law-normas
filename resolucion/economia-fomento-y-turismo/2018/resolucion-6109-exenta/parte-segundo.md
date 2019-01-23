@@ -1,0 +1,1 @@
+Artículo segundo: Fíjase el tercer descanso sanitario coordinado para la agrupación de concesiones de acuicultura de salmónidos Nº 25 A, ubicada en la Región de Magallanes y Antártica Chilena, para los meses de septiembre, octubre y noviembre de 2021.
