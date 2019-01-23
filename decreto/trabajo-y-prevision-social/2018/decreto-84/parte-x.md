@@ -1,0 +1,3 @@
+1º. Nómbrase a contar del día 28 de junio de 2018, a don Juan Manuel Santa Cruz Campaña, RUT 16.152.956-7, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, grado 2º de la EUS, de la Planta de dicha institución, quien por razones impostergables de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+2º. Don Juan Manuel Santa Cruz Campaña tendrá derecho a un 90% de la asignación de alta dirección pública.
+3º. Impútese el gasto que demande el presente decreto al Subtítulo 21.01.001, del Presupuesto vigente de la Dirección Nacional del Servicio Nacional de Capacitación y Empleo.
