@@ -1,0 +1,3 @@
+1.- Invalídese el decreto alcaldicio Nº 4.788, de fecha 20 de diciembre de 2018, por los motivos señalados en los considerando del presente acto administrativo, dejándose sir efecto el decreto y todas las actuaciones relacionadas directamente con él.
+2.- Publíquese el presente decreto alcaldicio, a través de una inserción en el Diario Oficial, de acuerdo a lo dispuesto en el artículo 48 de la ley 19.880.
+3.- Retrotráigase el estado de la licitación "Servicio de Mantención y Mejoramiento de Áreas Verdes de Pudahuel Sur", ID 2277-53-LR18, al estado de ser sometida a votación del Honorable Concejo Municipal la propuesta de adjudicación de la autoridad.
