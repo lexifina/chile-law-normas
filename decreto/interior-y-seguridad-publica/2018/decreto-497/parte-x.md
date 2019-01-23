@@ -1,0 +1,2 @@
+1.- Déjense sin efecto los decretos supremos Nos 896, de 23 de junio de 2017, y 1.583, de 16 de noviembre de la misma anualidad, ambos del Ministerio del Interior y Seguridad Pública, los que no fueron totalmente tramitados.
+2.- Declárase y ratifíquese que la dotación máxima de ingreso de alumnos a primer año de formación para el curso de Oficiales Policiales Profesionales de Línea, en la Escuela de Investigaciones Policiales, de la Policía de Investigaciones de Chile, para el año 2018, es de hasta ciento ochenta y siete (187) aspirantes.
