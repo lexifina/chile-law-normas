@@ -1,0 +1,4 @@
+Nómbrase a contar del 23 de marzo de 2018, a doña Waleska Fehrmann Atero, cédula nacional de identidad Nº 10.787.158-6, de profesión Ingeniera en Administración de Empresas, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, grado 5 EUS, de la planta de Directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19º de la ley Nº 19.185.
+Déjase constancia que la funcionaria Waleska Fehrmann Atero, por razones de buen servicio, asumirá sus funciones con esta misma fecha, sin la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto para el año 2018 del Ministerio de la Mujer y la Equidad de género.
