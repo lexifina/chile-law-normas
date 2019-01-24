@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América con Respecto a la Asignación de Personal de la Defensa de Chile al Ejército de los Estados Unidos, suscrito en Washington, D.C., el 15 y 17 de agosto de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
