@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don Juan Luis Amenábar Granella, cédula nacional de identidad N° 8.953.087-3, ingeniero civil industrial eléctrico, como Secretario Regional Ministerial de Energía de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Coyhaique.
+2.- Don Juan Luis Amenábar Granella, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
