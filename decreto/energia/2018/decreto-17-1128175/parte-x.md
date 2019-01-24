@@ -1,0 +1,2 @@
+1.- Declárase vacante, a contar de la fecha del presente acto administrativo, el cargo de Secretario Regional Ministerial de Energía de la Región de la Araucanía de la Planta Directiva del Ministerio de Energía.
+2.- Déjase presente que la persona antes citada se encuentra sujeta a sumario administrativo, el cual está en la etapa de prueba y, además, requerido por el Ministerio de Energía, no ha hecho devolución de bienes muebles de propiedad de este último.
