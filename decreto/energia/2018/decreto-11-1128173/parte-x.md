@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don Tomás Frank Bollinger Folkerts, cédula nacional de identidad N° 11.711.986-6, ingeniero civil de industrias con mención en electricidad, como Secretario Regional Ministerial de Energía de la Región de Los Lagos, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Puerto Montt.
+2.- Don Tomás Frank Bollinger Folkerts, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
