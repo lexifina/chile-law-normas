@@ -1,0 +1,3 @@
+1º Aplícase, a partir del 25 de enero de 2019, a las 23:59:59 horas, el ajuste de tarifas del Sistema de Transporte Público de la Provincia de Santiago y las comunas de San Bernardo y Puente Alto, determinado por el Panel de Expertos de la Ley Nº 20.378 en la resolución Nº 1, de 2019; quedando las tarifas de servicio puro del referido Sistema de la siguiente manera:
+.
+2º Instrúyese a los correspondientes prestadores de servicios complementarios, implementar el ajuste de tarifas ordenado en la resolución Nº 1, de 2019, del Panel de Expertos de la Ley Nº 20.378, señalado en el considerando 3º del presente acto administrativo, a partir del 25 de enero de 2019, a las 23:59:59 horas.
