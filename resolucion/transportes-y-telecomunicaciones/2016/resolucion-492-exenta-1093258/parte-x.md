@@ -1,2 +1,0 @@
-1. Autorízase la inscripción de minibuses en el Registro Nacional de Servicios de Transporte de Pasajeros, para operar servicios de transporte público, modalidad rural, en la Provincia de Arica, de la Región de Arica y Parinacota.
-2. Los minibuses, cuya inscripción se autoriza por la presente resolución, deberán cumplir con las exigencias contenidas en el DS Nº 212, de 1992, citado en el Visto y demás normativas aplicables, tanto para su inscripción como durante la prestación del servicio.
