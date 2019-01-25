@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a don Matías José Villalobos Bottinelli, abogado, RUT Nº 15.383.882-8, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Coquimbo, grado 5º EUS, planta del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de La Serena.
