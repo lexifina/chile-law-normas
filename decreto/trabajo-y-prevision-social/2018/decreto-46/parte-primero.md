@@ -1,0 +1,1 @@
+Primero: Nómbrase, a contar del 21 de marzo de 2018, a doña Estela del Pilar Sazo Mendoza, abogada, RUT Nº 12.587.489-4, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región del Maule, grado 4º EUS, planta del estamento directivo de este Servicio, quien realizará sus funciones en la ciudad de Talca.
