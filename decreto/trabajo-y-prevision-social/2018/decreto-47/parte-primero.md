@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a don Carlos Eduardo Jara Bustos, abogado, RUT Nº 4.850.924-5, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región del Biobío, en 5º EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Concepción.
