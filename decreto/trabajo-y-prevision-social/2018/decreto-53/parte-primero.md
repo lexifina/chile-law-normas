@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 21 de marzo de 2018, a don Feda Simic, abogado, RUT Nº 14.754.737-4, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Los Ríos, grado 5º EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Valdivia.
