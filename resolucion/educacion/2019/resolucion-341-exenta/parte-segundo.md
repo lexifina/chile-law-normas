@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el Nº 21 del listado señalado en el artículo primero de la resolución exenta Nº 3.737, de 17 de julio de 2018, en la parte que dice "González Movillo", debiera decir "González Novillo".
