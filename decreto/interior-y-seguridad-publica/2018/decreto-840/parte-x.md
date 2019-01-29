@@ -1,0 +1,5 @@
+1º.- Autorízase para el período comprendido entre el 01 de enero y el 31 de diciembre de 2018, la cantidad de M$12.455.685.-, para el pago de sobresueldo al personal de dotación de la Policía de Investigaciones de Chile que preste servicios efectivos en las Unidades Especializadas que a continuación se detallan, asignación imponible que equivale a un 35% del sueldo en posesión:
+.
+.
+2º.- Fíjase para el año 2018 en 5.871 (cinco mil ochocientos setenta y uno) el número de beneficiarios.
+3º.- Los fondos presupuestarios para pagar el citado beneficio para unidades especializadas de la PDI para el año 2018, ascendente a la suma de M$12.455.685.-, se financiará con cargo al presupuesto vigente de la Policía de Investigaciones de Chile para dicho período en el Ítem 05-33-01-21-01-001-041, costo total que incluye el pago que irroga dicha asignación, actualizado para el año 2018, por un monto de M$12.225.618.-, a lo que se agregará la cantidad de M$230.067.- que corresponde a los 150 nuevos Oficiales Policiales que prestan servicios efectivos en las Unidades antes señaladas.
