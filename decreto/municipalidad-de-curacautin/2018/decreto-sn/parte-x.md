@@ -1,0 +1,3 @@
+1.- Apruébase la ordenanza que establece horarios para el expendio de bebidas alcohólicas de la comuna de Curacautín, cuyo texto íntegro se encuentra en la página web de la Municipalidad www.mcuracautin.cl.
+2.- La ordenanza que establece horarios para el expendio de bebidas alcohólicas de la comuna de Curacautín, comenzará a regir una vez efectuada su publicación.
+3.- Publíquese un extracto de la ordenanza que establece horarios para el expendio de bebidas alcohólicas de la comuna de Curacautín en el Diario Oficial de la República, de acuerdo a lo dispuesto en el artículo 48º, letra a) de la ley Nº 19.880 y en la página web institucional.

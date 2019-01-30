@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la ordenanza municipal completa a todas las Direcciones y Unidades municipales, al Juzgado de Policía Local de Curacautín, cúmplase y hecho, archívese.- Jorge R. Saquel Albarrán, Alcalde.- Glenda E. Worner Tapia, Secretaria Municipal.
