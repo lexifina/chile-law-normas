@@ -1,0 +1,4 @@
+I.- Desígnase como representante del Ministro de Bienes Nacionales, ante la Comisión de Desarrollo de Isla de Pascua - Codeipa, a don Jorge Baraona Correa, Jefe de Gabinete del Ministro de Bienes Nacionales.
+II.- En caso de ausencia o impedimento del representante designado anteriormente, circunstancia que no deberá acreditarse ante terceros, se designan en calidad de suplentes a don Vicente José Donoso Ariztía y a don Felipe Kipreos Palau, Asesores del Gabinete del Ministro de Bienes Nacionales, en el orden señalado.
+III.- Por razones impostergables de buen servicio, las personas antes individualizadas, deberán asumir sus funciones en la fecha señalada, sin esperar la total tramitación de la presente resolución.
+IV.- Déjase sin efecto la resolución exenta N° 954, de 26 de mayo de 2016, del Ministerio de Bienes Nacionales.
