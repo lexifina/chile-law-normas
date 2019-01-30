@@ -1,0 +1,1 @@
+Artículo quinto: Publíquese la presente resolución en el portal web de Gobierno Transparente de la Comisión Nacional de Riego, en el banner "Actos y Resoluciones" a objeto de dar cumplimiento con lo indicado en el artículo 7 de la Ley N° 20.885, sobre Acceso a la Información Pública.
