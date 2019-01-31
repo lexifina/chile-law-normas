@@ -1,1 +1,0 @@
-Segundo: Ámbito de aplicación. Los requisitos contenidos en el documento técnico "Requisitos para Autorización de Inspectores Ambientales IA-02-01 Aire-Emisiones Atmosféricas de Fuentes Fijas" son aplicables a todas las personas naturales que sean autorizadas como inspectores ambientales y a aquellas autorizadas de manera provisoria que soliciten su traspaso al régimen normal.
