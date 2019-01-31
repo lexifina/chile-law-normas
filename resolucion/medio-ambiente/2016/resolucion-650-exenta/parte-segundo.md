@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Los requisitos contenidos en el documento técnico "Requisitos para Autorización Bajo Régimen Normal de Entidades Técnicas de Fiscalización Ambiental (ETFA) ETFA-01-01 Aire V.02 Ruido" son aplicables a toda persona jurídica que sea autorizada como Entidad Técnica de Fiscalización Ambiental de la Superintendencia.
