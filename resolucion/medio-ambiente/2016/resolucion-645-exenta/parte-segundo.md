@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Los requisitos contenidos en el documento técnico "Requisitos para Autorización de Inspectores Ambientales IA-01-03 Suelo" son aplicables a todas las personas naturales que sean autorizadas como inspectores ambientales y a aquellas autorizadas de manera provisoria que soliciten su traspaso al régimen normal.
