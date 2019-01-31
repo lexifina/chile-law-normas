@@ -4,5 +4,5 @@ Artículo cuarto: Infórmase a la Unidad de Servicios Generales que el vehículo
 3. Domicilio conductor don Valerio Silva González, ubicado en calle Lo Encalada Nº 1961, Villa Canadá, comuna de Ñuñoa, ciudad de Santiago.
 4. Domicilio conductor don Mauricio Chanalet Jeria, ubicado en calle Venezuela Nº 449, comuna de Recoleta, ciudad de Santiago.
 5. Domicilio conductor don Mario Matamala Molina, ubicado en calle Víctor Manuel Nº 1442, comuna de Santiago, ciudad de Santiago.
-6. Domicilio conductor don César Piña Magñin, ubicado en calle John Kennedy Nº 168, comuna de La Florida, Santiago.
+6. Eliminado.
 Los conductores podrán estacionar el vehículo en sus domicilios siempre y cuando estén autorizados por sus jefaturas directas.
