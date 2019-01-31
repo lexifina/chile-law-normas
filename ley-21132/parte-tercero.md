@@ -1,0 +1,1 @@
+Artículo tercero.- La inscripción en el registro a que se refiere el inciso segundo del artículo 65 de la Ley General de Pesca y Acuicultura, incorporado mediante esta ley, regirá en el plazo de seis meses, contado desde la fecha de publicación del reglamento a que se refiere la misma disposición.
