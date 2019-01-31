@@ -1,1 +1,0 @@
-Cuarto: Revocación. A contar de la entrada en vigencia de esta resolución, se deja sin efecto la resolución exenta N° 1.055, de 2015 , de conformidad con lo establecido en el artículo 61 de la ley N° 19.880.
