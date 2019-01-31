@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Los requisitos contenidos en el documento técnico "Requisitos para autorización de inspectores ambientales IA-01-01 Aire V.02 Ruido" son aplicables a todas las personas naturales que sean autorizadas como inspectores ambientales y a aquéllas autorizadas de manera provisoria que soliciten su traspaso al régimen normal.
