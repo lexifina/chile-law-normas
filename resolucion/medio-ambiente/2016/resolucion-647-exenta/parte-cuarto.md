@@ -1,1 +1,0 @@
-Cuarto: Revocación. A contar de la entrada en vigencia de esta resolución, se deja sin efecto la resolución exenta Nº 203, de 2016 , de conformidad con lo establecido en el artículo 61 de la Ley Nº 19.880.
