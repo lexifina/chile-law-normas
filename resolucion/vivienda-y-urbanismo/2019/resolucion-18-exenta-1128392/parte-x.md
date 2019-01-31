@@ -1,0 +1,2 @@
+1. Sanciónase inclusión en nómina para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda personas no damnificadas en el Conjunto Habitacional Cerro Tarapacá I de la comuna de Alto Hospicio, conforme a las facultades establecidas en la resolución exenta N° 3.974 (V. y U.), de fecha 22 de junio de 2018, a los beneficiarios que se individualizan a continuación:
+.
