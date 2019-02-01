@@ -2,12 +2,16 @@
 2.- Apruébase el proyecto técnico, contenido en la solicitud de concesión presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 3.- Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en frecuencia modulada, señal distintiva XQC-638, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de las instalaciones de la radioemisora serán los que a continuación se indican:
 ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
-- Tipo de servicio : Radiodifusión Sonora en Frecuencia
+- Tipo de servicio : Radiodifusión Sonora en
+Frecuencia
 Modulada.
-- Zona de servicio : Localidad de Pichilemu, VI Región.
-Superficie delimitada por una
-intensidad de campo mayor o igual
-que 54 dB (µV/m), referida al punto
+- Zona de servicio : Localidad de Pichilemu,
+VI Región.
+Superficie delimitada por
+una intensidad de campo
+mayor o igual
+que 54 dB (µV/m), referida
+al punto
 de emisión de la señal.
 - Período de la concesión : 25 años.
 - Plazo inicio de obras : 10 días.
@@ -24,16 +28,19 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de antenas : Arreglo de antenas Dipolo.
 - Nº Antenas : 2.
 - Altura del centro de radiación : 28,59 m.
-- Pérdidas en cables, conectores y otros : 3,44 dB.
+- Pérdidas en cables, conectores
+y otros : 3,44 dB.
 - Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
 .
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio Alternativo : Manuel Montt N° 198, comuna de
+- Ubicación del Estudio
+Alternativo : Manuel Montt N° 198, comuna de
 Curicó, VII Región.
-- Coordenadas Geográficas : 34º 58' 40" Latitud Sur.
-71º 14' 00" Longitud Oeste.
+- Coordenadas Geográficas : 34º 58' 42" Latitud Sur.
+71º 14' 08" Longitud Oeste.
 Datum PSAD56.
-- Ubicación del Estudio Principal, Planta : Cerro Potrero Ánimas s/n,
+- Ubicación del Estudio
+Principal, Planta : Cerro Potrero Ánimas s/n,
 Transmisora y Sistema Radiante comuna de Pichilemu, VI Región.
 - Coordenadas Geográficas : 34º 21' 29" Latitud Sur.
 71º 53' 12" Longitud Oeste.
