@@ -1,0 +1,5 @@
+1.- Nómbrese a don Carlos Francisco Charme Fuentes, RUN 13.335.399-2, a contar del 3 de octubre de 2018, en calidad de titular, como Director Nacional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol, grado 1C de la planta Directiva del citado organismo, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+2.- Déjese establecido que, don Carlos Francisco Charme Fuentes, tendrá derecho a percibir una asignación de Alta Dirección Pública de un 78%.
+3.- De conformidad con lo dispuesto en el artículo quincuagésimo séptimo, inciso segundo, de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años, contados desde la fecha señalada en el numeral 1.- del presente decreto, pudiendo renovarse hasta dos veces por igual plazo.
+4.- Impútese el gasto que irrogue el presente nombramiento al ítem 05.09.01.21.01, del presupuesto del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol.
+5.- Remítase una copia del presente decreto a la Dirección Nacional del Servicio Civil.
