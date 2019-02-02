@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 11 de diciembre de 2018, a don Ricardo Wolfgang Riesco Eyzaguirre, cédula nacional de identidad N° 13.039.666-6, en el cargo de Fiscal Nacional Económico, grado 1 de la escala de Fiscalizadores de la Fiscalía Nacional Económica.
