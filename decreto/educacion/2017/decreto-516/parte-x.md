@@ -1,0 +1,5 @@
+I. Renuévase el nombramiento de don Ángel Emilio Cabeza Monteira, RUT Nº 5.408.483-8, de profesión arqueólogo, en el cargo de Director Nacional de Bibliotecas Archivos y Museos y la Biblioteca Nacional, Directivo Grado 2 de la Escala Única de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago, de conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la Ley Nº 19.882, a contar del 23 de diciembre de 2017, sin perjuicio de la facultad de ser renovado en el cargo por segunda vez, si así correspondiere.
+II. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+III. Tendrá derecho a percibir un 80% de asignación de Alta Dirección Pública, de conformidad al decreto Nº 1.356, de 2013, del Ministerio de Hacienda.
+IV. El gasto que demande el presente decreto, se imputará a los fondos de la Dirección de Bibliotecas, Archivos y Museos, contemplado en la Ley de Presupuestos para el Sector Público, correspondiente.
+V. Archívese a continuación del decreto Nº 508, de 2014, de Educación.
