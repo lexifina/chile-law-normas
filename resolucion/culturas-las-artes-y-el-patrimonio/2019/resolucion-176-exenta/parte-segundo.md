@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que para la suscripción de los contratos de arriendo señalados en la cláusula precedente, se deberá contar con la autorización previa otorgada por el Ministerio de Hacienda, cuando corresponda, la cual será tramitada por esta Subsecretaría.
