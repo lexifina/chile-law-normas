@@ -1,0 +1,1 @@
+Artículo segundo: Las especialidades técnico-profesionales reconocidas oficialmente con anterioridad a la entrada en vigencia del presente Decreto, tendrán un plazo de 4 años contados desde dicha fecha, para dar cumplimiento a los requisitos establecidos en este Decreto.
