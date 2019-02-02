@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Marcela Cubillos Sigall, Ministra de Educación.- Felipe Larraín Bascuñán, Ministro de Hacienda.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Nicolás Monckeberg Díaz, Ministro del Trabajo y Previsión Social.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Raúl Figueroa Salas, Subsecretario de Educación.
