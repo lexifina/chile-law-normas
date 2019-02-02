@@ -1,0 +1,4 @@
+LEY NÚM. 21.139
+RENUEVA EL MECANISMO TRANSITORIO DE REINTEGRO PARCIAL DEL IMPUESTO ESPECÍFICO AL PETRÓLEO DIÉSEL PARA EMPRESAS DE TRANSPORTES DE CARGA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
