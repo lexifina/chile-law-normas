@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, en calidad de titular, a contar del 1 de octubre de 2018, a doña Alicia Lorena Gallardo Lagno, cédula nacional de identidad N° 8.547.152-K, en el cargo de Directora Nacional del Servicio Nacional de Pesca y Acuicultura, grado 3 EUS.
