@@ -1,0 +1,10 @@
+1.- Postérguense los permisos de construcción para edificaciones, por un plazo de tres (3) meses, a contar de la fecha de publicación de este decreto en el Diario Oficial, al interior de los polígonos que figuran en el Plano de Postergación de Permisos asociada a la Actualización del Plan Regulador de San Joaquín y forma parte integrante de este decreto, lo cual se aplica de acuerdo al siguiente detalle:
+- Polígonos A, B, C, D, E, F, G, H, I, J, K, L, M y N: Postergación de otorgamiento de permisos para edificaciones de todo tipo.
+- Polígonos Ñ, O, P, Q y R: Postergación de otorgamiento de permisos para edificaciones de más de 2 pisos de altura y más de 300 Hab/ha de densidad.
+- Polígono S: Postergación de otorgamiento de permisos para edificaciones de más de 4 pisos de altura y más de 500 Hab/ha de densidad.
+- Polígonos T, U y V: Postergación de otorgamiento de permisos para edificaciones de más de 5 pisos de altura y más de 700 Hab/ha de densidad.
+- Polígonos W, X, Y, Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AÑ, AO, AP, AQ y AR: Postergación de otorgamiento de permisos para edificaciones de más de 6 pisos de altura y más de 800 Hab/ha de densidad.
+- Polígonos AS, AT, AU, AV, AW y AX: Postergación de otorgamiento de permisos para edificaciones de más de 8 pisos de altura y más de 1.200 Hab/ha de densidad.
+- Polígonos AY, AZ, BA, BB, BC, BD, BE, BF, BG BH, BI, BJ, BK, BL, BM, BN y BÑ: Postergación de otorgamiento de permisos para edificaciones de más de 12 pisos de altura y más de 1.500 Hab/ha de densidad.
+- Polígono BO: Postergación de otorgamiento de permisos para edificaciones de tipo industrial y equipamiento de más de 5 pisos de altura, y residenciales de más de 12 pisos de altura y más de 1.000 Hab/ha de densidad.
+2.- Publíquese el presente decreto en el Diario Oficial y en un diario de mayor circulación en la comuna. Infórmese a la comunidad mediante exhibición del presente decreto y plano respectivo, en dependencias de Dirección de Obras de esta Municipalidad.
