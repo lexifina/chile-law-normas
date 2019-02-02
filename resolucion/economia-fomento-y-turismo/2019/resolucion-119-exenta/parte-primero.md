@@ -1,0 +1,1 @@
+Artículo primero: Asígnase para uso de la Secretaría Regional Ministerial de Economía, Fomento y Turismo de la Región de Ñuble, el vehículo que a continuación se individualiza, para el desempeño de las labores que le han sido encomendadas:
