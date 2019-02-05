@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 22 de marzo de 2018, a don David Felipe Porflit Gutiérrez, cédula nacional de identidad N° 15.294.019-K, ingeniero mecánico, como Secretario Regional Ministerial de Energía de la Región de Los Ríos, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Valdivia.
+2.- Déjase presente que don David Felipe Porflit Gutiérrez, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
