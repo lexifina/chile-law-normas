@@ -1,0 +1,1 @@
+Aprueba nombramiento de don Francisco Javier Silva Bafalluy, en el cargo de Secretario Ejecutivo de la Comisión del Sistema Nacional de Certificación de Competencias Laborales -ChileValora- acordado en la 34a sesión extraordinaria de la respectiva comisión, a contar del día 6 de agosto de 2018.
