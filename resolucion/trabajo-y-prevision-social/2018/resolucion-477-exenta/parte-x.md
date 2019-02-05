@@ -1,0 +1,1 @@
+Por resolución exenta Nº 477, de 12 de diciembre de 2018, el Director Nacional del Instituto de Previsión Social concedió y pagó a los beneficiarios que se individualizan en dicho instrumento, el Aporte Único Reparatorio establecido en el artículo 1º de la ley Nº 20.874 , por el monto único y total que en cada caso se consigna.
