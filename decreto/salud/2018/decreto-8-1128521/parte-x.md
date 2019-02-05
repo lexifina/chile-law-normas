@@ -1,0 +1,4 @@
+1°.- Renuévase el nombramiento al Dr. Ernesto Wladimir Jorquera Flores, RUN 8.784.411-0, en el cargo de Director del Servicio de Salud Coquimbo, grado 2 E.U.S., 80% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años a contar del 10 de febrero de 2018.
+2°.- Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo N° 22 del 23 de febrero de 2015, del Ministerio de Salud.
+3°.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia, asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4°.- Impútese el gasto correspondiente, al Subtítulo 21, gastos en personal, del presupuesto del Servicio de Salud Coquimbo.
