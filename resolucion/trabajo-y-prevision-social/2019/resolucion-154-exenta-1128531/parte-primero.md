@@ -1,0 +1,2 @@
+Artículo primero. Los Sistemas aprobados a la fecha de publicación de la presente resolución exenta, tendrán un plazo de seis meses para efectuar las adecuaciones en conformidad con las exigencias de la presente resolución exenta.
+Para la tramitación de las aprobaciones de acreditación a que se refiere el presente artículo, se deberá dar cumplimiento a lo dispuesto en la presente resolución exenta.
