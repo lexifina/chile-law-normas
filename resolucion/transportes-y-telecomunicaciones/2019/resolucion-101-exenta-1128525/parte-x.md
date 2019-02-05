@@ -1,0 +1,1 @@
+Por resolución exenta Nº 101, de 10 de enero de 2019, se aprobó Acta de Acuerdo y Cierre de Proceso de Revisión Programada de la Unidad de Negocio Nº 7 y se modificó la Ficha Técnica aprobada por resolución exenta Nº 1.680, de 2018, del Ministerio de Transportes y Telecomunicaciones . Texto íntegro de la resolución exenta se encuentra en la página web www.dtpm.cl.-
