@@ -1,0 +1,4 @@
+1º.- Nómbrase, a contar de la fecha del presente decreto, a don Mirko Felipe Salfate Yutronic, RUT Nº 9.990.319-8, en el cargo de Director Nacional del Instituto Nacional de la Juventud, en calidad de titular, grado 2º de la Escala Única de Remuneraciones de dicha repartición.
+2º.- Por razones de buen servicio, el nombramiento del señor Mirko Felipe Salfate Yutronic producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3º.- El Sr. Mirko Felipe Salfate Yutronic, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 40%.
+4º.- El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-05-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Instituto Nacional de la Juventud.
