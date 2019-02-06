@@ -1,0 +1,1 @@
+Artículo segundo : Desígnase como Jefe de la Defensa Nacional en la zona señalada, correspondiente a la Región de la Araucanía, al General de Brigada del Ejército, señor Rodrigo Pino Riquelme, cédula nacional de identidad Nº 10.529.666-5.
