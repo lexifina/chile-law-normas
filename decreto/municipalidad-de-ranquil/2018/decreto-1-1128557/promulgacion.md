@@ -1,0 +1,1 @@
+Anótese, tómese razón en Contraloría General de la República, comuníquese y publíquese en el Diario Oficial.- José Alejandro Valenzuela Bastías, Alcalde (S).- Gabriela Beatriz Toledo Ulloa, Secretaria Municipal (S).
