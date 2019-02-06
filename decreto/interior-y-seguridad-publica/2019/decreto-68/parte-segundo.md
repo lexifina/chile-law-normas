@@ -1,0 +1,1 @@
+Artículo segundo : Desígnase como Jefe de la Defensa Nacional en la zona señalada, correspondiente a la Región del Biobío, al Contraalmirante de la Armada, señor Carlos Huber Vio, cédula nacional de identidad N° 8.377.850-4.
