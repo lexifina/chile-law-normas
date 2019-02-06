@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar del día 4 de febrero de 2019, el consejero don Gerardo Cáceres Perea, cédula nacional de identidad N° 5.970.590-3, en representación de la Asociación de Directores y Guionistas de Chile A.G., por un nuevo período de cuatro años.
