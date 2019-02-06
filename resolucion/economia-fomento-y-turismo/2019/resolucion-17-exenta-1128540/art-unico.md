@@ -1,0 +1,2 @@
+Artículo único: Modifíquese la resolución exenta N° 211, de 30 de noviembre de 2015 , de este origen, en el sentido de designar a doña María Pilar Pozo Fraile, en carácter de representante titular del Banco Central ante la Comisión Técnica que contempla el artículo 6° de la ley N° 18.480.
+Por razones de buen servicio la persona individualizada anteriormente, deberá asumir sus funciones desde la fecha del presente acto administrativo, sin esperar la total tramitación del mismo.
