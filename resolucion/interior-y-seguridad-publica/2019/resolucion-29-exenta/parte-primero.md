@@ -1,0 +1,1 @@
+Artículo primero: Establézcase, a contar del 1 de enero de 2019, como subrogante del cargo de Director Regional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol, Región de Ñuble, al Director Regional titular de la Dirección Regional del Biobío de este Servicio.
