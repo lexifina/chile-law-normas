@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de la Defensa Nacional en las referidas comunas, correspondientes a la Región de Los Ríos, al General de Brigada del Ejército, señor Joaquín Morales Burotto, cédula nacional de identidad Nº 7.763.816-4.
