@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Emilio Santelices Cuevas, Ministro de Salud.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Rodrigo Cerda Norambuena, Ministro de Hacienda (S).
+Transcribo para su conocimiento decreto afecto N° 84 de 28-12-2018. Saluda atentamente a Ud., Jorge Andrés Hubner Garretón, Subsecretario de Salud Pública (S).
