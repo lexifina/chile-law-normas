@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, consistente en la continuidad de las labores de la Dirección Regional de Ñuble, el presente acto administrativo regirá desde la fecha señalada en el artículo anterior, sin esperar su total tramitación.
