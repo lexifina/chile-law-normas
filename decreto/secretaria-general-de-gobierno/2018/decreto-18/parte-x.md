@@ -1,0 +1,1 @@
+1º. Acéptase, a contar del día 9 de julio de 2018, la renuncia voluntaria presentada por doña Yanira Alejandra Lara Torres, RUT 12.004.869-4, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Magallanes y de la Antártica Chilena, funcionaria de planta, grado 6 de la EUS.
