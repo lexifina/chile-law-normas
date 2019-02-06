@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de Sr. Sanz de Undurraga, ejercerá las funciones precedentemente asignadas la Srta. Lissy Corrales Revilla, RUN Nº 14.714.268-4, funcionaria a contrata, asimilada a grado 2º de la EUS, del Estamento Profesional.
