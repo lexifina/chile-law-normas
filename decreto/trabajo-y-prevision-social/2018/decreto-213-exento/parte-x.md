@@ -1,2 +1,0 @@
-1. Fíjase, a contar de la fecha del presente decreto, que, en caso de ausencia o impedimento del Superintendente de Seguridad Social, la subrogación corresponderá a doña Pamela Alejandra Gana Cornejo, Intendenta de Seguridad y Salud en el Trabajo, Cédula de Identidad Nº 10.842.275-0, grado 2º EUF.
-2. Por razones impostergables de buen servicio, el presente decreto surtirá sus efectos, desde su dictación sin esperar su total tramitación. Y será habilitante respecto del cargo en el que subroga.
