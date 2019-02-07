@@ -1,0 +1,1 @@
+Tercero: Dispóngase que la recepción de los escritos que presenten el o los interesados, tendrá lugar en la oficina de partes de la Intendencia Regional de Magallanes y la Antártica Chilena, autorizándose al efecto a su Intendenta Regional para designar funcionarios encargados de las notificaciones a que se hace mención en el resuelvo anterior.
