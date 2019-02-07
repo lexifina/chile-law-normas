@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar de la fecha del presente acto administrativo, el decreto Nº 213, de fecha 20 de septiembre de 2018 , que fija orden de subrogación en el cargo de Superintendente de Seguridad Social, en caso de ausencia o impedimento de su titular.
