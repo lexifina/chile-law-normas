@@ -1,0 +1,1 @@
+Primero: Dese inicio al proceso de invalidación del concurso público desarrollado para proveer un cargo vacante, grado 6, Jefe de Departamento, de la planta del Servicio de Gobierno Interior, llamado mediante la resolución exenta DGP N° 2.311, de 6 de octubre de 2017, que aprobó sus bases.
