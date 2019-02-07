@@ -1,0 +1,1 @@
+Tercero: Remítase copia digitalizada del presente acto administrativo, al Gabinete del Sr. Ministro de Desarrollo Social, al Gabinete del Sr. Subsecretario de Servicios Sociales, a la Fiscalía, a Oficina de Partes; copia impresa al Fondo de Solidaridad e Inversión Social y a la "Corporación de Servicios para el Desarrollo de los Jóvenes, Sedej", y distribúyase según infrascrito.
