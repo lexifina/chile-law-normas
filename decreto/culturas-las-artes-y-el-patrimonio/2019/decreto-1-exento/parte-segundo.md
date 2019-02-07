@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, el orden de subrogación que se establece en el artículo anterior, regirá desde el 15 de enero de 2019, sin esperar la total tramitación del presente decreto.
