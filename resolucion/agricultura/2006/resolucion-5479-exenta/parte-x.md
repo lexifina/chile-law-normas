@@ -262,7 +262,7 @@ que el envío se encuentra libre de Lobesia
 botrana (Lep: Tortricidae).
 . Arándano (Vaccinium corymbosum)
 . Palto (Persea americana).
-2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
+2. Previo al envío, el material debe haber sido sometido a un tratamiento de desinfestación contra insectos y ácaros por inmersión o aspersión, asegurando el mojamiento adecuado de todas las partes del material de reproducción regulado, incluida sus raíces si corresponde, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto utilizado, el tipo de aplicación y la dosis.
 3. Adicionalmente, el material deberá cumplir con los siguientes requisitos sanitarios que se verificarán en la inspección fitosanitaria en el Puerto de ingreso:
 * Libre de suelo y desprovisto de flores y restos de frutos.
 * Adicionalmente, los materiales de Malus spp., Persea americana, Punica granatum y Corylus avellana, deberán venir desprovistos de hojas y los de Vitis vinifera deberán venir libres de raíces y desprovisto de hojas.
