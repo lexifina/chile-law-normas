@@ -1,2 +1,0 @@
-Anótese, notifíquese y publíquese.- Por orden de S.E. el Presidente de la República, Baldo Prokurica Prokurica, Ministro de Minería.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Susana Jiménez Schuster, Ministra de Energía.- Marcela Cubillos Sigall, Ministra del Medio Ambiente.
-Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Pablo Terrazas Lagos, Subsecretario de Minería.
