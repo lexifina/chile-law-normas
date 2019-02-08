@@ -1,0 +1,1 @@
+Séptimo: En el factor Estilos de Gestión, subfactor Relaciones Interpersonales, Trabajo en Equipo y buen trato el aspecto relacionado con el buen trato hacia los niños sujetos de atención de la Junta Nacional de Jardines Infantiles será evaluado en todos los funcionarios que se desempeñan en jardines infantiles.

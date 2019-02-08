@@ -1,0 +1,1 @@
+Décimo sexto: En todo lo no previsto por el presente Reglamento Especial de Calificaciones del personal de la Junta Nacional de Jardines Infantiles, se aplicarán las normas del Reglamento General de Calificaciones para el personal afecto al Estatuto Administrativo de la ley Nº 18.834, aprobado por el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior.
