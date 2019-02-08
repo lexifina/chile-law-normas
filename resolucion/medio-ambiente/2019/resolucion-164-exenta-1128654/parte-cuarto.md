@@ -1,0 +1,1 @@
+Cuarto: Déjese constancia que, para el aseguramiento de la continuidad del servicio, el presente acto administrativo comenzará a regir de inmediato y de manera previa a su publicación en el Diario Oficial.
