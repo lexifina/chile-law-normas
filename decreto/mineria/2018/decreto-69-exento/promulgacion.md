@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Baldo Prokurica Prokurica, Ministro de Minería.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Juan Andrés Fontaine Talavera, Ministro de Obras Públicas.- Ricardo Irarrázabal Sánchez, Ministro de Energía (S).
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Jenny Nicólas Turrys, Subsecretaria de Minería (S).
