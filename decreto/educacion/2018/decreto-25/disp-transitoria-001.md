@@ -1,0 +1,1 @@
+Artículo primero transitorio: El Reglamento Especial de Calificaciones de la Junta Nacional de Jardines Infantiles que se aprueba por el presente decreto, entrará en vigencia automática para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
