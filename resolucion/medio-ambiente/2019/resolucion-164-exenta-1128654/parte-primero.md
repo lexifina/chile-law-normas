@@ -1,0 +1,1 @@
+Primero: Desígnese como jefa de la oficina regional del Maule a doña Mariela Beatriz Valenzuela Hube, profesional a contrata, asimilada a grado 6º de la planta de personal de la Superintendencia del Medio Ambiente.
