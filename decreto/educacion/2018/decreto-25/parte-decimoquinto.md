@@ -1,0 +1,1 @@
+Décimo quinto: Derógase una vez que termine la total tramitación del período calificatorio en curso, el decreto Nº 294, del 2006 , del Ministerio de Educación, que aprobó Reglamento Especial de Calificaciones de la Junta Nacional de Jardines infantiles.

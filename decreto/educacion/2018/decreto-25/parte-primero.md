@@ -1,0 +1,1 @@
+Primero: Este reglamento establece que el sistema de calificación para el personal de la Junta Nacional de Jardines Infantiles tiene por objetivo evaluar el desempeño de sus funcionarios atendidas las exigencias y características definidas en los respectivos perfiles de cargos y competencias.
