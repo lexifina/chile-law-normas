@@ -1,0 +1,1 @@
+Artículo segundo : Desígnase como Jefe de la Defensa Nacional en la zona señalada, correspondiente a la Provincia de El Loa, al General de Brigada del Ejército, señor Rodrigo Valdivia Concha, cédula nacional de identidad N° 9.743.174-4.
