@@ -16,6 +16,7 @@ ARTÍCULO 4.- VIALIDAD ESTRUCTURANTE. La vialidad estructurante graficada en el 
 .
 ARTÍCULO 5.- ESTACIONAMIENTOS: Al interior del límite urbano de San Pedro de la Paz se establecen los siguientes estándares de estacionamiento:
 .
+Para los efectos de calcular el estándar de estacionamientos según cantidad de personas, se aplicará el concepto de carga de ocupación definido en la Ordenanza General de Urbanismo y Construcciones.
 TÍTULO IV
 DISPOSICIONES GENERALES Y ESPECÍFICAS
 ARTÍCULO 6.- INFRAESTRUCTURA.
@@ -39,7 +40,8 @@ Las edificaciones de los proyectos de loteo y conjuntos de vivienda acogidos a l
 (2) Cuando el loteo se emplaza pendiente abajo o a sotavento del viento predominante en periodo de verano, respecto de la vegetación continua.
 TÍTULO V
 NORMAS URBANÍSTICAS
-ARTÍCULO 8.- CUERPOS SALIENTES, MARQUESINAS Y PORTALES. Se permiten marquesinas y/o cuerpos salientes sobre el antejardín a una altura mínima de 3,5 m medidos desde el suelo natural, y su proyección no podrá exceder 1/3 del ancho del antejardín.
+ARTÍCULO 8.- CUERPOS SALIENTES, MARQUESINAS Y PORTALES. - Se permiten cuerpos salientes en 3 metros de altura y 1,8 de ancho sobre la línea oficial de conformidad a lo establecido en el artículo 2.7.1 de la Ordenanza General de Urbanismo y Construcciones.
+- Se permiten cuerpos salientes en 2,5 metros de altura sobre el antejardín, de conformidad a lo establecido en el artículo 2.7.11 de la Ordenanza General de Urbanismo y Construcciones.
 Los proyectos de edificación de más de 3 pisos de altura que se emplacen en ZM - 1 por calles Pedro Aguirre Cerda, Michimalonco, Costanera (Laguna Chica), Luis Acevedo, Los Canelos y Los Aromos, solo podrán tomar la línea oficial a partir de los 3 metros de altura, debiendo considerar en el primer nivel un portal de 3 metros de ancho, a modo de ensanche de la acera.
 ARTÍCULO 9.- CIERROS. Los cierros de los sitios eriazos y propiedades abandonadas que enfrenten el espacio público no podrán tener una altura inferior a 1,80 m y deberán ser 100% transparentes.
 ARTÍCULO 10.- PROYECTOS EN PREDIOS EXISTENTES. Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación, que se emplacen en predios cuya subdivisión o loteo haya sido aprobada previamente a la promulgación de este Plan Regulador Comunal y que no cumplan con las superficies prediales mínimas establecidas en esta Ordenanza, se aprobarán dando cumplimiento a las demás normas que se establecen en ella.
