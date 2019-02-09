@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Ciencia, Tecnología, Conocimiento e Innovación, a don Andrés Óscar Couve Correa, RUN 7.779.785-8, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
