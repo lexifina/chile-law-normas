@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto correspondiente, al Subtítulo 24 "Transferencias Corrientes", Ítem 07 "A Organismos Internacionales", Asignación 001 "Organismos Internacionales" del Ministerio de Relaciones Exteriores.
