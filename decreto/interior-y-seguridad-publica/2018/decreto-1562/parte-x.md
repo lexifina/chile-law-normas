@@ -1,0 +1,1 @@
+Desde que me ausente del territorio nacional y hasta mi regreso, en la fecha expresada en el considerando precedente, me subrogará en el mando supremo de la Nación con el título de Vicepresidente de la República, el señor Ministro del Interior y Seguridad Pública, don Andrés Chadwick Piñera.
