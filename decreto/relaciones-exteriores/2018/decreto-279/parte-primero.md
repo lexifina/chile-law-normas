@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Memorándum de Entendimiento entre la República de Chile y la Organización Internacional para las Migraciones, sobre Servicios de Apoyo en la Gestión de Visas en Haití y sus Anexos, firmado en Santiago, Chile, el 1 de agosto de 2018; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
