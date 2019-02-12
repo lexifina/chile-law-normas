@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN N° 9.521 EXENTA (V. Y U.), DE FECHA 22 DE NOVIEMBRE DE 2018, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+Santiago, 1 de febrero de 2019.- Hoy se resolvió lo que sigue:
+Núm. 438 exenta.
+Visto:
+a) El DS N° 10 (V. y U.), de 2015, y sus modificaciones, que reglamenta el Programa Habitabilidad Rural.
+b) La resolución exenta N° 30 (V. y U.), de fecha 4 de enero de 2018, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2018 en el otorgamiento de subsidios y señala el monto de los recursos destinados, entre otros, a la atención de familias a través del programa habitacional regulado por el DS N° 10 (V. y U.), de 2015, y sus modificaciones.
+c) La circular N°6, de fecha 30 de enero de 2018, de la Subsecretaría de Vivienda y Urbanismo, que establece el Programa Habitacional 2018 e indica el presupuesto disponible para asignar subsidios, entre otros, del Programa Habitabilidad Rural.
+d) La resolución exenta N° 9.521 (V. y U.), de fecha 22 de noviembre de 2018, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Título II, en las modalidades Mejoramiento y Ampliación de Viviendas Existentes y Mejoramiento del Entorno y Equipamiento Comunitario, del Programa de Habitabilidad Rural, regulado por el DS N° 10 (V. y U.), de 2015.
+e) La resolución exenta N° 10.264 (V. y U.), de fecha 17 de diciembre de 2018, que modifica la resolución exenta N° 9.521 (V. y U.), citada en el visto anterior.
+Considerando:
+1) La necesidad de ajustar el monto y la distribución de los recursos del Llamado en condiciones especiales del Programa de Habitabilidad Rural, regulado mediante resolución exenta N° 9.521 (V. y U.), y sus modificaciones.
+2) Que, cerrado el proceso de postulación del Llamado en condiciones especiales del Programa de Habitabilidad Rural, regulado mediante resolución exenta N° 9.521 (V. y U.), de 2018, y sus modificaciones, se procedió a seleccionar a los postulantes de acuerdo a lo señalado en dicha resolución, a lo establecido en el DS N° 10 (V. y U.), de 2015, y a los recursos disponibles del Programa de Habitabilidad Rural, dicto la siguiente:
+Resolución:
