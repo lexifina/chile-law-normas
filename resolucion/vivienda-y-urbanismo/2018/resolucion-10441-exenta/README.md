@@ -1,6 +1,6 @@
 # Resolución 10441 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 5.290 EXENTA (V. Y U.), DE 2018 Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE Y APRUEBA NÓMINA DE PROYECTOS COLECTIVOS E INDIVIDUALES SELECCIONADOS, CALIFICADOS AL 30 DE OCTUBRE DE 2018, PARA LAS REGIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1127201&idVersion=2018-12-28>
-- Date: 2018-12-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de diciembre de 2018 (2018-12-28); publicada en el Diario Oficial el 28 de diciembre de 2018, promulgada el 20 de diciembre de 2018)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1127201&idVersion=2019-02-12>
+- Date: 2019-02-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de febrero de 2019 (2019-02-12))
 - Text layer: html
 - Units: full text (no article headings found)
