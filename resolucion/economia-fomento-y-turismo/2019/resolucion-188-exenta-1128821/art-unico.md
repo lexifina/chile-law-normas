@@ -1,0 +1,2 @@
+Artículo único: Deléguese en el (la) Jefe(a) de la División de Empresas de Menor Tamaño la facultad de suscribir los certificados a que alude la ley Nº 20.797 y su reglamento mediante firma electrónica.
+En caso de ausencia del (de la) Jefe(a) de la División de Empresas de Menor Tamaño, ejercerá la respectiva facultad sucesivamente, el (la) Jefe(a) de la División Jurídica y, en ausencia de éste, el (la) Jefe(a) de la División de Innovación.
