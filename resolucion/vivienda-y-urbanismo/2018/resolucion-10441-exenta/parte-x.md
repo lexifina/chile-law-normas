@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 5.290 (V. y U.), de fecha 2 de agosto de 2018 , en el sentido de:
+1. Modifícase la resolución exenta Nº 5.290 (V. y U.), de fecha 2 de agosto de 2018, en el sentido de:
 1.1 Incorporar a la Región de Ñuble, para que los proyectos calificados de dicha región puedan participar a partir del cierre del 30 de octubre del año 2018 del presente concurso.
 1.2 Reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
 .
