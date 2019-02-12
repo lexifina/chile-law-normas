@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIÓN Nº 9.520 EXENTA DE FECHA 22 DE NOVIEMBRE DE 2018 Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD DE PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+Santiago, 1 de febrero de 2019.- Hoy se resolvió lo que sigue:
+Núm. 439 exenta.
+Visto:
+a) El DS Nº 10 (V. y U.), de 2015, y sus modificaciones, que reglamenta el Programa de Habitabilidad Rural;
+b) La resolución exenta Nº 30 (V. y U.), de fecha 4 de enero de 2018, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2018 en el otorgamiento de subsidios y señala el monto de los recursos destinados, entre otros, a la atención de familias a través del programa habitacional regulado por el DS Nº 10 (V. y U.) de 2015, y sus modificaciones;
+c) La circular Nº 6 de fecha 30 de enero de 2018, de la Subsecretaría de Vivienda y Urbanismo, que establece el Programa Habitacional 2018 e indica el presupuesto disponible para asignar subsidios, entre otros, del Programa Habitabilidad Rural;
+d) La resolución exenta Nº 9.520 (V. y U.), de fecha 22 de noviembre de 2018, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa de Habitabilidad Rural, Título II, regulado por el DS Nº 10 (V. y U.), de 2015, en la alternativa de postulación individual o colectiva, para el desarrollo de proyectos de las Tipologías de Construcción de Conjunto Habitacional o Construcción en Sitio del Residente;
+e) La resolución exenta Nº 10.264 (V. y U.) de fecha 17 de diciembre de 2018, que modifica la resolución exenta Nº 9.520, citada en el Visto anterior;
+Considerando:
+1) La necesidad de precisar la operatoria respecto al ahorro adicional y/o cofinanciamiento de viviendas, de las familias que superan el 40% de Calificación Socioeconómica, en complemento a lo establecido en el resuelvo 4 de la resolución exenta Nº 9.520, citada en el Visto d) de la presente resolución.
+2) La necesidad de ajustar el monto y distribución de los recursos del llamado en condiciones especiales del Programa de Habitabilidad Rural, regulado mediante resolución exenta Nº 9.520 y sus modificaciones, mencionada en el Visto d) precedente.
+3) Que, cerrado el proceso de postulación del llamado en condiciones especiales del Programa de Habitabilidad Rural, regulado mediante resolución exenta Nº 9.520 (V. y U.), de 2018, y sus modificaciones, se procedió a seleccionar a los postulantes de acuerdo a lo señalado en dicha resolución, a lo establecido en el DS Nº 10 (V. y U.), de 2015 y a los recursos disponibles del Programa de Habitabilidad Rural, dicto la siguiente:
+Resolución:
