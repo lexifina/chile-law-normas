@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria del señor Patricio Carmona Broussain, RUT N° 2.466.624-7, en el cargo de representante Suplente del Presidente de la República en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Santiago.
