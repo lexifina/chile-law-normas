@@ -11,51 +11,44 @@ Comuna : Santiago.
 Teléfono : 7322422.
 Marca del Taxímetro : SAM.
 Modelo : SC-12
-Fabricante o prove
-edor: Clinitaxi.
+Fabricante o proveedor: Clinitaxi.
 Dirección : Los Angeles 1749.
 Comuna : Independencia.
 Teléfono : 09-2371568.
 Marca del taxímetro : Clinitaxi.
 Modelo : Metrix FR.
-Fabricante o prove
-edor: ENAC (Electrónica Nacional S.A.)
+Fabricante o proveedor: ENAC (Electrónica Nacional S.A.)
 Dirección : Lira 353
 Comuna : Santiago
 Teléfono : 2222222
 Marca del Taxímetro : ENAC
 Modelo : TM-1001
-Fabricante o prove
-edor : Instrumentos Coppola
+Fabricante o proveedor : Instrumentos Coppola
 Dirección : Santa Rosa 399
 Comuna : Santiago
 Teléfono : 6391905-6390543
 Marca del Taxímetro : Coppola
 Modelo : LK-93P
-Fabricante o prove
-edor: Taxicom Chile
+Fabricante o proveedor: Taxicom Chile
 Dirección : Pedro de Valdivia 5261
 Comuna : Ñuñoa
 Teléfono : 2372777
 Marca del taxímetro : Taxicom
 Modelo : TC-2000
-Fabricante o prove
-edor : Taxímetro Carca
+Fabricante o proveedor : Taxímetro Carca
 Dirección : Av. Cinco de Abril 3473
 Comuna : Estación Central
 Teléfono : 3109757
 Marca del Taxímetro : Carca
 Modelo : G-2000
-Fabricante o prove
-edor : Electrónica SAM Ltda.
+Fabricante o proveedor : Electrónica SAM Ltda.
 Rut. : 77.437.280-6
 Dirección : Fermín Vivaceta 467
 Comuna : Santiago
 Teléfono : 7322422
 Marca del taxímetro : SAM
 Modelo : SC-122
-Fabric
-ante : Industria Electrónica Eko-Maiko Limitada.
+Fabricante : Industria Electrónica Eko-Maiko Limitada.
 Dirección : Rengo 538, Ñuñoa, Santiago, Chile. Teléfono: 2-2205-2115.
 Marca y modelo del Taxímetro: Eko-Maiko, modelo EM-800.
 Código de Acreditación: 3CV-ATX-EM-EM8-2014-001.
@@ -66,3 +59,10 @@ Teléfono: 2-2205-2115
 Marca y modelo del
 Taxímetro : Eko-Maiko, modelo EM-850.
 Código de Acreditación : 3CV-ATX-EM-E85-2017-002.
+Fabricante : Pablo Freymuth Fuentes.
+Dirección : Salomón Sack 914, Independencia,
+Santiago, Chile.
+Teléfono: +562-2401-5246.
+Marca y modelo del
+Taxímetro : Clinitaxi, modelo Metrix F-185
+Código de Acreditación : 3CV-ATX-CN-MF1-2018-003.
