@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIÓN N° 3.138, DE 1999, QUE ESTABLECE REQUISITO DE HABILITACIÓN PARA ESTABLECIMIENTOS DE PRODUCCIÓN PECUARIA QUE DESEEN EXPORTAR ANIMALES O SUS PRODUCTOS A CHILE Y RESOLUCIÓN N° 2.433, DE 2012, QUE DELEGA ATRIBUCIONES EN AUTORIDADES DEL SERVICIO AGRÍCOLA Y GANADERO Y DEROGA RESOLUCIONES QUE INDICA
+Núm. 842 exenta.- Santiago, 4 de febrero de 2019.
+Vistos:
+Las facultades conferidas por la ley N° 18.755, que establece la organización y atribuciones del Servicio Agrícola y Ganadero; el DFL RRA N° 16, de 1963, sobre Sanidad y Protección Animal; el decreto N° 106, de 2016, del Ministerio de Agricultura; resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre la exención del trámite de toma de razón; resolución exenta N° 2.433, de 2012, que delega atribuciones en autoridades del Servicio Agrícola y Ganadero y deroga resoluciones que indica, de la Dirección Nacional; resolución exenta N° 3.138, de 1999, que establece requisito de habilitación para establecimientos de producción pecuaria que deseen exportar animales o sus productos a Chile, de la Dirección Nacional.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero es el organismo público garante de la sanidad animal del país.
+2. Que las habilitaciones constituyen el mecanismo oficial para verificar que los establecimientos pecuarios que exportan sus productos a Chile cumplen con las condiciones sanitarias, estructurales y operacionales que entreguen las garantías requeridas para determinar que los productos no representan un riesgo para la salud de las personas y de los animales.
+3. Que es necesario incorporar otros tipos de establecimientos pecuarios a la lista de establecimientos que requieren habilitación del Servicio Agrícola y Ganadero para exportar sus productos a Chile, debido al riesgo de introducción al país de enfermedades animales a través de estos productos.
+Resuelvo:
