@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Alfredo Moreno Charme, Ministro de Desarrollo Social.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Felipe Salaberry Soto, Subsecretario de Desarrollo Regional y Administrativo.
