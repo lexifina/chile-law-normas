@@ -1,0 +1,10 @@
+ESTABLECE PAUTAS GENERALES PARA LA APROBACIÓN DE LOS INSTRUMENTOS QUE REALIZAN PRUEBA RESPIRATORIA EVIDENCIAL SOBRE PRESENCIA Y DOSIFICACIÓN DE ALCOHOL EN EL ORGANISMO HUMANO
+Núm. 331 exenta.- Santiago, 31 de enero de 2019.
+Visto:
+Lo dispuesto por el decreto fuerza de ley N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fijó el texto Refundido, Coordinado y Sistematizado de la Ley N° 18.290, de Tránsito; y el decreto supremo N° 236, de 2014 , de los Ministerios del Interior y Seguridad Pública, de Salud y de Transportes y Telecomunicaciones, que aprueba el reglamento que fija las características técnicas para los instrumentos que realizan prueba respiratoria evidencial sobre presencia y dosificación de alcohol en el organismo humano; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón, y en demás normativa que resulte aplicable.
+Considerando:
+1. Que el artículo 48° del DS N° 236 de 2014, citado en el Visto, dispone que los instrumentos que realizan prueba respiratoria evidencial sobre presencia y dosificación de alcohol en el organismo humano, en adelante denominados "etilómetros evidenciales", deben estar certificados y que dicho proceso considera dentro de sus etapas la aprobación de los instrumentos por parte del Ministerio de Transportes y Telecomunicaciones (MTT).
+2. Que el artículo 49° del señalado Reglamento establece además que para llevar a cabo dicha aprobación, los fabricantes, importadores o los representantes de este tipo de equipos deberán acreditar frente al MTT que un determinado modelo de etilómetro evidencial cumple con los requisitos y características técnicas establecidas en dicho Reglamento.
+3. Que para llevar a cabo lo indicado en el numeral anterior, los fabricantes, importadores o representantes de etilómetros evidenciales deberán presentar una solicitud de aprobación ante el MTT, acompañada de los respectivos antecedentes técnicos descriptivos.
+4. Que se requiere establecer las pautas generales de aprobación para llevar a cabo lo ya señalado.
+Resuelvo:
