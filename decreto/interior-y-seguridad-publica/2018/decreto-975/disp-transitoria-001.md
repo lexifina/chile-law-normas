@@ -1,0 +1,1 @@
+Primero. Para la aplicación e implementación de la presente Política Nacional, se utilizará el Estudio de Identificación de Localidades en Condiciones de Aislamiento elaborado por Subsecretaría de Desarrollo Regional y Administrativo del año 2012 o por el texto que lo modifique, sustituya o reemplace.
