@@ -1,0 +1,1 @@
+Por resolución exenta N° 13, de 22 de enero de 2019, el Director Nacional del Instituto de Previsión Social, aprueba para el Instituto de Previsión Social el documento denominado "Política y Manual de Procedimiento del Sistema de Prevención de Delitos de Lavados de Activos, Financiamiento del Terrorismo y Delitos funcionarios del IPS".
