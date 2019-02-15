@@ -1,0 +1,1 @@
+Firmó: Juan Miguel Valenzuela Espinoza, Director Regional (S) SAG Región Metropolitana. El documento íntegro del presente extracto se encuentra disponible en todas las oficinas del Servicio Agrícola y Ganadero a lo largo del país, o en el siguiente url:http://firmaelectronica.sag.gob.cl/SignServerEs ign/visualizadorXML/AF2758729D08D68A461DCABF0E22A259CDAE8B35.
