@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese el aviso del Concurso en el Diario Oficial, según lo señalado en el artículo 20º del DFL Nº 29/2004, del Ministerio de Hacienda, texto que refunde, coordina y sistematiza la ley Nº 18.834 sobre Estatuto Administrativo.
