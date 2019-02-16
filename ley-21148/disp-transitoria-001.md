@@ -1,0 +1,1 @@
+Artículo primero.- Los actuales integrantes del Consejo Fiscal Asesor, creado por el decreto N° 545, de 2013 , del Ministerio de Hacienda, continuarán en sus funciones hasta la designación de los consejeros de conformidad al artículo segundo transitorio siguiente.
