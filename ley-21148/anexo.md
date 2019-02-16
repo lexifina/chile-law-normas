@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que crea el Consejo Fiscal Autónomo, correspondiente al boletín N° 11.777-05
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de los párrafos cuarto, quinto y sexto del número 4 del artículo 4, y de los artículos 5 y 15 del proyecto de ley, y por sentencia de fecha 24 de enero del año 2019, en los autos Rol Nº 5964-19-CPR.
+Se declara:
+1º.- Que las disposiciones contenidas en la primera parte del párrafo cuarto del número 4 del artículo 4; en la letra a) del inciso segundo del artículo 5, y en el inciso primero del artículo 15 del proyecto de ley sometido a control de constitucionalidad, se encuentran ajustadas a la Constitución Política de la República.
+2º.- Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en la segunda parte del párrafo cuarto, y en los párrafos quinto y sexto, del número 4 del artículo 4; en el inciso primero y en las letras b) y c) del inciso segundo del artículo 5, y en el inciso segundo del artículo 15 del proyecto de ley remitido, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 24 de enero de 2019.- Mónica Sánchez Abarca, Secretaria (S).
