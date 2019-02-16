@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Ubilla Mackenney, Ministro del Interior y Seguridad Pública (S).- Roberto Ampuero Espinoza, Ministro de Relaciones Exteriores.- Alberto Espina Otero, Ministro de Defensa Nacional.- Emilio Santelices Cuevas, Ministro de Salud.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a Ud., Juan Pablo Torres Guzmán, Subsecretario del Interior (S).
