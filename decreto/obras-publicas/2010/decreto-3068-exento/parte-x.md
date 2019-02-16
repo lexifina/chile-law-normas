@@ -31,7 +31,7 @@ Ruta T-981-U, Cruce Ruta 215 CH (Entre Lagos) - Cruce T-975-U (Chirre), Sector: 
 VALDIVIA:
 a- El Sistema Vial Urbano que interconecta las rutas 202 y 206 desde el límite urbano Nororiente hasta el límite urbano Suroriente, a través de Av. Pedro Aguirre Cerda y Av. Ramón Picarte.
 b- El tramo urbano de la Ruta 204, desde el límite urbano Norte hasta Av. Ramón Picarte, a través de Av. Nueva Circunvalación. Y su conexión al Norte con Av. Pedro Aguirre Cerda, a través de Av. Nueva Circunvalación y futuro puente.
-c- El Sistema Vial Urbano que interconecta las rutas S/R y T-350, desde el límite urbano Norte hasta el límite urbano Poniente, a través de Camino Cabo Blanco, Av. España, Manuel Agüero, Los Lingues y Ruta T-350.
+c- El sistema vial urbano que interconecta las Rutas 202, T-344 y T-350, a través de: Avenida España, Camino Cabo Blanco, Avenida Manuel H. Agüero, Avenida Los Lingues, Camino T-350, Calle Lord Cochrane, Calle De Castellar y Camino Costero, y Calle Antonio Duce, Calle Del Castillo y Calle Del Molino, hasta su intersección con Camino Costero.
 d- El tramo urbano de la Ruta T-340, desde el límite urbano Norte hasta Ruta T-350, a través de Ruta 340.
 . El Sistema Vial Urbano que interconecta las Rutas T-350 y T-424, desde la Ruta T-350 hasta el límite urbano suroriente a través de: Avenida Siete, Avenida Circunvalación Sur y Ruta T-424.
 4º Declárense caminos públicos en las áreas urbanas de las siguientes capitales de comuna, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
