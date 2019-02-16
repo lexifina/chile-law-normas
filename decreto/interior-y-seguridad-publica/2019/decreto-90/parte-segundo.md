@@ -1,0 +1,1 @@
+Artículo segundo: Se hace presente que las donaciones de privados, de especies de la misma naturaleza que las señaladas en el artículo precedente, se canalizarán a través de la Oficina Nacional de Emergencia del Ministerio del Interior y Seguridad Pública, y serán transportadas en los términos indicados en el artículo cuarto.

@@ -1,0 +1,1 @@
+Artículo tercero: Se designa al Subsecretario del Interior para que éste disponga las comisiones de servicio al extranjero de empleados públicos que correspondan, para efectos de hacer la entrega de las donaciones, quienes deberán dar cumplimiento a las comisiones dispuestas, sin esperar la total tramitación del respectivo decreto.
