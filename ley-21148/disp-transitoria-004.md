@@ -1,0 +1,1 @@
+Artículo cuarto.- Los gastos que irrogue el adecuado funcionamiento del Consejo se harán con cargo a los recursos que anualmente contemple la Ley de Presupuestos vigente, sin perjuicio de los recursos que se otorguen por leyes especiales.".
