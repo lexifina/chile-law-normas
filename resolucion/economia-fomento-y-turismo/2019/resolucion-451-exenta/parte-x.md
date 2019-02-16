@@ -1,0 +1,1 @@
+Por resolución exenta N° 451, de 7 de febrero de 2019, de esta Subsecretaría, modifica resolución Nº 2.777 de 2018 , y de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 10A, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
