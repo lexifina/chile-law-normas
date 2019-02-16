@@ -1,0 +1,1 @@
+Anótese y comuníquese y publíquese en la página web municipal; el portal de la Ley de Transparencia y en el Diario Oficial de la República y archívese.- Héctor H. Flores Peñaloza, Alcalde.- Juan A. Cáceres Espinosa, Secretario Municipal.
