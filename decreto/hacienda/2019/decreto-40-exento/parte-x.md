@@ -1,0 +1,2 @@
+1. Rectifícase el decreto exento N° 31, de 29 de enero de 2019 , del Ministerio de Hacienda, publicado en el Diario Oficial el 6 de febrero de 2019, agregándose en la parte dispositiva de dicho acto administrativo, a continuación del enunciado del primer párrafo, y como encabezado a la primera escala de tramos que se especifica, la frase: "a) Escala del artículo 23:".
+2. Déjase constancia que en lo no rectificado, mantiene plena vigencia el decreto exento N° 31, de 29 de enero de 2019, del Ministerio de Hacienda, publicado en el Diario Oficial el 6 de febrero de 2019.
