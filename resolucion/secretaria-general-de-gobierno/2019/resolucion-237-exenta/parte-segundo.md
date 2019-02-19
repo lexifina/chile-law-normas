@@ -1,0 +1,3 @@
+SEGUNDO: Objeto
+El presente Convenio tiene por objeto el establecimiento del marco jurídico general dentro del cual se van a desarrollar las relaciones entre las partes, consistentes en la colaboración, cooperación y apoyo mutuo de ambas organizaciones en el desarrollo y cumplimiento de sus respectivos objetivos institucionales, considerando las orientaciones técnicas y jurídicas mutuas, conforme la normativa vigente.
+Los aspectos u objetivos en torno a los cuales se desarrollará la colaboración y cooperación entre las partes, en el marco de sus atribuciones, tendrá por finalidad realizar talleres de difusión de derechos, de sexualidad, maternidad y de prevención en violencia contra las mujeres.
