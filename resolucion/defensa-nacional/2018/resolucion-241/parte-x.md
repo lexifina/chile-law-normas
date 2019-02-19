@@ -1,0 +1,2 @@
+Por resolución G.M. Castro Ord. Nº 12.600/241/Vrs., del 6 de agosto de 2018 se establece la prohibición de descargas, vertimientos o disposición de sustancias, materias, productos y residuos líquidos, sólidos y semi-sólidos en jurisdicción de la Gobernación Marítima de Castro, sin autorización de la Autoridad Marítima.
+El texto íntegro de estas resoluciones locales, se encuentran publicadas en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl) Usuario Marítimo - Resoluciones Locales.
