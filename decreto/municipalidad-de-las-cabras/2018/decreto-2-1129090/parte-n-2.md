@@ -1,0 +1,1 @@
+2. Entiéndanse derogadas las correspondientes normas que fijaron la planta de la Municipalidad de Las Cabras, a contar de la fecha de la entrada en vigencia del presente reglamento, en virtud de lo establecido en el artículo décimo transitorio de la ley Nº 20.922.
