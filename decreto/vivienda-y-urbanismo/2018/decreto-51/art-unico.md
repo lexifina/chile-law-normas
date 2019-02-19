@@ -1,0 +1,1 @@
+Artículo único: Derógase, a contar de la fecha de publicación del presente decreto, el artículo 102 del DS Nº 27 (V. y U.), de 2016 , Reglamento del Programa de Mejoramiento de Viviendas y Barrios, así como su artículo primero transitorio, pasando el actual artículo segundo transitorio a ser artículo único transitorio .
