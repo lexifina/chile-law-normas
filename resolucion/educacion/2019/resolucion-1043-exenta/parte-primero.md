@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don Mario Alejandro Aguilar Arévalo, cédula nacional de identidad Nº 8.029.186-8, en representación del Colegio de Profesores de Chile A.G.
