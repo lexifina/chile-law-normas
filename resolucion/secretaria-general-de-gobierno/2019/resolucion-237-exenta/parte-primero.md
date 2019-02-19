@@ -1,0 +1,8 @@
+PRIMERO: Antecedentes
+1. El Ministerio Secretaría General de Gobierno, a través de su División de Organizaciones Sociales, en adelante DOS, tiene por función contribuir a hacer más eficientes los mecanismos de vinculación, interlocución y comunicación entre el Gobierno y las organizaciones sociales, y por objetivo promover la participación ciudadana en la gestión de las políticas públicas.
+2. El Servicio Nacional de la Mujer y la Equidad de Género, es un servicio público, funcionalmente descentralizado, dotado de personalidad jurídica y de patrimonio propio, que se relacionará con el Presidente de la República por intermedio del Ministerio de la Mujer y la Equidad de Género; y tiene por objeto, ejecutar las políticas, planes y programas que le encomiende el mencionado Ministerio.
+3. El SernamEG, tiene como misión fortalecer las autonomías y ejercicio pleno de derechos y deberes de la diversidad de mujeres, a través de la implementación y ejecución de Políticas, Planes y Programas de Igualdad y Equidad de Género, considerando el enfoque territorial, y aportando al cambio cultural que se requiere para alcanzar una sociedad más igualitaria entre mujeres y hombres en el país.
+4. Entre las principales funciones del SernamEG, se encuentran las siguientes:
+a) Ejecutar medidas que promuevan la protección de la maternidad, reconociendo la diversidad de las mujeres y sus diferentes opciones de vida.
+b) Ejecutar medidas que promuevan el reconocimiento y respeto de las mujeres y de la equidad de género en los distintos ámbitos de la vida nacional.
+c) Celebrar convenios con organismos públicos y privados, tanto nacionales como internacionales, para el cumplimiento de las funciones y atribuciones del servicio.
