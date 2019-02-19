@@ -1,0 +1,2 @@
+NOVENO: Vigencia
+El presente convenio entrará en vigencia una vez que se encuentren totalmente tramitados los actos administrativos que lo aprueba, debiendo enviar una copia de éste a la otra parte, y tendrá carácter de indefinido. Sin perjuicio de ello, cualquiera de las partes podrá ponerle término mediante aviso escrito por carta certificada, el que deberá ser despachado con una anticipación de a lo menos 60 días de la fecha propuesta para el término. El aviso deberá ser enviado al domicilio señalado por las partes en el presente convenio.
