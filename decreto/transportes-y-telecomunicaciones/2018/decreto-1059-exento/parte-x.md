@@ -1,0 +1,7 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Celular, cuyo actual titular es la empresa Claro Chile S.A., RUT N° 96.799.250-K, con domicilio en Av. El Salto N° 5450, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para instalar, operar y explotar ciento noventa y uno (191) estaciones base.
+Las estaciones base se conectarán a la red existente, a través de medios propios o de terceros debidamente autorizados.
+2. Los plazos máximos se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Las resoluciones exentas N° 1.686 de 2016, N° 2.303 de 2016, N° 36 de 2017 y N° 804 de 2017, que autorizaron provisoriamente la modificación de las concesiones, dictadas por la Subsecretaría de Telecomunicaciones, se extinguirán al momento de la publicación del presente decreto en el Diario Oficial.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
