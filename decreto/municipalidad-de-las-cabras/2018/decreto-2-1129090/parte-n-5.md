@@ -1,0 +1,1 @@
+5. Publíquese el presente reglamento, una vez tramitada totalmente la toma de razón por la Contraloría General de la República, de conformidad a lo prescrito en los artículos Nº 49 bis y Nº 49 quáter de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, sin perjuicio de su publicación en la página web de la Municipalidad de Las Cabras.
