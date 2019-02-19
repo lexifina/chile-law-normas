@@ -1,0 +1,1 @@
+Artículo único: Incorpórase al Rector de la Universidad Diego Portales y al Rector de la Universidad Alberto Hurtado al Consejo de Rectores, de conformidad a lo dispuesto en el artículo 6 de la ley Nº 21.091 .
