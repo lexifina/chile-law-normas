@@ -1,6 +1,6 @@
 # Resolución 1253 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2018, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, CAMBIO DE TECHUMBRE CON ASBESTO, ENTRE OTROS Y FIJA LA DISTRIBUCIÓN DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1115695&idVersion=2018-11-30>
-- Date: 2018-11-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de noviembre de 2018 (2018-11-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1115695&idVersion=2019-02-21>
+- Date: 2019-02-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de febrero de 2019 (2019-02-21))
 - Text layer: html
 - Units: full text (no article headings found)
