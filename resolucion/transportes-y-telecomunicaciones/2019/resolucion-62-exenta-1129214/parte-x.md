@@ -1,0 +1,6 @@
+1. Modifíquese el N° 3 letra d) de la resolución exenta N° 409, de fecha 13 de diciembre de 2000 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío, modificada mediante resoluciones exentas N° 68, de 18 de junio de 2001, N° 43, de 12 de marzo de 2002 y N° 191, de 1 de julio de 2004, reemplazándolo por el siguiente:
+3. Desde y Hacia Ruta 150
+d) Terminal Jota Ewert y recintos habilitados sector Ejército.
+Salida => Terminal/recintos habilitados - M. Rodríguez - Av. Padre Hurtado - Av. Chacabuco - Av. Roosevelt - Av. San Juan Bosco - Rotonda Bonilla - Ruta 150.
+Acceso => Ruta 150 - Rotonda Bonilla - Av. San Juan Bosco - Av. Los Carrera - Colo Colo - M. Rodríguez - Terminal/recintos habilitados.
+2. En lo no modificado se mantienen íntegramente las demás estipulaciones contenidas en la resolución exenta N° 409, de 13 de diciembre de 2000, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, modificada mediante resoluciones exentas N° 68, de 18 de junio de 2001, N° 43, de 12 de marzo de 2002 y N° 191, del 1 de julio de 2004, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío.
