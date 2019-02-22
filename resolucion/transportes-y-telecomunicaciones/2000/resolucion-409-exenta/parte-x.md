@@ -61,7 +61,7 @@ Salida => Terminal-C. Henríquez-J.M. García-
 Rotonda Bonilla-Bonilla-Ruta 148 y O 50.
 Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
 J.M. García-C. Henríquez-Terminal.
-c) Terminal Tur Bus de Chiguayante
+c) Terminal Tur Bus de
 Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
 Bulnes-C. Henríquez-J.M. García-Rotonda
 Bonilla-Bonilla-Ruta 148 y O 50.
@@ -99,7 +99,7 @@ Salida => Terminal-C. Henríquez-J.M. García-
 Rotonda Bonilla-Ruta 150.
 Acceso => Ruta 150-Rotonda Bonilla-J.M. García-C.
 Henríquez-Terminal.
-c) Terminal Tur Bus de Chiguayante
+c) Terminal Tur Bus de
 Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
 Bulnes-C. Henríquez-J.M. García-Rotonda
 Bonilla-Ruta 150.
@@ -107,16 +107,14 @@ Acceso => Ruta 150-Rotonda Bonilla-J.M. García-C.
 Henríquez-Paicaví-M. Rodríguez-Serrano-
 Cruz-A. Prat-P. Valdivia-O'Higgins-
 Terminal.
-d) Terminal Jota Ewert y recintos habilitados
-sector Ejército.
-Salida => Terminal/recintos habilitados - M.
-Rodríguez - Serrano - Chacabuco -
-Roosevelt - Irarrázaval - Rotonda
-Bonilla - Ruta 150.
-Acceso => Ruta 150 - Rotonda Bonilla -
-Irarrázaval - Los Carrera - Colo
-Colo - M. Rodríguez - Terminal/
-recintos habilitados.
+d) Terminal Jota Ewert y recintos habilitados sector
+Ejército.
+Salida => Terminal/recintos habilitados - M. Rodríguez
+- Av. Padre Hurtado - Av. Chacabuco - Av. Roosevelt -
+Av. San Juan Bosco - Rotonda Bonilla - Ruta 150.
+Acceso => Ruta 150 - Rotonda Bonilla - Av. San Juan
+Bosco - Av. Los Carrera - Colo Colo - M. Rodríguez -
+Terminal/recintos habilitados.
 e) Recinto Habilitado de Vega Monumental
 Salida => Recinto Habilitado-21 Mayo-J. Alessandri-
 Autopista-Av. Alonso de Ribera-J.M.
