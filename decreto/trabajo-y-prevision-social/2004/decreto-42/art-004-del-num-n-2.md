@@ -3,7 +3,7 @@ a) Asignación por Matrimonio: Se concederá por contraer matrimonio un afiliado
 b) Asignación por Nacimiento: Se otorgará por el nacimiento de cada hijo del afiliado. Si ambos padres fueran afiliados a esa época, la asignación será pagada a ambos en forma independiente; previa acreditación de la filiación.
 c) Asignación por Fallecimiento: Se concederá por fallecimiento del afiliado o de cualquiera de sus cargas familiares, incluido el mortinato a partir del quinto mes de gestación y la muerte del hijo recién nacido que no hubiere sido reconocido aún como causante de asignación familiar. En caso que ambos padres sean afiliados, el beneficio se pagará a los dos en forma independiente; previa acreditación de la afiliación.
 En caso de fallecimiento del afiliado, esta ayuda se prestará en el siguiente orden de precedencia:
-1. Al cónyuge sobreviviente;
+1. Al cónyuge o conviviente civil sobreviviente;
 2. A sus hijos;
 3. A sus padres;
 4. A la persona que acredite haber efectuado los gastos del funeral.
@@ -12,3 +12,4 @@ Si los afectados fueren matrimonio y ambos estuvieran afiliados a Bienestar al m
 e) Asignación por Escolaridad: Este beneficio se concederá una vez al año, mediante la entrega de órdenes de compra o útiles escolares por cada afiliado que esté estudiando y/o por cada hijo que sea carga familiar, debiendo acreditarse, con la documentación correspondiente, que está cursando estudios prebásicos, de enseñanza básica, media o superior, en establecimientos del Estado o reconocidos por éste.
 f) Asignación por Vacaciones: Se otorgará una vez al año, siempre que existan disponibilidades presupuestarias para estos efectos.
 g) Ayudas Escolares: Bienestar podrá otorgar ayudas escolares especiales al afiliado o a cualquiera de sus cargas familiares acreditadas, que se encuentren realizando estudios de educación diferencial o trastorno de aprendizaje en establecimientos estatales o reconocidos por el Estado, y que acrediten una situación socioeconómica deficitaria, calificada por un Asistente Social de la Institución.
+h) Asignación por Acuerdo de Unión Civil: se concederá una asignación a cada afiliado que contraiga el Acuerdo de Unión Civil. Si ambos contrayentes fueran afiliados, se concederá la asignación a cada uno de ellos.
