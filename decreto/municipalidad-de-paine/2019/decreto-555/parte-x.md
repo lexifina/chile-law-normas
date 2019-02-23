@@ -1,0 +1,4 @@
+1.- Apruébase la Enmienda del Plan Regulador Comunal de Paine, aprobado dicha herramienta de planificación comunal, por decreto ex. N°256/1992 y posteriormente, modificado por decreto ex. N° 823/2014, junto con todos los instrumentos que lo complementan, los que forman parte del presente decreto, para todos los efectos legales.
+2.- Déjase establecido, el lugar donde la comunidad podrá obtener la documentación del expediente, será en las dependencias de la Secretaría de Planificación Comunal y la Dirección de Obras Municipales.
+3.- Publícase el presente decreto y los documentos que comprende la Enmienda del Plan Regulador Comunal de Paine en el Diario Oficial.
+4.- Archívanse posteriormente, copias oficiales en el Conservador de Bienes Raíces de Buin, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en el propio Municipio.
