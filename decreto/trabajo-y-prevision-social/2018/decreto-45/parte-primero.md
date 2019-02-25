@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del 20 de marzo de 2018, a don Juan Manuel Carrasco Barra, RUT 13.999.294-6, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Arica y Parinacota, en grado 4° EUS, planta del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Arica.
