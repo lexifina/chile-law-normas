@@ -1,5 +1,5 @@
 1º Ejecútase el Acuerdo de Consejo Nº 2.975, de 2017.
-2º Déjanse sin efecto las resoluciones (A) Nº 248, de 2008 , Nº 19, de 2013 , y Nº 93, de 2016 , todas de Corfo, que aprobaron el texto refundido del Reglamento del "Fondo de Subsidios para Becas a Alumnos del Centro de Formación Técnica de Lota".
+2º Déjanse sin efecto las resoluciones (A) Nº 248, de 2008, Nº 19, de 2013, y Nº 93, de 2016, todas de Corfo, que aprobaron el texto refundido del Reglamento del "Fondo de Subsidios para Becas a Alumnos del Centro de Formación Técnica de Lota".
 3º Apruébase el nuevo texto del Reglamento del "Fondo de Subsidios para Becas en Centro de Formación Técnica en Lota", que corresponde al siguiente:
 REGLAMENTO DEL "FONDO DE SUBSIDIOS PARA BECAS A ALUMNOS DEL CENTRO DE FORMACIÓN TÉCNICA DE LOTA"
 1. ANTECEDENTES GENERALES
@@ -22,11 +22,11 @@ El Centro de Formación Técnica deberá enviar a Corfo los datos de identificac
 2.1. PROGRAMA DE SUBSIDIO PARA BECAS DE EXCELENCIA ACADÉMICA
 2.1.1. Descripción
 Podrán postular al Programa de Subsidio para Becas de Excelencia Académica, los egresados de la enseñanza media y alumnos que hubieren cursado, a lo menos, un semestre académico en el Centro de Formación Técnica, con buen rendimiento académico y nivel socioeconómico que amerite el otorgamiento de la subvención, en ambos casos.
-2.1.2. Número de Beneficiados, Requisitos y Selección
+2.1.2. Número de Beneficiados, Requisitos y Selección.
 El Programa de Subsidio para Becas de Excelencia Académica considera hasta 290 subvenciones por semestre académico, que podrán beneficiar indistintamente a nuevos alumnos que ingresen al Centro de Formación Técnica y a alumnos regulares que postulen a este Programa u obtengan la renovación del beneficio.
 Corfo, a partir del año 2018 y hasta el año 2020, sólo financiará los subsidios para Becas de Excelencia Académica que se indican a continuación, y que beneficiarán tanto a alumnos nuevos como a alumnos regulares del Centro de Formación Técnica:
 .
-Es condición para la asignación de este beneficio, poseer un promedio de notas de la enseñanza media igual o superior a 5,0 y un nivel socioeconómico que amerite el otorgamiento de la subvención. Tratándose de alumnos regulares que se encuentren cursando carrera, deberán haber obtenido en el semestre anterior una calificación general igual o superior a 4,5, en una escala de 1 a 7, y satisfacer las demás exigencias contenidas en el numeral 2.1.5., así como acreditar las condiciones socioeconómicas señaladas.
+Es condición para la asignación de este beneficio, poseer un promedio de notas de la enseñanza media igual o superior a 5,0.- y un nivel socioeconómico que amerite el otorgamiento de la subvención. Tratándose de alumnos regulares que se encuentren cursando carrera, deberán haber obtenido en el semestre anterior una calificación general igual o superior a 4,5.-, en una escala de 1 a 7, y satisfacer las demás exigencias contenidas en el numeral 2.1.5., así como acreditar las condiciones socioeconómicas señaladas.
 Con el objeto de determinar los puntajes finales de postulación, estos factores serán ponderados según pauta definida por el Centro de Formación Técnica, la que deberá ser aprobada por Corfo.
 2.1.3. Monto de la Subvención
 Por cada beneficiado de este Programa, Corfo otorgará y pagará a la entidad administradora del Centro de Formación Técnica, una subvención equivalente al 100% del arancel semestral correspondiente.
