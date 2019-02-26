@@ -1,0 +1,2 @@
+Artículo único: Modifíquese, a contar de la total tramitación del presente acto administrativo, el artículo primero del decreto exento Nº 410 , de esta anualidad, de esta cartera Ministerial en el sentido de adicionar el texto que se indica:
+2.- Don Rodrigo Arturo Carrasco Junge, cédula de identidad Nº 10.335.723-3, Secretario Regional Ministerial de Desarrollo Social de la Araucanía, grado 4º, EUS.
