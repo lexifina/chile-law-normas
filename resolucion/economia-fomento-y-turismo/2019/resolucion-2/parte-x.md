@@ -1,0 +1,8 @@
+1º Ejecútase el Acuerdo de Consejo Nº 3.021, de 2018.
+2º Modifícase la resolución (A) Nº 178, de 2017, de Corfo , que aprueba el nuevo texto del Reglamento del "Fondo de Subsidios para Becas a Alumnos del Centro de Formación Técnica de Lota", en el sentido de reemplazar el numeral 2.1.2. por el siguiente:
+"2.1.2. Número de Beneficiados, Requisitos y Selección.
+El Programa de Subsidio para Becas de Excelencia Académica considera hasta 290 subvenciones por semestre académico, que podrán beneficiar indistintamente a nuevos alumnos que ingresen al Centro de Formación Técnica y a alumnos regulares que postulen a este Programa u obtengan la renovación del beneficio.
+Corfo, a partir del año 2018 y hasta el año 2020, sólo financiará los subsidios para Becas de Excelencia Académica que se indican a continuación, y que beneficiarán tanto a alumnos nuevos como a alumnos regulares del Centro de Formación Técnica:
+.
+Es condición para la asignación de este beneficio, poseer un promedio de notas de la enseñanza media igual o superior a 5,0.- y un nivel socioeconómico que amerite el otorgamiento de la subvención. Tratándose de alumnos regulares que se encuentren cursando carrera, deberán haber obtenido en el semestre anterior una calificación general igual o superior a 4,5.-, en una escala de 1 a 7, y satisfacer las demás exigencias contenidas en el numeral 2.1.5., así como acreditar las condiciones socioeconómicas señaladas.
+Con el objeto de determinar los puntajes finales de postulación, estos factores serán ponderados según pauta definida por el Centro de Formación Técnica, la que deberá ser aprobada por Corfo".
