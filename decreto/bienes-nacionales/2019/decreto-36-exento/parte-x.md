@@ -1,0 +1,3 @@
+I. Deja sin efecto el decreto exento N°122, de fecha 12 de febrero de 2016.
+II.- Establécese que el cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la VII Región del Maule, grado 5° EUR, para el caso de ausencia o impedimento de éste, será subrogado por el (la) Secretario(a) Regional Ministerial de Energía, Región del Maule.
+III.- Por razones impostergables de buen servicio, el (la) funcionario(a) que ocupa el cargo señalado en el numeral II del presente decreto, asumirá de inmediato sus funciones sin esperar total tramitación del mismo, en caso de producirse algún impedimento, por cualquier motivo, para que el (la) Secretario(a) Regional Ministerial titular desempeñe su cargo.
