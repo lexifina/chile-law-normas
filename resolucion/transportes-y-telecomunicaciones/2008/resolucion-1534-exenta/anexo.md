@@ -513,3 +513,19 @@ Domingo, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
+1459 Fono Emergencia La recepción de llamadas
+Limache atendidas por personal
+del Departamento de
+Seguridad Pública de la
+Municipalidad de Limache,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
+1460 Fono Emergencia Cerro La recepción de llamadas
+Navia atendidas por personal
+del Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Cerro Navia,
+respecto de situaciones
+de emergencia que ocurran
+en dicha comuna.
