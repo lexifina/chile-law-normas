@@ -1,0 +1,4 @@
+LEY NÚM. 21.143
+MODIFICA EL RÉGIMEN PARA LA ENTRADA EN VIGENCIA DEL PRIMER REGLAMENTO DE PLANTA DE PERSONAL DE MUNICIPALIDADES, EN LOS CASOS QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
