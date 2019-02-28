@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Cancura" en la comuna de Osorno, provincia de Osorno, Región de Los Lagos, cuyo territorio jurisdiccional será: al Norte, Ruta U-51 entre su intersección con el límite de la comuna de Río Negro, hasta su intersección con la comuna de Puyehue; al Sur, límite con las comunas de Río Negro, Puerto Octay y Puyehue; al Este, límite con la comuna de Puyehue, en toda su extensión y, al Oeste, límite con la comuna de Río Negro en toda su extensión.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Osorno, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Cancura.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Cancura.
+4º Publíquese dentro del 5º día en el Diario Oficial.
