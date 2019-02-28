@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer cargo de Jefe/a Departamento grado 5 EUR, con desempeño en el Departamento de Administración y Finanzas, dependiente del Servicio de Vivienda y Urbanización, Región de Antofagasta, con desempeño en la ciudad de Antofagasta, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de diciembre de 2018.
