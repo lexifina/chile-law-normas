@@ -1,0 +1,4 @@
+1° Créase la Circunscripción Electoral denominada "Chanavayita" en la comuna de Iquique, provincia de Iquique, Región de Tarapacá, cuyo territorio jurisdiccional será: al Norte, línea recta imaginaria desde el aeropuerto Diego Aracena hasta el cerro Soronal; al Sur, límite con la comuna de Tocopilla; al Este, límite con la comuna de Pozo Almonte, y al Oeste, límite marítimo con el Océano Pacífico.
+2° Modifícase el territorio jurisdiccional de la Circunscripción Electoral Iquique, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Chanavayita.
+3° Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Chanavayita.
+4° Publíquese dentro del 5° día en el Diario Oficial.
