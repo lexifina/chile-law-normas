@@ -1,0 +1,4 @@
+1° Créase la Circunscripción Electoral denominada "Ralco Lepoy" en la comuna Alto Biobío, provincia de Biobío, Región del Biobío, cuyo territorio jurisdiccional será: al Norte, altas cumbres formando línea quebrada imaginaria que separa las comunidades El Barco, Guallaly y Fundo los Guindos; al Sur, límite con la comuna de Lonquimay en toda su extensión; al Este, límite internacional con la República Argentina y, al Oeste, altas cumbres que separan de la comunidad Quepuca Ralco.
+2° Modifícase el territorio jurisdiccional de la Circunscripción Electoral Alto Biobío, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Ralco Lepoy.
+3° Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Ralco Lepoy.
+4° Publíquese dentro del 5° día en el Diario Oficial.
