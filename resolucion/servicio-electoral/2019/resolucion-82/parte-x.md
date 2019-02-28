@@ -1,0 +1,3 @@
+1°. Cancélase la Circunscripción Electoral denominada "Puerto Montt" en la comuna del mismo nombre, provincia de Llanquihue, Región de Los Lagos, cuyo territorio jurisdiccional fue anexado a la creada Circunscripción Electoral "Puerto Montt Mirasol".
+2°. Modifícase el territorio jurisdiccional de la Circunscripción Electoral Puerto Montt Mirasol, en el sentido que ésta será competente en todo su territorio definido anexando el asignado a la anterior circunscripción Puerto Montt.
+3°. Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Puerto Montt Mirasol.
