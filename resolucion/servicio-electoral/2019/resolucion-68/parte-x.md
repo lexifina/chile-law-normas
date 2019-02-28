@@ -1,0 +1,4 @@
+1° Créase la Circunscripción Electoral denominada "Millantú" en la comuna de Los Ángeles, provincia de Biobío, Región del Biobío, cuyo territorio jurisdiccional será: al Norte, límite con la comuna de Laja en toda su extensión; al Sur, desde el río Biobío por camino interior que intersecta a la ruta Q-34, siguiendo por esta en dirección norte, continuando por quebradas hasta intersectar la ruta Q-262 y por esta hasta intersectar el estero Quilque; al Este, el estero Quilque y, al Oeste, límite con la comuna de Nacimiento.
+2° Modifícase el territorio jurisdiccional de la Circunscripción Electoral Santa Fe, en el sentido que el territorio de dicha circunscripción será el actual excepto al asignado a la nueva Circunscripción Electoral Millantú.
+3° Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Millantú.
+4° Publíquese dentro del 5º día en el Diario Oficial.
