@@ -1,9 +1,0 @@
-1. Establécese como fecha y condiciones de cumplimiento de la exigencia contenida en el artículo 45º del decreto supremo Nº 212/92 del Ministerio de Transportes y Telecomunicaciones , relativo a contar con un terminal para los servicios de transporte público urbano prestados con taxis colectivos, de la comuna de Copiapó, Región de Atacama, lo que a continuación se indica:
-a) Para los servicios que se hayan inscrito en el Registro Nacional de Servicios de Transporte de Pasajeros de la Región de Atacama al 25 de noviembre de 2005, la fecha de inicio de esta exigencia será el 31 de diciembre de 2016. Estos terminales deberán ser uno por cada servicio, y del tipo "Terminal de vehículos", señalado en el artículo 45 bis del DS 212/92, y definido en el DS 47/92 del Ministerio de Vivienda y Urbanismo.
-b) Para los servicios que se hayan inscrito o que soliciten su inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros de la Región de Atacama con posterioridad al 25 de noviembre de 2005, será obligatoria la exigencia de contar con un terminal en los términos que más adelante se indican. Estos terminales deberán ser dos por cada servicio, uno de inicio y otro de término y, a lo menos, del tipo "Terminal de vehículos", señalado en el artículo 45 bis del DS 212/92, y definido en el DS 47/92 del Ministerio de Vivienda y Urbanismo.
-c) No obstante lo señalado en las letras precedentes, todos los servicios urbanos de taxis colectivos de la ciudad de Copiapó, previo a entrar a regir esta exigencia deberán iniciar y finalizar sus servicios desde recintos ajenos a la vía pública.
-d) Los recintos ajenos a la vía pública, señalados en la letra d) anterior, deberán cumplir, a lo menos, con las siguientes condiciones:
-- Superficie mínima del terreno: 150 mt.2
-- Garita de Control.
-- Servicio Higiénico.
-2. Déjese sin efecto la resolución exenta Nº 680, de 4 de noviembre de 2005 , de esta Secretaría Regional.
