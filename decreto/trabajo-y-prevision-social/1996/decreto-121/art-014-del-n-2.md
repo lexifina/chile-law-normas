@@ -1,1 +1,0 @@
-Artículo 14º.- Se implementará un sistema de repactación de deudas provenientes de préstamos, con la aplicación de un interés fijado por el Consejo Administrativo del Bienestar, que en todo caso, no podrá superar el máximo convencional definido en la ley N° 18.010.
