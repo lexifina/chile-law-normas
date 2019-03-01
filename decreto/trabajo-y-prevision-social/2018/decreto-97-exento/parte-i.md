@@ -1,0 +1,1 @@
+I.- Derógase el Reglamento del Servicio de Bienestar Social del Personal de Gendarmería de Chile, aprobado por el DS N° 121, de 1996, del Ministerio del Trabajo y Previsión Social , Subsecretaría de Previsión Social.
