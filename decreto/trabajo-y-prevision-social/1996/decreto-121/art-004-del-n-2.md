@@ -1,1 +1,0 @@
-Artículo 4º.- Para ser elegido representante de los afiliados se requiere, además de los requisitos indicados en el artículo 20º del Reglamento General, ser afiliado al Bienestar con una antig#edad no inferior a dos años.
