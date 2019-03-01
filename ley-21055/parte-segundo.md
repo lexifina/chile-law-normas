@@ -1,0 +1,2 @@
+Artículo segundo.- El total de los recursos que recupere Enami por aplicación de lo autorizado por el Ministerio de Hacienda respecto de la operación del mecanismo de estabilización del precio del cobre para la pequeña minería para el año 2016 ingresará al patrimonio del Fondo.
+Los recursos que recupere Enami por la operación del mecanismo de estabilización del precio del cobre para el año 2015 se mantendrán en el activo de la empresa.
