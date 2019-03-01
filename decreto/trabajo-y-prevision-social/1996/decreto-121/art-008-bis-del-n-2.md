@@ -1,1 +1,0 @@
-Artículo 8º bis.-El Servicio de Bienestar no podrá incurrir en gastos operacionales, ya que los recursos humanos y materiales necesarios para su funcionamiento, serán proporcionados por la Institución, respecto de la cual constituye una dependencia.
