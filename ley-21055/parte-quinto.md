@@ -1,0 +1,1 @@
+Artículo quinto.- Sin perjuicio del mecanismo establecido en esta ley, Enami podrá aplicar otros mecanismos de fomento para los productores de la mediana minería de cobre, según lo permitan sus recursos financieros y competencias, en conformidad a su ley orgánica.".
