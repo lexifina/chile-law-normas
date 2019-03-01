@@ -1,0 +1,2 @@
+1.- Modifíquese el numeral 3 de la resolución exenta Nº 319 citada en vistos, en el sentido de agregar a continuación del punto final de primer párrafo, la siguiente frase: "Asimismo, en ausencia de todos los funcionarios antes individualizados, la subrogancia la ejercerá el funcionario de la planta directiva, grado 4º de la EUS Jefe del Departamento de Asuntos Internacionales de la Subsecretaría de Transportes don Pablo Ortiz Méndez".
+2.- Por razones impostergables de buen servicio, la presente resolución entrará en vigencia desde su dictación.
