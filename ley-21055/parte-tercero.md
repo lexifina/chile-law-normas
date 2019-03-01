@@ -1,0 +1,1 @@
+Artículo tercero.- Autorízase al Ministro de Hacienda para que, mediante uno o más decretos expedidos bajo la fórmula "por orden del Presidente de la República", efectúe el aporte extraordinario de capital al Fondo de Estabilización del Precio del Cobre para la Pequeña Minería, de acuerdo a lo dispuesto en la letra a) del artículo 7.
