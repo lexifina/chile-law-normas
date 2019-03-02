@@ -1,4 +1,4 @@
-1. Modifícase el decreto Nº 729 del 18 de agosto del año 2008, del Ministerio de Obras Públicas , en el siguiente sentido:
+1. Modifícase el decreto Nº 729 del 18 de agosto del año 2008, del Ministerio de Obras Públicas, en el siguiente sentido:
 1.1 Agrégase en el numeral 2º, lo siguiente:
 . Ruta G-46, Cruce Ruta 5 - Paine - Carampangue - Cruce G-40.
 . Ruta G-51, Cruce Ruta 5 - Alto Jahuel - Cruce G-45-H.
@@ -14,6 +14,7 @@ BOLLENAR
 BUIN
 . El tramo urbano de la Ruta G-51, desde zona urbana centro hasta el límite urbano oriente, a través Camino Buin-Alto Jahuel (T58S).
 . El tramo urbano de la Ruta G-505, desde zona urbana centro-oriente hasta el límite urbano sur, a través Avenidas Javiera Carrera y Francisco Javier Krugger.
+. El tramo urbano de la Ruta G-490, desde la Ruta 5 hasta la Ruta G-46; a través de: Estadio, Carlos Condell, Bernardo O'Higgins, Balmaceda, Camino a Maipo, Clemente Díaz, Bellavista y Camino a Maipo.
 CHAMPA
 . El tramo urbano de la Ruta G-54, desde límite urbano oriente hasta el límite urbano poniente, a través Avenida Darío Pavez o Camino Champa-Melipilla (T63S).
 LA ISLITA
