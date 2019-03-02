@@ -1,0 +1,1 @@
+Artículo 10º octies.- El monto total a asignar, de acuerdo a lo indicado en el artículo 10º quinquies de la presente resolución, deberá ser asignado a las empresas generadoras en proporción a su afectación negativa, considerando el período completo en el que se efectúe el balance de transferencias económicas respectivo.
