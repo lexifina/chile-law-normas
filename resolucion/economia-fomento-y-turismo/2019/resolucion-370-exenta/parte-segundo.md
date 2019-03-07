@@ -1,0 +1,1 @@
+Artículo segundo: En caso de ausencia o impedimento de doña Paz Andrea Cabeza Martin, ejercerá las funciones precedentemente asignadas, indistintamente, don Ramón Vega Martínez, cédula de identidad número 15.327.170-4, funcionario a contrata, asimilado a grado 5° EUS.
