@@ -433,6 +433,8 @@ Nandina domestica Xylella fastidiosa
 phalaenopsis Odontoglossum ringspot virus
 Pelargonium graveolens, Xylella fastidiosa
 Pelargonium hortorum
+Phoenix dactylifera Palm lethal
+yellowing phytoplasma
 Zigopelatum Cymbium mosaic virus
 brachypetalum Odontoglossum ringspot virus
 Aronia melanocarpa Apple stem grooving virus
@@ -479,6 +481,7 @@ Epipactis spp. (Orquidea) Primula spp. (Prímula) Eulophia spp. (Orquídea) Rhod
 Eucomis spp. Sin declaración adicional
 Fuchsia spp. (Fucsia) Saintpaulia spp. (Violeta
 africana)
+Gazania splendens
 Gerbera spp. (Gerbera) Spathiphyllum spp.
 (Espatifilum)
 Gladiolus spp. (Gladiolo) Syngonium (= Nephtitys) spp.
@@ -493,6 +496,7 @@ Hydrangea spp.
 aethiopica (Cala)
 Impatiens spp.
 (Alegría del Hogar)
+Kalmia latifolia
 Agastache spp. Otocanthus spp.
 Ageratum
 houstonianum Pentas lanceolata
