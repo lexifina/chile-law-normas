@@ -1,0 +1,1 @@
+Artículo segundo: Renuévese, por el mismo período, la designación como Jefe de la Defensa Nacional en la Región de la Araucanía, con excepción de la comuna de Temuco, del General de Brigada del Ejército, señor Rodrigo Pino Riquelme, con las mismas facultades que se establecieron en el decreto supremo Nº 67 de 2019, del Ministerio del Interior y Seguridad Pública.
