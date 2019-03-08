@@ -1,1 +1,1 @@
-Artículo primero : Declárase estado de excepción constitucional de catástrofe en las comunas de Mariquina y Panguipulli, por un plazo de 30 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.415 .
+Artículo primero : Declárase estado de excepción constitucional de catástrofe en las comunas de Mariquina y Panguipulli, por un plazo de 30 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.415.
