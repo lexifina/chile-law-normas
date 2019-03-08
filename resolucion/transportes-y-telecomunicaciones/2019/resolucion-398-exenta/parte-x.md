@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de eliminar en la misma la localidad de Viña del Mar, Región de Valparaíso, en la modalidad de frecuencia modulada, y la comuna de Isla de Maipo, Región Metropolitana, la que en consecuencia, estará disponible en el concurso del Primer Cuatrimestre de 2019.
