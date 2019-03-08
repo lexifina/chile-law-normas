@@ -1,0 +1,1 @@
+Artículo segundo: Renuévese, por el mismo período, la designación como Jefe de la Defensa Nacional en la Región del Biobío, con excepción de las comunas de Concepción y Talcahuano, del Contraalmirante de la Armada, señor Carlos Huber Vio, con las mismas facultades que se establecieron en el decreto supremo Nº 68, de 2019, del Ministerio del Interior y Seguridad Pública.
