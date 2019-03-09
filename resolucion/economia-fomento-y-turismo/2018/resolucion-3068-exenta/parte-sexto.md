@@ -1,1 +1,0 @@
-Artículo sexto: Por razones de buen servicio y en caso de contingencia, el vehículo individualizado en el artículo primero de la presente resolución podrá ser utilizado como auto de reemplazo por el Ministro de Economía, Fomento y Turismo.
