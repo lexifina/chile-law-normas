@@ -1,1 +1,0 @@
-Artículo quinto: Déjase constancia que el vehículo podrá circular los días sábados en la tarde, domingos y festivos, sin restricciones y exento del uso del disco fiscal, de acuerdo a lo establecido en los artículos Nº 10 y Nº 3 del decreto ley Nº 799, de 1974.
