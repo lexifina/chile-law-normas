@@ -1,0 +1,9 @@
+DEJA SIN EFECTO RESOLUCIONES ADMINISTRATIVAS EXENTAS N°S 1.232, DE 2016, 1.293, DE 2017, 68, 3.067 Y 3.068, TODAS DE 2018, TODAS DE ESTA PROCEDENCIA; ASIGNA VEHÍCULOS, ESTACIONAMIENTOS Y CONDUCTORES AL SUBSECRETARIO DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO Y, A LA UNIDAD DE SERVICIOS GENERALES, DE LA SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO
+Núm. 441 exenta.- Santiago, 4 de marzo de 2019.
+Visto:
+Lo dispuesto en la ley N° 19.880; en el decreto ley N° 799, de 1979, sobre disposiciones que regulan uso y circulación de vehículos estatales y sus modificaciones; en el oficio circular N° 26, de 2003, de los Ministerios de Hacienda e Interior; en las resoluciones administrativas exentas N°s 1.232, de 2016, 1.293, de 2017, 68, 3.067 y 3.068, todas de 2018, de la Subsecretaría de Economía y Empresas de Menor Tamaño; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de Toma de Razón.
+Considerando:
+1. Que, mediante memorándum N° 470007119, de 21 de febrero de 2019, de la Unidad de Servicios Generales de la Subsecretaría de Economía y Empresas de Menor Tamaño, se solicitó modificar las resoluciones administrativas exentas N°s 1.232, de 2016, 1.293, de 2017, 68, 3.067, 3.068, todas de 2018, todas de esta procedencia.
+2. Que, lo anteriormente expuesto, fue requerido con el objeto de actualizar la nómina de conductores, determinar recinto de estacionamiento y asignar conductores a los vehículos asignados al Subsecretario de Economía y Empresas de Menor Tamaño y a la Unidad de Servicios Generales.
+3. Que, se hace necesario dictar el presente acto administrativo para dejar sin efecto las resoluciones administrativas exentas N°s 1.232, de 2016, 1.293, de 2017, 68, 3.067, 3.068, todas de 2018, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Resuelvo:
