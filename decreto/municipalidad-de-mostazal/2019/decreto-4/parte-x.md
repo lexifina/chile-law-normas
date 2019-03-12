@@ -4,8 +4,10 @@ Artículo 1.- El presente Reglamento tiene como objetivo modificar la Planta de 
 Artículo 2.- De conformidad con la facultad otorgada en el artículo 49 bis, de la ley N° 18.695 y en concordancia con lo dispuesto en el artículo 7° de la ley N° 18.883.
 A.- Créanse los cargos que se señalan:
 Planta Cargo Grado N° Cargos
-Directivos Director de Tránsito y Transporte Público 6° 1
-Director de Medio Ambiente, Aseo y Ornato 6° 1
+Directivos Director de Tránsito
+y Transporte Público 6° 1
+Director de Medio Ambiente,
+Aseo y Ornato 6° 1
 Profesionales Profesional 8° 1
 Profesional 9° 1
 Profesional 10° 1
@@ -22,39 +24,69 @@ Administrativos Administrativo 11° 6
 Auxiliares Auxiliar 13° 3
 TOTAL 36
 B.- Suprímanse el/los cargos que se indican:
-Planta Cargo Grado N° Cargos
+Planta Cargo Grado Nº Cargos
 Técnicos Técnico 17° 1
-Administrativos Administrativo 18° 1
+Administrativos Administrativo 18º 1
+Auxiliares Auxiliar 18º 4
+TOTAL 6 "
 C.- Modifícanse los grados de los cargos que se indican:
-Planta Cargo Actual Grado N°
-Grado Modificado Cargos
+Planta Cargo Grado Grado Nº Cargos
+Actual Modificado
 Alcaldes Alcalde 6° 4° 1
-Directivos Juez de Policía Local 8° 6° 1
-Administrador Municipal 8° 6° 1
-Secretario Municipal 8° 6° 1
-Secretario Comunal de Planificación 8° 6° 1
-Director de Desarrollo Comunitario 8° 6° 1
-Director de Administración y Finanzas 8° 6° 1
-Director de Control 8° 6° 1
-Director de Obras Municipales 8° 6° 1
-Director de Seguridad Pública 8° 6° 1
-Profesionales Profesional Secretario Abogado 8° 6° 1
-Juzgado de Policía Local 10° 7° 1
+Directivos Juez de Policía
+Local 8° 6° 1
+Administrador
+Municipal 8° 6° 1
+Secretario
+Municipal 8° 6° 1
+Secretario Comunal
+de Planificación 8° 6° 1
+Director de
+Desarrollo
+Comunitario 8° 6° 1
+Director de
+Administración
+y Finanzas 8° 6° 1
+Director de
+Control 8° 6° 1
+Director de Obras
+Municipales 8° 6° 1
+Director de
+Seguridad
+Pública 8° 6° 1
+Profesionales Profesional
+Secretario
+Abogado 10º 7º 1 "
+Juzgado de Policía
+Local
 Artículo 3.- Establézcase la planta de personal de la Municipalidad de Mostazal como sigue:
 Planta Cargo Grado N° Cargos
 Alcaldes Alcalde 4° 1
-Directivos Juez de Policía Local 6° 1
-Administrador Municipal 6° 1
-Secretario Municipal 6° 1
-Secretario Comunal de Planificación 6° 1
-Director de Desarrollo Comunitario 6° 1
-Director de Administración y Finanzas 6° 1
+Directivos Juez de Policía
+Local 6° 1
+Administrador
+Municipal 6° 1
+Secretario
+Municipal 6° 1
+Secretario Comunal
+de Planificación 6° 1
+Director de
+Desarrollo Comunitario 6° 1
+Director de
+Administración y
+Finanzas 6° 1
 Director de Control 6° 1
-Director de Obras Municipales 6° 1
-Director de Seguridad Pública 6° 1
-Director de Tránsito y Transporte Público 6° 1
-Director de Medio Ambiente, Aseo y Ornato 6° 1
-Profesionales Profesional Secretario Abogado Juzgado de 7° 1
+Director de Obras
+Municipales 6° 1
+Director de Seguridad
+Pública 6° 1
+Director de Tránsito y
+Transporte Público 6° 1
+Director de Medio
+Ambiente, Aseo y
+Ornato 6° 1
+Profesionales Profesional Secretario
+Abogado Juzgado de 7° 1
 Policía Local
 Profesional 8° 1
 Profesional 9° 1
@@ -84,25 +116,45 @@ Auxiliar 16° 8
 TOTAL CARGOS 86
 Artículo 4.- Establézcanse los siguientes requisitos específicos para el desempeño de los cargos que se mencionan:
 Planta Cargo Grado Requisitos
-Directivos Director de Obras Municipales 6° Establecido en el Art. 8° numeral 1, letra
-a) de la Ley 18.883.
-Director de Tránsito y 6° Título de Ingeniero en Tránsito,
-Transporte Público Geógrafo, Ingeniero Civil Industrial,
-Ingeniero Civil.
-Director de Medio 6° Título de Ingeniero de Medio Ambiente,
-Ambiente, Aseo y Ornato Ingeniero Agrónomo, Ingeniero Forestal,
-Ingeniero Civil Industrial, Ingeniero
-Civil Bioquímico, Ingeniero en Recursos
-Naturales, Arquitecto, Ingeniero
-Paisajista, Constructor Civil o Ingeniero
-en Construcción.
-Profesionales Secretario Abogado 7° Requiere título de Abogado, habilitado
-Juzgado de Policía Local para el Juzgado de Policía Local
-ejercicio de la profesión y experiencia en
-labores propias del Juzgado de Policía
+Directivos Director de
+Obras
+Municipales 6° Establecido en el
+Art. 8° numeral 1,
+letra a) de la
+Ley 18.883.
+Director de
+Tránsito y 6° Título de
+Transporte Ingeniero en
+Público Tránsito, Geógrafo,
+Ingeniero Civil
+Industrial, Ingeniero
+Civil.
+Director de
+Medio 6° Título de Ingeniero de Medio Ambiente,
+Ambiente, de Medio Ambiente,
+Aseo y Ingeniero Agrónomo,
+Ornato Ingeniero Forestal,
+Ingeniero Civil
+Industrial, Ingeniero
+Civil Bioquímico, Ingeniero
+en Recursos Naturales,
+Arquitecto, Ingeniero
+Paisajista, Constructor
+Civil o Ingeniero en
+Construcción.
+Profesionales Secretario
+Abogado 7° Requiere título de Abogado,
+Juzgado de habilitado para el
+Policía Juzgado de Policía
+Local Local ejercicio de la
+profesión y experiencia
+en labores propias del
+Juzgado de Policía
 Local.
-Profesional 10° Un grado 10° requiere título profesional
-de Arquitecto, Constructor Civil o
+Profesional 10° Un grado 10° requiere
+título profesional
+de Arquitecto,
+Constructor Civil o
 Ingeniero Constructor.
 Sin perjuicio de los requisitos específicos para el ingreso y promoción en los cargos de planta antes señalados, el personal de la municipalidad deberá cumplir con los siguientes requisitos establecidos para cada planta en el artículo 8° de la ley N° 18.883, Estatuto Administrativo de los Funcionarios Municipales:
 1) Plantas de Directivos: Título profesional de una carrera de, a lo menos, ocho semestres de duración, otorgado por una institución de educación superior del Estado o reconocida por éste.
