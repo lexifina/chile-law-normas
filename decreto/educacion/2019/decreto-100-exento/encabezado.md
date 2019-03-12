@@ -1,0 +1,8 @@
+ESTABLECE NUEVO ORDEN DE SUBROGACIÓN PARA EL CARGO DE SUBSECRETARIA DE EDUCACIÓN PARVULARIA Y DEJA SIN EFECTO DECRETO Nº 252 EXENTO, DE 2018, QUE INDICA
+Núm. 100 exento.- Santiago, 15 de febrero de 2019.
+Vistos:
+Lo dispuesto en el artículo Nº 32 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; en la ley Nº 18.956 que Reestructura el Ministerio de Educación Pública; en la ley Nº 20.835, que Crea la Subsecretaría de Educación Parvularia, la Intendencia de Educación Parvularia y Modifica Diversos Cuerpos Legales; en el decreto Nº 19, de 2001 del Ministerio Secretaría General de la Presidencia de la República, que faculta a los Ministros de Estado para firmar "Por Orden del Presidente de la República"; el decreto exento Nº 252, de 2018, del Ministerio de Educación; en la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y,
+Considerando:
+Que, es necesario establecer un nuevo orden de subrogación del cargo de Subsecretaria de Educación Parvularia, en el caso de que ésta no esté desempeñando efectivamente el cargo, en razón de ausencia, impedimento u otras causas.
+Que, se debe definir un orden de subrogación fundamental para el correcto funcionamiento de esta Subsecretaría de Estado, con el objeto de dar continuidad al Servicio.
+Decreto:
