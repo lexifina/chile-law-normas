@@ -1,8 +1,0 @@
-FIJA NUEVO ORDEN DE SUBROGACIÓN DEL SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE LOS RÍOS
-Núm. 405 exento.- Santiago, 4 de septiembre de 2018.
-Visto:
-Lo dispuesto en los artículos 7 y 81 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo, en adelante Estatuto Administrativo; en el artículo 62 del decreto con fuerza de ley N° 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley N° 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en las resoluciones N°s. 1.600, de 2008, y 10, de 2017, ambas de la Contraloría General de la República.
-Considerando:
-1. Que, se ha recibido en esta Cartera del Estado el oficio ordinario N°345, de 19 de junio de 2018, de la Intendenta de la Región de Los Ríos, en el que consta su conformidad con la nómina de subrogantes al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de dicha región, propuesta por esta última autoridad mediante el oficio ordinario N° 90, de 2018.
-2. Que, dado lo anterior y en atención a la facultad contemplada en el artículo 81 del Estatuto Administrativo y en el N°22 del artículo 1 del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, corresponde determinar el orden de subrogación del Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Los Ríos.
-Decreto:
