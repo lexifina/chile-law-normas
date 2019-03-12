@@ -1,0 +1,1 @@
+Artículo segundo: Las personas designadas en las letras a), b), c), d), e), f), g) y h) del artículo anterior, por razones de buen servicio asumirán sus funciones con esta fecha sin esperar la total tramitación del presente decreto.
