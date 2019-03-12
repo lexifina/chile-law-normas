@@ -1,0 +1,1 @@
+Establécese el monto máximo de los despachos que podrán ser realizados por las empresas de envíos de entrega rápida o expreso internacional en el monto de US$3.000 FOB, para el ingreso y la salida de mercancías.
