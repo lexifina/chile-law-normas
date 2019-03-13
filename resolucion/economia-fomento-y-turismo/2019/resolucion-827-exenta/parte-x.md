@@ -1,0 +1,1 @@
+Por resolución exenta N° 827, de 5 de marzo de 2019, de esta Subsecretaría, modifica resolución N° 4.530, de 2017 , de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 28B, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
