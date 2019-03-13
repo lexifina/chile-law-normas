@@ -4,26 +4,11 @@ Postulación Comunidad de Copropietarios
 .
 Postulación Familias
 .
-2. Fíjase el número de postulantes seleccionados en la Región del Libertador General Bernardo O'Higgins de acuerdo a la distribución regional de recursos consignada en el resuelvo número 17) para los proyectos que se financiarán conforme lo dispone el resuelvo 19, ambos de la resolución exenta Nº 3.051 (V. y U.), de 2018 , según se indica en las siguientes tablas:
+2. Fíjase el número de postulantes seleccionados en la Región del Libertador General Bernardo O'Higgins de acuerdo a la distribución regional de recursos consignada en el resuelvo número 17) para los proyectos que se financiarán conforme lo dispone el resuelvo 19, ambos de la resolución exenta Nº 3.051 (V. y U.), de 2018, según se indica en las siguientes tablas:
 .
 .
 .
 3. Apruébense las nóminas de postulantes correspondientes a los proyectos seleccionados, de acuerdo a las siguientes tablas:
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
 .
 .
 4. Impútese el monto total de 231.368,00 unidades de fomento asignado en esta resolución, a los recursos autorizados a la Región del Libertador General Bernardo O'Higgins, para el Programa de Protección del Patrimonio Familiar del año 2018, para Condominios Sociales, aprobada mediante resolución exenta Nº 9.866, de fecha 29.11.2018, del Ministerio de Vivienda y Urbanismo.
