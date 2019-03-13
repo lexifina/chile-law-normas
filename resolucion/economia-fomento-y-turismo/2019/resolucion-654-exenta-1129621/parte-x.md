@@ -1,0 +1,2 @@
+Por resolución exenta número 654, de fecha 22 de febrero de 2019, de este Servicio, se prorrogó la emergencia de plaga declarada mediante la R.E. Nº 183, de fecha 23 de enero de 2019 , conforme lo dispuesto en el decreto supremo Nº 345, de 2005 , Reglamento sobre Plagas Hidrobiológicas, del actual Ministerio de Economía, Fomento y Turismo.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.
