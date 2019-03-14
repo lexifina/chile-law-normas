@@ -1,0 +1,1 @@
+Deléguese al funcionario de la Planta de Profesionales de la Dirección General de Aeronáutica Civil, don Patricio Arancibia Riquelme, RUN Nº 9.923.268-4, controlador de tránsito aéreo, la atribución de adquirir y celebrar contratos en los términos previstos en la letra v) del artículo 3º de la ley Nº 16.752 hasta 1.000 UTM.
