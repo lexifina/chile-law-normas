@@ -1,0 +1,1 @@
+Artículo 2° transitorio: El Reglamento Especial de Calificaciones de la Agencia de Promoción de la Inversión Extranjera que se aprueba por el presente decreto, entrará en vigencia para el período calificatorio que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
