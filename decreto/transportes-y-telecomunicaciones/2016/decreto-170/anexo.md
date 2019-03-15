@@ -5,7 +5,7 @@ FÍSICAS:
 - Dimensiones de la tarjeta: 50 mm. de alto por 80 mm. de ancho.
 - Dimensión de la licencia de conductor, incluyendo plastificado: 54 mm. de alto por 86 mm. de ancho.
 - Medidas de Seguridad del Documento:
-* Papel de seguridad tipo Bond (hilado) con gramaje ? 106 y ? 120 gr. por metro cuadrado, respectivamente;
+* Papel de seguridad tipo Bond (hilado) con gramaje >=; 106 y ≤ 120 gr. por metro cuadrado, respectivamente;
 . Fibras de seguridad visibles sólo bajo luz ultravioleta;
 . Marcas de agua que identifique a la Entidad encargada de la confección de las licencias.
 * Fondo de seguridad con diseños de seguridad visible a simple vista por cualquier persona y con elementos visibles sólo con lupa, luz especial u otro mecanismo similar, a determinar por la Entidad encargada de la confección de las licencias;
