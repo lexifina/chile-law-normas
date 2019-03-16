@@ -1,0 +1,1 @@
+Por resolución exenta Nº 499, de 28 de diciembre de 2018, el Director Nacional del Instituto de Previsión Social delegó en los funcionarios que indica del Departamento Gestión de Pagos de la División Beneficios la facultad de firmar las órdenes de pago de las prestaciones sociales ordenadas por ley.
