@@ -1,0 +1,1 @@
+Por resolución exenta Nº 49, de 20 de febrero de 2019, la Directora Nacional (S) del Instituto de Previsión Social aprobó la concesión y pago a los beneficiarios que se individualizan, el Aporte Único Reparatorio establecido en el artículo 1º de la ley Nº 20.874 , por el monto único y total que en cada caso se consigna.
