@@ -1,0 +1,2 @@
+1.- Desígnese, como suplente del Subsecretario General de Gobierno ante el Consejo Nacional del Fondo de Fortalecimiento de las Organizaciones de Interés Público a doña Renata Santander Ramírez, cédula nacional de identidad número 17.960.174-5.
+2.- Por razones impostergables de buen servicio, doña Renata Santander Ramírez, debe asumir sus funciones a contar de esta fecha, sin esperar la total tramitación de la presente resolución.
