@@ -1,0 +1,6 @@
+1º Créase el Departamento de Experiencia de Usuarios, al que le corresponderá velar por la creación e instalación de una experiencia de alto estándar para los usuarios del Fondo Nacional de Salud en sus múltiples interacciones con el servicio, considerando para ello los diferentes canales y puntos de contacto, así como las diversas expectativas y perfiles. Lo anterior, con el objetivo de mejorar la satisfacción y promover una cultura institucional con foco en los usuarios.
+El Departamento de Experiencia de Usuarios dependerá directamente de la Dirección del Fondo Nacional de Salud, asesorando al Director conforme los lineamientos establecidos y las necesidades propias de su rol.
+2º Serán funciones del Departamento de Experiencia de Usuarios las siguientes:
+3º Se establecerá un Comité de Experiencia de Usuarios, el que tendrá entre sus funciones principales supervigilar periódicamente los resultados de experiencia de usuarios; analizar las propuestas de mejora y fijar prioridades para la experiencia de usuarios, y definir, coordinar y articular su incorporación.
+4º La presente resolución, por razones de buen servicio, comenzará a regir a contar de esta fecha, sin esperar su total tramitación.
+5º Publíquese, por una sola vez, la presente resolución en el Diario Oficial.
