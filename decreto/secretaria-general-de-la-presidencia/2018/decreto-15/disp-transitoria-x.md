@@ -1,0 +1,1 @@
+Artículo transitorio. La primera cuenta pública a la que se refiere el artículo 10° de estos Estatutos, se realizará luego de que haya trascurrido el primer año desde la puesta en marcha de la Defensoría de la Niñez.
