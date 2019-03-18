@@ -1,0 +1,4 @@
+1º.- Compleméntase el decreto exento Nº 45 (V. y U.), de 20 de febrero de 2015 , que aprueba el programa de expropiaciones en la Región del Maule para los años 2015 y siguientes, para la ejecución de los siguientes proyectos viales: "Mejoramiento Pavimento calle 11 Oriente, comuna de Talca"; "Mejoramiento Avenida Presidente Ibáñez, comuna de Linares"; "Mejoramiento Eje Freire-Avenida Alessandri, comuna de Curicó" y "Mejoramiento Eje Avenida Lircay-9 Norte, comuna de Talca", en el sentido de incorporar a dicho programa de expropiaciones los siguientes inmuebles, para ser destinados a la ejecución del proyecto "Mejoramiento Eje Avenida Lircay-9 Norte, comuna de Talca", y que se singularizan a continuación:
+.
+Superficie total aproximada de los inmuebles a expropiar: 1.144,965 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
