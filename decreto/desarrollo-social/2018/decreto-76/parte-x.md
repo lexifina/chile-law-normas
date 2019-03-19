@@ -1,0 +1,4 @@
+1° Nómbrase, a contar del 26 de octubre de 2018, y por un período de tres años, a doña María Ximena Rivas Asenjo, RUN N° 9.092.983-6, en el cargo de Directora Nacional del Servicio Nacional de la Discapacidad, en calidad de titular, grado 1C de la Escala Única de Remuneraciones de dicha repartición.
+2° Por razones de buen servicio, el nombramiento de la señora María Ximena Rivas Asenjo producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3° La Sra. María Ximena Rivas Asenjo, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 55%.
+4° El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-07-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Servicio Nacional de la Discapacidad.
