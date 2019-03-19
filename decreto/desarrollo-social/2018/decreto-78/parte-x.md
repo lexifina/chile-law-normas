@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 1 de diciembre de 2018, la renuncia voluntaria presentada por don Jorge Claudio Retamal Rubio, RUN. N°10.941.561-8, Profesional, en el cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
+3°.- Rebájese el menor gasto que demande el cumplimiento del presente acto administrativo a la Partida 21, Capítulo 06, Programa 01, Subtítulo 21 "Gastos en Personal" del presupuesto vigente de la Corporación Nacional de Desarrollo Indígena para el año 2018.
