@@ -322,7 +322,7 @@ Dosis Tiempo de exposición Temperatura
 alternativa, que la partida proviene de un área o país libre de una plaga
 8. Los envíos deberán venir embalados en envases cerrados, desde el país de origen que no permitan la exposición de la mercadería al medio ambiente, factibles de ser sellados y resistentes a la manipulación.
 9. Las siguientes especies no requerirán declaraciones adicionales en el Certificado Fitosanitario para su ingreso al país:
-VER DIARIO OFICIAL DE 11.11.2002, PAGINA 4
+.
 10. Los géneros o especies no incluidas en esta resolución, así como el material de reproducción que presente modificaciones o manipulaciones genéticas requerirán para su ingreso de un permiso de importación específico para la especie y el origen, emitido por el Departamento de Protección Agrícola, en el que se establecerá las declaraciones adicionales y las condiciones de ingreso.
 11. Derógase la resolución N° 2.465 de 1996 y sus modificaciones.
 12. La presente resolución entrará en vigencia 60 días después de su publicación en el Diario Oficial
