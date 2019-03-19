@@ -1,0 +1,5 @@
+I. Desígnase, de conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley N° 19.882, a contar de la fecha de este acto administrativo, a doña María Elena González Plitt, RUT N° 9.409.301-5, sicóloga, en el cargo de Secretaria General del Consejo de Rectores de las Universidades Chilenas (CRUCh), Directivo grado 4° EUR, con residencia en Santiago, del primer nivel jerárquico de Alta Dirección Pública.
+II. La anterior designación será por un periodo de tres años, de conformidad a lo establecido en el inciso segundo, del artículo quincuagésimo séptimo, de la ley N° 19.882.
+III. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+IV. Tendrá derecho a percibir un 40% de asignación de Alta Dirección Pública, de conformidad al decreto N° 538, de 2011, del Ministerio de Hacienda.
+V. El gasto que demande el presente decreto se imputará a la Partida 09, Capítulo 13, Programa 01, Subtítulo 21, Glosa 01, de gastos del Personal del Consejo de Rectores de las Universidades Chilenas (CRUCh).
