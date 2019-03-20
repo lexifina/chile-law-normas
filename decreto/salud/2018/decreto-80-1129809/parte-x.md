@@ -1,0 +1,1 @@
+1º. Declara desierto el proceso de designación del cargo de Director/a del Servicio de Salud Iquique, grado 2º EUS de la Planta Directiva del citado Organismo.
