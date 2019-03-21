@@ -1,0 +1,3 @@
+Artículo segundo: Mediante resolución exenta N° 341 de 21 de enero de 2019, se resolvió reconocer el título de "Médico" a don Mario Fernando Montesdeoca Yánez, Pasaporte N° 0911263689, titulado con fecha 9 de agosto de 2012 de la Universidad de Guayaquil. Debido a una casual inobservancia en la redacción del referido acto administrativo, uno de sus apellidos fue escrito de manera incorrecta, figurando como "Montesdeoca Yañez" en lugar de "Montesdeoca Yanez", error que debe ser rectificado por este Servicio.
+Resuelvo:
+Rectifíquese el N° 9 del listado señalado en el artículo primero de la resolución exenta N° 341, de 21 de enero de 2019 , en la parte que dice "Montesdeoca Yañez", debiera decir "Montesdeoca Yanez".
