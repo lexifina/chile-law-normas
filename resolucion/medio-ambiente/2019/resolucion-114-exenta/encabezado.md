@@ -1,0 +1,10 @@
+APRUEBA ANTEPROYECTO DE REVISIÓN DE LAS NORMAS DE EMISIÓN APLICABLES A VEHÍCULOS MOTORIZADOS LIVIANOS
+Núm. 114 exenta.- Santiago, 13 de febrero de 2019.
+Vistos:
+Lo dispuesto en la ley N°19.300, sobre Bases Generales del Medio Ambiente; lo prescrito en el DS. N°38 de 2012, del Ministerio del Medio Ambiente, que aprueba el Reglamento Para la Dictación de Normas de Calidad Ambiental y de Emisión; los demás antecedentes que constan en el expediente público respectivo y lo dispuesto en la resolución N° 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+Que por DS. N°211 de 1991, del Ministerio de Transportes y Telecomunicaciones, se estableció la norma de emisión aplicable a vehículos motorizados livianos;
+Que dicha norma de emisión ha sido modificada por el DS. N° 280 de 1991 (D.O. 14.02.1992), por el DS. N° 39 de 1992 (D.O. 14.05.92), por el DS. N° 150 de 1992 (D.O. 25.08.1992), por el DS. N° 269 de 1992 (D.O. 13.02.1993), por el DS. N° 145, de 1994 (D.O. 30.07.1994), por el DS. N° 205 de 1998 (D.O. 27.10.1998) y por el DS. N° 96 de 1999 (D.O. 04.09.1999), todos del Ministerio de Transportes y Telecomunicaciones; por el DS. N° 20 de 2001 (D.O. 12.04.2001), por el DS. N° 58 de 2003 (D.O. 29.01.2004), ambos del Ministerio Secretaría General de la Presidencia de la República; por el DS. N° 103 de 2003 (D.O. 15.09.2000), y por el DS. N° 95 de 2005 (D.O. 31.08.2005), ambos del Ministerio de Transportes y Telecomunicaciones; por el DS. 66 de 2009, del Ministerio Secretaría General de la Presidencia de la República (D.O. 16.04.2010) y por el DS. N° 29 de 2012 del Ministerio del Medio Ambiente;
+Que el Reglamento que fija el procedimiento para la dictación de normas de calidad ambiental y de emisión, DS. N° 38, de 2012, del Ministerio del Medio Ambiente, dispone en su artículo 17 que, elaborado el anteproyecto de norma, se dictará la resolución que lo apruebe y lo someterá a consulta, y
+Que mediante resolución exenta N°354, de 10 de mayo de 2018, del Ministerio del Medio Ambiente, publicada en el Diario Oficial el 17 de mayo de 2018, se dio inicio a la etapa de elaboración del presente anteproyecto,
+Resuelvo:
