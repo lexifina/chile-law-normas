@@ -1,1 +1,0 @@
-Quinto.- La estructura orgánica y funcional del Departamento Jurídico de la Dirección del Trabajo que por la presente resolución exenta se establece y sistematiza, comenzará a regir a contar del 2 de mayo de 2014.
