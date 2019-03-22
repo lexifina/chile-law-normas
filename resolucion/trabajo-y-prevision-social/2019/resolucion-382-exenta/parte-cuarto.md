@@ -1,0 +1,1 @@
+Cuarto: La estructura orgánica y funcional del Departamento Jurídico de la Dirección del Trabajo y Fiscalía que por la presente resolución exenta se establece y sistematiza, comenzará a regir a contar del 1 de abril de 2019.
