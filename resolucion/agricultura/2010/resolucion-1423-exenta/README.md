@@ -1,6 +1,6 @@
 # Resolución 1423 EXENTA de 2010, Ministerio de Agricultura: ESTABLECE REQUISITOS FITOSANITARIOS PARA LA IMPORTACIÓN DE FRUTAS, PLANTAS Y PARTES DE PLANTAS HOSPEDERAS DE Epiphyas postvittana, PROCEDENTES DE LOS ESTADOS DE CALIFORNIA Y HAWAII DE ESTADOS UNIDOS DE NORTEAMERICA, DEROGA RESOLUCIÓN Nº 2.358, DE 2008 Y COMPLEMENTA LAS RESOLUCIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1011756&idVersion=2012-04-23>
-- Date: 2012-04-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de abril de 2012 (2012-04-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1011756&idVersion=2019-03-22>
+- Date: 2019-03-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de marzo de 2019 (2019-03-22))
 - Text layer: html
 - Units: full text (no article headings found)
