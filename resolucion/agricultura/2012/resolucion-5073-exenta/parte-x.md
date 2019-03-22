@@ -1,4 +1,4 @@
-Establécense los siguientes requisitos fitosanitarios de importación para plantas, estacas o ramillas de Prunus serrulata y Pyrus communis, y para estacas sin enraizar de Vitis candicans, V. champini, V. cinerea, V. riparia, V. rufotomentosa, V. rupestris y Vitis (=Muscadinia) rotundifolia, procedentes de Estados Unidos de Norteamérica:
+Establécense los siguientes requisitos fitosanitarios de importación para plantas, estacas o ramillas de Prunus serrulata y Pyrus communis, procedentes de Estados Unidos de Norteamérica:
 1. El envío deberá venir amparado por un Certificado Fitosanitario del USDA/APHIS, en el que consten las siguientes declaraciones adicionales:
 1.1. El material procede de un programa de producción
 bajo certificación oficial o de Viveros o Centros
@@ -33,4 +33,4 @@ higroscópicos, de acuerdo a normativa vigente.
 6. Si el material proviene de Centros Reconocidos Oficialmente por el Servicio Agrícola y Ganadero, deberá cumplir con lo establecido en las normativas de este Servicio que regulan el reconocimiento de centros de producción para exportar material de propagación de especies vegetales a Chile, indicándose además, en la sección correspondiente del Certificado Fitosanitario la siguiente declaración adicional:
 "El envío procede de (nombre del Centro), el cual ha sido Oficialmente reconocido hasta (fecha de vigencia) por resolución Nº (número de resolución de reconocimiento del Centro), de fecha (fecha)".
 7. Para los Materiales Modificados Genéticamente por Biotecnología Moderna, el importador deberá declarar su condición genética y cumplir con las normativas del Servicio Agrícola y Ganadero, que establecen los requisitos para la internación e introducción al medio ambiente de estos materiales.
-8. Si los envíos están compuestos por híbridos interespecíficos que deriven de especies del género Vitis o Prunus, que estén reguladas en esta resolución u otra normativa vigente, deberán cumplir con las declaraciones adicionales y requisitos fitosanitarios correspondientes a cada especie parental.
+8. Si los envíos están compuestos por híbridos interespecíficos que deriven de especies del género Prunus, que estén reguladas en esta resolución u otra normativa vigente, deberán cumplir con las declaraciones adicionales y requisitos fitosanitarios correspondientes a cada especie parental.
