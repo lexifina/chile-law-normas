@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Felipe Ward Edwards, Ministro de Bienes Nacionales.- Cecilia Pérez Jara, Ministra Secretaria General de Gobierno.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Ud., Alejandra Bravo Hidalgo, Subsecretaria de Bienes Nacionales.
