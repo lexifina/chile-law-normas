@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese la presente resolución en el sistema de información www.mercadopublico.cl, por el funcionario competente de la Sección de Compras y Licitaciones de esta Subsecretaría, una vez que esté totalmente tramitada la resolución que apruebe esta contratación directa, de acuerdo a lo dispuesto en el artículo 57 letra d) N°2 del reglamento de la ley N° 19.886.
