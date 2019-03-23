@@ -529,3 +529,11 @@ Municipalidad de Cerro Navia,
 respecto de situaciones
 de emergencia que ocurran
 en dicha comuna.
+1461 Fono Emergencia La recepción de llamadas
+Peñalolén atendidas por personal del
+Área de Emergencias y
+Seguridad Pública de la
+Municipalidad de Peñalolén,
+respecto de situaciones de
+emergencia que ocurran en
+dicha comuna.
