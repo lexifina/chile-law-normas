@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no previsto en los términos técnicos de referencia del artículo precedente, rija lo establecido en las condiciones técnicas y administrativas, sólo en lo que corresponda, de las bases de la licitación pública N° 1725-119-LQ18, aprobadas por resolución exenta N° 1.631, de 2018, de esta Subsecretaría.
