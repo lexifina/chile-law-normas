@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 26 de noviembre de 2018, la renuncia presentada por el señor Marcelo Alejandro Cañipa Zegarra, RUT 13.862.815-9, Directivo de Exclusiva Confianza, Planta, grado 4º EUS, con residencia en Arica, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Arica y Parinacota.
+2. Establécese que el señor Marcelo Alejandro Cañipa Zegarra no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que por razones impostergables de buen servicio, el presente acto entrará en vigencia desde su dictación, sin esperar su total tramitación.
