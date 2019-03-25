@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 22 de octubre de 2018, la renuncia presentada por el señor Francisco José Escobar Toro, RUT 16.822.263-7, Directivo de Exclusiva Confianza, Planta, Grado 5º EUS, con residencia en Copiapó, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Atacama.
+2. Establécese que el señor Francisco José Escobar Toro no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que por razones impostergables de buen servicio, el presente acto entrará en vigencia desde su dictación, sin esperar su total tramitación.
