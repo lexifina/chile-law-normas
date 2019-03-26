@@ -1,0 +1,16 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS, BONO DE INTEGRACIÓN SOCIAL Y BONO POR CAPTACIÓN DE SUBSIDIOS, PARA EL PROYECTO "LOTEO MONTE DARWIN", CÓDIGO 131401, SELECCIONADO EN EL LLAMADO A PRESENTACIÓN DE PROYECTOS HABITACIONALES, PARA EL SUBSIDIO HABITACIONAL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL DS Nº 19 (V. Y U.), DE 2016
+Núm. 394 exenta.- Punta Arenas, 15 de marzo de 2019.
+Visto:
+a) Lo dispuesto en el DS Nº 19 (V. y U.), que regula el Programa de Subsidio Habitacional de Integración Social y Territorial de Vivienda y Urbanismo de 2016;
+b) La resolución exenta Nº 4.420 (V. y U.), de 2016, publicada en el Diario Oficial el 21 de julio 2016, que dispuso el llamado a Presentación de Proyectos Habitacionales, para el Subsidio Habitacional Programa de Integración Social y Territorial DS Nº 19 (V. y U.), de 2016, para Proyectos de Integración Social;
+c) La resolución exenta Nº 7.171 (V. y U.), de 2016, publicada en el Diario Oficial del 14 de noviembre de 2016, que aprobó los proyectos seleccionados del llamado a presentación de proyectos habitacionales del Programa de Integración Social y Territorial DS Nº 19 (V. y U.), de 2016;
+.
+d) La resolución exenta Nº 2.805, de fecha 23/12/2016, que aprueba convenio con la entidad desarrolladora "Consorcio Ebco-Ecommsa S.A." de fecha 06/12/2016 y el Servicio de Vivienda y Urbanización Región de Magallanes y de la Antártica Chilena, para ejecución del Proyecto de Integración Social y Territorial DS Nº 19 de Vivienda y Urbanismo del año 2016, individualizado en el visto c) de la presente resolución;
+e) La Recepción Municipal Definitiva de Obras de Edificación Nº 201, de fecha 31/12/2018, de la DOM de la Ilustre Municipalidad de Punta Arenas, por un total de 140 soluciones habitacionales, del proyecto "Loteo Monte Darwin" de la Comuna de Punta Arenas;
+f) El memorándum Nº 61, de fecha 12/03/2019, del Departamento Técnico de este Serviu Regional, que adjunta Informe Técnico de verificación de obras ejecutadas, respecto al proyecto aprobado por la resolución exenta citada en el visto c) de la presente resolución;
+g) Las facultades que me confieren el DS Nº 355, de 1976, resolución exenta RA 272/726/2017, ambos de Vivienda y Urbanismo.
+Considerando:
+a) Las reservas de 37 familias vulnerables a la fecha de la recepción municipal, efectuadas en el proyecto singularizado en el visto c) de la presente resolución, que representa un 26,43% de las viviendas del proyecto, conforme a las personas individualizadas en la nómina adjunta, que forma parte integrante de esta resolución, por lo que el proyecto cumple con el porcentaje mínimo de familias vulnerables exigido.
+b) Las reservas 17 familias sectores medios, beneficiarias del Programa de Subsidio Habitacional indicado en el Art. 2º letra d) del DS Nº 19 (V. y U.), de 2016, efectuadas hasta la fecha de la recepción municipal del proyecto singularizado en visto c) de la presente resolución, que corresponde a un 12,14%, de las viviendas del proyecto, conforme a las personas individualizadas en la nómina adjunta, que forma parte integrante de esta resolución. El total de los subsidios captados corresponde a 38,57%.
+c) Las postulaciones de 81 familias de sectores medios, efectuadas hasta la fecha de la recepción municipal del proyecto singularizado en el visto d) de esta resolución, dicto la siguiente:
+Resolución:
