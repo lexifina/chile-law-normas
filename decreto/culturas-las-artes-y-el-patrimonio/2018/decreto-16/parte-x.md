@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 1º de junio de 2018, la renuncia voluntaria presentada por don Camilo Andrés Salas Sandoval, cédula nacional de identidad número 16.667.574-K, su cargo de Secretario Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región del Maule, en el que fue designado mediante decreto supremo Nº 6, en trámite, de 26 de marzo de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio .
+2.- Se deja constancia que don Camilo Andrés Salas Sandoval no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
