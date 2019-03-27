@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 9 de noviembre de 2018, a doña Kim-Fa Edith Bondi Hafon, cédula nacional de identidad Nº 16.132.541-4, abogada, como Secretaria Regional Ministerial de Energía de la Región de Atacama, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Copiapó.
+2.- Déjase presente que doña Kim-Fa Edith Bondi Hafon, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Déjase presente que la persona designada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Energía, subtítulo 21, ítem 01, asignación 001.
