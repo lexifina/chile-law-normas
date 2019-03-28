@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese en el cargo de Ministra Suplente del Tribunal de Propiedad Industrial a doña Janett Elizabeth Fuentealba Rollat, cédula nacional de identidad N° 6.138.213-5, por el periodo de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley N° 19.039 .
