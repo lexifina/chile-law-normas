@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y archívese.- Por orden del Ministro de Vivienda y Urbanismo, Evelyn Mansilla Muñoz, Secretaria Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso.
