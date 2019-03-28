@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese en el cargo de Ministra Titular del Tribunal de Propiedad Industrial, a doña Pamela Francisca Fitch Rossel, cédula nacional de identidad N° 9.668.603-K, por el periodo de 3 años, conforme a lo dispuesto en el inciso final del artículo 17 bis F de la ley N° 19.039.
