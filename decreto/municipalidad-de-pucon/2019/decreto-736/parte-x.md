@@ -1,0 +1,2 @@
+1.- Reconózcase el Uso Público y, en consecuencia, como Calle Pública, de conformidad a lo establecido en el artículo 26 del decreto ley 850 de presunción de camino Público de las calles Chiguayante y Héctor Rain (Los Castaños) en todo su ancho actual,.
+2.- Publíquese en el Diario Oficial por una vez, para que en plazo de treinta días contado desde el día de publicación, cualquier tercero interesado deduzca las reclamaciones que estime pertinentes.
