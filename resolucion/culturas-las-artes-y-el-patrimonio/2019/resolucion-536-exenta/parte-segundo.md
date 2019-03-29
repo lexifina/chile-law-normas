@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no previsto en los términos técnicos de referencia del artículo precedente, rija lo establecido en las condiciones, técnicas, y administrativas sólo en lo que corresponda, de las bases de la licitación pública Nº 1725-9-LQ19, aprobadas por resolución exenta N° 189, de 2019, de esta Subsecretaría.
