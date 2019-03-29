@@ -1,0 +1,7 @@
+RENUNCIA EMBAJADOR
+Núm. 341.- Santiago, 3 de diciembre de 2018.
+Vistos:
+La Constitución Política de la República, artículo 32 Nº 8; artículo 31, inciso 2º y 41 del DFL Nº 33 de 1979 del Ministerio de Relaciones Exteriores; el DFL 29 de 2004, del Ministerio de Hacienda; el decreto Nº 272 de 2004, del Ministerio de Relaciones Exteriores; las resoluciones Nºs. 1.600 de 2008 y 10 de 2017, de la Contraloría General de la República.
+Considerando:
+La carta de fecha 30 de noviembre de 2018 dirigida al Presidente de la República, en la cual expresa su voluntad de renuncia al cargo de Embajador 1ª Categoría Exterior, dicto el siguiente
+Decreto:
