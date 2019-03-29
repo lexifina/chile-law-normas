@@ -1,0 +1,1 @@
+1.- Reconózcase, el Uso Público, de conformidad a lo establecido en el artículo 26 del decreto ley 850 de presunción de camino público de las calles Los Hualles, Manantial y Narciso Arriagada en todo su ancho actual.
