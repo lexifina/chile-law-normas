@@ -1,0 +1,4 @@
+Adecúense y fíjense los siguientes umbrales de notificación para las letras a) y b) del artículo 48 del DL 211 :
+a) Que la suma de las ventas en Chile de los agentes económicos que proyectan concentrarse haya alcanzado, durante el ejercicio anterior a aquel en que se verifique la notificación, montos iguales o superiores a UF 2.500.000 (dos millones quinientas mil unidades de fomento).
+b) Que, en Chile, por separado, al menos dos de los agentes económicos que proyectan concentrarse hayan generado ventas, durante el ejercicio anterior a aquel en que se verifique la notificación por montos iguales o superiores a UF 450.000 (cuatrocientos cincuenta mil unidades de fomento).
+El valor de la unidad de fomento para convertir las ventas en pesos del ejercicio anterior corresponderá al valor de la unidad de fomento al 31 de diciembre del respectivo periodo.
