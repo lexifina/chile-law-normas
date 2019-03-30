@@ -1,0 +1,3 @@
+47. Deléguese: en el Gobernador Provincial de Malleco la facultad para representación extrajudicial para firma de convenio "Apoyo a los objetivos del artículo 20 de la Ley 19.253, año 2019".
+8. El gasto que irroguen los actos que se delegan en esta resolución se harán con cargo a la disponibilidad de fondos presupuestarios transferidos a cada Gobernación.
+9. El Gobernador Provincial de Malleco deberá informar mensualmente al Intendente Regional de La Araucanía, sobre las contrataciones a honorarios, los avances y estado de ejecución de los convenios delegados en ejercicio de la presente resolución.
