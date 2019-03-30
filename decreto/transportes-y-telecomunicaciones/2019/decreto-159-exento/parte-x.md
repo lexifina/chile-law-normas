@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de San Fernando, Región del Libertador General Bernardo O'Higgins, señal distintiva XQK-32, individualizada en la letra f) de los vistos, cuyo actual titular es Centro Cultural para las Comunicaciones Antivero, RUT Nº 65.129.350-2.
