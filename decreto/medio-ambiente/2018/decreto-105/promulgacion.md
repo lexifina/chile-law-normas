@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Alberto Espina Otero, Ministro de Defensa.- Emilio Santelices Cuevas, Ministro de Salud.- Antonio Walker Prieto, Ministro de Agricultura.- Ricardo Irarrázabal Sánchez, Ministro de Energía (S).
+Lo que transcribo para Ud. para los fines que estime pertinentes.- Felipe Riesco Eyzaguirre, Subsecretario del Medio Ambiente.
