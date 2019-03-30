@@ -1,0 +1,1 @@
+Artículo 1° transitorio. Mientras no sean designados los Delegados Presidenciales Regionales, de conformidad con lo dispuesto en la ley N°21.073, de 2018, las disposiciones del presente decreto que hagan referencia a dichas autoridades se entenderán referidas al intendente regional, en su calidad de órgano ejecutivo de los gobiernos regionales.
