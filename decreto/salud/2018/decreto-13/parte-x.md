@@ -1,0 +1,4 @@
+1º. Renuévase el nombramiento de D. Víctor Valenzuela Álvarez, RUN 8.729.473-0, en el cargo de Director del Servicio de Salud Arauco, grado 2 EUS, 70% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años a contar del 17 de marzo de 2018.
+2º. Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo Nº 55, del 24 de marzo de 2015, regularizado por el decreto supremo Nº 7, del 13 de abril de 2017, ambos del Ministerio de Salud.
+3º. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia, asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4º. Impútese el gasto correspondiente, al Subtítulo 21, gastos en personal, del presupuesto del Servicio de Salud Arauco.
