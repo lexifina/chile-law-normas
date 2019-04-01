@@ -1,0 +1,1 @@
+Artículo tercero.- Los exfuncionarios jubilados de la Comisión mantendrán su derecho a afiliarse al servicio de Bienestar de la institución, de conformidad a lo que disponga el reglamento a que alude el artículo 65.
