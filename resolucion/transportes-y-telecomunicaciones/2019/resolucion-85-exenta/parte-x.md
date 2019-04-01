@@ -1,0 +1,3 @@
+1. Modifíquese el punto Nº 1 de la resolución ex. Nº 545 del 24 de octubre de 2012 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Tarapacá, publicada en el Diario Oficial del 12 de diciembre de 2012, determinados los siguientes valores mínimos que deben a partir de los siguientes tipos de proyectos podrán presentar el Informe Vial Básico (IVB) mencionado en la resolución exenta Nº 511/2012 del Ministerio de Transportes y Telecomunicaciones:
+En el caso de proyectos que tienen más de un tipo de uso, se utilizará el más restrictivo, es decir, el de menor valor.
+2. La presente resolución exenta entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
