@@ -1,0 +1,4 @@
+Artículo segundo: Desígnese a las siguientes entidades gremiales y sus representantes como integrantes del Consejo Nacional Consultivo de la Empresa de Menor Tamaño, en virtud del artículo cuarto letra e) de la ley N° 20.416 y el artículo 5° del decreto 76, de 2010:
+a) Federación del Comercio Detallista y Turismo de la Región del Maule, representada por doña Valentina Bravo Ponce, cédula nacional de identidad N° 7.268.569-5.
+b) Cámara Regional de Comercio de Valparaíso (CRCP), representada por don Pier Paolo Zaccarelli Fasce, cédula nacional de identidad N° 8.334.529-2.
+Se hace presente que las entidades gremiales señaladas en el presente artículo, corresponden a las indicadas en el artículo 5° letra b) del decreto N° 76, de 2010. Esto es, entidades gremiales de idénticas características de las señaladas en el artículo primero, pero con domicilio en regiones distintas a la Metropolitana.
