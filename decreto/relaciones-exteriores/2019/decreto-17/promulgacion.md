@@ -1,0 +1,2 @@
+SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Roberto Ampuero Espinoza, Ministro de Relaciones Exteriores.- Alberto Espina Otero, Ministro de Defensa Nacional.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribo a Us. para su conocimiento.- Ricardo G. Rojas, Director General Administrativo.
