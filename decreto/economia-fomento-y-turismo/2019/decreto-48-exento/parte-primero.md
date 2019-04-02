@@ -1,0 +1,5 @@
+Artículo primero: Desígnese a las siguientes entidades gremiales y sus representantes, como integrantes del Consejo Nacional Consultivo de la Empresa de Menor Tamaño, de acuerdo a lo establecido en el artículo cuarto letra e) de la ley N° 20.416 y el artículo 5° del decreto N° 76, de 2010 , de este Ministerio:
+a) Unión Nacional de Organizaciones Gremiales de Micro, Pequeña, Mediana Empresa y Empresarios, Trabajadores por Cuenta Propia o Autónomos de Chile. UNAPYME-EMT, representada por don Juan José Medel García, cédula nacional de identidad N° 14.516.416-8.
+b) Asociación de Emprendedores de Chile, ASECH AG, representada por doña Alejandra Mustakis Sabal, cédula nacional de identidad N° 9.612.708-1.
+c) Consejo Nacional de la Micro, Pequeña y Mediana Empresa de Chile, CONAPYME, representada por Marcos Carter Bertolotto, cédula nacional de identidad N° 5.789.690-6.
+d) Confederación Gremial Nacional Unida de la Mediana, Pequeña Microindustria, Servicios y Artesanado de Chile, CONUPIA, representada por don Roberto Rojas Puga, cédula nacional de identidad N° 7.140.147-2.
