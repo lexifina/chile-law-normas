@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Libre Comercio entre la República de Chile y la República Oriental del Uruguay, suscrito en Montevideo, el 4 de octubre de 2016, el cual constituye el Acuerdo de Complementación Económica N° 73; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
