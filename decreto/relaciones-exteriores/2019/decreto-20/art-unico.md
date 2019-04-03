@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Modificación del Tratado de Libre Comercio y del Acuerdo Complementario sobre Comercio de Servicios entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito en Da Nang, República Socialista de Vietnam, el 11 de noviembre de 2017; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
