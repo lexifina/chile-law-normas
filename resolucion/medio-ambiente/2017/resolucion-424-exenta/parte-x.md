@@ -241,13 +241,13 @@ VI. Oficina Regional de Valparaíso
 VII. Oficina Regional Región Metropolitana
 VIII. Oficina Regional de O'Higgins
 IX. Oficina Regional del Maule
-X. Oficina Regional del Bío Bío
-XI. Oficina Regional de la Araucanía
-XII. Oficina Regional de Los Ríos
-XIII. Oficina Regional de Los Lagos
-XIV. Oficina Regional de Aysén
-XV. Oficina Regional de Magallanes y de la Antártica Chilena
-En las regiones de Arica y Parinacota y de la Araucanía existirá un profesional de la Superintendencia encargado de desempeñar las funciones antes detalladas, en lo que corresponda, hasta que se designe al respectivo jefe de oficina regional.
+X. Oficina Regional de Ñuble
+XI. Oficina Regional del Biobío
+XII. Oficina Regional de la Araucanía
+XIII. Oficina Regional de Los Ríos
+XIV. Oficina Regional de Los Lagos
+XV. Oficina Regional de Aysén
+XVI. Oficina Regional de Magallanes y de la Antártica Chilena
 Para el cumplimiento de las funciones aquí establecidas las oficinas regionales dependerán directamente del superintendente. No obstante, en cuanto a los aspectos técnicos, propios de la fiscalización, dependerán del jefe de la División de Fiscalización.
 Las menciones hechas a las Macrozona Norte; Macrozona Centro y Macrozona Sur deben entenderse e interpretarse de acuerdo al alcance funcional y territorial que corresponda a cada oficina regional o al encargado regional al que competa directamente la labor o tarea de que se trate.
 La delegación de facultades efectuada en los jefes de las oficinas Macro Zonales Norte y Sur deben entenderse realizadas en los jefes de las oficinas regionales de Antofagasta y Los Ríos, respectivamente.

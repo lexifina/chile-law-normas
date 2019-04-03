@@ -1,6 +1,6 @@
 # Resolución 424 EXENTA de 2017, Ministerio del Medio Ambiente: FIJA ORGANIZACIÓN INTERNA DE LA SUPERINTENDENCIA DEL MEDIO AMBIENTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1103257&idVersion=2018-05-18>
-- Date: 2018-05-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de mayo de 2018 (2018-05-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1103257&idVersion=2019-04-03>
+- Date: 2019-04-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de abril de 2019 (2019-04-03))
 - Text layer: html
 - Units: full text (no article headings found)
