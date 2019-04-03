@@ -2910,9 +2910,9 @@ TITULO 2
 NORMAS ESPECIFICAS DE VIALIDAD
 definidas en el PRCC como Estructurantes, con la indicación de sus tramos correspondientes, su jerarquía, su faja existente (esto es, ancho mínimo existente entre líneas oficiales) y faja proyectada (esto es, ancho mínimo proyectado entre líneas oficiales), y sus condiciones especiales si corresponde.
 VIAS EXPRESAS
-VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 45.
+VER DIARIO OFICIAL DE 22.04.2004 , PÁGINA 45.
 VIAS TRONCALES
-VER DIARIO OFICIAL DE 22.04.200 4, PÁGINA 45.
+VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 45.
 VIAS COLECTORAS
 VIAS DE SERVICIO
 VIAS LOCALES ESTRUCTURANTES
