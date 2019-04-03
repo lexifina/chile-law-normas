@@ -1,4 +1,0 @@
-1. Modifíquese el numeral iii) del punto resolutivo primero de la resolución exenta Nº 480, de fecha 24 de mayo de 2017 , en el sentido que se pasa a indicar a continuación:
-Donde dice: "En el jefe de la oficina regional de Los Ríos, las funciones correspondientes a las regiones de La Araucanía, Aysén del General Carlos Ibáñez del Campo y Magallanes y la Antártica Chilena", debe decir: "En el jefe de la oficina regional de Los Ríos, las funciones correspondientes a las regiones de La Araucanía y Magallanes y la Antártica Chilena".
-2. Entiéndase, para todos los efectos legales, que la presente resolución exenta forma parte integrante de la resolución exenta Nº 480, de 2017, la que subsistirá íntegramente en todo lo no modificado por ésta.
-3. Déjase constancia que, para el aseguramiento de la continuidad del servicio, el presente acto administrativo comenzará a regir de inmediato y de manera previa a su publicación en el Diario Oficial.
