@@ -1,0 +1,3 @@
+1. Determínanse para las ciudades de la Región de Valparaíso donde se ha establecido la Red Vial Básica conforme a la resolución N° 83, de 1985, del Ministerio de Transportes y Telecomunicaciones, (Valparaíso - Viña del Mar; Concón, Quilpué, Villa Alemana, San Antonio, Quillota, San Felipe, Los Andes y La Calera), los valores mínimos a partir de los cuales los siguientes tipos de proyectos podrán presentar el Informe Vial Básico (IVB) mencionado en la resolución exenta N° 511/2012, del Ministerio de Transportes y Telecomunicaciones:
+En el caso de proyectos que tienen más de un tipo de uso, se utilizará el más restrictivo, es decir, el de menor valor.
+2. La presente resolución exenta entrará en vigencia a contar de la fecha de publicación en el Diario Oficial.
