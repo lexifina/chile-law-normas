@@ -1,4 +1,4 @@
-1. Modifícase el resuelvo Nº 1 de la resolución exenta Nº 3.436 (V. y U.), de 20 de diciembre de 2017 , de esta Secretaría Ministerial de Vivienda y Urbanismo, a objeto de incorporar las siguientes copropiedades, las cuales tendrán financiamiento de subsidios y pagos de servicios de asistencia técnica, en la forma que se indica a continuación:
+1. Modifícase el resuelvo Nº 1 de la resolución exenta Nº 3.436 (V. y U.), de 20 de diciembre de 2017, de esta Secretaría Ministerial de Vivienda y Urbanismo, a objeto de incorporar las siguientes copropiedades, las cuales tendrán financiamiento de subsidios y pagos de servicios de asistencia técnica, en la forma que se indica a continuación:
 2. Modifícase el resuelvo Nº 1 de la resolución exenta Nº 3.436 (V. y U.), de 20 de diciembre de 2017, de esta Secretaría Ministerial de Vivienda y Urbanismo, en el sentido de incrementar en 720 UF la asignación por concepto de remoción de elementos con asbesto cemento del Título II, del proyecto del conjunto Claudio Arrau, copropiedad "Condominio F2", Código Rukan 65149456-7, de la comuna de Colina. En la forma que se indica a continuación:
 Donde dice:
 Debe decir:
