@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Transporte Aéreo entre el Gobierno de la República de Chile y el Gobierno de la República Cooperativa de Guyana, suscrito en Santiago, el 24 de octubre de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
