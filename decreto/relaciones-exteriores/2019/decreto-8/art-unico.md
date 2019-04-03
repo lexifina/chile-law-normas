@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Primer Protocolo Adicional al Acuerdo de Complementación Económica (ACE Nº 65), suscrito entre la República de Chile y la República del Ecuador, en Montevideo, República Oriental del Uruguay, el 28 de noviembre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
