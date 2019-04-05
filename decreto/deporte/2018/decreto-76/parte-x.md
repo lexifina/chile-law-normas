@@ -1,0 +1,2 @@
+Nómbrase, a contar del 5 de diciembre de 2018, a don Andrés Otero Klein, cédula de identidad número 14.045.086-3, en el cargo de Subsecretario del Deporte, grado C EUS, quien por razones de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01 (sueldos y sobresueldos) del Presupuesto de Entradas y Gastos de esta Institución.
