@@ -1,0 +1,5 @@
+1.- Nómbrese a don Juan Francisco Hernández Rivera, RUN 7.261.295-7, a contar del 28 de diciembre de 2018, en calidad de titular, como Director Nacional de la Dirección de Previsión de Carabineros de Chile, grado 3º de la planta directiva del citado organismo, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+2.- Déjese establecido que, don Juan Francisco Hernández Rivera, tendrá derecho a percibir una asignación de Alta Dirección Pública de un 86%.
+3.- De conformidad con lo dispuesto en el artículo quincuagésimo séptimo, inciso segundo, de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años, contados desde la fecha señalada en el numeral 1.- del presente decreto, pudiendo renovarse hasta dos veces por igual plazo.
+4.- Impútese el gasto que irrogue el presente nombramiento al ítem 15.14.01.21.01, del presupuesto de la Dirección de Previsión de Carabineros de Chile.
+5.- Remítase una copia del presente decreto a la Dirección Nacional del Servicio Civil.
