@@ -1,0 +1,3 @@
+1.- Modifíquese la resolución exenta Nº 2.844, de 2015 , que aprueba norma sobre participación ciudadana del Servicio Agrícola y Ganadero, reemplazando el artículo 7º por el siguiente:
+"Artículo 7º.- El Director Nacional del Servicio Agrícola y Ganadero realizará anualmente un proceso de Cuenta Pública Participativa, de forma presencial o virtual, con el objetivo de informar a la ciudadanía sobre la gestión realizada y recoger opiniones, comentarios, inquietudes y sugerencias sobre la misma, promoviendo el control ciudadano y la corresponsabilidad social.".
+2.- Publíquese la presente resolución en el sitio electrónico del Servicio Agrícola y Ganadero, de conformidad con lo dispuesto en el literal letra j) del artículo 7º de la ley Nº 20.285.
