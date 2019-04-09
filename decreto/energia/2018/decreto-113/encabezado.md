@@ -1,0 +1,7 @@
+OTORGA A EMPRESA ELÉCTRICA PILMAIQUÉN S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER EL PROYECTO DE GENERACIÓN DE ENERGÍA ELÉCTRICA DENOMINADO "CENTRAL HIDROELÉCTRICA LOS LAGOS", EN LAS REGIONES DE LOS RÍOS Y LOS LAGOS, PROVINCIAS DE RANCO Y OSORNO, COMUNAS DE RÍO BUENO Y PUYEHUE
+Núm. 113.- Santiago, 13 de septiembre de 2018.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en el oficio Ord. N° 9412/ACC 1937062/DOC 1715382, de 14 de mayo de 2018, complementado por el oficio Ord. N° 17320/ACC 2028242/DOC 1799439, de 17 de agosto de 2018; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en el oficio Ord. N° 9412/ACC 1937062/DOC 1715382, de 14 de mayo de 2018, complementado por el oficio Ord. N° 17320/ACC 2028242/DOC 1799439, de 17 de agosto de 2018, los cuales pasan a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley N° 19.880,
+Decreto:
