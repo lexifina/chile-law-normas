@@ -1,0 +1,1 @@
+Artículo único: Apruébase la siguiente norma técnica, que permitirá a los Certificadores o Prestadores de Servicios de Certificación, acreditados ante la Subsecretaría de Economía y Empresas de Menor Tamaño, utilizar el sistema de "ClaveÚnica", para verificar la identidad de los solicitantes de un certificado de firma electrónica avanzada. "Norma Técnica de Seguridad"
