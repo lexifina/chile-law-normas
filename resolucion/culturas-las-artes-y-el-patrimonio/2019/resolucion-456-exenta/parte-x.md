@@ -1,0 +1,3 @@
+1.- Autorízase la ejecución, durante los años 2019 y 2020, de intervenciones menores de reparación y obras provisorias en inmuebles construidos en tierra cruda, insertos en las Zonas Típicas de la Región de Coquimbo, de acuerdo a las especificaciones del documento de igual nombre, elaborado en el marco del sismo del 19 de enero de 2019, transcrito en esta resolución. Una vez ejecutadas las obras, se deberá hacer ingreso al Consejo de Monumentos Nacionales del respectivo informe de intervención.
+2.- Publíquese la presente resolución en el Diario Oficial.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Consejo de Monumentos Nacionales.
