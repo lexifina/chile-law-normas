@@ -1,0 +1,2 @@
+1. Sanciónase inclusión en nómina para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, a 30 casos sociales correspondientes a familias no damnificadas que se encuentran en situación de urgente necesidad habitacional, para integrar el Conjunto Habitacional San Lorenzo, de la comuna de Alto Hospicio, conforme a la delegación de facultades establecidas en el resuelvo 1° de la resolución exenta N° 3.974 (V. y U.), de fecha 22 de junio de 2018, a los beneficiarios que se individualizan a continuación:
+.
