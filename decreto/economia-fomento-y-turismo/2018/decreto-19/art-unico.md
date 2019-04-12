@@ -1,0 +1,1 @@
+Artículo único.- Las certificaciones y sellos de calidad otorgados de conformidad con las disposiciones establecidas en el decreto Nº 222, de 2010, del Ministerio de Economía, Fomento y Turismo, mantendrán su vigencia en los términos y plazos establecidos a la época de su otorgamiento.".
