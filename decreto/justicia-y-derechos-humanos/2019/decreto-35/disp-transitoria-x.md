@@ -1,0 +1,1 @@
+Artículo transitorio: El Reglamento Especial de Calificaciones de la Subsecretaría de Justicia que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
