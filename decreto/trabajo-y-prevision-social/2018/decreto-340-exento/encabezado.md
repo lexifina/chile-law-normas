@@ -1,0 +1,5 @@
+PROGRAMA DEL FONDO ÚNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTÍA, PARA EL EJERCICIO DEL AÑO 2019
+Núm. 340 exento.- Santiago, 31 de diciembre de 2018.
+Vistos:
+Lo dispuesto en los artículos 21 y 23 del DFL N° 150 de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1° de la ley N° 18.418 de 1985; el artículo 16 de la ley N° 19.429 de 1995; la ley N° 20.545 de 2011; la ley N° 20.743 de 2014; el artículo 1° de la ley N° 18.987, modificado por el artículo 4° de la ley N° 21.112 de 2018; en la Ley de Presupuestos del Sector Público correspondiente al año 2019; el DS N° 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución N° 1.600, de 30 de octubre de 2008; en el decreto supremo N° 413 de 2018, del Ministerio del Interior y Seguridad Pública; en el decreto supremo N° 178 de 2006; el decreto supremo N° 23 de 2018; en el decreto exento N° 57 de 2018, todos del Ministerio del Trabajo y Previsión Social, y lo informado por la Superintendencia de Seguridad Social.
+Decreto:
