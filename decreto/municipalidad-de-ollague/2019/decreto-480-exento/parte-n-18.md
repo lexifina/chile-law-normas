@@ -1,0 +1,1 @@
+Artículo N° 18: Vestuario para Escolares: Esta ayuda está dirigida a los niños y jóvenes que no cuentan con el vestuario mínimo necesario para desarrollar sus actividades escolares. Para optar a esta ayuda el beneficiario deberá estar matriculado y ser alumno regular de un establecimiento educacional de la comuna de Ollagüe.

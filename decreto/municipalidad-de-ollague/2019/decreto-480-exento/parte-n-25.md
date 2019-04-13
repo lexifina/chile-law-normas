@@ -1,0 +1,1 @@
+Artículo N° 25: Toda solicitud de Asistencia Social debe ser presentada ante el Departamento de Desarrollo Comunitario de la Ilustre Municipalidad de Ollagüe en forma personal o vía carta certificada, debiendo ser ingresada la solicitud a la oficina de partes.
