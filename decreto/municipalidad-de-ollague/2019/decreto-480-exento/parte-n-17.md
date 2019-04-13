@@ -1,0 +1,1 @@
+Artículo N° 17: Ayuda en Vestuario Infantil y Vestuario Adulto Mayor: Consiste en proporcionar vestuario básico para los niños menores de 12 años provenientes de familias en situación económica precaria y Adultos mayores en situación de vulnerabilidad.

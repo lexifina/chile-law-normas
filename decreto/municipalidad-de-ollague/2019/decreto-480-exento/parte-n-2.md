@@ -1,0 +1,1 @@
+Artículo N° 2: Se entenderá como "Ayuda Social" aquella que consiste en la asistencia directa específica dirigida a personas o grupos familiares que presenten problemas o carencias puntuales, cuya finalidad es asegurarle los medios indispensables para la sobrevivencia.

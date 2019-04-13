@@ -1,0 +1,4 @@
+Artículo N° 1°:
+a) El presupuesto municipal de Ollagüe incluirá anualmente la destinación de recursos económicos que permitan a la Ilustre Municipalidad de Ollagüe llevar a cabo diversos tipos de aportes de carácter social o Ayuda Social.
+b) El Alcalde será el administrador de los recursos destinados a la Asistencia Social, designando funcionario(a) bajo su dependencia un profesional del Departamento de Desarrollo Comunitario para evaluación y tramitación de los aportes destinados al mejoramiento de las condiciones de vulnerabilidad de los usuarios.
+c) El Departamento de Desarrollo Comunitario tendrá por función general la selección de beneficiarios y la entrega de ayudas sociales a personas de escasos recursos, o que se encuentren en estado de indigencia o necesidad manifiesta, de acuerdo a lo estipulado en el Art. N° 19 de la Ley N° 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones.
