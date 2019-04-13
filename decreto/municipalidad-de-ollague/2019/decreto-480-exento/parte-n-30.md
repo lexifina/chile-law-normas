@@ -1,0 +1,1 @@
+Artículo N° 30: La presente Ordenanza entregará en vigencia en forma indefinida a contar de la fecha de aprobación mediante el decreto exento correspondiente. Será actualizado en conformidad a la jurisprudencia de la Contraloría General de la República y las leyes que se promulguen sobre esta materia.
