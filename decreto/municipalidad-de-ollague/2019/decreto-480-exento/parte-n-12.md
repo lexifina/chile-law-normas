@@ -1,0 +1,1 @@
+Artículo N° 12: Ayuda para techumbres: Consiste en la entrega de planchas de zinc para paliar los problemas de techumbres, especialmente de dormitorio de viviendas de familias y personas en estado económico precario.
