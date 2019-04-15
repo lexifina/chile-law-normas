@@ -1,0 +1,1 @@
+1º Déjase sin efecto la resolución exenta Nº 1.522, de 24 de noviembre de 2017, del Ministerio de la Mujer y la Equidad de Género, que convocó a concurso público de ingreso a cargos vacantes de la planta profesional, técnica, administrativa y auxiliar, y que aprobó las bases respectivas.
