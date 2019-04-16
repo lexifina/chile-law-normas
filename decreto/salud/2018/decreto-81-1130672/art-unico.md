@@ -1,0 +1,1 @@
+Artículo único: Reemplácese la expresión "año siguiente a la postulación" por "año de la postulación", en el artículo 8 , literal (d), numeral i), del decreto supremo Nº 15, de 2017 del Ministerio de Salud , Reglamento para el otorgamiento de la bonificación por retiro voluntario establecida en la ley Nº 20.986.
