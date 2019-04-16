@@ -1,0 +1,1 @@
+Artículo único: Reemplácese el numeral "2023" por "2022", en el artículo 8, literal (d), numeral ii), del decreto supremo Nº 25, de 2016, del Ministerio de Salud , Reglamento para el otorgamiento de la bonificación por retiro voluntario establecida en la ley Nº 20.921.
