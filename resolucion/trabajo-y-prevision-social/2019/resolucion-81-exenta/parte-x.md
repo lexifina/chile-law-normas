@@ -1,0 +1,1 @@
+Por resolución exenta Nº 81, de 15 de marzo de 2019, el Director Nacional del Instituto de Previsión Social, dispone la Cuadragésima Cuarta Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio Ley Nº 20.874 .
