@@ -1,0 +1,1 @@
+III.- Notifíquese por el Secretario Municipal al Departamento de Tránsito y Transporte Público, a la Dirección de Concesiones y a la Dirección de Comunicaciones, sin perjuicio de su distribución correspondiente.
