@@ -1,0 +1,6 @@
+En uso de mis facultades legales:
+1. Requiérase, administrativamente a todos los ocupantes y cualquier tercera persona extraña que pudiese estar ocupando indebidamente el bien inmueble emplazado en calle Juan Cartagena Nº 166 (Ex Duarte), comuna de Cartagena, provincia de San Antonio, a fin de que restituyan en el plazo de 3 días hábiles de notificada la presente resolución el bien inmueble individualizado.
+En caso de no cumplir lo ordenado, se actuará debida y seguidamente con el auxilio de la fuerza pública, si fuere necesario y/o hubiere oposición de los actuales ocupantes, a fin de obtener la entrega del inmueble.
+2. Notifíquese, la presente resolución exenta a los moradores y ocupantes ilegales en la forma prevista en el artículo 48 letra b) de la ley 19.880, por ser indeterminado el número de los mismos.
+3. Notifíquese, al Servicio de Salud Metropolitano Oriente, para que preste colaboración y facilite los medios materiales adecuados y necesarios para la adecuada restitución y recepción del inmueble.
+4. Ofíciese, a Carabineros de Chile, prefectura de San Antonio, adjuntando la presente resolución, a fin de que preste auxilio de la fuerza pública, sólo en el evento de ser necesario conforme lo ya expresado.
