@@ -1,0 +1,1 @@
+II.- La presente Ordenanza regirá a partir de su fecha de publicación de conformidad a lo establecido en el Art. 48 a) de la ley Nº 19.880, en consecuencia publíquese el presente decreto alcaldicio en el Diario Oficial. A su vez publíquese en la página web oficial de la Municipalidad.

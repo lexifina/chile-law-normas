@@ -1,0 +1,1 @@
+I.- Establécese el siguiente tenor para la Ordenanza de Terminales de Locomoción Colectiva Interurbana de la comuna de Viña del Mar: ORDENANZA DE TERMINALES DE LOCOMOCIÓN COLECTIVA INTERURBANA DE LA COMUNA DE VIÑA DEL MAR
