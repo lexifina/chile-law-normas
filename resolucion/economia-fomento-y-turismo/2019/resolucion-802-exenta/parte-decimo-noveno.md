@@ -1,0 +1,1 @@
+Artículo décimo noveno. Coordinación de la cuenta de pago. La entidad auditora deberá informar a Sernapesca, el nombre del ejecutivo de cuenta por cada macrozona, la que tendrá la función de coordinar con el funcionario responsable los aspectos relacionados a la certificación de desembarque en cada Dirección Regional.

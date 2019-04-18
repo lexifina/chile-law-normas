@@ -1,0 +1,2 @@
+Artículo quinto. Entidades que prestan servicios de caja o de recaudación. El Servicio podrá contratar, con entidades bancarias o con otras entidades recaudadoras de pagos, el servicio de caja o recaudación.
+En ningún caso, el convenio que se formalice atribuirá el carácter de órganos de recaudación a las entidades mencionadas que presten el servicio de caja o que sean colaboradoras en la recaudación.
