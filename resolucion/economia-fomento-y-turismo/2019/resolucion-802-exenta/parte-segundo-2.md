@@ -1,0 +1,1 @@
+Segundo: Déjase sin efecto, a contar de la fecha de publicación de este acto administrativo, la resolución exenta N° 1.084, de fecha 21 de abril de 2014 , del Servicio Nacional de Pesca y Acuicultura, que establece procedimiento de recaudación y pago de los servicios de certificación de desembarque, de acuerdo con el artículo 64 E de la Ley General de Pesca y Acuicultura.
