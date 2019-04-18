@@ -1,0 +1,5 @@
+1. Modifíquese la resolución exenta Nº 514 (V. y U.), de 2018 , de la siguiente manera:
+1.1. Reemplázase la tabla inserta en el resuelvo 4., por la siguiente:
+1.2. Sustitúyase en el resuelvo 5. el guarismo "255.000" por "255.340".
+2. Apruébase la siguiente nómina complementaria de postulantes seleccionados al llamado nacional dispuesto en el número 1 de la resolución exenta Nº 514 de 2018, de este Ministerio del Programa de Subsidio de Arriendo de Vivienda regulado por el DS Nº 52 (V. y U.), de 2013, y en particular según lo establecido en sus artículos 29 y 30, cuyos postulantes se individualizan a continuación:
+3. El monto de recursos comprometidos en la selección de los postulantes que por este acto se aprueba, del total destinado al financiamiento del llamado nacional dispuesto en el número 1 de la resolución exenta Nº 514, de 2018, de este Ministerio, del Programa de Subsidio de Arriendo de Vivienda regulado por el DS Nº 52 (V. y U.), de 2013, es de 340 Unidades de Fomento, no quedando remanente de los recursos dispuestos en la resolución exenta antes indicada.
