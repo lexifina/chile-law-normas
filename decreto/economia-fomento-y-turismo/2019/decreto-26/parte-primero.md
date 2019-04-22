@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 6 de febrero de 2019, a don Matías Pinochet Aubele, cédula de identidad Nº 16.725.854-9, Abogado, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Maule, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
