@@ -1,0 +1,1 @@
+4. Archívese el presente decreto alcaldicio, los Planos y la Ordenanza en el Conservador de Bienes Raíces de Concón, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Regional Ministerial de Vivienda y Urbanismo de Valparaíso, en la Secretaría Regional Ministerial del Medio Ambiente de Valparaíso y en esta Municipalidad.
