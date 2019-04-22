@@ -1,0 +1,1 @@
+Artículo séptimo.- Las autoridades y directivos de los órganos de la Administración del Estado deberán otorgar al Comité, dentro del ámbito de sus competencias, toda la información, estudios y demás antecedentes para el adecuado cumplimiento de sus funciones.
