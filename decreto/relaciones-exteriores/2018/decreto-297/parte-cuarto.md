@@ -1,0 +1,1 @@
+Artículo cuarto.- La primera reunión del Comité se realizará dentro de los 60 días hábiles siguientes a la publicación del presente decreto en el Diario Oficial. En dicha reunión el Comité fijará las normas que regulen su funcionamiento.
