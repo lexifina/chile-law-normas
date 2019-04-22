@@ -1,0 +1,1 @@
+1. Apruébese la Modificación Nº 1 Subzona ZRM-1CS del Plan Regulador Comunal de Concón, instrumento de planificación territorial que regula el proceso de desarrollo físico y funcional para la Subzona ZRM-1CS, integrado por su Memoria Explicativa y sus estudios especiales, Estudio de Factibilidad Sanitaria, Ordenanza y Plano M01.
