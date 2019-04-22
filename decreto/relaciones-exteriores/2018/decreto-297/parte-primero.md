@@ -1,0 +1,1 @@
+Artículo primero.- Créase el Comité Asesor del Ministro de Relaciones Exteriores, denominado Comité Nacional de Facilitación del Comercio, en adelante "el Comité", cuya misión será coordinar internamente y proponer medidas para la implementación de las disposiciones del Acuerdo de Facilitación de Comercio (en adelante "el Acuerdo").
