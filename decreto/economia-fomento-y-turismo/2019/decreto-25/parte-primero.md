@@ -1,0 +1,1 @@
+Artículo primero : Nómbrase, a contar del 18 de enero de 2019, a don Ronie Fernando Navarrete Tapia, cédula de identidad Nº 13.252.036-4, Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Antofagasta, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
