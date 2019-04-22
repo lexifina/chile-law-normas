@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Roberto Ampuero Espinoza, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a US., para su conocimiento.- Carlos Cornejo Rodríguez, Director General Administrativo (S).

@@ -1,0 +1,1 @@
+Artículo octavo.- Cualquier decisión o propuesta que involucre o pueda involucrar un compromiso presupuestario no contemplado en la Ley de Presupuestos vigente al momento de su adopción, deberá contar con la conformidad escrita previa del Ministerio de Hacienda.
