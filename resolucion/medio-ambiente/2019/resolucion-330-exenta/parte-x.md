@@ -1,0 +1,4 @@
+1º Iníciase la revisión de la norma de emisión para la regulación de la contaminación lumínica, establecida en el decreto supremo Nº 43, de 2012, del Ministerio de Medio Ambiente .
+2º Fórmese un expediente para la tramitación del proceso de revisión de la referida norma.
+3º Fíjase como fecha límite para la recepción de antecedentes sobre los contenidos a revisar, el día 31 de mayo de 2019. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente, en las Secretarías Regionales Ministeriales del Medio Ambiente, o bien, en formato digital en la casilla electrónica revisionds43@mma.gob.cl habilitada para tales efectos.
+4º Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio.
