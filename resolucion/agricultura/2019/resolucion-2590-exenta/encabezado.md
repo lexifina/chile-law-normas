@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 6.383, DE 2013, QUE ESTABLECE LOS REQUISITOS PARA INGRESO DE MATERIAL VEGETAL A CUARENTENA POSENTRADA
+Núm. 2.590 exenta.- Santiago, 8 de abril de 2019.
+Vistos:
+Lo dispuesto en la Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero, la ley N° 19.342 sobre derechos de los obtentores de nuevas variedades vegetales; la ley N° 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; el decreto ley N° 3.557 de 1980, sobre Protección Agrícola; el decreto N° 510 de 2016, que habilita puertos para la importación de mercancías sujetas a revisión del Servicio Agrícola y Ganadero; el decreto N° 112 de 2018, que nombra al Director Nacional del Servicio Agrícola y Ganadero, todos del Ministerio de Agricultura; la resolución N° 1.600 de 2008, de la Contraloría General de la República, y las resoluciones N°s. 733 de 1998, 633 de 2003, 3.080 de 2003, 3.815 de 2003, 2.878 de 2004, 133 de 2005, 3.589 de 2012, 6.383 de 2013, 7.315 de 2013, 7.316 de 2013 y 7.317 de 2013, y sus modificaciones, todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero (SAG) es la autoridad nacional encargada de proteger el patrimonio fitosanitario del país.
+2. Que el Servicio está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+3. Que el SAG emitió la resolución N° 6.383 de 2013, en la que establece los requisitos para el ingreso de material vegetal a cuarentena de Posentrada.
+4. Que, con el fin de hacer más eficiente la utilización de los cubículos en donde se llevan a cabo las cuarentenas de posentrada Absolutas de la Estación Cuarentenaria Agrícola (ECA) del SAG, se ha determinado modificar la metodología de asignación de estos espacios a los usuarios, para lo cual es necesario manejar tanto la cantidad y procedencia del material vegetal importado, como la vigencia de las autorizaciones que se emiten para estos efectos.
+5. Que es necesario mantener la trazabilidad del material vegetal de propagación que ingresa y que posteriormente se comercializa en el país, a través de la denominación varietal.
+6. Que en virtud de los compromisos adquiridos por el país ante la Unión Internacional para la Protección de las Obtenciones Vegetales (UPOV), el Servicio debe velar para que se respeten los derechos de los obtentores de nuevas variedades vegetales en país.
+Resuelvo:
