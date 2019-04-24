@@ -1,1 +1,1 @@
-Artículo 11º.- El Servicio de Bienestar previo acuerdo del Consejo Administrativo, podrá concurrir al financiamiento de la celebración de Navidad de sus afiliados, siempre que sus recursos lo permitan.
+Artículo 11º.- El Servicio de Bienestar previo acuerdo del Consejo Administrativo, podrá concurrir al financiamiento de la celebración de Navidad de sus afiliados y/o del aniversario del Servicio de Bienestar; siempre que sus recursos lo permitan.
