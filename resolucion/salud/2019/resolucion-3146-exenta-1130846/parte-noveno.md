@@ -1,0 +1,1 @@
+Noveno: La vigencia de las medidas extraordinarias establecidas en el presente acto administrativo se extenderá hasta el día 30 de septiembre del año 2019, sin perjuicio de poner término anticipado en los casos previstos en el artículo 4° del decreto supremo Nº 8, de 18 de marzo de 2019.
