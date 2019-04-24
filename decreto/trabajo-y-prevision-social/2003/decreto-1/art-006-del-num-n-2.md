@@ -7,3 +7,5 @@ e) Con los intereses de los préstamos que otorga el Servicio de Bienestar a sus
 f) Con las comisiones que perciba en virtud de los convenios que celebre con terceros, para el otorgamiento de beneficios a los afiliados;
 g) Con las sumas provenientes de herencias, legados, donaciones y erogaciones voluntarias, y
 h) Con los demás bienes o recursos que el Servicio de Bienestar obtenga a cualquier título.
+i) Con aportes extraordinarios de sus afiliados en servicio activo y jubilados, monto que fijará anualmente el Consejo Administrativo en conformidad a las normas legales y reglamentarias que regulan la materia.
+j) Con el aporte mensual de sus afiliados jornada parcial en servicio activo, de hasta el 2% de sus remuneraciones imponibles para pensiones de su grado equivalente en jornada completa, porcentaje que fijará anualmente el Consejo Administrativo.
