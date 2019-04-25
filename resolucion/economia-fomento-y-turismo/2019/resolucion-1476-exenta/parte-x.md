@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.476, de 17 de abril de 2019, de esta Subsecretaría, modifica resolución Nº 762, de 2019 , de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 2, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
