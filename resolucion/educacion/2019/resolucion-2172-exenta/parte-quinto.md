@@ -1,0 +1,1 @@
+Artículo quinto: Sin perjuicio de lo anterior, notifícase a los profesionales de la educación indicados en los artículos primero y segundo de este acto de conformidad a lo previsto en el artículo 2º del decreto supremo Nº 192, de 2004, del Ministerio de Educación.
