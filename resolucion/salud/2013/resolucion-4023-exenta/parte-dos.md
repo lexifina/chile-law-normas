@@ -1,34 +1,24 @@
 Dos. Créase el Comité de Expertos para el asesoramiento al Instituto de Salud Pública de Chile en el ejercicio de su función de control sanitario de medicamentos en lo relativo al régimen de control aplicable, en adelante, indistintamente, el Comité de Expertos Asesor en Régimen de Control Aplicable o el Comité, el cual se regirá por las siguientes disposiciones:
 A. Sus funciones serán asesorar al Instituto de Salud Pública en el ejercicio de su potestad pública de determinar el régimen de control aplicable de diversas clases de productos establecida en los artículos 8 y 9 del decreto supremo Núm. 3, de 2010, del Ministerio de Salud, a través del estudio, revisión de los antecedentes y emisión de informes no vinculantes en cada uno de los procedimientos administrativos que se tramiten con tal fin, así como colaborar en otras labores que le solicite el Director del Instituto de Salud Pública o el Jefe de Departamento Agencia Nacional de Medicamentos, en la materia indicada. Las funciones que se asignan al Comité no podrán afectar ni interferir en modo alguno en las funciones que correspondan a otros órganos del Instituto sobre la materia.
-B. El Comité estará integrado por los siguientes
-funcionarios y expertos externos:
+B. El Comité estará integrado de la siguiente forma:
 B.1. Miembros permanentes:
-1) El Jefe del Subdepartamento Registro y
-Autorizaciones Sanitarias,quien será su
-coordinador Interno.
-2) Tres químico-farmacéuticos del
-Subdepartamento de Registro y
-Autorizaciones Sanitarias, uno de los
-cuales actuará como Secretario de Actas
-del Comité.
-3) Doña Tatiana Tobar Aravena, profesional
-de la Sección Certificaciones e Internaciones.
-B.2. Miembros ocasionales, citados según el producto
-que se somete a evaluación:
-4) El Jefe del Subdepartamento Alimentos y
-Nutrición del Departamento Salud Ambiental.
-5) Un profesional de área de Pesticidas,
-Cosméticos o Dispositivos Médicos, según
-corresponda.
-6) Dos profesionales del Departamento Alimentos
-y Nutrición, de la División de Políticas
-Públicas Saludables y Promoción, de la
-Subsecretaría de Salud Pública.
-7) Dos profesionales de la Unidad de Internación
-de Alimentos, del Subdepartamento Control
-Sanitario de los Alimentos, de la
-Secretaría Regional Ministerial de Salud de
-la Región Metropolitana.
+1) Jefatura del Depto. Agencia Nacional de Medicamentos, quien oficiará de coordinador interno. Se hace presente que podrá delegar esta función en cualquiera de los integrantes permanentes, debiendo constar dicha delegación en acta, especificando el periodo por el cual esta se ejercerá.
+2) Un representante de la Unidad de Régimen de Control Sanitario, designado/a por la jefatura del Depto. Agencia Nacional de Medicamentos, quien actuará además como Secretario/a de Actas del Comité.
+3) Jefatura del Subdepartamento Autorizaciones y Registro Sanitario.
+4) Jefatura del Subdepto. Alimentos y Nutrición, dependiente del Depto. Salud Ambiental.
+5) Jefatura del Depto. Dispositivos Médicos.
+6) Jefatura de la Unidad Asesoría Jurídica.
+7) Jefatura del Depto. Políticas Farmacéuticas de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, o quien esta designe.
+8) Jefatura del Depto. Alimentos y Nutrición de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, o quien esta designe.
+9) Un profesional del Depto. Alimentos y Nutrición de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, designado por la jefatura del aludido Departamento.
+10) Un representante de la División Jurídica del Ministerio de Salud.
+11) Un representante de la Unidad de Internaciones del Subdepartamento Control Sanitario de Alimentos, de la Secretaría Regional Ministerial de Salud de la Región Metropolitana.
+B.2. Miembros ocasionales, los que serán citados según el producto que se somete a evaluación:
+1) Jefatura del Subdepto. Productos Cosméticos del Depto. Agencia Nacional de Medicamentos.
+2) Jefatura de la Unidad de Plaguicidas y Desinfectantes, dependiente del Depto. Salud Ambiental.
+3) Jefatura del Departamento de Salud Ambiental de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, o quien esta designe.
+4) Un profesional del Depto. Políticas Farmacéuticas de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, que represente el área de Dispositivos Médicos, designado por su jefatura.
+5) Un profesional del Depto. Políticas Farmacéuticas de la División de Políticas Públicas Saludables y Promoción, de la Subsecretaría de Salud Pública, que represente el área de Cosméticos, designado por su jefatura.
 C. El coordinador interno del Comité estará a cargo de su conducción y contará con las atribuciones necesarias para su adecuado funcionamiento, entre las cuales se señalan las siguientes:
 1) Coordinar, dirigir, monitorear y evaluar
 el funcionamiento del Comité.
@@ -66,9 +56,7 @@ de algún miembro del Comité que sea funcionario,
 para asistir a alguna reunión será reemplazado
 en sus funciones de acuerdo con las normas de
 subrogación establecidas en la legislación
-vigente. Los miembros del Comité que sean
-funcionarios cuyo nombramiento es nominativo y
-los expertos externos no serán reemplazados.
+vigente.
 3) El quórum para sesionar será la mayoría
 absoluta de los integrantes del Comité.
 4) El quórum de acuerdos será la mayoría
