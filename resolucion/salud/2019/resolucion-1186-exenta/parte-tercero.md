@@ -1,0 +1,1 @@
+Tercero: Prohíbase, cuando la autoridad sanitaria lo estime necesario en ciudades de Curicó y Linares, la realización de actividades deportivas masivas y clases de educación física en establecimientos educacionales de cualquier nivel y actividades físicas al aire libre.
