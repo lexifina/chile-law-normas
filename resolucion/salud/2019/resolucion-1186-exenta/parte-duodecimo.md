@@ -1,0 +1,1 @@
+Duodécimo: Se informa que el texto íntegro de la presente resolución, así como planos de las superficies afectadas por la medida sanitaria y polígonos respectivos, pueden ser consultados en la página web de esta Secretaría Regional Ministerial de Salud: http://seremi7.redsalud.gov.cl.

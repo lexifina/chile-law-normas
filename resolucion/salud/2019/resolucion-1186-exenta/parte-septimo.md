@@ -1,0 +1,1 @@
+Séptimo: Infórmese a la población de las comunas de Curicó y Linares de las presentes prohibiciones, restricciones y medidas a través de los medios de comunicación masiva y diarios de circulación local, sin perjuicio de su publicación en el Diario Oficial.
