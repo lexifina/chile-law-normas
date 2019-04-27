@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de tres meses la postergación de permisos de edificación dispuesta por decreto exento Nº 1.085 de fecha 24 de julio del año 2018 , publicado en el Diario Oficial con fecha 27 de julio de 2018, correspondiente a las zonas definidas mediante los polígonos descritos en el considerando 1.- precedente.
+2.- La presente resolución deberá ser publicada por el municipio solicitante en el Diario Oficial a más tardar el último día del plazo de la postergación inicial, así como también en uno de los diarios de mayor circulación de esa comuna.
