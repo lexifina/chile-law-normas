@@ -1,0 +1,2 @@
+Resolución exenta N° 1.396, de 5 de abril de 2019, del Instituto de Salud Pública de Chile, que clasifica el producto Fábrica de Jabones como cosmético.
+El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, en el siguiente link: http://www.ispch.cl/resoluciones.-
