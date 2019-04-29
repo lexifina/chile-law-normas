@@ -1,0 +1,1 @@
+Artículo primero: Déjese sin efecto la resolución exenta Nº 5, de 2017 , que delega facultad de firmar "por orden del Secretario Ejecutivo de la Comisión Nacional de Energía" actos administrativos en materia de la ley Nº 20.285, sobre Acceso a la Información Pública, por las razones señaladas en la parte considerativa de este acto administrativo.
