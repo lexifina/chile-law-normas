@@ -1,0 +1,1 @@
+Artículo único: Apruébase el procedimiento para la aplicación del "Convenio de Reconocimiento Mutuo de Títulos Profesionales y Grados Académicos de Educación Superior entre la República de Chile y la República del Ecuador", que se indica a continuación:
