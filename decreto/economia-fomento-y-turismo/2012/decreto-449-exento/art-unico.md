@@ -2,4 +2,4 @@ Artículo único: Fíjase el siguiente orden de subrogación para el cargo de Di
 a) Primer Subrogante: Fiscal.
 b) Segundo Subrogante: Subdirector de Desarrollo.
 c) Tercer Subrogante: Subdirector de Marketing.
-d) Cuarto Subrogante: Subdirector de Estudios.
+d) Cuarto Subrogante: Subdirector Administrativo.
