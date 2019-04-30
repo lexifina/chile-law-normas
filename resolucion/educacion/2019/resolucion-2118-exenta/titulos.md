@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Procedimiento para la Aplicación del "Acuerdo de Reconocimiento Mutuo de Títulos Profesionales y Licenciaturas y Títulos de Grado Universitarios entre la República de Chile y la República de Argentina", que se indica a continuación:
