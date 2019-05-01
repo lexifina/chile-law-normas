@@ -1,5 +1,0 @@
-TÍTULO II
-DE LA ACREDITACIÓN DE ORIGEN LEGAL DURANTE EL TRASLADO DE RECURSOS HIDROBIOLÓGICOS O SUS PRODUCTOS DERIVADOS
-Para acreditar el origen legal de un recurso hidrobiológico durante el traslado de éste, se deberá presentar la Declaración de Operación correspondiente al origen del recurso (desembarque, comercialización, cosecha o producción) y el o los documentos tributarios pertinentes.
-En los casos en que se trasladen recursos o productos provenientes de un Agente Comercializador o Elaborador, la Declaración de Operación que se presentará con fines de acreditar el origen legal corresponderá a la Declaración de Egreso, en el caso del Comercializador y a la Declaración de Egreso del Producto, en el caso de la Planta Elaboradora.
-Sin perjuicio de lo anterior, la presentación de las Declaraciones de Operación mencionadas en los párrafos precedentes no será necesaria cuando, con antelación al traslado del recurso o producto derivado, se hubiere ejecutado el procedimiento de Visación a que se refiere el Acápite IV de la presente Resolución, en cuyo caso sólo se exigirá la presentación del o los documentos tributarios de traslado, debidamente visados.
