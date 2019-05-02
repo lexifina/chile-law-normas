@@ -1,0 +1,1 @@
+Artículo cuarto.- Increméntese, durante el año 2019, la dotación máxima de personal de la Comisión para el Mercado Financiero en el número de funcionarios traspasados conforme a lo dispuesto en el artículo 3º del presente decreto con fuerza de ley.
