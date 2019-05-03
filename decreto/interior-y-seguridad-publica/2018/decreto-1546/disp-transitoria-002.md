@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Mientras no asuman los Gobernadores Regionales electos, conforme a la disposición vigésimo octava transitoria de la Constitución Política de la República, las normas que establece este reglamento referidas a la Delegación Presidencial Provincial de Isla de Pascua serán aplicables a la Gobernación de la Provincia de Isla de Pascua.
