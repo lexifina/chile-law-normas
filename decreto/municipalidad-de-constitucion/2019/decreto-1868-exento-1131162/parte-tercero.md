@@ -1,0 +1,1 @@
+Tercero: Remítase copia oficial del presente Decreto y Memoria Explicativa a la Secretaria Ministerial de Vivienda y Urbanismo de la Región del Maule, y a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo.
