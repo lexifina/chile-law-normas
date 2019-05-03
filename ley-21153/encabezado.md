@@ -1,0 +1,4 @@
+LEY NÚM. 21.153
+MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR EL DELITO DE ACOSO SEXUAL EN ESPACIOS PÚBLICOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al proyecto de ley originado en mociones refundidas, la primera del diputado Leopoldo Pérez Lahsen, de la diputada Alejandra Sepúlveda Orbenes, de los diputados Alejandro Santana Tirachini y Matías Walker Prieto, de las exdiputadas Clemira Pacheco Rivas y Karla Rubilar Barahona, y de los exdiputados Pedro Browne Urrejola, Rojo Edwards Silva, Nicolás Monckeberg Díaz y David Sandoval Plaza; y la segunda de las diputadas Camila Vallejo Dowling, Daniella Cicardini Milla, Loreto Carvajal Ambiado, Marcela Sabat Fernández y Karol Cariola Oliva, de los diputados Giorgio Jackson Drago, Gabriel Boric Font y Vlado Mirosevic Verdugo, y de las exdiputadas Karla Rubilar Barahona y Yasna Provoste Campillay,
+Proyecto de ley:
