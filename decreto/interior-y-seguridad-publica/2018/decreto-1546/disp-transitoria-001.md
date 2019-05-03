@@ -1,0 +1,1 @@
+Artículo primero transitorio. Durante el plazo de un año, contado desde la publicación del presente Reglamento en el Diario Oficial, se considerará como establecimiento autorizado para prestar servicios de alojamiento turístico a aquellos que estén inscritos en el registro que lleva la Oficina Provincial de Rapa Nui de Sernatur.
