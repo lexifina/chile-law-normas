@@ -1,0 +1,1 @@
+Segundo: Increméntese en un 30% el Coeficiente de Ocupación de Suelo para la zona Z4-1, inserta en Z4, de manera que en la Ordenanza Local del Plan Regulador Comunal en donde señala un 30% para vivienda y un 20% para equipamiento, debe indicar un 39% para vivienda y un 26% para equipamiento.
