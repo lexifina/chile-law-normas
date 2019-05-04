@@ -1,0 +1,3 @@
+1. Trasládase al señor Gustavo Nelson Ayares Ossandón (RUN N° 6.069.159-2), Embajador 1ª Categoría Exterior, para que preste servicios como Embajador de Chile ante el Gobierno de Indonesia, desde el 15 de noviembre de 2018, fecha a contar de la cual deja de desempeñar funciones como Embajador de Chile ante el Gobierno de Japón.
+2. La persona indicada continuará rindiendo la fianza establecida en el artículo 68 de la ley N° 10.336.
+3. El funcionario contará con firma electrónica avanzada o simple, según corresponda, para firmar el informe mensual de la rendición de cuentas, conforme a lo señalado en la resolución N° 30, de 2015, de la Contraloría General de la República.
