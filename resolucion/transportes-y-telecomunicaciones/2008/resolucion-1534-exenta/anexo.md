@@ -537,3 +537,17 @@ Municipalidad de Peñalolén,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
+1462 Fono Emergencia
+Molina La recepción de
+llamadas atendidas
+por un Operador(a)
+de la Dirección
+de Seguridad Pública
+de la Ilustre
+Municipalidad de
+Molina, respecto de
+situaciones de
+seguridady/o
+emergencia ciudadana
+que ocurran en dicha
+comuna.
