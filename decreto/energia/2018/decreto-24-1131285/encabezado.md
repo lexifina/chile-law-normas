@@ -1,0 +1,10 @@
+APRUEBA ESTATUTOS DE LA EMPRESA NACIONAL DEL PETRÓLEO Y DEROGA DECRETO SUPREMO Nº 1.208, DE 1950, DEL MINISTERIO DE ECONOMÍA Y COMERCIO
+Núm. 24.- Santiago, 1 de febrero de 2018.
+Visto:
+Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; en el decreto con fuerza de ley Nº 1, de 1986, del Ministerio de Minería, que fija el texto refundido, coordinado y sistematizado de la ley Nº 9.618, que crea la Empresa Nacional del Petróleo; en la ley N° 21.025, que establece un nuevo gobierno corporativo de la Empresa Nacional del Petróleo; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y
+Considerando:
+1. Que, la ley Nº 21.025 introdujo una serie de modificaciones al decreto con fuerza de ley Nº 1, de 1986, del Ministerio de Minería, que fija el texto refundido, coordinado y sistematizado de la ley Nº 9.618, que crea la Empresa Nacional del Petróleo, en adelante e indistintamente "ENAP", en orden a modernizar esa empresa, dotándola de un nuevo gobierno corporativo y una nueva forma de administración, que se haga cargo de la necesidad de actualización de las empresas del Estado para lograr una mejor gestión, administración y resultados.
+2. Que, dentro de las modificaciones de la ley Nº 21.025, se introdujo el nuevo artículo 12, el que dispone que los Ministerios de Energía y de Hacienda aprobarán, por decreto supremo conjunto, expedido bajo la fórmula "por orden del Presidente de la República", los estatutos de la Empresa y sus modificaciones.
+3. Que, por su parte, el artículo quinto transitorio de la ya referida ley Nº 21.025, estableció que, al menos, dentro de los cuarenta y cinco días siguientes a la entrada en vigencia de esta ley se deberá dictar el decreto supremo que adapte a ella los estatutos de ENAP.
+4. Que, para dar cumplimiento a la disposición señalada en el considerando anterior, por el presente acto administrativo, se procede a aprobar los nuevos estatutos de ENAP, los cuales se ajustan a los nuevos parámetros determinados por su nueva estructura orgánico-funcional, sustentada en su nuevo gobierno corporativo.
+Decreto:
