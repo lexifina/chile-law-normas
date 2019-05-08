@@ -1,6 +1,0 @@
-# Resolución 424 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: DEJA SIN EFECTO RESOLUCIÓN Nº 7.730 EXENTA (V. Y U.), DE 2018, Y DESIGNA SUJETOS PASIVOS EN CALIDAD DE TITULARES Y SUPLENTES, DE ACUERDO A LO ESTABLECIDO EN LA LEY Nº20.730, QUE REGULA EL LOBBY Y LAS GESTIONES QUE REPRESENTEN INTERESES PARTICULARES ANTE LAS AUTORIDADES Y FUNCIONARIOS
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1128552&idVersion=2019-05-08>
-- Date: 2019-05-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de mayo de 2019 (2019-05-08))
-- Text layer: html
-- Units: full text (no article headings found)
