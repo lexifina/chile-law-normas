@@ -1,0 +1,1 @@
+Artículo 3º transitorio. En tanto no se determinen las remuneraciones para los directores de la Empresa, de conformidad con lo dispuesto en el artículo 21 de estos estatutos, los directores percibirán las remuneraciones que se establecen en el artículo cuarto transitorio de la ley Nº 21.025.".
