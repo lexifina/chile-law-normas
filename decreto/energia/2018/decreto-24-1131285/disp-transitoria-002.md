@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Mientras no se encuentre constituido el directorio de la Empresa de acuerdo a lo dispuesto en la modificación introducida por el numeral 2) del artículo 1º de la ley Nº 21.025, su administración continuará radicada en el directorio nombrado a la fecha de entrada en vigencia de la ley, con exclusión del Ministro de Energía.
