@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro de noventa días hábiles siguientes a la publicación de este Reglamento, el Instituto Nacional de Deportes de Chile, en adelante "el Instituto", remitirá al Ministerio un registro histórico con todos los antecedentes administrativos de los premios ya otorgados y de las actas de las sesiones de la Comisión que participó en la decisión correspondiente.
