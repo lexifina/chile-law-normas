@@ -19,14 +19,16 @@ Nº Chassis : KPTG0B1FS9P271711
 Patente : BSXD.35-8
 Usuario : Vehículo de respaldo señora Ministra.
 Vehículo de reemplazo o respaldo del Sr. Subsecretario de Agricultura
-Tipo vehículo : Station Wagon
+Vehículo : Station Wagon
 Marca : Hyundai
-Modelo : Tucson GLS 2.7
-Color : Plateado
-Año : 2008
-Nº motor : G6BA6546672
-Nº chasis : KMHJN81DP7U594102
-Patente : BLJJ 55-5
+Modelo : Santa Fe CRDI 5P 4x4 2.2 AT
+N° Motor : D4HBJU885044
+Año : 2019
+Chassis : KMHS381CDKU121770
+Color : Gris Grafito
+Patente : LB SF. 56-5
+Asignado : Gabinete Sr/a Subsecretario/a
+Ciudad : Santiago.
 Vehículo en comodato del Servicio Agrícola y Ganadero en la Subsecretaría de Agricultura, resolución Nº 2.208, de 2007, de esa institución
 Tipo vehículo : Automóvil
 Marca : Hyundai
