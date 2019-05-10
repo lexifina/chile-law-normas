@@ -1,2 +1,8 @@
 Artículo 46
-Los estudios de Tránsito que evalúen el impacto sobre la vialidad circundante a que se refiere el Artículo 2.4.3. de la Ordenanza General de Urbanismo y Construcciones, Estudios de Impacto sobre la Estructura Urbanística y Ambiental del Barrio a que se refiere los Artículos 4.5.4., 4.8.6. y 4.13.2., de la misma Ordenanza General, así como los estudios que sea necesario efectuar de acuerdo a lo establecido en la Ordenanza del Plan Regulador Metropolitano de Santiago, Título 7º, Capítulo 7.1, Artículo 7.1.5., deben considerar como ámbito del estudio, además de los aspectos técnicos y urbanísticos involucrados, la relación con la red vial metropolitana hasta el nivel de vías Expresas o Troncales.
+Los cuadros a continuación detallan los listados que recogen la clasificación de las vías expresas y troncales pertenecientes al Sistema Vial Metropolitano, en el área de aplicación de la presente Ordenanza, estableciéndoles como Vialidad Estructurante.
+I.- VIALIDAD METROPOLITANA
+I.1.- Vialidad Expresa del Sistema Vial Metropolitano (Vialidad Estructurante)
+.
+.
+I.2.- Vialidad Troncal del Sistema Vial Metropolitano (Vialidad Estructurante)
+. .
