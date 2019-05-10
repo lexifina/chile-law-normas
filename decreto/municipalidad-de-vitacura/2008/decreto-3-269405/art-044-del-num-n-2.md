@@ -1,2 +1,4 @@
-Artículo 44
-La Vialidad estructurante del Área Urbana Comunal regida por el presente Plano Regulador, está constituida por el conjunto de Avenidas, Calles y Caminos existentes o proyectadas, que corresponde a las señaladas como tales en los cuadros de Vialidad de la presente Ordenanza.
+Artículo 44 Vialidad afecta a declaratoria de utilidad pública
+Los terrenos destinados a circulaciones afectas a declaratorias a utilidad pública de conformidad al artículo 59 de la Ley General de Urbanismo y Construcciones, incluyendo aquellas definidas por el Sistema Vial Metropolitano, en el área de aplicación de la presente Ordenanza, son las siguientes:
+.
+.
