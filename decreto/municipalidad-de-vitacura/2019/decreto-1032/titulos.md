@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 34 al Plan Regulador Comunal de Vitacura "Normalización de la Vialidad y Rectificación de Usos de Suelo", que comprende la modificación de los artículos 27, 35, 44, 45, 46 y 47 de la Ordenanza Local y los planos de Usos de Suelo (lámina 2) y de Vialidad (lámina Nº 3) del PRC-Vitacura, cuyo Texto Aprobatorio es el siguiente: TEXTO APROBATORIO
