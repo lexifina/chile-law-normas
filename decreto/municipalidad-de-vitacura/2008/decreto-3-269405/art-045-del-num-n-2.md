@@ -1,5 +1,5 @@
 Artículo 45
-La Vialidad Local existente está conformada por el conjunto de Calles y Avenidas no incluidas como Expresas, Troncales o Colectoras. Sus anchos, perfiles geométricos, así como el resto de las características de estas vías, son las definidas mediante seccionales y/o proyectos de loteo según corresponda, todas las cuales privilegiarán el uso peatonal de estas áreas conforme a las disposiciones calles-vereda, contenidas en el volumen 3 "Recomendaciones para el Diseño de Elementos de Infraestructura Vial Urbana", del "Manual de Vialidad Urbana" aprobado por D.S. Nº. 12 MINVU de 1984.
-_______________________________
-(1) Modificado por Decreto Alcaldicio sección 1ª Nº
-3/2253, D.O. 08.09.04. (Modificación Nº 7)
+La Vialidad del Área Urbana Comunal regida por el presente Plan Regulador, está constituida por el conjunto de avenidas, calles y caminos existentes o proyectados, que conforman el Sistema Vial Metropolitano, clasificados como Vías Expresas y Troncales por el Plan Regulador Metropolitano de Santiago y aquellas que conforman el Sistema Vial Comunal, clasificadas por el Plan Regulador Comunal como Vías Colectoras, Locales y Pasajes, señaladas como tales en la presente Ordenanza.
+La Vialidad Estructurante regida por el presente Plan Regulador está constituida por el conjunto de avenidas y calles existentes o proyectadas expresamente señaladas como vías expresas, troncales y colectoras según los cuadros siguientes de la presente Ordenanza.
+Sobre los Cuadros detallados en los próximos artículos, aplica la siguiente simbología:
+. .
