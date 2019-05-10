@@ -1,0 +1,11 @@
+1. Prohíbase, desde el día hábil siguiente a la publicación de la presente resolución en el Diario Oficial hasta el día 13 de agosto de 2019, ambos días inclusive, la circulación de todo tipo de vehículos motorizados en ambas calzadas de calle Hochstetter, entre Av. Pedro de Valdivia y calle Argentina, y de Av. Gabriela Mistral, entre pasaje Graneros y Av. Pedro de Valdivia, ambas de la comuna de Temuco, remitiéndose estrictamente a lo señalado en el Ord. N° 332, de fecha 14 de marzo de 2019, de la I. Municipalidad de Temuco.
+2. Los vehículos motorizados, que en su trayecto tengan como vías de circulación las señaladas en el Resuelvo N° 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público deberán circular por los trazados que se detallen a continuación:
+Transporte urbano mayor de Temuco y Padre Las Casas.
+Línea 3, Sentido Poniente a Oriente
+3B Ida: Recorrido Habitual - Gabriela Mistral - Recreo - Pedro de Valdivia - Recorrido Habitual.
+Línea 9, Sentido Poniente a Oriente
+9B Retorno: Recorrido Habitual - Gabriela Mistral - Recreo - Pedro de Valdivia - Recorrido Habitual.
+3. Podrán circular excepcionalmente en los tramos señalados, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual, ubicado en dichos tramos.
+4. La empresa a cargo de las obras, deberá respetar estrictamente el periodo de cierre de las vías en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+6. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
