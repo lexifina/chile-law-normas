@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 1.724, de 2 de mayo de 2019, del Servicio Nacional de Capacitación y Empleo, se aprueba 1 Plan Formativo, con sus respectivos módulos, para acciones de capacitación ejecutadas en conformidad a la ley Nº 19.518.
