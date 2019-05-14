@@ -1,0 +1,1 @@
+Artículo primero: Delégase, en el Jefe del Departamento de Acreditación Institucional, la facultad de suscribir, anteponiendo a su firma, la fórmula "por orden del Secretario Ejecutivo de la CNA", la resolución que da inicio a los procesos de acreditación institucional.
