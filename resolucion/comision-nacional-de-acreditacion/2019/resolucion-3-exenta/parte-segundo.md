@@ -1,0 +1,1 @@
+Artículo segundo: Delégase, en el Jefe del Departamento de Acreditación de Postgrado, la facultad de suscribir, anteponiendo a su firma, la fórmula "por orden del Secretario Ejecutivo de la CNA", la resolución que da inicio a los procesos de acreditación de programas de postgrado y especialidades en el área de la salud.
