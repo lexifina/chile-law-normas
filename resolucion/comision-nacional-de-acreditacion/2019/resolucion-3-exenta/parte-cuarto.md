@@ -1,0 +1,1 @@
+Artículo cuarto: Las facultades que se delegan por la presente resolución, son sin perjuicio de las que corresponden al ejercicio propio y habitual de cada funcionario a quien se le delega tal función, respectivamente.
