@@ -1,0 +1,1 @@
+Artículo segundo: Los nuevos miembros del Consejo Directivo de la Comisión Nacional de Iniciativas Científicas para el Milenio, asumirán sus funciones a contar de la total tramitación del presente decreto supremo.
