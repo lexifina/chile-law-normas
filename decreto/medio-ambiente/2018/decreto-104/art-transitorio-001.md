@@ -1,0 +1,1 @@
+Artículo 1° transitorio. Las estaciones de monitoreo que cuentan con una resolución que las califica como EMRPG, con anterioridad a la entrada en vigencia del presente decreto, continuarán con esta calificación.
