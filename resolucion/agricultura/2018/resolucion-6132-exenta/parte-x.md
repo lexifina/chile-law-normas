@@ -124,14 +124,9 @@ i. Manejo fitosanitario reforzado: se deberá establecer e implementar un progra
 ii. En el lugar donde se dejarán las plantas se deberá cercar con malla las paredes laterales. iii. Antes de la venta, el SAG determinará si se aumenta la intensidad de muestreo para conocer situación fitosanitaria del material.
 iv. Se podrá optar por realizar el endurecimiento de las plantas en alguna zona ubicada fuera de área reglamentada, previo evaluación del SAG.
 7.3.2 Medidas fitosanitaria en planteles de plantas madres de kiwi.
-a. Podrán considerarse como plantas madres de kiwi las plantas de huertos nacionales ubicados fuera de áreas reglamentadas, que presenten un crecimiento de 4 años o más, que cuenten con diagnóstico vigente negativo a Psa y que provengan de los siguientes sistemas:
-i. Plantas de Cuarentena de Posentrada.
-Plantas de Cuarentena In Vitro: En caso de querer declarar material vitro como plantel madre, se deberá dar aviso al SAG para evaluar caso a caso cada solicitud.
-iii. Plantas juveniles de vivero.
-iv. Plantas de huertos nacionales.
-v. Plantas procedentes de otro sistema, previa evaluación de los casos por parte del SAG.
-Atendida la dispersión de la plaga, no podrán considerarse plantas madres provenientes de huertos nacionales ubicados en las regiones del Maule y Biobío.
-b. Excepcionalmente, el SAG podrá evaluar la inclusión de plantas ubicadas dentro de las áreas reglamentadas de cualquier región, si es que las plantas provienen de un programa de certificación, las que podrán presentarse con un crecimiento inferior a 4 años.
+a. Podrán considerarse como plantas madres de kiwi las plantas de huertos nacionales que presenten un crecimiento de 4 años o más, que cuenten con diagnóstico vigente negativo a Psa; y plantas procedentes de cuarentena de Posentrada (incluidas las in vitro).
+Podrán ser de plantas procedentes de otro sistema, previa evaluación de los casos por parte del SAG.
+b. Eliminado.
 c. Sobre el material que ingresa al país y que pasa por cuarentena de posentrada o que proviene de un centro internacional reconocido por el SAG, éste podrá ser considerado como material madre, pero se deberá cumplir:
 i. Si una vez ingresado el material, éste se mantiene en un vivero bajo condiciones de confinamiento, apartado de otro tipo de material de kiwi nacional, se podrá realizar propagación sin necesidad de un muestreo previo por un máximo dos años, siempre y cuando se mantengan las condiciones de confinamiento.
 ii. Si una vez ingresado el material, éste se mantiene en un vivero sin condiciones de confinamiento, apartado de otro tipo de material de kiwi nacional, se podrá realizar propagación sin necesidad de un muestreo previo por un máximo de un año.
@@ -171,4 +166,5 @@ a. Los establecimientos deberán solicitar en el SAG una autorización para obte
 a. Los laboratorios autorizados por el SAG para realizar muestreo y diagnóstico de Psa, deberán regirse por lo indicado en el instructivo técnico vigente.
 8. El incumplimiento de las medidas que se disponen será sancionado de acuerdo a lo indicado en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y según lo dispuesto en la ley Nº 18.755.
 9. Esta resolución entrará en vigencia luego de 30 días corridos desde la fecha de publicación.
-10. Derógase las resoluciones Nº 2.151 y 2.152, de 2013 , y sus modificaciones, que declara control obligatorio para la plaga "Cancro bacteriano del kiwi" causada por Pseudomonas syringae pv. actinidiae.
+10. Derógase las resoluciones Nº 2.151 y 2.152, de 2013, y sus modificaciones, que declara control obligatorio para la plaga "Cancro bacteriano del kiwi" causada por Pseudomonas syringae pv. actinidiae.
+11. Los plaguicidas autorizados para uso especial en el marco del control obligatorio de la plaga cuarentenaria Pseudomonas syringae pv. actinidiae (Psa), podrán utilizarse hasta el 31 mayo de 2020. A contar de esta fecha, los plaguicidas deberán haber obtenido la ampliación de uso, con la correspondiente incorporación del control de esta bacteria en huertos y viveros de kiwi en su etiqueta, de acuerdo al procedimiento y requerimientos establecidos en la resolución exenta Nº 1.557 de 2014 o aquella que la reemplace.
