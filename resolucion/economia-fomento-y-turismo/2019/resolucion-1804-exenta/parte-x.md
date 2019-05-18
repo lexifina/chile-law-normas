@@ -1,0 +1,2 @@
+Por resolución exenta N° 1.804, de 3 de mayo 2019, de este Servicio, se aprobó la implementación de un procedimiento de fiscalización para el recurso reineta (brama australis) en las Regiones del Maule y Biobío.
+El texto íntegro de la resolución indicada, se encuentra publicado, con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.
