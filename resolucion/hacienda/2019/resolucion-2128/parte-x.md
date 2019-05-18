@@ -1,0 +1,2 @@
+1.- Desígnase a don Pablo Ibáñez Beltrami, Subdirector Jurídico del Servicio Nacional de Aduanas, como subrogante de este Director Nacional, en calidad de miembro de la "Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas", para la Sesión N°418 del día lunes 6 de mayo de 2019.
+2.- Por razones de buen servicio, la designación de la persona antes individualizada, regirá a contar desde esta fecha, sin esperar la total tramitación de la presente resolución.
