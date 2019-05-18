@@ -534,37 +534,14 @@ IV.- Numéranse, en conformidad a lo prescrito en el inciso tercero del artícul
 21. Como Notaría, Conservador y Archivero de Quirihue, el oficio actualmente servido por don Raúl Enrique Leiva Uribe-Echeverría.
 ILTMA. CORTE DE APELACIONES DE CONCEPCIÓN
 I.- Créanse los cargos que indica:
-1. Créase un conservador con asiento en la comuna de Hualqui, para el servicio de la comuna del mismo nombre, el que tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales;
-2. Créase un conservador con asiento en la comuna de Hualpén, para el servicio de la comuna del mismo nombre, el que tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales, mientras se provee el cargo de Conservador de Hualpén que se crea por el presente decreto exento, y hasta que efectivamente entre en funciones, los Conservadores de Talcahuano mantendrán competencia sobre la comuna de Hualpén;
-3. Créase una décima primera notaría con asiento en la comuna de Concepción, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de esa ciudad;
-4. Créase una décima segunda notaría con asiento en la comuna de Concepción, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de esa ciudad;
-5. Créase una décima tercera notaría de Concepción con asiento en la comuna de Chiguayante, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Concepción;
-6. Créase una décima cuarta notaría de Concepción con asiento en la comuna de San Pedro de la Paz, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Concepción;
-7. Créase una décima quinta notaría de Concepción con asiento en la comuna de Hualqui, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Concepción;
-8. Créase una quinta notaría con asiento en la comuna de Talcahuano, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Talcahuano;
-9. Créase una segunda notaría con asiento en la comuna de Tomé, para el servicio de la comuna que constituye el territorio jurisdiccional del Juzgado de Letras en lo Civil de Tomé;
-10. Créase una tercera notaría con asiento en la comuna de Coronel, para el servicio de la comuna que constituye el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Coronel;
-11. Créase una quinta notaría con asiento en la comuna de Los Ángeles, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Los Ángeles;
+1. Créase un conservador con asiento en la comuna de Hualpén, para el servicio de la comuna del mismo nombre, el que tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales, mientras se provee el cargo de Conservador de Hualpén que se crea por el presente decreto exento, y hasta que efectivamente entre en funciones, los Conservadores de Talcahuano mantendrán competencia sobre la comuna de Hualpén;
+2. Créase una décima primera notaría con asiento en la comuna de Concepción, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de esa ciudad; y
+3. Créase una décima segunda notaría con asiento en la comuna de Concepción, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de esa ciudad.
 II.- Sepáranse los cargos que indica:
-1. Sepárase el cargo de Notario de la Décima Notaría de Concepción con asiento en la Comuna de Penco, del Cargo de Conservador de Penco, actualmente servido por don Alejandro Omar Abuter Game.
-2. Don Alejandro Omar Abuter Game, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo N° 465, de 26 de abril de 1993, del Ministerio de Justicia.
-3. El Conservador de Penco tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
-4. Sepárase el cargo de Notario de Lota, del cargo de Conservador y Archivero de Lota, actualmente servido por doña Mariana Cristina Abuter Game.
-5. Doña Mariana Cristina Abuter Game, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo N° 465, de 26 de abril de 1993, del Ministerio de Justicia.
-6. El Conservador y Archivero de Lota tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
-7. Sepárase el cargo de Notario de Cabrero, del Cargo de Conservador y Archivero de Cabrero, actualmente servido por don Ernesto Alfredo Miranda Córdova.
-8. Don Ernesto Alfredo Miranda Córdova, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo N° 465, de 26 de abril de 1993, del Ministerio de Justicia.
-9. El Conservador y Archivero de Cabrero tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
-10. Sepárase el cargo de Notario de Lebu, del cargo de Conservador y Archivero de Lebu, actualmente servido por don Luis Horacio Gillet Bebin.
-11. Don Luis Horacio Gillet Bebin, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo N° 465, de 26 de abril de 1993, del Ministerio de Justicia.
-12. El Conservador y Archivero de Lebu tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
-13. Sepárase el cargo de Notario de Cañete, del Cargo de Conservador y Archivero de Cañete, actualmente servido por don Marcel Mathieu Pommiez Ilufi.
-14. Don Marcel Mathieu Pommiez Ilufi, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo N° 465, de 26 de abril de 1993, del Ministerio de Justicia.
-15. El Conservador y Archivero de Cañete tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
-III.- Fusiónanse los cargos que indica:
-1. Fusiónase el Conservador de Hualqui con la Décimo Quinta Notaría de Concepción con asiento en la comuna de Hualqui, entendiéndose el cargo de notario conservador como un solo oficio judicial para todos los efectos legales.
-2. Mientras se provee el cargo de la Décima Quinta Notaría de Concepción con asiento en la comuna de Hualqui y Conservador de Hualqui, que se crea por el presente decreto exento, y hasta que efectivamente entre en funciones; los Conservadores de Concepción mantendrán competencia sobre la comuna de Hualqui.
-IV.- Numéranse, en conformidad a lo prescrito en el inciso tercero del artículo 400 del Código Orgánico de Tribunales, los oficios notariales que a continuación se indica, estableciéndose el siguiente listado como los cargos de notarios, conservadores y archiveros, para la Iltma. Corte de Apelaciones de Concepción:
+1. Sepárase el cargo de Notario de Cabrero, del cargo de Conservador y Archivero de Cabrero, actualmente servido por don Ernesto Alfredo Miranda Córdova.
+2. Don Ernesto Alfredo Miranda Córdova, deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo Nº 465, de 26 de abril de 1993, del Ministerio de Justicia.
+3. El Conservador y Archivero de Cabrero tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
+III.- Numéranse, en conformidad a lo prescrito en el inciso tercero del artículo 400 del Código Orgánico de Tribunales, los oficios notariales que a continuación se indican, estableciéndose el siguiente listado como los cargos de notarios, conservadores y archiveros, para la Iltma. Corte de Apelaciones de Concepción:
 1. Como Conservador de Bienes Raíces, Comercio y Archivero de Concepción, el oficio actualmente servido por don Jorge Condeza Vaccaro;
 2. Como Primera Notaría y Conservador de Minas de Concepción, el oficio actualmente servido por don Carlos Alberto Miranda Jiménez;
 3. Como Segunda Notaría de Concepción, el oficio actualmente servido por don José Gerardo Bambach Echazarreta;
@@ -573,54 +550,43 @@ IV.- Numéranse, en conformidad a lo prescrito en el inciso tercero del artícul
 6. Como Quinta Notaría de Concepción, el oficio actualmente servido por doña María Eugenia Rivera González;
 7. Como Sexta Notaría de Concepción, el oficio actualmente servido por don Mario Patricio Aburto Contardo;
 8. Como Séptima Notaría de Concepción, el oficio actualmente servido por don Ramón Octavio García Carrasco;
-9. Como Octava Notaría de Concepción con asiento en la Comuna de Chiguayante, el oficio actualmente vacante por separación de los cargos de notario y de conservador;
-10. Como Novena Notaría de Concepción con asiento en la Comuna de San Pedro de la Paz, el oficio actualmente vacante por separación de los cargos de notario y de conservador;
-11. Como Décima Notaría de Concepción con asiento en la Comuna de Penco, el oficio actualmente servido por don Alejandro Omar Abuter Game;
-12. Como Conservador de Penco, el oficio actualmente servido por don Alejandro Omar Abuter Game;
-13. Como Décima Primera Notaría con asiento en la Comuna de Concepción, el oficio actualmente vacante creado por el presente decreto exento;
-14. Como Décima Segunda Notaría con asiento en la Comuna de Concepción, el oficio actualmente vacante creado por el presente decreto exento;
-15. Como Décima Tercera Notaría de Concepción con asiento en la Comuna de Chiguayante, el oficio actualmente vacante creado por el presente decreto exento;
-16. Como Décima Cuarta Notaría de Concepción con asiento en la Comuna de San Pedro de La Paz, el oficio actualmente vacante creado por el presente decreto exento;
-17. Como Décima Quinta Notaría de Concepción con asiento en la Comuna de Hualqui y Conservador de Hualqui, el oficio actualmente vacante creado por el presente decreto exento;
-18. Como Conservador de Chiguayante, el oficio actualmente servido por doña Guacolda Elizabeth Aedo Ormeño;
-19. Como Conservador de San Pedro de la Paz, el oficio actualmente servido por Héctor Jaime Sepúlveda Quintana;
-20. Como Conservador de Bienes Raíces y Comercio de Talcahuano, el oficio actualmente servido por don Sergio Aníbal Condeza Neuber;
-21. Como Primera Notaría de Talcahuano, el oficio actualmente servido por don Omar Retamal Becerra;
-22. Como Segunda Notaría y Conservador de Minas de Talcahuano, el oficio actualmente servido por don Gastón Ariel Santibáñez Torres;
-23. Como Tercera Notaría y Archivero de Talcahuano, el oficio actualmente servido por don Juan Roberto Arias Garrido;
-24. Como Cuarta Notaría de Talcahuano con asiento en la Comuna de Hualpén, el oficio actualmente servido por don Ricardo Mauricio Salgado Sepúlveda;
-25. Como Quinta Notaría con asiento en la Comuna de Talcahuano, el oficio actualmente vacante creado por el presente decreto exento;
-26. Como Conservador de Hualpén, el oficio actualmente vacante creado por el presente decreto exento;
-27. Como Conservador y Archivero de Tomé, el oficio actualmente servido por doña Carolina Jeannette Fuentealba Madriaga;
-28. Como Primera Notaría de Tomé, el oficio actualmente vacante por separación de los cargos de notario y de conservador archivero;
-29. Como Segunda Notaría de Tomé, el oficio actualmente vacante creado por el presente decreto exento;
-30. Como Notaría, Conservador y Archivero de Florida, el oficio actualmente servido por don Ricardo Ariel Moscoso Bustamante;
-31. Como Notaría y Conservador de Santa Juana, el oficio actualmente servido por doña María Isabel González Barrientos;
-32. Como Conservador y Archivero de Lota, el oficio actualmente servido por doña Mariana Cristina Abuter Game;
-33. Como Notaría de Lota, el oficio actualmente servido por doña Mariana Cristina Abuter Game;
-34. Como Conservador y Archivero de Coronel, el oficio actualmente servido por don Nelson Silvano Gutiérrez González;
-35. Como Primera Notaría de Coronel, el oficio actualmente servido por don Juan Carlos Maturana Lepeley;
-36. Como Segunda Notaría de Coronel, el oficio actualmente servido por don René Marcelo Arriagada Basaur;
-37. Como Tercera Notaría con asiento en la Comuna de Coronel, el oficio actualmente vacante creado por el presente decreto exento;
-38. Como Conservador y Archivero de Los Ángeles, el oficio actualmente servido por don David Alberto Garretón Rodríguez;
-39. Como Primera Notaría de Los Ángeles, el oficio actualmente servido por don Luis Eduardo Solar Bach;
-40. Como Segunda Notaría de Los Ángeles, el oficio actualmente servido por don Sergio Adolfo Hernández Reeve;
-41. Como Tercera Notaría de Los Ángeles, el oficio actualmente servido por doña María Antonieta Carrillo Flores;
-42. Como Cuarta Notaría de Los Ángeles, el oficio actualmente servido por don Juan Mauricio Araneda Medina;
-43. Como Quinta Notaría con asiento en la Comuna de Los Ángeles, el oficio actualmente vacante creado por el presente decreto exento;
-44. Como Notaría y Conservador de Santa Bárbara, el oficio actualmente vacante por promoción de don Juan Mauricio Araneda Medina;
-45. Como Notaría y Conservador de Mulchén, el oficio actualmente servido por don Jaime Simón Cifuentes Villagrán;
-46. Como Notaría Conservador y Archivero de Nacimiento, el oficio actualmente vacante por promoción de don Sergio Adolfo Hernández Reeve;
-47. Como Notaría, Conservador y Archivero de Laja, el oficio actualmente servido por don Juan Antonio Puga Lozano;
-48. Como Notaría y Conservador de Yumbel, el oficio actualmente servido por doña América Sepúlveda Navarrete;
-49. Como Conservador y Archivero de Cabrero, el oficio actualmente servido por don Ernesto Alfredo Miranda Córdova;
-50. Como Notaría de Cabrero, el oficio actualmente servido por don Ernesto Alfredo Miranda Córdova;
-51. Como Conservador y Archivero de Lebu, el oficio actualmente servido por don Luis Horacio Gillet Bebin;
-52. Como Notaría de Lebu, el oficio actualmente servido por don Luis Horacio Gillet Bebin;
-53. Como Notaría, Conservador y Archivero de Arauco, el oficio actualmente servido por don Anfión Luis Enrique Podlech Romero;
-54. Como Notaría, Conservador y Archivero de Curanilahue, el oficio actualmente servido por don Néstor Alejandro Ávila Urrutia;
-55. Como Conservador y Archivero de Cañete, el oficio actualmente servido por don Marcel Mathieu Pommiez Ilufi; y
-56. Como Notaría de Cañete, el oficio actualmente servido por don Marcel Mathieu Pommiez Ilufí.
+9. Como Octava Notaría de Concepción con asiento en la comuna de Chiguayante, el oficio actualmente vacante por separación de los cargos de notario y de conservador;
+10. Como Novena Notaría de Concepción con asiento en la comuna de San Pedro de la Paz, el oficio actualmente vacante por separación de los cargos de notario y de conservador;
+11. Como Décima Notaría de Concepción con asiento en la comuna de Penco y Conservador de Penco, el oficio actualmente servido por don Alejandro Omar Abuter Game;
+12. Como Décima Primera Notaría con asiento en la comuna de Concepción, el oficio actualmente vacante creado por el presente decreto exento;
+13. Como Décima Segunda Notaría con asiento en la comuna de Concepción, el oficio actualmente vacante creado por el presente decreto exento;
+14. Como Conservador de Chiguayante, el oficio actualmente servido por doña Guacolda Elizabeth Aedo Ormeño;
+15. Como Conservador de San Pedro de la Paz, el oficio actualmente servido por Héctor Jaime Sepúlveda Quintana;
+16. Como Conservador de Bienes Raíces y Comercio de Talcahuano, el oficio actualmente servido por don Sergio Aníbal Condeza Neuber;
+17. Como Primera Notaría de Talcahuano, el oficio actualmente servido por don Omar Retamal Becerra;
+18. Como Segunda Notaría y Conservador de Minas de Talcahuano, el oficio actualmente servido por don Gastón Ariel Santibáñez Torres;
+19. Como Tercera Notaría y Archivero de Talcahuano, el oficio actualmente servido por don Juan Roberto Arias Garrido;
+20. Como Cuarta Notaría de Talcahuano con asiento en la comuna de Hualpén, el oficio actualmente servido por don Ricardo Mauricio Salgado Sepúlveda;
+21. Como Conservador de Hualpén, el oficio actualmente vacante creado por el presente decreto exento;
+22. Como Conservador y Archivero de Tomé, el oficio actualmente servido por doña Carolina Jeannette Fuentealba Madriaga;
+23. Como Notaría de Tomé, el oficio actualmente servido por don Gonzalo Esteban Míguez Núñez;
+24. Como Notaría, Conservador y Archivero de Florida, el oficio actualmente servido por don Ricardo Ariel Moscoso Bustamante;
+25. Como Notaría y Conservador de Santa Juana, el oficio actualmente servido por doña María Isabel González Barrientos;
+26. Como Notaría, Conservador y Archivero de Lota, el oficio actualmente vacante por promoción de doña Mariana Cristina Abuter Game;
+27. Como Conservador y Archivero de Coronel, el oficio actualmente servido por don Nelson Silvano Gutiérrez González;
+28. Como Primera Notaría de Coronel, el oficio actualmente servido por don Juan Carlos Maturana Lepeley;
+29. Como Segunda Notaría de Coronel, el oficio actualmente servido por don René Marcelo Arriagada Basaur;
+30. Como Conservador y Archivero de Los Ángeles, el oficio actualmente servido por don David Alberto Garretón Rodríguez;
+31. Como Primera Notaría de Los Ángeles, el oficio actualmente servido por don Luis Eduardo Solar Bach;
+32. Como Segunda Notaría de Los Ángeles, el oficio actualmente servido por don Sergio Adolfo Hernández Reeve;
+33. Como Tercera Notaría de Los Ángeles, el oficio actualmente servido por doña María Antonieta Carrillo Flores;
+34. Como Cuarta Notaría de Los Ángeles, el oficio actualmente servido por don Juan Mauricio Araneda Medina;
+35. Como Notaría y Conservador de Santa Bárbara, el oficio actualmente servido por don Rodrigo Orlando Cantuarias Costa;
+36. Como Notaría y Conservador de Mulchén, el oficio actualmente servido por don Jaime Simón Cifuentes Villagrán;
+37. Como Notaría, Conservador y Archivero de Nacimiento, el oficio actualmente servido por doña Mariana Cristina Abuter Game;
+38. Como Notaría, Conservador y Archivero de Laja, el oficio actualmente servido por don Juan Antonio Puga Lozano;
+39. Como Notaría y Conservador de Yumbel, el oficio actualmente servido por doña América Sepúlveda Navarrete;
+40. Como Conservador y Archivero de Cabrero, el oficio actualmente servido por don Ernesto Alfredo Miranda Córdova;
+41. Como Notaría de Cabrero, el oficio actualmente servido por don Ernesto Alfredo Miranda Córdova;
+42. Como Notaría, Conservador y Archivero de Lebu, el oficio actualmente servido por don Luis Horacio Gillet Bebin;
+43. Como Notaría, Conservador y Archivero de Arauco, el oficio actualmente servido por don Anfión Luis Enrique Podlech Romero;
+44. Como Notaría, Conservador y Archivero de Curanilahue, el oficio actualmente servido por don Néstor Alejandro Ávila Urrutia; y
+45. Como Notaría, Conservador y Archivero de Cañete, el oficio actualmente servido por don Marcel Mathieu Pommiez Ilufi.
 ILTMA. CORTE DE APELACIONES DE TEMUCO
 I.- Créanse los cargos que indica:
 1. Créase un conservador con asiento en la comuna de Vilcún, para el servicio de la comuna del mismo nombre, el que tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales;
