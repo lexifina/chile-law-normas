@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la resolución exenta Nº 1.676, de 2002 , y sus modificaciones, de la Subsecretaría de Telecomunicaciones, señalada en la letra c) de los Vistos, que establece las combinaciones de dígitos destinadas a indicativos de portador (YZ), en el sentido de eliminar el indicativo de portador "51".
