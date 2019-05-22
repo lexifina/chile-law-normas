@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente, desempeñará sus funciones por el período de dos años contado desde el día 10 de diciembre de 2018, de acuerdo a lo dispuesto en el artículo 4 de la ley N° 19.928 y tendrá derecho a percibir la dieta señalada en el artículo 10 de la ley N° 21.045, en caso que corresponda.
