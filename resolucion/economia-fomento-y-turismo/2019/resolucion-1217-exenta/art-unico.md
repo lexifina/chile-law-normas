@@ -1,0 +1,1 @@
+Artículo único: Fíjase como método de autenticación para la realización de los trámites en línea establecidos en el decreto Nº 52, de abril de 2019, del Ministerio de Economía, Fomento y Turismo , la clave única entregada por Estado a los ciudadanos, y disponible en https://claveunica.gob.cl.
