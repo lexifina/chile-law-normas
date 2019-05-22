@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Intercambio de Información en Materia Tributaria entre la República de Chile y Jersey, suscrito en Santiago, Chile, el 24 de junio de 2016 y en Saint Helier, Jersey, el 21 de julio de 2016; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
