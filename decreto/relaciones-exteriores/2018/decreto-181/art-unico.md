@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Enmienda al Convenio de Integración Cinematográfica Iberoamericana , suscrito en Córdoba, España, el 28 de noviembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
