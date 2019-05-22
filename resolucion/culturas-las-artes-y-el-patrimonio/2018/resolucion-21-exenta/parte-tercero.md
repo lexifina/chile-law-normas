@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por el Consejero cuya designación se formaliza en el artículo primero, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de la Cultura y las Artes, en coordinación con la Secretaria del Fondo para el Fomento de la Música Nacional.
