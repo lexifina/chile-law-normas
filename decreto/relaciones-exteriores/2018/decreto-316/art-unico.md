@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Sexagésimo Segundo Protocolo Adicional al Acuerdo de Complementación Económica N° 35, celebrado entre los Gobiernos de los Estados Partes del Mercosur y el Gobierno de la República de Chile, suscrito en Montevideo, República Oriental del Uruguay, el 30 de mayo de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
