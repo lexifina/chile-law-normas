@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Valentina Karina Quiroga Canahuate, Ministra de Educación (S).
-Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Vivien Villagrán Acuña, Subsecretaria de Educación (S).
