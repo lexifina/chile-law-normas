@@ -1,0 +1,2 @@
+1. Desígnase al señor Luis Guillermo Lizama Portal, cédula de identidad N° 9.529.160-0, como consejero representante del Ministerio del Trabajo y Previsión Social ante el Consejo Superior Laboral, a contar de esta fecha y por el periodo de cuatro años.
+2. Declárase, en conformidad con lo dispuesto en el artículo 11° del decreto N° 6 de 2017, del Ministerio del Trabajo y Previsión Social, que los integrantes del Consejo Superior Laboral no serán remunerados en sus funciones.
