@@ -7,6 +7,6 @@ ii) Vehículos que deban obligatoriamente utilizar las pistas de uso exclusivo, 
 iii) Taxis colectivos, solo para dejar y recoger pasajeros, en aquellas paradas debidamente autorizadas y habilitadas por la Municipalidad de Valdivia.
 iv) Vehículos y camiones recolectores de basura, con la finalidad de hacer retiro de los desechos particulares depositados en el costado de la calzada correspondiente a las pistas exclusivas.
 3° En las pistas demarcadas con líneas segmentadas de color amarillo que indican zonas mixtas, podrá ingresar cualquier tipo de vehículos con el fin de virar en el cruce más cercano.
-4° La contravención a las disposiciones que contiene la presente resolución será sancionada de acuerdo en el art. 202 inc. 2 del Dec. Nº 1/2009 que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito.
+4° La contravención a las disposiciones que contiene la presente resolución será sancionada de acuerdo a lo dispuesto en los Arts. 201 y 204 del Dec. N° 1/2007 que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito.
 5° Carabineros de Chile, inspectores municipales y del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida indicada precedentemente.
 6° La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.-
