@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemia en servicio móvil apto para el procedimiento ambulancia placa patente Nº GJSS-23 de la Empresa de Servicio de Ambulancias y Traslado de Enfermos Limitada, ciudad de Santiago, Región Metropolitana.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el médico Dra. Julieth Santos Lara, cédula nacional de identidad 25.765.318-8; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
