@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en servicio móvil apto para el procedimiento ambulancia placa patente N° HXKD-36-8 de propiedad del Hospital del Salvador de la Región de Valparaíso.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, el Médico don Marcelo Morales Toro, cédula nacional de identidad 21.194.535-4, quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedido o reemplazado por otro profesional, lo cual solo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3° Publíquese la presente resolución en el Diario Oficial.
