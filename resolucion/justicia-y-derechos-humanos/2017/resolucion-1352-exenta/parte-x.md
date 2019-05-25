@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente JCLY-72 de Servicio de Ambulancias y Traslado de Enfermos Ltda., ciudad de Santiago, Región Metropolitana.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dr. Joaquín Ulloa Moranda, cédula nacional de identidad 16.320.095-3; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
