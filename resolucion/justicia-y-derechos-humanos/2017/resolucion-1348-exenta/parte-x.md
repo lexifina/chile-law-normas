@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente DBSB-99-8 de Clave 100, ciudad de Copiapó, Región de Atacama.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dra. Gloria Lerma Ponce, cédula nacional de identidad 14.712.224-1; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
