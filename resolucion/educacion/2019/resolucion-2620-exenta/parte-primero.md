@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, la consejera doña Ana Rosa Romo Ramírez, cédula nacional de identidad N° 6.083.287-0, en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas de Chile A.G., por un período de cuatro años.
