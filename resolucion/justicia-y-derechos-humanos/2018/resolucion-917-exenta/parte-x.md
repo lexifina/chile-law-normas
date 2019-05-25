@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente BGDR-91 de la Empresa de Sociedad de Prestaciones Médicas Limitadas, ciudad de Copiapó, Región de Atacama.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el médico Dr. Esteban Saavedra Toledo, cédula nacional de identidad 16.249.722-7; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
