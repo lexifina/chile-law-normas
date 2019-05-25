@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente Nº UW 7460-0 de la propiedad de Fernando García Lira, ciudad de San Fernando, Región del Libertador General Bernardo O'Higgins.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dra. Patricia Chavarría Hernández, cédula nacional de identidad 22.431.631-3; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
