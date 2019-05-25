@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento, ambulancia placa patente GKBF-91 de Life & Medical S.A., ciudad de Arica, Región de Arica y Parinacota.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dra. Ingrid Malely Navarro Páez, cédula nacional de identidad 48187106-9; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
