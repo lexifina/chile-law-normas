@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en servicio móvil apto para el procedimiento, ambulancia placa patente N° DPJX-72-1 de propiedad del Servicio de Salud Antofagasta Hospital Leonardo Guzmán de la Región de Antofagasta.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, la Médico Kyara Gianinna Zepeda, cédula nacional de identidad 17.938.762-K, quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedida o reemplazada por otro profesional, lo cual solo podrá realizarse previa comunicación al Servicio.
+3° Publíquese la presente resolución en el Diario Oficial.
