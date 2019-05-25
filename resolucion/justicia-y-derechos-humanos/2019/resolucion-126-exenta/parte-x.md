@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente Nº JFBR-71, de propiedad de la Dirección de Administración de Salud de Concepción (DAS), ciudad de Concepción, Región del Biobío, por el período del 22 de diciembre de 2018 al 1 de enero de 2019.
+2° Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dra. Yuriana Arriagada Apey, cédula nacional de identidad 18.166.371-5; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3° Ordénase la publicación de la presente resolución en el Diario Oficial.
