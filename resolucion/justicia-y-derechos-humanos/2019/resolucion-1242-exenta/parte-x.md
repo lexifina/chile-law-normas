@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en servicio móvil apto para el procedimiento ambulancia placa patente Nº FSWV-88 de propiedad de la Municipalidad de Alto Hospicio de la Región de Tarapacá.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, la médico Dra. Romina Opazo, cédula nacional de identidad 16.865.767-6, quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedido o reemplazado por otro profesional, lo cual solo podrá realizarse previa comunicación al Servicio.
+3° Publíquese la presente resolución en el Diario Oficial.
