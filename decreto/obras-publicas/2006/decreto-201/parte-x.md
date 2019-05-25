@@ -199,4 +199,10 @@ QUINTERO
 . El sistema vial urbano que interconecta la Ruta E-30-F con la Ruta F-190, a través de vía troncal VT-6q (ex Ruta F-216).
 . El sistema vial urbano que interconecta la Ruta E-30-F con la Ruta F-190, a través de vía troncal VT-10q (ex Ruta F-232).
 . El sistema vial urbano que interconecta la Ruta E-30-F con la Ruta F-190, a través de vía troncal VT-1q y vía troncal VT-11q (ex Ruta F-240).
+Hijuelas
+. El tramo urbano de la Ruta F-301-E, desde el límite urbano poniente hasta el límite urbano oriente, a través de Av. Manuel Rodríguez.
+Limache
+. El sistema vial urbano que interconecta las Rutas F-62 y F-590, desde el límite urbano poniente hasta el límite urbano oriente, a través de calle Mercedes, calle Hernán Cortés y Avda. Eastman.
+Olmué
+. El sistema vial urbano que interconecta las Rutas F-590 y F-660, desde el límite urbano poniente hasta el límite urbano sur, a través de Av. Eastman, calle Colegio y Av. Narváez.
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.

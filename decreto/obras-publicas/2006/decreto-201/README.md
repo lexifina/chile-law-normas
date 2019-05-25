@@ -1,6 +1,6 @@
 # Decreto 201 de 2006, Ministerio de Obras Públicas: DEJA SIN EFECTO EL DS Nº 236 DEL 11/08/89, DS Nº 844 DEL 14/10/96, DS Nº 1.660 DEL 31/10/01/ Y DS Nº 1.464 DEL 30/08/02. DECLARA CAMINOS PUBLICOS, EN LAS AREAS URBANAS DE LA V REGION DE VALPARAISO, A LAS CALLES O AVENIDAS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=248956&idVersion=2018-08-02>
-- Date: 2018-08-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de agosto de 2018 (2018-08-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=248956&idVersion=2019-05-25>
+- Date: 2019-05-25 (LeyChile (BCN), versión «Intermedio» vigente desde el 25 de mayo de 2019 (2019-05-25))
 - Text layer: html
 - Units: full text (no article headings found)
