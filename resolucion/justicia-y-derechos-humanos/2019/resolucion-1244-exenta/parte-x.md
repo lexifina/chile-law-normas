@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en servicio móvil apto para el procedimiento ambulancia placa patente Nº KWJY-72 de propiedad del Servicio de Salud de la Región de Atacama.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, el médico Carlos Velásquez Redondo, cédula nacional de identidad 24.895.481-7, quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedido o reemplazado por otro profesional, lo cual solo podrá realizarse previa comunicación al Servicio.
+3° Publíquese la presente resolución en el Diario Oficial.
