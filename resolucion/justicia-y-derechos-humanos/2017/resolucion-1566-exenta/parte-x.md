@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto para el procedimiento ambulancia placa patente HHXP-88 de Red Nacional de Servicios Integrales, ciudad de Antofagasta, Región de Antofagasta.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dr. Ronald Valenzuela, cédula nacional de identidad 14.051.510-8; pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
