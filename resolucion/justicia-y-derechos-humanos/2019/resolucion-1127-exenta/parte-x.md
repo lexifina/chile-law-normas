@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en servicio móvil apto para el procedimiento ambulancia placa patente Nº HWGK-65-2 de propiedad de Corporación Municipal de Rancagua de la Región del Libertador Bernardo O'Higgins.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, el Médico don José Montes Gamboa, cédula nacional de identidad 16.732.347-2, quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedido o reemplazado por otro profesional, lo cual solo podrá realizarse previa comunicación al Servicio, para los fines pertinentes
+3° Publíquese la presente resolución en el Diario Oficial.
