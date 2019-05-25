@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemia en servicio móvil apto para el procedimiento ambulancia placa patente Nº GBGT-10 de propiedad del Cuerpo de Bomberos de Los Ángeles, ciudad de Los Ángeles, Región del Biobío, por el periodo del 14 al 20 de septiembre de 2018.
+2º Estará a cargo del proceso de toma de muestra de alcoholemia en la ambulancia, el Médico Dra. Oriana Peralta Jaure, cédula nacional de identidad 48.194.022-2, pudiendo ser sucedido o reemplazado por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3º Ordénase la publicación de la presente resolución en el Diario Oficial.
