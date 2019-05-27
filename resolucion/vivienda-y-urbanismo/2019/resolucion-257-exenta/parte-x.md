@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 5.365 (V. y U.), de fecha 9 de agosto de 2018 , en el sentido de reemplazar la tabla inserta en su resuelvo 2 por la siguiente:
+1. Modifícase la resolución exenta Nº 5.365 (V. y U.), de fecha 9 de agosto de 2018, en el sentido de reemplazar la tabla inserta en su resuelvo 2 por la siguiente:
 .
 2. Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en las Regiones de Arica y Parinacota, Tarapacá, Antofagasta, Aysén y Magallanes, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 6 de diciembre de 2018, del llamado efectuado por resolución exenta Nº 5.365 (V. y U.), de 2018. El desglose del monto total de financiamiento señalado a continuación se especifica en el anexo a que se refiere el resuelvo 3 y en el resuelvo 4:
 .
