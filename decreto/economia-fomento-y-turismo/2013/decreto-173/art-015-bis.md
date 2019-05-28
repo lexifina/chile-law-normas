@@ -1,0 +1,4 @@
+Artículo 15 bis.- Se declarará desierto un lote en caso que no se presenten ofertas o las presentadas no estén sobre el precio mínimo a que hace referencia el artículo 5º del presente Reglamento.
+En dicho caso, se procederá por una única vez, dentro del plazo de 30 días, contados desde la realización de ésta, a una nueva subasta por el lote o lotes declarados desiertos, en la que no regirá la restricción del precio mínimo a que alude el inciso final del artículo 5º del presente Reglamento.
+No obstante lo anterior, se aplicará a la subasta a que alude el inciso anterior la limitante del artículo 15 de este Reglamento, la que para estos efectos se entenderá referida a la totalidad de la cuota subastada para reserva de consumo humano.
+En caso que no se adjudique este lote en la nueva subasta o no se realice el pago de la primera anualidad, la cuota correspondiente a dicho lote acrecerá a la cuota global de captura.
