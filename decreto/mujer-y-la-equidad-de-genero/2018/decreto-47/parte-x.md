@@ -1,0 +1,4 @@
+Nómbrase, a contar del 30 de abril de 2018, a doña Viviana Andrea Sanhueza Jaramillo, cédula nacional de identidad N° 14.225.406-9, de profesión trabajadora social, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Lagos, grado 5° EUS de la planta de Directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+Déjase constancia que la funcionaria Viviana Andrea Sanhueza Jaramillo, por razones de buen servicio, asumirá sus funciones con esta misma fecha sin la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto para el año 2018 del Ministerio de la Mujer y la Equidad de Género.
