@@ -1,0 +1,4 @@
+Nómbrase a contar del 9 de noviembre de 2018, a doña Nieve Josefina Martínez Zepeda, cédula nacional de identidad N° 5.831.155-3; de profesión Profesora de Educación Básica; como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Atacama, grado 5° EUS, de la planta de Directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+Déjase constancia que la funcionaria Nieve Josefina Martínez Zepeda, por razones de buen servicio, asumirá sus funciones con esta fecha, sin esperar la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001 del presupuesto para el año 2018 del Ministerio de la Mujer y la Equidad de Género.
