@@ -1,0 +1,3 @@
+1.- Rectifíquese la resolución exenta N° 1.342, de fecha 16 de mayo de 2019 , de esta Secretaría Ministerial, en el sentido que donde dice ..." Plano AU-32...", debe decir ..." Plano AU-32'...".
+2.- En todo lo no modificado por la presente resolución exenta se entiende plenamente vigente la resolución exenta N° 1.342, de fecha 16 de mayo de 2019, y se entiende parte integrante de esta última.
+2.- Publíquese la presente resolución exenta por el municipio solicitante en el Diario Oficial a más tardar el último día del plazo de la postergación inicial, así como también en uno de los diarios de mayor circulación de esa comuna.
