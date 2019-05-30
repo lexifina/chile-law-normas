@@ -1,0 +1,6 @@
+1.- Modifícase la prohibición establecida en la letra d) del Resuelvo Segundo y letra c) del Resuelvo Tercero, ambos de la resolución Nº 438 de fecha 04/04/2019 , en el siguiente sentido:
+"Se prohíbe la organización y/o realización de actividades deportivas masivas al aire libre y en espacios interiores, sean estas de mediana y/o alta intensidad, en el polígono definido por el Dto. 33/2012 y 15/2016, que declaran a la ciudad de Coyhaique como zona saturada.".
+La prohibición anterior Aplica tanto en episodio de preemergencia como emergencia ambiental.
+2.- Modifícase la disposición establecida en el Resuelvo Cuarto de la resolución Nº 438 de fecha 04/04/2019, en el siguiente sentido:
+"Que las medidas indicadas para los estados de Preemergencia y Emergencia operarán desde las 00:00 y hasta las 23:59 hrs. del día siguiente a su declaración, de lo que se informará oportunamente, conforme a las mediciones obtenidas del Sistema de Información Nacional de Calidad del Aire (Singa), pudiendo excepcionalmente modificarse los estados señalados anteriormente, de acuerdo a las nuevas condiciones meteorológicas y medioambientales.".
+Debiendo decir que las mediciones obtenidas del modelo predictivo de contaminantes ambientales a utilizar, será el MOS (Model Output Statistics), del Ministerio del Medio Ambiente (MMA).
