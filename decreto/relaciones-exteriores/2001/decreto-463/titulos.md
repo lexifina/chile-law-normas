@@ -19,7 +19,7 @@ Del Presupuesto
 TITULO IV Estudios y Programas
 Plan de Estudios
 Año Lectivo
-Del examen de admisión a la Academia Diplomática
+Del concurso de admisión a la Academia Diplomática
 TITULO V De los Alumnos
 TITULO VI Extensión
 TITULO VII Programa de Perfeccionamiento
