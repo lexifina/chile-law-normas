@@ -1,0 +1,1 @@
+Prorróguese, a contar del 16 de mayo de 2019 y hasta el 30 de junio de 2019, la vigencia de la resolución Nº 13, de 2018 , de este origen, que estableció la exención de toma de razón de los actos administrativos que conceden indultos.
