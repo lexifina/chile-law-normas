@@ -1,0 +1,1 @@
+Primero: Otórgase a GasValpo SpA, RUT Nº 96.960.800-6, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red en la comuna de San Felipe, Región de Valparaíso, en el área definida en el artículo quinto del presente decreto.
