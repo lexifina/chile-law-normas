@@ -1,0 +1,5 @@
+DECLARA "PROPIEDAD ABANDONADA" A INMUEBLE QUE INDICA
+Núm. 2.681 Secc. 1ª.- Las Condes, 3 de mayo de 2019.
+Vistos y teniendo presente:
+El ingreso Insp. N°49/19; el ingreso DOM N°111/19; el decreto Sección 1ª N° 7.881/17 que otorgó 30 días corridos para efectuar faenas de limpieza e higiene de la propiedad; el Memo. Segur. N°0107/18; la visita efectuada por profesionales del Depto. de Inspección de la Dirección de Obras Municipales a la propiedad ubicada en calle Reina Astrid N°842, Rol de avalúo fiscal N°1691-33, de propiedad del Sr. Eduardo Martínez García Huidobro, RUT N° 10.483.655-0, con domicilio desconocido; el Inf. Dom N°30 de fecha 01.03.2019 de la Dirección de Obras; el decreto alcaldicio Secc. 1ª N°1.019 de fecha 19-02-2019; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley N°19.880; el Art. 58 bis del decreto ley N°3.063, de 1979, sobre Rentas Municipales; el Art. 8 de la ley N°17.235 sobre Impuesto Territorial y en uso de las facultades que me confieren los Arts. 56 y 63 de la Ley N°18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
