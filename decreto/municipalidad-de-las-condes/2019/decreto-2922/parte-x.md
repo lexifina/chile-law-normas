@@ -1,0 +1,6 @@
+1.- Declárase "Propiedad Abandonada" la propiedad ubicada en calle O'Carrol N° 777, Rol de Avalúo 1693-18, perteneciente al Sr. José Eduardo Antonio Karmy Salah, RUT 3.408.798-9, hoy con domicilio desconocido.
+2.- Lo anterior, por no haber dado cumplimiento a lo dispuesto en el decreto alcaldicio Sección 1a N° 1.599 de fecha 13.03.2018, que otorgó un plazo de 30 días para que su propietario efectuara la limpieza e higiene, y las acciones requeridas para mantener en adecuadas condiciones el predio.
+3.- La Municipalidad procederá por cargo y cuenta del propietario, a ejecutar la higiene y mantención general del predio y la ejecución del cierre perimetral, sin más trámite.
+4.- Notifíquese al Servicio de Impuestos Internos, para efectos del cumplimiento de lo dispuesto en el artículo 8 de la ley N° 17.235 sobre Impuesto territorial y de la aplicación de multa a beneficio municipal del 5% calculado sobre el avalúo fiscal, de conformidad al artículo 58 bis de la Ley de Rentas Municipales.
+5.- Notifíquese el presente decreto mediante publicación en el Diario Oficial, los días 1° o 15 de cada mes o al día siguiente, si fuese inhábil, de acuerdo a lo dispuesto en el Art. 45 de la ley 19.880.
+6.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
