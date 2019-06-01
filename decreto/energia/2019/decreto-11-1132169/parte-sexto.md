@@ -1,0 +1,1 @@
+Sexto: La red de distribución terciaria, considera la instalación de tubería de polietileno PE 80 SDR 11, de 40 mm de diámetro, la cual operará a una presión nominal de 4,0 bar/g, de acuerdo a lo definido en la Norma Chilena NCh2296/1:2002 "Tuberías de polietileno (PE) enterradas para redes de distribución de combustibles gaseosos - Requisitos - Parte 1: Serie métrica".

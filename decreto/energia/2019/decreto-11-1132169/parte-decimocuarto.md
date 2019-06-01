@@ -1,0 +1,1 @@
+Décimo cuarto: La inversión total estimada por GasValpo SpA para desarrollar el proyecto de distribución de gas de red para gas natural en el área solicitada de la comuna de San Felipe, asciende a un total de US$1.281.213 (un millón doscientos ochenta y un mil doscientos trece dólares de los Estados Unidos de Norteamérica).
