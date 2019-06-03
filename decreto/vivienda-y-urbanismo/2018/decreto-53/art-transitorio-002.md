@@ -1,0 +1,2 @@
+Artículo 2º transitorio: Los certificadores que deseen optar a Primera Categoría a partir de la fecha de publicación del presente decreto, deberán dar cumplimiento al artículo 12 del DS Nº 22 (V. y U.), de 2009, en la forma modificada por el artículo único de este decreto.
+Sin perjuicio de lo anterior, hasta el 30 de junio de 2020, los inscritos en segunda categoría podrán realizar las labores de certificación de todo tipo de estos aparatos.
