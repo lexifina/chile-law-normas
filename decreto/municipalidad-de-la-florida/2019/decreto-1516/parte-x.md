@@ -1,0 +1,1 @@
+Clausúrase el local comercial ubicado en calle San José de la Estrella Nº 1157 de esta comuna, en donde existe actividad comercial con giro de Restobar, actividad lucrativa que no cuenta con la respectiva patente comercial, de conformidad a lo expuesto en los vistos y considerando del presente decreto.
