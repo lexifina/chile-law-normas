@@ -1,0 +1,1 @@
+Clausúrase el local ubicado en calle Uruguay Nº 8826 de esta comuna, por encontrarse en funcionamiento la actividad comercial con giro de Distribuidora con almacenamiento, sin contar con la patente comercial respectiva, conforme a lo expuesto en los Vistos y Considerando del presente decreto.
