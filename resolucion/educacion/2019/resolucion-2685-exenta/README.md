@@ -1,0 +1,6 @@
+# Resolución 2685 EXENTA de 2019, Ministerio de Educación: APRUEBA BASES DE POSTULACIÓN, SELECCIÓN Y ADJUDICACIÓN PARA EL INGRESO AL SISTEMA DE DESARROLLO PROFESIONAL DOCENTE DE LOS ESTABLECIMIENTOS DE EDUCACIÓN PARVULARIA REGIDOS POR EL TÍTULO VI DEL DECRETO CON FUERZA DE LEY N° 1 DE 1996 QUE FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY N° 19.070 QUE APROBÓ EL ESTATUTO DE LOS PROFESIONALES DE LA EDUCACIÓN, Y DE LAS LEYES QUE LA COMPLEMENTAN Y MODIFICAN Y DEL DECRETO CON FUERZA DE LEY N° 24 DE 2017, AMBOS DEL MINISTERIO DE EDUCACIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1132263&idVersion=2019-06-04>
+- Date: 2019-06-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de junio de 2019 (2019-06-04); publicada en el Diario Oficial el 4 de junio de 2019, promulgada el 27 de mayo de 2019)
+- Text layer: html
+- Units: full text (no article headings found)
