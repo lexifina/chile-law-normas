@@ -1,0 +1,1 @@
+Artículo quinto: Modifíquese el decreto exento Nº 2.079, de 22 de mayo de 2012, en el sentido que el vehículo asignado al uso del Fiscal Regional Metropolitano Centro Norte fue redestinado al uso del Fiscal Regional de la Región del Maule.
