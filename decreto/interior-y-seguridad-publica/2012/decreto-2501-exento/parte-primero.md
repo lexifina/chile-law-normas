@@ -9,16 +9,6 @@ Nº Motor : E475467
 Nº Chassis : G028343
 I.R.N.V.M. : DXYF.36-3
 Placa Única : DXYF.36.
-Fiscal Regional IX Región de La Araucanía
-Vehículo : Automóvil
-Marca : Toyota
-Modelo : Carmy XEI 2.5 Aut
-Color : Gris Oscuro Metálico
-Año : 2012
-Nº Motor : 2AR0652311
-Nº Chassis : JTNBF4FK9C3011486
-I.R.N.V.M. : DWJC.97-2
-Placa Única : DWJC.97.
 Fiscal Regional X Región de Los Lagos
 Vehículo : Station Wagon
 Marca : Ford
