@@ -1,0 +1,1 @@
+Clausúrase el negocio ubicado en Avenida Vicuña Mackenna Nº 10518, La Florida, por constatarse el ejercicio de actividad comercial de explotación de 50 máquinas "Tragamonedas" sin el correspondiente permiso municipal.
