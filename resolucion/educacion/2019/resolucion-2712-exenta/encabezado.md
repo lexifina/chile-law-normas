@@ -1,0 +1,9 @@
+APRUEBA CRITERIOS RESPECTO DE LAS ASIGNACIONES CORRIENTE Y CAPITAL, ASÍ COMO SUS GASTOS ASOCIADOS, APLICABLES A CADA CONVENIO SUSCRITO CON INSTITUCIONES DE EDUCACIÓN SUPERIOR
+Núm. 2.712 exenta.- Santiago, 29 de mayo de 2019.
+Considerando:
+Que, de conformidad con el artículo 1 de la ley Nº 18.956 que Reestructura el Ministerio de Educación, esta Secretaría de Estado es responsable de fomentar el desarrollo de la educación en todos los niveles y modalidades, propendiendo a asegurar la calidad y la equidad del sistema educativo.
+Que, la Subsecretaría de Educación, es el órgano a quien corresponde la administración interna del Ministerio y la coordinación de los órganos y servicios públicos del sector y el cumplimiento de las demás funciones que le impone la ley.
+Que, en virtud de lo señalado, resulta necesario dictar la presente resolución que aprueba criterios aplicables respecto de las asignaciones corriente y capital, así como de los gastos asociados a ambas, con el objetivo de no superar lo presupuestado para cada convenio suscrito con instituciones de educación superior, en cumplimiento de lo requerido por la Contraloría General de la República por medio de Informe Final Nº 518, de 2018.
+Visto:
+Lo dispuesto en la ley Nº 18.956, que Reestructura el Ministerio de Educación y sus modificaciones; en la ley Nº 19.880 que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los órganos de la Administración del Estado; en la ley 21.125 de Presupuestos del Sector Público para el año 2019; en el Informe Final Nº 518, de 2018, de la Contraloría General de la República; en el oficio Ord. Nº 6/02877, de 2019, del Jefe de la División de Educación Superior y en las resoluciones Nº 1.600, de 2008 y Nº 30, de 2015, ambas de la Contraloría General de la República.
+Resuelvo:
