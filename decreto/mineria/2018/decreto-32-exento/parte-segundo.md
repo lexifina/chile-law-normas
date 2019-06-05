@@ -1,0 +1,1 @@
+Segundo: Los vehículos singularizados en el artículo primero del presente decreto deberán llevar el disco distintivo fiscal de conformidad a lo dispuesto en el artículo 3º del decreto ley Nº 799, de fecha 6 de diciembre de 1974, con excepción de los vehículos asignados al nivel central del Ministerio de Minería, identificados con los números 14, 15 y 16 del artículo anterior.
