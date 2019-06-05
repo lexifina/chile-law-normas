@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 6.042 (V. y U.), de 2017 , en el sentido de agregar en su resuelvo 8, a continuación de la expresión "salvo tratándose de las delegaciones dispuestas en el resuelvo 1., para el DS Nº 255 (V. y U.), de 2006" la expresión "y las dispuestas en el resuelvo 7, para el DS Nº 27 (V. y U.), de 2016".
+2. Reemplázase en el literal d) del resuelvo 7 de la resolución exenta Nº 6.042 (V. y U.), de 2017, el guarismo "2006" por "2016".
+3. En lo no modificado, se mantiene vigente lo dispuesto por resolución exenta Nº 6.402, de 2017, del Ministerio de Vivienda y Urbanismo y sus modificaciones.
