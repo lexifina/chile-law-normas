@@ -1,0 +1,3 @@
+1.- Traspásase el siguiente personal de la Superintendencia de Bancos e Instituciones Financieras, a contar del 1 de junio de 2019, a la Comisión para el Mercado Financiero, conforme a lo dispuesto en el artículo 3 del decreto con fuerza de ley Nº 2, de 2019, del Ministerio de Hacienda:
+.
+2.- Establézcase que los funcionarios indicados en el numeral 1 precedente deberán, por razones impostergables de buen servicio, asumir sus funciones en la fecha señalada en el artículo 3 del decreto con fuerza de ley Nº 2, de 2019, del Ministerio de Hacienda, sin esperar la total tramitación del presente acto administrativo.
