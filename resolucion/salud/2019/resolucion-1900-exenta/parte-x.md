@@ -1,0 +1,8 @@
+Ábrese un período de información pública por un término de 10 días en procedimiento de Régimen de Control Sanitario, respecto de los productos:
+Squash Cannabis Revolt.
+Papel Higiénico Elite Pro Bio Active.
+Toy Inmun Jarabe.
+Jarabe Infantil Clever MA.A.C. Reforzado.
+Ripoven Crema (Vasostar Procto).
+1. La exhibición de los documentos estará disponible en la página web del Instituto de Salud Pública de Chile en el siguiente link http://www.ispch.cl/anamed_/registro.
+2. Entiéndase incorporado a la presente resolución y constituyente de este acto administrativo, un anexo que contiene el acta Nº 1/19, correspondiente a la Sesión Nº 1 del Comité de Expertos Asesor de Régimen Control Sanitario, la que se encontrará disponible en el portal web indicado en el numeral precedente.
