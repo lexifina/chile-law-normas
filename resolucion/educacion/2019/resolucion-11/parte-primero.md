@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto la resolución N° 22, de 2015 y sus modificaciones, que establece Criterios, Requisitos y Procedimientos de Distribución de los Recursos del Fondo de Apoyo a la Educación Pública, y cuyo texto refundido fue fijado por la resolución N° 5, de 2018 , del Ministerio de Educación.
