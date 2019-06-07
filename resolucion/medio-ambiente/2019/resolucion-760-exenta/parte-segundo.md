@@ -1,0 +1,1 @@
+Segundo. Se previene que la información requerida deberá ser remitida al Sistema de RCA de la Superintendencia del Medio Ambiente, disponible en http://www.sma.gob.cl. Todo ello, de acuerdo a los elementos disponibles en la plataforma para identificar la información requerida.
