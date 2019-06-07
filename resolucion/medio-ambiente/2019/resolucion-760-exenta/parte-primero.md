@@ -1,0 +1,1 @@
+Primero. Ampliar el plazo para remitir los antecedentes requeridos por la RE Nº 1.610, de 2018, de la SMA , a 30 días hábiles contados desde la publicación de la presente resolución en el Diario Oficial.
