@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.049, de 28 de mayo de 2019, de esta Subsecretaría, recházanse las solicitudes individualizadas en la resolución extractada y publicada en www.subpesca.cl, en virtud del artículo 67 inciso 6º de la Ley General de Pesca y Acuicultura y en el artículo 14 inciso 7º del D.S. Nº 290 de 1993, de este Ministerio.
