@@ -1,0 +1,1 @@
+Artículo tercero: Rectifíquese el Nº 4 del listado señalado en el artículo único de la resolución exenta Nº 4.089, de 7 de agosto de 2018 , en la parte que dice "Valerezo Chicaiza", debiendo decir "Valarezo Chicaiza".
