@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, página web de esta Dirección General y remítase la resolución original con sus antecedentes a la Ayudantía General (centro de mensaje) de la Dirección General de Movilización Nacional, para su registro y control posterior.- Jorge Morales Fernández, General de Brigada, Director General de Movilización Nacional.
