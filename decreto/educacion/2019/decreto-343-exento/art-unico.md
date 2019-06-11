@@ -1,0 +1,1 @@
+Artículo único: Renuévase la designación de doña Mónica Alejandra Brevis Saldaño, RUN Nº 12.019.522-0, como representante de la Ministra de Educación ante la Comisión del Sistema Nacional de Certificación de Competencias Laborales establecida en la ley Nº 20.267.
