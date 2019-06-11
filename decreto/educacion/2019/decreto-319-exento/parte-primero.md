@@ -1,0 +1,2 @@
+Artículo primero: Compleméntase el decreto exento Nº 1, de 2019, del Ministerio de Educación , que fija valor del arancel regulado en el marco del financiamiento institucional para la gratuidad, para el año académico 2019, en el sentido de incorporar en la tabla contenida en su artículo único los aranceles regulados correspondientes a aquellos programas impartidos por las instituciones de educación superior que se indican en la siguiente nómina:
+.
