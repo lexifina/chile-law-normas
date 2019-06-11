@@ -1,0 +1,1 @@
+Artículo segundo: Declárase Zona Latente por MP10 como concentración diaria, a la provincia de Quillota conformada por las comunas de: Quillota, La Cruz, Calera, Nogales e Hijuelas de la provincia de Quillota y a las comunas de Catemu, Panquehue y Llaillay, de la provincia de San Felipe de Aconcagua.
