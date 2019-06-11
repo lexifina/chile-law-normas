@@ -1,0 +1,1 @@
+Artículo primero: Desígnase en calidad de titular, a don Benjamín Maturana Almarza, cédula de identidad Nº 15.643.083-8, como representante del Subsecretario de Economía y Empresas de Menor Tamaño, ante el Consejo Directivo del Comité de Industrias Inteligentes, conforme a lo dispuesto en el Nº 1 del artículo 4º del Reglamento de dicho órgano.
