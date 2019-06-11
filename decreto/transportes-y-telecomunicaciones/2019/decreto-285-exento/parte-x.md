@@ -1,0 +1,1 @@
+Certifícase la extinción, por renuncia presentada por su titular, la concesión de Servicio Público de Transmisión de Datos, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Abner Mella Limitada, RUT Nº 78.509.150-7, con domicilio en A. Prieto Nº 96, comuna de Temuco, Novena Región.
