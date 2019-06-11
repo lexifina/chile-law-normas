@@ -1,0 +1,1 @@
+Artículo primero: Declárase Zona Saturada por MP10 como concentración anual, a la provincia de Quillota conformada por las comunas de Quillota, La Cruz, Calera, Nogales e Hijuelas de la provincia de Quillota y a las comunas de Catemu, Panquehue y Llaillay, de la provincia de San Felipe de Aconcagua.
