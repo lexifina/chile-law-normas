@@ -7,11 +7,10 @@ N° Chasis KMHD841CAHU359628
 Patente JKDF.45-4
 Año 2017.
 Tipo de Vehículo Automóvil
-Marca Volkswagen
-Modelo Vento Prestige 2.5
-TIP
-N° Motor BTK 040404
-N° Chasis 3VWHN21K17M153801
-Patente KW.3286-K
-Año 2007.
+Marca Mazda
+Modelo 6 V 2.0 AUT
+Nº Motor LF10893064
+Nº Chasis JM7GH42FXA1136749
+Patente CHFV.41-6
+Año 2010
 2º.- Autorízase, la circulación en días hábiles, sábados en la tarde, domingos y festivos a los vehículos fiscales ya individualizados, sin el referido distintivo estatal, por motivos de seguridad y con el objeto de velar por el cumplimiento eficaz y eficiente de las funciones propias e inherentes a los cargos de Director de la División Secretaría de Comunicaciones y División de Organizaciones Sociales. Su área de acción se extiende a todo el territorio nacional.
