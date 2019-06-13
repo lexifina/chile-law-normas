@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional del Maule.
+Orden de subrogación N° 1, Cristian Wilfredo González Ahumada, RUN N°15.633.087-6 a contar del 1 de mayo de 2019, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica categoría, especialidad de Escala Unica de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional del Maule.
+Orden de subrogación N° 2, Mónica Alejandra Rafaella López Pereira, RUN N° 13.506.335-5 a contar del 1 de mayo de 2019, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
