@@ -1,0 +1,7 @@
+OTORGA A AR CERRO TIGRE SpA, CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER EL PROYECTO DENOMINADO "LÍNEA DE TRANSMISIÓN 1X220 KV S/E FARELLÓN", EN LA REGIÓN DE ANTOFAGASTA, PROVINCIA DE ANTOFAGASTA, COMUNA DE ANTOFAGASTA
+Núm. 39.- Santiago, 8 de mayo de 2019.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 08068/ ACC 2239066/ DOC 1954017, de 11 de abril de 2019; lo dispuesto en los artículos 11º y 29º del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1, de 1982, del Ministerio de Minería, en adelante e indistintamente "Ley General de Servicios Eléctricos", y sus modificaciones posteriores; en las Leyes Nº 18.410 y Nº 20.402; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord Nº 08068/ ACC 2239066/ DOC 1954017, de 11 de abril de 2019, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+Decreto:
