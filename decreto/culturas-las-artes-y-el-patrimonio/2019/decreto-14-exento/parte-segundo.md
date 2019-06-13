@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense las medidas necesarias por parte de la Subsecretaría del Patrimonio Cultural para adjuntar la presente modificación en cada una de las copias del decreto exento N° 13, de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio.
