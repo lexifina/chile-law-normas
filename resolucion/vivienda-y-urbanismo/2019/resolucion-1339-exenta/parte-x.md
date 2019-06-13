@@ -1,0 +1,3 @@
+1. Compleméntese la nómina de postulantes seleccionados al llamado en condiciones especiales, dispuesto en el número 1 de la resolución exenta N° 8.025, de este Ministerio, de 2018, del Programa de Subsidio de Arriendo de Vivienda regulado por el DS N° 52 (V. y U.), de 2013, según lo establecido en sus artículos 29 y 30, con los siguientes beneficiarios:
+.
+2. El monto de los recursos comprometidos en la selección de los postulantes que por este acto se aprueba, es de 426 Unidades de Fomento, los que se imputarán a los recursos dispuestos para el Programa de Subsidio de Arriendo de Vivienda para el año 2019.
