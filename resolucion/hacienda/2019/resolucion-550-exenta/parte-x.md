@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Coquimbo.
+Orden de subrogación N° 1, Alejandra Cecilia Melgar Astudillo, RUN N° 12.619.213-4 a contar del 19 de marzo de 2019, quien se desempeña como Profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Coquimbo.
+Orden de subrogación N° 2, Elías Andrés Rojas Zuleta, RUN N° 15.027.465-6 a contar del 19 de marzo de 2019, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Coquimbo.
+Orden de subrogación N° 3, Fernando Antonio Olivares Fernández, RUN N° 10.516.243-K a contar del 19 de marzo de 2019, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
