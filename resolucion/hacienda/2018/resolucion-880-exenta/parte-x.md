@@ -1,5 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Tesorero Provincial, grado 9°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Antonio.
-Orden de subrogación N° 1, Claudio Alberto Tang Carrasco, Run N° 8.930.664-7 a contar del 1 de agosto de 2018, quien se desempeña como profesional grado 11° de la planta de profesionales en Servicio de Tesorerías.
-Cargo de Tesorero Provincial, grado 9°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Antonio.
-Orden de subrogación N° 2, Mario Alajendro Parra Rodríguez, Run N° 6.361.724-5 a contar del 1 de agosto de 2018, quien se desempeña como profesional grado 12° de la planta de profesionales en Servicio de Tesorerías.
