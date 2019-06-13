@@ -1,0 +1,1 @@
+1.- Promúlguese la Modificación al Plan Regulador Comunal de Padre Hurtado, denominada "Zona E 2-1 Sector Santa Rosa de Chena", aprobada por el Concejo Municipal por acuerdo Nº 257/2018 de la sesión extraordinaria Nº 6 de fecha 29.05.2018:
