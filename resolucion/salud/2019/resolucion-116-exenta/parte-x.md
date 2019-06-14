@@ -1,7 +1,7 @@
 Delégase en los Directivos del Hospital Clínico Herminda Martín, en materias exentas del trámite de toma de razón, las facultades que se indica, todas circunscritas en el marco de la gestión del establecimiento:
 I. EN EL SUBDIRECTOR DE GESTIÓN Y DESARROLLO DE LAS PERSONAS:
-a) Designaciones a contrata dispuestas por períodos iguales o inferiores a tres meses, incluyendo las contratas de reemplazo, a excepción de los profesionales funcionarios de la Etapa de Planta Superior, cuya facultad radica en el Director del Servicio de Salud según lo establecido en el artículo 21º de la Ley 19.664, quien la delegó en el Director del Hospital a través de resolución Nº 100 de 2012.
-b) Prórrogas de designaciones a contrata, incluyendo las contratas de reemplazo.
+a) Designaciones a contrata, incluidas las contratas de reemplazo, a excepción de los profesionales funcionarios de la Etapa de Planta Superior, cuya facultad radica en el Director del Servicio de Salud según lo establecido en el artículo 21° de la ley 19.664, quien la delegó en el Director del Hospital a través de resolución N° 100, de 2012.
+b) Prórrogas de designaciones a contrata.
 c) Aceptación de renuncia voluntaria.
 d) Ceses por fallecimiento.
 e) Ceses por obtención de jubilación o pensión en un régimen previsional, en relación con el respectivo cargo público.
@@ -15,7 +15,7 @@ l) Autorizar, conceder y reconocer al personal del establecimiento los siguiente
 . Feriado y su acumulación.
 . Permisos con goce de remuneraciones hasta por seis días hábiles en cada año calendario para los funcionarios regidos por el Estatuto Administrativo y en cada semestre para los profesionales funcionarios regidos por la ley 15.076.
 . Permisos sin goce de remuneraciones dentro del ámbito geográfico del territorio nacional, de acuerdo al Estatuto Administrativo y ley 15.076.
-. Permisos derivados de licencias por enfermedad, por accidentes del trabajo y por enfermedad profesional.
+. Permisos derivados de licencias por enfermedad y respaldos médicos por accidentes del trabajo y por enfermedad profesional.
 . Reconocimiento, prórroga y término de beneficios de asignaciones familiares y maternales.
 . Aquellos derivados de la protección de la maternidad, paternidad y vida familiar a que se refieren los artículos 194 a 207 bis, ambos inclusive, del Código del Trabajo, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL Nº 1/2002 del Ministerio del Trabajo.
 . Autorización de trabajos en horas extraordinarias, involucradas y no involucradas en los sistemas de turnos del establecimiento, sean éstas diurnas, nocturnas, en días sábados, domingos y/o días festivos, incluida la resolución fundada contemplada en el artículo 95 del DFL Nº 1/2005 que fija texto refundido, coordinado y sistematizado del DL Nº 2.763, sean compensados con descanso complementario o en dinero, todo lo anterior dentro del marco presupuestario autorizado al establecimiento.
@@ -35,6 +35,7 @@ m) Fijar horarios del personal del establecimiento regido por las leyes 18.834, 
 n) Realizar ante el Contralor Regional de Ñuble:
 . Solicitudes de pólizas de fidelidad funcionaria, pólizas de conductores de vehículos fiscales, pólizas de permanencia y otras pólizas de similares características.
 . Solicitudes de condonaciones y/o de otorgamiento de plazos para reintegros de remuneraciones mal percibidas del personal del establecimiento.
+o) Nombramientos en calidad de suplente.
 II. EN EL JEFE DE LA SECCIÓN REGISTRO Y CONTROL DE PERSONAL:
 a) Emitir certificados de antigüedad, relación de servicios y otros atingentes al personal del establecimiento.
 III. EN EL JEFE DE LA SECCIÓN REMUNERACIONES Y PRESUPUESTO:
