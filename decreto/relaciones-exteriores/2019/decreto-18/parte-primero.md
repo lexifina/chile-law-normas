@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Sistema de Integridad para el Ministerio Público", suscrito en Santiago el 18 de diciembre de 2018 y el 21 de enero de 2019; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
