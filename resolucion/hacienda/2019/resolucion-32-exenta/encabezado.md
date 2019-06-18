@@ -1,0 +1,2 @@
+INSCRIBE EN REGISTRO DE HOMOLOGACIÓN IMPLEMENTOS DE JUEGO QUE INDICA PARA EL DESARROLLO DE LOS JUEGOS DE AZAR EN CASINOS DE JUEGO
+Por resoluciones exentas señaladas a continuación, la Superintendencia de Casinos de Juego, inscribió en el Registro de Homologación que lleva esta Superintendencia los implementos de juego que en cada una de dichas resoluciones se señalan, en las categorías de juegos que a continuación se indican:
