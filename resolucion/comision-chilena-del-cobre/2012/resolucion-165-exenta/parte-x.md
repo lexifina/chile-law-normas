@@ -1,2 +1,0 @@
-1°. Modifícase la resolución exenta N° 1.190 , de la Vicepresidencia Ejecutiva de la Comisión Chilena del Cobre, de 10 de noviembre de 2010, en el sentido que corresponderá al Fiscal de la Institución firmar, por orden del Vicepresidente Ejecutivo, las respuestas a las solicitudes de información y demás actos administrativos que se dicten durante el procedimiento de acceso a la información.
-2°. La resolución exenta N° 1.190, de 10 de noviembre de 2010, se mantendrá vigente en todo lo no modificado por el presente acto.
