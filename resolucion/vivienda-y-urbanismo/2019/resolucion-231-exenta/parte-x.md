@@ -1,4 +1,5 @@
-I.- Apruébese la nómina de postulantes beneficiados, conforme a resolución exenta N° 1.356, de fecha 27 de febrero de 2018, mediante la cual se otorga subsidio del programa Fondo Solidario de Elección de Vivienda, conforme al artículo 27 del DS 49 (V. y U.), de 2011 , a integrantes del proyecto habitacional conjunto habitacional Jorge Alessandri de la comuna de Antofagasta, Región de Antofagasta.
+I.- Apruébese la nómina de postulantes beneficiados, conforme a resolución exenta N° 1.356, de fecha 27 de febrero de 2018, mediante la cual se otorga subsidio del programa Fondo Solidario de Elección de Vivienda, conforme al artículo 27 del DS 49 (V. y U.), de 2011, a integrantes del proyecto habitacional conjunto habitacional Jorge Alessandri de la comuna de Antofagasta, Región de Antofagasta.
+.
 .
 II.- Exímase a los beneficiarios nominados en el presente acto administrativo de los siguientes requisitos:
 i.) Ahorro, establecido en los artículos 3, letra c), 37, 38 y 39 del DS 49 (V. y U.), de 2011.
