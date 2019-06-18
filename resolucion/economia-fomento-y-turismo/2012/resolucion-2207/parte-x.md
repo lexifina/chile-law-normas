@@ -1,5 +1,0 @@
-1.- Deléguese en el Sr. Director Zonal de Pesca de la VIII Región del Biobío, funcionario de esta Subsecretaría, Planta de Directivos, Grado 5, la facultad de tramitar y firmar las resoluciones correspondientes a las solicitudes de cesión de toneladas entre pescadores artesanales inscritos en el Registro Pesquero Artesanal de la VIII Región, dentro de una misma unidad poblacional, de conformidad a lo establecido en el artículo 55 I.- de la Ley General de Pesca y Acuicultura.
-2.- La firma de las resoluciones que se firmen conforme la facultad delegada en el numerando anterior, se hará bajo la fórmula "Por orden del Sr. Subsecretario de Pesca y Acuicultura".
-3.- El Sr. Subsecretario ejercerá la facultad delegada en todos aquellos casos en que el Director Zonal de Pesca de la VIII Región, no se encuentre en el ejercicio de sus funciones, sea por el ejercicio de permisos administrativos con o sin goce de sueldo, feriado legal o licencias médicas.
-4.- La delegación de firma que por esta resolución se realiza, podrá ser ejercida en tanto no sea revocada por acto posterior.
-5.- Publíquese la presente resolución en el Diario Oficial, por cuenta de esta Subsecretaría.
