@@ -1,0 +1,1 @@
+Artículo primero.- Objeto. Este reglamento establece las normas especiales sobre la calificación del personal que regirá a la Subsecretaría del Deporte, que tendrá por objetivo evaluar el desempeño y las aptitudes de cada funcionario(a), atendidas las exigencias y características de su cargo, sirviendo de base para el ascenso, los estímulos y/o la eliminación del servicio.

@@ -1,0 +1,1 @@
+Artículo décimo séptimo.- Asociación de Funcionarios. La Asociación de Funcionarios con mayor representación de la respectiva institución tendrá derecho a designar a un(a) delegado(a) que sólo tendrá derecho a voz ante la Junta Calificadora.
