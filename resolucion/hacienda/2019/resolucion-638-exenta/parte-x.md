@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8º, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Villa Alemana.
+Orden de subrogación Nº 1, Pedro Ricardo José Gajardo Reyes, RUN Nº 9.097.391-6 a contar del 19 de marzo de 2019, quien se desempeña como Jefe de Sección grado 7º de la planta de directivos en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Villa Alemana.
+Orden de subrogación Nº 2, Carolina del Carmen Gómez Cáceres, RUN Nº 12.111.215-9 a contar del 19 de marzo de 2019, quien se desempeña como Jefe de Oficina grado 12º de la planta de Directivos en Servicio de Tesorerías.
