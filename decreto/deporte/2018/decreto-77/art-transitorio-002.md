@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- La implementación del sistema informático de Recursos Humanos quedará sujeto a la disponibilidad presupuestaria, sin prejuicio a lo antes señalado el servicio podrá iniciar el período de evaluación según lo dispuesto en el artículo octavo disponiendo de alternativas viables.
