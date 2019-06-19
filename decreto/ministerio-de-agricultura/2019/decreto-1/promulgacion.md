@@ -1,0 +1,2 @@
+Anótese, comuníquese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Antonio Walker Prieto, Ministro de Agricultura.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Gustavo Iván Arcaya Pizarro, Subsecretario de Agricultura (S).
