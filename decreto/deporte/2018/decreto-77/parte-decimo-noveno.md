@@ -1,0 +1,1 @@
+Artículo décimo noveno.- Ámbito de Aplicación. En todo caso en lo no previsto por el presente Reglamento Especial de Calificaciones del Personal, se aplicarán las normas del Reglamento de Calificaciones del Personal afecto al Estatuto Administrativo de la ley Nº18.834, aprobado por decreto supremo Nº 1.825 de 1998, del Ministerio del Interior.
