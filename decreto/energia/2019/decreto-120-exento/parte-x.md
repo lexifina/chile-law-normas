@@ -1,0 +1,7 @@
+1° Modificase la información del predio fiscal afectado por la servidumbre contenida en el artículo 7° del decreto supremo N° 143 , en los siguientes términos:
+.
+2° Copias del plano general de obras, de la memoria explicativa y de los demás antecedentes técnicos que pasan a formar parte del presente decreto quedarán archivados en la Superintendencia.
+3° La presente solicitud de modificación de concesión se otorga en conformidad a lo establecido en la Ley General de Servicios Eléctricos y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+4° El presente decreto deberá ser publicado en el Diario Oficial, en el plazo de 30 días contados desde la fecha de su total tramitación y en el sitio electrónico del Ministerio de Energía, dentro de los 15 días siguientes a dicha publicación. Además, el concesionario deberá reducir a escritura pública el presente decreto antes de 15 días, contados desde esta última publicación. Copia de dicha escritura deberá remitirse a la Superintendencia en el plazo de 15 días, contados desde el otorgamiento de ese instrumento.
+5° La modificación de la concesión que por este acto se otorga no exime del cumplimiento de las demás obligaciones legales, como lo es el acatamiento de la legislación ambiental en forma previa a la ejecución de las obras que se amparen en la individualizada concesión.
+6° En todo lo no modificado expresamente por el presente acto administrativo, seguirán vigentes todas y cada una de las disposiciones del decreto supremo N° 143.
