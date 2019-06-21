@@ -1,0 +1,3 @@
+1°) Desígnase a don Rodrigo Eduardo Ramírez Soto, cédula nacional de identidad N° 17.061.611-1, a contar del 11 de septiembre de 2018, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Ñuble, en el grado 5 de la planta de EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2°) Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16° del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+Impútese, el gasto que demande el presente decreto al Subtítulo 21, Ítem 01 (sueldos y sobresueldos) del Presupuesto de Ingresos y Gastos de esta Institución.
