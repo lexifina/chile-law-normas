@@ -1,0 +1,3 @@
+1º) Desígnase a don Francisco Mauricio Zepeda Astudillo, RUN 10.604.081-8 a contar del 11 de abril de 2018 en el cargo de Secretario Regional Ministerial del Deporte de la Región de Antofagasta, en el grado 5 planta de la EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2º) Por razones impostergables de buen servicio, la persona que se designa por este acto, asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º) Impútese el gasto que demande el presente decreto al Subtítulo 21.01 del Presupuesto de Entradas y Gastos de esta institución.
