@@ -1,0 +1,3 @@
+1°) Desígnase a doña Ruth Celia Olivera de la Fuente, RUN 15.427.917-2, a contar del 26 de marzo de 2018, en el cargo de Secretaria Regional Ministerial del Deporte de la Región de Valparaíso, en el grado 4 planta de la EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2°) Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16° del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º) Impútese el gasto que demande el presente decreto al Subtítulo 21.01 del Presupuesto de Entradas y Gastos de esta institución.
