@@ -1,0 +1,2 @@
+Artículo único: Establézcase, como requisito para el ingreso al país con fines de recreo, deportivos, religiosos u otros similares, la obtención de Visto Consular de Turismo Simple con derecho a ingreso y permanencia en Chile en tal calidad, por un período máximo de 90 días, a todo ciudadano venezolano que desee ingresar al país, sin propósito de inmigración, residencia o desarrollo de actividades remuneradas.
+Lo dispuesto comenzará a regir a contar de la total tramitación del presente decreto.
