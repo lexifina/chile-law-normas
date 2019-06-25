@@ -1,0 +1,1 @@
+Artículo transitorio El Sistema se encontrará operativo a contar de la entrada en vigencia de esta resolución. Las concesionarias y permisionarias incluidas en el Sistema deberán remitir la información solicitada tan pronto como sus Web Service se encuentren operativos, no pudiendo exceder la implementación de dichos sistemas, el 30 de junio de 2019.
