@@ -1,0 +1,3 @@
+1. Deléguese: en el Gobernación Provincial de Malleco, la facultad para firma de un convenio con la Secretaría Ministerial de Desarrollo Social y Familia de la Región de la Araucanía, destinado a "Programa Noche Digna 1, Componente 1, del Plan Invierno para personas en situación de calle, año 2019, para la Región de la Araucanía".
+2. El gasto que irroguen los actos que se delegan en esta resolución se harán con cargo a la disponibilidad de fondos presupuestarios transferidos a cada Gobernación.
+El Gobernador Provincial de Malleco deberá informar mensualmente al Intendente Regional de la Araucanía, sobre las contrataciones a honorarios, los avances y estado de ejecución de los convenios delegados en ejercicio de la presente resolución.
