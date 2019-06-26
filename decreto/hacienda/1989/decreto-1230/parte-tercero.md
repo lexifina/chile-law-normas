@@ -563,10 +563,11 @@ operaciones aduaneras.
 4.Aeropuerto Permanente Paso de personas
 Internacional y todo tipo de
 El Tepual operaciones aduaneras.
-5. Aeródromo Permanente Paso de personas
-Balmaceda y todo tipo de
-operaciones
-aduaneras
+5. Paso Permanente Paso de personas y
+Internacional todo tipo de operaciones
+Vicente aduaneras.
+Pérez
+Rosales
 6.Paso Vuriloche Temporal Paso de personas y
 41º13'S operaciones de admisión
 71º51'W y salida temporal de
