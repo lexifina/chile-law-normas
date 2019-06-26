@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Estado de Palestina sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos y Oficiales, suscrito en la ciudad de Nueva York, el 29 de septiembre de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
