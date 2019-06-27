@@ -1,0 +1,1 @@
+Ha lugar a lo solicitado, por cuanto el contribuyente IBM Global Financing de Chile SpA, RUT Nº 76.575.002-4, registra giros de actividad económica de servicio afecto al Impuesto al Valor Agregado (IVA), en primera categoría.
