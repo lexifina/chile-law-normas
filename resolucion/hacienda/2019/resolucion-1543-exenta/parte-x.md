@@ -1,0 +1,1 @@
+Ha lugar a lo solicitado, por cuanto el contribuyente Poliglota SpA, RUT Nº 76.216.156-7, registra giros de actividad económica de servicio afecto a Impuesto al Valor Agregado (IVA), en primera categoría.
