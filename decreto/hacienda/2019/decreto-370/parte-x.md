@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria, a contar del 6 de abril de 2019, de doña María Trinidad Inostroza Castro, RUT Nº 8.854.801-9, en el cargo de Directora Nacional de la Dirección de Compras y Contratación Pública, de la Planta de Directivos, grado 1, de la Escala de Fiscalizadores de dicha repartición.
+2.- Déjase establecido que la Sra. Inostroza Castro no se encuentra sujeta a sumario administrativo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del citado DFL Nº 29, de 2004, del Ministerio de Hacienda.
+Los gastos que demande lo señalado precedentemente se cargarán al Presupuesto de la Dirección de Compras y Contratación Pública.
