@@ -1,0 +1,2 @@
+1° Fíjase, a contar del 1 de enero de 2020, el valor de la patente municipal Cipaf, en una tasa equivalente al cinco por mil del capital propio, la que no podrá ser inferior a una Unidad Tributaria Mensual, ni superior a ocho mil Unidades Tributarias Mensuales, para todo el Territorio de la Comuna.
+2° Publíquese, el presente decreto alcaldicio en el Diario Oficial y en la página web de la Municipalidad de Olivar.
