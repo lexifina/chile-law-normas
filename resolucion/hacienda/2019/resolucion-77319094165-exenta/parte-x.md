@@ -1,0 +1,1 @@
+Ha lugar a lo solicitado, por cuanto el contribuyente GMED Chile SpA, RUT N° 76.124.163-K, registra giros de actividad económica de servicio afecto a Impuesto al Valor Agregado (IVA), en primera categoría.
