@@ -1,0 +1,1 @@
+Ha lugar a lo solicitado, por cuanto el contribuyente Club de la Sidra SpA, RUT N° 76.586.392-9, registra giros de actividad económica de servicio afecto al Impuesto al Valor Agregado (IVA), en primera categoría.
