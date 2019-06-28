@@ -1,0 +1,5 @@
+DELEGA FACULTAD QUE INDICA, EN MATERIAS EXENTAS DEL TRÁMITE DE TOMA DE RAZÓN, EN EL (LA) SUBDIRECTOR(A) DE RECURSOS FÍSICOS Y FINANCIEROS Y EN EL (LA) JEFE(A) DE LA SECCIÓN ABASTECIMIENTO EN RED DE LA SUBDIRECCIÓN DE RECURSOS FÍSICOS Y FINANCIEROS DEL SERVICIO DE SALUD ÑUBLE. COMPLEMENTA Y MODIFICA RESOLUCIÓN QUE INDICA
+Núm. 1C/2.190 exenta.- Chillán, 12 de abril de 2019.
+Vistos y Considerando:
+El DFL Nº 1/05, texto refundido, coordinado y sistematizado del decreto ley Nº 2.763/79, que crea, entre otros, a los Servicios de Salud; el DS Nº 140/04, Reglamento Orgánico de los Servicios de Salud; el DS Nº 94/2018, de Salud, sobre subrogancia del cargo de Director del Servicio de Salud Ñuble; las resoluciones Nºs 1.600/08 y 10/2017, de la Contraloría General de la República, sobre exención del trámite de toma de razón; y la resolución exenta Nº 2.417, de 6 de agosto de 2010, que refunde y actualiza delegaciones de facultades que indica en Directivos de la Dirección del Servicio de Salud Ñuble en materias exentas del trámite de toma de razón, dicto la siguiente:
+Resolución:
