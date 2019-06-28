@@ -1,0 +1,3 @@
+1°) Desígnase a don Leonardo Alfredo Alfaro Leyton, RUN 13.761.100-7, a contar del 22 de marzo de 2018, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Coquimbo, en el grado 5 planta de la EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2°) Por razones impostergables de buen servicio, la persona que se designa por este acto, asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16° del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3°) Impútese el gasto que demande el presente decreto al subtítulo 21.01 del Presupuesto de Entradas y Gastos de esta institución.
