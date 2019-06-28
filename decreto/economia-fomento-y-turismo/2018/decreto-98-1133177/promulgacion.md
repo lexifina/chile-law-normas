@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Alberto Espina Otero, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Andrés Fontaine Talavera, Ministro de Obras Públicas.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- Felipe Ward Edwards, Ministro de Bienes Nacionales.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Eduardo Riquelme Portilla, Subsecretario de Pesca y Acuicultura.
