@@ -1,0 +1,6 @@
+Modifíquense las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, otorgadas a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en calle General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el plazo de inicio de servicio de una (1) estación base autorizada mediante decreto exento N° 334 de 2017, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+.
+3. Apruébese el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados por el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La presente autorización está afecta al pago de derechos por utilización del espectro radioeléctrico, a contar de la fecha de notificación de este decreto.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
