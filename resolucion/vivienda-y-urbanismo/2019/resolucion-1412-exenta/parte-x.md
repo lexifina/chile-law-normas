@@ -1,0 +1,3 @@
+1) Inicia proceso de invalidación del llamado a concurso público para proveer el cargo de Jefe de Departamento Provincial de Cochrane, grado 7º EUR, dependiente del Servicio de Vivienda y Urbanización Región de Aysén del General Carlos Ibáñez del Campo, cuyas Bases fueron aprobadas mediante resolución exenta Nº 3.979, de fecha 25 de junio de 2018.
+2) Notifíquese a todos los postulantes la presente resolución, los cuales tendrán un plazo de 5 días hábiles administrativos para hacer valer sus derechos, contados desde la notificación del presente acto administrativo, conforme al artículo 55 de la ley Nº 19.880.
+3) Publíquese en el Diario Oficial la presente resolución.
