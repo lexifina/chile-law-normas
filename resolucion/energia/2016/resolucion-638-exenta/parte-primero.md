@@ -1,1 +1,0 @@
-Artículo primero: Apruébese la "Norma Técnica para la programación y coordinación de la operación de las unidades que utilicen Gas Natural Regasificado", cuyo texto se adjunta a la presente resolución y forma parte integrante de la misma.

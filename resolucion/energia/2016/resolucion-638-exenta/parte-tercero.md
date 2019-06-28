@@ -1,1 +1,0 @@
-Artículo tercero: La Norma Técnica para la programación y coordinación de la operación de las unidades que utilicen Gas Natural Regasificado, entrará en vigencia a partir de la fecha de publicación de la presente resolución exenta en el Diario Oficial, y en consistencia con lo establecido en los respectivos artículos transitorios de dicha Norma Técnica.
