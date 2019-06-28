@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer cargo de Jefe/a Departamento grado 4 EUR de la Planta Directiva, con desempeño en el Departamento Gestión Urbana, dependiente de la División Desarrollo Urbano, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de mayo de 2018.
