@@ -1,2 +1,0 @@
-1.- Desígnase representante del Ministro de Hacienda en el Consejo de Licitaciones de la Defensoría Penal Pública a doña María Ignacia Martínez Hurtado, RUT N° 13.882.402-0, Coordinadora de Género del Ministerio de Hacienda, cuyos datos de contacto son imartinez@hacienda.cl, teléfonos: (56) 2 28282009 - 56 (2) 28282029.
-2.- Déjase sin efecto el decreto exento N° 29, de 25 de enero de 2018 , del Ministerio de Hacienda.
