@@ -1,1 +1,0 @@
-1. Déjase sin efecto, sólo respecto de los titulares de derechos de aprovechamiento de aguas subterráneas de la provincia de Petorca, la resolución DGA Nº 2.129 (exenta), de 29 de julio de 2016 , y la resolución exenta DGA Nº 85, de 16 de enero de 2017.
