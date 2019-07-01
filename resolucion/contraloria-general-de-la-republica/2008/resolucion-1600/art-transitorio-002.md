@@ -1,2 +1,0 @@
-Artículo 2º transitorio.- Para las universidades estatales, el monto que determinará el sometimiento al trámite de toma de razón en las materias indicadas en el Nº 8.3 del artículo 8º será el que exceda de 10.000 unidades tributarias mensuales, y en los Nºs 9.1.6 y 9.2.2 del artículo 9º, el que exceda de 5.000 cuando sea trato directo o licitación privada y de 10.000 cuando sea licitación pública.
-Esta disposición regirá hasta el 31 de diciembre de 2009, pudiendo renovarse o ser dejada sin efecto según el uso que se haga de la liberalidad.
