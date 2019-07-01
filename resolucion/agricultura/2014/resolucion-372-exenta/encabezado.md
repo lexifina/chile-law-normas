@@ -1,7 +1,0 @@
-ESTABLECE NORMAS GENERALES DE CERTIFICACIÓN DE SEMILLAS AGRÍCOLAS Y DE PLANTAS FRUTALES Y DEROGA RESOLUCIONES Nº 6.559, DE 2006, Y Nº2.754, DE 1996
-Núm. 372 exenta.- Santiago, 16 de enero de 2014.- Vistos: La Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 1.764, de 1977, que fija Normas para la Investigación, Producción y Comercio de Semillas; el decreto Nº 188, de 1978, del Ministerio de Agricultura, reglamento del anterior para semillas de cultivo; el decreto Nº 195, de 1979, del Ministerio de Agricultura, reglamento del DL Nº 1.764 para semillas y plantas frutales; las resoluciones Nº 2.433, de 2012, que delega atribuciones en autoridades del Servicio Agrícola y Ganadero, y deroga resoluciones que indica Nº 6.559, de 2006, y Nº 2.754, de 1996, todas del Servicio Agrícola y Ganadero.
-Considerando:
-1. Que corresponde al Servicio Agrícola y Ganadero dictar las Normas Generales y Específicas de Certificación de Semillas Agrícolas y de Plantas Frutales.
-2. Que esta autoridad debe en forma permanente reestudiar las disposiciones legales para perfeccionar y actualizar las Normas Generales de Certificación de Semillas y Plantas Frutales para, entre otros objetivos, armonizarlas con las normas internacionales en la materia.
-3. Que el proyecto modificatorio de las Normas Generales de Certificación de Semillas y Plantas Frutales ha sido sometido a consideración del Comité Técnico Normativo, reunido el 14 de noviembre del año 2013.
-Resuelvo:
