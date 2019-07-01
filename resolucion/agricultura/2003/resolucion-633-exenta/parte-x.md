@@ -98,6 +98,8 @@ Fragaria yesca Tomato black ring virus (TBRV)
 (Frutilla) Xylella fastidiosa
 Juglans regia Cherry leaf roll
 (Nogal) virus (CLRV)
+Juglans microcarpa Xylella fastidiosa
+Cherry leaf roll virus
 Litchi chinensis Sin Declaración Adicional
 (Litchi)
 Malus domestica Apple proliferation
