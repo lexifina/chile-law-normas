@@ -1,0 +1,1 @@
+6. Establécese para los titulares de derechos de aprovechamiento de aguas indicados en los 2 puntos anteriores, una frecuencia de medición de una vez al mes y una frecuencia de transmisión de los datos de una vez al mes.

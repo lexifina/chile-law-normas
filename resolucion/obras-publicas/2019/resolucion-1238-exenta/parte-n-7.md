@@ -1,0 +1,1 @@
+7. Déjase constancia que a los titulares de derechos de aprovechamiento de aguas indicados en los resuelvo 4 y 5, se les podrá ordenar el cumplimiento de algunos de los estándares indicados en el artículo 7 de la presente resolución, mediante resolución DGA Regional.
