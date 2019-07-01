@@ -1,0 +1,1 @@
+1. Déjase sin efecto la resolución DGA Nº 2.129 (exenta), de 29 de julio de 2016 , la resolución (exenta) DGA Nº 85, de 16 de enero de 2017, la resolución DGA Nº 2.745 (exenta) de 24 de octubre de 2018 y la resolución DGA Nº 475 (exenta) de 26 de marzo de 2019 .
