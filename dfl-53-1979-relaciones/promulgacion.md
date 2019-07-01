@@ -1,2 +1,0 @@
-Tómese razón, regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Cubillos Sallato, Ministro de Relaciones Exteriores.
-Lo que transcribo a US. para su conocimiento.- Enrique Melkonian Cadi, Director General Administrativo.
