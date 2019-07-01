@@ -1,0 +1,1 @@
+9. Comuníquese la presente resolución a los Sres. Jefes de División, Departamento y Unidades de la Dirección General de Aguas, a los Directores Regionales de Aguas y a las demás oficinas de la Dirección General de Aguas que corresponda.
