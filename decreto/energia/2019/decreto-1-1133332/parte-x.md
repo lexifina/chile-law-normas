@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 1 de diciembre de 2018, a don Mauricio Roberto Henríquez Flores, cédula nacional de identidad N° 15.551.630-5, ingeniero civil aeroespacial, como Secretario Regional Ministerial de Energía de la Región del Biobío, grado 4° EUS de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Concepción.
+2.- Déjase presente que don Mauricio Roberto Henríquez Flores, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Déjase presente que la persona designada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Energía, subtítulo 21, ítem 01, asignación 001.
