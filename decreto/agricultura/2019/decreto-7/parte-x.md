@@ -1,0 +1,2 @@
+1º.- Acéptese, a contar del día 1 de abril de 2019 la renuncia presentada por don René Araneda Amigo, RUT Nº 5.248.208-9, a su cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía, titular de la Planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º.- Déjese establecido que don René Araneda Amigo no se encuentra sometido a Sumario Administrativo.
