@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DE CONSEJO Nº 3.033, DE 2019, QUE "MODIFICA ACUERDO DE CONSEJO Nº 2.855, DE 2014, MODIFICADO POR ACUERDOS DE CONSEJO Nº 2.911, DE 2016 Y Nº 3.019, DE 2018, REFERIDOS AL "COMITÉ AGROSEGUROS"", Y MODIFICA EL REGLAMENTO DEL COMITÉ
+Núm. 62.- Santiago, 31 de mayo de 2019.
+Visto:
+1. El Acuerdo de Consejo Nº 2.855, de 2014, que "Deja sin efecto Acuerdo de Consejo Nº 2.084, de 2000, modificado por Acuerdos de Consejo Nº 2.140, de 2001; Nº 2.366, de 2005; Nº 2.388, de 2006; Nº 2.481, de 2008; Nº 2.592 y Nº 2.628, ambos de 2010; Nº 2.735, de 2012, y Nº 2.828, de 2014, que Creó el "Comité de Seguro Agrícola", ahora denominado "Comité de Seguros del Agro - Agroseguros", y Fija Normas de Funcionamiento de dicho Comité", el que fue ejecutado por la resolución (A) Nº 13, de 2015, de Corfo, acto administrativo que, además, aprobó el Reglamento del "Comité de Seguros del Agro".
+2. Que, el citado Acuerdo de Consejo Nº 2.855, de 2014, fue modificado por los Acuerdos de Consejo Nº 2.911, de 2016 y Nº 3.019, de 2018, ejecutados por las resoluciones (A) Nº 79, de 2016 y Nº 24, de 2019, ambas de Corfo, respectivamente, las que también modificaron el Reglamento del "Comité Agroseguros".
+3. El Acuerdo de Consejo Nº 3.033, de 2019, que "Modifica Acuerdo de Consejo Nº 2.855, de 2014, modificado por Acuerdos de Consejo Nº 2.911, de 2016 y Nº 3.019, de 2018, referidos al "Comité Agroseguros"".
+4. El artículo 3º de la ley Nº 19.880, que dispone que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+5. Las facultades que me confiere la ley Nº 6.640 y el Reglamento General de la Corporación, aprobado mediante decreto Nº 360, de 1945, del Ministerio de Economía; y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Resuelvo:
