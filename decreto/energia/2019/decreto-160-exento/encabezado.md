@@ -1,0 +1,5 @@
+FIJA PRECIOS DE REFERENCIA Y PARIDAD PARA KEROSENE DOMÉSTICO
+Núm. 160 exento.- Santiago, 2 de julio de 2019.
+Visto:
+Lo dispuesto en el DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.030 y sus modificaciones, en especial las introducidas por la ley Nº 20.493; en el decreto supremo Nº 211, de 2000, que Aprueba nuevo Reglamento de la ley Nº 19.030, que crea Fondo de Estabilización de Precios del Petróleo, modificado por decreto supremo Nº 97, de 2009, ambos del Ministerio de Minería; en el oficio ordinario Nº 423/2019, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los artículos 6º y 7º del referido Reglamento; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
