@@ -1,2 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos N° 52, de 30 de abril de 2019, fija procedimiento de identificación como contribuyente catalogado como exportador de servicios prestados y utilizados totalmente en el extranjero.
-El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de abril de 2019.
