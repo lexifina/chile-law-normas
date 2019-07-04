@@ -1,0 +1,1 @@
+Artículo séptimo: Para efectos del financiamiento y desarrollo de las actividades del componente Acompañamiento en la Educación Superior, sólo serán considerados aquellos estudiantes que cumplan con los criterios de habilitación del Programa y que se hayan matriculado en las Instituciones de Educación Superior del Programa, dentro del periodo establecido para estos efectos.
