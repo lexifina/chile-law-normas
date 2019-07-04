@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del día 7 de noviembre de 2018, la renuncia voluntaria presentada por doña Sofía Gabriela Ávalos Morales, RUT 15.032.016-K, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Atacama, funcionaria de la Planta de Directivos, grado 6º de la EUS.
+2º. Déjese constancia que la persona anteriormente individualizada no se encuentra sometida a investigación sumaria o sumario administrativo alguno.
