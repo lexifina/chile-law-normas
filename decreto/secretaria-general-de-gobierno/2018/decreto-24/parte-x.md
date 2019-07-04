@@ -1,0 +1,2 @@
+1º. Desígnase a don Bruno Baranda Ferrán, Cédula de Identidad Nº 7.563.445-5, como Presidente del Directorio de la Empresa Televisión Nacional de Chile, de acuerdo a lo establecido en la letra a) del artículo 4º de la ley Nº 19.132 .
+2º. Que, por razones impostergables y de buen servicio, la persona designada ha debido asumir sus funciones a partir del día 20 de diciembre de 2018, sin esperar la total tramitación del presente decreto.
