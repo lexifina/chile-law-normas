@@ -1,0 +1,2 @@
+1. Apruébanse los convenios celebrados entre el Ministerio de Vivienda y Urbanismo y los profesionales individualizados en la tabla inserta en el resuelvo 2, los que se entenderá forman parte integrante de la presente resolución.
+2. Desígnase a los siguientes profesionales, que aprobaron el proceso de acreditación, para actuar como "Evaluadores Energéticos Externos", para que puedan realizar la calificación energética de proyectos que el Ministerio de Vivienda y Urbanismo o Serviu les encargue, como asimismo de proyectos particulares:
