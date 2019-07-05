@@ -82,24 +82,35 @@ g) Ser transparentes respecto de la exigencia estipulada
 Los Estándares elaborados indican claramente qué tan apropiados son los aprendizajes de los estudiantes de acuerdo con lo estipulado en el currículum vigente y comunican de manera precisa y comprensible a los diferentes actores de la comunidad educativa los requisitos mínimos para alcanzar cada Nivel de Aprendizaje.
 -----------------------------------------------
 5 Para efectos del procedimiento de elaboración de los Estándares de Aprendizaje se entiende que el término "especialistas" incluye a docentes, académicos y otros profesionales del ámbito de la educación.
-Estándares de Aprendizaje 4º básico
+.
+Estándares de Aprendizaje 4° básico
 Matemática
 DEFINICIÓN
 Nivel de Aprendizaje Adecuado
-Los estudiantes de cuarto básico que alcanzan el Nivel de Aprendizaje Adecuado han adquirido de manera satisfactoria los conocimientos y habilidades matemáticos definidos en el currículum vigente para el periodo evaluado1.
---------------------------------------------------
-1 El periodo evaluado corresponde a los cursos de 1º a 4º básico.
-En la prueba SIMCE, estos estudiantes muestran evidencia de que comprenden los conceptos y procedimientos básicos de números y operaciones, patrones y álgebra, geometría, medición, y datos y probabilidades propios del periodo. Asimismo, muestran generalmente que son capaces de aplicar dichos conocimientos y las habilidades matemáticas de resolver problemas, representar, modelar y argumentar en situaciones directas, y en problemas de uno o dos pasos en los que se requiere seleccionar datos, organizar la información o establecer un procedimiento apropiado.
+Los estudiantes de 4º básico que alcanzan el Nivel de Aprendizaje Adecuado han adquirido de manera satisfactoria(1) los conocimientos y habilidades matemáticos definidos en el Currículum vigente para el periodo evaluado(²).
+En la prueba Simce, muestran evidencia de que comprenden los conceptos y procedimientos básicos(³) de números y operaciones, patrones y álgebra, geometría, medición y datos y probabilidades propios del periodo. Asimismo, muestran generalmente que son capaces de aplicar dichos conocimientos y las habilidades matemáticas de resolver problemas, representar, modelar y argumentar en situaciones directas y en problemas rutinarios en los que se requiere seleccionar datos, organizar la información o establecer un procedimiento apropiado.
+------------------------------------------------------------------------
+(1) Esto significa haber consolidado aquellos aprendizajes considerados fundamentales debido a que permiten transitar hacia aprendizajes más complejos. El logro satisfactorio no implica necesariamente alcanzar todos los Objetivos de Aprendizaje estipulados en el Currículum vigente, ya que los Niveles de Aprendizaje son pasos o escalones intermedios por los que se transita hacia el logro de lo propuesto en dicho Currículum y que permiten evaluar qué tan cerca o lejos se está de alcanzarlo.
+(2) El periodo evaluado corresponde a los cursos de 1º a 4º básico.
+(3) Son aquellos conceptos y procedimientos considerados fundamentales puesto que son prerrequisitos para la construcción de conocimientos más complejos o abstractos exigidos, ya sea del mismo curso o de cursos superiores.
 Nivel de Aprendizaje Elemental
-Los estudiantes de cuarto básico que alcanzan el Nivel de Aprendizaje Elemental han adquirido de manera parcial los conocimientos y habilidades matemáticos definidos en el currículum vigente para el periodo evaluado.
-En la prueba SIMCE, estos estudiantes muestran evidencia de que comprenden los conceptos y procedimientos más elementales de números y operaciones, patrones y álgebra, geometría, medición, y datos y probabilidades propios del periodo. Asimismo, muestran generalmente que son capaces de aplicar dichos conocimientos y las habilidades matemáticas de resolver problemas, representar, modelar y argumentar en situaciones directas, y en problemas de un paso en que los datos y operación a utilizar resultan evidentes, o que dependen de rutinas aprendidas que se han practicado extensivamente.
+Los estudiantes de 4° básico que alcanzan el Nivel de Aprendizaje Elemental han adquirido de manera parcial(4) los conocimientos y habilidades matemáticos definidos en el Currículum vigente para el periodo evaluado.
+En la prueba Simce, muestran evidencia de que comprenden los conceptos y procedimientos más elementales(5) de números y operaciones, patrones y álgebra, geometría, medición y datos y probabilidades propios del periodo. Asimismo, muestran generalmente que son capaces de aplicar dichos conocimientos y las habilidades matemáticas de resolver problemas, representar, modelar y argumentar en situaciones directas y en problemas rutinarios, con enunciados breves, en que los datos, conceptos y operación a utilizar se presentan de forma directa.
 Nivel de Aprendizaje Insuficiente
-Los estudiantes de cuarto básico que se ubican en el Nivel de Aprendizaje Insuficiente no logran los aprendizajes requeridos para alcanzar el Nivel de Aprendizaje Elemental.
-En la prueba SIMCE, estos estudiantes muestran escasa evidencia de que comprenden los conceptos y procedimientos más elementales de números y operaciones, patrones y álgebra, geometría, medición, y datos y probabilidades propios del periodo; así como un escaso dominio de las habilidades matemáticas de resolver problemas, representar, modelar y argumentar. Por lo general, sólo logran aplicar algunos conocimientos y habilidades en situaciones directas y en problemas que se han practicado extensivamente y que presentan algún tipo de mediación y apoyo.
----------------------------------------------------
-2 Problemas rutinarios son aquellos problemas familiares para los estudiantes en los cuales su resolución implica seleccionar y aplicar conceptos y procedimientos aprendidos. Se trata de problemas similares a los practicados en clase.
-* Los Niveles de Aprendizaje de Matemática 4º básico se establecieron a partir del Marco Curricular 2002 (decreto supremo de Educación Nº 232 que modifica el decreto supremo de Educación Nº 40 de 1996) y las Bases Curriculares 2012 (decreto supremo de Educación Nº 439). Sin embargo, los contenidos en negrita forman parte sólo de las Bases Curriculares 2012 y entrarán en vigencia una vez que las pruebas SIMCE se construyan a partir de éstas.
-PUNTAJES ASOCIADOS A LOS NIVELES DE APRENDIZAJE DE MATEMÁTICA 4º BÁSICO
+Los estudiantes de 4º básico que se ubican en el Nivel de Aprendizaje Insuficiente no logran los aprendizajes requeridos para alcanzar el Nivel de Aprendizaje Elemental.
+En la prueba Simce, muestran escasa evidencia de que comprenden los conceptos y procedimientos más elementales de números y operaciones, patrones y álgebra, geometría, medición y datos y probabilidades propios del periodo; así como un escaso dominio de las habilidades matemáticas de resolver problemas, representar, modelar y argumentar. Por lo general, solo logran aplicar algunos conocimientos y habilidades en situaciones directas y en problemas que se han practicado extensamente y que presentan algún tipo de mediación y apoyo.
+REQUISITOS MÍNIMOS DE MATEMÁTICA 4° BÁSICO
+.
+----------------------------------------------
+(4) Esto significa alcanzar de manera incipiente los aprendizajes considerados fundamentales; lo anterior implica haber consolidado las habilidades y los conocimientos más rudimentarios de dichos aprendizajes.
+(5) Son aquellos conceptos y procedimientos con menor demanda cognitiva para su comprensión o aplicación, ya sea debido a que han existido reiteradas oportunidades para aprenderlos en cursos anteriores o porque su nivel de abstracción es menor.
+(6) Las habilidades matemáticas descritas en las Bases Curriculares son: resolver problemas, representar, modelar y argumentar.
+(7) Los problemas rutinarios son aquellos problemas familiares para los estudiantes, cuya resolución implica seleccionar y aplicar conceptos y procedimientos aprendidos; se trata de problemas similares a los practicados en clases.
+(8) Se entiende por ecuaciones sencillas aquellas que pueden resolverse utilizando estrategias de conteo, por ejemplo, 20 + X = 25.
+.
+PUNTAJES ASOCIADOS A LOS NIVELES DE APRENDIZAJE DE MATEMÁTICA 4° BÁSICO
+.
+.
 DEFINICIÓN
 Se entenderá por Estándares de Aprendizaje lo que en la literatura especializada se define como estándares de desempeño. Los Estándares están referidos a los Objetivos Generales señalados en la Ley General de Educación y a sus respectivas bases curriculares, y se encuentran directamente ligados a la evaluación del logro de dichos objetivos.
 Los Estándares de Aprendizaje son referentes que describen lo que los estudiantes deben saber y poder hacer para demostrar en las evaluaciones SIMCE determinados niveles de cumplimiento de los Objetivos de Aprendizaje estipulados en el currículum vigente. Los Estándares de Aprendizaje elaborados para 4º y 8º básico definen tres Niveles de Aprendizaje: Nivel Adecuado, Nivel Elemental y Nivel Insuficiente.
@@ -128,38 +139,25 @@ En la prueba SIMCE, estos estudiantes muestran escasa evidencia de que comprende
 2 Problemas rutinarios son aquellos problemas familiares para los estudiantes en los cuales su resolución implica seleccionar y aplicar conceptos y procedimientos aprendidos. Se trata de problemas similares a los practicados en clase.
 PUNTAJES ASOCIADOS A LOS NIVELES DE APRENDIZAJE DE MATEMÁTICA 8º BÁSICO
 .
-Estándares de Aprendizaje 4º básico
+ESTÁNDARES DE APRENDIZAJE PARA 4° BÁSICO LECTURA
+.
+Estándares de Aprendizaje 4° básico
 Lectura
-DEFINICIÓN
+DEFINICIÓN GENERAL
 Nivel de Aprendizaje Adecuado
-Los estudiantes de cuarto básico que alcanzan el Nivel de Aprendizaje Adecuado han adquirido las habilidades básicas de comprensión lectora definidas en el currículum vigente para el periodo evaluado1.
---------------------------------------------------
-1 El periodo evaluado corresponde a los cursos de 1º a 4º básico.
-En la prueba SIMCE, estos estudiantes muestran evidencia de que al leer diversos tipos de textos apropiados para cuarto básico son capaces de: Alcanzar una comprensión global de lo leído en textos de tema poco familiar; secuenciar cronológicamente los eventos expuestos; reconocer causas o consecuencias de los hechos, tanto explícitas como sugeridas; localizar información explícita; realizar inferencias directas a partir de conexiones tanto evidentes como sugeridas; interpretar el lenguaje figurado a partir de claves sugeridas; y reflexionar sobre la lectura para emitir opiniones fundamentadas en lo leído.
+Los estudiantes de 4° básico que alcanzan el Nivel de Aprendizaje Adecuado han adquirido las habilidades básicas de comprensión lectora definidas en el Currículum vigente para el periodo evaluado(9).
+En la prueba Simce, muestran evidencia de que, al leer una variedad de textos literarios y no literarios apropiados para 4° básico, son capaces de: localizar información explícita que se encuentra en el cuerpo de un texto; realizar interpretaciones y relaciones para establecer de qué trata un texto, secuenciar acciones, realizar inferencias y determinar el significado de palabras y de expresiones en lenguaje figurado; y reflexionar sobre la lectura para resolver tareas sencillas aplicando información del texto y para formular opiniones fundamentadas en lo leído.
 Nivel de Aprendizaje Elemental
-Los estudiantes de cuarto básico que alcanzan el Nivel de Aprendizaje Elemental han adquirido de manera parcial las habilidades básicas de comprensión lectora definidas en el currículum vigente para el periodo evaluado.
-En la prueba SIMCE, estos estudiantes muestran evidencia de que al leer diversos tipos de textos apropiados para cuarto básico son capaces de: Alcanzar una comprensión global de lo leído en textos de tema familiar; secuenciar cronológicamente las acciones en una narración breve; reconocer causas o consecuencias explícitas de los hechos; localizar información explícita que aparece destacada o que aparece en el cuerpo de un texto breve de sintaxis simple; realizar inferencias directas a partir de conexiones evidentes; interpretar una expresión familiar de lenguaje figurado; y reflexionar sobre la lectura para emitir impresiones personales sobre diversos aspectos del texto.
+Los estudiantes de 4° básico que alcanzan el Nivel de Aprendizaje Elemental han adquirido de manera parcial las habilidades básicas de comprensión lectora definidas en el Currículum vigente para el periodo evaluado.
+En la prueba Simce, muestran evidencia de que, al leer una variedad de textos literarios y no literarios apropiados para 4° básico, son capaces de: localizar información explícita que resulta fácil de encontrar; realizar interpretaciones y relaciones sencillas para establecer de qué trata un texto, secuenciar acciones, realizar inferencias y determinar el significado de palabras y de expresiones en lenguaje figurado; y reflexionar sobre la lectura para resolver tareas sencillas aplicando información fácilmente identificable en el texto y para emitir impresiones personales sobre diversos aspectos de lo leído.
 Nivel de Aprendizaje Insuficiente
-Los estudiantes de cuarto básico que se ubican en el Nivel de Aprendizaje Insuficiente no logran los aprendizajes requeridos para alcanzar el Nivel de Aprendizaje Elemental.
-En la prueba SIMCE, estos estudiantes muestran escasa evidencia de que al leer diversos tipos de textos apropiados para cuarto básico son capaces de: Alcanzar una comprensión global de lo leído; realizar inferencias directas; localizar información explícita que aparece en el cuerpo de un texto; y reflexionar sobre la lectura para emitir impresiones personales sobre diversos aspectos del texto.
-----------------------------------------------------
-2 Se espera que los estudiantes de 4º básico trabajen con los siguientes tipos de texto:
-Texto continuo: Escrito que consiste en una secuencia de enunciados lingüísticos que se organizan en párrafos. Usa una variedad mínima de tipografías, tamaños de tipografía y colores. No incluye recuadros, dibujos o símbolos, o bien, incluye uno o dos que no desvían la atención del estudiante. Corresponde a lo que tradicionalmente se ha llamado texto.
-Texto discontinuo: Documento que organiza y expone la información no como una secuencia de enunciados lingüísticos, sino de modo tabular, y recurriendo a una diversidad de códigos. Estos textos combinan recuadros, dibujos o símbolos cuya información se presenta con diferentes colores, tipografías y tamaños. Algunos tipos de texto discontinuo son las tablas, los gráficos, los diagramas, los avisos publicitarios, los horarios, los catálogos y los índices.
-Texto mixto: Escrito que incluye varios textos en su interior (por ejemplo, un texto principal, una nota al pie y un recuadro con texto) y diversos dibujos o símbolos.
-3 Sintaxis simple: La que caracteriza a un texto continuo formado por oraciones simples o con pocas cláusulas subordinadas o ramificadas (subordinadas dentro de otras subordinadas).
-Sintaxis compleja: La que caracteriza a un texto continuo formado por oraciones con abundantes cláusulas subordinadas y ramificadas.
-4 Tema familiar:
-a) Aquel cuyo contenido es cercano a la experiencia
-de mundo del estudiante.
-b) Aquel cuyo contenido es conocido por el
-estudiante debido a sus experiencias previas de
-lectura.
-c) Aquel cuya estructura y contenido son conocidos
-por el estudiante debido a sus experiencias
-previas de lectura.
-5 Situación familiar: La que por su estructura o contenido es cercana a la experiencia de mundo del estudiante.
-PUNTAJES ASOCIADOS A LOS NIVELES DE APRENDIZAJE DE LECTURA 4º BÁSICO
+Los estudiantes de 4° básico que se ubican en el Nivel de Aprendizaje Insuficiente no logran los aprendizajes requeridos para alcanzar el Nivel de Aprendizaje Elemental.
+En la prueba Simce, muestran escasa evidencia de que, al leer una variedad de textos literarios y no literarios apropiados para 4° básico, son capaces de localizar información explícita fácil de encontrar, realizar interpretaciones y relaciones sencillas y reflexionar sobre la lectura.
+----------------------------------------------
+(9) El periodo evaluado corresponde a los cursos de 1º a 4º básico.
+REQUISITOS MÍNIMOS DE LECTURA 4° BÁSICO
+.
+PUNTAJES ASOCIADOS A LOS NIVELES DE APRENDIZAJE DE LECTURA 4° BÁSICO
 .
 Estándares de Aprendizaje 8º básico
 Lectura
