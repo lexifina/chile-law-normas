@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el texto íntegro del artículo 2º .- del decreto exento Nº 11, de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio , por el siguiente:
+"Artículo 2º: Fíjase como primer subrogante del Subsecretario del Patrimonio Cultural en la persona que ejerza la jefatura de la División de Patrimonio Cultural y en ausencia de este último, como segundo subrogante, en la persona que ejerza la jefatura del Departamento de Gestión de Proyectos Patrimoniales, ambos de dicha Subsecretaría.".

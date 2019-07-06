@@ -1,0 +1,8 @@
+MODIFICA ORDEN DE SUBROGACIÓN DEL SUBSECRETARIO DEL PATRIMONIO CULTURAL FIJADO MEDIANTE DECRETO Nº 11, DE 23 DE AGOSTO DE 2018, DEL MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO
+Núm. 16 exento.- Valparaíso, 27 de junio de 2019.
+Visto:
+Lo dispuesto en el artículo 32 N° 6 y 35 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en la ley Nº 21.045, que crea el Ministerio de las Culturas, las Artes y el Patrimonio; en el DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los órganos de la Administración del Estado; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en el decreto exento Nº 11, de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio; y en la resolución Nº 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1.- Que, a través del decreto exento Nº 11, de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio, se fijó el orden de subrogación de los Subsecretarios del Ministerio.
+2.- Que, con el fin de dotar de mayor eficacia y eficiencia a los procesos de la Subsecretaría del Patrimonio Cultural, resulta necesario modificar el mencionado acto administrativo, por lo que
+Decreto:
