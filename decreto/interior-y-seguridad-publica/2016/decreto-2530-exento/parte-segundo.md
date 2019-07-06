@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto la autorización otorgada en el artículo primero del decreto exento 1.260, de fecha 21 de marzo de 2013 , para la circulación en días y horas inhábiles de vehículos arrendados para su uso en la Región de Los Ríos, en razón de haberse puesto término a los respectivos contratos.
