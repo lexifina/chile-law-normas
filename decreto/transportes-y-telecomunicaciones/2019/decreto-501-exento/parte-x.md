@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQJ-30, para la comuna de Pudahuel, Región Metropolitana de Santiago, por renuncia de su titular, Centro Cultural Radiofónico de Pudahuel, RUT N° 65.032.114-6, de conformidad con lo dispuesto en el artículo 23º de la ley.
