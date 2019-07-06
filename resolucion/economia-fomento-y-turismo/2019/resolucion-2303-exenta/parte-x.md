@@ -1,0 +1,1 @@
+Por resolución exenta N° 2.303, de 21 de junio de 2019, de esta Subsecretaría, recházanse las solicitudes de modificación señaladas en la resolución extractada, y publicada íntegramente en el sitio web www.subpesca.cl, en virtud del artículo 142 letra e) de la Ley General de Pesca y Acuicultura.
