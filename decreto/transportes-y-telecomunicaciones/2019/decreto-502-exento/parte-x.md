@@ -1,0 +1,1 @@
+1. Certifícase, la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQK-149, para la comuna de Curanilahue, Región del Biobío, por renuncia de su titular, Agrupación Cultural Difusión Armonía Curanilahue, RUT Nº 65.045.944-K, de conformidad con lo dispuesto en el artículo 23º de la ley.
