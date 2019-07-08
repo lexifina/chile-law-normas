@@ -2,3 +2,4 @@ Determínase, para los efectos del D.S. N° 72/91, del Ministerio de Transportes
 Salvo, respecto a los servicios de taxi colectivo que presten servicios en las vías de la ciudad de Penco, respecto a los cuales se FIJA en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.
 Respecto a los servicios de taxis colectivos que presten servicios en las vías de la ciudad de Mulchén, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.
 Respecto a los servicios de buses y taxis colectivo que presten servicios en las vías de las comunas de Chillán y Chillán Viejo, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.
+Respecto a los servicios de buses que presten servicios en las vías de la comuna de Tomé, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.
