@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Alberto Espina Otero, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.
+Lo que transcribo a US. para su conocimiento.- Ricardo G. Rojas, Director General Administrativo.
