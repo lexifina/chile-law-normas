@@ -1,0 +1,4 @@
+1° Fíjase en tres (3) el número máximo de variantes para cada trazado troncal para los buses que prestan servicios urbanos en las vías de la comuna de Tomé.
+2° Modifícase la resolución exenta N° 1, de 6 de enero de 1992 , de esta Secretaría Regional, citada en el visto, en el sentido de agregar a continuación del último párrafo del resuelvo único, el siguiente párrafo nuevo:
+"Respecto a los servicios de buses que presten servicios en las vías de la comuna de Tomé, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal".
+3° Los servicios urbanos señalados precedentemente que a la fecha de la presente resolución cuenten con un número superior de variantes por troncal, deberán ajustarse a lo dispuesto en el numeral 1 anterior, dentro de un plazo de un (1) año a contar de la fecha de publicación de la presente resolución.
