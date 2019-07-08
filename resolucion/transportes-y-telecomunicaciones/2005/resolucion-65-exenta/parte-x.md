@@ -267,3 +267,26 @@ Ruta N-55 (Camino a Pinto).
 REGRESO Ruta N-55 (Camino a Pinto)-Río Viejo-
 Barros Arana-Av. Collín-Av. O'Higgins-
 Constitución-Terminal.
+VI. TERMINAL DE BUSES SOCIEDAD DE TRANSPORTES, COMERCIAL E INVERSIONES LA PALMERA LIMITADA.
+1. Servicio con destino a Chillán - San Carlos - San Fabián de Alico (Ruta 5 Sur).
+SALIDA Terminal - Chorrillos - Diego Portales
+- Av. Argentina - Constitución -
+Sargento Aldea - Bulnes - Av. O'Higgins -
+Ruta 5 Sur.
+ENTRADA Ruta 5 Sur - Av. O'Higgins - Itata -
+Rosas - Gamero - Isabel Riquelme -
+El Roble - Av. Argentina - Av.
+Francisco Ramírez - Av. Coihueco -
+Diego Portales - Chorrillos -
+Terminal.
+2. Servicios con destino a Chillán - San Nicolás - Ninhue (Ruta 5 Sur).
+SALIDA Terminal - Chorrillos - Diego
+Portales - Av. Argentina -
+Constitución - Sargento Aldea -
+Bulnes - Av. O'Higgins - Ruta 5 Sur.
+ENTRADA Ruta 5 Sur - Av. O'Higgins -
+Itata - Rosas - Gamero -
+Isabel Riquelme - El Roble -
+Av. Argentina - Av. Francisco
+Ramírez - Av. Coihueco - Diego
+Portales - Chorrillos - Terminal.
