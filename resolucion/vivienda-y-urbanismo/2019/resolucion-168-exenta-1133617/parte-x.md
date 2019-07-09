@@ -1,0 +1,3 @@
+1° Apruébanse las nóminas de 50 postulantes seleccionados para la adjudicación del subsidio habitacional correspondiente al Llamado de postulación en condiciones especiales del Sistema Integrado de Subsidio Habitacional, regulado por el DS N° 1 (V. y U.), de 2011, en su Título I, Tramo 1, para adquisición de vivienda nueva en la comuna de Chillán, en los proyectos que se indican a continuación, nóminas que entienden formar parte integrante de esta resolución.
+.
+2° Las nóminas de postulantes seleccionados conforme al resuelvo 1° precedente se encontrarán publicadas a contar del día hábil siguiente a la publicación en el Diario Oficial, en las oficinas de Serviu Región de Ñuble, calle 18 de Septiembre N° 530, Chillán.
