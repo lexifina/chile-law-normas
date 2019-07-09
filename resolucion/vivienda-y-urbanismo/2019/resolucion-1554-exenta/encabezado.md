@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 590 EXENTA (V. Y U.), DE 2019 Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS Y APRUEBA PROYECTOS SELECCIONADOS EN EL CIERRE DEL 25 DE ABRIL DE 2019
+Santiago, 4 de julio de 2019.- Hoy se resolvió lo que sigue:
+Núm. 1.554 exenta.
+Vistos:
+a) El DS N° 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N° 152 (V. y U.) de fecha 10 de enero de 2019, y sus modificaciones, que autoriza efectuar llamados a postulación y comprometer recursos durante el año 2019 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.) de 2011;
+c) La resolución exenta N° 590 (V. y U.), de fecha 15 de febrero de 2019 y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación colectiva para proyectos de construcción en nuevos terrenos en las regiones que indica;
+d) La resolución exenta N° 1.875 (V. y U.), de 2015 y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda, y
+Considerando:
+1. La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el visto c) precedente;
+2. Que, mediante la resolución señalada en el visto c) precedente, se llamó a concurso en condiciones especiales, a las regiones de Coquimbo, Valparaíso, Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, Araucanía, Los Ríos, Los Lagos y Metropolitana, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, en la alternativa de Postulación Colectiva a proyectos de construcción en Nuevos Terrenos, que obtengan su calificación hasta los días 7 de marzo, 25 de abril y 27 de junio de 2019, que para este caso corresponde al día 25 de abril de 2019, dicto la siguiente
+Resolución:
