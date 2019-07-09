@@ -1,0 +1,1 @@
+1. Autorízase a la empresa DITAB Chile SpA para la comercialización en el país de los productos de tabaco de la marca Tennesie en las variantes y formato señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
