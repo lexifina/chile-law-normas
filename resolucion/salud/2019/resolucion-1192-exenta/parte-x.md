@@ -1,0 +1,3 @@
+1º.- Modifíquese la resolución exenta Nº 59, de 12 de marzo de 2019, del Ministerio de Salud, que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el gramaje señalado para los productos de la marca Pall Mall, variante "Virginia", cuya comercialización se autoriza, reemplazándose la expresión "35 gramos" por "30 gramos".
+2º.- Modifíquese la razón social de la empresa importadora individualizada como "British American Tobacco Chile S.A." por "BAT Chile S.A.".
+3º.- Déjase establecido que en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 1.509, de 29 de noviembre de 2017, del Ministerio de Salud.
