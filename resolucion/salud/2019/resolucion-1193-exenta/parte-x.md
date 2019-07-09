@@ -1,0 +1,1 @@
+1. Autorízase a la empresa BAT Chile S.A. para la comercialización en el país de los productos de tabaco de las marcas Kent, Lucky Strike y Pall Mall, en las variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
