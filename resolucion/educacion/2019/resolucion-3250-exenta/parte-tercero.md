@@ -1,0 +1,1 @@
+Artículo tercero.- Contra la presente resolución, procederá el recurso de reposición, el cual deberá interponerse ante esta División de Educación Superior en el plazo de cinco días contados desde su notificación y, en subsidio, podrá interponerse el recurso jerárquico, de conformidad a lo establecido en el artículo 59 de la Ley N° 19.880.
