@@ -1,0 +1,2 @@
+1º.- Modifíquese la resolución exenta Nº 112, de 24 de enero de 2019, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el número de RUT señalado para la empresa comercializadora, reemplazándose el dígito verificador "9" por "7".
+2º.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 112, de 24 de enero de 2019, del Ministerio de Salud.
