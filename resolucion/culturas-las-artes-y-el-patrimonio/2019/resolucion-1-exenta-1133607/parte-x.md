@@ -1,0 +1,5 @@
+1.- Efectúese consulta ciudadana en relación a la declaratoria de ZT del Casco Histórico de la Ciudad de Castro, Provincia de Chiloé, Región de Los Lagos, en los términos planteados en el motivo 7.
+2.- Recábese la opinión de los propietarios de inmuebles insertos en el área de protección propuesta, en relación a la declaratoria de ZT del Casco Histórico de la Ciudad de Castro, Provincia de Chiloé, Región de Los Lagos, en los términos planteados en el motivo 7.
+3.- Publíquese en la página web del CMN, www.monumentos.cl, la información relevante relativa al procedimiento de declaratoria de ZT del Casco Histórico de la Ciudad de Castro, Provincia de Chiloé, Región de Los Lagos, que sea necesaria para la adecuada realización de los procedimientos de consulta señalados en los puntos resolutivos anteriores.
+4.- Publíquense avisos insertos en un medio de prensa de circulación local, y de otros medios de comunicación social que se estimaren pertinentes, a fin de avalar la divulgación efectiva de lo resuelto en la presente resolución.
+5.- Publíquese la presente resolución en el Diario Oficial.
