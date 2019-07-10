@@ -1,1 +1,0 @@
-Promúlgase la Modificación del Plan Regulador Comunal de Coquimbo, Sector La Cantera Alta, en los mismos términos en que fue aprobado por el Consejo Regional en su Acuerdo Nº 520 adoptado en Sesión Extraordinaria Nº 54 de fecha 10 de diciembre de 1996.
