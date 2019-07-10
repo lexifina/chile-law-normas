@@ -1,0 +1,4 @@
+1.- Nómbrase a don Rodrigo Yáñez Benítez, RUT Nº 10.683.614-0, en el cargo de Subsecretario de Relaciones Económicas Internacionales, a contar del 1º de julio de 2019.
+2.- Por razones impostergables de buen servicio, la persona antes individualizada asumirá sus funciones de inmediato a contar de la fecha señalada, sin esperar la total tramitación de este decreto.
+3.- Se deja constancia que don Rodrigo Yáñez Benítez se encuentra obligado a presentar Declaración de Intereses y Patrimonio, dentro del plazo de 30 días corridos siguientes a la fecha de asunción de su cargo, de conformidad a lo establecido en el artículo 5º de la ley Nº 20.880 y su reglamento.
+4.- Impútese el gasto que signifique el presente decreto al Subtítulo 21, Ítem 01, Asignación 001, del Presupuesto en moneda nacional de la Subsecretaría de Relaciones Económicas Internacionales, vigente para el año 2019.
