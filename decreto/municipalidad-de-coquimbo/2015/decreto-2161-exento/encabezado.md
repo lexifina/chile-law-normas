@@ -1,4 +1,0 @@
-DECLARA DESAFECTACIÓN EN LA LOCALIDAD DE GUANAQUEROS PARA VIALIDAD QUE INDICA
-Núm. 2.161 exento.- Coquimbo, 16 de abril de 2015.- Vistos: La ley Nº 18.695 "Orgánica Constitucional de Municipalidades"; ley Nº 20.791, que "Modifica la ley General de Urbanismo y Construcciones en materia de afectaciones de utilidad pública de los Planes Reguladores", promulgada con fecha 24 de octubre de 2014, reemplazo de artículos 59 y 59 bis, y las atribuciones de mi cargo:
-Considerando: 1º Conforme a disposiciones transitorias ley 20.791, según lo dispuesto en artículo transitorio: "que declara de utilidad pública los terrenos que hubieren sido destinados por un plan regulador o seccional a circulaciones, plazas y parques, incluidos sus ensanches, con anterioridad a las disposiciones de las leyes Nos 19.939 y 20.331.
-Decreto:
