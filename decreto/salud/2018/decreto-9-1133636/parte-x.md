@@ -1,0 +1,4 @@
+1º. Renuévase el nombramiento al Dr. Iván Paul Espinoza, RUN 6.791.371-K, en el cargo de Director del Servicio de Salud Ñuble, grado 2 EUS, 80% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años a contar del 2 de febrero de 2018.
+2º. Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo Nº 11 del 6 de febrero de 2015, del Ministerio de Salud .
+3º. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia, asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4º. Impútese el gasto correspondiente, al Subtítulo 21, gastos en personal, del presupuesto del Servicio de Salud Ñuble.
