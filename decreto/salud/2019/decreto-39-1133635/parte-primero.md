@@ -1,0 +1,2 @@
+Artículo primero.- Apruébase la Norma Técnica Nº 0206, emitida en aplicación de las disposiciones contenidas en la letra m), del artículo 6º, del decreto supremo Nº 7, de 2010, del Ministerio de Salud, denominada "Normas para la elaboración de nutriciones parenterales en recetario de farmacia".
+La norma técnica aprobada por este decreto, la cual se adjunta y se entiende formar parte integrante del mismo, consta de 56 páginas, constituida por un cuerpo principal y siete anexos.
