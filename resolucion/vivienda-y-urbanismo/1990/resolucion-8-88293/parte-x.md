@@ -1,3 +1,0 @@
-1. Apruébase el Plan Seccional La Cantera, en conformidad a lo indicado en la memoria explicativa y su anexo, el estudio de factibilidad de agua potable y alcantarillado, la Ordenanza Local y el Plano PSLC- 01, denominado Plan Seccional La Cantera, Comuna de Coquimbo, confeccionado a Escala 1:5000, por el Arquitecto Sr. Marco Antonio López Tobar, documentos que por la presente Resolución se aprueban.
-2. Publíquese el Texto íntegro de esta Resolución y la Ordenanza Local ya referida, en el Diario Oficial, y en extracto en el Diario de mayor circulación de la Comuna.
-3. Archívese en el Conservador de Bienes Raíces, correspondiente a la Comuna, el plano PSCL- 01 anteriormente identificado.
