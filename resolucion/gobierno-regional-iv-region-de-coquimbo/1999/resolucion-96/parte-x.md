@@ -1,2 +1,0 @@
-1.- Promúlgase la Modificación del Plan Regulador Comunal de Coquimbo en los mismos términos en que fue aprobado en el Acuerdo Nº 1.112, adoptado por el Consejo Regional del Gobierno Regional de Coquimbo en la Sesión Extraordinaria Nº 92, celebrada el 13 de julio de 1999.
-2.- La Municipalidad de Coquimbo deberá publicar en el Diario Oficial el texto íntegro de esta resolución y de la modificación a la Ordenanza Local pertinente, además de un extracto de ambos documentos en algún diario de los de mayor circulación en su comuna.
