@@ -1,0 +1,1 @@
+5. Los antecedentes del Plan Regulador Comunal de Paihuano, estarán disponibles a la comunidad en la Dirección de Obras Municipales y en la Secretaría Comunal de Planificación de la Ilustre Municipalidad de Paihuano.
