@@ -1,0 +1,10 @@
+1. Establécese que, los titulares de registros sanitarios de Vacunas Anti Influenza Estacional, deberán incluir en los folletos de información al profesional y al paciente, la información que, en cada caso, se indica a continuación:
+FOLLETO DE INFORMACIÓN AL PROFESIONAL
+ADVERTENCIAS Y PRECAUCIONES
+Síndrome de Guillain-Barré:
+Se ha notificado aparición del Síndrome Guillain-Barré (SGB) asociada temporalmente a la administración de la vacuna anti influenza en tasas estimadas de 1 caso por millón de dosis administradas. Si se ha producido SGB en las 6 semanas posteriores a la anterior vacunación anti influenza, la decisión de administrar [Nombre del medicamento] debe basarse en una cuidadosa consideración de los posibles riesgos y beneficios.
+FOLLETO DE INFORMACIÓN AL PACIENTE
+ADVERTENCIAS Y PRECAUCIONES
+Si la persona a ser vacunada (usted o quien está a su cargo) tiene o ha tenido Síndrome de Guillain Barré (debilidad muscular severa) luego de una vacunación anterior contra la influenza, debe informarlo a su médico o a quien le vaya a administrar la vacuna, de manera de evaluar la conveniencia de esta vacunación.
+2. Determínase un plazo de tres meses contados desde la fecha de la publicación de la presente resolución en el Diario Oficial, para que los titulares de los registros sanitarios de Vacunas Anti Influenza Estacional, independiente de los serotipos que contengan en su formulación, realicen las modificaciones dispuestas en esta resolución, sin que sea necesario someter estos cambios a la aprobación expresa de este Instituto, pero debiendo enviar la nueva versión de los folletos, como notificación de incorporación de los cambios instruidos, a los Subdepartamentos: Farmacovigilancia, y Registro y Autorizaciones Sanitarias, haciendo referencia a esta resolución.
+3. Déjase establecido que las obligaciones señaladas en la presente resolución serán igualmente aplicables a cualquier vacuna anti influenza estacional, independiente de los serotipos que contenga, que a futuro se registre en el Instituto.
