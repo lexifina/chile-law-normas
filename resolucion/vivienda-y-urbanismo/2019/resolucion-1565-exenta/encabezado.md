@@ -1,0 +1,17 @@
+LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, A LAS REGIONES QUE INDICA, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA
+Santiago, 4 de julio de 2019.- Hoy se resolvió lo que sigue:
+Núm. 1.565 exenta.
+Visto:
+a) El D.S. Nº 10 (V. y U.), de 2015 , que reglamenta el Programa Habitabilidad Rural, en especial sus artículos 36 y 38.
+b) La ley Nº 20.898 que establece un procedimiento simplificado para la regularización de viviendas de autoconstrucción.
+c) La resolución exenta Nº 3.129 (V. y U.), de fecha 16 de mayo de 2016, que aprueba el Cuadro Normativo de Estándar Técnico de Habitabilidad Rural, dando cumplimiento a lo establecido en el artículo 47 del Párrafo I del Capítulo V del D.S. Nº 10 (V. y U.) de 2015.
+d) La resolución exenta Nº 3.130 (V. y U.), de fecha 16 de mayo de 2016, que establece Factores Multiplicadores del Monto de Subsidio Base y Grados de Aislamiento, para las comunas del país que indica, dando cumplimiento a lo establecido en el artículo 9 del D.S. Nº 10 (V. y U.) de 2015.
+e) La resolución exenta Nº 3.131 (V. y U.), de fecha 16 de mayo de 2016, que fija el procedimiento para la prestación de Servicios de Asistencia Técnica, Jurídica y Social al Programa de Habitabilidad Rural que regula el D.S. Nº 10 (V. y U.) de 2015.
+f) La resolución exenta Nº 3.771 (V. y U.) de fecha 20 de junio de 2016, que establece Factores Multiplicadores del Monto de Subsidio Base de Asistencia Técnica y Fiscalización Técnica de Obras, para proyectos emplazados en comunas y/o localidades con distintos grados de aislamiento.
+g) El ordinario Nº 184 de fecha 6 de marzo de 2018, del Subsecretario de Vivienda y Urbanismo, que reitera directrices de los procesos de revisión y aprobación de proyectos de familias seleccionadas en el marco del Programa de Habitabilidad Rural.
+h) La resolución exenta Nº 152 (V. y U.), de fecha 10 de enero de 2019, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2019 en el otorgamiento de subsidios y señala el monto de los recursos destinados, entre otros, a la atención a través del programa habitacional regulado por el D.S. Nº 10 (V. y U.) de 2015, y sus modificaciones.
+i) La circular Nº 1 de fecha 22 de enero de 2019, del Subsecretario de Vivienda y Urbanismo, que establece el Programa Habitacional 2019 e indica el presupuesto disponible para asignar subsidios, entre otros, del Programa de Habitabilidad Rural.
+j) La circular DPH-PHR Nº 14 de fecha 7 de junio de 2019, del Subsecretario de Vivienda y Urbanismo, que establece directrices y fija procedimientos para el pago de servicios de Organización de la Demanda, y para el otorgamiento de prórrogas y nuevos plazos en el marco del Programa Habitabilidad Rural, regulado por el D.S. Nº 10 (V. y U.) de 2015.
+Considerando:
+La necesidad de establecer condiciones de postulación, selección y operación específicas para las Modalidades de proyectos de Mejoramiento y/o Ampliación de Viviendas Existentes, y Mejoramiento del Entorno y Equipamiento Comunitario, con el objeto de garantizar una adecuada atención a la demanda existente, dicto la siguiente:
+Resolución:
