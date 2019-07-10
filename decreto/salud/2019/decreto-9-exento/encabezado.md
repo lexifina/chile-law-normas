@@ -1,0 +1,5 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ATACAMA
+Núm. 9 exento.- Santiago, 4 de febrero de 2019.
+Visto:
+Lo dispuesto en el artículo 81º, letra a) del DFL Nº29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834 sobre Estatuto Administrativo; lo señalado en el Numeral I, Nº 22 del artículo 1º del D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia de la República; el art. quincuagésimo noveno de la ley Nº19.882; las resoluciones Nº1.600 de 2008 y Nº10 de 2017, ambas de la Contraloría General de la República, y las facultades que me confieren el Art. 35º de la Constitución Política de la República de Chile,
+Decreto:
