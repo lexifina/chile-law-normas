@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 17 de junio de 2018, por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Serviu Región del Maule.
