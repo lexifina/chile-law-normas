@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Cahuil, Región del Libertador General Bernardo O'Higgins, señal distintiva XQC-613, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era sociedad Telecomunicaciones Rienzi Nicolás Guzmán Aravena E.I.R.L., RUT Nº 76.196.679-0.
