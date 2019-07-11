@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 20 de febrero de 2019, como Gobernador Titular de Antártica Chilena, grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a don Nelson Isaac Cárcamo Barrera, RUN Nº 6.305.413-5, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la asignación de responsabilidad superior de un 40%. 3.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
