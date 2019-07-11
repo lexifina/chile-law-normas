@@ -28,10 +28,10 @@ b) Registros Farmacéuticos.
 c) Autorización de establecimientos.
 d) Estudios Clínicos.
 e) Productos Biológicos.
-8. Subdepartamento de Fiscalización, constituido por las siguientes secciones:
+8. Subdepartamento de Fiscalización, constituido por las siguientes Secciones:
 a) Buenas Prácticas.
 b) Control sanitario.
-c) Farmacia y Recetario Magistral.
+c) Control de comercialización.
 9. Subdepartamento Laboratorio Nacional de Control, compuesto por las siguientes secciones:
 a) Fisicoquímico.
 b) Pruebas Biológicas.
@@ -164,4 +164,4 @@ IX.- El Departamento Dispositivos Médicos será dirigido por una jefatura de De
 3. Subdepartamento Registro y Autorización.
 4. Subdepartamento Vigilancia y Fiscalización.
 5. Subdepartamento Salud Radiológica.
-2.- Déjase sin efecto la resolución exenta Nº 1.197, del año 2017 , de este Instituto y todas sus modificaciones, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Déjase sin efecto la resolución exenta Nº 1.197, del año 2017, de este Instituto y todas sus modificaciones, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
