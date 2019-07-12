@@ -1,0 +1,1 @@
+Primera. A contar de la fecha de publicación en el Diario Oficial de la presente resolución, las concesionarias no podrán habilitar en sus redes numeración para servicios complementarios, con una longitud inferior a la de suscriptor que no cumpla con lo establecido en la presente resolución.
