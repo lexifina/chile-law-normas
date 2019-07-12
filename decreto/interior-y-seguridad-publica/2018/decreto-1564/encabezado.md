@@ -1,0 +1,5 @@
+FIJA MONTO DE COMPENSACIÓN COMUNA DE ISLA DE PASCUA, DETERMINA COMUNAS CON FLUJO SIGNIFICATIVO DE POBLACIÓN FLOTANTE POR RAZONES DE TURISMO, Y COEFICIENTES DE DISTRIBUCIÓN Y MONTOS DE COMPENSACIÓN ANUAL DEL FONDO COMÚN MUNICIPAL PARA EL PERÍODO 1º DE ENERO DE 2019 - 31 DE DICIEMBRE DE 2019
+Núm. 1.564.- Santiago, 28 de diciembre de 2018.
+Vistos:
+Lo dispuesto en el artículo 32, Nº 6 de la Constitución Política de la República; el artículo 38 del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, cuyo texto fue refundido y sistematizado por el decreto supremo Nº 2.385, de 1996, del Ministerio del Interior; el decreto supremo Nº 1.293, de 2007, del Ministerio del Interior, Reglamento para la aplicación del artículo 38 del decreto ley N° 3.063, de 1979, modificado por el artículo 1º de la ley Nº 20.237; el decreto supremo Nº 1.684, de 2014, del Ministerio del Interior y Seguridad Pública; el decreto supremo Nº 1.115, de 2018, del Ministerio del Interior y Seguridad Pública, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
