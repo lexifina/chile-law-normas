@@ -1,0 +1,1 @@
+1º. Acéptese, a contar del 1 de junio de 2019, la renuncia voluntaria presentada por D. Ignacio García-Huidobro Honorato, RUN 11.340.155-9, al cargo de Superintendente de la Superintendencia de Salud, grado 1º Escala de Fiscalizadores, de la Planta Directiva de dicho Servicio, de primer nivel jerárquico.
