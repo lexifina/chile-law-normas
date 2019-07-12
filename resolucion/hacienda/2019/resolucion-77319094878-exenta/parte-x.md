@@ -1,0 +1,1 @@
+Ha lugar a lo solicitado, por cuanto el contribuyente BLP Arquitectos Limitada RUT Nº 76.144.934-6, registra giros de actividad económica de servicio afecto a Impuesto al Valor Agregado (IVA), en primera categoría.
