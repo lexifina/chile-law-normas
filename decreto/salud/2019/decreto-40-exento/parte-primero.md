@@ -1,0 +1,3 @@
+Articulo primero.- Modifícase el decreto exento Nº 500, de 1 de junio de 2012, del Ministerio de Salud , publicado en el Diario Oficial el 6 de junio de 2012, mediante el cual se aprobó la Norma Técnica Nº 136, que determina los principios activos contenidos en productos farmacéuticos que deben demostrar su equivalencia terapéutica y lista de productos farmacéuticos que sirven de referencia de los mismos, en la forma que a continuación se indica:
+a) Adiciónense a la "Lista de Productos de Referencia para los Estudios de Equivalencia Terapéutica" y respecto del principio activo Tramadol, los que a continuación se indican:
+.
