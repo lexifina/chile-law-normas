@@ -1,0 +1,1 @@
+Quinto. Acceso. Para acceder al sistema el usuario deberá crear su contraseña con un link que será enviado a su correo electrónico, previa carga de los encargados de establecimientos que realizará la Superintendencia. En caso que el titular no posea clave de acceso, deberá solicitar el envío del link a través del correo electrónico snifa@sma.gob.cl.
