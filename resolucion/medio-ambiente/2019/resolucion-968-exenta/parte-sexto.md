@@ -1,0 +1,1 @@
+Sexto. Validación. El contenido del aviso de ejecución de los ensayos de validación (AEEV) que haya sido cargado por el titular, será validado por la Superintendencia para garantizar que la información ingresada sea completa y exacta.
