@@ -1,0 +1,1 @@
+Octavo. Accesibilidad. Las pautas para la carga de dicha información, se establecen en la "Guía sobre el Sistema de Validación de Equipos de Monitoreo Sivem - Versión I: Aviso de Ejecución de los Ensayos de Validación", o la que la reemplace y/o actualice, la cual estará disponible en la siguiente página web: http://snifa.sma.gob.cl/v2/Resolucion/Instruccion.

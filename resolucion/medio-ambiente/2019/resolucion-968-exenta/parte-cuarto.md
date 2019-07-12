@@ -1,0 +1,1 @@
+Cuarto. Finalidad. En su primera versión, el sistema requerirá que el titular cargue el contenido del aviso de ejecución de ensayos de validación (AEEV). En dicha plataforma estará previamente disponible toda la información de cada uno de los establecimientos con esta obligación.
