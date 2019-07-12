@@ -1,0 +1,1 @@
+Por resolución exenta N° 216, de 20 de junio de 2019, el Director Nacional del Instituto de Previsión Social, aprueba el documento "Término de Contrato y Finiquito", suscrito con fecha 7 de junio de 2019, entre el Instituto de Previsión Social y la empresa Orpro S.A., RUT N° 85.051.300-7, por el cual las partes ponen término al contrato suscrito el 26 de enero de 2012.
