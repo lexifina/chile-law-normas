@@ -1,0 +1,1 @@
+Noveno: Por razones de buen servicio, la presente delegación comenzará a regir en las fechas indicadas para cada caso en los resuelvos primero a sexto, sin esperar la total tramitación del presente acto administrativo.

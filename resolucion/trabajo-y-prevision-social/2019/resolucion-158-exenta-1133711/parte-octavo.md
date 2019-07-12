@@ -1,0 +1,1 @@
+Octavo: Notifíquese la presente resolución a las personas que ejercen los cargos titulares y subrogantes de Subdirector/a, Fiscal, Jefe/a del Área de Administración, Finanzas y Personas, Jefe/a del Área de Centros y Evaluadores, Jefe/a del Área de Competencias Laborales, adjuntándose copia íntegra de la misma.

@@ -1,0 +1,1 @@
+Segundo: Delégase, a contar del 1 de julio de 2019, en la persona que ejerza el cargo titular o subrogante de Subdirector/a de la Comisión, la facultad de autorizar los pagos de proveedores de bienes y servicios, incluidos los de servicios básicos y los contratados bajo la modalidad de honorarios.
