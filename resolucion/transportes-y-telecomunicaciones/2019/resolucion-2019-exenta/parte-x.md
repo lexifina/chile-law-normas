@@ -1,0 +1,4 @@
+1.- Prohíbase la circulación de vehículos de carga de dos o más ejes en la Ruta 78 Santiago - San Antonio, entre el Límite Regional (Km 85,00) y el Enlace Malvilla (Km 101,00) en las fechas y horarios que se indican en el siguiente cuadro:
+2.- Los vehículos de carga de dos o más ejes provenientes de Santiago o zona Norte, que durante el horario restringido deban trasladarse a San Antonio, serán desviados por Ruta 68 - Enlace Algarrobo, Ruta F90, a San Antonio, y los provenientes del Sur deberán tomar el Camino de la Fruta.
+3.- Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y de los tramos de vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+4.- Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
