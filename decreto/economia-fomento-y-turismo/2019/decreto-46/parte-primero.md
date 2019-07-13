@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 22 de marzo de 2019, a doña Carolina Undurraga Sattler, RUN Nº 12.128.721-8, Ingeniera Civil Industrial, en el cargo de Secretaria Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
