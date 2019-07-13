@@ -1,0 +1,1 @@
+Artículo cuarto: Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2019, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
