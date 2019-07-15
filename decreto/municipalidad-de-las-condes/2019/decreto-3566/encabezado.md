@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE, DE PROPIEDAD QUE INDICA
+Núm. 3.566 Secc. 1ª.- Las Condes, 11 de junio de 2019.
+Vistos y teniendo presente:
+El ingreso Insp. N° 2033/18; el ingreso Solnet N° 31339/2018; y la visita efectuada por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en Av. Del Monte N° 418, con Rol de Avalúo 2456-12; de propiedad de Inmobiliaria Los Boldos Ltda.; el Inf. Dom. N° 75, de fecha 29 de abril de 2019, de la Dirección de Obras; El decreto alcaldicio Secc. 1ª N° 1.019, de fecha 19.02.2019; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los artículos 45 inciso 3°, 48 letra c) e inciso final y 49 de la ley N° 19.880; y en uso de las facultades que me confieren los Art. 56 y 63 del DFL N° 1 del Ministerio del Interior, de fecha 9 de mayo de 2006, publicada en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.695 Orgánica Constitucional de Municipalidades;
+Decreto:
