@@ -1,0 +1,1 @@
+Artículo Transitorio: Para el cumplimiento de las metas señaladas en el Plan respecto de los subsidios de acondicionamiento térmico y los recambios de calefactores del presente plan, serán contabilizados a partir del 1º de marzo de 2015.
