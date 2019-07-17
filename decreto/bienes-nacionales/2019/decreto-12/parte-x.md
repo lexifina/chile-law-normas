@@ -1,0 +1,2 @@
+Acéptese a contar del 17 de abril de 2019 la renuncia voluntaria de don James Daniel Argo Chávez (RUN 16.766.411-3), a su cargo como Secretario Regional Ministerial de la Región del Biobío, grado 5° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Concepción.
+Se deja constancia que don James Daniel Argo Chávez, no se encuentra sujeto a Investigación Sumaria ni Sumario Administrativo.
