@@ -1,0 +1,18 @@
+MODIFICA RESOLUCIÓN N° 791 EXENTA, DE 2019, QUE LLAMA A CONCURSO EXTRAORDINARIO AÑO 2019, PARA PRESENTACIÓN DE PROYECTOS HABITACIONALES DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL DS N° 19 (V. Y U.), DE 2016, EN LAS COMUNAS DE QUINTERO Y PUCHUNCAVÍ, DE LA REGIÓN DE VALPARAÍSO, Y APRUEBA PROYECTOS SELECCIONADOS PARA LA COMUNA DE QUINTERO
+Núm. 1.993 exenta.- Valparaíso, 9 de julio de 2019.
+Visto:
+a) Lo dispuesto en la ley N° 16.391, que crea el Ministerio de Vivienda y Urbanismo;
+b) El DL N° 1.305, de 1975, que reestructura y regionaliza el Ministerio de Vivienda y Urbanismo;
+c) El DS N° 397 (V. y U.), de fecha 24 de noviembre de 1976, Reglamento Orgánico de las Secretarías Regionales Ministeriales de Vivienda y Urbanismo;
+d) El DS N° 19 (V. y U.), de 2016, y sus modificaciones, que Reglamenta el Programa de Integración Social y Territorial;
+e) La resolución exenta N° 152 (V. y U.), de fecha 10 de enero de 2019, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2019 en el otorgamiento de subsidios habitacionales y señala el monto de recursos destinados, entre otros, al programa regulado por el DS N° 19 (V. y U.), de 2016;
+f) El oficio N° 73, de fecha 27 de febrero de 2019, que autoriza a efectuar llamado extraordinario del Programa de Integración Social y Territorial DS N° 19 (V. y U.), de 2016, para las comunas de Quintero y Puchuncaví;
+g) La resolución exenta N° 791, de fecha 18 de marzo de 2019, publicada en el Diario Oficial con fecha 28 de marzo de 2019, que llama a Concurso Extraordinario año 2019, para presentación de Proyectos Habitacionales, del Programa de Integración Social y Territorial DS N° 19 (V. y U.), de 2016, en las comunas de Quintero y Puchuncaví, de la Región de Valparaíso. Fija el número de subsidios para la atención de los proyectos a seleccionar y su forma de distribución;
+h) La resolución N° 7, de 2019, de la Contraloría General de la República, que establece normas sobre exención del trámite de Toma de Razón;
+i) Decreto N° 33 (V. y U.), de 18 de abril de 2018, que designa a Evelyn Mansilla Muñoz en el cargo de Secretaria Regional Ministerial de Vivienda y Urbanismo en la Región de Valparaíso.
+Considerando:
+1. Que por el resuelvo 1. de la resolución exenta N° 791, de fecha 18 de marzo de 2019, se llamó a presentación de proyectos habitacionales para el Concurso Extraordinario del Programa de Integración Social y Territorial, para las comunas de Quintero y Puchuncaví.
+2. Que el llamado dispuesto por el resuelvo 1. de la resolución exenta N° 791, de fecha 18 de marzo de 2019, se cerró el día 6 de mayo de 2019, para la comuna de Quintero, con la presentación de tres ofertas de proyectos, y el 28 de junio de 2019, para la comuna de Puchuncaví, sin presentación de proyectos habitacionales, en el contexto del Programa de Integración Social y Territorial.
+3. Que en virtud de lo indicado en el considerando precedente, resulta necesario ajustar el número de subsidios para la atención de los proyectos a seleccionar y su forma de distribución, determinados en el resuelvo 2. de la resolución exenta N° 791, de fecha 18 de marzo de 2019.
+4. Que de acuerdo a lo establecido en los artículos 2° letra a) y 12 del DS N° 19 (V. y U), de 2016, la Comisión Evaluadora se constituyó para calificar los proyectos en el llamado extraordinario dispuesto por la resolución exenta N° 791, de fecha 18 de marzo de 2019, sancionado como elegibles a aquellos que obtuvieron un puntaje igual o superior a 200 puntos, para que participen del proceso de selección del Llamado Extraordinario del Programa de Integración Social y Territorial, evaluando el cumplimiento de los criterios establecidos, en virtud de lo cual dicto la siguiente:
+Resolución:
