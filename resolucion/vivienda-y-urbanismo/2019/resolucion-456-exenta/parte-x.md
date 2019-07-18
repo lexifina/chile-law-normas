@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 10.441 (V. y U.), de fecha 20 de diciembre de 2018 , en el siguiente sentido:
+1. Modifícase la resolución exenta N° 10.441 (V. y U.), de fecha 20 de diciembre de 2018, en el siguiente sentido:
 a. Reemplázase en la tabla inserta en su resuelvo 2., su fila N° 13, por la siguiente:
 .
 b. Elimínase en la tabla inserta en su resuelvo 2., su fila N° 14.
@@ -8,7 +8,7 @@ d. Reemplázase en la tabla inserta en su resuelvo 5., su fila "La Araucanía" y
 e. Reemplázanse en la tabla inserta en su Anexo Único, en la fila N° 13, correspondiente a la Región de la Araucanía, proyecto "Luis Alberto Saavedra", código 146530, los siguientes montos según la columna que se identifica a continuación:
 .
 f. Elimínase en la tabla inserta en su Anexo Único, la fila N° 14, correspondiente a la Región de la Araucanía, proyecto "Marta Gallardo Troncoso", código 134878.
-2. Modifícase la resolución exenta N° 5.290 (V. y U.), de fecha 2 de agosto de 2018 , en el sentido de reemplazar la tabla inserta en su resuelvo 2, por la siguiente:
+2. Modifícase la resolución exenta N° 5.290 (V. y U.), de fecha 2 de agosto de 2018, en el sentido de reemplazar la tabla inserta en su resuelvo 2, por la siguiente:
 .
 3. Apruébase la siguiente nómina de proyectos colectivos e individuales seleccionados, con su respectivo financiamiento total, incluyendo los servicios de asistencia técnica y fiscalización técnica de obras, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, para proyectos de Construcción en Sitio Propio, postulación colectiva, en las regiones de Maule, Ñuble, Biobío, Los Lagos, Aysén y Metropolitana, y postulación individual en la Región de Coquimbo, Maule, Ñuble, Biobío, La Araucanía y Aysén y para proyectos de Densificación Predial, postulación individual en la Región de Magallanes, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 10 de diciembre de 2018, en el llamado efectuado por resolución exenta N° 5.290 (V. y U.), de 2018. El desglose del monto total de financiamiento señalado a continuación se especifica en el Anexo a que se refiere el resuelvo 4. y en el resuelvo 5. de este acto administrativo:
 .
