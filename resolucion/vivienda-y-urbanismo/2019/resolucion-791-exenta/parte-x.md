@@ -3,6 +3,7 @@ Llámase a partir de la fecha de publicación de la presente resolución en el D
 Previamente las entidades desarrolladoras deberán ingresar los datos del proyecto, a través de los medios electrónicos que el Ministerio de Vivienda y Urbanismo (Minvu) disponga para estos efectos.
 2° Cupos de subsidios:
 La cantidad de cupos de subsidio que se dispondrá para este llamado, es la que se señala a continuación:
+.
 3° Los proyectos habitacionales presentados, deberán cumplir como mínimo con las condiciones señaladas en el DS N° 19 referido y considerar además lo siguiente:
 3.1. Oferta de viviendas del tramo intermedio:
 En caso de viviendas cuyo rango de precio va entre las 1.200 y las 1.400 UF, su programa arquitectónico debe considerar al menos dos dormitorios. Esta tipología de viviendas solo podrá ser adquirida por familias que cuenten con un subsidio habitacional del DS N° 1 (V. y U.), de 2011, obtenido con anterioridad a la incorporación de la familia al Proyecto de Integración Social o por familias que cuenten con 2 o más integrantes en su núcleo familiar, de acuerdo a la información contenida en el Registro Social de Hogares, a excepción de postulantes con inscripción en el Registro Nacional de la Discapacidad a que se refiere el artículo 55 de la ley N° 20.422, que Establece Normas Sobre Igualdad de Oportunidades e Inclusión Social de Personas con Discapacidad, y/o personas de 60 años o más, quienes podrán incorporarse al proyecto de manera unipersonal.
