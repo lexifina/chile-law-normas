@@ -21,6 +21,6 @@ Grado : 7º EUS
 Función : Jefa Departamento de Procesos de Compras y Licitaciones
 ADP : Segundo Nivel Jerárquico.
 2. Por razones impostergables de buen servicio, el presente decreto regirá a contar de esta fecha, sin esperar su total tramitación.
-3. Archívese el presente acto administrativo, a continuación del decreto exento Nº 280, de 2016, de Educación.
-4. Déjese sin efecto, a contar de esta fecha, el decreto exento Nº 629, de 2018, de Educación.
+3. Archívese el presente acto administrativo, a continuación del decreto exento Nº 629, de 2018, de Educación.
+4. Déjese sin efecto, a contar de esta fecha, el decreto exento Nº 280, de 2016, de Educación ".
 5. Manténgase vigente en todo lo no modificado, el decreto exento Nº 629, de 2018, de Educación.
