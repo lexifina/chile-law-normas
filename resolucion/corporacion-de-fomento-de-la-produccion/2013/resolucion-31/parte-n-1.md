@@ -1,1 +1,0 @@
-1º Déjase sin efecto la resolución (A) Nº 374, de 5 de junio de 2012 , de la Vicepresidencia Ejecutiva de la Corporación, que pone en ejecución el Acuerdo de Consejo Nº 2.727, de 2012; deja sin efecto Acuerdos que indica y Aprueba el Reglamento del Comité InnovaChile.
