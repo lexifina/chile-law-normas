@@ -1,0 +1,13 @@
+MODIFICA LA RESOLUCIÓN Nº 456 EXENTA (V. Y U.), DE 2019, QUE MODIFICA LA RESOLUCIÓN Nº 5.290 EXENTA (V. Y U.), DE 2018, QUE APRUEBA NÓMINA DE PROYECTOS COLECTIVOS E INDIVIDUALES CALIFICADOS AL 10 DE DICIEMBRE DE 2018, EN EL SENTIDO QUE SE INDICA
+Santiago, 11 de julio de 2019.- Hoy se resolvió lo que sigue:
+Núm. 1.608 exenta.
+Vistos:
+a) El DS Nº 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 152 (V. y U.), de fecha 10 de enero de 2019, y sus modificaciones, que autoriza efectuar llamados a postulación y comprometer recursos durante el año 2019 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.) de 2011;
+c) La resolución exenta Nº 5.290 (V. y U.), de fecha 2 de agosto de 2018, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual y colectiva para las tipologías de construcción en sitio propio, densificación predial y pequeño condominio, incluyendo el procedimiento de autoconstrucción asistida en los casos que procede;
+d) La resolución exenta Nº 456 (V. y U.), de 2019, que modifica la resolución exenta Nº 5.290 (V. y U.), de 2018, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación individual y colectiva para las tipologías de construcción en sitio propio, densificación predial y pequeño condominio, incluyendo el procedimiento de autoconstrucción asistida en los casos que procede, y aprueba nómina de proyectos colectivos e individuales seleccionados, calificados al 10 de diciembre de 2018, para las regiones que indica, que incluye, entre otros, los siguientes proyectos:
+.
+Considerando:
+1. Que se ha detectado, en forma posterior a la selección indicada en la resolución del visto d), que a algunos de los proyectos ahí beneficiados no les fue asignado el monto total de habilitación que les correspondía, puesto que el reporte con el cual se procesa la selección, obtenido desde el sistema informático Umbral, venía incompleto.
+2. Que la no asignación de dichos montos incide en el financiamiento de los proyectos, siendo necesario ajustar sus montos, toda vez que no hacerlo afectará la ejecución de obras de los mismos, dicto la siguiente
+Resolución:
