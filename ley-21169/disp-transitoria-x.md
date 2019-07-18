@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones introducidas por esta ley entrarán en vigencia una vez que se publique en el Diario Oficial el reglamento que se menciona en el párrafo final del literal A.1) del artículo 52 de la ley N° 20.551 .".
