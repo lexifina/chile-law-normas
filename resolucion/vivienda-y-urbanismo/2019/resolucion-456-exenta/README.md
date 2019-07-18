@@ -1,6 +1,6 @@
 # Resolución 456 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN N° 5.290 EXENTA (V. Y U.), DE 2018, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N°49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE, Y LA RESOLUCIÓN N° 10.441 EXENTA (V. Y U.), DE 2018, QUE MODIFICA LA RESOLUCIÓN N° 5.290 EXENTA (V. Y U.), DE 2018, Y APRUEBA NÓMINA DE PROYECTOS COLECTIVOS E INDIVIDUALES CALIFICADOS AL 10 DE DICIEMBRE DE 2018, PARA LAS REGIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1128847&idVersion=2019-02-12>
-- Date: 2019-02-12 (LeyChile (BCN), versión «Texto Original» vigente desde el 12 de febrero de 2019 (2019-02-12); publicada en el Diario Oficial el 12 de febrero de 2019, promulgada el 1 de febrero de 2019)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1128847&idVersion=2019-07-18>
+- Date: 2019-07-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de julio de 2019 (2019-07-18))
 - Text layer: html
 - Units: full text (no article headings found)
