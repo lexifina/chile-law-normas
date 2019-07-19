@@ -1,0 +1,1 @@
+1. Déjanse sin efecto las resoluciones afectas Nº 43 de 13 de junio de 2016 y Nº 2 de 22 de enero de 2018, de Intendente Regional del Maule, que promulgaban, en su oportunidad, el Plan Regulador Comunal de Maule;
