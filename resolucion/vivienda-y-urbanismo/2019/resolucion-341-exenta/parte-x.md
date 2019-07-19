@@ -1,0 +1,20 @@
+I.- Apruébese la interpretación del artículo 24 de la Ordenanza del Plan Regulador Comunal de Ollagüe , contenida en el Plano "I-PRC-01-2019", parte integrante de la presente resolución, el cual precisa las vías allí referidas, y la siguiente interpretación de contenido de la norma conforme al siguiente detalle:
+i. En relación al Cuadro de Nudos Viales del artículo 24, el numeral 4° referido al "Nudo D", debe entenderse como la intersección de la vía proyectada como prolongación de la calle O'Higgins con la vía proyectada de la circunvalación norte.
+ii. En relación al Cuadro de Vialidad 2, deberán tenerse presente los siguientes antecedentes:
+.
+.
+(a) La denominación de las calles Yungay y Freire en el Plano PR-Ollagüe 01 no es coincidente con la denominación de ambas calles en el plano II-3-3549-CR. En ese sentido debe estarse a la denominación del plano archivado en el Conservador de Bienes Raíces, que a su vez es la denominación usada por los habitantes de la localidad, por tanto, debe entenderse que la referencia a calle Yungay es Freire y viceversa (Freire por Yungay) en el plano PR-Ollagüe 01,
+(b) El perfil definitivo de la Circunvalación debe respetar los 52 metros de ancho, sin embargo, se deja constancia que tal corrección implica aumentar el perfil dibujado en el plano PR-Ollagüe 01, aumentando así el límite urbano de la localidad, excediendo con ello el ámbito de competencia de una interpretación, debiendo abordarse en una modificación del instrumento de planificación.
+(c) La calle 9 no se encuentra detallada en la ordenanza local, sin embargo, sí está graficada en el Plano PR-Ollagüe 01. Se entenderá bajo esta denominación a todo el tramo entre calle 6 y su empalme con prolongación de calle 2.
+(d) En plano PR-Ollagüe 01, se grafican erróneamente dos calles con la misma denominación (calle 2), razón por la cual se precisa que la denominación calle 2 corresponde a la vía proyectada inmediatamente paralela al sur de calle 3, correspondiendo asignar el nombre calle 10 a aquella que delimita el costado norte y poniente de la manzana L, manteniendo el perfil vial 6-6 graficado en el Plano PR-Ollagüe 01.
+(e) Para este tramo no se considerará el perfil vial 2-2 graficado en el Plano PR-Ollagüe 01, que señala un ancho de 14 metros.
+(f) Se mantiene el perfil de la ordenanza local, no aplica el perfil vial 1-1 graficado en el Plano PR-Ollagüe 01, que señala un ancho de 12 metros. Además, no aplica el perfil vial 4-4 para las intersecciones con calle 2 y calle 3.
+(g) No aplica para este tramo el perfil vial 6-6 graficado en el Plano PR-Ollagüe 01, que señala un ancho de 9 metros, aplicando el perfil vial 2-2 graficado en el Plano PR-Ollagüe 01.
+(h) EL perfil vial corresponde a 8 metros, respetando las edificaciones existentes, conforme a la interpretación de los documentos conformantes del instrumento de planificación.
+(i) Se mantiene perfil vial 2-2 graficado en Plano PR-Ollagüe 01.
+(j) Se mantiene perfil vial 6-6 graficado en Plano PR-Ollagüe 01.
+(k) Este tramo se excluye de la presente interpretación, toda vez que se encuentra directamente vinculado con el perfil a definir para la Avenida Circunvalación (actual bypass ejecutado y pronto a ser afecto a camino público por parte de la Dirección de Vialidad del MOP).
+(l) Se mantiene el ancho de 14 metros del perfil vial 5-5 graficado en el Plano PR-Ollagüe 01, sin embargo, dado que, según levantamiento, el tramo con calzada de asfalto tiene un ancho de 7 metros, se ajusta de mejor manera al perfil vial 2-2 graficado en Plano PR-Ollagüe 01, asimilándose a este último y no siendo aplicable el perfil vial 5-5.
+iii. En virtud de los artículos 2.5.3 y 2.5.4 de la OGUC y dado que el PRC nada dice respecto a los ochavos, a todas las manzanas afectas a esta interpretación les será aplicable el ochavo de 4 metros.
+II.- Publíquese la presente resolución exenta en el Diario Oficial, conforme a lo previsto en el artículo 48 de la ley 19.880.
+III.- Publíquese la presente interpretación en el sitio web del Ministerio de Vivienda y Urbanismo, conforme a lo previsto en el artículo 1.1.6 de la OGUC.
