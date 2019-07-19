@@ -1,0 +1,8 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA NÁYADE NOEMÍ ARRIAGADA ALARCÓN AL CARGO DE SECRETARIA REGIONAL MINISTERIAL DE EDUCACIÓN DE LA REGIÓN DE ATACAMA
+Núm. 143.- Santiago, 17 de abril de 2019.
+Visto:
+Lo dispuesto en los artículos 32 N° 10 y 35 de la Constitución Política de la República; en la ley N° 18.956, que Reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto N° 129, de 2018, del Ministerio de Educación; en la carta renuncia voluntaria presentada por doña Náyade Noemí Arriagada Alarcón con fecha 29 de marzo de 2019; y en las resoluciones Nos 1.600, de 2008 y 6, de 2019, ambas de la Contraloría General de la República, y
+Considerando:
+Que, doña Náyade Noemí Arriagada Alarcón fue nombrada Secretaria Regional Ministerial de Educación de la Región de Atacama, a contar del 22 de marzo de 2018, mediante decreto N° 129, de 2018, del Ministerio de Educación ;
+Arriagada Alarcón presentó su renuncia voluntaria al cargo de Secretaria Regional Ministerial de Educación de la Región de Atacama, la cual solicita se haga efectiva a contar del 1° de abril de 2019.
+Decreto:
