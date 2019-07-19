@@ -1,0 +1,1 @@
+2. Promúlgase el Plan Regulador Comunal de Maule, aprobado por el Consejo Regional del Maule en Sesión Ordinaria Nº 702 celebrada el 18 de diciembre de 2018, según consta del Acta respectiva y los oficios citados en el número 68 de los Vistos, precedentes;
