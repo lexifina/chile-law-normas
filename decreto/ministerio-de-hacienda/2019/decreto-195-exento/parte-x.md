@@ -1,0 +1,2 @@
+1. Modifícase el decreto exento N° 33, de 2019, del Ministerio de Hacienda , en el N° 2 de su parte considerativa; y, en el N° 1 de su parte resolutiva, en el sentido de reemplazar la fecha en que se llevará a cabo la "Feria Salón Look Santiago", la cual se llevará a efecto entre el 22 y 24 de noviembre de 2019, ambas fechas inclusive.
+2. Déjase constancia que en todo lo demás, permanece plenamente vigente el decreto exento N° 33, de 2019, de este Ministerio.
