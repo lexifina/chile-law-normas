@@ -1,0 +1,1 @@
+Prorróguese el plazo al que se refiere el artículo 12 del Reglamento aprobado por decreto supremo Nº 32 del 09.07.2018 , para cumplir con los requisitos que éste establece, por 2 meses a contar del 9 de julio de 2019, para las empresas indicadas en el Anexo de la presente resolución.
