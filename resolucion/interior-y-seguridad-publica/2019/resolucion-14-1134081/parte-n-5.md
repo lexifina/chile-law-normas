@@ -1,0 +1,1 @@
+5. Publíquese una copia autorizada de la presente resolución, una vez que ingrese totalmente tramitada, a la Oficina de Partes del Gobierno Regional del Maule, por una sola vez, en el Diario Oficial de la República de Chile y, en extracto, en algún diario de los de mayor circulación en la comuna de Maule, y
