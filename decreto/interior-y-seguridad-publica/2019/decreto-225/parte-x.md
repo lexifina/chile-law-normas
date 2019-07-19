@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Obras Públicas, a don Alfredo Germán Moreno Charme, RUN 6.992.929-K, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
