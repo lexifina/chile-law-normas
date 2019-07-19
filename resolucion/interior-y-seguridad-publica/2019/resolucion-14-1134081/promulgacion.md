@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por Contraloría General de la República, publíquese y archívese en la forma señalada.- Pablo Milad Abusleme, Intendente Región del Maule, Ejecutivo Gobierno Regional.- César Muñoz Vergara, Presidente Consejo Regional del Maule.
