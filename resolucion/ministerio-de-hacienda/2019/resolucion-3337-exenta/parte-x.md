@@ -1,0 +1,1 @@
+Prorróguese el plazo al que se refiere el artículo 12 del Reglamento, aprobado por decreto supremo N° 32, de 18.01.2018 , por 6 meses a contar del 9 de julio de 2019, a las empresas indicadas en el Anexo de la presente resolución.
