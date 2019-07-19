@@ -1,0 +1,5 @@
+REASUME MANDO SUPREMO DE LA NACIÓN
+Núm. 259.- Santiago, 30 de junio de 2019.
+Visto:
+Lo dispuesto en los artículos 29 y 32 N° 6, de la Constitución Política de la República, la resolución N° 1.600, de 2008, de la Contraloría General de la República y teniendo presente que he regresado al territorio nacional el presente día,
+Decreto:
