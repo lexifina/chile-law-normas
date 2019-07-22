@@ -1,0 +1,7 @@
+1.- Autorízase, en el marco del proyecto experimental solicitado por Gasco GLP S.A., la circulación en la Región del Maule, de Tracto camión, convertido a combustible dual fuel / GLP, cuyos datos identificatorios son los siguientes:
+.
+2.- La autorización otorgada tendrá una duración de un año a contar de la fecha de publicación en el Diario Oficial.
+3.- El responsable del citado proyecto experimental Gasco GLP S.A., deberá al menos enviar al Centro y Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región del Maule, informes de resultados al completarse la mitad del período de autorización y al finalizar el mismo, sin perjuicio de los otros controles de seguimiento que le pueda señalar el referido Centro.
+4.- El responsable del proyecto, al término de la vigencia de la presente autorización, deberá retirar del vehículo antes señalado, el kit de conversión, informando a la Secretaría Regional y al Centro de la forma y condiciones en que ello tendrá lugar.
+5.- Ofíciese en su oportunidad al Servicio de Impuestos Internos, de conformidad a la letra c) del numeral 11 de la resolución N° 65/2000 de Ministerio de Transportes y Telecomunicaciones.
+6.- La presente resolución deberá ser publicada en el Diario Oficial con cargo al solicitante.
