@@ -1,0 +1,5 @@
+1. Fíjense, al interior de la zona urbana de la ciudad de Lautaro, los siguientes trazados que deberán utilizar los servicios de transporte público rural e interurbano, para el ingreso y egreso al terminal no urbano, ubicados en calle ubicado en calle Manuel Antonio Matta N° 1335, en la ciudad de Lautaro.
+I. TERMINAL RODOVIARIO DE LAUTARO; MANUEL ANTONIO MATTA N° 1335
+2. La presente resolución entrará en vigencia en el plazo de 60 días hábiles a partir de su publicación en el Diario Oficial.
+3. Para dar cumplimiento a lo estipulado en el numeral anterior, las empresas que prestan servicios desde o hacia la ciudad de Lautaro, deberán presentar la documentación respectiva en esta Secretaría Regional Ministerial para modificar y regularizar sus certificados de Inscripción en el Registro Nacional de Servicios de Transporte Público, de modo de incluir las vías de acceso y egreso, establecidas en esta resolución.
+4. Carabineros de Chile e inspectores municipales y del Ministerio de Transportes y Telecomunicaciones fiscalizarán el fiel cumplimiento de lo dispuesto en la presente resolución.
