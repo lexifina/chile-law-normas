@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Apiao" en la Isla Apiao, comuna de Quinchao, provincia de Chiloé, Región de Los Lagos, cuyo territorio jurisdiccional será: al Norte, límite marítimo con el Océano Pacífico, en toda su extensión; al Sur, límite marítimo con el Océano Pacífico, en toda su extensión; al Este, límite marítimo con el Océano Pacífico, en toda su extensión y, al Oeste, límite marítimo con el Océano Pacífico, en toda su extensión.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral Isla Chaulinec, en el sentido que el territorio de dicha circunscripción será el actual, excepto en el asignado a la nueva Circunscripción Electoral Apiao.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Apiao.
+4º Publíquese dentro del 5° día en el Diario Oficial.
