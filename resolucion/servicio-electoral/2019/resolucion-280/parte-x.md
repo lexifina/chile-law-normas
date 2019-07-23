@@ -1,0 +1,4 @@
+1° Créase la Circunscripción Electoral denominada "Meulín" en la Isla Meulín, comuna de Quinchao, provincia de Chiloé, Región de Los Lagos, cuyo territorio jurisdiccional será: al Norte, límite marítimo con el Océano Pacífico, en toda su extensión; al Sur, límite marítimo con el Océano Pacífico, en toda su extensión; al Este, límite marítimo con el Océano Pacífico, en toda su extensión y, al Oeste, límite marítimo con el Océano Pacífico, en toda su extensión.
+2° Modifícase el territorio jurisdiccional de la Circunscripción Electoral Isla Quenac, en el sentido que el territorio de dicha circunscripción será el actual excepto, en el asignado a la nueva Circunscripción Electoral Meulín.
+3° Procédase a la incorporación automática de todos los electores con domicilio electoral en el territorio jurisdiccional de la Circunscripción Electoral Meulín.
+4° Publíquese dentro del 5° día en el Diario Oficial.
