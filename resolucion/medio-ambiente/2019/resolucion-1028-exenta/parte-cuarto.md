@@ -1,0 +1,1 @@
+Cuarto: Declárase inadmisible la solicitud de traspaso de régimen provisorio al régimen normal, solicitado por SGS, con fecha 7 de marzo de 2017 en atención a que los hechos que configuran la incompatibilidad de actividades, a que se refieren los dictámenes Nº 7.508, de 2018 y Nº 17.785, de 2019, se mantienen hasta la fecha.
