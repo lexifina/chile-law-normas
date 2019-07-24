@@ -1,0 +1,2 @@
+Quinto: Pone término a la prórroga del plazo de vigencia de la resolución exenta Nº 303, de 2016, mediante la que se autorizó a S.G.S. Chile Limitada Sociedad de Control para actuar como ETFA, el día 21 de agosto de 2019, según lo señalado en el punto tercero resolutivo de la resolución exenta Nº 414, de 2018.
+En virtud de esta prórroga, SGS solo podrá emitir los informes de ensayo -en su calidad de ETFA- hasta el 21 de agosto de 2019, no pudiendo ejecutar ninguna clase de actividades de fiscalización ambiental ni informes de ensayo más allá de esa fecha.
