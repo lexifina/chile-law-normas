@@ -31,8 +31,8 @@ UBICACIÓN DE LAS INSTALACIONES
 - Ubicación del Estudio, Planta Transmisora
 y Sistema Radiante : Algarrobo s/n, Cuncumén, comuna de
 Salamanca, Región de Coquimbo.
-- Coordenadas Geográficas : 31°53'47'' Latitud Sur.
-70°37'26'' Longitud Oeste.
+- Coordenadas Geográficas : 31°53'50'' Latitud Sur.
+70°37'46'' Longitud Oeste.
 Datum WGS84
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
