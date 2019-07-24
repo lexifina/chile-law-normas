@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 1 de agosto de 2019, a don Pablo Andrés Ibáñez Beltrami, RUT N° 13.241.108-5, como Jefe de la Unidad de la Planta Directivos de Exclusiva Confianza, grado 3° de la Escala Única de Sueldos de la Unidad Administradora de los Tribunales Tributarios y Aduaneros, de la Subsecretaría de Hacienda.
+2.- Establézcase que, por razones impostergables de buen servicio, el señor Ibáñez Beltrami deberá asumir sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
+3.- Impútese el gasto que demande la presente resolución exenta a la Partida 08, Capítulo 01, Programa 06, Subtítulo 21 "Gasto en Personal" del presupuesto vigente de la Unidad Administradora de los Tribunales Tributarios y Aduaneros.
