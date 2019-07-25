@@ -1,2 +1,0 @@
-Por resolución exenta Nº 5.958, de 17 de diciembre de 2018, de este Servicio, se ha establecido el calendario de entrega de los planes de acción ante contingencias individuales y grupales, conforme ordena el decreto supremo Nº 151, de 2018 , que modificó el decreto supremo Nº 320, de 2001, ambos del Ministerio de Economía, Fomento y Turismo.
-El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
