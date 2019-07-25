@@ -1,0 +1,6 @@
+1. Nómbrase en calidad de titular a D. Héctor Juan Muñoz Uribe, cédula nacional de identidad N° 13.620.651-6, en el cargo de Secretario Regional Ministerial de Salud de la Región del Biobío, grado 2° EUS, a contar del día 17 de diciembre de 2018.
+2. Déjase constancia que la persona antes referida asumirá sus funciones en la fecha indicada en el punto anterior, sin esperar la total tramitación de este decreto.
+3. Déjase establecido que la persona individualizada dio cumplimiento en su oportunidad a lo establecido en el artículo 12° del DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo.
+4. Déjase establecido que D. Héctor Juan Muñoz Uribe tendrá derecho a percibir la asignación profesional correspondiente, en virtud de contar con título profesional de Químico Farmacéutico, y un 40% de asignación de responsabilidad superior.
+5. El desempeño de estas funciones está afecto a rendición de fianza.
+6. Impútese el gasto correspondiente al Subtítulo 21 "Gastos en Personal", Ítem 01 "Personal de Planta", Asignación 001 "Sueldos y Sobresueldo", del presupuesto asignado a la Subsecretaría de Salud Pública.
