@@ -1,0 +1,1 @@
+Séptimo: Déjase constancia que, conforme lo previsto en el artículo 53 de la ley Nº 19.880, la interesada podrá impugnar esta resolución ante los tribunales de justicia, en procedimiento breve y sumario.

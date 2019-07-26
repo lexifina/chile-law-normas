@@ -1,0 +1,1 @@
+Octavo: Revócase, conforme lo dispuesto en el artículo 61 de la ley Nº 19.880, la resolución exenta Nº 1.028, de 18 de julio de 2019 , en razón que para su dictación no se tuvo a la vista el Ord. DOH Araucanía Nº 1302, de 15 de julio de 2019, dejándose constancia que tal acto administrativo no fue notificado a la interesada.
