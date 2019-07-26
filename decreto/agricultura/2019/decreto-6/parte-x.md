@@ -1,0 +1,2 @@
+1º Acéptese a contar del día 1 de abril de 2019 la renuncia presentada por don Marcos Alberto Sandoval Carrasco, RUT Nº 8.693.331-4, a su cargo de Secretario Regional Ministerial de Agricultura, Región de Aysén del General Carlos Ibáñez del Campo, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5º de la EUS.
+2º Déjese establecido que don Marcos Alberto Sandoval Carrasco no se encuentra sometido a Sumario Administrativo.
