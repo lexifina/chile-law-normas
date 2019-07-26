@@ -1,0 +1,1 @@
+Quinto: Pone término a la prórroga del plazo de vigencia de la resolución exenta Nº 303, de 2016, conferida en virtud de lo dispuesto en el punto tercero resolutivo de la resolución exenta Nº 414, de 2018.
