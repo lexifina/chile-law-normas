@@ -1,0 +1,11 @@
+1. Prohíbase la circulación de todo tipo de vehículos motorizados, en vías y tramos de la comuna de Valdivia, de acuerdo a los siguientes parámetros:
+.
+2. El corte de tránsito se realizará en los siguientes días:
+.
+3. Cuando se ejecuten los trabajos en la calzada norte de Av. Ramón Picarte, los vehículos motorizados y los servicios de transporte público de pasajeros, provenientes desde el oriente, deberán transitar por la calzada sur de Av. Ramón Picarte desde calle Condell hasta calle Beaucheff. A partir de calle Beaucheff se podrán incorporar a la calzada norte de Av. Picarte.
+4. Cuando se ejecuten los trabajos en la calzada sur de Av. Ramón Picarte, los vehículos motorizados y los servicios de transporte público de pasajeros, provenientes desde el oriente, deberán transitar por la calzada norte de Av. Ramón Picarte desde calle Av. Pedro Montt hasta calle Beaucheff. A partir de calle Beaucheff se podrán incorporar a la calzada sur de Av. Picarte.
+5. Los vehículos motorizados y los servicios de transporte público de pasajeros, provenientes desde el poniente, deberán desviarse en Av. Ramón Picarte por calle Anfión Muñoz - Arauco - Errázuriz hacia sus destinos.
+6. Podrán circular excepcionalmente en las vías señaladas, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+7. El responsable a cargo de las obras, deberá respetar estrictamente el periodo de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos, de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+8. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+9. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
