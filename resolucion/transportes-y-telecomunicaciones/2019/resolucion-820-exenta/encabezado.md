@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN LOS TÉRMINOS QUE INDICA
+Núm. 820 exenta.- Valdivia, 26 de junio de 2019.
+Vistos:
+La ley N° 18.059; los artículos 107 y 113 del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones N° 59, de 1985, y N° 39, de 1992, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la solicitud de la empresa Constructora Mario Mariángel Ltda., ingresada en la Oficina de Partes de esta Secretaría Regional bajo el N° 1342, con fecha 10 de junio de 2019; la resolución N° 1.600, de 2008, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1. Que, mediante ingreso N° 1342, de fecha 10 de junio de 2019, la empresa Constructora Mario Mariángel Ltda. solicitó a esta Secretaría Regional que se autorice un corte de tránsito en las vías que se indican en la comuna de Valdivia, por el desarrollo de la actividad denominada "pavimentación vías urbanas en la Región de Los Ríos".
+2. Que, conforme al artículo 113 del DFL N° 1, el Ministerio de Transportes y Telecomunicaciones podrá prohibir, por causas justificadas, la circulación de todo vehículo, o de tipos específicos de éstos, por determinadas vías públicas. Esta facultad será ejercitada de oficio o a petición de las Municipalidades o de la Dirección de Vialidad, según corresponda.
+3. Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+4. Que, en consecuencia, existe una causa justificada en los términos del artículo 113° del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo.
+Resuelvo:
