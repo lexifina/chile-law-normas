@@ -1,1 +1,0 @@
-Séptimo: Déjase constancia que, conforme lo previsto en el artículo 59 de la ley Nº 19.880, la interesada tendrá un plazo de cinco días hábiles para interponer recurso de reposición ante la autoridad que suscribe.
