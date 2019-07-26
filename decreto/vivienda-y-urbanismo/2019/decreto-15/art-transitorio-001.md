@@ -1,0 +1,1 @@
+Artículo 1° transitorio. A los convenios suscritos con anterioridad a la entrada en vigencia del presente decreto, les serán plenamente aplicables los plazos y prórrogas dispuestos en los incisos cuarto y quinto del artículo 15°, en la forma modificada por este instrumento.
