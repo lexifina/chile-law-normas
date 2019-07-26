@@ -1,2 +1,0 @@
-1.o- Apruébase el Plano Regulador y Ordenanza Local de la comuna de Quilpué cuyo texto se adjunta de acuerdo al plano y documentos aprobados por Acuerdo Municipal N.o 1506, adoptado en sesión extraordinaria de fecha 7 de Diciembre de 1970, por la I. Municipalidad de Quilpué.
-2.o- El límite Urbano, definido por el Plano Regulador Comunal, reemplaza al límite Urbano vigente aprobado por decreto N.o 30, de fecha, 1.o de Marzo de 1965.
