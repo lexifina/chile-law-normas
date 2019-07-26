@@ -1,4 +1,4 @@
-Artículo primero: Apruébase el siguiente calendario de admisión escolar, y sus anexos, para la postulación del año 2019 y admisión del año 2020, de establecimientos educacionales que reciben subvención o aportes del Estado de todas las regiones del país, conforme a lo dispuesto en el decreto con fuerza de ley Nº 4, de 2016, del Ministerio de Educación , según sus actividades, regiones donde se aplicará la actividad, descripción de las mismas y períodos que comprenden, y que a continuación se detallan:
+Artículo primero: Apruébase el siguiente calendario de admisión escolar, y sus anexos, para la postulación del año 2019 y admisión del año 2020, de establecimientos educacionales que reciben subvención o aportes del Estado de todas las regiones del país, conforme a lo dispuesto en el decreto con fuerza de ley Nº 4, de 2016, del Ministerio de Educación, según sus actividades, regiones donde se aplicará la actividad, descripción de las mismas y períodos que comprenden, y que a continuación se detallan:
 .
 ANEXO 1: Reporte de cupos e información
 .
