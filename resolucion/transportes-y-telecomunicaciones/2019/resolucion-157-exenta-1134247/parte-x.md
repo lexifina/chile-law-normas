@@ -1,0 +1,8 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados a calzada completa, en vías y tramos de la comuna de Diego de Almagro que se señalan a continuación:
+.
+2.- Podrán circular excepcionalmente en las vías señaladas, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3.- Los vehículos motorizados, que en su trayecto tengan como vía de circulación las vías señaladas en el Resuelvo N° 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los vehículos de transporte público de pasajeros, deberán utilizar vías alternativas de acuerdo a cada tramo en que se ha prohibido la circulación, y como se muestra en la siguiente tabla:
+.
+4.- El responsable a cargo de las obras deberá respetar estrictamente el periodo de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos, de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transports y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+6.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
