@@ -1,5 +1,5 @@
 1º.- Ejecútase el Acuerdo de Consejo Nº 2.831, de 3 de julio de 2014, que "Modifica Acuerdo de Consejo Nº 2.495, de 2008, modificado por Acuerdo de Consejo Nº 2.499, de 2008 y Nº 2.696, de 2011, que creó el "Comité de Capital de Riesgo"".
-2º.- Déjase sin efecto la resolución (A) Nº 124, de 2008 y la resolución (A) Nº362, de 2011 , ambas del Vicepresidente Ejecutivo de Corfo.
+2º.- Déjase sin efecto la resolución (A) Nº 124, de 2008 y la resolución (A) Nº362, de 2011, ambas del Vicepresidente Ejecutivo de Corfo.
 3º.- Apruébase el siguiente texto refundido del "Reglamento del Comité de Capital de Riesgo de la Corporación de Fomento de la Producción":
 REGLAMENTO DEL COMITÉ DE CAPITAL DE RIESGO
 1º.- Créase el Comité de Capital de Riesgo, en adelante también "el Comité", en el que se delegan las facultades señaladas en el numeral 4 siguiente. Dicho Comité tendrá por objeto tanto decidir, en conformidad al artículo 19 de la ley Nº 20.190 y a su reglamento y al decreto supremo de Hacienda Nº 1.435 de 2007, la inversión, suscripción, pago y enajenación de cuotas emitidas por los fondos de inversión, regidos por las disposiciones de la ley Nº 18.815 y su reglamento, como aprobar los préstamos a fondos que tengan políticas de inversión que prioricen el desarrollo de proyectos nuevos de alto valor agregado, sean regulados por la mencionada ley Nº 18.815 y su reglamento o por la ley 18.657 y su reglamento, y en todos los casos, en relación con el o los programas de fomento de la industria de capital de riesgo que desarrolle la Corporación en adelante también "los Programas"
@@ -14,7 +14,9 @@ g) Dos miembros designados por el Vicepresidente Ejecutivo de la Corporación, q
 En caso de ausencia o impedimento de las personas a que se refieren las letras b), c) y d) éstas serán reemplazadas por las personas a quienes corresponda subrogarlas en sus cargos de conformidad a los órdenes de subrogación establecidos por la Corporación.
 En caso de ausencia o impedimento de las personas a que se refieren las letras e), f) y g) éstas serán reemplazadas por las personas designadas al efecto en calidad de suplentes por las autoridades que correspondan, en el orden que éstas determinen.
 La inasistencia no justificada a tres reuniones seguidas o a cuatro en total dentro de un año calendario, importará la remoción de los nombramientos y su reemplazo por las personas que hayan sido designadas en calidad de suplentes.
-Actuará como ministro de fe del Comité, el Secretario General de la Corporación.
+El Comité tendrá un Secretario de Actas, función que será desempeñada por un funcionario designado por el Fiscal de Corfo.
+Le corresponderá al Secretario de Actas citar y asistir a las sesiones; certificar la asistencia a éstas de sus miembros; levantar actas de las mismas; y certificar los Acuerdos que se adopten en dichas sesiones.
+Reemplazará al Secretario de Actas en el desempeño de las funciones indicadas, el funcionario que designe al efecto el Fiscal de Corfo
 3º.- Para el desempeño de las funciones delegadas en el numeral 4, el Comité se reunirá las veces y en la forma que el mismo determine y sesionará con la mayoría absoluta de sus miembros, y los acuerdos se adoptarán por la mayoría de los miembros presentes.
 Las actividades que desarrolle el Comité para el cumplimiento de sus fines se financiarán con recursos de la Corporación.
 4º.- Serán atribuciones del Comité de Capital de Riesgo, las siguientes:
