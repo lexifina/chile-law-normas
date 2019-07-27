@@ -1038,7 +1038,7 @@ ART. 4.3.02. Normas de edificación en áreas de
 protección de recursos de valor
 patrimonial cultural
 Los proyectos de edificación nueva y los proyectos de modificación o ampliación de la edificación existente que se proyecten en las áreas de protección de recursos de valor patrimonial cultural (ZT, MH, ZCH, ICH) se regirán por las normas de las zonas de edificación patrimonial (ZEP) descritas en el cuadro a continuación.
-A cada ZT, MH, ZCH, ICH le corresponde una ZEP específica, como aparece en los cuadros 20, 21, 22 y 23 del título 5 de la presente OL.
+A cada ZT, MH, ZCH, ICH le corresponde una ZEP específica, como aparece en los cuadr os 20, 21, 22 y 23 del título 5 de la presente OL.
 ART. 4.3.03. EC3 - Zona de Edificación Continua, de
 máximo 3 pisos.
 Son zonas con una faja de edificación continua obligatoria en la línea de edificación, con excepción a la continuidad conforme al Art. 2.6.1. de la OGUC, siempre que el retranqueo no se produzca con un medianero, de hasta 3 pisos y 10,00 mts de altura como máximo, con o sin antejardín, según se señale en el plano respectivo. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 08 siguiente:
@@ -1122,15 +1122,15 @@ Las áreas de protección de recursos de valor patrimonial cultural son:
 Estas áreas de protección de recursos de valor patrimonial cultural aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos"."
 ART. 5.2.02. Zonas típicas (ZT).
 Las zonas típicas declaradas en la comuna de Providencia se enumeran en el cuadro 20 y aparecen representadas en el plano "L4/4 Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de las ZT, en caso de discordancia entre el plano mencionado y el cuadro 20, la información contenida en el plano es la que prima.
+Respecto de la localización de la s ZT, en caso de discordancia entre el plano mencionado y el cuadro 20, la información contenida en el plano es la que prima.
 .
 ART. 5.2.03. Monumentos históricos (MH).
 Los monumentos históricos declarados en la comuna de Providencia se enumeran en el cuadro 21 a continuación, y aparecen representados en el plano L4/4 "Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los MH, en caso de discordancia entre el plano mencionado y el cuadro 21, la información contenida en el plano es la que prima.
+Respecto de la localización de los MH, en caso de discordanci a entre el plano mencionado y el cuadro 21, la información contenida en el plano es la que prima.
 .
 ART. 5.2.04. Zonas de conservación histórica (ZCH)
 Las zonas de conservación histórica declaradas en la comuna de Providencia se enumeran en el cuadro 22 y aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los ZCH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
+Respecto de la localización de los ZCH, en caso de discordancia entre el plano m encionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 ART. 5.2.05. Inmuebles de conservación histórica (ICH).
 Los inmuebles de conservación histórica declarados en la comuna de Providencia se enumeran en el cuadro 23 y aparecen representados en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
@@ -1159,7 +1159,6 @@ Las ZEMoI presentes en el territorio comunal aparecen representadas en los sigui
 L2/4. Espacio privado: zonas de edificación.
 L3/4. Espacio privado: zonas de uso de suelo.
 L4/4. Áreas, zonas e inmuebles protegidos.
-En estas zonas el coeficiente de ocupación de suelo será de 0,40 y se autorizarán construcciones de hasta 5 pisos de altura.
 Las ZEMoI se enumeran en el cuadro 24 siguiente:
 .
 ART. 5.6.02. Zonas de Interés Metropolitano (ZIM).
@@ -1167,8 +1166,14 @@ Las ZIM presentes en el territorio comunal aparecen representadas en los siguien
 L2/4. Espacio privado: zonas de edificación.
 L3/4. Espacio privado: zonas de usos de suelo.
 L4/4. Áreas, zonas e inmuebles protegidos.
-En estas zonas el coeficiente de ocupación de suelo será de 0,40 y se autorizarán construcciones de hasta 5 pisos de altura.
 Las ZIM se enumeran en el cuadro 25 siguiente:"
+.
+Artículo 5.6.03. Normas de subdivisión y edificación ZEMoI y ZIM
+Las normas de subdivisión y edificación para las ZEMoI y ZIM son aquellas contenidas en el cuadro a continuación:
+.
+Artículo 5.6.04. Normas de uso de suelo ZEMoI y ZIM
+Las actividades específicas permitidas o prohibidas para las ZEMoI y ZIM se consignan en el cuadro a continuación:
+.
 .
 CAPITULO 5.7.
 AREAS VERDES PUBLICAS Y PRIVADAS PROTEGIDAS.
@@ -1183,9 +1188,9 @@ ART 5.7.02. Derogado
 TITULO 6.
 DE LAS NORMAS DE USOS DE SUELO
 CAPITULO 6.1.
-DE LAS NORMAS GENERALES DE USOS DE SUELO.
+DE LAS NORMAS GENERALES DE USOS D E SUELO.
 Art. 6.1.01. Tipos de uso de suelo
-P ara efectos de esta Ordenanza Local, los usos de suelo se clasifican en seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde.
+Para efectos de esta Ordenanza Local, los usos de suelo se clasifican en seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde.
 A su vez, los tipos de uso de suelo "equipamiento" e "infraestructura" se dividen en clases.
 Los tipos de uso de suelo y las clases de equipamiento e infraestructura aparecen en el cuadro 26 a continuación."
 CUADRO 26
@@ -1304,7 +1309,7 @@ Sólo una vez verificado por la Dirección de Obras el cumplimiento de estos req
 ART. 6.4.04. DEROGADO.
 ART. 6.4.05. DEROGADO.
 TITULO 7.
-DE LA DENSIDAD
+DENSIDAD Y ESCALAS DE EQUIPAMIENTO
 CAPITULO 7.1.
 DE LAS NORMAS SOBRE DENSIDAD
 ART. 7.1.01. Densidades mínimas para la comuna.
@@ -1320,6 +1325,11 @@ La equivalencia de la densidad residencial en habitantes según el número y tam
 ART. 7.1.04. La Densidad o Intensidad en usos no
 residenciales.
 La densidad o intensidad máxima en los usos no residenciales estará limitada, sólo por los metros cuadrados totales autorizados a construir por unidad de superficie, conforme lo permite la definición de "densidad" del Art. 1.1.2. de la OGUC. Esto, no obstante las exigencias de impacto vial, estacionamientos y otros que correspondan.
+CAPÍTULO 7.2 NORMAS SOBRE ESCALAS DE EQUIPAMIENTO
+Artículo 7.2.01. Escalas de equipamiento
+Conforme a lo dispuesto en la OGUC, en el último inciso de su artículo 2.1.36, las escalas de equipamiento básico, menor y mediano se entenderán siempre admitidas en los siguientes casos:
+. En los predios que se emplacen en Zonas de Interés Metropolitano (ZIM) y en Zonas de Equipamiento Metropolitano o Intercomunal (ZEMoI).
+. En los predios que enfrenten las vías locales o de servicio ubicadas en el sector delimitado por las calles Andrés Bello, Nueva Tobalaba, Nueva Providencia, Tobalaba, José Antonio Soffia, Hernando de Aguirre, San Pío X, Los Leones, Coronel, Suecia, Lota, Ricardo Lyon, Jorge Isaacs, Guardia Vieja, Barcelona, Pedro de Valdivia, Alfredo Barros Errázuriz, Carlos Antúnez, Dr. Luis Middleton, Antonio Varas, Nueva Providencia, Huelén y Andrés Bello.
 TITULO 8.
 DE LOS ESTACIONAMIENTOS
 CAPITULO 8.1.
@@ -1328,7 +1338,7 @@ ART. 8.1.01. Derogado.
 ART. 8.1.02. Derogado.
 ART. 8.1.03. Exigencias de estacionamiento.
 En el cuadro 40 a continuación se establece el número de estacionamientos exigido para cada tipo de uso de suelo y sus destinos, así como para cada clase de equipamiento, que varía según se trate de la zona A o B del territorio comunal.
-En las edificaciones con dos o más destinos, el número total de estacionamientos exigidos corresponderá a la suma de los estacionamientos requeridos para cada destino.
+En las edificaciones con dos o más destinos, el número total de estacionamientos exigidos corresponderá a la su ma de los estacionamientos requeridos para cada destino.
 La exigencia de estacionamientos para personas con discapacidad será aquella establecida en la OGUC."
 .
 ART. 8.1.04. Restricción a la ubicación de los
