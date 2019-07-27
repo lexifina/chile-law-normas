@@ -1,0 +1,1 @@
+Artículo transitorio.- El reglamento, que deberá dictarse dentro del plazo de seis meses contado desde la publicación de esta ley, establecerá la forma en que se aplicará la atención preferente en cada establecimiento de salud.".
