@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Susana Jiménez Schuster, Ministra de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Loreto Cortés Alvear, Jefa División Jurídica (S), Subsecretaría de Energía.
