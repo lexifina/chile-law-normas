@@ -1,0 +1,3 @@
+1°.- Apruébase el programa de expropiaciones para la ejecución del proyecto de vialidad denominado "Mejoramiento Avenida Ejército, Tramo Yuraszeck-Seminario, Puerto Montt", Código BIP 30283230-0, que comprende los lotes de la comuna de Puerto Montt de los propietarios aparentes señalados en el Plano "Planta General Planos Proyecto Expropiaciones" y Planos "Planta Proyecto de Expropiaciones", láminas EXP 01 al 05, elaborados por el Serviu Región de Los Lagos a escala 1:2000 y 1:500, respectivamente, de septiembre de 2018, que se indican a continuación:
+Superficie aproximada de inmuebles a expropiar: 12.307,25 m2.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Llanquihue, si lo hubiere.
