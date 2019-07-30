@@ -1,0 +1,4 @@
+1º Comisiónase por el término de 4 días, a contar del 18 y hasta el 21 de noviembre de 2018, al señor Pablo Terrazas Lagos, RUT Nº 9.587.229-8, Subsecretario de Minería, para que se dirija a la ciudad de Lima, Perú, con el objeto de participar en el seminario de alto nivel "La Minería en América Latina y el Caribe: Interdependencias, desafíos y oportunidades para el desarrollo sostenible" y en la "IX Conferencia de Ministerios de Minería de Las Américas".
+2º Durante el desempeño de la comisión de servicio, la autoridad antes mencionada conservará el derecho a la percepción total de sus remuneraciones en moneda nacional.
+3º Por razones impostergables de buen servicio, la presente comisión deberá iniciarse en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+4º La organización de la IX Conferencia de Ministerios de Minería de Las Américas, costeará el valor de los pasajes y el viático por alojamiento y alimentación.
