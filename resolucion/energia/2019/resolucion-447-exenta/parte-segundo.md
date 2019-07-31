@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución deberá estar disponible, a más tardar, el día hábil siguiente al de su publicación en el Diario Oficial, en forma permanente y gratuita para todos los interesados en formato Portable Document Format (*.pdf), en el sitio web de la Comisión Nacional de Energía www.cne.cl.
