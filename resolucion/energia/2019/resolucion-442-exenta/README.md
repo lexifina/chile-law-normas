@@ -1,0 +1,6 @@
+# Resolución 442 EXENTA de 2019, Ministerio de Energía: APRUEBA INFORME CONSOLIDADO DE RESPUESTAS CORRESPONDIENTE AL ANEXO TÉCNICO DE SISTEMAS DE MEDICIÓN, MONITOREO Y CONTROL DE LA NORMA TÉCNICA DE CALIDAD DE SERVICIO PARA SISTEMAS DE DISTRIBUCIÓN, DE CONFORMIDAD AL ARTÍCULO 34° DEL DECRETO SUPREMO N° 11, DE 2017, DEL MINISTERIO DE ENERGÍA, QUE APRUEBA REGLAMENTO PARA LA DICTACIÓN DE NORMAS TÉCNICAS QUE RIJAN LOS ASPECTOS TÉCNICOS, DE SEGURIDAD, COORDINACIÓN, CALIDAD, INFORMACIÓN Y ECONÓMICOS DEL FUNCIONAMIENTO DEL SECTOR ELÉCTRICO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1134389&idVersion=2019-07-31>
+- Date: 2019-07-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de julio de 2019 (2019-07-31); publicada en el Diario Oficial el 31 de julio de 2019, promulgada el 23 de julio de 2019)
+- Text layer: html
+- Units: full text (no article headings found)
