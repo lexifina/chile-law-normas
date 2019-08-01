@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Rodrigo Yáñez Benítez, RUT N° 10.683.614-0, al cargo de Director General grado 2º de la EUS de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, a contar del 1 de julio de 2019.
