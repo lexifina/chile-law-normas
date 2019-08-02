@@ -1,0 +1,1 @@
+Artículo primero: Acéptese a contar del 27 de mayo de 2019, la renuncia voluntaria presentada por la señora Viviana María Paredes Mendoza, al cargo de Directora Nacional del Servicio Nacional de la Mujer y la Equidad de Género, plaza afecta al Sistema de Alta Dirección Pública.
