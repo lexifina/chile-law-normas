@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 1 de octubre de 2018, a don Rodrigo Cubilla Retamal, cédula nacional de identidad Nº 15.758.254-2, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Aysén del General Carlos Ibáñez del Campo, grado 5 de la planta de E.U.S. del Estamento Directivo de Exclusiva Confianza de este servicio.
+2º Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º Impútese, el gasto que demande el presente decreto al Subtítulo 21, Ítem 01 (sueldos y sobresueldos) del Presupuesto de Entradas y Gastos de esta institución.
