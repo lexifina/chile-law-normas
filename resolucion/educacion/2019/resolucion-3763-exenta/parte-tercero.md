@@ -1,0 +1,1 @@
+Artículo tercero.- Rectifíquese el Nº 10 del listado señalado en el artículo primero de la resolución exenta Nº 3.249 de 3 de julio de 2019 , en la parte que dice "David Jesús", debiendo decir "David".
