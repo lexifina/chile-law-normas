@@ -1,0 +1,1 @@
+Artículo primero transitorio . El requisito contemplado en la letra f) del artículo 3º, referido al plan de cosecha del musgo, se aplicará una vez transcurrido el plazo de un año, contado desde la entrada en vigencia del presente decreto.
