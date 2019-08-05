@@ -1,1 +1,0 @@
-Artículo 6º. En el evento que las partes convengan laborar el día de descanso compensatorio del festivo trabajado, la remuneración no podrá ser inferior a la prevista en el artículo 32 del Código del Trabajo para el trabajo en horas extraordinarias.
