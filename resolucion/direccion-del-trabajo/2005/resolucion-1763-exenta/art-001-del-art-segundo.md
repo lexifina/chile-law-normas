@@ -1,9 +1,0 @@
-Artículo 1º.- Autorízase a las empresas de locomoción colectiva particular interurbana y de servicios interurbanos de transporte de pasajeros para implementar, respecto de su personal de choferes y auxiliares, un sistema excepcional marco de distribución de la jornada y de los descansos, el que podrá incorporar uno o más de los siguientes ciclos de trabajo y de descansos compensatorios:
-- Siete días de trabajo continuos seguidos de dos de descanso (7x2);
-- Nueve días de trabajo continuos seguidos de tres de descanso (9x3); y/o
-- Diez días de trabajo continuos seguidos de cuatro de descanso (10x4).
-A este sistema de turnos le será aplicable el artículo 36, del Código del Trabajo, de manera que el descanso podrá comenzar a las 00:00 horas del primer día de descanso del ciclo, y podrá terminar a las 24:00 hrs del último día de descanso del ciclo.
-Además, para los efectos de cuadrar los turnos, se podrá extender el último día de trabajo o el inicio del primer día de descanso más allá de las 00:00 horas, cuando el viaje comience el último día de trabajo del ciclo y termine al siguiente. Con todo, en este evento, el término de último día de descanso o el inicio del primer día de trabajo deberá extenderse, a lo menos, por el número de horas en que se extendió el último día de trabajo del ciclo anterior.
-En definitiva se trata de mantener el número total de horas de descanso que corresponda, pudiendo hacerse excepción en las horas de término e inicio de la jornada de trabajo del último o primer día de trabajo del ciclo, respectivamente.
-Lo anterior no excluye la aplicación de las normas legales establecidas por el artículo 25 del Código del Trabajo en materia de limitaciones de jornada, de tiempos de conducción y descansos, como asimismo de los descansos a bordo o en tierra y de los tiempos de espera entre turnos laborales.
-El descanso compensatorio por los días festivos laborados no se entenderá comprendido en los días de descanso del ciclo.
