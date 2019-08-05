@@ -1,5 +1,0 @@
-Artículo 2º. El sistema automatizado funciona sobre la base de los siguientes dispositivos:
-El primero, un instrumento de registro, instalado a bordo de cada uno de los vehículos a que se refiere esta resolución.
-El segundo, una "tarjeta inteligente" denominada "Smart Card", con chip, en adelante "la tarjeta", que se mantendrá en poder del respectivo trabajador y que le servirá de identificación y de bitácora automatizada de sus tiempos de conducción y descanso.
-No obstante lo anterior, tratándose de empresas que sólo realicen viajes de hasta cinco horas de duración, el instrumento de registro podrá instalarse en los puntos de inicio y término del respectivo recorrido. En el evento que el lugar de inicio o término no coincida con el de inicio o término de jornada, se deberá instalar otro u otros dispositivos de registro, donde corresponda(n).
-Con todo, la implementación de instrumentos de registro en tierra, sólo será posible respecto de aquellas empresas cuyos buses cubran recorridos dentro de una misma región o que unan, a través de caminos interiores, dos regiones colindantes.
