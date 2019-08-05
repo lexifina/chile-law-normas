@@ -1,1 +1,0 @@
-Dejar sin efecto la resolución exenta Nº 318, de 7 de marzo de 2014, de la Dirección del Trabajo , razón por la cual, se mantienen plenamente vigentes las resoluciones exentas Nos 1.081 , 1.668 número 1), 1.739 y 1.763 artículo 1º, todas de 2005, de la Dirección del Trabajo.
