@@ -1,2 +1,0 @@
-Artículo 6º La base de datos central deberá constituir un sistema que cuente con todas las normas técnicas que garanticen la confiabilidad y seguridad de la información.
-La certificación de que el software utilizado está constituido por un sistema cerrado de datos que garantice que el mismo cumple con dichas características técnicas deberá ser certificado en la forma a que se refiere el artículo 10 de la presente Resolución.
