@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 35 al Plan Regulador Comunal de Vitacura "Normalización de la Edificación Comunal", que comprende la modificación de los artículos 8, 14, 15, 17, 20, 25, 36 y 41 de la Ordenanza Local y el plano de Edificación (lámina 1) del PRC-Vitacura, cuyo Texto Aprobatorio es el siguiente: TEXTO APROBATORIO
