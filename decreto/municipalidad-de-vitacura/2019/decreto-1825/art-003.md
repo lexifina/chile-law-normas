@@ -1,0 +1,1 @@
+3. Remítanse por parte de Asesoría Urbana copias oficiales para archivo en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en el propio Municipio.
