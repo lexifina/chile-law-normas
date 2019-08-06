@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.633, de 26 de julio de 2019, de esta Subsecretaría, modifica resolución Nº 2.452 de 2019, de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 22 A, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
