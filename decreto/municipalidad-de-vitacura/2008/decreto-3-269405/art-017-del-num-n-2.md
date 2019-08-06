@@ -1,2 +1,1 @@
-Artículo 17
-Cuando el fondo o el frente de un lote no permita desarrollar edificaciones, los distanciamientos mínimos a los medianeros se podrán disminuir en una razón de 1 m. por cada 2 pisos menos de la altura máxima definida para cada sector, sin poder en ningún caso disminuir los distanciamientos mínimos fijados por la Ordenanza General de Urbanismo y Construcciones en el Capítulo 6 del Título 2.
+Artículo 17 Derogado.
