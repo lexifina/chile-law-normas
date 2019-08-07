@@ -1,0 +1,1 @@
+Artículo único transitorio: El acto administrativo a que se refiere el artículo 8° deberá ser dictado en el plazo de treinta días hábiles, contados desde la publicación en el Diario Oficial del presente reglamento.
