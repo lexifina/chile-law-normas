@@ -1,0 +1,1 @@
+Acéptase, a contar del 23 de mayo de 2019, la renuncia voluntaria a don Cristóbal Abdul Jardua Campos, RUN 16.219.079-2, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
