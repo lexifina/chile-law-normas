@@ -1,0 +1,5 @@
+ORDENANZA MUNICIPAL DE TERMINALES DE LOCOMOCIÓN COLECTIVA INTERURBANA Y RURAL
+Núm. 41.- Estación Central, 7 de enero de 2019.
+Vistos:
+La necesidad de establecer un texto definitivo y actualizado que contenga las normas por las cuales se deberán regir los Terminales de Locomoción Colectiva, sean Municipales, tanto de administración propia como de aquellos entregados en concesión a particulares, así como los terminales privados, lo establecido en la Ley del Tránsito Nº18.290, lo dispuesto en el Decreto Ley Nº211 de 1973 que fija Normas para la Defensa de la Libre Competencia, el Decreto Supremo 94/84 del Ministerio del Interior, Ordenanza 28/82 de Terminales de Santiago, DS 163/85 y 212/92 del MINTRATEL, Acuerdo 257/91 del Ministerio de Relaciones Exteriores, Acuerdo Nº 10, del Concejo Municipal de fecha 07/01/2019, y en uso de las atribuciones que me confiere la Ley Nº18.695 Orgánica Constitucional de Municipalidades Artículos 1, 3, 4, 5, 8, 12, 13, 26 y 36, díctase lo siguiente:
+"ORDENANZA MUNICIPAL DE TERMINALES DE LOCOMOCIÓN COLECTIVA INTERURBANA Y RURAL"
