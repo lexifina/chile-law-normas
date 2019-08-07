@@ -1,0 +1,3 @@
+1. Aprueba el procedimiento de apelación resuelto por Serviu Región de Los Lagos mediante Res. Ex. N° 427 del 14.02.2019, asignando de este modo el o los respectivo(s) subsidio(s) habitacional (es) normado(s) por el DS N° 10 (V. y U.) del año 2015, de acuerdo al siguiente cuadro inserto:
+2. Téngase presente que los recursos indicados en forma precedente, incluidos los montos correspondientes a AT y FTO, deberán ser imputados al Programa Habitacional del año 2019.
+3. Notifíquese a la División de Política Habitacional del Ministerio de Vivienda y Urbanismo, y al Servicio de Vivienda y Urbanización de la Región de Los Lagos, para los fines pertinentes.
