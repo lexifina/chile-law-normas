@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director/a Regional de Metropolitana, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 1, Ricardo Iván Puentes Labra, RUN N° 10.994.307-K a contar del 10 de julio de 2019, quien se desempeña como Profesional grado 8° de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director/a Regional de Metropolitana, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 2, María José Rojas Gálvez, RUN N° 14.166.688-6 a contar del 10 de julio de 2019, quien se desempeña como Profesional grado 10° de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director/a Regional de Metropolitana, grado 4°, nivel No Aplica Nivel, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 3, Carolina Edith López Villena, RUN N° 12.487.135-2 a contar del 10 de julio de 2019, quien se desempeña como Profesional grado 9° de la planta de profesionales en Servicio de Tesorerías.
