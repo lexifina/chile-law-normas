@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero, grado 4º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
-Orden de subrogación Nº 1, Mario Fernando Fuentes Espinoza, RUN Nº 10.064.112-7 a contar del 3 de diciembre de 2018, quien se desempeña como Jefe de Sección grado 8º de la planta de Directivos en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 4º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
-Orden de subrogación Nº 2, María José Rojas Gálvez, RUN Nº 14.166.688-6 a contar del 3 de diciembre de 2018, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 4º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
-Orden de subrogación Nº 3, Carolina Edith López Villena, RUN Nº 12.487.135-2 a contar del 3 de diciembre de 2018, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
