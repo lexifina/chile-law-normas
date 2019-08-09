@@ -1,0 +1,26 @@
+1º Actualícense las facultades del Jefe del Departamento de Administración y Finanzas, siendo las definitivas las siguientes:
+a. Representar a la institución frente a trámites relacionados con temas tributarios y pagos de impuestos tanto ante el SII como la Tesorería General de la República.
+b. Firmar los actos de la Superintendencia tramitados por la plataforma Siaper Tra de la Contraloría General de la República, detentando en consecuencia el perfil de firmante en la señalada plataforma.
+c. Firmar bajo la fórmula "Por orden del Superintendente", los convenios cuyo mandante sea el Servicio de Bienestar, tales como: convenios con empresas destinadas a obtener ventas al contado o crédito, de toda clase de bienes o servicios, las que podrán ser adquiridas, única y exclusivamente por los afiliados o beneficiarios del Servicio de Bienestar. Del mismo modo los convenios con profesionales e instituciones del área de salud y otras entidades, con el propósito exclusivo de mejorar el nivel de atención y servicio que entregue a los afiliados y o beneficiarios del Servicio de Bienestar. La celebración de este tipo de convenios, no podrán comprometer en caso alguno la responsabilidad del Servicio de Bienestar, como tampoco la de la institución.
+d. Firmar las resoluciones por las que se autoricen cometidos funcionarios; que concedan licencias médicas; que autoricen feriados legales y permisos administrativos, las resoluciones que conceden permiso laboral por el nacimiento de un hijo, fallecimiento de un hijo o del cónyuge.
+e. Firmar la resolución de autorización de cargas familiares y ceses; las que autorizan licencias maternales pre y post natales. Así también de autorizar el pago de movilización para salas cuna.
+f. Firmar las resoluciones de reconocimiento y pago de asignación de antigüedad. Así también, las resoluciones de pago de bono de escolaridad.
+g. Firmar las resoluciones de autorización de ausencias en caso de asistencia a cursos de capacitación y que cuenten con visto bueno de la jefatura respectiva.
+h. Firmar las resoluciones que autorizan el pago de horas extraordinarias.
+i. Firmar las resoluciones que aprueban la contratación a honorarios de las personas para labores de aseo en las distintas reparticiones de la superintendencia. Así también, las resoluciones que aprueban las autorizaciones de contrataciones a honorarios por concepto de prácticas.
+j. Firmar la autorización de préstamos que los funcionarios soliciten en las cajas sociales (caja de compensación) que no sobrepasen el 15% de la remuneración respectiva.
+k. Firmar las resoluciones de autorización de los permisos interferiados y otros estipulados en el estatuto administrativo y Código del Trabajo cuando corresponda.
+l. Firmar las resoluciones de autorización para el pago excepcional de sala cuna, cuando por disposiciones médicas se debe cancelar directamente al funcionario.
+m. Firmar las resoluciones que autorizan descuentos por atrasos e inasistencias, de los funcionarios y personas a honorarios de la institución.
+n. Firmar las resoluciones y/o actos administrativos por procesos de adquisiciones de montos iguales o inferiores de hasta 100 UTM, cualquiera sea la modalidad de compra.
+En el caso de adquisiciones, cuyo motivo de compra sea "emergencia", su acto administrativo siempre es firmado por el jefe de servicio.
+o. Firmar las resoluciones y/o actos administrativos que tengan por objeto dar de baja bienes incluidos en el inventario institucional.
+p. Firmar la documentación emitida por las compañías de seguro sobre liquidación de siniestros.
+q. Firmar todo acto administrativo relacionado con instaladores e inspectores postulantes o inscritos en el Registro Nacional de Instaladores e Inspectores, que no esté considerado dentro de los procedimientos del sistema informático que sirve para el Registro de Instaladores.
+r. Autorizar los documentos que se le exhiban para efectos de certificar autenticidad o ser copia fiel del documento original de la Superintendencia, actuando para estos efectos en calidad de ministro de fe de la organización.
+s. Firmar las resoluciones y/o actos administrativos referentes al Departamento de Administración y Finanzas, a los subdepartamentos y unidades bajo su dependencia, como también toda modificación que se realice a la documentación establecida.
+2º Se exceptúa de las delegaciones señaladas, todos aquellos actos que, conforme a sus funciones administrativas en el territorio, les corresponda firmar a los respectivos Directores Regionales.
+3º Todo acto no mencionado en esta resolución, es de competencia exclusiva del jefe superior de la institución.
+4º Nómbrese, al jefe del Sub Departamento de Administración como Encargado Nacional de Inventario de la Superintendencia de Electricidad y Combustibles, el cual será responsable de ejecutar las acciones administrativas relativas a los bienes muebles de uso.
+5º La presente resolución entrará en vigencia una vez que se encuentre totalmente tramitada la presente resolución.
+6º Déjese sin efecto la resolución exenta Nº 493 de fecha 23 de abril de 2001, la resolución exenta Nº 532 de fecha 18 de febrero de 2011 , la resolución exenta Nº 437 de 7 de mayo de 2012 y la resolución exenta Nº 19.494, de fecha 14 de julio de 2017.
