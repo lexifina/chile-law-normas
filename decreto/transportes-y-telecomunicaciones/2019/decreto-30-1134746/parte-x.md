@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de abril de 2019, la renuncia voluntaria a don Gerard Richard Oliger Abaroa, RUN 13.544.647-5, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
