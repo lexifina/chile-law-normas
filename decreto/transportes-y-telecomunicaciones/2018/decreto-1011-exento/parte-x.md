@@ -16,6 +16,7 @@ Sistema Radiante:
 - Pérdidas (cables,
 conectores y otros) : 0,7dB.
 - Largo cable alimentador : 22 metros.
+- Potencia máxima del Transmisor: 25 Watts.
 - Arreglo de Antenas:
 - Diagrama de radiación horizontal, de acuerdo a la siguiente tabla:
 4. El presente decreto de modificación deberá publicarse en el Diario Oficial, dentro del plazo de 30 días hábiles, contados desde su notificación a la concesionaria. La no publicación de éste dentro del plazo indicado, producirá la extinción de dicho acto administrativo por el solo ministerio de la ley sin necesidad de declaración alguna, de conformidad a lo previsto en el inciso final del artículo 23° de la ley.
