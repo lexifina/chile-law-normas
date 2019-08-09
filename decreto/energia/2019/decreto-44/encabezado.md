@@ -1,0 +1,7 @@
+OTORGA A EL ROMERO SpA CONCESIÓN DEFINITIVA PARA ESTABLECER LAS INSTALACIONES DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA CORRESPONDIENTES AL PROYECTO DENOMINADO "LÍNEA 2X220 KV ROMERO - DON HÉCTOR. TRAMO 2/SUBTRAMO 2", EN LA REGIÓN DE ATACAMA
+Núm. 44.- Santiago, 30 de mayo de 2019.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 10217/ACC 2261336/DOC 1970396, de 8 de mayo de 2019; lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles, en su oficio Ord. Nº 10217/ACC 2261336/DOC 1970396, de 8 de mayo de 2019, el cual pasa a formar parte del presente acto administrativo de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado.
+Decreto:
