@@ -1,0 +1,5 @@
+1. Selecciónase la oferta y apruébase la adquisición la compra de computadores para la Subsecretaría de las Culturas y las Artes, bajo el convenio marco de Hardware, licencias de Software y Recursos Educativos Digitales 2239-7LP14, de la Dirección de Compras y Contratación Pública, al proveedor Netnow Tecnología y Computación S.A., RUT 78.112.170-3, según el siguiente detalle:
+.
+2. Déjase constancia que los documentos adjuntos, del proceso de Grandes compras ID 46968, forman parte integrante de la presente resolución, a saber: Acta de Propuesta de Selección de Grandes Compras; ofertas recibidas a través de plataforma de grandes compras de convenio marco; Intención de Compra y Foro de Preguntas y Respuestas.
+3. Elabórese el Acuerdo Complementario y efectúense las demás acciones que correspondan en el Portal Mercado Público, una vez que la presente resolución se encuentre totalmente tramitada.
+4. Impútese el gasto que origine la presente Contratación al subtítulo 29.01.01.29.06.001. 5. Publíquese la presente resolución en el sistema de información de compras públicas www.mercadopublico.cl.
