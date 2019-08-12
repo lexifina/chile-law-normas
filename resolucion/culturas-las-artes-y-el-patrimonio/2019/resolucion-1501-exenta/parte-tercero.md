@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que los valores antes señalados se reajustarán cada seis meses según la variación que experimente el Índice de Precios al Consumidor. Respecto de los valores indicados en dólares, la conversión a pesos chilenos se hará al momento en que el solicitante efectúe el pago respectivo.
