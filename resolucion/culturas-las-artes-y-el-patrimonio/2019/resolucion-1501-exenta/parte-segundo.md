@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que procederá el cobro de los costos directos de reproducción relativos a fotocopia, impresión y escaneo antes señalados en la tabla, sólo cuando el total de los antecedentes requeridos por el solicitante, supere la cantidad de 50 carillas de fotocopia, impresión o escaneo.
