@@ -1,1 +1,0 @@
-Artículo quinto: Publíquese esta resolución en el Diario Oficial y en el sitio electrónico del Consejo Nacional de la Cultura y las Artes por la Sección de Gestión Documental del Departamento de Administración General, a objeto de dar cumplimiento a lo previsto en el artículo 7º de la ley Nº 20.285 sobre Acceso a la Información Pública y en el artículo 51 de su Reglamento.
