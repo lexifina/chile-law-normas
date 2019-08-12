@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese el presente acto administrativo en el Diario Oficial, por la Secretaría Administrativa y Documental, en cumplimiento de lo previsto en el artículo 48 de la ley Nº 19.880 que establece las Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado.
