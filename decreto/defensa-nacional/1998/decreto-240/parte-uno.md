@@ -26,6 +26,8 @@ Paposo
 Taltal
 Tocopilla Cobija
 Caleta Buena (Los Chinos)
+Huachán
+Indígena
 Punta Atala
 Tocopilla
 Paquica (La Cuchara)
@@ -43,6 +45,7 @@ Obispito
 El Cisne
 Barranquilla
 Maldonado
+Torres del Inca
 Totoral Bajo
 Pajonales
 Huasco Carrizal Bajo
@@ -73,7 +76,8 @@ Puerto Aldea (Hornilla)
 Totoral
 El Apolillado
 Playa Chica de La Herradura
-Limarí Talcaruca
+Limarí El Sauce
+Talcaruca
 Limarí
 Talquilla
 Talca
