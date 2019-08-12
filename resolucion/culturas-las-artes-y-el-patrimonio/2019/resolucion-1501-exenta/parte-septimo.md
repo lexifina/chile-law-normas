@@ -1,0 +1,1 @@
+Artículo séptimo: Publíquese el presente acto administrativo en el Diario Oficial una vez que se encuentre totalmente tramitado, por la Secretaría Administrativa y Documental, en cumplimiento de lo previsto en el artículo 48 de la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de la Administración del Estado.
