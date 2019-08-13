@@ -1,0 +1,1 @@
+Por resolución exenta N° 244, de 12 de julio de 2019, el Director Nacional del Instituto de Previsión Social, dispone la Cuadragésima Octava Emisión de otorgamiento del Aporte Único de Carácter Reparatorio ley N° 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.
