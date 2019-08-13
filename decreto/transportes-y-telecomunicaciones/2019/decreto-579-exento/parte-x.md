@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-748, para la localidad de Quellón, Región de Los Lagos, por renuncia de su titular, Sociedad Comercial Itrachi Limitada, RUT Nº 77.581.710-0, de conformidad con lo dispuesto en el artículo 23º de la Ley.
