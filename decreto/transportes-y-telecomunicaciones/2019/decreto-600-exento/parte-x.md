@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQK-2, para la comuna de Curicó, Región del Maule, por renuncia de su titular, Club Deportivo Conexión Deporte, RUT Nº 65.072.919-6, de conformidad con lo dispuesto en el artículo 23º de la ley.
