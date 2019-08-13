@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-611, para la localidad de El Salvador, Región de Atacama, por renuncia de su titular, Manquehua Multimedios Limitada, RUT N° 76.011.891-5, de conformidad con lo dispuesto en el artículo 23º de la Ley.
