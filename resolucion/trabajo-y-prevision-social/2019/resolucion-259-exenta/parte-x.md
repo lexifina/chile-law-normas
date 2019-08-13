@@ -1,0 +1,1 @@
+Por resolución exenta N° 259, de 29 de julio de 2019, el Director Nacional del Instituto de Previsión Social, aprobó para el Instituto de Previsión Social, el documento denominado "Reglamento de Elecciones del Consejo de la Sociedad Civil del Instituto de Previsión Social (IPS)".
