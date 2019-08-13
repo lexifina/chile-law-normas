@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQC-646, para la localidad de Cauquenes, Región del Maule, por renuncia de su titular, Inversiones Rapel Limitada, RUT Nº 76.400.118-4, de conformidad con lo dispuesto en el artículo 23° de la ley.
