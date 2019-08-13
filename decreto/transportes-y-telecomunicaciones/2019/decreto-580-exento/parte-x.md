@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CA-125, para la localidad de La Serena, Región de Coquimbo, por renuncia de su titular, Corporación Radio María, RUT N° 75.973.370-3, de conformidad con lo dispuesto en el artículo 23° de la Ley.
