@@ -1,0 +1,2 @@
+Por resolución exenta número 3.513, de 2 de agosto de 2019, de este Servicio, se aprueba resolución que establece requisitos de ubicación, altura, dirección y ángulo de cada cámara por pesquería, tipo de nave y arte de pesca en naves pesqueras industriales, flota de merluza común menor 1000 HP de la zona centro sur, de acuerdo con lo dispuesto en el DS Nº 76 de 2015 .
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
