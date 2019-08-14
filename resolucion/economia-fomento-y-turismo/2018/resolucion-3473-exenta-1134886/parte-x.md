@@ -1,0 +1,2 @@
+Por resolución exenta número 3.473, de 31 de julio de 2019, de este Servicio, se aprueba resolución que modifica, en el sentido que indica, la resolución exenta Nº 5.095, de 31 de octubre de 2018 , que establece procedimiento de acreditación del dispositivo de registro de imágenes, en el marco del artículo 64 I de la Ley General de Pesca y Acuicultura y su reglamento.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
