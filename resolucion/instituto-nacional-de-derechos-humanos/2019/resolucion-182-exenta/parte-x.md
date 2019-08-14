@@ -1,0 +1,6 @@
+1) Téngase por designada a doña María Consuelo Contreras Largo, por parte de las Instituciones vinculadas a la defensa y promoción de los derechos humanos inscritas en el registro del INDH, como integrante del Consejo del INDH a contar del 2 de julio de 2019 hasta el día 2 de julio de 2025.
+2) Téngase por designado a don Yerko Ljubetic Godoy, por parte de las Instituciones vinculadas a la defensa y promoción de los derechos humanos inscritas en el registro del INDH, como integrante del Consejo del INDH a contar del 2 de julio de 2019 hasta el día 2 de julio de 2025.
+3) Téngase por designado a don Sergio Micco Aguayo, por parte de los decanos/as y directores/as de las facultades y escuelas de derecho de las universidades del Consejo de Rectores y universidades autónomas, como integrante del Consejo del INDH a contar del 2 de julio de 2019 hasta el día 2 de julio de 2025.
+4) Téngase por designado a don Cristian Pertuze Fariña, por parte de la Cámara de Diputados, como integrante del Consejo del INDH a contar del 2 de julio de 2019 hasta el día 2 de julio de 2025.
+5) Comuníquese a los/as funcionarios/as del INDH y a su Consejo la designación indicada.
+6) Publíquese la presente resolución en el Diario Oficial.
