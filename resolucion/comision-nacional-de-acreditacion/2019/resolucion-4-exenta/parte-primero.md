@@ -1,0 +1,2 @@
+Artículo primero: La acreditación tiene por objeto fomentar y dar garantía pública de la calidad de las instituciones de educación superior autónomas, programas de pregrado, programas de postgrado y especialidades del área de la salud que ellas imparten, a través de ejercicios sistemáticos de evaluación.
+El presente Reglamento, describe el procedimiento para el desarrollo de los procesos de acreditación de programas de postgrado y especialidades del área de la salud, en virtud de lo estipulado en los artículos 44° y siguientes de la ley 20.129.
