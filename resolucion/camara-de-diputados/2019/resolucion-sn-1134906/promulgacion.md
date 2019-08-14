@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- María Loreto Carvajal Ambiado, Presidenta en Ejercicio de la Cámara de Diputados.- Miguel Landeros Perkić, Secretario General de la Cámara de Diputados.
