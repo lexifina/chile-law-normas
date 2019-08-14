@@ -1,0 +1,7 @@
+OTORGA A SOCIEDAD AUSTRAL DE ELECTRICIDAD S.A., CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE LOS RÍOS, PROVINCIA DE VALDIVIA, COMUNA DE PANGUIPULLI
+Núm. 50.- Santiago, 27 de junio de 2019.
+Visto:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 11530/ ACC 2281834/ DOC 1983741, de fecha 4 de junio de 2019; lo dispuesto en el decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente "Ley General de Servicios Eléctricos" y sus modificaciones posteriores; en el decreto ley N° 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 11530/ ACC 2281834/ DOC 1983741, de fecha 4 de junio de 2019, que pasa a formar parte del presente acto administrativo de acuerdo a lo dispuesto en los artículos 19 y 41 de la ley N° 19.880.
+Decreto:
