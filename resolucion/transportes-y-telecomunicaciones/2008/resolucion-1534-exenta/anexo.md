@@ -551,3 +551,67 @@ seguridady/o
 emergencia ciudadana
 que ocurran en dicha
 comuna.
+1463 Fono Emergencia La recepción de llamadas
+San Pedro de atendidas por operadores
+la Paz e la Unidad de Departamento
+de Seguridad, Convivencia
+y Protección Ciudadana de
+la Ilustre Municipalidad de
+San Pedro de la Paz,
+respecto De situaciones de
+seguridad y/o emergencia
+ciudadana que ocurran en
+dicha comuna.
+1464 Fono Emergencia La recepción de llamadas
+Lo Prado atendidas por operadores
+de la Dirección de
+Seguridad Pública y
+Protección Civil de
+la Ilustre Municipalidad
+de Lo Prado, respecto de
+situaciones de seguridad
+y/o emergencia ciudadana
+que ocurran en dicha
+comuna.
+1465 Fono Emergencia La recepción de llamadas
+Algarrobo atendidas por operadores
+de la Unidad de Seguridad
+Ciudadana de la Ilustre
+Municipalidad de Algarrobo,
+respecto de situaciones de
+seguridad y/o emergencia
+ciudadana que ocurran en
+dicha comuna.
+1467 Fono Emergencia La recepción de llamadas
+Pedro Aguirre Cerda atendidas por operadores
+del Área de Emergencias y
+Seguridad Pública de la
+Ilustre Municipalidad
+de Pedro Aguirre Cerda,
+respecto de situaciones de
+seguridad y/o emergencia
+ciudadana que ocurran
+en dicha comuna.
+1468 Fono Emergencia La recepción de llamadas
+Colina tendidas por operadores
+de la Central de Cámaras
+Colina de la Ilustre
+Municipalidad de Colina,
+respecto de situaciones
+de seguridad y/o emergencia
+ciudadana que ocurran en
+dicha comuna.
+1515 Fono emergencia El servicio tiene por
+"Línea libre" de objeto entregar a todos
+la Subsecretaría de los niños, niñas y adolescentes
+la Niñez atención telefónica de
+ayuda profesional
+en donde sean escuchados
+y puedan recibir orientación
+ante sus problemas y
+vulneraciones, respetando
+permanentemente su
+confidencialidad.
+La cobertura será el
+territorio nacional, excepto
+en la Región de Atacama.
