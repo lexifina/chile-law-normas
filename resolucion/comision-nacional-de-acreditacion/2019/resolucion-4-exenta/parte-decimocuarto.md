@@ -1,0 +1,1 @@
+Artículo décimo cuarto: En el caso de los programas de doctorado y especialidades del área de la salud, la evaluación se realizará con la participación de al menos dos evaluadores externos de visita, mientras que en el caso de los programas de magíster deberá ser al menos uno.
