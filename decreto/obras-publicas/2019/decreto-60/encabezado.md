@@ -1,0 +1,8 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA REGIÓN DE ÑUBLE, DE DON IGNACIO SANTIAGO VERA IZQUIERDO
+Núm. 60.- Santiago, 30 de mayo de 2019.
+Visto:
+La facultad prevista en el artículo 32 Nº 10 de la Constitución Política de la República; lo dispuesto en el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, Estatuto Administrativo; en la resolución Nº 6, de 2019, de la Contraloría General de la República; el decreto MOP Nº 127, de 5 de septiembre de 2018 , y en uso de las facultades que me confiere el DFL MOP Nº 850, de 1997, que fija el texto actualizado de la ley Nº 15.840, de 1964.
+Considerando:
+1.- Que, don Ignacio Santiago Vera Izquierdo fue nombrado mediante decreto MOP Nº 127, de fecha 5 de septiembre de 2018, en el cargo de Secretario Regional Ministerial de Obras Públicas de la Región de Ñuble, Directivo de exclusiva confianza, grado 3º de la EUS, de la Planta de la Subsecretaría de Obras Públicas, con residencia en la ciudad de Chillán.
+2.- Que, mediante carta de fecha 10 de mayo de 2019, don Ignacio Santiago Vera Izquierdo ha presentado su renuncia voluntaria al cargo de Secretario Regional Ministerial de Obras Públicas de la Región de Ñuble.
+Decreto:
