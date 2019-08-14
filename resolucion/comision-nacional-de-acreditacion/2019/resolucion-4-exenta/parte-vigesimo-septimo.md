@@ -1,0 +1,1 @@
+Artículo vigésimo séptimo: Sólo en caso de ser rechazada la acreditación, los programas podrán apelar ante el Consejo Nacional de Educación dentro del plazo de 15 días hábiles, contados desde la fecha en que se notifica la resolución que se impugna, en conformidad a lo establecido en el artículo 46° de la ley N° 20.129.
