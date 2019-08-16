@@ -1,0 +1,1 @@
+Primero. Apruébase el Programa de Fiscalización año 2019 para la Gestión de Episodios Críticos del Plan de Prevención y Descontaminación Atmosférica para las comunas de Concón, Quintero y Puchuncaví, cuyo texto es del siguiente tenor:
