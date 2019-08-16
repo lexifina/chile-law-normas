@@ -1,0 +1,1 @@
+Determínase para el Plebiscito comunal de San Pedro de la Paz, Región del Biobío, a realizarse el domingo 29 de septiembre de 2019, el funcionamiento de 3 (tres) Colegios Escrutadores, los que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en anexo adjunto como parte integrante de la presente resolución.
