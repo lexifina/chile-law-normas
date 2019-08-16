@@ -1,0 +1,1 @@
+Artículo sexto. Vigencia. La ejecución del programa Integrado de Fiscalización corresponde al período comprendido entre el 30 de marzo al 31 de diciembre del año 2019, sin perjuicio que la presente resolución entrará en vigencia el día de su publicación.
