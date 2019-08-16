@@ -1,0 +1,1 @@
+Artículo primero. Ámbito de aplicación. El presente Programa de Fiscalización aplica a la gestión de episodios críticos de contaminación ambiental en el marco del decreto supremo Nº 105, de 2018, del Ministerio del Medio Ambiente , que establece Plan de Prevención y Descontaminación Atmosférica para las comunas de Concón, Quintero y Puchuncaví.
