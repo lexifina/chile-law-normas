@@ -1,0 +1,2 @@
+1) Apruébase el Plano de Detalle de Características Arquitectónicas para el Barrio El Venado de conformidad a lo indicado en los documentos que lo conforman, esto es: Memoria Explicativa y Plano PDAV - 1 confeccionado a escala 1/2500 por la Municipalidad de San Pedro de la Paz; documentos que, para todos los efectos, forman parte integrante del presente decreto.
+2) Publíquese en el Diario Oficial de la República un extracto de la Memoria Explicativa del Plano de Detalle de Características Arquitectónicas para el Barrio El Venado.
