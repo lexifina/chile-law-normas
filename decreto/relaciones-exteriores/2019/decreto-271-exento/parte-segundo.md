@@ -1,0 +1,1 @@
+Segundo: El mencionado orden de subrogación operará tratándose de personal titular del segundo nivel jerárquico de la planta directiva de la Dirección General de Promoción de Exportaciones, nombrados a través del Sistema de Alta Dirección Pública o de conformidad a lo establecido en el artículo quinto transitorio de la ley 21.080.
