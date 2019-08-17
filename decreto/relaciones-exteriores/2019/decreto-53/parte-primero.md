@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento de la calidad de la educación en el sistema educativo chileno", suscrito en Santiago, el 6 y el 29 de marzo de 2019; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
