@@ -1,0 +1,4 @@
+1) Apruébase la Tercera Edición de la norma aeronáutica, Requisitos para la Certificación de Instructores y Aprobación de Programas de Instrucción en Materias de Seguridad de la Aviación Civil (DAN 17 04).
+2) Deróganse los siguientes actos administrativos:
+. Resolución exenta N° 0727 del 24 agosto 2017 de la Dirección General de Aeronáutica Civil , que aprueba Segunda Edición de la norma aeronáutica, Requisitos para la Certificación de Instructores y Aprobación de Programas de Instrucción en materias de Seguridad de la Aviación Civil (DAN 17 04) y sus posteriores modificaciones.
+. Circular Aeronáutica Informativa, DAC 17 01 I del 07 de enero de 2019, del Departamento Planificación de la Dirección General de Aeronáutica Civil, que aprueba los Contenidos en Materias de Operación de Equipos de Rayos X e Interpretación de Imágenes.
