@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Claro Chile S.A., RUT Nº96.799.250-K, con domicilio en Av. El Salto Nº5.450, Ciudad Empresarial, comuna de Huechuraba, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el tipo de emisión y/o potencia de radioenlaces individualizados los que fueron autorizados mediante decreto supremo N°636 de 2003, modificado por decreto supremo N°113 de 2008, quedando según se indica a continuación.
+Las demás características técnicas no señaladas en la presente modificación de concesión, se mantendrán inalterables de acuerdo a los decretos señalados en la tabla anterior, ambos del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos máximos se indican a continuación.
+3. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
