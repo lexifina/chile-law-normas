@@ -1,2 +1,0 @@
-1. Apruébase la segunda edición de la norma aeronáutica DAN 17 04 "Requisitos para la certificación de instructores y aprobación de programas de instrucción en materias de Seguridad de la Aviación Civil".
-2. Derógase la resolución Nº 291, de 2017, que aprueba la primera edición de la norma aeronáutica DAN 17 04 "Requisitos para la certificación de instructores y aprobación de programas de instrucción en materias de Seguridad de la Aviación Civil".
