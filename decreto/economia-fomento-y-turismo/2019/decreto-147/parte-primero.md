@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico (ZOIT) "Destino Torres del Paine" al territorio conformado por las comunas de Puerto Natales y Torres del Paine, cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en anexo N° 1, denominado "Coordenadas ZOIT Destino Torres del Paine".
