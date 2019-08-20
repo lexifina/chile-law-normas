@@ -1,0 +1,6 @@
+Nómbrase, a contar del 14 de noviembre de 2018, a doña María Cecilia Simunovic Ramírez, cédula nacional de identidad N° 15.490.530-8, Licenciada en Trabajo Social, como Secretaria Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región de Atacama, grado 4° EUS, de la planta del personal de Directivos de Exclusiva Confianza, de la Subsecretaría de las Culturas y las Artes.
+Déjase constancia que la funcionaria María Cecilia Simunovic Ramírez, por razones impostergables de buen servicio, asumió sus funciones con fecha 14 de noviembre de 2018, sin esperar la total tramitación de este decreto.
+Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Se adjuntan antecedentes para dar cumplimiento con los artículos 12° y 13° del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo.
+Tendrá derecho a percibir asignación profesional por su título de Licenciada en Trabajo Social, conforme al artículo 19 de la ley N° 19.185.
+Impútese el gasto que demande este decreto al Subtítulo 21 (Gastos en Personal), del Presupuesto para el año 2018, de la Subsecretaría de las Culturas y las Artes.
