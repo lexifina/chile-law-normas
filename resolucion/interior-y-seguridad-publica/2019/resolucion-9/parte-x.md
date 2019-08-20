@@ -1,0 +1,3 @@
+1. Deléguese: en el Gobernador Provincial de Cautín, la facultad para firma de contrato de arriendo de inmueble en el marco convenio de transferencia de recursos entre la Gobernación Provincial de Cautín y la Corporación Nacional de Desarrollo Indígena, el cual crea "Programa de creación de oportunidades de negocio para el emprendimiento indígena", de fecha 2 de mayo del año 2019.
+2. Déjese sin efecto, la resolución Nº 7, de fecha 28 de mayo de 2019, que delega facultad para representación extrajudicial para firma de convenio.
+3. El gasto que irroguen los actos que se delegan en esta resolución se harán con cargo a la disponibilidad de fondos presupuestarios transferidos a la Gobernación de Cautín.
