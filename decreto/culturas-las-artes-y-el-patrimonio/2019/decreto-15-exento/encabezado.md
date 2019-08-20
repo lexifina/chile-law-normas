@@ -1,0 +1,8 @@
+DESIGNA A DOÑA MARÍA PAZ TRONCOSO PULGAR, COMO INTEGRANTE DEL CONSEJO DE MONUMENTOS NACIONALES EN REPRESENTACIÓN DEL MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA
+Núm. 15 exento.- Valparaíso, 20 de junio de 2019.
+Vistos:
+Lo dispuesto en los artículos 32 N° 6 y N° 10, y 35 de la Constitución Política de la República; en el artículo 2°, letra k), de la ley N° 17.288, de Monumentos Nacionales; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en el oficio Min. Int. (Ord.) N° 2.271, de fecha 19 de junio de 2019, del Ministro del Interior y Seguridad Pública; y el artículo 12 N° 7 de la resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1.- Que, mediante oficio Min. Int. (Ord.) N° 2.271, de fecha 19 de junio de 2019, del Ministro del Interior y Seguridad Pública, se ha informado a esta Secretaría de Estado, la propuesta proveniente del Ministerio del Interior y Seguridad Pública, para la designación de la Sra. María Paz Troncoso Pulgar, como una de las integrantes del Consejo de Monumentos Nacionales, en representación del Ministerio del Interior y Seguridad Pública, de conformidad a lo previsto en el artículo 2°, letra k), de la ley N° 17.288.
+2.- Que, en mérito de ello y habida consideración de lo comunicado por el señor Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública, quien expone que el anterior representante de su cartera ministerial, Sr. Fidel Alejandro Angulo Mansilla, ha sido nombrado como Director Regional del Servicio del Patrimonio Cultural de la Región de Los Lagos, es que corresponde efectuar esta nueva designación;
+Decreto:
