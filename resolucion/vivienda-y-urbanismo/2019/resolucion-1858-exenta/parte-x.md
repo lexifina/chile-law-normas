@@ -1,0 +1,8 @@
+1. Modifícase la resolución exenta N° 705 (V. y U.), de fecha 12 de marzo de 2019 , en el siguiente sentido:
+Reemplázase la tabla inserta en el resuelvo 2, por la siguiente:
+.
+2. Apruébanse las nóminas de seleccionados para el otorgamiento de subsidios habitacionales correspondientes al proceso de postulación del llamado del Programa de Protección del Patrimonio Familiar, en sus clases reguladas por los Títulos I y II, destinado a la atención de cites emplazados en comunas de las regiones de Valparaíso y Metropolitana. Estas nóminas se adjuntan y se entenderán formar parte integrante de esta resolución. Además, fíjase el número de postulantes seleccionados por región, según se indica en la siguiente tabla:
+.
+3. Comprométanse los recursos disponibles para el proceso de selección del Llamado a postulación del Programa de Protección del Patrimonio Familiar en sus Títulos I y II, destinado a la atención de cités emplazados en comunas de las regiones de Valparaíso y Metropolitana, los que se destinarán al financiamiento de los subsidios y al pago de los servicios de Asistencia Técnica, según la distribución por título y por región, señalada en el siguiente cuadro:
+.
+4. Publíquese la presente resolución en el Diario Oficial; y en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al número 2, de esta resolución, las que deberán contener a lo menos, la comuna, el título del cual se trate, el nombre de cada postulante con su respectiva cédula de identidad y el puntaje obtenido por el grupo o persona.
