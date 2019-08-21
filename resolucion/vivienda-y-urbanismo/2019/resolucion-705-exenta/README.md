@@ -1,6 +1,6 @@
 # Resolución 705 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO I Y II, MEJORAMIENTO DEL ENTORNO Y MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE FAMILIAS QUE RESIDAN EN CITÉS DE COMUNAS DE LAS REGIONES DE VALPARAÍSO Y METROPOLITANA, FIJA CONDICIONES PARA SU APLICACIÓN, Y MONTO DE RECURSOS DISPONIBLES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1129768&idVersion=2019-05-27>
-- Date: 2019-05-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de mayo de 2019 (2019-05-27))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1129768&idVersion=2019-08-21>
+- Date: 2019-08-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de agosto de 2019 (2019-08-21))
 - Text layer: html
 - Units: full text (no article headings found)
