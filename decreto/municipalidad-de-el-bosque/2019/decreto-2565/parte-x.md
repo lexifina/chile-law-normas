@@ -1,0 +1,1 @@
+Apruébase cambio de sentido de bidireccional a unidireccional, el tramo del Pasaje Los Espinos entre Calle Central y Avenida Lo Martínez en dirección Sur - Norte y el Pasaje Los Retamos de bidireccional a unidireccional, entre Avenida Lo Martínez y Central, Dirección Norte - Sur, por accesibilidad y fluidez de tránsito, con el fin de evitar atochamientos.
