@@ -1,0 +1,1 @@
+Artículo primero: Fíjese el Anexo Técnico de Sistemas de Medición, Monitoreo y Control de la Norma Técnica de Calidad de Servicio para Sistemas de Distribución, cuyo texto forma parte integrante de la presente resolución.
