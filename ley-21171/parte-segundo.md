@@ -1,0 +1,1 @@
+Artículo segundo.- Dentro del plazo de seis meses contado desde la entrada en vigencia de esta ley, el Presidente de la República, a través del Ministerio de Justicia y Derechos Humanos, deberá efectuar las adecuaciones reglamentarias que sean necesarias para su ejecución.".
