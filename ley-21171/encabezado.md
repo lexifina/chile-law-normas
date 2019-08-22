@@ -1,0 +1,4 @@
+LEY NÚM. 21.171
+MODIFICA LA LEY N° 4.808, SOBRE REGISTRO CIVIL, Y CREA UN CATASTRO NACIONAL DE MORTINATOS, FACILITANDO SU INDIVIDUALIZACIÓN Y SEPULTACIÓN
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley
