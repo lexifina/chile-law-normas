@@ -1,0 +1,10 @@
+APRUEBA MODIFICACIONES A ESTRATEGIA DE FOMENTO Y PROMOCIÓN DE LA INVERSIÓN EXTRANJERA
+Núm. 40.- Santiago, 26 de marzo de 2019.
+Vistos:
+Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, de Bases Generales de la Administración del Estado; en los artículos 10 y 11 de la ley Nº 20.848, que establece el marco para la inversión extranjera directa en Chile y crea la institucionalidad respectiva; y, en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que se ha recibido la propuesta del Comité de Ministros creado por la ley Nº 20.848, aprobada en sesión de fecha 16 de octubre de 2018, a través del Acuerdo Nº 1, para modificar la Estrategia de Fomento y Promoción de la Inversión Extranjera, en adelante "la Estrategia", aprobada por decreto supremo Nº 56, de 11 de abril de 2017, del Ministerio de Economía, Fomento y Turismo, publicado en el Diario Oficial de 30 de septiembre de 2017.
+2.- Que el Comité de Ministros propone modificar la Estrategia en el sentido de cambiar en su Capítulo IX, la designación de países específicos para el establecimiento de los Agregados de Inversión, por las macro regiones de América del Norte, Asia, Europa y China, otorgándole al mismo comité la atribución de decidir la localización específica de los agregados más adecuada a las circunstancias político-económicas imperantes en el momento.
+3.- Que la propuesta, asimismo, se refiere a materias que el artículo 10 de la ley Nº 20.848 ordena abarcar a la estrategia de fomento.
+4.- Que, en consecuencia, corresponde dictar el decreto que apruebe la modificación propuesta por el Comité de Ministros para el Fomento y Promoción de la Inversión Extranjera,
+Decreto:
