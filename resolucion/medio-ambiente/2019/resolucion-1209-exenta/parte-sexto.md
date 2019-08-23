@@ -1,0 +1,1 @@
+Sexto. Vigencia. Esta resolución entrará en vigencia, para todos los titulares con la obligación de instalar, validar y reportar emisiones con un sistema de monitoreo continuo de emisiones, a partir de la fecha de su publicación en el Diario Oficial.
