@@ -1,0 +1,1 @@
+Primero. Aprobar el documento denominado "Procedimiento de sustitución y/o reemplazo de datos para sistemas de monitoreo continuo de emisiones (CEMS)", cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma.
