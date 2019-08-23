@@ -1,1 +1,0 @@
-Artículo primero.- Destinatarios. Se aplicará la presente instrucción de carácter general a los titulares de fuentes afectas a la norma de emisión de centrales termoeléctricas, contenida en el decreto supremo Nº 13 de 2011, del Ministerio del Medio Ambiente .
