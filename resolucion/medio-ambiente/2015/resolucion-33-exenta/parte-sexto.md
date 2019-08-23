@@ -1,1 +1,0 @@
-Artículo sexto.- Efectos del incumplimiento de las instrucciones y normas de carácter general. El incumplimiento de la presente instrucción configurará la infracción de las letras c) y e) del artículo 35 de la ley, y facultará a la Superintendencia para ejercer su potestad sancionadora de conformidad a la ley.
