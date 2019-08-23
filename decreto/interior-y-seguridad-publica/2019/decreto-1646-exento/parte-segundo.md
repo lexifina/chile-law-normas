@@ -1,0 +1,1 @@
+Artículo segundo: Durante el día señalado se izará a media asta la Bandera Nacional en las sedes del Poder Ejecutivo, Legislativo y Judicial, Oficinas y Reparticiones Públicas, unidades de las Fuerzas Armadas, Carabineros y Policía de Investigaciones.
