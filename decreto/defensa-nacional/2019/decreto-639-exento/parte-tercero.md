@@ -1,0 +1,1 @@
+Artículo tercero: Nómbrese al Jefe del Estado Mayor Conjunto como la autoridad militar que asumirá el Control Operacional de los medios asignados a las tareas de apoyo, en el marco de la colaboración indicada en el artículo primero del presente decreto.
