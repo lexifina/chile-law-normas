@@ -1,6 +1,6 @@
 # Resolución 964 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2019, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, CAMBIO DE TECHUMBRE CON ASBESTO, ACONDICIONAMIENTO TÉRMICO, OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, AMPLIACIONES PARA ADULTOS MAYORES, ENTRE OTROS, Y FIJA LA DISTRIBUCIÓN DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130847&idVersion=2019-06-05>
-- Date: 2019-06-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de junio de 2019 (2019-06-05))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130847&idVersion=2019-08-24>
+- Date: 2019-08-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de agosto de 2019 (2019-08-24))
 - Text layer: html
 - Units: full text (no article headings found)
