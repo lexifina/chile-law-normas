@@ -1,0 +1,1 @@
+Artículo segundo: Dispónese a los Comandantes en Jefe del Ejército, Armada y Fuerza Aérea que, respectivamente, asignen las funciones de apoyo indicadas en el artículo precedente a la Primera y Sexta División de Ejército, Cuarta Zona Naval, Primera y Quinta Brigada Aérea, de conformidad a los artículos siguientes.
