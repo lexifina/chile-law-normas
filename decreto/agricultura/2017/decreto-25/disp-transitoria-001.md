@@ -1,1 +1,2 @@
-Artículo primero transitorio . El requisito contemplado en la letra f) del artículo 3º, referido al plan de cosecha del musgo, se aplicará una vez transcurrido el plazo de un año, contado desde la entrada en vigencia del presente decreto.
+Artículo primero transitorio. Las personas naturales o jurídicas que comercialicen o exporten Sphagnum magellanicum deberán declarar a la Dirección Regional del SAG correspondiente, las existencias de musgo que mantengan acopiadas en sus bodegas, provenientes de cosechas anteriores a la publicación del presente decreto en el Diario Oficial.
+Esta declaración deberá realizarse durante los seis meses siguientes a la publicación del presente decreto en el Diario Oficial.
