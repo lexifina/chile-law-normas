@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, cuyo titular es la empresa Axesat Chile S.A., RUT N°76.218.919-4, con domicilio en Av. Apoquindo N°4700, piso 4, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar Estaciones Terminales Satélites Remotas VSAT en la Isla de Pascua, para la banda Ka, según se indica a continuación:
+2. Los plazos máximos se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La resolución exenta N° 450 de 2018 que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
