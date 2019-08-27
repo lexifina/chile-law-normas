@@ -1,5 +1,0 @@
-ESTABLECE REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DE LA DIRECCIÓN GENERAL DE AERONAUTICA CIVIL
-Núm. 108.- Santiago, 5 de julio de 2004.- Vistos: Lo dispuesto en el artículo 47 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 27 al 47 de la Ley Nº 18.834; la Ley Nº 16.752 Orgánica de la Dirección General de Aeronáutica Civil; lo establecido en el Nº 13, letra b), del artículo 20 bis de la Ley Nº 19.882 y la facultad que me confiere al artículo 32, Nº 8 de la Constitución Política del Estado.
-Considerando: lo solicitado por la Dirección General de Aeronáutica Civil en oficio ordinario Nº 12/0/PL/2323/2554 de fecha 28.MAY.2004 y el oficio ordinario de la Subsecretaría de Aviación (Auditoría) Nº 1662 de fecha 29.JUN.2004,
-Decreto:
-Reemplázase el Reglamento Especial de Calificaciones para el personal de la Dirección General de Aeronáutica Civil, contenido en el Decreto N° 554, de 1999, del Ministerio de Defensa Nacional, por el siguiente:
