@@ -1,0 +1,1 @@
+1.- Apruébese la enmienda al Plan Regulador Comunal de Quirihue, aprobado mediante D.A. Nº 616, de fecha 22/08/2005, y publicado en el Diario Oficial con fecha 30/06/2007, con el objeto de redefinir la localización del equipamiento vecinal, en sector Espacio Público El Llano, inserto en una Zona ZE1 (Zona de Equipamiento Educacional), cuya ordenanza es la siguiente:
