@@ -1,0 +1,1 @@
+Artículo 1 transitorio: Para los establecimientos educacionales que cuenten con uno o más sellos verdes vigentes otorgados con anterioridad a la entrada en vigencia de la presente resolución, las obligaciones establecidas en esta resolución les serán aplicables una vez que venza el sello o el primer sello verde en caso de contar con más de uno.
