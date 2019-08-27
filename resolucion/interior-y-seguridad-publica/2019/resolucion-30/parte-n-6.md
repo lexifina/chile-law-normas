@@ -1,0 +1,1 @@
+6.- Archívese en el Gobierno Regional de Atacama, plano PRICOST_ATAC-1 (láminas 01 a 05), un ejemplar de la Ordenanza Local, de la Memoria Explicativa y del Diario Oficial en que se hubiere publicado la Resolución Aprobatoria de la Actualización del Plan Regulador Intercomunal Costero de Atacama.

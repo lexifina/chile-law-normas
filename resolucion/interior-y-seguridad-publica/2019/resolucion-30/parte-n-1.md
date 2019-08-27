@@ -1,0 +1,1 @@
+1.- Deróguese el Plan Regulador Intercomunal Costero de Atacama, de las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina, aprobado por Resolución N° 5 de fecha 02.04.2001 del MINVU , publicado en el Diario Oficial con fecha 21.08.2001, y sus modificaciones posteriores.
