@@ -1,0 +1,1 @@
+4.- Llévese a efecto la Actualización del Plan Regulador Intercomunal Costero de Atacama, que incluye plano PRICOST_ATAC-1 (láminas 01 a 05), Ordenanza Local y Memoria Explicativa, de las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina, desarrollado por la Secretaría Regional Ministerial de Vivienda y Urbanismo de Atacama.

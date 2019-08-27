@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese, publíquese en el Diario Oficial y en su oportunidad archívese.- Manuel Corrales González, Intendente Regional (S) Gobierno Regional de Atacama.- Javier Castillo Julio, Presidente Consejo Regional Gobierno Regional de Atacama.
