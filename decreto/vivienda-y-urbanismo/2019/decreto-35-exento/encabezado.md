@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE EXPROPIACIÓN EN LA REGIÓN DE VALPARAÍSO PARA LA EJECUCIÓN DEL PROYECTO "CIRCUNVALACIÓN SAN FELIPE TRAMO G: MICHIMALONGO: ENTRE CALLES 12 DE FEBRERO Y CIRCUNVALACIÓN ORIENTE", COMUNA DE SAN FELIPE, REGIÓN DE VALPARAÍSO
+Santiago, 21 de agosto de 2019.- Hoy se decretó lo que sigue:
+Núm. 35 exento.
+Visto:
+El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Ord. Nº 3918, de 29 de mayo de 2019, del Director del Serviu de la Región de Valparaíso, complementado por el oficio Ord. Nº 4979, de 5 de julio de 2019, del Director del Serviu de la Región de Valparaíso, donde solicita la elaboración del decreto que apruebe Programa de Expropiación para la ejecución del proyecto "Circunvalación San Felipe Tramo G: Michimalongo: Entre calles 12 de Febrero y Circunvalación Oriente", comuna de San Felipe, Región de Valparaíso; el oficio Ord. Nº 1376, de 30 de abril de 2019, de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso, que adjunta Certificado Nº 8, de 24 de abril de 2019, de la Jefa (S) del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso, por los cuales se informa favorablemente el plan de expropiación materia del presente decreto.
+Decreto:
