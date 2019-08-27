@@ -1,0 +1,1 @@
+7.- Archívese una copia oficial de los documentos enunciados en el numeral precedente en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Atacama y en el Conservador de Bienes Raíces correspondiente.
