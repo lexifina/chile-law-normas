@@ -1,0 +1,1 @@
+5.- Publíquese en el Diario Oficial, la Resolución Aprobatoria de la Actualización del Plan Regulador Intercomunal Costero de Atacama, de las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina, desarrollado por la Secretaría Regional Ministerial de Vivienda y Urbanismo de Atacama.
