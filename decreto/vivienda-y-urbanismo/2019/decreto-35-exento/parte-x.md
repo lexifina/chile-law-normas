@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiación para el año 2019, en la Región de Valparaíso, para la adquisición de los siguientes lotes ubicados en la comuna de San Felipe, a ser destinados a la ejecución del proyecto "Circunvalación San Felipe Tramo G: Michimalongo: Entre calles 12 de Febrero y Circunvalación Oriente", Código BIP 30483021-0, según Plano Planta General Proyecto Expropiaciones, DRS-P Nº 12192, láminas 1, 11, 18, 19, 20 y 21 de 22, elaborado por Serviu Región de Valparaíso, y que se indican a continuación:
+Superficie aproximada inmuebles a expropiar: 12.041,23 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de San Felipe de Aconcagua, si lo hubiere.
