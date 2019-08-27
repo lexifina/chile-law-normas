@@ -1,0 +1,1 @@
+Artículo 2 transitorio: Para los establecimientos educacionales que cuenten con uno o más sellos verdes vencidos, rojos o amarillos, otorgados con anterioridad a la entrada en vigencia de la presente resolución, las obligaciones establecidas en esta resolución les serán aplicables una vez que ésta entre en vigencia.
