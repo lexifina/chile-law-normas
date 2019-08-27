@@ -1,0 +1,1 @@
+Artículo 3 transitorio: La reglamentación señalada en la presente resolución sobre instalaciones de gas para artefactos conectados directamente a cilindros de GLP, le será aplicable sólo a establecimientos educacionales, mientras no se emitan otras instrucciones al respecto.
