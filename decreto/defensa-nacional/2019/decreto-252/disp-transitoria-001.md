@@ -1,0 +1,1 @@
+Artículo transitorio primero: El Reglamento Especial de Calificaciones del Personal de la Dirección General de Aeronáutica Civil que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
