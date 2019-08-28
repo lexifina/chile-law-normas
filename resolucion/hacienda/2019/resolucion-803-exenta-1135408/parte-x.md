@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 1, Cecilia Maricel Soto Quintana, RUN N° 12.864.616-7, a contar del 10 de julio de 2019, quien se desempeña como profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 2, Eliana Lorena Paz Olivares, RUN N° 12.734.454-K, a contar del 10 de julio de 2019, quien se desempeña como profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Felipe.
+Orden de subrogación N° 3, José Luis Jara Luengo, RUN N° 15.722.660-6, a contar del 10 de julio de 2019, quien se desempeña como Administrativo grado 17° de la planta de Administrativos en Servicio de Tesorerías.
