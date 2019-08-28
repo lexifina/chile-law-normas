@@ -1,0 +1,4 @@
+1. Nómbrase a contar del 4 de julio de 2019 al señor Frank McShane Tressler Zamorano (RUN N° 7.412.784-3), en el cargo de Director General del Ceremonial y Protocolo, grado 3 de la EUS, con rango de Embajador, de la Planta de Secretaría y Administración General del Ministerio de Relaciones Exteriores.
+2. Déjase establecido que el señor Tressler Zamorano conservará la propiedad de su cargo de Embajador, conforme a lo dispuesto en el artículo 87 letra e) en relación con el artículo 88 del DFL N° 29 citado en los vistos, optando a las remuneraciones del cargo de Director General del Ceremonial y Protocolo.
+3. Por razones impostergables de buen servicio, la persona mencionada asumirá sus funciones a contar de la fecha señalada, sin esperar la total tramitación del presente acto administrativo.
+4. Impútese el gasto por concepto de remuneraciones al ítem correspondiente del presupuesto del Ministerio de Relaciones Exteriores.
