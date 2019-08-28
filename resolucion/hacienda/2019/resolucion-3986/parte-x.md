@@ -1,0 +1,1 @@
+1.- Desígnase a don Claudio Sepúlveda Valenzuela, Subdirector Jurídico (S) del Servicio Nacional de Aduanas, como subrogante de este Director Nacional, en calidad de miembro permanente de la "Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas", creada por el artículo 9 de la ley N° 18.525.
