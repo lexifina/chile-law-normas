@@ -1,6 +1,6 @@
 # DFL 30: FIJA PLANTA DE PERSONAL DEL SERVICIO DE SALUD METROPOLITANO SUR-ORIENTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1111564&idVersion=2017-11-30>
-- Date: 2017-11-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de noviembre de 2017 (2017-11-30); publicada en el Diario Oficial el 30 de noviembre de 2017, promulgada el 24 de agosto de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1111564&idVersion=2019-08-28>
+- Date: 2019-08-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de agosto de 2019 (2019-08-28))
 - Text layer: html
 - Units: 3
