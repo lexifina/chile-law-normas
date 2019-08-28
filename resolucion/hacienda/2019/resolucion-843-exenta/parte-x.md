@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Fernando.
+Orden de subrogación N° 1, Ximena Vanessa Canales Hermosilla, RUN N° 13.306.933-K, a contar del 1 de julio de 2019, quien se desempeña como Experto grado 8° de la planta de Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorería Provincial de San Fernando.
+Orden de subrogación N° 2, Fernando Esteban Fredes Pinto, RUN N° 9.475.477-1, a contar del 1 de julio de 2019, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel no aplica nivel, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de San Fernando.
+Orden de subrogación N° 3, Ida del Carmen Mendoza Jarpa, RUN N° 6.508.537-2, a contar del 1 de julio de 2019, quien se desempeña como Jefe de Oficina grado 13° de la planta de Directivos en Servicio de Tesorerías.
