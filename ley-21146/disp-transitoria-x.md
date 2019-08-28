@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente ley entrará en vigencia seis meses después de publicada en el Diario Oficial. Dentro de este mismo plazo las municipalidades deberán habilitar sus páginas web institucionales para dar cumplimiento a las obligaciones señaladas en esta ley.".
