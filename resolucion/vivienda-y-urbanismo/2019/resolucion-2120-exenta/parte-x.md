@@ -1,0 +1,2 @@
+1.- Prorrógase por el plazo de dos meses la postergación de permisos de edificación dispuesta por decreto exento Nº 1.329, sección 1ª, de fecha 23 de mayo de 2019 , publicado en el Diario Oficial con fecha 28 de mayo de 2019, correspondiente a los polígonos descritos en el decreto exento señalado en el Considerando 1.- precedente.
+2.- La presente resolución deberá ser publicada por el municipio solicitante en el Diario Oficial a más tardar el último día del plazo de la postergación inicial, así como también en uno de los diarios de mayor circulación de esa comuna.
