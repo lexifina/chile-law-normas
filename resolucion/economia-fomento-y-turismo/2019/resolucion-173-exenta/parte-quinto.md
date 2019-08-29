@@ -1,0 +1,1 @@
+Quinto: En contra de la presente resolución procederá reclamo ante la Corte de Apelaciones respectiva, dentro del plazo de 15 días corridos, contados desde su publicación en el Diario Oficial, conforme a lo dispuesto en el artículo 402 del Código del Trabajo.
