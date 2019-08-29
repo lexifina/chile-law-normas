@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIÓN Nº 1.128 EXENTA, DEL 11 DE JUNIO DE 2006, DE ESTA SUPERINTENDENCIA
+Núm. 29.935 exenta.- Santiago, 24 de julio de 2019.
+Visto:
+Lo dispuesto en los artículos 7º, letras a), c) y e), y el 14º letra c), de la Ley Nº 18.410, de 1985, Orgánica de la Superintendencia de Electricidad y Combustibles; el artículo 83º de la ley Nº 18.768; el decreto supremo Nº 2, de 2014, que aprueba el "Reglamento de Alumbrado Público de Vías de Tránsito Vehicular", y decreto supremo Nº 51, de 2015, que aprueba el "Reglamento de Alumbrado Público de Bienes Nacionales de Uso Público destinados al Tránsito Peatonal", ambos del Ministerio de Energía; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención de trámite de toma razón.
+Considerando:
+1º Que el Gobierno, en su agenda de modernización, contempla la implementación del Sistema de Gobierno Electrónico, procedimiento que soporta los procesos físicos y electrónicos del ciclo de vida de un trámite genérico, y que permitirá a los usuarios del país contar con herramientas de apoyo para la ejecución de los actos administrativos que realizan ante las instituciones del Sector Público nacional.
+2º Que esta Superintendencia, a objeto de obtener un mejor aprovechamiento de los recursos que utiliza en el desarrollo de cada uno de sus procedimientos, y bajo la perspectiva del punto anterior, ha resuelto modificar el trámite para la inscripción de la "Puesta en Servicio de Obras de Alumbrado Público", mediante el Trámite Eléctrico TE2, con el propósito de mejorar los procesos de fiscalización y poner énfasis en puntos de riesgos de la instalación.
+3º Que, para la correcta implementación de lo indicado, se requiere modificar en la resolución exenta Nº 1.128, de 2006, particularmente los antecedentes a presentar ante esta Superintendencia de Electricidad y Combustibles en relación al trámite de la declaración mediante el TE2.
+Resuelvo:
