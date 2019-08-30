@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 18 de marzo de 2019, como Intendente Titular de Atacama, grado 1-Aº EUR, en el Escalafón del Servicio de Gobierno Interior, a don Patricio Guillermo Hugo Urquieta García, cédula nacional de identidad Nº 14.548.968-7, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese, el gasto correspondiente al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
