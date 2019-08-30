@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 13 de junio de 2019, la renuncia voluntaria de don Sebastián Sichel Ramírez, cédula de identidad Nº 10.273.010-0, al cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
