@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 8 de julio de 2019, la renuncia voluntaria presentada por el señor Eduardo Enrique Riquelme Portilla, cédula nacional de identidad Nº 10.998.587-2, al cargo de Subsecretario de Pesca y Acuicultura.
