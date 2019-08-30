@@ -1,0 +1,21 @@
+1. Modifícase la resolución exenta Nº 682 (V. y U.), de 2019 , en el siguiente sentido:
+1.1. En el resuelvo 1., reemplázase la frase "hasta el 15 de noviembre" por "hasta el 16 de septiembre".
+1.2. En el resuelvo 2., sustitúyanse las expresiones "julio, septiembre y noviembre" por "julio y septiembre".
+1.3. En el resuelvo 3., reemplázase el guarismo "1.360.000" por "1.192.380".
+1.4. En el resuelvo 4., sustitúyase la tabla por la siguiente:
+.
+1.5. Sustitúyese el resuelvo 6., por el siguiente:
+"6. El monto mensual de la renta de arrendamiento que se podrá acordar en los contratos que se celebren por los beneficiarios del presente llamado en todo el país, no podrá superar las 11 Unidades de Fomento, según el valor que tenga ésta a la fecha de la suscripción del contrato, a excepción de los contratos que se celebren en todas las comunas de las regiones de Aysén y Magallanes y en las comunas de Arica, Camarones, Iquique, Alto Hospicio, Antofagasta, Calama, Copiapó, Isla de Pascua y Juan Fernández, en que el monto de la renta de arrendamiento podrá ser de hasta 13 Unidades de Fomento.".
+2. Llámase a postulación en condiciones especiales a las personas o familias cuyo porcentaje de vulnerabilidad, indicado en su Registro Social de Hogares (RSH), supere el 40% y no sobrepase el 80% de vulnerabilidad, para el otorgamiento de subsidios habitacionales del Programa Habitacional para el Arriendo de Vivienda, conforme a las disposiciones del DS Nº 52 (V. y U.), de 2013.
+3. Las postulaciones se recibirán a partir del 15 de octubre y hasta el 15 de noviembre, ambas fechas inclusive, período en que los Servicios de Vivienda y Urbanización (Serviu) procederán directamente, o a través de los medios electrónicos que se establezcan al efecto, a la recepción de solicitudes de postulación e ingreso al sistema computacional respectivo con los documentos que se deban acompañar. Asimismo, los Serviu de todas las regiones podrán recibir solicitudes de postulación a través de las entidades públicas con las que tenga convenio para tales efectos.
+Las personas que postulen como titulares vía internet a través de los medios electrónicos que se establezcan al efecto, deberán contar con la clave única entregada por el Servicio de Registro Civil e Identificación y la información ingresada y registrada en el sistema, será válida para todos los efectos de la postulación y del proceso de selección.
+4. Para postular al llamado a que se refiere el número 2 de esta resolución exenta, los postulantes deberán cumplir con la condición especial de contar con instrumento de caracterización socioeconómica vigente, cuya información indique que su porcentaje de vulnerabilidad supera el 40% y no sobrepasa el 80% de vulnerabilidad de la población nacional, indicado en su Registro Social de Hogares.
+5. Establécese que la distribución de las unidades para realizar la selección se efectuará según el porcentaje de vulnerabilidad del postulante seleccionado, indicado en su Registro Social de Hogares, conforme lo señala la siguiente tabla:
+.
+6. El valor máximo del subsidio destinado a cada beneficiado se definirá conforme al porcentaje de vulnerabilidad indicado en su Registro Social de Hogares, acreditado al postular. En consecuencia, los montos máximos de subsidios que se otorgarán son los definidos en la siguiente tabla:
+.
+7. El monto total que se destinará al financiamiento del subsidio en el presente llamado, conforme a las disposiciones del DS Nº 52 (V. y U.), de 2013, será de hasta 170.400 Unidades de Fomento correspondientes a 1.100 subsidios.
+8. Exímese al presente llamado del cumplimiento de la exigencia establecida en la letra b. del artículo 15 del DS Nº 52 (V. y U.), de 2013, relativa a la necesidad de distribuir regionalmente el número de personas que se podrán seleccionar.
+9. El monto mensual de la renta de arrendamiento que se podrá acordar en los contratos que se celebren por los beneficiarios del presente llamado en todo el país será lo que se indica a continuación:
+.
+10. Establécese que en todo aquello que no se encuentre regido por el presente llamado, se aplicará lo dispuesto en el DS Nº 52 (V. y U.), de 2013, y sus modificaciones, que regula el Programa Habitacional para el Arriendo de Vivienda.
