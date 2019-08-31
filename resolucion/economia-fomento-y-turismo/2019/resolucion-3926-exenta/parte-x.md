@@ -1,0 +1,2 @@
+Por resolución exenta número 3.926, de 21 de agosto de 2019, de este Servicio, se establece el procedimiento de recopilación de discos duros desde naves pesqueras industriales, en el marco de la aplicación del artículo 64 I de la Ley General de Pesca y Acuicultura.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
