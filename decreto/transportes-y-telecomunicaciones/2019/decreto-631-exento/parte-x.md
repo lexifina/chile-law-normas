@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Putaendo, Región de Valparaíso, señal distintiva XQD-400, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era sociedad Sistemas Electrónicos y Comerciales Limitada, RUT 76.040.207-9.
