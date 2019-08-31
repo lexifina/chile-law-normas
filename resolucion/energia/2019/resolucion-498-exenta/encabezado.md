@@ -1,0 +1,15 @@
+INFORMA Y COMUNICA NUEVOS VALORES DEL COSTO DE FALLA DE CORTA Y LARGA DURACIÓN EN EL SISTEMA ELÉCTRICO NACIONAL Y LOS SISTEMAS MEDIANOS
+Núm. 498 exenta.- Santiago, 27 de agosto de 2019.
+Vistos:
+1) Lo dispuesto en el artículo 9º letra h) del DL Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión";
+2) Lo dispuesto en el DFL Nº 4/20.018, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1, del Ministerio de Minería, de 1982, Ley General de Servicios Eléctricos, modificado por la ley Nº 20.936, en adelante e indistintamente "la ley";
+3) El decreto supremo Nº 86, de 2012, del Ministerio de Energía , que aprueba Reglamento para la Fijación de Precios de Nudo, en adelante e indistintamente "Reglamento de Precios de Nudo";
+4) El informe final del estudio "Costo de Falla de Corta y Larga Duración SIC, SING y SSMM", publicado en el sitio web de la Comisión con fecha 30 de noviembre de 2016;
+5) La resolución exenta Nº 668, de la Comisión, de 21 de noviembre de 2017, que da por conformado, a partir de la fecha que indica, el Sistema Eléctrico Nacional por interconexión del Sistema Interconectado del Norte Grande (en adelante, "SING") con el Sistema Interconectado Central (en adelante, "SIC"), para todos los efectos legales;
+6) La resolución exenta Nº 454, de la Comisión, de 31 de julio de 2019, que aprueba Informe Técnico Definitivo, de julio de 2019, para la Fijación de Precios de Nudo de Corto Plazo del Sistema Eléctrico Nacional; y,
+7) La resolución Nº 1.600, de 2008, de Contraloría General de la República.
+Considerando:
+a) Que, de conformidad a lo dispuesto en el artículo 29º del Reglamento de Precios de Nudo, dentro del período de cuatro años de vigencia del Estudio de Costo de Falla de Larga y Corta Duración definido en el artículo 26º del mismo reglamento, los costos para cada nivel de déficit de suministro determinados deberán actualizarse en cada proceso tarifario, mediante fórmulas que den cuenta del cambio en el valor de sus principales componentes de costo;
+b) Que, de conformidad a lo señalado en el numeral quinto de Vistos, y para efectos de la presente resolución, esta Comisión ha estimado pertinente utilizar la denominación SIC y SING con el objeto de permitir una debida transición en aquellas variables de esta resolución que no han sido unificadas a la fecha, y en aquellos parámetros que, por simplicidad de identificación, consideren tal diferenciación. Tal nomenclatura se utilizará para referirse a aquellas instalaciones que, con fecha previa a la interconexión señalada en la resolución exenta Nº 668, ya citada, hayan formado parte de los sistemas SIC y SING y aquellas instalaciones posteriores que permitan dar completitud y continuidad a los mismos, y que, en la actualidad, forman parte del Sistema Eléctrico Nacional, en adelante e indistintamente "SEN"; y,
+c) Que, conforme a lo expuesto, mediante la presente resolución se informan y comunican los nuevos valores del costo de falla de corta y larga duración, en adelante e indistintamente "CFCD" y "CFLD", respectivamente.
+Resuelvo:
