@@ -1,0 +1,11 @@
+FIJA TABLA DE VALORES PARA EL AÑO 2020, QUE DETERMINA MONTO MÁXIMO DE LAS BONIFICACIONES PARA LAS ACTIVIDADES A QUE SE REFIERE EL ARTÍCULO 22° DE LA LEY Nº 20.283, SOBRE RECUPERACIÓN DEL BOSQUE NATIVO Y FOMENTO FORESTAL
+Núm. 18.- Santiago, 26 de agosto de 2019.
+Visto:
+Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República; el DFL Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; la Ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal; el Decreto Nº 95, de 2009, del Ministerio de Agricultura, que aprueba el Reglamento del Fondo de Conservación, Recuperación y Manejo Sustentable del Bosque Nativo; el Ord. Nº 348, de 2019, de la Corporación Nacional Forestal, y la resolución Nº 7, de 2019, de la Contraloría general de la República.
+Considerando:
+Que la Ley Nº 20.283 sobre Recuperación del Bosque Nativo y Fomento Forestal tiene como objetivos la protección, la recuperación y el mejoramiento de los bosques nativos, con el fin de asegurar la sustentabilidad forestal y la política ambiental.
+Que la ley antes mencionada dispone que existirá un fondo concursable destinado a la conservación, recuperación o manejo sustentable del bosque nativo.
+Que la Corporación Nacional Forestal (Conaf) es el organismo encargado por ley de administrar el fondo concursable antes mencionado.
+Que para determinar los montos a bonificar para las actividades que favorezcan la regeneración, recuperación o protección de formaciones xerofíticas de alto valor ecológico, o de bosques nativos de preservación, o de actividades silviculturales dirigidas a la obtención de productos no madereros, o actividades silviculturales destinadas a manejar y recuperar bosques nativos para fines de producción maderera, deberá fijarse una tabla mediante decreto supremo expedido por intermedio del Ministerio de Agricultura, previo informe de la Corporación Nacional Forestal, el que además deberá llevar la firma del Ministerio de Hacienda.
+Que mediante Oficio Ordinario Nº 348, de 2019, el Director Ejecutivo de Conaf, en cumplimiento de lo establecido en la norma ya señalada, informó respecto de los valores a bonificar para las actividades descritas en el considerando precedente.
+Decreto:
