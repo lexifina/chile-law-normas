@@ -1,0 +1,2 @@
+1. Deléguese en el Gobernador Provincial de Malleco la facultad para representación extrajudicial para firma de convenio "Mejoramiento de obras de riego para familias indígenas de la provincia de Malleco, Región de la Araucanía" con la Subdirección Nacional de Conadi, Región de la Araucanía.
+2. El gasto que irroguen los actos que se delegan en esta resolución se hará con cargo a la disponibilidad de fondos presupuestarios transferidos a la Gobernación de Malleco.
