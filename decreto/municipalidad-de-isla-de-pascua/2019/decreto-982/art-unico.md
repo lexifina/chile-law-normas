@@ -1,0 +1,1 @@
+Artículo único: Las disposiciones establecidas en la presente Ordenanza comenzarán a regir el 1 de septiembre de 2019, con el objeto de que las distintas personas obligadas a su cumplimiento puedan adoptar las medidas necesarias para su debida aplicación.
