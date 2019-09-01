@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alberto Espina Otero, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Alfredo Moreno Charme, Ministro de Obras Públicas.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Juan Francisco Galli Basili, Subsecretario para las Fuerzas Armadas.
