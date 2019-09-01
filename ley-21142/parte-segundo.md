@@ -1,0 +1,1 @@
+Artículo segundo.- Los reglamentos señalados en los artículos 152 quáter E y 152 quáter F del Código del Trabajo deberán ser dictados en el plazo de seis meses contado desde la fecha de entrada en vigencia de esta ley.

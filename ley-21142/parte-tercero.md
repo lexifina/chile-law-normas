@@ -1,0 +1,1 @@
+Artículo tercero.- Para dar cumplimiento a lo dispuesto en el artículo 152 quáter F del Código del Trabajo, respecto de los trabajadores contratados con anterioridad a la entrada en vigencia de esta ley, se considerará su antigüedad en los respectivos centros de contacto o llamadas.".
