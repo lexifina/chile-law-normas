@@ -1,6 +1,6 @@
 # Resolución 823 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA PERSONAS QUE FORMEN PARTE DEL CATASTRO DE FAMILIAS DEL PROGRAMA CAMPAMENTOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, DE LAS REGIONES QUE INDICA, EN LOS MESES DE ABRIL Y JUNIO DE 2019
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130284&idVersion=2019-08-09>
-- Date: 2019-08-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de agosto de 2019 (2019-08-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130284&idVersion=2019-09-03>
+- Date: 2019-09-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de septiembre de 2019 (2019-09-03))
 - Text layer: html
 - Units: full text (no article headings found)
