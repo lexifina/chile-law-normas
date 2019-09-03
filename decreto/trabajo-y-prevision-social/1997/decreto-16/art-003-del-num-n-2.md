@@ -1,11 +1,11 @@
 Art. 3º.- El Servicio de Bienestar otorgará también a sus afiliados y sus cargas familiares, ayudas de carácter social las que se indican a continuación, de acuerdo a las siguientes modalidades y causales:
-a) Matrimonio: Se otorgará esta ayuda por una sola vez. Si ambos contrayentes fueran afiliados se otorgará el beneficio a cada uno de ellos.
+a) Matrimonio o Acuerdo de Unión Civil: Se otorgará esta ayuda por una sola vez. Si ambos contrayentes fueran afiliados se otorgará el beneficio a cada uno de ellos.
 b) Nacimiento: Si ambos padres estuvieran afiliados al Servicio de Bienestar, cada uno de ellos tendrá derecho a este beneficio en forma independiente.
 c) Fallecimiento: Se concederá una ayuda por el fallecimiento del afiliado y de cada una de sus cargas familiares, incluido el mortinato a partir del quinto mes de gestación y el fallecimiento del hijo recién nacido, que no hubiere sido aún reconocido como carga
 familiar.
 En caso de fallecimiento del afiliado, esta ayuda se otorgará en el siguiente orden de precedencia:
 1º A la persona designada expresamente para tales efectos por el afiliado;
-2º Al cónyuge sobreviviente;
+2º Al cónyuge o conviviente civil sobreviviente;
 3º A los hijos, cualquiera sea su naturaleza;
 4º A los padres legítimos;
 5º A la persona que acredite haber efectuado los gastos del funeral.
