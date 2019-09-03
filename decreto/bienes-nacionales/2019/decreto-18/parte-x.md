@@ -1,0 +1,2 @@
+Acéptese a contar del 20 de mayo de 2019 la renuncia voluntaria de don Marcelo Telias Ortiz, (RUN 13.650.123-2), a su cargo como Secretario Regional Ministerial de la Región de Coquimbo, grado 5º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de La Serena.
+Se deja constancia que don Marcelo Telias Ortiz, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
