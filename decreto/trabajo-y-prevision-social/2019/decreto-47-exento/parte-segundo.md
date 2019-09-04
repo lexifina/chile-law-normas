@@ -1,1 +1,0 @@
-Segundo: Derógase el decreto exento Nº 39, de 16 de mayo de 2013, del Ministerio del Trabajo y Previsión Social , que dispone orden de subrogación de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana.
