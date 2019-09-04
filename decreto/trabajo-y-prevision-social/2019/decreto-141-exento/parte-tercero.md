@@ -1,0 +1,1 @@
+Tercero: Deróganse los decretos exentos Nº 10, de 16 de enero de 2017 ; Nº 300, de 5 de diciembre de 2018 ; Nº 47, de 14 de marzo de 2019 , y Nº 52, de 3 de abril de 2019 , todos del Ministerio del Trabajo y Previsión Social.
