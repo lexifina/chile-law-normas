@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 30 de noviembre de 2018, la renuncia presentada por la señora Iris Djenana Boeninger von Kretschmann, RUT Nº 6.342.175-8, en el cargo de Directora del Consejo Directivo del Banco del Estado de Chile.
+2.- Nómbrase, a contar del 17 de junio de 2019, a doña Susana Alejandra Isabel Jiménez Schuster, RUT Nº 7.106.739-4, en el cargo de Directora del Consejo Directivo del Banco del Estado de Chile.
+3.- Establézcase que, por razones impostergables de buen servicio, la Sra. Jiménez Schuster, asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
