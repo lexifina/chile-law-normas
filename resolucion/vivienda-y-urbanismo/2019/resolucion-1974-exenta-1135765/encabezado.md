@@ -1,0 +1,12 @@
+APRUEBA PROYECTOS SELECCIONADOS DEL LLAMADO A CONCURSO NACIONAL PRIMER CIERRE AÑO 2019, CORRESPONDIENTE AL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL, DS N° 19 (V. Y U.), DE 2016; Y MODIFICA RESOLUCIÓN N° 822 EXENTA (V. Y U.), DE 2019
+Santiago, 29 de agosto de 2019.- Hoy se resolvió lo que sigue:
+Núm. 1.974 exenta.
+Visto:
+a) El DS N° 19 (V. y U.), de 2016, publicado en el Diario Oficial del 14 de julio de 2016, que reglamenta el Programa de Integración Social y Territorial;
+b) La resolución exenta N° 822 (V. y U.), de 2019, publicada en el Diario Oficial del 4 de abril de 2019, que dispuso el Llamado a Concurso Nacional año 2019 para Presentación de Proyectos Habitacionales, para el citado Programa;
+c) La resolución exenta N° 152 (V. y U.), de 2019, y su modificación, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2019 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 19 (V. y U.), de 2011.
+Considerando:
+a) Que por el resuelvo 1° de la resolución exenta Nº 822 (V. y U.), de 2019, se llamó a concurso nacional año 2019 para presentación de proyectos habitacionales, del Programa de Integración Social y Territorial DS N° 19 (V. y U.), de 2016; con un primer cierre el 31 de mayo de 2019;
+b) Que es necesario modificar el número de cupos de subsidio, de acuerdo a la distribución regional correspondiente al primer cierre, que considera las regiones de O'Higgins, del Maule, de Ñuble, del Biobío, de la Araucanía, de Los Ríos, de Los Lagos y de Magallanes, para el llamado dispuesto por la resolución exenta N° 822 (V. y U.), de 2019, producto de la disponibilidad de recursos y de la oferta presentada;
+c) Que de acuerdo a lo establecido en los artículos 2° y 12° del DS N° 19 (V. y U.), de 2016, la Comisión Evaluadora se constituyó para calificar los proyectos presentados al primer cierre del llamado dispuesto por el resuelvo 1° de la resolución exenta N° 822, también de este Ministerio, de 2019, sancionando aquellos proyectos elegibles que cumplen con los aspectos señalados como "Mínimo esperado" y que obtuvieron un puntaje de 200 puntos o más, para que participen del proceso de selección del Programa de Integración Social y Territorial; considerando además la facultad de eximir de una o más de las exigencias por parte del Sr. Ministro de Vivienda y Urbanismo, que figura en el inciso final del artículo 11º del DS N° 19 precitado, dicto la siguiente:
+Resolución:
