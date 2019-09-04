@@ -1,0 +1,2 @@
+1.- Desígnase por un período de dos años, a contar de la fecha del presente decreto, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el Presidente de la República, a don Pablo Antonio Letelier Parga, Ingeniero Civil de Minas, cédula de identidad número 5.788.341-3.
+2.- Por razones de buen servicio la persona designada en el artículo anterior deberá asumir sus funciones en la fecha del presente decreto sin esperar la total tramitación el mismo.
