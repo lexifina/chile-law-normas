@@ -104,8 +104,7 @@ Montt L.C.S.
 Montt L.C.S.
 197,120 Quechereguas Sector Alameda/Pto.
 Montt L.C.S.
-198,240 La Huerta Sector Alameda/Pto.
-Montt L.C.S.
+198,240 Eliminado
 199,890 Est. Molina Sector Alameda/Pto.
 Montt L.C.S.
 207,685 Estación Itahue Sector Alameda/Pto.
@@ -174,8 +173,7 @@ Montt L.C.S.
 Montt L.C.S.
 374,050 0'Higgins Sector Alameda/Pto.
 Montt L.C.S.
-379,020 San Pedro Sector Alameda/Pto.
-Montt L.C.S.
+379,020 ELIMINADO
 380,700 Ninquihue Sector Alameda/Pto.
 Montt L.C.S.
 382,790 Sta. Isabel Sector Alameda/Pto.
@@ -192,28 +190,24 @@ Montt L.C.S.
 Montt L.C.S.
 414,600 Rucapequén Sector Alameda/Pto.
 Montt L.C.S.
-418,120 El Estornudo Sector Alameda/Pto.
-Montt L.C.S.
+418,120 ELIMINADO
 421,800 El Pique Sector Alameda/Pto.
 Montt L.C.S.
 423,490 Arturo Prat Sector Alameda/Pto.
 Montt L.C.S.
-429,800 Sin Nombre Sector Alameda/Pto.
-Montt L.C.S.
+429,800 ELIMINADO
 432,800 Santa Sector Alameda/Pto.
 Clara Norte Montt L.C.S.
 457,960 Est. Cabrero Sector Alameda/Pto.
 Montt L.C.S.
-463,230 La Colonia Sector Alameda/Pto.
-Montt L.C.S.
+463,230 ELIMINADO
 464,230 Monte Aguila Sector Alameda/Pto.
 Montt L.C.S.
 476,130 Yumbel Sector Alameda/Pto.
 Montt L.C.S.
 486,080 Río Claro Sector Alameda/Pto.
 Montt L.C.S.
-490,110 Turquía Sector Alameda/Pto.
-Montt L.C.S.
+490,110 ELIMINADO
 498,370 San Rosendo
 Norte Sector Alameda/Pto.
 Montt L.C.S.
@@ -221,9 +215,7 @@ Montt L.C.S.
 Montt L.C.S.
 501,450 Sin Nombre Sector Alameda/Pto.
 Montt L.C.S.
-514,630 Diuquín/
-Millantú Sector Alameda/Pto.
-Montt L.C.S.
+514,630 ELIMINADO
 524,570 Sin Nombre Sector Alameda/Pto.
 Montt L.C.S.
 527,530 Santa Fe Sur Sector Alameda/Pto.
@@ -299,12 +291,18 @@ ELIMINADO
 178,577 La Parroquia 2 Línea Yungay/Puerto
 182,700 Portales Línea Yungay/Puerto
 185,080 Simón Bolívar Línea Yungay/Puerto
-0,182 San Pedro R. San Pedro/Ventanas
-1,040 Troncal R. San Pedro/Ventanas
-2,170 Morandé R. Llay Llay/Los Andes
-26,760 Nuevo Palomar R. Llay Llay/Los Andes
-43,704 El Laberinto Ramal Llay Llay- Los Andes
-5,560 El Sauce R. Los Andes/Río Blanco
+0,182 San Pedro R. San Pedro/
+Ventanas
+1,040 Troncal R. San Pedro/
+Ventanas
+2,170 Morandé R. Llay Llay/
+Los Andes
+26,760 Nuevo Palomar R. Llay Llay/
+Los Andes
+43,704 El Laberinto Ramal Llay Llay-
+Los Andes
+5,560 El Sauce R. Los Andes/
+Río Blanco
 3,380 ELIMINADO
 3,990 ELIMINADO
 4,980 ELIMINADO
@@ -331,26 +329,19 @@ ELIMINADO
 112,000 Gobernación R. Alameda/Barrancas
 24,810 O'Higgins R. Paine/Talagante
 99,038 Eliminado
-127,650 Paicaví R. Rucapequén/
-Concepción
-128,415 Aníbal Pinto R. Rucapequén/
-Concepción
-128,675 Calle Rengo R. Rucapequén/
-Concepción
-128,930 Calle Angol R. Rucapequén/
-Concepción
-129,050 Calle Prat R. Rucapequén/
-Concepción
-129,340 Andalién R. Rucapequén/
-Concepción
-34,100 Sin Nombre Ramal San Rosendo/
-Talcahuano
-39,065 Cruce Nº1 Ramal San Rosendo-
-Variante Talcahuano
+127,650 Paicaví R. Rucapequén/Concepción
+128,415 Aníbal Pinto R. Rucapequén/Concepción
+128,675 Calle Rengo R. Rucapequén/Concepción
+128,930 Calle Angol R. Rucapequén/Concepción
+129,050 Calle Prat R. Rucapequén/Concepción
+129,340 Andalién R. Rucapequén/Concepción
+34,100 Sin Nombre Ramal San Rosendo/Talcahuano
+39,065 Cruce Nº1 Ramal San Rosendo- Talcahuano
+Variante
 Hualqui -
 Quilacoya
-41,625 Cruce Nº2 Ramal San Rosendo-
-Variante Talcahuano
+41,625 Cruce Nº2 Ramal San Rosendo- Talcahuano
+Variante
 Hualqui -
 Quilacoya
 45,500 Hualqui Ramal San Rosendo/
@@ -373,25 +364,21 @@ Talcahuano
 Talcahuano
 85,026 Blanco R. San Rosendo/
 Talcahuano
-50,978 Forestal R. Curanilahue/
-Concepción
+50,978 ELIMINADO
 ELIMINADO
 ELIMINADO
 2,821 Panamericana Ramal Temuco/Carahue
 24,635 Circunvalación Ramal Antilhue/
 Valdivia
 Valdivia
-27,280 Collico Ramal Antilhue/
-Valdivia
-13,360 Intersección Ramal Alameda-
-San
+27,280 Collico Ramal Antilhue/Valdivia
+13,360 Intersección Ramal Alameda-San
 Calle Tres Antonio
 Poniente con
 Camino Melipilla
 22,940 Cerro El Plomo Ramal Concepción -
 Curanilahue
-23,080 Volcán Villarrica Sub
-Ramal Concepción-
+23,080 Volcán Villarrica Sub Ramal Concepción-
 Curanilahue
 24,190 Los Molineros Ramal Concepción-
 Curanilahue
@@ -411,14 +398,28 @@ Montt L.C.S.
 Montt L.C.S.
 177,075 Los Guindos Sector Alameda/Pto.
 Montt L.C.S.
+198,240 La Huerta Sector Alameda/Pto.
+Montt L.C.S.
 231,280 San Rafael Sector Alameda/Pto.
 Montt L.C.S.
+379,020 San Pedro Sector Alameda/Pto.
+Montt L.C.S.
+418,120 El Estornudo Sector Alameda/Pto.
+Montt L.C.S.
+429,800 Sin Nombre Sector Alameda/Pto.
+(Piedritas) Montt L.C.S.
 433,400 Santa Clara Sur Sector Alameda/Pto.
+Montt L.C.S.
+463,230 La Colonia Sector Alameda/Pto.
 Montt L.C.S.
 467,460 Camino Vecinal Sector Alameda/Pto.
 Montt L.C.S.
+490,110 Turquía Sector Alameda/Pto.
+Montt L.C.S.
 501,150 Estación Laja Sector Alameda/Pto.
 Montt L.C.S.
+514,630 Diuquín/ Sector Alameda/Pto.
+Millantú Montt L.C.S.
 519,020 Millantú Norte Sector Alameda/Pto.
 Montt L.C.S.
 580,030 Lolenco Sector Alameda/Pto.
@@ -626,18 +627,30 @@ Montt L.C.S.
 ELIMINADO
 ELIMINADO
 ELIMINADO
-6,914 Chagres Ramal Llay Llay/Los Andes
-19,464 Panquehue Ramal Llay Llay/Los Andes
-30,815 El Puente Ramal Llay Llay/Los Andes
-31,618 Dardignac Ramal Llay Llay/Los Andes
-32,023 12 Febrero Ramal Llay Llay/Los Andes
-37,000 Curimón Ramal Llay Llay/Los Andes
-40,510 El Bosque Ramal Llay Llay/Los Andes
-41,795 San Rafael Ramal Llay Llay/Los Andes
-42,000 La Tortilla Ramal Llay Llay/Los Andes
-44,980 La Junta Ramal Llay Llay/Los Andes
-45,900 Cementerio Ramal Llay Llay/Los Andes
-1,100 Hnos. Clark Ramal Los Andes/Río Blanco
+6,914 Chagres Ramal Llay Llay/
+Los Andes
+19,464 Panquehue Ramal Llay Llay/
+Los Andes
+30,815 El Puente Ramal Llay Llay/
+Los Andes
+31,618 Dardignac Ramal Llay Llay/
+Los Andes
+32,023 12 Febrero Ramal Llay Llay/
+Los Andes
+37,000 Curimón Ramal Llay Llay/
+Los Andes
+40,510 El Bosque Ramal Llay Llay/
+Los Andes
+41,795 San Rafael Ramal Llay Llay/
+Los Andes
+42,000 La Tortilla Ramal Llay Llay/
+Los Andes
+44,980 La Junta Ramal Llay Llay/
+Los Andes
+45,900 Cementerio Ramal Llay Llay/
+Los Andes
+1,100 Hnos. Clark Ramal Los Andes/
+Río Blanco
 ELIMINADO
 0,500 Eliminado
 0,690 Eliminado
@@ -683,23 +696,40 @@ ELIMINADO
 ELIMINADO
 ELIMINADO
 ELIMINADO
-1,915 El Mirador Ramal Talca/Constitución
-8,535 Unihue Ramal Talca/Constitución
-12,890 Colín Ramal Talca/Constitución
-14,900 Perales Ramal Talca/Constitución
-27,280 Sin Nombre Ramal Talca/Constitución
-33,850 Sin Nombre Ramal Talca/Constitución
-87,580 Sin Nombre Ramal Talca/Constitución
-87,950 Sin Nombre Ramal Talca/Constitución
-88,400 Constitución Ramal Talca/Constitución
-1,030 Sin Nombre R. Rucapequén/Concepción
-2,110 Sin Nombre R. Rucapequén/Concepción
-9,790 Colliguay R. Rucapequén/Concepción
-11,680 Sin Nombre R. Rucapequén/Concepción
-12,905 Sin Nombre R. Rucapequén/Concepción
-15,170 Sin Nombre R. Rucapequén/Concepción
-16,950 Sin Nombre R. Rucapequén/Concepción
-19,100 Nueva Aldea R. Rucapequén/Concepción
+1,915 El Mirador Ramal Talca/
+Constitución
+8,535 Unihue Ramal Talca/
+Constitución
+12,890 Colín Ramal Talca/
+Constitución
+14,900 Perales Ramal Talca/
+Constitución
+27,280 Sin Nombre Ramal Talca/
+Constitución
+33,850 Sin Nombre Ramal Talca/
+Constitución
+87,580 Sin Nombre Ramal Talca/
+Constitución
+87,950 Sin Nombre Ramal Talca/
+Constitución
+88,400 Constitución Ramal Talca/
+Constitución
+1,030 Sin Nombre R. Rucapequén/
+Concepción
+2,110 Sin Nombre R. Rucapequén/
+Concepción
+9,790 Colliguay R. Rucapequén/
+Concepción
+11,680 Sin Nombre R. Rucapequén/
+Concepción
+12,905 Sin Nombre R. Rucapequén/
+Concepción
+15,170 Sin Nombre R. Rucapequén/
+Concepción
+16,950 Sin Nombre R. Rucapequén/
+Concepción
+19,100 Nueva Aldea R. Rucapequén/
+Concepción
 28,370 ELIMINADO
 38,570 ELIMINADO
 48,825 ELIMINADO
@@ -786,6 +816,8 @@ Curanilahue
 Curanilahue
 27,800 Coronel Ramal Concepción/
 Curanilahue
+50,978 Forestal Ramal Concepción/
+Curanilahue
 58,650 Carampangue Ramal Concepción/
 Curanilahue
 89,881 Curanilahue Ramal Concepción/
@@ -818,9 +850,8 @@ Curanilagüe
 Curanilagüe
 79,567 Colico R. Concepción/
 Curanilahue Curanilagüe
-80,936 Colico
-Curanilahue R. Concepción/
-Curanilagüe
+80,936 Colico R. Concepción/
+Curanilahue Curanilagüe
 ELIMINADO
 1,850 Sin Nombre R. Sta. Fe/
 Sta. Bárbara
@@ -850,15 +881,11 @@ ELIMINADO
 ELIMINADO
 59,690 Santa Bárbara R. Sta. Fe/
 Sta. Bárbara
-0,230 Sin Nombre R. Coigüe/
-Nacimiento
-2,060 Sin Nombre R. Coigüe/
-Nacimiento
-5,040 Sin Nombre R. Coigüe/
-Nacimiento
+0,230 Sin Nombre R. Coigüe/Nacimiento
+2,060 Sin Nombre R. Coigüe/Nacimiento
+5,040 Sin Nombre R. Coigüe/Nacimiento
 6,600 Est. Coigüe
-Norte Ramal Coigüe/
-Mulchén
+Norte Ramal Coigüe/Mulchén
 ELIMINADO
 ELIMINADO
 ELIMINADO
