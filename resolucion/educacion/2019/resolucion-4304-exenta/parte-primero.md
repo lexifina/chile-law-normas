@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, la consejera doña María Fernanda Araya Gallardo, cédula nacional de identidad Nº 15.508.797-8, en representación del Colegio de Psicólogos de Chile A.G., por un período de cuatro años.
