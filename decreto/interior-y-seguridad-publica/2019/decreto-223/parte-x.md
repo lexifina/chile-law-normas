@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Economía, Fomento y Turismo, a don Juan Andrés Fontaine Talavera, RUN 6.068.568-1, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
