@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera Desarrollo Social y Familia, a don Sebastián Iglesias Sichel Ramírez, RUN 10.273.010-0, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
