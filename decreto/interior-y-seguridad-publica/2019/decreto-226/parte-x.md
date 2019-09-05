@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Salud, a don Jaime José Mañalich Muxi, RUN 7.155.618-2, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
