@@ -1,4 +1,4 @@
-Artículo 11°. El Servicio de Bienestar podrá otorgar, en la medida que sus recursos lo permitan, ayudas de carácter médico a sus afiliados y sus cargas familiares, por los siguientes conceptos:
+Artículo 11°. El Servicio de Bienestar podrá otorgar, en la medida que sus recursos lo permitan, ayudas de carácter médico a sus afiliados y sus cargas familiares reconocidas en la institución, por los siguientes conceptos:
 a) Consulta médica, consulta médica domiciliaria, interconsulta y junta médica;
 b) Intervenciones quirúrgicas, atención de anestesista y arsenalera;
 c) Hospitalizaciones;
