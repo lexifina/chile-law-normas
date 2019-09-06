@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQC-645, para la localidad de Pichilemu, Región del Libertador General Bernardo O'Higgins, por renuncia de su titular, Inversiones Rapel Limitada, RUT N° 76.400.118-4, de conformidad con lo dispuesto en el artículo 23° de la ley.
