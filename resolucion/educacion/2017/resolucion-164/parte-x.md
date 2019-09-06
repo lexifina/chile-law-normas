@@ -21,6 +21,7 @@ r) Dictar los actos administrativos que autorizan prácticas profesionales, prev
 s) Dictación de actos administrativos que autorizan la incorporación, modificación o eliminación de funcionarios/as de un equipo de trabajo del Convenio de Desempeño Colectivo, de acuerdo a lo señalado en el decreto Nº 983, de 2003, del Ministerio de Hacienda.
 t) Dictación de actos administrativos que dispongan órdenes de pago y reembolsos por concepto de viáticos, pasajes, transporte y traslados respectivos del personal de la Agencia.
 u) Dictación de actos administrativos que reconozcan y dispongan el pago de asignación profesional u otros beneficios remuneratorios al personal de la Agencia.
+v) Dictación de actos administrativos que autorizan jornadas de trabajo del personal de la Agencia.
 La facultad de dictar actos administrativos antes indicados comprende la de modificarlos, complementarlos, regularizarlos y dejarlos sin efecto.
 2. En la Jefatura del Departamento de Gestión y Desarrollo de las Personas, o en quien la subrogue, las facultades de:
 a) Dictación de actos administrativos que autorizan permisos con o sin goce de remuneraciones o de honorarios y feriado legal del personal de la Agencia, previa aprobación por parte de la jefatura correspondiente.
@@ -41,6 +42,7 @@ Los actos administrativos antes señalados que afecten a la Jefatura del Departa
 a) Emitir y firmar los documentos necesarios para dar respuesta a las solicitudes de acceso a la información amparadas en la Ley Nº 20.285, sobre Acceso a la Información Pública, debiendo informar mensualmente al Secretario Ejecutivo el ejercicio de dicha facultad.
 b) Emitir y firmar los oficios necesarios para el ingreso, reingreso y retiro de actos administrativos de la Agencia desde la Contraloría General de la República.
 4. En las Jefaturas de División, Departamento y Unidad que tengan personal a cargo o quienes las reemplacen, la facultad de aprobar permisos administrativos interferiados que solicite el personal a su cargo.
+5. En las Jefaturas de División o quien las reemplace, la facultad de resolver descargos, a través del medio que determine el Servicio, y dictar actos administrativos que apliquen multas por incumplimiento de obligaciones contractuales, a los proveedores con los cuales la Agencia ha contratado adquisición de bienes y/o la prestación de servicios.
 2º El Secretario Ejecutivo, en su calidad de delegante, no podrá ejercer la competencia delegada sin haber previamente revocado la presente delegación, mediante la correspondiente resolución.
 3º La delegación de facultades antes señalada comenzará a regir a contar de la total tramitación de la presente resolución.
 4º Notifíquese este documento a las Divisiones, Departamentos, Unidades y Oficinas Macrozonales de la Agencia de Calidad de la Educación.
