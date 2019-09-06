@@ -1,0 +1,1 @@
+Artículo único: Desígnase como representante del Ministerio de Economía, Fomento y Turismo ante la Comisión del Sistema Nacional de Certificación de Competencias Laborales, a contar del día 1 de julio de 2019 y hasta el 1 de julio de 2023, a don Abel Benítez Calderón, honorarios, cédula de identidad N° 15.514.157-3.
