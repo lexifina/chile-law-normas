@@ -1,0 +1,2 @@
+1°.- Modifíquese la resolución exenta N° 1.197, de 1 de julio de 2019, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el nombre de la variante autorizada, reemplazándose el nombre "Wilde Extend", por "Wild Extend".
+2°.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta N° 1.197, de 1 de julio de 2019, del Ministerio de Salud.
