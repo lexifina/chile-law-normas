@@ -1,0 +1,5 @@
+1. Desígnase en calidad de titular y a contar de la fecha del presente acto, a la persona que se indica, como representante de la Presidencia de la República en el Consejo Estratégico del Comité de Innovación en el Sector Público, a que se refiere el artículo 3° letra e) de la resolución afecta N° 100, de 2018, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción:
+. Don Rafael Ariztía Correa, cédula nacional de identidad N° 10.175.769-2.
+2. Desígnase a contar de la fecha del presente decreto, a la persona que se indica, en calidad de reemplazante del representante de la Presidencia de la República en el Consejo Estratégico del Comité de Innovación en el Sector Público, indicado en el numeral anterior, de conformidad a lo establecido en el inciso tercero del artículo 3°, de la resolución afecta N° 100, de 2018, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción:
+. Don Carlos Antonio Ríos Canales, cédula de identidad N° 15.372.071-1.
+3. Por razones de buen servicio, las personas designadas en los numerales anteriores, deberán asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
