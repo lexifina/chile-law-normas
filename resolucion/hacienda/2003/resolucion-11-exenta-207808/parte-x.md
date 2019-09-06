@@ -1,3 +1,0 @@
-Por Res. Ex. Nº 11 del 14 de febrero de 2003, se establece el procedimiento para que los contribuyentes autorizados para emitir documentos tributarios electrónicos, puedan también enviar por estos medios a sus clientes que sean "receptores manuales", previa autorización de éstos por escrito según modelo que consta en Anexo de la misma, los documentos tributarios que no amparen el traslado de bienes corporales muebles.
-Esta resolución regirá a contar de la fecha de publicación de su extracto en el Diario Oficial.
-El texto íntegro de esta resolución y su anexo se encuentran incluidos en el sitio web del Servicio de Impuestos Internos en Internet, cuya dirección es http://www.sii.cl y, además, se publicará en el boletín del Servicio del mes de febrero del 2003.-
