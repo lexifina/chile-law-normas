@@ -1,0 +1,7 @@
+COMISIONA AL SEÑOR ÓSCAR ALFONSO SILVA NAVARRO PARA PARTICIPAR EN CONSULTAS POLÍTICAS CON LA REPÚBLICA CHECA
+Núm. 186.- Santiago, 15 de junio de 2018.
+Vistos:
+La ley 21.080 de 2018, del Ministerio de Relaciones Exteriores, que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; las leyes Nºs. 21.053 de Hacienda, sobre Presupuesto para el año 2018 y 19.880, del Ministerio Secretaría General de la Presidencia, sobre Procedimiento Administrativo; el DFL Nº 33 de 1979, del Ministerio de Relaciones Exteriores, artículos 1º y 85; el decreto del Ministerio de Hacienda Nº 705 de 2016; el decreto del Ministerio de Relaciones Exteriores Nº 275 de 2017; las resoluciones Nºs. 1.600 de 2008 y 10 de 2017, ambas de la Contraloría General de la República, y las necesidades del Servicio.
+Considerando:
+Que la justificación para que la solicitud de la presente comisión no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 2, del 4 de abril de 2018, se debió a que fue necesario esperar la confirmación de las autoridades locales de cada país para la realización de las reuniones en Praga y Bruselas.
+Decreto:
