@@ -1,6 +1,6 @@
 # Resolución 842 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA, COMPLEMENTA Y RECTIFICA RESOLUCIÓN Nº 3.751 EXENTA, DE FECHA 31.12.2018, QUE APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL LLAMADO EN CONDICIONES ESPECIALES 2018 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130296&idVersion=2019-06-21>
-- Date: 2019-06-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de junio de 2019 (2019-06-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1130296&idVersion=2019-09-06>
+- Date: 2019-09-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de septiembre de 2019 (2019-09-06))
 - Text layer: html
 - Units: full text (no article headings found)
