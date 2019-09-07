@@ -11,6 +11,6 @@ Párrafo 1º De la Evaluación
 Párrafo 2º Del bono de desempeño
 TITULO V De la Forma de las Transferencias de la Subvención
 TITULO VI Del Registro
-TITULO VII De la Rendición de Cuentas de la Subvención
+TITULO VII De la Rendición de Cuentas de la Subvención y de la fiscalización
 TITULO FINAL. DISPOSICIONES VARIAS
 DISPOSICIONES TRANSITORIAS
