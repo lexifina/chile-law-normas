@@ -405,7 +405,7 @@ constructibilidad 1,0
 Coeficiente máximo de
 ocupación de suelo 0,5
 Sistema de Agrupamiento Pareado y aislado
-Altura máxima 9 m. (equivalente a 2 pisos)
+Altura máxima NOTA 119 m. (equivalente a 2 pisos)
 Antejardín mínimo 4m.
 Estacionamiento Según artículo 30 de esta Ordenanza
 Densidad Máxima 150 hab./há.
