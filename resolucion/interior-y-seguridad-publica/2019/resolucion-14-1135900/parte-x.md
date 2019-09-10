@@ -1,0 +1,2 @@
+1. Deléguese en el Gobernador Provincial de Malleco la facultad para representación extrajudicial para firma de convenio "Gobernación de Malleco, Sala de Acopio Agrícola" con la Corporación de Desarrollo Indígena Conadi, Región de la Araucanía.
+2. El gasto que irroguen los actos que se delegan en esta resolución se harán con cargo a la disponibilidad de fondos presupuestarios transferidos a la Gobernación de Malleco.
