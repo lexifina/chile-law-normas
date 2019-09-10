@@ -1,0 +1,2 @@
+1. Apruébese la Estrategia 2019-2020 del Programa Nacional de Lobesia botrana y sus Anexos, los que forman parte integrante de la presente resolución.
+2. La presente resolución y la Estrategia PNLB para la temporada 2019-2020, estarán a disposición de los usuarios en el sitio web del Servicio Agricola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley N° 20.285 Sobre Acceso a la Información Pública.
