@@ -32,9 +32,8 @@ Cuando circunstancias excepcionales así lo ameriten, el Consejo Directivo del C
 La operación de los Proyectos deberá ajustarse a las instrucciones que imparta el Consejo Directivo del Comité de Desarrollo Productivo Regional en relación a los procedimientos.
 6. MONTO DEL FINANCIAMIENTO Y COFINANCIAMIENTO.
 Etapa de selección de beneficiarios/as, empresas consultoras, y mejora del plan de trabajo: El financiamiento del Comité no podrá exceder de $150.000.- (ciento cincuenta mil pesos) por beneficiario/a.
-Etapa de Desarrollo: El cofinanciamiento no podrá exceder el 80% del costo total de esta etapa, con un tope máximo por beneficiario/a de $6.000.000.- (seis millones de pesos).
-El cofinanciamiento destinado al proyecto de inversión por beneficiario/a, no podrá exceder de $4.500.000.- (cuatro millones quinientos mil pesos), ni de $1.500.000.- (un millón quinientos mil pesos) por Acciones de Gestión Empresarial.
-El plan de trabajo para implementar un negocio deberá contemplar obligatoriamente acciones de gestión empresarial (asistencia técnica, asesorías en gestión, capacitación y/o acciones de marketing).
+Etapa de Desarrollo: El cofinanciamiento del Comité no podrá exceder el 80% del costo total de esta etapa, con un tope máximo por beneficiario/a de $6.000.000.- (seis millones de pesos), monto que podrá ser destinado en su totalidad a proyectos de inversión; o, si ello no fuere así, destinar como máximo $1.000.000.- (un millón de pesos), por beneficiario/a para realizar Acciones de Gestión Empresarial.
+Las Acciones de Gestión Empresarial, contempladas en el Plan de Trabajo podrán corresponder a asistencia técnica, asesorías en gestión, capacitación y/o acciones de marketing.
 7. COSTO DE ADMINISTRACIÓN.
 El Comité de Desarrollo Productivo Regional pagará a los Agentes Operadores Intermediarios, por la evaluación, supervisión, seguimiento y administración de la Etapa de Desarrollo hasta $535.000.- (quinientos treinta y cinco mil pesos) por beneficiario/a.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
