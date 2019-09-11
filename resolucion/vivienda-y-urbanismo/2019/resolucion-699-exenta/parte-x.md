@@ -1,0 +1,5 @@
+1. Fíjense los siguientes plazos de acuerdo a lo indicado en la resolución exenta Nº 1.792 , de fecha 8 de agosto, para participar en el segundo proceso de selección del llamado de CVS año 2019. Los plazos son los siguientes:
+.
+2. Establézcase como fecha máxima el día 10 de septiembre de 2019, para la presentación de los expedientes a la Seremi Minvu, por parte de las comunidades y copropietarios y residentes interesados en postular, para certificar al condominio como copropiedad objeto del llamado para el segundo semestre de 2019, el diagnóstico del déficit o deterioro físico y la consecuente priorización de obras a ser financiadas. La fecha máxima para terminar el proceso de certificaciones es el día 17 de septiembre de 2019.
+3. Establézcase que la Res. Ex. Nº 460, de fecha 5 de junio de 2019, resuelvo Nº 1, se mantendrá vigente para la presente certificación.
+4. La presente resolución exenta no irroga gastos al presupuesto vigente de esta Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins.
