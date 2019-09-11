@@ -1,0 +1,1 @@
+Modifícase el numeral III del artículo 1 de la resolución exenta N° 56, de 2019 , referido a las facultades delegadas en la jefatura del Subdepartamento de Abastecimiento, en el sentido de eliminar la letra a), pasando las actuales letras b) y c), a ser a) y b), respectivamente.
