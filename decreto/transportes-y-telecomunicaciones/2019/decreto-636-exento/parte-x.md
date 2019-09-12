@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, señalada en la letra e) de los Vistos, otorgada a la empresa Claro Servicios Empresariales S.A., RUT Nº 95.714.000-9, en el sentido que su nuevo titular es la empresa Claro Chile S.A., RUT Nº 96.799.250-K, ambos con domicilio en Avda. El Salto Nº 5450, comuna de Huechuraba, Región Metropolitana de Santiago.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión, de acuerdo a lo establecido en el decreto que otorgó la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
