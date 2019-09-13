@@ -10,6 +10,7 @@ f. Copia del Plano del Conjunto Habitacional archivado en el Conservador de Bien
 g. Planos de las obras a realizar. h. Archivo Fotográfico Digital. i. Permiso de Edificación, cuando corresponda. j. Resolución de la Seremi que certifique la calidad de Copropiedad Objeto del Programa. k. Acreditación de existencia de plagas (Certificado Municipal o Acta de visita inspectiva de la autoridad sanitaria), si corresponde.
 l. Informe de Eficiencia Energética, si corresponde.
 m. Proyecto de especialidades, cuando corresponda.
+n. Visación del proyecto por una entidad de certificación de ascensores con inscripción vigente en los registros del Ministerio de Vivienda y Urbanismo, cuando corresponda.
 b) Antecedentes para Revisión de Aspectos Administrativos:
 a. Formulario de presentación del proyecto firmado por el representante legal de la Entidad Patrocinante y el Representante legal de la copropiedad.
 b. Fotocopia vigente de Cédula de Identidad del Representante Legal de la copropiedad.
