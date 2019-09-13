@@ -35,6 +35,9 @@ General de Urbanismo y
 Construcciones.
 Densidad bruta mínima : 68 hab/há.
 Densidad bruta máxima : 450 hab/há.
+ZONA Z-1A RESIDENCIAL
+.
+.
 ZONA Z-2 RESIDENCIAL
 Usos permitidos:
 - Vivienda.
