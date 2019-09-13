@@ -1,0 +1,11 @@
+1. El Servicio de Registro Civil e Identificación, a través de la suscripción de los respectivos convenios con entidades externas, cobrará por la habilitación de llamadas al Sistema de Registro de Vehículos Motorizados y otros sistemas complementarios, a fin de efectuar las consultas, solicitudes y seguimientos de transferencias de Vehículos Motorizados de manera electrónica, cuyo valor se establece en conformidad a los siguientes parámetros:
+Para efectuar las solicitudes de transferencias electrónicas, se deben considerar los siguientes tipos de servicios:
+- Llamada al servicio Consulta Vehículo.
+- Llamada para la Inscripción de Transferencia de Vehículos.
+- Llamada al servicio Consulta Estado de Solicitud.
+Para efectos de cobro, cada llamada al servicio "Consulta Vehículo" se cobrará conforme al valor de la llamada para la "Inscripción de Transferencia de Vehículos". Además, se establece que las dos (02) primeras llamadas del servicio "Consulta Estado de Solicitud" efectuadas en un mismo día, estarán exentas de cobro. A partir de la tercera llamada a dicho servicio dentro del mismo día, se cobrará conforme al valor de la llamada para la "Inscripción de Transferencia de Vehículos".
+La llamada para la inscripción de transferencia de vehículo en el sistema, tendrá el valor que se indica a continuación:
+2. El valor de la creación por usuarios en la red corporativa del Servicio de Registro Civil e Identificación sera de 10 Unidades de Fomento por usuario creado.
+3. A todos los valores expresados, deberá adicionárseles el Impuesto al Valor Agregado (IVA) ajustando el precio final a (5) dígitos decimales, los cuales se aproximarán al entero superior. El cálculo para facturación, se hará en moneda nacional (pesos), a la fecha convenida con el usuario en el respectivo convenio, la cual no podrá ser anterior a la fecha en que se suscriba el respectivo convenio.
+4. Para la aplicación de estos valores, es condición necesaria que la prestación de los servicios se formalice a través de la suscripción de un convenio entre el Servicio y la institución usuaria.
+5. Los valores recaudados tendrán el carácter de ingresos propios del Servicio de Registro Civil e Identificación y se imputarán al ítem 07.02, Ingresos de Operación correspondiente al presupuesto vigente del Servicio de Registro Civil e Identificación.
