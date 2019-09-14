@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 1 de agosto de 2019, en el cargo de Subsecretario de Minería, a don Ricardo Eduardo Irarrázabal Sánchez, cédula nacional de identidad Nº 9.266.656-5, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto supremo.
