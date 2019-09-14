@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Karla Rubilar Barahona, Intendenta Región Metropolitana de Santiago.- Miguel Ángel Garrido Agüero, Presidente Consejo Regional Metropolitano de Santiago.- José Zuleta Bove, Secretario Ejecutivo Consejo Regional Metropolitano de Santiago.
