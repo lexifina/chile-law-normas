@@ -1,0 +1,3 @@
+1º Desígnase a don Guillermo Alberto Procuriza Naim, Cédula Nacional de Identidad Nº 12.168.293-1, a contar del 19 de marzo de 2018, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Atacama, en el Grado 5 de la planta de EUS del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2º Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá en la fecha antes indicada, de conformidad a lo dispuesto en el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01 (sueldos y sobresueldos) del Presupuesto de Ingresos y Gastos de esta Institución.
