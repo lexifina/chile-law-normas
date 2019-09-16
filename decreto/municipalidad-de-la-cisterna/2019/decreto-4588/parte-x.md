@@ -1,0 +1,2 @@
+1.- Apruébase la Postergación de Permisos de Edificación (Permisos y Anteproyectos) con destino vivienda, de altura superior a 5 pisos, en las zonas del actual Plan Regulador Comunal que admiten uso de suelo residencial (vivienda), correspondiente a las zonas correlativas de la ZU-1 a la ZU-7, por un periodo de tres meses. Según lo dispuesto en el Ord. Nº 4370 de fecha 13.09.2019 de la Secretaría Regional Ministerial Metropolitana que aprueba la postergación.
+2.- Publíquese en el Diario Oficial y otro diario de mayor circulación en la comuna.
