@@ -1,0 +1,9 @@
+3° Apruébanse las siguientes normas por las que deberá regirse el Comité InnovaChile: COMITÉ INNOVACHILE
+Título I: DEL COMITÉ Y SUS OBJETIVOS
+Título II: DE LOS ÓRGANOS Y SUS ATRIBUCIONES
+Párrafo 1° "Del Consejo Directivo"
+Párrafo 2° "Del Presidente del Consejo Directivo"
+Párrafo 3° "De la Dirección Ejecutiva"
+Párrafo 4° "De las Direcciones Operativas"
+Párrafo 5° "De las Direcciones de Área"
+Normas Transitorias:
