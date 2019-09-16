@@ -1,0 +1,5 @@
+1.- Modifícase la resolución (A) Nº 88, de 2017 , modificada por las resoluciones (A) Nº 31 y Nº 52, ambas de 2019, todas de Corfo, que aprobó el Reglamento del instrumento "Programas Territoriales Integrados - PTI", reemplazando en la letra "d) Fechas de inicio de las Etapas y ejecución de gastos.", del numeral 9 "ASIGNACIÓN Y TRANSFERENCIA DE FONDOS", su epígrafe y el apartado Inicio de las Etapas", por el siguiente:
+"e) Fechas de inicio de las Etapas y ejecución de gastos.
+. Inicio de las Etapas:
+La Etapa de Validación Estratégica y la Etapa de Ejecución se iniciarán en la fecha de celebración del contrato con el consultor experto o el Gestor, según corresponda, siempre que se encuentre totalmente tramitada la resolución que dispone la trasferencia de recursos al Agente Operador Intermediario.".
+2.- Esta modificación será aplicable para todos los proyectos actualmente en ejecución, salvo que los Agentes Operadores Intermediarios manifiesten su voluntad por escrito de continuar rigiéndose por la normativa que los regulaba, debiendo informarlo a la Dirección Regional de Corfo.
