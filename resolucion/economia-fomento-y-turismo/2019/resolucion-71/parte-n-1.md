@@ -1,0 +1,1 @@
+1° Ejecútanse los numerales 1° y 2° del Acuerdo de Consejo N° 3.045, de 2019, que "Deja sin Efecto Acuerdos de Consejo N° 2.776, de 2013; N° 2.829, de 2014; y el Numeral II del Acuerdo de Consejo N° 2.909, de 2016; y Aprueba Normas por las que Deberá Regirse el Comité InnovaChile".
