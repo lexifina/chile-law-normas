@@ -92,10 +92,9 @@ d) Las condiciones que deberán cumplirse para la transferencia de los recursos.
 e) Una declaración expresa de aceptación de las condiciones de operación del instrumento.
 f) La facultad de Corfo de supervisar las actividades y la obligación del Consultor Experto de entregar a Corfo, si así lo requiere, información periódica que le permita efectuar un adecuado control del avance del proyecto.
 g) La obligación, dentro de los cinco años siguientes a la finalización del proyecto, de proporcionar a solicitud de Corfo información que haya sido relevante para el levantamiento de los indicadores del proyecto.
-d) Fechas de inicio de las Etapas y ejecución de gastos.
+e) Fechas de inicio de las Etapas y ejecución de gastos.
 . Inicio de las Etapas:
-Una vez se encuentre totalmente tramitada la resolución que dispone la transferencia de recursos al AOI se iniciará la Etapa de Validación Estratégica, con la fecha de celebración del contrato entre el AOI y el Consultor Experto o en la fecha que fije este contrato si ésta fuere posterior.
-Por su parte, la Etapa de Ejecución se iniciará con la total tramitación de la resolución que ordena la transferencia de recursos al AOI.
+La Etapa de Validación Estratégica y la Etapa de Ejecución se iniciarán en la fecha de celebración del contrato con el consultor experto o el Gestor, según corresponda, siempre que se encuentre totalmente tramitada la resolución que dispone la trasferencia de recursos al Agente Operador Intermediario.
 . Ejecución de gastos:
 Los gastos del proyecto deberán ejecutarse desde la fecha de inicio de las Etapas hasta el vencimiento del plazo para ejecutar las actividades contempladas en él.
 En casos calificados, el Comité de Asignación de Fondos - CAF, podrá autorizar expresa y fundadamente, la inclusión en la rendición de cuentas de la Etapa de Ejecución, de gastos ejecutados desde la fecha de la adopción del Acuerdo del CAF que aprobó esta Etapa, siempre que existan razones de continuidad o buen servicio, las que deberán constar en el Acuerdo del CAF.
