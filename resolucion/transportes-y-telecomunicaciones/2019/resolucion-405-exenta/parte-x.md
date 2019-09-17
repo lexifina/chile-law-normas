@@ -1,0 +1,6 @@
+1° Modifíquese la resolución exenta N° 223, de 18 de noviembre de 2005 , de esta Secretaría Regional Ministerial, reemplazándose el resuelvo 1° por el siguiente:
+"1° Establécese la medida de gestión de tránsito en las comunas de Concepción, Chiguayante, San Pedro de la Paz, Coronel, Talcahuano y Hualpén, denominadas pistas exclusivas para el transporte público y privado, consistente en un conjunto de pistas de uso exclusivo para la circulación de buses de transporte público y privado remunerado de pasajeros en servicios urbanos, rurales e interurbanos, servicios de taxis colectivos urbanos de la comuna de Coronel, de acuerdo a la siguiente tabla ordenadora:
+.
+Podrán también excepcionalmente circular en las referidas pistas los vehículos de emergencia, de Gendarmería de Chile, los adscritos al Programa de Fiscalización de la Subsecretaría de Transportes que se encuentren desempeñando labores de control; y aquellos vehículos municipales destinados a cumplir de apoyo a la función policial, que se encuentren debidamente identificados".
+2° En todo lo no modificado se mantiene íntegramente vigente la resolución exenta N° 223, de 2005, de esta Secretaría Regional Ministerial.
+3° La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
