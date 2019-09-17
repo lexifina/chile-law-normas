@@ -447,7 +447,8 @@ de seguridad y emergencias
 de la Municipalidad de
 Melipilla, respecto de
 situaciones de emergencia
-que ocurran en dicha comuna.
+que ocurran en dicha
+comuna.
 1453 Fono Emergencia La recepción de llamadas
 Renca atendidas por personal de
 seguridad y emergencias de
@@ -459,21 +460,22 @@ dicha comuna.
 Panguipulli atendidas por personal del
 Área de Emergencias y
 Seguridad Pública de la
-Municipalidad de Panguipulli,
+Municipalidad de
+Panguipulli,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
 1455 Fono Emergencia La recepción de llamadas
 Servicio Nacional para orientación a víctimas
-de la Mujer y la de violencia contra la mujer
-Equidad de Género difundido por el
+de la Mujer y la de violencia contra la
+Equidad de Género mujer difundido por el
 Servicio Nacional de la
 Mujer y la Equidad de
 Género, a nivel nacional.
 1456 Fono Emergencia San La recepción de llamadas
 Miguel atendidas por personal de
-la Corporación Municipal de
-San Miguel, respecto de
+la Corporación Municipal
+de San Miguel, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
@@ -485,22 +487,26 @@ Santiago, respecto de
 situaciones de emergencia
 que ocurran en dicho parque.
 1457 Fono Emergencia La recepción de llamadas
-La Serena atendidas por personal de la
-Sala Espejo de la Central de
-Cámaras de Televigilancia de
-la Municipalidad de La Serena,
+La Serena atendidas por personal de
+la Sala Espejo de la
+Central de Cámaras de
+Televigilancia de
+la Municipalidad de La
+Serena,
 respecto de situaciones de
 emergencia que ocurran en
 dicha comuna.
 1488 Fono Emergencia La recepción de llamadas
 Metro de Santiago atendidas por personal del
-Centro Integrado de Control
-de la Empresa de Transportes
+Centro Integrado de
+Control de la Empresa
+de Transportes
 de Pasajeros Metro S.A.,
-respecto de situaciones que
-revistan carácter de abusos
-deshonestos al interior de
-la red del Metro de Santiago,
+respecto de situaciones
+que revistan carácter
+de abusos deshonestos
+al interior de la red
+del Metro de Santiago,
 en la Región Metropolitana
 de Santiago.
 La recepción de llamadas
@@ -564,10 +570,11 @@ ciudadana que ocurran en
 dicha comuna.
 1464 Fono Emergencia La recepción de llamadas
 Lo Prado atendidas por operadores
-de la Dirección de
-Seguridad Pública y
-Protección Civil de
-la Ilustre Municipalidad
+de la Departamento de
+Seguridad, Convivencia
+y Protección Ciudadana
+de la Ilustre
+Municipalidad
 de Lo Prado, respecto de
 situaciones de seguridad
 y/o emergencia ciudadana
@@ -598,20 +605,44 @@ de la Central de Cámaras
 Colina de la Ilustre
 Municipalidad de Colina,
 respecto de situaciones
-de seguridad y/o emergencia
+de seguridad y/o
+emergencia
 ciudadana que ocurran en
 dicha comuna.
 1515 Fono emergencia El servicio tiene por
 "Línea libre" de objeto entregar a todos
-la Subsecretaría de los niños, niñas y adolescentes
-la Niñez atención telefónica de
+la Subsecretaría de los niños, niñas y
+la Niñez adolescentes
+atención telefónica de
 ayuda profesional
 en donde sean escuchados
-y puedan recibir orientación
+y puedan recibir
+orientación
 ante sus problemas y
 vulneraciones, respetando
 permanentemente su
 confidencialidad.
 La cobertura será el
-territorio nacional, excepto
-en la Región de Atacama.
+territorio nacional,
+excepto en la Región
+de Atacama.
+1469 Fono Emergencia La recepción de llamadas
+Independencia atendidas en la Sala
+Remota de Televigilancia
+y Comunicaciones,
+dependiente de la oficina
+de Seguridad Pública de
+la Ilustre Municipalidad
+de Independencia,
+respecto de situaciones
+de seguridad y/o
+emergencia ciudadana que
+ocurran en dicha
+comuna. De esta manera,
+las llamadas serán
+canalizadas por medio
+del despliegue de
+vehículos de seguridad
+municipal hacia el
+lugar de la emergencia
+requerida.
