@@ -1,0 +1,3 @@
+1. Autorízase, como experiencia de prueba, en la Avenida Costanera Arturo Prat Poniente, en el acceso al puerto en la ciudad de Iquique, la instalación de la siguiente señal reglamentaria:
+.
+2. Dentro de un plazo no superior a seis meses, contados desde la fecha de recepción de las obras de señalización, el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá informará a la Subsecretaría de Transportes de los resultados y conclusiones del proyecto piloto autorizado mediante la presente resolución, cuya metodología de evaluación será acordada con la División de Normas y Operaciones de la Subsecretaría de Transportes.
