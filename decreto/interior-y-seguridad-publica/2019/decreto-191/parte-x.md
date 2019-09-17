@@ -1,0 +1,4 @@
+1° Modifíquese el artículo único del decreto N° 1.283, de 2018, del Ministerio del Interior y Seguridad Pública en el sentido de incorporar el siguiente inciso:
+"Con todo, y sin perjuicio de lo expuesto en el inciso anterior respecto del periodo presupuestario 2018, la Subsecretaría de Prevención del Delito podrá suscribir convenios con la Subsecretaría del Interior, para el desarrollo y ejecución de programas de apoyo a las personas afectadas por eventos de violencia rural, siempre que existan los recursos asignados a través de la Ley de Presupuestos del año que corresponda, debiendo ejecutarse dichos programas extrapresupuestarios de conformidad a lo establecido en el presente decreto."
+2° En todo lo no modificado, continuará rigiendo lo dispuesto en el decreto N° 1.283. de 2018. del Ministerio del Interior y Seguridad Pública.
+3° Adjúntese copia del presente decreto al decreto N° 1.283. de 2018. del Ministerio del Interior y Seguridad Pública.
