@@ -1,6 +1,6 @@
 1º Fíjense al interior de la zona urbana de la comuna de Nacimiento, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir del terminal de buses para servicios no urbanos ubicado en Julio Hemmelmann Nº 1115 de esta comuna:
 a) Acceso desde Los Ángeles:
-Ruta Q-70. Av. Julio Hemmelmann - Aníbal Pinto - General Freire - Jorge Montt - Bernardo O'Higgins - Villa Alegre - Av. La Cruz - San Martín - Pedro Aguirre Cerda - Av. Julio Hemmelmann - Ramón Castillo - Bartolomé Sepúlveda - José Zavala Ríos - Av. Julio Hemmelmann - Terminal.
+Ruta 156 - Av. Estación - Manuel Bustos - Hernán Merino - Av. Julio Hemmelmann - Aníbal Pinto - Errázuriz - Av. La Cruz - San Martín - Pedro Aguirre Cerda - Av. Julio Hemmelmann - Ramón Castillo - Bartolomé Sepúlveda - José Zavala Ríos - Av. Julio Hemmelmann - Terminal.
 b) Salida hacia Los Ángeles:
 Terminal - Av. Julio Hemmelmann - Ramón Castillo - Bartolomé Sepúlveda - José Zavala - Av. Julio Hemmelmann - Pedro Aguirre Cerda - San Martín - Montri - Fernando Valenzuela - Av. La Cruz - Villa Alegre - General Baquedano - El Palque - Av. Julio Hemmelmann - Ruta Q-70.
 c) Acceso desde Concepción:
