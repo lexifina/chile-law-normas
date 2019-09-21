@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el procedimiento para el desarrollo de los Procesos de Acreditación de Programas de Postgrado y Especialidades del Área de la Salud, contenido en la resolución exenta CNA DJ N° 29-4, de 2 de agosto de 2019.
