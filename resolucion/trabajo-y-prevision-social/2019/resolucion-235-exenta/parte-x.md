@@ -1,0 +1,1 @@
+Por resolución exenta N° 235, de 10 de julio de 2019, el Director Nacional del Instituto de Previsión Social, autorizó la apertura y delegó la facultad para operar cuenta corriente bancaria subsidiaria a la cuenta Única Fiscal N° 9503315, del Banco del Estado de Chile, Sucursal Lo Prado, en los funcionarios que indica.
