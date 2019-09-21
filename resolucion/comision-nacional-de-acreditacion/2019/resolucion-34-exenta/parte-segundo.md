@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el desarrollo de los Procesos de Acreditación Institucional, contenido en la resolución exenta CNA DJ N° 009-4, de 13 de octubre de 2014.
