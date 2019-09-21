@@ -1,0 +1,1 @@
+Por resolución exenta N° 275, de 13 de agosto de 2019, el Director Nacional del Instituto de Previsión Social, concedió y ordenó el pago del Aporte Único Reparatorio establecido en el artículo 1°, de la ley N° 20.874, por el monto único y total que en cada caso se consigna.
