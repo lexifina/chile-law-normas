@@ -1,0 +1,1 @@
+Artículo transitorio.- Las Instituciones de Salud Previsional que no tuvieren establecido un sistema en línea para el uso de excedentes de sus afiliados o que tengan uno restringido para ciertos prestadores deberán ajustarse a lo dispuesto en esta ley, dentro del plazo de seis meses contado desde su entrada en vigencia.".
