@@ -1,0 +1,1 @@
+Artículo segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija Procedimiento para el Desarrollo de los Procesos de Acreditación de Carreras Profesionales y Técnicas de Nivel Superior y Programas de Pregrado, contenido en la resolución exenta DJ N° 13-4, de 24 de noviembre de 2016.
