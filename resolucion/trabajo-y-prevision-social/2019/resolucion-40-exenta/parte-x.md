@@ -1,0 +1,1 @@
+Por resolución exenta I N° 40, de 30 de agosto de 2019, el Jefe (S) del Departamento de Administración e Inmobiliaria del Instituto de Previsión Social, aprueba el documento "Modificación a Contrato de Arriendo", suscrito con fecha 29 de agosto de 2019, con el Rotary Club Quilpué.
