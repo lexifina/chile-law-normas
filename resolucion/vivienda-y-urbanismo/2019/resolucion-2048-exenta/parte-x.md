@@ -1,0 +1,2 @@
+1. Apruébase la Guía Operativa de la Plataforma Lobby, para el correcto ingreso de información relativa a la ley N° 20.730 , que regula el lobby y las gestiones que representen intereses particulares ante autoridades y funcionarios públicos, cuyo texto se adjunta y se entiende forma parte integrante de este acto administrativo.
+2. La presente resolución no irroga gastos al presupuesto vigente del Ministerio de Vivienda y Urbanismo.
