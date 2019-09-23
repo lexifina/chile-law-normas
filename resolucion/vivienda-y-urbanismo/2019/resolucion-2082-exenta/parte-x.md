@@ -1,0 +1,2 @@
+1. Modifícase la resolución N° 1.642 (V. y U.), de 15 de julio del año 2019 , en el sentido de incluir en el listado de sujetos pasivos vigentes del Ministerio de Vivienda y Urbanismo, al Sr. Felipe Núñez Orrego, RUN 17.767.466-4, Asesor del Ministro de Vivienda y Urbanismo.
+2. Establécese que la resolución exenta N° 1.642, de 2019, de Vivienda y Urbanismo, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
