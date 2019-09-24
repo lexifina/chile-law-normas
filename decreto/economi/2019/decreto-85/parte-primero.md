@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 12 de julio de 2019, a don Román Andrés Zelaya Ríos, abogado, cédula nacional de identidad Nº 10.091.880-3, como Subsecretario de Pesca y Acuicultura, grado C de la EUS.
