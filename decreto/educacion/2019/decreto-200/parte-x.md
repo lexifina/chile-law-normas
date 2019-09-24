@@ -1,0 +1,5 @@
+I. Desígnase, a contar del 3 de junio de esta anualidad, y por el plazo de 6 años, a doña Ana Victoria Ahumada Sepúlveda, cédula nacional de identidad Nº 10.438.475-7, como Directora Ejecutiva del Servicio Local de Educación Pública de Puerto Cordillera.
+II. Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+III. La remuneración de la persona nombrada será la que corresponda al grado 4 de la Escala Única de Sueldos, de conformidad a lo dispuesto en el DFL Nº 33, de 2017, ya individualizado.
+IV. Fíjase en 35% el porcentaje de asignación de Alta Dirección Pública para la persona nombrada en el presente decreto, de conformidad al decreto Nº 4, de 2019, del Ministerio de Hacienda.
+V. Impútese el gasto a la Partida 09, Capítulo 19, Programa 01, Subtítulo 21 Gastos en Personal, del Servicio Local de Educación Pública de Puerto Cordillera del presupuesto vigente del Ministerio de Educación.
