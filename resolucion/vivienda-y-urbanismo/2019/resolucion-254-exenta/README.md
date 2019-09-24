@@ -1,0 +1,6 @@
+# Resolución 254 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: APRUÉBASE NÓMINA DE FAMILIAS CORRESPONDIENTES AL PROCESO DE APELACIÓN, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES, DEL PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD PROYECTO DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, REALIZADO POR RESOLUCIÓN Nº 9.520 EXENTA (V. Y U.), DE FECHA 22.11.2018 Y SUS MODIFICACIONES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136656&idVersion=2019-09-24>
+- Date: 2019-09-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de septiembre de 2019 (2019-09-24); publicada en el Diario Oficial el 24 de septiembre de 2019, promulgada el 2 de septiembre de 2019)
+- Text layer: html
+- Units: full text (no article headings found)
