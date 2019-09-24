@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el decreto supremo Nº 434, de 1979 , en el sentido de incorporar en su artículo 1º Nº 1.- Corporación Nacional del Cobre de Chile a la División Proyectos, la que deberá negociar por establecimiento, entendiéndose que dicha unidad tendrá el carácter de empresa para todos los efectos del inciso final del artículo 304 del Código del Trabajo .
