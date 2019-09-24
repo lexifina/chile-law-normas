@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado por el presente decreto se mantiene vigente lo dispuesto en el decreto Nº 434, de 1979, Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo.
