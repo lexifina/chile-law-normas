@@ -1,0 +1,1 @@
+Primero: Desígnase, por un período de dos años, a contar del 8 de enero de 2019, a don Luis Hernán Paul Fresno, Cédula Nacional de Identidad número 7.289.965-2, Ingeniero Civil, como Director Titular de la sociedad "Fondo de Infraestructura S.A.", conforme a lo indicado en la letra a) del artículo 15 de la ley N° 21.082 .
