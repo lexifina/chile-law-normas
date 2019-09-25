@@ -1,0 +1,1 @@
+Cuarto: Remítase copia digital del presente decreto al Gabinete del Sr. Ministro de Desarrollo Social, al Gabinete del Sr. Subsecretario de Servicios Sociales, a la Fiscalía, a Oficina de Partes, y distribúyase según infrascrito.
