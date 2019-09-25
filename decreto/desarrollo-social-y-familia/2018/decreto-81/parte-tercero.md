@@ -1,0 +1,1 @@
+Tercero: Déjanse sin efecto las designaciones de Consejeros del Consejo del Fondo de Solidaridad e Inversión Social efectuadas por decreto Nº 73, de 2013 , y por decreto Nº 76, de 2014, ambos del Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
