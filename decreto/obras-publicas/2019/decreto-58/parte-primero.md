@@ -1,0 +1,1 @@
+Primero: Desígnase por un período de tres años, a contar del 18 de diciembre de 2018, a don Arnaldo Sergio Gorziglia Cheviakoff, Cédula Nacional de Identidad número 10.843.963-7, abogado, como Director Titular de la sociedad "Fondo de Infraestructura S.A.", y conforme a lo indicado en la letra b) del artículo 15 de la ley N° 21.082 .
