@@ -1,0 +1,1 @@
+Segundo: Déjese constancia que, por razones impostergables de buen servicio, don Patricio Sandro Rojas Ramos debió asumir su designación en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
