@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de agosto de 2019, a don Francisco Javier López Díaz, cédula de identidad Nº 14.121.327-K, en el cargo de Subsecretario de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
