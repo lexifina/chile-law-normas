@@ -1,0 +1,2 @@
+1. Renuévanse como directores de la Empresa Nacional del Petróleo a doña Ana Beatriz Holuigue Barros, don Rodrigo Cristóbal Azócar Hidalgo y don Marcos Mauricio Varas Alvarado, en los cargos citados en el considerando 1 anterior, todos por un periodo de cuatro años, a contar del 2 de abril de 2019.
+2. Déjase presente que las designaciones renovadas en el numeral anterior del presente decreto supremo, por razones impostergables de buen servicio asumirán sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
