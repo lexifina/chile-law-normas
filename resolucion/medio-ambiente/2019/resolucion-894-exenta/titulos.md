@@ -1,0 +1,2 @@
+Primero. Apruébense las siguientes instrucciones de carácter específicas para la remisión de los informes de seguimiento relacionados al componente agua, y a los subcomponentes aguas superficiales, aguas subterráneas y aguas marinas:
+INSTRUCCIONES DE CARÁCTER ESPECÍFICAS PARA LA REMISIÓN DE LOS INFORMES DE SEGUIMIENTO RELACIONADOS AL COMPONENTE AGUA Y A LOS SUBCOMPONENTES AGUAS SUPERFICIALES, AGUAS SUBTERRÁNEAS Y AGUAS MARINAS
