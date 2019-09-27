@@ -1,0 +1,1 @@
+2º Déjese sin efecto a partir del 1 de octubre de 2019 el decreto supremo Nº 19, de 2013 , conjunto de los Ministerios de Hacienda y del Trabajo y Previsión Social, así como sus modificaciones, efectuadas por medio de los decretos supremos conjuntos Nº 72, de 2016, y Nº 108, de 2018, ambos de los Ministerios de Hacienda y del Trabajo y Previsión Social.
