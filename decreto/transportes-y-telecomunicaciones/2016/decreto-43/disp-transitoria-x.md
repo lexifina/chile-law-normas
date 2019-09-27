@@ -1,0 +1,1 @@
+Artículo transitorio.- Sin perjuicio de la fecha de entrada en vigencia de este decreto, a contar de la publicación de la resolución a que se refiere el artículo 2º, los cascos que se adecuen a la normativa podrán someterse al proceso de acreditación ante el Ministerio de Transportes y Telecomunicaciones.
