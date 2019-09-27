@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el artículo primero del decreto N° 164, de 2018, del Ministerio de Economía, Fomento y Turismo , en el sentido de sustituir la frase "para que en mi representación participe" por la siguiente frase "y al Ministro de Ciencia, Tecnología, Conocimiento e Innovación, para que en mi representación participen".
