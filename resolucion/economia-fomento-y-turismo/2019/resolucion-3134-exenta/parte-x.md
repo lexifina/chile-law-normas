@@ -1,0 +1,3 @@
+Por resolución exenta Nº 3.134, de 17 de septiembre de 2019, de esta Subsecretaría, se aprueban las bases generales de procedimiento, evaluación y selección de beneficiarios del "Programa de Apoyo Social para ex Trabajadores de la industria pesquera que hayan perdido su trabajo como consecuencia de la aplicación de la Ley N° 18.892, año 2019".
+El plazo para postular será de un mes a partir de la fecha de publicación de la presente resolución, de conformidad con el artículo 174 de la Ley General de Pesca y Acuicultura , conforme a los términos y condiciones señalados en la resolución extractada.
+El texto íntegro de la resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
