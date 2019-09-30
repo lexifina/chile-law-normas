@@ -1,0 +1,8 @@
+1. Declárese el Control Obligatorio de la plaga Polilla del Racimo, Lobesia botrana, el cual se aplicará a todas las variedades de la especie Vid (Vitis Vinifera), arándano (Vaccinium corymbosum), y ciruelo (Prunus domestica y Prunus salicina) en las actuales áreas reglamentadas y en aquellas que se generen según la definición de brote correspondiente.
+2. Que, en este contexto se establece la cuarentena y que el área regulada para el control obligatorio de la plaga Lobesia botrana en la Región del Maule, estará constituida por las áreas reglamentadas establecidas en resolución exenta N° 826, de 2019.
+3. Aplíquese la definición de brote consignada en el documento "Estrategia 2019-2020 Programa Nacional de Lobesia botrana", o su actualización.
+4. Defínase a la Región del Maule como área de supresión y contención de la plaga.
+5. Los Predios ubicados en las áreas reglamentadas deberán cumplir las regulaciones establecidas en el documento "Estrategia 2019-2020 del Programa Nacional Lobesia botrana".
+6. Aplíquense las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la resolución exenta N° 5.916, de 2016, del Servicio Agrícola y Ganadero, modificada por la resolución exenta N° 3.213, de 2017, y resolución exenta N° 6.810, de 28 de agosto de 2019, en forma inmediata.
+7. Deróguese la resolución exenta N° 824/2019, de esta Dirección Regional.
+8. Las Transgresiones o incumplimientos de las medidas que se disponen, serán sancionadas de acuerdo a lo dispuesto en el decreto ley N° 3.557, de 1980, sobre Protección Agrícola, y aplicada por la Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero.
