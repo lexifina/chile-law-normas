@@ -9,6 +9,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Anteproyecto": presentación previa de un proyecto de loteo, de edificación o de urbanización, en el cual se contemplan los aspectos esenciales relacionados con la aplicación de las normas urbanísticas y que una vez aprobado mantiene vigentes todas las condiciones urbanísticas del Instrumento de Planificación respectivo y de la Ordenanza General de Urbanismo y Construcciones consideradas en aquél y con las que éste se hubiera aprobado, para los efectos de la obtención del permiso correspondiente, durante el plazo que señala esta Ordenanza.
 "Arcada, Arquería": conjunto o serie de arcos de una construcción.
 "Area de extensión urbana": superficie del territorio ubicada al interior del límite urbano, destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
+"Área libre": Superficie del predio restante una vez aplicado el coeficiente de ocupación de suelo.
 "Area rural": territorio ubicado fuera del límite urbano.
 "Area urbana": superficie del territorio ubicada al interior del límite urbano, destinada al desarrollo armónico de los centros poblados y sus actividades existentes y proyectadas por el instrumento de planificación territorial.
 "Area verde": superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.
@@ -57,7 +58,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
 "Diseño universal": la actividad por la que se conciben o proyectan, desde el origen, entornos, procesos, bienes, productos, servicios, objetos, instrumentos, dispositivos o herramientas de forma que puedan ser utilizados por todas las personas o en su mayor extensión posible.
-"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.".
+"Distanciamiento": distancia mínima horizontal entre el deslinde del predio y el punto más cercano de la edificación, sin contar los elementos de techumbre en volado, aleros, vigas, jardineras o marquesinas.
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
@@ -90,7 +91,7 @@ a 100 personas.
 "Estudio de evacuación": evaluación de los sistemas de evacuación de una edificación en caso de emergencia, que garantice la salida de las personas, conforme a la carga de ocupación del proyecto, suscrito por un profesional especialista.
 "Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.
 "Estudio de seguridad": evaluación de las condiciones de seguridad que ofrece una construcción o un proyecto de construcción a sus posibles ocupantes, suscrito por un profesional competente.
-"Fachada": cualquiera de los paramentos exteriores de un edificio.
+"Fachada": cualquiera de los paramentos exteriores de un edificio.".
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 "Huella podotáctil": recorrido de pavimento con texturas en sobre relieve y contraste cromático respecto del pavimento circundante, destinada a guiar y/o alertar de los cambios de dirección o de nivel en una circulación peatonal.
@@ -123,7 +124,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Muro medianero": el que pertenece en común a los dueños de dos predios colindantes.
 "Muro soportante": aquel que forma parte de la estructura de un edificio y resiste una carga determinada, además de su propio peso.
 "Norma oficial": DEROGADO.
-"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).
+"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).".
 "Norma Técnica Oficial": la elaborada por el Instituto Nacional de Normalización, aprobada por decreto supremo.
 "Normas urbanísticas": todas aquellas disposiciones de carácter técnico derivadas de la Ley General de Urbanismo y Construcciones de esta Ordenanza y del Instrumento de Planificación Territorial respectivo aplicables a subdivisiones, loteos y urbanizaciones tales como, ochavos, superficie de subdivisión predial mínima, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o que afecten a una edificación tales como, usos de suelo, sistemas de agrupamiento, coeficientes de constructibilidad, coeficientes de ocupación de suelo o de los pisos superiores, alturas máximas de edificación, adosamientos, distanciamientos, antejardines, ochavos y rasantes, densidades máximas, exigencias de estacionamientos, franjas afectas a declaratoria de utilidad pública, áreas de riesgo y de protección, o cualquier otra norma de este mismo carácter, contenida en la Ley General de Urbanismo y Construcciones o en esta Ordenanza, aplicables a subdivisiones, loteos y urbanizaciones o a una edificación.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
@@ -169,7 +170,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Red vial básica": conjunto de vías existentes, que por su especial importancia para el transporte urbano, pueden ser reconocidas como tales en los instrumentos de planificación territorial.
 "Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.
 "Registro de la Ley Nº 20.296": el Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, tanto verticales como inclinados o funiculares, montacargas y escaleras o rampas mecánicas, creado por la ley Nº 20.296.
-"Registro de Proyectos Inmobiliarios" : Registro público y electrónico, contemplado en el artículo 7° quáter de la ley N° 18.168, implementado y mantenido por la Subsecretaría de Telecomunicaciones en su página web, para efectos de la inscripción de los proyectos inmobiliarios.
+"Registro de Proyectos Inmobiliarios": Registro público y electrónico, contemplado en el artículo 7° quáter de la ley N° 18.168, implementado y mantenido por la Subsecretaría de Telecomunicaciones en su página web, para efectos de la inscripción de los proyectos inmobiliarios.
 "Rehabilitación de un inmueble": recuperación o puesta en valor de una construcción, mediante obras y modificaciones que, sin desvirtuar sus condiciones originales, mejoran sus cualidades funcionales, estéticas, estructurales, de habitabilidad o de confort.
 "Remodelación de un inmueble": modificación interior o exterior de una construcción para adecuarla a nuevas condiciones de uso mediante transformación, sustracción o adición de elementos constructivos o estructurales, conservando los aspectos sustanciales o las fachadas del inmueble original.
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
@@ -180,7 +181,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Ruta accesible": parte de una vereda o de una circulación peatonal, de ancho continuo, apta para cualquier persona, con pavimento estable, sin elementos sueltos, de superficie homogénea, antideslizante en seco y en mojado, libre de obstáculos, gradas o cualquier barrera que dificulte el desplazamiento y percepción de su recorrido.
 "Saldo predial": sitio cuya superficie, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión predial mínima establecida en el Instrumento de Planificación Territorial respectivo.
 "Sector": DEROGADO.
-"Símbolo Internacional de Accesibilidad (SIA)": "Símbolo gráfico conforme a la NCh 3180, con silla de ruedas en blanco sobre un fondo azul, Pantone 294C.
+"Símbolo Internacional de Accesibilidad (SIA)": Símbolo gráfico conforme a la NCh 3180, con silla de ruedas en blanco sobre un fondo azul, Pantone 294C.
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
 "Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.
 "Sistema de Información Geográfica" (SIG): Herramienta informática que permite el manejo de información planimétrica georreferenciada en interacción con bases de datos asociadas.
