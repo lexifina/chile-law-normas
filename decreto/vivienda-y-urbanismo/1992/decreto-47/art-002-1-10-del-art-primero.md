@@ -39,44 +39,7 @@ f) Los inmuebles o zonas de conservación
 histórica, incluyendo la fundamentación de
 cada caso.
 2. Estudio de Factibilidad, para ampliar o dotar de agua potable y alcantarillado de aguas servidas y de aguas lluvias cuando corresponda, en relación con el crecimiento urbano proyectado.
-3. Ordenanza Local, que fijará las normas urbanísticas propias de este nivel de planificación territorial, relativas a:
-a) El límite urbano de sus centros poblados.
-b) Las vías estructurantes de la comuna en
-relación a las vías colectoras y de
-servicio, con sus respectivos anchos
-mínimos, líneas de edificación y franjas
-sujetas a expropiación; como asimismo, los
-anchos de las vías expresas y troncales si
-éstas hubieran sido definidas en la
-planificación regional o intercomunal en
-su caso.
-c) Zonificación o definición de subzonas en
-que se dividirá la comuna, en base a
-algunas de las siguientes normas
-urbanísticas: usos de suelo, sistemas de
-agrupamiento de las edificaciones,
-coeficientes de constructibilidad,
-coeficientes de ocupación de suelo o de
-los pisos superiores, alturas máximas de
-edificación, adosamientos,
-distanciamientos mínimos a los medianeros,
-antejardines, ochavos y rasantes;
-superficie de subdivisión predial mínima;
-densidades máximas, alturas de cierros,
-exigencias de estacionamientos según
-destino de las edificaciones; áreas de
-riesgo o de protección, señalando las
-condiciones o prevenciones que se deberán
-cumplir en cada caso, conforme a los
-artículos 2.1.17. y 2.1.18. de este mismo
-Capítulo.
-d) Zonas o inmuebles de conservación
-histórica, Zonas Típicas y Monumentos
-Nacionales, con sus respectivas reglas
-urbanísticas especiales.
-e) Exigencias de plantaciones y obras de
-ornato en las áreas afectas a declaración
-de utilidad pública.
+3. Ordenanza Local, que contendrá las disposiciones reglamentarias pertinentes a este nivel de planificación territorial.
 4. Planos, que expresen gráficamente los contenidos de la Ordenanza Local, a escala 1:20.000, 1:10.000, 1:5.000, 1:2.500 o a escalas adecuadas a las respectivas temáticas. Deberán también graficar con precisión los límites de los espacios públicos de la comuna y de las áreas que se propone declarar afectas a utilidad pública.
 No obstante lo dispuesto en el inciso segundo del artículo 2.1.9., los Planes Reguladores Comunales deberán incluir las disposiciones propias del Plan Regulador Intercomunal que afecten el respectivo territorio comunal, pudiendo precisarlas.
 Los planos que conformen el Plan Regulador Comunal, sus modificaciones o enmiendas, deberán llevar la firma del Alcalde, del Asesor Urbanista y del arquitecto director del estudio.
