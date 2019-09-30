@@ -1,0 +1,5 @@
+DESIGNA COMO SUBSECRETARIO DE REDES ASISTENCIALES A D. LUIS ARTURO ZÚÑIGA JORY
+Núm. 31.- Santiago, 19 de julio de 2019.
+Vistos:
+DS Nº 30, de 2019, Ministerio de Salud, que acepta renuncia voluntaria de Luis Castillo Fuenzalida al cargo de Subsecretario de Redes Asistenciales; artículo 32 Nº 7 de la Constitución Política de la República de Chile; ley Nº 19.937 publicada en el Diario Oficial del 24 de febrero de 2004; artículo Nº 40 del DFL Nº 1/2000, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; DFL Nº 4/2004 que fija la planta de personal para la Subsecretaría de Redes Asistenciales; artículo Nº 16 del DFL Nº 29/2004 que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo y resolución Nº 6, de 2019, de la Contraloría General de la República que fija normas sobre exención del trámite de toma de razón, de las materias de personal que se indican.
+Decreto:
