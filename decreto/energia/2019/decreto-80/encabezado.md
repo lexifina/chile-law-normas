@@ -1,0 +1,9 @@
+OTORGA A ELETRANS II S.A., CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER EL TRAMO 4 DE LA LÍNEA DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADA "VARIANTE CULIPRÁN NUEVA LÍNEA DE 1X220 KV ALTO MELIPILLA - RAPEL" EN LA REGIÓN METROPOLITANA, PROVINCIA DE MELIPILLA, COMUNAS DE MELIPILLA Y SAN PEDRO
+Núm. 80.- Santiago, 19 de agosto de 2019.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 13802 / ACC 2309059 / DOC 2001962/, de 2 de julio de 2019; lo dispuesto en los artículos 11º y 29º del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1, de 1982, del Ministerio de Minería, en adelante, Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en las leyes Nº 18.410 y Nº 20.402; en la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+1. Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 13802 / ACC 2309059 / DOC 2001962/, de 2 de julio de 2019, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880.
+2. Que, la resolución exenta Nº 25.866, de 9 de octubre de 2018, de la Superintendencia de Electricidad y Combustibles, acogió la petición de división de la solicitud de concesión eléctrica definitiva para el proyecto denominado "Variante Culiprán Nueva Línea de 1x220 kV Alto Melipilla -Rapel", presentada por Eletrans II S.A., con fecha 5 de julio de 2017.
+3. Que, la aceptación de la Superintendencia de Electricidad y Combustibles señalada en el considerando anterior, se efectuó de acuerdo a lo dispuesto en el artículo 29º de la Ley General de Servicios Eléctricos, dividiéndose materialmente la concesión solicitada en seis (6) tramos, correspondiendo el presente acto administrativo al "Tramo 4".
+Decreto:
