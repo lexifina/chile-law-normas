@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN Nº 6.223/2019 ESTABLECE PROGRAMA DE ACCIONES FITOSANITARIAS INMEDIATAS DE EMERGENCIA PARA EL CONTROL DE OPOGONA SACCHARI (BOJER) (LEPIDOPTERA: TINEIDAE) EN EL SENTIDO QUE INDICA
+Núm. 7.463 exenta.- Santiago, 26 de septiembre de 2019.
+Vistos:
+Lo dispuesto en la Ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; decreto ley Nº 3.557, de 1980, sobre Protección Agrícola; decreto Nº 112, de 2018, del Ministerio de Agricultura, que nombra al Director Nacional del Servicio Agrícola y Ganadero; las resoluciones exentas Nº 3.080, de 2003, que Establece Criterios de Regionalización en relación a las Plagas Cuarentenarias para el territorio de Chile; resoluciones exentas Nº 1.557, de 2014, que Establece exigencias para la autorización de Plaguicidas; resoluciones exentas Nº 981, de 2011, que Establece normas para viveros y depósitos de plantas; resoluciones exentas Nº 1.297, de 2007, que Establece normas para el ingreso de feromonas de monitoreo de plagas y resolución Nº 6.223, de 2019, que Establece programa de acciones fitosanitarias inmediatas de emergencia para el control de Opogona sacchari (Bojer), todas del Director Nacional del SAG, y resolución Nº 7, de 2019, de la Contraloría General de la República, sobre Exención al Trámite de Toma de Razón.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero, en adelante SAG, es la autoridad nacional encargada de proteger el patrimonio fitosanitario del país.
+2. Que, es alta la probabilidad que O. sacchari sea dispersada a otros sitios de producción, producto de venta de plantas infestadas, incluso sin indicios visibles y externos de su presencia.
+3. Que, se han detectado cuatro brotes confinados en depósitos de plantas de la Región de Arica y Parinacota, Atacama y Metropolitana de Santiago.
+4. Que, en virtud del estado de desarrollo de algunas de las especies hospedantes negativas, mediante inspección, ubicadas en lugares de producción positivos y a las condiciones climáticas preponderantes, supondrían una menor probabilidad de ser atacados por la polilla.
+5. Que se requiere un análisis, mediante el uso de modelos de nicho ecológico, del área potencial de riesgo al aire libre, que complementen y actualicen el análisis de riesgo de la plaga.
+Resuelvo:
