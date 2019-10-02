@@ -1,0 +1,5 @@
+I. Desígnase, a contar del 1 de julio de esta anualidad, y por el plazo de 3 años, de conformidad a lo dispuesto en el inciso 2º del artículo quincuagésimo séptimo de la ley Nº 19.882, a doña María Alejandra Grebe Noguera, cédula nacional de identidad Nº 7.981.808-9, como Directora de la Dirección de Educación Pública.
+II. Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+III. La remuneración de la persona nombrada será la que corresponda al grado 1C de la Escala Única de Sueldos, de conformidad a lo dispuesto en el DFL Nº 34, de 2017, ya individualizado.
+IV. La persona nombrada en el presente decreto tendrá derecho a percibir una asignación de Alta Dirección Pública de un 83%, de conformidad al decreto Nº 844, de 2018, del Ministerio de Hacienda.
+V. Impútese el gasto a la partida 09, capítulo 17, Programa 01, Subtítulo 21 Gastos en Personal, de la Dirección de Educación Pública del Presupuesto vigente del Ministerio de Educación.
