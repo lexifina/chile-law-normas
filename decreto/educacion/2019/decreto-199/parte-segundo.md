@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto, a contar de esta fecha, el decreto Nº389, de 2007, del Ministerio de Educación , que aprueba el reglamento que fija procedimiento para la elección de los representantes de los estudiantes en la Comisión Nacional de Acreditación.
