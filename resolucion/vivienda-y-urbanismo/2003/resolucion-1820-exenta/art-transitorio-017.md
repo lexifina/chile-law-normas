@@ -1,0 +1,1 @@
+Artículo 17º transitorio: Durante el año 2019 la recepción de postulaciones municipales en el Servicio de Vivienda y Urbanización para participar en el 29º Proceso de Selección de Proyectos tendrá como fecha de cierre el día martes 15 de octubre.
