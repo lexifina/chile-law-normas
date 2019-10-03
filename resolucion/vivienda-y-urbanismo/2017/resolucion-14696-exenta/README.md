@@ -1,6 +1,6 @@
 # Resolución 14696 EXENTA de 2017, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.229 EX. (V. Y U.) DE 2017, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, EN EL MARCO DEL PLAN DE DESCONTAMINACIÓN ATMOSFÉRICA, PARA LAS COMUNAS DE LA REGIÓN DE O'HIGGINS, COMO TAMBIÉN LAS COMUNAS DE TALCA Y MAULE, DE CHILLÁN Y CHILLÁN VIEJO, DE TEMUCO Y PADRE LAS CASAS, OSORNO Y DE COYHAIQUE, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL CUARTO PROCESO DE POSTULACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113191&idVersion=2018-02-16>
-- Date: 2018-02-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de febrero de 2018 (2018-02-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1113191&idVersion=2019-10-03>
+- Date: 2019-10-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de octubre de 2019 (2019-10-03))
 - Text layer: html
 - Units: full text (no article headings found)
