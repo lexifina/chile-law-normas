@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 14 de mayo de 2019, la renuncia voluntaria presentada por doña Magna de los Ángeles Vidal Muñoz, cédula de identidad N° 16.828.072-6, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región del Libertador General Bernardo O'Higgins, grado 5 de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2° Déjese establecido que doña Magna Vidal Muñoz no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
