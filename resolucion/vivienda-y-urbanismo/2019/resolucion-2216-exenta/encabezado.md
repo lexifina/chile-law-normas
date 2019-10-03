@@ -1,0 +1,13 @@
+MODIFICA EL LLAMADO 2019 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO SEGUNDO, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES DE VALPARAÍSO, LIBERTADOR GENERAL BERNARDO O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA Y METROPOLITANA
+Santiago, 27 de septiembre de 2019.- Hoy se resolvió lo que sigue:
+Núm. 2.216 exenta.
+Visto:
+1. El decreto supremo Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar y en especial lo dispuesto en su artículo 13º.
+2. La resolución exenta Nº 1.115 (V. y U.), de fecha 15 de mayo de 2019, correspondiente al Llamado 2019 a postulación para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en la modalidad regulada por su Capítulo Segundo, de la atención a Condominios de Viviendas Sociales, para las regiones de Valparaíso, del Libertador General Bernardo O'Higgins, del Maule, del Biobío, de Araucanía y Metropolitana de Santiago. Fija condiciones para su aplicación, el monto de recursos disponibles y su forma de distribución para cada región.
+3. La resolución exenta Nº 1.792 (V. y U.), de fecha 8 de agosto de 2019, que modifica el Llamado 2019 a postulación para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en la modalidad regulada por su Capítulo Segundo, de la atención a Condominios de Viviendas Sociales, para las regiones de Valparaíso, del Libertador General Bernardo O'Higgins, del Maule, del Biobío, de Araucanía y Metropolitana de Santiago.
+4. La resolución exenta Nº 1.697 (V. y U.), de fecha 21 de agosto de 2019, que modifica la resolución exenta Nº 152, de 2019, del Ministerio de Vivienda y Urbanismo, y
+Considerando:
+a) La necesidad de incorporar al llamado a las regiones de Arica y Parinacota, Antofagasta, Atacama, Ñuble, Los Ríos y Los Lagos y de aumentar el programa de subsidios disponible en las regiones de Valparaíso, Libertador General Bernardo O'Higgins, Maule, Biobío y Araucanía, como consecuencia de la modificación presupuestaria realizada mediante la resolución exenta indicada en el Visto 4;
+b) La necesidad de posibilitar la atención de los condominios sociales emplazados en polígonos seleccionados por el Programa de Recuperación de Barrios a partir de 2014 y no únicamente aquellos correspondientes al período 2014-2018;
+c) La necesidad de ampliar los plazos para definir y sancionar los factores regionales de prelación, correspondientes al segundo proceso de selección, dicto la siguiente
+Resolución:
