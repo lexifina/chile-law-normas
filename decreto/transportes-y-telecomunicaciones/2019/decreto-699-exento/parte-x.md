@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQK-53, para la comuna de Mulchén, Región del Biobío, por renuncia de su titular, Agrupación Cultural y Social Eben Ezer, RUT N° 65.028.503-4, de conformidad con lo dispuesto en el artículo 23° de la Ley.
