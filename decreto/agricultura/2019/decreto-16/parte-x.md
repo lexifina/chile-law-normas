@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 9 de agosto de 2019, la renuncia presentada por don Ricardo Mege Rivas, RUT Nº 7.733.687-7, a su cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don Ricardo Mege Rivas no se encuentra sometido a Sumario Administrativo.
