@@ -1,0 +1,1 @@
+Segundo: Por razones impostergables de buen servicio, la persona nombrada en el cargo asumirá sus funciones el día 3 de junio de 2019, sin esperar su total tramitación, de conformidad con lo dispuesto por el artículo 16 de la ley N° 18.834.
