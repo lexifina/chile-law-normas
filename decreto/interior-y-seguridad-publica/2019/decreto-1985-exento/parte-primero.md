@@ -1,0 +1,4 @@
+Artículo primero: Dispóngase el siguiente orden de subrogación, en el cargo de Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior y Seguridad Pública, en caso de ausencia o impedimento del titular:
+1.- María Paz Troncoso Pulgar, cédula nacional de identidad N° 12.079.147-8, Directivo grado 3 de la EUS, Jefa de la División de Desarrollo Regional de la Subsecretaría de Desarrollo Regional y Administrativo.
+2.- María Eugenia Martínez Bolzoni, cédula nacional de identidad N° 9.008.500-K, Directivo grado 3 de la EUS, Jefa de la División de Modernización y Reforma Administrativa de la Subsecretaría de Desarrollo Regional y Administrativo.
+3.- Pilar Alejandra Gema Cuevas Mardones, cédula nacional de identidad N° 9.065.357-1, Directivo grado 3 de la EUS, Directivo, grado 3° de la EUS, Jefa de la División de Municipalidades de la Subsecretaría de Desarrollo Regional y Administrativo.
