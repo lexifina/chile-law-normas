@@ -1,0 +1,8 @@
+NOMBRA A DON CARLOS DAMIÁN AZÓCAR CABELLO EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN DE LA REGIÓN DEL MAULE
+Núm. 179.- Santiago, 4 de junio de 2019.
+Visto:
+Lo dispuesto en los artículos 32 N° 10 y 35 de la Constitución Política de la República; en la ley N° 18.956, que Reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto supremo N° 150, de 2019, del Ministerio de Educación; en el oficio ord. N° 562, de 27 de mayo de 2019, del Intendente de la Región del Maule, dirigido a la señora Ministra de Educación, enviando la propuesta formal de la terna; y en las resoluciones N°s. 1.600, de 2008 y 6, de 2019, ambas de la Contraloría General de la República, y
+Considerando:
+Que, mediante decreto supremo N° 150, de 3 de mayo de 2019, se aceptó la renuncia voluntaria presentada por don Jaime Alex Suárez Parra, a contar del 1° de mayo de 2019, al cargo de Secretario Regional Ministerial de Educación de la Región del Maule;
+Que, en razón de lo anterior, debe ser nombrado un nuevo Secretario Regional Ministerial de Educación de la Región del Maule.
+Decreto:
