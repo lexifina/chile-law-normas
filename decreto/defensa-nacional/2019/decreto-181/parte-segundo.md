@@ -1,0 +1,1 @@
+Artículo segundo: Derógase, a partir de la entrada en vigencia del reglamento aprobado en el artículo primero de este decreto, el decreto supremo EMDN. DEAG. Nº 1.315, de 1981, del Ministerio de Defensa Nacional, Reglamento de Pasajes, Fletes y Carga para las Fuerzas Armadas.
