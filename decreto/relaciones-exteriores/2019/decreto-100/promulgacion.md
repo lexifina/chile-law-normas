@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Carolina Valdivia Torres, Ministra de Relaciones Exteriores Subrogante.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- José Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a US. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.

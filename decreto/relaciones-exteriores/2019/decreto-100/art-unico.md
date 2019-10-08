@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asociación Económica Integral entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia, suscrito en Santiago, Chile, el 14 de diciembre de 2017, cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
