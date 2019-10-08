@@ -1,0 +1,4 @@
+1° Nómbrase, a contar del 27 de junio de 2019, a don Ignacio Andrés Malig Meza, RUN N° 13.818.096-4 y hasta el 27 de junio de 2022, en el cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena, en calidad de titular, grado 2° de la Escala Única de Remuneraciones de dicha repartición.
+2° Por razones de buen servicio, el nombramiento de don Ignacio Andrés Malig Meza producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3° El Sr. Ignacio Andrés Malig Meza tendrá derecho a percibir una asignación de alta dirección pública ascendente al 72%.
+4° El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-06-01, Subtítulo 21 "Gastos de Personal" del Presupuesto de la Corporación Nacional de Desarrollo Indígena.
