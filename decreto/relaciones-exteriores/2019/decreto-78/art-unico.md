@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Inversiones entre el Gobierno de la República de Chile y el Gobierno de la Región Administrativa Especial de Hong Kong de la República Popular China, suscrito en Lima, Perú, el 18 de noviembre de 2016, cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
