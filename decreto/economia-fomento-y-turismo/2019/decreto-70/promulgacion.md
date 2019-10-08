@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Marcela Cubillos Sigall, Ministra de Educación.- Antonio Walker Prieto, Ministro de Agricultura.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Ignacio Guerrero Toro, Subsecretario de Economía y Empresas de Menor Tamaño.
