@@ -1,0 +1,5 @@
+NOMBRA A DON RICARDO SENN CANARIO EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE AGRICULTURA, REGIÓN DE LA ARAUCANÍA
+Núm. 17.- Santiago, 14 de agosto de 2019.
+Visto:
+Los artículos 32, N° 10, y 35 de la Constitución Política de la República; el DFL N° 294, de 1960, del Ministerio de Hacienda, Establece Funciones y Estructura Ministerio de Agricultura; el DFL N° 29, de 2004, del Ministerio de Hacienda, que fijó texto refundido, coordinado y sistematizado de la ley N° 18.834; el DFL N° 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el decreto N° 16, de 2019, del Ministerio de Agricultura, que acepta la renuncia voluntaria de don Ricardo Mege Rivas al cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía; el oficio reservado N° 1551, de 2019, de la Intendencia Regional de la Araucanía, que informa terna para designación del cargo de Secretario Regional Ministerial de Agricultura, de esa región, y la resolución N° 6, de 2019, de la Contraloría General de la República.
+Decreto:
