@@ -1,0 +1,4 @@
+1.- Acéptase a contar del 3 de mayo de 2019, la renuncia voluntaria de don Cristián Trucco Campos, cédula nacional de identidad Nº 13.549.558-1, al cargo de Secretario Regional Ministerial de Energía de la Región de Ñuble y déjese establecido que no se encuentra sometido a proceso disciplinario.
+2.- Nómbrase a contar del 24 de mayo de 2019, a don Enrique Rivas Rivas, cédula nacional de identidad Nº 15.159.110-8, Ingeniero Civil, como Secretario Regional Ministerial de Energía de la Región de Ñuble, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Chillán.
+3.- Déjase presente que por razones impostergables de buen servicio, don Enrique Rivas Rivas asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+4.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
