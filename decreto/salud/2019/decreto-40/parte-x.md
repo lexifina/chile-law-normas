@@ -1,0 +1,1 @@
+1°. Acéptase la renuncia voluntaria presentada por D. Mauricio Vergara Cohn, RUN N°11.624.853-0, al cargo de Director del Centro de Referencia de Salud de Maipú, grado 1° EUS, a contar del 24 de septiembre de 2019.
