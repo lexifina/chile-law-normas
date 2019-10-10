@@ -1,0 +1,4 @@
+1. Efectúese consulta ciudadana en relación a la declaratoria de ZT del entorno de la Isla de Aucar, comuna de Quemchi, provincia de Chiloé, Región de Los Lagos, en los términos planteados en el motivo 7.
+2. Publíquese en la página web del CMN, www.monumentos.cl, la información relevante relativa al procedimiento de declaratoria de ZT del entorno de la Isla de Aucar, comuna de Quemchi, provincia de Chiloé, Región de Los Lagos, que sea necesaria para la adecuada realización del procedimiento de consulta señalado en el punto resolutivo anterior.
+3. Publíquese avisos insertos en un medio de prensa de circulación local, y de otros medios de comunicación social que se estimare pertinentes, a fin de avalar la divulgación efectiva de lo resuelto en la presente resolución.
+4. Publíquese la presente resolución en el Diario Oficial.
