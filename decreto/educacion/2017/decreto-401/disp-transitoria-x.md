@@ -1,0 +1,1 @@
+Artículo transitorio: Mientras el registro público de certificación de acciones formativas de que trata el párrafo 2º del título III del reglamento, no se encuentre operativo, la resolución que conceda la certificación bastará para que las instituciones ejecuten de las acciones formativas que le fueron certificadas.
