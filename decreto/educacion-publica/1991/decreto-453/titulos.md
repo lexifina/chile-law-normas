@@ -5,10 +5,10 @@ TITULO II ASPECTOS PROFESIONALES
 PARRAFO I Funciones Profesionales
 PARRAFO II Año Laboral Docente y Año Escolar.
 PARRAFO III Formación Derogado.-
-PARRAFO IV Perfeccionamiento
-PARRAFO V Acreditación
-PARRAFO VI Registro Público
-PARRAFO VII Del procedimiento para aplicar las sanciones del
+PARRAFO IV Perfeccionamiento Derogado
+PARRAFO V Acreditación Derogado
+PARRAFO VI Registro Público Derogado
+PARRAFO VII Del procedimiento para aplicar las sanciones del artículo 12 bis DFL Nº 1, de 1996 de Educación. - Derogado
 PARRAFO VIII Becas para Perfeccionamiento
 PARRAFO IX Participación
 PARRAFO X Autonomía Profesional
