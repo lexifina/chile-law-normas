@@ -1,0 +1,6 @@
+Nómbrase, a contar del 29 de abril de 2019, a don Helmuth Salustiano Palma Oyarzo, cédula nacional de identidad Nº 16.049.019-5, Ingeniero en Administración de Empresas, como Secretario Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región de Los Ríos, grado 4º EUS, de la planta del personal de Directivos de Exclusiva Confianza, de la Subsecretaría de las Culturas y las Artes.
+Déjase constancia que el funcionario Helmuth Salustiano Palma Oyarzo, por razones impostergables de buen servicio, asumió sus funciones con fecha 29 de abril de 2019, sin esperar la total tramitación de este decreto.
+Déjase constancia que el funcionario individualizado cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+Se adjuntan antecedentes para dar cumplimiento con los artículos 12º y 13º del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo.
+Tendrá derecho a percibir asignación profesional por su título de Ingeniero en Administración de Empresas, conforme al artículo 19 de la ley Nº 19.185.
+Impútese el gasto que demande este decreto al Subtítulo 21 (Gastos en Personal), del Presupuesto para el año 2019, de la Subsecretaría de las Culturas y las Artes.
