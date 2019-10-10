@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto la resolución exenta Nº 10.394, de 2001, del Ministerio de Educación , que reglamenta artículo 12 bis del decreto con fuerza de ley Nº 1, de 1996, agregado por el artículo 12 de la ley Nº 19.715.
