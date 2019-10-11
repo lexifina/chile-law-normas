@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Peralillo, Región del Libertador General Bernardo O'Higgins, señal distintiva XQC-542, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era sociedad Sistemas Electrónicos y Comerciales Limitada, RUT Nº 76.040.207-9.
