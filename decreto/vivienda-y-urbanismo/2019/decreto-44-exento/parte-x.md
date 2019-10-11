@@ -1,0 +1,4 @@
+1º.- Modifícase el programa de expropiación para ejecutar el Proyecto de Mejoramiento de Interconexión Vial Eje Monseñor Escrivá de Balaguer - República, en la comuna de Machalí, en la Región del Libertador General Bernardo O'Higgins, en el sentido de actualizar la superficie a expropiar del lote Nº 4, según plano "Expropiación adicional mejoramiento interconexión vial. Eje M.E. Balaguer República - comuna de Machalí", aprobado por Serviu del Libertador General Bernardo O'Higgins, así como el propietario aparente del referido lote, por lo que se sustituye la tabla contenida en el resuelvo Nº 1 del DS Nº 53 (V. y U.) de 7 de septiembre de 2018 , por la siguiente:
+.
+Superficie aproximada total a expropiar: 406,39 metros cuadrados.
+2º.- El presente decreto será publicado en el Diario Oficial y en un periódico de la Provincia de Cachapoal, de la Región del Libertador Bernardo O'Higgins, si lo hubiere.
