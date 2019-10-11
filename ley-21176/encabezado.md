@@ -1,0 +1,4 @@
+LEY NÚM. 21.176
+OTORGA A LOS PROFESIONALES DE LA EDUCACIÓN TITULARES DE UNA DOTACIÓN DOCENTE LA TITULARIDAD DE LAS HORAS DE EXTENSIÓN EN CALIDAD DE CONTRATA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
