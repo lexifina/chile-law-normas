@@ -1,0 +1,1 @@
+Segundo. Déjase sin efecto la resolución exenta Nº 1.489, de 2017, del Sr. Director del Trabajo de la época, que fijó la estructura, objetivos y funciones del Departamento de Atención de Usuarios, y toda Resolución, Orden de Servicio, Circular o cualquier otra Norma interna que fuere contraria a lo dispuesto en el presente acto administrativo.
