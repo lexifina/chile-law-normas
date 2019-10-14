@@ -1,0 +1,1 @@
+"Artículo único.- Institúyese el 15 de agosto de cada año como el "Día del Rock Chileno". Para este efecto, y con el objeto de resaltar este importante estilo musical, se podrán programar y desarrollar actividades de diversa índole tanto a nivel nacional como local.".
