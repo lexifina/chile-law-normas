@@ -1,0 +1,1 @@
+Artículo tercero: Los/as funcionarios/as que ejerzan los cargos singularizados precedentemente, deberán dar cumplimiento a los deberes contenidos en la ley Nº 20.730, así como en su reglamento y, a las demás disposiciones que sobre la materia se impartan.
