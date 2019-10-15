@@ -1,0 +1,1 @@
+Segundo: Deja constancia que en todo lo no modificado rige plenamente lo dispuesto en el decreto Nº 15, de 9 de octubre de 2018, del Ministerio de Desarrollo Social, Subsecretaría de Evaluación Social, y su respectivo alcance contenido en el oficio Nº 27.156, de fecha 31 de octubre de 2018 de la Contraloría General de la República.
