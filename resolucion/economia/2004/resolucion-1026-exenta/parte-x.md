@@ -1,1 +1,0 @@
-Por resolución exenta Nº1.026, de 14 de abril 2004, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA LANDES S.A. para ampliar actividades pesqueras extractivas con la nave "Don Tito", en el área marítima de la V a X Regiones, con cerco, por fuera del área de reserva artesanal, donde podrá capturar el recurso Jibia.
