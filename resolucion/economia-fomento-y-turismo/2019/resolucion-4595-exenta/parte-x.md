@@ -1,0 +1,2 @@
+Por resolución exenta número 4.595, de 3 de octubre de 2019, de este Servicio, se ha declarado zonificación en la categoría de zona libre de ISA otros HPR a las Agrupaciones de Concesiones de Salmónidos que indica.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
