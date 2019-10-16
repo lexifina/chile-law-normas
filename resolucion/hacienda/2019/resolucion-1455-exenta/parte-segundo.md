@@ -1,0 +1,1 @@
+Segundo: Dicha delegación de facultad se ajustará a lo dispuesto en el artículo 41 letra d), del DFL Nº 1-19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, y en todo lo previsto por la ley Nº 19.880.
