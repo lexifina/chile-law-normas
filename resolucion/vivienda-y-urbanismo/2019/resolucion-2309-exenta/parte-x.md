@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta N° 1.925 (V. y U.), de 2019 , en el sentido de agregar en el resuelvo 4. la siguiente oración:
+"Asimismo, los postulantes deberán tener un ingreso mínimo mensual promedio de 7 Unidades de Fomento y éste no podrá exceder de 40 Unidades de Fomento, según su valor vigente al último día del mes anterior al del periodo de postulación. Por cada integrante del núcleo familiar que supere a tres personas, el ingreso máximo mensual del grupo familiar se incrementará en 8 Unidades de Fomento.".
+2. Establécese que la resolución exenta N° 1.925 (V. y U.), de 2019, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
