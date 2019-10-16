@@ -1,0 +1,5 @@
+1. Nómbrese Integrantes de Comisión Evaluadora encargados de aplicar variables y criterios de evaluación, conformada por el Sr. Seremi de Vivienda y Urbanismo, el Sr. Director de Serviu, el Jefe del Dpto. Técnico Serviu, el Jefe de Dpto. de Planes y Programas, el encargado PPPF Serviu y la encargada de Condominios Sociales, o el subrogante de cada uno de los integrantes de la Comisión Evaluadora.
+2.- Establézcanse los siguientes criterios y escala de puntuación a considerar para la variable "Factores de Relevancia Regional" de acuerdo a lo indicado en el resuelvo Nº 1 letra c) de la Res. Ex. Nº 1.792, de fecha 8 de agosto de 2019, mediante los cuales la Comisión Evaluadora deberá valorar los proyectos que resultaren aprobados por Serviu O'Higgins, en el proceso de selección de los llamados.
+Se entenderán como Conjunto de Interés Regional, aquellas copropiedades que se ajusten a las variables priorizadas y que sean sancionadas a través de la Res. Ex. Nº 579 de fecha 11 de julio de 2019, de la Seremi Minvu O'Higgins.
+3.- Publíquese, la presente resolución en el Diario Oficial.
+4.- Dese copia a los integrantes de la Comisión de la presente resolución exenta.
