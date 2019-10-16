@@ -1,0 +1,5 @@
+I. Nómbrese a don Daniel Enrique Rodríguez Morales, Cédula Nacional de Identidad Nº 16.126.777-5, en calidad de titular, en el cargo de Secretario Ejecutivo de la Agencia de Calidad de la Educación, Grado 1º C de la Escala Única de Sueldos de la Planta Directiva, de Primer Nivel Jerárquico de Alta Dirección Pública.
+II. Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones a contar del día 26 de agosto de 2019, sin esperar la total tramitación del presente decreto.
+III. En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años contados desde la fecha señalada anteriormente, sin perjuicio de la facultad de renovarlo en los términos previstos en el precepto citado.
+IV. Tendrá derecho a un 85% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 1.715, de 2012, del Ministerio de Hacienda.
+V. Páguese las remuneraciones correspondientes con cargo a los fondos de la Agencia de Calidad de la Educación, contemplados en la Ley de Presupuestos del Sector Público vigente año 2019.
