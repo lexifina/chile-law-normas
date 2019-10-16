@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Intendente Regional de Los Ríos, Alonso Pérez de Arce Carrasco, Gobernador Provincial del Ranco.- Eduardo Berger Silva, Seremi de Bienes Nacionales Región de Los Ríos.
