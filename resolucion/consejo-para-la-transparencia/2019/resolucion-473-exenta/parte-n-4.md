@@ -1,0 +1,1 @@
+4º Notifíquese por la Unidad de Desarrollo y Gestión de Personas esta resolución, a todos los funcionarios y funcionarias del Consejo, dentro del plazo de 10 días hábiles contado desde su total tramitación, sin perjuicio de su publicación en la intranet de este órgano.

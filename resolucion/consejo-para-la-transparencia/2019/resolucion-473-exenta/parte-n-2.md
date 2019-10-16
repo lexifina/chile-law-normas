@@ -1,0 +1,1 @@
+2º Publíquese el presente Reglamento de funcionamiento del Sistema de Videovigilancia en el Diario Oficial, conforme a lo dispuesto en el artículo 48, letra b), de la ley Nº 19.880 de Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado.
