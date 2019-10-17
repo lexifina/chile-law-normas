@@ -1,0 +1,2 @@
+Acéptese a contar del 28 de agosto de 2019 la renuncia voluntaria de don Omar Alfredo Farías Castillo (RUN 16.874.756-K), a su cargo como Secretario Regional Ministerial de la Región de Antofagasta, grado 4° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Antofagasta.
+Se deja constancia que don Omar Alfredo Farías Castillo, no se encuentra sujeto a Investigación Sumaria ni Sumario Administrativo.
