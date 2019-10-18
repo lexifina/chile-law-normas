@@ -1,0 +1,5 @@
+1° Nómbrase, a contar de la fecha del presente decreto, a don Daniel Eliseo Solís Igor, cédula de identidad N° 10.020.672-2, en el cargo de Rector del Centro de Formación Técnica Estatal de la Región de Antofagasta, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de cuatro (4) años.
+2° El rector individualizado precedentemente, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha de su nombramiento, sin esperar la total tramitación del presente decreto.
+3° De conformidad con lo dispuesto en el artículo 68 de la ley N° 10.336, Orgánica Constitucional de la Contraloría General de República, el rector antes designado deberá rendir fianza de fidelidad funcionaria, dentro del plazo de 120 días contados desde la total tramitación del presente decreto.
+4° Déjese establecido que la renta del rector corresponderá a la indicada en el artículo 24, del DFL N° 16, de 2017, ya individualizado.
+5° Impútese el gasto que irroga el presente decreto al presupuesto del Centro de Formación Técnica de la Región de Antofagasta.
