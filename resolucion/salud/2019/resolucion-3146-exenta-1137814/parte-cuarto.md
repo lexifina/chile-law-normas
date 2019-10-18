@@ -1,0 +1,1 @@
+Cuarto: Téngase presente que la presente resolución forma parte integrante de la resolución exenta Nº 2.544, de fecha 15 de junio de 2016 y sus posteriores modificaciones, rectificaciones y complementaciones, manteniéndose vigente estas en todo aquello que no ha sido modificado con la dictación de la presente resolución.
