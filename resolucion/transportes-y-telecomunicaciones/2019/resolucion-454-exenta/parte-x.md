@@ -1,0 +1,6 @@
+1°. Prorróguese la vigencia de la resolución exenta N° 124, de 2006 , modificada por resoluciones exentas N° 2, N° 54 y N° 73, todas de 2007, resolución exenta N° 86, de 2008, y las resoluciones exentas N° 84, N° 288, N° 343, de 2009, N° 185, N° 288, de 2010, N° 165, de 2011, N° 208 y 278 de 2012, la resolución exenta N° 402, de 2014, la resolución exenta N° 340, de 2016, modificada por la resolución exenta N° 5, de 2017, y la resolución exenta N° 542, de 2018, todas de esta Secretaría Regional Ministerial, a partir del 1° de octubre de 2019 y hasta el 30 de septiembre de 2020, ambas fechas inclusive.
+2°. Modifíquese el calendario de restricción vehicular establecido en el numeral 1° de la resolución exenta N° 124, de 2006, por el siguiente, quedando afecto a un dígito en el horario de restricción vehicular a partir de las 9:30 horas hasta las 18:00 horas, y que corresponderá al último dígito de su placa patente única:
+.
+.
+3°. Exceptúase de las prohibiciones anteriores a los vehículos que circulen en la condición de fuera de servicio o servicio especial en viajes que no signifiquen transporte público de pasajeros, debiendo estos últimos portar letrero que así lo indique.
+4°. En todo lo demás se mantiene vigente la resolución exenta N° 124, de 2006, de esta Secretaría Regional Ministerial.
