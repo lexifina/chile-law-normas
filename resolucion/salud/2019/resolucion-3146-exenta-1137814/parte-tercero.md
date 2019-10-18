@@ -1,0 +1,5 @@
+Tercero: Modifíquese resolución exenta Nº 2.544, de fecha 15 de junio de 2016, punto Nº 3, que delega funciones a los funcionarios que se indican y que son encargados de Oficinas Comunales en el siguiente sentido:
+A) Revóquese y déjese sin efecto las funciones delegadas en la resolución indicada respecto de los siguientes encargados de Oficinas Comunales:
+- Don Juan Mariano Zapata González, RUN 6.767.9000-8, grado 15, Inspector de Saneamiento, funcionario de la Secretaría Regional Ministerial de Salud del Maule, Oficina Comunal de San Javier y Villa Alegre.
+- Don Luis Claudio Tapia Soto, RUN 6.810.087-9, Inspector de Saneamiento, funcionario de la Secretaría Regional Ministerial de Salud del Maule, Oficina Comunal de Parral.
+B) Modifíquese la resolución indicada en el sentido que a contar de la fecha del presente Acto Administrativo, las Oficinas Comunales de San Javier, Villa Alegre y Parral quedarán sujetas a la dependencia administrativa y jerárquica del Jefe de la Oficina Provincial de la comuna y ciudad de Linares, don Víctor Garcés Coronado.
