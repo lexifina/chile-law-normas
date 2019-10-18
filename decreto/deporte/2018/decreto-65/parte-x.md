@@ -1,0 +1,2 @@
+1º.- Reconócese a don Renato Gabriel Palma González, cédula nacional de identidad Nº 12.487.838-1, la calidad de funcionario de hecho, Grado 1C de la E.U.S., de la planta directiva del Instituto Nacional de Deportes de Chile, de primer nivel jerárquico, a contar del 2 de abril de 2018 y hasta el 5 de abril del mismo año.
+2º.- Publíquese, la presente resolución en el banner Gobierno Transparente en la página web de este Ministerio.
