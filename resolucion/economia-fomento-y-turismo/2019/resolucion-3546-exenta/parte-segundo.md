@@ -1,0 +1,1 @@
+Artículo segundo: Deróguese la resolución administrativa exenta N° 3.507, de 21 de noviembre de 2018 , de este origen, que Aprobó las Políticas de Riesgos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
