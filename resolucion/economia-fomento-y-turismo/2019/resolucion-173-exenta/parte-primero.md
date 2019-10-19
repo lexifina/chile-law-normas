@@ -1,10 +1,10 @@
-Primero: Se acogen las solicitudes de las siguientes empresas o corporaciones por cumplirse a su respecto los supuestos que contempla el artículo 362 del Código del Trabajo , según se motivó en los respectivos considerandos del presente acto, por lo que sus trabajadores no podrán ejercer el derecho a huelga por el plazo de dos años contados desde la notificación del presente acto:
+Primero: Se acogen las solicitudes de las siguientes empresas o corporaciones por cumplirse a su respecto los supuestos que contempla el artículo 362 del Código del Trabajo, según se motivó en los respectivos considerandos del presente acto, por lo que sus trabajadores no podrán ejercer el derecho a huelga por el plazo de dos años contados desde la notificación del presente acto:
 . Aguas Andinas S.A.
 . Aguas de Antofagasta S.A.
 . Aguas Cordillera S.A.
 . Aguas del Valle S.A.
 . Aguas Manquehue S.A.
-. BBC S.A.
+. BCC S.A.
 . Empresa de Servicios Sanitarios de Los Lagos S.A.
 . Essbio S.A.
 . Esval S.A.
@@ -45,13 +45,13 @@ Primero: Se acogen las solicitudes de las siguientes empresas o corporaciones po
 . Transmisora Eléctrica del Norte S.A.
 . Sistema de Transmisión del Norte STN S.A.
 . Sistema de Transmisión del Sur S.A.
-. Empresas Casco S.A.
+. Empresas Gasco S.A.
 . Gas Sur S.A.
 . Gasmar S.A.
 . Metrogas S.A.
 . Intergas S.A.
 . Sociedad GNL Mejillones S.A.
-. Sociedad GNL Quintero S.A.
+. GNL Quintero S.A.
 . Andes Operaciones y Servicios S.A.
 . Gasoducto Norandino S.p.A.
 . Sociedad Nacional de Oleoductos S.A.
@@ -59,7 +59,6 @@ Primero: Se acogen las solicitudes de las siguientes empresas o corporaciones po
 . Centro de Diálisis Araucanía Ltda.
 . Centro de Diálisis Osmodial Ltda.
 . Centro Renal S.p.A.
-. Diálisis Colina S.A.
 . Nephrocare Chile S.A.
 . Servicios Médicos Iquique S.A.
 . Sociedad de Diálisis del Maule Ltda.
