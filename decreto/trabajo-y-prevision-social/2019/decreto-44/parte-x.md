@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 29 de julio de 2019, la renuncia voluntaria presentada por doña Paola Beatriz del Carmen Vidal Vergara, RUT 10.441.700-0, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana, grado 4 de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2º Déjese establecido que doña Paola Vidal Vergara no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
