@@ -1,0 +1,1 @@
+Apruébase, a partir del 15 de octubre 2019, la enmienda 4 a la Edición 1 de la DAN 92 Volumen II "Regla de operación para operaciones no comerciales - Aeronaves grandes, aeronaves equipadas con motor turbina y operación de la aviación corporativa".
