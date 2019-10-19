@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de División del Ejército, señor Javier Iturriaga del Campo, cédula nacional de identidad Nº 9.362.159-K.
