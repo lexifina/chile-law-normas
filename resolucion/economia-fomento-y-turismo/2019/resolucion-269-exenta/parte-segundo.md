@@ -1,0 +1,1 @@
+Segundo: Se elimina la referencia a la empresa Diálisis Colina S.A., del artículo primero de la resolución Nº 173 , de 31 de julio de 2019, del Ministerio de Economía, Fomento y Turismo, suscrita conjuntamente por los Ministros de Defensa Nacional y del Trabajo y Previsión Social.
