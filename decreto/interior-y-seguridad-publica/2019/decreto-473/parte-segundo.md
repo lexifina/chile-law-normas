@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al Contralmirante, señor Juan Andrés de la Maza Larraín, cédula nacional de identidad N° 7.025.884-6.
