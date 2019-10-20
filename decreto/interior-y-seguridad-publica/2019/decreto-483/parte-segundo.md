@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de Brigada, señor Patricio Mericq Guilá, cédula nacional de identidad Nº 7.689.765-4.
