@@ -1,0 +1,1 @@
+Artículo primero: Declárase estado de excepción constitucional de emergencia, como zona afectada, la comuna de Punta Arenas, de la Región de Magallanes y la Antártica Chilena, por un plazo de 15 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.415 .
