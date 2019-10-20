@@ -1,0 +1,1 @@
+Artículo segundo: Ratifíquese, para todo el territorio de la Región Metropolitana, la designación del General de División del Ejército, señor Javier Iturriaga del Campo, como Jefe de la Defensa Nacional.
