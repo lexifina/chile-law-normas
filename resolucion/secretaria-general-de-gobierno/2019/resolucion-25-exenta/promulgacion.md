@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Cecilia Pérez Jara, Ministra Secretaria General de Gobierno.- Alfredo Moreno Charme, Ministro de Obras Públicas.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Juan Carlos Jobet Eluchans, Ministro de Energía.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
