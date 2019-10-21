@@ -1,0 +1,1 @@
+Artículo primero: Declárase estado de excepción constitucional de emergencia, como zona afectada, las comunas de Copiapó, Caldera y Vallenar, de la Región de Atacama, por un plazo de 15 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.415 .
