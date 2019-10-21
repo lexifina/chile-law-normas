@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de Brigada, señor Rodrigo Valdivia Concha, cédula nacional de identidad Nº 9.743.174-4.
