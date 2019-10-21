@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de División, señor Juan Carlos Henríquez Barrera, cédula nacional de identidad Nº 8.532.084-K.
