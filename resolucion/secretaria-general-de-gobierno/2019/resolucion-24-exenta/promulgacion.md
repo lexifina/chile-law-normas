@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Cecilia Pérez Jara, Ministra Secretaria General de Gobierno.- Marcela Cubillos Sigall, Ministra de Educación.- Alfredo Moreno Charme, Ministro de Obras Públicas.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
