@@ -1,0 +1,2 @@
+Por resolución exenta número 4.602, de fecha 4 de octubre de 2019, de este Servicio, se estableció el Procedimiento ante contingencias para mitigar posibles efectos ambientales adversos en áreas de reservas marinas y zonas aledañas a estas.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
