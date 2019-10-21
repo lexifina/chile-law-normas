@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de Brigada Aérea (A), señor Cristián Eguia Calvo, cédula nacional de identidad Nº 7.763.816-4.
