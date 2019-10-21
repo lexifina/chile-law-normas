@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.264, de 14 de octubre de 2019, de esta Subsecretaría, establece metodología y frecuencia de monitoreo, según artículo 5º inciso 5º del DS Nº 320, de 2001 , de este Ministerio, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
