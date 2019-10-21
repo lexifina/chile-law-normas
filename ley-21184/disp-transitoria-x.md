@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con los recursos de la partida presupuestaria del Ministerio de Transportes y Telecomunicaciones y los recursos que faltarán serán aportados desde la Partida Presupuestaria del Tesoro Público.".
