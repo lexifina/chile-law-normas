@@ -1,0 +1,7 @@
+Segundo.- Déjase establecido que en el cumplimiento de las funciones señaladas en el artículo primero, le corresponderán al "Panel" las siguientes tareas:
+a) Acompañar el proceso de definición, producción y análisis de indicadores y retroalimentar al Ministerio mediante la proposición de sugerencias y cambios que sean necesarios para cumplir con la precisión y calidad requerida para fines estadísticos.
+b) Sesionar periódicamente en el Ministerio, para tomar conocimiento del estado de avance general del proceso de definición, producción y análisis de indicadores.
+c) Asesorar al Ministerio en la revisión y en la adopción de mejoras de la metodología para la producción de indicadores.
+d) Por decisión del Panel, invitar a sus sesiones a distintos actores relevantes con reconocida experiencia en el proceso de producción de indicadores y análisis estadístico.
+e) Desarrollar otras actividades de asesoría directamente relacionadas con el objetivo específico de este Panel y que sean necesarias para el adecuado cumplimiento de sus funciones.
+A este efecto y para el cumplimiento de sus funciones y tareas, el Panel será informado por el Ministerio, en cada sesión, de las decisiones claves a adoptar y las propuestas que el Ministerio le presente, de tal forma que se pueda retroalimentar oportunamente cada etapa del proceso. Asimismo y sin perjuicio de lo anterior, el Panel podrá requerir información al Ministerio, en todos los aspectos del proceso de producción que el Panel estime necesarios.
