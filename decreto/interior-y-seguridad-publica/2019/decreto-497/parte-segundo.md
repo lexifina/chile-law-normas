@@ -1,0 +1,1 @@
+Artículo segundo: Ratifíquese, para las comunas de Punta Arenas y Puerto Natales, de la Región de Magallanes y la Antártica Chilena, la designación del General de Brigada, señor Jorge Peña Núñez, como Jefe de la Defensa Nacional.
