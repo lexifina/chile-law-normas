@@ -305,3 +305,12 @@ Chasis FE519BA41835
 Color Blanco escocia
 I.N.R.V.M. YY.4048-6
 Patente YY.4048
+35. Vehículo : Station Wagon
+Marca : Hyundai
+Modelo : Tucson TL CDRI E6 2.0 Aut.
+Año : 2019
+Motor : D4HAJU805985
+Chasis : KMHJ281ABKU798328
+Color : Gris Grafito
+I.N.R.V.M. : LJFH.22-6
+Patente : LJFH.22.
