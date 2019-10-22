@@ -1,0 +1,1 @@
+Artículo segundo: Ratifíquese, para las comunas de Antofagasta, Tocopilla, Mejillones y Calama, de la Región de Antofagasta, la designación del General de Brigada Aérea (A), señor José Aguirre Gamboa, como Jefe de la Defensa Nacional.
