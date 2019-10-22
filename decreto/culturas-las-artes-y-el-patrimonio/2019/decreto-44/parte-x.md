@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 1º de agosto de 2019, la renuncia voluntaria presentada por doña Mariela Silva Leal, cédula nacional de identidad número 9.183.636-6, su cargo de Secretaria Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región de la Araucanía, en el que fue designada mediante decreto supremo Nº 6, de 2019, del Ministerio de las Culturas, las Artes y el Patrimonio .
+2.- Se deja constancia que doña Mariela Silva Leal no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
