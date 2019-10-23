@@ -1,0 +1,2 @@
+Llama a proceso de postulación y selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Título II, en la Tipología de Construcción de Conjuntos Habitacionales, del Programa de Habitabilidad Rural, regulado por el DS Nº 10 (V. y U.), de 2015 y sus modificaciones, para las comunas indicadas de la Región del Maule.
+Dicha resolución se encuentra disponible en dependencias de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Maule, ubicada en 1 Oriente 1150, tercer piso, Talca.-
