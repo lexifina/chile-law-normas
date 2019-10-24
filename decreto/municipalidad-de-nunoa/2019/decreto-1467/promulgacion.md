@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese y transcríbase a las Direcciones Municipales respectivas. Cúmplase y hecho, archívese en el repositorio digital.- Andrés Zarhi Troy, Alcalde.- Miguel Ángel Ponce de León González, Secretario Municipal.
