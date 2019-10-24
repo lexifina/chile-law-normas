@@ -1,0 +1,2 @@
+Por resolución exenta Nº 1.520, de 29.03.2019, del Director Nacional de Aduanas, se incorpora al Programa OEA las actividades de importador y envíos de entrega rápida (couriers), y pone a disposición los formularios para el proceso de certificación de estos operadores.
+El texto íntegro de la resolución Nº 1.520 exenta, de 29.03.2019, se encuentra publicado en el sitio web del Servicio Nacional de Aduanas, www.aduana.cl.
