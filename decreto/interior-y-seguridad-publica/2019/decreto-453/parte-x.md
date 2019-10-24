@@ -1,0 +1,1 @@
+Acéptase, a contar del 2 de octubre de 2019, la renuncia voluntaria presentada a su cargo de Subsecretario de Desarrollo Regional y Administrativo, grado C de la EUR, por don Felipe Salaberry Soto (RUT Nº 8.826.941-1).
