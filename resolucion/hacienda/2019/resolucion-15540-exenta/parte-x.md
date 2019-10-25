@@ -1,0 +1,3 @@
+1.- Establécese de manera excepcional, que la obtención del certificado de anotaciones vigentes, permiso de circulación, pago de las multas y cualquier otra gestión que incida en el saneamiento de todos los vehículos a subastar el día 03.11.2019, por la Aduana de Iquique, en el marco de la Subasta Aduanera Nº 5, a realizarse en la ciudad de Iquique, Región de Tarapacá, serán de cargo exclusivo de cada adquirente, según lo dispuesto en el artículo 158º de la Ordenanza de Aduanas.
+2.- Comuníquese esta circunstancia a todos quienes asistan a la subasta.
+3.- La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial.
