@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que, respecto de los procedimientos contenciosos, en aquellas actuaciones cuyo plazo fatal venza los días lunes 21 o martes 22 de octubre de 2019, podrán las partes alegar entorpecimiento de acuerdo a las normas generales que rigen dichos procedimientos.
