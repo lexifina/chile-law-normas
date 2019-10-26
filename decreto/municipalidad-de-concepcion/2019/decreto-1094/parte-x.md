@@ -1,0 +1,5 @@
+Posterga el otorgamiento de permisos de subdivisión, loteo, construcción y urbanización en Sector Humedal Tucapel Bajo - Paicaví, Plan Regulador Comunal de Concepción, comuna de Concepción.
+1) Postérgase el otorgamiento de permisos de Subdivisión, Loteo, Construcción y Urbanización en Sector Humedal Tucapel Bajo - Paicaví, del Plan Regulador Comunal de Concepción, comuna de Concepción, cuya área normada se encuentra graficada en el Plano N° AU-PRC-01 Lámina 01 de fecha febrero de 2018.
+2) Publíquese en el Diario Oficial y en el diario El Sur de Concepción el texto íntegro del presente decreto.
+3) La postergación de permisos referida en el punto N° 1 entrará en vigencia a contar de la publicación del presente decreto en el Diario Oficial y se extenderá por tres meses.
+4) La Dirección de Obras Municipales deberá incluir la presente postergación de otorgamiento de permisos de Subdivisión, Loteo, Construcción y Urbanización en Sector Humedal Tucapel Bajo - Paicaví en los Certificados de Informaciones Previas u otros que corresponda, a contar de su entrada en vigencia.
