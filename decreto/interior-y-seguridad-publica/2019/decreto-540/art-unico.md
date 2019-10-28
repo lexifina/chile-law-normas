@@ -1,0 +1,1 @@
+Artículo único: Se pone término, a contar de la publicación en el Diario Oficial del presente decreto, al estado de excepción constitucional de emergencia por grave alteración del orden público, en las comunas de Puerto Montt y Osorno, Región de Los Lagos, declarado mediante decreto supremo Nº 490, de 2019, del Ministerio del Interior y Seguridad Pública .
