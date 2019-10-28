@@ -1,0 +1,1 @@
+Artículo único: Se pone término, a contar de la publicación en el Diario Oficial del presente decreto, al estado de excepción constitucional de emergencia por grave alteración del orden público, en la Provincia de Concepción, Región del Biobío, declarado mediante decreto supremo Nº 474, de 2019, del Ministerio del Interior y Seguridad Pública .
