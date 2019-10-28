@@ -1,0 +1,1 @@
+Artículo único: Se pone término, a contar de la publicación en el Diario Oficial del presente decreto, al estado de excepción constitucional de emergencia por grave alteración del orden público, en las comunas de La Serena y Coquimbo, Región de Coquimbo, declarado mediante decreto supremo Nº 475, de 2019, del Ministerio del Interior y Seguridad Pública.
