@@ -1,0 +1,1 @@
+Primero: Delégase en los Directores Regionales del Servicio Nacional de Pesca y Acuicultura la facultad de deducir querellas para la investigación de los delitos establecidos en los artículos 139 y 139 ter de la Ley General de Pesca y Acuicultura, denunciados por ellos mismos y dentro de su ámbito jurisdiccional.
