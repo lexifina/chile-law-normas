@@ -1,0 +1,2 @@
+Rectifíquese el texto del decreto N° 477, de 2019, del Ministerio del Interior y Seguridad Pública , que declara Estado de Excepción Constitucional de Emergencia en la Comuna de Valdivia, de la Región de Los Ríos, publicado en el Diario Oficial con fecha 20 de octubre de 2019, en el siguiente sentido:
+Reemplázase su Artículo Segundo por el siguiente: "Artículo Segundo: Desígnese como Jefe de la Defensa Nacional en la zona señalada en el artículo anterior al General de Brigada, señor Joaquín Morales Burotto, cédula nacional de identidad N° 10.224.478-8.".
