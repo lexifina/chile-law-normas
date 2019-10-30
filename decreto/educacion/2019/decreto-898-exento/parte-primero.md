@@ -1,0 +1,2 @@
+Artículo primero: Modifíquese el artículo segundo del decreto Nº 208, de 2018, del Ministerio de Educación, en el sentido de agregar a continuación del primer inciso, el siguiente inciso nuevo:
+. "Sin perjuicio de lo señalado en el inciso anterior, en relación a los recursos distribuidos al Centro de Formación Técnica de la Región de Los Lagos, el plazo de ejecución será de catorce (14) meses, contados desde la fecha de total tramitación del decreto Nº 208, de 21 de junio 2018".
