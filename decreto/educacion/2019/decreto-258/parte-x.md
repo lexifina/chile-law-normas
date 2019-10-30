@@ -1,0 +1,5 @@
+1° Nómbrase, a contar de la fecha del presente decreto, a don Gonzalo Jesús Valdés Lezana, cédula de identidad N° 8.061.999-5, en el cargo de Rector del Centro de Formación Técnica Estatal de la Región Metropolitana de Santiago, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de cuatro (4) años.
+2° El Rector individualizado precedentemente, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha de su nombramiento, sin esperar la total tramitación del presente decreto.
+3° De conformidad con lo dispuesto en el artículo 68 de la Ley N° 10.336, Orgánica Constitucional de la Contraloría General de la República, el Rector antes designado deberá rendir fianza de fidelidad funcionaria, dentro del plazo de 120 días contados desde la total tramitación del presente decreto.
+4° Déjese establecido que la renta del Rector corresponderá a lo indicado en el artículo 24, del DFL N° 18, de 2017, ya individualizado.
+5° Impútese el gasto que irroga el presente decreto al presupuesto del Centro de Formación Técnica de la Región de Metropolitana de Santiago.
