@@ -1,1 +1,0 @@
-Tercero: Accesibilidad. El texto original de los documentos que se aprueban mediante la presente resolución, será archivado en la Oficina de Partes de la Superintendencia del Medio Ambiente, y además estará accesible al público en su página web: http://www.sma.gob.cl
