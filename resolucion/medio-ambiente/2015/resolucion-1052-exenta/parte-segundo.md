@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Los citados documentos aplican a los organismos que postulen a la autorización como Entidad Técnica de Certificación Ambiental de la Superintendencia, y a las personas naturales que postulen como Evaluadores de Conformidad Ambiental, en los alcances de postulación que ésta establezca.
