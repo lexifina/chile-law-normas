@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 2.257 , de este Ministerio, de 2019, en el sentido de reemplazar en su resuelvo 1º, las locuciones "28 de octubre de 2019" y "25 de octubre de 2019", por "8 de noviembre de 2019" y "7 de noviembre de 2019" respectivamente, las veces que allí aparecen.
