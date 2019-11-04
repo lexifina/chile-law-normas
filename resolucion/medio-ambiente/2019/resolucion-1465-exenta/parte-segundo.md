@@ -1,0 +1,1 @@
+Segundo: Ámbito de Aplicación. Esta instrucción es obligatoria para quienes deseen obtener una autorización de la Superintendencia del Medio Ambiente para actuar como entidad técnica de certificación ambiental o como evaluador de la conformidad, así como para las ETCA y los ECA que deseen obtener una modificación de su autorización.
