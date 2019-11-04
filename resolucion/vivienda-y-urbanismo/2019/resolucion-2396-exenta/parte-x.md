@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 2.220 (V. y U.), de fecha 27 de septiembre de 2019 , en el sentido de sustituir en el resuelvo 1, la locución "22 de octubre y 10 de diciembre de 2019" por la expresión "22 de octubre, 20 de noviembre y 10 de diciembre de 2019".
+2. Establécese que la resolución exenta citada en el Visto b), se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
