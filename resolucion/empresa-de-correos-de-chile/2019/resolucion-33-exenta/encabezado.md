@@ -1,5 +1,0 @@
-FIJA TARIFAS PARA EL SERVICIO CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES, DOCUMENTO EXPRESS, PAQUETE EXPRESS DOMICILIO, PAQUETE EXPRESS SUCURSAL, PEQUEÑO PAQUETE INTERNACIONAL, SERVICIO OPCIONAL DE EMBALAJE, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA INTERNACIONAL, EMS Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DEL MERCADO PERSONA, DE LA EMPRESA DE CORREOS DE CHILE Y DEJA SIN EFECTO LAS RESOLUCIONES EXENTAS QUE SE SEÑALAN
-Núm. 33 exenta.- Santiago, 27 de febrero de 2019.
-Vistos y considerando:
-El DFL Nº 10 de 1981 y el artículo 5º del decreto Nº 642 de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo Nº 3/2019 del Directorio de la Empresa de Correos de Chile, adoptado en la sesión primera ordinaria, de fecha 30 de enero de 2019; la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución exenta Nº 41 de 2017 y la resolución exenta Nº 56 de 2018, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-Resolución:
