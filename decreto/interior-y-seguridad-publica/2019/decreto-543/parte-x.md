@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Interior y Seguridad Pública, a don Gonzalo Fernando Blumel Mac-Iver, RUN 14.493.043-6, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
