@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese un extracto en el Diario Oficial y los documentos en la página web del Instituto www.ispch.cl.- Juan Pablo Morales Montecinos, Jefe (S) Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
