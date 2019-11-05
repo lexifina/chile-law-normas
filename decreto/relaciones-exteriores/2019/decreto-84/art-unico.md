@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para el Establecimiento del Fondo de Cooperación de la Alianza del Pacífico, suscrito en Cali, República de Colombia, el 22 de mayo de 2013, cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
