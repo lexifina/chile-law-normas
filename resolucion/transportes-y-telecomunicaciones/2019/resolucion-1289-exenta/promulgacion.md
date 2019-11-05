@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial a costa del solicitante.- Hans González González, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Libertador General Bernardo O'Higgins.
