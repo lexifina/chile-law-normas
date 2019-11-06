@@ -1,0 +1,1 @@
+Anótese, regístrese, notifíquese y archívese.- Juan Manuel Masferrer Vidal, Intendente del Gobierno Regional Región del Libertador General Bernardo O'Higgins.- Christian Gonzalo Villegas Gárate, Secretario Regional Ministerial Bienes Nacionales Región del Libertador Bernardo O'Higgins.
