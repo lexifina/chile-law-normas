@@ -2,5 +2,5 @@ Décimo segundo: Delégase en el Jefe de la División Gerencia del Fondo de Desa
 1. Oficios atingentes a proyectos en estudio, en desarrollo y asignados en el marco del Fondo de Desarrollo de las Telecomunicaciones.
 2. Oficios que den cuenta de los estados de avance de los concursos asignados en el marco del Fondo de Desarrollo de las Telecomunicaciones.
 3. Oficios que aprueben la pertinencia técnica de las rendiciones por transferencias efectuadas en el marco del Fondo de Desarrollo de las Telecomunicaciones.
-4. Eliminado.
+4. 4. Certificados de pago de subsidios asociados a concursos públicos realizados al amparo del Fondo de Desarrollo de las Telecomunicaciones, cuyo monto de subsidio no supere los $160.000.000.- (ciento sesenta millones de pesos)".
 5. Oficios conductores de los certificados de pago de subsidio asociados a concursos públicos o licitaciones realizadas al amparo del Fondo de Desarrollo de las Telecomunicaciones.
