@@ -1,0 +1,1 @@
+Primero: Revócanse las delegaciones de firma contenidas en la resolución exenta Nº 17.790/13 de esta Autoridad Sanitaria Regional y sus modificaciones, en consecuencia, se deja sin efecto el acto administrativo individualizado precedentemente.
