@@ -1,1 +1,0 @@
-2º. Derógase el Plan Regulador Comunal de San Miguel aprobado por D.S. 916 (MOP) de fecha 16 de mayo de 1951 publicado en el Diario Oficial el 12 de julio de 1951 en el área correspondiente a la comuna de San Joaquín. Deróganse asimismo, todas las modificaciones posteriores hasta esta fecha incorporadas al mismo, en el área correspondiente a la comuna de San Joaquín.
