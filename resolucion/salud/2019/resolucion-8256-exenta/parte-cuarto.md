@@ -1,0 +1,1 @@
+Cuarto: Déjase establecido que en caso de ausencia o impedimento de las delegadas y delegados indicados en los numerales segundo y tercero precedentes, las facultades serán ejercidas por sus subrogantes, quienes obrarán con todas y cada una de las facultades otorgadas al delegado o delegada.
