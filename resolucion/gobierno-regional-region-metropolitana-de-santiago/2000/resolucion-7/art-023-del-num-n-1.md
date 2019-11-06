@@ -1,1 +1,0 @@
-Artículo 23.- Las avenidas, calles, pasajes, y, en general, todas las vías públicas del Plan Regulador Comunal de San Joaquín, son las actualmente existentes, manteniéndose sus anchos entre líneas oficiales, salvo aquellos casos en que expresamente se dispone el ensanche o apertura de nuevas vías.

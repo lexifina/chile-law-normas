@@ -1,2 +1,0 @@
-Artículo 13.- Estacionamientos. Los proyectos de obras nuevas y los de cambio de destino de todo o parte de edificaciones existentes, deberán cumplir con las normas y estándares mínimos de estacionamientos que se establecen para la Zona D, en el artículo 7.1.2.1 del Plan Regulador Metropolitano de Santiago.
-En todos los casos citados no se exigirán estacionamientos cuando el número de unidades que origine la edificación sea inferior a 4 unidades.
