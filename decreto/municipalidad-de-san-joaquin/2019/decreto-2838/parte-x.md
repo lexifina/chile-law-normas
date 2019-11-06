@@ -1,0 +1,7 @@
+1. Promúlguese la aprobación de la Actualización al Plan Regulador Comunal de San Joaquín, conforme a sus Antecedentes Técnicos: a) Memoria Explicativa con sus anexos, estudios especiales y documentos de la Evaluación Ambiental Estratégica; b) Ordenanza; c) Estudio de Factibilidad de Agua Potable y Alcantarillado y d) Planos PRC-ZUS-01 y PRC-VEP-02.
+2. Déjese sin efecto la Resolución N°7 de fecha 03.03.2000, del Gobierno Regional Metropolitano de Santiago que aprueba el Plan Regulador Comunal de San Joaquín, y sus posteriores modificaciones.
+3. Publíquese en el sitio electrónico del Municipio, www.sanjoaquin.cl, el presente decreto, los Antecedentes Técnicos de la Actualización del Plan Regulador Comunal de San Joaquín y su Resumen Ejecutivo.
+4. Publíquese en el Diario Oficial el presente Decreto y la Ordenanza actualizada del Plan Regulador Comunal de San Joaquín.
+5. Infórmese al Servicio de Impuestos Internos que no se modifica el límite urbano en la Actualización del Plan Regulador Comunal de San Joaquín.
+6. Remítase copia de este Decreto, y copia de la Memoria Explicativa, Ordenanza y Planos de la Actualización del Plan Regulador Comunal de San Joaquín, al Conservador de Bienes Raíces, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la Secretaría Regional Ministerial de este mismo Ministerio.
+7. Archívese el expediente de la Actualización del Plan Regulador Comunal de San Joaquín, en la Secretaría Comunal de Planificación.
