@@ -1,1 +1,0 @@
-Artículo 8.- Rasantes y distanciamientos. Para la aplicación de rasantes y distanciamientos se deberá dar cumplimiento a lo establecido en el artículo 2.6.3. de la Ordenanza General de la Ley General de Urbanismo y Construcciones.
