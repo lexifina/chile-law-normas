@@ -1,1 +1,0 @@
-Artículo 2.- El área territorial del Plan Regulador Comunal de San Joaquín queda determinada por el límite comunal, constituido por una línea poligonal cerrada identificada por los puntos 1, 2, 3, 4, 5, 6 - 1 de acuerdo a la descripción de puntos y tramos hecha en el artículo 6 de esta Ordenanza.
