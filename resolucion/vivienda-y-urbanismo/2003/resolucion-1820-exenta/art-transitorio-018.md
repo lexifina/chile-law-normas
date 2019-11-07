@@ -1,0 +1,1 @@
+Artículo 18° transitorio: Durante el año 2019 la recepción de postulaciones municipales en la Secretaría Regional Ministerial de Vivienda y Urbanismo para participar en el 29° Proceso de Selección de Proyectos tendrá como fecha de cierre el día viernes 15 de noviembre de la presente anualidad.
