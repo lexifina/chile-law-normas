@@ -1,6 +1,0 @@
-ESTABLECE ORDEN DE SUBROGANCIA QUE INDICA, DEJA SIN EFECTO DECRETO Nº 108, DE 1998, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y RECONSTRUCCIÓN
-Núm. 162.- Santiago, 5 de mayo de 2010.- Visto: Las facultades que me confiere la Constitución Política de la República de Chile en el artículo 32, Nº 8 y Nº 9; los artículos 79, 80, 81, 82 y 83, de la ley Nº 18.834 sobre Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.F.L. Nº 29, de 2004, del Ministerio de Hacienda; la Ley 10.336 Orgánica Constitucional de la Contraloría General de la República; la resolución Nº 1.600 de 2008 de la Contraloría General de la República; el decreto supremo Nº 108, de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
-Considerando:
-Que, mediante decreto supremo Nº 108, de 1998, del Ministerio de Economía, Fomento y Reconstrucción, se estableció el orden jerárquico en la subrogación del cargo de Subsecretario de Pesca;
-Que, por razones de buen servicio resulta fundamental dejar sin efecto el decreto supremo Nº 108 de 1998 del Ministerio de Economía, Fomento y Reconstrucción y establecer un nuevo orden jerárquico en la subrogación del cargo de Subsecretario de Pesca,
-Decreto:
