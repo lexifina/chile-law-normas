@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta N° 1.820 (V. y U.), de 2003 , que Fija Procedimiento para Aplicación Práctica del Programa de Pavimentación Participativa, en el sentido de agregar el siguiente nuevo artículo 18° transitorio :
+"Artículo 18° transitorio: Durante el año 2019 la recepción de postulaciones municipales en la Secretaría Regional Ministerial de Vivienda y Urbanismo para participar en el 29° Proceso de Selección de Proyectos tendrá como fecha de cierre el día viernes 15 de noviembre de la presente anualidad.".
+2.- En todo lo demás la resolución exenta N° 1.820 (V. y U.), de 2003, y sus modificaciones, permanece vigente.
