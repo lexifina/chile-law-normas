@@ -1,6 +1,6 @@
 # Resolución 1115 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMADO 2019 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO SEGUNDO, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES DE ARICA Y PARINACOTA, DE ANTOFAGASTA, DE ATACAMA,DE VALPARAÍSO, LIBERTADOR GENERAL BERNARDO O'HIGGINS, DE MAULE, DE ÑUBLE, DEL BIOBÍO, DE ARAUCANÍA DE LOS RÍOS Y DE LOS LAGOS Y METROPOLITANA DE SANTIAGO. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1131713&idVersion=2019-10-03>
-- Date: 2019-10-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de octubre de 2019 (2019-10-03))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1131713&idVersion=2019-11-07>
+- Date: 2019-11-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de noviembre de 2019 (2019-11-07))
 - Text layer: html
 - Units: full text (no article headings found)
