@@ -1,0 +1,2 @@
+Artículo primero: Modifíquese el artículo segundo del decreto Nº 56, de 2018, del Ministerio de Educación, en el sentido de agregar el siguiente inciso nuevo:
+. "Sin perjuicio de lo señalado en el inciso primero, en relación a los recursos distribuidos al Centro de Formación Técnica de la Región del Maule, el plazo de ejecución será de treinta (30) meses, contados desde la total tramitación del presente acto administrativo".
