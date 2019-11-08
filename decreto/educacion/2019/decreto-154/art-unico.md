@@ -1,0 +1,2 @@
+Artículo único.- Modifíquese el artículo 5 del decreto Nº 171, de 2012 , en el sentido de sustituir el numeral i) por el siguiente:
+"i) Tratarse de Universidades que se encuentren acreditadas por la Comisión Nacional de Acreditación a la fecha del concurso, o Instituciones que desarrollen actividades de investigación con personalidad jurídica sin fines de lucro, con a lo menos 3 años de antigüedad".
