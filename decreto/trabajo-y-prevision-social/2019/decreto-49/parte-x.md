@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 1 de octubre de 2019, la renuncia voluntaria presentada por don Mauro Daniel González Villarroel, RUT 16.136.292-1, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, grado 5 de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo.
+2º Déjese establecido que don Mauro González Villarroel no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
