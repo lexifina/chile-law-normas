@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Jaime Mañalich Muxi, Ministro de Salud. Transcribo para su conocimiento resolución exenta Nº 1.831 de 25-10-2019.- Saluda atentamente a Ud., Paula Daza Narbona, Subsecretaria de Salud Pública.
