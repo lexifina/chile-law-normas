@@ -1,0 +1,1 @@
+Artículo único: Remplázase en el inciso segundo del artículo 1º del decreto supremo Nº 23, de 2012 del Ministerio de Salud , que crea Comisión Nacional de Protección de los Derechos de las Personas con Enfermedades Mentales, la palabra "ministerial", por "de la Subsecretaría de Salud Pública".
