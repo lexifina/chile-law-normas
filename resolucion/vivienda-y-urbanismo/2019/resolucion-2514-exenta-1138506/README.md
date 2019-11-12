@@ -1,0 +1,6 @@
+# Resolución 2514 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN Nº 1.881 EXENTA (V. Y U.), DE 2019, QUE LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL CAPÍTULO PRIMERO, EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS Nº 27 (V. Y U.), DE 2016, A ORGANIZACIONES COMUNITARIAS Y JUNTAS DE VECINOS, REGIDAS POR LA LEY Nº 19.418, DE LAS COMUNAS QUE SE INDICAN EN LAS REGIONES DE VALPARAÍSO, BIOBÍO, AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO Y METROPOLITANA, FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU DISTRIBUCIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1138506&idVersion=2019-11-12>
+- Date: 2019-11-12 (LeyChile (BCN), versión «Única» vigente desde el 12 de noviembre de 2019 (2019-11-12); publicada en el Diario Oficial el 12 de noviembre de 2019, promulgada el 6 de noviembre de 2019)
+- Text layer: html
+- Units: full text (no article headings found)
