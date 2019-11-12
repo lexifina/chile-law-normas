@@ -1,0 +1,3 @@
+1º.- Apruébase el programa de expropiaciones para la ejecución del proyecto de vialidad denominado "Construcción Parque Urbano Kaukari 3ª Etapa A, con Rediseño Fluvial, Río Copiapó", Código BIP 40005432-0, que comprende los lotes de la comuna de Copiapó, señalados en el Plano "Expropiación de Predios Ribereños Proyecto Parque Kaukari Etapa 3-A", elaborado por el Serviu Región de Atacama a escala 1:1000, de octubre de 2019, que se especifican a continuación:
+Superficie aproximada de inmuebles a expropiar: 61.934,46 m2.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Copiapó, en la Región de Atacama, si lo hubiere.
