@@ -1,10 +1,10 @@
 1. Llámase a postulación para el otorgamiento de Subsidios para Proyectos para la Vivienda, del Capítulo segundo, del DS Nº 27 (V. y U.), de 2016, que reglamenta el Programa de Mejoramiento de Viviendas y Barrios, a las regiones de Atacama, Coquimbo, Valparaíso, Del Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, Araucanía, Los Ríos, Los Lagos, Aysén del General Carlos Ibáñez del Campo, Magallanes y la Antártica Chilena y Metropolitana.
 2. Los plazos correspondientes a los procesos y fases de postulación y selección de este llamado, serán los siguientes:
 a. Digitación de las postulaciones: desde el 23 de septiembre al 18 de octubre de 2019.
-b. Habilitación de las postulaciones: desde el 21 de octubre hasta el 4 de noviembre de 2019.
-c. Comunicación de resultados de la fase de habilitación de las postulaciones: desde el 5 de noviembre hasta el 7 de noviembre de 2019.
-d. Presentación de los proyectos: desde el 6 de noviembre al 15 de noviembre de 2019.
-e. Revisión y Calificación de los proyectos: desde el 7 de noviembre al 20 de diciembre de 2019
+b. Habilitación de las postulaciones: desde el 21 de octubre hasta el 11 de noviembre de 2019.
+c. Comunicación de resultados de la fase de habilitación de las postulaciones: desde el 12 de noviembre hasta el 15 de noviembre de 2019.
+d. Presentación de los proyectos: desde el 13 de noviembre al 20 de noviembre de 2019.
+e. Revisión y Calificación de los proyectos: desde el 14 de noviembre al 23 de diciembre de 2019.
 f. A partir del 23 de diciembre de 2019, se inicia el proceso de Selección de las postulaciones al presente llamado.
 3. Los recursos disponibles para la selección de proyectos de este llamado, serán los siguientes montos por región.
 .
