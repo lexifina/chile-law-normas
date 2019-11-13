@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que según consta en declaración jurada adjunta, las personas designadas no tienen la calidad de funcionarios públicos por lo que gozan del derecho de percibir dieta y viáticos, según corresponda, y mientras persista en dicha calidad, de conformidad a lo dispuesto en el artículo 16 de la ley N° 21.045.
