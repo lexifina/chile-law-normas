@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que por razones impostergables de buen servicio, ambas personas individualizadas en el artículo primero desempeñarán sus funciones por el período de cuatro años, a contar del día 6 de junio de 2019, sin esperar la total tramitación de la presente resolución.
