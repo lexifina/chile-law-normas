@@ -1,5 +1,5 @@
 Por Decreto Exento No. 228 de fecha 05 de agosto de 1991 del Ministerio de Educación, se amplió el Decreto Exento de Educación No. 29 de 1983, correspondiente al Centro de Formación Técnica Instituto de Massachussets, en el sentido de incluir la Sede N°2 de Linares a contar del año 1991,la que podrá impartir las siguientes carreras:
-- Secretariado Ejecutivo Computacional mención Jurídica o Relaciones Públicas.
+- Eliminada.
 - Técnico en Construcción.
 - Técnico en Auditoría con mención en Computación.
 - Programación Computacional mención Análisis de Sistemas. Por este mismo cuerpo legal, se aprobaron los planes y programas de estudios al centro mencionado, de las carreras y títulos técnicos de nivel superior que se indican, para ser impartidas a contar del año 1991, en las siguientes sedes:
