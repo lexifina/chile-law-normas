@@ -1,0 +1,1 @@
+Artículo primero: Déjese sin efecto, a contar de la total tramitación de este acto administrativo, la resolución exenta Nº 109, de 23 de marzo de 2010, del Instituto Nacional de Propiedad Industrial , que delegó facultad de firma en las personas que en la misma se indican.
