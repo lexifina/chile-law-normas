@@ -1,0 +1,1 @@
+Acéptase, a contar del 22 de julio de 2019, la renuncia voluntaria presentada por don Cristián Fuentes Tirapegui, cédula nacional de identidad N° 11.963.582-9, al cargo de Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota y déjese establecido que no se encuentra sometido a proceso disciplinario.
