@@ -1,0 +1,10 @@
+DESIGNA REPRESENTANTES DEL PRESIDENTE DE LA REPÚBLICA ANTE LA JUNTA DIRECTIVA DE LA UNIVERSIDAD DE LA SERENA
+Núm. 142.- Santiago, 17 de abril de 2019.
+Visto:
+Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política de la República; en el decreto con fuerza de ley Nº 158, de 1981, del Ministerio de Educación Pública; en el decreto Nº 94, de 2015, del Ministerio de Educación; en las cartas de 18 de marzo de 2019, del señor Presidente de la República; en las cartas de 22 y 25 de marzo de 2019 y 2 de abril de 2019, de don Juan Fernando Ortega Pacheco, doña Luz María Reyes Santelices, don Carlos Erley Godoy y de doña Adriana Cerón Araya, respectivamente; y en las resoluciones Nos 1.600 de 2008 y 6 de 2019, ambas de la Contraloría General de la República, y
+Considerando:
+Que, el decreto con fuerza de ley Nº 158, de 1981, del Ministerio de Educación Pública, fijó los estatutos de la Universidad de La Serena, y en su Título II, artículo 5º, letra a), señala que serán designados por el Presidente de la República cuatro directores, quienes permanecerán en dichos cargos mientras cuenten con su confianza;
+Que, mediante decreto Nº 94, de 2015, del Ministerio de Educación, en su artículo 2º, fueron designados como representantes del Presidente de la República ante la Junta Directiva de la Universidad de La Serena, los señores Miguel Antonio Sánchez Sánchez, Eduardo Primitivo Lara Cornejo y Ernesto Leonardo Velasco Rodríguez y, en su artículo 4º, se dejó establecido que don Marcelo Denis Tapia Tabilo renunció voluntariamente a su designación como representante del Presidente de la República ante la Junta Directiva de dicha Universidad, mediante decreto Nº 22, de 2013, de esta Secretaría de Estado;
+Que, a la fecha del presente decreto, no se han recibido las renuncias voluntarias de los señores Miguel Antonio Sánchez Sánchez; Eduardo Primitivo Lara Cornejo y Ernesto Leonardo Velasco Rodríguez;
+Que, el Presidente de la República en uso de sus facultades, ha resuelto designar nuevos representantes del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
+Decreto:
