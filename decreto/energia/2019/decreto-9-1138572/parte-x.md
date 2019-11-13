@@ -1,0 +1,1 @@
+Acéptase, a contar del 6 de septiembre de 2019, la renuncia voluntaria presentada por don Sebastián Herrera Larraín, cédula nacional de identidad N° 16.097.213-0, al cargo de Secretario Regional Ministerial de Energía de la Región Metropolitana de Santiago y déjese establecido que no se encuentra sometido a proceso disciplinario.
