@@ -1,0 +1,3 @@
+1.- Modifíquese el decreto exento Nº202/946/2019 , en el inciso 5º, en donde dice "su estacionamiento para vivienda en Edificios Colectivos y/o acogidos a la Ley de Copropiedad Inmobiliaria, sea inferior a dos (2) por cada vivienda", debe decir "su estacionamiento para vivienda en Edificios Colectivos y/o acogidos a la Ley de Copropiedad Inmobiliaria, sea inferior a uno (1) por cada dos (2) viviendas".
+2.- Publíquese el presente decreto alcaldicio, por una vez, en el Diario Oficial y en uno de los diarios de mayor circulación en la comuna.
+3.- Infórmese a la comunidad mediante exhibición del presente decreto y plano respectivo, en dependencias de esta Municipalidad.
