@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, a la Empresa Nacional de Telecomunicaciones S.A., RUT Nº 92.580.000-7, con domicilio en Avda. Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar la ubicación de la Estación Palena, perteneciente a dos (2) radioenlaces punto a punto, autorizados para la Región de Los Lagos, según se indica a continuación:
+.
+2. Las demás características técnicas y plazos comprometidos, se mantendrán inalterables conforme al decreto exento N° 447, de 2018, del Ministerio de Transportes y Telecomunicaciones , que autorizó las instalaciones.
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
