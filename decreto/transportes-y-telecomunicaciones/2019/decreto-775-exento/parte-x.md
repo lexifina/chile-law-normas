@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de San Carlos, Región de Ñuble, señal distintiva XQC-170, cuyo actual titular es Sociedad de Inversiones y Telecomunicaciones Vaccaro y Compañía Limitada, RUT N° 76.889.400-0, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a 98,5 MHz.
+2. Es obligación de las concesionarias, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
