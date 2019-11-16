@@ -1,0 +1,1 @@
+Modifícase la resolución exenta N° 2.257 , modificada por la resolución exenta N° 2.395, ambas de este Ministerio, de 2019, en el sentido de reemplazar en su resuelvo 1°, las locuciones "8 de noviembre de 2019" y "7 de noviembre de 2019", por "15 de noviembre de 2019" y "14 de noviembre de 2019", respectivamente.
