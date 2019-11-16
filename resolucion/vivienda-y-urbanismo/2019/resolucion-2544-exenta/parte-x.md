@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo de 9 días corridos, a partir de la fecha de la presente resolución, para que las Entidades Desarrolladoras presenten al Serviu respectivo sus observaciones o reclamos al resultado de la selección del Segundo Cierre año 2019 del Programa de Integración Social y Territorial, DS N° 19 (V. y U.), de 2016.
