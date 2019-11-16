@@ -1,6 +1,6 @@
 # Resolución 1905 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN Y PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA, EN LAS TIPOLOGÍAS CONSTRUCCIÓN EN SITIO DEL RESIDENTE Y MEJORAMIENTO Y CONSTRUCCIÓN DEL EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, A FAMILIAS PERTENECIENTES A COMUNIDADES INDÍGENAS BENEFICIADAS POR EL PROGRAMA FONDO DE TIERRAS DE LA CORPORACIÓN NACIONAL DE DESARROLLO INDÍGENA, EN LAS REGIONES DEL BIOBÍO, ARAUCANÍA, LOS RÍOS Y LOS LAGOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135368&idVersion=2019-08-27>
-- Date: 2019-08-27 (LeyChile (BCN), versión «Texto Original» vigente desde el 27 de agosto de 2019 (2019-08-27); publicada en el Diario Oficial el 27 de agosto de 2019, promulgada el 21 de agosto de 2019)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135368&idVersion=2019-11-16>
+- Date: 2019-11-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de noviembre de 2019 (2019-11-16))
 - Text layer: html
 - Units: full text (no article headings found)
