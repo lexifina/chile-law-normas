@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta N° 2.273 (V. y U.), de fecha 4 de octubre de 2019 , en el sentido de sustituir en el Resuelvo 1., la locución "29 de octubre y 10 de diciembre de 2019" por "29 de octubre, 20 de noviembre y 10 de diciembre de 2019".
+2. Establécese que la resolución exenta citada en el Visto b), se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
