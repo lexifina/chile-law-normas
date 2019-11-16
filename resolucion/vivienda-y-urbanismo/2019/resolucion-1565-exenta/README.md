@@ -1,6 +1,6 @@
 # Resolución 1565 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, A LAS REGIONES QUE INDICA, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1133646&idVersion=2019-10-16>
-- Date: 2019-10-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de octubre de 2019 (2019-10-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1133646&idVersion=2019-11-16>
+- Date: 2019-11-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de noviembre de 2019 (2019-11-16))
 - Text layer: html
 - Units: full text (no article headings found)
