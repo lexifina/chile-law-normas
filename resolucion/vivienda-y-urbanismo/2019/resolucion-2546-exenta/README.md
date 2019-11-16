@@ -1,0 +1,6 @@
+# Resolución 2546 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIONES EXENTAS N° 1.565 DE FECHA 4 DE JULIO DEL 2019, N° 1.636 DE FECHA 12 DE JULIO DEL 2019, N° 1.905 DE FECHA 21 DE AGOSTO DEL 2019 Y N° 2.093 DE FECHA 12 DE SEPTIEMBRE DEL 2019, TODAS DE VIVIENDA Y URBANISMO, QUE LLAMAN A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y CONSTRUCCIÓN DE VIVIENDAS NUEVAS, RESPECTIVAMENTE, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1138804&idVersion=2019-11-16>
+- Date: 2019-11-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de noviembre de 2019 (2019-11-16); publicada en el Diario Oficial el 16 de noviembre de 2019, promulgada el 8 de noviembre de 2019)
+- Text layer: html
+- Units: full text (no article headings found)
