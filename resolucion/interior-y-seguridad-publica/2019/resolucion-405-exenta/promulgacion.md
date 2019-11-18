@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Sr. Intendente Regional, María José Gatica Bertín, Gobernadora Provincia de Valdivia.- Heinz Hechenleitner Nannig, Seremi de Bienes Nacionales (S) Región de Los Ríos.
