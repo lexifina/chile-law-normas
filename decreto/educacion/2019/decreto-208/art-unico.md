@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 23 de mayo de 2019, la renuncia voluntaria presentada por doña Camila Rosario Cortez Cargill, RUN Nº 13.432.870-3, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación.
