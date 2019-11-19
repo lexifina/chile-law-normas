@@ -1,2 +1,0 @@
-1.- Autorízase, la circulación en los días sábados en la tarde, domingos y festivos al vehículo asignado al Jefe de Servicio de la Dirección General de Obras Públicas, que a continuación se individualiza:
-2.- Autorízase, al vehículo individualizado anteriormente, circular sin la obligación de llevar pintado disco estatal distintivo, a que se refiere el artículo Nº 3, del decreto ley Nº 799 de 1974.
