@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria a contar del día 24 de octubre de 2019, de don Rodrigo Eduardo Ramírez Soto, cédula de identidad número 17.061.611-1, en el cargo de Secretario Regional Ministerial del Deporte Región del Biobío, grado 5 de la EUS, de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
