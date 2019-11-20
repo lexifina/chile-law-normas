@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. exenta N° 12600/606 Vrs., del 23 de octubre de 2019, aprueba el convenio de colaboración entre la Dirección General del Territorio Marítimo y de Marina Mercante, y la Dirección de Arquitectura del Ministerio de Obras Públicas.
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
