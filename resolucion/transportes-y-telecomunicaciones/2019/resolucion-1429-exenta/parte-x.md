@@ -1,0 +1,6 @@
+1.- Prohíbase la circulación total de vehículos en sentido sur-norte en la calle de servicio (CS 16 poniente) de la Ruta 5, entre los km. 58.300 al km. 59.100.
+2.- La calle de servicio (CS 16 poniente) de la Ruta 5, sólo tendrá sentido de circulación norte-sur entre los mencionados kms., los que incluyen el Puente Peuco Viejo, por donde circularán como alternativa y complemento de la Ruta 5, todo tipo de vehículos.
+3.- La duración de la mencionada medida de gestión de tránsito se extenderá por un período de 15 meses.
+4.- La señalización de cortes y desvíos de tránsito deberá implementarse de acuerdo a lo indicado en el capítulo 5 "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía" del Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones, y según el plan de desvíos presentado por la empresa, que es parte integrante de la presente resolución.
+5.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+6.- Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
