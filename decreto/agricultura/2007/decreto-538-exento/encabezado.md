@@ -1,8 +1,0 @@
-ESTABLECE TARIFAS PARA LAS PRESTACIONES QUE EFECTÚE EL SERVICIO AGRÍCOLA Y GANADERO DENTRO DEL PROCESO DE CERTIFICACIÓN DE SEMILLAS Y DERECHOS POR LA INSCRIPCIÓN DE VARIEDADES EN EL REGISTRO QUE INDICA
-Santiago, 18 de octubre de 2007.- Hoy se decretó lo que sigue:
-Núm. 538 exento.- Visto: lo dispuesto en el artículo 6º del DFL Nº 294, de 1960; en el decreto ley Nº 1.764, de 1977; en el decreto Nº 188, de 1978, del Ministerio de Agricultura, en el artículo 7º, letra ñ), de la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto exento Nº 461, de 2003, del Ministerio de Agricultura, y en el artículo 32, Nº 8, y Nº 35 de la Constitución Política de la República, y
-Considerando:
-Que el artículo 6 del DFL Nº 294, de 1960, Orgánico del Ministerio de Agricultura, autoriza a esta Secretaría de Estado para establecer tarifas y derechos por los análisis, inspecciones y certificaciones que realice el Servicio Agrícola y Ganadero.
-Que es necesario fijar tarifas para las inspecciones que efectúe dicho Servicio dentro del proceso de certificación de semillas y derechos por las inscripciones que se practiquen en el Registro de Variedades Aptas para la Certificación.
-Que, habiéndose fijado tales tarifas por decreto exento Nº 461, de 2003, del Ministerio de Agricultura, el cual fue modificado por los decretos exentos Nos 100 y 215, ambos de 2004 y del mismo origen, se hace necesario refundir en un solo cuerpo legal, las mencionadas tarifas y perfeccionar dichos actos administrativos,
-Decreto:
