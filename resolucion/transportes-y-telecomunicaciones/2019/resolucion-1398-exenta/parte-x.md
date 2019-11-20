@@ -1,0 +1,4 @@
+1.- Autorízase a las Direcciones de Tránsito y Transporte Público de las Ilustres Municipalidades de Los Lagos, Máfil y Paillaco para tomar exámenes, gestionar renovaciones y emitir licencias de conductor a las personas que requieran efectuar dichos trámites y que tengan su residencia en la comuna de Valdivia, por el plazo de 10 días hábiles a contar de la fecha de la presente resolución.
+2.- Ofíciese a las Direcciones de Tránsito y Transporte Público de las Ilustres Municipalidades de Valdivia, Los Lagos, Máfil y Paillaco, informando lo resuelto en la presente resolución.
+3.- Publíquese el presente acto administrativo en el Diario Oficial de la República de Chile.
+4.- La presente resolución comenzará a regir, por razones de urgencia y en atención a la contingencia nacional, desde la fecha de su dictación.
