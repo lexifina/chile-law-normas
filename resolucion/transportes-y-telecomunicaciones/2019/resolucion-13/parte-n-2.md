@@ -1,0 +1,1 @@
+2° Autorízase el llamado a licitación pública para la prestación del Servicio Complementario de Suministro de Buses para el Sistema de Transporte Público de la Provincia de Santiago y las comunas de San Bernardo y Puente Alto.
