@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y en la página web de la Municipalidad, comuníquese al Juzgado de Policía Local, a Carabineros de Chile, a Inspectores Municipales y a la Oficina de Medio Ambiente y archívese.- Maite Larrondo Laborde, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
