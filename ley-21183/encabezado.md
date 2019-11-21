@@ -1,0 +1,4 @@
+LEY NÚM. 21.183
+AMPLÍA EL PROCEDIMIENTO DE RELOCALIZACIÓN A CONCESIONES DE ACUICULTURA QUE INDICA Y ESTABLECE PERMISOS ESPECIALES DE COLECTA DE SEMILLAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
