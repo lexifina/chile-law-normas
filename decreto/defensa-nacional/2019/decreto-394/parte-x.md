@@ -1,0 +1,1 @@
+Acéptase, a contar del día 4 de noviembre de 2019, la renuncia voluntaria presentada por don Juan Francisco Galli Basili, cédula nacional de identidad Nº 10.993.470-4, al cargo de Subsecretario para las Fuerzas Armadas, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
