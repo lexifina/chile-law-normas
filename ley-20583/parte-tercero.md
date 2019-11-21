@@ -1,1 +1,1 @@
-Artículo tercero.- La obligación del Servicio Nacional de Pesca, a que se refiere el artículo 122 bis de la Ley General de Pesca y Acuicultura , de elaborar los informes ambientales para los centros de cultivo cuyo proyecto técnico no comprenda salmónidos, se iniciará a partir del 1 de enero de 2015.
+Artículo tercero.- Derogado.
