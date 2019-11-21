@@ -1,0 +1,9 @@
+1. Modifícase la resolución exenta N° 4.254, de 2017 , de este Servicio, que crea el sistema de control oficial de comercialización y uso de anabólicos con fines de promoción del crecimiento en bovinos, de la siguiente forma:
+1.1. Reemplázase el numeral 8 por el siguiente:
+"8. Aquellos predios que registren compras de anabólicos, desde el 1 de enero de 2016 hasta el 30 de agosto de 2017 y que fueron identificados en el Sistema de Información Pecuaria Oficial como predio (RUP) uso anabólico y sus animales se marcaron como animal bovino (DIIO) uso anabólico de por vida, modificarán su condición a predio (RUP) no usador, siempre y cuando el titular no haya solicitado una autorización para comprar y usar anabólicos o una solicitud de retiro del sistema.
+Los animales señalados anteriormente mantendrán su condición de animal bovino (DIIO) uso anabólico de por vida. Los nuevos ingresos y nacimientos quedarán identificados en el Sistema de Información Pecuaria Oficial como animal bovino (DIIO) no uso anabólico."
+1.2. Reemplázase en el literal d) del numeral 11 la frase "del titular ante notario" por la expresión "simple".
+1.3. Reemplázase el numeral 16 por el siguiente:
+"16. Si se detecta que el titular de un predio bovino compra o utiliza anabólicos con fines de promoción del crecimiento sin estar previamente autorizado por el Servicio, todos sus animales declarados en el Sistema de Información Pecuaria Oficial hasta ese momento, serán identificados como animal bovino (DIIO) uso anabólico de por vida, sin perjuicio de las sanciones que proceda aplicar."
+2. Déjase constancia que en todo lo no modificado por la presente resolución se mantienen plenamente vigente las disposiciones contenidas en la resolución exenta Nº 4.254, de 2017, antes citada.
+3. Lo dispuesto en la presente resolución comenzará a regir a contar de su publicación en el Diario Oficial.
