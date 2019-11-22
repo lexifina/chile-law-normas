@@ -1,0 +1,1 @@
+Artículo tercero: Déjase constancia que lo dispuesto en el artículo anterior no rige para plazos vencidos, en cuyo caso el interesado podrá alegar entorpecimiento, de acuerdo a las normas generales, fundando la petición en fuerza mayor o caso fortuito, según correspondiere.
