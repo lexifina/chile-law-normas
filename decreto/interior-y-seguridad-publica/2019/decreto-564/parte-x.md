@@ -1,0 +1,1 @@
+Desígnase, a contar del día 4 de noviembre de 2019, a don Claudio Patricio Alvarado Andrade, cédula nacional de identidad Nº 6.998.818-0, en el cargo de Subsecretario de Desarrollo Regional y Administrativo, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
