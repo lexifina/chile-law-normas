@@ -1,0 +1,1 @@
+Cuarto: Remítase la presente resolución a la Comisión Nacional de Energía dentro de los cinco días siguientes a su dictación, para efectos de la fijación del cargo por servicio público al que se refiere el artículo 212-13 de la Ley General de Servicios Eléctricos, ya singularizada.
