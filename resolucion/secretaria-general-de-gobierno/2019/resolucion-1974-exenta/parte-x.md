@@ -1,0 +1,2 @@
+1. Desígnase en calidad de Sujeto Pasivo de Lobby y Gestión de Intereses Particulares, conforme lo dispuesto en el artículo 3º inciso segundo de la ley Nº 20.730, y en el artículo 3º de la resolución exenta Nº 272/1042, de 29 de junio de 2018, del Ministerio Secretaría General de Gobierno, al Sr. Jorge Lama Navarro, Jefe de Gabinete de la División de Organizaciones Sociales.
+2. Publíquese la presente resolución en el Diario Oficial y en los sitios electrónicos a que se refiere el artículo 9º de la ley Nº 20.730.
