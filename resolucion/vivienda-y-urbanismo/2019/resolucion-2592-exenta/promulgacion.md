@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial y archívese.- Aureliano Cano Abásolo, Jefe División de Finanzas.
+Lo que transcribo para su conocimiento.- Pablo Zambrano Jorquera, Ministro de Fe.
