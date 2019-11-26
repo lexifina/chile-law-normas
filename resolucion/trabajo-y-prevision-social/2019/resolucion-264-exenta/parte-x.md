@@ -1,0 +1,1 @@
+Delégase, a contar de la fecha del presente acto administrativo, en la persona que ejerza el cargo de Secretario Ejecutivo de la Comisión del Sistema Nacional de Certificación de Competencias Laborales, la facultad de revocar la habilitación de los evaluadores de competencias laborales, en los casos que ello corresponda.
