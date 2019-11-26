@@ -1,0 +1,1 @@
+Artículo segundo: La autorización que se otorga por el presente decreto a las personas antes individualizadas sólo las habilitará para destinar el inmueble concernido a las finalidades que fundamentan la solicitud.
