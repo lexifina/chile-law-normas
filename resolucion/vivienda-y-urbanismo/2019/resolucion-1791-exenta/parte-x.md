@@ -1,10 +1,14 @@
-1. Llámase a postulación extraordinaria de proyectos del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006 , en su Título II, Mejoramiento de la Vivienda, para la reparación de viviendas afectadas por el evento meteorológico ocurrido en febrero del año 2019, en las regiones de Arica y Parinacota, Tarapacá y Antofagasta.
+1. Llámase a postulación extraordinaria de proyectos del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, en su Título II, Mejoramiento de la Vivienda, para la reparación de viviendas afectadas por el evento meteorológico ocurrido en febrero del año 2019, en las regiones de Arica y Parinacota, Tarapacá y Antofagasta.
 2. Sólo podrán participar en este llamado extraordinario los afectados por dichos temporales de las comunas de Arica, Putre y Camarones de la Región de Arica y Parinacota; de todas las comunas de la Región de Tarapacá; y de las comunas de Calama y San Pedro de Atacama de la Región de Antofagasta.
-3. Las selecciones podrán efectuarse a partir de la fecha de publicación de la presente resolución y hasta el día 30 de octubre del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para las regiones de este llamado, y podrán seleccionarse los proyectos que cuenten con informes técnicos aprobados por el Serviu respectivo, al último día hábil de cada mes.
+3. Las selecciones podrán efectuarse a partir de la fecha de publicación de la presente resolución y hasta el día 29 de noviembre del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para las regiones de este llamado, y podrán seleccionarse los proyectos que cuenten con informes técnicos aprobados por el Serviu respectivo, al último día hábil de cada mes.
 4. La calidad de afectados se acreditará mediante la inscripción en el Registro de Damnificados del Minvu, y la postulación a este llamado se deberá realizar en forma individual.
 5. Se consideran como viviendas objeto de atención de este llamado, todas aquellas que presentan Daño Reparable Moderado y Daño Reparable Mayor, que figuren en la Ficha de Catastro correspondiente debido al sistema frontal de los meses estivales del año 2019, emplazadas en las comunas señaladas en el resuelvo 2 precedente.
 6. Los recursos que se destinarán para la selección de los proyectos presentados para el presente llamado, se distribuirán regionalmente según el cuadro que se agrega a continuación, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución del Ministerio de Vivienda y Urbanismo:
-.
+Región Total UF
+Arica y Parinacota 5.200
+Tarapacá 20.000
+Antofagasta 4.100
+Total 29.300
 El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles, incluidos los servicios de asistencia técnica que correspondan.
 7. Los proyectos a presentar, de acuerdo a los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006, en su Título II, Mejoramiento de la Vivienda, son los siguientes:
 7.1 Proyectos de Daño Reparable Moderado, según la calificación establecida en la Ficha de Catastro: Subsidios de Mejoramiento del Título II, en sus modalidades Habitabilidad o Mantención de la Vivienda, que se aplicarán para reparar daños que no comprometan la estabilidad total de la edificación, entendiendo por tales los siguientes:
