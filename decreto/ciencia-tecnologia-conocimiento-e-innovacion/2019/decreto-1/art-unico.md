@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a contar del 9 de septiembre de 2019, como Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación, a doña Carolina Torrealba Ruiz-Tagle, cédula de identidad número 13.893.282-6, quien, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente acto.
