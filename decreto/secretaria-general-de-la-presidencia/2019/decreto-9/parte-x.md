@@ -1,0 +1,1 @@
+Acéptase, a contar del día 4 de noviembre de 2019, la renuncia voluntaria presentada por don Claudio Patricio Alvarado Andrade, cédula nacional de identidad N° 6.998.818-0, al cargo de Subsecretario General de la Presidencia, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
