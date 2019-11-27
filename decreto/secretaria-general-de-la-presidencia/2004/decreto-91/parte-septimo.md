@@ -1,1 +1,0 @@
-Artículo séptimo: Corresponderá a la institución diseñar y aprobar por resolución del jefe del servicio otros instrumentos auxiliares del proceso de calificaciones, además de procurar la coordinación y complementación con otros instrumentos de evaluación del desempeño funcionario.
