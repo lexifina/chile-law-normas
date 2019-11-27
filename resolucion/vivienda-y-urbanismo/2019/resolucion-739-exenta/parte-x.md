@@ -68,6 +68,7 @@ Los proyectos que sean declarados inadmisibles serán devueltos a la respectiva 
 17.- Los recursos disponibles para la selección de proyectos corresponden a 40.000 UF. La Seremi de Vivienda y Urbanismo, mediante resolución exenta asignará los recursos.
 18.- Los plazos de la selección de proyectos que se indican a continuación:
 Cuadro Nº 8
+.
 * Podrán postular todos los proyectos que cuenten con calificación al 30 de octubre 2019.
 * No podrán ser calificados proyectos que no tengan enterado el ahorro mínimo.
 19.- La Seremi, en coordinación con el Serviu, tendrá la facultad de conocer y fiscalizar todos los procedimientos realizados por las Entidades de Asistencia Técnica, en el marco del presente llamado, pudiendo requerir documentación, antecedentes técnicos, sociales y legales, proyectos, modificación de proyecto y/o contrato, así como todos los antecedentes necesarios para velar por la correcta implementación del llamado, conforme al Convenio Regional de Asistencia Técnica.
