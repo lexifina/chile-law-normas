@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto el decreto supremo exento Nº 154, de 27 de junio de 2019, del Ministerio de Energía, que establece orden especial de subrogación para el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía.
