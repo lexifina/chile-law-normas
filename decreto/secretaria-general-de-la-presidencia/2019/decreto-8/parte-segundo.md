@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 91, del año 2004 , de esta Cartera, que aprobó el Reglamento Especial de Calificaciones del Ministerio Secretaría General de la Presidencia, una vez que culmine la total tramitación del proceso calificatorio en curso, a la fecha de publicación del presente Reglamento.
