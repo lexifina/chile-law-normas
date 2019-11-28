@@ -1,1 +1,0 @@
-Artículo primero.- En la banda de frecuencias 3.400 - 3.800 MHz no se otorgarán nuevas autorizaciones para la prestación de servicios de telecomunicaciones, ni recepciones de obra, ni se autorizarán modificaciones para las autorizaciones ya existentes; con la sola excepción de lo dispuesto en la parte final del artículo segundo de esta resolución exenta.
