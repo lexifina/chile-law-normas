@@ -1,9 +1,0 @@
-MODIFICA RESOLUCIÓN Nº 116 EXENTA, DE 2019, QUE DELEGA FACULTADES QUE INDICA
-Núm. 3.300 exenta.- Chillán, 16 de abril de 2019.
-Vistos:
-Lo dispuesto en el artículo 41 de la ley 18.575; ley 19.880, que establece las bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado; el DFL 1, de 2005, que fija el texto refundido, coordinado y sistematizado del DL 2.763, de 1979; el decreto supremo 140 de 2004, que aprueba el Reglamento Orgánico de los Servicios de Salud; artículo 23 letra f) y s) del decreto supremo N° 38, de 2005, que aprueba el Reglamento Orgánico de los establecimientos de salud de menor complejidad y de los establecimientos de autogestión en red; la resolución exenta conjunta N° 1.169, del 28/12/2007, del Ministerio de Salud y Hacienda, que otorga la calidad de establecimiento de autogestión en red al Hospital Clínico Herminda Martín; resolución exenta N° 10.315, del 03/09/2018, que aprueba la estructura organizacional del Hospital Clínico Herminda Martín; resolución N° 6, del 26.03.2019, de la Contraloría General de la República; resolución exenta N° 6.876, del 20.12.2018, del Director del Servicio de Salud Ñuble, sobre nombramiento de subrogantes de la Dirección del Hospital Clínico Herminda Martín.
-Considerando:
-Los cambios que implica la implementación de la resolución N° 6, del 23.03.2019, de la Contraloría General de la República que, entre otras disposiciones en materias de personal, deja sin efecto la resolución N° 10, de 2017, también de la Contraloría General de la República, aparece que actos administrativos que hasta ahora eran afectos al trámite de toma de razón pasan a ser exentos de dicho trámite, y
-Teniendo presente:
-La necesidad de adecuar a estas nuevas disposiciones contenidas en la ya citada resolución N° 6, de 26.03.2019, la resolución sobre delegación de facultades en el Subdirector de Gestión y Desarrollo de las Personas, dicto la siguiente:
-Resolución:
