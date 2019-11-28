@@ -1,0 +1,1 @@
+Artículo único: Declárase que el Tratado Constitutivo de la Unión de Naciones Suramericanas, suscrito en Brasilia, República Federativa del Brasil, el 23 de mayo de 2008, dejará de tener efecto en el orden jurídico chileno e internacional para la República de Chile a partir del día 14 de diciembre de 2019.
