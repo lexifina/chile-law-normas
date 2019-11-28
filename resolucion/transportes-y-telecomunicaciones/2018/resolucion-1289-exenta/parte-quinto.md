@@ -1,1 +1,0 @@
-Artículo quinto.- Exceptúense del alcance de esta resolución exenta aquellas autorizaciones que hayan sido otorgadas en la banda 3.400 - 3.800 MHz a alguno de los organismos que forman parte de la administración centralizada o descentralizada del Estado de Chile.
