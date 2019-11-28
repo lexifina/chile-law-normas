@@ -1,0 +1,2 @@
+Por resolución C.P.P.W. Ord. N° 12.600/ Vrs., del 8 de noviembre de 2019, se establecen las siguientes condiciones a la Empresa Portuaria Austral para hacer uso del frente de atraque del muelle Guardián Brito, en cumplimiento a las obligaciones que se describen en la presente resolución.
+El texto íntegro de esta resolución local se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl) Usuario Marítimo - Resoluciones Locales.
