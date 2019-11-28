@@ -1,0 +1,1 @@
+Tercero: Suspéndase, hasta el 21 de diciembre de 2019, el plazo de prescripción del cobro de excedentes vencidos entre el 21 de octubre de 2019 y el 10 de noviembre del mismo año, en todas las Unidades de Crédito del país.

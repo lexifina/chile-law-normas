@@ -1,0 +1,1 @@
+Cuarto: Aplíquese en Forma Retraoctiva lo resuelto anteriormente conforme a la norma del artículo 52 de la ley Nº 19.880, de 2003, de Bases de Procedimientos Administrativos, que rigen los Actos de los Órganos de la Administración del Estado.

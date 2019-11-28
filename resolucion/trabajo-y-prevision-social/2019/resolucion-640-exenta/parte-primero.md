@@ -1,0 +1,1 @@
+Primero: Suspéndase el Cálculo de los Montos Devengados por Concepto de Intereses, desde el 21 de octubre de 2019 y hasta el 10 de noviembre del mismo año, ambos días incluidos, respecto de aquellos créditos cuyo vencimiento estaba previsto para esa época, otorgados en las Unidades de Crédito que no efectuaron remate en las fechas programadas en el mes de octubre de 2019.
