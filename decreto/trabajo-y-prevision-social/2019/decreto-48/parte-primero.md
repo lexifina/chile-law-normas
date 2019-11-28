@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del 5 de agosto de 2019, a doña Denisse Francis Madrid Larroza, cédula de identidad Nº 15.064.814-9, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana, en grado 4 de la EUS, Planta del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Santiago.
