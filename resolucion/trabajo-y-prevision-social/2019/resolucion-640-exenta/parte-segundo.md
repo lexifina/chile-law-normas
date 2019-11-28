@@ -1,0 +1,1 @@
+Segundo: Pospónganse los Remates de Especies de Plazo Vencido de las Unidades de Crédito del país que no efectuaron los remates programados para el mes de octubre de 2019, para el mes de noviembre del mismo año.
