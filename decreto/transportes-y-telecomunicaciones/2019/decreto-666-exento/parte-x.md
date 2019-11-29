@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señaladas en la letra d) de los vistos otorgadas a la empresa Media Networks Services Chile SpA, RUT N° 76.243.733-3, en el sentido que su nuevo titular es TIWS Chile II SpA, RUT Nº 76.540.944-3, ambos con domicilio en Av. Providencia N° 111, comuna de Providencia, Región Metropolitana de Santiago.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión, de acuerdo a lo establecido en el decreto que otorgó la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
