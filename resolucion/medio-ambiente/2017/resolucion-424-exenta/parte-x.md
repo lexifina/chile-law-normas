@@ -8,14 +8,15 @@ Divisiones
 Departamentos
 . Departamento de Gestión de la Información
 . Departamento de Administración y Finanzas
-. Departamento de Planificación y Control de Gestión
-. Departamento de Relaciones Institucionales
+. Departamento de Análisis Ambiental
+. Departamento de Gestión Institucional
 Oficinas
 . Oficina de Comunicaciones
-. Oficina de Auditoría Interna
-. Oficina de Transparencia y Participación Ciudadana
+. Oficina de Auditoría Interna y Control de Gestión.
+. Oficina de Transparencia y Participación
+Ciudadana
 . Servicio de Bienestar
-. Oficinas Regionales
+. Oficinas Regionales.
 2. Establécense las siguientes funciones asociadas a la organización interna precedente:
 2.1. Superintendente. La Superintendencia del Medio Ambiente estará a cargo de un superintendente, a quien corresponderá ejercer todas las funciones que el ordenamiento jurídico atribuye a un jefe de servicio, en la medida que ellas no se encuentren asignadas a otras jefaturas o bien, no hayan sido especialmente delegadas en otros funcionarios de éste órgano. Especialmente le corresponderá:
 a) Imponer sanciones de conformidad a lo señalado en la ley orgánica de la Superintendencia y declarar la ejecución satisfactoria de los programas de cumplimiento y de los planes de reparación.
@@ -67,28 +68,25 @@ b) Elaborar, gestionar, coordinar y supervisar la ejecución y cumplimiento de l
 c) Organizar y coordinar el funcionamiento de la Red Nacional de Fiscalización Ambiental (Renfa).
 d) Velar por que los organismos sectoriales que cumplen funciones de fiscalización ambiental adopten y respeten todos los criterios que la Superintendencia establezca en relación a la forma de ejecutar las actuaciones de fiscalización.
 e) Ejecutar las acciones de fiscalización ambiental respecto de las normas de emisión, de las normas de calidad y de las resoluciones de calificación ambiental de carácter interregionales.
-f) Dictar los actos administrativos destinados a requerir información conforme a lo dispuesto en las letras e) y m) del artículo 3 de la ley orgánica de la Superintendencia, en materias propias de su división relacionadas con el cumplimiento de las normas de emisión, normas de calidad, terceros autorizados y de las resoluciones de calificación ambiental de carácter interregionales.
-g) Asesorar al superintendente en su función de definir protocolos, procedimientos y métodos de análisis para el examen, control y medición del cumplimiento de instrumentos de carácter ambiental, así como para el ejercicio de su facultad para impartir normas y directrices de carácter técnico, en materia de fiscalización ambiental.
+f) Dictar los actos administrativos destinados a requerir información conforme a lo dispuesto en las letras e) y m) del artículo 3 de la ley orgánica de la Superintendencia, en materias propias de su división, relacionadas con el cumplimiento de las normas de emisión, normas de calidad, terceros autorizados y de las resoluciones de calificación ambiental de carácter interregionales.
+g) Asesorar al Superintendente en su función de definir protocolos, procedimientos y métodos de análisis para el examen, control y medición del cumplimiento de instrumentos de carácter ambiental, así como para el ejercicio de su facultad para impartir normas y directrices de carácter técnico, en materia de fiscalización ambiental.
 h) Apoyar a la División de Sanción y Cumplimiento en la tramitación, aprobación o rechazo de los programas de cumplimiento, en lo que diga relación con los criterios de verificabilidad de los mismos.
 i) Apoyar a la División de Sanción y Cumplimiento en la tramitación, aprobación o rechazo de los planes de reparación.
-j) Proponer al superintendente la adopción de medidas provisionales y medidas urgentes y transitorias, según corresponda.
+j) Proponer al Superintendente la adopción de medidas provisionales y medidas urgentes y transitorias, según corresponda.
 k) Coordinar, gestionar y supervisar la labor regional referente a los procesos de fiscalización, actuando, en lo referido a estas materias, como nexo entre las distintas unidades operativas de la Superintendencia, debiendo, además, informar y mantener actualizados, a los encargados de las oficinas regionales, de los criterios técnicos institucionales.
 l) Actuar como contraparte técnica en los procesos de elaboración de normas de carácter técnico llevados a cabo por el Ministerio del Medio Ambiente o por cualquier órgano de la administración del Estado, en materias de competencia de la Superintendencia.
-m) Administrar y fiscalizar el proceso de autorización y control de las Entidades Técnicas de Fiscalización Ambiental y de los Inspectores Ambientales, así como asesorar en el ejercicio de la rectoría técnica que le corresponde a la Superintendencia en estas materias.
-n) Administrar y fiscalizar el proceso de autorización y control de las Entidades Técnicas de Certificación Ambiental y de los Evaluadores de Conformidad Ambiental, cuando corresponda, así como asesorar en el ejercicio de la rectoría técnica que le corresponde a la Superintendencia en estas materias.
-o) Administrar los registros relacionados con las Entidades Técnicas de Fiscalización Ambiental y con las Entidades Técnicas de Certificación Ambiental y de los Evaluadores de Conformidad Ambiental.
-p) Gestionar el programa de mantención de equipos e instrumentos destinados a la fiscalización.
-q) Dictar los actos administrativos destinados a aprobar, modificar, revocar y validar los sistemas de monitoreo continuo de emisiones o de monitoreos alternativos que deban instalarse y operarse para que los regulados den cumplimiento a lo dispuesto en las diversas normas de emisión de contaminantes emitidos a la atmósfera desde fuentes estacionarias, así como en planes de seguimiento ambiental establecidos en resoluciones de calificación ambiental.
-r) Dictar los actos administrativos destinados a aprobar, modificar o revocar los programas de monitoreo provisional y definitivo, en que se establecen las condiciones específicas para el monitoreo de las descargas de residuos líquidos industriales.
-s) Dictar los actos administrativos destinados a aprobar, modificar o revocar la calificación de representatividad de las estaciones de monitoreo de calidad de aire que son administradas por el Ministerio del Medio Ambiente, así como de aquellas que son administradas por privados y que previamente hayan sido calificadas de interés público por el Ministerio del Medio Ambiente.
-t) Dictar los actos administrativos asociados a la función de verificación del estado de avance de los planes de prevención y/o descontaminación.
-u) Dictar los actos administrativos que, de acuerdo con una norma de emisión o un plan de prevención y/o descontaminación, den cuenta del cumplimiento de obligaciones que correspondan a una fuente o actividad, en los casos en que dichos instrumentos establezcan la obligación de presentar acciones, informes, reportes u otros, ante esta Superintendencia.
-v) Dictar los actos administrativos destinados a aprobar o rechazar las propuestas metodológicas de cuantificación de emisiones y generar los reportes necesarios para el cumplimiento de lo establecido en el artículo 8 de la ley Nº 20.780.
-w) Citar a declarar a los representantes, directores, administradores, asesores y dependientes de los sujetos fiscalizados, como asimismo a testigos, respecto de algún hecho cuyo conocimiento estime necesario para el cumplimiento de sus funciones, en los términos del artículo 29 de la ley orgánica de la Superintendencia.
-x) Cumplir con las labores de asistencia, orientación y promoción al cumplimiento, en las materias que competan a su división.
-y) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignen y todas las demás que determine el superintendente.
-Toda referencia al Departamento de Normalización y Acreditación deberá entenderse efectuada a la División de Fiscalización, que será su continuadora para todos los efectos.
-Solo el jefe de la división podrá dictar los actos administrativos necesarios para el cumplimiento de las funciones aquí expresamente encomendadas.
+m) Gestionar el programa de mantención de equipos e instrumentos destinados a la fiscalización.
+n) Dictar los actos administrativos destinados a aprobar, modificar, revocar y validar los sistemas de monitoreo continuo de emisiones o de monitoreos alternativos que deban instalarse y operarse para que los regulados den cumplimiento a lo dispuesto en las diversas normas de emisión de contaminantes emitidos a la atmósfera desde fuentes estacionarias, así como en planes de seguimiento ambiental establecidos en resoluciones de calificación ambiental.
+o) Dictar los actos administrativos destinados a aprobar, modificar o revocar los programas de monitoreo provisional y definitivo, en que se establecen las condiciones específicas para el monitoreo de las descargas de residuos líquidos industriales.
+p) Dictar los actos administrativos destinados a aprobar, modificar o revocar la calificación de representatividad de las estaciones de monitoreo de calidad de aire que son administradas por el Ministerio del Medio Ambiente, así como de aquellas que son administradas por privados y que previamente hayan sido calificadas de interés público por el Ministerio del Medio Ambiente.
+q) Dictar los actos administrativos asociados a la función de verificación del estado de avance de los planes de prevención y/o descontaminación.
+r) Dictar los actos administrativos que, de acuerdo con una norma de emisión o un plan de prevención y/o descontaminación, den cuenta del cumplimiento de obligaciones que correspondan a una fuente o actividad, en los casos en que dichos instrumentos establezcan la obligación de presentar acciones, informes, reportes u otros, ante esta Superintendencia.
+s) Dictar los actos administrativos destinados a aprobar o rechazar las propuestas metodológicas de cuantificación de emisiones y generar los reportes necesarios para el cumplimiento de lo establecido en el artículo 8 de la ley Nº 20.780.
+t) Citar a declarar a los representantes, directores, administradores, asesores y dependientes de los sujetos fiscalizados, como asimismo a testigos, respecto de algún hecho cuyo conocimiento estime necesario para el cumplimiento de sus funciones, en los términos del artículo 29 de la ley orgánica de la Superintendencia.
+u) Cumplir con las labores de asistencia, orientación y promoción al cumplimiento, en las materias que competan a su división.
+v) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignen y todas las demás que determine el Superintendente.
+Solo el jefe de la división podrá dictar los actos administrativos necesarios para el cumplimiento de las funciones aquí expresamente encomendadas".
+Por último, elimínese el numeral 5º de la resolución exenta Nº 1.623, de 26 de diciembre de 2018, de la Superintendencia del Medio Ambiente.
 2.5. División de Sanción y Cumplimiento. La División de Sanción y Cumplimiento estará a cargo de un jefe de división y desempeñará las siguientes funciones:
 a) Efectuar el examen de mérito y seriedad de las autodenuncias presentadas, procediendo a solicitar todas las acciones de fiscalización ambiental y demás actuaciones que sean necesarias para cumplir con la debida tramitación y gestión de ellas.
 b) Recibir los antecedentes de la División de Fiscalización que constaten hallazgos o no conformidades, procediendo a realizar la investigación, según correspondiere.
@@ -138,23 +136,7 @@ j) Ejercer la acción administrativa de la Superintendencia, en lo relativo a la
 k) Diseñar, administrar, ejecutar y actualizar permanentemente los registros de información que, en el cumplimiento de sus funciones, debe administrar.
 l) Realizar el seguimiento de los procedimientos disciplinarios.
 m) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el superintendente.
-2.8. Departamento de Planificación y Control de Gestión. El Departamento de Planificación y Control de Gestión estará a cargo de un jefe de departamento y desempeñará las siguientes funciones:
-a) Coordinar y apoyar la gestión de los procesos de planificación estratégica que se lleven a cabo en la institución, así como velar por la correcta formulación y ejecución presupuestaria.
-b) Establecer y mantener un sistema de planificación y control de gestión institucional, que permita:
-i. Acompañar y asesorar en la gestión de proyectos críticos o emblemáticos para la Superintendencia del Medio Ambiente.
-ii. Coordinar indicadores y metas de gestión a nivel institucional en conjunto con cada centro de responsabilidad y gestionarlos ante el órgano competente.
-iii. Realizar seguimiento de metas y compromisos, a nivel institucional y de cada centro de responsabilidad.
-iv. Elaborar reportes de gestión periódicos que apoyen la toma de decisiones.
-v. Coordinar y gestionar el proceso de Gestión de Riesgos Institucionales, impulsado por la Presidencia, a través del Consejo de Auditoría Interna General de Gobierno o por cualquier otro órgano de la Administración del Estado.
-vi. Formular, monitorear y evaluar los compromisos y metas asimilables al componente institucional, así como al componente colectivo, de acuerdo a la normativa vigente.
-c) Administrar el sistema de incentivos, metas de gestión, calidad y servicio ligadas al desempeño institucional, asociado a la asignación de gestión definido en el Título III del decreto con fuerza de ley Nº 3, de 2010, Minsegpres.
-d) Velar por el cumplimiento de lo establecido en el Reglamento para la aplicación del artículo 12 letra a) de la ley orgánica de la Superintendencia del Medio Ambiente o de la norma que la reemplace.
-e) Coordinar la formulación del presupuesto de la Superintendencia, verificando la consistencia con los instrumentos de gestión del Estado, así como los de carácter interno y con los compromisos de gestión adquiridos a nivel institucional y con cada centro de responsabilidad.
-f) Controlar la ejecución de los recursos presupuestarios anuales asignados en la ley de presupuestos para el funcionamiento del servicio.
-g) Apoyar la formulación, realizar seguimiento y evaluación de los convenios de desempeño individual de los directivos asociados al sistema de alta dirección pública.
-h) Incorporar herramientas, metodologías, estándares o buenas prácticas que permitan mejorar la gestión institucional.
-i) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el superintendente.
-Toda referencia hecha al Departamento de Planificación, Control y Estudios debe entenderse efectuada al Departamento de Planificación y Control de Gestión.
+2.8. Eliminado.
 2.9. Departamento de Relaciones Institucionales. El Departamento de Relaciones Institucionales estará a cargo de un jefe de departamento y desempeñará las siguientes funciones:
 a) Efectuar una labor de seguimiento de las relaciones del servicio con el Ministerio del Medio Ambiente, con los órganos de la administración del Estado con competencias en fiscalización ambiental, con el Congreso Nacional y demás organizaciones gubernamentales y sociales.
 b) Participar en la coordinación y discusión de temas político-técnicos que incidan en la relación de la Superintendencia con los actores referidos en el punto anterior, reportando directamente al superintendente.
@@ -166,24 +148,33 @@ g) Realizar el diseño y encargarse de la ejecución del plan de comunicaciones 
 h) Cooperar con las divisiones de Fiscalización y de Sanción y Cumplimiento en las labores de coordinar la información generada en las oficinas regionales, respecto de los procesos de fiscalización o sanción, actuando como nexo entre las distintas unidades de la Superintendencia.
 i) Atender requerimientos y necesidades de las oficinas regionales, coordinando la solución o respuesta de las unidades involucradas, a fin de coadyuvar al buen desarrollo de la gestión administrativa de las mismas.
 j) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el superintendente.
-2.10. Oficina de Comunicaciones. La Oficina de Comunicaciones dependerá del Departamento de Relaciones Institucionales y desempeñará las siguientes funciones:
+2.10. Oficina de Comunicaciones. La Oficina de Comunicaciones dependerá del Gabinete del Superintendente y desempeñará las siguientes funciones:
 a) Planificar, dirigir, ejecutar y coordinar todas las actividades de difusión y comunicación, tanto de carácter externo como interno, de la Superintendencia.
 b) Apoyar en el desarrollo de piezas gráficas y comunicacionales para las campañas de carácter informativo y educacional que implemente la Superintendencia, en el marco del cumplimiento de sus funciones.
-c) Asesorar al superintendente en materias de comunicación e imagen institucional de la Superintendencia y su relación con los medios de comunicación.
-d) Centralizar las solicitudes de los medios de comunicación y coordinar las respuestas de las diferentes unidades que componen el servicio.
+e) Asesorar al Superintendente en materias de comunicación e imagen institucional de la Superintendencia y su relación con los medios de comunicación.
+d) Centralizar las solicitudes de los medios de comunicación y coordinar las respuestas de las diferentes unidades que componen el Servicio.
 e) Colaborar con la generación de los contenidos que se publicarán en el sitio web de la Superintendencia.
-f) Proponer al superintendente el otorgamiento de patrocinios, auspicios y apoyos similares, cuando corresponda.
-g) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el superintendente.
+f) Proponer al Superintendente el otorgamiento de patrocinios, auspicios y apoyos similares, cuando corresponda.
+g) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el Superintendente.
 Toda referencia hecha al Subdepartamento de Comunicaciones debe entenderse efectuada a la Oficina de Comunicaciones, que es su continuadora para todos los efectos.
-2.11. Oficina de Auditoría Interna. La Oficina de Auditoría Interna estará a cargo de un Auditor Interno y desempeñará las siguientes funciones:
+2.11. Oficina de Auditoría Interna y Control de Gestión. La Oficina de Auditoría Interna y Control de Gestión estará a cargo de un Auditor Interno y desempeñará las siguientes funciones:
 a) Entregar asesoría técnica especializada en materias de auditoría interna y control interno de la Superintendencia.
 b) Promover el cumplimiento en materias de auditoría interna y control interno de la Superintendencia.
 c) Evaluar en forma permanente el sistema de control interno institucional, efectuando las recomendaciones para su mejoramiento, en los ámbitos financieros y operativos.
 d) Definir los puntos críticos de su ámbito de acción asociados a riesgos administrativos y de gestión, aportando información para la elaboración de la matriz de riesgos institucional.
 e) Planificar e implementar el plan de auditorías anual de la institución, así como el modelo de gestión y la modalidad de implementación de las mismas.
 f) Ratificar los informes de auditoría resultantes de la aplicación del plan y hacer seguimiento e implementar acciones correctivas, a partir de hallazgos de auditoría o de otras oportunidades de mejora.
-g) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el superintendente.
-Para el cumplimiento de las funciones aquí establecidas la Oficina de Auditoría Interna dependerá directamente del superintendente.
+g) Coordinar y apoyar la gestión de los procesos que se lleven a cabo en la institución.
+i) Establecer y mantener un sistema de planificación y control de gestión institucional, que permita:
+i. Coordinar indicadores y metas de gestión a nivel institucional en conjunto con cada centro de responsabilidad y gestionarlos ante el órgano competente.
+iii. Realizar seguimiento de metas y compromisos, a nivel institucional y de cada centro de responsabilidad.
+iv. Elaborar reportes de gestión periódicos que apoyen la toma de decisiones.
+v. Coordinar y gestionar el proceso de Gestión de Riesgos Institucionales, impulsado por la Presidencia, a través del Consejo de Auditoría Interna General de Gobierno o por cualquier otro órgano de la Administración del Estado.
+vi. Formular, monitorear y evaluar los compromisos y metas asimilables al componente institucional, así como al componente colectivo, de acuerdo a la normativa vigente.
+h) Administrar el sistema de incentivos, metas de gestión, calidad y servicio ligadas al desempeño institucional, asociado a la asignación de gestión definido en el Título III del decreto con fuerza de ley Nº 3, de 2010, Minsegpres.
+i) Apoyar la formulación, realizar seguimiento y evaluación de los convenios de desempeño individual de los directivos asociados al sistema de alta dirección pública.
+j) Realizar cualquier otra actuación necesaria para el debido cumplimiento de las funciones que se le asignan y todas las demás que determine el Superintendente.
+Para el cumplimiento de las funciones aquí establecidas la Oficina de Auditoría Interna y Control de Gestión dependerá directamente del Superintendente.
 2.12. Oficina de Transparencia y Participación Ciudadana. La Oficina de Transparencia y Participación Ciudadana dependerá del gabinete del superintendente y desempeñará las siguientes funciones:
 a) Coordinar, desarrollar, implementar, ejecutar y controlar funcionalmente el Sistema Integrado de Atención al Ciudadano, así como dar tramitación a las respuestas que correspondan a las solicitudes de acceso a la información y consultas ciudadanas.
 b) Llevar a cabo acciones y gestiones para el cumplimiento de la Ley Nº 20.285 sobre Acceso a la Información Pública o de la norma que la reemplace.
@@ -238,16 +229,16 @@ III. Oficina Regional de Antofagasta
 IV. Oficina Regional de Atacama
 V. Oficina Regional de Coquimbo
 VI. Oficina Regional de Valparaíso
-VII. Oficina Regional Región Metropolitana
-VIII. Oficina Regional de O'Higgins
-IX. Oficina Regional del Maule
-X. Oficina Regional de Ñuble
-XI. Oficina Regional del Biobío
-XII. Oficina Regional de la Araucanía
-XIII. Oficina Regional de Los Ríos
-XIV. Oficina Regional de Los Lagos
-XV. Oficina Regional de Aysén
-XVI. Oficina Regional de Magallanes y de la Antártica Chilena
+VII. Oficina Regional de O'Higgins
+VIII. Oficina Regional del Maule
+IX. Oficina Regional de Ñuble
+X. Oficina Regional del Biobío
+XI. Oficina Regional de la Araucanía
+XII. Oficina Regional de Los Ríos
+XIII. Oficina Regional de Los Lagos
+XIV. Oficina Regional de Aysén
+XV. Oficina Regional de Magallanes y de la Antártica Chilena".
+Para todos los efectos, las funciones de la Oficina Regional Región Metropolitana, pasarán a ser gestionadas por el nivel central de la División de Fiscalización.
 Para el cumplimiento de las funciones aquí establecidas las oficinas regionales dependerán directamente del superintendente. No obstante, en cuanto a los aspectos técnicos, propios de la fiscalización, dependerán del jefe de la División de Fiscalización.
 Las menciones hechas a las Macrozona Norte; Macrozona Centro y Macrozona Sur deben entenderse e interpretarse de acuerdo al alcance funcional y territorial que corresponda a cada oficina regional o al encargado regional al que competa directamente la labor o tarea de que se trate.
 La delegación de facultades efectuada en los jefes de las oficinas Macro Zonales Norte y Sur deben entenderse realizadas en los jefes de las oficinas regionales de Antofagasta y Los Ríos, respectivamente.
