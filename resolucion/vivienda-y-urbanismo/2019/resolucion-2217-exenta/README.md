@@ -1,6 +1,6 @@
 # Resolución 2217 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN EXTRAORDINARIA EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, TÍTULO II, MEJORAMIENTO DE LA VIVIENDA Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE LAS VIVIENDAS AFECTADAS POR PLAGAS DE XILÓFAGOS, EN LA REGIÓN DE COQUIMBO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136990&idVersion=2019-10-03>
-- Date: 2019-10-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de octubre de 2019 (2019-10-03); publicada en el Diario Oficial el 3 de octubre de 2019, promulgada el 27 de septiembre de 2019)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136990&idVersion=2019-12-03>
+- Date: 2019-12-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de diciembre de 2019 (2019-12-03))
 - Text layer: html
 - Units: full text (no article headings found)
