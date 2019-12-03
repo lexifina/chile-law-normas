@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que los profesionales de la educación individualizados en la tabla precedente, no se regirán por las normas del Título III del Decreto con Fuerza de Ley Nº 1, de 1996, del Ministerio de Educación, a partir del mes siguiente al de la total tramitación del presente acto administrativo.
