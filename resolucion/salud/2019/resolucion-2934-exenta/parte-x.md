@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta N° 2.503, de fecha 16 de septiembre de 2019 , en el sentido de señalar correctamente la fecha de la resolución exenta N° 1.616 de 2018, sustituyéndose en el primer párrafo de la parte dispositiva, la frase "28 de junio de 2019", por "28 de junio de 2018".
