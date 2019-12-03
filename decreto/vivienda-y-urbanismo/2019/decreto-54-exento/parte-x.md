@@ -1,0 +1,2 @@
+1º.- Apruébase el programa de expropiación referente a una porción de inmueble del propietario aparente, ubicado en la comuna de Parral, Región del Maule, de una superficie total 768,14 metros cuadrados, destinados al proyecto de conexión a red de alcantarillado público, Comité Santa Leonor de Parral, de acuerdo al terreno que se singulariza a continuación:
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Linares, Región del Maule, si lo hubiere.
