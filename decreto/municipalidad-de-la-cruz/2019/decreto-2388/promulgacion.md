@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese a Carabineros de Chile, Juzgado de Policía Local, Dirección de Obras, Inspección Municipal, Transparencia Municipal y archívese.- Maite Larrondo Laborde, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
