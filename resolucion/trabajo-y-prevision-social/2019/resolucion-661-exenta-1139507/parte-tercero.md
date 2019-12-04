@@ -1,0 +1,1 @@
+Tercero: Déjase establecido que, para la renovación del crédito pignoraticio otorgado en la forma y período señalado en el resuelvo primero, se aplicará la tasa de interés y el porcentaje de derecho de emisión fijados en la resolución exenta Nº 656, de fecha 7 de agosto de 2015, señalada en el considerando Nº 5.

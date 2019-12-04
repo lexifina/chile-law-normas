@@ -1,0 +1,1 @@
+Sexto: Encomiéndase al Departamento de Crédito en coordinación con la Oficina de Comunicaciones, la difusión de lo dispuesto en la presente resolución a los usuarios en las respectivas Unidades de Crédito y usuarios en general.
