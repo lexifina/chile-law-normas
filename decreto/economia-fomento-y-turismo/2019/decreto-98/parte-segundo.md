@@ -1,0 +1,3 @@
+Artículo segundo transitorio.
+Los concursos iniciados con anterioridad a la entrada en vigencia del presente reglamento seguirán tramitándose conforme a las normas vigentes a la fecha de la aprobación de las bases de dichos concursos, hasta su total tramitación.
+Asimismo, los proyectos financiados por el Fondo que se encuentren en ejecución a la época de entrada en vigencia del presente reglamento serán regulados por el decreto Nº 37, de 2005, del entonces Ministerio de Economía, Fomento y Reconstrucción, hasta que se apruebe la rendición de cuentas respectiva o se restituyan los fondos no rendidos, objetados o no ejecutados.
