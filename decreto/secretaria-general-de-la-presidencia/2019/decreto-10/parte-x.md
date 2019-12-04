@@ -1,0 +1,1 @@
+Desígnase, a contar del día 4 de noviembre de 2019, a don Juan Francisco Galli Basili, cédula nacional de identidad Nº 10.993.470-4, en el cargo de Subsecretario General de la Presidencia, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
