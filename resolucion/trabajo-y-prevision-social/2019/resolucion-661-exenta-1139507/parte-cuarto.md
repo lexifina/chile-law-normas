@@ -1,0 +1,1 @@
+Cuarto: Introdúzcase, al programa informático OCP, bajo la responsabilidad del Subdepartamento de Informática, las modificaciones que sean necesarias tendientes a considerar lo aprobado mediante el presente acto administrativo.
