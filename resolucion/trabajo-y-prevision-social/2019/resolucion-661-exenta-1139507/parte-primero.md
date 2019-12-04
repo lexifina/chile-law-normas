@@ -1,0 +1,1 @@
+Primero: Concédase a los usuarios de la Dirección General del Crédito Prendario, el beneficio de aplicación de tasa de interés de 0% y suspensión del cobro del derecho de emisión por los créditos pignoraticios de prenda civil y renovaciones, iguales o inferiores a $60.000, que se otorguen entre el 29 de noviembre y el 31 de diciembre de 2019.
