@@ -1,0 +1,1 @@
+Artículo primero. El presente Reglamento entrará en vigencia para el período calificatorio que se inicia con posterioridad a la fecha de su publicación en el Diario Oficial, fecha desde la cual se entenderá derogado el decreto supremo Nº 245 de 2000 del Ministerio de Salud , que estableció el Reglamento Especial de Calificaciones del personal del instituto.
