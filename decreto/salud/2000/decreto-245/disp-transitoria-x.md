@@ -1,1 +1,0 @@
-Articulo: La fecha de vigencia del presente Reglamento de Calificaciones del Personal del Instituto de Salud Pública de Chile será a partir del período calificatorio que se inicia el 1º de septiembre de 2000.
