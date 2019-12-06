@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN DÍAS QUE SE SEÑALAN POR RUTA Nº 68
+Núm. 7.998 exenta.- Santiago, 3 de diciembre de 2019.
+Vistos:
+La ley Nº 18.059; las resoluciones Nº 39, de 1992 y Nº 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; los artículos 107 y 113 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, Nº 18.290; el decreto supremo Nº 83, de 1985, y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, relativo a Redes Viales Básicas; la resolución exenta Nº 347, de 1987, del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones posteriores; Ord. Nº 2524, de 2 de diciembre de 2019, del Subsecretario de Obras Públicas; resolución Nº 7, de 2019, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante Ord. Nº 2524, de 2 de diciembre de 2019, del Subsecretario de Obras Públicas, se solicita autorización de esta Secretaría Regional, para realizar cortes y desvíos para el tránsito de vehículos motorizados en la Ruta 68 (Santiago - Valparaíso), en las fechas y horarios que indica, con motivo de la próxima contingencia correspondiente a la celebración de la Inmaculada Concepción de 2019, a causa de la "Peregrinación de Lo Vásquez".
+2.- Que, es necesario otorgar las mayores condiciones de seguridad posibles, especialmente para aquellos peregrinos que se desplazarán caminando con destino al Santuario de Lo Vásquez.
+3.- Que, por lo expuesto, existe una causa justificada en los términos del artículo Nº 113 del DFL Nº 1/2007, citado en visto, para disponer la medida que se establece en el resuelvo del presente acto administrativo.
+Resuelvo:
