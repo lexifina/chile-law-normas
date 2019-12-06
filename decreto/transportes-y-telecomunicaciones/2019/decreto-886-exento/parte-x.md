@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQC-688, para la localidad de Arauco, Región del Biobío, por renuncia de su titular, Comunicaciones e Inversiones, Cristian Rodrigo Rojas Cabrera E.I.R.L., RUT N° 76.213.115-3, de conformidad con lo dispuesto en el artículo 23° de la ley.
