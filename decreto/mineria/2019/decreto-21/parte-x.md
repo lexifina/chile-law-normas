@@ -1,0 +1,1 @@
+Declárese desierto el proceso de designación del cargo de Vicepresidente/a Ejecutivo/a de la Comisión Chilena del Cobre, Nivel I EUS de la planta directiva del organismo, que corresponde al primer nivel jerárquico.
