@@ -16,7 +16,7 @@ de emisión de la señal.
 - Plazo inicio
 de transmisiones : 60 días.
 - Potencia máxima : 50 watts.
-- Frecuencia : 97,7 MHz.
+- Frecuencia : 97,9 MHz.
 CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 180KF8EHF.
 - Desviación máxima : ± 75 KHz.
