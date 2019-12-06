@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Casablanca, Región de Valparaíso, señal distintiva XQB-386, cuyo titular es Comunicaciones e Inversiones César Ramos Silva E.I.R.L., RUT Nº 76.026.183-1, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a la 97,9 MHz.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
