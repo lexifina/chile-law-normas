@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 28 de agosto de 2019, a doña Paola Lorena Chong González, RUN Nº 11.843.169-3, Abogada, en el cargo de Secretaria Regional Ministerial de Economía, Fomento y Turismo de la Región de Tarapacá, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
