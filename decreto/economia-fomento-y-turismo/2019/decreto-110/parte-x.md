@@ -1,0 +1,4 @@
+Acéptase la renuncia voluntaria, a contar del 1 de octubre de 2019, presentada por el Sr. Ignacio Javier René Tello Cardone, RUN Nº 15.523.391-5, al nombramiento dispuesto por decreto Nº 72, de 2018 , en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Libertador General Bernardo O'Higgins, grado 5º EUS, de la planta de Directivos en la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Déjase constancia que:
+El Sr. Tello Cardone se encuentra sometido a proceso disciplinario en trámite, conforme resolución administrativa exenta Nº 2.830, de fecha 20 de agosto de 2019, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+La persona anteriormente individualizada no presenta cargos pecuniarios con el Servicio al momento de su renuncia, según consta en certificado adjunto.
