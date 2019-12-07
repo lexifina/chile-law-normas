@@ -1,0 +1,1 @@
+Anótese, notifíquese a los Directores Zonales de Pesca, publíquese en el Diario Oficial por cuenta de esta Subsecretaría de Pesca y Acuicultura y archívese.- Román Zelaya Ríos, Subsecretario de Pesca y Acuicultura.
