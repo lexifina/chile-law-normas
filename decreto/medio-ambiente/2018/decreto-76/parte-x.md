@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 1 de agosto de 2018, la renuncia presentada por la señora Andrea Verónica Flies Lara, RUT 9.494.764-2, Directivo de Exclusiva Confianza, Planta, Grado 4° E.U.S., con residencia en Temuco, al cargo de Secretaria Regional Ministerial del Medio Ambiente de la Región La Araucanía.
+2. Establécese que la señora Andrea Verónica Flies Lara no se encuentra sometida a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que por razones impostergables de buen servicio, el presente acto entrará en vigencia desde su dictación, sin esperar su total tramitación.
