@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 2 de agosto de 2018, la renuncia presentada por el señor Cristian Fernando Ruiz Cerpa, RUT 7.258.219-5, Directivo de Exclusiva Confianza, Planta, grado 4° EUS, con residencia en Santiago, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región Metropolitana.
+2. Establécese que el señor Cristian Fernando Ruiz Cerpa no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que por razones impostergables de buen servicio, el presente acto entrará en vigencia desde su dictación, sin esperar su total tramitación.
