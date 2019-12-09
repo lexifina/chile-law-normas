@@ -1,0 +1,1 @@
+1°. Acéptese, a contar del 12 de noviembre de 2019, la renuncia voluntaria presentada por D. Marcelo Larrondo Calderón, RUN 8.208.552-1, al cargo de Director del Servicio de Salud Osorno, grado 2° EUS, de la Planta Directiva de dicho Servicio, de primer nivel jerárquico.
