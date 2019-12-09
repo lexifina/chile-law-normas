@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 22 de mayo de 2019, la renuncia presentada por el señor Cristian Rubén Felmer Bonhomme, RUT 14.146.637-2, Directivo de Exclusiva Confianza, Planta, grado 4° EUS, con residencia en La Serena, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Coquimbo.
+2. Establécese que el señor Cristian Rubén Felmer Bonhomme se encuentra sometido a sumarios administrativos en tramitación y presenta deudas con el Servicio.
+3. Establécese que por razones impostergables de buen servicio, la presente renuncia se hizo efectiva a contar del día 22 de mayo de 2019, sin esperar la total tramitación del presente acto.
