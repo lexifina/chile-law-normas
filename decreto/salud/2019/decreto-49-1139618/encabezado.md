@@ -1,0 +1,9 @@
+ACEPTA RENUNCIA VOLUNTARIA DE D. FERNANDO SOTO PINTO AL CARGO DE DIRECTOR SERVICIO SALUD O'HIGGINS, DE PRIMER NIVEL JERÁRQUICO
+Núm. 49.- Santiago, 13 de noviembre de 2019.
+Visto:
+Lo dispuesto en el artículo 32 N°10 y en el inciso primero del artículo 35 de la Constitución Política de la República de Chile; el decreto con fuerza de ley N° 1, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el Título VI de la ley N° 19.882, que regula nueva política de personal a los funcionarios públicos que indica; en el artículo 146 y 147 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N° 18.933 y N° 18.469; el decreto supremo N° 34, de 19 de julio de 2019, del Ministerio de Salud , que nombró a D. Fernando Soto Pinto como Director del Servicio de Salud O'Higgins; la carta de renuncia presentada por D. Fernando Soto Pinto al cargo antes referido; y la resolución N° 6, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de las materias de personal que se indican.
+Considerando:
+1) Que, mediante decreto supremo N° 34, citado en vistos, se nombró a D. Fernando Soto Pinto como Director del Servicio de Salud O'Higgins, de la Planta Directiva de dicho organismo.
+2) Que, D. Fernando Soto Pinto, con fecha 21 de octubre de 2019, presentó su renuncia voluntaria al cargo de Director del Servicio de Salud O'Higgins.
+3) Que, teniendo presente lo anterior,
+Decreto:
