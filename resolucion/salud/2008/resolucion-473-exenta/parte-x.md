@@ -10,6 +10,7 @@ e) El Secretario Regional Ministerial respectivo, en casos excepcionales, y por 
 f) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Índice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre de cada año.
 g) Cuando un establecimiento deba ser objeto de más de una autorización sanitaria procederá al cobro de un arancel único, correspondiente a la prestación que tenga asignado el mayor valor más el 50% de los aranceles de las otras autorizaciones.
 h) El arancel total a cobrar para aquellas empresas que, de acuerdo a lo establecido en el artículo segundo de la ley Nº 20.416, acrediten ser microempresas, pequeñas o medianas empresas, será de $1.000.
+i) El arancel total a cobrar a la persona natural que acredite que ha cumplido sesenta años de edad y que sea el beneficiario directo de la actuación administrativa, será de $1.000.
 II. Arancel de Prestaciones de Salud Ambiental
 NOTA: VER DIARIO OFICIAL DE 13.08.2008, PAGINAS 5-9
 2º. El presente arancel entrará en vigencia con fecha 18 de agosto de 2008, fecha en que quedará derogada la resolución exenta Nº 1.336 de 26 de septiembre de 1997, del Ministerio de Salud.
