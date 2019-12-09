@@ -1,0 +1,1 @@
+1°. Acéptese, a contar del 21 de octubre de 2019, la renuncia voluntaria presentada por D. Fernando Soto Pinto, RUN 8.116.713-, al cargo de Director del Servicio de Salud O'Higgins, grado 2° EUS, de la Planta Directiva de dicho Servicio, de primer nivel jerárquico.
