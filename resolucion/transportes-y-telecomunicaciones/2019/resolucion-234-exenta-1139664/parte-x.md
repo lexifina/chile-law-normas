@@ -1,0 +1,3 @@
+1. Autorízase la instalación de taxímetro para la prestación de servicios de transporte público de pasajeros en la modalidad de taxi turismo en la Región de Ñuble.
+2. El pasajero podrá optar para determinar el valor del viaje entre el uso del taxímetro o hacerlo de forma convencional.
+3. Los taxímetros que se instalen en los servicios de transporte de pasajeros en la modalidad de taxi turismo, deberán cumplir con las características fijadas en la resolución 46, de 1993, del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones, citada en vistos y a las condiciones establecidas en los artículos 79 y 80 del DS Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones.
