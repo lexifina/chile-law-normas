@@ -1,0 +1,13 @@
+LLAMA A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADA A LA ATENCIÓN DE FAMILIAS DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA
+Santiago, 2 de diciembre de 2019.- Hoy se resolvió lo que sigue:
+Núm. 2.734 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) La resolución exenta Nº 152 (V. y U.), de fecha 10 de enero de 2019, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2019, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006;
+c) El oficio Nº 592, de fecha 30 de julio de 2019, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, mediante el cual solicita la autorización para la elaboración de un llamado regional en condiciones especiales, del Programa de Protección del Patrimonio Familiar, en su Título III Ampliación de la Vivienda, regulado por el DS Nº 255 (V. y U.), de 2006;
+d) El oficio Nº 390, de fecha 20 de agosto de 2019, de la Jefa (S) del Departamento de Atención del Déficit Cualitativo, en el cual solicita pronunciamiento técnico de la División Técnica de Estudio y Fomento Habitacional, en relación a los montos indicados para cada proyecto;
+e) El Oficio Nº 556, de fecha 24 de septiembre de 2019, del Jefe de la División Técnica de Estudio y Fomento Habitacional, que responde el Oficio consignado en el Visto d) que antecede, y recomienda incorporar los montos señalados, y
+Considerando:
+1. La necesidad de atender a las familias de la Región de Magallanes y Antártica Chilena, que requieren ampliar sus viviendas para lograr un mejor estándar de sus construcciones mejorando así su calidad de vida, considerando la dificultad para la aplicación de los subsidios regulares dado el alto costo de la ejecución de obras, por su ubicación geográfica.
+2. Que, por oficio Nº 592, citado en el Visto c) el Secretario Regional Ministerial de Vivienda y Urbanismo, de la Región de Magallanes y Antártica Chilena, solicita la autorización para la realización de un llamado regional en condiciones especiales, del Programa de Protección del Patrimonio Familiar, en su Título III Ampliación de la Vivienda, regulado por el DS Nº 255 (V. y U.), de 2006, sin embargo, se realizará desde este nivel central, dicto la siguiente
+Resolución:
