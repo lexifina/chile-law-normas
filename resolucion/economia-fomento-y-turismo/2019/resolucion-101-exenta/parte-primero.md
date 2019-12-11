@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a don Manuel Alejandro López Bugueño, funcionario a contrata, cédula de identidad N° 15.913.500-4, en calidad de representante titular del Ministerio de Economía, Fomento y Turismo en el Comité de Desarrollo Productivo Regional de la Región de Los Ríos.
