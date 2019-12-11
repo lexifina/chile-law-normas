@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a doña María Cecilia Sánchez Toro, cédula de identidad N° 6.472.273-5, como consejero representante del Ministerio de Economía, Fomento y Turismo ante el Consejo Superior Laboral, a contar de esta fecha y por el período contemplado en el artículo 6, del decreto N° 6, de 2017, del Ministerio del Trabajo y Previsión Social.
