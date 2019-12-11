@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase -en caso de ausencia o impedimento del representante titular- a don Tomás Caleb Laibe Sáez, funcionario a contrata, cédula de identidad N° 17.595.517-8, en calidad de reemplazante del representante titular del Ministerio de Economía, Fomento y Turismo en el Comité de Desarrollo Productivo Regional de la Región de Los Ríos.
