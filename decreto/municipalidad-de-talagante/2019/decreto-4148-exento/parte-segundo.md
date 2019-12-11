@@ -1,0 +1,1 @@
+Artículo segundo: Podrán sufragar todos los habitantes de la comuna de Talagante, mayores de 14 años de edad, según nómina que proporcionará la Asociación Chilena de Municipalidades en coordinación con Registro Civil y los mayores de 18 años que figuren inscritos en el padrón electoral del año 2017 de la comuna de Talagante.
