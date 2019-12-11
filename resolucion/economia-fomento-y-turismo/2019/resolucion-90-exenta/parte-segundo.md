@@ -1,0 +1,1 @@
+Artículo segundo: Declárase que en conformidad con lo dispuesto en el artículo 11° del decreto N° 6 de 2017, del Ministerio del Trabajo y Previsión Social, los integrantes del Consejo Superior Laboral no serán remunerados en sus funciones.
