@@ -1,11 +1,11 @@
 1. Llámase a postulación para el otorgamiento de Subsidios para Proyectos para la Vivienda, del Capítulo segundo, del DS Nº 27 (V. y U.), de 2016, que reglamenta el Programa de Mejoramiento de Viviendas y Barrios, a las regiones de Atacama, Coquimbo, Valparaíso, Del Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, Araucanía, Los Ríos, Los Lagos, Aysén del General Carlos Ibáñez del Campo, Magallanes y la Antártica Chilena y Metropolitana.
 2. Los plazos correspondientes a los procesos y fases de postulación y selección de este llamado, serán los siguientes:
 a. Digitación de las postulaciones: desde el 23 de septiembre al 18 de octubre de 2019.
-b. Habilitación de las postulaciones: desde el 21 de octubre hasta el 11 de noviembre de 2019.
-c. Comunicación de resultados de la fase de habilitación de las postulaciones: desde el 12 de noviembre hasta el 15 de noviembre de 2019.
-d. Presentación de los proyectos: desde el 13 de noviembre al 20 de noviembre de 2019.
-e. Revisión y Calificación de los proyectos: desde el 14 de noviembre al 23 de diciembre de 2019.
-f. A partir del 23 de diciembre de 2019, se inicia el proceso de Selección de las postulaciones al presente llamado.
+b. Habilitación de las postulaciones: desde el 21 de octubre hasta el 21 de noviembre de 2019.
+c. Comunicación de resultados de la fase de habilitación de las postulaciones: desde el 22 de noviembre hasta el 26 de noviembre de 2019.
+d. Presentación de los proyectos: desde el 29 de noviembre al 9 de diciembre de 2019.
+e. Revisión y Calificación de los proyectos: desde el 10 de diciembre de 2019 al 20 de enero de 2020. Hasta esta fecha se permitirá que se ingresen en Serviu los contratos de construcción y de asistencia técnica de los proyectos que estén en evaluación.
+f. A partir del 22 de enero de 2020 se iniciará el proceso de Selección de las postulaciones al presente llamado.
 3. Los recursos disponibles para la selección de proyectos de este llamado, serán los siguientes montos por región.
 .
 Con estos montos se definirá el número de postulantes que deberán presentar las Carpetas de sus proyectos al Serviu. Asimismo, tendrán que presentar sus carpetas, los postulantes de la lista de espera señalada en el segundo párrafo del numeral 2 del Artículo 27 del DS Nº 27 (V. y U.) de 2016, que se determinará con el equivalente al 25% de los recursos dispuestos en el presente llamado, no obstante, si el número de proyectos no calificados supera dicho porcentaje, podrán aumentar los postulantes de la lista de espera hasta completar los recursos disponibles.
