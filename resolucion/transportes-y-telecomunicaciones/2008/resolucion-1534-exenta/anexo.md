@@ -646,3 +646,24 @@ vehículos de seguridad
 municipal hacia el
 lugar de la emergencia
 requerida.
+1480 Fono Emergencia La recepción de llamadas
+Linares atendidas por un operador
+(a)el Departamento de
+Seguridad Pública de la
+Ilustre Municipalidad de
+Linares, respecto de
+situaciones de seguridad
+y/o emergencia ciudadana
+que ocurran en dicha
+comuna. De esta manera,
+cuando sea necesario,
+las llamadas serán
+canalizadas por medio del
+envío oportuno de un
+móvil hacia el lugar de
+la emergencia y así
+resolverla o bien
+facilitando la labor de
+otros organismos de
+emergencia, por ejemplo,
+de Carabineros de Chile.
