@@ -1,0 +1,1 @@
+2º. Actualícese el Plan Regulador Comunal de Cerro Navia aprobado por resolución Nº 25 de la Seremi de Vivienda y Urbanismo, fecha 22.04.1993, publicado en el Diario Oficial Nº 34.696 de fecha 21.10.1993, archivado en el Conservador de Bienes Raíces Nº 17 del 28.10.1993 y sus posteriores modificaciones, de acuerdo al proyecto "Actualización Plan Regulador Comunal de Cerro Navia".
