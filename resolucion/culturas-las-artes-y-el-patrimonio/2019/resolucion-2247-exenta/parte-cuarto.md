@@ -1,0 +1,1 @@
+Artículo cuarto: Cúmplase por las personas individualizadas en el artículo primero con las normas sobre probidad administrativa, debiendo velar por ello la Unidad de Auditoría Interna, de este Ministerio.
