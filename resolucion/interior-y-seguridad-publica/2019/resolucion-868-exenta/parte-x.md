@@ -1,0 +1,2 @@
+Dispónese la notificación de la resolución exenta N° 593, de 14 de agosto de 2019, de esta Gobernación Provincial, modificada por la resolución exenta N° 847, de 7 de noviembre de 2019, a través de su publicación en el Diario Oficial.
+Conforme lo prescrito en la ley N° 19.880, incorpórese en dicha notificación, para su adecuada inteligencia, copia íntegra de las resoluciones exentas N° 593/2019, 847/2019 y del presente acto administrativo.
