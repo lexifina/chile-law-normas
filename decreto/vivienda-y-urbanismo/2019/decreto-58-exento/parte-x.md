@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiación para el año 2019, en la Región de Los Lagos, para la adquisición de lotes ubicados en la comuna de Puerto Montt, a ser destinados a la ejecución del proyecto "Mejoramiento calle El Teniente, Barrio Industrial de Puerto Montt", Código BIP 30127010-0, según Plano Planta Expropiaciones Tramo DM. 0.00 al DM. 227 / DM. 980 al DM. 1240, lámina 1 de 1, elaborado por Serviu Región de Los Lagos, y que se indican a continuación:
+.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Llanquihue, de la Región de Los Lagos, si lo hubiere.
