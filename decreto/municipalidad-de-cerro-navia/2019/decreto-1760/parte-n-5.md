@@ -1,0 +1,1 @@
+5º. Publíquese en el Diario Oficial, de conformidad a lo dispuesto en el artículo 43 de la Ley General de Urbanismo y Construcciones y el Artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
