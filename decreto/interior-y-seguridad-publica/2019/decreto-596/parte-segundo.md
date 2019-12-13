@@ -1,0 +1,2 @@
+Artículo segundo: Nómbrese, desde el 18 de noviembre de 2019, a don Gustavo Joaquín Jordán Astaburuaga, RUN 6.715.903-9, como Director de la Agencia Nacional de Inteligencia, grado 1°-C, de la planta del personal de dicha institución.
+Por razones impostergables de buen servicio, el funcionario antes citado debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
