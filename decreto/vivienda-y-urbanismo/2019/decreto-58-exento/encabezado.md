@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE EXPROPIACIÓN EN LA REGIÓN DE LOS LAGOS PARA LA EJECUCIÓN DEL PROYECTO "MEJORAMIENTO CALLE EL TENIENTE, BARRIO INDUSTRIAL DE PUERTO MONTT", COMUNA DE PUERTO MONTT, REGIÓN DE LOS LAGOS.
+Santiago, 6 de diciembre de 2019.- Hoy se decretó lo que sigue:
+Núm. 58 exento.
+Visto:
+El artículo 51 de la Ley N° 16.391 ; el N° 1.9 de la parte I del artículo 1° del DS N° 153 (V. y U.), de 1983; el oficio Ord. N° 3240, de 1 de octubre de 2019, del Director del Serviu de la Región de Los Lagos, mediante el cual solicita la elaboración del decreto que apruebe el Programa de Expropiación para la ejecución del proyecto "Mejoramiento calle El Teniente, Barrio Industrial de Puerto Montt", comuna de Puerto Montt, Región de Los Lagos; el oficio Ord. N° 1767, de 12 de septiembre de 2019, de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Los Lagos, que adjunta "Informe Programa de Expropiación Seremi Minvu Los Lagos 2019" materia del presente decreto, elaborado por el Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Los Lagos, complementado mediante correo electrónico de un profesional de dicho departamento, de fecha 9 de octubre de 2019, por los cuales se informa favorablemente el plan,
+Decreto:
