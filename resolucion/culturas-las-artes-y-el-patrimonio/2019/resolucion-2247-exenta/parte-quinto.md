@@ -1,0 +1,1 @@
+Artículo quinto: Cúmplase por las personas individualizadas en el artículo primero con la obligación legal de realizar la respectiva declaración de intereses y patrimonio, de conformidad a la normativa vigente. Asimismo, cúmplase con dicha obligación por doña Daniela Gutiérrez Gagliardi y Alejandra Cillero Rojas.
