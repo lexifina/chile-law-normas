@@ -1,0 +1,1 @@
+Primero. Aprobar el documento técnico denominado "Protocolo para Validación, Aseguramiento y Control de Calidad de Sistemas de Monitoreo Continuo de Emisiones "CEMS", cuyo texto íntegro se adjunta a la presente resolución, entendiéndose formar parte de la misma, al igual que sus respectivos anexos.
