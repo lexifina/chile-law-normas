@@ -1,0 +1,1 @@
+Tercero. Accesibilidad. El texto original del protocolo que se aprueba mediante la presente resolución será archivado en Oficina de Partes de la Superintendencia del Medio Ambiente, y estará disponible en la siguiente página web: http://snifa.sma.gob.cl/v2/Resolucion/Instruccion.
