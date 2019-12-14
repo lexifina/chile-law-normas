@@ -1,1 +1,0 @@
-Primero. Apruébase el documento técnico "Protocolo para validación de Sistemas de Monitoreo Continuo de Emisiones (CEMS) en Plantas de Incineración, Coincineración y Coprocesamiento", cuyo texto íntegro se acompaña a la presente resolución, entendiéndose formar parte de la misma.
