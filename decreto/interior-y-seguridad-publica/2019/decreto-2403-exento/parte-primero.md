@@ -1,0 +1,1 @@
+Artículo primero: Declárase duelo nacional los días 14 y 15 de diciembre de 2019, con motivo del fallecimiento de 38 personas en el accidente aéreo ocurrido en la ruta hacia la Base Aérea Antártica "Presidente Eduardo Frei Montalva".
