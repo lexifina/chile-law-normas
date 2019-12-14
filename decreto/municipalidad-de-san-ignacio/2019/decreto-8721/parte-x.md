@@ -1,0 +1,2 @@
+1.- Apruébase la Ordenanza que regula el uso de los espacios de dominio público, el retiro de vehículos que se encuentren en estado de abandono y/o mal estacionados en las vías públicas, y de las cercas y/o enrejados levantados en las mismas, sin los permisos o autorizaciones correspondientes en la comuna de San Ignacio.
+2.- Publíquese el presente decreto en el Diario Oficial y comenzará a regir desde la fecha de su publicación.
