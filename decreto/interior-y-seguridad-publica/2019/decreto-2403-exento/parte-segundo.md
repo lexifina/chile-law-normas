@@ -1,0 +1,1 @@
+Artículo segundo: Durante los días señalados se izará el Pabellón Nacional a media asta en las sedes del Poder Ejecutivo, Legislativo y Judicial, Oficinas y Reparticiones Públicas, unidades de las Fuerzas Armadas, Carabineros de Chile y Policía de Investigaciones, y se suspenderán los actos de Gobierno que revistan el carácter de festejo.
