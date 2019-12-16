@@ -1,3 +1,0 @@
-Artículo segundo: Los derechos que se pagarán por la Tarjeta de Turismo serán equivalentes al valor que Australia exige a los chilenos por concepto de gastos de tramitación en la emisión de las respectivas visaciones.
-El Ministerio del Interior, previo informe del Ministerio de Relaciones Exteriores, determinará los valores a los que se hace referencia en el inciso primero, mediante la fijación de una tabla de valores la que cada vez que se dicte o sea readecuada conforme a las condiciones descritas precedentemente, deberá ser puesta en conocimiento de la Contraloría General de la República y de la Tesorería General de la República.
-Los valores señalados en el inciso anterior, se expresarán y los derechos se pagarán en dólares de los Estados Unidos de América.
