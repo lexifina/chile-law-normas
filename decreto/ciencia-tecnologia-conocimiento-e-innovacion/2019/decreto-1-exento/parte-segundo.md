@@ -1,0 +1,1 @@
+Artículo segundo: Los Secretarios Regionales Ministeriales que tengan a cargo dos o más regiones, ejercerán las funciones de las coordinaciones macrozonales establecidas en el artículo 8º de la ley Nº 21.105 sobre dichas regiones, mientras no hayan entrado en funcionamiento la totalidad de las secretarías regionales ministeriales.

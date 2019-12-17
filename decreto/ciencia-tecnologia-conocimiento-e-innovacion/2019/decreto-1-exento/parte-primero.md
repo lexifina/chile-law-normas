@@ -1,0 +1,6 @@
+Artículo primero: Establécense las regiones que integrarán las coordinaciones macrozonales que a continuación se indican:
+1. Coordinación Macrozonal Norte. Estará integrada por las regiones de Arica y Parinacota, de Tarapacá, de Antofagasta y de Atacama. El Secretario o Secretaria Regional Ministerial tendrá su asiento en la ciudad de Antofagasta.
+2. Coordinación Macrozonal Centro. Estará integrada por las regiones de Coquimbo y de Valparaíso. El Secretario o Secretaria Regional Ministerial tendrá su asiento en la ciudad de Valparaíso.
+3. Coordinación Macrozonal Centro-Sur. Estará integrada por las regiones del Libertador General Bernardo O'Higgins, del Maule, de Ñuble y del Biobío. El Secretario o Secretaria Regional Ministerial tendrá su asiento en la ciudad de Concepción.
+4. Coordinación Macrozonal Sur. Estará integrada por las regiones de la Araucanía, de Los Ríos y de Los Lagos. El Secretario o Secretaria Regional Ministerial tendrá su asiento en la ciudad de Valdivia.
+5. Coordinación Macrozonal Austral. Estará integrada por las regiones de Aysén del General Carlos Ibáñez del Campo, y de Magallanes y de la Antártica Chilena. El Secretario o Secretaria Regional Ministerial tendrá su asiento en la ciudad de Punta Arenas.
