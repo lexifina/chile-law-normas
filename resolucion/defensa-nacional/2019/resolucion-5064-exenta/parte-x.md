@@ -1,0 +1,2 @@
+1. Se prohíbe, cualquier actuación relativa a la Ley Nº 17.798 sobre Control de Armas, durante la duración del Estado de Emergencia a nivel nacional.
+2. Se exceptúa de esta prohibición a las instituciones encargadas del Orden y Seguridad de nuestro país y a la minería, por ser una de las principales actividades de la economía chilena, debiendo en caso imperativo de traslado, adoptar las medidas de seguridad necesarias.
