@@ -1,1 +1,0 @@
-Artículo 4º: El valor de la entrada a la Piscina Municipal será fijado por Decreto Alcaldicio previo acuerdo del Concejo Municipal al inicio de la temporada. El Alcalde estará facultado para conceder exención en situaciones previamente calificadas por el Depto. Desarrollo Comunitario.
