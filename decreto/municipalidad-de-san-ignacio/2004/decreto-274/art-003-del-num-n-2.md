@@ -1,1 +1,0 @@
-Artículo 3º: Cuando por cualquier causa corresponda devolver todo o parte de algún derecho municipal, ello deberá hacerse por decreto de pago del Alcalde, previo informe del correspondiente departamento, sancionado por Decreto Alcaldicio. Copia del decreto de devolución quedará en el departamento respectivo.
