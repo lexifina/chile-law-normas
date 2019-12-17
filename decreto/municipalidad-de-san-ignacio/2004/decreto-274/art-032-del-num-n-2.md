@@ -1,1 +1,0 @@
-Artículo 32º: Quedarán exentos del pago de estos derechos municipales, por concesiones, permisos y servicios, cuando la ley así lo estipule, las personas o entidades que realicen acciones de beneficencia, de culto religioso, de promoción de intereses comunitarios, de difusión cultural, artísticas y deportivas cuando tengan su personalidad jurídica al día.

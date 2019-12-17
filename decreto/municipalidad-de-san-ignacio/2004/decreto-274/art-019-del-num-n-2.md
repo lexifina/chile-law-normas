@@ -1,1 +1,0 @@
-Artículo 19º: El permiso de edificación será exigible a contar del 14 de febrero de 1929, fecha en que entró en vigencia la ley Nº 4.563, razón por la cual las construcciones efectuadas con anterioridad a tal fecha se encontrarían exentas de la obligación de tenerlo. Corresponderá al que lo alega, acreditar que una determinada edificación es anterior a la fecha indicada.
