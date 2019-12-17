@@ -1,2 +1,0 @@
-Artículo 2º: Cada Departamento Municipal confeccionará la liquidación de derechos que proceda, según se establece en esta ordenanza, visada por el Jefe de Rentas Municipal y le dará a conocer al interesado, quien deberá enterar su pago en la Tesorería Municipal dentro del plazo que corresponda, que en ningún caso podrá ser posterior al inicio de la actividad autorizada.
-Acreditado el pago mediante el comprobante que otorga la Tesorería, el Departamento Municipal correspondiente otorgará la concesión, el permiso o prestará el servicio.
