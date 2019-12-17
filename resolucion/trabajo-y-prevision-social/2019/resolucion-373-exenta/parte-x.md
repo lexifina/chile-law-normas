@@ -1,0 +1,1 @@
+Por resolución exenta Nº 373, de 15 de noviembre de 2019, el Director Nacional del Instituto de Previsión Social, dispone la quincuagésima segunda emisión de otorgamiento del Aporte Único de carácter Reparatorio Ley Nº 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.
