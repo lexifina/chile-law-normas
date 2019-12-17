@@ -1,2 +1,0 @@
-Artículo 18º: La colocación o instalación de postes en bienes nacionales de uso público del sector urbano que tengan por objeto servir de soporte de cable eléctrico, líneas telefónicas, de video cable, u otros similares, pagará un derecho municipal de 0,005 UTM por metro lineal.
-La instalación de cable eléctrico, líneas telefónicas, de video cable, u otros similares, por vía subterránea, no estará afecta a pago de derechos municipales.

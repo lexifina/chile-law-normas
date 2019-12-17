@@ -1,1 +1,0 @@
-Artículo 33º: Los funcionarios municipales facultados por la ley y Carabineros de Chile velarán por el fiel cumplimiento de esta ordenanza y en caso de contravención los infractores serán denunciados y sancionados con multas por el Juzgado de Policía Local.
