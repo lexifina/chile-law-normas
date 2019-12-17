@@ -1,0 +1,48 @@
+1. Establécese que, los titulares de registros sanitarios de los productos farmacéuticos que contienen el principio activo Fingolimod en su composición, deberán incluir en los folletos de información al profesional y al paciente, la información que, en cada caso, se indica a continuación:
+FOLLETO DE INFORMACIÓN AL PROFESIONAL
+Contraindicaciones
+Fingolimod está contraindicado en pacientes que:
+. En los seis meses previos hayan presentado infarto de miocardio, angina inestable, accidente cerebro vascular, accidente isquémico transitorio, insuficiencia cardiaca descompensada o insuficiencia cardiaca de clase III/IV de la New York Heart Association.
+. Cursen con arritmias cardiacas graves que requieran tratamiento con antiarrítmicos de la clase I o clase III.
+. Con bloqueo aurículo-ventricular (AV) de segundo grado tipo Mobitz tipo II o bloqueo AV de tercer grado, o síndrome del seno enfermo, si no portan marcapasos.
+. Con intervalo QT basal > 500 milisegundos.
+. Estén cursando un embarazo o estén llevando una vida sexual activa sin medidas efectivas de anticoncepción.
+Advertencias y precauciones
+Fingolimod tiene un efecto inmunosupresor que puede incrementar el riesgo de cáncer a la piel y linfoma, así como de infecciones oportunistas graves. En virtud de lo anterior, se debe reevaluar el balance beneficio-riesgo de la terapia en pacientes que tengan factores adicionales para desarrollar cáncer.
+Antes de iniciar la terapia, se debe examinar a todos los pacientes en busca de lesiones cutáneas, y monitorearlos al menos cada 6-12 meses, según criterio médico. Se debe advertir a los pacientes que deben evitar la exposición a la luz solar sin protección. Estos pacientes no deberán recibir fototerapia con radiación UVB ni foto quimioterapia PUVA.
+Se debe considerar la posible aparición de infecciones oportunistas, incluyendo leucoencefalopatía multifocal progresiva. El efecto inmunosupresor de Fingolimod aumenta el riesgo de infecciones virales (herpes simple, varicela zoster, virus papiloma humano), fúngicas (meningitis criptocócica) o bacterianas (micobacterias atípicas), muchas de ellas graves.
+Si se considera necesario interrumpir el tratamiento con Fingolimod, se debe hacer un seguimiento de los pacientes durante este periodo para detectar signos indicativos de un posible efecto rebote. Se debe informar a los pacientes, antes de iniciar el tratamiento, sobre el riesgo potencial de un aumento severo de incapacidad, luego de haber discontinuado el tratamiento.
+Se debe realizar pruebas para detectar lesiones nuevas o empeoramiento de las preexistentes, mediante imágenes de resonancia magnética, en caso de producirse un aumento en la discapacidad. En tal caso, se debe comenzar con el tratamiento adecuado, según sea necesario.
+Mujeres en edad fértil/ Anticoncepción en mujeres
+Antes de iniciar el tratamiento en mujeres en edad fértil, es necesario disponer del resultado negativo de un test de embarazo y se les debe advertir del riesgo grave potencial para el feto y de la necesidad de utilizar métodos anticonceptivos efectivos durante el tratamiento con Fingolimod. Como la eliminación de Fingolimod del organismo dura aproximadamente dos meses después de la interrupción del tratamiento, el riesgo potencial sobre el feto puede persistir, y por ello la contracepción debe continuarse durante este periodo.
+Embarazo
+Durante el tratamiento, las mujeres no deben quedarse embarazadas y se recomienda una anticoncepción activa. Si una mujer se queda embarazada durante el tratamiento con Fingolimod, se recomienda la interrupción del tratamiento.
+Los estudios en animales han mostrado toxicidad para la reproducción, incluyendo pérdida fetal y defecto en los órganos. Además, se sabe que el receptor sobre el que actúa Fingolimod (receptor esfingosina 1-fosfato) interviene en la formación vascular que tiene lugar durante la embriogénesis. Hay datos limitados relativos al uso de Fingolimod en mujeres embarazadas. No hay datos de los efectos de Fingolimod sobre el parto y el alumbramiento.
+Lactancia
+Durante la lactancia Fingolimod se excreta en la leche de los animales tratados. Debido a la posibilidad de que Fingolimod pueda causar reacciones adversas graves en los lactantes, las mujeres que reciben Fingolimod deben interrumpir la lactancia.
+Reacciones adversas
+A nivel internacional, se han reportado casos de carcinoma de células basales, así como de otras neoplasias de la piel, entre las que se incluyen: melanoma maligno, carcinoma de células escamosas, carcinoma de células de Merckel y sarcomas de Kaposi.
+Se han descrito cuadros de fibrilación ventricular y de muerte súbita con el uso de Fingolimod, especialmente en pacientes con antecedentes personales de algún tipo de patología cardiaca. Durante la experiencia post comercialización, se han observado casos de exacerbación grave de la enfermedad en algunos pacientes, tras la interrupción del tratamiento con Fingolimod.
+FOLLETO DE INFORMACIÓN AL PACIENTE
+Advertencias y precauciones
+Fingolimod aumenta el riesgo de desarrollar cáncer, especialmente cáncer de piel. Siga las siguientes recomendaciones para disminuir este riesgo:
+. Informe a su médico inmediatamente si nota algún nódulo en la piel, manchas o heridas abiertas que no cicatrizan durante semanas. Los síntomas de un cáncer de piel pueden incluir crecimiento anormal o cambios en el tejido de la piel (p. ej. lunares inusuales).
+. Antes de comenzar el tratamiento, se requiere un examen de la piel. Durante el tratamiento, se le realizarán controles periódicos, si aparece algún problema en la piel, su médico puede derivarle a un dermatólogo, quien puede decidir si es importante controlarle de forma más seguida.
+. Evite su exposición al sol y a los rayos UV mediante el uso de ropa protectora adecuada y la aplicación frecuente de protectores solares con un índice alto de protección UV.
+Fingolimod reduce el número de glóbulos blancos de la sangre, que se encargan de combatir las infecciones.
+. Durante el tratamiento con Fingolimod (y hasta dos meses después de interrumpirlo), usted puede contraer infecciones con mayor facilidad o que empeore una que ya padece. Si tiene fiebre, síntomas parecidos a la gripe, dolor de cabeza acompañado de rigidez en la nuca, sensibilidad a la luz, náuseas y/o confusión, contacte inmediatamente con su médico.
+. Si cree que su enfermedad está empeorando (siente debilidad o cambios visuales) o si advierte cualquier síntoma nuevo, informe a su médico inmediatamente, porque pueden ser síntomas de una infección cerebral grave, aunque poco común, llamada leucoencefalopatía multifocal progresiva.
+. Se ha notificado infección por el virus del papiloma humano (que provoca papilomas, displasia, verrugas y cáncer), en pacientes tratados con Fingolimod. Su médico valorará si necesita vacunarse antes de iniciar el tratamiento. Si es mujer, su médico también le recomendará realizarse revisiones ginecológicas periódicas.
+Fingolimod está contraindicado en pacientes con enfermedades cardiacas. Informe a su médico si presenta las siguientes condiciones:
+. Latidos irregulares o anormales, electrocardiograma alterado, enfermedad cardiaca, insuficiencia cardiaca, ha sufrido de desmayos repentinos o disminución de los latidos cardiacos. Además, si está tomando otros medicamentos que bajan su frecuencia cardiaca, puede ser que Fingolimod no sea el tratamiento adecuado para usted.
+Luego de la suspensión del medicamento, existe el riesgo de que se produzca una reactivación de la enfermedad. Usted debe buscar atención médica inmediata si experimenta signos o síntomas nuevos o que los existentes empeoran ya que deben ser manejados apropiadamente.
+Embarazo y lactancia
+Si está embarazada o cree que podría estarlo, o si tiene intención de quedarse embarazada, consulte a su médico antes de utilizar este medicamento. También consulte con su médico si se encuentra en periodo de lactancia.
+Su médico podría pedirle la realización de una prueba de embarazo antes de iniciar el tratamiento con Fingolimod, para asegurarse de que no está embarazada. Se debe evitar quedarse embarazada durante el tratamiento con Fingolimod, y hasta dos meses después de su interrupción, debido a que el medicamento puede causar daño al bebé. Consulte con su médico acerca de los métodos que puede utilizar para evitar el embarazo durante el tratamiento con Fingolimod y los dos meses adicionales después de la interrupción del tratamiento.
+Si se queda embarazada durante el tratamiento con Fingolimod, deje de tomar el medicamento e informe inmediatamente a su médico. Su médico y usted deberán decidir qué es lo mejor para usted y su bebé.
+La madre que esté en tratamiento con Fingolimod no deberá dar pecho. Fingolimod pasa a la leche materna y existe el riesgo de que el bebé pueda presentar efectos adversos, algunos de ellos graves.
+Posibles efectos adversos
+De frecuencia "no conocida": Se han reportado casos de carcinoma de células basales, así como de otras neoplasias de la piel.
+Se han descrito cuadros de fibrilación ventricular y de muerte súbita con el uso de Fingolimod, especialmente en pacientes con antecedentes personales de algún tipo de patología cardiaca. Se ha observado casos de exacerbación grave de la enfermedad en algunos pacientes tras la interrupción del tratamiento con Fingolimod.
+2. Determínase que los titulares de los registros sanitarios de los productos farmacéuticos que a continuación se indican, deberán someter a la aprobación de este Instituto, los folletos de información al profesional y paciente, que incluyan los aspectos señalados en el punto anterior, en un plazo que no exceda de 90 días, contados desde la fecha de publicación de esta resolución.
+.
