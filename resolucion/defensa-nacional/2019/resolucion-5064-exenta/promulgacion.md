@@ -1,0 +1,1 @@
+Anótese, cúmplase y notifíquese a las Autoridades Fiscalizadoras a nivel nacional. Archívese la resolución original con sus antecedentes en el Departamento de Control de Armas y Explosivos, de la Dirección General de Movilización Nacional, para su registro y control posterior.- Hugo Lo Presti Rojas, General de Brigada, Director General de Movilización Nacional.
