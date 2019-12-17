@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en la página web del Instituto de Salud Pública de Chile.- Guisela Zurich Reszczynski, Jefa (S) Subdepartamento Autorizaciones y Registro Sanitario, Agencia Nacional de Medicamentos.
