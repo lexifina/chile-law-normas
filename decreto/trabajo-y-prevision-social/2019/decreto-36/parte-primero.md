@@ -1,0 +1,1 @@
+Primero: Renuévase, a contar del día 18 de junio de 2019, el nombramiento de don Osvaldo Alejandro Macías Muñoz, cédula nacional de identidad Nº 8.693.334-9, en el cargo de Superintendente de Pensiones, calidad de titular, Grado 1º E.F. Planta, Jefe Superior de Servicio, de dicha repartición.
