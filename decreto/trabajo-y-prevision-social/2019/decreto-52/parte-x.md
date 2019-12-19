@@ -1,0 +1,1 @@
+Acéptase, a contar del día 28 de octubre de 2019, la renuncia voluntaria presentada por doña María José Zaldívar Larraín, cédula nacional de identidad N° 8.770.449-1, a su cargo de Subsecretaria de Previsión Social, grado C de la EUS.
