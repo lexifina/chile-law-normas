@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el Decreto Supremo Nº 291, de 2007, del Ministerio de Economía, Fomento y Reconstrucción , que Aprueba Reglamento que Establece la Estructura, Funcionamiento y Financiamiento de los Centros de Despacho Económico de Carga, modificado por el Decreto Supremo Nº 115, de 2012, del Ministerio de Energía.

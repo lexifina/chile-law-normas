@@ -1,0 +1,1 @@
+Artículo Quinto Transitorio.- Las disposiciones establecidas en el Capítulo 8 del Título III del artículo primero del presente decreto serán aplicables en un plazo de 6 meses contados desde la publicación del presente decreto en el Diario Oficial.
