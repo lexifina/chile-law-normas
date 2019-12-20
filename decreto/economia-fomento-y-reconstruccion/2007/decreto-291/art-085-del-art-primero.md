@@ -1,1 +1,0 @@
-Artículo 85.- Para efectos de la aplicación del presente reglamento, los plazos se entenderán de días hábiles, salvo que se indique expresamente lo contrario. No se considerarán hábiles los sábados, domingos y festivos. En caso que alguno de los plazos venza un día sábado, domingo, o festivo, se prorrogará al día hábil siguiente.
