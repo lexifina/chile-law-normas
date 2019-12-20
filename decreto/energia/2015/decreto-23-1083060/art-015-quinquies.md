@@ -1,0 +1,1 @@
+Artículo 15º quinquies.- La información relativa a precios y calidades de combustible en unidades generadoras termoeléctricas será elaborada por el Coordinador, en la oportunidad y bajo la modalidad que determine la normativa correspondiente.
