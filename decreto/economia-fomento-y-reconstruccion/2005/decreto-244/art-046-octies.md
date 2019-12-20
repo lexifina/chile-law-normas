@@ -1,0 +1,2 @@
+Artículo 46 octies La etapa de puesta en servicio de un PMGD es aquella que se inicia con la interconexión y energización del mismo, previa autorización del Coordinador y hasta el término de las respectivas pruebas.
+Sólo podrán iniciar su puesta en servicio aquellas instalaciones que hayan sido declaradas en construcción por la Comisión y que cuenten con la autorización del Coordinador para energizar dichas instalaciones. Desde el inicio de la puesta en servicio, los titulares o quien explote las respectivas instalaciones, adquieren la calidad de Coordinado.
