@@ -1,0 +1,1 @@
+Artículo Sexto Transitorio.- El Coordinador deberá calcular las garantías a que se refiere el Título IV del artículo primero del presente decreto el mes siguiente al que se dicte la norma técnica respectiva, debiendo solicitarlas para el año calendario en curso, considerando para efectos del cálculo los restantes meses del año.
