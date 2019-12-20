@@ -4,6 +4,7 @@ Capítulo 1 Alcance
 Capítulo 2 Abreviaciones y definiciones
 TÍTULO II De la coordinación de los sistemas medianos
 Capítulo 1 Funcionamiento, composición y obligaciones del comité coordinador
+Capítulo 1 bis De la programación de la operación del Coordinador Independiente del Sistema Eléctrico Nacional.
 Capítulo 2 Operación de las unidades generadoras y líneas de transporte
 Capítulo 3 Informes que debe elaborar el Comité Coordinador
 TÍTULO III Del informe técnico
