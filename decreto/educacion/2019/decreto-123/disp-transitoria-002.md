@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Las normas de este reglamento se aplicarán también a los asistentes de la educación que se desempeñen en establecimientos dependientes de municipalidades y corporaciones municipales que continúen prestando el servicio educacional, en conformidad a lo dispuesto en el inciso segundo, del artículo cuarto transitorio de la ley Nº 21.109.
