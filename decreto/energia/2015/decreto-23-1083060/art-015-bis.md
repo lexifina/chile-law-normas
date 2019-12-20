@@ -1,0 +1,1 @@
+Artículo 15º bis.- El Coordinador deberá definir los criterios y políticas para la programación de la operación del conjunto de las instalaciones interconectadas de cada Sistema Mediano, de modo de preservar la seguridad del servicio en el sistema eléctrico y garantizar su operación más económica, de acuerdo a la normativa vigente.
