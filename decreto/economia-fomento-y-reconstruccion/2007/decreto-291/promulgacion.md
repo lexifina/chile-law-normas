@@ -1,1 +1,0 @@
-Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- Marcelo Tokman Ramos, Ministro Presidente Comisión Nacional de Energía.- Karen Poniachik Pollak, Ministra de Minería.
