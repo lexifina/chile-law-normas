@@ -1,0 +1,1 @@
+Artículo 46 duodecies La Comisión podrá prorrogar hasta por 12 meses el plazo establecido en el inciso primero del artículo anterior, en caso de determinar que el retiro, modificación, desconexión o cese de operaciones de una instalación del sistema puede generar riesgos para la seguridad del mismo, previo informe de seguridad del Coordinador.
