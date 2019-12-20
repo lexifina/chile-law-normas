@@ -1,0 +1,1 @@
+Artículo primero transitorio: El bono de desempeño laboral conforme con las normas contenidas en el presente reglamento regirá a partir del año escolar siguiente a aquel en que se encuentre totalmente tramitado el presente acto administrativo.
