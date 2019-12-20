@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria a contar del día 24 de octubre de 2019, de don Juan Pablo Spoerer Brito, cédula de identidad número 15.185.136-3, en el cargo de Secretario Regional Ministerial del Deporte Región del Biobío, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
