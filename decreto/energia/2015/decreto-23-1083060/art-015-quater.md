@@ -1,0 +1,1 @@
+Artículo 15º quáter.- La información relativa a previsión de demandas de potencia y energía, tanto de corto como de mediano y largo plazo, así como su distribución geográfica, estacional, diaria y horaria, será elaborada por el Coordinador en la oportunidad y bajo la modalidad que determine la normativa correspondiente.
