@@ -1,0 +1,1 @@
+Artículo octavo.- Dentro de los seis meses siguientes a la publicación de esta ley en el Diario Oficial, el Presidente de la República deberá enviar al Congreso Nacional un proyecto de ley de reforma integral al segmento de distribución eléctrica, el que podrá abordar cualquiera de las materias tratadas en esta ley.
