@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN LOS TÉRMINOS QUE INDICA
+Núm. 1.499 exenta.- Valdivia, 15 de noviembre de 2019.
+Vistos:
+La ley Nº 18.059; los artículos 107 y 113, del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones Nº 59, de 1985, y Nº 39, de 1992, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la solicitud de Juan Óscar Merino Sánchez y Ob. Ferrov. E.I.R.L., ingresada en la oficina de partes de esta Secretaría Regional bajo el Nº 2675, con fecha 14 de noviembre de 2019; la resolución Nº 7, de 2019, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1. Que, mediante ingreso Nº 2675, de fecha 14 de noviembre de 2019, Juan O. Merino Sánchez Serv. y Ob. Ferrov. E.I.R.L. solicitó a esta Secretaría Regional que se autorice un corte de tránsito en la vía que se indica en la comuna de La Unión, por el desarrollo de la actividad denominada "Trabajos de habilitación cruce ferroviario Caupolicán, comuna de La Unión".
+2. Que, conforme al artículo 113 del DFL Nº 1, el Ministerio de Transportes y Telecomunicaciones podrá prohibir, por causas justificadas, la circulación de todo vehículo, o de tipo específicos de éstos, por determinadas vías públicas. Esta facultad será ejercitada de oficio o a petición de las Municipalidades o de la Dirección de Vialidad, según corresponda.
+3. Que, esta Secretaría Regional, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+4. Que, en consecuencia, existe una causa justificada en los términos del artículo 113º, del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo.
+Resuelvo:
