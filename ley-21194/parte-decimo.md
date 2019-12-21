@@ -1,0 +1,1 @@
+Artículo décimo.- A más tardar el 31 de marzo de 2021, el Ministerio de Energía deberá informar a las comisiones de Minería y Energía de la Cámara de Diputados y del Senado acerca de la implementación y aplicación de esta ley, evaluando sus impactos en la rebaja de tarifas, como asimismo, en la transparencia y participación ciudadana.

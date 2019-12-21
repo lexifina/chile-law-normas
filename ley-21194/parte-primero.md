@@ -1,0 +1,1 @@
+Artículo primero.- Lo dispuesto en esta ley se aplicará al proceso de determinación de tarifas de distribución correspondiente al cuadrienio 2020-2024 y, también, al proceso de fijación de precios de servicios no consistentes en suministros de energía asociados a la distribución de energía eléctrica, en lo que fuera pertinente.
