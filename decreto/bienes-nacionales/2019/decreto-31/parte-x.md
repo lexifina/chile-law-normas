@@ -1,0 +1,2 @@
+Acéptese a contar del 18 de octubre de 2019 la renuncia voluntaria de doña Karla Paola Villagra Rodríguez (RUN 13.007.796-K) a su cargo como Secretaria Regional Ministerial de la Región de Arica y Parinacota, grado 4º EUR de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Arica.
+Se deja constancia que doña Karla Paola Villagra Rodríguez no se encuentra sujeta a Investigación Sumaria ni Sumario Administrativo.
