@@ -34,4 +34,4 @@ La facturación de los consumos registrados se realizará aplicando las tarifas 
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
 7. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de marzo del año 2015, las que tendrán una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjase sin efecto el decreto supremo Nº 52/2010 del Ministerio de Economía, Fomento y Reconstrucción , a partir del 1 de marzo del año 2015.
+Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjase sin efecto el decreto supremo Nº 52/2010 del Ministerio de Economía, Fomento y Reconstrucción, a partir del 1 de marzo del año 2015.
