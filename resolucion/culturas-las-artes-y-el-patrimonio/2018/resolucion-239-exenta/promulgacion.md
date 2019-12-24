@@ -1,0 +1,1 @@
+Anótese, regístrese, publíquese y archívese.- Por orden del Jefe Superior del Servicio, Lucía Muñoz Sandoval, Secretaria Regional Ministerial de las Culturas, las Artes y el Patrimonio del L.G.B. O'Higgins.
