@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase -en caso de ausencia o impedimento del representante titular- a doña Marcela Paz Mendoza San Martín, funcionaria a contrata, cédula de identidad Nº 12.660.524-2, en calidad de reemplazante del representante titular del Ministerio de Economía, Fomento y Turismo en el Comité de Desarrollo Productivo Regional de la Región de Antofagasta.
