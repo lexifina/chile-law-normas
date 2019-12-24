@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase sin efecto la resolución ministerial Nº 18, de 14 de junio de 2016 , y la resolución ministerial exenta Nº 135, de 31 de julio de 2017 , ambas del Ministerio de Economía, Fomento y Turismo.
