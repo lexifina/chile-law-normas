@@ -1,0 +1,1 @@
+Artículo quinto: Notifíquese por la Oficina de Partes y Gestión Documental de esta Secretaría Regional Ministerial, el presente acto administrativo, a don Carlos Andrés Poblete Lagos, ya citado, vía carta certificada, que contenga una copia íntegra de esta resolución, así como de sus antecedentes.
