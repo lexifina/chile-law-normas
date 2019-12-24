@@ -1,0 +1,1 @@
+Prorrógase el período de vigencia de las fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la empresa Esval S.A., fijadas en el DS Minecon N° 107 de 2015 , por otro período de cinco años, contados a partir del 1 de marzo de 2020.
