@@ -1,0 +1,10 @@
+DESIGNA REPRESENTANTE TITULAR Y REEMPLAZANTE ANTE EL COMITÉ DE DESARROLLO PRODUCTIVO REGIONAL DE LA REGIÓN DE ANTOFAGASTA Y DEJA SIN EFECTO LA RESOLUCIÓN MINISTERIAL Nº 18, DE 2016, Y LA RESOLUCIÓN MINISTERIAL Nº 135 EXENTA, DE 2017, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO
+Núm. 86 exenta.- Santiago, 6 de mayo de 2019.
+Visto:
+Lo dispuesto en la ley Nº 6.640; en el decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda; en el decreto Nº 360, de 1945, del actual Ministerio de Economía, Fomento y Turismo; en la resolución Nº 49, de 2015, de la Vicepresidencia Ejecutiva de Corfo, y en la resolución Nº 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el inciso tercero del artículo 7º del decreto con fuerza de ley Nº 211, de 1960, del Ministerio de Hacienda, que fijó normas que rigen la Corporación de Fomento de la Producción, establece, en lo pertinente, que el Consejo de Corfo podrá delegar en Comités -cuyos miembros podrán tener la calidad de Consejeros, de funcionarios de la Corporación o de personas extrañas a ella- el conocimiento y resolución de materias determinadas.
+2. Que, mediante resolución Nº 49, de 2015, de Corfo, se aprobó el Reglamento del Comité de Desarrollo Productivo Regional de la Región de Antofagasta.
+3. Que, en el artículo 3º de la resolución mencionada en el considerando precedente, establece que estos organismos tendrán un Consejo Directivo, integrado por, entre otros, un(a) representante del Ministerio de Economía, Fomento y Turismo, designado por la autoridad que corresponda, previa solicitud de Corfo.
+4. Que, asimismo, el artículo 3º antes referido dispone que en caso de ausencia o impedimento los integrantes del Consejo serán reemplazados por personas que desempeñen un cargo o función pública en un órgano de la Administración del Estado o en un organismo privado que se encuentre dentro del Sistema de Administración Financiera del Estado, designadas en calidad de reemplazantes por el órgano o autoridad que haya designado al titular o aquella que lo integra, según corresponda.
+Decreto:
