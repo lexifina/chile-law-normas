@@ -1,6 +1,6 @@
 # Resolución 154 EXENTA de 2017, Ministerio de Energía: ESTABLECE TÉRMINOS Y CONDICIONES DE APLICACIÓN DEL RÉGIMEN DE ACCESO ABIERTO A QUE SE REFIEREN LOS ARTÍCULOS 79° Y 80° DE LA LEY GENERAL DE SERVICIOS ELÉCTRICOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1101664&idVersion=2019-06-17>
-- Date: 2019-06-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de junio de 2019 (2019-06-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1101664&idVersion=2019-12-24>
+- Date: 2019-12-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de diciembre de 2019 (2019-12-24))
 - Text layer: html
 - Units: 30
