@@ -1,0 +1,1 @@
+Artículo quinto: Notifíquese por la Oficina de Partes y Gestión Documental de esta Secretaría Regional Ministerial, lo resuelto en el presente acto administrativo, a doña Vilma Hilda Leiva Huanca, vía carta certificada, que contenga una copia íntegra de esta resolución así como de sus antecedentes.
