@@ -1,0 +1,1 @@
+Regístrese, archívese, comuníquese, remítase a la Subsecretaría de Desarrollo Regional y Administrativo para su conocimiento, a la Contraloría General de la República para el trámite de toma de razón, y publíquese en su oportunidad.- Bernardo Vásquez Bobadilla, Alcalde.- Sebastián Gaete Verdugo, Secretario Municipal.
