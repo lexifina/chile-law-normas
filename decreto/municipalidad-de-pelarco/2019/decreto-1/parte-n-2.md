@@ -1,0 +1,1 @@
+2. Entiéndanse derogadas las correspondientes normas que fijaron la planta de la Municipalidad de Pelarco, a contar de la fecha de la entrada en vigencia del presente Reglamento, en virtud de lo establecido en el artículo décimo transitorio de la ley N° 20.922.
