@@ -1,0 +1,1 @@
+5. Publíquese el presente Reglamento, una vez tramitada totalmente la toma de razón por la Contraloría General de la República, de conformidad a lo prescrito en los artículos N° 49 bis y N° 49 quáter de la Ley N° 18.695, Orgánica Constitucional de Municipalidades, sin perjuicio de su publicación en la página web de la Municipalidad de Pelarco.
