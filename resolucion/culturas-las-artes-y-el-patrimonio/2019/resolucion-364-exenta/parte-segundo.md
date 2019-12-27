@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por la Secretaría Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región de la Araucanía, las medidas pertinentes para dar publicidad a la presente resolución.
