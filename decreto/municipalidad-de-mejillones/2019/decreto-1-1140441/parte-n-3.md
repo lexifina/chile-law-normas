@@ -1,0 +1,1 @@
+3. Publíquese este Reglamento en el Diario Oficial, una vez tomado de razón por la Contraloría General de la República, y en el portal de Transparencia Activa de la Municipalidad y la página web oficial de la Municipalidad www.mejillones.cl.
