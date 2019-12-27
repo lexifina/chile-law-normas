@@ -1,0 +1,6 @@
+1. Apruébase el Programa de Requerimiento de Información para el año 2020, de conformidad al artículo 11 del Reglamento que Regula la Entrega de Información de Carácter General Obtenida de los Trabajados de Exploración Geológica Básica, aplicable a los requerimientos de información que formule el Servicio Nacional de Geología y Minería entre el 1 de enero y el 31 de diciembre de 2020:
+PROGRAMA DE REQUERIMIENTO DE INFORMACIÓN AÑO 2020
+El Servicio Nacional de Geología y Minería requerirá la información de carácter general obtenida de los trabajos de exploración geológica básica llevados a cabo por las entidades informantes que cumplan los siguientes criterios copulativos:
+Criterio temporal: Haber realizado trabajos de exploración geológica básica entre el 25 de julio de 2017 y el 31 de diciembre de 2019. Se entenderá que los trabajos de exploración geológica básica terminados en este rango temporal cumplen con este criterio.
+Criterio territorial: Haber realizado trabajos de exploración geológica básica en el territorio nacional. Para estos efectos, la localización del proyecto estará dada por la ubicación del punto central del área abarcada por el mismo.
+2. Publíquese la presente resolución en el Diario Oficial y en el sitio web del Servicio Nacional de Geología y Minería, antes del día 31 de diciembre de 2019.
