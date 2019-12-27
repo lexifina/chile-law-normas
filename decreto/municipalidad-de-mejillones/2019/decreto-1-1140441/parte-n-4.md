@@ -1,0 +1,1 @@
+4. Déjese constancia que, de conformidad al artículo 49 quáter inciso 3º de la Ley Orgánica Constitucional de Municipalidades, este Reglamento sólo entrará en vigor a partir de su publicación en el Diario Oficial.
