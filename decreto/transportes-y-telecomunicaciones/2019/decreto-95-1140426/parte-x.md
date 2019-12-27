@@ -1,0 +1,4 @@
+1.- Nómbrase, por un periodo de hasta tres (3) años, a contar del 7 de octubre de 2019, a don Martín Mackenna Rueda, RUN 16.607.030-9, ingeniero comercial, en el cargo de Secretario General de la Junta de Aeronáutica Civil, Jefe Superior de Servicio, cargo de exclusiva confianza, grado 2º de la EUS de la planta de la Junta de Aeronáutica Civil del Ministerio de Transportes y Telecomunicaciones, con residencia en Santiago.
+2.- Déjese constancia que, por razones impostergables de buen servicio, don Martín Mackenna Rueda asume sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- El Sr. Martín Mackenna Rueda tendrá derecho a percibir una asignación de alta dirección pública que asciende al 75%.
+4.- El gasto que demande el presente decreto de nombramiento se imputará a la Partida 19-03-01, Subtítulo 21 "Gastos en Personal", del Presupuesto vigente de la Junta de Aeronáutica Civil.
