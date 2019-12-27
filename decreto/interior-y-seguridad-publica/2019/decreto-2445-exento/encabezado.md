@@ -1,0 +1,8 @@
+CONVOCA A PLEBISCITO NACIONAL PARA LA FECHA QUE INDICA
+Núm. 2.445 exento.- Santiago, 27 de diciembre de 2019.
+Visto:
+Lo dispuesto en los artículos 5º, 15 y 130 y siguientes de la Constitución Política de la República; en la ley Nº 21.200, que modifica el Capítulo XV de la Constitución Política de la República; en el decreto con fuerza de ley Nº 2, del año 2017, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.700, orgánica constitucional sobre Votaciones Populares y Escrutinios; en el decreto con fuerza de ley Nº 5, del año 2017, del mismo Ministerio, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.556, orgánica constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral; en el decreto con fuerza de ley Nº 4, del año 2017, de la ya individualizada Cartera de Estado, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.603, orgánica constitucional de Partidos Políticos; y en la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1.- Que, el pasado 24 de diciembre fue publicada en el Diario Oficial la ley Nº 21.200 , que modifica el Capítulo XV de la Constitución Política de la República, en el sentido de incorporar un nuevo epígrafe al referido Capítulo de la Carta Fundamental, en el que se establece el procedimiento para elaborar una Nueva Constitución Política de la República.
+2.- Que, de acuerdo a lo dispuesto en el nuevo artículo 130 de la Constitución , el Presidente de la República convocará mediante un decreto supremo exento a un plebiscito nacional para el día 26 de abril de 2020, tres días después de la entrada en vigencia de dicho artículo.
+Decreto:
