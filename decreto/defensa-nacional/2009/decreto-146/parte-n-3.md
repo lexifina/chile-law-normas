@@ -1,1 +1,0 @@
-3. Entiéndase derogadas todas aquellas disposiciones contenidas en el DS. 657 de 16.AGO.1982 que creó la Academia Nacional de Estudios Políticos y Estratégicos, en todo aquello que sea incompatible con el presente Reglamento
