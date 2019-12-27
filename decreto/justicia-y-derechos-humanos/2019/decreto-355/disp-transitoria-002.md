@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Las personas que ya hubieren obtenido judicialmente su cambio de nombre por razones de identidad de género, en conformidad a las disposiciones de las leyes Nº 17.344 y Nº 4.808, podrán solicitar la rectificación de su partida de nacimiento en lo relativo a su sexo ante el Servicio, conforme al procedimiento establecido en el presente reglamento.
