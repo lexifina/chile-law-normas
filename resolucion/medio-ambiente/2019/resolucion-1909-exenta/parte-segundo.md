@@ -1,0 +1,1 @@
+Segundo.- Destinatarios. La presente instrucción está dirigida a los titulares de fuentes emisoras afectas a la Norma de Emisión N° 13, de 2011, del Ministerio del Medio Ambiente que Establece norma de emisión para Centrales Termoeléctricas.
