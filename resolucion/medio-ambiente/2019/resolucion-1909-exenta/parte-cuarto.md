@@ -1,0 +1,1 @@
+Cuarto.- Déjese sin efecto. A contar de la entrada en vigencia de esta resolución, se deja sin efecto resolución exenta N° 438 de 14 de mayo de 2013 de la Superintendencia del Medio Ambiente, que "Aprueba Anexo II al "Protocolo para Validación de Sistemas de Monitoreo Continuo de Emisiones (CEMS) en Centrales Termoeléctricas".
