@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 1.537 (V. y U.), de 2017 , en el sentido de reemplazar la tabla inserta en su resuelvo 2., por la siguiente:
+1. Modifícase la resolución exenta Nº 1.537 (V. y U.), de 2017, en el sentido de reemplazar la tabla inserta en su resuelvo 2., por la siguiente:
 .
 2. Apruébase el siguiente proyecto seleccionado con su respectivo financiamiento total, incluyendo los servicios de asistencia técnica y fiscalización técnica de obras, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en la Región Metropolitana, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 28 de abril de 2017, del llamado realizado por resolución exenta Nº 1.537 (V. y U.), de 2017:
 .
