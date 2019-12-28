@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo primero desempeñará sus funciones por el período de cuatro años, de conformidad a lo dispuesto en el artículo 19 de la ley Nº 21.045, a contar de la primera sesión del Consejo Regional de las Culturas, las Artes y el Patrimonio.
