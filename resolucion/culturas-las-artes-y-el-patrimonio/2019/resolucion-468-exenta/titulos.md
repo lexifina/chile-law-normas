@@ -1,0 +1,1 @@
+Artículo primero: Apruébese el Reglamento Interno del Consejo Regional de las Culturas, las Artes y el Patrimonio de la Región de Arica y Parinacota, aprobado con fecha 27 de mayo de 2019, en Sesión Ordinaria Nº 3, cuyo texto es el siguiente: REGLAMENTO INTERNO CONSEJOS REGIONALES DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO REGIÓN DE ARICA Y PARINACOTA
