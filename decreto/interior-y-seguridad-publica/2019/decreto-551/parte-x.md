@@ -1,0 +1,4 @@
+1. Autorízase para el período comprendido entre el 1 de enero y el 31 de diciembre de 2019, la cantidad de M$13.495.249.- para el pago de sobresueldo al personal de dotación de la Policía de Investigaciones de Chile que preste servicios efectivos en las Unidades Especializadas que a continuación se detallan, asignación imponible que equivale a un 35% del sueldo en posesión.
+.
+2. Fíjase para el año 2019 en 6.007 (seis mil siete) el número de beneficiarios, según la planilla indicada en la letra b) de los "Considerando", los cuales no se individualizan en el presente decreto, por las razones ahí expresadas.
+3. El monto del presente beneficio asciende a la suma de M$13.495.249.- y será financiado con cargo al presupuesto vigente de la Policía de Investigaciones de Chile para dicho período. Impútese al ítem 05-33-01-21-01-001-041.
