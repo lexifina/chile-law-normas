@@ -1,0 +1,1 @@
+Establézcase como dotación máxima de Ingreso de alumnos a primer año de formación para el curso de Oficiales Policiales Profesionales de Línea, en la Escuela de Investigaciones Policiales, de la Policía de Investigaciones de Chile, para el año 2020, la cantidad de hasta ciento quince (115) aspirantes.
