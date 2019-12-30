@@ -1,0 +1,1 @@
+Revócase el decreto N° 86, de 17 de julio de 2018, del Ministerio del Trabajo y Previsión Social, que modifica decreto N° 4 de 2009, del Ministerio del Trabajo y Previsión Social, que establece objetivos, líneas de acción y procedimientos del Programa de Intermediación Laboral 2009.
