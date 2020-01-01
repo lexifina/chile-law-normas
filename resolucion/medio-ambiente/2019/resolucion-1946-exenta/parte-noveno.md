@@ -1,0 +1,1 @@
+Artículo noveno. Subprograma de fiscalización ambiental de normas de emisión de la Dirección General de Territorio Marítimo y Marina Mercante. Durante el año 2020, la Dirección General de Territorio Marítimo y Marina Mercante ejecutará los siguientes procesos de fiscalización ambiental de normas de emisión, sobre la base de la siguiente asignación presupuestaria.
