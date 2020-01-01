@@ -1,0 +1,3 @@
+Artículo undécimo. Subprograma de fiscalización ambiental de normas de emisión de la Subsecretaría de Salud Pública. Durante el año 2020, la Subsecretaría de Salud Pública, por medio de las Secretarías Regionales Ministeriales de Salud respectivas, ejecutará los siguientes procesos de fiscalización ambiental de normas de emisión, sobre la base de la siguiente asignación presupuestaria.
+------------------------------------------------
+(2) Se hace presente que, es la capacidad máxima de la Subsecretaría de Salud y depende del número de denuncias recibidas en el año. Constituye un insumo para los procesos ejecutados por la SMA.
