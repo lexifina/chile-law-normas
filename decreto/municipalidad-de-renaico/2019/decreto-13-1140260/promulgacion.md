@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Juan Carlos Reinao Marilao, Alcalde.- Gustavo Chávez Sepúlveda, Secretario Municipal.
