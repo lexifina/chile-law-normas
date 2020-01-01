@@ -1,1 +1,0 @@
-Artículo décimo tercero: Para su funcionamiento, cada Comité nombrará de entre sus miembros un Coordinador. Adicionalmente, un profesional de la Secretaría Ejecutiva de la CNA actuará como Secretario Técnico.
