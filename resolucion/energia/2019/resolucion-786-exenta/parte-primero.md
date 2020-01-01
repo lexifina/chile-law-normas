@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la Norma Técnica de Servicios Complementarios, y sus Anexos Técnicos, denominados "Determinación del requerimiento y evaluación de desempeño de los EDAC, EDAG y ERAG" y "Verificación de Instalaciones para la prestación de Servicios Complementarios", cuyos textos se adjuntan a la presente resolución y forman parte integrante de la misma.

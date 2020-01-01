@@ -1,0 +1,1 @@
+Artículo segundo: La Norma Técnica de Servicios Complementarios, y sus Anexos Técnicos, que se aprueban en el artículo precedente, iniciarán su vigencia a partir del 1 de enero de 2020, sin perjuicio de lo anterior, se deberá considerar lo dispuesto en las disposiciones transitorias de la misma.
