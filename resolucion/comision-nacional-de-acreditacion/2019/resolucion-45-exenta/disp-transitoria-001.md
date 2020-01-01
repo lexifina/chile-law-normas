@@ -1,0 +1,1 @@
+Artículo único: De manera excepcional y transitoria, se mantiene lo dispuesto en la anterior reglamentación, solo en cuanto a que los programas de Doctorado, así como las especialidades médicas y odontológicas, podrán solicitar su incorporación entre el 1 de septiembre del año 2019 y hasta el 30 de septiembre del año 2020.
