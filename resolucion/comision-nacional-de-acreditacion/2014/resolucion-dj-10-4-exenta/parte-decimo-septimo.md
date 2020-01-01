@@ -1,1 +1,0 @@
-Artículo décimo séptimo: La fecha de realización de la visita de evaluación externa será fijada por la CNA, entre los 40 y los 65 días hábiles contados desde la fecha de la Resolución que da inicio al proceso de acreditación. El programa deberá estar disponible para recibir la visita del par evaluador en la fecha acordada con la Comisión.

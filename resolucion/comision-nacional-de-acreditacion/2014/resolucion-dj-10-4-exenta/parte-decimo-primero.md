@@ -1,1 +1,0 @@
-Artículo décimo primero: La conformación de cada Comité de Área debe resguardar la diversidad de origen regional e institucional y la presencia de distintas corrientes científicas, filosóficas y metodológicas. Los Comités contarán con entre 5 y 9 miembros y, para sesionar, se requerirá la mayoría de sus integrantes.

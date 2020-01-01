@@ -1,6 +1,0 @@
-Artículo quinto: Para incorporarse al proceso los programas deberán presentar los siguientes antecedentes:
-i. Solicitud de Incorporación al proceso firmada por el representante legal de la institución o por quien esté habilitado para este efecto, debiendo así acreditarlo y que, en todo caso, deberá ser la misma persona facultada para firmar el convenio con la CNA, indicando posibles fechas de realización de la visita de la evaluación externa, acorde al artículo 17º de este Reglamento.
-ii. Ficha de Solicitud de Incorporación cuyo formato se encuentra disponible en el sitio web institucional de la CNA: www.cnachile.cl.
-iii. Formulario de Antecedentes cuyo formato se encuentra disponible en la página web institucional de la CNA: www.cnachile.cl.
-iv. Informe de Autoevaluación y sus respectivos anexos, que comprenda todas las menciones, modalidades, sedes o jornadas en que se dicta el programa, debiendo, eso sí, diferenciarse expresa y claramente los datos para cada una de ellas. El Informe de Autoevaluación deberá ser elaborado conforme a los términos establecidos en la Guía para la Elaboración del Informe de Autoevaluación" que se encuentra disponible en la página web www.cnachile.cl.
-Toda la información mencionada en las letras anteriores, deberá ser entregada en formato digital a la CNA, salvo que esta última exija copias en papel.
