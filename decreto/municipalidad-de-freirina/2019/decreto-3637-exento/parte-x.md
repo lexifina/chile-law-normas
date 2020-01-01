@@ -1,0 +1,6 @@
+1.- Actualícese los Valores establecidos en el decreto alcaldicio N° 3.095, de fecha 3 de diciembre de 2007, que aprueba ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios que presta la Municipalidad de Freirina, los que a continuación se señalan:
+.
+2.- Modifíquese, el decreto alcaldicio N° 3.095, de fecha 3 de diciembre de 2007, que aprueba ordenanza sobre derechos Municipales por Permisos, Concesiones y Servicios que presta la Municipalidad de Freirina, en los artículos 6, 7, 8, 10, 11, 12, 16 y 16 bis (agregado por decreto alcaldicio N° 1.081, de fecha 29 de marzo de 2018), respecto de los valores en ellos establecidos.
+3.- Continúe vigente en lo no modificado, el decreto alcaldicio N° 3.095, de fecha 3 de diciembre de 2007, que aprueba ordenanza sobre derechos Municipales por Permisos, Concesiones y Servicios que presta la Municipalidad de Freirina y decreto alcaldicio N° 1.081, de fecha 29 de marzo de 2018, que modifica el decreto alcaldicio N° 3.095, de fecha 3 de diciembre de 2007, y establece cobros por el Polideportivo Ricardo Briceño.
+4.- Vigencia, la presente actualización de valores entrará en vigencia a partir del 1 de enero del año 2020.
+5.- Publíquese, el presente decreto en el Diario Oficial, en la página web del Municipio, en redes sociales y en cualquier medio de comunicación idóneo para su conocimiento masivo.
