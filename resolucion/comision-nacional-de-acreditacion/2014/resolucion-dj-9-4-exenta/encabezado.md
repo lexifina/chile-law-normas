@@ -1,8 +1,0 @@
-APRUEBA REGLAMENTO QUE FIJA EL PROCEDIMIENTO PARA EL DESARROLLO DE LOS PROCESOS DE ACREDITACIÓN INSTITUCIONAL
-Núm. DJ 9-4 exenta.- Santiago, 13 de octubre de 2014.- Vistos: La ley Nº 20.129/2006 que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior; la resolución exenta DJ Nº 3, de 5 de febrero de 2013, que aprueba el Reglamento de Acreditación Institucional; el Acta de sesión ordinaria Nº 784, de 9 de julio de 2014; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-Que, los artículos 6º y siguientes de la ley Nº 20.129, que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior, crea la Comisión Nacional de Acreditación, organismo autónomo, con personalidad jurídica y patrimonio propio, cuya función será verificar y promover la calidad de las Universidades, Institutos Profesionales y Centros de Formación Técnica Autónomos y, de las carreras y programas que ellos ofrecen;
-Que, de acuerdo a lo previsto en los artículos 15º y 16º de la referida ley Nº 20.129 , un reglamento de la Comisión establecerá la forma, condiciones y requisitos para el desarrollo de los procesos de acreditación institucional, los que en todo caso, deberán considerar las etapas de autoevaluación institucional, evaluación externa y pronunciamiento de la Comisión;
-Que, con fecha 5 de febrero de 2013, la CNA aprobó mediante resolución exenta DJ Nº 3, el Reglamento de Acreditación Institucional;
-Que, en la sesión ordinaria Nº 784, de 9 de julio de 2014, la Comisión, aprobó modificar el referido Reglamento de Acreditación Institucional.
-Resuelvo:
