@@ -1,6 +1,0 @@
-# Decreto 541 EXENTO de 2002, Ministerio de Educación: EXTRACTO DE DECRETO Nº 541 EXENTO, DE 2002
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=201081&idVersion=2020-01-01>
-- Date: 2020-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 2020 (2020-01-01))
-- Text layer: html
-- Units: full text (no article headings found)
