@@ -1,1 +1,0 @@
-Artículo vigésimo: La visita de evaluación externa deberá ser realizada por el Comité de Pares Evaluadores. La visita del Comité constituye uno de los pilares fundamentales de la evaluación con fines de acreditación.

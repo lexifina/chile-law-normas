@@ -1,1 +1,0 @@
-Artículo décimo cuarto: La resolución que apruebe el inicio del proceso de acreditación dará cuenta de las condiciones particulares de éste. La institución deberá suscribir el documento Compromiso Pago de Arancel, el cual será enviado al representante legal para su firma, debiendo remitirse suscrito en un plazo máximo de 15 días hábiles.
