@@ -1,1 +1,0 @@
-Artículo décimo octavo: Excepcionalmente, a petición expresa y fundada de la institución, el Secretario Ejecutivo podrá fijar una nueva fecha para la visita, pero respetando el plazo establecido en el punto precedente.

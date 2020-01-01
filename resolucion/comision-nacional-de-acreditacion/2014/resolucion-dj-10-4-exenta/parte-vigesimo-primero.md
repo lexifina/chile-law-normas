@@ -1,1 +1,0 @@
-Artículo vigésimo primero: Dentro de los 30 días hábiles siguientes al término de la visita, los informes mencionados en los dos artículos anteriores, serán remitidos a la Institución, la que contará con un plazo de 10 días hábiles para responder aquellos aspectos que considere pertinentes, a través de un documento que constituirá las Observaciones del programa.

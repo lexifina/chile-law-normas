@@ -1,1 +1,0 @@
-Artículo décimo cuarto: En el caso de los programas de doctorado, la evaluación se realizará con la participación de evaluadores en el ámbito nacional e internacional, mientras que en el caso de los programas de magíster y especialidades en el área de la salud, el o los pares evaluadores serán nacionales.

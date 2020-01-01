@@ -1,1 +1,0 @@
-Artículo sexto: En los programas de doctorado, el Secretario Ejecutivo podrá disponer fundadamente, que los antecedentes - Informe de Autoevaluación y Formulario de Antecedentes - sean presentados, también, en una versión en inglés en aquellos casos en que la naturaleza del programa haga aconsejable acceder a un espectro distinto de evaluadores.
