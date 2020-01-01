@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase a la Contraloría General de la República para la toma de razón, luego publíquese en el Diario Oficial y la página web de la Municipalidad y, hecho, archívese.- Nelson Orellana Urzúa, Alcalde.- Hans Ortiz Soto, Secretario Municipal (S).

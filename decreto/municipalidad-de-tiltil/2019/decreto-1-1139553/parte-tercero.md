@@ -1,0 +1,1 @@
+Artículo tercero: La planta de personal comenzará a regir a partir del 1º de enero del año siguiente a la publicación del presente Reglamento en el Diario Oficial, dejando sin efecto desde su vigencia, por el solo ministerio de la ley, la establecida en el DFL Nº 261-19321 , publicado en el Diario Oficial, el 17 de septiembre del año 1994.
