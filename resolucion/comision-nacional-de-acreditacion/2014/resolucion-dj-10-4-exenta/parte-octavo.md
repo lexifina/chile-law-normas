@@ -1,1 +1,0 @@
-Artículo octavo: entregados los antecedentes a satisfacción de la CNA, se dictará una Resolución que dará inicio formalmente al procedimiento de acreditación del programa, lo cual no afecta ni incide en los únicos estados que reconoce la ley, que son: "acreditado" y "no acreditado". Para ello, la institución no deberá registrar ninguna deuda vencida con la CNA.
