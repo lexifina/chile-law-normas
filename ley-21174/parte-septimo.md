@@ -1,0 +1,1 @@
+Artículo séptimo.- El número 2 del inciso primero del artículo 100 de la ley N° 18.948 , orgánica constitucional de las Fuerzas Armadas, entrará en vigencia a partir del quinto año de la publicación de esta ley.
