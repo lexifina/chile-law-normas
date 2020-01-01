@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese, remítase a la Subsecretaría de Desarrollo Regional y Administrativo y a la Contraloría General de la República para toma de razón y, una vez realizado, publíquese en el Diario Oficial de la República y en el sitio web municipal, y hecho, archívese.- Francisco Gómez Ramírez, Alcalde.- Max Herrera Fuentes, Secretario Municipal.
