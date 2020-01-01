@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón en Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Alejandro Pedreros Urrutia, Alcalde.- Roberto Capilla Yáñez, Director de Control, Secretario Municipal (S).
