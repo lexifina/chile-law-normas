@@ -1,0 +1,1 @@
+Artículo octavo: Apruébese el texto refundido y sistematizado de la norma Técnica de Seguridad y Calidad de Servicio, y sus Anexos Técnicos, a partir de las modificaciones dispuestas en los artículos cuarto a sexto de la presente resolución, y que de conformidad a lo dispuesto en el artículo precedente, iniciarán su vigencia a partir del 1 de enero de 2020.

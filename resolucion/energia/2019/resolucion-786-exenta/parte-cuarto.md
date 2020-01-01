@@ -1,0 +1,1 @@
+Artículo cuarto: Apruébense las modificaciones a la Norma Técnica de Seguridad y Calidad de Servicio, aprobada mediante resolución exenta CNE Nº 299, de 26 de abril de 2018, cuyo texto de modificaciones se adjunta a la presente resolución y forma parte integrante de la misma.
