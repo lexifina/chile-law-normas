@@ -1,1 +1,0 @@
-Artículo 3°: Los programas de Pedagogía que ingresen a proceso de evaluación y presenten su informe de autoevaluación en forma satisfactoria durante el año 2016, regirán su procedimiento de acuerdo al documento "Normas y Procedimientos", excluyéndolos de la puesta en marcha del nuevo Reglamento de Pregrado.
