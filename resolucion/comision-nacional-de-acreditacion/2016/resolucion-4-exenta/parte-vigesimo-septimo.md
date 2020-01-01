@@ -1,1 +1,0 @@
-Artículo vigésimo séptimo: La CNA y las agencias acreditadoras deberán resguardar que el juicio de acreditación se adopte en un plazo no mayor a siete meses, contados desde la resolución de inicio del proceso, en el caso de CNA, o mediante el documento que haya sido definido por la agencia acreditadora.

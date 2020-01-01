@@ -1,1 +1,0 @@
-Artículo décimo octavo: La composición del Comité de Pares deberá tener siempre a lo menos tres integrantes, pudiendo incorporar dentro del grupo la participación de un par extranjero, según las características de la carrera o programa a evaluar.
