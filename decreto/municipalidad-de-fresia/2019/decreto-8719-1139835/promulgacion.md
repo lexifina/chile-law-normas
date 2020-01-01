@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese de razón por parte de la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Rodrigo Guarda Barrientos, Alcalde.- Armando Oyarzo Sanhueza, Secretario Municipal (S).
