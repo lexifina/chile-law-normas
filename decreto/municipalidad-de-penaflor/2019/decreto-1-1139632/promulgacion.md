@@ -1,0 +1,1 @@
+Remítase a la Subsecretaría de Desarrollo Regional y Administrativo.- Tómese razón por la Contraloría General de la República, publíquese, anótese, comuníquese y archívese en su oportunidad.- Alcalde.- Secretario Municipal.
