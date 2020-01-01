@@ -1,1 +1,0 @@
-Artículo cuarto: Los programas de postgrado que no cuenten con graduados, podrán ingresar al proceso de acreditación en la medida que tengan alumnos matriculados. Los programas de postgrado, mientras mantengan esta condición de ausencia de graduados, sólo podrán optar a una acreditación máxima de tres años.
