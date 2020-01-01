@@ -1,0 +1,4 @@
+1º Apruébese el Reglamento que fija la Planta del Personal de la Ilustre Municipalidad de Buin, cuyo texto es el siguiente: REGLAMENTO QUE FIJA LA PLANTA DE PERSONAL DE LA ILUSTRE MUNICIPALIDAD DE BUIN
+TÍTULO I DEL ÁMBITO DE APLICACIÓN
+TÍTULO II DE LA CREACIÓN DE CARGOS
+TÍTULO III DE LA FIJACIÓN DE LA PLANTA DEL PERSONAL
