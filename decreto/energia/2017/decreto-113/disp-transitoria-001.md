@@ -1,0 +1,4 @@
+Artículo primero transitorio.- El régimen de prestación, remuneración y pago de Servicios Complementarios establecido en el artículo 72°-7 de la Ley y en el presente decreto supremo iniciará su aplicación a partir del 1° de enero de 2020.
+El Coordinador deberá realizar todas las labores que resulten necesarias para que este régimen comience su aplicación efectiva en la fecha señalada en el inciso anterior y, en especial, deberá:
+a. Publicar en su sitio web y comunicar a los Coordinados el primer Informe SSCC elaborado conforme a lo dispuesto en el artículo 20 del artículo primero del presente decreto supremo, a más tardar el 30 de junio de 2019.
+b. Iniciar la verificación de instalaciones a la que se refiere el Capítulo 1 del Título VI del artículo primero del presente decreto supremo, una vez publicada la normativa técnica correspondiente por la Comisión y emitidas las respectivas instrucciones del Coordinador.
