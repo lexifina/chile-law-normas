@@ -1,2 +1,0 @@
-Por decreto exento Nº 466 de fecha 27 de marzo de 1998 del Ministerio de Educación, se rectificó el artículo 1º del decreto exento Nº 686 del 16 de diciembre de 1996, correspondiente a la Universidad de Ciencias de la Informática, inscrita en el Registro de Universidades C-Nº 32 de 1989, en el siguiente sentido:
-Donde dice: "Para ser impartidos a contar de 1995". Debe decir: "Para ser impartido a contar desde 1997".
