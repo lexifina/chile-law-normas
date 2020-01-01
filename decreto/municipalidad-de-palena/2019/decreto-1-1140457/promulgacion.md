@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y página web municipal, previa toma de razón de la Contraloría General de la República.- Ricardo Soto Said, Alcalde.- Irma Lorena Pichun Cheuque, Secretaria Municipal (S).
