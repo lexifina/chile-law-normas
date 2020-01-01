@@ -1,0 +1,1 @@
+Artículo duodécimo. Período de Gestión de Episodios Críticos. De conformidad a lo establecido en la letra g) del artículo 16 de la Losma, respecto de los Planes de Prevención y/o Descontaminación que contengan normas sobre gestión de episodios críticos, la Superintendencia podrá establecer otros programas y subprogramas de fiscalización ambiental.
