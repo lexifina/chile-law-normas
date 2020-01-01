@@ -1,0 +1,1 @@
+Artículo quinto.- A partir de la entrada en vigencia de la presente ley y hasta el 31 de diciembre de 2021, la pensión básica solidaria de invalidez, total o parcial, será de igual valor al de la pensión básica solidaria de vejez que corresponda a los beneficiarios menores de 75 años de edad.

@@ -1,0 +1,1 @@
+Artículo primero.- Las disposiciones de esta ley entrarán en vigencia a partir del 1 de enero de 2020, con excepción de lo dispuesto en los números 1 y 5 del artículo 1 que entrarán en vigencia el 1 de diciembre de 2019.
