@@ -1,0 +1,1 @@
+Artículo undécimo. Subprograma de fiscalización ambiental de resoluciones de calificación ambiental del Consejo de Monumentos Nacionales. Durante el año 2020, el Consejo de Monumentos Nacionales realizará los siguientes procesos de fiscalización ambiental, sobre la base de la asignación presupuestaria indicada:
