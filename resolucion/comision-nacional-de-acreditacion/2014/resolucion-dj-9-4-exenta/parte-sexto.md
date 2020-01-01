@@ -1,1 +1,0 @@
-Artículo sexto: Entregados los antecedentes a satisfacción de la CNA, se dictará una resolución que dará inicio formalmente al procedimiento de acreditación de la institución, lo cual no afecta ni incide en los únicos estados que reconoce la ley, que son: "acreditado" y "no acreditado". Para ello, la institución no deberá registrar ninguna deuda vencida con la CNA.
