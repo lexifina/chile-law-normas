@@ -1,0 +1,1 @@
+1º.- Derógase en todas sus partes Ordenanza Municipal, sobre Derechos Municipales por Concesiones, Permisos y/o Servicios, contenida en decreto exento Nº 82, de 26 de junio de 2001, y publicada en Diario Oficial de 19 de agosto de 2001.

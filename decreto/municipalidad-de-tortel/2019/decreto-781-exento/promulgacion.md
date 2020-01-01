@@ -1,0 +1,1 @@
+Anótese, comuníquese a quien corresponda, publíquese en el Diario Oficial de la República, transcríbase a las Direcciones Municipales y Departamento de Obras, y a Carabineros de Chile Retén Tortel, cúmplase y archívese.- Bernardo López Sierra, Alcalde.- Sergio Enrique Barría Chavarría, Secretario Municipal.
