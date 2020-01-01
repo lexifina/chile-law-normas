@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Erasmo Valenzuela Santibáñez, Alcalde.- Verónica Amigo Cádiz, Secretario Municipal.
