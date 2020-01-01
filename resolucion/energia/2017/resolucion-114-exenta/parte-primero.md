@@ -1,1 +1,0 @@
-Artículo primero: Apruébese la Norma Técnica de Homologación de las materias contenidas en Procedimientos DO y DP de Servicios Complementarios a los que se refiere el decreto Nº 130, de 2011, del Ministerio de Energía, cuyo texto se adjunta a la presente resolución y forma parte integrante de la misma.
