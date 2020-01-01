@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que el presente reglamento que por este acto se aprueba entrará en vigencia a partir del 1 de enero de 2020. A contar de dicha fecha, se deja sin efecto la resolución exenta DJ N° 10-4 , de 13 de octubre de 2014, que aprobó el Reglamento de Acreditación de Programas de Postgrado, así como su texto refundido y posteriores modificaciones.
