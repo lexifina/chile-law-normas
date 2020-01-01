@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Ildefonso Neira Cárdenas, Alcalde (S).- Nataly Vivar Sánchez, Secretaria Municipal.
