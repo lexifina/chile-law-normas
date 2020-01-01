@@ -1,1 +1,0 @@
-Artículo 3º: El presente Reglamento entra en vigencia a partir de la fecha de su publicación en el Diario Oficial. Se deja sin efecto la resolución exenta DJ Nº 3, de 5 de febrero de 2013 , que aprobó el Reglamento de Acreditación Institucional.
