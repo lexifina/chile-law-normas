@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase a la Contraloría General de la República para la toma de razón, luego publíquese en el Diario Oficial y en la página web de la Municipalidad, y hecho, archívese.- Miguel Araya Lobos, Alcalde.- Gerónimo Martini Gormaz, Secretario Municipal.
