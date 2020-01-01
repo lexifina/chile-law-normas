@@ -1,1 +1,0 @@
-Artículo segundo: Las instituciones con acreditación vigente deberán considerar, a fin de evitar intervalos de tiempo sin pronunciamiento de certificación, que los procesos de acreditación duran aproximadamente siete meses, sin computar en dicho plazo el mes de febrero de cada año para ningún efecto.
