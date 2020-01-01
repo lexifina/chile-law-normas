@@ -1,0 +1,1 @@
+Tómese razón ante la Contraloría General de la República, remítase copia a la Subsecretaría de Desarrollo Regional y Administrativo, publíquese y archívese.- Claus Lindemann Vierth, Alcalde.- Gloria Sepúlveda Osorio, Secretaria Municipal (S).
