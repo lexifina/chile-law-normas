@@ -1,0 +1,2 @@
+1.- Apruébese el Reglamento que fija la Planta de Personal Municipal de la Municipalidad de Río Bueno, de conformidad con la propuesta aprobada por unanimidad por el Honorable Concejo Municipal, a través del Acuerdo Adoptado N° 449 adoptado en sesión extraordinaria, de fecha 14 de octubre de 2019, texto que comenzará a regir el día 1° de enero del año 2020, y a continuación se transcribe.
+REGLAMENTO QUE FIJA LA PLANTA DE PERSONAL DE LA MUNICIPALIDAD DE RÍO BUENO
