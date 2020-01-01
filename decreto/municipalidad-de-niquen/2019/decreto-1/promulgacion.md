@@ -1,0 +1,1 @@
+Anótese, tómese razón por Contraloría, comuníquese y publíquese en el Diario Oficial y en la página web de la Municipalidad de Ñiquén.- Manuel Alejandro Pino Turra, Alcalde de la comuna de Ñiquén.- Marcela Elgueta Morales, Secretaria Municipal.
