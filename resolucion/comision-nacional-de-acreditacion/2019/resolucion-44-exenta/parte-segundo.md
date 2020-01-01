@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que el presente reglamento que por este acto se aprueba, entrará en vigencia a partir del 1 de enero de 2020. A contar de dicha fecha, se deja sin efecto la resolución exenta DJ Nº009-4, de 13 de octubre de 2014 , que aprobó el anterior Reglamento de Acreditación Institucional, así como todas sus modificaciones.
