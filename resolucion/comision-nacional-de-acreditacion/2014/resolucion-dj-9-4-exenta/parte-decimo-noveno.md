@@ -1,1 +1,0 @@
-Artículo décimo noveno: Dentro de los 30 días hábiles siguientes al término de la visita, el informe mencionado en el artículo anterior, será remitido a la institución, la que contará con un plazo de 10 días hábiles para responder aquellos aspectos que considere pertinentes, a través de un documento que constituirá las Observaciones de la institución.

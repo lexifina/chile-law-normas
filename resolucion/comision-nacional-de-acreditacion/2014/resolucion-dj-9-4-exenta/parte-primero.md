@@ -1,2 +1,0 @@
-Artículo primero: La acreditación tiene por objeto fomentar y dar garantía pública de la calidad de las instituciones de educación superior autónomas, programas de pregrado y programas de postgrado que ellas imparten, a través de ejercicios sistemáticos de evaluación.
-El presente Reglamento, describe el procedimiento para el desarrollo de los procesos de Acreditación Institucional, en virtud de lo estipulado en los artículos 15º y 16º de la ley Nº 20.129

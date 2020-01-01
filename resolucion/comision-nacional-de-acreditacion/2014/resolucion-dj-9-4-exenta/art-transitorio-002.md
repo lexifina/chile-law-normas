@@ -1,1 +1,0 @@
-Artículo 2º: La entrega del Informe de Autoevaluación de manera conjunta a la solicitud de incorporación al proceso de acreditación institucional, será exigible para los procesos de acreditación que se inicien a partir del mes de enero del año 2015.

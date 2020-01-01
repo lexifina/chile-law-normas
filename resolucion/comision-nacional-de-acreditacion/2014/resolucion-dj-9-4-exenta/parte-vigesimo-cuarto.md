@@ -1,1 +1,0 @@
-Artículo vigésimo cuarto: Sólo en caso de ser rechazada la acreditación, las instituciones podrán apelar ante el Consejo Nacional de Educación, dentro del plazo de 15 días hábiles, contados desde la fecha en que se notifica la resolución que se impugna, en conformidad a lo dispuesto en el artículo 23º de la ley Nº 20.129.
