@@ -1,0 +1,1 @@
+Artículo vigésimo segundo. Subprograma de fiscalización ambiental de resoluciones de calificación ambiental de la Superintendencia de Servicio Sanitarios. Durante el año 2020, la Superintendencia de Servicios Sanitarios realizará los siguientes procesos de fiscalización ambiental, sobre la base de la asignación presupuestaria indicada:
