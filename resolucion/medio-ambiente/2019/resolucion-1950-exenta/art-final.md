@@ -1,0 +1,1 @@
+Artículo final.- Vigencia. La ejecución del programa de fiscalización ambiental de Entidades Técnicas de Fiscalización Ambiental corresponde al período equivalente al año presupuestario, es decir, el periodo de ejecución que corresponde desde el 1 de enero hasta el 31 de diciembre del año 2020.
