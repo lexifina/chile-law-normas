@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Manuel Rivera Martínez, Alcalde.- Jeannette Pino Pizarro, Secretaria Municipal, Ministro de Fe.
