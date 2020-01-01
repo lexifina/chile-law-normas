@@ -1,0 +1,1 @@
+Tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial, anótese, comuníquese y una vez hecho, archívese.- Eleazar Ricardo Ritter Rodríguez, Alcalde.- René Villegas Barría, Secretario Municipal.
