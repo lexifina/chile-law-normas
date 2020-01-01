@@ -1,1 +1,0 @@
-Artículo décimo primero: La CNA o las agencias acreditadoras, rechazarán las solicitudes de incorporación que no cumplan con los requisitos señalados en el punto precedente. En particular, se verificará la completitud de los antecedentes mencionados.

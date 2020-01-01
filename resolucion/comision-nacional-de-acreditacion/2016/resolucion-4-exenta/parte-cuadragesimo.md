@@ -1,1 +1,0 @@
-Artículo cuadragésimo: En caso que la agencia acreditadora que otorgó la acreditación original no tenga autorización vigente en el área respectiva, la carrera o programa deberá realizar el proceso complementario en alguna agencia con autorización vigente, o en la CNA si procediere.

@@ -1,1 +1,0 @@
-Artículo trigésimo cuarto: La Comisión y las agencias acreditadoras dispondrán del plazo de 30 días hábiles para analizar y resolver la reclamación, cuyo término se contará a partir de la fecha de presentación del recurso o desde la fecha en que se subsanen observaciones al escrito.

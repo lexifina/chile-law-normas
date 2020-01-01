@@ -1,1 +1,0 @@
-Artículo noveno: En los procesos de acreditación realizados por la CNA, la comunicación entre ésta y las instituciones se efectuará a través de medios electrónicos conforme a las instrucciones que sobre la materia imparta la Comisión.

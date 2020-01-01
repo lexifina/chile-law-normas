@@ -1,1 +1,0 @@
-Artículo décimo séptimo: Es responsabilidad exclusiva del organismo acreditador la conformación del Comité de Pares. Se prohíbe solicitar a la institución en la que se realizará el proceso, recomendaciones para la conformación de este Comité.
