@@ -1,0 +1,10 @@
+Artículo segundo.- Definiciones. Para efectos de la presente resolución, se entenderá por:
+a) Actividad de fiscalización ambiental: Acción o acciones realizadas, por uno o varios fiscalizadores, con la finalidad de constatar el estado y circunstancias de una unidad fiscalizable, tales como inspección ambiental, examen de información y/o medición, muestreo y análisis;
+b) Examen de información: Actividad de fiscalización ambiental que consiste en la revisión documental de la información incluida en reportes, informes de seguimiento ambiental u otros;
+c) Inspección ambiental: Actividad de fiscalización ambiental que consiste en la visita en terreno de una unidad fiscalizable;
+d) Medición, muestreo y análisis: Actividades de fiscalización ambiental que consisten en obtener experimentalmente de una muestra del objeto de evaluación, de acuerdo a un procedimiento conocido, datos que permitan caracterizar cuantitativa o cualitativamente una variable ambiental;
+e) Organismo Sectorial: Órganos de la Administración del Estado al cual la Superintendencia le ha encomendado procesos de fiscalización ambiental por medio de un subprograma de fiscalización ambiental;
+f) Proceso de fiscalización ambiental: Conjunto de acciones, gestiones y actividades de fiscalización ambiental desarrolladas para constatar el estado y circunstancia de una unidad fiscalizable;
+g) Programa de Cumplimiento: Plan de acciones y metas presentado por el infractor, para que dentro de un plazo fijado por la Superintendencia, los responsables cumplan satisfactoriamente con la normativa ambiental que se indique;
+h) Programa de fiscalización ambiental: Instrumento de gestión administrativa donde, en función del presupuesto asignado a la Superintendencia del Medio Ambiente, se definen el número de procesos de fiscalización ambiental que se ejecutarán en un año calendario junto al indicador de desempeño respectivo;
+i) Unidad fiscalizable: Unidad física en la que se desarrollan obras, acciones o procesos, relacionados entre sí y que se encuentran regulados por uno o más instrumentos de carácter ambiental de competencia de la Superintendencia;
