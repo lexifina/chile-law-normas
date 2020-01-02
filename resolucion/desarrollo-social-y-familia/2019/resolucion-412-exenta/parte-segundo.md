@@ -1,0 +1,1 @@
+Segundo: Remítase copia digital de la presente resolución, al Gabinete del Sr. Ministro de Desarrollo Social y Familia, al Gabinete de la Sra. Subsecretaria de Evaluación Social, a la División de Información Social, a la División de Políticas Sociales, a la Fiscalía, y a la Oficina de Partes.
