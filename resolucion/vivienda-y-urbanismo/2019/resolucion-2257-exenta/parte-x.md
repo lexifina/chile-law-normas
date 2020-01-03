@@ -2,7 +2,9 @@
 Las personas que postulen en forma individual vía internet a través de los medios electrónicos que se establezcan al efecto, deberán contar con la clave única entregada por el Servicio de Registro Civil e Identificación, y la información ingresada y registrada en el sistema será válida para todos los efectos de la postulación y del proceso de selección. Por esta vía de postulación los formularios podrán ser ingresados en línea hasta el 14 de noviembre de 2019.
 2º.- El monto de Unidades de Fomento (UF) que se destinarán al financiamiento del subsidio directo, conforme a las disposiciones del DS Nº 1 (V. y U.), de 2011, y su distribución regional, por modalidad, Título, alternativa de postulación y tramo, cuando corresponda, se detalla, en los cuadros que se presentan a continuación, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución:
 2.1.- Modalidad de adquisición de viviendas
+.
 2.2.- Modalidad de construcción en sitio propio o densificación predial
+.
 3º.- El número de postulantes seleccionados en cada región dentro de la respectiva modalidad, Título, tramo y alternativa de postulación, alcanzará hasta el número de Certificados de Subsidio susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo, que para cada modalidad se fija en los cuadros insertos en el 2.1. y 2.2. del resuelvo 2º de esta resolución.
 4°.- Para los efectos de determinar el número de Certificados de Subsidio susceptibles de financiar, se atenderá a lo siguiente:
 4.1. En la modalidad de adquisición de viviendas, tratándose de postulaciones al Título I, tramos 1 y 2, y al Título II, se considerarán los valores promedios que a continuación se indican, sin perjuicio que para su aplicación deba determinarse el valor real de pago que resulte de aplicar las fórmulas correspondientes, según lo indicado en los artículos 64 y 67 del .S Nº 1 (V. y U.), de 2011, respectivamente, según corresponda:
