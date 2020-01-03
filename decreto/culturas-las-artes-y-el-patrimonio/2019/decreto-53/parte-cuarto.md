@@ -1,0 +1,1 @@
+Cuarto: El gasto que demanda el pago de este Premio se imputará al ítem 29.01.01.24.03.087 del Presupuesto de la Subsecretaría de las Culturas y las Artes año 2019. El pago de la pensión vitalicia deberá imputarse al ítem 50.01.03.23.01.001 de la ley Nº 21.125 de Presupuestos del Sector Público, correspondiente al año 2019.
