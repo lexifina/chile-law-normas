@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por la Contraloría General de la República, publíquese en el Diario Oficial y archívese.- Juan Adolfo Cabezas Vega, Alcalde.- Óscar Renato Chamorro Soto, Secretario Municipal.
