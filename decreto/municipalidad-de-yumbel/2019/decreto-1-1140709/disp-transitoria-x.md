@@ -1,0 +1,1 @@
+Artículo transitorio: El cargo de Juez de Policía Local al encontrarse provisto con titular, se debe respetar que no se disminuyan sus remuneraciones o grados, entendiéndose para todos los efectos legales que se mantiene a su respecto el grado 7°.
