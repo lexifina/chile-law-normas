@@ -1,0 +1,1 @@
+Artículo sexto: Remítase copia del presente Reglamento a la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior, en cumplimiento de lo establecido en el artículo 49 bis, número 8 de la ley N° 18.695.
