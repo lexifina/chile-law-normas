@@ -1,0 +1,1 @@
+Artículo 505 bis.- La información y rotulación nutricional de los alimentos comprendidos en este párrafo deberán expresarse por cada 100 g o 100 ml, según corresponda, y por cada porción del producto listo para el consumo. Además, opcionalmente, podrá expresarse por cada 100 kilocalorías (kcal) utilizables del producto
