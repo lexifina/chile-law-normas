@@ -14,7 +14,7 @@ Las personas que postulen como titulares vía internet a través de los medios e
 .
 6. El valor máximo del subsidio destinado a cada beneficiado se definirá conforme al porcentaje de vulnerabilidad indicado en su Registro Social de Hogares, acreditado al postular. En consecuencia, los montos máximos de subsidios que se otorgarán son los definidos en la siguiente tabla:
 .
-7. El monto total que se destinará al financiamiento del subsidio en el presente llamado, conforme a las disposiciones del DS Nº 52 (V. y U.), de 2013, será de hasta 170.400 Unidades de Fomento correspondientes a 1.100 subsidios.
+7. El monto total que se destinará al financiamiento del subsidio en el presente llamado, conforme a las disposiciones del DS Nº 52 (V. y U.), de 2013, será de hasta 177.128 Unidades de Fomento correspondientes a 1.149 subsidios.
 8. Exímese al presente llamado del cumplimiento de la exigencia establecida en la letra b. del artículo 15 del DS Nº 52 (V. y U.), de 2013, relativa a la necesidad de distribuir regionalmente el número de personas que se podrán seleccionar.
 9. El monto mensual de la renta de arrendamiento que se podrá acordar en los contratos que se celebren por los beneficiarios del presente llamado en todo el país será lo que se indica a continuación:
 .
