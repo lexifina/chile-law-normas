@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 590 (V. y U.), de fecha 15 de febrero de 2019 , en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
+1. Modifícase la resolución exenta Nº 590 (V. y U.), de fecha 15 de febrero de 2019, en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
 .
 2. Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en las Regiones de Valparaíso, Maule, Ñuble, Biobío, Araucanía, Los Ríos, Los Lagos y Metropolitana, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 27 de junio de 2019, del llamado efectuado por resolución exenta Nº 590 (V. y U.), de 2019:
 .
