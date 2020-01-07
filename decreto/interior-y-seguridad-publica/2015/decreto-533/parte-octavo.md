@@ -1,2 +1,2 @@
-Artículo octavo. Los integrantes del Comité colaborarán dentro del ámbito de sus respectivas competencias y atribuciones para el cumplimiento de los objetivos previstos en el presente decreto.
-Las autoridades, directivos y funcionarios de los órganos de la Administración del Estado y empresas públicas, deberán prestar al Comité toda la colaboración que éste les solicite en el ámbito de sus competencias.
+Artículo octavo. Créase una comisión de carácter técnico, que asesorará al Comité Interministerial de Ciberseguridad denominada Comisión Asesora del Comité Interministerial de Ciberseguridad, en adelante, la "Comisión".
+Para el adecuado funcionamiento la Comisión, ésta dispondrá de los medios técnicos y equipos necesarios, entre ellos, los de respuesta de incidentes informáticos u otros grupos de trabajo multidisciplinario en materias de ciberseguridad, con que cuenten los organismos a que pertenecen los miembros del Comité Interministerial de Ciberseguridad.
