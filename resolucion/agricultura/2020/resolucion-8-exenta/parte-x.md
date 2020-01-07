@@ -1,0 +1,3 @@
+1. Reemplácese el resuelvo N° 4 de la resolución exenta N° 1.294, de 2019, de la Dirección Nacional , por el siguiente:
+"N°4: Tanto los terceros con autorización vigente como los terceros reconocidos por el Servicio a través de otros medios distintos al Sistema Nacional de Autorización de Terceros, deberán ajustar su accionar para ejecutar las actividades de acuerdo al texto del reglamento específico e instructivos técnicos aprobados por la presente resolución, con todas sus modificaciones, a contar de la entrada en vigencia de la presente resolución y hasta el 1 de junio de 2020".
+2. Notifíquese a los interesados de la presente resolución.
