@@ -1,0 +1,3 @@
+1. Cese el señor Mauricio Luis Ugalde Bilbao (RUN N° 6.656.565-3) Embajador 1ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores, de prestar servicios como Embajador de Chile ante el Gobierno de Paraguay, a contar del 1 de noviembre de 2019.
+2. La persona indicada continuará rindiendo la fianza establecida en el artículo 68, del decreto N° 2.421 citado en los vistos, y permanecerá en la Planta "A" Presupuesto en moneda Extranjera.
+3. Por razones impostergables de buen servicio, la persona antes individualizada cesará funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
