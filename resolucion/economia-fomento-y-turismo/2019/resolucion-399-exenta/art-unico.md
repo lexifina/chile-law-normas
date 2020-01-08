@@ -1,0 +1,1 @@
+Artículo único: Nómbrese representante de la Subsecretaria de Turismo en el Consejo Resolutivo de la Superintendencia de Casinos de Juegos al Sr. José Tomás Valenzuela Prado, RUT Nº 16.017.906-6, Jefe de Gabinete de la Subsecretaría de Turismo, para participar en la sesión del jueves 26 de diciembre de 2019.
