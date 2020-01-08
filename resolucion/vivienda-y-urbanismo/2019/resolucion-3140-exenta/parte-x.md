@@ -1,0 +1,8 @@
+1. Modifícase la resolución exenta N° 1.026 (V. y U.), de fecha 30 de abril de 2019 , en el siguiente sentido:
+Reemplázase la tabla inserta en el Resuelvo 5, por la siguiente:
+.
+2. Apruébanse la nómina de seleccionados de la Región Metropolitana para el otorgamiento de subsidios habitacionales correspondientes al proceso de postulación del llamado del Programa de Protección del Patrimonio Familiar, Título II, destinado a la atención de familias que residan en viviendas Patrimoniales emplazadas en zonas típicas y/o zonas de conservación histórica de las regiones de Coquimbo, Valparaíso y Metropolitana. Esta nómina se adjunta y se entenderá formar parte integrante de esta resolución. Además, fijase el número de postulantes seleccionados para la región, según se indica en la siguiente tabla:
+.
+3. Comprométanse los recursos disponibles para el proceso de selección del Llamado a postulación del Programa de Protección del Patrimonio Familiar, Título II, destinado a la atención de familias que residan en viviendas Patrimoniales emplazadas en zonas típicas y/o zonas de conservación histórica de las regiones de Coquimbo, Valparaíso y Metropolitana, los que se destinarán al financiamiento de los subsidios y al pago de los servicios de Asistencia Técnica, según lo señalado en el siguiente cuadro:
+.
+4. Publíquese la presente resolución en el Diario Oficial y en un periódico de circulación regional, un aviso que indique el lugar y fecha en que será publicada la nómina de los postulantes seleccionados y los respectivos proyectos, conforme al número 2. de esta resolución, las que deberán contener a lo menos, la comuna, el título del cual se trate, el nombre de cada postulante con su respectiva cédula de identidad y el puntaje obtenido por el grupo o persona.
