@@ -1,0 +1,1 @@
+Por resolución exenta N° 3.902, de 23 de diciembre de 2019, de esta Subsecretaría, modifica resolución N° 801, de 2019 , de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 55, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para el centro de cultivo que indica en la resolución extractada.
