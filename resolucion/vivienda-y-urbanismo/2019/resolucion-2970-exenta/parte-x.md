@@ -1,15 +1,13 @@
-1. Modifícase la resolución exenta N° 2.820 (V. y U.), de fecha 10 de diciembre de 2019 , en el siguiente sentido:
+1. Modifícase la resolución exenta N° 2.820 (V. y U.), de fecha 10 de diciembre de 2019, en el siguiente sentido:
 a. Reemplázase en la tabla inserta en su Resuelvo 1., su fila N° 1, por la siguiente:
 .
 b. Reemplázanse en la tabla inserta en su Resuelvo 3., sus filas "Región de Arica y Parinacota" y "Total", por las siguientes:
 .
-c. Reemplázase en la tabla inserta en su Anexo Único , en la fila N° 1, correspondiente a la Región de Arica, proyecto "Vista Morro Lote C", código 155293, los siguientes montos según la columna que se identifica a continuación:
+c. Reemplázase en la tabla inserta en su Anexo Único, en la fila N° 1, correspondiente a la Región de Arica, proyecto "Vista Morro Lote C", código 155293, los siguientes montos según la columna que se identifica a continuación:
 .
 2. Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en la Región de Antofagasta, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 10 de diciembre de 2019, del llamado efectuado por resolución exenta N° 2.220 (V. y U.), de 2019:
-.
 El detalle de los recursos comprometidos por concepto de subsidio base y subsidios complementarios para el proyecto seleccionado en el presente Resuelvo y que por este acto se asignan, se informa en la nómina que se adjunta como anexo y forma parte integrante de la presente resolución.
 3. El monto del subsidio asignado de conformidad con el cuadro del Resuelvo 2. de esta resolución comprende los siguientes montos por concepto de Servicios de Asistencia Técnica, de Labores de Fiscalización Técnica de Obra y pago de Aranceles al Conservador de Bienes Raíces:
-.
 Dichos montos fueron calculados conforme a la resolución exenta N° 1.875 (V. y U.), de 2015, mencionada en el visto d) de la presente resolución:
 (1) en el caso de los Servicios de Asistencia Técnica, de acuerdo al número de familias postulantes que se beneficiarán por esta resolución, considerando los recursos para Asistencia Técnica descritos en las tablas insertas en los números 1.1 y 1.2 del numeral 1 del artículo 3° de la citada resolución. Se adiciona además 1 UF por familia, considerando lo señalado en el segundo inciso, del número 1.1. del numeral 1 del citado artículo. Este monto también incorpora los incrementos señalados en las letras a), b), c) y d) del numeral 3 del mismo artículo, referidos a Densificación en Altura o Habilitación, Factibilización, Discapacidad, Territorios Especiales y Localidades Aisladas, conforme lo define la referida resolución; (2) en el caso de la Fiscalización Técnica de Obras, de acuerdo a la totalidad de viviendas del proyecto y según mecanismo expresado en el artículo 4° número 17 de la resolución exenta N°1.875 ya citada.
 Mediante resolución del Director del Serviu respectivo, se determinarán los montos definitivos de Asistencia Técnica, cuando corresponda otorgar los incrementos que la resolución exenta N° 1.875 (V. y U.), de 2015, establece en las letras e), g), h), i), j) y k) del número 3 de su artículo 3°.
