@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Teodoro Ribera Neumann, Ministro de Relaciones Exteriores.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Alberto Espina Otero, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Carlos Jobet Eluchans, Ministro de Energía.
+Lo que transcribo a Us. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
