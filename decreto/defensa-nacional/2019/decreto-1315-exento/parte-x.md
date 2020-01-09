@@ -1,0 +1,1 @@
+Amplíase la vigencia del decreto N° 639, de 23 de agosto de 2019 , del Ministerio de Defensa Nacional, la cual se extenderá por el plazo de un año a contar de la fecha de publicación del presente acto.
