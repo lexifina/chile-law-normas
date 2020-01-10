@@ -1,0 +1,1 @@
+Aprueba selección proyecto habitacional de integración social y territorial regulado por el DS N° 19 (V. y U.), de 2016 , en terreno "El Mirador" de la comuna de Angol, de propiedad del Serviu Región de la Araucanía, proyecto que se individualiza en el siguiente recuadro:
