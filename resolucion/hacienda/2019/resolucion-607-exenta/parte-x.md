@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
-Orden de subrogación N° 1, José Luis Alarcón Badilla, RUN N° 10.117.526-K a contar del 1 de marzo de 2019, quien se desempeña como profesional grado 10° de la planta de profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6°, nivel no aplica nivel, categoría no aplica categoría, Especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
-Orden de subrogación N° 2, Cristian Igor Mejías Guerrero, RUN N° 13.895.915-5 a contar del 1 de marzo de 2019, quien se desempeña como Profesional grado 12° de la planta de profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6°, nivel no aplica nivel, categoría no aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional, Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
-Orden de subrogación N° 3, Eva Carolina Barrientos Peralta, RUN N° 15.921.800-7 a contar del 1 de marzo de 2019, quien se desempeña como Profesional grado 13° de la planta de profesionales en Servicio de Tesorerías.
