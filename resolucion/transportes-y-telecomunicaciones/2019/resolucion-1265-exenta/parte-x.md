@@ -1,0 +1,6 @@
+1. Modifícase la resolución exenta N° 581, de 26 de junio de 2019 , de esta Secretaría Regional, que prohíbe la Circulación de Vehículos de Transporte Público Urbano que indica en la ciudad de Arica en las condiciones que señala, en el sentido de:
+1.1) Sustituir el resuelvo primero, por el siguiente:
+"Prohíbase la circulación de los vehículos de transporte público urbano del tipo taxi, que funcionan en las modalidades de colectivo urbano, por las calles incluidas en la red vial básica de la ciudad de Arica, durante el período comprendido entre el 1 de julio de 2019 y 3 de julio de 2020, de acuerdo al último dígito de su placa patente única, según el siguiente calendario:
+2.2) Eliminar los resuelvos 4, 5 y 6 de la resolución exenta N° 581, de 26 de junio de 2019, pasando a ser los resuelvos 7 y 8, actuales resuelvos 4 y 5 respectivamente.
+2. En lo no modificado por el presente acto administrativo, se mantienen vigentes las demás estipulaciones contenidas en la resolución exenta N° 581, de 26 de junio de 2019, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Arica y Parinacota.
+3. Esta resolución exenta tendrá plena vigencia a contar de su publicación en el Diario Oficial
