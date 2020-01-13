@@ -1,0 +1,4 @@
+1° Nómbrase a contar del día 7 de octubre de 2019, a doña María José Palma Núñez, cédula de identidad N° 18.239.920-5, de profesión psicóloga, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Arica y Parinacota, directivo, grado 5° de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo con lo dispuesto en el artículo 19 de la ley N° 19.185.
+2° Déjase constancia que la funcionaria María José Palma Núñez, por razones de buen servicio, asumirá sus funciones sin esperar la total tramitación de este decreto.
+3° Déjase constancia que la funcionaria individualizada previamente cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demande este nombramiento al subtitulo 21, ítem 01, asignación 001, del presupuesto para el año 2019 del Ministerio de la Mujer y la Equidad de Género.
