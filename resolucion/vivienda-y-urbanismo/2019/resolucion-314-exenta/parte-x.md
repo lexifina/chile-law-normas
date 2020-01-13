@@ -3,9 +3,9 @@
 3. Los montos de subsidios base y de asistencia técnica respectiva para el presente llamado se detallan en el siguiente cuadro:
 .
 (*) Monto PHS se incorpora sólo en postulación colectiva.
-4. Al presente Llamado Especial podrán postular los proyectos de la Región de Magallanes y la Antártica Chilena, que cuenten con la correspondiente calificación otorgada por el Serviu XII Región, los que podrán ser postulados y seleccionados a partir de la fecha de esta resolución, hasta el 30 de noviembre de 2019. Se aceptará la postulación individual y colectiva.
+4. Al presente Llamado Especial podrán postular los proyectos de la Región de Magallanes y la Antártica Chilena, que cuenten con la correspondiente calificación otorgada por el Serviu XII Región, los que podrán ser postulados y seleccionados a partir de la fecha de esta resolución, hasta el día 11 del mes de diciembre del año 2019. Se aceptará la postulación individual y colectiva.
 5. Como Viviendas Objeto del Programa para este llamado se considerarán aquellas que cumplan con las siguientes condiciones:
-a. Las viviendas definidas en el artículo 3° del DS 255 (V. y U.), de 2006 , acreditadas conforme a lo establecido en la letra e) del artículo 21, del reglamento ya señalado.
+a. Las viviendas definidas en el artículo 3° del DS 255 (V. y U.), de 2006, acreditadas conforme a lo establecido en la letra e) del artículo 21, del reglamento ya señalado.
 b. Las viviendas cuyas construcciones tengan un avalúo fiscal, excluido el valor del terreno, igual o inferior a 950 Unidades de Fomento, a la fecha de la presente resolución. Esta condición deberá ser acreditada por el postulante presentando el Certificado de Avalúo Fiscal Detallado de la propiedad, o el Certificado de Avalúo Fiscal Simple si el inmueble tiene destino habitacional y el monto total es inferior a 950 Unidades de Fomento.
 c. Las viviendas cuyo avalúo fiscal total sea igual o inferior a 950 Unidades de Fomento, a la fecha de la presente resolución, lo que será acreditado presentando el Certificado de Avalúo Fiscal Simple.
 d. Las viviendas que pertenezcan a alguno de los polígonos de los barrios intervenidos o seleccionados por el Programa de Recuperación de Barrios, excluidas las que hayan sido beneficiadas con el mismo tipo de obras en el llamado especial de Barrios.
