@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese a doña Paula González Frías, cédula de identidad número 13.336.382-3, como representante suplente, en caso de ausencia o impedimento del representante titular, don Benjamín Maturana Almarza, en el Consejo Directivo del Comité Innova Chile.
