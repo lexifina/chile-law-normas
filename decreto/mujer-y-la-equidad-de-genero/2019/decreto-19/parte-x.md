@@ -1,0 +1,4 @@
+1° Nómbrase, a contar del día 7 de noviembre de 2019, a doña Jessica Andrea Gómez Poblete, cédula de identidad N° 15.030.553-5, asistente social, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Atacama, directivo grado 5° de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+2° Déjase constancia que la funcionaria Jessica Andrea Gómez Poblete, por razones de buen servicio, asumirá sus funciones con esta misma fecha, sin la total tramitación de este decreto.
+3° Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demanda este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto para el año 2019 del Ministerio de la Mujer y la Equidad de Género.
