@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Benjamín Maturana Almarza, cédula de identidad número 15.643.083-8, como representante titular del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, en el Consejo Directivo del Comité Innova Chile.
