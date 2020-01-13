@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación Nº 1, José Luis Alarcón Badilla, RUN Nº 10.117.526-K a contar del 2 de diciembre de 2019, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación Nº 2, Eva Carolina Barrientos Peralta, RUN Nº 15.921.800-7 a contar del 2 de diciembre de 2019, quien se desempeña como Profesional grado 13º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación Nº 3, Karen Johana Pérez Soto, RUN Nº 14.280.996-6 a contar del 2 de diciembre de 2019, quien se desempeña como Administrativo grado 13º de la planta de Administrativos en Servicio de Tesorerías.
