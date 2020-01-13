@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Regional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Magallanes y Antártica Chilena.
+Orden de subrogación Nº 1, Patricio Ángel Fabián Garrido Almonacid, RUN Nº 8.605.140-0 a contar del 5 de diciembre de 2019, quien se desempeña como Profesional grado 8º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Regional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Magallanes y Antártica Chilena.
+Orden de subrogación Nº 2, Cristián Igor Mejías Guerrero, RUN Nº 13.895.915-5 a contar del 5 de diciembre de 2019, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Regional, grado 6º, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Magallanes y Antártica Chilena.
+Orden de subrogación Nº 3, Luis Hernán Ruiz Hurtado, RUN Nº 11.357.074-1 a contar del 5 de diciembre de 2019, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
