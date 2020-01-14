@@ -1,0 +1,2 @@
+1° Renuévase, a contar del 3 de junio de 2018, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años, al Sr. Juan Manuel Zolezzi Cid, Rector de la Universidad de Santiago de Chile, cédula nacional de identidad N° 6.704.920-9, en representación del Consejo de Rectores de las Universidades Chilenas.
+2° Déjase constancia que el Sr. Juan Manuel Zolezzi Cid por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
