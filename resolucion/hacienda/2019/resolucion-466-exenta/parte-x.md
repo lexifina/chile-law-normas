@@ -1,0 +1,2 @@
+1. Desígnase a don Matías Acevedo Ferrer, RUT N° 9.000.791-2, como representante del Ministro de Hacienda para integrar el Consejo del Fondo Plurianual para las Capacidades Estratégicas de la Defensa.
+2. Determínase que, por razones de buen servicio, la designación de la persona antes individualizada regirá a contar desde esta fecha, sin esperar la total tramitación de la presente resolución exenta.
