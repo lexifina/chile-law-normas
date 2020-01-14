@@ -1,9 +1,0 @@
-DETERMINA ORDEN DE SUBROGACIÓN PARA EL CARGO DE DIRECTOR NACIONAL DEL INSTITUTO NACIONAL DE LA JUVENTUD
-Santiago, 4 de abril de 2018.- Hoy se decretó lo que sigue:
-Núm. 34 exento.
-Vistos:
-Lo dispuesto en el decreto con fuerza de ley N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el artículo 6 de la Ley N° 19.042, que crea el Instituto Nacional de la Juventud; lo establecido en el artículo 79 y siguientes del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; lo dispuesto en el Título VI de la ley N° 19.882 que regula nueva política de personal a los funcionarios públicos que indica; en el decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; y en la resolución 10, de 2017, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón en materias de personal que indica.
-Considerando:
-Que, por razones de buen servicio resulta necesario establecer un nuevo orden de subrogación para el cargo de Director Nacional del Instituto Nacional de la Juventud, para el caso de ausencia o impedimento del titular.
-Que, de conformidad con lo señalado por el artículo quincuagésimo noveno de la ley N° 19.882, si alguno de los cargos de Alta Dirección Pública señalado en este acto administrativo que quedasen vacantes, solo se aplicarán las normas de subrogación de los artículos 76 y siguientes del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo.
-Decreto:
