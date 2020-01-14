@@ -1,0 +1,2 @@
+3.- Anótese y transcríbase a la Administración Municipal, Secretaría Municipal, Dirección de Control, Dirección de Asesoría Jurídica, Secretaría Comunal de Planificación, Dirección de Obras Municipales, Dirección de Comunicaciones para su publicación en el Diario Oficial y pase a la Asesoría Urbana, para su conocimiento y fines consiguientes.
+Anótese, comuníquese y, una vez hecho, archívese.- Elena Blackwood Chamorro, Alcaldesa (S).- Daniel Sánchez Díaz, Secretario Municipal (S).
