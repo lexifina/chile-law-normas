@@ -1,0 +1,1 @@
+El valor promedio de una tonelada métrica de cobre fino correspondiente al Grado A contado, registrado durante el ejercicio 2019 en la Bolsa de Metales de Londres, ascendió a $4.212.118 (cuatro millones doscientos doce mil ciento dieciocho pesos).
