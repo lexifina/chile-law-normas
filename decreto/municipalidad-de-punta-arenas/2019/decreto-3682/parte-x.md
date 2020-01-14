@@ -1,0 +1,2 @@
+1.- Autorícese el inicio de la Modificación al Plan Regulador Comunal de Punta Arenas, aprobado por resolución TR N° 81, de fecha 4 de octubre 2016 , del Servicio de Gobierno Regional de Magallanes y de la Antártica Chilena y publicado en el Diario Oficial con fecha 28 de diciembre 2016, referida a "Corrección de la Normativa Urbanística de las áreas de riesgo ARN-IL y ARN-ID del área urbana de Comuna de Punta Arenas.".
+2.- La Asesoría Urbana deberá efectuar el procedimiento establecido en las disposiciones legales vigentes.
