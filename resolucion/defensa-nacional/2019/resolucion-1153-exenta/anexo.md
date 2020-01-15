@@ -1,0 +1,25 @@
+II. DISPOSICIONES COMUNES PARA EL USO DE TODOS LOS RECINTOS.
+A. Solicitudes de autorización.
+Para todos los recintos anteriores, los documentos que se deben adjuntar a la solicitud de uso de infraestructura deportiva son los siguientes:
+- Certificado, resolución o documento legal que acredite la constitución de la organización deportiva, establecimiento educacional y/o persona jurídica que no persigue fines de lucro, cuya vigencia no sea superior a 3 meses.
+- Personería del Representante Legal.
+- Programación de las horas y fechas en que usará la infraestructura y equipamiento deportivo.
+- Listado de usuarios con nombre completo y número de cédula de identidad o pasaporte.
+- Declaración jurada de que el beneficiario se hará responsable de los accidentes que sufran los usuarios y sus acompañantes en el uso de la infraestructura y el equipamiento deportivo, siempre que ello no sea imputable a acciones u omisiones del personal de las Fuerzas Armadas.
+- Acta en que el beneficiario declara que recibe la infraestructura y equipamiento en buen estado y funcionando correctamente.
+- Declaración jurada por la cual da fe de estar en conocimiento de la normativa de seguridad y de higiene del recinto y que la difundirá a los usuarios.
+B. Pago del valor a reembolsar.
+Ya se trate de autorización para uso esporádico o por horas mensuales, el valor a reembolsar debe ser pagado por el beneficiario al contado y en efectivo en las Cajas de las Organizaciones de Finanzas de las Unidades respectivas, con una antelación de 3 días antes de comenzar a hacer uso de la infraestructura y equipamiento deportivo. En el caso de uso por horas mensuales, el siguiente pago se deberá realizar a más tardar el mismo día del mes en que se hizo el primer pago, y así sucesivamente en caso que se continúe el uso por más meses.
+En este último caso, el siguiente pago se deberá realizar a más tardar el mismo día del primer pago del mes siguiente, y así sucesivamente.
+En todo caso, el valor a cobrar por hora, está en relación con el número de personas que normalmente practican una disciplina determinada, de acuerdo al cuadro siguiente:
+C. Devolución al usuario del valor pagado.
+La devolución del pago efectuado por un usuario como concepto de reembolso de gastos, procederá siempre que se haya hecho restitución conforme de la infraestructura y de todo el equipamiento deportivo, lo que será certificado por el funcionario responsable, y solo procederá en los siguientes casos:
+- Cuando se haya puesto término anticipado al convenio, de acuerdo a las causales contempladas en los artículos 14 y 16 del DS Nº 351 de 21.Jun.2016 y se haya pagado por el usuario el gasto a reembolsar.
+- Cuando se haya pagado por el usuario el gasto a reembolsar, pero se haya retractado de su uso dando aviso con a lo menos 24 horas de anticipación a la hora solicitada.
+La devolución se efectuará proporcionalmente solo respecto de la hora o las horas no utilizadas, para lo cual la Organización de Finanzas de la Unidad a cargo del recinto, verificará la efectividad del no uso del mismo. A su vez, en caso de uso parcial, se verificará la devolución conforme de la infraestructura y de todo el equipamiento deportivo.
+En consecuencia, de ser procedente, la Organización de Finanzas efectuará el cálculo del saldo a devolver al beneficiario.
+Para proceder a hacer efectiva la devolución del saldo a favor, el beneficiario deberá informar a la Organización de Finanzas los datos de la cuenta bancaria a la cual se depositará dicho saldo, o en su caso solicitar otra forma de pago.
+D. Otras disposiciones.
+Las Organizaciones de Finanzas depositarán al cierre de cada mes el saldo correspondiente a los ingresos y egresos efectuados por el uso de infraestructura y equipamiento deportivo en la cuenta corriente Banco Estado Nº 9698035 a nombre del Comando Logístico de acuerdo al procedimiento dispuesto según la normativa interna.
+Todos los demás aspectos de detalle serán regulados en el "convenio", el que se deberá firmar una vez autorizada la solicitud y se ajustará al "Convenio Tipo" aprobado por el Sr. Comandante en Jefe y cuya vigencia no podrá exceder el 31 de diciembre del año 2020.
+Hugo Salinas Valderrama, General de Brigada Aérea (TI), Director de Personal y Logística.
