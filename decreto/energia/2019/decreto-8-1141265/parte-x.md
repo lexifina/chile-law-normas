@@ -1,0 +1,3 @@
+1. Acéptese, a contar del día 1 de agosto de 2019, la renuncia voluntaria de don Ricardo Eduardo Irarrázabal Sánchez, cédula de identidad N° 9.266.656-5, a su nombramiento como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en que fue designado mediante el decreto supremo N° 3 A, de 2018, del Ministerio de Energía.
+2. Desígnese, a contar del 14 de agosto de 2019, como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear a don Francisco López Díaz, cédula de identidad N° 14.121.327-K, abogado, por un periodo de tres años.
+3. La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
