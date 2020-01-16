@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 26 de noviembre de 2019, a don Juan Cristóbal Leturia Infante, RUN Nº 13.922.014-5, Ingeniero Civil Industrial, en el cargo de Subsecretario de Obras Públicas, Autoridad de Gobierno, Grado "C" de la EUS, de la Planta de la Subsecretaría de Obras Públicas.
+2.- Déjese constancia, que por razones impostergables de buen servicio, el Sr. Leturia Infante deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas del Ministerio de Obras Públicas, con cargo al Subtítulo 21, de la Ley de Presupuestos del año 2019, de la Subsecretaría de Obras Públicas.
