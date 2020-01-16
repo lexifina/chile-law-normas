@@ -1,0 +1,1 @@
+Desígnase al señor Carlos Dettleff Beros, RUN N° 7.425.539-6, como miembro titular de la Entidad Binacional "EBITAN", en representación del Ministerio de Relaciones Exteriores, a partir de la total tramitación del presente decreto.
