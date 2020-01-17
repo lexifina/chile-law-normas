@@ -1,1 +1,0 @@
-Tercero: Instrúyese que en la documentación que firme el delegado en uso de la facultad delegada en esta resolución, deberá mencionar la presente resolución exenta en sus Vistos o Considerandos, y finalizar la parte resolutiva bajo la fórmula "Por orden del Director Nacional de Pesca y Acuicultura".
