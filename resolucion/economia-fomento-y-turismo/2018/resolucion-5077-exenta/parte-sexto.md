@@ -1,1 +1,0 @@
-Sexto: Déjase sin efecto, a partir de la entrada en vigencia de la presente resolución, la resolución exenta N° 556, de fecha 14 de febrero de 2018 , publicada en el D.O. el 28 de febrero de la misma anualidad, del Servicio Nacional de Pesca y Acuicultura.
