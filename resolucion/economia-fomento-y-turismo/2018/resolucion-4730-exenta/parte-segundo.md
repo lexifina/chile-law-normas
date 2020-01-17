@@ -1,1 +1,0 @@
-Segundo: Delégase en el Director Regional del Servicio Nacional de Pesca y Acuicultura de la Región de Los Ríos, el ejercicio de la atribución y facultad de controlar el cumplimiento de las cuotas pesqueras artesanales, dando el aviso de cierre respecto del territorio jurisdiccional de la Región de la Araucanía, en razón de lo expuesto en la parte considerativa de este acto.
