@@ -1,1 +1,0 @@
-Segundo: Déjase establecido que la presente delegación de facultad, no obstará a que el Director Nacional de Pesca y Acuicultura ejerza el control jerárquico permanente del funcionamiento y actuación de los funcionarios delegados, el cual no sólo se extenderá a la legalidad, sino que también a la eficiencia, eficacia y oportunidad de sus actuaciones.
