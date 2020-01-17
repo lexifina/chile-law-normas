@@ -1,1 +1,0 @@
-Primero: Delégase en los Directores Regionales del Servicio Nacional de Pesca y Acuicultura, con excepción de la Región de la Araucanía, el ejercicio de la atribución y facultad de controlar el cumplimiento de las cuotas pesqueras artesanales dando los avisos de cierre en sus respectivos territorios jurisdiccionales.
