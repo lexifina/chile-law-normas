@@ -1,1 +1,0 @@
-Sexto: Déjase sin efecto, a partir de la entrada en vigencia de la presente resolución, la resolución exenta Nº 3.798 de fecha 18 de junio de 2015 , publicada en el D.O. el 25 de junio de la misma anualidad, y la resolución exenta Nº 11.902, de fecha 22 de diciembre de 2015 , publicada en el D.O. el 6 de enero de 2016, ambas del Servicio Nacional de Pesca y Acuicultura.
