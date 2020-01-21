@@ -1,9 +1,0 @@
-EJECUTA ACUERDO DE CONSEJO N° 2.917, DE 2016, QUE MODIFICA ACUERDO N° 2.861, MODIFICADO A SU VEZ POR ACUERDOS N° 2.872 Y N° 2.893, TODOS DE 2015, QUE "CREA COMITÉ DE PROGRAMAS E INICIATIVAS ESTRATÉGICAS Y FIJA NORMAS POR LAS CUALES DEBERÁ REGIRSE" Y MODIFICA RESOLUCIÓN (A) N° 93, DE 2015, DE CORFO
-Núm. 109 afecta.- Santiago, 18 de julio de 2016.
-Visto:
-1. El acuerdo N° 2.861, de 2015 adoptado por el Consejo de esta Corporación en su sesión de 23 de marzo de 2015, por el cual aprobó la creación del "Comité de Programas e iniciativas Estratégicas", modificado por los acuerdos de Consejo N° 2.872 y N° 2.893, ambos de 2015, del mismo Consejo, adoptados en su sesión de 17 de agosto de 2015, y 23 de noviembre de 2015, respectivamente.
-2. La resolución (A) N° 93, de 2015, de CORFO, que ejecutó los acuerdos de Consejo N° 2.861 y N° 2.872, ambos de 2015, creando el Comité de Programas e Iniciativas Estratégicas y aprobando su Reglamento; y la resolución (A) N° 135, de 2015, de CORFO, que ejecutó el acuerdo de Consejo N° 2.893, de 2015, modificando la normativa del antes citado Comité
-3. El acuerdo de Consejo N° 2.917, de 29 de junio de 2016, que introdujo modificaciones al acuerdo de Consejo N° 2.861, de 2015, ya citado y que dicen relación con su objeto, composición, quórum y atribuciones.
-4. Lo dispuesto en el artículo 3° de la ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
-5. Las facultades que me otorga el numeral II del acuerdo de Consejo N° 2.917, de 2016; el Reglamento General de CORFO, y lo dispuesto en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
-Resuelvo:
