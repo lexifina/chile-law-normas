@@ -1,9 +1,0 @@
-EJECUTA ACUERDO DE CONSEJO N° 2.984, DE 2017, QUE MODIFICA ACUERDO DE CONSEJO N° 2.861, DE 2015, MODIFICADO POR ACUERDOS DE CONSEJO N° 2.872 Y N° 2.893, AMBOS DE 2015, Y N° 2.917, DE 2016, QUE "CREA COMITÉ DE PROGRAMAS E INICIATIVAS ESTRATÉGICAS Y FIJA NORMAS POR LAS CUALES DEBERÁ REGIRSE", Y MODIFICA RESOLUCIÓN (A) N° 93, DE 2015, DE CORFO
-Núm. 24.- Santiago, 24 de enero de 2018.
-Visto:
-1. El Acuerdo de Consejo N° 2.861, de 2015, que aprobó la creación del "Comité de Programas e Iniciativas Estratégicas" y fijó las normas por las cuales debe regirse, modificado por el Acuerdo de Consejo N° 2.872, de 2015, ambos ejecutados por la resolución (A) N° 93, de 2015, de Corfo.
-2. Los Acuerdos de Consejo N° 2.893, de 2015, y N° 2.917, de 2016, que modificaron el Acuerdo de Consejo N° 2.861, de 2015, ya citado, ejecutados por las resoluciones (A) N° 135, de 2015, y (A) N° 109, de 2016, respectivamente, ambas de Corfo, actos administrativos que, además, modificaron la resolución (A) N° 93, de 2015, de la Corporación, que aprobó el Reglamento del Comité.
-3. El Acuerdo de Consejo N° 2.984, de 2017, que "Modifica Acuerdo de Consejo N° 2.861, de 2015, modificado por Acuerdos de Consejo N° 2.872 y N° 2.893, ambos de 2015, y N° 2.917, de 2016, que "Crea Comité de Programas e Iniciativas Estratégicas y Fija Normas por las Cuales Deberá Regirse"".
-4. Lo dispuesto en el artículo 3° de la ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, en orden a que las decisiones de los órganos administrativos pluripersonales se llevarán a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
-5. Las facultades que me otorga el Reglamento General de la Corporación, y lo establecido en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
-Resuelvo:
