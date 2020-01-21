@@ -60,6 +60,11 @@ A esto se deben agregar los incrementos respectivos por regularización en los c
 e.- En el marco del presente llamado, no podrán ser calificados aquellos proyectos que sean presentados por Entidades de Asistencia Técnica que tengan contratos de asistencia técnica pendiente respecto de proyectos financiados en virtud de resolución Nº 1.428 del 26 de mayo de 2017.
 14.- Factores de puntaje para selección de Beneficiarios:
 Cuadro Nº 7
+Variable Puntaje
+Postulantes mujeres jefas de hogar,
+en cuya familia exista una o más 1
+personas con discapacidad
+* Para efectos de la selección, esta variable sólo se aplicará en aquellos postulantes que hayan obtenido igual ponderación.
 15.- De la Selección:
 Los expedientes deberán ingresar a la Seremi de Vivienda y Urbanismo, con toda la información del check list respectivo, la ficha diagnóstica de admisibilidad de proyectos y levantamiento fotográfico total de la vivienda (interior y exterior).
 Sólo se despacharán a Serviu los proyectos que se ajusten a las exigencias del presente llamado y lo indicado en el Punto 4, letra a precedente.
