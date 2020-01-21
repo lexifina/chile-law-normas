@@ -1,2 +1,2 @@
 Artículo 7 bis.- De las cotizaciones:
-Las cotizaciones se efectuarán a través del Sistema de Información y deberán contener información comprensiva de los requerimientos del bien o servicio cotizado.
+Las entidades podrán obtener directamente sus cotizaciones a través de correos electrónicos, sitios web, catálogos electrónicos, listas o comparadores de precios por internet, u otros medios similares.
