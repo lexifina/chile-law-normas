@@ -1,0 +1,2 @@
+1° Establécese como plazo máximo para la presentación de solicitudes de incorporación de diagnósticos y tratamientos de alto costo al sistema de protección financiera de la ley N° 20.850 , 30 días corridos a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Publíquese en el sitio electrónico del Ministerio de Salud, www.minsal.cl, la presente resolución, para su adecuado conocimiento y difusión, sin perjuicio de su publicación en el Diario Oficial.
