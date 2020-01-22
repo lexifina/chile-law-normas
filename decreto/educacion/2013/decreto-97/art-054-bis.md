@@ -1,4 +1,5 @@
-Artículo 54 bis.- Previo al vencimiento del plazo de 7 años para cumplir la obligación de retribuir, el beneficiario podrá solicitar una prórroga para cumplir con la obligación en los siguientes casos:
-a) Realización de estudios de posgrado inmediatamente a continuación de la obtención del título profesional, de manera previa a desempeñarse como Profesor en establecimientos educacionales.
-b) Imposibilidad material de dar cumplimiento a la obligación de retribución en el plazo de 7 años, por hechos que no le sean imputables.
-La solicitud de prórroga debe presentarse ante el Ministerio de Educación, acompañando los documentos que justifiquen el requerimiento. El Ministerio de Educación calificará el mérito de la solicitud, aprobándola o rechazándola, mediante el acto administrativo que corresponda.
+Artículo 54 bis.- Previo al vencimiento del plazo para cumplir la obligación de retribución, el beneficiario podrá solicitar una prórroga para cumplir con la obligación en los siguientes casos:
+a) Estar cursando un programa de estudios conducente al grado de magíster o doctor en Chile o en el extranjero.
+b) Imposibilidad material de dar cumplimiento a la obligación de retribución en el plazo, por hechos que no le sean imputables.
+La solicitud de prórroga debe presentarse ante la División de Educación Superior, acompañando los documentos que justifiquen el requerimiento. La División de Educación Superior calificará el mérito de la solicitud, aprobándola o rechazándola, mediante el acto administrativo que corresponda.
+Si vencido el plazo para cumplir la obligación de retribución, el becario ha cumplido parcialmente con ésta, la División de Educación Superior iniciará los trámites para cobrar proporcionalmente el arancel y matrícula cubierto por la beca, monto que será determinado por dicha repartición pública.
