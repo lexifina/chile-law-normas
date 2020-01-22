@@ -14,7 +14,7 @@ TITULO V De los Botiquines
 TITULO VI De los Depósitos de Productos Farmacéuticos Humanos, Veterinarios, Dentales y Cámaras de Vacunas e Inmunoglobulinas
 TITULO VII De la Subasta de Productos Farmacéuticos y Alimento de Uso Médico
 TITULO VIII De las Sanciones y Otras Disposiciones
-TITULO IX Petitorio de Farmacia
+TITULO IX Petitorio Farmacéutico
 TITULO X
 TITULO XI De las farmacias homeopáticas
 TITULO FINAL
