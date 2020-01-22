@@ -16,9 +16,9 @@ TÍTULO IX Becas de Reparación
 Párrafo 1º De las becas concedidas en virtud de la ley Nº 19.123
 Párrafo 2º De las becas concedidas en virtud de la ley Nº 19.992
 TÍTULO X Beca de Excelencia Académica
-TÍTULO XI Beca de Nivelación Académica
+TÍTULO XI Beca de Cumplimiento de Sentencias y Acuerdos
 TÍTULO XII De la Beca de Articulación
-TÍTULO XII-A De la Beca de Reubicación
+TÍTULO XII-A De la Beca de Continuidad de Estudios para Estudiantes de Instituciones en Cierre
 TÍTULO XIII De la Renovación del Beneficio
 TÍTULO XIV Del cambio de carrera y/o institución
 TÍTULO XV Suspensiones y otras situaciones de excepción

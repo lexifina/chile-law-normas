@@ -1,1 +1,1 @@
-Artículo 30 bis.- El Ministerio de Educación llevará un registro público de las instituciones de educación superior que accedan a manifestar su voluntad de transformar su naturaleza jurídica a persona jurídica sin fines de lucro.
+Artículo 30 bis.- Derogado.
