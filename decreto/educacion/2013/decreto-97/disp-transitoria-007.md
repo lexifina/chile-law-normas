@@ -1,1 +1,0 @@
-Séptimo: Sin perjuicio de lo señalado en el artículo 7 del presente reglamento, hasta un 40% de los recursos para financiar las becas señaladas en el artículo 1, será entregado a las instituciones de educación superior durante el primer semestre de 2016, en proporción a los recursos que le correspondió a cada una el año 2015 por este concepto.
