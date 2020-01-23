@@ -1,4 +1,4 @@
-Artículo 18 bis. El Servicio podrá establecer medidas de manejo sanitario en áreas que presenten características epidemiológicas, oceanográficas, operativas o geográficas que justifiquen su manejo sanitario coordinado, en las que se establecerán medidas de operación armónicas para todos los centros.
+Artículo 18 B. El Servicio podrá establecer medidas de manejo sanitario en áreas que presenten características epidemiológicas, oceanográficas, operativas o geográficas que justifiquen su manejo sanitario coordinado, en las que se establecerán medidas de operación armónicas para todos los centros.
 Dichas medidas serán establecidas previa ejecución de los estudios que funden la existencia de las características comunes señaladas en el inciso anterior.
 Las medidas antes señaladas podrán ser establecidas para una o más regiones del territorio nacional.
 En los casos en que el Servicio establezca una zonificación, deberá considerar las áreas en las que se hayan establecido las medidas de manejo sanitario a esa fecha, debiendo quedar éstas comprendidas en su totalidad dentro de la misma categoría de zona infectada, de vigilancia o libre.
