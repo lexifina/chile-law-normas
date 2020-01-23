@@ -1,0 +1,1 @@
+Artículo cuarto: Contra la presente resolución, procederá el recurso de reposición, el cual deberá interponerse ante esta Subsecretaría de Educación Superior en el plazo de cinco días contados desde su notificación y en subsidio, podrá interponerse el recurso jerárquico, de conformidad a lo establecido en el artículo 59 de la ley Nº 19.880.
