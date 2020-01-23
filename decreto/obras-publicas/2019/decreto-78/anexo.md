@@ -1,0 +1,14 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División de Infraestructura y Regulación
+Cursa con alcances el decreto Nº 78, de 2019, del Ministerio de Obras Públicas
+Nº 1.441.- Santiago, 15 de enero de 2020.
+La Contraloría General ha dado curso al instrumento del rubro, que modifica por razones de interés público, las características de las obras y servicios que indica del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales", sancionando lo dispuesto en la resolución exenta Nº 1.417, de 2018, de la Dirección General de Obras Públicas, y en las resoluciones exentas N 696 y 1.109, ambas de 2019 y de la Dirección General de Concesiones.os
+Sin perjuicio de lo anterior, corresponde expresar que el acto administrativo en examen ha sido dictado y remitido para su toma de razón con retraso, toda vez que data del 26 de julio, siendo ingresado a este órgano fiscalizador el 16 de diciembre, ambos de 2019.
+La demora aludida, tal como se le ha manifestado en reiterada jurisprudencia administrativa -vgr., dictámenes Nos 36.936 de 2017, 26.836 de 2018, 16.155 y 21.887, ambos de 2019- implica una infracción al artículo 8º de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, que impone a los organismos públicos el deber de actuar por propia iniciativa en el cumplimiento de sus funciones, procurando la simplificación y rapidez de los trámites, y también a lo previsto en el artículo 7º de la ley Nº 19.880, de Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, relativo al principio de celeridad, conforme al cual las autoridades y funcionarios deben actuar por propia iniciativa en el procedimiento de que se trate y en su prosecución, haciendo expeditas las actuaciones pertinentes.
+Asimismo, es necesario advertir que la formalización de la modificación de que se trata, ha debido dictarse oportunamente, de modo tal que el control previo de juridicidad que se lleve a cabo pueda efectuarse en forma eficaz -lo que no ocurre en la especie, toda vez que se disponen medidas para el desarrollo de proyectos de ingeniería, que se encuentran materializadas-, tal como se le ha señalado a ese ministerio respecto de situaciones similares, entre otros, a través de los dictámenes N 25.641 de 2016, 38.221 de 2017, 11.784 de 2018 y 17.347 de 2019, todos de este origen.os
+Finalmente, en lo meramente formal, es dable anotar que se advierte en el último párrafo del numeral 2.3, en el tercer párrafo de la letra b) y en la letra e) del número 6 del instrumento en estudio, la omisión de la fecha del oficio Ord. Nº 3.551 de 5 de abril de 2018 del Inspector Fiscal.
+Con los alcances precedentes, se ha tomado razón del instrumento del epígrafe.
+Saluda atentamente a Ud., Jorge Bermúdez Soto, Contralor General de la República.
+Al señor
+Ministro de Obras Públicas
+Presente.
