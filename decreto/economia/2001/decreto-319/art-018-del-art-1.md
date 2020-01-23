@@ -1,13 +1,13 @@
 Artículo 18º. En base a los informes derivados de la aplicación de Programas Sanitarios Específicos indicados en el artículo 16º o los resultados del monitoreo de la condición sanitaria de las especies hidrobiológicas silvestres, el Servicio podrá establecer, por resolución que se publicará en el Diario Oficial, una zonificación que comprenda parte o todo el territorio de la República, en función de su estado sanitario.
 Esta zonificación comprenderá las siguientes categorías: zona, agrupación de concesiones o centro libre, en vigilancia o infectado, según corresponda, en función de la enfermedad, la extensión, ubicación y delimitación dependiendo del tipo de enfermedad, de su modo de propagación y de su distribución geográfica dentro del país.
-Se declarará una zona, agrupación de concesiones o compartimento o centro, libre de enfermedades de Lista 1 o de Lista 2 con programa sanitario específico cuando se cumpla alguno de los siguientes requisitos:
+Se declarará una zona, agrupación de concesiones o compartimento o centro, libre de enfermedades de Lista 1 o de Lista 2 con programa sanitario específico cuando se cumpla uno de los siguientes requisitos:
 a) ninguna de las especies susceptibles a la enfermedad se encuentra presente en el centro, compartimento, zona o agrupación de concesiones, para lo cual se deberá contar con antecedentes científicos;
 b) se tiene conocimiento científico que el agente patógeno no puede sobrevivir en el centro, compartimento, zona o agrupación de concesiones;
 c) los resultados obtenidos por al menos dos años conforme a un programa de vigilancia epidemiológica
-específica han sido negativos, estableciéndose la ausencia de la enfermedad y del agente patógeno; y,
-d) el centro de cultivo o la agrupación de concesiones ha sido clasificado de conformidad con el artículo 22 Ñ en bioseguridad alta;
+específica han sido negativos, estableciéndose la ausencia de la enfermedad y del agente patógeno,
+d) Eliminado.
 En cualquiera de los casos señalados en las letras precedentes, salvo en el caso de la letra a), se podrá además considerar que se han obtenido diagnósticos negativos a la enfermedad y al agente patógeno en peces silvestres en el área o cuenca del centro, compartimento, agrupación o zona en el plazo de dos años.
-Se declarará una zona, compartimento, agrupación de concesiones o centro en vigilancia de enfermedades de Lista 1 o de Lista 2 con programa sanitario específico cuando se cumplan algunos de los siguientes requisitos:
+Se declarará una zona, compartimento, agrupación de concesiones o centro en vigilancia de enfermedades de Lista 1 o de Lista 2 con programa sanitario específico cuando se cumplan uno de los siguientes requisitos:
 a) el centro o uno o más de los centros de la agrupación, compartimento o zona han eliminado los peces infectados o han sido tratados de acuerdo a un programa sanitario específico; o,
 b) en el centro o uno o más centros de la agrupación, compartimento o zona se sospecha la presentación de la enfermedad o el diagnóstico del agente causal de enfermedades sujetas a un programa sanitario específico; o,
 c) se ha obtenido el diagnóstico de enfermedades en peces silvestres en el área o cuenca en que se encuentra el centro, agrupación, compartimento o zona, según corresponda.
