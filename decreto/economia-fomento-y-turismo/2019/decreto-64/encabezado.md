@@ -1,0 +1,9 @@
+MODIFICA REGLAMENTO QUE ESTABLECE MEDIDAS DE PROTECCIÓN, CONTROL Y ERRADICACIÓN DE ENFERMEDADES DE ALTO RIESGO PARA LAS ESPECIES HIDROBIOLÓGICAS
+Núm. 64.- Santiago, 4 de junio de 2019.
+Visto:
+Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892, y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; el DS Nº 319, de 2001, del actual Ministerio de Economía, Fomento y Turismo; los Informes Técnicos (D.Ac.) Nº 1.321, de 1 de diciembre de 2017; Nº 5, de 5 de enero, Nº 1.068, de 4 de diciembre, y Nº 1.123, de 20 de diciembre, todos de 2018, de la División de Acuicultura de la Subsecretaría de Pesca y Acuicultura; las cartas de la Comisión Nacional de Acuicultura Nº 7, de 26 de diciembre de 2017, y Nº 3, de 25 de enero de 2019; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que es necesario actualizar las condiciones previstas en el reglamento que establece medidas de protección, control y erradicación de enfermedades de alto riesgo para las especies hidrobiológicas, aprobado por el DS Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo, en lo relativo a zonificación, particularmente en materia de compartimentos, de uso de antimicrobianos, relocalizaciones de concesiones y porcentaje de reducción de siembra.
+2. Que conforme a los Informes Técnicos citados en Visto, se requiere realizar ajustes a la normativa sanitaria vigente.
+3. Que se han consultado estas medidas a la Comisión Nacional de Acuicultura y al Comité Científico Técnico de la Acuicultura en materias sanitarias.
+Decreto:
