@@ -11,7 +11,7 @@ Inciso Eliminado.
 Se prohíbe la extracción de mortalidad desde balsas jaulas mediante levantamiento o la ruptura de las redes peceras.
 Para la realización de necropsias, cada centro de cultivo deberá disponer de un área exclusiva. Deberá asegurarse que los fluidos resultantes en ningún caso sean esparcidos en el medio y deberán ser destinados al sistema de tratamiento de mortalidad. En esta misma área se hará la clasificación de la mortalidad de acuerdo al procedimiento previsto en el programa sanitario general.
 Cada centro de cultivo deberá contar con un sistema exclusivo de desnaturalización de mortalidad.
-Todo sistema de disposición final de mortalidad debe ubicarse en forma independiente de las jaulas. Podrán utilizar un sistema de ensilaje común, los centros de cultivo que integren una misma agrupación de concesiones ubicadas en lagos, que cuenten con una clasificación de bioseguridad alta, de conformidad con el artículo 22 Ñ y tengan el mismo titular.
+Todo sistema de disposición final de mortalidad debe ubicarse en forma independiente de las jaulas.
 Todos los centros de cultivo deberán tener planes de contingencia en caso de falla del sistema adoptado o la superación de biomasa a procesar diariamente.
 Inciso Eliminado.
 Inciso Eliminado.
