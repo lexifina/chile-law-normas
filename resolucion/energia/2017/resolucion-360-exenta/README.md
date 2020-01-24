@@ -1,6 +1,6 @@
 # Resolución 360 EXENTA de 2017, Ministerio de Energía: ESTABLECE PLAZOS, REQUISITOS Y CONDICIONES APLICABLES A LA INTERCONEXIÓN DE INSTALACIONES DE TRANSMISIÓN AL SISTEMA ELÉCTRICO SIN QUE FORMEN PARTE DE LA PLANIFICACIÓN DE QUE TRATA EL ARTÍCULO 87° DE LA LEY GENERAL DE SERVICIOS ELÉCTRICOS, EN CONFORMIDAD A LO ESTABLECIDO EN EL INCISO SEGUNDO DEL ARTÍCULO 102° DE DICHO CUERPO LEGAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105212&idVersion=2019-02-08>
-- Date: 2019-02-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de febrero de 2019 (2019-02-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1105212&idVersion=2020-01-24>
+- Date: 2020-01-24 (LeyChile (BCN), versión «Última Versión» vigente desde el 24 de enero de 2020 (2020-01-24))
 - Text layer: html
 - Units: 12
