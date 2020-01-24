@@ -1,0 +1,1 @@
+Acéptase, a contar del 20 de enero de 2020, la renuncia presentada por don Hermann Esteban González Bravo, RUT N° 13.565.713-1, al cargo de Director en el Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
