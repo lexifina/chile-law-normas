@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN N° 1.884 EXENTA (V. Y U.), DE 2019, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN INDIVIDUAL O GRUPAL, PARA EL DESARROLLO DE PROYECTOS DE MEJORAMIENTO DE LA VIVIENDA Y DE AMPLIACIÓN DE LA VIVIENDA DEL CAPÍTULO SEGUNDO DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS N° 27 (V. Y U.), DE 2016, EN LAS REGIONES QUE INDICA Y FIJA LA DISTRIBUCIÓN DE RECURSOS
+Santiago, 20 de enero de 2020.- Hoy se resolvió lo que sigue:
+Núm. 140 exenta.
+Visto:
+a) El DS N° 27 (V. y U.), de 2016, y sus modificaciones, que reglamenta el Programa de Mejoramiento de Viviendas y Barrios, en especial lo señalado en el Artículo 22, numeral 1);
+b) La resolución exenta N° 1.884 (V. y U.), de 2019, y sus modificaciones, mediante la cual se llama a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.) de 2016, en las Regiones que indica y fija la distribución de recursos;
+c) Las resoluciones exentas Nos 2.277, 2.334, 2.513, 2.774 (V. y U.), todas de 2019, que modifican la resolución exenta consignada en el Visto anterior, en el sentido de ampliar los plazos correspondientes a los procesos y fases del llamado a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.) de 2016, y
+Considerando:
+Que mediante la resolución exenta N° 1.884 (V. y U.), de 2019, se realizó el primer llamado del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.) de 2016; durante el proceso de revisión de proyectos por parte de los Serviu, estos últimos han manifestado las diversas e imprevisibles complejidades que ha tenido dicho proceso, por lo que es necesario aumentar el plazo para la revisión de los proyectos a fin de asegurar el correcto desarrollo del llamado, dicto la siguiente:
+Resolución:
