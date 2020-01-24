@@ -1,0 +1,1 @@
+1º Apruébese y publíquese en el Diario Oficial el siguiente: ACUERDO SOBRE REGULACIÓN DE LA FRANJA TELEVISIVA DEL PLEBISCITO NACIONAL DE 26 DE ABRIL DE 2020
