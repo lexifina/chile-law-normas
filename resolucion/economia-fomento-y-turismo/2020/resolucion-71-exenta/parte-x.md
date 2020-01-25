@@ -1,0 +1,2 @@
+Por resolución exenta N°71, de 17 de enero de 2020, de esta Subsecretaría, establécense los criterios para la distribución de las pesquerías artesanales de Anchoveta y Jurel por organizaciones de pescadores artesanales de las Regiones de Arica-Parinacota y Tarapacá, con las ponderaciones que se indican en la resolución extractada.
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
