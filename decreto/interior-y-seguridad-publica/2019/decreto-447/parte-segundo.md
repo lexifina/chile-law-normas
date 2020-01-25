@@ -1,0 +1,1 @@
+Artículo segundo: Para el efectivo cumplimiento de lo dispuesto en el artículo primero, la Dirección General de Carabineros de Chile designará una Alta Repartición que estará a cargo de la creación, diseño, funcionamiento y actualización periódica del sitio web institucional.
