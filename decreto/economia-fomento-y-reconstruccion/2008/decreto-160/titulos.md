@@ -53,7 +53,7 @@ CAPÍTULO 6 Sistemas de drenajes
 CAPÍTULO 7 Sistema de control de incendios
 CAPÍTULO 8 Operaciones en instalaciones de almacenamiento y distribución
 TÍTULO VI Del transporte
-CAPÍTULO 1 Del transporte en camiones tanques
+CAPÍTULO 1 Del transporte terrestre
 § 1. Alcance
 § 2. Diseño y Construcción de Camiones Tanques
 § 3. Operación de Camiones-Tanques y Transporte de Envases de hasta 227 I. de CL en Vehículos
