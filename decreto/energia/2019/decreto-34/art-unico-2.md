@@ -1,0 +1,1 @@
+Artículo único. A efectos de la aplicación de los numerales 2 y 10 del presente decreto, ellos entrarán en vigencia transcurridos 60 días corridos, contados desde la publicación del presente acto administrativo en el Diario Oficial.
