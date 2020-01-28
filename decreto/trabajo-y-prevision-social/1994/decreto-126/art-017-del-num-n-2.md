@@ -1,1 +1,0 @@
-Artículo 17°: Los beneficios contemplados en este Reglamento deberán impetrarse, indefectiblemente, dentro de los seis meses siguientes a la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.

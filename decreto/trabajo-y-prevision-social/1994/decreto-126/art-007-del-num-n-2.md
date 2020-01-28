@@ -1,1 +1,0 @@
-Artículo 7°: La Asistencia Social comprende toda labor especializada que implique una acción de asesoría, orientación y tratamiento social de situación problemáticas críticas, que afecten al afiliado a su núcleo familiar.
