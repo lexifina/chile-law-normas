@@ -1,0 +1,1 @@
+Artículo único: Los miembros del actual Consejo Administrativo del Servicio de Bienestar del Personal durarán en sus cargos hasta que corresponda la siguiente elección, según lo dispuesto en el presente Reglamento.
