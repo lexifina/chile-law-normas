@@ -1,4 +1,4 @@
-1° Déjanse sin efecto los decretos N° 399 de 1994 , el numeral N° 1 del decreto N° 940 de 2000 , el decreto N° 35 de 2006 y el decreto N° 936 de 2007 .
+1° Déjanse sin efecto los decretos N° 399 de 1994, el numeral N° 1 del decreto N° 940 de 2000, el decreto N° 35 de 2006 y el decreto N° 936 de 2007.
 2° Decláranse Caminos Públicos en la Región de Magallanes y de la Antártica Chilena, todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades, de las siguientes rutas:
 Ruta 9, Paso Baguales - Puerto Natales - Punta Arenas - Fuerte Bulnes - San Juan.
 Ruta 250 CH, Cruce Ruta 9 (Puerto Natales) - Dorotea - Límite Nacional.
@@ -13,3 +13,5 @@ PUERTO WILLIAMS:
 PUERTO NATALES:
 . El tramo urbano de la Ruta 9, desde el límite urbano Nor-Poniente hasta el límite urbano Oriente, a través de: Ruta 9.
 4° Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
+PORVENIR
+. El sistema vial que interconecta la ruta Y-71 con la ruta Y-635, desde el límite urbano sur hasta el límite urbano oriente, a través de: Av. San Sebastián, Av. Santa María, Alberto Fuentes, Carlos Wood y Av. Baquedano.
