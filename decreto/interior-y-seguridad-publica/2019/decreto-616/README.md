@@ -1,0 +1,6 @@
+# Decreto 616 de 2019, Ministerio del Interior y Seguridad Pública: MODIFICA EL DECRETO SUPREMO Nº 422, DE 2019, DEL MINISTERIO DEL INTERIOR Y DE SEGURIDAD PÚBLICA EN LOS TÉRMINOS QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1141640&idVersion=2020-01-28>
+- Date: 2020-01-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de enero de 2020 (2020-01-28); publicada en el Diario Oficial el 28 de enero de 2020, promulgada el 9 de diciembre de 2019)
+- Text layer: html
+- Units: 1
