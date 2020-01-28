@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LA UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACIÓN Y DEROGA EL REGLAMENTO APROBADO POR DS Nº 126, DE 1994, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 334 exento.- Santiago, 28 de diciembre de 2018.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764, en el artículo 24 de la ley Nº 16.395, en el artículo único de la ley Nº 17.538; en la ley Nº 18.434, de 1985, que crea la Universidad de Playa Ancha de Ciencias de la Educación; en el decreto supremo Nº 28, de 1994, en el decreto supremo Nº 4, de 2013, en el decreto supremo Nº 126, de 1994, en el decreto supremo Nº 23, de 2018, en el decreto exento Nº 57, de 2018, todos del Ministerio del Trabajo y Previsión Social; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto supremo Nº 413, de 2018, del Ministerio del Interior y Seguridad Pública; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Decreto:
