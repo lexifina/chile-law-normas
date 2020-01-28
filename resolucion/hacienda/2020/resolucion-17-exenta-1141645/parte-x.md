@@ -1,0 +1,1 @@
+Desígnase, a contar de la fecha del presente acto administrativo, a don Andrés Cristian Pérez Morales, RUT N° 14.131.519-6, en el cargo de Director del Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
