@@ -1,0 +1,2 @@
+1. Establécese que, a contar del 1º de enero de 2020, el número máximo del personal del Ministerio de Obras Públicas y sus Servicios dependientes que tendrán derecho a percibir la Asignación de Operador de Maquinaria Pesada establecida en la ley Nº 19.580, será de 1.111 personas.
+2. Comuníquese el presente decreto, a la Subsecretaría de Obras Públicas, Dirección de Vialidad, Dirección de Obras Hidráulicas, Dirección de Obras Portuarias, Dirección de Aeropuertos, Dirección de Contabilidad y Finanzas y demás Servicios que corresponda.
