@@ -1,0 +1,1 @@
+Artículo segundo: Publíquese el presente acto administrativo en el Diario Oficial, por la Secretaría Administrativa y Documental, a objeto de dar cumplimiento a lo previsto en el artículo 48 de la ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado.
