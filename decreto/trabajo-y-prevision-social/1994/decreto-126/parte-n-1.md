@@ -1,1 +1,0 @@
-1.- Derógase el D.S. N° 139, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, que aprueba el Reglamento de Bienestar del Personal de la Academia Superior de Ciencias Pedagógicas de Valparaíso.
