@@ -1,1 +1,0 @@
-Artículo 14°: El Consejo Administrativo, además de las funciones asignadas en el Reglamento General para los Servicios de Bienestar, tendrá la de informar a la Superioridad de la Institución los requerimientos de infraestructura y bienes que, en general, sean necesarios para el uso y funcionamiento del Servicio.
