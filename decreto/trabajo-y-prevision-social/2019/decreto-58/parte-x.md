@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 2 de diciembre de 2019, la renuncia voluntaria presentada por doña Estela del Pilar Sazo Mendoza, cédula nacional de identidad Nº 12.587.489-4, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Maule, grado 4 de la EUS, de la planta de directivos de la Subsecretaría del Trabajo.
+2º Déjase establecido que doña Estela del Pilar Sazo Mendoza no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
