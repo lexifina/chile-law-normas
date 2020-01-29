@@ -1,6 +1,6 @@
 # Resolución 2631 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES A LA POSTULACIÓN DE LA SEGUNDA QUINCENA DEL MES DE AGOSTO, DEL LLAMADO A POSTULACIÓN EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADA A LA ATENCIÓN DE LOS AFECTADOS CON DAÑO REPARABLE MODERADO Y DAÑO REPARABLE MAYOR, PRODUCTO DEL SISMO OCURRIDO EN ENERO DEL PRESENTE AÑO EN LA REGIÓN DE COQUIMBO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1139482&idVersion=2019-12-03>
-- Date: 2019-12-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de diciembre de 2019 (2019-12-03); publicada en el Diario Oficial el 3 de diciembre de 2019, promulgada el 21 de noviembre de 2019)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1139482&idVersion=2020-01-29>
+- Date: 2020-01-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de enero de 2020 (2020-01-29))
 - Text layer: html
 - Units: full text (no article headings found)
