@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente atendido su calidad de funcionario público, en tanto don Luis Alejandro Cárcamo Vargas, desempeñará su función sin percibir la dieta descrita en el mencionado artículo 19 de la ley Nº 21.045, a menos que cese en la calidad de funcionario público.
