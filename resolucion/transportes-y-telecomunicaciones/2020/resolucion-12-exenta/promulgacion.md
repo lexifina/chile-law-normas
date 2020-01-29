@@ -1,0 +1,2 @@
+Anótese y publíquese en el Diario Oficial.- Jaime Aravena Selman, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Biobío.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Mónica Wityk Peluchonneau, Jefe División Administración y Finanzas.
