@@ -1,0 +1,1 @@
+Artículo cuarto: Cúmplase por el consejero cuya designación se formaliza en el artículo primero, con las normas de probidad administrativa, velando por ello la Unidad de Auditoría Interna, de este Ministerio.

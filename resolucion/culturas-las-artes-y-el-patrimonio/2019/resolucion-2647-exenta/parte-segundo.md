@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente, desempeñará sus funciones por el plazo de dos años a contar de la fecha de dictación de la presente resolución, de acuerdo a lo dispuesto en el artículo 5 de la ley Nº19.981.
