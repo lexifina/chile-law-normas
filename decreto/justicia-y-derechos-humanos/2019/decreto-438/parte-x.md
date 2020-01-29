@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de enero de 2020, la renuncia voluntaria presentada por don Juan José María Ossa Santa Cruz, cédula nacional de identidad Nº 13.550.967-1, al cargo de Subsecretario de Justicia, del escalafón de Autoridades de Gobierno, grado C, de la Escala Única de Sueldos.
