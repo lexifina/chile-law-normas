@@ -1,0 +1,12 @@
+DESIGNA NUEVO ORDEN DE SUBROGACIÓN PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE GOBIERNO DE LA REGIÓN DE ÑUBLE
+Núm. 31 exento.- Santiago, 2 de diciembre de 2019.
+Vistos:
+Lo dispuesto en la ley Nº 19.032, de 1991, que reorganiza el Ministerio Secretaría General de Gobierno; en el DFL Nº 1, de 1992, que modifica la organización del Ministerio Secretaría General de Gobierno; en el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; en la ley Nº 21.033, de 2017, que crea la Región; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución exenta Nº 24, de fecha 8 de julio de 2019, del Ministerio Secretaría General de Gobierno , que designa orden de subrogación para el cargo de Secretario Regional Ministerial para la Región del Nuble; el oficio Ord. Nº 395, de fecha 25 de octubre de 2019, del Intendente de la Región de Ñuble, memorándum Nº 405, de fecha 8 de noviembre de 2019; y en el dictamen Nº 75.218, de 2010, y en la resolución Nº 6, de 2019, ambos de la Contraloría General de la República.
+Considerando:
+1º.- Que, con fecha 5 de septiembre de 2017, se publicó en el Diario Oficial la ley Nº 21.033, que dispuso de la creación de la Región del Ñuble.
+2º.- Que, a la sazón, la misma norma dispuso de la estructuración de la región, contando con una planta administrativa análoga al resto de las regiones nacionales.
+3º.- Que, en este contexto, existen Secretarios Regionales Ministeriales, siendo el pertinente para el Ministerio Secretaría General de Gobierno, el denominado Seremi de Gobierno.
+4º.- Que, mediante resolución exenta Nº 24, de fecha 8 de julio de 2019, se dignaba orden de subrogación para el cargo de Secretario Regional Ministerial para la Región del Ñuble.
+5º.- Que, con fecha 25 de octubre de 2019, mediante el oficio Ord. Nº 395, individualizado en los vistos de este acto, el Intendente de la Región del Ñuble solicitó la designación de un nuevo orden de subrogación para el cargo de Secretario Regional Ministerial.
+6º.- Que, de acuerdo a lo ya señalado, y por razones de buen servicio, se hace necesario disponer de un nuevo orden de subrogación para el cargo de Secretario Regional Ministerial de Gobierno de la Región del Ñuble.
+Resuelvo:
