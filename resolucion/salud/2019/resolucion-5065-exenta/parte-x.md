@@ -1,0 +1,2 @@
+Resolución exenta N°5.065 de 27 de diciembre de 2019 del Instituto de Salud Pública de Chile, que clasifica el producto Bios 7 Polvo para suspensión oral como Producto Farmacéutico.
+El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, en el siguiente link: http://www.ispch.cl/resoluciones.-
