@@ -1,0 +1,3 @@
+1. Delégase en cada uno de los abogados de dicha División, la facultad de firmar los oficios respuesta dirigidos a los Tribunales de Justicia, al Ministerio Público, al Consejo de Defensa del Estado, a los Juzgados de Policía Local y a la Policía de Investigaciones de Chile, en el marco de un proceso judicial, donde se entregue información extraída directamente de los sistemas informáticos de este Servicio.
+2. Déjase sin efecto la resolución exenta Nº 1.018, de 23 de junio de 2017 , del Jefe de la División Jurídica.
+3. Por razones de buen servicio, la delegación y derogación contenidas en este acto, regirán a contar de la fecha de la presente resolución, sin esperar su total tramitación.
