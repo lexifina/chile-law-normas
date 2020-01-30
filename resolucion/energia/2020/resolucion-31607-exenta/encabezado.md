@@ -1,0 +1,8 @@
+DELEGA FACULTAD DE TRAMITACIÓN DE LAS DECLARACIONES DE INTERESES Y PATRIMONIO EN EL JEFE DEL DEPARTAMENTO DE ADMINISTRACIÓN Y FINANZAS
+Núm. 31.607 exenta.- Santiago, 17 de enero de 2020.
+Vistos:
+El DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; la ley N° 18.410, orgánica de esta Superintendencia; el decreto N° 2 del Ministerio Secretaría General de la Presidencia , que aprueba el reglamento de la ley 20.880, sobre Probidad en la Función Pública y Prevención de los Conflictos de Intereses, y la resolución N° 6, de 2019, sobre exención del trámite de toma de razón de la Contraloría General de la República.
+Considerando:
+1°.- Que la delegación de facultades es una institución contemplada en la ley cuya finalidad es permitir una gestión eficiente y eficaz de los órganos de la Administración del Estado, y en virtud de la cual, es posible delegar el ejercicio de ciertas atribuciones y facultades propias del Jefe Superior del Servicio. Esta institución debe, en todo caso, efectuarse de forma parcial, sobre materias específicas y en funcionarios de su dependencia.
+2°.- Que para efectos de facilitar el proceso administrativo y agilizar los procedimientos internos, dando cumplimiento a los principios de economía procedimental y eficiencia contemplados en la ley de Bases Generales de la Administración del Estado,
+Resuelvo:
