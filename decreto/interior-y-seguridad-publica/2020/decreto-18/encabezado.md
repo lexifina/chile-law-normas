@@ -1,0 +1,11 @@
+DECLARA COMO ZONA AFECTADA POR CATÁSTROFE A LOS SECTORES CERRO ROCUANT, RAMADITAS Y SAN ROQUE DE LA COMUNA DE VALPARAÍSO, DERIVADA DE INCENDIOS FORESTALES Y DISPONE MEDIDAS QUE INDICA
+Núm. 18.- Santiago, 17 de enero de 2020.
+Visto:
+Lo dispuesto en los artículos 32º, Nº 6, de la Constitución Política de la República de Chile; en el decreto supremo Nº 104, de 29 de enero de 1977 , del entonces Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282, sobre disposiciones permanentes para casos de sismos o catástrofes y sus modificaciones; en el decreto supremo Nº 156, de 2002, del entonces Ministerio del Interior, que aprobó el Plan Nacional de Protección Civil; en la ley Nº 21.192, de Presupuestos para el sector público correspondiente al año 2020; en la resolución exenta Nº 8.906, de 24 de diciembre de 2019, de la Intendencia Regional de Valparaíso, que declara Alerta Roja para la comuna de Valparaíso, por incendios forestales y en la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el día 24 de diciembre de 2019, la comuna de Valparaíso se vio afectada por un incendio forestal denominado Fundo La Plantación II, que involucró a los cerros Rocuant, Ramaditas y San Roque de la misma comuna.
+2. Que, en atención a los graves daños que dicho fenómeno generó en más de 316 viviendas catastradas por el Serviu con fecha 28 de diciembre y según información contenida en ordinario Nº 442, de 17 de enero de 2020, de la Directora (S) del Serviu Región de Valparaíso, y que arrojó un total de 422 hogares que sufrieron daños de diversa consideración.
+3. Que lo anterior, fue ratificado por el Secretario Regional Ministerial de Desarrollo Social y Familia de la Región de Valparaíso, a través de ordinario Nº 1575, de 29 de diciembre, en el cual informa resultado de aplicación de ficha FIBE en los hogares siniestrados.
+4. Que, a la fecha, es necesario seguir ejecutando programas y medidas dirigidas a enfrentar la reconstrucción y rehabilitación del sector, así como lograr recuperar la normalidad de los afectados, pues aún persisten los efectos negativos de la catástrofe.
+5. Que, en consecuencia, se requiere de la dictación del pertinente acto administrativo que lo sancione, por lo que vengo en dictar el siguiente,
+Decreto:
