@@ -1,1 +1,0 @@
-Artículo 14º.- La solicitud de cualquier tipo de préstamo será suscrita, además del afiliado, por dos codeudores solidarios, que deberán ser calificados conforme a las normas establecidas en el manual de procedimiento creado para este efecto.

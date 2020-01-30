@@ -1,1 +1,0 @@
-Artículo 13º.- El reintegro de los préstamos señalados en el artículo 11 deberá hacerse en cuotas iguales y sucesivas a partir del mes siguiente al de su otorgamiento, según lo determine el Consejo. En tanto, respecto de los intereses, éstos serán determinados de conformidad a lo prescrito en la ley 18.010 sobre las operaciones de crédito en dinero.
