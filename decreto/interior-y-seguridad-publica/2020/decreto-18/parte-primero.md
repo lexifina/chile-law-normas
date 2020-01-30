@@ -1,0 +1,1 @@
+Artículo primero: Declárase a los sectores de Cerro Rocuant, Ramaditas y San Roque de la comuna de Valparaíso como zona afectada por la catástrofe, derivada de los incendios forestales que los afectaron con fecha 24 de diciembre del año 2019.
