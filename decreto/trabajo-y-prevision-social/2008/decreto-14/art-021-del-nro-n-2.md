@@ -1,1 +1,0 @@
-Artículo 21º.- Los beneficios deberán ser solicitados por el afiliado o por la persona designada por él, mediante un poder simple otorgado a través de un formulario tipo que el Consejo determine para este efecto.
