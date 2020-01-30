@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE BARRANCAS
+Núm. 181 exento.- Santiago, 2 de octubre de 2019.
+Visto:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764, en el artículo 24 de la ley Nº16.395, en el artículo único de la ley Nº 17.538 ; en la ley Nº 21.040 de 2017; en la ley Nº 21.125 de 2018; en el decreto supremo Nº 28 de 1994, en el decreto supremo Nº 4 de 2013, en el decreto supremo Nº 23 de 2018, todos del Ministerio del Trabajo y Previsión Social; en el decreto Nº 145 de 2019, del Ministerio de Educación, que designa al Director Ejecutivo del Servicio Local de Educación Pública de Barrancas; el decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto supremo Nº 413 de 2018, del Ministerio del Interior y Seguridad Pública; las resoluciones Nº 6 y Nº 7, de 2019, de la Contraloría General de la República, lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Decreto:
