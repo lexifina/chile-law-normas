@@ -1,0 +1,1 @@
+Artículo cuarto: Tanto la declaración de zona de catástrofe como las medidas dispuestas en este acto, regirán durante el plazo a que se refiere el artículo 19 del decreto supremo Nº 104, de 29 de enero de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282.
