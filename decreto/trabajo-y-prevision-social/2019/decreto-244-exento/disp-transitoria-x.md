@@ -1,0 +1,2 @@
+Artículo transitorio: Los representantes titulares y suplentes de los afiliados en el Consejo que se encuentren en ejercicio a la fecha de publicación del presente Reglamento permanecerán en sus cargos hasta el cumplimiento de sus períodos.
+Los afiliados al Bienestar del Servicio de Aduanas podrán solicitar por única vez el pago del subsidio por acuerdo de unión civil, contraído a contar del 1 de febrero de 2015, debiendo haber tenido a esa fecha la condición de afiliado(a).
