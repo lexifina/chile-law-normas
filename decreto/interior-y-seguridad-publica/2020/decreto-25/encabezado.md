@@ -1,0 +1,10 @@
+DECLARA COMO ZONA AFECTADA POR CATÁSTROFE A LAS COMUNAS DE TIERRA AMARILLA, DIEGO DE ALMAGRO, CHAÑARAL, ALTO DEL CARMEN Y COPIAPÓ Y DISPONE MEDIDAS QUE INDICA
+Núm. 25.- Santiago, 28 de enero de 2020.
+Visto:
+Lo dispuesto en los artículos 32º, Nº 6, de la Constitución Política de la República de Chile; en el decreto supremo Nº 104 de 29 de enero de 1977, del Ministerio del Interior y Seguridad Pública , que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282, sobre disposiciones permanentes para casos de sismos o catástrofes y sus modificaciones; en el decreto supremo Nº 156, de 2002 del Ministerio del Interior y Seguridad Pública, que aprobó el Plan Nacional de Protección Civil; en la Ley Nº 21.192, de Presupuestos para el sector público correspondiente al año 2020; en la resolución Nº 7 de 2019 de la Contraloría General de la República.
+Considerando:
+1. Que, de conformidad con lo informado por la Oficina Nacional de Emergencia y por el Servicio Nacional de Geología y Minería, a contar del 14 de enero pasado ha tenido lugar en las comunas de Alto del Carmen, Diego de Almagro, Chañaral, Tierra Amarilla y Copiapó un evento meteorológico que se materializó en precipitaciones inusuales para esta zona del país, decretándose en consecuencia la Alerta Amarilla.
+2. Que, durante la jornada del día 27 de enero recién pasado, estas precipitaciones junto con el aumento de caudal de la cuenca hidrográfica de la zona, produjo aluviones que significaron el fallecimiento de una persona, la desaparición de otras tantas, además de dejar a familias damnificadas y viviendas con daños de diversa consideración.
+3. Que, de igual modo, el fenómeno climático en cuestión ha afectado la conectividad de rutas interiores de la región.
+4. Que, respecto de esta situación, es necesario ejecutar programas y medidas dirigidas a enfrentar la emergencia, así como la reconstrucción, rehabilitación del sector y lograr recuperar la normalidad de los sectores afectados.
+Decreto:

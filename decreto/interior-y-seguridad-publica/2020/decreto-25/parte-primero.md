@@ -1,0 +1,1 @@
+Artículo primero: Declárese a las comunas de Tierra Amarilla, Diego de Almagro, Chañaral, Alto del Carmen y Copiapó como zona afectada por la catástrofe, derivada de los fenómenos meteorológicos y aluviones acontecidos desde el 14 de enero de 2020, y en especial durante el día 27 del mismo mes y año.
