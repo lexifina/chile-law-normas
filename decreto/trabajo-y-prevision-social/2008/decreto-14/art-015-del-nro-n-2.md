@@ -1,1 +1,0 @@
-Artículo 15º.- El Bienestar podrá organizar y/o financiar, según lo determine el Consejo, la celebración de fiestas de Navidad u otras similares, adquisición de juguetes y obsequios, para los afiliados y/o sus cargas familiares.
