@@ -1,0 +1,2 @@
+1.- Autorízase la ejecución de obras provisorias de seguridad, reparaciones menores y obras de reposición, en áreas e inmuebles protegidos por la ley 17.288, de acuerdo a las especificaciones del documento de igual nombre, elaborado en el contexto de la crisis social que ha vivido el país a contar del 18.10.2019, transcrito en esta resolución.
+2.- Publíquese la presente resolución en el Diario Oficial.
