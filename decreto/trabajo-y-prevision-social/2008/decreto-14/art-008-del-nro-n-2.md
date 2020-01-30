@@ -1,1 +1,0 @@
-Artículo 8º.- El Bienestar otorgará a sus afiliados y cargas familiares, en la medida que su disponibilidad presupuestaria lo permita, los beneficios médicos y dentales que establece el artículo 15 del Reglamento General. A los que se agregan los insumos necesarios para otorgar las prestaciones dentales; los que se entenderán asignados al ítem de insumos.

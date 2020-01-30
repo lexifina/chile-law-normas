@@ -1,1 +1,0 @@
-Artículo 12º.- Los gastos invocados para solicitar cualquier tipo de préstamo deberán ser acreditados con documentos originales o legalizados. La totalidad de los préstamos enunciados ya sea para cubrir gastos médicos, dentales u otros, deberán ser destinados únicamente al pago directo de los profesionales, instituciones proveedoras u otros que prestaron la atención.
