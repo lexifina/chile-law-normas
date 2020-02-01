@@ -1,0 +1,1 @@
+Artículo quinto: Instrúyase, sumario administrativo para investigar posibles responsabilidades administrativas en los hechos denunciados por doña Yanira Bahamondes Concha, en la audiencia de interesados, en relación a la solicitud de parte de UGDP de antecedentes a un postulante del certamen.
