@@ -1,0 +1,2 @@
+Artículo transitorio: El presente decreto entrará en vigencia transcurridos quince días contados desde su publicación en el Diario Oficial.
+Los pasaportes ordinarios expedidos con anterioridad a la entrada en vigencia del presente decreto, mantendrán su validez hasta la fecha de vencimiento que en ellos se señale, y no podrán ser revalidados, debiendo otorgarse un nuevo pasaporte válido por diez años, en caso de ser requerido.
