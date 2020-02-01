@@ -1,5 +1,5 @@
 EJECUTA ACUERDO DE CONSEJO N° 3.047, DE 2019, QUE "DEJA SIN EFECTO ACUERDO DE CONSEJO N° 2.861, DE 2015, QUE "CREA COMITÉ DE PROGRAMAS E INICIATIVAS ESTRATÉGICAS Y FIJA NORMAS POR LAS CUALES DEBERÁ REGIRSE", Y SUS MODIFICACIONES"; Y DEJA SIN EFECTO RESOLUCIONES QUE INDICA
-Núm. 91.511 exenta.- Santiago, 31 de diciembre de 2019.
+Núm. 1.511 exenta.- Santiago, 31 de diciembre de 2019.
 Visto:
 Lo dispuesto en la ley N° 6.640, que crea la Corporación de Fomento de la Producción; en el decreto con fuerza de ley N° 211, de 1960, del Ministerio de Hacienda, que Fija Normas que Regirán a la Corporación de Fomento de la Producción; en el Reglamento de la Corporación, aprobado por decreto supremo N° 360, de 1945, del Ministerio de Economía; en el artículo 3°, de la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, que dispone que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente; y en la resolución N° 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
 Considerando:
