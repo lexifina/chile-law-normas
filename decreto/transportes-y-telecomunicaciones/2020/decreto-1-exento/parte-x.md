@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Calbuco, Región de Los Lagos, señal distintiva XQL-67, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era Comité Social-Cultural Comunitario de Calbuco, RUT N° 65.034.018-3.
