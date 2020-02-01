@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Corral - Niebla, Región de Los Ríos, señal distintiva XQD-556, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era Santa Ignacia Limitada, RUT N° 78.636.080-3.
