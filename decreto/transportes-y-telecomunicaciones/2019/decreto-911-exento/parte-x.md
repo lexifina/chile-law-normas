@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Romeral, Región del Maule, señal distintiva XQK-255, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era Junta de Vecinos El Pilar, RUT N° 65.569.990-2.
