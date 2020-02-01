@@ -1,0 +1,1 @@
+Artículo tercero: Notifíquese por medio de carta certificada de la presente resolución a los trescientos postulantes al Concurso Público para proveer vacantes a la planta en diversos cargos del escalafón técnico; profesional; administrativo y auxiliar del Servicio Nacional de la Mujer y la Equidad de Género, convocado mediante resolución exenta N° 3.118/2017.
