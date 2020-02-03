@@ -1,0 +1,1 @@
+Artículo segundo.- La obligación de acreditar la implementación del protocolo general a que se refiere el artículo 3 de esta ley por parte de las organizaciones deportivas empezará a regir una vez transcurridos seis meses desde la fecha de publicación en el Diario Oficial del decreto supremo mencionado en el artículo precedente.".
