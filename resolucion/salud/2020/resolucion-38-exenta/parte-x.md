@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Russo e Hijas Ltda., para la comercialización en el país de los productos de tabaco de las marcas 202, Argento, Las Hojas, Captain Black, Borkum Riff, Chee Tah, Moro, Excellent y Sairy, en las variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
