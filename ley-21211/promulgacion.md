@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 29 de enero de 2020.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Ignacio Briones Rojas, Ministro de Hacienda.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Teodoro Ribera Neumann, Ministro de Relaciones Exteriores.- Alberto Espina Otero, Ministro de Defensa Nacional.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Francisco Moreno Guzmán, Subsecretario de Hacienda.
