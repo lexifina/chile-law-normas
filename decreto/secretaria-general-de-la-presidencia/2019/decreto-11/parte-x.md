@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de enero de 2020, la renuncia voluntaria presentada por don Juan Francisco Galli Basili, cédula nacional de identidad N° 10.993.470-4, al cargo de Subsecretario General de la Presidencia, del escalafón de Autoridades de Gobierno, grado C, de la Escala Única de Sueldos.
