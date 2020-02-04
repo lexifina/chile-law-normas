@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora de Tabacos Nady Basti Ltda., para la comercialización en el país de la marca de productos de tabaco Clubmaster, en las variantes y formato indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
