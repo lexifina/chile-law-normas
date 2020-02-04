@@ -1,0 +1,3 @@
+Apruébese la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar de Los Andes y su texto refundido, acordado por su Directorio en sesión extraordinaria, de fecha 29 de agosto de 2016, reducida a escritura pública con fecha 4 de octubre de 2016, ante Notario Público Titular de la Segunda Notaría de Santiago, don Francisco Javier Leiva Carvajal, en Repertorio N° 59038-2016.
+Comuníquese y publíquese.- Por orden de la Presidenta de la República, Gabriela Alejandra Krauss Valle, Ministra del Trabajo y Previsión Social.
+Lo que transcribo a usted para su conocimiento.-
