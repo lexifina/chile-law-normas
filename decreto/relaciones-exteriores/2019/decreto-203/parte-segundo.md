@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que los gastos que irrogue el cumplimiento del proyecto referido en el presente Tratado serán de cargo del Ministerio de Agricultura, el cual dictará el acto administrativo respectivo, de conformidad a lo dispuesto en el inciso primero del artículo 56 de la ley Nº 10.336.
