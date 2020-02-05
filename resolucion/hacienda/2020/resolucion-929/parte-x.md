@@ -1,0 +1,3 @@
+a) Con la suma de $996.705.580.705, que corresponde al capital social del banco, dividido en 11.509.591.630 acciones nominativas, de una misma serie, sin valor nominal, que se encuentran íntegramente suscritas y pagadas al 31 de diciembre de 2019.
+b) Con la suma de $250.000.000.120, mediante la emisión de 735.294.118 nuevas acciones de pago nominativas, de una misma serie, sin valor nominal, que deberán ser suscritas y pagadas en los términos y condiciones determinados por la Junta Extraordinaria de Accionistas. Las nuevas acciones que se emitan deberán quedar íntegramente suscritas y pagadas dentro del plazo de 3 años contado desde el 6 de enero de 2020.
+2. Se acordó modificar y sustituir el artículo Sexto y el artículo Primero transitorio de los estatutos sociales.
