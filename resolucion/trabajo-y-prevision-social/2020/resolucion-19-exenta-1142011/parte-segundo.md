@@ -1,0 +1,1 @@
+Segundo: Manténgase suspendido el devengo de intereses hasta el día 9 de febrero de 2020 respecto de los créditos garantizados con especies que se encuentren vigentes a la fecha de la reanudación de actividades de la Unidad de Crédito La Serena.
