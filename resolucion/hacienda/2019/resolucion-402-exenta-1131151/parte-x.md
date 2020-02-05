@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Atacama.
-Orden de subrogación Nº 1, Patricia Alejandra Marre Cabib, RUN Nº 11.617.209-7, a contar del 15 de abril de 2019, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Atacama.
-Orden de subrogación Nº 2, Wildo Alfonso Olavarría Araya, RUN Nº 10.356.046-2 a contar del 15 de abril de 2019, quien se desempeña como Jefe de Oficina grado 13º de la planta de Directivos en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Atacama.
-Orden de subrogación Nº 3, Yanira Elizabeth Ardiles Neira, RUN Nº 14.099.177-5, a contar del 15 de abril de 2019, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
