@@ -1,0 +1,1 @@
+Artículo cuarto: Sin perjuicio de lo indicado en el artículo anterior, notifíquese a los profesionales de la educación a que hace referencia el artículo primero de acuerdo con lo señalado en los artículos 45 y siguientes de la Ley N° 19.880.
