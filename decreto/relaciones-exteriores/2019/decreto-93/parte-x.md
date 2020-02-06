@@ -1,0 +1,6 @@
+1. Destínase a prestar servicios en Chile en calidad de Adscripto, a la señora María Pía Busta Díaz (RUN N° 6.839.902-5), Embajadora 1ª Categoría Exterior, a contar del 1 de agosto de 2019.
+2. La señora Busta Díaz cesa en sus funciones como Embajadora de Chile ante el Gobierno de Grecia, a contar de la fecha señalada anteriormente.
+3. La persona antes individualizada pasará de la Planta "A" Presupuesto en Moneda Extranjera, a la Planta "B" Presupuesto en Moneda Nacional.
+4. Establézcase que la citada funcionaria tendrá derecho a pasajes, para ella y su grupo familiar, asignación de traslado de menaje de casa y efectos personales, y asignación de instalación, todo de conformidad con lo establecido en el DFL 33 antes citado. Las condiciones de asignación de traslado de menaje de casa y efectos personales se ajustarán además al reglamento establecido en el decreto 2.154 de 1997 de esta Secretaría de Estado.
+5. Impútese el gasto que corresponda al Subtítulo 21-04-001, del presupuesto corriente en moneda nacional; y al Subtítulo 22-08-007 del presupuesto corriente en moneda extranjera convertida a dólares, ambos del Ministerio de Relaciones Exteriores, del año presupuestario vigente.
+6. Por razones impostergables de buen servicio, la persona antes individualizada asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
