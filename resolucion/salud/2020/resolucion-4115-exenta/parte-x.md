@@ -1,0 +1,5 @@
+1° Sustitúyase, en la resolución exenta N° 96, de 1996, del Ministerio de Salud , que aprueba arancel de acciones de protección de la salud, las expresiones "Servicio de Salud" y "Servicios de Salud", por "Secretaría Regional Ministerial de Salud" y "Secretarías Regionales Ministeriales de Salud", respectivamente.
+2° Actualízanse, conforme a la variación anual del Índice de Precios al Consumidor, los aranceles de prestaciones de acciones de protección de la salud, en la resolución exenta N° 96, de 1996, quedando de la siguiente forma:
+3º Actualízanse, conforme a la variación anual del Índice de Precios al Consumidor, los aranceles de prestaciones de salud ambiental, en la resolución exenta Nº 473, de 2008 , quedando de la siguiente forma:
+3° Déjase establecido, que por razones de certeza jurídica y oportunidad en la medida adoptada, la presente modificación entrará en vigencia el día 10 de enero de 2020, sin esperar la total tramitación del presente acto.
+4° Notifíquese la presente resolución mediante publicación en el Diario Oficial.
