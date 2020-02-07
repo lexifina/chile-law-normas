@@ -1,0 +1,11 @@
+COMISIONA A DON ROBERTO AMPUERO ESPINOZA, MINISTRO DE RELACIONES EXTERIORES, PARA INTEGRAR DELEGACIÓN OFICIAL QUE INDICA
+Núm. 31.- Santiago, 12 de marzo de 2019.
+Vistos:
+La ley 21.080 de 2018, del Ministerio de Relaciones Exteriores, que modifica diversos cuerpos leales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; las leyes Nºs. 21.125, sobre Presupuesto para el año 2019, y 19.880, del Ministerio Secretaría General de la Presidencia, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, artículo 52; el decreto Nº 275, de 2017, del Ministerio de Relaciones Exteriores; el decreto del Ministerio de Hacienda Nº 705, de 2016; las resoluciones Nºs. 1.600, de 2008, y 10, de 2017, ambas de la Contraloría General de la República.
+Considerando:
+1. Que, a raíz de la situación vivida en Venezuela, S.E. el Presidente de la República, Sebastián Piñera Echenique, decidió colaborar con ayuda humanitaria que fue llevada a Cúcuta, Colombia.
+2. Que, el Ministro de Relaciones Exteriores, señor Roberto Ampuero Espinoza, acompañó a la comitiva oficial que viajó para hacer entrega de dicha ayuda.
+3. Que, posteriormente, el Ministro Ampuero debió dirigirse a Bogotá, Colombia, a la reunión de emergencia del Grupo de Lima, y luego a la Ciudad de México en México con el objeto de continuar dicha reunión.
+4. Que, la justificación para que la presente comisión no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 002, del 4 de abril de 2018, se debió a la urgencia de la situación en Venezuela y a que el itinerario fue modificado en el transcurso del viaje, porque se debió ajustar a la contingencia del momento.
+5. Que la presente comisión que por este acto se dispone, se enmarca dentro de la excepción establecida en el artículo 52 de la ley 19.880, a la irretroactividad de los actos jurídicos, teniendo presente que produce consecuencias favorables para el interesado y no lesiona derechos de terceros.
+Decreto:
