@@ -1,5 +1,0 @@
-1.- Establézcase, por la presente resolución, la obligación por parte de los agroindustriales e intermediarios que transan uva vinífera, cuyo destino final es la elaboración de vino y mostos para vino, de informar al Servicio semanalmente o cada vez que realicen modificación alguna, su listado de precios de referencia, en el marco de la ley N° 20.656 que regula las transacciones comerciales de productos agropecuarios.
-2.- Para dar cumplimiento a la obligación establecida mediante la presente resolución, los intermediarios deberán completar y enviar al correo electrónico agroindustriales e transacciones@sag.gob.cl, la siguiente tabla:
-3.- En caso de existir problemas con el correo anteriormente señalado y para efectos de coordinación, los agroindustriales e intermediarios podrán llamar al teléfono +56 2 23451197.
-4.- La obligación establecida mediante la presente resolución tiene por objeto fiscalizar el listado de precios de referencia establecido en el artículo Nº 5 de la ley 20.656.
-5.- Dicha resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
