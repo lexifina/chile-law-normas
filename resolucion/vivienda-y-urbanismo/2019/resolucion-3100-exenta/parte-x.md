@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 2.273 (V. y U.), de fecha 4 de octubre de 2019 , y sus modificaciones, en el sentido de reemplazar la tabla inserta en su Resuelvo 2, por la siguiente:
+1. Modifícase la resolución exenta N° 2.273 (V. y U.), de fecha 4 de octubre de 2019, y sus modificaciones, en el sentido de reemplazar la tabla inserta en su Resuelvo 2, por la siguiente:
 .
 2. Apruébase la siguiente nómina de proyectos colectivos e individuales seleccionados, con su respectivo financiamiento total, incluyendo los servicios de asistencia técnica y fiscalización técnica de obras, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, para proyectos de Construcción en Sitio Propio, postulación colectiva, en las regiones de Ñuble, Biobío y Araucanía, y postulación individual en la Región del Maule, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 10 de diciembre de 2019, en el llamado efectuado por resolución exenta N° 2.273 (V. y U.), de 2019:
 Construcción en Sitio Propio
