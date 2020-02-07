@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer cargo de Jefe/a Departamento grado 5 EUR, con desempeño en el Departamento de Planificación Habitacional, dependiente de la División de Política Habitacional, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 2 de enero de 2019.
