@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 7 de enero de 2020, la renuncia voluntaria presentada por don Ignacio Guerrero Toro, cédula de identidad Nº 13.882.663-5, a su cargo de Subsecretario de Economía y Empresas de Menor Tamaño, grado "C", de la Escala Única de Remuneraciones, de la planta de la Subsecretaría de Economía y Empresas de Menor Tamaño.
