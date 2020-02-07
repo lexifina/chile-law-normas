@@ -1,0 +1,11 @@
+COMISIONA A DON ROBERTO AMPUERO ESPINOZA, MINISTRO DE RELACIONES EXTERIORES, PARA PARTICIPAR EN ACTIVIDADES QUE INDICA
+Núm. 70.- Santiago, 9 de mayo de 2019.
+Vistos:
+La Ley 21.080 que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575; DFL Nº 29 de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834; las Leyes Nºs 21.125 sobre Presupuestos del Sector Público correspondiente al año 2019 y 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; el decreto del Ministerio de Hacienda Nº 705 de 2016; el decreto Nº 275 de 2017, del Ministerio de Relaciones Exteriores y la resolución Nº 6 de 2019 de la Contraloría General de la República.
+Considerando:
+1. Que, desde el 6 al 10 de mayo de 2019 se realizan en Ciudad de México una serie de reuniones relativas a la Alianza del Pacífico, organización de la cual Chile es parte, y en las que participa el Sr. Roberto Ampuero, Ministro de Relaciones Exteriores.
+2. Que se planificó además que el Sr. Ministro se reúna en Miami, Estados Unidos, con el Presidente electo de El Salvador, además de realizar entrevistas con diversos medios locales los días 11 y 12 de mayo.
+3. Que, la justificación para que la presente comisión no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 002, del 11 de febrero de 2019, se debió a dificultades en coordinar la agenda del Ministro.
+4. Que, la comisión que por este acto se dispone, se enmarca dentro de la excepción establecida en el artículo 52, de la Ley 19.880, a la irretroactividad de los actos jurídicos, teniendo presente que produce consecuencias favorables para el interesado y no lesiona derechos de terceros.
+5. Que, las razones de interés público que justifican la presente comisión se enmarcan dentro de las funciones propias que le corresponden al señor Ministro de Relaciones Exteriores, en particular, las de ejecutar la política exterior que formula el Presidente de la República.
+Decreto:
