@@ -1,0 +1,3 @@
+1. Derógase la resolución exenta N° 1.033, de 2019 , de la Dirección Nacional del SAG, y al momento de fiscalizar, tanto la obligación de la agroindustria o intermediarios de elaborar y publicar un listado de precios de referencia, el cual contiene información relevante para la comercialización de la uva vinífera cuyo destino final es la elaboración de vino y mostos para vino, como que la liquidación de pago sea concordante con dicho listado o el contrato suscrito, los fiscalizadores podrán acceder a los contratos celebrados con los distintos productores.
+2. Dicha resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
+3. Notifíquese a los interesados de la presente resolución.
