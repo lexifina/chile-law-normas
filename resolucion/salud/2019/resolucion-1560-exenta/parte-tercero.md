@@ -1,0 +1,1 @@
+Tercero: Además de las sustancias descritas en la presente resolución, tampoco se deben detectar residuos de las sustancias prohibidas por el Servicio Agrícola y Ganadero, salvo que se especifiquen límites máximos residuales para ciertos casos.
