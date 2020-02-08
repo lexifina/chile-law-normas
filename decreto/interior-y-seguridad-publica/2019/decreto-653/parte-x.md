@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1 de enero de 2020, como Subsecretario del Interior a don Juan Francisco Galli Basili, RUN 10.993.470-4, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
