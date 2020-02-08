@@ -1,0 +1,2 @@
+1. Rectifíquese la resolución exenta Nº 1.948, de 30 de diciembre de 2019 , de la Superintendencia del Medio Ambiente, que "Fija Programa y Subprogramas de Fiscalización Ambiental de Planes de Prevención y/o Descontaminación para el año 2020", en lo siguiente:
+1. Reemplazar solo la columna de la tabla del artículo décimo del resuelvo, referida al subprograma de fiscalización ambiental de planes de prevención y/o descontaminación de la Subsecretaría de Salud Pública, de la Región de Aysén del General Carlos Ibáñez del Campo, por la siguiente:
