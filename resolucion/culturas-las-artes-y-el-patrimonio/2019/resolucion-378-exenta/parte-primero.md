@@ -1,4 +1,0 @@
-Artículo primero: Delégase la facultad de aprobar y modificar los términos de referencia que regulen procedimientos de contratación directa para el suministro de bienes y prestación de servicios del nivel central de este Ministerio, cualquiera sea la cuantía de la contratación, en los funcionarios siguientes:
-1) Jefaturas de Departamento, o de las dependencias (División, Departamento, Sección u Oficina) que les sucedan en sus funciones, que requieran el trato o contratación directa.
-2) Jefatura de la Sección de Tecnologías de Información, o de la dependencia administrativa (División, Departamento, Sección u Oficina) que le suceda en sus funciones.
-Exclúyese de la presente delegación de facultades la causal de trato o contratación directa contemplada en el literal c) del artículo 8° de la ley Nº 19.886 y en el número 3 del artículo 10 del reglamento de dicho cuerpo legal.
