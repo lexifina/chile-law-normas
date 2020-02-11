@@ -1,1 +1,0 @@
-A contar de la fecha de publicación de la presente resolución, en la Región Metropolitana y en la XI Región, con automóviles con patente de alquiler, excluido el servicio de turismo, podrá efectuarse indistintamente las modalidades de servicio colectivo o básico, bajo las condiciones establecidas en el decreto Supremo No. 140, de 1989.
