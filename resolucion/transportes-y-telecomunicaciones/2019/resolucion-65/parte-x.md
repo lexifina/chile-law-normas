@@ -1,0 +1,1 @@
+Por resolución Nº 65, de 27 de diciembre de 2019, tomada de razón con alcance, por la Contraloría General de la República, se modificaron las Condiciones Específicas de Operación de la Unidad de Negocio Nº 7, Servicio de Transporte de Personas Santiago S.A. Texto íntegro de la resolución se encuentra en la página web www.dtpm.cl.-
