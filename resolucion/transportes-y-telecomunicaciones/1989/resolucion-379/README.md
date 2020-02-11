@@ -1,6 +1,6 @@
 # Resolución 379 de 1989, Ministerio de Transportes y Telecomunicaciones: DETERMINA REGIONES PARA EFECTO QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=120167&idVersion=1989-09-02>
-- Date: 1989-09-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de septiembre de 1989 (1989-09-02); publicada en el Diario Oficial el 2 de septiembre de 1989, promulgada el 21 de agosto de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=120167&idVersion=2020-02-11>
+- Date: 2020-02-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de febrero de 2020 (2020-02-11))
 - Text layer: html
 - Units: full text (no article headings found)
