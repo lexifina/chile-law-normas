@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 3 de enero de 2020, a don Matías Acevedo Ferrer, RUT Nº 9.000.791-2, como Director de Presupuestos, grado 1º B de la Escala Única de Sueldos, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+2. Determínase que el gasto que irrogue el presente decreto se imputará al presupuesto de la Dirección de Presupuestos para el año 2020. Imputación: 0802012101001.
