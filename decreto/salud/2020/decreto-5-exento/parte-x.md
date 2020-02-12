@@ -1,0 +1,1 @@
+Dispóngase, a partir del 1 de julio de 2020, la vacunación obligatoria contra el Virus de Papiloma Humano (VPH) a todos los niños que cursen 5º año básico y que hayan recibido, durante el año 2019, una primera dosis de la vacuna contra el VPH, mientras cursaban 4º año básico.
