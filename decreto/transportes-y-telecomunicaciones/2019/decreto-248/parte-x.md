@@ -12,17 +12,21 @@ campo mayor o igual que
 54 dB (µV/m), referida
 al punto de emisión de
 la señal.
-- Período de la concesión : 25 años.
+- Período de la : 25 años.
+concesión
 - Potencia : 1.000 W.
 - Frecuencia : 88,9 MHz.
 - Dado que la asignataria es la actual concesionaria, no se especifican los plazos de inicio y término de construcción de las obras e inicio de servicio.
 CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 180KF8EHF.
 - Desviación máxima : ±75 kHz.
-- Diagrama de Radiación : Omnidireccional.
-- Ganancia : 3,1 dBd de ganancia máxima.
+- Diagrama de : Omnidireccional.
+Radiación
+- Ganancia : 3,1 dBd de
+ganancia máxima.
 - Polarización : Circular.
-- Tipo de antenas : Anillo terminado en barras.
+- Tipo de antenas : Anillo terminado
+en barras.
 - Nº Antenas : 4.
 - Altura del centro de
 radiación : 32 m.
@@ -32,10 +36,13 @@ conectores y otros : 1,81 dB.
 UBICACIÓN DE LAS INSTALACIONES
 - Ubicación del Estudio,
 Planta Transmisora y
+73°
 Sistema Radiante : Aníbal Pinto N° 1664,
 comuna de Valdivia,
 Región de Los Ríos.
 - Coordenadas Geográficas : 39° 49' 22" Latitud Sur.
+14' 23" Longitud Oeste.
+Datum WGS 84.
 4.- El presente decreto de renovación deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
 5.- La concesionaria estará afecta al pago de derechos por la utilización del Espectro Radioeléctrico, a contar de la fecha en que se le notifique por carta certificada que el presente decreto se encuentra totalmente tramitado por la Contraloría General de la República.
 6.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
