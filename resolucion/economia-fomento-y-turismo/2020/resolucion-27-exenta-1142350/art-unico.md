@@ -1,0 +1,1 @@
+Artículo único: Nómbrese representante de la Subsecretaria de Turismo en el Consejo Resolutivo de la Superintendencia de Casinos y Juegos a la Sra. Macarena Movillo Matta, RUT Nº 12.828.461-3, Abogado de Gabinete de la Subsecretaría de Turismo, para participar en la sesión del día lunes 10 de febrero de 2020.
