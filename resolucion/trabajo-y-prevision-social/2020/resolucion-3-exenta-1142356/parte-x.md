@@ -1,0 +1,1 @@
+Por resolución exenta N° 3, de 14 de enero de 2020, el Director Nacional del Instituto de Previsión Social, dispone el pago de la quincuagésima tercera emisión de otorgamiento del Aporte Único de carácter Reparatorio Ley N° 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.
