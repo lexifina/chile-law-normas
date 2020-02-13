@@ -1,0 +1,1 @@
+Sexto.- Déjase Constancia que los gastos que se originen con ocasión de las labores del Consejo, serán de cargo del presupuesto regular de la Secretaría Ejecutiva del Sistema Elige Vivir Sano de la Subsecretaría de Servicios Sociales.
