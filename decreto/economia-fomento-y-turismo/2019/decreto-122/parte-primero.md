@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 5 de diciembre de 2019, a don Raúl Andrés Morales Chadwick, RUN Nº 17.272.077-3, abogado, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
