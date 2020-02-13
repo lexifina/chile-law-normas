@@ -1,0 +1,1 @@
+Quinto.- Establézcase que el apoyo técnico y administrativo que se requiere para el funcionamiento del Consejo será proporcionado por el Ministerio de Desarrollo Social y Familia, a través de la Secretaría Ejecutiva del Sistema Elige Vivir Sano de la Subsecretaría de Servicios Sociales.
