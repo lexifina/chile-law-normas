@@ -1,1 +1,0 @@
-Artículo primero: Establézcase que en caso que el titular del cargo de Director Administrativo de la Presidencia de la República, no pueda desempeñarlo por cualquier causa, éste será subrogado por doña Fresia de Lourdes Farías García (cédula nacional de identidad Nº 4.518.783-7), Jefe de Departamento, Directivo de la Planta, grado 4º de la EUS.
