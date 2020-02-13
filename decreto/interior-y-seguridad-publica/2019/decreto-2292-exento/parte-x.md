@@ -1,0 +1,2 @@
+1. Establécese que en caso que el titular del cargo de Director Administrativo de la Presidencia de la República no pueda desempeñarlo por cualquier causa, éste será subrogado por don Raúl Eduardo Paillaleve Almonacid, cédula nacional de identidad Nº 15.242.949-5, Directivo, grado 4º de la EUS.
+2. Déjese sin efecto el decreto exento Nº 1.111, de 2018, del Ministerio del Interior y Seguridad Pública .
