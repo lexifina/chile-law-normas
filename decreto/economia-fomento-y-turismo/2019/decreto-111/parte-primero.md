@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 11 de octubre de 2019, a don Félix Javier Ortiz Salaya, RUN Nº 7.005.836-7, Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Libertador General Bernardo O'Higgins, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
