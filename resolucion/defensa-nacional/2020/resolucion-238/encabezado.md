@@ -1,0 +1,5 @@
+RESTRINGE EL USO DE PILOTO AUTOMÁTICO DEL SISTEMA DE GOBIERNO DE LAS NAVES
+Ordinario Núm. 12.600/238/Vrs.- Puerto Montt, 6 de febrero de 2020.
+Visto:
+Las disposiciones indicadas la Ley de Navegación, promulgada por DL Nº 2.222, de fecha 21 de mayo de 1978 ; el Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República, aprobado por DS (M) Nº 1.340 bis, del 14 de junio de 1941; la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante, promulgada por DFL Nº 292, de fecha 25 de julio de 1953; el decreto que fija la jurisdicción de las Gobernaciones Marítimas de la República y establece las Capitanías de Puerto y sus respectivas jurisdicciones, promulgado por DS (M.) Nº 991, de fecha 26 de octubre de 1987; el Reglamento para el equipamiento de los Cargos de Cubierta de Naves y Artefactos Navales Nacionales, promulgado por DS (M.) Nº 319, de fecha 10 de octubre de 2001 y considerando las Instrucciones Generales de Navegación en las Cercanías de la Costa y Aguas Interiores, publicación S.H.O.A. Nº 3011.
+Resuelvo:
