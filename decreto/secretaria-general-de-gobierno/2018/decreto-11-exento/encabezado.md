@@ -1,8 +1,0 @@
-DESIGNA NUEVO ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO GENERAL DE GOBIERNO
-Núm. 11 exento.- Santiago, 24 de mayo de 2018.
-Vistos:
-Lo dispuesto en los artículos 32, Nº 7 y 35, de la Constitución Política de la República; en los artículos 79 y 81, del decreto con fuerza de ley Nº 29, de 2005, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley Nº 19.032, de 1992, que Reorganiza el Ministerio Secretaría General de Gobierno y sus modificaciones posteriores; en el decreto con fuerza de ley Nº 17, de 1990, del Ministerio Secretaria General de Gobierno y sus modificaciones posteriores; en el decreto Nº 19, de 2001, que faculta a los Ministros de Estado para firmar "Por Orden del Presidente de la Republica"; y la resolución Nº 10, de 2017, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón de las materias de personal que indica.
-Considerando:
-1.- Que, por razones de buen servicio, esta Secretaría de Estado requiere mantener un orden de subrogación actualizado para el cargo de Subsecretario General de Gobierno.
-2.- Que, el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, en su artículo 1º, Nº 22, delega en los Ministros de Estado la facultad de suscribir, bajo la fórmula "Por Orden del Presidente de la República", el establecimiento o modificación del orden de subrogación en los cargos de exclusiva confianza, con la sola excepción de los Ministros de Estado.
-Decreto:
