@@ -1,0 +1,5 @@
+I.- Apruébase el "Arsenal Fármaco-Terapéutico Básico para los Establecimientos de la Atención Primaria de la Región de Atacama", que se adjunta en anexo y forma parte de la presente resolución, y que fuera actualizado y modificado por el Comité de Farmacia de la red asistencial, perteneciente al Servicio de Salud Atacama.
+II.- Publíquese la presente resolución y el arsenal adjunto en el Diario Oficial de la República de Chile, a costa del Servicio de Salud Atacama.
+III. Déjese sin efecto la resolución exenta Nº 3.477-2016, de la Seremi Salud Atacama, que aprueba el Arsenal Fármaco-Terapéutico Básico para los Consultorios Generales Urbanos y Rurales de la Región de Atacama.
+IV.- Adviértase que cualquier modificación a los términos de la presente resolución, deberá ser comunicado por escrito a esta Autoridad Sanitaria para su autorización.
+V.- Notifíquese la presente resolución a don Claudio Baeza Avello, en su calidad de Director del Servicio Salud Atacama, quien deberá archivarla en el respectivo establecimiento.
