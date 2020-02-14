@@ -1,0 +1,19 @@
+MODIFICA EL DECRETO SUPREMO Nº 161 DE 1982, DEL MINISTERIO DE SALUD, REGLAMENTO DE HOSPITALES Y CLÍNICAS
+Núm. 35.- Santiago, 28 de agosto de 2019.
+Visto:
+Lo dispuesto en la Ley Nº 21.155, que Establece Medidas de Protección a la Lactancia Materna y su Ejercicio; en los artículos 1º, 2º, 3º, 18º, 102º y los Libros Sexto y Décimo, del Código Sanitario, aprobado por el decreto con fuerza de ley Nº 725, de 1967; en el decreto con fuerza de ley Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nº 18.933 y N° 18.469; en el decreto supremo Nº 161 de 1982, del Ministerio de Salud, que aprobó el Reglamento de Hospitales y Clínicas; en el memorándum B35 Nº 1057, de 2018, de la División de Políticas Públicas Saludables y Promoción; todos los anteriores del Ministerio de Salud; en el artículo 32 Nº 6 de la Constitución Política de la República; y en la resolución Nº 7, de 2019, de la Contraloría General de la República;
+Considerando:
+1º Que, la Ley Nº 21.155, que Establece Medidas de Protección a la Lactancia Materna y su Ejercicio, publicada en el Diario Oficial el 2 de mayo de 2019, modifica el Código Sanitario, reemplazando su artículo 18 por el siguiente,
+"Artículo 18.- Es derecho preferente del hijo ser amamantado directamente por su madre, salvo que por indicación médica o decisión de la madre se resuelva lo contrario.
+La leche materna tiene como uso prioritario la alimentación en beneficio del o de los lactantes que sean sus hijos biológicos.
+Sin perjuicio de lo anterior, todas las madres podrán donar voluntariamente su leche para el uso o beneficio de los recién nacidos que no tengan posibilidad de ser alimentados por su propia madre o, en los casos en que pudiendo serlo, la leche producida por la madre constituya un riesgo para la salud del lactante. Pero no podrán ser donantes aquellas madres cuya condición ponga en riesgo la integridad e inocuidad de la leche que ha de ser donada.
+En ningún caso la donación de leche materna se realizará de forma directa del pecho de la mujer donante a la boca del lactante.
+Además, las madres podrán donar su leche materna para uso en programas de estudio, docencia e investigación en universidades, instituciones educacionales e instituciones públicas, las que no podrán hacer uso comercial de sus resultados.
+Las donaciones de las que trata este artículo serán gratuitas y no les serán aplicables las disposiciones de los artículos 1137 a 1146 del Código Civil. Asimismo, será nulo, y de ningún valor, el acto o contrato que contenga la promesa de alguna donación de la que trata este artículo.
+Las donaciones de las que trata este artículo no podrán causar detrimento alguno al hijo biológico de la madre donante.".
+2º Que, dicha modificación hace necesaria la incorporación en el Reglamento de Hospitales y Clínicas la respectiva regulación sanitaria de los Bancos de Leche Humana (BLH), ya que como indica el texto legal "en ningún caso la donación de leche materna se realizará de forma directa del pecho de la mujer donante a la boca del lactante", lo cual busca garantizar la inocuidad y seguridad alimentaria de la leche objeto de donación.
+3º Que, si bien los hospitales y clínicas pueden determinar libremente su organización interna, el reglamento de Hospitales y Clínicas establece exigencias mínimas, siendo necesario incorporar a su artículo 16, lo referente a la alimentación y nutrición.
+4º Que, a fin de que esta modificación sea completa y coherente, es pertinente además, incorporar al reglamento de Hospitales y Clínicas disposiciones sobre "alimento y nutrición" en relación a las funciones que le corresponden al Director Técnico del establecimiento, que se contienen en los artículos 19 y 23.
+Teniendo presente:
+Las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Decreto:
