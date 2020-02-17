@@ -1,0 +1,1 @@
+Tercero: Déjese sin efecto la resolución exenta N° 174, de fecha 4 de febrero de 2019 , que aprueba el "Instructivo técnico para la conexión en línea de sistema de monitoreo de la Superintendencia del Medio Ambiente".
