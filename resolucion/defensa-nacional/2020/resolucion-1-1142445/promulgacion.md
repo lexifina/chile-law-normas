@@ -1,0 +1,1 @@
+Valparaíso, 27 de enero de 2020.- Por orden del Sr. Director General, Carlos Fredes Monsalves, Capitán de Navío LT, Subdirector Subrogante.- Cristián Pfeifer Rojas, Capitán deNavío JT, Jefe Depto. Jurídico.
