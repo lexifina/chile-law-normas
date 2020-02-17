@@ -1,0 +1,4 @@
+1. Todo propietario, arrendatario o tenedor a cualquier título, de viñas y/o parronales, de uva de mesa, vinífera y pisquera, ubicados en el territorio nacional, deberá realizar ante el Servicio Agrícola y Ganadero (SAG) una declaración completa de la plantación de vides por medio electrónico, a través de los sistemas o plataformas que el SAG disponga para tal efecto.
+2. Dicha declaración para ser activada en el sistema informático del SAG, deberá contar con la ubicación geoespacial tanto del predio como de los cuarteles donde se encuentren localizadas las plantaciones de vides individualizada por variedad, polígonos que deberán ser diagramados por el declarante vía web.
+3. La declaración deberá hacerse a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+4. El no cumplimiento de lo establecido en la presente resolución estará afecto a las sanciones dispuestas por la legislación vigente.
