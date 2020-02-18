@@ -1,7 +1,7 @@
 1°.- Apruébanse las siguientes Bases Administrativas y Técnicas para la convocatoria al proceso de selección de Autoridades Científicas para Fauna y Flora Terrestre, del Convenio CITES, cuyo texto es el siguiente:
 BASES PARA LA CONVOCATORIA AL PROCESO DE SELECCIÓN DE AUTORIDADES CIENTÍFICAS PARA FAUNA Y FLORA TERRESTRE SILVESTRE
 Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (CITES)
-Decreto N°2, de 2019, del Ministerio de Agricultura , que aprueba reglamento que establece condiciones para nombramiento de las Autoridades Científicas de la ley N°20.962 , y regula el procedimiento para su selección
+Decreto N°2, de 2019, del Ministerio de Agricultura, que aprueba reglamento que establece condiciones para nombramiento de las Autoridades Científicas de la ley N°20.962, y regula el procedimiento para su selección
 1. Antecedentes Generales
 La "Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres", CITES (por sus siglas en inglés Convention on International Trade in Endangered Species of Wild Fauna and Flora), es un convenio multinacional que tiene como objetivo regular el comercio internacional de especies animales y de plantas silvestres para que dicho comercio no represente un riesgo para la supervivencia de tales especies.
 La Convención CITES entró en vigencia el 1 de julio de 1975. Fue suscrita por Chile el 16 de septiembre de 1974 y, en 1975, fue aprobada mediante el decreto ley N° 873 y el decreto supremo N° 141, ambos del Ministerio de Relaciones Exteriores.
