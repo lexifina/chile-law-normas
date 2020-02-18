@@ -1,0 +1,9 @@
+COMISIONA A DON ROBERTO AMPUERO ESPINOZA, MINISTRO DE RELACIONES EXTERIORES, PARA REALIZAR VISITA DE TRABAJO
+Núm. 41.- Santiago, 28 de marzo de 2019.
+Vistos:
+La ley 21.080 de 2018, que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; el DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; las leyes Nos 21.125 de Hacienda sobre Presupuesto para el año 2019 y 19.880, del Ministerio Secretaría General de la Presidencia, sobre Procedimiento Administrativo, artículo 52; el DFL Nº 33 de 1979, del Ministerio de Relaciones Exteriores; el decreto del Ministerio de Hacienda Nº 705 de 2016; el decreto del Ministerio de relaciones exteriores Nº 275 de 2017; las resoluciones N os 1.600 de 2008 y 10 de 2017, ambas de la Contraloría General de la República y las necesidades del servicio.
+Considerando:
+1. Que, el señor Ministro de Relaciones Exteriores, señor Roberto Ampuero Espinoza, debió viajar desde el 21 al 23 de noviembre de 2018 a ciudad de México, México, para asistir a reuniones de trabajo con las autoridades locales sobre temas de interés bilateral, de carácter resevado.
+2. Que, la justificación para que la presente comisión de servicios no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 002 del 4 de abril de 2018, se debió a que se informó la agenda de reuniones el día 20 de noviembre de 2018.
+3. Que, la comisión de servicios que por este acto se dispone, se enmarca dentro de la excepción establecida en el artículo 52 de la ley Nº 19.880, a la irretroactividad de los actos jurídicos, teniendo presente que produce consecuencias favorables para el interesado y no lesiona derechos a terceros.
+Decreto:
