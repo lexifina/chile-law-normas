@@ -1,2 +1,0 @@
-Anótese, comuníquese, regístrese y publíquese.- Por orden del Presidente de la República, José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Nicolás Monckeberg Díaz, Ministro del Trabajo y Previsión Social.- Susana Jiménez Schuster, Ministra de Energía.
-Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Ignacio Guerrero Toro, Subsecretario de Economía y Empresas de Menor Tamaño.
