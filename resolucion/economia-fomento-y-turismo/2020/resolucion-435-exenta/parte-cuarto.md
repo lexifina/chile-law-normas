@@ -1,0 +1,2 @@
+Artículo cuarto: Modifícase el artículo primero, Nº 13, de la resolución Nº 1.884, en el sentido de eliminar de la lista de conductor al ex funcionario de la Secretaría Regional Ministerial de Economía, Fomento y Turismo, de la Región de los Lagos a don Patricio Eliacer Raipan (por cese de funciones), en consecuencia, los conductores de la Región de los Lagos son los que se indican, quedando el texto definitivo de la forma que se indica:
+13. Secretaría Regional Ministerial de Los Lagos:
