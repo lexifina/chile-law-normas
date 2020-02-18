@@ -1,0 +1,5 @@
+DESIGNA A DON JOSÉ IGNACIO PINOCHET OLAVE, EN EL CARGO DE SUBSECRETARIO DE AGRICULTURA
+Núm. 31.- Santiago, 26 de noviembre de 2019.
+Visto:
+Lo dispuesto en el artículo 32º Nº 7, de la Constitución Política de la República de Chile; el decreto con fuerza de ley Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; en el decreto con fuerza de ley Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en el decreto con fuerza de ley Nº 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto supremo Nº 30, de 2019, que acepta renuncia voluntaria del Subsecretario de Agricultura, don Alfonso Guillermo Vargas Lyng, y lo dispuesto en la resolución Nº 6, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de las materias de personal que se indican.
+Decreto:
