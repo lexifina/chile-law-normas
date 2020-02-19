@@ -1,0 +1,2 @@
+Artículo primero: Distribúyase el monto máximo de M$152.628.- (ciento cincuenta y dos millones seiscientos veintiocho mil pesos) correspondientes a gastos en el ítem "Publicidad", para cada uno de los programas presupuestarios que se indican a continuación, de acuerdo a lo dispuesto en el artículo 22 de la Ley de Presupuestos del Sector Público correspondiente al año 2020, N° 21.192 , de la siguiente forma:
+.
