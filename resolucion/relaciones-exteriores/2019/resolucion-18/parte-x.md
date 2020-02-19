@@ -1,0 +1,4 @@
+1. Nómbrase a contar del 1 de octubre de 2019 a la señora Marta Chalhub Romero (RUN Nº 7.025.478-6) en el cargo de Directora General del Ceremonial y Protocolo, grado 3 de la EUS, de la Planta de Secretaría y Administración General del Ministerio de Relaciones Exteriores.
+2. Déjase establecido que la señora Chalhub Romero conservará la propiedad de su cargo de Embajadora, conforme a lo dispuesto en el artículo 87 letra e) en relación con el artículo 88 del DFL Nº 29 citado en los vistos, optando a las remuneraciones del cargo de Directora General del Ceremonial y Protocolo.
+3. Por razones impostergables de buen servicio, la persona mencionada asumirá sus funciones a contar de la fecha señalada, sin esperar la total tramitación del presente acto administrativo.
+4. Impútese el gasto por concepto de remuneraciones al ítem correspondiente del presupuesto del Ministerio de Relaciones Exteriores.
