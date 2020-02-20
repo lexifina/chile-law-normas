@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que, conforme su naturaleza, se emitirán de oficio y gratuitamente, aquellos títulos y certificados que se hubieren emitido dentro del período de tiempo señalado en el artículo anterior.
