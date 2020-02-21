@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a la Directora Nacional de la Agencia de Investigación y Desarrollo a adjudicar proyectos del Fondo Nacional de Desarrollo Científico y Tecnológico, en cualquiera de sus modalidades, pudiendo alterar hasta en un 10% el monto total global establecido, conforme a la disponibilidad presupuestaria para el año 2020.
