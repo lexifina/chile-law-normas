@@ -1,1 +1,0 @@
-Segundo: Derógase el decreto exento Nº 88, de 24 de abril de 2017, del Ministerio del Trabajo y Previsión Social , que dispone orden de subrogación del Director del Servicio Nacional de Capacitación y Empleo.
