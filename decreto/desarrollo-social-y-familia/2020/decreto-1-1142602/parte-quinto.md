@@ -1,0 +1,1 @@
+Quinto: Archívese copia del presente decreto, conjuntamente con el decreto Nº 15, de 2018, del Ministerio de Desarrollo Social, Subsecretaría de Evaluación Social, y el decreto Nº 7, de 2019, del Ministerio de Desarrollo Social y Familia, Subsecretaría de Evaluación Social.
