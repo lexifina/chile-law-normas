@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para Telecomunicaciones, otorgada a la empresa ATC Sitios de Chile S.A., RUT Nº 76.101.962-7, con domicilio en Cerro El Plomo Nº 5420, oficina Nº 405, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria a rectificar las coordenadas geográficas de doce (12) Sitios, autorizados por decreto exento Nº 821 de 03.08.2015, según se indica a continuación:
+Para las regiones de Los Lagos, Aysén del General Carlos Ibáñez del Campo, del Biobío, de Coquimbo, de Los Ríos, de Ñuble, del Libertador General Bernardo O'Higgins, del Maule:
+2. Las demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébese la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
