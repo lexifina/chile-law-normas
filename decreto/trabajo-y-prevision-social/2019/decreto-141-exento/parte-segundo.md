@@ -21,3 +21,9 @@ IV. Regiones de Aysén del General Carlos Ibáñez del Campo, de Magallanes y la
 2) Director(a) Regional del Trabajo
 3) Director(a) Regional del Servicio Nacional de Capacitación y Empleo
 4) Director(a) Regional del Instituto de Previsión Social.
+V. Región de Los Lagos, cuyo orden de subrogación será el siguiente:
+1) Director(a) Regional del Servicio Nacional de Capacitación y Empleo.
+2) Director(a) Regional del Instituto de Seguridad Laboral.
+3) Director(a) Regional del Trabajo.
+4) Director(a) Regional del Instituto de Previsión Social.
+5) Administrador(a) de la Unidad de Crédito de la Dirección General del Crédito Prendario.
