@@ -1,0 +1,1 @@
+Artículo vigésimo sexto.- Reemplázase en el inciso primero del artículo 1 de la ley N° 19.853 , que Crea una bonificación a la contratación de mano de obra en las regiones I, XV, XI, XII y Provincias de Chiloé y Palena, el guarismo "2025" por "2035".".
