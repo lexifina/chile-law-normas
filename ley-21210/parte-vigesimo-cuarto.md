@@ -1,0 +1,1 @@
+Artículo vigésimo cuarto.- Reemplázase en el inciso primero del artículo 38 del decreto ley N° 3.529, de 1980 , Normas complementarias de administración financiera y de incidencia presupuestaria, el guarismo "2025" por "2035".
