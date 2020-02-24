@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las modificaciones establecidas en esta ley que no tengan una fecha especial de vigencia, entrarán en vigencia a contar del primer día del mes siguiente de su publicación en el Diario Oficial.
