@@ -1,0 +1,1 @@
+Artículo tercero: Instrúyase a la Directora Nacional de Agencia de Investigación y Desarrollo que deberá informar a esta cartera de Estado de todos los procesos en los que participe el Comité Técnico Especial o de Emergencia que por este acto se designa.
