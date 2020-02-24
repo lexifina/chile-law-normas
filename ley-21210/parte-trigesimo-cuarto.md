@@ -1,0 +1,1 @@
+Artículo trigésimo cuarto.- Agrégase en el penúltimo inciso del artículo único de la ley Nº 20.658 , a continuación del punto aparte, que pasa a ser una coma, la siguiente frase: "en su redacción vigente al 31 de diciembre de 2019".
