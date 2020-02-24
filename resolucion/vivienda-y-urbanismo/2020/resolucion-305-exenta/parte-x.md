@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta Nº 3.735 (V. y U.) de 2017, en el siguiente sentido:
+a. Intercálase entre el numeral iii) y iv) del Resuelvo 7, el siguiente numeral iv), pasando el anterior iv) a ser v):
+"iv) Si, una vez atendida la demanda de la totalidad de familias damnificadas de los grupos referidos en los numerales anteriores, aún quedan viviendas disponibles en el proyecto habitacional a que se refiere el Resuelvo 1., a solicitud fundada del Serviu, la Seremi podrá nominar familias no damnificadas que presenten un alto grado de vulnerabilidad habitacional, y que cumplan con los requisitos establecidos en la normativa que regula el DS Nº 49 (V. y U.), de 2011, y sus modificaciones.".
+2. Establécese que la resolución exenta Nº 3.735 (V. y U.), de 2017, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
