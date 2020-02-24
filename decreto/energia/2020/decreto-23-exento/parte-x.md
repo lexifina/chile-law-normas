@@ -1,0 +1,1 @@
+Autorízase la ejecución del proyecto de interconexión internacional de interés privado, en los términos descritos en la solicitud de autorización presentada por Compañía Minera Nevada SpA con fecha 29 de agosto de 2019, y en el informe técnico acompañado, en cuanto a su descripción, uso, plazos constructivos y sus características técnicas y económicas.
