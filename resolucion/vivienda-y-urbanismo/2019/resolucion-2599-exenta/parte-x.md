@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 964 (V. y U.), de 2019 , citada en el número 3 de los Vistos, en el sentido de:
+1. Modifícase la resolución exenta Nº 964 (V. y U.), de 2019, citada en el número 3 de los Vistos, en el sentido de:
 1.1 Reemplazar en la tabla del Resuelvo 3 lo señalado en la fila Nº 3, en la columna "Fecha de selección", los guarismos "29-11-2019" por "20-12-2019".
 1.2 Incorpórese, para ser aplicado en el tercer proceso de selección de este llamado, el siguiente nuevo punto resolutivo 18 bis, a continuación del actual punto 18.
 "18 bis En caso de proyectos del Título II de Mejoramiento de Vivienda, que consideren proyectos de Obras de Innovación de Eficiencia Energética que se destinen al recambio de calefactores a leña por un calefactor eficiente en la Vivienda en las comunas de Temuco y Padre Las Casas en el contexto del PDA de dichas comunas, se tendrán en consideración las siguientes condiciones:
@@ -18,4 +18,5 @@ d) El Plan de Habilitación Social de los proyectos presentados deberá cumplir 
 .
 5. El saldo de recursos por región para postular proyectos en el tercer proceso de selección de este llamado está reflejado en el siguiente cuadro:
 .
+Nota: estos recursos podrán variar por el otorgamiento de asignaciones directas y/o redistribución de recursos, considerando la disponibilidad presupuestaria para el proceso de selección de beneficiarios, cuya postulación haya concluido el 31 de diciembre de 2019.
 6. Publíquese la presente resolución en el Diario Oficial; y en un periódico de circulación regional en cada región del país, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al resuelvo número 3. de esta resolución, las que deberán contener a lo menos, la comuna, el título del cual se trate, el nombre de cada postulante con su respectiva cédula de identidad y el puntaje obtenido por el grupo o persona.
