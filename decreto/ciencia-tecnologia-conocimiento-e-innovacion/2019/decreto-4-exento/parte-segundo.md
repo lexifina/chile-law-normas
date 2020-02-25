@@ -1,0 +1,1 @@
+Artículo segundo: Traspásase a la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 1 de enero de 2020, al siguiente personal a contrata de la Subsecretaría de Economía y Empresas de Menor Tamaño, en los grados y estamentos indicados a continuación:
