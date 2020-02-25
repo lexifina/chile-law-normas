@@ -41,6 +41,7 @@ Nueva distribución de LTP'S clase "A" de Merluza del sur Sur Exterior, por lici
 Merluza de tres aletas paralelos 41°28,6' al 57° L.S.
 Nueva distribución de LTP'S clase "A" de Merluza de tres aletas, por licitación de licencias clase B:
 Merluza común IV Región al paralelo 41°28,6' L.S.
+.
 Nueva distribución de LTP'S clase "A" de Merluza común, por licitación de licencias clase B:
 .
 .
