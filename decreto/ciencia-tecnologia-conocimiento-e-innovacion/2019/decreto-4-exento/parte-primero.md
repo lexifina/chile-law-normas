@@ -1,0 +1,1 @@
+Artículo primero: Traspásase a la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 1 de enero de 2020, al siguiente personal a contrata de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), en los grados y estamento sindicados a continuación:
