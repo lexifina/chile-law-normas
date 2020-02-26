@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que en todo lo no modificado en forma expresa por esta resolución, rige plenamente lo dispuesto en la citada resolución exenta N° 72, de 2018, de esta Subsecretaría de las Culturas y las Artes.
