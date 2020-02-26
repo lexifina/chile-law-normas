@@ -1,0 +1,5 @@
+1º. Iníciese la revisión de la Norma de Emisión para Centrales Termoeléctricas, contenida en el decreto supremo Nº 13, de 2011, del Ministerio del Medio Ambiente.
+2º. Fórmese un expediente para la tramitación del proceso de revisión de la referida norma.
+3º. Créese un Comité Operativo que intervenga en el proceso de revisión de la norma.
+4º. Fíjese como fecha límite para la recepción de antecedentes sobre los contaminantes a normar, el día 30 de abril de 2020. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente, en las Secretarías Regionales Ministeriales del Medio Ambiente, o bien, en formato digital en la casilla electrónica normatermoelectricas@mma.gob.cl, habilitada para tales efectos.
+5º. Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio.
