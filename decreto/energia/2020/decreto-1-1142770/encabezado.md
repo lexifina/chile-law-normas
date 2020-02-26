@@ -1,0 +1,7 @@
+OTORGA A COMPAÑÍA GENERAL DE ELECTRICIDAD S.A., CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA EN LA REGIÓN DEL MAULE, PROVINCIA Y COMUNA DE CAUQUENES
+Núm. 1.- Santiago, 15 de enero de 2020.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 21827/ACC 2450837/DOC 2127071, de 5 de diciembre de 2019; lo dispuesto en tos artículos 11º y 29° del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, y sus modificaciones posteriores, en adelante e indistintamente "Ley General de Servicios Eléctricos"; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la ley Nº 19.880, de 2003, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 21827/ACC 2450837/DOC 2127071, de 5 de diciembre de 2019, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880.
+Decreto:
