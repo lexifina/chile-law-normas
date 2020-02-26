@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense por la Sección Secretaría Documental de este Ministerio de las Culturas, las Artes y el Patrimonio las medidas necesarias para adjuntar un ejemplar de esta resolución totalmente tramitada al expediente de la resolución exenta N° 72, de 2018, de esta Subsecretaría de las Culturas y las Artes.

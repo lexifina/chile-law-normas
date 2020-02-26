@@ -1,0 +1,1 @@
+Artículo quinto: Déjase constancia que, no obstante lo dispuesto en el artículo anterior, lo resuelto en esta resolución entrará en vigencia una vez promulgada y publicada en el Diario Oficial la ley N° 21.205, que modifica en lo pertinente la ley N° 19.928, sobre fomento de la música chilena.
