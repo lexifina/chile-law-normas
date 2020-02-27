@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de enero de 2020, la renuncia voluntaria a doña Paula Andrea García Barría, RUN: 13.643.437-3, al cargo de Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
