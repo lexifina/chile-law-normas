@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 12 de noviembre de 2019, como Gobernador Titular de Última Esperanza, grado 3º EUR en el Escalafón del Servicio de Gobierno Interior, a don Raúl Alexis Suazo Mardones, cédula nacional de identidad Nº 15.657.064-8, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese, el gasto correspondiente, al ítem 21.01.001 del Presupuesto vigente del Servicio de Gobierno Interior.
