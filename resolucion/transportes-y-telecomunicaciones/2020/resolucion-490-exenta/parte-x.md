@@ -1,0 +1,7 @@
+1.- Desígnase como integrante titular para conformar el Panel de Expertos contemplado en la ley Nº 20.378, que crea un Subsidio Nacional para el Transporte Público Remunerado de Pasajeros, a partir de los candidatos propuestos por los Decanos de las Facultades de Ingeniería y de las Facultades de Economía y Administración de las universidades que se encuentran acreditadas, al siguiente profesional:
+Don Jorge Ernesto Hermann Anguita, por un período de seis años.
+2.- Desígnase como integrante suplente para conformar el Panel de Expertos contemplado en la ley Nº 20.378, que crea un Subsidio Nacional para el Transporte Público Remunerado de Pasajeros, a partir de los candidatos propuestos por los Decanos de las Facultades de Ingeniería y de las Facultades de Economía y Administración de las universidades que se encuentran acreditadas, al siguiente profesional:
+Don Luis Ignacio Rizzi Campanella, por un período de seis años.
+3.- Establézcase como fecha de asunción del cargo del miembro integrante titular y miembro integrante suplente del Panel de Expertos contemplado en la ley Nº 20.378, designados en la presente resolución exenta, a partir de la notificación del presente acto administrativo por parte del Secretario Abogado del Panel de Expertos.
+4.- Remítase el presente acto administrativo a la Contraloría General de la República, junto a los antecedentes que le sirven de fundamento, para los efectos de registro.
+5.- Infórmese a través de la página web del Ministerio de Transportes y Telecomunicaciones.
