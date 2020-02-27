@@ -1,0 +1,1 @@
+Artículo único: Para los efectos de lo previsto en el artículo 7° de la resolución citada en la letra e) de los Vistos, defínanse las horas cargadas para el año 2020 como aquellos períodos de 60 minutos comprendidos entre las 12:00 horas y las 12:59 horas de todos los días de la semana.
