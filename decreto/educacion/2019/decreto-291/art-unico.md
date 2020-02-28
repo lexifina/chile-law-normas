@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 3 de septiembre de 2019, la renuncia voluntaria presentada por doña Sol Anunziata Serrano Pérez, RUN N° 6.372.647-8, como representante del Presidente de la República ante el Consejo Superior de la Universidad de Aysén.
