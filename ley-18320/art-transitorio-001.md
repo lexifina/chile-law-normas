@@ -1,1 +1,0 @@
-ARTICULO 1° Lo dispuesto en el artículo único permanente de esta ley no será aplicable a los períodos tributarios que tengan bajo examen o verificación los contribuyentes cuya situación tributaria está siendo objeto de revisión por el Servicio de Impuestos Internos a la fecha de vigencia de esta ley.
