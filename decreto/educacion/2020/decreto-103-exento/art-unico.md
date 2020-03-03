@@ -1,0 +1,1 @@
+Artículo único: Delégase en la Directora de Educación Pública, la facultad de suscribir "Por Orden de la Ministra de Educación" los Planes de Transición y los Convenios de Ejecución, a los que se refiere el párrafo 6º transitorio de la ley Nº 21.040 .
