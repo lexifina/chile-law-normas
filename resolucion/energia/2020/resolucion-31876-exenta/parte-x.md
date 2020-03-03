@@ -1,0 +1,2 @@
+1° A contar de la fecha del presente acto administrativo, apruébese el Pliego Técnico RPTD N° 17 "Sistema de Gestión de Integridad de Instalaciones Eléctricas", el cual establece los requisitos del SGIIE que deberán cumplir las Empresas de producción, transformación, transporte, prestación de servicios complementarios, sistemas de almacenamiento y distribución de energía eléctrica.
+2° La aplicación de la instrucción general, señalada en el Resuelvo 1° de la presente resolución, comenzará a regir a partir de su fecha de publicación en el Diario Oficial.
