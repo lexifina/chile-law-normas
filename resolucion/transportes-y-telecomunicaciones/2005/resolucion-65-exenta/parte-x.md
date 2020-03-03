@@ -48,18 +48,19 @@ REGRESO Ruta 5 Sur-Av. O'Higgins-Av. Schleyer-
 Pedro Aguirre Cerda-Av. Collín-Sargento
 Aldea-Terminal
 3. Servicio Rural Norte
-Recorrido Chillán-San Carlos -San Fabián (Ruta 5 Sur)
-SALIDA Terminal-Av. Arturo Prat-Sargento
-Aldea-Bulnes-Av. O'Higgins-Ruta 5 Sur.
-REGRESO Ruta 5 Sur -Av. O'Higgins-Gamero-Isabel
-Riquelme-Av. Arturo Prat-Terminal.
-4. Servicio Rural Nor Poniente
-Recorrido Chillán-Ninhue-Quirihue-Cobquecura (Ruta 5 Sur)
-SALIDA Terminal-Sargento Aldea-Gamero-Av.
-O'Higgins- Ruta 5 Sur.
-REGRESO Ruta 5 Sur-Av. O'Higgins-Gamero-Av.
-Argentina-Av. Collín-Sargento Aldea-
+Recorrido Chillán - San Carlos - San Fabián (Ruta 5 Sur)
+SALIDA Terminal - Av. Arturo Prat -Sargento Aldea -
+Bulnes -Av. O'Higgins - Ruta 5 Sur.
+REGRESO Ruta 5 Sur - Av. O'Higgins - Itata - Rosas -
+Gamero - Isabel Riquelme - Av. Arturo Prat -
 Terminal.
+4. Servicio Rural Nor Poniente.
+Recorrido Chillán - Ninhue - Quirihue - Cobquecura (Ruta 5 Sur).
+SALIDA Terminal - Sargento Aldea - Gamero -
+Av. O'Higgins - Ruta 5 Sur.
+REGRESO Ruta 5 Sur - Av. O'Higgins - Itata - Rosas -
+Gamero - Av. Argentina - Av. Collín -
+Sargento Aldea - Terminal.
 5. Servicio Rural Poniente
 Recorrido Chillán-Quinchamalí-Confluencia-Tomé (Ruta N-
 66-0)
@@ -202,16 +203,16 @@ Chilena-Luis del Fierro-21 de Mayo-
 Uruguay-Av. Brasil-Av. Arturo Prat-Av.
 Argentina-Av. Francisco Ramírez-
 Terminal
-2) Servicio Rural Norte
-2.a) Recorrido Chillán-San Carlos-San Fabián (Ruta
-5 Sur)
-SALIDA Terminal-Av. Hernando de Magallanes-Av.
-Coihueco-Diego Portales-Av. Argentina-
-Constitución-Sargento Aldea-Bulnes-Av.
-O'Higgins-Ruta 5 Sur.
-REGRESO Ruta 5 Sur-Av. O'Higgins-Gamero-Isabel
-Riquelme-El Roble-Av. Argentina-Av.
-Francisco Ramírez-Terminal.
+2) Servicio Rural Norte 2.a) Recorrido Chillán - San Carlos - San Fabián (Ruta 5 Sur).
+SALIDA Terminal - Av. Hernando de Magallanes -
+Av. Coihueco - Diego Portales -
+Av. Argentina - Constitución -
+Sargento Aldea - Bulnes -
+Av. O'Higgins - Ruta 5 Sur.
+REGRESO Ruta 5 Sur - Av. O'Higgins - Itata -
+Rosas - Gamero - Isabel Riquelme -
+El Roble - Av. Argentina -
+Av. Francisco Ramírez - Terminal
 3) Servicio Rural Nor Oriente
 3.a) Recorrido Chillán-Coihueco (Ruta N-49)
 SALIDA Terminal-Av. Hernando de Magallanes-Av.
@@ -249,6 +250,11 @@ Río Viejo-Ruta N- 55 (Camino a Pinto)
 REGRESO Ruta N-55-Río Viejo-Barros Arana-Av.
 Collín-Av. O'Higgins-Av. Ecuador-
 Terminal.
+4. Servicio con destino Yungay (Ruta N-59-Q)
+SALIDA Terminal - Av. Ecuador - Av. O'Higgins -
+Calle Baquedano- Ruta N-59-Q - Yungay.
+REGRESO Yungay - Ruta N-59-Q - Calle Baquedano -
+Av. O'Higgins- Av. Ecuador - Terminal
 V. TERMINAL DE BUSES CONSTITUCIÓN - BRASIL
 1. Servicio con destino al Norte (Ruta 5 Sur)
 SALIDA Terminal- Av. Brasil-Av. Ecuador-Ruta
