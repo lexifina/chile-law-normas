@@ -1,0 +1,1 @@
+Primero: Fíjanse los siguientes plazos del procedimiento de presentación y evaluación de solicitudes de acceso a los datos del Registro de Información Social, de las universidades estatales y/o privadas, acreditadas institucionalmente y en el área de investigación, en los términos de la ley Nº 20.129, correspondientes al año 2020:

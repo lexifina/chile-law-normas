@@ -1,0 +1,1 @@
+Segundo: Regularízase la presentación de solicitudes realizadas entre el día 2 de enero de 2020 y la fecha de total tramitación de la presente resolución, entendiéndose que dichas solicitudes se tramitarán conforme a los plazos de evaluación y publicación de resultados establecidos para el primer período de presentación de solicitudes fijado en el resuelvo primero precedente.
