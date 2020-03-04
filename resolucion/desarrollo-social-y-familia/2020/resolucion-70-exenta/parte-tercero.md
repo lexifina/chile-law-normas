@@ -1,0 +1,1 @@
+Tercero: Establécese que la Comisión Evaluadora a que se refiere el número 2., del numeral III, del resuelvo primero, de la resolución exenta Nº 412, de 2019, de la Subsecretaría de Evaluación Social, únicamente evaluará las solicitudes de acceso al RIS presentadas dentro de los plazos establecidos para la presentación de las mismas.
