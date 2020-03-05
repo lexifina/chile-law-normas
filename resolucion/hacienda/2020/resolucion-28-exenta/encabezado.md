@@ -1,0 +1,2 @@
+AUTORIZA AL NOTARIO PÚBLICO DE CAUQUENES, SR. JOSÉ ANTONIO MARTÍNEZ DEMANDES, PARA EMITIR BOLETAS DE HONORARIOS ELECTRÓNICAS, EN LA FORMA QUE INDICA
+Extracto de resolución exenta del Servicio de Impuestos Internos N° 28, de 28 de febrero de 2020, que establece:
