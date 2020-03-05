@@ -1,0 +1,3 @@
+ARTÍCULO TRANSITORIO
+Artículo único transitorio. Los requisitos establecidos en el presente reglamento y en respectivos pliegos de normas técnicas serán exigibles a las Instalaciones de Consumo de Energía Eléctrica que sean declaradas a la Superintendencia con posterioridad a la fecha de entrada en vigencia del respectivo pliego de norma técnica, con excepción de las nuevas instalaciones que cuenten con permiso de edificación anterior a la entrada en vigencia de los respectivos pliegos de normas técnicas.
+Las modificaciones a las Instalaciones de Consumo de Energía Eléctrica, que se realicen con posterioridad a la entrada en vigencia del presente reglamento, quedarán sujetas a las disposiciones de los respectivos pliegos de normas técnicas que se encuentren vigentes.
