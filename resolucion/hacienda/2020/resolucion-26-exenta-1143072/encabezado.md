@@ -1,0 +1,2 @@
+AUTORIZA AL NOTARIO PÚBLICO DE ANTOFAGASTA, SR. GONZALO MARTÍN HURTADO PERALTA, PARA EMITIR BOLETAS DE HONORARIOS ELECTRÓNICAS, EN LA FORMA QUE INDICA
+Extracto de resolución exenta del Servicio de Impuestos Internos N° 26, de 28 de febrero de 2020, que establece:
