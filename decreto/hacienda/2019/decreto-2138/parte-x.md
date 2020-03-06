@@ -1,0 +1,2 @@
+1.- Desígnase, a contar del 29 de diciembre de 2019, a doña Rosanna María Assunta Costa Costa, RUT N° 7.234.724-2, en el cargo de consejera del Consejo del Banco Central de Chile, por el término de 10 años.
+2.- Establézcase que, por razones impostergables de buen servicio, la persona que se designa asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
