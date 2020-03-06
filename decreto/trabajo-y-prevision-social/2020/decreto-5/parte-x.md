@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 10 de febrero de 2020, la renuncia voluntaria presentada por don Mauricio Peñaloza Cifuentes, RUN 10.545.922-K, al cargo de Director del Trabajo, grado 1° de la escala de remuneraciones del decreto ley N° 3.551, de 1980, Jefe Superior del Servicio.
+2° Déjese establecido que don Mauricio Peñaloza Cifuentes no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
