@@ -1,0 +1,1 @@
+Artículo primero: Reemplácese el artículo primero de la resolución exenta Nº 182 , de 8 de enero de 2020, incorporándose un número 3, quedando el listado contenido en dicho artículo en la forma que sigue:
