@@ -1,0 +1,1 @@
+Artículo segundo: Reemplácese el artículo segundo de la resolución exenta Nº 182 , de 8 de enero de 2020, eliminándose el numeral 1º del listado, quedando el cuadro contenido en dicho artículo en la forma que sigue:
