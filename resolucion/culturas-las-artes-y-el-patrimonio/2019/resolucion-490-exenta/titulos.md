@@ -1,0 +1,1 @@
+Artículo primero: Apruébese el Reglamento Interno del Consejo Regional de las Culturas, las Artes y el Patrimonio de la Región del Maule, aprobado con fecha 20 de marzo de 2019, en sesión ordinaria Nº 1, cuyo texto es el siguiente: REGLAMENTO INTERNO CONSEJO REGIONAL DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO, REGIÓN DEL MAULE MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO
