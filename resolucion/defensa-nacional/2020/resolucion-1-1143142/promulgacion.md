@@ -1,0 +1,1 @@
+Valparaíso, 21 de febrero de 2020.- Por orden del Sr. Director General, René Rojas Cabrejos, Capitán de Navío, Subdirector.- Jorge Arancibia Simken, Capitán de Corbeta JT, Jefe Depto. Jurídico Subrogante.
