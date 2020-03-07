@@ -1,0 +1,1 @@
+Artículo quinto: Certifíquese, por parte de esta Secretaría Regional Ministerial, el domicilio de las personas individualizadas en el artículo primero, para efectos de practicar la notificación ordenada en el artículo sexto de esta resolución.
