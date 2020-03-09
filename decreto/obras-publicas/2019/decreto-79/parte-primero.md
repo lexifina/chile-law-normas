@@ -1,0 +1,1 @@
+Primero: Desígnese, por un período de dos años, a contar del 15 de marzo de 2019, a don Erwin Hahn Huber, Cédula Nacional de Identidad número 5.994.212-3, Ingeniero Civil, como Director Suplente de la sociedad "Fondo de Infraestructura S.A.", conforme a lo indicado el inciso tercero del artículo 18 en concordancia con la letra a) del artículo 15 , ambos, de la ley Nº 21.082 .
