@@ -1,0 +1,9 @@
+DELEGA FACULTADES EN FUNCIONARIO QUE INDICA
+Núm. 6 exenta.- Santiago, 9 de enero de 2020.
+Vistos:
+El DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; la ley N° 21.067, que crea la Defensoría de los Derechos de la Niñez y el decreto supremo N° 8, de fecha 23 de abril de 2018, del Ministerio Secretaría General de la Presidencia, publicado en el Diario Oficial el 23 de junio de 2018, que designa a doña Patricia Alejandra Muñoz García como Defensora de la Niñez, Directora y representante legal de la institución,
+Considerandos:
+1° Que la delegación de facultades es una institución contemplada en la ley cuya finalidad es permitir una gestión eficiente y eficaz de los órganos de la Administración del Estado, en virtud de la cual, es posible delegar el ejercicio de las atribuciones y facultades propias que se encuentra dotado, en razón de su cargo, el Jefe del Servicio, mecanismo que deberá efectuarse de forma parcial, sobre materias específicas y en funcionarios de su dependencia.
+2° Que es necesario agilizar los procedimientos administrativos de la Defensoría de los Derechos de la Niñez, dando cumplimiento a los principios de economía procedimental y eficiencia contemplados en la Ley de Bases Generales de la Administración del Estado.
+3° Que, para dar cumplimiento a lo anterior, es preciso delegar ciertas facultades entregadas por ley al/la Defensor/a de la Niñez, en algunos de los funcionarios de la Defensoría de los Derechos de la Niñez que se indican.
+Resuelvo:
