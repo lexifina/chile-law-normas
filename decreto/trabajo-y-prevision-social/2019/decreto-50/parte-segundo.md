@@ -1,0 +1,1 @@
+Segundo: Por razones impostergables de buen servicio, la persona nombrada en el cargo asumirá sus funciones el día jueves 3 de octubre de 2019, sin esperar la total tramitación del presente decreto supremo, de conformidad con lo dispuesto por el artículo 16 de la ley Nº 18.834.
