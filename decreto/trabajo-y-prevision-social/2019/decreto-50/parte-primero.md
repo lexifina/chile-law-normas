@@ -1,0 +1,1 @@
+Primero: Nómbrese, a contar del jueves 3 de octubre de 2019, a don Fernando Edmundo Gebhard Vásquez, cédula de identidad Nº 10.865.997-1, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, en grado 5 de la EUS, Planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Puerto Montt.
