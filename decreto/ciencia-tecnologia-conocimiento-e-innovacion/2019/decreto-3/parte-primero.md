@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 5 de noviembre de 2019, a doña Paulina Assmann Segura, cédula de identidad Nº 19.520.498-5, licenciada en física, como Secretaria Regional Ministerial de la Región del Biobío, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
