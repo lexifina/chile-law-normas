@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 3 de diciembre de 2019, a doña María José Escobar Silva, cédula de identidad Nº 13.190.935-7, ingeniera civil electrónica, como Secretaria Regional Ministerial de la Región de Valparaíso, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
