@@ -1,0 +1,7 @@
+1.- Desígnase en comisión de servicio en el extranjero entre los días 2 y 3, de agosto de 2019, ambas fechas inclusive, al Ministro de Agricultura, don José Antonio Walker Prieto, cédula de identidad N° 8.249.475-8, ya individualizado, para que viaje a la ciudad de Buenos Aires, Argentina, y participe del acto inaugural de la exposición individualizada en el primer considerando.
+2.- Durante el desempeño de la comisión de servicio que por el presente instrumento se ordena, el Ministro de Agricultura José Antonio Walker Prieto, conservará el derecho a percibir el total de sus remuneraciones en moneda nacional, con cargo a la Subsecretaría de Agricultura.
+3.- Por razones impostergables de buen servicio, la comisión que por este decreto se dispone deberá iniciarse en la fecha antes señalada, sin esperar la total tramitación del presente instrumento.
+4.- De acuerdo con lo establecido en el artículo 1° del decreto N° 705, de 2016, del Ministerio de Hacienda, el Sr. Ministro tiene derecho a pasajes aéreos, seguros de viaje y viático, correspondiente a 1 día al 100%, y 1 día al 40%, a razón de US $70 (setenta dólares americanos) diarios, los que serán incrementados en la forma establecida en el decreto N°275 de 2017, del Ministerio de Relaciones Exteriores, de acuerdo con el siguiente detalle:
+5.- Impútese el gasto que irrogue el presente decreto al presupuesto vigente de la Subsecretaría de Agricultura, como se indica:
+Viáticos: Subtítulo 21, Ítem 01, Asignación 004.
+Pasajes aéreos, traslados y seguro de viaje: Subtítulo 22, Ítem 08, Asignación 007.
