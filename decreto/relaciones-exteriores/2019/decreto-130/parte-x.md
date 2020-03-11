@@ -1,0 +1,3 @@
+1. Cese el señor Jorge Tagle Canelo (RUN Nº 6.544.982-K) Embajador 1ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores, de prestar servicios como Embajador de Chile ante el Gobierno de España, a contar del 1 de septiembre de 2019.
+2. La persona indicada continuará rindiendo la fianza establecida en el artículo 68, del decreto Nº 2.421 citado en los Vistos, y permanecerá en la Planta "A" Presupuesto en Moneda Extranjera.
+3. Por razones impostergables de buen servicio, la persona antes individualizada cesará funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
