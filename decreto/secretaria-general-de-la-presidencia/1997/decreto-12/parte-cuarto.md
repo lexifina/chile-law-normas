@@ -4,4 +4,4 @@ Artículo cuarto: El Consejo de Auditoría Interna General de Gobierno estará i
 3) El (La) Director(a) de Presupuestos o quien lo reemplace.
 4) Jorge Vio Niemeyer.
 5) José Monsalve Assef.
-6) José Tomás Ruiz-Tagle.
+6) Carlos Ríos Canales.
