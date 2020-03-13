@@ -1,0 +1,1 @@
+Segundo: Regularízase el uso de consideraciones ii y iii aprobadas en el numeral 1 del artículo precedente, utilizadas con anterioridad a la total tramitación de este acto, para el cálculo de la Calificación Socioeconómica a que alude el artículo 33 del decreto supremo Nº 22, de 2015 , del Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
