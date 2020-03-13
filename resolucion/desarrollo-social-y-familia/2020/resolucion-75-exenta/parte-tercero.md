@@ -1,0 +1,1 @@
+Tercero: Déjase establecido que, en todo lo no modificado por el presente acto administrativo, rige íntegramente la resolución exenta Nº 68, de fecha 12 de febrero de 2018, de la Subsecretaría de Evaluación Social.
