@@ -1,0 +1,1 @@
+Nómbrase, a contar del 26 de noviembre de 2019, como Subsecretario para las Fuerzas Armadas al Sr. Alfonso Guillermo Vargas Lyng, RUN Nº 4.388.244-9, grado C en la EUS, quien por razones impostergables del servicio deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
