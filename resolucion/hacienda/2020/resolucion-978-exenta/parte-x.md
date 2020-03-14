@@ -1,0 +1,2 @@
+Mediante resolución exenta Nº 978, de fecha 9 de marzo de 2020, del Director Nacional de Aduanas, se exime de la presentación de la prueba de origen a las mercancías originarias importadas por Operadores Económicos Autorizados certificados en su actividad de importación, al amparo del trato arancelario preferencial establecido por los acuerdos que señala, modificando el Compendio de Normas Aduaneras.
+El texto íntegro de esta resolución se encuentra publicado en el sitio web del Servicio Nacional de Aduanas (www.aduana.cl).-
