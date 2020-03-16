@@ -1,0 +1,1 @@
+Artículo quinto: Derógase a partir de la entrada en vigencia de la presente resolución, esto es, a partir de su publicación en el Diario Oficial, la resolución exenta Nº 231, de 2014 y sus modificaciones dispuestas por las resoluciones exentas Nº 6, de 2015 , y Nº 73, de 2017 , todas del Instituto Nacional de Propiedad Industrial.
