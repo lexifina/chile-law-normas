@@ -1,0 +1,1 @@
+Por resolución exenta Nº 57, de 14 de febrero de 2020, el Director Nacional del Instituto de Previsión Social, dispone el pago de la quincuagésima cuarta emisión de otorgamiento del Aporte Único de carácter reparatorio ley Nº 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.-
