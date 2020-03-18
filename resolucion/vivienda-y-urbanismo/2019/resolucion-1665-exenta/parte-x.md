@@ -1,6 +1,39 @@
 1. Llámase a postulación para el otorgamiento de subsidios correspondientes al Capítulo Tercero: Proyectos para Condominios de Viviendas, del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016, a Condominios de Viviendas Económicas calificados como objeto de atención del programa, según lo establecido en el Artículo 4º, Condominios Objeto del Programa, letra b), del citado reglamento, que se encuentren emplazados en las regiones de Antofagasta, Valparaíso, Los Ríos y Metropolitana, y consideren obras correspondientes a Mejoramiento de Bienes Comunes y/o Ampliación de la Vivienda en Copropiedad.
 2. Los plazos correspondientes a los procesos y fases de postulación y selección de este llamado, serán los siguientes:
-.
+Hitos Responsable Fecha inicial Fecha final
+del proceso
+Definición SEREMI Publicación 28-08-2019
+de factores MINVU Llamado
+regionales
+de selección
+Certifica- SEREMI Publicación 28-08-2019
+ción de MINVU Llamado
+Condominios
+Económicos
+Digitación EP 29-08-2019 11-09-2019
+de las pos-
+tulaciones
+Habilita- SERVIU- 12-09-2019 11-10-2019
+ción de las SEREMI
+postulacio- MINVU
+nes
+Comunica- SEREMI 14-10-2019 16-10-2019
+ción de MINVU
+resultados
+etapa de
+Habilita-
+ción
+Presenta- EP 17-10-2019 18-10-2019
+ción de
+los
+Proyectos
+Revisión y SERVIU 21-10-2019 17-01-2020
+Califica-
+ción de los
+Proyectos
+Selección MINVU Fecha de 31-03-2020
+de benefi- Calificación
+ciarios de Proyectos
 3. La condición de Condominio objeto de atención del programa, será acreditada por la Seremi Minvu correspondiente, en atención a los requisitos señalados en el artículo 89, numeral 2, del DS Nº 27 (V. y U.), de 2016.
 Adicionalmente, de acuerdo a la facultad establecida en el Artículo 24 del D.S. Nº 27 (V. y U.), de 2016, mediante el Sistema informático de Certificación de Copropiedades dispuesto por el Ministerio de Vivienda y Urbanismo, se solicitarán antecedentes dirigidos a identificar las características generales del conjunto habitacional y la copropiedad; el diagnóstico físico constructivo, a fin de establecer los niveles de deterioro existentes en los bienes comunes y el diagnóstico socio-jurídico, que tiene por objeto identificar la existencia de los órganos de administración de la copropiedad y las características organizativas entre copropietarios y residentes.
 Las certificaciones otorgadas según lo establecido mediante la resolución Nº 3.326 (V. y U.), de fecha 1 de junio de 2018, se considerarán válidas para el presente llamado siempre que los antecedentes sean ingresados en el Sistema informático de Certificación de Copropiedades dispuesto por el Ministerio de Vivienda y Urbanismo.
@@ -26,10 +59,10 @@ b) El proceso de Revisión y Calificación de Proyectos descrito en el Artículo
 Los factores regionales de selección, correspondientes al 40% de la ponderación, deberán ser establecidos mediante resolución del Seremi, en el plazo indicado en el resuelvo 2º de la presente resolución.
 9. Los recursos disponibles para efectuar la selección de proyectos serán los siguientes:
 Regiones Monto (UF)
-Antofagasta 15.000
-Valparaíso 40.000
-Los Ríos 11.500
-Región Metropolitana 143.417
-Total 209.917
+Antofagasta 16.752,98
+Valparaíso 45.130,86
+Región Metropolitana 121.914,32
+Los Ríos 12.172,86
+Total 195.971,02
 La Subsecretaría de Vivienda y Urbanismo, mediante resoluciones, podrá reasignar estos recursos entre regiones a fin de garantizar la completa asignación de los subsidios del presente llamado.
 10. Los subsidios que se otorguen conforme al presente llamado, se imputarán a los recursos dispuestos en 2019 para las regiones de Antofagasta, Atacama, Valparaíso, Los Ríos y Región Metropolitana, en el Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.), de 2016.
