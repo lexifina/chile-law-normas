@@ -1,4 +1,4 @@
-1. Acógese la reclamación interpuesta en favor de los proyectos que se singularizan a continuación, y que complementan las nóminas de proyectos seleccionados, aprobados por región mediante las resoluciones exentas N° 1.974 , y N° 2.340 , ambas de Vivienda y Urbanismo, de 2019:
+1. Acógese la reclamación interpuesta en favor de los proyectos que se singularizan a continuación, y que complementan las nóminas de proyectos seleccionados, aprobados por región mediante las resoluciones exentas N° 1.974, y N° 2.340, ambas de Vivienda y Urbanismo, de 2019:
 .
 2. Acógese la reclamación interpuesta en favor de los proyectos que se singularizan a continuación y que pasan a formar parte de la lista de espera, de acuerdo a la región o a la división de comunas, según corresponda:
 .
