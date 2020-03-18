@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial, diario de mayor circulación en la comuna y la página web municipal (www.limache.cl) y archívese.- Daniel Morales Espíndola, Alcalde de la Comuna de Limache.- José Fernández Gómez, Secretario Municipal.
