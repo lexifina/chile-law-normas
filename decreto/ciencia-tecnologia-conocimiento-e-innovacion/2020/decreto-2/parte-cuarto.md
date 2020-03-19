@@ -1,0 +1,1 @@
+Artículo cuarto: Corresponderá al Presidente o Presidenta del Consejo designar al consejero o consejera que lo subrogará con las mismas facultades, en caso de ausentarse temporalmente del cargo o no asistir a alguna sesión.
