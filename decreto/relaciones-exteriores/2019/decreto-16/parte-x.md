@@ -1,0 +1,5 @@
+1. Contrátese a la señora Camila Constanza García Pérez (RUN N° 17.084.302-9), a contar del 1 de marzo de 2019, y mientras sean necesarios sus servicios, siempre que no excedan del 31 de diciembre de 2019, como Agregado, asimilada a 6ª Categoría Exterior, para que preste funciones en el área de ciencia y tecnología en la Embajada de Chile en Estados Unidos.
+2. El Ministerio de Relaciones Exteriores, podrá poner término anticipado al presente contrato, si los servicios de la persona indicada dejan de ser necesarios.
+3. Por razones impostergables de buen servicio, la persona antes individualizada, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+4. Exceptúase a la señora García Pérez del requisito de ingreso establecido en la letra d) del artículo 12 del DFL N° 33 citado en los vistos.
+Impútese el gasto que corresponda a los subtítulos 21-02-001, 21-04-001 y 22-08-007; del presupuesto corriente en moneda extranjera convertida a dólares el Ministerio de Relaciones Exteriores, del año presupuestario vigente.
