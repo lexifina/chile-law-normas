@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Ministerio de Ciencia, Tecnología, Conocimiento e Innovación dispondrá de la infraestructura y del equipo técnico y humano necesario para el adecuado funcionamiento del Consejo.

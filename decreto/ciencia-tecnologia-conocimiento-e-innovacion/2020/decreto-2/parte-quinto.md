@@ -1,0 +1,2 @@
+Artículo quinto: El Consejo contará con una Secretaría Ejecutiva, que servirá de instancia de comunicación y coordinación con los organismos públicos y privados relacionados con el tema y será responsable del cumplimiento de la agenda de trabajo del Consejo, así como del registro y sistematización de sus audiencias y deliberaciones.
+Corresponderá al Presidente o Presidenta del Consejo designar al Secretario Ejecutivo.
