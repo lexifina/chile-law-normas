@@ -1,0 +1,3 @@
+Artículo segundo: El Consejo está integrado por ocho personas calificadas, ajenas a la Administración Central del Estado, las que deberán contar con reconocidos méritos en el área de la academia, ciencia, tecnología y de la innovación de base científico-tecnológica, los que serán designados por el Presidente o Presidenta de la República. Lo integrará, además el Ministro o Ministra de Ciencia, Tecnología, Conocimiento e Innovación.
+La integración del Consejo Asesor deberá ser plural y equilibrada, con una adecuada representación de las regiones, de género y de las diversas disciplinas, enfoques y competencias en las áreas del saber.
+Los miembros del Consejo ejercerán sus funciones ad-honorem y su desempeño no implicará la creación de un cargo público.
