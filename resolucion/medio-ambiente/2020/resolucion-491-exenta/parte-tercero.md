@@ -1,0 +1,1 @@
+Tercero: Vigencia. Estas instrucciones permanecerán vigentes desde el día 19 de marzo de 2020, hasta que el Jefe de Servicio lo informe a través de los mecanismos indicados en el resuelvo segundo anterior. Lo anterior, sin perjuicio de las instrucciones específicas que fueron ya entregadas anteriormente para días previos.
