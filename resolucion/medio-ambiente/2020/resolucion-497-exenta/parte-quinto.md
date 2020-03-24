@@ -1,0 +1,1 @@
+Quinto: Vigencia. Estas instrucciones permanecerán vigentes desde su publicación en el Diario Oficial y hasta que el Superintendente del Medio Ambiente así lo determine, lo cual será comunicado mediante la dictación del respetivo acto administrativo.
