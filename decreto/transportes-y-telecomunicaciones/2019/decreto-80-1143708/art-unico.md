@@ -1,0 +1,1 @@
+Artículo único: Reemplázase en los numerales 1° y 2° de la parte decisoria del decreto N° 120, del 13 de diciembre de 2004, del Ministerio de Transportes y Telecomunicaciones , la referencia al kilómetro "142,8" por el kilómetro "143,0".
