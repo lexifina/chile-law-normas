@@ -53,7 +53,7 @@ c) Conexión eléctrica a red pública: hasta 60 UF.
 d) Acondicionamiento térmico y Eficiencia Energética: hasta 120 UF.
 27. En complemento a lo establecido en la resolución exenta N° 3.129 (V. y U.), citada en el visto d) de la presente resolución, los proyectos que se presenten a evaluación del Serviu, deberán cumplir con lo indicado en el Documento "Estándares de Eficiencia Energética Llamado Especial DS N°10 - 2018", anexado a la presente resolución.
 De los recursos disponibles
-28. Los recursos involucrados para la selección de postulantes al presente Llamado, ascienden a un total de 47.802 UF.
+28. Los recursos involucrados para la selección de postulantes al presente Llamado, ascienden a un total de 27.500,32 UF.
 .
 29. Los recursos indicados en el cuadro anterior, podrán disminuir o aumentar con cargo a los recursos asignados para el Programa de Habitabilidad Rural del año 2019, por resolución del Ministro de Vivienda y Urbanismo, como también podrá determinarse su redistribución por tipología de proyecto de acuerdo a la necesidad de la región.
 30. El número de postulantes seleccionados en la región, alcanzará hasta el número de subsidios susceptibles de financiar, incluidos los respectivos servicios de asistencia técnica y fiscalización técnica de obras.
