@@ -1,0 +1,1 @@
+Primero: Suspéndanse, a contar del 23 de marzo de 2020 y hasta el 31 de marzo de 2020, ambas fechas inclusive, la totalidad de los procedimientos administrativos sancionatorios seguidos ante la Superintendencia del Medio Ambiente.
