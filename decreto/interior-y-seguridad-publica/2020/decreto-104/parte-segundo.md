@@ -68,9 +68,9 @@ RUN 8.377.850-4
 REGIÓN DE LA ARAUCANÍA
 Institución Ejército
 Grado General de Brigada
-Apellidos MERICQ Guila
-Nombre Patricio
-RUN 7.689.765-4
+Apellidos SEPÚLVEDA Díaz
+Nombre Luis
+RUN 8.858.558-5
 REGIÓN DE LOS RÍOS
 Institución Ejército
 Grado General de Brigada
