@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del artículo 129 de este cuerpo constitucional.
+Santiago, 25 de marzo de 2020.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Ward Edwards, Ministro Secretario General de la Presidencia.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Juan José Ossa Santa Cruz, Subsecretario General de la Presidencia.
