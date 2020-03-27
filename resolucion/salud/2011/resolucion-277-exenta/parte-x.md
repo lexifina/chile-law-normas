@@ -549,6 +549,14 @@ Para efectos del pago de las prestaciones de consulta médica electiva y consult
 Es la atención profesional otorgada por el médico a un paciente en su Consultorio Privado o en un local destinado para estos efectos en un Hospital, Clínica o Centro de Salud, debiendo cumplir con los requisitos establecidos en la Resolución Exenta que regula el procedimiento de suscripción de convenios para la Modalidad de libre elección y con las presentes normas.
 Esta prestación incluye anamnesis, examen físico, diagnóstico, indicación terapéutica, solicitud de exámenes, siendo responsabilidad del prestador, la calidad y veracidad de la información en ella contenida. Las atenciones y sus fechas deberán registrarse siempre en una Ficha Clínica. En caso de no cumplirse este requisito, el Fondo tendrá las prestaciones por no efectuadas.
 Algunos procedimientos mínimos y habituales, como la esfigmomanometría, otoscopía, registro pondoestatural y otros que se efectúen durante una consulta médica, se entenderán incluidos en ella.
+Durante periodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud por el Covid-19, las siguientes consultas médicas podrán ser realizadas en forma remota manteniendo registro de estas prestaciones en los mismos términos que una atención presencial, a través de tecnologías de la información y telecomunicaciones entre un paciente y un médico que se encuentran en lugares geográficos distintos y que pueden interactuar entre sí en tiempo real (sincrónica).
+Los códigos autorizados para atenciones remotas a partir de la primera consulta son:
+.
+Además se autorizan los siguientes códigos para consultas de seguimiento y/o control, siempre y cuando el profesional conozca o tenga acceso al historial clínico del paciente.
+.
+Así mismo, el prestador es responsable de que la prestación se realice en un ambiente privado y dedicado exclusivamente para ello. Queda prohibido realizarla en lugares de acceso público donde la privacidad del beneficiario se pueda ver comprometida.
+El prestador es responsable de que la prestación sea realizada por el profesional seleccionado por el beneficiario personalmente. En caso de alguna modificación de quien realice la prestación, esta deberá ser informada al beneficiario quien optará por aprobar o rechazar dicho cambio.
+El prestador debe tomar todas las medidas de seguridad de la información para que esta interacción directa médico beneficiario se realice de forma segura cuidando la privacidad de éste y mantener el resguardado y el registro de la ficha clínica (Ley 20.584 Derechos y Deberes del paciente).
 7.1.2 "Especialidad Médica":
 Para efectos de la Modalidad Libre Elección las especialidades médicas deberán ser certificadas, de acuerdo a lo establecido en el numeral 2.3 de esta Normativa.
 7.1.3 "Consulta médica electiva" (cód. 01-01-001):
@@ -1071,6 +1079,12 @@ Subgrupo Códigos
 desarrollo y funciones" cód. 09-02-015 al 09-02-016
 "Evaluación de funciones
 gnosopráctica" cód. 09-02-017 al 09-02-020
+Durante periodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud por el Covid-19, las prestaciones de Psicología podrán ser realizadas en forma remota manteniendo registro de estas prestaciones en los mismos términos que una atención presencial, a través de tecnologías de la información y telecomunicaciones entre un paciente y un profesional psicólogo que se encuentran en lugares geográficos distintos y que pueden interactuar entre sí en tiempo real (sincrónica).
+Los códigos autorizados son:
+.
+Así mismo, el prestador es responsable de que la prestación se realice en un ambiente privado y dedicado exclusivamente para ello. Queda prohibido realizarla en lugares de acceso público donde la privacidad del beneficiario se pueda ver comprometida.
+El prestador es responsable de que la prestación sea realizada por el profesional seleccionado por el beneficiario personalmente. En caso de alguna modificación de quien realice la prestación, esta deberá ser informada al beneficiario quien optará por aprobar o rechazar dicho cambio.
+El prestador debe tomar todas las medidas de seguridad de la información para que esta interacción directa médico beneficiario se realice de forma segura cuidando la privacidad de éste y mantener el resguardado y el registro de la ficha clínica (Ley 20.584 Derechos y Deberes del paciente).
 15.3 Emisión de Órdenes de Atención.
 a) Para la emisión de Bonos deAtención de Salud de prestaciones 0902002 y 0902003 requerirán de una orden emitida por el profesional tratante.
 Se exceptúa de este requisito, la prestación Consulta psicólogo clínico código 09-02-001.
@@ -1088,6 +1102,12 @@ a)Los profesionales que deseen otorgar prestaciones por la Modalidad de Libre El
 b)Las prestaciones de fonoaudiología del grupo 13 subgrupo 03 se otorgarán sólo en consultas, y no tendrán recargo horario.
 c)Deberá llevarse un registro clínico por cada paciente, en el que constarán las prestaciones efectuadas y las fechas en que se otorgaron, así como el diagnóstico y la individualización del médico que indicó el tratamiento.
 d)Asimismo podrán inscribirse para efectuar y cobrar exámenes diagnósticos del grupo 13 subgrupo 01 procedimientos de otorrinolaringología códigos 13-01-008, 13-01-009, 13-01-010, 13-01-011, 13-01-012, 13-01-015,13-01-016, 13-01-017, 13-01-019, 13-01-020, 13-01-021, siempre que dispongan del equipamiento requerido para efectuar las prestaciones.
+e) Durante periodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud, por el Covid-19, las prestaciones de Fonoaudiología podrán ser realizadas en forma remota debiendo mantener los registros estipulados en la letra c) del presente numeral, a través de tecnologías de la información y telecomunicaciones entre un paciente y un profesional Fonoaudiólogo que se encuentran en lugares geográficos distintos y que pueden interactuar entre sí en tiempo real (sincrónica).
+Los códigos autorizados son:
+.
+Así mismo, el prestador es responsable de que la prestación se realice en un ambiente privado y dedicado exclusivamente para ello. Queda prohibido realizarla en lugares de acceso público donde la privacidad del beneficiario se pueda ver comprometida.
+El prestador es responsable de que la prestación sea realizada por el profesional seleccionado por el beneficiario personalmente. En caso de alguna modificación de quien realice la prestación, esta deberá ser informada al beneficiario quien optará por aprobar o rechazar dicho cambio.
+El prestador debe tomar todas las medidas de seguridad de la información para que esta interacción directa médico beneficiario se realice de forma segura cuidando la privacidad de éste y mantener el resguardado y el registro de la ficha clínica (Ley 20.584 Derechos y Deberes del paciente).
 16.2 Emisión de Órdenes de Atención.
 a)Para la emisión de los BAS del Grupo 13 Sub Grupo 03, se requerirá una orden médica extendida por el médico tratante, en cuyo caso se deberá atener estrictamente a la respectiva prescripción médica.
 Dicha prescripción deberá establecer en forma explícita el diagnóstico, el tipo de prestaciones indicadas y el número de sesiones a otorgar. Se exceptúan las prestaciones códigos 13-03-001 y 13-03-002.
@@ -2577,6 +2597,12 @@ solicitará la evaluación y control por profesional
 Nutricionista, en las condiciones antes señaladas.
 a.6 Las prestaciones de nutricionista código 26-02-001, tendrá valor único y no estará afecta a recargo horario, siendo independiente al nivel de inscripción del profesional o entidad que las otorgue.
 a.7 Las entidades y profesionales que efectúen cobros de prestaciones de nutricionista código 26-02-001, deberán disponer del registro de las atenciones otorgadas, para cuando les sea requerido por el Fondo. Para ese efecto, deberán mantenerse registros actualizados de los pacientes en control, con las actividades efectuadas y las fechas respectivas.
+b) Durante periodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud, por el Covid-19, las prestaciones de Nutricionistas podrán ser realizadas en forma remota, manteniendo registro de estas prestaciones en los mismos términos que una atención presencial, a través de tecnologías de la información y telecomunicaciones entre un paciente y un profesional Nutricionista que se encuentran en lugares geográficos distintos y que pueden interactuar entre sí en tiempo real (sincrónica).
+El código autorizado es:
+.
+Así mismo, el prestador es responsable de que la prestación se realice en un ambiente privado y dedicado exclusivamente para ello. Queda prohibido realizarla en lugares de acceso público donde la privacidad del beneficiario se pueda ver comprometida.
+El prestador es responsable de que la prestación sea realizada por el profesional seleccionado por el beneficiario personalmente. En caso de alguna modificación de quien realice la prestación, esta deberá ser informada al beneficiario quien optará por aprobar o rechazar dicho cambio.
+El prestador debe tomar todas las medidas de seguridad de la información para que esta interacción directa médico beneficiario se realice de forma segura cuidando la privacidad de éste y mantener el resguardado y el registro de la ficha clínica (Ley 20.584 Derechos y Deberes del paciente).
 30. INFRACCIONES.
 30.1 Para los efectos del ejercicio de la Modalidad de Libre Elección, de la aplicación del Arancel y de las Normas Técnico Administrativas, constituyen infracciones las siguientes:
 a) Incumplimiento de las normas legales, reglamentarias y arancelarias que rigen la Modalidad de libre elección; y regulan la aplicación de su Arancel, incluyendo en ellas las Resoluciones dictadas por el Ministerio de Salud y publicadas en el Diario Oficial, además de las Instrucciones que dicte el Fondo Nacional de Salud.
