@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIONES Nos 6.383 DE 2013, 7.315 DE 2013 Y 7.316 DE 2013, QUE ESTABLECEN REGULACIONES PARA EL INGRESO DE MATERIAL VEGETAL A CUARENTENA DE POSENTRADA
+Núm. 1.818 exenta.- Santiago, 17 de marzo de 2020.
+Vistos:
+La Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del estado, el decreto ley N° 3.557, de 1980, del Ministerio de Agricultura, sobre Protección Agrícola, el decreto Nº 510, de 2016, del Ministerio de Agricultura, el decreto Nº 112, de 2018, del Ministerio de Agricultura, que designa al Director Nacional del Servicio Agrícola y Ganadero, las resoluciones exentas Nos 3.080 de 2003, 3.815 de 2003, 2.878 de 2004, 6.383 de 2013, 7.315 de 2013 y 7.316 de 2013, todas del Servicio Agrícola y Ganadero, y la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero, en adelante el Servicio o el SAG, es la autoridad encargada de velar por el patrimonio fito y zoosanitario del país, y bajo este marco está facultado para establecer los requisitos fito y zoosanitarios de importación y adoptar las medidas tendientes a evitar la introducción y dispersión en el territorio nacional de plagas y enfermedades que puedan afectar la salud animal y vegetal, las que pueden provenir de mercancías importadas.
+2. Que, las plantas importadas, especialmente las plantas para plantar, son las que representan el mayor riesgo fitosanitario de introducción y dispersión de plagas cuarentenarias.
+3. Que, existen insectos y ácaros considerados plagas cuarentenarias para Chile que son difíciles de detectar visualmente durante las inspecciones, y que pueden venir asociadas al material vegetal de propagación importado.
+4. Que es necesario disminuir o eliminar la presencia de insectos y ácaros asociados a los materiales de propagación que ingresan al país con el fin de reducir el riesgo de ingreso y dispersión de plagas cuarentenarias en el territorio nacional.
+Resuelvo:
