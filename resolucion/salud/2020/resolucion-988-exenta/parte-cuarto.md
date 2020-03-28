@@ -1,0 +1,1 @@
+Cuarto: Fiscalícese por funcionarios de la Secretaría Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins el efectivo cumplimiento de las medidas dispuestas precedentemente.
