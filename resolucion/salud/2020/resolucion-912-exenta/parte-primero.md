@@ -1,0 +1,1 @@
+Primero: Dispóngase la obligatoriedad de la toma del examen para determinar la presencia del coronavirus 2019 a las personas que presenten sintomatología asociada al mismo y sus contactos sospechosos de haber contraído la enfermedad, de acuerdo con la evaluación e indicación del equipo de atención de salud y/o funcionarios de esta Autoridad Sanitaria Regional.

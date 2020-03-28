@@ -1,0 +1,1 @@
+Segundo: Dispóngase la obligatoriedad del aislamiento de las personas que estén infectadas con el nuevo coronavirus 2019, o bien, bajo sospecha de estar infectadas, de tal forma que se procure la contención de la propagación de dicho virus.
