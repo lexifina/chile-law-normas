@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que la anterior medida será aplicable a las iglesias, confesiones e instituciones religiosas de cualquier culto, siendo responsable de su implementación el representante de cada institución religiosa, de acuerdo con sus respectivos estatutos o normativa aplicable.
