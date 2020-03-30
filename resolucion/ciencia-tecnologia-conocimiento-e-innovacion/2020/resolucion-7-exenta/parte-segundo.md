@@ -1,0 +1,1 @@
+Artículo segundo: Instrúyase a la Directora Nacional de la Agencia de Investigación y Desarrollo que deberá informar a esta Cartera de Estado de todos los procesos en los que participe el Comité Técnico Especial o de Emergencia que por este acto se designa.
