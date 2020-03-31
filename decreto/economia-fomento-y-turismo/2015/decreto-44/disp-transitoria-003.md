@@ -1,0 +1,1 @@
+Artículo tercero transitorio: A contar de la entrada en vigencia del presente reglamento, los servicios técnicos dispondrán de seis meses para dar cumplimiento a la certificación establecida en el artículo 25.
