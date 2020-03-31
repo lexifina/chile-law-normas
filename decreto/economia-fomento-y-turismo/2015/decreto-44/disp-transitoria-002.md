@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Los extintores portátiles que hayan sido certificados con anterioridad a la entrada en vigencia del presente reglamento podrán ser comercializados en el territorio nacional solo durante los primeros ciento cincuenta días de entrada en vigencia del presente reglamento.
