@@ -1,0 +1,1 @@
+Artículo primero.- Dentro de tres meses, contados desde la entrada en vigencia de la presente ley, las empresas cuyos trabajadores ya prestan servicios a distancia o teletrabajo deberán ajustarse a los términos que el articulado permanente fija para estas modalidades de trabajo.
