@@ -1,0 +1,2 @@
+Artículo primero: Agrégase un párrafo final al punto 1, denominado "Definición de Metas de trabajo individual periódicas" del artículo segundo de la resolución exenta Nº 318, de 2020, que regula el trabajo remoto excepcional:
+Lo anterior, podrá ser modificado mediante acto administrativo de esta autoridad, definiendo lineamientos específicos respecto de la necesidad de concurrir a las dependencias institucionales.
