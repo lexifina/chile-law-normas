@@ -1,0 +1,1 @@
+Artículo tercero: Las medidas adoptadas en el presente acto administrativo deberán ser estrictamente observadas por todos los funcionarios y funcionarias de Inapi, atendida la envergadura de las causas que la fundan, es decir, su cumplimiento no queda entregado a la mera voluntad de cada servidor, considerando el interés general comprometido.
