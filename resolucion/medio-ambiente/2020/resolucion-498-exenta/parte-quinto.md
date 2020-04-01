@@ -1,0 +1,1 @@
+Quinto. Incumplimiento. La presente resolución deberá cumplirse estrictamente dentro del plazo señalado, entregando toda la información solicitada. Todo incumplimiento constituirá una infracción, en los términos establecidos en la letra e) del artículo 35 de la LOSMA.
