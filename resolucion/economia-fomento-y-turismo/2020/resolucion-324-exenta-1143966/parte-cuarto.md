@@ -1,0 +1,1 @@
+Artículo cuarto: La modalidad de desempeño de trabajo remoto excepcional y la eximencia a los teletrabajadores de concurrir 1 día a Inapi, regirán hasta que esta autoridad no disponga lo contrario mediante acto administrativo.
