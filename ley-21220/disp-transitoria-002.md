@@ -1,0 +1,1 @@
+Artículo segundo.- Esta ley entrará en vigencia el primer día del mes siguiente a su publicación en el Diario Oficial. El reglamento señalado en el artículo 152 quáter M deberá adecuarse a los principios y condiciones de la ley N° 16.744 y dictarse en el plazo de treinta días contado desde la publicación de la presente ley.
