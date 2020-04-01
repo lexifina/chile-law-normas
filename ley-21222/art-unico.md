@@ -1,0 +1,1 @@
+"Artículo único.- Prorrógase por un año la vigencia de todas las licencias de conducir cuyo control corresponda realizar durante el año 2020. Sus titulares podrán realizar el trámite de renovación hasta el día y mes señalado en la licencia vigente, del año 2021.".
