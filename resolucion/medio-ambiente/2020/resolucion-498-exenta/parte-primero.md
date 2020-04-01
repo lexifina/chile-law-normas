@@ -1,0 +1,1 @@
+Primero. Destinatarios. Se aplicará la presente instrucción a todos los Órganos del Estado, Municipalidades, y establecimientos comerciales, que se encuentren regidos por los decretos supremos que se indican en el considerando 5º la presente resolución exenta.

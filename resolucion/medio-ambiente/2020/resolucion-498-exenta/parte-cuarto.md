@@ -1,0 +1,1 @@
+Cuarto. Vigencia y plazo. La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficinal y el plazo para completar el formulario electrónico será hasta el 31 de mayo de 2020.
