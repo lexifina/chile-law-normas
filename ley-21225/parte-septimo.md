@@ -1,0 +1,1 @@
+Artículo séptimo.- Reemplázase en el artículo tercero transitorio de la ley N° 21.174 , que Establece Nuevo Mecanismo de Financiamiento de las Capacidades Estratégicas de la Defensa Nacional, la expresión "seis" por "veinticuatro".
