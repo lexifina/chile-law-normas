@@ -1,0 +1,3 @@
+1º.- Compleméntase el programa de expropiación de los inmuebles necesarios para ejecutar el Proyecto "Mejoramiento Avenida Coliumo", en la comuna de Tomé, Región del Biobío, aprobado mediante decreto exento Nº 34 (V. y U.) de 14 de agosto de 2019 , en el sentido de incorporar el siguiente inmueble, cuyos datos se especifican a continuación:
+2º.- Atendida la incorporación de la superficie del inmueble individualizado anteriormente, modifíquese la superficie aproximada total a expropiar señalada en el Nº 1 del decreto exento Nº 34 (V. y U.) de 2019 por la de 30.268 m2 (treinta mil doscientos sesenta y ocho metros cuadrados).
+3º.- El presente decreto será publicado en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
