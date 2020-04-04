@@ -1,0 +1,1 @@
+Primero: Suspéndase la tramitación de la totalidad de los procedimientos administrativos sancionatorios incoados por la Superintendencia del Medio Ambiente, entre el 1 y el 7 de abril de 2020, ambas fechas inclusive, como medida provisional, en el marco de lo prescrito en el artículo 32 de la ley Nº 19.880.
