@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Raúl Figueroa Salas, Ministro de Educación.- María José Zaldívar Larraín, Ministra del Trabajo y Previsión Social.
+Transcribo para su conocimiento decreto supremo Nº 9, de 16 de marzo de 2020.- Por orden la Subsecretaria de Salud Pública, saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de la División Jurídica, Ministerio de Salud.
