@@ -6,44 +6,40 @@ hayan sido homologados por el Ministerio en los términos
 del número 2º del decreto supremo Nº 54-97, deberán
 entregar a sus adquirentes, junto con cada unidad que
 comercialicen, un Certificado de Homologación Individual
-(en adelante "C.H.I.") que acredite dicha circunstancia
-respecto del vehículo de que se trate, de acuerdo al
-número 5º del decreto Nº 54-97.
-2º Los formularios para C.H.I. serán confeccionados
-por la Casa de Moneda de Chile con las características
-que le señale el Ministerio, el que deberá llevar un
-registro de los documentos que se hayan expendido. Estos
-sólo podrán ser adquiridos por quienes acrediten que
-cuentan con vehículos amparados por un Certificado de
-Homologación dado para el modelo al que pertenecen o por
-el Ministerio, a través del Centro de Control y
-Certificación Vehicular.
-Los formularios a que se refiere el inciso anterior
-serán para uso exclusivo de la firma adquirente y su
-custodia será de su responsabilidad, sin perjuicio que
-ella pueda delegarse en dependientes suyos determinados,
-cuya individualización deberá comunicarse al Centro
-mencionado.
-Los formularios que sean malogrados deberán
-anularse por su responsable con una indicación clara
-puesta en ellos mismos y mantenerse en custodia en
-esas condiciones, incluyéndose su caso en la relación
-mensual correlativa a que se refiere el número 5º del
-decreto supremo Nº 54/97 del Ministerio de Transportes
-y Telecomunicaciones. Si uno o más formularios se
-extraviaren, deberá informarse al Centro con una
-justificación del extravío en las cuarenta y ocho horas
-después de conocido el hecho y, si fuere el caso,
-hacerse la denuncia judicial correspondiente, esto
-sin perjuicio de darse cuenta al Centro en la relación
-mensual correlativa más inmediata. En estos informes
-deberá darse conocimiento de los avances de los
-denuncios judiciales que se hayan hecho según lo
-expresado. En ningún caso podrán mantenerse
-formularios firmados en blanco y deberán ocuparse
-en el orden de su numeración. Lo expuesto no es
-obstáculo para los procesos administrativos o denuncios
-que, por su parte, pueda hacer el Ministerio.
+electrónico (en adelante "C.H.I.") que acredite dicha
+circunstancia respecto del vehículo de que se trate, de
+acuerdo al número 5º del decreto Nº 54-97.
+2º Los C.H.I., deberán cumplir con el formato y con
+las características que defina mediante resolución el
+Ministerio y con la normativa vigente para la emisión de
+documentos con firma electrónica avanzada. En el mismo
+acto administrativo se establecerá, además, el
+procedimiento de autorización para la emisión de C.H.I.,
+por parte de los fabricantes, armadores, importadores
+o sus representantes.
+El Ministerio, a través del Centro de Control y
+Certificación Vehicular, autorizará a los fabricantes,
+armadores, importadores o sus representantes la emisión
+del C.H.I., una vez que se verifique el cumplimiento de
+los formatos y características establecidos en la
+resolución señalada precedentemente. La responsabilidad
+por la correcta emisión del C.H.I. corresponderá al
+fabricante, armador, importador o a sus representantes.
+Cualquier situación anómala en la emisión de un
+C.H.I., cualquiera sea su origen o causa, deberá
+informarse al referido Centro en las cuarenta y ocho
+horas siguientes al hecho y, si fuere el caso, hacerse
+la denuncia correspondiente.
+El Ministerio, a través del Centro de Control y
+Certificación Vehicular, junto con cada autorización
+que entregue, asignará un código con el fin de que
+los C.H.I., cuenten con una identificación correlativa
+única al momento de ser emitidos. Las personas
+autorizadas deberán entregar al Ministerio, en la
+forma que éste defina, la relación de los Certificados
+emitidos y la información contenida en los mismos. Para
+estos efectos, el Ministerio deberá llevar un registro
+de los documentos que se hayan emitido.
 3º Los C.H.I. deberán señalar: la fecha en que se
 extienden; un número de código por modelo que entregará
 el Ministerio con motivo de la homologación; su
@@ -59,19 +55,20 @@ placa patente de acuerdo al calendario del artículo 7º
 del decreto Nº 156, de 1990, en relación con el decreto
 Nº 227, de 1994, ambos del Ministerio, y las demás
 indicaciones propias de un documento de esta naturaleza.
-Estos documentos se entregarán en un original y tres
-copias, destinados: el original al propietario y las
-copias al Departamento del Tránsito y Transporte Público
-Municipal que otorgue el o los permisos de circulación
-que corresponda obtener para el vehículo durante el
-período de vigencia del Certificado. El número de código
-a que se refiere esta disposición deberá también
-indicarse en el rótulo que deben llevar los vehículos de
-conformidad al inciso primero del artículo 3º del
-decreto supremo Nº 211-91 antes referido. Al momento del
-otorgamiento del primer permiso de circulación, el
-Departamento antes referido, completará el C.H.I. con su
-período de vigencia y la placa patente del vehículo.
+El C.H.I., emitido deberá ser enviado al correo u otro
+medio electrónico que señale el adquirente del vehículo.
+El archivo electrónico será suficiente para la obtención
+del permiso de circulación correspondiente, sin perjuicio
+de la entrega de copias impresas al adquirente para
+portarlas en el vehículo, en caso que éste así lo
+requiera. El número de código a que se refiere esta
+disposición deberá también indicarse en el rótulo que
+deben llevar los vehículos de conformidad al inciso
+primero del artículo 3º del decreto supremo Nº 211-91
+antes referido. Los datos de la placa patente del
+vehículo y el período de vigencia del C.H.I., serán
+completados directamente por el emisor del mismo, junto
+con todos los demás datos incluidos en el Certificado.
 4º Los vehículos respecto de los cuales se acredite
 ante el Departamento del Tránsito y Transporte Público
 Municipal correspondiente, que están cubiertos por un
