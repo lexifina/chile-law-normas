@@ -1,0 +1,2 @@
+Artículo segundo: Para los efectos de la coordinación antedicha, créase un Comité Interministerial, que estará integrado por los Ministros de Salud, Educación y del Trabajo y Previsión Social.
+El Comité Interministerial será presidido por el Ministro de Salud, quien lo convocará con la periodicidad que determine y podrá solicitar la asistencia de otros Secretarios de Estado, con carácter temporal o permanente, así como de los jefes superiores de los servicios o demás funcionarios de los servicios, instituciones o unidades de dichos ministerios.
