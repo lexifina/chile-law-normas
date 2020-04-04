@@ -1,0 +1,1 @@
+Tercero: Adviértese que para una mejor gestión de las actuaciones relacionadas a los procedimientos y actos que se suspenden por esta vía, al momento de tener el deber legal de cumplir con actuaciones de plazo, hágase presente esta resolución.
