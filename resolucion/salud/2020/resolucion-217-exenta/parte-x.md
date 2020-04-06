@@ -4,7 +4,8 @@ La medida de este numeral comenzará a regir desde las 22:00 horas del 22 de mar
 2. Dispóngase que todas las personas mayores de 80 años deben permanecer en cuarentena, es decir, en sus domicilios habituales.
 La medida de este numeral comenzará a regir desde las 08:00 horas del 24 de marzo de 2020 y será aplicada por un plazo indefinido, hasta que las condiciones epidemiológicas permitan su suspensión.
 2.A.- Dispóngase que todos los habitantes de las comunas de Lo Barnechea, Las Condes, Vitacura, Providencia, Ñuñoa, Independencia y Santiago, todas ellas de la Región Metropolitana, deben permanecer en aislamiento o cuarentena, es decir, en sus domicilios habituales.
-La medida establecida en este numeral empezará a regir a las 22:00 horas del 26 de marzo de 2020 y regirá por un plazo de 7 días. Podrá prorrogarse si la situación epidemiológica así lo hace aconsejable.
+La medida establecida en este numeral empezará a regir
+a las 22:00 horas del 26 de marzo de 2020 y regirá por un plazo de 7 días. Podrá prorrogarse si la situación epidemiológica así lo hace aconsejable.
 2.B.- Dispóngase que todos los habitantes de las comunas de Temuco y Padre Las Casas, de la Región de la Araucanía, deben permanecer en aislamiento o cuarentena, es decir, en sus domicilios habituales.
 La medida establecida en este numeral empezará a regir a las 22:00 horas del 28 de marzo de 2020 y regirá por un plazo de 7 días. Podrá prorrogarse si la situación epidemiológica así lo hace aconsejable.
 2.C.- Dispóngase que todos los habitantes de la zona urbana de las comunas de Chillán y Chillán Viejo, de la Región de Ñuble, deben permanecer en aislamiento o cuarentena, es decir, en sus domicilios habituales.
