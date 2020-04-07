@@ -1,0 +1,1 @@
+Primero: Suspéndase el procedimiento administrativo de Proceso de Consulta Indígena respecto de las medidas relativas a introducir modificaciones y/o derogaciones respecto de los artículos 13 y 14 de la ley Nº 16.441, que Crea el Departamento de Isla de Pascua, por un plazo de 15 días hábiles a contar de la fecha de la presente resolución exenta.
