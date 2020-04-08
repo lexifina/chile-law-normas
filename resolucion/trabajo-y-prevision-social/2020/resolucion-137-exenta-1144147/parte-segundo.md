@@ -1,0 +1,1 @@
+Segundo: Manténgase suspendido el devengo de intereses resuelto a contar del día 19 de marzo de 2020, mediante resolución exenta Nº 113 de 2020, hasta el día 27 de marzo de 2020 , respecto de los créditos garantizados con especies que se encuentren vigentes a la fecha de la reanudación de actividades de la Unidad de Crédito Los Andes.
