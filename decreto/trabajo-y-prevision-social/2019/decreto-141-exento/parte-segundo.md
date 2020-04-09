@@ -16,7 +16,7 @@ III. Región del Maule, cuyo orden de subrogación será el siguiente:
 3) Director(a) Regional del Instituto de Previsión Social
 4) Director(a) Regional del Servicio Nacional de Capacitación y Empleo
 5) Administradores(as) de las Unidades de Crédito de la Dirección General del Crédito Prendario.
-IV. Regiones de Aysén del General Carlos Ibáñez del Campo, de Magallanes y la Antártica Chilena, y de Tarapacá, cuyo orden de subrogación será el siguiente:
+IV. Regiones de Magallanes y la Antártica Chilena, y de Tarapacá, cuyo orden de subrogación será el siguiente:
 1) Director(a) Regional del Instituto de Seguridad Laboral
 2) Director(a) Regional del Trabajo
 3) Director(a) Regional del Servicio Nacional de Capacitación y Empleo
