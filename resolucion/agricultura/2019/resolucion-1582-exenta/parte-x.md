@@ -5,7 +5,7 @@ b. En el país o zona de procedencia no se ha observado ningún caso clínico de
 1.2. DEL ORIGEN DE LOS ANIMALES
 a. El plantel de procedencia ha mantenido un programa de control sanitario, el cual incluye el control de las hembras con las que han mantenido contacto los potros.
 b. El plantel de procedencia ha mantenido un programa de control de vectores vigente.
-c. Durante los 90 días previos al embarque, en el plantel de procedencia y en los predios no se han presentado evidencias clínicas de enfermedades transmisibles que afectan a la especie: Anemia infecciosa equina, Encefalomielitis equina (Este, Oeste y Venezuela), Rabia, Piroplasmosis, Surra o mal de caderas (Tripanosoma evansii), Influenza equina, Metritis contagiosa equina, Salmonelosis (Salmonella abortus equi), Arteritis viral equina, Rinoneumonitis equina (Herpes virus Tipo I y Tipo IV), Encefalitis Japonesa y Enfermedad de Borna.
+c. Durante los 90 días previos al embarque, en el plantel de procedencia y en los predios vecinos dentro de un radio de 10 kilómetros no se han presentado evidencias clínicas de enfermedades transmisibles que afectan a la especie: Anemia infecciosa equina, Encefalomielitis equina (Este, Oeste y Venezuela), Rabia, Piroplasmosis, Surra o mal de caderas (Tripanosoma evansii), Influenza equina, Metritis contagiosa equina, Salmonelosis (Salmonella abortus equi), Arteritis viral equina, Rinoneumonitis equina (Herpes virus Tipo I y Tipo IV), Encefalitis Japonesa y Enfermedad de Borna.
 d. Los equinos permanecieron en una explotación en que durante seis meses anteriores al embarque no se señaló ninguna manifestación clínica ni serológica de Muermo.
 e. Los equinos permanecieron en una explotación en que durante los 12 meses anteriores al embarque no se señaló ninguna manifestación clínica de Rabia.
 f. El plantel de procedencia no ha sido sometido a restricciones cuarentenarias durante los últimos 12 meses.
@@ -17,7 +17,7 @@ i. Anemia infecciosa equina:
 . Prueba de inmunodifusión en gel de agar (Test de Coggins) o cELISA.
 ii. Arteritis viral equina:
 Machos enteros no vacunados:
-. Prueba de seroneutralización con resultado negativo o título menor o igual a 1:2 en una muestra de sangre colectada el día 7 del periodo de aislamiento.
+. Prueba de seroneutralización con resultado negativo o título menor a 1:4 en una muestra de sangre colectada el día 7 del periodo de aislamiento.
 Machos enteros vacunados:
 . Machos sexualmente maduros (machos enteros mayores de 2 años): Certificación de última vacunación (se debe indicar nombre del producto y fecha de vacunación) y certificación de negatividad serológica antes de la primera vacunación,
 O bien;
@@ -27,7 +27,7 @@ Machos sexualmente inmaduros (machos enteros menores de 2 años):
 Machos castrados o hembras:
 . Certificado de vacunación (se debe indicar nombre del producto y fecha de vacunación.)
 O bien;
-. Prueba de seroneutralización con resultados menor o igual a 1:2 dentro de los 21 días previos al embarque.
+. Prueba de seroneutralización con resultados menor a 1:2 dentro de los 21 días previos al embarque.
 O bien;
 . Detección de títulos estables o decrecientes a partir de dos muestras de sangre tomadas con un intervalo mínimo de 14 días entre ellas.
 iii. Encefalomielitis equina (Este, Oeste y Venezuela):
@@ -80,4 +80,4 @@ c. En la certificación se deberá dejar constancia de todas las vacunaciones a 
 d. Se deberán adjuntar los protocolos de laboratorio con los resultados de las pruebas realizadas durante el aislamiento de preembarque, indicando las técnicas utilizadas.
 1.6. DE LA LLEGADA DE LOS ANIMALES
 a. A su arribo al país, los animales deberán ser sometidos a una cuarentena de internación realizada en la Estación Cuarentenaria Pecuaria del Servicio Agrícola y Ganadero o en una cuarentena predial autorizada por el Servicio Agrícola y Ganadero, cuando no exista cupo en la Estación Cuarentenaria Pecuaria del SAG, por un período no inferior a 10 días para equinos no destinados a la reproducción (castrados, machos menores de 2 años y hembras menores de 18 meses) y no inferior a 15 días para los destinados a ese fin. La cuarentena se dará por concluida cuando la información entregada en la certificación zoosanitaria se reciba conforme, se hayan recibido todos los resultados de laboratorio solicitados durante la cuarentena y los animales no evidencien enfermedades infecciosas y/o parasitarias.
-2. Derógase la resolución exenta de este Servicio N° 3.176, de 2015 , que Establece exigencias sanitarias para la internación de equinos a Chile bajo el régimen de internación y doble Hemisferio a Chile.
+2. Derógase la resolución exenta de este Servicio N° 3.176, de 2015, que Establece exigencias sanitarias para la internación de equinos a Chile bajo el régimen de internación y doble Hemisferio a Chile.
