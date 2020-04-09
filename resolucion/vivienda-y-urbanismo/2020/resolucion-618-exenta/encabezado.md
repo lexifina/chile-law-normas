@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN Nº 1.636 EXENTA (V. Y U.), DE FECHA 12 DE JULIO DE 2019, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA
+Santiago, 31 de marzo de 2020.- Hoy se resolvió lo que sigue:
+Núm. 618 exenta.
+Visto:
+a) El DS Nº 10 (V. y U.) de 2015, que reglamenta el Programa de Habitabilidad Rural, en especial sus artículos 36 y 38.
+b) La resolución exenta Nº 152 (V. y U.), del 10 de enero de 2019, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2019 en el otorgamiento de subsidios y señala el monto de los recursos destinados, entre otros, a la atención a través del programa habitacional regulado por el DS Nº 10 (V. y U.) de 2015, y sus modificaciones.
+c) La circular Nº 1, de fecha 22 de enero de 2019, del Subsecretario de Vivienda y Urbanismo, que establece el Programa Habitacional 2019 e indica el presupuesto disponible para asignar subsidios, entre otros, del Programa de Habitabilidad Rural, y sus modificaciones.
+d) La circular DPH-PHR Nº 14, del 7 de junio de 2019, del Subsecretario de Vivienda y Urbanismo, que establece directrices y fija procedimientos para el pago de servicios de Organización de la Demanda, y para el otorgamiento de prórrogas y nuevos plazos en el marco del Programa de Habitabilidad Rural, regulado por el DS Nº 10 (V. y U.), de 2015.
+e) La resolución exenta Nº 1.636 (V. y U.), del 12 de julio de 2019, y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Título II, en la modalidad Proyectos de Construcción de Viviendas Nuevas, del Programa de Habitabilidad Rural, regulado por el DS Nº 10 (V. y U.), de 2015, y sus modificaciones, en la alternativa de postulación individual o colectiva.
+Considerando:
+Que, cerrado el proceso de postulación del Llamado en condiciones especiales, regulado mediante resolución exenta Nº1.636 (V. y U.), de 2019, y sus modificaciones, citada en el visto e) de la presente resolución, se procedió a seleccionar a los postulantes de acuerdo a lo señalado en dicha resolución, a lo establecido en el DS Nº 10 (V. y U.), de 2015, y sus modificaciones, y a los recursos disponibles del Programa de Habitabilidad Rural, dicto la siguiente
+Resolución:
