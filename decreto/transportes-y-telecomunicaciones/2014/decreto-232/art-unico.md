@@ -50,6 +50,7 @@ Evaluación de riesgo: Apreciación que se efectúa por el organismo competente 
 Explotador de aeropuerto: Se refiere indistintamente a la Dirección General de Aeronáutica Civil o a la sociedad concesionaria que sea titular de una concesión de obra pública, según corresponda a las atribuciones de cada una.
 Explotador de aeronaves: Persona natural o jurídica que utiliza la aeronave por cuenta propia, con o sin fines de lucro, conservando su dirección técnica.
 Gestión de riesgos: Aplicación sistemática de procedimientos y métodos de trabajo que proporcionan a los organismos encargados de la inspección la información necesaria para atender movimientos o envíos que representan un riesgo.
+Información anticipada sobre pasajeros (API): Sistema de comunicación electrónica mediante el cual el explotador de aeronaves captura los datos biográficos y detalles del vuelo del pasajero y miembro de la tripulación y los transmite a la Subsecretaría del Interior, antes y/o después de la salida del vuelo.
 Inicio del viaje: El punto en que la persona inició su viaje, sin tener en cuenta ningún aeropuerto en el que haya hecho una parada en tránsito directo, ya sea en un vuelo directo o en un vuelo de enlace, si no salió de la zona de tránsito directo del aeropuerto en cuestión.
 Inspector de la aviación civil: Es una persona que se encarga de inspeccionar la seguridad operacional, la seguridad de la aviación u otros aspectos directamente relacionados con las operaciones del transporte aéreo, de acuerdo con las instrucciones del organismo competente.
 Levante de mercancías o liberación: Acto por el cual el Servicio Nacional de Aduanas permite que las mercancías objeto de despacho sean puestas a disposición de los interesados.
@@ -67,10 +68,10 @@ Persona no admisible: Persona a la que no se permite la entrada al país, rechaz
 Piloto al mando: Piloto designado por el explotador o por el propietario en cada operación aérea, para estar al mando de la aeronave y encargarse de la operación segura de un vuelo o parte de éste.
 Provisiones transportadas a bordo: Artículos, ya sea desechables o destinados para usos múltiples, que el explotador utiliza para el suministro de servicios durante los vuelos, en particular para servir los alimentos y brindar comodidades a los pasajeros.
 Publicación de Información Aeronáutica (AIP Chile): Publicación expedida por Chile, que contiene información aeronáutica de carácter duradero, indispensable para la navegación aérea.
+Registro de nombres de los pasajeros (PNR): Sistema de comunicación electrónica por el cual el explotador de aeronaves captura los datos proporcionados por el pasajero al sistema de control de reservas y registro de vuelo, y los transmite a la Subsecretaría del Interior, en conjunto con los datos API, antes y/o después de la salida del vuelo.
 Repuestos: Artículos, incluso motores y hélices, para reparación y de recambio, con miras a su montaje en las aeronaves.
 Riesgo para la salud pública: La probabilidad de que se produzca un evento que pueda afectar adversamente la salud de poblaciones humanas y, en particular, de que se propague internacionalmente o pueda suponer un peligro grave y directo.
 Reglamento Sanitario Internacional (RSI 2005): Reglamento Sanitario Internacional, promulgado por DS 230, de 2008, del Ministerio de Relaciones Exteriores.
-Sistema de información anticipada sobre los pasajeros (API): Sistema de comunicaciones electrónicas mediante el cual los datos requeridos se recopilan y transmiten a los organismos encargados del control migratorio antes de la salida o llegada del vuelo en el aeropuerto correspondiente.
 Sociedad Concesionaria o concesionario: La sociedad con la que se celebra el Contrato de Concesión de la infraestructura aeroportuaria correspondiente.
 Suministros para consumo: Mercancías, independientemente de que se vendan o no, destinadas al consumo a bordo de la aeronave por parte de los pasajeros y la tripulación, y las mercancías necesarias para la operación y mantenimiento de la aeronave, incluyendo combustible y lubricantes.
 Suministros para llevar: Mercancías para la venta a los pasajeros de la aeronave con miras a su utilización después del aterrizaje.
@@ -85,30 +86,38 @@ Zona franca: Área o porción unitaria de territorio perfectamente deslindado y 
 1.2 PRINCIPIOS GENERALES
 Las normas y procedimientos que se establecen en el presente reglamento se aplicarán a todas las operaciones de aeronaves, excepto cuando una disposición determinada se refiera específicamente a sólo una de ellas.
 1.2.1 Los organismos competentes, adoptarán las medidas tendientes a incentivar que:
-a) el tiempo requerido para la realización de los controles
-fronterizos relativos a las personas y a la aeronave y al
-levante o despacho de la carga se límite al mínimo en la
-medida de lo posible;
-b) se limite al mínimo, en la medida de lo posible, todo
-inconveniente causado por la aplicación de los requisitos
+a) el tiempo requerido para la realización de
+los controles fronterizos relativos a las
+personas y a la aeronave y al levante o
+despacho de la carga se límite al mínimo en
+la medida de lo posible;
+b) se limite al mínimo, en la medida de lo
+posible, todo inconveniente causado por la
+aplicación de los requisitos
 administrativos y de control;
-c) el intercambio de la información pertinente entre los organismos
-competentes, explotadores y aeropuertos se fomente y promueva
-en la mayor medida posible, y
-d) se alcancen niveles óptimos de seguridad, accesibilidad, y se
-cumpla con la normativa.
-Lo anterior, es sin perjuicio de las medidas que se adopten por
-los distintos organismos con competencia en la materia, en
-conformidad a la normativa vigente.
+c) el intercambio de la información pertinente
+entre los organismos competentes,
+explotadores y aeropuertos se fomente y
+promueva en la mayor medida posible, y
+d) se alcancen niveles óptimos de seguridad,
+accesibilidad, y se cumpla con la
+normativa.
+Lo anterior, es sin perjuicio de las
+medidas que se adopten por los distintos
+organismos con competencia en la materia,
+en conformidad a la normativa vigente.
 1.2.2 Los organismos involucrados en los aspectos relacionados con la Facilitación (FAL) propenderán a:
-a) utilizar la gestión de riesgos en la aplicación de los
-procedimientos de control fronterizo para el levante o despacho
+a) utilizar la gestión de riesgos en la
+aplicación de los procedimientos de control
+fronterizo para el levante o despacho
 de mercancías;
-b) desarrollar una tecnología de la información eficaz para
-aumentar la eficiencia y efectividad de sus procedimientos en
-los aeropuertos, y
-c) elaborar procedimientos de presentación de datos con antelación
-a la llegada, a fin de acelerar el levante o despacho.
+b) desarrollar una tecnología de la
+información eficaz para aumentar la
+eficiencia y efectividad de sus
+procedimientos en los aeropuertos, y
+c) elaborar procedimientos de presentación
+de datos con antelación a la llegada,
+a fin de acelerar el levante o despacho.
 1.2.3 Las disposiciones contenidas en el presente Reglamento, no impedirán la aplicación de la legislación nacional en lo que respecta a las medidas de seguridad de la aviación u otros controles que sean necesarios.
 CAPÍTULO 2
 Entrada y salida de aeronaves
@@ -123,21 +132,25 @@ En el caso de la existencia de una zona afectada por una Emergencia de Salud Pú
 2.2.2 No se exigirá visados, ni se cobrará derechos de visado ni de otra clase en relación con el uso de los documentos requeridos para la entrada o salida de las aeronaves.
 2.2.3 Los documentos de entrada y salida de aeronaves se deberán presentar en español e inglés.
 2.2.4 Con sujeción a la capacidad tecnológica, los documentos para la entrada y salida de aeronaves se aceptarán cuando se presenten:
-a) en forma electrónica, transmitidos a un sistema de información
-de los organismos competentes, en el evento de que éste se
+a) en forma electrónica, transmitidos a un
+sistema de información de los organismos
+competentes, en el evento de que éste se
 encuentre habilitado y en funcionamiento.
-b) en forma impresa, producidos o transmitidos electrónicamente; o
-c) en forma impresa, llenados manualmente y siguiendo los formatos
-descritos en este Reglamento, en particular, la "Declaración
-general" (Apéndice 1), el "Manifiesto de pasajeros"
-(Apéndice 2) y el "Manifiesto de carga" (Apéndice 3).
+b) en forma impresa, producidos o transmitidos
+electrónicamente; o
+c) en forma impresa, llenados manualmente y
+siguiendo los formatos descritos en este
+Reglamento, en particular, la "Declaración
+general" (Apéndice 1), el "Manifiesto
+de pasajeros" (Apéndice 2) y el "Manifiesto
+de carga" (Apéndice 3).
 2.2.5 Cuando se requiera una declaración general se considerará la información referida a los elementos indicados en el Apéndice 1.
 2.2.6 Cuando se requiera la declaración general sólo para efectos de atestación, el organismo competente adoptará medidas por las cuales el requisito de atestación pueda satisfacerse ya sea mediante una declaración añadida manualmente o por un estampillado con un sello de goma añadido a una página del manifiesto de carga. Dicha atestación será firmada por el agente autorizado o el piloto al mando.
 2.2.7 El manifiesto de carga será transmitido en forma electrónica. Para el evento de que sea presentado excepcionalmente en forma impresa, se aceptará el contenido del formulario reproducido en el Apéndice 3, llenado conforme a las instrucciones impartidas por el Servicio Nacional de Aduanas.
 2.2.8 Los organismos competentes no exigirán la presentación de una declaración escrita de los suministros que permanezcan a bordo de la aeronave.
 2.2.9 Por lo que respecta a los suministros cargados o descargados de una aeronave, la información requerida en la lista de suministros no excederá de:
-a) la información indicada en el encabezamiento del modelo de
-manifiesto de carga;
+a) la información indicada en el encabezamiento
+del modelo de manifiesto de carga;
 b) el número de unidades de cada producto; y
 c) la naturaleza de cada producto.
 2.2.10 Los organismos competentes no exigirán la presentación de una lista del equipaje acompañado ni del equipaje extraviado cargado o descargado de la aeronave.
@@ -173,36 +186,47 @@ I. Generalidades
 II. Autorización previa
 2.6.5 La DGAC requerirá que se solicite autorización previa o notificación por vía diplomática, de todo vuelo de dicho carácter o que se realice en una aeronave de Estado y coordinará con los organismos competentes para su atención.
 2.6.6 La DGAC, para aquellos vuelos que soliciten autorización previa:
-a) establecerá procedimientos mediante los cuales se dé curso
-rápido a esas solicitudes;
-b) siempre que sea posible, otorgará dichos permisos, por un
-período de tiempo determinado o respecto a cierto número de
+a) establecerá procedimientos mediante los
+cuales se dé curso rápido a esas
+solicitudes;
+b) siempre que sea posible, otorgará dichos
+permisos, por un período de tiempo
+determinado o respecto a cierto número de
 vuelos; y
-c) no percibirá honorarios, derechos ni impuestos por el
-otorgamiento de tales permisos.
+c) no percibirá honorarios, derechos ni
+impuestos por el otorgamiento de tales
+permisos.
 2.6.7 La DGAC, cuando corresponda, otorgará permiso para ingresar al territorio de Chile, sobrevolarlo o hacer escalas técnicas y/o comerciales a las aeronaves extranjeras que así lo requieran, para lo cual se deberán indicar los siguientes datos:
 a) Nombre del explotador y/o Estado;
-b) Nacionalidad, matrícula y tipo de la aeronave;
-c) Fecha del vuelo y hora de llegada al primer punto de escala
-en Chile;
-d) Aeropuertos de escala previstos en el territorio nacional;
+b) Nacionalidad, matrícula y tipo de la
+aeronave;
+c) Fecha del vuelo y hora de llegada al
+primer punto de escala en Chile;
+d) Aeropuertos de escala previstos en el
+territorio nacional;
 e) Peso máximo de despegue de la aeronave; y
-f) Objeto del vuelo, número de pasajeros y naturaleza y cantidad
-de la carga.
+f) Objeto del vuelo, número de pasajeros y
+naturaleza y cantidad de la carga.
 2.6.8 La DGAC publicará, en el AIP Chile, el tiempo mínimo requerido con antelación a los vuelos para procesar las solicitudes de autorizaciones previas, a las que se hace referencia en 2.6.7.
 2.6.9 La DGAC en el caso de aeronaves en tránsito sin escala o que hagan escala con fines no comerciales, que, por razones de seguridad de vuelo, requieran autorización previa, no exigirá ninguna otra información aparte de la que contiene el plan de vuelo cuando se solicite tal autorización previa.
 2.6.10 Cuando se requiera de autorización previa para los vuelos a que se hace referencia en 2.6.9, no se exigirá que las solicitudes se presenten con más de tres días hábiles de anticipación.
 I. Avisos previos de llegada
 2.6.11 En el caso de aeronaves dedicadas al transporte de pasajeros, carga o correo por remuneración o alquiler, que proyecten llevar a cabo un vuelo no regular o una serie de vuelos no regulares, sobrevolando el territorio de Chile, o haciendo escalas técnicas y/o comerciales en dicho territorio, la DGAC exigirá los siguientes detalles en las solicitudes de aviso previo:
 a) nombre del explotador;
-b) nacionalidad, matrícula y tipo de la aeronave;
-c) fecha del vuelo y de llegada al primer punto de escala en Chile;
-d) aeropuertos de escala previstos en el territorio nacional; y
+b) nacionalidad, matrícula y tipo de la
+aeronave;
+c) fecha del vuelo y de llegada al primer
+punto de escala en Chile;
+d) aeropuertos de escala previstos en el
+territorio nacional; y
 e) peso máximo de despegue de la aeronave.
 2.6.12 En el caso de sobrevuelo, el aviso deberá proporcionar la siguiente información:
 a) nacionalidad, matrícula y tipo de aeronave;
-b) dirección postal y nombre de la persona o entidad por cuya cuenta y riesgo se realiza el vuelo; y
-c) fecha y hora aproximada del sobrevuelo del territorio de Chile.
+b) dirección postal y nombre de la persona o
+entidad por cuya cuenta y riesgo se
+realiza el vuelo; y
+c) fecha y hora aproximada del sobrevuelo del
+territorio de Chile.
 2.6.13 La DGAC aceptará la información contenida en el plan de vuelo como aviso previo adecuado de llegada, siempre que esta información se reciba como mínimo con dos horas de antelación a la llegada, y el aterrizaje se efectúe en el aeropuerto previamente designado.
 II. Despacho y permanencia de las aeronaves
 2.6.14 Los organismos competentes adoptarán las medidas para que en los aeropuertos en que se efectúen operaciones de la aviación general internacional, se disponga de lo necesario para que los servicios de inspección fronteriza, sean de nivel adecuado para dichas operaciones.
@@ -221,9 +245,10 @@ Entrada y salida de personas y de su equipaje
 3.3.1 El organismo competente deberá prestar especial atención a los elementos de seguridad que figuran en los documentos de viaje, a fin de impedir su uso indebido y facilitar la detección de documentos adulterados, duplicados o emitidos en forma ilegal.
 3.3.2 Los organismos competentes establecerán controles a fin de protegerse contra el robo de sus documentos de viaje en blanco y el apoderamiento indebido de documentos de viaje recientemente emitidos.
 3.3.3 Los organismos competentes establecerán controles apropiados para la totalidad del proceso de solicitud, otorgamiento y expedición de documentos de viaje.
+3.3.4 La PDI notificará prontamente a la OIPC-Interpol, el robo, extravío y revocación de documentos de viaje expedidos por el Servicio Nacional de Registro Civil e Identificación, proveyendo la información precisa para su inclusión en la SLTD.
 3.4. DOCUMENTOS DE VIAJE
-3.4.1 Los organismos competentes emitirán únicamente documentos de viaje de lectura mecánica, pudiendo utilizarse otros mecanismos de tecnología más avanzada. Lo anterior, no tiene por objeto excluir la emisión de pasaportes o documentos de viajes provisionales que no sean de lectura mecánica, de validez limitada, en casos calificados o de emergencia debidamente justificados.
-3.4.2 Los organismos competentes, establecerán procedimientos para la solicitud de expedición, renovación o reemplazo de pasaportes y pondrán a disposición de los solicitantes la información que describa sus requisitos.
+3.4.1 Los organismos competentes emitirán únicamente documentos de viaje de lectura mecánica, pudiendo utilizarse otros mecanismos de tecnología más avanzada. Asimismo, serán al menos de lectura mecánica los documentos de viaje para refugiados y personas apátridas, en conformidad con las especificaciones del Doc OACI 9303 de la OACI.
+3.4.2 Los organismos competentes, establecerán procedimientos para la solicitud de expedición, renovación o reemplazo de documentos de viaje y pondrán a disposición de los solicitantes la información que describa sus requisitos.
 3.4.3 Los organismos competentes, expedirán documentos de viaje individuales para cada persona, sea cual fuere su edad.
 3.4.4 Los organismos competentes, al otorgar documentos de viaje, establecerán una fecha de vigencia de acuerdo al marco normativo.
 3.5 VISA DE SALIDA
@@ -241,7 +266,7 @@ No se exigirá a los chilenos que viajen al extranjero, ni a los visitantes al f
 Cuando se exija por el organismo competente prueba de vacunación o profilaxis, en virtud del RSI 2005, se aceptará el certificado internacional de vacunación o profilaxis prescrito por la OMS en el RSI (2005).
 3.9 INSPECCIÓN DE DOCUMENTOS DE VIAJE
 3.9.1 Cuando sea solicitado, los organismos competentes asistirán a los explotadores de aeronaves en la evaluación de los documentos de viaje presentados por los pasajeros a fin de prevenir fraude y abusos.
-3.9.2 Los explotadores de aeronaves deberán tomar las precauciones necesarias con los pasajeros que embarcan, para velar que estén premunidos de documentos idóneos para el tránsito y los exigidos en el país de destino, de acuerdo a la respectiva calidad de ingreso.
+3.9.2. Al embarque, los explotadores de aeronaves o la compañía que opera en su nombre, tomarán las precauciones necesarias para velar por que los pasajeros, según su calidad de ingreso, estén premunidos de los documentos exigidos para el tránsito e ingreso al país de destino, de acuerdo a la normativa vigente. Se entenderá por "precauciones necesarias", para estos efectos, la verificación de que cada persona porte un documento de viaje válido, y el visado o permiso de residencia cuando corresponda, requerido para permanecer en tránsito o ingresar al país de destino, efectuada por personal adecuadamente capacitado para velar por la detección de toda irregularidad.
 3.9.3 Los organismos competentes retendrán o incautarán, según corresponda, los documentos de viaje fraudulentos, falsificados o imitados, así como los documentos de viaje presentados por una persona pretendiendo ser su titular legítimo sin serlo y comunicarán el hecho a la autoridad competente para expedir tales documentos o a la misión diplomática del país correspondiente residente en Chile. Lo anterior es sin perjuicio de la remisión de todos los antecedentes al Ministerio Público, junto con la denuncia de los hechos que dieron origen a la retención o incautación.
 3.9.4 No podrá exigirse a los explotadores de aeronaves que retengan o incauten los documentos mencionados en 3.9.3.
 3.9.5 No podrá exigirse a los explotadores de aeronaves que transporten a un pasajero desde un punto de salida o tránsito, al destino final previsto, cuando el organismo competente haya determinado que el documento de viaje presentado por dicho pasajero es fraudulento, falsificado, imitado o está en poder de una persona que no es su legítimo titular.
@@ -252,11 +277,11 @@ Los organismos competentes, efectuarán la inspección de los documentos de viaj
 3.11.2 Excepto en circunstancias especiales, no se exigirá que se retiren los pasaportes, los documentos de viaje oficiales u otros documentos de identidad de los pasajeros o de la tripulación antes de que lleguen a los puntos de control de pasaportes.
 3.11.3 La Policía de Investigaciones (PDI), verificará tan pronto como sea posible, si los pasajeros y la tripulación, cumplen con los requisitos para ingresar al país. El explotador de aeronaves será responsable de la custodia y cuidado de los pasajeros y de la tripulación durante el tiempo que medie entre el desembarco y que sean aceptados por PDI para la verificación de los requisitos de entrada. Dicha responsabilidad cesará en el momento en que tales personas hayan sido admitidas legalmente.
 3.11.4 Los explotadores de aeronaves deberán reembarcar, por su propia cuenta, en el menor tiempo posible y sin responsabilidad para el Estado, a los pasajeros y tripulantes cuyo ingreso sea rechazado por carecer de documentación o no estar en regla la que tuvieren, sin perjuicio de las sanciones que les correspondan de acuerdo a la normativa vigente. La misma obligación tendrán con respecto a los tripulantes extranjeros que queden en el territorio nacional sin contar con la debida autorización.
-3.11.5 En el caso que Chile implemente un sistema de información anticipada sobre los pasajeros (API), en el marco de su normativa interna, los organismos competentes considerarán los estándares internacionales reconocidos para la transmisión de información anticipada sobre los pasajeros.
+3.11.5 Derogada.
 3.11.6 Los organismos competentes, realizarán las gestiones para que en la medida de lo posible, los documentos de identidad de un visitante sean examinados, solamente una vez dentro del aeropuerto, en el momento de la entrada y en el momento de la salida.
 3.11.7 Los organismos competentes efectuarán los controles que correspondan de acuerdo a la normativa vigente. Eventualmente, podrá adoptarse el sistema de doble circuito contemplado en el Apéndice 6 del Reglamento, siguiendo la recomendación del Consejo de Cooperación Aduanera u otros procedimientos selectivos para la inspección, basados en la evaluación de riesgos, cuando sean apropiados para las condiciones y los volúmenes de tráfico del aeropuerto de que se trate.
 3.11.8 Los organismos competentes que expidan visados por un número limitado de entradas indicarán de forma apropiada, clara y que no sea despectiva, cada vez que se utilice el visado. Lo anterior, a fin de que su titular, cualquier explotador de aeronaves o las autoridades competentes de un Estado puedan determinar su validez rápidamente y sin emplear medios especiales.
-3.11.9 Después de la presentación individual por los pasajeros y la tripulación de sus pasaportes u otros documentos de viaje oficiales, los funcionarios inspectores pertenecientes a los organismos competentes, excepto en casos especiales, devolverán inmediatamente los documentos, una vez examinados.
+3.11.9 Después de la presentación individual por los pasajeros y la tripulación de sus documentos de viaje, los funcionarios inspectores pertenecientes a los organismos competentes, excepto en casos especiales, devolverán inmediatamente los documentos, una vez examinados.
 3.12 PROCEDIMIENTOS Y REQUISITOS DE TRÁNSITO
 3.12.1 Cuando las instalaciones aeroportuarias lo permitan, la DGAC otorgará facilidades, mediante zonas de tránsito directo u otros ajustes, para que las tripulaciones, los pasajeros y sus equipajes procedentes de otro Estado continúen su viaje a un tercer Estado en el mismo vuelo o en otro vuelo desde el mismo aeropuerto y en el mismo día, puedan permanecer temporalmente sin que sean sometidos a formalidades de control fronterizo.
 3.12.2 Los organismos competentes establecerán medidas para que a los pasajeros en tránsito que se encuentren imprevistamente retrasados durante la noche debido a la cancelación o el retraso de un vuelo, se les permita salir del aeropuerto con la finalidad de alojarse, todo ello en conformidad a la normativa vigente.
@@ -271,6 +296,9 @@ Los organismos competentes, efectuarán la inspección de los documentos de viaj
 3.14.2 Los organismos competentes promoverán la adopción de medidas para el ingreso sin demora en sus territorios, del personal técnico de explotadores de aeronaves extranjeras que efectúen operaciones hasta tales territorios o los sobrevuelen, que se necesite urgentemente con objeto de poner en condiciones de vuelo cualquier aeronave que, por razones técnicas, no pueda continuar su viaje, todo ello en conformidad a la normativa vigente.
 3.15 ASISTENCIA DE EMERGENCIA/VISADOS DE ENTRADA EN CASOS DE FUERZA MAYOR
 Los organismos competentes establecerán medidas para que a los pasajeros en tránsito que se encuentren imprevistamente retrasados debido a la cancelación o el retraso de un vuelo se les permita salir del aeropuerto con la finalidad de alojarse, en conformidad a la normativa vigente.
+3.16 Niños, Niñas y Adolescentes
+3.16.1 Los explotadores de aeronaves requerirán que los niños y niñas con una edad inferior a cinco años viajen siempre en compañía de una persona adulta, legalmente habilitada para transportarlos fuera del país.
+3.16.2 Los explotadores de aeronaves establecerán un programa de capacitación para su personal sobre el tratamiento que debe darse a niños, niñas y adolescentes que viajen sin la compañía de una persona adulta, a fin de que se asegure en el transporte el resguardo de su interés superior.
 CAPÍTULO 4
 Entrada y salida de carga y otros artículos
 4.1 GENERALIDADES
@@ -301,38 +329,51 @@ El SNA dispondrá de procedimientos para la presentación de una declaración de
 4.4.2 Los envíos declarados como efectos personales y transportados como equipaje no acompañado se despacharán según los procedimientos establecidos por los organismos competentes, los que serán lo más simplificados posibles.
 4.4.3 El levante o despacho de mercancías, se efectuará de acuerdo a los procedimientos que el SNA contemple.
 4.4.4 Los organismos competentes dispondrán lo necesario para el levante o despacho de mercancías según procedimientos de aduana simplificados, siempre que:
-a) el valor de las mercancías sea inferior a un valor máximo por
-debajo del cual no se recauden derechos o impuestos a la
+a) el valor de las mercancías sea inferior
+a un valor máximo por debajo del cual
+no se recauden derechos o impuestos a la
 importación;
-b) las mercancías estén sujetas a derechos e impuestos a la
-importación cuyo importe sea inferior al mínimo fijado por el
+b) las mercancías estén sujetas a derechos
+e impuestos a la importación cuyo importe
+sea inferior al mínimo fijado por el
 Estado para fines de recaudación; o
-c) el valor de las mercancías sea inferior a los valores límite
-especificados por debajo de los cuales las mercancías puedan
-ser objeto de levante o despacho inmediatamente, sobre la
-base de una sencilla declaración y el pago de los derechos e
-impuestos a la importación aplicables, o dando a la aduana
-la seguridad de que se efectuará dicho pago; o
-d) las mercancías hayan sido importadas por una persona
-autorizada y sean de un determinado tipo.
+c) el valor de las mercancías sea inferior
+a los valores límite especificados por
+debajo de los cuales las mercancías puedan
+ser objeto de levante o despacho
+inmediatamente, sobre la base de una
+sencilla declaración y el pago de los
+derechos e impuestos a la importación
+aplicables, o dando a la aduana
+la seguridad de que se efectuará dicho
+pago; o
+d) las mercancías hayan sido importadas por
+una persona autorizada y sean de un
+determinado tipo.
 4.4.5 Los organismos competentes permitirán que las mercancías que se hayan descargado de una aeronave en un aeropuerto se trasladen a cualquier recinto de depósito aduanero para fines de despacho. Los procedimientos de aduanas relativos a tal traslado serán los más simplificados posibles.
 4.4.6 Cuando por causa de error, emergencia o inaccesibilidad a la llegada, las mercancías no se descarguen en el lugar de destino previsto, los organismos competentes no impondrán sanciones, multas u otros cargos similares siempre que:
-a) el explotador de la aeronave o su agente autorizado notifique
-este hecho a la aduana, dentro del plazo límite establecido
+a) el explotador de la aeronave o su agente
+autorizado notifique este hecho a la aduana,
+dentro del plazo límite establecido
 en la normativa aduanera;
-b) se dé una razón válida por la que no pudieron descargarse las
-mercancías, que resulte aceptable para la aduana;
-c) el manifiesto de carga se enmiende debidamente; y
-d) se disponga de las mercancías conforme a las normas aduaneras
-pertinentes.
+b) se dé una razón válida por la que no
+pudieron descargarse las mercancías,
+que resulte aceptable para la aduana;
+c) el manifiesto de carga se enmiende
+debidamente; y
+d) se disponga de las mercancías conforme a
+las normas aduaneras pertinentes.
 4.4.7 Cuando por causa de error o problemas de tramitación, las mercancías se descarguen en un aeropuerto sin que figuren en el manifiesto de carga, los organismos competentes no impondrán sanciones, multas u otros cargos similares siempre que:
-a) el explotador o su agente autorizado notifique este hecho a
-la Aduana, dentro del plazo límite fijado;
-b) se dé una razón válida por la que no se informó de las
-mercancías, que resulte aceptable para la Aduana;
-c) el manifiesto de carga se enmiende debidamente; y
-d) se disponga de las mercancías conforme a las normas aduaneras
-pertinentes.
+a) el explotador o su agente autorizado
+notifique este hecho a la Aduana,
+dentro del plazo límite fijado;
+b) se dé una razón válida por la que no
+se informó de las mercancías, que
+resulte aceptable para la Aduana;
+c) el manifiesto de carga se enmiende
+debidamente; y
+d) se disponga de las mercancías conforme
+a las normas aduaneras pertinentes.
 Cuando corresponda y siempre que se cumplan los requisitos previstos, se facilitará la expedición de las mercancías a su lugar de destino correcto.
 4.4.8 Cuando se despachen mercancías a otro país, pero no han sido objeto de levante para el consumo interior de dicho país, y posteriormente se exija que se devuelvan o que se reexpidan a otro lugar de destino, se permitirá que las mercancías se reexpidan sin exigir licencias de importación, exportación o tránsito, si esto no constituye una infracción de las leyes y reglamentos vigentes.
 4.4.9. Los organismos competentes eximirán al explotador de aeronave o, cuando corresponda, a su agente autorizado, de los derechos e impuestos a la importación cuando las mercancías se hayan entregado en un depósito aduanero habilitado, en conformidad a la normativa vigente.
@@ -370,13 +411,16 @@ Personas no admisibles y expulsadas
 5.2.7 Los organismos competentes examinarán la autorización de ingreso de una persona al país que haya sido considerada no admisible en otro Estado, si dicha persona inició su viaje en el territorio nacional.
 5.2.8 Los organismos competentes no impondrán multas a los explotadores de aeronaves cuando las personas que lleguen o que se encuentren en tránsito resulten estar documentadas inapropiadamente, salvo que obstaculizaren o impidieren el reembarque de las personas no admisibles por esta causal y en los demás casos que prevea la normativa vigente.
 5.2.9 Los organismos competentes no impedirán la salida de la aeronave de un explotador mientras esté pendiente que se determine la admisibilidad de alguno de los pasajeros que llegan en esa aeronave. Sin perjuicio de lo anterior, el explotador deberá reembarcar a la persona declarada no admisible en el menor plazo posible.
+5.2.10 Cuando el retiro de una persona no admisible se relacione con un niño, niña o adolescente que viaja sin la compañía de un adulto, la autoridad que ordena el retiro tomará las medidas apropiadas que aseguren su interés superior en el punto de salida, de tránsito o destino.
 5.3. PERSONAS EXPULSADAS O DEPORTADAS
 5.3.1. La PDI notificará al afectado la orden de expulsión y le indicará además el nombre del país de destino.
 5.3.2. Los organismos competentes que ordenen y ejecuten el traslado de una persona expulsada de su territorio, se harán cargo de todas las obligaciones, responsabilidades y costos relacionados con el retiro.
 5.3.3. La PDI comunicará y coordinará con los explotadores de aeronaves el retiro de una persona expulsada. Asimismo, se pondrá a disposición de aquellos tan pronto como sea posible:
-a) toda la información pertinente que permita al explotador de
-aeronaves disponer medidas de seguridad para el vuelo, y
-b) los nombres y nacionalidades del personal de escolta.
+a) toda la información pertinente que permita
+al explotador de aeronaves disponer
+medidas de seguridad para el vuelo, y
+b) los nombres y nacionalidades del personal
+de escolta.
 5.3.4. El explotador de aeronaves o piloto al mando tendrán derecho a denegar el transporte de la persona deportada a bordo de determinado vuelo cuando existan inquietudes razonables relacionadas con la seguridad operacional o la protección del vuelo en cuestión.
 5.3.5. Para el retiro de una persona expulsada los organismos competentes utilizarán vuelos directos sin escalas, en la medida de lo posible.
 5.3.6. La PDI presentará al explotador de aeronaves toda la documentación oficial de viaje requerida para todo Estado de tránsito o de destino, cuando se presente a la persona expulsada para su retiro.
@@ -384,6 +428,7 @@ b) los nombres y nacionalidades del personal de escolta.
 5.3.8. Los organismos competentes considerarán la admisión al territorio nacional de una persona expulsada de otro Estado que tenga residencia válida, en conformidad a la normativa vigente.
 Asimismo, se admitirá en el territorio nacional a una persona expulsada de otro Estado que tenga residencia válida en Chile.
 5.3.9. Al determinar que una persona expulsada debe ser escoltada y el itinerario comprende una escolta en un Estado intermedio cuando así se exija por éste, los organismos competentes se cerciorarán de que la escolta permanezca con la persona expulsada hasta su destino final, a menos que se hayan convenido una forma alternativa de cumplimiento, antes de la llegada, entre las autoridades y el explotador de aeronaves participante en el lugar de tránsito.
+5.3.10 Cuando el retiro de una persona deportada se relacione con un niño, niña o adolescente que viaja sin la compañía de un adulto, la autoridad que ordena la deportación tomará las medidas apropiadas que aseguren su interés superior en el punto de salida, de tránsito o destino.
 5.4 OBTENCIÓN DE UN DOCUMENTO DE VIAJE SUSTITUTIVO
 5.4.1. Cuando deba obtenerse un documento de viaje sustitutivo, a fin de facilitar el retiro y la aceptación de la persona en el país, la PDI proporcionará toda la asistencia que sea necesaria para la obtención de dicho documento.
 5.4.2. Cuando los organismos competentes reciban una solicitud a efectos de proporcionar los documentos de viaje sustitutivos contemplados en la normativa vigente, para facilitar el regreso de un chileno, responderá a tal petición en el más breve plazo posible o, a más tardar a los 30 días de efectuada la solicitud, otorgando el documento de viaje sustitutivo correspondiente o informando oficialmente al Estado solicitante que la persona en cuestión no es de nacionalidad chilena.
@@ -489,6 +534,17 @@ II. Acceso a los servicios aéreos
 8.8.2 La autoridad aeronáutica, en coordinación con los organismos competentes, proporcionará las facilidades de entrada temporal al país de los representantes de los explotadores, para permitir que presten asistencia a los sobrevivientes y a sus familiares, a los familiares de las victimas fallecidas del accidente y a las autoridades competentes de sus Estados.
 8.8.3 Los documentos de viaje de emergencia u otro análogo que fuera necesario expedir para nacionales sobrevivientes de un accidente aéreo y que se encuentren en el exterior, serán otorgados por el consulado general o de profesión correspondiente al Estado del suceso, cuando corresponda.
 8.8.4 La autoridad aeronáutica en coordinación con los organismos competentes, prestarán toda la asistencia necesaria, tal como hacer los arreglos para el transporte y el despacho de aduanas para la repatriación de los restos mortales a sus países de origen, a solicitud de los familiares de los fallecidos o del explotador de la aeronave que ha sufrido el accidente.
+CAPÍTULO 9
+Sistemas de intercambio de datos de pasajeros
+9.1 DATOS DEL SISTEMA API
+9.1.1 El Ministerio del Interior y Seguridad Pública, a través de la Subsecretaría del Interior, ajustará el sistema a las normas técnicas reconocidas internacionalmente, en conformidad a lo previsto en el Convenio de Aviación Civil Internacional y sus anexos.
+9.1.2 Al especificar la información de identificación sobre los pasajeros y miembros de la tripulación que ha de transmitirse, la Subsecretaría del Interior sólo exigirá la información contenida en los DVLM o DVLM electrónicos. Toda información exigida se ajustará a las especificaciones que figuran en las orientaciones OMA/IATA/OACI sobre API para los mensajes UN/EDIFACT PAXLST. Toda forma de comunicación entre las partes afectadas, se basará en estándares de ciberseguridad definidos por el Ministerio del Interior y Seguridad Pública.
+Asimismo, los elementos de los datos requeridos serán solo los determinados en el mensaje UN/EDIFACT PAXLST, salvo que se incorporen elementos adicionales mediante el proceso de solicitud de mantenimiento de datos (DMR) de la OMA.
+9.1.3 El intercambio de datos API deberá, en la mayor medida posible, limitar la carga operacional y administrativa a los explotadores de aeronaves, mejorando al mismo tiempo la facilitación de los pasajeros, siempre resguardando los estándares de seguridad del Ministerio del Interior y Seguridad Pública.
+9.1.4 Una vez implementado un sistema API, no podrá exigirse adicionalmente a los explotadores de aeronaves un manifiesto de pasajeros impreso.
+9.2 DATOS DEL SISTEMA PNR
+9.2.1 El Ministerio del Interior y Seguridad Pública, a través de la Subsecretaría dei Interior, ajustará los requisitos de información de datos y su tratamiento a las versiones actualizadas de las Directrices sobre PNR de OACI y textos de orientación sobre la utilización de los mensajes de OMA.
+9.2.2 Para la transferencia de datos PNR, el Ministerio del Interior y Seguridad Pública, a través de la Subsecretaría del Interior, adoptará e implantará el mensaje PNRGOV basado en el EDIFACT como método primario para la transferencia de datos entre el explotador de aeronave y la Subsecretaría del Interior, a fin de garantizar la interoperabilidad mundial.
 .
 APÉNDICE 6
 RECOMENDACIÓN DEL CONSEJO DE COOPERACIÓN ADUANERA
