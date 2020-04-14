@@ -1,0 +1,2 @@
+1.- Apruébanse las siguientes modificaciones al Programa del Fondo Único de Prestaciones Familiares y Subsidios de Cesantía para el ejercicio del año 2019, aprobado por el decreto exento Nº 340, de 2018, del Ministerio del Trabajo y Previsión Social .
+2.- Reemplázase el Anexo del Presupuesto del Fondo Único de Prestaciones Familiares y Subsidios de Cesantía para el año 2019, el que fue aprobado por el decreto exento Nº 340, de 2018, del Ministerio del Trabajo y Previsión Social, por el siguiente:
