@@ -1,0 +1,1 @@
+Artículo sexto: Téngase presente que, por razones de economía, eficiencia y de buen servicio, las nóminas de nombre "Anexo 1" y "Anexo 2" a que hacen referencia los artículos primero y segundo de este acto, se encontrarán a disposición de los interesados en la página web www.docentemas.cl, lo anterior, es sin perjuicio de lo indicado en el artículo anterior.
