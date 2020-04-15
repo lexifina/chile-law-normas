@@ -22,7 +22,7 @@ adicionales
 (Pimpinella anisum)
 Arroz (paddy) Argentina, Sin declaraciones
 Paraguay adicionales
-Oryza sativa Uruguay
+Oryz a sativa Uruguay
 Avena Argentina, Sin declaraciones
 adicionales
 (Avena sativa) Canadá
@@ -53,7 +53,7 @@ adicionales
 cardamomum)
 Comino Cualquier origen Sin declaraciones
 adicionales
-(Cuminum cyminu m)
+(Cumin um cyminum)
 Frejol
 Mungo Trogoderma rium y contra insectos de
 la Familia
@@ -227,36 +227,28 @@ graecum origen adicionales
 4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
-6.1 Contra Trogoderma granarium (Coleoptera: Dermestidae) para todas las especies de granos que tienen corno requisito esta plaga:
-FUMIGANTE: BROMURO DE METILO (presión atmosférica normal)
-Dosis Tiempo de Temperatura del
-Exposición Producto
-(gr/m3) (horas) (°C)
-40 12 32,2 o más
-56 12 26,5 - 32,1
-72 12 21,0 - 26,4
-96 12 15,5 - 20,9
-120 12 10,0 - 15,4
-144 12 4,5 - 9,9
+6.1 Contra Trogoderma granarium (Coleoptera: Dermestidae) para todas las especies de granos que tienen como requisito esta plaga:
+PRODUCTO: Bromuro de Metilo (presión atmosférica normal)
+.
+USDA/APHIS/PPQ. Manual de Tratamiento. T302-e-3-MB.
 6.2 Contra Trogoderma granarium (Coleoptera: Dermestidae), sólo para granos de cebada (Hordeum vulgare) para maltear:
 6.2.1 Para envíos a granel:
-FUMIGANTE: FOSFINA (presión atmosférica normal)
-Dosis Tiempo de Temperatura mínima
-(grPH3/m3) Exposición del Producto
-(días) (°C)
-8 11 16,0 o más
-9 15 11,0 - 15,9
-10 21 10,0 - 10,9
+FUMIGANTE: Fosfina (presión atmosférica normal)
+.
+EPPO Standard PM 10/22
 6.2.2 Para envíos en contenedores:
-FUMIGANTE: FOSFINA (presión atmosférica normal)
-Dosis Tiempo de Temperatura mínima
-(grPH3/m3) Exposición del Producto
-(días) (°C)
-6 6 20,1 o más
-7 11 16,0 - 20,0
-8 15 11,0 - 15,9
-9 21 10,0 - 10,9
+FUMIGANTE: Fosfina (presión atmosférica normal)
+EPPO Standard PM 10/22
 6.2.3 Para el caso de granos de cebada (Hordeum vulgare) para maltear que provengan de un país de origen que no cuente con las capacidades para cumplir con los tratamientos fitosanitarios propuestos en los puntos 6.2.1 y 6.2.2, se evaluará la posibilidad de aplicación de permisos específicos de importación caso a caso, en los cuales se contemplarán medidas a aplicar en destino, resguardo u otras que el Servicio estime convenientes.
+6.3 Contra insectos de la Familia Bruchidae y Prostephanus truncatus (Coleoptera Bostrichidae).
+PRODUCTO: Fosfamina (presión atmosférica normal)
+.
+FAO, Manual de fumigación para control de insectos.
+6.4 Contra Tribollum madens (Coleoptera: Tenebrionidae):
+PRODUCTO: Bromuro de Metilo (presión atmosférica normal)
+.
+USDA/APHIS/PPQ. Manual de Tratamiento. T302-e-1-MB.
+6.5 En aquellos casos en que se soliciten tratamientos contra Trogoderma granarium e insectos de la Familia Bruchidae, será válido el tratamiento que se exige contra Trogoderma granarium.
 7. Para el ingreso de granos provenientes de orígenes distintos a los señalados expresamente o no regulados en la presente resolución, el servicio, a petición del interesado, fijará los requisitos fitosanitarios de importación, de acuerdo al resultado del Análisis del Riesgo de Plagas.
 8. A su arribo al país las partidas deberán ser inspeccionadas por funcionarios del Servicio Agrícola y Ganadero destacados en el puerto de ingreso, quienes, después de la inspección documental y física, resolverán su internación. El incumplimiento de las normas y procedimientos dispuestos en la presente resolución y la detección de alguna plaga cuarentenaria para Chile, que no corresponda a semillas de malezas, determinará la retención de la partida para evaluar las medidas fitosanitarias que se adoptarán en cada caso, entre las que se incluyen el tratamiento cuarentenario, la destrucción o la reexportación, si la evaluación del riesgo así lo amerita. Dichas medidas dependerán de la plaga cuarentenaria detectada, del grano o producto a importar, el procesamiento al que será sometido y su destino final.
 En caso que se detecten en el envío la presencia de semillas de malezas cuarentenarias para Chile, el Servicio autorizará el traslado desde el puerto de ingreso hasta el lugar de depósito, siempre que se adopten las normas de resguardo señaladas en el numeral 11 de la presente resolución.
