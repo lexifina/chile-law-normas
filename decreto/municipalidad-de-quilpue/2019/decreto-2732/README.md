@@ -1,6 +1,6 @@
 # Decreto 2732 de 2019, Municipalidad de Quilpué: APRUEBA ACTUALIZACIÓN AL PLAN REGULADOR COMUNAL DE QUILPUÉ
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1134274&idVersion=2019-07-26>
-- Date: 2019-07-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de julio de 2019 (2019-07-26); publicada en el Diario Oficial el 26 de julio de 2019, promulgada el 23 de julio de 2019)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1134274&idVersion=2020-04-16>
+- Date: 2020-04-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de abril de 2020 (2020-04-16))
 - Text layer: html
 - Units: 17
