@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia voluntaria al cargo de Director de la Corporación Nacional del Cobre de Chile (Codelco), presentada por don Ignacio Briones Rojas, cédula nacional de identidad N° 12.232.813-9, a contar del 28 de octubre de 2019.
