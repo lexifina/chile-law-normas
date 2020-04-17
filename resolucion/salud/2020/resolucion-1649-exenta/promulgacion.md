@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Secretario Regional Ministerial de Salud, Alex Olivares Vega, Jefe Departamento Acción Sanitaria, Secretaría Regional Ministerial de Salud Región de la Araucanía.
