@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, la persona nombrada asumirá sus funciones a contar de la fecha señalada en el artículo primero del presente decreto, sin esperar su total tramitación.
