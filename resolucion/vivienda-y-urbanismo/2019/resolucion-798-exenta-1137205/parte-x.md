@@ -59,6 +59,10 @@ En dicho proceso, la condición de copropiedad formalizada será acreditada medi
 En el caso de los proyectos que ingresen a Serviu en la modalidad de Subsidio a la Familia, los PSAT deberán identificar en la presentación del Plan de Habilitación Social, al técnico o profesional del área jurídica que será responsable y estará a cargo de conducir las acciones correspondientes al proceso de formalización de la copropiedad.
 15. La ejecución de los proyectos seleccionados, los gastos de asistencia técnica, las obras de acondicionamiento térmico y/o eficiencia energética, así como los incrementos de subsidio, serán financiados con los recursos disponibles para este llamado, conforme a lo establecido en el resuelvo 16 de la presente resolución exenta.
 16. Los recursos disponibles para efectuar la selección de proyectos en Condominios Sociales que resulten certificados como Copropiedades Objeto del Programa, serán los siguientes:
+Región Monto Total (U.F.)
+O'Higgins, 1ª selección 60.000,0
+O'Higgins, selección complementaria 38.664,0
+Total 98.664,0
 De existir saldos luego de la selección, estos quedarán a disposición de nivel central para su redistribución, a fin de asegurar la completa asignación de los recursos del programa.
 En la resolución de selección se identificará aquellos condominios insertos en conjuntos habitacionales que, en virtud de las resoluciones citadas en los vistos N° 4, 5, 6 o 7 de esta resolución, se encuentran en barrios seleccionados por el Programa de Recuperación de Barrios.
 17. Los factores de prelación deberán ser aplicados por una Comisión Evaluadora que convocará el Secretario Regional Ministerial, integrada por a lo menos 2 profesionales representantes de la Seremi y 2 profesionales del Serviu respectivo, en base a los factores descritos a continuación:
