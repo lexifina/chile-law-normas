@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del día 3 de enero de 2020 hasta el 11 de mayo de 2022, como director de la Corporación Nacional del Cobre de Chile (Codelco), en virtud de lo dispuesto en el artículo 8° letra a) del decreto ley N° 1.350, de 1976, del Ministerio de Minería , al señor Rodrigo Andrés Cerda Norambuena, cédula nacional de identidad N° 12.454.621-4.
