@@ -1,1 +1,0 @@
-2º.- Apruébase el texto del Reglamento por el que deberá regirse el "Comité de Supervisión de Contratos Sobre Concesiones Mineras ubicadas en El Salar de Atacama": "REGLAMENTO COMITÉ DE SUPERVISIÓN DE CONTRATOS SOBRE CONCESIONES MINERAS UBICADAS EN EL SALAR DE ATACAMA"
