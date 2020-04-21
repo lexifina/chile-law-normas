@@ -1,0 +1,1 @@
+Mediante resolución exenta I Nº 3, de 18 febrero 2020, el Jefe Departamento Administración Inmobiliaria, ha aprobado el Contrato de Arrendamiento, suscrito con fecha 29 enero 2020, entre el Instituto de Previsión Social y Obras Menores en Construcción Rolando Alfredo Castillo Lara EIRL.-
