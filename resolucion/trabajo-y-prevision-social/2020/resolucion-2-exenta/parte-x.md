@@ -1,0 +1,1 @@
+Mediante resolución exenta I Nº 2, de 23 enero 2020, el Jefe Departamento Administración e Inmobiliaria, ha aprobado el documento "Modificación Contrato de Arriendo", suscrito con fecha 15 de enero 2020, entre el Instituto de Previsión Social y la Inmobiliaria e Inversiones Ligure Ltda., continuadora legal de Cesare Rossi y Compañía Ltda.-
