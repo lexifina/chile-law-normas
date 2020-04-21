@@ -1,0 +1,1 @@
+Mediante resolución exenta I Nº 4, de 26 febrero 2020, el Jefe Departamento Administración e Inmobiliaria, ha aprobado la "Modificación Contrato de Arriendo" suscrito con fecha 13 febrero 2020, por medio del cual las partes acuerdan modificar el Contrato de Arrendamiento de fecha 31 diciembre 1997, aprobado por resolución exenta Nº 530/1997.-
