@@ -1,0 +1,1 @@
+Mediante resolución exenta I Nº 5, de 12 marzo 2020, el Jefe Departamento Administración e Inmobiliaria, ha aprobado el Contrato de Arrendamiento de la Oficina C del inmueble singularizado, suscrito con fecha 6 marzo 2020, donde el Centro de Atención Previsional Integral Mejillones realizará las actividades propias del Instituto en dicha comuna.-
