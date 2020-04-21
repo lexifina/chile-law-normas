@@ -1,0 +1,1 @@
+Por decreto exento Nº 204, de fecha 18 de octubre de 2019, de este Ministerio, nómbrase como miembros de los Comités Científicos Técnicos contemplados en la Ley General de Pesca y Acuicultura a las siguientes personas, en los cupos y por la duración que se indica, y declárense desiertos los cupos correspondientes, según las siguientes tablas:
