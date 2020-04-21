@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que, respecto de los procedimientos contenciosos, en aquellas actuaciones que deban realizarse hasta el 30 de abril de 2020, o cuyo plazo fatal expire en dicho período, podrán las partes alegar entorpecimiento de acuerdo a las normas generales que rigen dichos procedimientos.
