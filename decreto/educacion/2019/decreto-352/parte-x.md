@@ -1,0 +1,5 @@
+I. Nómbrese a don Cristian Celedonio O'Ryan Squella, cédula nacional de identidad Nº 12.585.496-6, en calidad de titular, en el cargo de Superintendente de Educación, grado 1º de la Escala Fiscalizadora de Remuneraciones de la Planta Directiva, de Primer Nivel Jerárquico de Alta Dirección Pública.
+II. Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones a contar del día 19 de noviembre de 2019, sin esperar la total tramitación del presente decreto.
+III. En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años contados desde la fecha señalada anteriormente, sin perjuicio de la facultad de renovarlo en los términos previstos en el precepto citado.
+IV. Tendrá derecho a un 1% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 1.486, de 2012, del Ministerio de Hacienda.
+V. Páguese las remuneraciones correspondientes con cargo a los fondos de la Superintendencia de Educación, contemplados en la Ley de Presupuestos del Sector Público vigente año 2019.
