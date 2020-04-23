@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 1 de febrero de 2020, la renuncia voluntaria presentada por don Alejandro Moya Santibáñez, RUN 12.264.436-7, al cargo de Director General del Crédito Prendario, grado 3 de la EUS, de la Planta Directiva de la referida institución.
+2º Déjese establecido que don Alejandro Moya Santibáñez no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
