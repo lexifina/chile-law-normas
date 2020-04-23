@@ -1,0 +1,3 @@
+1º.- Modifíquese la resolución exenta Nº 1.561, de 11 de septiembre de 2019, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, reemplazando el numeral 1 de su parte resolutiva por el siguiente:
+"1º Autorízase a la empresa Importadora de Tabacos Nady Basti Ltda., para la comercialización en el país de las marcas de productos de tabaco Amsterdamer, Mac Baren, Pueblo y Raw, en las variedades y formato indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.".
+2º.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 1.561, de 11 de septiembre de 2019, del Ministerio de Salud.
