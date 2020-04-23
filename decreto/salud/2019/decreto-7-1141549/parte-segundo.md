@@ -1,0 +1,1 @@
+Artículo segundo.- El presente decreto entrará en vigencia 90 días después de su publicación en el Diario Oficial, fecha en la cual quedará derogado el decreto supremo Nº 158, de 2004 , de esta Cartera de Estado.
