@@ -1,0 +1,1 @@
+Artículo único: Fíjese la Clave Única como Método de Autenticación para poder realizar trámites y actuaciones en el Portal según se establece en el artículo 2° , letra h), del reglamento del artículo cuarto de la ley N° 21.207 aprobado mediante decreto supremo N° 27, de 2020, del Ministerio de Economía, Fomento y Turismo .
