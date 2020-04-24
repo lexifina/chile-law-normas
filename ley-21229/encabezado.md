@@ -1,0 +1,4 @@
+LEY NÚM. 21.229
+AUMENTA EL CAPITAL DEL FONDO DE GARANTÍA PARA PEQUEÑOS Y MEDIANOS EMPRESARIOS (FOGAPE) Y FLEXIBILIZA TEMPORALMENTE SUS REQUISITOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
