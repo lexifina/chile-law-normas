@@ -1,0 +1,2 @@
+Por resolución exenta Nº 1.068, de 20 de abril de 2020, de esta Subsecretaría, se amplía en un mes, los plazos contemplados en los artículos 23Ñ y 23R , del DS Nº 319, de 2001 , del actual Ministerio de Economía, Fomento y Turismo, para todos los centros de cultivo, a partir del 18 de marzo de 2020 y hasta que se deje sin efecto esta medida por acto posterior.
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
