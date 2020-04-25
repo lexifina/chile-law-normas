@@ -1,0 +1,2 @@
+Artículo primero: Desígnese como representante de las instituciones de educación superior para integrar el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, de acuerdo a lo establecido en el artículo cuarto letra g) de la ley N° 20.416 y el artículo 3° letra g) del decreto supremo N° 76, de 2010, del Ministerio de Economía, Fomento y Turismo , a:
+- José Luis Parra Arias, cédula de identidad N° 14.630.003-0, Director del Observatorio Estratégico de la Alianza del Pacífico, de la Pontificia Universidad Católica de Chile.
