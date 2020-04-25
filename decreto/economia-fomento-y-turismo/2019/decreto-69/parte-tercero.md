@@ -1,0 +1,2 @@
+Artículo tercero: Doña María Loreto Bresky Ruiz, tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que corresponda a la Planta de Directivo, grado 1° de la Escala de Fiscalizadores.
+Tendrá derecho asimismo a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en la ley N° 19.882, cuyo porcentaje ascenderá al 1% de las remuneraciones brutas de carácter permanente que perciba como funcionaria. Lo anterior, conforme así se señala en el decreto supremo N° 380, de 8 de abril de 2009.
