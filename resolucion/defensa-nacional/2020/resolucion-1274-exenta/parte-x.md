@@ -1,0 +1,3 @@
+A.- Cancelar la realización de la Vigésima Primera Feria Internacional del Aire y del Espacio, año 2020, en virtud de lo señalado en los vistos y considerandos citados precedentemente, a contar del 13.Mar.2020.
+B.- Pasen los antecedentes a la Feria Internacional del Aire y del Espacio, para que, a través de su presidente, se dicten todos los actos administrativos necesarios para dar término a los procesos de contratación actualmente en curso, de conformidad con la legislación vigente aplicable a cada caso, resguardando debidamente los intereses institucionales.
+C.- La presente resolución deberá ser publicada en el Diario Oficial de conformidad con el artículo 48 letra b) de la ley Nº 19.880.
