@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 24 de junio de 2019, a doña María Loreto Bresky Ruiz, RUN N° 10.730.726-5, de profesión abogada, en el cargo de Directora Nacional del Instituto Nacional de Propiedad Industrial (Inapi), que corresponde al Primer Nivel Jerárquico.
