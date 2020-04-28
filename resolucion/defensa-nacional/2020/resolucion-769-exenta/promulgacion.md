@@ -1,0 +1,1 @@
+Anótese y comuníquese la presente resolución a las Autoridades Fiscalizadoras de la Ley Nº 17.798 sobre Control de Armas. Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de esta Dirección General para su registro y control posterior.- Hugo Lo Presti Rojas, General de Brigada, Director General de Movilización Nacional.
