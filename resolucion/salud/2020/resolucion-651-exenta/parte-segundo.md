@@ -1,0 +1,1 @@
+Segundo: Déjese establecido, que por razones impostergables de buen servicio, lo resuelto tendrá vigencia a contar de la presente fecha, sin esperar la total tramitación del presente acto administrativo.
