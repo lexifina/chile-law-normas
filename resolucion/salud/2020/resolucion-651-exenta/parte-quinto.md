@@ -1,0 +1,1 @@
+Quinto: Publíquese la presente resolución, una vez totalmente tramitada, en el sitio electrónico de la Secretaría Regional Ministerial de Salud del Maule con objeto de dar cumplimiento a lo previsto en el artículo 7° de la ley 20.285 sobre Acceso a la Información Pública y en el artículo 51 de su Reglamento.
