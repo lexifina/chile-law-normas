@@ -1,0 +1,1 @@
+3. Anótese y comuníquese la presente resolución a la totalidad de las autoridades fiscalizadoras de la ley N° 17.798, mediante la entrega de un ejemplar. Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de esta Dirección General.- Hugo Lo Presti Rojas, General de Brigada, Director General de Movilización Nacional.
