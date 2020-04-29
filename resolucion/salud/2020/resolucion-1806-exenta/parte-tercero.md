@@ -1,0 +1,1 @@
+Tercero: Téngase presente, que en virtud del artículo 8 del Código Sanitario, para asegurar el cumplimiento de la presente resolución, esta Autoridad Sanitaria podrá requerir el auxilio de la fuerza pública en caso de ser necesario.
