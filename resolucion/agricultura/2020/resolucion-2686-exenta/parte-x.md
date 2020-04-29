@@ -1,0 +1,1 @@
+1. Prorrógase la vigencia de la resolución Nº 3.878, de 2018 , que reconoce al Centro de Producción Micro Paradox Inc., para la exportación de plantas clonales a raíz desnuda de Juglans regia x Juglans hindsii y Juglans regia x Juglans microcarpa, desde Estados Unidos de Norteamérica a Chile, hasta el 30 de junio de 2022.
