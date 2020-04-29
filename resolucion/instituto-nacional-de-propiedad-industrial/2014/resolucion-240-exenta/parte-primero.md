@@ -60,5 +60,5 @@ Tasa de protesta (Reglas 40.2.e)
 y 68.3.e)) 350
 Costo de copias (Reglas 44.3.b)
 y 71.2.b)), por cada documento 10
-Costo de copias (Regla 94.2)),
+Costo de copias (Regla 94.2))
 por cada documento 10
