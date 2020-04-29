@@ -1,0 +1,1 @@
+Segundo. En todo lo no modificado rigen íntegramente la resolución exenta Nº 132, de 2009, modificada por la resolución exenta Nº 101, de 2011, y la resolución exenta Nº 240, de 2014, que fijaron tasas a aplicar en el marco del PCT.
