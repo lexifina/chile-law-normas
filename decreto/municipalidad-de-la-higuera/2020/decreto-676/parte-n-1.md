@@ -1,0 +1,1 @@
+1. Deróguese el siguiente Límite Urbano en la comuna de La Higuera: Límite Urbano de Caleta Los Hornos, comuna de La Higuera, decreto Nº17, de fecha 05.01.1978, publicado en D.O. con fecha 28.01.1978.
