@@ -1,0 +1,1 @@
+5. Los antecedentes del Plan Regulador Comunal de La Higuera, estarán disponibles a la Comunidad en la Dirección de Obras Municipales y en la Secretaría Comunal de Planificación de la Ilustre Municipalidad de La Higuera.
