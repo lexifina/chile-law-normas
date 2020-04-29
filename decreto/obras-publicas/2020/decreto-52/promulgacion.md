@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Alfredo Moreno Charme, Ministero de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Cristóbal Leturia Infante, Subsecretario de Obras Públicas.
