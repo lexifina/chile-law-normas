@@ -80,5 +80,5 @@ La medida de este numeral tendrá el carácter de indefinido.
 VIII. Disposiciones Generales.
 34. Instrúyase a las autoridades sanitarias la difusión de las medidas sanitarias por los medios de comunicación masivos.
 35. Déjese constancia que las medidas dispuestas en esta resolución podrán prorrogarse si las condiciones epidemiológicas así lo aconsejan.
-36. Déjese constancia que las resoluciones Nº 180 , Nº 183 , Nº 188 , Nº 194 , Nº 200 y Nº 202 , todas de 2020 del Ministerio de Salud, siguen vigentes en lo que no fueran contrarias a esta resolución.
+36. Déjese constancia que las resoluciones Nº 180, Nº 183, Nº 188, Nº 194, Nº 200 y Nº 202, todas de 2020 del Ministerio de Salud, siguen vigentes en lo que no fueran contrarias a esta resolución.
 37. Déjese constancia que el incumplimiento de las medidas impuestas por la autoridad en virtud de esta resolución y las resoluciones señaladas en el numeral anterior serán fiscalizadas y sancionadas según lo dispuesto en el Libro X del Código Sanitario, así como en lo dispuesto en el Código Penal, cuando corresponda.
