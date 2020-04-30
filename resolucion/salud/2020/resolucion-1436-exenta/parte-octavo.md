@@ -1,0 +1,1 @@
+Octavo: La vigencia de las medidas extraordinarias establecidas en el presente acto administrativo se extenderá hasta el día 30 de septiembre del año 2020, sin perjuicio de poner término anticipado o prorrogarlo en los casos previstos en el artículo 10° del decreto supremo N° 4, de fecha 5 de febrero de 2020.
