@@ -1,0 +1,1 @@
+Que, mediante resolución exenta 2.489/2020, de fecha 13 de abril de 2020, se procedió a resolver recurso interpuesto por doña Pamela Valenzuela Morales en representación de Sociedad Vitivinícola Horizon Vin-Prestige Ltda. en causa Rol 15137761. En dicho documento se resuelve dar ha lugar al recurso interpuesto.
