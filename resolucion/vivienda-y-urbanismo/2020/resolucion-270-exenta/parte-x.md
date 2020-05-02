@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer cargo de Jefe/a Departamento grado 6 EUR, con desempeño en el Departamento de Finanzas, dependiente del Parque Metropolitano de Santiago, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de noviembre de 2019.
