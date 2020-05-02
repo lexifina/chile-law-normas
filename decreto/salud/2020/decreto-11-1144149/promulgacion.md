@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Ignacio Briones Rojas, Ministro de Hacienda.
-Transcribo para su conocimiento decreto supremo Nº 11, de 30 de marzo de 2020.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de la División Jurídica, Ministerio de Salud.
