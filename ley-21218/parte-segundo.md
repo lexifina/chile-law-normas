@@ -1,0 +1,1 @@
+Artículo segundo.- El primer reajuste que corresponda por aplicación de lo dispuesto en el artículo 14, se concederá a contar del 1 de marzo del año siguiente al de la entrada en vigencia de la presente ley.
