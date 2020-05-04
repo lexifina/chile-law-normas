@@ -1,0 +1,1 @@
+Disposición transitoria.- El presente decreto entrará en vigencia una vez publicado en el Diario Oficial, pudiendo hacerse aplicable sus disposiciones a todas aquellas solicitudes de otorgamiento o modificación de concesión que se encuentren en ese momento en etapa de trámite ante la Subsecretaría de Telecomunicaciones.
