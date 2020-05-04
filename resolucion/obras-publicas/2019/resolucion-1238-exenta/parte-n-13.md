@@ -1,0 +1,1 @@
+13. Téngase presente que la Dirección General de Aguas tiene la facultad de solicitar y requerir información cada vez que lo estime, en su calidad de ente regulador, conforme lo establece el artículo 173 Nº 1 del Código de Aguas y demás artículos pertinentes de dicho cuerpo legal.
