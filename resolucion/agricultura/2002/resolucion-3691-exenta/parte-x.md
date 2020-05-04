@@ -16,7 +16,7 @@ Espinaca Spinacea oleracea
 Guinda Prunus avium; P. cerasus
 Manzanas Malus spp.
 Naranja Citrus sinensis
-Pasas de Uva Vitis spp.
+Eliminada.
 Pera Pyrus spp
 Perejil Petroselinum crispum (P. hortense)
 Puerros Allium porrum
