@@ -1,0 +1,1 @@
+12. Ordénase a aquellos titulares de derechos de aprovechamiento de aguas que se encuentren dentro del Estándar Caudales Muy Pequeños realizar la primera medición del año dentro de los primeros 10 días corridos de enero y la última medición del año dentro de los últimos 10 días corridos de diciembre. El primer año de instalado el sistema deberá medir solo en diciembre.
