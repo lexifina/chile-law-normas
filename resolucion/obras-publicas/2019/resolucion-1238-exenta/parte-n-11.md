@@ -1,0 +1,1 @@
+11. Ordénase a aquellos titulares de derechos de aprovechamiento de aguas que se encuentren dentro del Estándar Menor, realizar la medición de enero dentro de los primeros 10 días corridos de dicho mes y la medición de diciembre dentro de los últimos 10 días corridos de dicho mes.
