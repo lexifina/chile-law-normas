@@ -365,6 +365,8 @@ Los proyectos deberán asegurar el desarrollo de actividades de forma constante 
 Los planes de reinserción y continuidad educativa individual se establecen en concordancia con la situación específica de cada estudiante considerando las circunstancias y características de su proceso de reingreso, el que podrá realizarse en el mismo establecimiento educacional u otro. Se establecen, principalmente, las metas a alcanzar, las estrategias de apoyo, los procedimientos para la re-vinculación y permanencia en espacios escolares.
 ANEXOS.
 .
+.
+.
 ---------------------------------------------------------------
 (5) Se refiere a lo señalado en Punto 3, numeral desde 3.1 hasta 3.5 del Capítulo II. BASES TÉCNICAS.
 .
