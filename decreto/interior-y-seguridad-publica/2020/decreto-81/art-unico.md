@@ -1,0 +1,1 @@
+Artículo único. Prorróguese el estado de latencia de la capacidad de carga demográfica del territorio especial de Isla de Pascua, declarado mediante el decreto supremo N° 1.428 de 2018, del Ministerio del Interior y Seguridad Pública , por un plazo adicional de 12 meses a contar del vencimiento del periodo previsto en dicho acto administrativo.
