@@ -1,0 +1,12 @@
+MODIFICA LA RESOLUCIÓN Nº 330 EXENTA (V. Y U.), DE 2020, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL CAPÍTULO PRIMERO, EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS Nº 27 (V. Y U.), DE 2016, A ORGANIZACIONES COMUNITARIAS Y JUNTAS DE VECINOS, REGIDAS POR LA LEY Nº 19.418, FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU DISTRIBUCIÓN
+Santiago, 20 de abril de 2020.- Hoy se resolvió lo que sigue:
+Núm. 705 exenta.
+Visto:
+1. El decreto supremo Nº 27 (V. y U.), de 2016 y su modificación, que regula el Programa de Mejoramiento de Viviendas y Barrios y en especial lo dispuesto en su artículo 24.
+2. El decreto supremo Nº 104, de 18 de marzo de 2020, del Ministerio del Interior y Seguridad Pública , publicado con la misma fecha en el Diario Oficial, que declaró el estado de excepción constitucional de catástrofe, por calamidad pública, en el territorio chileno, por un plazo de 90 días, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.415.
+3. La resolución exenta Nº 41 (V. y U.), de fecha 9 de enero de 2020, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2020 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Mejoramiento de Viviendas y Barrios regulado por el DS Nº 27 (V. y U.), de 2016.
+4. La resolución exenta Nº 330 (V. y U.), de fecha 20 de febrero de 2020, que llama a postulación nacional en condiciones especiales para el desarrollo de Proyectos del Capítulo Primero, Equipamiento Comunitario, del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.) de 2016, a Organizaciones Comunitarias y Juntas de Vecinos, regidas por la ley Nº 19.418, fija condiciones para su aplicación, el monto de recursos disponibles y su distribución, y
+Considerando:
+a) La necesidad de modificar algunos plazos correspondientes a la primera selección y de realizar adecuaciones de carácter administrativo para el correcto desarrollo del llamado citado en el Visto Nº 4 precedente, y
+b) Los correos electrónicos del Jefe del Departamento de Atención al Déficit Cualitativo de fecha 14 de abril de 2020, del Jefe de la División de Política Habitacional de fecha 16 de abril de 2020, y de la Jefa de la División Jurídica de fecha 17 de abril de 2020, que dan cuenta de la conformidad con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
