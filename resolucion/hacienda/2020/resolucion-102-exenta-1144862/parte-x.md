@@ -1,0 +1,4 @@
+1. Desígnase a la Sra. Victoria Marie Gubbins Smith, cédula nacional de identidad Nº 21.265.421-3, en calidad de representante suplente del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile, a contar de la fecha de la presente resolución.
+2. Determínase que, por razones impostergables de buen servicio, la Sra. Gubbins Smith asumirá sus funciones a contar de la fecha antes señalada, sin esperar la total tramitación de este acto administrativo.
+3. Déjase sin efecto la designación del Sr. Cristóbal Peña Liberona, en calidad de representante suplente en el Consejo Directivo del Comité Innova Chile, contenida en el Resuelvo Nº 1 de la resolución Nº 12, de 30 de julio de 2018, del Ministerio de Hacienda .
+4. Establézcase que en todo lo no modificado, se mantiene plenamente vigente la resolución Nº 12, de 30 de julio de 2018, del Ministerio de Hacienda.
