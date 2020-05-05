@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 14 de abril de 2020 y por un periodo de tres años, al abogado consejero Sr. Juan Antonio Peribonio Poduje, RUT Nº 7.834.852-6, como Presidente del Consejo de Defensa del Estado, grado 1B de la EUS, de la Planta de Directivos de dicho Servicio.
+2.- Determínase que, por razones impostergables de buen servicio, el Sr. Peribonio Poduje asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
+3.- Impútese el gasto que irrogue este decreto supremo al presupuesto vigente del Consejo de Defensa del Estado: Partida 08, Capítulo 30, Programa 01, Subtítulo 21, ítem 01, Asignación 001.
