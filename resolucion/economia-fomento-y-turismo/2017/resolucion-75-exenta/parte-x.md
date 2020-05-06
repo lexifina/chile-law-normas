@@ -52,18 +52,19 @@ La operación de los proyectos deberá ajustarse a las instrucciones que imparta
 El cofinanciamiento del Comité de Desarrollo Productivo Regional no podrá exceder del 85% del costo total del Proyecto, con un tope máximo de $240.000.- (doscientos cuarenta mil pesos) por cada puesto de feria, de los cuales un máximo de $190.000.- (ciento noventa mil pesos) podrá ser destinado a la etapa 2: Mejorar la imagen comercial de la Feria.
 El aporte del Beneficiario será pecuniario.
 6. COSTO DE ADMINISTRACIÓN Y SEGUIMIENTO
-El Comité de Desarrollo Productivo Regional pagará a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración hasta el 15% (quince por ciento) del cofinanciamiento aprobado para el proyecto, con un tope no inferior a $500.000.- (quinientos mil pesos) y no superior de $2.000.000.- (dos millones de pesos) por proyecto.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración hasta el 15% (quince por ciento) del cofinanciamiento aprobado para el proyecto, con un tope no inferior a $500.000.- (quinientos mil pesos) y no superior a $2.000.000.- (dos millones de pesos) por proyecto.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 7. CRITERIOS DE EVALUACIÓN
 Evaluación Beneficiarios.
 La evaluación se realizará, de conformidad con los criterios que se indicarán más adelante, asignándosele una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrá ser recomendado para su aprobación aquel que obtenga una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
-Los criterios de evaluación para el o los proyectos serán los siguientes:
+Los criterios de evaluación para la selección de los beneficiarios y su ponderación serán los siguientes:
+.
 Evaluación Agente Operador Intermediario y Consultor.
 Los antecedentes mínimos que se le requerirán a un Agente son los siguientes:
 - Equipo del/de la Consultor/a, metodología que aplicará, actividades y presupuesto.
 - Equipo profesional que el Agente dispondrá para la administración del proyecto, actividades que compromete y monto de recursos que solicita para administración y seguimiento del proyecto.
-Los criterios de evaluación para la selección del Agente y el o la consultora y su ponderación son los siguientes:
+Los criterios de evaluación y su ponderación para la selección del Agente Operador Intermediario y la Consultora, son los siguientes:
 .
 8. PROCEDIMIENTO Y TRANSFERENCIAS DE FONDOS
 Este instrumento operará mediante alguno de los mecanismos que se describen a continuación:
@@ -77,11 +78,11 @@ El proyecto postulado deberá indicar si postula a la primera o a ambas etapas.
 El Agente Operador Intermediario, analizará los requisitos de elegibilidad, determinando si los postulantes cumplen con lo establecido en el numeral 2 de este Reglamento, emitiendo además una recomendación con respecto al cumplimiento de los criterios de evaluación.
 La evaluación del Proyecto se realizará por el Comité de Desarrollo Productivo Regional, para cuyos efectos podrá contar con la colaboración de entidades externas.
 El conocimiento y decisión sobre la selección del proyecto le corresponde al Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o subcomité, según corresponda. Podrá aprobar por mayoría simple el Proyecto y asignar su cofinanciamiento, aprobarlo con condiciones de adjudicación, enviarlo a reformulación o rechazarlo. A su vez, junto con pronunciarse sobre el proyecto, también le corresponderá al Consejo Directivo la decisión sobre la selección del Agente Operador Intermediario y del Consultor, así como la asignación de los recursos, actuando en pleno o subcomité, según corresponda.
-El Director Ejecutivo dictará la resolución que ejecuta el acuerdo del órgano colegiado y dispone la transferencia de los recursos al Agente Operador Intermediario, lo que marca el cierre del proceso de postulación y el inicio de su ejecución, en la modalidad correspondiente.
+El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados.
 Desarrollo del Proyecto.
 La Etapa 1: Mejoramiento de la gestión y elaboración de un Plan de Desarrollo Estratégico se inicia con la total tramitación de la resolución del Director Ejecutivo que ejecuta el acuerdo que aprobó el proyecto, seleccionó el Agente Operador Intermediario, el/la Consultor/a y dispuso la transferencia de los recursos.
 Esta etapa finaliza con aprobación por el Agente Operador Intermediario del informe final que debe realizar el/la Consultor/a y, si corresponde, de la propuesta de implementación para la Etapa 2: Mejorar la imagen comercial de la Feria.
-La Etapa 2: Mejorar la imagen comercial de la Feria comienza con la aprobación por el Agente Operador Intermediario del informe final señalado en el párrafo precedente, que debe realizar el/la Consultor/a.
+En el marco del Plan de Acción Anual del Comité, aprobado por su Consejo Directivo, Sercotec revisará que las Ferias postulantes cumplan con los requisitos de elegibilidad y remitirá su recomendación técnica al Consejo Directivo del Comité de Desarrollo Productivo Regional para su conocimiento y decisión.
 Las actividades a desarrollar en esta etapa serán asistidas por el Agente Operador Intermediario.
 Esta etapa finaliza con la aprobación del Director Ejecutivo del Informe Final del Agente Operador Intermediario.
 No se podrá modificar el objetivo general de un Proyecto.
