@@ -11,7 +11,7 @@ Podrán ser beneficiarios/as aquellas empresas con iniciación de actividades de
 2. Ser cooperativa: Para los efectos de este instrumento, se entenderá que las cooperativas cumplen con el requisito de número de beneficiarios/as. El máximo de ventas netas de 25.000.- UF por cooperado se calcula con las ventas netas totales de la cooperativa, dividida por el número de cooperados durante los últimos 12 (doce) meses.
 No podrán ser beneficiarios/as de este instrumento las cooperativas de ahorro y crédito, escolares, de consumo, eléctricas, de agua potable y de vivienda.
 De resultar adjudicado, antes de la transferencia de los recursos, el/la Beneficiario/a deberá acreditar el cumplimiento de las normas laborales y tributarias aplicables a Corfo para la entrega de subsidios.
-El Comité podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el/la Beneficiario/a consiente en ello por el solo hecho de la postulación al instrumento.
+Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrumento.
 3. ETAPAS Y PLAZOS.
 Los proyectos "Juntos, Fondo para negocios asociativos" podrán ejecutarse en dos etapas sucesivas:
 a) Etapa de Análisis de Factibilidad: durante ésta se deberá determinar la viabilidad del nuevo negocio asociativo o de la mejora del existente, en términos económicos y técnicos, identificando oportunidades, las brechas de las microempresas y/o pequeñas empresas participantes y su potencial asociativo a través de un análisis de factibilidad. Como producto de la ejecución de esta etapa se obtendrá un Perfil del Gestor/a del Proyecto que comprenderá las funciones, el perfil profesional y dedicación horaria, y un Plan de Trabajo compuesto por acciones de Gestión Empresarial e Inversiones. Además, durante esta Etapa se realizarán actividades de generación de confianzas y desarrollo de capital social, junto con determinar la figura o convención adecuada que defina el uso, goce y enajenación para el caso de la administración de bienes comprados en comunidad.
@@ -38,13 +38,18 @@ Las acciones de Gestión Empresarial deben incorporar obligatoriamente asistenci
 Para los efectos de este Reglamento, se entiende por proyecto de inversión las adquisiciones de activos, la habilitación de infraestructura y capital de trabajo, que contribuyen al crecimiento o expansión de los beneficiarios/as, con una vida útil mayor a un año, según la tabla fijada por el Servicio de Impuestos Internos.
 No se podrán financiar impuestos recuperables ni gastos de operación, salvo que los gastos de operación sean destinados a la implementación de una oficina comercial, si fuere pertinente.
 6. COSTO DE ADMINISTRACIÓN.
-El Comité de Desarrollo Productivo Regional pagará al AOI hasta $4.000.000.- (cuatro millones de pesos) durante la Etapa de Desarrollo, por año y por proyecto, por concepto de evaluación, supervisión, seguimiento y administración.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración de la Etapa de Desarrollo, hasta la suma de $4.000.000.- (cuatro millones de pesos) por año y por proyecto..
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 7. CRITERIOS DE EVALUACIÓN:
 La evaluación del proyecto se realizará por el Comité de Desarrollo Productivo Regional, para cuyos efectos podrá contar con la colaboración de entidades externas.
 Las evaluaciones para las Etapas de Análisis de Factibilidad y de Desarrollo se realizarán de conformidad con los citados criterios, a los que se les asignará una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrán ser recomendados para su aprobación o renovación aquellos que obtengan una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
 Los criterios de evaluación para la Etapa de Análisis de Factibilidad serán los siguientes:
+.
+Los criterios de evaluación para la Etapa de Desarrollo serán los siguientes:
+.
+Los criterios de evaluación para la primera y segunda renovación de la Etapa de Desarrollo serán los siguientes:
+.
 8. POSTULACIÓN, ASIGNACIÓN Y TRANSFERENCIAS DE FONDOS.
 Este instrumento operará mediante alguno de los mecanismos que se describen a continuación:
 a) Ventanilla abierta: permite postular en cualquier día del año durante la vigencia del instrumento.
@@ -53,10 +58,10 @@ El mecanismo de postulación será determinado por el Director Ejecutivo del Com
 Desde la aprobación del presente Reglamento y hasta el mes de diciembre del presente año operará bajo el mecanismo de concurso.
 Para los años posteriores la decisión sobre el mecanismo de postulación será adoptada en el mes de diciembre del año anterior, decisión que deberá ser comunicada por medio de un aviso en la página web del Comité.
 Las postulaciones se harán a través de un Agente Operador Intermediario, quien determinará si los/las postulantes son elegibles.
-El AOI informará por escrito al Director Ejecutivo sobre la elegibilidad de los/las postulantes y de su evaluación del proyecto.
-El Director Ejecutivo emitirá su recomendación técnica, para que el proyecto sea presentado al Consejo Directivo del Comité de Desarrollo Productivo Regional para su conocimiento y decisión.
-El conocimiento y decisión sobre la asignación de recursos para la ejecución del proyecto corresponde al Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o subcomité, según corresponda, el que podrá aprobar estos proyectos y asignar el cofinanciamiento para su ejecución o rechazarlos.
-El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados y ordenen la transferencia de los fondos a los Agentes Operadores Intermediarios.
+El AOI informará por escrito a Sercotec sobre la elegibilidad de los/las postulantes y de su evaluación del proyecto.
+Sercotec revisará que las/los postulantes cumplan con los requisitos de elegibilidad y emitirá su recomendación técnica para que el proyecto sea presentado al Consejo Directivo del Comité para su conocimiento y decisión.
+El conocimiento y decisión sobre la asignación de recursos para la ejecución del proyecto corresponde al Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o en subcomité, según corresponda, el que podrá aprobar estos proyectos y asignar el cofinanciamiento para su ejecución o rechazarlos.
+El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados
 No se podrá modificar el objetivo general de un proyecto.
 El Director Ejecutivo del Comité tendrá facultades para modificar los proyectos en todos aquellos aspectos que no sean sustanciales.
 Para estos efectos se considerarán aspectos sustanciales el aumento del monto o porcentaje de cofinanciamiento asignado al Proyecto, cualquier aumento de sus gastos de operación, el término anticipado del proyecto, el cambio de Agente Operador Intermediario, la modificación de sus objetivos específicos, y cualquier modificación de las empresas beneficiarias, aspectos que podrán ser modificados por el Consejo Directivo, actuando en pleno o en subcomité, según corresponda.
