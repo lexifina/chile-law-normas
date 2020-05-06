@@ -10,7 +10,7 @@ a) Ser personas naturales o jurídicas, que tributen en primera categoría, que 
 b) Ser cooperativas: El máximo de ventas netas de 25.000.- UF por cooperado se calculará con las ventas netas totales de la cooperativa, dividida por el número de cooperados durante los últimos 12 (doce) meses.
 No podrán ser beneficiarios/as de este instrumento las cooperativas de ahorro y crédito, escolares, de consumo, eléctricas, de agua potable y de vivienda.
 De resultar adjudicado, antes de la transferencia de los recursos, los beneficiarios/as deberán acreditar el cumplimiento de las normas laborales y tributarias aplicables a CORFO para la entrega de subsidios.
-El Comité podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el solo hecho de la postulación al instrumento.
+Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el solo hecho de la postulación al instrumento.
 3. ETAPAS Y PLAZOS.
 Los Programas se ejecutarán en dos etapas sucesivas:
 Etapa de selección de beneficiarios/as, empresas consultoras y de mejora del plan de trabajo.
@@ -25,7 +25,8 @@ El Comité de Desarrollo Productivo Regional podrá prorrogar este plazo, median
 La evaluación del Programa se realizará por el Comité Regional de Desarrollo Productivo, para cuyos efectos podrá contar con la colaboración de entidades externas.
 Las evaluaciones se realizarán de conformidad con los criterios que se indicarán, a los que se les asignará una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrán ser recomendados para su aprobación aquellos que obtengan una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
-Los criterios de evaluación serán los siguientes:
+Los criterios de evaluación y su ponderación serán los siguientes:
+.
 5. MODELO DE ADMINISTRACIÓN.
 La administración de este instrumento se encuentra externalizada, a través de entidades públicas o privadas, denominadas Agentes Operadores Intermediarios (AOI) de CORFO y/o SERCOTEC. Ellos, en conformidad a este Reglamento, son los habilitados para postular y administrar los proyectos de empresas interesadas, además, son los responsables de velar por el cumplimiento de las obligaciones financieras, de las actividades y objetivos del instrumento.
 Cuando circunstancias excepcionales así lo ameriten, el Consejo Directivo del Comité de Desarrollo Productivo Regional podrá resolver que uno o más de estos proyectos sean evaluados, supervisados y administrados directamente por él mismo, determinando los procedimientos respectivos.
@@ -35,14 +36,13 @@ Etapa de selección de beneficiarios/as, empresas consultoras, y mejora del plan
 Etapa de Desarrollo: El cofinanciamiento del Comité no podrá exceder el 80% del costo total de esta etapa, con un tope máximo por beneficiario/a de $6.000.000.- (seis millones de pesos), monto que podrá ser destinado en su totalidad a proyectos de inversión; o, si ello no fuere así, destinar como máximo $1.000.000.- (un millón de pesos), por beneficiario/a para realizar Acciones de Gestión Empresarial.
 Las Acciones de Gestión Empresarial, contempladas en el Plan de Trabajo podrán corresponder a asistencia técnica, asesorías en gestión, capacitación y/o acciones de marketing.
 7. COSTO DE ADMINISTRACIÓN.
-El Comité de Desarrollo Productivo Regional pagará a los Agentes Operadores Intermediarios, por la evaluación, supervisión, seguimiento y administración de la Etapa de Desarrollo hasta $535.000.- (quinientos treinta y cinco mil pesos) por beneficiario/a.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios por la evaluación, supervisión y administración de la Etapa de Desarrollo hasta $535.000.- (quinientos treinta y cinco mil pesos) por beneficiario/a.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 8. PROCEDIMIENTO Y TRANSFERENCIA DE FONDOS.
 Este instrumento, para la selección de sus beneficiarios, operará mediante el mecanismo de Concurso, que permite postular durante un plazo fijo, situación que será comunicada mediante un aviso a través de la página web del Comité, el que deberá contener la fecha y hora de cierre de las postulaciones, un correo electrónico al cual dirigir las consultas y el sistema o medio disponible para realizar las postulaciones.
-El Programa será postulado por el Agente Operador Intermediario y comprende los siguientes procesos:
+Los AOI deberán presentar el Programa a Sercotec, y comprende los siguientes procesos:
 8.1 Fase de Presentación y aprobación del Proyecto.
-El Programa será presentado al Consejo Directivo del Comité de Desarrollo Productivo Regional para su conocimiento y decisión.
-El Programa deberá contener, al menos, la siguiente información:
+El Programa que el AOI presente a Sercotec deberá contener, al menos, la siguiente información.
 - Sector/es productivo/s y/o territorio.
 - Objetivo de la intervención.
 - Focalización.
@@ -50,8 +50,8 @@ El Programa deberá contener, al menos, la siguiente información:
 - Perfil de las Empresas Consultoras, criterios y ponderación para su selección.
 - Presupuesto (costo total, aporte de Comité, aporte empresarial y OH).
 - Plazo de ejecución.
-El conocimiento y decisión sobre la asignación de recursos para la ejecución del Programa corresponde al Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o subcomité, según corresponda, el que podrá aprobar estos Programas y asignar el cofinanciamiento para su ejecución o rechazarlos.
-El Director Ejecutivo dictará el o los actos administrativos que ejecuten los Acuerdos adoptados y ordene la transferencia de los fondos a los AOI.
+Sercotec, tras evaluar el Programa presentado por el AOI, presentará el mismo al Consejo Directivo del Comité de Desarrollo Productivo Regional, con su recomendación de aprobación o rechazo, Consejo que, actuando en Pleno o en subcomité, según corresponda, podrá aprobarlos y asignar el cofinanciamiento para su ejecución o rechazarlos.".
+El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados.
 8.2 Etapa de Selección de Beneficiarios y Empresas Consultoras.
 Esta Etapa comienza con la total tramitación de la resolución que pone en ejecución el acuerdo que aprueba el Programa disponiendo la apertura del Concurso para la selección de los beneficiarios y termina con la presentación al Comité de Desarrollo Productivo Regional del listado de beneficiarios/as y empresas consultoras recomendados/as.
 8.3 Etapa de Desarrollo del Proyecto.
