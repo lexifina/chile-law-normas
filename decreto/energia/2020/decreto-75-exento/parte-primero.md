@@ -1,0 +1,2 @@
+Artículo primero: Modifíquese el decreto exento Nº 198 , en el siguiente sentido:
+- En el Nº 6 del artículo segundo , incorpórese a continuación del punto aparte que pasa a ser seguido, la frase que se indica a continuación: "Lo anterior no será aplicable a las siguientes obras de ampliación contenidas en los numerales 2.5.22, Ampliación en S/E El Manzano, y 2.5.26, Seccionamiento Línea 1x66 kV Hualañé - Parronal en S/E Mataquito, del artículo primero del presente decreto.".
