@@ -13,7 +13,7 @@ BENEFICIARIO/A EJECUTOR/A
 Es Beneficiario/a Ejecutor/a, toda persona natural o jurídica con experiencia en la generar espacios de formación empresarial orientados mejorar sus niveles de competitividad, productividad, rentabilidad, entre otros, cuya función será la ejecución y gestión técnica del proyecto.
 Deberá poseer las capacidades técnicas suficientes de acuerdo al objeto del instrumento y las características específicas del proyecto, así como contar con un giro u objeto idóneo, para lo cual se tendrá como antecedentes su currículum personal o institucional y aquellos datos que consten en la declaración de iniciación de actividades ante el Servicio de Impuestos Internos.
 De resultar adjudicado, antes de la transferencia de los recursos, el/la Beneficiario/a Ejecutor/a deberá acreditar el cumplimiento de las normas laborales y tributarias aplicables a Corfo para la entrega de subsidios.
-El Comité podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el/la Beneficiario/a Ejecutor/a consiente en ello por el solo hecho de la postulación al instrumento.
+Sercotec podrá verificar esta información directamente con los organismos pertinentes entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrumento.
 BENEFICIARIOS/AS ATENDIDOS/AS
 Podrán ser Beneficiarios/as Atendidos/as:
 1. Las personas naturales o jurídicas, que tributen en primera o segunda categoría, que demuestren ventas netas o rentas líquidas imponibles, respectivamente, en su caso, que no superen 25.000.- UF anuales.
@@ -27,7 +27,7 @@ Es una o más personas naturales o jurídicas que concurren cofinanciando el pro
 La evaluación del proyecto se realizará por el Comité Regional de Desarrollo Productivo, para cuyos efectos podrá contar con la colaboración de entidades externas.
 Las evaluaciones se realizarán de conformidad con los criterios que se indicarán, a los que se les asignará una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrán ser recomendados para su aprobación aquellos que obtengan una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
-Los criterios de evaluación serán los siguientes:
+Los criterios de evaluación y su ponderación serán los siguientes:
 4. MODELO DE ADMINISTRACIÓN.
 La administración de este instrumento se encuentra externalizada, a través de entidades públicas o privadas, denominadas Agentes Operadores Intermediarios (AOI) de Corfo y/o Sercotec. Ellos, en conformidad a este Reglamento, son los habilitados para postular y administrar los proyectos de empresas interesadas; además, son los responsables de velar por el cumplimiento de las obligaciones financieras, de las actividades y objetivos del instrumento.
 Cuando circunstancias excepcionales así lo ameriten, el Consejo Directivo del Comité de Desarrollo Productivo Regional podrá resolver que uno o más de estos proyectos sean evaluados, supervisados y administrados directamente por él mismo, determinando los procedimientos respectivos.
@@ -39,7 +39,7 @@ El aporte del/de la Beneficiario/a Ejecutor/a y/o del/de la Asociado/a podrá se
 No se podrán cofinanciar a través de este Programa impuestos recuperables, gastos de operación ni de inversión de las empresas que integran el proyecto "Formación Empresarial", ni gastos de inversión del proyecto.
 Todo gasto deberá detallarse y guardar relación con el Plan de Trabajo y los resultados esperados.
 6. COSTO DE ADMINISTRACIÓN.
-El Comité de Desarrollo Productivo Regional pagará además a los Agentes Operadores Intermediarios, por la evaluación, supervisión, seguimiento y administración del proyecto, hasta un 15% del monto del cofinanciamiento.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración del proyecto, hasta un 15% del monto del cofinanciamiento otorgado.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 7. PROCEDIMIENTO Y TRANSFERENCIA DE FONDOS.
 Este instrumento operará mediante alguno de los mecanismos que se describen a continuación:
@@ -57,7 +57,7 @@ El proyecto deberá contener, al menos, la siguiente información:
 - Presupuesto (Costo total, aporte Comité, aporte empresarial y OH).
 - Duración de la Fase de Selección de Beneficiarios/as Atendidos/as e Implementación.
 El conocimiento y decisión sobre la asignación de recursos para la ejecución del proyecto corresponde al Consejo Directivo del Comité de Desarrollo Productivo Regional, actuando en pleno o subcomités, según corresponda, el que podrá aprobar estos proyectos y asignar el cofinanciamiento para su ejecución o rechazarlos.
-El Director Ejecutivo dictará el o los actos administrativos que ejecuten los Acuerdos adoptados y ordene la transferencia de los fondos a los AOI.
+El Director Ejecutivo dictará el o los actos administrativos que ejecuten los acuerdos adoptados.
 Ejecución del Proyecto.
 La Ejecución comienza con la total tramitación de la resolución antes señalada y termina con la aprobación por el Agente Operador Intermediario del Informe Final que deberá presentar el/la Beneficiario/a Ejecutor/a, el que deberá contener el listado de Beneficiarios Atendidos, más la rendición técnica y financiera del proyecto.
 El/La Beneficiario/a Ejecutor/a, aplicando las decisiones contenidas en el proyecto sancionado por el Consejo de Desarrollo Productivo Regional, procederá a seleccionar los/las Beneficiarios/as Atendidos/as y a implementar los cursos, seminarios y/o talleres de Formación Empresarial.
