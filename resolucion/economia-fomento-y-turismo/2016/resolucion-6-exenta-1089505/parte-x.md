@@ -15,7 +15,7 @@ BENEFICIARIO/A EJECUTOR/A
 Es Beneficiario/a Ejecutor/a, toda persona natural o jurídica con experiencia en la implementación de ferias y/o eventos de exposición que apoyen la promoción, difusión y/o comercialización de los productos o servicios de micro y pequeñas empresas, cuya función será la ejecución y gestión técnica del proyecto.
 Deberá poseer las capacidades técnicas suficientes, de acuerdo al objeto del instrumento y las características específicas del proyecto, así como contar con un giro u objeto idóneo, para lo cual se tendrá como antecedentes su currículum personal o institucional y aquellos datos que consten en la declaración de iniciación de actividades ante el Servicio de Impuestos Internos.
 De resultar adjudicado, antes de la transferencia de los recursos, el/la Beneficiario/a Ejecutor/a deberá acreditar el cumplimiento de las normas laborales y tributarias aplicables a Corfo para la entrega de subsidios.
-El Comité podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el/la Beneficiario/a Ejecutor/a consiente en ello por el solo hecho de la postulación al instrumento
+Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrument
 BENEFICIARIOS/AS ATENDIDOS/AS
 Podrán ser Beneficiarios/as Atendidos/as:
 1. Las personas naturales o jurídicas, que tributen en primera o segunda categoría, que demuestren ventas netas o rentas líquidas imponibles, respectivamente, que no superen 25.000.- UF anuales.
@@ -28,7 +28,7 @@ Es una o más personas naturales o jurídicas que concurren cofinanciando el pro
 La evaluación del proyecto se realizará por el Comité Regional de Desarrollo Productivo, para cuyos efectos podrá contar con la colaboración de entidades externas.
 Las evaluaciones se realizarán de conformidad con los criterios que se indicarán más adelante, asignándole una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrán ser recomendados para su aprobación aquellos que obtengan una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
-Los criterios de evaluación serán los siguientes:
+Los criterios de evaluación y su ponderación serán los siguientes:
 .
 4. MODELO DE ADMINISTRACIÓN.
 La administración de este instrumento se encuentra externalizada, a través de entidades públicas o privadas, denominadas Agentes Operadores Intermediarios (AOI) de Corfo y/o Sercotec. Ellos, en conformidad a este Reglamento, son los habilitados para postular y administrar los proyectos de empresas interesadas, además, son los responsables de velar por el cumplimiento de las obligaciones financieras, de las actividades y objetivos del instrumento.
@@ -41,7 +41,7 @@ El aporte del/de la Beneficiario/a Ejecutor/a y/o del/de la Asociado/a podrá se
 No se podrán cofinanciar a través de este Programa impuestos recuperables, gastos de operación ni de inversión de las empresas que integran el proyecto "Promoción y Canales de Comercialización", ni gastos de inversión del proyecto.
 Todo gasto deberá detallarse y guardar relación con el Plan de Trabajo y los resultados esperados.
 6. COSTO DE ADMINISTRACIÓN.
-El Comité de Desarrollo Productivo Regional pagará además a los Agentes Operadores Intermediarios, por la evaluación, supervisión, seguimiento y administración del proyecto, hasta un 15% del monto del cofinanciamiento otorgado con un tope máximo de hasta $3.000.000 (tres millones de pesos).
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración del proyecto, hasta un 15% del monto del cofinanciamiento otorgado, con un tope máximo de hasta $3.000.000.- (tres millones de pesos).
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
 7. PROCEDIMIENTO Y TRANSFERENCIA DE FONDOS.
 Este instrumento operará mediante alguno de los mecanismos que se describen a continuación:
