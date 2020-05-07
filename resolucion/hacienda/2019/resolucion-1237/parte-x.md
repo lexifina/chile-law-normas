@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Profesional, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero Provincial, de Servicio de Tesorerías, Tesorería Provincial La Florida.
-Orden de Subrogación N°1, José Marcos Antonio Marín Alaniz, RUN N° 7.779.776-9, a contar del 17 de octubre de 2019, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Profesional, grado 8°, nivel No aplica nivel, Categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero Provincial, de Servicio de Tesorerías, Tesorería Provincial La Florida.
-Orden de Subrogación Nº2, Danilo César Viñals Espinoza, RUN Nº 13.265.403-4, a contar del 17 de octubre de 2019, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Profesional, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero Provincial, de Servicio de Tesorerías, Tesorería Provincial La Florida.
-Orden de Subrogación Nº3, Rossana Paulina Alvarado Pérez, RUN Nº 15.180.303-2, a contar del 17 de octubre de 2019, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
