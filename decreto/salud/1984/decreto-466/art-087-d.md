@@ -1,0 +1,1 @@
+Artículo 87º D.- Petitorio Farmacéutico. Quienes expendan medicamentos mediante medios electrónicos estarán obligados a tener disponibilidad permanente de los productos señalados en el Petitorio Farmacéutico del que trata el artículo 101 del Código Sanitario.
