@@ -199,7 +199,7 @@ Zona R2: Restricción por pendientes fuertes
 Zona R3: Restricción por inundación - con uso
 turístico temporal.
 Zona R4: Restricción por faja vial.
-Zona R5: Restricción por línea férrea.
+Zona R5: ELIMINADO.
 Zona R6: Restricción por Vertedero.
 5. Zonas Protegidas.
 Zona P1: Protección del borde costero.
@@ -980,18 +980,7 @@ subdivisión.
 No se permite ningún tipo
 de edificación.
 ZONA R5: Restricción por Infraestructura Ferroviaria (asociada a línea férrea).
-Estas zonas están conformadas por los terrenos urbanos ubicados en los bordes de la línea férrea. Su objetivo es proteger las áreas urbanas respecto de los impactos que la línea férrea genera y a su vez constituir áreas de reserva para posibles ampliaciones de la línea férrea (cambios de andén, áreas de detención, etc.).
-Usos de suelo permitidos: Areas verdes a nivel
-Vecinal y Comunal, paseos
-peatonales, ciclovías y
-similares.
-Usos de suelo prohibidos: Todos los usos no
-mencionados como
-permitidos.
-Normas de Edificación No se permite
-subdivisión.
-No se permite ningún tipo
-de edificación.
+ELIMINADO.
 ZONA R6: Restricción por Vertedero.
 Estas zonas están conformadas por los terrenos urbanos ubicados en las cercanías del vertedero, conformando un radio de 600 metros a la redonda mientras el vertedero está activo, y de 300 mts a la redonda una vez que el vertedero deje de funcionar. Su objetivo es proteger las áreas urbanas respecto de los impactos que el vertedero genera.
 Usos de suelo permitidos: Areas verdes a nivel
