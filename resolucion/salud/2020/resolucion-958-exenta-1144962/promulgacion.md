@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y la página web del Instituto de Salud Pública.- Patricia Carmona Sepúlveda, Jefa Subdepartamento Autorizaciones y Registros Sanitarios, Departamento Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
