@@ -1,0 +1,2 @@
+Artículo único.- Incorpórase en el artículo 17º del Reglamento del Servicio de Bienestar de la Superintendencia de Casinos de Juego, aprobado por DE Nº 103, de 2013, del Ministerio del Trabajo y Previsión Social , el siguiente literal k):
+"k) Por Acuerdo de Unión Civil: Se podrá conceder una ayuda a los afiliados que celebren el acuerdo de unión civil. Si ambos estuvieran afiliados al Servicio, cada uno de ellos tendrá derecho a este beneficio.".
