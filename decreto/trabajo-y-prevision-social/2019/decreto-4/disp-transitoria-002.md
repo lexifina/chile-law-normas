@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- En tanto no se dicten las resoluciones a que se refiere el inciso final del artículo 7 del presente reglamento, el ISL deberá observar lo dispuesto en los incisos primero a tercero del referido artículo, para lo cual dictará las resoluciones que correspondan.
