@@ -1,0 +1,2 @@
+Por resolución N° 890, de 27 de abril de 2020, del Servicio Nacional de Pesca y Acuicultura, se establecen medidas para habilitación remota de frigoríficos, bodegas de almacenamiento de harina de pescado e instalaciones de faenamiento y autorización de entidades de muestreo y análisis.
+El texto íntegro de la resolución se encuentra en los sitios de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.-
