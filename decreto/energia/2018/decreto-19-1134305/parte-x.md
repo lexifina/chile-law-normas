@@ -1,4 +1,4 @@
-1º Fíjanse los propietarios, empresas adjudicatarias encargadas de la construcción y ejecución, V.I. adjudicado y plazo máximo para la entrada en operación de las obras de ampliación del sistema de transmisión zonal de ejecución obligatoria del artículo decimotercero transitorio de la Ley Nº 20.936 , que se indican a continuación:
+1º Fíjanse los propietarios, empresas adjudicatarias encargadas de la construcción y ejecución, V.I. adjudicado y plazo máximo para la entrada en operación de las obras de ampliación del sistema de transmisión zonal de ejecución obligatoria del artículo decimotercero transitorio de la Ley Nº 20.936, que se indican a continuación:
 .
 .
 .
