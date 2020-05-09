@@ -1,0 +1,1 @@
+Segundo: Establézcase, que en episodios de Preemergencia y Emergencia Ambiental, las prohibiciones establecidas precedentemente regirán desde las 18:00 horas hasta las 23:59 horas del día al que rige la prohibición o restricción según lo resuelto en el punto primero.
