@@ -1,0 +1,1 @@
+Séptimo: Infórmese a la población de la comuna de Linares de las presentes prohibiciones, restricciones y medidas a través de los medios de comunicación masiva y en diarios de circulación local, sin perjuicio de la correspondiente publicación en el Diario Oficial de conformidad al artículo 48 de la ley 19.880.

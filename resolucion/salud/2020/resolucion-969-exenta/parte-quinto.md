@@ -1,0 +1,1 @@
+Quinto: Prohíbase, en la comuna de Linares cuando la autoridad sanitaria lo estime necesario, la realización de actividades deportivas masivas y clases de educación física en establecimientos educacionales de cualquier nivel y actividades físicas al aire libre.
