@@ -1,0 +1,4 @@
+1. Apruébase el arsenal farmacológico para los establecimientos de salud de la Red de Atención Primaria y Hospitales de baja complejidad de la jurisdicción del Servicio de Salud de la Araucanía Norte que se adjunta a la presente resolución y que consta de 10 páginas.
+2. Déjase establecido que la vigencia del presente Arsenal Farmacológico es un período de dos (2) años, contados desde la fecha de la presente resolución.
+3. Déjase establecido que el Comité de Farmacia y Terapéutica de la Red Asistencial de la Dirección del Servicio de Salud de la Araucanía Norte deberá efectuar una revisión y actualización del Arsenal Farmacológico cada dos años.
+4. Notifíquese la presente resolución al interesado a través de los funcionarios del Subdepto. de Profesiones Médicas, Paramédicas y Farmacia de la Sererni de Salud de la Araucanía, dejando constancia al respaldo de la copia resolutiva del día, lugar y hora que se practique la diligencia.
