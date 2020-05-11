@@ -1,0 +1,1 @@
+Artículo transitorio: Los llamados al país dispuestos por acto administrativo totalmente tramitado o que se estén cumpliendo al momento del inicio de la vigencia del presente decreto, no se verán alterados por las disposiciones del presente reglamento.
