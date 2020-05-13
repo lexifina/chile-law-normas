@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Linares.
+Orden de subrogación N° 1, Alexis Andrés Mardones Vidal, RUN N° 12.114.959-1, a contar del 20 de abril de 2020, quien se desempeña como profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial de Servicio de Tesorerías, Tesorería Provincial de Linares.
+Orden de subrogación N° 2, Ana Luisa Sanhueza Salgado, RUN N° 16.273.550-0, a contar del 20 de abril de 2020, quien se desempeña como profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial de Servicio de Tesorerías, Tesorería Provincial de Linares.
+Orden de subrogación N° 3, Yanira Maritza Yáñez Olave, RUN N° 15.599.622-6, a contar del 20 de abril de 2020, quien se desempeña como administrativo grado 17° de la planta de Administrativos en Servicio de Tesorerías.
