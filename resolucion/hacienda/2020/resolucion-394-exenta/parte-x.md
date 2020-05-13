@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 10º, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial Puerto Natales.
+Orden de subrogación Nº 1, Ingrid Ester Castro Faúndez, RUN Nº 14.297.761-3, a contar del 20 de abril de 2020, quien se desempeña como profesional grado 13º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 10°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial Puerto Natales.
+Orden de subrogación Nº 2, Paola Inés del Carmen Garrido Barría, RUN Nº 10.676.735-1, a contar del 20 de abril de 2020, quien se desempeña como administrativo grado 17º de la planta de Administrativos en Servicio de Tesorerías.
+Cargo de Profesional, grado 10º, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial Puerto Natales.
+Orden de subrogación Nº 3, Blanca Judith Cárdenas Gallardo, RUN Nº 15.310.006-3, a contar del 20 de abril de 2020, quien se desempeña como administrativo grado 16º de la planta de Administrativos en Servicio de Tesorerías.
