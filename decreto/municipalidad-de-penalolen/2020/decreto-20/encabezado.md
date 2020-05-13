@@ -1,0 +1,13 @@
+APRUEBA ORDENANZA QUE REGULA LAS AUTORIZACIONES PARA TRANSPORTAR BASURA, DESECHOS, ESCOMBROS O RESIDUOS DE CUALQUIER TIPO GENERADOS EN LA COMUNA DE PEÑALOLÉN
+Peñalolén, 5 de mayo de 2020.- Hoy se ha decretado lo siguiente:
+Núm. 20.
+Vistos:
+La Ley N° 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado se encuentra contenido en el DFL N° 1, de 2006, del Ministerio del Interior; el artículo 192 bis de la Ley N° 18.290, de Tránsito, cuyo texto refundido, coordinado y sistematizado fue aprobado por el DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones, y de Justicia; la Ordenanza Local de Aseo de la comuna de Peñalolén, aprobada por el decreto alcaldicio N° 39, del 14 de febrero de 1986; la Ordenanza N° 6, de 2015, de la Municipalidad de Peñalolén, sobre Derechos Municipales, y sus modificaciones posteriores.
+Considerando:
+1. Que, el artículo 3° literal f) de la ley N° 18.695, citada en los vistos, entrega a las Municipalidades, en el ámbito de su territorio, la función privativa del aseo y ornato de la comuna. Asimismo, el artículo 4°, del citado cuerpo legal, en su literal b), encarga a las Municipalidades para desarrollar, en el ámbito de su territorio, directamente o con otros órganos de la Administración del Estado, la función de salud pública y la protección del medio ambiente, y en su literal f), las funciones relacionadas con el transporte y tránsito públicos.
+2. Que, el Artículo 192 bis de la Ley N° 18.290, de Tránsito, citada en los vistos, sanciona el transporte, traslado o depósito de basuras, desechos o residuos de cualquier tipo, hacia o en la vía pública, sitios eriazos, en vertederos o depósitos clandestinos o ilegales, o en los bienes nacionales de uso público.
+3. Que, aquella misma disposición legal, establece que el transporte de aquellos elementos se regirá en lo referente a los horarios, vías y demás reglas de tránsito que regulen dicho traslado, por lo dispuesto en la ordenanza municipal correspondiente a la comuna en donde aquellos se generan.
+4. Que, el Concejo Municipal, en Sesión Ordinaria N° 123, celebrada el 30 de abril de 2020, aprobó la Ordenanza Local que Regula las Autorizaciones de Transporte de Basuras, Desechos, Escombros y Residuos de Cualquier Tipo en la comuna de Peñalolén.
+Decreto:
+Apruébase la siguiente Ordenanza que Regula las Autorizaciones para Transportar Basura, Desechos, Escombros o Residuos de Cualquier Tipo Generados en la Comuna de Peñalolén:
+ORDENANZA QUE REGULA LAS AUTORIZACIONES PARA TRANSPORTAR BASURA, DESECHOS, ESCOMBROS O RESIDUOS DE CUALQUIER TIPO GENERADOS EN LA COMUNA DE PEÑALOLÉN
