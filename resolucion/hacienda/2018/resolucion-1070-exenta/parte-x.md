@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Coquimbo.
-Orden de subrogación Nº 1, Juana del Carmen Tapia Bernales, RUN Nº 9.743.293-7, a contar del 22 de octubre de 2018, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Coquimbo.
-Orden de subrogación Nº 2, Camila Desiree Arredondo López de Maturana, RUN Nº 15.675.205-3, a contar del 22 de octubre de 2018, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional, grado 6º, nivel 2, categoría No Aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Coquimbo.
-Orden de subrogación Nº 3, Nicolás Andrés Ponce Labarca, RUN Nº 15.621.183-4, a contar del 22 de octubre de 2018, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
