@@ -33,7 +33,7 @@ j. La comuna de Renca, en la Región Metropolitana.
 k. La comuna de San Joaquín, en la Región Metropolitana.
 l. La comuna de San Miguel, en la Región Metropolitana.
 La medida establecida en este numeral empezará a regir a las 22:00 horas del 8 de mayo de 2020 y regirá por un plazo de 7 días. Podrá prorrogarse si la situación epidemiológica así lo hace aconsejable.
-5. Déjese constancia que las localidades cuya cuarentena o aislamiento se dispuso en virtud de la resolución exenta Nº 326, de 3 de mayo de 2020 del Ministerio de Salud , se mantendrán en dicha situación por los plazos y circunstancias que se indican en dicho acto administrativo.
+5. Déjese constancia que las localidades cuya cuarentena o aislamiento se dispuso en virtud de la resolución exenta Nº 326, de 3 de mayo de 2020 del Ministerio de Salud, se mantendrán en dicha situación por los plazos y circunstancias que se indican en dicho acto administrativo.
 6. Déjese constancia que las siguientes localidades mantendrán sus cordones sanitarios en torno a ellas:
 a. Las comunas de Temuco y Padre Las Casas, en la Región de la Araucanía.
 b. La zona urbana de la comuna de Osorno, en la Región de Los Lagos.
@@ -44,9 +44,7 @@ e. La ciudad de Puerto Williams, en la Región de Magallanes y la Antártica Chi
 La medida de este numeral empezará a regir a contar de las 22:00 horas del día 8 de mayo de 2020 y tendrá el carácter de indefinida.
 8. Prohíbase el funcionamiento de toda clase de cementerios desde las 00:00 horas del 8 de mayo de 2020 hasta las 24:00 horas del 10 de mayo de 2020.
 Exceptúase de la prohibición antedicha las inhumaciones e incineraciones de cadáveres, así como cualquier otra actividad cuyas consecuencias sanitarias la hagan impostergable.
-9. Reitérese la prohibición de celebrar eventos deportivos, profesionales y aficionados, según lo dispuesto en el numeral 28 de la resolución exenta Nº 217, de 2020, del Ministerio de Salud.
-Se entenderá por evento deportivo cualquier actividad que congregue a más de 10 personas en un recinto o establecimiento, considerando toda la extensión de aquellos.
-Asimismo, prohíbase el desarrollo de cualquier actividad deportiva en espacios cerrados destinados a dichas prácticas, que usualmente se encuentran abiertos al público general.
+9. Deja sin Efecto.
 10. Instrúyase a las autoridades sanitarias la difusión de las medidas sanitarias por los medios de comunicación masivos.
 11. Déjese constancia que las medidas dispuestas en esta resolución podrán prorrogarse si las condiciones epidemiológicas así lo aconsejan.
 12. Déjese constancia que las resoluciones que disponen las medidas sanitarias que indican por brote de Covid-19, todas de 2020 del Ministerio de Salud -en particular aquellas dispuestas en la resolución Nº 217- y en las modificaciones posteriores que se hagan a estas, seguirán vigentes en lo que no fueran contrarias a esta resolución.
