@@ -1,0 +1,9 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Ñuble.
+Orden de subrogación Nº 1, Javier Enrique Valdés Jiménez, RUN Nº 8.652.415-5 a contar del 1 de enero de 2020, quien se desempeña como profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Ñuble.
+Orden de subrogación Nº 2. Carmen Gloria Zúñiga Araneda, RUN Nº 6.734.302-6 a contar del 1 de enero de 2020, quien se desempeña como Jefe de Oficina grado 12º de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Ñuble.
+Orden de subrogación Nº 3, Daniel Hernán Pérez Gutiérrez, RUN Nº 12.969.852-7 a contar del 1 de enero de 2020, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Ñuble.
+Orden de subrogación Nº 4, Verónica del Carmen Riquelme Saldía, RUN Nº 10.640.225-6 a contar del 1 de enero de 2020, quien se desempeña como Jefe de Oficina grado 13º de la planta de Directivos en Servicio de Tesorerías.
