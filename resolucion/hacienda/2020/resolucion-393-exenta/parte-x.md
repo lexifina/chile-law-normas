@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Quillota.
+Orden de subrogación Nº 1, Manuel Fernando Allendes Pulgar, RUN Nº 7.845.170-K, a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 8º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Quillota.
+Orden de subrogación Nº 2, Marisa Emma de los Ángeles Rivera Buttler, RUN Nº 9.010.137-4, a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
