@@ -5,7 +5,7 @@ Artículo tercero: En el ejercicio de sus funciones, los Jefes de la Defensa Nac
 4) Ordenar el acopio, almacenamiento o formación de reservas de alimentos, artículos y mercancías que se precisen para la atención y subsistencia de la población en la zona y controlar la entrada y salida de tales bienes, previa instrucción del Presidente de la República;
 5) Determinar la distribución o la utilización gratuita u onerosa de los bienes referidos para el mantenimiento y subsistencia de la población de la zona afectada, previa instrucción del Presidente de la República;
 6) Establecer condiciones para la celebración de reuniones en lugares de uso público, de conformidad a las instrucciones del Presidente de la República;
-7) Impartir directamente instrucciones a todos los funcionarios del Estado, de sus empresas o de las municipalidades que se encuentren en la zona, con el exclusivo propósito de subsanar los efectos de la calamidad pública, conforme a las instrucciones del Presidente de la República;
+7) Impartir directamente instrucciones a todos los funcionarios del Estado, de sus empresas o de las municipalidades que se encuentren en la zona, con el exclusivo propósito de subsanar los efectos de la calamidad pública, y, en particular, para una adecuada implementación de las medidas sanitarias adoptadas.;
 8) Difundir por los medios de comunicación social las informaciones necesarias para dar tranquilidad a la población;
 9) Dictar las directrices e instrucciones necesarias para el mantenimiento del orden en la zona; y
 10) Las demás que le otorguen las leyes en su calidad de tal.
