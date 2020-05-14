@@ -1,0 +1,2 @@
+Artículo primero: Reemplázase el numeral 7), del artículo tercero , del decreto supremo N° 104, de 2020 , de esta Cartera de Estado, que declara estado de excepción constitucional de catástrofe, por calamidad pública, en el territorio de Chile, por el siguiente:
+"7) Impartir directamente instrucciones a todos los funcionarios del Estado, de sus empresas o de las municipalidades que se encuentren en la zona, con el exclusivo propósito de subsanar los efectos de la calamidad pública, y, en particular, para una adecuada implementación de las medidas sanitarias adoptadas.".
