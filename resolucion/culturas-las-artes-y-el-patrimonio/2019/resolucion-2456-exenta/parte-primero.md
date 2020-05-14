@@ -1,0 +1,3 @@
+Artículo primero: Desígnanse a contar de la fecha de total tramitación de la presente resolución, a los siguientes integrantes del Consejo del Arte y la Industria Audiovisual, en conformidad con lo dispuesto en el artículo 5°, letra n) de la ley N° 19.981, sobre Fomento Audiovisual:
+- Doña Susana Foxley Tapia, cédula de identidad N° 8.345.882-8, académica de la Pontificia Universidad Católica de Chile, de reconocido prestigio profesional en materias audiovisuales.
+- Don Roberto Paulsen Brito, cédula de identidad N° 10.344.694-5, académico del Instituto Profesional Duoc UC, de reconocido prestigio profesional en materias audiovisuales.
