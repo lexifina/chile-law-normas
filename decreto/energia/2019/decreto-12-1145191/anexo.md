@@ -1,0 +1,11 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División de Infraestructura y Regulación
+Cursa con alcance el decreto Nº 12T, de 2019, del Ministerio de Energía
+Nº 8.740.- Santiago, 5 de mayo de 2020.
+La Contraloría General ha dado curso al decreto del epígrafe, que fija valor de inversión definitivo de la obra de ampliación que indica, pero cumple con hacer presente que se advierte una excesiva demora en la tramitación del respectivo procedimiento si se considera que transcurrieron más de nueve años entre la fecha en que Transelec S.A. informó la adjudicación de la licitación de la referida obra -mediante su carta P Nº 26, de 5 de marzo de 2010-, y la data de emisión de la resolución exenta Nº 382 -de 24 de junio de 2019-, de la Comisión Nacional de Energía, que aprobó el informe técnico del resultado final de tal licitación.
+La demora aludida implica una infracción al artículo 8º de la ley Nº 18.575 -Orgánica Constitucional de Bases Generales de la Administración del Estado-, que Impone a los organismos públicos el deber de actuar por propia iniciativa en el cumplimiento de sus funciones, procurando la simplificación y rapidez de los trámites, y también al artículo 7º de la ley Nº 19.880 -de Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado-, relativo al principio de celeridad, conforme al cual las autoridades y funcionarios deben actuar por propia iniciativa en el procedimiento de que se trate y en su prosecución, haciendo expeditos los trámites pertinentes (aplica el criterio contenido en los dictámenes N 15.139, de 2014, y 66.300 y 75.957, de 2016, de este origen, entre otros).os
+Siendo así, la Comisión Nacional de Energía deberá instruir un procedimiento disciplinario a fin de determinar las eventuales responsabilidades administrativas que pudieren resultar comprometidas por la mencionada dilación, debiendo remitir copia del acto administrativo que dé inicio a dicho probedimiento a la Unidad de Seguimiento de la Fiscalía de la Contraloría General, en el plazo de 15 días hábiles contado desde la recepción del presente oficio.
+Saluda atentamente a Ud., Jorge Bermúdez Soto, Contralor General de la República.
+Al señor
+Ministro de Energía
+Presente.
