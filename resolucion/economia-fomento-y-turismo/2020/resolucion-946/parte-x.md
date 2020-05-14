@@ -1,0 +1,2 @@
+Por resolución N°946, de 6 de mayo de 2020, del Servicio Nacional de Pesca y Acuicultura, se establecen procedimientos remotos para la realización de habilitaciones sanitarias de establecimientos de elaboración de productos de la pesca y acuicultura destinados a la exportación.
+El texto íntegro de la resolución se encuentra en los sitios de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.-
