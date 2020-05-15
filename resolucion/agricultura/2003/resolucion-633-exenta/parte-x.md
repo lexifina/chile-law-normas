@@ -102,10 +102,9 @@ Juglans microcarpa Xylella fastidiosa
 Cherry leaf roll virus
 Litchi chinensis Sin Declaración Adicional
 (Litchi)
-Malus domestica Apple proliferation
-(Manzano) phytoplasma
-Apple stem grooving
-virus (ASGV)
+Malus spp. Candidatus Phytoplasma mali
+Cherry rasp leaf virus
+Erwinia amylovora
 Manguifera indica Sin Declaración Adicional
 (Mango)
 Opuntia ficus - indica Sin declaraciones
