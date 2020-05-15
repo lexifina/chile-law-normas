@@ -1,0 +1,1 @@
+Anótese, publíquese y comuníquese.- Ernesto Ríos Ríos, Director Regional de Aguas Región retropolitana.
