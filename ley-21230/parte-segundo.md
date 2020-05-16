@@ -1,0 +1,1 @@
+Artículo segundo.- Para tener derecho al primer aporte que establece esta ley, se deberá cumplir con los requisitos establecidos de acuerdo a la información disponible en la época en que se inicia la solicitud a la que se refiere el artículo 7.
