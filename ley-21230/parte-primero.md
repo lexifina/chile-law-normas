@@ -1,0 +1,1 @@
+Artículo primero.- La resolución exenta a que se refiere el artículo 2 deberá dictarse dentro de los diez días corridos siguientes a la fecha de la publicación de la presente ley en el Diario Oficial.
