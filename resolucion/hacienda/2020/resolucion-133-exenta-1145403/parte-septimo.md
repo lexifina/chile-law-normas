@@ -1,0 +1,1 @@
+Séptimo.- La duración de las medidas sanitarias o de seguridad interior señaladas en el resuelvo primero, será aquella establecida en el acto o declaración de autoridad competente. Los efectos de la presente resolución estarán vigentes durante el mismo período de cada una de las medidas que individualiza y sus respectivas prórrogas, según corresponda.
