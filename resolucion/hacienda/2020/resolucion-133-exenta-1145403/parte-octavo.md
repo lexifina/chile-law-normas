@@ -1,0 +1,1 @@
+Octavo.- Establézcase que la presente resolución viene en complementar la resolución exenta Nº 88 , de 6 de abril de 2020, de la Subsecretaría de Hacienda, en todo aquello que no fuere contraria o incompatible a dicha resolución.
