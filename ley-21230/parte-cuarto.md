@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con cargo al presupuesto del Ministerio de Desarrollo Social y Familia y, en lo que falte, con recursos provenientes de la partida presupuestaria Tesoro Público.

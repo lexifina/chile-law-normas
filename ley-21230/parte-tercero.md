@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones establecidas en los artículos 13 y 14 entrarán en vigencia en el momento de su publicación; sin embargo, respecto de los pagos emitidos con anterioridad a dicha fecha, el plazo de doce meses se entenderá desde la publicación de la ley y no desde la emisión del pago.
