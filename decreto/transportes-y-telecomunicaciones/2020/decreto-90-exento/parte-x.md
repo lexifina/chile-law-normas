@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provee infraestructura física para telecomunicaciones, cuya titular es SBA Torres Chile SpA, RUT Nº 76.497.518-9, con domicilio en Málaga Nº 50, oficina 52, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio, de una (1) torre de telecomunicaciones, destinada a soportar sistemas radiantes, denominada "Rencatólica" autorizada por decreto exento Nº 348, de 2019 , quedando los nuevos plazos según se indica a continuación:
+.
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+4. La presente modificación debe entenderse sin perjuicio de la aplicación al caso de la normativa de Vivienda y Urbanismo correspondiente y vigente al momento del presente acto administrativo.
