@@ -934,17 +934,22 @@ en los formatos normalizados: Ficha Básica de
 Emergencia (FIBE); Informe Único de Evaluación
 de Daños y Necesidades Infraestructura y
 Servicios (EDANIS) y la Planilla Única de
-Recepción, Entrega y Disponibilidad de Elementos
-de Socorro (REDES). La Ficha Básica de
-Emergencia (FIBE) es un documento cuya
-administración reside en la Subsecretaría
-de Servicios Sociales del Ministerio de
-Desarrollo Social (MDS), quien coordina su
-aplicación en conjunto con los municipios
-afectados y cuyo análisis es entregado
-periódicamente a la Oficina Nacional de
-Emergencia para la toma de decisiones
-asociada a la respuesta a la emergencia.
+Recepción, Entrega y Disponibilidad de
+Elementos de Socorro (REDES). Corresponde al
+Ministerio de Desarrollo Social y Familia, a
+través de la Subsecretaría de Servicios Sociales,
+la confección y elaboración de la Ficha Básica
+de Emergencia (FIBE) y de la Ficha Básica de
+Emergencia Hídrica (FIBEH), aplicable para el
+déficit hídrico, cuyos formatos y Guías de
+Aplicación serán confeccionadas y aprobadas
+mediante acto administrativo, los cuales
+deberán ser comunicados a todas las
+municipalidades, gobernaciones, intendencias,
+la Oficina Nacional de Emergencia o su sucesor
+legal, al Ministerio del Interior y
+Seguridad Pública, otros ministerios y a
+los servicios públicos relacionados.
 El propósito de estos instrumentos es normalizar
 el proceso de identificación de daños en
 personas, bienes y medioambiente y la
@@ -966,6 +971,39 @@ evaluación concreta del impacto de un evento
 destructivo.
 Los instructivos específicos se incluyen en
 Anexo.
+Los datos personales recopilados por la
+aplicación de la Ficha Básica de Emergencia y
+la Ficha Básica de Emergencia Hídrica, serán
+administrados por el Ministerio de Desarrollo
+Social y Familia, a través de la Subsecretaría
+de Servicios Sociales, en calidad de responsable
+del registro respectivo. Dicha Subsecretaría
+podrá hacer tratamiento de los datos
+recopilados, y de las demás bases de datos a
+las que acceda respecto de las materias de su
+competencia, con la finalidad de levantar
+informes de apoyo a la toma de decisiones
+sectoriales en cada una de las etapas del ciclo
+de manejo del riesgo incluidas las de
+rehabilitación y reconstrucción. Los demás
+órganos de la Administración del Estado que
+cuenten con competencias para la atención de
+la emergencia, y siempre que estén legalmente
+facultados para ello, podrán acceder a los
+datos contenidos en FIBE y en la FIBEH con la
+finalidad de apoyar la toma de decisiones en
+cada una de las fases del ciclo de manejo del
+riesgo, así como también para evaluar la entrega
+de bienes y servicios para la atención de la
+emergencia. El tratamiento de los datos
+personales contenidos en ambas fichas, deberán
+ser realizados por los Órganos de la
+Administración del Estado que accedan a ellos,
+velando por el resguardo de los derechos y
+garantías de los titulares de los datos
+personales, de conformidad a lo dispuesto en
+la ley Nº 19.628, Sobre Protección de la Vida
+Privada, y demás normas aplicables.
 6. Flujo de Información de Emergencia y el Deber de Informar
 Los informes ALFA y DELTA están diseñados para normalizar la captura y registro de información a partir del nivel administrativo más cercano a las personas, la Municipalidad, área jurisdiccional donde efectivamente impactan los eventos destructivos y donde se coordinan o se proveen los recursos básicos para satisfacer las necesidades que pueda demandar una emergencia o un desastre.
 Es, por lo tanto, la Municipalidad el primer y fundamental eslabón de la cadena de captura y flujo de información para la toma de decisiones e información pública. Los informes ALFA y DELTA son entonces, instrumentos que debe utilizar la Autoridad y Coordinador locales, vale decir, Director de Protección Civil y Emergencia, para orientar su toma de decisiones, especialmente operativas, y determinar su capacidad de respuesta de acuerdo a su propia realidad.
@@ -1011,28 +1049,21 @@ Provincial de Protección Civil. Cada vez que se
 emita un Informe DELTA debe anexarse la planilla
 REDES actualizada, referente a elementos de
 socorro.
-Las Fichas Básicas de Emergencia, FIBE,
-como los informes de daños de
-infraestructura y servicios, EDANIS,
-que respaldan la información consignada
-en los informes ALFA o DELTA, deben
-permanecer disponibles y ser utilizados
-en la municipalidad respectiva. Copia de
-estos documentos, pueden ser requeridas
-por autoridades superiores o sectoriales
-como antecedentes específicos y válidos
-para elaborar, por ejemplo, un plan de
-rehabilitación o reconstrucción a nivel
-regional. La Ficha Básica de Emergencia
-(FIBE) es un documento cuya administración
-reside en la Subsecretaría de Servicios
-Sociales del Ministerio de Desarrollo
-Social (MDS), quien coordina su aplicación
-en conjunto con los municipios afectados
-y cuyo análisis es entregado periódicamente
-a la Oficina Nacional de Emergencia para la
-toma de decisiones asociada a la respuesta
-a la emergencia.
+Tanto la FIBE, la FIBEH como los EDANIS y REDES,
+deben permanecer disponibles y ser utilizados
+en la municipalidad respectiva. Copias de estos
+documentos, pueden ser requeridas por
+autoridades superiores o sectoriales como
+antecedentes específicos y válidos para
+elaborar, por ejemplo, un plan de rehabilitación
+o reconstrucción a nivel regional. Será la
+municipalidad respectiva quien deberá desplegar
+las acciones necesarias para el levantamiento
+de la información a través de la FIBE. En
+aquellas emergencias derivadas por déficit
+hídrico, el municipio deberá aplicar la FIBEH
+en coordinación con el Ministerio de Desarrollo
+Social y Familia.
 7.2. Nivel Provincial
 El Director Provincial de Protección Civil o
 Emergencia coordina la recepción de los Informes
@@ -1074,25 +1105,23 @@ los formularios diseñados para su aplicación
 exclusiva en el manejo de información ante la
 ocurrencia de emergencias o desastres en las
 respectivas Municipalidades.
-Ante la ocurrencia de un evento destructivo
-que requiera la conformación de equipos de
-trabajo a nivel provincial para apoyar la
-gestión de evaluación de daños y necesidades
-en las comunas afectadas, el Director o
-Encargado Provincial de Protección Civil y
-Emergencia velará para que estos equipos
-trabajen coordinadamente con las municipalidades
-y ocupen los formatos FIBE y EDANIS, incluidos
-en el presente manual. La Ficha Básica de
-Emergencia (FIBE) es un documento cuya
-administración reside en la Subsecretaría de
-Servicios Sociales del Ministerio de Desarrollo
-Social (MDS), quien coordina su aplicación en
-conjunto con los municipios afectados y cuyo
-análisis es entregado periódicamente a la
-Oficina Nacional de Emergencia para la toma
-de decisiones asociada a la respuesta a la
-emergencia
+Ante la ocurrencia de un evento destructivo de
+nivel provincial, que requiera la conformación
+de equipos de trabajo a nivel provincial para
+apoyar la gestión de evaluación de daños y
+necesidades en las comunas afectadas, el
+Director o Encargado Provincial de Protección
+Civil y Emergencia velará para que estos
+equipos trabajen coordinadamente con las
+municipalidades y ocupen los formatos FIBE o
+FIBEH, según corresponda. Será la municipalidad
+respectiva quien deberá desplegar las acciones
+necesarias para el levantamiento de la
+información a través de dichos formularios. En
+aquellas emergencias derivadas por el déficit
+hídrico, el municipio deberá aplicar la FIBEH
+en coordinación con el Ministerio de Desarrollo
+Social y Familia.
 7.3. Nivel Regional
 El Director Regional de Protección Civil y
 Emergencia coordina la recepción de los Informes
@@ -1132,26 +1161,21 @@ específicos y válidos para orientar una mejor
 toma de decisiones a nivel ministerial y/o
 satisfacer necesidades de información a la
 opinión pública.
-Ante la ocurrencia de un evento destructivo
-que requiera la conformación de Equipos de
-Trabajo a nivel regional para apoyar la
-gestión de evaluación de daños y necesidades
+Ante la ocurrencia de un evento destructivo de
+nivel regional, que requiera la conformación de
+equipos de trabajo a nivel regional para apoyar
+la gestión de evaluación de daños y necesidades
 en las comunas afectadas, el Director Regional
 de Protección Civil y Emergencia en conjunto
-con el SEREMI de Desarrollo Social velará
-para que estos equipos trabajen coordinadamente
-con las municipalidades y ocupen los formatos
-FIBE y EDANIS, incluidos en el presente
-manual. La Ficha Básica de Emergencia (FIBE)
-es un documento cuya administración reside
-en la Subsecretaría de Servicios Sociales
-del Ministerio de Desarrollo Social (MDS),
-quien coordina su aplicación en conjunto
-con los municipios afectados y cuyo análisis
-es entregado periódicamente a la Oficina
-Nacional de Emergencia para la toma de
-decisiones asociada a la respuesta a la
-emergencia.
+con el Secretario Regional Ministerial de
+Desarrollo Social y Familia velará para que
+estos equipos trabajen coordinadamente con las
+municipalidades y apliquen la FIBE o FIBEH y
+EDANIS, según corresponda. En aquellas
+emergencias derivadas por el déficit hídrico,
+el municipio deberá aplicar la FIBEH en
+coordinación con el Ministerio de Desarrollo
+Social y Familia.
 La siguiente figura resume el flujo de
 información, de acuerdo a los Informes que
 corresponde elaborar en cada nivel:
@@ -1160,9 +1184,8 @@ ANEXOS
 1. GUIA PARA EL USO DE LOS INFORMES ALFA Y DELTA
 2. FORMATO E INSTRUCTIVO INFORME DE INCIDENTE O EMERGENCIA: INFORME ALFA
 3. FORMATO E INSTRUCTIVO INFORME DE EMERGENCIA GRAVE O DESASTRE: INFORME DELTA
-4. FORMATO Y GUIA PARA EL USO DE LA FICHA BASICA DE EMERGENCIA: FICHA FIBE
-5. FORMATO Y GUIA PARA EL USO DEL INFORME UNICO DE EVALUACION DE DAÑOS Y NECESIDADES INFRAESTRUCTURA Y SERVICIOS: INFORME EDANIS
-6. FORMATO Y GUIA PARA EL USO DE LA PLANILLA UNICA DE RECEPCION, ENTREGA Y DISPONIBILIDAD DE ELEMENTOS DE SOCORRO: PLANILLA REDES
+4. FORMATO Y GUIA PARA EL USO DEL INFORME UNICO DE EVALUACION DE DAÑOS Y NECESIDADES INFRAESTRUCTURA Y SERVICIOS: INFORME EDANIS
+5. FORMATO Y GUIA PARA EL USO DE LA PLANILLA UNICA DE RECEPCION, ENTREGA Y DISPONIBILIDAD DE ELEMENTOS DE SOCORRO: PLANILLA REDES
 Plan DEDO$
 GUIA PARA EL USO DE LOS INFORMES
 ALFA Y DELTA
@@ -1452,7 +1475,7 @@ el nivel nacional.
 8. OBSERVACIONES
 Se indicará cualquier información útil para la toma de decisiones o aclaratoria con respecto a los puntos anteriores. Por ejemplo, si se ha establecido algún tipo de Alerta, visitas a terreno por autoridades locales, información meteorológica relevante, informes de otros servicios que se anexan, etc.
 9. RESPONSABLE DEL INFORME
-- Identificación de quien elabora el informe - Fecha y hora de elaboración
+- Ident ificació n de quien elabora el informe - Fecha y hora de elaboración
 .
 .
 .
