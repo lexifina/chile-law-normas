@@ -1,0 +1,1 @@
+Artículo tercero: En todo lo no modificado, permanecen plenamente vigentes las disposiciones contenidas en los decretos supremos Nº 156, de 2002, Nº 38, de 2011 y Nº 697, de 2015, todos del Ministerio del Interior y Seguridad Pública.
