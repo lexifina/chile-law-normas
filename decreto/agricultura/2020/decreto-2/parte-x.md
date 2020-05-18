@@ -1,0 +1,2 @@
+1º Acéptese a contar del día 1 de marzo de 2020, la renuncia presentada por don Ruy Fernando Bórquez Lagos, cédula de identidad Nº 5.807.611-2, a su cargo de Secretario Regional Ministerial de Agricultura, Región de Ñuble, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don Ruy Fernando Bórquez Lagos no se encuentra sometido a Sumario Administrativo.
