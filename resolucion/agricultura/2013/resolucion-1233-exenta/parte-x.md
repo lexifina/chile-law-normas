@@ -7,7 +7,7 @@ b. Venir en sus envases originales, sellados y etiquetados, y previo a su comerc
 c. En aquellos alimentos completos o suplementos secos (extruidos o pelletizados) y semi-húmedos que contengan ingredientes de origen animal, la certificación sanitaria deberá además declarar lo siguiente:
 i. Que, en el caso de contener harina de carne y
 hueso de origen rumiante, dicho ingrediente es
-originario de un pa�s libre de Scrapie y que es
+originario de un país libre de Scrapie y que es
 reconocido por la OIE como de riesgo
 Insignificante respecto a BSE, acorde a lo
 establecido en el Código Sanitario de los
@@ -50,8 +50,7 @@ considerándose aceptable si el recuento de
 bacterias de las demás muestras es igual o
 inferior a m.
 Estos resultados deben indicarse en el
-certificado sanitario oficial, o bien adjuntarse
-en los protocolos correspondientes.
+certificado sanitario oficial.
 vi. En el caso de contener ingredientes de origen
 vegetal, que los alimentos no sobrepasan los
 niveles máximos de micotoxinas para este tipo de
@@ -81,20 +80,29 @@ letra c del numeral 2 de la presente resolución,
 excepto cuando correspondan a productos en base
 a cuero bovino, en cuyo caso deberán cumplir con
 los puntos iv y vi de la letra c.
-ii. Que en su preparación han sido sometidos a una
-temperatura tal que permita alcanzar los 90ºC en
-el centro del producto; o bien a algún otro
-tratamiento que dé garantías de que no
-constituye un riesgo sanitario, el cual deberá
-ser evaluado por el Servicio.
-iii. Que cada partida de producción ha sido sometida
-a análisis microbiológico para detección de
-Salmonella, el cual debe dar como resultado la
-ausencia en 25 gr. (n=5, c=0, m=0, M=0). Dicho
-resultado debe indicarse en el certificado
-sanitario oficial, o bien adjuntarse en los
-protocolos correspondientes.
+ii. En el caso de productos de origen porcino, que
+en su preparación han sido sometidos a una
+temperatura mínima de 90º C durante, por lo
+menos, 60 minutos; o bien a una temperatura
+mínima de 121° C durante, por lo menos, 10
+minutos a una presión absoluta de 3 bares;
+o bien a algún otro tratamiento que haya
+demostrado ser efectivo en la destrucción de los
+agentes etiológicos de la PPA y PPC, el
+cual deberá ser evaluado por el Servicio. En
+el caso de productos originados a partir de
+otras especies animales, que en su preparación
+han sido sometidos a una temperatura tal que
+permita alcanzar los 90ºC en el centro del
+producto; o bien a algún otro tratamiento que
+dé garantías de que no constituye un riesgo
+sanitario, el cual deberá ser evaluado por el
+Servicio.
+iii. Que, cada partida de producción ha sido sometida
+a análisis microbiológico, el cual debe cumplir
+con al menos los niveles señalados en el resuelvo
+2.c.v.
 f. Los alimentos completos o suplementos que no contienen ingredientes de origen animal, deberán cumplir con los niveles de micotoxinas según la normativa vigente. Además, los productos que contengan semillas, deberán cumplir con las exigencias sanitarias vigentes para especies agrícolas.
 3. Al arribo al país, los productos podrán ser sometidos a controles, los cuales serán de costo del usuario.
-4. Derógase la resolución Nº 53, de 1999 , que fija exigencias sanitarias para la internación de alimentos para mascotas.
+4. Derógase la resolución Nº 53, de 1999, que fija exigencias sanitarias para la internación de alimentos para mascotas.
 5. La presente resolución entrará en vigencia a contar del 31 de agosto de 2013.
