@@ -1,0 +1,1 @@
+Artículo transitorio. La presente Ordenanza deberá ser publicada en la página web de la Municipalidad de Ollagüe, sin perjuicio de su publicación en el Diario Oficial; comenzando a regir en la fecha estipulada en el artículo 3º de la misma.
