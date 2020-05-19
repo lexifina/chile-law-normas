@@ -1,0 +1,1 @@
+Tercero: Lo resuelto tendrá efectos inmediatos sin necesidad de ulterior publicación con la finalidad de hacer efectivo lo ordenado en el plazo más breve posible, sin perjuicio de la correspondiente publicación en el Diario Oficial de conformidad al artículo 48 de la ley 19.880.
