@@ -1,0 +1,4 @@
+1. Póngase término a la concesión otorgada a la Empresa Administradora Estacionamientos MR S.p.A., por haber incurrido en la causal contemplada en la letra a) del punto 15. de las Bases Administrativas Generales Licitación Pública "Concesión del Servicio de Estacionamientos, Sector Céntrico de la Comuna de La Ligua", esto es producirse un atraso, mayor a 15 (quince) días corridos para hacer ingreso de la Renta Mensual al municipio, después del plazo establecido.
+2. Publíquese el presente decreto en el Diario Oficial, en atención a lo prescrito por el artículo 45 de la ley Nº 19.880, por tratarse de derechos de personas cuyo paradero actualmente es ignorado.
+3. Publíquese el presente decreto en el Sistema de Información, dentro del plazo de 24 horas, contados desde su dictación, en cumplimiento de lo dispuesto en el artículo 79 del Reglamento.
+4. Impútese los gastos que genera el presente decreto al ítem que corresponda del presupuesto municipal vigente.
