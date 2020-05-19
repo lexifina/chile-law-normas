@@ -1,0 +1,1 @@
+Apruébase Ordenanza Municipal "Tenencia Responsable de Animales de Compañía, Protección y Bienestar Animal", la cual comenzará a regir 30 días luego de ser publicada en el Diario Oficial de la República de Chile.
