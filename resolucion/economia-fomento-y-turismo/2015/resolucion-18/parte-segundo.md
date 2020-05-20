@@ -1,1 +1,0 @@
-Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- como miembro suplente representante de este ministerio en el referido comité, a la servidora doña Carla Quiroga Morales, acorde a lo dispuesto en el Nº 2 del reglamento del antedicho comité.
