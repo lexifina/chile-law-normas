@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Julio Pertuzé Salas, cédula de identidad Nº 13.906.497-6, como miembro titular, representante del Ministerio de Economía, Fomento y Turismo ante el Consejo Estratégico, del Comité de Innovación en el Sector Público, Laboratorio de Gobierno.
