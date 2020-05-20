@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Marcela Klein, cédula de identidad Nº 8.778.215-8, como miembro titular, representante del Ministerio de Economía, Fomento y Turismo ante el Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.
