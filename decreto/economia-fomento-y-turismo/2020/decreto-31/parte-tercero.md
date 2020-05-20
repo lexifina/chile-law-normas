@@ -1,0 +1,1 @@
+Artículo tercero: El gasto que demande este decreto deberá imputarse al subtítulo 21, Ítem 01, asignación 001, y al Subtítulo 23 del presupuesto vigente de la Agencia de Promoción de la Inversión Extranjera.
