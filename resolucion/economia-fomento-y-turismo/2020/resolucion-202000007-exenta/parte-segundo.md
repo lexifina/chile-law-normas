@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- a don Pedro Beckdorf Barbero, cédula de identidad Nº 17.699.007-4, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo, ante el Consejo Estratégico, del Comité de Innovación en el Sector Público, Laboratorio de Gobierno.
