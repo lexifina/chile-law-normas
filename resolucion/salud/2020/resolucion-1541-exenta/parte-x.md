@@ -1,0 +1,2 @@
+Resolución exenta N° 1.541, de 16 de abril de 2020, aprueba guía para la calificación de contenedores de transporte.
+El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, www.ispch.cl.-
