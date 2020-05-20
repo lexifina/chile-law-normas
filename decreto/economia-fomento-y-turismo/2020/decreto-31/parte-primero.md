@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 4 de mayo de 2020, la renuncia no voluntaria presentada por don Cristián Rodríguez Chiffelle, cédula de identidad N° 9.941.875-3, en el cargo de Director de la Agencia de Promoción de la Inversión Extranjera, grado I, plaza afecta al Sistema de Alta Dirección Pública.
