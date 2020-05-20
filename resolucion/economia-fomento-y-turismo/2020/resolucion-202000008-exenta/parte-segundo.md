@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento de la miembro titular- a doña Fernanda Ferreccio Palacios, cédula de identidad Nº 18.019.904-7, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo, ante el Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.

@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese sin efecto todo nombramiento anterior de representantes titular y/o suplentes del Ministerio de Economía, Fomento y Turismo Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.
