@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese sin efecto todo nombramiento anterior de representantes titular y/o suplentes del Ministerio de Economía, Fomento y Turismo en el Comité de Capital de Riesgo de la Corporación de Fomento de la Producción.
