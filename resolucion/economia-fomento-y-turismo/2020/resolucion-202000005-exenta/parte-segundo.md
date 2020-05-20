@@ -1,0 +1,1 @@
+Artículo segundo: La designación de don José Tomás Otero Vial será por el período de dos años, periodo que por razones de buen servicio, se iniciará a contar de la dictación de la presente resolución, sin esperar su total tramitación.
