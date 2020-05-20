@@ -1,1 +1,0 @@
-Artículo segundo: La designación de don Benjamín Maturana Almarza, será por el período de dos años, período que, por razones de buen servicio, se iniciará a contar de la dictación de la presente resolución, sin esperar su total tramitación.
