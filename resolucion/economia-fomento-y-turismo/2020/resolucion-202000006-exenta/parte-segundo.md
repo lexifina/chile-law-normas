@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento de la miembro titular- a don José Tomás Otero Vial, cédula de identidad N° 17.700.734-K, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo, en el Comité de Capital de Riesgo de la Corporación de Fomento de la Producción.
