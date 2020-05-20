@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Rosario del Río Domeyko, cédula de identidad N° 17.602.250-7, como miembro titular, representante del Ministerio de Economía, Fomento y Turismo, en el Comité de Capital de Riesgo de la Corporación de Fomento de la Producción.
