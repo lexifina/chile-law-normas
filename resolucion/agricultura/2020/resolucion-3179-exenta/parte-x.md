@@ -1,0 +1,5 @@
+1. Modifícase la resolución N° 3.418, de 2002 , de este Servicio, la que "Dispone requisitos de importación para estructuras subterráneas de reproducción vegetativa de especies ornamentales y deroga resoluciones que indica'', en el sentido de eliminar en la tabla del resuelvo N° 4, en la especie "Gladiolus spp. (excepto Gladiolus segetum)" lo siguiente:
+"La partida se encuentra libre de Uromyces transversalis.".
+2. Modifícase la resolución N° 2.312, de 2012 , que "Establece requisitos fitosanitarios de importación para varetas de Eucalyptus dunnii, procedentes de Uruguay", en el sentido de reemplazar en el resuelvo N° 1, punto 1.2 por la siguiente frase:
+"El envío ha sido sometido a un tratamiento de inmersión con insecticidas para el control de Ctenarytaina spatulata (Hem.: syllidae), el que debe estar señalado en la sección correspondiente a tratamiento del Certificado Fitosanitario, indicando el producto y dosis utilizadas".
+3. Esta resolución entrará en vigencia al momento de su publicación en el Diario Oficial.
