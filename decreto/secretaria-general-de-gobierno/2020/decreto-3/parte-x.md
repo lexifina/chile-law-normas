@@ -1,0 +1,3 @@
+1º. Acéptese, a contar del día 3 de abril del año en curso, la renuncia voluntaria presentada por don Víctor Emanuel Mardones Bernal, cédula de identidad Nº 15.005.137-1, al cargo de Secretario Regional Ministerial de Gobierno de la Región de Arica y Parinacota, grado 4º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+Se deja constancia que el Sr. Víctor Emanuel Mardones Bernal no se encuentra sometido a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
+2º. Dispóngase que, por razones de buen servicio, el presente decreto surtirá efectos desde su firma sin esperar la total tramitación del mismo.
