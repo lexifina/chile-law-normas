@@ -124,9 +124,8 @@ y Ditylenchus dipsaci.
 Galtonia spp. La partida se encuentra
 libre de Merodon equestris
 y Ditylenchus dipsaci.
-Gladiolus spp. (excepto La partida se encuentra
-Gladiolus segetum) libre de Uromyces
-tranversalis.
+Gladiolus spp. (excepto
+Gladiolus segetum)
 Hemerocallis spp. La partida se encuentra
 libre de Scutellonema
 brachyurum.
