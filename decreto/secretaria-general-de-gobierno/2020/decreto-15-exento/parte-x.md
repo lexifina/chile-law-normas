@@ -1,0 +1,3 @@
+1°.- Desígnase subrogante para el cargo de Secretaria Regional Ministerial de Gobierno de la Región de la Araucanía a doña Sara Suazo Suazo, Secretaria Regional Ministerial de la Mujer y Equidad de Género de la Región de la Araucanía.
+2°.- Dispóngase que, por razones de buen servicio, y en el evento de ser necesario, se asumirán las funciones en calidad de subrogante por quien corresponda sin esperar la total tramitación del presente decreto.
+3°.- Déjese sin efecto el decreto exento N° 14 , de 28 de marzo de 2019, de esta Cartera Ministerial, así como todo otro acto administrativo que fijare orden de subrogación para el cargo de Seremi de Gobierno de la región en comento.
