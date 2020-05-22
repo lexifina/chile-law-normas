@@ -1,0 +1,2 @@
+1. Deróguese la resolución de este Servicio Nº 7.540, de 2019 , del Control obligatorio de la bacteria Pseudomonas syringae pv. actinidiae (Psa) a contar del día 31 de mayo de 2020.
+2. Elimínese la plaga Pseudomonas syringae pv. actinidiae (Psa) del listado de plagas de la resolución Nº 3.080, de 2003 y sus modificaciones, que establece criterios de regionalización, en relación a las plagas cuarentenarias para el territorio de Chile.
