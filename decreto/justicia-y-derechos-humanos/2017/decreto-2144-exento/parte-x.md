@@ -1,5 +1,0 @@
-1.- Desígnase, a contar de esta fecha, a los funcionarios que se indican, en el Servicio Nacional de Menores como subrogantes en el cargo de Director/a Nacional, en caso de ausencia o impedimento del titular, en el orden de precedencia que a continuación se indica:
-. 1er Subrogante: Quien sirva en calidad de titular o suplente, el cargo de Jefe/a del Departamento Jurídico, Planta, Directivo, grado 4° de la EUS, del Servicio Nacional de Menores.
-. 2do Subrogante: Quien sirva en calidad de titular o suplente, el cargo de Jefe/a del Departamento Técnico, Planta, Directivo, grado 4° de la EUS, del Servicio Nacional de Menores.
-. 3er Subrogante: Quien sirva en calidad de titular o suplente, el cargo de Jefe/a del Departamento de Programación, Planta, Directivo, grado 4° de la EUS, del Servicio Nacional de Menores.
-2.- Déjase sin efecto el decreto exento N° 1.434, de 2014, del Ministerio de Justicia y Derechos Humanos , que designó el orden de subrogancia para el cargo de Director Nacional del Servicio Nacional de Menores.
