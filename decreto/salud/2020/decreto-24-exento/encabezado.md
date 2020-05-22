@@ -1,0 +1,12 @@
+MODIFICA EL DECRETO EXENTO N° 500 Y EL DECRETO EXENTO N° 27, AMBOS DE 2012, DEL MINISTERIO DE SALUD
+Núm. 24 exento.- Santiago, 21 de abril de 2020.
+Vistos:
+Lo dispuesto en el artículo 4° del Libro I del decreto con fuerza de ley N° 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979 y de las leyes 18.469 y 18.933; la ley N° 20.724; las disposiciones del artículo 52° y aquellas del inciso 1° del artículo 221°, contenidas en el decreto supremo N° 3, de 2010, también del Ministerio de Salud, y mediante el cual se aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano; lo solicitado por el Instituto de Salud Pública de Chile, mediante su oficio ordinario N° 69, de 2020, que comunica propuesta de listado de productos de referencia para la demostración de equivalencia terapéutica en Chile; lo informado por la División de Políticas Públicas Saludables y Promoción, mediante su memorándum B 35 N° 52, de 28 de febrero de 2020; la resolución N° 7, de 2019, de la Contraloría General de la República; y teniendo presente las facultades concedidas en el decreto supremo N° 28, de 2009, del Ministerio de Salud, dicto el siguiente,
+Considerando:
+1° Que, al Ministerio de Salud le compete ejercer la función que corresponde al Estado de garantizar el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación de la persona enferma, así como coordinar, controlar y, cuando corresponda, ejecutar tales acciones.
+2° Que, conforme con lo anterior, corresponde a esta Secretaría de Estado formular, fijar y controlar las políticas de salud.
+3° Que, de acuerdo al artículo 94° del Código Sanitario, compete al Ministerio de Salud velar por el acceso de la población a medicamentos o productos farmacéuticos de calidad, seguridad y eficacia.
+4° Que, mediante el oficio ordinario N° 69, de 8 de enero de 2020, el Instituto de Salud Pública requirió la incorporación de 23 productos de referencia o comparadores para la realización de estudios de equivalencia terapéutica.
+5° Que, asimismo, el Instituto propuso incrementar el listado de principios "No nuevos - Maduros de larga experiencia de uso", en tanto del proceso de selección de productos de referencia se verificaron dificultades en su designación.
+6° Que, por lo antes expuesto, dicto el siguiente:
+Decreto:
