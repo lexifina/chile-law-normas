@@ -1,0 +1,8 @@
+DESIGNA AL MINISTRO DE AGRICULTURA EN COMISIÓN DE SERVICIOS A LAS CIUDADES DE BEIJING Y SHANGHÁI, DE LA REPÚBLICA POPULAR CHINA
+Núm. 19.- Santiago, 26 de agosto de 2019.
+Vistos:
+El DFL N° 294 de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministro de Agricultura; el DFL N° 29, de 2004, de Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; la Ley N° 21.125, de Presupuesto del Sector Público para el año 2019; el decreto N° 275, de 2017, del Ministerio de Relaciones Exteriores; los Instructivos Presidenciales contenidos en los oficios Gab. Pres. N°s. 522, de 2016 y el 2 de 2018; el decreto N° 705, de 2016, del Ministerio de Hacienda; la resolución N°375, de 2019, de la Subsecretaría de Agricultura; el Memorándum N° 298, de 2019, del Departamento de Gestión y Desarrollo de Personal, de la Subsecretaría de Agricultura; la resolución N°6, de 2019, de la Contraloría General de la República, y demás antecedentes adjuntos.
+Considerando:
+1.- Que el Ministro de Agricultura, don Antonio Walker Prieto, cédula de identidad N° 8.249.475-8, grado B, de la EUS deberá viajar el día 27 de agosto al 4 de septiembre de 2019, a las ciudades de Beijing y Shanghái, de la República Popular China, en el marco de Chile Week 2019 y realizar actividades bilaterales con los ministros de Agricultura, y Aduanas de la República Popular China.
+2.- Que, la comisión de servicio que se dispone por el presente acto administrativo reviste interés público, ya que su objeto es avanzar con las negociaciones para la apertura a ese país de ciertos productos, como los cítricos, subproductos bovinos y ovinos, alfalfa, frutos congelados y avena.
+Decreto:
