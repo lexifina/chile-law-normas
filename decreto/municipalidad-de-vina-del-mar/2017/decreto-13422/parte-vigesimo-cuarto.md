@@ -1,1 +1,0 @@
-Vigésimo cuarto: En general, será responsabilidad del conductor, del dueño del Coche Victoria y/o dueño del caballo el cumplimiento de todas y cada una de las obligaciones que se establecen en la presente ordenanza.
