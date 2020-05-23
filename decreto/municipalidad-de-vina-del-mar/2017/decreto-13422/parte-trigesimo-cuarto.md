@@ -1,1 +1,0 @@
-Trigésimo cuarto: Cada Terminal deberá contar con provisión de agua potable acopiada en estanque de polietileno de alta densidad con capacidad de 1 metro cúbico y con llave de media pulgada. El agua deberá renovarse diariamente según necesidad.
