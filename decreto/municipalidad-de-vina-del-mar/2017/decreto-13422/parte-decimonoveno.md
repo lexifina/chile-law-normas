@@ -1,1 +1,0 @@
-Décimo noveno: Está prohibido huasquear, aguijonear o maltratar de cualquier forma a un animal de coche victoria. Asimismo, se prohíbe portar huasca, látigo, palos o cualquier otro elemento que pueda ser utilizado para amenazar o golpear al animal.

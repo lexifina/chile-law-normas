@@ -1,1 +1,0 @@
-Séptimo: Los circuitos que abarcará el Servicio de Transporte de Pasajeros en Coche Victoria serán los autorizados por el Departamento de Tránsito y Transporte Público, quien entregará junto con el permiso de circulación, el listado oficial con los circuitos autorizados.

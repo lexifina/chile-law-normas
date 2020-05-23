@@ -1,3 +1,0 @@
-Trigésimo: El Departamento de Tránsito y Transporte Público autorizará la existencia de los terminales de coches victorias en la comuna, los que se ubicarán en Avenida Los Héroes (Permanente), con 10 cupos; Avenida Perú con Seis Norte (Transitorio), con 5 cupos; y Avenida Perú con Siete Norte (Transitorio), con 5 cupos. Estas ubicaciones podrán ser modificadas de acuerdo a las necesidades urbanas de la comuna.
-El número de coches victoria asignado a cada uno de los terminales, será de acuerdo al cupo de coches en circulación y la capacidad de los terminales.
-Sin perjuicio de lo anterior, el número máximo en circulación será de 20 coches.
