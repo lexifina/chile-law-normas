@@ -1,1 +1,0 @@
-Décimo cuarto: Cada coche deberá contar con un balde exclusivo de 20 litros para dar de beber agua potable al animal, el cual deberá estar a libre disposición y a la vista del inspector fiscalizador en el Terminal durante la jornada laboral.

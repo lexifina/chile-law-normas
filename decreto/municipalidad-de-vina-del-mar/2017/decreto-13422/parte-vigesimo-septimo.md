@@ -1,1 +1,0 @@
-Vigésimo séptimo: A lo menos una vez al año, será obligatoria para los conductores de los coches victoria la asistencia a cursos de capacitación sobre conocimientos relevantes de la ciudad de Viña del Mar. Estos cursos serán coordinados por la Dirección de Turismo de la I. Municipalidad. La inasistencia a la capacitación inhabilitará al conductor para ejercer esta actividad.

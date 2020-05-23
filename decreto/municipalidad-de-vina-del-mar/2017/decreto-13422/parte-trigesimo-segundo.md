@@ -1,1 +1,0 @@
-Trigésimo segundo: Cada Terminal deberá contar con un encargado, quien deberá registrarse en el Departamento de Tránsito y Transporte Público, a solicitud del Sindicato de Coches Victorias. El encargado será responsable de la mantención del orden, aseo, mantención de bebederos, además del buen estado del atril de las tarifas.
