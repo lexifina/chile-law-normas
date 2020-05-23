@@ -1,1 +1,0 @@
-Vigésimo segundo: Será obligación de los conductores mantener una presencia adecuada y aseada, usar uniforme a su costo, en forma permanente, cuyo diseño será aprobado por el Departamento de Turismo del Municipio y adoptar un comportamiento acorde con el desempeño de sus funciones, evitando emplear en sus horas de trabajo un lenguaje soez o indebido.

@@ -1,2 +1,0 @@
-Cuadragésimo primero: Los propietarios y/o dueños de los caballos de tiro de coches victorias deberán participar de una capacitación trimestral que involucrará temas de conocimientos teóricos y prácticos de manejo y bienestar animal, lo que será coordinado por el Departamento de Servicios del Ambiente con instituciones especialistas en cuadrúpedos mayores.
-Los propietarios y/o dueños de coches victorias y equinos que no asistan a la totalidad de estas capacitaciones, se les caducará el permiso de circulación de forma permanente.
