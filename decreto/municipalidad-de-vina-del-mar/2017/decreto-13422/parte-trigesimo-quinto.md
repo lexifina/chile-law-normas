@@ -1,1 +1,0 @@
-Trigésimo quinto: Las contravenciones a la presente Ordenanza se clasificarán del mismo modo que establecen los artículos 197, 198, 199 y 200 de la ley 18.290, es decir, gravísimas, graves, menos graves y leves. Será competente para conocer de estos asuntos el Juzgado de Policía Local.

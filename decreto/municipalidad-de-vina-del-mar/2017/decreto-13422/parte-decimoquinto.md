@@ -1,1 +1,0 @@
-Décimo quinto: Todo animal deberá contar con un receptáculo autoportable cerrado, que impida que las fecas del animal caigan en la calzada. Las fecas del receptáculo deberán ser retiradas permanentemente, para ser trasladadas a los depósitos habilitados para ello en las paradas de descanso que determine el Departamento de Tránsito y Transporte Público.
