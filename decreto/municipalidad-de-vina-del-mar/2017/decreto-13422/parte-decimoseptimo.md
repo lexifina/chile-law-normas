@@ -1,5 +1,0 @@
-Décimo séptimo: Cada animal deberá trabajar un máximo de ocho horas diarias, bajo las siguientes condiciones:
-El horario de trabajo de los Coches Victoria será dependiendo del huso horario nacional, de 10:00 a 18:00 hrs., de abril a noviembre; y de 12:00 a 20:00 hrs., de diciembre a marzo.
-a) Después de cada recorrido, el caballo deberá tener un descanso mínimo de 20 minutos.
-b) En los tiempos de descanso y de espera, se protegerá a los equinos del sol y de la lluvia y se le brindará agua y alimento. Se deberá contar con un recipiente apropiado para su alimentación y con un balde de agua por cada animal. El agua bebida deberá ser potable (NCh409/1 Of.2005). Queda prohibido disponer la comida directamente en contacto con el suelo.
-c) El Coche Victoria deberá estar en la vía pública solamente dentro de su horario de trabajo autorizado. Para efectos de la fiscalización de la presente ordenanza, se entenderá como coche trabajando, todo aquel que se encuentre circulando o detenido en vía pública.

@@ -1,1 +1,0 @@
-Trigésimo primero: Los coches victoria deberán registrarse en un Terminal determinado y autorizado. No podrán estacionarse en otro distinto, sin previo cambio de registro, previamente solicitado por el Sindicato de Coches Victorias al Director del Departamento de Tránsito y Transporte Público.

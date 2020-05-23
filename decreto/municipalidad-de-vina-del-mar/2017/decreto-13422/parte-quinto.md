@@ -1,2 +1,0 @@
-Quinto: Todo Coche Victoria debe someterse a dos controles anuales, en los meses de abril y octubre, para verificar sus condiciones de mantención, seguridad y buena presentación. Este control será coordinado por Inspectores Municipales del Departamento de Tránsito y realizado por el Departamento de Mantención y Reparación de Maquinaria Pesada.
-Si el Coche Victoria no cumple con un control, se le caducará el permiso en forma permanente.

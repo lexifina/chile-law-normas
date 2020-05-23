@@ -1,1 +1,0 @@
-Vigésimo octavo: Eliminado.
