@@ -1,1 +1,0 @@
-Primero: Sin perjuicio de lo establecido en la presente Ordenanza, la circulación de los Coches Victorias en la Comuna de Viña del Mar, igualmente se regirá, además por la ley N°18.290 y sus normas complementarias y por otras ordenanzas municipales sobre la materia.

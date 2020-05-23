@@ -1,1 +1,0 @@
-Vigésimo noveno: Eliminado.

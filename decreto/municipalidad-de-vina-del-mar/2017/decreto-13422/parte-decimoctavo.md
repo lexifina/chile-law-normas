@@ -1,1 +1,0 @@
-Décimo octavo: Todo caballo de coche victoria deberá estar en óptimas condiciones de higiene, cepillado, lavado, alimentado, hidratado y en buen estado de salud siendo lo anterior de responsabilidad del conductor, dueño del coche y/o dueño del equino.
