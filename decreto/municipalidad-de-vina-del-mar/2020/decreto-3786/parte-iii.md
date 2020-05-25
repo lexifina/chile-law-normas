@@ -1,0 +1,1 @@
+III. Notifíquese a las Direcciones de Comunicaciones y de Desarrollo Comunitario con el objeto de efectuar la mayor difusión y conocimiento público de la presente Ordenanza, y al Departamento de Inspección Comunal para fiscalizar su cumplimiento.
