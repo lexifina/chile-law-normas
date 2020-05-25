@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto la resolución exenta N° J1-1.428, de fecha 16 de marzo de 2020 , de la Secretaría Regional Ministerial de Salud de la Región de la Araucanía, de acuerdo a lo señalado en los Considerandos de la presente resolución.

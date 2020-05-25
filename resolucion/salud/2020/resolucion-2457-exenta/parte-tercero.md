@@ -1,0 +1,1 @@
+Tercero: La presente resolución entrará en vigencia sin esperar su publicación en el Diario Oficial, en razón que se encuentra vigente la aplicación de la resolución exenta N° 341, de fecha 12 de mayo de 2020, del Ministerio de Salud.
