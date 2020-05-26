@@ -1,0 +1,1 @@
+Artículo primero. Ámbito de aplicación. El presente programa aplica a la Gestión de Episodios Críticos de contaminación ambiental, comprendido entre el 1 de mayo y 31 de agosto, incluyendo ambos días, en el marco de lo dispuesto en el PPDA RM.
