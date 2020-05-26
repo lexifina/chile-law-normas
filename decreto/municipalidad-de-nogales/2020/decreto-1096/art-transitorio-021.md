@@ -1,0 +1,1 @@
+Artículo 21: Los pasajes y calles que se encuentren cerrados con anterioridad a la vigencia de la presente ordenanza, sin contar con permiso municipal alguno, deberán regularizar su situación cumpliendo con las normas establecidas en este cuerpo normativo.
