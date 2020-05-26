@@ -1,0 +1,4 @@
+Artículo primero: Fíjase, en caso de ausencia o impedimento temporal del titular, a contar desde esta fecha, el siguiente nuevo orden de subrogación del cargo de Director Nacional del Servicio Nacional del Consumidor:
+1. Andrés Marcos Alberto Pavón Mediano, RUN 15.385.226-K, Subdirector de Consumo Financiero, Segundo Nivel Jerárquico, grado 4° de la Escala Fiscalizadora de la Planta de Directivos del Sernac;
+2. Francisca María Barrientos Camus, RUN 14.459.055-4, Subdirectora Jurídica e Interpretación Administrativa, Segundo Nivel Jerárquico, grado 4º de la Escala Fiscalizadora de la Planta de Directivos del Sernac;
+3. Marcelo Andrés Miranda Cortés, RUN 12.615.375-9, Director Regional de la Región de Antofagasta, Segundo Nivel Jerárquico, grado 7° de la Escala Fiscalizadora de la Planta de Directivos del Sernac.
