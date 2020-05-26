@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto el decreto exento N° 387 de 2018, del Ministerio de Economía, Fomento y Turismo , que dispone orden de subrogación del cargo de Director Nacional del Servicio Nacional del Consumidor.
