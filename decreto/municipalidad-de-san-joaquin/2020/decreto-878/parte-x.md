@@ -1,0 +1,3 @@
+1. Fíjese a contar del 1 de enero de 2021, una tasa de patente comercial de un 2,5 por mil respecto del capital propio a aquel registrado en la iniciación de actividades presentada ante el Servicio de Impuestos Internos en las subzonas definidas como ZU6 (3), ZU8 (3) y ZU12 (4) del Plan Regulador Comunal vigente manteniéndose la tasa del 5,0 por mil en el resto del territorio comunal.
+2. Se deja establecido que el valor por doce meses de la patente comercial respectiva no podrá ser inferior a 1 (una) unidad tributaria mensual, ni superior a 8.000 (ocho mil) unidades tributarias mensuales.
+3. Publíquese el presente decreto en el Diario Oficial y en la página web municipal.
