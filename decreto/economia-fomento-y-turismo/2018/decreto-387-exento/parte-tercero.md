@@ -1,1 +1,0 @@
-Artículo tercero: Derógase el decreto exento Nº 710, de 2014 , del Ministerio de Economía, Fomento y Turismo, que dispone orden de subrogación del cargo de Director Nacional del Servicio Nacional del Consumidor.
