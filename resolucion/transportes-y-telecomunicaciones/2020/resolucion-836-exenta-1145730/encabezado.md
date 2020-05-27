@@ -1,0 +1,17 @@
+APRUEBA NORMA TÉCNICA PARA EL USO DE LA BANDA DE FRECUENCIAS 25,9 - 27,5 GHZ Y DEJA SIN EFECTO RESOLUCIÓN QUE INDICA
+Núm. 836 exenta.- Santiago, 20 de mayo de 2020.
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que crea la Subsecretaría de Telecomunicaciones.
+b) La Ley Nº 18.168, General de Telecomunicaciones.
+c) El decreto supremo Nº 127, de 2006, del Ministerio de Transportes y Telecomunicaciones, que aprueba el plan general de uso del espectro radioeléctrico, y sus modificaciones.
+d) La resolución exenta Nº 1.705, de 1998, de la Subsecretaría de Telecomunicaciones, que aprueba la norma técnica para el servicio intermedio de transmisión punto multipunto en la banda de frecuencias 27,500 - 28,348 GHz, y sus modificaciones.
+e) La resolución exenta Nº 6.966, de 2009, de la Subsecretaría de Telecomunicaciones, que aprueba norma técnica para el uso de bandas de frecuencias que se indica por el servicio fijo por satélite, y sus modificaciones.
+f) La resolución Nº 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+a) Que la Subsecretaría de Telecomunicaciones tiene la atribución de promover el desarrollo de los diferentes servicios de telecomunicaciones en el país, en beneficio de los usuarios y de los diferentes sectores productivos.
+b) Que, vistas las recomendaciones de organismos internacionales de estándares y las experiencias extranjeras, se advierte que las redes de servicios terrestres de telecomunicaciones en la banda regulada por la presente resolución se enfocan en zonas urbanas e industriales de mayor densidad de terminales. Por esta razón, resulta posible su coexistencia con los servicios satelitales que, por regla general, se localizan en áreas rurales o de baja densidad, o bien se usan para operar en servicios aeronáuticos o marítimos.
+c) Que la resolución Nº 242 de las Actas Finales de la Conferencia Mundial de Radiocomunicaciones del año 2019 (CMR-19) plasmó las condiciones de operación en la banda 24,25 - 27,5 GHz para las IMT (International Mobile Telecommunications, por sus siglas en inglés).
+d) Que, en línea con las recomendaciones de los organismos internacionales de estándares de servicios de telecomunicaciones y las adopciones por gran parte de los países que corresponden a los principales mercados de servicios de telecomunicaciones, se concluye la conveniencia de destinar la porción del espectro radioeléctrico 25,9 - 27,5 GHz para acceso a servicios terrestres de gran capacidad.,alta velocidad y baja latencia.
+e) Que, en otro orden de consideraciones, resulta necesario dejar sin efecto la resolución exenta Nº 1.705 de 1998, de la Subsecretaría de Telecomunicaciones, que aprueba norma técnica para el servicio intermedio de transmisión punto multipunto en la banda de frecuencias 27,500 - 28,348 GHz, y sus modificaciones, toda vez que en el ámbito nacional no hubo mayor interés por parte de los actores del ecosistema digital por operar dicha banda y, además, se produjo a nivel internacional un escaso desarrollo del mercado de equipos para este tipo de servicios, comercialmente conocidos como LMDS (Local Multipoint Distribution Service, por sus siglas en inglés).
+Resuelvo:
+Apruébase la norma técnica para el uso de la banda de frecuencias 25,9 - 27,5 GHz por los servicios públicos y los servicios intermedios de telecomunicaciones en la forma que se indica.
