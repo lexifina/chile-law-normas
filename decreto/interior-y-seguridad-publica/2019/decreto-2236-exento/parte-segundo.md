@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a don Juan Carlos Franco Contreras, contrata, RUT 11.724.579-9, quien desempeña la función de conductor de los referidos vehículos, para guardarlos de manera excepcional, en su domicilio ubicado en Pasaje El Morado Nº 1850, Villa Los Yacimientos, Vallenar, debiendo adoptar los resguardos correspondientes.
