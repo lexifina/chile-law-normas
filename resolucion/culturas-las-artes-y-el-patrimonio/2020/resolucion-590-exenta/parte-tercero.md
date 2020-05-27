@@ -1,0 +1,1 @@
+Artículo tercero: Déjase constancia que en todo lo no modificado en forma expresa por esta resolución, rige plenamente lo dispuesto en la citada resolución exenta Nº 470, de 2020, de esta Subsecretaría de las Culturas y las Artes.
