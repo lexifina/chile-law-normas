@@ -1,0 +1,1 @@
+Artículo primero: Delégase la facultad del Subsecretario de las Culturas y las Artes para obrar como ministro de fe en los procesos de certificación de firma electrónica avanzada del Ministerio en el/la jefe/a de Gabinete de la Ministra de las Culturas, las Artes y el Patrimonio.
