@@ -1,0 +1,2 @@
+1.- Modifíquese el decreto exento Nº 2.084, de fecha 29 de octubre de 2019 que autorizó a la entidad denominada "Voluntarias del Hospital Damas de Rojo", en el sentido de cambiar su fecha de realización para el día viernes 4 de diciembre de 2020.
+2.- Manténgase, en lo demás, inalterable lo dispuesto mediante decreto exento Nº 2.084, de fecha 29 de octubre de 2019 del Ministerio del Interior y Seguridad Pública.
