@@ -1,0 +1,2 @@
+1.- Modifíquese el decreto exento N° 2.177, de fecha 5 de noviembre de 2019 , que autorizó a la entidad denominada "Corporación Nacional del Cáncer", en el sentido de cambiar su fecha de realización para el día viernes 18 de diciembre de 2020.
+2.- Manténgase, en lo demás, inalterable lo dispuesto mediante decreto exento N° 2.177, de fecha 5 de noviembre de 2019, del Ministerio del Interior y Seguridad Pública.
