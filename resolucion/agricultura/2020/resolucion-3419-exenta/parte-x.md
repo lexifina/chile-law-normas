@@ -1,0 +1,6 @@
+1. Derógase el control obligatorio de la plaga Sirex noctilio fabricius, cambiando su estatus fitosanitario a plaga presente en el país.
+2. Dispóngase la mantención de medidas de vigilancia de Sirex noctilio en áreas sin detección o con detección reciente de la plaga, en especial en la Región de Aysén y hacia el norte de la Región del Maule, orientadas a la detección de brotes y de irrupciones poblacionales.
+3. Derógase la resolución Nº 2.758, del 27 de mayo de 2009 , y sus modificaciones posteriores, que declara el control obligatorio de la Avispa de Madera del Pino Sirex noctilio fabricius.
+4. Derógase la resolución Nº 1.406, del 16 de marzo de 2012 , y sus modificaciones posteriores, que establece calificación de riesgo de dispersión de la Avispa de Madera del Pino Sirex noctilio en áreas bajo cuarentena.
+5. A contar de la entrada en vigencia de la presente resolución se dejan sin efecto las medidas de control obligatorio, establecidas en las normativas de control oficial de Sirex noctilio incluyendo las delimitaciones de las áreas bajo cuarentena en todo el territorio nacional.
+6. Modifíquese la resolución Nº 3.080, de 2003 , en lo referido al Artículo Vigésimo primero en el cual se elimina del listado de plagas cuarentenarias presentes a Sirex noctilio.
