@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por la Sección Secretaría Documental de este Ministerio de las Culturas, las Artes y el Patrimonio las medidas administrativas necesarias para adjuntar un ejemplar de esta resolución totalmente tramitada al expediente de la resolución exenta Nº 470, de 2020, de esta Subsecretaría de las Culturas y las Artes.
