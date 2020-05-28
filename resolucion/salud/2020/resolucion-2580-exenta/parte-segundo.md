@@ -1,0 +1,1 @@
+Segundo: Téngase presente que en las atenciones odontológicas se deberá dar estricto cumplimiento a las Orientaciones para Atención Odontológica en Fase IV Covid-19, impartidas por la Subsecretaría de Salud Pública.
