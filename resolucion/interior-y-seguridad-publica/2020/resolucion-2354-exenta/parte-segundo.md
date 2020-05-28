@@ -1,0 +1,1 @@
+Artículo segundo: Sin perjuicio de lo señalado en el artículo primero, permanecerán plenamente vigentes todas aquellas autorizaciones de permisos de desplazamiento otorgadas por el Intendente en virtud de la resolución exenta que por este acto se deja sin efecto.
