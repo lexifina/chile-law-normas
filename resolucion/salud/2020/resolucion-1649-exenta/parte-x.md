@@ -1,1 +1,0 @@
-Primero: Prohíbanse las atenciones odontológicas en la Región de la Araucanía, salvo aquellas calificadas de urgencia, debiendo reprogramarse cualquier otro tipo de atención dental, en virtud de Vistos y Considerando.
