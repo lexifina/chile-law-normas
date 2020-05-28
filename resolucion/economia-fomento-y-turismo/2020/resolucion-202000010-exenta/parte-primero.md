@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Ximena Contreras Serrano, cédula de identidad Nº 15.715.629-2, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo ante el Consejo Directivo del Comité de Institutos Tecnológicos y de Investigación Públicos.
