@@ -667,3 +667,57 @@ facilitando la labor de
 otros organismos de
 emergencia, por ejemplo,
 de Carabineros de Chile.
+1481 Fono Emergencia La recepción de llamadas
+La Cisterna atendidas por un operador
+(a) de la Dirección de
+Seguridad Pública de la
+Ilustre Municipalidad de
+La Cisterna, respecto de
+situaciones de seguridad
+y/o emergencia ciudadana
+que ocurran en dicha
+comuna. De esta manera se
+efectuará la coordinación
+con los organismos de
+emergencia respectivos,
+pudiendo gestionar el
+envío oportuno de un
+móvil hacia el lugar de
+la emergencia, en caso
+de ser necesario, o
+bien facilitando la
+labor de otros organismos
+de emergencia, por
+ejemplo de Carabineros
+de Chile, Bomberos y/o
+ambulancias.
+1482 Fono Emergencia Las llamadas serán
+Licantén recepcionadas en la
+oficina de Seguridad,
+Emergencia y Prevención
+(SEP) de la Ilustre
+Municipalidad de Licantén,
+respecto de situaciones
+de emergencias y seguridad
+ciudadana que ocurran en
+dicha comuna. De esta
+manera, las llamadas serán
+canalizadas por medio del
+despliegue territorial al
+lugar de la emergencia,
+siendo éstas de diversa
+índole: por ejemplo
+accidentes de tránsito,
+emergencias en el espacio
+público, incendios y
+catástrofes naturales. Además
+se coordinará con otros
+organismos de emergencia
+para la atención de
+éstas. Asimismo, se recibirán
+denuncias de víctimas de
+delitos, actividades
+irregulares en espacio
+público, problemáticas de
+convivencia vecinal y
+comunitaria.
