@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto la resolución exenta N° J1-1.649, de fecha 02.04.2020 , de la Secretaría Regional Ministerial de Salud de la Región de la Araucanía, que prohibió las atenciones odontológicas en la Región de la Araucanía, de acuerdo a lo señalado en los Considerando de la presente resolución.
