@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del representante titular- a don Eugenio Symon Guzmán, honorarios, cédula nacional de identidad Nº 18.024.737-8, como representante suplente del Ministerio de Economía, Fomento y Turismo en la comisión del artículo 4º del decreto ley Nº 3.059, de 1979. Datos de contacto: esymon@economia.cl; fono: 22 4733492.
