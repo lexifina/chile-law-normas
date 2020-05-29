@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Camila Carrasco Donoso, honorarios, cédula nacional de identidad Nº 16.370.516-8, como representante en calidad de titular, del Ministerio de Economía, Fomento y Turismo, en la comisión del artículo 4º del decreto ley Nº 3.059, de 1979. Datos de contacto: ccarrascod@economia.cl; fono: 22 4733777.
