@@ -1,1 +1,0 @@
-Artículo segundo: Desígnase -en caso de ausencia o impedimento del representante titular- a doña Michele Labbé Cid, honorarios, cédula de identidad N° 12.265.582-2, como representante suplente del Ministerio de Economía, Fomento y Turismo en la comisión del artículo 4° del decreto ley N° 3.059, de 1979.
