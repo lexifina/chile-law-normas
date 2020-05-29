@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la ley Nº 20.009, que limita la responsabilidad de los usuarios de tarjetas de crédito por operaciones realizadas con tarjetas extraviadas, hurtadas o robadas, en lo relativo a la responsabilidad del usuario y del emisor en casos de uso fraudulento de estos medios de pago, correspondiente al boletín Nº 11.078-03
+El Secretario subrogante del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de su artículo 5, contenido en el numeral 2) del artículo 1º de la iniciativa legal, y por sentencia de 6 de mayo de 2020, en los autos Rol 8640-2020-CPR;
+Se declara:
+I. Que la disposición prevista en el artículo 5, inciso tercero, segunda parte, contenido en el numeral 2) del artículo 1°, del proyecto de ley remitido, que señala "[...] podrá ejercer ante el Juez de Policía Local todas las acciones que emanan de esta ley, siendo competente aquel que corresponda a la comuna del domicilio del usuario.", es conforme con la Constitución Política.
+II. Que este Tribunal Constitucional no emite pronunciamiento en examen preventivo de constitucionalidad, por no versar sobre materias propias de ley orgánica constitucional, de las restantes disposiciones del proyecto de ley.
+Santiago, 6 de mayo de 2020.- Sebastián López Magnasco, Secretario (S).
