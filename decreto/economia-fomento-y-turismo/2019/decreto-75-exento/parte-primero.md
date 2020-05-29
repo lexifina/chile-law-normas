@@ -1,1 +1,0 @@
-Artículo primero: Desígnase a don Andrés Osorio Tocornal, honorarios, cédula de identidad N° 16.938.585-8, como representante, en calidad de titular, del Ministerio de Economía, Fomento y Turismo, en la comisión del artículo 4° del decreto ley N° 3.059, de 1979.
