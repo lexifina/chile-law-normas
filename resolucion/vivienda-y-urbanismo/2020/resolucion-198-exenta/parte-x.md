@@ -1,2 +1,0 @@
-1. Apruébense los Criterios Regionales de Selección, para la postulación de proyectos del Capítulo Primero, Equipamiento Comunitario, del Programa de Mejoramiento de Viviendas y Barrios, conforme lo dispuesto en el resuelvo 6°, de la resolución exenta N° 330 (V. y U.), de fecha 20 de febrero de 2020, los que se indican a continuación:
-2. Publíquese en el Diario Oficial, de conformidad a lo que establece el artículo 48, letra b) de la ley N° 19.880.
