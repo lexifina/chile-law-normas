@@ -1,0 +1,1 @@
+Cuarto: Remítase copia digital de la presente resolución al Gabinete de la Subsecretaría de Servicios Sociales; al Gabinete de la Subsecretaría de Evaluación Social; a la División de Focalización; a la Fiscalía; a las Secretarías Regionales Ministeriales de Desarrollo Social y Familia; y copia impresa a la Oficina de Partes.
