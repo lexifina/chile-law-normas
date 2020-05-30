@@ -1,0 +1,1 @@
+Artículo único: Fíjase en 16.236 (dieciséis mil doscientos treinta y seis) los cupos correspondientes al año 2020 para el ingreso al Sistema de Desarrollo Profesional Docente de los profesionales de la educación, que forman parte de la dotación de establecimientos del sector particular subvencionado y establecimientos regidos por el decreto ley Nº 3.166, de 1980 .
