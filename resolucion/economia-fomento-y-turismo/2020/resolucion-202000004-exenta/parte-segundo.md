@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del miembro titular- a don Juan Pablo Purcell, cédula de identidad N° 18.462.594-6, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo, ante el Consejo Directivo del Comité Solar e Innovación Energética.
