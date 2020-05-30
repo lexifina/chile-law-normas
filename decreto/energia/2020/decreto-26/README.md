@@ -1,0 +1,6 @@
+# Decreto 26 de 2020, Ministerio de Energía: OTORGA A LA EMPRESA TRANSELEC CONCESIONES S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER EL TRAMO 2 DE LA LÍNEA DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADA "LÍNEA DE ALTA TENSIÓN 2X500 KV PICHIRROPULLI - NUEVA PUERTO MONTT" EN LA REGIÓN DE LOS RÍOS, PROVINCIAS DE VALDIVIA Y RANCO, COMUNAS DE PAILLACO, LA UNIÓN Y RÍO BUENO; Y EN LA REGIÓN DE LOS LAGOS, PROVINCIAS DE OSORNO Y LLANQUIHUE, COMUNAS DE SAN PABLO, OSORNO, RÍO NEGRO, PURRANQUE, FRUTILLAR Y LLANQUIHUE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1146027&idVersion=2020-05-30>
+- Date: 2020-05-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de mayo de 2020 (2020-05-30); publicada en el Diario Oficial el 30 de mayo de 2020, promulgada el 21 de abril de 2020)
+- Text layer: html
+- Units: 16
