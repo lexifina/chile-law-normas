@@ -1,0 +1,1 @@
+Segundo: Apruébase el pago de la transferencia monetaria cuya condicionante sea "Control Niño Sano", durante todo el periodo en que extienda la declaración de alerta sanitaria, en los términos establecidos en el artículo precedente.
