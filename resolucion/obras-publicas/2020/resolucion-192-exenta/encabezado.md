@@ -1,8 +1,8 @@
 ORDÉNASE EL CIERRE DE BOCATOMAS Y APLÍQUESE OTRAS MEDIDAS ADICIONALES Y ADÓPTESE ACCIONES PREVENTIVAS PARA LA OPERACIÓN DE CANALES Y EMBALSES EN ÉPOCA DE LLUVIAS EN LA REGIÓN DEL MAULE
-Núm. 192 exenta.- Talca, 5 de abril de 2020.
+Núm. 192 exenta.- Talca, 5 de mayo de 2020.
 Vistos:
 1. Lo dispuesto en los artículos 38, 91, 136, 137, 299 letra c), 304, 305, 306 y 307, del Código de Aguas;
-2. El artículo 2º de la ley Nº 20.304 , de 29 de noviembre de 2008, Sobre Operación de Embalses Frente a Alertas y Emergencias de Crecidas y Otras Medidas que Indica;
+2. El artículo 2º de la ley Nº 20.304, de 29 de noviembre de 2008, Sobre Operación de Embalses Frente a Alertas y Emergencias de Crecidas y Otras Medidas que Indica;
 3. Lo establecido en los artículos 1º, 41 inciso 4º, 45 inciso final, 48 letra c), e inciso final de la ley Nº 19.880, de 22 de mayo de 2003, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado;
 4. La resolución de la Contraloría General de la República Nº 7, de 26 de marzo de 2019, que fija normas sobre exención del trámite de toma razón;
 5. La resolución D.G.A. (Exenta) RA Nº 116/17/2020, de 9 de enero de 2020, que encomienda funciones directivas;
