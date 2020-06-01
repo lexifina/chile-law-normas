@@ -1,0 +1,1 @@
+3. El Servicio ejecutará excepcionalmente las actividades que formen parte del Sistema Nacional de Autorización de Terceros regulado por el presente reglamento, cuando no existan terceros autorizados para ejecutar dichas actividades, por razones de fuerza mayor y las definidas en los respectivos reglamentos específicos.

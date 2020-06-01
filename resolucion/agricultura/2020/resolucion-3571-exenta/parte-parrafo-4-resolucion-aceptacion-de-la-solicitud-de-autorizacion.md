@@ -1,0 +1,3 @@
+Párrafo 4º
+Resolución aceptación de la solicitud de autorización
+El Servicio resolverá positivamente la solicitud de autorización respectiva, en el evento que ésta cumpla con los requisitos y condiciones fijados por la presente resolución, el Reglamento Específico e Instructivo Técnico, si corresponde, y se dará paso a la emisión de la resolución que acepta la solicitud, y aprueba el convenio, previo pago de la tarifa etapa II correspondiente y de la firma del convenio y constitución de la garantía, si la actividad a la cual postula lo establece, dicha resolución será notificada por correo electrónico.
