@@ -1,0 +1,1 @@
+9. La presente resolución estará a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la Ley Nº 20.285 sobre Acceso a la Información Pública.

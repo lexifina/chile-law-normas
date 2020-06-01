@@ -1,0 +1,1 @@
+8. Los terceros con autorización vigente deberán ajustar su accionar de acuerdo al presente Reglamento General, dentro de un plazo máximo de noventa (90) días, a contar de la entrada en vigencia de la presente resolución.
