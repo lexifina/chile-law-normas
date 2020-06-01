@@ -1,0 +1,1 @@
+1.- Apruébese el texto de "Ordenanza municipal que establece medidas a fin de minimizar el riesgo de propagación de la pandemia provocada por el virus Covid-19 en el territorio especial de Isla de Pascua", cuyo tenor literal es el siguiente:
