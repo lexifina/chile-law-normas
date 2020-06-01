@@ -1,0 +1,1 @@
+1. Se establece el Sistema Nacional de Autorización de Terceros, en adelante el Sistema, como el único medio definido por el Servicio para que personas externas a la Institución ejecuten acciones en el marco de programas oficiales, con el objetivo de optimizar el uso de los recursos y de ampliar la cobertura, capacidad y eficacia de los servicios prestados por el SAG.
