@@ -1,0 +1,3 @@
+Párrafo 1
+Criterios de sustentabilidad
+La actualización de los reglamentos que regulan los instrumentos de gestión ambiental que se priorizarán responderá a los siguientes criterios de sustentabilidad: fortalecer la gestión ambiental, a través del perfeccionamiento de los procedimientos que instruyen la dictación de las normas de calidad ambiental y emisión y la dictación de los planes de prevención y descontaminación; y, robustecer la incorporación de consideraciones de desarrollo sustentable al proceso de formulación de las políticas, planes e instrumentos de ordenamiento y planificación territorial a través de la evaluación ambiental estratégica.
