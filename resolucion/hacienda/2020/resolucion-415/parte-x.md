@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Talcahuano.
+Orden de subrogación N° 1, Bernardo Gaete Ahumada, RUN N° 6.429.971-9 a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 5° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial de Servicio de Tesorerías, Tesorería Provincial de Talcahuano.
+Orden de subrogación N° 2, Alex Rodrigo Torres Torres, RUN N° 11.966.622-8 a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Talcahuano.
+Orden de subrogación N° 3, Álvaro Eleacer Villablanca Sepúlveda, RUN N° 12.557.683-4 a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
