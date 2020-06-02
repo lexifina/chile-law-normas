@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Aysén del Gral. Carlos Ibáñez del Campo.
+Orden de subrogación N° 1, Patricio Javier Vivar Barrientos, RUN N° 12.714.394-3 a contar del 20 de abril de 2020, quien se desempeña como profesional grado 11° de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero grado 6°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a de Tesorerías, Tesorería Regional de Aysén del Gral. Carlos Ibáñez del Campo.
+Orden de subrogación N° 2, Danisa Fabiola Mayorga Rosas, RUN N° 8.103.775-2 a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Aysén del Gral. Carlos Ibáñez del Campo.
+Orden de subrogación N° 3, Leandro Javier Barros Millar, RUN N° 15.305.358-8 a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
