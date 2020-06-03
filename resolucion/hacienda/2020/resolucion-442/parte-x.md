@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Lebu.
+Orden de subrogación N° 1, Teresa Inés del Rosario Lozano Hermosilla, RUN N° 6.813.700-4, a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Lebu.
+Orden de subrogación N° 2, Eric Francisco Burgos Riffo, RUN N° 15.194.041-2, a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No aplica nivel, categoría No aplica categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Lebu.
+Orden de subrogación N° 3, Richard Alejandro Obreque Agurto, RUN N° 14.297.450-9, a contar del 20 de abril de 2020, quien se desempeña como Administrativo grado 18° de la planta de Administrativos en Servicio de Tesorerías.
