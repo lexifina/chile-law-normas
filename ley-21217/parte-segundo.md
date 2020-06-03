@@ -1,0 +1,1 @@
+Artículo segundo.- El carácter público de la información contenida en el registro a que se refiere el nuevo inciso cuarto introducido por esta ley en el artículo 2 de la ley N° 19.983 comenzará a regir en el momento de la publicación de esta ley.
