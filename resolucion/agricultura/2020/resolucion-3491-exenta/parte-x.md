@@ -1,0 +1,12 @@
+1. Modifíquese en forma transitoria la resolución 2.134, de 2003 , en el sentido estricto de no hacer exigible la auditoría in situ, por parte de SAG, a lugares de producción bajo malla antiáfidos y empacadoras de frutos frescos de Tomate (Lycopersicon esculentum), para consumo, producidos en Perú.
+2. Esta modificación transitoria abarcará, exclusivamente, la temporada 2020-2021, correspondiente al periodo comprendido entre el 1 de julio de 2020 y el 30 de junio de 2021.
+3. El resto de los lineamientos especificados en la resolución 2.134, de 2003, y su Plan de Trabajo asociado, no son modificados por la presente regulación, por lo que es preciso mencionar, la autorización de lugares de producción bajo malla antiáfidos y empacadoras, continuará realizándose a través de resoluciones de habilitación.
+4. Para la emisión de resoluciones de habilitación, SENASA deberá enviar a SAG, para su análisis, informes técnicos oficiales con los siguientes antecedentes:
+- Certificados de aprobación de funcionamiento de los lugares de producción bajo malla antiáfidos y empacadoras.
+- Estado de las mallas antiáfidos perimetrales de cada lugar de producción y empacadora, y periodicidad de revisión. Especificar si ha existido recambio o prolongación de uso de éstas, adjuntando certificado o informe del proveedor o especialistas.
+- Revisión del correcto funcionamiento de accesos y salidas de lugares de producción y empacadoras.
+- Revisión del resguardo implementado para el traslado de frutos desde los lugares de producción a las empacadoras.
+- Detalle de trampas en cada lugar de producción, señalando identificación y distribución de ellas (adjuntar plano de ubicación).
+- Registro de las actividades de monitoreo de plagas cuarentenarias, de la temporada 2019-2020, indicando revisiones, identificación de especie de los ejemplares capturados, recebos, recambios y cualquier otra información relevante.
+- Para lugares de producción que ingresen por primera vez al programa de exportación de frutos de Tomate a Chile, el informe deberá contener, especialmente, fotografías de las zonas críticas de la instalación, ya sean accesos, salidas, mecanismos de resguardo fitosanitario en general, estado de las mallas y de su soporte, y cualquier otro antecedente que SENASA estime conveniente comunicar a SAG, además de un plano en el que se detalle la distribución de trampas para el monitoreo de las plagas cuarentenarias.
+5. La entrada en vigencia de la presente resolución se hará efectiva al momento de su publicación en el Diario Oficial.
