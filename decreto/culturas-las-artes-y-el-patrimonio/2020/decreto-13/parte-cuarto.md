@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase establecido que los cargos que queden vacantes como resultado de este proceso de encasillamiento, deberán proveerse de acuerdo a lo dispuesto en el artículo 14 inciso quinto del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo.
