@@ -1,2 +1,0 @@
-Anótese, comuníquese, publíquese.- Por orden del Presidente de la República, José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- Antonio Walker Prieto, Ministro de Agricultura.- Baldo Prokurica Prokurica, Ministro de Minería.
-Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Ignacio Guerrero Toro, Subsecretario de Economía y Empresas de Menor Tamaño.
