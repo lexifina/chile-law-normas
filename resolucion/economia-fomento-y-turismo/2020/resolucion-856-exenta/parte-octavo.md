@@ -1,0 +1,1 @@
+Artículo octavo: Entiéndase la presente resolución sin perjuicio de las atribuciones normativas, interpretativas y sancionatorias que corresponden al Departamento de Cooperativas en conformidad a la ley.
