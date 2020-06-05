@@ -1,0 +1,1 @@
+Artículo sexto: Las disposiciones señaladas en los artículos precedentes, deberán ser aplicadas en armonía y sin perjuicio de la normativa sectorial que regula a los distintos tipos de cooperativas, según la actividad económica o el giro que desarrollan, así como la fiscalización que rige especialmente en cada caso.

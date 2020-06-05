@@ -1,0 +1,1 @@
+Artículo séptimo: A las medidas excepcionales descritas en los artículos precedentes, serán aplicables, no obstante, las facultades de fiscalización conferidas por ley al Departamento de Cooperativas, debiendo encontrarse la información pertinente a disposición del referido Departamento, si éste la solicita en ejercicio de éstas.
