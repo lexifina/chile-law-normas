@@ -1,0 +1,2 @@
+Por resolución Nº 1.071, de 26 de mayo de 2020, del Servicio Nacional de Pesca y Acuicultura, modifica resolución que indica y establece procedimiento remoto para supervisión PAC de establecimientos de elaboración de productos de la pesca y la acuicultura destinados a la exportación.
+El texto íntegro de la resolución se encuentra en los sitios de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.-
