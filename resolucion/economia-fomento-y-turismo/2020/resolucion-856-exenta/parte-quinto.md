@@ -1,0 +1,1 @@
+Artículo quinto: Todas las operaciones de crédito que no sean refinanciadas en los términos y condiciones señalados en la presente resolución, continuarán siendo tratadas en las condiciones originales establecidas en los artículos 71 y 72 de la resolución administrativa exenta N° 1.321, de 11 de junio de 2013 , de este Departamento.
