@@ -1,0 +1,1 @@
+Artículo segundo: En el evento que los deudores se encuentren en la condición prevista en el artículo anterior, y hayan sido sujeto de refinanciamiento por parte de la cooperativa, se autoriza a reversar las provisiones y reclasificar el monto de la cartera vencida equivalentes al monto refinanciado, de conformidad a la normativa vigente.
