@@ -1,0 +1,1 @@
+2. Publíquese la presente ordenanza en la página web de la I. Municipalidad de Diego de Almagro (www.imda.cl) y, además, el presente acto administrativo por el Sr. Secretario Municipal, atendido lo previsto en la ley 20.285.
