@@ -1,0 +1,1 @@
+Segundo: Establécese que los requisitos contemplados en los literales (iii) del artículo 1, (i) del artículo 4° e (ii) del artículo 5° de la ley N° 21.230, se verificarán a través del Registro contemplado en el artículo 6° de la ley N° 19.949. Asimismo, la Subsecretaría de Servicios Sociales podrá solicitar declaraciones juradas en los casos que estime conveniente.
