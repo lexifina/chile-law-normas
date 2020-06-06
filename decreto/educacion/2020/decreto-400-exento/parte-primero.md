@@ -1,0 +1,1 @@
+Artículo primero: Compleméntase el decreto exento Nº 320, de 2020, del Ministerio de Educación, que fijó los aranceles que deberán pagar las Instituciones de Educación Superior para la utilización del sistema de acceso a las Instituciones de Educación Superior que se encuentren adscritas a él, en el sentido de indicar, en su artículo único, que el pago de dicho arancel es anual.
