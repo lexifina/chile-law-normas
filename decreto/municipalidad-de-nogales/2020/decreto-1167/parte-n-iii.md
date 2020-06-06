@@ -1,0 +1,1 @@
+III.- Notifíquese a todas las Unidades Municipales, especialmente a la Unidad de Comunicaciones y Dirección de Desarrollo Comunitario con el objeto de efectuar la mayor difusión y conocimiento público de la presente ordenanza, a la Unidad de Inspección Comunal y a Carabineros de Nogales para fiscalizar su cumplimiento.
