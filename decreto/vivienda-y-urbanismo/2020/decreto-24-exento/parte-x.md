@@ -1,0 +1,3 @@
+1º. Apruébase el programa de expropiación de los inmuebles necesarios para ejecutar el Programa "Mejoramiento Costero Reñaca-Concón, Etapa 1, comuna de Concón" código BIP 40013279-0, en la Región de Valparaíso, según el plano de Expropiación "DSR-P Nº 12.624, láminas Nº 9 a Nº 16", de fecha julio de 2019, elaborado por el Serviu Región de Valparaíso, cuyos datos se especifican a continuación:
+Superficie total aproximada a expropiar: 2.901,37 m² (dos mil novecientos uno coma treinta y siete metros cuadrados).
+2º. El presente decreto será publicado en el Diario Oficial y en un periódico de la provincia de Valparaíso, si lo hubiere.
