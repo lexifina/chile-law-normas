@@ -1,0 +1,2 @@
+1. Elimínanse de la Nómina de Proyectos Seleccionados, inserta en la resolución exenta Nº 2.340 (V. y U.), de 2019 , los proyectos "Poeta Enrique Lihn", código 155061, correspondiente a 213 viviendas, y "Valle de la Luna 3", código 155057 con 80 viviendas, ambos ubicados en la comuna de Villa Alemana, Región de Valparaíso.
+2. Elimínase de la Nómina de Proyectos Seleccionados, de la resolución exenta Nº 2.984 (V. y U.), de 2019 , el proyecto "Conjunto Habitacional Lote 5", código 155017, correspondiente a 132 viviendas, de la comuna de Antofagasta, Región de Antofagasta.
