@@ -1,6 +1,6 @@
 # Resolución 1636 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1134074&idVersion=2020-04-09>
-- Date: 2020-04-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de abril de 2020 (2020-04-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1134074&idVersion=2020-06-08>
+- Date: 2020-06-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de junio de 2020 (2020-06-08))
 - Text layer: html
 - Units: full text (no article headings found)
