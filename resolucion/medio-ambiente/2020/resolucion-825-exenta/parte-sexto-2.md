@@ -1,0 +1,1 @@
+Artículo sexto. Todo establecimiento afecto al PDA de Curicó que cuente con fuentes estacionarias tipo caldera, que no acrediten su nivel de emisiones, en términos de concentración de MP, según lo indicado anteriormente, le aplicará la prohibición de funcionamiento en episodios críticos de preemergencia y emergencia, para las respectivas zonas territoriales".

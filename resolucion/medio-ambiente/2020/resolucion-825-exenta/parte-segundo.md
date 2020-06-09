@@ -1,0 +1,1 @@
+Artículo segundo. Destinatarios. Se aplicará la presente instrucción a los titulares de fuentes estacionarias tipo calderas nuevas y existentes, de potencia térmica nominal igual o mayor a 75 kWt, sujetas al cumplimiento del Plan de Descontaminación Atmosférica del Valle Central de Curicó.
