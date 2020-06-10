@@ -1,0 +1,1 @@
+Artículo segundo: Las notificaciones asociadas al presente proceso se efectuarán vía correo electrónico, atendido lo anterior, junto con la designación o patrocinio de los representantes, se deberá comunicar a la Comisión su dirección de correo electrónico.
