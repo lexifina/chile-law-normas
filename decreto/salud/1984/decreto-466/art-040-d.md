@@ -1,4 +1,4 @@
-ARTÍCULO 40 D.- El Director Técnico de la farmacia deberá velar por la correcta ejecución de cada una de las actividades de fraccionamiento que se realicen; debiendo existir para ello procedimientos establecidos y conocidos por su personal.
+ARTÍCULO 40 D.- El Director Técnico o químico farmacéutico, según sea el caso, de la farmacia deberá velar por la correcta ejecución de cada una de las actividades de fraccionamiento que se realicen; debiendo existir para ello procedimientos establecidos y conocidos por su personal.
 Para estos efectos, se deberá contar con procedimientos documentados sobre al menos las siguientes materias:
 . Almacenamiento de los medicamentos a fraccionar.
 . Recepción y almacenamiento de material de envase.
