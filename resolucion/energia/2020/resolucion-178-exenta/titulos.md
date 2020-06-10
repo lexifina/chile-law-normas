@@ -1,0 +1,1 @@
+Artículo primero: Establézcanse las siguientes normas para la constitución y funcionamiento del Comité del Estudio de Costos establecido en el inciso 13º del artículo 183º bis de la Ley General de Servicios Eléctricos.
