@@ -1,0 +1,5 @@
+Artículo noveno: Vigencia y término. Esta licencia tiene una vigencia de aplicación igual al plazo de protección de los derechos de autor sobre el Material Licenciado. Sin embargo, si el licenciatario incumple las condiciones de esta licencia, los derechos en cuya virtud que se le conceden terminan automáticamente. Si los derechos del licenciatario sobre Material Licenciado hayan terminado por incumplimiento, podrá recuperarlos en los siguientes casos:
+i) Automáticamente, a partir de la fecha en que la violación sea subsanada, siempre y cuando esta se subsane dentro de los 30 días siguientes a partir del descubrimiento de la violación, o
+ii) Tras el restablecimiento expreso por parte del Licenciante.
+Lo anterior no afecta de ninguna forma derechos que pueda tener el Licenciante a buscar resarcimiento por violaciones del licenciatario de esta licencia.
+El Licenciante podrá siempre poner a disposición del público el Material Licenciado bajo términos o condiciones diferentes, así como también dejar de distribuir el Material Licenciado en cualquier momento; sin embargo, hacer esto no pondrá fin a esta licencia.

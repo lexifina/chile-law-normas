@@ -1,0 +1,1 @@
+Artículo séptimo: Requerimiento de rectificación de datos o información. A requerimiento fundado del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, el licenciatario estará obligado a rectificar el material licenciado.
