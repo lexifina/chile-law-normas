@@ -1,6 +1,6 @@
 # Resolución 485 EXENTA de 2017, Ministerio de Salud: APRUEBA EL ARSENAL FARMACOLÓGICO BÁSICO PARA LOS ESTABLECIMIENTOS DE ATENCIÓN PRIMARIA DE SALUD
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106821&idVersion=2017-08-22>
-- Date: 2017-08-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de agosto de 2017 (2017-08-22); publicada en el Diario Oficial el 22 de agosto de 2017, promulgada el 13 de julio de 2017)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106821&idVersion=2020-06-11>
+- Date: 2020-06-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de junio de 2020 (2020-06-11))
 - Text layer: html
 - Units: full text (no article headings found)
