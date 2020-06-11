@@ -1,0 +1,1 @@
+Artículo tercero: Oferta. Toda persona, natural o jurídica, podrá adquirir la calidad de licenciatario y en virtud de este acto recibe automáticamente una oferta del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación para ejercer los Derechos Licenciados bajo los términos y condiciones de esta licencia.

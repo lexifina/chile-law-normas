@@ -1,0 +1,2 @@
+Artículo décimo: Otros términos y condiciones. El Ministerio de Ciencia, Tecnología, Conocimiento e Innovación no estará obligado por ningún término o condición adicional o diferente a los contenidos en esta licencia, a menos que se acuerde expresamente.
+Cualquier arreglo, convenio o acuerdo en relación con el Material Licenciado que no se indique en este documento se considera separado e independiente de los términos y condiciones de esta licencia.
