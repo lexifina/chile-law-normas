@@ -1,0 +1,1 @@
+1.- Procédase a la no renovación de 52 patentes de alcohol (Grupo 7), para el segundo semestre de 2019, las que no ejercen Actividad Comercial en el local por un año, las que se encuentran individualizadas de acuerdo a listado adjunto que rola a página 2, el que forma parte integrante del presente decreto.
