@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.349, de 3 de junio de 2020, de esta Subsecretaría, se fija porcentaje máximo que se podrá sobrepasar a consecuencia de un resultado de INFA anaeróbica, de conformidad con el artículo señalado, en la forma y los porcentajes que señala la resolución extractada.
