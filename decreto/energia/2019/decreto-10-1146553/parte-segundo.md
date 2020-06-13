@@ -1,0 +1,1 @@
+Artículo segundo. Para el cálculo de los cargos únicos por uso de los Sistemas de Transmisión, la Comisión deberá considerar lo dispuesto en el artículo vigesimoquinto transitorio de la Ley Nº 20.936, en relación al régimen de recaudación, pago y remuneración del Sistema de Transmisión Nacional.".
