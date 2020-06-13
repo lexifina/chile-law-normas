@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 205 (V. y U.), de fecha 4 febrero de 2020 , en el sentido de adicionar al proyecto Comité de Vivienda Sitio Propio para Vivir Mejor 3, Código 152604, de la comuna de Quillota de la Región de Valparaíso, la suma de 33 Unidades de Fomento, por concepto de subsidio de habilitación.
+2. Establécese que la resolución exenta Nº 205 (V. y U.), de fecha 4 de febrero de 2020, se mantiene vigente en todo lo que no ha sido modificado por la presente resolución exenta.
+3. El monto de subsidio asignado mediante la presente resolución, ascendente a 33 Unidades de Fomento, se imputará a los recursos dispuestos para el Programa Habitacional Fondo Solidario de Elección de Vivienda del año 2020, de la Región de Valparaíso.
