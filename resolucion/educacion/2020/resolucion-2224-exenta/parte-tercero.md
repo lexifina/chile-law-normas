@@ -1,0 +1,1 @@
+Artículo tercero: Establézcase que los nuevos establecimientos educacionales o locales que se incorporan a los listados referidos en los artículos precedentes para el año 2020, recibirán la respectiva subvención mínima a partir del año escolar 2020, esto a contar del mes de marzo.
