@@ -1,0 +1,9 @@
+APRUEBA FE DE ERRATA DEL PLAN REGULADOR COMUNAL
+Núm. 1.769.- Quilpué, 25 de mayo de 2020.
+Vistos:
+1. El decreto alcaldicio Nº 2.732, de fecha 23 de julio de 2019, mediante el cual, se promulgó la aprobación de la Actualización del Plan Regulador Comunal de Quilpué.
+2. El correo electrónico de la Dirección de Obras Municipales a la Asesora Urbanista, de fecha 29 de octubre de 2019, en donde se informa sobre errores de transcripción en los planos del Plan Regulador Comunal de Quilpué, los que no alteran ni modifican su normativa, por tanto, la municipalidad se encuentra en el imperativo de subsanarlas, y
+3. En virtud de las consideraciones anteriores, y en uso de la facultad que confieren los artículos 13 y 62 de la ley 19.880 sobre bases de los procedimientos administrativos que rigen a los órganos del Estado, que faculta a la autoridad administrativa que hubiere dictado una decisión que ponga término a un procedimiento, de oficio o a petición del interesado, aclarar los puntos dudosos u obscuros y rectificar los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparecieren de manifiesto en el acto administrativo.
+Considerando:
+Lo dispuesto por los artículos 41 y siguientes del DFL Nº 458, de 1975, Ley General de Urbanismo y Construcciones; en los artículos 2.1.10. y siguientes del DS (V. y U.) Nº 47, de 1992, Ordenanza General de Urbanismo y Construcciones y artículos 3 letra b), 5 letras d) y k), 6 letra b), 12, 24 letra a), 56, 63 letra i) y 65 letra b) de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus posteriores modificaciones, los artículos 118 y siguientes de la Constitución Política de la República, los artículos 13 y 62 de la ley 19.880, sobre bases de los procedimientos administrativos que rigen a los órganos del Estado, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
