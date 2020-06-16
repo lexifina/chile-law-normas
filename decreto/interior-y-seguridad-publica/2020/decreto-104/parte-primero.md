@@ -1,1 +1,1 @@
-Artículo primero: Declárase estado de excepción constitucional de catástrofe, por calamidad pública, en el territorio chileno por un plazo de 90 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley 18.415 .
+Artículo primero: Declárase estado de excepción constitucional de catástrofe, por calamidad pública, en el territorio chileno por un plazo de 90 días desde la publicación del presente decreto en el Diario Oficial, de conformidad a lo dispuesto en el artículo 8º de la ley 18.415.
