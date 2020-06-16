@@ -1,0 +1,1 @@
+Por resolución exenta N° 154, de 12 de mayo de 2020, el Director Nacional del Instituto de Previsión Social dispone el pago de la quincuagésima séptima emisión de otorgamiento del Aporte Único de carácter Reparatorio ley N° 20.874 , a la persona que se individualiza y por el monto que se indica.- Patricio Coronado Rojo.
