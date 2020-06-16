@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las enmiendas al Código Internacional de Dispositivos de Salvamento (Código IDS) , del Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974 (Convenio SOLAS), adoptadas por la resolución MSC.320(89), de 20 de mayo de 2011; promúlguese y publíquese copia de su texto en el Diario Oficial.
