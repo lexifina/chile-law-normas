@@ -48,17 +48,17 @@ Apellidos JACQUE Falcón
 Nombre Jorge
 RUN 9.769.190-8
 REGIÓN DEL MAULE
-Institución Ejército
-Grado General de Brigada
-Apellidos VAN DE MAELE Silva
-Nombre Patrice
-RUN 10.202.951-8
+Institución : Ejército.
+Grado : General de Brigada
+Apellidos : LO PRESTI Rojas
+Nombre : Hugo Fernando
+RUN : 9.322.628-3.
 REGIÓN DE ÑUBLE
-Institución Ejército
-Grado General de Brigada
-Apellidos VIAL Maceratta
-Nombre Cristian
-RUN 11.840.650-8
+Institución : Ejército.
+Grado : General de Brigada
+Apellidos : SEGURA Flores
+Nombre : Rubén
+RUN : 10.321.564-1.
 REGIÓN DEL BIOBÍO
 Institución Armada
 Grado Contraalmirante

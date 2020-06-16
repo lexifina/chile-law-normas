@@ -1,6 +1,6 @@
 # Decreto 104 de 2020, Ministerio del Interior y Seguridad Pública: DECLARA ESTADO DE EXCEPCIÓN CONSTITUCIONAL DE CATÁSTROFE, POR CALAMIDAD PÚBLICA, EN EL TERRITORIO DE CHILE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143580&idVersion=2020-05-14>
-- Date: 2020-05-14 (LeyChile (BCN), versión «Intermedio» vigente desde el 14 de mayo de 2020 (2020-05-14))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143580&idVersion=2020-06-16>
+- Date: 2020-06-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de junio de 2020 (2020-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
