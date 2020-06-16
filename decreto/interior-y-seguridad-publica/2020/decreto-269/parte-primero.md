@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase el estado de excepción constitucional de catástrofe, por calamidad pública, declarado en el territorio chileno mediante decreto supremo Nº 104, de 2020, del Ministerio del Interior y Seguridad Pública , y sus modificaciones, por un plazo adicional de 90 días, a contar del vencimiento del período previsto en dicho acto administrativo.
