@@ -1,0 +1,1 @@
+Primero. Prorrogar el plazo establecido en el artículo cuarto de la resolución exenta Nº 498, de la Superintendencia del Medio Ambiente , publicada en el Diario Oficial con fecha 1 de abril de 2020, estableciendo que el plazo para completar el formulario electrónico vencerá dentro de 20 días hábiles, contados desde la publicación de la presente resolución en el Diario Oficial.

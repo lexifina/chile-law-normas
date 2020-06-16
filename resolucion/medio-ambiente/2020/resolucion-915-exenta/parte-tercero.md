@@ -1,0 +1,1 @@
+Tercero. Apercibimiento el incumplimiento de lo dispuesto en la resolución exenta Nº 498, de fecha 19 de marzo de 2020, de la Superintendencia del Medio Ambiente, y la prórroga de plazo establecida en el presente acto, constituye una infracción, según lo dispuesto por el literal e), del artículo 35 de la Losma.
