@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de la Araucanía.
+Orden de subrogación Nº 1, Viviana del Carmen López Cisternas, RUN Nº 11.185.891-8, a contar del 25 de marzo de 2020, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de la Araucanía.
+Orden de subrogación Nº 2, Andrea Margarita Núñez Arriagada, RUN Nº 16.435.082-7, a contar del 25 de marzo de 2020, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
