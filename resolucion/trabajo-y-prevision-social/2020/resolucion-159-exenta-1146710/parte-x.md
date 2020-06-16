@@ -1,0 +1,1 @@
+Por resolución exenta N° 159, de 20 de mayo de 2020, el Director Nacional del Instituto de Previsión Social aprobó para este Instituto el "Plan Marco para Desarrollar Soluciones Remotas a los problemas de Atención Presencial por Causa Covid19 - Alcance Temporal hasta el 31 de agosto de 2020".-
