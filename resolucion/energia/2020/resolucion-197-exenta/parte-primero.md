@@ -1,0 +1,1 @@
+Artículo primero: Téngase por formalizadas las bases técnicas y las bases administrativas definitivas para la contratación del estudio de "Cálculo de las Componentes del Valor Agregado de Distribución, cuatrienio noviembre de 2020-2024" y "Estudio de Costos de los Servicios Asociados al Suministro de Electricidad de Distribución".
