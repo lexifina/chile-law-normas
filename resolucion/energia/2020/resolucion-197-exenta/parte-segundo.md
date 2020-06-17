@@ -1,0 +1,1 @@
+Artículo segundo: Publíquese la presente resolución en el sitio web de la Comisión Nacional de Energía www.cne.cl en dos o más medios de amplia difusión nacional y comuníquese a los participantes y a las empresas concesionarias de distribución.
