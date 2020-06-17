@@ -1,0 +1,10 @@
+1°.- Téngase por Comisionada, a contar del día sábado 13 de julio de 2019 y hasta el día jueves 18 de julio de 2019, a doña Alejandra Candia Díaz, RUN 13.925.561-5, Subsecretaria de Evaluación Social, grado C de la Escala Única de Sueldos, de este Ministerio, quien se trasladó a la ciudad de New York, Estados Unidos, para participar en el "Foro Político de Alto Nivel sobre Desarrollo Sostenible de las Naciones Unidas", organizado por las Naciones Unidas, en representación del Ministro de Desarrollo Social y Familia.
+2°.- Durante el desempeño de esta comisión de servicio, la persona antes mencionada conservó el derecho a la percepción total de sus remuneraciones en moneda nacional.
+3°.- Por razones impostergables de buen servicio, la presente comisión se inició en la fecha antes señalada, sin esperar la total tramitación de este decreto.
+4°.- La señora Alejandra Candia Díaz, viajó con pasaporte diplomático.
+5°.- Se deja constancia que el costo del traslado aéreo, viático por alojamiento y alimentación y seguro de asistencia en viaje, fue responsabilidad del Ministerio de Desarrollo Social y Familia.
+6°.- La persona comisionada, tuvo derecho a un viático total de USD 1.816,25.- (Mil ochocientos dieciséis dólares coma veinticinco centavos) correspondiente al gasto de alojamiento y alimentación calculado en la ciudad de New York, Estados Unidos, por los días 14 al 17 de julio.
+7°.- Se deja constancia que la Subsecretaría de Evaluación Social, otorgó un seguro asistencial por un monto de $57.800.- (Cincuenta y siete mil ochocientos pesos), el cual fue autorizado por resolución exenta DAF N° 867, de 2019.
+8°.- Se autorizó a la persona comisionada para realizar gastos por concepto de movilización, los cuales serán reembolsados con posterioridad a la rendición de gastos correspondiente.
+9°.- Impútese el gasto que demande el presente decreto supremo a la partida 21-09-01, según el siguiente detalle:
+Todo en su equivalente en moneda nacional al tipo de cambio vigente a la fecha de pago, del presupuesto de la Subsecretaría de Evaluación Social, dependiente del Ministerio de Desarrollo Social y Familia para el año 2019.
