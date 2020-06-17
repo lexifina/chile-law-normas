@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese el llamado a licitación, las Bases Administrativas individualizadas en el literal g) de Vistos y las Bases Técnicas Definitivas individualizadas en el literal j) de Vistos de la presente resolución, en el sitio www.mercadopublico.cl, dentro de los 15 días corridos de dictada la presente resolución.
