@@ -1,0 +1,2 @@
+Por resolución D.G.T.M. y M.M. exenta N° 12.240/7 G.M. (PA.), del 1 de junio de 2020, delega facultades al Gobernador Marítimo de Punta Arenas para celebrar contrato con Astilleros y Maestranzas de la Armada, para la reparación de la falla del motor de estribor de la LSG. "Puerto Natales".
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
