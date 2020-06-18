@@ -1,0 +1,8 @@
+DELEGA LA FACULTAD DE SUSCRIBIR DOCUMENTOS QUE INDICA, EN EL DIRECTOR NACIONAL DE ORDEN Y SEGURIDAD
+Núm. 177 exenta.- Santiago, 9 de junio de 2020.
+Visto:
+a) La conveniencia de optimizar los procesos asociados a la tramitación de diversa y numerosa documentación que es de conocimiento y resolución de esta Dirección General de Carabineros.
+b) Las razones de ordenamiento administrativo y de buen servicio, que hacen necesario y conveniente delegar la firma de correspondencia y/o documentación sobre determinadas materias atendida su especificidad, relacionadas con procesos del área de responsabilidad de la Dirección Nacional de Orden y Seguridad, tales como, procedimientos policiales determinados y aquellas que afectan al personal en materias de Orden y Seguridad, Control y Orden Público; medida que se orienta a procurar rapidez, celeridad y oportunidad en las respuestas que deben brindarse a los diversos requerimientos planteados a esta Dirección General.
+c) Lo previsto en el artículo 52, letra j), de la ley Nº 18.961, Orgánica Constitucional de Carabineros, que faculta al General Director para delegar, mediante resolución, parte de sus atribuciones meramente administrativas u obligaciones o deberes de carácter protocolar en otras autoridades institucionales, incluyendo la facultad de firmar en determinados actos sobre materias específicas.
+d) Las resoluciones Nºs. 6 y 7, de fecha 26.03.2019, de la Contraloría General de la República, publicadas en el Diario Oficial de fecha 29.03.2019; y la resolución Nº 11, de fecha 04.04.2019, inserta en el Diario Oficial de fecha 06.04.2019, todas de la Contraloría General de la República, a través de las cuales se fijan normas sobre exención del trámite de Toma de Razón.
+Se resuelve:
