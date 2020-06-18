@@ -1,0 +1,1 @@
+Artículo segundo: Notifíquese la presente resolución al Coordinador Independiente del Sistema Eléctrico Nacional, para que, dentro del siguiente día hábil a su recepción, comunique a los coordinados del Sistema Eléctrico Nacional.
