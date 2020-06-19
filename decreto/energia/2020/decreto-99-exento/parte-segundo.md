@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el numeral 1 del decreto supremo exento N° 86, de 2020, del Ministerio de Energía , que fija precios de paridad para combustibles derivados del petróleo que indica, en el sentido de reemplazar la tabla contenida en dicho numeral, por la siguiente:
