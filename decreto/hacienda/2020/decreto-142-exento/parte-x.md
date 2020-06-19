@@ -1,0 +1,2 @@
+1. Modifícase el decreto exento Nº 157, de 30 de mayo de 2019, del Ministerio de Hacienda , que declara internacional la Feria "Expomin 2020", en el siguiente sentido: reemplázase en el número 1 de su parte considerativa y en el número 1 de su parte resolutiva, las fechas indicadas, debiendo señalar que dicho evento se llevará a efectos entre los días 9 al 13 de noviembre de 2020, ambas fechas inclusive.
+2. Déjase constancia que en todo lo no modificado, permanece plenamente vigente en el decreto exento Nº 157, de 30 de mayo de 2019, de esta Cartera de Estado.
