@@ -1,0 +1,3 @@
+1º.- Establécese la Red Vial Básica de la ciudad de Colina, la que estará constituida por aquellas vías comprendidas en su radio urbano, que, conforme la categoría vial correspondiente, se detallan en el siguiente cuadro:
+2.- Cualquier modificación a las características físicas u operacionales de las vías antes individualizadas, que comprometan la operación de vehículos y/o peatones, así como los proyectos de construcción de nuevas vías que incidan en la red vial básica, deberán contar con la aprobación de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana de Santiago.
+3.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
