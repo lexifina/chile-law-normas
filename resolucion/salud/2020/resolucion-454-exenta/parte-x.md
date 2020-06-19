@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Aldeasa Chile Ltda. para la comercialización de los productos de tabaco de las marcas American Spirit, Camel, Glamour y Winston, en las variantes y formatos que se indican en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
