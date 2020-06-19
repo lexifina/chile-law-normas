@@ -1,0 +1,1 @@
+Artículo tercero: En todo lo no modificado expresamente por el presente acto administrativo, se mantienen inalteradas todas y cada una de las disposiciones de los decretos supremos exentos N° 85 y N° 86, ambos de 2020, del Ministerio de Energía.
