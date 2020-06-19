@@ -1,0 +1,5 @@
+1. Modifícase el resuelvo N° 3 de la resolución exenta N° 1.598 (V. y U.) de fecha 21 de junio de 2019 , en el sentido de disminuir los montos asignados de incremento de asbesto cemento en el Título II, en la forma que se indica a continuación:
+Donde dice:
+Debe decir:
+2. Modifícase en lo pertinente la nómina de postulantes seleccionados de acuerdo al Resuelvo 5., de la resolución exenta N° 1.598 (V. y U.) de 21 de junio de 2019, para el otorgamiento de subsidios habitacionales, en concordancia con lo dispuesto en el Resuelvo 1, de la presente resolución exenta. Esta nómina se adjunta y se entenderá forma parte de la presente resolución exenta.
+3. Establécese que la resolución exenta N° 1.598 (V. y U.) de 21 de junio de 2019, de esta Secretaría Ministerial y sus modificaciones, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución exenta.
