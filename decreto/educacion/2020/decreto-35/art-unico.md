@@ -1,0 +1,4 @@
+Artículo único: Modifícase el decreto Nº 216, de 2003, del Ministerio de Educación , que reglamenta subvención anual educacional pro-retención alumnos que se señalan de 7º año básico a 4º medio humanístico-científico o técnico-profesional matriculados en establecimientos educacionales subvencionados y regidos por el decreto ley Nº 3.166, de 1980, en el siguiente sentido:
+1) Intercálase en el inciso final del artículo 12 , entre la frase "Ministerio de Educación," y el punto seguido, la oración "asimismo deberá procederse con los antecedentes indicados en las letras a), b) c), d) e) de esta disposición, adjuntándose a través de la misma postulación en línea".
+2) Agrégase en el artículo 13 un nuevo inciso segundo:
+"Para la verificación y certificación de la documentación acompañada por los sostenedores a que se refiere el inciso anterior, la Subsecretaría de Educación podrá utilizar los medios tecnológicos necesarios y que estén a su disposición".
