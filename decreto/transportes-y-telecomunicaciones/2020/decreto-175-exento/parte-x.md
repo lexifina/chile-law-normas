@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Intermedio de Telecomunicaciones, señaladas en la letra e) de los vistos otorgadas a la empresa GTD Larga Distancia S.A., RUT Nº 96.894.200-K, en el sentido que su nuevo titular es la empresa GTD Teleductos S.A., RUT N° 88.983.600-8, ambos con domicilio en calle Moneda N°920, piso 11, comuna de Santiago, Región Metropolitana de Santiago.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
