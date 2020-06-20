@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta N° 209 (V. y U.), de fecha 4 febrero de 2020 , en el siguiente sentido:
+a) Sustitúyese en la fila 2, columna Financiamiento Total, de la tabla inserta en el resuelvo 1, el guarismo "261.029,50" por "261.169,50"
+b) Sustitúyese en el resuelvo 3, las veces que allí aparece, en el enunciado y en la tabla, el guarismo "3.034.499,93" por "3.034.639,93" y en la fila Valparaíso, en la columna Subtotal Subsidios destinados al Proyecto la cifra "757.254" por "757.394" y en la columna Monto Total Subsidios UF la cifra "784.943,20" por "785.083,20".
+c) Reemplácese en la fila 2 de la tabla inserta en su Anexo Único correspondiente a la Región de Valparaíso, Mega Proyecto Los Álamos, Código Proyecto 156552, en la columna "Grupo Fam.", el guarismo "630,00" por "770,00", y en la columna "Total Proyecto Habitac. Según Familias Asociadas", el guarismo "251.115,00" por "251.255,00".
+2. Establécese que la resolución exenta N° 209 de (V. y U.), del año 2020, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
