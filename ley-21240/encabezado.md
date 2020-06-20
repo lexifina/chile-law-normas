@@ -1,0 +1,4 @@
+LEY NÚM. 21.240
+MODIFICA EL CÓDIGO PENAL Y LA LEY N° 20.393 PARA SANCIONAR LA INOBSERVANCIA DEL AISLAMIENTO U OTRA MEDIDA PREVENTIVA DISPUESTA POR LA AUTORIDAD SANITARIA, EN CASO DE EPIDEMIA O PANDEMIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, originado en mociones, la primera, correspondiente al boletín N° 13.304-11, de los diputados Diego Paulsen Kehr, Ricardo Celis Araya, Francisco Eguiguren Correa, René Manuel García García y Miguel Mellado Suazo; y la segunda, correspondiente al boletín N° 13.389-07, de los diputados José Miguel Castro Bascuñán, Sofía Cid Versalovi?, Karin Luck Urban, Miguel Mellado Suazo, Francesca Muñoz González, Jorge Rathgeb Schifferli, Leonidas Romero Sáez, Frank Sauerbaum Muñoz, Diego Schalper Sepúlveda y Sebastián Torrealba Alvarado,
+Proyecto de ley:
