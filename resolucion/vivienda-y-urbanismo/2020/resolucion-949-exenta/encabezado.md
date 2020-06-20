@@ -1,0 +1,13 @@
+AUTORIZA APLICACIÓN DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL, REGULADO POR EL DS N° 19 (V. Y U.), DE 2016, Y LA REALIZACIÓN DE LLAMADO A CONCURSO PARA LA PRESENTACIÓN DE PROYECTOS EN TERRENO DE PROPIEDAD DEL SERVIU REGIÓN METROPOLITANA, EN LA COMUNA DE CERRILLOS
+Santiago, 15 de junio de 2020.- Hoy se resolvió lo que sigue:
+Núm. 949 exenta.
+Visto:
+a) El DS N° 19 (V. y U.), de 2016 , que regula el Programa de Integración Social y Territorial, en especial lo dispuesto en los incisos tercero y quinto del artículo 1°;
+b) La resolución exenta N° 41 (V. y U.), de fecha 9 de enero de 2020, y su modificación, que autoriza efectuar llamados a postulación y/o comprometer recursos en el otorgamiento de Subsidios Habitacionales durante el año 2020, entre otros, a través del Programa regulado por el DS N° 19 (V. y U.), de 2016;
+c) El oficio ordinario N° 1.643, de fecha 15 de mayo de 2020, de Secretario Regional Ministerial de Vivienda y Urbanismo de la Región Metropolitana, en que solicita autorización para aplicar el DS N° 19 (V. y U.), de 2016, en dos terrenos de propiedad del Serviu Región Metropolitana y efectuar un Llamado a Concurso Regional para la ejecución de proyectos habitacionales en dichos terrenos, ubicados en Ciudad Parque Bicentenario, en la comuna de Cerrillos, y
+Considerando:
+a) Que, dentro de los objetivos del Minvu, se encuentra disminuir el déficit habitacional de los sectores vulnerables y medios de la población, reduciendo la inequidad y fomentando la integración social, por lo que se hace necesario generar proyectos habitacionales que cumplan dicha finalidad en todas las regiones del país.
+b) Que, en la comuna de Cerrillos, en la Región Metropolitana, existe una alta demanda de viviendas por parte de familias vulnerables, las que, de acuerdo a los datos entregados por el Censo 2017, alcanza las 1.847 viviendas, requerimiento que se incrementa llegando a las 42.103 unidades si se consideran las comunas de Santiago, Maipú, San Bernardo, Lo Espejo, Estación Central y Pedro Aguirre Cerda, colindantes a la comuna de Cerrillos, lo que representa el 27,2% del déficit habitacional total de la Región Metropolitana.
+c) Que, el Serviu Región Metropolitana, dispone de terrenos ubicados en el sector Ciudad Parque Bicentenario, en la comuna de Cerrillos, que, según los análisis realizados por ese servicio, cumplen con las condiciones óptimas para gestionar allí Proyectos de Integración Social en el marco del DS N° 19 (V. y U.), de 2016.
+d) Los correos electrónicos de fechas 1 y 8 de junio de 2020 que dan cuenta de la conformidad de los Jefes de las Divisiones de Política Habitacional y Jurídica, respectivamente, con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
