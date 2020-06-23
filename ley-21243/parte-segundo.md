@@ -1,0 +1,1 @@
+Artículo segundo.- Los plazos establecidos para postulación y pago del segundo, tercer y cuarto aporte del Ingreso Familiar de Emergencia de la ley Nº 21.230 se contarán desde el 20 de mayo de 2020, fecha en que fuera publicada la resolución exenta Nº 138, de 2020 , de la Subsecretaría de Evaluación Social del Ministerio de Desarrollo Social y Familia.
