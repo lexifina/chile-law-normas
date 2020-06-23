@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 17 de junio de 2020.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Karla Rubilar Barahona, Ministra Secretaria General de Gobierno.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Claudio Alvarado Andrade, Ministro Secretario General de la Presidencia.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
