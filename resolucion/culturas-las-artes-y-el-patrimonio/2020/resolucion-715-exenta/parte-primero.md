@@ -1,0 +1,1 @@
+Artículo primero : Formalízase la designación como integrante del Consejo Nacional del Libro y la Lectura, de don Jorge Hernán Calvo Rojas, RUN N° 5.785.737-4, realizada por la Sociedad de Escritores de Chile, en su calidad de entidad de carácter nacional más representativa que agrupa a los escritores en conformidad a lo dispuesto en el artículo 5° de la ley N° 19.227 .
