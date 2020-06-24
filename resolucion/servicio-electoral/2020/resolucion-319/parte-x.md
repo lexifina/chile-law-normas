@@ -1,0 +1,2 @@
+1. Ejecútese el acuerdo del Consejo Directivo del Servicio Electoral, adoptado en la sesión ordinaria Nº 319, celebrada el 17 de junio de 2020, que establece los máximos de gastos electorales permitidos para las eventuales elecciones de convencionales constituyentes de 11 de abril de 2021, cuya transcripción íntegra y fiel es del siguiente tenor:
+"ACUERDO QUE ESTABLECE LOS MÁXIMOS DE GASTOS ELECTORALES PERMITIDOS PARA LAS EVENTUALES ELECCIONES DE CONVENCIONALES CONSTITUYENTES DE 11 DE ABRIL DE 2021"
