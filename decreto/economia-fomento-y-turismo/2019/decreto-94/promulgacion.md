@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Ignacio Guerrero Toro, Ministro de Economía, Fomento y Turismo (S).- Teodoro Rivera Neumann, Ministro de Relaciones Exteriores.
