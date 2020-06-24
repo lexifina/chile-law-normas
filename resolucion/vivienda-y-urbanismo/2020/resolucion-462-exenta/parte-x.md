@@ -1,0 +1,3 @@
+1. Apruébense las nóminas de postulantes seleccionados para el goce del subsidio habitacional correspondiente al Llamado en condiciones especiales del Sistema Integrado de Subsidio Habitacional, regulado por el DS N° 1 (V. y U.) de 2011 , en su Título I, Tramo 1, para adquisición de vivienda nueva en las comunas de Colbún, Romeral y Talca de la Región del Maule, nóminas impresas que se acompañan y se entenderán formar parte integrante de esta resolución y fíjase el número de postulantes seleccionados, de acuerdo a la distribución de recursos según se indica en la siguiente tabla:
+.
+2. Para la selección de familias se realizó nómina por comuna ordenada por prelación según puntaje obtenido.
