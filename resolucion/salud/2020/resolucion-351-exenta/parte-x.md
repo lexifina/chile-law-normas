@@ -1,0 +1,5 @@
+I. Modifícase la resolución exenta Nº 277 de 6 de mayo de 2011 del Ministerio de Salud , publicada en el Diario Oficial del 3 de junio de 2011, que aprobó las Normas Técnico Administrativas, para la aplicación del Arancel del Régimen de Prestaciones de Salud del Libro II del DFL Nº 1/2005 del Ministerio de Salud, en la Modalidad Libre Elección, en la forma que a continuación se indica:
+1) Incorpórese: a continuación de la letra j) numeral 12.1 lo siguiente:
+"k) Durante períodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud, Fonasa autorizará que las prestaciones de Terapia Ocupacional se puedan otorgar en forma remota (teleconsulta) manteniendo registro de estas prestaciones en los mismos términos que una atención presencial".
+Para las prestaciones antes mencionadas, se autoriza la realización vía atención remota de la primera consulta cuando la orden médica así lo explicita.
+2) La presente resolución entrará en vigencia, por razones de fuerza mayor a contar de esta fecha, sin esperar su publicación en el Diario Oficial.
