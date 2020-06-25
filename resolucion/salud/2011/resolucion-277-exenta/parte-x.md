@@ -936,7 +936,9 @@ Registros en atención en domicilio
 - El profesional que realiza este tipo de atención, debe disponer de ficha clínica que individualice al paciente atendido, las fechas y lugar de la atención. Además, deberá realizar estas prestaciones de acuerdo a lo declarado en su inscripción.
 Registros en atención hospitalizada
 Tratándose de atenciones otorgadas en forma hospitalizada, los registros se efectuarán por el kinesiólogo en la ficha clínica del paciente, o en el sistema de registros que el centro asistencial disponga para estos efectos.
+j) Las personas con discapacidad, que se encuentren inscritas en el Registro Nacional de Discapacidad y que sean beneficiarios de Fonasa, podrán acceder a prestaciones en Kinesiología sin tope de atenciones anuales", también se consideran los menores de 6 años, que sean acreditados por el Servicio Nacional de la Discapacidad (SENADIS), que valide la condición de discapacidad del menor, con la documentación definida por ese Servicio para estos efectos.
 j) Durante periodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud por el Covid-19, las prestaciones de Kinesiología podrán ser realizadas en forma remota manteniendo registro de estas prestaciones en los mismos términos que una atención presencial, a través de tecnologías de la información y telecomunicaciones entre un paciente y un profesional kinesiólogo que se encuentran en lugares geográficos distintos y que pueden interactuar entre sí en tiempo real (sincrónica).
+k) Durante períodos de vigencia de Alerta Sanitaria decretada por el Ministerio de Salud, Fonasa autorizará que las prestaciones de Terapia Ocupacional se puedan otorgar en forma remota (teleconsulta) manteniendo registro de estas prestaciones en los mismos términos que una atención presencial.
 Los códigos autorizados son:
 Código Glosa
 0601001 Evaluación kinesiológica: muscular, articular, postural, neurológica y funcional (máximo 2 por tratamiento).
@@ -948,7 +950,6 @@ Para el código 0601001 (Evaluación kinesiológica: muscular, articular. postur
 Así mismo, el prestador es responsable de que la prestación se realice en un ambiente privado y dedicado exclusivamente para ello. Queda prohibido realizarla en lugares de acceso público donde la privacidad del beneficiario se pueda ver comprometida.
 El prestador es responsable de que la prestación sea realizada por el profesional seleccionado por el beneficiario personalmente. En caso de alguna modificación de quien realice la prestación, esta deberá ser informada al beneficiario, quien optará por aprobar o rechazar dicho cambio.
 El prestador debe tomar todas las medidas de seguridad de la información para que esta interacción directa con el beneficiario se realice de forma segura cuidando la privacidad de éste y mantener el resguardado y el registro de la ficha clínica (Ley 20.584 Derechos y Deberes del paciente).
-j) Las personas con discapacidad, que se encuentren inscritas en el Registro Nacional de Discapacidad y que sean beneficiarios de Fonasa, podrán acceder a prestaciones en Kinesiología sin tope de atenciones anuales", también se consideran los menores de 6 años, que sean acreditados por el Servicio Nacional de la Discapacidad (SENADIS), que valide la condición de discapacidad del menor, con la documentación definida por ese Servicio para estos efectos.
 12.2 Atención Ambulatoria.
 a) En los pacientes ambulatorios el Bono de Atención de Salud podrá contemplar hasta un máximo de 10 sesiones, permitiéndose una diaria, con un máximo de 3 prestaciones por sesión. Además, podrán incluir hasta 2 evaluaciones por tratamiento, sin requerir la indicación médica expresa, aun cuando esta atención deberá constar en los registros correspondientes. En caso de extenderse el tratamiento, se requerirá la respectiva orden médica, la que no deberá incluir nuevas evaluaciones.
 b) Se establece un límite máximo de hasta 90 prestaciones anuales por beneficiario.
@@ -1470,7 +1471,7 @@ cirujanos dentistas que otorgarán las
 prestaciones, detalle de especialidad
 cuando corresponda.
 . Documentación.
-La documentación que respalda la
+La documentaci�n que respalda la
 solicitud de inscripción de
 profesionales y personas jurídicas, se
 hará en la forma general establecida
