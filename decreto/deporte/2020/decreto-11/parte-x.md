@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 6 de marzo de 2020, de don Mario Patricio Bello Garrido, cédula de identidad número 13.119.318-1, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Los Lagos, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
