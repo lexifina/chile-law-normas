@@ -1,0 +1,1 @@
+Apruébase la "Guía Metodológica para la Estimación de Emisiones Provenientes de Fuentes Puntuales" (2019) del Ministerio del Medio Ambiente, ISBN: 978-956-7204-86-01, como referencia oficial del Registro de Emisiones y Transferencia de Contaminantes, que se encuentra disponible en el sitio web: www.retc.cl.
