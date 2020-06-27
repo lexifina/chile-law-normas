@@ -1,0 +1,8 @@
+1°. Desígnase en comisión de servicio en el extranjero entre los días 3, 4, 5 y 6 de diciembre de 2019, al Ministro de Agricultura, don Antonio Walker Prieto, cédula de identidad N° 8.249.475-8, ya individualizado, a la ciudad de Madrid, España, para participar del día silvoagropecuario ya individualizado en el considerando segundo del presente decreto.
+2°. Durante el desempeño de la comisión de servicio que por el presente instrumento se ordena, el Ministro de Agricultura conservará el derecho a la percepción total de sus remuneraciones en moneda nacional, con cargo al presupuesto vigente de la Subsecretaría de Agricultura.
+3°. Por razones impostergables de buen servicio, la comisión que por este decreto se dispone, deberá iniciarse en la fecha antes señalada, sin esperar la total tramitación del presente instrumento.
+4°. De acuerdo con lo establecido en el artículo 1° del decreto N° 705, de 2016, del Ministerio de Hacienda, el Sr. Ministro de Agricultura tiene derecho a pasajes aéreos, seguros de viaje y viático, correspondiente a 2 días al 100%, y 1 día al 40%, a razón de US$70 (setenta dólares americanos) diarios, los que serán incrementados en la forma establecida en el decreto N° 275 de 2017, del Ministerio de Relaciones Exteriores, respecto del día 3 de diciembre no corresponde el pago de viático por encontrarse viajando. Todo lo anterior, de acuerdo con el siguiente detalle:
+5°. Déjese constancia que el Ministro de Agricultura viajará con pasaporte diplomático.
+6°. Impútese el gasto que irrogue el presente decreto al presupuesto vigente de la Subsecretaría de Agricultura, como se indica:
+Viáticos Subtítulo 21, Ítem 01, Asignación 004
+Pasajes aéreos y traslados Subtítulo 22, ítem 08, Asignación 007
