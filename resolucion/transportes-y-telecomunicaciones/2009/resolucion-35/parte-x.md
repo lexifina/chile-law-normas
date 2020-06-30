@@ -10,5 +10,7 @@ El valor de trasbordo corresponderá a $0 (cero pesos) siempre y cuando no se ha
 Si el usuario durante las etapas del viaje lo realiza a través de diferentes combinaciones de servicios, siempre deberá pagar la diferencia por el mayor valor de la tarifa del modo utilizado.
 c) Tarifa Metro Pensionado:
 La Tarifa Metro Pensionado corresponderá a la Tarifa Escolar Superior y Media Metro Período Punta, Baja y Valle. Esta Tarifa regirá para las mujeres mayores de 60 años y los hombres mayores de 65 años que perciban una pensión previsional, asistencial o una jubilación, y se aplicará en Metro en período Valle, Baja y Punta, o en los períodos que los sustituyan, en forma ilimitada.
+d) Tarifa Integrada Adulto Mayor de 65 años o más:
+La Tarifa Integrada Adulto Mayor de 65 años o más corresponderá a la mitad de la Tarifa Buses Adulto vigente al 1° de noviembre de 2019. Esta Tarifa regirá para las personas de 65 años o más, y se aplicará en Buses, Metro y Tren Alameda-Nos, en período Valle, Baja y Punta, o en los períodos que los sustituyan, en forma ilimitada. El valor del trasbordo corresponderá a $0 (cero pesos), siempre y cuando no se hayan realizado más de dos trasbordos y que el tiempo entre la primera y la última validación no supere los 120 minutos.
 2º Déjanse sin efecto las Resoluciones Exentas Nº44 y N°45, ambas de 2007, del Ministerio de Transportes y Telecomunicaciones.
 3º La presente resolución entrará en vigencia el día 12 de febrero de 2009.
