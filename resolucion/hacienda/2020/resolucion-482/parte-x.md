@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Illapel.
+Orden de subrogación N° 1, Yanett del Carmen Rivadeneira Gallardo, RUN N° 9.501.600-6, a contar del 20 de abril de 2020, quien se desempeña como Técnico grado 13° de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Illapel.
+Orden de subrogación N° 2, Harlette Andrea Huerta Suazo, RUN N° 13.749.252-0, a contar del 20 de abril de 2020, quien se desempeña como Administrativo grado 17° de la planta de Administrativos en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Illapel.
+Orden de subrogación N° 3, Carlos Roberto Flores Tapia, RUN N° 16.323.049-6, a contar del 20 de abril de 2020, quien se desempeña como Profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
