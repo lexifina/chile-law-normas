@@ -1,6 +1,6 @@
 # Resolución 957 EXENTA de 2020, Ministerio de Obras Públicas: PRORROGA RESOLUCIÓN DGA (EXENTA) Nº 492, DE 27 DE MARZO DE 2020, QUE DISPONE SUSPENSIÓN DE PLAZOS EN PROCEDIMIENTOS ADMINISTRATIVOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1145681&idVersion=2020-06-08>
-- Date: 2020-06-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de junio de 2020 (2020-06-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1145681&idVersion=2020-07-02>
+- Date: 2020-07-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de julio de 2020 (2020-07-02))
 - Text layer: html
 - Units: full text (no article headings found)
