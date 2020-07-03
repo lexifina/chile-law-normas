@@ -1,0 +1,1 @@
+Cuarto bis: Establécese que para el caso de los hogares beneficiarios que formen parte de la nómina a la que se refiere el inciso tercero del artículo 7 de la ley N° 21.230, el pago de los aportes que establece dicha ley, se efectuará al jefe o jefa de hogar.
