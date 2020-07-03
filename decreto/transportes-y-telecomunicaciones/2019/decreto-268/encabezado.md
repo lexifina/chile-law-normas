@@ -1,0 +1,12 @@
+OTORGA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS A LA EMPRESA TELECOMUNICACIONES PXL LIMITADA
+Santiago, 23 de diciembre de 2019.- Con esta fecha se ha decretado lo que sigue:
+Núm. 268.
+Vistos:
+a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+b) La Ley Nº 18.168, General de Telecomunicaciones, en adelante la ley .
+c) La resolución N° 7 de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+d) El decreto supremo Nº 103 de 2008, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº 85.756 de 20.06.2019, complementado por ingreso Subtel N° 86.262 de 21.06.2019.
+b) Que no se presentaron oposiciones a la publicación en extracto de la solicitud de concesión.
+Decreto:
