@@ -1,0 +1,1 @@
+2° Déjase establecido que en todo lo no modificado por el presente acto administrativo, mantiene plena vigencia lo aprobado por aprobado por resolución afecta N° 111 de 5 de noviembre de 2018, con toma de razón de 27 de noviembre de 2018, publicado en el Diario Oficial el 18 de diciembre de 2018.
