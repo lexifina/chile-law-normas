@@ -1,0 +1,1 @@
+1° Apruébase modificación del instructivo de operación del FNDR - FRIL del Gobierno Regional de Los Ríos y sus anexos, aprobado por el Consejo Regional de Los Ríos y cuyos tenores son los siguientes: MODIFICACIÓN INSTRUCTIVO FRIL
