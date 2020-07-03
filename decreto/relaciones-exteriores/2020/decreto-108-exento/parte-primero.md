@@ -1,0 +1,5 @@
+Primero: Modifíquese el decreto exento N° 271, de 8 de julio de 2019, del Ministerio de Relaciones Exteriores , publicado en el Diario Oficial de 17 de agosto de 2019, que fija el orden de subrogación del cargo de Director General de Promoción de Exportaciones, en caso de vacancia o ausencia, o impedimento del titular, reemplazando el orden de prelación en materia de subrogación por el que se indica a continuación:
+1. Director(a) titular de la Dirección de Asuntos Jurídicos, grado 3° EUS, de la Planta de Directivos de la Dirección General de Promoción de Exportaciones.
+2. Director(a) titular de la Dirección Nacional, grado 3° EUS, de la Planta de Directivos de la Dirección General de Promoción de Exportaciones.
+3. Director(a) titular de la Dirección Administrativa, grado 3° EUS, de la Planta de Directivos de la Dirección General de Promoción de Exportaciones.
+4. Director(a) Regional titular Zona Centro-Norte, grado 4° EUS, de la Planta de Directivos de la Dirección General de Promoción de Exportaciones.
