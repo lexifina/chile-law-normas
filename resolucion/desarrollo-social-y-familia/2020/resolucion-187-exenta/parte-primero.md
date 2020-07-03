@@ -1,0 +1,32 @@
+Primero: Modifica la resolución exenta N° 138, de 2020, de la Subsecretaría de Evaluación Social , en el siguiente sentido:
+I.- Modifícase el Artículo Primero de la siguiente forma:
+En el tercer punto de las definiciones "Indicador Socioeconómico de Emergencia", reemplázase la frase "marzo del 2020" por la frase "la última información disponible en el Registro de Información Social que establece el artículo 6° de la ley N° 19.949".
+II.- Modifícase el Artículo Tercero de la siguiente manera:
+1.- Sustitúyase el inciso primero por el siguiente:
+"Déjase constancia que las solicitudes de ingreso al Registro Social de Hogares, o actualización del módulo de ingresos del mismo instrumento, que hayan sido ingresadas hasta diez días corridos siguientes a la fecha de la publicación de la presente resolución exenta, esto es, el 20 de mayo de 2020, y con anterioridad a haber iniciado la solicitud a la que se refiere el artículo 7° de la ley N° 21.230, y que cumplan con los requisitos de los artículos 1°, 4° o 5° de dicha ley, a la fecha en que se apruebe su ingreso al Registro Social de Hogares, los hogares beneficiarios tendrán derecho a los cuatro aportes que consideran dichos artículos. Si las solicitudes de ingreso al Registro son realizadas entre 11 y 50 días corridos siguientes a la fecha de la publicación de la presente resolución exenta, antes mencionada, tendrán derecho al segundo, tercer y cuarto aporte, en caso de proceder. Asimismo, aquellas solicitudes al Registro que sean realizadas entre 51 y 80 días corridos siguientes a la fecha de la publicación de la presente resolución exenta, señalada anteriormente, tendrán derecho al tercer y cuarto aporte, según corresponda. A su vez, si las solicitudes de ingreso al Registro son realizadas entre 81 y 110 días corridos siguientes a la fecha de la publicación de la presente resolución exenta, ya indicada, sólo tendrán derecho al cuarto aporte, en caso de proceder. Si en virtud del ingreso al Registro Social de Hogares antes mencionada, una persona cambia de hogar pero anteriormente fue considerada en el cálculo para el primer, segundo, tercero y/o cuarto aporte del ingreso familiar de emergencia, no se considerará para el cálculo de dicho aporte en el nuevo hogar. A su vez, si por la actualización del módulo de ingresos del Registro Social de Hogares antes mencionada, el cálculo del beneficio correspondiente al hogar resulta mayor al beneficio concedido se le pagará la diferencia correspondiente de forma retroactiva.".
+2.- En el inciso segundo, reemplázase la palabra "cinco" por la palabra "diez".
+3 - En el inciso tercero:
+a. Reemplázase la palabra "segundo" por la palabra "tercero".
+b. Intercálase entre las palabras "los" y "tres", la frase "cuatro,".
+c. Sustitúyase la palabra "o" entre las palabras "junio" y "julio" por una coma ",".
+d. Intercálase entre las palabras "julio" y "del", la frase "o agosto".
+III.- Modificase el Artículo Cuarto de la siguiente forma:
+1.- En el inciso primero:
+a. Reemplázase la frase "refiere el inciso primero" por la frase "refieren los incisos primero y segundo".
+b. Reemplázase la frase (i), (ii), (iii), y (iv)", por la frase "(i), (ii), (iii), (iv) y (v)".
+c. En el numeral 1°, intercálase entre las palabras "(iv)" y "del" la frase "o (v)".
+d. En el numeral 2°, intercálase entre las palabras "(iv)" y "de", la frase "o (v)".
+e. En el numeral 5°, reemplázase la frase "en el literal (iv)", por la frase "en los literales (iv) o (v)".
+2.- En el inciso cuarto:
+a. Reemplázase la frase "el literal (iv)", por la frase "los literales (iv) o (v)".
+b. En el numeral 1°, reemplázase la frase "el literal (iv)" por la frase "los literales (iv) o (v)".
+c. En el numeral 2°, reemplázase la frase "el literal (iv)" por la frase "los literales (iv) o (v)".
+3.- En el inciso final, intercálase entre la palabra "ellas" y el punto final ".", la siguiente frase: ", con excepción de aquellos considerados en los literales (iv) y (v) del artículo 7° de la ley N° 21.230, en que se pagará a cada uno de ellos el monto indicado en el inciso segundo del artículo 5° de dicha ley".
+IV.- Intercálase entre los artículos cuarto y quinto, los siguientes artículos cuarto bis y cuarto ter nuevos:
+"Cuarto bis: Establécese que para el caso de los hogares beneficiarios que formen parte de la nómina a la que se refiere el inciso tercero del artículo 7 de la ley N° 21.230, el pago de los aportes que establece dicha ley, se efectuará al jefe o jefa de hogar.
+Cuarto ter: Establécese que, sin perjuicio de lo señalado en los artículos cuarto y cuarto bis anteriores, el receptor del pago podrá otorgar poder a un integrante mayor de edad del hogar para recibir el mismo, lo que presentará directamente al Instituto de Previsión Social, el que, de acuerdo con sus procedimientos vigentes, podrá autorizar como apoderado a un integrante mayor de edad del mismo hogar. Asimismo, en casos debidamente fundados, que ponderará el Instituto de Previsión Social, podrá otorgar poder a un tercero para que a éste se le efectúe el pago.
+Con todo, si el respectivo receptor del pago de acuerdo a los artículos cuarto o cuarto bis fuese beneficiario/a de una pensión previsional o solidaria, pagada por el Instituto de Previsión Social a través de un apoderado debidamente autorizado, el pago se efectuará a través de esta misma modalidad.".
+V.- En el artículo quinto, agrégase el siguiente inciso final nuevo:
+"Asimismo, en caso que el jefe o jefa de hogar señalado en el artículo cuarto bis del presente acto administrativo hubiese fallecido con anterioridad a que se le efectúe el pago del beneficio, cualquier integrante mayor de edad del respectivo hogar podrá solicitar al Instituto de Previsión Social el cambio del receptor del pago, en los mismos términos establecidos en el artículo anterior, en lo que resulte aplicable.".
+VI.- Agrégase la siguiente disposición transitoria nueva:
+"Disposición transitoria: En caso que el Ministerio de Hacienda, mediante uno o más decretos expedidos bajo la fórmula "Por orden del Presidente de la República" y suscritos además por el Ministro de Desarrollo Social y Familia, extendiera el Ingreso Familiar de Emergencia a un quinto y sexto aporte, en los términos del inciso cuarto del artículo 5 bis de la ley N° 21.230, a dichos aportes les resultarán aplicables las normas del presente acto administrativo, con excepción de su artículo tercero, salvo en lo señalado en su inciso primero relativo a personas que cambian de hogar.".
