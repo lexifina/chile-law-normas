@@ -1,0 +1,1 @@
+Artículo quinto: Téngase presente que el tramo de desarrollo profesional docente asignado de conformidad al artículo primero surtirá todos sus efectos legales a partir del mes de julio de 2020, en virtud de lo dispuesto en el artículo 19 Q del Estatuto Docente.
