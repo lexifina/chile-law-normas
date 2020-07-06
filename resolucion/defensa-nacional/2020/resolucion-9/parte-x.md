@@ -1,0 +1,2 @@
+Por resolución D.G.T.M. y M.M. exenta N° 12.240/9 G.M. (V.), del 19 de junio de 2020, delega facultades al Gobernador Marítimo de Valparaíso, para efectuar proceso licitatorio por la recuperación de habitabilidad para personal soltero de dotación de la Capitanía de Puerto de Quintero en Faro Los Molles.
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
