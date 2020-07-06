@@ -1,3 +1,0 @@
-I.- Apruébase el siguiente texto de Instrucciones Técnicas sobre Pruebas Biológicas para la Determinación de la Paternidad / Maternidad y otros Vínculos de Parentesco.
-II.- Déjase sin efecto la resolución exenta N° 1.450, de 1999 , así como toda otra norma que resulte incompatible o contradictoria con lo dispuesto en el presente acto administrativo.
-III.- Publíquese la presente resolución, conforme lo prescribe la letra "b" del artículo 48° de la Ley N°19.880 que Establece Bases de Procedimientos que Rigen los Actos de los Órganos de la Administración del Estado, en la edición del Diario Oficial más próxima.
