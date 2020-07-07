@@ -1,0 +1,1 @@
+Manténganse, a contar del 1 de enero de 2020, las cantidades en dólares a que se refieren los siguientes incisos del artículo 48 de la ley Nº 20.422 , de acuerdo a lo establecido en el decreto supremo Nº 1.741, de 2017, del Ministerio de Hacienda , quedando en los siguientes montos:
