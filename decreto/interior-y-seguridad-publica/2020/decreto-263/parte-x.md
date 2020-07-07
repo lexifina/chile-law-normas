@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministra de Estado en la cartera de la Mujer y la Equidad de Género, a doña Mónica Beatriz Zalaquett Said, RUN N° 6.978.402-K, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
