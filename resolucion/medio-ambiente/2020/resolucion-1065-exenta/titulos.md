@@ -1,0 +1,1 @@
+Primero. Dictar Instrucción General sobre registro y reporte del estado de avance de las medidas establecidas en el Plan de Descontaminación Atmosférica para la comuna de Los Ángeles, en los términos establecidos a continuación:
