@@ -1,0 +1,1 @@
+Artículo tercero: Dispóngase la comunicación a todas las Secretarías Regionales de Educación del país, con la finalidad de que tengan esta modificación a la vista para la verificación de antecedentes al otorgar el título de Técnico en Nivel Medio.
