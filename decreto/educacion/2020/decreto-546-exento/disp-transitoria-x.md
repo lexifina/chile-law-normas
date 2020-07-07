@@ -1,0 +1,1 @@
+Artículo transitorio: Las modificaciones incorporadas mediante el presente acto administrativo al proceso de titulación de los alumnos de Enseñanza Media Técnico-Profesional, mantendrán su vigencia hasta el término del año escolar 2021.
