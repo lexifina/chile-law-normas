@@ -1,0 +1,1 @@
+Artículo tercero: El porcentaje de asignación para el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, que corresponde al primer nivel jerárquico, es de 16%, de acuerdo con lo establecido en el decreto supremo Nº 1.188, de fecha 27 de octubre de 2010, del Ministerio de Hacienda.
