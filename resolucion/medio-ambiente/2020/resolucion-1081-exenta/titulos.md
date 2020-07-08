@@ -1,0 +1,1 @@
+Primero. Dictar Instrucción General sobre registro y reporte del estado de avance de las medidas establecidas en el Plan de Descontaminación Atmosférica para la ciudad de Coyhaique y su zona circundante, en los términos establecidos a continuación:
