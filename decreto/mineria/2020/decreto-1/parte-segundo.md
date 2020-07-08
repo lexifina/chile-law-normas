@@ -1,0 +1,1 @@
+Artículo segundo: En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de 3 (tres) años, contados desde la fecha señalada en el artículo anterior, pudiendo renovarse fundadamente hasta dos veces por igual plazo.
