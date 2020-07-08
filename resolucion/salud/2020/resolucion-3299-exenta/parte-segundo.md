@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que la Municipalidad de Curarrehue deberá implementar todas las medidas conducentes a asegurar que la salud de la población de la comuna de Curarrehue no se vea afectada por la situación sanitaria descrita precedentemente.
