@@ -1,0 +1,1 @@
+Cuarto: La presente resolución entrará en vigencia sin esperar su publicación en el Diario Oficial, en razón de la urgencia requerida para adoptar las medidas necesarias a fin de hacer frente a la situación existente en la comuna de Curarrehue.
