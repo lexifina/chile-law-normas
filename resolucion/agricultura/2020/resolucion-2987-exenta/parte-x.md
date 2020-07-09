@@ -23,4 +23,4 @@ b. Los machos enteros deben contar con un examen andrológico completo de aptitu
 1.20.- Adicionalmente al certificado sanitario oficial indicado en el punto anterior, los animales deben venir amparados por un permiso de importación el cual debe ser solicitado por el importador al Servicio Agrícola y Ganadero
 1.21.- Los animales, a su arribo al pais serán sometidos a una cuarentena durante al menos 21 días, periodo en el cual se realizarán las pruebas diagnósticas o tratamientos que el Servicio Agrícola y Ganadero determine.
 2. Esta norma tendrá una vigencia de 12 meses a partir de su publicación en el Diario Oficial, posterior a ese periodo se realizará la evaluación y actualización si así lo requiere, renovando su vigencia por un nuevo período de 12 meses.
-3. Deróguese la resolución exenta Nº 1.487 de 20 de agosto de 1992 , del Servicio Agrícola y Ganadero, citada en los vistos.
+3. Derogado.
