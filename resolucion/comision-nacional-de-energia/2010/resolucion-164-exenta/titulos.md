@@ -9,4 +9,5 @@ CAPÍTULO 6 Pago de Generadores y Costos de Implementación
 CAPÍTULO 7 Información
 CAPÍTULO 8 Determinación del Consumo de Referencia de los Clientes
 CAPÍTULO 9 Disposiciones Varias
+Capítulo 10: Establece las condiciones para la realización de ofertas por aumentos de consumo, que tengan por objeto la realización de reconversiones energéticas residenciales.
 Disposiciones Transitorias
