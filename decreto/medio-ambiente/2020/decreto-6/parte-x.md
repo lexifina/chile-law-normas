@@ -1,0 +1,2 @@
+1°. Nómbrase, a don Javier Naranjo Solano, cédula de identidad N° 15.725.393-K, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, grado C EUS, con residencia en la ciudad de Santiago, a contar del día 11 de febrero de 2020.
+2°. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
