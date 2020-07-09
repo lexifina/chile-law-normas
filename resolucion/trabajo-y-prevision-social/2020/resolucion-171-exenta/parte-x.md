@@ -1,0 +1,1 @@
+Por resolución exenta Nº 171, de 11 de junio de 2020, el Director Nacional del Instituto de Previsión Social, dispone el pago de la quincuagésima octava emisión de otorgamiento del Aporte Único de carácter Reparatorio Ley Nº 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.-
