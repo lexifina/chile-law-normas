@@ -1,0 +1,2 @@
+1. Destrúyase todo envío postal internacional, que no cumpla con la normativa de competencia del Servicio Agrícola y Ganadero y que no porte o no presente la documentación requerida en forma previa o al momento de la inspección física que realizan los inspectores de la Institución. El Servicio informará por escrito a Correos de Chile respecto de las causales que originaron la adopción de esta medida, a objeto que se curse la notificación al interesado.
+2. La presente resolución, entrará en vigencia a partir de 30 días corridos, desde su publicación en el Diario Oficial.
