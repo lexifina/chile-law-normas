@@ -5,3 +5,6 @@ Séptimo: Delégase en el Jefe de la División Fiscalización, la facultad de su
 4. Oficios de homologación de equipos de telecomunicaciones.
 5. Oficios que requieran de adecuación a nivel Industrial.
 6. Oficios circulares de instrucciones sobre materias de competencia de la División Fiscalización.
+7. Oficios de certificación de equipos de telecomunicaciones.
+8. Oficios dirigidos a suscriptores de servicio público y telefónico y limitado de televisión y a concesionarios y permisionarios de servicios de telecomunicaciones, con el objeto informar el estado de sus denuncias.
+9. Oficios requiriendo el auxilio de la fuerza pública conforme al artículo 39 bis de la ley Nº 18.168.
