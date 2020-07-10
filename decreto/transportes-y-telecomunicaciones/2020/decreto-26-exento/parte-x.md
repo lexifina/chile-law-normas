@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Conect S.A., RUT Nº 96.965.220-K, con domicilio en calle General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para eliminar un (1) radioenlace, autorizado por decreto exento Nº 351, de 2019 , según se indica a continuación:
+Para la Región de Los Lagos:
+.
+Las demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébese la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
