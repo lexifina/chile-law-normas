@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Claudia Garrido de la Barra, Jefa División Gestión y Desarrollo de Personas.
+Lo que transcribo para su conocimiento.- Richard Pilnik Rojas, Jefe Sección Personal, Tesorería General de la República.
