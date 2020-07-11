@@ -1,5 +1,0 @@
-Por decreto exento N° 10 de 20 de enero de 1989, del Ministerio de Educación Pública, se autorizó el funcionamiento del Instituto Profesional de Ciencias y Artes INCACEA, cuyo domicilio legal en la ciudad de Santiago, calle Cristóbal Colón N° 6607 y sus sedes en la ciudad de Santiago, calle Cristóbal Colón N° 7069 y en la ciudad de Viña del Mar, calle Alvarez N° 2138.
-El Instituto es organizado por la sociedad "De Educación y Cultura INCACEA Limitada", cuya representación legal corresponde conjuntamente a sus únicos socios, señores don Juan Carlos Oñate González y don Jaime Lavín Mosquera.
-El fin del Instituto será la formación profesional en el área del Arte, Hotelería y Turismo.
-El reglamento a que se refiere el artículo 6° del DFL N° 5 de 1981, así como el respectivo Reglamento Académico se inscribieron bajo el N° 37, del registro correspondiente de este Ministerio.
-No obstante lo dispuesto en los párrafos anteriores, el Instituto Profesional no podrá iniciar actividades en tanto no tenga aprobados los planes y programas de estudio de las carreras que imparta, por una entidad examinadora.-
