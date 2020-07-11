@@ -1,0 +1,4 @@
+Primero. Requerir a todos los titulares de Unidades Fiscalizables que tengan la obligación de instalar un sistema de monitoreo continuo de emisiones ("CEMS"), en función de lo dispuesto en un instrumento de carácter ambiental ("ICA"), a saber (i) Normas de Emisión ("NE"), (ii) Resoluciones de Calificación Ambiental ("RCA"), y, (iii) Planes de Prevención y/o Descontaminación Ambiental ("PPDA" y "PDA"), la entrega del reporte de los resultados de las pruebas QA-QC para cada parámetro (según corresponda), que se indican a continuación:
+a) Material Particulado (MP): Auditoría de Correlación Absoluta (ACA); Auditoría de Correlación de Respuesta (ACR); Auditoría de Respuesta Relativa (ARR); Margen de Error (ME).
+b) Flujo: Error de Calibración diaria (EC); Exactitud Relativa (ER); Cuociente Flujo-Carga; Verificación o Chequeo de Interferencias.
+c) Gases (SO2, NO x, CO 2, O 2, CO y TRS): Error de Linealidad (EL); Error de Calibración (EC); Exactitud Relativa (ER).
