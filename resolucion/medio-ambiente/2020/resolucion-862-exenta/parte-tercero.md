@@ -1,0 +1,1 @@
+Tercero. Obligación de uso. Esta plataforma es el único medio en el cual se almacenará la información correspondiente a las pruebas QA-QC de los sistemas de monitoreo continuo de emisiones (CEMS), para los diferentes instrumentos de carácter ambiental.
