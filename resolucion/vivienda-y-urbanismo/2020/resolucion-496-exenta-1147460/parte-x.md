@@ -1,0 +1,4 @@
+I. Declárase como admisibles las propuestas presentadas por las comunas de Navidad, Quinta de Tilcoco, La Estrella, Marchigüe, Peumo, Placilla, Palmilla y Codegua.
+II. Declárese como elegibles las propuestas presentadas por las comunas de Navidad, Quinta de Tilcoco, La Estrella, Marchigüe, Placilla, Palmilla y Codegua.
+III. Declárese como seleccionadas las propuestas de localidades, según lo regulado por la resolución exenta individualizada en el visto Nº 14, para la ejecución del Programa de Pequeñas Localidades, que se señala en el cuadro que sigue:
+IV. Suscríbase con las ilustres municipalidades de Marchigüe y Placilla, un Convenio por cada Localidad seleccionada, en el que se dejará constancia de las acciones, condiciones, compromisos y obligaciones que asumirá cada parte en el proceso de desarrollo y ejecución del Programa en el Barrio.
