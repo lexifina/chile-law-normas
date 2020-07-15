@@ -1,0 +1,1 @@
+Selecciónase las localidades de San Rosendo, de la comuna de San Rosendo, y Calebu, de la comuna de Contulmo, para la intervención del Programa de Pequeñas Localidades, en el marco del llamado regido por la resolución exenta 620 (V. y U.) de 2020.
