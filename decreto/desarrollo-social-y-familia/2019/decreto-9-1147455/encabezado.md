@@ -1,0 +1,10 @@
+COMISIONA EN SERVICIO A PERSONA QUE INDICA
+Santiago, 19 de noviembre de 2019.- Hoy se decretó lo que sigue:
+Núm. 9.
+Vistos:
+Lo dispuesto en la Ley Nº 20.530, que crea el Ministerio de Desarrollo Social y Familia y Modifica Cuerpos Legales que indica; en el decreto con fuerza de ley Nº 1, de 2012, del Ministerio de Planificación, que fija plantas de personal de las Subsecretarías de Evaluación Social y de Servicios Sociales; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834 sobre Estatuto Administrativo; la Ley Nº 21.125, que fija el Presupuesto del Sector Público para el año 2019; el decreto Nº 705 de 2016, del Ministerio de Hacienda, que fija montos de viáticos en dólares para el personal que debe cumplir comisiones de servicio en el extranjero; decreto Nº 275 de 2017, del Ministerio de Relaciones Exteriores, que establece el coeficiente de costo de vida en que deben reajustarse los sueldos de funcionarios de la Planta "A" del Servicio Exterior de Chile; en las resoluciones Nº 6 y Nº 7, de 2019, ambas de la Contraloría General de la República, que fijan normas sobre la exención del trámite de toma de razón, y los antecedentes adjuntos.
+Considerando:
+1º.- Que, los días 1 al 3 de octubre de 2019, se realizó en Ciudad de México, México, la Tercera Reunión de la Conferencia Regional sobre Desarrollo Social de América Latina y el Caribe y el XI Foro Ministerial para el Desarrollo en América Latina y el Caribe, organizado por la Comisión Económica para América Latina y el Caribe (CEPAL), el Programa de las Naciones Unidas y el Gobierno de México.
+2º.- Que, don Sebastián Sichel Ramírez, Ministro de Desarrollo Social y Familia, asistió para participar en las actividades antes descritas.
+3º.- Que, la comisión que se regulariza por el presente decreto supremo, se inserta dentro de los programas de cooperación técnica internacional que desarrolla el Ministerio de Desarrollo Social y Familia, por lo que reviste interés nacional.
+Decreto:
