@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese, regístrese y archívese.- Por orden del Presidente de la República, Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- María José Zaldívar Larraín, Ministra del Trabajo y Previsión Social.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimineto.- Le saluda atentamente, Sebastián Valenzuela Agüero, Subsecretario de Justicia.
