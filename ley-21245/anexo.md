@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que establece roaming automático nacional, correspondiente a los Boletines Nºs. 12.558-15 y 12.828-15, refundidos
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de su artículo único, que agrega un artículo 26 bis, incisos sexto y séptimo, a la Ley Nº 18.168, General de Telecomunicaciones, y, por sentencia de fecha 25 de junio de 2020, en los autos Rol Nº 8822-20-CPR
+Se declara:
+I. Que las disposiciones contenidas en el artículo 26 bis que se introduce a la Ley Nº 18.168, General de Telecomunicaciones, por el artículo único del proyecto de ley, en sus incisos sexto y séptimo, primera frase, que señala "El árbitro deberá resolver en favor de una de las proposiciones de las partes, en un plazo máximo de tres meses, contado desde que el árbitro acepte el encargo, prorrogable de forma justificada por única vez, por tres meses más, y podrá, en su caso, establecer condiciones para ejecutar su fallo", son conformes con la Constitución Política.
+II. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley, por no regular materias reservadas a la Ley Orgánica Constitucional.
+Santiago, 26 de junio de 2020.- María Angélica Barriga Meza, Secretaria.
