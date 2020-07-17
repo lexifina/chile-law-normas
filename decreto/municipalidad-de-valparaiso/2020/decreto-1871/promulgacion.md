@@ -1,0 +1,2 @@
+Publíquese, anótese y comuníquese.- Jorge Sharp Fajardo, Alcalde.- Mariella Valdés Ávila, Secretaria Municipal.
+Lo que comunico a usted para su conocimiento y fines pertinentes.- Saluda a usted, Secretaria.
