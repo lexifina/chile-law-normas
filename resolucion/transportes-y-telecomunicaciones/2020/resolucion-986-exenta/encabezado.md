@@ -1,0 +1,12 @@
+ACTUALIZA PROCEDIMIENTO QUE DEFINE Y ESTABLECE CONFORMACIÓN Y FUNCIONAMIENTO DEL CONSEJO DE LA SOCIEDAD CIVIL DE LA SUBSECRETARÍA DE TELECOMUNICACIONES
+Núm. 986 exenta.- Santiago, 11 de junio de 2020.
+Vistos:
+Lo dispuesto en los artículos 6º y 7º de la Constitución Política del Estado; en el DFL Nº 1/19.653, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en los decretos con fuerza de ley Nº 343 y Nº 279, de 1953 y 1960, respectivamente, ambos del Ministerio de Hacienda; en el decreto ley Nº 1.028, de 1975, que precisa las atribuciones y deberes de los Subsecretarios; el decreto ley Nº 1.762, de 1977, que crea la Subsecretaría de Telecomunicaciones; la ley Nº 20.285 sobre Acceso a la Información Pública; la ley Nº 20.500, de 2011, sobre Asociaciones y Participación Ciudadana en la Gestión Pública; la resolución exenta Nº 7.212, de 2011, que Define y Establece Procedimiento que Conformará Consejos de la Sociedad Civil de la Subsecretaría de Telecomunicaciones; el Instructivo Presidencial Nº 007 de 06.08.2014 para la Participación Ciudadana en la Gestión Pública; el decreto exento Nº 1.053, de 06.02.2015, del Ministerio de Transportes y Telecomunicaciones , que Aprueba la Norma General de Participación Ciudadana del Ministerio de Transportes y Telecomunicaciones; y la resolución Nº 7, de 2019, de la Contraloría General de la República que fija norma sobre la exención del trámite de toma de razón.
+Considerando:
+1. Que el Estado reconoce a las personas el derecho a participar en sus políticas, planes, programas y acciones;
+2. Que los órganos de la Administración del Estado deben establecer Consejos de la Sociedad Civil;
+3. Que de acuerdo a lo establecido en la resolución exenta Nº 7.212, de diciembre de 2011, la Subsecretaría definió y estableció el procedimiento para conformar los Consejos de la Sociedad Civil, en adelante Cosoc;
+4. Que el año 2015, el Ministerio de Transportes y Telecomunicaciones, aprobó una nueva Norma General de Participación Ciudadana;
+5. Que corresponde a la Subsecretaría, actualizar el procedimiento que define y establece conformación del Consejo de la Sociedad Civil de la Subsecretaría de Telecomunicaciones; en adelante Subtel;
+Resuelvo:
+Actualícese el procedimiento que define y establece la conformación y funcionamiento del Consejo de la Sociedad Civil, de la Subsecretaría de Telecomunicaciones.
