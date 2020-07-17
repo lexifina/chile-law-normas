@@ -1,0 +1,1 @@
+Tercero: Notifíquese conforme lo dispuesto en el artículo 48 letras a) y b) de la ley N° 19.880, mediante la publicación de esta en el Diario Oficial, sin perjuicio que, excepcionalmente, esta resolución entrará en vigencia el 17 de julio de este año.
