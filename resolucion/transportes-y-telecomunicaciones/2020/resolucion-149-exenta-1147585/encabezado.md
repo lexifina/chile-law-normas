@@ -1,0 +1,12 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN TRAMO DE LA VÍA QUE INDICA DE LA COMUNA DE COPIAPÓ
+Núm. 149 exenta.- Copiapó, 22 de junio de 2020.
+Visto:
+Lo dispuesto en la ley N° 18.059; los artículos 107 y 113 del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones N° 39, de 1992, y N° 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; la solicitud de prohibición de circulación de vehículos, de fecha 15 de junio de 2020, de la empresa Constructora de Pavimentos Asfálticos Bitumix S.A.; la resolución N° 7, de 2019, de la Contraloría General de la República, y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante solicitud ingresada en esta Secretaría Regional Ministerial, con fecha 15 de junio de 2020, la empresa Constructora de Pavimentos Asfálticos Bitumix S.A. solicitó a esta autoridad, en el contexto de las obras "Camino básico por conservación, Ruta C-382, Cruce Ruta 5 (enlace Nantoco) Km. 0,00 Cruce Ruta C-370, Km. 38,00, Provincia de Copiapó, Región de Atacama", la prohibición de circulación de todo tipo de vehículos motorizados, en el tramo de la vía que se señala en resuelvo N° 1.
+2.- Que, esta Secretaría Regional Ministerial, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular.
+3.- Que, el DFL N° 1, de 2007, citado en vistos, señala en sus artículos N° 107 y N° 113, inciso primero, respectivamente, que:
+"Los conductores tienen derecho a transitar en sus vehículos por las vías públicas, salvo las excepciones que establece esta ley y las medidas que, en contrario y en casos especiales, adopte la autoridad competente.".
+"El Ministerio de Transportes y Telecomunicaciones podrá prohibir, por causa justificada, la circulación de todo vehículo o de tipos específicos de éstos, por determinadas vías públicas. Esta facultad será ejercitada de oficio o a petición de las municipalidades o de la Dirección de Vialidad, según corresponda.".
+4.- Que, en consecuencia, existe una causa justificada en los términos del artículo 113, del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo.
+Resuelvo:
