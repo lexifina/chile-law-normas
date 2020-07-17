@@ -1,0 +1,13 @@
+Modifícase la resolución exenta Nº 5.077 de 2011, de la Subsecretaría de Telecomunicaciones , que Define materias de interés y estableció procedimiento de Consulta Ciudadana, conforme se indica a continuación:
+1.- Reemplácese el texto del Artículo 3º por el siguiente: "Las Consultas se realizarán de manera informada, pluralista y representativa. Las opiniones recogidas serán publicadas de manera íntegra en el portal de la Subsecretaría y evaluadas y ponderadas por la Subsecretaría en su conjunto y con los demás antecedentes tenidos a la vista, pero no serán vinculantes.".
+2.- Reemplácese el texto del Artículo 7º por el siguiente: "En dicha Ventanilla se podrán encontrar, de acuerdo a la metodología de cada consulta en particular, los antecedentes de contexto de la misma, que podrán consistir en alguno o varios de los siguientes:
+a) Borrador normativo o documento de propuesta de la autoridad, en su caso.
+b) Resumen del tema de interés.
+c) Las razones del por qué el tema es puesto a discusión.
+d) Consultas generales y/o específicas sobre las que se considere relevante obtener la opinión de los participantes.
+e) Cualquier otro que se estime pertinente para el objetivo de la consulta.
+En la Ventanilla, también de acuerdo a la metodología de cada consulta en particular, se contendrá uno o varios espacios para poder opinar, proponer y efectuar sugerencias sobre el tema en discusión, pudiendo efectuarse indicaciones de cara a la adecuada formulación de las mismas.".
+3.- Reemplácese el texto del artículo 8º por el siguiente: "Todos los interesados podrán participar en la Consulta, sean personas jurídicas o naturales, directamente en la Ventanilla de Opinión dispuesta para dichos fines, a contar de la fecha que al efecto disponga la resolución que convoque la Consulta, que se publicará en la página web de Subtel, y hasta la fecha dispuesta para el cierre de la misma.".
+4.- Reemplácese el texto del artículo 10º , por el siguiente: "La resolución que convoque la consulta establecerá la duración de la misma y el momento a partir del cual estará abierta la Ventanilla de Opinión.".
+5.- Reemplácese el texto del artículo 11º , por el siguiente: "El plazo en que la Ventanilla se mantendrá abierta será de 30 días corridos, plazo en el cual los interesados podrán hacer sus presentaciones. Sin embargo, para casos justificados, en los que la urgencia de la materia o la naturaleza de la consulta lo ameriten, se podrá mantener abierta la Ventanilla por un plazo inferior o superior, según se indique en la resolución que convoque la consulta.".
+6.- Elimínese el artículo 12º de la resolución.
