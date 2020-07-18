@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Ditab Chile SpA para la comercialización en el país del producto de tabaco de la marca Golden Virginia, en el formato señalado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
