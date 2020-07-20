@@ -1,0 +1,1 @@
+Quinto: La decisión del Consejo será notificada a los concesionarios interesados y comunicada a la Subsecretaría de Telecomunicaciones a fin de que ésta ejerza, cuando proceda, las potestades que legalmente le correspondan respecto de los permisionarios de los servicios limitados de televisión obligados.
