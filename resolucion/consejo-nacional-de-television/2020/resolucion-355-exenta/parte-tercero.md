@@ -1,0 +1,1 @@
+Tercero: El informe de la Subsecretaría será puesto en conocimiento de los concesionarios que hubieren presentado solicitudes de conformidad con el artículo 1º de esta resolución, por el plazo de 10 días hábiles, a fin de que formulen sus observaciones.
