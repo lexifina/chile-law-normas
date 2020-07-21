@@ -207,7 +207,7 @@ Nigella sativa Ranunculaceae
 Notocactus spp. Cactaceae
 Oenothera biennis
 Oenothera missouriensis
-Oenothera pallisa
+Oenothera pallida
 Oenothera speciosa Onagraceae
 Opuntia ficus indica Cactaceae
 Papaver nudicaule
