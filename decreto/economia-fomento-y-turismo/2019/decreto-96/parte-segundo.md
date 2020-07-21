@@ -1,0 +1,1 @@
+Artículo segundo: La designación señalada será por un período de dos años, a contar de la fecha del presente decreto. Se deja constancia que, por razones impostergables de buen servicio, la persona designada en el artículo anterior, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
