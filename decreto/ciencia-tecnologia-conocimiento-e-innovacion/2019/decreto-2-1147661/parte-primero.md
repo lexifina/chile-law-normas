@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 17 de octubre de 2019, a doña Olga Barbosa Prieto, cédula de identidad Nº 13.240.706-1, como Secretaria Regional Ministerial de la Región de Los Ríos, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
