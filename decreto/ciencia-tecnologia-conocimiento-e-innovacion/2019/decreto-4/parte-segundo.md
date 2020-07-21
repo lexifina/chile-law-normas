@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones a contar de la fecha de su nombramiento, sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el artículo 16 del decreto con fuerza de ley Nº29, de 2004, del Ministerio de Hacienda.
