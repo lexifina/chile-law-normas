@@ -5,7 +5,6 @@ Especie Familia
 Aristida adscensionis Poaceae
 Aster novae-angliae Asteraceae
 Baileya multiradiata Asteraceae
-Banksia spp. Protaceae
 Beaucarnea recurvata Liliaceae
 Centaurea moschata (Sin.:
 Amberboa moschata) Asteraceae
