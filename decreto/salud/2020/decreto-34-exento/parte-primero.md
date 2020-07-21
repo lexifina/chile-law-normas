@@ -1,0 +1,2 @@
+Primero: Modificase el decreto exento Nº 500, de 2012 de este Ministerio, que aprueba la Norma General Técnica Nº 136 que "Determina los Principios Activos contenidos en Productos Farmacéuticos que deben demostrar su Equivalencia Terapéutica y lista de productos farmacéuticos que sirven de referencia de los mismos", en el siguiente sentido:
+a) Fíjase como nuevos plazos para la demostración de equivalencia terapéutica de productos farmacéuticos registrados en Chile, contenidos en el decreto exento Nº 500 de 2012 de este Ministerio, los siguientes:
