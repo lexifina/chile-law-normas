@@ -1,0 +1,2 @@
+Artículo primero: Desígnese como representante de organismos o asociaciones no gubernamentales que tengan por objeto promover el desarrollo de las empresas de menor tamaño, para integrar el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, de acuerdo a lo establecido en el artículo cuarto letra h) de la ley Nº 20.416 y el artículo 3º letra h) del decreto supremo Nº 76, de 2010, del Ministerio de Economía, Fomento y Turismo , a don:
+- Aníbal Pinto Ferrada, cédula nacional de identidad Nº 10.521.504-5, Director Ejecutivo de la ONG Acción Emprendedora.
