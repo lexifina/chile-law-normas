@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Decisión de la Comisión de Libre Comercio del Tratado de Libre Comercio entre Chile y Estados Unidos que modifica el Anexo 4.1, suscrita entre las mismas Partes, en Washington, D.C., el 16 de octubre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
