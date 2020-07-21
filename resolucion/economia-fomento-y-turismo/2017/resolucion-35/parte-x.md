@@ -1,5 +1,5 @@
 1° Ejecútase el acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la sesión N° 4/2017, de 14 de febrero de 2017, que aprobó las modificaciones al instrumento "Programas de Formación para la Competitividad - PFC".
-2° Déjanse sin efecto los numerales 2° y II de las resoluciones (A) N° 24, de 2015 y (E) N° 1.363, de 2016 , respectivamente, ambas del Gerente de Desarrollo Competitivo, que aprobó y modificó el instrumento señalado en numeral precedente.
+2° Déjanse sin efecto los numerales 2° y II de las resoluciones (A) N° 24, de 2015 y (E) N° 1.363, de 2016, respectivamente, ambas del Gerente de Desarrollo Competitivo, que aprobó y modificó el instrumento señalado en numeral precedente.
 3° Apruébase, en su reemplazo, el siguiente Reglamento del instrumento "Programas de Formación para la Competitividad - PFC":
 PROGRAMAS DE FORMACIÓN PARA LA COMPETITIVIDAD - PFC
 1. OBJETIVO DEL INSTRUMENTO
@@ -18,6 +18,7 @@ Estos Proyectos podrán ser de tres categorías: Nacionales, Mesoregionales o Re
 Los PFC Nacionales son aquellos de alcance territorial nacional, en sectores económicos y/o plataformas habilitantes consideradas estratégicas para el país, ya sea por su cobertura nacional, su incipiente nivel de desarrollo, y/o alta concentración de actores. Se originan en la Gerencia de Desarrollo Competitivo, en adelante, indistintamente, denominada "GDC", y son supervisados por dicha Gerencia.
 Los PFC Mesoregionales son aquellos que tienen un alcance territorial que abarca a más de una región, en sectores económicos y/o plataformas habilitantes considerados estratégicos para el país. Se definen desde la Gerencia de Desarrollo Competitivo, a partir del interés de las regiones involucradas, y son supervisados por la misma Gerencia.
 Los PFC Regionales son aquellos que abordan sectores económicos y/o plataformas habilitantes considerados estratégicos por cada región del país. Tienen su origen y se supervisan por la Dirección Regional respectiva.
+En los casos en que sea el Consejo Directivo de un Comité de Desarrollo Productivo Regional, el órgano competente para conocer y decidir sobre los PFC Regionales -según lo dispuesto en el numeral 9 siguiente- las facultades entregadas a los Directores Regionales, corresponderán al Director Ejecutivo del mencionado Comité, y las referencias realizadas a Corfo en este Reglamento, deberán ser entendidas como realizadas a dicho Comité.
 4. PARTICIPANTES
 En la ejecución de los Programas se distinguen los siguientes participantes:
 a) Entidad Experta: Persona natural o jurídica que cumple con el perfil definido por CORFO, y es contratada/s por el Agente Operador Intermediario para ejecutar las actividades de Diagnóstico, Desarrollo de Competencias y/o Certificación de Competencias. Podrán actuar como tales, simultáneamente, en uno o más Programas.
@@ -61,18 +62,30 @@ El Gerente de Desarrollo Competitivo o el Director Regional, conforme la categor
 Los Agentes Operadores Intermediarios deberán presentar todos los antecedentes que permitan realizar la evaluación, según los criterios para la asignación de los PFC que se señalan a continuación.
 Los criterios para seleccionar a un Agente Operador Intermediario de un PFC son los siguientes:
 CRITERIOS PONDERACIÓN
-Experiencia Sectorial y de articulación y gestión de proyectos del
+Experiencia Sectorial y de
+articulación y gestión de
+proyectos del
 postulante.
-Se evaluará su experiencia en el sector y/o plataforma habilitante con 40%
-la cual se relaciona el Proyecto, así como su experiencia en
-articulación y gestión de programas relativos a capital humano.
+Se evaluará su experiencia 40%
+en el sector y/o plataforma
+habilitante con la cual se
+relaciona el Proyecto, así
+como su experiencia en
+articulación y gestión de
+programas relativos a capital
+humano.
 Presencia y/o cobertura del postulante.
-Se evaluará su presencia y/o cobertura actual en el área de influencia 30%
-del Proyecto, así como la ofrecida para el evento de ser seleccionado
-Experiencia del Jefe de Proyecto propuesto por el Agente
+Se evaluará su presencia y/o cobertura 30%
+actual en el área de influencia
+del Proyecto, así como la ofrecida
+para el evento de ser seleccionado
+Experiencia del Jefe de Proyecto
+propuesto por el Agente
 Operador Intermediario.
-Se evaluará la experiencia previa y dedicación del profesional que el 30%
-postulante designe como Jefe de Proyecto.
+Se evaluará la experiencia previa y 30%
+dedicación del profesional que el
+postulante designe como Jefe de
+Proyecto.
 La Evaluación se realizará de conformidad con los citados criterios, a los que se les asignará una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará asignando notas de números enteros.
 No podrán ser recomendados Agentes Operadores Intermediarios que obtengan una evaluación total inferior a 7, o aquellos que en uno o más de sus criterios obtengan una calificación inferior a 5.
 Esta fase termina con la total tramitación de la resolución del Gerente de Desarrollo Competitivo o del Director Regional, conforme la categoría del Proyecto, que selecciona al Agente Operador Intermediario y dispone la transferencia de los recursos.
@@ -99,7 +112,7 @@ La/las Entidad/es Experta/s deberá/n entregar el/los Informe/s de Avance, si é
 El Agente Operador Intermediario deberá entregar el/los Informe/s de Avance, si éstos le fueren exigibles, y el Informe Final a CORFO, de acuerdo a los plazos e instrucciones que imparta CORFO, en relación a los procedimientos.
 CORFO podrá poner término anticipado al Proyecto, por iniciativa propia o a solicitud del Agente Operador Intermediario, cuando advierta que no alcanzará los resultados esperados, o no pueda ejecutarse dentro de parámetros razonables.
 9. ASIGNACIÓN Y TRANSFERENCIAS DE FONDOS
-La aprobación de un Proyecto y la asignación de los recursos para los PFC Nacionales y Mesoregionales, le corresponderá al Comité de Asignación de Fondos - CAF, tratándose de los PFC Regionales, conocerá y resolverá el Comité de Asignación Zonal de Fondos - CAZ.
+La aprobación de un Proyecto y la asignación de los recursos para los PFC Nacionales y Mesoregionales, le corresponderá al "Comité de Asignación de Fondos - CAF". Tratándose de los PFC Regionales, conocerá y resolverá el "Comité de Asignación Zonal de Fondos - CAZ" que corresponda; salvo que los recursos disponibles para su financiamiento sean de origen regional, administrados por el "Comité de Desarrollo Productivo Regional - CDPR" respectivo, en cuyo caso, conocerá y decidirá sobre los PFC Regionales el Consejo Directivo del citado Comité.
 Respecto de los PFC Regionales, las resoluciones que ejecuten los Acuerdos que los aprueben y asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos Programas, serán dictadas por los Directores Regionales respectivos.
 Tratándose de los PFC Nacionales y Mesoregionales, las resoluciones que ejecuten los Acuerdos que los aprueben y le asignen sus recursos, así como en general todas aquellas que tengan relación directa con estos Programas, serán dictadas por el Gerente de Desarrollo Competitivo.
 Los Directores Regionales y el Gerente de Desarrollo Competitivo, según el PFC, tendrán facultades para modificarlos en todos aquellos aspectos que no sean sustanciales.
