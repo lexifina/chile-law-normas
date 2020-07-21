@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 17 de enero de 2020, a doña Margarita Kam-Lem Lay Remolcoi, cédula de identidad Nº11.611.953-6, Licenciada en Ciencias Biológicas, como Secretaria Regional Ministerial de la Región de Antofagasta, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
