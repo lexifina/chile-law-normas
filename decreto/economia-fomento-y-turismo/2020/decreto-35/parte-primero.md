@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 9 de junio de 2020, la renuncia voluntaria presentada por doña Mónica Beatriz Zalaquett Said, cédula nacional de identidad Nº 6.978.402-K, a su cargo de Subsecretaria de Turismo, planta de Directivos, grado "C", de la Escala Única de Remuneraciones, de la planta de personal de la Subsecretaría de Turismo.
