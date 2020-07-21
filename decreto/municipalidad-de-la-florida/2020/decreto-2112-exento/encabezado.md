@@ -1,0 +1,3 @@
+EXTRACTO DE DECRETO Nº 2.112 EXENTO, DE 13.07.2020
+Vistos: El decreto exento Nº 4.292, de 16.10.19; el Informe Nº 469-/2020 de 08.07.20 de la DOM; el Ordinario Nº 565 de 08.07.20 de la Dirección Jurídica; la Ordenanza Nº 1, Ordenanza Nº 46 y sus modificaciones posteriores, y la Ordenanza Nº 103, todas de la Municipalidad de La Florida; Ordenanza General de Urbanismo y Construcciones; el decreto ley Nº 3.063, de 1979, Refundido y Sistematizado por decreto supremo Nº 2.385, de 1996, del Ministerio del Interior; decreto Nº 146, de 20.03.2018, que nombra a doña Janett Fernández Pizarro como Administradora Municipal, en concordancia con lo dispuesto en el Reglamento Nº 83, de 18.02.13; y en general, la ley Nº 19.880; ley Nº 18.695, y la ley Nº 18.575.
+Decreto:
