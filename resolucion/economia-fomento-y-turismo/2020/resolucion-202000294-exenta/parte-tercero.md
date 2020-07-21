@@ -1,0 +1,1 @@
+Artículo tercero: Para la circulación del vehículo singularizado en la presente resolución durante días sábado en la tarde, domingo y festivos, se deberá contar con la autorización establecida, en conformidad a lo prescrito en el artículo 1º del DL Nº 799, de 1974, del Ministerio del Interior,
