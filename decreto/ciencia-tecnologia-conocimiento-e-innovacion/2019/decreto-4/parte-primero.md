@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 28 de noviembre de 2019, a doña Pamela Alejandra Santibáñez Ávila, cédula de identidad Nº15.291.180-7, Bióloga Marina, como Secretaria Regional Ministerial de la Región de Magallanes y la Antártica Chilena, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
