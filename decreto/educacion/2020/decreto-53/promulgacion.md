@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Raúl Figueroa Salas, Ministro de Educación.
+Lo que transcribo a Ud. para su conocimierno.- Juan Eduardo Vargas Duhart, Subsecretario de Educación Superior.
