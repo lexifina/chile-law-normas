@@ -1,0 +1,1 @@
+Artículo 3° transitorio. El precio máximo de venta de las viviendas, indicado en el numeral ii) de la letra a) del artículo 7° del Reglamento que se modifica por este decreto, solo se podrá aplicar a viviendas de proyectos seleccionados en llamados realizados con posterioridad a la fecha de publicación del presente instrumento en el Diario Oficial.
