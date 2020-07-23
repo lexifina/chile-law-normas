@@ -1,0 +1,4 @@
+1. Desígnese en Comisión de Servicio, entre los días 12 y 16 de diciembre, ambos inclusive, de 2019, considerando los traslados aéreos, a doña Cecilia Roxana Pérez Jara, cédula nacional de identidad Nº 8.662.347-1, Titular, Ministra del Deporte, grado B, en Ft. Lauderdale, Estados Unidos, con el motivo de participar en el 4to Simposio de Mejores Prácticas de las Américas.
+2. Declárese que la persona en referencia continúa percibiendo la totalidad de sus remuneraciones en moneda nacional, las que se deducirán del presupuesto del Ministerio del Deporte.
+3. Déjase establecido que los gastos por concepto de alojamiento, alimentación y traslados, serán financiados por Panam Sports, y los gastos de pasajes aéreos serán de cargo del Comité Olímpico de Chile.
+4. Déjase constancia que, por razones impostergables de buen servicio, la presente comisión deberá iniciarse en la fecha antes señalada, sin esperar la total tramitación del presente decreto afecto.
