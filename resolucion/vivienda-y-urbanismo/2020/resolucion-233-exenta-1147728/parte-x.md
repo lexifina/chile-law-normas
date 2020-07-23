@@ -1,0 +1,3 @@
+1. Declárese coma admisible las propuestas presentadas por las comunas de: Chillán Viejo, Coelemu, Ninhue, Ñiquén, Pemuco, Portezuelo, Quillón, Ranquil, San Carlos, San Fabián y San Nicolás.
+2. Declárese como elegibles las propuestas presentadas por las comunas de: Ninhue, Portezuelo, Quillon, Ranquil, San Carlos, San Fabián y San Nicolás.
+3. Declárese como seleccionada la propuesta presentada por la comuna de Portezuelo, localidad Portezuelo, para la intervención del Programa para Pequeñas Localidades, normado por el DS Nº 39 (V. y U.) de 2015, conforme a los considerandos 2º, 3 º y 4º de la presente resolución.
