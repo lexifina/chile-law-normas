@@ -1,0 +1,1 @@
+Artículo 4° transitorio. Las obligaciones y prohibiciones señaladas en el artículo 30° del Reglamento que se modifica por este decreto, regirán para las viviendas de proyectos seleccionados en llamados efectuados con posterioridad a la publicación del presente instrumento en el Diario Oficial.
