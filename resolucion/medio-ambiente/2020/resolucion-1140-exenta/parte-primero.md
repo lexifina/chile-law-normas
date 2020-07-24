@@ -1,0 +1,1 @@
+Primero. Conferir un nuevo plazo a los titulares afectos a la Res. Ex. Nº1.574/2019 SMA, para la implementación de la conexión en línea de CEMS con los sistemas de esta Superintendencia, en los términos exigidos en dicho acto.
