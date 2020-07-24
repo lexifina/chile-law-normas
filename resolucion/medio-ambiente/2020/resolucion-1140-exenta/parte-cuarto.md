@@ -1,0 +1,1 @@
+Cuarto. Tener presente que el incumplimiento de las instrucciones dictadas por la Superintendencia del Medio Ambiente, dirigidas a los sujetos fiscalizados, constituye una infracción, según señala el literal e) del artículo 35 de la LOSMA.

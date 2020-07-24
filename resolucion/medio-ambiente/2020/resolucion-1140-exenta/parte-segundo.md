@@ -1,0 +1,1 @@
+Segundo. Plazo. Se confiere un plazo adicional de tres (3) meses para el cumplimiento de esta obligación, debiendo verificarse la implementación y operatividad de la conexión en línea de los CEMS con los Sistemas de la SMA, hasta el 30 de septiembre de 2020.
