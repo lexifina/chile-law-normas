@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Ignacio Briones Rojas, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto Nº 56, de 27 de diciembre de 2019.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de la División Jurídica, Ministerio de Salud.
