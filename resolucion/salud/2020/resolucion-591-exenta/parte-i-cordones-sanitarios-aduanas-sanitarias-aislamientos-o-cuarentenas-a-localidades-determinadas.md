@@ -1,0 +1,6 @@
+I. Cordones sanitarios, aduanas sanitarias, aislamientos o cuarentenas a localidades determinadas.
+1. Déjase constancia que, en materia de cordones sanitarios, aduanas sanitarias, y aislamientos o cuarentenas a localidades determinadas, deberá estarse a lo dispuesto en las resoluciones sobre la materia que han sido dictadas por el Ministro de Salud o aquellas que se dicten en lo sucesivo.
+2. Sin perjuicio de lo dispuesto precedentemente, instrúyase a las Secretarías Regionales Ministeriales de Salud del país la instalación de aduanas sanitarias y realización de controles sanitarios en todos aquellos puntos de entrada al país, además de puertos, aeropuertos y terminales de buses que se encuentren en su región.
+3. Las aduanas sanitarias entregarán y controlarán los pasaportes sanitarios. La conservación y exhibición a la autoridad competente del pasaporte sanitario será obligatorio para las personas a quienes se les entregue, sea de forma física o digital.
+La autoridad sanitaria podrá limitar el desplazamiento a través de una aduana sanitaria cuando las condiciones sanitarias de la persona así lo hagan aconsejable.
+Asimismo, en las aduanas sanitarias se verificará el cumplimiento de las medidas dispuestas en esta resolución, en particular aquellas que dicen relación con las cuarentenas o aislamientos que deben cumplir determinadas personas.
