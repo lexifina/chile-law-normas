@@ -1,0 +1,4 @@
+II. Paso 1: Cuarentena
+56. A las localidades que estén en cuarentena se les aplicarán las medidas dispuestas en el Capítulo I de esta resolución, además de las cuarentenas determinadas por la autoridad sanitaria a dicha localidad.
+57. Exceptúase de la obligación de cumplir cuarentena establecida en una determinada localidad, a las personas que se encuentren en las circunstancias que se señalan en el Instructivo para permisos de desplazamiento del que trata el Oficio Ordinario Nº 17.811, del 24 de julio de 2020, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Dicho instructivo contempla, además, las formas y condiciones para la obtención de los permisos de desplazamiento por parte de las personas exceptuadas del cumplimiento de la medida de aislamiento o cuarentena.
