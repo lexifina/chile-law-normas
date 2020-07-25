@@ -1,0 +1,5 @@
+1.- Modifícase la resolución exenta N° 176, de 28 de enero de 1999 , publicada en el Diario Oficial de 8 de febrero de 1999, que aprobó el Arancel del Régimen de Prestaciones de Salud del Libro II del DFL N° 01/2005 del Ministerio de Salud, con el objeto de agregar prestaciones, según se describe a continuación.
+En Modalidad Libre Elección
+. Incorpórese las siguientes tres prestaciones asociadas a Programa Saludable-Mente, al arancel 2020 en nivel único (valores en $ 2020)
+2.- La presente resolución entrará en vigencia conjuntamente con el decreto supremo que establece el Programa Saludable-Mente y mientras rija el Estado de Alerta Sanitaria contenido en el decreto supremo N° 4, de 2020, del Ministerio de Salud .
+3.- El Fondo Nacional de Salud pondrá a disposición de los usuarios (prestadores públicos y privados, beneficiarios, entidades en general), el Arancel del Régimen de Prestaciones de Salud del Libro II del DFL N° 01/2005 Modalidad de Atención de Libre Elección e Institucional actualizado, con todas las modificaciones que la presente resolución le introduce y con sus valores en pesos, a través de su página web "www.fonasa.cl".
