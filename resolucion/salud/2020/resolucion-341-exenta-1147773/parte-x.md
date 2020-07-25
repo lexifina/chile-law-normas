@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución exenta N° 272, de 19 de mayo de 2020, publicada en el Diario Oficial de 16 de junio de 2020 , que Modifica la Resolución N° 176, de 1999, del Ministerio de Salud, que Aprueba el Arancel de Prestaciones de Salud del Libro II del DFL 01/2005, del Ministerio de Salud.
