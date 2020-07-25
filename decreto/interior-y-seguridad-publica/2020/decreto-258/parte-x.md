@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Subsecretario de Desarrollo Regional y Administrativo, a don Juan Manuel Masferrer Vidal, RUN N° 13.947.598-4, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
