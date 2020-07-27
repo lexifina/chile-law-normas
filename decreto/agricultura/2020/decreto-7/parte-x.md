@@ -1,0 +1,2 @@
+1.- Acéptese a contar del día 8 de junio de 2020, la renuncia presentada por don Juan Vicente Barrientos Espinoza, cédula de identidad Nº 13.735.778-K, a su cargo de Secretario Regional Ministerial de Agricultura, Región de Los Lagos, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2.- Déjese establecido que don Juan Vicente Barrientos Espinoza no se encuentra sometido a Sumario Administrativo.
