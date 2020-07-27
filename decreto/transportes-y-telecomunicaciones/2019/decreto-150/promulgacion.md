@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- José Luis Domínguez Covarrubias, Ministro de Transportes y Telecomunicaciones Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Pamela Gidi Masías, Subsecretaria de Telecomunicaciones.
