@@ -1,0 +1,1 @@
+Artículo 1°.- Apruébase el siguiente decreto supremo que precisa las características de los bienes de capital y proyectos de inversión para efectos de la exención del Impuesto al Valor Agregado establecida en el artículo 12, letra B, N° 10 del decreto ley N° 825, de 1974, y regula la forma y procedimiento para solicitar dicha exención:
