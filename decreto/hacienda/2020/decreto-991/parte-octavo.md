@@ -1,0 +1,1 @@
+Artículo octavo. Para la verificación del cumplimiento de los requisitos que hacen procedente la exención establecida en el artículo 12, letra B, N° 10 del decreto ley N° 825, de 1974, el Ministerio de Hacienda podrá solicitar informes u opiniones a otros órganos del Estado.
