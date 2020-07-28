@@ -1,0 +1,1 @@
+Artículo primero: Desígnase como integrante del Consejo del Arte y la Industria Audiovisual a doña Luz Croxatto Díaz, RUN N°7.672.309-5, como representante de los(as) guionistas, en conformidad con lo dispuesto en el artículo 5°, letra m) de la ley N° 19.981, sobre Fomento Audiovisual.
