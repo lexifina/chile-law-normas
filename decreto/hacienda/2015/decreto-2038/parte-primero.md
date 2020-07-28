@@ -1,1 +1,0 @@
-Artículo primero. Podrán solicitar la exención establecida en el artículo 12, letra B, Nº 10 del decreto ley Nº 825, de 1974, los inversionistas, sean estos establecidos, residentes o domiciliados en el país o aquellos que califiquen como inversionistas extranjeros conforme a lo establecido en el artículo 3º de la ley Nº 20.848, y las empresas receptoras de inversión extranjera.
