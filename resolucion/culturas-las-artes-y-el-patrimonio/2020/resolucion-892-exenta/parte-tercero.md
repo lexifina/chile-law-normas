@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que según consta en declaración jurada adjunta, la persona designada en el artículo primero no tiene la calidad de funcionaria pública por lo que goza del derecho de percibir dieta y viáticos, según corresponda, y mientras persista en dicha calidad, de conformidad a lo dispuesto en el artículo 10 de la ley N° 21.045.

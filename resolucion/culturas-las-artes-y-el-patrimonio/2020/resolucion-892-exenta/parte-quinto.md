@@ -1,0 +1,1 @@
+Artículo quinto: Cúmplase por la persona individualizada en el artículo primero con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio conforme la normativa vigente. Asimismo, verifíquese por el Departamento de Gestión y Desarrollo de las Personas que la referida persona haya cumplido con dicha obligación cuando concluyó su primer periodo.
