@@ -1,1 +1,0 @@
-Artículo décimo segundo. El Ministerio de Hacienda deberá enviar al Servicio de Impuestos Internos y al Servicio Nacional de Aduanas, copia de la resolución que otorgue la exención y de los antecedentes presentados por el contribuyente, dentro del plazo de veinte días corridos contado desde la emisión de la referida resolución.

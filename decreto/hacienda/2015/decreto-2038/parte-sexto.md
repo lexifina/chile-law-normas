@@ -1,1 +1,0 @@
-Artículo sexto. En el caso de los receptores de inversión extranjera y del inversionista extranjero propiamente tal, conforme lo establecido en el artículo 3º de la ley Nº 20.848, deberán acompañar a la solicitud, el certificado de inversionista extranjero del artículo 4º de dicha ley, emitido por la Agencia de Promoción de la Inversión Extranjera.
