@@ -1,0 +1,2 @@
+Anótese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alberto Espina Otero, Ministro de Defensa Nacional.
+Lo que transcribo para su conocimiento.- Carolina López Galdames, Jefa División Jurídica, Subsecretaría de Defensa.
