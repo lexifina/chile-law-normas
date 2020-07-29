@@ -1,0 +1,3 @@
+1. Desígnase, a contar del 25 de mayo de 2020, a don Jorge Cristián Rodríguez Cabello, Cédula Nacional de Identidad Nº 10.534.458-9, como Consejero del Consejo Fiscal Autónomo, por un periodo de cinco años.
+2. Establézcase que la presente designación, corresponde a la reelección en el cargo de Consejero del Consejo Fiscal Autónomo, así establecida en el decreto supremo Nº 559, de 17 de mayo de 2019, del Ministerio de Hacienda, en conformidad con lo dispuesto en el inciso 2 del artículo 3 de la ley Nº 21.148.
+3. Determínase que por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones a contar desde la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
