@@ -1,0 +1,1 @@
+Suspéndase el otorgamiento de la Beca Presidente de la República, para un graduado civil del programa de "Magíster", de la Academia Nacional de Estudios Políticos y Estratégicos, para el año 2020, atendida la pandemia del virus COVID-19.
