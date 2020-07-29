@@ -1,0 +1,2 @@
+Por resolución exenta número 1.377, de fecha 15 de julio de 2020, de este Servicio, se suspendió el funcionamiento del Comité de Gestión de los Planes Generales de Administración de las Reservas Marinas de la Dirección Nacional y de los Comités Consultivos y de Administración de las reservas marinas La Rinconada, Isla Chañaral e Islas Choros y Damas.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
