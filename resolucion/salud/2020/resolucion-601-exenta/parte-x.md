@@ -1,0 +1,2 @@
+1. Rectifíquese el párrafo tercero del numeral 2) de la resolución exenta Nº 593, de 2020, del Ministerio de Salud , reemplazando la primera vez que se menciona el guarismo "22:00" por "05:00", siendo, en consecuencia, su texto definitivo el siguiente:
+"La medida establecida en este numeral empezará a regir a las 05:00 horas del día 28 de julio de 2020, a excepción de las comunas de La Serena, Coquimbo y Puerto Montt, para las que regirá desde las 22:00 horas del día 29 de julio de 2020."
