@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 12 de junio de 2020, a don José Luis Uriarte Campos, cédula de identidad Nº 13.273.200-0, en el cargo de Subsecretario de Turismo, quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente acto.
