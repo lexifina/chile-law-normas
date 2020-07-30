@@ -1,0 +1,1 @@
+3. Anótese y comuníquese a Alcaldía, Administración Municipal, Asesoría Jurídica, Control, Dirección de Obras, Secretaría Municipal, Dirección de Desarrollo Comunitario, Dirección de Aseo, Ornato y Medio Ambiente, Secretaría Comunal de Planificación y al Departamento de Asesoría Urbana.- Jaime Romero Álvarez, Alcalde (S).- José Luis Quelempan Marileo, Secretario Municipal (S).
