@@ -10,7 +10,7 @@ iv. La comuna de Ñuñoa
 v. La comuna de La Reina
 vi. La comuna de Colina
 vii. La comuna de Til Til
-Déjese constancia que las localidades señaladas precedentemente entrarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud . En consecuencia, se deja constancia que se mantendrán en cuarentena los días sábados, domingos y festivos, aplicándose las medidas dispuestas en dicha resolución.
+Déjese constancia que las localidades señaladas precedentemente entrarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud. En consecuencia, se deja constancia que se mantendrán en cuarentena los días sábados, domingos y festivos, aplicándose las medidas dispuestas en dicha resolución.
 2. Dispóngase que todos los habitantes de las siguientes localidades deben permanecer en aislamiento o cuarentena, es decir, en sus domicilios habituales:
 a. Región de Atacama
 i. La comuna de Copiapó
@@ -25,10 +25,10 @@ i. La Comuna de Isla de Maipo
 e. Región de Los Lagos
 i. La comuna de Puerto Montt
 En consecuencia, las localidades señaladas anteriormente entrarán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
-La medida establecida en este numeral empezará a regir a las 22:00 horas del día 28 de julio de 2020, a excepción de las comunas de La Serena, Coquimbo y Puerto Montt, para las que regirá desde las 22:00 horas del día 29 de julio de 2020.
+La medida establecida en este numeral empezará a regir a las 05:00 horas del día 28 de julio de 2020, a excepción de las comunas de La Serena, Coquimbo y Puerto Montt, para las que regirá desde las 22:00 horas del día 29 de julio de 2020.
 La medida dispuesta en este numeral regirá de manera indefinida hasta que la situación epidemiológica así lo haga aconsejable.
 3. Dispóngase que la Región de la Araucanía entrará, a contar de las 05:00 horas del día 28 de julio de 2020, en el "Paso 4: Apertura Inicial" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
-4. Déjase constancia que, en lo que no se ha modificado por esta resolución, sigue plenamente vigente lo dispuesto en la resolución exenta Nº 575, de 2020, del Ministerio de Salud .
+4. Déjase constancia que, en lo que no se ha modificado por esta resolución, sigue plenamente vigente lo dispuesto en la resolución exenta Nº 575, de 2020, del Ministerio de Salud.
 5. Déjase constancia que lo dispuesto en el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, será aplicable a las localidades del país, las cuales se encuentran en el Paso que se indica a continuación:
 .
 .
