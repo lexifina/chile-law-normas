@@ -1,5 +1,5 @@
 1º Ejecútase el Acuerdo de Consejo N° 3.041, de 2019, que "Modifica Acuerdo de Consejo N° 2.042, de 1999, modificado por Acuerdos de Consejo N° 2.450, de 2007, N° 2.617, de 2010 y N° 2.784, de 2013, sobre "Comité Ejecutivo de Créditos - CEC", de Corfo".
-2° Modifícase la resolución (A) N° 13, de 2014, de Corfo , que fijó el nuevo texto refundido del Reglamento de "Comités de Créditos de la Corporación de Fomento de la Producción", en el sentido de incorporar los siguientes párrafos quinto, sexto y séptimo, al numeral 3° de la letra A, del Resuelvo 3°:
+2° Modifícase la Resolución (A) Nº 57, de 2014 , de Corfo, que fijó el nuevo texto refundido del Reglamento de "Comités de Créditos de la Corporación de Fomento de la Producción", en el sentido de incorporar los siguientes párrafos quinto, sexto y séptimo, al numeral 3° de la letra A, del Resuelvo 3°:
 "El Comité Ejecutivo de Créditos tendrá un Secretario de Actas, función que será desempeñada por un funcionario designado por el Fiscal de Corfo.
 Le corresponderá al Secretario de Actas citar y asistir a las sesiones; certificar la asistencia a éstas de sus miembros; levantar Actas de las mismas; y certificar los Acuerdos que se adopten en dichas sesiones.
 Reemplazará al Secretario de Actas en el desempeño de las funciones indicadas el funcionario que designe al efecto el Fiscal de Corfo".
