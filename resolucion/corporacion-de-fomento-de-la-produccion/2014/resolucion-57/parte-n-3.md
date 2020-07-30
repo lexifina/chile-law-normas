@@ -4,13 +4,13 @@ COMITÉS DE CRÉDITOS DE CORFO
 A. COMITÉ EJECUTIVO DE CRÉDITOS.
 1º. Créase el Comité Ejecutivo de Créditos, en el que se delegan las facultades señaladas en el artículo 4º del numeral 3º de esta resolución.
 2º. El Comité Ejecutivo de Créditos, en adelante también "el Comité" o "CEC", estará constituido por:
-a) Gerente Corporativo
-b) Gerente Legal
-c) Gerente de Inversión y Financiamiento
+a) Gerente de Asuntos Corporativos.
+b) Fiscal.
+c) Gerente General
 d) Gerente de Administración y Finanzas
 e) Gerente de Emprendimiento
 En caso de ausencia, impedimento u otro motivo que afecte a quienes se refieren las letras precedentes, éstos serán reemplazados por las personas a quienes corresponda subrogar en el cargo, de conformidad a los órdenes de subrogación establecidos por la Corporación.
-3º. El Comité será presidido por el Gerente Corporativo y, en caso de ausencia de éste, por el miembro que el Comité designe de entre sus integrantes.
+3º. El Comité será presidido por el Gerente de Asuntos Corporativos y, en caso de ausencia de éste, por el miembro que el Comité designe de entre sus integrantes.
 El quórum será de tres de sus miembros.
 Sus acuerdos se adoptarán por simple mayoría de los miembros presentes.
 Los empates serán resueltos por quien presida la sesión.
