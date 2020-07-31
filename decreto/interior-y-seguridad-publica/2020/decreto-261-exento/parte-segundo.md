@@ -1,0 +1,1 @@
+Artículo segundo: El Manual Operativo que por este decreto se aprueba tendrá una vigencia de dos años, contados desde la entrada en vigencia del decreto Nº867, de 2017, del Ministerio del Interior y Seguridad Pública, debiendo Carabineros de Chile proponer un nuevo texto a la Subsecretaría del Interior, con seis meses de anticipación a su fecha de vencimiento.
