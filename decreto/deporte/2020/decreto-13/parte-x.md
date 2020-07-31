@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1° de marzo de 2020, de don Francisco Mauricio Zepeda Astudillo, cédula de identidad número 10.604.081-8, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Antofagasta, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
