@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1º de marzo de 2020, de don Rodrigo Orlando Bustamante Vásquez, cédula de identidad número 12.027.515-1, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Arica y Parinacota, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
