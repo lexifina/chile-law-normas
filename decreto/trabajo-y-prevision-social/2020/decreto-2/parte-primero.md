@@ -1,0 +1,1 @@
+Primero: Nómbrase, a contar del 11 de diciembre de 2019, a don Hugo Ortiz de Filippi, cédula nacional de identidad N° 3.685.751-K, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Ríos, grado 5 de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo, quien realizará sus funciones en la ciudad de Valdivia.
