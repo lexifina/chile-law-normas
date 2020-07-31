@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1° de marzo de 2020, de don Leonardo Alfredo Alfaro Leyton, cédula de identidad número 13.761.100-7, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Coquimbo, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
