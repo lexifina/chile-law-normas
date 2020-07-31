@@ -1,2 +1,0 @@
-Artículo único.- Autorízase el funcionamiento del Centro de Formación Técnica "Instituto de Capacitación Luis Alberto Vera" de Illapel, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media, en el área de servicios.
-Las carreras que imparta, los títulos que otorgue y las normas de promoción, evaluación y titulación se aprobarán por resolución exenta del Subsecretario de Educación Pública.
