@@ -1,4 +1,0 @@
-Por Decreto Exento N°. 315 de fecha 26 de noviembre de 1991 del Ministerio de Educación, se aprobó el plan y programas de estudio al Centro de Formación Técnica Instituto de Capacitación Luis Alberto Vera de Illapel, de la carrera y título técnico de nivel superior que se indica, para ser impartida a contar del año 1992, en la ciudad de Ilapel: Carrera: Programación de Computadores y Análisis de Sistemas.
-Título: Programador de Computadores (4 semestres).
-Técnico en Análisis de Sistemas (2 semestres adicionales). Por este mismo cuerpo legal, se aprobaron las modificaciones introducidas a contar del año 1991 al plan y programas de estudio de la carrera que se índica del Centro mencionado: Carrera: Administración de Empresas con mención en Personal o Finanzas o Computación.
-Título: Técnico en Administración de Empresas con mención en Personal o Finanzas o Computación.
