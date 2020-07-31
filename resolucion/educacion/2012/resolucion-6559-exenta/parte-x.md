@@ -1,1 +1,0 @@
-Por resolución exenta que se indica del Ministerio de Educación, se reemplazan a contar de agosto de 2012, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Luis Alberto Vera, que fueran aprobadas por resolución exenta de Educación Nº 882, de 5 de marzo de 2010.
