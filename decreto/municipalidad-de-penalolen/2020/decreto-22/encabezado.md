@@ -1,0 +1,11 @@
+APRUEBA MODIFICACIÓN DE LAS ORDENANZAS DE CONDICIONES GENERALES DE FIJACIÓN DE TARIFA DEL SERVICIO DE ASEO Y LA ORDENANZA QUE FIJA LA TARIFA DE ASEO PARA EL TRIENIO 2020 - 2022
+Peñalolén, 24 de julio de 2020.- Hoy se ha decretado lo siguiente:
+Núm. 22.
+Vistos:
+La ley Nº 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado se encuentra contenido en el DFL Nº 1, de 2006, del Ministerio del Interior; el decreto ley Nº 3.063, de 1979, de Rentas Municipales; el decreto supremo Nº 69, de 2006, del Ministerio de Economía, Fomento y Reconstrucción; el decreto Nº4, de fecha 5 de enero de 2020, del Ministerio de Salud , publicado con fecha 8 de febrero de 2020, que decreta alerta sanitaria por el período que se señala y otorga facultades extraordinarias que indica por emergencia de salud pública de importancia internacional (ESPII) por brote del nuevo coronavirus (2019-NCOV), y sus modificaciones; y los decretos supremos que decretaron estados de excepción constitucional de catástrofe, por calamidad pública, en el territorio chileno.
+Considerando:
+1. Que, los incisos tercero y cuarto del artículo 7º del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, facultan a los municipios a rebajar y eximir del pago de la tarifa anual por el servicio de aseo domiciliario a aquellos usuarios que lo ameriten en atención a sus condiciones socioeconómicas.
+2. Que, actualmente, el país en general y la comuna en particular, se encuentran atravesando por una pandemia internacional de coronavirus (Covid-19) que ha afectado gravemente el diario vivir de las personas, no solamente para proteger su salud, sino que, además y muy fuertemente, ha repercutido en la situación económica de las familias.
+3. Que, reconociendo aquella realidad y con la finalidad de aliviar la carga económica de una parte de la comunidad peñalolina, la presente ordenanza, para algunas personas, extiende el beneficio de exenciones al pago del servicio de aseo domiciliario y, para otras, le prorroga el plazo para pagarlo.
+4. Que, el Honorable Concejo Municipal, en Sesión Ordinaria Nº131/2020, celebrada con fecha 23 de julio de 2020, aprobó aquellas modificaciones.
+Decreto:
