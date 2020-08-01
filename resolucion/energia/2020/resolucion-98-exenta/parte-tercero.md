@@ -1,0 +1,1 @@
+Artículo tercero: Las disposiciones a que se refieren los artículos primero y segundo de la presente resolución tendrán una vigencia de cuatro meses a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
