@@ -1,0 +1,1 @@
+Artículo segundo: Verifíquese por el Departamento de Gestión y Desarrollo de las Personas que don Silvio Caiozzi García haya cumplido con la obligación legal de realizar la respectiva declaración de intereses y patrimonio, de conformidad a la normativa vigente.
