@@ -1,0 +1,1 @@
+Artículo tercero: Los peritos mensuradores que cesen como tales por no haber sido nominados en el presente decreto, se considerarán habilitados y en funciones, respecto de las concesiones mineras en trámite, cuyas operaciones de mensuras se hayan iniciado en el período 2019, y cuyas mensuras continúen hasta su término y aprobación técnica correspondiente.
