@@ -1,1 +1,0 @@
-Cuarto: Téngase presente, que el incumplimiento a la prohibición señalada precedentemente, dará lugar al inicio de los sumarios sanitarios que correspondan, de acuerdo a lo prescrito en el Libro Décimo del Código Sanitario.
