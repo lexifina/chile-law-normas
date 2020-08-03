@@ -1,0 +1,16 @@
+FIJA NORMA TÉCNICA DE LA LEY N° 21.046, QUE ESTABLECE LA OBLIGACIÓN DE UNA VELOCIDAD MÍNIMA GARANTIZADA DE ACCESO A INTERNET
+Núm. 1.251 exenta.- Santiago, 29 de julio de 2020.
+Vistos:
+a) La Ley N° 18.168 , General de Telecomunicaciones, modificada por la ley N° 21.046, en adelante la Ley;
+b) El decreto ley N° 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría;
+c) El decreto supremo N° 150, de 2019, del Ministerio de Transportes y Telecomunicaciones, Reglamento que Establece la Organización, Funcionamiento y Mecanismos de Licitación Pública del Organismo Técnico Independiente de la ley N° 21.046 y Regula las demás materias que indica;
+d) El decreto supremo N° 368, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que Regula las Características y Condiciones de la Neutralidad de la Red en el Servicio de Acceso a Internet, en adelante Reglamento de Neutralidad;
+e) La resolución exenta N° 3.729, de 2011, de la Subsecretaría, que Aprueba Protocolo para las Mediciones de Indicadores Establecidos en Reglamento que Regula las Características y Condiciones de la Neutralidad de la Red en el Servicio de Acceso a Internet, en adelante el Protocolo de Neutralidad;
+f) La consulta pública sobre normativa para ejecutar la ley N° 21.046, llevada a cabo entre los días 20 de marzo y 8 de abril de 2019;
+g) La resolución N° 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón, y
+Considerando:
+a) Que, para efectos del cumplimiento de la obligación impuesta en el artículo 24°K de la ley a los proveedores de acceso a internet de garantizar un porcentaje de las velocidades promedio de acceso ofrecidas a sus clientes, en los términos ahí establecidos, los primeros deben poner a disposición de estos últimos un sistema o aplicación que permita la medición de tales velocidades y parámetros técnicos asociados, con la finalidad de reclamar la reparación o restitución y la compensación por el tiempo de indisponibilidad o funcionamiento defectuoso del servicio, al amparo del artículo 28° bis de la ley;
+b) Que, una norma técnica establecerá las condiciones técnicas de operación y uso de dicho sistema o aplicación, explicitando aquellas variables que puedan afectar la correcta medición, tales como sesgos o mal uso, así como el procedimiento de cálculo de las velocidades promedio, en los distintos tramos horarios de mayor o menor congestión, y del porcentaje garantizado, considerando, entre otros parámetros, el comportamiento del tráfico en los distintos tramos horarios. Dicho sistema deberá entregar mediciones estadísticamente representativas del servicio que recibe un usuario en particular en un período determinado;
+c) Que, el porcentaje garantizado de las velocidades promedio de acceso ofrecidas y cuya medición ejecutará el correspondiente sistema o aplicación, deberá considerar los distintos tramos horarios de mayor y menor congestión, las conexiones tanto nacionales como internacionales y aquellas alámbricas e inalámbricas; y en uso de mis atribuciones legales,
+Resuelvo:
+Apruébase la siguiente normativa sobre las condiciones técnicas de operación y uso del sistema o aplicación previsto en el artículo 24°K de la ley y otros aspectos allí señalados.
