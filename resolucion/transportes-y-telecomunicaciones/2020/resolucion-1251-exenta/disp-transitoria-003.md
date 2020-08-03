@@ -1,0 +1,1 @@
+Artículo tercero.- Mientras no se defina lo previsto en el literal b) del artículo 2° de la presente norma de conformidad al mecanismo ahí señalado, el segmento correspondiente al horario alto o de mayor tráfico será determinado por la Subsecretaría mediante resolución, en base a la información que entreguen los ISPs, en concordancia con los datos contenidos en el STI u otra.
