@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Pamela Gidi Masías, Subsecretaria de Telecomunicaciones.
