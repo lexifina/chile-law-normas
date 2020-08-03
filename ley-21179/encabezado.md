@@ -1,0 +1,4 @@
+LEY NÚM. 21.179
+ESTABLECE NORMAS SOBRE ELABORACIÓN, DENOMINACIÓN Y ETIQUETADO DE PRODUCTOS LÁCTEOS O DERIVADOS DE LA LECHE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al proyecto de ley, originado en mociones refundidas de los diputados Javier Hernández Hernández, Ramón Barros Montero, Jaime Bellolio Avaria, Juan Antonio Coloma Álamos, Iván Flores García, Iván Norambuena Farías, José Pérez Arriagada, Alejandra Sepúlveda Orbenes, Fidel Espinoza Sandoval, Bernardo Berger Fett, Juan Luis Castro González, Marcos Ilabaca Cerda, Jorge Rathgeb Schifferli, René Saffirio Espinoza, Daniel Verdessi Belemmi, y Emilia Nuyado Ancapichún; de la senadora Carmen Gloria Aravena Acuña y del senador Manuel José Ossandón Irarrázabal, y del exdiputado David Sandoval Plaza,
+Proyecto de ley:
