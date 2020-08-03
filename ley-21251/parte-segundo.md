@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que represente la aplicación de esta ley durante el primer año presupuestario se financiará con cargo a los recursos provenientes de la partida presupuestaria Tesoro Público.
