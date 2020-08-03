@@ -1,0 +1,1 @@
+Declárase, a contar del día 13 de junio del presente, la vacancia del cargo de Secretario Regional Ministerial Agricultura de la Región de Antofagasta, por la no presentación de renuncia de don Gerardo Castro Cortés, RUT Nº 6.763.565-5, Planta Directivo, grado 5º de la Escala Única de Sueldos.
