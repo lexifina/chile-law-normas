@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el inciso cuarto del artículo 9º del decreto Nº 167, de 2016 , de los Ministerios de Transportes y Telecomunicaciones y Vivienda y Urbanismo, que "Reglamenta la forma y condiciones para garantizar la libre elección en la contratación y recepción de servicios de telecomunicaciones en loteos, edificaciones y copropiedad inmobiliaria", en adelante el Reglamento, en el siguiente sentido:
+Remplázase donde dice "30 días" por "90 días".
