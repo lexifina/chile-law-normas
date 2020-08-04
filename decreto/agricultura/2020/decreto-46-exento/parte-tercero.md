@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto el decreto exento Nº 8, de 2019, del Ministerio de Agricultura , que dispone orden de subrogación del Secretario/a Regional Ministerial de Agricultura de la Región del Maule.
