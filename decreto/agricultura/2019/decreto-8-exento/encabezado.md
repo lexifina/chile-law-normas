@@ -1,8 +1,0 @@
-DETERMINA NUEVO ORDEN DE SUBROGACIÓN DEL SECRETARIO/A REGIONAL MINISTERIAL DE AGRICULTURA DE LA REGIÓN DEL MAULE
-Núm. 8 exento.- Santiago, 15 de enero de 2019.
-Vistos:
-Lo dispuesto en los artículos 32º y 35º, de la Constitución Política de la República de Chile; el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.875, Orgánica Constitucional de Bases Generales de la Administración del Estado: El DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el DFL Nº 204, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura, que establece funciones y estructuras del Ministerio de Agricultura; el DFL Nº 29, de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre el Estatuto Administrativo; el DFL N° 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; oficio Ord. Nº 1038, de fecha 31 de diciembre de 2018, Secretaría Regional Ministerial de Agricultura, Región del Maule; la resolución Nº 10, de 2017, de la Contraloría General de la República.
-Considerando:
-1.- Que, mediante decreto exento Nº 383, de fecha 13 de agosto de 2010, del Ministerio de Agricultura, se determinó el orden de subrogación del Secretario/a Regional Ministerial de Agricultura de la Región del Maule.
-2.- Que, mediante oficio Ord Nº 1038, de fecha 31 de diciembre de 2018, la Secretaría Regional Ministerial de Agricultura de la Región del Maule ha propuesto modificar el orden de subrogación establecido en el decreto exento señalado en el párrafo precedente.
-Decreto:
