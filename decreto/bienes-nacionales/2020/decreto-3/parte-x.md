@@ -1,0 +1,4 @@
+1.- Desígnase a don Patricio Alejandro Escobar Neumann, RUN: 13.323.570-1, Ingeniero en Telecomunicaciones, en el cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4º EUR, de la Planta de Directivos, con residencia en la ciudad de Coyhaique, a contar del 30 de enero del año 2020.
+2.- Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente acto administrativo.
+3.- Asimismo, la persona antes señalada, tendrá derecho a percibir la asignación establecida en el artículo 19º de la ley Nº19.185 de 1992, del Ministerio de Hacienda.
+4.- El gasto que demande el presente nombramiento será con cargo a la asignación presupuestaria 21.01.001, del Presupuesto de la Subsecretaría de Bienes Nacionales, para el año 2020.
