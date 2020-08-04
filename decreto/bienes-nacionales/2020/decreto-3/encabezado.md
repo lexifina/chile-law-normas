@@ -1,0 +1,5 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO A PATRICIO ALEJANDRO ESCOBAR NEUMANN
+Núm. 3.- Santiago, 10 de febrero de 2020.
+Vistos:
+Lo dispuesto en el artículo 32º Nº10 de la Constitución Política de la República de Chile; la ley Nº19.548 que modifica la Planta del Personal del Ministerio de Bienes Nacionales; lo dispuesto en el DFL Nº29 del año 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834 de 1989, sobre Estatuto Administrativo; el artículo 61º y siguientes del DFL Nº1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el oficio Nº30, de fecha 20 de diciembre de 2019, del Intendente de la Región de Aysén del General Carlos Ibáñez del Campo; y la resolución Nº6 de 2019, de la Contraloría General de la República.
+Decreto:
