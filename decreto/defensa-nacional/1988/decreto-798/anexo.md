@@ -11,7 +11,7 @@ CAPITULO N° 1
 Definiciones
 1.1 Los términos de las unidades de medida que se empleen en las operaciones aéreas y terrestres de la aviación civil nacional, tendrán los significados siguientes:
 ACTUACIÓN HUMANA:
-Capacidades y limitaciones humanas que repercuten en la seguridad y eficiencia de las operaciones aeronáuticas.
+Capacidades y limitaciones humanas que repercuten en la seguridad operacional y eficiencia de las operaciones aeronáuticas.
 AMPERE (A):
 El ampere es la corriente eléctrica constante que, mantenida en dos conductores paralelos, rectilíneos de longitud infinita, de sección circular despreciable y ubicados a una distancia de 1 metro entre sí, en el vacío, produce entre dos conductores una fuerza igual a 2 x 10-7 newtons por metro de longitud.
 BECQUEREL (Bq):
@@ -122,8 +122,7 @@ semana, _
 mes, año
 volumen litro L 1 L = 1 dm(3) = 10-3m3
 _______________________________________________________
-( ) = Para la conversión, véase la Tabla B-1 del
-Capítulo 2 del DAP 05 01.
+( ) = Para la conversión, véase DAP 05 01.
 _______________________________________________________
 3.2.2 Unidades ajenas al Sistema SI para uso temporal con este sistema.
 3.2.2.1 Se permitirá el uso temporal con carácter opcional de las unidades de medida que no pertenecen al Sistema SI que figuran en la Tabla 3-3, aunque únicamente para las magnitudes que presenta la Tabla 3-4.
@@ -147,9 +146,6 @@ velocidad
 vertical pies por
 minuto ft. min
 _______________________________________________________
-(*) = Para fines de planificación, cualquier fecha de
-terminación de estas unidades, no será anterior
-al 31 de Diciembre de 1990.
 (**) Altitud, elevación, altura.
 3.3 APLICACION DE UNIDADES ESPECIFICAS.
 La aplicación de unidades de medida para ciertas magnitudes que se utilizan en las operaciones aéreas y terrestres de la aviación civil que se desarrolla en el país, estarán de acuerdo con la Tabla 3-4.
@@ -295,7 +291,7 @@ absorbida por el freno MJ
 4.13 potencia en el árbol kW
 4.14 velocidad m/s
 4.15 velocidad vertical m/s ft/min
-4.16 velocidad del viento km/h kt
+4.16 velocidad del viento m/s kt
 5.- CONSUMO.
 5.1 aire del motor kg/s
 5.2 agua del motor kg/h
