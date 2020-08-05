@@ -1,0 +1,27 @@
+1°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 38 muestras de carbón al extranjero en el marco del proyecto Fondecyt 11170010 "Dinámicas sociales en provincias imperiales: expansión Inca y respuesta de agentes locales en el Valle de Copiapó", provenientes de sitios arqueológicos "La Puerta A", "Punta Brava", "El Castaño", "Manflas", "Volcán Jotabeche", "Volcán Copiapó" y "Caldera", para realizar análisis destructivos de datación AMS e isótopos estables en el laboratorio CAIS de la Universidad de Georgia, Estados Unidos, solicitado por el curador del Museo Nacional de Historia Natural Sr. Francisco Garrido.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+.
+.
+.
+.
+.
+.
+2°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 14 muestras zooarqueológicas y botánicas en el marco del proyecto Fondecyt 1190263 (2019-2022) "Colores, polvos y minas del Período Intermedio Tardío. Biografías pigmentarias del Desierto de Atacama", provenientes de los sitios arqueológicos "Caleta Huelén 56", "Caleta Huelén 42", "Caleta Huelén (sin número)", "Taltal (sin número)", "Llanura de El Gritón". Doce de las muestras serán trasladadas al laboratorio "Direct AMS", en Estados Unidos, para realizar análisis destructivos de radiocarbono, mientras las dos restantes serán enviadas al laboratorio del "Museés Royaux d'Art et d'Histoire", en Bélgica, donde serán sometidas a análisis de caracterización taxonómica de madera y datación por radiocarbono, solicitado por la arqueóloga Sra. Marcela Sepúlveda Retamal.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+3°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 21 muestras arqueológicas de conchas de Fissurella maxima al extranjero en el marco del proyecto de investigación Fondecyt 1170408 "A multi-scalar assessment of landscape use across a latitudinal band on the subtropical Andes of Chile throughout the Holocene (31° to 32° S)", provenientes de los sitios arqueológicos LV095, LV096, El Teniente (Te01B) y TE05, de la Región de Coquimbo, para realizar análisis destructivos de isótopos estables en el laboratorio "Stable Isotope Facility, Department of Plant Sciences", de la Universidad de California, Estados Unidos, solicitado por la investigadora Sra. Carola Flores Fernández.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+4°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 10 muestras arqueológicas de botánicas y textiles al extranjero, en el marco del proyecto Fondecyt 1170120 "Bioarchaeology of the invisible: unraveling the history of endemic natural contaminants that may have affected ancient chilean populations", provenientes de los sitios arqueológicos "Topater 1", "AZ15 T1 2333", "Lluta 54 T13" y "Lluta 54 T17", para realizar análisis destructivos de carbono 14 en el laboratorio de "Beta Analytic", Florida, Estados Unidos, solicitado por el investigador Sr. Bernardo Arriaza.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+.
+.
+.
+5°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 7 fragmentos óseos de fauna al extranjero en el marco del proyecto Fondecyt 1160511 "Variabilidad en sociedades no jerárquicas: un análisis a partir de los períodos alfareros de Chile Central", provenientes de los sitios arqueológicos N29/1, Ng-1, Po11, Po8, CK21 y VP8, de las localidades de Angostura, Puangue y Pomaire, para realizar análisis destructivos de radiocarbono e isótopos estables en el laboratorio de estudios isotópicos de la Universidad de Georgia, Estados Unidos, solicitado por la académica Sra. Lorena Sanhueza.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+.
+.
+.
+6°.- Autorízase la extracción desde el territorio nacional a contar desde la fecha de publicación del presente decreto, de 4 muestras de carbón al extranjero en el marco del proyecto Fondecyt 1170726 "Trayectorias culturales y sociales del Poblamiento Humano en el Archipiélago de Chiloé: cambios e interacción entre sociedades cazadoras-recolectoras y agro-alfareras en áreas insulares durante el Holoceno tardío", para realizar análisis destructivos de radiocarbono en el laboratorio "Direct AMS", en Bothell, Estados Unidos, solicitado por el arqueólogo Sr.Omar Reyes Báez.
+Las muestras cuya salida se autoriza, son las que a continuación se individualizan:
+.
+7°.- Adóptense todas las medidas pertinentes para su embalaje y transporte, según correspondiere, de todas las muestras, cuya salida se autoriza por este acto administrativo, las que serán de cargo de cada investigador.
+8°.- Artículo 8°: Publíquese el presente decreto, una vez que se encuentre totalmente tramitado, por parte de la Subsecretaría del Patrimonio Cultural, en el Diario Oficial como también en el banner de Gobierno Transparente de la página web del Ministerio de las Culturas, las Artes y el Patrimonio, en la categoría "Actos y Documentos Publicados en el Diario Oficial", en cumplimiento de lo previsto en el artículo 6 de la Ley N°20.285, sobre Acceso a Información Pública, y en el numeral 1 del artículo 6 de su Reglamento.
