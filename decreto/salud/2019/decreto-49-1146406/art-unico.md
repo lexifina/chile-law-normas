@@ -1,14 +1,14 @@
-Artículo único: Modifícase el decreto Nº 466, de 1984, del Ministerio de Salud , que aprueba reglamento de farmacias, droguerías, almacenes farmacéuticos, botiquines y depósitos autorizados, en los siguientes sentidos:
-I. En el artículo 1 , incorpóranse las siguientes modificaciones:
+Artículo único: Modifícase el decreto Nº 466, de 1984, del Ministerio de Salud, que aprueba reglamento de farmacias, droguerías, almacenes farmacéuticos, botiquines y depósitos autorizados, en los siguientes sentidos:
+I. En el artículo 1, incorpóranse las siguientes modificaciones:
 a. Agrégase la expresión ", el fraccionamiento" a continuación de la palabra "oficinales".
 b. Agrégase la oración ", según corresponda" a continuación de la palabra "botiquines".
-II. En el inciso segundo del artículo 8 , agrégase luego de la expresión "establecimiento," y antes de la frase "e importar productos farmacéuticos", la oración "adquirir para su dispensación productos farmacéuticos en envases clínicos".
-III. En el artículo 14 , incorpórense las siguientes modificaciones:
+II. En el inciso segundo del artículo 8, agrégase luego de la expresión "establecimiento," y antes de la frase "e importar productos farmacéuticos", la oración "adquirir para su dispensación productos farmacéuticos en envases clínicos".
+III. En el artículo 14, incorpórense las siguientes modificaciones:
 a. En su inciso segundo, elimínase el literal "D" que aparece a continuación de la palabra "farmacéuticos".
 b. Agréganse los siguientes incisos cuarto y quinto, nuevos, pasando el actual inciso cuarto a ser sexto:
 "Además, la farmacia deberá contar con el servicio de fraccionamiento, sea por ella misma o mediante servicio prestado por un tercero.
 En caso que el fraccionamiento sea realizado por un tercero, este deberá ser autorizado previamente por la Secretaría Regional Ministerial de Salud, debiendo dar cumplimiento al artículo 14 bis y a todas las normas que se aplican para el fraccionamiento realizado por el mismo establecimiento, señaladas en el presente reglamento.".
-IV. Agrégase el siguiente artículo 14 bis , nuevo:
+IV. Agrégase el siguiente artículo 14 bis, nuevo:
 "Artículo 14 bis.- Para el fraccionamiento, se deberá contar con un sector circunscrito, debidamente diferenciado de las otras secciones del establecimiento y destinado exclusivamente a la ejecución del fraccionamiento.
 El acceso al sector de fraccionamiento se encontrará restringido al público en general.
 El sector deberá disponer de una superficie de material liso e impermeable, de fácil limpieza y desinfección. Asimismo, tener acceso directo a un lavamanos y contar con los instrumentos y demás implementos de uso exclusivo que sean necesarios para los procedimientos a ejecutar, considerando el tipo y forma del medicamento a fraccionar.
@@ -17,7 +17,7 @@ La labor de fraccionamiento deberá realizarse por producto mediante un proceso 
 Antes de proceder con una segunda operación, la superficie de trabajo debe quedar despejada y los productos sobrantes del procedimiento anterior deben ser almacenados en su envase respectivo u otro adecuado, debiendo evitar en todo momento confusiones, intercambios o contaminación.
 Sólo podrán fraccionarse envases de medicamentos cuya fecha de expiración, al momento del expendio, sea superior a los seis meses.
 El personal que desarrolle labores de fraccionamiento deberá ajustarse a los procedimientos respectivos.".
-V. Agrégase, a continuación del artículo 19, el siguiente artículo 19 A , nuevo:
+V. Agrégase, a continuación del artículo 19, el siguiente artículo 19 A, nuevo:
 "Artículo 19 A.- El registro de fraccionamiento de envases podrá ser físico o digital y deberá indicar el fraccionamiento realizado por cada receta dispensada.
 Este registro permitirá la trazabilidad de los productos dispensados y el establecimiento que realice la venta de medicamentos deberá mantenerlo actualizado y disponible para su fiscalización. Será responsable de éste el Director Técnico respectivo.
 El registro de fraccionamiento de envases deberá considerar, al menos, los siguientes datos:
@@ -36,9 +36,9 @@ iii. Cantidad.
 10. Nombre del químico farmacéutico que efectuó o supervisó el fraccionamiento.
 11. Nombre de la persona que realizó el fraccionamiento, si fuere diferente del anterior.
 Los registros no podrán ser alterados con enmiendas, ni dejar espacios en blanco entre las anotaciones. Sin perjuicio de lo anterior, podrán realizarse las correcciones que se requieran, dejando la evidencia de la misma y la firma del que autorizó el cambio o anulación del registro.".
-VI. En el artículo 24 , agrégase el siguiente inciso segundo y último, nuevo:
+VI. En el artículo 24, agrégase el siguiente inciso segundo y último, nuevo:
 "El Director Técnico señalado en la letra e) se entenderá referido a un químico-farmacéutico o farmacéutico, cuando el fraccionamiento sea realizado mediante convenio con un tercero.".
-VII. En el artículo 40 , incorpórense las siguientes modificaciones:
+VII. En el artículo 40, incorpórense las siguientes modificaciones:
 a. En su inciso primero, sustitúyase la expresión "director técnico", por la oración "Director Técnico o químico farmacéutico, según sea el caso,".
 b. En su inciso segundo, agrégase luego de la expresión "Director Técnico" y antes de la frase "o a quien este supervise", la oración "o químico farmacéutico, según sea el caso,".
 VIII. Elimínanse los artículos 40 A y 40 C.
