@@ -1,0 +1,15 @@
+LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2020, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II Y III DE MEJORAMIENTO Y AMPLIACIÓN DE LA VIVIENDA, DESTINADO A FAMILIAS EN QUE AL MENOS UNO DE SUS INTEGRANTES PRESENTE DISCAPACIDAD FÍSICA, FIJANDO LA DISTRIBUCIÓN DE RECURSOS EN LAS REGIONES QUE SE INDICA
+Santiago, 31 de julio de 2020.- Hoy se resolvió lo que sigue:
+Núm. 1.159 exenta.
+Visto:
+1. El DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo señalado en la letra d) de su artículo 13.
+2. La resolución exenta N° 41 (V. y U.), de fecha 9 de enero de 2020 y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2020, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006.
+3. El DS N° 104, del Ministerio del Interior y Seguridad Pública , de fecha 18 de marzo de 2020, que declara Estado de Excepción Constitucional de Catástrofe, por calamidad pública, en el territorio de Chile, prorrogado por DS N° 269, del referido Ministerio, con fecha 12 de junio último.
+4. El dictamen de la Contraloría General de la República N° 3.160, de fecha 17 de marzo de 2020, mediante el cual se indican las medidas de gestión que pueden adoptar los órganos de la administración del Estado, debido al brote de Covid-19.
+5. La ley N° 20.422, de fecha 10 de febrero de 2010, que establece normas sobre Igualdad de Oportunidades e Inclusión Social de Personas con Discapacidad, y
+Considerando:
+1. Lo dispuesto en la letra d) del artículo 13 del DS N° 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan los llamados fijarán las condiciones de postulación y todas aquellas operaciones que incidan en la aplicación práctica de dicho Reglamento.
+2. La importancia que tiene para este Ministerio flexibilizar el proceso de postulación, selección y ejecución de los proyectos que busquen desarrollarse con cargo al Programa regulado por el DS N° 255 (V. y U.), de 2006, debido al estado de catástrofe que enfrenta el país por la propagación del coronavirus o Covid-19.
+3. La necesidad de apoyar a las familias, cuando alguno(s) de su integrante(s) presenta discapacidad física, con el objeto de mejorar la calidad de vida del afectado, su cuidador y la familia en su conjunto, destinando recursos para que optimicen sus viviendas convirtiéndolas en espacios accesibles que permitan una mayor autonomía de la persona con discapacidad.
+4. Los correos electrónicos de fecha 9 y 10 de julio de 2020, que dan cuenta de la conformidad del Jefe de la División de Política Habitacional y de la Jefa de la División Jurídica, con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
