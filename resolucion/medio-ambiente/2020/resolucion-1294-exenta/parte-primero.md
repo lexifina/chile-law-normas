@@ -1,0 +1,1 @@
+Primero. Prorrogar el plazo establecido en el artículo séptimo de la resolución exenta N°651, de la Superintendencia del Medio Ambiente , publicada en el Diario Oficial con fecha 28 de abril de 2020, estableciendo que el plazo para inscribirse en el catastro nacional de comercio de leña de la SMA vencerá el 30 de septiembre del presente año.
