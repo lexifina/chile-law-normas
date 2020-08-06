@@ -1,0 +1,1 @@
+Segundo. Hacer presente que la resolución exenta N°651, publicada en el Diario Oficial con fecha 28 de abril de 2020, de la Superintendencia del Medio Ambiente, continúa vigente en todas sus demás disposiciones.
