@@ -1,0 +1,1 @@
+Tercero. Apercibimiento. El incumplimiento de lo dispuesto en la resolución exenta N°651 publicada en el Diario Oficial con fecha 28 de abril de 2020, de la Superintendencia del Medio Ambiente, y la prórroga de plazo establecida en el presente acto, constituye una infracción, según lo dispuesto por el literal e), del artículo 35 de la LOSMA.
