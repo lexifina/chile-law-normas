@@ -6,3 +6,4 @@ Las actividades señaladas en este numeral no podrán contar con público.
 Asimismo, podrán realizar actividades deportivas aquellas personas que cuentan con la autorización a la que hace referencia el numeral 40 del Capítulo I.
 68. Se permite el funcionamiento de cines, teatros y análogos, hasta el 25% de su aforo máximo, sin venta ni consumo de bebidas y alimentos.
 69. Se permite la atención de público en restaurantes, cafés y análogos, hasta el 25% de su capacidad o guardando una distancia mínima de dos metros lineales entre mesas.
+69 bis. Se permite el funcionamiento de los establecimientos de educación parvularia, básica y media, previa autorización de reanudación de clases presenciales de la Secretaría Regional Ministerial de Educación correspondiente, debiendo cumplirse con la normativa, instrucciones y protocolos emitidos por el Ministerio de Salud, con el objeto de asegurar las condiciones sanitarias de los establecimientos educacionales.

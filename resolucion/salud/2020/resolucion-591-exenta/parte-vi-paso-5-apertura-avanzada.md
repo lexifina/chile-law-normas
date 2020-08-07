@@ -10,3 +10,4 @@ g. Se permite la atención de público en restaurantes, cafés y análogos, hast
 h. Se permite funcionamiento de pubs, discotecas y análogos con un máximo de 50% de su capacidad.
 i. Se permite funcionamiento de gimnasios abiertos al público con un máximo de un 50% de su capacidad.
 j. Se permite el traslado a la segunda vivienda, solo cuando ésta se encuentre, también, en una localidad que esté en Apertura Avanzada.
+k. Se permite el funcionamiento de los establecimientos de educación parvularia, básica y media, previa autorización de reanudación de clases presenciales de la Secretaría Regional Ministerial de Educación correspondiente, debiendo cumplirse con la normativa, instrucciones y protocolos emitidos por el Ministerio de Salud, con el objeto de asegurar las condiciones sanitarias de los establecimientos educacionales.
