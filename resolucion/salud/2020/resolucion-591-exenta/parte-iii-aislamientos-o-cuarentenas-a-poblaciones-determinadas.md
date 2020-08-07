@@ -25,10 +25,10 @@ Se entenderá por contacto estrecho aquella persona que ha estado en contacto co
 Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 11. Dispóngase que las personas que ingresen al país, sin importar el país de origen, deben cumplir con la medida de cuarentena por 14 días. Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 La circunstancia de contar con un resultado negativo en un test de PCR para SARS-CoV-2 no eximirá a la persona del cumplimiento total de la cuarentena dispuesta en este numeral.
-12. Dispóngase que las personas que sean caracterizadas como caso probable deberán permanecer en aislamiento por 14 días desde el último contacto con el caso confirmado.
+12. Dispóngase que las personas que sean caracterizadas como caso probable deberán permanecer en aislamiento por 14 días desde la fecha de inicio de los síntomas.
 Se entenderá como caso probable aquellas personas que han estado expuestas a un contacto estrecho de un paciente confirmado con Covid-19, en los términos del numeral 10 de esta resolución, y que presentan al menos uno de los síntomas de la enfermedad del Covid-19 señalados en el numeral siguiente.
-No será necesaria la toma de examen PCR para las personas que se encuentren contempladas en la descripción del párrafo anterior. Sin perjuicio de lo anterior, si la persona habiéndose realizado el señalado examen PCR hubiera obtenido un resultado negativo en este, no estará obligado a guardar aislamiento en los términos dispuestos precedentemente.
-Asimismo, se considerará caso probable a aquellas personas sintomáticas que, habiéndose realizado un examen PCR para SARS-Cov-2, este arroja un resultado indeterminado.
+No será necesaria la toma de examen PCR para las personas que se encuentren contempladas en la descripción del párrafo anterior. Sin perjuicio de lo anterior, si la persona habiéndose realizado el señalado examen PCR hubiera obtenido un resultado negativo en este, deberá completar igualmente el aislamiento en los términos dispuestos precedentemente.
+Asimismo, se considerará caso probable a aquellas personas sintomáticas que, habiéndose realizado un examen PCR para SARS-CoV-2, este arroja un resultado indeterminado.
 Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 13. Para efectos de esta resolución, son síntomas de la enfermedad del Covid-19 los siguientes:
 a. Fiebre, esto es, presentar una temperatura corporal de 37,8 ºC o más.
