@@ -6,6 +6,7 @@ b. Las personas que se encuentren en un medio de transporte.
 c. Las personas que, por la naturaleza de las actividades laborales que realizan, no puedan cumplir con esta medida durante el ejercicio de sus labores.
 d. Las personas que realicen actividades que, por su naturaleza, no se puedan realizar con la distancia señalada.
 e. Las personas entre las cuales exista una separación física que impida el contacto directo entre ellas.
+f. Las personas que se encuentren en establecimientos de salud, las que se regirán por las normativas particulares de éstos.
 25. Dispóngase que en los espacios cerrados donde se realice atención a público, no podrá permanecer simultáneamente en dicho espacio, más de una persona por cada diez metros cuadrados útiles. Para efectos de este cálculo no se tendrá en consideración a los trabajadores del lugar.
 En el caso de aquellos espacios cuya superficie útil sea menor a 10 metros cuadrados, la capacidad será de máximo una persona, de acuerdo a lo dispuesto precedentemente.
 Se entiende por superficie útil de un recinto cerrado, a la superficie construida menos la superficie de muros y circulaciones verticales.
