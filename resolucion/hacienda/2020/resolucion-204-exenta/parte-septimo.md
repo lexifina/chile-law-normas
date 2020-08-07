@@ -1,0 +1,1 @@
+Octavo.- Establézcase que la presente resolución viene en complementar las resoluciones exentas Nºs. 88 y 133, de 6 de abril y 14 de mayo, respectivamente, ambas de 2020, conjuntas de la Subsecretaría de Hacienda y de la Subsecretaría del Trabajo, en todo aquello que no fuere contraria o incompatible a dichas resoluciones exentas.
