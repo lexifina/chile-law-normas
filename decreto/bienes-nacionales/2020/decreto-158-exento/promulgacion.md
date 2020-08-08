@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Julio Isamit Díaz, Ministro de Bienes Nacionales.- Cristián Monckeberg Bruner, Ministro de Desarrollo Social y Familia.- Alfredo Moreno Charme, Ministro de Obras Públicas.- José Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
