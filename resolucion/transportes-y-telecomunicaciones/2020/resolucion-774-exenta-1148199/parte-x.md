@@ -1,0 +1,3 @@
+1. Determínense, en la ciudad de Rancagua, para el efecto de lo dispuesto en la resolución exenta Nº511 de 2012, del Ministerio de Transportes y Telecomunicaciones, los valores mínimos a partir de los cuales los proyectos que se indican en la siguiente tabla, podrán presentar un Informe Vial Básico (IVB):
+En el caso de proyectos que tengan más de un tipo de uso, se deberá considerar el más restrictivo, es decir, el de menor valor.
+2. Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
