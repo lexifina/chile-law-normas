@@ -1,0 +1,2 @@
+1. Prohíbese el uso de productos farmacéuticos de uso exclusivamente veterinario formulados con Fosfomicina o cualquiera de sus sales, en pollos broilers.
+2. Las entidades titulares de la comercialización de productos farmacéuticos de uso exclusivamente veterinario que contengan Fosfomicina o cualquiera de sus sales, deberán presentar al Servicio el rotulado gráfico y resumen de las características del producto actualizados dentro del plazo de 90 días corridos, a contar de la fecha de publicación en el Diario Oficial de la presente resolución.
