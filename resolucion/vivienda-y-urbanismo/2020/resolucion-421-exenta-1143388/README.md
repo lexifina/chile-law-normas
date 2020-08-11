@@ -1,6 +1,6 @@
 # Resolución 421 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE PEQUEÑO CONDOMINIO, DENSIFICACIÓN PREDIAL Y CONSTRUCCIÓN EN SITIO PROPIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143388&idVersion=2020-05-15>
-- Date: 2020-05-15 (LeyChile (BCN), versión «Intermedio» vigente desde el 15 de mayo de 2020 (2020-05-15))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143388&idVersion=2020-08-11>
+- Date: 2020-08-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de agosto de 2020 (2020-08-11))
 - Text layer: html
 - Units: full text (no article headings found)
