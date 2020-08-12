@@ -1,0 +1,1 @@
+Artículo primero: Reconózcase, en el marco del "Acuerdo de Reconocimiento Mutuo de Títulos y Grados entre la República de Chile y el Reino Unido de Gran Bretaña e Irlanda del Norte", el grado académico de Master of Science in Global Health Science, otorgado a doña Nadia América Escobar Salinas por la University of Oxford, el 7 de noviembre de 2014.
