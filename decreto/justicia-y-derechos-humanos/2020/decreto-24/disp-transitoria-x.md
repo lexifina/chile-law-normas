@@ -1,0 +1,3 @@
+Artículo transitorio. Toda persona que cuente con un Certificado Médico de Defunción y Estadística de Mortalidad Fetal emitido con anterioridad a la entrada en vigencia de la ley Nº 21.171, podrá solicitar por sí o a través de la persona que expresamente autorice, de conformidad al inciso primero del artículo 3º, la inscripción en el Catastro.
+En caso de no contar con el certificado referido anteriormente, podrá solicitarse la inscripción en el Catastro con cualquier otro documento extendido por un profesional de la salud, que dé cuenta de la existencia de un mortinato, o con una declaración simple ante un Oficial Civil del Servicio.
+Para efectuar la solicitud contenida en este artículo, el o la solicitante deberá acompañar copia de su cédula de identidad vigente.
