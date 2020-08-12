@@ -1,1 +1,0 @@
-Artículo 2º.- Los oficiales que a la fecha de publicación del presente Reglamento estén en posesión del título de Guardiero Regional les será canjeado éste, sin más trámite, por el título de Piloto Regional.

@@ -1,1 +1,0 @@
-Artículo 27º.- El aspirante a oficial deberá acreditar el cumplimiento del embarco efectivo en instrucción, establecido en el artículo precedente, bajo supervisión de un oficial competente designado por el capitán; aprobar el Libro de Registro del período de entrenamiento en la mar y obtener buenas calificaciones del capitán.

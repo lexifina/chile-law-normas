@@ -1,4 +1,0 @@
-APRUEBA REGLAMENTO SOBRE FORMACION, TITULACION Y CARRERA PROFESIONAL DEL PERSONAL EMBARCADO
-Santiago, 15 de junio de 1999.- Hoy se decretó lo que sigue:
-Núm. 90.- Visto: Lo manifestado por la Comandancia en Jefe de la Armada en su oficio ordinario Nº 12.600/25 de 8 de junio de 1999; el decreto supremo Nº 680 del Ministerio de Defensa Nacional, Subsecretaría de Marina, de fecha 17 de julio de 1985; el decreto supremo Nº 662, de 1987, del Ministerio de Relaciones Exteriores, que promulgó el Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar, del año 1978; lo dispuesto en el título V del decreto ley Nº 2.222 de 1978, Ley de Navegación, y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
-D e c r e t o:

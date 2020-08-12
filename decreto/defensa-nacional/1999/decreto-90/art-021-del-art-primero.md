@@ -1,1 +1,0 @@
-Artículo 21º.- Con todo, tratándose de oficiales, éstos no podrán desempeñar cargos que deban ser cumplidos por un oficial con título superior, con excepción del primer oficial de cubierta que deba asumir el mando de una nave por incapacidad del capitán y del primer oficial de máquina que deba asumir la jefatura de aquélla.

@@ -1,1 +1,0 @@
-Artículo 64º.- La autoridad marítima competente, por resolución fundada, suspenderá el título por causal prevista en el Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República.

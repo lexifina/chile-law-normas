@@ -1,1 +1,0 @@
-Artículo 1º.- Los oficiales que a la fecha de publicación del presente Reglamento estén en posesión del título de Operador General de Radiocomunicaciones, podrán optar al título de Radioelectrónico Segundo, aprobando los exámenes o cursos que establezca la Dirección General de acuerdo con lo indicado en el convenio.

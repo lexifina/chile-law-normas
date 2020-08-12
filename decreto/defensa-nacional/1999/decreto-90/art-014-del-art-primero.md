@@ -1,1 +1,0 @@
-Artículo 14º.- Los tripulantes de máquinas desempeñarán todas las funciones inherentes a este cargo. Formarán parte de la guardia del Departamento de Máquinas, los que estén específicamente facultados para ello en la respectiva certificación, de acuerdo a lo establecido en el convenio, o en la legislación y reglamentación nacional.

@@ -1,1 +1,0 @@
-Artículo 45º.- Para los efectos del cómputo del tiempo de embarco, el embarco en naves extranjeras será reconocido por la Dirección General, cuando el interesado lo acredite satisfactoriamente con documentos oficiales debidamente legalizados emanados de la autoridad competente.

@@ -1,1 +1,0 @@
-Artículo 66º.- Las facultades, requisitos de formación y competencia y demás exigencias y prescripciones establecidas por el convenio, incluyendo sus disposiciones complementarias, resoluciones y directrices aprobadas por la Organización Marítima Internacional, constituirán normativa complementaria de las disposiciones del presente Reglamento.
