@@ -1,1 +1,0 @@
-Artículo 35º.- El Certificado de Competencia será extendido en idiomas castellano e inglés, en formulario único, de conformidad con lo establecido en el convenio, la legislación y reglamentación nacional.
