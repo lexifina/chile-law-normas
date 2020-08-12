@@ -1,0 +1,1 @@
+Artículo segundo.- El Reglamento aprobado en el artículo precedente, entrará en vigencia transcurridos 180 días contados desde la publicación del presente decreto en el Diario Oficial. En igual fecha, se derogará el decreto supremo Nº 90 del Ministerio de Defensa Nacional , Subsecretaría de Marina, de fecha 15 de junio de 1999.
