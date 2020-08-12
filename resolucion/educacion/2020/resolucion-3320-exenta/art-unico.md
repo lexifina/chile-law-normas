@@ -1,0 +1,1 @@
+Artículo único: Establécese el calendario de procesos e instrumentos para la postulación y admisión a las instituciones de educación superior del subsistema técnico profesional adscritas al sistema de acceso, según se indica a continuación para el proceso de admisión 2021:
