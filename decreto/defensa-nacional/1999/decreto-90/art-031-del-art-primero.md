@@ -1,1 +1,0 @@
-Artículo 31º.- Recibirán la denominación de Cursos de Perfeccionamiento Profesional, aquellos cursos de actualización o profundización de conocimientos en disciplinas que digan relación con aspectos marítimos de interés nacional y aquellos establecidos en el convenio, la legislación o reglamentación nacional, en carácter de obligatorios.

@@ -1,1 +1,0 @@
-Artículo 15º.- Las plazas o cargos a desempeñar por los tripulantes o marineros a bordo, serán fijados por el capitán de la nave, de conformidad con la dotación mínima de seguridad aprobada para la nave de que se trate.
