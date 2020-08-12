@@ -7,7 +7,7 @@
 3.2.2. Comprobante de cobros de seguro de cesantía a la Administradora de Fondos de Cesantía (AFC).
 3.2.3. Tres (3) liquidaciones de sueldo o boletas de honorarios, o bien a través del anexo de modificación del contrato de trabajo y/o cualquier otro documento en el que conste de manera fehaciente la modificación de las condiciones laborales.
 3.2.4. Informe emitido por el Servicio de Impuestos Internos respecto de los seis últimos meses de boletas de honorarios.
-3.3. Contar con Núcleo Familiar, el que será verificado en el RSH. En caso de no contar con Registro Social de Hogares RSH, deberá ingresar en la solicitud de postulación a todos los integrantes de su núcleo familiar indicando su nombre, edad, parentesco y número de cédula de identidad. No se exigirá esta condición a los adultos mayores y a las personas que declaren tener discapacidad adjuntando la respectiva credencial de discapacidad.
+3.3. En caso de contar con Núcleo Familiar, ingresar en la solicitud de postulación a todos los integrantes de su núcleo familiar indicando su nombre, edad, parentesco y número de cédula de identidad.
 3.4. Presentar contrato de arriendo vigente, en el que podrá ser arrendatario el postulante o alguno de los integrantes del núcleo familiar declarado.
 3.5. Acompañar los datos de la cuenta del arrendador en que debe realizarse el depósito respectivo.
 4. El contrato de arrendamiento debe cumplir las siguientes condiciones:
@@ -23,7 +23,7 @@
 6. Los postulantes al presente llamado serán eximidos de los siguientes requisitos y liberados de las condiciones que se indican, establecidos en el DS Nº 52 (V. y U.), de 2013:
 6.1. Del límite en el valor del subsidio establecido en el artículo 5º.
 6.2. De contar con el ahorro mínimo dispuesto en el artículo 6º.
-6.3. De lo dispuesto en la letra e., del artículo 16, salvo respecto a la necesidad de contar con Núcleo Familiar el que, sin embargo, no deberá estar conformado en la forma que indica.
+6.3. De contar con el Núcleo Familiar dispuesto en la letra e., del artículo 16.
 6.4. De contar con ingresos familiares dispuesto en la letra f., del artículo 16.
 6.5. De la prohibición de estar en el RSH de otro Núcleo Familiar postulante al presente llamado, dispuesta en la letra a. del artículo 21.
 6.6. Del impedimento de ser propietario de una vivienda, establecido en la letra b. del artículo 21.
