@@ -1,2 +1,0 @@
-Artículo 48º.- El personal embarcado que se rige por el presente Reglamento, además de los requisitos generales y específicos correspondientes a cada título, deberá cumplir, en carácter de requisito complementario, con la capacitación y/o actualización exigida por el convenio, la legislación y reglamentación nacional para desempeñarse a bordo.
-Se dejará constancia en la Libreta de Embarco del cumplimiento de estos requisitos, sin perjuicio de otorgarse los diplomas y certificaciones del caso.

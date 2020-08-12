@@ -1,1 +1,0 @@
-Artículo segundo.- El reglamento aprobado por el presente decreto en el artículo precedente, sustituye al actual reglamento aprobado por decreto supremo Nº 680 del Ministerio de Defensa Nacional, Subsecretaría de Marina, de fecha 17 de julio 1985, el cual continuará aplicándose únicamente con respecto a los Oficiales de buques pesqueros, en aquello que les sea pertinente.

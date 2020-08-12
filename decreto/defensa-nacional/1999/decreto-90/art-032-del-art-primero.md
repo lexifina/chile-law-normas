@@ -1,1 +1,0 @@
-Artículo 32º.- La aprobación de Cursos de Perfeccionamiento Profesional y/o exámenes constituirá requisito previo para el desempeño de todos los cargos o plazas a bordo, de conformidad con lo establecido en el convenio, o en la legislación y reglamentación nacional.
