@@ -1,1 +1,0 @@
-Artículo 40º.- Los oficiales con título de Patrón Regional Superior, Patrón Regional y Piloto Regional, sólo autorizarán a su titular para desempeñarse dentro de los límites fijados para la Primera Región Marítima. Para desempeñarse en la Segunda y Tercera Región Marítimas, deberán rendir previamente los exámenes de conocimiento ante la Autoridad Marítima respectiva.

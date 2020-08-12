@@ -1,1 +1,0 @@
-Artículo 34º.- Se denominarán Cursos de Capacitación al entrenamiento en aquellas materias no involucradas dentro de la formación profesional, que están establecidas como obligatorias en el convenio, la legislación y reglamentación nacional para el desempeño a bordo. Los que forman parte de los requisitos complementarios exigidos por este Reglamento.

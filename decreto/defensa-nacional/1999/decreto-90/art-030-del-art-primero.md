@@ -1,1 +1,0 @@
-Artículo 30º.- Durante el transcurso de la carrera profesional, los tripulantes deberán aprobar los cursos de capacitación obligatorios que establece el convenio, o la legislación y reglamentación nacional.

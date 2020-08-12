@@ -1,1 +1,0 @@
-Artículo 61º.- Sin perjuicio de lo establecido en el artículo 6º del presente Reglamento, la Autoridad Marítima podrá exigir, en cualquier tiempo y oportunidad, que se acrediten, mediante la documentación pertinente, los requisitos exigidos por el presente Reglamento para el desempeño a bordo de una persona determinada.

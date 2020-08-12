@@ -1,1 +1,0 @@
-Artículo 54º.- A los oficiales que fueren llamados al servicio en la Armada de Chile, al momento de su pase a retiro de ésta, se les reconocerá de pleno derecho su condición de oficiales en las categorías correspondientes al grado jerárquico con el cual se acojan a retiro, según los términos expresados en la tabla desarrollada en el artículo 51º del presente Reglamento.
