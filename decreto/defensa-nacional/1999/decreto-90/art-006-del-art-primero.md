@@ -1,4 +1,0 @@
-Artículo 6º.- El personal embarcado que posea un título expedido o reconocido en virtud del presente Reglamento y que esté prestando servicio embarcado o se proponga volver a hacerlo tras un período de permanencia en tierra, deberá demostrar cada cinco años que sigue reuniendo las condiciones necesarias para prestar servicios a bordo, en relación con:
-a.- Aptitud física, de conformidad con lo dispuesto en el presente Reglamento.
-b.- La debida competencia profesional, de conformidad con lo dispuesto en el convenio, o la legislación y reglamentación nacional.
-Sin embargo, para prestar servicios en buques respecto de los cuales se hayan convenido internacionalmente requisitos especiales de formación, el personal embarcado deberá cumplir además con los requisitos complementarios establecidos en el presente Reglamento.

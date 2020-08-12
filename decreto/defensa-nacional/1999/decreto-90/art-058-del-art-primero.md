@@ -1,1 +1,0 @@
-Artículo 58º.- Los exámenes se realizarán a lo menos durante la segunda quincena de los meses de abril y octubre de cada año, sin perjuicio de otros períodos que para el efecto determine, con la debida anticipación, la Dirección General.

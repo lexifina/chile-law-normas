@@ -1,1 +1,0 @@
-Artículo 65º.- Toda referencia hecha por el convenio, sus anexos o sus disposiciones complementarias a la Administración, se entenderán referidas, para los efectos del presente Reglamento a la Dirección General del Territorio Marítimo y de Marina Mercante.

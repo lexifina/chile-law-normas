@@ -1,1 +1,0 @@
-Artículo 56º.- Los interesados que deseen presentarse a curso o examen, lo harán mediante solicitud o inscripción directa, con a lo menos 30 días de antelación, salvo autorización expresa de la Autoridad Marítima para aceptar inscripciones dentro de un plazo menor.

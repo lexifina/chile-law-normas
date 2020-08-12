@@ -1,1 +1,0 @@
-Artículo 20º.- Sin perjuicio de las atribuciones o funciones referidas en los artículos precedentes, quienes posean título de capitán u oficial podrán formar parte de la dotación de la nave cumpliendo funciones en cargos inferiores al de su título, sin que puedan exceder el límite de arqueo o potencia asignado al título que se detente.
