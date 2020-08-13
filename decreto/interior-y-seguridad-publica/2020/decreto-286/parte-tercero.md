@@ -1,0 +1,1 @@
+Tercero: Por razones impostergables de buen servicio, doña Andrea Paz Balladares Letelier debió asumir sus funciones con fecha 18 de junio de 2020, y sin esperar la total tramitación del presente decreto, y por un plazo de treinta días, sin perjuicio de su eventual prórroga.
