@@ -1,0 +1,1 @@
+Segundo: Las autoridades, jefaturas y personal de todas las instituciones, organismos o empresas, de la Administración del Estado, deberán prestar a la autoridad designada la colaboración que les sea requerida.
