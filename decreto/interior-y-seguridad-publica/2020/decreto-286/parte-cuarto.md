@@ -1,0 +1,1 @@
+Cuarto: La delegada individualizada en el artículo primero de este acto, con motivo de la designación dispuesta, tendrá derecho a recibir las remuneraciones correspondientes y se le otorguen los viáticos en los términos que disponen las leyes vigentes.
