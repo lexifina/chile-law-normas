@@ -1,0 +1,1 @@
+Por resolución exenta N° 199, de 30 de julio de 2020, el Director Nacional del Instituto de Previsión Social delega la facultad de operar la cuenta corriente denominada Giradora Local N° 91500018301, abierta en el Banco del Estado de Chile, destinada al pago de beneficios previsionales y gastos del Centro de Atención Previsional Integral CAPRI IPS Puerto Natales.-
