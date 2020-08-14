@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministra de Estado en la cartera de la Mujer y la Equidad de Género, a doña Macarena Eugenia Santelices Cañas, RUN 12.107.877-5, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
