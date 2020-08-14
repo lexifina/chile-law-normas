@@ -1,0 +1,2 @@
+ARTÍCULO III
+La Oficina establecida en la ciudad de La Habana atenderá a los rejistros procedentes de los Estados Unidos de América, Méjico, Venezuela, Cuba, Haití, Santo Domingo, San Salvador, Honduras, Nicaragua, Costa Rica, Guatemala, Panamá i Colombia. La oficina establecida en la ciudad de Rio de Janeiro atenderá los rejistros que procedan de la República de los Estados Unidos del Brasil, de la República Oriental del Uruguai, República Arjentina, Paraguai, Bolivia, Chile, Perú i Ecuador.
