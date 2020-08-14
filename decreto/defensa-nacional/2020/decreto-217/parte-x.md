@@ -1,0 +1,1 @@
+Amplíase el plazo de vigencia de la delegación establecida en el artículo segundo del decreto N° 265, de 2019, del Ministerio de Defensa Nacional , el cual se extenderá por un año a contar de la fecha de publicación del presente acto.
