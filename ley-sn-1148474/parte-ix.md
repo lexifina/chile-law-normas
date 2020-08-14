@@ -1,0 +1,9 @@
+ARTÍCULO IX
+Ademas de las funciones prescritas en los artículos precedentes, las Oficinas Internacionales tendrán las que siguen:
+1.ª Reunir las informaciones de toda naturaleza que se refieran a la proteccion de la propiedad intelectual e industrial, publicarlas i circularlas entre los paises de América con la periodicidad conveniente;
+2.ª Fomentar el estudio de las cuestiones relativas a dichas materias, a cuyo efecto podrán publicar una o mas revistas oficiales, con insercion de todos los documentos que les remitan las administraciones de los paises signatarios;
+3.ª Hacer presente a los Gobiernos de la Union las dificultades que se opongan a la mas fácil i eficaz aplicacion del presente Convenio, indicando los medios de subsanarlas o allanarlas;
+4.ª Concurrir con los Gobiernos de la Union a preparar Conferencias Internacionales para el estudio i progreso de las lejislaciones sobre propiedad intelectual e industrial, para las reformas que conviniera introducir en el réjimen de la Union o en los Tratados vijentes sobre la misma materia, i en caso de que tales Conferencias se realizasen, los directores de las Oficinas que no hubieren sido nombrados para representar a algun pais, tendrán derecho de asistir a sus sesiones, emitir sus opiniones en ellas, pero no de votar;
+5.ª Presentar al Gobierno del pais donde funcionen una memoria anual de sus trabajos, la que será comunicada a todos los Estados de la Union;
+6.ª Entablar relaciones de canje de publicaciones, informes i datos concurrentes al progreso de la institucion, con las Oficinas e Institutos similares i con Corporaciones Científicas, Literarias, Artísticas e Industriales de Europa i América;
+7.ª Cooperar como ajentes de cada uno de los Gobiernos de la Union para el desempeño de cualquier jestion, iniciativa u oficios concurrentes a los fines de la presente Convencion, ante las administraciones de los demas.
