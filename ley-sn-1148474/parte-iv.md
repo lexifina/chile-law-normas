@@ -1,0 +1,2 @@
+ARTÍCULO IV
+Para los efectos de la unificacion legal del Rejistro, las dos Oficinas Internacionales que, solo se dividen en atencion a la mayor facilidad de las comunicaciones, se consideran como una sola, i a este fin se dispone: a) que ambas lleven los mismos libros i la misma contabilidad, bajo un idéntico sistema; b) que mensualmente se trasmitan entre sí copias autenticadas por los Gobiernos, en cuyos territorios tienen su asiento, de todo rejistro, comunicacion u otros documentos que afecten al reconocimiento del derecho de los propietarios o autores.
