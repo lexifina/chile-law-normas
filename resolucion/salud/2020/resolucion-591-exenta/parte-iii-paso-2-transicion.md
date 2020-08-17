@@ -6,3 +6,6 @@ En el caso de los domicilios particulares, no se contabilizará al grupo familia
 61. Se autorizan las actividades deportivas en lugares públicos y privados. Para aquellas actividades que sean de naturaleza colectiva, podrán concentrarse un máximo de 10 personas. Estas actividades solo podrán realizarse en lugares abiertos.
 Las actividades señaladas en este numeral no podrán contar con público. No está permitido el uso de camarines o lugares cerrados que no sean absolutamente esenciales para el adecuado funcionamiento de las actividades deportivas que se realicen en los lugares abiertos de un establecimiento.
 Asimismo, podrán realizar actividades deportivas aquellas personas que cuentan con la autorización a la que hace referencia el numeral 40 del Capítulo I.
+61 bis. En los centros dependientes del Servicio Nacional de Menores, tanto de administración directa como en los organismos colaboradores, se observarán las siguientes reglas:
+a. Se permiten hasta tres salidas semanales por cada niño, niña o adolescente, previa autorización y con la supervisión de la dirección de la residencia o centro.
+b. Se permiten visitas de vínculos significativos de los niños, niñas y adolescentes a petición de ellas y ellos o de dichas personas.
