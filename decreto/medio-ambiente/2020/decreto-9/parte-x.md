@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 1 de junio de 2020, la renuncia presentada por el señor Anselmo Alejandro Rapimán Marín, RUT 14.479.527-K, Directivo de Exclusiva Confianza, Planta, grado 4° EUS, con residencia en Temuco, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de La Araucanía.
+2. Establécese que el señor Anselmo Alejandro Rapimán Marín, no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 1 de junio de 2020, sin esperar la total tramitación del presente acto.
