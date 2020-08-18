@@ -6,42 +6,49 @@ ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
 Frecuencia Modulada.
 - Zona de servicio : Localidad de Huasco,
 Región de Atacama.
-Superficie delimitada por una
-intensidad de campo mayor
-o igual que 54 dB (μV/m),
-referida al punto de emisión
-de la señal.
+Superficie delimitada por
+una intensidad de campo
+mayor o igual que 54 dB
+(μV/m), referida al punto
+de emisión de la señal.
 - Período de la concesión : 25 años.
 - Plazo inicio de obras : 5 días.
 - Plazo término de obras : 15 días.
-- Plazo inicio de transmisiones : 60 días.
+- Plazo inicio de
+transmisiones : 60 días.
 - Potencia : 100 W.
 - Frecuencia : 102,3 MHz.
 CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 180KF8EHF.
 - Desviación máxima : ±75 kHz.
 - Diagrama de Radiación : Direccional.
-- Ganancia : 7,6 dBd de ganancia máxima.
+- Ganancia : 7,6 dBd de ganancia
+máxima.
 - Polarización : Vertical.
 - Tipo de antenas : Yagi de 3 elementos.
 - Nº Antenas : 2.
-- Altura del centro de radiación : 20 m.
+- Altura del centro de
+radiación : 20 m.
 - Restricción : La altura del terreno sobre
 el nivel del mar, donde se
-ubicará el sistema radiante,
-no debe ser mayor a 200 m.
-- Arreglo de antenas de acuerdo a la siguiente tabla:
+ubicará el sistema
+radiante, no debe
+ser mayor a 200 m.-
+Arreglo de antenas de acuerdo a la siguiente tabla:
 .
 - Largo de cable alimentador : 21 m.
-- Pérdidas en cables, conectores y : 0,8 dB.
-otros
+- Pérdidas en cables,
+conectores y otros : 0,8 dB.
 - Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
 .
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio, Planta : Cerro Huasco s/nº, comuna de Huasco,
-Transmisora y Sistema Radiante Región de Atacama.
-- Coordenadas Geográficas : 28º 29' 13'' Latitud Sur.
-71º 09' 58'' Longitud Oeste.
+- Ubicación del : Cerro Huasco s/nº, comuna
+Estudio, Planta de Huasco, Región de
+Transmisora y Sistema Atacama.
+Radiante
+- Coordenadas Geográficas : 28º 29' 10'' Latitud Sur.
+71º 09' 48'' Longitud
+Oeste.
 Datum WGS84.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
