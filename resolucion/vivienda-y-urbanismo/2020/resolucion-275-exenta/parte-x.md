@@ -1,0 +1,4 @@
+1. Declárese como admisibles las propuestas presentadas para las comunas de: Iquique (localidades de Caleta San Marcos y Chanavayita), Colchane; Pozo Almonte (localidades de La Tirana y Pozo Almonte); Pica y Huara (localidad de Pisagua).
+2. Declárese como elegibles las propuestas presentadas para las comunas de: Iquique (localidades de Caleta San Marcos y Chanavayita), Colchane; Pozo Almonte (localidades de La Tirana y Pozo Almonte); Pica y Huara (Localidad de Pisagua).
+3. Declárese como seleccionada la propuesta presentada por la comuna de Huara, para la localidad de Pisagua, para la intervención del Programa para Pequeñas Localidades, normado por el DS Nº 39 (V. y U.) de 2015, conforme a los considerandos 2º, 3º y 4º de la presente resolución.
+4. Suscríbase con la Ilustre Municipalidad de Huara, un convenio para la localidad de Pisagua, para la implementación del respectivo Programa.
