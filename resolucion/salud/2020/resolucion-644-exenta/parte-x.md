@@ -1,0 +1,1 @@
+1. Autorízase a la Importadora HGH SpA, para la comercialización en el país de productos de tabaco de las marcas Nómade y Nusku, en sus variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
