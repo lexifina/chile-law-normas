@@ -1,0 +1,21 @@
+1. Los pequeños rumiantes (ovinos y caprinos) con destino a faena deben venir amparados por un certificado sanitario oficial, otorgado por la autoridad sanitaria competente del país de origen, que acredite el cumplimiento de las exigencias sanitarias descritas en el punto 2 de la presente resolución, indicando el país, el establecimiento de procedencia, el número de animales y la identificación individual de los animales (a través de un método reconocido por la autoridad sanitaria del país de origen), el consignatario y la identificación del medio de transporte.
+2. Establézcanse las siguientes exigencias sanitarias para la internación a Chile de pequeños rumiantes con destino a faena:
+a. El país o zona de procedencia debe estar reconocido oficialmente libre por la OIE de fiebre aftosa sin vacunación y peste de los pequeños rumiantes, y esta condición sanitaria debe estar evaluada favorablemente por el SAG.
+b. El país o zona de procedencia debe encontrarse libre ante la OIE de prurigo lumbar o scrapie, y esta condición sanitaria debe estar verificada por el SAG.
+c. Si el país o zona de procedencia no es libre de prurigo lumbar o scrapie, la autoridad sanitaria deberá proporcionar los antecedentes de vigilancia y control de la enfermedad, de acuerdo a las recomendaciones de la OIE, para su evaluación por parte del SAG.
+d. El establecimiento de origen de los animales debe cumplir las siguientes condiciones:
+. Encontrarse libre de brucelosis ovina y caprina (Brucella melitensis) según las recomendaciones del código sanitario para los animales terrestres de la OIE.
+. No debe haber presentado casos de agalaxia contagiosa durante los últimos 6 meses.
+. No debe haber presentado casos de fiebre Q, carbunclo bacteridiano o ántrax, ni lengua azul, durante los últimos 12 meses.
+. En el caso de los caprinos, el establecimiento no debe haber presentado casos de pleuroneumonía contagiosa caprina durante los últimos 45 días.
+e. Los animales deben ser nacidos y criados en la zona de procedencia y deben ser sometidos a una cuarentena de mínimo 15 días, bajo control oficial, cuyas instalaciones deben ser aprobadas por la autoridad sanitaria competente.
+f. Durante el período de cuarentena los animales no deben tomar contacto con animales de condiciones sanitarias inferiores a las establecidas en la presente resolución y deben ser sometidos a tratamiento antiparasitario externo (incluyendo un tratamiento antisárnico), cuyo período de resguardo, de carencia o de retiro no supere la fecha de ingreso a Chile.
+g. Durante el período de cuarentena los animales no deben presentar signos clínicos de enfermedades infectocontagiosas.
+h. Los animales deben ser transportados desde el lugar de cuarentena hasta el lugar de embarque y desde el país de origen hasta el país de destino en vehículos sellados por la autoridad sanitaria competente, previamente lavados, desinfectados con un producto de aprobada eficacia y desinfestados con un producto acaricida, sin entrar en contacto con animales ajenos a la exportación y adoptándose todas las medidas necesarias para asegurar las condiciones sanitarias y el bienestar animal, según las recomendaciones de la OIE.
+i. Dentro de las 48 horas previas al embarque, los animales no deben haber presentado signos clínicos de enfermedades infectocontagiosas y no debe existir evidencia de ectoparásitos.
+j. Los animales deben ser embarcados bajo control oficial.
+3. A su arribo al país los animales deben ser enviados directamente al establecimiento faenador, previamente autorizado por el Director Regional del SAG, en medios de transporte sellados por el SAG o por la autoridad sanitaria del país de origen.
+4. El alimento y la cama utilizados durante el transporte deben ser desnaturalizados o destruidos en el establecimiento faenador.
+5. Si al arribo al país se detectara alguna enfermedad, susceptible de transmitirse a través de los animales o de sus productos, el SAG podrá ordenar la reexportación o el sacrificio de los animales, según corresponda.
+6. Los animales a su arribo al establecimiento faenador podrán ser sometidos a las pruebas diagnósticas que, fundadamente, determine el SAG.
+7. Derógase la resolución exenta Nº 1.446, de 1995 , que fija las exigencias sanitarias para la internación a Chile de ovinos con destino a matadero.
