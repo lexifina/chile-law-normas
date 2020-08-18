@@ -6,11 +6,12 @@ ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
 Frecuencia Modulada.
 - Zona de servicio : Localidad de Huasco,
 Región de Atacama.
-Superficie delimitada por
-una intensidad de campo mayor o
-igual que 54 dB (μV/m),
-referida al punto de emisión
-de la señal.
+Superficie delimitada
+por una intensidad de
+campo mayor o igual
+que 54 dB (μV/m),
+referida al punto de
+emisión de la señal.
 - Período de la concesión : 25 años.
 - Plazo inicio de obras : 5 días.
 - Plazo término de obras : 15 días.
@@ -21,15 +22,18 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 180KF8EHF.
 - Desviación máxima : ±75 kHz.
 - Diagrama de Radiación : Direccional.
-- Ganancia : 9,77 dBd de ganancia máxima.
+- Ganancia : 9,77 dBd de ganancia
+máxima.
 - Polarización : Vertical.
 - Tipo de antenas : Yagi de 2 elementos.
 - Nº Antenas : 3.
 - Altura del centro de radiación : 23 m.
-- Restricción : La altura del terreno sobre
-el nivel del mar, donde se
-ubicará el sistema radiante,
-no debe ser mayor a 200 m.
+- Restricción : La altura del terreno
+sobre el nivel del mar,
+donde se ubicará el
+sistema radiante, no
+debe ser mayor
+a 200 m.
 - Arreglo de antenas de acuerdo a la siguiente tabla:
 .
 - Largo de cable alimentador : 24 m.
@@ -38,10 +42,12 @@ otros
 - Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
 .
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio, Planta : Cerro Huasco s/nº, comuna de Huasco,
-Transmisora y Sistema Radiante Región de Atacama.
-- Coordenadas Geográficas : 28º 29' 13'' Latitud Sur.
-71º 09' 58'' Longitud Oeste.
+- Ubicación del Estudio, Planta : Cerro Huasco s/nº,
+Transmisora y Sistema Radiante comuna de Huasco,
+Región de Atacama.
+- Coordenadas Geográficas : 28º 29' 10'' Latitud Sur.
+71º 09' 48'' Longitud
+Oeste.
 Datum WGS84.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la Ley.
