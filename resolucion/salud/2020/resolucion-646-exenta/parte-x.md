@@ -1,0 +1,1 @@
+1.- Autorízase a Ditab Chile SpA, para la comercialización en el país del producto de tabaco de la marca Café Creme, en su variante y formato señalado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
