@@ -1,0 +1,1 @@
+Santiago, 31 de julio de 2020.- Por orden del Consejo de la Comsión para el Mercado Financiero, Gerardo Bravo Riquelme, Secretario General.
