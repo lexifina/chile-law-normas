@@ -1,0 +1,1 @@
+I.- Primero: Apruébese la Intención de Compra y sus Anexos para la compra coordinada y contratación del servicio de "Diseño e Implementación de Programas de Capacitación", para Subsecretaría de Vivienda y Urbanismo, dentro del contexto del programa denominado Campus, desarrollado por el Servicio Civil, según lo descrito en el considerando segundo.
