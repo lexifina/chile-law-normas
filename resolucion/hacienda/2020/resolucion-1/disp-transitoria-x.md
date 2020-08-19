@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente resolución entrará en vigencia al mes siguiente de publicada en el Diario Oficial. Sus efectos se prolongarán hasta que se adopte el acuerdo a que se refiere el artículo 38 bis de la Constitución Política de la República.
