@@ -1,0 +1,1 @@
+Artículo decimotercero. Informe de estado de avance. La SMA elaborará anualmente un informe de estado de avance del Plan, para lo cual los organismos públicos señalados reportarán en el mes de enero de cada año el registro de las actividades realizadas en el año calendario anterior, en la forma y modo que establezca la Superintendencia.
