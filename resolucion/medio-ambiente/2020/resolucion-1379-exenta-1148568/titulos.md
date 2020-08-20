@@ -1,0 +1,1 @@
+PRIMERO. Dictar la Instrucción General sobre registro y reporte del estado de avance del Plan de Prevención y Descontaminación Atmosférica para las comunas de Concón, Quintero y Puchuncaví, en los términos establecidos a continuación:
