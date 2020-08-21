@@ -1,0 +1,1 @@
+Por resolución exenta N° 1.821, de 18 de agosto de 2020, de esta Subsecretaría, establece metodología a la que se refiere el artículo 4° letra e) del DS N° 320, de 2001 , de este Ministerio, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
