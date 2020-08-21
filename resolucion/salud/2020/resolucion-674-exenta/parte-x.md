@@ -1,0 +1,1 @@
+1. Autorízase a la Empresa British American Tobacco Chile Operaciones S.A., para la comercialización en el país del producto de tabaco de la marca Pall Mall, en las variantes y formato señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
