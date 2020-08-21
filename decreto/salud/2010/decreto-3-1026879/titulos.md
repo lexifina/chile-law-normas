@@ -15,6 +15,7 @@ PÁRRAFO TERCERO: DEL PROCEDIMIENTO APLICABLE A LA SOLICITUD DE REGISTRO.
 PÁRRAFO CUARTO: DE LOS PROCEDIMIENTOS ESPECIALES DE REGISTRO.
 1º Del procedimiento abreviado de registro.
 2º Del procedimiento simplificado de registro.
+3º Del procedimiento acelerado de registro.
 PÁRRAFO QUINTO: VIGENCIA, SUSPENSIÓN Y CANCELACIÓN DEL REGISTRO SANITARIO.
 PÁRRAFO SEXTO: DE LAS MODIFICACIONES DEL REGISTRO SANITARIO.
 1º De los aspectos técnicos sanitarios.
