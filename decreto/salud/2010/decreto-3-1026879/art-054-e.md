@@ -1,0 +1,1 @@
+Artículo 54º E.- Siempre que no se requieran complementos, rectificaciones, aclaraciones o enmiendas por parte del solicitante, la tramitación acelerada no podrá exceder de tres meses contados desde que es recibida la solicitud con todos los antecedentes.
