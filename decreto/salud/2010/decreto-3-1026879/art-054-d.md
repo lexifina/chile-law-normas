@@ -1,0 +1,1 @@
+Artículo 54º D.- Para productos farmacéuticos reconocidos por las Agencias Regulatorias especificadas precedentemente, se reconocerán las autorizaciones y certificaciones de éstas, tales como Buenas Prácticas de Manufactura (GMP) y estudios de bioequivalencia.
