@@ -1,0 +1,1 @@
+Artículo primero: Cada establecimiento de salud tendrá un plazo de seis meses contados desde la entrada en vigencia del presente reglamento para elaborar los protocolos locales de adecuación para la aplicación de las medidas dispuestas precedentemente, e implementar el sistema de seguimiento dispuesto en el artículo 20.
