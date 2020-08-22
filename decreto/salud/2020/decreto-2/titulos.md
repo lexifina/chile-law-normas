@@ -1,0 +1,6 @@
+Artículo único: Apruébese el siguiente "Reglamento que regula el derecho a la atención preferente dispuesto en la ley Nº 20.584 .":
+TÍTULO I. DISPOSICIONES GENERALES
+TÍTULO II.- DE LAS MEDIDAS MÍNIMAS A APLICAR PARA LA ATENCIÓN PREFERENTE Y OPORTUNA
+TÍTULO III.- DEL PROCESO DE RECLAMO Y SANCIONES
+TÍTULO IV. VIGENCIA
+TÍTULO V. ARTÍCULOS TRANSITORIOS
