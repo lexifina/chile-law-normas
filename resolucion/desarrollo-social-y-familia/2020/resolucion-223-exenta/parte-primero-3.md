@@ -1,0 +1,1 @@
+PRIMERO: Para los efectos de verificar los requisitos de los artículos 1º, 4º o 5º de la ley Nº 21.230, en los términos de los incisos primero y tercero del artículo tercero de la presente resolución, se estará a lo señalado en los artículos primero transitorio de la ley Nº 21.243 y primero transitorio de la ley Nº 21.251.
