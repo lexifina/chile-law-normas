@@ -1,0 +1,17 @@
+ADECUA PROTOCOLO DE FUNERALES
+Núm. 13.385 exenta.- Puerto Montt, 10 de julio de 2020.
+Visto:
+1.- El Oficio de Gabinete Presidencial Nº 3 de fecha 16 de marzo de 2020 que imparte instrucciones y medidas de prevención y reacción por casos de Covid-19 a los ministros y a los servicios públicos que dependan o se relacionen a través de ellos;
+2.- Declaración de la Organización Mundial de la Salud de fecha 11 de marzo de 2020 que declaró que el brote mundial del virus coronavirus-2 del síndrome respiratorio agudo grave (SARS-CoV2) que produce la enfermedad del Coronavirus 2019 denominada Covid-19 a nivel mundial puede considerarse como Pandemia;
+3.- El decreto supremo Nº4 de fecha 5 de febrero de 2020 que declara Alerta Sanitaria en todo el país para enfrentar la propagación del virus coronavirus-2 entre la población;
+4.- Resolución exenta Nº 341 del Ministerio de Salud de fecha 12 de mayo de 2020 , que dispone medidas sanitarias que indica por brote de Covid-19.
+Considerando:
+1.- Que con fecha 29 de mayo de 2020 se dictó la resolución 11.485 que aprobó protocolo para funerales en la Región de Los Lagos.
+2.- Que en la Mesa Regional de Salud Intercultural de la Región de Los Lagos se requirió la incorporación en el protocolo ya señalado del enfoque intercultural, considerando las tradiciones y cosmovisión del pueblo Mapuche Huilliche.
+3.- Que el 12 de junio de 2020 la Corporación Nacional de Desarrollo Indígena (Conadi) de la Región de Los Lagos presentó propuesta que complementa Protocolo para funerales de esta región según cosmovisión de Pueblos Originarios.
+4.- Que el 23 de junio de 2020 don Bernardo Rumian Lemuy, Werken del Cacicado Territorio Kunko, comuna de San Juan de la Costa, y como integrante de la mesa de Salud Intercultural de la Seremi de Salud de la Región de Los Lagos ingresó propuesta y observaciones al protocolo de funerales.
+5.- Que el 24 de junio de 2020 el Jefe Regional del Instituto Nacional de Derechos Humanos, señor Mauricio Maya Salinas, solicita pronunciamiento respecto a la incorporación de estándares internacionales de derechos humanos en el referido protocolo de funerales.
+6.- Que de acuerdo a lo señalado y en base al estudio efectuado por esta Secretaría Regional Ministerial de Salud es indispensable adecuar el protocolo para dar respuesta satisfactoria tanto a lo dispuesto en el Convenio 169 de la OIT , Declaración de las Naciones Unidas sobre los derechos de los pueblos indígenas, ley 19.253 , como asimismo y en forma especial propiciar el respeto y protección de la cultura, forma de vida, tradiciones y costumbres propias de los pueblos originarios.
+Teniendo presente:
+Lo establecido en el artículo 19 Nº1 y 9 de la Constitución Política de la República; lo establecido en el DFL Nº725/1967 o Código Sanitario; lo dispuesto en el DS Nº 357/1970 del Ministerio de Salud que aprobó el "Reglamento General de Cementerios"; DS Nº 594/1999 del Ministerio de Salud que aprobó el "Reglamento sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo"; DFL Nº1 del año 2005 que fija el texto refundido y actualizado del decreto ley Nº 2.763 de 1979 y de las leyes Nº 18.933 y Nº 18.469; ley 19.880 sobre Procedimiento Administrativo; decreto supremo Nº 136/2004, Reglamento Orgánico del Ministerio de Salud; el decreto Nº4 de fecha 5 de febrero de 2020 del Ministerio de Salud; decreto supremo Nº51 de 2018 del Ministerio de Salud y resolución Nº 7 de 2019 de la Contraloría General de la República, en uso de mis facultades, dicto la siguiente:
+Resolución:
