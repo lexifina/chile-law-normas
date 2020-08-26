@@ -1,0 +1,2 @@
+Por resolución N° 1.353, de 14 de julio de 2020, del Servicio Nacional de Pesca y Acuicultura, acoge solicitud de Granja Marina Tornagaleones S.A. y de Cermaq Chile S.A. de configuración de causa de fuerza mayor, por razón que indica y modifica resolución 5.948 de 2016 y 3.537 de 2015 de este Servicio que fija descanso sanitario de centros de cultivo que señala.
+El texto íntegro de la resolución se encuentra publicado en la página de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.
