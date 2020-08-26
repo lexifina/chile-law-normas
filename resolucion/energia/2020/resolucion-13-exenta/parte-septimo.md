@@ -1,0 +1,1 @@
+Séptimo: Recházase la solicitud de suspensión de los efectos de los resuelvos N os 2 y 3 de la resolución N° 6/2020, contenida en la carta NPA-G-RDNOR-DP-CAR-3375, de 15 de julio de 2020, y en el primer otrosí de la presentación de 10 de julio de 2020, ambas de Redenor.
