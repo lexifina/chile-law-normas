@@ -1,0 +1,3 @@
+1. La Red Vial Básica de la ciudad de Linares estará constituida por las vías que se detallan a continuación, las que se agruparán de acuerdo a las siguientes categorías viales:
+2. Cualquier modificación en las características físicas u operacionales de las vías antes individualizadas, que comprometan la operación de vehículos y/o peatones, así como de proyectos de construcción de nuevas vías que incidan en la red vial básica, deberán ser aprobadas por la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región del Maule.
+3. Déjese sin efecto la resolución exenta Nº 222, de 30 de noviembre de 1995 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región del Maule.
