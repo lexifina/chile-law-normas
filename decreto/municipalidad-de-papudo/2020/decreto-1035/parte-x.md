@@ -1,0 +1,4 @@
+1° Extiéndase el plazo de postergación de aprobación de permisos para edificios mayores a 4 pisos por el plazo de 4 meses a contar del 20 de agosto de 2020.
+2° Indíquese que el área afecta a esta postergación es el área urbana definida en el polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-14-1, graficado en el plano de postergación de permisos de edificación asociado a la actualización del Plan Regulador Comunal.
+3° Infórmese a la comunidad mediante la publicación en el Diario Oficial y en un medio de comunicación escrita de mayor cobertura comunal. Además de lo anterior, sírvase subir el presente documento a la página web municipal.
+4° Remítase copia de este decreto a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso y a todas las autoridades competentes sobre lo referido.
