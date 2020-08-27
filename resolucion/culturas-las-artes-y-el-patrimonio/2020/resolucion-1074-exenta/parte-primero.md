@@ -1,0 +1,3 @@
+Artículo primero: Modifícase la letra G) del artículo primero de la resolución Nº 268, de 2013 , del ex Consejo Nacional de la Cultura y las Artes, en los términos que se indican a continuación:
+a) En el Nº 2, agrégase la frase "y colaboración" a continuación de la palabra "cooperación";
+b) Agrégase un numeral 3) con el siguiente texto: "Suscribir, aprobar y modificar convenios de cooperación y colaboración sin transferencia de recursos con personas naturales y/o jurídicas -públicas o privadas- para la realización de actividades sin fines de lucro cuya gestión sea competencia del Departamento de Ciudadanía Cultural o la dependencia que le suceda en sus funciones.".
