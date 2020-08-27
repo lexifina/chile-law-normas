@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 6 de julio de 2020, a don José Manuel Rebolledo Cáceres, RUT N° 8.408.187-6, en el cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la EUS, destinado en la Región del Biobío.
+2.- Establézcase que, por razones impostergables de buen servicio, el señor Rebolledo Cáceres asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
