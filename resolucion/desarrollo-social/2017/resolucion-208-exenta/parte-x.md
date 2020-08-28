@@ -1,2 +1,0 @@
-1° Delégase en el (la) Jefe(a) del Departamento de Administración Interna lo siguiente: La facultad de efectuar la contratación directa contenida en la letra j) del N° 7 del artículo 10° del reglamento de la ley N° 19.886 y siempre que ésta no supere las 100 UTM y se formalice mediante la emisión de la orden de compra y la aceptación de ésta por parte del proveedor.
-2° Remítase copia de la presente resolución a la Fiscalía, a la División de Administración y Finanzas, al Departamento de Administración Interna y a la Oficina de Partes.
