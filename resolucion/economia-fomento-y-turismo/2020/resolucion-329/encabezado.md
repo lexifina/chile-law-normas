@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DE CONSEJO Nº 3.067, DE 2020, QUE "DEJA SIN EFECTO ACUERDOS DE CONSEJO Nº 2.939, DE 2016, Nº 2.955 Y Nº 2.985, AMBOS DE 2017, Y Nº 3.024, DE 2018; Y PONE TÉRMINO AL "COMITÉ DE INDUSTRIAS INTELIGENTES""
+Núm. 329.- Santiago, 1 de abril de 2020.
+Visto:
+1. Que, el artículo 7º del decreto con fuerza de ley Nº 211, del Ministerio de Hacienda, de 1960, dispone: "El Consejo podrá, asimismo, delegar en el Vicepresidente Ejecutivo, y a petición de éste, en otros funcionarios de la Institución o en Comités cuyos miembros podrán tener la calidad de Consejeros, de funcionarios de la Corporación o de personas extrañas a ella, que el propio Consejo designará, el conocimiento y resolución de materias determinadas."
+2. Que, en ejercicio de esa facultad, y por acuerdo de Consejo Nº 2.939, de 2016, se creó el "Comité de Industrias Inteligentes" y aprobó las normas por las cuales deberá regirse, el que fue ejecutado por la resolución (A) Nº 219, de 2016, de Corfo, aprobándose por ésta el Reglamento del Comité.
+3. Que, el acuerdo de Consejo individualizado en el numeral precedente ha sido modificado por los acuerdos Nº 2.955 y Nº 2.985, ambos de 2017, y Nº 3.024, de 2018; ejecutados por las resoluciones (A) Nº 82, de 2017, Nº 25, de 2018, y Nº 25 de 2019, todas de Corfo, que, además, modificaron el Reglamento del mencionado Comité.
+4. Que, se ha estimado conveniente que Corfo retome funciones y atribuciones que habían sido delegadas en Comités, asumiéndolas con sus gerencias, decisión que guarda relación con un esfuerzo de racionalización de recursos destinados al funcionamiento de dichos organismos técnicos.
+5. Que, por acuerdo de Consejo Nº 3.067, de 2020, se dejó sin efecto los Acuerdos de Consejo Nº 2.939, de 2016, Nº 2.955 y Nº 2.985, ambos de 2017, y Nº 3.024, de 2018; poniéndose término a la delegación realizada por éstos al "Comité de Industrias Inteligentes".
+Resuelvo:
