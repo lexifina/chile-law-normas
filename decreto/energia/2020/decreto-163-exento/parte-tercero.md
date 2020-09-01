@@ -1,0 +1,1 @@
+Artículo tercero: Iníciese inmediatamente, a partir de la publicación en el Diario Oficial del presente decreto, el proceso de elaboración de bases de licitación de la obra nueva correspondiente al proyecto "Nueva Línea de Transmisión Eléctrica Kimal - Lo Aguirre".

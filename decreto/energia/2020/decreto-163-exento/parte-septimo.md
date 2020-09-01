@@ -1,0 +1,1 @@
+Artículo séptimo: Las bases de licitación, en consideración a la envergadura del Proyecto Kimal - Lo Aguirre, deberán considerar aspectos técnicos, sociales, ambientales y económicos que pudiesen afectar el desarrollo del proyecto.
