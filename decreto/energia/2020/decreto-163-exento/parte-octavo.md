@@ -1,0 +1,1 @@
+Artículo octavo: En todo lo no modificado por el presente acto administrativo, se mantienen íntegramente vigentes e inalterables las condiciones establecidas en el decreto Nº 231, en lo pertinente y que no resulte contradictorio con lo decretado en los artículos anteriores.
