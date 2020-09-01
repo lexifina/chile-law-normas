@@ -1,0 +1,1 @@
+Artículo cuarto: Establécese el plazo máximo de licitación y adjudicación del proyecto "Nueva Línea de Transmisión Eléctrica Kimal - Lo Aguirre" en 14 meses, contado a partir de la fecha de publicación del presente decreto en el Diario Oficial.
