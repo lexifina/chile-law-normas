@@ -1,0 +1,1 @@
+Segundo: Déjese establecido que el Comité de Agua Potable Rural de Currarrehue deberá implementar todas aquellas medidas que sean necesarias para evitar el colapso del sistema de alcantarillado de la comuna de Curarrehue y de esta forma asegurar su buen funcionamiento, con el fin de evitar poner en riesgo la salud de la población de dicha comuna.
