@@ -1,0 +1,1 @@
+Segundo: La delegación de facultades efectuada por el presente acto administrativo será esencialmente revocable y deberá ejercerse con la debida coordinación con el área de Competencias Laborales de la institución.
