@@ -1,0 +1,1 @@
+Artículo sexto: En caso de corresponder, el Coordinador podrá establecer en las bases de licitación nuevos VI y COMA referenciales en función de las características técnicas que en definitiva se establezcan.
