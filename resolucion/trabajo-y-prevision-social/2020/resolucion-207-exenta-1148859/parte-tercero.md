@@ -1,0 +1,1 @@
+Tercero: Notifíquese la presente resolución a las personas que ejercen la Jefatura titular y subrogante del Área de Relaciones Institucionales y Comunicaciones de esta Comisión, adjuntándose copia íntegra de la misma.
