@@ -1,0 +1,2 @@
+1.- Compleméntese el decreto alcaldicio Nº 1.198, de fecha 10 de agosto de 2020 , y procédase a la publicación del mismo y de la presente resolución, por medio de la Dirección Jurídica, a través de una inserción en el Diario Oficial, atendido lo dispuesto en el artículo 48 de la ley Nº 19.880, que establece bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
+2.- Nómbrese, en calidad de funcionario instructor del procedimiento a don Enzo Botto Muñoz, Director Jurídico municipal, grado 08, escalafón directivo.
