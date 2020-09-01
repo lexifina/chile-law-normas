@@ -1,0 +1,1 @@
+Tercero: Téngase presente, que en todo lo no modificado por la presente resolución queda a firme la resolución exenta Nº J1-3.299, de fecha 03.07.2020 de la Secretaría Regional Ministerial de Salud de la Araucanía.
