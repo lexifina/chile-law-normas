@@ -1,10 +1,5 @@
 III. Aislamientos o cuarentenas a poblaciones determinadas
-5. Dispóngase que todas las personas mayores de 75 años deben permanecer en cuarentena, es decir, en sus domicilios habituales.
-Sin perjuicio de lo dispuesto precedentemente, autorízase a las personas mayores de 75 años a salir de sus domicilios, por un máximo de una hora al día, conforme se señala a continuación:
-a. Aquellas personas mayores de 75 años que residan en una localidad que se encuentre en el Paso 1-Cuarentena o en el Paso 2-Transición, conforme a lo señalado en el Capítulo II de esta resolución, podrán salir de sus domicilios hasta una distancia de 200 metros a la redonda, solo los días lunes, jueves y sábado entre las 10:00 y las 12:00 horas, o entre las 15:00 y las 17:00 horas.
-b. Aquellas personas mayores de 75 años que residan en una localidad que, conforme al Capítulo II de la presente resolución, no se encuentren en los pasos señalados en el literal a precedente, podrán salir de sus domicilios durante, cualquier día de la semana, entre las 10:00 y las 12:00 horas o entre las 15:00 y las 17:00 horas.
-Las personas mayores de 75 años que hagan uso de la autorización señalada deberán cumplir con todas las medidas sanitarias vigentes, no ingresar ni circular por lugares cerrados y deberán portar su carnet de identidad. Podrán ser acompañados por una persona, quien deberá cumplir con las mismas medidas señaladas.
-La autorización referida en este numeral comenzará a regir a las 05:00 horas del día 25 de julio de 2020, y tendrá carácter indefinido, hasta que las condiciones epidemiológicas permitan su suspensión.
+5. Eliminado.
 6. Dispóngase la cuarentena de todos los residentes de Establecimientos de Larga Estadía de Adultos Mayores.
 El acceso a dichos centros estará restringido a las personas estrictamente necesarias para el adecuado funcionamiento del establecimiento. Para dichos efectos, se establecerán controles sanitarios para el ingreso y salida del establecimiento.
 Déjase constancia que la medida de este numeral comenzó a regir a las 05:00 horas del día 3 de abril de 2020 y tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
@@ -25,6 +20,10 @@ Se entenderá por contacto estrecho aquella persona que ha estado en contacto co
 Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 11. Dispóngase que las personas que ingresen al país, sin importar el país de origen, deben cumplir con la medida de cuarentena por 14 días. Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 La circunstancia de contar con un resultado negativo en un test de PCR para SARS-CoV-2 no eximirá a la persona del cumplimiento total de la cuarentena dispuesta en este numeral.
+La Secretaría Regional Ministerial de Salud de la región por donde se efectúe el ingreso al país, podrá excepcionar de lo dispuesto en los dos párrafos precedentes a la persona que así lo solicite, siempre que adjunte lo siguiente:
+a) Una declaración jurada indicando el motivo de su ingreso y las razones por las cuales dicho ingreso es impostergable e incompatible con el cumplimiento de una cuarentena de 14 días; y,
+b) El resultado negativo de un test PCR para SARS-Cov-2. La toma de este examen deberá realizarse en territorio nacional y será de responsabilidad de quien quiera hacer uso de esta excepción;
+Durante la tramitación de la autorización sanitaria de la que trata el párrafo anterior, el solicitante deberá permanecer en cuarentena o aislamiento.
 12. Dispóngase que las personas que sean caracterizadas como caso probable deberán permanecer en aislamiento por 14 días desde la fecha de inicio de los síntomas.
 Se entenderá como caso probable aquellas personas que han estado expuestas a un contacto estrecho de un paciente confirmado con Covid-19, en los términos del numeral 10 de esta resolución, y que presentan al menos uno de los síntomas de la enfermedad del Covid-19 señalados en el numeral siguiente.
 No será necesaria la toma de examen PCR para las personas que se encuentren contempladas en la descripción del párrafo anterior. Sin perjuicio de lo anterior, si la persona habiéndose realizado el señalado examen PCR hubiera obtenido un resultado negativo en este, deberá completar igualmente el aislamiento en los términos dispuestos precedentemente.
