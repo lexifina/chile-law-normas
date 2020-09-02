@@ -1,0 +1,4 @@
+1°.- Apruébase el siguiente programa de expropiación para el año 2020, en la Región de Valparaíso, para la adquisición de terrenos, todos ubicados en la comuna de Viña del Mar, que se destinarán a la implementación del Proyecto Prolongación 6 Oriente entre 11 y 13 Norte y Avenida Alessandri, comuna de Viña del Mar, Código Bip 30108234-0, según Planos DRS-P N° 12164 de fecha agosto de 2019 y DRS-P N° 10639 de fecha agosto de 2019, elaborados por el Serviu de la Región de Valparaíso, y que se indican a continuación:
+Superficie aproximada de suelo en lotes a expropiar: 13.641,4 metros cuadrados.
+Superficie aproximada de construcción en lotes a expropiar: 6.845,1 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso, si lo hubiere.
