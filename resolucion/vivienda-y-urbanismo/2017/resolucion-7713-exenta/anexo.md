@@ -376,7 +376,6 @@ a) Calicatas:
 2.5.3. Enfierradura
 . Las cuantías deben quedar indicadas por el calculista en la memoria de cálculo, justificando detalladamente las hipótesis de diseño, las que deberán ser evaluadas y aprobadas por Serviu.
 . En el caso de edificios de más de 5 niveles, se debe aplicar las indicaciones de carácter constructivo establecidas en el DS 60 Minvu. En caso de 5 o menos niveles, se debe aplicar los siguientes detalle s:
-.
 2.6. MUROS Y ELEMENTOS ESTRUCTURALES CON ENTRAMADOS VERTICALES DE MADERA O ACERO
 2.6.1. Madera
 . Para asegurar la estabilidad y durabilidad del material en obra, el acopio debe considerar las condiciones climáticas del lugar y resguardar el contenido de humedad especificado en el proyecto. Para ello, se recomienda que el acopio de los paquetes de madera quede separado del terreno a través de tacos o pallets, y protegidos de las condiciones de humedad.
@@ -752,7 +751,7 @@ d. Para la cocina se deja el arranque equipado con su correspondiente válvula d
 . Deberá contener un diagrama unilineal, plastificado al interior del tablero donde se deberá indicar cada circuito y los sectores que protege además qué tipo de circuito corresponde.
 . Las uniones al interior del tablero, solo se permiten a través de las barras de distribución. Se prohíbe realizar uniones entre conductores en forma directa.
 4.6. RED INTERNA DE TELECOMUNICACIONES (RIT)
-. Todo proyecto de edificación de vivienda deberá considerar las instalaciones mínimas necesarias para cobijar las redes de telecomunicaciones de la forma que se especifica en reglamento Subtel respectivo.
+Se ejecutarán cuando corresponda, de acuerdo a lo establecido en la Ley General de Telecomunicaciones y en el reglamento respectivo, aprobado mediante decreto N° 167, de 2016, del Ministerio de Transportes y Telecomunicaciones o el que lo reemplace.
 5. OBRAS EXTERIORES
 5.1. PAVIMENTOS EXTERIORES
 . Se accederá a las viviendas mediante faja de hormigón de 7 cm de espesor y 80 cm de ancho, o pastelones asentados en gravilla y ripio u otra solución aceptada por Serviu, desde el acceso dispuesto en línea de cierro hasta la puerta de acceso a la vivienda.
