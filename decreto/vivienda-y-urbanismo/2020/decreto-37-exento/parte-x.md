@@ -1,0 +1,4 @@
+1. Apruébase el programa de expropiaciones para la implementación del proyecto denominado "Mejoramiento Integral Infraestructura Ferroviaria, Tramo Alameda Melipilla", cuyos terrenos serán destinados a la ejecución del paso desnivelado "Domingo Santa María" ubicado en la comuna de El Monte, y del paso vehicular desnivelado "El Sotillo", ubicado en la comuna de Peñaflor, en la Región Metropolitana de Santiago, Código BIP 40019826-0, según las 10 fichas de evaluación de terrenos elaboradas por la Seremi, que se adjuntaron al memorándum citado en los vistos de este decreto, y según los 10 planos de expropiación, sin número, elaborados en marzo y abril del año 2020 por el Serviu Metropolitano, referidos a los lotes que se indican a continuación:
+.
+Superficie total aproximada de inmuebles a expropiar: 51.654,25 metros cuadrados.
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Talagante, si lo hubiere.
