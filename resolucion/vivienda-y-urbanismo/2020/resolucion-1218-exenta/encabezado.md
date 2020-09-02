@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 831 EXENTA (V. Y U.), DE 2020, QUE AUTORIZA LA APLICACIÓN DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL, REGULADO POR EL DS N° 19 (V. Y U.), DE 2016, Y LA REALIZACIÓN DE LLAMADO A CONCURSO PARA LA PRESENTACIÓN DE PROYECTOS EN TERRENO PROPIEDAD DEL SERVIU REGIÓN METROPOLITANA, EN LA COMUNA DE CERRILLOS
+Santiago, 13 de agosto de 2020.- Hoy se resolvió lo que sigue:
+Núm. 1.218 exenta.
+Visto:
+a) El DS N° 19 (V. y U.), de 2016 , publicado en el Diario Oficial del 14 de julio de 2016, que reglamenta el Programa de Integración Social y Territorial, especialmente en la forma modificada por el DS N° 16 (V. y U.), de 2019, publicado en el Diario Oficial del 23 de julio de 2020, y
+b) La resolución exenta N° 831 (V. y U.), de fecha 14 de mayo de 2020, que autoriza la aplicación del Programa de Integración Social y Territorial, regulado por el DS N° 19 (V. y U.), de 2016, y la realización de un Llamado a Concurso para la Presentación de Proyectos en Terreno de propiedad del Serviu Región Metropolitana, en la comuna de Cerrillos, y
+Considerando:
+a) Que por el resuelvo 1° de la resolución exenta N° 831 (V. y U.), de 14 de mayo de 2020, se autorizó la aplicación del Programa de Integración Social y Territorial, regulado por el DS N° 19 (V. y U.), de 2016, en un terreno de propiedad del Serviu Región Metropolitana, ubicado en el sector Ciudad Parque Bicentenario de la comuna de Cerrillos, y la realización de un llamado a concurso para la presentación de proyectos en dicho terreno;
+b) Que, en virtud de lo dispuesto en el inciso quinto del artículo 1° del DS N° 19 (V. y U.), de 2016, en la forma modificada por el DS N° 16 (V. y U.), de 2019, el Ministro de Vivienda y Urbanismo se encuentra facultado para autorizar, mediante resoluciones fundadas, la realización de llamados a postulación en condiciones especiales;
+c) Que, la fecha impostergable de inicio de los juegos Panamericanos, a realizarse en el mes de octubre de 2023, implica que los proyectos habitacionales que se seleccionen a través del llamado a concurso autorizado por la referida resolución exenta N° 831, deberán cumplir estrictamente con la programación del proyecto comprometido por la Entidad Desarrolladora a cargo de su gestión, y
+d) Los correos electrónicos de fechas 5 y 10 de agosto de 2020, de los Jefes de la División de Política Habitacional y de la División Jurídica, respectivamente, que dan cuenta de la conformidad con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
