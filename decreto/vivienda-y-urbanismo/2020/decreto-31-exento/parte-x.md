@@ -1,0 +1,3 @@
+1° Apruébase el programa de expropiación para la ejecución del proyecto "Reposición Puente Arturo Prat, comuna de Curanilahue", código BIP 30134465-0, en la comuna de Curanilahue, Región del Biobío, según el Plano General de Expropiación "Reposición de Puente Arturo Prat, comuna de Curanilahue", S8R, elaborado por el Serviu de la Región del Biobío, a escala 1:250, de diciembre de 2018, que comprende los inmuebles que se especifican a continuación:
+Superficie total aproximada a expropiar: 379,4 m² (trescientos setenta y nueve coma cuatro metros cuadrados).
+2° El presente decreto será publicado en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
