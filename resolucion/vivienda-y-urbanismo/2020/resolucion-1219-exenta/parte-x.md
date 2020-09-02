@@ -1,0 +1,7 @@
+1. Defínese la "Ciudad Parque Bicentenario", ubicada en la comuna de Cerrillos, de la Región Metropolitana, como una zona en la que se podrán desarrollar proyectos habitacionales, en el marco del Programa de Integración Social y Territorial, que consideren un porcentaje de viviendas cuyo precio de venta podrá exceder los máximos establecidos en la letra a) del artículo 7° , del DS N° 19 (V. y U.), de 2016 , las que no serán objeto de un subsidio. La zona definida es la comprendida dentro del polígono delimitado por las avenidas que se indican:
+. Hacia el Norte: Avenida Departamental.
+. Hacia el Sur: Avenida Lo Errázuriz - Calle Pablo Neruda.
+. Hacia el Oriente: Avenida General Velásquez.
+. Hacia el Poniente: Avenida Pedro Aguirre Cerda.
+De acuerdo a lo establecido en el artículo 7° letra c) del DS N° 19, el porcentaje de viviendas a vender en las condiciones autorizadas por el presente resuelvo será fijado en las resoluciones de los Llamados correspondientes, las que en todo caso no podrán superar el 40% del total de viviendas del proyecto.
+2. Autorízase para la zona definida en el resuelvo anterior, un precio de venta de vivienda, con aplicación de un subsidio, de hasta 2.400 UF, lo que solo será aplicable a proyectos seleccionados en llamados realizados con posterioridad al 23 de julio de 2020, fecha de publicación del DS N° 16 (V. y U.), de 2019, a que se refiere el Visto a) de la presente resolución. Estas viviendas deberán destinarse a familias de sectores medios.
