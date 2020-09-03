@@ -1,0 +1,1 @@
+2.- Se deja sin efecto la resolución Nº 45 de 2020, de Corfo, que ejecutaba originalmente el Acuerdo Nº 301 de 2020, del Comité de Capital de Riesgo, en virtud de lo indicado en los considerandos del presente acto administrativo.
