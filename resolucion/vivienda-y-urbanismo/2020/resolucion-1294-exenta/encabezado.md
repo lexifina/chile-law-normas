@@ -1,0 +1,19 @@
+EXIME DE CUMPLIR REQUISITOS A LOS PROYECTOS QUE INDICA, MODIFICA RESOLUCIÓN Nº 208 EXENTA (V. Y U.), DE 2020 Y APRUEBA PROYECTOS SELECCIONADOS DEL LLAMADO A CONCURSO NACIONAL PRIMER CIERRE AÑO 2020, CORRESPONDIENTE AL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL DS Nº 19 (V. Y U.), DE 2016
+Santiago, 31 de agosto de 2020.- Hoy se resolvió lo que sigue:
+Núm. 1.294 exenta.
+Visto:
+a) El DS Nº 19 (V. y U.), de 2016, publicado en el Diario Oficial del 14 de julio de 2016, que reglamenta el Programa de Integración Social y Territorial;
+b) La resolución exenta Nº 208 (V. y U.), de 2020, publicada en Diario Oficial del 7 de febrero de 2020, que dispuso el Llamado a Concurso Nacional año 2020 para Presentación de Proyectos Habitacionales, para el citado Programa;
+c) La resolución exenta Nº 41 (V. y U.), de fecha 9 de enero de 2020, y su modificación, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2020 para el otorgamiento de subsidios habitacionales y señala el monto de recursos destinados, entre otros, al programa regulado por el DS Nº 19 (V. y U.), de 2016, y
+Considerando:
+a) Que por el resuelvo 1º de la resolución exenta Nº 208 (V. y U.), de 2020, se llamó a concurso nacional año 2020 para presentación de proyectos habitacionales, del Programa de Integración Social y Territorial DS Nº 19 (V. y U.), de 2016, con un primer cierre el 30 de abril de 2020;
+b) Que es necesario modificar el número de cupos de subsidio, de acuerdo a la distribución regional correspondiente al primer cierre, que considera las regiones de O'Higgins, del Maule, de Ñuble, del Biobío, de La Araucanía, de Los Ríos, de Los Lagos y de Magallanes, para el llamado dispuesto por la resolución exenta Nº 208 (V. y U.), de 2020, producto de la disponibilidad de recursos y de la oferta presentada;
+c) Que de acuerdo a lo establecido en los artículos 2º y 12º del DS Nº 19 (V. y U.), de 2016, la Comisión Evaluadora se constituyó para calificar los proyectos presentados al primer cierre del llamado dispuesto por el resuelvo 1º de la resolución exenta Nº 208, también de este Ministerio, de 2020, sancionando aquellos proyectos elegibles que cumplen con los aspectos señalados como "Mínimo esperado" y que obtuvieron un puntaje de 200 puntos o más, para que participen del proceso de selección del Programa de Integración Social y Territorial; considerando además la facultad de eximir de una o más de las exigencias por parte del Sr. Ministro de Vivienda y Urbanismo, que figura en el inciso final del artículo 11º del DS Nº 19 precitado;
+d) Que mediante los siguientes oficios dirigidos al Sr. Ministro de Vivienda y Urbanismo:
+. Nº 1.014, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de O'Higgins, de fecha 27 de julio de 2020;
+. Nº 1.519, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío, de fecha 30 de julio de 2020;
+. Nº 807, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Los Ríos, de fecha 27 de julio de 2020;
+Se solicita eximir a diversos proyectos de alguno de los requisitos y condiciones establecidas en el artículo 10º del DS Nº 19 (V. y U.), de 2016, por las razones que en cada oficio se señalan;
+e) Que, en virtud de los fundamentos señalados en los oficios singularizados en el considerando anterior, se ha estimado pertinente acceder a algunas de las exenciones solicitadas, teniendo en cuenta que la ejecución de los proyectos para los cuales se han solicitado exenciones, es de alta relevancia para las comunas donde se emplazan, de acuerdo a los criterios regionales.
+f) Los correos electrónicos de fecha 13 de agosto de 2020, que dan cuenta de la conformidad del Jefe de División de Política Habitacional y de la Jefa de la División Jurídica, respectivamente, con el tenor del presente acto administrativo, dicto la siguiente,
+Resolución:
