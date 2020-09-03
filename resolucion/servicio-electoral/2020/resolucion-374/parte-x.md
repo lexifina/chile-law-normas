@@ -1,0 +1,2 @@
+I. Ejecútese el acuerdo del Consejo Directivo del Servicio Electoral, adoptado en la sesión ordinaria N° 336, celebrada el 2 de septiembre de 2020, que establece los máximos de gastos electorales permitidos para el Plebiscito Nacional de 25 de octubre de 2020, cuya transcripción íntegra y fiel es del siguiente tenor:
+"ACUERDO QUE ESTABLECE LOS MÁXIMOS DE GASTOS ELECTORALES PERMITIDOS PARA EL PLEBISCITO NACIONAL DE 25 DE OCTUBRE DE 2020"
