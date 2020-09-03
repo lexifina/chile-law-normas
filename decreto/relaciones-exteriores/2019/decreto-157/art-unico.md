@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Sexagésimo Tercer Protocolo Adicional al Acuerdo de Complementación Económica N° 35 celebrado entre los Gobiernos de los Estados Partes del Mercosur y el Gobierno de la República de Chile , suscrito en Montevideo, República Oriental del Uruguay, el 31 de agosto de 2018; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
