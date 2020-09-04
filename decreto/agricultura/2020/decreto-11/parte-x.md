@@ -1,0 +1,1 @@
+Modifícase, a contar de la total tramitación del presente acto administrativo, el decreto supremo Nº 10, de 2017, del Ministerio de Agricultura , que instituye el día nacional de las frutas y verduras, en el sentido modificar la expresión "18 de octubre", por la frase "8 de octubre".
