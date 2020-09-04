@@ -1,0 +1,10 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA SECRETARIA REGIONAL MINISTERIAL DE EDUCACIÓN EN LA REGIÓN DE LOS LAGOS
+Núm. 33.- Santiago, 13 de febrero de 2020.
+Vistos:
+Lo dispuesto en el artículo 32º, Nº 10 y 35, de la Constitución Política de la República de Chile; en la ley Nº 18.956, que Reestructura el Ministerio de Educación Pública; el DFL Nº29, promulgado en 2004 y publicado en el Diario Oficial en 2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 2, de 2016, de Educación, que fija la planta del Ministerio de Educación; el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; las resoluciones Nº 6 y Nº 7 de 2019, ambas de la Contraloría General de la República; el Ord. Nº 2 de 2020, del Intendente de la Región de Los Lagos, mediante el cual se remite la propuesta formal de la terna para proveer el cargo de Secretaria Regional Ministerial de Educación de la Región de Los Lagos, y antecedentes adjuntos.
+Considerando:
+Que, mediante decreto Nº 129, de 2018, del Ministerio de Educación , se nombró a doña Claudia Carolina Trillo Molina en el cargo de Secretaria Regional Ministerial de Educación de la Región de Los Lagos.
+Que, con fecha 13 de enero de 2020, doña Claudia Carolina Trillo Molina presentó su renuncia voluntaria al mencionado cargo.
+Que, en razón de lo anterior, debe ser nombrada una nueva Secretaria Regional Ministerial de Educación de la Región de Los Lagos.
+Que, la persona que se nombra, doña Luisa Antonia Monardes Maureira, tiene los antecedentes de ingreso a la administración pública, vigentes en la Contraloría General de la República.
+Decreto:
