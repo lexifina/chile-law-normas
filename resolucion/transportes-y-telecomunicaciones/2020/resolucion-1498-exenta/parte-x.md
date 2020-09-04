@@ -1,0 +1,1 @@
+Para los efectos de la ley Nº 21.046, citada en la letra b) de los Vistos, defínase el tramo horario de mayor congestión u horario alto, el correspondiente entre las 17:00 hrs. y las 00:59 hrs., correspondiendo el horario bajo o de menor congestión, al resto del día no contemplado en el horario alto.
