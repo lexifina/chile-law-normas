@@ -1,0 +1,2 @@
+1. Apruébase la "Enmienda al Plan Regulador Comunal de Pichilemu, Zona A3", en el Polígono definido entre los puntos A-B-C-D, según Plano, la cual consiste en relocalizar Equipamiento de Seguridad y Científico y aumentar el Coeficiente de Constructibilidad a 0,52, Ocupación de Suelo a 52% y Altura Máxima de la Edificación a 10,8 metros.
+2. Ordénese publicar en Diario Oficial e inscribir en Conservador de Bienes Raíces de Pichilemu.
