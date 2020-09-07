@@ -1,0 +1,6 @@
+# Resolución 1497 de 2020, Ministerio de Economía, Fomento y Turismo: COMPLEMENTA RESOLUCIÓN 6.073 DE 2018 Y 5.008 DE 2019 DE ESTE SERVICIO QUE DECLARARON PRE-ALERTA ACUÍCOLA, POR FLORACIÓN ALGAL NOCIVA Y DISPUSIERON LA APLICACIÓN DE MEDIDAS DE CONTROL A ZONAS QUE SEÑALAN. DISPONE LA APLICACIÓN DE NUEVAS MEDIDAS, CONFORME LO DISPUESTO EN EL DECRETO SUPREMO 320, DE 2001, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1149224&idVersion=2020-09-07>
+- Date: 2020-09-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de septiembre de 2020 (2020-09-07); publicada en el Diario Oficial el 7 de septiembre de 2020, promulgada el 31 de julio de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
