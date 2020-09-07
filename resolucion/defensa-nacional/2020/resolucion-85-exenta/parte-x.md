@@ -1,0 +1,1 @@
+Apruébase, a partir de esta fecha, la enmienda 7 a la Edición 1 de la DAN 92 Volumen I "Regla de operación para la aviación no comercial - Aeronaves pequeñas, con motores convencionales, Planeadores y Globos".
