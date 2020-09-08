@@ -1,0 +1,1 @@
+Apruébase con esta fecha, la Segunda Enmienda a la 2ª Edición de la Norma Aeronáutica, DAN 135, Vol. I, "Requisitos de Operación: Regulares y No Regulares para aviones de hasta 19 asientos de pasajeros", que deroga lo dispuesto en la sección 135.405 (e)(1)(ii)(A) y en la sección 135.605 (b)(3)(iv).
