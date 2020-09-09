@@ -1,0 +1,1 @@
+Regístrese, anótese, comuníquese y publíquese.- Ximena Hernández Garrido, Tesorera General, Tesorería General de la República.- Fernando Javier Barraza Luengo, Director Nacional, Servicio de Impuestos Internos.
