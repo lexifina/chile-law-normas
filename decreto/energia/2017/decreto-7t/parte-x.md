@@ -106,6 +106,5 @@ De acuerdo a lo especificado en las Bases de Licitación, el VATT del Proyecto d
 .
 .
 Respecto al subíndice 0 de la fórmula anterior, éste corresponde al mes de adjudicación del Proyecto por parte del Coordinador. Los valores base de los índices se determinan de forma tal que al mes de la adjudicación, la aplicación de la fórmula de indexación para el AVI y COMA, dé como resultado el AVI y COMA que conforman el VATT adjudicado.
-En consecuencia, los valores base para los índices antes definidos corresponden a los que a
-continuación se indican:
+En consecuencia, los valores base para los índices antes definidos corresponden a los que a continuación se indican:
 . .
