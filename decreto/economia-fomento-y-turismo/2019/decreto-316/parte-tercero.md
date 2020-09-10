@@ -1,0 +1,1 @@
+Artículo tercero: Se deja constancia que el vehículo señalado debe ser guardado, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto por el Servicio de Cooperación Técnica.
