@@ -1,0 +1,1 @@
+Artículo cuarto: Se deja constancia que los vehículos singularizados deben ser guardados, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto por la Corporación de Fomento de la Producción de conformidad a la resolución administrativa exenta Nº 1.506, de 31 de diciembre del año 2019.
