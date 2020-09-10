@@ -1,0 +1,1 @@
+Artículo tercero: Se deja constancia que los vehículos singularizados deben ser guardados, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto por el Servicio Nacional de Turismo.
