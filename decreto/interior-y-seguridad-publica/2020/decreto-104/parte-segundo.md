@@ -54,7 +54,7 @@ Apellidos : LO PRESTI Rojas
 Nombre : Hugo Fernando
 RUN : 9.322.628-3.
 REGIÓN DE ÑUBLE
-Institución : Ejército.
+Instituci�n : Ejército.
 Grado : General de Brigada
 Apellidos : SEGURA Flores
 Nombre : Rubén
@@ -68,9 +68,9 @@ RUN 8.377.850-4
 REGIÓN DE LA ARAUCANÍA
 Institución Ejército
 Grado General de Brigada
-Apellidos SEPÚLVEDA Díaz
-Nombre Luis
-RUN 8.858.558-5
+Apellidos PINO Riquelme
+Nombre Rodrigo Cipriano
+RUN 10.529.666-5
 REGIÓN DE LOS RÍOS
 Institución Ejército
 Grado General de Brigada
