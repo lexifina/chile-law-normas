@@ -1,0 +1,1 @@
+Artículo cuarto: Sin perjuicio de lo anterior, el uso de los vehículos anotados debe ceñirse estrictamente a lo indicado en el respectivo decreto ley Nº 799, de 1974, así como a la jurisprudencia de la Contraloría General de la República en esta materia.
