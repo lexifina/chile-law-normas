@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Roberto Ampuero Espinoza, Ministro de Relaciones Exteriores.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Alberto Espina Otero, Ministro de Defensa Nacional.- Francisco Moreno Guzmán, Ministro de Hacienda (S).- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Us. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
