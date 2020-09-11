@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 8 de octubre de 2019, a don Leonel David Ramírez Vásquez, cédula nacional de Identidad Nº 9.174.449-K, Ingeniero Civil Eléctrico, como Secretario Regional Ministerial de Energía de la Región de Arica y Parinacota, grado 4º E.U.S. de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Arica.
+2.- Déjase presente que don Leonel David Ramírez Vásquez, por razones impostergables de buen servicio, asumió sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Déjase presente que la persona designada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Energía, subtítulo 21, ítem 01, asignación 001.
