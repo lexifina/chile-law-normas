@@ -1,0 +1,1 @@
+Artículo primero: Reemplázase en el artículo 2º , del decreto supremo Nº 70, de 25 de julio de 2019, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes, la expresión "seis meses" por "doce meses".
