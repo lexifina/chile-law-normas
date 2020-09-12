@@ -1,0 +1,1 @@
+Artículo quinto: Adóptense por la Sección Secretaría Documental de este Ministerio de las Culturas, las Artes y el Patrimonio las medidas administrativas necesarias para adjuntar una copia de la presente resolución totalmente tramitada al expediente de la resolución exenta Nº 72, de 2018, de esta Subsecretaría de las Culturas y las Artes.
