@@ -1,0 +1,1 @@
+Artículo cuarto: Téngase presente que esta modificación sólo será aplicable mientras se encuentre vigente el decreto Nº 4, de 2020, del Ministerio de Salud, que decreta alerta sanitaria por el período que se señala y otorga facultades extraordinarias que indica por emergencia de salud pública de importancia internacional (ESPII) por brote del nuevo coronavirus (2019-NCOV);
