@@ -1,0 +1,1 @@
+Artículo segundo: Renuévanse, por el mismo periodo, las designaciones de los Jefes de la Defensa Nacional en cada región del país a los miembros de las Fuerzas Armadas individualizados en los decretos supremos Nº 104 , Nº 108 , Nº 269 y Nº 328 , todos de 2020, del Ministerio del Interior y Seguridad Pública.
