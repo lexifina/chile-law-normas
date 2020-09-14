@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el Anexo Técnico Exigencias Mínimas de Diseño de Instalaciones de Transmisión de la Norma Técnica de Seguridad y Calidad de Servicio, cuyo texto se adjunta a la presente resolución exenta y se entiende formar parte integrante de la misma para todos los efectos legales.
