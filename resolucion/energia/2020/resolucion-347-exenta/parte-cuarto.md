@@ -1,0 +1,1 @@
+Artículo cuarto: En conformidad a lo dispuesto en el artículo 35 y segundo transitorio del Reglamento, publíquese la presente resolución en el sitio web de la Comisión Nacional de Energía y en el Diario Oficial.
