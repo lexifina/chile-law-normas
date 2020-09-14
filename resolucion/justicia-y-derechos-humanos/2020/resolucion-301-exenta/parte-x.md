@@ -1,0 +1,9 @@
+1. El Servicio de Registro Civil e Identificación, a través de la suscripción de los respectivos convenios con Instituciones Privadas, cobrará por el servicio de ClaveÚnica, mensualmente, los valores que a continuación se indican:
+Tabla de Precios según Tramo y Cantidad de Autenticaciones efectuadas mensualmente
+La Institución deberá pagar a el Servicio, el monto que resulte mayor de las autenticaciones realizadas por el precio de los tramos según cálculo marginal o 18 UF más IVA al mes.
+Conforme a ello, por ejemplo:
+a. Si la Institución realiza durante un determinado mes 10.000 autenticaciones, el valor a pagar a el Servicio se calculará de la siguiente forma: (10.000 x 0,0010 UF) = 10 UF más IVA, como es un monto menor a 18 UF, el pago será de 18 UF.
+b. Si la Institución realiza durante un determinado mes 70.000 autenticaciones, el valor a pagar a el Servicio se calculará de la siguiente forma: (70.000 x 0,0010 UF) = 70 UF más IVA, como es un monto mayor a 18 UF, el pago será de 70 UF.
+c. Si la Institución realiza durante un determinado mes 120.000 autenticaciones, el valor a pagar a el Servicio se calculará de la siguiente forma: (80.000 x 0,0010 UF) + (40.000 x 0,0002 UF) = 88 UF más IVA, como es un monto mayor a 18 UF, el pago será de 88 UF.
+2. Todos los montos a pagar se expresarán en pesos chilenos, una vez efectuada la conversión según el valor vigente para la Unidad de Fomento (UF) del último día del mes al que corresponde el servicio prestado. A todos los valores expresados, deberá adicionárseles el Impuesto al Valor Agregado (IVA), ajustando el precio final a cinco (5) dígitos decimales, los cuales se aproximarán al entero superior.
+3. Los valores recaudados tendrán el carácter de ingresos propios del Servicio de Registro Civil e Identificación y se imputarán al ítem 07-02, Ventas de Servicios.
