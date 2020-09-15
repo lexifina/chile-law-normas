@@ -1,0 +1,3 @@
+1. Desígnase a contar de esta fecha a don Matías Acevedo Ferrer, RUT Nº 9.000.791-2, Director de Presupuestos, como Gobernador Suplente por Chile ante el Banco Internacional de Reconstrucción y Fomento.
+2. Déjese sin efecto el decreto supremo Nº 418, de 12 de marzo de 2018, del Ministerio de Hacienda , en el resuelvo 1, en cuanto designa al Sr. Rodrigo Andrés Cerda Norambuena como Gobernador Suplente por Chile ante el Banco Internacional de Reconstrucción y Fomento.
+3. Determínase que, por razones impostergables de buen servicio, la persona que se designa deberá asumir sus funciones en la fecha que se señala, sin esperar la total tramitación del presente decreto supremo.
