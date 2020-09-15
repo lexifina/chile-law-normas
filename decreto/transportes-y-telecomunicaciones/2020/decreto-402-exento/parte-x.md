@@ -1,0 +1,5 @@
+Modifícase las concesión de Servicio Público de Voz sobre Internet, a la empresa Industel Chile Limitada, RUT Nº76.342.083-3, con domicilio en Avenida Parral N°7719, comuna de La Granja, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar la dirección de un (1) nodo de la concesión autorizada mediante decreto supremo citado en la letra g) de los vistos, quedando de la siguiente forma:
+Las demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto señalado precedente, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
