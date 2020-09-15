@@ -1,0 +1,1 @@
+Firmó: Andrea Collao Véliz, Jefa División Jurídica, Servicio Agrícola y Ganadero. El documento íntegro del presente extracto se encuentra disponible en todas las oficinas del Servicio Agrícola y Ganadero a lo largo del país, o en el siguiente url: en la siguiente dirección url: http://ceropapel.sag.gob.cl/validar/?key=90680779&hash=875af.
