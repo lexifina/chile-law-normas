@@ -1,0 +1,2 @@
+1. Declárase desierto el concurso público para proveer el cargo de Director/a Nacional del Instituto Nacional de Deportes de Chile, convocado mediante resolución exenta Nº 1.275, de 2019, del Servicio Civil, que corresponde al Primer Nivel Jerárquico (Concurso Nº4.913).
+2. Establézcase que la provisión del cargo antes mencionado deberá realizarse mediante un Concurso Público en la oportunidad instruida por la autoridad, de conformidad a lo establecido en el artículo quincuagésimo primero de la ley Nº 19.882.
