@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Teodoro Ribera Neumann, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Gonzalo Blumel Mac-Iver, Ministro Secretario General de la Presidencia.- Juan Andrés Fontaine, Ministro de Economía, Fomento y Turismo.- Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a US., para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
