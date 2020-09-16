@@ -1,6 +1,6 @@
 # Resolución 1881 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL CAPÍTULO PRIMERO, EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL D.S. Nº 27 (V. Y U.) DE 2016, A ORGANIZACIONES COMUNITARIAS Y JUNTAS DE VECINOS, REGIDAS POR LA LEY Nº 19.418, DE LAS COMUNAS QUE SE INDICAN EN LAS REGIONES DE VALPARAÍSO, BIOBÍO, AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO Y METROPOLITANA, FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU DISTRIBUCIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135307&idVersion=2020-02-20>
-- Date: 2020-02-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de febrero de 2020 (2020-02-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135307&idVersion=2020-09-16>
+- Date: 2020-09-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de septiembre de 2020 (2020-09-16))
 - Text layer: html
 - Units: full text (no article headings found)
