@@ -1,0 +1,1 @@
+Artículo único: Apruébase el reglamento que fija el procedimiento para el uso de los excedentes de los fondos solidarios de crédito universitario, cuyo texto se inserta a continuación: "REGLAMENTO DEL PROCEDIMIENTO PARA EL USO DE EXCEDENTES DE LOS FONDOS SOLIDARIOS DE CRÉDITO UNIVERSITARIO
