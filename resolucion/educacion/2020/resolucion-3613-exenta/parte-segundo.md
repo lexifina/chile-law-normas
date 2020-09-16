@@ -1,0 +1,1 @@
+Segundo: Señálase que esta medida se aplicará a todas las subvenciones y sus incrementos que para su cálculo base utilicen las asistencias medias promedios obtenidas conforme al artículo 13 de la Ley de Subvenciones.
