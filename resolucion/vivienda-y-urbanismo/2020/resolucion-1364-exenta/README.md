@@ -1,0 +1,6 @@
+# Resolución 1364 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN Nº 421 EXENTA (V. Y U.), DE 2020, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE PEQUEÑO CONDOMINIO, DENSIFICACIÓN PREDIAL Y CONSTRUCCIÓN EN SITIO PROPIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE, EN EL SENTIDO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1149555&idVersion=2020-09-16>
+- Date: 2020-09-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de septiembre de 2020 (2020-09-16); publicada en el Diario Oficial el 16 de septiembre de 2020, promulgada el 10 de septiembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
