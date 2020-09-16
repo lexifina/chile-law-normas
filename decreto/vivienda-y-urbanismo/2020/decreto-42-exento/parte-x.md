@@ -1,0 +1,3 @@
+1º. Apruébase el programa de expropiaciones para la ejecución del proyecto denominado "CNT Aurora de Chile, Etapa 2A", en la comuna de Concepción, Región del Biobío, según el Plano General de Expropiación "Terrenos CNT Aurora de Chile Etapa 2A, Concepción", S8R 39074, elaborado por el Serviu de la Región del Biobío a escala 1:250, que comprende los inmuebles que se especifican a continuación:
+Superficie total aproximada a expropiar: 2.563,92 m² (dos mil quinientos sesenta y tres coma noventa y dos metros cuadrados).
+2º. El presente decreto será publicado en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
