@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial de la Armada.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alberto Espina Otero, Ministro de Defensa Nacional.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
