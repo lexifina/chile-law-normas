@@ -1,0 +1,1 @@
+Exclúyase a don Enrique Marco Antonio Ortiz D'Amico, RUN Nº 11.222.860-8, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 280, de 1999, del Ministerio de Justicia .
