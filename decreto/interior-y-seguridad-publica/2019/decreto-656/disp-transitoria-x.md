@@ -1,0 +1,1 @@
+Artículo transitorio: Las disposiciones de los Títulos I a IV de este reglamento comenzarán a regir el 11 de marzo del año 2022, y serán aplicables, en lo pertinente, a los efectos de lo establecido en el artículo quinto transitorio de la ley Nº 21.074.
