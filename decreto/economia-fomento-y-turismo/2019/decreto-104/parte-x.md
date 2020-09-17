@@ -1,0 +1,10 @@
+1.- Téngase por comisionado a la ciudad de Trondheim, Noruega, a don Román Zelaya Ríos, RUN Nº 10.091.880-3, Subsecretario de Pesca y Acuicultura, Grado "C" del Escalafón de Directivos, por un período de 8 días a contar del día 18 y hasta el día 25 de agosto de 2019, con el objeto de participar en la Feria Aquanor 2019.
+2.- Mientras permaneció en comisión de servicio continuó percibiendo el total de las remuneraciones inherentes a su cargo en moneda nacional.
+3.- La Subsecretaría de Pesca y Acuicultura, pagó a don Román Zelaya Ríos, los gastos que, por concepto de viáticos y pasajes irrogó la presente comisión de servicio al exterior, según se señala a continuación:
+. 4 días de viáticos al 40% desde el 19 al 22 de agosto de 2019, considerando que, por los días señalados, el Gobierno de Noruega cubrió solamente los gastos de alojamiento.
+. 1 día de viático al 100% por el 23 de agosto de 2019 y 1 día de viático al 40% el 24 de agosto de 2019.
+. El día 18 de agosto de 2019, no percibió viático por encontrarse en vuelo de ida a Noruega y el día 25 de agosto de 2019, llegó a nuestro país.
+. El monto total del viático ascendió a US$1.413 y el valor de los pasajes aéreos a US$4.500, según lo señalado en memorándum (G.S.) 203/2019.
+4.- Califícase de imprescindible necesidad para el interés público, la presente comisión y declárese que, por razones impostergables de buen servicio, no debió esperar la total tramitación de este decreto para iniciarla.
+5.- Déjase constancia que, con el objeto de constatar el cumplimiento de los objetivos del presente decreto, se deberá presentar, dentro del plazo de 30 días corridos, desde el término de esta comisión, un informe sobre actividades realizadas, sus resultados y acuerdos alcanzados, según sea el caso, a la jefatura directa.
+6. Impútese el gasto del presente decreto al Ítem 07.03.01.21.01.004 por concepto de viáticos personal de planta y el Ítem 07.03.01.22.08.007 por concepto de pasajes del presupuesto vigente de la Subsecretaría de Pesca y Acuicultura, para el año 2019.
