@@ -1,0 +1,1 @@
+Por resolución exenta Nº 216, de 12 de agosto de 2020, el Director Nacional del Instituto de Previsión Social, dispone el pago de la Quincuagésima Novena Emisión de otorgamiento del Aporte Único de carácter Reparatorio ley Nº 20.874 .-
