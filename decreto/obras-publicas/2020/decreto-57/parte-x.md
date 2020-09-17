@@ -1,0 +1,2 @@
+1°.- Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado por el Consejo de Alta Dirección Pública, para proveer el cargo de Superintendente de Servicios Sanitarios, grado N° 1, de la Planta de Directivos de la Superintendencia de Servicios Sanitarios, que corresponde al primer nivel jerárquico.
+2°.- Establézcase que la provisión del cargo antes mencionado, deberá realizarse mediante un Concurso Público, de conformidad a lo establecido en el artículo quincuagésimo primero de la ley N° 19.882.
