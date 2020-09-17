@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Ignacio Briones Rojas, Ministro de Hacienda.- Felipe Ward Edwards, Ministro Secretario General de la Presidencia.
+Lo que transcribo a usted para su conocimiento.- Juan Manuel Masferrer Vidal, Subsecretario de Desarrollo Regional y Administrativo.
