@@ -1,0 +1,1 @@
+Por resolución exenta Nº 223, de 21 de agosto de 2020, el Director Nacional del Instituto de Previsión Social, deja sin efecto, a contar del 1 de septiembre de 2020, la resolución exenta Nº 102, de 23 de marzo de 2020 , sobre funcionamiento de la Red IPS.-
