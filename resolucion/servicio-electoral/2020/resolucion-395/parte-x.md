@@ -1,0 +1,1 @@
+Determínase para efectos de las elecciones municipales que se celebrarán el domingo 11 de abril de 2021, el número de concejales por elegir en cada comuna, en función de sus electores, según como se indica:
