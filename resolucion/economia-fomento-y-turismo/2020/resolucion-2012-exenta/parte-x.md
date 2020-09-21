@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.012, de 14 de septiembre de 2020, de esta Subsecretaría, la cuota de imprevistos, autorizada a la Isla Santa María mediante resolución exenta Nº 952 de 2020 , modificada mediante resolución exenta Nº 1.970 de 2020, ascendente a 643 toneladas de Sardina común, será asignada a la embarcación artesanal Vivicita I, RPA 969106, durante la temporada 2020.
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
