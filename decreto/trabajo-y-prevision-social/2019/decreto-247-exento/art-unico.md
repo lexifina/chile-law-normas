@@ -1,0 +1,7 @@
+Artículo único.- Incorpórase al Reglamento Particular del Servicio de Bienestar del Gobierno Regional de Antofagasta, aprobado por el DS Nº 35 de 2008, del Ministerio del Trabajo y Previsión Social , las siguientes modificaciones:
+TÍTULO I
+DEL OBJETIVO Y FINES
+1.- Reemplázase el inciso 1º del artículo 5 por el siguiente: "El Consejo celebrará una sesión ordinaria cada dos meses en el día y fecha que fijen sus miembros. La citación la hará por escrito el jefe del Servicio de Bienestar, con una anticipación mínima de cinco días hábiles, respectivamente. Las sesiones extraordinarias se efectuarán, cuando proceda conforme al artículo 23º del Reglamento General, y serán citadas por escrito por el Presidente del Consejo, con una anticipación mínima de 5 días hábiles".
+2.- Reemplázase el artículo 11º por el siguiente: "Para conceder un préstamo, el Consejo Administrativo deberá considerar especialmente la recuperación de los dineros prestados. Además, será requisito indispensable la constitución de la garantía de dos deudores solidarios que sean funcionarios de planta o a contrata, con al menos cinco renovaciones; y su solvencia será calificada por el Consejo Administrativo".
+3.- Agréguese al artículo 15º , luego de la frase "Festividad de Navidad" la frase "y Fiestas Patrias".
+Agréguese un nuevo inciso final al artículo 15, del siguiente tenor: "El Servicio de Bienestar podrá entregar un "Bono de Cumpleaños" a cada socio, siempre que sus recursos presupuestarios lo permitan".
