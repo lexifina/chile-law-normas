@@ -1,0 +1,6 @@
+1.- Llámese a postulación regional y de manera extraordinaria, en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, Títulos II y III, Mejoramiento y ampliación de la vivienda, que cumplan con los requisitos que se establecen en la presente resolución, y en la resolución exenta Nº 964 (V. y U.), de 2019, referida en los vistos.
+2.- Podrán postular al presente llamado, las familias que participaron en el llamado nacional 2019, dispuesto mediante la resolución exenta Nº 964 (V. y U.), de 2019, cuyos proyectos fueron aprobados por la Comisión Técnica Regional.
+3.- El período de postulación al presente llamado será a partir del 30 de septiembre de 2020 hasta 9 de octubre de 2020.
+4.- Las familias deberán contar con el ahorro enterado en sus respectivas cuentas hasta las 12:00 hrs. del día 5 de octubre de 2020.
+5.- La cantidad de recursos dispuesta para el presente llamado será de 45.416,57 UF.
+6.- Las condiciones para postular serán las mismas aplicadas por la resolución exenta Nº 964 (V. y U.), de 2019, en lo concerniente a proyectos de mejoramiento en sus líneas de habitabilidad y seguridad y a proyectos de ampliación.
