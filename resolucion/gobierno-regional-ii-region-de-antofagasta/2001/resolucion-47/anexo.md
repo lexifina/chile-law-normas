@@ -94,7 +94,7 @@ Para los efectos de la aplicación de la presente Ordenanza, estas áreas se div
 a) Areas Consolidadas: Son las áreas urbanas que cuentan efectivamente con urbanización completa, entendiéndose por tal, la que ha capacitado el suelo para ser dividido y para recibir edificación debidamente conectada a las redes de utilidad pública, o que cuenten con otro sistema autorizado por la reglamentación vigente.
 De acuerdo a sus usos estas zonas se dividen en: Habitacionales, de equipamiento e industriales:
 Zonas Habitacionales : C; H1; H2; H3 Zonas de Equipamiento: AV; E; E1; E2; E3; E4; CEM; D;
-D1; PU; PL; PA; PASEO; T1; T2; T3 Zonas Industriales : I1; I2
+D1; PU; PL; PA; PASEO; T1; T2; T3 Zonas Industriales: I1; I2
 b) Areas de Extensión Urbana: Son las áreas planificadas externas a las áreas consolidadas capaces de recibir el crecimiento en extensión previsto para el centro poblado en los 30 años siguientes a la aprobación del Plan.
 De acuerdo a sus usos estas zonas se dividen en: Habitacionales y de Equipamiento:
 Habitacionales: EH4; EH5 Equipamiento : EPL; T4; T5; T6; T7
@@ -104,7 +104,11 @@ En forma complementaria, dentro de estas áreas es posible considerar las zonas 
 . Protección de Trazado Ferroviario: Son las zonas que comprenden las franjas de terrenos situados a ambos lados del trazado del ferrocarril a Toco, destinados a proteger el normal funcionamiento de las vías, impedir obstáculos que las interfieran y evitar riesgos a las personas, de conformidad a lo establecido en los Artículos 84 y siguientes del D.S.
 Nª 1.157 de 1931, Ministerio de Fomento, Ley General de Ferrocarriles: FFCC.
 . Protección de Quebradas y Laderas: Son las zonas que corresponden a la quebrada Barriles y a las laderas de la montaña que encierra la ciudad de Tocopilla por el este, las cuales deben protegerse en orden a impedir su erosión: RQ y RL.
-. Protección de Trazados de Líneas de Alta Tensión y Ductos de Gas: Son las zonas que comprende la franja de terrenos destinados a protección de los tendidos de redes eléctricas y trazado de gas, en orden de asegurar su funcionamiento, impedir obstáculos que los interfieran y evitar riesgos a las personas de acuerdo a la Norma NSEG 5 E.N. 71, de la Superintendencia de Servicios Eléctricos y de Gas (Reglamento de Instalaciones Eléctricas de Corrientes Fuertes), y en el Manual ML-A3.1 de 1977, de ENDESA (Distancias Mínimas y Faja de Seguridad y Servidumbre Líneas de Transmisión): RIS. Lo anterior incluye DTO 103, VIVIENDA las condiciones asociadas a la servidumbre para el Art. 2 c) trazado de gasoducto, de acuerdo a lo establecido D.O. 11.07.2008 por D. S. N° 138 de 10 de febrero de 2000, del Ministerio de Bienes Nacionales.
+. Protección de Trazados de Líneas de Alta Tensión y Ductos de Gas: Son las zonas que comprende la franja de terrenos destinados a protección de los tendidos de redes eléctricas y trazado de gas, en orden de asegurar su funcionamiento, impedir obstáculos que los interfieran y evitar riesgos a las personas de acuerdo a la Norma NSEG 5 E.N. 71, de la Superintendencia de Servicios Eléctricos y de Gas (Reglamento de Instalaciones Eléctricas de Corrientes Fuertes), y en el Manual ML-A3.1 de 1977, de ENDESA (Distancias Mínimas y Faja de Seguridad y Servidumbre Líneas de Transmisión): RIS. Lo anterior incluye las condiciones asociadas a la servidumbre para el trazado de gasoducto, de acuerdo a lo establecido por D. S. N° 138 de 10 de febrero de 2000, del Ministerio de Bienes Nacionales.
+. Áreas de Riesgo
+AR1. Área inundable o potencialmente inundables por proximidad a ríos y quebradas
+AR2. Área propensa a avalanchas, rodados, aluviones o erosiones acentuadas
+AR3. Zonas o terrenos con riesgos generados por la actividad o intervención humana
 Artículo 23º: Tipologías de Usos de Suelo. Para los efectos de la presente Ordenanza se reconocen las siguientes tipologías básicas de uso de suelo:
 a) Vivienda c) Actividades Productivas, Impacto Similar al Industrial b) Equipamiento d) Vialidad y Transporte
 Artículo 24º: Equipamiento. Para los efectos de la presente Ordenanza, constituyen "equipamiento" los terrenos y edificios urbanos destinados a complementar las funciones básicas de habitar, producir y circular. En consecuencia forman parte del equipamiento los terrenos y edificios destinados a:
@@ -399,6 +403,10 @@ Usos permitidos:
 VER DIARIO OFICIAL DE 17.11.2001; PAGINA 16.
 En esta franja no se permitirá ningún otro tipo de uso, sólo se aceptará la vegetación arbustiva y arbórea existente, cuya altura no supere los 4.00 m. Se prohíbe expresamente actividades extractivas y procesamiento de áridos u otros elementos no metálicos.
 Sin perjuicio de las normas establecidas en la presente Artículo, en las zonas H3 y EH4 se podrán emplazar conjuntos de viviendas sociales asignadas a grupos organizados y que cuenten con subsidio habitacional, en terrenos de hasta 200 m2 de superficie,
+ÁREAS DE RIESGO
+El uso del área urbana se encuentra restringido en las áreas de riesgo geográficamente determinadas en el plano código PRCT-MOD2015 y son las siguientes:
+.
+Las normas urbanísticas aplicables a los proyectos localizados en estas áreas que cumplan los requisitos establecidos en el inciso quinto del artículo 2.1.17 de la Ordenanza General de Urbanismo y Construcciones, serán las correspondientes a la zona donde se emplaza el proyecto según los planos que las grafican.
 NOTA:
 La letra d) del Art. 2 del DTO 103, Vivienda, publicado el 11.07.2008, modificó los cuadros contenidos en las Zonas H3 y EH4 del Art. 25, los que no se han incorporado por restricciones técnicas, por lo que no se ha podido componer su texto actualizado.
 Artículo 26º: Normas Generales de Arquitectura. Los proyectos de arquitectura que soliciten permiso de obra nueva en las zonas T4, T5, T6, deberán incluir en el diseño de las obras algunos de los elementos que se indican:
