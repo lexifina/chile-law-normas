@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Dirección del Trabajo, aprobado por decreto Nº 180, de 13 de julio de 2015, del Ministerio del Trabajo y Previsión Social , Subsecretaría de Previsión Social, publicado en el Diario Oficial el 13 de agosto de 2015.
