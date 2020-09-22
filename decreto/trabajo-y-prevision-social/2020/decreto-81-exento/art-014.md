@@ -1,0 +1,3 @@
+Artículo 14º.- El Bienestar podrá otorgar los siguientes préstamos a sus afiliados/as cuando sus recursos lo permitan y dentro de los montos que determine el Consejo Administrativo de acuerdo a su disponibilidad presupuestaria:
+a) Préstamos Médicos: Se otorgarán como complemento de las prestaciones a que se refiere el artículo 11º del presente Reglamento. La antigüedad para impetrar este préstamo será de seis meses.
+b) Préstamo Personal: Pueden ser solicitados por los afiliados para libre disposición. La antigüedad para impetrar este préstamo será de seis meses, plazo que no será exigible en situaciones de urgencia y excepcionalidad debidamente calificadas como tales por la mayoría de los miembros en ejercicio del Consejo Administrativo.
