@@ -1,1 +1,0 @@
-Artículo 18º.- Las cuotas que el afiliado/a adeude al Bienestar por préstamos o por concepto de crédito de casas comerciales, no podrán en ningún caso exceder del 15% de su remuneración mensual, en caso de socio/a activo o de su pensión para los afiliados/as pasivos, cuando corresponda, conforme lo establece la ley.
