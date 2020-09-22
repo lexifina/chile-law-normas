@@ -1,2 +1,0 @@
-Artículo 19º.- El Bienestar podrá organizar y/o financiar, según lo determine el Consejo Administrativo, la celebración de Fiestas Patrias, Día del Niño, Navidad u otras festividades similares, además de la adquisición de juguetes, obsequios y bonos para el afiliado/a y/o cargas familiares.
-Para el goce de estos beneficios se requerirá tener seis meses de afiliación, desde que se autorizó su ingreso al Bienestar.
