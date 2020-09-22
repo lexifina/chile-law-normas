@@ -1,1 +1,0 @@
-Artículo 21º.- El porcentaje anual máximo que podrá destinarse para los fines contemplados en los artículos 19º y 20º será fijado por el Consejo Administrativo de Bienestar de acuerdo al presupuesto anual Bienestar.

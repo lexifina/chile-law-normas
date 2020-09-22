@@ -1,1 +1,0 @@
-1.- Derógase el Reglamento del Servicio de Bienestar de la Dirección del Trabajo, aprobado por decreto supremo Nº 41, de 16 de mayo de 1997, del Ministerio del Trabajo y Previsión Social , Subsecretaría de Previsión Social, publicado en el Diario Oficial el 5 de julio de 1997.
