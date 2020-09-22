@@ -1,0 +1,1 @@
+Artículo transitorio: Aquellos funcionarios de planta, a contrata y jubilados de las Subsecretarías del Trabajo y Previsión Social, afiliados al Bienestar de la Dirección del Trabajo al momento de la publicación en el Diario Oficial de la presente modificación, podrán mantener voluntariamente su calidad de afiliados a este último.
