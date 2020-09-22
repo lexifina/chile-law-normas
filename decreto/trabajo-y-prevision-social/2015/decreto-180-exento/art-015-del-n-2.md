@@ -1,1 +1,0 @@
-Artículo 15º.- El mecanismo de reajustabilidad y el interés que devengarán los préstamos serán determinados anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero, en conformidad a lo dispuesto en la Ley Nº 18.010, sobre las operaciones de crédito en dinero.

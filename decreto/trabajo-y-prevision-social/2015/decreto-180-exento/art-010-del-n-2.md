@@ -1,1 +1,0 @@
-Artículo 10º.- El derecho a solicitar los beneficios y ayudas que conceda Bienestar caducará luego de transcurridos seis meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.
