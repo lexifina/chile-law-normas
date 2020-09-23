@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2020 y siguientes, en la Región Metropolitana, para la adquisición de los inmuebles ubicados en la comuna de Puente Alto, a ser destinados a la ejecución del Proyecto "Regeneración del Conjunto Habitacional Marta Brunet", que se singularizan a continuación:
+Superficie total de departamentos aproximada a expropiar: 4.081 metros cuadrados y los derechos sobre los bienes comunes que correspondan. Superficie libre en copropiedad: 2.840 m2. Superficie total a expropiar: 6.921 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cordillera, si lo hubiere.
