@@ -2,8 +2,8 @@ ANEXO: Contenidos Presentación de Proyectos a Serviu
 La Entidad Patrocinante deberá presentar los siguientes antecedentes como parte de la Carpeta del Proyecto. La reiteración de parte de los documentos requeridos en cada uno de las letras establecidos a continuación, implica efectivamente la presentación de copias a fin de procesar más ágilmente la revisión del proyecto en las distintas unidades técnicas Serviu.
 a) Antecedentes para Revisión de Aspectos Técnicos:
 a. Ficha resumen antecedentes vivienda, con nombre y firma de representante legal de Egis.
-b. Carátula de postulación colectiva, para proceso de postulación no es necesario con firma. Será exigible firmado por presidente o administrador una vez seleccionado el proyecto.
-c. Certificación emitida por la Seremi. El proyecto técnico presentado Debe coincidir con lo certificado.
+b. Eliminado.
+c. Eliminado.
 d. Archivo Fotográfico Digital, debe graficar la situación original del entorno y del equipamiento comunitario a intervenir.
 e. Inscripción Contratista Vigente, emitido por la Seremi Minvu vía internet.
 f. Itemizado Técnico Complementario Serviu (Res. Ex. 2070/2009).
@@ -14,28 +14,29 @@ j. Plano de ubicación de viviendas a intervenir.
 k. Planos de las obras a ejecutar; todos los elementos gráficos necesarios para el entendimiento total de las obras a ejecutar, en caso de realizar proyectos de instalaciones presentar proyectos de especialidades, incluir fecha.
 l. Plano de Loteo aprobado por CBR o Plano con timbre DOM, debe indicar claramente deslindes de copropiedad.
 m. Certificado de Informes Previos vigente emitido por DOM (cuando corresponda).
-n. Permiso de edificación.
+n. Permiso edificación cuando proceda.
 o. Especificaciones Técnicas.
 p. Indicar Descripción del Proyecto.
 q. Las EE.TT a lo menos deben cumplir con lo indicado en el Itemizado Técnico Complementario, formato proporcionado por Serviu Regional. Anexar Fichas de cumplimiento a Normativa Térmica, Fuego y Acústica cuando corresponda. Todo el legajo de EE.TT. debe estar en concordancia con el presupuesto de la obra.
 r. Declaración Jurada simple donde manifieste no tener ampliaciones irregulares (Sólo si se complementa subsidio base con subsidio Adicional de Acond. Térmico o Eficiencia energética).
 s. Copia de Certificado de Recepción Municipal que acredite que la superficie original y año de la vivienda.
-t. Permiso de Edificación (proyectos de ampliación).
+t. Permiso edificación cuando proceda (proyectos de ampliación).
 u. Copia de Contrato de Construcción.
-v. Acta de la asamblea de aprobación del proyecto técnico y social, claramente detallado, acta según formato.
+v. Medio de verificación que acredite el acuerdo de los copropietarios para la aprobación del proyecto técnico y social, claramente detallado (Acta según formato).
 w. Formato de cumplimiento de Estándares Técnicos mínimos (Res. Ex. 2880 del 05.05.2016). Sólo si se complementa subsidio base con subsidio Adicional de Acond. Térmico o Eficiencia energética.
 x. Memoria de cálculo / Permiso de edificación (En caso de proyectos de mejoramiento estructural, adjuntar además permiso de edificación si procede).
 y. Factibilidad de Servicios (dotación, boleta, factibilidad, etc), en caso de proyectos de mejoramiento de instalaciones sanitarias/eléctricas, ampliación o adecuación.
 z. Autorización jurada simple del jefe de hogar (ocupante) que permita el ingreso a la unidad por parte de la constructora para realizar los trabajos (cuando corresponda).
+z.1) Acreditación para solicitar incrementos.
 b) Antecedentes para Revisión de Aspectos Administrativos y Socio Familiares:
 a. Ficha resumen antecedentes vivienda (Formato Serviu), con nombre y firma de representante legal de EGIS.
-b. Certificación emitida por la Seremi (Resolución).
+b. Eliminado.
 c. Certificado de avalúo fiscal simple. Para acreditación de rol de propiedad.
 d. Acta de asamblea de copropietarios, debe constar la aprobación del reglamento de copropiedad y nombramiento de Comité de Administración (en caso de copropiedad formalizada).
 e. Fotocopia RUT de la copropiedad.
-f. Carátula de postulación colectiva, para proceso de postulación no es necesario con firma. Será exigible firmado por presidente o administrador una vez seleccionado el proyecto.
+f. Eliminado.
 g. Resumen Presupuesto de obras (DS 27), debe estar firmado por el contratista, Representante Legal del Grupo y EGIS, incluir fecha.
-h. Declaración que acredite que se enterarán los ahorros, y aportes de terceros (si correspondiere) al momento de la selección. Para este proceso se podrá presentar el documento Serviu, no siendo exigible en este momento el Depósito a Plazo en original, el cual deberán presentar sólo los proyectos seleccionados de forma posterior.
+h. Comprobante que acredite el ahorro (copia). Se solicitará el documento original una vez que el proyecto sea seleccionado.
 i. Fotocopia vigente cédula de identidad del representante legal del grupo. Por situación de pandemia Covid 19 según decreto N° 32 del 18 de marzo de 2020.
 j. Fotocopia de acta en que conste la elección de la directiva del comité de administración vigente (en caso de postulación no formalizada, directiva provisoria o de organización funcional).
 k. Fotocopia Resolución que aprueba Convenio Marco PSAT.
@@ -43,6 +44,7 @@ l. Certificado de Vigencia PSAT (www.registrostecnicos.cl).
 m. Certificado de Vigencia de la Constructora o Contratista (www.registrostecnicos.cl).
 n. Nómina de Contratos de Obras de cualquier naturaleza que esté ejecutando el contratista.
 o. Declaración Jurada Simple de los ocupantes para acceder a su inmuble en caso que la ejecución de la obra lo requiera. Será exigible para proyectos seleccionados.
+o) Autorización jurada simple del jefe de hogar (ocupante) que permita el ingreso a la unidad por parte de la constructora para realizar los trabajos (cuando corresponda).
 c) Antecedentes para Revisión de Aspectos Jurídicos:
 a. Ficha resumen antecedentes vivienda. Con nombre y firma de representante legal de PSAT.
 b. Plano de la Copropiedad.
@@ -59,8 +61,8 @@ l. Fotocopia Resolución que aprueba Convenio Marco PSAT.
 m. Contrato de construcción autorizado ante Notario Público.
 n. Certificado de inscripción vigente de la Empresa Constructora.
 o. Informe de estado situación de la empresa constructora.
-p. Fotocopia cédula de identidad de los integrantes del grupo.
-q. Autorización jurada simple del Jefe de hogar (ocupante) que permita el ingreso a la unidad por parte de la constructora para realizar los trabajos.
+p. Eliminado.
+q. Eliminado.
 d) Antecedentes sociales (Res. Ex 1.237 del 24.05.2020)
 1. Reunión Informativa dirigida a los copropietarios y/o residentes del Condominio y/o representantes de la comunidad de copropietarios donde deberán tratarse al menos los siguientes temas:
 a) Fundamentos, objetivos y características del programa del capítulo de mejoramiento de condominio de vivienda.
