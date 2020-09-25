@@ -1,0 +1,4 @@
+1º Delégase en los Secretarios/as Regionales Ministeriales de Desarrollo Social y Familia en su respectiva Región, la facultad que a continuación se indica:
+Contrataciones excluidas del Sistema de Información.
+Conforme al mecanismo que corresponda, la facultad de efectuar las contrataciones y pagos consignados en las letras a), b), c) y d) del artículo 53 del reglamento de la ley Nº 19.886. En cuanto a las relativas a la letra c) del citado artículo, siempre que éstas sean de montos inferiores a 100 UTM. En lo que respecta a la letra b) del mencionado precepto, en la medida que se le autoricen recursos para ese efecto.
+2º Remítase copia de la presente resolución a la Fiscalía, a la División de Administración y Finanzas, al Departamento de Administración Interna, a las Secretarías Regionales Ministeriales de Desarrollo Social y Familia, y a la Oficina de Partes.
