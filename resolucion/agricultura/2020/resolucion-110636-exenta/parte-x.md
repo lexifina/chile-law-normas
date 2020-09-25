@@ -1,0 +1,3 @@
+I.- Desígnanse como Ministros de Fe al tenor de lo dispuesto en el artículo 4° del decreto ley N° 2.974, de 1979, del Ministerio de Agricultura , en las localidades en que no haya notarios ni oficiales de Registro Civil, a los siguientes funcionarios:
+.
+II.- Instrúyase a los Ministros de Fe designados que, de acuerdo a lo establecido en el inciso segundo del artículo 4° de dicho decreto, será castigado con las penas que establece el artículo 193 del Código Penal el funcionario del Instituto de Desarrollo Agropecuario que, en su carácter de ministro de fe, abusando de su oficio, cometiere cualesquiera de las falsedades que señala dicha disposición.
