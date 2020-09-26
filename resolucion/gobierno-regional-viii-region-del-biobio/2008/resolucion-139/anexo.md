@@ -112,6 +112,7 @@ Zona B2: Equipamientos - 2
 Zona B3: Equipamientos - 3
 Zona B4: Equipamientos - 4
 Zona B5: Equipamientos - 5 (Cementerio)
+Zona B7: Equipamiento - 7
 Zona BCD1: Equipamientos, Actividades
 Productivas.
 Zona BCD2: Equipamientos, Actividades
@@ -468,6 +469,26 @@ Coeficiente de
 Constructibilidad : 0,02
 Coeficiente de
 Ocupación de Suelo : 0,2
+Zona B7: Equipamiento - 7
+USOS DE SUELO PERMITIDOS:
+- Equipamiento: Comercio; Esparcimiento; Salud, excepto Cementerios y Crematorios.
+- Espacio Público y Área Verde
+USOS DE SUELO PROHIBIDOS:
+- Residencial.
+- Equipamiento: Científico; Culto y Cultura; Deporte; Educación; Salud del tipo Cementerios y Crematorios; Seguridad; Servicios, excepto Servicios Artesanales y Profesionales, y Social.
+- Actividades productivas.
+- Infraestructura: Sanitaria del tipo rellenos sanitarios y estaciones exclusivas de transferencia de residuos.
+NORMAS DE SUBDIVISIÓN Y EDIFICACIÓN:
+- Superficie de Subdivisión Predial Mínima:2.500 m2
+- Sistemas de Agrupamiento: Aislado
+- Altura Máxima de Edificación: 3,5 metros
+- Coeficiente de Constructibilidad:0,3
+- Coeficiente de Constructibilidad paraSegún art. 2.1.30 y 2.1.31
+Espacio Público y Área Verde: de la O.G.U.C.
+- Coeficiente de ocupación de Suelo0,3
+- Coeficiente de Ocupación de Suelo paraSegún art. 2.1.30 y 2.1.31
+Espacio Público y Área Verde: de la O.G.U.C.
+- Antejardín 2 metros
 ZONA BCD1: Zona Equipamiento - Actividades Productivas-
 USOS DE SUELO PERMITIDOS:
 Residencial : Viviendas unifamiliares y colectivas.
