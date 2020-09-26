@@ -1,0 +1,1 @@
+1).- Déjase sin efecto las resoluciones Nº 89 de 13 de junio de 2018 y 92 de 27 de septiembre de 2019, ambas del Gobierno Regional del Biobío, que aprueban y promulgan la "Modificación del Plan Regulador Comunal de Lebu".
