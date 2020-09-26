@@ -1,0 +1,1 @@
+2).- Apruébase y promúlgase la presente Modificación del Plan Regulador Comunal de Lebu, de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, y el Plano MPRCLB-01 confeccionado a escala 1:10.000 por la Municipalidad de Lebu, y que tiene el siguiente tenor:
