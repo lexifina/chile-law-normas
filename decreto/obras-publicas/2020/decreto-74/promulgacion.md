@@ -1,0 +1,2 @@
+Anótese, tómese de razón, publíquese e insértese en la Recopilación oficial de la Contraloría General de la República.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfredo Moreno Charme, Ministro de Obras Públicas.- Mariana Concha Mathiesen, Directora General de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Cristóbal Leturia Infante, Subsecretario de Obras Públicas.
