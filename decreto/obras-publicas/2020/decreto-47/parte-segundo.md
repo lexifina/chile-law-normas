@@ -1,0 +1,1 @@
+Segundo: Déjese constancia que por razones impostergables de buen servicio, doña Paula María del Rosario Silva Barroilhet debió asumir su designación en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
