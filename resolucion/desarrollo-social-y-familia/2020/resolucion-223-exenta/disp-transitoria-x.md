@@ -1,0 +1,1 @@
+DISPOSICIÓN TRANSITORIA: Las modificaciones establecidas en los puntos IV y V podrán aplicarse a todos los casos en que resulte procedente, cuando el respectivo pago esté pendiente, aun cuando dicha situación haya ocurrido con anterioridad a la publicación del presente acto administrativo.
