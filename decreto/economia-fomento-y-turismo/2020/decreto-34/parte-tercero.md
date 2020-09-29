@@ -1,0 +1,1 @@
+Artículo tercero: Las personas nombradas precedentemente asumirán su cargo el día 11 de junio de 2020, sin esperar el término de la tramitación del presente decreto, por razones impostergables de buen servicio.
