@@ -1,0 +1,1 @@
+Segundo: Remítase copia digital de la presente resolución exenta, al Gabinete de la Sra. Ministra de Desarrollo Social y Familia, al Gabinete de la Sra. Subsecretaria de Evaluación Social, a la División de Políticas Sociales, al Gabinete del Sr. Subsecretario de Servicios Sociales, a la División de Promoción y Protección Social, a la Fiscalía, y a la Oficina de Partes.
