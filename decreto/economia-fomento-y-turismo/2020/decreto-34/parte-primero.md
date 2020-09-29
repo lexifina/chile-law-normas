@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 11 de junio de 2020, por el plazo de 6 años, a don Ricardo Paredes Molina, ingeniero comercial, cédula nacional de identidad Nº 7.180.544-1, en el cargo de Ministro Titular Economista, en el Tribunal de Defensa de la Libre Competencia.
