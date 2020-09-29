@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase, a contar del día 11 de junio de 2020, por el plazo de 6 años, a don Jaime Rafael Barahona Urzúa, abogado, cédula nacional de identidad 8.869.115-6 en el cargo de Ministro Titular Abogado, en el Tribunal de Defensa de la Libre Competencia.
