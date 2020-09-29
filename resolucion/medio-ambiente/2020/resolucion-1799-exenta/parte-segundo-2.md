@@ -1,0 +1,1 @@
+Segundo: Revocar la resolución exenta Nº271 de 2018 , rectificada por la resolución exenta Nº 354 de 2018, ambas de la Superintendencia del Medio Ambiente, que establecen el Programa de Medición y Control de la Calidad Ambiental del agua para las Normas Secundarias de Calidad Ambiental para la protección de las aguas continentales superficiales de la cuenca del Río Maipo.

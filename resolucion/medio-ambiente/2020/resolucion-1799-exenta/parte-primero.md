@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Son destinatarios del PMCCA de las aguas continentales superficiales de la cuenca del Río Maipo el Ministerio del Medio Ambiente y la Dirección General de Aguas, quienes para estos efectos son los organismos responsables de las campañas de monitoreo, en los términos establecidos en la presente resolución.
