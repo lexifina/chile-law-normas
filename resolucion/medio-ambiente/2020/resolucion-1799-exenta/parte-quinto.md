@@ -1,0 +1,1 @@
+Artículo quinto. Campañas de monitoreo. Las campañas de monitoreo comprenden tres etapas: i) el aviso y coordinación previa entre los organismos participantes y/o responsables y la Superintendencia del Medio Ambiente, ii) la ejecución de las actividades de medición, muestreo y análisis, y iii) la remisión del reporte técnico con los resultados consolidados.

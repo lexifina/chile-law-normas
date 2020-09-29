@@ -1,0 +1,1 @@
+Artículo sexto. Aviso y coordinación previa. El organismo responsable de la campaña de monitoreo deberá informar a la SMA, dentro del primer mes de cada año, el programa anual de ejecución de las campañas, no obstante en el transcurso de éste, también podrá informar las modificaciones que surjan para su ejecución.
