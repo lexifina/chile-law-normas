@@ -1,0 +1,3 @@
+Artículo decimotercero. Evaluación de cumplimiento. La evaluación de las NSCA de las aguas continentales superficiales de la cuenca del Río Maipo será realizada por la SMA, considerando los reportes técnicos remitidos por los organismos responsables de las campañas de monitoreo.
+Mientras no se complete el periodo de evaluación establecido en la NSCA, o cuando en un periodo no se cuente con los resultados de campañas que permitan la obtención de un dato representativo estacional, la SMA realizará una evaluación referencial.
+En ningún caso, la Superintendencia podrá sustituir datos o incorporar información no existente o que no pudiese ser validada.
