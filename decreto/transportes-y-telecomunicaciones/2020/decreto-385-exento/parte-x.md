@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Telefónico Local Inalámbrico en la banda 3.400 - 3.700 MHz, otorgada a la empresa Entel Telefonía Local S.A., RUT Nº 96.697.410-9, con domicilio en Avenida Costanera Sur Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a modificar la concesión de Servicio Público Telefónico Local Inalámbrico en la banda 3.400 - 3.700 MHz, otorgada por decreto supremo Nº 523, de 2001, del Ministerio de Transportes y Telecomunicaciones, en el sentido de disminuir el espectro asignado en la banda de frecuencias 3.400 - 3.700 MHz, en el bloque B (3.425 - 3.450 MHz; 3.525 - 3.550 MHz) como se indica a continuación:
+Las demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo Nº 523, de 2001, señalado precedentemente.
+2. Los plazos máximos se indican a continuación:
+3. La anterior modificación no podrá afectar al servicio de los usuarios de la concesionaria, debiendo ésta adoptar las medidas pertinentes para ello.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
