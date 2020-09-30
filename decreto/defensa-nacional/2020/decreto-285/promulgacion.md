@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército de Chile, Armada de Chile y Fuerza Aérea de Chile.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Mario Desbordes Jiménez, Ministro de Defensa Nacional.- Víctor Pérez Varela, Ministro del Interior y Seguridad Pública.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
