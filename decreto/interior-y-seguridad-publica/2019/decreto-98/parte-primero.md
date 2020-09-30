@@ -1,0 +1,1 @@
+Artículo primero.- Para determinar qué comunas conforman un área metropolitana, los resultados iniciales de los criterios morfológicos y el estándar mínimo, serán publicados en los sitios electrónicos dispuestos al efecto por el Ministerio de Vivienda y Urbanismo, dentro de un plazo de un año contado desde la publicación de este reglamento en el Diario Oficial.
