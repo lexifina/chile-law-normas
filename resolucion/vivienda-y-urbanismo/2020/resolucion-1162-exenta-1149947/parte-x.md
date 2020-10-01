@@ -1,0 +1,4 @@
+1. Termínase administrativamente Convenio Regional de Asistencia Técnica suscrito con esta Secretaría Ministerial por la empresa Movic Construcción de Viviendas Modulares S.A., RUT N° 76.883.360-5, aprobado por resolución Ex. N° 1.208 de fecha 7 de abril de 2017.
+2. Notifíquese, de conformidad a lo dispuesto en el Art. 45 inciso final de la ley N° 19.880, por Diario Oficial, por ignorarse domicilio hábil para tal efecto.
+3. Infórmase que la EP/PSAT tendrá el plazo de 5 días, contados desde su notificación para interponer los recursos administrativos de reposición y/o jerárquico, establecidos por la ley para solicitar la impugnación administrativa de la presente resolución, al correo electrónico ofparteseremirm@minvu.cl.
+4. Comuníquese al Serviu Metropolitano lo resuelto en la presente resolución.
