@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y archívese.- Por orden del Presidente de la República, Cecilia Pérez Jara, Ministra del Deporte.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Julio Isamit Díaz, Ministro de Bienes Nacionales.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Andrés Otero Klein, Subsecretario del Deporte.
