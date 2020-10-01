@@ -1,0 +1,1 @@
+Artículo segundo.- Lo dispuesto en la presente ley regirá para los contratos de trabajadores de casa particular que se encuentren vigentes o que se celebren a partir de la entrada en vigencia de la presente ley.
