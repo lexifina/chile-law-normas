@@ -1,0 +1,4 @@
+1º Modifícase el documento denominado "Estándares para la formación en ecografía obstétrica-ginecológica para matronas y matrones de la Atención Primaria de Salud", aprobado por resolución exenta Nº 384, de 8 de marzo de 2018 , modificada por resolución exenta Nº 592, de 1 de julio de 2019, de este Ministerio, en la forma que sigue:
+En el primer párrafo del punto VII, titulado "Metodología de certificación de competencias teóricas y prácticas para profesionales formados previa estandarización", donde dice "tendrán un plazo de tres años", debe decir: "tendrán un plazo de seis años".
+2º Declárase que el plazo de seis años indicado en el numeral precedente, ha comenzado a regir desde el 14 de marzo de 2018, fecha de publicación en el Diario Oficial de la resolución exenta Nº 384, de 2018, de este Ministerio.
+3º Publíquese la presente resolución en el Diario Oficial.
