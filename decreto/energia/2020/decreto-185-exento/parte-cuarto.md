@@ -1,0 +1,1 @@
+Artículo cuarto. De acuerdo a lo indicado en los considerados del presente decreto, el Plan de Expansión Anual de la Transmisión correspondiente al año 2019, no considera obras nuevas que deban someterse al proceso de estudio de franjas, regulado en el artículo 93º de la ley, en los doce meses siguientes.
