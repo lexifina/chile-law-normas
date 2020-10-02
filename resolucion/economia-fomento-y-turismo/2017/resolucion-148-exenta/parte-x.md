@@ -1,5 +1,5 @@
 1° Ejecútase el Acuerdo del Consejo Directivo del Comité de Desarrollo Productivo Regional de la Región de Antofagasta, adoptado en la Sesión N° 27, celebrada el 28 de junio de 2017, que aprobó la modificación del instrumento "Fondo de Desarrollo de Ferias Libres - Región de Antofagasta".
-2° Déjanse sin efecto las resoluciones (E) N° 40, de 7 de julio de 2016 y (E) N° 41, de 10 de mayo de 2017 , ambas de la Directora Ejecutiva Interina del Comité.
+2° Déjanse sin efecto las resoluciones (E) N° 40, de 7 de julio de 2016 y (E) N° 41, de 10 de mayo de 2017, ambas de la Directora Ejecutiva Interina del Comité.
 3° Apruébase el texto refundido del instrumento "Fondo de Desarrollo de Ferias Libres - Región de Antofagasta", cuyo tenor es el siguiente:
 REGLAMENTO
 "FONDO DE DESARROLLO DE FERIAS LIBRES - REGIÓN DE ANTOFAGASTA"
@@ -50,6 +50,7 @@ La operación de los Proyectos deberá ajustarse a las instrucciones que imparta
 5. MONTO DEL COFINANCIAMIENTO
 El cofinanciamiento del Comité de Desarrollo Productivo Regional no podrá exceder del 85% del costo total del Proyecto, con un tope máximo de $240.000.- (doscientos cuarenta mil pesos) por cada puesto de feria, de los cuales un máximo de $190.000.- (ciento noventa mil pesos) podrá ser destinado a la etapa 2: Mejorar la imagen comercial de la Feria.
 El aporte del Beneficiario será pecuniario.
+En caso que se declare un Estado de Excepción Constitucional, de emergencia o de catástrofe, en la forma dispuesta en la ley Nº 18.415, Orgánica Constitucional de Estados de Excepción, o se declare zonas afectadas de sismo o catástrofe, en virtud de lo dispuesto en la ley Nº 16.282, sobre Disposiciones Permanentes para Casos de Sismos o Catástrofes, se podrán realizar convocatorias en las que el financiamiento del Comité podrá llegar hasta el 100% del costo total del Proyecto.
 6. COSTO DE ADMINISTRACIÓN Y SEGUIMIENTO
 Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración hasta el 15% (quince por ciento) del cofinanciamiento aprobado para el proyecto, con un tope no inferior a $ 500.000.- (quinientos mil pesos) y no superior de $2.000.000.- (dos millones de pesos) por proyecto.
 Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
