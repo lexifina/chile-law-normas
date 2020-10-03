@@ -11,11 +11,11 @@ El presente estándar mínimo de eficiencia energética cubrirá los siguientes 
 - Lámparas LED con balasto incorporado, con las siguientes características: -Para uso doméstico y propósitos similares de iluminación general; Tensión nominal hasta 60 W; Casquillos B15d, B22d, E11, E12, E14, E17, E26, E27, GU10, GZ10 y GX53. Se incluyen las lámparas LED con filamentos que emulan ampolletas incandescentes, así como las que funcionan con dispositivos para variar su intensidad lumínica, de acuerdo a IEC 62612:2018-08.
 Límites y cronograma de aplicación:
 El estándar mínimo de eficiencia energética se establecerá de manera gradual, y en base a la métrica de "Im/W" (lúmenes / Watt) para las ampolletas o lámparas clasificadas de uso general, o para uso doméstico definidos en el Alcance, de la siguiente manera:
-- Eficiencia mínima en 40 Im/W, desde el 1 de enero de 2021.
+- Eficiencia mínima en 40 Im/W, desde el 1 de mayo de 2021.
 - Eficiencia mínima en 70 Im/W, desde el 1 de enero de 2023.
 - Eficiencia mínima en 85 Im/W, desde el 1 de enero de 2025.
 Lo anterior implica que:
-- A partir del 1 de enero de 2021 no se podrán comercializar aquellas lámparas que tengan un rendimiento menor a 40 Im/W;
+- A partir del 1 de mayo de 2021 no se podrán comercializar aquellas lámparas que tengan un rendimiento menor a 40 Im/W;
 - A partir del 1 de enero de 2023 no se podrán comercializar aquellas lámparas que tengan un rendimiento menor a 70 Im/W;
 - A partir del 1 de enero de 2025 no se podrán comercializar aquellas lámparas que tengan un rendimiento menor a 85 Im/W.
 II.- Infórmese a la Superintendencia de Electricidad y Combustibles lo dispuesto en la presente resolución, para que en atención a lo dispuesto en el artículo 10º del decreto Nº 97, de 2011, del Ministerio de Energía, que Aprueba Reglamento que establece el procedimiento para la fijación de estándares mínimos de eficiencia energética y normas para su aplicación, adecue sus normas técnicas con el objeto que los Organismos de Certificación sólo emitan el certificado de aprobación en los casos que los productos cumplan con el estándar mínimo de eficiencia energética fijado mediante la presente resolución, cumpliendo con las fechas de aplicación del Estándar Mínimo de Eficiencia Energética establecido.
