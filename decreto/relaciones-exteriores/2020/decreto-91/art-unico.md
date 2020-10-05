@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Constitutivo del Banco Asiático de Inversión en Infraestructura y sus Anexos A y B, suscrito en Beijing, República Popular China, el 29 de junio de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
