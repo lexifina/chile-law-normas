@@ -1,0 +1,1 @@
+Artículo segundo: Cúmplase por la persona individualizada en el artículo primero con la obligación legal de realizar la respectiva declaración de intereses y patrimonio conforme la normativa vigente, debiendo verificarse por parte del Departamento de Gestión y Desarrollo de las personas, el cumplimiento de la referida obligación.
