@@ -1,2 +1,0 @@
-Establece formato e instrucciones de declaración jurada formulario Nº 1847, denominado "Declaración Jurada Anual sobre Balance de 8 Columnas", que deberán presentar los contribuyentes que se encuentren clasificados en el segmento Gran Empresa o pertenecientes a la nómina de Grandes Contribuyentes.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de enero de 2012.
