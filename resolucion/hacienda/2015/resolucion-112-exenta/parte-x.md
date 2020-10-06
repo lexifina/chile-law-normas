@@ -1,3 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 112, del 24 de diciembre de 2015.
-Establece forma y plazo para presentar Declaración Jurada Anual Formulario Nº 1926 denominado "Declaración Jurada Anual sobre Base Imponible de Primera Categoría y Datos Contables Balance" a los contribuyentes que indica; dispone la obligación para las medianas empresas de presentar la Declaración Jurada Formulario Nº 1847; y deroga resoluciones exentas Nos 1, de 2012 y 41, de 2014 .
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2015.
