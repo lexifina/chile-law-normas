@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIÓN N° 302 EXENTA, DE 2020, QUE LLAMA A POSTULACIÓN INDIVIDUAL O GRUPAL, PARA EL DESARROLLO DE PROYECTOS DE MEJORAMIENTO Y AMPLIACIÓN DE LA VIVIENDA DEL CAPÍTULO SEGUNDO DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS N° 27, DE 2016, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+Santiago, 1 de octubre de 2020.- Hoy se resolvió lo que sigue:
+Núm. 1.420 exenta.
+Visto:
+1) El DS N° 27 (V. y U.), de 2016 , y sus modificaciones, que regula el Programa de Mejoramiento de Viviendas y Barrios;
+2) La resolución exenta N° 41 (V. y U.), de 2020, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2020 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Vivienda y Barrios regulado por el DS N° 27 (V. y U.), de 2016;
+3) La resolución exenta N° 302 (V. y U.), de 2020, y sus modificaciones, mediante la cual se realiza el llamado a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda, del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.) de 2016, y fija la distribución de recursos;
+4) La resolución exenta N° 1.387 (V. y U.) de 2020 que define condiciones operativas excepcionales en contexto de catástrofe para la aplicación práctica de subsidios obtenidos mediante los llamados a postulación efectuados durante el año 2020, del Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006; y por el Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.), de 2016;
+Considerando:
+1) Que es necesario efectuar modificaciones al llamado citado en el Visto 3), en el sentido de modificar los recursos disponibles en algunas regiones.
+2) Que hubo postulantes de la Región del Maule cuyos proyectos pudiendo haber sido seleccionados, no fueron evaluados en este proceso, debido a un error del SERVIU con respecto a la forma de efectuar dicha evaluación.
+3) Que, cerrado el primer proceso de postulación del año 2020, del llamado para el desarrollo de proyectos del Capítulo Segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.) de 2016, se procedió a seleccionar a los beneficiarios, de acuerdo a lo señalado en la resolución exenta N° 302 (V. y U.), de 2019, y sus modificaciones, y en el DS N° 27 (V. y U.), de 2016, fijándose además los recursos disponibles del Programa.
+4) Los correos electrónicos de fechas 23 y 29 de septiembre de 2020 que dan cuenta de la conformidad del Jefe de División de Política Habitacional y de la Jefa de la División Jurídica con el tenor del presente acto administrativo, dicto la siguiente,
+Resolución:
