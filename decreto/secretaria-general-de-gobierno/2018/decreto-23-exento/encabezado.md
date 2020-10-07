@@ -1,9 +1,0 @@
-DESIGNA NUEVO ORDEN DE SUBROGACIÓN PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE GOBIERNO DE LA REGIÓN DE ATACAMA
-Núm. 23 exento.- Santiago, 5 de octubre de 2018.
-Vistos:
-Lo dispuesto en la Ley N° 19.032, que Reorganiza el Ministerio Secretaría General de Gobierno; lo establecido en el DFL N° 1 del Ministerio Secretaría General de Gobierno, de 1992, que Modifica Organización del Ministerio Secretaría General de Gobierno; lo dispuesto en la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; lo establecido en el DFL N° 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; lo dispuesto en el DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el Ord. N° 97/2018, de 16 de mayo de 2018, de la Secretaria Regional Ministerial de Gobierno de la Región de Atacama; en el oficio N° 509 de 14 de mayo de 2018, de la Intendenta de la Región de Atacama; en el memorándum N° 608, de 23 de mayo de 2018, del Departamento de Coordinación Seremis de la División de Administración y Finanzas del Ministerio Secretaría General de Gobierno, y en la resolución N° 10, del año 2017, de la Contraloría General de la República.
-Considerando:
-1°.- Que mediante Ord. N° 97/2018 ya singularizado, la Secretaria Regional Ministerial de Gobierno de la Región de Atacama, propone actualizar el nombre de autoridades subrogantes de la Seremi de dicha Región.
-2°.- Que mediante oficio N° 509 ya citado, la Intendenta de la Región de Atacama manifestó su aprobación del orden de subrogación propuesto, según se indica en el considerando anterior.
-3°.- Que de acuerdo a lo ya señalado, y por razones de buen servicio, se hace necesario actualizar un orden de subrogación para el cargo de Secretario Regional Ministerial de Gobierno de la Región de Atacama.
-Decreto:
