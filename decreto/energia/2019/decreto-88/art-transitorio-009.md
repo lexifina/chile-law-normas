@@ -1,0 +1,1 @@
+Artículo 9º transitorio.- En tanto la NTCO no establezca los criterios para determinar cuándo un alimentador es de alto impacto, las disposiciones contenidas en el Artículo 58º, Artículo 59º y Artículo 60º del reglamento aprobado en el Artículo primero del presente decreto que hacen referencia a proyectos PMGD que se conectan a un alimentador de alto impacto no serán aplicables.
