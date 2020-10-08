@@ -6,8 +6,8 @@ Déjase constancia que la medida de este numeral comenzó a regir a las 05:00 ho
 7. Instrúyase al Servicio Nacional de Menores disponer la cuarentena de los establecimientos de su dependencia. Asimismo, se instruye a dicho servicio público tomar las medidas sanitarias que sean necesarias para evitar el contagio de los niños, niñas y adolescentes bajo su cuidado.
 Déjase constancia que esta medida comenzó a regir desde el día 15 de marzo de 2020 y tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 8. Dispóngase que las personas diagnosticadas con Covid-19 a través de un test PCR para el virus SARS-CoV-2 deben cumplir un aislamiento de acuerdo a los siguientes criterios:
-a. Si el paciente presenta síntomas, el aislamiento será por 14 días desde la fecha de inicio de los síntomas.
-b. Si el paciente no presenta síntomas, el aislamiento será por 14 días desde la toma de muestra del test PCR.
+a. Si el paciente presenta síntomas, el aislamiento será por 11 días desde la fecha de inicio de los síntomas.
+b. Si el paciente no presenta síntomas, el aislamiento será por 11 días desde la toma de muestra del test PCR.
 9. Dispóngase que las personas que se hayan realizado el test PCR para determinar la presencia de Covid-19, deben cumplir un aislamiento hasta que les sea notificado el resultado.
 Exceptúase de lo dispuesto precedentemente aquellas personas asintomáticas a las cuales se les ha realizado un test en el contexto de búsqueda activa de casos Covid-19 por parte de la autoridad sanitaria o a quien ella lo haya delegado o autorizado. Se entenderá como búsqueda activa de casos Covid-19 aquel proceso en virtud del cual la autoridad sanitaria realiza test PCR independiente de la sospecha clínica de la persona.
 Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
@@ -24,11 +24,19 @@ La Secretaría Regional Ministerial de Salud de la región por donde se efectúe
 a) Una declaración jurada indicando el motivo de su ingreso y las razones por las cuales dicho ingreso es impostergable e incompatible con el cumplimiento de una cuarentena de 14 días; y,
 b) El resultado negativo de un test PCR para SARS-Cov-2. La toma de este examen deberá realizarse en territorio nacional y será de responsabilidad de quien quiera hacer uso de esta excepción;
 Durante la tramitación de la autorización sanitaria de la que trata el párrafo anterior, el solicitante deberá permanecer en cuarentena o aislamiento.
-12. Dispóngase que las personas que sean caracterizadas como caso probable deberán permanecer en aislamiento por 14 días desde la fecha de inicio de los síntomas.
-Se entenderá como caso probable aquellas personas que han estado expuestas a un contacto estrecho de un paciente confirmado con Covid-19, en los términos del numeral 10 de esta resolución, y que presentan al menos uno de los síntomas de la enfermedad del Covid-19 señalados en el numeral siguiente.
-No será necesaria la toma de examen PCR para las personas que se encuentren contempladas en la descripción del párrafo anterior. Sin perjuicio de lo anterior, si la persona habiéndose realizado el señalado examen PCR hubiera obtenido un resultado negativo en este, deberá completar igualmente el aislamiento en los términos dispuestos precedentemente.
-Asimismo, se considerará caso probable a aquellas personas sintomáticas que, habiéndose realizado un examen PCR para SARS-CoV-2, este arroja un resultado indeterminado.
-Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
+11. Bis. Para efectos de esta resolución, se entenderá como caso sospechoso:
+a) aquella persona que presenta un cuadro agudo de infección respiratoria aguda que presente al menos dos de los síntomas señalados en el numeral 13, o bien,
+b) aquella persona que presenta una infección respiratoria aguda grave que requiere hospitalización.
+12. Dispóngase que las personas que sean caracterizadas como caso probable deberán permanecer en aislamiento por 11 días a partir de la fecha de inicio de síntomas.
+Se entenderá por caso probable cualquiera de las siguientes hipótesis:
+a. Caso probable por resultado de laboratorio: aquella persona que cumple con la definición de caso sospechoso conforme al numeral 11 bis de la presente resolución, en el cual el resultado de la PCR es indeterminado, o bien tiene una prueba antigénica para SARS-CoV-2 positiva.
+b. Caso probable por nexo epidemiológico: aquella persona que cumple los requisitos señalados a continuación:
+i) ha estado en contacto estrecho con una persona diagnosticada con Covid-19 según lo dispuesto en el numeral 10 de esta resolución, y
+ii) desarrolla fiebre según lo dispuesto en el numeral 13, letra a) de esta resolución o desarrolla al menos dos síntomas de los señalados en dicho numeral 13 dentro de los primeros 14 días posteriores al contacto.
+No será necesaria la toma de examen PCR para las personas que cumplan los criterios de caso probable por nexo epidemiológico. Si por cualquier motivo, un caso probable por nexo epidemiológico se realiza un examen de PCR para SARS-CoV-2 y este resulta positivo, deberá cumplir con lo dispuesto en el numeral 8 de esta resolución. Por el contrario, si el resultado es negativo o indeterminado, se seguirá considerando caso probable y deberá mantener aislamiento hasta completar los 11 días desde la fecha de inicio de síntomas.
+c. Caso probable por imágenes: caso sospechoso conforme al numeral 11 bis de la presente resolución, con resultado de test PCR para SARS-CoV-2 negativo, pero que cuenta con una tomografía computarizada de tórax con imágenes características de Covid-19 definidas así por un médico en la conclusión diagnóstica.
+d. Caso probable por síntomas: aquella persona que presenta pérdida brusca y completa del olfato (anosmia) o del sabor (ageusia) sin causa que lo explique.
+La medida dispuesta en este numeral tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 13. Para efectos de esta resolución, son síntomas de la enfermedad del Covid-19 los siguientes:
 a. Fiebre, esto es, presentar una temperatura corporal de 37,8 ºC o más.
 b. Tos.
