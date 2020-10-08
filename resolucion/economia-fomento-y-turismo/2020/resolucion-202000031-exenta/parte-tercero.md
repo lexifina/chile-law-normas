@@ -1,0 +1,1 @@
+3.- Artículo tercero: Déjese sin efecto la resolución ministerial N° 17 , de 2017, del Ministerio de Economía, Fomento y Turismo, en razón de lo señalado en el artículo primero de la presente resolución y lo dispuesto en el artículo 61 de la ley N° 19.880.
