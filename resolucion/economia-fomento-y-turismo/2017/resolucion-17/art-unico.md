@@ -1,4 +1,0 @@
-Artículo único: Desígnense como representantes del Ministerio de Economía, Fomento y Turismo en la Comisión encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, a los funcionarios:
-a) Don Rodrigo Krell Loy, cédula nacional de identidad N° 14.118.453-9, funcionario titular de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de titular ante la referida comisión.
-b) Don Jorge Soto Solar, cédula nacional de identidad N° 8.777.190-3, funcionario a contrata de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de subrogante ante la referida comisión.
-Por razones de buen servicio, los referidos representantes asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
