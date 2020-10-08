@@ -1,2 +1,0 @@
-Artículo 46 undecies El retiro, modificación relevante, desconexión, o cese de operaciones sin que éste obedezca a fallas o mantenimientos programados, del PMGD y sus instalaciones, deberán comunicarse por escrito al Coordinador, la Comisión y la Superintendencia, con una antelación no inferior a 24 meses.
-Las modificaciones de instalaciones que no tengan el carácter de relevante, de acuerdo a la norma técnica, deberán ser comunicadas por escrito al Coordinador en un plazo no inferior a 30 días.
