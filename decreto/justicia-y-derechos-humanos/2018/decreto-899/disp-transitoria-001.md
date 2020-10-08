@@ -1,0 +1,1 @@
+Artículo primero transitorio.- De la entrada en vigencia del Reglamento. El presente Reglamento entrará en vigencia transcurridos doce meses después de su publicación en el Diario Oficial, sin perjuicio de lo dispuesto en el inciso primero del artículo segundo transitorio.
