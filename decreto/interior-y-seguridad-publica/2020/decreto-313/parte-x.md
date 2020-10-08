@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Interior y Seguridad Pública, a don Víctor Claudio José Pérez Varela, RUN 7.224.810-4, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
