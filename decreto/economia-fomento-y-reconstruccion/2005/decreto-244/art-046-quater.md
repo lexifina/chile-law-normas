@@ -1,1 +1,0 @@
-Artículo 46 quáter La entrega de información falsa, incompleta o manifiestamente errónea, por parte del solicitante, será sancionada por la Superintendencia de acuerdo a las normas establecidas en la Ley Nº 18.410, que Crea la Superintendencia de Electricidad y Combustibles.
