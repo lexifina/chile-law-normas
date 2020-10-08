@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el Decreto Supremo Nº 244 de 2005, del Ministerio de Economía, Fomento y Reconstrucción , que aprueba reglamento para medios de generación no convencionales y pequeños medios de generación establecidos en la Ley General de Servicios Eléctricos.
