@@ -1,0 +1,3 @@
+1.- Artículo primero: Desígnense como representantes del Ministerio de Economía, Fomento y Turismo en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, a los siguientes funcionarios:
+a) Doña Pascuala Domínguez Ovalle, cédula nacional de identidad N° 16.654.933-7, funcionaria titular de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de titular ante la señalada comisión.
+b) Don Jorge Soto Solar, cédula nacional de identidad N° 8.777.190-3, funcionario a contrata de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de subrogante ante la señalada comisión.
