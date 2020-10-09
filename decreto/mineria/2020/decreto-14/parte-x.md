@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 1 de septiembre de 2020, en el cargo de Subsecretario de Minería, a don Iván Alejandro Cheuquelaf Rodríguez, cédula nacional de identidad N°14.229.524-5, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto supremo.
