@@ -14,6 +14,7 @@ j. Resolución de la Seremi que certifique la calidad de Copropiedad Objeto del 
 k. Acreditación de existencia de plagas (Certificado Municipal o Acta de visita inspectiva de la autoridad sanitaria), si corresponde.
 l. Informe de Eficiencia Energética, si corresponde.
 m. Proyecto de especialidades, cuando corresponda.
+n. Visación del proyecto por una entidad de certificación de ascensores con inscripción vigente en los registros del Ministerio de Vivienda y Urbanismo, cuando corresponda.
 b) Antecedentes para Revisión de Aspectos Administrativos:
 a. Formulario de presentación del proyecto firmado por el representante legal de la Entidad Patrocinante y el representante legal de la copropiedad o comité creado al efecto mediante ley 19.418, según corresponda.
 b. Fotocopia vigente de Cédula de Identidad del Representante Legal de la copropiedad o comité creado al efecto mediante ley 19.418, según corresponda.
@@ -37,7 +38,7 @@ d. Certificado de Recepción Municipal, o el documento que lo reemplace, en aten
 e. Copia de resolución que aprueba Convenio especial del Entidad Patrocinante con la Seremi respectiva y la constancia correspondiente que se encuentra vigente.
 f. Contrato de Construcción autorizado ante Notario Público, según modelo tipo preparado por el Serviu y autorizado ante Notario Público.
 g. Contrato de Prestación de Servicios de Asistencia Técnica entre el Administrador o Presidente del Comité de administración o presidente del comité creado al efecto mediante ley 19.418, según corresponda, y la Entidad Patrocinante, firmado ante Notario Público (según modelo Serviu)
-h. Copia del Acta de Asamblea de Copropietarios, de acuerdo a los quórums establecidos en la ley 19.537 Sobre Copropiedad Inmobiliaria, mediante la cual se aprueba el proyecto, especificando sus características generales, cuando corresponda.
+h. Copia del Acta de Asamblea de Copropietarios, de acuerdo a los quorums establecidos en la ley Nº 19.537 Sobre Copropiedad Inmobiliaria, mediante la cual se aprueba el proyecto, especificando sus características generales, cuando corresponda, o su equivalente señalado en el resuelvo 4 letra e.
 i. Copia de la Declaración jurada simple de los ocupantes que autoriza a acceder a su inmueble en caso que la ejecución de la obra lo requiera.
 j. Reglamento de Copropiedad debidamente inscrito en el Registro de Hipotecas y Gravámenes del Conservador de Bienes Raíces respectivo, cuando corresponda.
 k. Certificado del Registro de Contratistas de la empresa que realizará las obras
@@ -55,9 +56,9 @@ e. Fotocopia Reglamento de Copropiedad inscrito en Conservador de Bienes Raíces
 f. Copia del RUT del Condominio otorgado por el Servicio de Impuestos Internos, cuando corresponda.
 g. Listado de direcciones de Copropietarios que integran la Copropiedad con su respectivo Rol de Avalúo.
 h. Fotocopia de Cédula de Identidad del presidente del comité de administración o comité creado al efecto mediante ley 19.418, según corresponda.
-i. Acta de asamblea de Difusión a las familias de los Aspectos del Programa, sus Derechos y Deberes.
+i. Acta de asamblea de Difusión a las familias de los Aspectos del Programa, sus Derechos y Deberes, o en su equivalente de acuerdo a lo señalado en el resuelvo 4 letra e.
 j. Acta y registro de las actividades de socialización del diagnóstico (técnico y social) y análisis de expectativas sobre proyecto técnico.
-k. Copia del Acta de Asamblea de Copropietarios, de acuerdo a los quórums establecidos en la ley 19.537 Sobre Copropiedad Inmobiliaria, mediante la cual se aprueba el proyecto, especificando sus características generales.
+k. Copia del Acta de Asamblea de Copropietarios, de acuerdo a los quorums establecidos en la ley Nº 19.537 Sobre Copropiedad Inmobiliaria, mediante la cual se aprueba el proyecto, especificando sus características generales, cuando corresponda, o su equivalente señalado en el resuelvo 4 letra e.
 l. Fotocopia Simple del Título Profesional del Encargado(a) de los servicios de Asistencia Técnica asociada a ley 19.537 Sobre Copropiedad Inmobiliaria.
 m. Fotocopia Simple del Título Profesional/Técnico de quien asesora jurídicamente el proyecto en materias de la ley 19.537 Sobre Copropiedad Inmobiliaria.
 n. Formulario Presentación de la Asistencia Técnica asociada a ley 19.537 Sobre Copropiedad Inmobiliaria.
