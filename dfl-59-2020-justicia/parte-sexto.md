@@ -1,0 +1,1 @@
+Artículo sexto. El encasillamiento del personal al que se refiere el presente decreto con fuerza de ley, quedará sujeto a las condiciones establecidas en el numeral 5 del artículo tercero transitorio de la ley Nº 21.209.
