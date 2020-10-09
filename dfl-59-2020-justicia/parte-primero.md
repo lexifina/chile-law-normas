@@ -1,0 +1,1 @@
+Artículo primero. Determínase que la fecha de vigencia de las plantas de personal fijadas en el artículo 1º del presente decreto con fuerza de ley, será a contar de su publicación en el Diario Oficial, sin perjuicio de que se proveerá de acuerdo a la gradualidad que se establecen en los artículos siguientes.
