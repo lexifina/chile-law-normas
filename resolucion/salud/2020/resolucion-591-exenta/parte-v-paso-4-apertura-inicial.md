@@ -12,3 +12,4 @@ a. Se permite a cada niño, niña o adolescente salir, previa autorización y su
 b. Se permiten visitas de vínculos significativos de los niños, niñas y adolescentes, a petición de ellas y ellos o de dichas personas.
 c. Se permiten salidas con fines laborales a adolescentes de residencias que se encuentren en proceso de preparación para la vida independiente y a adolescentes que se encuentren en centros privativos de libertad que estén realizando labores en virtud de sus programas de intervención.
 d. Se permiten, a los niños, niñas y adolescentes, salir con fines educacionales, en la medida en que los establecimientos educacionales a los que los niños, niñas y adolescentes se encuentren inscritos se encuentren operativos.
+69 quáter. Se permitirá el funcionamiento de los Centros de Día para adultos mayores que estén emplazados en localidades que se encuentren en este paso.
