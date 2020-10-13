@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Los desfibriladores adquiridos por los establecimientos, aludidos en el artículo 3º del presente reglamento con antelación a la fecha de publicación de este reglamento quedarán exentos de la certificación a la que refiere el artículo 9, hasta el momento de la renovación del referido equipo.
