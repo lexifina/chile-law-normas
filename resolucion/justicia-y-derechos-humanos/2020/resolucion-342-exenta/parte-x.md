@@ -1,0 +1,24 @@
+I. Delégase, indistintamente y a contar de la fecha de la total tramitación de la presente resolución, en el Jefe del Departamento Archivo General (S), don Víctor Manuel Rebolledo Salas, RUN Nº 13.070.754-8, Profesional, grado 4º de la EUS, y en quien lo subrogue; en el Jefe del Subdepartamento de Registro Civil, don Héctor Manuel Cofré Valdés, RUN Nº 9.855.178-6, Profesional, grado 5º de la EUS, y en quien lo subrogue, en doña Adelaida de las Mercedes Fernández Mella, RUN Nº 9.386.353-4, Profesional, grado 10º de la EUS, en doña Lady Alejandra Herrera Fuenzalida, RUN Nº 8.165.989-3, Profesional, grado 8º de la EUS, en doña Deborah Irene Ritter Prieto, RUN Nº 12.584,511-8, Profesional, grado 8º de la EUS, en doña Elisa Soledad Abusada Muñoz, RUN Nº 7.819.010-8, Profesional, grado 6º de la EUS, y en doña Leticia Labarra López, RUN Nº 8.037.683-9, Técnico, grado 10º de la EUS, la facultad para firmar bajo la fórmula "Por orden del Director Nacional'', las Órdenes de Servicio, que se dicten en ese Subdepartamento respecto de las siguientes materias:
+1.- Órdenes de Servicio del Subdepartamento de Registro Civil sobre Rectificación, Reconstitución, Sustitución y Cancelación de los Registros de Nacimiento, Matrimonio y Defunción:
+i.- Órdenes de Servicio que reconstituyan, sustituyan, cancelen o rectifiquen en general, las inscripciones de nacimiento, matrimonio y defunción que contengan omisiones o errores manifiestos, de conformidad con lo dispuesto en las letras e) y f) del artículo 7 de la ley 19.477 y en el artículo 17 de la ley Nº 4.808, sobre Registro Civil.
+ii.- Órdenes de Servicio que autoricen a los Oficiales Civiles o a los funcionarios a cargo de los Registros, para completar la omisión de la firma del Oficial del Registro Civil en una o más inscripciones o subinscripciones o en antecedentes de las mismas, previa comprobación de su autenticidad y pureza, de conformidad con lo dispuesto en el artículo 23 de la ley Nº 4.808, sobre Registro Civil.
+2.- Órdenes de Servicio que rectifiquen inscripciones de nacimiento en virtud de lo dispuesto en el artículo 11 de la ley Nº 21.120 que Reconoce y da Protección al Derecho a la Identidad de Género, y en el artículo 5º del decreto supremo Nº 355, de 2019, del Ministerio de Justicia y Derechos Humanos, que "Aprueba Reglamento que Regula el Procedimiento Administrativo de Rectificación de Partidas de Nacimiento ante el Servicio de Registro Civil e Identificación, de conformidad a la ley Nº 21.120, que Reconoce y Da Protección al Derecho a la Identidad de Género".
+II. Delégase, indistintamente y a contar de la fecha de la total tramitación de la presente resolución, en atención con lo dispuesto en el artículo 4º numeral 7, y letras o) y r) del artículo 7º de la Ley Nº 19.477; Orgánica de este Servicio; en los artículos 20 y 24 de la ley Nº 4.808; en el artículo 11 de la ley Nº 21.120, que Reconoce y da Protección al Derecho a la Identidad de Género; y en los artículos 211 y 216 del DFL Nº 2.128, de 1930, en el Jefe del Departamento Archivo General (S), don Víctor Manuel Rebolledo Salas, RUN Nº 13.070.754-8, Profesional, grado 4º de la EUS, y en quien lo subrogue, la facultad para dictar y firmar bajo la fórmula "Por orden del Director Nacional'', la resolución exenta, como su revocación y complemento, que contenga la nómina de los/as funcionarios/as del Subdepartamento de Registro, Civil, que estarán facultados/as para autorizar o firmar los certificados u otros documentos de los Registros de Nacimiento, Matrimonio y Defunción.
+III. Facúltese a contar de la fecha de la total tramitación de la presente resolución, de conformidad con lo dispuesto en el artículo 4º numeral 7, y letras o) y r) del artículo 7 de la Ley Nº 19.477, Orgánica de este Servicio; en los artículos 17, 20, 21 y 24 de la ley Nº 4.808; y en los artículos 211 y 216 del DFL Nº 2.128, de 1930, al Jefe del Departamento Archivo General (S), don Víctor Manuel Rebolledo Salas, RUN Nº 13.070.754-8, Profesional, grado 4º de la EUS, y en quien lo subrogue, para firmar los documentos, informes y certificados que a continuación se señalan:
+1.- Documentos respecto del Registro de Nacimiento
+i. Autorización de partidas rectificadas.
+ii. Cancelación de partidas de nacimiento.
+iii. Certificado de nacimiento.
+iv. Fotocopias de partidas y subinscripciones.
+2.- Documentos respecto del Registro de Matrimonio
+i. Autorización de partidas rectificadas.
+ii. Cancelación de partidas de matrimonio.
+iii. Certificado de matrimonio.
+iv. Libretas de Matrimonio.
+v. Fotocopias de partidas y subinscripciones.
+3.- Documentos respecto del Registro de Defunción
+i. Autorización de partidas rectificadas.
+ii. Cancelación de partidas de matrimonio.
+iii. Certificado de defunción.
+iv. Fotocopias de partidas y subinscripciones.
+IV. Déjese sin efecto, a contar de la fecha de la total tramitación de la presente resolución, la resolución exenta Nº 43, de fecha 7 de febrero de 2020.
