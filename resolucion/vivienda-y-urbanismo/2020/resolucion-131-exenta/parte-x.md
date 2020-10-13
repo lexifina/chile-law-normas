@@ -26,18 +26,7 @@ proyectos
 Serviu)
 Plazo máximo de 20 de julio de 2020
 selección
-Segundo proceso de selección
-Entrega carta de 03 de agosto de 2020
-programación (*)
-Plazo máximo de 06 de agosto de 2020
-ingreso proyectos
-Plazo máximo de 07 de septiembre de 2020
-calificación de
-proyectos
-(factibilidad
-Serviu)
-Plazo máximo de 24 de septiembre de 2020
-selección
+.
 (*) La carta de programación deberá contener información respecto a la demanda que atenderá el proyecto, como la cantidad de familias, emplazamiento, monto de subsidios, entre otros.
 Las familias interesadas en participar de este llamado podrán postular a partir del mes de marzo del presente año hasta el primer día hábil del mes de junio, pudiendo participar en cada llamado los proyectos que cuenten con certificado de calificación al 30 de abril en el primer proceso de selección y al 6 de julio de 2020 en el segundo proceso de selección, siendo la primera selección el día 15 de mayo, la segunda selección el día 21 de julio, o hasta que se agoten los recursos destinados al presente subsidio.
 4. El monto total de financiamiento para las obras de Mejoramiento de la Vivienda de este llamado será de 100.000 UF.
