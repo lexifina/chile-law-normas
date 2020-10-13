@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Rodrigo Yáñez Benítez, Ministro de Relaciones Exteriores Subrogante.- Francisco Moreno Guzmán, Ministro de Hacienda Subrogante.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo a Us. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
