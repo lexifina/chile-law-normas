@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Las certificaciones de capacitación en el uso de desfibrilador y reanimación cardiopulmonar obtenidas con antelación a la fecha de publicación del presente decreto serán válidas, siempre y cuando hayan sido otorgadas por los organismos a que se refiere este reglamento.
