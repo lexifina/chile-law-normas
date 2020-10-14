@@ -1,0 +1,6 @@
+# Resolución 1196 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 2.398 EXENTA, DE FECHA 30.09.2019, QUE DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL 1º LLAMADO EN CONDICIONES ESPECIALES 2019, REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1150544&idVersion=2020-10-14>
+- Date: 2020-10-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de octubre de 2020 (2020-10-14); publicada en el Diario Oficial el 14 de octubre de 2020, promulgada el 25 de septiembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
