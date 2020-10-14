@@ -1,0 +1,2 @@
+Anótese, regístrese y publíquese.- Por orden del Presidente de la República, María Carolina Cuevas Merino, Ministra (S) de la Mujer y la Equidad de Género.- Juan José Ossa Santa Cruz, Ministro (S) de Justicia y Derechos Humanos.- Nicolás Monckeberg Díaz, Ministro del Trabajo y Previsión Social.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que transcribo a usted para su conocimiento.- María Carolina Cuevas Merino, Subsecretaria de la Mujer y la Equidad de Género.
