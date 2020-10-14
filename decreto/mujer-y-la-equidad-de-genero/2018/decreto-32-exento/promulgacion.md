@@ -1,0 +1,2 @@
+Anótese, regístrese y publíquese.- Por orden del Presidente de la República, Isabel Plá Jarufe, Ministra de la Mujer y la Equidad de Género.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Baldo Prokurica Prokurica, Ministro de Minería.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que transcribo a usted para su conocimiento.- María Carolina Cuevas Merino, Subsecretaria de la Mujer y la Equidad de Género.
