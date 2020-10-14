@@ -1,0 +1,2 @@
+Anótese, regístrese y publíquese.- Por orden del Presidente de la República, Carolina Cuevas Merino, Ministra (S) de la Mujer y la Equidad de Género.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a usted para su conocimiento.- María Carolina Cuevas Merino, Subsecretaria de la Mujer y la Equidad de Género.
