@@ -1,0 +1,1 @@
+Que mediante resolución exenta N° 4.684/2020 de fecha 10 de julio del 2020 se resolvió recurso de revisión interpuesto en la causa rol 16132172 en contra de R y D Paisajismo Ltda., en dicha resolución se resuelve dar ha lugar al recurso interpuesto por R y D Paisajismo Ltda. y absuélvase de la multa impuesta.
