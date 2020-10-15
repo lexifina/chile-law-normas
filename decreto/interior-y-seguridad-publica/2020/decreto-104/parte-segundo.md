@@ -18,17 +18,17 @@ Apellidos AGUIRRE Gamboa
 Nombre José
 RUN 8.469.860-1
 REGIÓN DE ATACAMA
-Institución Ejército
-Grado General de Brigada
-Apellidos HEYERMANN Ríos
-Nombre Enrique
-RUN 9.301.648-3
+Institución :Ejército.
+Grado :General de Brigada.
+Apellidos :VALDIVIA Concha
+Nombre :Rodrigo
+RUN :9.743.174-4
 REGIÓN DE COQUIMBO
-Institución Ejército
-Grado General de Brigada
-Apellidos ONETTO Jara
-Nombre Pablo
-RUN 10.717.197-5
+Institución :Ejército.
+Grado :General de Brigada.
+Apellidos :VAN DE MAELE Silva
+Nombre :Patrice
+RUN :10.717.197-5.
 REGIÓN DE VALPARAÍSO
 Institución Armada
 Grado Contraalmirante
@@ -54,7 +54,7 @@ Apellidos : LO PRESTI Rojas
 Nombre : Hugo Fernando
 RUN : 9.322.628-3.
 REGIÓN DE ÑUBLE
-Instituci�n : Ejército.
+Institución : Ejército.
 Grado : General de Brigada
 Apellidos : SEGURA Flores
 Nombre : Rubén
