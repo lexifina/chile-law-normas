@@ -1,0 +1,1 @@
+II. Déjese sin efecto Plan Regulador Comunal de Casablanca que fue aprobado por decreto alcaldicio Nº 35 del 24.11.1989 y posterior modificación aprobada por decreto alcaldicio Nº 6007 del 15.12.2015 .
