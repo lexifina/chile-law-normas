@@ -1,0 +1,6 @@
+# Resolución 367 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: APRUÉBASE A FAMILIA CORRESPONDIENTE AL PROCESO DE APELACIÓN, PARA EL OTORGAMIENTO DE SUBSIDIO HABITACIONAL, DEL PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD PROYECTO DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA, REALIZADO POR RESOLUCIÓN Nº 1.636 EXENTA (V. Y U.), DE FECHA 12.07.2019 Y SUS MODIFICACIONES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1150663&idVersion=2020-10-16>
+- Date: 2020-10-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de octubre de 2020 (2020-10-16); publicada en el Diario Oficial el 16 de octubre de 2020, promulgada el 8 de octubre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
