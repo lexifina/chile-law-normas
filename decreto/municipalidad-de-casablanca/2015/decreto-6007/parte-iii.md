@@ -1,1 +1,0 @@
-III.- Desígnase a la Dirección de Obras Municipales para mantener archivo del expediente técnico y de la memoria explicativa y texto aprobatorio, con el objeto de que la comunidad pueda obtener esta documentación.
