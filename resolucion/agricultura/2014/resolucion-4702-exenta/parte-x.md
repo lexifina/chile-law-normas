@@ -18,5 +18,5 @@ La siguiente información también debe estar documentada en el Certificado Fito
 7. La madera de los embalajes y pallets, como también la madera utilizada como material de acomodación, debe estar libre de corteza, debiendo además cumplir con las regulaciones cuarentenarias para el ingreso de embalaje de madera.
 8. Los medios de transporte serán de uso exclusivo para transportar envíos de similar condición fitosanitaria de ingreso (inspeccionado y aprobado).
 9. Los envíos serán inspeccionados a su arribo al país por los profesionales del Servicio Agrícola y Ganadero destacados en el punto de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias, y con la documentación adjunta resolverán su internación.
-10. Elimínese el origen Ecuador, de la resolución Nº 3.920, de 1998 , que establece requisitos de internación para frutos de piña, plátano y coco, para todo origen.
+10. Elimínese el origen Ecuador, de la resolución exenta N° 3.920/1998 , que establece requisitos de internación para frutos de piña, plátano y coco, sólo respecto de la internación de frutos de piña.
 11. Apruébase el "Plan de Trabajo para la exportación de fruta fresca de piña (Ananas comosus) desde Ecuador a Chile por presencia de especies del género Succinea no presentes en Chile".
