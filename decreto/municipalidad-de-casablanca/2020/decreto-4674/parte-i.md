@@ -1,0 +1,1 @@
+I. Promúlguese la aprobación de la Actualización al Plan Regulador Comunal de Casablanca, que está compuesto de memoria explicativa, estudio de factibilidad sanitaria, Ordenanza local y 9 planos de zonificación de las áreas urbanas de Casablanca.
