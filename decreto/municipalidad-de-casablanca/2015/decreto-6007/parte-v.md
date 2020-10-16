@@ -1,1 +1,0 @@
-V.- Requiérase el archivo del presente decreto alcaldicio y la Ordenanza Local correspondiente en el Conservador de Bienes Raíces de Casablanca, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo de la Secretaría Regional de Vivienda y Urbanismo de la Región de Valparaíso, y en la Ilustre Municipalidad de Casablanca.
