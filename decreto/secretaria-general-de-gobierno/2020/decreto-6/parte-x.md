@@ -1,0 +1,3 @@
+1º. Acéptese, a contar del día 21 de agosto del año en curso, la renuncia voluntaria presentada por don Jorge Eduardo Palma Faune, cédula de identidad Nº 12.057.742-5, al cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador General Bernardo O'Higgins, grado 5º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+Se deja constancia que el Sr. Jorge Eduardo Palma Faune no se encuentra sometido a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
+2º. Dispóngase que, por razones impostergables de buen servicio, el presente decreto surtirá efectos desde su dictación sin esperar la total tramitación del mismo.
