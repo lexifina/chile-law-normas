@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 24 de agosto de 2020, la renuncia presentada por doña Carolina Alejandra Torres Pirazzoli, cédula de identidad Nº 13.026.626-6, al cargo de Secretaria Regional Ministerial de Agricultura Región del Maule, titular de la planta de Directivos de la Subecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que doña Carolina Alejandra Torres Pirazzoli no se encuentra sometida a Sumario Aministrativo.
