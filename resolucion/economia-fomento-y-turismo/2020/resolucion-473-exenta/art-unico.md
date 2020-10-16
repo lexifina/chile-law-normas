@@ -1,0 +1,1 @@
+Artículo único: Desígnase como Encargado de Protección de Datos, con dependencia de la Subdirectora Jurídica, a don Rodrigo Reveco Guerra, con la finalidad de coordinar, gestionar y resguardar el cumplimiento de la normativa que rija en materia.
