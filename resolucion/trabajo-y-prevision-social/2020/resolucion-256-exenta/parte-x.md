@@ -1,0 +1,1 @@
+Por resolución exenta Nº 256, de 11 de septiembre de 2020, el Director Nacional del Instituto de Previsión Social dispone el pago de la Sexagésima Emisión de Otorgamiento del Aporte Único de Carácter Reparatorio Ley Nº 20.874 , a las personas que se individualizan y por el monto que se indica.-
