@@ -1,0 +1,1 @@
+Por resolución exenta I Nº 11, de 2 de septiembre de 2020, el jefe del Departamento de Administración e Inmobiliaria del Instituto de Previsión Social aprobó el documento "Modificación Convenio de Colaboración y Contrato de Comodato", suscrito con fecha 7 de agosto de 2020, entre este Instituto de Previsión Social y la Universidad de Chile.-
