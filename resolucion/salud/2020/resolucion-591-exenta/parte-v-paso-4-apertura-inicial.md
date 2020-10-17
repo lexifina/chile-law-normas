@@ -4,7 +4,13 @@ V. Paso 4: Apertura Inicial
 67. Se autorizan las actividades deportivas en lugares públicos y privados. Para aquellas actividades que sean de naturaleza colectiva, podrán concentrarse un máximo de 10 personas en lugares cerrados y 50 personas en lugares abiertos.
 Las actividades señaladas en este numeral no podrán contar con público.
 Asimismo, podrán realizar actividades deportivas aquellas personas que cuentan con la autorización a la que hace referencia el numeral 40 del Capítulo I.
-68. Se permite el funcionamiento de cines, teatros y análogos, hasta el 25% de su aforo máximo, sin venta ni consumo de bebidas y alimentos.
+68. Se permite el funcionamiento de cines, teatros y análogos, sin venta ni consumo de bebidas y alimentos, hasta el 50% de su aforo y guardando una distancia mínima de un metro entre los asistentes.
+68 bis. Se permite el funcionamiento de gimnasios abiertos al público, sujeto a las siguientes reglas:
+a. No está permitido el uso de camarines ni lugares cerrados que no sean absolutamente esenciales para el adecuado funcionamiento de las actividades deportivas del gimnasio.
+b. La distancia entre las máquinas de ejercicios deberá ser de un mínimo de 2 metros entre ellas.
+c. El aforo en la sala de máquinas no podrá superar 1 persona cada 10 metros cuadrados.
+d. En el caso de clases grupales, no podrá haber más de 10 personas en cada sala, distanciadas al menos 2 metros entre ellas.
+e. Se deberán establecer horarios de atención diferenciados. Cada asistente podrá permanecer máximo 1 hora en el gimnasio, período en el cual sólo podrá hacer uso de una sala o asistir a una clase grupal. Entre cada turno, el gimnasio deberá sanitizar las salas y ventilarlas por 30 minutos.
 69. Se permite la atención de público en restaurantes, cafés y análogos, hasta el 50% de su capacidad o guardando una distancia mínima de dos metros lineales entre mesas.
 69 bis. Se permite el funcionamiento de los establecimientos de educación parvularia, básica y media, previa autorización de reanudación de clases presenciales de la Secretaría Regional Ministerial de Educación correspondiente, debiendo cumplirse con la normativa, instrucciones y protocolos emitidos por el Ministerio de Salud, con el objeto de asegurar las condiciones sanitarias de los establecimientos educacionales.
 69 ter. En los centros dependientes del Servicio Nacional de Menores, tanto de administración directa como en los organismos colaboradores, se observarán las siguientes reglas:
