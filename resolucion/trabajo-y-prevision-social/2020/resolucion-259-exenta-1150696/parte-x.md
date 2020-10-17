@@ -1,0 +1,1 @@
+Por resolución exenta Nº 259, de 14 de septiembre de 2020, el Director Nacional del Instituto de Previsión Social aprobó para el Instituto de Previsión Social, el "Procedimiento Certificación de la Recaudación (Saldo a favor Institución, Deuda y Saldo a favor Empleador)", versión 3.-
