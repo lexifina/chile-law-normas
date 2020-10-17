@@ -1,0 +1,1 @@
+Por resolución exenta Nº 260, de 14 de septiembre de 2020, el Director Nacional del Instituto de Previsión Social aprobó el documento "Addendum a Convenio de Colaboración celebrado entre el Instituto de Previsión Social y el Servicio Nacional de Capacitación y Empleo", con fecha 11 de septiembre de 2020.-
