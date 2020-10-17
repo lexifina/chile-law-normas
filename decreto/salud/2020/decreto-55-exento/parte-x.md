@@ -1,0 +1,1 @@
+Dispóngase, entre el 1 de octubre y el 31 de diciembre de 2020, la vacunación obligatoria contra el Sarampión, Rubéola y Parotiditis, a todos los niños(as) cuyas edades fluctúen entre los 13 meses y los 5 años, 11 meses y 29 días.
