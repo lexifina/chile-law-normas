@@ -23,11 +23,7 @@ Se entenderá por contacto estrecho aquella persona que ha estado en contacto co
 - Haberse trasladado en cualquier medio de transporte cerrado a una proximidad menor de un metro con otro ocupante del medio de transporte que esté contagiado, sin mascarilla.
 Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
 11. Dispóngase que las personas que ingresen al país, sin importar el país de origen, deben cumplir con la medida de cuarentena por 14 días. Esta medida tendrá el carácter de indefinida, hasta que las condiciones epidemiológicas permitan su suspensión.
-La circunstancia de contar con un resultado negativo en un test de PCR para SARS-CoV-2 no eximirá a la persona del cumplimiento total de la cuarentena dispuesta en este numeral.
-La Secretaría Regional Ministerial de Salud de la región por donde se efectúe el ingreso al país, podrá excepcionar de lo dispuesto en los dos párrafos precedentes a la persona que así lo solicite, siempre que adjunte lo siguiente:
-a) Una declaración jurada indicando el motivo de su ingreso y las razones por las cuales dicho ingreso es impostergable e incompatible con el cumplimiento de una cuarentena de 14 días; y,
-b) El resultado negativo de un test PCR para SARS-Cov-2. La toma de este examen deberá realizarse en territorio nacional y será de responsabilidad de quien quiera hacer uso de esta excepción;
-Durante la tramitación de la autorización sanitaria de la que trata el párrafo anterior, el solicitante deberá permanecer en cuarentena o aislamiento.
+No estarán obligadas a guardar cuarentena las personas que cuenten con un resultado negativo de un Test PCR para SARS-CoV-2. Si el test se ha realizado en el extranjero, este no deberá tener una antigüedad superior a 72 horas contadas desde el momento de ingreso a Chile. El test realizado en el extranjero debe ser por un laboratorio reconocido por la autoridad sanitaria de dicho país.
 11. Bis. Para efectos de esta resolución, se entenderá como caso sospechoso:
 a) aquella persona que presenta un cuadro agudo de infección respiratoria aguda que presente al menos dos de los síntomas señalados en el numeral 13, o bien,
 b) aquella persona que presenta una infección respiratoria aguda grave que requiere hospitalización.
