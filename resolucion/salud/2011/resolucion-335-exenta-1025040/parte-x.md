@@ -1,1 +1,0 @@
-Por resolución exenta Nº 335, de 25 de febrero de 2011, modificada por la resolución Nº 597, de 30 de marzo 2011, ambas de este Instituto, se determinó la Estructura Interna del Instituto de Salud Pública de Chile, atendido lo dispuesto en el artículo 64º del decreto con fuerza de ley Nº 1, de 2005, cuyo texto refundido se encuentra en la resolución extractada.-
