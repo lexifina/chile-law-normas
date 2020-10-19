@@ -1,0 +1,2 @@
+Artículo tercero transitorio.- Para los efectos de las fiscalizaciones a que se refiere el artículo 85 de la ley, la Superintendencia deberá dictar los manuales y, o resoluciones señalados en el inciso primero del artículo 123 del Reglamento, dentro del plazo de un año contado desde la publicación de este Reglamento.
+Para los efectos de la fiscalización de los organismos colectivos privados de servicios sanitarios con fines de lucro, a que se refiere el inciso segundo del artículo 85 de la ley, la Superintendencia deberá efectuar un catastro de dichos prestadores.
