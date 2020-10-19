@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que para el año 2019 la tabla de cálculo de la Remuneración Total Mínima en pesos, para aquellos profesionales de lo educación que tenían una designación o contrato inferior a 44 horas cronológicas semanales es la siguiente:
