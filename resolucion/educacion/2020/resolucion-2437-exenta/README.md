@@ -1,6 +1,6 @@
 # Resolución 2437 EXENTA de 2020, Ministerio de Educación: DISPONE LA SUSPENSIÓN DE PROCEDIMIENTOS ADMINISTRATIVOS EN MATERIA EDUCACIONAL QUE INDICA Y APRUEBA PROTOCOLO EXCEPCIONAL DE ACREDITACIÓN REQUISITOS NORMATIVOS DE INFRAESTRUCTURA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1146125&idVersion=2020-10-06>
-- Date: 2020-10-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de octubre de 2020 (2020-10-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1146125&idVersion=2020-10-19>
+- Date: 2020-10-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de octubre de 2020 (2020-10-19))
 - Text layer: html
 - Units: 6
