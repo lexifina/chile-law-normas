@@ -1,4 +1,0 @@
-MODIFICA REGLAMENTO DE LOS SERVICIOS DE INFORMACIÓN AERONÁUTICA, DAR 15
-Núm. 38.- Santiago, 25 de abril de 2007.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política del Estado; la Ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; el Reglamento de los Servicios de Información Aeronáutica, aprobado por Decreto Supremo Nº 716 , de 14 de agosto de 1998, del Ministerio de Defensa Nacional (Av.).
-Considerando: La necesidad de modificar el Reglamento sobre Servicios de Información Aeronáutica, acorde con los cambios originados por el avance de la tecnología aeronáutica; lo propuesto por la Dirección General de Aeronáutica Civil conforme a las normas y métodos recomendados por la Organización de Aviación Civil Internacional, a la luz de la última enmienda Nº 33 introducidas al Anexo N°15 al Convenio de Aviación Civil Internacional; y lo solicitado por la Dirección General de Aeronáutica Civil.
-Decreto :
