@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las modificaciones contenidas en los números 2), 3), 4) y 5) del artículo segundo de esta ley, tendrán una vigencia de 36 meses contados desde su publicación en el Diario Oficial.
