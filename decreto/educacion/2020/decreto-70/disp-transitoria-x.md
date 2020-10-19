@@ -1,0 +1,1 @@
+Disposición transitoria: Para el año 2020, el plazo contemplado en el artículo cuarto, respecto de los literales a) y b), será a más tardar dentro de los dos meses siguientes a la total tramitación del presente reglamento.
