@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Andrés Fontaine Talavera, Ministro de Obras Públicas.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Francisco Moreno Guzmán, Ministro de Hacienda (S).- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Emilio Santelices Cuevas, Ministro de Salud.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Cristóbal Leturia Infante, Subsecretario de Obras Públicas.
