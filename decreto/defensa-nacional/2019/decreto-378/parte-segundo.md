@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto el decreto supremo N° 716, de 1998, del Ministerio de Defensa Nacional , que aprobó el Reglamento sobre Servicios de Información Aeronáutica DAR-15 y sus modificaciones posteriores aprobadas por los decretos supremos N° 1.099, de 1999 ; N° 57, de 2002 y N° 38, de 2007 , todos del Ministerio de Defensa Nacional.

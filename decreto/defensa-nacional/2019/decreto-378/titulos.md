@@ -1,0 +1,1 @@
+Artículo primero: Apruébase Reglamento sobre Servicios de Información Aeronáutica, el que se identificará en la Reglamentación Aeronáutica como DAR-15, cuyo texto es el siguiente: SERVICIOS DE INFORMACIÓN AERONÁUTICA
