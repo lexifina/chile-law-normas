@@ -1,0 +1,3 @@
+1. Apruébase el programa de expropiaciones para la implementación del "Proyecto Vialidad para Conjunto Habitacional Alto El León", en la comuna de San Rafael, de la Región del Maule, cuyos terrenos serán destinados a la prolongación de la calle Alcalde Abel Maldonado y a la ejecución de la calle proyectada 3, según el Plano de Expropiación sin número, elaborado en septiembre de 2020 por el Serviu de la Región del Maule, a escala 1/1200, referido a los lotes que se indican a continuación:
+Superficie total aproximada de inmuebles a expropiar: 646 metros cuadrados.
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
