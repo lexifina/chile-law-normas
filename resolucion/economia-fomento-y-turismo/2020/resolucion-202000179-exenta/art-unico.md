@@ -9,12 +9,11 @@ N° Motor PY21251073
 Color Plata metalizado
 Año 2019
 Artículo tercero: Asígnase al vehículo individualizado precedentemente los siguientes conductores:
-RUT Nombre
+Rut Nombre conductor
 10.837.675-9 Jorge Fuenzalida Berríos
 9.902.826-2 Valerio Silva González
 15.360.165-8 Mauricio Chanalet Jeria
 7.629.680-4 Mario Matamala Molina
-12.887.436-4 Henry Toro Palacios
 8.122.972-4 Roberto del Carmen Rivera Martínez
 Los conductores previamente individualizados rindieron caución, de acuerdo a lo establecido en el artículo 7° del decreto ley N° 799, de 1979, del Ministerio del Interior.
 Artículo cuarto: El vehículo individualizado previamente deberá ser guardado, una vez finalizada la jornada de trabajo, en alguno de los siguientes recintos:
