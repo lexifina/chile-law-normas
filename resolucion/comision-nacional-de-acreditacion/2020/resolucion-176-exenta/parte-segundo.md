@@ -1,0 +1,1 @@
+Segundo: Mantiénese en todo lo no modificado, el contenido de los Criterios para la Acreditación de los Programas de Postgrado, aprobado por medio de la resolución exenta DJ N° 6-4, de 24 de abril de 2013.
