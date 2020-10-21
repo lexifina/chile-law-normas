@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta N° 2.090 (V. y U.), de 2019 , en el siguiente sentido:
+a. Reemplazar en los cuadros de Construcción en Sitio Propio, en la fila 5, de las columnas Provincia y Comuna, según corresponda, de los Resuelvos 2. y 3. los topónimos "Itata y Cobquecura", por "Diguillín y Pinto", respectivamente, y en la nómina que se adjunta como Anexo, reemplazar en la fila 5 la comuna de Cobquecura por Pinto.
+b. Adicionar para el proyecto El Refugio, código 153840, de la Región de Ñuble, la suma de 30 Unidades de Fomento, por concepto de subsidio de habilitación y 12 Unidades de Fomento, por concepto de Asistencia Técnica.
+2. Establécese que la resolución exenta N° 2.090 (V. y U.), del año 2019, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
+3. El monto de subsidio asignado mediante la presente resolución, ascendente a 42 Unidades de Fomento, se imputará a los recursos dispuestos para el Programa Habitacional Fondo Solidario de Elección de Vivienda del año 2020, de la Región de Ñuble.
