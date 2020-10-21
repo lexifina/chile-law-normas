@@ -1,0 +1,1 @@
+Artículo séptimo: En los artículos 1 , 4 , 17 , 21 , 24 , 27 , 29 , 49 , 53 , 54 , 55 , 56 , 63 , 85 y 90 , sustitúyanse las palabras "Dirección de Protocolo" por "Dirección General del Ceremonial y Protocolo".
