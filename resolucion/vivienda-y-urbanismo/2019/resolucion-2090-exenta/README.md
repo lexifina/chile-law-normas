@@ -1,6 +1,6 @@
 # Resolución 2090 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCION N° 634 EXENTA (V. Y U.), DE 2019, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, EN ALTERNATIVAS DE POSTULACIÓN INDIVIDUAL Y COLECTIVA, PARA LAS TIPOLOGÍAS DE CONSTRUCCIÓN EN SITIO PROPIO, DENSIFICACIÓN PREDIAL Y PEQUEÑO CONDOMINIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE Y APRUEBA NÓMINA DE PROYECTOS COLECTIVOS E INDIVIDUALES CALIFICADOS AL 4 DE JULIO DE 2019, PARA LAS REGIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136629&idVersion=2020-04-03>
-- Date: 2020-04-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de abril de 2020 (2020-04-03))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136629&idVersion=2020-10-21>
+- Date: 2020-10-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de octubre de 2020 (2020-10-21))
 - Text layer: html
 - Units: full text (no article headings found)
