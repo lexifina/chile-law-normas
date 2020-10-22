@@ -2,6 +2,7 @@ VI. Paso 5: Apertura Avanzada
 70. Las localidades que estén en Apertura Avanzada, no estarán sujetas a cuarentenas. A dichas localidades se les aplicarán las medidas dispuestas en el Capítulo I de esta resolución, con las siguientes modificaciones:
 a. Se permitirá el funcionamiento de los Centros de Día para adultos mayores que estén emplazados en localidades que se encuentren en este paso.
 b. Se permitirá la realización o participación en eventos y actividades sociales y recreativas con un máximo de 100 personas en lugares cerrados y 200 personas en lugares abiertos, debiendo en todo momento cumplirse con lo establecido en los acápites V y VI del Capítulo I de la presente resolución.
+Un recinto podrá albergar más de un evento o actividad social y recreativa en simultáneo, siempre que cuente con muros u otras barreras físicas que aíslen todas las instalaciones requeridas por cada evento o actividad. Asimismo, deberán establecerse ingresos y salidas separadas para cada evento o actividad, ya sea en tiempo o espacio. Cada uno de estos eventos estará sujeto al aforo máximo dispuesto en el párrafo precedente.
 c. No hay restricción a la actividad deportiva. Permite público con un máximo de 50% de su capacidad.
 d. Se levantan las restricciones en los centros dependientes del Servicio Nacional de Menores, tanto de administración directa como en los organismos colaboradores.
 e. Se levanta cuarentena y prohibición de visitas para los Establecimientos de Larga Estadía de Adultos Mayores, establecida en el numeral 6 de la presente resolución.
