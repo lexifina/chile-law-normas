@@ -1,0 +1,2 @@
+1. Deléguese en el Sr. César Eugenio del Solar Silva (Cédula de Identidad N° 8.418.962-6) Ministro Consejero o Cónsul General de Primera Clase, la facultad conferida en el Artículo 3° del Reglamento de Pasaportes Diplomáticos y Oficiales, aprobado por decreto supremo N°232, de 2004 , del Ministerio de Relaciones Exteriores, de otorgar los pasaportes diplomáticos y oficiales.
+2. La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
