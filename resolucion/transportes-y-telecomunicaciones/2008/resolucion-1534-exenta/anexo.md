@@ -79,9 +79,9 @@ en la cordillera y a la
 evacuación de damnificados
 durante catástrofes
 naturales.
-139 Informaciones La recepción de llamadas por
-Policiales personal de Carabineros de
-Chile para la atención de
+139 Informaciones La recepción de llamadas
+Policiales por personal de Carabineros
+de Chile para la atención de
 Consultas relativas a la
 actividad policial
 143 Fonoacción La recepción de llamadas
@@ -199,34 +199,46 @@ comuna.
 Número Servicio de Emergencia Para tener acceso a
 1408 Fono Emergencia Zapallar La recepción de llamadas
 atendidas por personal
-del Servicio de Atención
-de Seguridad y
-Emergencia Ciudadana de
-la Municipalidad de
+del Servicio de
+Atención de
+Seguridad
+y Emergencia
+Ciudadana
+de la Municipalidad de
 Zapallar, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
-1416 Fono Emergencia La Florida La recepción de llamadas
-atendidas por personal de
-la Municipalidad de La
-Florida, respecto de
-situaciones de emergencia
+1416 Fono Emergencia La recepción de
+La Florida llamadas
+atendidas por personal
+de la Municipalidad
+de La Florida,
+respecto de
+situaciones de
+emergencia
 que ocurran en dicha
 comuna.
-1417 Fono Emergencia Huechuraba La recepción de llamadas
-atendidas por personal de
-la Municipalidad de
-Huechuraba, respecto de
-situaciones de emergencia
+1417 Fono Emergencia La recepción de
+Huechuraba llamadas
+atendidas por
+personal de
+la Municipalidad
+de Huechuraba,
+respecto de
+situaciones de
+emergencia
 que ocurran en dicha
 comuna.
 NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1412 FONODROGAS de SENDA La recepción de llamadas
-atendidas por personal
-del Servicio Nacional
-para la Prevención y
-Rehabilitación del
+1412 FONODROGAS de SENDA La recepción
+de llamadas
+atendidas por
+personal
+del Servicio
+Nacional
+para la Prevención
+y Rehabilitación del
 Consumo de Drogas y
 Alcohol - SENDA, en
 todas las regiones
@@ -242,69 +254,91 @@ situaciones de
 emergencia que ocurran
 en dicha comuna.
 1409 Fono Emergencia Temuco La recepción de llamadas
-atendidas por personal del
-Departamento de Seguridad
+atendidas por personal
+del Departamento
+de Seguridad
 e Información de la
-Municipalidad de Temuco,
-respecto de situaciones
+Municipalidad de
+Temuco, respecto de
+situaciones
 de emergencia que ocurran
 en dicha comuna.
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1415 Fono Emergencia El La recepción de llamadas
-Quisco atendidas por personal de
-la Unidad de Inspección
+1415 Fono Emergencia El La recepción de
+Quisco llamadas
+atendidas por personal
+de la Unidad de
+Inspección
 y Vigilancia de la
 Municipalidad de El
 Quisco, respecto de
-situaciones de emergencia
+situaciones de
+emergencia
 que ocurran en dicha
 comuna.
 NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1418 Fono Emergencia Maipú La recepción de llamadas
+1418 Fono Emergencia Maipú La recepción
+de llamadas
 atendidas por personal
 de la Municipalidad de
 Maipú, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
-1419 Fono Emergencia La recepción de llamadas
-La Reina atendidas por personal
+1419 Fono Emergencia La recepción de
+La Reina llamadas
+atendidas por personal
 de la Central de
-Operaciones de Emergencia
+Operaciones de
+Emergencia
 de la Municipalidad de
 La Reina, respecto de
 situaciones de emergencia
-que ocurran en dicha comuna.
+que ocurran en dicha
+comuna.
 1420 Fono Emergencia La recepción de llamadas
 Coquimbo atendidas por personal de
 la Dirección de Seguridad
-Ciudadana de la Municipalidad
+Ciudadana de la
+Municipalidad
 de Coquimbo, respecto de
-situaciones de emergencia que
-ocurran en dicha comuna.
+situaciones de
+emergencia que
+ocurran en dicha
+comuna.
 1421 Fono Emergencia La recepción de llamadas
-Lampa atendidas por personal del
-Departamento de Seguridad de
-la Municipalidad de Lampa,
-respecto de situaciones de
-emergencia que ocurran en
+Lampa atendidas por personal
+del Departamento de
+Seguridad de
+la Municipalidad de
+Lampa, respecto
+de situaciones de
+emergencia que
+ocurran en
 dicha comuna.
-1423 Fono Emergencia La recepción de llamadas
-Viña del Mar atendidas por personal
+1423 Fono Emergencia La recepción de
+Viña del Mar llamadas
+atendidas por personal
 del Departamento
 de Seguridad Ciudadana
 de la Municipalidad de
-Viña del Mar,respecto
-de situaciones de
-emergencia que ocurran
+Viña del Mar,
+respecto
+de situaciones
+de emergencia
+que ocurran
 en dicha comuna.
 1424 Fono Emergencia La recepción de llamadas
 Parral atendidas por personal del
-Departamento de Seguridad
-Ciudadana de la Municipalidad
-de Parral, respecto de
-situaciones de emergencia
-que ocurran en dicha comuna.
+Departamento de
+Seguridad
+Ciudadana de la
+Municipalidad
+de Parral,
+respecto de
+situaciones de
+emergencia
+que ocurran en
+dicha comuna.
 1425 Fono Emergencia La recepción de llamadas
 Conchalí atendidas por personal
 de la Municipalidad
@@ -314,51 +348,64 @@ emergencia que ocurran
 en dicha comuna.
 1426 Fono Emergencia La recepción de llamadas
 Buin atendidas por personal
-de la Unidad de Inspección
+de la Unidad de
+Inspección
 y Vigilancia del
-Departamento de Seguridad
-Vecinal, denominado "BUIN
-SEGURO", de la Municipalidad
+Departamento de
+Seguridad
+Vecinal, denominado
+"BUIN
+SEGURO", de la
+Municipalidad
 de Buin, respecto de
-situaciones de emergencia
-que ocurran en dicha comuna.
+situaciones de
+emergencia
+que ocurran en
+dicha comuna.
 1427 Fono Emergencia La recepción de llamadas
 Castro atendidas por personal
 del Área de Emergencias
 y Seguridad Pública de la
 Municipalidad de Castro,
-respecto de situaciones de
+respecto de
+situaciones de
 emergencia que ocurran
 en dicha comuna.
 1428 Fono Emergencia La recepción de llamadas
-Dalcahue atendidas por personal del
-Área de Emergencias y
-Servicios Medioambientales
+Dalcahue atendidas por personal
+del Área de Emergencias
+y Servicios
+Medioambientales
 de la Municipalidad de
 Dalcahue, respecto de
-situaciones de emergencia
+situaciones de
+emergencia
 que ocurran en dicha
 comuna.
 La recepción de llamadas
 atendidas por personal de
 1429 Fono Emergencia la Dirección de Seguridad
-Vicuña Pública de la Municipalidad
+Vicuña Pública de la
+Municipalidad
 de Vicuña, respecto
-de situaciones de emergencia
-que ocurran en dicha
-comuna.
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
 1440 Fono Emergencia La recepción de llamadas
 Recoleta atendidas por personal
-del Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de Recoleta,
-respecto de situaciones de
+del Área de Emergencias
+y Seguridad Pública
+de la Municipalidad
+de Recoleta,
+respecto de
+situaciones de
 emergencia que ocurran
 en dicha comuna.
 1441 Fono Emergencia La recepción de llamadas
 La Pintana atendidas por personal
 de la Municipalidad
-de La Pintana,respecto
+de La Pintana,
+respecto
 de situaciones de
 emergencia que ocurran
 en dicha comuna.
@@ -374,128 +421,184 @@ ocurran a nivel
 nacional.
 1443 Fono Emergencia Machalí La recepción de llamadas
 atendidas por
-personal de la Municipalidad
-de Machalí
-respecto de situaciones de
-emergencia que ocurran en
-dicha comuna.
-1444 Fono Emergencia Macul La recepción de llamadas
-atendidas por personal del
-Área de Emergencias y
-Seguridad Pública de la
+personal de la
 Municipalidad
-de Macul, respecto de
-situaciones de
+de Machalí
+respecto de situaciones
+de emergencia que
+ocurran en
+dicha comuna.
+1444 Fono Emergencia Macul La recepción de
+llamadas
+atendidas por
+personal del
+Área de Emergencias
+y Seguridad
+Pública de la
+Municipalidad
+de Macul, respecto
+de situaciones de
 emergencia que ocurran
 en dicha comuna.
 1445 Fono Emergencia La recepción de llamadas
-Ñuñoa atendidas por personal de la
-Municipalidad de Ñuñoa,
-respecto de situaciones de
-emergencia que ocurran
+Ñuñoa atendidas por personal de
+la Municipalidad de
+Ñuñoa,
+respecto de situaciones
+de emergencia que
+ocurran
 en dicha comuna.
-1446 Fono Emergencia La recepción de llamadas
-La Granja atendidas por personal de la
-Unidad de Seguridad Pública
-de la Municipalidad de La
+1446 Fono Emergencia La recepción de
+La Granja llamadas
+atendidas por personal
+de la Unidad de
+Seguridad
+Pública de la
+Municipalidad de La
 Granja, respecto de
-situaciones de emergencia
-que ocurran en dicha comuna.
+situaciones de
+emergencia
+que ocurran en dicha
+comuna.
 1447 Fono Emergencia La recepción de llamadas
-Santa María atendidas porpersonal de la
-Central de Monitoreo de
-Seguridad y Emergencia de la
-Municipalidad de Santa
-María, respecto de
-situaciones de emergencia
-que ocurran en dicha comuna.
-1448 Fono Emergencia La recepción de llamadas
-Pucón atendidas por personal del
-Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de Pucón,
-respecto de situaciones de
-emergencia que ocurran en
+Santa María atendidas por
+personal de
+la Central de Monitoreo
+de Seguridad y
+Emergencia de
+la Municipalidad de
+Santa María, respecto
+de situaciones de
+emergencia
+que ocurran en dicha
+comuna.
+1448 Fono Emergencia La recepción de
+Pucón llamadas atendidas
+por personal del
+Área de Emergencias
+y Seguridad Pública
+de la
+Municipalidad de
+Pucón,
+respecto de
+situaciones de
+emergencia que
+ocurran en
 dicha comuna.
-1449 Fono Emergencia Padre La recepción de llamadas
-Hurtado atendidas por personal
+1449 Fono Emergencia Padre La recepción de
+Hurtado llamadas atendidas
+por personal
 de Dirección de
 Seguridad Pública
 de la Municipalidad
 de Padre Hurtado,
-respecto de situaciones
-de emergencia que ocurran
+respecto de
+situaciones
+de emergencia que
+ocurran
 en dicha comuna.
-1450 Fono Emergencia La recepción de llamadas
-Pichilemu atendidas por personal
-del Departamento de Seguridad
-Ciudadana de la Municipalidad
-de Pichilemu, respecto de
-situaciones de emergencia que
-ocurran en dicha comuna.
-1451 Fono Emergencia Valdivia La recepción de llamadas
+1450 Fono Emergencia La recepción
+Pichilemu de llamadas
 atendidas por personal
-del Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de Valdivia,
-respecto de situaciones
-de emergencia que ocurran
+del Departamento de
+Seguridad Ciudadana
+de la Municipalidad
+de Pichilemu,
+respecto de
+situaciones de
+emergencia que
+ocurran en dicha
+comuna.
+1451 Fono Emergencia Valdivia La recepción de
+llamadas atendidas
+por personal
+del Área de Emergencias
+y Seguridad Pública
+de la Municipalidad
+de Valdivia,
+respecto de
+situaciones
+de emergencia que
+ocurran
 en dicha comuna.
-1452 Fono Emergencia La recepción de llamadas
-Melipilla atendidas por personal
-de seguridad y emergencias
-de la Municipalidad de
-Melipilla, respecto de
-situaciones de emergencia
-que ocurran en dicha
+1452 Fono Emergencia La recepción de
+Melipilla llamadas atendidas
+por personal
+de seguridad y
+emergencias
+de la Municipalidad
+de Melipilla,
+respecto de
+situaciones de
+emergencia
+que ocurran en
+dicha
 comuna.
-1453 Fono Emergencia La recepción de llamadas
-Renca atendidas por personal de
-seguridad y emergencias de
-la Municipalidad de Renca,
-respecto de situaciones de
-emergencia que ocurran en
-dicha comuna.
-1454 Fono Emergencia La recepción de llamadas
-Panguipulli atendidas por personal del
+1453 Fono Emergencia La recepción de
+Renca llamadas atendidas
+por personal de
+seguridad y
+emergencias de
+la Municipalidad de
+Renca, respecto de
+situaciones de
+emergencia que ocurran
+endicha comuna.
+1454 Fono Emergencia La recepción de
+Panguipulli llamadas atendidas
+por personal del
 Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de
-Panguipulli,
-respecto de situaciones de
-emergencia que ocurran en
+Seguridad Pública
+de la Municipalidad
+de Panguipulli,
+respecto de
+situaciones de
+emergencia que
+ocurran en
 dicha comuna.
-1455 Fono Emergencia La recepción de llamadas
-Servicio Nacional para orientación a víctimas
-de la Mujer y la de violencia contra la
-Equidad de Género mujer difundido por el
-Servicio Nacional de la
-Mujer y la Equidad de
-Género, a nivel nacional.
-1456 Fono Emergencia San La recepción de llamadas
-Miguel atendidas por personal de
-la Corporación Municipal
-de San Miguel, respecto de
-situaciones de emergencia
+1455 Fono Emergencia La recepción de
+Servicio Nacional llamadas para
+de la Mujer y la orientación a víctimas
+Equidad de Género de violencia contra
+la mujer difundido
+por el Servicio
+Nacional de la
+Mujer y la Equidad
+de Género, a
+nivel nacional.
+1456 Fono Emergencia San La recepción de
+Miguel llamadas atendidas
+por personal de
+la Corporación
+Municipal
+de San Miguel,
+respecto de
+situaciones de
+emergencia
 que ocurran en dicha
 comuna.
-1466 Fono Emergencia La recepción de llamadas
-Parque Metropolitano atendidas por personal de
-de Santiago la Central de Cámaras del
+1466 Fono Emergencia La recepción de
+Parque Metropolitano llamadas atendidas
+de Santiago por personal de la
+Central de Cámaras del
 Parque Metropolitano de
 Santiago, respecto de
-situaciones de emergencia
-que ocurran en dicho parque.
-1457 Fono Emergencia La recepción de llamadas
-La Serena atendidas por personal de
+situaciones de
+emergencia
+que ocurran en dicho
+parque.
+1457 Fono Emergencia La recepción de
+La Serena llamadas atendidas
+por personal de
 la Sala Espejo de la
 Central de Cámaras de
 Televigilancia de
-la Municipalidad de La
-Serena,
-respecto de situaciones de
-emergencia que ocurran en
-dicha comuna.
+la Municipalidad
+de La Serena,
+respecto de
+situaciones de
+emergencia que ocurran
+en dicha comuna.
 1488 Fono Emergencia La recepción de llamadas
 Metro de Santiago atendidas por personal del
 Centro Integrado de
@@ -519,29 +622,43 @@ Domingo, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
-1459 Fono Emergencia La recepción de llamadas
-Limache atendidas por personal
+1459 Fono Emergencia La recepción de
+Limache llamadas atendidas
+por personal
 del Departamento de
 Seguridad Pública de la
-Municipalidad de Limache,
-respecto de situaciones de
-emergencia que ocurran en
+Municipalidad de
+Limache,
+respecto de
+situaciones de
+emergencia que
+ocurran en
 dicha comuna.
-1460 Fono Emergencia Cerro La recepción de llamadas
-Navia atendidas por personal
-del Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de Cerro Navia,
-respecto de situaciones
-de emergencia que ocurran
+1460 Fono Emergencia Cerro La recepción de
+Navia llamadas atendidas
+por personal
+del Área de
+Emergencias y
+Seguridad Pública
+de la Municipalidad
+de Cerro Navia,
+respecto de
+situaciones
+de emergencia
+que ocurran
 en dicha comuna.
-1461 Fono Emergencia La recepción de llamadas
-Peñalolén atendidas por personal del
-Área de Emergencias y
-Seguridad Pública de la
-Municipalidad de Peñalolén,
-respecto de situaciones de
-emergencia que ocurran en
+1461 Fono Emergencia La recepción de
+Peñalolén llamadas atendidas
+por personal del
+Área de Emergencias
+y Seguridad
+Pública de la
+Municipalidad de
+Peñalolén,
+respecto de
+situaciones de
+emergencia que
+ocurran en
 dicha comuna.
 1462 Fono Emergencia
 Molina La recepción de
@@ -553,20 +670,27 @@ de la Ilustre
 Municipalidad de
 Molina, respecto de
 situaciones de
-seguridady/o
+seguridad y/o
 emergencia ciudadana
 que ocurran en dicha
 comuna.
 1463 Fono Emergencia La recepción de llamadas
 San Pedro de atendidas por operadores
-la Paz e la Unidad de Departamento
-de Seguridad, Convivencia
-y Protección Ciudadana de
-la Ilustre Municipalidad de
+la Paz e la Unidad de
+Departamento
+de Seguridad,
+Convivencia
+y Protección
+Ciudadana de
+la Ilustre
+Municipalidad de
 San Pedro de la Paz,
-respecto De situaciones de
-seguridad y/o emergencia
-ciudadana que ocurran en
+respecto De
+situaciones de
+seguridad y/o
+emergencia
+ciudadana que
+ocurran en
 dicha comuna.
 1464 Fono Emergencia La recepción de llamadas
 Lo Prado atendidas por operadores
@@ -584,61 +708,86 @@ comuna.
 Algarrobo atendidas por operadores
 de la Unidad de Seguridad
 Ciudadana de la Ilustre
-Municipalidad de Algarrobo,
-respecto de situaciones de
-seguridad y/o emergencia
-ciudadana que ocurran en
+Municipalidad de
+Algarrobo,
+respecto de
+situaciones de
+seguridad y/o
+emergencia
+ciudadana que
+ocurran en
 dicha comuna.
-1467 Fono Emergencia La recepción de llamadas
-Pedro Aguirre Cerda atendidas por operadores
-del Área de Emergencias y
-Seguridad Pública de la
-Ilustre Municipalidad
-de Pedro Aguirre Cerda,
-respecto de situaciones de
-seguridad y/o emergencia
+1467 Fono Emergencia La recepción de
+Pedro Aguirre Cerda llamadas atendidas
+por operadores
+del Área de
+Emergencias y
+Seguridad Pública
+de la Ilustre
+Municipalidad
+de Pedro Aguirre
+Cerda,
+respecto de
+situaciones de
+seguridad y/o
+emergencia
 ciudadana que ocurran
 en dicha comuna.
-1468 Fono Emergencia La recepción de llamadas
-Colina tendidas por operadores
-de la Central de Cámaras
-Colina de la Ilustre
-Municipalidad de Colina,
-respecto de situaciones
+1468 Fono Emergencia La recepción de
+Colina llamadas tendidas por
+operadores
+de la Central de
+Cámaras
+Colina de la
+Ilustre
+Municipalidad de
+Colina,
+respecto de
+situaciones
 de seguridad y/o
 emergencia
-ciudadana que ocurran en
+ciudadana que
+ocurran en
 dicha comuna.
-1515 Fono emergencia El servicio tiene por
-"Línea libre" de objeto entregar a todos
-la Subsecretaría de los niños, niñas y
-la Niñez adolescentes
+1515 Fono emergencia El servicio tiene
+"Línea libre" de por objeto entregar
+la Subsecretaría de a todos los niños,
+la Niñez niñas y adolescentes
 atención telefónica de
 ayuda profesional
-en donde sean escuchados
+en donde sean
+escuchados
 y puedan recibir
 orientación
 ante sus problemas y
-vulneraciones, respetando
+vulneraciones,
+respetando
 permanentemente su
 confidencialidad.
 La cobertura será el
 territorio nacional,
 excepto en la Región
 de Atacama.
-1469 Fono Emergencia La recepción de llamadas
-Independencia atendidas en la Sala
-Remota de Televigilancia
+1469 Fono Emergencia La recepción de
+Independencia llamadas atendidas
+en la Sala Remota
+de Televigilancia
 y Comunicaciones,
-dependiente de la oficina
-de Seguridad Pública de
-la Ilustre Municipalidad
+dependiente de la
+oficina
+de Seguridad
+Pública de
+la Ilustre
+Municipalidad
 de Independencia,
-respecto de situaciones
+respecto de
+situaciones
 de seguridad y/o
-emergencia ciudadana que
+emergencia
+ciudadana que
 ocurran en dicha
-comuna. De esta manera,
+comuna. De esta
+manera,
 las llamadas serán
 canalizadas por medio
 del despliegue de
@@ -646,8 +795,9 @@ vehículos de seguridad
 municipal hacia el
 lugar de la emergencia
 requerida.
-1480 Fono Emergencia La recepción de llamadas
-Linares atendidas por un operador
+1480 Fono Emergencia La recepción de
+Linares llamadas atendidas
+por un operador
 (a)el Departamento de
 Seguridad Pública de la
 Ilustre Municipalidad de
@@ -658,18 +808,21 @@ que ocurran en dicha
 comuna. De esta manera,
 cuando sea necesario,
 las llamadas serán
-canalizadas por medio del
-envío oportuno de un
-móvil hacia el lugar de
+canalizadas por medio
+del envío oportuno
+de un móvil hacia
+el lugar de
 la emergencia y así
 resolverla o bien
 facilitando la labor de
 otros organismos de
 emergencia, por ejemplo,
-de Carabineros de Chile.
-1481 Fono Emergencia La recepción de llamadas
-La Cisterna atendidas por un operador
-(a) de la Dirección de
+de Carabineros de
+Chile.
+1481 Fono Emergencia La recepción de
+La Cisterna llamadas atendidas
+por un operador(a)
+de la Dirección de
 Seguridad Pública de la
 Ilustre Municipalidad de
 La Cisterna, respecto de
@@ -710,11 +863,13 @@ siendo éstas de diversa
 accidentes de tránsito,
 emergencias en el espacio
 público, incendios y
-catástrofes naturales. Además
-se coordinará con otros
-organismos de emergencia
+catástrofes naturales.
+Además se coordinará con
+otros organismos de
+emergencia
 para la atención de
-éstas. Asimismo, se recibirán
+éstas. Asimismo, se
+recibirán
 denuncias de víctimas de
 delitos, actividades
 irregulares en espacio
@@ -739,7 +894,7 @@ canalizadas por
 medio del envío
 de móviles hacia
 el lugar de la
-emergencia,siendo
+emergencia, siendo
 éstas de diversa
 índole: accidentes
 de tránsito,
@@ -800,3 +955,71 @@ y atención de
 emergencias
 comunales de
 todo tipo.
+1486 Fono Emergencia Las llamadas serán
+Coronel recibidas por personal
+de la Central Comunal
+de Emergencias de la
+Ilustre
+Municipalidad de
+Coronel, respecto
+de situaciones
+de emergencias y
+seguridad ciudadana
+que ocurran en
+dicha comuna. De esta
+manera, las llamadas
+serán canalizadas por
+medio del despliegue
+territorial al lugar
+de la emergencia con
+patrullaje preventivo
+de seguridad ciudadana.
+Además se coordinará
+con otros organismos de
+emergencia para la
+atención de éstas.
+1487 Fono Emergencia Las llamadas serán
+Puente Alto recibidas por personal
+de la Oficina
+de Seguridad Ciudadana
+de la Ilustre
+Municipalidad de Puente
+Alto, respecto de
+situaciones de
+emergencias y seguridad
+ciudadana que ocurran
+en dicha comuna. De esta
+manera, las llamadas
+serán canalizadas por
+medio del despliegue
+territorial al lugar
+de la emergencia con
+patrullaje preventivo
+de seguridad ciudadana.
+Además se coordinará
+con otros organismos
+de emergencia para
+la atención de éstas.
+1489 Fono Emergencia Las llamadas serán
+San Clemente recibidas por personal
+del Departamento de
+Seguridad Ciudadana
+de la Ilustre
+Municipalidad de
+Puente Alto, respecto
+de situaciones de
+emergencias y seguridad
+ciudadana que ocurran
+en dicha comuna. De
+esta manera, las
+llamadas serán
+canalizadas
+por medio del despliegue
+territorial al lugar de
+la emergencia con
+patrullaje preventivo
+de seguridad ciudadana.
+Además se coordinará
+con otros organismos
+de emergencia para la
+atención de éstas.
