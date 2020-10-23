@@ -1,1 +1,0 @@
-2º Iníciese el período de postulación al Consejo de la Sociedad Civil (COSOC) que será de 20 días hábiles a contar de la fecha de convocatoria efectuada por esta corporación a través de su sitio web institucional.
