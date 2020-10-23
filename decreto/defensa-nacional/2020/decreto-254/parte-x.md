@@ -42,27 +42,28 @@ REGIÓN DE ATACAMA
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Heyermann Ríos
-Nombre Enrique
-RUN 9.301.648-3
-REEMPLAZANTE
-Institución Ejército
-Grado General de Brigada
 Apellidos Valdivia Concha
 Nombre Rodrigo
 RUN 9.743.174-4
+REEMPLAZANTE
+Institución Ejército
+Grado General de Brigada
+Apellidos Heyermann Ríos
+Nombre Enrique
+RUN 9.301.648-3
 REGIÓN DE COQUIMBO
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Onetto Jara Nombre Pablo
-RUN 10.717.197-5
+Apellidos Van de Maele Silva
+Nombre Patrice
+RUN 10.202.951-8
 REEMPLAZANTE
 Institución Ejército
 Grado General de Brigada
-Apellidos Vallejos Martínez
-Nombre Osvaldo
-RUN 9.979.567-0
+Apellidos Onetto Jara
+Nombre Pablo
+RUN 10.717.197-5
 REGIÓN DE VALPARAÍSO
 TITULAR
 Institución Armada
@@ -73,9 +74,9 @@ RUN 8.882.710-4
 REEMPLAZANTE
 Institución Armada
 Grado Contraalmirante
-Apellidos Rodrigo Ramírez
-Nombre Andrés
-RUN 9.524.522-6
+Apellidos Quijarro Santibáñez
+Nombre Leonardo
+RUN 9.734.565-1
 REGIÓN METROPOLITANA
 TITULAR
 Institución Ejército
@@ -106,28 +107,28 @@ REGIÓN DEL MAULE
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Van de Maele Silva
-Nombre Patrice
-RUN 10.202.951-8
-REEMPLAZANTE
-Institución Ejército
-Grado General de Brigada
 Apellidos Lo Presti Rojas
 Nombre Hugo
 RUN 9.322.628-3
-REGIÓN DEL ÑUBLE
-TITULAR
+REEMPLAZANTE
 Institución Ejército
 Grado General de Brigada
-Apellidos Vial Maceratta
-Nombre Cristian
-RUN 11.840.650-8
-REEMPLAZANTE
+Apellidos Vallejos Martínez
+Nombre Osvaldo
+RUN 9.979.567-0
+REGIÓN DEL ÑUBLE
+TITULAR
 Institución Ejército
 Grado General de Brigada
 Apellidos Segura Flores
 Nombre Rubén
 RUN 10.321.564-1
+REEMPLAZANTE
+Institución Ejército
+Grado General de Brigada
+Apellidos Vial Maceratta
+Nombre Cristian
+RUN 11.840.650-8
 REGIÓN DEL BIOBÍO
 TITULAR
 Institución Armada
@@ -145,15 +146,15 @@ REGIÓN DE LA ARAUCANÍA
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Mericq Guila
-Nombre Patricio
-RUN 7.689.765-4
-REEMPLAZANTE
-Institución Ejército
-Grado General de Brigada
 Apellidos Pino Riquelme
 Nombre Rodrigo
 RUN 10.529.666-5
+REEMPLAZANTE
+Institución Ejército
+Grado General de Brigada
+Apellidos Mericq Guila
+Nombre Patricio
+RUN 7.689.765-4
 REGIÓN DE LOS RÍOS
 TITULAR
 Institución Ejército
