@@ -1,1 +1,0 @@
-3º Publíquese en el Diario Oficial el presente acto administrativo, según lo prescrito en el artículo 48, letra b) de la ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado, por tratarse de uno que interesa a un número indeterminado de personas.
