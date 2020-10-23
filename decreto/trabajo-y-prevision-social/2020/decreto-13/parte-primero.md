@@ -1,0 +1,1 @@
+Primero: Nómbrase, a contar del 21 de febrero de 2020, a doña Sintia Alejandra Leyton Aedo, cédula nacional de identidad Nº 16.227.896-7, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Biobío, grado 5 de la EUS, Planta del estamento Directivo de la Subsecretaría del Trabajo, quien realizará sus funciones en la ciudad de Concepción.
