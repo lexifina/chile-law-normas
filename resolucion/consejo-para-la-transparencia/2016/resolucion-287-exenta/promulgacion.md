@@ -1,1 +1,0 @@
-Anótese, publíquese en el Diario Oficial y en el sitio electrónico de Transparencia Activa del Consejo para la Transparencia, en el apartado "Mecanismo de Participación Ciudadana" y archívese.- Raúl Ferrada Carrasco, Director General, Consejo para la Transparencia.
