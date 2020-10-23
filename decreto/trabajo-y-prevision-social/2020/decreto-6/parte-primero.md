@@ -1,0 +1,1 @@
+Primero: Nómbrase, a contar del 20 de enero de 2020, a doña Ana Paola Ponce Rojas, cédula nacional de identidad N° 12.785.136-0, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Maule, grado 4 de la EUS, Planta del Estamento Directivo de la Subsecretaría del Trabajo, quien realizará sus funciones en la ciudad de Talca.
