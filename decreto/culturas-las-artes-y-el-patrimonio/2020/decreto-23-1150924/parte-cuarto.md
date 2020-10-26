@@ -1,0 +1,1 @@
+Artículo cuarto: Las Partes desarrollarán la cooperación en el marco del presente Acuerdo, conforme a las respectivas legislaciones de sus Estados y los tratados en que sus respectivos Estados sean parte y sobre la base del beneficio mutuo, mediante programas anuales de trabajo y conforme a sus respectivas disponibilidades presupuestarias.
