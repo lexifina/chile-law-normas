@@ -1,0 +1,1 @@
+Artículo quinto: El presente Acuerdo, y las actividades que de él se deriven, se desarrollarán en el ámbito de las competencias de las Partes y ejecutará conforme a sus respectivas legislaciones nacionales y no genera obligaciones internacionales para las Partes ni para sus respectivos Estados.

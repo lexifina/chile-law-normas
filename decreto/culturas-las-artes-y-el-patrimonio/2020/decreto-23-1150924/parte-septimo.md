@@ -1,0 +1,1 @@
+Artículo séptimo: Las Partes podrán dar por finalizado en cualquier momento el presente Acuerdo mediante comunicación escrita, sin que dicho término genere derecho a reclamo o indemnización alguna para la otra Parte. El término del Acuerdo no afectará las acciones que se encuentren en ejecución.
