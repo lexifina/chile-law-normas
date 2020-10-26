@@ -1,0 +1,1 @@
+Artículo sexto: El presente Acuerdo surtirá efectos en la fecha de su suscripción y tendrá una duración de tres (3) años, prorrogables por periodos de igual duración, previa evaluación de las Partes. Las modificaciones podrán ser hechas de común acuerdo, previa consulta por escrito.
