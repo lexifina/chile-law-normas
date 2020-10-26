@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Marchigüe, Región del Libertador General Bernardo O'Higgins, señal distintiva XQC-472, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era Sociedad Comunicaciones Rapel Limitada, RUT Nº 78.760.700-4.
