@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese a la Dirección Nacional del Servicio Civil y publíquese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.
