@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.287, de 22 de octubre de 2020, acójase la renuncia de las licencias transables de pesca clase B de propiedad de Bracpesca S.A., en el recurso Merluza común para la Unidad de Pesquería comprendida desde la Región de Coquimbo al paralelo 41°28,6' LS, respecto a las resoluciones y lotes que se indican en la resolución extractada.
