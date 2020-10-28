@@ -1,0 +1,1 @@
+1. Prorrógase la vigencia de la resolución Nº 7.374, de 2018 , que reconoce al Centro de Producción Sklarczyk Seed Farm LLC. ubicado en Michigan, para exportar minitubérculos de papa (Solanum tuberosum) con destino a Chile, por dos años a partir del 13 de noviembre de 2020.
