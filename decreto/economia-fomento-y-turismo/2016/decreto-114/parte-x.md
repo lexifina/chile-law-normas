@@ -101,6 +101,6 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 9. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 12 de julio del año 2016, las que tendrán una vigencia de cinco años, con la salvedad de los sectores Barrio Residencial Lomas de Maipú, en que dichas fórmulas se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 15 de enero del año 2020 y Los Bosquinos, en que dichas fórmulas se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 15 de marzo del año 2021.
 Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjanse sin efecto los siguientes decretos supremos del Ministerio de Economía, Fomento y Turismo:
-- Decreto supremo N° 137/2011 , a partir del 12 de julio del año 2016;
-- Decreto supremo N° 261/14 , a partir del 15 de enero del año 2020;
-- Decreto supremo N° 32/16 , a partir del 15 de marzo del año 2021.
+- Decreto supremo N° 137/2011, a partir del 12 de julio del año 2016;
+- Decreto supremo N° 261/14, a partir del 15 de enero del año 2020;
+- Decreto supremo N° 32/16, a partir del 15 de marzo del año 2021.
