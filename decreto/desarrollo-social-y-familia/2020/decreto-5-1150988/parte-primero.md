@@ -1,0 +1,1 @@
+Primero: Créase la Comisión Asesora Ministerial denominada "Panel de Expertos para Mejoras al instrumento de focalización del Registro Social de Hogares", en adelante e indistintamente el "Panel", de carácter consultivo, cuya finalidad será acompañar y asesorar al Ministerio en el proceso de diagnóstico, revisión y potenciales mejoras a la Calificación Socioeconómica.
