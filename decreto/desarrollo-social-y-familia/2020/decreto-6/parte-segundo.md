@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que, en todo lo no modificado, rige plenamente lo dispuesto en el decreto Nº 2, de 2020, del Ministerio de Desarrollo Social y Familia, Subsecretaría de Evaluación Social.
