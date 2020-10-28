@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 12 de junio de 2020, de don Luis Marcel Valenzuela Contreras, cédula de identidad número 7.814.475-0, al Consejo Nacional de Deporte, como representante de las instituciones de educación superior formadoras de profesionales y técnicos de la educación física y el deporte.
