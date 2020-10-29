@@ -1,0 +1,3 @@
+1. Apruébase el Programa de Expropiaciones en la Región de Los Lagos, para la adquisición de los lotes ubicados en la comuna de Quellón, destinados a la implementación del proyecto "Obras Complementarias Normalización Hospital de Quellón, Provincia de Chiloé", en la referida comuna de Quellón, de la Región de Los Lagos, Código BIP N° 30083335, según Plano de Expropiaciones, Láminas Nos 1 y 2, elaborado a escala 1/750, el 10 de marzo de 2020 por el Serviu de la Región de Los Lagos, que se indican a continuación:
+Superficie total aproximada de inmuebles a expropiar: 875,24 metros cuadrados.
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Chiloé, si lo hubiere.
