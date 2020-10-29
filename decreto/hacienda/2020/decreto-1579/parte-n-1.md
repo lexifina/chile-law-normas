@@ -1,0 +1,3 @@
+1°.- Sustitúyase el artículo 2º del decreto supremo Nº 743, de 2018 , modificado por el decreto supremo Nº 253, de 2020, ambos del Ministerio de Hacienda, que establece las bases de la política fiscal de acuerdo a lo dispuesto en el artículo 1º de la Ley Nº 20.128, sobre Responsabilidad Fiscal, por el siguiente:
+"Artículo 2º.- De la Meta de Déficit Estructural.
+La meta fiscal de la presente administración será alcanzar un déficit estructural de 3,9% del PIB en el año 2022, comenzando con un déficit estructural de 3,2% del PIB en el año 2020, y un déficit estructural de 4,7% del PIB para el año 2021.".
