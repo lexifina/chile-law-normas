@@ -1,0 +1,1 @@
+Cuarto. Tener presente que el incumplimiento de los requerimientos de información de esta Superintendencia dirija a los sujetos fiscalizados, constituye una infracción, según señala el literal j), del artículo 35 de la Losma.
