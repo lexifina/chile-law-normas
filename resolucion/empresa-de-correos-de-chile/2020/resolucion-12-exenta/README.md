@@ -1,6 +1,6 @@
 # Resolución 12 EXENTA de 2020, Empresa de Correos de Chile: FIJA TARIFAS PARA EL SERVICIO CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES, DOCUMENTO EXPRESS, PAQUETE EXPRESS DOMICILIO, PAQUETE EXPRESS SUCURSAL, PEQUEÑO PAQUETE INTERNACIONAL, SERVICIO OPCIONAL DE EMBALAJE, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA INTERNACIONAL, EMS Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DEL MERCADO PERSONA, DE LA EMPRESA DE CORREOS DE CHILE Y DEJA SIN EFECTO LAS RESOLUCIONES EXENTAS QUE SE SEÑALAN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143058&idVersion=2020-03-04>
-- Date: 2020-03-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de marzo de 2020 (2020-03-04); publicada en el Diario Oficial el 4 de marzo de 2020, promulgada el 28 de febrero de 2020)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1143058&idVersion=2020-11-02>
+- Date: 2020-11-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de noviembre de 2020 (2020-11-02))
 - Text layer: html
 - Units: full text (no article headings found)
