@@ -1,0 +1,1 @@
+Artículo único. A contar de la fecha de entrada en vigencia de la ley Nº 21.180 sobre Transformación Digital del Estado, se aplicarán dichas normas y las de su reglamento, al procedimiento digital de las Asesorías Económicas de Insolvencia, en lo que fueren pertinentes, las que primarán sobre las normas contenidas en el presente Instructivo.
