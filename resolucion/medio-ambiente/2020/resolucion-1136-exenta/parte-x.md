@@ -1,0 +1,5 @@
+1.- Iníciese el proceso de elaboración del anteproyecto de la norma primaria de calidad del aire para Arsénico.
+2.- Fórmese un expediente electrónico para la tramitación del proceso elaboración de la referida norma.
+3.- Créese un Comité Operativo que intervenga en el proceso de elaboración de la norma.
+4.- Fíjese un plazo de tres meses, contados desde la fecha de publicación de la presente resolución en el Diario Oficial, como fecha límite para la recepción de antecedentes sobre el contaminante Arsénico. Cualquier persona natural o jurídica podrá dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos, sociales y económicos sobre la materia. Dichos antecedentes deberán entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente, en las Secretarías Regionales Ministeriales del Medio Ambiente o bien en forma digital en la casilla electrónica: normadearsenico@mma.gob.cl, habilitada para dichos efectos.
+5.- Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio del Medio Ambiente.
