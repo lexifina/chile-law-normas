@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento de Planificación y Control de Gestión, dependiente de la División de Finanzas, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de febrero de 2019.
