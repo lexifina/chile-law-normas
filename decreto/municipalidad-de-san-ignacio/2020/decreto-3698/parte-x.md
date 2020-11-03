@@ -1,0 +1,1 @@
+2) Apruébese, la Ordenanza Municipal de Tenencia Responsable de Mascotas y de la Protección Animal de la Comuna de San Ignacio, teniendo como objetivo establecer medidas que regulen la protección, resguardo y cuidado de mascotas y animales de compañía.
