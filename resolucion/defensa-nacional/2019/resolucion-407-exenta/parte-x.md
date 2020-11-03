@@ -1,0 +1,2 @@
+Derógase la resolución exenta Nº 728, de 24 de agosto de 2017, que aprobó la Primera Enmienda a la Primera Edición de la Norma DAN 11 14, Requisitos para la reducción de mínimos de visibilidad para despegues y aterrizajes bajo condiciones meteorológicas de vuelo por instrumentos.
+Apruébase la Segunda Edición de la Norma DAN 11 14, Requisitos para la reducción de mínimos de visibilidad para despegues y aterrizajes bajo condiciones meteorológicas de vuelo por instrumentos.
