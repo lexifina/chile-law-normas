@@ -1,0 +1,6 @@
+# Resolución 1546 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN AL SEGUNDO LLAMADO NACIONAL 2020, DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DS N° 1 (V. Y U.), DE 2011, EN LAS MODALIDADES DE ADQUISICIÓN DE VIVIENDAS Y CONSTRUCCIÓN EN SITIO PROPIO O DENSIFICACIÓN PREDIAL, EN SUS CLASES REGULADAS POR EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD, TÍTULO Y TRAMO CUANDO CORRESPONDA Y SU FORMA DE DISTRIBUCIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1151254&idVersion=2020-11-03>
+- Date: 2020-11-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de noviembre de 2020 (2020-11-03); publicada en el Diario Oficial el 3 de noviembre de 2020, promulgada el 28 de octubre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
