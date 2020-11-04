@@ -1,1 +1,0 @@
-Sexto: Publíquese el presente acto en el Diario Oficial, en conformidad a lo dispuesto en el artículo 48 letra a) de la ley Nº19.880, siendo responsabilidad de la Secretaría General dar cumplimiento a esta obligación.
