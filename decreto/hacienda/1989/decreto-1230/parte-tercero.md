@@ -166,9 +166,10 @@ Paso Jama Norte y tránsito de graneles
 23º13'S líquidos y gaseosos
 67º03'w
 17.Sector Sur Permanente Paso de personas e
-Paso Jama Sur importación, exportación
-23º13'S y tránsito de graneles
-67º03'W líquidos y gaseosos
+Paso Jama Sur importación,
+23º13'S exportacióny tránsito
+67º03'W de graneles
+líquidos y gaseosos
 18.Terminal
 marítimo
 GNL Mejillones Permanente Paso de tripulantes,
@@ -186,19 +187,24 @@ Esperanza de concentrado de
 70°18'30" W tipo de operaciones
 aduaneras.
 20.Terminal Marítimo Permanente Paso de personas,
-Vopak Oxiquim, exportación e importación de
-en la comuna de graneles líquidos, rancho de
-Mejillones naves y todo tipo de
+Vopak Oxiquim, exportación e importación
+en la comuna de de graneles líquidos,
+Mejillones rancho de naves y
+todo tipo de
 operaciones aduaneras.
 21.Muelle Terquim Permanente Paso de personas,
-S.A., ubicado en exportación e importación
-la bahía de de graneles líquidos,
-Mejillones. rancho de naves y todo
+S.A., ubicado en exportación e
+la bahía de importación de graneles
+Mejillones. líquidos, rancho de
+naves y todo
 tipo de operaciones
 aduaneras.
-22.Muelle Interacid Permanente Paso de personas, exportación
-Trading (Chile) e importaciónde graneles
-S.A. líquidos, rancho de naves y
+22.Muelle Interacid Permanente Paso de personas,
+Trading (Chile) exportación
+S.A.
+e importación de graneles
+líquidos, rancho
+de naves y
 todo tipo de operaciones
 aduaneras.
 23. Puerto Andino Personas, tripulantes,
@@ -288,6 +294,12 @@ de Atacama.
 12. Puerto Punta Permanente Paso de Personas y todo
 Totoralillo tipo de operaciones
 aduaneras
+13. TF 091 sector Permanente Exportación
+"Paso del" de electricidad
+Guanaco
+Sonso"
+29° 25' 0" S
+69° 58' 59" W
 F. SUJETOS A LA JURISDICCION DE LA ADUANA DE COQUIMBO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Coquimbo Permanente Paso de personas y
