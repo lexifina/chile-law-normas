@@ -1,0 +1,18 @@
+ESTABLECE DISPOSICIONES NECESARIAS PARA LA APLICACIÓN DEL ARTÍCULO DECIMOTERCERO TRANSITORIO DE LA LEY N° 21.194, QUE REBAJA LA RENTABILIDAD DE LAS EMPRESAS DE DISTRIBUCIÓN Y PERFECCIONA EL PROCESO TARIFARIO DE DISTRIBUCIÓN ELÉCTRICA
+Núm. 406 exenta.- Santiago, 29 de octubre de 2020.
+Vistos:
+a) Lo dispuesto en el artículo 9° letra h) del DL N° 2.224 de 1978, del Ministerio de Minería, que crea el Ministerio de Energía y la Comisión Nacional de Energía, en adelante e indistintamente, "la Comisión", modificado por la Ley N° 20.402, que crea el Ministerio de Energía;
+b) Lo dispuesto en el DFL N° 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del DFL N° 1, de 1982, del Ministerio de Minería, y sus posteriores modificaciones, en particular, aquellas introducidas por la Ley N° 21.194, en adelante, la "Ley General de Servicios Eléctricos" o la "Ley";
+c) Lo dispuesto en el decreto supremo N° 11T, del Ministerio de Energía, de 2016, que fija fórmulas tarifarias aplicables a los suministros sujetos a precios regulados que se señalan, efectuados por las empresas concesionarias de distribución que se indican, en adelante "decreto N° 11T";
+d) Lo dispuesto en el decreto supremo N° 5T, del Ministerio de Energía, de 2018, que fija fórmulas tarifarias aplicables a los suministros sujetos a precios regulados que se señalan en el decreto N° 11T, de 2016, del Ministerio de Energía, de acuerdo a las actualizaciones de los parámetros que se indican, en adelante "decreto N° 5T";
+e) Lo establecido en la resolución exenta N° 379 de la Comisión, de fecha 21 de junio de 2019, que comunica valor de los índices contenidos en las fórmulas tarifarias aplicables a los suministros sujetos a fijación de precios y fija factor de corte y reposición, en adelante e indistintamente "resolución exenta N° 379";
+f) Lo establecido en la resolución exenta N° 743 de la Comisión, de fecha 29 de noviembre de 2019, que comunica valor de los índices contenidos en las fórmulas tarifarias aplicables a los suministros sujetos a fijación de precios, en adelante e indistintamente "resolución exenta N° 743";
+g) Lo dispuesto en el oficio ordinario N° 490 de la Comisión, de fecha 25 de julio de 2019, que informa lo solicitado;
+h) Lo establecido en el oficio ordinario N° 15.699 de la Superintendencia de Electricidad y Combustibles, de fecha 26 de julio de 2019, que instruye plan de acción; y,
+i) Lo señalado en la resolución N° 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1) Que, con fecha 21 de diciembre de 2019, se publicó en el Diario Oficial la Ley N° 21.194, que introdujo diversas modificaciones a la Ley General de Servicios Eléctricos, en adelante "Ley N° 21.194";
+2) Que, en particular, el artículo decimotercero transitorio de la Ley N° 21.194 establece que "Los niveles de precios asociados al valor agregado por concepto de costos de distribución que estén siendo aplicados o las tarifas inferiores a las tarifas máximas que se estén facturando, ambas a la fecha de publicación de la presente Ley, permanecerán constantes en pesos hasta el término de su vigencia";
+3) Que, conforme a lo dispuesto en el considerando anterior, las disposiciones necesarias para la aplicación del mismo deberán ser establecidas mediante resolución exenta de la Comisión Nacional de Energía; y,
+4) Que, atendido lo expuesto y teniendo a la vista los niveles tarifarios existentes a la fecha de facturación correspondiente, mediante el presente acto, esta Comisión viene en establecer las disposiciones necesarias para la aplicación de lo establecido en el artículo decimotercero transitorio de la Ley N° 21.194.
+Resuelvo:
