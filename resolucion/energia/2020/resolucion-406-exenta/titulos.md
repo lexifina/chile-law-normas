@@ -1,0 +1,1 @@
+Artículo primero: Establézcanse las disposiciones necesarias para la aplicación de lo dispuesto en el artículo decimotercero transitorio de la Ley N° 21.194, de acuerdo a lo que a continuación se indica:
