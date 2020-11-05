@@ -1,0 +1,10 @@
+1º Modifícase la resolución exenta Nº 1.015 (V. y U.), de 2020 , en el siguiente sentido:
+a) Reemplázase la tabla del Resuelvo 1º por la siguiente:
+b) Reemplázase la tabla del Resuelvo 2º por la siguiente:
+c) Reemplázase en el "Anexo Tercera Nómina de Postulantes Seleccionados", la nómina "Postulantes seleccionados DS Nº 1 (V. y U.), de 2011, Título I tramo 2.", por lo siguiente:
+"POSTULANTES SELECCIONADOS DS Nº 1 (V. Y U.), DE 2011, TÍTULO II.
+PROYECTO INTEGRADO DE SUBSIDIO (PIS): "VILLA EL ESTERO ETAPA II", COMUNA DE SANTA CRUZ, REGIÓN DE O'HIGGINS, CÓDIGO PROYECTO RUKAN: 129809.
+2º Apruébase la cuarta nómina de postulantes seleccionados en el proyecto singularizado en el Considerando b) de la presente resolución, correspondiente al Llamado dispuesto en el Resuelvo 1º de la resolución exenta Nº 952 (V. y U.), de 2014, y sus modificaciones, nómina que se entenderá forma parte integrante de la presente resolución, y fíjase el número de postulantes seleccionados que se indica en la siguiente tabla:
+3º Fíjase el monto de recursos comprometidos que se destinarán al financiamiento del subsidio directo para la atención de los postulantes seleccionados, según se indica en la siguiente tabla:
+4º Los recursos para el financiamiento del subsidio directo, destinados a la atención de los postulantes seleccionados, a que se refiere el Resuelvo 1º de esta resolución, se imputarán a los recursos autorizados en el año 2020 para el DS Nº 1 (V. y U.), de 2011.
+5º Para la aplicación de los subsidios, cuyos montos se establecen en la presente resolución, deberá determinarse el valor real de pago, conforme a lo establecido en el Resuelvo 4º de la resolución exenta Nº 952 (V. y U.), de 2014, y sus modificaciones, considerando también las condiciones adicionales dispuestas por la resolución exenta Nº 6.924 (V. y U.), de 2014, y sus modificaciones, en especial lo señalado en el Resuelvo 19, en relación a la aplicación de los montos de subsidio establecidos en el Resuelvo 6º de la resolución exenta Nº 6.924 precitada.
