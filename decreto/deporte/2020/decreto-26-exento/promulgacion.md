@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y archívese.- Por orden del Presidente de la República, Cecilia Pérez Jara, Ministra del Deporte.- Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Andrés Otero Klein, Subsecretario del Deporte.
