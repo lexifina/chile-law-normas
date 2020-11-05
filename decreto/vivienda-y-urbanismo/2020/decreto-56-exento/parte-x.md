@@ -1,0 +1,3 @@
+1º.- Apruébase el programa de expropiación de inmueble destinado al proyecto "Diseño y Construcción del Eje Sargento Menadier", de la comuna de Puente Alto, Región Metropolitana, Código B.I.P. 30116752-0, según da cuenta el Plano de Expropiación del Lote 9-1 de julio de 2020, a escala 1:750, elaborado por el Servicio de Vivienda y Urbanización Metropolitano, referido al inmueble que se singulariza a continuación:
+Superficie total aproximada a expropiar: 3.175,59 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cordillera, si lo hubiere.
