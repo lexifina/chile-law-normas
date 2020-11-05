@@ -1,0 +1,2 @@
+Rectifícase, en el resuelvo 1°., del decreto exento N° 50 de V. y U. de 2020 que aprueba el programa de expropiación del inmueble destinado al proyecto "Construcción Proyecto Urbano Habitacional de Regeneración de Áreas Centrales - Valdivia", comuna de Valdivia, Región de Los Ríos, el año "2019" por "2020", por constituir un error manifiesto.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia, si lo hubiere.
