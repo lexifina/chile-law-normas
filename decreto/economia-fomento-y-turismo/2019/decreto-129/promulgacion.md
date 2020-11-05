@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Mónica Beatriz Zalaquett Said, Ministra de Economía, Fomento y Turismo (S).- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Esteban Carrasco Zambrano, Subsecretario de Economía y Empresas de Menor Tamaño.
