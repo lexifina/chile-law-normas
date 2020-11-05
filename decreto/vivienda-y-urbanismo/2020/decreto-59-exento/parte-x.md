@@ -1,0 +1,3 @@
+1°.- Apruébase la ampliación del programa de expropiación de inmuebles destinados a terminales de locomoción colectiva, para la adecuada operación del Sistema de Transporte Público de Santiago, Región Metropolitana, aprobado mediante el decreto exento N° 109 (V. y U.), de 2017 , y ampliado a través del decreto exento N° 36 (V. y U.), de 2019 , según da cuenta el Plano de Expropiación del Lote TER-P7 de septiembre de 2020, Lámina 1, a escala 1:350, elaborado por el Servicio de Vivienda y Urbanización Metropolitano, referido al inmueble que se singulariza a continuación:
+Superficie total aproximada a expropiar: 970 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cordillera, si lo hubiere.
