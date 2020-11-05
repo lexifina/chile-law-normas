@@ -1,0 +1,4 @@
+1°.- Apruébase la ampliación del programa de expropiación de inmuebles para la ejecución del proyecto "Mejoramiento Avenida Coliumo" de la comuna de Tomé, Región del Biobío, Código BIP 30103038-0, aprobado mediante el decreto exento Nº 34 (V. y U.), de 2019 y complementado a través del decreto exento Nº 13 (V. y U.), de 2020 , según da cuenta la Lámina de Polígono Lote 8, elaborado por el Servicio de Vivienda y Urbanización de la Región del Biobío, referido al inmueble que se singulariza a continuación:
+Superficie total aproximada a expropiar: 2.815,67 metros cuadrados.
+2º.- Modifíquese la superficie total aproximada a expropiar dispuesta en el Nº 1 del decreto exento Nº 34 (V. y U.), de 2019 , complementada mediante el Nº 1, del decreto exento Nº 13 (V. y U.), de 2020, a la cantidad de 33.083,67 m2.
+3º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
