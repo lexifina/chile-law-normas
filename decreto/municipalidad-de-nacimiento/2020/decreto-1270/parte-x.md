@@ -1,0 +1,6 @@
+1. Promúlgase la Enmienda Nº 2 al Plan Regulador Comunal de Nacimiento, para trasladar el uso de suelo de Equipamiento de la clase Educación, eliminándolo en la Zona de Micro Centro (ZMC) de la población Entre Ríos e incorporar este mismo uso de suelo a una sub zona de Equipamiento de Educación, inserta dentro de la Zona Actividades Productivas (ZAP) en terreno frente a la Avenida Julio Hemmelmann, a un costado de la planta Inforsa, actualmente inactiva, delimitada por el polígono a, b, c, d, según plano E2-PRCN.
+2. Modifícase el artículo 39 de la Ordenanza Local del Plan Regulador Comunal de Nacimiento , en el Cuadro Normativo de la Zona de Actividades Productivas, ZAP, en los siguientes términos:
+(Extracto de plano E2-PRCN, polígono a, b, c, d)
+3. Publíquese el presente decreto alcaldicio en el Diario Oficial y en la página web municipal.
+4. Archívese la Enmienda Nº 2 al Plan Regulador Comunal de Nacimiento, con todos sus antecedentes, en el Conservador de Bienes Raíces de la comuna de Nacimiento y en la Dirección de Obras Municipales.
+5. Remítase copia del presente decreto alcaldicio, de la memoria explicativa y del plano E2-PRCN de la Enmienda Nº 2 al Plan Regulador de la comuna de Nacimiento, a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío y a la División de Desarrollo Urbano del mismo Ministerio.
