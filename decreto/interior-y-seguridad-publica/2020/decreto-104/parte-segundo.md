@@ -28,7 +28,7 @@ Institución :Ejército.
 Grado :General de Brigada.
 Apellidos :VAN DE MAELE Silva
 Nombre :Patrice
-RUN :10.717.197-5.
+RUN :10.202.951-8.
 REGIÓN DE VALPARAÍSO
 Institución Armada
 Grado Contraalmirante
