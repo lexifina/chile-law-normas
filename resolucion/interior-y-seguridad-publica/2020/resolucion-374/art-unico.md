@@ -1,0 +1,3 @@
+Artículo único: Rectifíquese el texto del decreto Nº 438, de 2020, del Ministerio del Interior y Seguridad Pública, que reemplaza a los Jefes de la Defensa Nacional de las Regiones de Atacama y de Coquimbo, designados por el decreto Nº 104, de 2020, del mismo origen, en el siguiente sentido:
+Reemplácese en su artículo único, el Rol Único Nacional del nuevo Jefe de Defensa Nacional de la Región de Coquimbo, donde dice: "10.717.197-5", debe decir: "10.202.951-8".
+Déjese constancia que en todo lo demás se mantiene inalterable el decreto Nº 438, de 2020, del Ministerio del Interior y Seguridad Pública.
