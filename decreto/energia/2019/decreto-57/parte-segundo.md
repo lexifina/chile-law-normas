@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 71, de 4 de junio de 2014, del Ministerio de Energía , que aprueba reglamento de la ley Nº 20.571, que regula el pago de las tarifas eléctricas de las generadoras residenciales.
