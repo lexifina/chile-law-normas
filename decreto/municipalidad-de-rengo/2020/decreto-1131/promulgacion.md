@@ -1,0 +1,1 @@
+Anótese, transcríbase, comuníquese a control, Secplan, Tránsito, DOM, DAO, Secretaría Municipal; y archívese.- Julio Ibarra Maripangue, Alcalde Suplente.- Geraldine Montoya Medina, Secretaria Municipal.
