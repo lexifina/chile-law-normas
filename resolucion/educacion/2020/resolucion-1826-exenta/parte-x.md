@@ -1,0 +1,2 @@
+1.- Déjese sin efecto, la resolución exenta Nº 675, de 27/3/2020, rectificada por resolución exenta Nº 686, de 31/3/2020, que modifica la resolución exenta Nº 2.825, de 2019, que fija el calendario escolar para el año 2020, todas de la Secretaría Ministerial de Educación R.M.
+2.- Téngase presente, que en lo que corresponde, queda plenamente vigente la resolución exenta Nº 2.825, de 13 de diciembre de 2019, que fija el calendario escolar para el año 2020, modificada por resolución exenta Nº 1.439, de 03/09/2020, ambas de la Secretaría Ministerial de Educación R.M.
