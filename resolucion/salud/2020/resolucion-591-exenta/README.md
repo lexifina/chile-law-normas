@@ -1,6 +1,6 @@
 # Resolución 591 EXENTA de 2020, Ministerio de Salud: DISPONE MEDIDAS SANITARIAS QUE INDICA POR BROTE DE COVID-19 Y DISPONE PLAN "PASO A PASO"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147774&idVersion=2020-11-05>
-- Date: 2020-11-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de noviembre de 2020 (2020-11-05))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147774&idVersion=2020-11-07>
+- Date: 2020-11-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de noviembre de 2020 (2020-11-07))
 - Text layer: html
 - Units: full text (no article headings found)
