@@ -1,6 +1,6 @@
 MODIFICA RESOLUCIÓN Nº 1.534 EXENTA, DE 2008, DE LA SUBSECRETARÍA DE TELECOMUNICACIONES
 Santiago, 10 de octubre de 2020.- Con esta fecha se ha resuelto lo que sigue:
-Núm. 1.481 exenta.
+Núm. 1.841 exenta.
 Vistos:
 a) El decreto ley N° 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones;
 b) La Ley N° 18.168, General de Telecomunicaciones;
