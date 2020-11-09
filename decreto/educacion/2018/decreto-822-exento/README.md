@@ -1,6 +1,0 @@
-# Decreto 822 EXENTO de 2018, Ministerio de Educación: AMPLÍA RECONOCIMIENTO OFICIAL DEL INSTITUTO PROFESIONAL DE CIENCIAS Y EDUCACIÓN HELEN KELLER EN EL SENTIDO QUE SE INDICA
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1129633&idVersion=2020-11-09>
-- Date: 2020-11-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de noviembre de 2020 (2020-11-09))
-- Text layer: html
-- Units: 2
