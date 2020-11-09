@@ -1,0 +1,1 @@
+1º Rectifícase la resolución exenta Nº 1.534, de 2008 , en el sentido de reemplazar la comuna de "Puente Alto", indicada para el servicio de emergencia asociado a la numeración 1489, por la comuna de "San Clemente".
