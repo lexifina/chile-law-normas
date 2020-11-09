@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto los artículos 30 y 31 del decreto supremo Nº 42, de 2012 ; los artículos 29 y 30 del decreto supremo Nº 43, de 2012 ; y artículos 30 y 31 del decreto supremo Nº 44, de 2012 , todos del Ministerio de Economía, Fomento y Turismo.
