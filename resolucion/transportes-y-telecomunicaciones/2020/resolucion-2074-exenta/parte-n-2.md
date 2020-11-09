@@ -1,0 +1,1 @@
+2º Aclárase que, por un error de transcripción, la resolución exenta Nº 1.841, de 10 de octubre de 2020 , de esta Subsecretaría, fue publicada en el Diario Oficial con fecha 22 de octubre de 2020 como resolución exenta Nº 1.481, de 2020.
