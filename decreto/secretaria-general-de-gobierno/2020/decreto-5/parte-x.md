@@ -1,0 +1,4 @@
+1º. Desígnase, como miembros del Directorio de la Empresa Televisión Nacional de Chile, a contar de la fecha del presente decreto, y por el periodo de tiempo que se señala, a las siguientes personas, en las vacantes que se indican a continuación:
+. Doña Nivia Palma Manríquez, Cédula Nacional de Identidad Nº 7.441.543-1, en la vacante dejada por don Jaime Gazmuri Mujica, por el período que resta para su cumplimiento, esto es, el 23 de mayo de 2027.
+. Doña María Paulina Kantor Pupkin, Cédula Nacional de Identidad Nº 6.379.551-8, en la vacante dejada por doña Ana Beatriz Holuigue Barros, por el periodo que resta para su cumplimiento, esto es, el 4 de mayo de 2027.
+2º. Que, por razones impostergables de buen servicio, las personas antes mencionadas asumirán sus funciones a partir del día 8 de abril de 2020, sin esperar la total tramitación del presente decreto.
