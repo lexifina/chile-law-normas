@@ -31,7 +31,8 @@ La autorización a las Escuelas de Conductores, para utilizar en sus lecciones p
 Artículo 8°.- Los exámenes y servicios que a continuación se señalan, pagarán los siguientes derechos:
 01.- Permisos de Circulación duplicados, por pérdida o transferencia 10% UTM
 02.- Derecho Municipal por solicitud de certificado de antecedentes: 2% UTM
-03.- Solicitud de traslado de Permiso de Circulación: 4% UTM 04.- Licencia de Conductor con una o varias de las siguientes clases autorizadas A-1, A-2, B, C y D; otorgadas por vez primera conforme a la Ley No. 18.290 $2.278.- Licencia Clase E $ 390.- Las que serán reajustadas de acuerdo a lo dispuesto en el Art. 60 del DL 3.063 de 1979.
+03.- Solicitud de traslado de Permiso de Circulación: 4% UTM
+04.- Licencia de Conductor con una o varias de las siguientes clases autorizadas A-1, A-2, B, C y D; otorgadas por vez primera conforme a la Ley No. 18.290 $2.278.- Licencia Clase E $ 390.- Las que serán reajustadas de acuerdo a lo dispuesto en el Art. 60 del DL 3.063 de 1979.
 05.- Control bianual para Licencia de Conductor Clase A-1 y Controles anuales: 25% UTM
 06.- Control cada seis años para Licencia de Conductor Clases: A-2, B, C y D: 50% UTM
 07.- Control cada seis años para Licencias Clase E: 25% UTM
@@ -52,10 +53,13 @@ c) Certificado de modificación en el Registro: 10% UTM
 d) Placa provisoria (incluyendo duplicado): 20% UTM
 19.- Distintivos autoadhesivos DS 211/91 verde rojo: 2% UTM
 Artículo 9°.- Los servicios de bodegaje respecto de vehículos abandonados en la vía pública, o retenidos por cualquier causa que lleguen a recinto Municipal, pagarán los siguientes derechos por mes o fracción:
-1.- Motos, motocicletas, motonetas y bicicletas : 50% UTM
+1.- Motos, motocicletas, motonetas : 50% UTM
+y bicicletas
 2.- Automóviles : 3 UTM
-3.- Vehículos a tracción humana y animal : 50% UTM
-4.- Camiones, camionetas de carga, buses y microbuses : 5 UTM
+3.- Vehículos a tracción : 50% UTM
+humana y animal
+4.- Camiones, camionetas de carga, : 5 UTM
+buses y microbuses
 5.- Otros no clasificados : 5 UTM
 Derechos municipales relacionados con los permisos por ejercicio de actividades lucrativas
 Artículo 10°.- El otorgamiento de Permisos para el ejercicio transitorio de actividades lucrativas, pagarán los siguientes Derechos Municipales, al día cuando no ocupen Bienes Nacionales de uso Público:
@@ -63,9 +67,12 @@ Artículo 10°.- El otorgamiento de Permisos para el ejercicio transitorio de ac
 2.-Funcionamiento de circos : 50% UTM
 3.-Frutas de temporada : 10% UTM
 4.-Reuniones sociales, carreras, torneos : 40% UTM
-5.-Ferias artesanales, juguetes, libros, vestuarios : 2% UTM
-6.-Ventas, de casas comerciales no instaladas en la Comuna.: 3 UTM
-7.- Fondas o ramadas : 1 UTM
+carreras, torneos
+5.-Ferias artesanales, juguetes, : 2% UTM
+libros, vestuarios
+6.-Ventas, de casas comerciales : 3 UTM
+no instaladas en la Comuna.
+7.-Fondas o ramadas : 1 UTM
 Derechos relativos a las concesiones y permisos por construcciones o instalaciones en Bienes Nacionales de Uso Público
 Artículo 11°.- El permiso para instalar y construir en Bienes Nacionales de uso público pagará los siguientes derechos Municipales:
 1.- Quioscos o instalaciones para ventas menores, debiendo ser construidos de acuerdo a las exigencias del Departamento de Obras Municipales y adheridas o no al suelo por metro cuadrado o fracción ocupado anual: 30% UTM
@@ -99,32 +106,56 @@ Derechos relativos a los permisos y concesiones por construcciones o instalacion
 Artículo 14°.- Los servicios, concesiones o permisos relativos a la urbanización y construcción que se señalan más adelante, pagarán los derechos Municipales que para cada caso se indican, en conformidad a lo dispuesto en el Art. 130 de la Ley General de Urbanismo y Construcciones. contenidas en DS No. 458, del Ministerio de Vivienda y Urbanismo, de 1976:
 1.- Subdivisiones : 2% del avalúo fiscal del terreno
 2.- Loteos : 2% del avalúo fiscal del terreno
-3.- Obras nuevas y ampliaciones : 1,5% del presupuesto
-4.- Plano tipo, autorizados por
-el Ministerio de Vivienda y
-Urbanismo : 1% del presupuesto
-5.- Planos tipo viviendas
-sociales rurales : 0.3% del presupuesto
-6.- Alteraciones, reparaciones,
-obras menores y provisorias : 1% del presupuesto
+3.- Obras nuevas : 1,5% del presupuesto
+y ampliaciones
+4.- Plano tipo, : 1% del presupuesto
+autorizados por
+el Ministerio
+de Vivienda y
+Urbanismo
+5.- Planos tipo : 0.3% del presupuesto
+viviendas
+sociales
+rurales
+6.- Alteraciones, : 1% del presupuesto
+reparaciones,
+obras menores
+y provisorias
 7.- Reconstrucciones : 1% del presupuesto
-8.- Modificaciones de proyectos : 0,75% del presupuesto
+8.- Modificaciones : 0,75% del presupuesto
+de proyectos
 9.- Demoliciones : 0,50% del presupuesto
-10.- Certificados de línea,
-N°, recepción, etc. : 2% UTM
-11.- Mantención de materiales de
-construcción en la vereda
-adyacente al terreno de
-propiedad particular, por
-30 días por m2. diario : 0,5% UTM
-12.- Derechos de remoción de
-pavimento de cualquier clase,
-por m2. diario : 0,50% UTM
-13.- Extracción de arena y ripio
-u otros materiales de Bienes
-Nacionales de uso público por m3 : 20% UTM
-14.- Copia de Planos reguladores : 10% UTM
-15.- Copia de Planos municipales : 10% UTM
+10.-Certificados : 2% UTM
+de línea,
+N°, recepción,
+etc.
+11.-Mantención de : 0,5% UTM
+materiales de
+construcción
+en la vereda
+adyacente al
+terreno de
+propiedad
+particular, por
+30 días por
+m2. diario
+12.-Derechos de : 0,50% UTM
+remoción de
+pavimento de
+cualquier clase,
+por m2. diario
+13.-Extracción de : 20% UTM
+arena y ripio
+u otros
+materiales de
+Bienes
+Nacionales de
+uso público
+por m3
+14.-Copia de Planos : 10% UTM
+reguladores
+15.-Copia de Planos : 10% UTM
+municipales
 En los conjuntos habitacionales con unidades repetidas, los derechos Municipales se rebajarán de acuerdo a las siguientes normas:
 Se considerarán como unidad repetida la casa individual aislada o pareada, ya sea de uno o dos pisos, que se repite en el conjunto y en los edificios en altura con piso tipo repetido la totalidad de un piso que se repite.
 Número de Unidades Disminución Derecho
@@ -163,3 +194,4 @@ a) Ocupación definitiva de terreno por cada metro cuadrado:
 3.- Eliminado
 Artículo 18°.- Las infracciones a la presente Ordenanza serán denunciadas por Carabineros o Inspectores Municipales al Juzgado de Policía Local, quien aplicará multas desde un 25% de la UTM hasta 5 UTM.
 Artículo 19°.- Deróguese toda disposición Municipal que verse sobre esta misma materia.
+Artículo Primero Transitorio.- Facúltese al señor Alcalde para dejar exento del pago indicado en el artículo 11 N° 9 de esta Ordenanza mediante decreto alcaldicio, a aquellos locales que, cumpliendo con los requisitos sanitarios, soliciten el uso de espacio público contiguo a sus locales, en razón de la contingencia sanitaria del Covid-19.
