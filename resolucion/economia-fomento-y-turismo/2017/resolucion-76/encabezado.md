@@ -1,7 +1,0 @@
-MODIFICA RESOLUCIÓN (A) N° 53, DE 2015, MODIFICADA POR RESOLUCIÓN (A) N° 62 Y (A) N° 189, AMBAS DE 2016, DE CORFO QUE APROBÓ REGLAMENTO DEL "PROGRAMA PARA INICIATIVAS DE FOMENTO INTEGRADAS - IFI -"
-Núm. 76.- Santiago, 20 de junio de 2017.
-Visto:
-1. La resolución (A) Nº 53, de 12 de mayo de 2015, modificada por la resolución (A) Nº 62, de 27 de abril de 2016, y (A) N° 189, de 18 de noviembre de 2016, ambas del Gerente de Desarrollo Competitivo de Corfo, que aprobó el Reglamento del Programa denominado "Programa para Iniciativas de Fomento Integradas - IFI".
-2. Que por Acuerdo del Comité de Asignación de Fondos - CAF adoptado en sesión Nº 11, de 23 de mayo de 2017, se modificó el instrumento antes individualizado, con el objeto de incorporar una nueva línea de apoyo, denominada "Programa de Apoyo a Inversiones Audiovisuales de Alto Impacto".
-3. Las facultades que me otorga el Reglamento del Comité de Asignación de Fondos -CAF- y Comités de Asignación Zonal de Fondos -CAZ-, aprobado por resolución (A) N° 91, de 2015, de Corfo; la resolución (A) N° 53, de 12 de mayo de 2015, modificada por la resolución (A) N° 62, de 27 de abril de 2016, la resolución (E) de Personal N° 219, de 2015, modificada por la resolución de Personal (E) N° 255, Nº 293, Nº 300, todas de 2015, todas de Corfo, mediante las cuales se me asignan las funciones de Gerente de Desarrollo Competitivo, y lo establecido en la resolución N °1 600, de 2008, de la Contraloría General de la República, que establece normas sobre exención del trámite de Toma de Razón.
-Resuelvo:
