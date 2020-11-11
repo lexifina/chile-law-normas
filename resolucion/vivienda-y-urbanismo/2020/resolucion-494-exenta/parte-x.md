@@ -1,6 +1,7 @@
 1. Llámese a postulación para el otorgamiento de subsidios correspondientes al Capítulo Tercero: Proyectos para Condominios de Viviendas, del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016, a Condominios de Viviendas que se encuentren calificados como objetos del presente llamado y que se encuentren ubicados en la Región de Los Lagos, y consideren obras correspondientes a Mejoramiento de Bienes Comunes y/o Ampliación de la Vivienda en Copropiedad.
 2. Los plazos correspondientes a los procesos y fases de postulación y selección de este llamado, serán los siguientes:
 .
+.
 3. La condición de condominio objeto de atención del programa, será acreditada por la Seremi Minvu Región de Los Lagos, en atención a los requisitos señalados en el artículo 89 del DS Nº 27 (V. y U.), de 2016. Adicionalmente, las comunidades de copropietarios y residentes interesados en postular deberán presentar a través de una Entidad Patrocinante en la Seremi Minvu Región de Los Lagos, un expediente que contenga los documentos que permitan acreditar la condición de condominio objeto de atención del programa, los antecedentes que debe contener el expediente son:
 a) Ficha de presentación de la copropiedad;
 b) Ficha de diagnóstico constructivo, firmado por un profesional perteneciente al ámbito de la construcción;
