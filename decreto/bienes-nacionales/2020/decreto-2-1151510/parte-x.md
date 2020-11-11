@@ -1,0 +1,2 @@
+Acéptese, a contar del 26 de diciembre de 2019, la renuncia voluntaria de don Gabriel Emir Pérez Aros (RUN 12.540.900-8), a su cargo como Secretario Regional Ministerial de la Región de Aysén del General Carlos Ibáñez del Campo, Grado 4 EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Coyhaique.
+Se deja constancia que don Gabriel Emir Pérez Aros no se encuentra sujeto a investigación sumaria ni sumario administrativo.
