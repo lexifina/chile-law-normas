@@ -1,0 +1,1 @@
+Anótese, regístrese y publíquese en la página web de la Dirección General de Movilización Nacional y en el Diario Oficial. Archívese la resolución original con sus antecedentes en la Ayudantía General (Centro de Mensajes), para su registro y control posterior.- Osvaldo Catrileo Araneda, Coronel, Subdirector General de Movilización Nacional Suplente.
