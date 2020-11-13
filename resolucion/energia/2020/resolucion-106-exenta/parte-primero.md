@@ -1,0 +1,1 @@
+Primero: Apruébase como presupuesto para financiar la operación y administración del Panel de Expertos para el período enero-diciembre del año 2021, la suma de $1.991.347.649, cuyo resumen es el siguiente:
