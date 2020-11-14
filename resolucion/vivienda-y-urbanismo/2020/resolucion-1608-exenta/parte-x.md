@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 7 EUR, con desempeño en el Departamento Provincial de Arauco, dependiente del Servicio de Vivienda y Urbanización de la Región del Biobío, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de septiembre de 2020.
