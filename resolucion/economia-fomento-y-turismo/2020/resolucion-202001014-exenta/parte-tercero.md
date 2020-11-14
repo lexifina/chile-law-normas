@@ -1,0 +1,1 @@
+Artículo tercero: En lo no modificado expresamente por este acto administrativo manténgase íntegramente lo dispuesto en la resolución administrativa exenta N° 202000179, de 2020, de esta Subsecretaría de Estado.
