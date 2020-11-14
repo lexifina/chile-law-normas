@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto la resolución administrativa exenta N° 119247/34/2020, de esta procedencia, que encomendó funciones directivas a la funcionaria Bernardita Martínez Pizarro, atendido el cese de funciones por renuncia voluntaria.
