@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Por orden del Subsecretario de Economía y Empresas de Menor Tamaño, María Guadalupe Orrego Sánchez, Jefa de la División Jurídica, Subsecretaría de Economía y Empresas de Menor Tamaño.
