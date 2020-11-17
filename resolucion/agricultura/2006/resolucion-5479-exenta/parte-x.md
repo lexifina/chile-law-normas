@@ -124,15 +124,11 @@ Zeuzera pyrina (Lep.Cossidae)
 debe indicar que se encuentran libres
 deXiphinema americanum "sensu stricto" de
 acuerdo a análisis oficial de laboratorio.
-Manzano * El material procede de plantas madres que
-han sido inspeccionadas
-(Malus spp.) durante elúltimo período de crecimiento
-Plantas, activo y analizadas utilizando
-estacas indicadores adecuados o métodos
-o ramillas equivalentes y encontradas libres de
-Apple stem grooving virus (ASGV),
-indicando la técnica analítica utilizada
-en el diagnóstico.
+Manzano * Eliminado.
+(Malus spp.)
+Plantas,
+estacas
+o ramillas
 * El material procede de plantas madres que
 han sido inspeccionadas durante el último
 período de crecimiento activo y
