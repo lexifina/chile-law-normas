@@ -7,8 +7,9 @@ oficial bajo el control de la ONPF del país
 exportador.
 1.2. Además, se deben indicar en el Certificado
 Fitosanitario las siguientes declaraciones
-adicionales, específicas para cada especie y tipo
-de material de reproducción que a continuación se
+adicionales, específicas para cada
+especie y tipo de material de
+reproducción que a continuación se
 señalan:
 .
 2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
