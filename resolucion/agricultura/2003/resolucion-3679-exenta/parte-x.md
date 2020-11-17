@@ -11,10 +11,9 @@ Departamento de Agricultura de Estados Unidos
 o que se encuentren bajo su control.
 2.3 Las ramillas o púas proceden de plantas
 madres que han sido analizadas y encontradas
-libres de Citrus Tristeza Virus y Spiroplasma
-citri, debiéndose indicar en el Certificado
-Fitosanitario la técnica utilizada en el
-diagnóstico.
+libres de Spiroplasma citri, debiéndose
+indicar en el Certificado Fitosanitario
+la técnica utilizada en el diagnóstico.
 2.4 Las ramillas o púas están libres de
 Homalodisca coagulata (Hem. Cicadellidae)
 Phyllocnistis citrella (Lep. Gracillariidae),
