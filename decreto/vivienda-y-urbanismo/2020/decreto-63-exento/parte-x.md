@@ -1,0 +1,4 @@
+1°.- Modifícase el decreto exento N° 32 de V. y U., de 2020 , que aprueba el programa de expropiaciones en la Región de Los Ríos de inmuebles ubicados en la comuna de Valdivia, destinados a la ejecución del proyecto "Habilitación Cabezal Poniente Puente Segundo Acceso Valdivia Isla Teja", comuna de Valdivia, en el siguiente sentido:
+a) Sustitúyese en su enunciado la denominación del proyecto "Habilitación Cabezal Poniente Puente Segundo Acceso Valdivia Isla Teja", por "Construcción 2° Puente de Acceso Valdivia Centro - Isla Teja".
+b) Reemplázase en su Resuelvo 1° la frase "Habilitación Cabezal Poniente Puente Segundo Acceso Valdivia Isla Teja, Ficha IDI N° 40005773-0, por "Construcción 2° Puente de Acceso Valdivia Centro - Isla Teja, Ficha IDI N° 30100931-0".
+2°.- La presente modificación de decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia si lo hubiere.
