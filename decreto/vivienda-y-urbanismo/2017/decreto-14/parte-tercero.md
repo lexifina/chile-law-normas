@@ -1,0 +1,1 @@
+Artículo tercero.- Los primeros planes intercomunales de inversiones en infraestructura de movilidad y espacio público que se elaboren en cada territorio intercomunal o metropolitano, deberán ser sometidos por la autoridad que los elabore a una consulta pública durante treinta días, antes de iniciarse su proceso de aprobación.
