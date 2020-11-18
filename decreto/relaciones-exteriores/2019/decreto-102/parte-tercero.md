@@ -1,0 +1,1 @@
+Artículo tercero: En el ejercicio de esta labor, el Comisionado General deberá suscribir el contrato de participación de Chile en el evento y asistir a las reuniones internacionales relativas a la mencionada Exposición, coordinándose para estos efectos con la Dirección General de Promoción de Exportaciones (ProChile), con el objeto de lograr la mejor participación del país.

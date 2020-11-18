@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Álvaro Saieh Bendeck, cédula nacional de identidad N° 5.911.895-1, para que, en calidad de Comisionado General organice y lleve adelante la participación de Chile en la Exposición Mundial (Expo Dubai 2020), a realizarse en la ciudad de Dubai, Emiratos Árabes Unidos, entre los días 20 de octubre de 2020 y 10 de abril de 2021.

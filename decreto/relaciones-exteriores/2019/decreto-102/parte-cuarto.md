@@ -1,0 +1,1 @@
+Artículo cuarto: Esta designación no implica la creación de un cargo público y las labores pertinentes se ejercerán ad-honorem, debiendo dar estricto cumplimiento al principio de Probidad Administrativa en todas sus actuaciones. Asimismo, para los efectos de realizar viajes al exterior se entenderá asimilado a primera categoría exterior.
