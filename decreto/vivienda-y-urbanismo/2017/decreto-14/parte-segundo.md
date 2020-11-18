@@ -1,0 +1,1 @@
+Artículo segundo.- Los primeros planes comunales de inversiones en infraestructura de movilidad y espacio público que se elaboren en cada comuna, deberán ser sometidos por la municipalidad a una consulta pública durante treinta días, antes de iniciarse su proceso de aprobación.
