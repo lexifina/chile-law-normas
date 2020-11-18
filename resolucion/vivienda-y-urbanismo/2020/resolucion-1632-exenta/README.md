@@ -1,0 +1,6 @@
+# Resolución 1632 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA LAS RESOLUCIONES EXENTAS Nº 536 (V. Y U.), DE 2020, Y Nº 1.266 (V. Y U.), DE 2020, QUE LLAMAN A GRUPOS ORGANIZADOS Y A COOPERATIVAS CERRADAS DE VIVIENDA, RESPECTIVAMENTE, A PROCESOS DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA, PARA LA ADQUISICIÓN DE TERRENOS Y DESARROLLO DE PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS, EN EL SENTIDO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1151838&idVersion=2020-11-18>
+- Date: 2020-11-18 (LeyChile (BCN), versión «Única» vigente desde el 18 de noviembre de 2020 (2020-11-18); publicada en el Diario Oficial el 18 de noviembre de 2020, promulgada el 12 de noviembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
