@@ -1,0 +1,3 @@
+1º. Apruébase el programa de expropiaciones para la ejecución del proyecto denominado "Programa de Regeneración del Conjunto Habitacional Las Américas", en la comuna de Talca, Región del Maule, según el Plano de Expropiación "72 Departamentos de Las Américas VII - IX", elaborado por el Serviu de la Región del Maule en mayo de 2020, que comprende los 72 inmuebles que se especifican a continuación:
+Superficie total aproximada a expropiar: 3.325,422 m² (tres mil trescientos veinticinco coma cuatrocientos veintidós metros cuadrados).
+2º. El presente decreto será publicado en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
