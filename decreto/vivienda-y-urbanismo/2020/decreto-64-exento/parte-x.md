@@ -1,0 +1,3 @@
+1º.- Compleméntase el decreto exento Nº 32 (V. y U.), de 14 de agosto de 2019 , que aprobó Programa de Expropiación para la ejecución del proyecto "Regeneración de conjuntos habitacionales de la Región del Libertador Bernardo O'Higgins", comuna de Rancagua, Región del Libertador General Bernardo O'Higgins, en el sentido de incorporar a dicho programa los siguientes 2 inmuebles que se singularizan a continuación:
+Superficie aproximada de lotes a expropiar: 80,308 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cachapoal, si lo hubiere.
