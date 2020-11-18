@@ -1,0 +1,2 @@
+1°.- Apruébase el siguiente programa de expropiación para los años 2020 y siguientes, que comprende diez departamentos que se individualizan, correspondientes al proyecto "Regeneración Conjunto Habitacional Villa Arauco", comuna de Viña del Mar, Región de Valparaíso:
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso, Región de Valparaíso, si lo hubiere.
