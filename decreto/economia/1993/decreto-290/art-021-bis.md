@@ -1,28 +1,4 @@
-Artículo 21° bis.- Para los efectos del artículo 69° de la ley y los artículos 3° y 21° del presente reglamento, los peticionarios y los titulares de concesiones de acuicultura, cuando así lo estimaren, podrán solicitar el cultivo por grupo de especies. Estos comprenderán en cada caso, las especies que a continuación se especifican:
-a) Salmónidos:
-Salmón del atlántico Salmo salar
-Salmón plateado o coho Oncorhynchus kisutch
-Salmón rey Oncorhynchus tschawytscha
-Salmón cereza Oncorhynchus masou
-Salmón keta Oncorhynchus keta
-Salmón rosado Oncorhynchus gorbuscha
-Trucha arcoiris Oncorhynchus mykiss
-Trucha café Salmo trutta
-Trucha de arroyo Salvelinus fontinalis
-Trucha de la montaña Salvelinus leucomaenis
-b) Mitílidos:
-Cholga Aulacomya ater
-Chorito Mytilus chilensis
-Choro Choromytilus chorus
-c) Pectínidos:
-Ostión del Norte Argopecten purpursius
-Ostión del Sur Chlamys patagonica
-d) Ostreídos:
-Ostra chilena Ostrea chilensis
-Ostra del pacífico Crassostrea gigas
-e) Túnidos
-Atún aleta amarilla Thunnus albacares
-Atún aleta larga Thunnus alalunga
-Atún ojos grandes Thunnus obesus
-Para el cultivo de las especies no comprendidas en los grupos señalados precedentemente, éstas se deberán individualizar en el respectivo proyecto técnico y cronograma de actividades.
+Artículo 21 bis. Los solicitantes y titulares de concesiones de acuicultura, podrán solicitar el cultivo por especie o por grupos de especies hidrobiológicas. La Subsecretaría, por resolución fundada, previo informe técnico, definirá el o los grupos de especies hidrobiológicas que se podrán solicitar, en atención a las características taxonómicas o biológicas de las especies, el tipo o método de cultivo empleado u otro elemento que se estime necesario incluir.
+Los titulares de concesiones de acuicultura a quienes se les haya autorizado el cultivo de una especie perteneciente a uno de los grupos de especies hidrobiológicas que se hubieren establecido, podrán operar sobre cualquiera de dichas especies. Esto último no podrá implicar un aumento de la producción autorizada en el proyecto técnico, si corresponde, o en la resolución de calificación ambiental, ya que en tal caso se deberá tramitar la correspondiente modificación.
+Para el cultivo de especies no comprendidas en los grupos establecidos por resolución de la Subsecretaría, ellas se deberán individualizar en el respectivo proyecto técnico y cronograma de actividades.
 Cuando la ley se refiera a especies exóticas, se deberá emitir un informe técnico de la Subsecretaría de Pesca que fundamente la determinación de las especies que cumplen con dicha condición.
