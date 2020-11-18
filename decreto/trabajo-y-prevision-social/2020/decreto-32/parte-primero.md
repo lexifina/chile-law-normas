@@ -1,0 +1,2 @@
+Primero: Nómbrase, a contar del 17 de agosto de 2020, a doña Lilia María Jerez Arévalo, RUN Nº 15.664.300-9, en el cargo de Directora del Trabajo, grado 1º de la escala de remuneraciones del decreto ley Nº 3.551, de 1980, Jefa Superior del Servicio, en calidad de titular.
+Por razones impostergables de buen servicio, la señalada autoridad deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
