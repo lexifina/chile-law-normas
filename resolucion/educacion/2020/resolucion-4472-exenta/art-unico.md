@@ -1,0 +1,1 @@
+Artículo único.- Delégase en la Jefa del Departamento de Financiamiento Estudiantil, y en la Jefa de la División de Educación Universitaria, la facultad de suscribir, bajo la fórmula "Por Orden del Subsecretario de Educación Superior", los convenios que el Ministerio de Educación celebre en el marco de la Beca Vocación de Profesor.
