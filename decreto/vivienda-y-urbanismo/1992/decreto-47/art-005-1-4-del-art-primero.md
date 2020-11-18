@@ -45,6 +45,7 @@ Tratándose de alteraciones consistentes en obras de restauración, rehabilitaci
 El propietario deberá acompañar el Certificado de Informaciones Previas e indicar si la solicitud se refiere a toda o parte de una edificación existente, además de señalar el destino requerido y acompañar una declaración simple de dominio.
 Si para el mencionado cambio de destino de la edificación se requiere alterar o ampliar el edificio existente, se deberá acompañar los antecedentes que para cada caso se indican en este Capítulo.
 El Director de Obras Municipales informará favorablemente el cambio de destino, si dicho cambio cumple con el uso de suelo, las normas sobre accesibilidad universal y discapacidad que corresponda establecidas en el Capítulo 1 del Título 4, las normas de seguridad establecidas en los Capítulos 2 y 3 del mismo Título y las demás normas que para el nuevo uso señale la presente Ordenanza y el Instrumento de Planificación Territorial respectivo.
+En caso que el cambio de destino genere crecimiento urbano por densificación el Director de Obras Municipales deberá verificar que se haya materializado o garantizado el Aporte al Espacio Público a que se refiere el artículo 2.2.5. Bis B de esta Ordenanza, para el nuevo destino.
 5. Permiso de Demolición.
 La solicitud respectiva deberá ser firmada por el propietario, acompañando:
 a) Declaración simple de dominio del predio en que se emplaza la edificación objeto de la demolición.
