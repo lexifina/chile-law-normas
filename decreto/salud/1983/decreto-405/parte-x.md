@@ -96,6 +96,7 @@ Butilona o ßk-MBDB 1-(1,3-benzodioxol-
 2-amina (incluye
 sus enantiomeros y
 mezcla racemica)
+.
 Las sales de las sustancias enumeradas en esta Lista y toda sustancia alucinógena o de efectos nocivos análogos
 Sustancias derivadas de la feniletilamina y dimetiltriptamina con efecto alucinógenos contenidas en todo material o preparación, en cualquier cantidad de sustancias, sales, isómeros o mezclas que se indican a continuación:
 a) Derivados estructurales y análogos de la feniletilamina
@@ -141,6 +142,8 @@ b) Derivados y análogos estructurales de la dimetiltripamina
 5-metoxi-N-metil-N-isopropiltriptamina ( (5-MEO-MIPT)
 5-metoxi-N, N-dialiltriptamina ( (5-MEO-DALT)
 Diisopropiltriptamina (DIPT)
+.
+.
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
 sus isómeros ópticos
@@ -182,9 +185,8 @@ AMINEPTINA (ácido 7 - [(10,
 dibenzo [a, d]
 ciclohepteno-5 il)
 amino] heptanoico)
-KETAMINA ±2-
-(2-clorofenil)
--2-(metilamino)-
+KETAMINA ±2-(2-clorofenil)-2-
+(metilamino)-
 ciclohexan-1-ona.
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
@@ -394,8 +396,7 @@ metilfenetil)-N-
 (fenilcarbamoil)
 sidnona)
 SIBUTRAMINA ±1-(4-clorofenil)-N,
-N-dimetil-alfa-
-(2-metilpropil)-
+N-dimetil-alfa-(2-metilpropil)-
 Ciclobutanometanamina.
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
