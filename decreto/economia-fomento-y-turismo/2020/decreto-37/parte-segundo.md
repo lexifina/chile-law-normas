@@ -1,0 +1,1 @@
+Artículo segundo: La persona nombrada precedentemente asumirá su cargo el día 18 de junio de 2020, sin esperar el término de la tramitación del presente decreto, por razones impostergables de buen servicio.
