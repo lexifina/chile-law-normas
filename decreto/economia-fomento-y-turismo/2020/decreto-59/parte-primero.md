@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, por el período de seis años, a don Rafael Isidro Pastor Besoain, abogado, cédula nacional de identidad N° 12.629.396-8, en el cargo de Ministro Suplente Abogado en el Tribunal de Defensa de la Libre Competencia.
