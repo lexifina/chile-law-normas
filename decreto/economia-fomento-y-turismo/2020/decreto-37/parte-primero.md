@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 18 de junio de 2020, a don Pablo García González, ingeniero comercial, cédula nacional de identidad N° 8.549.606-9, en el cargo de Ministro Suplente Economista, en el Tribunal de Defensa de la Libre Competencia, por 6 años.
