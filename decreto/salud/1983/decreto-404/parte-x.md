@@ -230,6 +230,11 @@ MPPP (1-metil-4-fenil-4-propionato
 de piperidina(éster))
 PEPAP (1-fenetil-4-fenil-4-acetato
 de piperidina (éster))
+.
+.
+.
+.
+.
 Los isómeros, a menos que estén expresamente exceptuados, de los estupefacientes de esta Lista.
 Los ésteres y éteres de los estupefacientes enumerados en la presente Lista, siempre y cuando no figuren en otra Lista.
 Las sales de los estupefacientes enumerados en esta Lista, incluso las sales de ésteres, éteres e isómeros en las condiciones antes expuestas.
