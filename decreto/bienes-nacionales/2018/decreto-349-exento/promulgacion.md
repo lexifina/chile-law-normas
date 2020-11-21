@@ -1,2 +1,0 @@
-Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Felipe Ward Edwards, Ministro de Bienes Nacionales.- Juan Fontaine Talavera, Ministro de Obras Públicas.- Isabel Plá Jarufe, Ministra de la Mujer y la Equidad de Género.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., María Angélica Palacios Martínez, Subsecretaria de Bienes Nacionales Subrogante.
