@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Los estados financieros Intermedios mencionados en el inciso segundo del artículo 22 de esta resolución, cerrados al 30 de junio de 2020, deberán remitirse por esta única vez, a más tardar el último día hábil del mes de diciembre del presente año.
