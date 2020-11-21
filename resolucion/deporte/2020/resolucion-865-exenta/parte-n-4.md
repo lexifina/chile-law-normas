@@ -1,0 +1,1 @@
+4.- Déjase constancia que cualquier situación no contemplada en el presente Reglamento será resuelta conforme a la documentación, manuales y reglamentos oficiales de la Agencia Mundial Antidopaje (WADA).

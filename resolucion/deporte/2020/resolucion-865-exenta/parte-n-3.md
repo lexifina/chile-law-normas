@@ -1,0 +1,1 @@
+3.- Publíquese el presente Reglamento en el banner Gobierno Transparente de la página web oficial del Ministerio de Deportes y en el Diario Oficial de la República de Chile, de conformidad a lo dispuesto en el artículo 48 de la Ley N°19.880.
