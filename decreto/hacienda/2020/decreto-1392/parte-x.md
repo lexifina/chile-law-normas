@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de agosto de 2020, la renuncia presentada por el Sr. Jorge Humberto Medina Cuevas, cédula nacional de identidad Nº 2.975.551-5, al cargo de juez suplente del Tribunal de Contratación Pública.
