@@ -1,0 +1,1 @@
+5.- Ofíciese al Presidente de la Comisión Nacional de Control de Dopaje a objeto de que adscriba al Protocolo General para la prevención y sanción de las conductas de acoso sexual, abuso sexual, discriminación y maltrato en la actividad deportiva nacional, aprobado por decreto N° 22, de 2020, del Ministerio del Deporte .
