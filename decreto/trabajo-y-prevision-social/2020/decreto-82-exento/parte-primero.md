@@ -1,0 +1,1 @@
+Artículo primero: El requisito de antigüedad señalado en el artículo 7°, letra a), del presente Reglamento, sólo será exigible a partir del tercer año contado desde el inicio de funciones del Servicio de Bienestar de Servicio Local de Educación Pública Puerto Cordillera.
