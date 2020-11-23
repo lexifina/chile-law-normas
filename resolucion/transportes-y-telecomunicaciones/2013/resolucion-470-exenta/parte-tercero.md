@@ -35,3 +35,5 @@ Tercero: Delégase en el Jefe de la División Concesiones, la facultad de suscri
 34. Resoluciones que designa Comisión de Sorteo de los Concursos de Radiodifusión Sonora.
 35. Resoluciones que Rechazan las solicitudes de autorizaciones previas de transferencia, arriendo, cesión u otro derecho de concesión de servicio de radiodifusión.
 36. Las resoluciones que modifiquen o dejen sin efecto cualquiera de las resoluciones de los numerales anteriores del presente artículo.
+37. Documentos concernientes al otorgamiento de licencias de radioaficionados, de banda local y radiocomunicación personal.
+38. Oficios de remisión de licencias de radioaficionados a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones".
