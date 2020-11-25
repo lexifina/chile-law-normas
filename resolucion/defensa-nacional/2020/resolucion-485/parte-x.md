@@ -1,0 +1,2 @@
+Por resolución DGTM y MM exenta Nº 12.600/485 Vrs., del 12 de noviembre de 2020, delega facultad para suscribir y aprobar convenio de cooperación y de transferencia de información meteorológica, y otras materias, entre la Sociedad Nacional de Pesca y el Director de Seguridad y Operaciones Marítimas.
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
