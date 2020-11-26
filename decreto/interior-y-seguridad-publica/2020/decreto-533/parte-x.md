@@ -1,0 +1,2 @@
+1.- Desígnase, a contar del 19 de noviembre de 2020, General Director de Carabineros (grado 1º), al General Inspector (grado 2º) del Escalafón de Orden y Seguridad, don Ricardo Alex Yañez Reveco, cédula nacional de identidad Nº 9.526.206-6, quien a contar de esta fecha asume el Mando de Carabineros de Chile.
+2.- Otórgase la condecoración "Presidente de la República", en el grado de "Collar de la Gran Cruz", extiéndase el diploma respectivo al General Director, don Ricardo Alex Yañez Reveco.
