@@ -1,0 +1,1 @@
+Concédese el retiro voluntario en el carácter de absoluto, a contar del 19 de noviembre de 2020, al General Director de Carabineros, don Mario Alberto Rozas Córdova, cédula nacional de identidad Nº 10.943.125-7, el que se hará efectivo a contar de esta fecha.
