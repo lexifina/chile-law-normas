@@ -1,0 +1,10 @@
+COMISIONA A DON TEODORO RIBERA NEUMANN PARA PARTICIPAR EN LA XVI REUNIÓN DE MINISTROS DE RELACIONES EXTERIORES DEL GRUPO DE LIMA
+Núm. 181.- Santiago, 11 de noviembre de 2019.
+Vistos:
+La ley 21.080 que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; DFL Nº 29 de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; las Leyes N°s. 21.125 sobre Presupuestos del Sector Público correspondiente al año 2019, y 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; el decreto del Ministerio de Hacienda Nº 705 de 2016; el decreto Nº 275 de 2017, del Ministerio de Relaciones Exteriores y la resolución Nº 6 de 2019 de la Contraloría General de la República.
+Considerando:
+1. Que, durante, los días 7 y hasta el 8 de noviembre de 2019 se desarrolló en la ciudad de Brasilia, Brasil la XVI Reunión de Ministros de Relaciones Exteriores del Grupo de Lima en la cual debió participar el Ministro de Relaciones Exteriores, Sr. Teodoro Ribera Neumann.
+2. Que, la justificación para que la solicitud de la presente comisión de servicio no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 2 del 11 de febrero de 2019, se debió a que la fecha de la reunión fue confirmada recientemente.
+3. Que, la comisión que por este acto se dispone, se enmarca dentro de la excepción establecida en el artículo 52, de la ley 19.880, a la irretroactividad de los actos administrativos, teniendo presente que produce consecuencias favorables para el interesado y no lesiona derechos de terceros.
+4. Que, las razones de interés público que justifican la presente comisión se enmarcan dentro de las funciones propias que le corresponden al señor Ministro de Relaciones Exteriores, en particular, las de ejecutar la política exterior que formula el Presidente de la República.
+Decreto:
