@@ -1,0 +1,1 @@
+Artículo segundo: El Ministerio dispondrá de una plataforma informática en su sitio web que permitirá efectuar esta tramitación de manera digital, debiendo los municipios ingresar los antecedentes señalados en el número 1 del artículo primero de la presente resolución, en formato pdf.
