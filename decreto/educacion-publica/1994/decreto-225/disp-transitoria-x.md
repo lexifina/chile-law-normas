@@ -1,0 +1,1 @@
+Artículo transitorio: Los deudores del Fondo Solidario de Crédito Universitario que deban realizar la declaración jurada de ingresos ante el administrador general del fondo de la institución acreedora, según lo establece el artículo 1º del presente reglamento, estarán eximidos, durante el año 2020, de efectuar dicho trámite ante Notario.
