@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Sara Amelia Suazo Suazo, cédula de identidad Nº 9.411.617-1, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de la Araucanía, a contar del día 21 de septiembre de 2020.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
