@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña María Andrea Obrador Ricchiuti, cédula de identidad Nº 10.702.368-2, al cargo Directivo, Titular, grado 5º de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Maule, a contar del día 30 de octubre de 2020.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
