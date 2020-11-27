@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Waleska Paula Soledad Fehrmann Atero, cédula de identidad Nº 10.787.158-6, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, a contar del día 21 de septiembre de 2020.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
