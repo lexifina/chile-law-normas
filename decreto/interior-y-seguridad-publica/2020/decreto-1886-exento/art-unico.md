@@ -1,0 +1,1 @@
+Artículo único: Convócase, para el día 11 de abril de 2021, la elección de los miembros de la Convención Constitucional a que se refiere el inciso final del artículo 130 de la Constitución Política de la República .
