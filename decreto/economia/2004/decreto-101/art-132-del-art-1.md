@@ -1,1 +1,1 @@
-Artículo 132. Durante el proceso de liquidación, no podrá establecerse un plazo para el pago del precio de los bienes que la cooperativa enajene, que sea superior al que le reste a la comisión para el cumplimiento de su cometido, salvo prórroga expresa de la junta de socios.
+Artículo 132. Durante el proceso de liquidación, no podrá establecerse un plazo para el pago del precio de los bienes que la cooperativa enajene, que sea superior al que le reste a la comisión para el cumplimiento de su cometido, salvo prórroga expresa de la junta general de socios.

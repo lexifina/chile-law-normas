@@ -1,0 +1,2 @@
+Artículo 172 Quáter. Siempre que la inscripción de candidatos lo permita, en la integración de sus órganos colegiados, las cooperativas incluirán personas de ambos sexos, ya sean titulares o suplentes, para lo cual adoptarán un sistema que refleje el porcentaje de socias y socios inscritos en el registro social.
+Por regla general, los órganos colegiados deberán tener una composición equilibrada de mujeres y hombres, en directa proporcionalidad con el número de sus socias y socios respectivamente.

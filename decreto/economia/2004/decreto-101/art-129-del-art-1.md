@@ -1,3 +1,3 @@
-Artículo 129. Los miembros de la comisión liquidadora deberán asumir sus funciones dentro de los tres días siguientes a la fecha en que se haya celebrado la junta que los designe.
+Artículo 129. Quienes integren la comisión liquidadora deberán asumir sus funciones dentro de los tres días siguientes a la fecha en que se haya celebrado la junta general de socios que los designe.
 Dentro de los 15 días siguientes a la fecha en que asuma sus funciones, la comisión liquidadora deberá confeccionar un inventario y un balance general de la cooperativa en liquidación, a esa misma fecha.
-El referido inventario y el balance general deberán ser sometidos a la aprobación de la primera junta de socios que se celebre, y en todo caso dentro de los 6 meses siguientes a la fecha en que la comisión liquidadora asuma sus funciones.
+El referido inventario y el balance general deberán ser sometidos a la aprobación de la primera junta general de socios que se celebre, y en todo caso dentro de los 6 meses siguientes a la fecha en que la comisión liquidadora asuma sus funciones.

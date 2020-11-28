@@ -8,7 +8,7 @@ f) Dar las informaciones que le fueren solicitadas por el consejo de administrac
 g) Proporcionar a los socios la información que le soliciten, en la oportunidad prevista en los artículos 14 letra d) y 15 de este reglamento.
 h) Contratar y despedir a los trabajadores de la cooperativa, salvo los cargos ejecutivos o gerenciales que requieran aprobación del consejo de administración.
 i) Ejecutar los acuerdos del consejo de administración y de la junta general.
-j) Facilitar las visitas y presentar la información que requieran los funcionarios del Departamento de Cooperativas y del supervisor auxiliar, en su caso.
+j) Facilitar las visitas y presentar la información que requieran los funcionarios del Departamento de Cooperativas y del órgano de supervisión auxiliar, en su caso.
 k) Firmar, en representación de la cooperativa, los instrumentos de suscripción de cuotas de participación de los socios.
 l) Firmar en forma individual cuando así lo señale el consejo, o con el consejero, apoderado o ejecutivo que designe el consejo, los cheques de las cuentas corrientes bancarias de la cooperativa.
 m) Retirar, cobrar y percibir los pagos que correspondan; suscribir, endosar, aceptar, cancelar y hacer protestar los efectos de comercio que requiera el giro ordinario de la cooperativa.

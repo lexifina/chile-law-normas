@@ -1,1 +1,1 @@
-Artículo 137. La comisión liquidadora representará judicial y extrajudicialmente a la cooperativa y estará investida de todas las facultades de administración y disposición que la ley, su reglamento y los estatutos no establezcan como privativas de las juntas generales.
+Artículo 137. La comisión liquidadora representará judicial y extrajudicialmente a la cooperativa y estará investida de todas las facultades de administración y disposición que la ley, su reglamento y los estatutos no establezcan como privativas de las juntas generales de socios.
