@@ -1,0 +1,1 @@
+Artículo 3º transitorio: Para ser representante de los afiliados(as), durante el periodo de formación del Servicio de Bienestar no se considerará antigüedad señalada en el artículo 17º, letra a) de este reglamento.
