@@ -1,0 +1,1 @@
+Artículo único: Las cooperativas de importancia económica deberán adecuar sus estatutos a lo establecido en este Decreto dentro del plazo de un año, contado desde su publicación, el resto de las cooperativas deberá hacerlo junto con la primera reforma de estatutos que acuerden.
