@@ -1,1 +1,1 @@
-Artículo 176. Derógase el decreto supremo Nº 790, de 1936, del Ministerio del Trabajo.
+Artículo 176. A menos que se indique que el plazo es de días hábiles, todos los plazos establecidos en este reglamento son de días corridos, entendiéndose por ellos los días de lunes a domingo, incluyendo los días festivos.

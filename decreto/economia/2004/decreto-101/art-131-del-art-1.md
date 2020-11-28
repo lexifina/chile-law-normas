@@ -1,2 +1,2 @@
-Artículo 131. La venta de los bienes raíces de las cooperativas en liquidación deberá hacerse en subasta pública o llamándose a propuesta pública, salvo que la junta de socios autorice otro procedimiento para tal efecto.
+Artículo 131. La venta de los bienes raíces de las cooperativas en liquidación deberá hacerse en subasta pública o llamándose a propuesta pública, salvo que la junta general de socios autorice otro procedimiento para tal efecto.
 Tanto a las subastas como a los llamados a propuesta deberá darse adecuada publicidad, debiendo publicarse al menos dos avisos, en días distintos, en diarios o periódicos de amplia circulación nacional.
