@@ -1,1 +1,1 @@
-Artículo 49. Pueden ser elegidos delegados los socios adscritos a la respectiva asamblea y que cumplan los requisitos establecidos en la ley, el reglamento o los estatutos, para ocupar el cargo de miembro del consejo de administración.
+Artículo 49. Pueden ser electos delegados los socios adscritos a la respectiva asamblea y que cumplan los requisitos establecidos en la ley, el reglamento o los estatutos, para ocupar el cargo de miembro del consejo de administración.

@@ -1,1 +1,1 @@
-Artículo 163. Las federaciones, confederaciones e institutos auxiliares de cooperativas deberán cumplir los encargos que les efectúe el organismo fiscalizador o los árbitros a que alude el artículo 115 de la Ley General de Cooperativas, aun cuando la cooperativa en la cual hayan de cumplirlos no sea uno de sus miembros.
+Artículo 163. Las reservas legales que hayan acumulado los institutos auxiliares, sólo podrán distribuirse en el proceso de liquidación de la entidad, de conformidad con las reglas generales.
