@@ -1,0 +1,1 @@
+Artículo 171 Bis. Los organismos de integración mencionados en el artículo 171 de este reglamento podrán, a su vez, contemplar la mediación voluntaria como instancia previa a los procesos de arbitraje, para lo cual deberán elaborar y mantener nóminas de mediadores.

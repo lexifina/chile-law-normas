@@ -1,0 +1,1 @@
+Artículo 172 Ter. Para efectos de lo dispuesto en el inciso décimo del artículo 24 de la Ley General de Cooperativas, se entenderá por órganos colegiados al consejo de administración y la junta de vigilancia.

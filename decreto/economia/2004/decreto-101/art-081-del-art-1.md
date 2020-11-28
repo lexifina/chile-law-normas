@@ -1,1 +1,1 @@
-Artículo 81. Los miembros integrantes de la junta de vigilancia que no sean socios de la cooperativa, podrán asistir con derecho a voz, pero sin derecho a voto, a las juntas de socios que se celebren durante el período de sus funciones y hasta que rindan su informe.
+Artículo 81. Los integrantes de la junta de vigilancia que no sean socios de la cooperativa, podrán asistir con derecho a voz, pero sin derecho a voto, a las juntas generales de socios que se celebren durante el período de sus funciones y hasta que rindan su informe.
