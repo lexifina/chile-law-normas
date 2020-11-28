@@ -1,2 +1,2 @@
-Artículo 51. Los estatutos de las cooperativas deberán establecer la duración de los delegados en sus cargos, en cuyo caso podrán asistir a todas las juntas que se celebren durante dicho período.
+Artículo 51. Los estatutos de las cooperativas deberán establecer la duración de los delegados en sus cargos, no pudiendo en caso alguno prolongarse por un periodo superior a tres años. Los delegados podrán asistir a todas las juntas que se celebren durante dicho período.
 Sin perjuicio de lo anterior, y salvo que el estatuto disponga otra cosa, cada vez que se cite a una junta general de delegados, deberá convocarse previamente a las asambleas locales para tratar las materias que serán consideradas en la junta.

@@ -1,0 +1,1 @@
+Artículo 156 bis: Las cooperativas de ahorro y crédito podrán constituir o ser socias de otra cooperativa del mismo giro, pudiendo efectuar aportes de capital en ellas, dentro de los límites establecidos en el artículo 17 de la Ley General de Cooperativas.
