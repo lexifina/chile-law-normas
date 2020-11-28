@@ -1,1 +1,1 @@
-Artículo 35. Los asistentes a las juntas generales deberán firmar un registro de asistencia que se llevará para tal efecto, que indicará el nombre del socio, al que se agregará el de su representante, en su caso.
+Artículo 35. Los asistentes a las juntas generales de socios deberán firmar un registro de asistencia que se llevará para tal efecto, que indicará el nombre del socio, al que se agregará el de su representante, en su caso.
