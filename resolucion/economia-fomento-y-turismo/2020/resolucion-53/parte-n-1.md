@@ -1,0 +1,1 @@
+1° Ejecútase el Acuerdo de Consejo N° 3.079, de 2020, que "Deja sin efecto Acuerdos de Consejo N° 2.962 y N° 2.979, ambos de 2017; y Aprueba Normas por las que Deberá Regirse el "Comité de Asignación de Fondos - CAF"".
