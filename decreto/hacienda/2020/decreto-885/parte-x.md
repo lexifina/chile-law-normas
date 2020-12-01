@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 4 de junio de 2020, la renuncia presentada por don Arturo José Tagle Quiroz, RUT N° 8.089.210-1, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa entidad bancaria.
+2.- Nómbrase, a contar del 5 de junio de 2020, a don Sebastián Iglesias Sichel Ramírez, RUT N° 10.273.010-0, como Director del Consejo Directivo del Banco del Estado de Chile y como Presidente de esa entidad bancaria.
+3.- Establézcase que, por razones impostergables de buen servicio, el señor Sichel Ramírez asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
