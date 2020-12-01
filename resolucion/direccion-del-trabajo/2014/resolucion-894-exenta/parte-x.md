@@ -19,6 +19,6 @@ UNIDAD DE DESARROLLO Y PROCESOS
 . Representar al Departamento de Gestión y Desarrollo en los nuevos proyectos e iniciativas que se implementen en la Dirección del Trabajo.
 . Generar propuestas de mejora en el ámbito de la modernización institucional, que apunten al desarrollo de nuevos proyectos del Servicio, generados a partir de distintas fuentes de información y el trabajo directo con los distintos centros de responsabilidad.
 . Desarrollar, implementar y controlar las iniciativas que, en diversos ámbitos, impulse el Departamento de Gestión y Desarrollo.
-3.- Déjese sin efecto la resolución exenta Nº 1.298, de 2013 , de la Sra. Directora del Trabajo, y toda otra instrucción vigente sobre la materia.
+3.- Déjese sin efecto la resolución exenta Nº 1.298, de 2013, de la Sra. Directora del Trabajo, y toda otra instrucción vigente sobre la materia.
 4.- Establécese que esta resolución comenzará a regir a partir de su total tramitación.
 5.- Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el artículo 48 de la ley Nº 19.880.
