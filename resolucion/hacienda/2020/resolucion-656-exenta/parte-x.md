@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación Nº 1, Hugo Juan Huaca Huaca, RUN Nº 14.110.052-1, a contar del 5 de noviembre de 2020, quien se desempeña como profesional grado 8º de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación Nº 2, Jacquelinne Mary Fuentelzar Zeballos, RUN Nº 9.319.780-1, a contar del 5 de noviembre de 2020, quien se desempeña como Técnico grado 10º de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Antofagasta.
+Orden de subrogación Nº 3, Fernando Alonso Sepúlveda Rojas, RUN Nº 15.026.222-4, a contar del 5 de noviembre de 2020, quien se desempeña como Profesional grado 12º de la planta de profesionales en Servicio de Tesorerías.
