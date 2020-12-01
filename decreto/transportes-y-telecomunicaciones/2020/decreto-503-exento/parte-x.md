@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Celular, otorgada a la empresa Claro Chile S.A., RUT Nº 96.799.250-K, con domicilio en Av. El Salto Nº 5450, comuna de Huechuraba, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para eliminar once (11) estaciones base, autorizadas por los decretos exentos N° 425 de 2014 , N° 1.084 y N° 1.166 de 2015 , N° 52 , N° 79 , y N° 312 , todos de 2016, N° 135 , N° 386 , y N° 447 de 2017 , y N° 228 de 2018 , según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
