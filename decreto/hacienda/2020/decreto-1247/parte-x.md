@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 30 de septiembre de 2020 y por el plazo de cinco años, a don Pablo Andrés Alarcón Jaña, RUT N° 10.986.600-8, como juez integrante del Tribunal de Contratación Pública, en conformidad a lo establecido en el artículo 22 de la ley N° 19.886, en calidad de titular.
+2. Determínase que, por razones de buen servicio, el señor Alarcón Jaña asumirá sus funciones a contar de la fecha precedentemente señalada, sin esperar la total tramitación del presente acto administrativo.
+3. Impútese el gasto correspondiente a la Partida 08, Capítulo 07, Programa 01, Subtítulo 24, Ítem 03, Asignación 032 ''Tribunal de Compras Públicas", de la Dirección de Compras y Contratación Pública.
