@@ -1,0 +1,2 @@
+1º Acéptase a contar del día 1 de septiembre de 2020, la renuncia voluntaria presentada por don Ricardo Eduardo Irarrázabal Sánchez, cédula nacional de identidad 9.266.656-5, al cargo de Subsecretario de Minería, en el cual fue designado mediante el decreto supremo Nº 20 de 1 de agosto de 2019, del Ministerio de Minería.
+2º Déjase establecido que don Ricardo Eduardo Irarrázabal Sánchez, no se encuentra sometido a sumario administrativo, ni posee cargos pendientes a la fecha.
