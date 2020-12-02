@@ -1023,3 +1023,26 @@ Además se coordinará
 con otros organismos
 de emergencia para la
 atención de éstas.
+1510 Servicio de atención La atención de llamadas
+de Incidentes de atendidas por personal
+Seguridad Informática. del Equipo de Respuesta
+ante Incidentes de
+Seguridad Informática
+o CSIRT, del Ministerio
+del Interior y
+Seguridad Pública,
+respecto de situaciones
+de seguridad
+informática del
+gobierno y en el país,
+para que dicho
+equipo adopte en
+forma rápida, eficaz
+y ordenada las medidas
+necesarias para
+contener, mitigar y
+contrarrestar las
+emergencias
+relacionadas con
+plataformas
+tecnológicas.
