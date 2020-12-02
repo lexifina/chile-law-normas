@@ -1,0 +1,2 @@
+1. Renuévase la designación como director de la Empresa Nacional del Petróleo, a don José Luis Mardones Santander, por un período de cuatro años, a contar del 2 de abril de 2020.
+2. Déjase presente que la designación renovada en el numeral anterior del presente decreto supremo, por razones de buen servicio, asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
