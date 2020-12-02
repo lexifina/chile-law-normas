@@ -1,0 +1,1 @@
+Acéptase, a contar del día 4 de mayo de 2020, la renuncia voluntaria presentada por doña Susana María Tonda Mitri, RUN N° 5.500.244-4, al cargo de Directora Nacional del Servicio Nacional de Menores, grado 2° de la EUS de ese Servicio.
