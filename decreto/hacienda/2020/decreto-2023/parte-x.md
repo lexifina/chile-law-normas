@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 20 de noviembre de 2020, la renuncia voluntaria presentada por el Sr. José Francisco Moreno Guzmán, RUT N° 13.241.766-0, a su cargo de Subsecretario de Hacienda, del Escalafón Autoridades de Gobierno, grado C de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda.
+2.- Señálase que la persona antes citada no se encuentra sometida a sumario administrativo.
