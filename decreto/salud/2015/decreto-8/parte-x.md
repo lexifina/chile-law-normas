@@ -1,22 +1,17 @@
 1º.- Constitúyase una Comisión Asesora para la Revisión y Actualización del Reglamento Sanitario de los Alimentos, aprobado por decreto supremo Nº 977, de 1996, del Ministerio de Salud, la que tendrá el carácter de asesor de este Ministerio en la evaluación, formulación y actualización de la normativa sanitaria en materia de alimentos.
-2º.- La Comisión Asesora para la Revisión y Actualización del Reglamento Sanitario de los Alimentos, en adelante "la comisión asesora o comité asesor", estará integrada por representantes de las siguientes Instituciones u organizaciones:
-a) Del Departamento de Alimentos y Nutrición del Ministerio de Salud: su Jefe/a, quien lo presidirá; un/a Secretario/a Ejecutivo/a y 2 profesionales, uno del área de Inocuidad y otro del área de Nutrición, designados por la jefatura del mismo Departamento.
-b) Un/a abogado/a de la División Jurídica del Ministerio de Salud, designado(a) por la jefatura de dicha División.
-c) Un/a representante de la SEREMI de Salud de la Región Metropolitana, designado por su Secretario Regional Ministerial.
-d) Un/a representante de la SEREMI de Salud de la Región de Valparaíso, designado por su Secretario Regional Ministerial.
-e) Un/a representante del Instituto de Salud Pública de Chile, designado por su Director.
-f) Un/a representante del Servicio Nacional del Consumidor, designado por su Director.
-g) Dos representantes de las Universidades pertenecientes al Consejo de Rectores, designados por su Presidente.
-h) Un/a representante del Instituto de Nutrición y Tecnología de los Alimentos, designado por su Director.
-i) Tres representantes de la Sociedad de Fomento Fabril: Uno, en representación institucional, y dos en representación de sus asociaciones gremiales, designados por su Presidente.
-j) Un/a representante de la Corporación Nacional de Consumidores y Usuarios (CONADECUS) y un/a representante de la Organización de Consumidores y Usuarios de Chile (ODECU), ambos designados por sus respectivos Presidentes.
-k) Un/a representante de la Confederación Gremial Nacional Unida de la Mediana, Pequeña, Microempresa, Servicios y Artesanado de Chile (CONUPIA), designado por su Presidente.
-l) Un/a representante de la Asociación de Supermercados de Chile, designado por su Presidente.
-m) Un/a representante de la Agencia Chilena para la Calidad e Inocuidad de los Alimentos, designado por su Director.
-n) Un/a representante del Servicio Agrícola y Ganadero, designado por su Director.
-o) Un/a representante de la Dirección de Asuntos Económicos Bilaterales, DIRECON, del Ministerio de Relaciones Exteriores, designado por su Director.
-p) Un/a representante de la Sociedad Chilena de Microbiología e Higiene de los Alimentos, designado por su Presidente.
-q) Un/a representante de la Sociedad Chilena de Nutrición, designado por su Presidente.
+2º.- La Comisión Asesora para la Revisión y Actualización del Reglamento Sanitario de los Alimentos, en adelante "La comisión asesora" o "comité asesor", estará integrado por representantes de los siguientes estamentos, instituciones u organizaciones:
+a) Del Departamento de Alimentos y Nutrición del Ministerio de Salud: su Jefe/a, quien lo presidirá; un/a Secretario/a Ejecutivo/a y dos profesionales, uno del área de Inocuidad y otro del área de Nutrición, designados por la jefatura del mismo Departamento.
+b) Un representante de la Subsecretaría de Economía y Empresas de Menor Tamaño, del Ministerio de Economía, Fomento y Turismo, designado por su Subsecretario/a.
+c) Dos representantes de las universidades pertenecientes al Consejo de Rectores, designados por su Presidente.
+d) Dos representantes de la Sociedad de Fomento Fabril, designados por su Presidente.
+e) Un representante de la Confederación Nacional de la Pequeña y Mediana Empresa de Chile (Conapyme), designado por su Presidente.
+f) Un representante de la Asociación de Supermercados de Chile, designado por su Presidente.
+g) Un representante de la Corporación Nacional de Consumidores y Usuarios (Conadecus), designado por su Presidente.
+h) Un representante de la Organización de Consumidores y Usuarios de Chile (Odecu), designado por su Presidente.
+i) Un representante de la Agencia Chilena para la Calidad e Inocuidad de los Alimentos, designado por su Secretario/a Ejecutivo/a.
+j) Un representante del Servicio Agrícola y Ganadero, designado por su Director/a.
+k) Un representante de la Subsecretaría de Relaciones Económicas Internacionales, del Ministerio de Relaciones Exteriores, designado por su Subsecretario/a.
+l) Un representante de la Corporación de Fomento de la Producción (Corfo), designado por su Vicepresidente Ejecutivo.
 3º.- Para lograr continuidad en el trabajo desarrollado por el presente comité, cada Institución u organismo nombrará un representante titular y, en ausencia de éste, otro que lo reemplace. Estas designaciones se notificarán por escrito al Secretario Ejecutivo del referido comité.
 La inasistencia del representante, titular o reemplazante, a tres o más reuniones consecutivas del comité, será motivo para solicitar al organismo representado la designación de otros representantes.
 4º.- Las funciones del Comité Asesor serán las siguientes:
@@ -29,5 +24,5 @@ a) Protección de la salud de los consumidores, considerando la existencia de gr
 b) Enfoque preventivo y precautorio.
 c) Considerar la factibilidad técnica y de control.
 d) Considerar aspectos comerciales y económicos, especialmente los compromisos internacionales adquiridos por Chile.
-f) Privilegiar el consenso para la recomendación de las modificaciones al Reglamento Sanitario de los Alimentos.
+f) Uso de lenguaje claro en la redacción de las modificaciones al reglamento, conforme a los lineamientos del Consejo para la Transparencia.
 7º.- El funcionamiento y los procedimientos operativos de este comité asesor se fijarán mediante una resolución del Ministro de Salud que se publicará en su página web institucional (www.minsal.cl).
