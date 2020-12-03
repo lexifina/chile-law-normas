@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 20 de octubre de 2019, por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Ejecutivo del Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala, de primer nivel jerárquico.
