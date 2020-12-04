@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 3 de noviembre de 2020, la renuncia voluntaria presentada a su cargo de Subsecretario de Economía y Empresas de Menor Tamaño, grado C de la Escala única de Sueldos de la Subsecretaría de Economía y Empresas de Menor Tamaño, por don Viviano Esteban Carrasco Zambrano, RUN Nº 10.616.847-4.
