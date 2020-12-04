@@ -1,8 +1,0 @@
-FIJA NUEVO ORDEN DE SUBROGACIÓN DE LA SECRETARÍA REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE LOS LAGOS
-Núm. 400 exento.- Santiago, 31 de agosto de 2018.
-Visto:
-Lo dispuesto en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley Nº 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y en las resoluciones Nº 1.600 de 2008 y Nº 10 de 2017, de la Contraloría General de la República.
-Considerando:
-1. Que, atendido el oficio Ord. Nº 00982, de fecha 29 de agosto de 2018, de don Harry Jürgensen Caesar, Intendente de la Región de Los Lagos, mediante el cual remite terna propuesta para el orden de subrogancia del cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo para dicha región.
-2. Que, dada la facultad contemplada en el artículo 81 del Estatuto Administrativo, y en el artículo 1º, Capítulo I, Nº 22, del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que permite a la autoridad determinar el orden de subrogación en los casos de cargos de exclusiva confianza.
-Decreto:
