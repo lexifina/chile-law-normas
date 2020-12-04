@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE EXPROPIACIÓN EN LA REGIÓN DE VALPARAÍSO DEL INMUEBLE UBICADO EN LA COMUNA DE VALPARAÍSO, DESTINADO A LA EJECUCIÓN DE SOLUCIONES HABITACIONALES PARA LAS FAMILIAS DEL CAMPAMENTO PAMPA ILUSIÓN, VALPARAÍSO
+Santiago, 27 de noviembre de 2020.- Hoy se decretó lo que sigue:
+Núm. 73 exento.
+Visto:
+El artículo 51 de la ley N° 16.391 ; el N° 1.9 de la parte I del artículo 1° del DS N° 153 (V. y U.), de 1983; el certificado N° 18 de 17 de julio de 2020, que Informa Favorablemente la Expropiación, del Jefe del Departamento de Desarrollo Urbano e Infraestructura (S) de la Secretaría Regional Ministerial de Vivienda y Urbanismo de Valparaíso; el certificado de impacto urbano N° 22 de 31 de julio de 2018, de la Jefa del Departamento de Desarrollo Urbano e Infraestructura (S) de la Secretaría Regional Ministerial de Vivienda y Urbanismo de Valparaíso por el cual se informan las normas urbanísticas aplicables al terreno y la concordancia del destino del terreno propuesto con el Instrumento de Planificación Territorial vigente materia del presente decreto; el oficio N° 4707 de 27 de agosto de 2020, del Director Serviu Región de Valparaíso y el oficio N° 214 de 28 de septiembre de 2020, de Jefe de la División Técnica de Estudio y Fomento Habitacional.
+Decreto:
