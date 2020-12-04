@@ -1,0 +1,2 @@
+1°.- Acéptase la renuncia voluntaria presentada por doña María Patricia Mackenney Schmauk, cédula de identidad N° 6.213.672-3, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Magallanes y la Antártica Chilena, a contar del día 20 de agosto de 2020.
+2°.- Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
