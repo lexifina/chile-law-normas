@@ -1,0 +1,2 @@
+1. Renuévase, a la señora María Isabel Constanza Burr Fabres, cédula nacional de identidad Nº 5.891.220-4, en el cargo de Consejera del Consejo Superior de la Hípica Nacional, quien además lo presidirá, en representación del Presidente de la República, a contar del 5 de mayo de 2020 y por el período de dos años.
+2. Determínase que, por razones impostergables de buen servicio, este nombramiento regirá a contar desde la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
