@@ -1,0 +1,3 @@
+1º.- Delégase en el Subsecretario de Servicios Sociales, la facultad de suscribir, bajo la fórmula "Por orden de la Ministra de Desarrollo Social y Familia", los actos administrativos que resuelvan los recursos de reclamación establecidos en el inciso segundo del artículo 8º de la ley Nº 20.249.
+2º.- La presente resolución comenzará a regir una vez que se encuentre totalmente tramitada.
+3º.- Remítase copia digitalizada del presente acto administrativo al Gabinete de la Ministra de Desarrollo Social y Familia, al Gabinete del Subsecretario de Servicios Sociales, a la Unidad de Coordinación de Asuntos Indígenas, a la Fiscalía y copia impresa a la Oficina de Partes.
