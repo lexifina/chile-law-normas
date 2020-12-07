@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR RUTAS QUE SEÑALA EN LOS DÍAS Y HORARIOS QUE INDICA
+Núm. 1.814 exenta.- Valparaíso, 4 de diciembre de 2020.
+Visto:
+Lo dispuesto en la ley Nº 18.059; en los artículos 107 y 113 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley 18.290, de Tránsito; la resolución Nº 59, de 1985, y la resolución Nº 39, de 1992, ambas del Ministerio de Transportes y Telecomunicaciones; Ord. Nº 231, de 3 de diciembre de 2020, de la Subsecretaría de Obras Públicas del Ministerio de Obras Públicas; la resolución Nº 7, de 2019, de la Contraloría General de la República; y demás normativa aplicable.
+Considerando:
+1. Que, mediante Ord. Nº 231, de 3 de diciembre de 2020, del Subsecretario de Obras Públicas, se solicita autorización a esta Secretaría Regional para realizar cortes y desvíos para el tránsito de vehículos en la Ruta 68, en las fechas y horarios que indica, con motivo de la celebración de la Inmaculada Concepción 2020, "Peregrinación de Lo Vásquez" en señalada ruta; todo ello en el marco del plan de contingencia, que considera restricciones de movilidad por la pandemia de Covid-19. Adicionalmente, se solicita aplicar restricción de circulación de buses y camiones en las cuestas que indica.
+2. Que, resulta conveniente otorgar las mayores condiciones de seguridad posibles, en el marco del plan de contingencia aludido, en especial, por las restricciones derivadas por la pandemia de Covid-19.
+3. Que, asimismo, resulta necesario evitar que los vehículos pesados se incorporen a la denominada Cuesta Zapata (G-910-F), debido al impacto que los mismos pueden provocar en los niveles de congestión de dichas vías.
+4. Que, por lo expuesto, existe una causa justificada en los términos del artículo 113 del DFL Nº 1, de 2007, citado en el Visto, para disponer las medidas que se establecen en el resuelvo del presente acto administrativo.
+Resuelvo:
