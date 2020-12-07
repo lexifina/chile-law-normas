@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 46, DE 1993, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES, QUE FIJA CARACTERÍSTICAS DE TAXÍMETRO QUE INDICA Y DE SU FUNCIONAMIENTO
+Núm. 2.372 exenta.- Santiago, 21 de octubre de 2020.
+Visto:
+Lo dispuesto en la ley Nº 18.696, del Ministerio de Hacienda, que modifica el artículo 6º de la ley Nº 18.502, autoriza importación de vehículos que señala y establece normas sobre transporte de pasajeros; en la ley Nº 19.040, que establece normas para adquisición por el fisco de vehículos que indica y otras disposiciones relativas a la locomoción colectiva de pasajeros; en el artículo 79º del decreto supremo Nº 212, de 1992, que aprueba el reglamento de los servicios nacionales de transporte público de pasajeros; en la resolución Nº 46, de 1993, que fija características de taxímetro que indica y de su funcionamiento; todos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; en la resolución Nº 7, de 2019, de la Contraloría General de la República que Fija Normas sobre Exención de Trámite de Toma de Razón; y demás normativa que resulte aplicable.
+Considerando:
+La necesidad de resguardar la información confidencial de los fabricantes o proveedores interesados en acreditar ante el Ministerio de Transportes y Telecomunicaciones, el cumplimiento de los requisitos establecidos en la normativa vigente de un determinado tipo o modelo de taxímetro, a que se refiere el artículo 79º del decreto supremo Nº 212, de 1992, citado en el visto.
+Resuelvo:
