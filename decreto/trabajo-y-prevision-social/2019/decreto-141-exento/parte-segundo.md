@@ -6,10 +6,9 @@ I. Región Metropolitana, cuyo orden de subrogación será el siguiente:
 4) Director(a) Regional de la Dirección del Trabajo Regional Oriente
 5) Director(a) Regional de la Dirección del Trabajo Regional Poniente.
 II. Región del Libertador General Bernardo O'Higgins, cuyo orden de subrogación será el siguiente:
-1) Director(a) Regional del Servicio Nacional de Capacitación y Empleo
-2) Director(a) Regional del Instituto de Seguridad Laboral
-3) Director(a) Regional de la Dirección del Trabajo
-4) Director(a) Regional del Instituto de Previsión Social.
+1) Director Regional del Trabajo.
+2) Director Regional del Instituto de Seguridad Laboral.
+3) Director Regional del Servicio Nacional de Capacitación y Empleo.
 III. Región del Maule, cuyo orden de subrogación será el siguiente:
 1) Director(a) Regional del Trabajo
 2) Director(a) Regional del Instituto de Seguridad Laboral
