@@ -1,0 +1,5 @@
+1°. Iníciese el proceso de revisión de las Normas de Emisión aplicables a vehículos motorizados pesados, establecidas mediante decreto supremo N° 55, de 1994, del Ministerio de Transportes y Telecomunicaciones .
+2°. Fórmese un expediente para la tramitación del proceso de elaboración de la referida norma.
+3°. Créese un Comité Operativo que intervenga en la dictación de la norma.
+4°. Fíjese como plazo límite para la recepción de antecedentes sobre los contaminantes a normar, tres meses contados desde la publicación de esta resolución en el Diario Oficial. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente, en las Secretarías Regionales Ministeriales del Medio Ambiente, o bien, enviarse en formato digital a la casilla electrónica normavehiculospesados@mma.gob.cl, habilitada para tales efectos.
+5°. Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio.
