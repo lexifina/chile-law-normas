@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Comité sobre Cambio Climático, a través de su Presidente/a, podrá invitar a representantes de instituciones académicas, organismos públicos y privados, organizaciones no gubernamentales y de la sociedad civil, cuya participación o colaboración se estime conveniente para su buen funcionamiento, los cuales participarán sólo con derecho a voz.
