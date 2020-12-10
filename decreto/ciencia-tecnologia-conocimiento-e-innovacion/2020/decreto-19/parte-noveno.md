@@ -1,0 +1,1 @@
+Artículo noveno: Las decisiones del Comité se adoptarán a través del consenso. Cuando ello no sea posible, las decisiones se adoptarán por mayoría absoluta. En caso de empate, dirimirá quien presida la sesión.
