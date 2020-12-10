@@ -1,0 +1,1 @@
+Artículo duodécimo: El Comité desarrollará sus funciones hasta diciembre de 2022 contados desde la publicación del presente acto administrativo. Lo anterior sin perjuicio que el Ministerio pueda evaluar su continuación con posterioridad a esta fecha; para tal efecto, deberá emitir el acto administrativo correspondiente, fijando un nuevo período.
