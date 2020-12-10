@@ -1,1 +1,0 @@
-Primero: Prohíbase el funcionamiento de pubs, discotecas, cines, teatros, restaurantes y eventos deportivos independientes que congreguen público, en todo el territorio de la Región del Libertador General Bernardo O'Higgins, a contar de las 00:00 horas del día 20 de marzo de 2020.
