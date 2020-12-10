@@ -1,5 +1,0 @@
-1. Prohíbase en la Región del Libertador General Bernardo O'Higgins todos los eventos públicos o privados que tengan una convocatoria superior a las 500 personas, ya sea que se realicen en un recinto cerrado o al aire libre.
-2. Fiscalícese por funcionarios de la Secretaría Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins el efectivo cumplimiento de la medida extraordinaria resuelta precedentemente.
-3. El incumplimiento a la medida extraordinaria establecida precedentemente será sancionado de conformidad a lo dispuesto en el Libro X del Código Sanitario, previa sustanciación del respectivo sumario sanitario.
-4. Infórmese a la población de la Región del Libertador General Bernardo O'Higgins de la presente medida a través de los medios de comunicación masiva.
-5. La vigencia de la medida extraordinaria establecida en el presente acto administrativo se extenderá hasta el día 31 de diciembre del año 2020, sin perjuicio de ponerle término anticipado o prorrogarla si las condiciones así lo permiten o ameritan.
