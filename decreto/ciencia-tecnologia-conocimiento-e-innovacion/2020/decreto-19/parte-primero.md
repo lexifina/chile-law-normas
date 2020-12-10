@@ -1,0 +1,1 @@
+Artículo primero: Créase el "Comité Asesor Ministerial Científico sobre Cambio Climático", en adelante e indistintamente "el Comité", cuya función es asesorar y apoyar al Ministro o Ministra en materias sobre cambio climático.
