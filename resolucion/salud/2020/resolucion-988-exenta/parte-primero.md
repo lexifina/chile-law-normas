@@ -1,1 +1,0 @@
-Primero: Establézcase la medida de limitar la cantidad de asistentes a todo tipo de actividades, ceremonias o ritos religiosos en espacios abiertos o cerrados, en la Región del Libertador General Bernardo O'Higgins, hasta aquella cantidad que permita mantener una distancia de un metro y medio entre personas.
