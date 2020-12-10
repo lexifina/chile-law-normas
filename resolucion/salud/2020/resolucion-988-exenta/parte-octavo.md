@@ -1,1 +1,0 @@
-Octavo: Requiérase el auxilio de la fuerza pública, de conformidad con lo dispuesto en el artículo 8° del Código Sanitario y en el decreto supremo N° 104/2020 del Ministerio del Interior y Seguridad Pública, para el debido cumplimiento de lo resuelto precedentemente, con las facultades de entrada y registro de inmuebles, en caso de ser necesario.
