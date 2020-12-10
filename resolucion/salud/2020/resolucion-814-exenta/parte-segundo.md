@@ -1,1 +1,0 @@
-Segundo: Fiscalícese por funcionarios de la Secretaría Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins el efectivo cumplimiento de la medida resuelta precedentemente.
