@@ -1,6 +1,0 @@
-1. Suspéndase las clases por el término de dos semanas contadas desde el día de hoy, 16 de marzo de 2020, en establecimientos educacionales de los niveles preescolar o parvularia, básica y secundaria o media del sector municipal, particular subvencionado y particular pagado, de la Región del Libertador General Bernardo O'Higgins.
-2. Fiscalícese por funcionarios de la Secretaría Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins el efectivo cumplimiento de la medida extraordinaria resuelta precedentemente.
-3. El incumplimiento a la medida extraordinaria establecida precedentemente será sancionado de conformidad a lo dispuesto en el Libro X del Código Sanitario, previa sustanciación del respectivo sumario sanitario.
-4. Infórmese a la población de la Región del Libertador General Bernardo O'Higgins de la presente medida a través de los medios de comunicación masiva.
-5. Déjase establecido que, por razones indispensables de buen servicio y en atención a la naturaleza de la medida establecida, esta comenzará regir el día 16 de marzo de 2020, sin esperar la total tramitación de la misma.
-6. La vigencia de la medida extraordinaria establecida en el presente acto administrativo se extenderá por el término del día 16 de marzo hasta el día 29 de marzo de 2020, sin perjuicio de prorrogarla si las condiciones así lo ameritan.
