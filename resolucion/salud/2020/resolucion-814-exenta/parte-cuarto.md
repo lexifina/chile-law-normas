@@ -1,1 +1,0 @@
-Quinto: La vigencia de la medida establecida en el presente acto administrativo se extenderá hasta el 31 de diciembre del año 2020 sin perjuicio de poner término anticipado o de prorrogarla en caso que las condiciones sanitarias que la motivaron cesen o se mantengan.
