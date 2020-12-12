@@ -1,1 +1,0 @@
-Determínase que, las cantidades mínimas necesarias de patrocinantes de candidaturas independientes para las elecciones de Convencionales Constituyentes que se celebrarán el 11 de abril de 2021, son las cantidades que se indican en el anexo que se entiende parte integrante de la presente resolución.
