@@ -1,0 +1,2 @@
+1. Determínase que las cantidades mínimas necesarias de patrocinios de candidaturas independientes para las elecciones de Convencionales Constituyentes que se celebrarán el 11 de abril de 2021, son las que se indican en el anexo que se entiende parte integrante de la presente resolución.
+2. Déjase sin efecto la resolución O N° 596 del Servicio Electoral , publicada en el Diario Oficial el pasado 1 de diciembre de 2020.
