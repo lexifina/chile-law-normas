@@ -1,0 +1,1 @@
+Sexto: Téngase presente que la presente resolución entrará en vigencia sin esperar su publicación en el Diario Oficial, en razón de la urgencia requerida para adoptar las medidas necesarias a fin de hacer frente los riesgos asociados al evento multiamenaza "Eclipse Solar 2020".
