@@ -1,0 +1,1 @@
+Cuarto: Téngase presente, que los lugares o sectores establecidos previamente, podrán ser modificados dependiendo de las condiciones climáticas u otra circunstancia que amerite tal medida, lo que será analizado y definido por la patrulla desplegada, en conjunto con el personal de salud.
