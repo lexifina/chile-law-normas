@@ -1,8 +1,0 @@
-1. Modifícase el resuelvo Nº 2 de la resolución exenta Nº 1.856 de 29 de septiembre de 2020 , en el sentido de exceptuar de la cuarentena obligatoria de 14 días dispuesta en el punto anterior a los siguientes casos:
-a) A las personas residentes que ingresen a la Región de Magallanes y la Antártica Chilena o se desplacen entre provincias, presentando un examen de RT-PCR negativo para Covid 19, tomado con un plazo no superior a 72 horas previas a su ingreso o desplazamiento.
-b) A las personas residentes que ingresen a la Región de Magallanes y la Antártica Chilena o se desplacen entre provincias, e inicien su cuarentena de 14 días, en caso de realizarse el examen de RT-PCR para Covid 19 con resultado negativo, se pondrá término al periodo de aislamiento señalado a la fecha de notificación del resultado.
-c) A las personas residentes que se desplacen entre provincias, presentando un examen de antígeno negativo para Covid 19.
-d) A las personas residentes que se desplacen entre provincias e inicien su cuarentena de 14 días, en caso de realizarse el examen antígeno para Covid 19 con resultado negativo se pondrá término a su aislamiento.
-2. Infórmese que, de conformidad con lo establecido en el DS Nº 104 del Ministerio del Interior y Seguridad Pública, de fecha 18 de marzo de 2020 , que dispuso el actual Estado de Catástrofe, remítase copia de la presente resolución al Jefe de la Defensa Nacional de la Región de Magallanes y la Antártica Chilena, para los fines pertinentes, dentro de la esfera de su competencia.
-3. En lo no modificado por el presente acto administrativo, rija íntegramente la resolución exenta Nº 1.856 de 29 de septiembre de 2020.
-4. La presente resolución entrará en vigencia una vez publicada en el Diario Oficial.
