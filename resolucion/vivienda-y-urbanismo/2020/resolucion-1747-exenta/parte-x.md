@@ -1,0 +1,6 @@
+1. Declárase que los montos omitidos en el cuadro incorporado en el resuelvo 26 de la resolución exenta Nº 1.636 (V. y U.), de 2019 , en su texto modificado por la resolución exenta Nº 618 (V. y U.), de 2020 , por región y tipología son los que se indican a continuación:
+.
+2. Apruébase la modificación a los montos incorporados en las nóminas de seleccionados para el otorgamiento de subsidios habitacionales correspondientes al cierre de postulación del Llamado en Condiciones Especiales de 2019, del Programa de Habitabilidad Rural en su Título II, Modalidades Vivienda Nueva, regulado mediante resolución exenta Nº 1.636 (V. y U.), de 2019, aprobadas por resolución exenta Nº 618 (V. y U.), de 2020, las que en versión corregida se adjuntan a la presente resolución, y se entienden formar parte integrante de esta.
+3. Declárase que los montos omitidos en el cuadro incorporado en resuelvo 26 de la resolución exenta Nº 1.636 (V. y U.), de 2019, por región y tipología son los que se indican a continuación:
+.
+4. Impútese el monto total de 6.176,8 Unidades de Fomento, correspondiente a la diferencia de recursos omitida en la primera selección de las familias, a los recursos destinados en la resolución exenta Nº 41 (V. y U.), de 2020, y sus modificaciones, al Programa de Habitabilidad Rural correspondiente al año 2020.
