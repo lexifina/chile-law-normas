@@ -1,0 +1,2 @@
+1°.- Apruébase el siguiente programa de expropiaciones para el año 2020 en la Región del Libertador General Bernardo O'Higgins, según plano de Expropiación Lotes 1 y 2, comuna de Rancagua, elaborado por el Serviu de esa región a escala 1:1000; para la adquisición de los siguientes lotes, necesarios para gestionar la construcción del proyecto habitacional Los Paltos:
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Rancagua.
