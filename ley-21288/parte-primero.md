@@ -1,0 +1,1 @@
+Artículo primero.- Se contabilizarán con cargo al Fondo aquellas leyes y medidas administrativas que autoricen gastos o menores ingresos fiscales en iniciativas relacionadas con el objeto del Fondo y que hubieren entrado en vigencia o surtido sus efectos entre el 10 de junio de 2020 y la fecha de publicación de esta ley.
