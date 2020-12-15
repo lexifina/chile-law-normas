@@ -20,7 +20,7 @@ Color Blanco
 I.N.R.V.M. JGTL.81-4
 Patente JGTL-81
 3.- Fiscalía Regional
-Vehículo Camioneta
+Veh�culo Camioneta
 Marca Chevrolet
 Modelo D-MAX 2.5
 Año 2017
