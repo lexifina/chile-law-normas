@@ -1,1 +1,0 @@
-Por resolución exenta No. 1.545, de fecha 15 de Junio de 1988, del Subsecretario de Educación Pública, se modificaron las normas de evaluación promoción y titulación del Centro de Formación Técnica ESANE del Norte, de Antofagasta, las que podrán aplicarse a contar del año 1988.
