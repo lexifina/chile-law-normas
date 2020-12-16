@@ -1,0 +1,1 @@
+Artículo cuarto: Las tarifas que se fijan a través del presente decreto se aplicarán hasta la entrada en vigencia del siguiente decreto que fije las tarifas de acceso abierto a que se refiere el inciso cuarto del artículo 79º de la Ley General de Servicios Eléctricos.
