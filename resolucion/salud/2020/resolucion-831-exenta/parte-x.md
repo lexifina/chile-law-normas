@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
 a. Región de Ñuble
 i. La comuna de Coihueco.
 b. Región de la Araucanía
@@ -89,8 +89,7 @@ i. Toda la región.
 d. Región de Magallanes y de la Antártica Chilena
 i. La zona urbana de la comuna de Punta Arenas
 ii. La ciudad de Puerto Williams.
-8. Dispóngase que la medida señalada en el numeral 4 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud regirá entre las 20:00 horas y las 05:00 horas para la Región de Magallanes y de la Antártica Chilena.
-Esta medida tendrá el carácter de indefinida y comenzará a regir desde el día 2 de octubre de 2020.
+8. Derogado.
 9. Reemplázase, en el numeral 43 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, la expresión "30 de septiembre" por "1º de diciembre".
 10. Reitérase la disposición de traslado a lugares especialmente habilitados para el cumplimiento de medidas de aislamiento a:
 a. Personas que hayan infringido las medidas de cuarentena que les hayan sido dispuestas.
