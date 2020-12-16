@@ -1,0 +1,2 @@
+Anótese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Enrique Paris Mancilla, Ministro de Salud.- Ignacio Briones Rojas, Ministro de Hacienda.
+Transcribo para su conocimiento decreto exento N° 70, de 03 de noviembre de 2020.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de la División Jurídica, Ministerio de Salud.
