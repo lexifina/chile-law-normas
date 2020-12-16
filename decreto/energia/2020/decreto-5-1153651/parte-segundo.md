@@ -1,0 +1,1 @@
+Artículo segundo: En la determinación de las tarifas por parte del Coordinador, éste deberá considerar lo dispuesto en el presente decreto y en la resolución exenta Nº 74, de 2020, de la Comisión Nacional de Energía.

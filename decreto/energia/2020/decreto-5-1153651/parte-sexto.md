@@ -1,0 +1,1 @@
+Artículo sexto: Los valores base aplicados por el Coordinador y la determinación de las respectivas tarifas, deberán ser establecidas conforme al valor de la Unidad de Fomento correspondiente al día en que el Coordinador determine su respectivo monto.
