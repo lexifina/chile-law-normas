@@ -1,0 +1,1 @@
+Artículo tercero: Los propietarios, arrendatarios, usufructuarios, o quienes exploten a cualquier título, según corresponda, las instalaciones de transmisión sometidas a acceso abierto, no podrán realizar ningún cobro adicional a las tarifas que en virtud del presente decreto determine el Coordinador.
