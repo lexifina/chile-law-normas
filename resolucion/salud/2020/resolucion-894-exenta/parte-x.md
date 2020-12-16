@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
 a. Región Metropolitana de Santiago
 i. La comuna de Isla de Maipo
 ii. La comuna de Padre Hurtado
@@ -55,7 +55,7 @@ i. La zona urbana de la comuna de Punta Arenas
 ii. La ciudad de Puerto Williams.
 8. Dispóngase la prohibición de funcionamiento de cementerios los días 31 de octubre de 2020 y 1º de noviembre de 2020.
 Exceptúase de la prohibición antedicha las inhumaciones e incineraciones de cadáveres, así como cualquier otra actividad cuyas consecuencias sanitarias la hagan impostergable.
-9. Dispóngase que la medida señalada en el numeral 8 de la resolución exenta N° 831, de 2020, regirá sólo para las localidades de la Región de Magallanes y de la Antártica Chilena que se encuentren en el "Paso 1: Cuarentena", a contar del día 26 de octubre de 2020 y tendrá el carácter de indefinida.
+9. Derogado.
 10. Reitérase la disposición de traslado a lugares especialmente habilitados para el cumplimiento de medidas de aislamiento a:
 a. Personas que hayan infringido las medidas de cuarentena que les hayan sido dispuestas.
 b. Personas que no puedan cumplir con las medidas de cuarentena que les hayan sido dispuestas.
