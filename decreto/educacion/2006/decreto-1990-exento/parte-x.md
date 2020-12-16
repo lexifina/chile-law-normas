@@ -1,1 +1,0 @@
-Por decreto exento Nº 1.990, de fecha 4 de diciembre de 2006 del Ministerio de Educación, se reemplaza a contar de agosto del año 2006, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Escuela Superior de Administración de Negocios del Norte-ESANE del Norte, que fueran aprobadas por decreto exento de Educación Nº 256 del 6 de julio de 2000.
