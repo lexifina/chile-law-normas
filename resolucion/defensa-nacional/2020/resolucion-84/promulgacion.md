@@ -1,0 +1,1 @@
+Valparaíso, 3 de diciembre de 2020.- Por orden del Sr. Director General, Zvonimir Yuras Cárdenas, Capitán de Navío LT, Subdirector Subrogante.- Cristián Pfeifer Rojas, Capitán de Navío JT, Jefe Departamento Jurídico.
