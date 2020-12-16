@@ -1,0 +1,9 @@
+1. Que, se rectifica el visto t) de la Res. Nº 981, de fecha 20.11.2020 , de la Seremi Minvu O'Higgins en aquella parte que señala "00216 de fecha 20.11.2020" por "00261 de fecha 20.11.2020".
+2. Modifíquese, la Res. Ex. Nº 981, de fecha 20 de noviembre de 2020, en su resuelvo Nº 1 debiendo decir:
+Llámese a postulación a los Condominios de Viviendas Sociales emplazados en conjuntos habitacionales de las comunas de Rancagua y San Fernando de la Región del Libertador General Bernardo O'Higgins, que cuenten con intervenciones parciales previas, en el marco de los llamados a postulación del Ministerio de Vivienda y Urbanismo, destinados a la atención de condominios sociales, a fin de mantener la homogeneidad de las intervenciones.
+Para el otorgamiento de subsidios del Programa de Protección del Patrimonio Familiar correspondientes al Título I: Equipamiento Comunitario y/o Mejoramiento del Entorno, destinados a reparar, mantener y/o mejorar el equipamiento comunitario y las áreas comunes de la copropiedad; y al Título II Mejoramiento de la Vivienda, letras b.4) y b.5) del artículo 5º del DS Nº 255 (V. y U.), de 2006, destinados al desarrollo de proyectos de Mejoramiento de Bienes Comunes Edificados y Obras de Innovaciones de Eficiencia Energética y Acondicionamiento Térmico.
+3. Modifíquese, el plazo para ingreso de proyectos a calificación (factibilidad Serviu) indicado en la tabla del resuelvo Nº 8 de la Res. Ex. Nº 981, de fecha 20 de noviembre de 2020, debiendo decir:
+.
+4. Modifíquese, la tabla de los factores de prelación incluida en el resuelvo Nº 17 de la Res. Ex. Nº 981, de fecha 20 de 2020, por la siguiente:
+.
+5. Establézcase que la Res. Ex. Nº 981, de esta Seremi Minvu, de fecha 20 de noviembre de 2020, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución exenta.
