@@ -1,0 +1,3 @@
+1. Reemplázase, en el inciso tercero del Resuelvo 4. de la resolución exenta N° 1.140 (V. y U.), de fecha 27 de julio de 2020 , la fecha "9 de diciembre de 2020" por "17 de diciembre de 2020".
+2. Reemplázase, en el resuelvo 2. de la resolución exenta N° 1.667 (V. y U.), de fecha 19 de noviembre de 2020 , las fecha "9 de diciembre de 2020" por "17 de diciembre" y convalídase lo actuado por los postulantes entre el día 9 de diciembre de 2020 y el día anterior a la publicación en el Diario Oficial de la presente resolución.
+3. Establécese que las resoluciones exentas N° 1.140 y N°1.667, ambas de Vivienda y Urbanismo, del año 2020, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
