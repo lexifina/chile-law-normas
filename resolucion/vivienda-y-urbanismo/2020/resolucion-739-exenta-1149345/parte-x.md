@@ -14,4 +14,4 @@ Araucanía 116.033,58
 Los Lagos 109.395,00
 Total 1.638.795,69
 Cada región debe considerar que las asignaciones directas de subsidio que pudieren efectuar ante situaciones de urgente necesidad habitacional, con antelación a la selección correspondiente al llamado regional, implicará una disminución en el monto de recursos disponibles, debiendo descontarse del programa de subsidios indicado en el cuadro precedente. En todo caso, las asignaciones directas regionales deberán ceñirse a las condiciones indicadas en la circular Nº 22 (V. y U.), de 2019.
-4. Las selecciones correspondientes a los llamados especiales autorizados por la presente resolución, deberán efectuarse a más tardar hasta el último día hábil del mes de octubre de 2020.
+4. Las selecciones correspondientes a los llamados especiales autorizados por la presente resolución, deberán efectuarse a más tardar el 11 de diciembre de 2020, a excepción de la selección de la Región Metropolitana, que deberá efectuarse a más tardar el 23 de diciembre de 2020.
