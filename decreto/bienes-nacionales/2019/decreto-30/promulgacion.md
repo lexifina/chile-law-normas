@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Ward Edwards, Ministro de Bienes Nacionales.- Antonio Walker Prieto, Ministro de Agricultura.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
