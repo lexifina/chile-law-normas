@@ -1,6 +1,6 @@
 # Resolución 809 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2020, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN LA LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1145263&idVersion=2020-09-30>
-- Date: 2020-09-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de septiembre de 2020 (2020-09-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1145263&idVersion=2020-12-18>
+- Date: 2020-12-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de diciembre de 2020 (2020-12-18))
 - Text layer: html
 - Units: full text (no article headings found)
