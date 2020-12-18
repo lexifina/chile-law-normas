@@ -21,11 +21,11 @@ Párrafo 18: De la Presentación y Aprobación de los Proyectos Habitacionales
 Capítulo III: De la aplicación del Subsidio habitacional
 Párrafo 19: De la aplicación del subsidio por alternativa de postulación
 Párrafo 20: De los Proyectos Habitacionales
-Párrafo 21: De los anticipos
-Párrafo 22: De la asesoría social
+Párrafo 21: De los anticipos Derogado.
+Párrafo 22: De la asesoría social Derogado.
 Título I: Subsidio habitacional para grupos emergentes
-Párrafo 23: Disposiciones especiales para el Título I
-Título II: Del subsidio habitacional para Sectores Medios
-Párrafo 24: Disposiciones especiales para el Título II
+Párrafo 23: Disposiciones especiales para los tramos 1 y 2 de precio de vivienda
+Título II: Del subsidio habitacional para Sectores Medios Eliminado.
+Párrafo 24: Disposiciones especiales para el tramo 3 de precio de vivienda
 Título III: De los créditos hipotecarios complementarios para el financiamiento del precio de adquisición o de construcción de la vivienda
 Disposiciones Transitorias
