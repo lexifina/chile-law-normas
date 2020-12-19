@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación avanzarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación avanzarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
 a. Región del Libertador General Bernardo O'Higgins
 i. La comuna de Pichidegua
 b. Región del Biobío
@@ -37,9 +37,9 @@ La medida de este numeral empezará a regir a contar de las 05:00 horas del día
 a. Región Metropolitana de Santiago
 i. La comuna de Cerrillos.
 La medida de este numeral empezará a regir a contar de las 05:00 horas del día 5 de noviembre de 2020 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
-4. Déjase constancia que lo dispuesto en el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud , será aplicable a las localidades del país, las cuales se encuentran en el Paso que se indica a continuación:
+4. Déjase constancia que lo dispuesto en el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, será aplicable a las localidades del país, las cuales se encuentran en el Paso que se indica a continuación:
 La clasificación dispuesta en este numeral comenzará a regir a las 05:00 horas del día 5 de noviembre de 2020 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
-La validez de la clasificación dispuesta en el numeral 6 de la resolución exenta Nº 930, de 2020, del Ministerio de Salud , se mantendrá vigente en lo no modificado por esta resolución, clasificación que será de manera indefinida hasta que la situación epidemiológica así lo haga aconsejable.
+La validez de la clasificación dispuesta en el numeral 6 de la resolución exenta Nº 930, de 2020, del Ministerio de Salud, se mantendrá vigente en lo no modificado por esta resolución, clasificación que será de manera indefinida hasta que la situación epidemiológica así lo haga aconsejable.
 5. Exceptúase de la obligación de cumplir el aislamiento o cuarentena establecido en una determinada localidad, a las personas que se encuentren en las circunstancias que se señalan en el Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 25.535, del 20 de octubre de 2020, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 Dicho instructivo contempla, además, las formas y condiciones para la obtención de los permisos de desplazamiento por parte de las personas exceptuadas del cumplimiento de la medida de aislamiento o cuarentena.
 6. Pónese término, a contar de las 05:00 horas del día 5 de noviembre de 2020, al cordón sanitario en torno a la Región de Aysén del General Carlos Ibáñez del Campo.
@@ -49,10 +49,9 @@ i. La provincia de Chiloé
 b. Región de Magallanes y de la Antártica Chilena
 i. La zona urbana de la comuna de Punta Arenas
 ii. La ciudad de Puerto Williams.
-8. Reemplázase en el numeral 4 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud , la expresión "23:00" por "00:00".
+8. Reemplázase en el numeral 4 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, la expresión "23:00" por "00:00".
 La medida dispuesta en este numeral comenzará a regir el día 5 de noviembre de 2020.
-9. Dispóngase que la medida señalada en el numeral 4 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud regirá entre las 20:00 horas y las 05:00 horas para la comuna de Puerto Montt, en la Región de Los Lagos.
-Esta medida tendrá el carácter de indefinida y comenzará a regir desde el día 5 de noviembre de 2020.
+9. Derogado.
 10. Reitérase la disposición de traslado a lugares especialmente habilitados para el cumplimiento de medidas de aislamiento a:
 a. Personas que hayan infringido las medidas de cuarentena que les hayan sido dispuestas.
 b. Personas que no puedan cumplir con las medidas de cuarentena que les hayan sido dispuestas.
