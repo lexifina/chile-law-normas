@@ -1,0 +1,1 @@
+5. Déjase establecido que los antecedentes de la presente Actualización del Plan Regulador Comunal de La Serena estarán disponibles a la comunidad en la Dirección de Obras Municipales y en la Secretaría Comunal de Planificación de la Ilustre Municipalidad de La Serena.
