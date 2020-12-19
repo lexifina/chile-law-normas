@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN Nº 302 EXENTA (V. Y U.), DE 2020, Y APRUEBA NÓMINA COMPLEMENTARIA DE POSTULANTES BENEFICIADOS EN EL PRIMER PROCESO DE SELECCIÓN DEL LLAMADO A POSTULACIÓN INDIVIDUAL O GRUPAL, PARA EL DESARROLLO DE PROYECTOS DE MEJORAMIENTO Y AMPLIACIÓN DE LA VIVIENDA DEL CAPÍTULO SEGUNDO DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS Nº 27 (V. Y U.), DE 2016, EFECTUADO POR RESOLUCIÓN Nº 302 EXENTA (V. Y U.), DE 2020
+Santiago, 15 de diciembre de 2020.- Hoy se resolvió lo que sigue:
+Núm. 1.793 exenta.
+Visto:
+1) El DS Nº 27 (V. y U.), de 2016 , y sus modificaciones, que regula el Programa de Mejoramiento de Viviendas y Barrios;
+2) La resolución exenta Nº 41 (V. y U.), de 2020, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2020 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016.
+3) La resolución exenta Nº 302 (V. y U.), de 2020, y sus modificaciones, mediante la cual se realiza el llamado a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda, del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016, y fija la distribución de recursos;
+4) La resolución exenta Nº 1.420 (V. y U.), de 2020, que aprueba la nómina de Beneficiarios del primer proceso de selección del llamado a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda, del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016.
+Considerando:
+Que según lo señalado en el resuelvo 2, de la resolución citada en el número 4) de los Visto, se permite desarrollar un proceso de selección complementario al primer proceso de selección del llamado a postulación individual o grupal, para el desarrollo de proyectos de mejoramiento y ampliación de la vivienda, del capítulo segundo del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016.
+Resolución:
