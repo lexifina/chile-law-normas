@@ -1,6 +1,6 @@
 # Decreto 639 EXENTO de 2019, Ministerio de Defensa Nacional: DISPONE LA ORGANIZACIÓN Y DISTRIBUCIÓN DE MEDIOS DE LAS FUERZAS ARMADAS PARA LA COLABORACIÓN QUE INDICA Y NOMBRA EL MANDO MILITAR QUE ASUME EL CONTROL OPERACIONAL PARA DICHO EFECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135320&idVersion=2020-01-09>
-- Date: 2020-01-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de enero de 2020 (2020-01-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1135320&idVersion=2020-12-19>
+- Date: 2020-12-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de diciembre de 2020 (2020-12-19))
 - Text layer: html
 - Units: full text (no article headings found)
