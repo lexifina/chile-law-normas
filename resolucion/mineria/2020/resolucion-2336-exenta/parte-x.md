@@ -1,0 +1,7 @@
+1. Requerir a toda Entidad Informante, la Información de Carácter General obtenida de sus trabajos de Exploración Geológica Básica, de acuerdo a los criterios temporales y territoriales, señalados en el resuelvo Nº 2 de la presente resolución exenta.
+2. Apruébase el programa de requerimiento de información para el año 2021, aplicable a los requerimientos de información que formule el Servicio Nacional de Geología y Minería entre el 1 de enero y el 31 de diciembre de 2021:
+PROGRAMA DE REQUERIMIENTO DE INFORMACIÓN AÑO 2021
+El Servicio Nacional de Geología y Minería requerirá la información de carácter general obtenida de los trabajos de exploración geológica básica llevados a cabo por las entidades informantes que cumplan los siguientes criterios copulativos:
+Criterio temporal: Haber realizado trabajos de exploración geológica básica entre el 1 de enero de 2020 y el 31 de diciembre de 2020. Se entenderá que los trabajos de exploración geológica básica terminados en este rango temporal cumplen con este criterio.
+Criterio territorial: Haber realizado trabajos de exploración geológica básica en el territorio nacional. Para estos efectos, la localización del proyecto estará dada por la ubicación del punto central del área abarcada por el mismo.
+3. Publíquese la presente resolución en el Diario Oficial y en el sitio web del Servicio Nacional de Geología y Minería, antes del día 31 de diciembre de 2020.
