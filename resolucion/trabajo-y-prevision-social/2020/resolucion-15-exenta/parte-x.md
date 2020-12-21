@@ -1,0 +1,1 @@
+Por resolución exenta I N° 15, de 14 de octubre de 2020, el Jefe del Departamento Administración e Inmobiliaria del Instituto de Previsión Social, aprobó el contrato de arrendamiento suscrito entre este Instituto y el Comité Central de la Cruz Roja Chilena, respecto de la propiedad ubicada en calle General Lagos N° 891, comuna de Traiguén, Región de la Araucanía.-
