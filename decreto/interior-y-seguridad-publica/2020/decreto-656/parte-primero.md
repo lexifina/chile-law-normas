@@ -1,0 +1,2 @@
+Artículo primero: Incorpórase un artículo quinto, nuevo, en el decreto supremo Nº 102, de 2020, del Minsterio del Interior y Seguridad Pública, del siguiente tenor:
+"Artículo quinto: No obstante lo dispuesto en el artículo anterior, dispóngase la prohibición de entrada a todos los extranjeros no residentes de manera regular que hayan estado en el Reino Unido en los últimos 14 días. Esta medida entrará en vigencia a partir de las 00:00 hrs del martes 22 de diciembre de 2020."
