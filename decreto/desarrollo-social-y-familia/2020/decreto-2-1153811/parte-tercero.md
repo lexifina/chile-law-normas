@@ -1,0 +1,14 @@
+Tercero.- Desígnase como miembros del Panel a las siguientes personas:
+a) Paula Bedregal García, RUN: 9.494.252-7, Médico de la Pontificia Universidad Católica de Chile, especialista en Salud Pública y Medicina Familiar del Niño, Doctora en Psicología, Magíster en Salud Pública (Epidemiología) y Diplomada en Ética Clínica y Social de la Unesco;
+b) Felipe Lecannelier Acevedo, RUN: 12.475.691-K, Psicólogo Clínico de la Universidad Central, Magíster en Epistemología y Filosofía de las Ciencias de la Universidad de Chile, y candidato a Doctor en Desarrollo y Educación Infantil de la Universidad Autónoma de Madrid;
+c) Rhode Castillo Depallens, RUN: 9.977.002-3, Licenciada en Educación Parvularia de Universidad Metropolitana de Ciencias de la Educación, Magíster en Derecho de Infancia, Adolescencia y Familia, Mención Políticas Públicas de Infancia, Universidad Diego Portales;
+d) Tatiana Castellón Vallejos, RUN: 17.413.279-8, Asistente Social de la Universidad Tecnológica de Chile;
+e) Jimena Valenzuela del Valle, RUN: 8.889.863-K, Abogada de la Universidad de Chile, experta en Derecho de Niñez y Adolescencia;
+f) Sylvia Eyzaguirre Tafra, RUN: 9.910.669-7, Licenciada en Filosofía de la Universidad de Chile y doctorada en Filosofía por la Universidad de Friburgo con predicado magna cum laude;
+g) Iván Silva López, RUN: 6.879.224-K, Médico Cirujano de la Universidad de Chile; especialista en Patología Pediátrica y actual miembro de la Sociedad Chilena de Pediatría;
+h) María de los Ángeles Castro González, RUN: 15.330.981-7, Educadora de Párvulos de la Pontificia Universidad Católica de Chile, especialista en Investigación y Acciones Académicas;
+i) Florencia López Boo, DNI: 24560952, de nacionalidad argentina, economista de la Universidad de Buenos Aires, Doctorado en Economía, Universidad de Oxford, actualmente es Líder de la División de Protección Social y Salud del Banco Interamericano de Desarrollo;
+j) Verónica Silva Villalobos, RUN: 7.315.952-0, Asistente Social de la Pontificia Universidad Católica de Chile, Especialista Senior en Protección Social-The World Bank Group;
+k) Humberto Soriano Brucher, RUN: 7.637.389-2, Médico Pediatra de la Pontificia Universidad Católica de Chile, Especialista en Gastroenterología, Epatología y Nutrición, Past President de Sochipe.
+Las personas designadas desempeñarán sus funciones ad honorem, a título personal, sin comprometer a las instituciones, órganos o entidades de las que formen parte y no podrán ser reemplazadas, salvo expresa designación por medio de la dictación del acto administrativo correspondiente.
+En la primera sesión, los integrantes del Panel establecerán un acuerdo para su funcionamiento y nombrarán un Coordinador o una Coordinadora del mismo, lo que será informado al Ministerio de acuerdo lo dispuesto en la letra b) del artículo siguiente.
