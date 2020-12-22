@@ -1,0 +1,3 @@
+1. Derógase la resolución exenta Nº 1.922, de 1996, que Fija Estándares de Inspección Fitosanitaria para Semillas de Exportación.
+2. Déjase expresamente establecido que al entrar en vigencia esta resolución, los cobros de inspecciones sanitarias de semillas de exportación, se realizarán según la tarifa fijada en la letra c) del artículo 1º del decreto Nº 142, de 1990 o aquella que la reemplace, es decir, según el valor del tiempo efectivo utilizado, considerando el número de funcionarios y sujetos al tiempo mínimo.
+3. La presente resolución rige a contar del primer día hábil del mes siguiente a su publicación en el Diario Oficial de la República de Chile.
