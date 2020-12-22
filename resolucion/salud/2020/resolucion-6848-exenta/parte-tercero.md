@@ -1,0 +1,1 @@
+Tercero: Déjese establecido, que en todo lo no modificado por la presente resolución queda a firme la resolución exenta Nº J1-6.814, de fecha 09.12.2020, de esta Secretaría Regional Ministerial de Salud de la Región de la Araucanía.
