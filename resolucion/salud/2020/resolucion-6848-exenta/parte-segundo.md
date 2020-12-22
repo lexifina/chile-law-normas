@@ -1,0 +1,1 @@
+Segundo: Téngase presente, que en el horario comprendido entre las 00:00 y 05:00 horas, no se realizarán controles sanitarios, por cuanto en dicho horario se prohíbe a los habitantes de la República salir a la vía pública, como medida de aislamiento.
