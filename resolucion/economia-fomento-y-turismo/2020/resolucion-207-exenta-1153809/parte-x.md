@@ -1,0 +1,2 @@
+Por resolución exenta número DN-00207/2020, de fecha 27/11/2020, de este Servicio, se aprobó el procedimiento para el ingreso y evaluación de solicitudes para realización de actividades en parques marinos y reservas marinas, que no requieren de autorización de pesca de investigación.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
