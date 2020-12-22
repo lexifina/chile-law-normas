@@ -43,7 +43,6 @@ c. Proyectos de Ampliación de Viviendas en Copropiedad:
 .
 10. Déjese presente que de acuerdo a lo indicado en el resuelvo N° 2 de la Res. Ex. N° 739, individualizada en el visto N° 10, recae en los Secretarios Regionales Ministeriales de Vivienda y Urbanismo la facultad de seleccionar, mediante resolución, en atención al financiamiento disponible y a los factores señalados en el Artículo 94, del DS N° 27 (V. y U.), de 2016, aquellos proyectos que postulen al presente llamado y resulten calificados por Serviu.
 11. Los recursos disponibles para efectuar la selección de proyectos serán los siguientes, los cuales fueron designados de acuerdo a lo indicado en el artículo 22 del DS N° 27 (V. y U.), de 2016:
-.
 Los cuales se dispondrán de la siguiente manera para las distintas postulaciones:
 .
 Si en la demanda existente no existe postulación de condominios económicos, el monto total será destinado para condominios sociales.
