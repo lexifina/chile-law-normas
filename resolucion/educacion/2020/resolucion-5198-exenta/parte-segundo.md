@@ -1,0 +1,1 @@
+Artículo segundo: Efectúense, por el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas, las reliquidaciones que correspondan de conformidad a la ley considerando el nuevo tramo asignado.
