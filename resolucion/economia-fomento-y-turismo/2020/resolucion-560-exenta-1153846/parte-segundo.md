@@ -1,0 +1,1 @@
+Artículo segundo: Ordénese de forma previa a la eliminación de la documentación siniestrada, declarada en el artículo anterior, el levantamiento de un Acta por parte del Encargado de Transformación Digital, con la concurrencia del Ministro de Fe del Servicio, y la visación de los Subdirectores de Marcas y de Patentes.
