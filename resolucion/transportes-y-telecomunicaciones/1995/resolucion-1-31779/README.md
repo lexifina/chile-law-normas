@@ -1,6 +1,6 @@
 # Resolución 1 de 1995, Ministerio de Transportes y Telecomunicaciones: ESTABLECE DIMENSIONES MAXIMAS A VEHICULOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=31779&idVersion=2019-12-13>
-- Date: 2019-12-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de diciembre de 2019 (2019-12-13))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=31779&idVersion=2020-12-23>
+- Date: 2020-12-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de diciembre de 2020 (2020-12-23))
 - Text layer: html
 - Units: 5
