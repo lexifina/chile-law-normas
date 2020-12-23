@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense las medidas necesarias para la eliminación de la documentación siniestrada, que permitan el debido resguardo de la información contenida en ella, respecto de terceros no autorizados, a contar de la fecha de emisión del presente acto administrativo.
