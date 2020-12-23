@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 7 EUR, con desempeño en el Departamento Provincial de Chiloé, del Servicio de Vivienda y Urbanización de la Región de Los Lagos, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de octubre de 2020.
