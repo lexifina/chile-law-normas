@@ -1,0 +1,3 @@
+Primero. Modificar la resolución exenta Nº 1.947, de 2019 , de la Superintendencia del Medio Ambiente, que fija programa y subprogramas de fiscalización ambiental de resoluciones de calificación ambiental para el año 2020, en los siguientes términos:
+a) Amplíese y establézcase la metodología a utilizar para la fiscalización del eje preventivo establecido en el artículo tercero : desde "Inspección Ambiental" a "Cualquier tipo de actividad de fiscalización ambiental, según lo señalado en la resolución exenta N° 1.184, de 2015, de la Superintendencia del Medio Ambiente".
+b) Elimínese del artículo sexto la frase: "Se hace presente que cada proceso de fiscalización será objeto de al menos una actividad de inspección ambiental".
