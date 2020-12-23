@@ -1,0 +1,1 @@
+Artículo tercero: Custódiese pendrive o memoria USB portátil de color gris y negro que contiene los listados de establecimientos educacionales a que hacen referencia los artículos primero y segundo precedentes por la jefa del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas.
