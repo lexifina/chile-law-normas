@@ -1,0 +1,1 @@
+Artículo cuarto: Instrúyase a las Subdirecciones de Marcas y Patentes para que adopten las medidas necesarias tendientes a subsanar los efectos que la pérdida de la documentación referida en el presente acto administrativo, pudiera ocasionar en la tramitación de los derechos de propiedad industrial que corresponda.
