@@ -1,0 +1,2 @@
+1°.- Institúyese el tercer domingo de noviembre de cada año como el Día Nacional en Recuerdo de las Víctimas de Siniestros de Tránsito.
+2°.- Establécese que las actividades que puedan llevarse a cabo durante ese día sean adoptadas por las autoridades del nivel central, regional y local, en los ámbitos de sus respectivas competencias y coordinaciones con las organizaciones ciudadanas, conforme lo estimen pertinente y no se afecte en su esencia la movilidad de las ciudades.
