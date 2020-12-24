@@ -26,8 +26,8 @@ Artículo Nº 4: Los Derechos Municipales relacionados con el Depto. de Tránsit
 TÍTULO IV: Derechos Municipales Relacionados con el Ejercicio de Actividades Lucrativas en la comuna
 Artículo Nº 5: El otorgamiento de Permisos para el ejercicio de Actividades Lucrativas, que ocupen o no Bienes Nacionales de Uso Público, pagarán los siguientes derechos:
 1.- Funcionamiento de Circos, por día 40% UTM.
-2.- Venta de Frutas y Verduras de Temporada, en Domicilio, mensual 18% 350% UTM.
-3.- Juegos, Parques de entretenciones y otros similares por: Día 0 a 10 mts 10% UTM, entre 11 y 49 50% UTM, entre 50 y 100 mts 1 UTM, Más de 100 mts 3 UTM. Todas las solicitudes se harán con presentación de declaración jurada ante ministro de fe pública que dé cuenta que se hace el solicitante responsable de cualquier daño civil derivado de la actividad que ejecutará Semana 50% UTM, Mes 1,5 UTM.
+2.- Venta de Frutas y Verduras de Temporada, en Domicilio, mensual 18%.
+3.- Juegos, Parques de entretenciones y otros similares por: Día 0 a 10 mts, 10% UTM; entre 11 y 49, 50% UTM; entre 50 y 100 mts, 1 UTM; Más de 100 mts, 3 UTM. Todas las solicitudes se harán con presentación de declaración jurada ante ministro de fe pública que dé cuenta que se hace el solicitante responsable de cualquier daño civil derivado de la actividad que ejecutará.
 4.- Actividades Sociales con fines de Lucro, con o sin Venta de Alimentos y Bebidas Analcohólicas, como Bingos y otras, cada una 50% UTM.
 5.- Encuentros Deportivos Tradicionales, tales como Domaduras tradicional, Carreras a la chilena, Destreza Ecuestre, Rodeos, Carreras de Galgos, etc., Por día congelado Domadura (jaripeo, Show ecuestre, otros eventos análogos) 2 UTM 50% 1 UTM.
 6.- Venta de bebidas y comestibles en sector del Río Claro, temporada de diciembre a marzo 50% UTM.
