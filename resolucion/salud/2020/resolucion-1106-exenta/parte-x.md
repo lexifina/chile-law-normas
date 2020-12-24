@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
 a. Región de Valparaíso
 i. La comuna de Concón
 ii. La comuna de Valparaíso
@@ -15,7 +15,7 @@ ii. La comuna de Villarrica
 iii. La comuna de Pitrufquén
 En consecuencia, los habitantes de dichas localidades deberán permanecer en cuarentena o aislamiento los días sábado, domingo y festivos, además de observar las medidas dispuestas para el "Paso 2: Transición" en la resolución exenta Nº 591, ya citada.
 La medida de este numeral empezará a regir a contar de las 05:00 horas del día 23 de diciembre de 2020 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
-2. Dispóngase que las localidades que se indican a continuación avanzarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud .
+2. Dispóngase que las localidades que se indican a continuación avanzarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud.
 a. Región de La Araucanía
 i. La comuna de Cholchol
 ii. La comuna de Curarrehue
@@ -37,6 +37,13 @@ iii. La comuna de Hualaihué
 iv. La comuna de Palena
 La medida de este numeral empezará a regir a contar de las 05:00 horas del día 23 de diciembre de 2020 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
 4. Déjase constancia que lo dispuesto en el Capítulo II de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, será aplicable a las localidades del país, las cuales se encuentran en el Paso que se indica a continuación:
+.
+.
+.
+.
+.
+.
+.
 La clasificación dispuesta en este numeral comenzará a regir a las 05:00 horas del día 23 de diciembre de 2020 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
 La validez de la clasificación dispuesta en la resolución exenta Nº 1.100, de 2020, del Ministerio de Salud, se mantendrá vigente en lo no modificado por esta resolución, clasificación que será de manera indefinida hasta que la situación epidemiológica así lo haga aconsejable.
 5. Reemplázase en el numeral 4 de la resolución exenta Nº 591, de 2020, del Ministerio de Salud, la expresión "00:00" por "22:00".
