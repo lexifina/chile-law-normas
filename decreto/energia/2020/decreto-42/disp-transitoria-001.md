@@ -1,0 +1,1 @@
+Artículo único transitorio: Para el caso de Unidades Generadoras a carbón, los respectivos Participantes del Balance de Potencia no podrán presentar la solicitud de cambio a Estado de Reserva Estratégica, que hace referencia el artículo 25 bis del reglamento aprobado en el artículo primero del presente decreto, para dichas unidades, con posterioridad al 31 de diciembre de 2040.
