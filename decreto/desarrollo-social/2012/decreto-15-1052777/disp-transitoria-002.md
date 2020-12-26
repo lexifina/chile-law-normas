@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Mientras no sean nombrados los delegados presidenciales regionales, las normas legales del presente reglamento que hagan referencia a dichas autoridades, se entenderán referidas a los intendentes.
