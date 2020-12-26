@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 21 de noviembre de 2020, a don Alejandro Gabriel Weber Pérez, RUT Nº 15.342.638-4, en el cargo de Subsecretario de Hacienda, del Escalafón Autoridades de Gobierno, grado C de la Escala Única de Sueldos de la Secretaría y Administración General del Ministerio de Hacienda.
+2.- Dispóngase que, por razones impostergables de buen servicio, el señor Weber Pérez asumirá las funciones del cargo en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto supremo.
+3.- Señálase que el gasto que irrogue el presente nombramiento se imputará al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda: 08 01 01 21 01 001.
