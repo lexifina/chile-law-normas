@@ -1,2 +1,2 @@
-Artículo 18: Todos los antecedentes que entreguen los propietarios de medios de generación a la DO, conforme a lo indicado en el presente reglamento, deberán ser enviados con copia a la Superintendencia de Electricidad y Combustibles (en adelante, la
-"Superintendencia"), a fin de verificar el cumplimiento de la normativa vigente y la validez de los antecedentes entregados.
+Artículo 18: Los Participantes del Balance de Potencia están obligados a proporcionar al Coordinador toda la información y sus actualizaciones, que éste requiera para el cumplimiento del presente reglamento, en forma oportuna, cabal y veraz.
+La omisión del deber de información, sea que medie requerimiento de información o cuando proceda sin mediar aquel, así como la entrega de información falsa, incompleta o manifiestamente errónea, serán sancionadas por la Superintendencia, de acuerdo a las normas establecidas en la Ley Nº 18.410, que crea la aludida Superintendencia.
