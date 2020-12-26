@@ -3,7 +3,7 @@
 3. Apruébase el proyecto técnico contenido en la solicitud de modificación presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 4. Autorízase a la concesionaria para incorporar planta transmisora adicional y respectivo sistema radiante, en los términos que a continuación se señalan:
 Características Técnicas:
-- Frecuencia : 107,1MHz.
+- Frecuencia : 91,1 MHz.
 - Potencia máxima : 1000W.
 - Tipo de emisión : 180KF8EHF.
 - Desviación máxima : ± 75 kHz.
