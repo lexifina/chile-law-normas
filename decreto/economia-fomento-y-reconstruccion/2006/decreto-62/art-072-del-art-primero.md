@@ -1,1 +1,1 @@
-Artículo 72: El precio de nudo de la potencia en cada Barra de Transferencia deberá ser calculado conforme a los procedimientos y condiciones de aplicación que se establezcan en los decretos tarifarios pertinentes.
+Artículo 72: El precio de nudo corto plazo de la potencia en cada Barra de Transferencia deberá ser calculado conforme a los procedimientos y condiciones de aplicación que se establezcan en los decretos tarifarios pertinentes.
