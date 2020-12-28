@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.826, de 22 de diciembre de 2020, de esta Subsecretaría, declárase la caducidad de la resolución exenta Nº 3.721, de 2014 , que otorgó un permiso extraordinario de pesca a Adriana Poblete Aravena, para el recurso Bacalao de profundidad, en virtud de lo dispuesto en el artículo 143 letra e) de la Ley General de Pesca y Acuicultura.
