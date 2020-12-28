@@ -1,1 +1,1 @@
-Artículo primero transitorio: Las disposiciones del presente reglamento comenzarán a regir después de tres meses de su publicación en el Diario Oficial, salvo aquellas referidas a la capacitación, contempladas en el Título V, las que comenzarán a regir desde la publicación del presente reglamento.
+Artículo primero transitorio: Las disposiciones del presente reglamento comenzarán a regir el 1 de septiembre de 2021, salvo aquellas referida a la capacitación, contempladas en el Título V, las que comenzarán a regir desde la publicación del presente reglamento.
