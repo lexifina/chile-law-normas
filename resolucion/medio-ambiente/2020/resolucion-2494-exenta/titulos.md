@@ -1,0 +1,1 @@
+Primero. Dictar Instrucción General sobre registro y reporte del estado de avance de las medidas establecidas en el Plan de Prevención y Descontaminación Atmosférica para las comunas de Concepción Metropolitano, en los términos establecidos a continuación:
