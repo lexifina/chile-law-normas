@@ -1,0 +1,1 @@
+Tercero: Déjese sin efecto. A contar de la entrada en vigencia de esta resolución, déjese sin efecto la resolución exenta N° 2.051, de fecha 13 de octubre de 2020 , de la Superintendencia del Medio Ambiente.
