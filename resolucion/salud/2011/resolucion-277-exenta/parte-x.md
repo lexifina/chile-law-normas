@@ -705,9 +705,8 @@ x) El perfil bioquímico (cód. 03-02-075) corresponde a la determinación autom
 xi) Los parámetros bioquímicos a medir son: Ácido úrico 03-02-005, Bilirrubinemia total 03-02-012, calcio 03-02-015, Deshidrogenasa láctica total (LDH) 03-02-030, Fosfatasas alcalinas 03-02-040, fósforo 03-02-042, Glucosa 03-02-047, Nitrógeno ureico (NU) 03-02-057, Proteínas totales 03-02-060, Albúminas 03-02-060, Transaminasa oxalacética (GOT) 03-02-063 y Colesterol total 03-02-067.
 xii) El código 03-02-076 Pruebas Hepáticas, incluye en su valor los siguientes parámetros: tiempo de Protrombina 03-01-059, Bilirrubina total y conjugada 03-02-013, Fosfatasas alcalinas totales 03-02-040, Gamma glutamiltranspeptidasa (GGT) 03-02-045 y Transaminasas 03-02-063 x 2.
 xiii)Cuando en la prescripción de profesional tratante, se indique la realización de más de un perfil produciéndose coincidencias de parámetros entre los exámenes solicitados, se entenderá que no constituye incumplimiento de norma cuando se ejecute solo uno de los parámetros que conforman los distintos perfiles.
-xiv) Para el cobro de la prestación 03-05-182 Reacción de Polimerasa en Cadena (P.C.R.), virus Influenza, virus Herpes, citomegalovirus, hepatitis C, mycobacteria TBC, c/u (incluye toma muestra hisopado nasofaríngeo), los prestadores deberán suscribir un convenio en la Modalidad adjuntando la documentación que respalde el equipamiento y personal capacitado para efectuar la prestación.
-La toma de muestra para el examen 03-05-182 se cobrará a través del código 03-07-023
-Aspirado nasofaríngeo para adulto y niño que incluye la conservación, traslado de la muestra y los insumos siguientes: kits de aspiración traqueal, sondas de alimentación estériles, uso bomba de vacío, tubo de centrífuga de 15 ml con medio de transporte Viral (MTV), solución tampón fosfato (STF) pH 7.2 en tubos con 8-10 ml c/u.
+xiv) Para el cobro de la prestación 03-06-082 Reacción de Polimerasa en Cadena (P.C.R.) en tiempo real, virus Influenza, virus Herpes, citomegalovirus, hepatitis C, mycobacteria TBC, SARS CoV-2 c/u (incluye toma muestra hisopado nasofaríngeo), los prestadores deberán suscribir un convenio en la Modalidad adjuntando la documentación que respalde el equipamiento y personal capacitado para efectuar la prestación.
+Durante el periodo de vigencia del decreto 4, de 2020, del Ministerio de Salud, que decreta Alerta Sanitaria por brote del nuevo coronavirus (2019-Nov). para el examen de PCR para detectar SARS CoV-2 (incluye toma muestra hisopado nasofaríngeo) no se exigirá orden médica o profesional.
 xv) El hemograma (cód. 03-01-045) incluye a lo menos: Recuento de leucocitos 03-01-065, Eritrocitos 03-01-064, Hemoglobina 03-01-038, Hematocrito 03-01-036, Formula leucocitaria, características morfológicas de los elementos figurados, VHS 03-01-086, Recuento de plaquetas 03-01-028 y su morfología.
 xvi) La Cinética del fierro (cód. 03-01-030) incluye la determinación de Fierro sérico 03-01-028, Capacidad de fijación del fierro 03-01-029 y la Ferritina 03-01-026, a lo menos se debe informar la determinación del fierro sérico y la ferritina.
 xvii) El Plomo en sangre 03-02-084, cobre en orina 03-09-036 y Arsénico en orina 03-09-034, son determinaciones cuantitativas realizadas por Espectroscopía Absorción Atómica, Absorción atómica o Espectrometría de masas, por tanto la autorización va solo a prestadores que cuenten con el equipamiento y personal capacitado para efectuar la prestación, no se autoriza la derivación.
@@ -1471,7 +1470,7 @@ cirujanos dentistas que otorgarán las
 prestaciones, detalle de especialidad
 cuando corresponda.
 . Documentación.
-La documentaci�n que respalda la
+La documentación que respalda la
 solicitud de inscripción de
 profesionales y personas jurídicas, se
 hará en la forma general establecida
