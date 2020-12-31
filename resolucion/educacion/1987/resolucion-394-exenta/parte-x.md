@@ -1,1 +1,0 @@
-Por resolución exenta No. 394 de fecha 2 de Marzo de 1987 del Subsecretario de Educación Pública, se modificó el art. 2° de la resolución exenta de educación No. 712 de 1983 del Centro de Formación Técnica Instituto Andrés Bello de Temuco, en lo que respecta al párrafo De la Titulación, a partir del segundo Semestre del año 1986.
