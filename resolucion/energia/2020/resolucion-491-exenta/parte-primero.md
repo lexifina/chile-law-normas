@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la Norma Técnica de Indisponibilidad de Suministro y Compensaciones, cuyo texto se adjunta a la presente resolución exenta y se entiende formar parte integrante de la misma para todos los efectos legales.
