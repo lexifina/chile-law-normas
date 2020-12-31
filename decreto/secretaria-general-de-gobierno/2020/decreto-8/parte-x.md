@@ -1,0 +1,1 @@
+1º.- Acéptese, a contar del día 20 de noviembre del año en curso, la renuncia voluntaria presentada por don Francisco Javier Salazar Huerta, cédula de identidad Nº 14.093.757-6, al cargo de Secretario Regional Ministerial de Gobierno de la Región de Antofagasta, grado 5° de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
