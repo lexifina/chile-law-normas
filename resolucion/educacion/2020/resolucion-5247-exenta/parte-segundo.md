@@ -1,0 +1,1 @@
+Artículo segundo: La persona individualizada en el artículo anterior, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha de su designación, es decir, desde el día 11 desde abril de 2021, sin esperar la total tramitación de la presente resolución.
