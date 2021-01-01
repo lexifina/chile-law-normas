@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente decreto entrará en vigencia el 1 de enero de 2021, o el primer día hábil del mes siguiente al de su publicación en el Diario Oficial, si dicha publicación se efectuara con posterioridad al 1 de enero de 2021.".
