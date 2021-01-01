@@ -1,6 +1,6 @@
 # DFL 309: ADECUA, MODIFICA Y ESTABLECE PLANTA DE PERSONAL DE;LA MUNICIPALIDAD DE SANTA CRUZ
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5389&idVersion=1994-10-04>
-- Date: 1994-10-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de octubre de 1994 (1994-10-04); publicada en el Diario Oficial el 4 de octubre de 1994, promulgada el 8 de agosto de 1994)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5389&idVersion=2021-01-01>
+- Date: 2021-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 2021 (2021-01-01))
 - Text layer: html
 - Units: 4
