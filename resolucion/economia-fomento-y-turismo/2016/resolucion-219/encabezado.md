@@ -1,9 +1,0 @@
-EJECUTA ACUERDO DE CONSEJO Nº 2.939, DE 2016, QUE CREA "COMITÉ DE INDUSTRIAS INTELIGENTES" Y APRUEBA NORMAS POR LAS QUE DEBERÁ REGIRSE
-Núm. 219.- Santiago, 9 de diciembre de 2016.
-Visto:
-1. Lo dispuesto en el artículo 7º del DFL Nº 211, de 1960, del Ministerio de Hacienda, que establece que "el Consejo de la Corporación podrá designar, de entre sus miembros, comisiones de carácter permanente para el estudio de los proyectos de acuerdo que el mismo deba conocer, con el objeto de realizar los fines de la Corporación (...) El Consejo podrá, asimismo, delegar en el Vicepresidente Ejecutivo, y a petición de éste, en otros funcionarios de la Institución o en Comités cuyos miembros podrán tener la calidad de Consejeros, de funcionarios de la Corporación o de personas extrañas a ella, que el propio Consejo designará, el conocimiento y resolución de materias determinadas".
-2. Que, en virtud de la facultad señalada en el Visto anterior, el Consejo de Corfo, en Sesión Nº 471, de 4 de noviembre de 2016, mediante Acuerdo Nº 2.939, de 2016, creó el denominado "Comité de Industrias Inteligentes" y aprobó las normas por las cuales deberá regirse.
-3. El artículo 3º de la ley Nº 19.880, que dispone que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
-4. La facultad otorgada al Vicepresidente Ejecutivo de Corfo, en el numeral II del Acuerdo de Consejo individualizado en el Visto 2.
-5. Las facultades que me confiere la ley Nº 6.640, el decreto con fuerza de ley Nº 211, de 1960, el Reglamento General de la Corporación aprobado por decreto Nº 360, de 1945, del Ministerio de Economía; y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
-Resuelvo:
