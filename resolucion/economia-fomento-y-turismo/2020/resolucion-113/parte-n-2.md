@@ -1,0 +1,1 @@
+2º.- Déjase sin efecto resolución (A) Nº 12, de 2020 , de Corfo, que "Ejecuta Acuerdo de Consejo N° 3.059, de 2019, y Aprueba texto refundido del reglamento por el que se Regirá el 'Comité de Desarrollo y Fomento Indígena' ".
