@@ -4,8 +4,8 @@
 Estudio:
 - Datum : PSAD56.
 Planta Transmisora:
-- Coordenadas Geográficas : 34º 13' 26" Latitud Sur; 70º 43' 48"
-Longitud Oeste.
+- Coordenadas Geográficas : 34º 13' 20,4" Latitud Sur;
+70º 43' 51,5" Longitud Oeste.
 Datum WGS 84.
 Sistema Radiante:
 - Tipo de radiación : Direccional.
