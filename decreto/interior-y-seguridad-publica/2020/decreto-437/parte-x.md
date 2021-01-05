@@ -1,0 +1,1 @@
+1.- Acéptese, a contar del 26 de septiembre de 2020, la renuncia a su cargo de Intendente, grado 1Aº EUR del escalafón del Servicio de Gobierno Interior, presentada por doña Lucía Pilar Pinto Ramírez, RUN Nº 12.576.985-3.
