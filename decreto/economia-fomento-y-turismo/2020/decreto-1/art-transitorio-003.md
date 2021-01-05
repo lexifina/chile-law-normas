@@ -1,0 +1,1 @@
+Artículo 3° transitorio. Las certificaciones de post instalación y de mantención entrarán en vigencia seis meses después de la publicación en el Diario Oficial de la modificación del reglamento a que se refiere el artículo 122 letra k), que incorpore a los certificadores de estas actividades.
