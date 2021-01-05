@@ -1,0 +1,1 @@
+Artículo 2° transitorio. En el plazo de 12 meses contados desde la publicación del presente Reglamento en el Diario Oficial, la Subpesca deberá dictar la resolución a que se refiere el artículo 9º del presente reglamento.
