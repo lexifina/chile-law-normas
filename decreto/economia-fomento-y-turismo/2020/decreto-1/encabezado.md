@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO DE CONTROL EN LÍNEA DE PARÁMETROS AMBIENTALES DE LAS AGRUPACIONES DE CONCESIONES DE ACUICULTURA
+Núm. 1.- Santiago, 6 de enero de 2020.
+Visto:
+El informe técnico (D.Ac.) Nº 1067 de 4 de diciembre de 2018, de la División de Acuicultura de la Subsecretaría de Pesca y Acuicultura; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción ; el DFL Nº 5 de 1983, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; la carta de la Comisión Nacional de Acuicultura Nº 2, de 25 de enero de 2019.
+Considerando:
+Que conforme al artículo 87 ter de la Ley General de Pesca y Acuicultura, citada en visto, a fin de tener un control en línea de los parámetros ambientales de las agrupaciones de concesiones acuícolas, deberán estas disponer de una tecnología que registre y transmita al menos indicadores de conductividad, salinidad, temperatura, profundidad, corrientes, densidad, fluorescencia y turbidez, según lo establezca el reglamento.
+Que, a fin de contar con los antecedentes requeridos para dictar el reglamento individualizado precedentemente, se ejecutó el proyecto FIPA Nº 2016-68 denominado "Evaluación y análisis de los requerimientos necesarios para la implementación de una red de monitoreo para las Agrupaciones de Concesiones de Acuicultura", el que fue financiado por el Fondo de Investigación Pesquera y de Acuicultura.
+Decreto:

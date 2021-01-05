@@ -1,0 +1,1 @@
+Artículo 1° transitorio. Las obligaciones del presente Reglamento deberán ser implementadas por los titulares o agrupaciones de concesiones de salmónidos que inicien su periodo productivo a partir de 18 meses contados desde su publicación en el Diario Oficial, de acuerdo con el cronograma que la Subpesca definirá para estos efectos mediante una resolución.
