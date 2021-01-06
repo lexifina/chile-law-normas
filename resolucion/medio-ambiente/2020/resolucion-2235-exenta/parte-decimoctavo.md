@@ -1,0 +1,2 @@
+Artículo decimoctavo. Agencia de Sustentabilidad y Cambio Climático. A la Agencia de Sustentabilidad y Cambio Climático (AGSCC), mediante el Coordinador del Programa de Producción Limpia y Cambio Climático de la Región del Maule, le corresponderá registrar y reportar el estado de avance respecto de la siguiente medida, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medida no regulatorias
