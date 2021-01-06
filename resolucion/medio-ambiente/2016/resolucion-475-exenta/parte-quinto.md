@@ -1,1 +1,0 @@
-Quinto. Apruébese el formulario de reporte de fuentes emisoras reguladas por el decreto supremo Nº 43, de 2012, del Ministerio del Medio Ambiente, que se adjunta a la presente resolución y que forma parte integrante de la misma, quedando a disposición de los interesados en el sitio web institucional.
