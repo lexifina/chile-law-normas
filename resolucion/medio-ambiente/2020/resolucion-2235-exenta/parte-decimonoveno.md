@@ -1,0 +1,5 @@
+Artículo decimonoveno. Seremi de Salud del Maule. A la Seremi de Salud del Maule le corresponderá registrar y reportar el estado de avance respecto de las siguientes medidas, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medidas regulatorias
+B) Medidas no regulatorias
+______________________
+(1) De acuerdo a lo establecido en el Ord. N° 177 de fecha 12 de agosto de 2020, del Director Ejecutivo de la Agencia de Sustentabilidad y Cambio Climático, señaló en el punto 4, que "en relación a los medios de verificación e indicadores propuestos en su Anexo, esta Dirección considera que éstos no se ajustan a los términos de la participación que el PDA contempla para la ASCC, que solo se remiten a formular una propuesta al sector indicado" y en el punto 8, que "Sin perjuicio de lo expuesto, con el objeto de apoyar el PDA, la ASCC está en condiciones de comprometer otras medidas que apunten a difundir la normativa y tecnologías a utilizar por el sector, para su desarrollo sustentable y reducción de emisiones, a través de guías, manuales y/o talleres".
