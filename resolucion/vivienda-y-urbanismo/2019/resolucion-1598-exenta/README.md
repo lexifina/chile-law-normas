@@ -1,6 +1,6 @@
 # Resolución 1598 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL LLAMADO EN CONDICIONES ESPECIALES 2019 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1133424&idVersion=2020-06-19>
-- Date: 2020-06-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de junio de 2020 (2020-06-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1133424&idVersion=2021-01-06>
+- Date: 2021-01-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de enero de 2021 (2021-01-06))
 - Text layer: html
 - Units: full text (no article headings found)
