@@ -1,1 +1,0 @@
-Segundo. Plazo y lugar de reporte. La información requerida deberá ser remitida a la oficina regional de la Superintendencia del Medio Ambiente que corresponda, dentro de los 15 días hábiles previos a la puesta en servicio de la instalación.
