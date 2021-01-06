@@ -1,0 +1,1 @@
+Artículo tercero: Impútese el gasto que irroguen los respectivos actos administrativos que transfieran los recursos antes señalados a las partidas presupuestarias 09.01.20.24.03.184 y 09.01.20.24.02.001 de la ley Nº 21.192, sobre Presupuestos del Sector Público correspondiente al año 2020.
