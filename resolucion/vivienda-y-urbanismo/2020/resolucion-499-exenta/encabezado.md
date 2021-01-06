@@ -1,0 +1,15 @@
+MODIFICA RESOLUCIÓN N° 131 EXENTA, DE 18 DE MARZO DE 2020, QUE DISPONE PRIMER LLAMADO A POSTULACIÓN REGIONAL EN CONDICIONES ESPECIAL AÑO 2020, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU CLASE REGULADAS POR EL TÍTULO II MEJORAMIENTO DE LA VIVIENDA PROYECTOS DE SEGURIDAD Y PROYECTOS DE HABITABILIDAD DE LA VIVIENDA, DESTINADO A LA ATENCIÓN DE FAMILIAS CON VIVIENDAS EMPLAZADAS EN SUELOS SALINOS, EN LA REGIÓN DE TARAPACÁ
+Núm. 499 exenta.- Iquique, 11 de diciembre de 2020.
+Vistos:
+a) Lo establecido en el DS N° 255/06, del Ministerio de Vivienda y Urbanismo , que reglamenta Programa de Protección del Patrimonio Familiar.
+b) La circular N° 3, de fecha 28 de enero de 2020, que establece el Programa Habitacional para el presente año;
+c) El oficio N° 68, de fecha 10 de marzo de 2020, del ministro de Vivienda y Urbanismo, que autoriza el llamado regional de que trata este instrumento.
+d) La resolución exenta N° 131, de fecha 18.03.2020, que dispone Primer Llamado a postulación regional en condiciones especial año 2020, para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en su clase reguladas por el Título II Mejoramiento de la Vivienda Proyectos de Seguridad y Proyectos de Habitabilidad de la Vivienda, destinado a la atención de familias con viviendas emplazadas en suelos salinos, en la Región de Tarapacá y sus modificaciones.
+e) La resolución exenta N° 498, de 26 de junio de 2020, de Serviu Tarapacá, que define territorios y condiciones de salinidad, para llamados de condominios y viviendas en extensión.
+f) El oficio N° 240, de fecha 22 de octubre de 2020, del Sr. Ministro de Vivienda y Urbanismo, mediante el cual autoriza a esta Seremi a realizar las modificaciones que estime necesarias al acto administrativo individualizado en el visto precedente, en los términos que en el anotado oficio se indican.
+g) Las facultades que me confiere el decreto supremo N° 397/1976 (V. y U.) y decreto en trámite que nombra al infrascrito Secretario Regional Ministerial de Vivienda y Urbanismo de Tarapacá.
+h) Lo dispuesto por la resolución N°s. 7 y 8 de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante correo electrónico de fecha 24 de noviembre de 2020, el encargado de la Unidad de Estudios y Proyectos del Servicio de Vivienda y Urbanización de Tarapacá, ha planteado que existen casos en los proyectos de seguridad, en que la solución óptima excede las UF 100 que establece el llamado y, por otro lado, existen casos de viviendas cuyas redes sanitarias son extensas dada la geometría y emplazamiento de los recintos húmedos (baño y cocina), por lo que en estas situaciones (proyectos de habitabilidad), la solución óptima excede las UF 200 que establece el llamado.
+2. Que, para facilitar el ingreso, evaluación y ejecución de los proyectos habitacionales a postular en el tercer proceso de selección del llamado de que trata la resolución exenta señalada en el visto b) precedente, se hace necesaria su modificación en ese sentido.
+Resolución:
