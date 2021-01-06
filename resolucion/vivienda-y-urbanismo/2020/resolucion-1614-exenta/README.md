@@ -1,0 +1,6 @@
+# Resolución 1614 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 1.598 EXENTA, DE FECHA 21 DE JUNIO DE 2019, DE ESTA SECRETARÍA, QUE APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL LLAMADO EN CONDICIONES ESPECIALES 2019 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1154279&idVersion=2021-01-06>
+- Date: 2021-01-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de enero de 2021 (2021-01-06); publicada en el Diario Oficial el 6 de enero de 2021, promulgada el 22 de diciembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
