@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación, como integrante del Consejo Nacional del Libro y la Lectura, de don Edmundo Rafael Moure Rojas, RUN 4.421.112-2, realizada por la Sociedad de Escritores de Chile, en su carácter de asociación nacional más representativa de los escritores nacionales, de conformidad a lo dispuesto en el artículo 5º de la ley Nº 19.227 .
