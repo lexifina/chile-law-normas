@@ -1,0 +1,6 @@
+# Resolución 1939 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN N° 330 EXENTA (V. Y U.), DE 2020, Y SUS MODIFICACIONES, EN EL SENTIDO QUE INDICA, Y APRUEBA TERCERA NÓMINA DE POSTULANTES SELECCIONADOS DEL LLAMADO EN CONDICIONES ESPECIALES, PARA PROYECTOS DEL CAPÍTULO PRIMERO, EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS N° 27 (V. Y U.) DE 2016, DIRIGIDO A ORGANIZACIONES COMUNITARIAS Y JUNTAS DE VECINOS, REGIDAS POR LA LEY N° 19.418, FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU DISTRIBUCIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1154333&idVersion=2021-01-07>
+- Date: 2021-01-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de enero de 2021 (2021-01-07); publicada en el Diario Oficial el 7 de enero de 2021, promulgada el 31 de diciembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
