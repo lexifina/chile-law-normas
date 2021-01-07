@@ -1,0 +1,1 @@
+Por resolución exenta N° 318, de 11 de noviembre de 2020, el Director Nacional del Instituto de Previsión Social, dispone el pago de la sexagésima primera emisión de otorgamiento del Aporte Único de carácter Reparatorio ley N° 20.874 .-
