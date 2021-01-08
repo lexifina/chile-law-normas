@@ -1,0 +1,1 @@
+Segundo: Dispóngase que todos los trabajadores que utilicen el transporte provisto por su empleador deberán utilizar mascarilla en todo momento, incluidos aquellos que operan estos transportes y los que trabajan en ellos, quedando expresamente prohibido ingerir alimentos al interior de estos vehículos.

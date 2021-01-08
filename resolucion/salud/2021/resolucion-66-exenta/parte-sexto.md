@@ -1,0 +1,1 @@
+Sexto: Cúmplase, en forma inmediata lo resuelto, sin necesidad de su total tramitación con la finalidad de hacer efectivas estas medidas en el plazo más breve posible, asegurando con ello la protección de la salud de la población de manera oportuna y eficaz.
