@@ -1,6 +1,6 @@
 # Resolución 997 EXENTA de 2020, Ministerio de Salud: DISPONE MEDIDAS SANITARIAS PARA EL INGRESO AL PAÍS POR BROTE DE COVID-19
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1151940&idVersion=2020-12-31>
-- Date: 2020-12-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de diciembre de 2020 (2020-12-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1151940&idVersion=2021-01-08>
+- Date: 2021-01-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de enero de 2021 (2021-01-08))
 - Text layer: html
 - Units: full text (no article headings found)
