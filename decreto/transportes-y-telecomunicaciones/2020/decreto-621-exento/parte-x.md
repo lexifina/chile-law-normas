@@ -1,0 +1,1 @@
+Certifícase por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Público de Transmisión de Datos, otorgada por el decreto señalado en la letra e) de los Vistos, a la empresa Servicios Aztel SpA, RUT Nº 76.736.243-9, con domicilio en Pasaje Cuatro N°11893, bloque G, Comuna de El Bosque, Región Metropolitana de Santiago.
