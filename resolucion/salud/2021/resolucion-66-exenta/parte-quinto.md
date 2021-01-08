@@ -1,0 +1,1 @@
+Quinto: Prohíbase la instalación de campamentos modulares para faenas de temporada o análogas en aquellas comunas o localidades que se encuentren en fase 1 o 2, de acuerdo a lo previsto en la resolución exenta N°591 del 25 de julio de 2020 del Ministerio de Salud que aprueba Plan Paso a Paso y ordena medidas sanitarias que indica.
