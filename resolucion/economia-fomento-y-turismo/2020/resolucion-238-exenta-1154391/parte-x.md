@@ -1,0 +1,3 @@
+I. Prorrógase indefinidamente la resolución exenta N° 11.303 del 10 de diciembre de 2015 , de este Servicio, que estableció el "Procedimiento que Reconoce Tenencia Legal de Restos, Partes o Derivados de Aves, Reptiles y Mamíferos Marinos".
+II. Remplázase toda referencia a la "Unidad de Rescate, Rehabilitación, Reinserción y Conservación de Especies Protegidas" por la de "Unidad de Conservación y Biodiversidad" en la resolución exenta N° 11.303 del 10 de diciembre de 2015.
+III. Publíquese en el Diario Oficial la presente resolución conforme dispone el artículo 174 de la Ley General de Pesca y Acuicultura, esto es en extracto, debiendo asimismo publicarse íntegramente en el sitio de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.
