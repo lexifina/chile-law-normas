@@ -1,0 +1,1 @@
+1.- Apruébanse las siguientes Bases Administrativas, Técnicas y Anexos, cuyo texto se inserta a continuación, elaboradas para efectos de realizar la licitación pública del servicio de administración de cuentas de capitalización individual establecido en el Título XV del decreto ley N°3.500, de 1980:

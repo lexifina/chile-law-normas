@@ -1,0 +1,9 @@
+TÍTULO II
+Características del Servicio Licitado
+1. Duración del periodo de permanencia en la Administradora adjudicataria
+Todas aquellas personas que se afilien al Sistema de Pensiones de Capitalización Individual por primera vez, a partir del día en que se cumplan seis meses desde la fecha de la adjudicación del servicio de administración de las cuentas de capitalización individual, deberán incorporarse a la Administradora adjudicataria y permanecer en ella durante los próximos veinticuatro meses, contados desde la fecha de su afiliación, salvo que se produzca alguna de las situaciones señaladas en el artículo 165 del decreto ley N° 3.500, de 1980, casos en los cuales los afiliados podrán traspasarse a otra Administradora antes de cumplirse los veinticuatro meses mencionados anteriormente.
+Una vez cumplido el período de permanencia, los afiliados a que se refiere el párrafo anterior podrán traspasarse libremente a otra Administradora.
+2. Duración del período de mantención de la comisión licitada
+La Administradora adjudicataria del servicio de administración de cuentas de capitalización individual no podrá aumentar la comisión presentada en su oferta por los veinticuatro meses siguientes al día en que se cumplan seis meses desde la fecha de la adjudicación del servicio. Dicha comisión deberá hacerse extensiva a todos los afiliados de la Administradora durante el referido período, de acuerdo a lo establecido en el artículo 163 del decreto ley N° 3.500, de 1980.
+Una vez finalizado el período de mantención de la comisión licitada, la Administradora podrá fijar libremente su comisión, de acuerdo a lo establecido en el artículo 29 del decreto ley N° 3.500, de 1980, sin perjuicio de su derecho a participar en una nueva licitación.
+No obstante lo anterior, la Administradora adjudicataria podrá aplicar una reducción de la comisión presentada en su oferta durante el periodo licitado.
