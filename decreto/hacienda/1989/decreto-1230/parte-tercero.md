@@ -127,7 +127,7 @@ del Cajón todo tipo de opera-
 67º48'W controladas en
 punto San Pedro de
 Atacama.
-7.San Pedro Permanente Paso de personas y
+7.San Pedro Ocasional Paso de personas y
 de Atacama todo tipo de opera-
 ciones aduaneras.
 8. Puerto de Permanente Paso de personas y
@@ -143,12 +143,14 @@ ciones aduaneras.
 23º14'S todo tipo de opera-
 67º04'W ciones aduaneras,
 controladas en punto
-San Pedro de Atacama.
+San Pedro de
+Atacama.
 12.Paso Sico Permanente Paso de personas y
 23º50'S todo tipo de opera-
 67º15'W ciones aduaneras,
 controladas en punto
-San Pedro de Atacama.
+San Pedro de
+Atacama.
 13.Laguna Sico Permanente Paso de personas y
 23º52'17''S operaciones de
 67º16'11''W importación y
@@ -161,24 +163,28 @@ energía eléctrica.
 todo tipo de opera-
 ciones aduaneras.
 16.Sector Norte Permanente Paso de personas e
-importación, exportación
-Paso Jama Norte y tránsito de graneles
-23º13'S líquidos y gaseosos
-67º03'w
+importación,
+exportación
+Paso Jama Norte y tránsito de
+23º13'S graneles líquidos y
+67º03'w gaseosos
 17.Sector Sur Permanente Paso de personas e
 Paso Jama Sur importación,
-23º13'S exportacióny tránsito
-67º03'W de graneles
-líquidos y gaseosos
+23º13'S exportación y
+67º03'W tránsito de
+graneles
+líquidos y
+gaseosos
 18.Terminal
 marítimo
 GNL Mejillones Permanente Paso de tripulantes,
 23°03' S, importación y
 70°22' W exportación de
 graneles líquidos y
-gaseosos, transporte,
-rancho de naves y
-traslado de
+gaseosos,
+transporte,
+rancho de naves
+y traslado de
 desperdicios.
 19.Muelle Permanente Paso de personas,
 Mecanizado exportación
@@ -530,9 +536,9 @@ líquidos y gaseosos.
 71°25' W" (Rogativas
 Indígenas)
 25. Aeródromo La Permanente Paso de
-Araucanía personas y
-38º55'33.24" S todo tipo de
-72º39'05.73" W operaciones
+Araucanía personas
+38º55'33.24" S y todo tipo
+72º39'05.73" W de operaciones
 aduaneras
 26. Puerto Permanente Operaciones de
 Industrial importación y
