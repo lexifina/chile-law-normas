@@ -1,0 +1,1 @@
+Resolución C.P. Talcahuano Ord. N° 12000/168 Vrs., de fecha 24 de diciembre de 2020, habilitación de balnearios de la jurisdicción de la Capitanía de Puerto de Talcahuano, por el período estival 2020/2021.
