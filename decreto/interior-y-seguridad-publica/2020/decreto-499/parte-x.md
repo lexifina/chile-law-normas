@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Interior y Seguridad Pública, a don Rodrigo Javier Delgado Mocarquer, RUN Nº 8.771.203-6, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
