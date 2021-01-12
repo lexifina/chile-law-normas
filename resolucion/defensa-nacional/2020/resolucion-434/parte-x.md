@@ -1,0 +1,1 @@
+Resolución C.P. Constitución Ord. N° 12000/434, de fecha 29 de diciembre de 2020, habilita playas y balnearios de la jurisdicción de la Capitanía de Puerto de Constitución por el período estival 2020/2021.
