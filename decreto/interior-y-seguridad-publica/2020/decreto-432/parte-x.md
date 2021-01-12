@@ -1,0 +1,1 @@
+1.- Acéptese, a contar del 21 de septiembre de 2020, la renuncia a su cargo de Intendente, grado 1Aº E.U.R del Escalafón del Servicio de Gobierno Interior, presentada por don José Fernández Dübrock, RUN Nº 6.460.478-3.
