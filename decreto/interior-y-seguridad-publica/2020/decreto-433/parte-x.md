@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 22 de septiembre de 2020, como Intendente Titular de la Región de Magallanes y la Antártica Chilena, grado 1º A EUR, en el Escalafón del Servicio de Gobierno Interior, a doña Jenniffer Carolina Rojas García, cédula nacional de identidad Nº 19.423.748-0, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
