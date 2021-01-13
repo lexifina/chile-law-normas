@@ -1,0 +1,2 @@
+1.- Enmiéndase la parte final del numeral 6 de la parte considerativa de la resolución exenta N° 66 de 4 de enero de 2021 , emanada de esta Autoridad Sanitaria Regional, en el sentido de reemplazar en ella la alusión a la Región del Maule, por la Región del Libertador General Bernardo O'Higgins.
+2.- Déjase establecido que en lo no modificado por el presente instrumento, rige en todas sus partes la resolución exenta N° 66 de 4 de enero de 2021, aludida precedentemente.
