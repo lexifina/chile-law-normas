@@ -1,0 +1,5 @@
+1.- Establécese el siguiente orden de subrogación para el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Magallanes y de la Antártica Chilena, a contar de esta fecha, en caso de ausencia o impedimento del titular.
+. 1er Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Médico Legal de la Región de Magallanes y de la Antártica Chilena.
+. 2do Subrogante: Quien sirva en calidad de titular, el cargo de Defensor/a Regional de la Defensoría Penal Pública de la Región de Magallanes y de la Antártica Chilena.
+. 3er Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Nacional de Menores de la Región de Magallanes y de la Antártica Chilena.
+2.- Déjase sin efecto el decreto exento N° 306, de 2019 , de esta Cartera de Estado, que designa subrogantes en el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Magallanes y de la Antártica Chilena.
