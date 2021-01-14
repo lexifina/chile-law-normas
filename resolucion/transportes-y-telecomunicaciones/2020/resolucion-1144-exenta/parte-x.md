@@ -1,0 +1,11 @@
+1. Prohíbase la circulación de todo tipo de vehículos motorizados y, de acuerdo a lo aprobado por el Municipio de Temuco y los antecedentes revisados por esta Secretaría Regional Ministerial, autorízase el Corte Total de calle Bulnes, entre calle Rodríguez y Portales, Comuna de Temuco, apegándose estrictamente a lo establecido en el Ord. N° 784, de la Municipalidad de Temuco, hasta el día 31 de julio de 2021.
+2. Podrán circular excepcionalmente en los tramos señalados, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3. Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el Resuelvo N° 1, deberán adoptar las siguientes vías alternativas para el tránsito por el sector:
+Por calle Aldunate
+Bulnes - Lautaro - Aldunate.
+Por calle Vicuña Mackenna
+Bulnes - Manuel Rodríguez - Vicuña Mackenna.
+4. La empresa a cargo de las obras debe asegurar la generación de cualquier otra medida complementaria que surja como requerimiento durante la ejecución del corte solicitado, especialmente en la aplicación de medidas de mitigación complementarias, requeridas por personal municipal y de esta Seremi de Transportes y Telecomunicaciones, que surjan de la evaluación operativa, debiendo informar de los cortes autorizados al menos con 48 horas de anticipación al inicio de los trabajos.
+5. El responsable a cargo de las obras deberá respetar estrictamente el periodo de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5, del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+6. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+6. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
