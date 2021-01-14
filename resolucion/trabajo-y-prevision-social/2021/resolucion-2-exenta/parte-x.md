@@ -1,0 +1,2 @@
+1.- Establécese que, desde el 1 de enero de 2021, el límite máximo imponible reajustado según lo expuesto en los considerandos anteriores, será de 122,7 Unidades de Fomento.
+2.- Publíquese la presente resolución en el Diario Oficial y en el sitio web de la Superintendencia de Pensiones, de conformidad a lo dispuesto en el artículo 48, letra a) de la ley N° 19.880 y en el artículo 7° letra g) de la ley N° 20.285, respectivamente.
