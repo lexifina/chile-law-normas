@@ -1,0 +1,2 @@
+Por resolución exenta N°15, de 8 de enero de 2021, de esta Subsecretaría, la distribución de las fracciones artesanales de la cuota anual de captura, por región, año 2021, de las pesquerías artesanales de Jurel desde las Regiones de Arica y Parinacota a la Región de Los Lagos, será la siguiente:
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
