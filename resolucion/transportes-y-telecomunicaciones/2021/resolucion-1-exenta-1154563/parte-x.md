@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta N° 152, de 24 de diciembre de 2020, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble, en el sentido que la medida de restricción vehicular se hará efectiva desde las 08:00 hasta las 22:00 horas.
+2. En lo no modificado, se mantienen íntegramente las demás disposiciones contenidas en la resolución exenta N° 152, de 2020, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble.
+3. Notifíquese la presente al Jefe de la Defensa Nacional de la Región de Ñuble, para que adopte las medidas pertinentes de sociabilización de la medida.
