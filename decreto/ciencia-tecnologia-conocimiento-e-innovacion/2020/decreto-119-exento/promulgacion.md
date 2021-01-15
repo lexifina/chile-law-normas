@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese a la Dirección Nacional del Servicio Civil y publíquese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Antonio Walker Prieto, Ministro de Agricultura.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Julio Isamit Díaz, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.
