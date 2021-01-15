@@ -1,0 +1,2 @@
+Artículo tercero : Doña Sandra del Pilar Quijada Javer, tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que corresponda a un grado 2° de la Escala Única de Sueldos.
+Tendrá derecho asimismo a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en la ley N° 19.882, cuyo porcentaje ascenderá al 87% de las remuneraciones brutas de carácter permanente que perciba como funcionaria. Lo anterior, conforme así se señala en el decreto supremo N° 668, de 9 de agosto de 2006.

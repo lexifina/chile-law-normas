@@ -1,0 +1,1 @@
+Artículo primero : Nómbrase a contar del 20 de julio de 2020, a doña Sandra del Pilar Quijada Javer, RUN N° 13.450.788-8, de profesión ingeniero comercial, en el cargo de Directora Nacional del Instituto Nacional de Estadísticas (INE), que corresponde al Primer Nivel Jerárquico.
