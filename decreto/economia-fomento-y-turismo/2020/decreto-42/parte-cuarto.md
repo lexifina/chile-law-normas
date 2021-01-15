@@ -1,0 +1,1 @@
+Artículo cuarto : Por razones impostergables de buen servicio, la persona que se nombra asumió sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto por el artículo 16 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda.
