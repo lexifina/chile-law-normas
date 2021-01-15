@@ -1,0 +1,2 @@
+1º. Apruébase la Norma de Carácter General Nº 1, que Establece Normas sobre Obligación de Informar de las Instituciones de Educación Superior.
+2º. Publíquese un extracto de la presente resolución en el Diario Oficial y el texto íntegro de la Norma de Carácter General Nº1, que Establece Normas sobre Obligación de Informar de las Instituciones de Educación Superior, en el registro electrónico de normas de carácter general e instrucciones de la Superintendencia de Educación Superior dispuesto en su sitio web www.sesuperior.cl.
