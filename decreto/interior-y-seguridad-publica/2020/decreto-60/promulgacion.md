@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Ignacio Briones Rojas, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Juan Eduardo Vega Mora, Subsecretario del Interior (S).
