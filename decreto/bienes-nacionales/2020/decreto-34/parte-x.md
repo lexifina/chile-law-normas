@@ -1,0 +1,2 @@
+Acéptese, a contar del día 2 de diciembre de 2020, la renuncia voluntaria de don Sebastián Andrés Abudoj Rivas, cédula nacional de identidad N° 17.046.680-2, a su cargo como Secretario Regional Ministerial de la Región del Biobío, grado 5° EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Concepción.
+Se deja constancia que don Sebastián Andrés Abudoj Rivas, no se encuentra sujeto a investigación Sumaria ni Sumario Administrativo.
