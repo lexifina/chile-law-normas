@@ -1,0 +1,2 @@
+Acéptese, a contar del día 7 de diciembre de 2020, la renuncia voluntaria de don Patricio Alejandro Escobar Neumann, cédula nacional de identidad Nº 13.323.570-1, a su cargo como Secretario Regional Ministerial de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Coyhaique.
+Se deja constancia que don Patricio Alejandro Escobar Neumann, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
