@@ -1,0 +1,1 @@
+1. Acéptase, a contar del día 1 de diciembre de 2020, la renuncia voluntaria presentada por don Juan Pedro Aros Ojeda, RUN N° 5.734.718-K, al cargo de Director Nacional del Servicio Médico Legal, grado 2° de la EUS de ese Servicio.
