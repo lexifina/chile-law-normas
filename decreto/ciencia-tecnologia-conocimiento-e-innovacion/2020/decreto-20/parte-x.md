@@ -1,0 +1,2 @@
+1. Acéptase la renuncia de doña Margarita Kam-Lem Lay Remolcoi, cédula de identidad N° 11.611.953-6, al cargo de Secretaria Regional Ministerial de la Región de Antofagasta, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 1 de diciembre de 2020.
+2. Se deja constancia, que la persona antes mencionada no se encuentra sometida a Sumario Administrativo.
