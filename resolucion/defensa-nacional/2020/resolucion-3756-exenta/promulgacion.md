@@ -1,0 +1,1 @@
+Anótese y comuníquese la presente resolución a las autoridades fiscalizadoras de la Ley N°17.798 sobre Control de Armas.- Remítase la resolución original a la Ayudantía General (Centro de Mensajes) de esta Dirección General para su registro y archivo.- Carlos Viel Villarroel, Coronel, Director General de Movilización Nacional Suplente.
