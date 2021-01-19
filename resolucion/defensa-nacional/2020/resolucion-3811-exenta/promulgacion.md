@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese la presente resolución.- Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de esta Dirección General.- Carlos Viel Villarroel, Coronel, Director General de Movilización Nacional Suplente.
