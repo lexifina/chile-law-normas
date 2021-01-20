@@ -1,0 +1,2 @@
+Por resolución exenta N° 49, de 14 de enero de 2021, de esta Subsecretaría, la distribución de la fracción artesanal de la pesquería artesanal de Merluza del sur de la Región de Los Lagos, correspondiente al periodo enero-diciembre de 2021, expresadas en toneladas, de las áreas que se indica, establecidas en el Régimen Artesanal de Extracción, se efectuará de la siguiente manera:
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
