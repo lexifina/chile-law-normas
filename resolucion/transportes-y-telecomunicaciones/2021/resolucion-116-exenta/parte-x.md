@@ -1,0 +1,4 @@
+1. Extiéndase el plazo de vigencia de los certificados de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros vencidos desde el 18 de marzo de 2020 y hasta el 13 de marzo de 2021. En consecuencia, se entenderá que vencen en el año 2021 o 2022, en la misma fecha que les correspondía de acuerdo a la resolución que fijó la vigencia del servicio.
+2. Ordénase a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones, la emisión de nuevos certificados de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros respecto de los vehículos adscritos a los servicios cuyos certificados de inscripción se aluden en el Resuelvo 1.
+3. Comuníquese la presente resolución a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones del país.
+4. Atendido lo dispuesto en el artículo 52 de la ley N° 19.880, la presente resolución surtirá sus efectos retroactivamente, a contar del 18 de marzo del año 2020.
