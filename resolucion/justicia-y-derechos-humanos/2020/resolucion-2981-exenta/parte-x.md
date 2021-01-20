@@ -1,0 +1,2 @@
+I. Modifícase la Normativa Técnica Pericial de Salud Mental del Servicio Médico Legal en el ítem N° XIX sobre "Adecuación a la legislación nacional" en el sentido de suprimir el párrafo segundo, tercero y cuarto del citado título.
+II. Publíquese la presente resolución, conforme lo prescribe la letra "b" del artículo 48 de la ley N° 19.880, que Establece Bases de Procedimientos que Rigen los Actos de los Órganos de la Administración del Estado, en la edición del Diario Oficial más próxima, y en el sitio electrónico del gobierno transparente del Servicio Médico Legal.
