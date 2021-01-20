@@ -1,0 +1,11 @@
+ESTABLECE PROCEDIMIENTO PARA LA SOLICITUD DE HOMOLOGACIÓN DE VEHÍCULOS MOTORIZADOS LIVIANOS Y MEDIANOS
+Núm. 81 exenta.- Santiago, 22 de enero de 2021.
+Visto:
+Lo dispuesto en la ley N° 18.059; en el decreto con fuerza de ley N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que contiene el texto refundido, coordinado y sistematizado de la ley N° 18.290 de Tránsito; en el decreto N° 54 de 1997, del Ministerio de Trasportes y Telecomunicaciones que dispone normas sobre homologación de vehículos; los oficios circulares números 76, de 1997 y 45, de 2012, sobre homologación de vehículo, y en el oficio circular DGTP 50/2029, que imparte instrucciones y lineamientos relativos al indicador de Transformación Digital para la evaluación del cumplimiento indicador PMG, todos de la Subsecretaría de Transportes; en la resolución N° 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón y demás normativa que resulte aplicable.
+Considerando:
+1. Que, en el marco de las Instrucciones de la Red de Gobierno Digital, la Subsecretaría de Transportes ha iniciado la digitalización de los trámites del Registro Nacional de Trámites (RNT), entre los cuales se encuentra el trámite denominado "Homologación de Vehículos Livianos y Medianos".
+2. Que, de esta forma, la solicitud de homologación de vehículos livianos y medianos se podrá realizar tanto de forma digital en la plataforma electrónica de trámites de la Subsecretaría de Transportes, como de manera presencial.
+3. Que, junto con la implementación de esta nueva plataforma electrónica para realizar el trámite de "Homologación de Vehículos Livianos y Medianos", también dejará de estar disponible el sistema actualmente en uso, denominado SISTRA (sistema para realizar la solicitud del trámite del Servicio de Homologación de Vehículos Livianos y Medianos).
+4. Que, en atención a lo anterior, resulta necesario actualizar el procedimiento sobre homologación de vehículos livianos y medianos a que se refieren los oficios circulares números 76, de 1997 y 45, de 2012, ambos de la Subsecretaría de Transportes.
+Resuelvo:
+Apruébese el siguiente procedimiento para la solicitud de Homologación de Vehículos Motorizados Livianos y Medianos:
