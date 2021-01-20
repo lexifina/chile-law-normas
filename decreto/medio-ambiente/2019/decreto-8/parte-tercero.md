@@ -1,0 +1,2 @@
+Artículo tercero. Primera presentación de planes de gestión. Previo a la entrada en vigencia de las metas referidas en el Título III, y sin perjuicio de lo establecido en el artículo 12, los sistemas de gestión deberán presentar sus respectivos planes de gestión en el plazo de 15 meses contado desde la publicación del presente decreto.
+Lo establecido en el inciso tercero del artículo 7° sólo será aplicable una vez que se encuentren vigentes las metas y otras obligaciones asociadas.
