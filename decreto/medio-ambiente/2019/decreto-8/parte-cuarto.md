@@ -1,0 +1,1 @@
+Artículo cuarto. Contenido de los informes. La resolución referida en el inciso quinto del artículo 17, que precisa el contenido de los informes, deberá ser dictada dentro del plazo de 60 días hábiles, contado desde la publicación de este decreto.
