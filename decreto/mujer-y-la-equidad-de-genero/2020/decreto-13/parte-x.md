@@ -1,0 +1,4 @@
+1º. Nómbrase a contar del día 13 de octubre de 2020, a doña Yalili Mirta Garay Peña, cédula de identidad Nº 13.817.985-0, ingeniera comercial, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, directivo, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19º de la ley Nº 19.185.
+2º. Déjase constancia que, por razones de buen servicio, doña Yalili Mirta Garay Peña asumirá sus funciones con esta misma fecha sin esperar la total tramitación del presente decreto.
+3º. Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4º. Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Ministerio de la Mujer y la Equidad de Género.
