@@ -1,0 +1,1 @@
+2° Publícase por la División de Políticas Públicas Saludables y Promoción, el texto íntegro de la presente resolución y del documento "Sistema para la Validación de Recetas Gráficas" en el sitio web del Ministerio de Salud.
