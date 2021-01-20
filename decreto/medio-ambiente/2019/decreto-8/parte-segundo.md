@@ -1,0 +1,1 @@
+Artículo segundo. Entrega de información. Mientras no entren en vigencia los Títulos III y IV de este decreto, todos los productores de neumáticos deberán entregar, anualmente, a través del RETC, la información señalada en el artículo segundo transitorio de la Lley, respecto de las acciones realizadas durante el año anterior.
