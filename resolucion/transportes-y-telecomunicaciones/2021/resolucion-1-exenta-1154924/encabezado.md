@@ -1,0 +1,13 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN VÍAS Y TRAMOS QUE INDICA, DE LA COMUNA DE VALLENAR
+Núm. 1 exenta.- Vallenar, 5 de enero de 2021.
+Visto:
+Lo dispuesto en la ley N° 18.059; los artículos 107 y 113 del DFL N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones N° 39, de 1992 y N° 59, de 1985, ambas del Ministerio de Transportes y Telecomunicaciones; las solicitudes de prohibición de circulación de vehículos de fecha 16 de diciembre de 2020 y antecedentes presentados por la empresa Vecchiola Ingeniería y Construcción S.A.; la resolución N° 7, de 2019, de la Contraloría General de la República; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1. Que, a través de formularios de solicitud, de fecha 16 de diciembre de 2020, de la empresa Vecchiola Ingeniería y Construcción S.A., solicitó a esta Secretaría Regional Ministerial, en el contexto de la ejecución de la obra "Conservación Ruta C-32, Provincia de Huasco, Región de Atacama", la prohibición de circulación de todo tipo de vehículos motorizados, en todo horario, entre el 18 de diciembre de 2020, y el 31 de marzo de 2021, en la siguiente vía de la comuna de Vallenar:
+a) Ruta C-32, en media calzada sur/norte, sentido unidireccional, desde el Km 0,520, hasta el Km 1,429.
+2. Que, esta Secretaría Regional Ministerial, en el marco de sus facultades legales, debe disponer las medidas de gestión de tránsito necesarias para disminuir el impacto en el tránsito vehicular que significará la prohibición referida en el considerando anterior.
+3. Que, el DFL N° 1, de 2007, citado en vistos, señala en sus artículos N° 107 y N° 113 inciso primero, respectivamente, que:
+"Los conductores tienen derecho a transitar en sus vehículos por las vías públicas, salvo las excepciones que establece esta ley y las medidas que, en contrario y en casos especiales, adopte la autoridad competente.".
+"El Ministerio de Transportes y Telecomunicaciones podrá prohibir, por causa justificada, la circulación de todo vehículo o de tipo específicos de éstos, por determinadas vías públicas. Esta facultad será ejercitada de oficio o a petición de las Municipalidades o de la Dirección de Vialidad, según corresponda.".
+4. Que, en consecuencia, existe una causa justificada en los términos del artículo 113, del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, para disponer las medidas que se establecen en la parte resolutiva del presente acto administrativo.
+Resuelvo:
