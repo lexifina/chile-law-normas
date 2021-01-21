@@ -1,0 +1,1 @@
+Por resolución exenta N° 371, de 14 de diciembre de 2020, el Director Nacional del Instituto de Previsión Social, delegó la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N° 53300170630, del Centro de Atención Previsional Integral CAPRI IPS Concepción, abierta en el Banco del Estado de Chile, en el funcionariado que individualiza.-
