@@ -1,0 +1,8 @@
+1. Prohíbase la circulación de todo tipo de vehículos motorizados, en calzada completa y sentido bidireccional, en todo horario, hasta el 30 de abril de 2021, en la siguiente vía de la comuna de Alto del Carmen:
+a) Ruta C-495, localidad de El Tránsito, sector Quebrada La Plaza, desde el Km. 8.600 al Km. 8.750.
+2. Los vehículos motorizados, que en su trayecto tengan como vía de circulación la señalada en el resuelvo Nº 1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los servicios de transporte público de pasajeros deberán circular por:
+a) Calle Manuel Antonio Matta hacia el Santuario, para acceder a la localidad de La Fragua y poblado de El Tránsito.
+c) Ruta C-495, para acceder a la localidad de Junta Valeriano.
+3. El responsable a cargo de las obras deberá respetar estrictamente el período de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5, del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+4. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en vistos.
+5. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
