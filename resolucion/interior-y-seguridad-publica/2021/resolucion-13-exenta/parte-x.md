@@ -1,0 +1,3 @@
+1. Delégase, en la Directora de Derechos Humanos y Protección de la Familia, o quien le subrogue, la facultad de firmar, bajo la fórmula "Por Orden del General Director", la correspondencia y oficios que den respuesta a requerimientos formulados a Carabineros de Chile sobre derechos humanos y protección de la familia, sea que estos provengan de entes públicos o privados y, en general, de cualquier persona natural o jurídica.
+2. Dispónese, que la Oficial General delegada, o quien le subrogue, informe, a través de la Secretaría General, sobre la gestión asignada, remitiendo, periódicamente, un resumen de las actividades que realice en virtud de la presente delegación.
+3. Déjese sin efecto, la resolución exenta N° 265, de 20.06.2019, de esta Dirección General.
