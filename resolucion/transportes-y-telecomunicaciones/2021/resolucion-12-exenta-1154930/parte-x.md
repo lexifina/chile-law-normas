@@ -1,0 +1,3 @@
+1. Modifícase el resuelvo N° 1 de la resolución exenta N° 152, de 24 de diciembre de 2020, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble, en el sentido que la medida de restricción vehicular, en los términos dispuestos, abarca a las comunas de Chillán, ChillánViejo, San Carlos y Quillón, en horario de 08:00 a 22:00 horas.
+2. En lo no modificado, se mantienen íntegramente las demás disposiciones contenidas en la resolución exenta N° 152, de 2020, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble.
+3. Notifíquese la presente al Jefe de la Defensa Nacional de la Región de Ñuble, para que adopte las medidas pertinentes de sociabilización de la medida.
