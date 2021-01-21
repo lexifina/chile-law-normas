@@ -1,0 +1,9 @@
+DEJA SIN EFECTO DECRETO Nº 076/2019 EXENTO Y ESTABLECE ORDEN DE SUBROGACIÓN ESPECIAL PARA CARGO DE SUBSECRETARIA DE EVALUACIÓN SOCIAL
+Santiago, 15 de enero de 2021.- Hoy se decretó lo que sigue:
+Núm. 1 exento.
+Vistos:
+Lo dispuesto en la Ley Nº 20.530 de 2012, Crea el Ministerio de Desarrollo Social y Modifica Cuerpos Legales que indica; decreto Nº15, de 2012, Aprueba Reglamento del artículo 4º de la ley Nº 20.530, que crea el Ministerio de Desarrollo Social, Subsecretaría de Evaluación Social; en el decreto con fuerza de ley Nº 1 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 19.880, que establece las bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el numeral 22 del Apartado del artículo 1° del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; y en la resolución Nº 6 de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma Razón, y el decreto exento Nº 76, de 2019.
+Considerando:
+Que, el artículo 81 del DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, dispone que la autoridad facultada para efectuar el nombramiento podrá determinar otro orden de subrogación, en los casos de: a) cargos de exclusiva confianza.
+Que, en este contexto, el cargo de Subsecretaria de Evaluación Social es de exclusiva confianza de S.E. el Presidente de la República.
+Decreto:
