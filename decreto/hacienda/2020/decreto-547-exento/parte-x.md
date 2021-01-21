@@ -1,0 +1,1 @@
+Modifícase la lista de bienes de capital contenida en el decreto exento N° 399, de 2 de noviembre de 2017, del Ministerio de Hacienda, en el sentido de eliminar la observación del ítem arancelario 8481.8099.
