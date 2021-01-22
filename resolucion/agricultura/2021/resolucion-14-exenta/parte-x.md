@@ -1,0 +1,3 @@
+1. Defínese como situación de emergencia agrícola para la comuna de Chimbarongo en la Región de O'Higgins por un brote de plaga Hylotrupes bajalus, la afectación productiva descrita en los considerandos precedentes, derivada de esta afectación fitosanitaria.
+2. Determínese que las ayudas que tengan lugar en el marco de la presente resolución serán otorgadas y estarán destinadas a productores forestales, agrícolas, apícolas y ganaderos de la comuna de Chimbarongo, en la Región de O'Higgins, acorde a los procedimientos y/o lineamientos que disponga la autoridad competente.
+3. Remítase una copia de la presente resolución a la Dirección de Presupuestos.
