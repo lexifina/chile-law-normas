@@ -1,0 +1,7 @@
+1º. Establécese el orden de subrogación para el cargo de Director/a Nacional del Servicio Nacional de Menores, para el caso de ausencia o impedimento temporal del/la titular, que no sea la vacancia del cargo, que se ceñirá al orden de precedencia que a continuación se señala:
+. 1° Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a del Departamento de Protección y Restitución de Derechos, de la Planta de Directivos, grado 4º de la EUS, del Servicio Nacional de Menores.
+. 2° Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a del Departamento Jurídico, de la Planta de Directivos, grado 4º de la EUS, del Servicio Nacional de Menores.
+. 3° Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a del Departamento de Planificación y Control de Gestión, de la Planta de Directivos, grado 4º de la EUS, del Servicio Nacional de Menores.
+. 4° Subrogante: Quien sirva en calidad de titular, el cargo de Jefe/a del Departamento de Administración y Finanzas, de la Planta de Directivos, grado 4º de la EUS, del Servicio Nacional de Menores.
+2º. Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior, regirá a contar de la fecha de dictación del presente acto.
+3º. Déjase sin efecto el decreto exento Nº 966, de 18 de mayo de 2020, del Ministerio de Justicia y Derechos Humanos , que designó subrogante en el cargo de Director/a Nacional del Servicio Nacional de Menores.
