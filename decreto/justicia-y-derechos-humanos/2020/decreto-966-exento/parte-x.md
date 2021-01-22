@@ -1,2 +1,0 @@
-1.- Desígnase, a contar de esta fecha, como subrogante en el cargo de Director/a Nacional del Servicio Nacional de Menores, en caso de vacancia, ausencia o impedimento del titular, a quien sirve en calidad de titular el cargo de Director/a Regional de la Araucanía, Planta, Directivo, grado 7º de la EUS, de ese Servicio.
-2.- Déjese sin efecto el decreto exento Nº 2.144 , de 2017, del Ministerio de Justicia y Derechos Humanos, que designó el orden de subrogancia para el cargo de Director Nacional del Servicio Nacional de Menores.
