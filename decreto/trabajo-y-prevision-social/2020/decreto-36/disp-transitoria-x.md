@@ -1,0 +1,1 @@
+Artículo transitorio: Los componentes y líneas de acción comprendidos en el Programa Reconversión Laboral, que se encuentren en ejecución a la fecha de publicación en el Diario Oficial del presente decreto, continuarán rigiéndose por las normas vigentes con anterioridad a la publicación de este decreto.
