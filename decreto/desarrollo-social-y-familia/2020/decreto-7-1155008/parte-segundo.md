@@ -1,0 +1,1 @@
+Artículo segundo.- En todo lo no modificado por el presente acto, permanecerá vigente lo dispuesto en el decreto supremo Nº 5, de 2013, del Ministerio de Desarrollo Social, actual Ministerio de Desarrollo Social y Familia.
