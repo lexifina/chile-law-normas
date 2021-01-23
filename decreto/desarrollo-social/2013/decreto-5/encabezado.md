@@ -1,4 +1,4 @@
-APRUEBA REGLAMENTO QUE REGULA EL SUBSIDIO DE CALEFACCIÓN DENOMINADO BONO LEÑA, DE LA LEY N° 20.641, DE PRESUPUESTOS DEL SECTOR PÚBLICO PARA EL AÑO 2013
+APRUEBA REGLAMENTO QUE REGULA EL SUBSIDIO DE CALEFACCIÓN DE LA LEY DE PRESUPUESTOS DEL SECTOR PÚBLICO
 Santiago, 31 de enero de 2013.- Hoy se decretó lo que sigue:
 Núm. 5.- Vistos: Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República; en la ley N° 20.641, que aprueba el Presupuesto del Sector Público para el año 2013; en el decreto con fuerza de ley N° 1/19.653, de 2000, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los órganos de la Administración; en la ley N° 18.989, en particular en su Título II sobre el Fondo de Solidaridad e Inversión Social; en el decreto N° 291, del Ministerio de Planificación, de 2006, que Reglamenta el Diseño, Uso y Aplicación de la Ficha de Protección Social; y en lo dispuesto en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre exención del trámite de toma de razón.
 Considerando:
@@ -6,4 +6,4 @@ Que la Glosa 15 de la Partida 21, Capítulo 02, Programa 01, de la Ley N° 20.64
 Este bono será focalizado a familias hasta el segundo quintil de vulnerabilidad según puntaje de la Ficha de Protección Social o el instrumento que la reemplace, personas en situación de discapacidad, adultos mayores y mujeres jefas de hogar y podrá ser entregado directamente a los usuarios por medio de transferencias no rendibles.
 Que el inciso final de la glosa citada dispuso que la regulación del subsidio se efectuará a través de un decreto del Ministerio de Desarrollo Social, visado por la Dirección de Presupuestos.
 Decreto:
-Apruébase el siguiente Reglamento que regula el Subsidio de calefacción denominado Bono Leña, de la Ley N° 20.641 , de Presupuestos del Sector Público para el año 2013:
+Apruébase el siguiente Reglamento que regula el subsidio de calefacción de la Ley de Presupuestos del Sector Público:
