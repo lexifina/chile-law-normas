@@ -1,0 +1,9 @@
+ACEPTA Y RECHAZA CANDIDATURAS AL CARGO DE CONVENCIONAL CONSTITUYENTE DECLARADAS POR PARTIDOS POLÍTICOS, PACTOS ENTRE PARTIDOS POLÍTICOS, LISTAS ENTRE INDEPENDIENTES E INDEPENDIENTES FUERA DE LISTA
+Núm. O-27.- Santiago, 21 de enero de 2021.
+Visto:
+Lo dispuesto en los artículos 3, 5, 6, 8, 10, 11 y 19 de la ley N° 18.700, orgánica constitucional sobre votaciones populares y escrutinios, decreto exento N° 1.886 que convoca a la elección de los miembros de la convención constitucional, la ley N° 21.216 , reforma constitucional que permite la conformación de pactos electorales y garantiza la paridad de género, la ley N° 21.221 , reforma constitucional que establece el nuevo itinerario electoral, la ley N° 21.296 , reforma constitucional que facilita la suscripción de patrocinios y la declaración e inscripción de listas de candidaturas independientes y la ley N° 21.298 , reforma constitucional para reservar escaños a representantes de pueblos indígenas y para resguardar y promover la participación de las personas con discapacidad.
+Considerando:
+1) Que, las declaraciones de candidaturas al cargo de convencional constituyente efectuadas por partidos políticos, pacto entre partidos políticos, listas entre independientes e independientes fuera de lista, fueron realizadas dentro del plazo legal establecido.
+2) Que, los partidos políticos y pactos entre partidos políticos referidos en el presente acto administrativo, dieron cumplimiento a las normas que resguardan y promueven la participación de las personas con discapacidad en las elecciones de los convencionales constituyentes, salvo el caso del partido humanista que no cumplió con el requisito constitucional de la disposición transitoria cuadragésima séptima.
+3) Lo resuelto por el Consejo Directivo del Servicio Electoral .
+Resuelvo:
