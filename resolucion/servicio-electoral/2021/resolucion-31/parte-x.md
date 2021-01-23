@@ -1,0 +1,3 @@
+I. Ejecútese el acuerdo del Consejo Directivo del Servicio Electoral, adoptado en la sesión ordinaria Nº 371, celebrada el 21 de enero de 2021, que establece los máximos de gastos electorales permitidos para las candidaturas a escaños reservados para pueblos indígenas en la elección de convencionales constituyentes de 11 de abril de 2021, cuya transcripción es del siguiente tenor:
+"ACUERDO DEL CONSEJO DIRECTIVO QUE ESTABLECE LOS MÁXIMOS DE GASTOS ELECTORALES PERMITIDOS PARA LAS CANDIDATURAS A ESCAÑOS RESERVADOS PARA PUEBLOS INDÍGENAS EN LA ELECCIÓN DE CONVENCIONALES CONSTITUYENTES DE 11 DE ABRIL DE 2021"
+.
