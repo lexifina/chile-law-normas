@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 1 de febrero de 2020, la renuncia voluntaria presentada por don Mirko Felipe Salfate Yutronic, cédula nacional de identidad Nº 9.990.319-8, Director Nacional del Instituto Nacional de la Juventud, funcionario perteneciente a la planta de Directivos de dicha repartición, grado 2º de la Escala Única de Sueldos.
+2º.- Déjase constancia que el servidor antes mencionado no se encuentra sometido a proceso disciplinario.
+3º.- Remítase copia del presente acto administrativo al Instituto Nacional de la Juventud, al Departamento de Personal y Oficina de Partes, de la Subsecretaría de Servicios Sociales.
