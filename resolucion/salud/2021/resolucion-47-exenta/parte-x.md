@@ -1,0 +1,1 @@
+Desígnese, a contar del día 14 de enero de 2021, a doña Paola Pontoni Zúñiga, RUN Nº 12.551.546-0, como representante de la Subsecretaria de Salud Pública ante la Comisión Nacional de Reclutamiento por el periodo 2020-2021.
