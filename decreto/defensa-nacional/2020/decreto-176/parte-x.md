@@ -1,0 +1,2 @@
+1.- Modifícase los decretos supremos (MDN) N° 705, de fecha 06.Dic.2000 y N° 709, de fecha 05.Dic.2016 , en cuanto a la denominación del Centro de Estudios e Investigaciones Militares, el que pasará a denominarse "Centro de Estudios e Investigaciones Militares" del General de División Manuel Montt Martínez, a contar de la total tramitación del presente decreto supremo.
+2.- Lo establecido en el presente decreto supremo no afectará las plantas autorizadas del Ejército y no irrogará mayores gastos.
