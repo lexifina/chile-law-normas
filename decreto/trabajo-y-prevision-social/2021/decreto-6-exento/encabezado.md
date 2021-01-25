@@ -1,0 +1,8 @@
+DEJA SIN EFECTO EL DECRETO EXENTO N° 61, DEL 16 DE ABRIL DE 2014, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL, Y ESTABLECE NUEVO ORDEN DE SUBROGACIÓN EN EL CARGO DE DIRECTOR NACIONAL DEL INSTITUTO DE PREVISIÓN SOCIAL
+Núm. 6 exento.- Santiago, 14 de enero de 2021.
+Visto:
+Lo dispuesto en el DFL N° 29, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; lo señalado en el DFL N° 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 4 de 2009, del Ministerio del Trabajo y Previsión Social; en el decreto supremo N° 544 de 2019, del Ministerio del Interior y Seguridad Pública; en el decreto supremo N° 56 de 2019 y en el decreto exento N° 251 de 2019, ambos del Ministerio del Trabajo y Previsión Social, y
+Considerando:
+1. Que, por ordinario N° 14, de 14 de enero de 2021, del Instituto de Previsión Social, se solicitó modificar el orden de subrogancia en el cargo de Director Nacional del Instituto de Previsión Social.
+2. Que, según lo dispuesto en el artículo N° 80 del DFL N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido de la ley N° 18.834, sobre Estatuto Administrativo, en los casos de subrogación asumirá las respectivas funciones, por el solo ministerio de la ley, el funcionario de la misma unidad que siga en el orden jerárquico, que reúna los requisitos para el desempeño del cargo. Asimismo, dispone el artículo 81 del citado cuerpo legal, que no obstante, la autoridad facultada para efectuar el nombramiento podrá determinar otro orden de subrogación, en los cargos de exclusiva confianza.
+Decreto:
