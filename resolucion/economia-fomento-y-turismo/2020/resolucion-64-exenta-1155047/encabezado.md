@@ -1,0 +1,10 @@
+DELEGA FACULTADES QUE INDICA EN EL (LA) JEFE(A) DE LA DIVISIÓN DE EMPRESAS DE MENOR TAMAÑO
+Núm. RMEX202000064.- Santiago, 30 de diciembre de 2020.
+Vistos:
+Lo dispuesto en los artículos 5º, 24 y 41 del decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 20.659, que Simplifica el Régimen de Constitución, Modificación y Disolución de las Sociedades Comerciales, y en la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, con fecha 8 de febrero de 2013, se publicó la ley Nº 20.659, que Simplifica el Régimen de Constitución, Modificación y Disolución de las Sociedades Comerciales, y creó el Registro de Empresas y Sociedades.
+2. Que, de acuerdo al artículo 11 de dicha ley, el Ministerio de Economía, Fomento y Turismo es el encargado de la administración de dicho registro y de que éste cumpla las normas de la presente ley y de su reglamento.
+3. Que, el artículo 41 del decreto con fuerza de ley Nº 1/19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, prevé la posibilidad de delegar el ejercicio de las atribuciones y facultades propias, en los términos y con los requisitos allí señalados, pudiendo, además, delegarse la facultad de firmar, por orden de la autoridad delegante, en determinados actos sobre materias específicas.
+4. Que, por razones de buen servicio, relacionadas con el gran volumen de consultas y solicitudes de información que formulan los organismos de la Administración del Estado y los Tribunales de Justicia al Registro de Empresas y Sociedades sobre las entidades inscritas en aquél, resulta necesario efectuar la delegación de las atribuciones que se señalan en el (la) Jefe(a) de la División de Empresas de Menor Tamaño.
+Resuelvo:
