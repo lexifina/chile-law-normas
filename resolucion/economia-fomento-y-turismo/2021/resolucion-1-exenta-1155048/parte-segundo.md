@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrese a don Marcos Claudio Illesca Campos, cédula nacional de identidad N° 9.971.972-9, como el representante de la referida asociación ante el "Consejo Nacional Consultivo de la Empresa de Menor Tamaño", en virtud de lo dispuesto en la letra f) del artículo cuarto de la ley N° 20.416.
