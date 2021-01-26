@@ -1,0 +1,1 @@
+- Fabian Küskinen Sanhueza, Secretario Regional Ministerial Metropolitano de Vivienda y Urbanismo Subrogante.
