@@ -1,0 +1,3 @@
+1. Poner término, a contar del día hábil siguiente a la notificación de la presente resolución, la suspensión del Proceso de la Consulta Indígena sobre el Anteproyecto de las Normas Secundarias de Calidad Ambiental para la protección de las aguas continentales superficiales de la cuenca del río Valdivia, establecida mediante resolución exenta Nº 258, del 25 de marzo de 2020, del Ministerio del Medio Ambiente.
+2. Reanudar, a contar del día hábil siguiente a la notificación de la presente resolución, la etapa de Diálogo de la referida Consulta Indígena.
+3. Incorpórese copia de la presente resolución al expediente administrativo del Proceso de Consulta Indígena referido en el resuelvo primero.
