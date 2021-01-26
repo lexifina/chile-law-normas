@@ -1,0 +1,4 @@
+Artículo segundo: Desígnese a las siguientes entidades gremiales y sus representantes como integrantes del "Consejo Nacional Consultivo de la Empresa de Menor Tamaño", en virtud del artículo cuarto letra e) de la ley Nº 20.416, y el artículo 5º, letra b) del decreto Nº 76, de 2010, de este Ministerio:
+a) Federación de Cámaras de Comercio y Turismo de la Región del Bío-Bío, representada por Andrés Alejandro Ananías Ananías, cédula nacional de identidad Nº 7.174.799-9.
+b) Cámara Regional de Comercio de Valparaíso, representada por Jennifer Claudia Fernández Quinlan, cédula nacional de identidad Nº 10.408.735-3.
+Se hace presente que las entidades gremiales señaladas en el presente artículo corresponden a las indicadas en el artículo 5º, letra b), del decreto Nº 76, de 2010. Esto es, entidades gremiales de idénticas características de las señaladas en el artículo primero, pero con domicilio en regiones distintas a la Metropolitana.
