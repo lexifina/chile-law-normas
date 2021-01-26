@@ -1,0 +1,3 @@
+Artículo único: Desígnense, a contar del 1 de enero de 2021, en la denominada "Mesa de Trabajo Norma Técnica de Acceso", establecida por la Subsecretaría General de la Presidencia, a los siguientes funcionarios:
+a) Don Néstor Reyes Avaria, cédula nacional de identidad N° 13.186.809-K, funcionario a contrata de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de titular ante la señalada mesa de trabajo.
+b) Don Jason Scherpenisse Guillon, cédula nacional de identidad N° 19.202.335-1, funcionario a contrata de la Subsecretaría de Economía y Empresas de Menor Tamaño, en calidad de suplente ante la referida mesa de trabajo.
