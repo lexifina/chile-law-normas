@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 10 de septiembre de 2020, a don Néstor Arturo Jofré Núñez, RUN Nº 5.348.422-0, de profesión Ingeniero de Ejecución en Química, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Tarapacá, grado 5º de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
