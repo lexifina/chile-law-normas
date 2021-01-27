@@ -1,0 +1,1 @@
+En Valparaíso, a 29 diciembre de 2020, firmó doña Alicia Gallardo Lagno, Directora Nacional del Servicio Nacional de Pesca y Acuicultura.- Jessica Fuentes Olmos, Directora Nacional (S), Servicio Nacional de Pesca y Acuicultura.
