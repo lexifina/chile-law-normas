@@ -1,0 +1,2 @@
+Por resolución N° 2.252, de 29 de diciembre de 2020, del Servicio Nacional de Pesca y Acuicultura, se modificó la resolución exenta número 648 , que incorporó nuevas medidas, por causa de fuerza mayor, a la resolución exenta número 565, ambas de 2020 y del Servicio Nacional de Pesca y Acuicultura, solo en cuanto al muestreo a realizar en el marco del Programa Sanitario de Vigilancia de Moluscos.
+El texto íntegro de la resolución se encuentra publicado en la página de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.
