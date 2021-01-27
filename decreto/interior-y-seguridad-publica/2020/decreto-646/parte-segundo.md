@@ -6,17 +6,17 @@ Apellidos : Stangher Quivira
 Nombre : Ricardo
 RUN : 10.761.645-4
 REGIÓN DE TARAPACÁ
-Institución : Ejército
-Grado : General de Brigada
-Apellidos : Bolívar Romero
-Nombre : Christián
-RUN : 9.633.859-7
+Institución : Armada
+Grado : Vicealmirante
+Apellidos : Marcic Conley
+Nombre : Yerko
+RUN : 8.882.710-4
 REGIÓN DE ANTOFAGASTA
 Institución : Fuerza Aérea
 Grado : General de Brigada Aérea (A)
-Apellidos : Nadeau Pavez
-Nombre : Pedro
-RUN : 11.472.471-8
+Apellidos : Pizarro Aste
+Nombre : Francisco
+RUN : 11.827.628-0
 REGIÓN DE ATACAMA
 Institución : Ejército
 Grado : General de Brigada
@@ -32,9 +32,9 @@ RUN : 10.717.197-5
 REGIÓN DE VALPARAÍSO
 Institución : Armada
 Grado : Contraalmirante
-Apellidos : Navajas Santini
-Nombre : Ramiro
-RUN : 9.056.738-1
+Apellidos : Lerdón Parra
+Nombre : Juan
+RUN : 9.449.940-2
 REGIÓN METROPOLITANA DE SANTIAGO
 Institución : Ejército
 Grado : General de División
@@ -62,9 +62,9 @@ RUN : 11.840.650-8
 REGIÓN DEL BIOBÍO
 Institución : Armada
 Grado : Contraalmirante
-Apellidos : Espinoza Sapunar
-Nombre : Patricio
-RUN : 9.890.861-7
+Apellidos : Parga Balaresque
+Nombre : Jorge
+RUN : 7.839.683-0
 REGIÓN DE LA ARAUCANÍA
 Institución : Ejército
 Grado : General de Brigada
