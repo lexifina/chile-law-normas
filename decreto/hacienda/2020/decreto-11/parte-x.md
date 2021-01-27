@@ -23,7 +23,9 @@ Las funciones antes señaladas son de naturaleza consultiva y en ningún caso pu
 11) Alberto Precht Rorris, RUT N° 14.120.363-0
 12) Hans Rosenkranz Silva, RUT N° 15.098.416-5
 13) Ernesto Silva Méndez, RUT N° 12.853.905-0
-14) Sergio Antonio Granados Aguilar, RUT Nº 6.221.645-K
+14) Sergio Decreto 611, HACIENDA
+N° 1
+D.O. 09.05.2020Antonio Granados Aguilar, RUT Nº 6.221.645-K
 15) Sonia Jeannette Schiess, RUT N° 21.217.935-3
 16) Un representante designado por el Programa de Naciones Unidas para el Desarrollo (PNUD) con acuerdo del Ministro de Hacienda.
 4°. Señálese que las personas designadas en el resuelvo 3 anterior, duran en sus tareas un año, a contar de la total tramitación del presente acto administrativo y previa manifestación de su voluntad en orden a participar en la referida CGP.
