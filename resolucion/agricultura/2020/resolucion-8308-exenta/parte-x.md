@@ -51,5 +51,5 @@ En caso que se detecte en el envío la presencia de semillas de malezas cuarente
 10. El transporte de granos de importación en los que se haya detectado la presencia de plagas cuarentenarias, deberá efectuarse en medios de transporte que aseguren que la carga no escurra al exterior durante todo el trayecto al lugar de tratamiento.
 11. Los granos y otros productos vegetales de importación destinados a consumo animal deberán cumplir con las condiciones establecidas para tal efecto, por la División de Protección Pecuaria del Servicio Agrícola y Ganadero.
 12. Las muestras de granos sin valor comercial deberán cumplir con todas las disposiciones estipuladas en este cuerpo legal.
-13. Derógase la resolución N° 2.677, de 1999 , que establece regulaciones de importación para granos y otros productos que indica, destinados a consumo e industrialización.
+13. Derógase la resolución N° 2.677, de 1999, que establece regulaciones de importación para granos y otros productos que indica, destinados a consumo e industrialización.
 14. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial.
