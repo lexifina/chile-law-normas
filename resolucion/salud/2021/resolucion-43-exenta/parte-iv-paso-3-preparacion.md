@@ -7,12 +7,12 @@ b. Se permiten salidas con fines laborales a adolescentes de residencias que se 
 Exceptúanse de la medida de este numeral a las personas mayores de 65 años y los enfermos crónicos. Sin perjuicio de lo anterior, en caso que estas personas decidan permanecer en un lugar distinto a su domicilio particular habitual, deberán estar en cuarentena por un tiempo indefinido.
 Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el Oficio Ordinario Nº 599, de 11 de enero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el Oficio Ordinario Nº 599, de 11 de enero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
-75. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación permanente, sujeto a las siguientes reglas:
+75. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación adecuada y permanente, sujeto a las siguientes reglas:
 a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidas desde sus bordes.
 76. De las actividades deportivas. Se autorizan las actividades deportivas en lugares públicos y privados, incluyendo el funcionamiento de gimnasios abiertos al público.
 Las actividades señaladas en este numeral no podrán contar con público.
-Podrán concentrarse un máximo de 25 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una máquina por cada 8 metros cuadrados de espacio disponible.
+Podrán concentrarse un máximo de 25 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una persona por cada 8 metros cuadrados de espacio disponible.
 En el caso de aquellas actividades que se realicen en lugares cerrados, deberán seguirse las siguientes reglas:
 a) En las salas de actividades dirigidas, no podrá haber más de 5 personas en cada una de ellas simultáneamente, existiendo una separación de al menos 2 metros entre personas.
 b) En las salas de máquinas, deberá existir, al menos 2 metros de distancia entre cada persona, con un aforo máximo de 1 persona por cada 8 metros cuadrados de la superficie útil.
@@ -21,7 +21,7 @@ d) Se permite el uso de camarines, duchas y casilleros dentro de cada bloque hor
 e) Deberá existir ventilación permanente y adecuada, sea esta natural o artificial.
 77. De los eventos particulares. Se permiten las reuniones en domicilios particulares con un máximo de 15 personas en total, incluyendo a los residentes. En caso de que en el domicilio vivan 15 o más personas, no pueden recibir visitas. Estas reuniones sólo estarán permitidas fuera del horario de aislamiento nocturno.
 78. De los eventos con público en que los asistentes tienen ubicación fija. Se permite la realización de este tipo de eventos, cumpliendo las siguientes reglas:
-a. El aforo máximo será de un máximo de 75 personas en lugares cerrados con ventilación natural y permanente y de 150 personas en lugares abiertos.
+a. El aforo máximo será de un máximo de 75 personas en lugares cerrados con ventilación adecuada y permanente y de 150 personas en lugares abiertos.
 b. No se podrán sumar los aforos de espacios abiertos y cerrados.
 c. Deberá utilizarse mascarilla de forma permanente.
 d. Podrán realizarse actividades distintas simultáneamente en lugares que cuenten espacios abiertos y cerrados, pero los asistentes de unos y otros no podrán tener ningún tipo de interacción, incluyendo baños y entradas y salidas.
@@ -39,5 +39,5 @@ b. Sin perjuicio de lo anterior, el aforo máximo será de 75 personas al aire l
 c. No se podrán sumar los aforos de espacios abiertos y cerrados
 d. Se prohíbe la realización de más de un evento en el mismo lugar.
 e. Se prohíbe la realización de estos eventos en residencias particulares.
-81. Del funcionamiento de espacios cerrados que atienden público. Se permite el funcionamiento de establecimientos cerrados que atienden público.
+81. Del funcionamiento de espacios abiertos y cerrados que atienden público. Se permite el funcionamiento de establecimientos cerrados que atienden público.
 Estos espacios tendrán un aforo máximo de 1 persona por cada 8 metros cuadrados del total de la superficie útil destinada a atención de público. En caso que el espacio sea menor a 8 metros cuadrados, se podrá atender como máximo una persona. Para el cálculo del aforo no se considerará las personas que trabajan en el lugar.

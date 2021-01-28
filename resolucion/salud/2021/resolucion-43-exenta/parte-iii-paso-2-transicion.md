@@ -9,7 +9,7 @@ Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir 
 Asimismo, se exceptúan aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el Oficio Ordinario Nº 599, de 11 de enero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 63. De los eventos particulares. Se permiten las reuniones en domicilios particulares con un máximo de 5 personas, incluyendo a sus residentes. En caso de que en el domicilio vivan 5 o más personas, no podrán recibir visitas. Este tipo de reuniones sólo estarán permitidas de lunes a viernes y fuera del horario de aislamiento nocturno.
 64. De los eventos con público en que los asistentes tienen una ubicación fija. Se permite la realización de este tipo de eventos, cumpliendo las siguientes reglas:
-a. El aforo máximo será de 10 personas en lugares cerrados con ventilación natural y permanente y de 20 personas en lugares abiertos.
+a. El aforo máximo será de 10 personas en lugares cerrados con ventilación adecuada y permanente y de 20 personas en lugares abiertos.
 b. No se podrán sumar los aforos de espacios abiertos y cerrados.
 c. Deberá utilizarse mascarilla de forma permanente.
 d. Solo se permite el consumo de alimentos si la actividad se realiza en un lugar abierto y con un aforo máximo de 10 personas.
@@ -26,5 +26,5 @@ a. Solo podrán atender público en lugares abiertos.
 b. Podrá haber un máximo de 4 personas por mesa.
 c. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidos desde sus bordes.
 Se prohíbe el consumo de alimentos dentro de espacios cerrados de centros comerciales.
-71. De la atención presencial de público en espacios cerrados. Se permite el funcionamiento de establecimientos cerrados que atiendan público.
+71. De la atención presencial de público en espacios abiertos y cerrados. Se permite el funcionamiento de establecimientos cerrados que atiendan público.
 Estos espacios tendrán un aforo máximo de 1 persona por cada 8 metros cuadrados de la superficie útil destinada a atención de público. En caso que el espacio sea menor a 8 metros cuadrados, se podrá atender como máximo una persona. Para el cálculo del aforo no se considerará las personas que trabajan en el lugar.
