@@ -1,0 +1,9 @@
+DEJA SIN EFECTO DECRETO EXENTO RA Nº125190/2, DE 2020, Y ESTABLECE ORDEN DE SUBROGACIÓN ESPECIAL PARA EL CARGO DE SUBSECRETARIA DE LA NIÑEZ
+Santiago, 22 de enero de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1 exento.
+Vistos:
+Lo dispuesto en la ley Nº 20.530, que Crea el Ministerio de Desarrollo Social y Familia y Modifica Cuerpos Legales que indica; en el decreto supremo Nº 15, de 2012 del Ministerio de Desarrollo Social, que aprueba el Reglamento Orgánico del Ministerio de Desarrollo Social; en el decreto Nº 10 de 2019, del Ministerio de Desarrollo Social y Familia, que modifica decreto supremo Nº 15, de 2012 del Ministerio de Desarrollo Social, en el sentido que indica; en el decreto con fuerza de ley Nº 1 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el numeral 22 del apartado del artículo 1 del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar por "Orden del Presidente de la República"; y en la resolución Nº 6 de 2019, de la Contraloría General de la República, que fija normas sobre la exención del trámite de Toma de Razón.
+Considerando:
+Que, el artículo 81 letra a) del DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, dispone que la autoridad facultada para efectuar el nombramiento podrá determinar otro orden de subrogación, en los casos de exclusiva confianza.
+Que, en este contexto, el cargo de Subsecretaria de la Niñez es de exclusiva confianza de S.E. el Presidente de la República.
+Decreto:
