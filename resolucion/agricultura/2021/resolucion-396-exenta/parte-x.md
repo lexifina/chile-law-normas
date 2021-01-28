@@ -1,0 +1,2 @@
+1. Modifíquese la resolución Nº 8.308 de 2020 que "Aprueba texto coordinado y sistematizado de la resolución que establece regulaciones de importación para granos y otros productos que indica, destinados a consumo e industrialización, actualiza tratamientos y deroga resolución Nº 2.677/1999", en el sentido de reemplazar en el resuelvo número 2.2.1, los requisitos para la especie arveja (Pisum sativum), de los orígenes que indica, quedando como se señala a continuación:
+2. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial.
