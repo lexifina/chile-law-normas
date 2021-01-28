@@ -14,6 +14,12 @@ Las pruebas de soporte del SAE se deberán desarrollar de acuerdo a lo estableci
 3. PRUEBAS DE DESBLOQUEO NACIONAL DEL TERMINAL
 El objetivo de estas pruebas es validar que los dispositivos no estén bloqueados para operar en ninguna de las concesionarias del país.
 Para ello será necesario hacer pruebas de registro respecto de cada terminal, utilizando tarjetas SIM -o sus equivalentes tecnológicos- de todas las concesionarias, por tecnología y por cada banda disponible en el país, según lo establecido en el Anexo I.
+3 BIS. PRUEBAS DE HABILITACIÓN DE SERVICIO DE RADIODIFUSIÓN:
+El objetivo de estas pruebas es validar que los equipos móviles que dispongan de la facilidad de recepción y sintonización del servicio de radiodifusión, tengan habilitada y mantengan activa dicha funcionalidad de cara a su comercialización en el país, disponiendo para ello de una aplicación que permita la sintonización de radioemisoras.
+Al respecto se debe verificar lo siguiente:
+i) Que cuenta con funcionalidad de sintonización no deshabilitable desde la interfaz de usuario.
+ii) Que cuenta con aplicación de sintonización no desinstalable desde la interfaz de usuario.
+iii) La efectiva recepción de la señal del servicio de radiodifusión sonora en el segmento de frecuencia modulada (FM).
 4. CERTIFICADO:
 4.1. El certificado generado, una vez concluido en forma exitosa el proceso de homologación, deberá contener al menos la siguiente información:
 Nombre de empresa homologadora:
@@ -30,6 +36,7 @@ Versión de Software de personalización concesionaria(de existir):
 IMEI
 Fecha término homologación:
 Indicar Valor Máximo de SAR, según lo establecido en el artículo 18° de la resolución exenta N° 403, de 2008, y sus modificaciones, de la Subsecretaría de Telecomunicaciones.
+Dispone de Servicio de Radiodifusión: (SI/NO)
 4.2. En base al resultado de esta homologación, la empresa certificadora determinará el tipo de logotipo que deberán ostentar los terminales que se comercialicen en el país, según lo establecido en el artículo 2º de la presente resolución.
 4.3. Asimismo, por medio de este certificado se acreditará que el modelo en él individualizado ha sido sometido a las pruebas de homologación contempladas en el denominado Protocolo Básico de Homologación, las cuales han resultado exitosas, y según lo cual se entenderá que los dispositivos que cumplan las características contenidas en este certificado cumplen cabalmente con la Normativa de Subtel para poder ser comercializados en el país y les corresponde utilizar el logotipo de aquellos previstos en el artículo 2º de la presente norma que al efecto se haya determinado para el respectivo modelo homologado:
 Ejemplo: Un terminal que producto de las pruebas resulta que soporta todas las bandas en todas las tecnologías, llevará el logo:
