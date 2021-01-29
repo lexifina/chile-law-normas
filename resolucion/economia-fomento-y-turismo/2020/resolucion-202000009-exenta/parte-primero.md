@@ -1,1 +1,0 @@
-Artículo primero: Desígnese a doña Camila Carrasco Donoso, cédula de identidad N° 16.370.516-8 y a don Felipe Vial Tagle, cédula de identidad N° 15.378.359-4, como miembros titulares, representantes del Ministerio de Economía, Fomento y Turismo, en el Consejo Directivo del Comité Innova Chile.
