@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Florencia Canales Gana, cédula de identidad Nº 18.783.351-5, y a don Felipe Vial Tagle, cédula de identidad Nº 15.378.359-4, como miembros titulares, representantes del Ministerio de Economía, Fomento y Turismo, en el Consejo Directivo del Comité Innova Chile.
