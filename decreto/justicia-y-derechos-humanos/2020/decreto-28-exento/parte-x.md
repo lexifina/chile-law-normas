@@ -1,2 +1,0 @@
-1°. Reajústase el arancel máximo que podrán percibir los mediadores inscritos en el Registro de Mediadores que establece la ley N° 19.968 y su Reglamento, en la suma de $93.786.- (noventa y tres mil setecientos ochenta y seis pesos), por cada sesión realizada durante un proceso de mediación.
-2°. Déjase sin efecto el decreto exento N° 1.591, de 1 de agosto de 2019, del Ministerio de Justicia y Derechos Humanos , que Reajusta Arancel Máximo que podrán percibir los Mediadores inscritos en el Registro de Mediadores de la ley N° 19.968.
