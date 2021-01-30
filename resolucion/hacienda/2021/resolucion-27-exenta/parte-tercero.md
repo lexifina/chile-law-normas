@@ -1,0 +1,1 @@
+Tercero.- Declárase que las actividades o establecimientos exceptuados de la paralización, podrán considerar un funcionamiento necesario o indispensable, resguardando siempre la seguridad y salud de sus trabajadores, así como la adecuada provisión de los bienes y servicios a la ciudadanía.
