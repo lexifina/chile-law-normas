@@ -1,0 +1,9 @@
+COMISIONA A DON TEODORO RIBERA NEUMANN, MINISTRO DE RELACIONES EXTERIORES, PARA ASISTIR A LA REUNIÓN DE CANCILLERES DEL G-20, EN NAGOYA, JAPÓN
+Núm. 190.- Santiago, 21 de noviembre de 2019.
+Vistos:
+La ley Nº 21.080, que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; el DFL Nº 29 de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834; la Ley Nº 21.125 sobre Presupuesto para el año 2019; el decreto del Ministerio de Hacienda Nº 705 de 2016; el DFL Nº 33 de 1979, el decreto Nº 275 de 2017, la resolución exenta Nº 1.882 de 2018, todos del Ministerio de Relaciones Exteriores, y la resolución Nº 6 de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, durante los días 22 y hasta el 23 de noviembre de 2019, en Nagoya, Japón, se desarrollará la Reunión de Cancilleres del G-20, grupo que reúne a las mayores economías del planeta y al que nuestro país asiste como invitado del país anfitrión, Japón.
+2. Que, en razón de lo expuesto, el Sr. Teodoro Ribera Neumann, Ministro de Relaciones Exteriores, se trasladará hasta Nagoya a fin de asistir a la reunión en comento, actividad que se enmarca dentro de las funciones propias que le corresponden al Sr. Canciller, en particular la referida a ejecutar la política exterior que formula el Presidente de la República.
+3. Que, la justificación para que la presente solicitud de comisión de servicio no se ajustara a los plazos establecidos en el Instructivo Presidencial Nº 2, del 11 de febrero de 2019, se debió a que la agenda fue confirmada con poco tiempo de antelación.
+Decreto:
