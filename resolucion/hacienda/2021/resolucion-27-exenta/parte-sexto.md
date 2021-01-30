@@ -1,0 +1,1 @@
+Sexto.- La presente resolución habilitará a los trabajadores afiliados al Seguro de Desempleo de la ley Nº 19.728, a acceder a las prestaciones establecidas en el Título I de la ley Nº 21.227, de acuerdo a las condiciones establecidas en el inciso final del artículo 1 de la antedicha ley.
