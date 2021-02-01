@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Álvaro Pillado Irribarra, Ministro de Bienes Nacionales (S).- María José Zaldívar, Ministra del Trabajo y Previsión Social.- Felipe Ward Edwards, Ministro de Vivienda y Urbanismo.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Gerardo Sanz de Undurraga, Subsecretario de Bienes Nacionales Subrogante.
