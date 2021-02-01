@@ -1,0 +1,1 @@
+II. Dese cumplimiento a lo dispuesto en el artículo 71 de la ley Nº 18.575 y artículo 7 letra g) de la ley Nº 20.285, publicándose este reglamento en la página web del Gobierno Regional de Valparaíso www.gorevalparaiso.cl.
