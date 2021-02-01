@@ -1,0 +1,9 @@
+DEJA SIN EFECTO DECRETO Nº 116 DE 2001 Y SUS MODIFICACIONES, Y ESTABLECE ORDEN DE SUBROGACIÓN PARA EL CARGO DE SECRETARIO(A) REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE ATACAMA
+Núm. 479 exento.- Santiago, 11 de diciembre de 2020.
+Vistos:
+Las necesidades del Servicio; lo establecido en los artículos 24, 38 y 110 de la Constitución Política de la República de Chile; artículos 1 y 2 del DFL Nº 1-19.653, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículos 61, 62 y 63 de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; artículos 79 y siguientes del DFL Nº 29, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, Estatuto Administrativo; Ley Nº 19.880 sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Organos de la Administración del Estado; artículo 1º Nº 22 del decreto Nº 19, Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; resolución Nº 6, de 2019, emitida por la Contraloría General de la República.
+Considerando:
+Que, es imprescindible establecer normas para la subrogación del cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Atacama, atendida la naturaleza de la función ejercida por esta autoridad.
+Que, mediante decreto Nº 116 de fecha 28 de mayo de 2001, se estableció orden de subrogación para el cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Atacama, el cual fue modificado mediante el decreto exento Nº 96 de fecha 11 de febrero de 2014 y el decreto exento Nº 300 de fecha 9 de octubre de 2018.
+Que, por razones de buen servicio se requiere modificar el orden de subrogación.
+Decreto:
