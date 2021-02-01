@@ -1,6 +1,6 @@
 # Resolución 1140 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL D.S. Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDA CONSTRUIDA O PARA LA ASOCIACIÓN O ADSCRIPCIÓN A UNA VIVIENDA DE LA NÓMINA DE OFERTA, EN LAS REGIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147965&idVersion=2020-12-17>
-- Date: 2020-12-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de diciembre de 2020 (2020-12-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147965&idVersion=2021-02-01>
+- Date: 2021-02-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de febrero de 2021 (2021-02-01))
 - Text layer: html
 - Units: full text (no article headings found)
