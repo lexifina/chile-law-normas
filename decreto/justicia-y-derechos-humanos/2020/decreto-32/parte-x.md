@@ -1,3 +1,0 @@
-1°.- Extiéndase por el plazo de un año a contar de la fecha de su vencimiento, la vigencia de todas las cédulas de identidad para chilenos que expiren durante el año 2020.
-2°.- Lo anterior, con el objetivo de acreditar identidad en el territorio nacional y utilizar las cédulas cuya vigencia se extiende en diligencias, trámites y gestiones que requieran la exhibición de esta documentación.
-3°.- La extensión de la vigencia de las cédulas de identidad, decretada por el presente acto, no habilita a aquellas cédulas vencidas como documento de viaje para ingresar a países extranjeros y es sin perjuicio de lo establecido en el artículo 68 de ley N° 18.700 , Orgánica Constitucional sobre Votaciones Populares y Escrutinios.
