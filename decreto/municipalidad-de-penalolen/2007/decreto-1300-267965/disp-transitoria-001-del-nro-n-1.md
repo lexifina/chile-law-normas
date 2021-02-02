@@ -1,1 +1,0 @@
-Primera: La presente Ordenanza entrará en vigencia a contar del mes de Enero de 2008. Sin perjuicio de lo anterior, los comerciantes que posean máquinas de destreza instaladas sin autorización, dispondrán de un plazo de sesenta días para ajustarse a las disposiciones de la presente Ordenanza.
