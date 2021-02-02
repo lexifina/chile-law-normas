@@ -1,1 +1,0 @@
-3.- Publíquese en el Diario Oficial el texto de la Ordenanza Local de Máquinas de Destreza en que se pueda obtener ganancia de dinero para el usuario, que comenzará a regir a contar del 1 de enero de 2008.
