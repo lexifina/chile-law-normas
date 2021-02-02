@@ -1,1 +1,0 @@
-Artículo 6°: Presentada la solicitud de autorización con la documentación requerida en el artículo precedente, será acogida a tramitación, en caso de faltar algún documento la solicitud se tendrá por no presentada.
