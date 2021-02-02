@@ -1,1 +1,0 @@
-Artículo 12°: La existencia de máquinas de azar será denunciada a la Intendencia y a la Superintendencia de Casinos de Juego, sin perjuicio de efectuar las denuncias a la Fiscalía pertinente, poniendo a disposición de esta última las máquinas respectivas. Esta infracción será causal de caducidad de la patente comercial correspondiente.

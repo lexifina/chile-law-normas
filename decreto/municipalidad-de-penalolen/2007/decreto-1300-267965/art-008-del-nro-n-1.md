@@ -1,1 +1,0 @@
-Artículo 8°: Analizados los antecedentes favorablemente, se remitirán al Honorable Concejo Municipal, a fin de requerir su acuerdo para el otorgamiento o denegación de la solicitud de autorización de la(s) máquina(s) de destreza.
