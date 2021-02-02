@@ -1,0 +1,1 @@
+1. Autorízase a la importadora DITAB Chile SpA, para la comercialización en el país del producto de tabaco de la marca Springfield, en las variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
