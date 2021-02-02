@@ -1,1 +1,0 @@
-Artículo 2°: La mantención de toda clase de máquinas de destreza en locales comerciales requiere el otorgamiento previo de permiso municipal, afecto al pago de derechos municipales, de conformidad a las disposiciones de la presente ordenanza.
