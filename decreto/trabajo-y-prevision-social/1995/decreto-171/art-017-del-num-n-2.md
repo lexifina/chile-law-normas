@@ -1,5 +1,2 @@
-Artículo 17°.- Asistencia Social:
-El Bienestar, por medio de su Asistente Social podrá:
-a) Otorgar asistencia personalizada de carácter educativo, social, biosíquica y/o familiar, a los afiliados que teniendo problemas o necesidades en esas áreas requieran atención profesional al respecto.
-Los mecanismos a utilizar para lograr los mejores resultados en los aspectos indicados consistirán en visitas domiciliarias, informes sociales, entrevistas, seguimientos de casos, trámites administrativos, fichas individuales y, en general, todas las técnicas profesionales que cada caso aconseje.
-b) Desarrollará acciones tendientes a informar a los afiliados sobre la legislación de carácter social vigente en el país, con el objeto de que éstos puedan usar en su beneficio los derechos que de ella emanen.
+Artículo 17°.- El derecho a solicitar los beneficios que concede el Bienestar caducará luego de transcurridos 6 meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlo.
+En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de sus funciones.
