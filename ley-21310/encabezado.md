@@ -1,0 +1,4 @@
+LEY NÚM. 21.310
+MODIFICA LA LEY Nº 17.798, SOBRE CONTROL DE ARMAS, Y OTRAS DISPOSICIONES, PARA SANCIONAR PENALMENTE LA FABRICACIÓN, IMPORTACIÓN, COMERCIALIZACIÓN, DISTRIBUCIÓN, VENTA, ENTREGA A CUALQUIER TÍTULO, Y EL USO DE FUEGOS ARTIFICIALES, EN LAS CONDICIONES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley iniciado en dos mociones refundidas, la primera, correspondiente al boletín N° 12.649-25 de los diputados Gonzalo Fuenzalida Figueroa y Cristhian Moreira Barros, y del exdiputado Mario Desbordes Jiménez; la segunda, correspondiente al boletín N° 12.656-25 de las diputadas Karin Luck Urban y Erika Olivera De La Fuente, y de los diputados Andrés Celis Montt, Marcos Ilabaca Cerda, Raúl Leiva Carvajal y Daniel Verdessi Belemmi.
+Proyecto de ley
