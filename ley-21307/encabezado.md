@@ -1,0 +1,4 @@
+LEY NÚM. 21.307
+MODIFICA EL FONDO DE GARANTÍA PARA PEQUEÑOS Y MEDIANOS EMPRESARIOS (FOGAPE), CON EL OBJETO DE POTENCIAR LA REACTIVACIÓN Y RECUPERACIÓN DE LA ECONOMÍA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley
