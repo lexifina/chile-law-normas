@@ -1,0 +1,11 @@
+MODIFICA Y APRUEBA TEXTO REFUNDIDO CRITERIOS PARA LA ACREDITACIÓN DE PROGRAMAS DE POSTGRADO
+Núm. DJ 233-4 exenta.- Santiago, 13 de enero de 2021.
+Vistos:
+Lo dispuesto en la Ley Nº 20.129/2006, que Establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior, la Ley Nº 21.091/2018, sobre Educación Superior, la resolución exenta DJ Nº006-4, de 24 de abril de 2013, que aprueba los Criterios para la Acreditación de Programas de Postgrado; el oficio circular DP-001299-15, de 20 de julio de 2015; la resolución exenta DJ Nº176-4, de 16 de septiembre de 2020; el Acta de sesión ordinaria Nº 1.745, de 21 de octubre de 2020; y la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+Que, la ley 20.129, en su artículo 6º, establece que la Comisión Nacional de Acreditación, es un organismo autónomo, con personalidad jurídica y patrimonio propio, cuya función es evaluar, acreditar y promover la calidad de las Universidades, Institutos Profesionales y Centros de Formación Técnica autónomos, así como de las carreras y programas que ellos ofrecen.
+Que, la Comisión mediante la resolución exenta DJ Nº 006-4, de 24 de abril de 2013, aprobó los Criterios para la Acreditación de Programas de Postgrado, instrumento modificado por la resolución exenta DJ Nº 176-4, de 16 de septiembre de 2020.
+Que, mediante el oficio DP-001299-15, de 20 de julio de 2015, la Comisión comunicó a las instituciones de educación superior la forma en que se debe contabilizar la productividad académica de aquellas mujeres que participan en núcleos y claustros de los programas de postgrado, cuando han tenido hijos dentro de los cinco años anteriores a la presentación de los antecedentes.
+Que, en la sesión ordinaria Nº 1.745, de 21 de octubre de 2020, la Comisión debatió sobre lo señalado en el considerando anterior, acordando la actualización en la forma en que se debe contabilizar, facilitando el proceso y ampliando los medios por los cuales se pueda acreditar dicha situación.
+Que, en atención a las modificaciones introducidas al documento de Criterios para la Acreditación de Programas de Postgrado, para una fácil comprensión, se hace necesario aprobar inmediatamente después de su nueva modificación su texto refundido.
+Resuelvo:
