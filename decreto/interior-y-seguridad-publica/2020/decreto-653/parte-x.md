@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Defensa Nacional, a don Baldo Petar Prokurica Prokurica, RUN Nº 5.261.867-3, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
