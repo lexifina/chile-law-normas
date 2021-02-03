@@ -1,2 +1,2 @@
-Artículo 7°.- Los fondos del Bienestar deberán ser depositados en cuentas corrientes bancarias, las cuales serán subsidiarias de la Cuenta Unica Fiscal, contra la cual girarán conjuntamente el Director del Servicio Electoral o la persona que éste designe, y el Jefe del Bienestar como titulares.
-En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que la Dirección del Servicio Electoral haya designado en calidad de suplentes.
+Artículo 7°.- Los fondos del Servicio de Bienestar serán depositados en una cuenta corriente bancaria habilitada por el Servicio Electoral, contra la cual girarán conjuntamente como titulares, el Jefe de la División de Desarrollo de Personas y Jefe de Bienestar.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados indistintamente por los funcionarios autorizados como giradores en calidad de suplentes.
