@@ -1,1 +1,5 @@
-Artículo 16°.- El Consejo Administrativo del Bienestar fijará el porcentaje que podrá destinarse a los beneficios a que se refieren los artículos 14° y 15°, el que no podrá exceder del 10% del presupuesto del Bienestar.
+Artículo 16°.- Asistencia Social:
+El Bienestar, por medio de su Asistente Social podrá:
+a) Otorgar asistencia personalizada de carácter educativo, social, biosíquica y/o familiar, a los afiliados que teniendo problemas o necesidades en esas áreas requieran atención profesional al respecto.
+Los mecanismos a utilizar para lograr los mejores resultados en los aspectos indicados consistirán en visitas domiciliarias, informes sociales, entrevistas, seguimientos de casos, trámites administrativos, fichas individuales y, en general, todas las técnicas profesionales que cada caso aconseje.
+b) Desarrollará acciones tendientes a informar a los afiliados sobre la legislación de carácter social vigente en el país, con el objeto de que éstos puedan usar en su beneficio los derechos que de ella emanen.
