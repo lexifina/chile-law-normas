@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 24 de enero de 2021.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Cristián de la Maza Riquelme, Ministro de Defensa Nacional (S).- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
