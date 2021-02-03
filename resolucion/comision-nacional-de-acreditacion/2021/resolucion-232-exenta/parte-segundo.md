@@ -1,0 +1,1 @@
+Segundo: Mantiénese, en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el desarrollo de los Procesos de Acreditación de Programas de Postgrado y Especialidades del Área de la Salud, aprobado mediante la resolución exenta DJ Nº 045-4, de 19 de diciembre de 2019.
