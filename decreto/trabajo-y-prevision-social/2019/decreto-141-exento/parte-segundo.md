@@ -21,11 +21,11 @@ IV. Regiones de Magallanes y la Antártica Chilena, y de Tarapacá, cuyo orden d
 3) Director(a) Regional del Servicio Nacional de Capacitación y Empleo
 4) Director(a) Regional del Instituto de Previsión Social.
 V. Región de Los Lagos, cuyo orden de subrogación será el siguiente:
-1) Director(a) Regional del Servicio Nacional de Capacitación y Empleo.
-2) Director(a) Regional del Instituto de Seguridad Laboral.
-3) Director(a) Regional del Trabajo.
-4) Director(a) Regional del Instituto de Previsión Social.
-5) Administrador(a) de la Unidad de Crédito de la Dirección General del Crédito Prendario.
+1) Director(a) Regional Instituto de Previsión Social, IPS.
+2) Director(a) Regional del Trabajo.
+3) Director(a) Regional del Servicio Nacional de Capacitación y Empleo, Sence.
+4) Director(a) Regional del Instituto de Seguridad Laboral, ISL.
+5) Administrador(a) Regional de la Dirección General de Crédito Prendario, Dicrep.
 VI. Región del Biobío, cuyo orden de subrogación será el siguiente:
 1) Director(a) Regional del Trabajo.
 2) Administrador(a) de la Unidad de Crédito de la Dirección General del Crédito Prendario.
