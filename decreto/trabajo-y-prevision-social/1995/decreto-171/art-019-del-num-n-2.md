@@ -1,1 +1,0 @@
-Artículo 19°.- El cupo mensual para descuentos por concepto de préstamos y créditos de casas comerciales no podrá exceder al 30% de la renta imponible mensual para pensiones de cada afiliado, o de su pensión según corresponda.
