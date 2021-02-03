@@ -1,0 +1,1 @@
+Tercero: Déjese sin efecto, a partir de la fecha de total tramitación del presente acto administrativo, la resolución exenta Nº 301, de 2020 , que aprueba Protocolo Excepcional de Levantamiento de Información de Manera Remota para la Ficha Básica de Emergencia para déficit hídrico.
