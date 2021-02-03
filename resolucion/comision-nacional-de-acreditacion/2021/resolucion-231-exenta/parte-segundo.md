@@ -1,0 +1,1 @@
+Segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación Obligatoria de Carreras y Programas de Pregrado, aprobado mediante la resolución exenta DJ N° 46-4, de 19 de diciembre de 2019.
