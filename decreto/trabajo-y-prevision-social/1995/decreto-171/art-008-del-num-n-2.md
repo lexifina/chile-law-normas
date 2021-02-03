@@ -15,3 +15,4 @@ m) Atención de urgencia, primeros auxilios y enfermería;
 n) Atención obstétrica;
 ñ) Traslados de enfermos;
 o) Insumos necesarios para el otorgamiento de las prestaciones de las letras b), d), g), h), i), j) y m) precedentes.
+El Consejo Administrativo determinará anualmente los porcentajes de las bonificaciones y monto máximo a que se podrá acceder por cada prestación.
