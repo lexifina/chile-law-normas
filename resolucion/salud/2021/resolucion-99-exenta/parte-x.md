@@ -1,0 +1,1 @@
+1. Rectifíquese el numeral 1.5.i de la resolución exenta Nº 95, de 2021, del Ministerio de Salud , en el sentido de señalar que retrocede al "Paso 1: Cuarentena" la zona urbana de la comuna de Coyhaique.
