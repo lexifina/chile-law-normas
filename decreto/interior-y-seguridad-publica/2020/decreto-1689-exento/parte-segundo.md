@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto la autorización para circular en horario inhábil, otorgada por el decreto exento Nº 1.029 de fecha 10 de mayo de 2017 , a los vehículos arrendados para su uso en la Región de Arica y Parinacota, por cuanto el contrato de arrendamiento ha terminado.
