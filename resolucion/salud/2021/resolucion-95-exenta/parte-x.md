@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 43, de 2021, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 43, de 2021, del Ministerio de Salud.
 1. Región de Arica y Parinacota
 i. La comuna de Arica
 2. Región de Atacama
@@ -11,7 +11,7 @@ ii. La zona urbana de la comuna de Curaco de Vélez
 iii. La zona urbana de la comuna de Quemchi
 iv. La zona urbana de la comuna de Quinchao
 5. Región de Aysén del General Carlos Ibáñez del Campo
-i. La comuna de Coyhaique.
+i. La zona urbana de la comuna de Coyhaique.
 En consecuencia, los habitantes de dichas localidades deberán permanecer en cuarentena o aislamiento, es decir, en sus domicilios habituales, además de observar las medidas dispuestas para el "Paso 1: Cuarentena" en la resolución exenta Nº 43, ya citada.
 La medida de este numeral empezará a regir a contar de las 05:00 horas del día 4 de febrero de 2021 y durará indefinidamente hasta que las condiciones epidemiológicas permitan su suspensión.
 2. Dispóngase que las localidades que se indican a continuación pasarán al "Paso 2: Transición" del que trata el Capítulo II de la resolución exenta Nº 43, de 2021, del Ministerio de Salud.
