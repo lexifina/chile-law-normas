@@ -1,0 +1,2 @@
+Artículo segundo: Sustitúyase el encabezado del artículo segundo de la resolución administrativa exenta N° 1.253, de 2018 , por el siguiente:
+"Deléguese en la (el) Jefa de la División Jurídica, o en quien la (lo) subrogue, el ejercicio de las siguientes atribuciones y la facultad de firmar bajo la fórmula "Por orden del Subsecretario" los actos que se describen a continuación, según corresponda:".
