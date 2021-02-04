@@ -1,0 +1,3 @@
+Artículo primero: Formalízase la designación como integrantes del Consejo del Arte y la Industria Audiovisual, en conformidad con lo dispuesto en el artículo 5º, letra l) de la ley Nº 19.981, sobre Fomento Audiovisual, de las siguientes personas:
+- Jimmy Hugh Campillay Corvetto, cédula nacional de identidad 8.208.393-6, realizada por el Centro Cultural Organizarte Ovalle, en su calidad de entidad regional más representativa de la actividad audiovisual.
+- José Robinson Araya Cornejo, cédula nacional de identidad 9.637.972-2, para un segundo período, realizada por el Centro Cultural de Promoción Cinematográfica de Valdivia, en su calidad de entidad regional más representativa de la actividad audiovisual.
