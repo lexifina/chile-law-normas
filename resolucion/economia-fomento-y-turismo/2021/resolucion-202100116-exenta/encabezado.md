@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN N° 1.253, DE 2018, QUE DELEGA EJERCICIO DE ATRIBUCIONES Y FACULTAD DE FIRMAR EN LAS MATERIAS QUE INDICA
+Núm. 202100116 exenta.- Santiago, 28 de enero de 2021.
+Vistos:
+Lo dispuesto en la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en el decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda; en el decreto supremo N° 747, de 1953, del Ministerio de Economía y Comercio; en el artículo 51 de la ley N° 21.306 que otorga reajuste de remuneraciones a los trabajadores del Sector Público, concede aguinaldos que señala, concede otros beneficios que indica, y modifica diversos cuerpos legales; en la resolución exenta N° 1.253, de 2018, de la Subsecretaría de Economía y Empresas de Menor Tamaño; y en la resolución Nos 6 y 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón, o la norma que la reemplace.
+Considerando:
+1. Que, el artículo 41 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, permite la posibilidad de delegar el ejercicio de las atribuciones y facultades propias, en los términos y con los requisitos allí señalados.
+2. Que, asimismo, el referido artículo también establece la posibilidad de delegar la facultad de firmar, por orden de la autoridad delegante, en determinados actos sobre materias específicas.
+3. Que, mediante resolución exenta N° 1.253, de 2018, de la Subsecretaría de Economía y Empresas de Menor Tamaño, se delegó el ejercicio de determinadas atribuciones y facultad de firmar ciertas materias, en quienes se indica.
+4. Que, por razones de buen servicio relativas a la necesidad de garantizar la debida continuidad del mismo, resulta necesario modificar la resolución individualizada en el considerando precedente.
+Resuelvo:
