@@ -1,0 +1,4 @@
+1. Establécese la Red Vial Básica de la ciudad de Concepción, la que estará constituida por aquellas vías comprendidas en su radio urbano, que, conforme la categoría vial correspondiente, se detallan en el siguiente cuadro:
+2. Cualquier modificación a las características físicas u operacionales de las vías antes individualizadas, que comprometan la operación de vehículos y/o peatones, así como los proyectos de construcción de nuevas vías que incidan en la red vial básica, deberán contar con la aprobación de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana de Santiago.
+3. Déjese sin efecto la resolución exenta N° 632, de fecha 15 de noviembre de 1989 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío.
+4. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
