@@ -1,1 +1,0 @@
-Artículo segundo: Se deja constancia que el subrogante que corresponda, en caso de ser necesario y por razones de buen servicio, asumirá sus funciones de inmediato, sin esperar la total tramitación del presente acto administrativo.
