@@ -1,0 +1,1 @@
+Artículo segundo. De no contarse con el sistema a que se refiere el inciso primero del artículo 5 del presente reglamento a la fecha de su entrada en vigencia, deberá efectuarse la tramitación de cada procedimiento en formato escrito y físico, hasta la implementación del sistema de tramitación electrónica.
