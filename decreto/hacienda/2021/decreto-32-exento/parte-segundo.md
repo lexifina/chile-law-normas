@@ -1,0 +1,3 @@
+Artículo segundo: Modifícase el decreto exento Nº 130, de 24 de abril de 2020 , del Ministerio de Hacienda, que aprueba Reglamento de Administración del Fondo de Garantía para Pequeños y Medianos Empresarios aplicable a las líneas de Garantía Covid-19, en su artículo único, en el siguiente sentido:
+1. Reemplázase, en el literal a) del artículo 14 , la expresión "entre 24 y 48 meses" por la expresión: "de máximo 60 meses".
+2. Reemplázase, en el artículo 15 , las dos veces que aparece en el texto, la expresión "más allá del 30 de abril de 2025" por la expresión: "más allá del 30 de abril de 2026".
