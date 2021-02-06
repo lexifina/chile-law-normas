@@ -1,0 +1,10 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN EN LA REGIÓN DE LA ARAUCANÍA
+Núm. 206.- Santiago, 18 de diciembre de 2020.
+Vistos:
+Lo dispuesto en el artículo 32º, Nº 10 y 35, de la Constitución Política de la República de Chile; en la ley Nº 18.956, que Reestructura el Ministerio de Educación Pública; el DFL Nº 29, promulgado en 2004 y publicado en el Diario Oficial en 2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 2, de 2016, de Educación, que fija la planta del Ministerio de Educación; el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; las resoluciones Nº 6 y Nº 7 de 2019, ambas de la Contraloría General de la República, el oficio reservado Nº 1372, de 2020, del Intendente de la Región de la Araucanía, mediante el cual se remite la propuesta formal de la terna para proveer el cargo de Secretario Regional Ministerial de Educación de la Región de la Araucanía; y antecedentes adjuntos.
+Considerando:
+Que, mediante decreto Nº 484, de 2018, de Educación , se nombró a don Juan Luis Salinas Urrutia en el cargo de Secretario Regional Ministerial de Educación en la Región de la Araucanía.
+Que, con fecha 11/12/2020, el Sr. Salinas Urrutia presentó su renuncia voluntaria al mencionado cargo, a contar de 21/12/2020.
+Que, debido a lo anterior, debe ser nombrado un nuevo Secretario Regional Ministerial de Educación en la Región citada.
+Que, la persona que se nombra, don Edison Emilio Tropa Sandoval, tiene los antecedentes de ingreso a la administración pública, se encuentran vigentes en la Contraloría General de la República.
+Decreto:
