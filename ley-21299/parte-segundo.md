@@ -1,0 +1,1 @@
+Artículo segundo.- Los contratos de crédito de postergación sólo podrán celebrarse dentro del plazo de cuatro meses contado desde la primera adjudicación de la primera licitación efectuada bajo esta ley y su reglamento.".
