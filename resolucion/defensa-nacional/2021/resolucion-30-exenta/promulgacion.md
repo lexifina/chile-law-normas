@@ -1,0 +1,1 @@
+Valparaíso, 29 de enero de 2021.- Por orden del Sr. Director General, Mauricio Arenas Menares, Capitán de Navío, Subdirector.- Jorge Arancibia Simken, Capitán de Corbeta JT, Jefe Depto. Jurídico Subrogante.
