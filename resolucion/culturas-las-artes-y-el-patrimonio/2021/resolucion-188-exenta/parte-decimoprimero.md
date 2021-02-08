@@ -1,0 +1,1 @@
+Artículo decimoprimero: De la plataforma digital y reporte de cumplimiento de mecanismos de participación ciudadana. A través de plataformas digitales se difundirá y socializará el diseño, ejecución y evaluación de los mecanismos de participación ciudadana comprometidos por este Ministerio.

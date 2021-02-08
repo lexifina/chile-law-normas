@@ -1,0 +1,1 @@
+Segundo: Adóptense por la Sección de Participación Ciudadana, Género e Inclusión -o la dependencia que le suceda en sus funciones- las medidas administrativas necesarias para dar efectivo cumplimiento a la norma de participación ciudadana que se aprueba por este acto administrativo, en el marco de las funciones que le competen.
