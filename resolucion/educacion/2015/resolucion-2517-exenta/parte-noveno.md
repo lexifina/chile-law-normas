@@ -1,3 +1,0 @@
-Del Acceso a Información Relevante
-Artículo noveno: El Consejo pondrá en conocimiento público información relevante acerca de sus políticas, planes, programas, acciones y presupuestos asegurando que ésta sea oportuna, completa y ampliamente accesible.
-Toda información que el Consejo considere relevante será publicada en su sitio electrónico, de manera que pueda ser conocida por la ciudadanía, la cual podrá efectuar consultas y sugerencias a través de los canales de atención al público coordinados a través del Sistema Integral de Información y Atención Ciudadana (SIAC). Los mecanismos contemplados en la ley Nº 20.285 también servirán para estos fines.
