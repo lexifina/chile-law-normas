@@ -1,1 +1,0 @@
-Artículo decimoprimero: Plataforma Digital Reporte de Cumplimiento de Mecanismos de Participación Ciudadana. A través de plataformas digitales se difundirá y socializará el diseño, ejecución y evaluación de los mecanismos de participación ciudadana comprometidos por este Servicio.
