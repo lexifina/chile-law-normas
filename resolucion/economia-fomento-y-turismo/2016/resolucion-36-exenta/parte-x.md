@@ -24,6 +24,7 @@ La operación de los Proyectos deberá ajustarse a las instrucciones que imparta
 El cofinanciamiento del Comité para las Asesorías Empresariales Básicas no podrá exceder el 80% del costo total de la asesoría, con un tope máximo de $400.000.- (cuatrocientos mil pesos).
 El cofinanciamiento del Comité para Asesorías Empresariales Especializadas no podrá exceder el 80% del costo total de la asesoría, con un tope máximo de $1.500.000.- (un millón quinientos mil pesos).
 El cofinanciamiento del Comité para Certificaciones consistirá en un reembolso de hasta un 70% de su valor, por una vez, con un tope de hasta $1.500.000.- (un millón quinientos mil pesos).
+En caso que se declare un Estado de Excepción Constitucional, de emergencia o de catástrofe, en la forma dispuesta en la Ley Nº 18.415, Orgánica Constitucional de Estados de Excepción, o se declare zonas afectadas de sismo o catástrofe, en virtud de lo dispuesto en la ley Nº 16.282, sobre Disposiciones Permanentes para Casos de Sismos o Catástrofes, se podrán realizar convocatorias en las que el financiamiento del Comité podrá llegar hasta el 100% del costo total del Proyecto.
 Las certificaciones no podrán poseer una antigüedad mayor a 6 (seis) meses contados desde la fecha de emisión del certificado hasta la presentación de la solicitud de reembolso al Agente Operador Intermediario.
 6. COSTO DE ADMINISTRACIÓN.
 El Comité de Desarrollo Productivo Regional pagará al AOI por concepto de evaluación, supervisión, seguimiento y administración los siguientes montos:
