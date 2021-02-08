@@ -1,1 +1,0 @@
-Artículo decimosegundo: Atención y Asesoría a las Organizaciones de la Sociedad Civil con Acción Cultural. Se conformará un espacio de articulación institucional para la formación y fortalecimiento de organizaciones de la sociedad civil ligadas al quehacer cultural de las comunidades, gremios y otras agrupaciones
