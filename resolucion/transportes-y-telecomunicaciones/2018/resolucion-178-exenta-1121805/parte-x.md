@@ -1,4 +1,4 @@
-1. Prohíbase la circulación de todo tipo de vehículos motorizados, a media calzada, hasta el 31 de julio de 2020, de 08:00 a 20:00 horas en vías de la provincia de Huasco, en términos y condiciones que a continuación se señala:
+1. Prohíbase la circulación de todo tipo de vehículos motorizados, a media calzada, hasta el 31 de julio de 2021, de 08:00 a 20:00 horas en vías de la provincia de Huasco, en términos y condiciones que a continuación se señala:
 .
 .
 2. Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
