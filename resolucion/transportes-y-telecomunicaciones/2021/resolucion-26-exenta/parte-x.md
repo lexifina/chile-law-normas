@@ -1,0 +1,3 @@
+1. Prorróguese hasta el 31 de julio de 2021, la prohibición de circulación de vehículos motorizados en los términos indicados en la resolución exenta Nº 178 , de fecha 27 de julio de 2018, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama.
+2. Modifíquese la citada resolución Nº 178, de 27 de julio de 2018, en el sentido de substituir donde dice "31 de julio de 2020" por "31 de julio de 2021".
+3. En lo no modificado, rige plenamente la resolución exenta Nº 178, de 2018, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama.
