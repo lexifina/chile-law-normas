@@ -1,0 +1,7 @@
+Artículo primero: La presente norma regula las modalidades y formas específicas de Participación Ciudadana en la Subsecretaría de las Culturas y las Artes (en adelante la Subsecretaría de las Culturas").
+La participación ciudadana en la gestión de la Subsecretaría de las Culturas se basa en los siguientes fundamentos:
+1. La participación como derecho: la participación de las personas y organizaciones de la sociedad civil en el ciclo de vida de las políticas públicas es un derecho que el Estado debe garantizar y promover.
+2. Derecho ciudadano a la información pública: las políticas públicas deben ser conocidas por la sociedad, especialmente por quienes son sus destinatarios, tanto en el acceso a la oferta de los servicios, como en el control y transparencia de la función pública.
+3. Fortalecimiento de la sociedad civil: las políticas públicas deben incluir iniciativas concretas de fortalecimiento de las organizaciones de la sociedad civil teniendo en cuenta criterios de equidad y descentralización.
+4. La inclusión: la calidad participativa de las políticas públicas se encuentra comprometida con una sociedad libre de discriminaciones arbitrarias, lo cual requiere de medidas tendientes a un enfoque de derechos para la inclusión ciudadana.
+5. La equidad de género: reconociendo las necesidades diferenciadas entre hombres y mujeres para hacer efectivo el derecho ciudadano a la participación.
