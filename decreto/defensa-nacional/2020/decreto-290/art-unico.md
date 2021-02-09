@@ -1,0 +1,1 @@
+Artículo único: Elimínese, del decreto supremo N° 128 de 2006, del Ministerio de Defensa Nacional , que aprueba el "Reglamento Reglas de Vuelo y Operación General DAR 91", en la letra b) del párrafo 91.3 denominado "Aplicación", los números (2) y (3).
