@@ -1,0 +1,1 @@
+Artículo segundo: Derógase, a partir de la entrada en vigencia establecida en los artículos primero y segundo transitorios del presente decreto, el artículo 4° del decreto supremo N° 144, de 1985, del Ministerio de Salud, que reglamenta la producción, distribución, expendio y uso de los solventes orgánicos nocivos para la salud que indica.

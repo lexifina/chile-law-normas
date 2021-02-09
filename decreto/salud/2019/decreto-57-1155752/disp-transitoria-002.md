@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Para las sustancias y mezclas de uso distinto al industrial, el presente reglamento comenzará a regir dos y seis años, respectivamente, después de su publicación en el Diario Oficial.
