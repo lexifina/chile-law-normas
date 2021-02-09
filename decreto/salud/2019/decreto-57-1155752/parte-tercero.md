@@ -1,0 +1,1 @@
+Artículo tercero: Derógase, a partir de la entrada en vigencia establecida en los artículos primero y segundo transitorios del presente decreto, el Título XII del d ecreto supremo N° 43, de 2015 , del Ministerio de Salud, Reglamento de Almacenamiento de Sustancias Peligrosas,

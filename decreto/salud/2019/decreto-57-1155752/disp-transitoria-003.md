@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- El proceso de notificación de las sustancias y sustancias contenidas en mezclas comenzará a regir después de dos años contados desde la fecha de entrada en vigencia señalada en los artículos precedentes.
