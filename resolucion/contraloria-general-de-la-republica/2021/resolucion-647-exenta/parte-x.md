@@ -1,0 +1,1 @@
+Modifícase el cuadro contenido en el resuelvo Nº 1, de la resolución exenta Nº 5 , modificada por la resolución exenta Nº 2.280, ambas de 2020, de esta Contraloría General que determinó el orden de subrogación para los casos de ausencia temporal o accidental del Contralor General, de manera que quede como sigue:
