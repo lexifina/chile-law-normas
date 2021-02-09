@@ -1,0 +1,1 @@
+1. Autorízase a la Empresa Exportadora e Importadora Liebe SpA., para la comercialización en el país de las marcas de productos de tabaco My Leaf, en las variantes y formato indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
