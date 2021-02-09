@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Ignacio Briones Rojas, Ministro de Hacienda.- María José Zaldívar Larraín, Ministra del Trabajo y Previsión Social.- Julio Isamit Díaz, Ministro de Bienes Nacionales.
+Lo que transcribo a usted para su conocimiento.- Christian Schalper Schwencke, Subsecretario General de Gobierno (S).
