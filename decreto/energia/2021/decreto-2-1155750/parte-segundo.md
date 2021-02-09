@@ -1,0 +1,1 @@
+Segundo: En todo lo no modificado expresamente por el presente acto administrativo, se mantienen íntegramente vigentes e inalteradas todas y cada una de las disposiciones del decreto Nº 10T/2018, del Ministerio de Energía.
