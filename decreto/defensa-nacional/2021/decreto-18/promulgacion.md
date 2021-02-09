@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián de la Maza Riquelme, Ministro de Defensa Nacional (S).- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
