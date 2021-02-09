@@ -11,13 +11,8 @@ opongan al Reglamento vigente en el
 Estado que tenga jurisdicción sobre el
 territorio o espacio aéreo en el cual
 operen;
-(2) a las aeronaves militares, en cuanto
-realicen operaciones aéreas que no sean
-operaciones militares;
-(3) a las aeronaves de Carabineros y de
-Policía de Investigaciones, en cuanto
-realicen operaciones aéreas que no sean
-operaciones aéreas policiales, y
+(2) Eliminado.
+(3) Eliminado.
 (4) a todas las aeronaves que se encuentran
 dentro de los límites de las Regiones de
 Información de Vuelo en que se haya
@@ -92,7 +87,7 @@ internacionales.
 (a) Autorizaciones del control de tránsito aéreo.
 (1) la aeronave que opere en un aeródromo
 controlado no deberá efectuar rodaje en
-el �rea de maniobras sin autorización de
+el área de maniobras sin autorización de
 la torre de control del aeródromo y
 deberá cumplir las instrucciones que le
 dé dicho servicio.
