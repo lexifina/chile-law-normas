@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Enrique Paris Mancilla, Ministro de Salud.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Transcribo para su conocimiento el decreto afecto N° 57, de 26 de noviembre de 2019.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de División Jurídica.
