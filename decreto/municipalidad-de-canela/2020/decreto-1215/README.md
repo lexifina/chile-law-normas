@@ -1,0 +1,6 @@
+# Decreto 1215 de 2020, Municipalidad de Canela: APRUEBA ORDENANZA SOBRE "TENENCIA RESPONSABLE DE MASCOTAS Y ANIMALES DE COMPAÑÍA"
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155783&idVersion=2021-02-10>
+- Date: 2021-02-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de febrero de 2021 (2021-02-10); publicada en el Diario Oficial el 10 de febrero de 2021, promulgada el 22 de diciembre de 2020)
+- Text layer: html
+- Units: 28
