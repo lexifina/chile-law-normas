@@ -1,4 +1,0 @@
-Artículo primero: Fíjese, a contar de esta fecha, en caso de ausencia o impedimento de su titular, el siguiente orden de subrogación al cargo de Director Nacional de Pesca y Acuicultura, la que será ejercida por los funcionarios que se individualizan.
-1º. Doña Jessica Cecilia Fuentes Olmos, cédula de identidad Nº 10.536.919-0, Subdirectora Jurídica, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
-2º. Don Abel Enrique Castillo Rendic, cédula de identidad Nº 10.414.228-1, Subdirector Nacional, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
-3º. Doña Ana María Urrutia Garay, cédula de identidad Nº 8.590.001-3, Subdirectora Administrativa, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
