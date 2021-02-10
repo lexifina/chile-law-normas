@@ -1,0 +1,1 @@
+Artículo dos: La Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, de la comuna de Canela, aprobada por el decreto alcaldicio Nº 779 de fecha 16 de noviembre de 2004, así modificada, regirá a partir del 1 de febrero del año 2021.
