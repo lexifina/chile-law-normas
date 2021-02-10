@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Importadora DITAB Chile SpA, para la comercialización en el país de las marcas de productos de tabaco Puro Brevas y Puro Señorita, en el formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
