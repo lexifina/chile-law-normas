@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Cat Comercializadora, para la comercialización en el país de las marcas de productos de tabaco Eastwood y The Turner, en las variantes y formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
