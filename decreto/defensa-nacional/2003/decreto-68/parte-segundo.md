@@ -1,1 +1,0 @@
-Artículo segundo: Derógase el "Reglamento de Marcas de Nacionalidad y Matrícula de Aeronaves", aprobado por decreto supremo Nº 894 de 27 de Diciembre de 1988 del Ministerio de Defensa Nacional, Subsecretaría de Aviación.
