@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el Reglamento sobre Investigación de Accidentes e Incidentes de Aviación, el que se identificará en la Reglamentación Aeronáutica como DAR - 13, cuyo texto es el siguiente: REGLAMENTO DE INVESTIGACIÓN DE ACCIDENTES E INCIDENTES DE AVIACIÓN "DAR-13"
