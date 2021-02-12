@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante del Ministro de Energía al señor Alfredo Moreno Charme, Ministro de Obras Públicas, por el período comprendido entre el 20 de enero y el 5 de febrero de 2021, ambas fechas incluidas.
