@@ -1,4 +1,0 @@
-APRUEBA "REGLAMENTO SOBRE IDENTIFICACION DE PRODUCTOS AERONAUTICOS Y MARCAS DE NACIONALIDAD Y MATRICULA", DAR PARTE-45
-Núm. 68.- Santiago, 7 de mayo de 2003.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; lo dispuesto en la resolución Nº 520 de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55 de 1992, ambas de la Contraloría General de la República, que establecen normas sobre exención del trámite de Toma de Razón; y
-Considerando: que con el propósito de lograr un mayor grado de uniformidad en las normas y estandarización a nivel global de los requisitos relativos a la seguridad operacional, la Dirección General de Aeronáutica Civil ha propuesto armonizar las normas sobre Directivas de Aeronavegabilidad, conforme lo ha regulado la Federal Aviation Administration (FAA) de los Estados Unidos de Norteamérica,
-D e c r e t o:
