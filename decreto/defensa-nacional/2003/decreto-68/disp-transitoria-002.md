@@ -1,1 +1,0 @@
-Segundo: En tanto no sean aprobadas las normas chilenas aplicables, se fijan como normas técnicas para todos los fines previstos en este Reglamento, las establecidas en el CFR 14, FAR Part 21 de la FAA, "Procedimiento de Certificación para Productos y Partes" y FR 14, Part 43 de la FAA, "Mantenimiento, mantenimiento preventivo, reconstrucciones y alteraciones".
