@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a de Servicio de Tesorerías, Tesorería Regional de Tarapacá.
+Orden de subrogación N° 1, José Marcelino Maldonado Rojas, RUN N° 13.637.205-K, a contar del 28 de diciembre de 2020. quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica categoría de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Tarapacá.
+Orden de Subrogación N° 2, Marcelo Alejandro Lagos Vodanovic, RUN N° 8.902.192-8, a contar del 28 de diciembre de 2020, quien se desempeña como Profesional grado 8° de la planta de Profesionales en Servicio de Tesorerías.
