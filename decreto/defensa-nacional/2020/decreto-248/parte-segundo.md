@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto el decreto supremo Nº 68 de 2003 del Ministerio de Defensa Nacional que aprobó el Reglamento Aeronáutico DAR Parte 45 sobre identificación de Productos Aeronáuticos, Marcas de Nacionalidad y Matrícula.
