@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Por orden del Subsecretario de Economía y Empresas de Menor Tamaño, Virginia Monserrat Correa López, Jefa de la División Jurídica (S), Subsecretaría de Economía y Empresas de Menor Tamaño.
