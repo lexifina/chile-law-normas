@@ -1,0 +1,4 @@
+1. Dispóngase la consulta pública sobre la propuesta de modificación a los reglamentos contenidos en el decreto N° 466, de 1984, que aprueba reglamento de farmacias, droguerías, almacenes farmacéuticos, botiquines y depósitos autorizados; decreto N° 404, de 1983, reglamento de estupefacientes y; decreto N° 405, de 1983 , reglamento de productos psicotrópicos, todos del Ministerio de Salud.
+2. Establécese que la referida consulta pública se extenderá hasta una semana después de publicada esta resolución en el Diario Oficial.
+3. El texto de la propuesta de Reglamento individualizado en el numeral precedente está disponible en el sitio electrónico https://www.minsal.cl/consultas-publicas-vigentes/.
+4. Difúndase la presente resolución, de modo que puedan participar y aportar la mayor cantidad de interesados.
