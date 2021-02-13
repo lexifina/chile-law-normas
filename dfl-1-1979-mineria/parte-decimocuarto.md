@@ -1,1 +1,1 @@
-Artículo decimocuarto: Para el adecuado cumplimiento de las disposiciones del presente texto, los Ministerios de Economía y de Minería se valdrán de los Servicios que de ellos dependan, de los que por su intermedio se relacionan con el Gobierno y de la Superintendencia de Servicios Eléctricos y de Gas, los que estarán obligados a proporcionarles el personal y los elementos técnicos que fueren necesarios.
+ARTICULO DECIMOCUARTO Derogado

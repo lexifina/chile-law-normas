@@ -1,1 +1,1 @@
-Artículo décimo.- El que, sin haber cumplido las obligaciones de registro previstas por el presente decreto con fuerza de ley, ejerciere las actividades a que ellas se refieren, será sancionado con una multa de hasta 100 unidades tributarias.
+ARTICULO DECIMO Derogado
