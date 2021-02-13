@@ -1,8 +1,8 @@
-1. Modificase la resolución exenta Nº 1.163 (V. y U.) de 2020 , en el siguiente sentido:
+1. Modificase la resolución exenta Nº 1.163 (V. y U.) de 2020, en el siguiente sentido:
 a. Reemplázase en la tabla inserta en su resuelvo 3., su fila Nº 6, por la siguiente:
 b. Reemplázase en la tabla inserta en su Resuelvo 4., su fila Nº 6, por la siguiente:
 c. Reemplázase en la tabla inserta en su resuelvo 5., las filas correspondientes a Araucanía, "Provincia de Cautín excepto comunas de Curarrehue y Melipeuco" y a TOTAL PAÍS, por las siguientes:
-2. Modificase la resolución exenta N° 584 (V. y U.), de fecha 26 de marzo de 2020 , en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
+2. Modificase la resolución exenta N° 584 (V. y U.), de fecha 26 de marzo de 2020, en el sentido de reemplazar la tabla inserta en su Resuelvo 2 por la siguiente:
 3.- Apruébase la nómina de proyectos seleccionados con su respectivo financiamiento total, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para proyectos de Construcción en Nuevos Terrenos, en las Regiones de Valparaíso, Ñuble, Biobío, Los Ríos, Los Lagos y Metropolitana, correspondiente al proceso de selección cuyo cierre de postulación se verificó el día 30 de junio de 2020, del llamado efectuado por resolución exenta Nº 584 (V. y U.), de 2020:
 El detalle de los recursos comprometidos por concepto de subsidio base y subsidios complementarios para cada uno de los proyectos seleccionados en el presente Resuelvo y que por este acto se asignan, se informa en la nómina que se adjunta como anexo y forma parte integrante de la presente resolución.
 4. El monto del subsidio asignado de conformidad con el cuadro del resuelvo 3. de esta resolución comprende los siguientes valores por concepto de Servicios de Asistencia Técnica, de Labores de Fiscalización Técnica de Obra y pago de Aranceles al Conservador de Bienes Raíces:
