@@ -1,0 +1,21 @@
+1. Prohíbase, entre los días 1 de marzo de 2021 y 1 de septiembre de 2021 inclusive, la circulación de todo tipo de vehículos motorizados y, de acuerdo a lo aprobado por el municipio de Temuco y los antecedentes revisados por esta Secretaría Regional Ministerial, autorízase el Corte Total de calle General Mackenna, entre Puente Viejo y calle León Gallo, en la comuna de Temuco, remitiéndose estrictamente a lo señalado en el ordinario Nº 827, de la Municipalidad de Temuco.
+2. La autorización para el inicio de las actividades de Corte Total autorizado en la presente resolución, están directamente asociadas a la previa ejecución total del proyecto "Puente Treng Treng - Kay Kay", el cual debe contar con ambas pistas habilitadas para la circulación vehicular, en sentido norte y sur.
+3. Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el resuelvo Nº1, deberán adoptar vías alternativas para el tránsito. En tanto, el Transporte Público Urbano Mayor y Menor y los servicios de Transporte Rural e Interurbano, deberán tomar los siguientes desvíos:
+TRANSPORTE PÚBLICO MAYOR (BUS) Y TRANSPORTE PÚBLICO MENOR (TAXI COLECTIVO) DESDE TEMUCO HACIA PADRE LAS CASAS
+Recorrido Habitual, Bulnes, Aldunate, Rotonda Acceso Puente Treng Treng - Kay Kay, Puente Treng Treng - Kay Kay, Rotonda Salida Puente Treng Treng - Kay Kay, Recorrido Habitual.
+DESDE PADRE LAS CASAS A TEMUCO
+Recorrido Habitual, Rotonda Acceso Puente Treng Treng - Kay Kay, Puente Treng Treng - Kay Kay, Rotonda salida Puente Treng Treng - Kay Kay, General Mackenna proyectada, Remanso, Aldunate, León Gallo, General Mackenna, Recorrido Habitual.
+TRANSPORTE PÚBLICO RURAL E INTERURBANO
+SERVICIOS RURALES ORIENTE (RUTA S-51) INGRESO Y EGRESO TERMINAL SOCOBUSTE
+Ingreso: Puente Treng Treng y Kay Kay, Rotonda, Aldunate, Pedro León Gallo, General Mackenna, Bello, Cruz, Balmaceda, Matta, Bilbao, Terminal.
+Egreso: Terminal, Balmaceda, Zenteno, Balmaceda, Basilio Urrutia, Barros Arana, Varas, Aldunate, San Martín, Caupolicán, Av. Guido Beck de Ramberga, Rotonda Guido Beck - Recorrido Habitual.
+SERVICIOS RURALES ORIENTE (RUTA S-51) INGRESO Y EGRESO TERMINAL RODOVIARIO
+Ingreso: Puente Treng Treng y Kay Kay, Rotonda, Aldunate, León Gallo, General Mackenna, Bello, Cruz, Caupolicán, Rudecindo Ortega, Reyes Católicos, Terminal.
+Egreso: Terminal, Reyes Católicos, Rudecindo Ortega, 5 de Abril, Valparaíso, Barros Arana, Varas, Aldunate, San Martín, Caupolicán, Av. Guido Beck de Ramberga, Rotonda Guido Beck, Recorrido Habitual.
+SERVICIOS RURAL ORIENTE (RUTA S-51) INGRESO Y EGRESO TERMINAL DE BUSES NARBUS
+Ingreso: Puente Treng Treng y Kay Kay - Rotonda - Aldunate - Pedro León Gallo General Mackenna - Bello - Cruz - Balmaceda -Aldunate - Terminal.
+Egreso: Terminal, Balmaceda, Bulnes, Balmaceda, Basilio Urrutia, Barros Arana, Varas, Aldunate, San Martín, Caupolicán, Av. Guido Beck de Ramberga, Rotonda Guido Beck - Recorrido Habitual.
+4. La empresa a cargo de las obras debe asegurar la generación de cualquier otra medida complementaria que surja como requerimiento durante la ejecución del corte solicitado, especialmente en la aplicación de medidas de mitigación complementarias, requeridas por personal municipal y de esta Seremi de Transportes y Telecomunicaciones, que surjan de la evaluación operativa; debiendo comunicar el inicio de las obras con 24 horas de anticipación en un medio de comunicación masiva de la región.
+5. El responsable a cargo de las obras, deberá respetar estrictamente el periodo de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+6. Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el cumplimiento de las medidas precedentemente descritas, de conformidad a lo dispuesto en la Ley de Tránsito y demás normativa aplicable.
+7. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
