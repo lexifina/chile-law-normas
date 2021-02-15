@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente la aplicación de esta ley durante el presente año presupuestario se financiará con cargo a los recursos del Ministerio del Trabajo y Previsión Social.".
