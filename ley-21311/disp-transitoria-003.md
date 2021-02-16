@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto fiscal que represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo al presupuesto vigente del Servicio Electoral.".
