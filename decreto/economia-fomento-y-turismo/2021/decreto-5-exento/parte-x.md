@@ -1,0 +1,1 @@
+Prorrógase el período de vigencia de las fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios del servicio de disposición de aguas servidas para la localidad de Calama, Región de Antofagasta, de la empresa Tratacal S.A., fijadas en el DS Minecon N°134 de 2016 , por otro período de cinco años, contados a partir del 1 de julio de 2021.
