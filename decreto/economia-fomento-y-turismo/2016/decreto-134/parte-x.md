@@ -52,4 +52,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122º del DS MOP Nº 1.199/04.
 8. PERÍODO DE VIGENCIA
 La fórmula tarifaría a que se refiere este decreto, se aplicará a los consumos que se determinen de las lecturas realizadas a contar del 1 de julio del año 2016, la que tendrá una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el decreto supremo Nº 65/2011, del Ministerio de Economía, Fomento y Turismo , a partir del 1 de julio del año 2016.
+Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el decreto supremo Nº 65/2011, del Ministerio de Economía, Fomento y Turismo, a partir del 1 de julio del año 2016.
