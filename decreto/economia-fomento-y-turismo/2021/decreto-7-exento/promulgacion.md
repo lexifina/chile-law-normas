@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Julio Pertuzé Salas, Ministro de Economía, Fomento y Turismo (S).- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Alfredo Moreno Charme, Ministro de Energía (S).
+Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Eduardo Gárate López, Subsecretario de Economía y Empresas de Menor Tamaño (S).
