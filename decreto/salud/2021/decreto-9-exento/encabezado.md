@@ -1,0 +1,5 @@
+PONE TÉRMINO AL ORDEN DE SUBROGANCIA QUE INDICA Y ESTABLECE UNO NUEVO EN EL CARGO DE SUBSECRETARIO DE SALUD PÚBLICA
+Núm. 9 exento.- Santiago, 5 de febrero de 2021.
+Visto:
+Lo establecido en el decreto con fuerza de ley N°1/19.653, del Min. Sec. de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley N°18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo regulado en el decreto con fuerza de ley N°29 del Ministerio de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley N°18.834 Estatuto Administrativo; el decreto con fuerza de ley N°1 de 2005, del Ministerio de Salud, que fijó el texto refundido, entre otros, del decreto ley N°2.763 de 1979 y de las leyes N°18.933 y 18.469; lo dispuesto en el decreto supremo N°271 de 2020, de Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Salud; lo dispuesto en las resoluciones N°6 y N°7, ambas de 2019, de la Contraloría General de la República.
+Decreto:
