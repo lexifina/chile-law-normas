@@ -1,0 +1,1 @@
+Artículo tercero: Archívese una copia del presente acto administrativo conjuntamente con la resolución exenta N° 8, de 2021, de la Secretaría Regional Ministerial de las Culturas, las Artes y el Patrimonio Región de Ñuble.
