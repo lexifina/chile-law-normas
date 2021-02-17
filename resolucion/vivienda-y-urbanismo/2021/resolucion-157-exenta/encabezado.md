@@ -1,0 +1,12 @@
+LLAMA A POSTULACIÓN INDIVIDUAL O GRUPAL, EN CONDICIONES ESPECIALES, PARA EL DESARROLLO DE PROYECTOS DE MEJORAMIENTO DE LA VIVIENDA Y DE AMPLIACIÓN DE LA VIVIENDA, DEL CAPÍTULO SEGUNDO DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS Nº 27 (V. Y U.), DE 2016, EN LAS REGIONES QUE INDICA Y FIJA LA DISTRIBUCIÓN DE RECURSOS DEL LLAMADO PARA EL AÑO 2021
+Santiago, 12 de febrero de 2021.- Hoy se resolvió lo que sigue:
+Núm. 157 exenta.
+Visto:
+a) El DS N° 27 (V. y U.), de 2016 , que reglamenta el Programa de Mejoramiento de Viviendas y Barrios.
+b) La resolución exenta N° 68 (V. y U.), de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2021, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS N° 27 (V. y U.), de 2016.
+c) La resolución exenta Nº 1.237 (V. y U.), de 2019, que fija el procedimiento para la prestación de Servicios de Asistencia Técnica y Fiscalización Técnica de Obras a Programa de Mejoramiento de Viviendas y Barrios, aprobado por el DS Nº 27(V. y U.), de 2016, y
+Considerando:
+a. La necesidad de realizar el primer llamado a postulación del Capítulo Segundo del DS N° 27 (V. y U.), de 2016, que reglamenta el Programa de Mejoramiento de Viviendas y Barrios, para el año 2021.
+b. Que en el llamado del Capítulo Segundo del DS N° 27 (V. y U.), de 2016, Proyectos para la Vivienda, realizado el 2020, se aplicaron las condiciones especiales señaladas en la resolución exenta Nº 1.387 (V. y U.), de 2020, que Definió Condiciones Operativas Excepcionales en el contexto de la catástrofe para la aplicación práctica de subsidios obtenidos mediante los llamados a postulación efectuados durante el año 2020, a los Programas de Protección del Patrimonio Familiar regulado por el DS Nº 255 (V. y U.), de 2016 y al Programa de Mejoramiento de Viviendas y Barrios regulado por el DS Nº 27 (V. y U.), de 2016, y que dado que la condición de catástrofe continúa, es necesario mantener dichas flexibilidades para este llamado.
+c. Los correos electrónicos de fechas 4 y 5 de febrero, ambos del año 2021, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica (S), respectivamente, con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
