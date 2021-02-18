@@ -1,0 +1,1 @@
+Artículo primero.- Entrada en vigencia de la ley. La presente ley entrará en vigencia transcurridos seis meses desde su publicación en el Diario Oficial, en cuyo plazo deberá dictarse el correspondiente reglamento de que trata el artículo 40.
