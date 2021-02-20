@@ -1,0 +1,1 @@
+1. Acéptase, a contar del día 7 de diciembre de 2020, la renuncia no voluntaria presentada por don Jorge Orlando Álvarez Vásquez, RUN Nº 9.603.153-K, al cargo de Director Nacional del Servicio de Registro Civil e Identificación, grado 1º C de la EUS de ese Servicio.
