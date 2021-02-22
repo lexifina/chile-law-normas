@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto el decreto supremo Nº 531 de 1993, del Ministerio de Defensa Nacional , que aprobó el Reglamento Aeronáutico DAR-12 "Servicio de Búsqueda y Salvamento Aéreo (SAR)".
