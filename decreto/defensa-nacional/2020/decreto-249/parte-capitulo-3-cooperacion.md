@@ -1,0 +1,26 @@
+CAPÍTULO 3
+COOPERACIÓN
+3.1 Cooperación entre Estados
+3.1.1 La Fuerza Aérea de Chile deberá coordinar las acciones de cooperación de búsqueda y salvamento con las organizaciones de búsqueda y salvamento de los Estados vecinos procurando realizar y mantener vigentes convenios y/o acuerdos con las referidas entidades.
+3.1.2 La Fuerza Aérea de Chile deberá, siempre que sea necesario, coordinar sus operaciones de búsqueda y salvamento con las de los Estados vecinos, especialmente cuando estas operaciones están próximas a regiones de búsqueda y salvamento adyacentes.
+3.1.3 Con sujeción a las normas que prescriban sus propias autoridades, la Fuerza Aérea de Chile permitirá la entrada inmediata a su territorio de brigadas de búsqueda y salvamento de otros Estados para la búsqueda del lugar donde se hubiere producido un accidente de aviación y para el salvamento de los sobrevivientes de dicho accidente.
+3.1.4 La Fuerza Aérea de Chile, si requiere que sus Brigadas de Búsqueda y Salvamento entren en el territorio de otro Estado contratante del Convenio de Aviación Civil Internacional para realizar operaciones de búsqueda y salvamento, lo solicitará a dicho Estado, dando todos los detalles de la misión planeada y de la necesidad de realizarla, al Centro Coordinador de Salvamento del Estado interesado o a cualquier otra autoridad que designe ese Estado.
+3.1.4.1 Cuando la Fuerza Aérea de Chile sea requerida por otro Estado Contratante del Convenio de Aviación Civil Internacional para realizar búsqueda dentro del territorio nacional deberá:
+a) acusar recibo inmediatamente de la solicitud mencionada; y
+b) indicar lo antes posible, en qué condiciones, de imponerse alguna, podrá emprenderse la misión planeada.
+3.1.5 La Fuerza Aérea de Chile deberá llegar a acuerdos con los Estados vecinos para reforzar la cooperación y coordinación en materia de búsqueda y salvamento estableciendo las condiciones de entrada de las brigadas de búsqueda y salvamento de un Estado en el territorio de los demás. Estos acuerdos deberían también prever que se facilitará la entrada de dichas brigadas con el mínimo de formalidades.
+3.1.6 La Fuerza Aérea de Chite deberá autorizar a sus centros coordinadores de salvamento:
+a) para que soliciten de otros centros coordinadores de salvamento la ayuda que sea necesaria, incluso aeronaves, barcos, personas o equipo;
+b) para que concedan todo permiso necesario para la entrada de dichas aeronaves, barcos, personas o equipo en su territorio; y
+c) para que convengan las medidas necesarias con las respectivas autoridades aduaneras, de inmigración y de otra clase con objeto de facilitar dicha entrada.
+3.1.7 La Fuerza Aérea de Chile deberá, en la medida de sus posibilidades, autorizar a sus Centros Coordinadores de Salvamento a prestar ayuda, cuando se les solicite, a otros Centros Coordinadores de Salvamento, incluso ayuda en forma de aeronaves, personas o equipo.
+3.1.8 La Fuerza Aérea de Chile deberá organizar la realización de ejercicios conjuntos de instrucción en los que participen sus Brigadas de Búsqueda y Salvamento, las de otros Estados y los explotadores, a fin de fomentar la eficiencia de la búsqueda y salvamento.
+3.1.9 La Fuerza Aérea de Chile deberá disponer lo necesario para la realización de visitas periódicas del personal de sus Centros Coordinadores de Salvamento y Subcentros de Salvamento a los Centros de los Estados vecinos, para establecer contacto entre ellos.
+3.2 Cooperación con otros Servicios
+3.2.1 La Fuerza Aérea de Chile dispondrá y/o coordinará lo necesario para que todas las aeronaves, embarcaciones y servicios e instalaciones locales que no formen parte de la organización de búsqueda y salvamento, cooperen ampliamente con éstos y presten toda la ayuda posible a los supervivientes de los accidentes de aviación.
+3.2.2 La Fuerza Aérea de Chile procurará que su Servicio de Búsqueda y Salvamento Aéreo coopere con los organismos encargados de la investigación de accidentes y con los que tienen a su cargo, la atención de las víctimas del accidente.
+3.2.3 La Fuerza Aérea de Chile será el punto de contacto para la recepción de los datos de socorro Cospas-Sarsat, debiendo coordinar con los organismos que prestan el servicio de búsqueda y salvamento nacionales y extranjeros que lo soliciten.
+3.3 Difusión de información
+3.3.1 La Dirección General de Aeronáutica Civil, en adelante DGAC, publicará y difundirá toda la información necesaria para la entrada al territorio nacional de las Brigadas de Búsqueda y Salvamento de otros Estados.
+3.3.2 Cuando la información de esa índole pueda favorecer la prestación de servicios de búsqueda y salvamento, la Fuerza Aérea de Chile deberá facilitar, por conducto de los Centros Coordinadores de Salvamento o por otros medios, información relativa a su Plan de Operaciones de Búsqueda y Salvamento.
+3.3.3 La Fuerza Aérea de Chile deberá, en la medida en que sea conveniente y posible, difundir entre el público en general y las autoridades encargadas de la respuesta de emergencia, información sobre las medidas que deben tomarse cuando existan motivos para creer que una aeronave en situación de emergencia pueda ser causa de inquietud pública o requiera una respuesta general de emergencia.
