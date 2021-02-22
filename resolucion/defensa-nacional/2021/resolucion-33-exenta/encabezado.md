@@ -1,7 +1,7 @@
 DETERMINA LA INFRAESTRUCTURA Y EQUIPAMIENTO DEPORTIVO DISPONIBLE PARA EL AÑO 2021 Y DA CUMPLIMIENTO AL ARTÍCULO 10 DEL DS Nº 351, DEL 21.JUN.2016, DEL MINISTERIO DE DEFENSA NACIONAL, QUE APRUEBA REGLAMENTO DE LA LEY Nº 20.887, QUE FACILITA INFRAESTRUCTURA Y EQUIPAMIENTO DEPORTIVO DE LAS FUERZAS ARMADAS A ORGANIZACIONES DEPORTIVAS, ESTABLECIMIENTOS EDUCACIONALES Y PERSONAS JURÍDICAS SIN FINES DE LUCRO
-Núm. 9.633 exenta.- Cerrillos, 27 de enero de 2021.
+Núm. 33 exenta.- Cerrillos, 27 de enero de 2021.
 I.- Vistos.
-A.- Lo dispuesto en el artículo único de la Ley Nº 20.887 , que Facilita la Infraestructura y Equipamiento de las Fuerzas Armadas y de Orden y Seguridad Pública a Organizaciones Deportivas, Establecimientos Educacionales y Personas Jurídicas sin Fines de Lucro.
+A.- Lo dispuesto en el artículo único de la Ley Nº 20.887, que Facilita la Infraestructura y Equipamiento de las Fuerzas Armadas y de Orden y Seguridad Pública a Organizaciones Deportivas, Establecimientos Educacionales y Personas Jurídicas sin Fines de Lucro.
 B.- Lo establecido en el Reglamento de la Ley Nº 20.887, aprobado por DS Nº 351 del Ministerio de Defensa Nacional, de fecha 21.Jun.2016 y publicado en el Diario Oficial con fecha 12.Dic.2016, que Facilita Infraestructura y Equipamiento Deportivo de las Fuerzas Armadas a Organizaciones Deportivas, Establecimientos Educacionales y Personas Jurídicas sin Fines de Lucro.
 C.- La Ley Nº 18.948, Orgánica Constitucional de las Fuerzas Armadas.
 D.- La Ley Nº 19.880 que "Establece Bases de los Procedimientos Administrativos que Rigen los Actos de la Administración del Estado".
