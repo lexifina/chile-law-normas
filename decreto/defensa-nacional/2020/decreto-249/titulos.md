@@ -1,0 +1,1 @@
+Artículo primero: Apruébase Reglamento sobre el Servicio de Búsqueda y Salvamento Aéreo. S.A.R., el que se identificará en la Reglamentación aeronáutica como DAR-12, cuyo texto es el siguiente: SERVICIO DE BÚSQUEDA Y SALVAMENTO AÉREO S.A.R.
