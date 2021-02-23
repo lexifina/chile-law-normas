@@ -1,0 +1,6 @@
+# Resolución 70 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: RECTIFICA MONTOS DE SUBSIDIO DE ASISTENCIA TÉCNICA CORRESPONDIENTE A 12 BENEFICIARIOS PROVENIENTES DE LA RESOLUCIÓN Nº 964 EXENTA (V. Y U.), DE 2019, Y SUS RESPECTIVAS MODIFICATORIAS, EN CONCORDANCIA CON LA RESOLUCIÓN Nº 2.599 EXENTA (V. Y U.), DE FECHA 20.11.2019, DEL SEGUNDO PROCESO DE POSTULACIÓN, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, COMITÉ EL PROGRESO CÓDIGO 154429 DE LA COMUNA DE OSORNO, TÍTULO II MEJORAMIENTO DE LA VIVIENDA, DESTINADA AL ACONDICIONAMIENTO TÉRMICO EN ZONAS CON PLAN DE DESCONTAMINACIÓN ATMOSFÉRICA (PDA)
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156182&idVersion=2021-02-23>
+- Date: 2021-02-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de febrero de 2021 (2021-02-23); publicada en el Diario Oficial el 23 de febrero de 2021, promulgada el 8 de febrero de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
