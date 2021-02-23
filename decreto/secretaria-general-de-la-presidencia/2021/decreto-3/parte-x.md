@@ -1,0 +1,1 @@
+Acéptase, a contar del 6 de enero de 2021, la renuncia voluntaria presentada por don Juan José Ossa Santa Cruz, cédula nacional de identidad Nº 13.550.967-1, al cargo de Subsecretario General de la Presidencia, del escalafón de Autoridades de Gobierno, grado C, de la Escala Única de Sueldos.
