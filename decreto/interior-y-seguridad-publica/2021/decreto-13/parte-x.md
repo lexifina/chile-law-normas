@@ -1,0 +1,1 @@
+1.- Acéptese, a contar del 11 de enero de 2021, la renuncia a su cargo de Intendente, grado 1-A EUR del escalafón del Servicio de Gobierno Interior, presentada por don Harry Rolando Jürgensen Caesar, RUN Nº 4.402.754-2.
