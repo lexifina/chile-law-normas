@@ -1,0 +1,1 @@
+Acéptase, a contar del 21 de diciembre de 2020, la renuncia presentada por don Sebastián Iglesias Sichel Ramírez, RUT N° 10.273.010-0, como Director del Consejo Directivo del Banco del Estado de Chile y como Presidente de esa entidad bancaria.
