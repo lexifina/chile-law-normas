@@ -1,0 +1,5 @@
+1. Pónese término al proceso de cálculo de las fórmulas tarifarias de la empresa Nuevosur S.A. para el período 2021-2026, en virtud de lo dispuesto en el inciso tercero del artículo 14° de la ley N° 19.880, por cuanto se aprobó la prórroga de las tarifas fijadas mediante el DS Minecon N° 152/16 en base a las consideraciones y términos dispuestos en la resolución exenta SISS N° 1.506 de 27 de agosto de 2020.
+2. Se previene que la presente resolución es impugnable según lo dispuesto en el inciso segundo del artículo 15° de la ley N° 19.880, pudiendo ser objeto, a lo menos, de los siguientes recursos:
+a) Recurso de reposición ante la Superintendencia de Servicios Sanitarios, dentro del plazo de cinco días hábiles contado desde la notificación o publicación de este acto;
+b) Reclamación establecida en el artículo 32° de la ley N° 18.902, ante la Corte de Apelaciones de Santiago dentro del plazo de quince días hábiles contado desde la notificación o publicación de este acto.
+3. Publíquese el presente acto administrativo en el Diario Oficial, según lo dispuesto en el literal b) del artículo 48° de la ley N° 19.880.
