@@ -1,6 +1,6 @@
 # Resolución 281 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN Nº 1881 EXENTA (V. Y U.), DE 2019, Y SUS MODIFICACIONES, EN EL SENTIDO QUE INDICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DE LA REGIÓN METROPOLITANA DEL LLAMADO EN CONDICIONES ESPECIALES, PARA PROYECTOS DEL CAPÍTULO PRIMERO, EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL D.S. Nº 27 (V. Y U.), DE 2016, DIRIGIDO A ORGANIZACIONES COMUNITARIAS Y JUNTAS DE VECINOS, REGIDAS POR LA LEY Nº 19.418, DE LAS COMUNAS QUE SE INDICAN EN LAS REGIONES DE VALPARAÍSO, BIOBÍO, AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO Y METROPOLITANA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1142520&idVersion=2020-02-18>
-- Date: 2020-02-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de febrero de 2020 (2020-02-18); publicada en el Diario Oficial el 18 de febrero de 2020, promulgada el 10 de febrero de 2020)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1142520&idVersion=2021-02-24>
+- Date: 2021-02-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de febrero de 2021 (2021-02-24))
 - Text layer: html
 - Units: full text (no article headings found)
