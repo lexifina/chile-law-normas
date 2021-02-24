@@ -1,0 +1,1 @@
+1.- Acéptase, a contar de 11 de enero de 2021, la renuncia a su cargo de Intendente, grado 1-A EUR del escalafón del Servicio de Gobierno Interior, presentada por doña Geoconda Elvira Navarrete Arratia, RUN Nº 11.408.389-5.
