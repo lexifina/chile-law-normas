@@ -1,0 +1,1 @@
+Anótese, comuníquese a las Divisiones de Concesiones, Fiscalización y División Jurídica de la Superintendencia de Servicios Sanitarios, al Ministerio de Economía, Fomento y Turismo y notifíquese a Essbio S.A. por carta certificada y correo a dirección electrónica registrada en SISS.- Jorge Rivas Chaparro, Superintendente de Servicios Sanitarios Subrogante.
