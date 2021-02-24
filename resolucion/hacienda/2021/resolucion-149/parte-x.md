@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero Metropolitano, grado 4º, nivel 2, categoría no aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación Nº 1, María José Rojas Gálvez, RUN Nº 14.166.688-6, a contar del 18 de enero de 2021, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero Metropolitano, grado 4º, nivel 2, categoría no aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación Nº 2, Carolina Edith López Villena, RUN Nº 12.487.135-2, a contar del 18 de enero de 2021, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero Metropolitano, grado 4º, nivel 2, categoría no aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación Nº 3, Mauricio Leonardo Campos Cervela, RUN Nº 14.376.895-3, a contar del 18 de enero de 2021, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
