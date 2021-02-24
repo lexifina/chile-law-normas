@@ -1,0 +1,1 @@
+Anótese, comuníquese a las divisiones de concesiones, fiscalización y división jurídica de la Superintendencia de Servicios Sanitarios, al Ministerio de Economía, Fomento y Turismo y notifíquese a Nuevosur S.A. por carta certificada y correo a dirección electrónica registrada en SISS.- Jorge Rivas Chaparro, Superintendente de Servicios Sanitarios Subrogante.
