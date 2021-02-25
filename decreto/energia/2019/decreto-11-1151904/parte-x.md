@@ -22,6 +22,7 @@ En relación al proyecto "Ampliación en S/E Calama", dado la intervención de l
 Para la determinación de los respectivos valores expresados en la tabla anterior se utilizó el V.I. referencial determinado por la Comisión en su resolución exenta Nº 211, de fecha 26 de abril de 2017, que aprueba el Informe Técnico Preliminar de instalaciones de transmisión zonal de ejecución obligatoria, diferenciando aquellas labores que se deben ejecutar en la S/E Calama Nueva de propiedad de Transemel S.A. y las labores que se deben ejecutar en la S/E Calama de propiedad de CGE S.A.
 4º Fíjanse las fórmulas de indexación.
 El A.V.I. total y C.O.M.A. de las obras de ampliación adjudicadas se reajustará anualmente, en dólares de los Estados Unidos de Norte América, según las siguientes fórmulas de indexación:
+.
 Donde, para la fórmula anterior:
 Respecto al subíndice 0 de la fórmula anterior, éste corresponde al mes de adjudicación de la obra de ampliación por parte del Coordinador, con el fin de conformar los valores base de los índices, de forma tal que al mes de la adjudicación, la aplicación de la fórmula de indexación para el A.V.I. total y C.O.M.A. dé como resultado el A.V.I. total y C.O.M.A. que conforman el V.A.T.T. indicado en el numeral 3° del presente decreto.
 Los valores base para los índices antes definidos corresponden a los que a continuación se indican:
