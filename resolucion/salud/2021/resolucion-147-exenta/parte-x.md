@@ -1,0 +1,1 @@
+1. Autorízase a la Importadora Tabaco Nady Basti Ltda. para la comercialización en el país de las marcas de productos de tabaco Mehari's y Panter, en las variantes y formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
