@@ -11,9 +11,9 @@ a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidos desde sus bordes.
 86. De las actividades deportivas. Se autorizan las actividades deportivas en lugares públicos y privados, incluyendo el funcionamiento de gimnasios abiertos al público.
 Las actividades señaladas en este numeral no podrán contar con público.
-Podrán concentrarse un máximo de 50 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una máquina por cada 4 metros cuadrados de espacio disponible.
+Podrán concentrarse un máximo de 50 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una persona por cada 4 metros cuadrados de espacio disponible.
 En el caso de aquellas actividades que se realicen en lugares cerrados, deberán seguirse las siguientes reglas:
-a) En las salas de actividades dirigidas, no podrá haber más de 10 personas en cada una de ellas simultáneamente, existiendo una separación de al menos 2 metros entre personas.
+a) En las salas de actividades dirigidas, no podrá haber más de 12 personas en cada una de ellas simultáneamente, existiendo una separación de al menos 2 metros entre personas.
 b) En las salas de máquinas, deberá existir, al menos 2 metros de distancia entre cada persona, con un aforo máximo de 1 persona por cada 4 metros cuadrados de superficie útil de la sala.
 c) La asistencia deberá programarse a través de bloques horarios cuya duración podrá determinarse por cada gimnasio. El usuario deberá elegir un bloque horario y extender su actividad en el gimnasio dentro de dicho espacio de tiempo.
 d) Se permite el uso de camarines, duchas y casilleros dentro de cada bloque horario.
