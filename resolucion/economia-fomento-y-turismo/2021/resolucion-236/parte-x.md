@@ -1,0 +1,2 @@
+Por resolución N° 236, de 10 de febrero de 2021, del Servicio Nacional de Pesca y Acuicultura, se modificó la resolución exenta N° 565, de 2020 y sus modificaciones, del mismo Servicio y se estableció, por causa de fuerza mayor, la incorporación de medidas asociadas a la vigilancia, detección y control de Alexandrium catenella que en dicho acto administrativo figuran.
+El texto íntegro de la resolución se encuentra publicado en la página de dominio electrónico del Servicio y de la Subsecretaria de Pesca y Acuicultura.
