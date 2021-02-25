@@ -1,0 +1,2 @@
+Por resolución D.G.T.M. y M.M. ordinario N° 12600/61 Vrs., del 11 de febrero de 2021, actualiza circular de la Dirección General del Territorio Marítimo y de Marina Mercante, ordinario N° O-73/002, que "Imparte instrucciones para otorgar licencias de estación de barco y de estación base".
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
