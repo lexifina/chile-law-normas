@@ -5,17 +5,17 @@ a. Se permiten hasta cinco salidas semanales por cada niño, niña o adolescente
 b. Se permiten salidas con fines laborales a adolescentes de residencias que se encuentren en proceso de preparación para la vida independiente y a adolescentes que se encuentren en centros privativos de libertad que estén realizando labores en virtud de sus programas de intervención.
 74. Del traslado interregional. Prohíbanse los traslados interregionales hacia localidades que se encuentren en "Paso 2: Transición" o "Paso 1: Cuarentena".
 Exceptúanse de la medida de este numeral a las personas mayores de 65 años y los enfermos crónicos. Sin perjuicio de lo anterior, en caso que estas personas decidan permanecer en un lugar distinto a su domicilio particular habitual, deberán estar en cuarentena por un tiempo indefinido.
-Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el Oficio Ordinario Nº 599, de 11 de enero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
-Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el Oficio Ordinario Nº 599, de 11 de enero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 3.378, del 5 de febrero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el oficio ordinario Nº 3.378, del 5 de febrero de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 75. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación adecuada y permanente, sujeto a las siguientes reglas:
 a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidas desde sus bordes.
 76. De las actividades deportivas. Se autorizan las actividades deportivas en lugares públicos y privados, incluyendo el funcionamiento de gimnasios abiertos al público.
 Las actividades señaladas en este numeral no podrán contar con público.
-Podrán concentrarse un máximo de 25 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una persona por cada 8 metros cuadrados de espacio disponible.
+Podrán concentrarse un máximo de 25 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una persona por cada 6 metros cuadrados de espacio disponible.
 En el caso de aquellas actividades que se realicen en lugares cerrados, deberán seguirse las siguientes reglas:
-a) En las salas de actividades dirigidas, no podrá haber más de 5 personas en cada una de ellas simultáneamente, existiendo una separación de al menos 2 metros entre personas.
-b) En las salas de máquinas, deberá existir, al menos 2 metros de distancia entre cada persona, con un aforo máximo de 1 persona por cada 8 metros cuadrados de la superficie útil.
+a) En las salas de actividades dirigidas, no podrá haber más de 8 personas en cada una de ellas simultáneamente, existiendo una separación de al menos 2 metros entre personas.
+b) En las salas de máquinas, deberá existir, al menos 2 metros de distancia entre cada persona, con un aforo máximo de 1 persona por cada 6 metros cuadrados de la superficie útil de la sala.
 c) La asistencia deberá programarse a través de bloques horarios cuya duración podrá determinarse por cada gimnasio. El usuario deberá elegir un bloque horario y extender su actividad en el gimnasio dentro de dicho espacio de tiempo.
 d) Se permite el uso de camarines, duchas y casilleros dentro de cada bloque horario.
 e) Deberá existir ventilación permanente y adecuada, sea esta natural o artificial.
