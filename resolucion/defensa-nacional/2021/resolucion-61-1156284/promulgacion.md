@@ -1,0 +1,1 @@
+Valparaíso, 15 de febrero de 2021.- Por orden del señor Director General, Zvonimir Yuras Cárdenas, Capitán de Navío LT, Subdirector Subrogante.- Cristián Pfeifer Rojas, Capitán de Navío JT, Jefe Depto. Jurídico.
