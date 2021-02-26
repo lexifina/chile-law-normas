@@ -1,0 +1,1 @@
+1º Déjese sin efecto la resolución Nº 1.251 exenta, de 2020 , de la Subsecretaría de Telecomunicaciones, que Fija Norma Técnica de la Ley Nº 21.046, que Establece la Obligación de una Velocidad Mínima Garantizada de Acceso a Internet.
