@@ -1,4 +1,6 @@
 1.- El uso del taxímetro como mecanismo de cobro tarifario para los taxis que presten la modalidad de servicio básico es obligatorio en las comunas que a continuación se indican:
 Arica, Antofagasta, Calama, Copiapó, La Serena, Coquimbo, Ovalle, Valparaíso, Viña del Mar, Quilpué, Villa Alemana, San Antonio, Rancagua, Talca, Concepción, Talcahuano, Chillán, Temuco, Valdivia, Osorno, Puerto Montt, Punta Arenas, Puente Alto, San Bernardo y comunas de la provincia de Santiago.
+Exceptúense de la exigencia del uso de taxímetro como mecanismo de cobro tarifario a aquellos servicios de taxis básicos que utilicen mecanismos tecnológicos para el cálculo de la tarifa, en el marco de un plan piloto autorizado y/o aprobado por la Subsecretaría de Transportes. Una vez aprobados, dichos mecanismos deberán ser inscritos en el Registro Nacional de Servicios de Transporte de Pasajeros.
+Lo anterior no exime la obligación de tener instalado el taxímetro y en condiciones de funcionamiento.
 2.- Las Municipalidades de las comunas a que se hace referencia en el número 1 precedente, no otorgarán permiso de circulación a los taxis básicos que no tengan taxímetro instalado y en condiciones de funcionamiento.
 3.- Deróganse todas las disposiciones anteriores que se contrapongan con la presente resolución.
