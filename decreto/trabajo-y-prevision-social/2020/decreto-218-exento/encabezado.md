@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DEL MINISTERIO DE ENERGÍA, APROBADO POR DECRETO Nº 32 EXENTO, DE 2014, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 218 exento.- Santiago, 1 de diciembre de 2020.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764; en el artículo 24 de la ley Nº 16.395; en el artículo único de la ley Nº 17.538; en el DS Nº 28, de 1994; en el DS Nº 4, de 2013 ambos del Ministerio del Trabajo y Previsión Social; en lo informado por la Superintendencia de Seguridad Social mediante Ord. Nº 2676, 20 de agosto de 2020; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 7, de 2019, de la Contraloría General de la República; en el DS Nº 544, de 2019 del Ministerio del Interior y Seguridad Pública, que nombra a la Ministra del Trabajo y Previsión Social; en el DS Nº 227, de 2019, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Energía; y en la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
