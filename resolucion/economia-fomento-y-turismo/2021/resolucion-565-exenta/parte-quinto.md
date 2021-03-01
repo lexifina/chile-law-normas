@@ -1,0 +1,1 @@
+Artículo quinto: Derógase, a partir de la entrada en vigencia de este acto administrativo, conforme lo indicado en el artículo siguiente, la resolución exenta N° 1, de 2018 , del Instituto Nacional de Propiedad Industrial.
