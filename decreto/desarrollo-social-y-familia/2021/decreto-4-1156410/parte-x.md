@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 6 de enero de 2021, la renuncia voluntaria presentada por doña Carol Cecilia Bown Sepúlveda, cédula nacional de identidad Nº 9.906.326-2, Subsecretaria de la Niñez, funcionaria perteneciente a la planta de Directivos de la Subsecretaría de la Niñez del Ministerio de Desarrollo Social y Familia, grado Cº de la Escala Única de Sueldos.
+2°.- Déjase constancia que la servidora antes mencionada no se encuentra sometida a proceso disciplinario.
+3°.- Remítase copia del presente acto administrativo al Gabinete de la Subsecretaría de la Niñez, Departamento de Gestión y Desarrollo de las Personas y Oficina de Partes.
