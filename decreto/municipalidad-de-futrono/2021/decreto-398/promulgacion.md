@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Claudio Lavado Castro, Alcalde.- Liletts Olga Monzon Riquelme, Secretaria Municipal.- Nicole Ávila Salas, Directora Secplan.- Sergio Vidal Vásquez, Director de Control.
