@@ -1,0 +1,2 @@
+EXTRACTO RESOLUCIÓN Nº 400 EXENTA, DE 2021, DEL MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES
+Por resolución exenta N° 400, de 22.02.2021, del Ministerio de Transportes y Telecomunicaciones, que se extracta, se asignó a la empresa ENTEL TELEFONÍA LOCAL S.A., rol único tributario N° 96.697.410-9, con domicilio en Amunátegui 20, Santiago, Región Metropolitana, una (1) concesión de servicio público de telecomunicaciones, una (1) concesión de servicio público de telecomunicaciones, cuyos elementos relevantes son los siguientes:
