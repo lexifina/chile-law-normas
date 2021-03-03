@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese y publíquese.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
