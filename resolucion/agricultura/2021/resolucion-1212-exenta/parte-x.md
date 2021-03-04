@@ -1,0 +1,5 @@
+1. Apruébase el "Instructivo Técnico para el diagnóstico de virus en tejido vegetal de bulbos ornamentales de exportación", código D-ATR-AAT-016 v02, el cual forma parte integrante de la presente resolución.
+2. Derógase la resolución exenta N° 9.327/2014 , de la Dirección Nacional del SAG, que aprobó el "Instructivo Técnico de análisis de virus por técnica Elisa en viveros de bulbos ornamentales de exportación", código D-GF-CGP-PT-016 v01.
+3. El citado instructivo entrará en vigencia a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+4. Los laboratorios con autorización vigente, deberán ajustar su accionar de acuerdo al texto del instructivo aprobado por la presente resolución, con todas sus modificaciones, dentro de un plazo máximo de sesenta (60) días corridos, a contar de la entrada en vigencia de la presente resolución.
+5. La presente resolución y el instructivo técnico, estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley Nº 20.285 sobre acceso a la Información Pública.
