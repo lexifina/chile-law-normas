@@ -1,0 +1,2 @@
+1º Sométanse a consulta ciudadana la modificación al decreto supremo Nº 248 que Aprueba el Reglamento para la Aprobación de Proyectos de Diseño, Construcción, Operación y Cierre de los Depósitos de Relaves.
+2º La presente resolución será publicada en el Diario Oficial y en un lugar visible de la página web institucional de la Subsecretaría de Minería http://www.minmineria.gob.cl/. A contar de su fecha de publicación, los interesados dispondrán de 30 días, para enviar sus comentarios y observaciones al correo: consultaciudadanads248@minmineria.cl.
