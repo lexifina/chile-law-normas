@@ -1,0 +1,1 @@
+II.- Cúmplase el acuerdo de la sesión extraordinaria del Consejo Nacional de Televisión, de fecha 4 de marzo de 2021, en el que, por la unanimidad de los Consejeros presentes, se acordaron los criterios para dictar las normas técnicas y operativas para la Franja Electoral de la Elección de Convencionales Constituyentes de 11 de abril de 2021, y cuyo tenor es el siguiente:
