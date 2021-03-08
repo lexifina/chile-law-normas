@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que el tramo de Desarrollo Profesional Docente asignado por este acto, surtirá todos sus efectos legales a partir del mes de marzo de 2021, en virtud de lo dispuesto en el artículo cuadragésimo segundo transitorio de la ley Nº 20.903.
