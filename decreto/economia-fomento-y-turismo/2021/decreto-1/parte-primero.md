@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 7 de enero de 2021, la renuncia voluntaria presentada por el señor Román Andrés Zelaya Ríos, cédula nacional de identidad Nº 10.091.880-3, al cargo de Subsecretario de Pesca y Acuicultura.
