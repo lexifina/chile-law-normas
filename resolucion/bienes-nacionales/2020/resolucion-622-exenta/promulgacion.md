@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese, publíquese y archívese.- Por orden del Subsecretario de Bienes Nacionales, Enrique Urrutia Tapia, Secretario Regional Ministerial de Bienes Nacionales Región de Arica y Parinacota.
