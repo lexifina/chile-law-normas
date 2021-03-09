@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de enero de 2021, la renuncia voluntaria a don Luis Rodolfo Calderón Ramírez, RUN: 12.736.590-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de la Araucanía, grado 4° de la EUS, de la Planta de la subsecretaría de Transportes.
