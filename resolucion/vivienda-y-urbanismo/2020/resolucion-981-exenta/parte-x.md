@@ -27,6 +27,7 @@ Los expedientes deberán presentarse con la totalidad de los documentos señalad
 8. El proceso de selección de los proyectos se realizará conforme las etapas que describe el Párrafo XI del DS N° 255 (V. y U.), de 2006, pudiendo digitarse únicamente en el Sistema Rukan los proyectos previamente calificados por Serviu, conforme a lo dispuesto en su artículo 24.
 Los plazos correspondientes a cada hito del proceso de selección serán los siguientes:
 .
+.
 Una vez terminada la fase de digitación, la Seremi realizará la selección de proyectos, en estricto orden de prelación de acuerdo a los factores establecidos en resuelvo N° 17 de la presente resolución, hasta enterar los recursos dispuestos para el proceso de selección.
 Una vez dictada la resolución de selección correspondiente, la Seremi deberá publicar un extracto de la resolución en el Diario Oficial. En tanto, Serviu, mediante un aviso en al menos un periódico de circulación regional, pondrá en conocimiento de los postulantes el lugar y la fecha en que serán publicadas las nóminas de los proyectos y beneficiarios seleccionados, conforme al artículo 27 del DS N° 255 (V. y U.), de 2006.
 9. Exímase a los postulantes de este llamado de cumplir con los siguientes requisitos, condiciones y antecedentes exigidos en el decreto supremo N° 255 (V. y U.), de 2006:
