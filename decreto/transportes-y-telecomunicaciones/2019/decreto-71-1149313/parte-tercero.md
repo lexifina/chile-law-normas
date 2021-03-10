@@ -1,0 +1,1 @@
+Artículo tercero: Reemplázanse los Anexos 1 y 4 del Apéndice del decreto supremo Nº 78, de 2012, del Ministerio de Transportes y Telecomunicaciones, cuyos textos se adjuntan al presente decreto y deberán publicarse en la página web del Ministerio de Transportes y Telecomunicaciones: www.mtt.gob.cl.
