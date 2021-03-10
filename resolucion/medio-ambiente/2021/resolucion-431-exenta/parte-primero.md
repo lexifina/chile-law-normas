@@ -1,0 +1,1 @@
+Primero. Objetivo. La siguiente instrucción de carácter específico es dictada con el fin de regular la remisión de reporte de datos operacionales para Unidades Fiscalizables de disposición final de residuos sólidos domiciliarios y asimilables (Rellenos Sanitarios y Vertederos).
