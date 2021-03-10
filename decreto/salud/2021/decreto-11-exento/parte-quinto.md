@@ -1,0 +1,1 @@
+Quinto.- El Manual y su Pauta de Cotejo, deberán permanecer disponibles para la consulta de todo público, asimismo, dichos manuales se encontrarán permanentemente disponibles para todo público en la página de internet del Ministerio de Salud, www.minsal.cl, para su adecuado conocimiento y difusión.
