@@ -4,8 +4,10 @@ AERONÁUTICA COMERCIAL
 Aeronáutica comercial es la que tiene por objeto prestar servicios de transporte aéreo y de trabajos aéreos, con fines de lucro.
 Servicio de transporte aéreo es toda actividad destinada a trasladar, en aeronaves, a pasajeros o cosas de un lugar a otro.
 Los servicios de trabajos aéreos consisten en la explotación de cualquier otra actividad comercial realizada por medio de aeronaves.
-AERONAVE DE EXPLOTACIÓN EXCLUSIVA
-Es una aeronave que deberá tener en forma permanente y exclusiva todo solicitante o titular de AOC en la modalidad de contrato de compra (propiedad) o contrato aeronáutico de arrendamiento de aeronave, o contrato de aeronave tipo dry, wet o acmi lease y cualquier otro contrato que transfiera el control operacional o dirección técnica.
+AERONAVE DE EXPLOTACIÓN PERMANENTE Y EXCLUSIVA
+Aeronave destinada por el solicitante en forma estable, invariable y única para el desarrollo de su actividad aeronáutica habitual, ya sea que la tenga a título de propiedad, arrendamiento, arrendamiento financiero o leasing, o a cualquier otro título jurídico que faculte su uso permanente, su disponibilidad exclusiva y que transfiera la calidad de explotador.
+APROBACIÓN ESPECÍFICA
+Aprobación documentada en las especificaciones relativas a las operaciones para las operaciones de transporte aéreo comercial o en la lista de aprobaciones específicas para operaciones no comerciales.
 AUTORIDAD DE AVIACIÓN CIVIL DEL ESTADO
 Autoridad de Aviación Civil (AAC) que representa al Estado de matrícula o al Estado del Operador Extranjero.
 BASE PRINCIPAL DE OPERACIONES
@@ -35,7 +37,7 @@ Es la empresa que realiza servicios de transporte aéreo internacional sin condi
 EMPRESA AÉREA EXTRANJERA REGULAR
 Es la empresa que realiza servicios de transporte aéreo internacional en forma continua y sistemática de acuerdo con condiciones prefijadas, tales como itinerarios y horarios.
 ESPECIFICACIONES RELATIVAS A LAS OPERACIONES O ESPECIFICACIONES OPERATIVAS (EE.OO)
-Es el documento propio de cada aeronave en el cual se establecen las autorizaciones, condiciones y limitaciones en que esta puede ser operada conforme a lo establecido en el manual de operaciones.
+Es el documento propio de cada aeronave en el cual se establecen las autorizaciones, incluidas las aprobaciones específicas, condiciones y limitaciones en que esta puede ser operada conforme a lo establecido en el manual de operaciones.
 ESTADO DE MATRÍCULA
 Estado en el cual está matriculada la aeronave.
 ESTADO DEL EXPLOTADOR
@@ -56,6 +58,8 @@ EXPLOTADOR (OPERADOR)
 Es la persona que utiliza la aeronave por cuenta propia, con o sin fines de lucro, conservando su dirección técnica. Se presume operador al propietario de la aeronave.
 PROGRAMA DE MANTENIMIENTO
 Documento que describe las tareas concretas de mantenimiento programadas y la frecuencia con que han de efectuarse y procedimientos conexos, por ejemplo el programa de fiabilidad, que se requieren para la seguridad de las operaciones de aquellas aeronaves a las que se aplique el programa.
+RESUMEN DEL ACUERDO
+Cuando una aeronave opera bajo un acuerdo en virtud del Artículo 83 bis concertado entre el Estado de matrícula y otro Estado, el resumen del acuerdo es un documento que se transmite junto con el acuerdo en virtud del Artículo 83 bis registrado ante el Consejo de la OACI, en el que se especifican de manera sucinta y clara las funciones y obligaciones que el Estado de matrícula transfiere a ese otro Estado.
 CAPÍTULO B
 GENERALIDADES
 119.1 INTRODUCCIÓN
@@ -84,6 +88,7 @@ El solicitante de un Certificado de Operador Aéreo deberá iniciar el proceso d
 Una vez concluido el proceso de certificación, la DGAC emitirá en conjunto con el Certificado de Operador Aéreo (AOC) las EE.OO correspondiente de acuerdo al contenido aprobado en el Manual de Operaciones del operador aéreo. El documento (EE.OO), debe ser portado a bordo de la aeronave en forma impresa o electrónica.
 (b) Modificación del AOC.
 Todo titular de un AOC que desee modificar (ampliar o restringir) el contenido de su AOC, deberá informarlo a la DGAC, adjuntando los antecedentes necesarios que demuestren que se mantiene el cumplimiento de los requisitos que dieron origen al AOC. De ser necesario, la DGAC otorgará nuevas EE.OO.
+(d) Aprobaciones específicas cuando corresponda y según la regla de operación.
 119.9 VIGENCIA DEL CERTIFICADO AOC
 (a) El Certificado AOC tendrá vigencia de carácter indefinida, y estará sujeto al cumplimiento de los requisitos establecidos en esta norma, y a lo establecido por la DGAC en sus reglamentos, normas de operación y procedimientos.
 (b) Si durante la aplicación del programa de vigilancia continua se comprueba que la operación u operaciones autorizadas no se realizan de acuerdo a lo certificado, la DGAC podrá:
@@ -123,9 +128,26 @@ REQUISITOS DE CERTIFICACIÓN
 (3) El solicitante deberá proporcionar a la DGAC un ejemplar del manual de operaciones; y deberá remitir las respectivas enmiendas para su revisión y aprobación cada vez que se produzcan cambios;
 (4) Todo manual de operaciones, deberá ceñirse al formato que se establece en la respectiva regla operacional; y
 (5) Todo solicitante a Centro de Instrucción Aeronáutica Civil (CIAC) presentará su respectivo Manual de Operaciones (Instrucción y Procedimientos) conforme se establece en la normativa especificada por la DGAC para tal efecto.
-(b) Especificaciones Relativas a las Operaciones (EE.OO):
-(1) Las EE.OO correspondientes al Certificado AOC, deberán incluir, la información establecida en el formato indicado en Apéndice 3; y
-(2) Por cada modelo de aeronave deberá existir una EE.OO.
+(b) Especificaciones Relativas a las Operaciones (EE.OO) y Aprobaciones Específicas.
+Si las EE.OO, aprobaciones específicas y limitaciones son idénticas para dos o más modelos, esos modelos podrán agruparse en una lista única.
+(1) Especificaciones relativas a las operaciones.
+Para cada modelo de aeronave de la flota del explotador, identificado por marca, modelo y serie de la aeronave, existirá una EE.OO (Apéndice 3), la que incluirá la información siguiente:
+(i) información de contacto de la autoridad expedidora,
+(ii) nombre y número de AOC del explotador,
+(iii) fecha de expedición y firma del representante de la DGAC,
+(iv) modelo de la aeronave,
+(v) tipos y área de operaciones, y
+(vi) limitaciones y aprobaciones específicas especiales.
+(2) Aprobaciones específicas.
+(i) No realizarán operaciones para las cuales se requiera una aprobación específica según se especifica en (ii) siguiente, a menos que dicha aprobación haya sido otorgada por la DGAC o el estado de Matrícula. Las aprobaciones específicas seguirán el formato de Apéndice 6 y contendrán por lo menos la información que se enumera en dicho apéndice.
+(ii) A partir del 25 nov. 2025, las siguientes actividades requieren de una Aprobación Específica:
+(A) Créditos operacionales por HUD, EVS, SVS, CVS, sistemas de aterrizaje automático, cuando se utilizan en operaciones de baja visibilidad.
+(B) Operaciones con baja visibilidad.
+(C) Maletines de vuelo electrónicos.
+(D) Especificaciones de navegación para operaciones PBN con AR.
+(E) Separación vertical mínima reducida.
+(F) Mercancías peligrosas.
+(G) Otras que defina el Estado.
 (c) Lista de Equipo Mínimo (MEL):
 (1) El solicitante de un AOC para cuya aeronave el estado de diseño haya aprobado un Master MEL (MMEL) debe desarrollar una MEL.
 (2) La MEL deberá ser específica para el tipo, modelo y serie de aeronave y contener las circunstancias, limitaciones y procedimientos para la liberación de vuelo de la aeronave, o la continuación del mismo con componentes, equipos o instrumentos en condición inoperativa; y
@@ -172,14 +194,14 @@ Para desempeñarse como instructor de vuelo (avión/simulador) deberá demostrar
 (b) Base auxiliar de operaciones
 El operador establecerá en su manual de operaciones, qué infraestructura, personal, equipamiento y registros dispondrá de acuerdo a la magnitud y amplitud de sus operaciones en sus bases auxiliares.
 119.107 AERONAVES EXCEPTO RPA/DRONE
-(a) Para todos los efectos de Inscripción en el Registro Nacional de Aeronaves; el Operador, deberá cumplir con lo establecido en el Código Aeronáutico.
-(b) Las aeronaves que utilizará el solicitante de un AOC deberán ser operadas y estar equipadas de acuerdo a su certificado de tipo o STC si corresponde y de acuerdo con lo establecido en la normativa de operación aplicable.
+(a) Todo solicitante de un AOC deberá acreditar que tiene al menos una aeronave de explotación permanente y exclusiva. Este requisito deberá ser cumplido por el operador a efectos de mantener su AOC.
+(b) Las aeronaves que utilizará el solicitante de un AOC deberán ser operadas y estar equipadas de acuerdo con lo establecido en la normativa de operación aplicable.
 (c) La(s) aeronave(s) que el solicitante de un AOC indique que utilizará en sus operaciones aéreas deberán cumplir, con lo siguiente:
-(1) Poseer un Certificado de Aeronavegabilidad vigente expedido por la DGAC o por el Estado de matrícula;
+(1) Poseer un Certificado de Aeronavegabilidad Estándar o Certificado de Aronavegabilidad Especial (categoría restringida o categoría aeronaves deportivas livianas (LSA), excepto LSA Experimental), vigente expedido por la DGAC o por el Estado de matrícula;
 (2) Cumplir los requisitos de matrícula e identificación establecidos por la DGAC o por el Estado de matrícula; y
-(3) Poseer un Certificado de Ruido (Homologación Acústica) cuando corresponda;
-(d) Si la aeronave es la primera de un modelo y tipo determinado que ingresa al país, el solicitante de un AOC deberá solicitar la convalidación del Certificado Tipo emitido por el Estado de diseño de acuerdo a la normativa vigente.
-(e) Para modalidades de uso de aeronaves, ver Capítulo D de esta norma.
+(3) Poseer un Certificado de Ruido (Homologación Acústica) cuando corresponda.
+(d) Si la aeronave es la primera de un modelo y tipo determinado que ingresa al país, el solicitante de un AOC deberá solicitar la convalidación del Certificado Tipo emitido por el Estado de diseño de acuerdo con la normativa vigente.
+(e) Aeronave matrícula extranjera, operada por empresa aérea chilena.
 (f) Aeronave matrícula extranjera, operada por empresa aérea chilena.
 Toda empresa aérea chilena que desee operar con aeronaves de matrícula extranjera deberá presentar a la DGAC los siguientes antecedentes:
 (1) Operaciones:
@@ -248,16 +270,12 @@ Los antecedentes que se solicitan a continuación son utilizados en forma exclus
 119.113 GESTIÓN DE LA SEGURIDAD OPERACIONAL
 Para obtener un AOC, el operador deberá presentar y mantener un sistema de gestión de seguridad operacional (SMS) de acuerdo a la norma establecida.
 CAPÍTULO D
-MODALIDADES DE USO DE AERONAVES
-119.201 AERONAVE DE EXPLOTACIÓN EXCLUSIVA
-Todo solicitante o titular de un AOC, deberá demostrar que tiene al menos una aeronave de explotación exclusiva. Cualquiera de las siguientes modalidades permite demostrar el cumplimiento del requisito:
-(a) Propiedad de Aeronave.
-La propiedad de la aeronave se debe acreditar mediante contrato de compra, titulo de dominio o certificado de matrícula.
-(b) Contrato aeronáutico de arrendamiento de aeronave.
-El operador podrá acreditar esta modalidad, mediante un contrato por el cual se transfiere la calidad de explotador o el control operacional, y deberá otorgarse por escritura pública o instrumento privado autorizado y protocolizado ante notario.
-(c) Otras denominaciones de contratos de aeronaves.
-Toda otra modalidad de contrato de aeronaves, tales como: dry lease, wet lease, acmi lease u otro, serán evaluados de acuerdo con lo establecido en el Código Aeronáutico.
-Para cualquier otra modalidad de explotación exclusiva, tanto la aeronave, la tripulación de vuelo o auxiliar según corresponda, deberán ser incorporadas en el manual de operaciones del operador aéreo que recibe la aeronave. Las tripulaciones de vuelo o auxiliares con licencias extranjeras, indistinto de la matrícula de la aeronave, deberán convalidar sus licencias con la norma chilena. Si la aeronave es de matrícula extranjera, aplicará lo establecido en la Sección 119.107 (f) de esta norma.
+OPERACIÓN DE ACUERDO CON EL ARTÍCULO 83 bis
+119.201 AERONAVE OPERADA BAJO UN ACUERDO EN VIRTUD DEL ARTÍCULO 83 bis
+(a) Una aeronave que opere bajo un acuerdo en virtud del Artículo 83 bis concertado entre el Estado de matrícula y el Estado del explotador llevará a bordo una copia auténtica certificada del resumen del acuerdo, ya sea en formato electrónico o impreso. Cuando el resumen esté en un idioma distinto al inglés, se incluirá una traducción al inglés.
+(b) Los inspectores de seguridad operacional de la aviación civil tendrán acceso al resumen del acuerdo en virtud del Artículo 83 bis para determinar las funciones y obligaciones que conforme al acuerdo el Estado de matrícula ha transferido al Estado del explotador, cuando realicen actividades de supervisión tales como verificaciones en la plataforma.
+(c) El Estado de matrícula o el Estado del explotador transmitirá a la OACI el resumen del acuerdo junto con el acuerdo en virtud del Artículo 83 bis para su registro ante el Consejo de la OACI.
+(d) El resumen del acuerdo debería incluir la información que figura en el Apéndice 7 con respecto a la aeronave específica.
 119.203 OTRAS AERONAVES
 Todo solicitante o titular de un AOC, además de la aeronave de explotación exclusiva, podrá disponer según desee de otras aeronaves en cualquier modalidad de uso, tales como: contrato aeronáutico de arrendamiento, fletamento, intercambio, o contrato de aeronave tales como: dry lease, wet lease, acmi lease, interchange u otro, con o sin transferencia del control operacional de la aeronave.
 119.205 USO DE AERONAVES CON O SIN TRANSFERENCIA DEL CONTROL OPERACIONAL
@@ -301,26 +319,26 @@ Toda otra modalidad o título de uso de aeronave que presente un solicitante o t
 15. Título, nombre y firma del representante de la autoridad expedidora. El AOC también podrá llevar un sello oficial.
 .
 Notas:
-1. Números de teléfono y fax de la autoridad, incluido el código de área. Incluir también dirección de correo-e, si posee.
+1. Números de teléfono de la autoridad, incluido el código de área. Incluir también dirección de correo-e y número de fax si posee.
 2. Insertar número de AOC correspondiente.
 3. Insertar el nombre registrado del operador y su razón social, si difiere de aquel. Insértese la abreviatura "dba" (abreviatura de la locución inglesa "doing business as", que significa "realiza actividades bajo la razón social siguiente") antes de la razón social.
 4. Fecha de expedición de las especificaciones relativas a las operaciones (dd-mm-aaaa) y firma del representante de la autoridad expedidora.
 5. Insertar la designación asignada por el Equipo de taxonomía común CAST (Equipo de Seguridad de la Aviación Comercial)/OACI de la marca, modelo y serie, o serie maestra, de la aeronave, si se ha designado una serie (p.ej., Boeing-737-3K2 o Boeing-777-232). La taxonomía CAST/OACI está disponible en el sitio web:
 http://www.intlaviationstandards.org/.
 6. Otro tipo de transporte (especificar) (p.ej., servicio médico de emergencia).
-7. Enumerar las áreas geográficas en que se realizará la operación autorizada (por coordenadas geográficas o rutas específicas, región de información de vuelo o límites nacionales o regionales).
+7. Enumerar las áreas geográficas en que se realizará la operación autorizada (por coordenadas geográficas o rutas específicas, región de información de vuelo o límites nacionales o regionales) definidas por la autoridad expedidora.
 8. Enumerar las limitaciones especiales aplicables (p.ej. VFR únicamente, de día únicamente, etc.).
-9. Enumerar en esta columna los criterios más permisivos para cada aprobación o tipo de aprobación (con los criterios pertinentes).
-10. Insertar la categoría de la operación de aproximación por instrumentos de Tipo B pertinente (CAT II, IIIA, IIIB o IIIC). Insertar la RVR mínima en metros y la altura de decisión en pies. Se utiliza una línea por categoría de aproximación enumerada.
-11. Insertar la RVR mínima de despegue aprobada en metros. Se puede utilizar una línea por aprobación si se otorgan aprobaciones diferentes.
+9. Enumerar en esta columna los criterios más permisivos para cada aprobación específica o tipo de aprobación (con los criterios pertinentes).
+10. Insertar la categoría de la operación de aproximación de precisión (CAT II, IIIA, IIIB o IIIC). Insertar el RVR mínimo en metros y la altura de decisión en pies. Se utiliza una línea por categoría de aproximación enumerada.
+11. Insertar el RVR mínimo de despegue aprobado en metros, o la visibilidad horizontal equivalente si no se usa RVR. Se puede utilizar una línea por aprobación si se otorgan aprobaciones diferentes.
 12. Lista de las capacidades de a bordo (es decir, aterrizaje automático, HUD, EVS, SVS, CVS) y créditos operacionales conexos otorgados.
 13. El casillero "No se aplica (N/A)" solo puede marcarse si el techo máximo de la aeronave es inferior a FL 290.
-14. Si la aprobación de los vuelos con tiempo de desviación extendido (EDTO) no se aplica con base en la disposición del Capítulo 4, 4.7, seleccione "N/A". De otro modo, deben especificarse el umbral de tiempo y el tiempo de desviación máximo.
-15. El umbral de tiempo y el tiempo de desviación máximo también pueden indicarse en distancia (NM), así como el tipo de motor.
+14. Si la aprobación específica de los vuelos con tiempo de desviación extendido (EDTO) no se aplica con base en la disposición del Capítulo 4, 4.7, seleccione "N/A". De otro modo, deben especificarse el umbral de tiempo y el tiempo de desviación máximo.
+15. El umbral de tiempo y el tiempo de desviación máximo también pueden indicarse en distancia (NM). Los detalles de cada combinación aeronave-motor para la cual se ha establecido el umbral de tiempo y se ha otorgado el tiempo de desviación máximo pueden incluirse bajo "Comentarios". Se puede utilizar una línea por aprobación si se otorgan aprobaciones diferentes.
 16. Navegación basada en la performance (PBN): Se utiliza una línea para cada aprobación de las especificaciones PBN AR (por ejemplo RNP AR APCH), con las limitaciones pertinentes enumeradas en las columnas "Descripción".
 17. Insertar el nombre de la persona/organización responsable de garantizar el mantenimiento de la aeronavegabilidad de la aeronave, así como el reglamento que el trabajo exige, es decir, el de la normatividad AOC o una aprobación específica (p. ej., EC2042/2003, Parte M, Subparte G).
-18. Lista de las funciones EFB con cualesquiera limitaciones aplicables.
-19. En este espacio pueden ingresarse otras autorizaciones o datos, utilizando una línea (o cuadro de varias líneas) por autorización (p.ej. autorización especial de aproximación, MNPS, performance de navegación aprobada, etc.).
+18. Lista de las funciones EFB utilizadas para la operación segura de los aviones y cualesquiera limitaciones aplicables.
+19. En este espacio pueden ingresarse otras autorizaciones o datos, utilizando una línea (o cuadro de varias líneas) por autorización (p.ej. autorización especial de aproximación, performance de navegación aprobada, etc.).
 .
 APÉNDICE 5
 ORGANIZACIÓN PARA EL CONTROL OPERACIONAL
@@ -365,3 +383,16 @@ El operador aéreo establecerá las responsabilidades del Piloto al Mando respec
 (4) Los encargados de operaciones de vuelo deberán tener conocimiento sobre las condiciones meteorológicas estacionales en la zona que deben controlar las operaciones de vuelo;
 (5) La empresa aérea deberá tener procedimientos para que el centro de despacho y los encargados de operaciones de vuelo dispongan de información relativa a turbulencia en aire despejado, tormentas, cenizas volcánicas y engelamiento, y les planifique o comunique durante el vuelo, las mejores rutas y altitudes para evitar estos fenómenos; y
 (6) La empresa aérea deberá tener procedimientos necesarios para proporcionar información meteorológica adecuada al piloto al mando en las bases auxiliares y alternativas.
+APÉNDICE 6
+APROBACIÓN ESPECÍFICA
+Notas.-
+1. El nombre y la información de contacto de la autoridad de aviación civil, incluido el código telefónico del país y el correo electrónico de haberlo.
+2. Fecha de expedición de la aprobación específica (dd-mm-aaaa) y firma del representante de la autoridad.
+3. Nombre y domicilio del propietario o explotador.
+APÉNDICE 7
+RESUMEN DEL ACUERDO EN VIRTUD DEL ARTÍCULO 83 bis (Article 83 bis Agreement summary)
+Notas.-
+1. dd/mm/aaaa ( dd/mm/yyyy)
+2. dd/mm/aaaa o N/A si no se aplica (dd/mm/yyyy or N/A if not applicable)
+3. Los paréntesis indican que hay que incluir información (space brackets indicate information that needs to be provided)
+4. * indica si corresponde (* if applicable)
