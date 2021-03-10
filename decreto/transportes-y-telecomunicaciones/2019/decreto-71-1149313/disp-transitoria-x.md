@@ -1,0 +1,1 @@
+Artículo transitorio: El presente decreto entrará en vigencia una vez transcurridos 180 días corridos a contar de su publicación en el Diario Oficial, sin perjuicio de lo anterior la señalización existente podrá mantener las características de su actual diseño, debiendo ser adecuadas a las disposiciones establecidas en este decreto al momento de su reposición.
