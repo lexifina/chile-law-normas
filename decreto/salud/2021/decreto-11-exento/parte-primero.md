@@ -1,0 +1,1 @@
+Primero.- Apruébase el "Manual del Estándar General de Acreditación para Laboratorios de Anatomía Patológica y Citología" y la "Pauta de Cotejo" del referido Manual, que fijan los estándares mínimos que deberán cumplir los Prestadores Institucionales de Salud para garantizar que las prestaciones otorgadas alcancen la calidad requerida para cautelar la seguridad de los usuarios.
