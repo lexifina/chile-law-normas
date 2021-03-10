@@ -1,0 +1,1 @@
+II. Publíquese la presente instrucción en el Diario Oficial, quedando disponible el documento que aprueba la presente instrucción, en la página web del Sistema Nacional de Información de Fiscalización Ambiental: https://snifa.sma.gob.cl/Resolucion/Instruccion.
