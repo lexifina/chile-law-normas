@@ -1,0 +1,1 @@
+Cuarto.- Una copia autorizada de este decreto, del Manual y de su Pauta de Cotejo, se mantendrá en la División Jurídica del Ministerio de Salud y otra copia en el Departamento de Calidad y Seguridad de la Atención del Ministerio de Salud.
