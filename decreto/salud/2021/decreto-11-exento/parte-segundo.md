@@ -1,0 +1,1 @@
+Segundo.- El cumplimiento del estándar general de acreditación aprobado por el presente decreto, deberá ser evaluado en aquellos prestadores institucionales señalados en el Manual, todo ello de conformidad a las normas reguladas en el decreto supremo N° 15, de 2007, de este Ministerio.
