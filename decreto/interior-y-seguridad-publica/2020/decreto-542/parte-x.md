@@ -1,0 +1,1 @@
+1.- Acéptese, a contar del 20 de noviembre de 2020, la renuncia a su cargo de Intendente, grado 1-A EUR del escalafón del Servicio de Gobierno Interior, presentada por don Sergio Alejandro Giacaman García, RUN Nº 14.354.950-K.
