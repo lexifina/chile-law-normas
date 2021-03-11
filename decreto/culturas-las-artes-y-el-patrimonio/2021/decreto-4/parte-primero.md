@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, la "Iglesia Nuestra Señora del Carmen de Quetalco", ubicada en la comuna de Dalcahue, Región de Los Lagos, con una superficie de 3.938 m², individualizado y graficado según plano de límites oficial (N°004-2019), el cual se adjunta y forma parte del presente decreto, cuyos deslindes son los siguientes:
+Las coordenadas de los puntos de los tramos del polígono son:
