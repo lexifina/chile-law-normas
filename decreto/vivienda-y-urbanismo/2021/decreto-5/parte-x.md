@@ -1,0 +1,1 @@
+Declárese que, a contar del 27 de enero de 2021, don Hernán Leopoldo Pizarro Pino, RUN 11.348.896-4, cesó por fallecimiento, en el Cargo de Seremi Gr.04 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, sus Secretarías Ministeriales y los Servicios Regionales de Vivienda y Urbanización, de dotación de la Seremi Región de Coquimbo.
