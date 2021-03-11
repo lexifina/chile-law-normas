@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado se mantienen íntegramente las demás disposiciones contenidas en la resolución exenta Nº 2.625, de 12 de noviembre de 2020, del Ministerio de Transportes y Telecomunicaciones.
