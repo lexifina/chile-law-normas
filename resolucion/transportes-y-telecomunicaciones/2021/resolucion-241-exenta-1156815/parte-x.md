@@ -1,0 +1,3 @@
+1.- Modifíquese la resolución exenta N° 138, de 2 de febrero de 2021 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región de Coquimbo, en el sentido de reemplazar el recuadro inserto en el resuelvo 1°, por el siguiente:
+2.- En lo no modificado se mantienen íntegramente vigentes las demás disposiciones contenidas en la resolución exenta N° 138, de 2 de febrero de 2021, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región de Coquimbo.
+3.- Notifíquese la presente resolución exenta al Jefe de la Defensa Nacional de la Región de Coquimbo, para que se adopten las medidas pertinentes de difusión de prohibición dispuesta.
