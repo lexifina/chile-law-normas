@@ -1,0 +1,1 @@
+Acéptase, a contar del día 12 de enero de 2021, la renuncia voluntaria presentada por doña María Catalina Parot Donoso, cédula de identidad Nº 7.020.413-4, al cargo de Presidenta del Consejo Nacional de Televisión.
