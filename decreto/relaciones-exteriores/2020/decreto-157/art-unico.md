@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Multilateral para Aplicar las Medidas Relacionadas con los Tratados Fiscales para Prevenir la Erosión de las Bases Imponibles y el Traslado de Beneficios, hecha en París, Francia, el 24 de noviembre de 2016; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
