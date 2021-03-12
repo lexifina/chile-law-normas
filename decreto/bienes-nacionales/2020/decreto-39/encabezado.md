@@ -1,0 +1,5 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO A ANA MARÍA MORA ARANEDA
+Núm. 39.- Santiago, 17 de diciembre de 2020.
+Vistos:
+Lo dispuesto en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; la ley Nº 19.548 que fija la Planta del Personal del Ministerio de Bienes Nacionales; lo dispuesto en el DFL Nº 29 del año 2004 del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el artículo 61º y siguientes del DFL Nº 1-19.175, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la resolución Nº 6 de 2019, de la Contraloría General de la República; el certificado de fecha 18 de diciembre de 2020, emitido por el Jefe del Departamento Gestión y Desarrollo de Personas del Gobierno Regional de Aysén, y el oficio Nº 17 del 16 de diciembre de 2020, de la Intendente de la Región de Aysén del General Carlos Ibáñez del Campo.
+Decreto:
