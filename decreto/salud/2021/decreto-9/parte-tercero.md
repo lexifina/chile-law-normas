@@ -1,0 +1,1 @@
+Artículo tercero: La entrega de las vacunas cuya donación se autoriza por este acto, se efectuará en dependencias de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, desde donde serán retirados por la Embajada de la República de Paraguay y la Embajada de la República de Ecuador, respectivamente.
