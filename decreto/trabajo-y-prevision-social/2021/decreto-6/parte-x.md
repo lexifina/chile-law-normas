@@ -1,0 +1,2 @@
+1° Acéptase, a contar del día 5 de febrero de 2021, la renuncia voluntaria presentada por doña Denisse Francis Madrid Larroza cédula nacional de identidad N° 15.064.814-9, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana, grado 4 de la E.U.S., de la planta de directivos de la Subsecretaría del Trabajo.
+2° Déjase establecido que doña Denisse Francis Madrid Larroza no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
