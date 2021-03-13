@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña María Carolina Plaza Guzmán, cédula de identidad Nº 12.264.030-2, al cargo Directivo, Titular, grado 1º B de la Escala Única de Sueldos (EUS), de Directora Nacional del Servicio Nacional de la Mujer y la Equidad de Género, adscrito al Sistema de Alta Dirección Pública, a contar del día 15 de marzo de 2021.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
