@@ -2,33 +2,33 @@ Artículo segundo: Desígnanse como Jefes de la Defensa Nacional a los miembros 
 REGIÓN DE ARICA Y PARINACOTA
 Institución : Ejército
 Grado : General de Brigada
-Apellidos : Stangher Quivira
-Nombre : Ricardo
-RUN : 10.761.645-4
+Apellidos : Altamirano Campos
+Nombre : Guillermo Yury
+RUN : 11.535.151-6
 REGIÓN DE TARAPACÁ
-Institución : Ejército
-Grado : General de Brigada
-Apellidos : Bolívar Romero
-Nombre : Christián
-RUN : 9.633.859-7
+Institución : Armada
+Grado : Vicealmirante
+Apellidos : Marcic Conley
+Nombre : Yerko Iván
+RUN : 8.882.710-4
 REGIÓN DE ANTOFAGASTA
 Institución : Fuerza Aérea
 Grado : General de Brigada Aérea (A)
-Apellidos : Nadeau Pavez
-Nombre : Pedro
+Apellidos : Nadeau Pavéz
+Nombre : Pedro Andrés
 RUN : 11.472.471-8
 REGIÓN DE ATACAMA
 Institución : Ejército
-Grado : General de Brigada
-Apellidos : Garbarini Ibáñez
-Nombre : Carlo
-RUN : 8.779.533-0
+Grado : Coronel
+Apellidos : Salgado Bahamondes
+Nombre : Álvaro Mauricio
+RUN : 10.283.459-3
 REGIÓN DE COQUIMBO
 Institución : Ejército
-Grado : General de Brigada
-Apellidos : Onetto Jara
-Nombre : Pablo
-RUN : 10.717.197-5
+Grado : Coronel
+Apellidos : Sagas Díaz
+Nombre : Luis Alejandro
+RUN : 14.282.430-2
 REGIÓN DE VALPARAÍSO
 Institución : Armada
 Grado : Contraalmirante
@@ -39,59 +39,59 @@ REGIÓN METROPOLITANA DE SANTIAGO
 Institución : Ejército
 Grado : General de División
 Apellidos : De la Cerda Rodríguez
-Nombre : Cristóbal
+Nombre : Juan Cristóbal
 RUN : 10.181.092-5
 REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 Institución : Ejército
 Grado : General de Brigada
 Apellidos : Amengual Escobar
-Nombre : Patricio
+Nombre : Patricio Gabriel
 RUN : 10.534.643-3
 REGIÓN DEL MAULE
 Institución : Ejército
-Grado : General de Brigada
-Apellidos : Rojas Edwards
-Nombre : Luis
-RUN : 7.247.218-7
+Grado : Coronel
+Apellidos : Ovando Alarcón
+Nombre : Luis Alberto
+RUN : 9.717.338-9
 REGIÓN DE ÑUBLE
 Institución : Ejército
-Grado : General de Brigada
-Apellidos : Vial Maceratta
-Nombre : Cristián
-RUN : 11.840.650-8
+Grado : Coronel
+Apellidos : Bagatello Ortega
+Nombre : Jeffrey Mason
+RUN : 10.293.687-6
 REGIÓN DEL BIOBÍO
 Institución : Armada
 Grado : Contraalmirante
-Apellidos : Espinoza Sapunar
-Nombre : Patricio
-RUN : 9.890.861-7
+Apellidos : Parga Balaresque
+Nombre : Jorge Eduardo
+RUN : 7.839.683-0
 REGIÓN DE LA ARAUCANÍA
 Institución : Ejército
 Grado : General de Brigada
-Apellidos : Curti Santibáñez
-Nombre : Leonel
-RUN : 10.376.992-2
+Apellidos : Núñez Morales
+Nombre : Marcelo Francisco
+RUN : 9.028.592-0
 REGIÓN DE LOS RÍOS
 Institución : Ejército
 Grado : General de Brigada
 Apellidos : Sánchez Cros
-Nombre : Guillermo
+Nombre : Guillermo Enrique
 RUN : 10.855.946-2
 REGIÓN DE LOS LAGOS
 Institución : Fuerza Aérea
 Grado : General de Brigada Aérea (A)
 Apellidos : Eguía Calvo
-Nombre : Cristian
+Nombre : Cristian Rodrigo
 RUN : 7.763.816-4
 REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
 Institución : Ejército
 Grado : General de Brigada
 Apellidos : Pérez Astorga
-Nombre : Luis
+Nombre : Luis Felipe
 RUN : 10.347.468-K
 REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA
 Institución : Ejército
 Grado : General de Brigada
 Apellidos : Estévez Valencia
-Nombre : Sergio
+Nombre : Sergio Alejandro
 RUN : 10.549.329-0.
