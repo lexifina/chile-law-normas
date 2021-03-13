@@ -1,0 +1,3 @@
+Artículo primero: Autorízase la donación y entrega a la Embajada de la República de Paraguay en Santiago de Chile, de 20.000 dosis de la vacuna CoronaVac del Laboratorio Sinovac Life Sciences Co.Ltd., cuyo valor total asciende a USD$229.000 (doscientos veintinueve mil dólares americanos).
+La ayuda detallada proviene de la disponibilidad existente en la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, de esta vacuna, que corresponden a la Subsecretaría de Salud Pública, entidades a las que se faculta para efectuar la donación antes señalada.
+El costo de reposición de las especies señaladas en este artículo, será asumido por el Ministerio de Salud, con cargo al presupuesto de la Subsecretaría de Salud Pública.
