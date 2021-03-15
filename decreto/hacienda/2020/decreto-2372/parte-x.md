@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 1 de enero de 2021, a doña Solange Elisa Garreaud de Mainvilliers Gerlach, RUT N° 9.777.087-5, en el cargo de Directora Nacional de la Dirección Nacional del Servicio Civil, grado 1° C, de la Escala Única de Sueldos.
+2.- Establézcase que, por razones impostergables de buen servicio, la Sra. Garreaud de Mainvilliers Gerlach, asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
+3.- Impútese el gasto que irroga el presente decreto supremo al presupuesto de la Dirección Nacional del Servicio Civil Partida 08, Capítulo 15, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
