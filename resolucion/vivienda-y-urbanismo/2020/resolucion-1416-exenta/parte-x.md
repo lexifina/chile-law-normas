@@ -1,0 +1,5 @@
+1. Se deja sin efecto, la resolución exenta Nº 198, de fecha 21 de enero de 2020, atendida a la falta de notificación de la resolución de Inicio de Procedimiento Administrativo, el cual formaliza el posible incumplimiento de las obligaciones convencionales contraídas a través de la suscripción del Convenio Regional de Asistencia Técnica, por falta de emplazamiento.
+2. Se alzan las medidas provisionales decretadas en la Res. Ex. Nº 198, de fecha 21 de enero de 2020, sin perjuicio de la evaluación de Serviu Metropolitano de cambio de EP/PSAT en directo beneficio de las familias afectadas.
+3. Notifíquese de conformidad a lo dispuesto en el Art. 45 inciso final de la ley Nº 19.880, por Diario Oficial, por ignorarse domicilio hábil para tal efecto.
+4. Infórmase, que la EP/PSAT tendrá el plazo de 5 días, contados desde su notificación para interponer los recursos administrativos de reposición y/o jerárquico, establecidos por la ley para solicitar la impugnación administrativa de la presente resolución, al correo electrónico ofparteseremirm@minvu.cl.
+5. Comuníquese al Serviu Metropolitano lo resuelto en la presente resolución.
