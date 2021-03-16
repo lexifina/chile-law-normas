@@ -46,12 +46,13 @@ UBICACIÓN DE LAS INSTALACIONES
 - Ubicación del Estudio : Julio Sepúlveda N° 1193,
 comuna de Angol, Región
 de la Araucanía.
-- Coordenadas Geográficas : 37° 47' 20'' Latitud Sur.
-72° 42' 30'' Longitud Oeste.
+- Coordenadas Geográficas : 38º15'22" Latitud Sur;
+73º03'14" Longitud Oeste
 Datum WGS84.
 - Ubicación de la Planta : Sector Los Laureles S/N°,
 Transmisora y Sistema Capitán Pastene, comuna
-Radiante de Lumaco, Región de la Araucanía.
+Radiante de Lumaco, Región de la
+Araucanía.
 - Coordenadas Geográficas : 38° 15' 30'' Latitud Sur.
 73° 03' 34'' Longitud Oeste.
 Datum WGS84.
