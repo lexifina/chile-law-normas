@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 7 de diciembre de 2020, a don Andrés Gustavo Rodríguez Rowe, cédula nacional de identidad N° 8.690.055-6, en el cargo de Director de la Agencia de Promoción de la Inversión Extranjera.
