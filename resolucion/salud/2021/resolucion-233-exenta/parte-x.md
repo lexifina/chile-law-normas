@@ -1,4 +1,4 @@
-1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 43, de 2021, del Ministerio de Salud .
+1. Dispóngase que las localidades que se indican a continuación retrocederán al "Paso 1: Cuarentena" del que trata el Capítulo II de la resolución exenta Nº 43, de 2021, del Ministerio de Salud.
 a. Región de Atacama
 i. La comuna de Chañaral
 b. Región de Valparaíso
@@ -75,7 +75,7 @@ a. La medida dispuesta en el numeral 5 comenzará a regir desde las 22:00 horas.
 b. En aquellas localidades que se encuentren en el "Paso 2: Transición" del que trata el acápite III del Capítulo II, se observarán las siguientes reglas especiales:
 i. El comercio detallista, restoranes, cafés y análogos y, en general, cualquier establecimiento de venta de bienes podrá atender a público sólo hasta las 20:00 horas. La disposición descrita en este número i.) será aplicable también en el "Paso 1: Cuarentena".
 ii. Se prohíbe el funcionamiento de gimnasios abiertos al público.
-iii. Se prohíbe la celebración de eventos con público de los que tratan los numerales 64 y 65. Con todo, los funerales podrán tener un aforo máximo de 10 personas en lugares cerrados y de 20 personas en lugares abiertos.
+iii. Se prohíbe la celebración de eventos con público de los que tratan los numerales 64 y 65. Con todo, los funerales y los oficios religiosos, ritos y ceremonias de las distintas comunidades religiosas podrán tener un aforo máximo de 10 personas en lugares cerrados y de 20 personas en lugares abiertos.
 6. Exceptúase de la obligación de cumplir el aislamiento o cuarentena establecido en una determinada localidad, a las personas que se encuentren en las circunstancias que se señalan en el Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 5.770 de 11 de marzo de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 Dicho instructivo contempla, además, las formas y condiciones para la obtención de los permisos de desplazamiento por parte de las personas exceptuadas del cumplimiento de la medida de aislamiento o cuarentena.
 7. Déjase constancia que la siguiente localidad mantendrá su cordón sanitario en torno a ella:
