@@ -1,0 +1,1 @@
+Artículo tercero.- En el tiempo que medie entre la entrada en vigencia de la presente ley y la fecha en que comiencen sus funciones los delegados presidenciales regionales y los gobernadores regionales, todas las menciones efectuadas en esta ley a dichos cargos, deben entenderse efectuadas al intendente regional.".
