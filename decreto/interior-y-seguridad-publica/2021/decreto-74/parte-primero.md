@@ -1,0 +1,1 @@
+Artículo primero: Desígnase en calidad de subrogante del Ministro del Interior y Seguridad Pública, al señor Baldo Prokurica Prokurica, Ministro de Defensa Nacional, a partir del día 13 de marzo y hasta el total reintegro a sus funciones del titular de la Cartera señalada.
