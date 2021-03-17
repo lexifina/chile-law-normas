@@ -1,0 +1,5 @@
+MODIFICA EL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PUERTO CORDILLERA APROBADO POR D.E. Nº 82 DE 2020 DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 16 exento.- Santiago, 20 de enero de 2021.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764; en el artículo 24 de la ley Nº 16.395; en el artículo único de la ley Nº 17.538; en el DS Nº 28, de 1994; en el DE Nº 82, de 2020, ambos del Ministerio del Trabajo y Previsión Social; la resolución Nº 7, de 2019, de la Contraloría General de la República; en lo informado por la Superintendencia de Seguridad Social; en el DS Nº 544, de 2019, del Ministerio del Interior y Seguridad Pública, que nombra a la Ministra del Trabajo y Previsión Social; en el DS Nº 75, de 2020 del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Educación; y teniendo presente la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile, dicto el siguiente
+Decreto:
