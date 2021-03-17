@@ -1,0 +1,2 @@
+1. Póngase término al nombramiento de don Claudio Lautaro Reyes Barrientos, cédula nacional de identidad Nº 6.164.453-9, en el cargo de Superintendente de Seguridad Social, en calidad de titular, grado 1º EF Planta Directiva Primer Nivel Jerárquico de la Superintendencia de Seguridad Social, a contar del 2 de noviembre de 2020.
+2. Déjase constancia que el citado funcionario no se encuentra sometido a investigación sumaria o sumario administrativo.
