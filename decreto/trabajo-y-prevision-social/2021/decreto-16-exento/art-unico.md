@@ -1,0 +1,6 @@
+Artículo único: Incorpórase al Reglamento del Servicio de Bienestar del Servicio Local de Educación Pública Puerto Cordillera aprobado por DE Nº 82 de 2020, del Ministerio del Trabajo y Previsión Social , las siguientes modificaciones:
+1.- Sustitúyase el artículo 5º por el siguiente:
+"Artículo 5º: Tanto la afiliación como la desafiliación al Servicio de Bienestar será de manera voluntaria y deberá ser solicitada al Consejo Administrativo por escrito.
+Atendido lo anterior, podrán afiliarse aquellos funcionarios/as que pertenezcan al Servicio Local de Educación Pública Puerto Cordillera en calidad de planta, o a contrata en conformidad al DFL Nº 29 sobre el Estatuto Administrativo, al inciso segundo del artículo 47º de la Ley Nº 21.040 de 2017, a los funcionarios señalados en el artículo 29º de la Ley Nº 21.109 de 2018, ambos del Ministerio de Educación, y respecto de aquellos que hayan jubilado siendo funcionario/a de esta Institución Pública".
+2.- Reemplácese la letra c) del artículo 6º , por la siguiente: "El Jefe/a Unidad de Administración y Finanzas, o a quien éste designe".
+3.- Reemplácese la letra d) del artículo 6º, por la siguiente: "El Jefe/a Departamento de Gestión y Desarrollo de Personas, o a quien éste designe".
