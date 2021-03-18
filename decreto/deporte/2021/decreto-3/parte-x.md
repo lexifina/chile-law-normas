@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 10 de enero de 2021, de doña Ruth Celia Olivera de la Fuente, cédula de identidad número 15.427.917-2, en el cargo de Secretaria Regional Ministerial del Deporte de la Región de Valparaíso, grado 4° de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
