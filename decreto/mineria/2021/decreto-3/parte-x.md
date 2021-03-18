@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 20 de noviembre de 2020, la renuncia voluntaria presentada por don Manuel Eduardo Cuadra Lizana, cédula nacional de identidad Nº 7.327.833-3, al cargo de Secretario Regional Ministerial de Minería de la Región del Libertador General Bernardo O'Higgins.
+2.- Déjase establecido que don Manuel Eduardo Cuadra Lizana, no se encuentra sometido a sumario administrativo, ni posee cargos pendientes a la fecha.
