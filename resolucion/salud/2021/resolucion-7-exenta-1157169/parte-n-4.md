@@ -1,0 +1,1 @@
+4. La entrada en vigencia de la presente resolución se hará efectiva una vez publicada la misma en el Diario Oficial. Sin embargo, los plazos que hayan comenzado a correr y las diligencias o actuaciones que ya se hubieran iniciado bajo una regulación anterior, se regirán por ella.
