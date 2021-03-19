@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Son destinatarios del PMCCA lago Llanquihue el Ministerio del Medio Ambiente, la Dirección General de Aguas y la Dirección General del Territorio Marítimo y de Marina Mercante, quienes para estos efectos son los organismos responsables de las campañas de monitoreo, en los términos establecidos en la presente resolución.

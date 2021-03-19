@@ -1,0 +1,1 @@
+Artículo sexto. Aviso y coordinación previa. El organismo responsable de la campaña de medición, muestreo y/o análisis deberá informar a la Superintendencia del Medio Ambiente, dentro del primer mes de cada año, el programa anual de ejecución de las campañas, no obstante, en el transcurso de éste también podrá informar las modificaciones que surjan para su ejecución.

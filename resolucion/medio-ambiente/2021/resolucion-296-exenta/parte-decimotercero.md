@@ -1,0 +1,3 @@
+Artículo decimotercero. Evaluación de cumplimiento. La evaluación de estas normas de calidad será realizada por la Superintendencia del Medio Ambiente, considerando los reportes remitidos por los organismos responsables de las campañas de monitoreo.
+Mientras no se complete el periodo de evaluación establecido en las NSCA lago Llanquihue, o cuando en un periodo no se cuente con los resultados de campañas que permitan la obtención de un dato representativo, la Superintendencia del Medio Ambiente realizará una evaluación de tipo referencial.
+En ningún caso, la Superintendencia podrá sustituir datos o incorporar información que no haya sido validada previamente.
