@@ -1,0 +1,1 @@
+Artículo segundo. Ámbito de aplicación. El Programa de Medición y Control de la Calidad Ambiental de las aguas continentales del lago Llanquihue establece las condiciones bajo las cuales se realizará el monitoreo destinado a caracterizar, medir, controlar y evaluar la variación de las aguas en un periodo de tiempo y en un espacio determinado.
