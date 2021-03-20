@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, cuyo titular es la empresa SBA Torres Chile SpA, RUT Nº 76.497.518-9, con domicilio en Málaga Nº50, oficina 52, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria a rectificar la dirección de la estación base que a continuación se indica:
+2. Las coordenadas geográficas, plazos y demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto exento Nº253, de 2020, del Ministerio de Transportes y Telecomunicaciones .
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
