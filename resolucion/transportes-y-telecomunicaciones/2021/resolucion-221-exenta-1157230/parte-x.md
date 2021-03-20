@@ -1,0 +1,6 @@
+1. Modifícase el resuelvo N° 1 de la resolución exenta N° 47, de 13 de enero de 2021 , modificada por la resolución exenta N° 54, de fecha 19 de enero de 2021, ambas de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, en el sentido de reemplazar el referido Resuelvo N° 1 por el que sigue:
+"Prohíbase la circulación de todo tipo de vehículos motorizados, de dos o más ruedas, en la ciudad de Talca, cuyo límite urbano se encuentra determinado en el Plan Regulador Comunal, de la comuna del mismo nombre, los días sábado y domingo entre las 9:30 hasta las 18:00 horas, como sigue:
+a) Sábado: No podrán circular vehículos cuyas P.P.U. terminen en número par y 0.
+b) Domingo: No podrán circular vehículos cuyas P.P.U. terminen en número impar.".
+2. En lo no modificado, se mantienen íntegramente las demás disposiciones contenidas en la resolución exenta N° 47, de 13 de enero de 2021, y en la resolución exenta N° 54, de 19 de enero de 2021, ambas de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule.
+3. Notifíquese la presente resolución al Jefe de la Defensa Nacional de la Región del Maule, para que adopte las medidas pertinentes.
