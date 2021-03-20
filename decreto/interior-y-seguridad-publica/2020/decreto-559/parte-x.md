@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Subsecretaria de Desarrollo Regional y Administrativo a doña María Paz Troncoso Pulgar, RUN 12.079.147-8, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
