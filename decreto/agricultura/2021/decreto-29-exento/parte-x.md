@@ -1,0 +1,2 @@
+1. Modifícase el artículo 2° del decreto exento N° 510, de 2016, del Ministerio de Agricultura , en el sentido de incorporar en el apartado referido a la Región del Biobío, a continuación del Puerto de Talcahuano, el siguiente nuevo punto: "Puerto Industrial Cabo Froward.".
+2. En lo no modificado por el presente acto administrativo, se mantiene vigente el decreto exento N° 510, de 2016, del Ministerio de Agricultura.
