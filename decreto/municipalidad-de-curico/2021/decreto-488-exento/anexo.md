@@ -1,0 +1,6 @@
+CITACIÓN
+El Director de Obras de la Municipalidad de Curicó, que suscribe, tiene el agrado de invitar a Ud., a audiencia de invalidación, a celebrarse en dependencias de la Dirección de Obras Municipales, calle Estado N° 279 de la ciudad de Curicó, según el siguiente detalle:
+Audiencia: día jueves 15 de abril de 2021, a las 12:30 hrs., a objeto de formular las alegaciones, reclamaciones o impugnaciones que considere procedentes en defensa de sus intereses, de acuerdo a decreto exento N° 488, de fecha 02.03.2021, respecto de invalidación de Certificado de Permiso de Edificación N° 461, de fecha 06.09.2013, otorgado a culto religioso "Misioneros Hijos Corazón de María", ubicado en Avenida San Martín N° 306, Rol de Avalúo 105-1.
+Dada la contingencia en que se encuentra el país, en caso de no poder realizarse lo audiencia presencial. podrán los descargos realizarse vía plataformas online, previa coordinación del interesado al correo electrónico obras@curico.cl
+De acuerdo a lo anterior, le envía a Ud. copia del decreto exento N° 488, de fecha 11.02.2021, dándose así por notificado del referido documento.
+Sin otro particular, le saluda atentamente, Thelmo Patricio Mora Quiñones, Director de Obras Municipales.
