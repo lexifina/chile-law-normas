@@ -1,0 +1,1 @@
+Artículo único: Extiéndase por un plazo de 12 meses, contados desde el 24 de diciembre de 2020, la declaración de zona afectada por catástrofe a los sectores de Cerro Rocuant, Ramaditas y San Roque, de la comuna de Valparaíso, formulada mediante el decreto supremo N° 18, de 17 de enero de 2020, del Ministerio del Interior y Seguridad Pública .
