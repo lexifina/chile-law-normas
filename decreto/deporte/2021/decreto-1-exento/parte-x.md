@@ -1,0 +1,5 @@
+1º Elimínase de la nómina contenida en el artículo 1. del decreto exento Nº 87, de 2014, del Ministerio del Deporte, los siguientes vehículos:
+2º Autorízase conforme a lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, la circulación en días y horarios inhábiles de los vehículos de propiedad del Ministerio del Deporte, contenidos en la siguiente nómina que se incorpora en el artículo 1. del decreto exento Nº 87, de 2014, del Ministerio del Deporte:
+3º Establécese que los vehículos institucionales individualizados en el número anterior, una vez finalizada la jornada diaria de trabajo, deben ser guardados en los recintos que para este efecto determine la autoridad administrativa correspondiente, la cual debe establecer los controles internos y resguardos que procedan.
+4º Déjase constancia que una copia del presente acto administrativo deberá portarse en los vehículos a que se refiere el numeral 2. de este decreto exento, a fin de ser presentado a las autoridades cuando así lo requieran.
+5º Archívese una copia del presente acto administrativo conjuntamente con el decreto exento Nº 87, de 2014, del Ministerio del Deporte.
