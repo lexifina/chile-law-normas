@@ -1,0 +1,2 @@
+1. Apruébase el convenio celebrado entre el Ministerio de Vivienda y Urbanismo y don Friedrich Florián Schepp Ferrada, RUT 8.837.294-8, de profesión Arquitecto, el que se entenderá formar parte integrante de la presente resolución.
+2. Habilítese a Friedrich Florián Schepp Ferrada, RUT 8.837.294-8, de profesión Arquitecto, para actuar como "Evaluador Energético Externo", para que pueda realizar la calificación energética de proyectos que el Ministerio de Vivienda y Urbanismo o Serviu le encargue, como asimismo de proyectos particulares.
