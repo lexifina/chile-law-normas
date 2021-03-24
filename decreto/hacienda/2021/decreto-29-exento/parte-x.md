@@ -1,0 +1,1 @@
+Modifícase la lista de bienes de capital contenida en el decreto exento Nº 399, de 2 de noviembre de 2017, del Ministerio de Hacienda , en el sentido de incorporar en el Listado de Bienes de Capital, el ítem arancelario 7308.1000 del Arancel Aduanero Nacional, únicamente en lo que se refiere a "puentes", incorporando como observación la expresión "Excepto partes".
