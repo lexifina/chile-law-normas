@@ -1,5 +1,0 @@
-1.- Desígnase, a contar de esta fecha, a las personas que se indican, como subrogantes al cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Valparaíso, en caso de ausencia o impedimento del titular:
-1° Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional de Servicio de Registro Civil e Identificación, correspondiente, al grado 4º de la EUS, de la Región de Valparaíso.
-2° Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional de Gendarmería de Chile, correspondiente al grado 4º de la EUS, de la Región de Valparaíso.
-3° Subrogante: Quien sirva en calidad de titular, el cargo de Defensor/a Regional de la Defensoría Penal Pública, correspondiente al grado 3º de la EUS, de la Región de Valparaíso.
-2.- Déjase sin efecto el decreto exento Nº 1.899, de fecha 5 de septiembre de 2016 , de esta Cartera de Estado, que designaba subrogantes en el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Valparaíso.
