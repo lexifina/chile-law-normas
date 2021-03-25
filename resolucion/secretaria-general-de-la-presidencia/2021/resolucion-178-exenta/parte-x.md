@@ -1,0 +1,1 @@
+Nómbrase como Secretario Ejecutivo de la Unidad de Secretaría Administrativa de la Convención Constitucional a don Francisco Javier Encina Morales, cientista político, subdirector, grado 4º de la Planta Directiva del Ministerio Secretaría General de la Presidencia, a contar de esta fecha.
