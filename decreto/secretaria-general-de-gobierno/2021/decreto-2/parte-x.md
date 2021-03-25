@@ -1,0 +1,3 @@
+1°. Acéptese, a contar del día 9 de enero de 2021, la renuncia voluntaria presentada por doña María Francisca Georgala Plaza Velis, cédula de identidad Nº 15.997.615-7, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Atacama, grado 6º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+Se deja constancia que la Sra. María Francisca Georgala Plaza Velis, no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
+2°. Dispóngase que, por razones de buen servicio, el presente decreto surtirá efectos desde su firma sin esperar la total tramitación del mismo.
