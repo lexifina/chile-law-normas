@@ -1,0 +1,1 @@
+Póngase término a partir de la fecha del presente decreto, a la designación de don Álvaro Saieh Bendeck, cédula de identidad Nº 5.911.895-1, como Comisionado General de Chile para la Exposición Mundial (Expo Dubai 2020), efectuada mediante decreto supremo Nº 102 de 4 de julio de 2019, del Ministerio de Relaciones Exteriores .
