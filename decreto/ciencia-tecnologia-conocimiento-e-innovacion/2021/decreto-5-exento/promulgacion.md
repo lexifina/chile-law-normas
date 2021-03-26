@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese a la Dirección Nacional del Servicio Civil y publíquese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Raúl Figueroa Salas, Ministro de Educación.- Juan Carlos Jobet Eluchans, Ministro de Energía.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.
