@@ -1,0 +1,1 @@
+Artículo segundo transitorio: La Comisión Nacional deberá celebrar su primera sesión, conforme a lo dispuesto en el artículo 5º de este decreto, dentro del plazo de 90 días contados desde la publicación del presente decreto supremo en el Diario Oficial.
