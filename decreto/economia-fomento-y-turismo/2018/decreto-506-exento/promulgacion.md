@@ -1,2 +1,0 @@
-Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Felipe Ward Edwards, Ministro de Bienes Nacionales.
-Lo que trascribe para su conocimiento.- Saluda atentamente a usted, Ignacio Guerrero Toro, Subsecretario de Economía y Empresas de Menor Tamaño.
