@@ -1,0 +1,1 @@
+Artículo primero: Distribúyase el monto máximo de M$140.456 para gastos en el ítem "Publicidad y Difusión", para cada uno de los programas presupuestarios que se indican a continuación, de acuerdo con lo dispuesto en el artículo 21 de la Ley N° 21.289 de Presupuestos del Sector Público para el año 2021:
