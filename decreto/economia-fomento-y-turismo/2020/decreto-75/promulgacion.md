@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Antonio Walker Prieto, Ministro de Agricultura.- Julio Isamit Díaz, Ministro de Bienes Nacionales.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
