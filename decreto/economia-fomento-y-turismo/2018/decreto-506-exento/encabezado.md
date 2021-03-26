@@ -1,8 +1,0 @@
-FIJA NUEVO ORDEN DE SUBROGACIÓN DEL SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DEL MAULE Y, DEJA SIN EFECTO DECRETO N°60, DE 2017, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO
-Núm. 506 exento.- Santiago, 4 de diciembre de 2018.
-Visto:
-Lo dispuesto en los artículos 7 y 81 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo, en adelante Estatuto Administrativo; en el artículo 62 del decreto con fuerza de ley 1-19.175, de 2005, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley N° 1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en las resoluciones Nos 10 y 18, ambas de 2017, de la Contraloría General de la República.
-Considerando:
-1. Que, atendido el oficio ordinario N° 1288, de 28 de noviembre de 2018, del Intendente de la Región del Maule, en el que consta su conformidad con la dupla de subrogantes al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región singularizada, propuesta por esta última autoridad.
-2. Y dada la facultad contemplada en el artículo 81 del Estatuto Administrativo, y en el artículo 1, Capítulo I, N° 22, del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que permite a la autoridad determinar el orden de subrogación en los casos de cargos de exclusiva confianza.
-Decreto:
