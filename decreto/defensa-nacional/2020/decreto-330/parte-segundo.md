@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto supremo N° 113, de 1993, del Ministerio de Defensa Nacional , que aprueba el Reglamento Aeronáutico sobre Servicio Meteorológico para la Navegación Aérea, DAR-03.
