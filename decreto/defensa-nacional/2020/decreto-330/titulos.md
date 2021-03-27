@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el Reglamento Aeronáutico sobre Servicio Meteorológico para la Navegación Aérea, el que se identificará en la Reglamentación Aeronáutica como DAR-03, cuyo texto es el siguiente: SERVICIO METEOROLÓGICO PARA LA NAVEGACIÓN AÉREA
