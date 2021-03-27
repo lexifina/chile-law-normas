@@ -1,0 +1,1 @@
+"Artículo único.- Reemplázase, en el inciso primero de la disposición transitoria trigésima segunda de la Constitución Política de la República , las palabras iniciales "Por el plazo de un año" por "Hasta por el plazo de dos años", e intercálase, a continuación de la expresión "reforma,", la frase "y por la actual pandemia de COVID-19,".".
