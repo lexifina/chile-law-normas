@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Baldo Prokurica Prokurica, Ministro del Interior y Seguridad Pública (S).- Andrés Allamand Z., Ministro de Relaciones Exteriores.- Baldo Prokurika Prokurika, Ministro de Defensa Nacional.- Enrique Paris Mancilla, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
