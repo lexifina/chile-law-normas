@@ -1,0 +1,1 @@
+Primero: Desígnase al actual Embajador de Chile en Emiratos Árabes Unidos, don Jorge Daccarett Bahna, cédula de identidad Nº 8.771.629-5, en calidad de Comisionado General para la Exposición Mundial (Expo Dubai 2020), teniendo como labor coordinar la participación de Chile con la entidad organizadora y las autoridades locales.
