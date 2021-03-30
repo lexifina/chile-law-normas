@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Arica y Parinacota.
+Orden de subrogación Nº 1, Paula Tamara Araya Schulze, RUN Nº 13.863.118-4, a contar del 12 de enero de 2021, quien se desempeña como profesional grado 11º de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Arica y Parinacota.
+Orden de subrogación Nº 2, Lorena Paola Octavia Guerra Trigo, RUN Nº 9.423.233-3, a contar del 12 de enero de 2021, quien se desempeña como profesional grado 15º de la planta de profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Arica y Parinacota.
+Orden de subrogación Nº 3, Ricardo Vladimir Corona Abarza, RUN Nº 18.909.436-1, a contar del 12 de enero de 2021, quien se desempeña como profesional grado 12º de la planta de profesionales en Servicio de Tesorerías.
