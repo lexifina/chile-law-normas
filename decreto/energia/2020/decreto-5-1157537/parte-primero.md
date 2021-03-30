@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrase a contar de esta fecha a don Luis Rodolfo Ávila Bravo, Ingeniero Comercial, cédula nacional de identidad N° 8.476.675-5, en el cargo de Superintendente de Electricidad y Combustibles. El presente nombramiento tendrá una duración de tres años, contados desde la fecha del presente decreto, pudiendo renovarse hasta dos veces por el mismo plazo.
