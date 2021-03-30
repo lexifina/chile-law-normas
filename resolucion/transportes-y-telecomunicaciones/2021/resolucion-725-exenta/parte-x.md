@@ -1,0 +1,3 @@
+1. Reemplázase el resuelvo 2 de la resolución exenta Nº 116, de fecha 11 de enero de 2021, del Ministerio de Transportes y Telecomunicaciones , que extiende vigencia de los Certificados de Inscripción que indica, en el Registro Nacional de Servicios de Transporte de Pasajeros, por el siguiente:
+"2. Para todos los efectos se considerarán vigentes los actuales Certificados de Inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros de los vehículos adscritos a los servicios, cuyos certificados de inscripción se aluden en el Resuelvo 1, por lo que no existirá la necesidad de imprimir nuevos certificados.".
+2. Comuníquese la presente resolución a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones del país.
