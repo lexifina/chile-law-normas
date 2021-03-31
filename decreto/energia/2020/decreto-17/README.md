@@ -1,0 +1,6 @@
+# Decreto 17 de 2020, Ministerio de Energía: FIJA EMPRESAS ADJUDICATARIAS DE LA CONSTRUCCIÓN Y EJECUCIÓN DE LAS OBRAS DE AMPLIACIÓN DEL SISTEMA DE TRANSMISIÓN ZONAL CORRESPONDIENTES AL TERCER LLAMADO DE LA LICITACIÓN PÚBLICA DE LAS OBRAS CONTEMPLADAS EN EL DECRETO N° 418 EXENTO, DE 2017, DEL MINISTERIO DE ENERGÍA, Y DE LAS OBRAS DE AMPLIACIÓN DE LOS SISTEMAS DE TRANSMISIÓN NACIONAL Y ZONAL CORRESPONDIENTES AL PRIMER LLAMADO A LICITACIÓN PÚBLICA DE LAS OBRAS CONTEMPLADAS EN EL DECRETO N° 293 EXENTO, DE 2018, DEL MINISTERIO DE ENERGÍA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157615&idVersion=2021-03-31>
+- Date: 2021-03-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de marzo de 2021 (2021-03-31); publicada en el Diario Oficial el 31 de marzo de 2021, promulgada el 1 de diciembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
