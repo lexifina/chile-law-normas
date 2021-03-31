@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 7 de enero de 2021, a doña Alicia Lorena Gallardo Lagno, cédula nacional de identidad N° 8.547.152-K, en el cargo de Subsecretaria de Pesca y Acuicultura, grado C de la EUS.
