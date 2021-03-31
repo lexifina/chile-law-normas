@@ -1,0 +1,5 @@
+I.- Renuévase el nombramiento de don Jaime Mario Tohá Lavanderos, RUN Nº 8.351.791-3, Ingeniero Agrónomo, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas (Junaeb), Directivo grado 4º EUS, con residencia en Santiago, de conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, a contar del 2 de enero de 2021, por un plazo de 3 años, sin perjuicio de la facultad de ser renovado en el cargo por segunda vez, si así correspondiere.
+II.- Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+III.- Tendrá derecho a percibir un 89% de asignación de Alta Dirección Pública, de conformidad al decreto Nº 539, de 2011, del Ministerio de Hacienda.
+IV.- El gasto que demande el presente decreto se imputará a la Partida presupuestaria que corresponda.
+V.- Archívese a continuación del decreto supremo Nº 5, de 2018, de Educación.
