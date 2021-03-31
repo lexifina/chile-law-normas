@@ -1,0 +1,1 @@
+Acéptese, a contar del día 18 de enero de 2021, la renuncia voluntaria presentada por doña Javiera Andrea López Ossandón, RUT 13.213.262-3, al cargo de Fiscal Regional de la Fiscalía Regional de Arica y Parinacota.
