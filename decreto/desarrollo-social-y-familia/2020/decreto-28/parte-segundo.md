@@ -1,0 +1,1 @@
+Segundo: Déjase constancia que, en todo lo no modificado por el presente acto, permanecerá vigente lo dispuesto en el decreto Nº 29, de 2013, del Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
