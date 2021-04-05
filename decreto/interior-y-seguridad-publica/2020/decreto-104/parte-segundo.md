@@ -32,7 +32,7 @@ RUN : 14.282.430-2
 REGIÓN DE VALPARAÍSO
 Institución : Armada
 Grado : Contraalmirante
-Apellidos : Navajas Santini
+Apellidos : NAVAJAS Santini
 Nombre : Ramiro
 RUN : 9.056.738-1
 REGIÓN METROPOLITANA DE SANTIAGO
@@ -62,9 +62,9 @@ RUN : 10.293.687-6
 REGIÓN DEL BIOBÍO
 Institución : Armada
 Grado : Contraalmirante
-Apellidos : Parga Balaresque
-Nombre : Jorge Eduardo
-RUN : 7.839.683-0
+Apellidos : ESPINOZA Sapunar
+Nombre : Patricio
+RUN : 9.890.861-7.
 REGIÓN DE LA ARAUCANÍA
 Institución : Ejército
 Grado : General de Brigada
