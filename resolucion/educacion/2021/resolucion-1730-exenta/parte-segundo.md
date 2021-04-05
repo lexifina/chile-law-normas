@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el Nº 39 del listado señalado en el artículo primero de la resolución exenta Nº 1.638 de 24 de marzo de 2020 , en la parte que dice "39.760.101", debiendo decir "38.760.101".
