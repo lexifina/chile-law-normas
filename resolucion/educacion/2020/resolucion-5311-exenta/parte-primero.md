@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el artículo único de la resolución exenta N° 3.078, de 2020 , de la Subsecretaría de Educación Superior, que estableció el calendario de los procesos e instrumentos para la postulación y admisión a las universidades adscritas al sistema de acceso, para el proceso de admisión 2021, quedando el referido calendario según se indica a continuación:

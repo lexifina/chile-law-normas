@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado se mantiene plenamente vigente el Calendario del Proceso de Admisión 2021, establecido por resolución exenta N° 3.078, de 2020, de la Subsecretaría de Educación Superior.
