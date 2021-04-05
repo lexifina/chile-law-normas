@@ -1,0 +1,8 @@
+1. Déjese sin efecto, el área reglamentada por Lobesia botrana en la Región de Atacama, dispuesta mediante resolución exenta Nº 272 del 26 de junio de 2020, de la Directora Regional de Atacama.
+2. Establézcase como áreas reglamentadas por detección de la plaga Polilla del Racimo de la Vid (Lobesia botrana) en la Región de Atacama, los polígonos que a continuación se detallan:
+a.- El Polígono Paipote, involucra parcialmente un sector urbano de la comuna de Copiapó y está establecido por 66 vértices, incluyendo las siguientes coordenadas UTM señaladas a continuación:
+b.- El Polígono Copayapu, involucra parcialmente un sector urbano de la comuna de Copiapó y está establecido por 78 vértices, incluyendo las siguientes coordenadas UTM señaladas a continuación:
+3. Ambos polígonos que determinan las 2 áreas reglamentadas, incorporan parcialmente la comuna de Copiapó.
+4. Aplíquense las medidas fitosanitarias establecidas en la resolución Nº 5.916 de 21 de octubre de 2016 , y sus posteriores modificaciones, del Director Nacional del Servicio Agrícola y Ganadero, en forma inmediata en las áreas definidas en la presente resolución.
+5. El Servicio Agrícola y Ganadero podrá determinar un plan de trabajo con metas parciales para un determinado predio, fijando las medidas, la oportunidad y la eficiencia necesaria para lograr su completa ejecución. El plan de trabajo a cumplir estará contenido en un acta firmada por el inspector del SAG, la cual será notificada al dueño, arrendatario o tenedor del predio.
+6. Las transgresiones o incumplimientos de las medidas que se disponen, serán sancionadas de acuerdo a lo dispuesto en el decreto ley Nº 3.557 de 1980, sobre protección agrícola, y por la ley Nº 18.755, orgánica del Servicio Agrícola y Ganadero.
