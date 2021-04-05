@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y la página web del Instituto de Salud Pública.- Jorge Chávez Arrué, Jefe (S) Subdepartamento de Registro Sanitario de Productos Farmacéuticos Bioequivalentes, Departamento Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
