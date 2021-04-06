@@ -1,0 +1,1 @@
+Artículo tercero: El transporte aéreo y terrestre que sea necesario para el traslado de las especies a que se refiere el artículo primero de este acto, será realizado a costa y cargo de la República de Ecuador.
