@@ -1,0 +1,3 @@
+1. Desígnase a don Rodrigo Cerda Norambuena, RUT Nº 12.454.621-4, Ministro de Hacienda, como Gobernador por Chile ante el Banco Internacional de Reconstrucción y Fomento, Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones, a contar de la fecha del presente decreto.
+2. Remuévase a don Ignacio Briones Rojas como Gobernador por Chile ante el Banco Internacional de Reconstrucción y Fomento, Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones.
+3. Determínase que, por razones impostergables de buen servicio, la persona que se designa por este acto administrativo deberá asumir sus funciones en la fecha que se señala, sin esperar la total tramitación del presente acto administrativo.
