@@ -1,0 +1,1 @@
+Artículo segundo: La entrega de los medicamentos cuya donación se autoriza por este acto, se efectuará en dependencias de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud (Cenabast), desde donde serán retirados por la Embajada de la República de Ecuador.
