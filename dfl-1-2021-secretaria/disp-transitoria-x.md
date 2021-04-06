@@ -1,0 +1,1 @@
+Artículo transitorio: Mientras no asuman los gobernadores regionales electos, la norma del presente decreto con fuerza de ley que haga referencia a las delegaciones presidenciales y provinciales, se entenderá referida a las intendencias y a las gobernaciones provinciales respectivamente.
