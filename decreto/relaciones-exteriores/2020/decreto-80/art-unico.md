@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Federal de Alemania sobre el Proyecto "Descarbonización en el sector de energía chileno", adoptado por Cambio de Notas, fechadas en Santiago, el 25 de noviembre de 2019 y el 22 de junio de 2020, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
