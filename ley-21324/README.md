@@ -1,0 +1,6 @@
+# Ley 21.324: POSTERGA LAS PRÓXIMAS ELECCIONES MUNICIPALES, DE GOBERNADORES REGIONALES Y DE CONVENCIONALES CONSTITUYENTES POR MOTIVO DEL COVID-19
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157863&idVersion=2021-04-07>
+- Date: 2021-04-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de abril de 2021 (2021-04-07); publicada en el Diario Oficial el 7 de abril de 2021, promulgada el 6 de abril de 2021)
+- Text layer: html
+- Units: 1
