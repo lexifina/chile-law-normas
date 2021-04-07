@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Julio Isamit Díaz, Ministro de Bienes Nacionales.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Ignacio Briones Rojas, Ministro de Hacienda.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Felipe Ward Edwards, Ministro de Vivienda y Urbanismo.- Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
