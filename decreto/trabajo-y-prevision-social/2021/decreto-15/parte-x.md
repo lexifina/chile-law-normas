@@ -1,0 +1,2 @@
+1. Acéptase, a contar del día 15 de febrero de 2021, la renuncia voluntaria presentada por don Juan Manuel Santa Cruz Campaña, RUN 16.152.956-7, al cargo de Alta Dirección Pública de Primer Nivel Jerárquico del Servicio Nacional de Capacitación y Empleo, grado 2 de la Escala Única de Sueldos, Director Nacional, de la planta de dicha repartición.
+2. Déjase establecido que el señor Juan Manuel Santa Cruz Campaña no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
