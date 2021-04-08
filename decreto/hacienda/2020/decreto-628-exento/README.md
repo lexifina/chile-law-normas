@@ -1,6 +1,6 @@
 # Decreto 628 EXENTO de 2020, Ministerio de Hacienda: CONCEDE LOS APORTES QUE INDICA Y DETERMINA PARÁMETROS PARA ENTREGAR BONIFICACIÓN Y DEMÁS MATERIAS QUE SEÑALA, DE ACUERDO A LA PARTIDA 50, CAPÍTULO 01, PROGRAMA 03 "OPERACIONES COMPLEMENTARIAS", SUBTÍTULO 30, ÍTEM 10 "FONDO EMERGENCIA TRANSITORIO", DE LA GLOSA 26, NUMERAL 3, LITERAL A, DE LA LEY Nº 21.289, DE PRESUPUESTOS DEL SECTOR PÚBLICO CORRESPONDIENTE AL AÑO 2021
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1154366&idVersion=2021-02-26>
-- Date: 2021-02-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de febrero de 2021 (2021-02-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1154366&idVersion=2021-04-08>
+- Date: 2021-04-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de abril de 2021 (2021-04-08))
 - Text layer: html
 - Units: 10
