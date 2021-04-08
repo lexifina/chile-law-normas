@@ -1,0 +1,8 @@
+Artículo segundo. Definiciones. Para efectos de la presente resolución, se entenderá por:
+a) Actividad de fiscalización ambiental: Acción o acciones realizadas, por uno o varios fiscalizadores, con la finalidad de constatar el estado y circunstancias de una unidad fiscalizable, tales como inspección ambiental, examen de información y/o medición, muestreo y análisis;
+b) Examen de información: Actividad de fiscalización ambiental que consiste en la revisión documental de la información incluida en reportes, informes de seguimiento ambiental u otros;
+c) Inspección ambiental: Actividad de fiscalización ambiental que consiste en la visita en terreno de una unidad fiscalizable;
+d) Medición, muestreo y análisis: Actividades de fiscalización ambiental que consisten en obtener experimentalmente de una muestra del objeto de evaluación, de acuerdo a un procedimiento conocido, datos que permitan caracterizar cuantitativa o cualitativamente una variable ambiental;
+e) Proceso de fiscalización ambiental: Conjunto de acciones, gestiones y actividades de fiscalización ambiental desarrolladas para constatar el estado y circunstancia de una unidad fiscalizable;
+f) Programa de fiscalización ambiental: Instrumento de gestión administrativa donde, en función del presupuesto asignado a la Superintendencia del Medio Ambiente, se define el número de procesos de fiscalización ambiental que se ejecutarán en un año calendario junto al indicador de desempeño respectivo;
+g) Unidad fiscalizable: Unidad física en la que se desarrollan obras, acciones o procesos relacionados entre sí y que se encuentran regulados por uno o más instrumentos de carácter ambiental de competencia de la Superintendencia;
