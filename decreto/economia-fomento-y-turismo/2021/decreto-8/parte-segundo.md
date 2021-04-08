@@ -1,0 +1,1 @@
+Artículo segundo: Déjese constancia que don Ricardo de Tezanos Pinto Domínguez, no se encuentra sometido a ninguna investigación sumaria o sumario administrativo, y no posee cargos pecuniarios pendientes.
