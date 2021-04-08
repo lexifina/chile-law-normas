@@ -1,0 +1,54 @@
+1.- Modifícase el numeral 1º de la resolución exenta Nº 347, de 30 de marzo de 1987, del Ministerio de Transportes y Telecomunicaciones , en el sentido de agregar las siguientes vías o ejes viales, a la categoría vial que en cada caso se indica:
+TRONCALES:
+- Av. La Paz (Calzada Oriente) entre Santa María y Profesor Zañartu (Recoleta).
+- Camino Lonquén, entre Av. Lo Espejo y Camino Borde Cerro Chena (San Bernardo).
+- Dorsal, entre San José y Av. El Salto (Recoleta).
+- Eje Héroes de La Concepción (Recoleta).
+- Olivos - Dominica (Recoleta).
+- San José, entre Av. Presidente Jorge Alessandri Rodríguez y San Martín (San Bernardo).
+- El Mariscal, entre Camino Padre Hurtado y Camino San Ricardo (San Bernardo).
+DE SERVICIOS:
+- Uno de Mayo (San Bernardo).
+- Barros Arana, entre Aníbal Pinto y Eucaliptus (San Bernardo).
+- Covadonga (San Bernardo).
+- Isla Decepción (Lo Prado).
+- Nogales, entre América y Av. Portales (San Bernardo).
+- Santa Margarita (San Bernardo).
+- Santa Teresa (San Bernardo).
+COLECTORAS DISTRIBUIDORAS:
+- Eje Av. Central - Los Canelos (San Bernardo).
+- Av. Colón (San Bernardo).
+- Av. Dorsal (Lo Prado).
+- Av. Las Torres, entre Av. General Bonilla y Av. San Francisco (Lo Prado).
+- Av. Las Torres, entre Av. Américo Vespucio y Lircay (Recoleta).
+- Balmaceda, entre América y Gran Av. José Miguel Carrera (San Bernardo)
+- Balmaceda, entre José Toribio Medina y San Francisco (San Bernardo).
+- Baquedano (San Bernardo).
+- Calderón de la Barca (San Bernardo).
+- Calle G, entre Guanaco y Caletera de A. Américo Vespucio (Recoleta).
+- Camino El Barrancón (San Bernardo).
+- Camino La Vara, entre Ruta 5 Sur y Av. Ochagavía (San Bernardo)
+- Camino Loyola, entre Av. Neptuno y Av. María Rozas Velázquez (Lo Prado).
+- Einstein, entre Av. Recoleta y Las Torres (Recoleta).
+- Eje Eucaliptus - Almirante Riveros (San Bernardo).
+- Alcalde Guzmán, entre Lo Campino y Américo Vespucio (Quilicura).
+- Eje Regina Gálvez - Camino Nos a Los Morros (San Bernardo).
+- Eliodoro Yáñez (San Bernardo).
+- Eyzaguirre, entre San José y Av. Presidente Jorge Alessandri Rodríguez - Ruta 5 Sur (San Bernardo).
+- General Urrutia (San Bernardo).
+- Juan Cristóbal, entre Caletera Américo Vespucio y Av. Zapadores (Recoleta).
+- Las Acacias (San Bernardo).
+- Lircay, entre Av. Recoleta y Reina de Chile (Recoleta).
+- Los Pinos, entre Av. Ochagavía y Av. Presidente Jorge Alessandri Rodríguez (Ruta 5 Sur) (San Bernardo).
+- Muñoz Gamero, entre José María Caro y El Salto (Recoleta).
+- Portales (Lo Prado).
+- Principal Capitán Ignacio Carrera Pinto (Recoleta).
+- Profesor Zañartu - Unión, entre Av. La Paz y Av. Recoleta (Recoleta).
+- Reina de Chile, entre Lircay y Av. El Salto (Recoleta).
+- San Cristóbal (Recoleta).
+- Santa Laura (Quilicura).
+- Santa Marta (San Bernardo).
+- Senador Jaime Guzmán (Quilicura).
+- Urmeneta (Recoleta).
+- Urmeneta, entre Balmaceda y San José (San Bernardo).
+2.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
