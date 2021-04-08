@@ -1,0 +1,1 @@
+Cuarto: Fiscalícese por funcionarios de la Secretaría Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins el efectivo cumplimiento de las medidas extraordinarias resueltas precedentemente, sin perjuicio de la colaboración que se requiera de otras entidades públicas para el debido cumplimiento, control y fiscalización de la misma.
