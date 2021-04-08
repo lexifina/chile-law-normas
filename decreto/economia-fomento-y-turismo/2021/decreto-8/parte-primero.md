@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 21 de diciembre de 2020, la renuncia voluntaria presentada por el señor Ricardo de Tezanos Pinto Domínguez, cédula nacional de identidad Nº 8.010.829-K, al cargo de miembro y Presidente del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
