@@ -1,0 +1,1 @@
+Artículo duodécimo. Subprograma de fiscalización ambiental de normas de emisión de la Superintendencia de Servicios Sanitarios. Durante el año 2021, la Superintendencia de Servicios Sanitarios no ejecutará actividades de fiscalización ambiental de normas de emisión.
