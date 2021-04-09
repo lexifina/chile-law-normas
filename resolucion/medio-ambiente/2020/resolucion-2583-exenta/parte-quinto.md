@@ -1,0 +1,12 @@
+Artículo quinto. Organismos Sectoriales. Los organismos sectoriales que durante el año 2021 ejecutarán procesos de fiscalización en virtud de un subprograma de fiscalización ambiental de resolución de calificación ambiental, son los siguientes:
+. Corporación Nacional de Desarrollo Indígena
+. Corporación Nacional Forestal
+. Dirección General de Aguas
+. Dirección General del Territorio Marítimo y de Marina Mercante
+. Dirección de Vialidad
+. Servicio Nacional de Geología y Minería
+. Servicio Agrícola y Ganadero
+. Servicio Nacional de Pesca y Acuicultura
+. Subsecretaría de Pesca y Acuicultura
+. Subsecretaría de Salud Pública
+. Subsecretaria de Transportes.

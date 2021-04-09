@@ -1,0 +1,1 @@
+Artículo decimoquinto. Subprograma de fiscalización ambiental de resoluciones de calificación ambiental de la Dirección General del Territorio Marítimo y de Marina Mercante. Durante el año 2021, la Dirección General del Territorio Marítimo y de Marina Mercante realizará los siguientes procesos de fiscalización ambiental, sobre la base de la asignación presupuestaria indicada.
