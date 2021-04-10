@@ -1,0 +1,1 @@
+Artículo segundo transitorio: La ayuda social para situaciones de catástrofes y/o incendios, regulada en la letra h) de artículo 11 del presente decreto, tendrá vigencia retroactiva, a partir del 1 de agosto de 2020.
