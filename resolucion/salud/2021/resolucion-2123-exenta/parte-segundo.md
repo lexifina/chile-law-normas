@@ -1,0 +1,1 @@
+Segundo: Establézcase, que en caso que un conductor arroja resultado positivo para el test PCR para SARS-CoV-2 o para el test de respuesta inmediata de antígeno SARS-CoV-2, deberá ser ingresado a una residencia sanitaria de la Región de la Araucanía, con el objeto que en dicho establecimiento dé cumplimiento a su cuarentena obligatoria.
