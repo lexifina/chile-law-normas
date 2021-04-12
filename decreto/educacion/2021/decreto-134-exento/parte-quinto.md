@@ -1,0 +1,1 @@
+Artículo quinto : Rechácese la solicitud de suspender la ejecución y efectos del decreto exento N° 1.418, de 2020, del Ministerio de Educación, teniendo presente que los artículos anteriores del presente decreto han acogido las solicitudes de aclaración y recurso de reposición.
