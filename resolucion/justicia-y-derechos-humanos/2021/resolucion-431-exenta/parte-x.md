@@ -1,0 +1,2 @@
+1º Desígnese Administrador Provisional de la residencia "RPM - Carlos Macera", por un período de tres meses a contar del 24 de marzo de 2021, fecha en que se decretó el cúmplase de la resolución de la Iltma. Corte de Apelaciones de Concepción que dispuso la administración provisional, al funcionario de la Dirección Regional del Biobío del Servicio Nacional de Menores, Sr. Ismael Andrés Sepúlveda Sepúlveda, cédula de identidad Nº 15.219.717-9.
+2º Publíquese el contenido de la presente resolución exenta en el Diario Oficial.
