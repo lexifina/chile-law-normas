@@ -1,0 +1,1 @@
+Santiago, 19 de febrero de 2021.- Andrea del Carmen Contreras Cuéllar, Jefa del Departamento de Desarrollo y Regulación de Mercado, Servicio Nacional de Capacitación y Empleo.
