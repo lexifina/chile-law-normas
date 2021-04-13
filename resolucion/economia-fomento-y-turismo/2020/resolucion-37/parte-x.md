@@ -149,7 +149,7 @@ Por último, el CEC podrá establecer tasas de interés preferentes para la colo
 En caso de mora del IFNB, la tasa pactada se elevará a la tasa máxima legal vigente a la fecha de la mora, que se aplicará a contar de la fecha del incumplimiento.
 12. EXPOSICIÓN MÁXIMA DE CORFO POR INTERMEDIARIO
 La exposición máxima de Corfo con un IFNB corresponderá al valor mínimo entre:
-a) UF 1.000.000;
+a) MM$ 1.000;
 b) Hasta 1,5 veces su patrimonio, considerándose para este efecto a las empresas relacionadas en propiedad con el IFNB, de conformidad a lo dispuesto en el artículo Nº 100 de la ley Nº 18.045 sobre Mercado de Valores; o
 c) Un 50% de los activos consolidados del IFNB.
 La evaluación de la exposición máxima de Corfo con un IFNB considerará el patrimonio y la deuda con Corfo de dicho Intermediario, como el patrimonio y la deuda con Corfo de las empresas relacionadas en propiedad con el IFNB, de conformidad a lo dispuesto en el artículo Nº 100 de la ley Nº 18.045 sobre Mercado de Valores. Para este efecto, el Intermediario Financiero, en la solicitud de financiamiento, deberá acompañar una declaración jurada firmada ante Notario Público, para verificar el cumplimiento de esta exigencia, utilizando para ello el modelo establecido como Anexo Nº 6 de estas Normas. Además, si corresponde, deberá enviar a Corfo la información financiera de las empresas relacionadas en propiedad.
@@ -516,7 +516,7 @@ ANEXO Nº 8
 Operaciones No Financiables y Lista de Exclusión del Informe de Gestión Ambiental y Social (IGAS) del Banco Interamericano de Desarrollo (BID)
 Declaración Jurada Simple
 Conforme a lo establecido en la normativa del Programa Crédito CORFO MIPYME, el(los) abajo firmante(s), actuando (por sí)/(en la representación que inviste(n)), declara(n) bajo juramento que el financiamiento y la empresa asociada al mismo, no cuentan o no tienen ninguna relación con las actividades estipuladas en el Listado de Exclusión del Banco Interamericano de Desarrollo (BID) a que se hace mención en el Anexo Nº 7 de la normativa del Programa citado, ni tampoco con las actividades que no pueden ser financiables con el Programa, citadas en el numeral 4 de las Normas.
-En ..............................., a .... de ................. de ................. .
+En ..............................., a .... de ................. de ............... ...
 ----------------------------------------------------------------
 Firma Representante
 Intermediario Financiero
