@@ -1,0 +1,4 @@
+LEY NÚM. 21.321
+ESTABLECE UNA EXCEPCIÓN A LA LEY GENERAL DE PESCA Y ACUICULTURA EN MATERIA DE REMANENTE NO CONSUMIDO DE CUOTAS ANUALES DE CAPTURA DURANTE EL AÑO 2020
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
