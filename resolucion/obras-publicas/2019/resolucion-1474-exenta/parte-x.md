@@ -1,4 +1,4 @@
-1. Compleméntase la resolución DV (exenta) Nº 439 de 2017, y la resolución DV (exenta) Nº 5.634 de 2018 , incorporando caminos de uso público de las provincias de Osorno y Llanquihue, quedando identificados según se indica a continuación:
+1. Compleméntase la resolución DV (exenta) Nº 439 de 2017, y la resolución DV (exenta) Nº 5.634 de 2018, incorporando caminos de uso público de las provincias de Osorno y Llanquihue, quedando identificados según se indica a continuación:
 .
 2. Modifícase la longitud del camino de uso público Rol V-849, individualizado en la resolución DV (exenta) Nº 439 del 25/01/2017, quedando identificado según se indica a continuación:
 .
