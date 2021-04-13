@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones que el artículo 4º de esta ley introduce en el decreto ley Nº 3.500, de 1980, comenzarán a regir el primer día hábil del tercer mes posterior a la publicación de la presente ley.
