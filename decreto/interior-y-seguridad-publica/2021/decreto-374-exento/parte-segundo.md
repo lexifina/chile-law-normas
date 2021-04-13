@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto las autorizaciones para circulación en horario inhábil, dispuestas mediante el decreto exento Nº 1.029, de fecha 10 de mayo de 2017, del Ministerio del Interior y Seguridad Pública , en lo que se refiere a las autorizaciones para los vehículos asignados al uso de la Fiscalía de la Región de Arica y Parinacota.
