@@ -1,0 +1,2 @@
+1°.- Autorízase la circulación los días sábados en la tarde, domingos y festivos del vehículo de la Subsecretaría de Justicia asignado al Departamento Administrativo, vehículo Minibús, marca Hyundai, modelo New H1 MB GLS 2.5 CRDI A2 9S, año 2020, color blanco, número de chasis KMHWH81KALU121482, número motor D4CBK968601, número de patente LXJP.60-7.
+2°.- Exceptúase de la utilización del distintivo que señala el artículo 3° del citado DL N° 799, de 1974, del Ministerio del Interior, al vehículo descrito en el punto precedente.
