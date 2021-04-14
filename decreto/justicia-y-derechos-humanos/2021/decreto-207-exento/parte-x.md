@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto exento Nº 2.006, de 2014, del Ministerio de Justicia , que autorizó la circulación en días sábado en la tarde, domingo y festivos del vehículo marca Suzuki, modelo Grand Nómade 2.4, año 2012, número de patente DRTP 88-6.
