@@ -1,0 +1,2 @@
+1º.- Autorízase la circulación los días sábado en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública asignado a la Región del Biobío, vehículo Sedan, marca Subaru, modelo All New Legacy XS AWD 2.5I Aut., año 2016, color blanco cristal perlado, número de chasis JF1BN9LC2FG004501, número motor Y002068, número de patente HTYL 72-9.
+2º.- Exceptúase de la utilización del distintivo que señala el artículo 3º del citado DL Nº 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Penal Pública descrito en el punto precedente.
