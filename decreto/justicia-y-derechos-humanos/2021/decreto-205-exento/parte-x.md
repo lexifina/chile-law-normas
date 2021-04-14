@@ -1,0 +1,2 @@
+1. Autorízase la circulación los días sábado en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Antofagasta, automóvil Station Wagon, marca Mazda, modelo All New CX 5 R 2.0, año 2020, color gris metálico, número de chasis JM7KF2W76L0380032, número motor PE31528033, placa patente única PCDK.37-6.
+2. Exceptúase de la utilización del distintivo que señala el artículo 3º del citado DL Nº 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Penal Pública descrito en el punto precedente.
