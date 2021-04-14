@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto exento N° 2.070, de 2014, del Ministerio de Justicia , que autorizó la circulación en los días sábado en la tarde, domingo y festivos, y eximió del uso del disco distintivo fiscal, al vehículo de la Defensoría Penal Pública, automóvil marca Hyundai, modelo New Tucson GL 4WD 2.0 AT, año 2014, placa patente única GPTL.35-0.
