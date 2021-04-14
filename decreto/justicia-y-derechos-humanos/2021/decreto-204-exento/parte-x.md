@@ -1,0 +1,2 @@
+1°.- Autorízase la circulación en los días sábado en la tarde, domingo y festivos de los vehículos del Servicio Médico Legal, que a continuación se indican:
+2°.- Déjase sin efecto el decreto exento Nº 756, de 2 de mayo de 2019, del Ministerio de Justicia y Derechos Humanos , dejando establecido que la flota de vehículos en el Servicio Médico Legal ha sufrido cambios en cuanto a bajas y altas por nuevas adquisiciones de vehículos estatales.
