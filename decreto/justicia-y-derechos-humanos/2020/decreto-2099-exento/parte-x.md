@@ -1,0 +1,2 @@
+1º.- Autorízase la circulación los días sábado en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública, asignado a la Región de Ñuble, automóvil Station Wagon, marca Toyota, modelo New Rav4 LE 2.0, año 2020, color silver metálico, número de chasis JTMZ43FVXLD030443, número motor M20AV101954, placa patente única LXCX.65-5.
+2º.- Exceptúase de la utilización del distintivo que señala el artículo 3º del citado DL Nº 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Penal Pública descrito en el punto precedente.
