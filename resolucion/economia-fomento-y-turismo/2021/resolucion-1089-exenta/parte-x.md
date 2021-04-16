@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.089, de 13 de abril de 2021, de esta Subsecretaría, establece los grupos de especies hidrobiológicas, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
