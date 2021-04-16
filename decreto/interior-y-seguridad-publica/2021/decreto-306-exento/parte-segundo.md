@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto las autorizaciones otorgadas mediante el decreto exento Nº182 de fecha 16 de enero de 2017 , el decreto exento Nº183 de fecha 16 de enero de 2017 y el decreto exento Nº595 de fecha 7 de marzo de 2017 , todos del Ministerio del Interior y Seguridad Pública.
