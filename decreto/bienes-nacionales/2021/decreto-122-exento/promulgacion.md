@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, notifíquese, publíquese en el Diario Oficial y archívese.- Por orden del Presidente de la República, Julio Isamit Díaz, Ministro de Bienes Nacionales.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Alfredo Moreno Charme, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
