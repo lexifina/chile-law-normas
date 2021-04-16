@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto la autorización otorgada por decreto exento número 2.064, de fecha 1 de abril 2014 , para la circulación en días y horas inhábiles de los vehículos individualizados con el número II , asignados a la Fiscalía Regional de Atacama.
