@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto las autorizaciones para circulación en horario inhábil, dispuestas mediante el decreto exento Nº 452, de fecha 12 de febrero de 2016, del Ministerio del Interior y Seguridad Pública , en lo que se refiere a las autorizaciones para los vehículos asignados al uso de la Fiscalía de la Región de Magallanes y de la Antártica Chilena.
