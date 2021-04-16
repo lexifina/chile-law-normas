@@ -1,0 +1,1 @@
+Artículo segundo: Impútese a la Partida 07, capítulo 25, programa 01, subtítulo 24, ítem 07, asignación 006, el valor de la membresía, ascendente a la suma de £526.00 (quinientas veintiséis libras esterlinas).
