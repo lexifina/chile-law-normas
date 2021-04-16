@@ -1,1 +1,0 @@
-Artículo segundo: Déjense sin efecto las autorizaciones otorgadas por los decretos exentos números 1.720, de fecha 13.05.2015 , y 4.942, de fecha 29.08.2014 , para la circulación en días y horas inhábiles de los vehículos individualizados que en ellos se individualizan.
