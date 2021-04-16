@@ -1,1 +1,0 @@
-Artículo tercero: Déjase sin efecto la autorización otorgada por decreto exento número 3.705, de fecha 19 de junio de 2014 , para la circulación en días y horas inhábiles de los vehículos individualizados con los números 7 al 22, asignados a la Región del Biobío.
