@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto la autorización otorgada por decreto exento número 1.839, de fecha 22 de mayo de 2015 , para la circulación en días y horas inhábiles del vehículo placa patente GZKR.89-8, asignado a la Fiscalía Regional del Biobío.
