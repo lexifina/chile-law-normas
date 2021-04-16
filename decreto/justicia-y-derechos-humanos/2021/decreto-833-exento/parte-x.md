@@ -1,0 +1,4 @@
+I. Créase una Sección Juvenil dentro del "Centro Penitenciario Femenino de Arica", creado mediante decreto supremo N° 392, de 2019, del Ministerio de Justicia y Derechos Humanos.
+II. Modifícase el decreto exento N° 4.069, de 7 de diciembre de 2007, del Ministerio de Justicia , sustituyendo la letra a) "Complejo Penitenciario de Arica", del artículo 1° , por la siguiente:
+"a.- Centro Penitenciario Femenino de Arica, ubicado en el Lote N° 2 del terreno ubicado en Quebrada de Acha, Comuna y Provincia de Arica, Región de Arica y Parinacota.".
+III. Establécese que en todo lo no modificado, se mantiene plenamente vigente el decreto supremo N° 4.069, de 7 de diciembre de 2007, que Crea Secciones Juveniles en los Establecimientos Penitenciarios que indica y sus modificaciones efectuadas mediante los decretos exentos N° 3.660, de 2013 y N° 2.160, de 2016, todos del Ministerio de Justicia.
