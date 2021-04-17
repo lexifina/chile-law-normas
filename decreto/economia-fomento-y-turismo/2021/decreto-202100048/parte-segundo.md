@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio, los miembros de los Comités Científicos Técnicos de Acuicultura seleccionados en el artículo anterior asumirán sus funciones a partir del 1 de marzo de 2021, sin esperar la total tramitación del presente decreto.
