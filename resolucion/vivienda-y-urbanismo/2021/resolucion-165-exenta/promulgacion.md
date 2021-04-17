@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y archívese.- Sebastián Abudoj Rivas, Secretario Regional Ministerial de Vivienda y Urbanismo Región del Biobío.
+Lo que transcribo a Ud. para su conocimiento y fines pertinentes.- Eduardo Canessa Díaz, Encargado de Administración, Ministro de Fe.
