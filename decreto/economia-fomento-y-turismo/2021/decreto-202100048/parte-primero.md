@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrese como miembros de los Comités Científicos Técnicos de Acuicultura contemplados en la Ley General de Pesca y Acuicultura a las siguientes personas, en los cupos y por la duración que se indica, y declárense desiertos los cupos correspondientes, según las siguientes tablas:
