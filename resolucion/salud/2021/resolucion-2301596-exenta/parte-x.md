@@ -1,0 +1,5 @@
+1. Apruébase el Arsenal Farmacológico para los Establecimientos de Atención Primaria de Salud de la jurisdicción del Servicio de Salud de la Araucanía Sur que se adjunta a la presente resolución y que consta de 13 páginas.
+2. Déjase establecido que la vigencia del presente Arsenal Farmacológico es de dos (2) años, contados desde la fecha de la presente resolución.
+3. Déjase establecido que el Comité de Farmacia y Terapéutica de la Red Asistencial de la Dirección del Servicio de Salud de la Araucanía Sur deberá efectuar una revisión y actualización del Arsenal Farmacológico cada dos años.
+4. Déjase establecido que cualquier modificación del presente Arsenal Farmacológico debe ser informada a esta Secretaría Regional Ministerial de Salud de la Araucanía en forma oportuna.
+5. Notifíquese la presente resolución al interesado a través de los funcionarios del Sub-Depto. de Profesiones Médicas, Paramédicas y Farmacia de la Seremi de Salud de la Araucanía, dejando constancia al respaldo de la copia resolutiva del día, lugar y hora que se practique la diligencia.
