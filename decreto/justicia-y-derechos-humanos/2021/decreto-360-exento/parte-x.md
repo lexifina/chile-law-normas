@@ -1,0 +1,2 @@
+1°.- Autorízase la circulación los días sábados en la tarde, domingos y festivos del vehículo de la Defensoría Penal Pública asignado a la Defensoría Regional Metropolitana Norte, vehículo automóvil marca Mazda, modelo All New Mazda 6 2.5, año 2020, color gris metálico, número de chasis JM7GL4S33L1414317, número motor PY21426558, número de patente LRCJ 56-3.
+2°.- Exceptúase de la utilización del distintivo que señala el artículo 3° del citado DL N° 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Penal Pública descrito en el punto precedente.
