@@ -1,0 +1,1 @@
+Artículo 11º ter. El préstamo solidario de apoyo podrá solicitarse dos veces entre el 15 de abril y el 15 de julio de 2021, y una vez adicional, entre el 1° de septiembre y el 31 de diciembre de 2021.
