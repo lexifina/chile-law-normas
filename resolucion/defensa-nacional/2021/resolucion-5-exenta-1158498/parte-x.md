@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. exenta Nº 12240/5 G.M. (AYS.), del 8 de abril de 2021, que delega facultades al Gobernador Marítimo de Aysén, excepcionalmente para iniciar proceso licitatorio y la facultad de adjudicar o autorizar la celebración de tratos directos y suscribir contratos, cuando proceda, objeto contratar los trabajos en astillero para reparación en emergencia (R.E.M.) de la LSG. "Aysén".
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
