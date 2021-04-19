@@ -1,0 +1,1 @@
+Autorízase la circulación en días sábado en la tarde, domingo y festivos, quedando exceptuado del uso de disco distintivo estatal, de conformidad a lo señalado en el decreto ley N° 799, de 1974, del Ministerio del Interior, a los vehículos de la dotación del Servicio de Impuestos Internos que a continuación se indican:
