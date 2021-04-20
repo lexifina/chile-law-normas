@@ -1,1 +1,0 @@
-Artículo quinto: Respecto de aquellas Juntas Generales en que se celebren elecciones de los integrantes que componen los órganos internos de la cooperativa, será necesario que el procedimiento a utilizar en tal sentido se encuentre expresamente detallado en el estatuto social o reglamento de elecciones que se apruebe para tales efectos.
