@@ -1,0 +1,1 @@
+3) Pónganse en conocimiento del Instituto Nacional de Deportes de Chile la resolución complementaria y sus anexos que se aprueban por el presente acto administrativo para que sean aplicados en la administración del Sistema de Becas para deportistas de alto rendimiento.
