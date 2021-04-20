@@ -1,0 +1,1 @@
+Apruébese, con esta fecha, la enmienda 5 a la Edición 1 de la DAN 92 Vol II "Reglas de operación para operaciones no comerciales, aeronaves grandes, aeronaves propulsadas por motor turbina y operación de la aviación corporativa".
