@@ -1,0 +1,1 @@
+Artículo 55 D.- Los proveedores que promocionen o distribuyan un contrato de adhesión de un producto o servicio financiero con sello SERNAC, sin tenerlo, o que no cumplan las obligaciones establecidas en el inciso final del artículo 55 C, serán sancionados con multa de hasta 2.250 unidades tributarias mensuales.
