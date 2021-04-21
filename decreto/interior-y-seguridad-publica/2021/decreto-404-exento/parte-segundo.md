@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto las autorizaciones para circulación en horario inhábil, dispuestas mediante el decreto exento Nº 207, de fecha 1 de febrero de 2007, del Ministerio del Interior , en lo que se refiere a las autorizaciones para los vehículos asignados al uso de la Subsecretaría y Administración General del Ministerio del Interior y Servicio de Gobierno Interior.
