@@ -1,0 +1,8 @@
+1. Prohíbase la circulación de todo tipo de vehículos motorizados, en todo horario, hasta el día 15 de mayo de 2021, en la siguiente vía de la ciudad de Copiapó:
+a) Avenida El Palomar, en calzada completa norte, sentido unidireccional, desde Avenida Henríquez hasta Avenida Diego de Almagro.
+2. Podrán circular excepcionalmente en los tramos señalados, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicado en dicho tramo.
+3. Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el resuelvo N°1, deberán adoptar vías alternativas para el tránsito por el sector, mientras que los servicios de transporte público de pasajeros, deberán circular por:
+a) Calle del Río - Avenida Costanera sur.
+4. El responsable a cargo de las obras, deberá respetar estrictamente el período de cierre de las calles en los tramos indicados en la presente resolución y señalizará debidamente el sector de los trabajos de acuerdo al Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capítulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl), debiendo adoptar todas las medidas necesarias que permitan el normal desarrollo de las obras.
+5. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL N° 1, de 2007, citado en vistos.
+6. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
