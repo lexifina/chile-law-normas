@@ -1,4 +1,4 @@
-1º Déjase sin efecto la resolución exenta Nº 140, de fecha 6 de mayo de 2002 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Tarapacá, y en su reemplazo se dicta lo siguiente:
+1º Déjase sin efecto la resolución exenta Nº 140, de fecha 6 de mayo de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Tarapacá, y en su reemplazo se dicta lo siguiente:
 NOMBRE DE CALLE TRAMO
 CLASIFICACIÓN AUTOPISTA
 1. RUTA 16 Hasta el término del
@@ -90,4 +90,15 @@ CLASIFICACIÓN: COLECTORA - DISTRIBUIDORA
 77. INÉS SOLARI En toda su extensión
 78. PLAYA EL ÁGUILA En toda su extensión
 79. LAGUNA VERDE En toda su extensión
+CLASIFICACIÓN: COLECTORA - DISTRIBUIDORA
+80.CAPITÁN ROBERTO PÉREZ
+(Península Cavancha). En toda su extensión.
+81.SANTA COLOMA DE FARNÉS
+(Península Cavancha). En toda su extensión.
+82.FILOMENA VALENZUELA
+(Península Cavancha). En toda su extensión.
+83.JUAN ANTONIO RÍOS
+(Península Cavancha). En toda su extensión.
+84.ALCALDE GODOY
+(Península Cavancha). En toda su extensión.
 2º Cualquier modificación en las características físicas u operacionales de las vías antes individualizadas, que altere el desplazamiento de vehículos y personas, deberá ser aprobada por esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Tarapacá.
