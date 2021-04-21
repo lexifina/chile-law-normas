@@ -1,0 +1,1 @@
+Artículo segundo.- Dentro del plazo de seis meses, contado desde la fecha de publicación de la presente ley en el Diario Oficial, se dictarán los reglamentos a que hacen referencia los artículos 5 y 6, así como cualquier otro reglamento necesario para el funcionamiento del Sistema.".
