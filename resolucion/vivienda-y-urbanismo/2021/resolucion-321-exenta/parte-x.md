@@ -1,0 +1,3 @@
+I. Modifíquese los plazos correspondientes a los procesos y fases de postulación y selección descritos en el resuelvo N° 2 de la Res. Ex. N° 276 de fecha 31 de marzo de 2021 , por lo siguiente:
+La Seremi recepcionará los expedientes para el proceso de certificación, desde la fecha de la presente resolución hasta el día 4 de mayo de 2021. El proceso de subsanación de expedientes será entre los días 14 de mayo de 2021 al 26 de mayo de 2021.
+II. En todo lo no modificado por el presente acto administrativo, la Res. Ex. N° 276 de fecha 31 de marzo de 2021 de la Seremi Minvu de la Región del Libertador General Bernardo O'Higgins, y sus modificaciones, mantiene su total vigencia.
