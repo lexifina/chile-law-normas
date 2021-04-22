@@ -1,0 +1,3 @@
+1º. Acéptese, a contar del día 21 de noviembre de 2020, la renuncia voluntaria presentada por doña Ingrid Janette Andrea Schettino Pinto, cédula de identidad Nº 8.789.563-7, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Los Lagos, grado 4º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+Se deja constancia que la Sra. Ingrid Janette Andrea Schettino Pinto, no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
+2º. Dispóngase que, por razones de buen servicio, el presente decreto surtirá efectos desde su firma sin esperar la total tramitación del mismo.
