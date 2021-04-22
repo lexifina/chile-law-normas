@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese sin efecto los decretos exentos Nºs 28, de 15 de enero de 2018 y 62, de 2020, ambos del Ministerio de Economía, Fomento y Turismo, en atención a los argumentos contenidos en el presente acto administrativo.
