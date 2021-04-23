@@ -1,0 +1,2 @@
+1. Declárase la inconveniencia de entregar nuevamente en concesión la obra pública fiscal denominada "Conexión Vial Av. Suiza - Las Rejas", por las razones técnicas indicadas en los considerandos del presente decreto.
+2. Exímese al Ministerio de Obras Públicas de la obligación de entregar nuevamente en concesión la obra pública fiscal denominada "Conexión Vial Av. Suiza - Las Rejas", establecida en el inciso tercero del artículo 25° de la Ley de Concesiones de Obras Públicas.
