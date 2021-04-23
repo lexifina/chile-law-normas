@@ -1,0 +1,2 @@
+Por resolución exenta número 578/2021, de 7 de abril de 2021, de este Servicio, se modificó la resolución N° 1.280, de 2020 , que estableció medidas para empresas colaboradoras de productos pesqueros y acuícolas.
+El texto íntegro de la resolución indicada y su respectivo informe técnico, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.-
