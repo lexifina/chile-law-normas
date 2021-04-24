@@ -1,0 +1,3 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 4°, nivel No Aplica Nivel, categoría No Aplica categoría de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial de Hacienda Región del Biobío, de Subsecretaría de Hacienda, sin Dependencia.
+Orden de subrogación N° 1, Francisco Javier Lagos Arriagada, RUN N° 11.578.638-5, a contar del 19 de julio de 2021, quien se desempeña como Secretario Regional Ministerial grado 4° de la planta de Directivos en Secretaría Regional Ministerial de Agricultura del Biobío.
