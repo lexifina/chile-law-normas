@@ -1,0 +1,4 @@
+1° Nómbrase a contar del día 18 de noviembre de 2020, a doña Juana Emilia Vergara Guajardo, cédula de identidad N° 13.054.902-0, trabajadora social, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Maule, directivo, grado 5° de la EUS, de la planta de directivos de la Subsecretaria de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley 19.185.
+2° Déjase constancia que, por razones de buen servicio doña Juana Emilia Vergara Guajardo asumirá sus funciones con esta misma fecha sin esperar la total tramitación del presente decreto.
+3° Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Ministerio de la Mujer y la Equidad de Género.
