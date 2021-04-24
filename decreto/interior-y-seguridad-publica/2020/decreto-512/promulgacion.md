@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Enrique Paris Mancilla, Ministro de Salud.- Antonio Walker Prieto, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
