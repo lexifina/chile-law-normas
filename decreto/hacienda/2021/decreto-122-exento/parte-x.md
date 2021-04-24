@@ -1,0 +1,3 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 4º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial de Hacienda Región del Biobío, de Subsecretaría de Hacienda, Sin Dependencia.
+Orden de subrogación Nº 2, Rolando Mauricio Arturo Gutiérrez Bustos, RUN Nº 10.323.587-1 a contar del 19 de julio de 2021, quien se desempeña como Secretario Regional Ministerial grado 5º de la planta de Directivos en Subsecretaría de Economía y Empresas de Menor Tamaño.
