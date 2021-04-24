@@ -1,0 +1,1 @@
+Artículo segundo: Incorpórese al listado del artículo 2°, del decreto supremo N° 867, de 2007, del Ministerio del Interior, actual Ministerio del Interior y Seguridad Pública, que aprobó el Reglamento de la ley N° 20.000, las siguientes sustancias:
