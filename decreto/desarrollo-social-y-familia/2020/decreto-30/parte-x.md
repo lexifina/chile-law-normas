@@ -1,0 +1,4 @@
+1º.- Nómbrase, a contar del 15 de diciembre de 2020, a doña Renata Santander Ramírez, cédula nacional de identidad Nº 17.960.174-5, en el cargo de Directora Nacional del Instituto Nacional de la Juventud, en calidad de titular, grado 2º de la Escala Única de Remuneraciones de dicha repartición.
+2º.- Por razones de buen servicio, el nombramiento de doña Renata Santander Ramírez producirá sus efectos a contar desde la fecha antes señalada, sin esperar la total tramitación del presente acto administrativo.
+3º.- Doña Renata Santander Ramírez, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 40%.
+4º.- El gasto que demande el presente decreto de nombramiento se imputará a la partida 21-05-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Instituto Nacional de la Juventud.
