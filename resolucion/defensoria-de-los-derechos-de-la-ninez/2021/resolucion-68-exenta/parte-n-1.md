@@ -1,0 +1,1 @@
+1. Modifíquense los artículos 6°, 7° y 11° de la resolución exenta N° 47, de 25 de marzo de 2019, que aprueba el funcionamiento interno del Consejo Consultivo de la Defensoría de los Derechos de la Niñez, en el sentido de lo siguiente.
