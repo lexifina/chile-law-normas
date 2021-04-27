@@ -1,0 +1,11 @@
+APRUEBA CONDICIONES PARA EL AÑO 2021 PARA EL OTORGAMIENTO POR LOS SERVIU DE PRÉSTAMOS PARA LA ADQUISICIÓN DEL TERRENO O PARA LA EJECUCIÓN DE PROYECTOS DE CONSTRUCCIÓN Y MODIFICA LAS CONDICIONES DE AÑOS ANTERIORES QUE INDICA
+Santiago, 1 de abril de 2021.- Hoy se resolvió lo que sigue:
+Núm. 421 exenta.
+Visto:
+La Ley Nº 20.981, de Presupuestos para el Sector Público para el año 2017; la Ley Nº 21.053, de Presupuestos para el Sector Público para el año 2018; la Ley Nº 21.125, de Presupuestos para el Sector Público para el año 2019; la Ley Nº 21.192, de Presupuestos para el Sector Público para el año 2020; la Ley Nº 21.289 de Presupuestos para el Sector Público para el año 2021; el DL Nº 1.305, de 1976; la Ley Nº 16.391; la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+a) Que, las leyes Nº 20.981, Nº 21.053, Nº 21.125, Nº 21.192 y Nº 21.289, de Presupuestos del Sector Público para los años 2017, 2018, 2019, 2020 y 2021, respectivamente, en su Glosa 09, asociada al Subtítulo 32 (Préstamos) contemplan la posibilidad que los Servicios de Vivienda y Urbanización (Serviu) puedan otorgar préstamos en dinero, para la adquisición de terrenos y para la ejecución de proyectos de construcción destinados a las familias beneficiarias de algunos de los subsidios habitacionales vigentes otorgados por el Minvu.
+b) Que, en cumplimiento de lo señalado precedentemente, mediante las resoluciones exentas Nº 539 (V. y U.), de 2017; Nº 95 (V. y U.), de 2018; Nº 585 (V. y U.) de 2019, y Nº 337 (V. y U.), de 2020, se aprobaron las condiciones para el otorgamiento por los Serviu de préstamos para la adquisición de terrenos o para la ejecución de proyectos de construcción correspondientes a los años 2017, 2018, 2019 y 2020, respectivamente.
+c) Que la Glosa 09 dispone que el otorgamiento de los referidos préstamos se regulará por resolución exenta del Ministerio de Vivienda y Urbanismo, visada por la Dirección de Presupuestos del Ministerio de Hacienda.
+d) Los correos electrónicos de fechas 11 y 16 de marzo de 2021, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica, con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
