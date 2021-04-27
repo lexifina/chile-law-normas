@@ -1,0 +1,2 @@
+1. Establécese la actualización de los Apéndices I, II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Flora y Fauna Silvestre aprobada en la 18ª Reunión de la Conferencia de las Partes, según consta en la Notificación Nº 2019/055, así como del Apéndice III de la misma Convención, en conformidad a lo dispuesto en su artículo II.3.
+2. Publíquese los listados actualizados de los Apéndices I, II, y III de la Convención CITES en el sitio electrónico del Ministerio del Medio Ambiente.
