@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiación para el año 2021 y siguientes, en la Región de Los Ríos, para la adquisición del inmueble ubicado en la comuna de Valdivia, Región de Los Ríos, a ser destinado a la ejecución del Proyecto "Mejoramiento Calle Pérez Rosales, Valdivia", Ficha IDI Nº 30108890-0, conforme al plano Planta de Expropiaciones, comuna y provincia de Valdivia, de febrero 2021, Escala 1:200, aprobado por Serviu en el mismo mes y año, que se singulariza a continuación:
+Superficie total aproximada de terrenos a expropiar: 29,93 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia.
