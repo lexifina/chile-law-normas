@@ -1,0 +1,2 @@
+Mediante resolución exenta N° 798, de 31 de marzo de 2021, del Director Nacional de Aduanas, se establece un nuevo período de vigencia para las disposiciones transitorias de la resolución N° 2.445 de 31 de julio de 2020 , de esta Dirección Nacional, referida a la obligatoriedad de indicar el RUT del consignatario de la mercancía al momento de la manifestación de la guía courier de ingreso al país.
+El texto íntegro de esta resolución se encuentra publicado en el sitio web del Servicio Nacional de Aduanas (www.aduana.cl).
