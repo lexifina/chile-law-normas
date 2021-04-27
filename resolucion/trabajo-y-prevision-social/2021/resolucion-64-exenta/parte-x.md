@@ -1,0 +1,1 @@
+Por resolución exenta N° 64, de 23 de febrero de 2021, el Director Nacional del Instituto de Previsión Social, concede y paga, en su totalidad y en un solo acto, el Aporte Único Reparatorio establecido en el Artículo 1° de la Ley N° 20.874 , por el monto único y total que se consigna para cada uno de los beneficiarios que individualiza.-
