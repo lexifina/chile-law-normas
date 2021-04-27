@@ -1,0 +1,1 @@
+1. Modifíquense los artículos 1°, 5°, 7°, 8° y 10 de la resolución exenta N° 46 de fecha 25 de marzo de 2019, que Aprueba el Reglamento de Funcionamiento del Registro de Organizaciones de la Defensoría de los Derechos de la Niñez.

@@ -1,0 +1,1 @@
+Artículo primero. De la Primera constitución del Consejo Consultivo de la Defensoría de la Niñez. Para efectos de dar cumplimiento al plazo señalado en el inciso final del artículo primero transitorio de la ley, se aplicará lo dispuesto en los artículos siguientes.
