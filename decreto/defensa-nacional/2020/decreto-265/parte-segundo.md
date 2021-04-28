@@ -1,0 +1,1 @@
+Artículo segundo.- La presente modificación regirá a contar de la entrada en vigencia del decreto supremo Nº 127, de 2019, del Ministerio de Defensa Nacional, que Aprueba Reglamento sobre Formación, Titulación y Carrera Profesional de la Gente de Mar.
