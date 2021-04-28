@@ -1,0 +1,1 @@
+Segundo.- Formatos. Corresponderá a la Dirección aprobar mediante resolución los modelos de Hojas de Vida, Hoja de Informe de Evaluación, Hoja de Precalificación, Hoja de Calificación y los Instrumentos Auxiliares del Sistema de Calificaciones (Pauta de Retroalimentación y Plan de Mejora, Formulario de Registro de Metas de Desempeño Individual y Pauta de Autoevaluación).
