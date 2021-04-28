@@ -1,0 +1,4 @@
+LEY NÚM. 21.330
+MODIFICA LA CARTA FUNDAMENTAL, PARA ESTABLECER Y REGULAR UN MECANISMO EXCEPCIONAL DE RETIRO DE FONDOS PREVISIONALES Y ANTICIPO DE RENTAS VITALICIAS, EN LAS CONDICIONES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de reforma constitucional, originado en mociones refundidas; la primera, correspondiente al boletín Nº 13.950-07, de la diputada Pamela Jiles Moreno y del diputado Félix González Gatica; la segunda, correspondiente al boletín Nº 14.054-07, de los diputados Jaime Mulet Martínez, Esteban Velásquez Núñez, René Alinco Bustos, Patricio Rosas Barrientos, Gastón Saavedra Chandía, Amaro Labra Sepúlveda y Luis Rocafull López y de las diputadas Alejandra Sepúlveda Orbenes, Maya Fernández Allende y Camila Vallejo Dowling y la tercera, correspondiente al boletín Nº 14.095-07, del diputado Karim Bianchi Retamales,
+Proyecto de reforma constitucional:
