@@ -1,0 +1,1 @@
+Décimo primero.- Derogación. Derógase una vez que culmine la calificación del período en curso, el decreto supremo Nº 758, de 2004, del Ministerio de Hacienda, que estableció el Reglamento Especial de Calificaciones del Personal del Servicio Nacional de Aduanas, sin perjuicio de lo dispuesto en el artículo transitorio.
