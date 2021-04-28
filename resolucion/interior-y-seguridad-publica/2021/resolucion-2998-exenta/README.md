@@ -1,0 +1,6 @@
+# Resolución 2998 EXENTA de 2021, Ministerio del Interior y Seguridad Pública: DEJA SIN EFECTO RESOLUCIÓN N° 2.904 EXENTA, DE 2021, Y DISPONE PUBLICACIÓN EN EL DIARIO OFICIAL DEL EXTRACTO DE LA RESOLUCIÓN N° 2.564 EXENTA, DE 2021, DE LA SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO, DEL MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA, QUE DETERMINA UNO DE LOS SESENTA Y UN CUPOS PREVISTOS EN EL ARTÍCULO 47 DE LA LEY N° 21.306, PARA ACCEDER DE MANERA ADELANTADA A LOS BENEFICIOS DE INCENTIVO AL RETIRO VOLUNTARIO CONTEMPLADOS EN LA LEY N° 21.135
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158902&idVersion=2021-04-28>
+- Date: 2021-04-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de abril de 2021 (2021-04-28); publicada en el Diario Oficial el 28 de abril de 2021, promulgada el 21 de abril de 2021)
+- Text layer: html
+- Units: 2
