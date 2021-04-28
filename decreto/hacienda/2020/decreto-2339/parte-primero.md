@@ -1,0 +1,2 @@
+Primero.- Disposiciones Generales. Este reglamento regulará el proceso de calificaciones del personal del Servicio Nacional de Aduanas, tanto del que pertenezca a la planta como del que se encuentre en calidad de contrata.
+En todo lo no previsto por este Reglamento, regirá en forma supletoria el Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo de la ley Nº 18.834, aprobado por el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior.
