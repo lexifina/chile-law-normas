@@ -1,0 +1,1 @@
+Prorrógase la consulta pública del Anteproyecto del Plan de Descontaminación por Clorofila "A", Transparencia y Fósforo disuelto para la cuenca del Lago Villarrica, por el término de 52 días hábiles contados desde la publicación de la presente resolución en el Diario Oficial.
