@@ -1,0 +1,1 @@
+Por resolución exenta N°1.221, de 26 de abril de 2021, de esta Subsecretaría, modifica resolución exenta N° 179 de 2020 , y de esta Subsecretaría, que fija densidades máximas de cultivo para la agrupación 3A, fijando el número máximo de ejemplares a ingresar por estructura de cultivo para los centros de cultivo que se indican en la resolución extractada.
