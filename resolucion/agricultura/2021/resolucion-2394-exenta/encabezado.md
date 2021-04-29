@@ -1,0 +1,10 @@
+FIJA EXIGENCIAS SANITARIAS PARA LA IMPORTACIÓN A CHILE DE TRIPAS DE RUMIANTES Y DEROGA RESOLUCIÓN N° 316, DE 1992
+Núm. 2.394 exenta.- Santiago, 19 de abril de 2021.
+Vistos:
+Las facultades conferidas por la ley Nº 18.755 que establece normas sobre el Servicio Agrícola y Ganadero; la ley N° 18.164, que establece disposiciones sobre destinación aduanera; el DFL RRA Nº 16, de 1963, que establece disposiciones sobre sanidad y protección animal; el decreto N° 112, de 2018, del Ministerio de Agricultura, que nombra Director Nacional del Servicio Agrícola y Ganadero; la resolución Nº 7, de 2019, de la Contraloría General de la República, que fija normas sobre la exención del trámite de toma de razón; la resolución Nº 1.150, de 2000, que modifica exigencias sanitarias para importación de animales y productos de origen animal; la resolución exenta N° 3.138, de 1999, que establece requisito de habilitación para establecimientos de producción pecuaria que deseen exportar animales o sus productos a Chile, y sus modificaciones; la resolución exenta N° 316, de 1992, que fija exigencias sanitarias para la internación a Chile de tripas de rumiantes; las recomendaciones del Código de los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE).
+Considerando:
+1. Que el Servicio Agrícola y Ganadero es el organismo público garante de la sanidad animal del país.
+2. Que es función del Servicio Agrícola y Ganadero adoptar las medidas tendientes a evitar la introducción de enfermedades al territorio nacional que puedan afectar la salud animal.
+3. Que es necesario actualizar las exigencias sanitarias en relación a las enfermedades animales que pueden ser introducidas al país a través de las tripas de rumiantes.
+4. Que es necesario actualizar las normas en relación al proceso de inactivación del virus de la fiebre aftosa para mitigar el riesgo de introducción del virus al país a través de las tripas de rumiantes, de acuerdo a las recomendaciones del código sanitario para los animales terrestres de la Organización Mundial de Sanidad Animal (OIE).
+Resuelvo:
