@@ -1,0 +1,4 @@
+1. Prórrogase lo dispuesto en el numeral 2 de la parte resolutiva de la resolución exenta Nº 334, de 2021, del Ministerio de Salud , hasta el 31 de mayo de 2021.
+2. Manténgase vigente, en todo lo demás, lo dispuesto en la resolución exenta Nº 334, de 2021, del Ministerio de Salud.
+3. Déjase constancia que las resoluciones que disponen las medidas sanitarias que indican por brote de COVID-19, del Ministerio de Salud, en particular la resolución exenta Nº 43 de 2021, y en las modificaciones posteriores que se hagan a ésta, seguirán vigentes en lo que no fueran contrarias a esta resolución.
+4. Déjase constancia que el incumplimiento de las medidas impuestas por la autoridad en virtud de esta resolución y las resoluciones señaladas en el numeral anterior serán fiscalizadas y sancionadas según lo dispuesto en el Libro X del Código Sanitario, en el Código Penal y en la ley Nº 20.393, según corresponda.
