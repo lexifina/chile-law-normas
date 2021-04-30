@@ -1,0 +1,3 @@
+1. Acéptase la renuncia voluntaria de don Rafael Eugenio Sánchez Fernández, a contar del 11 de marzo de 2021, como Consejero del Consejo Superior Laboral, designado por el Ministro de Hacienda.
+2. Desígnase a doña Silvia Adriana Leiva Parra, RUT N° 9.977.650-1, a contar de la fecha de la presente resolución exenta, hasta el 10 de mayo de 2023, como Consejero del Consejo Superior Laboral, designado por el Ministro de Hacienda.
+3. Determínase que, por razones impostergables de buen servicio, la persona antes designada asumirá sus funciones en la fecha de esta resolución exenta, sin esperar la total tramitación del presente acto administrativo.
