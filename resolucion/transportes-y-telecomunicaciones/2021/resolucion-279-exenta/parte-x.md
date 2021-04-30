@@ -1,0 +1,5 @@
+1° Prohíbase la circulación de todo vehículo motorizado de cualquier clase, en la calzada de pasaje El Retiro, entre Av. José Joaquín Pérez y Av. Tres Morros, los días jueves de cada semana, desde las 9:30 a 11:30 y entre las 14:15 a 16:30 horas.
+2° Podrán circular en el tramo indicado en el numeral precedente, solo aquellos vehículos que tengan por finalidad llevar a cabo el examen práctico para la obtención de la Licencia de Conducir Clase ''C" Motos. De manera excepcional y en casos de carácter urgente, se tomarán exámenes los días sábado o cualquier otro día de la semana según requerimientos.
+3° Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual, ubicados en dichos tramos.
+4° Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita.
+5° La presente resolución exenta entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
