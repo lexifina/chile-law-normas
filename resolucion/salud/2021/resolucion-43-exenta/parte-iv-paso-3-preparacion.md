@@ -1,12 +1,10 @@
 IV. Paso 3: Preparación
 72. De las medidas. Las localidades que estén en "Paso 3: Preparación", no estarán sujetas a cuarentenas. A dichas localidades se les aplicarán las medidas dispuestas en el Capítulo I de esta resolución, con las modificaciones que se señalan en los numerales siguientes.
-73. De los permisos en centros del SENAME. En los centros dependientes del Servicio Nacional de Menores, tanto de administración directa como en los organismos colaboradores, se observarán las siguientes reglas:
-a. Se permiten hasta cinco salidas semanales por cada niño, niña o adolescente, previa autorización y con la supervisión de la dirección de la residencia o centro.
-b. Se permiten salidas con fines laborales a adolescentes de residencias que se encuentren en proceso de preparación para la vida independiente y a adolescentes que se encuentren en centros privativos de libertad que estén realizando labores en virtud de sus programas de intervención.
+73. Eliminado.
 74. Del traslado interregional. Prohíbanse los traslados interregionales hacia localidades que se encuentren en "Paso 2: Transición" o "Paso 1: Cuarentena".
 Exceptúanse de la medida de este numeral a las personas mayores de 65 años y los enfermos crónicos. Sin perjuicio de lo anterior, en caso que estas personas decidan permanecer en un lugar distinto a su domicilio particular habitual, deberán estar en cuarentena por un tiempo indefinido.
-Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 7.548, del 1º de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
-Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el oficio ordinario Nº 7.548, del 1º de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 9.285, de 26 de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el oficio ordinario Nº 9.285, de 26 de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 75. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación adecuada y permanente, sujeto a las siguientes reglas:
 a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidas desde sus bordes.
