@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD DE TALCAHUANO, APROBADO POR D.S. N° 114, DE 1996, MODIFICADO SEGÚN DECRETOS N° 36 Y N° 421, DE 2011 Y 2018 RESPECTIVAMENTE, AMBOS DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 41 exento.- Santiago, 1 de marzo de 2021.
+Vistos:
+Lo dispuesto en el artículo 134º de la ley Nº11.764; en el artículo 24º de la ley Nº16.395; en el artículo único de la ley Nº17.538; en el DS Nº 28, de 1994 y en el DS Nº114, de 1996, modificado según los decretos exentos Nº 36 y N° 421, de 2011 y 2018 respectivamente, todos del Ministerio del Trabajo y Previsión Social; en lo informado por la Superintendencia de Seguridad Social; en la resolución Nº7, de 2019, de la Contraloría General de la República; en el DS Nº544, de 2019 del Ministerio del Interior y Seguridad Pública, que nombra a la Ministra del Trabajo y Previsión Social; en el DS Nº 271, de 2020, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Salud; y en la facultad que me confiere el artículo 32 Nº6 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
