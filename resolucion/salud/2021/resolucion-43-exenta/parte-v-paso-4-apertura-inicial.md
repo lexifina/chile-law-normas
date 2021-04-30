@@ -1,8 +1,6 @@
 V. Paso 4: Apertura Inicial
 82. De las medidas. Las localidades que estén en Paso 4: Apertura Inicial, no estarán sujetas a cuarentenas. A dichas localidades se les aplicarán las medidas dispuestas en el Capítulo I de esta resolución, con las modificaciones que se señalan en los numerales siguientes.
-83. De los permisos en centros del SENAME. En los centros dependientes del Servicio Nacional de Menores, tanto de administración directa como en los organismos colaboradores, se observarán las siguientes reglas:
-a. Se permiten salidas de niño, niña o adolescente residentes, previa autorización y con la supervisión de la dirección de la residencia o centro.
-b. Se permiten salidas con fines laborales a adolescentes de residencias que se encuentren en proceso de preparación para la vida independiente y a adolescentes que se encuentren en centros privativos de libertad que estén realizando labores en virtud de sus programas de intervención.
+83. Eliminado.
 84. Del funcionamiento de los Centros de Día y Clubes de Adultos Mayores. Se permite el funcionamiento de los Centros de Día y Clubes de Adultos Mayores, con un aforo máximo de 30 personas, cumpliendo las siguientes condiciones:
 a. Uso permanente de mascarilla de todos los asistentes y trabajadores del lugar.
 b. Mantener distancia de 1 metro entre asistentes.
