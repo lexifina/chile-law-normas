@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 25 de enero de 2021, a don José Pedro Núñez Barruel, cédula nacional de identidad N° 9.288.826-6, en el cargo de Director Ejecutivo del Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala - Indespa.

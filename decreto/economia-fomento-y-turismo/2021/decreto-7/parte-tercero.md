@@ -1,0 +1,1 @@
+Artículo tercero: Que, don José Pedro Núñez Barruel, tendrá derecho a percibir los beneficios que correspondan, establecidos en el Estatuto Administrativo. Asimismo, tendrá derecho a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en la ley N° 19.882.
