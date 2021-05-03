@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Sebastián Valenzuela Agüero, Ministro de Justicia y Derechos Humanos (S).- Javier Naranjo Solano, Ministro del Medio Ambiente (S).- Andrés Otero Klein, Ministro del Deporte (S).
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
