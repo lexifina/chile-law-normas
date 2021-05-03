@@ -1,0 +1,2 @@
+1. Que, a contar del día 1 de junio del presente año, las empresas inscritas en el Registro Nacional de la Dirección General de Movilización Nacional, como importadores, deberán presentar por separado sus solicitudes indicando expresamente si los elementos sometidos a control serán utilizados para el consumo o bien si estos serán comercializados.
+2. Notifíquese de la presente resolución a la totalidad de las empresas del rubro de importadores, las AA.FF. y al IDIC, para conocimiento y fines pertinentes.
