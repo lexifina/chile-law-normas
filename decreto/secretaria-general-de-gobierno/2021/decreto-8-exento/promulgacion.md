@@ -1,0 +1,2 @@
+Anótese, comuníquese, y publíquese.- Por orden del Presidente de la República, Emardo Hantelmann Godoy, Ministro Secretario General de Gobierno (S).- Alfredo Moreno Charme, Ministro de Obras Públicas.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Juan Carlos Jobet Eluchans, Ministro de Energía.- Juan Carlos Silva Aldunate, Ministro de las Culturas, las Artes y el Patrimonio (S).
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
