@@ -1,0 +1,2 @@
+DISPOSICIÓN CUARTA TRANSITORIA.
+Los concesionarios de servicio público de telecomunicaciones, público telefónico móvil y de transmisión de datos móviles, además de los otros sujetos obligados de conformidad a la resolución indicada en el literal c) de los Vistos de la presente modificación, que comercialicen equipos terminales que operen con la tecnología 5G, se encontrarán sujetos al cumplimiento de las obligaciones establecidas en la presente resolución modificatoria, en lo que corresponda, dentro del plazo de 30 días hábiles, contados desde la publicación de la misma.
