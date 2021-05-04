@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a la Universidad de Los Lagos, a contar de la total tramitación del presente decreto, como Universidad Vinculada del Centro de Formación Técnica de la Región de Aysén del General Carlos Ibáñez del Campo en los términos del artículo 5° de la ley N° 20.910 .
