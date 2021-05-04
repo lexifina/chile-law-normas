@@ -15,7 +15,7 @@ IV. De la Admisión de los Reproductores en el Centro
 Sólo son admitidos en el Centro los animales que:
 1. Provienen de predios libres de Brucelosis (Bruceha abortus), y Tuberculosis de acuerdo a lo establecido por el Código Sanitario de los Animales Terrestres.
 2. Provienen de predios bajo programas de vigilancia y/o control de Lengua Azul. Esta condición no será exigible si el Servicio Veterinario Oficial certifica que el país o la zona están libres de la enfermedad, condición que deberá haber sido evaluada favorablemente por Chile.
-3. Los predios de origen no han estado sometidos a restricciones sanitarias por enfermedades infectocontagiosas de notificación obligatoria de la especie durante los últimos 24 meses.
+3. Proceden de predios que no han estado sujetos a restricciones sanitarias por enfermedades infecto-contagiosas de declaración obligatoria en el momento de su partida al centro de recolección de semen.
 4. Los animales permanecieron desde su nacimiento, o durante los 28 últimos días, en una explotación en la que no fue declarado oficialmente ningún caso de Dermatosis Nodular Contagiosa durante ese período, o bien permanecieron en una estación de cuarentena durante los 28 días anteriores a la toma de semen.
 5. Han realizado una cuarentena de pre-entrada de a lo menos 28 días, que cumplen con lo establecido por las autoridades sanitarias del país y que durante la cual han sido sometidos con resultados negativos a las pruebas diagnósticas de rutina que se efectúan en el Centro, como mínimo 21 días después de haber ingresado en la instalación de aislamiento previo, pruebas que están acordes a lo establecido en el Código Sanitario para los Animales Terrestres de la OIE.
 V. Del animal donador
