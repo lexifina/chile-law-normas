@@ -1,0 +1,3 @@
+1º.- Aprúebase el siguiente programa de expropiación para el año 2021 y siguientes en la Región Metropolitana, para la adquisición del inmueble ubicado en la comuna de Estación Central, de la Región Metropolitana, destinado al proyecto "Maestranza 2", conforme al Plano de Expropiación proyecto Maestranza 2, comuna de Estación Central, suscrito por el Encargado de la Sección de Adquisición de Inmuebles y el Jefe del Departamento de Gestión Inmobiliaria, ambos del Serviu Metropolitano, de septiembre de 2020 y que se singulariza a continuación:
+La superficie total aproximada a expropiar es de 30.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Santiago, si lo hubiera.
