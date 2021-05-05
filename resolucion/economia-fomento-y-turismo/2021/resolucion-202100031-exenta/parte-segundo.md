@@ -1,0 +1,1 @@
+Segundo: De acuerdo con el artículo 12 del decreto Nº 200, de 2010, del Ministerio de Economía, Fomento y Turismo, los consejeros no percibirán remuneración o dieta alguna por su participación en el Consejo.
