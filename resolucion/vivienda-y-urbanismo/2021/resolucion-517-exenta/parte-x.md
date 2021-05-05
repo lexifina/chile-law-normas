@@ -1,0 +1,2 @@
+1. Elimínase el resuelvo 15 de la resolución exenta Nº 1.140 (V. y U.), de fecha 27 de julio de 2020 , y sus modificaciones, entendiéndose válida para todos los efectos la declaración de núcleo familiar registrada en el sistema informático de postulación.
+2. Establécese que los actuales resuelvos 16., 17. y 18. de la resolución exenta Nº 1.140 (V. y U.), de fecha 27 de julio de 2020, pasan a ser resuelvos 15., 16. y 17., respectivamente.
