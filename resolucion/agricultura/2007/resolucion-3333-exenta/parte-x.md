@@ -243,13 +243,8 @@ Rudbeckia laciniata
 Rudbeckia maxima
 Rudbeckia nitida
 Rudbeckia sullivantii Asteraceae
-Salvia farinacea
-Salvia greggii
-Salvia guaranitica
-Salvia hispanica
-Salvia officinalis
-Salvia splendens
-Salvia uliginosa Lamiaceae
+Salvia spp. excepto
+S officinallis Lamiaceae
 Scabiosa atropurpurea
 Scabiosa japonica Dipsacaceae
 Schefflera elegantísima
