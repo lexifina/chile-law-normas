@@ -1,1 +1,0 @@
-Segundo: Déjase sin efecto el decreto exento N° 100, de 15 de febrero de 2019, del Ministerio de Educación , que estableció nuevo orden de subrogación para el cargo de Subsecretaria de Educación Parvularia y dejó sin efecto decreto N° 252 exento, de 2018.
