@@ -1,0 +1,3 @@
+Artículo segundo: El Ministro de Salud tendrá un plazo de tres meses contado desde la entrada en vigencia del presente reglamento para dictar la resolución a que se refiere el inciso segundo del artículo 29 de este reglamento.
+A partir del vencimiento del plazo referido en el inciso anterior, correrá un plazo de seis meses para dictar la norma técnica de derivaciones en la Red Oncológica Nacional a la que alude el artículo 30 de este reglamento.
+Igualmente, el Ministerio de Salud tendrá un plazo de seis meses contado desde la entrada en vigencia del presente reglamento para dictar la norma técnica a que se refiere el inciso primero del artículo 25 de este reglamento.
