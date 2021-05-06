@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1 de febrero de 2021, de doña Clara Andrea González Leiva, cédula de identidad número 15.006.897-5, en el cargo de Secretaria Regional Ministerial del Deporte de la Región de Arica y Parinacota, grado 5º de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
