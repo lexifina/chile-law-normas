@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 15 de enero de 2021, de doña Javiera Constanza Muñoz Carrasco, cédula de identidad número 17.046.755-8, en el cargo de Secretaria Regional Ministerial del Deporte de la Región de Ñuble, grado 5º de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
