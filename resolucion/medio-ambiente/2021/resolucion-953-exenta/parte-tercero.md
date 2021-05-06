@@ -1,0 +1,1 @@
+Artículo tercero. Actividad Servicio Agrícola y Ganadero de la Región Metropolitana. Durante el período comprendido entre marzo y agosto, el Servicio Agrícola y Ganadero llevará a cabo 17 actividades de fiscalización de quemas y 6 actividades de difusión de la prohibición de quemas, las que serán informadas periódicamente a esta Superintendencia.
