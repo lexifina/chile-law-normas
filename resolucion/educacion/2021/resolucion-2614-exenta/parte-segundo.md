@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el Nº 8 del listado señalado en el artículo primero de la resolución exenta Nº 5.018, de 3 de diciembre de 2020, de la Subsecretaría de Educación Superior, en la parte que dice "25 de septiembre de 2020", debiendo decir "25 de septiembre de 2019".
