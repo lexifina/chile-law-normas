@@ -1,1 +1,0 @@
-1º Ejecútase el Acuerdo de Consejo Nº 3.081, de 2020, que "Deja sin Efecto Acuerdos de Consejo Nº 2.738, de 2012 y Nº 2.819, de 2014; y Aprueba Normas por las que Deberá Regirse el 'Comité de Emprendimiento'".
