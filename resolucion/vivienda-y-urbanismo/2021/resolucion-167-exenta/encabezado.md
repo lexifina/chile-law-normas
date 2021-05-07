@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIÓN Nº 111 EXENTA, DE 25 DE MARZO DE 2021, QUE DISPONE LLAMADO REGIONAL EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO SEGUNDO, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES Y ECONÓMICOS EMPLAZADOS EN SUELO DE CONDICIÓN SALINA EN LA REGIÓN DE TARAPACÁ, FIJA CONDICIONES TÉCNICAS PARA SU APLICACIÓN Y EL MONTO DE RECURSOS DISPONIBLES
+Núm. 167 exenta.- Iquique, 22 de abril de 2021.
+Vistos:
+a) Lo establecido en el DS Nº 255/06 del Ministerio de Vivienda y Urbanismo, que reglamenta Programa de Protección del Patrimonio Familiar.
+b) La circular Nº 1, de fecha 25.01.2021, del Subsecretario de Vivienda y Urbanismo, que establece el Programa Habitacional correspondiente al año 2021.
+c) La resolución exenta Nº 282, de fecha 11 de marzo de 2021, del Sr. Ministro de Vivienda y Urbanismo, que autoriza a efectuar un llamado a postulación regional en condiciones especiales del Programa de Protección al Patrimonio Familiar, destinado a atender a condominios sociales y económicos emplazados en suelos salinos y define la cantidad máxima de recursos que se destinará para estos subsidios.
+d) La resolución exenta Nº 111, de fecha 25.03.2021, que dispone llamado regional en condiciones especiales para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en la modalidad regulada por su Capítulo Segundo, de la atención a Condominios De Viviendas Sociales y Económicos emplazados en suelo de condición salina en la Región de Tarapacá.
+e) Las facultades que me confiere el decreto supremo Nº 397/1976 (V. y U.) y decreto supremo Nº 19, de 02.12.2020, que nombra al infrascrito Secretario Regional Ministerial de Vivienda y Urbanismo de Tarapacá.
+f) Lo dispuesto por la resolución Nº 7 y 8, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante oficio Nº 452, de fecha 14 de abril de 2021, del Director del Servicio de Vivienda y Urbanización de Tarapacá, mediante el cual responde sobre solicitud de la presentación de los expedientes por parte de las PSAT, en los llamados regionales en condiciones especiales, regulados por el DS Nº 255 (V. y U.) de 2006, señalando el procedimiento considerado óptimo para la correcta ejecución de los proyectos que postulen al llamado de que trata este instrumento.
+2. El correo electrónico de fecha 21 de abril de 2021, de la Encargada de la Unidad de Socavones de Serviu, que manifiesta la necesidad de modificar, en el sentido que señala, el Anexo 1 de la resolución de que trata este instrumento.
+3. Que, para facilitar el ingreso, evaluación y ejecución de los proyectos habitacionales a postular en la selección del llamado de que trata la resolución exenta señalada en el visto d) precedente, se hace necesaria su modificación en ese sentido, además de ajustar su calendarización.
+Resolución:
