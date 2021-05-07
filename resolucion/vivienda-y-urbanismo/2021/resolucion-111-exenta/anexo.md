@@ -49,7 +49,7 @@ Tanto las Especificaciones Técnicas, Presupuestos y Planimetría deben tener co
 Presentar 2 copias de todos los antecedentes en físico e incorporar respaldo digital de los antecedentes (CD).
 En caso de intervenciones en elementos estructurales, se deberá gestionar oportunamente el permiso respectivo en la DOM.
 OTROS
-a. Carta Gantt por partidas relevantes, incorporando periodos de traslado y arriendo de viviendas que lo requieran acorde al punto e. que precede.
+a) Carta Gantt por partidas relevantes, incorporando períodos de traslado y arriendo de viviendas que lo requieran acorde al resuelvo 14 tercer párrafo de la presente resolución.
 b. Acreditación de existencia de plagas (Certificado Municipal o Acta de visita inspectiva de la autoridad sanitaria), si corresponde.
 c. Informe de Eficiencia Energética, si corresponde.
 2) Antecedentes para Revisión de Aspectos Administrativos:
@@ -79,6 +79,8 @@ k. Acta del Concejo Municipal que apruebe los aportes que se efectuarán para el
 l) Certificado de Vigencia de la Directiva del Comité.
 m) Declaración Jurada de la capacidad económica del Contratista.
 n) Documentación que acredite la Personería del Representante Legal que firma el Contrato, ya sea el de Obras como PSAT.
+o) Contrato de Cesión de acciones.
+p) Resolución donde conste el nombramiento de la representación del grupo organizado para el caso de los Condominios Sociales no formalizados.
 4) Antecedentes para Revisión de Aspectos Sociales
 a. Carátula de Postulación Colectiva firmada por el PSAT y representante legal del grupo.
 b. Copia Ficha de Diagnóstico Socio Jurídico, firmado por un profesional perteneciente al ámbito de las Ciencias Jurídicas y/o Sociales.
