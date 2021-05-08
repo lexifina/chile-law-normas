@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que represente la aplicación de los artículos 2 y 3 de la presente ley durante el año presupuestario de su entrada en vigencia se financiará con cargo a los recursos del Tesoro Público. En los años siguientes, los recursos serán provistos en las respectivas leyes de presupuesto del Sector Público.".
