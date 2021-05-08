@@ -1,0 +1,1 @@
+Décimo cuarto. La franja de los predios señalados en el artículo cuarto que está afecta a servidumbre definitiva, corresponde a 8 metros de ancho; en tanto que una servidumbre temporal, corresponde a 25 metros de ancho, destinadas a la ejecución de las obras, de acuerdo con lo señalado en el artículo décimo segundo.
