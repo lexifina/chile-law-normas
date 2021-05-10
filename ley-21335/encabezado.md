@@ -1,0 +1,4 @@
+LEY NÚM. 21.335
+MODIFICA LA LEY N° 18.583, ORGÁNICA CONSTITUCIONAL QUE FIJA LA PLANTA DEL SERVICIO ELECTORAL, PARA ADECUARLA A LA CREACIÓN DE LA REGIÓN DE ÑUBLE, Y OTRA MATERIA QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
