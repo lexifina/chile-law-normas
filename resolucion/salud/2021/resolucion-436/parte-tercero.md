@@ -1,0 +1,1 @@
+Artículo tercero: El Fondo Nacional de Salud pondrá a disposición de los usuarios (prestadores públicos y privados, asegurados, establecimientos de salud en general), la presente resolución a través de su página web, www.fonasa.cl.
