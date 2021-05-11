@@ -1,6 +1,6 @@
 # Resolución 2599 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN EX. Nº 964 (V. Y U.), DE 2019, QUE LLAMA POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2019, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, CAMBIO DE TECHUMBRE CON ASBESTO, ACONDICIONAMIENTO TÉRMICO, OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, AMPLIACIONES PARA ADULTOS MAYORES, ENTRE OTROS Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL SEGUNDO PROCESO DE POSTULACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1139114&idVersion=2020-02-24>
-- Date: 2020-02-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de febrero de 2020 (2020-02-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1139114&idVersion=2021-05-11>
+- Date: 2021-05-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de mayo de 2021 (2021-05-11))
 - Text layer: html
 - Units: full text (no article headings found)
