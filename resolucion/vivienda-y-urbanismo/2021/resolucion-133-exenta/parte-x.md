@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 536 (V. y U.), de fecha 23 de marzo de 2020 , en el sentido de reemplazar la tabla inserta en su Resuelvo 3 por la siguiente:
+1. Modifícase la resolución exenta N° 536 (V. y U.), de fecha 23 de marzo de 2020, en el sentido de reemplazar la tabla inserta en su Resuelvo 3 por la siguiente:
 .
 2. Apruébase la selección de los grupos organizados indicados en la siguiente tabla, con su respectivo financiamiento total, el cual incluye los servicios de asistencia técnica, fiscalización técnica de obras y aranceles del Conservador de Bienes Raíces, detallados en el Resuelvo 4., para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, para adquisición de terrenos y desarrollo de proyectos de Construcción en Nuevos Terrenos, en las regiones de Valparaíso, del Biobío y Metropolitana, correspondiente al proceso de selección cuyo cierre de postulación se efectuó el día 26 de noviembre de 2020, del llamado efectuado por resolución exenta N° 536 (V. y U.), de 2020, y sus modificaciones:
 .
