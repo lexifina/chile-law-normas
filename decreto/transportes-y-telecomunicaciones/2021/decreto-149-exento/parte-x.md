@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones a la empresa Claro Chile S.A., RUT Nº 96.799.250-K, con domicilio Avda. El Salto Nº 5450, comuna de Huechuraba, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar dos (2) radioenlaces, en las regiones Metropolitana de Santiago y del Maule, según se indica a continuación:
+Las demás características técnicas y ubicación, según corresponda, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto mencionado precedentemente, del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos son los que se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
