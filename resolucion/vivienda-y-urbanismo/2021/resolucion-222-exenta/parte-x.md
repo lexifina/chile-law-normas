@@ -1,0 +1,4 @@
+I.- Apruébese la interpretación del artículo 31 de la Ordenanza del Plan Regulador Comunal de Tocopilla , en concordancia con el plano PT-01 y Memoria Explicativa, respecto del tramo proyectado de Avenida Cornisa ubicado entre la Avenida Sur y Avenida Leonardo Guzmán/Ruta 1, considerándolo una vía local con un perfil de 11,00 mts.
+II.- Téngase presente que la interpretación precedente no exime la revisión y cumplimiento de la normativa general establecida en la LGUC, OGUC, y demás pertinentes, así como todos aquellos permisos sectoriales que resulten aplicables.
+III.- Publíquese la presente resolución exenta en el Diario Oficial, conforme a lo previsto en el artículo 48 de la ley 19.880.
+IV.- Publíquese la presente interpretación en el sitio web del Ministerio de Vivienda y Urbanismo, conforme a lo previsto en el artículo 1.1.6 de la OGUC.
