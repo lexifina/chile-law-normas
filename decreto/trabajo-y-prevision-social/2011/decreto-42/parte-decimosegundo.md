@@ -1,0 +1,2 @@
+Artículo decimosegundo.- Procedimientos de postulación y selección.
+En ejercicio de las atribuciones y funciones previstas en el artículo 85 Nº 5 de la ley Nº 19.518, el Director Nacional del Sence dictará una o más resoluciones de carácter general fijando los procedimientos de postulación y de selección de los benefíciarios del Programa u otros aspectos que resulten pertinentes para la ejecución del mismo.

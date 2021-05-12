@@ -1,5 +1,17 @@
-Artículo quinto.- Mecanismo de selección de los ejecutores de "el Programa".
-La ejecución de este programa podrá realizarse por medio de las personas jurídicas que, de acuerdo con el artículo 12 de la ley Nº 19.518, pueden ser Organismos Técnicos de Capacitación, sin que sea necesario que las universidades, institutos profesionales y centros de formación técnica se registren en los términos establecidos en los artículos 19 y 21 de la ley indicada.
-Igualmente, se podrá ejecutar el programa por medio de los establecimientos de educación media técnico-profesional cuyo administrador o sostenedor sea privado o público; las fundaciones y corporaciones que atiendan preferentemente a personas con discapacidad y personas vulnerables, asimismo, por las personas jurídicas establecidas en el artículo 46, letra e) de la ley 19.518 y demás entidades públicas o privadas que establezca la Ley de Presupuestos del año correspondiente.
-La transferencia de recursos a los organismos ejecutores podrá realizarse por el Servicio Nacional de Capacitación y Empleo, según este así lo determine, en conformidad a lo dispuesto en la ley Nº 19.886 y su Reglamento, o a través de otra clase de concursos públicos, o por transferencias a entidades públicas.
-El SENCE mediante instrucciones de carácter general y obligatorio impartidas por su Director Nacional, podrá determinar la forma y oportunidad en que se transferirán los montos correspondientes a la ejecución de los cursos de capacitación en oficios.
+Artículo quinto.- Línea personas en situación de discapacidad o personas afectadas en su condición física o mental.
+Esta línea tiene como propósito favorecer la inclusión en el mercado laboral de personas en situación de discapacidad o de personas afectadas en su condición física o mental.
+i. Personas en situación de discapacidad.
+Son aquellas definidas en el artículo 5º de la ley Nº 20.422 que "Establece normas sobre igualdad de oportunidades e inclusión social de personas con discapacidad".
+Podrán postular a esta línea personas:
+1.- Desde los 16 años, y
+2.- Que acrediten la condición de discapacidad a través de alguno de los siguientes documentos:
+a) Credencial de inscripción en el Registro Nacional de Discapacidad del Servicio de Registro Civil e Identificación.
+b) Copia de la resolución de discapacidad emitida por la Comisión de Medicina Preventiva (Compin).
+c) Certificado de inscripción de discapacidad emitido por el Servicio de Registro Civil e Identificación.
+ii. Personas afectadas en su condición física o mental.
+Son aquellas que, a consecuencia de una enfermedad o debilitamiento de sus fuerzas físicas o intelectuales, por un periodo temporal o permanente ven impedida o restringida su participación plena y efectiva en la sociedad.
+Podrán postular a esta línea personas:
+1.- Desde los 16 años, y
+2.- Que acrediten su condición a través de alguno de los siguientes documentos:
+a) Presentación del pago de la pensión de invalidez.
+b) informe de un médico que dé cuenta de las afecciones físicas o intelectuales que padece el postulante.
