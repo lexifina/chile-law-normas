@@ -1,1 +1,0 @@
-Uno: Individualízase como sujetos pasivos de lobby o gestiones de intereses particulares, al tenor de lo dispuesto en el artículo 3º de la ley Nº 20.370 y en el artículo 5º del decreto supremo Nº 71, de 2014, a los siguientes funcionarios del Fondo Nacional de Salud, en el desempeño de sus respectivos cargos:
