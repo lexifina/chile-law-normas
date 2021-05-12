@@ -404,7 +404,7 @@ VER DIARIO OFICIAL DE 17.11.2001; PAGINA 16.
 En esta franja no se permitirá ningún otro tipo de uso, sólo se aceptará la vegetación arbustiva y arbórea existente, cuya altura no supere los 4.00 m. Se prohíbe expresamente actividades extractivas y procesamiento de áridos u otros elementos no metálicos.
 Sin perjuicio de las normas establecidas en la presente Artículo, en las zonas H3 y EH4 se podrán emplazar conjuntos de viviendas sociales asignadas a grupos organizados y que cuenten con subsidio habitacional, en terrenos de hasta 200 m2 de superficie,
 ÁREAS DE RIESGO
-El uso del área urbana se encuentra restringido en las áreas de riesgo geográficamente determinadas en el plano código PRCT-MOD2015 y son las siguientes:
+El uso del área urbana se encuentra restringido en las áreas de riesgo geográficamente determinadas en el plano código PRCT-MOD2015 y son las siguiente s:
 .
 Las normas urbanísticas aplicables a los proyectos localizados en estas áreas que cumplan los requisitos establecidos en el inciso quinto del artículo 2.1.17 de la Ordenanza General de Urbanismo y Construcciones, serán las correspondientes a la zona donde se emplaza el proyecto según los planos que las grafican.
 NOTA:
