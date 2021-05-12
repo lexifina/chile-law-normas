@@ -1,0 +1,2 @@
+"Artículo único. Declárase feriado obligatorio e irrenunciable para todos los dependientes del comercio los días 15 y 16 de mayo de 2021, con excepción de los dependientes de expendio de combustibles, farmacias de urgencia y de las farmacias que deban cumplir turnos fijados por la autoridad sanitaria.
+Las sanciones establecidas en el inciso tercero del artículo 2º de la ley Nº 19.973 serán aplicables a quienes infrinjan lo establecido en este artículo.".
