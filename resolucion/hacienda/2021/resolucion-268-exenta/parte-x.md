@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
+Orden de subrogación Nº 1, Marcelo Javier Mancilla Gallardo, RUN Nº 12.309.177-9, a contar del 22 de diciembre de 2020, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
+Orden de subrogación Nº 2, Rodrigo Marcelo Gómez Prussing, RUN Nº 9.311.124-9, a contar del 22 de diciembre de 2020, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
+Orden de subrogación Nº 3, Natalia Alejandra Ramos Alvarado, RUN Nº 15.311.883-3, a contar del 22 de diciembre de 2020, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
