@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
-Orden de subrogación N° 1, Marcelo Ramón Cárdenas Catalán, RUN N°13.593.338-4 a contar del 1° de abril de 2019, quien se desempeña como Profesional grado 7° de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica Categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
-Orden de subrogación N° 2, Rodrigo Marcelo Gómez Prussing, RUN N° 9.311.124-9 a contar del 1° de abril de 2019, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría no aplica categoría, especialidad de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Lagos.
-Orden de subrogación N° 3, Natalia Alejandra Ramos Alvarado, RUN N° 15.311.883-3 a contar del 1° de abril de 2019, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
