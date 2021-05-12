@@ -1,0 +1,1 @@
+Dos: Los funcionarios individualizados precedentemente deberán dar cumplimiento a los deberes contenidos en la ley N°20.730, así como en su reglamento y en las demás disposiciones que se dicten sobre la materia.
