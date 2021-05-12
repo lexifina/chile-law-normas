@@ -1,0 +1,1 @@
+Tres: En caso de que alguno de los cargos indicados en el numeral anterior sea desempeñado por otro funcionario en calidad de subrogante, suplente, u otra, este último tendrá la calidad de sujeto pasivo y estará sometido a las normas de la ley N° 20.730 y su Reglamento.
