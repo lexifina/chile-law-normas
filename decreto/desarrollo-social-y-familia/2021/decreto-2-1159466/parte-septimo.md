@@ -1,0 +1,1 @@
+Séptimo: Establézcase que el apoyo administrativo y los gastos que se originen con ocasión de las labores del Panel serán proporcionados y financiados, según corresponda, por el Ministerio de Desarrollo Social y Familia, a través de la Subsecretaría de Evaluación Social.

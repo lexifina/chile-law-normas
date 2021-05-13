@@ -1,0 +1,1 @@
+Cuarto: Establézcase que las personas designadas desempeñarán sus funciones ad honorem, a título personal, sin comprometer a las instituciones, órganos o entidades de las que formen parte y en caso de ausencia o impedimento para el ejercicio de sus funciones, no podrán ser reemplazadas salvo expresa designación por medio de la dictación del acto administrativo correspondiente.
