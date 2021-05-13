@@ -1,0 +1,3 @@
+1.- Modifíquese la resolución exenta Nº 379, de 8 de abril de 2021 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Coquimbo, en el sentido de reemplazar el recuadro inserto en el Resuelvo Nº 1, por el siguiente:
+2.- En lo no modificado se mantienen íntegramente vigente las demás disposiciones contenidas en la resolución exenta Nº 379, de 8 de abril de 2021, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Coquimbo.
+3.- Notifíquese la presente al Jefe de la Defensa Nacional de la Región de Coquimbo, para que se adopten las medidas contenidas en el Plan de Contingencia y Medidas de Descongestionamiento Vial para la Avenida del Mar.
