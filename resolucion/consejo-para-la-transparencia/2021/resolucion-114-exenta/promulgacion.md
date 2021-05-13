@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y en el sitio electrónico de Transparencia Activa del Consejo para la Transparencia, en las secciones "Actos y documentos publicados en Diario Oficial" y "Actos y resoluciones con efectos sobre terceras personas", y archívese.- David Ibaceta Medina, Director General (S), Consejo para la Transparencia.
