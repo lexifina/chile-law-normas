@@ -1,0 +1,3 @@
+1.- Declárase abierto un período de información previa tendiente a que los titulares de licencias transables de pesca clase A aporten los antecedentes tendientes a acreditar la existencia y aplicación a su respecto los supuestos contemplados en el artículo 100 de la ley N° 18.045, de Mercado de Valores.
+2.- La documentación respectiva deberá ser presentada en la Subsecretaría de Pesca y Acuicultura hasta el 31 de mayo de 2021.
+3.- En contra de la presente resolución podrá interponerse el recurso de aclaración previsto en el artículo 62 de la ley N° 19.880, sin perjuicio de las demás acciones y recursos que procedan de conformidad con la normativa vigente.
