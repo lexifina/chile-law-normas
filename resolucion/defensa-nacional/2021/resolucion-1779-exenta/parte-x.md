@@ -1,0 +1,1 @@
+Rectifíquese en el numeral 3.- de la Transcripción del decreto supremo Nº 305 del Ministerio de Defensa Nacional, de fecha 20 de octubre de 2020 , publicada en el Diario Oficial Nº 42.878, de fecha 11.FEB.2021, quedando dicho numeral de la Transcripción como sigue: 3.- Créase, a contar del 01.Ene.2021, la Dirección de Planificación de Informaciones del Ejército (Dipline).
