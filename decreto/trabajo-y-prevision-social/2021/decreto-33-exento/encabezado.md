@@ -1,0 +1,5 @@
+MODIFICA EL REGLAMENTO PARTICULAR QUE CREA EL SERVICIO DE BIENESTAR DE LA SUPERINTENDENCIA DE SALUD, APROBADO POR DS 22, DE 2007, Y MODIFICADO POR EL DECRETO N° 413 EXENTO, DE 2017, AMBOS DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 33 exento.- Santiago, 23 de febrero de 2021.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley N° 11.764; en el artículo 24 de la ley N°16.395; en el artículo único de la ley N°17.538; en el DS N° 28, de 1994, y el DS N° 22, de 2007, ambos del Ministerio del Trabajo y Previsión Social; lo establecido en la resolución N° 7, de 2019, de la Contraloría General de la República; en el DS N° 544, de 2019 del Ministerio del Interior y Seguridad Pública, que nombra a la Ministra del Trabajo y Previsión Social; en el DS N° 271, de 2020, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Salud; en el DS N° 56, de 2019, del Ministerio del Trabajo y Previsión Social; y lo informado por la Superintendencia de Seguridad Social y en la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
