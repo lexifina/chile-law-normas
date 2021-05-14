@@ -1,0 +1,7 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División de Infraestructura y Regulación
+Cursa con alcances el decreto Nº 5, de 2021, del Ministerio de Transportes y Telecomunicaciones
+Nº E101034/2021.- Santiago, 30 de abril de 2021.
+La Contraloría General ha dado curso al documento del rubro, que otorga concesión de servicio público de transmisión de datos a la sociedad YBS Telecomunicaciones SpA, y deja sin efecto el decreto Nº 125, de 2020, sobre la misma materia, pero cumple con hacer presente que, en lo sucesivo, esa Secretaría de Estado deberá dar oportuno cumplimiento a la exigencia de solicitar informe al Comité de Telecomunicaciones de las Fuerzas Armadas -contemplada en el artículo 17 de la Ley N° 18.168, General de Telecomunicaciones- y emitir el acto administrativo pertinente sólo una vez recibido dicho informe o vencido el plazo para evacuarlo, tal como ya se ha señalado a ese Ministerio en los oficios Nºs. 77.332, de 2010, 2.456, de 2011, y 6.685, de 2020, de este origen.
+Además, cumple con señalar que el decreto en examen adolece de un error formal en el orden correlativo de sus numerales, lo que deberá evitarse en lo sucesivo, y que, de acuerdo con los antecedentes tenidos a la vista, la respectiva solicitud de concesión fue complementada por el ingreso Subtel Nº 166.334, de fecha 2 de julio de 2020.
+Por orden del Contralor General de la República.- Saluda atentamente a Ud., Juan Carlos Lillo Valenzuela, Subjefe de División.
