@@ -1,0 +1,20 @@
+APRUEBA REGLAMENTO DEL CONSEJO DE LA SOCIEDAD CIVIL DE LA DIRECCIÓN DEL TRABAJO
+Núm. 591 exenta.- Santiago, 10 de mayo de 2021.
+Vistos:
+1. Lo dispuesto en los artículos 6, 7 y 8 de la Constitución Política del Estado;
+2. El decreto con fuerza de ley N° 1-19.653, del 17 de noviembre de 2001, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado;
+3. La Ley N° 20.500 , sobre Asociaciones y Participación Ciudadana en la Gestión Pública;
+4. La Ley N° 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los actos de la Administración del Estado;
+5. La Ley N° 20.285, sobre Acceso a la Información Pública;
+6. La resolución N° 7, del 26 de marzo de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón;
+7. El Instructivo Presidencial N° 7, de fecha 6 de agosto del año 2014, referido a la Participación Ciudadana en la Gestión Pública;
+8. La resolución exenta N° 1.626, del 8 de agosto de 2019, de la Dirección del Trabajo, que Aprueba la Norma General de Participación Ciudadana de la Dirección del Trabajo;
+9. La resolución exenta N° 2.032, del 11 de septiembre de 2019, de la Dirección del Trabajo, que Aprueba Reglamento del Consejo de la Sociedad Civil de la Dirección del Trabajo.
+Considerando:
+1. Que con fecha 16 de febrero del año 2011 se publicó en el Diario Oficial el texto de la Ley N° 20.500, sobre Asociaciones y Participación Ciudadana en la Gestión Pública, la cual modificó el decreto con fuerza de ley N° 1-19.653, del 17 de noviembre de 2001, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, incorporando un nuevo Título IV, en el que se establece que el Estado reconoce a las personas el derecho de participar en sus políticas, planes, programas y acciones, obligando a los órganos de la Administración del Estado a establecer las distintas modalidades formales y específicas de participación que tendrán las personas y organizaciones en el ámbito de su competencia.
+2. Que el artículo 74 del decreto con fuerza de ley N° 1-19.653, del 17 de noviembre de 2001, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, establece que "Los órganos de la Administración del Estado deberán establecer Consejos de la Sociedad Civil, de carácter consultivo, que estarán conformados de manera diversa, representativa y pluralista por integrantes de asociaciones sin fines de lucro que tengan relación con la competencia del órgano respectivo".
+3. Que mediante el Instructivo Presidencial N° 7, de fecha 6 de agosto de 2014, se ha señalado la necesidad de poner al día los lineamientos gubernamentales sobre la materia y comprometer coordinadamente a los órganos de la administración del Estado en la implementación de acciones de articulación con la sociedad civil y sus organizaciones.
+4. Que la Dirección del Trabajo entiende la Participación Ciudadana como un proceso de cooperación, mediante el cual el Estado y la ciudadanía identifican y deliberan conjuntamente acerca de problemas públicos y sus soluciones con metodologías y herramientas que fomentan la creación de espacios de reflexión y diálogo colectivo, encaminados a la incorporación activa de la ciudadanía en el diseño y elaboración de las decisiones públicas.
+5. Que la Dirección del Trabajo debe establecer formalmente los mecanismos de Participación Ciudadana que tendrán las personas y organizaciones en el ámbito de su competencia.
+6. Que el siguiente Reglamento fija las normas generales para la conformación, elección y funcionamiento del Consejo de la Sociedad Civil de la Dirección del Trabajo.
+Resuelvo:
