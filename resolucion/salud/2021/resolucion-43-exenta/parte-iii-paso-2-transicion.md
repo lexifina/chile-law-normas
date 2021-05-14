@@ -14,6 +14,8 @@ b. No se podrán sumar los aforos de espacios abiertos y cerrados.
 c. Deberá utilizarse mascarilla de forma permanente.
 d. Solo se permite el consumo de alimentos si la actividad se realiza en un lugar abierto y con un aforo máximo de 10 personas.
 e. Sin perjuicio de lo dispuesto en la letra a., el aforo total no podrá exceder de 1 personas por cada 8 metros cuadrados de la superficie útil destinada al público.
+Sin perjuicio de lo dispuesto precedentemente, se permite la realización de cultos religiosos organizados por una Iglesia, Culto u Organización Religiosa debidamente reconocida por el Estado de Chile, utilizando el permiso de desplazamiento, cuando corresponda, de acuerdo al Instructivo. Esta autorización aplica incluso los días sábados, domingos y festivos.
+El aforo máximo para lo dispuesto en el párrafo anterior y para los matrimonios, acuerdos de unión civil y funerales no podrá exceder las 20 personas en espacios cerrados o 40 personas en espacios abiertos. Con todo, el aforo total no podrá ser mayor a 1 persona por cada 8 metros cuadrados de superficie útil.
 65. De los eventos con público en que los asistentes no tienen ubicación fija. Se prohíben los eventos con público, públicos y particulares, en que los asistentes no tengan ubicación fija.
 66. De las actividades deportivas. Se autorizan las actividades deportivas solo en lugares abiertos en lugares públicos y privados.
 Las actividades señaladas en este numeral no podrán contar con público.
