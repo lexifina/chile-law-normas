@@ -81,15 +81,15 @@ REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Amengual Escobar
-Nombre Patricio
-RUN 10.534.643-3
+Apellidos Cuéllar Loyola
+Nombre Luis Felipe
+RUN 11.565.532-9
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Marinkovic Vásquez
-Nombre Milko
-RUN 12.232.463-K
+Apellidos Labra Salazar
+Nombre Iván Alejandro
+RUN 11.840.950-7.
 REGIÓN DEL MAULE
 TITULAR
 Institución Ejército
