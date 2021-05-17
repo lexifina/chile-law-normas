@@ -1,0 +1,6 @@
+SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL DS N° 1 (V. Y U.), DE 2011
+LLAMADO EN CONDICIONES ESPECIALES COMUNA DE OSORNO
+Resolución N° 136, de 2021
+Región de Los Lagos
+TRAMO 2
+Modalidad Adquisición Construcción en Sitio Propio
