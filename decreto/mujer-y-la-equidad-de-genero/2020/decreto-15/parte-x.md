@@ -1,0 +1,4 @@
+1° Nómbrase a contar del día 21 de octubre de 2020, a doña María Carolina Lagos Jofré, cédula de identidad N°12.628.019-K, ingeniera civil industrial, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de La Araucanía, directivo, grado 5° de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+2° Déjase constancia que, por razones de buen servicio, doña María Carolina Lagos Jofré asumirá sus funciones con esta misma fecha sin esperar la total tramitación del presente decreto.
+3° Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Ministerio de la Mujer y la Equidad de Género.
