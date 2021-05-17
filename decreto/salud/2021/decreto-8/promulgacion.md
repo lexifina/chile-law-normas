@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Enrique Paris Mancilla, Ministro de Salud.- Rodrigo Cerda Norambuena, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto Nº 8 - 5 de mayo de 2021.- Por orden de la Subsecretaria de Salud Pública, saluda atentamente a Ud., Jorge Hübner Garretón, Jefe División Jurídica, Ministerio de Salud.
