@@ -1,0 +1,2 @@
+Mediante resolución exenta N° 1.170, de 10 de mayo de 2021, del Director Nacional de Aduanas, se regula la Subasta Electrónica del Servicio Nacional de Aduanas, en aplicación de lo dispuesto en el artículo 137 de la Ordenanza de Aduanas , sustituyendo la resolución exenta N° 3.361, del 19 de noviembre de 2020 .
+El texto íntegro de esta resolución se encuentra publicado en el sitio web del Servicio Nacional de Aduanas (www.aduana.cl).
