@@ -1,0 +1,6 @@
+1. Apruébese Nómina de Postulantes Seleccionados, de llamado especial para el otorgamiento de Subsidios Habitacionales regulados por DS N° 1 (V. y U.), de 2011, Tramo 2, Construcción en Sitio Propio, para la provincia y comuna de Osorno, de la Región de Los Lagos, efectuado por medio de Res. Ex. N° 136, de fecha 15.03.2021 .
+2. La nómina referida precedentemente, se acompaña en formato PDF y que, debidamente suscrita por Ministro de Fe de esta Secretaría, forma parte integrante de la presente resolución.
+3. Fíjese el número de postulantes seleccionados, de acuerdo a la siguiente tabla:
+4. Impútese el monto total de 42.000 Unidades de Fomento asignados para este llamado especial, a los recursos autorizados a la Región de los Lagos para el año 2021, para el DS N° 1 (V. y U.), de 2011, que aprueba Reglamento del Sistema Integrado de Subsidio Habitacional y sus respectivas modificaciones.
+5. Publíquese un extracto de la presente resolución en el Diario Oficial, por parte de la Seremi Minvu, Región de Los Lagos. En tanto, Serviu, mediante un aviso en al menos un periódico de circulación regional, deberá poner en conocimiento de los postulantes la nómina de beneficiarios seleccionados, conforme al artículo 27 del DS N° 255 (V. y U.), de 2006.
+6. Infórmese a la División de Política Habitacional del Ministerio de Vivienda y Urbanismo.
