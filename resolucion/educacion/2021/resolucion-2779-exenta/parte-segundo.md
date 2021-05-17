@@ -1,0 +1,1 @@
+Artículo segundo: Asimismo, déjase constancia que el porcentaje de recursos a entregar durante el primer semestre del año 2021, de acuerdo con lo consignado en el inciso segundo de la glosa 12, será de un 30% del total de recursos contemplados en la Ley de Presupuestos del año 2021 para la asignación "Aporte para Fomento de Investigación".
