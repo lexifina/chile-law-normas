@@ -1,0 +1,4 @@
+I. Aprueba Normativa Técnica para la Determinación u Obtención de la Huella Genética en Materia Forense bajo la ley Nº 19.970 y su Reglamento, cuyo texto se adjunta al presente acto administrativo y forma parte integral del mismo.
+II. Déjese sin efecto todas aquellas directrices o resoluciones contrarias a la normativa técnica que se aprueba a través del presente acto.
+III. Publíquese el presente acto administrativo, conforme lo prescribe la letra "b" del artículo 48 de la ley Nº 19.880, que Establece Bases de Procedimientos que Rigen los Actos de los Órganos de la Administración del Estado.
+IV. Difúndase el texto sobre Normativa Técnica sancionado, poniéndose a disposición de la comunidad, por parte de la Subdirección Médica y, a través del sitio electrónico de Gobierno Transparente del Servicio Médico Legal.
