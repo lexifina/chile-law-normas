@@ -1,0 +1,1 @@
+Artículo 5º bis. - El Ministerio de Transportes y Telecomunicaciones, previa consulta al Servicio de Registro Civil e Identificación, podrá disponer que, en las placas patentes únicas, se incorporen elementos adicionales de seguridad, que disminuyan el riesgo de falsificación o adulteración.
