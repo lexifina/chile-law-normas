@@ -1,0 +1,6 @@
+# Resolución 2779 EXENTA de 2021, Ministerio de Educación: ESTIMACIÓN DE RECURSOS A TRANSFERIR DURANTE EL PRIMER SEMESTRE DE 2021, A LAS UNIVERSIDADES QUE NO SE ENCUENTREN INCLUIDAS EN EL ARTÍCULO 1º DEL D.F.L. Nº 4, DE 1981, MINISTERIO DE EDUCACIÓN, QUE PARTICIPEN DEL FINANCIAMIENTO INSTITUCIONAL PARA LA GRATUIDAD DE UNIVERSIDADES Y SEÑALA PORCENTAJE DE RECURSOS A ENTREGAR, EN VIRTUD DE LA GLOSA 12 DEL PROGRAMA 09.90.03 DE LA LEY 21.289 DE PRESUPUESTOS DEL SECTOR PÚBLICO PARA EL AÑO 2021, EN EL MARCO DE LA ASIGNACIÓN APORTE PARA FOMENTO DE INVESTIGACIÓN
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1159585&idVersion=2021-05-17>
+- Date: 2021-05-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de mayo de 2021 (2021-05-17); publicada en el Diario Oficial el 17 de mayo de 2021, promulgada el 11 de mayo de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
