@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Julio Pertuzé Salas, Ministro de Economía, Fomento y Turismo (S).- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Álvaro Pillado Irribarra, Ministro de Bienes Nacionales (S).
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
