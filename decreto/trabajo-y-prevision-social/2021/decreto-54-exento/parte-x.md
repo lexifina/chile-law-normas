@@ -1,0 +1,2 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar Los Héroes y su texto refundido, acordado por su H. Directorio en Sesión Ordinaria N° 839, de fecha 29 de diciembre de 2020, reducida a escritura pública con fecha 13 de enero de 2021, ante Notario Público Titular de la Segunda Notaría de Santiago, don Francisco Javier Leiva Carvajal, en Repertorios N° 4984-2021.
+Comuníquese y publíquese.- Por orden del Presidente de la República, María José Zaldívar Larraín, Ministra del Trabajo y Previsión Social.
