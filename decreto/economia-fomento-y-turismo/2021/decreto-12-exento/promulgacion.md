@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Felipe Ward Edwards, Ministro de Vivienda y Urbanismo.- María Emilia Undurraga Marimón, Ministra de Agricultura.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
