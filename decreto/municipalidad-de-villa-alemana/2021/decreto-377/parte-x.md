@@ -1,0 +1,1 @@
+1. Declárese "Propiedad Abandonada" el sitio ubicado en calle Asunción N°739, de propiedad de doña Laura Adriana Hoz Romo, de conformidad a lo dispuesto en el Artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones y lo informado por el Director de Obras Municipales, mediante oficio N° 238 del 15 de febrero de 2021.
