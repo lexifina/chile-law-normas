@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Enrique Paris Mancilla, Ministro de Salud.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Ignacio Briones Rojas, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto Nº 25 - 27 de noviembre 2020.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe División Jurídica, Ministerio de Salud.
