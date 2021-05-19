@@ -1,0 +1,2 @@
+Por decreto exento N° 202100068, de 11 de mayo de 2021, de este Ministerio, nómbrase como integrante del Consejo de Investigación Pesquera y de Acuicultura, nominado por los presidentes de los Comités Científicos Técnicos de Acuicultura, a don Luis Filún Villablanca, RUT N° 10.004.899-K.
+El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
