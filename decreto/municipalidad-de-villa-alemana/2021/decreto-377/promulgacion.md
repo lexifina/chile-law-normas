@@ -1,0 +1,1 @@
+Anótese, comuníquese, notifíquese y archívese.- Francisca Navarro Moyano, Administradora Municipal (por "Orden del Alcalde", según D.A. N° 569 del 17/03/2020).- Sergio Castro Quiroz, Secretario Municipal (S).
