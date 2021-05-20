@@ -1,0 +1,1 @@
+Primero: Rectifícase la resolución exenta Nº 22, de 2021 , de la Subsecretaría de Servicios Sociales, en el sentido de reemplazar, en el resuelvo segundo de esta, la expresión "$29.682 (veintinueve mil seiscientos ochenta y dos pesos)" por "$29.692 (veintinueve mil seiscientos noventa y dos pesos)".
