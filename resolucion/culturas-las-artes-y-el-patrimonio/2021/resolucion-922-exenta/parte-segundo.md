@@ -1,0 +1,1 @@
+Artículo segundo: Formalízase la designación, como integrante del Consejo del Arte y la Industria Audiovisual, a don Pablo Sierralta Ferrer, cédula de identidad N° 11.610.200-5, en conformidad con lo dispuesto en el artículo 5° letra e) de la ley N° 19.981, sobre Fomento Audiovisual, quien fue designado como representante del Consejo Nacional de Televisión.
