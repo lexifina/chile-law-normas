@@ -1,0 +1,1 @@
+1. Prorrógase la vigencia de la resolución N° 3.905 de 2019 , que reconoce al Centro de Producción Fundation Plant Services (FPS), para exportar estacas de vid (Vitis spp.) sin enraizar, con destino a Chile, por dos años a partir del 25 de mayo de 2021, sin el requerimiento de cuarentena de posentrada.
