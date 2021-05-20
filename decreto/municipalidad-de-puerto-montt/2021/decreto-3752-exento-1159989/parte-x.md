@@ -1,0 +1,5 @@
+1.- Postérganse, por el plazo de 9 meses, el otorgamiento de permisos de subdivisión, loteo o urbanización predial y de construcciones en los 4 polígonos que se detallan a continuación, para todos aquellos permisos que no sean instalaciones y edificaciones destinadas a Áreas Verdes o Parques incluidos sus usos complementarios de acuerdo al Art N° 2.1.30 y Art. 2.1.31 de la OGUC.
+2.- Mediante los planos PRC-PP-2021-a, PRC-PP-2021-b, PRC-PP-2021-c y PRC-PP-2021-d que grafican los polígonos antes indicados, se informará a los interesados en la Dirección de Obras Municipales.
+3.- La postergación señalada en el punto 1 regirá desde la fecha de publicación del presente decreto en el Diario Oficial.
+4.- Publíquese el presente decreto en el Diario Oficial de la República, una síntesis en el diario de mayor circulación de la comuna y remítase copia a la Dirección de Obras Municipales y a la Seremi Minvu, Región de Los Lagos.
+5.- Publíquese el presente decreto y los planos indicados en el punto 2 anterior en el sitio web de la Municipalidad de Puerto Montt.
