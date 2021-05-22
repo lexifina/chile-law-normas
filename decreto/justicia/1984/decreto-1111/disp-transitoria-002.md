@@ -1,1 +1,0 @@
-Artículo Segundo Transitorio. El presente Decreto entrará en vigencia el día de su publicación. No obstante, la exigencia contenida en el nuevo inciso tercero del artículo 4º, que se incorpora en la letra a) del presente decreto, sólo podrá requerirse respecto de las inscripciones que se soliciten a contar del 1º de marzo de 2004.
