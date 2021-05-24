@@ -1,0 +1,3 @@
+1º.- Compleméntase el programa de expropiación de los inmuebles necesarios para ejecutar el proyecto "Mejoramiento Par Vial Collao / General Novoa", Código BIP Nº 30112465-0, en la comuna de Concepción, Región del Biobío, aprobado mediante decreto exento Nº 17 (V. y U.) de 2019 , en el sentido de incorporar el siguiente inmueble:
+2º.- Atendida la incorporación de la superficie del inmueble individualizado anteriormente, modifíquese la superficie aproximada total a expropiar señalada en el Nº 1 del decreto exento Nº 17 (V. y U.) de 2019, por la de 34.763,47 m².
+3º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la Provincia de Concepción, si lo hubiere.
