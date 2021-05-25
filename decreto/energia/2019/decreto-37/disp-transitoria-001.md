@@ -1,0 +1,1 @@
+Artículo primero transitorio. Para efectos de lo señalado en el Artículo 14.- del reglamento aprobado en el artículo primero del presente decreto, la Comisión deberá actualizar y publicar la norma técnica que corresponda dentro de los dos años siguientes a la publicación en el Diario Oficial del presente decreto.
