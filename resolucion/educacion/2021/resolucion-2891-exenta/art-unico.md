@@ -1,0 +1,1 @@
+Artículo único: Establézcase el calendario del período ordinario y extraordinario de inscripción para la rendición de las pruebas de transición a la educación superior, correspondientes al proceso de admisión 2022, según se indica a continuación:
