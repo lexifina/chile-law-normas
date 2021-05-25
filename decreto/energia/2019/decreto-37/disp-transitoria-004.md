@@ -1,0 +1,1 @@
+Artículo cuarto transitorio. Las Obras Nuevas y Obras de Ampliación que no hayan sido adjudicadas ni se encuentren en un proceso de licitación en curso a la fecha de publicación del presente decreto, se regirán por los términos y condiciones establecidos en el reglamento aprobado en el artículo primero del presente decreto.
