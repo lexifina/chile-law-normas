@@ -2,9 +2,10 @@ IV. Paso 3: Preparación
 72. De las medidas. Las localidades que estén en "Paso 3: Preparación", no estarán sujetas a cuarentenas. A dichas localidades se les aplicarán las medidas dispuestas en el Capítulo I de esta resolución, con las modificaciones que se señalan en los numerales siguientes.
 73. Eliminado.
 74. Del traslado interregional. Prohíbanse los traslados interregionales hacia localidades que se encuentren en "Paso 2: Transición" o "Paso 1: Cuarentena".
-Exceptúanse de la medida de este numeral a las personas mayores de 65 años y los enfermos crónicos. Sin perjuicio de lo anterior, en caso que estas personas decidan permanecer en un lugar distinto a su domicilio particular habitual, deberán estar en cuarentena por un tiempo indefinido.
+Exceptúanse de la medida de este numeral a las personas mayores de 65 años y los enfermos crónicos.
 Del mismo modo, exceptúanse de esta medida aquellas personas que deben cumplir sus obligaciones laborales en una localidad distinta de su residencia habitual y cuentan con el permiso correspondiente del Instructivo para permisos de desplazamiento del que trata el oficio ordinario Nº 9.285, de 26 de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
 Asimismo, se exceptúan de la prohibición de traslado interregional aquellas personas que cuenten con un permiso para dichos efectos, según lo dispuesto en el oficio ordinario Nº 9.285, de 26 de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace.
+Exceptúase de lo dispuesto en este numeral, solo respecto a los traslados a comunas en "Paso 2: Transición" aquellas personas que sean titulares de un Pase de Movilidad habilitado. Asimismo, los menores de edad no considerados en el proceso de vacunación, podrán exceptuarse de lo dispuesto en este numeral en compañía de su padre, madre o tutor, que sea Pase de Movilidad habilitado.
 75. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación adecuada y permanente, sujeto a las siguientes reglas:
 a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidas desde sus bordes.
