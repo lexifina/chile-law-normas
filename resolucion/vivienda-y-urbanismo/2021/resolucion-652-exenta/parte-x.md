@@ -1,0 +1,3 @@
+1. Modifíquese la resolución exenta N° 224 (V. y U.), de fecha 24 de febrero de 2021 , en el sentido de reemplazar el actual Resuelvo 12 por el siguiente:
+"12. Todos los documentos que presenten los grupos que participen del presente llamado, que requieran el visto bueno del grupo organizado o que deban ser suscritos por la organización, deberán contar con la firma de todos los integrantes de la misma, sea de manera presencial o aprobados por los medios electrónicos que el Serviu señale.".
+2. Establécese que la resolución exenta N° 224 (V. y U.), de 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
