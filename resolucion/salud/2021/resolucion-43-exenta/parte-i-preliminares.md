@@ -8,6 +8,7 @@ Paso 4: Apertura Inicial
 Paso 5: Apertura Avanzada.
 46. Desplazamiento en cuarentena. Para el desplazamiento de personas desde y hacia localidades que se encuentren en cuarentena y dentro de ellas, se estará a lo dispuesto en el Instructivo para Permisos de Desplazamiento del que trata el oficio ordinario Nº 9.285, de 26 de abril de 2021, del Ministerio del Interior y Seguridad Pública, o aquel que lo reemplace. Lo mismo regirá para el desplazamiento de personas desde y hacia localidades que se encuentren en Transición y dentro de ellas, los días sábados, domingos y festivos.
 Dicho instructivo contempla, además, las formas y condiciones para la obtención de los permisos de desplazamiento por parte de las personas exceptuadas del cumplimiento de la medida de aislamiento o cuarentena.
+Podrán desplazarse libremente, sin necesidad de permiso de desplazamiento, quienes sean titulares de un Pase de Movilidad habilitado. Asimismo, los menores de edad no considerados en el proceso de vacunación, podrán desplazarse libremente en compañía de su padre, madre o tutor, que sea titular de un Pase de Movilidad habilitado.
 47. Definiciones. Para efectos de este capítulo, se entenderá por:
 a. Espacio abierto o aire libre: aquel que no tiene techo o aquel que, teniendo techo, cuenta con más del 50% de su perímetro sin muros. No se considerará techo aquella estructura que permita la circulación de aire a través de ella.
 b. Espacio cerrado: aquel que tiene techo y más del 50% de su perímetro con muros.
