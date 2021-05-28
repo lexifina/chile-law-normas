@@ -1,2 +1,0 @@
-Anótese, comuníquese, y publíquese.- Por orden del Presidente de la República, Karla Rubilar Barahona, Ministra Secretaria General de Gobierno.- María José Zaldívar Larraín, Ministra Trabajo y Previsión Social.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- María Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
-Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
