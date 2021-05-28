@@ -1,0 +1,2 @@
+Por resolución exenta número 226, de fecha 13 de mayo de 2021, de este Servicio, se dispuso la medida de recolección, captura, eliminación y destrucción de la especie Saccharina japónica, presente en la Concesión de Acuicultura 102808, de titularidad de Acuícola Caicaen S.A.
+El texto íntegro de la resolución indicada y su respectivo informe técnico, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.-
