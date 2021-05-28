@@ -1,0 +1,1 @@
+Por resolución exenta N°1.511, de 18 de mayo de 2021, de esta Subsecretaría, establece metodología que señala, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
