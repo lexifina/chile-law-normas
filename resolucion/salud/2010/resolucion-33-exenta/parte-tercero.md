@@ -1,1 +1,0 @@
-Tercero: No se permite la presencia de residuos de rodenticida en los alimentos, tanto para los incluidos en la presente resolución, como para cualquier otro. Algunos rodenticidas y lagomorficidas son: Brodifacum, Bromadiolona y Flocoumafen
