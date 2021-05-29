@@ -1,1 +1,0 @@
-Sexto: Las infracciones a las disposiciones de la presente resolución serán sancionadas por las Secretarías Regionales Ministeriales de Salud respectivas, en conformidad con lo establecido en el libro X del Código Sanitario.
