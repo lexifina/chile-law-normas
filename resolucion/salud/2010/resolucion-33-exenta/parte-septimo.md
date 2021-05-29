@@ -1,1 +1,0 @@
-Séptimo: La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial, fecha a contar de la cual quedará sin efecto la Resolución Exenta Nº 581, de 23 de febrero de 1999, del Ministerio de Salud, y sus modificaciones.
