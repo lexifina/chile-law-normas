@@ -1,0 +1,2 @@
+3.- La presente resolución entrará en vigencia 6 meses después de su publicación en el Diario Oficial, momento en el cual quedará sin efecto la resolución exenta Nº 33, de 22 de enero de 2010, del Ministerio de Salud , y sus modificaciones.
+Se exceptúan de la regla anterior, aquellos alimentos elaborados con antelación a la publicación de esta resolución y cuyo vencimiento sea posterior al plazo de 6 meses indicado en el párrafo anterior.
