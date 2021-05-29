@@ -1,0 +1,6 @@
+1º.- Reemplázase la Norma Oficial de la República de Chile que se indica a continuación, por la que se singulariza, y apruébase esta última y declárase como Norma Oficial de la República de Chile, la que se adjunta al presente decreto y se entenderá formar parte integrante del mismo:
+NCh1079.Of2008 Arquitectura y construcción - Zonificación Climático habitacional para Chile y recomendaciones para el diseño arquitectónico, declarada Norma Oficial de la República por decreto exento Nº 778, de fecha 9 de diciembre de 2009, del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial el 14 de diciembre de 2009.
+Es reemplazada por:
+NCh1079:2019 Arquitectura y construcción - Zonificación climática y térmica para el diseño de edificaciones.
+2º.- El presente decreto se publicará en el Diario Oficial, y la norma identificada en él tendrá vigencia a partir de la fecha de dicha publicación. El texto íntegro de la norma será publicado en documento del Instituto Nacional de Normalización.
+3º.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo y a la Biblioteca Nacional.
