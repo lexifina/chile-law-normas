@@ -1,3 +1,0 @@
-Segundo: Establézcase que, sin perjuicio de lo dispuesto anteriormente, para utilizar cualquier plaguicida de uso agrícola en Chile, se requiere autorización por parte del Servicio Agrícola y Ganadero.
-Por lo tanto, no se deben encontrar residuos de plaguicidas en los alimentos de producción nacional que no cuenten con autorización del Servicio Agrícola y Ganadero.
-No se deben encontrar residuos de plaguicidas prohibidos por el Servicio Agrícola y Ganadero en los alimentos de consumo interno, tanto de producción nacional, como importados, excepto aquellos plaguicidas que tienen establecidos Límites Máximos de Residuos Extraños (LMRE), incluidos en esta normativa
