@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Facultativo de la Convención sobre la Eliminación de todas las Formas de Discriminación contra la Mujer, adoptado por la Asamblea General de las Naciones Unidas, el 6 de octubre de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
