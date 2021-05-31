@@ -1,0 +1,1 @@
+1. Certifícase, la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CB-106, para la localidad de Santiago, Región Metropolitana de Santiago, por renuncia de su titular, Corporación Radio María, RUT N° 75.973.370-3, de conformidad con lo dispuesto en el artículo 23º de la ley.
