@@ -1,0 +1,5 @@
+OTORGA PLAZO PARA EFECTUAR FAENAS DE LIMPIEZA E HIGIENE EN PROPIEDAD QUE INDICA
+Núm. 1.140 Secc. 1ª.- Las Condes, 15 de marzo de 2021.
+Vistos y teniendo presente:
+El ingreso Insp. Nº 1281/2020; la visita efectuada por profesionales del Depto. de Inspección de la Dirección de Obras a la propiedad ubicada en Las Malvas Nº 269, Rol de Avalúo 552-5, propiedad del Sr. David Cornelio Tornel Pascual, RUT: 6.924.604-4, con domicilio hoy desconocido; el Inf. DOM Nº 176, de fecha 6 de noviembre de 2020, del Director de Obras; el decreto alcaldicio Secc. 1ª Nº 2.175, de fecha 30.03.2020; el artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones; lo dispuesto en los Artículos Nº 45 inciso 3º, 48 letra c) e inciso final, y 49 de la ley 19.880; y en uso de las facultades que me confieren los Art. 56 y 63 del DFL Nº 1 del Ministerio del Interior, de fecha 9 de mayo de 2006, publicado en el Diario Oficial de 26 de julio de 2006, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
