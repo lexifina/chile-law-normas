@@ -1,0 +1,6 @@
+1.- Declárase "Propiedad Abandonada" la propiedad ubicada en Av. El Monte Nº 418, Rol de Avalúo 2456-12, perteneciente a Inmobiliaria Los Boldos, RUT 77.032.730-K, hoy con domicilio desconocido.
+2.- Lo anterior, por no haber dado cumplimiento a lo dispuesto en el decreto alcaldicio Sección 1ª Nº 3.566 de fecha 11.06.2019 , que otorgó un plazo de 30 días para que su propietario efectuara la limpieza e higiene, y las acciones requeridas para mantener en adecuadas condiciones el predio.
+3.- La Municipalidad procederá por cargo y cuenta del propietario, a ejecutar la higiene y mantención general del predio y la ejecución del cierre perimetral, sin más trámite.
+4.- Notifíquese al Servicio de Impuestos Internos, para efectos del cumplimiento de lo dispuesto en el artículo 8 de la ley Nº17.235 sobre Impuesto Territorial y de la aplicación de multa a beneficio municipal del 5% calculado sobre el avalúo fiscal, de conformidad al artículo 58 bis de la Ley de Rentas Municipales.
+5.- Notifíquese el presente decreto mediante publicación en el Diario Oficial, los días 1º o 15 de cada mes o al día siguiente, si fuese inhábil.
+6.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
