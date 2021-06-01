@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Carolina Torrealba Ruiz-Tagle, Ministra de Ciencia, Tecnología, Conocimiento e Innovación (S).- Teodoro Ribera Neumann, Ministro de Relaciones Exteriores.
+Lo que transcribo a Ud. para su conocimiento, decreto Nº 5 de fecha 29/11/2019 de CTCI.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.
