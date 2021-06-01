@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente ley entrará en vigencia el primer día del mes siguiente al de la publicación del reglamento a que se refiere el inciso final del artículo 15 incorporado por la presente ley, el cual deberá dictarse en el plazo de noventa días contado desde la publicación de esta ley.".
