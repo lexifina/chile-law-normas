@@ -1,0 +1,1 @@
+I.- Publíquese la presente resolución para que los familiares de don Andrés Nelson Ramírez Bustos, RUT 6.497.930-2, concurran al CDP Santiago 1, ubicado en Centenario 1879, Comuna de Santiago, o bien se comuniquen a los siguientes teléfonos: 227135236 - 227135275 - 227135238, de lunes a viernes, de 8.30 a 17.18 hrs.
