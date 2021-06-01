@@ -1,0 +1,1 @@
+Artículo cuarto: Impútese, el gasto que demande la presente comisión de servicio a los subtítulos 21.01.004.007 y 22.08.007, del presupuesto para el año 2019, de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
