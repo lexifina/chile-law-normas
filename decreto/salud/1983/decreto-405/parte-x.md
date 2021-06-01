@@ -1,4 +1,5 @@
 DROGAS: LISTA I
+ACETIL - N, N - DIETIL - LISERGAMIDA (ALD-52)
 DET N,N- dietiltriptamina
 DMHP 3-(1,2-dimetilheptil)-I-
 hidroxi-7,8,9,10 tetrahidro -
