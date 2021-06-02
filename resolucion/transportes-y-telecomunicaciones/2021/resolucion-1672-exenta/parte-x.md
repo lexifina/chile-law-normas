@@ -1,0 +1,3 @@
+1º.- Modifícase la resolución exenta Nº 2.679, de 19 de noviembre de 2020, del Ministerio de Transportes y Telecomunicaciones , en el sentido de reemplazar el resuelvo primero por el siguiente: "Suspéndase el plazo de 5 años establecido en el inciso segundo, del artículo decimosegundo, del decreto supremo Nº 170, de 1985, Reglamento para el Otorgamiento de Licencias de Conductor, desde el 18 de marzo de 2020 hasta el 30 de junio de 2021.".
+2º.- Comuníquese la presente resolución a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones del país.
+3º.- En lo no modificado se mantienen vigentes las demás disposiciones de la resolución exenta Nº 2.679, de 19 de noviembre de 2020, del Ministerio de Transportes y Telecomunicaciones.
