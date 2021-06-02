@@ -1,0 +1,2 @@
+1.- Desígnase Autoridad Científica de Chile en flora terrestre silvestre, para los efectos previstos en la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, CITES, al Instituto Forestal, entidad de investigación en el ámbito forestal.
+2.- Desígnase Autoridad Científica de Chile en fauna terrestre silvestre, para los efectos previstos en la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, CITES, al Sr. Juan Carlos Ortiz Zapata.
