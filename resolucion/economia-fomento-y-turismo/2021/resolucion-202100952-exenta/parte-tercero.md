@@ -1,0 +1,2 @@
+Artículo tercero: Sustitúyase el número 2 del artículo cuarto de la resolución administrativa exenta N° 1.253, de 2018, por el siguiente:
+"2. Firmar las resoluciones fundadas que acepten o rechacen la solicitud formulada por los interesados para inscribirse en el Registro Nacional de Martilleros, de conformidad con lo dispuesto en el artículo 8° de la ley N° 18.118, así como requerirles antecedentes adicionales cuando sean necesarios para su inscripción, o tenerlos por desistidos cuando omitan acompañarlos.".
