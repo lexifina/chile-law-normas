@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por el presente instrumento, continuarán rigiendo las demás disposiciones contenidas en el decreto supremo N° 267, de 2014, del Ministerio de Economía, Fomento y Turismo.
