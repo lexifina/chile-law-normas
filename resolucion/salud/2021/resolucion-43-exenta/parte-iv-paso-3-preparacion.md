@@ -39,4 +39,4 @@ c. No se podrán sumar los aforos de espacios abiertos y cerrados
 d. Se prohíbe la realización de más de un evento en el mismo lugar.
 e. Se prohíbe la realización de estos eventos en residencias particulares.
 81. Del funcionamiento de espacios abiertos y cerrados que atienden público. Se permite el funcionamiento de establecimientos cerrados que atienden público.
-Estos espacios tendrán un aforo máximo de 1 persona por cada 8 metros cuadrados del total de la superficie útil destinada a atención de público. En caso que el espacio sea menor a 8 metros cuadrados, se podrá atender como máximo una persona. Para el cálculo del aforo no se considerará las personas que trabajan en el lugar.
+Estos espacios tendrán un aforo máximo de 1 persona por cada 8 metros cuadrados del total de la superficie útil destinada a atención de público. En caso que el espacio sea menor a 8 metros cuadrados, se podrá atender como máximo una persona. Para el cálculo del aforo se considerarán las personas que trabajan en el lugar. Con todo, siempre podrá haber, a lo menos, un cliente.
