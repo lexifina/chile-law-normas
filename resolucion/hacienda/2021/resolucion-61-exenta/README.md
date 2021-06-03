@@ -1,6 +1,6 @@
 # Resolución 61 EXENTA de 2021, Ministerio de Hacienda: ESTABLECIMIENTO DE ORDEN DE SUBROGACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155592&idVersion=2021-02-05>
-- Date: 2021-02-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de febrero de 2021 (2021-02-05); publicada en el Diario Oficial el 5 de febrero de 2021, promulgada el 20 de enero de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155592&idVersion=2021-06-03>
+- Date: 2021-06-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de junio de 2021 (2021-06-03))
 - Text layer: html
 - Units: full text (no article headings found)
