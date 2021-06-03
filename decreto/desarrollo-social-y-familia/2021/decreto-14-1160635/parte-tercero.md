@@ -1,0 +1,1 @@
+Tercero: Remítase copia digital del presente decreto, al Gabinete de la señora Ministra de Desarrollo Social y Familia, al Gabinete del señor Subsecretario de Servicios Sociales, a Fiscalía, y a la Oficina de Partes.
