@@ -1,0 +1,1 @@
+Acéptese, a contar del día 1º de abril de 2021, la renuncia voluntaria presentada por don Cristian Rodrigo Paredes Valenzuela, RUT Nº 14.303.292-2, al cargo de Fiscal Regional de la Fiscalía Regional de La Araucanía.
