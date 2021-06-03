@@ -1,0 +1,1 @@
+Segundo: Déjase constancia, que en todo lo no modificado por el presente acto administrativo, rige íntegramente el decreto Nº 22, de 2019, del Ministerio de Desarrollo Social y Familia, Subsecretaría de Servicios Sociales.
