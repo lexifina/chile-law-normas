@@ -1,0 +1,1 @@
+Artículo 3º.- Déjase sin efecto el decreto supremo Nº 18, de 27 de marzo de 2019, del Ministerio de las Culturas, las Artes y el Patrimonio, que aprueba el Reglamento del Fondo Nacional de Desarrollo Cultural y las Artes, el que no fuera totalmente tramitado.
