@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial, en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, y transcríbase a los Ministerios correspondientes.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián de la Maza Riquelme, Ministro de Defensa Nacional (S).
+Lo que transcribo para su conocimiento.- Carolina López Galames, Jefa División Jurídica, Subsecretaría de Defensa.
