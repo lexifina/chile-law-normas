@@ -1,0 +1,1 @@
+Artículo cuarto.- Los reglamentos vigentes en la universidad al momento de entrar en vigor el presente estatuto general, conservarán su vigencia en todo aquello que no sea incompatible con las disposiciones de este estatuto. Sin embargo, para modificar dichos reglamentos se aplicarán las normas del presente estatuto general.
