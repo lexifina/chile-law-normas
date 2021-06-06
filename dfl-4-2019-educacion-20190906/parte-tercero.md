@@ -1,0 +1,1 @@
+Artículo tercero.- Se considerará como primer periodo del cargo, para la aplicación del artículo 17 del presente estatuto, aquel que haya asumido el Rector bajo la vigencia de la ley Nº 21.094. A su vez, a partir de la entrada en vigencia de la citada ley son aplicables las disposiciones de dicho artículo.
