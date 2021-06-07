@@ -1,0 +1,1 @@
+Artículo segundo.- Aquellos pagos que hayan caducado en razón de lo dispuesto en el artículo 9 de la ley N° 21.230, antes de la entrada en vigencia de lo dispuesto en el artículo 2 de la presente ley, podrán ser cobrados hasta el 31 de diciembre del año 2022.
