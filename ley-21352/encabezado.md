@@ -1,0 +1,4 @@
+LEY NÚM. 21.352
+MODIFICA LA LEY N°21.289, DE PRESUPUESTOS DEL SECTOR PÚBLICO CORRESPONDIENTE AL AÑO 2021, Y LA LEY N°21.230, QUE CONCEDE UN INGRESO FAMILIAR DE EMERGENCIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
