@@ -3,4 +3,4 @@
 1.b) Copropiedades seleccionadas de acuerdo al presupuesto regional para la asignación de subsidios, correspondientes a Condominios de Viviendas Sociales insertos en Conjuntos Habitacionales seleccionados por el Programa de Recuperación de Barrios.
 1.c.) Copropiedades seleccionadas de acuerdo al presupuesto regional para la asignación de subsidios, correspondientes a Condominios de Viviendas Económicas.
 1.d.) Se establece tabla de resumen de asignación de recursos para el presente llamado.
-2. Fíjase el número de postulantes seleccionados en la Región de Valparaíso de acuerdo a la distribución regional de recursos consignada en la resolución exenta N°814 (V. y U.), de 2020, citada en el visto h), según se indica en las siguientes tablas:
+2. Fíjase el número de postulantes seleccionados en la Región de Valparaíso de acuerdo a la distribución regional de recursos consignada en el resuelvo 10 de resolución exenta Nº 159, de fecha 12 de febrero del año 2021, citada en el visto h) de la presente resolución, según se indica en la siguiente tabla.
