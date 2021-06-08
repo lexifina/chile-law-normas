@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE EXPROPIACIÓN EN LA REGIÓN DE LOS RÍOS PARA LA EJECUCIÓN DEL PROYECTO "MEJORAMIENTO CALLE LAS ZINNIAS - VALDIVIA", COMUNA DE VALDIVIA
+Santiago, 3 de junio de 2021.- Hoy se decretó lo que sigue:
+Núm. 23 exento.
+Visto:
+El artículo 51 de la Ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del D.S. Nº 153 (V. y U.), de 1983; el oficio ordinario Nº 366, de fecha 19 de abril de 2021, del Secretario Regional Ministerial (S) de la Región de Los Ríos, en virtud del cual se adjunta el informe favorable de expropiación Nº 3-2021 elaborado por el Departamento de Desarrollo Urbano e Infraestructura de la misma Secretaría Regional Ministerial, de fecha 7 de abril de 2021, por el cual se informa favorablemente el programa de expropiación materia del presente instrumento; el oficio ordinario Nº 774, de fecha 20 de abril de 2021 del Director del Servicio de Vivienda y Urbanización de la Región de Los Ríos, y el oficio ordinario Nº 558, de fecha 22 de abril de 2021, del Jefe de la División Técnica de Estudio y Fomento Habitacional, mediante los cuales solicitan la elaboración del decreto que apruebe el Programa de Expropiación para la ejecución del "Mejoramiento Calle Las Zinnias-Valdivia" en la comuna de Valdivia,
+Decreto:
