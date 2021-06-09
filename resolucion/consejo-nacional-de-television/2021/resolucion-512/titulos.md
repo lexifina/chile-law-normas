@@ -1,0 +1,1 @@
+Único: Cúmplase el acuerdo de la sesión ordinaria de Consejo del lunes 31 de mayo de 2021, en el que, por la unanimidad de los Consejeros presentes, se aprobó el Reglamento para la Franja Electoral de la Elección Primaria Presidencial de 18 de julio de 2021, y cuyo tenor es el siguiente:
