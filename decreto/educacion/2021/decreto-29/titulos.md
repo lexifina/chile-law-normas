@@ -1,0 +1,1 @@
+Artículo único.- Apruébese el reglamento que regula el proceso y plan de cierre de sedes, carreras o programas de instituciones de educación superior, en los siguientes términos: REGLAMENTO QUE REGULA LOS PROCESOS Y PLANES DE CIERRE DE SEDES, CARRERAS O PROGRAMAS DE INSTITUCIONES DE EDUCACIÓN SUPERIOR
