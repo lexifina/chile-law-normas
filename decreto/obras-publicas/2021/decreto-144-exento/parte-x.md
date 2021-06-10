@@ -1,0 +1,5 @@
+1. Auméntase la dotación del personal a honorarios de la Dirección General de Concesiones de Obras Públicas, en 2 cupos, con cargo a la disminución de la dotación del personal a honorarios de la Subsecretaría de Obras Públicas, a través del Programa Presupuestario "Secretaría y Administración General", en 2 cupos.
+2. Déjase constancia que dicho traspaso, no significa en caso alguno la transferencia de presupuestos del subtítulo 21 "Gastos en Personal" entre las Entidades Públicas indicadas en el Nº 1 del presente decreto.
+3. Establécese el cupo máximo de personal a honorarios de la Dirección General de Concesiones de Obras Públicas, en 50 personas.
+4. Establécese el cupo máximo de personal a honorarios de la Subsecretaría de Obras Públicas, a través del Programa Presupuestario "Secretaría y Administración General", y que aporta los cupos, en 82 personas.
+5. Déjase constancia, que el aumento y disminución de cupos de la dotación de personal a honorarios dispuesta en el presente decreto, no aumenta los cupos de honorarios del conjunto de los Servicios del Ministerio de Obras Públicas.
