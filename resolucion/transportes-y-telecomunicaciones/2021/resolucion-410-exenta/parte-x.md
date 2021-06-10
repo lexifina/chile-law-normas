@@ -1,0 +1,2 @@
+1.- Déjase sin efecto la resolución exenta N° 48, de fecha 13 de enero de 2021 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule.
+2.- Notifíquese la presente resolución al Jefe de la Defensa Nacional de la Región del Maule, Seremi de Salud, Fiscalización del Ministerio de Transportes y Telecomunicaciones, Carabineros de Chile, Intendencia e Ilustre Municipalidad de Curicó, para que adopten las medidas pertinentes.
