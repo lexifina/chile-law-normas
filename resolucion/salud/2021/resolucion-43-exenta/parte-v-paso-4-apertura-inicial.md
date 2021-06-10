@@ -7,7 +7,7 @@ b. Mantener distancia de 1 metro entre asistentes.
 85. Del funcionamiento de restoranes, cafés y análogos. Se permite la atención de público en restaurantes, cafés y análogos, en lugares abiertos o cerrados con ventilación adecuada y permanente, sujeto a las siguientes reglas:
 a. Podrá haber un máximo de 6 personas por mesa.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidos desde sus bordes.
-86. De las actividades deportivas. Se autorizan las actividades deportivas en lugares públicos y privados, incluyendo el funcionamiento de gimnasios abiertos al público.
+86. De la actividad física y las actividades deportivas. Se autorizan la actividad física y las actividades deportivas en lugares públicos y privados, incluyendo el funcionamiento de gimnasios abiertos al público.
 Las actividades señaladas en este numeral no podrán contar con público.
 Podrán concentrarse un máximo de 50 personas en lugares abiertos. Se permitirá la maquinaria de gimnasios en espacios exteriores, no superando la razón de una persona por cada 4 metros cuadrados de espacio disponible.
 En el caso de aquellas actividades que se realicen en lugares cerrados, deberán seguirse las siguientes reglas:
