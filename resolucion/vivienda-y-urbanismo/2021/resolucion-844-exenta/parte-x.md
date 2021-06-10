@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento Jurídico del Servicio de Vivienda y Urbanización de la Región de Los Lagos, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de marzo de 2021.
