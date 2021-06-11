@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 1 de abril de 2020, la renuncia voluntaria presentada por el señor Miguel Ángel González Morales (RUN 6.368.142-3), al cargo de Embajador 1ª Categoría Exterior, de la Planta del Servicio Exterior del Ministerio de Relaciones Exteriores.
+2. Déjase constancia que el funcionario se encuentra en la situación descrita en el Art. 147 inciso final del DFL 29, de 2004, del Ministerio de Hacienda, citado en los Vistos.
