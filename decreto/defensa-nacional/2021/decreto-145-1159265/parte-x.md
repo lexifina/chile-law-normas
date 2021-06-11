@@ -1,4 +1,4 @@
-1.- Modifícase fecha y Jefes de Fuerzas Titulares y Reemplazantes para las elecciones de Gobernadores Regionales; Convencionales Constituyentes; Alcaldes y Concejales del día 11.Abr.2021, dispuesto por el decreto supremo (MDN) Nº 18, de fecha 22.Ene.2021 , en el sentido de establecer que las nuevas fechas de elecciones serán el 15 y 16 de mayo del 2021, quedando de la siguiente manera:
+1.- Modifícase fecha y Jefes de Fuerzas Titulares y Reemplazantes para las elecciones de Gobernadores Regionales; Convencionales Constituyentes; Alcaldes y Concejales del día 11.Abr.2021, dispuesto por el decreto supremo (MDN) Nº 18, de fecha 22.Ene.2021, en el sentido de establecer que las nuevas fechas de elecciones serán el 15 y 16 de mayo del 2021, quedando de la siguiente manera:
 REGIÓN DE ARICA Y PARINACOTA
 TITULAR
 Institución Ejército
@@ -87,9 +87,9 @@ RUN 10.534.643-3
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Marinkovic Vásquez
-Nombre Milko
-RUN 12.232.463-K
+Apellidos LABRA Salazar
+Nombre Iván
+RUN 11.840.950-7
 REGIÓN DEL MAULE
 TITULAR
 Institución Ejército
