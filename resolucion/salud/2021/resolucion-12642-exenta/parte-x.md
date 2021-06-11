@@ -1,0 +1,2 @@
+1.- Déjase sin efecto las resoluciones exentas N° 11.485 de fecha 29 de mayo de 2021 y N° 13.385 de fecha 10 de julio de 2020, ambas de esta Secretaría Regional Ministerial de Salud.
+2.- Téngase presente que las únicas restricciones relativas a la celebración de velatorios y funerales en contexto de la Alerta Sanitaria por COVID-19, son aquellas dispuestas por la resolución exenta N° 43, de fecha 14 de enero de 2021, del Ministerio de Salud, en cuanto a los aforos, distanciamiento físico y demás medidas sanitarias aplicables.
