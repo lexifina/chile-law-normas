@@ -1,0 +1,1 @@
+Artículo primero: Reemplázase en los artículos 13 , inciso primero; 14 , inciso primero; 15 , inciso primero; y, 16 , inciso primero, todos del decreto supremo N° 193, de 2019, del Ministerio del Interior y Seguridad Pública , la expresión "comenzará el 1 de septiembre" por la frase "comenzará el primer día hábil de enero".
