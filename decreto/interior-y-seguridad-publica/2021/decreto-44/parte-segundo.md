@@ -1,0 +1,1 @@
+Artículo segundo: El periodo de postulación correspondiente al año 2021 que establece el inciso primero del artículo 12 del decreto supremo N° 193, de 2019, del Ministerio del Interior y Seguridad Pública, comenzará a contar de la fecha de publicación en el Diario Oficial del presente decreto y se extenderá hasta el 31 de diciembre de 2021.
