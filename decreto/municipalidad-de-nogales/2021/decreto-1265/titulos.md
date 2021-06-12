@@ -1,0 +1,1 @@
+1.- Apruébase la ordenanza municipal sobre carreras clandestinas y ruidos molestos por bramadores o escapes libres de vehículos, aprobada por el Concejo Municipal de Nogales con fecha 2 de junio de 2021, cuyo texto es el siguiente: ORDENANZA MUNICIPAL SOBRE CARRERAS CLANDESTINAS Y RUIDOS MOLESTOS POR BRAMADORES O ESCAPES LIBRES DE VEHÍCULOS
