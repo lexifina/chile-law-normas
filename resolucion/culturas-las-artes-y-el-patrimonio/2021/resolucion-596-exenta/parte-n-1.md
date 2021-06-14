@@ -1,0 +1,1 @@
+1.- Déjase sin efecto la resolución exenta Nº 1.312, de fecha 17 de noviembre de 2016, de la Dirección de Bibliotecas, Archivos y Museos, hoy Servicio Nacional del Patrimonio Cultural, por las razones indicadas en la parte considerativa de esta resolución.
