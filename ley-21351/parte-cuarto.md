@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto fiscal que represente en su primer año presupuestario de vigencia lo dispuesto en el inciso décimo primero del artículo 4º de la ley Nº 21.247, incorporado por esta ley, se financiará con cargo al Fondo de Emergencia Transitorio contemplado en la partida Tesoro Público.
