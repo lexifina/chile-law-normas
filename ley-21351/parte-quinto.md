@@ -1,0 +1,1 @@
+Artículo quinto.- El gasto fiscal que represente en su primer año presupuestario de vigencia lo dispuesto en el inciso décimo segundo del artículo 4º de la ley Nº 21.247, incorporado por esta ley, se financiará con los recursos contemplados en el subtítulo 21 de sus respectivos presupuestos.".
