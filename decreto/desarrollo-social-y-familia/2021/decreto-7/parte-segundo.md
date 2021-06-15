@@ -1,0 +1,1 @@
+Segundo.- En todo lo no modificado sigue plenamente vigente el decreto Nº 2 de 2020, ya individualizado, que crea la Comisión Asesora Ministerial denominada "Panel de Expertos para la revisión y recomendación de mejoras estratégico-programáticas del Subsistema de Protección Integral a la Infancia Chile Crece Contigo".
