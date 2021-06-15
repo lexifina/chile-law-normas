@@ -1,0 +1,1 @@
+Tercero.- Archívese copia del presente decreto, conjuntamente con el decreto Nº 2, de 19 de noviembre de 2020, que crea la Comisión Asesora Ministerial denominada "Panel de Expertos para la revisión y recomendación de mejoras estratégico-programáticas del Subsistema de Protección Integral a la Infancia Chile Crece Contigo".
