@@ -1,0 +1,1 @@
+Artículo primero .- Establécese como fecha de entrega de los perfiles contenidos en el artículo 9-4 del Anexo Técnico de Sistemas de Medición, Monitoreo y Control de la Norma Técnica de Calidad de Servicio para Sistemas de Distribución el día 15 de julio de 2021, para efectos de definir los plazos máximos establecidos en los artículos 8-4 y 9-2 del citado Anexo.

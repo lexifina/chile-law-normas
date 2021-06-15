@@ -1,0 +1,1 @@
+Artículo cuarto.- En lo no modificado rige íntegramente lo establecido en el Anexo Técnico de Sistemas de Medición, Monitoreo y Control de la Norma Técnica de Calidad de Servicio para Sistemas de Distribución.
