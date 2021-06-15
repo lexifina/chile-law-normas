@@ -46,8 +46,12 @@ Cunco, IX Región.
 Transmisora y
 Sistema Radiante : Camino a Lago Colico s/nº,
 Cunco, IX Región.
-- Coordenadas geográficas : 38°56'10" Latitud Sur.
-72°02'30" Longitud Oeste.
+- Coordenadas geográficas : 38º58'25"
+Latitud Sur;
+72º01'12"
+Longitud Oeste,
+Datum
+WGS 84
 CARACTERISTICAS TECNICAS DEL RADIOENLACE
 - Frecuencia : 305,2 MHz.
 - Potencia : 10 Watts.
