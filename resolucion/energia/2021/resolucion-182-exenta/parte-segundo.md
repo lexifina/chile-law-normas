@@ -1,0 +1,1 @@
+Artículo segundo.- Establécese como fecha de entrega de los documentos de pruebas señalados en el artículo 9-4, definición de equipos y configuraciones de los Sistemas de Medición, Monitoreo y Control, el plazo de la entrega del informe de homologación indicado en el artículo 8-4 literal a).
