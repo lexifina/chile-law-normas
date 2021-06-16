@@ -1,0 +1,1 @@
+Primero: Apruébese la Enmienda Nº 1 al Plan Regulador Comunal de Cabildo, aprobado por decreto supremo (OO.PP.) Nº 1.615, del 30 de noviembre de 1965, publicado en el Diario Oficial de 5 de enero de 1966 y sus posteriores modificaciones.
