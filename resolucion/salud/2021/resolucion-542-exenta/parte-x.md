@@ -1,0 +1,2 @@
+1. Invítese a las asociaciones científicas, fundaciones u organizaciones de pacientes interesadas a remitir los antecedentes necesarios para su incorporación al Listado de asociaciones científicas y al de fundaciones u organizaciones de pacientes, referidos en los Párrafos 6 y 7 del Título VIII del Reglamento de la Ley Nacional del Cáncer.
+2. Difúndase la presente resolución, de modo que sea conocida por la mayor cantidad de interesados.
