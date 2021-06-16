@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Julio Isamit Díaz, Ministro de Bienes Nacionales.- María Emilia Undurraga Marimón, Ministra de Agricultura.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Mónica Zalaquett Said, Ministra de la Mujer y Equidad de Género.
+Lo que transcribo a Ud. para su conocimiento.- Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
