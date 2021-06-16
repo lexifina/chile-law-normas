@@ -1,0 +1,1 @@
+Artículo tercero: Establézcase que los nuevos establecimientos educacionales o locales que se incorporan a los listados referidos en los artículos precedentes para el año 2021, recibirán la respectiva subvención mínima a partir del mes que les correspondía comenzar a percibir subvención.
