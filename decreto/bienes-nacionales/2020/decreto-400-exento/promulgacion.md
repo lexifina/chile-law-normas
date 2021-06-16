@@ -1,2 +1,0 @@
-Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Julio Isamit Díaz, Ministro de Bienes Nacionales.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- María Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Álvaro Pillado Irribarra, Subsecretario de Bienes Nacionales.
