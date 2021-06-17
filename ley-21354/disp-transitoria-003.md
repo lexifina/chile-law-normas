@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones introducidas a través de los numerales 2) y 3) del artículo 16 de la presente ley entrarán en vigencia transcurridos sesenta días desde su publicación en el Diario Oficial.".
