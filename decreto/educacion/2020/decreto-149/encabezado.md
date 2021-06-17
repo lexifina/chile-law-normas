@@ -1,0 +1,9 @@
+DESIGNA REPRESENTANTE DEL PRESIDENTE DE LA REPÚBLICA ANTE LA JUNTA DIRECTIVA DE LA UNIVERSIDAD DE VALPARAÍSO, A PERSONA QUE INDICA
+Núm. 149.- Santiago, 10 de noviembre de 2020.
+Visto:
+Lo dispuesto en la Constitución Política de la República; en el decreto con fuerza de ley N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en la ley N° 18.956, que Reestructura el Ministerio de Educación Pública; en el decreto con fuerza de ley N° 147, de 1981, del Ministerio de Educación Pública; en el decreto N° 191, de 2019, del Ministerio de Educación; en la carta de 7 de septiembre de 2020 del señor Presidente de la República; en la carta de 16 de septiembre de 2020 de don Óscar Enrique Cristi Marfil; en el oficio Ord. N° 06/2590, de 5 de octubre de 2020, del Subsecretario de Educación Superior, y en la resolución N° 6, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de las materias de personal que indica, y
+Considerando:
+Que, el artículo 8°, N° 2, del decreto con fuerza de ley N° 147, de 1981, del Ministerio de Educación Pública, señala que la Junta Directiva de la Universidad de Valparaíso estará constituida, entre otros, por dos (2) personas designadas por el Presidente de la República, quienes durarán en sus cargos mientras cuenten con su confianza;
+Que, mediante decreto N° 191, de 2019, del Ministerio de Educación, fueron designados como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso, los señores Gastón Alfonso Gómez Bernales y Franco Demaría Torres;
+Que, el Presidente de la República, en uso de sus facultades, ha resuelto remover a don Gastón Alfonso Gómez Bernales como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso y, a su vez, ha resuelto designar un nuevo representante ante esta Junta Directiva.
+Decreto:
