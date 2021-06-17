@@ -1,0 +1,4 @@
+LEY NÚM. 21.348
+FACULTA AL PRESIDENTE DE LA REPÚBLICA PARA ASEGURAR EL USO PRIORITARIO DEL AGUA PARA EL CONSUMO HUMANO, EL SANEAMIENTO Y EL USO DOMÉSTICO DE SUBSISTENCIA, DURANTE LA VIGENCIA DE UN ESTADO DE EXCEPCIÓN CONSTITUCIONAL DE CATÁSTROFE POR CALAMIDAD PÚBLICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, iniciado en moción del diputado Diego Ibáñez Cotroneo
+Proyecto de ley:
