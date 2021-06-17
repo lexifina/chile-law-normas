@@ -1,0 +1,1 @@
+Por resolución N° 24, de 4 de mayo de 2021, tomada de razón por la Contraloría General de la República, se renovaron y modificaron las Condiciones Específicas de Operación de la Unidad de Negocio N° 6, Redbus Urbano S.A. Texto íntegro de la resolución se encuentra en la página web www.dtpm.cl.-
