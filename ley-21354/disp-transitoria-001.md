@@ -1,0 +1,1 @@
+Artículo primero.- El mayor gasto fiscal que represente la aplicación de la presente ley en el primer año presupuestario de su vigencia se financiará con cargo al Fondo de Emergencia Transitorio contemplado en la Partida Presupuestaria del Tesoro Público, de la Ley de Presupuestos del Sector Público correspondiente al año 2021.
