@@ -1,0 +1,4 @@
+LEY NÚM. 21.353
+ESTABLECE NUEVAS MEDIDAS TRIBUTARIAS PARA APOYAR A LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS, POR LA CRISIS GENERADA POR LA ENFERMEDAD COVID-19
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
