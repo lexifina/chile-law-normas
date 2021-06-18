@@ -1,0 +1,3 @@
+Autorízase a Contempora Compañía de Seguros Generales S.A., Rol Único Tributario Nº 76.981.875-8, para emitir pólizas de seguro de fianza o de responsabilidad personal, en los términos señalados en el artículo 73, letra d), del decreto Nº 2.421, de 1964, del Ministerio de Hacienda, que Fija el texto refundido de la ley de organización y atribuciones de la Contraloría General de la República, de acuerdo a las siguientes pólizas depositadas y vigentes, en el Depósito de Pólizas que lleva la Comisión para el Mercado Financiero;
+a) POL 120140398; Póliza de Fidelidad Funcionaria Conductores de Vehículos; y,
+b) POL 120140399; Póliza de Fidelidad Funcionaria Valores Fiscales.
