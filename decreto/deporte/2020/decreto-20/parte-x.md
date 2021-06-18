@@ -1,0 +1,2 @@
+1. Desígnase como integrante del Consejo Nacional de Deporte, como representante de las instituciones de educación superior formadoras de profesionales y técnicos de la educación física y el deporte, a don Patricio Alejandro Arroyo Jofré, cédula de identidad número 12.487.721-0.
+2. Establécese que, por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones sin esperar total tramitación del presente decreto.
