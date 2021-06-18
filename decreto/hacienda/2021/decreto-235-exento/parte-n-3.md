@@ -1,0 +1,1 @@
+3. Establézcase que para el mes de septiembre de 2021, el valor de los aportes que se concedan a los hogares que califiquen como beneficiarios a dicho mes, será equivalente al 50% de los montos entregados por hogar al mes anterior.
