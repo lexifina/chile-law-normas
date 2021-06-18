@@ -1,0 +1,1 @@
+4. Señálase que para efectos de determinar a los beneficiarios del literal f. del artículo 3 para el mes de junio de 2021, se utilizará la información disponible en el Registro de Información Social que establece el artículo 6º de la Ley Nº 19.949, al día 10 de junio de 2021.

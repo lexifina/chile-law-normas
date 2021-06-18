@@ -1,0 +1,1 @@
+Artículo cuarto.- Señálase un nuevo plazo para postular al aporte del mes de junio de 2021, entre los días 21 y 30, ambos inclusive, de dicho mes, incluyendo a aquellos considerados en el resuelvo 5 del Artículo Segundo del presente decreto exento.
