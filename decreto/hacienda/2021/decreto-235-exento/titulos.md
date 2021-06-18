@@ -1,0 +1,2 @@
+Artículo segundo.- Fíjase el siguiente texto refundido del decreto exento Nº 120, de 6 de abril de 2021, del Ministerio de Hacienda :
+"1. Apruébase el aporte que indica y determina parámetros para entregar bonificación y demás materias que señala, de acuerdo a la Partida 50, Capítulo 01, Programa 03 "Operaciones Complementarias", Subtítulo 30, Ítem 10 "Fondo Emergencia Transitorio", de la Glosa 26, numeral 3, literal a, de la Ley Nº 21.289, de Presupuestos del Sector Público correspondiente al año 2021:
