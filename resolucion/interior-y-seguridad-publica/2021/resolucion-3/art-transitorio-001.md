@@ -1,0 +1,2 @@
+Artículo 1 Alcance de las disposiciones
+Las disposiciones establecidas en este Título tienen el carácter de supletorio, toda vez que corresponden a materias propias del ámbito de la planificación urbana intercomunal y quedarán sin efecto al momento de entrar en vigencia las normas del Plan Regulador Intercomunal que incorpore estos territorios, de conformidad a lo establecido en el artículo 2.1.3 de la Ordenanza General de Urbanismo y Construcciones y no serán imperativas para el instrumento de planificación intercomunal.
