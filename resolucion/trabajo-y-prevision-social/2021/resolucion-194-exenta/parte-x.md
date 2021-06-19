@@ -1,0 +1,1 @@
+Por resolución exenta N° 194, de 14 de mayo de 2021, el Director Nacional del Instituto de Previsión Social dispone el pago de la sexagésima séptima emisión de otorgamiento del Aporte Único de carácter Reparatorio Ley N° 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.-
