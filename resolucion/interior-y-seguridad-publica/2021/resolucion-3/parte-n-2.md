@@ -1,0 +1,1 @@
+2. Deróguese el Plan Regulador Comunal vigente a la fecha en la Comuna de Sierra Gorda, promulgado por resolución Nº9 de fecha 9 de marzo de 2001, del Gobierno Regional de Antofagasta, publicado en el Diario Oficial con fecha 29 de junio de 2001.

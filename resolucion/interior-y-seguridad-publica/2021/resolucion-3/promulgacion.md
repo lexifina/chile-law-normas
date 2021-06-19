@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- Rodrigo Saavedra Burgos, Intendente Región de Antofagasta.- Jorge Espíndola Toroco, Presidente Accidental, Consejo Regional de Antofagasta.- Luis Colman Vega, Abogado, Gobierno Regional de Antofagasta.
