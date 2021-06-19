@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN CALLE COPIAPÓ, ENTRE AVDA. JUAN SOLER MANFREDINI Y AVDA. ESPAÑA - 19 DE JUNIO, SENTIDO SUR A NORTE
+Núm. 604 exenta.- Puerto Montt, 1 de junio de 2021.
+Visto:
+Lo dispuesto en los artículos 113º del DFL Nº 1 de 2007, de los Ministerios de Justicia, y de Transportes y Telecomunicaciones, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.290 de Tránsito; la ley Nº 18.059; el decreto supremo Nº 83 de 1985 y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, relativo a las redes viales básicas; la resolución exenta Nº 133 de 1999, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos; artículo 5º transitorio de la ley 21.074, de Fortalecimiento Regional; el decreto supremo Nº 71 de 2019, que Individualiza Competencias radicadas en el Ministerio de Transportes y Telecomunicaciones, a transferir a los Gobiernos Regionales de acuerdo al artículo Quinto Transitorio de la ley 21.074 de Fortalecimiento de la Regionalización del País; la resolución Nº 7 de 2019, de la Contraloría General de la República; Ord. Nº 230 de fecha 25.05.2021, de la Municipalidad de Puerto Montt, y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Solicitud de fecha 25.05.2021 mediante oficio Ord. Nº 230 de la Dirección de Tránsito y Transporte Público de la Municipalidad de Puerto Montt, ante la Seremi de Transportes y Telecomunicaciones de la Región de Los Lagos, entregando opinión favorable a la solicitud.
+2.- Que los trabajos consisten en la "Instalación de pasarela aérea sobre calle Copiapó, entre Mall Paseo Costanera y su ampliación" y que afecta la Red Vial Básica de Puerto Montt.
+- Ocupación transitoria de calle Copiapó, entre Avenida Juan Soler Manfredini y Avenida España - calle 19 de Junio.
+Para esto, se hace necesario cerrar dos pistas de calzada y acera oriente de calle Copiapó, sentido sur a norte desde el día 3 de junio de 2021 al 5 de agosto de 2021.
+Resuelvo:
