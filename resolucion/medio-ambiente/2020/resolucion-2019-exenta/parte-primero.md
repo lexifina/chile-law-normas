@@ -1,4 +1,4 @@
-Primero: Fíjase el nuevo texto de la "Instrucción General para la Implementación de un Sistema de Monitoreo Continuo en Centros de Engorda de Salmones (CES)", en reemplazo del texto aprobado mediante la resolución exenta Nº 1.397, de 11 de agosto de 2020 , de la SMA, según se transcribe a continuación:
+Primero: Fíjase el nuevo texto de la "Instrucción General para la Implementación de un Sistema de Monitoreo Continuo en Centros de Engorda de Salmones (CES)", en reemplazo del texto aprobado mediante la resolución exenta Nº 1.397, de 11 de agosto de 2020, de la SMA, según se transcribe a continuación:
 "INSTRUCCIÓN GENERAL PARA LA IMPLEMENTACIÓN DE UN SISTEMA DE MONITOREO CONTINUO EN CENTROS DE ENGORDA DE SALMONES (CES)
 1. Objeto de la Instrucción General
 La siguiente Instrucción General tiene por objeto implementar un sistema de monitoreo en línea para los CES, por parte de la Superintendencia del Medio Ambiente ("SMA").
@@ -74,3 +74,5 @@ Sin perjuicio de lo anterior, el CES deberá garantizar el continuo monitoreo y 
 9. Colaboración entre organismos del Estado
 En virtud de los principios de coordinación, cooperación y colaboración entre organismos del Estado, esta Superintendencia pondrá la información obtenida, en virtud de la presente Instrucción General, a disposición del Servicio Nacional de Pesca y Acuicultura, Subsecretaría de Pesca y Acuicultura y Dirección General del Territorio Marítimo y de Marina Mercante, para el ejercicio de las funciones que les corresponden.".
 Anexo 1: Unidades Fiscalizables a las que les es aplicable la Instrucción General en la primera etapa.
+.
+.
