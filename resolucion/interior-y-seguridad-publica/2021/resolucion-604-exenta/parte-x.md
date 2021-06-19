@@ -1,0 +1,11 @@
+1.- Prohíbase, la circulación de vehículos motorizados en calle Copiapó, entre Avda. Juan Soler Manfredini y Avda. España - calle 19 de Junio sentido Sur a Norte para la ejecución de los trabajos a realizar consistentes en la Instalación de Pasarela Aérea sobre calle Copiapó, entre Mall Paseo Costanera y su ampliación y que se realizarán desde el día 3 de junio de 2021 al 5 de agosto de 2021.
+2.- Los vehículos motorizados, que en su trayecto tengan como vía de circulación las señaladas en el resuelvo Nº 1, deberán adoptar vías alternativas para el tránsito por el sector.
+3.- La empresa contratista de obras encargada de estos trabajos será "Inmobiliaria Power Center Ltda.".
+4.- La empresa encargada de la obra deberá tomar las precauciones necesarias y de manera permanente mientras duren los trabajos, por el área afectada, instalando la señalización transitoria y medidas de seguridad para trabajos en la vía, considerando además que la vía que se interviene requiere estar habilitada a la brevedad posible.
+5.- La señalización de tránsito deberá ser la establecida en los Manuales de Señalización Vial del Ministerio de Transportes y Telecomunicaciones, tales como: Señalización de Tránsito Vertical, Capítulo 2; Demarcaciones de Tránsito, Capítulo 3; Señalización Transitoria y Medidas de Seguridad para trabajos en la vía pública, Capítulo 5.
+6.- Se deberán tomar todas las medidas necesarias, para concluir la obra antes de la fecha máxima indicada en el resuelvo número 1, por tratarse de zonas de alta demanda vial y flujo peatonal, con el objeto de mitigar los impactos negativos que ello pueda ocasionar.
+7.- Las exigencias anteriores se establecen sin perjuicio de aquellas que la Municipalidad imponga en otras materias.
+8.- Se solicita utilizar todos los medios de información disponibles de manera de dar a conocer a la comunidad el cierre temporal de Avenida Salvador Allende y corte parcial de la Avenida Presidente Ibáñez por medio de las redes sociales y en forma presencial en Bomberos, SAMU y Carabineros.
+9.- Se exige, a su vez, considerar el despeje de la vía calle Quepe con Avenida España, para que lo anteriormente expuesto funcione de forma correcta.
+10.- La publicación de la presente resolución en el Diario Oficial será a costa del solicitante.
+Fotos del Sector a intervenir.
