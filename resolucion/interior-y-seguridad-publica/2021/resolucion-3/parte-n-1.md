@@ -1,0 +1,1 @@
+1. Déjese sin efecto la resolución Nº9, de fecha 9 de marzo de 2001 , del Gobierno Regional de Antofagasta, que promulga el Plan Regulador Comunal de Sierra Gorda, publicado en el Diario Oficial el 29 de junio de 2001.

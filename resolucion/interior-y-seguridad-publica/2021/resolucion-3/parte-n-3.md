@@ -1,0 +1,1 @@
+3. Aprúebase la Modificación del Plan Regulador Comunal de Sierra Gorda de la Región de Antofagasta y sus antecedentes, confeccionado y presentado por la ilustre Municipalidad de Sierra Gorda, integrado por todos los documentos que lo conforman, de acuerdo al artículo 2.1.10 de la OGUC.
