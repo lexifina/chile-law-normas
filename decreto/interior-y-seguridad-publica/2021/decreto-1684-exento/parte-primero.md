@@ -1,0 +1,1 @@
+Artículo primero: Convócase, para el día 4 de julio de 2021, a las 10 horas, la Primera Sesión de Instalación de la Convención Constitucional a que se refiere el inciso primero del artículo 133 de la Constitución Política de la República, en el Edificio del Congreso Nacional ubicado en calle Catedral Nº 1150, comuna y provincia de Santiago, Región Metropolitana de Santiago.
