@@ -1,0 +1,1 @@
+1.- Procédase a la no renovación de 123 Patentes de Alcohol, para el 1er. semestre de 2021 (Grupo 5), las que no han presentado los antecedentes requeridos para su renovación, conforme a lo contemplado en la Ley de Alcohol, según listado inserto de páginas 2 y 3, el que forma parte integrante del presente decreto.
