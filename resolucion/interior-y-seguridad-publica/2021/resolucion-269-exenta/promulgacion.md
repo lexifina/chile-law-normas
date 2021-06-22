@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Nalto Espinoza Hurtado, Gobernador Provincial de Antofagasta por Rodrigo Saavedra Burgos, Intendente Región de Antofagasta.- Patricio Marín Muñoz, Abogado Gobierno Regional de Antofagasta.
