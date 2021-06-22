@@ -8,7 +8,7 @@
 . Aphidoletes aphidimyza
 . Orius insidiosus
 . Neoseiulus califomicus.
-2. Autorízase el uso de Lepidoglyphus destructor y Tyrophagus putrescentiae como presas vivas para el transporte de ácaros depredadores autorizados ya que estas especies, no presentan riesgo para las plantas o el medioambiente, los que serán exclusivamente producidos en el mismo centro.
+2. Autorízase el uso de Lepidoglyphus destructor, Tyrophagus putrescentiae y Carpoglyphus lactis como presas vivas para el transporte de ácaros depredadores autorizados, ya que estas especies no presentan riesgo para las plantas o el medioambiente, los que serán exclusivamente producidos en el mismo centro.
 3. La autorización de ingreso al país de partidas de agentes de control biológico, será otorgada al internador mediante una resolución exenta emitida caso a caso por la División de Protección Agrícola y Forestal del SAG, previo visto bueno de la División de Protección de Recursos Naturales Renovables, en la cual se detallarán los requisitos y condiciones específicas de ingreso al país.
 4. Para su ingreso al país, los envíos de los agentes de control biológicos autorizados deberán estar amparados por un Certificado Fitosanitario oficial, presentado en original, emitido por la autoridad Fitosanitaria de Holanda, indicando el lugar de origen y especie del organismo, así como la ausencia de otros artrópodos vivos.
 5. El ingreso de los organismos autorizados deberá ser realizado a través del Aeropuerto Arturo Merino Benítez, con la documentación requerida y cumpliendo las disposiciones establecidas para cada caso.
