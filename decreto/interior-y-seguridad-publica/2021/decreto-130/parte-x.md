@@ -1,0 +1,1 @@
+Concédese, a contar del 19 de junio de 2021, el retiro absoluto al Director General (Grado 1º) de la Policía de Investigaciones de Chile, don Héctor Ángel Espinosa Valenzuela, cédula nacional de identidad número 8.011.876-7.
