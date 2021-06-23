@@ -1,6 +1,6 @@
 # Resolución 241 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2021, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, PARA EL MEJORAMIENTO DE TECHUMBRE E IMPERMEABILIZACIÓN DE VIVIENDAS Y FIJA LA CANTIDAD DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156486&idVersion=2021-03-03>
-- Date: 2021-03-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de marzo de 2021 (2021-03-03); publicada en el Diario Oficial el 3 de marzo de 2021, promulgada el 26 de febrero de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156486&idVersion=2021-06-23>
+- Date: 2021-06-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de junio de 2021 (2021-06-23))
 - Text layer: html
 - Units: full text (no article headings found)
