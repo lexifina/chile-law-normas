@@ -1,0 +1,3 @@
+1.- Desígnase a contar del 19 de junio del año 2021, como Director General de la Policía de Investigaciones de Chile, al Prefecto General (grado 2) don Sergio Antonio Muñoz Yáñez, cédula nacional de identidad número 10.671.970-5, actual Subdirector de Inteligencia, Crimen Organizado y Seguridad Migratoria.
+2.- Señálase que por razones impostergables de buen servicio, el nuevo Director General, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3.- Otórgase al Director General don Sergio Antonio Muñoz Yáñez, la condecoración "Presidente de la República", en el grado "Collar de la Gran Cruz" y extiéndase el respectivo diploma.
