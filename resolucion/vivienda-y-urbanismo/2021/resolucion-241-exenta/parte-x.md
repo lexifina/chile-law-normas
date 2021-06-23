@@ -92,7 +92,7 @@ El Serviu deberá revisar el detalle de la o las boletas y/o facturas presentada
 21) Los subsidios a que se refiere la presente resolución, tendrán una vigencia de 12 meses a contar de la fecha de la resolución de selección.
 22) Para definir el número máximo personas a ser atendidas por el PSAT, según su categoría, 4 beneficiarios de este llamado se contarán como 1 para esos fines, dado que las acciones de los PSAT en este llamado son menores que las que debe llevar a cabo en postulaciones regulares.
 23) Permítase a profesionales independientes postular a las familias, prestando todas las labores de Asistencia Técnica necesarias, debiendo cumplir con las siguientes condiciones, además de las disposiciones de la presente resolución:
-1) Cada profesional no podrá prestar simultáneamente Servicios de Asistencia Técnica a un número superior a 40 familias.
+1) Cada profesional no podrá prestar simultáneamente Servicios de Asistencia Técnica a un número superior a 80 familias.
 2) El profesional deberá suscribir por cada proyecto, un convenio por la prestación de los servicios entre la familia y el Profesional Independiente, en el formato provisto por el Serviu.
 3) El profesional deberá suscribir por cada proyecto o por una agrupación de proyectos, un convenio con Serviu respectivo que indicará las tareas, condiciones y pagos.
 4) Sólo podrán postular profesionales que estén habilitados según lo establecido en el artículo 17 de la Ley General de Urbanismo y Construcciones.
