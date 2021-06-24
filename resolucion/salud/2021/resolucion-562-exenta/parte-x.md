@@ -1,0 +1,1 @@
+1. Autorízase a la Exportadora e Importadora Liebe SpA, para la comercialización en el país de la marca de producto de tabaco Pachamama, en la variante y formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
