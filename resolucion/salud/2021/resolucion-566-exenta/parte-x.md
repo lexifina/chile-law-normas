@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Cat Comercializadora SpA, para la comercialización en el país de la marca de productos de tabaco Eastenders, en las variantes y formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
