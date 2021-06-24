@@ -1,0 +1,16 @@
+LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2021, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS Nº 255 (V. Y U.) DE 2006, CORRESPONDIENTES AL TÍTULO II Y III DE MEJORAMIENTO Y AMPLIACIÓN DE LA VIVIENDA, DESTINADO A FAMILIAS EN LAS QUE AL MENOS UNO DE SUS INTEGRANTES PRESENTE DISCAPACIDAD FÍSICA, FIJANDO LA DISTRIBUCIÓN DE RECURSOS EN LAS REGIONES QUE SE INDICA
+Santiago, 18 de junio de 2021.- Hoy se resolvió lo que sigue:
+Núm. 918 exenta.
+Visto:
+1. El DS Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo señalado en la letra d) de su artículo 13;
+2. La resolución exenta Nº 561 (V. y U.), de fecha 31 de enero de 2017, que aprueba convenio específico de colaboración y gestión intersectorial celebrado entre el Ministerio de Vivienda y Urbanismo y el Servicio Nacional de la Discapacidad;
+3. La resolución exenta Nº 68 (V. y U.), de fecha 22 de enero de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2021, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar regulado por el DS Nº 255 (V. y U.) de 2006;
+4. La resolución exenta Nº 492 (V. y U.), de fecha 22 de abril de 2021, que define condiciones operativas excepcionales en el contexto de la catástrofe, para la aplicación práctica de subsidios obtenidos mediante los llamados a postulación efectuados durante los años 2020 y 2021 del Programa de Protección del Patrimonio Familiar regulado por el DS Nº 255 (V. y U.) de 2006 y por el Programa de Mejoramiento de Viviendas y Barrios regulado por el DS Nº 27 (V. y U.) de 2016;
+5. La ley Nº 20.422, de fecha 3 de febrero de 2010, que Establece Normas sobre Igualdad de Oportunidades e Inclusión Social de Personas con Discapacidad, y
+Considerando:
+1. Lo dispuesto en la letra d) del artículo 13 del DS Nº 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan los llamados fijarán las condiciones de postulación y todas aquellas operaciones que incidan en la aplicación práctica de dicho Reglamento.
+2. Que se encuentra vigente lo dispuesto en el Convenio Minvu - Senadis enunciado en el Visto 2 de la presente resolución.
+3. La importancia que tiene para este Ministerio flexibilizar el proceso de postulación, selección y ejecución de los proyectos que busquen desarrollarse con cargo al Programa regulado por el DS Nº 255 (V. y U.), de 2006, debido al estado de catástrofe que enfrenta el país por la propagación del coronavirus o COVID-19.
+4. La necesidad de apoyar a las familias, cuando alguno de sus integrantes presenta discapacidad física, con el objeto de mejorar la calidad de vida de la persona con discapacidad, el cuidador y la familia en su conjunto, destinando recursos para que optimicen sus viviendas convirtiéndolas en espacios accesibles que permitan una mayor autonomía de la persona con discapacidad.
+5. Los correos electrónicos de fecha 28 de mayo y 2 de junio de 2021, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica, respectivamente, con el tenor del presente acto administrativo, por lo que dicto la siguiente
+Resolución:
