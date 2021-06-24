@@ -1,0 +1,1 @@
+1. Autorízase a la Sociedad Comercial Petra Limitada, para la comercialización en el país de los productos de tabaco de la marca Mazaya, en su variante y formato señalado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
