@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 4 de enero de 2021, como Gobernador Titular de la Provincia de Iquique, grado 3º EUR en el Escalafón del Servicio de Gobierno Interior, a don René Arturo Muñoz Solís, cédula nacional de identidad Nº 15.665.863-4, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
