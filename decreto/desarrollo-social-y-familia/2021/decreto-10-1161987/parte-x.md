@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 5 de mayo de 2021, la renuncia voluntaria presentada por don Sebastián Roberto Villarreal Bardet, cédula nacional de identidad Nº 10.526.106-3, Subsecretario de Servicios Sociales, funcionario perteneciente a la planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social y Familia, grado Cº de la Escala Única de Sueldos.
+2º.- Déjase constancia que el servidor antes mencionado no se encuentra sometido a proceso disciplinario
+3º.- Remítase copia del presente acto administrativo al Gabinete de la Subsecretaría de Servicios Sociales, Departamento de Gestión y Desarrollo de Personas y Oficina de Partes de la Subsecretaría de Servicios Sociales.
