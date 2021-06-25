@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano Nº 003-2019 de límites denominado Iglesia Nuestra Señora de Lourdes de Llau Llao, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
