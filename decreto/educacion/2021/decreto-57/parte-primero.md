@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 12 de febrero de 2021, la renuncia voluntaria presentada por don Carlos José Silva Ponce, RUN Nº 12.621.655-6, al cargo de Rector del Centro de Formación Técnica Estatal de la Región de Los Lagos, nombrado por decreto supremo Nº 229, de 2017 , del Ministerio de Educación.
