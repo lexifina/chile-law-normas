@@ -1,6 +1,6 @@
 # Decreto 32 EXENTO de 2021, Ministerio de Hacienda: APRUEBA REGLAMENTO DE ADMINISTRACIÓN DEL FONDO DE GARANTÍA PARA PEQUEÑOS Y MEDIANOS EMPRESARIOS APLICABLE A LAS GARANTÍAS DE REACTIVACIÓN Y MODIFICA DECRETO Nº 130 EXENTO, DE 24 DE ABRIL DE 2020, DEL MINISTERIO DE HACIENDA, QUE APRUEBA REGLAMENTO DE ADMINISTRACIÓN DEL FONDO DE GARANTÍA PARA PEQUEÑOS Y MEDIANOS EMPRESARIOS APLICABLE A LAS LÍNEAS DE GARANTÍA COVID-19
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155587&idVersion=2021-04-23>
-- Date: 2021-04-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de abril de 2021 (2021-04-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155587&idVersion=2021-06-26>
+- Date: 2021-06-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de junio de 2021 (2021-06-26))
 - Text layer: html
 - Units: 29
