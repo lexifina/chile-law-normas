@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 305 (V. y U.), de 2021 , en el sentido de agregar el siguiente inciso quinto al resuelvo 2:
+"Mientras dure el estado de excepción decretado por DS Nº 104, de 18 de marzo de 2020, del Ministerio del Interior y Seguridad Pública, para efectos del presente Llamado, y en relación a lo señalado en el inciso segundo del artículo 7 del DS Nº 49 (V. y U.), de 2011, se permitirá la postulación de grupos organizados en que a lo menos la mitad de sus representantes legales postulen junto a éste.".
