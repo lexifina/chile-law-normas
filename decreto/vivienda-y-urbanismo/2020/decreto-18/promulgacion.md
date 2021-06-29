@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Ward Edwards, Ministro de Vivienda y Urbanismo.
+Lo que transcribo para su conocimiento.- Guillermo Rolando Vicente, Subsecretario de Vivienda y Urbanismo.
