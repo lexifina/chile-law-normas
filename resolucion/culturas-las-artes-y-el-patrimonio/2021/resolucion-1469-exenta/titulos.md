@@ -1,0 +1,1 @@
+Artículo primero: Fíjase el nuevo texto del articulado de la resolución exenta Nº 2.881, de 2013, que creó en el Consejo Nacional de la Cultura y las Artes el Registro Nacional de Información de Artesanía, reemplazándose por el siguiente:
