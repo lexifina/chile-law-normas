@@ -1,0 +1,3 @@
+1. Déjase sin efecto el decreto exento Nº 20, de 21 de marzo de 2014, del Ministerio del Trabajo y Previsión Social, que asigna el uso de los vehículos institucionales a los funcionarios de la Subsecretaría del Trabajo que indica y autoriza la circulación de estos en días sábado por la tarde, domingo y festivos.
+2. Autorízase el uso y la circulación en horario inhábil y en días sábado en la tarde, domingo y festivos, de los vehículos pertenecientes a la dotación del rubro de la Subsecretaría del Trabajo, que se singularizan a continuación:
+3. Exímase a los vehículos antes singularizados de la obligación de llevar pintado el disco distintivo que exige el artículo 3º del decreto ley Nº 799, de 1974, por razones de seguridad.
