@@ -130,6 +130,7 @@ SUPRIMIDO
 Km. 849,830, lado sur recinto estación Los Lagos.
 SUPRIMIDO
 SUPRIMIDO
+Km. 911,000 Caupolicán Línea Central Sur
 Km. 953,070 (Los Carreras), lado norte estación Osorno.
 Km. 953,220 (Calle Ramírez), lado norte estación Osorno.
 Km. 953,370 (Calle Mackenna), lado norte estación Osorno.
@@ -845,5 +846,6 @@ Km. 44,100, lado poniente estación Fresia.
 Km. 64,300, lado oriente estación Río Frío.
 Km. 64,920, lado poniente estación Río Frío.
 Km. 74,980, lado oriente estación Los Muermos.
-Km. 75,720, lado poniente estación Los Muermos. |!
-|
+Km. 75,720, lado poniente estación Los Muermos.
+&lt;NOTAQA id="8984315"&gt;&lt;/NOTAQA
+&gt;
