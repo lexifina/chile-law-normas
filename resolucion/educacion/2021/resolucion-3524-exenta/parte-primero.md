@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese el artículo único de la resolución exenta Nº 2.891, de 2021 , de esta Subsecretaría de Educación Superior, estableciendo que la fecha de inicio de la etapa ordinaria de inscripción para la rendición de las pruebas de transición a la educación superior correspondiente al proceso de admisión 2022, será el 22 de junio de 2021.
