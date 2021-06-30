@@ -1,6 +1,0 @@
-Por decreto exento Nº 228, de fecha 20 de marzo de 2002, del Ministerio de Educación, se reconoce oficialmente al Centro de Formación Técnica Eugenio González Rojas, inscrito en el registro correspondiente bajo el Nº305, de fecha 11 de diciembre de 2001, con domicilio en calle Hontaneda Nº2653 de la ciudad de Valparaíso, organizado por la Sociedad Anónima Cerrada denominada Sociedad Educacional Eugenio González Rojas S.A., representada legalmente por un Directorio, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media.
-Se aprueba el proyecto institucional del Centro de Formación Técnica Eugenio González Rojas, según lo dispuesto en el artículo Nº65 y Nº67 de la ley Nº18.962, con la carrera y título técnico de nivel superior que se indica, la que podrá impartirse a contar del año 2002, en la Sede Central de Valparaíso.
-Carrera : Técnico de Nivel Superior en Enfermería
-Título : Técnico de Nivel Superior en Enfermería.
-El Ministerio de Educación hará seguimiento de su proyecto institucional y de su desarrollo progresivo, mediante el sistema de acreditación y el proceso de verificación de dicho proyecto.
-Se aprueban las normas de evaluación, promoción y titulación para el Centro de Formación Técnica Eugenio González Rojas.
