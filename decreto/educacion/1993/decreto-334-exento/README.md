@@ -1,6 +1,6 @@
 # Decreto 334 EXENTO de 1993, Ministerio de Educación: EXTRACTO DE DECRETO EXENTO N° 334, DE 1993
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=21016&idVersion=1993-11-17>
-- Date: 1993-11-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de noviembre de 1993 (1993-11-17); publicada en el Diario Oficial el 17 de noviembre de 1993, promulgada el 1 de julio de 1993)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=21016&idVersion=2021-06-30>
+- Date: 2021-06-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de junio de 2021 (2021-06-30))
 - Text layer: html
 - Units: full text (no article headings found)
