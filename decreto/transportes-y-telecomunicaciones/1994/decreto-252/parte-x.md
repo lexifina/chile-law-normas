@@ -267,6 +267,7 @@ Montt L.C.S.
 Montt L.C.S.
 694,250 Maquehue Sector Alameda/Pto.
 Montt L.C.S.
+911,000 Caupolicán Línea Central Sur
 954,430 Ovejería Sector Alameda/Pto.
 Montt L.C.S.
 ELIMINADO
@@ -291,18 +292,12 @@ ELIMINADO
 178,577 La Parroquia 2 Línea Yungay/Puerto
 182,700 Portales Línea Yungay/Puerto
 185,080 Simón Bolívar Línea Yungay/Puerto
-0,182 San Pedro R. San Pedro/
-Ventanas
-1,040 Troncal R. San Pedro/
-Ventanas
-2,170 Morandé R. Llay Llay/
-Los Andes
-26,760 Nuevo Palomar R. Llay Llay/
-Los Andes
-43,704 El Laberinto Ramal Llay Llay-
-Los Andes
-5,560 El Sauce R. Los Andes/
-Río Blanco
+0,182 San Pedro R. San Pedro/Ventanas
+1,040 Troncal R. San Pedro/Ventanas
+2,170 Morandé R. Llay Llay/Los Andes
+26,760 Nuevo Palomar R. Llay Llay/Los Andes
+43,704 El Laberinto Ramal Llay Llay- Los Andes
+5,560 El Sauce R. Los Andes/Río Blanco
 3,380 ELIMINADO
 3,990 ELIMINADO
 4,980 ELIMINADO
@@ -329,19 +324,26 @@ Río Blanco
 112,000 Gobernación R. Alameda/Barrancas
 24,810 O'Higgins R. Paine/Talagante
 99,038 Eliminado
-127,650 Paicaví R. Rucapequén/Concepción
-128,415 Aníbal Pinto R. Rucapequén/Concepción
-128,675 Calle Rengo R. Rucapequén/Concepción
-128,930 Calle Angol R. Rucapequén/Concepción
-129,050 Calle Prat R. Rucapequén/Concepción
-129,340 Andalién R. Rucapequén/Concepción
-34,100 Sin Nombre Ramal San Rosendo/Talcahuano
+127,650 Paicaví R. Rucapequén/
+Concepción
+128,415 Aníbal Pinto R. Rucapequén/
+Concepción
+128,675 Calle Rengo R. Rucapequén/
+Concepción
+128,930 Calle Angol R. Rucapequén/
+Concepción
+129,050 Calle Prat R. Rucapequén/
+Concepción
+129,340 Andalién R. Rucapequén/
+Concepción
+34,100 Sin Nombre Ramal San Rosendo/
+Talcahuano
 39,065 Cruce Nº1 Ramal San Rosendo- Talcahuano
 Variante
 Hualqui -
 Quilacoya
-41,625 Cruce Nº2 Ramal San Rosendo- Talcahuano
-Variante
+41,625 Cruce Nº2 Ramal San Rosendo-
+Variante Talcahuano
 Hualqui -
 Quilacoya
 45,500 Hualqui Ramal San Rosendo/
@@ -368,8 +370,7 @@ Talcahuano
 ELIMINADO
 ELIMINADO
 2,821 Panamericana Ramal Temuco/Carahue
-24,635 Circunvalación Ramal Antilhue/
-Valdivia
+24,635 Circunvalación Ramal Antilhue/Valdivia
 Valdivia
 27,280 Collico Ramal Antilhue/Valdivia
 13,360 Intersección Ramal Alameda-San
@@ -696,40 +697,23 @@ ELIMINADO
 ELIMINADO
 ELIMINADO
 ELIMINADO
-1,915 El Mirador Ramal Talca/
-Constitución
-8,535 Unihue Ramal Talca/
-Constitución
-12,890 Colín Ramal Talca/
-Constitución
-14,900 Perales Ramal Talca/
-Constitución
-27,280 Sin Nombre Ramal Talca/
-Constitución
-33,850 Sin Nombre Ramal Talca/
-Constitución
-87,580 Sin Nombre Ramal Talca/
-Constitución
-87,950 Sin Nombre Ramal Talca/
-Constitución
-88,400 Constitución Ramal Talca/
-Constitución
-1,030 Sin Nombre R. Rucapequén/
-Concepción
-2,110 Sin Nombre R. Rucapequén/
-Concepción
-9,790 Colliguay R. Rucapequén/
-Concepción
-11,680 Sin Nombre R. Rucapequén/
-Concepción
-12,905 Sin Nombre R. Rucapequén/
-Concepción
-15,170 Sin Nombre R. Rucapequén/
-Concepción
-16,950 Sin Nombre R. Rucapequén/
-Concepción
-19,100 Nueva Aldea R. Rucapequén/
-Concepción
+1,915 El Mirador Ramal Talca/Constitución
+8,535 Unihue Ramal Talca/Constitución
+12,890 Colín Ramal Talca/Constitución
+14,900 Perales Ramal Talca/Constitución
+27,280 Sin Nombre Ramal Talca/Constitución
+33,850 Sin Nombre Ramal Talca/Constitución
+87,580 Sin Nombre Ramal Talca/Constitución
+87,950 Sin Nombre Ramal Talca/Constitución
+88,400 Constitución Ramal Talca/Constitución
+1,030 Sin Nombre R. Rucapequén/Concepción
+2,110 Sin Nombre R. Rucapequén/Concepción
+9,790 Colliguay R. Rucapequén/Concepción
+11,680 Sin Nombre R. Rucapequén/Concepción
+12,905 Sin Nombre R. Rucapequén/Concepción
+15,170 Sin Nombre R. Rucapequén/Concepción
+16,950 Sin Nombre R. Rucapequén/Concepción
+19,100 Nueva Aldea R. Rucapequén/Concepción
 28,370 ELIMINADO
 38,570 ELIMINADO
 48,825 ELIMINADO
@@ -881,11 +865,14 @@ ELIMINADO
 ELIMINADO
 59,690 Santa Bárbara R. Sta. Fe/
 Sta. Bárbara
-0,230 Sin Nombre R. Coigüe/Nacimiento
-2,060 Sin Nombre R. Coigüe/Nacimiento
-5,040 Sin Nombre R. Coigüe/Nacimiento
-6,600 Est. Coigüe
-Norte Ramal Coigüe/Mulchén
+0,230 Sin Nombre R. Coigüe/
+Nacimiento
+2,060 Sin Nombre R. Coigüe/
+Nacimiento
+5,040 Sin Nombre R. Coigüe/
+Nacimiento
+6,600 Est. Coigüe Ramal Coigüe/
+Norte Mulchén
 ELIMINADO
 ELIMINADO
 ELIMINADO
@@ -1040,24 +1027,15 @@ ELIMINADO
 ELIMINADO
 ELIMINADO
 52,897 Panguipulli Ramal a Panguipulli
-0,480 Antilhue Ramal Antilhue/
-Valdivia
-1,193 Circ. Antilhue Ramal Antilhue/
-Valdivia
-4,210 Sin Nombre Ramal Antilhue/
-Valdivia
-5,230 Chincuín Ramal Antilhue -
-Valdivia
-9,635 Pishuinco Ramal Antilhue/
-Valdivia
-16,180 Huellelhue Ramal Antilhue/
-Valdivia
-22,665 Sin Nombre Ramal Antilhue/
-Valdivia
-25,820 Sin Nombre Ramal Antilhue/
-Valdivia
-27,787 Valdivia Ramal Antilhue/
-Valdivia
+0,480 Antilhue Ramal Antilhue/Valdivia
+1,193 Circ. Antilhue Ramal Antilhue/Valdivia
+4,210 Sin Nombre Ramal Antilhue/Valdivia
+5,230 Chincuín Ramal Antilhue - Valdivia
+9,635 Pishuinco Ramal Antilhue/Valdivia
+16,180 Huellelhue Ramal Antilhue/Valdivia
+22,665 Sin Nombre Ramal Antilhue/Valdivia
+25,820 Sin Nombre Ramal Antilhue/Valdivia
+27,787 Valdivia Ramal Antilhue/Valdivia
 ELIMINADO
 ELIMINADO
 ELIMINADO
