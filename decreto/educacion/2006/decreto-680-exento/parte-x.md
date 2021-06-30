@@ -1,1 +1,0 @@
-Por decreto exento Nº 680, de fecha 29 de mayo de 2006, del Ministerio de Educación, se reemplazan a contar del año 2006, las normas de evaluación, promoción y titulación del Centro de Formación Técnica U. Valpo que fueran aprobadas por decreto exento de Educación Nº 228, de fecha 20 de marzo de 2002.
