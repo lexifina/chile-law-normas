@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.631, de fecha 10 de marzo de 2008, del Ministerio de Educación, se amplía el período de acreditación del Centro de Formación Técnica U. Valpo de Valparaíso por un período de cinco años, a contar de diciembre del año 2007.
-Se requiere del Centro de Formación Técnica U. Valpo el cumplimiento de acciones dentro del plazo señalado, como condición previa para la obtención de la Plena Autonomía, correspondiendo al Ministerio de Educación la verificación de su desarrollo.
