@@ -1,0 +1,1 @@
+Primer artículo.- Las solicitudes de determinación de régimen de control sanitario que se encuentren pendientes a la fecha de entrada en vigencia de la presente resolución, continuarán tramitándose de acuerdo con las reglas contenidas en este acto administrativo.
