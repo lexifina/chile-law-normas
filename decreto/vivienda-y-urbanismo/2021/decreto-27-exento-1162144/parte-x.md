@@ -1,0 +1,2 @@
+1º. - Modifícase el decreto exento Nº 43 (V. y U.), de 8 de agosto de 2018 , que aprueba Programa de Expropiaciones en la Región del Biobío, para la realización del Proyecto "Mejoramiento Red Centro de Lota y Vialidad Asociada", comuna de Lota, en el sentido de reemplazar la tabla inserta en el considerando j), por la siguiente;
+2º. - El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Concepción.
