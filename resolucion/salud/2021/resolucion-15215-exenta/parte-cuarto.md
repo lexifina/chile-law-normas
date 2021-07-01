@@ -1,0 +1,1 @@
+Cuarto: Infórmese que el incumplimiento de la medida sanitaria dispuesta quedará sujeto a las sanciones en conformidad a lo establecido en el Libro X del Código Sanitario y en el Código Penal, si procediere.
