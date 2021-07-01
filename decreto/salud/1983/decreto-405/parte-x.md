@@ -145,6 +145,11 @@ b) Derivados y análogos estructurales de la dimetiltripamina
 Diisopropiltriptamina (DIPT)
 .
 .
+4F- MDMB - BINACA: methyl (2S) - 2 - {[1 -
+4-fluorobutyl) - 1H -
+indazole-3- carbonyl]
+amino} - 3,
+3-dimethylbutanoate)
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
 sus isómeros ópticos
