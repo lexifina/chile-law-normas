@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Pinto, Región de Ñuble, señal distintiva XQK-135, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular es Agrupación de Arrieros y Criadores del Valle de Atacalco, RUT N° 65.031.000-5.
