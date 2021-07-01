@@ -1,0 +1,1 @@
+Tercero: Notifíquese a la Gobernación del Tamarugal y a la Ilustre Municipalidad de Pozo Almonte de la Región de Tarapacá, a fin de que presten la colaboración correspondiente, en atención a las facultades.
