@@ -1,6 +1,6 @@
 # Resolución 1044 EXENTA de 2021, Ministerio de Salud: MODIFICA RESOLUCIÓN Nº 309, DE 11 DE FEBRERO DE 2021, QUE DISPUSO MEDIDAS SANITARIAS EN LA COMUNA DE CABO DE HORNOS DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA ANTE EL BROTE DEL COVID-19
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157776&idVersion=2021-06-04>
-- Date: 2021-06-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de junio de 2021 (2021-06-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157776&idVersion=2021-07-01>
+- Date: 2021-07-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de julio de 2021 (2021-07-01))
 - Text layer: html
 - Units: full text (no article headings found)
