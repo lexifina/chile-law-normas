@@ -1,0 +1,1 @@
+Artículo segundo: En la nueva elección de alcalde y concejales en la comuna de San Ramón participarán los mismos candidatos inscritos para la elección del 15 y 16 de mayo de 2021, los que conservarán en la cédula respectiva el orden y número que tuvieron en dicha elección.
