@@ -1,0 +1,2 @@
+Primero: Dispóngase un Cordón Sanitario en el Pueblo de La Tirana. En consecuencia, prohíbase el ingreso y salida de dicha localidad, salvo las cosas que expresamente contemple las disposiciones emanadas por el Ministerio de Salud para la administración de la Pandemia.
+Esta medida comenzará a regir a contar de las 12:00 horas del día 1 de julio de 2021 hasta las 12:00 del día 20 de julio de 2021, si las condiciones epidemiológicas locales permiten su suspensión.

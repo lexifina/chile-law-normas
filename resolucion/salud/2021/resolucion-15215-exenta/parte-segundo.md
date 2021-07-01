@@ -1,0 +1,1 @@
+Segundo: Comuníquese la presente resolución al Jefe de la Defensa Nacional de la Región de Tarapacá, para que a través del personal de las Fuerzas Armadas y de Orden y Seguridad que estén bajo su dependencia, se implementen las medidas de control, establecidas en la presente resolución.
