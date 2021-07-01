@@ -1,0 +1,1 @@
+II. Publíquese el presente decreto en el Diario Oficial y un diario de circulación nacional, de conformidad al Art. 4, inciso final del reglamento de la ley 21.308.- Christie Silva Pulgar, Directora Cesfam Dr. Eduardo Raggio Lanata, Ilustre Municipalidad de Catemu.
