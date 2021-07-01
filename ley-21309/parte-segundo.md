@@ -1,0 +1,1 @@
+Artículo segundo.- Autorízase a la Superintendencia de Pensiones, desde la fecha de publicación de esta ley y hasta la entrada en vigencia de su articulado permanente, para contratar de manera directa a los médicos cirujanos que integrarán el Consejo Médico y el Consejo Médico de Apelaciones.
