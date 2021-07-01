@@ -1,0 +1,1 @@
+1. Certifícase, la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQD-791, para la localidad de Puerto Williams, Región de Magallanes y de la Antártica Chilena, por renuncia de su titular, Sociedad Radiodifusora Morales y Devaud Limitada, RUT Nº 76.509.790-8, de conformidad con lo dispuesto en el artículo 23º de la ley.
