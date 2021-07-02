@@ -1,0 +1,1 @@
+1º Nómbrase, a contar del 26 de enero de 2021, como Subsecretaria de la Mujer y la Equidad de Género a doña María José Abud Sittler, cédula de identidad Nº 16.210.032-7, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
