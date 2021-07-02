@@ -1,0 +1,11 @@
+1. Regularízase la comisión de servicio al extranjero para viajar al País Vasco, España, desde el día 14 al 21 de diciembre de 2018, ambas fechas inclusive, a don Felipe Santiago Salaberry Soto (RUT N° 8.826.941-1), Subsecretario de Desarrollo Regional y Administrativo, grado C de la planta Directiva Superior de la Subsecretaría de Desarrollo Regional y Administrativo, con el objeto de conocer en profundidad el modelo de descentralización de Euskadi y la experiencia desarrollada en el modelo de transferencia de competencias y financiación a nivel regional.
+2. Durante su permanencia en el extranjero, el Sr. Subsecretario conservó su cargo y siguió percibiendo sus remuneraciones habituales en moneda nacional.
+3. Por razones impostergables de buen servicio, don Felipe Santiago Salaberry Soto cumplió su comisión de servicio, sin esperar la total tramitación del presente decreto.
+4. Don Felipe Santiago Salaberry Soto presentó al Ministro del Interior y Seguridad Pública un informe con los resultados de la comisión de servicio, dentro de los 5 días hábiles siguientes a la fecha de su regreso.
+5. Cabe hacer presente que, por concepto de viáticos, se le pagó la siguiente suma:
+4 días al 100% US$ 1729,94
+2 días al 40% US$ 345,99
+TOTAL US$ 2075,93
+El Sr. Subsecretario tuvo derecho a que la Subsecretaría de Desarrollo Regional y Administrativo costeara el seguro médico, de conformidad a lo señalado por la Contraloría General de la República en dictamen N° 43.947, del año 2007. Asimismo, el Subsecretario tuvo la prerrogativa a que se costearan sus pasajes aéreos, egresos que fueron imputados de acuerdo al numeral 7 siguiente.
+6. Regularícese la entrega al Sr. Felipe Salaberry Soto de la suma de US$ 750 (setecientos cincuenta dólares) en calidad de fondos a rendir, para ser destinados a gastos que demande el desarrollo de sus actividades institucionales en el cumplimiento de la presente comisión, recursos que se encuentran debidamente rendidos.
+7. Cabe hacer presente que los gastos correspondientes tuvieron la siguiente imputación presupuestaria: al Subtítulo 21-01-004-007, al Subtítulo 22-08-007, al Subtítulo 22-12-003 y al Subtítulo 22-10-002, del presupuesto de la Subsecretaría de Desarrollo Regional y Administrativo, del año presupuestario 2018.
