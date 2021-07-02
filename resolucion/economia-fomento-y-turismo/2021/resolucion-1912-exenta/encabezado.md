@@ -1,0 +1,2 @@
+MODIFICA RESOLUCIÓN N° 3.011 EXENTA, DE 2015, DE ESTA SUBSECRETARÍA, QUE APROBÓ EL PLAN DE MANEJO, PARA LOS RECURSOS HUEPO, NAVAJUELA Y TAQUILLA DEL GOLFO DE ARAUCO, REGIÓN DEL BIOBÍO
+Por resolución exenta N° 1.912, de 25 de junio de 2021, modifícase la resolución exenta N° 3.011 , de 2015, modificada por la resolución exenta N° 559, de 2018 y N° 2.078, de 2019, todas de esta Subsecretaría, que aprobó el Plan de Manejo de los recursos Huepo, Navajuela y Taquilla del Golfo de Arauco, Región del Biobío, en el sentido de reemplazar su resuelvo número 3.-, por el siguiente:
