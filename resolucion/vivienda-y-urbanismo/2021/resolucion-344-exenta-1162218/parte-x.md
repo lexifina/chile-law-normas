@@ -1,0 +1,2 @@
+1. Modifíquese la resolución exenta Nº 155, de fecha 1 de abril de 2021 , reemplazando el cuadro inserto en su resuelvo 2 que los nuevos plazos correspondientes a los procesos y fases de postulación y selección de este llamado, serán los siguientes:
+2. Téngase presente que en todo lo no modificado por el presente acto, se mantiene plenamente vigente la resolución exenta primigenia, esto es, la Nº 155 de fecha 1 de abril de 2021, emitida por esta Seremi Minvu.
