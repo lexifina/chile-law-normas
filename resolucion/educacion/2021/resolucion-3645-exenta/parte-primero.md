@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar del día 8 de junio de 2021, el consejero señor Gustavo Graef Marino, cédula nacional de identidad Nº 7.013.505-1, en representación de la Asociación de Directores y Guionistas de Chile por un período de cuatro años.
