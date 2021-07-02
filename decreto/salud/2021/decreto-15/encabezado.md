@@ -1,0 +1,8 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA REGIÓN DE ATACAMA
+Núm. 15.- Santiago, 23 de abril de 2021.
+Vistos:
+DFL N° 1 de 2005 del Minsiterio de Salud, que fija texto refundido, coordinado y sistematizado del DL N° 2.763, de 1979 y las leyes N° 18.933 y N° 18.469; artículo 26 del DFL N° 1-19.653, de 2000, del Ministerio de Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículo 147 del DFL N° 29, de 2004, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; ley N° 19.880, que establece Bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; la facultad que me confiere el artículo 32 N° 10 de la Constitución Política de la República de Chile; y la resolución N° 6, de 2019, de Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de las materias de personal que se indican, y
+Considerando:
+Primero: Que, por decreto N° 3, de fecha 21 de enero de 2020, del Ministerio de Salud , se designó a D. Bastián Alejandro Hermosilla Noriega en el cargo de Secretario Regional Ministerial de Salud de la Región de Atacama a contar del 1 de enero de 2020.
+Segundo: Que, con fecha 1 de marzo de 2021, D. Bastián Alejandro Hermosilla Noriega, presentó su Renuncia Voluntaria al cargo Secretario Regional Ministerial de la Región de Atacama, a contar del 23 de marzo de 2021.
+Decreto:
