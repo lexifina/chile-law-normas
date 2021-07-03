@@ -1,0 +1,11 @@
+ESTABLECE NORMA ESPECÍFICA DE CERTIFICACIÓN DE SEMILLAS DE ESPECIES FORRAJERAS Y DEROGA RESOLUCIÓN N° 6.331, DE 2012
+Núm. 3.832 exenta.- Santiago, 18 de junio de 2021.
+Vistos:
+La Ley 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley 1.764, de 1977, que fija normas para la Investigación, Producción y Comercio de Semillas y el decreto N° 188, de 1978, del Ministerio de Agricultura, reglamentario del anterior; Normas y Reglamentos del 2019, Anexo VI Sistema de la OCDE para la certificación varietal de semillas de Gramíneas y Leguminosas; resolución N° 6.331, de 2012, que establece Norma Específica de Certificación de Semillas de Especies Forrajeras y modifica resolución 2.091, de 1994; resolución N° 2.638, de 2019, que establece Normas Generales de Certificación de Semillas y Especies Agrícolas; resolución N° 7.688, de 2013, establece lista de malezas no cuarentenarias reglamentadas para el comercio de semillas y la resolución N° 2.433, de 2012, que delega atribuciones en autoridades del Servicio Agrícola y Ganadero y deroga resoluciones que indica; y la resolución N° 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, corresponde al Servicio Agrícola y Ganadero, en el ámbito de sus competencias, dictar las normas generales y específicas sobre certificación de semillas, las cuales tienen como propósito establecer las regulaciones para la producción de semilla certificada.
+2. Que, dada la fecha de la última modificación, se hace necesario perfeccionar las regulaciones establecidas al productor de semillas, como asimismo actualizar los requisitos de aislación, pureza varietal, rotación y armonizarlas con las normas internacionales en la materia.
+3. Que, se hace necesario evaluar las especies forrajeras que comprende esta norma a modo de incluir nuevas y eliminar aquellas que ya no tiene interés en producirlas bajo el sistema de certificación varietal de semillas.
+4. Que, se requiere establecer regulaciones para la mantención de las variedades de especies forrajeras que ingresen al proceso de certificación.
+5. Que, el proyecto modificatorio de la Norma Específica de Certificación de Semillas de Especies Forrajeras ha sido sometido a consideración del Comité Técnico Normativo, reunido el 3 de diciembre del año 2020.
+Resuelvo:
