@@ -1,0 +1,2 @@
+1. Establézcase la postergación de los permisos de Subdivisión, Loteo o Urbanización Predial y de Construcciones, en el territorio comprendido por las coordenadas del polígono del Humedal Paso Seco Sur, propuesto para su reconocimiento como Humedal Urbano.
+2. Se establece un plazo de 3 meses de postergación de los permisos de Subdivisión, Loteo o Urbanización Predial y de Construcciones, a contar de la fecha de publicación del presente decreto.
