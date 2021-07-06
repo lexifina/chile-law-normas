@@ -2908,7 +2908,7 @@ Todas las calles y avenidas del área regida por el Plan Regulador deberán cont
 Sin perjuicio de lo establecido en el Art. 57, toda nueva vía que contemple un ancho entre líneas oficiales igual o superior a 20,00m, deberá incluir ciclovía.
 TITULO 2
 NORMAS ESPECIFICAS DE VIALIDAD
-definidas en el PRCC como Estructurantes, con la indicación de sus tramos correspondi entes, su jerarquía, su faja existente (esto es, anch o mínimo existente entre líneas oficiales) y faja proyectad a (esto es, ancho mínimo proyectado entre líneas oficiales), y sus condiciones especiales si corresponde.
+definidas en el PRCC como Estructurantes, con la indicación de su s tramos correspondientes, su jerarquía, su faja existente (esto es, ancho mínimo existente entre líneas oficiales) y faja proyectada (esto es, ancho mínimo proyectado entre líneas oficiales), y sus condiciones especiales si corresponde.
 VIAS EXPRESAS
 VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 45.
 VIAS TRONCALES
