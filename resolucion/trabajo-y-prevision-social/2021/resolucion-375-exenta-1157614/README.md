@@ -1,6 +1,6 @@
 # Resolución 375 EXENTA de 2021, Ministerio del Trabajo y Previsión Social: POSTERGA EL PLAZO ESTABLECIDO EN ARTÍCULO PRIMERO DE LAS DISPOSICIONES TRANSITORIAS DE LA RESOLUCIÓN Nº 2.788 EXENTA, DE 18 DE DICIEMBRE DE 2019, PUBLICADA EN EL DIARIO OFICIAL DE 27 DE DICIEMBRE DE 2019, QUE ESTABLECE UN SISTEMA OBLIGATORIO DE REGISTRO Y CONTROL DE ASISTENCIA, HORAS DE TRABAJO Y DESCANSOS, PARA EL PERSONAL DE CHOFERES Y AUXILIARES DE LA LOCOMOCIÓN COLECTIVA INTERURBANA Y DE SERVICIOS INTERURBANOS DE TRANSPORTE DE PASAJEROS, EN LOS TÉRMINOS QUE INDICA Y DEJA SIN EFECTO RESOLUCIÓN EXENTA QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157614&idVersion=2021-03-31>
-- Date: 2021-03-31 (LeyChile (BCN), versión «Texto Original» vigente desde el 31 de marzo de 2021 (2021-03-31); publicada en el Diario Oficial el 31 de marzo de 2021, promulgada el 24 de marzo de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157614&idVersion=2021-07-06>
+- Date: 2021-07-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de julio de 2021 (2021-07-06))
 - Text layer: html
 - Units: full text (no article headings found)
