@@ -1,0 +1,6 @@
+Artículo segundo: Las funciones específicas del Consejo serán las siguientes:
+a) Asesorar al Ministro de Educación y al Subsecretario de Educación Superior en las oportunidades que estos le soliciten, respecto a la elaboración y coordinación, de políticas y programas para la educación superior, especialmente en materias destinadas a su desarrollo, promoción, internacionalización y mejoramiento continuo, tanto en el subsistema universitario como en el técnico profesional.
+b) Servir de instancia de coordinación entre sus respectivos miembros, con el objetivo de que las consideraciones y propuestas del Consejo estén reflejadas en las diferentes realidades de las instituciones de educación superior.
+c) Promover la colaboración entre los participantes del Consejo, reconociendo y valorando las particularidades de cada institución formativa y de cada subsistema.
+Las anotadas funciones que desarrollará el Consejo son de naturaleza consultiva y en ningún caso pueden importar el desarrollo de acciones de carácter ejecutivo.
+Para cumplir con sus funciones de asesoría y coordinación, el Ministro de Educación o el Subsecretario de Educación Superior podrán convocar a mesas de trabajo dentro del Consejo e invitar a personas expertas en determinadas materias en sus sesiones.
