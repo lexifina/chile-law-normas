@@ -1,0 +1,1 @@
+Por resolución exenta N° 1.933, de 1 de julio de 2021, de esta Subsecretaría, se modifica resolución N° 3.612 de 2009 , de esta Subsecretaría, en la forma señalada en la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
