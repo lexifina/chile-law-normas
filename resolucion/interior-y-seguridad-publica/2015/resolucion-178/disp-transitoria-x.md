@@ -1,0 +1,1 @@
+Artículo transitorio.- Para la distribución de los recursos del Fondo de Incentivo al Mejoramiento de la Gestión Municipal, considerado en el Presupuesto del año 2021, de esta Subsecretaría, la aplicación de los indicadores a que se refiere el artículo tercero de esta resolución, atenderá a la información disponible del año 2019.
