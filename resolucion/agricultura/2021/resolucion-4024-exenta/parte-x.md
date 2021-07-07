@@ -1,0 +1,2 @@
+1. Reemplácese el resuelvo del artículo Nº 1, Numeral I letra c), de la resolución exenta Nº 5.580, de 2005 , que Establece Requisitos para el Funcionamiento de Fábricas y Plantas elaboradoras de alimentos y suplementos para animales y deroga resolución que indica, citada en los vistos, por el siguiente:
+"c. Disponer de vías de tránsito interiores, pavimentadas, asfaltadas, o de un material estabilizado, compactado y no inundable, que evite el levantamiento de polvo."
