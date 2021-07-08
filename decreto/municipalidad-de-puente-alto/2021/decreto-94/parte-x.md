@@ -1,0 +1,1 @@
+Modifíquese el reglamento Nº 32, de 2018 , en su Art. 2º letra c) correspondiente al cargo grado 9º, Específico, donde dice: "Título Profesional de Ingeniero en Gestión", debe decir: "Título Profesional de Ingeniero en Gestión Pública".
