@@ -1,0 +1,1 @@
+Artículo segundo: Remítase copia del presente acto administrativo a las universidades para efectos de que arbitren los medios necesarios para la rendición de la segunda evaluación diagnóstica de los estudiantes individualizados en el artículo anterior.
