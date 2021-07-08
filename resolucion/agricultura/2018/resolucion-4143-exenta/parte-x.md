@@ -2,13 +2,17 @@
 1.1 El envío deberá venir amparado por un Certificado Fitosanitario Oficial del país de origen, en el cual conste la siguiente declaración adicional:
 El envío fue sometido a un tratamiento para el control de Trogoderma granarium (Col., Dermestidae), Corcyra cephalonica (Lep., Tortricidae), Caryedon serratus (Col., Bruchidae), Callosobruchus analis (Col., Bruchidae), Callosobruchus theobromae (Col., Bruchidae). Se deberá especificar el tratamiento en la Sección III del certificado fitosanitario indicando producto, dosis, tiempo de exposición, temperatura del producto y fecha de tratamiento, según corresponda.
 2. Se aceptará como declaración adicional alternativa, que la/s plaga/s no está/n presente/s en el país de origen.
-3. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
-3.1 Para control de Trogoderma granarium (Coleoptera: Dermestidae), Corcyra cephalonica (Lep., Tortricidae), Caryedon serratus (Col., Bruchidae), Callosobruchus analis (Col., Bruchidae), Callosobruchus theobromae (Col., Bruchidae).
-PRODUCTO: BROMURO DE METILO (presión atmosférica normal)
-Treatment: T302-c-3-MB (Q" gas only) in NAP-chamber.
-3.2 Para control de insectos de la Familia Bruchidae y Corcyra cephalonica (Lepidoptera, Tortricidae).
-PRODUCTO: FOSFINA
-FAO. Manual de fumigación para control de insectos.
+3. Se aceptarán como tratamientos de fumigación las siguientes alternativas, las cuales deberán ser realizadas en origen:
+3.1 Para control de Trogoderma granarium (Coleoptera: Dermestidae), Corcyra cephalonica (Lep., Pyralidae), Caryedon serratus (Col., Bruchidae), Callosobruchus analis (Col., Bruchidae), Callosobruchustheobromae (Col., Bruchidae).
+PRODUCTO: BROMURO DE METILO (Presión Atmosférica Normal).
+.
+Basado en Fuente: USDA Manual de Tratamiento: T302-c-1 Bromuro de Metilo
+* Para granos de maní utilizar temperaturas sobre 26,5° C con sus respectivas dosis de bromuro de metilo.
+3.2. Para control de insectos de la Familia Bruchidae y Corcyra cephalonica (Lepidoptera, Pyralidae):
+PRODUCTO: FOSFINA (Presión atmosférica normal)
+.
+Fuente FAO. Manual de fumigación para control de insectos.
+* Se deberán realizar mediciones de concentración cada 24 hrs. y la concentración mínima no deberá ser inferior a 200 ppm durante todo el transcurso del tratamiento.
 4. Los envíos una vez sometidos al tratamiento de fumigación, deberán mantenerse resguardados en el lugar de acopio, durante el despacho y transporte a Chile.
 5. El envío debe venir libre de suelo y otros restos vegetales.
 6. Los envases deberán ser de primer uso, no permitiéndose el reenvase, cerrados, resistentes a la manipulación y etiquetados o rotulados de acuerdo a normativa SAG vigente.
