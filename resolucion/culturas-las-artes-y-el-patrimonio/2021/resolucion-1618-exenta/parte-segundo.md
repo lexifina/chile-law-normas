@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente desempeñará sus funciones por el tiempo que falte hasta completar el período de dos años por el cual fue designada su antecesora y deberá asumir sus funciones a partir de la fecha de la total tramitación del presente acto administrativo, lo que incluye su publicación en el Diario Oficial.
