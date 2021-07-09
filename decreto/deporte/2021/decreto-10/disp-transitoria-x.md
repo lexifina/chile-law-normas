@@ -1,0 +1,1 @@
+Artículo transitorio: Déjase establecido que, se podrá tramitar físicamente las solicitudes señaladas en el presente Reglamento, hasta la entrada en vigencia de la Ley N° 21.180, de Transformación Digital del Estado, conforme a las disposiciones transitorias dispuestas en dicho cuerpo legal.
