@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 6 de enero de 2021, la renuncia voluntaria presentada por doña Alicia Lorena Gallardo Lagno, cédula nacional de identidad N° 8.547.152-K, al cargo de Directora Nacional del Servicio Nacional de Pesca y Acuicultura.
