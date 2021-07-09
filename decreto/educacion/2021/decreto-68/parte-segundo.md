@@ -1,0 +1,1 @@
+Artículo segundo.- En todo lo no modificado, continúa vigente el decreto Nº 20, de 2021, del Ministerio de Educación, que fija denominación, ámbito de competencia territorial, domicilio y calendario de instalación con las fechas en que iniciarán funciones los Servicios Locales de Educación Pública que indica.
