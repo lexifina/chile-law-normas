@@ -1,6 +1,6 @@
 # Resolución 2398 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL 1º LLAMADO EN CONDICIONES ESPECIALES 2019 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1137218&idVersion=2020-10-14>
-- Date: 2020-10-14 (LeyChile (BCN), versión «Intermedio» vigente desde el 14 de octubre de 2020 (2020-10-14))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1137218&idVersion=2021-07-09>
+- Date: 2021-07-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de julio de 2021 (2021-07-09))
 - Text layer: html
 - Units: full text (no article headings found)
