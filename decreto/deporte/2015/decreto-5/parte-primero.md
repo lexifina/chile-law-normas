@@ -1,1 +1,0 @@
-Artículo primero: Las Modalidades o Especialidades deportivas incorporadas en cualquier sistema de registro del Instituto Nacional del Deporte, dispondrán del término de un año a contar de la fecha de publicación del presente Reglamento para actualizar su situación ante el Ministerio del Deporte.
