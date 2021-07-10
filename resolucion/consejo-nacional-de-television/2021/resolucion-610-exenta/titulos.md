@@ -1,0 +1,1 @@
+Primero: Cúmplase el acuerdo del Consejo Nacional de Televisión de 5 de julio de 2021, que aprobó la "Adecuación de Normas Generales para la Aplicación de la Sanción de Multa", y cuyo tenor literal es el siguiente:
