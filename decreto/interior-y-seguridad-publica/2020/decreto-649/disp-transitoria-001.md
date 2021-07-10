@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los gobiernos regionales deberán constituir el Comité Regional de Ciencia, Tecnología e Innovación para el Desarrollo dentro de los ciento ochenta días siguientes a la publicación en el Diario Oficial del presente reglamento.
