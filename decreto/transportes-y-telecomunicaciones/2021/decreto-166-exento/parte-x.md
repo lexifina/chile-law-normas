@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, cuyo titular es la empresa Infraco SpA, RUT Nº 77.122.635-3, con domicilio en Avenida Providencia Nº111, comuna de Providencia, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar su concesión, individualizada en la letra g) de los vistos, en el sentido de modificar la dirección de un nodo emisor de fibra óptica en la comuna de Paine, Región Metropolitana de Santiago, según se indica a continuación:
+Donde dice:
+Debe decir:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo del Ministerio de Transportes y Telecomunicaciones, señalado en la letra g) de los vistos.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
