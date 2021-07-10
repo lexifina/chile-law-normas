@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Raúl Figueroa Salas, Ministro de Educación.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
