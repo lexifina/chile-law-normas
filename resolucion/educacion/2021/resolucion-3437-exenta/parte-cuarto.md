@@ -1,0 +1,1 @@
+Artículo cuarto: Establécese para el caso calificado de menor demanda curricular, que la retribución será un 25% menor para el grupo 2 y un 30% menor para el grupo 3, ambos determinados en el artículo segundo del presente acto. Así, el número de horas mínimas a retribuir se fija de acuerdo a la siguiente tabla:
