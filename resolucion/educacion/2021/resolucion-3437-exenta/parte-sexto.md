@@ -1,0 +1,1 @@
+Artículo sexto: Determínase el cálculo de las horas mínimas a retribuir cuando concurran copulativamente ambos casos calificados, indicados en el artículo primero, de la forma en que se establece en la siguiente tabla:
