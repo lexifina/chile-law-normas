@@ -1,0 +1,1 @@
+Artículo quinto: Determínase para el segundo caso calificado del artículo primero, que las horas retribuidas en un establecimiento educacional ubicado en una zona rural serán valoradas en un 50% adicional a aquellas retribuidas en zonas sin dicha calificación.
