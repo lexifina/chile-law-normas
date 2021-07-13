@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento, decreto exento N° 129 de fecha 22/12/2020 de SCTCI.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.

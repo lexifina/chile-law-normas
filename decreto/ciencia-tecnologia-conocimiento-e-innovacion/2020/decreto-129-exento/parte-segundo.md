@@ -1,0 +1,1 @@
+Articulo segundo: El Ministerio de Ciencia, Tecnología, Conocimiento e Innovación deberá determinar los controles internos y resguardos que proceda, y determinar el lugar o los lugares en que los vehículos de su propiedad deban dejarse al término de la jornada de trabajo, de conformidad con lo dispuesto en el artículo 6° del decreto ley N° 799, de 1974.
