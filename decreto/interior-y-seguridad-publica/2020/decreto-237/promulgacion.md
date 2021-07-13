@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Ignacio Briones Rojas, Ministro de Hacienda.- Felipe Ward Edwards, Ministro Secretario General de la Presidencia.- Cristián Monckeberg Bruner, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a usted para su conocimiento.- Atentamente, María Paz Troncoso P., Subsecretaria de Desarrollo Regional y Administrativo.
