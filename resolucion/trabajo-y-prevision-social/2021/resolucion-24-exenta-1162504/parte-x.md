@@ -1,0 +1,1 @@
+Por resolución exenta I N° 24, de fecha 15 de junio de 2021, el Jefe del Departamento de Administración e Inmobiliaria aprobó el "Contrato de Arrendamiento", suscrito el 31 de mayo de 2021, entre este Instituto de Previsión Social y don Abel Herminio Bórquez Mayorga, respecto del inmueble ubicado en calle Río Maitén N° 518, comuna y ciudad de Cochrane, Región de Aysén.-
