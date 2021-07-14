@@ -1,0 +1,4 @@
+1. Declárese en abandono los siguientes vehículos que se encuentran en el recinto "Bodega Municipal", ubicado en calle Arturo Prat N° 330, de la ciudad y comuna de Los Sauces, si no fueren reclamados y retirados por sus respectivos dueños, previo pago de los derechos municipales, hasta las 14:00 horas del día 30 de agosto de 2021:
+2. Establézcase que los vehículos que no fueren reclamados y retirados dentro del plazo indicado en el presente decreto, serán rematados en pública subasta que será ordenada por decreto de esta Municipalidad.
+3. Publíquese el presente decreto en un diario de la comuna o de la capital de la provincia, o de la capital de la región, en cumplimiento de lo dispuesto en el artículo 629° del Código Civil.
+4. Publíquese el presente decreto en el Diario Oficial, en cumplimiento de lo dispuesto en los artículos 45 y 48 de la ley N° 19.880.
