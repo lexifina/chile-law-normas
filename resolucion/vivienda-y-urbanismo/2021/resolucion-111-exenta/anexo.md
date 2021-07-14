@@ -5,7 +5,7 @@ Los PSAT deberán presentar los siguientes antecedentes como parte de la Carpeta
 ANTECEDENTES GENERALES
 a) Informe diagnóstico del condominio actualizado con la justificación de reposición de redes sanitarias y propuesta (suelo salino), incluyendo estadísticas del consumo que indique los problemas de filtración.
 b) Carta compromiso de trabajo entre PSAT, representante y beneficiarios.
-c) Certificado de factibilidad sanitaria vigente.
+c) Eliminada.
 d) Copia certificado de título profesional proyectista.
 e) Certificado de inscripción vigente del consultor en el área de Obras Sanitarias del Registro del Minvu.
 f) Especificaciones Técnicas Generales.
