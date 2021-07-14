@@ -1,0 +1,1 @@
+Artículo transitorio: Las disposiciones del presente decreto entrarán en vigencia una vez que asuman los primeros Gobernadores Regionales electos, de conformidad a lo establecido en el artículo primero transitorio de la ley Nº 21.073.
