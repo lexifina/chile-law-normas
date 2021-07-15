@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese un extracto en el Diario Oficial y los documentos en la página web del Instituto www.ispch.cl.- Heriberto García Escorza, Director (S), Instituto de Salud Pública de Chile.
