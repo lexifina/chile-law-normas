@@ -16,9 +16,9 @@ REGIÓN DE TARAPACÁ
 TITULAR
 Institución Armada
 Grado Vicealmirante
-Apellidos Marcic Conley
-Nombre Yerko
-RUN 8.882.710-4
+Apellidos FERNÁNDEZ Morales
+Nombre José
+RUN 9.105.402-7
 REEMPLAZANTE
 Institución Fuerza Aérea
 Grado General de Brigada Aérea (A)
@@ -68,9 +68,9 @@ REGIÓN DE VALPARAÍSO
 TITULAR
 Institución Armada
 Grado Contraalmirante
-Apellidos Navajas Santini
-Nombre Ramiro
-RUN 9.056.738-1
+Apellidos CABRERA Salazar
+Nombre Fernando
+RUN 10.192.344-4
 REEMPLAZANTE
 Institución Armada
 Grado Contraalmirante
@@ -81,9 +81,9 @@ REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Cuéllar Loyola
-Nombre Luis
-RUN 11.565.532-9
+Apellidos AMENGUAL Escobar
+Nombre Patricio
+RUN 10.534.643-3
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
@@ -133,9 +133,9 @@ REGIÓN DE LA ARAUCANÍA
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Núñez Morales
-Nombre Marcelo
-RUN 9.028.592-0
+Apellidos PASCUAL Robin
+Nombre Pedro
+RUN 9.233.710-3
 REEMPLAZANTE
 Institución Ejército
 Grado General de Brigada
@@ -165,9 +165,9 @@ RUN 7.763.816-4
 REEMPLAZANTE
 Institución Armada
 Grado Contraalmirante
-Apellidos Ahrens Angulo
-Nombre Alberto
-RUN 8.602.772-0
+Apellidos ARENAS Menares
+Nombre Mauricio
+RUN 7.689.523-6
 REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
 TITULAR
 Institución Ejército
