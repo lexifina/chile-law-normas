@@ -1,0 +1,2 @@
+Resolución exenta Nº 2.959, de 1 de julio de 2021, del Instituto de Salud Pública de Chile, que clasifica los Productos de uso oftálmico con Carmelosa sódica, como dispositivos médicos.
+El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, en el siguiente link: http://www.ispch.cl/resoluciones.-
