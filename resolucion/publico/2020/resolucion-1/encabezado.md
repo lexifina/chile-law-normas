@@ -1,0 +1,9 @@
+NOMBRA FISCAL REGIONAL DE LA FISCALÍA REGIONAL DE ARICA Y PARINACOTA
+Núm. FN/MP TR 1.- Santiago, 11 de diciembre de 2020.
+Considerando:
+1º Que este Fiscal Nacional del Ministerio Público, mediante oficio Nº 678/2020, informó a la Iltma. Corte de Apelaciones de Arica que la actual Fiscal Regional de la Región de Arica y Parinacota, doña Javiera Andrea López Ossandón, cesa en sus funciones el día 1 de febrero del año 2021, dado que expira el plazo legal respectivo.
+2º Que por Acuerdo del Pleno de la Iltma. Corte de Apelaciones de Arica se resolvió llamar a concurso público de antecedentes para la integración de la terna destinada a proveer el cargo de Fiscal Regional de la Fiscalía Regional de Arica y Parinacota, siendo publicado los días 7 y 8 de noviembre del presente año.
+3º Que fue remitida a este Fiscal Nacional, con fecha de ingreso a Gabinete de esta Fiscalía Nacional del día 1 de diciembre del año 2020, Acta del Pleno de la Iltma. Corte de Apelaciones de Arica, de 23 de noviembre del año 2020, en que se comunica la correspondiente terna, junto al expediente sobre concurso público abierto, terna en la que se incluyen a los abogados don Mario Eduardo Carrera Guerrero, RUT 12.834.953-7; don Aquiles Enrique Cubillos Cubillos, RUT 12.644.676-4, y don Richard Antonio Toledo Hidalgo, RUT 13.006.211-3.
+4º Que conforme a lo previsto en el artículo 86 de la Constitución Política de la República, y 29 de la ley Nº19.640, los Fiscales Regionales serán nombrados por el Fiscal Nacional, a propuesta en terna de la Corte de Apelaciones respectiva.
+5º Que con el mérito de los antecedentes de los abogados incluidos en la terna formada por la Iltma. Corte de Apelaciones de Arica, y Vistos, lo dispuesto en los artículos 86 y 87 de la Constitución Política de la República y en los artículos 29, 30, 71 y 74 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público;
+Resuelvo:
