@@ -1,0 +1,2 @@
+COMUNICA INICIO DEL PROCEDIMIENTO DE EVALUACIÓN AMBIENTAL ESTRATÉGICA DEL ESTUDIO DE FRANJAS ENTRE RÍOS - PICHIRROPULLI, ASOCIADO AL DECRETO EXENTO Nº 4/2019 DEL MINISTERIO DE ENERGÍA
+Mediante resolución exenta Nº 59, del 6 de julio de 2021, la Subsecretaría de Energía, comunicó a la Subsecretaría del Medio Ambiente, el inicio del procedimiento de Evaluación Ambiental Estratégica aplicable al Estudio de Franjas Entre Ríos - Pichirropulli, cuyo contenido en extracto se indica a continuación:
