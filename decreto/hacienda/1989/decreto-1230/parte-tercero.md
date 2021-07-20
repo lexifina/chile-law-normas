@@ -192,12 +192,17 @@ Esperanza de concentrado de
 22°43'30" S y cobre y todo
 70°18'30" W tipo de operaciones
 aduaneras.
-20.Terminal Marítimo Permanente Paso de personas,
-Vopak Oxiquim, exportación e importación
-en la comuna de de graneles líquidos,
-Mejillones rancho de naves y
+20.Terminal Permanente Paso de
+Marítimo personas,
+Oxiquim, exportación e
+en la importación
+comuna de de graneles
+Mejillones líquidos,
+rancho de
+naves y
 todo tipo de
-operaciones aduaneras.
+operaciones
+aduaneras.
 21.Muelle Terquim Permanente Paso de personas,
 S.A., ubicado en exportación e
 la bahía de importación de graneles
@@ -405,6 +410,11 @@ líquidos y
 gaseosos
 y rancho de
 naves.
+9. Terminal Permanente Importación
+Marítimo y exportación
+Oxiquim de graneles
+líquidos
+y gaseosos.
 H. SUJETOS A LA JURISDICCION DE LA ADUANA DE LOS ANDES:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Llaretas Temporal Paso de personas y
@@ -531,15 +541,13 @@ naves.
 71º07'06" exportación y
 tránsito de graneles
 líquidos y gaseosos.
-24. Paso de Reigolil Temporal Paso de
-39°07' S Personas
-71°25' W" (Rogativas
-Indígenas)
-25. Aeródromo La Permanente Paso de
-Araucanía personas
-38º55'33.24" S y todo tipo
-72º39'05.73" W de operaciones
-aduaneras
+24. Paso de Reigolil Temporal Paso de Personas
+39°07' S (Rogativas Indígenas)
+71°25' W"
+25. Aeródromo La Permanente Paso de personas y
+Araucanía todo tipo de
+38º55'33.24" S operaciones
+72º39'05.73" W aduaneras
 26. Puerto Permanente Operaciones de
 Industrial importación y
 Cabo Froward exportación.
