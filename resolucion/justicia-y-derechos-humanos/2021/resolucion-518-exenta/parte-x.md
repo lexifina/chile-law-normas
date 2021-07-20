@@ -1,0 +1,2 @@
+1°.- Desígnese Administrador Provisional de la residencia "RLP-PER Residencia para Lactantes y Preescolares Francisco de Tupahue 1", por un periodo de seis meses a contar del 1 de julio de 2021, fecha en que quedó ejecutoriada la resolución que dispuso su administración provisional, al funcionario de la Dirección Regional del Biobío del Servicio Nacional de Menores doña Lorena del Pilar Villa Valenzuela, cédula de identidad N° 10.213.056-1.
+2°.- Publíquese el contenido de la presente resolución exenta en el Diario Oficial.
