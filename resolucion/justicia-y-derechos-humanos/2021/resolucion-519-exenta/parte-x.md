@@ -1,0 +1,2 @@
+1° Desígnese Administrador Provisional de la residencia "RLP - PER Residencia para Lactantes y Preescolares Jacinta de Tupahue 2", por un período de seis meses a contar del 30 de junio de 2021 al funcionario de la Dirección Regional del Biobío del Servicio Nacional de Menores don Luis Fernando Mujica Beltrán, cédula de identidad Nº 11.948.014-0.
+2° Publíquese el contenido de la presente resolución exenta en el Diario Oficial.
