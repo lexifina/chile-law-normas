@@ -1,0 +1,1 @@
+Artículo segundo: El Rector individualizado precedentemente, por razones impostergables de buen servicio, asumirá sus funciones a contar del 1 de mayo de 2021, sin esperar la total tramitación del presente decreto. Para tal fin, le podrán ser asignados aquellos recursos indispensables para gastos operacionales iniciales, previa presentación de la respectiva planificación.
