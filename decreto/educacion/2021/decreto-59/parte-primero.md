@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 1 de mayo de 2021, a don Osmán Alfredo Núñez Mascayano, cédula de identidad N° 9.301.995-4, en el cargo de Rector del Centro de Formación Técnica de la Región del Biobío, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, desde el 1 de mayo de 2021 hasta el 1 de mayo de 2025.
