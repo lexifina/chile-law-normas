@@ -1,0 +1,1 @@
+Artículo primero: Elimínase, conforme dispone el artículo 90 ter de la Ley General de Pesca y Acuicultura , del Registro Nacional de Acuicultura la inscripción de las pisciculturas que pasa a individualizar, previa audiencia de sus titulares, conforme se indica en el considerando octavo del presente acto administrativo:
