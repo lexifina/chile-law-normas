@@ -1,0 +1,1 @@
+Artículo tercero: El Centro de Formación Técnica de la Región del Biobío, una vez totalmente tramitado el presente decreto, deberá suscribir y aprobar el contrato de trabajo respectivo, de conformidad a lo señalado en el artículo 22, del DFL N° 23, de 2017, de esta Secretaría de Estado y a la normativa que resulte pertinente.
