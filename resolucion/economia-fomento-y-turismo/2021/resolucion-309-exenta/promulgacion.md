@@ -1,0 +1,1 @@
+Comuníquese y publíquese a texto íntegro en el Diario Oficial y en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.- Jessica Fuentes Olmos, Directora Nacional (S), Servicio Nacional de Pesca y Acuicultura.

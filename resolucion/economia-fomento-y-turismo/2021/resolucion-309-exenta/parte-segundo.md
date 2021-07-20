@@ -1,0 +1,1 @@
+Artículo segundo: Notifíquese la presente resolución, en conformidad a los artículos 45, 48 y 49 de la ley Nº 19.880, citada en Vistos, mediante la publicación de su texto íntegro en el Diario Oficial.
