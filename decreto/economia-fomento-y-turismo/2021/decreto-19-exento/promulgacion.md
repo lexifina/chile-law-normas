@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese, publíquese y comuníquese a la Dirección Nacional del Servicio Civil.- Por orden del Presidente de la República.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- María Emilia Undurraga Marimón, Ministra de Agricultura.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
