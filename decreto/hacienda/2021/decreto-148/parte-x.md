@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Superintendente de Casinos y Juegos, grado 1°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala de Sueldos del DL. 3.551, de 1980, con 44 horas semanales, para desempeñar funciones de Directiva, de Superintendencia de Casinos de Juego. Sin Dependencia.
+Orden de subrogación N° 1, Carlos Patricio Arriagada Pérez, RUN N° 10110873-2 a contar del 1 de julio de 2021, quien se desempeña como Jefe de División grado 2° de la planta de Directivos en Superintendencia de Casinos de Juego.
+Cargo de Superintendente de Casinos y Juegos, grado 1°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala de Sueldos del DL 3.551, de 1980, con 44 horas semanales, para desempeñar funciones de Directiva, de Superintendencia de Casinos de Juego. Sin Dependencia.
+Orden de subrogación N° 2, Manuel Antonio Zárate Campos, RUN N° 12239206-6 a contar del 1 de julio de 2021, quien se desempeña como Jefe de División grado 2° de la planta de Directivos en Superintendencia de Casinos de Juego.
+Cargo de Superintendente de Casinos y Juegos, grado 1°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala de Sueldos del DL 3.551, de 1980, con 44 horas semanales, para desempeñar funciones de Directiva, de Superintendencia de Casinos de Juego. Sin Dependencia.
+Orden de subrogación N° 3, Marco Antonio Cáceres Obreque, RUN N° 9345276-3 a contar del 1 de julio de 2021, quien se desempeña como Jefe de División grado 2° de la planta de Directivos en Superintendencia de Casinos de Juego.
