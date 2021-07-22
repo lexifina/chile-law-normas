@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Lo señalado en el artículo 10 del presente reglamento sobre el sistema de acceso de los estudiantes a los Centros de Formación Técnica Estatales establecido en el párrafo 3 del Título I de la ley N° 21.091, se sujetará a lo dispuesto en el artículo 4° transitorio de la citada ley.
