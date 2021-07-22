@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Los plazos y condiciones para la implementación del Piloto de Marco de Cualificaciones y del Marco de Cualificaciones Técnico Profesional se sujetará a lo dispuesto el artículo 5° transitorio de la ley 21.091.
