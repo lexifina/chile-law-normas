@@ -1,0 +1,3 @@
+1. Modifíquese la resolución exenta N° 199, de 26 de febrero de 2021, del Ministerio de Salud , que declara que los productos destinados a la higiene de manos con ingredientes de acción antibacteriana corresponden a un cosmético especial, en siguiente sentido:
+1.1 Reemplácese en la parte resolutiva, en los numerales 8 y 9, el plazo de 120 días corridos por 240 días corridos, contados a partir de la fecha de publicación de esa resolución en el Diario Oficial.
+2. En todo lo no modificado por la presente resolución, manténgase vigente la resolución exenta N° 199, de 26 de febrero de 2021, del Ministerio de Salud.
