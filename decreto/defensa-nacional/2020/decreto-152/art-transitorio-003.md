@@ -1,0 +1,1 @@
+Artículo 3º transitorio: Como mecanismo de equivalencia, en los casos que corresponda, se aplicará lo establecido en el dictamen de la Contraloría General de la República Nº 44.543, de fecha 17 de noviembre de 1999.
