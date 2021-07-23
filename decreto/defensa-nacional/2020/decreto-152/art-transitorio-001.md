@@ -1,0 +1,1 @@
+Artículo 1º transitorio: El Reglamento Especial de Calificaciones del personal de la Caja de Previsión de la Defensa Nacional, que se aprueba por el presente decreto, entrará en vigencia automáticamente para el periodo calificatorio que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
