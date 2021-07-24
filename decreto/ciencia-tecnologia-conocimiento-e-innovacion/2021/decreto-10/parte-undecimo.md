@@ -1,0 +1,2 @@
+Artículo undécimo. El Ministro de Ciencia, Tecnología, Conocimiento e Innovación podrá convocar a sesiones extraordinarias, si lo estima necesario. Asimismo, se podrá convocar a sesiones extraordinarias, si así lo acuerda la Comisión durante una sesión ordinaria o si lo solicitan por escrito la mayoría de sus miembros.
+Las citaciones a sesiones extraordinarias consignarán las materias a tratar, la fecha y hora de la sesión. La citación deberá notificarse con al menos dos días hábiles de anticipación a su celebración.
