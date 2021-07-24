@@ -1,0 +1,1 @@
+Artículo primero: Créase el "Consejo Asesor Ministerial Científico Silvoagropecuario Sustentable", en adelante e indistintamente el "Consejo Silvoagropecuario Sustentable" o el "Consejo", cuya función es asesorar al Ministro o Ministra de Ciencia, Tecnología, Conocimiento e Innovación en materias sobre el desarrollo sustentable del sector silvoagropecuario.
