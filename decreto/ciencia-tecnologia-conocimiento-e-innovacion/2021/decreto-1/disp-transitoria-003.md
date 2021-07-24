@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- El artículo segundo del presente decreto entrará en vigencia una vez que el Presidente o Presidenta de la República haya dictado el decreto designando al primer presidente o presidenta del Consejo.
