@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase el decreto supremo N° 177, de 2014, del Ministerio de Economía, Fomento y Turismo , que establece Comisión Asesora Presidencial denominada "Consejo Nacional de Innovación para el Desarrollo".

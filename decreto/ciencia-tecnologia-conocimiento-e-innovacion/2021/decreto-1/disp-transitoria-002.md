@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- El Consejo celebrará su primera sesión dentro de los 60 días, contados desde la publicación del último acto administrativo de nombramiento de los consejeros y consejeras, o de su presidente o presidenta, según corresponda.
