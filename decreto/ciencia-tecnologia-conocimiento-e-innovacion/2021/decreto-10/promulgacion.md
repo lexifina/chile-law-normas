@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y archívese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Enrique Paris Mancilla, Ministro de Salud.
+Lo que transcribo a Ud., para su conocimiento, decreto Nº 10 de fecha 17/06/2021 de CTCI.- Atentamente, Benjamín Maturana Almarza, Subsecretario (S) de Ciencia, Tecnología, Conocimiento e Innovación.
