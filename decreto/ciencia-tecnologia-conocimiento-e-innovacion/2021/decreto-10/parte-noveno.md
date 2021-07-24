@@ -1,0 +1,1 @@
+Artículo noveno. La citación a las sesiones ordinarias, incluyendo la tabla de materias a tratar deberá enviarse a todos los miembros de la Comisión con, a lo menos, dos días hábiles de anticipación a su celebración. Las citaciones a sesiones se practicarán por los medios de comunicación que determine la Comisión.
