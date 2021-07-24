@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo a Ud. para su conocimiento, decreto N° 1 de fecha 17/02/2021 de CTCI.- Atentamente, Benjamín Maturana Almarza, Subsecretario (S) de Ciencia, Tecnología, Conocimiento e Innovación.
