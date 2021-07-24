@@ -1,0 +1,1 @@
+Artículo noveno: Las decisiones del Consejo se adoptarán a través de consenso de los asistentes. Cuando ello no sea posible, las decisiones se adoptarán por mayoría absoluta de los asistentes. En caso de empate, dirimirá el Presidente del Consejo.
