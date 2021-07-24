@@ -1,0 +1,2 @@
+Artículo octavo: El Consejo sesionará de manera ordinaria y extraordinaria. Las sesiones ordinarias se realizarán trimestralmente, a partir de la fecha de entrada en vigor del presente acto.
+Las sesiones extraordinarias se convocarán por el Presidente o Presidenta del Consejo, a iniciativa propia o a requerimiento de a lo menos el 50% del total de los miembros del Consejo. En aquellos casos en que la sesión se realice a requerimiento de los miembros, el Presidente o Presidenta no podrá negarse a efectuar la sesión indicada.
