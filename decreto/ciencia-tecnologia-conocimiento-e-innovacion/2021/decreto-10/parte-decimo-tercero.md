@@ -1,0 +1,1 @@
+Artículo décimo tercero. La Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación proporcionará todos los recursos, siempre que exista disponibilidad presupuestaria, así como el apoyo técnico y administrativo necesarios para el correcto y eficiente funcionamiento de la Comisión.
