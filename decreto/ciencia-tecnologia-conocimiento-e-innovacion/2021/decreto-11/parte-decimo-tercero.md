@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Ministerio de Ciencia, Tecnología, Conocimiento e Innovación proporcionará, siempre que exista disponibilidad presupuestaria, el apoyo técnico, financiero y administrativo que sea necesario para el correcto y eficiente funcionamiento del Consejo.
