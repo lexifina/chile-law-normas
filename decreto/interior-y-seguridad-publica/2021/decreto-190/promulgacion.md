@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).- Alfonso Vargas Lyng, Ministro de Defensa Nacional (S).- Enrique Paris Mancilla, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
