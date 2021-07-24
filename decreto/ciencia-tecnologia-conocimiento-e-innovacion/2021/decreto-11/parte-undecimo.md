@@ -1,0 +1,1 @@
+Artículo undécimo: En todo lo no regulado en el presente acto, en relación al funcionamiento del Consejo, éste estará facultado para fijar normas al respecto. La determinación de su funcionamiento debe ser acordada por la unanimidad de los asistentes a la primera sesión ordinaria que se celebre.

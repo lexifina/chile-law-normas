@@ -1,0 +1,1 @@
+Artículo cuarto: El Consejo será presidido por el Ministro o Ministra de Ciencia, Tecnología, Conocimiento e Innovación, o quien este designe de entre los funcionarios de la Subsecretaría de Ciencia, Tecnología, Conocimiento.
