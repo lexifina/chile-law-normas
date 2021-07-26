@@ -1,0 +1,1 @@
+Artículo transitorio: Mientras no esté operativa la plataforma electrónica del Registro, RECIMIV, las solicitudes de inscripción, modificación y otros trámites podrán realizarse en la oficina de partes de la Secretaría Regional respectiva.
