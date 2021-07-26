@@ -1,0 +1,1 @@
+2. Anótese, comuníquese y publíquese la presente resolución en el Diario Oficial de la República de Chile y página www.dgmn.cl. Remítase la resolución original a la Ayudantía General de esta Dirección General de Movilización Nacional.- Luis Rojas Edwards, General de Brigada, Director General de Movilización Nacional.
