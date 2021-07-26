@@ -1,0 +1,1 @@
+Artículo primero: Apruébase un procedimiento excepcional para la certificación de la recepción del equipamiento para los establecimientos de Administración Delegada, establecido en convenios celebrados entre el Ministerio de Educación y las instituciones administradoras durante el año 2020, actualmente vigentes.
