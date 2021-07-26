@@ -1,0 +1,2 @@
+1. Prorrógase la vigencia de la resolución Nº 4.542 de 2019 que renueva el reconocimiento del Centro de Producción registrado por la Autoridad Fitosanitaria de España y verificada en conjunto por el Servicio de Sanidad Vegetal de la Comunidad Autónoma de la Región de Murcia y el Servicio Agrícola y Ganadero (SAG), cuya información se detalla en el cuadro siguiente:
+2. Esta resolución tendrá vigencia de dos años a contar del 21 de julio de 2021.
