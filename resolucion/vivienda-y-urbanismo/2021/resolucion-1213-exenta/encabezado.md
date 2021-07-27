@@ -1,0 +1,17 @@
+LLAMA A POSTULACIÓN NACIONAL EXTRAORDINARIA EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, EN SU TÍTULO I, MEJORAMIENTO DEL ENTORNO, TÍTULO II, MEJORAMIENTO DE LA VIVIENDA Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE LAS VIVIENDAS AFECTADAS POR PLAGAS DE XILÓFAGOS
+Santiago, 22 de julio de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1.213 exenta.
+Visto:
+1) El decreto supremo N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su artículo 13;
+2) La resolución N° 533 (V. y U.), de 1997, que fija procedimiento para la Prestación de Servicios de Asistencia Técnica y los montos de las áreas de asistencia técnica e inspección de obras;
+3) La resolución exenta N° 68 (V. y U.), de fecha 22 de enero de 2021, y su modificación, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2021, en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006;
+4) La resolución exenta N° 492 (V. y U.), de fecha 22 de abril de 2021, que define condiciones operativas excepcionales en el contexto de la catástrofe para la aplicación práctica de subsidios obtenidos mediante los llamados a postulación efectuados durante los años 2020 y 2021 del Programa de Protección del Patrimonio Familiar regulado por el DS N° 255 (V. y U.), de 2006 y por el Programa de Mejoramiento de Viviendas y Barrios regulado por el DS N° 27 (V. y U.), de 2016;
+5) El oficio ordinario N° 881, de fecha 28 de abril de 2021, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío;
+6) Los correos de fecha 29 de abril y 4 de mayo de 2021, de los Serviu de Coquimbo y Arica y Parinacota, respectivamente;
+Considerando:
+1) La importancia que tiene para este Ministerio flexibilizar el proceso de postulación, selección y ejecución de los proyectos que busquen desarrollarse con cargo al Programa regulado por el DS N° 255 (V. y U.), de 2006, debido al estado de catástrofe que enfrenta el país por la propagación del coronavirus o COVID-19.
+2) La necesidad de apoyar a las familias cuyas viviendas tienen problemas de plagas de xilófagos, para evitar o revertir los daños que estos insectos ocasionan en la vivienda, ya sea en sus elementos verticales u horizontales, requiriéndose para lo anterior montos incrementados de subsidio para pagar reparaciones más complejas.
+3) La necesidad de atender a las familias cuyas viviendas tengan cubiertas en mal estado, en especial aquellas de asbesto cemento debido al peligro de salud que ello reviste y de acuerdo a los protocolos de seguridad que ha sugerido el Ministerio de Salud en cuanto a su manipulación.
+4) La importancia que tiene para este Ministerio apoyar la accesibilidad universal de personas con capacidades diferentes, en especial las que requieren el uso permanente de sillas de ruedas.
+5) Los correos electrónicos de fecha 12 de julio de 2021, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica, y del Departamento de Déficit Cualitativo División de Política Habitacional con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
