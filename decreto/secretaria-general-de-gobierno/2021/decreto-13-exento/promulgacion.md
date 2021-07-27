@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.- Mónica Zalaquett Said, Ministra de la Mujer y la Equidad de Género.
+Lo que transcribo a usted para su conocimiento.- Emardo Hantelmann Godoy, Subsecretario General de Gobierno.
