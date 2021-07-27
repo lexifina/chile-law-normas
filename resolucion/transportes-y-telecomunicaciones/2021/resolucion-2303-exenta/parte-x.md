@@ -1,0 +1,3 @@
+1. Reemplázase el resuelvo 1. de la resolución exenta Nº 116, de fecha 11 de enero de 2021, del Ministerio de Transportes y Telecomunicaciones , que extiende vigencia de los Certificados de Inscripción que indica, en el Registro Nacional de Servicios de Transporte de Pasajeros, por el siguiente:
+"1. Extiéndase, el plazo de vigencia de los certificados de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros, vencidos entre el 18 de marzo de 2020 hasta el 30 de septiembre de 2021, en 24 meses, contados desde la fecha de vencimiento del Certificado de Inscripción en el referido Registro.".
+2. Comuníquese la presente resolución a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones del país.
