@@ -14,7 +14,7 @@ c. En el caso de lugares cerrados, la ventilación deberá cumplir con norma est
 102. De los gimnasios y análogos. Se permite el funcionamiento de gimnasios, sujeto a las siguientes reglas:
 a. En lugares cerrados, solo podrán asistir personas que cuenten con un Pase de Movilidad habilitado.
 b. Las personas y las máquinas deberán estar separadas entre sí por una distancia mínima de dos metros lineales.
-c. Deberá observarse lo dispuesto en el numeral 105.
+c. Las actividades grupales deberán cumplir con lo dispuesto en el numeral 105.
 d. En el caso de lugares cerrados, la ventilación deberá cumplir con norma estándar de ventilación.
 103. De las actividades sin interacción entre los asistentes. Se permite la realización de este tipo de actividades, cumpliendo las siguientes reglas:
 a. El aforo máximo será de 100 personas en lugares cerrados y de 200 personas en lugares abiertos.
