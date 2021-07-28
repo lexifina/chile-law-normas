@@ -29,8 +29,9 @@ d. En el caso de lugares cerrados, la ventilación deberá cumplir con la norma 
 a. El aforo máximo será de 25 personas en lugares cerrados y de 50 personas en lugares abiertos.
 b. Si la totalidad de los asistentes tiene Pase de Movilidad habilitado, el aforo máximo será de 50 personas en lugares cerrados y de 100 personas en lugares abiertos.
 c. En los aforos antedichos se considerará a los trabajadores. d. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad.
-e. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
-f. Sin perjuicio de lo dispuesto en las letras a. y b., el aforo total no podrá exceder de 1 persona por cada 8 metros cuadrados de la superficie útil destinada al público. Con todo, serán aplicables los aforos dispuestos en este numeral.
+e. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
+f. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
+g. Sin perjuicio de lo dispuesto en las letras a. y b., el aforo total no podrá exceder de 1 persona por cada 8 metros cuadrados de la superficie útil destinada al público. Con todo, serán aplicables los aforos dispuestos en este numeral.
 Sin perjuicio de lo anterior, siempre podrá haber un mínimo de 5 personas. Sin perjuicio de lo dispuesto precedentemente, se permite la realización de cultos religiosos organizados por una Iglesia, Culto u Organización Religiosa debidamente reconocida por el Estado de Chile, los días sábados, domingos y festivos, utilizando el permiso de desplazamiento o Pase de Movilidad habilitado, cuando corresponda.
 Con todo, serán aplicables los aforos máximos dispuestos en este numeral.
 92. De las actividades con interacción entre asistentes. Se permite la realización de este tipo de actividades, cumpliendo las siguientes reglas:
