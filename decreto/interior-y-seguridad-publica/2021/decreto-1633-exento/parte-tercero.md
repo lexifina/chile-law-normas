@@ -1,0 +1,1 @@
+Artículo tercero: Déjese establecido que en todo lo no modificado por el presente acto, mantiene plena vigencia lo establecido por el decreto exento Nº 1.434, de 2017, del Ministerio del Interior y Seguridad Pública.
