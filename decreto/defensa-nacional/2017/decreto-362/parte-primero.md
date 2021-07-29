@@ -173,8 +173,7 @@ Ninguna persona puede ejercer las funciones de un EOV en aeronaves civiles dedic
 (a) Edad: Mínima dieciocho (18) años;
 (b) Nivel Educacional: Mínimo Enseñanza Media completa o estudios equivalentes;
 (c) Competencia Lingüística: Estar capacitado para leer, hablar, escribir y entender el idioma español y comprensión del idioma inglés a nivel de manuales técnicos y documentos aeronáuticos;
-(d) Certificación Médica Aeronáutica: De acuerdo a lo establecido en el reglamento correspondiente; y
-(e) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
+(d) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
 (1) Conocimientos: El solicitante habrá demostrado un nivel de conocimientos de acuerdo a las atribuciones que la licencia de EOV confiere a su titular como mínimo en los temas siguientes:
 (i) Legislación y reglamentación aeronáutica.
 (ii) Conocimiento general de las aeronaves.
@@ -205,22 +204,17 @@ La licencia de EOV debe consignar al menos una habilitación conforme al tipo de
 65.309 Requisitos para el otorgamiento de habilitaciones adicionales
 Para el otorgamiento de otras habilitaciones para el EOV el solicitante debe:
 (1) Poseer licencia de EOV vigente; y (2) Haber satisfecho los requisitos de entrenamiento y pericia respecto de la operación de la aeronave para la cual solicita habilitación.
-65.311 Experiencia reciente y renovación
-(a) Como experiencia reciente, el titular deberá acreditar:
-(1) En los últimos cuatro (4) años haber desempeñado las funciones correspondientes a su licencia durante por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación; y
-(2) En los últimos cuatro (4) años haber efectuado un curso formal de actualización técnica afín con su habilitación.
-(b) Para renovar su licencia y/o habilitación:
-(1) Dentro del plazo de vigencia de su habilitación, sólo deberá presentar su certificación médica.
-(2) Cuando el EOV tenga menos de veinticuatro (24) meses desde la última actividad efectuada como EOV, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias.
-(3) Cuando el EOV tenga más de veinticuatro (24) meses desde la última actividad efectuada como EOV, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+65.311 Renovación.
+Cada cuatro (4) años el titular de la licencia deberá acreditar ante la DGAC:
+(a) Haber desempeñado las funciones correspondientes a su licencia durante, por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación, y
+(b) En los últimos cuatro (4) años haber efectuado un curso formal de actualización técnica afín con su habilitación.
 65.313 Licencia Operador de Carga y Estiba (OCE)
 Ninguna persona puede ejercer las funciones de OCE en aeronaves civiles dedicadas al transporte aéreo comercial a menos que sea titular de una licencia OCE vigente otorgada de acuerdo a este Reglamento.
 65.315 Requisitos generales
 (a) Edad: Mínima dieciocho (18) años;
 (b) Nivel educacional: Mínimo Enseñanza Media completa o estudios equivalentes;
 (c) Competencia Lingüística: Estar capacitado para leer, hablar, escribir y entender el idioma español y comprensión de idioma inglés a nivel de manuales técnicos y documentos aeronáuticos; y
-(d) Certificación Médica Aeronáutica: De acuerdo a lo establecido en el Reglamento pertinente.
-(e) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
+(d) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
 (1) Conocimientos:
 El solicitante habrá demostrado un nivel de conocimientos de acuerdo a las atribuciones que la licencia de OCE confiere a su titular, como mínimo en los temas siguientes:
 (i) Legislación y reglamentación aeronáutica.
@@ -237,14 +231,10 @@ El solicitante habrá demostrado un nivel de conocimientos de acuerdo a las atri
 (iv) Determinar las medidas de seguridad que se deben tomar con la carga en los aviones, especialmente en lo referido a mercancías peligrosas.
 65.317 Atribuciones del titular de la licencia
 Dirigir los trabajos de carga y descarga y efectuar los cálculos de centro de gravedad de aeronaves asegurando que quede dentro de los límites de operación y presentando bajo su firma el formulario de peso y balance, ya sea al EOV o al piloto al mando según corresponda.
-65.319 Experiencia reciente y renovación
-(a) Como experiencia reciente el titular deberá acreditar:
-(1) En los últimos cuatro (4) años haber desempeñado las funciones correspondientes a su licencia durante por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de revalidación;
-(2) En los últimos cuatro (4) años haber efectuado un curso formal de actualización técnica afín con su habilitación.
-(b) Para renovar su licencia y/o habilitación:
-(1) Dentro del plazo de vigencia de su habilitación deberá presentar su certificación médica.
-(2) Cuando el OCE tenga menos de veinticuatro (24) meses desde la última actividad efectuada como OCE, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias.
-(3) Cuando el OCE tenga más de veinticuatro (24) meses desde la última actividad efectuada como OCE, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+65.319 Renovación.
+Cada cuatro (4) años el titular de la licencia deberá acreditar ante la DGAC:
+(a) Haber desempeñado las funciones correspondientes a su licencia durante, por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación, y
+(b) En los últimos cuatro (4) años haber efectuado un curso formal de actualización técnica afín con su habilitación.
 CAPÍTULO E
 PERSONAL DE MANTENIMIENTO
 65.401 Disposiciones generales
@@ -259,15 +249,14 @@ PERSONAL DE MANTENIMIENTO
 (1) Edad: Mínima dieciséis (16) años. Los menores de dieciocho (18) años deberán contar con el consentimiento de su representante legal;
 (2) Nivel educacional: Tercer año de enseñanza media aprobado o estudios equivalentes;
 (3) Presentar documento emitido por una organización de mantenimiento aprobada o aceptada por la DGAC que acredite que efectuará labores de Ayudante de Mecánico de Mantenimiento; y
-(4) Certificación Médica Aeronáutica: De acuerdo a lo establecido en el Reglamento pertinente.
+(4) Eliminado.
 (b) Atribuciones del Ayudante de Mecánico de Mantenimiento. Realizar trabajos técnicos de mantenimiento bajo la supervisión directa de un Mecánico o Supervisor de Mantenimiento o de un Ingeniero con licencia y habilitación vigente. No podrá certificar con su firma los trabajos de mantenimiento efectuados.
 (c) Período de vigencia. La licencia de Ayudante de Mecánico de Mantenimiento se podrá obtener una sola vez, su vigencia será de cuatro (4) años y no podrá ser renovada.
 65.405 Requisitos generales para la obtención de licencia de Mecánico y/o Supervisor de Mantenimiento
 (a) Edad: Mínima dieciocho (18) años;
 (b) Nivel educacional: Mínimo Enseñanza Media completa o estudios equivalentes;
 (c) Competencia lingüística: Estar capacitado para leer, hablar, escribir y entender el idioma español y comprensión del idioma inglés a nivel de manuales técnicos y documentos aeronáuticos;
-(d) Certificación Médica Aeronáutica: De acuerdo a lo establecido en el Reglamento pertinente; y
-(e) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
+(d) Acreditar conocimientos teóricos, instrucción, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
 (1) Conocimientos:
 (i) Legislación, reglamentación aeronáutica y requisitos de aeronavegabilidad.
 (ii) Ciencias básicas: Matemáticas, unidades de medidas, principios y fundamentos físicos y químicos aplicables al mantenimiento de aeronaves.
@@ -413,12 +402,8 @@ ii. Utilizar apropiadamente las herramientas, instrumentos y materiales requerid
 iii. Determinar la conformidad técnica de trabajos, identificando los requisitos que debe cumplir y efectuar las verificaciones de su cumplimiento; y
 iv. Aplicar correctamente las instrucciones técnicas de manuales y otros documentos del área que correspondan, demostrando además conocimiento de inglés técnico.
 (2) Atribuciones. Ejecutar trabajos de mantenimiento de su especialidad y certificarlos con su firma, basándose en documentos técnicos aprobados o aceptados.
-(f) Experiencia reciente y renovación de la habilitación
-(1) Como experiencia reciente:
-(i) Deberá demostrar cada cinco (5) años que se ha dedicado a actividades propias de su habilitación(es), por lo menos seis (6) meses en cada una de ellas en los últimos veinticuatro (24) meses.
-(ii) Dentro del plazo de vigencia de su habilitación deberá presentar su certificación médica.
-(2) Renovación:
-Cuando el mecánico no cumpla con lo estipulado en (1) de esta sección, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+(f) Renovación.
+Cada cinco (5) años el titular de la licencia, deberá acreditar ante la DGAC haber desempeñado las funciones correspondientes a ésta durante por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación. En el caso que no pueda acreditar lo estipulado, deberá presentar un certificado de reentrenamiento de sus competencias.
 65.409 Licencia de Supervisor de Mantenimiento y sus habilitaciones
 (a) Habilitaciones del titular de una licencia de Supervisor de Mantenimiento.
 (1) Las habilitaciones son:
@@ -553,16 +538,15 @@ iii. Control de partes y trazabilidad.
 (iii) Certificar con su firma la conformidad de mantenimiento en aquellos trabajos de mantenimiento de componentes y sistemas de aeronave.
 (iv) Otorgar la conformidad de mantenimiento a los trabajos técnicos de mantenimiento de revisión general (overhaul) en componentes.
 (v) Presentar para su aprobación ante la DGAC, a través de un centro de mantenimiento (organización de mantenimiento) autorizado, los estudios de alteración de aeronaves y componentes de aeronaves relacionados con su especialidad.
-(g) Renovación de la habilitación.
-(1) Demostrar cada cinco (5) años, que se ha dedicado a actividades propias de su habilitación(es) por lo menos seis (6) meses, en cada una de ellas en los últimos veinticuatro (24) meses.
-(2) Dentro del plazo de vigencia de su habilitación deberá presentar su certificación médica. (3) Cuando el supervisor no cumpla con lo estipulado en el numeral primero (1) de esta sección, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+(g) Renovación.
+Cada cinco (5) años el titular de la licencia, deberá acreditar ante la DGAC haber desempeñado las funciones correspondientes a ésta durante por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación. En el caso que no pueda acreditar lo estipulado, deberá presentar un certificado de reentrenamiento de sus competencias.
 65.411 Licencia de Ingeniero y sus habilitaciones
 Sólo podrán ejercer las funciones de Ingeniero Especialista o Ingeniero Aeronáutico los titulares de una licencia con sus respectivas habilitaciones vigentes.
 (a) Licencia de Ingeniero con Habilitación Especialista.
 (1) Requisitos para el otorgamiento
 (i) Nivel educacional: Estar en posesión de un título profesional en Ingeniería afín a las actividades de mantenimiento aeronáutico, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, como asimismo de aquellos validados en Chile de acuerdo a la legislación vigente, o título de aquellos extendidos en países con los cuales Chile tenga convenio vigente y que hayan sido registrados en el Ministerio de Relaciones Exteriores.
 (ii) Competencia lingüística: Estar capacitado para leer, hablar, escribir y entender el idioma español y comprensión del idioma inglés a nivel de manuales técnicos y documentos aeronáuticos.
-(iii) Certificación Médica Aeronáutica: De acuerdo a lo establecido en el Reglamento pertinente.
+(iii) Eliminado.
 (2) Conocimientos y experiencia.
 (i) Demostrar ante la DGAC, mediante exámenes, sus conocimientos sobre la normativa aeronáutica nacional y factores humanos.
 (ii) Demostrar experiencia mínima de seis (6) meses de ejercicio profesional en actividades acorde a su título profesional en el área aeronáutica.
@@ -582,6 +566,5 @@ Sólo podrán ejercer las funciones de Ingeniero Especialista o Ingeniero Aeron�
 (i) Desempeñarse como responsable del control de calidad de una organización de mantenimiento o como responsable del control de la aeronavegabilidad continuada de una empresa aérea.
 (ii) Otorgar la conformidad de mantenimiento después de efectuados los trabajos a los productos aeronáuticos y sus componentes.
 (iii) Certificar el retorno al servicio de la aeronave. (iv) Presentar para aprobación de la DGAC proyectos de diseño y/o de mantenimiento aeronáutico.
-(c) Renovación de la habilitación.
-(1) Demostrar, cada cinco (5) años, que se ha dedicado a actividades propias de su habilitación(es) por lo menos seis (6) meses en cada una de ellas en los últimos veinticuatro (24) meses.
-(2) Dentro del plazo de vigencia de su habilitación deberá presentar su certificación médica. (3) Cuando el ingeniero no cumpla con lo estipulado en el numeral primero (1) de esta sección, además de la certificación médica, deberá presentar un certificado de reentrenamiento de sus competencias y rendir un examen de normativa aeronáutica nacional.
+(c) Renovación.
+Cada cinco (5) años el titular de la licencia, deberá acreditar ante la DGAC haber desempeñado las funciones correspondientes a ésta durante por lo menos veinticuatro (24) meses, de los cuales los últimos seis (6) meses deben ser inmediatamente anteriores a la fecha de la solicitud de renovación. En el caso que no pueda acreditar lo estipulado, deberá presentar un certificado de reentrenamiento de sus competencias.
