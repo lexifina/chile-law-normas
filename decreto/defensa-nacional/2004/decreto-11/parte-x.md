@@ -34,40 +34,26 @@ a) El dictamen del Comité Mixto Médico-Operativo indique que en circunstancias
 b) que se acredite la idoneidad profesional, pericia y experiencia del solicitante y las condiciones de operación.
 2.7.11 Se deberá anotar en la licencia cualquiera limitación o limitaciones especiales, cuando el desempeño seguro de las funciones del titular de licencia dependa del cumplimiento de tal limitación o limitaciones.
 2.7.12 Período de vigencia de los certificados médicos.
-Los períodos de vigencia de los respectivos certificados médicos para cada licencia, serán los siguientes:
-12 meses para la licencia de Alumno Piloto,
-24 meses para la licencia de Piloto Privado menor
-de 40 años
-12 meses para licencia de Piloto Privado mayor de
-40 años,
-12 meses para la licencia de Piloto Comercial
-menor de 40 años,
-6 meses para la licencia de Piloto Comercial
-mayor de 40 años,
-6 meses para la licencia de Piloto de
-Transporte de Línea Aérea,
-12 meses para la licencia de Operador de
-Sistemas,
-12 meses para la licencia de Tripulante Auxiliar
-(de Cabina),
-12 meses para la licencia de Ayudante de
-Controlador de Tránsito Aéreo
-24 meses para la licencia de Controlador de
-Tránsito Aéreo menor de 40 años,
-12 meses para la licencia de Controlador de
-Tránsito Aéreo mayor de 40 años,
-48 meses para la licencia de Operador de Carga
-y Estiba
-24 meses para la licencia de Encargado de
-Operaciones de Vuelo,
-48 meses para la licencia de Operador de
-Servicio de Vuelo;
-48 meses para la licencia de Ayudante de
-Mecánico de Mantenimient,
-48 meses para el Personal de Mantenimiento, y
-12 meses para la licencia de Piloto de Tripulación Múltiple (MPL) - Avión,
-48 meses para la licencia de Piloto de Ultraliviano no Motorizado (UL),
-12 meses para la licencia de Mecánico Tripulante.
+Los períodos de vigencia de los respectivos certificados médicos para cada licencia serán los siguientes:
+60 meses para la licencia de alumno piloto;
+60 meses para la licencia de piloto privado;
+60 meses para la licencia de piloto de planeador;
+60 meses para la licencia de piloto de globo libre;
+12 meses para la licencia de piloto comercial;
+12 meses para la licencia de piloto de tripulación múltiple (avión);
+12 meses para la licencia de piloto de transporte de línea aérea;
+12 meses para la licencia de operador de sistemas;
+36 meses para la licencia tripulante auxiliar de cabina;
+48 meses para la licencia tripulante auxiliar sanitario;
+48 meses para la habilitación de mecánico tripulante;
+24 meses para la licencia de alumno controlador de tránsito aéreo;
+24 meses para la licencia de controlador de tránsito aéreo;
+48 meses para la licencia de técnico en servicios de vuelo;
+2.7.12.1 El período de validez de una certificación médica aeronáutica puede reducirse cuando clínicamente es indicado.
+2.7.12.2 Cuando el titular de una licencia de piloto de transporte de línea aérea y de una licencia de piloto comercial que participa en operaciones de transporte aéreo comercial con un solo tripulante transportando pasajeros, haya cumplido 40 años de edad, el período de validez especificado en el párrafo 2.7.12 se reducirá a 6 meses.
+2.7.12.3 Cuando el titular de una licencia de piloto de transporte de línea aérea, de una licencia de piloto comercial y de una licencia de piloto con tripulación múltiple (avión) que participa en operaciones de transporte aéreo comercial, haya cumplido 60 años de edad, el período de validez especificado en el párrafo 2.7.12 se reducirá a 6 meses.
+2.7.12.4 Cuando el titular de una licencia de piloto privado, de una licencia de piloto de globo libre, de una licencia de piloto de planeador y de una licencia de técnico en servicios de vuelo haya cumplido 50 años de edad, el período de validez especificado en el párrafo 2.7.12 se reducirá a 24 meses.
+2.7.12.5 Cuando el titular de una licencia de piloto privado, de una licencia de piloto de globo libre, de una licencia de piloto de planeador, de una licencia de controlador de tránsito aéreo y de una licencia de técnico en servicios de vuelo haya cumplido 60 años de edad, el período de validez especificado en el párrafo 2.7.12 se reducirá a 12 meses.
 2.8 DISMINUCION DE LA APTITUD SICOFISICA
 2.8.1 Los titulares de licencias aeronáuticas no ejercerán las atribuciones que éstas les confieren, cuando tengan conocimiento de cualquier disminución de su aptitud sicofísica que pueda incapacitarlos en forma mediata o inmediata para ejercer sus atribuciones con seguridad, debiendo informar a su empleador tal condición.
 2.8.2 El titular de una licencia prevista en este Reglamento se abstendrá del uso indebido de sustancias sicoactivas.
@@ -119,13 +105,7 @@ b) Certificación médica Clase 2; Aplicable a los solicitantes y titulares de:
 c) Certificación médica Clase 3;
 Aplicable a los solicitantes y titulares de la licencia:
 - licencia de controlador de tránsito aéreo.
-5.2.2 Examen médico general.
-Aplicable a los solicitantes y titulares de las licencias:
-- licencia de encargado de operaciones de vuelo;
-- licencia de operador de servicios de vuelo;
-- licencia del personal de mantenimiento.
-- Licencia de operador de carga y estiba (OCE), sólo en lo referido al punto 5.7.4.
-- Licencia de piloto de Ultraliviano no Motorizado (UL).
+5.2.2 Eliminado.
 5.2.3 El propio solicitante de una certificación médica suministrará al médico examinador autorizado una declaración jurada de los datos médicos referentes a su historia personal, familiar y hereditaria. Se hará saber al solicitante que es necesario que presente una declaración tan completa y precisa como sus conocimientos en estos detalles le permitan, y toda declaración falsa se tratará de conformidad con lo dispuesto en 2.7.5.
 5.2.4 El médico examinador autorizado informará a la DGAC de todo caso en que, a su juicio, el incumplimiento de cualquier requisito, numérico o no, por parte del solicitante, sea tal que no considere probable que el ejercicio de las atribuciones correspondientes a la licencia que solicite o ya posea, comprometa la seguridad de vuelo 2.7.8.
 5.2.5 Los requisitos que se han de cumplir para la revalidación de la certificación médica son los mismos que para la certificación inicial, excepto cuando se indique explícitamente de otro modo.
