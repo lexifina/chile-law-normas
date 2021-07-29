@@ -1,0 +1,1 @@
+Acéptase, a contar del 15 de agosto de 2021, la renuncia voluntaria presentada por el Sr. Andrés Cristian Pérez Morales, RUT N° 14.131.519-6, al cargo de Director en el Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
