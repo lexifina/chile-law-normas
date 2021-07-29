@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que se suspenderá el pago de la Asignación de Reconocimiento por Docencia en Establecimientos de Alta Concentración de Alumnos Prioritarios, establecida en el artículo 50 del Estatuto Docente, hasta que el profesional de la educación acceda a un nuevo tramo dentro del Sistema que le permita seguir percibiéndola.

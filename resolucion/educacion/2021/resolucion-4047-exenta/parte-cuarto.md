@@ -1,0 +1,1 @@
+Artículo cuarto: Los sostenedores podrán reclamar ante el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas, acompañando los antecedentes que sean pertinentes a fin de acreditar que el trabajador mantiene el derecho a percibir esta asignación.
