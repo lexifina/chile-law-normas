@@ -1,0 +1,15 @@
+AUTORIZA LA APLICACIÓN DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL, REGULADO POR EL DS Nº 19 (V. Y U.), DE 2016, Y LA REALIZACIÓN DE LLAMADO A CONCURSO PARA LA PRESENTACIÓN DE PROYECTOS EN DOS TERRENOS, INSCRITOS EN EL CONSERVADOR DE BIENES RAÍCES DE SAN MIGUEL A NOMBRE DE SERVIU METROPOLITANO, UBICADOS EN LA COMUNA DE LA PINTANA
+Santiago, 26 de julio de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1.224 exenta.
+Visto:
+a) El DS Nº 19 (V. y U.), de 2016, que regula el Programa de Integración Social y Territorial, en especial lo dispuesto en los incisos tercero y quinto del artículo 1º.
+b) La resolución exenta Nº 68 (V. y U.), de fecha 22 de enero de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos en el otorgamiento de Subsidios Habitacionales durante el año 2021, entre otros, a través del Programa regulado por el DS Nº 19 (V. y U.), de 2016.
+c) El oficio ordinario Nº 1.782, de fecha 7 de junio de 2021, de Secretario Ministerial Metropolitano de Vivienda y Urbanismo, en que solicita autorización para aplicar el DS Nº 19 (V. y U.), de 2016, en dos terrenos emplazados en la comuna de La Pintana, de la Región Metropolitana, inscritos en el Conservador de Bienes Raíces de San Miguel, a nombre de Serviu Metropolitano.
+d) El Convenio de Colaboración, de fecha 16 de septiembre de 2020, suscrito entre el Instituto de Investigación Agropecuaria y el Serviu Metropolitano.
+e) El Contrato de Compraventa, de fecha 29 de marzo de 2021, suscrito entre el Instituto de Investigaciones Agropecuarias (INIA) y el Serviu Metropolitano.
+Considerando:
+a) Que, dentro de los objetivos del Minvu, se encuentra disminuir el déficit habitacional de los sectores vulnerables y medios de la población, reduciendo la inequidad y fomentando la integración social, por lo que se hace necesario generar proyectos habitacionales que cumplan dicha finalidad en todas las regiones del país;
+b) Que, en la comuna de La Pintana, en la Región Metropolitana, existe una alta demanda de viviendas por parte de familias vulnerables la que, de acuerdo a los datos entregados por el Censo 2017, alcanza las 4.680 viviendas, requerimiento que se incrementa alcanzando a las 35.627 unidades si se consideran las comunas de El Bosque, La Florida, La Granja, San Ramón, Puente Alto y San Bernardo, colindantes a la comuna de La Pintana, lo que representa el 23,04% del déficit total de la Región Metropolitana.
+c) Que, el Serviu Metropolitano adquirió dos lotes, que anteriormente eran de propiedad del Instituto de Investigaciones Agropecuarias, ubicados en el sector de La Platina, en la comuna de La Pintana, que según los análisis realizados por ese Servicio, cumplen con las condiciones óptimas para gestionar allí Proyectos de Integración Social en el marco del DS Nº 19 (V. y U.), de 2016.
+d) Los correos electrónicos de fecha 7 y 8 de julio de 2021 que dan cuenta de la conformidad de los Jefes de las Divisiones de Política Habitacional y Jurídica y del Departamento de Gestión Habitacional, con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
