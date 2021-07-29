@@ -1,0 +1,1 @@
+Artículo tercero: Conforme lo dispuesto en el artículo 5º del decreto Nº 192, de 2004, del Ministerio de Educación, los profesionales de la educación a que hacen referencia los artículos primero y segundo de este acto deberán repetir su evaluación de desempeño docente, o exclusivamente el instrumento portafolio, según sea el caso, durante el año 2021.
