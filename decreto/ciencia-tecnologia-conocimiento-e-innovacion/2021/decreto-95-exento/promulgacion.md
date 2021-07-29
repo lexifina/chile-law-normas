@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Rodrigo Cerda Norambuena, Ministro de Hacienda.
+Lo que transcribo a Ud., para su conocimiento, decreto exento Nº 95, de fecha 06-07-2021 de SCTCI.- Atentamente, Benjamín Maturana Almarza, Subsecretario (S) de Ciencia, Tecnología, Conocimiento e Innovación.
