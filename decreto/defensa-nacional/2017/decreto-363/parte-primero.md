@@ -7,12 +7,15 @@ En cuanto a la suspensión y cancelación, les será aplicable además lo establ
 (b) Las disposiciones consignadas en este Reglamento serán desarrolladas y detalladas por la Dirección General de Aeronáutica Civil (DGAC) mediante la norma técnica aeronáutica correspondiente, en conformidad al Código Aeronáutico y en uso de las facultades que la ley N° 16.752 otorga a la DGAC.
 61.3 Licencias y habilitaciones expedidas por la DGAC
 Las licencias y habilitaciones que la DGAC otorgará en virtud de este Reglamento se especifican separadamente en los capítulos siguientes.
-61.5 Vigencia de las licencias y habilitaciones
-Las licencias y habilitaciones mantendrán su vigencia y las correspondientes atribuciones podrán ser ejercidas en tanto:
-(1) El titular no haya renunciado a la licencia;
-(2) No haya sido suspendida o cancelada por la DGAC;
-(3) Esté en vigor la Certificación Médica Aeronáutica conforme a los plazos dispuestos en el Reglamento pertinente;
-(4) Se mantenga la experiencia reciente; y (5) En el caso de las habilitaciones, se hayan efectuado las renovaciones conforme a lo establecido en el presente Reglamento.
+61.5 Vigencia.
+(a) Licencias:
+(1) La licencia mantendrá su vigencia, mientras su titular reúna los requisitos exigidos al momento de su otorgamiento, no haya renunciado a ella, o no haya sido suspendida o cancelada por la DGAC.
+(2) Cuando corresponda y antes del término de la vigencia de su certificación médica aeronáutica, el titular, junto con el pago de la respectiva tasa aeronáutica, deberá acreditar ante la DGAC su aptitud psicofísica mediante una nueva certificación médica aeronáutica.
+(b) Habilitaciones:
+Las atribuciones que las habilitaciones permiten ejercer al titular de una licencia se mantendrán vigentes en la medida que:
+(i) La Licencia se mantenga vigente;
+(ii) Se mantenga la experiencia reciente, y
+(iii) Se hayan efectuado las renovaciones y estandarizaciones conforme a lo establecido en el presente Reglamento.
 61.7 Características de las licencias
 Las licencias que la DGAC otorga de conformidad con este Reglamento se ajustarán a lo indicado en el Anexo 1 "Licencias al Personal" de la Organización de Aviación Civil Internacional (OACI).
 61.9 Autoridad de fiscalización
@@ -28,7 +31,7 @@ Quien desee obtener, renovar o convalidar una licencia o habilitación aeronáut
 61.17 Disminución de la aptitud psicofísica, uso y control de sustancias psicoactivas
 Los titulares de las licencias aeronáuticas dejarán de ejercer las atribuciones que éstas les confieren en las situaciones contempladas en el Reglamento pertinente.
 61.19 Instrucción
-(a) Los Instructores de Vuelo, los Centros de Instrucción - Entrenamiento Aeronáutico Civil (CIAC/CEAC), Clubes Aéreos o Empresas Aéreas según corresponda deberán solicitar a la DGAC la aprobación de sus programas de instrucción o entrenamiento.
+(a) Los Instructores de Vuelo, los Centros de Instrucción-Entrenamiento Aeronáutico Civil (CIAC/CEAC), Clubes Aéreos y/o Empresas Aéreas, deberán efectuar la instrucción o entrenamiento conforme a los conocimientos teóricos, instrucción de vuelo, experiencia aeronáutica y pericia previstos en el presente Reglamento y la Norma Técnica Aeronáutica respectiva, para cada tipo de licencia o habilitación aeronáutica.
 (b) Determinadas Operaciones Aéreas como Vuelo Agrícola, Prospección Pesquera, Combate de Incendios Forestales, Lanzamiento de Paracaidistas, o Remolcador requerirán de una instrucción teórica y práctica con un Instructor de Vuelo habilitado y vigente, la cual quedará registrada en la bitácora personal de vuelo del piloto.
 61.21 Convalidación de licencias
 (a) El personal aeronáutico procedente de otros Estados podrá ejercer sus atribuciones en Chile en aeronaves de matrícula chilena sólo si su licencia es convalidada por la resolución del Director de la DGAC o por quien tenga la delegación de esta función.
@@ -54,10 +57,7 @@ Los titulares o solicitantes de licencias aeronáuticas se abstendrán de incurr
 El uso de dispositivos de instrucción para simulación de vuelo (simuladores y entrenadores) podrá ser autorizado por la DGAC para acreditar el cumplimiento de requisitos de entrenamiento, adquisición y demostración de competencias y experiencia reciente siempre que estos dispositivos cumplan con la respectiva normativa técnica aeronáutica de general aplicación.
 61.31 Bitácora personal de vuelo del piloto
 Todo Alumno Piloto o piloto deberá mantener actualizada una bitácora personal de vuelo, cuyas anotaciones y certificaciones revestirán carácter de declaración jurada por parte de quien las efectúa o estampa y que tendrá por objeto demostrar la experiencia y calificaciones del postulante o titular. Lo dispuesto en esta sección no es aplicable a pilotos de Ultralivianos no Motorizados (UL).
-61.33 Estandarización periódica
-Todo piloto de aviación general y comercial sin habilitación de vuelo por instrumentos deberá realizar cada cuatro (4) años un vuelo de estandarización sobre técnicas y procedimientos normales, anormales y de emergencias. Esta estandarización no es exigible para quien mantenga vigente una habilitación de Instructor de Vuelo o Ayudante de Instructor o una Habilitación de Vuelo por Instrumentos.
-Los pilotos privados podrán estandarizarse con un Instructor de Vuelo, Instructor Evaluador o con un Inspector de Operaciones Aéreas de la DGAC.
-Los pilotos comerciales sin habilitación de vuelo por instrumentos deberán efectuarlo ante un Inspector de Operaciones Aéreas de la DGAC.
+61.33 Todo piloto cada 24 meses deberá realizar un proceso de estandarización sobre técnicas, maniobras y procedimientos normales, anormales y de emergencias. Esta estandarización no es exigible para quien mantenga vigente una habilitación de instructor de vuelo o ayudante de instructor de vuelo.
 61.35 Experiencia reciente
 (a) Experiencia reciente general.
 (1) Ninguna persona puede actuar como piloto al mando o copiloto de una aeronave a menos que, dentro de los noventa (90) días precedentes, haya realizado tres (3) despegues y tres (3) aterrizajes con sus respectivos circuitos de tránsito como la única persona que manipula los controles de una aeronave en cada categoría, clase y si corresponde a un tipo. Se excluye de este requisito a los pilotos de UL; y
@@ -65,8 +65,13 @@ Los pilotos comerciales sin habilitación de vuelo por instrumentos deberán efe
 (b) Experiencia nocturna.
 (1) Ninguna persona podrá actuar como piloto de una aeronave certificada para ser operada solo con un piloto durante el período nocturno a menos que, en los ciento ochenta (180) días precedentes, haya realizado en período nocturno al menos tres (3) despegues y tres (3) aterrizajes en la categoría, clase o tipo de aeronave que va a utilizar; o
 (2) Mantenga una habilitación de vuelo por instrumentos vigente.
-(c) Reentrenamiento de experiencia reciente.
-Cuando no se cumpla con las letras (a) y (b) de esta sección, previo a cualquier vuelo deberá efectuarse un reentrenamiento con Instructor de Vuelo que verifique la competencia del piloto quedando registrado en la respectiva bitácora de vuelo y en los registros del instructor antes de efectuar un vuelo. Para este reentrenamiento se podrá utilizar un dispositivo de instrucción de simulación de vuelo autorizado por la DGAC.
+(c) Reentrenamiento de experiencia reciente:
+Cuando no sea posible cumplir con lo establecido en las letras (a) y (b) de esta sección se procederá de la siguiente manera:
+1. Aquellos que estén operando bajo la Norma Técnica Aeronáutica de operación para actividades aéreas comerciales respectiva, previo a cualquier vuelo en una habilitación aeronáutica vencida, deberán efectuar un reentrenamiento de acuerdo con el programa de instrucción aprobado por la DGAC, quedando registrada la instrucción recibida en la bitácora personal de vuelo y en los registros del explotador o empresa aérea, antes de efectuar un vuelo;
+2. Los que desarrollen vuelos bajo la Norma Técnica Aeronáutica de operaciones para la aviación no comercial respectiva y tenga su estandarización de vuelo vigente, deberán:
+(i) Auto-reentrenarse, sin personas a bordo ni transportando bienes o carga, para lo cual deberán realizar los circuitos de tránsito completos faltantes, que le permitan alcanzar los requisitos necesarios para cumplir la experiencia reciente, o
+(ii) Reentrenarse con un instructor de vuelo.
+De lo anterior, el piloto o instructor de vuelo, dejarán el registro en la bitácora personal de vuelo.
 (d) Experiencia reciente específica.
 Algunas habilitaciones requieren, aparte de lo exigido en (a) y (b), ciertos requisitos de experiencia requeridos para renovar según se señala en las secciones pertinentes de este Reglamento.
 61.37 Autorización para actuar como miembro de la tripulación de vuelo
@@ -91,7 +96,7 @@ Este Reglamento establece las siguientes licencias y habilitaciones:
 (b) Habilitaciones.
 (1) Habilitaciones de categoría de aeronave que se otorgan para operar aeronaves de características básicas específicas, y que no se anotan en la licencia cuando la categoría se incluya en el nombre de la propia licencia:
 (i) Avión.
-(ii) Helicóptero.
+(ii) Helicóptero
 (iii) Dirigible.
 (iv) Planeador.
 (v) Globo Libre.
@@ -104,9 +109,10 @@ ii) Avión multimotor terrestre.
 (iii) Hidroavión monomotor.
 (iv) Hidroavión multimotor.
 (v) Aeronaves anfibias en las cuales se requiere poseer las habilitaciones de aviones terrestres y de hidroaviones que correspondan.
+(vi) Helicóptero.
 (3) Habilitaciones de tipo de aeronave (modelos de aeronaves certificadas conforme al DAR 21 "Certificación de Productos y Partes") que se otorgan para operar y son definidas por la DGAC:
 (i) Cada tipo de aeronave certificada para volar con una tripulación mínima de dos (2) pilotos.
-(ii) Todos los helicópteros.
+(ii) Helicópteros con motor turbina.
 (iii) Todos los turborreactores y turbohélices; salvo los monomotores.
 (iv) Estas habilitaciones se otorgan por familia cuando las aeronaves hayan sido definidas por el fabricante en cuanto a planta de poder, similares performances, características de operación y otras derivadas de la evolución de la fabricación de aeronaves.
 (4) Habilitaciones de función que se otorgan para realizar una actividad aeronáutica que por sus características requiere de un entrenamiento especial:
@@ -187,11 +193,7 @@ LICENCIA DE PILOTO PRIVADO
 (b) Efectuar las tareas de mantenimiento menor de aeronaves en conformidad al Reglamento que establece las reglas sobre mantenimiento.
 (c) El titular de una licencia de Piloto Privado LSA-Avión que cumpla los requisitos establecidos en la normativa derivada del DAR-91, podrá además ejercer las atribuciones de Piloto Privado de avión.
 (d) Si cuenta con las habilitaciones correspondientes, desempeñarse sin fines de lucro como Instructor de Vuelo o Ayudante de Instructor de Vuelo en aeronaves o dispositivos de instrucción para simulación de vuelo de la categoría apropiada.
-61.305 Renovación
-Cuando el Piloto Privado requiera renovar su licencia y/o habilitación:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.305 Eliminado.
 CAPÍTULO E
 LICENCIA DE PILOTO COMERCIAL
 61.401 Requisitos para el otorgamiento
@@ -245,11 +247,7 @@ LICENCIA DE PILOTO COMERCIAL
 (c) Actuar como copiloto (SIC) en una aeronave de la categoría que requiera de copiloto.
 (d) Para la categoría de dirigible, pilotar un dirigible bajo las reglas de vuelo por instrumento (IFR).
 (e) Si cuenta con las habilitaciones correspondientes, desempeñarse con fines de lucro como Instructor de Vuelo o Ayudante de Instructor de Vuelo en aeronaves o dispositivos de instrucción para simulación de vuelo de la categoría apropiada.
-61.405 Renovación
-Cuando el Piloto Comercial requiera renovar su licencia y/o habilitación:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un instructor de vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un instructor de vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.405 Eliminado.
 CAPÍTULO F
 LICENCIA DE PILOTO DE TRIPULACIÓN MÚLTIPLE (MPL) - AVIÓN
 61.501 Requisitos para el otorgamiento
@@ -301,11 +299,7 @@ Los dispositivos de instrucción para simulación de vuelo utilizados para adqui
 (b) Ejercer las atribuciones del titular de una licencia de Piloto Privado en la categoría avión, siempre que haya cumplido con los requisitos de otorgamiento y experiencia reciente de dicha licencia.
 (c) Ejercer las atribuciones de la habilitación de vuelo por instrumentos en operaciones con tripulación múltiple.
 (d) Ejercer las atribuciones de vuelo por instrumentos en aviones con un solo piloto, siempre que cuente con la habilitación IFR vigente.
-61.505 Renovación
-Cuando el Piloto MPL requiera renovar su licencia y/o habilitación deberá:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un instructor de vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un instructor de vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.505 Eliminado.
 CAPÍTULO G
 LICENCIA DE PILOTO DE TRANSPORTE DE LÍNEA AÉREA (TLA)
 61.601 Requisitos para el otorgamiento
@@ -348,11 +342,7 @@ LICENCIA DE PILOTO DE TRANSPORTE DE LÍNEA AÉREA (TLA)
 (a) Ejercer todas las atribuciones de una licencia de Piloto Privado, de Piloto Comercial, de piloto MPL y de la habilitación de vuelo por instrumentos en la categoría de aeronave correspondiente.
 (b) Actuar como Piloto al Mando (PIC) o como Copiloto (SIC) en aeronaves de la categoría apropiada en servicios de transporte aéreo comercial.
 (c) Si cuenta con las habilitaciones correspondientes, desempeñarse mediante remuneración como Instructor de Vuelo o Ayudante de Instructor de Vuelo en aeronaves o dispositivo de instrucción para simulación de vuelo de la categoría correspondiente.
-61.605 Renovación
-Cuando el Piloto TLA requiera renovar su licencia y/o habilitación deberá:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.605 Eliminado.
 CAPÍTULO H
 LICENCIA DE PILOTO DE PLANEADOR
 61.701 Requisitos para el otorgamiento
@@ -397,11 +387,7 @@ El solicitante menor de dieciocho (18) años deberá contar con el consentimient
 (a) Desempeñarse como piloto al mando de cualquier planeador siempre y cuando tenga experiencia operacional en el método de lanzamiento utilizado.
 (b) Si cuenta con experiencia mínima de diez (10) horas de vuelo como Piloto de Planeador podrá transportar personas.
 (c) Efectuar las tareas de mantenimiento menor de aeronaves en conformidad al Reglamento que establece las reglas sobre mantenimiento.
-61.705 Renovación
-Cuando el Piloto Planeador requiera renovar su licencia y/o habilitación deberá:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.705 Eliminado.
 CAPÍTULO I
 LICENCIA DE PILOTO DE GLOBO LIBRE
 61.801 Requisitos para el otorgamiento
@@ -442,18 +428,14 @@ El solicitante menor de dieciocho (18) años deberá contar con el consentimient
 (a) Desempeñarse como piloto al mando de un globo libre de gas o aire caliente en el cual haya demostrado sus competencias; y
 (b) Para efectuar operaciones con globos libres con una capacidad superior a cuatro (4) personas deberá acreditar instrucción adicional y demostrar competencia.
 (c) Efectuar las tareas de mantenimiento menor de aeronaves en conformidad al Reglamento que establece las reglas sobre mantenimiento.
-61.805 Renovación
-Cuando el Piloto de Globo Libre requiera renovar su licencia y/o habilitación deberá:
-(1) Dentro del plazo de vigencia de su habilitación sólo deberá presentar su certificación médica.
-(2) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo.
-(3) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto, además de la certificación médica, deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
+61.805 Eliminado.
 CAPÍTULO J
 LICENCIA DE PILOTO DE ULTRALIVIANO NO MOTORIZADO (UL)
 61.901 Requisitos para el otorgamiento
 (a) Edad mínima: Diecisiete (17) años.
 El solicitante menor de dieciocho (18) años deberá contar con el consentimiento de su representante legal;
 (b) Competencia lingüística: Leer, hablar, escribir y comprender el idioma español;
-(c) Certificación Médica Aeronáutica: La que corresponda de acuerdo a lo establecido en el Reglamento pertinente; y
+(c) Eliminado.
 (d) Acreditar conocimientos teóricos, instrucción de vuelo, experiencia aeronáutica y pericia en las siguientes materias técnicas aeronáuticas:
 (1) Conocimientos: El solicitante habrá demostrado un nivel de conocimientos de acuerdo a las atribuciones que la licencia de piloto UL, como mínimo en los temas siguientes:
 (i) Legislación y reglamentación aérea.
@@ -481,8 +463,6 @@ El solicitante menor de dieciocho (18) años deberá contar con el consentimient
 61.903 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas
 Desempeñarse como piloto al mando en UL en aquellas actividades que pueden desarrollarse en los espacios aéreos establecidos por la DGAC para tal efecto.
 61.905 Renovación
-Cuando el piloto UL requiera renovar su licencia y/o habilitación deberá presentar su certificación médica y acreditar la estandarización periódica.
-61.907 Estandarización periódica
 Cada seis (6) años el titular de una licencia de Piloto de Ultraliviano (UL) deberá someterse a un proceso de estandarización sobre técnicas y procedimientos de vuelo. Si el piloto se encuentra autorizado para efectuar operaciones en ultralivianos no motorizados biplaza el intervalo será de cuatro (4) años. Esta estandarización no es exigible para quien mantenga vigente una habilitación de Instructor de Vuelo de piloto UL.
 CAPÍTULO K
 HABILITACIONES DE CATEGORÍA, CLASE, TIPO Y FUNCIÓN
@@ -654,10 +634,23 @@ h. Tratándose de aeronaves multimotores el solicitante habrá demostrado su cap
 (4) Atribuciones del titular de la habilitación y condiciones que deben observarse para ejercerlas:
 Actuar como piloto al mando (PIC) o copiloto (SIC) de una aeronave de la categoría correspondiente rigiéndose por las reglas de vuelo por instrumentos.
 (5) Experiencia reciente:
-(i) Como experiencia reciente específica se requerirá haber efectuado en los últimos seis (6) meses no menos de seis (6) horas de vuelo por instrumentos en condiciones IFR (reglas de vuelo por instrumentos) reales o simuladas como piloto al mando, incluyéndose seis (6) aproximaciones IFR o doce (12) horas de vuelo por instrumentos en condiciones IFR reales o simuladas como copiloto, incluyéndose tres (3) aproximaciones IFR.
-(ii) El Piloto Comercial, MPL - Avión y TLA deberá demostrar la competencia del titular para efectuar el vuelo por instrumentos cada seis (6) meses. Las que se efectuarán dos (2) veces cada doce (12) meses consecutivos a intervalos no mayores de ocho (8) meses ni menores de cuatro (4). Tratándose del Piloto Privado esta demostración se efectuará cada doce (12) meses. Podrá emplearse una aeronave o un dispositivo de instrucción para simulación de vuelo (simuladores o entrenadores) aprobado por la DGAC.
-(iii) Cuando el piloto posea simultáneamente habilitaciones en diferentes categorías de aeronaves el examen de competencia en vuelo podrá efectuarse alternadamente en una aeronave o uso de dispositivo de instrucción para simulación de vuelo de una categoría, en un período, y en aeronave o uso de dispositivo de instrucción para simulación de vuelo de distinta categoría, en la siguiente evaluación.
-(6) Renovación.
+Para actuar como piloto al mando o copiloto bajo las reglas de vuelo por instrumentos (IFR), deberá, dentro de los 6 meses calendario anteriores al mes del vuelo, haber realizado y registrado en una aeronave o en un dispositivo de instrucción para simulación de vuelo: vuelos IFR o VFR en condiciones simuladas usando un dispositivo de limitación de la vista, los siguientes procedimientos y maniobras:
+. 6 aproximaciones por instrumentos;
+. 1 procedimiento de ingreso, mantención y abandono de un circuito de espera y sus técnicas, y
+. 1 procedimiento de interceptación y mantención de cursos a través del uso de un sistema electrónico de navegación.
+Si el piloto no puede cumplir con el requisito anterior, deberá efectuar una demostración de competencias (prueba de pericia) ante un inspector, un instructor evaluador o efectuar un reentrenamiento con un instructor de vuelo por instrumentos o bajo su supervisión.
+(6) Demostración de competencia (prueba de pericia):
+(i) Tratándose de pilotos que operan bajo la Norma Técnica Aeronáutica de operación para actividades aéreas comerciales respectiva; el titular deberá efectuar una demostración de competencia de la habilitación de vuelo por instrumentos cada seis meses, ante un inspector o instructor evaluador.
+(ii) Tratándose de pilotos que operen bajo la Norma Técnica Aeronáutica de operación para actividades aéreas comerciales respectiva; y que pertenezcan a una flota que utilice un Programa de Cualificación Avanzada (AQP) aprobado por la DGAC; la demostración de competencias de la habilitación de vuelo por instrumentos que incluye aproximaciones de categoría y operaciones de navegación basada en la performance se efectuarán en el mes de inicio de su periodo en un dispositivo de instrucción para simulación de vuelo y en la mitad del período, a través de un examen en la línea operativa de vuelo ante un inspector o examinador de vuelo. La periodicidad (o recurrencia) de las demostraciones de competencia en un dispositivo de instrucción para simulación de vuelo o en la línea operativa de vuelo estarán definidos por los ciclos de aprobación del programa AQP de cada flota en particular.
+(iii) Tratándose de pilotos que operen bajo la Norma Técnica Aeronáutica de operación para la aviación no comercial respectiva; no estarán sujetos a una demostración de competencias y para mantener vigente su habilitación de vuelo por instrumentos sólo deberán dar cumplimiento a lo establecido en el párrafo 61.1009 literal (d) numeral (5).
+(iv) Cuando el piloto posea simultáneamente habilitaciones en diferentes categorías de aeronaves el examen de competencia en vuelo podrá efectuarse alternadamente en una aeronave o uso de dispositivo de instrucción para simulación de vuelo de una categoría, en un período, y en aeronave o uso de dispositivo de instrucción para simulación de vuelo de distinta categoría, en la siguiente evaluación.
+(7) Prórroga:
+Cuando un piloto no pueda cumplir con el requisito de la demostración de competencias señalado en el párrafo 61.1009 literal (d) numeral (6):
+(i) Podrá solicitar una prórroga de hasta 60 días, periodo en el cual puede seguir ejerciendo las atribuciones de la habilitación de vuelo por instrumentos. Una vez rendida la demostración de competencias, se mantendrá la fecha inicial de vencimiento;
+(ii) Solo está permitida una prórroga de la habilitación de vuelo por instrumentos en un periodo de 12 meses;
+(iii) Para aquellos que cumplen el Programa de Cualificación Avanzada (AQP): se podrá solicitar una prórroga por un plazo máximo de 30 días, de acuerdo con el ciclo de aprobación de la flota en particular, y
+(iv) Si antes de la demostración de competencia de la habilitación de vuelo por instrumentos, el piloto presenta un reentrenamiento con un instructor de vuelo por instrumentos, el periodo se reiniciará.
+(8) Renovación.
 Cuando el piloto requiera renovar su habilitación de vuelo por instrumentos deberá ceñirse a lo siguiente:
 (i) Cuando el piloto tenga menos de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo.
 (ii) Cuando el piloto tenga más de veinticuatro (24) meses desde el último vuelo sin actividad como piloto al mando o copiloto deberá presentar un certificado de reentrenamiento (calificación final y anotación en la bitácora de vuelo) de sus competencias con un Instructor de Vuelo y rendir todos los exámenes teóricos y prácticos ante la DGAC.
