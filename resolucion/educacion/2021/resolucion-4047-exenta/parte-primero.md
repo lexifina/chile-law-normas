@@ -1,0 +1,1 @@
+Artículo primero: Establézcase que a partir del mes de julio de 2021 corresponde aplicar lo dispuesto en el inciso cuarto del artículo 50 del Estatuto Docente a todos los profesionales de la educación que se rigen por el Título III de dicho cuerpo normativo.
