@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- María José Zaldívar Larraín, Ministra del Trabajo y Previsión Social.
+Transcribo para su conocimiento decreto afecto N° 15 - 16 de abril 2020.- Por orden de la Subsecretaria de Salud Pública, saluda atentamente a Ud., Jorge Hübner Garretón, Jefe de la División Jurídica, Ministerio de Salud.
