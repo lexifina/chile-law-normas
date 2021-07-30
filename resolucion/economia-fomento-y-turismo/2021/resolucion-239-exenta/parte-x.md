@@ -5,16 +5,16 @@ c) Las cartas solicitando a los interesados antecedentes complementarios, otorga
 d) Las cartas y oficios que digan relación con materias propias y emanadas de la Unidad Técnica.
 e) Las cartas u oficios respuestas a documentos que deriva el Director Ejecutivo.
 2º.- Deléguese, a contar de la total tramitación de la presente resolución, en el Encargado/a o Jefe/a de la Unidad Administración, Finanzas y Gestión de las Personas de Indespa, que ejerza el cargo como titular, suplente, subrogante o en forma transitoria y provisional, la facultad de firmar por orden del Director Ejecutivo de Indespa las siguientes materias:
-a) Las resoluciones que aprueban los llamados a concurso de las iniciativas que financie Indespa en favor de sus beneficiarios, la que declara inadmisible o rechaza postulaciones, la que aprueba nómina de beneficiarios y la que autoriza la entrega de aportes.
+a) Eliminado.
 b) Las resoluciones autorizando la prórroga de plazo para entregar informes o ejecutar los proyectos o beneficios aprobados por Indespa.
 c) Los oficios e informes de rendiciones de cuenta que debe efectuar Indespa respecto a los fondos que tiene en administración en virtud de un convenio de transferencia de recursos, capital o similar.
-d) Las resoluciones que se refieren al nombramiento de funcionarios a planta o contrata, previo memorándum suscrito por el Director Ejecutivo titular o subrogante que solicite dicho nombramiento.
-e) Los contratos y las resoluciones que aprueben los convenios a honorarios a suma alzada, previo memorándum suscrito por el Director Ejecutivo titular o subrogante que solicite dicha contratación.
-f) Los informes de actividades elaborados por los servidores a honorarios contratados por este Instituto.
+d) Eliminado.
+e) Eliminado.
+f) Eliminado.
 g) Los informes elaborados por la Unidad de Administración, Finanzas y Gestión de las Personas, incluidos aquellos que aprueban, observan o rechazan administrativamente la rendición de cuenta efectuada por los beneficiarios de Indespa.
 h) Las cartas que comunican a los interesados los informes indicados en el literal precedente.
 i) Las cartas solicitando a los interesados antecedentes complementarios, otorgando prórroga para el envío de estos o dando respuesta a sus consultas, en materias propias de la Unidad de Administración, Finanzas y Gestión de las Personas.
-j) Los actos y contratos, menores a 1.000 UTM (Unidades Tributarias Mensuales), referidos a la adquisición de bienes muebles y servicios, incluidos aquellos regulados por la ley N° 19.886 y su Reglamento contenido en el DS N° 250, de 2004, del Ministerio de Hacienda, entendiéndose incluido todo el proceso de convenio marco, compra ágil, propuesta pública, privada o trato directo, según correspondiere; firmar las resoluciones que justifiquen la necesidad de recurrir a uno u otro sistema de contratación, la adjudicación, los respectivos contratos, la resolución que los apruebe y su modificación, la resolución que aplique una medida ante el incumplimiento del proveedor y la que ponga término anticipado a un contrato.
+j) Eliminado.
 k) Las cartas dando audiencia al contratista previo a la aplicación de una medida ante el incumplimiento del proveedor o la que ponga término anticipado a un contrato.
 l) Las resoluciones que aprueben la incorporación de personal a centros de responsabilidad o el cambio de un funcionario de un centro a otro.
 m) Las resoluciones que reconocen los Derechos de Protección a la Maternidad, establecidos en el Libro II, Título II, del Código del Trabajo.
@@ -41,7 +41,7 @@ gg) Resoluciones que autoricen la participación del personal en cursos de capac
 hh) Oficios sobre informes contables mensuales del Sistema de Contabilidad General de la Nación e informes de presupuestos para envío a la Dirección de Presupuestos del Ministerio de Hacienda.
 ii) Oficios dirigidos al Consejo de Auditoría Interna General de Gobierno CAIGG, remitiendo o solicitando información.
 jj) Oficios solicitando reasignaciones presupuestarias e informar requerimientos de la Dirección de Presupuestos, dependiente del Ministerio de Hacienda.
-kk) Órdenes de compra.
+kk) Eliminado.
 ll) Cartas u oficios respuestas a documentos que deriva el Director Ejecutivo.
 mm) Reclamo de facturas.
 nn) Certificados que digan relación con las materias de la Unidad de Administración, Finanzas y Gestión de las Personas.
