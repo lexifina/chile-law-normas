@@ -1,0 +1,1 @@
+Acéptese a contar del día 1º de agosto de 2021, la renuncia voluntaria presentada por don Manuel Antonio Guerra Fuenzalida, RUT Nº 12.783.518-7, al cargo de Fiscal Regional de la Fiscalía Regional Metropolitana Oriente.
