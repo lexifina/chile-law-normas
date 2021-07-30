@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que las personas individualizadas en el artículo precedente, por razones impostergables de buen servicio, deberán asumir sus funciones a partir de la fecha de dictación del presente acto administrativo, sin esperar su total tramitación.
