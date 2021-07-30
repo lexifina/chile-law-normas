@@ -1,0 +1,1 @@
+Artículo segundo: La autorización que se otorga por el presente decreto sólo habilita a los beneficiarios para destinar los inmuebles y derechos reales concernidos a las finalidades que fundamentan la solicitud.
