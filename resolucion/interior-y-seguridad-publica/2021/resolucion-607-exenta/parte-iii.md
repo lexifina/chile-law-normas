@@ -1,0 +1,1 @@
+III. La presente resolución comenzará a regir a contar del 1 de agosto de 2021, quedando sin efecto, a contar de esa fecha, cualquier otra ordenación interna que se hubiera dispuesto con anterioridad a aquel.
