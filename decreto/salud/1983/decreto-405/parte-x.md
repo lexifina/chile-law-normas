@@ -150,6 +150,7 @@ Diisopropiltriptamina (DIPT)
 indazole-3- carbonyl]
 amino} - 3,
 3-dimethylbutanoate)
+METALILESCALINA: 4-metilaliloxi-3,5-dimetoxifenetilamina
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
 sus isómeros ópticos
