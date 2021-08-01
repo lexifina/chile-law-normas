@@ -1,0 +1,1 @@
+VI. Publíquese en el banner de Gobierno Transparente de la Subsecretaría de Prevención del Delito, copia digital de la presente resolución exenta, una vez que se encuentre totalmente tramitada, en cumplimiento de lo previsto en el artículo 7 de la Ley Nº 20.285, sobre Acceso a la Información Pública y en el artículo 51 de su Reglamento.
