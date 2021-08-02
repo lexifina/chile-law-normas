@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Río Puelo, Cochamó y Hualaihué" al territorio conformado por las comunas de Cochamó y Hualaihué, de la Región de Los Lagos, cuyo polígono es el siguiente:
