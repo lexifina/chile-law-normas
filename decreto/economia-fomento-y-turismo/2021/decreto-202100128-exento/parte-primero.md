@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Lago Llanquihue" al territorio conformado por las comunas de Llanquihue, Puerto Octay, Puerto Varas y Frutillar, de la Región de Los Lagos, cuyo polígono es el siguiente:
