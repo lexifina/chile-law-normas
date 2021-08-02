@@ -1,0 +1,4 @@
+1. Fíjense los siguientes tiempos estándares a ser aplicados para las labores de inspección relacionadas con el proceso de evaluación de solicitudes en el marco de la convención CITES:
+2. Déjase establecido que los interesados en alguna de estas solicitudes deberán pagarlas en forma previa de acuerdo a los tiempos estándares fijados en la presente resolución y a la tarifa de la hora funcionario establecida por el decreto Nº 142, de 1990, del Ministerio de Agricultura , o la normativa que los reemplace.
+3. Déjase constancia que los valores resultantes de la aplicación de estos tiempos estándares, por no corresponder a actividades comprometidas en los números 3 y 4 del artículo 20 de la Ley sobre Impuesto a la Renta (DL 824, de 1974), no están afectos al Impuesto al Valor Agregado (IVA) del DL 825, de 1974.
+4. Déjase establecido que la presente resolución regirá a contar del primer día hábil del mes siguiente a la fecha de su publicación en el Diario Oficial.
