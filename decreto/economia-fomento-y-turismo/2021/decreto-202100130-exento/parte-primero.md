@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Putaendo, Capital Patrimonial del Aconcagua", al territorio conformado por la comuna de Putaendo, de la Región de Valparaíso, cuyo polígono es el siguiente:
