@@ -1,1 +1,1 @@
-Artículo segundo. Desígnase Secretario Ejecutivo del Consejo al señor Rafael Ariztía Correa, cédula nacional de identidad número 10.175.769-2, hasta el día 10 de marzo de 2022.
+Artículo segundo. La primera agenda de modernización del Estado deberá presentarse al Presidente de la República dentro de los cien días siguientes a la fecha de publicación del presente decreto.
