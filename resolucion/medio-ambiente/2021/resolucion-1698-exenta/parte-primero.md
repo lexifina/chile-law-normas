@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto la resolución exenta N° 497, de 19 de marzo de 2020 , que impartió instrucciones de carácter general a los sujetos fiscalizados por la SMA en el contexto de brote de coronavirus (COVID-19).
