@@ -1,0 +1,1 @@
+Valparaíso, 23 de julio de 2021.- Por orden del Director Ejecutivo de Indespa, Marianela Peralta Tardio, Encargada de la Unidad de Administración, Finanzas y Gestión de las Personas, Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala.
