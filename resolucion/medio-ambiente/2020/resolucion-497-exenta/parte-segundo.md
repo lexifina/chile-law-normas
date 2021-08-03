@@ -1,1 +1,0 @@
-Segundo: Se previene que los sujetos obligados por algún instrumento de carácter ambiental deberán tomar todas las precauciones para dar cumplimiento con los mismos, con el fin de que los proyectos y actividades se sigan desarrollando, dentro del presente contexto, con pleno cuidado del medio ambiente y la salud de las personas.
