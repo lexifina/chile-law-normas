@@ -1,0 +1,1 @@
+Primero: Instrúyase procedimiento de invalidación del decreto alcaldicio exento N° 25, de 6 de enero de 2020, dictado por la Ilustre Municipalidad de San Felipe, con arreglo a lo dispuesto en el artículo 53 de la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los actos de los órganos de la Administración del Estado.
