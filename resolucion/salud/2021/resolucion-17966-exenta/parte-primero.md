@@ -1,0 +1,2 @@
+Primero: Dispóngase un Cordón Sanitario en el Pueblo de San Lorenzo de Tarapacá, comuna de Huara. En consecuencia, prohíbase el ingreso y salida de dicha localidad, salvo las cosas que expresamente contemple las disposiciones emanadas por el Ministerio de Salud para la administración de la Pandemia.
+Esta medida comenzará a regir a contar desde las 12:00 horas del día 2 de agosto de 2021 hasta las 12:00 del día 15 de agosto de 2021, si las condiciones epidemiológicas locales permiten su suspensión.

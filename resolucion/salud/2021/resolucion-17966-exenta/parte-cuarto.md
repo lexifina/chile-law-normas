@@ -1,0 +1,1 @@
+Cuarto: Notifíquese a la Delegación Presidencial Provincial y a la ilustre Municipalidad de Pozo Almonte de la Región de Tarapacá, a fin de que presten la colaboración correspondiente, en atención a las facultades.
