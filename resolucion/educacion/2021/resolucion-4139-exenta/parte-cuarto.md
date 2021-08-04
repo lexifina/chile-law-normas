@@ -1,0 +1,1 @@
+Artículo cuarto: Notifíquese la presente resolución por carta certificada dirigida al domicilio que registraron los interesados en su presentación conforme lo señala el artículo 46 de la ley N° 19.880 y a través del Centro, mediante sesión privada en la página web www.politicanacionaldocente.cl, con posterioridad a la total tramitación del presente acto administrativo.
