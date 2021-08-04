@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que los profesionales de la educación individualizados en el listado descrito en el artículo precedente, no se regirán por las normas del Título III del decreto con fuerza de ley N° 1, de 1996, del Ministerio de Educación, desde del mes de julio de 2021.
