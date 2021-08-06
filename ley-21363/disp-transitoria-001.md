@@ -1,0 +1,1 @@
+Artículo primero.- Los planes y programas de estudio y prevención a que se refieren los incisos primero, segundo y final del artículo 39 de la ley N° 19.925 deberán estar en ejecución un año después de la publicación de esta ley.
