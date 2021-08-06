@@ -1,1 +1,0 @@
-Tercero: Establécese en las correspondientes instrucciones que regulan la participación de las instituciones de educación superior a objeto de ser oídas en las sesiones de la Comisión, la entrada en vigencia de su implementación.
