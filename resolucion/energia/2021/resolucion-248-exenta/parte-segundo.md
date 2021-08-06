@@ -1,0 +1,1 @@
+Artículo segundo: Comunícanse valores base del CFLD determinados en el Informe Técnico Final "Estudio Costo de Falla Corta y Larga Duración SEN y SSMM". Los valores base para el SEN y SSMM corresponden a los siguientes:
