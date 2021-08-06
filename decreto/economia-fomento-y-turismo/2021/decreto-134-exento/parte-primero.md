@@ -1,0 +1,1 @@
+Artículo primero: Declárase la actualización de la Zona de Interés Turístico "Valparaíso", conformada por el territorio de la Comuna de Valparaíso, de la Región de Valparaíso, cuyo polígono es el siguiente:
