@@ -1,0 +1,1 @@
+Primero: Déjase sin efecto la resolución exenta DJ N° 232-4, de 6 de enero de 2021 , por medio de la cual se aprueba modificaciones al Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación de Programas de Postgrado y Especialidades del Área de la Salud.
