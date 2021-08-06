@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el capítulo de los Costos Marginales y el capítulo de las Transferencias Económicas y la Coordinación de Mercado, ambos de la Norma Técnica de Coordinación y Operación del Sistema Eléctrico Nacional, cuyos textos se adjuntan a la presente resolución y forman parte integrante de la misma.
