@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto que irrogue la aplicación de esta ley, durante el primer año presupuestario de su entrada en vigencia, se financiará con cargo a la Partida del Ministerio de Hacienda. En los años siguientes, se estará a los recursos que se contemplen en las respectivas leyes de presupuestos del Sector Público.
