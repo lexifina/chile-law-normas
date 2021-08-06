@@ -1,0 +1,1 @@
+Artículo quinto: Infórmase que las fórmulas de ajuste se encuentran contenidas en el Informe Técnico Final "Estudio Costo de Falla de Corta y Larga Duración SEN y SSMM", aprobado mediante resolución exenta CNE Nº 234, de julio 2021, en su capítulo 10.
