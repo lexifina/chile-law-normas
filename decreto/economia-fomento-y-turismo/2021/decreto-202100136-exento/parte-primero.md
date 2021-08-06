@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Robinson Crusoe" a la parte del territorio conformado por la comuna de Juan Fernández, de la Región de Valparaíso, cuyos polígonos son los siguientes:
