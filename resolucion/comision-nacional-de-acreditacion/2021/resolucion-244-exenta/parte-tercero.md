@@ -1,0 +1,1 @@
+Tercero: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el desarrollo de los Procesos de Acreditación Institucional, aprobado mediante la resolución exenta DJ Nº 044-4, de 19 de diciembre de 2019.
