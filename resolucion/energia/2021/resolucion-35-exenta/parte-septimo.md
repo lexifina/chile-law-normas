@@ -1,0 +1,1 @@
+Séptimo: Deléganse en los abogados de la Unidad de Coordinación Regulatoria de la División Jurídica, don Felipe Navarro Cabrera y doña Javiera Muñoz Andrés, facultades para comparecer y dirigir la referida audiencia.
