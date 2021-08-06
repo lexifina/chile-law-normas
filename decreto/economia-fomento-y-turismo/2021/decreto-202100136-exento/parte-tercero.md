@@ -1,0 +1,1 @@
+Artículo tercero: Publíquese los polígonos y las coordenadas geográficas oficiales en sistema de grados decimales de todos los puntos y vértices de la Zona de Interés Turístico "Robinson Crusoe" en la página institucional, www.subturismo.gob.cl, quedando a disposición al público para consulta a partir de la publicación del presente acto.
