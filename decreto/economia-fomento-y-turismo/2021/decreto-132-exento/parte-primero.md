@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Saltos del Laja" compuesta por una parte del territorio conformado por las comunas de Cabrero, Los Ángeles y Yumbel, de la Región del Biobío, cuyo polígono es el siguiente:
