@@ -1,0 +1,1 @@
+Primero: Iníciase el procedimiento administrativo de invalidación en contra de la resolución ministerial exenta Nº 31, de 23 de junio de 2021, del Ministerio de Energía, que rechaza declaración de fuerza mayor o caso fortuito relativo a la entrada en operación de la Etapa 1 correspondiente a la "Subestación Seccionadora Nueva Pozo Almonte 220 kV", del proyecto que se indica.
