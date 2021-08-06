@@ -22,16 +22,16 @@ e) Factor de diseño en múltiples etapas (Deff)
 La selección de los puntos de medición se realizará en dos etapas. Primero se elegirán las manzanas representativas y en una segunda etapa se seleccionará el punto de medición que puede ser un determinado inmueble, correspondiendo a un proceso de selección bi-etápico (2 etapas), lo que implica agregar un factor de corrección (Deff) y que corresponde al efecto de diseño por realizar la muestra en 2 etapas y no en muestreo aleatorio simple directo. Cuando se desconocen datos de mediciones previos a nivel de errores muestrales, es aconsejable considerar un efecto diseño Deff=2.1
 -----------------------------------------------------
 1 "Diseño de muestras para encuestas de hogares. Directrices prácticas, Serie F, N° 98," Departamento de Asuntos Económicos y Sociales, División de Estadística. Naciones Unidas, 2009.
-En consecuencia el Tamaño de la Muestra considerando p=0,9 con 5% de error, al 95% de confianza y efecto diseño Deff=2, será de 276 mediciones, cantidad válida para cualquier ciudad de más de 10.000 habitantes.
+En consecuencia el Tamaño de la Muestra considerando p=0,9 con 5% de error, al 95% de confianza y efecto diseño Deff=2, será de 276 mediciones.
 II. PROCEDIMIENTO DE SELECCIÓN DE LA MUESTRA
 Para seleccionar la muestra se usará el siguiente procedimiento de selección:
 1) Para determinar el total de manzanas censales a considerar, se superpondrá la zona de servicio teórica con la información de manzanas censales georreferenciadas del INE. En el caso en que existan zonas rurales en la zona de servicio, se tomará en consideración las secciones rurales.
-2) Se procederá a agrupar las manzanas y secciones rurales, si las hubiera, por orden de densidad poblacional creciente en 30 grupos de manzanas de acuerdo a la metodología Casen según la siguiente tabla:
+2) Se procederá a agrupar las manzanas y secciones rurales, si las hubiera, por orden de densidad poblacional creciente en 5 grupos de manzanas de acuerdo a la metodología Casen según la siguiente tabla:
 .
-Dentro de cada uno de los citados grupos se seleccionará mediante muestreo aleatorio simple un total de 276*(Ni/N) manzanas (donde Ni es la cantidad de habitantes del grupo i de manzanas y N es la población total de la zona de servicio).
+Dentro de cada uno de los citados grupos se seleccionará mediante muestreo aleatorio simple un total de n*(Pi/P) manzanas (donde "n" es el tamaño de la muestra en la zona de servicio; "Pi" es la cantidad de habitantes del grupo i de manzanas; y "P" es la población total de la zona de servicio).
 Se dejará también una reserva de manzanas representativas por si en una manzana no se puede medir.
 3) En una segunda etapa, en cada manzana representativa se seleccionará un inmueble (casa o edificio) por muestreo aleatorio simple. Se seleccionarán ubicaciones alternativas en caso que no sea posible medir en una ubicación.
 4) Se considerará cumplida la condición de cobertura del 85% de la población cuando las mediciones de intensidad de campo que superen el valor límite de 48 dBµV/m cumplan con la siguiente relación:
 .
-La Población expandida con mediciones superiores a 48 dBµV/m se obtiene de asociar la población representada a los puntos que cumplen este límite y esto se realiza mediante el cálculo de los factores de expansión, lo cual se calcula mediante la siguiente fórmula:
+La Población expandida con mediciones superiores a 48 dBµV/m se obtiene de asociar la población representada a los puntos que cumplen este límite y esto se realiza mediante el cálculo de los factores de expansión, lo cual se calcula mediante la siguiente fór mula:
 .
