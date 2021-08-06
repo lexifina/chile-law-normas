@@ -1,0 +1,1 @@
+Artículo segundo.- Los primeros límites transitorios a las tasas de intercambio deberán ser fijados por el Comité para la Fijación de Límites a las Tasas de Intercambio, dentro de los primeros seis meses desde la entrada en vigencia de la presente ley.
