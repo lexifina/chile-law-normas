@@ -1,0 +1,1 @@
+Artículo cuarto transitorio. Para la estimación de los parámetros estructurales para la elaboración del Proyecto de Ley de Presupuestos del Sector Público para el año 2022, el Consejo Fiscal Autónomo podrá constituir Comités con un número de integrantes menor a veinte, pero en ningún caso menor a doce.
