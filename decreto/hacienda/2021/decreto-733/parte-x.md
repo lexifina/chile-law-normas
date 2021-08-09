@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 3 de mayo de 2021, a doña Cristina Andrea Torres Delgado, RUT N° 16.017.038-7, como Directora de la Dirección de Presupuestos, grado 1° B de la Escala Única de Sueldos, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente acto administrativo.
+2. Determínase que el gasto que irrogue el presente decreto supremo se imputará al presupuesto de la Dirección de Presupuestos para el año 2021. Imputación: 08 02 01 21 01 001.
