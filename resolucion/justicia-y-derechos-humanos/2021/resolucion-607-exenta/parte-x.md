@@ -1,0 +1,2 @@
+1° Regularícese prórroga de designación de Administrador Provisional de la residencia "RPM - Carlos Macera", por un periodo de tres meses a contar del 24 de junio de 2021, del Sr. Ismael Andrés Sepúlveda Sepúlveda, cédula de identidad Nº 15.219.717-9, funcionario de la Dirección Regional del Biobío del Servicio Nacional de Menores, en conformidad a resolución del Juzgado de Familia de Talcahuano, de fecha 30 de junio de 2021, dictada en causa RIT P-958-2020.
+2° Publíquese el contenido de la presente resolución exenta en el Diario Oficial.
