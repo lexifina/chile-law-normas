@@ -1,0 +1,5 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE ANTOFAGASTA
+Núm. 4.- Santiago, 17 de febrero de 2021.
+Vistos:
+Lo dispuesto en el artículo 32° N°10 de la Constitución Política de la República de Chile; la ley N°19.548, que modifica la planta del personal del Ministerio de Bienes Nacionales; lo dispuesto en el DFL N° 29 del año 2004 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N°18.834, sobre Estatuto Administrativo; el artículo 61° y siguientes del DFL N° 1-19.175, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la resolución N° 6 de 2019, de la Contraloría General de la República; el decreto N° 3, de fecha 11 de febrero de 2021, que declara vacante el cargo de Secretario/a Regional Ministerial de Bienes Nacionales de la Región de Antofagasta; y el oficio N° 01 del 15 de febrero de 2021, del Intendente de la Región de Antofagasta.
+Decreto:
