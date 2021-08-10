@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto la autorización de circulación en días sábado en la tarde, domingo y festivos, exento de la obligación de uso del disco fiscal, dispuesta por el decreto exento N° 1.260, de fecha 21 de marzo de 2013 , para el vehículo asignado al uso del Fiscal Regional de la Región de Valparaíso, individualizado con la placa patente única DTTB.94.
