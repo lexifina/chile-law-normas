@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO EN LOS TÉRMINOS QUE INDICA
+Núm. 1.677 exento.- Santiago, 15 de junio de 2021.
+Visto:
+El oficio FN N° 418, de 2021, del Fiscal Nacional del Ministerio Público; lo dispuesto en los artículos 1° y 3° del decreto ley N° 799, de 1974 y sus modificaciones; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la resolución N° 7, de 2019, de la Contraloría General de la República; y
+Considerando:
+La naturaleza de las funciones que la Constitución Política de la República y la ley le han encomendado al Ministerio Público, las que deben realizarse frecuentemente en días y horas inhábiles, con el propósito de mantener resguardos mínimos en lo que se refiere a la seguridad de fiscales y funcionarios, prevenir incidentes o ataques en el desarrollo y cumplimiento de labores propias de la Institución, así como evitar eventuales daños a bienes fiscales,
+Decreto:
