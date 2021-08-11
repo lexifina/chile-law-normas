@@ -1,0 +1,2 @@
+Anótese y publíquese.- Por orden del Presidente de la República, Enrique Paris Mancilla, Ministro de Salud.
+Transcribo para su conocimiento decreto exento Nº 40 - 30 de julio de 2021.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe División Jurídica, Ministerio de Salud.
