@@ -1,0 +1,1 @@
+Por resolución exenta Nº 306, de 30 de julio de 2021, el Director Nacional del Instituto de Previsión Social, formaliza el cierre del Centro de Atención Previsional Integral Auxiliar de Marchigüe, dependiente del Capri Pichilemu Región del Libertador General Bernardo O'Higgins de Chile.-
