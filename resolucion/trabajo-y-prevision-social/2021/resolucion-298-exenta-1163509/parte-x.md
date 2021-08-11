@@ -1,0 +1,1 @@
+Por resolución exenta Nº 298, de 28 de julio de 2021, el Director Nacional del Instituto de Previsión Social, aprueba el documento "Convenio de Colaboración para el Uso de los Servicios de Sala Cuna y Jardín Infantil" y su Anexo, suscrito con fecha 24 de marzo de 2021, entre la Dirección de Presupuestos y el Instituto de Previsión Social.-
