@@ -1,0 +1,1 @@
+Por resolución exenta Nº 256, de 6 de julio de 2021, el Director Nacional del Instituto de Previsión Social, dispone el pago de la sexagésima novena emisión de otorgamiento del Aporte Único de Carácter Reparatorio Ley Nº 20.874 , a las personas que se individualizan y por los montos que en cada caso se indica.-
