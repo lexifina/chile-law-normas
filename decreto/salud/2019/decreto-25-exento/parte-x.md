@@ -16,13 +16,14 @@ III. FUNCIONAMIENTO DE LA COMISIÓN:
 La Comisión estará conformada por las siguientes personas:
 - Nueve expertos nacionales en el tema de enfermedades raras y poco frecuentes seleccionados de una propuesta realizada por una comisión compuesta por el Jefe de Gabinete del Ministerio de Salud, el Jefe de Gabinete de la Subsecretaría de Salud Pública y dos funcionarios designados por dicha Subsecretaría para estos efectos.
 - Un representante permanente del Gabinete del Ministro de Salud, que actuará como Coordinador de la Comisión, designado por el Ministro de Salud.
-- Un representante de la Subsecretaría de Salud Pública, designado por dicha Subsecretaría, que actuará como Secretario Ejecutivo y Coordinador Suplente de la Comisión.
+- El Jefe del Departamento de Evaluación de Tecnologías Sanitarias y Salud Basada en Evidencia, de la División de Planificación Sanitaria de la Subsecretaría de Salud Pública, que actuará como Secretario Ejecutivo y Coordinador Suplente de la Comisión.
 - Un representante de la Subsecretaría de Redes Asistenciales, designado por dicha Subsecretaría.
 - Un representante de la División de Prevención y Control de Enfermedades, designado por su jefatura.
 - Un representante de la División Jurídica, designado por su jefatura.
 - Un representante de la División de Gestión de Redes Asistenciales, designado por su jefatura.
 - Un representante del Fondo Nacional de Salud, designado por el Director del Fondo Nacional de Salud.
 - Un representante del Instituto de Salud Pública, designado por el Director del Instituto de Salud Pública.
+- Un representante de la División de Planificación Sanitaria de la Subsecretaría de Salud Pública, designado por la jefatura de dicha División.
 IV. ASPECTOS OPERATIVOS DEL FUNCIONAMIENTO DE LA COMISIÓN:
 - Las reuniones se realizarán en dependencias del Ministerio de Salud, con la periodicidad y procedimientos que la Comisión determine. La comisión podrá, además, ser convocada por el Ministerio de Salud con fines específicos de consulta.
 - La Comisión estará facultada para invitar a sus sesiones a personas especializadas en la materia de su competencia y miembros asociaciones de pacientes, para solicitar la información y asesoría que estime necesaria para el desarrollo de sus actividades.
@@ -32,4 +33,4 @@ IV. ASPECTOS OPERATIVOS DEL FUNCIONAMIENTO DE LA COMISIÓN:
 - Los integrantes de la Comisión serán nombrados a través de una resolución del Ministerio de Salud.
 - Los miembros de la Comisión deberán llenar una Declaración de Conflictos de Intereses y Compromiso de Confidencialidad, conforme a los formularios que disponga el Ministerio de Salud al efecto.
 - Aquellos miembros que presenten conflictos de intereses no podrán participar en las funciones establecidas en el numeral I de este decreto en cuanto estén relacionadas con el conflicto de interés que les atañe.
-2º Déjase sin efecto el decreto exento Nº 201, de 29 de junio de 2016 , del Ministerio de Salud, que creó Comisión y designó los integrantes de la antigua Comisión de Enfermedades Raras y Poco Frecuentes.
+2º Déjase sin efecto el decreto exento Nº 201, de 29 de junio de 2016, del Ministerio de Salud, que creó Comisión y designó los integrantes de la antigua Comisión de Enfermedades Raras y Poco Frecuentes.
