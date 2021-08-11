@@ -1,0 +1,3 @@
+1. Prorróguese en 9 meses a contar de la publicación del presente acto administrativo, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, de conformidad a lo señalado en el inciso 2° del art. 117 de la Ley General de Urbanismo y Construcciones , en las zonas ya informados favorablemente a través de Ord. N° 509, de fecha 07.05.2021, de la Seremi Minvu Región de Los Lagos.
+2. Publíquese la presente resolución en el Diario Oficial y el diario "El Llanquihue".
+3. Remítase copia de la presente resolución exenta al Sr. Alcalde de la comuna de Puerto Varas, a fin que tome conocimiento de lo resuelto precedentemente.
