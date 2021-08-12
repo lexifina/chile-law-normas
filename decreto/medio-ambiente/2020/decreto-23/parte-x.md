@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 7 de septiembre de 2020, la renuncia presentada por el señor Eduardo Ignacio Schiappacasse Dasati, RUT 7.235.052-9, Directivo de Exclusiva Confianza, Planta, grado 5º EUS, con residencia en Punta Arenas, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Magallanes y la Antártica Chilena.
+2.- Establécese que, el señor Eduardo Ignacio Schiappacasse Dasati, no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3.- Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 7 de septiembre de 2020, sin esperar la total tramitación del presente acto.
