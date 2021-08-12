@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 13 de enero de 2021, la renuncia voluntaria presentada por el señor Diego José Riveaux Marcet, RUT 17.085.044-0, Directivo de Exclusiva Confianza, Planta, grado 4º EUS, con residencia en Santiago, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región Metropolitana de Santiago.
+2. Establécese que, el señor Diego José Riveaux Marcet, no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 13 de enero de 2021, sin esperar la total tramitación del presente acto.
