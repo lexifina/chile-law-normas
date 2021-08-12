@@ -1,0 +1,3 @@
+Artículo primero: Autorízase a los vehículos que a continuación se individualizan, de propiedad del Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala (Indespa), para circular los sábado en la tarde, domingo y festivos, sin sujeción de horarios, para el cumplimiento y desarrollo de sus labores propias:
+1. Tipo de Vehículo: Automóvil todoterreno, Marca: Mitsubishi, Modelo: ASX CVT 4x4 2.0 Aut; Nº Motor: 4B11AN5043; Nº Chasis: JMBXTGA2WKU002601; Color: Plateado; Año: 2020; Placa Patente Única: LZHY-26.
+2. Tipo de Vehículo: Automóvil todoterreno, Marca: Mitsubishi; Modelo: ASX CVT 4x4 2.0 Aut; Nº Motor: 4B11AK6743; Nº Chasis: JMBXTGA2WKU001996; Color: Blanco, Año: 2020, Placa Patente Única: LZHY-25.
