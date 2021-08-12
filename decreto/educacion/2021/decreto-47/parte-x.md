@@ -1,0 +1,3 @@
+1.- Desígnese a doña Luz María Budge Carvallo, cédula de identidad N° 6.068.332-8, Profesora de Inglés, en el cargo de Presidenta del Consejo Nacional de Educación, con residencia en Santiago.
+2.- La designación de doña Luz María Budge Carvallo, en el cargo de Presidenta del Consejo Nacional de Educación, regirá a contar del 14 de abril de 2021, la que, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- En conformidad a lo dispuesto en el artículo 89, del decreto con fuerza de ley N° 2, de 2009, del Ministerio de Educación, el presente nombramiento se extenderá por el plazo legal de seis (6) años.
