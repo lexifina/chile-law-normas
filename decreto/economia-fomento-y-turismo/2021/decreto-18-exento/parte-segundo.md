@@ -1,0 +1,1 @@
+Artículo segundo: Indespa estará obligado a establecer los controles internos y resguardos que procedan, de acuerdo con lo establecido en el artículo 6º del decreto ley Nº 799, de 1974, del entonces Ministerio del Interior, así como lo indicado por la Contraloría General de la República en esta materia.
