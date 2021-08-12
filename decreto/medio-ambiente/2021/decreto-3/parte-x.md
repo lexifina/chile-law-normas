@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 27 de enero de 2021, la renuncia voluntaria presentada por el señor Rafael Esteban Castro Meza, cédula nacional de identidad 13.304.068-4, Directivo de Exclusiva Confianza, Planta, Grado 5º EUS, con residencia en Antofagasta, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Antofagasta.
+2. Establécese que el señor Rafael Esteban Castro Meza no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3. Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 27 de enero de 2021, sin esperar la total tramitación del presente acto.
