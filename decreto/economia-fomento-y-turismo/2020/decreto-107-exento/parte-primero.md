@@ -1,4 +1,4 @@
-Artículo primero: Autorízase la circulación a los vehículos de propiedad del Servicio de Cooperación Técnica, para circular los sábados en la tarde, domingos y festivos, sin disco distintivo, siendo los que a continuación se individualizan:
+Artículo primero: Autorízase a los vehículos de propiedad del Servicio de Cooperación Técnica, para circular los días sábado en la tarde, domingo y festivos sin restricción de horarios.
 1. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade 1.9, Nº Motor: F9QB063906, Nº Chasis: JS3TD44V7B4610120, Color: Blanco Perla, Año: 2011, Placa Única: DHLH.56-1.
 Asignado a: Dirección Regional de Arica y Parinacota.
 Estacionamiento: Calle Lautaro Nº 471-B, Arica.
@@ -6,11 +6,11 @@ Estacionamiento: Calle Lautaro Nº 471-B, Arica.
 Asignado a: Dirección Regional de Arica y Parinacota.
 Estacionamiento: Calle Lautaro Nº 471-B, Arica.
 3. Tipo de Vehículo: Camioneta, Marca: Chevrolet, Modelo: D-MAX E4 2.5, Nº Motor: JX9729, Nº Chasis: MPATFR86HDT000266, Color: Plateado Metálico, Año: 2013, Placa Única: DYZZ.74-8.
-Asignado a: Dirección Regional de Tarapacá.
-Estacionamiento: Patricio Lynch Nº 1277, Iquique.
+Asignado a: Dirección Regional de Tarapacá
+Estacionamiento: Thompson Nº 485, Iquique.
 4. Tipo de Vehículo: SUV, Marca: Suzuki, Modelo: Grand Nómade, GLX 4x4 2.4, Chasis Nº: JS3TD04V7K4103761, Nº de Motor: J24B-1346602, Color: Gris Oscuro, Año: 2019, Placa Única: LKRV.77-0.
 Asignado a: Dirección Regional de Tarapacá
-Estacionamiento: Patricio Lynch Nº 1277, Iquique.
+Estacionamiento: Thompson Nº 485, Iquique.
 5. Tipo de Vehículo: Station Wagon, Marca: Chevrolet, Modelo: Captiva III LT AWD 2.2D, Nº Motor. Z22D1239850K, Nº Chasis: KL1FC5D60CB119504, Color: Blanco, año: 2013, Placa Única: FPVK.33-K.
 Asignado a: Dirección Regional de Antofagasta.
 Estacionamiento: Avenida José Miguel Carrera Nº 1701, subterráneo, Antofagasta.
@@ -54,20 +54,20 @@ Estacionamiento 1: Calle Alcázar Nº 40, Rancagua.
 Estacionamiento 2: Avenida Diego Portales 402, San Vicente de Tagua Tagua.
 17. Tipo de Vehículo: Camioneta, Marca: Nissan, Modelo: Terrano DX, 2.5, Nº Motor: YD25359434T, Nº Chasis: 3N6PD23S4ZK904643, Color: Plateado, Año: 2013, Placa Única: FHKG.40-7.
 Asignado a: Dirección Regional del Libertador Bernardo O'Higgins.
-Estacionamiento 1: Calle Alc�zar Nº 40, Rancagua.
+Estacionamiento 1: Calle Alcázar Nº 40, Rancagua.
 Estacionamiento 2: Avenida Diego Portales 402, San Vicente de Tagua Tagua.
-18. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo; XTRAIL S 2.5, Nº Motor: QR25019879L, Nº Chasis: JN1TANT31EW753497, Color: Plateado, Año: 2015, Placa Única: GYVR.44-7.
-Asignado a: Dirección Regional del Maule.
-Estacionamiento: León Bustos Nº 190, Linares.
-19. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade 2.4, Nº Motor: J24B1124846, Nº Chasis: JS3TD04V9B4613013, Color: Blanco Perla, Año: 2011, Placa Única: DHLH.57-K.
+18. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo: XTRAIL S 2.5, Nº Motor: QR25019879L, Nº Chasis: JN1TANT31EW753497, Color: Plateado, Año: 2015, Placa Única: GYVR.44-7.
 Asignado a: Dirección Regional del Maule
-Estacionamiento: Alameda Bernardo O'Higgins Nº 1154, Talca.
-20. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo: X-Trail 2.5, Nº Motor QR25665234B, Nº Chasis: JN1TAAT31EW750969, Color: Blanco Perlado, Año; 2014, Placa Única: GFKF.15-4.
+Estacionamiento: Curapalihue 450, CDN Linares, Linares.
+19. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade 2.4, Nº Motor: J24B1124846, Nº Chasis: JS3TD04V9B4613013, Color: Blanco Perla, Año: 2011, Placa Única: DHLH.57- K.
 Asignado a: Dirección Regional del Maule
-Estacionamiento: Bernardo O'Higgins Nº 1154, Talca.
-21. Tipo de Vehículo: Camioneta, Marca: Chevrolet, Modelo: D-MAX E4 2.5 D DAB ABS, Nº Motor: JX9727, Nº Chasis: MPATFR86HDT000265, Color: Plateado Metálico, Año: 2013, Placa Única: DYZZ-72-1.
-Asignado a: Dirección Regional del Maule.
-Estacionamiento: Alameda Bernardo O'Higgins Nº 1154, Talca.
+Estacionamiento: 4 Norte 1154, Edificio Alameda Office, Talca.
+20. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo: X-Trail 2.5, Nº Motor: QR25665234B, Nº Chasis: JN1TAAT31EW750969, Color: Blanco Perlado, Año: 2014, Placa Única: GFKF.15-4.
+Asignado a: Dirección Regional del Maule
+Estacionamiento: 4 Norte 1154, Edificio Alameda Office, Talca
+21. Tipo de Vehículo: Camioneta, Marca: Chevrolet, Modelo: D-MAX E4 2.5 D DAB ABS, Nº Motor JX9727, Nº Chasis: MPATFR86HDT000265, Color: Plateado Metálico, Año: 2013, Placa Única: DYZZ-72-1.
+Asignado a: Dirección Regional del Maule
+Estacionamiento: 4 Norte 1154, Edificio Alameda Office, Talca.
 22. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade GLX 4x4 2.4, Nº Motor. J24B-1347140, Nº Chasis: JS3TDO4V1K4103965, Color: Gris Oscuro, Año: 2019, Placa Única: LKRV.75-4.
 Asignado a: Dirección Regional del Biobío.
 Estacionamiento: Avenida Roosevelt Nº 1618, Concepción.
@@ -105,8 +105,8 @@ Estacionamiento: Ejercito Nº 485, Puerto Montt.
 Asignado a: Dirección Regional de Los Lagos.
 Estacionamiento: Ejercito Nº 485, Puerto Montt.
 34. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo: X Trail 2.5, Nº Motor: QR25897630A, Nº Chasis: JN1TBNT30Z0146980, Color: Blanco Perlado, Año: 2010, Placa Única: CGPV.95-9.
-Asignado a: Oficina Provincial de Chiloé.
-Estacionamiento: Sargento Aldea Nº 587, Castro.
+Asignado a: Oficina Provincial de Chiloé
+Estacionamiento: Eleuterio Ramírez Nº 537, Castro
 35. Tipo de Vehículo: Station Wagon, Marca: Nissan, Modelo: XTRAIL X 4x4 2.5, Nº Motor: QR25909891A, Nº Chasis: JN1TBNT30Z0147322, Color: Blanco Perla, Año: 2010, Placa Única: CGPW.90-4.
 Asignado a: Dirección Regional de Aysén.
 Estacionamiento: Calle Riquelme Nº 255, Coyhaique.
@@ -119,9 +119,10 @@ Estacionamiento: Roca Nº 817, Estacionamiento 10, Edificio El Libertador, Punta
 38. Tipo de Vehículo: Station Wagon, Marca: Chevrolet, Modelo: Captiva 2.2, Nº Motor: Z22D1170660055, Nº chasis: KL1FC5D6XHB758254, Color: Blanco, Año 2018. Placa Única: KBDD.80-8.
 Asignado a: Dirección Regional de Magallanes.
 Estacionamiento: Calle Roca 817, Estacionamiento Nº 22, Edificio El Libertador, Punta Arenas.
-39. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade GLX 2.4 AUT, Nº Motor: J24B-1346116, Nº chasis: JS3TE04V2K4101641, Color: Gris Oscuro, Año: 2019, Placa Única: LJRH.90-K.
-Asignado a: Dirección Regional Metropolitana.
-Estacionamiento: Calle Catedral Nº 1268, piso 3, Santiago.
+39. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Gran Nómade GLX 2.4 AUT, Nº Motor: J24B-1346116, Nº Chasis: JS3TE04V2K4101641, Color: Gris Oscuro, Año: 2019, Placa Única: LJRH.90-K.
+Asignado a: Dirección Regional Metropolitana
+Estacionamiento: Calle Catedral Nº 1268, piso 3, Santiago
+Avenida México Nº 9549, departamento 15-B, comuna de La Florida.
 40. Tipo de Vehículo: Camioneta. Marca: Chavrolet, Modelo: D-Max E4 2.5, Nº Motor: JX9728, Nº Chasis: MPATFR86HDT000263, Color: Plateado Plata Metálico, Año: 2013, Placa Única: DYZZ.76-4.
 Asignado a: Dirección Regional Metropolitana.
 Estacionamiento: Calle Catedral Nº 1268, piso 3, Santiago.
@@ -129,14 +130,19 @@ Estacionamiento: Calle Catedral Nº 1268, piso 3, Santiago.
 Asignado a: Dirección Regional Metropolitana
 Estacionamiento: Calle Catedral Nº 1268, piso 3, Santiago.
 42. Tipo de Vehículo: Station Wagon, Marca: Toyota, Modelo: RAV 4 2.0, Nº Motor: 3ZR6377659, Nº Chasis JTMZD9EV7FD057270, Color: Blanco Perlado, Año: 2015, Placa Única: HGXL.32-9.
-Asignado a: Unidad de Administración.
-Estacionamiento: Calle Compañía Nº 1246, Santiago.
+Asignado a: Dirección Regional de Ñuble
+Estacionamiento: Calle Yerbas Buenas Nº 735, casa 1, Chillán.
 43. Tipo de Vehículo: Camioneta, Marca: Toyota, Modelo: NEW HILUX DSL 2.5 D7C4x2, Nº Motor 2KDA693760, Nº Chasis: MR0ER32G1F6049643, Color: Rojo Super, Año :2015, Placa Única: HHBR.42-3.
 Asignado a: Unidad de Administración.
 Estacionamiento: Compañía Nº 1246, Santiago.
 44. Tipo de Vehículo: Station Wagon, Marca: Suzuki, Modelo: Grand Nómade GLX 2.4, AUT, Nº Motor: J24B-1346037, Nº Chasis: JS3TE04V0K4101623, Color: Gris Oscuro, Año: 2019, Placa Única: LJRH.68-3.
 Asignado a: Unidad de Administración.
 Estacionamiento: Compañía Nº 1246, Santiago.
-45. Tipo de Vehículo: Automóvil, Marca: Mazda, Modelo: All New Mazda 6 SDN V 2.0 L 6AT, Nº Motor: PE21151347, Nº Chasis: JM7GL4S75K1301597, Color: Gris Metálico, Año: 2019, Placa Única: KWSD. 51-7.
-Asignado a: Gerenta General.
-Estacionamiento: Compañía Nº 1246, Santiago, calle Vallenar Nº 149, -Palmera-3, San Bernardo.
+45. Tipo de Vehículo: Automóvil, Marca: Mazda, Modelo: All New Mazda 6 SDN V 2.0 L 6AT, Nº Motor: PE21151347, Nº Chasis: JM7GL4S75K1301597, Color: Gris Metálico, Año: 2019, Placa Única: KWSD.51-7.
+Asignado a: Gerenta General
+Estacionamiento: Compañía Nº 1246, Santiago
+Avenida México Nº 445, Recoleta.
+46. Tipo de Vehículo: Camioneta; Marca: Nissan, Modelo: Terrano DX 2.5, Nº Motor: YD25410520T, Nº Chasis: 3N6PD23S6ZK911884, Color: Plateado Plata, Año: 2013, Placa Única: FHKG.55-5.
+Asignado a: Oficina Provincial de Arauco.
+Estacionamiento: Calle Freire Nº 598, Esquina Pérez, Lebu.
+Los vehículos de propiedad del Servicio de Cooperación Técnica, anteriormente singularizados estarán autorizados para circular exentos de la obligación de portar el Disco Distintivo Fiscal.
