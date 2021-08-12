@@ -1,0 +1,1 @@
+Artículo tercero: Se deja constancia que los vehículos singularizados en el presente decreto deben ser guardados, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto por Indespa, mediante resolución exenta Nº 198, de 24 de abril de 2020, de dicho servicio.
