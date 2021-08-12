@@ -1,0 +1,1 @@
+1. Modifíquese y actualícese el texto de la Ordenanza Comunal de Participación Ciudadana y Convivencia de la Comuna de La Ligua contenido en el decreto alcaldicio N° 7.075, de fecha 26 de noviembre de 2019.
