@@ -1,3 +1,0 @@
-1. Apruébase la Estrategia 2020/2021 del Programa Nacional de Lobesia botrana y sus Anexos, los que forman parte integrante de la presente resolución.
-2. Deróguese la resolución exenta Nº 4.943, del 22 de julio de 2020, sin perjuicio de que todas las medidas adoptadas bajo su vigencia son válidas y se regularán por la actual Estrategia 2020/2021 del Programa Nacional de Lobesia botrana.
-3. La presente resolución y la Estrategia PNLb para la temporada 2020-2021, estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley Nº 20.285 sobre acceso a la Información Pública.
