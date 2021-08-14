@@ -1,0 +1,1 @@
+TERCERO.- Publicado el presente decreto y antes del primer período calificatorio que se efectúe conforme al presente Reglamento, el Servicio Nacional de Capacitación y Empleo aprobará los formatos de los instrumentos auxiliares básicos indicados en el artículo 5º de este Reglamento.
