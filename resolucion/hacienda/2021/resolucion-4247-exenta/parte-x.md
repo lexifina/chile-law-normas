@@ -1,0 +1,3 @@
+1. Ejecútese el acuerdo del Consejo de la Comisión para el Mercado Financiero, adoptado en Sesión Extraordinaria N° 110 de 6 de agosto de 2021, mediante el cual se designa a doña Carolina Flores Tapia, como miembro del Comité para la Fijación de Límites a las Tasas de Intercambio, y a don Renzo Dapueto Rosende, como su subrogante.
+2. Determínase que, por razones impostergables de buen servicio, las personas señaladas en el resuelvo N° 1 precedente, asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
+3. Publíquese en el Diario Oficial y notifíquese la presente resolución a las personas indicadas en el numeral 1 precedente.
