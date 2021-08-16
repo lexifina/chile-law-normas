@@ -1,0 +1,6 @@
+# Resolución 6146 EXENTA de 2021, Ministerio del Interior y Seguridad Pública: DISPONE PUBLICACIÓN EN EL DIARIO OFICIAL DEL EXTRACTO DE LAS RESOLUCIONES Nos 5.741 Y 5.742 EXENTAS, AMBAS DE 2021, DE LA SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO, DEL MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA, QUE DETERMINAN BENEFICIARIOS DE 3 CUPOS CORRESPONDIENTES AL AÑO 2018, Y 29 CONTEMPLADOS PARA LA ANUALIDAD 2019, LUEGO DE HABERSE TOMADO CONOCIMIENTO DE LOS DESISTIMIENTOS DE LOS BENEFICIARIOS PRIMITIVOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1163737&idVersion=2021-08-16>
+- Date: 2021-08-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de agosto de 2021 (2021-08-16); publicada en el Diario Oficial el 16 de agosto de 2021, promulgada el 10 de agosto de 2021)
+- Text layer: html
+- Units: 2
