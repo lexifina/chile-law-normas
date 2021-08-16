@@ -1,0 +1,9 @@
+1º Apruébese la modificación del Pliego Técnico Normativo RPTD Nº 06 "Puesta a tierra" que forma parte del "Reglamento de seguridad de las instalaciones eléctricas destinadas a la producción, transporte, prestación de servicios complementarios, sistemas de almacenamiento y distribución de energía eléctrica", respecto a lo que se indica a continuación:
+Se modificó el numeral 8.21 del Pliego Técnico Normativo RPTD Nº 06, por el texto indicado a continuación:
+"Todo sistema de puesta a tierra será comprobado en el momento de su establecimiento, y verificado por las empresas de producción, transporte, prestación de servicios complementarios, sistemas de almacenamiento y distribución de energía eléctrica, a fin de comprobar el estado del mismo. La frecuencia de verificación de los sistemas de puesta a tierra será determinada según lo señalado en 5.2 del Pliego RPTD Nº 15.
+Esta verificación consistirá en la inspección visual, la medición de la resistencia de puesta a tierra y el registro de la información, de acuerdo con los procedimientos descritos en la norma IEEE Std. 81 o la IEC 61936-1, y de lo señalado en 8.22 y 8.23 del presente Pliego.
+En aquellos casos en los que cambien sustancialmente las condiciones del terreno o las características del sistema eléctrico, en particular los niveles de cortocircuito, la empresa deberá asegurar que el sistema de puesta a tierra cumple con la exigencia 8.24 de este Pliego.".
+El pliego que se modifica se detalla en la siguiente tabla:
+1 Pliego Técnico Normativo - RPTD Nº 06. Puesta a tierra
+2º La aplicación de la instrucción general, señalada en el Resuelvo 1º de la presente resolución, comenzará a regir inmediatamente una vez publicada en el Diario Oficial.
+3º El pliego indicado en el Resuelvo 1º precedente, se encontrará disponible en el sitio web de esta Superintendencia, www.sec.cl, desde la fecha de publicación de la presente resolución en el Diario Oficial.
