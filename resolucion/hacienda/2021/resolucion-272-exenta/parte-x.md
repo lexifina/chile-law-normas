@@ -1,0 +1,1 @@
+Desígnase, a contar del 16 de agosto de 2021, a don Hermann Alexander von Gersdorff Tromel, RUT Nº 6.989.481-K, en el cargo de Director del Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
