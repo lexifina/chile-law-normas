@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiación para el año 2021 y siguientes, en la Región de Los Ríos, para la adquisición de los inmuebles ubicados en la comuna de Valdivia, Región de Los Ríos, a ser destinado a la ejecución del Proyecto "Mejoramiento Eje Vial Calles Pinto y Schmidt de Valdivia", Ficha IDI N° 30072676-0, conforme al plano Planta de Expropiaciones, comuna y provincia de Valdivia, de febrero 2021, Escala 1:500, aprobado por Serviu en el mismo mes y año, que se singulariza a continuación:
+Superficie total aproximada de terrenos a expropiar: 5.952,48 metros cuadrados. Superficie total edificada a expropiar: 2.106 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia.
