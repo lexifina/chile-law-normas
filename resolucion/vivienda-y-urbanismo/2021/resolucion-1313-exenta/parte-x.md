@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en Departamento Técnico de Construcciones y Urbanización del Servicio de Vivienda y Urbanización Región de la Araucanía, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de enero de 2021.
