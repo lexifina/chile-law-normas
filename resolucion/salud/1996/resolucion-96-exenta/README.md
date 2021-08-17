@@ -1,6 +1,6 @@
 # Resolución 96 EXENTA de 1996, Ministerio de Salud: APRUEBA ARANCEL DE ACCIONES DE PROTECCION DE LA;SALUD
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38291&idVersion=2020-01-10>
-- Date: 2020-01-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de enero de 2020 (2020-01-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38291&idVersion=2021-08-17>
+- Date: 2021-08-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de agosto de 2021 (2021-08-17))
 - Text layer: html
 - Units: full text (no article headings found)
