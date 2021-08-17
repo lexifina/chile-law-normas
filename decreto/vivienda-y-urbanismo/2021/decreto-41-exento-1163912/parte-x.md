@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones en la Región Metropolitana para el año 2021 y siguientes, para la adquisición de 92 inmuebles ubicados en la comuna de La Pintana, a ser destinados a la ejecución del proyecto "Conjunto Habitacional Villa Nacimiento", conforme al Plano de Expropiación para 92 inmuebles de Villa Nacimiento, de julio de 2021, escala 1:500, del Equipo de Regeneración Urbana del Serviu Metropolitano y que se singularizan a continuación:
+Superficie total aproximada de terrenos a expropiar: 6.634,19 m².
+2º. - El presente decreto se publicará en el Diario Oficial y en un periódico de la Provincia de Santiago.
