@@ -1,0 +1,4 @@
+1. Invalidar, el Permiso de Edificación Nº 6, de fecha 20.01.20 del Expediente Técnico PE-2723 ingresado con fecha 25.07.2019, por las razones desarrolladas en los considerandos de la presente resolución.
+2. Dese cuenta del término, al procedimiento invalidatorio dispuesto por la resolución DOM Nº 08/2021, de fecha 18.01.21.
+3. Notifíquese, por carta certificada o personalmente, por Secretaría Municipal, a los siguientes interesados: a don Christian Alcota Peña, en su calidad de Revisor Independiente, a don Víctor Quiroz Castro en representación de Quiroz y Puelma Arquitectos S.A. y en representación de Inmobiliaria Blanca Estela SpA, el contenido de la presente resolución a las direcciones indicadas en distribución.
+4. Publíquese, además por Secretaría Municipal, la presente resolución, a través de una inserción en el Diario Oficial, transparencia y en pág. web municipal.-
