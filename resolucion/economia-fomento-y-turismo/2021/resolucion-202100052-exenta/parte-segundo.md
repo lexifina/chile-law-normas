@@ -1,0 +1,1 @@
+Segundo: Desígnese a don Daniel Hernán Pizarro Vega, cédula de identidad Nº 10.952.784-K, como miembro suplente, representante del Ministerio de Economía, Fomento y Turismo, en el Comité de Emprendimiento de Corfo, en caso de ausencia o impedimento del titular ya individualizado.
