@@ -1,0 +1,1 @@
+Primero: Desígnese a don Manuel Alejandro López Bugueño, cédula de identidad Nº 15.913.500-4, como miembro titular, representante del Ministerio de Economía, Fomento y Turismo, en el Comité de Emprendimiento de Corfo.
