@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por el presente instrumento, continuarán rigiendo las demás disposiciones contenidas en el decreto supremo Nº 138, de 2017, del Ministerio de Economía, Fomento y Turismo.
