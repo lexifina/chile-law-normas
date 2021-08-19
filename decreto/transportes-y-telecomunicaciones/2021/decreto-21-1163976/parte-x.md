@@ -1,0 +1,1 @@
+Acéptase a contar del 9 de abril de 2021, la renuncia voluntaria a don Juan Enrique Jara Opazo, RUN: 13.830.412-4, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
