@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en el inciso tercero del artículo 70 del decreto supremo Nº 42, de 2020, del Ministerio de Salud , Reglamento de la Ley Nacional del Cáncer, la frase "cada una de las categorías de integrantes que son sometidos a votación" por "la categoría que le corresponda.".
