@@ -1,1 +1,1 @@
-Primero: Delégase en los Jefes de División respectivos la facultad de transcribir los decretos y resoluciones ministeriales que preparen en el desempeño de sus funciones.
+Primero: Delégase en los Jefes de División respectivos la facultad de transcribir las resoluciones suscritas por el Subsecretario de Telecomunicaciones y las que ellos mismos preparen en el desempeño de sus funciones.
