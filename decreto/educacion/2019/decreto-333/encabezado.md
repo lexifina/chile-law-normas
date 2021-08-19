@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DEL FINANCIAMIENTO INSTITUCIONAL PARA LA GRATUIDAD
+Núm. 333.- Santiago, 12 de noviembre de 2019.
+Considerando:
+Que, el título V de la ley N° 21.091, sobre Educación Superior, regula el financiamiento institucional para la gratuidad, cuyas normas deben aplicarse considerando lo establecido en el párrafo 7° de las disposiciones transitorias que establece dicha ley.
+Que, de conformidad a lo dispuesto en el artículo 115 de la ley precitada, un reglamento del Ministerio de Educación, que deberá llevar la firma del Ministro de Hacienda, regulará las materias y procedimientos para la aplicación del señalado título V.
+Que, por tanto, corresponde dictar el acto administrativo que apruebe el reglamento del financiamiento institucional para la gratuidad, contemplado en el título V señalado previamente.
+Visto:
+Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile; en la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en la ley N° 18.956, que reestructura el Ministerio de Educación Pública; en la ley N° 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en el decreto con fuerza de ley N° 2, de 2009, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado de la ley N° 20.370 con las normas no derogadas del decreto con fuerza de ley N° 1, de 2005, del Ministerio de Educación; en la ley N° 20.129, que establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior; en la ley N° 21.091, sobre Educación Superior; en el decreto N° 97, de 2013, del Ministerio de Educación, y sus modificaciones.
+Decreto:
