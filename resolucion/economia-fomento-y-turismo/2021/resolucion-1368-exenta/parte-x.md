@@ -1,0 +1,2 @@
+Por resolución exenta número DN-1.368/2021, de 30 de julio de 2021, de este Servicio, se deja sin efecto resolución exenta número 193, de 2020, de este, Servicio que declaró pre-alerta acuícola y estableció una serie de medidas, por motivo que indica.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
