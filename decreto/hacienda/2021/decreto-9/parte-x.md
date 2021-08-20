@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 22 de diciembre de 2020, a don Ricardo Andrés de Tezanos Pinto Domínguez, RUT Nº 8.010.829-K, como Director del Consejo Directivo del Banco del Estado de Chile y como Presidente de esa entidad bancaria.
+2.- Establézcase que, por razones impostergables de buen servicio, el señor De Tezanos Pinto Domínguez asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
