@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1 de diciembre de 2020, de don Francisco Javier Araya Olivos, cédula de identidad número 13.038.066-2, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Coquimbo, grado 5º de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
