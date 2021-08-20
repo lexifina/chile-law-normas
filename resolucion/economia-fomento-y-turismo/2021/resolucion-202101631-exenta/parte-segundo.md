@@ -1,0 +1,1 @@
+Artículo segundo: Los funcionarios autorizados a conducir el vehículo singularizado en el artículo precedente, deberán rendir caución, de conformidad a lo establecido en el artículo 7° del decreto ley N° 799, de 1974, del Ministerio del Interior.
