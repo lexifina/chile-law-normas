@@ -1,0 +1,6 @@
+# Resolución 243 EXENTA de 2021, Ministerio de Justicia y Derechos Humanos: MODIFÍCASE RESOLUCIÓN Nº 341 EXENTA, DE FECHA 21 DE SEPTIEMBRE DE 2016, QUE CREÓ LA OFICINA DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN "OFICINA RVM CATEDRAL", COMO LA QUE LA MODIFICA, RESOLUCIÓN Nº 359 EXENTA, DE FECHA 6 DE OCTUBRE DE 2016, Y LA QUE LA COMPLEMENTA, RESOLUCIÓN Nº 324 EXENTA, DE FECHA 6 DE AGOSTO DE 2018, Y DEJA SIN EFECTO RESOLUCIÓN Nº 2.765 EXENTA, DE FECHA 17 DE OCTUBRE DE 2016, QUE ASIGNA FUNCIÓN DE OFICIAL CIVIL ADJUNTO PARA LA OFICINA DE REGISTRO CIVIL E IDENTIFICACIÓN "OFICINA RVM CATEDRAL" Y RESOLUCIÓN Nº 324, DE FECHA 6 DE AGOSTO DE 2019, SEGÚN SE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1164009&idVersion=2021-08-20>
+- Date: 2021-08-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de agosto de 2021 (2021-08-20); publicada en el Diario Oficial el 20 de agosto de 2021, promulgada el 4 de agosto de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
