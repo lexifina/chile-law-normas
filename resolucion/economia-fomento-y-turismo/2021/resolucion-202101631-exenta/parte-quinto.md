@@ -1,0 +1,1 @@
+Artículo quinto: Déjese sin efecto los artículos segundo y tercero de la resolución exenta N° 342, de 2016 , de la Subsecretaría de Economía y Empresas de Menor Tamaño, en virtud del contenido de la presente resolución.
