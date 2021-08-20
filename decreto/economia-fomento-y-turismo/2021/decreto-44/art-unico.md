@@ -1,0 +1,1 @@
+Artículo único: Reconócese al Instituto Nacional de Normalización (INN) como el Organismo Nacional Coordinador y de Monitoreo para la verificación de las Buenas Prácticas de Laboratorio de la Organización para la Cooperación y el Desarrollo Económicos (OCDE).
