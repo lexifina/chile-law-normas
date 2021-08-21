@@ -1,0 +1,1 @@
+Segundo.- Déjase constancia que tanto los Planes como los Programas referidos en el artículo primero de este decreto, contaron con financiamiento, en los términos dispuestos por la letra d) del artículo 6º de la ley Nº 20.670 , el cual emana de la ley Nº 21.125 de Presupuestos para el Sector Público correspondiente al año 2019.
