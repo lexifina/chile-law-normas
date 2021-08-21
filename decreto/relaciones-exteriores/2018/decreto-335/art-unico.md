@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre el cambio de denominación del Paso Fronterizo "Sin Nombre" a Paso "Minas - Ñuble" y su inclusión en el listado de Pasos Habilitados, suscrito en Santiago, por Cambio de Notas, fechadas el 22 de agosto de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
