@@ -1,0 +1,1 @@
+Primero : Apruébase el siguiente listado oficial de clasificación de sustancias, según lo dispuesto en el artículo 6º del DS Nº 57 de 2019, del Ministerio de Salud , Reglamento de Clasificación, Etiquetado y Notificación de Sustancias Químicas y Mezclas Peligrosas:
