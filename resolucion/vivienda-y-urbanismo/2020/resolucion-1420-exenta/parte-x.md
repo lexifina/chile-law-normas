@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 302 (V. y U.) de 2020 , en el siguiente sentido:
+1. Modifícase la resolución exenta N° 302 (V. y U.) de 2020, en el siguiente sentido:
 1.1. Reemplázase lo señalado en la letra b) del Resuelvo 2., por lo siguiente:
 - "Digitación de las postulaciones: desde el 1 septiembre al 5 de octubre de 2020, pudiendo superponerse al proceso de Habilitación de las postulaciones y comunicación de los resultados.
 - Habilitación de las postulaciones y Comunicación de resultados: desde el 6 de septiembre hasta el 15 de octubre de 2020. En caso de requerirse, el período de digitación podrá prorrogarse dentro del plazo de la habilitación de las postulaciones.
