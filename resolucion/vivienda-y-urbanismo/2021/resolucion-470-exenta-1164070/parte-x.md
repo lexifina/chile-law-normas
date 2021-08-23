@@ -1,0 +1,4 @@
+1) Rectifícase la resolución exenta Nº 1.420 (V. y U.), de fecha 01.10.2020 , aumentando en 3 UF el subsidio total por concepto de asistencia técnica de obras de carácter estructural, correspondiente a 367 beneficiarios seleccionados de la región, de acuerdo a nómina adjunta y que se entiende formar parte de la presente resolución.
+2) Impútase el gasto que irroga el presente acto administrativo al marco presupuestario disponible en la Región del Biobío para el Programa de Mejoramiento de Viviendas y Barrios, año 2021.
+3) Las asignaciones de subsidios por concepto de asistencia técnica realizadas a través del presente acto administrativo, no exceden del 10% de los recursos dispuestos anualmente en la Región del Biobío, para el Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016.
+4) Manténgase vigente la resolución exenta Nº 1.420 (V. y U.), de fecha 01.10.2020, en todo lo no rectificado por el presente acto administrativo.
