@@ -1,0 +1,2 @@
+Artículo segundo: Delégase las siguientes facultades en la jefatura del Departamento de Gestión y Desarrollo de Personas de la Subsecretaría de las Culturas y las Artes, que se indica:
+Suscribir contrataciones, prórrogas y término de contratos a honorarios, en lo referido al personal de dependencia del nivel central del Servicio y de las Secretarías Regionales Ministeriales, cualquiera que sea la modalidad de pago, cuyo monto total no exceda las 36 UTM.
