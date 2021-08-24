@@ -1,0 +1,1 @@
+Cuarto. Reiterar la obligación de conectar en línea y reportar las variables operacionales, para la verificación de los compromisos ambientales de cada titular afecto a dicha obligación, dentro del plazo indicado en la presente resolución.
