@@ -1,0 +1,1 @@
+Segundo. Hacer presente que la presente modificación se encontrará disponible en el Sistema Nacional de Información Ambiental, al cual se puede acceder a través del siguiente hipervínculo https://snifa.sma.gob.cl/Resolucion/Instruccion.
