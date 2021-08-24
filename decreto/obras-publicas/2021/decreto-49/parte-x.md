@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 15 de marzo de 2021, a don Carlos Rodolfo Guzmán Jara, RUN N° 7.157.585-3, ingeniero civil, en el cargo de Director General de Obras Públicas, Jefe Superior de Servicio, grado 1 "B" de la EUS, de la Planta de la Dirección General de Obras Públicas, con residencia en Santiago.
+2.- Déjese constancia, que por razones impostergables de buen servicio, el señor Carlos Rodolfo Guzmán Jara asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas del Ministerio de Obras Públicas, con cargo al Subtítulo 21, de la Ley de Presupuestos del año 2021, de la Dirección General de Obras Públicas.
