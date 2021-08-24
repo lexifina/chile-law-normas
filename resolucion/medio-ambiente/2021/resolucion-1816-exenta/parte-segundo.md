@@ -1,0 +1,1 @@
+Segundo. Plazo. Se confiere un plazo adicional de cuatro (4) meses para el cumplimiento de esta obligación desde la publicación en el Diario Oficial de esta resolución, debiendo verificarse la implementación y operatividad de la conexión en línea de las variables complementarias con los sistemas de la SMA, hasta el 31 de diciembre de 2021.
