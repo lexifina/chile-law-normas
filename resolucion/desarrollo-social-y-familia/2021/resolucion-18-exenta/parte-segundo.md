@@ -53,7 +53,7 @@ b) Módulo Dirección del Hogar.
 . Huso y Localización N y E corresponde a las coordenadas geográficas de dónde se ubica específicamente el hogar catastrado. Se deberá utilizar el sistema de coordenadas UTM WGS84. Y zona apunta a identificar si la dirección corresponde a una zona urbana o rural, la que se deberá marcar con una equis o línea oblicua.
 c) Módulo Grupo familiar.
 Se deberá incorporar el número de cédula de identidad u otro documento que permita identificar a la persona entrevistada o declarada por el informante, comenzando siempre por el jefe(a) de hogar.
-Para el caso de extranjeros sin RUT, deberá dejarse en blanco el espacio de cédula de identidad, a fin de que este dato sea registrado por el digitador. No corresponde ingresar NIE (Número de Identificación Extranjero).
+Para el caso de extranjeros sin RUT, se deberá completar con su número de pasaporte o número de identificación de su país de origen. Si el integrante corresponde a un recién nacido sin RUT, se deberá dejar el campo en blanco.
 . Luego, se deberá registrar el nombre y luego los apellidos de todos los integrantes del grupo familiar.
 . En nacionalidad, se deberá registrar "CH" si es chileno o "EXT" si es extranjero.
 . En el campo referido a si "Trabaja", se deberá marca la opción "SÍ", en caso de que el integrante trabaje, y "NO", en caso de que el integrante no trabaje.
