@@ -1,2 +1,0 @@
-Artículo primero: Desígnase en calidad de representante del Ministerio de Economía, Fomento y Turismo ante la Comisión Técnica contemplada en el artículo 4° de la ley N° 18.634, a don Javier Montero Echeverría, Cédula de Identidad N° 17.402.783-8, prestador de servicios de la Subsecretaría de Economía y Empresas de Menor Tamaño.
-Por razones de buen servicio, el presente nombramiento regirá a contar de la presente fecha sin esperar la total tramitación del presente acto.
