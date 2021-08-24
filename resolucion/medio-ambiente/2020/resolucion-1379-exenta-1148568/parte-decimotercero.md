@@ -1,1 +1,8 @@
-Artículo decimotercero. Informe de estado de avance. La SMA elaborará anualmente un informe de estado de avance del Plan, para lo cual los organismos públicos señalados reportarán en el mes de enero de cada año el registro de las actividades realizadas en el año calendario anterior, en la forma y modo que establezca la Superintendencia.
+Artículo decimotercero. Superintendencia del Medio Ambiente. A la Superintendencia del Medio Ambiente le corresponderá registrar y reportar el estado de avance respecto de las siguientes medidas, de acuerdo a los indicadores y medios de verificación que se señalan a continuación:
+A) Medidas regulatorias
+.
+.
+.
+B) Medidas no regulatorias
+.
+.
