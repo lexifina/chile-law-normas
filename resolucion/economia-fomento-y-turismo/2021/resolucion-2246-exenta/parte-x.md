@@ -1,0 +1,2 @@
+Por resolución exenta N° 2.246, de 16 de agosto de 2021, de esta Subsecretaría, se aprueban las Bases Generales de Procedimiento, Evaluación y Selección de beneficiarios del "Programa Apoyo Social para ex trabajadores de la Industria Pesquera que hayan perdido su trabajo como consecuencia de la aplicación de la ley N° 18.892 , año 2021".
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
