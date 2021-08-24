@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN N° 241 EXENTA (V. Y U.), DE 2021, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2021, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, PARA EL MEJORAMIENTO DE TECHUMBRE E IMPERMEABILIZACIÓN DE VIVIENDAS Y FIJA LA CANTIDAD DE RECURSOS
+Santiago, 19 de agosto de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1.362 exenta.
+Visto:
+a) El DS N° 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) La resolución exenta N° 68 (V. y U.), de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2021 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006;
+c) La resolución exenta N° 241 (V. y U.), de 2021 y sus modificaciones, que llama a postulación nacional en condiciones especiales año 2021, para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006, correspondientes al Título II, Mejoramiento de la Vivienda, destinados al financiamiento de materiales de construcción, para el mejoramiento de techumbre e impermeabilización de viviendas y fija cantidad de recursos, y;
+Considerando:
+a) El interés del Ministerio de Vivienda y Urbanismo en brindar atención a familias cuyas viviendas requieren de reparaciones menores, principalmente en la zona de cubierta y techumbre, u otras reparaciones de mantención, ya sea por deterioro en su materialidad, filtraciones, u otros defectos posibles de reparar, a través de un subsidio en modalidad Banco de Materiales.
+b) Lo dispuesto en la letra d) del artículo 13 del DS N° 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan los llamados fijarán las condiciones de postulación y todas aquellas operaciones que incidan en la aplicación práctica del programa ya señalado.
+c) Que, dado que no es posible determinar el monto del subsidio requerido en virtud de la modificación a las condiciones de los proyectos, se otorgará a los postulantes un monto fijo de subsidio base ascendente a 40 UF.
+c) Los correos electrónicos de fecha 9 y 18 de agosto del año 2021, de los Jefes de la División de Política Habitacional y de la División Jurídica, respectivamente, que dan cuenta de su conformidad con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
