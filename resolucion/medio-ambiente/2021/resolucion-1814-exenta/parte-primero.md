@@ -1,0 +1,1 @@
+Primero. Conferir un nuevo plazo a los titulares de unidades fiscalizables afectos a la Res. Ex. Nº 2452/2020 SMA y que les sea aplicable el plazo inicial de 9 meses para la implementación de la conexión en línea con los servicios de esta Superintendencia, en los términos exigidos en dicho acto.

@@ -1,0 +1,1 @@
+Tercero. Tener presente que, mientras no se encuentre operativa la conexión en línea, las fuentes estacionaras de aquellas unidades fiscalizables afectas a la Res. Ex. Nº 2.452/2020 SMA, deberán seguir realizando los respectivos reportes trimestrales de acuerdo a los instrumentos de carácter ambiental que lo regule.
