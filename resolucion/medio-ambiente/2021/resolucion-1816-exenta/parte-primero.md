@@ -1,0 +1,1 @@
+Primero. Conferir un nuevo plazo a los titulares de unidades fiscalizables afectos a la Res. Ex. Nº 680/2021 SMA, para implementar la conexión en línea de las variables complementarias, de acuerdo a lo establecido en la instrucción señalada.
