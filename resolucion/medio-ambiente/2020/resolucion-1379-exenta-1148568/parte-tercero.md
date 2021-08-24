@@ -9,3 +9,7 @@ ______________
 _______________
 5 De acuerdo a lo señalado por la SEC mediante oficio N° 659 de fecha 4 de diciembre de 2019, la existencia o no de pilotos manual y automático en antorchas no son materias de competencia de la SEC.
 6 De acuerdo a lo señalado por la SEC mediante oficio N° 659 de fecha 4 de diciembre de 2019, el registro de gas barrido y quema controlada no son materias de competencia de la SEC.
+B) Medidas no regulatorias
+.
+_______________________
+(1) De acuerdo a lo señalado por la SEC mediante oficio Nº 659, de fecha 4 de diciembre de 2019, la medida de política pública que tiene como propósito la elaboración de normativa general o autorregulación en temas de medio ambiente (en este caso, control de emisiones de COV's), no forma parte de las facultades de esa Superintendencia debido a que no dispone de atribuciones para aprobar proyectos de ingeniería.
