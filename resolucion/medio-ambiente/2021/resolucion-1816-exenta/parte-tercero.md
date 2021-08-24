@@ -1,0 +1,1 @@
+Tercero. Tener presente que, mientras no se encuentre operativa la conexión en línea, se deberá seguir dando cumplimiento a las exigencias establecidas en cada instrumento de carácter ambiental que regule a la unidad fiscalizable, en tiempo y forma allí establecidos.
