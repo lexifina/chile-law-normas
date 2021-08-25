@@ -1,0 +1,2 @@
+1° Desígnase, a contar de esta fecha, a doña María Carolina Cuevas Merino, cédula nacional de identidad N° 9.577.240-4, como Presidenta del Consejo Nacional de Televisión, de acuerdo a lo establecido en la letra a) del artículo 2° de la ley N°18.838 .
+2° Por razones impostergables de buen servicio, la persona designada asumirá a contar de la fecha ya señalada, sin esperar la total tramitación del presente decreto.
