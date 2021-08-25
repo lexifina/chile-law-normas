@@ -1,0 +1,3 @@
+1. Desígnase en calidad de Sujeto Pasivo de Lobby y Gestión de Intereses Particulares, conforme lo dispuesto en el artículo 3° inciso segundo de la ley N° 20.730, y en el artículo 3° de la resolución exenta N° 272/1042, de 29 de junio de 2018, del Ministerio Secretaría General de Gobierno , al Sr. Facundo Cotlar Candela, con desempeño en la División de Organizaciones Sociales.
+2. Déjese sin efecto la resolución exenta N° 272/1974, de 2019 , que designaba como sujeto pasivo de Lobby a don Jorge Lama Navarro.
+3. Publíquese la presente resolución en el Diario Oficial y en los sitios electrónicos a que se refiere el artículo 9° de la ley N° 20.730.
