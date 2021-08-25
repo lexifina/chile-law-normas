@@ -1,0 +1,1 @@
+Segundo.- Desígnase en calidad de nuevo Consejero del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), en conformidad con lo previsto en la letra c) del artículo 41 de la ley Nº 19.253, al señor Roberto Vicente Masoliver Amaro, cédula nacional de identidad Nº 18.007.357-4.
