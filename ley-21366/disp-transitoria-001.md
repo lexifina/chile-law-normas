@@ -1,0 +1,1 @@
+Artículo primero.- Las modificaciones que deban efectuarse al reglamento de la ley N° 20.659 deberán realizarse mediante un decreto supremo expedido por el Ministerio de Economía, Fomento y Turismo, dentro del plazo de un año a contar de la publicación de la presente ley en el Diario Oficial.
