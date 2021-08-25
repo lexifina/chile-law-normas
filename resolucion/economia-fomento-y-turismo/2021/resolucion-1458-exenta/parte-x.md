@@ -1,0 +1,2 @@
+Por resolución exenta número DN 1.458/2021, de 11 de agosto de 2021, el Servicio Nacional de Pesca y Acuicultura acoge solicitud de Salmones Blumar Magallanes SpA en orden a rectificar la resolución exenta número 309, de 2021 , del Servicio Nacional de Pesca y Acuicultura, por motivo que indica.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
