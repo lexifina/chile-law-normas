@@ -1,0 +1,1 @@
+Artículo segundo.- Las modificaciones a la ley N° 20.659 entrarán en vigencia el primer día hábil del sexto mes siguiente a la publicación en el Diario Oficial del decreto a que se refiere el artículo anterior.
