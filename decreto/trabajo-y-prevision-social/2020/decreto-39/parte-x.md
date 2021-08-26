@@ -1,0 +1,4 @@
+1. Renuévase, a contar del 2 de noviembre de 2020, a doña Pamela Alejandra Gana Cornejo, cédula nacional de identidad Nº10.842.275-0, en el cargo de Intendenta de Seguridad y Salud en el Trabajo, calidad de titular, grado 2 E.F. Planta Directiva del Segundo Nivel Jerárquico de la Superintendencia de Seguridad Social.
+2. En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº19.882, se deja constancia que la presente renovación de nombramiento corresponde a la segunda y se extenderá por el plazo de tres años, contados desde la fecha señalada en el número anterior.
+3. Doña Pamela Alejandra Gana Cornejo tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la ley 19.882, de 2003, que asciende a un 1%.
+4. Por razones impostergables de buen servicio, la señora Pamela Alejandra Gana Cornejo deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
