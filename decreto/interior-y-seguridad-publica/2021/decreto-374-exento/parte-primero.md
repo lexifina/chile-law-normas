@@ -19,7 +19,7 @@ Chasis MMBJJKK10LH023806
 Color Blanco Fairy
 I.N.R.V.M. PCYL.74-4
 Patente PCYL.74.
-3. Fiscalía Local de Punta Arenas
+3. Oficina de Atención de Putre, de la Región de Arica y Parinacota.
 Vehículo Camioneta
 Marca Chevrolet
 Modelo D MAX 4X4 2.5
