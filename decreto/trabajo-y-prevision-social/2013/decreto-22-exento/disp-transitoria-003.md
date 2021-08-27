@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Durante el primer año de vigencia de la presente modificación, se eximirá a los afiliados del cumplimiento de los requisitos establecidos para acceder al bono de vacaciones, establecido en el artículo 21 letra j) del presente Reglamento.
