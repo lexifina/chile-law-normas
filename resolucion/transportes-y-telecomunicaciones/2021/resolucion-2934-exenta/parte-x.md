@@ -1,0 +1,2 @@
+1. Invítase a todas las entidades interesadas a participar en la constitución de la persona jurídica sin fines de lucro, que se denominará "Fundación Chilena de Eficiencia Logística", de acuerdo a términos y condiciones publicados en el sitio web de Conecta Logística, www.conectalogistica.cl.
+2. Publíquese el presente acto administrativo en el sitio web de Conecta Logística, www.conectalogistica.cl, y en el Diario Oficial.
