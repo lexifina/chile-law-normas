@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. exenta Nº 12.240/16 G.M. (PMO.), del 18 de agosto de 2021, delega facultades al Gobernador Marítimo de Puerto Montt, excepcionalmente, para iniciar proceso licitatorio y la facultad de adjudicar o autorizar la celebración de tratos directos y suscribir contratos, cuando proceda, para los trabajos de reparación del sistema de propulsión de babor del PSG "Micalvi".
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
