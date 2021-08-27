@@ -1,0 +1,1 @@
+Rectifícase el decreto exento N° 36, de 2021, del Ministerio de Salud , publicado en el Diario Oficial de 10 de julio del año en curso, reemplazando el número "168" por "186", de acuerdo con lo expresado en el considerando 2° de esta resolución.
