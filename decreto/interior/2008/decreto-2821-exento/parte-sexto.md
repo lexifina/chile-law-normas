@@ -1,1 +1,0 @@
-Artículo sexto: Las Instituciones que integren la Mesa Intersectorial sobre Trata de Personas y sus funcionarios colaborarán, dentro del ámbito de sus respectivas competencias y atribuciones, para el cumplimiento de los objetivos previstos en el presente decreto.
