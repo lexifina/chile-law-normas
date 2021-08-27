@@ -1,0 +1,1 @@
+Artículo séptimo: Las instituciones públicas y autónomas del Estado que integran la Mesa Intersectorial sobre Trata de Personas y sus representantes, colaborarán dentro del ámbito de sus respectivas competencias, para el cumplimiento de los objetivos previstos en el presente decreto.
