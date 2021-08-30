@@ -1,0 +1,1 @@
+Artículo séptimo. Frecuencia. Se hace presente que, a pesar de existir la acreditación de límites de emisión con frecuencia semestral, las horas de cálculo se deben realizar en base anual, por lo tanto, el reporte de la información se debe hacer anualmente, a más tardar el 31 de marzo del año siguiente.

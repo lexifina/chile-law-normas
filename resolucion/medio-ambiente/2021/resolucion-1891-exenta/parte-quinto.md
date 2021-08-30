@@ -1,0 +1,1 @@
+Artículo quinto. Forma para acreditar funcionamiento menor al 30% en las horas en base anual. Los titulares de fuentes estacionarias tipo calderas existentes y nuevas, deberán seleccionar en el Sistema de Seguimiento Atmosférico (SISAT) de la Superintendencia del Medio Ambiente, la alternativa de acreditación. Para ello, el establecimiento deberá estar catastrado.
