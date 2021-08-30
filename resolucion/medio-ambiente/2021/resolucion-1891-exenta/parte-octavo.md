@@ -1,0 +1,1 @@
+Artículo octavo. Transitorio. En tanto no se implemente el módulo para seleccionar la alternativa de acreditación, el reporte de las horas de funcionamiento deberá realizarse a través del módulo de Reporte (Tipo Reporte: "Acreditación Horas de funcionamiento") del Sistema de Seguimiento Atmosférico (SISAT) de esta Superintendencia.
