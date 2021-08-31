@@ -1,0 +1,1 @@
+Artículo quinto.- Las modificaciones introducidas, por medio del artículo segundo del presente decreto supremo, entrarán en vigencia a partir del primer día hábil del sexto mes siguiente a su publicación en el Diario Oficial.
