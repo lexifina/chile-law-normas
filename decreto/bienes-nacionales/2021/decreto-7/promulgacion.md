@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Julio Isamit Díaz, Ministro de Bienes Nacionales.- María Emilia Undurraga Marimón, Ministra de Agricultura.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Gerardo Sanz de Undurraga, Subsecretario de Bienes Nacionales Subrogante.

@@ -1,0 +1,1 @@
+IV.- El plano oficial del parque nacional quedará archivado en el Ministerio de Bienes Nacionales y copias autorizadas del mismo quedarán archivados en el Ministerio del Medio Ambiente y en la Corporación Nacional Forestal (Conaf) junto con las copias del presente decreto.

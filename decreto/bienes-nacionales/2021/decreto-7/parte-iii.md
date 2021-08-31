@@ -1,0 +1,1 @@
+III.- El "Parque Nacional Nonguén" quedará bajo la tuición, administración y manejo de la Corporación Nacional Forestal "Conaf", o del órgano que le suceda legalmente, y bajo la supervigilancia del Ministerio del Medio Ambiente.
