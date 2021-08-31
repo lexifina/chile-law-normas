@@ -1,0 +1,4 @@
+1. Apruébase el documento denominado "Norma General Técnica y Administrativa Nº216 para el monitoreo y vigilancia de la indicación de cesárea", cuyo texto se adjunta y forma parte de la presente resolución, el que consta de 53 páginas, todas ellas visadas por la Jefa de la División de Prevención y Control de Enfermedades.
+2. Publíquese, por el Programa de la Mujer de la División de Prevención y Control de Enfermedades, el texto íntegro de "Norma General Técnica y Administrativa Nº216 para el monitoreo y vigilancia de la indicación de cesárea", y el del presente decreto en el sitio www.minsal.cl, a contar de la total tramitación de este último.
+Todas las copias de la norma en referencia deberán guardar estricta concordancia con el texto original.
+3. Remítase un ejemplar de "Norma General Técnica y Administrativa Nº 216 para el monitoreo y vigilancia de la indicación de cesárea", a los Servicios de Salud y a las Secretarías Regionales Ministeriales del país.
