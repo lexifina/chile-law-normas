@@ -1,0 +1,3 @@
+1. Declárese como situación de emergencia agrícola para todas las comunas continentales de la Región de Valparaíso por los efectos de daño productivo derivados del déficit hídrico producido durante año 2021 y la afectación productiva descrita en los considerandos precedentes.
+2. Determínese que las ayudas que tengan lugar en el marco de la presente resolución serán otorgadas y estarán destinadas productores forestales, agrícolas, apícolas y ganaderos en las comunas continentales de la Región de Valparaíso, acorde a los procedimientos y/o lineamientos que disponga la autoridad competente.
+3. Remítase una copia de la presente resolución a la Dirección de Presupuestos.
