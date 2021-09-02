@@ -1,0 +1,1 @@
+Artículo quinto: Remítase por la Secretaría Técnica del Consejo de Monumentos Nacionales una copia del presente decreto, una vez totalmente tramitado, a la Fundación Villa San Luis, Constructora e Inmobiliaria Presidente Riesco S.A. y la Municipalidad de Las Condes.
