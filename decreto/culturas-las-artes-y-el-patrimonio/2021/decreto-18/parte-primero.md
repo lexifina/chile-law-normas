@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el decreto supremo Nº 135, de 2017, del Ministerio de Educación , que declara Monumento Nacional, en la categoría de Monumento Histórico, la Villa Ministro Carlos Cortés (Villa San Luis de Las Condes), ubicada en la comuna de Las Condes, provincia de Santiago, Región Metropolitana, en el sentido de fijar el polígono de protección establecido mediante el plano de límites oficial Nº 008-2021.
+El plano de límites oficial Nº 008-2021, el cual se adjunta, establece para el Monumento Histórico un área protegida de 1.000 m², en los siguientes términos:
