@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano de límites Nº 008-2021 denominado Villa Ministro Carlos Cortés (Villa San Luis de Las Condes), con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
