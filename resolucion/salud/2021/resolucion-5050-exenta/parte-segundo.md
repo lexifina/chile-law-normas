@@ -1,0 +1,1 @@
+Segundo: Téngase presente, que en todo lo no modificado por la presente resolución exenta, se mantiene plenamente vigente la resolución exenta N° J1-4.994 de fecha 25 de agosto de 2021, debiendo permanecer juntas ambas resoluciones.
