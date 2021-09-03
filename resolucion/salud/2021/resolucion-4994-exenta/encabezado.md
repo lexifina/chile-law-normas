@@ -1,0 +1,29 @@
+DECLARA ZONA DE RIESGO SANITARIO A LA COMUNA DE PERQUENCO
+Núm. J1-4.994 exenta.- Temuco, 25 de agosto de 2021.
+Vistos estos antecedentes:
+1. Artículo 67 del Código Sanitario que establece que es deber de esta Secretaría Regional Ministerial de Salud velar por que se eliminen o controlen todos los factores, elementos o agentes del medio ambiente que afecten la salud, la seguridad y bienestar de los habitantes.
+2. Artículo 9 letra b) del Código Sanitario , conforme al cual corresponde en especial a la Autoridad Sanitaria en sus respectivos territorios dictar dentro de las atribuciones conferidas por el presente Código, las órdenes y medidas de carácter general, local o particular, que fueren necesarias para su debido cumplimiento.
+3. Artículo 14 del Código Sanitario que señala que corresponderá al Servicio Nacional de Salud la supresión de cualquier factor que, originado en un territorio municipal, ponga en peligro la salud, seguridad o bienestar de la población de otro territorio municipal.
+4. Artículo 73 del Código Sanitario, que establece que Prohíbese descargar las aguas servidas y los residuos industriales o mineros en ríos o lagunas, o en cualquier otra fuente o masa de agua que sirva para proporcionar agua potable a alguna población, para riego o para balneario, sin que antes se proceda a su depuración en la forma que se señale en los reglamentos.
+5. Artículo 12 Nº 2, de DFL 1 de 2006, según el cual las Secretarías Regionales Ministeriales de Salud tendrán las siguientes funciones, de acuerdo con las normas y políticas dictadas por el Ministerio de Salud: Nº 2: Ejecutar las acciones que correspondan para la protección de la salud de la población de los riesgos producidos por el medio ambiente y para la conservación, mejoría y recuperación de los elementos básicos del ambiente que inciden en ella, velando por el debido cumplimiento de las disposiciones del Código Sanitario y de los reglamentos, resoluciones e instrucciones sobre la materia, para lo cual se encontrará dotado de todas las facultades y atribuciones que el Código Sanitario y demás normas legales y reglamentarias sanitario ambientales le confieren, de conformidad con lo previsto en el artículo 13.
+6. Dto. Nº 236, de 1926, Reglamento de alcantarillados particulares, fosas sépticas, cámaras filtrantes, cámaras de contacto, cámaras absorbentes y letrinas domiciliarias.
+7. NCH 1333 de 1978 Requisitos de calidad del agua para diferentes usos.
+8. Oficio Nº 629, de fecha 04.08.2021, de la Ilustre Municipalidad de Perquenco que solicita declaratoria de zona de riesgo sanitario en Perquenco.
+9. Informe Técnico del 28.04.2021 emitido por la Autoridad Sanitaria, que da cuenta de las condiciones sanitarias de la planta de tratamiento de aguas servidas de Perquenco "a la fecha no se tiene una solución al grave problema sanitario generado por la Planta de Tratamiento de Aguas Servidas de Perquenco, esto dado que la planta aún está en total abandono operando deficientemente, no cuenta con un sistema de desinfección por lo que se mantiene la descarga de las aguas provenientes de la PTAS con una alta carga de coliformes fecales lo que genera un foco de insalubridad y contaminación del cuerpo receptor, poniendo en riesgo la salud de la población y afectando la calidad de vida de los vecinos del sector".
+10. Informe técnico, de fecha 09.11.2020, emitido por la Autoridad Sanitaria, visita a la PTAS Perquenco.
+11. Ord. Nº A20-1.697, de fecha 22.07.2019, de la Secretaría Regional Ministerial de Salud de la Araucanía.
+12. Ord. Nº J1-1.734, de fecha 30.07.2019, de la Secretaría Regional Ministerial de Salud de la Araucanía.
+13. Instrucciones de la Secretaria Regional Ministerial de Salud.
+Considerando:
+1. Que, la situación descrita en vistos 9 reviste un riesgo sanitario para la población de Perquenco por la situación de abandono en que se encuentra la planta de tratamiento de aguas servidas, generando un foco de insalubridad y contaminación del cuerpo receptor, debido a que los valores de Coliformes Fecales de la descarga superan los límites máximos establecidos en la normativa vigente.
+2. Que, es un deber legal de esta Secretaría Regional Ministerial de Salud velar por que se eliminen o controlen todos los factores, elementos o agentes del medio ambiente que afecten la salud, la seguridad y bienestar de los habitantes.
+3. Que, se deben adoptar medidas inmediatas de mitigación que permita abordar la grave situación sanitaria que se produce por la falta de operación y mantención de la planta de tratamiento de aguas servidas de Perquenco.
+4. Que, se evidencia de la documentación tenida a la vista que la solución del problema sanitario que afecta a la localidad de Perquenco pasa por dar solución definitiva a los desperfectos del sistema de tratamiento de aguas servidas de la comuna, el cual se ha deteriorado por falta de mantención, por lo que es necesario mejorar la tecnología de tratamiento y evaluar la factibilidad técnica del diseño de tratamiento en relación a la demanda de población actual y futura, solución que no se ve posible concretar a corto plazo.
+5. Que, producto de lo antes expuesto resulta necesario declarar zona de riesgo sanitario a la comuna de Perquenco, a fin de que el municipio de dicha comuna, gestione los recursos necesarios para asegurar que no se vea afectada la salud de la población.
+Teniendo presente:
+1. DFL Nº 1 de 2006 que fija el texto refundido, coordinado y sistematizado del DL Nº 2.763/79 y de las Leyes Nº 18.933 y Nº 18.469.
+2. DS 136/2005 que establece el Reglamento Orgánico del Ministerio de Salud.
+3. Decreto exento Nº 27, de fecha 4 de agosto de 2020, del Minsal, que designa a la Dra. Gloria Rodríguez Moretti como Secretaria Regional Ministerial de Salud Región de la Araucanía;
+4. DFL Nº 725/67, Código Sanitario.
+5. Resolución 7/2019 de la Contraloría General de la República; dicto la siguiente
+Resolución:

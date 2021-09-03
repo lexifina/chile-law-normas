@@ -1,0 +1,1 @@
+Primero: Declárese zona de riesgo sanitario, por la situación actual del sistema de tratamiento de aguas servidas, a la comuna de Perquenco, atendido lo expuesto en los Vistos y Considerando de la presente resolución.
