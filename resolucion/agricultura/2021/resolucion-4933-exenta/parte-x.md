@@ -28,6 +28,7 @@
 Fuente: SAG
 Se deberán realizar mediciones de concentración cada 12 hrs., durante el transcurso del tratamiento (7 días), y la concentración mínima no deberá ser inferior a 800 ppm.
 5.1.2. Fumigación con bromuro de metilo (MB) para el control de insectos de la madera y el nematodo Bursaphelenchus xylophilus:
+.
 Fuente: T312-a Presión normal Manual de tratamientos USDA
 Después de 24 horas, se debe agregar suficiente fumigante para llevar la concentración hasta 240 gr/m3.
 5.2. MADERAS ASERRADAS (SIN USO O USADAS) Y EMBALAJES DE MADERA DE IMPORTACIÓN O RETORNO COMO MERCADERÍA
