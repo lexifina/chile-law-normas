@@ -1,0 +1,3 @@
+1. Modifíquese la resolución Nº 4.933, de 2021 , que "Aprueba texto coordinado y sistematizado de las resoluciones que establecen requisitos fitosanitarios para la internación de maderas aserradas secas en horno, de un espesor superior a 6 mm. y regulaciones cuarentenarias para la internación de maderas aserradas y en trozas, agrega sin uso y usadas, actualiza tratamientos y deroga resoluciones Nº 4.836 de 2008 y Nº 1.827 de 1994", en el sentido de reemplazar en el resuelvo número 5.1.2, el esquema de fumigación por el siguiente:
+Fuente: T312-a Presión normal Manual de tratamientos USDA.
+2. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial.
