@@ -1,0 +1,6 @@
+1. Destínase a prestar servicios en Chile en calidad de Adscripto, al señor Rodrigo José Nieto Maturana (RUN N° 6.522.956-0), Embajador 1ª Categoría Exterior, a contar del 1 de abril de 2021.
+2. El señor Nieto Maturana cesará en sus funciones como Embajador de Chile ante el Gobierno de la Federación de Rusia, a contar del 1 de abril de 2021.
+3. La persona antes individualizada pasará de la Planta "A" Presupuesto en Moneda Extranjera, a la Planta "B" Presupuesto en Moneda Nacional.
+4. Establézcase que el citado funcionario tendrá derecho a pasajes, para él y su grupo familiar, asignación de traslado de menaje de casa y efectos personales, y asignación de instalación, todo de conformidad con lo establecido en el DFL 33 antes citado. Las condiciones de asignación de traslado de menaje de casa y efectos personales se ajustarán además al reglamento establecido en el decreto 2.154 de 1997 de esta Secretaría de Estado.
+5. Por razones impostergables de buen servicio, el presente decreto surtirá efecto desde la fecha anteriormente señalada, sin esperar su total tramitación.
+Impútese el gasto que corresponda al Subtítulo 21-04-001, del presupuesto corriente en moneda nacional; y al Subtítulo 22-08-007 del prespuesto corriente en moneda extranjera convertida a dólares, ambos del Ministerio de Relaciones Exteriores, del año presupuestario vigente.
