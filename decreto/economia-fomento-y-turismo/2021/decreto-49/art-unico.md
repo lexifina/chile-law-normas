@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 127, de 2011, del Ministerio de Economía, Fomento y Turismo , que aprueba creación del "Sello Pro Pyme" y su reglamento, publicado en el Diario Oficial con fecha 21 de octubre de 2011.
