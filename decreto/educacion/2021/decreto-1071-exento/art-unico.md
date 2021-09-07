@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de Caballero, a don Miguel Ángel Arriagada y a don Roberto Cid, ciudadanos chilenos residentes en Ecuador, en reconocimiento a sus brillantes trayectorias profesionales reconocidas a nivel nacional e internacional.
