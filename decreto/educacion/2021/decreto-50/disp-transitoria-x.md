@@ -1,0 +1,2 @@
+Artículo transitorio.- Establécese que la modalidad educativa de reingreso, comenzará a regir desde la entrada en vigencia de la ley que crea una subvención para su financiamiento.
+Con todo, entre la fecha de publicación de este decreto y su entrada en vigencia, el derecho a la educación de los estudiantes a que hacen referencia los artículos 5, 6 y 7 continuará ejerciéndose en los niveles obligatorios de la educación regular y en la modalidad de educación de adultos, conforme a las normas que lo regulan.
