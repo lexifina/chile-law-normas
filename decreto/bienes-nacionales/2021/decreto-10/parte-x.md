@@ -1,0 +1,2 @@
+Acéptese, a contar del día 5 de mayo de 2021, la renuncia voluntaria de don Enrique Patricio Urrutia Tapia, cédula nacional de identidad Nº 10.860.962-1, a su cargo como Secretario Regional Ministerial de la Región de Arica y Parinacota, grado 4º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Arica.
+Se deja constancia que don Enrique Patricio Urrutia Tapia, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
