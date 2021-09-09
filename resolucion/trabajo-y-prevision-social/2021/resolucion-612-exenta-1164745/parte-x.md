@@ -1,0 +1,4 @@
+Modifícase la resolución exenta Nº 625, de 2020 , de la Subsecretaría del Trabajo, en el siguiente sentido:
+a) Reemplázase en el Resuelvo 3º, Título II. "Normas comunes a las bonificaciones a la Retención y a la Contratación", el inciso primero de la letra b. "Época y forma de postulación al beneficio", por el siguiente:
+"Época de postulación: La fecha de inicio de la postulación al beneficio será el 25 de septiembre de 2020. En el caso de las Grandes Empresas, la época de la postulación se cerrará el 15 de septiembre de 2021, esta fecha inclusive.".
+b) Reemplázase en el Resuelvo 3º, Título III. "Normas especiales para la Bonificación a la Retención", letra c. "Condiciones respecto del trabajador causante del beneficio", romanillo (ii), letra (c), la frase "31 de julio" por "6 de octubre".
