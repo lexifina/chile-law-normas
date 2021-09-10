@@ -1,0 +1,9 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN AVDA. LA PAZ, ENTRE PASAJE AVENDAÑO Y FUTURA CALLE LICARAYÉN, COMUNA DE QUELLÓN
+Núm. 1.106 exenta.- Puerto Montt, 2 de septiembre de 2021.
+Visto:
+Lo dispuesto en los artículos 113º del DFL Nº 1 de 2007, de los Ministerios de Justicia, y de Transportes y Telecomunicaciones, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.290 de Tránsito; la ley Nº 18.059; el decreto supremo Nº 83 de 1985 y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, relativo a las redes viales básicas; la resolución exenta Nº 133 de 1999 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos; artículo 5º transitorio de la ley 21.074, de Fortalecimiento Regional; el decreto supremo Nº 71 de 2019 que individualiza competencias radicadas en el Ministerio de Transportes y Telecomunicaciones, a transferir a los Gobiernos Regionales de acuerdo al artículo Quinto Transitorio de la ley 21.074 de Fortalecimiento de la Regionalización del País; la resolución Nº 7 de 2019 de la Contraloría General de la República; Ord. Nº 773 de fecha 16.08.2021 de la Municipalidad de Quellón; correo electrónico del Coordinador de Transporte Público Urbano Regional de fecha 17.08.2021; correo electrónico al Suboficial de Carabineros de la Subcomisaría de Quellón de fecha 16.08.2021 y 24.08.2021 y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Solicitud de fecha 16.08.2021 mediante Oficio Ord. Nº 773 del alcalde de Quellón, entregando opinión favorable a la solicitud.
+2.- Que los trabajos se enmarcan dentro de la ejecución del Proyecto FNDR denominado: "Obras Complementarias Hospital de Quellón", por trabajos de instalación de colector de aguas lluvias y colector de aguas servidas, por cuanto requieren:
+- Cierre Avda. La Paz entre pasaje Avendaño y futura Licarayén desde el 15.08.2021 al 28.02.2022.
+Resuelvo:
