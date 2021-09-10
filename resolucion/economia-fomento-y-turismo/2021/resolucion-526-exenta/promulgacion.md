@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese, regístrese, cúmplase y archívese.- José Pedro Núñez Barruel, Director Ejecutivo, Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala.
