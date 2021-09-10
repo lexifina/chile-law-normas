@@ -16,28 +16,28 @@ h) Las cartas que comunican a los interesados los informes indicados en el liter
 i) Las cartas solicitando a los interesados antecedentes complementarios, otorgando prórroga para el envío de estos o dando respuesta a sus consultas, en materias propias de la Unidad de Administración, Finanzas y Gestión de las Personas.
 j) Eliminado.
 k) Las cartas dando audiencia al contratista previo a la aplicación de una medida ante el incumplimiento del proveedor o la que ponga término anticipado a un contrato.
-l) Las resoluciones que aprueben la incorporación de personal a centros de responsabilidad o el cambio de un funcionario de un centro a otro.
-m) Las resoluciones que reconocen los Derechos de Protección a la Maternidad, establecidos en el Libro II, Título II, del Código del Trabajo.
-n) Las resoluciones que reconocen asignación de antigüedad.
+l) Eliminado.
+m) Eliminado.
+n) Eliminado.
 o) Los certificados de renta anuales del personal, para la declaración de impuesto a la renta al Servicio de Impuestos Internos.
-p) Las resoluciones que conceden feriado legal.
-q) Las resoluciones sobre feriados legales fraccionados.
-r) Las resoluciones que reconocen el derecho a feriado legal progresivo.
-s) Las resoluciones sobre acumulación de feriados legales.
-t) Las resoluciones que otorguen permisos administrativos con y sin goce de sueldo.
-u) Firmar y visar las solicitudes y resoluciones que aprueben comisiones de servicio nacionales, con o sin costo.
-v) Las resoluciones sobre licencias médicas.
-w) Las resoluciones de reconocimiento, prórroga y suspensión de cargas familiares.
-x) Las resoluciones que regularizan absorción de bienios.
-y) Las resoluciones que conceden permisos por fallecimiento.
-z) Las resoluciones sobre asignaciones familiares por invalidez.
-aa) Las resoluciones que ordenan descuento en las remuneraciones en conformidad a la legislación vigente.
-bb) Las resoluciones que fijan turnos y descansos complementarios para compensar trabajos extraordinarios.
-cc) Resoluciones que reconozcan permiso postnatal parental del personal a honorarios.
-dd) Resoluciones que autoricen días adicionales de feriado legal, conforme a lo establecido en el inciso 2º del artículo 106 del Estatuto Administrativo.
+p) Eliminado.
+q) Eliminado.
+r) Eliminado.
+s) Eliminado.
+t) Eliminado.
+u) Eliminado.
+v) Eliminado.
+w) Eliminado.
+x) Eliminado.
+y) Eliminado.
+z) Eliminado.
+aa) Eliminado.
+bb) Eliminado.
+cc) Eliminado.
+dd) Eliminado.
 ee) Los formularios de reporte de 36 últimas rentas para procesos de jubilación de funcionarios.
-ff) Resoluciones que autoricen ejercer labores de docencia de los funcionarios y personal a honorarios.
-gg) Resoluciones que autoricen la participación del personal en cursos de capacitación.
+ff) Eliminado.
+gg) Eliminado.
 hh) Oficios sobre informes contables mensuales del Sistema de Contabilidad General de la Nación e informes de presupuestos para envío a la Dirección de Presupuestos del Ministerio de Hacienda.
 ii) Oficios dirigidos al Consejo de Auditoría Interna General de Gobierno CAIGG, remitiendo o solicitando información.
 jj) Oficios solicitando reasignaciones presupuestarias e informar requerimientos de la Dirección de Presupuestos, dependiente del Ministerio de Hacienda.
