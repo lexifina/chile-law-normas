@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD ARAUCANÍA SUR, APROBADO POR DS N° 86, DE 30 DE SEPTIEMBRE DE 1997, CON MODIFICACIONES PUBLICADAS EN EL DIARIO OFICIAL DE 22 DE AGOSTO DE 2002
+Núm. 188 exento.- Santiago, 13 de noviembre de 2020.
+Visto:
+Lo dispuesto en las leyes N°s 11.764 artículo 134, 16.395 artículo 24, 17.538, artículo único; en el decreto supremo N° 28, de 1994, y el DS N° 86, de 1997, ambos del Ministerio del Trabajo y Previsión Social; lo acordado en reunión del Consejo Administrativo de Bienestar, de fecha 4 de mayo de 2017; el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución N° 7, de 2019, de la Contraloría General de la República; lo informado por la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32 N° 6, de la Constitución Política de la República; en el decreto supremo N° 544, de 2019, del Ministerio del Interior y Seguridad Pública; y decreto supremo N° 56, de 2019, del Ministerio del Trabajo y Previsión Social.
+Decreto:
