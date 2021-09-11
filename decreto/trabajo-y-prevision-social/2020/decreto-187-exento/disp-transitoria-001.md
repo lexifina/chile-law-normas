@@ -1,0 +1,1 @@
+Primer artículo transitorio: Se hace presente que mientras no se realicen nuevas designaciones y elecciones de los integrantes del Consejo Administrativo de Bienestar, de acuerdo con lo estipulado en el artículo 4º del reglamento que por este acto se aprueba, los actualmente designados permanecerán en sus cargos y funciones.
