@@ -1,0 +1,1 @@
+Artículo único transitorio: Los tres representantes de los afiliados del Consejo Administrativo del Servicio de Bienestar se mantendrán en sus funciones hasta el nombramiento de los nuevos miembros, de conformidad al artículo 4° letra d) del presente Reglamento.
