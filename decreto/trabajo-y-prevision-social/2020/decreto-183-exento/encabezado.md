@@ -1,0 +1,5 @@
+DEROGA EL REGLAMENTO CONTENIDO EN EL DS N° 152, DE 1996, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL Y APRUEBA EL REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD DE IQUIQUE
+Núm. 183 exento.- Santiago, 13 de noviembre de 2020.
+Visto:
+Lo dispuesto en el artículo 134 de la ley N° 11.764 ; en el artículo 24 de la ley N° 16.395 ; en el artículo único de la ley N° 17.538 ; en el decreto supremo N° 28 de 1994 ; en el decreto supremo N° 4 de 2013; en el decreto supremo N° 152 de 1996, y en el decreto supremo N° 56 de 2019, todos del Ministerio del Trabajo y Previsión Social; el decreto N° 19 de 2001 del Ministerio Secretaría General de la Presidencia; en el decreto supremo N° 544 de 2019 del Ministerio del Interior y Seguridad Pública; la resolución N° 6, N° 7 y N° 8 de 2019, de la Contraloría General de la República y sus modificaciones posteriores, lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile.
+Decreto:
