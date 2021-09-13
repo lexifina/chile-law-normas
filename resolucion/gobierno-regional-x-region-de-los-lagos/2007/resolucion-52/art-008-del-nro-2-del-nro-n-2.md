@@ -17,9 +17,9 @@ Comercio Mayorista 1 por cada 100 m2 de
 superficie útil construida.
 Comercio Minorista 1 por cada 50 m2 de
 superficie útil construida.
-Supermercados 1 por cada 35 m2 de
+Supermercados 1 por cada 15 m2 de
 superficie útil construida
-Centro Comercial 1 por cada 50 m2 de
+Centro Comercial 1 por cada 20 m2 de
 superficie útil construida.
 Restauran, Discoteca, 1 por cada 20 m2 de
 superficie útil construida.
