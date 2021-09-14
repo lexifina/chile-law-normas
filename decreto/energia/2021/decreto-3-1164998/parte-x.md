@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de julio de 2021, la renuncia voluntaria de don Mauricio Henríquez Flores, cédula nacional de identidad N° 15.551.630-5, al cargo de Secretario Regional Ministerial de Energía de la Región de Biobío y déjese establecido que no se encuentra sometido a proceso disciplinario, ni registra deudas pendientes.
