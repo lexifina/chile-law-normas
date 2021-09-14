@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, el consejero don Javier de la Maza Guzmán, en representación del Colegio Médico de Chile A.G., por un período de cuatro años.
