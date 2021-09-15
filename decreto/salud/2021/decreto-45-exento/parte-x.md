@@ -1,0 +1,5 @@
+1° Modifícase el decreto exento N°23, de 29 de marzo de 2021, del Ministerio de Salud , el cual dispone para el año 2021 la vacunación obligatoria contra la Influenza de los grupos de población objetivo que se indican, de la siguiente manera:
+- Agrégase lo siguiente: "9. Población general, de acuerdo a demanda, que no se encuentre dentro de los grupos mencionados en los numerales anteriores.".
+2° Modifícase la resolución exenta N°348, de 15 de abril de 2021, de la Subsecretaría de Salud Pública, la cual aprueba los "Lineamientos Técnico Operativos Vacunación Antiinfluenza 2021", de la siguiente manera:
+- Respecto a lo señalado en el Apartado III "Campaña de vacunación 2021", sección "Población Objetivo", agrégase el numeral "9. Población general, de acuerdo a demanda, que no se encuentre dentro de los grupos mencionados en los numerales anteriores.".
+3° Déjase establecido que el esquema de inmunización y los establecimientos responsables de la ejecución serán aquellos señalados en el decreto exento N° 6, de 2010, del Ministerio de Salud.
