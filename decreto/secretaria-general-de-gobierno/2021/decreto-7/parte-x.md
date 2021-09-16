@@ -1,0 +1,2 @@
+1º. Acéptase a contar del día 1 de agosto de 2021, la renuncia voluntaria presentada por don Jorge Enrique Guzmán Zepeda, cédula de identidad Nº 16.017.470-6, al cargo de Secretario Regional Ministerial de Gobierno de la Región del Maule, grado 5º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+2º. Se deja constancia que don Jorge Enrique Guzmán Zepeda, no se encuentra sometido a ningún procedimiento disciplinario, ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
