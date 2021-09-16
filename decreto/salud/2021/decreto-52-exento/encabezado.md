@@ -1,0 +1,13 @@
+APRUEBA MANUAL QUE FIJA EL ESTÁNDAR GENERAL DE ACREDITACIÓN PARA PRESTADORES INSTITUCIONALES QUE OTORGAN ATENCIÓN ODONTOLÓGICA
+Núm. 52 exento.- Santiago, 1 de septiembre de 2021.
+Visto:
+Lo dispuesto en los numerales 11 y 12 del artículo 4° del DFL N° 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del DL N° 2.763, de 1979, y de las leyes N° 18.933 y N° 18.469; lo establecido en el Título II del decreto supremo N° 15, de 2007, del Ministerio de Salud, que fija el Reglamento del Sistema de Acreditación para Prestadores Institucionales de Salud; en el decreto supremo N° 28, de 2009, del Ministerio de Salud, que faculta al Ministro de Salud para firmar "Por Orden de la Presidenta de la República"; en la resolución N° 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+1° Que, al Ministerio de Salud le compete ejercer la función que corresponde al Estado de garantizar el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación de la persona enferma; así como coordinar, controlar y, cuando corresponda, ejecutar tales acciones.
+2° Que, conforme con lo anterior, corresponde a esta Secretaría de Estado ejercer la rectoría del sector salud, la que comprende, entre otras materias, la coordinación sectorial e intersectorial para el logro de los objetivos sanitarios.
+3° Que, le corresponde al Ministerio de Salud, formular, fijar y controlar las políticas de salud a nivel nacional, correspondiéndole establecer los estándares mínimos que deben cumplir los prestadores institucionales del sector salud para someterse al Sistema de Acreditación para Prestadores Institucionales del Área.
+4° Que, resulta necesario asegurar la calidad de los servicios sanitarios que se entregan a la población.
+5° Que, el proceso de elaboración del Manual de estándar aprobado por el presente decreto, ha considerado la constitución de una mesa de trabajo interinstitucional, pilotaje del manual en 20 centros públicos y privados y sometido a consulta pública.
+6° Que, los criterios conforme a los que ha sido elaborado el presente estándar se encuentran comúnmente aceptados por el actual estado de la ciencia y de la práctica internacional.
+7° Que, conforme con lo dispuesto en el artículo 4 del decreto supremo N° 15, de 2007, del Ministerio de Salud , en el proceso de elaboración del instrumento, participaron profesionales del Hospital San Borja Arriarán, de la Universidad de Chile, de la Superintendencia de Salud, del Instituto de Salud Pública y del Ministerio de Salud, por lo que, en mérito de lo anterior, dicto el siguiente,
+Decreto:
