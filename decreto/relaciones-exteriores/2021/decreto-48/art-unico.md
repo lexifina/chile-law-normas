@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio sobre el Trabajo Forzoso, 1930, de 28 de junio de 1930, y el Protocolo de 2014 relativo al Convenio sobre el Trabajo Forzoso, 1930, de 11 de junio de 2014, ambos adoptados por la Conferencia General de la Organización Internacional del Trabajo; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
