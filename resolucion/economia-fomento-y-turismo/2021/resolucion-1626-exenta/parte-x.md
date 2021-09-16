@@ -1,0 +1,2 @@
+Por resolución exenta número DN-01626/2021, de 1 de septiembre de 2021, el Servicio Nacional de Pesca y Acuicultura, modifica resolución exenta número 3.983, de 2017, del Servicio Nacional de Pesca y Acuicultura , que fija el séptimo descanso sanitario coordinado de la Agrupación de Concesiones de Salmónidos Número 16.
+El texto íntegro de la resolución se encuentra publicado en la página de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.
