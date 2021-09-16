@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a contar del día de 30 de marzo de 2021, hasta el 11 de mayo de 2022, como director de la Corporación Nacional del Cobre de Chile (Codelco), en virtud de lo dispuesto en el artículo 8º , letra a) del decreto ley Nº 1.350, de 1976, del Ministerio de Minería al señor Felipe Larraín Bascuñán, cédula nacional de identidad Nº 7.012.075-5.
