@@ -1,0 +1,6 @@
+# Decreto 26 de 2020, Ministerio de Bienes Nacionales: OTORGA CONCESIÓN GRATUITA DE INMUEBLE FISCAL EN LA REGIÓN DE VALPARAÍSO, A LA "MUNICIPALIDAD DE ISLA DE PASCUA"
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1165370&idVersion=2021-09-16>
+- Date: 2021-09-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de septiembre de 2021 (2021-09-16); publicada en el Diario Oficial el 16 de septiembre de 2021, promulgada el 11 de noviembre de 2020)
+- Text layer: html
+- Units: full text (no article headings found)
