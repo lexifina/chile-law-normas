@@ -1,0 +1,1 @@
+Prorrógase el período de vigencia de las fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la empresa Aguas Araucanía S.A. fijadas en el DS Minecon Nº 274/10 , por otro período de cinco años, contados a partir del 6 de enero de 2021.
