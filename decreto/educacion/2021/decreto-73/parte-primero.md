@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 2 de junio de 2021, a doña María Elena Fuentes Morales, cédula de identidad N° 10.603.583-0, en el cargo de Rectora del Centro de Formación Técnica de la Región de la Araucanía, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir hasta el 2 de junio de 2025.
