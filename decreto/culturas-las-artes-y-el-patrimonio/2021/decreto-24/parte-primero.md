@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, el Puente Ñipas, ubicado en las comunas de Ránquil y Portezuelo, Provincia de Itata, Región de Ñuble.
+El área protegida del polígono del Monumento Histórico, tiene una superficie total de 12.617 m², como se grafica en el plano de límites oficial (Nº 031-2020) que se adjunta y que forma parte del presente decreto y cuyos límites son los siguientes:
