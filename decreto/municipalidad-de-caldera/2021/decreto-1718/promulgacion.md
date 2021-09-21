@@ -1,0 +1,1 @@
+4.- Promúlguese y publíquese el presente decreto en el Diario Oficial por parte de Asesoría Jurídica y en el portal de Transparencia de la página web de la Ilustre Municipalidad de Caldera por parte de la Secretaría Municipal.- Brunilda González Ánjel, Alcaldesa I. Municipalidad de Caldera.- Waldo Wong General, Secretario Municipal.
