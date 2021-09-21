@@ -63,6 +63,23 @@ Artículo Segundo: Califícase como sustancias químicas controladas, cualquiera
 62 Trementina
 63 Tricloroetano
 64 Tricloroetileno
-65 Xileno
+65 Para-Xileno
+66 Orto-Xileno
+67 Meta-Xileno
+68 1,4 Butanediol
+69 3,4-MDP-2-P glicidato de metilo (PMK glicidato)
+70 Alfa-fenilacetoacetonitrilo (APAAN)
+71 Alfa-fenilacetoacetamida (APAA)
+72 4-Anilino-N-fenetilpiperidina (ANPP)
+73 N-Fenetil-4-piperidona (NPP)
+74 Benzocaína
+75 Cafeína (materia prima)
+76 Carbonato de Calcio
+77 Fenacetina
+78 Hidróxido de Calcio
+79 Levamisol
+80 Lidocaína
+81 Metabisulfito de Sodio
+82 Metilamina
 Déjase expresamente establecido que las sales y mezclas derivadas de la utilización de alguno de los precursores o sustancias químicas esenciales señaladas en el listado precedente se considerarán también como sustancias químicas controladas, salvo las sales del Acido Clorhídrico y del Acido Sulfúrico.
-En conformidad a lo previsto en la Ley N° 20.000, el presente listado será actualizado por el Ministerio del Interior en los casos y oportunidades que ello sea necesario, mediante la dictación del respectivo Decreto Supremo. Para estos efectos, dicha Cartera podrá requerir información a los órganos que corresponda. Registro Especial de Usuarios de Sustancias Químicas Controladas
+En conformidad a lo previsto en la Ley N° 20.000, el presente listado será actualizado por la Subsecretaría del Interior en los casos y oportunidades que ello sea necesario, mediante la dictación del respectivo Decreto Supremo. Para estos efectos, dicha Cartera podrá requerir información a los órganos que corresponda. Registro Especial de Usuarios de Sustancias Químicas Controladas
