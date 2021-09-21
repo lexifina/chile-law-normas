@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 9 de junio de 2021, a doña Encarnación del Tránsito Pérez Pérez, cédula de identidad Nº 11.146.124-4, en el cargo de Rectora del Centro de Formación Técnica de la Región del Maule, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, hasta el 9 de junio de 2025.
