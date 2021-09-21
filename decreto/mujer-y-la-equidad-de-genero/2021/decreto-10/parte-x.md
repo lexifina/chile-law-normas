@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Yalili Mirta Garay Peña, cédula de identidad Nº 13.817.985-0, al cargo Directivo, Titular, grado 5º de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, a contar del día 23 de julio de 2021
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
