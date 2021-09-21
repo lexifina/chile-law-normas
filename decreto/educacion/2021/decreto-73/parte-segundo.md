@@ -1,0 +1,1 @@
+Artículo segundo: La Rectora individualizada precedentemente, por razones impostergables de buen servicio, asumirá sus funciones a contar del 2 de junio de 2021, sin esperar la total tramitación del presente decreto.
