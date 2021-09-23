@@ -38,3 +38,8 @@ VII. Región de Ñuble, cuyo orden de subrogación será el siguiente:
 3) Director(a) Regional del Instituto de Seguridad Laboral, ISL.
 4) Director(a) Regional del Trabajo.
 5) Administrador(a) Regional de la Dirección General de Crédito Prendario, Dicrep.
+VIII. Región de Tarapacá, cuyo orden de subrogación será el siguiente:
+1. Director/a Regional del Trabajo.
+2. Director/a Regional del Instituto de Seguridad Laboral.
+3. Director/a Regional del Servicio Nacional de Capacitación y Empleo.
+4. Director/a Regional del Instituto de Previsión Social.
