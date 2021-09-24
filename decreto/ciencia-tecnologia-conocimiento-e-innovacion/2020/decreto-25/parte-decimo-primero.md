@@ -1,0 +1,1 @@
+Artículo décimo primero: En aquellos casos en que el beneficiario no diere cumplimiento a la rendición de los fondos, en los términos señalados en las bases del concurso y/o en los instructivos respectivos, se procederá de conformidad con las normas contenidas en el siguiente título.

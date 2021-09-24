@@ -1,0 +1,2 @@
+Artículo tercero: La Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación convocará a concursos públicos y abiertos a toda la comunidad nacional, tanto del sector público como privado, para el financiamiento de iniciativas y proyectos que digan relación con los objetivos del Programa.
+Las convocatorias se realizarán mediante llamado a concurso público, a través de las páginas web del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación y/o del Programa Explora, y por medio de la publicación de ésta en un diario de circulación nacional.

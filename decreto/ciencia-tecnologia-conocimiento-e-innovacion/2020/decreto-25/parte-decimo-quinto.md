@@ -1,0 +1,1 @@
+Artículo décimo quinto: La Subsecretaría estará facultada para destinar recursos para garantizar el correcto funcionamiento del Programa, entendiendo por tales, sin que la siguiente numeración sea taxativa, los siguientes: gastos de administración, personal, compra de equipamiento, entre otros.
