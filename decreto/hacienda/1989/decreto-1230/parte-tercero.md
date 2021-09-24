@@ -544,13 +544,14 @@ líquidos y gaseosos.
 24. Paso de Reigolil Temporal Paso de Personas
 39°07' S (Rogativas Indígenas)
 71°25' W"
-25. Aeródromo La Permanente Paso de personas y
-Araucanía todo tipo de
-38º55'33.24" S operaciones
-72º39'05.73" W aduaneras
-26. Puerto Permanente Operaciones de
-Industrial importación y
-Cabo Froward exportación.
+25. Aeródromo La Permanente Paso de
+Araucanía personas y
+38º55'33.24" S todo tipo de
+72º39'05.73" W operaciones
+aduaneras
+26. Puerto Permanente Operaciones
+Industrial de importación
+Cabo Froward y exportación.
 L. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Valdivia Permanente Paso de personas y
@@ -710,6 +711,10 @@ Rampa fiscal Permanente Paso de personas y todo
 La Puntilla tipo de operaciones
 Rampa costanera aduaneras.
 Huilliches
+4. Terminal Permanente Paso de personas
+Portuario Raúl y todo tipo de
+Marín Balmaceda operaciones
+aduaneras
 P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Río Permanente Paso de personas y
