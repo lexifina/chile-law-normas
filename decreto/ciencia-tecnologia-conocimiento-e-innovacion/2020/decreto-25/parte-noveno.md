@@ -1,0 +1,2 @@
+Artículo noveno: El financiamiento del Programa, así como de los proyectos o iniciativas seleccionados, quedará sujeto a la disponibilidad presupuestaria establecida en la Ley de Presupuesto del Sector Público de la Nación de cada año.
+Sin perjuicio de lo anterior, los proyectos e iniciativas podrán obtener financiamiento de terceros para dar cumplimiento a sus objetivos, siempre y cuando estos fondos sean entregados de conformidad con la normativa vigente y a las disposiciones contenidas en las bases del respectivo concurso.
