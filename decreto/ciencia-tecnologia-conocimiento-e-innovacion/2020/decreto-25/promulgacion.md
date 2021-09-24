@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Raúl Figueroa Salas, Ministro de Educación.
+Lo que transcribo a Ud. para su conocimiento, decreto N° 25 de fecha 23/12/2020 de CTCI.- Atentamente, Carolina Torrealba Ruiz-Tagle, Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación.

@@ -1,0 +1,1 @@
+Artículo décimo sexto: Corresponderá a la Subsecretaría la supervigilancia del cumplimiento de los objetivos del Programa y de las actividades o iniciativas que sean seleccionadas en un proceso concursal.

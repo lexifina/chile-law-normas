@@ -1,0 +1,1 @@
+Artículo décimo séptimo: El presente reglamento entrará en vigencia una vez que se encuentre totalmente tramitado el decreto supremo por el cual éste se aprueba, debiendo regirse toda ejecución presupuestaria del Programa Explora realizada a contar de dicha oportunidad conforme a las normas contenidas en este reglamento.
