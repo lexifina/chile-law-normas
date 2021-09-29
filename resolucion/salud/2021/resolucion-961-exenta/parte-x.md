@@ -1,0 +1,1 @@
+1. Autorízase a la Importadora SH SpA para la comercialización en el país de las marcas de productos de tabaco Grand Father, en las variantes y formato indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
