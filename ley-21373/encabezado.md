@@ -1,0 +1,4 @@
+LEY NÚM. 21.373
+SUSPENDE LA REALIZACIÓN DE LA EVALUACIÓN DOCENTE, POR EL AÑO 2021, DEBIDO A LA PANDEMIA MUNDIAL DE COVID-19
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, iniciado en mociones refundidas; la primera, correspondiente al boletín Nº 14.226-04, de los diputados señores Rodrigo González Torres, Juan Santana Castillo, Mario Venegas Cárdenas y Gonzalo Winter Etcheberry y de las diputadas señoras Camila Rojas Valderrama, Cristina Girardi Lavín y Camila Vallejo Dowling; la segunda, correspondiente al boletín Nº 14.298-04, de los diputados señores Hugo Rey Martínez, Juan Fuenzalida Cobo, Leonidas Romero Sáez y Frank Sauerbaum Muñoz; y la tercera, correspondiente al boletín Nº 14.300-04, de los diputados señores Hugo Rey Martínez y Leonidas Romero Sáez y de las diputadas señoras Erika Olivera De La Fuente y Ximena Ossandón Irarrázabal,
+Proyecto de ley:
