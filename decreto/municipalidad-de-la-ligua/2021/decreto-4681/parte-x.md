@@ -1,0 +1,5 @@
+1. Postérguese, por un plazo de tres meses, a contar de la fecha de publicación de este decreto en el Diario Oficial, los permisos de toda índole, para la localidad de Los Molles "Humedal Urbano Estuario Los Molles", cuyos límites se definen a continuación y según coordenadas georreferenciadas indicadas en resolución exenta N°11 de fecha 17 de junio de 2021 del Ministerio del Medio Ambiente perteneciente a reconocimiento de Humedal Urbano Estuario Los Molles y su expediente:
+Polígono compuesto por los siguientes puntos de coordenadas, los cuales generan un polígono de 16,4 hectáreas (ha) aproximadamente, ubicado en la localidad Los Molles.
+- Cuadro de coordenadas del polígono sujeto a postergación de permisos.
+En particular, el polígono señalado se encuentra graficado en cartografía denominado de "Humedal Urbano Estuario Los Molles" el que será exhibido en dependencias de Dirección de Obras de esta Municipalidad.
+2. Publíquese, por única vez, el presente decreto en el Diario Oficial. Infórmese a la comunidad mediante exhibición del presente decreto y plano respectivo, en dependencias de Dirección de Obras de esta Municipalidad.
