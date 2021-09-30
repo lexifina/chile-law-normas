@@ -1,0 +1,1 @@
+Segundo: Establécese que los Criterios y Estándares de Calidad contenidos en el documento aprobado por el presente acto administrativo, solo serán aplicables a aquellos procesos de acreditación iniciados una vez trascurridos veinticuatro meses desde la fecha de su publicación.
