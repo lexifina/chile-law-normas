@@ -1,5 +1,6 @@
 Artículo segundo: La medida excepcional dispuesta en el inciso primero del artículo primero, no afectará a los nacionales chilenos, ni a los extranjeros residentes de manera regular en el territorio nacional, que ingresen al territorio nacional, quienes de conformidad con los protocolos e instrucciones de la autoridad, podrán ingresar al país sometiéndose a los procedimientos sanitarios pertinentes.
-De igual manera, no resultará afectada por este cierre temporal de entrada y salida:
+Se permitirá el ingreso de extranjeros no residentes en el país, que cuenten con esquema completo de vacunación y cumplan con todos los requisitos señalados en la normativa sanitaria vigente, a través de los aeropuertos Arturo Merino Benítez en la ciudad de Santiago, Diego de Aracena en la ciudad de Iquique o Andrés Sabella en la ciudad de Antofagasta.
+Con todo, no resultará afectada por este cierre temporal la entrada y salida de:
 a) la carga desde y hacia el territorio nacional;
 b) el personal asociado que sea estrictamente necesario para los fines señalados en el literal precedente, así como el personal de relevo de dicha tripulación;
 c) las personas que ingresen al territorio nacional con el solo fin de proseguir en tránsito a un país extranjero;
