@@ -1,0 +1,1 @@
+Artículo primero: Desígnase en el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, al consejero don Federico Gana Johnson, en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas de Chile, por un período de cuatro años.
