@@ -1,6 +1,6 @@
 # Resolución 283 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2021, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN LA LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157012&idVersion=2021-09-20>
-- Date: 2021-09-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de septiembre de 2021 (2021-09-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157012&idVersion=2021-09-30>
+- Date: 2021-09-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de septiembre de 2021 (2021-09-30))
 - Text layer: html
 - Units: full text (no article headings found)
