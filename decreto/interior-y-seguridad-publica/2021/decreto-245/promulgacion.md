@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RODRIGO DELGADO MOCARQUER, Vicepresidente de la República.- Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).- Cristián de la Maza Riquelme, Ministro de Defensa Nacional (S).- Paula Daza Narbona, Ministra de Salud (S).
+Lo que transcribo a Ud. para conocimiento.- Atentamente, Juan Eduardo Vega Mora, Subsecretario del Interior (S).
