@@ -1,7 +1,6 @@
 Artículo primero: Dispóngase, a contar de las 00:00 horas del miércoles 18 de marzo de 2020, el cierre para el tránsito de personas, de todos los lugares habilitados para el tránsito de extranjeros hacia el territorio nacional.
-De manera excepcional, se permitirá el egreso de nacionales chilenos y extranjeros residentes de manera regular del territorio nacional que:
-(i) cuenten con su Pase de Movilidad Habilitado según la normativa sanitaria aplicable y lo hagan a través del Aeropuerto Arturo Merino Benítez; o
-(ii) soliciten mediante un formulario a través de la plataforma Comisaría Virtual, autorización extraordinaria para el viaje de personas al exterior, por motivos urgentes y calificados, sin perjuicio de las medidas sanitarias dispuestas en el país de destino, en los siguientes casos:
+No obstante, se permitirá el egreso de nacionales chilenos y extranjeros residentes de manera regular en Chile que cuenten con esquema completo de vacunación y que cumplan con todos los requisitos señalados en la normativa sanitaria aplicable, a través de los aeropuertos Arturo Merino Benítez en la ciudad de Santiago, Diego de Aracena en la ciudad de Iquique o Andrés Sabella en la ciudad de Antofagasta.
+De manera excepcional, se permitirá el egreso de nacionales chilenos y extranjeros residentes de manera regular del territorio nacional que no cuenten con esquema completo de vacunación según lo dispuesto en el inciso precedente, y que soliciten mediante un formulario a través de la plataforma Comisaría Virtual, autorización extraordinaria para el viaje de personas al exterior, por motivos urgentes y calificados, sin perjuicio de las medidas sanitarias dispuestas en el país de destino, en los siguientes casos:
 a) por razones de carácter humanitario;
 b) por ser esencial para la salud del solicitante;
 c) para efectuar gestiones imprescindibles para la marcha adecuada del país; y,
