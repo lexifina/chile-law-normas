@@ -1,0 +1,1 @@
+Artículo segundo.- El registro a que se refiere el inciso segundo del artículo 379 del Código del Trabajo incorporado por el numeral 9, del artículo 1, deberá ser implementado dentro del plazo de 120 días contado desde la publicación en el Diario Oficial de la presente ley.
