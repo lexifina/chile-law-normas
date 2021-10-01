@@ -1,0 +1,1 @@
+Artículo decimotercero.- La Unidad de Atención a la Micro, Pequeña y Mediana Empresa a que se refiere el artículo 15 deberá crearse en el plazo de ciento veinte días contado desde la publicación en el Diario Oficial de la presente ley.
