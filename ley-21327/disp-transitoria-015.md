@@ -1,0 +1,1 @@
+Artículo decimoquinto.- El reglamento a que se refiere el inciso segundo del artículo 515 del Código del Trabajo, incorporado por el numeral 20 del artículo 1 de esta ley, deberá dictarse dentro de los noventa días siguientes a la fecha de publicación de la misma en el Diario Oficial.
