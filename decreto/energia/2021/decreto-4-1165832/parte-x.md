@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de agosto de 2021, la renuncia voluntaria de don Nolberto Sáez Bastías, cédula nacional de identidad N° 4.507.027-1, al cargo de Secretario Regional Ministerial de Energía de la Región de Magallanes y de la Antártica Chilena, y déjese establecido que no se encuentra sometido a proceso disciplinario, ni registra deudas pendientes.
