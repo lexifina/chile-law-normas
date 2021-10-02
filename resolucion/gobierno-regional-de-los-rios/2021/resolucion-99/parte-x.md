@@ -1,0 +1,10 @@
+1º Promúlgase la modificación Plan Regulador Comunal de Río Bueno, de acuerdo a la actualización propuesta por la Ilustre Municipalidad de Río Bueno, aprobada por el Consejo Regional de Los Ríos en Sesión Ordinaria Nº398, celebrada el 12 de mayo de 2021, según consta del Acta respectiva y Certificado Nº79, de 13 de mayo de 2021, de su Secretario Ejecutivo.
+2º La Ordenanza Local de la Modificación Plan Regulador Comunal de Río Bueno, que junto con su Memoria Explicativa, planos, documentos técnicos e Informe Ambiental, se entienden formar parte integrante del presente acto administrativo, para todos los efectos legales, es del siguiente tenor:
+ORDENANZA LOCAL DE MODIFICACIÓN DE PRC DE RÍO BUENO
+APRUEBA MODIFICACIÓN AL PLAN REGULADOR COMUNAL DE RÍO BUENO EN SECTOR DE CONSTRUCCIÓN DEL NUEVO HOSPITAL
+Artículo 1.-
+Apruébese la Modificación al Plan Regulador Comunal de Río Bueno, comuna de Río Bueno, Provincia del Ranco, en el sentido de establecer una nueva zona, usos de suelo y normas específicas de conformidad a lo indicado en el plano PR-RB 2021, escala 1:3.000, denominado "Modificación Plan Regulador de Río Bueno PR-RB 2021 Sector Hospital". Establézcanse para el área individualizada en este artículo, la siguiente Zona, Usos de Suelo y Normas Específicas que se definen a continuación:
+Artículo 2.-
+Vialidad estructurante
+3° Publíquese en conformidad con lo señalado en el artículo 2.1.11 del decreto N° 47, de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones, la presente resolución en forma íntegra en el Diario Oficial, una vez se encuentre totalmente tramitada.
+4° Déjase establecido que la I. Municipalidad de Río Bueno deberá archivar, conforme lo dispone el artículo 2.1.11 del decreto N° 47, de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones, los planos y la modificación a la Ordenanza correspondiente, en el Conservador de Bienes Raíces de Río Bueno, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional del Ministerio de Vivienda y Urbanismo de la Región de Los Ríos y en el propio Municipio.
