@@ -1,0 +1,5 @@
+1.- Téngase por cumplida la comisión de servicio al extranjero encomendada al funcionario don Rodrigo Ubilla Mackenney, cédula nacional de identidad Nº 7.128.930-3, Planta, Subsecretario del Interior, entre el 7 y el 12 de septiembre de 2019, cuyo objeto fue asistir al evento denominado Semana de la Seguridad Ciudadana 2019, organizado por el Banco Interamericano de Desarrollo, efectuado en la ciudad de Washington, Estados Unidos.
+2.- El monto del viático, de U$1.625,91, fue calculado de acuerdo al valor Observado del dólar del día en que se pagó, sobre la base de la información proporcionada por el Banco Central.
+3.- Durante el desempeño de la comisión de servicio, el funcionario conservó en su totalidad las remuneraciones asignadas a su cargo.
+4.- Por razones de buen servicio, el funcionario debió dar cumplimiento a la comisión de que se trata, sin esperar la total tramitación del presente decreto.
+5.- El viático correspondiente fue imputado al presupuesto de "Comisiones de Servicio en el Extranjero", ítem 05.10.01.21.01.004.007 del presupuesto vigente de la Subsecretaría del Interior del año 2019.
