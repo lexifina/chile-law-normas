@@ -1,0 +1,1 @@
+Artículo 24º Transitorio: Durante el año 2021 la recepción de postulaciones municipales en el Servicio de Vivienda y Urbanización de cada región, para participar en el 31º Proceso de Selección de Proyectos tendrá como fecha de cierre el día viernes 15 de octubre del presente año.
