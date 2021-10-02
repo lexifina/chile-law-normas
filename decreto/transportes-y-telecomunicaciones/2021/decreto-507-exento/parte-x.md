@@ -1,0 +1,11 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, a la Empresa de Telecomunicaciones y Servicios Informáticos Claudio Iván Huenuanca Huenuanca E.I.R.L., RUT Nº 76.374.256-3, con domicilio en Pasaje Las Paramelas N° 7, comuna de Chile Chico, Región de Aysén del General Carlos Ibáñez del Campo, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para instalar, operar y explotar:
+1.1 Un (1) radioenlace punto a multipunto, según se indica a continuación:
+1.2 Un (1) radioenlace punto a punto, cuyas características se indican a continuación:
+(*) La resolución exenta N° 1.558 de 2008, establece que la banda de frecuencias corresponde a 5.470 - 5.725 MHz.
+Para la Región de Aysén del General Carlos Ibáñez del Campo:
+2. Las concesionarias que utilicen las bandas 2.400 - 2.483,5 MHz, 5.400 - 5.725 MHz y 5.725 - 5.850 MHz, las compartirán sin reclamar protección contra interferencias que produzcan otros usuarios en esta banda, debidamente autorizados, y las aplicaciones industriales, científicas y médicas.
+3. Las transmisiones de los equipos de radiocomunicaciones en la banda de 5.725 - 5.850 MHz, no deben causar interferencia a los equipos de cobro electrónico automático de peaje que operan en la banda de 5.795 - 5.815 MHz, los que tendrán prioridad independientemente de la fecha de instalación. Por lo tanto, quien provoque interferencias al sistema de cobro electrónico automático de peaje, deberá suspender inmediatamente sus transmisiones hasta subsanar dicha situación, informando a la Subsecretaría de Telecomunicaciones.
+4. Los plazos para el inicio y término de obras e inicio de servicio, son los que se indican a continuación:
+5. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
