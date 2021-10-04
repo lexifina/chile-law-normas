@@ -1,0 +1,3 @@
+1.-Autorícese la implementación de la Res. N° 3.800 de fecha 18.06.2018, del Ministerio de Vivienda y Urbanismo, que aprueba estándares técnicos para el desarrollo de acondicionamiento térmico de condominios, en el marco del DS. N° 255 (V. y U.), de 2006, para el año 2021.
+2.- Modifíquese los plazos del llamado a concurso, según cuadro adjunto:
+3.- En todo lo no modificado manténgase vigente lo establecido en Res. N° 184 del 1.04.2021 , de Seremi de Vivienda y Urbanismo, para la Región de la Araucanía, en el Programa de Mejoramiento de Viviendas y Barrios, para su capítulo III, regulado por el DS N° 27 (V. y U.), de 2016.
