@@ -1,0 +1,1 @@
+Declárase desierto el concurso público, abierto y de amplia difusión, convocado con fecha 23 de agosto de 2020, por el Consejo de Alta Dirección Pública, para proveer el cargo de Subdirector/a Administración y Finanzas de Servicio de Vivienda y Urbanización, Región Metropolitana.
