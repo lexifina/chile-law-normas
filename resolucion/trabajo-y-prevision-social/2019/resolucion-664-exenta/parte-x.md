@@ -1,5 +1,0 @@
-1) Modifíquese parcialmente lo dispuesto en el numeral I, de la resolución exenta N° 153, de 31 de enero de 2018 , del Sr. Director del Trabajo de la época, en los términos siguientes:
-A. Déjase sin efecto sólo la facultad delegada de firmar en la Jefatura del Departamento de Atención de Usuarios o quien lo subrogue, respecto a las solicitudes sobre acceso a la información pública, realizadas vía web o a través de la Oficina de Partes de la Dirección Nacional, con motivo de la reestructuración del Departamento Jurídico y Fiscalía.
-B. Delégase la facultad de firmar en la Jefatura del Departamento Jurídico y Fiscalía o quien lo subrogue, y en la Jefatura de la Unidad de Fiscalía o quien lo subrogue, respecto a las solicitudes sobre acceso a la información pública, realizadas vía web o a través de la Oficina de Partes de la Dirección Nacional.
-2) Manténgase en todo lo demás, lo señalado en la resolución exenta N° 153 ya citada.
-3) La presente resolución exenta comenzará a regir desde su publicación.
