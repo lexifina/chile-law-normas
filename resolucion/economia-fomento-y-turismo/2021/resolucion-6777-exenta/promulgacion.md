@@ -1,0 +1,1 @@
+Anótese, publíquese en extracto en el Diario Oficial en lo relativo a las delegaciones efectuadas en la presente resolución y archívese.- Hugo Sánchez Ramírez, Superintendente de Insolvencia y Reemprendimiento.
