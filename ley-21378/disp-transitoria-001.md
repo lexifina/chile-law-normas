@@ -1,0 +1,1 @@
+Artículo primero.- La supervisión mediante monitoreo telemático a través de medios tecnológicos regulada en el literal b) del artículo 1° entrará en vigencia seis meses después de publicada la presente ley en el Diario Oficial.
