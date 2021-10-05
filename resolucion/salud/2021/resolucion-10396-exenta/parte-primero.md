@@ -1,0 +1,1 @@
+Primero: Declárese zona de riesgo sanitario, por la situación actual del sistema de alcantarillado, a la comuna de Curarrehue, atendido lo expuesto en los Vistos y Considerando de la presente resolución.
