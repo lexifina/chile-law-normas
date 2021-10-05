@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Enrique Paris Mancilla, Ministro de Salud.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.
+Transcribo para su conocimiento decreto afecto Nº 27 - 13 de julio de 2021.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Jorge Hübner Garretón, Jefe División Jurídica, Ministerio de Salud.
