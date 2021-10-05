@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Santiago Poniente.
+Orden de subrogación Nº 1, Gloria Cristina Espinosa López, RUN Nº 8.224.526-K a contar del 27 de enero de 2021, quien se desempeña como Técnico grado 10º de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Santiago Poniente.
+Orden de subrogación Nº 2, Miguel Ángel Vásquez Espinoza, RUN Nº 16.268.986-K a contar del 27 de enero de 2021, quien se desempeña como Profesional grado 10º de la planta de Profesionales en Servicio de Tesorerías.
