@@ -1,0 +1,3 @@
+1° Apruébase el procedimiento de toma de muestras para la realización de exámenes en Servicio Móvil apto para el procedimiento ambulancia placa patente N° JRXJ-92 de propiedad de la Sociedad Servicios de Seguridad Sur Limitada de la Región de Antofagasta.
+2° Estará a cargo del proceso de toma de muestras en la ambulancia, la médico doña Pamela Avendaño Arce, cédula nacional de identidad 15.696.638-3, y quien deberá velar por el cumplimiento de la normativa vigente pudiendo ser sucedidos o reemplazados por otro profesional, lo cual sólo podrá realizarse previa comunicación al Servicio, para los fines pertinentes.
+3° Publíquese la presente resolución en el Diario Oficial.
