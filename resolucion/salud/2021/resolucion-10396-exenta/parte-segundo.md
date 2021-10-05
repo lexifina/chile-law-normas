@@ -1,0 +1,1 @@
+Segundo: Déjase establecido que la Municipalidad de Curarrehue deberá implementar todas las medidas sanitarias de mitigación, conducentes a asegurar que la salud de la población de la comuna de Curarrehue no se vea afectada ante un eventual colapso y mal funcionamiento del sistema de alcantarillado por la situación sanitaria descrita precedentemente.
