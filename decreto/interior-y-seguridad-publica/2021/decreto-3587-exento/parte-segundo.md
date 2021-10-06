@@ -1,0 +1,1 @@
+Artículo segundo: Durante el día señalado en la región ya individualizada, se izará el Pabellón Nacional a media asta en las sedes del Poder Ejecutivo, Legislativo y Judicial, Oficinas y Reparticiones Públicas, unidades de las Fuerzas Armadas, Carabineros y Policía de Investigaciones de Chile.
