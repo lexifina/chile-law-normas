@@ -1,0 +1,1 @@
+1.- Acéptese, a contar del 13 de febrero de 2021, la renuncia a su cargo de Intendenta, grado 1-A EUR del escalafón del Servicio de Gobierno Interior, presentada por doña Rebeca del Rosario Cofré Calderón, RUN Nº 9.315.641-2.
