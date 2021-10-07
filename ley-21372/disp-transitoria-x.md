@@ -1,0 +1,1 @@
+Artículo transitorio.- El Ministerio de Salud dictará una norma técnica para la implementación de lo dispuesto en el inciso cuarto que se incorpora en el artículo 6º de la ley Nº 20.584, dentro del plazo de seis meses contado desde la publicación de esta ley.".
