@@ -1,0 +1,3 @@
+1° A contar de la fecha del presente acto administrativo, apruébese la Instrucción Técnica RGR N°06/2021, que establece el diseño y ejecución de instalaciones de sistemas de almacenamiento de energía a través de baterías en instalaciones eléctricas.
+2° La aplicación de la Instrucción Técnica RGR N°06/2021, señalada en el Resuelvo 1° de la presente resolución, comenzará a regir transcurridos seis meses desde su fecha de publicación en el Diario Oficial.
+3° La Instrucción Técnica indicada en el Resuelvo 1° precedente, se encontrará en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio web www.sec.cl, desde la fecha de publicación de la siguiente resolución.
