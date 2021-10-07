@@ -1,0 +1,14 @@
+1) Modifíquese la resolución exenta Nº 436, de fecha 23 de abril de 2019 , que informa criterios regionales para la aplicación del artículo Nº 55 del decreto con fuerza de ley 458 de 1975 , que aprueba la Ley General de Urbanismo y Construcciones, según se exponen a continuación los siguientes criterios modificados:
+Accesibilidad: Todo proyecto debe acceder a través de una calle o camino que corresponda a un Bien Nacional de Uso Público (BNUP) con las respectivas excepciones contempladas en la Ordenanza General de Urbanismo y Construcciones, las que deben estar debidamente acreditadas.
+Ahora bien, cuando se trate de proyectos de subdivisión emplazados al costado de las calles o caminos referidos en el párrafo anterior, solo se autorizará, en principio, un máximo de 4 lotes continuos que accedan de manera directa. Este número podría variar en consideración a su relación con los demás criterios de la presente resolución. No obstante lo anterior, se propiciará la materialización de loteos con vías de distribución y/o desaceleración necesarias para dar accesibilidad a los lotes. Estas vías deben cumplir al menos con las características de un pasaje.
+Localización: Todo proyecto debe mantener una distancia del límite urbano planificado, cuando exista, que evite desvirtuar e incidir negativamente en su desarrollo y crecimiento.
+No obstante lo anterior, a fin de evitar la colonización de territorios rurales con usos o actividades ajenas a la explotación agrícola, no se aceptará la instalación de proyectos aislados y/o desvinculados. Estarán exentos de cumplir con esta condición los proyectos correspondientes al uso de suelo Infraestructura.
+Compatibilidad de Uso: Para entender que un proyecto cuenta con compatibilidad de uso, deberá considerar de acuerdo a su naturaleza, en su operación o funcionamiento, evitar la generación de conflictos o efectos desfavorables con los usos y actividades existentes en su área de influencia.
+Además de lo anterior, y según corresponda a la actividad de que se trata, deberá respetar y armonizar con las condiciones propias de su entorno al menos en los siguientes puntos:
+. Red de transporte local y el sistema vial circundante.
+. Densificación habitacional o carga de ocupación pertinente.
+. Áreas de riesgo.
+. Áreas o fajas de protección.
+Factibilización: Todos los proyectos de conjunto habitacional deberán además ubicarse en las áreas de influencia de equipamientos de Salud y Educación compatibles con el proyecto, y a una distancia recorrible a pie a través de una calle o camino que corresponda a un Bien Nacional de Uso Público (BNUP), con las respectivas excepciones contempladas en la Ordenanza General de Urbanismo y Construcciones, las que deben estar debidamente acreditadas.
+2) En todo lo no modificado por este acto se mantiene la resolución exenta Nº 436 de fecha 23 de abril de 2019.
+3) Publíquese en el Diario Oficial.
