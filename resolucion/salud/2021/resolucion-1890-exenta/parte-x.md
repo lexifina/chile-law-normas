@@ -1,0 +1,3 @@
+1.- Establécese el listado de sujetos pasivos del Instituto de Salud Pública de Chile para los efectos de la ley Nº 20.730, que regula el Lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios, el que será el siguiente:
+2.- Déjase sin efecto, a contar de la fecha de su publicación, la resolución exenta Nº 203, de fecha 5 de febrero de 2021.
+3.- Publíquese la presente resolución en el sitio web del Instituto de Salud Pública de Chile (www.ispch.cl), de conformidad al artículo 9 de la ley Nº 20.730 y el artículo 7 de la ley Nº 20.285, sobre acceso a la información pública, ambas del Ministerio Secretaría General de la Presidencia.
