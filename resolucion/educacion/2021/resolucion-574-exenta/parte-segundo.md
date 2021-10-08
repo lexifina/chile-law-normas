@@ -1,0 +1,1 @@
+Segundo: Infórmese, por parte de la División de Información a la Comunidad de este Servicio, a los sostenedores de los 34 establecimientos educacionales reconocidos por el Estado, ya indicados, mediante correo electrónico.
