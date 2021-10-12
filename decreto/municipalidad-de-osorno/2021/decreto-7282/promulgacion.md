@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial por una sola vez, en dos avisos en semanas distintas en algún diario de mayor circulación de la comuna y en la página web Municipal (www.imo.cl), cúmplase y archívese.- Emeterio Carrillo Torres, Alcalde de Osorno.- Yamil Uarac Rojas, Secretario Municipal.
