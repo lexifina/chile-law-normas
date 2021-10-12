@@ -1,6 +1,6 @@
 # Resolución 64 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: APRUÉBASE LA NÓMINA DE PROYECTOS SELECCIONADOS DEL LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES DE PROYECTOS HABITACIONALES DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL, DS N° 19 (V. Y U.), DE 2016, EN TERRENOS DE PROPIEDAD DEL SERVIU METROPOLITANO, UBICADOS EN LA CIUDAD PARQUE BICENTENARIO, DE LA COMUNA DE CERRILLOS, DISPUESTO POR LA RESOLUCIÓN N° 1.058 EXENTA Y SUS MODIFICACIONES, DE FECHA 25 DE AGOSTO DE 2020, DE LA SECRETARÍA MINISTERIAL METROPOLITANA DE VIVIENDA Y URBANISMO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155253&idVersion=2021-03-08>
-- Date: 2021-03-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de marzo de 2021 (2021-03-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155253&idVersion=2021-10-12>
+- Date: 2021-10-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de octubre de 2021 (2021-10-12))
 - Text layer: html
 - Units: full text (no article headings found)
