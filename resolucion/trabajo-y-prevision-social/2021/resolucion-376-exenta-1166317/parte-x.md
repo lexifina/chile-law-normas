@@ -1,0 +1,1 @@
+Por resolución exenta N° 376, de 15 de septiembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N°940012130, del Centro de Atención Previsional Integral IPS San Fernando, abierta en la Oficina Principal del Banco Scotiabank Chile.-
