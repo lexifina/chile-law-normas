@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Elisa Loncon Antileo, Presidenta de la Convención Constitucional.- John Smok Kazazian, Secretario Provisional de la Convención Constitucional.
