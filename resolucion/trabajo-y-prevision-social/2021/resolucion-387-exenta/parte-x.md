@@ -1,0 +1,1 @@
+Por resolución exenta N° 387, de 24 de septiembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N° 2500136785, del Centro de Atención Previsional Integral IPS Antofagasta, abierta en el Banco del Estado de Chile.-
