@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.-Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Raúl Figueroa Salas, Ministro de Educación.- María Emilia Undurraga Marimón, Ministra de Agricultura.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Pilar Cecilia Trivelli Vega, Subsecretaria de Economía y Empresas de Menor Tamaño (S).
