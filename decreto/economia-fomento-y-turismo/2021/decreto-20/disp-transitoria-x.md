@@ -1,0 +1,2 @@
+Artículo transitorio.- Las normas de este reglamento que hagan referencia a los Intendentes Regionales se entenderán realizadas a los delegados presidenciales regionales, una vez que asuman los primeros gobernadores regionales electos.
+Las normas de este decreto que hagan referencia a los Gobernadores Provinciales se entenderán realizadas, una vez que asuman los primeros gobernadores regionales electos, a los delegados presidenciales provinciales.
