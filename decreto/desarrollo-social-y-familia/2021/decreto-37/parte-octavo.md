@@ -1,0 +1,1 @@
+Artículo octavo.- Notifíquese dentro del plazo de tres días hábiles una vez totalmente tramitado el presente acto administrativo a las personas individualizadas en el artículo tercero de este acto, para que manifiesten su voluntad en orden a participar en el Consejo que por este acto se crea.
