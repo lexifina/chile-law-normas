@@ -1,0 +1,2 @@
+1.- Formalízase la constitución del Consejo Asesor del Sistema Nacional de Museos, señalado en el artículo 32 de la ley Nº 21.045.
+2.- Déjase constancia que, de acuerdo a lo establecido en el artículo transitorio del decreto Supremo Nº 18, de 2020 del Ministerio de las Culturas, las Artes y el Patrimonio, existe un plazo de 180 días corridos desde la fecha señalada en el considerando décimo del presente acto administrativo, para la celebración de la primera sesión ordinaria del Consejo Asesor del Sistema Nacional de Museos,
