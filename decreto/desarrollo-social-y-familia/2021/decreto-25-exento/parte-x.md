@@ -1,0 +1,3 @@
+1° Identifíquese como cobertura anual del Subsistema Seguridades y Oportunidades durante el año 2021, la siguiente:
+2° Remítase copia digital del presente decreto al Gabinete de la Subsecretaría de Servicios Sociales, a la División de Promoción y Protección Social y a la División de Administración y Finanzas, ambas de la Subsecretaría de Servicios Sociales, a la Fiscalía del Ministerio de Desarrollo Social y Familia y copia impresa al Sr. Ministro de Hacienda, a la Dirección de Presupuesto y a la Oficina de Partes.
+3° Incorpórese por la Oficina de Partes copia digital del presente decreto en el sistema de gestión documental del Ministerio de Desarrollo Social y Familia denominado Socialdoc.
