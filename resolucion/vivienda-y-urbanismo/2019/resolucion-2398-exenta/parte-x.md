@@ -28,4 +28,3 @@ Postulación Comunidad de Copropietarios:
 5. Apruébanse las nóminas de postulantes correspondientes a los proyectos seleccionados, de acuerdo a las tablas que se adjuntan y se entenderán forman parte de la presente resolución.
 6. Impútese el monto total de 687.042,06 Unidades de Fomento asignados en esta resolución, a los recursos autorizados a la Región Metropolitana, para el Programa de Protección del Patrimonio Familiar del año 2019, para Condominios Sociales.
 7. Publíquese un extracto de la presente resolución en el Diario Oficial, por parte de la Seremi Regional y, de acuerdo a lo establecido en el DS 255, Serviu deberá publicar en al menos un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes y proyectos beneficiados, de acuerdo al resuelvo Nº 5 de la presente resolución.
-RHDNFD
