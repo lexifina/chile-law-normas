@@ -1,0 +1,1 @@
+I.- Cúmplase el acuerdo de la sesión extraordinaria de Consejo de fecha 8 de octubre de 2021, por el que se aprobó el Reglamento de la Franja Electoral de la Elección Presidencial y Parlamentaria del año 2021, y cuyo tenor literal es el siguiente: Reglamento de la Franja Electoral de la Elección Presidencial y Parlamentaria del año 2021
