@@ -1,0 +1,1 @@
+Agrégase como punto aduanero habilitado permanente en el artículo tercero, letra D., del decreto supremo Nº 1.230, de 1989, del Ministerio de Hacienda , el siguiente número 25. nuevo, del siguiente tenor:
