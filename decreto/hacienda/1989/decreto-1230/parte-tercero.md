@@ -1,139 +1,203 @@
 Artículo tercero.- Habilítanse los puntos que se indican, en forma permanente, temporal u ocasional, sujetos a la jurisdicción de las aduanas que se señalan y determínanse las operaciones aduaneras que se podrán realizar ante ellos:
 A. SUJETOS A LA JURISDICCION DE LA ADUANA DE ARICA:
-Punto Habilitado Habilitación Operaciones aduaneras
-1.Puerto de Arica Permanente Paso de personas y
-todo tipo de opera-
-ciones aduaneras.
-2.Aeropuerto Permanente Paso de personas y
-Internacional todo tipo de opera-
-Chacalluta ciones aduaneras.
-3.Estación Permanente Paso de personas y
-Ferrocarril todo tipo de opera-
-Arica-Tacna ciones aduaneras.
-4.Estación Permanente Paso de personas y
-Ferrocarril todo tipo de opera-
-Arica-La Paz ciones aduaneras.
-5.Paso Visviri Permanente Paso de personas y
-17º35'S todo tipo de opera-
-69º28'W ciones aduaneras.
-6.Paso Portezuelo Permanente Paso de personas y
-de Tambo Quemado todo tipo de opera-
-18º16'S ciones aduaneras
-69º04'W
-7.Paso Concordia Permanente Paso de personas y
-18º18'S todo tipo de opera-
-70º19'W ciones aduaneras.
-8.Paso Laguna Permanente Paso de funcio-
-Blanca/El Ayro nario, técnicos y
-17º39'23"S trabajadores así
-69º40'34"W como vehículos,
-maquinarias,
-herramientas,
-insumos y mate-
-riales provenientes
-del Perú, desti-
-nados a los traba-
-jos de manteni-
-miento, reparación,
-limpieza, modifi-
-cación y ampliación
-de los canales del
-Uchusuma y del
-Mauri.
-9.Paso Huaylillas Permanente Paso de funcio-
-Norte nario, técnicos y
-17º45'48"S trabajadores así
-69º48'26"W como vehículos,
-maquinarias, herra-
-mientas, insumos y
-materiales prove-
-nientes del Perú,
-destinados a los
-trabajos de
-mantenimiento,
-reparación,
-limpieza, modifi-
-cación y ampliación
-de los canales del
-Uchusuma y del
-Mauri.
-B. SUJETOS A LA JURISDICCION DE LA ADUANA IQUIQUE:
-Punto Habilitado Habilitación Operaciones aduaneras
-1.Paso Cerrito Permanente Paso de personas y
-Prieto (Colchane) todo tipo de opera-
-19º16'S ciones aduaneras.
-68º37'W
-2.Paso Apacheta de Permanente Paso de personas.
-Irpa o Cancosa
-19º50'S
-68º35'W
-3.Puerto de Iquique Permanente Paso de personas y
-todo tipo de opera-
-ciones aduaneras.
-4.Aeropuerto Permanente Paso de personas y
-Internacional todo tipo de opera-
-Diego Aracena ciones aduaneras.
-5.Caleta Patillos Ocasional Paso de personas y
+Punto Habilitado Habilitación Operaciones
+aduaneras
+1.Puerto de Arica Permanente Paso de
+personas y
 todo tipo de
 operaciones
 aduaneras.
-6.Desembocadura Permanente Paso de personas
-Río Loa y todo tipo
-de operaciones
-aduaneras.
-7.Quillagua Permanente Paso de personas
-y todo tipo de
+2.Aeropuerto Permanente Paso de
+Internacional personas y
+Chacalluta todo tipo de
 operaciones
 aduaneras.
-8.Puerto Patache Permanente Paso de personas
-y todo tipo
+3.Estación Permanente Paso de
+Ferrocarril personas y
+Arica-Tacna todo tipo de
+operaciones
+aduaneras.
+4.Estación Permanente Paso de
+Ferrocarril personas y
+Arica-La Paz todo tipo de
+operaciones
+aduaneras.
+5.Paso Visviri Permanente Paso de
+17º35'S personas y
+69º28'W todo tipo de
+operaciones
+aduaneras.
+6.Paso Portezuelo Permanente Paso de
+de Tambo personas y
+Quemado todo tipo de
+18º16'S operaciones
+69º04'W aduaneras
+7.Paso Concordia Permanente Paso de
+18º18'S personas y
+70º19'W odo tipo de
+operaciones
+aduaneras.
+8.Paso Laguna Permanente Paso de
+Blanca/El Ayro funcionario,
+17º39'23"S técnicos y
+69º40'34"W trabajadores
+así como
+vehículos,
+maquinarias,
+herramientas,
+insumos y
+materiales
+provenientes
+del Perú,
+destinados a
+los trabajos
+de manteni-
+miento,
+reparación,
+limpieza,
+modificación
+y ampliación
+de los
+canales del
+Uchusuma y
+del Mauri.
+9.Paso Permanente Paso de
+Huaylillas funcionario,
+Norte técnicos y
+17º45'48"S trabajadores
+69º48'26"W así como
+vehículos,
+maquinarias,
+herramientas,
+insumos y
+materiales
+provenientes
+del Perú,
+destinados
+a los
+trabajos de
+mantenimiento
+reparación,
+limpieza,
+modificación
+y ampliación
+de los
+canales
+del Uchusuma
+y del Mauri.
+B. SUJETOS A LA JURISDICCION DE LA ADUANA IQUIQUE:
+Punto Habilitación Operaciones
+Habilitado aduaneras
+1.Paso Cerrito Permanente Paso de
+Prieto personas y
+(Colchane) todo tipo de
+19º16'S operaciones
+68º37'W aduaneras.
+2.Paso Permanente Paso de
+Apacheta de personas.
+Irpa o
+Cancosa
+19º50'S
+68º35'W
+3.Puerto de Permanente Paso de
+Iquique personas y
+todo tipo de
+operaciones
+aduaneras.
+4.Aeropuerto Permanente Paso de
+Internacional personas y
+Diego todo tipo de
+Aracena operaciones
+aduaneras.
+5.Caleta Ocasional Paso de
+Patillos personas y
+todo tipo de
+operaciones
+aduaneras.
+6.Desembocadura Permanente Paso de
+Río Loa personas y
+todo tipo de
+operaciones
+aduaneras.
+7.Quillagua Permanente Paso de
+personas y
+todo tipo de
+operaciones
+aduaneras.
+8.Puerto Permanente Paso de
+Patache personas y
+todo tipo
 operaciones
 aduaneras.
 C. SUJETOS A LA JURISDICCION DE LA ADUANA DE TOCOPILLA:
-Punto Habilitado Habilitación Operaciones aduaneras
-1.Puerto de Permanente Paso de personas y
-Tocopilla todo tipo de opera-
-ciones aduaneras.
+Punto Habilitación Operaciones
+Habilitado aduaneras
+1.Puerto de Permanente Paso de
+Tocopilla personas y
+todo tipo de
+operaciones
+aduaneras.
 D. SUJETOS A LA JURISDICCION DE LA ADUANA DE ANTOFAGASTA:
-Punto Habilitado Habilitación Operaciones aduaneras
-1.Paso Abra de Napa Permanente Paso de personas y
-20º30'S operaciones de impor-
-68º35'W tación de azufre,
-exportación y
-admisión y salida
-temporal de vehícu-
-los, controladas en
-punto Ollagüe.
-2.Paso Salar Permanente Paso de personas y
-de Ollagüe todo tipo de opera-
-21º12'S ciones aduaneras,
-68º13'W controladas en
-punto Ollagüe.
-3.Ollagüe Permanente Paso de personas y
-todo tipo de opera-
-ciones aduaneras.
-4.Aeródromo El Loa Ocasional Paso de personas y
-(Calama) todo tipo de opera-
-ciones aduaneras.
-5.Caleta de Michilla Ocasional Paso de personas y
+Punto Habilitación Operaciones
+Habilitado aduaneras
+1.Paso Abra Permanente Paso de
+de Napa personas y
+20º30'S operaciones de
+68º35'W importación
+de azufre,
+exportación
+y admisión
+y salida
+temporal de
+vehículos,
+controladas
+en punto
+Ollagüe.
+2.Paso Salar Permanente Paso de
+de Ollagüe personas y
+21º12'S todo tipo de
+68º13'W operaciones
+aduaneras,
+controladas
+en punto
+Ollagüe.
+3.Ollagüe Permanente Paso de
+personas y
+todo tipo de
+operaciones
+aduaneras.
+4.Aeródromo Ocasional Paso de
+El Loa personas y
+(Calama) todo tipo de
+operaciones
+aduaneras.
+5.Caleta de Ocasional Paso de
+Michilla personas y
 operaciones de
-importación de ácido
-sulfúrico, exporta-
-ción y rancho de
+importación
+de ácido
+sulfúrico,
+exportación
+y rancho de
 naves.
-6.Paso Portezuelo Permanente Paso de personas y
-del Cajón todo tipo de opera-
-22º53'S ciones aduaneras,
-67º48'W controladas en
-punto San Pedro de
-Atacama.
-7.San Pedro Ocasional Paso de personas y
-de Atacama todo tipo de opera-
-ciones aduaneras.
+6.Paso Permanente Paso de
+Portezuelo personas y
+del Cajón todo tipo de
+22º53'S operaciones
+67º48'W aduaneras,
+controladas
+en punto
+San Pedro
+de Atacama.
+7.San Pedro Ocasional Paso de
+de Atacama personas y
+todo tipo de
+operaciones
+aduaneras.
 8. Puerto de Permanente Paso de personas y
 Mejillones todo tipo de opera-
 ciones aduaneras.
-9.Aeropuerto Permanente Paso de personas y
+9. Aeropuerto Permanente Paso de personas y
 Internacional todo tipo de opera-
 Cerro Moreno ciones aduaneras.
 10.Puerto de Permanente Paso de personas y
@@ -159,15 +223,15 @@ energía eléctrica.
 14.Paso Socompa Permanente Paso de personas y
 24º27'S todo tipo de opera-
 68º17'W ciones aduaneras.
-15.Caleta Coloso Permanente Paso de personas y
-todo tipo de opera-
+15.Caleta Permanente Paso de personas y
+Coloso todo tipo de opera-
 ciones aduaneras.
 16.Sector Norte Permanente Paso de personas e
-importación,
-exportación
-Paso Jama Norte y tránsito de
-23º13'S graneles líquidos y
-67º03'w gaseosos
+Paso Jama Norte importación,
+23º13'S exportación
+67º03'w y tránsito de
+graneles líquidos y
+gaseosos
 17.Sector Sur Permanente Paso de personas e
 Paso Jama Sur importación,
 23º13'S exportación y
@@ -177,9 +241,10 @@ líquidos y
 gaseosos
 18.Terminal
 marítimo
-GNL Mejillones Permanente Paso de tripulantes,
-23°03' S, importación y
-70°22' W exportación de
+GNL Mejillones Permanente Paso de
+23°03' S, tripulantes,
+70°22' W importación y
+exportación de
 graneles líquidos y
 gaseosos,
 transporte,
@@ -205,9 +270,10 @@ operaciones
 aduaneras.
 21.Muelle Terquim Permanente Paso de personas,
 S.A., ubicado en exportación e
-la bahía de importación de graneles
-Mejillones. líquidos, rancho de
-naves y todo
+la bahía de importación de
+Mejillones. graneles
+líquidos, rancho
+de naves y todo
 tipo de operaciones
 aduaneras.
 22.Muelle Interacid Permanente Paso de personas,
@@ -216,19 +282,25 @@ S.A.
 e importación de graneles
 líquidos, rancho
 de naves y
-todo tipo de operaciones
+todo tipo de
+operaciones
 aduaneras.
 23. Puerto Andino Personas, tripulantes,
 23º 05' 4.16" S Permanente importaciones
-70º 24' 26.86" W y exportaciones de
-graneles,
-transporte, rancho de
-naves y traslado de
-desperdicios.
+70º 24' 26.86" W y exportaciones
+de graneles,
+transporte, rancho
+de naves y traslado
+de desperdicios.
 24. Complejo Permanente Paso de personas,
 Portuario y todo tipo de
 Mejillones operaciones
 aduaneras.
+25. Terminal Permanente Operaciones
+Marítimo aduaneras de
+Enaex importación de
+graneles
+líquidos.
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y
@@ -541,13 +613,15 @@ naves.
 71º07'06" exportación y
 tránsito de graneles
 líquidos y gaseosos.
-24. Paso de Reigolil Temporal Paso de Personas
-39°07' S (Rogativas Indígenas)
-71°25' W"
-25. Aeródromo La Permanente Paso de
-Araucanía personas y
-38º55'33.24" S todo tipo de
-72º39'05.73" W operaciones
+24. Paso de Temporal Paso de
+Reigolil Personas
+39°07' S (Rogativas
+71°25' W" Indígenas)
+25. Aeródromo Permanente Paso de
+La Araucanía personas
+38º55'33.24" S y todo
+72º39'05.73" W tipo de
+operaciones
 aduaneras
 26. Puerto Permanente Operaciones
 Industrial de importación
