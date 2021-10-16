@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en Departamento de Operaciones Habitacionales del Servicio de Vivienda y Urbanización Región de la Araucanía, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de abril de 2021.
