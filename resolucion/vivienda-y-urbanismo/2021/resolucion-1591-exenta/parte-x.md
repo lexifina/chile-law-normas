@@ -1,0 +1,1 @@
+1.- Declárese desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento de Contabilidad del Servicio de Vivienda y Urbanización de la Región Metropolitana, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de agosto de 2020.
