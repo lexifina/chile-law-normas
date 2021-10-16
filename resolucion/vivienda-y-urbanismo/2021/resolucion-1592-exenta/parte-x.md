@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso Interno para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento Provincial de Calama dependiente del Servicio de Vivienda y Urbanización de la Región de Antofagasta, cuya convocatoria se publicó en el Diario Oficial el 2 de agosto de 2021.
