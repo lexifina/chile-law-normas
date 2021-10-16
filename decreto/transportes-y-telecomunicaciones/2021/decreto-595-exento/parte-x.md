@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, a la empresa Patricio Melo Tecnologías de la Información y Redes Computacionales E.I.R.L., RUT Nº 76.113.876-6, con domicilio en Avenida Goycolea Nº 0560, comuna de La Cisterna, Región Metropolitana de Santiago, en el sentido de modificar la concesión de Servicio Público de Transmisión de Datos, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Eliminar el centro emisor y los siguientes puntos FTTH aprobados mediante decreto exento N° 587, de 2020:
+2. Eliminar de la zona de servicio la comuna de Olmué, Región de Valparaíso.
+3. Modificar los plazos de inicio y término de obras e inicio de servicio, según se indican a continuación:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento Nº 587, de 2020, del Ministerio de Transportes y Telecomunicaciones .
+4. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
