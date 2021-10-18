@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado debe entenderse plenamente vigente el decreto supremo Nº 19, de 2016, del Ministerio del Deporte, que deroga decreto Nº 46, de 2001, del Ministerio Secretaría General de Gobierno y aprueba nuevo reglamento del Fondo Nacional para el Fomento del Deporte.
