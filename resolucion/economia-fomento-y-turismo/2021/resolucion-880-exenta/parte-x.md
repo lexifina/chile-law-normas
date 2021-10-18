@@ -1,2 +1,0 @@
-Por resolución exenta Nº 880, de 25 de marzo de 2021, de esta Subsecretaría, la cuota de imprevistos, autorizada a la Isla Santa María mediante resolución exenta Nº 694 de 2021 , ascendente a 403 toneladas de sardina común, será asignada a la embarcación artesanal Vivicita I, RPA Nº 969106, durante la temporada 2021.
-El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
