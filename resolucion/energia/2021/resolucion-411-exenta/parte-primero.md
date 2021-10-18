@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la modificación de la norma técnica para programación de la operación de unidades que utilicen gas natural regasificado, cuyos textos se adjuntan a la presente resolución y forman parte integrante de la misma.
