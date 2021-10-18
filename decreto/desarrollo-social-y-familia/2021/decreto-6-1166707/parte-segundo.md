@@ -1,0 +1,1 @@
+Segundo.- Déjase constancia que tanto los Planes como los Programas aprobados por el artículo Primero, cuentan con financiamiento, en los términos dispuestos por la letra d) del artículo 6º de la ley Nº 20.670 , el cual emana de la ley Nº 21.192 de Presupuestos para el Sector Público correspondiente al año 2020.
