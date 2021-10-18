@@ -1,0 +1,1 @@
+Artículo segundo: La modificación de la norma técnica para programación de la operación de unidades que utilicen gas natural regasificado iniciará su vigencia a partir de la publicación de la presente resolución en el Diario Oficial, sin perjuicio de lo señalado en las disposiciones transitorias de esta.

@@ -1,0 +1,1 @@
+Artículo tercero: Deróguese, a partir de la entrada en vigor de la norma a la que se refiere la presente resolución, la Resolución Exenta CNE N° 376, de 21 de junio de 2019 , que dicta la Norma Técnica para Programación de la Operación de Unidades que utilicen Gas Natural Regasificado, publicada en el Diario Oficial el 28 de junio de 2019.
