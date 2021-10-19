@@ -1,0 +1,1 @@
+Segundo: Déjase Establecido que la Municipalidad de Temuco deberá adoptar las medidas necesarias para disponer de los residuos sólidos domiciliarios en algún lugar habilitado para tal efecto y que asegure condiciones mínimas para que tal disposición no genere un riesgo sanitario que ponga en peligro la salud de la población.
