@@ -1,0 +1,5 @@
+1.- Autorízase, la modificación del Arsenal Farmacológico para los Establecimientos de la Atención Primaria de Salud de la jurisdicción del Servicio de Salud del Reloncaví.
+2.- Apruébase, los fármacos que se señalan en el Arsenal Farmacológico para los Establecimientos de Salud de la Atención Primaria de Salud, año 2021-2023 perteneciente a la jurisdicción del Servicio de Salud del Reloncaví y que a continuación se señalan:
+ARSENAL FARMACOLÓGICO CENTROS DE SALUD ATENCIÓN PRIMARIA Y HOSPITALES DE BAJA COMPLEJIDAD 2021 - 2023 SSDR
+3.- Manténgase, en forma permanente el abastecimiento del listado de fármacos de carácter obligatorio, contemplados en este Arsenal Farmacológico.
+4.- Notifíquese, la presente resolución a D. Jorge Tagle Ruiz, RUN N° 12.534.405-4, Representante Legal y Director del Servicio de Salud del Reloncaví, RUT N° 61.607.700-7, y/o al Coordinador de Farmacia del Servicio de Salud del Reloncaví, por personal de la Oficina Central de la Secretaría Regional Ministerial de Salud, Región de Los Lagos.
