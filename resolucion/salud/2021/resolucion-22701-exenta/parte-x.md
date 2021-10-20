@@ -1,0 +1,4 @@
+1.- Autorízase, la modificación del Arsenal Farmacológico para los Establecimientos de la Atención Primaria de Salud de la jurisdicción del Servicio de Salud Chiloé.
+2.- Apruébase, los fármacos que se señalan en el Arsenal Farmacológico para los establecimientos de Salud de la Atención Primaria de Salud y Hospitales de baja complejidad, año 2021-2023 perteneciente a la jurisdicción del Servicio de Salud Chiloé y que a continuación se señalan:
+3.- Manténgase, en forma permanente el abastecimiento del listado de fármacos de carácter obligatorio, contemplados en este Arsenal Farmacológico.
+4.- Notifíquese, la presente resolución a D. José Cárdenas Burce, Representante Legal y Director del Servicio de Salud Chiloé, RUT Nº 61.979.210-6, y/o al Coordinador de Farmacia del Servicio de Salud de Chiloé, por personal de la Oficina Provincial Chiloé de la Secretaría Regional Ministerial de Salud Región de Los Lagos.
