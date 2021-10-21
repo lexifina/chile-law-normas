@@ -1,0 +1,13 @@
+LLAMA A POSTULACIÓN REGIONAL PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS DE LA REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA; Y FIJA EL MONTO DE RECURSOS DISPONIBLE
+Núm. 259 exenta.- Punta Arenas, 14 de octubre de 2021.
+Vistos:
+1. El DS Nº 255, de 2006 (V. y U.) , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su Artículo 6 bis, sobre Acondicionamiento Térmico de las Viviendas y su Artículo 13, sobre los Llamados a Postulación;
+2. La circular Nº 1 (V. y U.), de fecha 25 de enero de 2021, del Sr. Subsecretario de Vivienda y Urbanismo, que distribuye regionalmente el Programa Habitacional del año 2021;
+3. La resolución exenta Nº 68 (V. y U.), de fecha 22 de enero de 2021, y su modificación, que autoriza llamados a postulación para subsidios habitacionales en sistemas y programas habitacionales que indica;
+4. La resolución exenta Nº 1.570, del Sr. Ministro de Vivienda y Urbanismo (S), de fecha 7 de octubre de 2021, que autoriza efectuar llamados extraordinarios para la Región de Magallanes y de la Antártica Chilena, del Programa de Protección del Patrimonio Familiar, en su Título II, Mejoramiento de la Vivienda para el acondicionamiento térmico, año 2021, asignándole a la Región de Magallanes y de la Antártica Chilena 20.000 Unidades de Fomento;
+5. El DS Nº 397 (V. y U.), de 1976, Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; y
+Considerando:
+1. La necesidad de dar continuidad a los llamados especiales regionales del Programa de Protección del Patrimonio Familiar regido por el DS 255 (V. y U.) de 2006, para el otorgamiento de subsidios de Acondicionamiento Térmico de Viviendas efectuados los años anteriores en la Región de Magallanes y de la Antártica Chilena.
+2. La necesidad de atender a las familias que requieren acondicionar térmicamente sus viviendas para lograr el estándar de transmitancia térmica definida en el Artículo 4.1.10 de la Ordenanza General de Urbanismo y Construcciones acorde a las condiciones climáticas de su emplazamiento, e incorporar el componente habitacional en el mejoramiento de las viviendas ubicadas al interior de los polígonos trabajados por el Programa de Recuperación de Barrios.
+3. Que se hace necesario regionalizar los valores de los subsidios debido a las características propias de la región, de manera de permitir el aumento en la cobertura de beneficios a la población magallánica, especialmente, a aquellos sectores más vulnerables compuestos por adultos mayores y personas en situación de discapacidad, dicto la siguiente
+Resolución:
