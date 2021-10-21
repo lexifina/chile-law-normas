@@ -1,0 +1,1 @@
+"Artículo único.- Reemplázase, en el inciso primero del artículo 66 bis del Código del Trabajo , la frase inicial "Las trabajadoras mayores de cuarenta años de edad y los trabajadores mayores de cincuenta", por la siguiente: "Las trabajadoras y los trabajadores".".
