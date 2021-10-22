@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de Oficial, a doña Carmen Cereceda Bianchi, ciudadana chilena residente en México, en reconocimiento a su brillante trayectoria profesional reconocida a nivel nacional e internacional.
