@@ -1,0 +1,1 @@
+Cuarto: Comuníquese la presente resolución por parte de la División de Información a la Comunidad de este Servicio, a la comunidad educativa en su conjunto, por los canales que tenga a disposición la Agencia, tales como página web y/u otros, y mediante correo electrónico a los sostenedores de los establecimientos educacionales reconocidos por el Estado.
