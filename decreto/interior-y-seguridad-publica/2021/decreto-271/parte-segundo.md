@@ -1,0 +1,1 @@
+Artículo segundo: El costo y la responsabilidad por el transporte aéreo necesario para los traslados de las especies que se refieren en el artículo que antecede serán asumidos por la República del Paraguay.
