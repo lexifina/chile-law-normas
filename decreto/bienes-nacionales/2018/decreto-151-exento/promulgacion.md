@@ -1,2 +1,0 @@
-Anótese, comuníquese, archívese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Felipe Ward Edwards, Ministro de Bienes Nacionales.- José Ramón Valente Vias, Ministro de Economía, Fomento y Turismo.- Marcela Cubillos Sigall, Ministra del Medio Ambiente.
-Lo que transcribo a Ud. para su conocimiento.- Salud Ud., Alejandra Bravo Hidalgo, Subsecretaria de Bienes Nacionales.
