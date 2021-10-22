@@ -1,0 +1,1 @@
+Artículo décimo tercero: En todo lo no regulado en el presente acto en relación al funcionamiento de la Comisión, esta estará facultada para fijar normas al respecto. Dichas normas se fijarán mediante acuerdo, el que se adoptará según lo dispuesto en el inciso tercero del artículo sexto, y quedarán consignadas en el acta de la sesión respectiva.
