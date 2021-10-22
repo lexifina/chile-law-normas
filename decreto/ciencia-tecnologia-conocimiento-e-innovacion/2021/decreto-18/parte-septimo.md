@@ -1,0 +1,1 @@
+Artículo séptimo. Asimismo, podrán participar en las sesiones de la Comisión, con derecho a voz, otros especialistas y expertos de las mismas u otras disciplinas representantes de otras instancias de asesoría colaborativa; así como funcionarios pertenecientes a otros órganos de la Administración del Estado que, a juicio de la Comisión, sea aconsejable escuchar.
