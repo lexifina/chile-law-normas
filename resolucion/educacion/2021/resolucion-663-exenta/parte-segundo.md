@@ -1,0 +1,1 @@
+Segundo: Defínase mediante resolución fundada de la Agencia de Calidad de la Educación un procedimiento específico para determinar los establecimientos educacionales que se incluyan el Plan de Visitas Evaluativas establecido en la ley N° 20.529.
