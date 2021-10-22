@@ -1,0 +1,1 @@
+Publíquese la presente resolución en el Diario Oficial y en Transparencia Activa Agencia de Calidad de la Educación del Portal Transparencia.- Daniel Rodríguez Morales, Secretario Ejecutivo, Agencia de Calidad de la Educación.
