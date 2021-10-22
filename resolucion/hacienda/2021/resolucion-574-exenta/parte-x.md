@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Valparaíso.
+Orden de subrogación Nº 1, Pedro Ricardo José Gajardo Reyes, RUN Nº 9.097.391-6, a contar del 8 de septiembre de 2021, quien se desempeña como Jefe de Sección grado 7º de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Valparaíso.
+Orden de subrogación Nº 2, Patricia Mabel Cavieses Pizarro, RUN Nº 10.485.114-2, a contar del 8 de septiembre de 2021, quien se desempeña como Profesional grado 9º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Regional Tesorero, de Servicio de Tesorerías, Tesorería Regional de Valparaíso.
+Orden de subrogación Nº 3, Rodolfo Andrés Valdebenito Valdebenito, RUN Nº 12.954.764-2, a contar del 8 de septiembre de 2021, quien se desempeña como Profesional grado 11º de la planta de Profesionales en Servicio de Tesorerías.
