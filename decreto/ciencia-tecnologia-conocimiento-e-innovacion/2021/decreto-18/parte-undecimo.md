@@ -1,0 +1,2 @@
+Artículo undécimo. El Presidente podrá convocar a sesiones extraordinarias, si lo estima necesario. Asimismo, se podrá convocar a sesiones extraordinarias, si así lo acuerda por mayoría absoluta la Comisión en una sesión ordinaria o si lo solicitan por escrito al menos dos de sus miembros.
+En las citaciones a sesiones extraordinarias consignarán las materias a tratar, la fecha y hora de la sesión. La citación deberá notificarse con al menos dos días hábiles de anticipación a su celebración.
