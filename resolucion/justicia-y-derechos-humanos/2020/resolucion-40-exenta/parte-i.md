@@ -1,0 +1,2 @@
+I. Apruébase como establecimiento apto técnicamente para el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemia, según lo dispuesto en los términos contenidos en las letras a y b, en virtud de las instrucciones y Normativa Técnica del Servicio Médico Legal, contenidas en la resolución exenta Nº 856/2018, al:
+Centro de Salud Familiar (Cesfam) El Tabo, ubicado en Av. San Marcos Nº 729, comuna de El Tabo, Región de Valparaíso, siendo responsables del proceso los médicos y enfermeros de turno.
