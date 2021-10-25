@@ -1,4 +1,4 @@
-I. Agréguese en el resuelvo Nº 2) de la Res. Ex. Nº 276 de fecha 31 de marzo de 2021 , los siguientes plazos correspondientes a la segunda selección de proyectos:
+I. Agréguese en el resuelvo Nº 2) de la Res. Ex. Nº 276 de fecha 31 de marzo de 2021, los siguientes plazos correspondientes a la segunda selección de proyectos:
 Segunda selección:
 II. Agréguese en el resuelvo Nº 20 de la Res. Ex. Nº 276, de fecha 31 de marzo de 2021, el siguiente cuadro correspondiente a la segunda selección:
 Segunda Selección:
