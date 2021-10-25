@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que irrogue la aplicación de esta ley durante el primer año presupuestario de su vigencia, se financiará con cargo a la Partida Presupuestaria del Ministerio de Educación.".
