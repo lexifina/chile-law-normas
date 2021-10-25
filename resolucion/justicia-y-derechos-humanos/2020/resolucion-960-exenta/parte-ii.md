@@ -1,0 +1,1 @@
+II. Convalídese aquellas muestras recibidas por el Servicio Médico Legal de Puerto Montt entre los días 29 de enero de 2020 y 9 de marzo de 2020, ambos días inclusive, según lo informado por la Unidad de Laboratorio en informe de visita de inspección, de fecha 9 de marzo de 2020.
