@@ -1,0 +1,9 @@
+PROMULGA EL ACUERDO CON LA SECRETARÍA DE LA CONVENCIÓN MARCO DE LAS NACIONES UNIDAS SOBRE EL CAMBIO CLIMÁTICO, EL PROTOCOLO DE KIOTO Y EL ACUERDO DE PARÍS EN RELACIÓN CON EL VIGESIMOQUINTO PERÍODO DE SESIONES DE LA CONFERENCIA DE LAS PARTES EN LA CONVENCIÓN MARCO DE LAS NACIONES UNIDAS SOBRE EL CAMBIO CLIMÁTICO, EL DECIMOQUINTO PERÍODO DE SESIONES DE LA CONFERENCIA DE LAS PARTES QUE ACTÚA COMO REUNIÓN DE LAS PARTES EN EL PROTOCOLO DE KIOTO, EL SEGUNDO PERÍODO DE SESIONES DE LA CONFERENCIA DE LAS PARTES QUE ACTÚA COMO REUNIÓN DE LAS PARTES EN EL ACUERDO DE PARÍS Y LAS SESIONES DE LOS ÓRGANOS SUBSIDIARIOS
+Núm. 175.- Santiago, 25 de octubre de 2019.
+Vistos:
+Los Artículos 32, N° 15, y 54, N° 1), incisos primero y cuarto, de la Constitución Política de la República, y la Ley N° 21.157.
+Considerando:
+Que con fecha 25 de junio de 2019 fue suscrito, en Bonn, Alemania, el Acuerdo entre el Gobierno de la República de Chile y la Secretaría de la Convención Marco de las Naciones Unidas sobre el Cambio Climático, el Protocolo de Kioto y el Acuerdo de París en relación con el Vigesimoquinto Período de Sesiones de la Conferencia de las Partes en la Convención Marco de las Naciones Unidas sobre el Cambio Climático, el Decimoquinto Período de Sesiones de la Conferencia de las Partes que actúa corno Reunión de las Partes en el Protocolo de Kioto, el Segundo Período de Sesiones de la Conferencia de las Partes que actúa como Reunión de las Partes en el Acuerdo de París y las Sesiones de los Órganos Subsidiarios.
+Que dicho Acuerdo fue aprobado por el Congreso Nacional, según consta en el Oficio N° 15.067, de 10 de octubre de 2019, de la Honorable Cámara de Diputados.
+Que se dio cumplimiento a lo dispuesto en el Artículo 16 del aludido Acuerdo y, en consecuencia, este entró en vigor internacional el 17 de octubre de 2019.
+Decreto:
