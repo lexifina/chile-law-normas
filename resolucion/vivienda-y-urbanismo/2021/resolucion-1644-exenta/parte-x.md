@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 1.054 (V. y U.), de 2021 , en el sentido de reemplazar en el resuelvo 1, las fechas: "22 de julio, 31 de agosto y 30 de noviembre" por las siguientes: "22 de julio, 31 de agosto, 28 de octubre y 30 de noviembre".
+2. Establécese que la resolución exenta Nº 1.054 (V. y U.), de 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
