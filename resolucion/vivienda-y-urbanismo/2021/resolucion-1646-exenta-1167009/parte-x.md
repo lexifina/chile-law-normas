@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 325 (V. y U.) de 2021 , incorporando el siguiente párrafo a continuación del cuadro inserto en el resuelvo 15.:
+"Establécese que para el financiamiento de los proyectos de la Región Metropolitana que participen del presente llamado, el monto de subsidio base será de 560 Unidades de Fomento, monto total al que no se aplicará el factor multiplicador definido en la resolución exenta Nº 1.874 (V. y U.), de 2015.".
+2. Establécese que la resolución exenta Nº 325 (V. y U.), de 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
