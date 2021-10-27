@@ -1,0 +1,6 @@
+APRUEBA EL NUEVO REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO NACIONAL DE LA MUJER Y LA EQUIDAD DE GÉNERO Y DEROGA EL REGLAMENTO CUYO TEXTO FUE APROBADO POR EL DECRETO SUPREMO Nº 129, DE 1995, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 77 exento.- Santiago, 18 de mayo de 2021.
+Visto:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764; en el artículo 24 de la ley Nº 16.395; en el artículo único de la ley Nº 17.538 ; en el decreto supremo Nº 28, de 1994, y el decreto supremo Nº 129, de 1995, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; la resolución Nº 7, de 26 de marzo de 2019, de la Contraloría General de la República; la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile; el decreto supremo Nº 87, de 2021 del Ministerio del Interior y Seguridad Pública, que nombra al Sr. Ministro del Trabajo y Previsión Social; el decreto supremo Nº 263, de 2020, del Ministerio del Interior y Seguridad Pública, que nombra a la Sra. Ministra de la Mujer y la Equidad de Género.
+Decreto:
+Derógase el Reglamento contenido en el decreto supremo Nº 129, de 1995, del Ministerio del Trabajo y Previsión Social y, apruébase el nuevo Reglamento del Servicio de Bienestar del Servicio Nacional de la Mujer y la Equidad de Género, cuyo texto es el siguiente:
