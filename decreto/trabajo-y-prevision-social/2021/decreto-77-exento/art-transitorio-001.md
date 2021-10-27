@@ -1,0 +1,1 @@
+Artículo 1.- Las y los miembros del Consejo Administrativo del Servicio de Bienestar que se encuentren activas/os al momento de entrada en vigencia del presente Reglamento, continuarán en sus cargos hasta el término de sus nombramientos correspondientes.
