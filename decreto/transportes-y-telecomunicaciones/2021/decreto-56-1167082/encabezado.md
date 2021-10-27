@@ -1,0 +1,23 @@
+OTORGA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS A LA EMPRESA GTD MANQUEHUE S.A.
+Santiago, 16 de abril de 2021.- Con esta fecha se ha decretado lo que sigue:
+Núm. 56.
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante "la Subsecretaría".
+b) La ley Nº 18.168, Ley General de Telecomunicaciones, en adelante "la ley".
+c) El decreto supremo N° 103, de 2008, del Ministerio de Transportes y Telecomunicaciones, que faculta al Ministro de Transportes y Telecomunicaciones para firmar "Por orden de la Presidenta de la República".
+d) El decreto supremo Nº 353, de 2001, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Fondo de Desarrollo de las Telecomunicaciones, y sus modificaciones.
+e) La resolución N° 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón.
+f) La resolución afecta N° 16, de fecha 12.02.2013, de la Subsecretaría, que aprueba las Bases Generales para Concursos Públicos para la Asignación de Proyectos y sus respectivos Subsidios, correspondientes al Programa Anual de Proyectos Subsidiables del Fondo de Desarrollo de las Telecomunicaciones.
+g) La resolución afecta N° 2, de fecha 20.04.2020, de la Subsecretaría, que aprueba las Bases Específicas para el Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, modificada mediante resolución afecta N° 4, de fecha 08.07.2020, de la misma Subsecretaría.
+h) Las Sesiones LV y LIX, del Consejo de Desarrollo de las Telecomunicaciones, de fechas 29.01.2019 y 15.01.2020, respectivamente que autorizan el llamado a Concurso Público del literal g) de los Vistos y fija el monto máximo de Subsidio para la asignación del mismo.
+i) La resolución exenta Nº 1.003, modificada por la resolución exenta N°1.201, ambas de 2020 y de la Subsecretaría, que aprueba el Informe de Respuestas a las Consultas y Aclaraciones formuladas a las Bases Generales y Específicas del Concurso Público de los literales f) y g) de los Vistos, respectivamente.
+j) Los ingresos Subtel N° 185.865, N° 186.712, N°185.231 y N° 186.354, todos de fecha 05.08.2020, por los cuales GTD Manquehue S.A. presenta su Propuesta al Concurso Público del literal g) de los Vistos, para la Zona 31.
+k) Los ingresos Subtel N° 249.336, N° 249.350, N° 249.381, N° 249.382, N°249.372 y N° 249.376, todos de fecha 05.10.2020, por los cuales GTD Manquehue S.A. da respuesta a los primeros requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) de los Vistos.
+l) Los ingresos Subtel N° 277.282 y N° 277.509, ambos de fecha 05.11.2020 y N° 283.554, de fecha 13.11.2020, por los cuales GTD Manquehue S.A., da respuesta a los segundos requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) y los Ingresos Subtel del literal k), ambos de los Vistos, correspondientes a los "Set A" y "Set B", respectivamente.
+m) El Oficio Ord. N° 19.579/GFDT N° 446 de fecha 18.12.2020, de la Subsecretaría, por el cual se comunica a GTD Manquehue S.A. la adjudicación de su Propuesta de los literales j), k) y l) de los Vistos, para la Zona 31 del Concurso Público del literal g) de los Vistos.
+Considerando:
+a) Lo solicitado por la interesada mediante ingresos Subtel N°4.478, N°4.147 y N° 3.814, todos de fecha 11-1-2021, para la Zona 31, del Concurso Público Conectividad para la Educación 2030, Código: FDT-2019-04, cuya Propuesta consta de los ingresos Subtel señalados en los literales j), k) y l) de los Vistos.
+b) El Acta de fecha 10.12.2020, correspondiente a la LXIII Sesión del Consejo de Desarrollo de las Telecomunicaciones, que resolvió adjudicar el Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, y su respectivo Subsidio, para la Zona 31, a GTD Manquehue S.A.
+c) La resolución exenta N° 432, de fecha 01.03.2021, de la Subsecretaría, que asigna el Proyecto "Conectividad para la Educación 2030", Código: FDT-2019-04, para la Zona N° 31, a GTD Manquehue S.A.
+d) El Oficio Ord. N° 5.093/GFDT N° 107 de fecha 12.04.2021, de la Subsecretaría, por el cual se comunica a GTD Manquehue S.A. la aprobación del Plan de Despliegue Ajustado y el Informe de Detalle de Asignaciones Internas, para la Zona 31.
+Decreto:
