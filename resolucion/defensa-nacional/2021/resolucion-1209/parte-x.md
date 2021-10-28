@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. Ordinario N° 12600/01/1209 Vrs., del 04 de octubre de 2021, autoriza proceso de evaluación de competencias y práctica en Simuladores de Puente y de Máquinas, en dependencias de la Universidad Nacional Andrés Bello, sede Concepción.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
