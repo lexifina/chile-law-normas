@@ -1,0 +1,2 @@
+Resolución DGTM y MM Ordinario Nº 12.600/01/1189 Vrs., del 29 de septiembre de 2021, autoriza temporalmente la disminución del tiempo de embarco para Aspirantes a títulos nacionales de Piloto Costero y Motorista Segundo de la Marina Mercante.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
