@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.811, de 19 de octubre de 2021, de esta Subsecretaría, establece el tipo y alcance de las interacciones con mamíferos marinos, según el artículo 5 del DS Nº 320 de 2001 , de este Ministerio, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
