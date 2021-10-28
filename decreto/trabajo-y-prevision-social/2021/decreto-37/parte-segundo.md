@@ -1,0 +1,1 @@
+Artículo segundo.- Conforme a lo dispuesto en el artículo decimocuarto transitorio de la ley Nº 21.327, respecto de los contratos de trabajo celebrados con anterioridad a la fecha de entrada en vigencia de dicha ley, el empleador tendrá el plazo de un año, a contar del 30 de abril de 2021, para efectos de cumplir su obligación de registro del contrato de trabajo.
