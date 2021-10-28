@@ -1,0 +1,1 @@
+2.- Anótese, comuníquese, infórmese, a las direcciones y departamentos de la I. Municipalidad de Tortel, téngase presente, cúmplase y archívase.- Rodrigo Maldonado Retamal, Alcalde (S).- Vicente Baeza Venegas, Secretario Municipal (S).
