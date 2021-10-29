@@ -1,0 +1,23 @@
+OTORGA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS A LA EMPRESA VTR COMUNICACIONES SpA
+Santiago, 21 de julio de 2021.- Con esta fecha se ha decretado lo que sigue:
+Núm. 133.
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante "la Subsecretaría".
+b) La ley Nº 18.168, Ley General de Telecomunicaciones, en adelante "la ley".
+c) El decreto supremo Nº 103, de 2008, del Ministerio de Transportes y Telecomunicaciones, que faculta al Ministro de Transportes y Telecomunicaciones para firmar "Por orden de la Presidenta de la República".
+d) El decreto supremo Nº 353, de 2001, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Fondo de Desarrollo de las Telecomunicaciones, y sus modificaciones.
+e) La resolución Nº 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón.
+f) La resolución afecta Nº 16, de fecha 12.02.2013, de la Subsecretaría, que aprueba las Bases Generales para Concursos Públicos para la Asignación de Proyectos y sus respectivos Subsidios, correspondientes al Programa Anual de Proyectos Subsidiables del Fondo de Desarrollo de las Telecomunicaciones.
+g) La resolución afecta Nº 2, de fecha 20.04.2020, de la Subsecretaría, que aprueba las Bases Específicas para el Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, modificada mediante resolución afecta Nº 4, de fecha 08.07.2020, de la misma Subsecretaría.
+h) Las Sesiones LV y LIX, del Consejo de Desarrollo de las Telecomunicaciones, de fechas 29.01.2019 y 15.01.2020, respectivamente, que autorizan el llamado a concurso público del literal g) de los vistos y fija el monto máximo de Subsidio para la asignación del mismo.
+i) La resolución exenta Nº 1.003, modificada por la resolución exenta Nº 1.201, ambas de 2020 y de la Subsecretaría, que aprueba el Informe de Respuestas a las Consultas y Aclaraciones formuladas a las Bases Generales y Específicas del concurso público de los literales f) y g) de los vistos, respectivamente.
+j) Los ingresos Subtel Nº 187.252, Nº 186.693, Nº 187.256 y Nº 186.762, todos de fecha 05.08.2020, por los cuales VTR Comunicaciones SpA presenta su propuesta al concurso público del literal g) de los vistos, para la Zona 1.
+k) Los ingresos Subtel Nº 249.556, Nº 249.557 y Nº 249.558, todos de fecha 05.10.2020, por los cuales VTR Comunicaciones SpA da respuesta a los primeros requerimientos aclaratorios formulados por Subtel a su propuesta del literal j) de los vistos.
+l) Los ingresos Subtel Nº 278.129 y Nº 278.164, ambos de fecha 06.11.2020 y Nº 283.766, de fecha 13.11.2020, por los cuales VTR Comunicaciones SpA, da respuesta a los segundos requerimientos aclaratorios formulados por Subtel a su propuesta del literal j) y los ingresos Subtel del literal k), ambos de los vistos, correspondientes a los "Set A" y "Set B", respectivamente.
+m) El oficio Ord. Nº 19.852/GFDT Nº 449 de fecha 18.12.2020, de la Subsecretaría, por el cual se comunica a VTR Comunicaciones SpA la adjudicación de su propuesta de los literales j), k) y l) de los vistos , para la Zona 1 del Concurso Público del literal g) de los vistos.
+Considerando:
+a) Lo solicitado por la interesada mediante ingresos Subtel Nº 2.601 y Nº 2.812, ambos de fecha 07.01.2021, para la Zona 1, del concurso público "Conectividad para la Educación 2030", Código: FDT-2019-04, cuya propuesta consta de los ingresos Subtel señalados en los literales j), k) y l) de los vistos.
+b) El Acta de fecha 10.12.2020, correspondiente a la LXIII Sesión del Consejo de Desarrollo de las Telecomunicaciones, que resolvió adjudicar el concurso público "Conectividad para la Educación 2030", Código: FDT-2019-04, y su respectivo Subsidio, para la Zona 1, a VTR Comunicaciones SpA.
+c) La resolución exenta Nº 433, de fecha 01.03.2021, de la Subsecretaría, que asigna el Proyecto "Conectividad para la Educación 2030", Código: FDT-2019-04, para la Zona 1, a VTR Comunicaciones SpA.
+d) El oficio Ord. Nº 6.049/GFDT Nº 139 de fecha 26.04.2021, de la Subsecretaría, por el cual se comunica a VTR Comunicaciones SpA la aprobación del Plan de Despliegue Ajustado y el Informe de Detalle de Asignaciones Internas, para la Zona 1.
+Decreto:
