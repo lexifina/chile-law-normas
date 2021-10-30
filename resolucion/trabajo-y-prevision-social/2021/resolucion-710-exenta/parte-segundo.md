@@ -1,0 +1,1 @@
+Segundo: Por razones impostergables de buen servicio, las personas designadas asumirán sus funciones desde la fecha de instalación del Directorio de la Comisión, sin esperar la total tramitación del presente acto administrativo.
