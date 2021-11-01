@@ -8,6 +8,7 @@ d. Las personas que realicen actividades que, por su naturaleza, no se puedan re
 e. Las personas entre las cuales exista una separación física que impida el contacto directo entre ellas.
 f. Las personas que se encuentren en establecimientos de salud, las que se regirán por las normativas particulares de éstos.
 g. Las personas que se encuentran en una sala de clases en un establecimiento educacional, las que se regirán por la regulación complementaria dictada al efecto.
+h. Las personas que asistan a actividades sin interacción entre los asistentes, en que el aforo máximo permitido es mayor al 50% del aforo total definido.
 25. De los establecimientos de salud. Déjase constancia que las restricciones de aforo dispuestas para los lugares que atienden público, según se indica en el Capítulo II de esta resolución, no se aplican a los establecimientos asistenciales de salud, los que se rigen por sus normas particulares.
 26. De la atención presencial preferente en los lugares que indica. En aquellos lugares donde se realicen pagos en dinero en efectivo al público general, se estará a lo dispuesto en el Capítulo II, con las modificaciones que a continuación se señalan:
 a) Toda persona mayor de 60 años, como también toda persona en situación de discapacidad y embarazadas, tendrá derecho a ser atendida preferentemente.
