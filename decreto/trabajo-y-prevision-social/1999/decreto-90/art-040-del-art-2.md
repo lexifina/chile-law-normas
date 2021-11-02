@@ -1,0 +1,1 @@
+Artículo 40°.- Las empresas obligadas a implementar un Sistema de Gestión de la Seguridad y Salud en el Trabajo para Faenas Portuarias deberán adoptar las medidas necesarias para constituir y mantener en funcionamiento un Departamento de Prevención de Riesgos de Faena Portuaria, cuando ocupen más de 100 trabajadores conforme al promedio mensual del año calendario anterior.
