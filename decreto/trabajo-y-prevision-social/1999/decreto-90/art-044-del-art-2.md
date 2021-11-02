@@ -1,0 +1,1 @@
+Artículo 44°.- Las infracciones a lo dispuesto en este reglamento serán sancionadas por la Dirección del Trabajo conforme a la normativa vigente y sin perjuicio de las sanciones que pudiesen ser aplicables por otros servicios u organismos públicos con competencia sectorial.
