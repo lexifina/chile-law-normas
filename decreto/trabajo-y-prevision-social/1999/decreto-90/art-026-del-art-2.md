@@ -1,1 +1,1 @@
-Artículo 26°: Ningún trabajador portuario podrá laborar dos turnos seguidos, sea para una misma empresa o para empresas distintas.
+Artículo 26°.- El presente Título establece las disposiciones que deberán observar todas las empresas indicadas en el inciso primero del artículo 24°, sin perjuicio del cumplimiento de la demás normativa de seguridad y salud en el trabajo que sea aplicable.
