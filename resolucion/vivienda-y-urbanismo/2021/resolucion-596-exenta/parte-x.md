@@ -1,0 +1,5 @@
+I.- Elimínese de la nómina de beneficiarios contenida en la resolución exenta N° 500 de fecha 30 de septiembre de 2020, al beneficiario don Samuel Villafan Valverde, RUT N° 24.482.756-K.
+II.- Reemplácese al beneficiario eliminado por doña María Cielo Patiño Galeano, RUT N° 24.522.197-5, módulo de Asignación Directa del Sistema Umbral, número de solicitud 26124.
+III.- Téngase presente que el ahorro requerido será el establecido en el Art. 37 del DS 49 (V. y U.) de 2011, no obstante la beneficiaria ingresada como reemplazo, podrá no acreditar ahorro, pudiendo enterar las 10 UF al 30 de septiembre de 2021, manteniendo las condiciones establecidas en la resolución exenta N° 533 de fecha 11.09.2019.
+IV.- Publíquese el presente acto administrativo en el Diario Oficial, sin perjuicio de su difusión a través de periódico de circulación regional u otro medio de comunicación pública por parte de Serviu Antofagasta.
+V.- Notifíquese el presente acto administrativo a la División de Política Habitacional del Minvu.
