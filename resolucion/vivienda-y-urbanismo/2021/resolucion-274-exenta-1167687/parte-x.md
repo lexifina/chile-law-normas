@@ -1,0 +1,3 @@
+1. Compleméntase la nómina de postulantes seleccionados mediante mi resolución exenta N° 510, de fecha 24.12.2020 y los recursos respectivos, para el otorgamiento de subsidios del Título II del Programa de Protección del Patrimonio Familiar, destinados al Acondicionamiento Térmico de la Vivienda, en la Región de Magallanes y de la Antártica Chilena, según lo siguiente:
+SUBSIDIOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, TÍTULO II PROYECTOS DE ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS
+2. El Monto total de 1.916,5 UF de subsidios, asignados en la presente resolución, se imputarán a los recursos disponibles para el Programa de Protección del Patrimonio Familiar del año 2021, de la Región de Magallanes y de la Antártica Chilena.
