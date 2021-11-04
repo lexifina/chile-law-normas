@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el decreto supremo Nº 252, de 2000, del Ministerio de Educación , en su artículo 2º , estableciéndose como "Días del Patrimonio Cultural de Chile", los últimos días sábado y domingo del mes de mayo de cada año.
