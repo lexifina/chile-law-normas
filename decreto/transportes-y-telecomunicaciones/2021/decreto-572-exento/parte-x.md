@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, cuyo titular es la empresa Claro Chile S.A., RUT N° 96.799.250-K, con domicilio en Av. El Salto Nº 5450, comuna de Huechuraba, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio de tres (3) Estaciones Base, autorizadas, según se indica a continuación:
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto exento citado precedentemente, del Ministerio de Transportes y Telecomunicaciones, que autorizó la modificación de la concesión.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
