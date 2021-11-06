@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense por la Sección Secretaría Documental las medidas necesarias para adjuntar un ejemplar de la presente resolución totalmente tramitada al original de la resolución exenta Nº 24, de 2018, de esta Subsecretaría de las Culturas y las Artes, como a todas sus copias, hayan sido distribuidas o no en los distintos Departamentos.
