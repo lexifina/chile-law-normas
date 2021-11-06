@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Subdirector, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subdirector de Administración y Finanzas, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región Metropolitana.
+Orden de subrogación Nº 1, Alejandra Sofía Hermosilla Hurtado, RUN Nº 14.143.795-K a contar del 19 de julio de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Subdirector, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subdirector de Administración y Finanzas, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región Metropolitana.
+Orden de subrogación Nº 2, Maurice Humberto Cepeda Grez, RUN Nº 11.833.765-4 a contar del 19 de julio de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
