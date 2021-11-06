@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el artículo primero de la resolución exenta Nº 24, de 2018 , de esta Subsecretaría de las Culturas y las Artes, únicamente en el sentido de agregar a continuación del número 40, lo siguiente:
+"41) Dar de baja los vehículos motorizados asignados a la respectiva dependencia regional de conformidad a lo establecido en los artículos 12 y 14 del DL Nº 429, de 1974, del Ministerio de Hacienda".
