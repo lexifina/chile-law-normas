@@ -1,0 +1,1 @@
+1. Apruébese, la incorporación al Registro de Árbitros Laborales, del Sr. Alejandro Samuel Birman Polanco, cédula de identidad 16.016.924-9, a contar de la fecha de emisión de la presente resolución, habiendo cumplido la postulación con los requisitos exigidos por la normativa vigente, conforme se indica en el cuerpo del presente documento.
