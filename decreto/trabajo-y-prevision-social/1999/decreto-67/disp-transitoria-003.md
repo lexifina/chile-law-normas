@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Para la aplicación del proceso de evaluación de la magnitud de la siniestralidad efectiva correspondiente al año 2021, se excluirá la enfermedad causada por el COVID-19, y aquellas patologías de origen laboral que afecten a trabajadores contagiados con COVID-19, y que deriven de esta enfermedad.
