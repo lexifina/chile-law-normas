@@ -1,0 +1,7 @@
+Establécese el siguiente Orden de Subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación N° 1, José Luis Alarcón Badilla, RUN N° 10.117.526-K, a contar del 11 de agosto de 2021, quien se desempeña como Profesional grado 10° de la Planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación N° 2, Karen Johana Pérez Soto, RUN N° 14.280.996-6, a contar del 11 de agosto de 2021, quien se desempeña como Administrativo grado 13° de la Planta de Administrativos en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Los Ríos.
+Orden de subrogación N° 3, Danny Alexis Velozo Flores, RUN N° 14.070.645-0, a contar del 11 de agosto de 2021, quien se desempeña como Profesional grado 15° de la planta de Profesionales en Servicio de Tesorerías.
