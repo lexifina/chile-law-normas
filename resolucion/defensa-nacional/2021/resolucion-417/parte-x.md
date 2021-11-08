@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. ordinario Nº 12.600/417 Vrs., del 26 de octubre de 2021, actualiza Circular de la Dirección General del Territorio Marítimo y de Marina Mercante, Ordinario Nº O-41/001, que "Dispone medidas para salvaguardar la vida humana en el mar ante condiciones de tiempo adversas".
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
