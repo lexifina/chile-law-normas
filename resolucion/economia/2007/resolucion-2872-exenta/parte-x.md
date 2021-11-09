@@ -1,2 +1,0 @@
-Por resolución exenta Nº 2.872, de 3 de octubre de 2007, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.109 de 1997, modificada mediante resolución Nº 1.350 de 2005, ambas de esta Subsecretaría, que autorizó a COMPAÑÍA PESQUERA CAMANCHACA S.A. para sustituir dos naves por la nave "Collen", en el sentido de actualizar y modificar la siguiente característica náutica de la nave:
-T.R.G. (Nacional) 315,63
