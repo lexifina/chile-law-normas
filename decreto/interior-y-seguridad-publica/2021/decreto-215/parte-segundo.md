@@ -1,0 +1,1 @@
+Artículo segundo: El transporte aéreo necesario para los traslados, de ida y retorno, de las especies y materiales a que se refieren los artículos que anteceden, será realizado por la Fuerza Aérea de Chile.
