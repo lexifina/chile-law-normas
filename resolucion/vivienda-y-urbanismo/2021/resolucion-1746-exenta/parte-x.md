@@ -1,0 +1,8 @@
+1. Modifícase la resolución exenta Nº 1.516 (V. y U.), de 2021 en el siguiente sentido:
+1.1 Reemplázase la Tabla inserta en el resuelvo 1. por la siguiente:
+1.2 Reemplázase en el numeral 3.1. del resuelvo 3., el guarismo "25" por "26" y la tabla inserta por la siguiente:
+1.3 Reemplázase en el numeral 3.3. del resuelvo 3., el guarismo "25" por "26" y agrégase a continuación del punto final, que pasa a ser punto seguido, el siguiente párrafo: "Los precios de vivienda indicados anteriormente podrán ser considerados en proyectos seleccionados con posterioridad a la fecha de publicación en el Diario Oficial de la modificación del DS Nº19 (V. y U.), de 2016, efectuada mediante el DS Nº16 (V. y U.), de 2019, publicado en el Diario Oficial el 23 de julio de 2020, y que se encuentren dentro de alguna de las 26 zonas definidas mediante las resoluciones exentas Nº 1.219 del 13 de agosto de 2020, Nº 466 del 14 de abril de 2021 y Nº 1.414 del 1 de septiembre de 2021 y su modificación, todas del Ministerio de Vivienda y Urbanismo.".
+1.4 Reemplázase el numeral 5.9. del resuelvo 5., por el siguiente:
+"5.9. Estacionamientos:
+Se otorgará puntaje adicional a los proyectos que presenten estacionamientos vehiculares proyectados en subterráneo (sin contabilizar estacionamientos para motos o bicicletas), permitiendo así el uso prioritario en superficie para zonas de área verde, equipamiento y comercio. El puntaje adicional se considerará en la evaluación, de acuerdo con lo señalado en la siguiente tabla:
+2. Establécese que la resolución exenta Nº 1.516 (V. y U.), de 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
