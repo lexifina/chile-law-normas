@@ -1,0 +1,2 @@
+Resolución exenta Nº 4.893, de 14 de octubre de 2021, del Instituto de Salud Pública de Chile, que clasifica el producto Soremed Spray - Spray Gola Family, como Producto Farmacéutico.
+El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, en el siguiente link: http://www.ispch.cl/resoluciones.-
