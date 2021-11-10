@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia presentada por don Eduardo Aninat Ureta, cédula de identidad N° 5.892.294-3, al cargo de miembro del Consejo de la Corporación de Fomento de la Producción, a contar del 1 de septiembre de 2021.
