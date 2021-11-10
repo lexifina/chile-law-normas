@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en Departamento de Desarrollo Urbano e Infraestructura, dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de Valparaíso, cuya convocatoria se publicó en el Diario Oficial de fecha 3 de mayo de 2021.
