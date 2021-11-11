@@ -1,0 +1,1 @@
+Por resolución exenta Nº 412, de 7 de octubre de 2021, el Director Nacional del Instituto de Previsión Social, dispone el pago de la septuagésima segunda emisión de otorgamiento del Aporte Único de carácter Reparatorio ley Nº 20.874, a las personas que se individualizan y por los montos que en cada caso se indica.-
