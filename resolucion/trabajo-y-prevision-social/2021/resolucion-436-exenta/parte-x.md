@@ -1,0 +1,1 @@
+Por resolución exenta Nº 436, de 21 de octubre de 2021, el Director Nacional del Instituto de Previsión Social, dispone la concesión y pago, durante 3 meses consecutivos, del Bono Crianza Protegida establecido en el artículo 4º inciso séptimo y siguientes de la ley Nº 21.147.-
