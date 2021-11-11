@@ -1,0 +1,1 @@
+Por resolución exenta Nº 394, de 27 de septiembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local Nº 23900227094, del Centro de Atención Previsional Integral Capri IPS Valparaíso, abierta en el Banco del Estado de Chile.-
