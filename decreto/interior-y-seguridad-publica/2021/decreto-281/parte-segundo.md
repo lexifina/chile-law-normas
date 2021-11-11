@@ -1,0 +1,1 @@
+Artículo segundo: Renuévanse, por el mismo período, las designaciones de los Jefes de la Defensa Nacional en las zonas señaladas en el artículo anterior, a los miembros de las Fuerzas Armadas individualizados en el decreto supremo Nº 270, de 2021, del Ministerio del Interior y Seguridad Pública .
