@@ -1,0 +1,1 @@
+Por resolución exenta Nº 423, de 13 de octubre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local Nº 2956918, del Centro de Atención Previsional Integral Capri IPS Estación, abierta en el Banco del Estado de Chile.-
