@@ -1,0 +1,1 @@
+Por resolución exenta Nº 395, de 27 de septiembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local Nº 10085076, del Centro de Atención Previsional Integral Capri IPS Providencia, abierta en el Banco Scotiabank Chile.-
