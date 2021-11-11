@@ -1,0 +1,1 @@
+Nómbrase, a contar del 9 de junio de 2021, como Subsecretario de Telecomunicaciones, a don Francisco Moreno Guzmán, RUN Nº 13.241.766-0, en grado C de la EUS, quien por razones de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
