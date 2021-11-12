@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.
+Lo que transcribo a usted para su conocimiento.- Atentamente, María Paz Troncoso P., Subsecretaria de Desarrollo Regional y Administrativo.
