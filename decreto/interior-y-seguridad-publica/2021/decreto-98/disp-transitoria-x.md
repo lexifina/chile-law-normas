@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras no asuman los gobernadores regionales electos, la alusión que a dicha autoridad se realiza en el numeral 2 del artículo primero de este decreto se entenderá referida al intendente, en su calidad de órgano ejecutivo del Gobierno Regional.
