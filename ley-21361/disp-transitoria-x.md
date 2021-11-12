@@ -1,0 +1,1 @@
+Artículo transitorio.- Esta ley entrará en vigencia en la fecha de publicación de la resolución señalada en el artículo único, la cual deberá dictarse dentro del plazo de noventa días, contado desde la publicación de esta ley.".
