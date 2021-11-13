@@ -1,0 +1,2 @@
+Por resolución exenta número 02052/2021, de 28 de octubre de 2021, este Servicio autorizó la importación desde Argentina de cabezas congeladas de ejemplares de la especie Cynoscion striatus y Dissostichus eleginoides para su uso como carnada en la Región de Magallanes y Antártica Chilena.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
