@@ -1,0 +1,1 @@
+Artículo cuarto: La persona nombrada como Superintendente de Educación Superior tendrá derecho a los beneficios establecidos en el Estatuto Administrativo que correspondan. Por su parte, y en conformidad a lo dispuesto en el artículo sexagésimo quinto de la ley Nº19.882, el porcentaje de asignación de alta dirección pública para el cargo señalado fue fijado en 0%.

@@ -1,0 +1,1 @@
+Artículo quinto: Déjase establecido que las remuneraciones del Superintendente de Educación Superior serán pagadas con cargo a los fondos de la Superintendencia de Educación Superior, contemplados en la Ley de Presupuestos del Sector Público de la respectiva anualidad.
