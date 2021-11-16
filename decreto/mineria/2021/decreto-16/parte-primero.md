@@ -1,0 +1,1 @@
+Primero: Acéptase, a partir del 28 de abril de 2021, la renuncia voluntaria de don Robert Andrew Mayne-Nicholls Secul, cédula nacional de identidad Nº 9.385.394-6, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería.
