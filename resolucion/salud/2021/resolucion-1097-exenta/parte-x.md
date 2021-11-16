@@ -1,0 +1,2 @@
+1º Modifícase la resolución exenta Nº 1.138, de 24 de diciembre de 2020, del Ministerio de Salud, que aprueba los "Lineamientos Técnico Operativos Vacunación SARS-COV-2", de la siguiente manera:
+- Respecto a lo señalado en el Apartado III "Campaña de vacunación 2021", sección "Población Objetivo", numeral 2, reemplázase por: "Población Sana (desde los 6 años en adelante): La mayoría de los estudios clínicos se han centrado en personas sanas en este rango etario.".
