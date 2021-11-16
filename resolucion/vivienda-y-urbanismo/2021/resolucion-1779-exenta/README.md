@@ -1,0 +1,6 @@
+# Resolución 1779 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 241 EXENTA (V. Y U.) DE 2021, Y APRUEBA NÓMINA DE POSTULANTES BENEFICIADOS, DEL TERCER PROCESO DE SELECCIÓN DEL LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL D.S. N° 255 (V. Y U.), DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, PARA EL MEJORAMIENTO DE TECHUMBRE E IMPERMEABILIZACIÓN DE VIVIENDAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1168394&idVersion=2021-11-16>
+- Date: 2021-11-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de noviembre de 2021 (2021-11-16); publicada en el Diario Oficial el 16 de noviembre de 2021, promulgada el 10 de noviembre de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
