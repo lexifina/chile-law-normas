@@ -1,0 +1,3 @@
+1) Selecciónase las propuestas de nuevos barrios a intervenir a contar del año 2022, por el Programa de Recuperación de Barrios, en la Región del Biobío, en la modalidad de línea concursable:
+2) Selecciónase el siguiente barrio a intervenir a contar del año 2022, por el Programa de Recuperación de Barrios, en la Región del Biobío, en la modalidad Barrios de Interés Regional:
+3) En virtud de lo dispuesto en la resolución exenta Nº 246, de esta Seremi, de fecha 19.03.2020, el visto bueno de la Encargada de la Sección Jurídica y de la Secretaría Técnica Regional del Programa Recuperación de Barrios constan en correos electrónicos de fecha 09.11.2021.
