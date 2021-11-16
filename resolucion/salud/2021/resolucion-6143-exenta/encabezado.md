@@ -1,0 +1,9 @@
+APRUEBA ARSENAL FARMACOLÓGICO PARA LOS ESTABLECIMIENTOS DE ATENCIÓN PRIMARIA DE SALUD
+Núm. 6.143 exenta.- Santiago, 14 de mayo de 2021.
+Vistos:
+Estos antecedentes; la solicitud efectuada mediante el ordinario N° 424/2021, por el Director del Servicio de Salud Metropolitano Norte, D. Guillermo Hartwig Jacob, por el que solicita la aprobación del Arsenal Farmacológico para los Centros de Atención Primaria de Salud ubicados en su jurisdicción;
+Considerando:
+La necesidad de determinar los productos farmacéuticos que deben estar disponibles para las atenciones de salud que se otorgan en los Establecimientos de Atención Primaria de Salud, situados dentro del territorio de competencia del Servicio de Salud Metropolitano Norte, y
+Teniendo presente:
+La resolución exenta N° 757 del 2 de mayo de 1997, que delega en los Secretarios Regionales Ministeriales de Salud la facultad de aprobar por resolución los Arsenales Farmacológicos Básicos de los consultorios de atención primaria, ubicados en el territorio de competencia de los Servicios de Salud, situados en la respectiva Región; lo dispuesto en el decreto supremo de Salud N° 194 de 2005, que Aprueba el Formulario Nacional de Medicamentos; y en uso de las facultades que me confiere el DFL N° 1 de 2005, que fija el texto refundido, coordinado y sistematizado del DL N° 2.763/79 y otras normas, y el decreto supremo de Salud N° 136/2004, que aprueba el Reglamento Orgánico del Ministerio de Salud, dicto la siguiente:
+Resolución:
