@@ -1,0 +1,1 @@
+Segundo: Desígnase, a contar de la fecha del presente decreto, a don Enrique Valdivieso Valdés, cédula nacional de identidad Nº 6.497.871-3, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, quien, por razones impostergables de buen servicio, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
