@@ -1,0 +1,1 @@
+1. Autorízase a la Empresa Tabacalera S.A., para la comercialización en el país de las marcas de productos de tabaco Atlas, en las variante y formato indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
