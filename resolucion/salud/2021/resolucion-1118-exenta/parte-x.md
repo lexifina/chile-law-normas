@@ -1,0 +1,1 @@
+1. Autorízase a la Empresa Tabacalera S.A., para la comercialización en el país de la marca de productos de tabaco, en la variante y formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
