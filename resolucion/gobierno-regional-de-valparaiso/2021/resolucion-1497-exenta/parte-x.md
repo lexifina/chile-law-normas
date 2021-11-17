@@ -1,0 +1,8 @@
+1° Autorícese permiso de ocupación y cierre de calle Mercado entre calles Arlegui y La Marina, de la comuna de Viña del Mar, y se prohíbe circulación de vehículos motorizados en dicho tramo, desde el 31 de octubre y hasta el 31 de diciembre de 2021, a partir de las 00.00 hrs. del día 31 de octubre hasta las 23.59 hrs. del 31 de diciembre de 2021.
+2° El flujo vehicular, que en su trayecto tengan como vía de circulación las señaladas en el resuelvo N° 1, deberán adoptar los siguientes desvíos de tránsito:
+Por calle Mercado no circula locomoción colectiva.
+El cierre implica el siguiente desvío:
+La calle Mercado, es de uso comercial, con estacionamientos en ambos costados y con sentido de tránsito norte-sur, por lo que los vehículos provenientes desde el poniente deberán circular por La Marina-Quilpué.
+3° Adóptense todas las medidas necesarias que permitan el normal desarrollo de las actividades por parte del responsable y se hace presente que se deben cumplir con las señaléticas respectivas y resguardos de seguridad tanto peatonal como vehicular.
+Correspondiendo coordinar la señalización del sector donde se realizará el cierre temporal según lo señala el Manual de Señalización de Tránsito "Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía", Capitulo 5 del Ministerio de Transportes y Telecomunicaciones (www.conaset.cl) y debiendo respetar estrictamente el período de cierre de la calle, en los tramos y horas indicados en la presente resolución.
+4° Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita.
