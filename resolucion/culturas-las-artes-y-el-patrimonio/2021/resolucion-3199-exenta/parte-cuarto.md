@@ -1,0 +1,1 @@
+Artículo cuarto: Téngase presente que esta resolución sólo producirá efectos jurídicos una vez publicada en los términos ordenados en el artículo segundo. Lo anterior, en cumplimiento de lo dispuesto en el inciso final del artículo 51 de la ley N° 19.880.
