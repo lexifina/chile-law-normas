@@ -162,8 +162,6 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
 "Proyecto": conjunto de antecedentes de una obra que incluye planos, memorias, especificaciones técnicas y, si correspondiere, presupuestos.
-"Proyecto no residencial": aquel en que el destino de infraestructura, de equipamiento y/o de actividades productivas es superior al 30% de la superficie total edificada y aquel en el cual el destino de vivienda es inferior al 70% de la superficie total edificada.
-"Proyecto residencial": aquel en que el destino habitacional es superior al 70% de la superficie total edificada.
 "Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
 "Puerta de escape": puerta de salida que forma parte de un sistema de evacuación.
 "Rampa mecánica": instalación motorizada para el trasporte de personas en que la superficie de transporte permanece paralela a la dirección del movimiento, y es ininterrumpida.
