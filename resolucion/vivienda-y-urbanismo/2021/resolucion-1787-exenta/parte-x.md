@@ -1,0 +1,1 @@
+1.- Declárese desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 7 EUR, con desempeño en el Departamento Provincial de Última Esperanza del Servicio de Vivienda y Urbanización de la Región de Magallanes y de la Antártica Chilena, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de febrero de 2018.
