@@ -25,6 +25,7 @@ l) Zonas o Inmuebles de Conservación Histórica o Zonas Típicas y Monumentos N
 m) Exigencias de plantaciones y obras de ornato en las áreas afectas a utilidad pública.
 n) El límite urbano o de extensión urbana.
 o) Declaratoria de postergación de permisos, señalando el plazo de vigencia y el Decreto o Resolución correspondiente.
+6. Identificación de la resolución aprobatoria del Informe de Mitigación de Impacto Vial del loteo que dio origen al lote o del certificado que dé cuenta de su aprobación por silencio positivo, cuando el loteo haya debido elaborar dicho informe.
 En el Certificado de Informaciones Previas, el Director de Obras Municipales podrá exigir que se acompañe a la solicitud de permiso un informe sobre calidad del subsuelo, de acuerdo al artículo 5.1.15. de esta Ordenanza.
 El Certificado de Informaciones Previas servirá también como certificado de número y de afectación de utilidad pública del predio.
 En las comunas que no estén afectas a normas previstas por los Instrumentos de Planificación Territorial, en el Certificado de Informaciones Previas se deberá dejar constancia de dicha situación, indicando que en tales casos se aplican las normas urbanísticas de la presente Ordenanza, sin perjuicio de informar lo relativo a los números 1. y 4. precedentes, si corresponde.
