@@ -1,1 +1,1 @@
-Artículo 4.13.4. Los terminales de servicios de locomoción colectiva urbana, con excepción de los terminales externos, terminales de vehículos y depósitos de vehículos de las categorías A1, A2 y B1, requerirán de un Estudio de Impacto sobre el Sistema de Transporte Urbano, el que se deberá acompañar a la solicitud de permiso de edificación del proyecto que se origine con motivo del emplazamiento del terminal, suscrito por un profesional especialista y aprobado por el Ministerio de Transportes y Telecomunicaciones.
+Artículo 4.13.4. Derogado.-
