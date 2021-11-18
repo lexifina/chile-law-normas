@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que el convenio individualizado en el artículo anterior deberá sujetarse en su suscripción y aprobación administrativa a la normativa vigente, en especial lo establecido en la ley Nº 21.289 que aprueba el presupuesto público del año en curso.
