@@ -1,0 +1,1 @@
+Segunda. A contar de la publicación en el Diario Oficial de la presente modificación, toda numeración en uso tendrá una vigencia de 4 años, prorrogables de conformidad a lo establecido en el artículo 9º. Lo anterior, sin perjuicio de lo dispuesto en el artículo 15º.
