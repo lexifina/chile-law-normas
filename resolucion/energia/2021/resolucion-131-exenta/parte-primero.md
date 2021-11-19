@@ -1,0 +1,1 @@
+Primero: Apruébase como presupuesto para financiar la operación y administración del Panel de Expertos para el período enero - diciembre del año 2022, la suma de $2.069.007.366, cuyo resumen es el siguiente:
