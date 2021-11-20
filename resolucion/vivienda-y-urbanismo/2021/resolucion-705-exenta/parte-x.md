@@ -1,0 +1,5 @@
+1. Rectifícase la tabla del Resuelvo N° 1 de la resolución exenta N° 240 (V. y U.), de fecha 26.02.2021 , reemplazando el monto total de recursos en la Región del Biobío para los subsidios de los Planes de Descontaminación Atmosférica (PDA) de 182.489,5 UF a 183.398,5 UF.
+2. Rectifícase la tabla del Resuelvo N° 3 de la resolución exenta N° 240 (V. y U.), de fecha 26.02.2021, reemplazando el monto de recursos en la Región del Biobío para el pago de AT+PHS otorgado en los subsidios PDA de 7.868,5 UF a 8.777,5 UF.
+3. Impútase el gasto que irroga el presente acto administrativo al marco presupuestario disponible en la Región del Biobío para el Programa de Protección del Patrimonio Familiar del año 2021.
+4. En todo lo no modificado por esta rectificación, sigue plenamente vigente el texto íntegro de la resolución exenta N° 240 (V. y U.), de fecha 26.02.2021.
+5. En virtud de lo dispuesto en la resolución exenta N° 246, de esta Seremi, de fecha 19.03.2020, el visto bueno del funcionario redactor de la Sección Jurídica consta en correo electrónico de fecha 11.11.2021.
