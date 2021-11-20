@@ -1,0 +1,1 @@
+Acéptase a contar del 20 de agosto de 2021, la renuncia de doña Clara Leonora Szczaranski Cerda, cédula nacional de identidad N° 5.744.826-1, al cargo de Abogada Consejera del Consejo de Defensa del Estado.
