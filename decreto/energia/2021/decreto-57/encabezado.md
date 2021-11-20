@@ -1,0 +1,7 @@
+OTORGA A QUEBRADA SECA SpA, CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER EL PROYECTO DENOMINADO "LÍNEA ELÉCTRICA 1X220 KV QUEBRADA SECA - DON GOYO" EN LA REGIÓN DE COQUIMBO, PROVINCIA DE LIMARÍ, COMUNA DE OVALLE
+Núm. 57.- Santiago, 14 de septiembre de 2021.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 09841/ACC 2913929/DOC 2836887, de 23 de agosto de 2021; lo dispuesto en los artículos 11º y 29º del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante la "Ley General de Servicios Eléctricos", y sus modificaciones posteriores; en la ley Nº 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+1. Lo informado por la Superintendencia de Electricidad y Combustibles, en su oficio Ord. Nº 09841/ACC 2913929/DOC 2836887, de 23 de agosto de 2021, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado.
+Decreto:
