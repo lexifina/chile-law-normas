@@ -133,15 +133,15 @@ REGIÓN DE LA ARAUCANÍA
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Pascual Robin
-Nombre Pedro
-RUN 9.233.710-3
-REEMPLAZANTE
-Institución Ejército
-Grado General de Brigada
 Apellidos Curti Santibáñez
 Nombre Lionel
 RUN 10.376.992-2
+REEMPLAZANTE
+Institución Ejército
+Grado General de Brigada
+Apellidos Cuéllar Loyola
+Nombre Luis
+RUN 11.565.532-9
 REGIÓN DE LOS RÍOS
 TITULAR
 Institución Ejército
@@ -203,11 +203,11 @@ Nombre Cristóbal
 RUN 10.181.092-5
 REEMPLAZANTE
 Institución Ejército
-Grado General de División
-Apellidos Pino Riquelme
-Nombre Rodrigo
-RUN 10.529.666-5
+Grado General de Brigada
+Apellidos Vial Maceratta
+Nombre Cristian
+RUN 11.840.650-8.
 2.- Los Jefes de Fuerza dispondrán las medidas necesarias para el resguardo del orden público, durante estas elecciones en sus zonas jurisdiccionales y en todos los locales de votación a su cargo, quedando facultados para organizar las fuerzas asignadas a su mando.
 3.- Los Jefes de Fuerza asumirán el mando de las unidades de las Fuerzas Armadas y Fuerzas de Orden y Seguridad Pública, encargadas de la mantención y resguardo del orden público a partir de las cero horas del segundo día anterior a la realización del acto eleccionario señalado en este decreto y hasta el término de las funciones de los Colegios Escrutadores, en sus respectivas zonas jurisdiccionales.
-4.- Para este efecto, el Ministro del Interior y Seguridad Pública dispondrá la asignación de medios de las Fuerzas de Orden y Seguridad Pública a los Jefes de Fuerza, definiendo los mandos que recibirán las instrucciones de los Jefes de Fuerza y las ejecutarán a través de sus medios subordinados, como, asimismo, las instrucciones de coordinación para un eficaz empleo de los medios en el cumplimiento de funciones relacionadas con el orden p�blico. Asimismo, el Ministro de Defensa Nacional dispondrá la asignación de medios de las Fuerzas Armadas a los diferentes Jefes de Fuerza regionales.
+4.- Para este efecto, el Ministro del Interior y Seguridad Pública dispondrá la asignación de medios de las Fuerzas de Orden y Seguridad Pública a los Jefes de Fuerza, definiendo los mandos que recibirán las instrucciones de los Jefes de Fuerza y las ejecutarán a través de sus medios subordinados, como, asimismo, las instrucciones de coordinación para un eficaz empleo de los medios en el cumplimiento de funciones relacionadas con el orden público. Asimismo, el Ministro de Defensa Nacional dispondrá la asignación de medios de las Fuerzas Armadas a los diferentes Jefes de Fuerza regionales.
 5.- Dispónese que los Jefes de Fuerzas señalados precedentemente, por razones impostergables de buen servicio, asumirán sus funciones a contar de la fecha indicada, sin esperar la total tramitación del presente decreto supremo.
