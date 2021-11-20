@@ -1,6 +1,6 @@
 # Resolución 240 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN EL TERCER PROCESO DE POSTULACIÓN, DEL LLAMADO NACIONAL EN CONDICIONES ESPECIALES DEL AÑO 2020, PARA PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DESTINADOS A PROYECTOS DE OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, DE ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN SU LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y MODIFICA RESOLUCIÓN EX. Nº 1.566 (V. Y U.) DE 2020
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156496&idVersion=2021-07-02>
-- Date: 2021-07-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de julio de 2021 (2021-07-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156496&idVersion=2021-11-20>
+- Date: 2021-11-20 (LeyChile (BCN), versión «Última Versión» vigente desde el 20 de noviembre de 2021 (2021-11-20))
 - Text layer: html
 - Units: full text (no article headings found)
