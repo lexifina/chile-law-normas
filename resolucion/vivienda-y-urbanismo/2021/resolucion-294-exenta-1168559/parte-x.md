@@ -1,0 +1,1 @@
+Sanciónese a la localidad de Dorotea, de la Comuna de Natales, Provincia de Última Esperanza, y Región de Magallanes y de la Antártica Chilena, como Seleccionada, según lo dispuesto en numeral 8 de la resolución exenta N° 1.200, de 19 de julio de 2021, del Ministerio de Vivienda y Urbanismo .
