@@ -1,1 +1,0 @@
-Artículo cuarto: Adóptense por parte de la Unidad de Auditoría Interna, todas las medidas de control necesarias para que las autorizaciones que emanen en virtud de este protocolo se ajusten íntegramente a lo establecido en este instrumento.
