@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase establecido que las designaciones anteriores no conllevan la creación de cargos públicos, y que los consejeros y consejeras no percibirán dieta por el desempeño de sus funciones.
