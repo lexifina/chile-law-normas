@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.041, de 16 de noviembre de 2021, de esta Subsecretaría, recházanse las solicitudes individualizadas en la resolución extractada, y publicada íntegramente en www.subpesca.cl, en virtud del artículo 7º de la ley Nº 20.825.
