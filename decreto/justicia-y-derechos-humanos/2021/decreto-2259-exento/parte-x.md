@@ -1,0 +1,5 @@
+1°. Establécese el orden de subrogación, para el cargo de Director/a Nacional del Servicio de Registro Civil e Identificación, para el caso de ausencia o impedimento del titular, que a continuación se señala:
+. 1er. subrogante: Quien sirva en calidad de titular el cargo de Subdirector/a de Operaciones, correspondiente al grado 3° de la E.U.S., del Servicio de Registro Civil e Identificación.
+. 2do. subrogante: Quien sirva en calidad de titular el cargo de Subdirector/a de Administración y Finanzas, correspondiente al grado 2° de la E.U.S., del Servicio de Registro Civil e Identificación.
+2°. Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior, regirá a contar de la fecha de dictación del presente acto.
+3°. Déjase sin efecto, el decreto exento N° 1.972, de 23 de noviembre de 2020, del Ministerio de Justicia y Derechos Humanos , que designó el orden de subrogancia para el cargo de Director/a Nacional del Servicio de Registro Civil e Identificación.
