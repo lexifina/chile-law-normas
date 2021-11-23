@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del día 14 de julio de 2021, la renuncia voluntaria presentada por doña Alejandra Soledad Muñoz Quiroz, cédula de identidad N° 10.635.790-0, al cargo de Secretaria Regional Ministerial de Gobierno de la Región de Magallanes y de la Antártica Chilena, grado 6° de la E.U.S., Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+2°. Se deja constancia que doña Alejandra Soledad Muñoz Quiroz, no se encuentra sometida a ningún procedimiento disciplinario, ni le ha sido aplicada medida disciplinaria a la fecha del presente decreto.
