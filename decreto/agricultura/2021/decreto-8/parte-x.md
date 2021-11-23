@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 14 de julio de 2021, la renuncia presentada por don Ricardo Roberto Senn Canario, cédula de identidad N° 12.707.693-6, al cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4° de la EUS.
+2° Déjese establecido que don Ricardo Roberto Senn Canario, no se encuentra sometido a Sumario Administrativo.
