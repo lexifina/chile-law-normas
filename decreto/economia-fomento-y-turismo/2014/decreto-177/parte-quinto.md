@@ -1,1 +1,0 @@
-Artículo quinto: Asimismo, el año 2016 o cuando así lo requiera la Presidenta de la República, el Consejo propondrá una nueva estrategia nacional de innovación para el desarrollo, la cual tendrá como base la revisión de la estrategia vigente y los logros hasta ahora alcanzados.
