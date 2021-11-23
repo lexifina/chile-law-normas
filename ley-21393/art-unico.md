@@ -1,0 +1,1 @@
+"Artículo único.- Declárase el 7 de febrero de cada año como el "Día Nacional por la no violencia en el pololeo", y autorízase para realizar ese día distintas manifestaciones conmemorativas a lo largo del país.".
