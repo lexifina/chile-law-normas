@@ -1,6 +1,0 @@
-1º. Establécese el orden de subrogación, para el cargo de Director/a Nacional del Servicio de Registro Civil e Identificación, para el caso de ausencia o impedimento del titular que, por tratarse de un cargo vacante de Alta Dirección Pública, se ceñirá al orden de precedencia dispuesto en el decreto con fuerza de ley Nº 29, sobre Estatuto Administrativo, que a continuación se señala:
-. 1er Quien sirva en calidad de titular, el cargo de Subdirector/a de Estudios y Desarrollo, correspondiente al grado 2º de la EUS, del Servicio de Registro Civil e Identificación. Subrogante:
-. 2do Quien sirva en calidad de titular, el cargo de Subdirector/a de Operaciones, correspondiente al grado 3º de la EUS, del Servicio de Registro Civil e Identificación. Subrogante:
-. 3er Quien sirva en calidad de titular, el cargo de Subdirector/a Jurídico, correspondiente al grado 3º de la EUS, del Servicio de Registro Civil e Identificación. Subrogante:
-2º. Por razones impostergables de buen servicio, el orden de subrogación que se establece en este decreto, rige a contar del día 16 de octubre de 2020, sin esperar su total tramitación.
-3º. Déjase sin efecto el decreto exento Nº 2.122, de 30 de octubre de 2017, del Ministerio de Justicia y Derechos Humanos , que designó el orden de subrogancia para el cargo de Director/a Nacional del Servicio de Registro Civil e Identificación.
