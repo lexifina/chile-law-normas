@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Reconocimiento de Títulos y Certificados de Estudios de Educación Primaria/Básica, Secundaria/Media y Superior -Exceptuados los Universitarios- y sus Anexos, entre la República de Chile y República Argentina suscrito en Santiago, Chile, el 22 de agosto de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
