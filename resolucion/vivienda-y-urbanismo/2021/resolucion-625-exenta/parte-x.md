@@ -1,0 +1,1 @@
+1. Declárese como seleccionada la propuesta presentada por la comuna de Huara, localidad Huara, para la intervención del Programa para Pequeñas Localidades, normado por el DS N° 39 (V. y U.), de 2015, y de acuerdo al llamado dispuesto mediante resolución exenta N° 1.200/2021 de V. y U.
