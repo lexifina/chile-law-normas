@@ -1,0 +1,1 @@
+Establécese que, a partir del 23 de noviembre de 2021, se deja sin efecto la autorización contenida en decreto alcaldicio Nº 6.591, de fecha 23 de noviembre de 2011, de la Ilustre Municipalidad de Tomé, que faculta a los vecinos del sector Pingueral de esta comuna a efectuar control y restricción de acceso.
