@@ -60,10 +60,14 @@ b. Proyectos de Mejoramiento de Bienes Comunes en Condominios de Viviendas Econ�
 c. Proyectos de ampliación de viviendas en copropiedad:
 19. Déjese presente que de acuerdo a lo indicado en el resuelvo Nº 6 de la Res. Ex. Nº 353, de fecha 19 de marzo de 2021, individualizada en el visto Nº 11, recae en los Secretarios Regionales Ministeriales de Vivienda y Urbanismo la facultad de seleccionar, mediante resolución, en atención al financiamiento disponible y a los factores señalados en el artículo 94, del DS Nº 27 (V. y U.), de 2016, aquellos proyectos que postulen al presente llamado y resulten calificados por Serviu.
 20. Los recursos disponibles para efectuar la selección de proyectos serán los siguientes, los cuales fueron designados de acuerdo a lo indicado en el artículo 22 del DS Nº 27 (V. y U.), de 2016:
+.
 Los cuales se dispondrán de la siguiente manera para las distintas postulaciones:
 Segunda Selección:
+.
 Los cuales se dispondrán de la siguiente manera para las distintas postulaciones:
 Si en la demanda existente no existe postulación de condominios económicos, el monto total será destinado para condominios sociales. Si quedaran saldos disponibles en algunos de los tramos Nº 1 y/o Nº 2, este será redistribuido en el tramo con mayor demanda, hasta completar el monto total disponible para el presente llamado.
 De existir saldos luego de la selección, estos quedarán a disposición de nivel central para su redistribución, a fin de asegurar la completa asignación de los recursos del programa.
+A los recursos anteriormente autorizados, agréguese 54.050,00 UF, los cuales serán distribuidos en ambas selecciones definidas por este llamado regional.
+De existir saldos, luego de realizar la selección, estos recursos pasarán al segundo cierre del presente llamado.
 21. En todo aquello no regulado por el presente llamado, se aplicarán las disposiciones contenidas en el decreto supremo Nº 27 (V. y U.), de 2016.
 22. Los subsidios que se otorguen conforme al presente llamado, se imputarán a los recursos dispuestos en 2021 para la Región del Libertador General Bernardo O'Higgins, en el Programa de Mejoramiento de Viviendas y Barrios, regulado por el DS Nº 27 (V. y U.), de 2016.
