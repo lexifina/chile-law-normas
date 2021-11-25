@@ -1,0 +1,3 @@
+1. Declárese como admisibles las propuestas presentadas por las localidades/sistema de localidades de: Cato, Rucapequén, Vegas de Itata - Perales, Gualte, Rincón, Ninhue, Pemuco, Pinto, Quillón, Quirihue, Ñipas, San Fabián de Alico, Pueblo Seco y Trehuaco.
+2. Declárese como elegibles las propuestas presentadas por las localidades/sistema de localidades de: Vegas de Itata - Perales, Quillón, Ñipas, San Fabián de Alico, Pueblo Seco y Trehuaco.
+3. Declárese como seleccionada la propuesta presentada por la localidad de Ñipas, comuna de Ránquil, para la intervención del Programa para Pequeñas Localidades, normado por el DS Nº 39 (V. y U.) de 2015, conforme a los considerandos 2º, 3º y 4º de la presente resolución.
