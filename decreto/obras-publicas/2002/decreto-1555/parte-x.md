@@ -53,6 +53,7 @@ Acceso a Michaihue.
 . El tramo urbano de la Ruta O-60, Concepción - Hualqui- Rere, sector: Concepción - Hualqui, desde el Puente Chacabuco hasta la Ruta 156, a través de: Costanera Ribera Norte 3, Av. Ribera Norte, Costanera Ribera Norte 5, Camino Chiguayante - Hualqui, Camino Quilacoya, Camino a Talcamávida, Puente Santa Juana y Ruta Santa Juana - Laja.
 . El tramo urbano de la Ruta 150, Concepción - Tomé, desde el límite urbano Sur de Tomé hasta la Ruta 154, a través de: Ruta Tomé - Penco, By Pass Penco y Ruta Penco - Concepción.
 . El tramo urbano de la Ruta O-680, Agua de La Gloria - El Queule - Hualqui, desde el límite urbano Metropolitano Norte de Concepción hasta la Ruta O-60, a través de: Ruta Chaimávida - Hualqui.
+. El sistema vial que interconecta los accesos a los puentes Bicentenario e Industrial, a través de: Avenida Ribera Sur, Violeta Parra y Avenida Ribera Sur.
 4º Declárase Caminos Públicos en las áreas urbanas de las siguientes Capitales de Provincia, dando continuidad a las rutas antes indicadas, a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Chillán:
 . El tramo urbano de la Ruta 5, Longitudinal Sur, sector: Perquilauquén - Río Renaico, desde el límite urbano Norte hasta el límite urbano Surponiente, a través del By Pass Chillán.
