@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 25 de noviembre de 2021.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Juan José Ossa Santa Cruz, Ministro Secretario General de la Presidencia.- Patricio Melero Abaroa, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Sebastián Valenzuela Agüero, Subsecretario de Justicia.

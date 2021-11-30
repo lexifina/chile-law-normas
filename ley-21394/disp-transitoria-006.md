@@ -1,0 +1,1 @@
+Artículo sexto.- Plazo para interponer el recurso de apelación. El recurso de apelación que procediere contra el auto de apertura del juicio oral, de la sentencia definitiva dictada en procedimiento abreviado y de la resolución que dictare el sobreseimiento definitivo o temporal, deberá entablarse dentro de los diez días siguientes a la notificación de la resolución impugnada.

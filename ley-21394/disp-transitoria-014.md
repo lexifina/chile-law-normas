@@ -1,0 +1,1 @@
+Artículo decimocuarto.- Por el lapso de un año, contado desde la publicación de la presente ley, las minutas a que hace referencia el artículo 682 del Código de Procedimiento Civil deberán presentarse por escrito.

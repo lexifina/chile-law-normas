@@ -1,0 +1,1 @@
+Artículo octavo.- Preparación del juicio simplificado. Si el imputado no admitiere responsabilidad, el juez procederá, en la misma audiencia e inmediatamente, a la preparación del juicio simplificado, salvo que esta audiencia coincida con la del artículo 132 del Código Procesal Penal, en cuyo caso la preparación del juicio podrá realizarse a más tardar dentro de trigésimo día.
