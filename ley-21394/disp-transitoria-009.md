@@ -1,0 +1,1 @@
+Artículo noveno.- Audiencia de lectura de sentencia de juicio simplificado. El juez pronunciará su decisión de absolución o condena, y fijará una audiencia, dentro de los diez días próximos, para dar a conocer el texto escrito de la sentencia.
