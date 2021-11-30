@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- SEBASTIAN PIÑERA ECHENIQUE, Presidente de la República.- Gonzalo Blumel Mac-Iver, Ministro del Interior y Seguridad Pública.- Teodoro Ribera Neumann, Ministro de Relaciones Exteriores.- Alberto Espina Otero, Ministro de Defensa Nacional.- Jaime Mañalich Muxi, Ministro de Salud.
-Lo que transcribo a Ud. Para su conocimiento.- Saluda Atte. a Ud., Juan Francisco Galli Basili, Subsecretario del Interior.
