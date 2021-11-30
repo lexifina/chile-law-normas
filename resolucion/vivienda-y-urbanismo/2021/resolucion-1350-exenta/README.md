@@ -1,6 +1,6 @@
 # Resolución 1350 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: MODIFÍCASE LA RESOLUCIÓN Nº 325 EXENTA (V. Y U.), DE 2021, Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS, INTEGRADOS POR PERSONAS DEL PROGRAMA DE ASENTAMIENTOS PRECARIOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, EN LOS MESES DE ABRIL, JUNIO, JULIO, AGOSTO Y NOVIEMBRE DE 2021 Y APRUEBA PROYECTOS SELECCIONADOS EN EL MES DE JUNIO DE 2021, CORRESPONDIENTE A LOS PROYECTOS CALIFICADOS HASTA EL DÍA 10 DE JUNIO DE 2021
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1164112&idVersion=2021-08-24>
-- Date: 2021-08-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de agosto de 2021 (2021-08-24); publicada en el Diario Oficial el 24 de agosto de 2021, promulgada el 19 de agosto de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1164112&idVersion=2021-11-30>
+- Date: 2021-11-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de noviembre de 2021 (2021-11-30))
 - Text layer: html
 - Units: full text (no article headings found)
