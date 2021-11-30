@@ -1,0 +1,2 @@
+1°.- Modifíquese la resolución exenta Nº 1.099, de 3 de noviembre de 2021, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el RUT de la empresa, reemplazándose por el RUT Nº 77.619.830-7.
+2º.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 1.099, de 3 de noviembre de 2021, del Ministerio de Salud.
