@@ -1,0 +1,1 @@
+Artículo decimonoveno.- A partir de la publicación de la presente ley, y por el lapso de un año, modifícase el inciso segundo del artículo 65 de la ley Nº 19.668, que crea los Tribunales de Familia, ampliándose el plazo para dictar sentencia de cinco a diez días.".
