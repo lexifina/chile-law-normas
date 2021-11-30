@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo de Asociación de Economía Digital" entre la República de Chile, Nueva Zelanda y la República de Singapur, suscrito el 11 de junio de 2020; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
