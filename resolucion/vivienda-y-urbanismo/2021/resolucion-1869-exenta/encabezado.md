@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN N° 1.705 EXENTA (V. Y U.), DE 2021, QUE LLAMA A GRUPOS ORGANIZADOS A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA, PARA LA ADQUISICIÓN DE TERRENOS Y DESARROLLO DE PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS, EN EL SENTIDO QUE INDICA
+Santiago, 25 de noviembre de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1.869 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda, en adelante también DS N° 49;
+b) Lo dispuesto en la Glosa 12 Asociada a la Partida 18 del Presupuesto del Ministerio de Vivienda y Urbanismo para el año 2021, aprobado por la ley N° 21.289, relativa a la facultad para permitir la selección y asignación de subsidios por montos superiores a los establecidos en el DS N° 49 (V. y U.), de 2011, con el objeto de financiar la adquisición y/o habilitación de terrenos;
+c) La resolución exenta N° 1.705 (V. y U.), de 2021, que llama a grupos organizados a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, y sus modificaciones, en la alternativa de postulación colectiva, para la adquisición de terrenos y desarrollo de proyectos de construcción en nuevos terrenos, y
+Considerando:
+a) Que la Ley de Presupuestos del Sector Público del año 2021, otorga la facultad de asignar montos mayores de subsidio para facilitar la adquisición y/o habilitación de terrenos bien localizados y así propender a la construcción de viviendas para familias vulnerables en comunas de mayor valor de suelo, revirtiendo procesos de segregación socio urbana;
+b) Que mediante la resolución indicada en el Visto c) precedente se llamó a concurso a grupos organizados para el otorgamiento de subsidios habitacionales para la adquisición de terrenos y construcción de viviendas, conforme a la facultad indicada en el Considerando anterior;
+c) Que se ha estimado necesario ampliar las opciones de acceso a terrenos de carácter público que requieran subdivisiones, con aptitud para el desarrollo de proyectos habitacionales;
+d) Los correos electrónicos de fecha 23 de noviembre del año 2021, que dan cuenta de la conformidad del Jefe de División de Política Habitacional y de la Jefa de División Jurídica, con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
