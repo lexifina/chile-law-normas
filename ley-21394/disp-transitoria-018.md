@@ -1,0 +1,1 @@
+Artículo decimoctavo.- El reglamento a que hace referencia el artículo 409 bis del Código Orgánico de Tribunales, que se incorpora a través del numeral 13) del artículo 6° de esta ley, deberá dictarse en el plazo de seis meses desde la publicación de la presente ley.
