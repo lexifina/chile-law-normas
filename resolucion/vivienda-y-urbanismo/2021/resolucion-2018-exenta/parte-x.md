@@ -1,0 +1,1 @@
+Por resolución exenta N° 2.018, de 10 de noviembre de 2021, de Serviu Región de Antofagasta, conforme el artículo 51 de la ley 16.391 y DL Nº 2.186, de 1978, para desarrollar el proyecto "Construcción Obras de Vialidad Conexión Topater - Eje Balmaceda, Calama", en la comuna de Calama, provincia El Loa, Región de Antofagasta, se dispuso la expropiación de los siguientes inmuebles:
