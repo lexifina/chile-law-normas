@@ -1,0 +1,6 @@
+# Resolución 1064 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN REGIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD DE CONSTRUCCIÓN EN SITIO RESIDENTE, CON PROYECTO DESARROLLADO, DEL PROGRAMA DE HABITABILIDAD RURAL REGULADO POR EL DS 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, DESTINADO A LA ATENCIÓN DE COMUNIDADES QUE CUENTEN CON ASESORÍA OTORGADA POR UNA ENTIDAD DE GESTIÓN RURAL CON CONVENIO REGIONAL DE ASISTENCIA TÉCNICA VIGENTE A LA FECHA DE POSTULACIÓN, EN LA REGIÓN DE LA ARAUCANÍA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1169343&idVersion=2021-12-02>
+- Date: 2021-12-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de diciembre de 2021 (2021-12-02); publicada en el Diario Oficial el 2 de diciembre de 2021, promulgada el 25 de noviembre de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
