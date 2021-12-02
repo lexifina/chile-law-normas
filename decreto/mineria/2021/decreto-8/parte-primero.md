@@ -1,0 +1,1 @@
+Artículo primero: Renuévase por un periodo de dos años, a contar del día 22 de agosto de 2020, la designación de doña María Cristina Betancour Muñoz, Ingeniera Comercial, cédula de identidad número 10.709.643-4, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre.
