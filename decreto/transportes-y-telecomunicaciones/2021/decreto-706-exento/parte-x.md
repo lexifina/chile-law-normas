@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, cuyo titular es la empresa Axess Networks Solutions Chile S.A. (Ex Axesat Chile S.A.), RUT Nº 76.218.919-4, con domicilio en Isidora Goyenechea N° 3365, oficina 905, de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria modificar el satélite de operación, autorizado mediante decreto exento N° 471, de 2019, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+2. Los plazos máximos se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
