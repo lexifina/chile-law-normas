@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia que, por razones de necesidad de funcionamiento del Consejo de la Comisión Chilena del Cobre (Cochilco) la persona precedentemente señalada, ha asumido sus funciones de Consejera, a contar de la fecha descrita en el artículo anterior, sin esperar la total tramitación del presente decreto.
