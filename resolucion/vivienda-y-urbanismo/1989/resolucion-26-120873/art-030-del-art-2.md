@@ -4,13 +4,19 @@ ZONA A:
 a) Usos de Suelo
 a.1) Usos Permitidos:
 a.1.1 Residencial: Vivienda
-Edificaciones y locales
-destinados al hospedaje,
-con las excepciones
-indicadas en a.2.1)
+Edificaciones
+y locales
+destinados al
+hospedaje,
+con las
+excepciones
+indicadas en
+a.2.1)
 a.1.2) Equipamiento: Científico
-Comercio, con las
-excepciones indicadas en
+Comercio,
+con las
+excepciones
+indicadas en
 a.2.2)
 Culto y Cultura
 Deporte, con las excepciones indicadas en a.2.2) Educación
@@ -23,29 +29,52 @@ Infraestructura de Transporte: Terminales rodoviarios, terminales ferroviarios y
 a.1.5) Espacio Público
 a.1.6) Area Verde
 a.2) Usos Prohibidos:
-a.2.1) Residencial: Edificaciones y locales
-destinados al hospedaje (se
-exceptúan aquellos alojamientos
-turísticos que se encuentren
-clasificados y/o calificados
+a.2.1) Residencial: Edificaciones y
+locales
+destinados al
+hospedaje
+(se exceptúan
+aquellos
+alojamientos
+turísticos
+que se encuentren
+clasificados y/o
+calificados
 por SERNATUR).
-a.2.2) Equipamiento: Comercio: Ferias libres, playas
-de estacionamiento comercial,
-establecimientos de venta
-minorista de combustibles
-líquidos y/o centros de
-servicio automotriz (excepto en
+a.2.2) Equipamiento: Comercio: Ferias
+libres, playas
+de estacionamiento
+comercial,
+establecimientos
+de venta minorista
+de combustibles
+líquidos y/o centros
+de servicio
+automotriz
+(excepto en
 subterráneos).
 Edificaciones y locales destinados al hospedaje con servicios comerciales adjuntos (se exceptúan aquellos alojamientos turísticos que se encuentren clasificados y/o calificados por SERNATUR).
-Deporte: Estadios, canchas, centros deportivos, medialunas y/o coliseos.
-Esparcimiento: Zoológicos, hipódromos, circos y/o parques de entretenciones, zonas de picnic, casinos de juegos y/o quintas de recreo.
+Deporte: Estadios, canchas,
+centros deportivos,
+medialunas y/o
+coliseos.
+Esparcimiento: Zoológicos,
+hipódromos, circos
+y/o parques de
+entretenciones,
+zonas de picnic,
+casinos de juegos
+y/o quintas de
+recreo.
 Salud: Cementerios.
-Seguridad: Bases militares y/o cárceles.
+Seguridad: Bases militares
+y/o cárceles.
 a.2.3) Actividades Productivas: se exceptúan las actividades indicadas como permitidas en el punto a.1.3).
-a.2.4) Infraestructura: Infraestructura Sanitaria:
+a.2.4) Infraestructura:
+Infraestructura Sanitaria:
 Plantas y/o botaderos de basura.
-b) Superficie subdivisión predial
-mínima: 500 m2.
+b) Superficie subdivisión
+predial mínima: 500 m2.
 c) Coeficiente máximo de
 ocupación del suelo: 1.0.
 d) Sistema de agrupamiento: Aislado,
@@ -69,7 +98,7 @@ establecidos en el D.S. Nº1.551 del 3 de diciembre de 1986, Ministerio de Educa
 Zona de Conservación Histórica A2 - Teatro Municipal
 i) El sistema de agrupamiento será Continuo. ii La altura mínima de la edificación continua será de 12m. y la máxima de 18m.
 Zona de Conservación Histórica A3 - Barrio Cívico i) El sistema de agrupamiento será Continuo.
-ii) Las normas de edificación serán las establecidas en el Seccional Sector Barrio Cívico D.S. Nº 3.424 (M.O.P.), de 27 de agosto del año 1937 .
+ii) Las normas de edificación serán las establecidas en el Seccional Sector Barrio Cívico D.S. Nº 3.424 (M.O.P.), de 27 de agosto del año 1937.
 Zona de Conservación Histórica A4 - Cerro Santa Lucía
 i) El sistema de agrupamiento será Continuo.
 ii) La altura mínima de la edificación continua será de 12 m. y la máxima de 18m.
@@ -88,39 +117,63 @@ Sector Especial A7, Alameda Libertador Bernardo O'Higgins - Oriente
 a) Usos de Suelo
 a.1) Usos Prohibidos:
 a.1.1) Residencial: Edificaciones y locales
-destinados al hospedaje (se
-exceptúan aquellos alojamientos
-turísticos que se encuentren
-clasificados y/o calificados
-por SERNATUR).
-a.1.2) Equipamiento: Comercio: Cabaret y/o café
-espectáculos. Ferias libres.
-Edificios de estacionamiento y
-playas de estacionamiento
-comercial. Servicentros,
-establecimiento de venta
-minorista de combustibles
-líquidos y/o centros de
-servicio automotriz.
-Edificaciones y locales
-destinados al hospedaje con
-servicios comerciales adjuntos
+destinados al hospedaje
 (se exceptúan aquellos
-alojamientos turísticos que se
-encuentren clasificados y/o
-calificados por SERNATUR).
-Esparcimiento: Hipódromos, circos, parques de
-entretenciones, casinos de
-juego, quintas de recreo,
-juegos electrónicos y/o videos.
-Servicios: Casas y/o salas de
-masajes.
+alojamientos turísticos
+que se encuentren
+clasificados y/o
+calificados
+por SERNATUR).
+a.1.2) Equipamiento: Comercio: Cabaret y/o
+café espectáculos.
+Ferias libres.
+Edificios de
+estacionamiento
+y playas de
+estacionamiento
+comercial.
+Servicentros,
+establecimiento
+de venta minorista
+de combustibles
+líquidos y/o centros
+de servicio
+automotriz.
+Edificaciones y
+locales destinados
+al hospedaje con
+servicios comerciales
+adjuntos (se
+exceptúan aquellos
+alojamientos
+turísticos que se
+encuentren clasificados
+y/o calificados por
+SERNATUR).
+Esparcimiento: Hipódromos, circos,
+parques de
+entretenciones,
+casinos de juego,
+quintas de recreo,
+juegos
+electrónicos
+y/o videos.
+Servicios: Casas y/o salas
+de masajes.
 a.1.3) Actividades
-Productivas: Se exceptúan las actividades
-indicadas como permitidas en el
-punto a.1.3), de la Zona A.
+Productivas: Se exceptúan las
+actividades
+indicadas como
+permitidas
+en el punto
+a.1.3), de la
+Zona A.
 a.1.4) Infraestructura:
-Infraestructura de Transporte: Terminales rodoviarios, ferroviarios y/o helipuertos.
+Infraestructura
+de Transporte: Terminales
+rodoviarios,
+ferroviarios
+y/o helipuertos.
 b) El sistema de agrupamiento será Continuo.
 c) Altura única de continuidad será de 25 m. No se permitirá la construcción aislada sobre continua.
 d) Los edificios con fachada hacia la Alameda Libertador Bernardo O'Higgins deberán contemplar un zócalo que mantenga la altura del zócalo de las construcciones existentes en la misma cuadra, la cual corresponde a 1/3 de la altura total del primer piso.
@@ -130,32 +183,58 @@ a) Usos de suelo:
 a.1) Usos Prohibidos:
 En la manzana comprendida por las calles Ismael Valdés Vergara, José Miguel de la Barra y calle Monjitas, todos los usos de suelo estarán prohibidos a excepción de: Residencial: Vivienda y Equipamiento: Servicios profesionales o privados.
 En el resto del sector los usos prohibidos son los siguientes:
-a.1.1) Residencial: Edificaciones y locales
-destinados al hospedaje (se
-exceptúan aquellos alojamientos
-turísticos que se encuentren
-clasificados y/o calificados
-por SERNATUR).
-a.1.2) Equipamiento: Comercio: Cabaret y/o café
-espectáculos. Edificaciones y
-locales destinados al hospedaje
-con servicios comerciales
-adjuntos(se exceptúan aquellos
-alojamientos turísticos que se
-encuentren clasificados y/o
-calificados por SERNATUR).
-Ferias libres. Edificios de estacionamiento y
-playas de estacionamiento
-comercial. Servicentros,
-establecimiento de venta
-minorista de combustibles
-líquidos y/o centros de
-servicio automotriz.
-Esparcimiento: Hipódromos, circos, parques de
-entretenciones, casinos de
-juego, quintas de recreo,
-juegos electrónicos y/o videos.
-Servicios: Casas y/o salas de masajes.
+a.1.1) Residencial: Edificaciones y
+locales destinados
+al hospedaje
+(se exceptúan
+aquellos
+alojamientos
+turísticos
+que se encuentren
+clasificados y/o
+calificados por
+SERNATUR).
+a.1.2) Equipamiento: Comercio: Cabaret
+y/o café
+espectáculos.
+Edificaciones y
+locales destinados
+al hospedaje
+con servicios
+comerciales
+adjuntos
+(se exceptúan
+aquellos
+alojamientos
+turísticos
+que se encuentren
+clasificados y/o
+calificados por
+SERNATUR).
+Ferias libres. Edificios de
+estacionamiento
+y playas de
+estacionamiento
+comercial.
+Servicentros,
+establecimiento
+de venta
+minorista
+de combustibles
+líquidos y/o
+centros de
+servicio
+automotriz.
+Esparcimiento: Hipódromos,
+circos,
+parques de
+entretenciones,
+casinos de juego,
+quintas de recreo,
+juegos electrónicos
+y/o videos.
+Servicios: Casas y/o salas
+de masajes.
 a.1.3) Actividades Productivas, se exceptúan las actividades indicadas como permitidas en el punto a.1.3), de la Zona A.
 a.1.4) Infraestructura:
 Infraestructura de Transporte: Terminales rodoviarios, ferroviarios y/o helipuertos.
@@ -175,23 +254,25 @@ a) Usos de Suelo
 a.1) Usos Permitidos:
 a.1.1) Residencial
 a.1.2) Equipamiento: Científico
-Comercio, con las
-excepciones indicadas en
-a.2.1)
+Comercio, con
+las excepciones
+indicadas
+en a.2.1)
 Culto y Cultura
 Deporte, con las
-excepciones indicadas en
-a.2.1)
-Educación
-Esparcimiento, con las
-excepciones indicadas en
-a.2.1)
-Salud, con las excepciones
+excepciones
+indicadas
+en a.2.1) Educación
+Esparcimiento,
+con las
+excepciones i
+ndicadas
+en a.2.1) Salud,
+con las excepciones
 indicadas en a.2.1)
 Seguridad, con las
-excepciones indicadas en
-a.2.1)
-Servicios
+excepciones indicadas
+en a.2.1) Servicios
 Social
 a.1.3) Actividades Productivas:
 Taller Artesanal de acuerdo a la definición establecida en el artículo 9 y siempre y cuando cumpla con las condiciones definidas en la letra b.2) del mismo artículo 9 de la presente Ordenanza y de acuerdo al listado de códigos CIIU N°2, incluido al final del presente capítulo IV.
@@ -204,38 +285,58 @@ Infraestructura Sanitaria: Con las excepciones indicadas en a.2.3)
 a.1.5) Espacio Público
 a.1.6) Areas Verdes
 a.2) Usos Prohibidos:
-a.2.1) Equipamiento: Comercio: Ferias libres,
-playas de estacionamiento
-comercial, este último uso se
-prohibe en los siguientes
+a.2.1) Equipamiento: Comercio: Ferias
+libres, playas de
+estacionamiento
+comercial, este
+último uso se
+prohíbe en los
+siguientes
 sectores:
 Sector a: Zona B, comprendida al oriente de la Av. Pdte. Jorge Alessandri R. y al norte de la Alameda Libertador Bernardo O'Higgins.
-Sector b: Norte: Límite sur de la Zona A, entre
-calles San Francisco y San
-Isidro.
-Sur: Calle Tarapacá entre calles San
-Francisco y Santa Rosa y calle
-Curicó entre calles Santa Rosa y
+Sector b:
+Norte: Límite sur de la
+Zona A, entre
+calles San Francisco
+y San Isidro.
+Sur: Calle Tarapacá entre
+calles San Francisco
+y Santa Rosa y calle
+Curicó entre calles
+Santa Rosa y
 San Isidro.
-Oriente: Calle San Isidro entre límite sur
-de la Zona A y calle Curicó.
-Poniente: Calle San Francisco entre límite
-sur de la Zona A y calle
+Oriente: Calle San Isidro
+entre límite sur
+de la Zona A y
+calle Curicó.
+Poniente: Calle San Francisco
+entre límite sur de
+la Zona A y calle
 Tarapacá.
-Sector c: Norte: Límite sur de la Zona A, entre
-calles Lord Cochrane y San Diego.
-Sur: Calle Eleuterio Ramírez entre
-calles Lord Cochrane y San Diego.
-Oriente: Calle San Diego entre límite sur
-de la Zona A y calle Eleuterio
+Sector c:
+Norte: Límite sur de la
+Zona A, entre
+calles Lord Cochrane
+y San Diego.
+Sur: Calle Eleuterio
+Ramírez entre
+calles Lord Cochrane
+y San Diego.
+Oriente: Calle San Diego
+entre límite sur
+de la Zona A y
+calle Eleuterio
 Ramírez.
-Poniente: Calle Lord Cochrane entre Alameda
-Libertador Bernardo O.Higgins y
+Poniente: Calle Lord Cochrane
+entre Alameda
+Libertador Bernardo
+O.Higgins y
 calle Eleuterio Ramírez.
 Deportes: Medialunas.
 Esparcimiento: Hipódromos y zoológicos.
 Salud: Cementerios.
-Seguridad: Bases militares, cuarteles y/o cárceles.
+Seguridad: Bases militares,
+cuarteles y/o cárceles.
 a.2.2) Actividades Productivas, se exceptúan:
 Las industrias y talleres que cumplan con la definición y las condiciones establecidas en el artículo 9, letra b.2) de la presente Ordenanza, de acuerdo al listado de giros con código CIIU N° 2, señalado al final del presente Capítulo IV, siempre y cuando se localicen en el sector al sur de Alameda Libertador Bernardo O.Higgins y al oriente de Av. Pdte. J. Alessandri R.
 a.2.3) Infraestructura:
@@ -271,8 +372,7 @@ ii) La altura mínima de edificación será de 9 m. y la máxima de 35 m., por s
 iii) Los límites de la Zona Típica serán los
 establecidos en el D.S. Nº 126 de 7 de febrero de 1983, Ministerio de Educación.
 Zona de Conservación Histórica B3, Catedral - Almte. Barroso - Gral. Bulnes - calle Concha y Toro
-a) Superficie subdivisión predial mínima: 250
-m2.
+a) Superficie subdivisión predial mínima: 250 m2.
 b) Coeficiente máximo de ocupación de suelo:
 0.6 para usos residenciales y/o establecimientos
 de educación superior.
@@ -324,15 +424,20 @@ Sector Especial B8 - Alameda Libertador Bernardo O'Higgins
 a) Usos de Suelo
 a.1) Usos Permitidos:
 a.1.1) Residencial: Vivienda
-Edificaciones y locales
-destinados al hospedaje, con
-las excepciones indicadas en
+Edificaciones
+y locales
+destinados al
+hospedaje, con
+las excepciones
+indicadas en
 a.2.1)
 a.1.2) Equipamiento: Científico
-Comercio, con las excepciones
+Comercio, con
+las excepciones
 indicadas en a.2.2)
 Culto y Cultura
-Deporte, con las excepciones
+Deporte, con
+las excepciones
 indicadas en a.2.2)
 Educación
 Esparcimiento, con las excepciones indicadas en a.2.2) Salud, con las excepciones indicadas en a.2.2) Seguridad, con las excepciones indicadas en a.2.2) Servicios Social
@@ -343,55 +448,99 @@ Infraestructura de Transporte: Terminales rodoviarios, terminales ferroviarios y
 Infraestructura Sanitaria: Con las excepciones
 indicadas en a.2.4).
 a.2) Usos Prohibidos:
-a.2.1) Residencial: Edificaciones y locales
-destinados al hospedaje (se
-exceptúan aquellos alojamientos
-turísticos que se encuentren
-clasificados y/o calificados
+a.2.1) Residencial: Edificaciones y
+locales
+destinados al
+hospedaje (se
+exceptúan aquellos
+alojamientos
+turísticos que
+se encuentren
+clasificados
+y/o calificados
 por SERNATUR).
-a.2.2) Equipamiento: Comercio: Ferias libres,
-supermercados, excepto si
-cumplen con las siguientes
-condiciones: Superficie
-predial máxima de 1.000 m2,
-estacionamientos subterráneos,
-carga y descarga al interior
-del predio y superficie total
-edificada de 2.000 m2. como
-máximo. Establecimiento de
-venta de combustibles
-líquidos, incluidas estaciones
-de servicios, servicentros y/o
-centros de servicios
-automotriz. Venta de motores,
-máquinas y equipos y/o sus
-repuestos, venta de vehículos
-motorizados y/o repuestos de
-vehículos motorizados, venta
-de casas prefabricadas y/o
-rodantes, casas de remate,
-reciclaje de papeles,
-cartones, fierros, plásticos,
-botellas y/o envases de
-cualquier tipo y playas de
-estacionamiento comercial.
-Edificaciones y locales
-destinados al hospedaje con
-servicios comerciales adjuntos
-(se exceptúan aquellos
-alojamientos turísticos que se
-encuentren clasificados y/o
-calificados por SERNATUR).
+a.2.2) Equipamiento:
+Comercio: Ferias
+libres,
+supermercados,
+excepto si
+cumplen con
+las siguientes
+condiciones: S
+Superficie
+predial máxima
+de 1.000 m2,
+estacionamientos
+subterráneos,
+carga y descarga
+al interior
+del predio y
+superficie total
+edificada de
+2.000 m2. como
+máximo.
+Establecimiento de
+venta de
+combustibles
+líquidos,
+incluidas estaciones
+de servicios,
+servicentros y/o
+centros de
+servicios
+automotriz. Venta
+de motores,
+máquinas y
+equipos y/o sus
+repuestos, venta
+de vehículos
+motorizados y/o
+repuestos de
+vehículos
+motorizados,
+venta de casas
+prefabricadas y/o
+rodantes, casas
+de remate,
+reciclaje de
+papeles,
+cartones, fierros,
+plásticos,
+botellas y/o
+envases de
+cualquier tipo
+y playas de
+estacionamiento
+comercial.
+Edificaciones y
+locales
+destinados al
+hospedaje con
+servicios
+comerciales
+adjuntos
+(se exceptúan
+aquellos
+alojamientos
+turísticos que se
+encuentren
+clasificados y/o
+calificados por
+SERNATUR).
 Deporte: Medialunas, baños
 turcos y/o saunas.
 Esparcimiento: Circos, casinos
-de juegos, quintas de recreo,
-juegos electrónicos y/o videos
-y/o establecimientos de juegos
+de juegos,
+quintas de recreo,
+juegos electrónicos
+y/o videos
+y/o establecimientos
+de juegos
 de azar.
 Salud: Cementerios.
 Seguridad: Bases militares,
-cuarteles y/o cárceles.
+cuarteles y/o
+cárceles.
 a.2.3) Actividades Productivas: se exceptúan las actividades indicadas como permitidas en el punto a.1.3).
 a.2.4) Infraestructura:
 Infraestructura de Transporte: Depósito de buses y/o plantas de revisión técnica.
@@ -661,7 +810,8 @@ e) Alturas y Distanciamientos
 La altura del cuerpo edificado paralelo a la calle será de 9m la mínima y 12m la máxima.
 La altura de edificación de las alas laterales, centrales o paralelas al cuerpo edificado a la calle será 6m la mínima y 9m la máxima.
 Sobre las alturas máximas indicadas no se admitirá la edificación aislada por sobre la continua.
-f) Porcentaje mínimo de área libre para usos residenciales y/o establecimientos de educación superior: 40% a nivel natural del terreno g) Porcentaje mínimo de jardines para usos
+f) Porcentaje mínimo de área libre para usos residenciales y/o establecimientos de educación superior: 40% a nivel natural del terreno
+g) Porcentaje mínimo de jardines para usos
 residenciales: 40% de la superficie destinada a área libre, debiendo considerar la plantación de 5 árboles como mínimo por cada 100m2 de la superficie destinada a jardín.
 h) Los proyectos de ampliación que se presenten, en inmuebles declarados Monumento Histórico o de Conservación Histórica, sólo podrán hacerlo hacia el deslinde posterior, no admitiéndose ampliaciones en el frontis de la propiedad, debiendo el antejardín, si lo hubiere, conservar el carácter de tal.
 Estas ampliaciones deben dejar libres dos fachadas en el caso de pareo y de tres en el caso de ser aisladas. No podrán sobrepasar la altura del inmueble existente ni tampoco superar las condiciones de edificación definidas por la presente Ordenanza para esta zona. El Director de Obras Municipales podrá admitir que dicha ampliación tenga una mayor altura que la del inmueble declarado Monumento Histórico o de Conservación Histórica, sólo en casos calificados, y en las condiciones que se determine en cada caso.
@@ -2519,3 +2669,6 @@ artículos textiles de uso doméstico
 SERVICIOS PROFESIONALES NO CLASIFICADOS EN OTRA PARTE
 95921 Estudios fotográficos, fotógrafos (talleres de
 fotografía)
+El 3.4 del numeral 3º del Decreto 3202, Municipalidad de Santiago, publicado el 30.10.2015, modifica la presente norma de la manera que la propia norma indica.
+El numeral 3.1 del numeral 3 del Decreto 6847, Municipalidad de Santiago, publicado el 02.12.2021, modifica el Artículo 30, incorporando un nuevo Sector Especial D11 - "Población Centenario", como señala la citada norma.
+El 3.2 del numeral 3º del Decreto 3202, Municipalidad de Santiago, publicado el 30.10.2015, modifica el texto de la Ordenanza Local del Plan Regulador Comunal de Santiago, reemplazando la denominación "PRS - 02D" por "PRS - 02E" Zona A, Letra p), Zona B, letra i) y Zona D, letra g).
