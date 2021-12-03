@@ -1,3 +1,1 @@
-Cuarto.- Déjase constancia que el Coordinador del Panel convocará a las sesiones del mismo según lo establecido en el acuerdo de funcionamiento y en tal calidad le corresponderán, especialmente, las siguientes funciones:
-a) Dirigir y coordinar las reuniones de trabajo del Panel.
-b) Comunicar e informar al Ministerio de Desarrollo Social y Familia sobre el desarrollo de las tareas realizadas y los acuerdos logrados por el Panel.
+Cuarto.- Establézcase que el apoyo técnico y administrativo que se requiere para el funcionamiento del Panel será proporcionado por el Ministerio de Desarrollo Social y Familia a través de la Subsecretaría de Evaluación Social. Para estos efectos, la Subsecretaría de Evaluación Social podrá disponer de un (una) funcionario(a) de su dependencia que colabore en la labor de coordinación del panel.
