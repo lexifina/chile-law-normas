@@ -1,0 +1,1 @@
+10. Los participantes que a la fecha de entrada en vigor de la presente resolución se encuentren inscritos en el Sistema de Registro Agrícola, solo deberán suscribir el Acuerdo Operacional de Inocuidad.

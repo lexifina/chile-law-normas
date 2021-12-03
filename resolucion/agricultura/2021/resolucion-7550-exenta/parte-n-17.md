@@ -1,0 +1,1 @@
+17. El Servicio podrá aplicar medidas a los participantes que no cumplan con lo establecido en la presente resolución, el Acuerdo Operacional de Inocuidad, o los instructivos y/o documentos específicos que el Servicio establezca.
