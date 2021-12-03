@@ -1,1 +1,1 @@
-Quinto.- Establézcase que el apoyo técnico y administrativo que se requiere para el funcionamiento del Panel será proporcionado por el Ministerio de Desarrollo Social y Familia a través de la Subsecretaría de Evaluación Social.
+Quinto.- Déjase constancia que los gastos que se originen con ocasión de las labores del Panel, serán de cargo del presupuesto de la Subsecretaría de Evaluación Social.
