@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 12 de abril de 2021, a doña Magnolia de la Luz María Saavedra Salas, RUN N° 13.454.472-4, de profesión Periodista, en el cargo de Secretaria Regional Ministerial de Economía, Fomento y Turismo de la Región Metropolitana, grado 5° de la E.U.S, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+2. Déjese constancia que, por razones de buen servicio, la Srta. Saavedra Salas asumió sus funciones el 12 de abril de 2021.
+Que, tendrá derecho a percibir Asignación Profesional según el artículo 19° de la ley N° 19.185, por su título de Periodista,
+3. Impútese el gasto que demande el presente decreto al Subtítulo 21, ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2021, de la Subsecretaría de Economia y Empresas de Menor Tamaño.
