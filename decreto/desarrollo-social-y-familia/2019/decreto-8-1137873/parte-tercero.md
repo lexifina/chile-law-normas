@@ -1,5 +1,5 @@
 Tercero.- Desígnase como miembros del panel a las siguientes personas:
-1) Slaven Antonio Razmilic Burgos RUN 10.609.361-K, quien será su Coordinador.
+1) Rodrigo Osvaldo Valdés Pulido RUN 8.267.804-2". quien será su Coordinador.
 2) David Bravo Urrutia RUN 9.798.861-7.
 3) Carolina Velasco Ortúzar RUN 10.333.461-6.
 4) Andrea Isabel Repetto Lisboa RUN 8.795.355-6.
