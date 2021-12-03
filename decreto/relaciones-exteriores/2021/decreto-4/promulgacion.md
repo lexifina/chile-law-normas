@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Andrés Allamand, Ministro de Relaciones Exteriores.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Enrique Paris Mancilla, Ministro de Salud.- María Emilia Undurraga Marimón, Ministra de Agricultura.
+Lo que transcribo a Us. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
