@@ -1,0 +1,1 @@
+6. El Servicio, a través de las acciones de control oficial de inocuidad comprobará la eficacia de la implementación y mantención de los sistemas de aseguramiento de la inocuidad que cada participante ha definido, en base al riesgo de su propio proceso.
