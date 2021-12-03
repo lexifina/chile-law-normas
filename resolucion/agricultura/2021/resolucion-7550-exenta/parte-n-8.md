@@ -1,0 +1,1 @@
+8. Todo participante de la cadena agroalimentaria de exportación que realice una o más de las siguientes actividades: Producción, importación, procesamiento, embalaje, almacenamiento y exportación de productos hortofrutícolas primarios destinados a la exportación, deberá inscribirse ante el SAG de acuerdo al procedimiento definido por el Servicio.

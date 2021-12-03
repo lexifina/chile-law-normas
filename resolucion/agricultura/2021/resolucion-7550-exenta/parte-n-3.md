@@ -1,0 +1,1 @@
+3. El Sistema abarcará las frutas y hortalizas que tienen como uso previsto el consumo humano en el extranjero, en estado fresco, congelado, deshidratado o de naturaleza seca, que sean producidos, procesados, embalados y almacenados con fines de exportación, incluyendo frutas y hortalizas importadas que se procesan para la exportación.
