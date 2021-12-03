@@ -1,0 +1,1 @@
+1. Autorízase a la Chilletime S.p.A., RUT N° 77.205.401-7, para la comercialización en el país de las marcas de productos de tabaco Golden Virginia, GV, Café Crème, Drum, Bronx, Captain Black en la variantes y formatos indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
