@@ -1,0 +1,1 @@
+Artículo primero: Regularízase la integración del panel de expertos para la construcción de indicadores de caracterización socioeconómica en base a información obtenida desde registros administrativos, en el sentido de reemplazar, a contar del 6 de junio de 2021, a don Slaven Antonio Razmilic Burgos, por don Rodrigo Osvaldo Valdés Pulido, RUN 8.267.804-2.
