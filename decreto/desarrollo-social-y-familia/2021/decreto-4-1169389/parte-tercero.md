@@ -1,0 +1,1 @@
+Artículo tercero: Notifíquese el presente acto administrativo dentro del plazo de tres días hábiles contados desde su total tramitación a don Slaven Antonio Razmilic Burgos, para que tome conocimiento del cese de su participación en el aludido Panel, y en el caso de don Rodrigo Osvaldo Valdés Pulido, para que ratifique su voluntad en orden a participar en el mismo.
