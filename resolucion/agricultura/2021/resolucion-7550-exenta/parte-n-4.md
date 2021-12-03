@@ -1,0 +1,1 @@
+4. La coordinación del Sistema estará a cargo de la División de Protección Agrícola-Forestal y Semillas del Servicio Agrícola y Ganadero, a través del Departamento de Regulación y Control de Insumos y Productos Silvoagrícolas.

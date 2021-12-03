@@ -1,0 +1,1 @@
+2. Establézcase el Sistema de Registro Agrícola como el sistema informático oficial a través del cual cada participante deberá realizar su inscripción y declarar la información asociada a la actividad que desarrolla en la cadena agroalimentaria de exportación.

@@ -1,0 +1,1 @@
+1. Establézcase el Sistema de control oficial de inocuidad en la cadena agroalimentaria de los productos hortofrutícolas primarios destinados a la exportación, en adelante el Sistema, y cada uno de sus componentes.
