@@ -1,0 +1,1 @@
+Selecciónase al sistema de localidades denominado "Pangue y Sara de Lebu", de la comuna de Los Álamos, para la intervención del Programa para Pequeñas Localidades, en el marco del Llamado del año 2021, dispuesto por resolución exenta N° 1.200 (V. y U.), de fecha 19.07.2021, modificada por la N° 1.400 (V. y U.), de fecha 26.08.2021.
