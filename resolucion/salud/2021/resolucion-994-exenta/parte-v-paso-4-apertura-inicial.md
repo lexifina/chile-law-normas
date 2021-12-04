@@ -39,7 +39,7 @@ g. En los aforos antedichos se considerará a los trabajadores.
 h. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad.
 i. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 j. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
-105. De las actividades con interacción entre asistentes. La realización de este tipo de actividades, que no se desarrollen en residencias particulares, deberá cumplir con las siguientes reglas:
+105. De las actividades con interacción entre asistentes. La realización de este tipo de actividades, deberá cumplir con las siguientes reglas:
 a. El aforo máximo será de 100 personas en espacios cerrados y de 250 personas en espacios abiertos.
 b. Si la totalidad de los asistentes tiene Pase de Movilidad habilitado, el aforo máximo será de 250 personas en espacios cerrados y de 1.000 personas en espacios abiertos.
 c. En los aforos se considerará a los trabajadores.
@@ -47,6 +47,7 @@ d. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma
 e. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 f. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
 Sin perjuicio de lo dispuesto en las letras a. y b., el aforo total no podrá exceder de 1 persona por cada 4 metros cuadrados de la superficie útil destinada al público.
+En el caso de una convocatoria en residencia particular, el organizador no residente será responsable de garantizar el cumplimiento de los literales anteriores durante la actividad.
 106. De los Centros de Día para Adulto Mayor. El funcionamiento de los Centros de Día para Adultos Mayores estará sujeto a las siguientes reglas:
 a. Todos los asistentes deben contar con su Pase de Movilidad habilitado.
 b. El aforo máximo es de 10 personas en un espacio determinado, sea este abierto o cerrado.
