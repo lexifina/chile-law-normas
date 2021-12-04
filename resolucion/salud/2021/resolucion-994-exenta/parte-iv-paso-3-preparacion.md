@@ -37,7 +37,7 @@ g. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma
 h. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 i. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
 j. No obstante lo indicado en el literal b., si hay consumo de alimentos, los asistentes deben guardar una distancia de 1,5 metros entre sí.
-94. De las actividades con interacción entre asistentes. La realización de este tipo de actividades, que no se desarrollen en residencias particulares, deberá cumplir las siguientes reglas:
+94. De las actividades con interacción entre asistentes. La realización de este tipo de actividades, deberá cumplir las siguientes reglas:
 a. El aforo máximo será de 25 personas en espacios cerrados y de 100 personas en espacios abiertos.
 b. Si la totalidad de los asistentes tiene Pase de Movilidad habilitado, el aforo máximo será de 100 personas en espacios cerrados y de 200 personas en espacios abiertos.
 c. En los aforos antedichos se considerará a los trabajadores.
@@ -45,6 +45,7 @@ d. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma
 e. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 f. Los espacios cerrados deberán cumplir con la norma estándar de ventilación.
 g. Sin perjuicio de lo dispuesto en las letras a. y b., el aforo total no podrá exceder de 1 persona por cada 6 metros cuadrados de la superficie útil destinada al público.
+En el caso de una convocatoria en residencia particular, el organizador no residente será responsable de garantizar el cumplimiento de los literales anteriores durante la actividad.
 95. De los Centros de Día para Adulto Mayor. El funcionamiento de los Centros de Día para Adultos Mayores estará sujeto a las siguientes reglas:
 a. Todos los asistentes deben contar con su Pase de Movilidad habilitado.
 b. El aforo máximo es de 5 personas en un espacio determinado.
