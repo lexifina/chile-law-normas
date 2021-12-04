@@ -11,12 +11,14 @@ Paso 5: Apertura Avanzada
 a. Aforo total definido: Es aquella capacidad máxima determinada para un lugar, sin considerar las medidas sanitarias dispuestas en esta resolución.
 b. Espacio abierto o aire libre: aquel que no tiene techo o aquel que, teniendo techo, cuenta con más del 50% de su perímetro sin muros. No se considerará techo aquella estructura que permita la circulación de aire a través de ella.
 c. Espacio cerrado: aquel que tiene techo y más del 50% de su perímetro con muros.
-d. Actividades sin interacción entre asistentes: Son aquellas convocatorias de un grupo de personas a la misma hora en un determinado lugar, que no sea una residencia particular, en que se cumplen las siguientes condiciones copulativas:
+d. Actividades sin interacción entre asistentes: Son aquellas convocatorias de un grupo de personas a la misma hora en un determinado lugar, en que se cumplen las siguientes condiciones copulativas:
 i. Las personas mantienen una ubicación fija durante toda la duración de la actividad.
 ii. Los asistentes mantienen un metro lineal de distancia durante toda la duración de la actividad, o si existen asientos fijos e individuales, se dejará libre un asiento entre dos que puedan ocuparse.
 iii. No se consumen alimentos.
 iv. El uso de la mascarilla es permanente.
-e. Actividades con interacción entre asistentes: Son aquellas convocatorias de un grupo de personas a la misma hora en un determinado lugar, que no sea una residencia particular, en las que no se cumplen una o más de las condiciones señaladas en el literal anterior.
+En el caso que la convocatoria sea en una residencia particular, debe ser organizada por una persona que no sea residente de ella.
+e. Actividades con interacción entre asistentes: Son aquellas convocatorias de un grupo de personas a la misma hora en un determinado lugar, en las que no se cumplen una o más de las condiciones señaladas en el literal anterior.
+En el caso que la convocatoria sea en una residencia particular, debe ser organizada por una persona que no sea residente de ella.
 f. Restaurantes y lugares análogos: Es aquel establecimiento que cuenta con un giro comercial cuyo objeto sea el servicio de alimentación al público general, ya sea para llevar, o bien, que los asistentes permanezcan en una ubicación fija durante toda la prestación del servicio.
 g. Superficie útil: Es aquella parte de la superficie total de un recinto específicamente habilitada para uso de público, es decir, no incluye la superficie de muros, circulaciones verticales y aquellos lugares con acceso restringido a público, tales como oficinas de administración, bodegas o cocinas y por superficie útil de un espacio abierto aquella específicamente habilitada para uso de público, excluyendo otros espacios tales como estacionamientos o espacios del recinto en desuso.
 h. Norma estándar de ventilación: Aquella que mantiene un rango menor de 700 ppm de CO2 en el espacio ventilado. Esta norma es exigida para ciertas actividades que se permiten en espacios cerrados que se mencionan en el capítulo II de esta resolución.
