@@ -1,0 +1,1 @@
+Artículo tercero: En lo no expresamente modificado por el presente acto administrativo manténgase vigente lo dispuesto en las resoluciones administrativas exentas N°s. 1.884 de 2019, 435 y 202000219, ambas de 2020, todas de esta Subsecretaría de Estado.
