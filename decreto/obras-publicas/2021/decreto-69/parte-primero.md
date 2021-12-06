@@ -1,0 +1,1 @@
+Primero: Desígnase, por un período de cuatro (4) años, a contar del 26 de marzo de 2021, a doña Luz Elena Granier Bulnes, cédula nacional de identidad Nº 7.040.317-K, ingeniero comercial, como Directora Titular y Presidenta del Directorio de la sociedad "Fondo de Infraestructura S.A.", conforme a lo indicado en la letra a) del inciso segundo del artículo 15 de la ley Nº 21.082 .
