@@ -1,0 +1,1 @@
+Artículo segundo: Modifíquense los artículos tercero numeral 10, de la resolución administrativa exenta Nº 435 , y artículo primero , numeral 11, de la resolución administrativa exenta Nº 202000219 , ambas de 2020, de esta Subsecretaría de Estado, en el mismo sentido indicado en el artículo anterior, en virtud del contenido de la presente resolución.
