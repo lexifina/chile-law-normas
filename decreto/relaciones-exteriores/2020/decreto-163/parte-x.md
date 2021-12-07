@@ -1,0 +1,5 @@
+1. Contrátese al Sr. Germán Rocca Nazabal (RUN N° 9.387.719-5), a contar del 1 de enero al 31 de diciembre de 2021, y mientras sean necesarios sus servicios, siempre que no excedan del 31 de diciembre de 2021, como agregado a contrata, asimilado a 4ta Categoría Exterior, a fin de que preste funciones como agregado en el Consulado General de Chile en Miami, Estados Unidos.
+2. El Ministerio de Relaciones Exteriores podrá poner término anticipado al presente contrato, si los servicios de la persona indicada dejan de ser necesarios.
+3. Por razones impostergables de buen servicio, la persona antes individualizada dará continuidad a sus funciones, sin esperar la total tramitación del presente decreto.
+4. Exceptúase al Sr. Rocca Nazabal del cumplimiento del requisito de ingreso establecido en la letra d) del artículo 12 del DFL N° 33, antes citado, en razón de su Currículum Vitae.
+5. Impútese el gasto que corresponda al Subtítulo 21-02-001, del presupuesto corriente en moneda extranjera convertida en dólares del Ministerio de Relaciones Exteriores, del año presupuestario vigente.
