@@ -1,0 +1,5 @@
+1. Contrátese a la Sra. Camila Constanza García Pérez (RUN N° 17.084.302-9), a contar del 1 de enero al 31 de diciembre de 2021, y mientras sean necesarios sus servicios, siempre que no excedan del 31 de diciembre de 2021, como Agregada a contrata, asimilada a 5ª Categoría Exterior, a fin de que preste funciones como Agregada en la Embajada de Chile en Estados Unidos de América.
+2. El Ministerio de Relaciones Exteriores podrá poner término anticipado al presente contrato, si los servicios de la persona indicada dejan de ser necesarios.
+3. Por razones impostergables de buen servicio, la persona antes individualizada dará continuidad a sus funciones, sin esperar la total tramitación del presente decreto.
+4. Exceptúase a la Sra. García Pérez del cumplimiento del requisito de ingreso establecido en la letra d) del artículo 12 del DFL N° 33, antes citada, en razón de su Currículum Vitae.
+5. Impútese el gasto que corresponda al Subtítulo 21-02-001, del presupuesto corriente en moneda extranjera convertida en dólares del Ministerio de Relaciones Exteriores, del año presupuestario vigente.
