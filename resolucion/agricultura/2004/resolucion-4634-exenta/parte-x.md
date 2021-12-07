@@ -4,11 +4,9 @@
 "El envío se ajusta a las especificaciones del plan de trabajo establecido entre el SAG Chile y Sagarpa/Senasica/DGSV México y cumple con los requisitos fitosanitarios de ingreso establecidos en la resolución que autoriza el ingreso de frutos frescos de palta (Persea americana), variedad Hass".
 4. Adicionalmente, cada envío deberá cumplir con los siguientes requisitos fitosanitarios:
 a) Las paltas deberán haber sido sometidas a un proceso de lavado y cepillado en la empacadora.
-b) Cada fruto deberá contar con una etiqueta autoadhesiva en la cual se indique el código de la empacadora y la leyenda "Producto de
-México".
+b) Cada fruto deberá contar con una etiqueta autoadhesiva en la cual se indique el código de la empacadora y la leyenda "Producto de México".
 c) La partida deberá venir en envases y material de acomodación de primer uso, no permitiéndose el reenvase. En los envases se deberá indicar el Municipio de procedencia de la fruta, el nombre o código del productor y de la empacadora en que fue procesada y temporada de producción.
-d) En caso de transporte marítimo, los
-contenedores deberán venir con sello oficial.
+d) En caso de transporte marítimo, los contenedores deberán venir con sello oficial.
 Cada contenedor deberá estar en buenas condiciones, operando, con puertas de cierre hermético. Los números de los sellos deberán indicarse en el Certificado Fitosanitario.
 e) En caso de transporte aéreo, la partida deberá venir cubierta por plástico y debidamente empacada, permitiendo la colocación segura del sello.
 5. Los envíos de paltas frescas no podrán proceder de áreas reguladas debido a la presencia de moscas de la fruta de los géneros Ceratitis, Bactrocera o Dacus o por presencia de Conotrachelus perseae, Conotrachelus aguacatae, Helipus lauri, Stenoma catenifer, o de áreas en las cuales la autoridad fitosanitaria competente haya determinado que se encuentran bajo cuarentena por las mismas plagas.
