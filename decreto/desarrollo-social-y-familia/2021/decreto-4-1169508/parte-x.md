@@ -1,0 +1,4 @@
+1°.- Nómbrase, a contar del 1 de abril de 2021, y por un periodo de tres años, a don José Francisco Subercaseaux Irarrázaval, RUN N° 10.860.685-1, en el cargo de Director Nacional del Servicio Nacional de la Discapacidad, en calidad de titular, grado 1C de la Escala Única de Remuneraciones de dicha repartición.
+2°.- Por razones de buen servicio, el nombramiento de don José Francisco Subercaseaux Irarrázaval producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3°.- El señor José Francisco Subercaseaux Irarrázaval, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 55%.
+4°.- El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-07-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Servicio Nacional de la Discapacidad.
