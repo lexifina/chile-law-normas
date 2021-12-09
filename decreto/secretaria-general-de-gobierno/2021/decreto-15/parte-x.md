@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del día 1° de octubre de 2021, la renuncia voluntaria presentada por don Ignacio Fernando Pinto Retamal, cédula de identidad N° 15.056.101-9, al cargo de Secretario Regional Ministerial de Gobierno de la Región de Coquimbo, grado 5° de la E.U.S., Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+2°. Se deja constancia que don Ignacio Fernando Pinto Retamal no se encuentra sometido a ningún procedimiento disciplinario.
