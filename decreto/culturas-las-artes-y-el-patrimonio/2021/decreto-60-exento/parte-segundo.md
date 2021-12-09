@@ -1,0 +1,1 @@
+Artículo segundo: Delégase en el/la Subsecretario/a de las Culturas y las Artes la facultad de aprobar los términos y condiciones de las convocatorias a que alude el artículo 3.- de este decreto, pudiendo dictar para ello los actos administrativos que correspondan.
