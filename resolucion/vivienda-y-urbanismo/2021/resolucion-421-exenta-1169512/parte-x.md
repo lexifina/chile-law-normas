@@ -1,0 +1,1 @@
+1. Adjudíquese la Implementación del Programa para Pequeñas Localidades, del Ministerio de Vivienda y Urbanismo, al Sistema de Localidades: La Tapera, Lago Verde y Villa Amengual, de la Comuna de Lago Verde en la Región de Aysén, por haber obtenido la mayor ponderación de puntaje durante el proceso de evaluación realizado por las Comisiones correspondientes.
