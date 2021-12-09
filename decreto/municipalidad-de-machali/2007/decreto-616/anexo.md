@@ -394,7 +394,7 @@ Artículo 4.1-63 ZU-7: Zona Residencial 7
 Corresponde a urbanizaciones residenciales consolidadas, de vivienda unifamiliar y otras con proyecciones de ser ocupadas en primera prioridad, donde se presenta mayor homogeneidad morfológica e intensidad de usos. En términos generales atañen a los loteos fundacionales que presentan subdivisiones prediales con baja densidad.
 VER DIARIO OFICIAL DE 05.12.2007, PÁGINA 11.
 Artículo 4.1-64 ZU-8: Zona Residencial 8
-Corresponde a urbanizaciones residenciales en proceso de consolidación, de vivienda unifamiliar en baja densidad. Abarca el sector de Nogales que limita con el Río y Canal Cachapoal. En la localidad de Coya, abarca el sector de extensión urbana ubicado entre Camino El Álamo y Río Cachapoal.
+Corresponde a urbanizaciones residenciales en proceso de consolidación, de vivienda unifamiliar en baja densidad. Abarca el sector de Nogales que limita con el Río y Canal Cachapoal. En la localidad de Coya, abarca el sector de extensión u rbana ubicado entre Camino El Álamo y Río Cachapoal.
 .
 Artículo 4.1-65 ZU-9: Zona Residencial 9
 Corresponde a una zona que se identifica como polo de desarrollo económico de actividades comerciales y de servicios asociados al turismo, destacando su relación con las rutas Carretera del Cobre (Av. Eduardo Frei Montalva) y Camino Las Termas (Ruta H-255).
