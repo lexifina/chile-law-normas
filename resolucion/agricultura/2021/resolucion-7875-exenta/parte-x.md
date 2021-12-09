@@ -1,0 +1,10 @@
+1. Apruébanse los siguientes Instructivos Técnicos para análisis microbiológicos en el ámbito pecuario perteneciente al programa de reducción de patógenos, los cuales forman parte integrante de la presente resolución:
+. Instructivo técnico de análisis para recuento de microorganismos aerobios mesófilos mediante técnica petrifilm aoac official method 990.12 Código: D-ATR-AAT-14 Versión 03.
+. Instructivo técnico de análisis para recuento de microorganismos aerobios mesófilos mediante técnica petrifilm® afnor 3m 01/01-09/89; Código: D-ATR-AAT-032, Versión 02.
+. Instructivo Técnico de Análisis para Detección de Salmonella spp. Según Norma ISO 6579-1:2017/Amd. 1:2020. Código: D-ATR-AAT -029, Versión 02.
+. Instructivo técnico de análisis para recuento de enterobacteriaceae mediante técnica petrifilm ® afnor 3m 01/06-09/97. Código: D-ATR-AAT-031, Versión 02.
+. Instructivo Técnico de Análisis para Salmonella spp. Mediante Método Screening VIDAS® EASY SLM AFNOR BIO 12/16-09/05 y Confirmación según Norma ISO 6579-1:2017/Amd. 1:2020. Código: D-ATR-AAT-030, Versión 02.
+2. Deróganse las resoluciones exentas N° 5.218, de 2008 , N° 400, de 2011 y N° 1.147, de 2016 , todas de la Dirección Nacional del Servicio, que aprobaron los Instructivos Técnicos para análisis microbiológicos en el ámbito pecuario señalados en el considerando 8 de la presente resolución.
+3. Los instructivos técnicos aprobados por la presente resolución, entrarán en vigencia a contar de la fecha en que ésta se publique en el Diario Oficial.
+4. Los laboratorios con autorización vigente, deberán ajustar su accionar de acuerdo al texto del instructivo aprobado por la presente resolución, con todas sus modificaciones, dentro de un plazo máximo de sesenta (60) días corridos, a contar de la entrada en vigencia de la presente resolución.
+5. La presente resolución y los instructivos técnicos, estarán a disposición de los usuarios en el sitio Web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley N° 20.285 sobre acceso a la Información Pública.
