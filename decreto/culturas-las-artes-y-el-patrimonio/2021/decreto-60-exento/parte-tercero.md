@@ -1,0 +1,1 @@
+Artículo tercero: Inscríbase el Registro que se crea en virtud de este decreto, por la Subsecretaría de las Culturas, en el Registro de Bancos de Datos Personales del Servicio de Registro Civil e Identificación, conforme a lo dispuesto en el artículo 22 de la ley N° 19.628 y en su reglamento.
