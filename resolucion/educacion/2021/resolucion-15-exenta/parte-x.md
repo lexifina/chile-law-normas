@@ -1,0 +1,4 @@
+I.- Dejáse establecido que, para todos los efectos legales, el domicilio legal de la Dirección Nacional, de esta Junta Nacional de Jardines Infantiles, será calle Morandé N° 226, pisos 5, 6 y 7, comuna y ciudad de Santiago.
+II.- Dejáse establecido que la Oficina De Partes de la Dirección Nacional, de este Servicio, estará ubicada en calle Morandé N° 226, piso 5, comuna y ciudad de Santiago.
+III.- Dejáse establecido que la presente resolución exenta será suficiente antecedente, para ser presentado en cualquier organismo público o privado, en el cual se requiera informar el domicilio de esta Junta Nacional de Jardines Infantiles.
+IV.- Dejáse establecido que será responsabilidad del Departamento de Comunicaciones y Ciudadanía, de esta Junta Nacional de Jardines Infantiles, difundir la presente resolución exenta.
