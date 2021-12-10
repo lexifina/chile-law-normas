@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto, a contar del 1 de noviembre de 2021, el artículo primero de la RAEX202100810, de 2021, de esta Subsecretaría de Estado, en virtud del contenido de la presente resolución.
