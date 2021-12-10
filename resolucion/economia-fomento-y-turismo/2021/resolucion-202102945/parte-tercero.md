@@ -1,0 +1,1 @@
+Artículo tercero: En lo no expresamente modificado por el presente acto administrativo manténgase vigente lo dispuesto en las resoluciones administrativas exentas N°s 1.884, de 2019, RAEX 202000219, de 2020, y RAEX202100810, de 2021, todas de esta Subsecretaría de Estado.
