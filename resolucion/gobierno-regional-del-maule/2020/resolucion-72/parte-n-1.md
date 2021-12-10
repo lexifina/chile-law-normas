@@ -1,0 +1,1 @@
+1. No habiendo alcanzado su total tramitación, déjanse sin efecto las resoluciones afectas N° 16 de 05.02.2019 y N° 37 de 31.05.2016 del Gobierno Regional del Maule que promulgaban, en su oportunidad, el Plan Regulador Comunal de Pencahue;
