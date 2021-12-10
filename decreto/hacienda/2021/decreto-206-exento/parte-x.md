@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director, grado C1, nivel No Aplica Nivel, categoría no aplica categoría de escala única de sueldos, con 44 horas semanales, para desempeñar funciones de Director(a) de la Dirección Nacional del Servicio Civil, de Dirección Nacional del Servicio Civil, sin dependencia.
+Orden de subrogación N° 2, Juan Ignacio Bravo Álvarez, RUN N° 9008517-4 a contar del 6 de diciembre de 2021, quien se desempeña como Directivo grado 3° de la planta de Directivos en Dirección Nacional del Servicio Civil.
+Cargo de Director, grado 1C, nivel 1, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director(a) de la Dirección Nacional del Servicio Civil, de Dirección Nacional del Servicio Civil, sin dependencia.
+Orden de subrogación N° 1, Francisco José Silva Durán, RUN N° 11840288-K a contar del 6 de diciembre de 2021, quien se desempeña como Jefe de División grado 3° de la planta de Directivos en Dirección Nacional del Servicio Civil.
+Cargo de Director, grado 1C de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director(a) de la Dirección Nacional del Servicio Civil, de Dirección Nacional del Servicio Civil, sin dependencia.
+Orden de subrogación N° 3, Pedro Gustavo Guerra Loins, RUN N° 11962148-8 a contar del 6 de diciembre de 2021, quien se desempeña como Subdirector grado 2° de la planta de Directivos en Dirección Nacional del Servicio Civil.
