@@ -1,0 +1,1 @@
+2. Promúlgase el Plan Regulador Comunal de Pencahue, aprobado por el Consejo Regional del Maule en su Sesión Ordinaria N° 734 celebrada el 21 de abril de 2020, según consta del Acta de la misma y en los oficios citados en el número 64 de los Vistos de esta resolución;

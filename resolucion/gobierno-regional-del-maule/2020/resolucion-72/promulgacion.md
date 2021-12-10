@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón por Contraloría General de la República, publíquese y archívese en la forma señalada.- Juan Eduardo Prieto Correa, Intendente Región del Maule, Ejecutivo Gobierno Regional.- Rafael Ramírez Parra, Presidente Consejo Regional del Maule.
