@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el artículo primero en su numeral 8, de la resolución administrativa exenta N° 1.884, de 2019, de esta Subsecretaría, a contar del 1 de noviembre de 2021, en el sentido de reemplazar lugar de estacionamiento atendido la nueva dirección de la dependencia de la Secretaría Regional Ministerial de Economía, Fomento y Turismo, de la Región de Ñuble, quedando el texto definitivo en su numeral 8 de la manera que a continuación se indica:
+8. Secretaría Regional Ministerial de Economía, Fomento y Turismo, de la Región de Ñuble:
