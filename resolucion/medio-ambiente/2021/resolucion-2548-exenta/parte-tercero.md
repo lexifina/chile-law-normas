@@ -1,0 +1,1 @@
+Tercero. Reiterar la obligación de conectar en línea y reportar las variables operacionales de motores de combustión interna para generación eléctrica, dentro del plazo indicado en la presente resolución.
