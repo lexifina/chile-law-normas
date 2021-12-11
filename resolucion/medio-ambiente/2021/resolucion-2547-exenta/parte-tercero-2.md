@@ -1,0 +1,1 @@
+Tercero. Revócase la resolución exenta Nº 1.227, de fecha 29 de diciembre de 2015 , de esta Superintendencia, desde la entrada en vigencia de este acto administrativo, de conformidad a lo previsto en el artículo 61 de la ley Nº 19.800, toda vez que ello es necesario, oportuno y conveniente para el buen funcionamiento de la Superintendencia del Medio Ambiente.
