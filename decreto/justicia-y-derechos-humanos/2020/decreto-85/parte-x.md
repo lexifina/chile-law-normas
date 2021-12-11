@@ -1,0 +1,1 @@
+Redúcese la competencia territorial de don Antonio Schenone Hernández, RUN Nº 6.554.972-7, Síndico Privado de Quiebras, quien ejercerá sus funciones únicamente en las regiones Metropolitana y del Libertador General Bernardo O'Higgins, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
