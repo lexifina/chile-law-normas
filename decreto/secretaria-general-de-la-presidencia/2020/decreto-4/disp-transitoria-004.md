@@ -1,0 +1,2 @@
+Artículo cuarto transitorio.- De los convenios sobre interoperabilidad de plataformas electrónicas entre los órganos de la Administración del Estado.
+Con la entrada en vigencia de la Norma Técnica de Interoperabilidad, en lo que no sean compatibles con ésta, quedarán sin efecto los convenios sobre interoperabilidad de plataformas electrónicas suscritos entre órganos de la Administración del Estado, en el marco del objeto de este reglamento.
