@@ -1,0 +1,1 @@
+Segundo. Plazo. Se confiere un plazo adicional de cuatro (4) meses para el cumplimiento de esta obligación, contados desde el vencimiento del plazo originalmente otorgado por la Res. Ex. N°43/2021 SMA, debiendo verificarse la implementación y operatividad de la conexión en línea de las variables operacionales con los sistemas de la SMA, a partir del 29 de abril de 2022.
