@@ -1,0 +1,1 @@
+Artículo primero. Sistema de Seguimiento Atmosférico (en adelante e indistintamente, Sisat). El Sistema de Seguimiento Atmosférico tiene por objeto recibir los reportes de los titulares de fuentes afectas al cumplimiento de las medidas establecidas en las normas de emisión de contaminantes a la atmósfera y en los planes de prevención y/o descontaminación atmosféricos.
