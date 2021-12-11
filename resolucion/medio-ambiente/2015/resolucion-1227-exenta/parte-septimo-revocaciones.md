@@ -1,1 +1,0 @@
-Artículo séptimo. Revocaciones. A la entrada en vigencia de la presente resolución, quedan revocadas y sin efecto las resoluciones exentas Nº 233 y Nº 234 , ambas de 14 de marzo de 2013, de esta Superintendencia.
