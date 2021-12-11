@@ -1,0 +1,1 @@
+Artículo décimo. Efectos del incumplimiento de las instrucciones y normas de carácter general. El incumplimiento de la presente instrucción configurará la infracción contenida en las letras c) y e) del artículo 35 de la Losma y facultará a esta Superintendencia para ejercer su potestad sancionatoria en conformidad a la ley.
