@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Monckeberg Bruner, Ministro Secretario General de la Presidencia.- Ignacio Briones Rojas, Ministro de Hacienda.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Hernán Larraín Fernández, Ministro de Justicia y Derechos Humanos.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Máximo Pavez Cantillano, Subsecretario General de la Presidencia.
