@@ -1,0 +1,1 @@
+Tercero: Establécese que, por razones de buen servicio, las personas individualizadas en el artículo primero precedente asumirán de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
