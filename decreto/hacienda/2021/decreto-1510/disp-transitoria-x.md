@@ -1,0 +1,1 @@
+Artículo transitorio.- La primera designación de los miembros de la Comisión deberá mencionar sus respectivos períodos, a fin de cumplir con las parcialidades señaladas en el inciso tercero del artículo 3 del presente decreto.
