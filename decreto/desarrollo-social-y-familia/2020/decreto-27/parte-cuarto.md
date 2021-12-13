@@ -1,0 +1,1 @@
+Cuarto: Déjase sin efecto las designaciones de consejeros del Fondo de Solidaridad e Inversión Social dispuestas en los literales a), b), d) y e) del artículo primero del decreto Nº 81, de 2018, del Ministerio de Desarrollo Social y Familia , Subsecretaría de Servicios Sociales.
