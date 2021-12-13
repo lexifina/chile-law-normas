@@ -1,0 +1,1 @@
+Por resolución exenta N° 464, de 11 de noviembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta única fiscal número 9503315, denominada giradora local del Banco del Estado de Chile, abierta para el Capri Lo Prado del IPS, en los funcionarios que se indica.-
