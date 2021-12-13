@@ -1,0 +1,1 @@
+Por resolución exenta N° 479, de 19 de noviembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar cuentas corrientes bancarias bipersonales subsidiarias a la cuenta única fiscal del IPS, abiertas en la oficina principal del Banco del Estado de Chile, en el funcionariado del Departamento de Finanzas del Nivel Central, que se indica.-
