@@ -1,0 +1,1 @@
+Tercero: Doña Joan Alison Turner Roberts tiene derecho a percibir la pensión vitalicia a que se refiere el numeral 3 del artículo 17 de la ley Nº 19.169, que establece normas sobre otorgamiento de premios nacionales.
