@@ -1,0 +1,1 @@
+Por resolución exenta N° 468, de 12 de noviembre de 2021, el Director Nacional del Instituto de Previsión Social, delega la facultad para operar cuenta corriente comercial giradora local N° 39300061161, del Banco del Estado de Chile, Sucursal San Vicente de Tagua Tagua, abierta para el Capri de San Vicente de Tagua Tagua del IPS, en el funcionariado que indica.-
