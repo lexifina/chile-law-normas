@@ -1,0 +1,2 @@
+1. Renuévase, a contar del 4 de junio de 2021, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años, al Sr. Francisco Mac-Kay Imboden, cédula de identidad Nº 12.882.895-8, en representación del Comandante en Jefe de la Armada.
+2. Déjase constancia que el Sr. Francisco Mac-Kay Imboden, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
