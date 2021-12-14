@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Reconocimiento Recíproco y Canje de Licencias de Conducir, suscrito entre la República de Chile y la República del Ecuador, en Santiago, el 6 de junio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
