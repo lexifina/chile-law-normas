@@ -1,0 +1,8 @@
+1. Déjese sin efecto, resolución exenta N° 1.099 de fecha 24.11.2021, de esta Seremi Minvu por los motivos expuestos en la parte considerativa de este acto administrativo, dictando la presente en su reemplazo.
+2. Califícase de extrema relevancia e increméntense los subsidios otorgados bajo el Programa de Mejoramientos y Barrios, regulado por el DS N° 27 (V. y U.), de 2016 , en su modalidad Capítulo Segundo y Tercero, y Programa de Protección del Patrimonio FamiIiar, regulado por el DS N° 255 (V. y U.), de 2006 , en su Título II Mejoramiento de la Vivienda, para los siguientes Proyectos ya seleccionados, que se detallan a continuación:
+Proyectos del Programa DS N° 27, Capítulo II.
+Proyectos del Programa DS N° 27, Capítulo III CC.SS.
+Proyectos del Programa DS N° 255 - Título II Mejoramiento.
+Proyectos del Programa DS N° 255 - Condominios Sociales.
+3. Impútese el total de 23.926,25 Unidades de Fomento de monto de subsidio, desglosados en 19.186,89 UF para el Programa de Protección del Patrimonio Familiar DS N° 255 (V. y U.) 2006; y 4.739,36 UF para el Programa Mejoramiento y Barrios DS N° 27 (V. y U.) 2021, a los recursos reservados del 30% de la facultad del Sr. Ministro y que son autorizados a la Región del Libertador General Bernardo O'Higgins, para el Programa Mejoramiento y Barrios, regulado por el DS N° 27 (V. y U.), de 2016, y Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006.
+4. Establézcase como parte integrante de la presente resolución el anexo N° 1 que incluye las nóminas con la individualización de los beneficiarios perteneciente a los Proyectos mencionados en el presente acto administrativo.
