@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional al Acuerdo entre la República Argentina y la República de Chile sobre Cooperación en Materia de Catástrofes de Colaboración en Materia de Manejo del Fuego, suscrito en Santa Fe, República Argentina, el 17 de julio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
