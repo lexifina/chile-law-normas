@@ -1,0 +1,4 @@
+1.- Déjese sin efecto el decreto exento N° 152, de 2015, del Ministerio de Agricultura , que autoriza circulación en días y horas inhábiles, del vehículo del Instituto de Desarrollo Agropecuario (Indap) que indica.
+2.- Modifícase el decreto exento N° 10, de 2021, del Ministerio de Agricultura , en el sentido de eliminar de la tabla consignada en el resuelvo primero del referido decreto, el Vehículo Placa Patente N° LHTX-48-4.
+3.- Autorízase la circulación en días y horas inhábiles y en sábados, domingos y festivos, sin sujeción a jornada ordinaria de trabajo, de los vehículos del Instituto de Desarrollo Agropecuario que a continuación se indican:
+4.- Exímase del uso del disco distintivo estatal establecido en el inciso 1 del artículo 3 del decreto ley N° 799, de 1974, del Ministerio del Interior, al vehículo placa patente PSWX. 74-5, Mazda, Station wagon, año 2021, individualizado en el N° 1 de la tabla consignada en el numeral precedente.
