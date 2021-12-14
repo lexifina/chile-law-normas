@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República de Colombia sobre Reconocimiento Recíproco de Licencias de Conducir, suscrito en Santiago, República de Chile, el 21 de marzo de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
