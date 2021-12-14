@@ -1,0 +1,2 @@
+1. Desígnase, a contar del 4 de junio de 2021, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años, al Sr. Carlos Saavedra Rubilar, cédula de identidad N° 8.867.380-8, en representación del Consejo de Rectores.
+2. Déjase constancia que el Sr. Carlos Saavedra Rubilar, por razones de buen servicio asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
