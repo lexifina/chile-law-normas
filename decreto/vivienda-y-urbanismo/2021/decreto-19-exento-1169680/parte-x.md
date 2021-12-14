@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Arica y Parinacota, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Arica y Parinacota.
+Orden de subrogación N° 1, Nancy Elba Araya Cáceres, RUN N° 9.789.408-6, a contar del 9 de marzo de 2021, quien se desempeña como Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Arica y Parinacota, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Arica y Parinacota.
+Orden de subrogación N° 2, Francisco Javier Vallejo Martínez, RUN N° 16.452.315-2, a contar del 9 de marzo de 2021, quien se desempeña como Secretario Regional Ministerial grado 4° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
