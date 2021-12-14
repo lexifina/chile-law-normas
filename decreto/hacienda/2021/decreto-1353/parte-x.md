@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 junio de 2021, la renuncia voluntaria de don Miguel Andrés Massone Pardo, RUT N° 8.207.009-5, al cargo de Juez Tributario y Aduanero del Cuarto Tribunal Tributario y Aduanero de la Región Metropolitana, con asiento en la Región Metropolitana de Santiago, Nivel 1 del Sistema de Remuneraciones del Personal de los Tribunales Tributarios y Aduaneros.
