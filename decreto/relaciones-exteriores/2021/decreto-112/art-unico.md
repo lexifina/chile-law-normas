@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado sobre la Prohibición de las Armas Nucleares, adoptado en Nueva York, el 7 de julio de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
