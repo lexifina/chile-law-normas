@@ -1,0 +1,7 @@
+1. Califícase de extrema relevancia e increméntese los subsidios otorgados bajo el Programa de Mejoramientos y Barrios, regulado por el DS N° 27 (V. y U.), de 2016 , en su modalidad Capítulo Segundo y Tercero, y Programa de Protección del Patrimonio Familiar, regulado por el DS N° 255 (V. y U.), de 2006 , en su Título II Mejoramiento de la Vivienda, para los siguientes Proyectos ya seleccionados, que se detallan a continuación:
+Proyectos del Programa DS N° 255, Título II.
+Proyectos del Programa DS N° 255, Condominios de Comuna Rancagua.
+Proyectos del Programa DS N° 27 - Capítulo II Mejoramiento.
+Proyectos del Programa DS N° 27 - Capítulo III Condominios.
+2. Impútese el total de 18.196,01964 Unidades de Fomento de monto de subsidio, desglosados en 6.144,66 UF para el Programa de Protección del Patrimonio Familiar DS N° 255 (V. y U.), de 2006. y 12.051,35964 UF para el Programa Mejoramiento y Barrios DS N° 27 (V. y U.), de 2021, a los recursos reservados del 30% de la facultad del Sr. Ministro y que son autorizados a la Región del Libertador General Bernardo O'Higgins, para el Programa Mejoramiento y Barrios, regulado por el DS N° 27 (V. y U.), de 2016, y Programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2006.
+3. Establézcase como parte integrante de la presente resolución el Anexo N°1 que incluye las nóminas con la individualización de los beneficiarios perteneciente a los Proyectos mencionados en el presente acto administrativo.
