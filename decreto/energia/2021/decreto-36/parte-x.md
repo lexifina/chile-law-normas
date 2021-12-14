@@ -1,0 +1,2 @@
+1. Renuévase, a contar del 4 de junio de 2021, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un período de tres años, al Sr. Julio Luis Baeza Von Bohlen, General de División (R), cédula de identidad Nº 6.504.538-9, en representación del Comandante en Jefe del Ejército.
+2. Déjase constancia que el Sr. Julio Luis Baeza Von Bohlen, por razones de buen servicio asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
