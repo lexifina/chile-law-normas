@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Vigésimo Octavo Protocolo Adicional al Acuerdo de Complementación Económica Nº 16 entre la República de Chile y la República Argentina, suscrito entre las mismas Partes, en Buenos Aires, Argentina, el 7 de diciembre de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
