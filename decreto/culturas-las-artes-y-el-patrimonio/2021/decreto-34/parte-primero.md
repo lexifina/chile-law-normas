@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, el Teatro Oriente, ubicado en Avenida Pedro de Valdivia Nº 099, comuna de Providencia, Región Metropolitana.
+El área protegida del polígono del Monumento Histórico tiene una superficie total de 2.758 m2, como se grafica en el plano de límites oficial Nº 011-2020, que se adjunta y forma parte del presente decreto, y cuyos límites son los siguientes:
