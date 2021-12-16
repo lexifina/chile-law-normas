@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica sobre Cooperación en Materia de Medio Ambiente, suscrito en San José, Costa Rica, el 9 de julio de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
