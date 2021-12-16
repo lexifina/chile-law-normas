@@ -1,0 +1,9 @@
+PROMULGA EL ACUERDO COMPLEMENTARIO CON EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA PARA PROMOVER Y CONSOLIDAR EL INTERCAMBIO DE INICIATIVAS Y EXPERIENCIAS EN EL ÁMBITO DE LA IGUALDAD EFECTIVA Y EQUIDAD DE GÉNERO Y LA AUTONOMÍA ECONÓMICA DE LAS MUJERES
+Núm. 33.- Santiago, 13 de marzo de 2019.
+Vistos:
+Los artículos 32, N° 15, y 54, N° 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 9 de julio de 2018 se suscribió, en San José, Costa Rica, el Acuerdo Complementario entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica para Promover y Consolidar el Intercambio de Iniciativas y Experiencias en el Ámbito de la Igualdad Efectiva y Equidad de Género y la Autonomía Económica de las Mujeres.
+Que dicho Acuerdo Complementario fue adoptado en el marco de los siguientes tratados, todos suscritos entre la República de Chile y la República de Costa Rica: el Acuerdo Integral de Asociación, de 28 de octubre de 2008, publicado en el Diario Oficial de 16 de febrero de 2010 ; el Convenio General de Cooperación Económica, Comercial, Científica, Técnica, Social, Turística y Cultural, de 24 de septiembre de 1985, publicado en el Diario Oficial de 27 de noviembre de 1991 ; el Acuerdo Complementario de Cooperación Científica y Tecnológica de 6 de marzo de 1992, publicado en el Diario Oficial de 18 de julio de 1995 ; el Acuerdo Complementario de Cooperación para Promover la Equidad de Género, de 9 de octubre de 2000, publicado en el Diario Oficial de 19 de octubre de 2004 ; y el Memorándum de Entendimiento sobre Cooperación Internacional de 7 de noviembre de 2006, publicado en el Diario Oficial de 4 de agosto de 2007 .
+Que el Acuerdo Complementario de 2018 entró en vigor internacional el 20 de diciembre de 2018, de conformidad a lo previsto en su Artículo Décimo Primero.
+Decreto:
