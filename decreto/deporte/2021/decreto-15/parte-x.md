@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 16 de agosto de 2021, de don Matías Marcelo Bahamonde Maldonado, cédula de identidad número 16.586.693-2, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Los Lagos, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
