@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 23 de agosto de 2021, de don Marco Antonio Loyola Quiroz, cédula de identidad número 13.952.099-8, en el cargo de Secretario Regional Ministerial del Deporte de la Región del Biobío, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
