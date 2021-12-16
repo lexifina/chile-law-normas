@@ -1,0 +1,6 @@
+1. Desígnase, a contar del 26 de abril de 2021, en calidad de titular a D. Claudia Lilian Valle Riquelme, cédula nacional de identidad N° 14.409.428-K, en el cargo de Secretario Regional Ministerial de Salud de Atacama, Directivo Titular, grado 2° EUS.
+2. Déjase constancia que por razones de buen servicio la persona antes referida asumirá sus funciones en la fecha indicada en el punto anterior, sin esperar la total tramitación de este decreto.
+3. Déjase establecido que la persona individualizada dio cumplimiento en su oportunidad a lo establecido en el artículo 12 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo.
+4. El desempeño de estas funciones está afecto a rendición de fianza.
+5. Déjase establecido que D. Claudia Lilian Valle Riquelme tendrá derecho a percibir un 40% de asignación de responsabilidad superior, y también tendrá derecho a percibir la asignación profesional correspondiente, al contar con título.
+6. Impútese el gasto correspondiente al Subtítulo 21 "Gastos en Personal", ítem 01 Personal de Planta", Asignación 001 "Sueldos y Sobresueldo", del presupuesto asignado a la Subsecretaría de Salud Pública.
