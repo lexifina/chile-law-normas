@@ -1,0 +1,6 @@
+# Resolución 631 EXENTA de 2021, Gobierno Regional de Ñuble: EXTRACTO DE RESOLUCIÓN N° 631 EXENTA DE FECHA 23 NOVIEMBRE DEL AÑO 2021
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1170106&idVersion=2021-12-17>
+- Date: 2021-12-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de diciembre de 2021 (2021-12-17); publicada en el Diario Oficial el 17 de diciembre de 2021, promulgada el 23 de noviembre de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
