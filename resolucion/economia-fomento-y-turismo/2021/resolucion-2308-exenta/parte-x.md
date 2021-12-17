@@ -1,0 +1,2 @@
+Por resolución exenta número DN 02308/2021, de 30 de noviembre de 2021, de este Servicio, se ha modificado la resolución exenta número 1.468, del año 2012 , y sus modificaciones que aprueba Programa Sanitario General de Manejo de Mortalidades y su Sistema de Clasificación Estandarizado conforme a Categorías Preestablecidas (PSGM) del Servicio Nacional de Pesca y Acuicultura, en términos que indica.
+El texto íntegro de la presente resolución, se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
