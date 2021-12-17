@@ -1,0 +1,4 @@
+Artículo primero: Rectifícase de oficio la resolución exenta Nº 29, de 9 de marzo de 2021, de esta Secretaría Regional Ministerial, que designó integrantes del Consejo Regional de las Culturas, las Artes y el Patrimonio, Región de Magallanes y de la Antártica Chilena, en el siguiente sentido:
+Suprímese en su artículo segundo la siguiente oración en el inciso primero, después del punto seguido:
+"Atendido su calidad de funcionario(a) público(a), en tanto de__________de______, desempeñará su función sin percibir la dieta descrita en el mencionado artículo 19 de la ley Nº 21.045, a menos que cesen en la calidad de funcionario(a) público(a).".
+En todo lo no modificado en el presente acto administrativo, se mantendrán vigentes las disposiciones de la mencionada resolución exenta Nº 29, de 9 de marzo de 2021.
