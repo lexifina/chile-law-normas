@@ -1,0 +1,2 @@
+1. Declárase desierto el proceso de selección público y abierto, de amplia difusión, convocado por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Nacional del Servicio Nacional de la Mujer y la Equidad de Género, que corresponde al primer nivel jerárquico.
+2. Establézcase que la provisión del cargo antes mencionado deberá realizarse mediante concurso público, de conformidad a lo establecido en el artículo quincuagésimo primero de la ley Nº 19.882.
