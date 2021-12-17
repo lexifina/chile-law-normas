@@ -1,0 +1,1 @@
+Artículo primero: Declárase como zona afectada por la catástrofe derivada del incendio forestal denominado "Camilo Henríquez", los sectores Yungay y Población Camilo Henríquez, de la comuna de Castro, provincia de Chiloé, Región de Los Lagos, por un plazo de 12 meses, a contar de la fecha del presente decreto.

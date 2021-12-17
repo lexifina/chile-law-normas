@@ -1,0 +1,1 @@
+Artículo tercero: Ratifíquense todas las medidas que con ocasión de la referida catástrofe cuyos efectos subsisten hasta la fecha, hubieran tomado las autoridades administrativas regionales, provinciales o comunales de Los Lagos, al margen de normas legales y reglamentarias, y que hubieran requerido norma de excepción.
