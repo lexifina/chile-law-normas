@@ -6,8 +6,8 @@ Apellidos: Parga Balaresque
 Nombre: Jorge Eduardo
 RUN: 7.839.683-0
 PROVINCIAS DE CAUTÍN Y MALLECO, REGIÓN DE LA ARAUCANÍA:
-Institución: Ejército
-Grado: General de Brigada
-Apellidos: Curti Santibáñez
-Nombre: Lionel Eugenio
-RUN: 10.376.992-2
+Institución : Ejército
+Grado : General de Brigada
+Apellidos : CUÉLLAR Loyola
+Nombre : Luis
+RUN : 11.565.532-9.
