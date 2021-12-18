@@ -1,1 +1,0 @@
-Por resolución exenta Nº 511, de 21 de febrero de 2013, de esta Subsecretaría, rectifíquese el numeral 1.- y el extracto de la resolución exenta Nº 287, de 2013, de esta Subsecretaría, que autorizó a ENFEMAR LTDA. para ampliar actividades pesqueras extractivas, en el sentido de señalar que el nombre de la nave es "María Emperatriz III" y no como allí se indica.
