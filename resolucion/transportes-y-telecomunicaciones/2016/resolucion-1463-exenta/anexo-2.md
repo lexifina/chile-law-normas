@@ -8,7 +8,6 @@ El objetivo de estas pruebas es la verificación de la aptitud del terminal de s
 Según lo anterior, se procederán a completar las tablas siguientes, incorporando un ticket v o bien una X según el éxito o fracaso de la prueba.
 .
 .
-.
 2. PRUEBAS DE SOPORTE SISTEMA ALERTA EMERGENCIAS (SAE)
 Las pruebas de soporte del SAE se deberán desarrollar de acuerdo a lo establecido en la normativa técnica aprobada por la resolución exenta Nº 3.261, de 2012, y sus modificaciones.
 3. PRUEBAS DE DESBLOQUEO NACIONAL DEL TERMINAL
