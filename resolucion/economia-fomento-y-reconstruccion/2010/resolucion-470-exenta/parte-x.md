@@ -1,1 +1,0 @@
-Por resolución exenta Nº 470 de 25 enero 2010 de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA ENFEMAR LIMITADA para ampliar actividades pesqueras extractivas con la nave "María Emperatriz III", en el área marítima de la V Región, por fuera del área de reserva artesanal, con espinel, sobre el recurso hidrobiológico Raya volantín.
