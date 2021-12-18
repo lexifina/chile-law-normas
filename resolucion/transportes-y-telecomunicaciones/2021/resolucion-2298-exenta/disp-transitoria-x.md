@@ -1,0 +1,2 @@
+Disposición transitoria.
+Los concesionarios de servicio público de telecomunicaciones, público telefónico móvil y de transmisión de datos móviles, además de los otros sujetos obligados de conformidad a la resolución indicada en el literal c) de los vistos de la presente resolución que comercialicen equipos terminales, se encontrarán sujetos al cumplimiento de las obligaciones establecidas en la presente resolución modificatoria en un plazo máximo de 270 días corridos, contados desde la publicación de la misma.
