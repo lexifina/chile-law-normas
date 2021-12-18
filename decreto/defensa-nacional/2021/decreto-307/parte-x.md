@@ -9,9 +9,9 @@ RUN 11.535.151-6
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Araya Améstica
-Nombre Pedro
-RUN 10.330.027-4
+Apellidos DEL FIERRO Lucar
+Nombre Enrique
+RUN 12.584.549-5
 REGIÓN DE TARAPACÁ
 TITULAR
 Institución Armada
@@ -34,10 +34,10 @@ Nombre Pedro
 RUN 11.472.471-8
 REEMPLAZANTE
 Institución Fuerza Aérea
-Grado General de Brigada Aérea (A)
-Apellidos Pizarro Aste
-Nombre Francisco
-RUN 11.827.628-0
+Grado Coronel de Aviación (A)
+Apellidos IGLESIS Larroquette
+Nombre Juan
+RUN 12.468.452-8
 REGIÓN DE ATACAMA
 TITULAR
 Institución Ejército
@@ -61,9 +61,9 @@ RUN 10.309.724-K
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Sagas Díaz
-Nombre Luis
-RUN 14.282.430-2
+Apellidos RETAMAL Aedo
+Nombre Felipe
+RUN 12.722.380-7
 REGIÓN DE VALPARAÍSO
 TITULAR
 Institución Armada
@@ -73,10 +73,10 @@ Nombre Fernando
 RUN 10.192.344-4
 REEMPLAZANTE
 Institución Armada
-Grado Contraalmirante
-Apellidos Lerdon Parra
-Nombre Juan
-RUN 9.449.940-2
+Grado Capitán de Navío
+Apellidos GUTIÉRREZ Casas
+Nombre Sebastián
+RUN 10.826.426-8
 REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 TITULAR
 Institución Ejército
@@ -87,22 +87,22 @@ RUN 10.534.643-3
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Labra Salazar
-Nombre Iván
-RUN 11.840.950-7
+Apellidos BUSTAMANTE Sasmay
+Nombre José
+RUN 12.775.617-1
 REGIÓN DEL MAULE
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Grez Casanueva
-Nombre Mario
-RUN 9.922.795-8
+Apellidos STANGHER Quivira
+Nombre Ricardo
+RUN 10.761.645-4
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
-Apellidos Ovando Alarcón
-Nombre Luis
-RUN 9.717.338-9
+Apellidos ALLIENDE Zúñiga
+Nombre Gabriel
+RUN 9.380.009-5
 REGIÓN DEL BIOBÍO
 TITULAR
 Institución Armada
@@ -120,9 +120,9 @@ REGIÓN DE ÑUBLE
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Jaque Ávila
-Nombre Enrique
-RUN 10.510.777-3
+Apellidos IRRIBARRA Flores
+Nombre Jean
+RUN 10.555.766-3
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
@@ -133,22 +133,22 @@ REGIÓN DE LA ARAUCANÍA
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Curti Santibáñez
-Nombre Lionel
-RUN 10.376.992-2
-REEMPLAZANTE
-Institución Ejército
-Grado General de Brigada
-Apellidos Cuéllar Loyola
+Apellidos CUÉLLAR Loyola
 Nombre Luis
 RUN 11.565.532-9
+REEMPLAZANTE
+Institución Ejército
+Grado Coronel
+Apellidos ABARZÚA Dasse
+Nombre Javier
+RUN 12.307.813-6
 REGIÓN DE LOS RÍOS
 TITULAR
 Institución Ejército
 Grado General de Brigada
-Apellidos Sánchez Cros
-Nombre Guillermo
-RUN 10.855.946-2
+Apellidos JAQUE Ávila
+Nombre Enrique
+RUN 10.510.777-3
 REEMPLAZANTE
 Institución Ejército
 Grado Coronel
@@ -157,17 +157,17 @@ Nombre Nelson
 RUN 10.903.235-2
 REGIÓN DE LOS LAGOS
 TITULAR
-Institución Fuerza Aérea
-Grado General de Brigada Aérea (A)
-Apellidos Eguía Calvo
-Nombre Cristián
-RUN 7.763.816-4
-REEMPLAZANTE
 Institución Armada
 Grado Comodoro
-Apellidos Arenas Menares
+Apellidos ARENAS Menares
 Nombre Mauricio
 RUN 7.689.523-6
+REEMPLAZANTE
+Institución Fuerza Aérea
+Grado Coronel de Aviación (A)
+Apellidos FUENTES Niedbalski
+Nombre Rodrigo
+RUN 11.947.235-0
 REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
 TITULAR
 Institución Ejército
@@ -189,24 +189,24 @@ Apellidos Estévez Valencia
 Nombre Sergio
 RUN 10.549.329-0
 REEMPLAZANTE
-Institución Armada
-Grado Contraalmirante
-Apellidos Chávez Alvear
-Nombre Leonardo
-RUN 9.793.329-4
+Institución Fuerza Aérea
+Grado General de Brigada Aérea (A)
+Apellidos STANGE Muñoz
+Nombre Miguel
+RUN 10.643.480-8
 REGIÓN METROPOLITANA DE SANTIAGO
 TITULAR
 Institución Ejército
 Grado General de División
-Apellidos De la Cerda Rodríguez
-Nombre Cristóbal
-RUN 10.181.092-5
+Apellidos VIAL Maceratta
+Nombre Cristian
+RUN 11.840.650-8
 REEMPLAZANTE
 Institución Ejército
-Grado General de Brigada
-Apellidos Vial Maceratta
-Nombre Cristian
-RUN 11.840.650-8.
+Grado General de División
+Apellidos SEGURA Flores
+Nombre Rubén
+RUN 10.321.564-1.
 2.- Los Jefes de Fuerza dispondrán las medidas necesarias para el resguardo del orden público, durante estas elecciones en sus zonas jurisdiccionales y en todos los locales de votación a su cargo, quedando facultados para organizar las fuerzas asignadas a su mando.
 3.- Los Jefes de Fuerza asumirán el mando de las unidades de las Fuerzas Armadas y Fuerzas de Orden y Seguridad Pública, encargadas de la mantención y resguardo del orden público a partir de las cero horas del segundo día anterior a la realización del acto eleccionario señalado en este decreto y hasta el término de las funciones de los Colegios Escrutadores, en sus respectivas zonas jurisdiccionales.
 4.- Para este efecto, el Ministro del Interior y Seguridad Pública dispondrá la asignación de medios de las Fuerzas de Orden y Seguridad Pública a los Jefes de Fuerza, definiendo los mandos que recibirán las instrucciones de los Jefes de Fuerza y las ejecutarán a través de sus medios subordinados, como, asimismo, las instrucciones de coordinación para un eficaz empleo de los medios en el cumplimiento de funciones relacionadas con el orden público. Asimismo, el Ministro de Defensa Nacional dispondrá la asignación de medios de las Fuerzas Armadas a los diferentes Jefes de Fuerza regionales.
