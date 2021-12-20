@@ -1,0 +1,4 @@
+1. Modifíquese la resolución Nº 3.333 de 2007 en el sentido de agregar los resuelvos 1.1 y 1.2:
+1.1 Las semillas de Salvia divinorum, no tienen declaraciones adicionales, sin embargo éstas serán autorizadas mediante la emisión de una resolución caso a caso por la División de Protección Agrícola, Forestal y Semillas del SAG, la cual para emitirse deberá contar en forma previa con la autorización establecida en el artículo 9º de la ley 20.000 de 2005 y su Reglamento, aprobado mediante el decreto del Ministerio del Interior Nº 867 de 2007, que sanciona el tráfico ilícito de estupefacientes y sustancias sicotrópicas.
+1.2 Las semillas de Salvia spp. deberán declarar la especie en el Certificado Fitosanitario (Independiente que los requisitos fitosanitarios se establezcan para el género).
+2. La entrada en vigencia de la presente resolución se hará efectiva al momento de su publicación en el Diario Oficial.
