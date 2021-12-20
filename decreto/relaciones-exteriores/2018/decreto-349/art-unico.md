@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia en Materia de Cooperación Pesquera y Acuícola, suscrito en Bali, Indonesia, el 30 de octubre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
