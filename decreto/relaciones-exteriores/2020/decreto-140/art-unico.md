@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre Coproducción de Películas, suscrito en Berlín, Alemania, el 10 de octubre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
