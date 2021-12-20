@@ -1,0 +1,1 @@
+1. Déjese sin efecto, la restricción vehicular de transporte público urbano, a partir del lunes 13 de diciembre de 2021 a partir de las 06:00 horas, poniendo término a la restricción vehicular existente.
