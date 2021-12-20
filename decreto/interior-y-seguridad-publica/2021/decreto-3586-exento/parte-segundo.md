@@ -1,0 +1,1 @@
+Artículo segundo: Traspásense al Servicio Nacional de Migraciones, a contar del 1 de octubre de 2021, al siguiente personal a contrata de la Subsecretaría del Interior en los grados y estamentos que se indican:
