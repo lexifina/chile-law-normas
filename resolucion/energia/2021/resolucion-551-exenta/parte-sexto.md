@@ -1,0 +1,1 @@
+Artículo sexto: De conformidad a lo dispuesto en el artículo 143º del Reglamento de Transmisión y el artículo 2º de la resolución exenta Nº 703, los cargos establecidos en el artículo primero precedente entrarán en vigencia a contar del 1º de enero de 2022.
