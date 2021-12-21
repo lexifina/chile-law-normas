@@ -1,0 +1,1 @@
+Segundo: Durante el día señalado, se izará el Pabellón Nacional a media asta en la sede de la Delegación Presidencial de la Provincia de San Antonio y demás reparticiones públicas de dicha provincia, y se suspenderán los actos y ceremonias de gobierno que revistan el carácter de festejo.
