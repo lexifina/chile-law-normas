@@ -1,0 +1,2 @@
+1. Prorrógase el plazo para la declaración completa de bodegas de vino, vides y/o parronales y su ubicación geoespacial al Servicio Agrícola y Ganadero establecida en la resolución exenta Nº 8.875 de 2020, del Servicio Agrícola y Ganadero , por un período adicional de 365 días, a contar del 31 de diciembre de 2021.
+2. El no cumplimiento de lo establecido en la presente resolución estará afecto a las sanciones dispuestas por la legislación vigente.
