@@ -1,6 +1,6 @@
 # Decreto 39 de 2008, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESIÓN DE RADIODIFUSIÓN SONORA EN FRECUENCIA MODULADA PARA LA LOCALIDAD DE MONTE PATRIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=271425&idVersion=2008-05-24>
-- Date: 2008-05-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de mayo de 2008 (2008-05-24); publicada en el Diario Oficial el 24 de mayo de 2008, promulgada el 16 de enero de 2008)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=271425&idVersion=2021-12-21>
+- Date: 2021-12-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de diciembre de 2021 (2021-12-21))
 - Text layer: html
 - Units: full text (no article headings found)
