@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Monte Patria, Región de Coquimbo, señal distintiva XQA-500, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era sociedad Radiodiemisoras Fernando Zambra E.I.R.L., RUT 76.582.480-K.
