@@ -1,0 +1,3 @@
+1. Prorróguese en 3 meses a contar de la publicación del presente acto administrativo, la postergación de Permisos de subdivisión, loteo o urbanización predial y de construcciones, de conformidad a lo señalado en el inciso 2º del Art. 117 de la Ley General de Urbanismo y Construcciones, en las zonas ya informados favorablemente a través de Ord. Nº 1.149, de fecha 16.09.2021 y aclaradas a través de Ord. Nº 1.306, de fecha 19.10.2021, ambos de la Seremi Minvu, Región de Los Lagos.
+2. Publíquese la presente resolución, en el Diario Oficial y, dos avisos, en semanas distintas, en el diario "La Estrella de Chiloé".
+3. Remítase copia de la presente resolución exenta, al Sr. Alcalde de la comuna de Castro, a fin que tome conocimiento de lo resuelto precedentemente.
