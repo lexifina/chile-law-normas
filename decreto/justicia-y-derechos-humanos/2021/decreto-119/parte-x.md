@@ -1,0 +1,1 @@
+Exclúyase a doña Rosita Patricia Eugenia Acuña Valenzuela, RUN Nº 6.441.563-8, de la Tercera Nómina Nacional de Síndicos, en la que fue incluida mediante decreto Nº 271, de 1999, del Ministerio de Justicia .
