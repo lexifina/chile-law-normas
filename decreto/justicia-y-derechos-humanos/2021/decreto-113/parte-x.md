@@ -1,0 +1,1 @@
+Exclúyase a don José Felizardo Cuarto Figueroa Barrueco, RUN N° 6.898.231-6, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto N° 73, de 1996, del Ministerio de Justicia .
