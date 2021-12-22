@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIÓN Nº 1.054 EXENTA (V. Y U.), DE 2021 Y SUS MODIFICACIONES QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS EN LA REGIÓN METROPOLITANA Y APRUEBA NÓMINA DE PROYECTOS CALIFICADOS AL 4 DE NOVIEMBRE DE 2021
+Santiago, 17 de diciembre de 2021.- Hoy se resolvió lo que sigue:
+Núm. 1.971 exenta.
+Vistos:
+a) El DS Nº 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 68 (V. y U.), de fecha 22 de enero de 2021, y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2021 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 1.054 (V. y U.), de fecha 25 de junio de 2021 y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos en la Región Metropolitana;
+d) La resolución exenta Nº 1.875 (V. y U.), de 2015 y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda, y
+Considerando:
+a) Que, mediante la resolución señalada en el visto c) precedente, se llamó a postulación colectiva en condiciones especiales, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, a proyectos de construcción en Nuevos Terrenos en la Región Metropolitana, con fechas de cierre los días 22 de julio, 31 de agosto, 4 y 30 de noviembre de 2021;
+b) Que, conforme al procedimiento establecido en el DS Nº 49 (V. y U.), de 2011, corresponde aprobar la selección de las postulaciones presentadas hasta el cierre del día 4 de noviembre, en el llamado a que se convocó mediante la resolución indicada en el visto c) precedente;
+c) Que es necesario ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución exenta indicada en el Visto c) precedente, en atención a la demanda y a los recursos disponibles a nivel nacional;
+d) Los correos electrónicos de fecha 15 y 16 de diciembre que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
