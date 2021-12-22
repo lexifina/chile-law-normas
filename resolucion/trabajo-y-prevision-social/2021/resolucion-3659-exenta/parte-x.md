@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 3.659, de 22 de noviembre de 2021, el Servicio Nacional de Capacitación y Empleo declara el cese a contar del 27 de octubre de 2021, de la inscripción en el Registro Nacional de Organismos Técnicos de Capacitación de la entidad "Servicios de Capacitación K & P SpA (Asesores K&
