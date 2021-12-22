@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 352 (V. y U.) de 2021 , en el sentido de reemplazar en la tabla inserta en su resuelvo 7., en la última fila correspondiente a la Región de Magallanes y de la Antártica Chilena, el guarismo "458" por "514".
+2. Establécese que la resolución exenta Nº 352 (V. y U.) de 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
