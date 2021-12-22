@@ -1,0 +1,1 @@
+Amplíese la vigencia del decreto exento N° 639, de 23 de agosto de 2019 , cuya vigencia fue ampliada mediante los decretos exentos N°s. 1.315, de 27 de diciembre de 2019, y 1.013, de 17 de diciembre de 2020, todos del Ministerio de Defensa Nacional, la cual se extenderá por el plazo de un año a contar de la fecha de publicación del presente acto.
