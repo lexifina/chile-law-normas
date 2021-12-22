@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese, cúmplase y archívese.- Luis Felipe Delpin Aguilar, Alcalde.- Luis Acevedo Quintanilla, Secretario Municipal.

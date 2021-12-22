@@ -1,0 +1,8 @@
+DICTA ORDENANZA SOBRE "TENENCIA RESPONSABLE DE MASCOTAS Y ANIMALES DE COMPAÑÍA", SEGÚN INDICA
+Núm. 2.195.- La Granja, 1 de diciembre de 2021.
+Vistos:
+Que, según establece la ley N° 21.020, en su Artículo 7°.- "Las municipalidades deberán dictar una ordenanza sobre la tenencia responsable de mascotas o animales de compañía en el territorio comunal, la que deberá ajustarse a la normativa legal que regula la materia y al reglamento mencionado en el artículo 4°, estableciendo como contenidos mínimos los determinados en el artículo 5° de esta ley. Sin perjuicio de lo anterior, las ordenanzas municipales no podrán permitir la utilización de métodos que admitan el sacrificio de animales como sistema de control de la población animal. Esta prohibición se extiende a todos los servicios públicos, así como también a todas las organizaciones de protección animal".
+Que mediante acuerdo N° 168, verificado en la sesión ordinaria N° 34 de fecha 1 de diciembre de 2021, el Concejo Municipal, por unanimidad de los integrantes conectados, y con el voto favorable del señor Alcalde, aprobaron la Ordenanza sobre "Tenencia Responsable de Mascotas y Animales de Compañía", al tenor de lo dispuesto en el citado artículo N° 7 de la ley N° 21.020 y en el artículo 65° letra L) de la ley N° 18.695.
+Y, además las facultades que me confiere el artículo 63 y 65 de la ley N° 18.695, Orgánica Constitucional de Municipalidades, en su texto refundido por D.F.L. N°1 del Ministerio del Interior de fecha 9 de mayo de 2006.
+Decreto:
+Díctase la ordenanza, sobre "Tenencia Responsable de Mascotas y Animales de Compañía" de la I. Municipalidad de La Granja.
