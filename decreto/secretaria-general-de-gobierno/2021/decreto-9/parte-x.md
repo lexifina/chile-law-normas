@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del día 20 de agosto de 2021, la renuncia voluntaria presentada por doña Francesca Lorena Parodi Oppliger, cédula de identidad Nº 12.123.985-K, al cargo de Secretaria Regional Ministerial de Gobierno de la Región del Biobío, grado 4º de la EUS, Planta del Estamento Directivo de la Subsecretaría General de Gobierno.
+2º. Se deja constancia que doña Francesca Lorena Parodi Oppliger no se encuentra sometida a ningún procedimiento disciplinario.
