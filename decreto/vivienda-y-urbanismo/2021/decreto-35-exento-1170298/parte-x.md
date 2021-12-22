@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial, Región Metropolitana, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región Metropolitana.
+Orden de subrogación Nº 1, Francisca Viviana Bustos Contreras, RUN Nº 16.011.390-1, a contar del 2 de noviembre de 2021, quien se desempeña como Profesional, grado 5º de la planta de Profesionales en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Secretario Regional Ministerial, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial, Región Metropolitana, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región Metropolitana.
+Orden de subrogación Nº 2, Fabián Andrés Kuskinen Sanhueza, RUN Nº 11.947.083-8, a contar del 2 de noviembre de 2021, quien se desempeña como Jefe de Departamento, grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
