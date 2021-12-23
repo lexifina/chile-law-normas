@@ -1,0 +1,1 @@
+1. Autorízase a Empresa Lua Agatha SpA, para la comercialización en el país de la marca de productos de tabaco Inca, en el formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
