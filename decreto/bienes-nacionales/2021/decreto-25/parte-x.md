@@ -1,0 +1,2 @@
+Acéptase, a contar del día 28 de julio de 2021, la renuncia voluntaria de don Enrique Alfonso Gómez Hoffer, cédula nacional de identidad N° 10.573.005-5, a su cargo de Secretario Regional Ministerial de la Región del Maule, grado 5° EUR de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Talca.
+Se deja constancia que don Enrique Alfonso Gómez Hoffer, se encuentra involucrado en un sumario administrativo en trámite, instruido por resolución exenta N° 526, de fecha 24 de junio de 2020, de la Subsecretaría de Bienes Nacionales.
