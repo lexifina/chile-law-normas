@@ -1,0 +1,2 @@
+Acéptase, a contar del día 7 de septiembre de 2021, la renuncia voluntaria de doña Giannina Teresa González Michea, cédula nacional de identidad N° 15.596.093-0, a su cargo de Secretaria Regional Ministerial de la Región de Coquimbo, Grado 5° EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de La Serena.
+Se deja constancia que doña Giannina Teresa González Michea, no se encuentra sujeta a Investigación Sumaria ni Sumario Administrativo.
