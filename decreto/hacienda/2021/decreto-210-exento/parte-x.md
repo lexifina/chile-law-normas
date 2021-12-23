@@ -1,0 +1,3 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 4º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial Región de Magallanes y de la Antártica Chilena, de Subsecretaría de Hacienda, sin dependencia.
+Orden de subrogación Nº 2, Victoria Margarita Cortés Schiattino, RUN Nº 15.310.086-1, a contar del 17 de diciembre de 2021, quien se desempeña como Secretario Regional Ministerial grado 5º de la planta de Directivos en Subsecretaría del Trabajo.
