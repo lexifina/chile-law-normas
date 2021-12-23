@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA GIANNINA TERESA GONZÁLEZ MICHEA, A CARGO QUE INDICA
+Núm. 27.- Santiago, 6 de septiembre de 2021.
+Vistos:
+La carta de renuncia que se acompaña, de fecha 23 de agosto de 2021; y teniendo presente las facultades que me confiere el artículo 32° N° 10 de la Constitución Política de la República de Chile; lo señalado en los artículos 146° a) y 147° del DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el artículo 62° del DFL N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en la ley N° 19.548, que modifica la planta del personal de este Servicio; la resolución N° 6, de 2019, de la Contraloría General de la República; y, el decreto supremo N° 19, de fecha 23 de mayo de 2019 , que designó en el cargo de Secretaria Regional Ministerial de Bienes Nacionales de la Región de Coquimbo a doña Giannina Teresa González Michea.
+Decreto:
