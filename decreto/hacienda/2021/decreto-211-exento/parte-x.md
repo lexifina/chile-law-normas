@@ -1,0 +1,3 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 4º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial Región de Magallanes y de la Antártica Chilena, de Subsecretaría de Hacienda, sin Dependencia.
+Orden de subrogación Nº 1, Natalia Catalina Easton Cortesi, RUN Nº 16.531.621-5, a contar del 17 de diciembre de 2021, quien se desempeña como Secretario Regional Ministerial grado 5º de la planta de Directivos en Subsecretaría de Economía y Empresas de Menor Tamaño.
