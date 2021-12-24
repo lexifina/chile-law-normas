@@ -1,0 +1,1 @@
+Segundo: Ámbito de Aplicación. Esta instrucción es obligatoria para las entidades técnicas de fiscalización ambiental, autorizadas para la realización de actividades de fiscalización correspondientes a medición en el componente aire, emisiones atmosféricas de fuentes fijas.
