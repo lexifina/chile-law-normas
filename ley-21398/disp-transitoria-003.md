@@ -1,0 +1,1 @@
+Artículo tercero.- Los reglamentos a que se refieren los numerales 3, letra a); 4, letra b), y 14 del artículo 1 de esta ley, deberán dictarse una vez transcurridos cuatro meses desde su publicación en el Diario Oficial.
