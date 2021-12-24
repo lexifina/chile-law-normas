@@ -1,0 +1,1 @@
+Artículo primero transitorio: La obtención del reconocimiento oficial del establecimiento educacional en el que se desempeñe el profesional de la educación no será requisito para ingresar al Sistema de Desarrollo Profesional Docente, de conformidad a lo dispuesto en el artículo sexagésimo tercero transitorio de la ley N° 20.903.
