@@ -1,0 +1,1 @@
+Artículo 15°.- Los integrantes del Consejo Administrativo y de las Comisiones Zonales deberán abstenerse de intervenir en razón de sus funciones de consejeros en todos aquellos asuntos en que tengan interés personal, o su cónyuge, conviviente civil y sus parientes por consanguinidad o afinidad hasta el segundo grado inclusive.
