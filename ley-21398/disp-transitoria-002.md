@@ -1,0 +1,1 @@
+Artículo segundo.- La obligación de los transportadores de informar a los pasajeros de sus derechos, de acuerdo con lo establecido en el número 1 del artículo 2 de esta ley, será exigible una vez transcurridos dos meses desde su publicación en el Diario Oficial.
