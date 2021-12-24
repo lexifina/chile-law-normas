@@ -1,0 +1,1 @@
+Artículo segundo. El primer acto administrativo a que alude el artículo 18 del presente reglamento deberá dictarse dentro del plazo de sesenta días corridos, contado desde la publicación del presente reglamento.
