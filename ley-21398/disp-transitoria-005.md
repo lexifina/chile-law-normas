@@ -1,0 +1,1 @@
+Artículo quinto.- Las modificaciones incorporadas por la letra a) del N° 16 del artículo 1 y por el artículo 4 entrarán en vigencia transcurrido el plazo de tres meses contado desde la fecha de publicación de esta ley en el Diario Oficial.".
