@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL DEPARTAMENTO DE BIENESTAR DEL PODER JUDICIAL, APROBADO POR DS N° 105, DE 17 DE JUNIO DE 1996, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 256 exento.- Santiago, 20 de octubre de 2021.
+Vistos:
+Lo dispuesto en el artículo 134 de la ley N° 11.764; en el artículo 24 de la ley N° 16.395; en el artículo único de la ley N° 17.538; en el DS N° 28, de 1994 y en el DS N° 34, de 2004, ambos del Ministerio del Trabajo y Previsión Social; en el DS N°19, de 2001, del Ministerio Secretaría General de la Presidencia; en lo informado por la Superintendencia de Seguridad Social; en el decreto supremo N° 56, de 2019, del Ministerio del Trabajo y Previsión Social; decreto supremo N° 87, de 2021 del Ministerio del Interior y Seguridad Pública, que nombra al Sr. Ministro del Trabajo y Previsión Social, el decreto supremo N° 413, de 2018, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Justicia y Derechos Humanos; en la resolución N° 7, de 2019, de la Contraloría General de la República, y en la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
