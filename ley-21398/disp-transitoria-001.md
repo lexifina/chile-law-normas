@@ -1,0 +1,1 @@
+Artículo primero.- La obligación sobre información básica comercial relativa a la duración del bien en condiciones previsibles de uso, establecida en la letra a) del numeral 1 del artículo 1 de esta ley, será exigible una vez transcurridos ocho meses desde la publicación de esta ley en el Diario Oficial.
