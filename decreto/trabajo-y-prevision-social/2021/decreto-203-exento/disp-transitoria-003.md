@@ -1,0 +1,1 @@
+Artículo tercero: Una vez publicado el decreto que aprueba el Reglamento de este Servicio de Bienestar, habrá un plazo de 120 días corridos, en que no se otorgarán beneficios, con el objeto de permitir la formación del fondo solidario.
