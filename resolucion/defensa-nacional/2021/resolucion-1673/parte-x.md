@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. Ordinario Nº 12600/01/1673 Vrs., del 13 de diciembre de 2021, autoriza temporalmente la disminución del tiempo de embarco para aspirantes a títulos nacional de motorista segundo de naves especiales de pesca.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
