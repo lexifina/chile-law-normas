@@ -1,0 +1,1 @@
+Artículo primero: Delégase en el Subsecretario de las Culturas y las Artes la facultad de designar a los integrantes del Consejo Nacional de las Artes Escénicas, en virtud de lo dispuesto en el artículo 14 del reglamento, atendidos los fundamentos señalados en la parte considerativa de esta resolución.
