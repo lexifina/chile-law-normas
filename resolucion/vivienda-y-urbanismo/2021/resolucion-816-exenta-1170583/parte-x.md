@@ -1,0 +1,15 @@
+1. Modifíquese la Res. Ex. Nº 164, de fecha 01.04.2021 , del Seremi Minvu de la Región de Los Lagos, que llama a postulación para el desarrollo de proyectos del Programa de Mejoramiento de Viviendas y Barrios, en su Capítulo Tercero: Proyectos para Condominios de Viviendas para la Región de Los Lagos, y sus modificaciones, contenidas en la Res. Ex. Nº 360, de fecha 09.07.2021; Res. Ex. Nº 472, de fecha 16.08.2021; Res. Ex. Nº 651, de fecha 22.10.2021; la Res. Ex. 732, de fecha 22.11.2021, en el siguiente sentido:
+. Reemplácese el primer cuadro inserto en el resuelvo 19., por el siguiente:
+. Reemplácese el segundo cuadro inserto en el resuelvo 19., por el siguiente:
+2. Fíjese el número de postulantes seleccionados en la Región de Los Lagos, de acuerdo a la distribución regional de recursos consignada en el resuelvo número 19) para los proyectos que se financiarán conforme lo dispone la Res. Ex. Nº 164 de fecha 01.04.2021, citada en el visto g) según se indica en las siguientes tablas:
+* CONDOMINIOS SOCIALES:
+* CONDOMINIOS ECONÓMICOS:
+3. Asígnense los recursos disponibles para la selección de los postulantes correspondientes al llamado regional 2021, para el desarrollo de proyectos en Condominios de Viviendas, que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
+CONDOMINIOS SOCIALES:
+CONDOMINIOS ECONÓMICOS:
+4. Destínese con cargo a los subsidios, el financiamiento para cubrir el ahorro correspondiente a las siguientes viviendas propiedad Serviu (04), en conformidad a lo establecido en el artículo 14, del DS Nº 27 (V. y U.), de 2016. Cabe hacer presente que, el ahorro se encuentra contenido en el monto total del subsidio que se detalla en tabla correspondiente al resuelvo 3. de la presente resolución, bajo el epígrafe "Condominios Económicos". A continuación, se detallan los ahorros:
+5. Apruébense los montos y nóminas de beneficiarios de subsidios correspondientes al llamado a postulación establecido mediante la Res. Ex. Nº 164 de fecha 01.04.2021, citada en el visto g), indicadas en los resuelvos 2 y 3 de la presente resolución.
+6. Impútese el monto total de 188.770,72 Unidades de Fomento asignados en esta resolución, de las cuales 175.600,24 Unidades de Fomento corresponden a subsidio directo, y 13.170,48 Unidades de Fomento corresponden a Asistencia Técnica, a los recursos autorizados a la Región de Los Lagos, para el Programa de Mejoramiento de Viviendas y Barrios del año 2021, para Condominios de Viviendas de la Región de Los Lagos.
+7. Publíquese la presente resolución y un extracto de este, en el Diario Oficial, por parte de la Seremi Regional y de acuerdo a lo establecido en el DS Nº 27 (V. y U.), de 2016.
+8. Serviu Región de Los Lagos deberá disponer la publicación de un aviso, en al menos un periódico de circulación regional, que indique el lugar y fecha en que serán publicadas las nóminas de postulantes y proyectos beneficiados, de acuerdo al resuelvo Nº 2 de la presente resolución.
+9. Déjese constancia que en todo lo no modificado, sigue plenamente vigente la Res. Ex. 164, de 01.04.2021.
