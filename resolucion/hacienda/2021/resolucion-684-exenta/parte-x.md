@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 10º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Vallenar.
+Orden de subrogación Nº 1, Gissela Escilda Cáceres Contreras, RUN 13.029.485-5, a contar del 9 de diciembre de 2021, quien se desempeña como Profesional grado 13º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 10º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a provincial, de Servicio de Tesorerías, Tesorería Provincial de Vallenar.
+Orden de subrogación Nº 2, Sebastián Alejandro González Michea, RUN Nº 16.892.161-6 a contar del 9 de diciembre de 2021, quien se desempeña como Técnico, grado 13º de la planta de Técnicos en Servicio de Tesorerías.
+Cargo de Profesional, grado 10º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Vallenar.
+Orden de subrogación Nº 3, Ingrid Dayana Álvarez Caballero, RUN Nº 15.033.435-7 a contar del 9 de diciembre de 2021, quien se desempeña como profesional grado 16º de la planta de Profesionales en Servicio de Tesorerías.
