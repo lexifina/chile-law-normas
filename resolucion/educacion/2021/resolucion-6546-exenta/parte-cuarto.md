@@ -1,0 +1,1 @@
+Artículo cuarto: Custódiese el disco compacto (CD) caratulado "Nómina Establecimientos Seleccionados y Nómina Pendientes 2021" que contiene los listados de establecimientos educacionales a que hacen referencia los artículos primero y segundo precedentes por el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas.
