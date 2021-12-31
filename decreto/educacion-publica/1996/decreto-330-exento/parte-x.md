@@ -1,1 +1,0 @@
-Por Decreto Exento N° 330 de fecha 18 de Junio de 1996 del Ministerio de Educación, se reemplazaron a contar de Agosto de 1995 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Pitágoras, que fueran aprobadas por Decreto Exento de Educación N° 395 de 1990.
