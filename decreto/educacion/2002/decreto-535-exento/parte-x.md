@@ -1,2 +1,0 @@
-Por decreto exento Nº 532, de fecha 20 de junio de 2002 de Educación, se rectifica en el sentido que señala, el artículo 1º, inciso 1º del decreto exento de Educación Nº 347 de 29 de abril de 2002 que autoriza al Instituto Profesional Carlos Casanueva para impartir la carrera de Asistente de Educador de Párvulos con especialización en Montessori:
-Donde dice: "título profesional" Debe decir: "título técnico de nivel superior"
