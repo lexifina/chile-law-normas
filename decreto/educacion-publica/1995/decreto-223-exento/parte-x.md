@@ -1,2 +1,0 @@
-Por Decreto Exento N° 223 de fecha 07 de Abril de 1995 del Ministerio de Educación, se declaró aprobada al Instituto Profesional Carlos Casanueva, inscrito en el Registro de Institutos Profesionales bajo el Folio C-N° 89 de 1991, la siguiente carrera y título profesional para impartirse en su Sede de Santiago, de conformidad al acuerdo adoptado por el Consejo Superior de Educación, quien llevará a efecto la verificación progresiva de su desarrollo:
-Carrera: Gestión en Educación No Formal, conducente al título profesional de Gestor en Educación No Formal.
