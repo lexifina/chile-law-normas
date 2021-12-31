@@ -1,6 +1,6 @@
 # Resolución 1656 EXENTA de 1988, Ministerio de Educación Pública: EXTRACTO DE RESOLUCION EXENTA No. 1.656, DE 1988
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=131062&idVersion=1988-09-20>
-- Date: 1988-09-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de septiembre de 1988 (1988-09-20); publicada en el Diario Oficial el 20 de septiembre de 1988, promulgada el 23 de junio de 1988)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=131062&idVersion=2021-12-31>
+- Date: 2021-12-31 (LeyChile (BCN), versión «Última Versión» vigente desde el 31 de diciembre de 2021 (2021-12-31))
 - Text layer: html
 - Units: full text (no article headings found)
