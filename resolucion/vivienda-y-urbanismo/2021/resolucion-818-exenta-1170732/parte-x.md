@@ -1,0 +1,5 @@
+1. Modifiquese el numeral 2 del resuelvo, de la resolución exenta Nº 725, de fecha 17.11.2021 , en el sentido de rectificar los montos de subsidio y/o asistencia técnica, los que corresponden a un total de 151 Unidades de Fomento.
+2. Se deja expresa constancia que lo no modificado de la resolución exenta Nº 725, de fecha 17.11.2021, se mantendrá vigente en todas sus partes.
+3. Atendido a lo señalado en el numeral 1., letra f), de la resolución exenta Nº 6.042 (V. y U.) de fecha 11.05.2017, en concordancia con sus resoluciones modificatorias, señaladas en los vistos de la presente resolución, infórmese a la División Política Habitacional del Ministerio de Vivienda y Urbanismo, dentro del plazo de 30 días corridos desde su tramitación.
+4. Publíquese la presente resolución en el Diario Oficial, de conformidad a lo establecido en el artículo 48 letra b) de la ley 19.880.
+5. Ofíciese al Diario Oficial, acompañando ejemplar de la resolución que se aprueba, a objeto que realice la publicación señalada precedentemente.
