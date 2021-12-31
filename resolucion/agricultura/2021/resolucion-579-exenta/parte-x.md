@@ -1,0 +1,2 @@
+1. Establécese como área reglamentada denominada "Olivar Valle", para el control de la plaga Polilla del Racimo de la Vid (Lobesia botrana), el área de la ciudad de Vallenar de la comuna del mismo nombre, de la Provincia del Huasco, Región de Atacama, inserta en el polígono de 70 vértices determinados por las siguientes coordenadas UTM que se señalan a continuación:
+2. Aplíquese en forma inmediata las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la Res. Nº 5.916 de 21 de octubre de 2016 y sus modificaciones, al área definida en la presente resolución.
