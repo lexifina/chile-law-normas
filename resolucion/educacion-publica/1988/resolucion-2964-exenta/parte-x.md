@@ -1,1 +1,0 @@
-Por resolución exenta N° 2964 de fecha 07 de Noviembre de 1988, de la Subsecretaría de Educación Pública, se reemplazaron las normas de evaluación, promoción y titulación, del Centro de Formación Técnica Pitágoras de Concepción, las que podrán aplicarse a contar del año 1988.-
