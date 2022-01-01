@@ -440,9 +440,9 @@ Mod. Atención : Intermitente
 XIII REGIÓN METROPOLITANA ORIENTE
 Inspección Comunal del Trabajo Santiago Sur
 Ciudad : Santiago
-Jurisdicción : La Cisterna, Lo Espejo, San Ramón, San
-Miguel, San Joaquín, La Granja, Pedro
-Aguirre Cerda
+Jurisdicción : La Cisterna, Lo Espejo, San Ramón,
+San Miguel, San Joaquín,
+Pedro Aguirre Cerda.
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Cordillera
 Ciudad : Puente Alto
@@ -452,6 +452,11 @@ Inspección Comunal del Trabajo de Buin
 Ciudad : Buin
 Jurisdicción : Buin, Paine
 Mod. atención : Permanente
+Inspección Comunal del Trabajo Santiago Sur Oriente
+Ciudad : Santiago
+Jurisdicción : Ñuñoa, Peñalolén, La Reina
+Modalidad de
+atención : Permanente
 Inspección Comunal del Trabajo Santiago Sur Oriente
 Ciudad : Santiago
 Jurisdicción : Ñuñoa, Macul, Peñalolén, La Reina
@@ -465,6 +470,11 @@ Ciudad : San Bernardo
 Jurisdicción : San Bernardo, Calera de Tango, El Bosque,
 La Pintana
 Mod. atención : Permanente
+Inspección Comunal del Trabajo de La Florida
+Ciudad : Santiago
+Jurisdicción : La Florida, Macul, La Granja
+Modalidad de
+atención : Permanente
 Inspección Comunal del Trabajo de La Florida
 Ciudad : Santiago
 Jurisdicción : La Florida
