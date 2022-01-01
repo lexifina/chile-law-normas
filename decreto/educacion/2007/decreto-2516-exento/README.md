@@ -1,6 +1,6 @@
 # Decreto 2516 EXENTO de 2007, Ministerio de Educación: FIJA NORMAS BÁSICAS DEL PROCESO DE TITULACIÓN DE LOS ALUMNOS Y ALUMNAS DE ENSEÑANZA MEDIA TÉCNICO PROFESIONAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=269348&idVersion=2021-11-11>
-- Date: 2021-11-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de noviembre de 2021 (2021-11-11))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=269348&idVersion=2022-01-01>
+- Date: 2022-01-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de enero de 2022 (2022-01-01))
 - Text layer: html
 - Units: 14
