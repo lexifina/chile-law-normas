@@ -1,0 +1,1 @@
+3.- Anótese, comuníquese a Carabineros de Chile, Juzgado de Policía Local, unidades e inspectores municipales. Regístrese, publíquese en la página web municipal, y consérvese una copia de la presente ordenanza en la Secretaría Municipal a disposición del público.
