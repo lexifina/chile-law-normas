@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- La Comisión celebrará su primera sesión dentro de los sesenta días, contados desde la publicación del último acto administrativo de nombramiento de los asesores o asesoras.
