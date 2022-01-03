@@ -1,0 +1,1 @@
+Artículo primero transitorio.- La primera designación de los asesores o asesoras previstos en el artículo 3º, se hará dentro de los sesenta días posteriores a la publicación de este decreto en el Diario Oficial.

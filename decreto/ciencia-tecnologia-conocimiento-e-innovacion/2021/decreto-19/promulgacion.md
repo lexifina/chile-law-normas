@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento, decreto supremo Nº 19 del 20 de septiembre de 2021.- Atentamente, Benjamín Maturana Almarza, Subsecretario de Ciencia, Tecnología, Conocimiento e Innovación (S).
