@@ -1,0 +1,1 @@
+1. Fíjase en $1.700.- (un mil setecientos pesos chilenos) el valor en moneda corriente que se cobrará por los Salvoconductos para la Zona Fronteriza Arica-Tacna, que expide la Oficina de Arica de este Servicio, por el periodo comprendido entre los días 1° de enero y 30 de junio del año 2022, inclusive.
