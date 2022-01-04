@@ -1,0 +1,10 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA SECRETARIA REGIONAL MINISTERIAL DE EDUCACIÓN EN LA REGIÓN DE LOS LAGOS
+Núm. 83.- Santiago, 2 de julio de 2021.
+Vistos:
+Lo dispuesto en el artículo 32°, N° 10 y 35, de la Constitución Política de la República de Chile; en la Ley N° 18.956, que Reestructura el Ministerio de Educación Pública; el DFL N° 29, promulgado en 2004 y publicado en el Diario Oficial en 2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la Ley N°18.834, sobre Estatuto Administrativo; el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 2, de 2016, de Educación, que fija la planta del Ministerio de Educación; el DFL N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; las resoluciones N° 6 y N° 7, de 2019, ambas de la Contraloría General de la República; el oficio reservado N° 1, de 2021, del Intendente de la Región de Los Lagos, mediante el cual se remite la propuesta formal de la terna para proveer el cargo de Secretario Regional Ministerial de Educación de la Región de Los Lagos y antecedentes adjuntos.
+Considerando:
+Que, mediante decreto N° 33, de 2020, de Educación , se nombró a doña Luisa Monardes Maureira, en el cargo de Secretaria Regional Ministerial de Educación en la Región de Los Lagos.
+Que, con fecha 30/06/2021, doña Luisa Monardes Maureira, presentó su renuncia voluntaria al mencionado cargo, a contar de 01/07/2021.
+Que, debido a lo anterior, debe ser nombrado un nuevo Secretario Regional Ministerial de Educación en la Región citada.
+Que, la persona que se nombra, doña Paulina Lobos Alvarado, tiene los antecedentes de ingreso a la administración pública, vigentes en la Contraloría General de la República.
+Decreto:
