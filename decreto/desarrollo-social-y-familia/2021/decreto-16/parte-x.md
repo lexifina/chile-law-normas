@@ -1,0 +1,5 @@
+1°.- Renuévase, a contar del 28 de junio de 2021, a don Octavio Gustavo Amaro Vergara Andueza, cédula nacional de identidad N° 15.644.687-4, en el cargo de Director Nacional del Servicio Nacional del Adulto Mayor, en calidad de titular, grado 2° de la Escala Única de Remuneraciones de dicha repartición.
+2°.- En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley N° 19.882, se deja constancia que la presente renovación de nombramiento corresponde a la primera y se extenderá por un plazo de tres años, contados desde la fecha señalada en el numeral anterior.
+3°.- Por razones de buen servicio, el nombramiento de don Octavio Gustavo Amaro Vergara Andueza, producirá sus efectos a contar desde la fecha antes señalada, sin esperar la total tramitación del presente acto administrativo.
+4°.- Don Octavio Gustavo Amaro Vergara Andueza, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 50%.
+5°.- El gasto que demande el presente decreto de nombrabiento se imputará a la partida 21-08-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Servicio Nacional del Adulto Mayor.
