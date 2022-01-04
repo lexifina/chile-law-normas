@@ -1,0 +1,1 @@
+Por resolución exenta N° 3.408, de esta Subsecretaría, se establecen características y requisitos conforme al artículo 9° del reglamento fijado por DS N° 1 de 2020, de este Ministerio, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
