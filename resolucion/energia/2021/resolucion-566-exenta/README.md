@@ -1,0 +1,6 @@
+# Resolución 566 EXENTA de 2021, Ministerio de Energía: APRUEBA LOS GRUPOS DE CONSUMO QUE SE INDICAN, DE CONFORMIDAD A LO ESTABLECIDO EN EL ARTÍCULO 6° DE LA RESOLUCIÓN CNE N° 164 EXENTA, DE 2010, QUE FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA RESOLUCIÓN N° 386 EXENTA, DE 2007, DE LA COMISIÓN NACIONAL DE ENERGÍA, QUE ESTABLECE NORMAS PARA LA ADECUADA APLICACIÓN DEL ARTÍCULO 148° DEL DFL N° 4 DEL MINISTERIO DE ECONOMÍA, FOMENTO Y RECONSTRUCCIÓN, DE 2006, LEY GENERAL DE SERVICIOS ELÉCTRICOS Y MODIFICADA POR LAS RESOLUCIONES EXENTAS CNE N° 238, DE 3 DE JULIO DE 2020, Y N° 69, DE 23 DE MARZO DE 2021
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1170906&idVersion=2022-01-04>
+- Date: 2022-01-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de enero de 2022 (2022-01-04); publicada en el Diario Oficial el 4 de enero de 2022, promulgada el 22 de diciembre de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
