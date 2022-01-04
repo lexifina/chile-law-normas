@@ -1,6 +1,8 @@
 Artículo segundo: El Consejo será presidido por el Subsecretario del Interior, o quien éste designe, y estará además compuesto por un funcionario designado especialmente para ello, por la máxima autoridad de cada una de las siguientes entidades públicas:
 - Ministerio del Interior y Seguridad Pública;
 - Ministerio de Defensa Nacional;
+- Ministerio de Hacienda;
+- Ministerio de Justicia y Derechos Humanos;
 - Carabineros de Chile;
 - Policía de Investigaciones de Chile;
 - Estado Mayor Conjunto;
