@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 4 de octubre de 2021, a don Hugo Humberto Keith Acevedo, cédula de identidad Nº 9.209.074-4, en el cargo de Rector del Centro de Formación Técnica de la Región de Coquimbo, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, hasta el 4 de octubre de 2025.
