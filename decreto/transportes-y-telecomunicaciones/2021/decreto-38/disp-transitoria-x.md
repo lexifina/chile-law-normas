@@ -1,0 +1,1 @@
+Artículo transitorio: Las mantenciones a que se refiere el artículo único de este decreto corresponderán a las que se realicen a los vehículos nuevos, cuyos Certificados de Homologación Individual electrónicos se otorguen a contar de la fecha de publicación en el Diario Oficial del presente decreto.
