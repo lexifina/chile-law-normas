@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta N° 1.563 (V. y U.), de fecha 7 de octubre de 2021 , en el sentido de reemplazar, en el cuadro inserto en el resuelvo 1., el guarismo 910.739,39 correspondiente al monto de Unidades de Fomento dispuesto para el Área 2 de la Región Metropolitana, por el guarismo 910.611,31.
+2. Reemplázase en el resuelvo 2, el cuadro correspondiente al Área 2 de la Región Metropolitana, por el siguiente:
+3. Reemplázase en el cuadro inserto en el resuelvo 5, en la línea correspondiente a la Región Metropolitana, Área 2, el guarismo 156.635,62, por 156.507,54 y en la línea Total, el guarismo 2.112.200,11 por 2.112.072,04.
+4. Reemplázase en el Anexo Único, la fila N° 1, correspondiente al grupo Nuevo Sion, por la que se indica en cuadro adjunto, que forma parte de la presente resolución exenta.
