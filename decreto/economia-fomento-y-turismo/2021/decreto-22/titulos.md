@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente reglamento de pesca de subsistencia prevista en el artículo 140 bis de la Ley General de Pesca y Acuicultura : REGLAMENTO DE PESCA DE SUBSISTENCIA PREVISTA EN EL ARTÍCULO 140 BIS DE LA LEY GENERAL DE PESCA Y ACUICULTURA
