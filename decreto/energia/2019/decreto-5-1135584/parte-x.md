@@ -1,7 +1,7 @@
-1º Fíjanse los derechos y condiciones de ejecución y explotación, las empresas adjudicatarias, plazos máximos para la entrada en operación y valor de la transmisión por tramo (V.A.T.T.) de las obras nuevas del sistema de transmisión zonal de ejecución obligatoria del artículo decimotercero transitorio de la Ley Nº 20.936 , que se indican a continuación:
+1º Fíjanse los derechos y condiciones de ejecución y explotación, las empresas adjudicatarias, plazos máximos para la entrada en operación y valor de la transmisión por tramo (V.A.T.T.) de las obras nuevas del sistema de transmisión zonal de ejecución obligatoria del artículo decimotercero transitorio de la Ley Nº 20.936, que se indican a continuación:
 .
 .
-Los proyectos deberán estar construidos y entrar en operación, a más tardar, dentro de los plazos constructivos indicados en la tabla anterior, contados desde la publicación del presente decreto en el Diario Oficial.
+Los proyectos deberán estar construidos y entrar en operación, a más tardar, dentro de los plazos constructivos indicados en la tabla anterior, contados desde la publicación del presente decreto en el Diario Oficial. Tratándose del proyecto "Nueva Línea 2x66 kV Nueva Valdivia - Picarte, tendido del primer circuito", éste deberá estar construido y entrar en operación, a más tardar dentro del plazo constructivo indicado en la tabla anterior, contado desde la publicación en el Diario Oficial del decreto supremo N° 17T, de 2020, del Ministerio de Energía.
 En caso de que el día de entrada en operación de un determinado proyecto de los indicados anteriormente sea un día sábado, domingo o festivo, éste deberá ser prorrogado al primer día hábil siguiente.
 2º Fíjanse las características técnicas mínimas de las obras nuevas señaladas en el artículo anterior.
 1. NUEVA S/E GUARDIAMARINA 110/23-13 KV
@@ -1028,6 +1028,7 @@ iii. La presentación por el Adjudicatario de un documento de compromiso de fech
 Los hitos relevantes N° 1, N° 2, N° 3, N° 4 y N° 5, para cada proyecto, deberán cumplirse dentro de los plazos indicados en la siguiente tabla, contados desde la publicación del presente decreto en el Diario Oficial:
 .
 .
+Tratándose del proyecto Nueva Línea 2x66 kV Nueva Valdivia - Picarte, tendido del primer circuito", los Hitos Relevantes N° 2, N° 3, N° 4 y N° 5 deberán cumplirse dentro de los plazos indicados en la tabla precedente, contados desde la publicación en el Diario Oficial del decreto supremo N° 17T, de 2020, del Ministerio de Energía.
 2. Auditoría técnica de los proyectos.
 El Coordinador, mediante auditorías técnicas de la ejecución del proyecto, deberá supervisar el avance de las obras y el cumplimiento de los Hitos relevantes antes identificados, aprobar el cumplimiento de los mismos, e informará los eventuales incumplimientos de plazos y condiciones técnicas al Ministerio de Energía y a la Superintendencia de Electricidad y Combustibles, para que se hagan efectivas las garantías correspondientes, conforme a las modalidades, formalidades, plazos y especificaciones definidas en las respectivas bases de licitación y en la normativa aplicable.
 La respectiva empresa adjudicataria deberá otorgar libre acceso al personal encargado de la auditoría e inspección técnica y al Coordinador, a las instalaciones del proyecto y a los antecedentes que se requieran y consideren necesarios para el monitoreo, certificación y control del cumplimiento de las obligaciones establecidas en el presente decreto, en el decreto exento Nº 418 y en las respectivas bases de licitación.
