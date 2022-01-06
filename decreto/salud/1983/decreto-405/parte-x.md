@@ -1,13 +1,13 @@
 DROGAS: LISTA I
-ACETIL - N, N - DIETIL - LISERGAMIDA (ALD-52)
+ACETIL-N, N-DIETIL - LISERGAMIDA (ALD-52)
 DET N,N- dietiltriptamina
 DMHP 3-(1,2-dimetilheptil)-I-
 hidroxi-7,8,9,10 tetrahidro -
 6,6, 9-trimetil-6H dibenzo
 b,d pirano
 DMT N,N-dimetiltriptamina
-LISERGIDA (LSD, LSD 25) N,N-dietil-D-lisergamida
-(dietil-amida del ácido-D-
+LISERGIDA N,N-dietil-D-lisergamida
+(LSD, LSD 25) (dietil-amida del ácido-D-
 Lisérgico)
 MESCALINA 3,4,5-trimetoxifenetilamina
 PARAHEXILO 3-hexil-1-hidroxi-7,8,9,10
@@ -16,15 +16,16 @@ trimetil-6H-dibenzo {b,d}
 pirano
 PSILOCIBINA 3-{2-) dimetil-amino)-etil}
 1H-indol-4-ol fosfato
-PSILOCINA, PSILOTSINA 3-(2-(dimetilamino)
-etil)-4-hidroxi-indol
+PSILOCINA, 3-(2-(dimetilamino)
+PSILOTSINA etil)-4-hidroxi-indol
 STP, DOM 2-amino-1-(2,5-dimetoxi
 -4-metil) fenil propano
-TETRAHIDROCANABINOLES 6a (10a), 6a (7), 7, 8, 9,
-(todos los isómeros) 10, 9 (II)y sus variantes
-estereoquímicas
-FENCICLIDINA y sus
-análogos: 1-(1-fenilciclohexil)
+TETRA- 6a (10a), 6a (7), 7, 8, 9,
+HIDROCANABINOLES 10, 9 (II)y sus variantes
+(todos los estereoquímicas
+isómeros)
+FENCICLIDINA 1-(1-fenilciclohexil)
+y sus análogos:
 piperidina
 - TCP 1-{1-(2-tienil) ciclohexil}
 piperidina
@@ -55,8 +56,8 @@ MMDA dl-5-metoxi-3,4-metilenedioxi
 -alfa-metil-fenil etilamina
 MDMA dl-3,4-metilenedioxi-N, alfa
 -dimetil-feniletilamina
-BROLAMFETAMINA DOB 2,5-Dimetoxi-4-br
-omoamfetamina
+BROLAMFETAMINA 2,5-Dimetoxi-4-br
+DOB omoamfetamina
 MDA 3,4-metilenodio
 xiamfetamina
 TMA dl-3,4,5-trime
@@ -150,11 +151,24 @@ Diisopropiltriptamina (DIPT)
 indazole-3- carbonyl]
 amino} - 3,
 3-dimethylbutanoate)
-METALILESCALINA: 4-metilaliloxi-3,5-dimetoxifenetilamina
-MDDM - NN- DIMETIL-3,4-Metilendioxianfetamina
+METALILESCALINA: 4-metilaliloxi-3,5-
+dimetoxifenetilamina
+MDDM - NN- DIMETIL-3,4-
+Metilendioxianfetamina
+6-APB 6-(2-aminopropyl)
+benzofurano
+2CB-Butterfly 8-Bromo-2,3,6,7-benzo-
+o 2CB-FLY dihidro-difuran-
+etilamina
+5-MAPB 5-(2-metilaminopropil)
+benzofurano
+4-APB 1-(1-benzofuran4-il)
+propan-2-amina
+MDAI 5,6-Metilendioxi-
+2-aminoindano.
 DROGAS: LISTA II
-AMFETAMINA (+-) -2-amino-1-fenilpropano y
-sus isómeros ópticos
+AMFETAMINA (+-) -2-amino-1-fenilpropano
+y sus isómeros ópticos
 DEXAMFETAMINA (+-) -2-amino-1-fenilpropano
 FENDIMETRAZINA 3,4 dimetil-2-fenilmorfolina
 METAMFETAMINA
@@ -195,7 +209,7 @@ ciclohepteno-5 il)
 amino] heptanoico)
 KETAMINA ±2-(2-clorofenil)-2-
 (metilamino)-
-ciclohexan-1-ona.
+c iclohexan-1-ona.
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
 DROGAS: LISTA III
@@ -250,75 +264,126 @@ pavina
 Las sales de las sustancias enumeradas en esta Lista.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE".
 Drogas: Lista IV
-ACECARBROMAL N-acetil-N-bromodietilacetil-urea
-ALPRAZOLAM 8-cloro-1-metil-6-fenil-4H-s-triazolo[4,3-a]
+ACECARBROMAL N-acetil-N-bromodietilacetil
+-urea
+ALPRAZOLAM 8-cloro-1-metil-6-fenil-4H
+-s-triazolo[4,3-a]
 [1,4] benzodiacepina
-BENZFETAMINA N-bencil-N, à-dimetilfenetilamina
-BROMAZEPAM 7-bromo-1,3-dihidro-5-(2-piridil)-2H-1,4-
+BENZFETAMINA N-bencil-N, à-
+dimetilfenetilamina
+BROMAZEPAM 7-bromo-1,3-dihidro-
+5-(2-piridil)-2H-1,4-
 benzodiacepin-2-ona
-BROMISOVAL à-bromo-á-dimetil-propanoilurea
-BUTALLYLONAL Acido 5(2-bromoalil)-5-sec-butil barbitúrico
-BUTOBARBITAL ácido 5-butil-5-etilbarbitúrico
-CAMAZEPAM 7-cloro-1,3-dihidro-3-hidroxi-1-metil-5-
-fenil-2H-1,4-benzodiacepin-2-ona
-dimetilcarbamato (éster)
-CARBROMAL N(-à-bromo-à-etil-butiril-urea)
-CLOBAZAM 7-cloro-1-metil-5-fenil-1H-1,5-
-benzodiacepin-2,4(3H,5H)-diona
-CLOBENZOREX (+)-N-(O-clorobenzil)-à-metilfenetilamina
-CONAZEPAM 5-(o-clorofenil)-1,3-dihidro-7-nitro-2H-1,4-
+BROMISOVAL à-bromo-á-dimetil-
+propanoilurea
+BUTALLYLONAL Acido 5(2-bromoalil)-
+5-sec-butil barbitúrico
+BUTOBARBITAL ácido 5-butil-5-
+etilbarbitúrico
+CAMAZEPAM 7-cloro-1,3-dihidro-3-
+hidroxi-1-metil-5-
+fenil-2H-1,4-
 benzodiacepin-2-ona
-CLORALODOL 2-metil 4- (2,2,2-tricloro-1-hidroxietoxi)
+dimetilcarbamato
+(éster)
+CARBROMAL N(-à-bromo-à-etil-
+butiril-urea)
+CLOBAZAM 7-cloro-1-metil-5-
+fenil-1H-1,5-
+benzodiacepin-2,4
+(3H,5H)-diona
+CLOBENZOREX (+)-N-(O-clorobenzil)-à-
+metilfenetilamina
+CONAZEPAM 5-(o-clorofenil)-1,3-
+dihidro-7-nitro-2H-1,4-
+benzodiacepin-2-ona
+CLORALODOL 2-metil 4- (2,2,2-
+tricloro-1-hidroxietoxi)
 2-pentanol
-CLORALOSA 1,2-o (2,2,2-tricloro etilideno)-à- D
+CLORALOSA 1,2-o (2,2,2-tricloro
+etilideno)-à- D
 glucofuranosa
-CLORAZEPATO 7-cloro-2,3-dihidro-2-oxo-5-fenil-1H-1,4-
-benzodiacepin-3-ácido carboxílico
-CLORDIAZEPOXIDO 7-cloro-2-(metilamino)-5-fenil-3H-1,4-
+CLORAZEPATO 7-cloro-2,3-dihidro-
+2-oxo-5-fenil-1H-1,4-
+benzodiacepin-3-ácido
+carboxílico
+CLORDIAZEPOXIDO 7-cloro-2-(metilamino)-
+5-fenil-3H-1,4-
 benzodiacepin-4-óxido
-CLORFENTERMINA 1-(p-clorofenil)-2 metil-2-aminopropano
-CLOTIAZEPAM 5-(o-clorofenil)-7-etil-1,3-dihidro-1-metil-
-2H-tieno[2,3-e]-1,4-diacepin-2-ona
-CLOXAZOLAM 10-cloro-11b-(o-clorofenil)-2,3,7,11b-
-tetrahidrooxazolo[3,2d][1,4]benzodiacepin-
+CLORFENTERMINA 1-(p-clorofenil)-2 metil-
+2-aminopropano
+CLOTIAZEPAM 5-(o-clorofenil)-7-etil-1,
+3-dihidro-1-metil-
+2H-tieno[2,3-e]-1,4-
+diacepin-2-ona
+CLOXAZOLAM 10-cloro-11b-(o-clorofenil)-
+2,3,7,11b-
+tetrahidrooxazolo[3,2d]
+[1,4]benzodiacepin-
 6(5H)-ona
-DELORAZEPAM 7-cloro-5-(o-clorofenil)-1,3-dihidro-2H-1,4-
+DELORAZEPAM 7-cloro-5-(o-clorofenil)-
+1,3-dihidro-2H-1,4-
 benzodiacepin-2-ona
-DEXTROMETORFANO (+) 3-metoxi-N-metil-morfinano
-DIAZEPAM 7-cloro-1,3-dihidro-1-metil-5-fenil-2H-1,4-
+DEXTROMETORFANO (+) 3-metoxi-N-metil-
+morfinano
+DIAZEPAM 7-cloro-1,3-dihidro-1-
+metil-5-fenil-2H-1,4-
 benzodiacepin-2-ona
-ESTAZOLAM 8-cloro-6-fenil-4H-s-triazolo[4,3-a][1,4]
+ESTAZOLAM 8-cloro-6-fenil-4H-s-
+triazolo[4,3-a][1,4]
 benzodiacepina
-ETCLORVINOL 1-cloro-3-etil-1-penteno-4-in-3-ol
+ETCLORVINOL 1-cloro-3-etil-1-
+penteno-4-in-3-ol
 ETILANFETAMINA N-etil-à-metilfenetilamina
-ETINAMATO 1-carbamato de etinilciclohexanol
-FENCANFAMINA N-etil-3-fenil-2-norbornanamina
+ETINAMATO 1-carbamato de
+etinilciclohexanol
+FENCANFAMINA N-etil-3-fenil-2-
+norbornanamina
 FENILETINILCARBINOL
 CARBAMATO Etinil-bencil-carbamato
-FLUDIAZEPAM 7-cloro-5-(o-fluorofenil)-1,3-dihidro-1-
-metil-2H-1,4-benzodiacepin-2-ona
-FLUNITRAZEPAM 5-(o-fluorofenil)-1,3-dihidro-1-
+FLUDIAZEPAM 7-cloro-5-(o-fluorofenil)
+-1,3-dihidro-1-
+metil-2H-1,4-
+benzodiacepin-2-ona
+FLUNITRAZEPAM 5-(o-fluorofenil)-
+1,3-dihidro-1-
 metil-7-nitro-2H-
-1,4-benzodiacepin-2-ona
-FLURAZEPAM 7-cloro-1-[2-(dietilamino)etil]-
+1,4-benzodiacepin-2-
+ona
+FLURAZEPAM 7-cloro-1-[2-
+(dietilamino)etil]-
 5-(o-fluorofenil)-
-1,3-dihidro-2H-1,4-benzodiacepin-2-ona
-HALAZEPAM 7-cloro-1,3-dihidro-5-fenil-1-(2,2,2-
-trifluoroetil)-2H-1,4-benzodiacepin-2-ona
-HALOXAZOLAM 10-bromo-11b-(o-fluorofenil)-2,3,7,11b-
-tetrahidrooxazolo[3,2-d][1,4]benzodiacepin-
+1,3-dihidro-2H-1,4-
+benzodiacepin-2-ona
+HALAZEPAM 7-cloro-1,3-dihidro-5-
+fenil-1-(2,2,2-
+trifluoroetil)-2H-1,4-
+benzodiacepin-2-ona
+HALOXAZOLAM 10-bromo-11b-
+(o-fluorofenil)-2,3,7,11b-
+tetrahidrooxazolo[3,2-d]
+[1,4]benzodiacepin-
 6(5H)-ona
-HEPTABARBO Acido 5-ciclo-hep-1-enil-5-etil-barbitúrico
-HIDRATO DE CLORAL 2-2-2-tricloroetano 1-1-diol
-KETAZOLAM 11-cloro-8,12b-dihidro-2,8-dimetil
--12b-fenil-4H-[1,3]-oxazino-
-[3,2-d][1,4]benzodiacepin-
+HEPTABARBO Acido 5-ciclo-hep-1-
+enil-5-etil-barbitúrico
+HIDRATO DE CLORAL 2-2-2-tricloroetano
+1-1-diol
+KETAZOLAM 11-cloro-8,12b-dihidro-
+2,8-dimetil
+-12b-fenil-4H-[1,3]-
+oxazino-
+[3,2-d][1,4]
+benzodiacepin-
 4,7(6H)-diona
 LOFLAZEPATO DE
-ETILO etil 7-cloro-5-(o-fluorofenil)-
-2,3-dihidro-2-oxo-1H-1,4-
-benzodiacepin-3-carboxilato
-LOPRAZOLAM 6-(o-clorofenil)-2,4-dihidro-2-
+ETILO etil 7-cloro-5-
+(o-fluorofenil)-
+2,3-dihidro-2-oxo-
+1H-1,4-
+benzodiacepin-3-
+carboxilato
+LOPRAZOLAM 6-(o-clorofenil)-2,
+4-dihidro-2-
 [(4-metil-1-piperacinil)
 metileno]-8-nitro-1H-
 imidazo[1,2- a][1,4]
@@ -326,56 +391,82 @@ benzodiacepin-1-ona
 LORAZEPAM 7-cloro-5-(o-clorofenil)-
 1,3-dihidro-3-hidroxi-2H-
 1,4-benzodiacepin-2-ona
-LORMETAZEPAM 7-cloro-5-(o-clorofenil)-
-1,3-dihidro-3-hidroxi-1-
-metil-2H-1,4-benzodiacepin-2-ona
-MEDAZEPAM 7-cloro-2,3-dihidro-1-metil-5-fenil-1H-1,4-
+LORMETAZEPAM 7-cloro-5-
+(o-clorofenil)-
+1,3-dihidro-3-
+hidroxi-1-
+metil-2H-1,4-
+benzodiacepin-2-ona
+MEDAZEPAM 7-cloro-2,3-dihidro-
+1-metil-5-fenil-1H-1,4-
 benzodiacepina
-MEFENOREX N-(3-cloropropil)-à-metil-fenetilamina
+MEFENOREX N-(3-cloropropil)-
+à-metil-fenetilamina
 METILPENTINOL 3-metil-1-pentil-3-ol
-METIPRILONA 3,3-dietil-5-metil-2,4-piperidino-diona
-MIDAZOLAM 8-cloro-6-(o-fluorofenil)-1-
+METIPRILONA 3,3-dietil-5-metil-2,
+4-piperidino-diona
+MIDAZOLAM 8-cloro-6-(o-
+fluorofenil)-1-
 metil-4H-imidazo[1,5-
 a][1,4]benzodiacepina
-N-ETILANFETAMINA dl-N, etil-alfa-metilfeniletilamina
+N-ETILANFETAMINA dl-N, etil-alfa-
+metilfeniletilamina
 NIMETAZEPAM 1,3-dihidro-1-metil-7-
 nitro-5-fenil-2H-1,4-
 benzodiacepin-2-ona
-NITRAZEPAM 1,3-dihidro-7-nitro-5-fenil-
-2H-1,4-benzodiacepin-2-ona
-NORDAZEPAM 7-cloro-1,3-dihidro-5-fenil-
+NITRAZEPAM 1,3-dihidro-7-nitro-
+5-fenil-
+2H-1,4-benzodiacepin-
+2-ona
+NORDAZEPAM 7-cloro-1,3-dihidro-
+5-fenil-
 2H-1,4-benzodiacepin-2-
 ona
 OXAZEPAM 7-cloro-1,3-dihidro-3-
 hidroxi-5-fenil-2H-1,4-
 benzodiacepin-2-ona
-OXAZOLAM 10-cloro-2,3,7,11b-tetrahidro-
-2-metil-11b-feniloxazolo
+OXAZOLAM 10-cloro-2,3,7,11b-
+tetrahidro-2-metil-
+11b-feniloxazolo
 [3,2-d][1,4]benzodiacepin-
 6(5H)-ona
-PEMOLINA 2-amino-5-fenil-2-oxazolina-4-ona
-PINAZEPAM 7-cloro-1,3-dihidro-5-fenil-
-1-(2-propinil)-2H-1,4-
+PEMOLINA 2-amino-5-fenil-2-
+oxazolina-4-ona
+PINAZEPAM 7-cloro-1,3-dihidro-
+5-fenil-1-(2-propinil)
+-2H-1,4-
 benzodiacepin-2-ona
-PIPRADROL à,à-difenil-2-piperidinametanol
-PIROVALERONA 4'-metil-2-(1-pirrolidinil)valerofenona
-PRAZEPAM 7-cloro-1-(ciclopropilmetil)-
+PIPRADROL à,à-difenil-2-
+piperidinametanol
+PIROVALERONA 4'-metil-2-(1-
+pirrolidinil)valerofenona
+PRAZEPAM 7-cloro-1-
+(ciclopropilmetil)-
 1,3-dihidro-5-fenil-
-2H-1,4-benzodiacepin-2-ona
-PROPILHEXEDRINA N,à-dimetilciclohexanoctilamina
-PROBARBITAL Acido 5 etil-5-isopropil-barbitúrico
-PROLINTANO 1 fenil-2-pirrolidilpentano
-TEMAZEPAM 7-cloro-1,3-dihidro-3-
-hidroxi-1-metil-5-fenil-2H-
-1,4-benzodiacepin-2-ona
-TETRAZEPAM 7-cloro-5-(1-ciclohexen-1-
+2H-1,4-benzodiacepin-
+2-ona
+PROPILHEXEDRINA N,à-
+dimetilciclohexanoctilamina
+PROBARBITAL Acido 5 etil-5-isopropil-
+barbitúrico
+PROLINTANO 1 fenil-2-
+pirrolidilpentano
+TEMAZEPAM 7-cloro-1,3-
+dihidro-3-hidroxi-1-
+metil-5-fenil-2H-
+1,4-benzodiacepin-2-
+ona
+TETRAZEPAM 7-cloro-5-(1-
+ciclohexen-1-
 il)-1,3-dihidro-1-metil-
-2h-1,4-benzodiacepin-2-ona
+2h-1,4-benzodiacepin-
+2-ona
 TRANILCIPROMINA 2 fenil ciclopropanamina
 TRIAZOLAM 8-cloro-6-(o-clorofenil)-
-1-metil-4H-s-triazolo[4,3-
-a][1,4]benzodiacepina
-VINILBITAL ácido 5-(1-metilbutil)-5-vinil-barbitúrico
+1-metil-4H-s-triazolo
+[4,3-a][1,4]benzodiacepina
+VINILBITAL ácido 5-(1-metilbutil)-
+5-vinil-barbitúrico
 BROTIZOLAM 2 - bromo - 4- (2 -
 clorofenil ) - 9- metil
 - 6H - tieno [3,2 -f]
