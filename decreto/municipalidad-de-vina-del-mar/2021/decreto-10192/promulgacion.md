@@ -1,0 +1,1 @@
+Macarena Ripamonti Serrano, Alcaldesa.- Jorge Collado Villagra, Secretario Municipal (S). Lo que comunico a Ud. para su conocimiento y fines correspondientes.- Saluda a Ud., Jorge Collado Villagra, Secretario Municipal (S).
