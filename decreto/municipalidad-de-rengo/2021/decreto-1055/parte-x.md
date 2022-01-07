@@ -1,0 +1,4 @@
+1. Apruébanse los términos de la Imagen Objetivo acordados, en forma unánime, por el Concejo Municipal en su sesión ordinaria N° 165 celebrada con fecha 16 de junio de 2021, términos que se utilizarán para elaborar el anteproyecto de la Modificación N° 6 al Plan Regulador Comunal de Rengo .
+2. Realícese tramitación modificatoria establecida en el inciso treceavo del artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+3. Infórmese a la Secretaría Regional Ministerial de Vivienda y Urbanismo, mediante ordinario alcaldicio, del resultado del proceso de Consulta Pública de la Imagen Objetivo de la Modificación N° 6 al Plan Regulador Comunal de Rengo, para su revisión y pronunciamiento.
+4. Publíquese en el Diario Oficial de la República de Chile los términos de la Imagen Objetivo de la Modificación N° 6 al Plan Regulador Comunal de Rengo.
