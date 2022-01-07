@@ -1,0 +1,1 @@
+Artículo segundo: Las resoluciones administrativas exentas indicadas en el artículo anterior dejarán de producir efectos desde la publicación de la presente resolución en el Diario Oficial, salvo la N° 726, de 17 de marzo de 2020, que perderá su vigencia una vez transcurridos 90 días corridos contados desde la referida publicación.
