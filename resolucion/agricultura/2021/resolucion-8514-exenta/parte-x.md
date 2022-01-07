@@ -1,0 +1,5 @@
+1. Apruébase el Instructivo Técnico Detección de Salmonella spp. móviles, según metodología tradicional OIE código: D-ATR-AAT-24 versión 02, el cual forma parte integrante de la presente resolución.
+2. Derógase la resolución exenta Nº 5.218, de fecha 25 de septiembre de 2008 , que aprobó el Instructivo Técnico "Detección de Salmonella spp. móviles, según metodología tradicional OIE", código IT-Lab-24 Versión 01.
+3. El Instructivo técnico aprobado por la presente resolución entrará en vigencia a contar de la fecha de publicación de este documento en el Diario Oficial.
+4. Los laboratorios con autorización vigente deberán ajustar su accionar de acuerdo al texto del instructivo aprobado por la presente resolución, con todas sus modificaciones, dentro de un plazo máximo de sesenta (60) días corridos, a contar de la entrada en vigencia de la presente resolución.
+5. La presente resolución y el instructivo técnico estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley Nº 20.285 sobre acceso a la Información Pública.
