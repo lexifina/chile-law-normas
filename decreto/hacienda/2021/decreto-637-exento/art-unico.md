@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyase la lista de bienes de capital establecida en el decreto exento Nº 399, de 2 de noviembre de 2017, del Ministerio de Hacienda y sus modificaciones, de acuerdo al anexo de este decreto exento.
