@@ -1,1 +1,0 @@
-Artículo noveno: La presente resolución comenzará a regir una vez publicada en el Diario Oficial, y producirá sus efectos hasta 90 días después de superada la emergencia sanitaria, decretada por la autoridad correspondiente.
