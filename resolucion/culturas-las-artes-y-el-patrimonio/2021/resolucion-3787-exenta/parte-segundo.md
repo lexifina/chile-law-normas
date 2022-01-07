@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que demande la presente resolución a la Partida 29, Capítulo 01, Programa 02, Subtítulo 24, Ítem 03, Asignación 097, Glosa 05 "Fondo Nacional de Desarrollo Cultural y las Artes", de la ley Nº 21.395, sobre presupuestos del Sector Público correspondientes al año 2022.
