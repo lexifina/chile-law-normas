@@ -1,0 +1,14 @@
+1.- Deléguese en la Coordinadora del Comité Lobby, Transparencia y Presidencia de la División Jurídica, doña Macarena Silva Moya, profesional, contrata grado 6º EUS, la facultad de firmar "por orden de la Subsecretario de Educación", las materias que se señalan a continuación:
+a) Los requerimientos para que se subsanen las solicitudes de acceso a la información, que no reúnan los requisitos legales, de conformidad a lo dispuesto en el artículo 12 de la ley 20.285.
+b) Las comunicaciones que corresponda derivar, por ser otro órgano el competente para ocuparse del requerimiento, de conformidad al artículo 13 de la ley 20.285, Nº1.
+c) Comunicar, en caso de no ser posible individualizar al órgano competente para ocuparse de una solicitud de acceso a la información, esta circunstancia al solicitante, conforme lo establecido en el artículo 13 de la ley 20.285.
+d) Las notificaciones a terceros de su derecho a ejercer oposición a la entrega de información, de acuerdo con lo prescrito en el artículo 20 de la ley 20.285.
+e) Comunicar al solicitante, antes del vencimiento del plazo para contestar la solicitud de acceso a la información, la prórroga respectiva y sus fundamentos, de acuerdo con el artículo 14 de la ley 20.285.
+f) Comunicar al solicitante la fuente, el lugar y la forma en que puede tener acceso a la información solicitada, de estar ésta permanentemente a disposición de público, como lo prescribe el artículo 15 de la ley 20.285.
+g) Las respuestas a solicitudes de acceso a la información en que se haga entrega de información requerida, conforme a la ley 20.285.
+2.- Fíjese el siguiente orden de subrogación para los casos de ausencia o impedimento temporal de la Coordinadora del Comité Lobby, Transparencia y Presidencia, en el orden de precedencia que se señala:
+. Primera subrogante: Patricia Alejandra Campos Soto, profesional, contrata grado 11º EUS.
+. Segunda subrogante: Denisse Mariela Aguilar Muñoz, profesional, contrata grado 12º EUS.
+3.- Deléguese en el (la) Jefe(a) de la División Jurídica de esta Subsecretaría de Estado, y en quien lo (la) subrogue, la facultad de firmar "por orden de la Subsecretario de Educación", las respuestas denegatorias a las solicitudes de acceso a la información, conforme a lo dispuesto en artículo 21 de la ley 20.285, como asimismo, las respuestas a las reclamaciones de amparo que sean deducidas ante el Consejo para la Transparencia, de conformidad a lo dispuesto en el artículo 24 de la ley Nº 20.285.
+4.- La responsabilidad por las decisiones administrativas que se adopten por las actuaciones que se ejecuten se ajustará a lo dispuesto en el artículo 41 letra d) del DFL 1-19.653, que fija el texto refundido, coordinado y sistematizado de la ley 18.575, y en todo lo previsto por la ley 19.880.
+5.- Déjese sin efecto la resolución exenta Nº 9.219, de 2014 , y todo otro acto administrativo anterior, respecto de las facultades delegadas en la presente resolución.
