@@ -1,0 +1,2 @@
+Por resolución exenta N° 3.117, de 30.12.2021, del Director Nacional de Aduanas, se autoriza retiro de mercancías que se encuentren en recintos de depósito aduanero, a los funcionarios auxiliares de una agencia de aduana distinta a la responsable de su despacho.
+El texto íntegro de la resolución N° 3.117, de 30.12.2021, se encuentra publicado en el sitio web del Servicio Nacional de Aduanas, www.aduana.cl.
