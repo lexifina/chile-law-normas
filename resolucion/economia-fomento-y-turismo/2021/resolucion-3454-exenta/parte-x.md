@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.454, de 30 de diciembre de 2021, de esta Subsecretaría, establece resolución que establece para el año 2022, las ACS que deben dar cumplimiento al DS Nº 1 de 2020 , de este Ministerio, en la forma que indica la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
