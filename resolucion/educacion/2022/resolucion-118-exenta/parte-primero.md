@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a partir de la total tramitación del presente acto administrativo, el consejero señor Marcelo Sandoval Cáceres, en representación del Colegio de Periodistas de Chile A.G. por un período de cuatro años.
