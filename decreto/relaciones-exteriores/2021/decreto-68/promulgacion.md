@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Relaciones Exteriores.- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Carolina Schmidt Zaldívar, Ministra del Medio Ambiente.- Andrés Couve Correa, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribo a Us., para su conocimiento.- José Antonio González Sesé, Director General Administrativo (S).
