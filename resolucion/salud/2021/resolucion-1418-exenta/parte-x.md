@@ -1,0 +1,1 @@
+1. Autorízase a la empresa British American Tobacco Chile Operaciones S.A., para la comercialización en el país de las marcas de productos de tabaco Lucky Strike, en las variantes y formatos indicados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
