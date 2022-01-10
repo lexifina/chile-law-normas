@@ -1,0 +1,1 @@
+1. Autorízase a la Importadora Montecarlos SpA, para la comercialización en el país de la marca de productos de tabaco Fénix, en el formato indicado en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
