@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Zelrom SpA, para la comercialización en el país de los productos de tabaco de la marca Rocky Patel en las variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
