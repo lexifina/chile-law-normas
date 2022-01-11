@@ -1,0 +1,9 @@
+MODIFICA DECRETO SUPREMO Nº 1.009, DE 13 DE DICIEMBRE DE 1978, DEL MINISTERIO DE HACIENDA EN EL SENTIDO QUE INDICA Y RENUEVA SU VIGENCIA
+Núm. 1.958.- Santiago, 4 de noviembre de 2021.
+Vistos:
+Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile; en el decreto ley Nº 1.263, de 1975, Orgánico de Administración Financiera del Estado; en el decreto ley Nº 2.349, de 1978; en el decreto supremo Nº 1.009, de 13 de diciembre de 1978, del Ministerio de Hacienda; en el decreto supremo Nº 2.022, de 19 de noviembre de 2020, del Ministerio de Hacienda; en el decreto supremo Nº 31, de 2021, del Ministerio del Interior y Seguridad Púbica; y, en la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el decreto supremo Nº 1.009, de 1978, del Ministerio de Hacienda, autoriza a los organismos, instituciones y empresas del Estado para acordar en sus contratos internacionales, cuyo objeto principal diga relación con negocios u operaciones de carácter económico o financiero, cláusulas que les permitan someterse al derecho y a los tribunales extranjeros, señalar domicilio fuera del país, designar mandatarios en el extranjero y renunciar a la inmunidad de ejecución y jurisdicción.
+2. Que, la vigencia de dicho decreto supremo fue de un año, pero se ha ido renovando anualmente, en forma sucesiva, de acuerdo a lo establecido en el artículo 4 del decreto ley Nº 2.349, de 1978, cuya última renovación se efectuó mediante el decreto supremo Nº 2.022, de 2020, del Ministerio de Hacienda, que prorrogó su vigencia por el plazo de un año a contar del 24 de diciembre de 2020.
+3. Que, la mencionada autorización permite a las empresas del Estado realizar operaciones financieras en los mercados internacionales, de modo que resulta necesario proceder a su renovación, pues la autorización vigente rige hasta el 24 de diciembre del año en curso.
+Decreto:
