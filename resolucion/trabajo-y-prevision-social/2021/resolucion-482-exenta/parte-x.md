@@ -1,0 +1,1 @@
+Por resolución exenta N° 482, de 22 de noviembre de 2021, el Director Nacional del Instituto de Previsión Social delega facultad para operar Cuenta Corriente Comercial Giradora Local N°72100116783, del Banco del Estado de Chile, Sucursal Valdivia, abierta para el Centro de Atención Previsional Integral Valdivia del Instituto de Previsión Social.-
