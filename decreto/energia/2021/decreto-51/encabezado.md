@@ -3,11 +3,11 @@ Núm. 51.- Santiago, 16 de agosto de 2021.
 Vistos:
 1. Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República;
 2. Lo dispuesto en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía;
-3. Lo dispuesto en el decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente la "Ley" o "LGSE";
+3. Lo dispuesto en el decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente la "Ley" o "LGSE";
 4. Lo dispuesto en la ley Nº 18.410, que crea la Superintendencia de Electricidad y Combustibles, en adelante indistintamente, la "Superintendencia";
 5. Lo dispuesto en el decreto supremo Nº 327, de 1997, del Ministerio de Minería, que fija reglamento de la Ley General de Servicios Eléctricos, y sus modificaciones posteriores, en adelante e indistintamente el "Reglamento";
 6. Lo dispuesto en el decreto supremo Nº 88, de 2019, del Ministerio de Energía, que aprueba reglamento para medios de generación de pequeña escala, en adelante el "DS Nº 88";
-7. Lo dispuesto en el decreto supremo Nº 125, de 2019, del Ministerio de Energía, que aprueba reglamento de la coordinación y operación del Sistema Eléctrico Nacional, en adelante el "DS Nº 125";
+7. Lo dispuesto en el decreto supremo Nº 125, de 2017, del Ministerio de Energía, que aprueba reglamento de la coordinación y operación del Sistema Eléctrico Nacional, en adelante el "DS Nº 125";
 8. Lo dispuesto en el decreto supremo Nº 37, de 2019, del Ministerio de Energía, que aprueba el reglamento de los sistemas de transmisión y de la planificación de la transmisión;
 9. Lo dispuesto en el decreto supremo Nº 113, de 2017, del Ministerio de Energía, que aprueba Reglamento de los Servicios Complementarios a los que se refiere el artículo 72°-7 de la Ley General de Servicios Eléctricos, en adelante el "DS Nº 113";
 10. Lo informado por la Comisión Nacional de Energía en su oficio CNE Of.Ord. Nº534/2021, de fecha 13 de agosto de 2021;
