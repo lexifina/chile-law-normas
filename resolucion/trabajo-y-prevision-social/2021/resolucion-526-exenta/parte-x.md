@@ -1,0 +1,1 @@
+Resolución exenta N° 526, de 20 de diciembre de 2021, el Director Nacional del Instituto de Previsión Social formaliza el cierre de los Centros de Atención Previsional Integral Auxiliar de La Granja y El Bosque, dependiente del CAPRI La Florida y CAPRI San Bernardo, respectivamente.-
