@@ -1,0 +1,2 @@
+1. Exímase de la restricción vehicular dispuesta en la resolución exenta Nº 2.179, de 2003 , citada en el Visto, sus modificaciones posteriores y la prórroga dispuesta por resolución exenta N° 1.883/2020 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones a los servicios de Taxis Colectivos Urbanos que operan en Placilla individualizados en el Considerando N° 5 de esta resolución.
+2. Publíquese la presente resolución en el Diario Oficial.-
