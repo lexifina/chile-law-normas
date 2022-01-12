@@ -1,0 +1,1 @@
+Por resolución exenta N° 516, de 16 de diciembre de 2021, el Director Nacional del Instituto de Previsión Social delega facultad para operar Cuenta Corriente Bancaria Subsidiaria a la Cuenta Única Fiscal N°9006605, denominada Giradora Local del Banco del Estado de Chile, abierta para el Centro de Atención Previsional Integral Alameda del Instituto de Previsión Social.-
