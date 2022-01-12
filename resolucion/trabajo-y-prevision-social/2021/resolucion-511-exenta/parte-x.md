@@ -1,0 +1,1 @@
+Resolución exenta N° 511, de 14 de diciembre de 2021, el Director Nacional del Instituto de Previsión Social aprueba "Convenio de Colaboración y Anexo suscrito entre el Servicio de Bienestar del Instituto de Previsión Social y Ópticas Ferreira SpA".-
