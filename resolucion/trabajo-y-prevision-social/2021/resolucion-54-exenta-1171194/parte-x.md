@@ -1,0 +1,1 @@
+Por resolución exenta I N° 54, de 20 de diciembre de 2021, del Jefe del Departamento de Administración e Inmobiliaria, aprueba el "Término de Contrato de Arriendo suscrito con fecha 4 de octubre de 2021, entre Teresa Magali Catalán Cuevas e Instituto de Previsión Social", aprobado mediante resolución exenta N° 16, de 12 de abril de 2018.-
