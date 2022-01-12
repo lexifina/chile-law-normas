@@ -1,0 +1,1 @@
+Exclúyase a don Francisco Javier Cuadrado Sepúlveda, RUN N° 9.473.544-0, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto N° 457, de 2004, del Ministerio de Justicia .
