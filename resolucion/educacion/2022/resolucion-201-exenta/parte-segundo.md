@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado, continúa plenamente vigente lo dispuesto en la resolución exenta Nº 4.819, de 2020, modificada por las resoluciones exentas Nº 3.465 y Nº 4.633, de 2021, todas de la Subsecretaría de Educación Superior.
