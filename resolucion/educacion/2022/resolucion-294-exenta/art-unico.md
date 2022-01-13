@@ -1,0 +1,1 @@
+Artículo único: Establézcase el calendario de los períodos de inscripción y aplicación para la nueva instancia de rendición de la prueba de admisión universitaria, denominada "aplicación de invierno", correspondiente al proceso de admisión 2023, según se indica a continuación:
