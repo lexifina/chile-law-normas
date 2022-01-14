@@ -1,0 +1,1 @@
+Por resolución exenta Nº 6, de 10 de enero de 2022, de esta Subsecretaría, se establece la forma de contabilizar las pérdidas, de conformidad con el artículo señalado, en las situaciones que señala la resolución extractada, y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl.
