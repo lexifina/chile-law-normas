@@ -1,0 +1,1 @@
+a.- Resolución DGTM y MM Ordinario N° 1120/123 Vrs., del 23 de diciembre de 2021, que nombra Alcalde de Mar Ad-Honórem, sector Caleta Chañaral de Aceituno, al Sr. Ángel Custodio Marín Álvarez, dependiente de la Capitanía de Puerto de Huasco.
