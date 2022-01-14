@@ -1,0 +1,1 @@
+b.- Resolución DGTM y MM Ordinario N° 1120/124 Vrs., del 23 de diciembre de 2021, que nombra Alcalde de Mar Ad-Honórem, sector Lago Colbún Machicura, al Sr. Wilson Eliecer Castillo Fuentes, dependiente de la Capitanía de Puerto de Constitución.
