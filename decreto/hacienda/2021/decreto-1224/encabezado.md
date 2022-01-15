@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DE CALIFICACIONES DEL PERSONAL DE LA COMISIÓN PARA EL MERCADO FINANCIERO
+Núm. 1.224.- Santiago, 25 de junio de 2021.
+Vistos:
+Lo dispuesto en el artículo 32 N° 6 de la Constitución Política de la República de Chile; en el artículo 47 del DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley N° 21.000, que crea la Comisión para el Mercado Financiero; en el artículo 43 de la ley N° 21.306 , que otorga reajuste de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede beneficios que indica y modifica diversos cuerpos legales; en el artículo 49 del DFL N° 1, de 2018, del Ministerio de Hacienda , que Establece Estatuto de Personal de carácter especial de la Comisión para el Mercado Financiero, y en la resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el artículo 49 del DFL N° 1, de 2018, del Ministerio de Hacienda, que Establece Estatuto de Personal de carácter especial de la Comisión para el Mercado Financiero, señala que: "El personal de la Comisión será evaluado anualmente de acuerdo a las normas del Reglamento, dictado por el Ministerio de Hacienda, que establecerá un mecanismo público y objetivo de evaluación".
+2. Que, el artículo 43 de la ley N° 21.306, que otorga reajuste de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede beneficios que indica y modifica diversos cuerpos legales, dispone que: "El reglamento de calificaciones a que se refiere el artículo 49 del decreto con fuerza de ley N° 1, de 2018, del Ministerio de Hacienda, deberá dictarse, a más tardar, el 30 de junio de 2021".
+Decreto:
+Apruébase el siguiente Reglamento de Calificaciones del personal de la Comisión para el Mercado Financiero:
