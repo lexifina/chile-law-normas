@@ -1,0 +1,1 @@
+Artículo 1 transitorio. En el caso de los funcionarios que conservan la última calificación conforme a los reglamentos de calificaciones anteriores, se realizará una conversión de los puntajes de dicha evaluación de acuerdo a los rangos de evaluación, en conformidad al procedimiento establecido en el dictamen N° 44.543, de 1999, de la Contraloría General de la República.
