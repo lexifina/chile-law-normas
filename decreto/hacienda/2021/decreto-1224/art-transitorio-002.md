@@ -1,0 +1,1 @@
+Artículo 2 transitorio. Establézcase que el presente reglamento entrará en vigencia para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial y se aplicará para todo el personal de la Comisión, incluyendo al personal traspasado desde la Superintendencia de Bancos e Instituciones Financieras.
