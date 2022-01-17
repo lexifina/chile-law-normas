@@ -1,0 +1,21 @@
+OTORGA CONCESIÓN DE SERVICIO INTERMEDIO DE TELECOMUNICACIONES QUE ÚNICAMENTE PROVEA INFRAESTRUCTURA FÍSICA PARA TELECOMUNICACIONES A LA EMPRESA COMPAÑÍA NACIONAL DE TELÉFONOS, TELEFÓNICA DEL SUR S.A.
+Santiago, 4 de noviembre de 2021.- Con esta fecha se ha decretado lo que sigue:
+Núm. 207.
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante "la Subsecretaría".
+b) La ley Nº 18.168, Ley General de Telecomunicaciones, en adelante "la Ley".
+c) El decreto supremo Nº 103, de 2008, del Ministerio de Transportes y Telecomunicaciones, que faculta al Ministro de Transportes y Telecomunicaciones para firmar "Por orden de la Presidenta de la República".
+d) El decreto supremo Nº 353, de 2001, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Fondo de Desarrollo de las Telecomunicaciones, y sus modificaciones.
+e) El decreto supremo Nº 99, de 2012, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece los requisitos para obtener, instalar, operar y explotar concesiones de servicios intermedios de telecomunicaciones que únicamente provean infraestructura física para telecomunicaciones, y sus modificaciones.
+f) La resolución Nº 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón.
+g) La resolución afecta Nº 16, de fecha 12.02.2013, de la Subsecretaría, que aprueba las Bases Generales para Concursos Públicos para la Asignación de Proyectos y sus respectivos Subsidios, correspondientes al Programa Anual de Proyectos Subsidiables del Fondo de Desarrollo de las Telecomunicaciones.
+h) La resolución afecta Nº 6, de fecha 04.11.2020, de la Subsecretaría, que aprueba las Bases Específicas del Concurso Público "Fibra Óptica en Complejos Fronterizos", Código: FDT-2020-01, modificada mediante resolución afecta Nº 4, de fecha 16.04.2021.
+i) La resolución exenta Nº 418, de fecha 24.02.2021, de la Subsecretaría, que aprueba el Informe de Respuestas a las Consultas y Aclaraciones formuladas a las Bases Generales y Específicas del Concurso Público de los literales g) y h) de los Vistos, respectivamente.
+j) Los ingresos Subtel Nº 109.525, Nº 109.554, Nº 109.530 y Nº 109.669, todos de fecha 11.06.2021, mediante los cuales la empresa Compañía Nacional de Teléfonos, Telefónica del Sur S.A. presenta su Propuesta al Concurso Público del literal h) de los Vistos, para la Zona Geográfica Sur, Código: FDT-2020-01-SUR, a saber, los sobres S1, S2, S3 y S4.
+k) Los ingresos Subtel Nº 128.618 y Nº 128.628, ambos de fecha 19.07.2021, mediante los cuales la empresa Compañía Nacional de Teléfonos, Telefónica del Sur S.A. da respuesta al primer requerimiento aclaratorio formulado por Subtel a la Propuesta del literal j).
+l) El ingreso Subtel Nº 132.483, de fecha 26.07.2021, mediante el cual la empresa Compañía Nacional de Teléfonos, Telefónica del Sur S.A. da respuesta al segundo requerimiento aclaratorio formulado por Subtel a la Propuesta del literal j) y a los ingresos Subtel mencionados en el literal anterior.
+m) El oficio Ord. Nº 11.341/GFDT-DIP Nº 314, de fecha 16.08.2021, de la Subsecretaría, por el cual se comunica a la empresa Compañía Nacional de Teléfonos, Telefónica del Sur S.A. la adjudicación de la Propuesta presentada para el Proyecto Zona Geográfica Sur, Código: FDT-2020-01-SUR, del Concurso Público "Fibra Óptica en Complejos Fronterizos", Código: FDT-2020-01.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº 149.444, de fecha 27.08.2021, el cual fue complementado por los ingresos Subtel Nº 174.658 y Nº 174.673, ambos de fecha 22.10.2021, y Nº 180.601, de fecha 04.11.2021, para el Proyecto Zona Geográfica Sur, Código: FDT-2020-01-SUR, del Concurso Público "Fibra Óptica en Complejos Fronterizos", Código: FDT-2020-01, cuya Propuesta consta de los ingresos Subtel señalados en los literales j), k) y l) de los Vistos.
+b) El Acta de fecha 03.08.2021, correspondiente a la sexagésima octava sesión del Consejo de Desarrollo de las Telecomunicaciones, que resolvió adjudicar el Concurso "Fibra Óptica en Complejos Fronterizos", Código: FDT-2020-01, para el Proyecto Zona Geográfica Sur, Código: FDT-2020-01-SUR, y su respectivo Subsidio, a la empresa Compañía Nacional de Teléfonos, Telefónica del Sur S.A.
+Decreto:
