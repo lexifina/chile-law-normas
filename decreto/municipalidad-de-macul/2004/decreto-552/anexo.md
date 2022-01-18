@@ -776,15 +776,15 @@ aumentarse el coeficiente de ocupación del suelo
 hasta 0.7 en los dos primeros pisos.
 . ZM-6 - ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
 USOS PERMITIDOS:
-. RESIDENCIAL
+. RESIDE NCIAL
 .
 . ÁREAS VERDES - ESPACIO PÚBLICO.
 . EQUIPAMIENTO:
-TIPOS:
+T IPOS:
 .
 USOS PROHIBIDOS:
 . EQUIPAMIENTOS
-TIPOS:
+T IPOS:
 .
 . ACTIVIDADES PRODUCTIVAS:
 . INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
@@ -794,26 +794,26 @@ TIPOS:
 . ENERGÉTICA
 . TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
 CUADRO DE NORMAS URBANÍSTICAS:
-Vivienda:
+Vivi enda:
 .
-Equipamiento:
+Equipami ento:
 .
-LOTEOS Y SUBDIVISIONES:
+LOTEOS Y SUBDIVISI ONES:
 .
 DISPOSICIONES COMPLEMENTARIAS:
 - Densidad bruta máxima: 650 hab/ha.
 - Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la Ordenanza Local del P.R.C. de Macul (AR-3).
 ZM-7 ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
 USOS PERMITIDOS:
-. RESIDENCIAL
+. RESIDE NCIAL
 .
 . ÁREAS VERDES - ESPACIO PÚBLICO.
 . EQUIPAMIENTO:
-TIPOS:
+T IPOS:
 .
 USOS PROHIBIDOS:
 . EQUIPAMIENTOS
-TIPOS:
+T IPOS:
 .
 . ACTIVIDADES PRODUCTIVAS:
 . INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
@@ -823,11 +823,11 @@ TIPOS:
 . ENERGÉTICA
 . TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
 CUADRO DE NORMAS URBANÍSTICAS:
-Vivienda:
+Vivi enda:
 .
-Equipamiento:
+Equipami ento:
 .
-LOTEOS Y SUBDIVISIONES:
+LOTEOS Y SUBDIVISI ONES:
 .
 DISPOSICIONES COMPLEMENTARIAS:
 - Densidad bruta máxima: 450 hab/ha.
@@ -870,7 +870,7 @@ almacenamiento.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINAS
 9 a 10.
-Los predios, cuyos usos de suelo sean "Equipamiento" destinados sólo a Jardín Infantil, Parvulario y/o Sede Social, cuyas superficies no sean superiores a 1.500 m², deberán aplicar las siguientes normas urbanísticas:
+Los predios, cuyos usos de suelo sean "Equipamiento" destinados sólo a Jardín Infantil, Parvulario y/o Sede Social, cuyas superficies no sean superiores a 1.500 m², deberán aplicar las siguientes normas urbaní sticas:
 Disposiciones complementarias:
 * Densidad bruta mínima: 200 hab/há.
 * Densidad bruta máxima: 400 hab/há.
@@ -931,15 +931,15 @@ DISPOSICIONES COMPLEMENTARIAS:
 -- Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de la ordenanza local del P.R.C. de Macul. (AR-3).
 ZR-8 - ZONA RESIDENCIAL, DENSIDAD BAJA
 USOS PERMITIDOS:
-. RESIDENCIAL
+. RESIDE NCIAL
 .
 . ÁREAS VERDES - ESPACIO PÚBLICO.
 . EQUIPAMIENTO:
-TIPOS:
+TI POS:
 .
 USOS PROHIBIDOS:
 . EQUIPAMIENTOS
-TIPOS:
+T IPOS:
 .
 . ACTIVIDADES PRODUCTIVAS:
 . INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
@@ -948,9 +948,9 @@ TIPOS:
 . SANITARIA
 . ENERGÉTICA
 . TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
-CUADRO DE NORMAS URBANÍSTICAS:
+CUADRO DE NORMAS URBANÍST ICAS:
 .
-LOTEOS Y SUBDIVISIONES:
+LOTEOS Y SUBDIVISI ONES:
 .
 DISPOSICIONES COMPLEMENTARIAS:
 - Densidad bruta máxima: 100 hab/ha.
@@ -1501,12 +1501,12 @@ ZE-C - ZONA DE EQUIPAMIENTO COMUNAL
 USOS PERMITIDOS:
 . ÁREAS VERDES - ESPACIO PÚBLICO.
 . EQUIPAMIENTO:
-TIPOS:
+TI POS:
 .
 USOS PROHIBIDOS:
 . RESIDENCIA
 . EQUIPAMIENTOS
-TIPOS:
+T IPOS:
 .
 . ACTIVIDADES PRODUCTIVAS:
 . INDUSTRIAL DE TODO TIPO, TALLERES Y ALMACENAMIENTO. . TALLERES MOLESTOS CALIFICADOS POR MINSAL.
@@ -1517,7 +1517,7 @@ TIPOS:
 . TODOS AQUELLOS NO INDICADOS COMO PERMITIDOS.
 CUADRO DE NORMAS URBANÍSTICAS:
 .
-LOTEOS Y SUBDIVISIONES:
+LOTEOS Y SUBDIVISIO NES:
 .
 ZE-d ZONAS DE Equipamiento ReCREACIONAL y dePORTIVO
 Corresponde a las siguientes:
