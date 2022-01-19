@@ -1,0 +1,1 @@
+Artículo tercero: Rectifíquese el N° 36 de listado señalado en el artículo primero de la resolución exenta N° 6.407, de 16 de diciembre de 2021 , en la parte que dice "15.678.822-6", debiendo decir "16.678.822-6".
