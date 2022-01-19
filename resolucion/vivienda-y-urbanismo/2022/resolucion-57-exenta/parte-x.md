@@ -1,0 +1,2 @@
+1. Apruébase el documento denominado "Estándares de Sustentabilidad para Proyectos de Construcción y/o Mejoramiento de Edificaciones Comunitarias y Áreas Verdes del Programa de Mejoramiento de Viviendas y Barrios (DS Nº 27) Capítulo Primero: Proyectos para el Equipamiento Comunitario", cuyo texto se adjunta y el cual se entiende forma parte integrante del presente acto administrativo.
+2. La presente resolución no irroga gasto alguno al presupuesto vigente del Ministerio de Vivienda y Urbanismo.
