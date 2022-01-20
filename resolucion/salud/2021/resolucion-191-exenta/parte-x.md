@@ -1,7 +1,17 @@
 1. Establécese la siguiente ESTRUCTURA ORGÁNICA DEL INSTITUTO DE SALUD PÚBLICA DE CHILE, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, siete unidades asesoras y seis departamentos, los que contarán con las FUNCIONES Y DELEGACIÓN de firma que se definirán a continuación.
 2. La DIRECCIÓN del Instituto, la que estará a cargo de un Director, elegido de conformidad a la disposiciones de la Ley Nº 19.882, a quien le corresponderá ejercer la jefatura superior del Instituto y tendrá su representación judicial y extrajudicial, con las facultades definidas en los artículos 59 del Decreto con Fuerza de Ley Nº 1, del año 2005, que fija texto refundido, coordinado y sistematizado del Decreto Ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469 y 10 del Decreto Supremo Nº 1.222, del año 1996, que contiene el reglamento de este Instituto.
 Para el debido cumplimiento de sus funciones, el Director del Instituto será asesorado por un Consejo Técnico, que será presidido por el Director y que estará integrado por las jefaturas de los departamentos y de las unidades asesoras, pudiendo convocar a otros funcionarios internos o externos, de ser necesario.
-Este Consejo Técnico se reunirá a requerimiento de la Dirección, para considerar los asuntos que su presidente indique al elaborar la tabla respectiva, por parte de la jefatura de gabinete. Asimismo, el Consejo Técnico tendrá la calidad de Comité de Emergencia y de Crisis, en caso de cualquier tipo de emergencia o calamidad pública. Lo anterior no obsta a que el Director pueda convocar en cualquier momento a alguna jefatura en particular, a fin de adoptar medidas, dar instrucciones o emitir directrices para abordar alguna emergencia o calamidad.
+Este Consejo Técnico se reunirá a requerimiento de la Dirección, para considerar los asuntos que su presidente indique al elaborar la tabla respectiva, por parte de la jefatura de gabinete. Asimismo, el Consejo Técnico tendrá la calidad de Comité de Emergencia y de Crisis, en caso de cualquier tipo de emergencia o calamidad pública. Para estos efectos, los objetivos del Comité de Emergencia y Crisis serán los siguientes:
+a) Planificar y coordinar acciones con organismos relacionados con el Instituto para dar respuestas oportunas frente a emergencias o catástrofes.
+b) Planificar y coordinar a los departamentos del Instituto para cumplir con las acciones que se establezcan, conforme al punto anterior.
+c) Asesorar a la dirección, departamentos y unidades del Instituto que lo necesiten, en temas relativos a este comité.
+d) Desarrollar un plan de emergencias.
+El Director ejercerá como presidente del comité, quien podrá requerir el asesoramiento de personas expertas en temas específicos. La jefatura del Departamento Nacional y de Referencia en Salud Ambiental, por su parte, representará al Instituto en el Comité de Operaciones y Emergencias del Ministerio de Salud. En esta labor ejercerá como suplente la jefatura del Departamento Salud Ocupacional.
+La Secretaría del Comité estará a cargo de quien ejerza la coordinación de gestión del Departamento Nacional y de Referencia en Salud Ambiental, actuando como suplente la jefa de la Unidad de Comunicaciones e Imagen Institucional. Tendrá a su cargo las funciones que a continuación se enuncian:
+a) Administrar las actas y registros de las actividades del comité y mantener actualizado el listado de los datos de contacto de sus integrantes.
+b) Ser el punto de contacto con las entidades interesadas. Asimismo, deberá convocar las actividades del comité contenidas en el plan de emergencias, como también aquellas no planificadas, cuando sea necesario.
+c) Difundir al comité toda la información que sea de interés, como también consolidar información institucional para responder requerimientos de otros actores externos.
+d) Las demás funciones específicas que le sean asignadas en el plan de emergencias.
 2.1 Dependerá de Dirección, un GABINETE, a cargo de una jefatura, a la que le corresponderán las siguientes funciones:
 a) Apoyar en la labor administrativa que se deriva del funcionamiento de la gestión diaria que desarrolla la Dirección.
 b) Coordinar el trabajo y relaciones jerárquicas de las unidades que componen la Institución, tanto de las que dependen directamente, como los departamentos y asesores, requiriendo informes de compromiso de gestión y antecedentes al efecto.
@@ -16,7 +26,7 @@ a) Efectuar acciones de coordinación entre los departamentos técnicos y la Dir
 b) Ejercer el rol de facilitador de las relaciones laborales con las asociaciones de funcionarios, Jefaturas y la Dirección.
 c) Realizar las actividades de coordinación que se requieran colegios profesionales y otras entidades afines, externas al Instituto.
 2.2 La UNIDAD DE ASESORÍA JURÍDICA, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
-a) Oficios que sean requeridos por los Tribunales de Justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas.
+a) Oficios que sean requeridos por los Tribunales de Justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, Fiscalías Militares y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas.
 b) Oficios enviados al Ministerio Público en que se denuncie la ocurrencia de hechos que pudieran ser constitutivos de delito, siempre que no se relacione con hechos verificados por el Subdepartamento de Inspecciones del Depto. Agencia Nacional de Medicamentos, en el ejercicio de sus funciones.
 c) Resoluciones que denieguen totalmente el acceso a la información pública, en el marco de la Ley Nº 20.285.
 d) En materia de sumarios sanitarios, dictar y modificar el acto administrativo por el cual se ordena la instrucción del proceso en cuestión, designar al funcionario que hará las veces de fiscal, y modificar dicha designación, cuando proceda. Asimismo, firmará las resoluciones que dicten sentencia en los sumarios sanitarios, aquellas que se pronuncien sobre la solicitud de suspensión de las mismas, así como resolver los recursos de reposición y cualquier otro tipo de impugnación, presentación o solicitud, a propósito de la sentencia dictada en dichos procesos. Respecto de lo anterior, se exceptúan las sentencias, recursos y demás presentaciones sobre aquellos procedimientos en que la sanción aplicable o aplicada sea la de cancelación de los permisos concedidos.
@@ -222,7 +232,7 @@ d) Producir en agua grado reactivo, para abastecer necesidades de los laboratori
 a) Levantamiento, diseño y coordinación de proyectos de infraestructura institucional y proyectos de infraestructura interno a través de un plan de trabajo.
 b) Velar por la mantención de la infraestructura institucional.
 5.8 SUBDEPARTAMENTO DE GESTIÓN FINANCIERA, cuya jefatura tendrá delegada la firma de las actuaciones que a continuación se indican:
-a) Firmar los documentos tendientes al cobro administrativo a los deudores del Instituto que no hayan cumplido sus obligaciones dentro de los plazos establecidos en las disposiciones administrativas pertinentes o en el respectivo convenio, y de aquellos que hayan resultado sancionados en un procedimiento sumarial instruido por este Servicio.
+a) Firmar los documentos tendientes al cobro administrativo a los deudores del Instituto que no hayan cumplido sus obligaciones dentro de los plazos establecidos en las disposiciones administrativas pertinentes o en el respectivo convenio, como también aquellos documentos que sean dirigidos a la Tesorería General de la República, relativos al cobro de las multas impuestas en sumarios sanitarios, de acuerdo a lo dispuesto en el artículo 174 bis del Código Sanitario.
 b) Aprobar los egresos de fondos de terceros que el Instituto tenga en su poder, por concepto de retenciones practicadas sobre las remuneraciones de su personal o por cualquier otro motivo.
 c) Girar de las cuentas corrientes bancarias abiertas por el Instituto. No obstante, cualquier movimiento de fondos, sea mediante transferencia bancaria o cheques, deberá llevar, además, la autorización y/o firma de la jefatura de la Sección Tesorería del Instituto.
 d) En conjunto con el tesorero, podrán endosar, depositar, cobrar administrativamente, cancelar y protestar los cheques que se giren a la orden o a nombre del Instituto.
@@ -246,8 +256,9 @@ c) Efectuar los pagos de las obligaciones de la institución.
 d) Tramitar y manejar los fondos y cuentas bancarias de la institución.
 5.8.5 Cobranzas:
 a) Recaudar y efectuar las gestiones de cobranza judicial y extrajudicial de deudores morosos.
-b) Efectuar la rendición de lo recaudado, por pagos obtenidos de clientes e instituciones de salud previsional y privadas.
-c) Efectuar la cobranza de las licencias médicas adeudadas por las instituciones de salud previsional públicas y privadas.
+b) Ser el punto de enlace directo con la Tesorería General de la República, para efectos de la cobranza que ese organismo debe ejecutar respecto de las multas que aplique el Instituto en los sumarios sanitarios, conforme lo dispuesto en el artículo 174 bis del Código Sanitario
+c) Efectuar la rendición de lo recaudado, por pagos obtenidos de clientes e instituciones de salud previsional y privadas.
+d) Efectuar la cobranza de las licencias médicas adeudadas por las instituciones de salud previsional públicas y privadas.
 5.8.6 Administración de Bienes:
 a) Cautelar el patrimonio y los activos de la institución, a través del registro y control de inventario de bienes tangibles e intangibles (licencias, programas, etc.), manteniendo actualizado el sistema de registro auxiliar de los bienes inventariables.
 b) Determinar la depreciación mensual y anual de los bienes sujetos a la normativa legal vigente.
@@ -404,6 +415,7 @@ o) Resolver los turnos de las farmacias de la Región Metropolitana.
 p) Oficios dirigidos al Ministerio Público, Carabineros de Chile y la Policía de Investigaciones, cuando se trate exclusivamente de informar respecto de resultados de análisis o pericias de productos o sustancias.
 q) Oficios dirigidos al Ministerio Público, previo visto bueno de la Asesoría Jurídica, en que se denuncien infracciones detectadas en el ejercicio de las funciones de dicho Subdepartamento.
 r) Medidas sanitarias contempladas en la normativa sanitaria vigente, cuando se deduzca de los antecedentes recogidos, que existe riesgo para la salud de la población, debiendo comunicar de inmediato a la Jefatura de Departamento y a la Dirección al respecto, tanto de la adopción de esta como de su levantamiento.
+s) Resolver las solicitudes de autorización de planos de establecimientos de su competencia.
 6.10.1 Se delega además en los funcionarios pertenecientes al Subdepartamento Control y Vigilancia de Medicamentos y Cosméticos, en el contexto de una fiscalización, la adopción de las medidas sanitarias contempladas en la normativa sanitaria vigente, cuando se deduzca de los antecedentes recogidos, que existe riesgo inminente para la salud de la población, debiendo comunicar de inmediato a la línea jerárquica directa, tanto de la adopción de esta como su posterior alzamiento. Con todo, el alzamiento de cualquier medida sanitaria deberá efectuarse previo visto bueno de las jefaturas de Subdepartamento y Departamento.
 6.10.2 El Subdepartamento Control y Vigilancia de Medicamentos y Cosméticos estará compuesto por las siguientes secciones, que tendrán las funciones que se indican:
 6.10.3 Comercio Exterior:
@@ -432,6 +444,7 @@ e) Mantener un sistema de vigilancia a través de la recepción y evaluación de
 f) Mantener un sistema de evaluación de las solicitudes de incorporación de nuevas fórmulas a la Farmacopea Farmacéutica Oficinal Oficial (F.F.O.O.).
 g) Mantener un sistema de recepción y evaluación de las solicitudes de incorporación de nuevos principios activos a la nómina de principios activos que podrán ser utilizados en los recetarios de farmacia.
 h) Proponer al Director del Instituto los turnos de las farmacias de la Región Metropolitana.
+i) Evaluar las solicitudes de autorización de planos de establecimientos de su competencia.
 6.10.6 Productos Cosméticos:
 a) Evaluar las solicitudes de registro, modificaciones, renovaciones y exenciones de control de calidad de productos cosméticos.
 b) Evaluar las declaraciones de productos de higiene y bajo riesgo.
@@ -595,41 +608,49 @@ a) Organizar y coordinar las actividades requeridas para el desarrollo y ejecuci
 8.6.3 Fiscalización de Laboratorios Clínicos:
 a) Desarrollar e implementar las acciones de fiscalización de laboratorios clínicos, de acuerdo a la normativa vigente y estrategias del Ministerio de Salud.
 b) Desarrollar e implementar las acciones de fiscalización de entidades acreditadoras de laboratorios clínicos, de acuerdo a la normativa vigente y estrategias del Ministerio de Salud.
-9. DEPARTAMENTO SALUD AMBIENTAL, que estará a cargo de una jefatura, que tendrá delegada la firma de las siguientes actuaciones:
-a) Conceder, denegar, modificar y renovar registros sanitarios de producción pesticidas de uso sanitario y doméstico y desinfectantes, con excepción de las autorizaciones que se concedan al amparo del artículo 18º del decreto supremo Nº 157, de 2005, del Ministerio de Salud.
+9. Departamento Nacional y de Referencia en Salud Ambiental, que estará a cargo de una jefatura, que tendrá delegada la firma de las siguientes actuaciones:
+a) Conceder, denegar, modificar y renovar registros sanitarios de producción pesticidas de uso sanitario y doméstico y desinfectantes, con excepción de las autorizaciones que se concedan al amparo del artículo 18º del decreto supremo N° 157, de 2005, del Ministerio de Salud.
 b) Firmar certificado anual de participación en PEEC por cada participante.
 c) Emitir requerimientos de recursos y documentos técnicos, vinculados a convenios de colaboración y de transferencia de recursos suscritos por el Instituto y que sean relacionados con el ámbito de este Departamento.
-9.1 El Departamento Salud Ambiental tendrá las siguientes Unidades y Subdepartamentos, que a continuación se mencionan:
-9.2 UNIDAD DE PLAGUICIDAS Y DESINFECTANTES:
+9.1 El Departamento Nacional y de Referencia en Salud Ambiental tendrá la siguiente Unidad y Subdepartamentos, que a continuación se mencionan:
+9.2 Unidad de Coordinación de Laboratorios de Salud Pública:
+a) Ejercer la función de coordinación de laboratorios de salud pública en las áreas de bromatología y contaminación ambiental, gestionando los programas de supervisiones, capacitación y transferencia tecnológica que el ISP efectúa a los laboratorios de la Red de Laboratorios de Salud Pública.
+9.3 Subdepartamento de Registro de Plaguicidas y Desinfectantes, el que tendrá las siguientes funciones:
 a) Evaluar las solicitudes de registro de productos pesticidas de uso sanitario y doméstico (que incluye los productos desinfectantes) sujetos a control sanitario, así como sus modificaciones y renovaciones.
 b) Proponer la cancelación de productos pesticidas cuando corresponda.
-9.3 UNIDAD DE COORDINACIÓN DE LABORATORIOS DE SALUD PÚBLICA:
-a) Ejercer la función de coordinación de laboratorios de salud pública en las áreas de bromatología y contaminación ambiental, gestionando los programas de supervisiones, capacitación y transferencia tecnológica que el ISP efectúa a los laboratorios de la Red de Laboratorios de Salud Pública.
-9.4 SUBDEPARTAMENTO DE PRODUCCIÓN, el que estará compuesto de las siguientes Secciones, que tendrán las funciones que a continuación se indican:
+c) Realizar la fiscalización que la normativa establece en las materias de su competencia.
+9.4 Subdepartamento de Producción de Insumos Especiales de Laboratorio, el que estará compuesto de las siguientes Secciones, que tendrán las funciones que a continuación se indican:
 9.4.1 Centro Productor de Animales de Laboratorios:
 a) Producir reactivos biológicos, sangre y hemoderivados para uso de los laboratorios de la Institución, del sistema de vigilancia en salud pública y clientes externos.
 9.4.2 Medios de Cultivo:
 a) Producir medios de cultivo y soluciones especializadas para la ejecución de las funciones de los laboratorios del Instituto.
-9.5 SUBDEPARTAMENTO DE ALIMENTOS Y NUTRICIÓN, el que estará compuesto de las siguientes secciones, que tendrán las funciones que a continuación se indican:
-9.5.1 Microbiología de Alimentos:
+9.5 Subdepartamento de Ambiente y Alimentos, el que estará compuesto de las siguientes secciones, que tendrán las funciones que a continuación se indican:
+9.5.1 Microbiología de Alimentos y Ambiente:
 a) Realizar ensayos microbiológicos en muestras de alimentos y aguas.
-9.5.2 Química de Alimentos y Nutrición:
-a) Realizar ensayos químicos bromatológicos y toxicológicos en muestras de alimentos.
-9.6 SUBDEPARTAMENTO DE METROLOGÍA Y DESARROLLO TECNOLÓGICO, cuya jefatura tendrá delegada la facultad de firmar requerimientos a nombre del laboratorio miembro de la Red Nacional de Metrología.
-9.6.1 El Subdepartamento Metrología y Desarrollo Tecnológico estará compuesto por las siguientes Secciones, que tendrán las facultades mencionadas a continuación:
-9.6.2 Metrología de Ambientes y de Alimentos:
-a) Desarrollar capacidades de medición metrológicas en materias de su competencia.
-b) Organizar, desarrollar y evaluar ensayos de aptitud químicos y microbiológicos en matrices ambientales, de alimentos, residuos y otras de interés en salud pública.
-c) Elaborar materiales de referencia en matrices de alimentos y ambientales.
-9.7 SUBDEPARTAMENTO DEL AMBIENTE, el que estará compuesto por la siguiente sección, que tendrá las facultades que se indican a continuación:
-9.7.1 Química Ambiental:
+b) Realizar evaluaciones de riesgo a la salud pública por la presencia de contaminantes microbiológicos en alimentos.
+9.5.2 Química de Alimentos:
+a) Realizar ensayos de nutrientes, aditivos, contaminantes químicos, residuos de contaminantes y otros parámetros relevantes en muestras de alimentos.
+b) Realizar evaluaciones de riesgo a la salud pública por la presencia de sustancias químicas contenidas en alimentos.
+9.5.3 Química Ambiental:
 a) Realizar ensayos químicos en muestras de matrices ambientales y biológicas para evaluar la exposición ambiental a contaminantes químicos, que permita apoyar la gestión en salud.
-9.8 SUBDEPARTAMENTO DE SUSTANCIAS ILÍCITAS, cuya jefatura tendrá delegada la facultad de firmar los oficios que corresponde a este Instituto remitir a las entidades relacionadas con la aplicación de la Ley Nº 20.000.
-9.8.1 El Subdepartamento de Sustancias Ilícitas estará compuesto de las siguientes Secciones, con las siguientes funciones:
-9.8.2 Decomiso:
+9.6 Subdepartamento de Metrología, cuya jefatura tendrá delegada la facultad de firmar requerimientos a nombre del laboratorio miembro de la Red Nacional de Metrología.
+9.6.1 El Subdepartamento de Metrología estará compuesto por las siguientes Secciones, que tendrán las facultades mencionadas a continuación:
+9.6.2 Metrología Científica en Química y Biomediciones:
+a) Desarrollar capacidades de medición metrológicas en ambiente y alimentos.
+b) Elaborar materiales de referencia certificados en matrices ambientales, de alimentos, residuos y otras de interés en salud pública.
+c) Cumplir el rol de laboratorio metrológico de Chile, integrante de la Red Nacional de Metrología, en ámbitos de ambiente y alimentos.
+9.6.3 Coordinación de programas de ensayos de aptitud y evaluación externa de la calidad:
+a) Organizar, desarrollar y evaluar ensayos de aptitud químicos y microbiológicos en matrices ambientales, de alimentos, residuos y otras de interés en salud pública.
+b) Generar herramientas técnicas, informar sobre aspectos técnicos y proporcionar herramientas de utilidad para el aseguramiento de la calidad de laboratorios de la red de Seremi de Salud y el sistema integrado de laboratorios de alimentos (SILA).
+9.6.4 Metrología legal y magnitudes físicas en salud pública:
+a) Desarrollar capacidades de medición metrológicas en magnitudes físicas de importancia en salud pública.
+b) Apoyar a organismos en materias de requisitos metrológicos de equipamientos e instrumentos de interés en salud pública.
+9.7 Subdepartamento de Sustancias Ilícitas, cuya jefatura tendrá delegada la facultad de firmar los oficios que corresponde a este Instituto remitir a las entidades relacionadas con la aplicación de la ley N° 20.000.
+9.7.1 El Subdepartamento de Sustancias Ilícitas estará compuesto de las siguientes Secciones, con las siguientes funciones:
+9.7.2 Decomiso:
 a) Recibir las muestras de decomisos de presuntas drogas, procedentes de los Servicios de Salud y registrar los antecedentes relacionados con cada uno de ellos.
-9.8.3 Análisis de Ilícitos:
-a) Realizar análisis químicos y toxicológicos en muestras de decomisos de presuntas drogas y emitir informes periciales que correspondan como apoyo a la gestión del Ministerio Público para la aplicación de la Ley Nº 20.000.
+9.7.3 Análisis de Ilícitos:
+a) Realizar análisis químicos y toxicológicos en muestras de decomisos de presuntas drogas y emitir informes periciales que correspondan como apoyo a la gestión del Ministerio Público para la aplicación de la ley Nº 20.000.
 10. DEPARTAMENTO SALUD OCUPACIONAL, cuya jefatura tendrá delegada la facultad de firmar oficios referidos a informes de evaluaciones de ambientes laborales; oficios por notificación de dosis significativa derivados de la vigilancia radiológica personal; oficios e informes de estudios; oficios y certificados de participación en los Programas de Evaluación Externa de la Calidad y autorizar o denegar, mediante resolución, la solicitud de ingreso al Registro de Fabricantes e Importadores de elementos de protección personal.
 10.1 El Departamento Salud Ocupacional tendrá las siguientes Unidades y Subdepartamentos, que a continuación se describen:
 10.2 UNIDAD DE EQUIDAD DE GÉNERO EN SALUD DEL TRABAJO:
@@ -639,7 +660,7 @@ c) Desarrollar, promover y participar en investigación aplicada en el ámbito d
 10.3 SUBDEPARTAMENTO DE SEGURIDAD Y TECNOLOGÍAS EN EL TRABAJO, que tendrá una jefatura que tendrá delegada la facultad de firmar oficios por certificación de la calibración de los equipos e instrumentos de medición de contaminantes atmosféricos provenientes de fuentes fijas.
 10.3.1 El Subdepartamento de Seguridad y Tecnologías en el Trabajo estará compuesto de las siguientes Secciones, que tendrán las facultades que se mencionan:
 10.3.2 Elementos de Protección Personal:
-a) Autorizar y fiscalizar establecimientos que prestan los servicios de control y certificación de elementos de protección personal (EPP) en Chile.
+a) Evaluar y fiscalizar establecimientos que prestan los servicios de control y certificación de elementos de protección personal (EPP) en Chile.
 b) Administrar el Registro de Fabricantes e Importadores de Elementos de Protección Personal.
 c) Elaborar publicaciones de referencia respecto de la selección, uso, control y disposición de los EPP.
 d) Realizar capacitación y transferencias tecnológicas tanto a las instancias que fiscalizan el uso obligatorio de EPP como también a los fiscalizados.
@@ -713,4 +734,4 @@ e) Abrir términos probatorios (artículo 35).
 15. Delégase en todas las jefaturas la potestad de dictar el acto administrativo a que se refiere el artículo 62 de la Ley Nº 19.880, que aprueba bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, con el fin de aclarar los puntos dudosos u obscuros y rectificar los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparecieren de manifiesto. Esta facultad podrá ser ejercida en cualquier momento, de oficio o a petición de un tercero interesado, con la única limitación que el acto rectificado debe haber sido dictado por la misma jefatura que ejecuta la rectificación.
 16. Delégase en todos los funcionarios que han sido designados por la Dirección, en sus respectivas áreas de competencia, como responsables de responder requerimientos formulados a través de la Plataforma OIRS, la facultad de dar respuesta a las consultas recibidas y derivadas por dicho Sistema.
 17. Instrúyese a todas las jefaturas que tengan delegada la firma de actos administrativos, que deberán reportar mensualmente a su jefatura directa, respecto de la forma en que se ha ejercido dicha delegación.
-18. Déjase sin efecto la resolución exenta Nº 2.460, del 13 de octubre de 2020 , a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+18. Déjase sin efecto la resolución exenta Nº 2.460, del 13 de octubre de 2020, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
