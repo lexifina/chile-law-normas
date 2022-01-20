@@ -23,29 +23,33 @@ a. La ubicación de los asistentes deberá ser permanente.
 b. El cálculo de los aforos se realizará de la siguiente forma:
 i. En espacios abiertos, el aforo será de hasta un 30% del total definido, con un máximo de 100 personas, si todas ellas tienen Pase de Movilidad habilitado.
 ii. En espacios cerrados, el aforo será de hasta un 20% del total definido, con un máximo de 50 personas, si todas ellas tienen Pase de Movilidad habilitado.
-c. Si uno o más de los asistentes no tiene Pase de Movilidad habilitado, el aforo y el máximo permitido dispuestos en el literal anterior se reducirá a la mitad.
+En ambos casos, aquellas personas que se ubiquen en asientos deberán mantener un espacio vacío cada dos personas.
+c. Si uno o más de los asistentes no tiene Pase de Movilidad habilitado, el aforo y el máximo permitido dispuestos en el literal anterior se reducirá a la mitad en espacios abiertos, y no se permitirá la realización de la actividad en espacios cerrados.
 d. En los aforos antedichos se considerará a los trabajadores.
 e. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad.
 f. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 g. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
 h. No se podrán consumir alimentos.
+i. El o los organizadores de la actividad deberán informar si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores.
 82. De las actividades sin interacción entre los asistentes, cuando el recinto no tiene infraestructura previa con butacas o bancas fijas. Para la realización de este tipo de actividades se deberán seguir las siguientes reglas:
 a. La ubicación de los asistentes deberá ser permanente.
 b. Las personas deberán estar a 1,5 metros de distancia entre sí.
 c. El aforo máximo, si todos los asistentes cuentan con Pase de Movilidad habilitado, será 100 personas en espacios abiertos y de 50 personas en espacios cerrados.
 d. Con todo, el aforo máximo no podrá superar de 1 persona cada 8 metros cuadrados de superficie útil.
-e. Si uno o más de los asistentes no tiene Pase de Movilidad habilitado, el aforo dispuesto en el literal c se reducirá a la mitad.
+e. Si uno o más de los asistentes no tiene Pase de Movilidad habilitado, el aforo dispuesto en el literal c se reducirá a la mitad en espacios abiertos, y no se permitirá la realización de la actividad en espacios cerrados.
 f. En los aforos antedichos se considerará a los trabajadores.
 g. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad.
 h. En un mismo recinto, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 i. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
 j. No se podrán consumir alimentos.
+k. El o los organizadores de la actividad deberán informar si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores.
 83. De las actividades con interacción entre asistentes. La realización de este tipo de actividades que no se desarrollen en residencias particulares, estará sujeta a las siguientes reglas:
 a. Este tipo de actividades deberá realizarse en espacios abiertos.
 b. Todos los asistentes deben tener su Pase de Movilidad habilitado.
 c. El aforo máximo será de 20 personas.
 d. En los aforos antedichos se considerará a los trabajadores.
 e. Sin perjuicio de lo dispuesto en la letra b., el aforo total no podrá exceder de 1 persona por cada 10 metros cuadrados de la superficie útil destinada al público.
+f. El o los organizadores de la actividad deberán informar, si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores
 84. Centros de Día para Adulto Mayor. El funcionamiento de los Centros de Día para Adultos Mayores estará sujeto a las siguientes reglas:
 a. Los asistentes deben contar con su Pase de Movilidad habilitado.
 b. Solo podrán realizarse actividades individuales.
