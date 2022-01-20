@@ -24,6 +24,8 @@ e. En los aforos antedichos se considerará a los trabajadores.
 f. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad, en caso en que alguna de ellas haya uno o más asistentes que no tengan Pase de Movilidad habilitado.
 g. En un mismo recinto, y cuando existan asistentes que no tengan Pase de Movilidad habilitado, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 h. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
+i. El o los organizadores de la actividad deberán informar si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores.
+En el caso de una actividad que se realice en lugar abierto, en una localidad que retrocede al Paso anterior dos semanas antes del día en que se lleva a cabo la actividad, se permitirá la asistencia del público que, al momento de la entrada en vigencia del retroceso de Paso, ya contaba con su ticket, aun cuando el número total de ellas exceda el aforo permitido para el día de la actividad. No se permitirá la asistencia del público que, con posterioridad a la entrada en vigencia del retroceso de Paso, adquiere tickets y ello conlleva exceder el aforo máximo al día de la actividad.
 115. De las actividades sin interacción entre los asistentes, cuando el recinto no tiene infraestructura previa con butacas o bancas fijas. Para la realización de este tipo de actividades se deberán seguir las siguientes reglas:
 a. Los asistentes deberán mantener ubicación fija.
 b. No existirá restricción de aforo y de distancia entre asistentes, si todos ellos cuentan con Pase de Movilidad habilitado.
@@ -34,6 +36,8 @@ f. En los aforos antedichos se considerará a los trabajadores.
 g. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad, en caso en que alguna de ellas haya uno o más asistentes que no tengan Pase de Movilidad habilitado.
 h. En un mismo recinto, y cuando existan asistentes que no tengan Pase de Movilidad habilitado, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 i. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
+j. El o los organizadores de la actividad deberán informar si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores.
+En el caso de una actividad que se realice en lugar abierto, en una localidad que retrocede al Paso anterior dos semanas antes del día en que se lleva a cabo la actividad, se permitirá la asistencia del público que, al momento de la entrada en vigencia del retroceso de Paso, ya contaba con su ticket, aun cuando el número total de ellas exceda el aforo permitido para el día de la actividad. No se permitirá la asistencia del público que, con posterioridad a la entrada en vigencia del retroceso de Paso, adquiere tickets y ello conlleva exceder el aforo máximo al día de la actividad.
 116. De las actividades con interacción entre asistentes. Para la realización de este tipo de actividades, se deberán cumplir con las siguientes reglas:
 a. No existirá aforo máximo, si todos los asistentes cuentan con Pase de Movilidad habilitado.
 b. Si la totalidad de los asistentes no tiene Pase de Movilidad habilitado, el aforo máximo será de 250 personas en espacios cerrados y de 1.000 personas en espacios abiertos.
@@ -41,6 +45,7 @@ c. En los aforos se considerarán a los trabajadores.
 d. No se podrán sumar los aforos de espacios abiertos y cerrados para una misma actividad, en caso en que alguna de ellas haya uno o más asistentes que no tengan Pase de Movilidad habilitado.
 e. En un mismo recinto, y cuando existan asistentes que no tengan Pase de Movilidad habilitado, podrán realizarse simultáneamente más de una actividad independiente, siempre y cuando los asistentes de una y otra actividad no tengan ningún tipo de interacción, incluyendo baños y entradas y salidas.
 f. Los espacios cerrados deberán cumplir con norma estándar de ventilación.
+g. El o los organizadores de la actividad deberán informar, si se exigirá o no Pase de Movilidad habilitado para el ingreso al recinto, tanto a los asistentes como a los trabajadores
 c. En el caso del literal b., el aforo total no podrá exceder de 1 persona por cada 4 metros cuadrados de la superficie útil destinada al público.
 117. De los Centros de Día para Adulto Mayor. El funcionamiento de los Centros de Día para Adultos Mayores, estará sujeto a las siguientes reglas:
 a. Todos los asistentes deben contar con su Pase de Movilidad habilitado.
