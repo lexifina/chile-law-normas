@@ -40,9 +40,10 @@ conectores y otros
 - Diagrama de radiación horizontal de acuerdo a la siguiente tabla:
 Sin perjuicio de la potencia máxima radiada de 25 W autorizada a esta concesión, en cuanto elemento de su esencia, y a fin de cumplir con los requisitos previstos en el artículo 4º de la ley 20.433, la concesionaria deberá operar con una potencia máxima en el transmisor de 15 W, atendidas la actual ubicación de su planta transmisora y demás instalaciones y el conjunto de las restantes características técnicas del sistema radiante autorizadas en el presente decreto.
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio, : Teodoro Roosevelt Nº 1001,
-Planta Transmisora y Villa Puerto Nuevo, comuna
-Sistema Radiante de Coquimbo, Región de Coquimbo.
+- Ubicación del Estudio, : Franklin D. Roosevelt Nº
+Planta Transmisora y 1001,Villa Puerto Nuevo,
+Sistema Radiante comuna de Coquimbo,
+Región de Coquimbo.
 - Coordenadas geográficas : 29º 58' 22" Latitud Sur.
 71º 20' 24" Longitud Oeste.
 Datum WGS84.
