@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese.- Por orden del Presidente de la República, Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Alfredo Moreno Charme, Ministro de Obras Públicas.- Felipe Ward Edwards, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Ximena Betancour Muñoz, Subsecretaria de Transportes (S).
