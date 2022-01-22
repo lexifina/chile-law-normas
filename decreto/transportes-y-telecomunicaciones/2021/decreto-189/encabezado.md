@@ -1,0 +1,25 @@
+OTORGA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS A LA EMPRESA NETLAND CHILE S.A.
+Santiago, 6 de octubre de 2021.- Con esta fecha se ha decretado lo que sigue:
+Núm. 189.
+Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante "la Subsecretaría".
+b) La ley Nº 18.168, Ley General de Telecomunicaciones, en adelante "la ley".
+c) El decreto supremo Nº 103, de 2008, del Ministerio de Transportes y Telecomunicaciones, que faculta al Ministro de Transportes y Telecomunicaciones para firmar "Por orden de la Presidenta de la República".
+d) El decreto supremo Nº 353, de 2001, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Fondo de Desarrollo de las Telecomunicaciones y sus modificaciones.
+e) La resolución Nº 7, de 2019, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón.
+f) La resolución afecta Nº 16, de 2013, que aprueba las bases generales para concursos públicos para la asignación de proyectos y sus respectivos subsidios correspondientes al Programa Anual de Proyectos Subsidiables, del Fondo de Desarrollo de las Telecomunicaciones.
+g) La resolución afecta Nº 1, modificada mediante resolución afecta Nº 7 de 2020, ambas de 2020 y de la Subsecretaría, que aprueba las bases específicas del concurso público "Servicios de Telecomunicaciones para Zonas WiFi 2.0", Código: FDT-2019-02.
+h) La sesión LV, del Consejo de Desarrollo de las Telecomunicaciones, de fecha 29.01.2019, que autoriza el llamado al concurso público del literal g) de los vistos y fija el monto máximo de subsidio para la asignación del mismo.
+i) La resolución exenta Nº 1.004, de 2020, de la Subsecretaría, que aprueba el informe de respuestas a las consultas y aclaraciones formuladas a las bases generales y específicas del concurso público de los literales f) y g) de los vistos, respectivamente.
+j) Los ingresos Subtel Nº 8.964, Nº 8.974, Nº 8.993 y Nº8.999, todos de fecha 18.01.2021, por los cuales Netland Chile S.A. presenta su propuesta para el segundo período de postulación, del concurso público del literal g) de los vistos, para el Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW.
+k) El ingreso Subtel Nº 37.652, fecha 03.03.2021, por el cual Netland Chile S.A. da respuesta a los primeros requerimientos aclaratorios formulados por Subtel a su propuesta del literal j) de los vistos, para el Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW.
+l) El ingreso Subtel Nº 65.394, de fecha 14.04.2021, por el cual Netland Chile S.A. da respuesta a los segundos requerimientos aclaratorios formulados por la Subsecretaría a su propuesta del literal j) de los vistos y el Ingreso Subtel del literal k), ambos de los vistos, para el Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW.
+m) El Ord. Nº 6.877 GFDT Nº 159, de 10.05.2021, de la Subsecretaría, por el cual se comunica a Netland Chile S.A., la adjudicación de la propuesta presentada al segundo período de postulación del concurso público "Servicio de Telecomunicaciones para Zonas WiFi 2.0" Código: FDT-2019-02 correspondiente al Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW.
+n) La resolución exenta Nº 746, de 2004, de la Subsecretaría, que fija norma técnica para el uso de la banda de frecuencia 2.400 - 2.483,5 MHz, y sus posteriores modificaciones.
+o) La resolución exenta Nº 1.558, de 2008, de la Subsecretaría, que fija norma técnica para el uso de la banda de frecuencia 5.250 - 5.350 MHz y 5.470 - 5.725 MHz, y sus posteriores modificaciones.
+p) La resolución exenta Nº 517, de 2001, de la Subsecretaría, que fija norma técnica para el uso de la banda de frecuencia 5.725 - 5.850 MHz, y sus posteriores modificaciones.
+q) La resolución exenta Nº 1.962, de 2018, de la Subsecretaría, que fija norma técnica que establece canalizaciones para radioenlaces del servicio fijo en bandas de frecuencias que se indica, y sus posteriores modificaciones.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº 100.602, de fecha 28.05.2021, complementado mediante ingreso Subtel Nº 156.358 de fecha 13.09.2021, para el Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW, del concurso público "Servicios de Telecomunicaciones para Zonas WiFi 2.0", Código: FDT-2019-02, cuya propuesta consta de los ingresos Subtel señalados en los literales j), k) y l) de los vistos.
+b) El Acta del 29.04.2021, correspondiente a la sexagésima sexta sesión del Consejo de Desarrollo de las Telecomunicaciones, que resolvió adjudicar para el segundo período de postulación del concurso público "Servicio de Telecomunicaciones para Zonas WiFi 2.0", Código: FDT-2019-02, el Área de Postulación Libertador General Bernardo O'Higgins Norte Costa, Código: FDT-2019-02-LGBO-NW, y su respectivo Subsidio, a Netland Chile S.A.
+Decreto:
