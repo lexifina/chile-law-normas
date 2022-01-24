@@ -1,0 +1,1 @@
+Artículo octavo. A efectos de lo dispuesto en el Artículo 82 del artículo único del presente decreto, las empresas concesionarias deberán informar los costos de las servidumbres y derechos asociados a una Instalación de Gas específica efectivamente pagados desde el año 2017.
