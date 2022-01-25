@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 17 de enero de 2022.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- María Teresa Valenzuela Bravo, Ministra de Salud (S).- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Patricio Melero Abaroa, Ministro del Trabajo y Previsión Social.
+Transcribo para su conocimiento Ley N° 21.409 - 17 enero de 2022.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Marcelo Olivares Pacheco, Jefe (S) de la División Jurídica, Ministerio de Salud.
