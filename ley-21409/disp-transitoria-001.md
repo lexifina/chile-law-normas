@@ -1,0 +1,1 @@
+Artículo primero.- La Ley de Presupuestos del Sector Público podrá establecer distintas medidas para la rehabilitación, tanto física como psicológica, de los trabajadores y trabajadoras de la salud que presenten secuelas por las enfermedades profesionales contraídas durante la pandemia por COVID-19.
