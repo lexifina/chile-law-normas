@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que signifique la aplicación de esta ley durante su primer año presupuestario de vigencia se financiará con cargo al presupuesto de las entidades que se señalan en la presente ley.".
