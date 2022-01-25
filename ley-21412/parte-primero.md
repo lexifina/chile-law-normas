@@ -1,0 +1,1 @@
+Artículo primero.- El nuevo inciso decimoséptimo del artículo 5 de la ley N° 17.798, sobre control de armas, entrará en vigencia en el plazo de tres meses contado desde su publicación en el Diario Oficial.
