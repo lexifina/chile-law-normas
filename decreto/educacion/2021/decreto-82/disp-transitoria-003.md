@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Mientras el Consejo Local de Educación Pública respectivo no se haya constituido de conformidad a la ley Nº 21.040, la elaboración del convenio de gestión educacional se efectuará con prescindencia de las atribuciones que, para tal efecto, la ley y este reglamento le otorgan a dicho órgano.
