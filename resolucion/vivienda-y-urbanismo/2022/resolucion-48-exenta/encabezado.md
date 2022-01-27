@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 434 EXENTA, DE 2021
+Mediante la resolución Nº 48 exenta, de fecha 14 de enero del año 2022, modifica resolución Nº 434 exenta Seremi Minvu Valparaíso, de fecha 31 de marzo del año 2021, que establece llamado a postulación para el desarrollo de Proyectos de Mejoramiento de Viviendas y Barrios, Capítulo Tercero, Proyectos para Condominios de Viviendas dispuesto en DS 27 (V. y U.), del año 2016 , selecciona a las comunidades que indica y dispone asignación de recursos para la Región de Valparaíso, que se destinarán al financiamiento de los proyectos seleccionados. Se resolvió lo siguiente:
+Resolución:
