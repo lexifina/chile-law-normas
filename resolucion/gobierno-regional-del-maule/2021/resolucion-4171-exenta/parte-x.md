@@ -1,0 +1,1 @@
+Gobierno Regional del Maule, por resoluciones exentas en las fechas descritas en el siguiente cuadro, prohibió circulación de vehículos por las vías que se indican por los motivos que se señalan a continuación:
