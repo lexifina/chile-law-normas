@@ -1,0 +1,1 @@
+Tercero: Los subsidios se pagarán con cargo a los recursos establecidos en la partida 21, capítulo 01, programa 01, subtítulo 24, ítem 03, asignación 352, de la ley Nº 21.395, de Presupuestos del Sector Público correspondiente al año 2022.
