@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación N° 1, Rocío Jimena Miranda Zúñiga, RUN N° 13.247.456-7, a contar del 14 de enero de 2022, quien se desempeña como Profesional grado 11° de la Planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación N° 2, Miguel Esteban Araneda Villalobos, RUN N° 15.918.786-1, a contar del 14 de enero de 2022, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Santiago Sur.
+Orden de subrogación N° 3, Ruth María Yáñez González, RUN N° 11.519.310-4, a contar del 14 de enero de 2022, quien se desempeña como Profesional grado 13° de la planta de Profesionales en Servicio de Tesorerías.
