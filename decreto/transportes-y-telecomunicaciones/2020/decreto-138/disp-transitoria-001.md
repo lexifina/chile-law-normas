@@ -1,0 +1,1 @@
+Artículo Primero. El presente reglamento entrará en vigencia, conforme previene el artículo transitorio de la ley Nº 21.245, a partir de los 60 días corridos posteriores a su publicación en el Diario Oficial. Lo anterior es sin perjuicio de lo relativo al roaming automático obligatorio contemplado en el inciso cuarto del artículo 26 bis de la Ley.
