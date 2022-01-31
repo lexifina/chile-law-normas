@@ -1,0 +1,2 @@
+Por resolución exenta número DN-166/2022, de 21 de enero de 2022, de este Servicio, se modificó la resolución exenta N° 2.968, de 2019 , y determinó los contenidos mínimos que deberá comprender los planes de acción por contingencia frente a la interacción de mamíferos marinos con la infraestructura de centros de cultivo.
+El texto íntegro de la resolución indicada, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y de la Subsecretaría de Pesca y Acuicultura.-
