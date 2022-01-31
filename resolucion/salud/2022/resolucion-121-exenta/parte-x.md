@@ -1,0 +1,1 @@
+1° Autorízase a la empresa LyLogistics SpA, RUT N°76.904.194-K, para la comercialización en el país de los productos de tabaco de la marca Chimo, en las variantes El Apureñito, El Tigrito y El Chacalito, en pote de plástico de 18 gramos, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
