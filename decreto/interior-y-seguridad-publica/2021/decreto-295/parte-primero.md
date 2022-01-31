@@ -1,6 +1,6 @@
 Artículo primero: Dispóngase el cierre para el tránsito de personas, de todos los lugares habilitados para el ingreso de extranjeros al territorio nacional.
 De manera excepcional se permitirá el ingreso de extranjeros no residentes en el país, que cuenten con esquema completo de vacunación o que sean menores de 6 años, y cumplan con todos los requisitos señalados en la normativa sanitaria vigente, a través de los siguientes lugares habilitados:
-1. Aeropuertos Arturo Merino Benítez en la ciudad de Santiago, Diego de Aracena en la ciudad de Iquique, Andrés Sabella en la ciudad de Antofagasta y Presidente Carlos Ibáñez del Campo en la ciudad de Punta Arenas, y
+1. Aeropuertos Arturo Merino Benítez en la ciudad de Santiago, Diego de Aracena en la ciudad de Iquique, Andrés Sabella en la ciudad de Antofagasta y Presidente Carlos Ibáñez del Campo en la ciudad de Punta Arenas,
 2. Puertos habilitados para tales efectos.
 3. Pasos fronterizos terrestres de Futaleufú en la Región de Los Lagos; de Huemules y Jeinimeni en la Región de Aysén del General Carlos Ibáñez del Campo; y, de Integración Austral, en la Región de Magallanes y de la Antártica Chilena.
 4. Desde el 4 de enero de 2022, el paso fronterizo terrestre de Los Libertadores, en la Región de Valparaíso.
