@@ -1,0 +1,2 @@
+Artículo Segundo. Los concesionarios de servicio público de telefonía móvil y transmisión de datos móviles deberán someter a aprobación de la Subsecretaría sus ofertas de facilidades en un plazo máximo de 30 días hábiles a contar de la entrada en vigencia del presente reglamento.
+En el mismo plazo señalado en el inciso anterior deberán ajustarse los contratos vigentes a las disposiciones del presente reglamento, remitiendo copia de los mismos a la Subsecretaría.
