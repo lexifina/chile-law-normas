@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RODRIGO DELGADO MOCARQUER, Vicepresidente de la República.- Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Rodrigo Cerda Norambuena, Ministro de Relaciones Exteriores (S).- Alfonso Vargas Lyng, Ministro de Defensa Nacional (S).- Enrique Paris Mancilla, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., María del Pilar Giannini Bravo, Subsecretaria del Interior (S)
