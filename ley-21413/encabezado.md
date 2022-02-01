@@ -1,0 +1,4 @@
+LEY NÚM. 21.413
+MODIFICA CUERPOS LEGALES QUE INDICA, PARA EVITAR LA CONTAMINACIÓN CON COLILLAS DE CIGARRILLOS, ENTRE OTRAS MATERIAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley tuvo su origen en mociones refundidas; la primera, correspondiente al boletín Nº 12.407-12, de los diputados y diputadas José Miguel Castro Bascuñán, Andrés Longton Herrera, Sebastián Álvarez Ramírez, Sofía Cid Versalovic, Marcela Hernando Pérez, María José Hoffmann Opazo, Fernando Meza Moncada, Paulina Núñez Urrutia, Ximena Ossandón Irarrázabal y Renzo Trisotti Martínez; y, la segunda, correspondiente al boletín Nº 12.821-12, de los diputados y diputadas Carolina Marzán Pinto, Ricardo Celis Araya, Félix González Gatica, Karin Luck Urban y Patricio Rosas Barrientos,
+Proyecto de ley:
