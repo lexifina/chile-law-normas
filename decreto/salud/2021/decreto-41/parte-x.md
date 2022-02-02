@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 17 de agosto de 2021, la renuncia voluntaria presentada por D. Rossana Natalia de Lourdes Díaz Corro, RUN: 9.049.603-4, al cargo de Secretario Regional Ministerial de Salud Región de Antofagasta, Directivo Titular, grado 2 EUS.
+2. Déjase establecido que D. Rossana Natalia de Lourdes Díaz Corro no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
