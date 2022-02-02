@@ -1,0 +1,5 @@
+POSTERGA PERMISOS DE SUBDIVISIÓN, LOTEO Y URBANIZACIÓN PREDIAL Y DE CONSTRUCCIONES EN POLÍGONO QUE INDICA
+Núm. 1.036.- Concepción, 23 de diciembre de 2021.
+Vistos:
+Artículo 3º de la Ley Nº 21.202 del Ministerio del Medio Ambiente de 2020, el artículo 117º , de la Ley General de Urbanismo y Construcciones , y 1 4.18º de la Ordenanza General de Urbanismo y Construcciones; el oficio alcaldicio Nº 1091 del 16.11.2021 mediante el que se solicita Informe técnico para la postergación de permisos de los terrenos de la propuesta "Humedal Urbano Pichimapu"; el informe favorable de la Secretaria Regional Ministerial de Vivienda y Urbanismo Región del Biobío, contenido en el Ord. Nº 2757 DDUI Nº1103 de fecha 20.12.2021; el artículo 3 de la Ley 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado y en uso de las atribuciones que me confieren los artículos 12. 56 inciso primero y 63 letra i) de la Ley 18.695, Orgánica de Municipalidades.
+Decreto:
