@@ -1,0 +1,1 @@
+Artículo tercero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, la "Locomotora Henschel N° 5057", emplazada actualmente en la "Plazuela del Tren", calle Pedro Montt, comuna de Castro, provincia de Chiloé, Región de Los Lagos.
