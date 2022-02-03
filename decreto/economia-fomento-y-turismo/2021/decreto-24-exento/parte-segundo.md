@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia que en todo lo demás se mantiene inalterable el decreto exento Nº 202100016, de 4 de febrero de 2021, del Ministerio de Economía, Fomento y Turismo, mencionado en el presente acto administrativo.
