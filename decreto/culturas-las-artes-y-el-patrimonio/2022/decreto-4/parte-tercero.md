@@ -1,0 +1,1 @@
+Artículo tercero: Incorpórese el presente decreto al Registro Patrimonial de acceso público, de conformidad a la normativa vigente y lo dispuesto por el artículo 3º Nº 30 de la ley 21.045, que crea el Ministerio de las Culturas, las Artes y el Patrimonio.
