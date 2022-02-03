@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el decreto exento Nº 202100016, de 4 de febrero de 2021, del Ministerio de Economía, Fomento y Turismo , que fija orden de subrogación de Director Nacional del Servicio Nacional de Pesca y Acuicultura, en el sentido de reemplazar el numeral 1º del artículo primero por el siguiente:
+1º. Don Esteban Alonso Donoso Abarca, cédula de identidad Nº 12.413.049-2, Subdirector Nacional, de la Planta Directiva del Servicio Nacional de Pesca y Acuicultura, grado 4º de la EUS del segundo nivel jerárquico.
