@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano de límites oficial N° 015-2020 de límites de la Zona Típica o Pintoresca Pueblo de San Francisco de Chiu-Chiu, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
