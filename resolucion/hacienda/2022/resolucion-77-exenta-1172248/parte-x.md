@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 719, de 31 de diciembre de 2021, del Ministerio de Hacienda , que Ratifica y Sanciona modificaciones al Reglamento de Carreras de Chile cuyo texto refundido fue aprobado por acuerdo del Consejo Superior de la Hípica Nacional, en sesión Nº 826, de fecha 7 de septiembre de 1994, publicado en el Diario Oficial el 17 de marzo de 1995 y sus modificaciones, en el siguiente sentido:
+- Reemplácese en la última columna del cuadro del artículo 295 del Reglamento de Carreras de Chile, el guarismo "Fenilbutazona > 100 ng/ml" por "Furosemida > 100 ng/ml".
+2. Déjase constancia que, en todo lo no modificado, permanece plenamente vigente la resolución exenta Nº 719, de 31 de diciembre de 2021, del Ministerio de Hacienda.
