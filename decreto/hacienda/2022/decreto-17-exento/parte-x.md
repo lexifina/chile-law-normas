@@ -1,0 +1,1 @@
+Agrégase como punto aduanero habilitado ocasional en el artículo tercero , letra N., del decreto supremo Nº 1.230, de 1989, del Ministerio de Hacienda , el siguiente número 17. nuevo, del siguiente tenor:
