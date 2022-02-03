@@ -1,0 +1,2 @@
+1. Prorróguese, el plazo de inscripción de candidaturas hasta el 3 de marzo del año 2022 y la elección del Consejo de la Sociedad Civil de la Subsecretaría del Interior al 31 de marzo del año 2022.
+2. Publíquese, la presente resolución exenta en el Diario Oficial, de acuerdo a lo previsto en el artículo 48 letra b) de la ley N° 19.880, y en el sitio web institucional de conformidad a lo dispuesto en el artículo 7° de la ley N° 20.285.
