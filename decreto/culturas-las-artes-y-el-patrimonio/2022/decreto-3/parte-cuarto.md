@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese sin efecto el decreto supremo N° 147, de 5 de julio de 2017, del Ministerio de Educación, que declara monumentos nacionales en la categoría de monumentos históricos a la Ex Estación de Ferrocarriles de Ancud, la Locomotora a Vapor Henschel N° 5057, y al Puente Butalcura, todos ubicados en la provincia de Chiloé, Región de Los Lagos.
