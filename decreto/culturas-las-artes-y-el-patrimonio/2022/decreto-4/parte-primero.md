@@ -1,0 +1,1 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, el "Mausoleo de la Familia Castellón", ubicado en el Cementerio General de Concepción, comuna de Concepción, Región del Biobío, individualizado y graficado según plano de límites oficial (Nº 7-2019), el cual se adjunta, estableciendo un área protegida de 10,5 m 2, en los siguientes términos:
