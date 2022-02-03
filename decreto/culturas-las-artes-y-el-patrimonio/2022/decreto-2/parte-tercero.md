@@ -1,0 +1,1 @@
+Artículo tercero: Incorpórese por la Secretaría Técnica del Consejo de Monumentos Nacionales la presente modificación de declaración de Monumento Nacional, en la categoría de Monumento Histórico, de la Planta Hidroeléctrica de Chivilingo, en el Registro de Monumentos Nacionales a que se refiere el N° 4 del artículo 30 de la ley N° 21.045.
