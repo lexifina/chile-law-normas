@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Beijing sobre Interpretaciones y Ejecuciones Audiovisuales, de la Organización Mundial de la Propiedad Intelectual (OMPI), suscrito en Beijing, República Popular China, el 24 de junio de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
