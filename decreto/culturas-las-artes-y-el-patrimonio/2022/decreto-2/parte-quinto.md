@@ -1,0 +1,1 @@
+Artículo quinto: Remítase por la Secretaría Técnica del Consejo de Monumentos Nacionales una copia del presente decreto, una vez totalmente tramitado, a la Dirección de Arquitectura del Ministerio de Obras Públicas y a la Municipalidad de Lota.
