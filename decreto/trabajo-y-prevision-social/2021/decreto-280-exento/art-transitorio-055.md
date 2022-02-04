@@ -1,0 +1,1 @@
+Artículo 55º: El Servicio de Bienestar del Servicio Local de Educación Pública de Chinchorro comenzará a operar al día siguiente hábil de aquel en que se promulgue el decreto supremo que apruebe el presente Reglamento.
