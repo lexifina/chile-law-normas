@@ -1,0 +1,9 @@
+1. Autorícese de manera permanente la tramitación de solicitudes de bonificación por gastos médicos presentadas por los titulares beneficiarios del Fondo de Medicina Curativa de Capredena, o sus cargas, gestionadas a través de la web institucional y con respaldos digitalizados, por concepto de consultas médicas, compra de fármacos, exámenes, óptica, atenciones dentales y procedimientos médicos. Estas solicitudes se evaluarán de acuerdo a los antecedentes de cada caso.
+2. La autenticidad, legibilidad e integridad de los documentos digitalizados que se adjunten como respaldo de la solicitud de reembolso vía web, será responsabilidad del/a respectivo/a beneficiario/a, cuyo soporte original en papel, en todo caso, podrá ser solicitado por Capredena, cuando lo estime conveniente.
+3. Que, los requisitos que los beneficiarios deben cumplir y las condiciones que deben considerar para acceder a esta modalidad de bonificación son los siguientes:
+. Las solicitudes de reembolsos vía web solo serán aplicables a los afiliados al Sistema de Salud de Capredena.
+. La solicitud de reembolso vía web sólo aplica para consultas médicas, compra de fármacos, exámenes, óptica, atenciones dentales y procedimientos médicos.
+. Se excluyen las hospitalizaciones, cuyas solicitudes deben ser ingresadas por canales presenciales o envío a través de correos de Chile.
+. Se debe adjuntar boleta o factura, receta médica y orden de atención según corresponda.
+. Los documentos que adjunte el solicitante no deben tener enmendaduras ni alteraciones. Asimismo, serán rechazados los documentos que no sean legibles.
+. Al aceptar los Términos y Condiciones del servicio de reembolsos web, el solicitante declara juradamente que los documentos presentados para impetrar reembolsos por parte del Fondo de Medicina Curativa de Capredena son originales, auténticos, están vigentes y son válidos, asumiendo las responsabilidades a que haya lugar si no fuese así.
