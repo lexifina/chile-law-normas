@@ -1,0 +1,4 @@
+Artículo único: Nómbrase a contar del 5 de mayo de 2021, a don Enrique Patricio Urrutia Tapia, RUN N°10.860.962-1, de profesión ingeniero comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Arica y Parinacota, grado 5° de la EUS, de la planta de directivos de la Subsecretaria de Economía y Empresas de Menor Tamaño.
+Déjese constancia que, por razones de buen servicio, el Sr. Urrutia Tapia asumió sus funciones en la fecha indicada.
+Que, tendrá derecho a percibir Asignación Profesional según el artículo 19° de la Ley N° 19.185, por su título de Ingeniero Comercial.
+Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2021, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
