@@ -1,0 +1,4 @@
+LEY NÚM. 21.418
+ESPECIFICA Y REFUERZA LAS PENAS PRINCIPALES Y ACCESORIAS CONTEMPLADAS EN EL ARTÍCULO 372 DEL CÓDIGO PENAL Y MODIFICA CUERPOS LEGALES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
