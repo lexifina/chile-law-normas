@@ -1,0 +1,1 @@
+Décimo cuarto: El presente Reglamento, sus herramientas auxiliares y su implementación, deberán garantizar la correcta aplicación de la ley Nº 20.422 que establece Normas sobre Igualdad de Oportunidades e Inclusión Social de las Personas con Discapacidad y, la ley Nº 21.015 que incentiva la inclusión de personas con discapacidad al mundo laboral.

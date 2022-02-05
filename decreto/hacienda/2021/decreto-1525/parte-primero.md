@@ -1,0 +1,1 @@
+Primero: Este reglamento establece las normas especiales sobre la calificación del personal de la Dirección Nacional del Servicio Civil, aplicándose en lo no previsto las normas contenidas en el Reglamento de Calificaciones del Personal afecto al Estatuto Administrativo, aprobado por el decreto supremo Nº 1.825, de 1998, del ex Ministerio del Interior.
