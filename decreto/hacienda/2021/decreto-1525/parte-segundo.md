@@ -1,0 +1,1 @@
+Segundo: Corresponderá a la institución diseñar y a el/la Director/a aprobar mediante resolución los modelos de hoja de vida, hoja de informes de evaluación, hoja de precalificación, hoja de calificaciones, protocolo de calibración institucional y los instrumentos auxiliares del Sistema de Calificaciones.
