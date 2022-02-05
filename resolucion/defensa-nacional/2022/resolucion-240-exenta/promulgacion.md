@@ -1,0 +1,2 @@
+3. Anótese, comuníquese y publíquese la presente resolución. Remítase un ejemplar a todas las Autoridades Fiscalizadoras de la ley Nº 17.798, y publíquese en el Diario Oficial de la República y página www.dgmn.cl.
+Remítase la resolución original con sus antecedentes a la Ayudantía General de la Dirección General de Movilización Nacional, para su registro, archivo y control posterior.- Osvaldo Catrileo Araneda, Coronel, Director General de Movilización Nacional Subrogante.
