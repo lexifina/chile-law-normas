@@ -1,0 +1,1 @@
+"Artículo único.- Reemplázase en el inciso tercero del artículo único de la ley N° 21.239 , que prorroga el mandato de los directores u órganos de administración y dirección de las asociaciones y organizaciones que indica, debido a la pandemia producida por el Covid-19, la expresión "tres meses" por "nueve meses".".
