@@ -1,0 +1,5 @@
+1º.- Renuévase, a contar del 28 de junio de 2021, a don Felipe José Bettancourt Guglielmetti, cédula nacional de identidad Nº 15.936.678-2, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, en calidad de titular, grado 1º C de la Escala Única de Remuneraciones de dicha repartición.
+2º.- En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, se deja constancia que la presente renovación de nombramiento corresponde a la primera y se extenderá por un plazo de tres años, contados desde la fecha señalada en el numeral anterior.
+3º.- Por razones de buen servicio, el nombramiento de don Felipe José Bettancourt Guglielmetti, producirá sus efectos a contar desde la fecha antes señalada, sin esperar la total tramitación del presente acto administrativo.
+4º.- Don Felipe José Bettancourt Guglielmetti, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 90%.
+5º.- El gasto que demande el presente decreto de nombramiento se imputará a la partida 21-02-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Fondo de Solidaridad e Inversión Social.
