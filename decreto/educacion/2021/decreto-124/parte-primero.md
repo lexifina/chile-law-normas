@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 12 de octubre de 2021, a don José Fernando Vial Valdés, cédula de identidad Nº 9.123.115-8, en el cargo de Rector del Centro de Formación Técnica de la Región de Los Lagos, en calidad de funcionario público sujeto a contrato de trabajo, por un período de 4 años, es decir, hasta el 12 de octubre de 2025.
