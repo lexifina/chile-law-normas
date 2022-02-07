@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 2 de diciembre de 2021, a don Jorge Abner Villegas Ahumada, cédula de identidad Nº 8.526.130-4, en el cargo de Rector del Centro de Formación Técnica de la Región de Tarapacá, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, hasta el 2 de diciembre de 2025.
