@@ -1,0 +1,4 @@
+1°. Renuévase el nombramiento a D. Carlos Manuel Vera Bugueño, RUN 10.556.926-2 en el cargo de Director del Servicio de Salud Talcahuano, grado 2° EUS, 70% de Asignación de Alta Dirección Pública, en calidad de titular y por un periodo de tres años a contar del 10 de julio de 2021.
+2°. Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo N° 54 del 12 de julio de 2018.
+3°. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4°. Impútese el gasto que demande el presente decreto al Subtítulo 21, Gastos en personal, del presupuesto del Servicio de Salud Talcahuano.
