@@ -1,0 +1,1 @@
+Artículo primero: Renuévase, a contar del 28 de agosto de 2021, el nombramiento de doña Andrea Verónica Wolleter Eyheramendy, cédula nacional de identidad N° 12.660.238-3, en el cargo de Directora Nacional del Servicio Nacional de Turismo, grado 2° EUS, primer nivel jerárquico de dicha repartición.
