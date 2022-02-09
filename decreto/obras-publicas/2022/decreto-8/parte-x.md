@@ -1,0 +1,1 @@
+1.- Establécese, que por cambio de Rol de la Ruta 148 Bulnes-Concepción, la Plaza de Peaje Chaimávida de la D.V., se encuentra emplazada en el km 28.200 del camino N-48-O Cruce Ruta 5 (Bulnes) - Cruce Ruta 146.
