@@ -1,0 +1,4 @@
+LEY NÚM. 21.421
+EXCLUYE DE LOS BENEFICIOS REGULADOS EN LA LEY N° 19.856 A QUIENES HAYAN COMETIDO DELITOS DE CARÁCTER SEXUAL CONTRA PERSONAS MENORES DE EDAD
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
