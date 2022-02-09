@@ -1,0 +1,2 @@
+1.- Nómbrase a doña Jacqueline Alejandra Saquel Mediano, ingeniera comercial, cédula nacional de identidad Nº 8.820.053-5, por un período de tres años, a contar del día 6 de agosto de 2021, como directora de la Empresa Nacional de Minería, en representación de S.E., el Presidente de la República.
+2.- Por razones de buen servicio, la persona designada deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
