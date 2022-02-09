@@ -1,0 +1,1 @@
+Artículo transitorio.- Sin perjuicio de lo señalado en el numeral 3 del artículo único, el artículo 16 de la ley N° 19.856 continuará vigente para la aplicación de los beneficios ahí señalados respecto de los condenados cuyo comportamiento fuere presentado a calificación a la Comisión de beneficio de reducción de condena con anterioridad a la publicación de esta ley.".
