@@ -1,0 +1,1 @@
+Artículo único: Amplíase el plazo otorgado mediante decreto exento Nº 2.156, de 2011, del Ministro de Educación , para la extracción desde el territorio nacional de la Campana del Crucero Ligero Dresden hasta abril de 2022.
