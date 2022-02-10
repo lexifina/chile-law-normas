@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente Reglamento que establece el procedimiento para el enrolamiento y otorgamiento del Rol Único Nacional a extranjeros, de conformidad a lo dispuesto en el artículo 44 de la ley Nº 21.325 , de Migración y Extranjería:
