@@ -1,0 +1,2 @@
+1. Desígnase a don Mario Marcel Cullell, RUT Nº 7.012.402-5, Presidente del Consejo del Banco Central de Chile, a contar del 12 de diciembre de 2021 y hasta el 24 de diciembre de 2025, fecha en que cesa en su calidad de consejero del Consejo del Banco Central de Chile.
+2. Establézcase que, por razones impostergables de buen servicio, el Sr. Marcel Cullell asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
