@@ -1,0 +1,4 @@
+1° Nómbrase a contar del día 4 de mayo de 2020, a doña Claudia Andrea Godoy González, cédula de identidad N° 15.566.621-8, cirujano dentista, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Antofagasta, directivo, grado 5° de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo a lo dispuesto en el artículo 19° de la ley N° 19.185.
+2° Déjase constancia que, por razones de buen servicio, doña Claudia Andrea Godoy González asumirá sus funciones con esta misma fecha sin esperar la total tramitación del presente decreto.
+3° Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Ministerio de la Mujer y la Equidad de Género.
