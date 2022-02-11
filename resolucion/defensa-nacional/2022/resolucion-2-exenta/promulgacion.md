@@ -1,0 +1,1 @@
+Valparaíso, 2 de febrero de 2022.- Por orden del Sr. Director General, Zvonimir Yuras Cárdenas, Capitán de Navío LT, Subdirector Suplente.- Jorge Arancibia Simken, Capitán de Fragata JT, Jefe Depto. Jurídico Subrogante.

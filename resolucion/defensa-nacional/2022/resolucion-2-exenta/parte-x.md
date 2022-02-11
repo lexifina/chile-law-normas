@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. exenta Nº 12.240/2 (G.M.CAS.), del 27 de enero de 2022, delega facultades al Gobernador Marítimo de Castro, para aprobar bases y llamar a licitación pública, adjudicar o autorizar la celebración de tratos directos y suscribir contratos, cuando proceda, para efectuar la recuperación estructural de fundaciones de la Alcaldía de Mar de Achao.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
