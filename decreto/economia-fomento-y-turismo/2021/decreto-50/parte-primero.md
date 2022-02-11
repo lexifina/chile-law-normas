@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, en calidad de titular, a contar del 1 de julio de 2021, a don Claudio Andrés Felipe Báez Beltrán, cédula nacional de identidad Nº 12.881.386-1, en el cargo de Director Nacional del Servicio Nacional de Pesca y Acuicultura, grado 3 EUS.
