@@ -1,0 +1,2 @@
+1. Desígnase, a contar del 7 de febrero de 2022, al Sr. Luis Felipe Céspedes Cifuentes, cédula nacional de identidad Nº 11.649.050-1, en el cargo de Consejero del Consejo del Banco Central de Chile, por el término de diez años.
+2. Determínase que, por razones impostergables de buen servicio, el Sr. Céspedes Cifuentes asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto supremo.
