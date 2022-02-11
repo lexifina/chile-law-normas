@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 1 de octubre de 2021, como Delegado Presidencial Regional de la Región de Coquimbo, grado 1-A EUR, en el Escalafón del Servicio de Gobierno Interior, a don Ignacio Fernando Pinto Retamal, cédula nacional de identidad Nº 15.056.101-9, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
