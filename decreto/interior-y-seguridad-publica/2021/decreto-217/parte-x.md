@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Subsecretaria de Prevención del Delito, grado C° EUS, a doña María José Gómez García, RUN N° 9.685.096-4, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
