@@ -1,0 +1,2 @@
+Por resolución exenta número 60, de 2 de febrero de 2022 de este Servicio, se aprobó Programa Sanitario Específico de Vigilancia y Control de la Caligidosis y deja sin efecto resolución exenta número 13, de 2015 , del Servicio Nacional de Pesca y Acuicultura.
+El texto íntegro de la presente resolución se publicará en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y la Subsecretaría de Pesca y Acuicultura.
