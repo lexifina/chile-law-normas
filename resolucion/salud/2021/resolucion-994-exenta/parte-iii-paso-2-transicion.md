@@ -7,7 +7,7 @@ Los asistentes deberán guardar un metro lineal de distancia entre sí.
 78. Del funcionamiento de restaurantes, cafés y análogos. La atención de público en restaurantes, cafés y análogos estará sujeto a las siguientes reglas:
 a. En espacios cerrados, el público asistente deberá contar con un Pase de Movilidad habilitado.
 b. Las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medidos desde sus bordes.
-c. En espacios cerrados, solo podrá haber un máximo de dos personas por mesa.
+c. En espacios cerrados, solo podrá haber un máximo de dos personas por mesa. En el caso de adultos acompañados por menores de edad, estos últimos no se considerarán en el número máximo, siempre que el total de personas no sea mayor a 5.
 d. En espacios cerrados, la ventilación deberá cumplir con la norma estándar de ventilación.
 No se podrá consumir alimentos dentro de espacios cerrados de centros comerciales.
 79. De los gimnasios y análogos. El funcionamiento de gimnasios estará sujeto a las siguientes reglas:
