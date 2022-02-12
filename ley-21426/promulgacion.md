@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 7 de febrero de 2022.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Alejandro Weber Pérez, Ministro de Hacienda (S).- Sebastián Valenzuela Agüero, Ministro de Justicia y Derechos Humanos (S).- José Luis Domínguez Covarrubias, Ministro de Transportes y Telecomunicaciones (S).
+Lo que transcribo a Ud. para conocimiento.- Atentamente, Juan Eduardo Vega Mora, Subsecretario del Interior (S).
