@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Carolina Valdivia Torres, Ministra de Relaciones Exteriores (S).- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Enrique Paris Mancilla, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente, Cristián García-Huidobro Correa, Subsecretario del Interior (S).
