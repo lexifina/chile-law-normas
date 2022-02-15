@@ -1,0 +1,1 @@
+Segundo: Deniégase la solicitud de suspensión de los efectos del decreto N° 170/2020 y del decreto N° 88/2021, por cuanto no se encuentran acreditados los supuestos de procedencia establecidos en el artículo 57 de la LBPA.
