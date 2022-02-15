@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre el Reconocimiento Recíproco y Canje de Licencias de Conducir, suscrito en Santiago, República de Chile, el 26 de enero de 2021; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
