@@ -1,0 +1,2 @@
+Artículo primero: Incorpórase en el artículo primero , del decreto supremo Nº 295, de 2021, del Ministerio del Interior y Seguridad Pública , a continuación del numeral 4, un numeral 5, nuevo, del siguiente tenor:
+"5. Desde el 16 de febrero hasta el 28 de febrero de 2022, el paso fronterizo terrestre Cardenal Samoré, en la Región de Los Lagos, exclusivamente para el ingreso de personas que hayan salido del país por el paso fronterizo terrestre de Futaleufú, en la Región de Los Lagos, en las últimas 18 horas".
