@@ -1,0 +1,8 @@
+ACEPTA RENUNCIA AL CARGO DE DELEGADA PRESIDENCIAL PROVINCIAL DE LINARES
+Núm. 223.- Santiago, 1 de septiembre de 2021.
+Visto:
+Lo dispuesto en el artículo 32°, N° 7 de la Constitución Política de la República; el artículo 8°, letra d), de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley N° 18.834 sobre Estatuto Administrativo y en la resolución N° 6 de 2019, de la Contraloría General de la República.
+Considerando:
+Que con fecha 3 de agosto de 2021, la Delegada Presidencial Provincial de Linares, ha comunicado su renuncia al cargo, la que se hace efectiva a contar del día 1 de septiembre del presente año.
+Que la renuncia requiere ser aceptada mediante la expedición del correspondiente acto administrativo.
+Decreto:
