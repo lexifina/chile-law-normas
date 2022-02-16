@@ -1,0 +1,1 @@
+Por resolución exenta Nº 48, de 31 de enero de 2022, el Director Nacional del Instituto de Previsión Social, dispone la concesión y pago, durante 3 meses consecutivos, del Bono Crianza Protegida establecido en el artículo 4º inciso séptimo y siguientes de la ley Nº 21.147.-
