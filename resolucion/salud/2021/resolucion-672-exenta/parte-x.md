@@ -87,6 +87,7 @@ a. Todos los pasajeros que desciendan en un puerto nacional por primera vez en s
 b. Para los posteriores descensos en puertos nacionales, los pasajeros deberán tener un resultado negativo de un Test de antígenos o PCR para SARS-CoV-2, cuya toma de muestra debe tener un máximo de 72 horas de antigüedad, contadas desde la recalada en el puerto en que descenderá.
 c. Para descender en cualquier puerto, los pasajeros deberán tener su esquema de vacunación validado, según lo dispuesto en la resolución exenta Nº 994, de 2021, del Ministerio de Salud.
 d. Todos los pasajeros deberán cumplir con lo dispuesto en los acápites I, IV y V de esta resolución.
+38 ter. Del paso fronterizo Cardenal Samoré y Futaleufú. Las personas que ingresen al territorio nacional conforme a lo dispuesto en el numeral 5 del artículo primero, del decreto supremo Nº 295, de 2021, del Ministerio del Interior y Seguridad Pública, se les excluirá de los requisitos de la presente resolución. De igual forma, desde el 16 de febrero y hasta el 28 de febrero de 2022, se excluirá a los chilenos y extranjeros residentes que hayan salido del país por el paso fronterizo terrestre de Futaleufú e ingresado por el paso fronterizo Cardenal Samoré, ambos ubicados en la Región de Los Lagos, en las últimas 18 horas.
 VII. INCUMPLIMIENTO Y SANCIONES
 39. Trasládase a lugares especialmente habilitados para el cumplimiento de medidas de aislamiento a:
 a) Personas que hayan infringido las medidas de cuarentena que les hayan sido dispuestas.
