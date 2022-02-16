@@ -1,0 +1,1 @@
+Por resolución exenta Nº 34, de 26 de enero de 2022, el Director Nacional del Instituto de Previsión Social, dispone el pago de la septuagésima cuarta emisión de otorgamiento del Aporte Único de carácter Reparatorio ley Nº 20.874, a las personas que se individualizan y por los montos que en cada caso se indica.-
