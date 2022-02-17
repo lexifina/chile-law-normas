@@ -1,0 +1,20 @@
+LLÁMASE A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES PARA EL TRAMO 3 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DS N° 1 (V. Y U.) DE 2011, EN LA MODALIDAD DE ADQUISICIÓN DE VIVIENDAS, ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA LOS PROYECTOS DE INTEGRACIÓN SOCIAL "VILLA PANAMERICANA LOTE B" Y "VILLA PANAMERICANA LOTE C" UBICADOS EN LA CIUDAD PARQUE BICENTENARIO DE LA COMUNA DE CERRILLOS DE LA REGIÓN METROPOLITANA
+Núm. 172 exenta.- Santiago, 11 de febrero de 2022.
+Vistos:
+a) La ley N° 19.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los órganos de la Administración del Estado.
+b) La ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+c) La ley N° 16.391, de 1965, que crea el Ministerio de Vivienda y Urbanismo.
+d) El DL N° 1.305 (V. y U.) de 1975, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo.
+e) Las facultades que me confiere el DS N° 397 (V. y U.), de 1977, que fija el Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo.
+f) El DS N° 1 (V. y U.), de fecha 6 de junio de 2011 que regula el Sistema Integrado Subsidio Habitacional.
+g) La circular N° 2, del Subsecretario de Vivienda y Urbanismo, de fecha 24 de enero de 2022, que establece el Programa Habitacional correspondiente al año 2022.
+h) La resolución exenta N° 2.007 (V. y U.), de fecha 17 de diciembre de 2021, que autoriza llamados a postulación para Subsidios Habitacionales en Sistemas y Programas Habitacionales que indica, para el año 2022.
+i) La circular N° 2, del Subsecretario de Vivienda y Urbanismo, de fecha 24 de enero de 2022, que establece el Programa Habitacional correspondiente al año 2022.
+j) La resolución TRA número 272/3459/2017 que nombra al infrascrito como Jefe del Departamento de Desarrollo Urbano e Infraestructura, la resolución exenta RA N° 272/1479/2020 que prorroga su nombramiento, y el decreto exento RA número 272/35/2021 que establece el orden de subrogación en esta Seremi.
+k) La resolución exenta N° 1.397, de fecha 4 de noviembre de 2021, que establece tramitación electrónica de la Seremi, con ocasión de la Alerta Sanitaria que vive el país; y
+l) La resolución N° 7 de 2019, de la Contraloría General de la República, que fija nuevas normas sobre exención del trámite de Toma de Razón y
+Considerando:
+a) Que, mediante la resolución exenta N° 51 (V. y U.), de fecha 13 de enero de 2022, se autorizó el llamado regional en condiciones especiales para el otorgamiento de subsidios del Tramo 3 del Sistema Integrado de Subsidio Habitacional regulado por el DS N° 1 (V. y U.), de 2011, en la modalidad de adquisición de viviendas, alternativa de postulación individual, para ser aplicado en dos Proyectos de Integración Social "Villa Panamericana Lote B" código 162224 y "Villa Panamericana Lote C" código 162223, ambos ubicados en la Ciudad Parque Bicentenario en la comuna de Cerrillos y calificados como tales por el Serviu Metropolitano, disponiendo las condiciones especiales, requisitos y eximiciones autorizadas y fija el monto de recursos que se destinarán para el subsidio directo, que deben considerarse en el presente acto.
+b) Que, se ha constatado la existencia de la necesidad de organizar y atender la demanda habitacional de familias de sectores medios para la adquisición de viviendas con aplicación del subsidio habitacional del Tramo 3 del DS N° 1 (V. y U.), de 2011, en los dos Proyectos de Integración Social desarrollados a través del DS N° 19 (V. y U.) de 2016, en el marco de los Juegos Panamericanos y Parapanamericanos programados para el año 2023, ubicados en la Ciudad Parque Bicentenario de la comuna de Cerrillos, denominados "Villa Panamericana Lote B" y "Villa Panamericana Lote C", que se encuentran en ejecución.
+c) Que, existe el requerimiento de implementar el llamado a postulación regional en condiciones especiales del Tramo 3 del DS N° 1 (V. y U.), de 2011, conforme a lo dispuesto en la resolución exenta singularizada en el Considerando a), de esta resolución exenta, por lo que dicto la siguiente:
+Resolución:
