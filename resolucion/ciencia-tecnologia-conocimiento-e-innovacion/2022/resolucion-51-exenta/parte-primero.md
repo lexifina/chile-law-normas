@@ -1,0 +1,1 @@
+Artículo primero. Créase una Comisión Asesora, en adelante "la Comisión", la que tendrá por objeto asesorar a la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación respecto de la reutilización y escalabilidad de los datos disponibles en la plataforma "Observa".
