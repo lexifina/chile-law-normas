@@ -1,0 +1,2 @@
+Artículo sexto. La Comisión contará con un Secretario/a Técnico/a, designado por su Presidente/a, que estará a cargo de un funcionario/a de la Oficina de Estudios y Estadística de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
+El Secretario Técnico prestará el soporte administrativo para el desarrollo de las sesiones de la Comisión, debiendo velar por el cumplimiento de su agenda, levantar acta de cada sesión, sistematizar los contenidos tratados, redactar los acuerdos adoptados y hacer su seguimiento, cuando corresponda.
