@@ -1,0 +1,1 @@
+Segundo: El presente decreto se publicará en el Diario Oficial, y la norma identificada precedentemente tendrá vigencia a partir de la fecha de su publicación. El texto íntegro de la norma será publicado en un documento oficial del Instituto Nacional de Normalización.
