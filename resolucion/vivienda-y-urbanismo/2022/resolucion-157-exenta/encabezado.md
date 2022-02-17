@@ -1,0 +1,15 @@
+COMPLEMENTA SELECCIÓN DE PROYECTOS CALIFICADOS AL AÑO 2021, QUE POSTULARON AL LLAMADO EN CONDICIONES ESPECIALES DISPUESTO POR LA RESOLUCIÓN N° 325 EXENTA (V. Y U.) DE 2021, Y SUS MODIFICACIONES, DEL PROGRAMA FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS EN LOS MESES QUE INDICA
+Santiago, 11 de febrero de 2022.- Hoy se resolvió lo que sigue:
+Núm. 157 exenta.
+Vistos:
+a) El DS N° 49 (V. y U.), de 2011 , y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N° 2.007 (V. y U.), de fecha 17 de diciembre de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2022 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.) de 2011;
+c) La resolución exenta N° 1.875 (V. y U.), de 2015, y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda;
+d) La resolución exenta N° 325 (V. y U.), de 2021 , y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios del programa habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, en la alternativa de postulación colectiva para proyectos de construcción en nuevos terrenos, integrados por personas del Programa de Asentamientos Precarios del Ministerio de Vivienda y Urbanismo, en los meses de abril, junio, julio, agosto, noviembre y diciembre de 2021, y
+Considerando:
+a) Que mediante la resolución citada en el Visto d) precedente se llamó a concurso en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011 y sus modificaciones, en la alternativa de postulación colectiva para proyectos de Construcción en Nuevos Terrenos, integrados por personas del Programa de Asentamientos Precarios, en los meses que indica.
+b) Que mediante la resolución exenta N° 1.975 (V. y U.), de 2021, se seleccionaron proyectos calificados al día 4 de noviembre de 2021, en el marco del llamado en condiciones especiales singularizado en el visto d).
+c) Que en el cierre del proceso de calificación del llamado señalado en el visto d), correspondiente al mes de diciembre de 2021, se calificaron proyectos que no pudieron ser financiados con el saldo de recursos disponibles del año 2021, para esta selección.
+d) La necesidad de complementar la nómina de selección de proyectos habitacionales correspondiente al llamado dispuesto por la resolución citada en el Visto d) de esta resolución.
+e) Los correos electrónicos de fecha 3 y 10 febrero de 2022, que da cuenta de la conformidad de la Jefa (S) de División de Política Habitacional, y de la Jefa (S) de la División Jurídica de este Ministerio con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
