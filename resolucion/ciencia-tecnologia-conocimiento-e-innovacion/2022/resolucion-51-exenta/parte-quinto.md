@@ -1,0 +1,2 @@
+Artículo quinto. La Comisión sesionará, de forma ordinaria y extraordinaria, en las dependencias del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación en la ciudad de Santiago, en otro lugar según considere necesario, o a través de medios tecnológicos que permitan a sus miembros comunicarse de forma simultánea y permanente. Las sesiones ordinarias se realizarán trimestralmente, a partir de la fecha de entrada en vigencia del presente acto.
+Se relacionará con la Subsecretaria/o de Ciencia, Tecnología, Conocimiento e Innovación a través de su Presidente/a.

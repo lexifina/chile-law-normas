@@ -1,0 +1,6 @@
+Artículo segundo. Para el cumplimiento de su objeto, corresponderán a esta Comisión las siguientes funciones:
+a) Asesorar al Subsecretario o Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación respecto de la reutilización y escalabilidad de los datos disponibles en la plataforma.
+b) Proponer al Subsecretario o Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación vías de vinculación con entidades del Sistema Nacional de Ciencia, Tecnología, Conocimiento e Innovación, que potencien el conocimiento, uso y apropiación de la plataforma.
+c) Proponer al Subsecretario o Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación medidas orientadas a fortalecer la creación de valor público con los datos, que cumplan con elevados estándares de privacidad y seguridad de la información.
+d) Asesorar al Subsecretario o Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación respecto de la celebración de posibles alianzas con entidades del sector público o privado que puedan contribuir a un mejor funcionamiento de la plataforma.
+Las anotadas funciones que desarrollará la Comisión son de naturaleza consultiva y en ningún caso pueden importar el desarrollo de acciones de carácter ejecutivo.
