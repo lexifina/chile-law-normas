@@ -1,0 +1,12 @@
+COMPLEMENTA SELECCIÓN DE PROYECTOS CALIFICADOS AL 15 DE DICIEMBRE DE 2021, QUE POSTULARON AL LLAMADO EN CONDICIONES ESPECIALES DISPUESTO POR LA RESOLUCIÓN Nº 446 EXENTA (V. Y U.), DE 2021, DEL PROGRAMA FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE PEQUEÑO CONDOMINIO, DENSIFICACIÓN PREDIAL Y CONSTRUCCIÓN EN SITIO PROPIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA, EN LOS CASOS QUE PROCEDE
+Santiago, 11 de febrero de 2022.- Hoy se resolvió lo que sigue:
+Núm. 164 exenta.
+Visto:
+a) El DS Nº 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 2.007 (V. y U.), de fecha 17 de diciembre de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2022 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.) de 2011;
+c) La resolución exenta Nº 446 (V. y U.), de fecha 8 de abril de 2021 , y sus modificaciones, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual y colectiva para las tipologías de pequeño condominio, densificación predial y construcción en sitio propio, incluyendo el procedimiento de autoconstrucción asistida en los casos que procede;
+d) La resolución exenta Nº 1.875 (V. y U.), de 2015 y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el programa Fondo Solidario de Elección de Vivienda, y
+Considerando:
+a) La necesidad de aprobar la nómina complementaria de proyectos calificados al 15 de diciembre de 2021, que postularon al llamado en condiciones especiales del Programa Fondo Solidario de Elección de Vivienda, dispuesto por la resolución exenta Nº 446 (V. y U.), de 2021.
+b) Los correos electrónicos de fecha 30 de enero y 3 de febrero de 2022 que dan cuenta de la conformidad del Jefe de la División de Política Habitacional y de la Jefa (S) de la División Jurídica, ambos de este Ministerio, respectivamente, con el tenor del presente acto administrativo, dicto la siguiente,
+Resolución:
