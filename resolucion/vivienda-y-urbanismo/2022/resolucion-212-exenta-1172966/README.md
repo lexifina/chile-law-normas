@@ -1,0 +1,6 @@
+# Resolución 212 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL LLAMADO A POSTULACIÓN NACIONAL EXTRAORDINARIA EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, EN SU TÍTULO I, MEJORAMIENTO DEL ENTORNO, TÍTULO II, MEJORAMIENTO DE LA VIVIENDA Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, REGULADO POR EL DS Nº 255 (V. Y U.), DE 2006, DESTINADO A LA ATENCIÓN DE LAS VIVIENDAS AFECTADAS POR PLAGAS DE XILÓFAGOS, DISPUESTO POR RESOLUCIÓN Nº 1.213 EXENTA (V. Y U.), DE FECHA 22 DE JULIO DE 2021
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172966&idVersion=2022-02-22>
+- Date: 2022-02-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de febrero de 2022 (2022-02-22); publicada en el Diario Oficial el 22 de febrero de 2022, promulgada el 17 de febrero de 2022)
+- Text layer: html
+- Units: full text (no article headings found)
