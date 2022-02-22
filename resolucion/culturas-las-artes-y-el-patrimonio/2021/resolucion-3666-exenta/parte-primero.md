@@ -1,0 +1,1 @@
+Artículo primero: Formalízase designación como integrante del Consejo del Arte y la Industria Audiovisual a doña Sonia Marcela Medel Fuentes, RUN Nº 7.267.881-8, como representante de los actores o actrices de audiovisuales, en conformidad con lo dispuesto en el artículo 5º, letra j) de la ley Nº 19.981, sobre Fomento Audiovisual.
