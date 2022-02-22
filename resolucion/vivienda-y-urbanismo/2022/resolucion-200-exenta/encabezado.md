@@ -1,0 +1,19 @@
+LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES AÑO 2022, PARA PRESENTACIÓN DE PROYECTOS HABITACIONALES DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL DS N° 19 (V. Y U.), DE 2016, EN LAS REGIONES Y COMUNAS QUE SE INDICAN, FIJA EL NÚMERO DE SUBSIDIOS PARA LA ATENCIÓN DE LOS PROYECTOS A SELECCIONAR Y SU FORMA DE DISTRIBUCIÓN REGIONAL
+Santiago, 17 de febrero de 2022.- Hoy se resolvió lo que sigue:
+Núm. 200 exenta.
+Visto:
+a) El DS N° 19 (V. y U.), de 2016 , que Reglamenta el Programa de Integración Social y Territorial, y sus modificaciones, en especial el DS N° 16 (V. y U.), de 2019;
+b) La resolución exenta N° 2.007 (V. y U.), de fecha 20 de diciembre de 2021, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2022 para el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 19 (V. y U.), de 2016;
+c) La resolución exenta N° 1.219 (V. y U.), de fecha 13 de agosto de 2020, que define la Zona de Ciudad Parque Bicentenario, en la comuna de Cerrillos, de la Región Metropolitana, para la aplicación del Art. 7°, letra c), del DS N° 19 (V. y U.), de 2016, para el desarrollo de proyectos del Programa de Integración Social y Territorial;
+d) La resolución exenta N° 466 (V. y U.), de fecha 14 de abril de 2021, que define un polígono ubicado en las comunas de Peñalolén, La Florida y Macul, de la Región Metropolitana, para la aplicación del Art. 7°, letra c), del DS N° 19 (V. y U.), de 2016, para el desarrollo de proyectos del Programa de Integración Social y Territorial;
+e) La resolución exenta N° 1.414 (V. y U.), de fecha 1 de septiembre de 2021 y su modificación, que define Zonas Centrales y Pericentrales para la aplicación de los incentivos establecidos en el Art. 7° letra c) del DS N° 19 (V. y U.), de 2016 y sus modificaciones;
+f) El DS N° 1 (V. y U.), de 2011, y sus modificaciones, que Reglamenta el Sistema Integrado de Subsidio Habitacional;
+g) La resolución exenta N° 4.832 (V. y U.), de fecha 14 de junio de 2012, publicada en el Diario Oficial de 18 de junio de 2012, y su modificación, que aprueba "Tabla de Espacios y Usos Mínimos para el Mobiliario del DS N° 1 e Itemizado Técnico para Proyectos del Título I del DS N° 1";
+h) La resolución exenta N° 6.625 (V. y U.), de fecha 13 de octubre de 2016, y sus modificaciones, que Aprueba Cuadro Normativo y Tabla de Espacios y Usos mínimos para el Mobiliario, para Proyectos del Programa Fondo Solidario de Elección de Vivienda;
+i) El decreto exento N° 37 (V. y U.), de 2019, publicado en el Diario Oficial del 25 de septiembre de 2019, que Aprueba y Declara Norma Oficial de la República de Chile la Norma Técnica NCH 3562, y
+Considerando:
+a) La necesidad de disponer e implementar durante el año 2022 un Llamado a Concurso en condiciones especiales para la presentación de proyectos habitacionales del Programa de Integración Social y Territorial, regulado por el DS N° 19 (V. y U.), de 2016, y sus modificaciones, con el objeto de contribuir a la disminución del déficit habitacional cuantitativo y generar oferta de vivienda para familias vulnerables y familias de sectores medios, en áreas donde habitualmente no existe atención del Programa;
+b) La necesidad de distribuir los recursos equitativamente, incentivando la generación de oferta en comunas donde exista mayor demanda habitacional;
+c) Que este Llamado a Concurso promueve la incorporación de familias en barrios con diversos valores de vivienda, favoreciendo la integración social en áreas urbanas con acceso a servicios, equipamiento e infraestructura de calidad;
+d) Los correos electrónicos de fecha 04 y 09 de febrero de 2022 que dan cuenta de la conformidad de los Jefes de División de Política Habitacional (S) y Jurídica (S), respectivamente, con el tenor del presente acto administrativo, por lo que dicto la siguiente
+Resolución:
