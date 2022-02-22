@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente deberá asumir sus funciones a partir de la fecha de constitución del Consejo Nacional de las Artes Escénicas, de conformidad a lo dispuesto en el artículo transitorio del decreto supremo N° 9, de 2021, de este Ministerio.
