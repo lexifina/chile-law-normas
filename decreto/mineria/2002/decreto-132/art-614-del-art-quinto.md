@@ -1,2 +1,1 @@
-Artículo 614
-Las chimeneas verticales que se desarrollen en forma manual, deberán tener como máximo cincuenta (50) metros de altura, salvo que el Servicio autorice una altura mayor, previa presentación de informe emitido por un profesional especialista. En cualquier caso, para quedar habilitadas deberán contar como mínimo con una cuerda de seguridad para facilitar el ascenso y descenso del personal, una cuerda para subir y bajar materiales, una escalera de acceso, un andamio de trabajo, y en todo momento se deberá usar cinturón de seguridad con línea de vida.
+Artículo 614.- Si se utilizan líneas de electrificación en minas rajo abierto, éstas deberán construirse considerando la relación de sus instalaciones con los equipos utilizados.
