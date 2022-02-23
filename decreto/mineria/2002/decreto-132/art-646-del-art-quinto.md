@@ -1,0 +1,1 @@
+Artículo 646.- La empresa o el productor minero deberá contar con un libro de "Tiros Quedados", el cual debe mantenerse actualizado, contener la presencia del tiro quedado y su eliminación. Este libro estará bajo la custodia de la empresa o el productor minero, debiendo dejarse también a disposición de los trabajadores involucrados en las operaciones respectivas y del Servicio.
