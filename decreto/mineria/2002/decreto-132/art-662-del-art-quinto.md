@@ -1,0 +1,1 @@
+Artículo 662.- Los trabajadores que operan en esta instalación deberán estar instruidos en la construcción de depósitos de estéril, ripios u otro material para realizar la operación de descarga, de acuerdo a un procedimiento establecido para tal efecto.

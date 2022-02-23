@@ -1,0 +1,1 @@
+Artículo 660.- Para la construcción de un depósito o pila de lixiviación se deberán implementar medidas y obras que permitan evitar infiltraciones al suelo y subsuelo, lo que deberá ser considerado en el proyecto respectivo.
