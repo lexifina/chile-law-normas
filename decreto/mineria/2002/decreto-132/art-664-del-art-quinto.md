@@ -1,0 +1,1 @@
+Artículo 664.- Todos los sistemas eléctricos deberán estar conectados a tierra. Los transformadores y distribuidores de energía, sean fijos o móviles, deberán ser de fácil acceso y estar resguardados de las operaciones inherentes al avance de la explotación.

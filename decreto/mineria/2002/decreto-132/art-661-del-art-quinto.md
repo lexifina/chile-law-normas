@@ -1,0 +1,1 @@
+Artículo 661.- En el borde del botadero de estéril debe construirse un cordón de seguridad, de una altura correspondiente a los dos tercios de la altura del neumático del equipo o vehículo de mayor tamaño que realiza la descarga. La plataforma de vaciado debe tener una pendiente positiva de un uno por ciento (1%).

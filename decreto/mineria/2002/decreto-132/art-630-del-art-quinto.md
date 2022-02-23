@@ -1,2 +1,1 @@
-Artículo 630
-Se prohíbe a los trabajadores, cuya labor se ejecuta cerca de maquinarias en movimiento y/o sistemas de transmisión descubiertos, el uso de elementos sueltos susceptibles de ser atrapados por las partes móviles.
+Artículo 630.- Todos los vehículos y equipos que se utilicen en la faena minera deberán ser mantenidos según el plan de mantenciones, en relación con sus funciones, componentes mecánicos y eléctricos, según los requerimientos del fabricante. Dichas mantenciones deberán ser registradas y mantenerse en el libro de faena.
