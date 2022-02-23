@@ -1,3 +1,2 @@
-Artículo 623
-Las chimeneas o piques usados para tránsito de personal deben ser debidamente habilitados para tal efecto con escaleras y plataformas de descanso.
-La distancia máxima entre canastillos o plataformas de descanso en el compartimento de escalas en piques verticales o de fuerte inclinación será de cinco (5) metros, y el piso de cada canastillo deberá estar entablado con madera de un grueso mínimo de cinco (5) centímetros o con otro material de resistencia equivalente o superior y colocarse alternadamente a lo largo del tramo total que cubre la escala.
+Artículo 623.- La construcción en superficie de edificios, talleres, plantas de beneficio u otras, deberá ser realizada a una distancia fuera del radio de afectación, subsidencia y explotación de acuerdo al proyecto minero aprobado.
+Toda obra o infraestructura de servicio y apoyo que se construya en los accesos a la mina o su cercanía deberá garantizar, en todo evento, que cualquier situación de emergencia que en ellas se produzca, como un incendio o explosión, no afectará la seguridad de las personas ubicadas en el interior de la mina.

@@ -1,2 +1,1 @@
-Artículo 617
-Para el destranque de chimeneas se prohíbe el ingreso de personas por la parte inferior de ellas. La colocación del explosivo se debe hacer de tal forma de no exponer al personal a riesgos innecesarios, extremándose las medidas de seguridad.
+Artículo 617.- Toda excavación minera, tales como piques de traspaso, caserones abiertos, labores antiguas o desconocidas, deben contemplar los sistemas de señalización y protección como barreras duras (muros, camellones, pretiles, pircado) para evitar la caída de personas, objetos o materiales hacia los niveles inferiores.
