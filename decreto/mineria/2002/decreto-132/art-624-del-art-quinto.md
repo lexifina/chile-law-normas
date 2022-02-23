@@ -1,7 +1,3 @@
-Artículo 624
-La Empresa Minera deberá velar permanentemente por la seguridad de las personas, equipos e instalaciones, para lo cual será su obligación:
-a) Contar con asesoría, a lo menos, una vez cada seis meses, prestada por un Experto en Prevención de Riesgos de Categoría C, a lo menos, quien deberá emitir un informe técnico y entregarlo al Responsable de la Faena.
-b) Capacitar, o dar las facilidades necesarias a sus trabajadores para que se capaciten sobre el método y procedimientos de operación para ejecutar correctamente su trabajo.
-c) Proporcionar a sus trabajadores, en forma gratuita, elementos de protección personal certificados y adecuados a la función que desempeñen.
-d) Implementar protecciones de seguridad debidamente identificadas en instalaciones y equipos, de tal manera que impidan el acceso de los trabajadores a lugares peligrosos.
-e) Disponer de medios expeditos y seguros, para el acceso y salida del personal hacia y desde cualquier parte de la faena minera. Para facilitar la circulación, los caminos, senderos y labores deberán mantenerse en buenas condiciones y debidamente señalizados.
+Artículo 624.- Las chimeneas o piques usados para tránsito de personal deben ser debidamente habilitados para tal efecto con escalas y plataformas de descanso.
+La distancia máxima entre plataformas de descanso en el compartimento de escalas en piques verticales o de fuerte inclinación mayor a 75°, será de cinco metros, y el piso de cada plataforma deberá estar entablado con madera de un grueso mínimo de cinco centímetros o dos pulgadas, o con otro material de resistencia equivalente o superior e instalarse alternadamente a lo largo del tramo total que cubre la escala.
+Para empresas o productores mineros con una producción menor o igual a 500 toneladas mensuales de mineral, las chimeneas o piques usados para tránsito de personal deben ser debidamente habilitados con los accesorios necesarios para permitir una evacuación segura, tales como patas mineras, cuerdas, escaleras, arnés de seguridad con cuerdas de vida, entre otros.

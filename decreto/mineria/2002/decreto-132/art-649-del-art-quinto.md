@@ -1,0 +1,1 @@
+Artículo 649.- Antes de realizar una tronadura, el personal a cargo deberá aislar el área a tronar, desde el momento en que se inicien los preparativos de carguío. Sólo se permitirá en el área aislada al personal autorizado e involucrado en la manipulación del explosivo.

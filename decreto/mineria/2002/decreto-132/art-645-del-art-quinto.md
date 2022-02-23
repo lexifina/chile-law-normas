@@ -1,0 +1,1 @@
+Artículo 645.- Se deberá suspender cualquier operación que implique el manejo de explosivos ante la presencia o proximidad de tormentas eléctricas, nevazones, ventiscas y vientos fuertes. De esta circunstancia se deberá dejar registro en el libro de faena.

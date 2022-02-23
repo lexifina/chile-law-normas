@@ -1,0 +1,1 @@
+Artículo 644.- La empresa o el productor minero debe tener a disposición del Servicio y sus inspectores las licencias de manipulador de explosivo de sus trabajadores, guías de despacho, facturas de compras de explosivo de un lugar autorizado y el procedimiento de manipulación, transporte y almacenamiento de explosivos.

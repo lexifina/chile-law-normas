@@ -1,2 +1,1 @@
-Artículo 633
-Las sanciones que corresponda aplicar a las contravenciones a las disposiciones del presente Título y a las resoluciones que para su cumplimiento se dicten, se regirán por lo dispuesto en el Título XIII de este Reglamento.
+Artículo 633.- Las personas y equipos que trabajen o transiten en las labores deberán hacerlo provistas de distintivos reflectantes de alta visibilidad dispuestos de tal forma que puedan ser fácilmente identificados. Ninguna persona podrá ingresar al interior de la mina, sin contar con un sistema de iluminación personal, sin perjuicio de los demás elementos de protección personal que corresponde a acuerdo al artículo 609, letra d) de este Reglamento.
