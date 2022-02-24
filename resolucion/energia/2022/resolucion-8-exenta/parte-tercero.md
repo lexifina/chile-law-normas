@@ -1,0 +1,1 @@
+Tercero: El Ministerio de Energía creará una Comisión Asesora para asesorarlo en los procesos de actualización de la Estrategia. La Comisión será convocada cada 5 años con el objeto de realizar la revisión quinquenal de la estrategia.

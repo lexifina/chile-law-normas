@@ -1,0 +1,1 @@
+Primero: Apruébase la Estrategia Nacional de Electromovilidad, de fecha 18 de enero de 2022, adjunta a la presente resolución, que se entiende formar parte integrante de la misma para todos los efectos legales y cuyo texto íntegro se encuentra a disposición de la ciudadanía en el sitio web institucional del Ministerio de Energía.
