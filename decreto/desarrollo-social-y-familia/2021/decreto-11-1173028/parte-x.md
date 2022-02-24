@@ -1,0 +1,4 @@
+1° Nómbrase, a contar del 3 de septiembre de 2021, y por un período de cinco años, a doña María José Castro Rojas, RUN Nº 11.888.129-K, en el cargo de Directora Nacional del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia, en calidad de titular, grado 1C de la Escala Única de Remuneraciones de dicha repartición.
+2° Por razones de buen servicio, el nombramiento de doña María José Castro Rojas producirá sus efectos a contar desde la fecha antes señalada sin esperar la total tramitación del presente acto administrativo.
+3° Doña María José Castro Rojas tendrá derecho a percibir una asignación de alta dirección pública ascendente al 90%.
+4° El gasto que demande el presente decreto de nombramiento se imputará a la Partida 21-11-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia.
