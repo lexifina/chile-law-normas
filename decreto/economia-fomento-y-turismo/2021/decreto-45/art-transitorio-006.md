@@ -1,0 +1,1 @@
+Artículo 6º transitorio. La frecuencia de muestreo y de entrega de información al Servicio por parte de los/as acuicultores/as de pequeña escala, a que se refiere el artículo 30, no podrá ser mayor a la establecida en los programas sanitarios generales y específicos vigentes a la fecha de publicación del presente reglamento en el Diario Oficial.

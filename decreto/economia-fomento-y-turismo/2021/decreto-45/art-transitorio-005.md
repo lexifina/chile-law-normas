@@ -1,0 +1,1 @@
+Artículo 5º transitorio. En el plazo de un año contado desde la fecha de publicación del presente reglamento en el Diario Oficial, el Servicio deberá dictar la resolución que establece el Manual de Buenas Prácticas a que se refiere el artículo 30.
