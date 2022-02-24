@@ -1,0 +1,1 @@
+Artículo segundo: Renuévanse, por el mismo período, las designaciones de los Jefes de la Defensa Nacional en las zonas señaladas en el artículo anterior, a los miembros de las Fuerzas Armadas individualizados en el decreto supremo N° 18, de 2022, del Ministerio del Interior y Seguridad Pública.
