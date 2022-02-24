@@ -1,0 +1,1 @@
+Artículo 3º transitorio. En el plazo de un año contado desde la publicación del presente reglamento en el Diario Oficial, el Servicio deberá dictar la resolución que establece el listado de acciones mínimas inmediatas que deberán ser ejecutadas por los/as acuicultores/as de pequeña escala en caso de ocurrir una contingencia.
