@@ -1,6 +1,6 @@
 # Resolución 1676 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: APRUÉBASE LA NÓMINA DE BENEFICIARIOS SELECCIONADOS DEL LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, A FAMILIAS QUE FORMEN PARTE DEL REGISTRO DE RESIDENTES DE POLÍGONOS DEL PROGRAMA DE REGENERACIÓN DE CONJUNTOS HABITACIONALES DE VIVIENDA SOCIAL, PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDA CONSTRUIDA O PARA LA ASOCIACIÓN O ADSCRIPCIÓN A UNA VIVIENDA DE LA NÓMINA DE OFERTA, DE LA REGIÓN METROPOLITANA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1171053&idVersion=2022-01-07>
-- Date: 2022-01-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de enero de 2022 (2022-01-07); publicada en el Diario Oficial el 7 de enero de 2022, promulgada el 31 de diciembre de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1171053&idVersion=2022-02-25>
+- Date: 2022-02-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de febrero de 2022 (2022-02-25))
 - Text layer: html
 - Units: full text (no article headings found)
