@@ -1,0 +1,2 @@
+1° Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Ejecutivo/a del Instituto Nacional de Hidráulica, grado N° 2 EUS, cargo de exclusiva confianza, de la Planta de personal del Instituto Nacional de Hidráulica, que corresponde al primer nivel jerárquico.
+2° Establézcase, que la provisión del cargo antes mencionado, deberá realizarse mediante un Concurso Público, de conformidad a lo establecido en el artículo quincuagésimo primero de la ley N° 19.882.
