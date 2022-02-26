@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto el decreto supremo Nº 393, del año 2001, del Ministerio de Economía, Fomento y Turismo , que establece el Reglamento Especial de Calificaciones del Personal del Servicio Nacional de Pesca y Acuicultura, sin perjuicio de lo dispuesto en los artículos transitorios.
