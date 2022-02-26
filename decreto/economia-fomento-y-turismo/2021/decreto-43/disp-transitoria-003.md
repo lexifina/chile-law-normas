@@ -1,0 +1,2 @@
+Artículo tercero transitorio. Vigencia. El Reglamento Especial de Calificaciones del Personal del Servicio Nacional de Pesca y Acuicultura que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período de calificación que se inicie con posterioridad a la fecha de su publicación en el Diario Oficial.
+Los procesos de calificación que se encuentren en curso a la fecha de publicación del presente decreto en el Diario Oficial, se regirán por el decreto supremo Nº 393, del año 2001, del Ministerio de Economía, Fomento y Turismo, hasta su total término.
