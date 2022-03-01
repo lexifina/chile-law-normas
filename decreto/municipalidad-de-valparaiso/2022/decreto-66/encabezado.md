@@ -1,0 +1,9 @@
+OTORGA PLAZO PARA EFECTUAR LIMPIEZA E HIGIENE Y LAS ACCIONES REQUERIDAS EN PROPIEDAD QUE SEÑALA
+Núm. 66.- Valparaíso, 7 de enero de 2022.
+Visto:
+El Memo Nº 1429, de 29 de diciembre de 2021 y el informe de 28 de diciembre de 2021, ambos del Departamento de Fiscalización Comunal; la Ley General de Urbanismo y Construcciones y su Ordenanza General; la Ley Nº 18.695, Orgánica Constitucional de Municipalidades; el decreto alcaldicio Nº 1.692, de 5 de julio de 2021, en mi calidad de Alcalde de Valparaíso, y
+Considerando:
+1.- Que el Departamento de Inspectoría Urbana efectuó inspección en propiedad sin edificación en estado de abandono ubicada en calle Cajilla Nº 709 - 721, Cerro Cordillera de esta comuna, Rol de avalúo 2043-3, registrada a nombre de Gabriel Enrique Suárez González y otros, cuyo domicilio se desconoce.
+2.- Que dicho inmueble actualmente se encuentra en evidente estado de abandono, parcialmente abierto, falta de higiene por acumulación residuos, en el que se han albergado antisociales, lo que implica un riesgo para la salud y la seguridad de los vecinos.
+3.- Que, de conformidad con lo dispuesto por la Ordenanza General de Urbanismo y Construcciones en su artículo 2.5.1., los sitios eriazos y las propiedades abandonadas con y sin edificación, ubicados en áreas urbanas, deberán tener cierros levantados en su frente hacia el espacio público, siendo responsabilidad de los propietarios mantenerlos en buen estado; facultando al Alcalde para que, previa notificación a los propietarios, señale las mejoras o reparaciones que deban ejecutarse en dichas propiedades, relativas a cierro, higiene y mantención, otorgando un plazo prudencial para ello. Vencido el plazo sin que hubieren realizado las obras ordenadas, el Alcalde, mediante decreto alcaldicio fundado, podrá declararla como "propiedad abandonada".
+Decreto:
