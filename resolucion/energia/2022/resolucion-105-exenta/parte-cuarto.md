@@ -1,0 +1,1 @@
+Artículo cuarto: Comunícanse nuevos valores del CFLD 2 producto de la indexación de los valores base, establecidos en el artículo segundo de la presente resolución, para el SEN y SSMM, por los siguientes:
