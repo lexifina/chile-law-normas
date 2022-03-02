@@ -1,0 +1,1 @@
+Artículo quinto. La Secretaría Regional Ministerial de Educación o el Servicio Local de Educación Pública competente, deberán arbitrar las medidas necesarias para que, llevándose a cabo la reunión o actividad de la que trata el artículo 2°, se cumpla con el total de las horas lectivas establecidas en el plan de estudios respectivo.
