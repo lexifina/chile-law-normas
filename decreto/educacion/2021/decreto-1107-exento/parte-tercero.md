@@ -1,0 +1,8 @@
+Artículo tercero. El microcentro estará compuesto por docentes de escuelas uni, bi y tridocentes, próximas o cercanas geográficamente y liderado por un coordinador, quien será elegido por los mismos docentes y los representará. La elección del coordinador del microcentro será informada tanto a la Secretaría Regional Ministerial de Educación como al Servicio de Educación Pública, respectivo.
+Las funciones del coordinador del microcentro serán:
+1. Convocar a los docentes integrantes del microcentro a reunión;
+2. Apoyar otras instancias de acción formativa entre las distintas escuelas y el Ministerio de Educación y/o el Servicio Local de Educación Pública en su caso;
+3. Planificar con los docentes de las escuelas que forman parte del microcentro, las reuniones, de acuerdo con su contexto y necesidades;
+4. Contactarse permanentemente con el coordinador regional de la respectiva Secretaría Regional Ministerial, la supervisión del respectivo Departamento Provincial de Educación y/o con el Servicio Local de Educación Pública competente, para estar al tanto de los requerimientos administrativos, distribución de material, detección de necesidades de los establecimientos, estudiantes y docentes.
+En cada reunión se levantará un acta del trabajo realizado, que contenga el registro de los asistentes, horario de inicio, horario de término, temas tratados, actualización de información de los integrantes, acuerdos tomados en la reunión y formas de difusión de los mismos.
+Cada año, al inicio del periodo escolar, el microcentro deberá presentar al Departamento Provincial de Educación o al Servicio Local de Educación Pública, la programación anual de las reuniones, especificando modalidad, objetivos del trabajo a desarrollar y objetivos para cada una de ellas.
