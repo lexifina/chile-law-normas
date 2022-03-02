@@ -1,0 +1,1 @@
+Artículo transitorio: La presente normativa entrará en vigencia al inicio del año escolar 2022. No obstante, los microcentros que se encuentren en funcionamiento deberán ir adaptando sus reuniones a las normas establecidas en este decreto a partir de su publicación.
