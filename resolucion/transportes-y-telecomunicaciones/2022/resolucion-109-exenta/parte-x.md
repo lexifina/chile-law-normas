@@ -1,0 +1,2 @@
+1. Suspéndase el plazo de 18 meses establecido en el procedimiento de reemplazo de los vehículos tipo taxi regulado en el artículo 73 bis , del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones , mientras se mantenga vigente el estado de alerta sanitaria en el territorio nacional.
+2. Atendido lo dispuesto en el artículo 52, de la ley N° 19.880, la presente resolución surtirá sus efectos a contar de la fecha de la declaración del estado de alerta sanitaria.
