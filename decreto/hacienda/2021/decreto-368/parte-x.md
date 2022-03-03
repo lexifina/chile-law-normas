@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 9 de febrero de 2021 y por el plazo de cinco años, a don Francisco Javier Alsina Urzúa, RUT Nº 5.136.174-1, como juez integrante del Tribunal de Contratación Pública, en conformidad a lo establecido en el artículo 22 de la ley Nº 19.886 , en calidad de titular.
+2. Determínase que, por razones de buen servicio, el señor Alsina Urzúa asumirá sus funciones a contar de la fecha precedentemente señalada, sin esperar la total tramitación del presente acto administrativo.
+3. Impútese el gasto correspondiente a la Partida 08, Capítulo 07, Programa 01, Subtítulo 24, Ítem 03, Asignación 032 "Tribunal de Compras Públicas", de la Dirección de Compras y Contratación Pública.
