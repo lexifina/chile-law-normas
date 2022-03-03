@@ -1,0 +1,2 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos N° 22, de fecha 25 de febrero de 2022, establece procedimiento para solicitar la devolución o imputación del IVA, intereses, reajustes o multas pagados en exceso por contribuyentes extranjeros sujetos al régimen de tributación simplificada del párrafo 7° bis de la Ley sobre Impuestos a las Ventas y Servicios.
+El texto íntegro de este documento está publicado en "www.sii.cl".-
