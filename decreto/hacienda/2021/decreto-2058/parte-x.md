@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 15 de noviembre de 2021, al Sr. Miguel Andrés Zamora Rendich, RUT Nº 13.066.099-1, en el cargo de Defensor Nacional del Contribuyente, de la Planta de Directivos, grado 1º de la EF de la Defensoría del Contribuyente.
+2. Determínase que, por razones impostergables de buen servicio, el Sr. Zamora Rendich asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
