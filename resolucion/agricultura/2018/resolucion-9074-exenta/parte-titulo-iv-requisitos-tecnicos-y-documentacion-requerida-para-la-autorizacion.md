@@ -14,7 +14,7 @@ c. es un mutante espontáneo o inducido.
 d. se ha modificado genéticamente mediante alguna técnica, indicándola, y señalar las diferencias conocidas entre el microorganismo modificado y el microorganismo silvestre parental. Los microorganismos modificados genéticamente deberán presentar además la información señalada en el numeral 10.9 de esta resolución.
 Para la descripción Taxonómica deberá utilizarse la nomenclatura de organismos internacionales reconocidos, como la Unión Internacional de Sociedades Microbiológicas (IUMS); y aplicar metodologías aceptadas a nivel internacional, como la serie OPPTS 885 de EPA.
 10.1.2.2 Metodología de identificación y caracterización del microorganismo.
-Señalar la metodología y criterios utilizados para la identificación, reconocidos a nivel científico internacional (como morfología, bioquímica, serología, identificación molecular, etc.). Las técnicas y procedimientos empleados deben permitir la caracterización precisa del microorganismo.
+Señalar la metodología y criterios utilizados para la identificación del microorganismo, la que podrá corresponder a metodologías reconocidas por el Servicio, o bien, a una reconocida a nivel científico internacional (como morfología, bioquímica, serología, identificación molecular, etc.). Las técnicas y procedimientos empleados deben permitir la caracterización precisa del microorganismo.
 10.1.2.3 Nombres comunes.
 10.1.2.4 Antecedentes de la colección con reconocimiento mundial en la cual el microorganismo se encuentra depositado, incluyendo el número de código de aislamiento.
 10.1.2.5 Proximidad taxonómica con patógenos conocidos para los seres humanos, animales o vegetales.
@@ -55,7 +55,8 @@ Cuando corresponda, describir las estrategias de manejo adecuadas.
 . Identificación del microorganismo al nivel establecido de especificidad (subespecie, biotipo, strain, cepa, etc.).
 . Determinación del contenido del microorganismo en el material producido para ser utilizado en la fabricación de productos formulados.
 . Determinación de microorganismos contaminantes o impurezas relevantes, cuando corresponda.
-En el caso que las metodologías analíticas utilizadas no se encuentren reconocidas internacionalmente, se deberá acompañar, además, su descripción y las validaciones de laboratorio correspondientes.
+Los métodos analíticos utilizados para estos efectos pueden corresponder a los oficialmente reconocidos por el Servicio a través de resolución, o bien, a metodologías reconocidas internacionalmente. Para ambos casos no será necesario presentar la descripción y validación de los métodos.
+En el caso de utilizar metodologías distintas a las señaladas en el inciso anterior, se deberá acompañar, además, su descripción y las validaciones de laboratorio correspondientes.
 10.3.2. Métodos de análisis para residuos. Indicar los métodos de detección y cuantificación, adjuntando su descripción, de los microorganismos activos y los metabolitos relevantes (especialmente toxinas), en el interior o en la superficie de las plantas cultivadas, en alimentos y piensos, en tejidos y líquidos corporales animales y humanos, en el suelo, en el agua y en el aire, cuando corresponda.
 10.4. Residuos en productos tratados. Señalar la posible persistencia del microorganismo o de sus metabolitos relevantes (principalmente las toxinas) en el interior o la superficie de los cultivos, piensos o alimentos, en las condiciones ambientales habituales del uso previsto.
 10.5. Información con respecto a la seguridad. Respaldada con HDS emitida por el productor del microorganismo y/o subproductos metabólicos o bien una declaración en original de éste, donde se incluyan todas las recomendaciones para el plaguicida.
@@ -64,7 +65,7 @@ En el caso que las metodologías analíticas utilizadas no se encuentren reconoc
 10.5.3. Información sobre equipos de protección personal (respiratoria, cutánea, ocular). Concentración máxima permisible, si corresponde.
 10.5.4. Información sobre métodos para la disposición final de los residuos (microorganismos), envases, embalajes, materiales contaminados.
 10.6. Efectos sobre la salud humana.
-Los documentos que respalden este punto, podrán ser estudios generados por o para el productor del microorganismo y/o subproductos metabólicos que va a ser evaluado, desarrollados según directrices o protocolos internacionalmente reconocidos, documentos de organismos gubernamentales extranjeros o artículos de fuentes científicas indexadas que permitan evaluar los posibles efectos adversos sobre mamíferos e indirectamente en la salud humana.
+Los documentos que respalden este punto, podrán ser estudios generados por o para el productor del microorganismo y/o subproductos metabólicos que va a ser evaluado, de acuerdo a los protocolos oficialmente reconocidos por el Servicio a través de resolución u otros desarrollados a través metodologías y directrices internacionalmente reconocidas, o bien, documentos de organismos gubernamentales extranjeros o artículos de fuentes científicas indexadas que permitan evaluar los posibles efectos adversos sobre mamíferos e indirectamente en la salud humana.
 Proveer información sobre la capacidad conocida del microorganismo respecto a:
 10.6.1. Toxicidad, patogenicidad e infecciosidad agudas.
 10.6.1.1. Toxicidad, patogenicidad e infecciosidad agudas por vía oral.
@@ -92,7 +93,7 @@ Se requerirá de información en detalle cuando existan metabolitos relevantes (
 10.7.2. Agua.
 10.7.3. Aire.
 10.8. Efectos en los organismos no objetivo.
-Los documentos que respalden este punto podrán ser estudios generados por o para el productor del microorganismo y/o subproductos metabólicos que va a ser evaluado, desarrollados según directrices o protocolos internacionalmente reconocidos, documentos de organismos gubernamentales extranjeros o artículos de fuentes científicas indexadas, que permitan evaluar los efectos adversos sobre organismos no objetivos en ambiente acuático y terrestre.
+Los documentos que respalden este punto podrán ser estudios generados por o para el productor del microorganismo y/o subproductos metabólicos que va a ser evaluado de acuerdo a los protocolos oficialmente reconocidos por el Servicio a través de resolución u otros desarrollados a través metodologías y directrices internacionalmente reconocidas, o bien, documentos de organismos gubernamentales extranjeros o artículos de fuentes científicas indexadas, que permitan evaluar los efectos adversos sobre organismos no objetivos en ambiente acuático y terrestre.
 Si el microorganismo no provoca efectos tóxicos o no es patógeno o infeccioso respecto a los vertebrados o los vegetales, solo será necesario indicar la reacción con los organismos no objetivo de mayor sensibilidad en cada ámbito.
 La selección de organismos no objetivo representativos deberá fundarse en la identidad del microorganismo en cuanto a especificidad de hospedantes, modo de acción, su ecología, y en base a estos datos determinar la probabilidad que otros organismos distintos al objetivo se vean expuestos al plaguicida.
 Se requerirá de información en detalle cuando existan metabolitos relevantes (especialmente toxinas), que puedan constituir un riesgo importante para organismos no objetivo y cuando sus efectos no puedan evaluarse a partir de la información disponible correspondiente al microorganismo.
@@ -138,7 +139,8 @@ Indicar el contenido del o de los microorganismos en el producto formulado y con
 11.2.3.4 Identificación y cuantificación de las impurezas químicas relevantes, toxinas y metabolitos relevantes, si corresponde.
 11.2.3.5 Determinar estabilidad en almacén y la vida útil del producto.
 11.2.3.6 Determinar y cuantificar los residuos, si corresponde.
-En el caso que las metodologías analíticas utilizadas no se encuentren reconocidas internacionalmente, se deberá acompañar, además, su descripción y las validaciones de laboratorio correspondientes.
+Los métodos analíticos utilizados para estos efectos pueden corresponder a los oficialmente reconocidos por el Servicio a través de resolución, o bien, a metodologías reconocidas internacionalmente. Para ambos casos no será necesario presentar la descripción y validación de los métodos.
+En el caso de utilizar metodologías distintas a las señaladas en el inciso anterior, se deberá acompañar, además, su descripción y las validaciones de laboratorio correspondientes.
 11.2.4 Coformulantes.
 11.2.4.1 Identificación de los otros componentes de la formulación señalando, cuando corresponda, nombre común, nombre químico UIQPA y CAS, número CAS y CE, cuando existan, o cuando sea una mezcla indicar la identidad de los componentes, y nombre comercial, adjuntando como respaldo la HDS del proveedor del coformulante.
 11.2.4.2 Contenido.
@@ -175,7 +177,7 @@ Para la determinación utilizar metodología de la Unión Europea, OCDE, OCSPP d
 11.4.1.9 Compatibilidad / Incompatibilidad con otras sustancias químicas o biológicas
 11.4.10 Otras propiedades para formulaciones específicas.
 11.5. Datos sobre la aplicación.
-Este punto deberá venir respaldado por los resultados de los ensayos de eficacia oficiales en original y firmados por el investigador, efectuados mediante protocolos universalmente aceptados en que se demuestre la eficacia del plaguicida, cuya autorización se solicita, para los fines a los cuales se recomienda. Indicando el número de la muestra, fecha y número de resolución que autorizó el ingreso de la muestra experimental o bien por la certificación de eficacia en original.
+Este punto deberá venir respaldado por los resultados de los ensayos de eficacia oficiales en original y firmados por el investigador, efectuados mediante protocolos de eficacia realizados de acuerdo a metodologías validadas por el Servicio a través de resolución, o bien, de acuerdo a protocolos universalmente aceptados en que se demuestre la eficacia del plaguicida para los fines a los cuales se recomienda, bajo los criterios establecidos por el SAG. Se debe complementar el análisis estadístico, con el cálculo del porcentaje de eficacia, presentando la fórmula correspondiente, considerando los valores de eficacia establecidos por la FAO. Se debe indicar el número de la muestra, fecha y número de resolución que autorizó el ingreso de la muestra experimental, o bien, por la certificación de eficacia en original.
 11.5.1. Ámbito de aplicación.
 11.5.2. Efectos sobre las plagas.
 Indicar las formas posibles de actividad microbiológica del producto (antibiosis, parasitismo, patogenicidad, colonización de sitios específicos, competencia, etc.).
@@ -207,7 +209,7 @@ f. Procedimientos para la descontaminación y destrucción de los envases.
 11.8 Datos sobre residualidad.
 Informar sobre datos de residuos del producto formulado o de sus toxinas asociadas, que puedan aparecer en cultivos que sirvan para la alimentación humana y de animales, salvo cuando sea posible prever el comportamiento del producto formulado a partir de los datos disponibles sobre el microorganismo.
 11.9 Efectos sobre la salud humana.
-Proveer estudios referidos a aspectos toxicológicos del producto formulado, con el objeto de evaluar los posibles efectos adversos. Estos estudios deberán ser generados por o para el productor del producto formulado que va a ser evaluado, desarrollados según directrices o protocolos internacionalmente reconocidos.
+Proveer estudios referidos a aspectos toxicológicos del producto formulado, con el objeto de evaluar los posibles efectos adversos. Estos estudios deberán ser generados por o para el productor del producto formulado que va a ser evaluado, de acuerdo a los protocolos oficialmente reconocidos por el Servicio a través de resolución u otros desarrollados a través metodologías y directrices internacionalmente reconocidas.
 En caso contrario, podrá presentar un informe técnico que proporcione un análisis del comportamiento del producto formulado a partir de los estudios o datos disponibles del microorganismo conjuntamente con la información de los efectos de los coformulantes. Dicho informe técnico, deberá ser emitido por un profesional con competencia en el área.
 11.9.1. Toxicidad aguda para mamíferos
 11.9.1.1 Oral (DL50 oral aguda, ratas, producto formulado).
@@ -228,7 +230,7 @@ En caso contrario, podrá presentar un informe técnico que proporcione un anál
 11.9.4.2 Observación directa de casos clínicos y accidentales.
 El Servicio podrá requerir información adicional cuando existan metabolitos relevantes (especialmente toxinas), que puedan constituir un riesgo importante para la salud y cuando sus efectos no puedan evaluarse a partir de la información disponible correspondiente al microorganismo.
 11.10. Efectos en los organismos no objetivo.
-Proveer estudios referidos a los efectos sobre organismos no objetivos del producto formulado, con el objeto de evaluar los posibles efectos adversos. Estos estudios deberán ser generados por o para el productor del producto formulado que va a ser evaluado, desarrollados según directrices o protocolos internacionalmente reconocidos.
+Proveer estudios referidos a los efectos sobre organismos no objetivos del producto formulado, con el objeto de evaluar los posibles efectos adversos. Estos estudios deberán ser generados por o para el productor del producto formulado que va a ser evaluado, de acuerdo a los protocolos y directrices oficialmente reconocidos por el Servicio a través de resolución u otros desarrollados a través metodologías y directrices internacionalmente reconocidas.
 En caso contrario, podrá presentar un informe técnico que proporcione un análisis del comportamiento del producto formulado a partir de los estudios o datos disponibles del microorganismo conjuntamente con la información de los efectos de los coformulantes. Dicho informe técnico, deberá ser emitido por un profesional con competencia en el área.
 Si el microorganismo no provoca efectos tóxicos o no es patógeno o infeccioso respecto a los vertebrados, solo será necesario indicar la reacción con los organismos no objetivo de mayor sensibilidad.
 La selección de organismos no objetivo representativos deberá fundarse en la identidad del microorganismo en cuanto a especificidad de hospedantes, modo de acción, su ecología, y en base a estos datos determinar la probabilidad que otros organismos distintos al objetivo se vean expuestos al plaguicida.
