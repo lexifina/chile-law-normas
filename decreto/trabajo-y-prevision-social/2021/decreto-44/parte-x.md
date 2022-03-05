@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1 de septiembre de 2021, la renuncia voluntaria presentada por doña María Violeta Silva Cajas, cédula nacional de identidad Nº 10.397.623-5, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Valparaíso, grado 4 de la EUS, de la planta de directivos de la Subsecretaría del Trabajo.
+2º Déjase establecido que doña María Violeta Silva Cajas no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
