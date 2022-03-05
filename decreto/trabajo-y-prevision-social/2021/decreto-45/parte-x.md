@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 23 de agosto de 2021, la renuncia voluntaria presentada por don Hugo Ortiz de Filippi, cédula nacional de identidad Nº 3.685.751-K, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Ríos, grado 5 de la EUS, de la planta de directivos de la Subsecretaria del Trabajo.
+2º Déjase establecido que don Hugo Ortiz de Filippi no se encuentra sometido a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
