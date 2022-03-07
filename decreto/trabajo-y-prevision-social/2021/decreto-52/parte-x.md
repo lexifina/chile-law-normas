@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 1 de octubre de 2021, y por el periodo de 3 años a doña María Soledad Ramírez Herrera, Cédula Nacional de Identidad N° 10.503.152-1, en calidad de Titular, Grado 1° E.F., Planta Directiva Primer Nivel Jerárquico de la Superintendencia de Seguridad Social.
+2.- Doña María Soledad Ramírez Herrera, tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la ley N° 19.882, de 2003, que asciende a un 1%, según consta en decreto 1.332, de fecha 20 de agosto de 2014, del Ministerio de Hacienda.
+3.- Por razones impostergables de buen servicio, la señora María Soledad Ramírez Herrera, deberá asumir a sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
