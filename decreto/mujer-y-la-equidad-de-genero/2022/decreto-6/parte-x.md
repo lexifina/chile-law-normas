@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Daisy Carrera Ocaranza, cédula de identidad Nº 13.759.880-9, al cargo Directivo, Titular, grado 5º de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Magallanes y de la Antártica Chilena, a contar del día 1º de febrero de 2022.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
