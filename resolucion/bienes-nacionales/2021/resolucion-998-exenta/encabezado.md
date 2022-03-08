@@ -1,0 +1,9 @@
+APRUEBA PLAN NACIONAL DE FOMENTO A LA PRODUCCIÓN DE HIDRÓGENO VERDE EN TERRITORIO FISCAL
+Núm. 998 exenta.- Santiago, 23 de noviembre de 2021.
+Vistos:
+Estos antecedentes; el DFL Nº 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado; las atribuciones que el decreto ley Nº 1.939 de 1977 confiere al Ministerio de Bienes Nacionales para la adquisición, administración y disposición de los bienes del Estado; las disposiciones contenidas en el decreto ley Nº 3.274 de 1980, que fija la Ley Orgánica del Ministerio de Bienes Nacionales; la facultad contemplada en el artículo 6º , letra c), del decreto supremo Nº 386 de 1981 , Reglamento Orgánico del Ministerio de Bienes Nacionales; lo dispuesto en las resoluciones Nº 7, de 2019, y Nº 16, de 2020, de la Contraloría General de la República.
+Considerando:
+Que, uno de los elementos destacados en la Política Energética Nacional 2050 (PEN 2050) ha sido la utilización del Hidrógeno y sus derivados como medida clave para la reducción o mitigación de las emisiones de gases de efecto invernadero, acción necesaria para combatir los efectos del cambio climático en el planeta.
+Que, durante el último año el Estado de Chile ha venido promoviendo la industria del Hidrógeno Verde (H2V) a través de la Mesa Técnica en la que participan el Ministerio de Energía, la Corporación de Fomento a la Producción (Corfo) y el Ministerio de Bienes Nacionales.
+Que, considerando la relevancia de esta materia, se ha diseñado un Plan Nacional de Fomento a la Producción de Hidrógeno Verde en territorio fiscal, de modo de establecer los lineamientos que constituyan un marco referencial para la toma de decisiones en materia de administración del patrimonio fiscal para el desarrollo de este medio de producción de energía.
+Resuelvo:
