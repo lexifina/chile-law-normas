@@ -1,0 +1,6 @@
+# Resolución 343 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.935 EXENTA (V. Y U.), DE 2021, Y APRUEBA PROYECTO SELECCIONADO SEGÚN LO DISPUESTO EN LA RESOLUCIÓN N° 1.935 EXENTA (V. Y U.), DE 2021, QUE LLAMA A LOS SERVICIOS DE VIVIENDA Y URBANIZACIÓN A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.) , DE 2011, CONFORME A LA LETRA I) DE LA GLOSA 03 DE VIVIENDA ASOCIADA AL SUBTÍTULO 33, ÍTEM 01, DE LA LEY DE PRESUPUESTOS DEL SECTOR PÚBLICO DEL AÑO 2021, PARA LA CONSTRUCCIÓN DE VIVIENDAS PARA EL ARRIENDO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1173477&idVersion=2022-03-09>
+- Date: 2022-03-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de marzo de 2022 (2022-03-09); publicada en el Diario Oficial el 9 de marzo de 2022, promulgada el 3 de marzo de 2022)
+- Text layer: html
+- Units: full text (no article headings found)
