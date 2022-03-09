@@ -1,0 +1,3 @@
+1) Modifícase la resolución exenta Nº 860 (V. y U.) de 2021, en el sentido de reemplazar el Resuelvo 14), por lo siguiente:
+"Las 434.760 Unidades de Fomento, que se comprometen a través de los subsidios otorgados por medio del llamado a que se refiere la presente resolución exenta, serán imputados a los recursos autorizados a la Región de Aysén del General Carlos Ibáñez del Campo para el Programa de Protección del Patrimonio Familiar, de las cuales 250.000 UF corresponden al año 2021 y 184.760 UF, al año 2022.".
+2) Establécese que la resolución exenta Nº 860 (V. y U.), del año 2021, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
