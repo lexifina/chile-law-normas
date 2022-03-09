@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo de Contribución Voluntaria entre el Gobierno de la República de Chile y las Naciones Unidas en Apoyo al Fondo Fiduciario del Foro de Cooperación América Latina-Asia del Este, suscrito con fechas 17 y 28 de octubre y 6 de noviembre de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
