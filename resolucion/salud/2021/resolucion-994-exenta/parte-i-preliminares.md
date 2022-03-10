@@ -12,7 +12,7 @@ a. Aforo total definido: Es aquella capacidad máxima determinada para un lugar,
 b. Espacio abierto o aire libre: aquel que no tiene techo o aquel que, teniendo techo, cuenta con más del 50% de su perímetro sin muros. No se considerará techo aquella estructura que permita la circulación de aire a través de ella.
 c. Espacio cerrado: aquel que tiene techo y más del 50% de su perímetro con muros.
 d. Actividades sin interacción entre asistentes: Son aquellas convocatorias de un grupo de personas a la misma hora en un determinado lugar, en que se cumplen las siguientes condiciones copulativas:
-i. Las personas mantienen una ubicación fija durante toda la duración de la actividad.
+i. Si existen butacas o bancas fijas, las personas deben mantener una ubicación fija durante toda la actividad.
 ii. Los asistentes mantienen un metro lineal de distancia durante toda la duración de la actividad, o si existen asientos fijos e individuales, se dejará libre un asiento entre dos que puedan ocuparse.
 iii. No se consumen alimentos.
 iv. El uso de la mascarilla es permanente.
