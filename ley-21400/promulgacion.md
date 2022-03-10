@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 9 de diciembre de 2021.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Sebastián Valenzuela Agüero, Ministro de Justicia y Derechos Humanos (S).- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Patricio Melero Abaroa, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Mónica Naranjo L., Subsecretaria de Justicia (S).
