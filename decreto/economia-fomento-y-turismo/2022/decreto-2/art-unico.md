@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto el decreto supremo N° 158, de 2011, del Ministerio de Economía, Fomento y Turismo , que nombra a Calibraciones Industriales S.A. como laboratorio designado en el ámbito de la Metrología de flujos líquidos, por los motivos expresados en la parte considerativa de este acto administrativo.
