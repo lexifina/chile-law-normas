@@ -1,0 +1,1 @@
+Artículo tercero.- La modificación a la ley Nº 21.334 comenzará a regir al día siguiente de la publicación en el Diario Oficial de la reforma correspondiente al reglamento a que alude el artículo 6 de la ley Nº 21.334, de conformidad a lo dispuesto por la presente ley."
