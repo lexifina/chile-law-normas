@@ -1,0 +1,9 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, a la empresa Ingbell Chile SpA, Nº 76.452.881-6, con domicilio en Avenida Carlos Valdovinos Nº 918, comuna de San Miguel, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para rectificar la ubicación de dos (2) Nodos de Fibra Óptica, autorizados mediante decreto exento Nº 457 de 2021, del Ministerio de Transportes y Telecomunicaciones, cuya concesión fue otorgada mediante decreto citado en la letra n) de los Vistos, según se indica a continuación:
+Para la Región del Libertador General Bernardo O'Higgins.
+2. Elimínase el nodo denominado "Rengo 1" autorizado mediante decreto exento Nº 457 de 2021, del Ministerio de Transportes y Telecomunicaciones.
+La dirección, plazos y demás características técnicas permanecerán inalterables, de conformidad al decreto exento Nº 457 de 2021, del Ministerio de Transportes y Telecomunicaciones.
+3. Las interconexiones a las redes públicas existentes, serán a través de medios propios o de terceros debidamente autorizados.
+4. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. La resolución exenta Nº 2.409 de 2021, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra c) de los Considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
