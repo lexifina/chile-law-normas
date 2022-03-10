@@ -1,0 +1,2 @@
+1.- Fíjase en 7,6% el porcentaje máximo que las Instituciones de Salud Previsional deberán considerar al momento de decidir el ajuste de los precios base de los planes de salud.
+2.- Establécese en 15 días corridos, a contar de la publicación de esta resolución en el Diario Oficial, el plazo máximo que tendrán las Instituciones de Salud Previsional para informar a esta Superintendencia de Salud su decisión de ajustar o no los precios de los planes de salud y, en caso de hacerlo, el porcentaje específico que aplicarán.
