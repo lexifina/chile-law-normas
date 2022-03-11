@@ -1,0 +1,7 @@
+Artículo 25 bis. Unidad de Gestión Institucional. Los objetivos de la Unidad de Gestión Institucional son los siguientes:
+a) Gestionar, de manera eficiente, los recursos financieros, humanos y materiales de la Defensoría, considerando perfiles técnicos de alto nivel que permitan la concreción de los objetivos y acciones previstas en favor de la infancia.
+b) Definir y aplicar en la Defensoría un sistema interno de control de gestión que permita efectuar el seguimiento de la actuación de los demás Órganos del Estado, personas jurídicas vinculadas a la promoción o protección de los derechos de NNA y organizaciones que con sus acciones pudieran afectarlos.
+Las funciones de la Unidad de Gestión Institucional son las siguientes:
+a) Establecer un sistema tecnológico que permita gestionar el desempeño de todas y todos los funcionarios de la Defensoría, verificando así el cumplimiento efectivo de las funciones asignadas por la ley.
+b) Diseñar e implementar procesos de control de gestión interna de la Defensoría.
+c) Diseñar e implementar en la Defensoría, procesos internos de seguimiento efectivo de la actuación, en la efectiva protección y promoción de los derechos humanos de NNA, por parte de los Órganos del Estado, de las personas jurídicas que tengan por objeto la promoción o protección de derechos de los NNA y de las organizaciones que puedan afectar con sus acciones tales derechos.
