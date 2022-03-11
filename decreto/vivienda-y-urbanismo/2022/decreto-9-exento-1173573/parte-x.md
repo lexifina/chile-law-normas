@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la implementación del proyecto habitacional denominado "Los Tilos", en la comuna de Estación Central, Región Metropolitana, cuyos terrenos serán destinados a la construcción de viviendas, según los planos de expropiación citados en el Visto f), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Santiago, si lo hubiere.
