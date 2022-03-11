@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2022, como Subsecretario del Interior, a don Manuel Zacarías Monsalve Benavides, RUN Nº 9.763.463-7, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
