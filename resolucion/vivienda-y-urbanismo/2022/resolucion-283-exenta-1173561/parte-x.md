@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso interno para proveer el cargo de Jefe de Departamento grado 7 EUR, con desempeño en el Departamento Provincial de Aysén dependiente del Servicio de Vivienda y Urbanización de la Región de Aysén del General Carlos Ibáñez del Campo, cuya convocatoria se publicó en el Diario Oficial el 1 de diciembre de 2021.
