@@ -1,0 +1,1 @@
+Artículo transitorio: Las disposiciones previstas en el presente decreto surtirán efecto una vez que entre en vigor el decreto supremo N° 41, de 2020, del Ministerio de Relaciones Exteriores, que aprueba reglamento que determina la organización interna de la Subsecretaría de Relaciones Exteriores y las denominaciones y funciones que correspondan.
