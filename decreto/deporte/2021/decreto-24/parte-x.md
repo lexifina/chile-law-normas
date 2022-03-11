@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1 de enero de 2022, de doña Odette Alejandra Callahan Barrientos, cédula de identidad número 10.646.533-9, en el cargo de Secretaria Regional Ministerial del Deporte de la Región de Magallanes y de la Antártica Chilena, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
