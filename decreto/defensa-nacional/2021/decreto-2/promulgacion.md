@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial, en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y transcríbase a los Ministerios correspondientes.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.
+Lo que transcribo para su conocimiento.- Cristián de la Maza Riquelme, Subsecretario de Defensa.
