@@ -1,0 +1,2 @@
+Prorrógase la suspensión transitoria de la presentación de solicitudes para la incorporación de Instituciones de Garantía Recíproca al "Programa de Cobertura para Instituciones de Garantía Recíproca - Cobertura IGR", por un período adicional de 12 meses, a contar del 2 de marzo de 2022.
+Sin perjuicio de lo anterior, las Instituciones de Garantía Recíproca que actualmente participan en el Programa podrán seguir operando en él y deberán continuar cumpliendo las condiciones estipuladas en los contratos y el Reglamento.
