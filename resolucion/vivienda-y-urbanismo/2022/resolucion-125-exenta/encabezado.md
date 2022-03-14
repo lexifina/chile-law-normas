@@ -1,0 +1,11 @@
+APRUEBA CONDICIONES PARA EL AÑO 2022 PARA EL OTORGAMIENTO POR LOS SERVIU DE PRÉSTAMOS PARA LA ADQUISICIÓN DEL TERRENO O PARA LA EJECUCIÓN DE PROYECTOS DE CONSTRUCCIÓN
+Santiago, 4 de febrero de 2022.- Hoy se resolvió lo que sigue:
+Núm. 125 exenta.
+Visto:
+La Ley Nº 20.981, de Presupuestos para el Sector Público para el año 2017; la Ley Nº 21.053, de Presupuestos para el Sector Público para el año 2018; la Ley Nº 21.125, de Presupuestos para el Sector Público para el año 2019; la Ley Nº 21.192, de Presupuestos para el Sector Público para el año 2020; la Ley Nº 21.289, de Presupuestos para el Sector Público para el año 2021; la Ley Nº 21.395, de Presupuestos para el Sector Público para el año 2022; el DL Nº 1.305, de 1975; la ley Nº 16.391; la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+a) Que las leyes Nº 20.981, Nº 21.053, Nº 21.125, Nº 21.192, Nº 21.289 y Nº 21.395, de Presupuestos del Sector Público para los años 2017, 2018, 2019, 2020, 2021 y 2022, respectivamente, en su Glosa 09, asociada al Subtítulo 32 (Préstamos) contemplan la posibilidad de que los Servicios de Vivienda y Urbanización (Serviu) puedan otorgar préstamos en dinero, para la adquisición de terrenos y para la ejecución de proyectos de construcción destinados a las familias beneficiarias de algunos de los subsidios habitacionales vigentes otorgados por el Minvu.
+b) Que, en cumplimiento de lo señalado precedentemente, mediante las resoluciones exentas Nº 539 (V. y U.), de 2017; Nº 95 (V. y U.), de 2018; Nº 585 (V. y U.) de 2019, Nº 337 (V. y U.), de 2020 y Nº 421 (V. y U.), de 2021, se aprobaron las condiciones para el otorgamiento por los Serviu de préstamos para la adquisición de terrenos o para la ejecución de proyectos de construcción correspondientes a los años 2017, 2018, 2019, 2020 y 2021, respectivamente.
+c) Que la Glosa 09 dispone que el otorgamiento de los referidos préstamos se regulará por resolución exenta del Ministerio de Vivienda y Urbanismo, visada por la Dirección de Presupuestos del Ministerio de Hacienda.
+d) Los correos electrónicos de fecha 19 y 21 de enero de 2022 que dan cuenta de la conformidad del Jefe de División de Política Habitacional y de la Jefa de la División Jurídica con el tenor del presente acto administrativo, por lo que dicto la siguiente
+Resolución:
