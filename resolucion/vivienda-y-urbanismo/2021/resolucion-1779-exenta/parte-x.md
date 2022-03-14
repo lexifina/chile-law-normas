@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta N° 241, de 26 de febrero de 2021, del Ministerio de Vivienda y Urbanismo , en el siguiente sentido:
+1. Modifícase la resolución exenta N° 241, de 26 de febrero de 2021, del Ministerio de Vivienda y Urbanismo, en el siguiente sentido:
 1.1 Reemplázase el literal d) del Resuelvo 2) por el siguiente:
 "d) El cuarto proceso de selección comienza el 01 de agosto y cierra su postulación el 30 de septiembre de 2021. Todos los proyectos podrán digitarse hasta el 30 de septiembre de 2021, pudiendo acreditarse el ahorro necesario hasta el 29 de septiembre. Una vez finalizada la digitación, los PSAT podrán efectuar correcciones o actualizaciones a los datos de las familias, pero no podrán postular nuevas familias. Serviu revisará los proyectos hasta el último día hábil del mes de noviembre. De ser necesario, dicho plazo podrá prorrogarse hasta en 4 semanas.".
 1.2 Reemplázase el párrafo 4 del Resuelvo 4) por el siguiente:
