@@ -1,0 +1,1 @@
+1. Certifícase, la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CA-144A, para la localidad de La Serena, Región de Coquimbo, por renuncia de su titular, Radio Corporación S.A., R.U.T. N° 96.677.320-0, de conformidad con lo dispuesto en el artículo 23° de la ley.
