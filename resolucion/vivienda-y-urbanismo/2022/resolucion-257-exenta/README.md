@@ -1,0 +1,6 @@
+# Resolución 257 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 555 EXENTA (V. Y U.), DE FECHA 6 DE MAYO DE 2021 Y SUS MODIFICACIONES, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II EN LA MODALIDAD PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN SEGUNDO CIERRE DE LLAMADO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1173635&idVersion=2022-03-14>
+- Date: 2022-03-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de marzo de 2022 (2022-03-14); publicada en el Diario Oficial el 14 de marzo de 2022, promulgada el 24 de febrero de 2022)
+- Text layer: html
+- Units: full text (no article headings found)
