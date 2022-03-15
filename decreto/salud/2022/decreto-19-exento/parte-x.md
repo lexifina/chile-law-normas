@@ -1,0 +1,3 @@
+1º Declárase "Fuente Curativa" el agua mineral termal de las "Termas Pichicolo", de propiedad de Agrícola de la Patagonia S.A, RUT Nº 76.044.015-9, representada por Alejandro Scholl Behrens, RUT Nº 7.770.032-3, ubicadas en Fundo Pichicolo en el kilómetro 91 de la Carretera Austral, comuna de Hualaihué, provincia de Palena, Región de Los Lagos. La fuente tiene la siguiente ubicación: Datum PSAD 1956, coordenadas Norte 5.350.378 y Este 702.969.
+2º Las aguas minerales de la fuente curativa antes señalada deberán ser empleadas exclusivamente para el uso en baño.
+3º El perímetro de protección de la fuente será fijado por la Dirección de Aguas, en conformidad a sus facultades, una vez que se encuentre totalmente tramitado el presente decreto.
