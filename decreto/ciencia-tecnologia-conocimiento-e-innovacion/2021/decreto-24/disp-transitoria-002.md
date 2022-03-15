@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- La actualización de la Política Nacional Espacial (2014 - 2020), deberá ser propuesta al Presidente de la República por parte del Consejo en un plazo de un año desde la celebración de su primera sesión.
