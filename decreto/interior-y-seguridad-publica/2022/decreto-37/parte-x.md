@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia presentada al cargo de Director Administrativo, grado 2° EUR, de la planta de la Presidencia de la República, por don Julio Maiers Hechenleitner, RUN N° 13.323.789-5.
