@@ -1,1 +1,0 @@
-Artículo segundo: Por razones de impostergable buen servicio, el presente decreto surtirá sus efectos a contar desde esta fecha, sin esperar su total tramitación, y será habilitante respecto del cargo que se subroga, para las personas que se indica.
