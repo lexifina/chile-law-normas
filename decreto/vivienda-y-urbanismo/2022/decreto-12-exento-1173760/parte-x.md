@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la construcción del Proyecto Habitacional "Campos del Sur II", para el año 2022, que tendrá como finalidad la construcción de un conjunto habitacional en la ciudad de Renaico, según lo detallado en el considerando 1. de este decreto y plano de expropiación citado, en el visto e), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Malleco, si lo hubiere.
