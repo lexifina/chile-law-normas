@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1 de octubre de 2021, como Subsecretario General de Gobierno, en calidad de Titular, grado "C" de la EUS, a don Eugenio Fernando Aguiló Armstrong, RUN Nº 16.125.802-4, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
