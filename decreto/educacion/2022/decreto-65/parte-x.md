@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Jorge Poblete Aedo, cédula de identidad N° 12.862.375-2, al cargo de Subsecretario de Educación, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
