@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Sebastián Andrés Valenzuela Agüero, cédula nacional de identidad Nº 9.950.953-8, al cargo de Subsecretario de Justicia, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
