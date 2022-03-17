@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Telefónico a la Compañía de Teléfonos de Coyhaique S.A., RUT N° 92.047.000-9, con domicilio en calle Simón Bolívar N° 161, comuna de Coyhaique, Región de Aysén del General Carlos Ibáñez del Campo, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria a instalar, operar y explotar (1) radioenlace punto a punto, para la Región de Aysén del General Carlos Ibáñez del Campo, cuyas características se indican a continuación:
+Los radioenlaces se conectarán a la red existente, a través de medios propios o de terceros debidamente autorizados.
+3. Los plazos serán los que se indican a continuación:
+4. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
