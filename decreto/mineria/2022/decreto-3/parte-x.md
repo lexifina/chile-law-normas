@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Edgar Enrique Blanco Rand, cédula nacional de identidad Nº 15.501.487-3, al cargo de Subsecretario de Minería, en el cual fue designado mediante el decreto supremo Nº 1, de 6 de enero de 2021, del Ministerio de Minería.
+2.- Déjase establecido que don Edgar Enrique Blanco Rand no se encuentra sometido a sumario administrativo, ni posee cargos pendientes a la fecha.
