@@ -1,0 +1,1 @@
+1.- Declárase desierto concurso público para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento de Administración y Finanzas, del Servicio de Vivienda y Urbanización de la Región del Maule, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de octubre de 2021.
