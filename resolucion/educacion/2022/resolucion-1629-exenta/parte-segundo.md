@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese la resolución exenta 1.112 de 04 de febrero de 2022 , el N° 24 del listado señalado en el artículo primero, en la parte que dice "930505334", debiendo decir "0930505334".
