@@ -1,0 +1,2 @@
+Artículo primero: Incorpórase al sistema de control que establece el artículo 111 del Código Sanitario y su reglamento, aprobado por decreto Nº 825 de 1998, del Ministerio de Salud , el dispositivo médico, que a continuación se indica:
+Desfibrilador externo automático portátil: Dispositivo médico destinado a analizar el ritmo cardiaco, identificar las arritmias mortales y administrar una descarga eléctrica, de ser necesaria, con la finalidad de restablecer el ritmo cardiaco viable, con altos niveles de seguridad.
