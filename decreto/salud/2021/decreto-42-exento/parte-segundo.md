@@ -1,0 +1,1 @@
+Artículo segundo: Para el efecto de la verificación de conformidad y certificación correspondiente, los desfibriladores externos automáticos portátiles, se agruparán en la clase IV, conforme al artículo 20 del decreto Nº 825, de 1998, del Ministerio de Salud.
