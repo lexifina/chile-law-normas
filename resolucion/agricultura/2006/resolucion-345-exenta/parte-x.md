@@ -3,32 +3,42 @@
 * "Producto sometido a tratamiento hidrotérmico, conforme al Plan de Trabajo SAG - Senasa".
 Además deberá especificar en la sección correspondiente el tratamiento cuarentenario al que fue sometida la partida.
 1.2 Adicionalmente, las partidas deberán cumplir con:
-1.2.1 Los envases deberán ser nuevos y de primer
-uso, no permitiéndose el reenvase. En los
-envases se deberá indicar la siguiente
-información: nombre de la especie,
-empacadora autorizada (nombre o código
-establecido en registro Senasa), nombre del
+1.2.1 Los envases deberán ser
+nuevos y de primer uso,
+no permitiéndose el reenvase.
+En los envases se deberá
+indicar la siguiente información:
+nombre de la especie,
+empacadora autorizada (nombre
+o código establecido en
+registro Senasa), nombre del
 productor y provincia de origen.
-1.2.2 Los medios de transporte deben ser de uso
-exclusivo para transportar partidas de
-similar condición fitosanitaria de ingreso
-(inspeccionado y aprobado), los cuales
-deberán venir sellados por la autoridad
+1.2.2 Los medios de transporte deben
+ser de uso exclusivo para
+transportar partidas de
+similar condición fitosanitaria
+de ingreso (inspeccionado
+y aprobado), los cuales deberán
+venir sellados por la autoridad
 fitosanitaria competente.
-1.2.3 En caso de transporte marítimo, los
-contenedores deberán venir con sello
-oficial. Cada contenedor deberá estar en
-buenas condiciones, operando con puertas de
-cierre hermético.
-1.2.4 En caso de transporte aéreo, la partida
-deberá venir cubierta por malla tipo
-mosquitera y debidamente empacada, con
+1.2.3 En caso de transporte marítimo,
+los contenedores deberán venir
+con sello oficial. Cada contenedor
+deberá estar en buenas condiciones,
+operando con puertas de cierre
+hermético.
+1.2.4 En caso de transporte aéreo,
+la partida deberá venir cubierta
+por malla tipo mosquitera y
+debidamente empacada, con
 sello o precinto en cada pallet.
-1.2.5 En caso de transporte terrestre, la partida
-deberá venir en camión frigorífico o en
-contenedores con sello oficial, lo cual
-permita asegurar la condición fitosanitaria
-del embarque y la no contaminación.
+1.2.5 En caso de transporte terrestre,
+la partida deberá venir en
+camión frigorífico o en
+contenedores con sello oficial,
+lo cual permita asegurar la
+condición fitosanitaria
+del embarque y la no
+contaminación.
 2. El Servicio, previo inicio de cada temporada de exportación, emitirá una resolución donde especificará las Plantas de Tratamiento Cuarentenario y Empacadoras autorizadas para exportar a Chile.
 3. Al arribo al país, la partida será inspeccionada por los profesionales del Servicio, destacados en el puerto habilitado de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias y con la documentación adjunta, resolverán su internación.
