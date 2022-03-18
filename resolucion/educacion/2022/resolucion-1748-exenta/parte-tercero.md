@@ -1,0 +1,1 @@
+Artículo tercero: En todo lo no modificado, continúa plenamente vigente lo dispuesto en la resolución exenta N° 4.819, de 2020, modificada por las resoluciones exentas N° 3.465 y N° 4.633, ambas de 2021; N° 201 y N° 569, ambas de 2022, de la Subsecretaría de Educación Superior.
