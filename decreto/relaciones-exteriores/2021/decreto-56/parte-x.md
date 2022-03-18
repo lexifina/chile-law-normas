@@ -1,0 +1,4 @@
+1. Desígnese en comisión de servicios, por el término de dos días, el 23 y 24 de mayo de 2021, al Sr. Andrés Allamand Zavala (RUN Nº 5.002.921-2), Ministro de Relaciones Exteriores, a fin de viajar a Quito, Ecuador, con el objeto de acompañar al Presidente de la República al cambio de mando en ese país.
+2. El Sr. Ministro no hará uso de pasajes con cargo al presupuesto del Ministerio de Relaciones Exteriores por cuanto viajará en el avión presidencial y tampoco tendrá derecho a viáticos, por cuanto de acuerdo al Manual Operativo de Transmisión de Mando Presidencial de la Dirección de Ceremonial y Protocolo de Quito, estos costos serán de cargo de la República del Ecuador.
+3. El Sr. Ministro continuará percibiendo su remuneración en moneda nacional.
+4. Por razones impostergables de buen servicio, la persona antes individualizada dará cumplimiento a su comisión de servicio sin esperar la total tramitación del presente decreto.
