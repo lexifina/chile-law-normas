@@ -1,0 +1,1 @@
+Artículo transitorio.- Se denominarán como escuelas artísticas para los efectos de este reglamento, y sin necesidad de dar cumplimiento a los requisitos establecidos en el artículo 1º ni a su procedimiento de acreditación, los establecimientos educacionales incluidos en la resolución exenta Nº 4.534, de 2018, del Subsecretario de Educación.
