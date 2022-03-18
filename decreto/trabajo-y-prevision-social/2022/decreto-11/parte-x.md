@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Fernando Elías Arab Verdugo, cédula nacional de identidad Nº 15.335.179-1, al cargo de Subsecretario del Trabajo, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
