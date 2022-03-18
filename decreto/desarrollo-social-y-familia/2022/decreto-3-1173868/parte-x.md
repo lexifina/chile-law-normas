@@ -1,0 +1,3 @@
+1°.- Acéptase, a cortar del 11 de marzo de 2022, la renuncia voluntaria presentada por doña Alejandra Candia Díaz, RUN Nº 13.925.561-5, Profesional, en el cargo de Subsecretaria de Evaluación Social, grado Cº de la Escala Única de Sueldos perteneciente al Ministerio de Desarrollo Social y Familia.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
+3°.- Rebájese el menor gasto que demande el cumplimiento del presente acto administrativo a la Partida 21, Capítulo 09, Programa 01, Subtítulo 21-01 "Personal de Planta" del Presupuesto del Ministerio de Desarrollo Social y Familia para el año 2022.
