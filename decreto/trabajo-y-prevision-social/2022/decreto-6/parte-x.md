@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1 de marzo de 2022, la renuncia voluntaria presentada por don Fernando Edmundo Gebhard Vásquez, cédula nacional de identidad Nº 10.865.997-1, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, grado 5 de la EUS, de la planta de directivos de la Subsecretaría del Trabajo.
+Déjase establecido que don Fernando Edmundo Gebhard Vásquez no se encuentra sometido a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
