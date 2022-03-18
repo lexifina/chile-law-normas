@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 19 de enero de 2022, la renuncia voluntaria presentada por doña Luisa Pamela Medina Schulz, cédula nacional de identidad Nº 11.484.217-6, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Libertador Bernardo O'Higgins, grado 5 de la EUS, de la planta de directivos de la Subsecretaría del Trabajo.
+2º Déjase establecido que doña Luisa Pamela Medina Schulz no se encuentra sometida a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
