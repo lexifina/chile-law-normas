@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada por doña Andrea Paz Balladares Letelier, cédula nacional de identidad N° 16.531.362-3, Subsecretaria de Servicios Sociales, funcionaria perteneciente a la planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social y Familia, grado C° de la Escala Única de Sueldos.
+2°.- Déjase constancia que la servidora antes mencionada no se encuentra sometida a proceso disciplinario.
+3°.- Remítase copia del presente acto administrativo al Gabinete de la Subsecretaría de Servicios Sociales, Departamento de Gestión y Desarrollo de Personas y Oficina de Partes de la Subsecretaría de Servicios Sociales.
