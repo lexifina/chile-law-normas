@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar La Araucana y su texto refundido, acordada por su H. Directorio en Sesión Extraordinaria de 25 de febrero de 2022, reducida a escritura pública en igual fecha en la Notaría de don Luis Ignacio Manquehual Mery y anotada en el Repertorio bajo el número 2806/2022.
