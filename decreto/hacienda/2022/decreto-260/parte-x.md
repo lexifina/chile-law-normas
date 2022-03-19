@@ -1,0 +1,1 @@
+Actualízanse, a contar del 1 de enero de 2022, las cantidades en dólares a que se refieren los siguientes incisos del artículo 48 de la ley N° 20.422 , de acuerdo a lo establecido en el decreto supremo N° 298, de 2020, del Ministerio de Hacienda , quedando en los siguientes montos:
