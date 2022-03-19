@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada por doña Cristina Andrea Torres Delgado, RUT Nº 16.017.038-7, al cargo de Directora de Presupuestos, grado 1º B de la Escala Única de Sueldos de la Dirección de Presupuestos.
+2. Declárase que la funcionaria antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene deudas pendientes con la institución.
