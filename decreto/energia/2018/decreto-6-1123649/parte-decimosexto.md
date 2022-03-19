@@ -1,1 +1,0 @@
-Décimo sexto. La Superintendencia de Electricidad y Combustibles archivará una copia de los planos señalados en los artículos precedentes, de la memoria explicativa y otros antecedentes técnicos, que pasan a formar parte del presente decreto.
