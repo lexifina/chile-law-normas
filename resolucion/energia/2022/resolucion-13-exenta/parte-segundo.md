@@ -1,0 +1,1 @@
+Segundo: Déjase constancia que en contra de la presente resolución procede el recurso de reposición contemplado en el artículo 59 de la ley Nº 19.880, sin perjuicio de las demás acciones previstas en el Capítulo IV, Párrafo 1º, de esa ley.
