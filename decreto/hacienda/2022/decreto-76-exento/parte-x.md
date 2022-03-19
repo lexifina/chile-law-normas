@@ -1,0 +1,1 @@
+Nómbrase, como Segundo Representante del Presidente de la República en calidad de titular, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Santiago, al Sr. Yves Gastón Besancon Prats, cédula nacional de identidad Nº 6.065.543-K.
