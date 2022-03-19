@@ -1,0 +1,1 @@
+Primero: Declárase la caducidad de la concesión definitiva de transporte de gas de red en las comunas de Copiapó, Caldera y Vallenar, Región de Atacama, otorgada a la empresa Andes S.A. mediante el decreto Nº 6, de 2018, del Ministerio de Energía , por los motivos expuestos en los considerandos del presente acto administrativo.
