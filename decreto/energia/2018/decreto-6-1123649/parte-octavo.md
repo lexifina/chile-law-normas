@@ -1,4 +1,0 @@
-Octavo. El gasoducto Andes LNG, a lo largo de su trayecto, estará provisto de 6 válvulas automáticas de corte de seguridad, que operarán ante cualquier falla del gasoducto. Estas válvulas también pueden ser operadas tanto en forma remota como manual. La ubicación de ellas se presenta en el plano GA-PLA-GEN-01 "Plano General Trazado de Gasoducto", en Revisión B, y en la Tabla Nº 15, siendo la primera válvula de seguridad la ubicada en la Estación de Recepción y la última válvula de seguridad la ubicada al punto de término del gasoducto, en terrenos de la Central Generadora de energía eléctrica.
-Tabla 15. Cuadro de Coordenadas Ubicación de Válvulas de Seguridad.
-.
-La válvula V0 se ubica en la estación de recepción, mientras las válvulas V1 a V5 estarán a lo largo del trazado terrestre, las que tendrán rejas perimetrales definitivas de protección de dimensiones de 8 x 12 metros, siendo las coordenadas indicadas los centros geométricos de estos rectángulos.
