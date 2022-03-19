@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Rafael Eleodro Aldunate Valdés, RUT Nº 5.193.449-0, a contar del 11 de marzo de 2022, como miembro del Consejo Directivo del Comité "Sistema de Empresas" de la Corporación de Fomento de la Producción, en representación del Ministerio de Hacienda.
