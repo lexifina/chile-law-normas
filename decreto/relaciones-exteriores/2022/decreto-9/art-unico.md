@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Extradición entre la República de Chile y la República Popular China, suscrito en Santiago, República de Chile, el 25 de mayo de 2015; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial,
