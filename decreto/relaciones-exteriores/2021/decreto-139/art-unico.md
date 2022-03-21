@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Azerbaiyán relativo a la Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos y de Servicio/Oficiales, suscrito en Santiago, el 13 de septiembre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
