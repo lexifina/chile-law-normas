@@ -1,0 +1,1 @@
+Artículo único: Decrétase la entrada en vigor entre la República de Chile y la República Argentina del Sexagésimo Segundo Protocolo Adicional al Acuerdo de Complementación Económica Nº 35, celebrado entre los Gobiernos de los Estados Partes del Mercosur y el Gobierno de la República de Chile, suscrito en Montevideo, República Oriental del Uruguay, el 30 de mayo de 2018.
