@@ -1,0 +1,9 @@
+1.- Promúlgase el Plan Regulador Comunal de Contulmo de conformidad a lo indicado en los siguientes documentos que lo conforman: la Memoria Explicativa, el Estudio de Factibilidad Sanitaria, la Ordenanza Local y el Plano PRCC-01 (lámina 01 y 02)- Plano de Zonificación de Uso de Suelo Localidad de Contulmo, confeccionado a escala 1:5.000 por la Municipalidad de Contulmo, documentos que por la presente Resolución se aprueban y cuyo tenor es el siguiente: ORDENANZA LOCAL Agosto 2020 PLAN REGULADOR COMUNAL DE CONTULMO CONTENIDOS TÍTULO I DISPOSICIONES GENERALES CAPÍTULO 1 GENERALIDADES Artículo 1 Componentes del Plan CAPÍTULO 2 ÁMBITO DE APLICACIÓN Artículo 2 Límite Urbano CAPÍTULO 3 NORMAS GENERALES Artículo 3 Estacionamientos Artículo 4 Infraestructura Artículo 5 Cesiones Obligatorias Artículo 6 Exigencias de plantaciones y obras de ornato en las áreas afectas a utilidad pública. 6.1 Áreas afectas a utilidad pública destinadas a Circulaciones 6.2 Áreas afectas a utilidad pública destinadas Plazas y Parques TÍTULO II DISPOSICIONES ESPECÍFICAS CAPÍTULO 1 ZONIFICACIÓN Y NORMAS URBANÍSTICAS Artículo 7 Zonificación Artículo 8 Zonas Residenciales Mixtas Artículo 9 Zonas Especiales Artículo 10 Zonas de Equipamiento y Actividades Productivas Artículo 11 Plazas y parques Artículo 12 Zona de Espacios Públicos y Áreas verdes Artículo 13 Áreas restringidas al desarrollo urbano 13.1 Áreas de Riesgo Artículo 14 Áreas de Protección 14.1 De Recursos de Valor Patrimonial Cultural CAPÍTULO 2 VIALIDAD ESTRUCTURANTE Artículo 15 Red vial estructurante Artículo 16 Perfiles viales TÍTULO III DISPOSICIONES TRANSITORIAS Artículo 1 Transitorio Artículo 2 Transitorio
+TÍTULO I DISPOSICIONES GENERALES
+CAPÍTULO I GENERALIDADES
+CAPÍTULO 2 ÁMBITO DE APLICACIÓN
+CAPÍTULO 3 NORMAS GENERALES
+TÍTULO II DISPOSICIONES ESPECÍFICAS
+CAPÍTULO 1 ZONIFICACIÓN Y NORMAS URBANÍSTICAS
+CAPÍTULO 2 VIALIDAD ESTRUCTURANTE
+TÍTULO III DISPOSICIONES TRANSITORIAS
