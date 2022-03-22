@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.
