@@ -1,0 +1,2 @@
+1.- Apruébanse las "Fichas complementarias de las medidas de mitigación obligatorias indicadas en el artículo 1.3.2 del reglamento sobre mitigación de impactos al sistema de movilidad local derivados de proyectos de crecimiento urbano", las que se presentan en Anexo adjunto, el que se encontrará disponible en el sitio web www.mtt.cl.
+2.- Publíquese en el sitio web www.mtt.cl el anexo adjunto antes indicado y publíquese en el Diario Oficial la presente resolución.
