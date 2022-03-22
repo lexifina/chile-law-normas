@@ -1,0 +1,1 @@
+Artículo único: Apruébase el reglamento que fija el procedimiento de cálculo de los excedentes de los fondos solidarios de crédito universitario que corresponde a cada universidad, cuyo texto se inserta a continuación: REGLAMENTO DEL PROCEDIMIENTO PARA EL CÁLCULO DE EXCEDENTES DE LOS FONDOS SOLIDARIOS DE CRÉDITO UNIVERSITARIO
