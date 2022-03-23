@@ -1,0 +1,2 @@
+1° Apruébase el documento denominado "ESAVI serio: miocarditis y/o pericarditis" documento que consta de ocho (8) páginas, todas ellas visadas por la Jefatura de la División de Prevención y Control de Enfermedades, cuyo texto se adjunta y forma parte de la presente resolución.
+2° Publíquese, por el Departamento de Inmunizaciones de la Subsecretaría de Salud Pública, el texto íntegro del documento "ESAVI serio: miocarditis y/o pericarditis" y el de la presente resolución en el sitio www.minsal.cl, a contar de la total tramitación de esta última.
