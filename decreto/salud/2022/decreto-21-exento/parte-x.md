@@ -1,0 +1,4 @@
+1º Modifícase el decreto exento Nº 511, de 21 de noviembre de 2016, del Ministerio de Salud , en lo siguiente:
+a) Reemplázase en el artículo 1º, la norma "_ISO 27065:2004 - Protective clothing - Performance requirements for protective clothing worn by operators applying liquid pesticides", por "_ISO 27065:2017 Protective clothing - Performance requirements for protective clothing worn by operators applying pesticides and for re-entry workers".
+2º El presente decreto se publicará en el Diario Oficial. La norma que en él se identifica tendrá vigencia a partir de la fecha de su publicación. El texto íntegro de la norma oficial que se aprueba por este acto será publicado en los documentos oficiales del Instituto Nacional de Normalización.
+3º Remítanse tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y uno al Instituto de Salud Pública de Chile.
