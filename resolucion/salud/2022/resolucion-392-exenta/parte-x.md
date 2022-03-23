@@ -1,0 +1,2 @@
+1° Apruébase el documento denominado "Informe de Esavi Notificados Primer Semestre 2021" documento que consta de diez (10) páginas, todas ellas visadas por la Jefatura de la División de Prevención y Control de Enfermedades, cuyo texto se adjunta y forma parte de la presente resolución.
+2° Publíquese, por el Departamento de Inmunizaciones de la Subsecretaría de Salud Pública, el texto íntegro del documento "Informe de Esavi Notificados Primer Semestre 2021", y el de la presente resolución en el sitio www.minsal.cl a contar de la total tramitación de esta última.
