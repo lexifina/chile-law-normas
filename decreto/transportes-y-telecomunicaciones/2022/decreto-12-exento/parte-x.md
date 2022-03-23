@@ -1,0 +1,11 @@
+Modifícase la concesión de Servicio Público de transmisión de datos, señalada en la letra e) de los vistos otorgada a la empresa VTR Comunicaciones SpA, RUT N° 76.114.143-0, con domicilio en Av. Apoquindo N° 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Modificar la Tecnología de acceso de un (1) EES (RBD) autorizado mediante decreto supremo N° 138, de 2021, según se indica a continuación:
+2. Eliminar los siguientes tramos de fibra óptica, correspondiente a la red de transporte, del punto 1.1 del decreto supremo N° 138, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+3. Instalar, operar y explotar los siguientes tramos de fibra óptica correspondiente a la red de transportes, según se indica a continuación:
+4. Eliminar los siguientes Nodos de fibra óptica correspondientes a la red de acceso, del Punto 1.2 del N° 138, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+5. Instalar, operar y explotar los siguientes Nodos de fibra óptica correspondiente a la red de acceso, según se indica a continuación:
+6. Autorícese a instalar, operar y explotar los siguientes radioenlaces satelitales VSAT:
+7. Modificar la ubicación del NOC según se indica a continuación:
+8. Autorízase a la concesionaria para eliminar cuatro (4) Establecimientos Educacionales Subvencionados (EES), adjudicados en el marco del Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, autorizados por decreto supremo del literal n) de los Vistos, según se indica a continuación:
+9. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+10. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan el servicio de telecomunicaciones concesionado, en lo que le sea aplicable. Asimismo, lo establecido en las Bases de Concurso, lo comprometido en la Propuesta y con los términos de la asignación, todos indicados en los literales f), g), i), j), k) y l) de los Vistos.
