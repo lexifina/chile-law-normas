@@ -1,0 +1,1 @@
+Artículo transitorio.- Los concursos referidos en los artículos 3º y 4º que se hubieran publicado con anterioridad a la publicación en el Diario Oficial del presente reglamento, se regirán por las disposiciones vigentes a la época de su publicación.".
