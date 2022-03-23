@@ -1,0 +1,9 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Valparaíso, de Servicio de Vivienda y Urbanización Región de Valparaíso, Sin Dependencia.
+Orden de subrogación Nº 1, Félix Humberto Díaz Schmuck, RUN Nº 9976100-8 a contar del 1 de diciembre de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Valparaíso, de Servicio de Vivienda y Urbanización Región de Valparaíso, Sin Dependencia.
+Orden de subrogación Nº 2, María Paz Cueto Goycolea, RUN Nº 16.959.118-0 a contar del 1 de diciembre de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Valparaíso, de Servicio de Vivienda y Urbanización Región de Valparaíso, Sin Dependencia.
+Orden de subrogación Nº 3, Alejandro Tomás Bahamonde Núñez, RUN Nº 14.425.000-1 a contar del 1 de diciembre de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 3º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Valparaíso, de Servicio de Vivienda y Urbanización Región de Valparaíso Sin Dependencia.
+Orden de subrogación Nº 4, Rodrigo Alberto Muñoz Henríquez, RUN 11.832.664-4 a contar del 1 de diciembre de 2021, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
