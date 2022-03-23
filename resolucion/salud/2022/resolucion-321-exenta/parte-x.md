@@ -1,0 +1,5 @@
+1.- Rectifíquese el decreto exento N° 55 de 2021, del Ministerio de Salud , que aprueba norma técnica N° 218 para la supervisión de salud integral de niños y niñas de 0 a 9 años en la Atención Primaria de Salud - 2021, y deja sin efecto Norma General Técnica N° 166 aprobada por resolución exenta N° 336 de 2014, en los apartados que se indican y de acuerdo a lo siguiente:
+1. Tabla II-29, denominada "Subprogramas PNAC", contenida en el Capítulo 2, apartado 2.2.3, numeral vi.
+2. En el Capítulo 3, denominado "Supervisión de Salud Integral Infantil":
+3. Capítulo 4. Instrumentos para la Supervisión de Salud Integral Infantil:
+2.- Publíquese la versión rectificada del decreto exento N° 55, que aprueba norma técnica N° 218 para la supervisión de salud integral de niños y niñas de 0 a 9 años en la Atención Primaria de Salud - 2021, y deja sin efecto Norma General Técnica N° 166 aprobada por resolución exenta N° 336 de 2014, en el sitio web www.minsal.cl, a contar de la total tramitación de esta última.
