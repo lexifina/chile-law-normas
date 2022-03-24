@@ -1,0 +1,7 @@
+MODIFICA DECRETO SUPREMO N° 148 DE 2004, DEL MINISTERIO DE DEFENSA NACIONAL, QUE APRUEBA "REGLAMENTO DEL PROCEDIMIENTO INFRACCIONAL AERONÁUTICO" (DAR 51)
+Núm. 522.- Santiago, 21 de diciembre de 2021.
+Visto:
+Lo dispuesto en el artículo 32, N° 6 de la Constitución Política de la República; la ley N° 20.424, Estatuto Orgánico del Ministerio de Defensa Nacional; lo dispuesto en el título XII de la ley N° 18.916, que aprueba el Código Aeronáutico, la ley N° 16.752, que fija organización y funciones y establece disposiciones generales a la Dirección General de Aeronáutica Civil, el decreto supremo N° 148, de 2004, del Ministerio de Defensa Nacional, que aprueba "Reglamento sobre procedimiento infraccional" (DAR 51), lo dispuesto en la resolución N° 7, de 2019, de la Contraloría General de la República, y lo solicitado por la Dirección de Aeronáutica Civil mediante Of. D. Jur. Ord. N° 05/0/1143/4590 de fecha 24 de agosto de 2020.
+Considerando:
+Que se hace necesario modificar el decreto supremo N° 148, de 2004, del Ministerio de Defensa Nacional, que aprueba el "Reglamento del procedimiento infraccional aeronáutico" (DAR 51), con el objeto de simplificar la tramitación y facilitar la comparecencia de los involucrados en los procesos administrativos para sancionar las infracciones al Código Aeronáutico, a las leyes, reglamentos e instrucciones aeronáuticas que la Dirección General de Aeronáutica conozca en el ejercicio de sus atribuciones, de conformidad a lo prescrito en el artículo 184 del Código Aeronáutico.
+Decreto:
