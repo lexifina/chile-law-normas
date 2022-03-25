@@ -1,0 +1,1 @@
+Segundo: El mencionado orden de subrogación operará tratándose de personal titular del segundo nivel jerárquico de la planta directiva de la Dirección del Trabajo, nombrados a través del Sistema de Alta Dirección Pública.
