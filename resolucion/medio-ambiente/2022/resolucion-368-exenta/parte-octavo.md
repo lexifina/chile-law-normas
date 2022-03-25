@@ -1,0 +1,1 @@
+Octavo. Vigencia. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial. El texto íntegro de este documento estará disponible en el Sistema Nacional de Información de Fiscalización Ambiental, en el siguiente enlace: http://snifa.sma.gob.cl.
