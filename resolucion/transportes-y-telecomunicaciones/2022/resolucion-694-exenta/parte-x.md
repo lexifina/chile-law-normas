@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de incluir en la misma la comuna de Viña del Mar, Región de Valparaíso, en la modalidad de radiodifusión comunitaria ciudadana, la que en consecuencia, no estará disponible en el concurso del Primer Cuatrimestre de 2022.
