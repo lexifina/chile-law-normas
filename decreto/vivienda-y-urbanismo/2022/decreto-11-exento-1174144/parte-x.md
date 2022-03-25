@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la ejecución del proyecto denominado "Mejoramiento y prolongación Av. Alemania Etapa 2 Tramo A, Valparaíso", en la comuna y Región de Valparaíso, Código BIP 30071218-0, cuyos terrenos forman parte de un proyecto de infraestructura vial mayor que ya se encuentra en ejecución, y según el plano de expropiación citado en el Visto e), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Valparaíso, si lo hubiere.
