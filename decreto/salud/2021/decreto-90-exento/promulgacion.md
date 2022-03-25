@@ -1,0 +1,2 @@
+Anótese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Enrique Paris Mancilla, Ministro de Salud.- Alejandro Weber Pérez, Ministro de Hacienda (S).
+Transcribo para su conocimiento decreto exento N° 90 - 30 de diciembre 2021.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Yasmina Viera Bernal, Jefe de la División Jurídica, Ministerio de Salud.
