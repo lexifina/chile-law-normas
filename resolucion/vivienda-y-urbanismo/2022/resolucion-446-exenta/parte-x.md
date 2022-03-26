@@ -1,0 +1,1 @@
+1.- Declárese desierto concurso público para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento de Operaciones Habitacionales, dependiente del Servicio de Vivienda y Urbanización de la Región de Antofagasta, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de octubre de 2021.
