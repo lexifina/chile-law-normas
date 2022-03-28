@@ -1,0 +1,1 @@
+Apruébase la Tercera Enmienda a la tercera Edición de la Norma Técnica "Requisitos de operación: Operaciones nacionales, internacionales regulares y no regulares", DAN 121, la cual considera los cambios que se identifican con una línea negra al lado derecho del cuerpo normativo, que comenzará a regir desde su publicación en el portal web institucional de esta DGAC.
