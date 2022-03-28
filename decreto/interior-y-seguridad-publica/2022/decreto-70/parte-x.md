@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 11 de marzo del año 2022, como Ministra del Interior y Seguridad Pública, a doña Izkia Jasvin Siches Pastén, cédula nacional de identidad N° 16.226.507-5, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
