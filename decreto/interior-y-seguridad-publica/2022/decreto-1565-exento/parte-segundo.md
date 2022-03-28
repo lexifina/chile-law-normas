@@ -1,0 +1,1 @@
+Artículo segundo: El orden de subrogación establecido en el artículo anterior, operará automáticamente, cualquiera sea el período de ausencia por causa legal del Subsecretario de Desarrollo Regional y Administrativo titular, y se ejercerá con todas las atribuciones y potestades del subrogado.
