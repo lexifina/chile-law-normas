@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada doña Carolina Torrealba Ruiz-Tagle, RUN Nº 13.893.282-6, al cargo de Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
