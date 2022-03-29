@@ -1,1 +1,0 @@
-Artículo transitorio: No obstante la derogación dispuesta en el número 3° de este decreto, durante el plazo de 180 días corridos contados desde la fecha de publicación del presente decreto en el Diario Oficial, podrán comercializarse en el país aceros bajos los preceptos de ambas versiones de la norma Nch 204.
