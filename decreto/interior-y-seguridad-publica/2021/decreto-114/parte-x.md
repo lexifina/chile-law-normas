@@ -1,0 +1,1 @@
+Establézcase como dotación máxima de ingreso de alumnos a primer año de formación para el curso de Oficiales Policiales Profesionales de Línea, en la Escuela de Investigaciones Policiales, de la Policía de Investigaciones de Chile, para el año 2022, la cantidad de hasta ciento ochenta (180) aspirantes.
