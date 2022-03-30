@@ -1,0 +1,12 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+Departamento de Previsión Social y Personal
+Área de Control de Personal de la Administración
+Cursa con alcance decreto Nº 37, de 2019, del Ministerio de Previsión Social
+Nº ES 37.922.- Santiago, 25 de febrero de 2022.
+Esta Contraloría General ha tomado razón del documento singularizado en la suma, mediante el cual se designa en comisión de servicios al extranjero, a doña María José Zaldívar Larraín, ex Subsecretaria de Previsión Social, por cuanto se ajusta a derecho.
+Sin embargo, cumple con hacer presente que, el acto administrativo en cuestión ha sido dictado con fecha 19 de junio de 2019, para luego, ser ingresado a esta Entidad de Control el día 15 de junio de 2021.
+Al respecto, es del caso precisar que la tardanza señalada implica una infracción al artículo 3º inciso segundo de la ley Nº 18.575, de Bases Generales de la Administración del Estado, que impone a los órganos de la Administración del Estado el deber de observar los principios de responsabilidad, eficiencia, eficacia, coordinación e impulsión de oficio del procedimiento; del mismo modo, tal demora supone el incumplimiento de lo preceptuado por el artículo 8º del mismo cuerpo legal, el que, como ha informado este Órgano Fiscalizador, entre otros, en sus dictámenes Nºs. 53.114 y 27.815, ambos de 2008; 43.321 y 66.160, ambos de 2009 y 9.382, de 2010, exige a dichos órganos el actuar por propia iniciativa en el cumplimiento de sus funciones, procurando la simplificación y rapidez de los trámites.
+Asimismo, el retardo en la tramitación del acto en examen contraviene lo previsto en el artículo 7º de la ley Nº 19.880, de Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado, relativo al principio de celeridad, conforme al cual las autoridades y funcionarios deben actuar por propia iniciativa en la iniciación del procedimiento de que se trate y en su prosecución, haciendo expeditos los trámites pertinentes.
+En consecuencia, esa Cartera de Estado deberá, en lo sucesivo, remitir los actos administrativos que deban cumplir con el trámite de toma de razón, dentro de un tiempo prudente, que se ajuste a las normas expuestas previamente.
+Con el alcance que antecede, se ha dado curso al instrumento del epígrafe.
+Por orden del Contralor General de la República.- Saluda atentamente a Ud., David Sebastián Inda Costa, Jefe de Departamento (S).
