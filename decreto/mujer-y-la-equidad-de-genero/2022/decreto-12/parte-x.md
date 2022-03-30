@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Juana Emilia Vergara Guajardo, cédula de identidad N° 13.054.902-0, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Maule, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado 5º de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
