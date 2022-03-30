@@ -1,0 +1,11 @@
+Otórgase concesión Servicio Intermedio de Telecomunicaciones, a la empresa Amazon Kuiper Chile SpA, RUT N° 77.423.155-2, con domicilio en El Golf N° 150, piso 10, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para instalar, operar y explotar Estaciones Terrenas TT&C (Rastreo, Telemetría y Comando) y Gateway (Terrenas), que se conectarán a la Constelación Satelital Kuiper System, en las bandas de Frecuencias del Servicio por Satélite, según se indica a continuación:
+2. Ubicación de las estaciones:
+La conexión a las redes públicas existentes, será a través de medios propios o de terceros debidamente autorizados.
+3. La zona de servicio de la concesión corresponderá al territorio nacional (continental e insular).
+4. El periodo de vigencia de la presente concesión será de 30 años, contados desde la publicación en el Diario Oficial del decreto que autorice la concesión solicitada.
+5. Los plazos serán los que se indican a continuación:
+6. La concesionaria deberá informar, dentro de los primeros 5 días hábiles de los meses de febrero, junio y octubre de cada año, el número de estaciones en el sistema hasta el último día hábil del mes inmediatamente anterior a la presentación. En caso de no hacerlo, la Subsecretaría, procederá de acuerdo a los procedimientos de cálculo para el cobro de los derechos establecidos en el Reglamento respectivo, sobre las bases de los antecedentes de que disponga u obtenga.
+7. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+8. Déjese sin efecto el decreto supremo Nº 225, de 03.12.2021, del Ministerio de Transportes y Telecomunicaciones.
+9. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
