@@ -1,0 +1,2 @@
+Desígnese como integrante y Presidente de la Comisión de Usuarios del Sistema del Seguro de Cesantía, establecida en los artículos 55 a 58 de la ley N° 19.728, a don Francisco Javier Parro Greco, Cédula de Identidad N° 10.933.408-1, a contar del 29 de diciembre del año 2020.
+Por razones de buen servicio, don Francisco Javier Parro Greco deberá dar cumplimiento a sus funciones como integrante y Presidente de la Comisión de Usuarios ya referida, a contar del 29 de diciembre de 2020 y sin esperar la total tramitación del presente decreto.
