@@ -1,0 +1,11 @@
+APRUEBA NUEVO REGLAMENTO ORGÁNICO DEL MINISTERIO DEL MEDIO AMBIENTE Y DEJA SIN EFECTO EL DECRETO N° 62, DE 2014, DE LA MISMA INSTITUCIÓN
+Núm. 13.- Santiago, 24 de junio de 2020.
+Vistos:
+Lo dispuesto en el artículo 32 N° 6 de la Constitución Política de la República; en el artículo 74 de la ley N° 19.300 , sobre Bases Generales del Medio Ambiente; en el decreto con fuerza de ley N° 4, de 2010, del Ministerio Secretaría General de la Presidencia, que Fija Planta del Personal del Ministerio del Medio Ambiente y del Servicio de Evaluación Ambiental y regula las demás materias a que se refiere el artículo segundo transitorio de la ley N° 20.417; en el artículo 27 de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto con fuerza de ley N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en la resolución N° 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y en la demás normativa aplicable.
+Considerando:
+1. Que, el artículo 74 de la ley N° 19.300 estableció que un reglamento determinará la distribución temática en las Divisiones del Ministerio del Medio Ambiente, de conformidad a lo señalado en la ley N° 18.575.
+2. Que, el DS N° 62, de 2014, de este Ministerio, estableció la organización interna y las funciones del Ministro, del Subsecretario, de los Secretarios Regionales Ministeriales y de las Divisiones del Ministerio.
+3. Que, considerando los impactos del cambio climático en Chile y el Informe Especial sobre Calentamiento Global 1, 5°, resumen para responsables de políticas, del año 2018, elaborado por el Panel Intergubernamental de Cambio Climático (IPCC), es necesario adecuar la normativa que rige la organización interna del Ministerio, con la finalidad de lograr un mejor desempeño en el cumplimiento de sus funciones, en particular, establecer una nueva reestructuración de sus Divisiones.
+4. Que, para facilitar el conocimiento y aplicación de la nueva organización interna, se estima conveniente la dictación de un nuevo reglamento orgánico y dejar sin efecto del DS N° 62, de 2014, ya mencionado.
+Decreto:
+Apruébese el siguiente Reglamento Orgánico del Ministerio del Medio Ambiente:
