@@ -1,0 +1,12 @@
+DESIGNA EN COMISIÓN DE SERVICIOS AL EXTRANJERO A DOÑA MARÍA JOSÉ ZALDÍVAR LARRAÍN, SUBSECRETARIA DE PREVISIÓN SOCIAL
+Núm. 37.- Santiago, 19 de junio de 2019.
+Vistos:
+El DFL Nº 25, de 1959, del Ministerio de Hacienda, lo dispuesto en los artículos 75, 76, 77 y 78 del DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, Estatuto Administrativo; en la Ley Nº 21.125, de Presupuesto para el Sector Público año 2019; en la resolución Nº 6, de 2019, de la Contraloría General de la República; en el decreto supremo Nº 275, de 2017, del Ministerio de Relaciones Exteriores; en el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto supremo Nº 413, de 2018, del Ministerio del Interior y Seguridad Pública; y en el decreto supremo Nº 23, de 2018, del Ministerio del Trabajo y Previsión Social, y
+Teniendo presente:
+1.- Que, la Organización Iberoamericana de Seguridad Social ha convocado a la XI Edición del Congreso de Prevención de Riesgos Laborales en Iberoamérica, Prevencia 2019, que tendrá lugar en la ciudad de Bilbao, España, los días 24 y 25 de junio de 2019.
+2.- Que, la referida convocatoria se ha hecho extensiva a todos los agentes relacionados con la prevención y protección de riesgos laborales, propiciando así el intercambio de experiencias y conocimientos, con el fin de analizar la situación de la seguridad y salud en el trabajo ante las nuevas formas de trabajo y los avances tecnológicos que se están produciendo, con el objetivo de mejorar los niveles de prevención de riesgos laborales de los trabajadores de la región.
+3.- Que, además durante los días 22 y 23 de junio de 2019, se realizará una agenda cultural para Ministros y máximos responsables de la Seguridad y Salud en el Trabajo.
+4.- Que, dichas actividades se enmarcan dentro del ámbito de competencia de la Subsecretaría de Previsión Social, resultando pertinente la asistencia de doña María José Zaldívar Larraín, Subsecretaria de Previsión Social.
+5.- Que, mediante oficio ordinario Nº 0239, de fecha 19 de junio de 2019, el Jefe de Gabinete (S) del Ministro del Trabajo y Previsión Social, autorizó la comisión de servicios de la Subsecretaria.
+6.- Que, los gastos de alojamiento, traslados internos y alimentación hasta el día 24 de junio de 2019, serán solventados por los organizadores, en tanto, los gastos involucrados por los días 25 y 26 de junio serán de cargo de la Subsecretaría de Previsión Social.
+Decreto:
