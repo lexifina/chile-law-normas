@@ -1,0 +1,7 @@
+Desígnese en comisión de servicios al extranjero, del 21 al 27 de junio de 2019, a doña María José Zaldívar Larraín, Subsecretaria de Previsión Social, Planta, Directiva, grado C EUS, cédula de identidad Nº 8.770.449-1, para participar en la agenda cultural para Ministros y máximos responsables de la Seguridad y Salud en el Trabajo, los días 22 y 23 de junio de 2019, y en la XI Edición del Congreso de Prevención de Riesgos Laborales en Iberoamérica, Prevencia 2019, que tendrá lugar los días 24 y 25 de junio de 2019, en la ciudad de Bilbao, España.
+Se declara que doña María José Zaldívar Larraín, tendrá derecho a percibir las remuneraciones propias de su cargo durante el desempeño de esta Comisión; pasajes aéreos, gastos de traslado, tasas de embarque, seguro, y a un viático correspondiente a USD 70 diarios, incrementados en un 517,84%, equivalente a USD 432,48 diarios, por el día 25 de junio de 2019, y a un 40% de un viático normal, equivalente a USD 172,99 por el día 26 de junio de 2019, con un viático total de USD 605,47.
+Por razones de buen desempeño, doña María José Zaldívar Larraín, deberá dar cumplimiento a la presente comisión de servicios, sin esperar la total tramitación de este decreto.
+Impútese el gasto que demanda el presente decreto a los siguientes Ítem del Presupuesto Corriente para el año 2019, de la Subsecretaría de Previsión Social:
+21-01-004-007.- Viáticos, comisiones de servicios al extranjero, personal de planta.
+22-08-007.- Pasajes y fletes.
+22-10-999.- Seguros - Otros.
