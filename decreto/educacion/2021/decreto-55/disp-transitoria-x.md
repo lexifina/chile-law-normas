@@ -1,0 +1,1 @@
+Artículo transitorio: Lo indicado en los numerales 6 y 7 del artículo primero y en los numerales 5 y 6 del artículo segundo, entrarán en vigencia a partir de la primera convocatoria a que se llame una vez publicado el presente acto.
