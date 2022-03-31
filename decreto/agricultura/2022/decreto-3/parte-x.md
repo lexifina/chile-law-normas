@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don José Ignacio Pinochet Olave, cédula nacional de identidad Nº 8.732.894-6, al cargo de Subsecretario Agricultura, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
