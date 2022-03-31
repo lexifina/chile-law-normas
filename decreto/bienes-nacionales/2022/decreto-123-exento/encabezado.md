@@ -1,0 +1,9 @@
+ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SECRETARIO(A) REGIONAL MINISTERIAL DE BIENES NACIONALES DE LAS REGIONES DE TARAPACÁ, ATACAMA, COQUIMBO, METROPOLITANA, ARICA Y PARINACOTA Y ÑUBLE
+Núm. 123 exento.- Santiago, 22 de marzo de 2022.
+Vistos:
+Las necesidades del Servicio; lo establecido en los artículos 24, 38 y 110 de la Constitución Política de la República de Chile; artículos 1 y 2 del DFL N°1-19.653 que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículos 61, 62 y 63 del DFL 1-19.175, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; artículos 79 y siguientes del DFL N°29, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; ley N° 19.880, sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; artículo 1° N° 22 del decreto N° 19, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+Que, es imprescindible establecer normas para la subrogación del cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de las Regiones de Tarapacá, Atacama, Coquimbo, Metropolitana, Arica y Parinacota y Ñuble, atendida la naturaleza de la función ejercida por estas autoridades;
+Que, el nombramiento de la Autoridad y funcionarios/as de esta Secretaría de Estado a cargo de firmar los actos administrativos en plataforma Siaper asociados a la presente materia, se encuentran en proceso de contratación, por lo que una vez concretados, el presente decreto será tramitado en sistema Siaper TRA.
+Que, por razones de buen servicio se requiere establecer orden de subrogación.
+Decreto:
