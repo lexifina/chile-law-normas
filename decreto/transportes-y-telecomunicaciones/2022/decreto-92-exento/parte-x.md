@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, cuyo titular es la empresa ATC Sitios de Chile S.A., RUT Nº 76.101.962-7, con domicilio en calle Cerro El Plomo Nº 5420, oficina 405, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar su concesión, en el sentido de rectificar la dirección del siguiente sitio de infraestructura física, autorizado mediante el decreto exento Nº 868, de 2019 , según se indica a continuación:
+Para la Región de Ñuble:
+Las demás características técnicas y plazos, se mantendrán inalterables de acuerdo al decreto exento Nº 868, de 2019, del Ministerio de Transportes y Telecomunicaciones, que autorizó las instalaciones.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
