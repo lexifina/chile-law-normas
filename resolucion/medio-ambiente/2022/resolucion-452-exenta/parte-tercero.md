@@ -1,0 +1,1 @@
+Tercero. Tener presente que el incumplimiento de la presente instrucción configurará la infracción contenida en las letras c) y e) del artículo 35 de la LOSMA, lo que faculta a esta Superintendencia para ejercer su potestad sancionatoria en conformidad a la ley.
