@@ -1,0 +1,1 @@
+Artículo tercero: Derógase el decreto exento Nº 125, de 2018, del Ministerio de Agricultura, que dispone orden de subrogación del Secretario/a Regional Ministerial de Agricultura de la Región de Magallanes y la Antártica Chilena.
