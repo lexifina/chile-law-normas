@@ -1,0 +1,2 @@
+Acéptese, a contar del día 2 de diciembre de 2020, la renuncia voluntaria de doña Carla Mirta Guaita Carrizo, cédula nacional de identidad Nº14.114.562-2, a su cargo como Secretaria Regional Ministerial de la Región de Atacama, grado 4º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Copiapó.
+Se deja constancia que doña Carla Mirta Guaita Carrizo, no se encuentra sujeta a investigación sumaria ni sumario administrativo.
