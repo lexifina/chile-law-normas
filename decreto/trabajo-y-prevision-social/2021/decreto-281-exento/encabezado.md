@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LA DIRECCIÓN GENERAL DEL CRÉDITO PRENDARIO APROBADO POR DECRETO SUPREMO Nº 77 DE 1995, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 281 exento.- Santiago, 20 de diciembre de 2021.
+Visto:
+Lo dispuesto en el artículo 134 de la ley Nº 11.764, en el artículo 24 de la ley Nº 16.395; en el artículo único de la ley Nº 17.538; en la Ley Nº 20.830 que crea el Acuerdo de Unión Civil; en el DS Nº 28, de 1994; en el DS Nº 77, de 1995 ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; las resoluciones Nº 6 y 7, de 2019, de la Contraloría General de la República; la facultad que me confiere el artículo 32 Nº 6, de la Constitución Política de la República; el decreto supremo Nº 87, de 2021 del Ministerio del Interior y Seguridad Pública, que nombra al Sr. Ministro del Trabajo y Previsión Social, y decreto supremo Nº 87, de 2021 del Ministerio del Interior y Seguridad Pública, que nombra al Sr. Ministro del Trabajo y Previsión Social.
+Decreto:
