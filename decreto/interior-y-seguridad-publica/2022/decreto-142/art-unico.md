@@ -1,0 +1,1 @@
+Artículo único: Extiéndase hasta el 30 de abril de 2022 la vigencia del decreto supremo N° 295 del Ministerio del Interior y Seguridad Pública del año 2021 . Lo anterior, sin perjuicio de eventuales modificaciones en atención a la evolución que experimente el brote de COVID-19 en el territorio nacional.
