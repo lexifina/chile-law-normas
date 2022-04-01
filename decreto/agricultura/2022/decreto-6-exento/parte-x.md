@@ -1,0 +1,5 @@
+1. Fíjense las siguientes tarifas, expresadas en Unidades Tributarias Mensuales (UTM), para ser aplicadas en cada tipo de análisis que se indica, que efectúe el Servicio Agrícola y Ganadero a solicitud de terceros, según una aplicación gradual en dos años:
+2. Páguese por los interesados las tarifas fijadas en el presente decreto, en forma previa a la realización de los análisis, de acuerdo con la categoría que corresponda, según lo definido precedentemente.
+3. Téngase presente que los años I y II de la aplicación gradual de los valores contenidos en este decreto, corresponden al que inicia con la entrada en vigencia del mismo y el siguiente.
+4. Déjese constancia que, al momento del pago, a las tarifas anteriormente indicadas, debe agregarse el Impuesto al Valor Agregado (IVA), por corresponder a actividades comprometidas en los números 3 y 4 del artículo 20 de la Ley sobre Impuesto a la Renta (DL 824 de 1974).
+5. Declárese que el presente decreto regirá a contar del primer día hábil del mes siguiente a su publicación en el Diario Oficial.
