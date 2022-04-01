@@ -1,9 +1,0 @@
-ESTABLECE ORDEN DE SUBROGACIÓN DEL DIRECTOR NACIONAL DEL INSTITUTO DE DESARROLLO AGROPECUARIO Y DEJA SIN EFECTO DECRETO QUE INDICA
-Núm. 26 exento.- Santiago, 10 de marzo de 2022.
-Vistos:
-El DFL N° 294 de 1960 del Ministerio de Hacienda que establece funciones y estructura del Ministerio de Agricultura; la ley N° 18.910 que sustituye la ley orgánica del Instituto de Desarrollo Agropecuario; la ley N° 18.834 sobre Estatuto Administrativo; la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley N° 19.882 que regula Nueva Política de personal a los Funcionarios Públicos que indica; el decreto N° 87, de 2018, del Ministerio de Agricultura, que nombra al Director Nacional del Instituto de Desarrollo Agropecuario; el decreto supremo N° 19, de 2001 del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; el decreto exento N° 15 de 2020, del Ministerio de Agricultura; el oficio N° 70-000845/2022, de 3 de marzo de 2022, del Director Nacional del Instituto de Desarrollo Agropecuario, y la resolución N° 6, de 2019, de la Contraloría General de la República.
-Considerando:
-Que, por medio del decreto exento N° 15 de 2020, del Ministerio de Agricultura, se determinó el orden de Subrogación del Director Nacional del Instituto de Desarrollo Agropecuario (INDAP).
-Que, mediante su oficio N°70-000845/2022, de 3 de marzo de 2022, el Director Nacional de INDAP solicitó, por razones de buen servicio, establecer un nuevo orden de subrogación de su Director Nacional, para el caso de ausencia o impedimento del titular.
-Que, en conformidad con lo expuesto, se hace necesario actualizar el orden de subrogación de dicha autoridad, mediante el correspondiente acto administrativo,
-Decreto:
