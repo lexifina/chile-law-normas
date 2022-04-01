@@ -1,0 +1,5 @@
+I. Autorízase, en atención a que han transcurrido más de cinco años contados desde la inscripción de las referidas prohibiciones de enajenar de los vehículos en el Registro de Vehículos Motorizados, el alzamiento de las referidas prohibiciones constituidas sobre los siguientes vehículos:
+II. Déjase constancia respecto a que, a fin de concretar el alzamiento de las prohibiciones de enajenar los vehículos individualizados en el numeral precedente, los dueños de estos deberán concurrir a las oficinas correspondientes del Servicio de Registro Civil e Identificación con una copia del presente acto administrativo y solicitar el alzamiento respectivo, pagando los importes correspondientes.
+III. Notifíquese la presente resolución exenta al Servicio de Registro Civil e Identificación.
+IV. Remítase copia de la presente resolución exenta a la Subsecretaría de Energía.
+V. Publíquese la presente resolución exenta en el Diario Oficial, el día 1° o 15 del mes siguiente a su dictación, o al día siguiente si fuese inhábil.
