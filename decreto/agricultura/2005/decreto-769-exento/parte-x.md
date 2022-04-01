@@ -1,134 +1,227 @@
 1.- Fíjase las siguientes tarifas a los análisis que practiquen los Laboratorios de Protección Pecuaria del Servicio Agrícola y Ganadero, a solicitud de terceros, que se indican a continuación:
 ANALISIS DE VIROLOGIA PECUARIA
 Tipos de Análisis
-PCR - Polymerase Chain Reaction Valor por
-para diagnóstico molecular análisis
-en UTM
-1 PCR General Virus Acido
+PCR - Polymerase Valor
+Chain Reaction por
+para diagnóstico análisis
+molecular en UTM
+1 PCR General
+Virus Acido
 Deoxyribonucleico
 Virus DNA 0,9180
 2 RT PCR en un paso 1,5574
 3 RT PCR anidado 1,7582
-4 Enzimas de restricción 0,6407
+4 Enzimas de
+restricción 0,6407
 Técnica ELISA
 5 Fiebre Aftosa 3abc 0,0641
 6 Fiebre Aftosa AOC 0,0472
-7 Estomatitis Vesicular 0,0472
-8 Bronquitis Infecciosa Aviar 0,0639
+7 Estomatitis
+Vesicular 0,0472
+8 Bronquitis
+Infecciosa Aviar 0,0639
 9 Reovirus Aviar 0,0639
-10 Rinotraqueítis del Pavo (TRT) 0,0786
-11 Encefalomielitis Aviar (EMA) 0,0769
-12 Retículo endoteliosis en pollos
-(REV) 0,0769
-13 Anemia del pollo (CAV) 0,0769
-14 Mixomatosis del conejo 0,1004
-15 Influenza Aviar 0,0583
-16 Leucosis Aviar Cepa J 0,0853
-17 Diarrea Viral Bovina (DVB)
+10 Rinotraqueítis
+del Pavo (TRT) 0,0786
+11 Encefalomielitis
+Aviar (EMA) 0,0769
+12 Retículo
+endoteliosis
+en pollos(REV) 0,0769
+13 Anemia del pollo
+(CAV) 0,0769
+14 Mixomatosis
+del conejo 0,1004
+15 Influenza
+Aviar 0,0583
+16 Leucosis Aviar
+Cepa J 0,0853
+17 Diarrea Viral
+Bovina (DVB)
 Anticuerpo 0,1063
-18 Diarrea Viral Bovina (DVB)
+18 Diarrea Viral
+Bovina (DVB)
 Antígeno 0,1294
 19 Eliminado.
-20 Leucosis Enzoótica Bovina 0,0727
-21 TGE-Gastroenteritis Transmisible
+20 Leucosis
+Enzoótica
+Bovina 0,0727
+21 TGE-
+Gastroenteritis
+Transmisible
 Porcina 0,0967
-22 TGE-Coronavirus diferencial 0,1000
-23 Enfermedad de Aujeszky 0,0685
-24 Peste Porcina Clásica (PPC)
+22 TGE-
+Coronavirus
+diferencial 0,1000
+23 Enfermedad
+de Aujeszky 0,0685
+24 Peste Porcina
+Clásica (PPC)
 (Anticuerpo) 0,0937
-25 Peste Porcina Clásica (PPC)
+25 Peste Porcina
+Clásica (PPC)
 (Antígeno) 0,1592
 26 Lengua Azul 0,1175
-27 Maedi-Visna y CAE Monofásico 0,0776
-28 Maedi-Visna y CAE Bifásico 0,1398
+27 Maedi-Visna
+y CAE
+Monofásico 0,0776
+28 Maedi-Visna
+y CAE Bifásico 0,1398
 Análisis Virología Pecuaria
-Valor por
-Tipos de Análisis análisis
+Tipos de Análisis
+IDAG Valor
+(Inmunodifusión por
+en Agar) análisis
 en UTM
-IDAG (Inmunodifusión en Agar)
-29 Laringotraqueitis Aviar (LT) 0,1030
-30 Anemia Infecciosa Equina AIE 0,0718
-31 Leucosis Enzoótica Bovina 0,0438
-32 Enfermedad Hemorrágica del venado
+29 Laringotraqueitis
+Aviar (LT) 0,1030
+30 Anemia
+Infecciosa
+Equina AIE 0,0718
+31 Leucosis
+Enzoótica
+Bovina 0,0438
+32 Enfermedad
+Hemorrágica
+del venado
 (EEH) 0,1388
-33 Artritis y Encefalitis Caprina
-(CAE) 0,1026
+33 Artritis
+y Encefalitis
+Caprina (CAE) 0,1026
 34 Maedi-Visna 0,0925
 35 Lengua Azul 0,0611
 36 Fiebre Aftosa 0,0499
 37 Influenza Aviar 0,0438
-38 Mixomatosis 0,1030
-IHA (Inhibición de Hemoaglutinación)
-39 Influenza Equina (cepa A1 y A2) 0,0506
-40 Síndrome caída de postura EDS 0,0506
-41 Parainfluenza-3 PI-3 0,0509
-42 Parvovirus Porcino 0,0509
-43 Encefalomielitis Equina Cepa
+38 Mixomatosis
+IHA
+(Inhibición
+de
+Hemoaglutinación) 0,1030
+39 Influenza Equina
+(cepa A1 y A2) 0,0506
+40 Síndrome caída
+de postura EDS 0,0506
+41 Parainfluenza-3
+PI-3 0,0509
+42 Parvovirus
+Porcino 0,0509
+43 Encefalomielitis
+Equina Cepa
 Oeste 0,0755
-44 Encefalomielitis Equina Cepa Este 0,0755
-45 Encefalomielitis Equina Cepa
+44 Encefalomielitis
+Equina Cepa Este 0,0755
+45 Encefalomielitis
+Equina Cepa
 Venezuela 0,0755
 46 Infuenza Aviar 0,0467
 2.- Fíjase las siguientes tarifas a los análisis que practiquen los Laboratorios de Protección Pecuaria del Servicio Agrícola y Ganadero, a solicitud de terceros, en los cuales el usuario aporta el KIT ELISA, el Antígeno y Antisuero o si aporta el Antígeno.
 ANALISIS DE VIROLOGIA PECUARIA
 Tipos de Análisis
-Técnica ELISA (si el usuario aporta
-el KIT ELISA de Diagnóstico) UTM
-01 Bronquitis Infecciosa Aviar 0,041
+Técnica ELISA (si
+el usuario aporta
+el KIT ELISA
+de Diagnóstico) UTM
+01 Bronquitis
+Infecciosa Aviar 0,041
 02 Reovirus Aviar 0,041
-03 Rinotraqueítis del Pavo (TRT) 0,041
-04 Encefalomielitis Aviar (EMA) 0,041
-05 Retículo endoteliosis 0,041
-06 Anemia del pollo (CAV) 0,041
+03 Rinotraqueítis
+del Pavo (TRT) 0,041
+04 Encefalomielitis
+Aviar (EMA) 0,041
+05 Retículo
+endoteliosis 0,041
+06 Anemia del pollo
+(CAV) 0,041
 07 Mixomatosis 0,041
 08 Influenza Aviar 0,022
-09 Leucosis Aviar Cepa J 0,041
-10 Diarrea Viral Bovina (DVB) Anticuerpo 0,041
-11 Diarrea Viral Bovina (DVB) Antígeno 0,041
+09 Leucosis Aviar
+Cepa J 0,041
+10 Diarrea Viral
+Bovina (DVB)
+Anticuerpo 0,041
+11 Diarrea Viral
+Bovina (DVB)
+Antígeno 0,041
 12 Eliminado.
-13 Leucosis Enzoótica Bovina 0,041
-14 TGE-Gastroenteritis Transmisible
+13 Leucosis
+Enzoótica
+Bovina 0,041
+14 TGE-
+Gastroenteritis
+Transmisible
 Porcina 0,041
-15 TGE-Coronavirus diferencial 0,041
-16 Enfermedad de Aujeszky 0,041
-17 Peste Porcina Clásica (PPC)
+15 TGE-Coronavirus
+diferencial 0,041
+16 Enfermedad
+de Aujeszky 0,041
+17 Peste Porcina
+Clásica (PPC)
 (Anticuerpo) 0,041
-18 Peste Porcina Clásica (PPC)
+18 Peste Porcina
+Clásica (PPC)
 (Antígeno) 0,041
 19 Lengua Azul 0,041
-20 Maedi-Visna y CAE Monofásico 0,041
-21 Maedi-Visna y CAE Bifásico 0,041
-IDAG Inmunodifusión en Agar (si el
-usuario aporta el Antígeno y Antisuero)
-22 Anemia Infecciosa Equina (AIE) 0,043
-23 Leucosis Enzoótica Bovina (LEB) 0,043
-24 Enfermedad Hemorrágica del venado
+20 Maedi-Visna
+y CAE Monofásico 0,041
+21 Maedi-Visna
+y CAE Bifásico 0,041
+IDAG
+Inmunodifusión
+en Agar (si el
+usuario aporta
+el Antígeno y
+Antisuero)
+22 Anemia Infecciosa
+Equina (AIE) 0,043
+23 Leucosis Enzoótica
+Bovina (LEB) 0,043
+24 Enfermedad
+Hemorrágica
+del venado
 (EEH) 0,043
-25 Artritis y Encefalitis Caprina (CAE) 0,043
+25 Artritis y
+Encefalitis
+Caprina (CAE) 0,043
 26 Maedi-Visna 0,043
 27 Lengua Azul 0,043
-28 Laringotraqueitis Aviar 0,043
+28 Laringotraqueitis
+Aviar 0,043
 29 Mixomatosis 0,043
-30 Influenza Aviar 0,025
-IHA Inhibición de Hemoaglutinación
-(si el usuario aporta el Antígeno)
-31 Influenza Equina (cepa A1 y A2) 0,049
-32 Síndrome caída de postura EDS 0,049
-33 Parainfluenza-3 PI-3 0,049
+30 Influenza Aviar
+IHA Inhibición de
+Hemoaglutinación
+(si el usuario
+aporta el
+Antígeno) 0,025
+31 Influenza
+Equina (cepa A1
+y A2) 0,049
+32 Síndrome caída
+de postura EDS 0,049
+33 Parainfluenza-3
+PI-3 0,049
 34 Parvovirus Porcino 0,049
 35 Influenza Aviar 0,031
 3.- Las condiciones de aporte de los materiales y reactivos las determinará el Servicio Agrícola y Ganadero, a través de una autorización especial, la cual definirá aspectos tales como calidad, proveedor, cantidad, marca, país de origen, características técnicas, etc. Con el objeto que el usuario pueda optar a las tarifas definidas en el número 2.- del presente decreto.
 4.- Fíjase las siguientes tarifas a los análisis que practiquen los Laboratorios de Protección Pecuaria del Servicio Agrícola y Ganadero, a solicitud de terceros, que se indican a continuación:
-Inoculación de Huevos Embrionados Primer
+Inoculación de Huevos
+Embrionados Primer
 Pasaje (tórula) U.T.M. 0,287
-Inoculación de Huevos Embrionados Segundo
+Inoculación de Huevos
+Embrionados Segundo
 Pasaje (tórula) U.T.M. 0,231
-Inoculación de Huevos Embrionados Primer y
-Segundo Pasaje (tórula) U.T.M. 0,520
-Inoculación de Huevos Embrionados Primer
+Inoculación de Huevos
+Embrionados Primer y
+Segundo Pasaje
+(tórula) U.T.M. 0,520
+Inoculación de Huevos
+Embrionados Primer
 Pasaje (órgano) U.T.M. 0,267
-Pruebas complementarias (Identificación) U.T.M. 0,171
-Pruebas complementarias (Patogenicidad) U.T.M. 3,051
+Pruebas
+complementarias
+(Identificación) U.T.M. 0,171
+Pruebas complementarias
+(Patogenicidad) U.T.M. 3,051
 5.- ELIMINADO.
 6.- Las tarifas que se fijan en el presente decreto para los análisis indicados no incluyen el Impuesto al Valor Agregado (I.V.A.).
 7.- Derógase el decreto de Agricultura Nº 647, de 28 de diciembre de 2004.
