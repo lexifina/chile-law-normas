@@ -1,0 +1,1 @@
+Artículo primero.- Sin perjuicio de lo dispuesto en los artículos siguientes, las disposiciones de esta ley entrarán en vigencia a partir del primer día del mes subsiguiente a la fecha de su publicación en el Diario Oficial.
