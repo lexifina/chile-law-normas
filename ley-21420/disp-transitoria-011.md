@@ -1,0 +1,1 @@
+Artículo undécimo.- Dentro de los seis meses siguientes a la entrada en vigencia del artículo 10 deberá procederse a la modificación del Reglamento del Código de Minería y de todos los demás reglamentos o normas administrativas, que fuere necesario atendido lo dispuesto en el artículo 10.
