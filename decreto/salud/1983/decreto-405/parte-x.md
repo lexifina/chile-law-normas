@@ -166,6 +166,7 @@ benzofurano
 propan-2-amina
 MDAI 5,6-Metilendioxi-
 2-aminoindano.
+N - Etil Heptedrona 2- (etilamino) -1-fenylheptan-1-ona
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano
 y sus isómeros ópticos
