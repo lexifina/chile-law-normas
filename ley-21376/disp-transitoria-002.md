@@ -1,0 +1,1 @@
+Artículo segundo.- La resolución fundada a que se refiere el inciso final del artículo 115, incorporado por el número 4 del artículo único de esta ley, deberá emitirse en el plazo de nueve meses contado desde la publicación de esta ley.
