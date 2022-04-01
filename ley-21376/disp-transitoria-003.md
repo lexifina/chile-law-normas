@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones reglamentarias al decreto supremo Nº 26, de 1987, del Ministerio del Trabajo y Previsión Social , que aprueba el Reglamento de Trabajo a Bordo en Naves de la Marina Mercante Nacional, deberán ser dictadas en el plazo de noventa días contado desde la entrada en vigencia de esta ley.".
