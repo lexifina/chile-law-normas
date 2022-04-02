@@ -3,7 +3,8 @@
 I REGIÓN DE TARAPACÁ
 INSPECCIÓN PROVINCIAL DEL TRABAJO DE IQUIQUE
 Ciudad : Iquique
-Jurisdicción : Iquique, Huara, Camiña, Colchane,
+Jurisdicción : Iquique, Huara,
+Camiña, Colchane,
 Pica
 Mod. Atención : Permanente
 INSPECCIÓN COMUNAL DEL TRABAJO DE POZO ALMONTE
@@ -17,12 +18,14 @@ Mod. Atención : Permanente
 II REGIÓN DE ANTOFAGASTA
 Inspección Provincial del Trabajo de Antofagasta
 Ciudad : Antofagasta
-Jurisdicción : Antofagasta, Sierra Gorda, Mejillones,
+Jurisdicción : Antofagasta, Sierra
+Gorda, Mejillones,
 Taltal
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de El Loa
 Ciudad : Calama
-Jurisdicción : Calama, San Pedro de Atacama, Ollagüe
+Jurisdicción : Calama, San Pedro de Atacama,
+Ollagüe
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Tocopilla
 Ciudad : Tocopilla
@@ -43,7 +46,8 @@ Mod. atención : Intermitente
 III REGIÓN DE ATACAMA
 Inspección Provincial del Trabajo de Copiapó
 Ciudad : Copiapó
-Jurisdicción : Copiapó, Tierra Amarilla, Caldera
+Jurisdicción : Copiapó, Tierra Amarilla,
+Caldera
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Chañaral
 Ciudad : Chañaral
@@ -51,8 +55,9 @@ Jurisdicción : Chañaral, Diego de Almagro
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Huasco
 Ciudad : Vallenar
-Jurisdicción : Vallenar, Alto del Carmen, Huasco,
-Freirina
+Jurisdicción : Vallenar,
+Alto del Carmen,
+Huasco, Freirina
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Caldera
 Ciudad : Caldera
@@ -73,12 +78,14 @@ Jurisdicción : La Serena y La Higuera
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Limarí
 Ciudad : Ovalle
-Jurisdicción : Ovalle, Río Hurtado, Combarbalá, Monte
+Jurisdicción : Ovalle, Río Hurtado,
+Combarbalá, Monte
 Patria, Punitaqui
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Choapa
 Ciudad : Illapel
-Jurisdicción : Illapel, Salamanca, Los Vilos, Canela
+Jurisdicción : Illapel, Salamanca,
+Los Vilos, Canela
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Coquimbo
 Ciudad : Coquimbo
@@ -103,44 +110,56 @@ Mod. atención : Intermitente
 V REGIÓN DE VALPARAÍSO
 Inspección Provincial del Trabajo de Valparaíso
 Ciudad : Valparaíso
-Jurisdicción : Valparaíso, Juan Fernández, Isla de Pascua
+Jurisdicción : Valparaíso,
+Juan Fernández,
+Isla de Pascua
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Rapa Nui
 Comuna : Isla de Pascua.
-Jurisdicción : Sector Insular de la Región de Valparaíso.
+Jurisdicción : Sector Insular de la Región de
+Valparaíso.
 Mod. atención : Permanente.
 Inspección Provincial del Trabajo de San Felipe
 Ciudad : San Felipe
-Jurisdicción : San Felipe, Putaendo, Santa María,
-Panquehue, Llaillay, Catemu
+Jurisdicción : San Felipe, Putaendo,
+Santa María,
+Panquehue, Llaillay,
+Catemu
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Quillota
 Ciudad : Quillota
-Jurisdicción : Quillota, La Cruz, La Calera, Nogales,
-Hijuelas
+Jurisdicción : Quillota, La Cruz,
+La Calera,
+Nogales, Hijuelas
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de San Antonio
 Ciudad : San Antonio
-Jurisdicción : San Antonio, Cartagena, El Tabo, El
-Quisco, Algarrobo, Santo Domingo
+Jurisdicción : San Antonio, Cartagena,
+El Tabo, El Quisco,
+Algarrobo, Santo
+Domingo
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Los Andes
 Ciudad : Los Andes
-Jurisdicción : Los Andes, San Esteban, Calle Larga,
+Jurisdicción : Los Andes, San Esteban,
+Calle Larga,
 Rinconada de Los Andes
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Petorca
 Ciudad : La Ligua
-Jurisdicción : Petorca, La Ligua, Cabildo, Zapallar,
+Jurisdicción : Petorca, La Ligua,
+Cabildo, Zapallar,
 Papudo
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Viña del Mar
 Ciudad : Viña del Mar
-Jurisdicción : Viña del Mar, Concón, Quintero, Puchuncaví
+Jurisdicción : Viña del Mar, Concón,
+Quintero, Puchuncaví
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Marga Marga
 Ciudad : Quilpué
-Jurisdicción : Quilpué, Villa Alemana, Limache, Olmué
+Jurisdicción : Quilpué, Villa Alemana,
+Limache, Olmué
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Casablanca
 Ciudad : Casablanca
@@ -157,38 +176,50 @@ Mod. atención : Intermitente
 CENTRO DE CONCILIACION Y MEDIACIÓN DE LA V REGIÓN
 Ciudad : Valparaíso
 Jurisdicción
-Conciliación : Concón, Quintero, Puchuncaví, Isla de Pascua, Juan Fernández, Valparaíso, Viña del Mar.
+Conciliación : Concón, Quintero,
+Puchuncaví,
+Isla de Pascua,
+Juan Fernández,
+Valparaíso,
+Viña del Mar.
 Mediación : Todas las comunas de la región.
 Mod. atención : Permanente.
 VI REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 Inspección Provincial del Trabajo de Rancagua
 Ciudad : Rancagua
-Jurisdicción : Rancagua, San Francisco de Mostazal,
-Codegua, Machalí, Olivar, Coltauco, Coínco
+Jurisdicción : Rancagua, San Francisco
+de Mostazal, Codegua,
+Machalí, Olivar,
+Coltauco, Coínco
 y Doñihue
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Colchagua
 Ciudad : San Fernando
-Jurisdicción : San Fernando, Chimbarongo, Placilla,
-Nancagua
+Jurisdicción : San Fernando, Chimbarongo,
+Placilla, Nancagua
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Cardenal Caro
 Ciudad : Pichilemu
-Jurisdicción : Pichilemu, Navidad, Litueche, La Estrella,
+Jurisdicción : Pichilemu, Navidad,
+Litueche, La Estrella,
 Marchigüe, Paredones
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Rengo
 Ciudad : Rengo
-Jurisdicción : Rengo, Malloa, Quinta de Tilcoco, Requínoa
+Jurisdicción : Rengo, Malloa, Quinta
+de Tilcoco, Requínoa
 Mod. atención : Permanente
-Inspección Comunal del Trabajo de San Vicente de Tagua Tagua
+Inspección Comunal del Trabajo de San Vicente de
+Tagua Tagua
 Ciudad : San Vicente de Tagua Tagua
-Jurisdicción : San Vicente, Pichidegua, Peumo
+Jurisdicción : San Vicente, Pichidegua,
+Peumo
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Santa Cruz
 Ciudad : Santa Cruz
-Jurisdicción : Santa Cruz, Lolol, Chépica, Pumanque,
-Palmilla y Peralillo
+Jurisdicción : Santa Cruz, Lolol, Chépica,
+Pumanque, Palmilla y
+Peralillo
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Las Cabras
 Ciudad : Las Cabras
@@ -201,17 +232,20 @@ Mod. atención : Intermitente
 VII REGIÓN DEL MAULE
 Inspección Provincial del Trabajo de Talca
 Ciudad : Talca
-Jurisdicción : Talca, Pelarco, Río Claro, San Clemente,
-San Rafael, Curepto, Pencahue, Maule
+Jurisdicción : Talca, Pelarco, Río Claro,
+San Clemente, San Rafael,
+Curepto, Pencahue, Maule
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Curicó
 Ciudad : Curicó
-Jurisdicción : Curicó, Teno, Romeral, Hualañé, Licantén,
+Jurisdicción : Curicó, Teno, Romeral,
+Hualañé, Licantén,
 Vichuquén, Rauco
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Linares
 Ciudad : Linares
-Jurisdicción : Linares, Yerbas Buenas, Colbún, Longaví
+Jurisdicción : Linares, Yerbas Buenas,
+Colbún, Longaví
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Cauquenes
 Ciudad : Cauquenes
@@ -236,21 +270,27 @@ Mod. atención : Permanente
 VIII REGIÓN DEL BIOBÍO
 Inspección Provincial del Trabajo de Concepción
 Ciudad : Concepción
-Jurisdicción : Concepción, Hualqui, Chiguayante, San
-Pedro de la Paz, Florida, Penco
+Jurisdicción : Concepción, Hualqui,
+Chiguayante,
+San Pedro de la Paz,
+Florida, Penco
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Ñuble
 Eliminado.
 Inspección Provincial del Trabajo de Biobío
 Ciudad : Los Ángeles
-Jurisdicción : Los Ángeles, Cabrero, Tucapel, Antuco,
-Quilleco, Santa Bárbara, Quilaco, Mulchén,
-Negrete, Nacimiento, Laja, San Rosendo,
+Jurisdicción : Los Ángeles, Cabrero,
+Tucapel, Antuco,
+Quilleco, Santa Bárbara,
+Quilaco, Mulchén,
+Negrete, Nacimiento,
+Laja, San Rosendo,
 Alto Biobío, Yumbel
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Arauco
 Ciudad : Lebu
-Jurisdicción : Lebu, Los Álamos, Cañete, Contulmo, Tirúa
+Jurisdicción : Lebu, Los Álamos, Cañete,
+Contulmo, Tirúa
 Mod. atención : Permanente
 Inspección Comunal de Talcahuano
 Ciudad : Talcahuano
@@ -286,24 +326,31 @@ Eliminado.
 CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA VIII REGIÓN
 Ciudad : Concepción
 Jurisdicción
-Conciliación : Chiguayante, Concepción, Florida, Hualpén, Hualqui, San Pedro de la Paz, Talcahuano.
+Conciliación : Chiguayante, Concepción,
+Florida, Hualpén,
+Hualqui, San Pedro de
+la Paz, Talcahuano.
 Mediación : Todas las comunas de la región.
 Mod. atención : Permanente.
 IX REGIÓN DE LA ARAUCANÍA
 Inspección Provincial del Trabajo de Temuco
 Ciudad : Temuco
-Jurisdicción : Temuco, Vilcún, Melipeuco, Cunco, Nueva
-Imperial, Pto. Saavedra, Padre Las Casas,
+Jurisdicción : Temuco, Vilcún, Melipeuco,
+Cunco, Nueva Imperial,
+Pto. Saavedra,
+Padre Las Casas,
 Cholchol y Carahue
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Malleco
 Ciudad : Angol
-Jurisdicción : Angol, Los Sauces, Purén, Renaico,
-Traiguén, Lumaco, Collipulli, Ercilla
+Jurisdicción : Angol, Los Sauces, Purén,
+Renaico, Traiguén, Lumaco,
+Collipulli, Ercilla
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Victoria
 Ciudad : Victoria
-Jurisdicción : Victoria, Curacautín, Lonquimay
+Jurisdicción : Victoria, Curacautín,
+Lonquimay
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Loncoche
 Ciudad : Loncoche
@@ -311,16 +358,19 @@ Jurisdicción : Loncoche
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Villarrica
 Ciudad : Villarrica
-Jurisdicción : Villarrica, Pucón, Curarrehue
+Jurisdicción : Villarrica, Pucón,
+Curarrehue
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Pitrufquén
 Ciudad : Pitrufquén
-Jurisdicción : Teodoro Schmidt, Toltén, Pitrufquén,
-Gorbea, Freire
+Jurisdicción : Teodoro Schmidt, Toltén,
+Pitrufquén, Gorbea,
+Freire
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Lautaro
 Ciudad : Lautaro
-Jurisdicción : Lautaro, Perquenco, Galvarino
+Jurisdicción : Lautaro, Perquenco,
+Galvarino
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Curacautín
 Ciudad : Curacautín
@@ -337,18 +387,26 @@ Mod. atención : Intermitente
 CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA IX REGIÓN
 Ciudad : Temuco
 Jurisdicción
-Conciliación : Carahue, Cholchol, Cunco, Melipeuco, Nueva Imperial, Padre Las Casas, Puerto Saavedra, Temuco, Vilcún.
+Conciliación : Carahue, Cholchol,
+Cunco, Melipeuco,
+Nueva Imperial,
+Padre Las Casas,
+Puerto Saavedra,
+Temuco, Vilcún.
 Mediación. Todas las comunas de la región.
 Mod. atención : Permanente.
 X REGIÓN DE LOS LAGOS
 Inspección Provincial del Trabajo de Puerto Montt
 Ciudad : Puerto Montt
-Jurisdicción : Puerto Montt, Calbuco, Maullín, Hualaihué
+Jurisdicción : Puerto Montt, Calbuco,
+Maullín, Hualaihué
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Osorno
 Ciudad : Osorno
-Jurisdicción : Osorno, San Pablo, Puerto Octay,
-Purranque, Río Negro, San Juan de la
+Jurisdicción : Osorno, San Pablo,
+Puerto Octay,
+Purranque, Río Negro,
+San Juan de la
 Costa, Puyehue
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Palena
@@ -361,13 +419,16 @@ Jurisdicción : Ancud, Quemchi
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Chiloé
 Ciudad : Castro
-Jurisdicción : Castro, Dalcahue, Curaco de Vélez,
-Quinchao, Puqueldón, Chonchi, Queilén
+Jurisdicción : Castro, Dalcahue,
+Curaco de Vélez,
+Quinchao, Puqueldón,
+Chonchi, Queilén
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Puerto Varas
 Ciudad : Puerto Varas
-Jurisdicción : Puerto Varas, Los Muermos, Fresia,
-Llanquihue, Frutillar, Cochamó
+Jurisdicción : Puerto Varas, Los Muermos,
+Fresia, Llanquihue,
+Frutillar, Cochamó
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Quellón
 Ciudad : Quellón
@@ -388,8 +449,10 @@ Mod. atención : Intermitente
 XI REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
 Inspección Provincial del Trabajo de Coyhaique
 Ciudad : Coyhaique
-Jurisdicción : Coyhaique, Chile Chico, Río Ibáñez,
-Cochrane, Villa O'Higgins, Tortel
+Jurisdicción : Coyhaique, Chile Chico,
+Río Ibáñez,
+Cochrane, Villa O'Higgins,
+Tortel
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Aysén
 Ciudad : Aysén
@@ -397,8 +460,8 @@ Jurisdicción : Puerto Aysén
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Cisnes
 Ciudad : Puerto Cisnes
-Jurisdicción : Puerto Cisnes, Lago Verde, Guaitecas
-(Melinka)
+Jurisdicción : Puerto Cisnes, Lago Verde,
+Guaitecas(Melinka)
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de General Carrera
 Ciudad : Chile Chico
@@ -415,8 +478,8 @@ Mod. atención : Intermitente
 XII REGIÓN DE MAGALLANES Y LA ANTÁRTICA CHILENA
 Inspección Provincial del Trabajo de Magallanes
 Ciudad : Punta Arenas
-Jurisdicción : Punta Arenas, Río Verde, Laguna Blanca,
-San Gregorio
+Jurisdicción : Punta Arenas, Río Verde,
+Laguna Blanca, San Gregorio
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Última Esperanza
 Ciudad : Puerto Natales
@@ -446,7 +509,8 @@ Pedro Aguirre Cerda.
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Cordillera
 Ciudad : Puente Alto
-Jurisdicción : Puente Alto, Pirque, San José de Maipo
+Jurisdicción : Puente Alto, Pirque,
+San José de Maipo
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Buin
 Ciudad : Buin
@@ -459,7 +523,8 @@ Modalidad de
 atención : Permanente
 Inspección Comunal del Trabajo Santiago Sur Oriente
 Ciudad : Santiago
-Jurisdicción : Ñuñoa, Macul, Peñalolén, La Reina
+Jurisdicción : Ñuñoa, Macul,
+Peñalolén, La Reina
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Providencia
 Ciudad : Santiago
@@ -467,12 +532,15 @@ Jurisdicción : Providencia
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Maipo
 Ciudad : San Bernardo
-Jurisdicción : San Bernardo, Calera de Tango, El Bosque,
+Jurisdicción : San Bernardo,
+Calera de Tango,
+El Bosque,
 La Pintana
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de La Florida
 Ciudad : Santiago
-Jurisdicción : La Florida, Macul, La Granja
+Jurisdicción : La Florida, Macul,
+La Granja
 Modalidad de
 atención : Permanente
 Inspección Comunal del Trabajo de La Florida
@@ -481,14 +549,19 @@ Jurisdicción : La Florida
 Mod. atención : Permanente
 Inspección Comunal del Trabajo Santiago Oriente
 Ciudad : Santiago
-Jurisdicción : Las Condes, Vitacura, Lo Barnechea
+Jurisdicción : Las Condes, Vitacura,
+Lo Barnechea
 Mod. atención : Permanente
 CENTRO DE CONCILIACION Y MEDIACIÓN DE LA REGIÓN METROPOLITANA ORIENTE
 Ciudad : Santiago
 Jurisdicción
-Conciliación : La Reina, Las Condes, Lo Barnechea, Macul, La Florida, Ñuñoa,
-Peñalolén, Providencia, Vitacura.
-Mediación : Todas las comunas de la Región Metropolitana Oriente.
+Conciliación : La Reina, Las Condes,
+Lo Barnechea,
+Macul, La Florida,
+Ñuñoa, Peñalolén,
+Providencia, Vitacura.
+Mediación : Todas las comunas de la Región Metropolitana
+Oriente.
 Mod. atención : Permanente.
 XIII REGIÓN METROPOLITANA PONIENTE
 Inspección Provincial Santiago Centro
@@ -497,17 +570,21 @@ Jurisdicción : Santiago
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Talagante
 Ciudad : Talagante
-Jurisdicción : Talagante, Peñaflor, El Monte, Isla de
-Maipo, Padre Hurtado
+Jurisdicción : Talagante, Peñaflor,
+El Monte, Isla de Maipo,
+Padre Hurtado
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Melipilla
 Ciudad : Melipilla
-Jurisdicción : Melipilla, Alhué, María Pinto, Curacaví,
+Jurisdicción : Melipilla, Alhué,
+María Pinto,
+Curacaví,
 San Pedro
 Mod. atención : Permanente
 Inspección Comunal del Trabajo Santiago Norte
 Ciudad : Santiago
-Jurisdicción : Independencia, Renca, Conchalí, Recoleta,
+Jurisdicción : Independencia, Renca,
+Conchalí, Recoleta,
 Huechuraba
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Maipú
@@ -516,12 +593,15 @@ Jurisdicción : Maipú, Cerrillos
 Mod. atención : Permanente
 Inspección Comunal del Trabajo Santiago Poniente
 Ciudad : Santiago
-Jurisdicción : Quinta Normal, Lo Prado, Cerro Navia,
-Pudahuel, Estación Central
+Jurisdicción : Quinta Normal, Lo Prado,
+Cerro Navia,
+Pudahuel,
+Estación Central
 Mod. atención : Permanente
 Inspección Comunal del Trabajo Norte-Chacabuco
 Ciudad : Santiago
-Jurisdicción : Quilicura, Lampa, Colina, Tiltil
+Jurisdicción : Quilicura, Lampa,
+Colina, Tiltil
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Curacaví
 Ciudad : Curacaví
@@ -530,25 +610,33 @@ Mod. atención : Intermitente
 CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA REGIÓN METROPOLITANA PONIENTE
 Ciudad : Santiago
 Jurisdicción
-Conciliación : Cerro Navia, Colina, Conchalí, Estación Central, Huechuraba,
-Independencia, Lampa, Lo Prado, Pudahuel, Quilicura, Quinta
-Normal, Recoleta, Renca, Santiago, Tiltil.
-Mediación : Todas las comunas de la Región Metropolitana Poniente.
+Conciliación : Cerro Navia, Colina,
+Conchalí, Estación
+Central, Huechuraba,
+Independencia, Lampa,
+Lo Prado, Pudahuel,
+Quilicura, Quinta
+Normal, Recoleta, Renca,
+Santiago, Tiltil.
+Mediación : Todas las comunas de la Región
+Metropolitana Poniente.
 Mod. atención : Permanente.
 XIV REGIÓN DE LOS RÍOS
 Inspección Provincial del Trabajo de Valdivia
 Ciudad : Valdivia
-Jurisdicción : Valdivia, Corral, Máfil, Los Lagos,
+Jurisdicción : Valdivia, Corral,
+Máfil, Los Lagos,
 Futrono, Paillaco
 Mod. atención : Permanente
 Inspección Provincial del Trabajo del Ranco
 Ciudad : La Unión
-Jurisdicción : La Unión, Río Bueno, Lago Ranco
+Jurisdicción : La Unión, Río Bueno,
+Lago Ranco
 Mod. atención : Permanente
 Inspección Provincial del Trabajo de Lanco
 Ciudad : Lanco
-Jurisdicción : Lanco, San José de la Mariquina,
-Panguipulli
+Jurisdicción : Lanco, San José de la
+Mariquina, Panguipulli
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Paillaco
 Ciudad : Paillaco
@@ -558,10 +646,18 @@ Inspección Comunal del Trabajo de Panguipulli
 Ciudad : Panguipulli
 Jurisdicción : Panguipulli
 Mod. atención : Permanente
+Inspección comunal del Trabajo
+de Futrono (i), dependiente de la
+Inspección Provincial del Ranco:
+Comuna : Futrono
+Localidad : Futrono
+Jurisdicción : Futrono
+Mod. Atención : Intermitente.
 XV REGIÓN DE ARICA Y PARINACOTA
 Inspección Provincial del Trabajo de Arica
 Ciudad : Arica
-Jurisdicción : Arica, Camarones, Putre, General Lagos
+Jurisdicción : Arica, Camarones,
+Putre, General Lagos
 Mod. atención : Permanente
 Inspección Comunal del Trabajo de Putre
 Ciudad : Putre
@@ -570,15 +666,19 @@ Mod. atención : Intermitente.
 XVI REGIÓN DE ÑUBLE
 Inspección Provincial del Trabajo de Ñuble
 Ciudad : Chillán.
-Jurisdicción : Chillán, Coihueco, Coelemu, Pinto, San Ignacio,
-El Carmen, Pemuco,Yungay, Bulnes, Quillón,
-Ránquil, Portezuelo, Treguaco, Cobquecura,
-Quirihue, Ninhue, Chillán Viejo y San
-Nicolás.
+Jurisdicción : Chillán, Coihueco, Coelemu, Pinto,
+San Ignacio, El Carmen,
+Pemuco,Yungay, Bulnes,
+Quillón, Ránquil,
+Portezuelo, Treguaco,
+Cobquecura, Quirihue,
+Ninhue, Chillán Viejo
+y San Nicolás.
 Mod. atención : Permanente.
 Inspección Comunal del Trabajo de San Carlos
 Ciudad : San Carlos.
-Jurisdicción : San Carlos, Ñiquén, San Fabián.
+Jurisdicción : San Carlos, Ñiquén,
+San Fabián.
 Mod. atención : Permanente.
 Inspección Comunal del Trabajo de Coelemu
 Ciudad : Coelemu.
