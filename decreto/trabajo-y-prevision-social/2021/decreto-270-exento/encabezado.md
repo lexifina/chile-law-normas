@@ -1,0 +1,6 @@
+APRUEBA EL NUEVO REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA, Y DEROGA EL REGLAMENTO CONTENIDO EN EL D.S. N°154, DE 1996, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 270 exento.- Santiago, 17 de noviembre de 2021.
+Vistos:
+Lo dispuesto en las leyes N°s. 11.764, en el artículo 134; 16.395, en el artículo 24, y 17.538 , artículo único; en el DS N°28, de 1994 y en el DS N°154, de 1996, ambos del Ministerio del Trabajo y Previsión Social; en el DS N°19, de 2001, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social; la facultad que me confiere el artículo 32 N°6 de la Constitución Política de la República de Chile, y la resolución N°7, de 26 de marzo de 2019, de la Contraloría General de la República; en el DS N°271, de 2020, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Salud, y el DS N°87, de 2021, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro del Trabajo y Previsión Social, dicto el siguiente:
+Decreto:
+Derógase el Reglamento del Servicio de Bienestar del Servicio de Salud de Viña del Mar - Quillota, contenido en el DS N°154, de 1996, del Ministerio del Trabajo y Previsión Social , y apruébase el Reglamento del Servicio de Bienestar de dicha entidad, cuyo texto es el siguiente:
