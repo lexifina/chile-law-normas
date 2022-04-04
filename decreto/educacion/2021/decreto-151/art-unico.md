@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de noviembre de 2021, la renuncia voluntaria presentada por don Jaime Alejandro Torrealba Cubillos, RUN Nº 6.255.397-9, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Tarapacá.
