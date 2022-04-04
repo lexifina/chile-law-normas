@@ -1,0 +1,7 @@
+1.- Desígnase, a contar de esta fecha a las personas que se indican, como subrogantes del Subsecretario/a de Justicia, en el caso de la ausencia o impedimento del titular:
+1er subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División Jurídica, Planta, Directivo, grado 3° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia y Derechos Humanos.
+2do subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a del Departamento Administrativo, Planta, Directivo, grado 4° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia y Derechos Humanos.
+3er subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División Judicial, Planta, Directivo, grado 3° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia y Derechos Humanos.
+4to subrogante: Quien sirva en calidad de titular, en el cargo de Jefe/a de la División de Reinserción Social, Planta, Directivo, grado 3° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia y Derechos Humanos.
+Por razones impostergables de buen servicio, el orden de subrogación que se establece en este numeral, regirá a contar de la fecha del presente decreto exento, sin esperar su total tramitación.
+2.- Déjase sin efecto el decreto exento N° 313, de 7 de febrero de 2022, del Ministerio de Justicia y Derechos Humanos , que designa subrogantes en el cargo de Subsecretario de Justicia, del Ministerio de Justicia y Derechos Humanos.
