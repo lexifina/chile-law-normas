@@ -1,9 +1,0 @@
-MODIFICA DECRETO Nº 449 EXENTO, DE 2012, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO, EN EL SENTIDO QUE INDICA
-Núm. 66 exento.- Santiago, 22 de abril de 2019.
-Visto:
-Lo dispuesto en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado, fue fijado por el decreto con fuerza de ley Nº 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia; en la ley Nº 20.423; en el decreto ley Nº 1.224 de 1975, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; en el decreto exento Nº 449 de 2012, del Ministerio de Economía, Fomento y Turismo; en la resolución administrativa exenta Nº 64 de 2019, del Servicio Nacional de Turismo; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-1. Que, mediante decreto exento 449 de 8 de mayo de 2012, del Ministerio de Economía, Fomento y Turismo, que fija el orden de subrogación del Director Nacional del Servicio Nacional de Turismo, estableciendo lo siguiente: a) Primer Subrogante: Fiscal; b) Segundo Subrogante: Subdirector de Desarrollo; c) Tercer Subrogante: Subdirector de Marketing; y d) Cuarto Subrogante: Subdirector de Estudios.
-2. Que, mediante oficio ordinario Nº 192 de 12 de marzo de 2019, la Directora Nacional solicitó modificar el orden de subrogación anteriormente indicado, en atención a adecuar los cargos existentes en dicho Servicio, según consta en resolución administrativa exenta Nº 64 de 1 de febrero de 2019, del Servicio Nacional de Turismo, que establece una nueva organización interna.
-3. Que, dado lo anteriormente expuesto, la referida autoridad solicita incorporar en reemplazo del cargo de Subdirector de Estudios, el cargo de Subdirector Administrativo, lo cual resulta ser necesario de aprobar mediante la dictación del presente acto administrativo.
-Decreto:
