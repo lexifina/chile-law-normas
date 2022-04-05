@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto supremo exento N° 449, de 8 de mayo de 2012 , y el decreto supremo exento N° 66, de 22 de abril de 2019 , ambos del Ministerio de Economía, Fomento y Turismo.
