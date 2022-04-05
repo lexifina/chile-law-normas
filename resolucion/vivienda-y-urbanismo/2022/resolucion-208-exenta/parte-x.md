@@ -1,0 +1,13 @@
+Establécense los siguientes criterios para la evaluación de propuestas de subdivisiones, urbanizaciones y construcciones en terrenos rurales con fines ajenos a la agricultura, en el marco de los informes que corresponde emitir en virtud del artículo 55 LGUC, a fin de cautelar que no originen nuevos núcleos urbanos al margen de la planificación urbana intercomunal en la Región del Biobío:
+1) Densidad de ocupación de suelo.
+Se evalúa si la propuesta conforma un asentamiento humano rural con características urbanas, de acuerdo con los parámetros establecidos por el INE y la Política Nacional de Desarrollo Rural. Se busca resguardar condiciones tales como densidad rural, equilibrio territorial y asentamientos poblados de menor tamaño, a fin de no afectar sus dinámicas, costumbres e intensidad de uso del suelo rural.
+2) Sustentabilidad y valor medio ambiental.
+Se evalúa si la propuesta altera negativamente el contexto medioambiental del territorio en que se emplaza y si mantiene una relación armónica con el entorno. Se busca resguardar los valores ambientales del territorio rural, la calidad y provisión de los recursos naturales para bienestar y consumo humano, y la preservación de áreas y elementos que, en razón a sus especiales características, gozan de reconocimiento oficial.
+3) Áreas de riesgo.
+Se evalúa si la propuesta se emplaza en un terreno que presenta amenaza natural o antrópica, establecida en instrumentos oficiales de organismos públicos. Entre tales riesgos se cuentan las inundaciones, desprendimiento por aludes, condiciones topográficas desfavorables, incendios, pasivos ambientales, contaminación química, entre otros.
+4) Cobertura de equipamientos y servicios.
+Se evalúa si la propuesta se emplaza en un área que cuente con cobertura de equipamientos y servicios rurales, manteniendo su sustentabilidad y acceso equitativo a bienes y servicios en el territorio, evitando condiciones de segregación territorial.
+5) Relación socioespacial.
+Se evalúa si la propuesta se emplaza cerca de un área urbana o rural concentrada preexistente, pero segregada considerando su relación funcional, espacial y morfológica con ella. Se considerará especialmente que se conforma un núcleo urbano al margen de la planificación urbana intercomunal, si la propuesta se emplaza fuera del área de extensión urbana proyectada en los instrumentos de planificación que regulen territorios cercanos al proyecto.
+6) Compatibilidad de destinos.
+Se evalúa si la propuesta es compatible con los destinos del territorio en que se emplaza, manteniendo interacciones armónicas con su entorno y resguardando las dinámicas y características rurales preexistentes.
