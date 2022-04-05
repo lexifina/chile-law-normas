@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento.- José Avaria Garibaldi, Director General Administrativo.
