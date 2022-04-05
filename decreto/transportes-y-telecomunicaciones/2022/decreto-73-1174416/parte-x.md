@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada por don Francisco Moreno Guzmán, cédula de identidad Nº 13.241.766-0, al cargo de Subsecretario de Telecomunicaciones, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
