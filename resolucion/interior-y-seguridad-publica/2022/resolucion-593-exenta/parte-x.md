@@ -1,0 +1,5 @@
+Primero: Declárase como no vigentes las inscripciones en el Registro Especial de Usuarios de Sustancias Químicas Controladas (SIREGAD-SQC), de las siguientes personas naturales y jurídicas:
+Segundo: Dispóngase la eliminación de las personas naturales y jurídicas ya individualizadas del Registro Especial de Usuarios de Sustancias Químicas Controladas, de la Subsecretaría del Interior.
+Tercero: Sin perjuicio de lo resuelto, en el evento que dichas personas realicen actividades reguladas con sustancias químicas controladas, deberán dar estricto cumplimiento a los enunciados legales señalados en el Título V de la ley Nº 20.000, particularmente lo dispuesto en el artículo 55 del aludido cuerpo legal.
+Cuarto: Notifíquese la presente resolución mediante correo electrónico a los interesados respecto de los que se conoce su paradero.
+Quinto: Atendido a lo informado por la Unidad de Sustancias Químicas Controladas de la Subsecretaría del Interior, respecto al desconocimiento del paradero de algunos usuarios afectados por esta resolución, publíquese este acto en el Diario Oficial, de conformidad con el artículo 45 inciso tercero de la ley 19.880.
