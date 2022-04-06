@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Cerda Norambuena, Ministro de Hacienda.- Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- Raúl Figueroa Salas, Ministro de Educación.- Patricio Melero Abaroa, Ministro del Trabajo y Previsión Social.- Mónica Zalaquett Said, Ministra de la Mujer y la Equidad de Género.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Claudia Sanhueza Riveros, Subsecretaria de Hacienda.
