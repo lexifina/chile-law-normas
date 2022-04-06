@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Gobernador Regional Región de Antofagasta.- Diego Alberto Villegas Rojas, Jefatura Unidad Jurídica (S) Gobierno Regional de Antofagasta.- David Esteban Martínez Durán, Jefatura Div. Infraestructura y Transporte DIT, Gobierno Regional de Antofagasta.
