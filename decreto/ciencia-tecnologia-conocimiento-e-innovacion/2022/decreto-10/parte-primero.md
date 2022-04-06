@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña Olga Barbosa Prieto, cédula de identidad N° 13.240.706-1, al cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 11 de marzo de 2022.
