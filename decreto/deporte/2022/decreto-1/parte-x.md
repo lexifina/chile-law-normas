@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 1 de marzo de 2022, de doña Alejandra Purísima Ramos Sánchez, cédula de identidad número 7.538.803-9, en el cargo de Secretaria Regional Ministerial del Deporte de la Región del Maule, grado 5 de la EUS de la Planta de Directivos de exclusiva confianza de esta Secretaría de Estado.
