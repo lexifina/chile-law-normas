@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, el orden de subrogancia establecido en el artículo primero del presente decreto se hará efectivo en forma inmediata, sin esperar la total tramitación de este decreto.
