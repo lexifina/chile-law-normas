@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Gobernador Regional Región de Antofagasta.- David Esteban Martínez Durán, Jefatura Div. Infraestructura y Transporte DIT, Gobierno Regional de Antofagasta.- Bryan Allen Romo Toro, Jefatura Unidad Jurídica, Gobierno Regional de Antofagasta.
