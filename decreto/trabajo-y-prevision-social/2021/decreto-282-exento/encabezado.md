@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL CONSEJO DE DEFENSA DEL ESTADO APROBADO POR DECRETO N° 198 EXENTO, DE 2015, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 282 exento.- Santiago, 20 de diciembre de 2021.
+Visto:
+Lo dispuesto en el artículo 134 de la ley N° 11.764, en el artículo 24 de la ley N° 16.395; en el artículo único de la ley N° 17.538; en el DS N° 28, de 1994; en el DS N° 4, de 2013; en el DS N° 198, de 2015, todos del Ministerio del Trabajo y Previsión Social; en el DFL N° 1, de 1993, del Ministerio de Hacienda; lo informado por la Superintendencia de Seguridad Social; el decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; las resoluciones N°s. 6 y 7, de 2019, de la Contraloría General de la República; la facultad que me confiere el artículo 32 N° 6, de la Constitución Política de la República; el decreto supremo N° 87, de 2021, del Ministerio del Interior y Seguridad Pública, que nombra al Sr. Ministro del Trabajo y Previsión Social; y el decreto supremo N° 413, de 2018, del Ministerio del Interior y Seguridad Pública, que nombra al Ministro de Justicia y Derechos Humanos.
+Decreto:
