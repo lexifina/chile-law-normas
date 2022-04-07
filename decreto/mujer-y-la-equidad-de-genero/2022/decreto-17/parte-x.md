@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Bárbara Elena Ortúzar Candia, cédula de identidad N° 16.080.592-7, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Aysén del General Carlos Ibáñez del Campo, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado 5° de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
