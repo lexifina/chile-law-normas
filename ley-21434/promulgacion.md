@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 1 de abril de 2022.- GABRIEL BORIC FONT, Presidente de la República.- Izkia Siches Pastén, Ministra del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Manuel Zacarías Monsalve Benavides, Subsecretario del Interior.
