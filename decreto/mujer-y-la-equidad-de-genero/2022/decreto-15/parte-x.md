@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña María Carolina Lagos Jofré, cédula de identidad Nº 12.628.019-K, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de la Araucanía, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado 5° de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2° Déjese establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
