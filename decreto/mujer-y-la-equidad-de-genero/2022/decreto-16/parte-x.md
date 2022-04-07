@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Jessica Andrea Gómez Poblete, cédula de identidad N° 15.030.553-5, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Atacama, a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
