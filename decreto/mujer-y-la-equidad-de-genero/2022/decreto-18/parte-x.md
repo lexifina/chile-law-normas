@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Marissa Antonella Barro Queirolo, cédula de identidad Nº 8.551.165-3, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Biobío, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado 4° de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
