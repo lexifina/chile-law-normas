@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Karla Daniela Gubernatis Alarcón, cédula de identidad Nº 16.935.963-6, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, de la planta de directivos de la Subsecretaria de la Mujer y la Equidad de Género, grado 5º de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
