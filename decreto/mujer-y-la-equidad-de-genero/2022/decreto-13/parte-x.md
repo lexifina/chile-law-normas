@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña María José Palma Núñez, cédula de identidad Nº 18.239.920-5, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Arica y Parinacota, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado 5º de la Escala Única de Sueldos (EUS), a contar del día 11 de marzo de 2022.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
