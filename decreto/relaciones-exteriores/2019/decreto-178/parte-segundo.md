@@ -1,0 +1,1 @@
+Artículo segundo: Impútase el gasto que irroga el cumplimiento del Proyecto referido en el presente Tratado al Subtítulo 24, Ítem 07, Asignación 001 (Transferencias Corrientes a Organismos Internacionales) de esta Secretaría de Estado, acorde a la Ley de Presupuestos del Sector Público del año 2019.
