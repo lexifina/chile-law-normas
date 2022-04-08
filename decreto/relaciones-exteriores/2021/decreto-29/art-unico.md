@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina, adoptado por Canje de Notas, de 26 de enero de 2021, que modifica el Acuerdo, suscrito entre las mismas Partes, sobre el establecimiento del control integrado de frontera en el Paso San Sebastián; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
