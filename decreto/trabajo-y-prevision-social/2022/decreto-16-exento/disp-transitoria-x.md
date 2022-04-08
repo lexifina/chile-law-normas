@@ -1,0 +1,1 @@
+Artículo transitorio: Los representantes titulares y suplentes de los/as afiliados/as en el Consejo Administrativo que se encuentren en ejercicio a la fecha de publicación del presente Reglamento permanecerán en sus cargos hasta el cumplimiento de sus períodos.
