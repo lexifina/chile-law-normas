@@ -1,0 +1,1 @@
+Por resolución exenta N° 104, de 21 de marzo de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar Cuenta Corriente Comercial Giradora Local N° 5991994, del Banco del Estado de Chile, sucursal Independencia, del Centro de Atención Previsional Integral Independencia del IPS, en el Funcionariado que indica.-
