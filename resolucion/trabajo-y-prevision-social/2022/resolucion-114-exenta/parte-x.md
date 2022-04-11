@@ -1,0 +1,1 @@
+Por resolución exenta N° 114, de 24 de marzo de 2022, el Director Nacional del Instituto de Previsión Social, dispone el otorgamiento del beneficio excepcional del bono crianza protegida del artículo cuarto inciso séptimo y siguientes de la ley N° 21.247 , a las personas que se individualiza y por los montos que en cada caso se indica.-
