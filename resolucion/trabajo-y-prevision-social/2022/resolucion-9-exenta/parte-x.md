@@ -1,0 +1,1 @@
+Por resolución exenta DAI I N° 9, de 23 de marzo de 2022, el Jefe (S) del Departamento de Administración e Inmobiliaria, aprueba el documento "Contrato de Comodato entre el Instituto de Previsión Social y el Servicio Nacional de Capacitación y Empleo", respecto del inmueble de propiedad del Instituto, ubicado en calle Sucre N° 327, comuna y Región de Antofagasta.-
