@@ -1,0 +1,1 @@
+Por resolución exenta N° 124, de 29 de marzo de 2022, el Director Nacional del Instituto de Previsión Social, designa para el instituto, al delegado de protección de datos, para facilitar el cumplimiento de las obligaciones establecidas en la ley N° 19.628 sobre protección de la vida privada y deja sin efecto las resoluciones exentas N° 264, de 2020 y N° 91, de 2022.-
