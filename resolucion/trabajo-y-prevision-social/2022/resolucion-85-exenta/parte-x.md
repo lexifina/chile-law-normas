@@ -1,0 +1,1 @@
+Por resolución exenta N° 85, de 28 de febrero de 2022, el Director Nacional del Instituto de Previsión Social, delega en la Jefatura del Departamento de Cobranza Institucional y en los funcionarios que se individualizan, las facultades que se señalan y deja sin efecto la resolución exenta N° 10, de 12.01.21 y su modificación aprobada por resolución exenta N° 218, de 01.06.2021.-
