@@ -1,0 +1,1 @@
+Por resolución exenta N° 94, de 3 de marzo de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar cuenta corriente comercial giradora local N° 37700047785, del Banco del Estado de Chile, Sucursal Buin, abierta para el Centro de Atención Previsional Integral Buin del Instituto de Previsión Social, en el Funcionariado que indica.-
