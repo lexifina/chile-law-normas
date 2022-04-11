@@ -1,0 +1,1 @@
+Por resolución exenta N° 458, de 8 de noviembre 2021, el Director Nacional del Instituto de Previsión Social, Modifica el Resuelvo N° 1 de la resolución exenta N° 394, de 27 de septiembre de 2021 , en el siguiente sentido: Donde dice: "Marcela Viviana Llanos Espinoza" debe decir: "Marcela Viviana Llanos Espinosa".-
