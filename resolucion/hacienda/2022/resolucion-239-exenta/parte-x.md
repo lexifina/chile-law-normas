@@ -1,0 +1,4 @@
+1. Desígnase al Sr. Sergio Pablo Henríquez Gutiérrez, cédula nacional de identidad Nº 15.782.247-0, en calidad de representante titular en el Consejo Directivo del Comité de Seguros del Agro - Agroseguros, de la Corporación de Fomento de la Producción, a contar de la fecha de la presente resolución exenta.
+2. Desígnase al Sra. Tatiana Lissi Vargas Manzo, cédula nacional de identidad Nº 12.307.879-9, en calidad de representante suplente en el Consejo Directivo del Comité de Seguros del Agro - Agroseguros, de la Corporación de Fomento de la Producción, a contar de la fecha de la presente resolución exenta.
+3. Determínase que, por razones impostergables de buen servicio, las personas designadas precedentemente asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
+4. Déjase sin efecto las resoluciones exentas Nos. 11, de 23 de agosto de 2018 y 119, de 16 de abril de 2021, ambas del Ministerio de Hacienda.
