@@ -1,0 +1,1 @@
+Artículo tercero: Remítase copia del presente acto administrativo a las universidades respecto de las cuales se aplicó la segunda evaluación diagnóstica, para efectos de lo establecido en el inciso final del artículo 27 bis, de la ley Nº 20.129, en los casos que sea pertinente.
