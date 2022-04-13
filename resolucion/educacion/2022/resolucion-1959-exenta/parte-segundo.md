@@ -1,0 +1,2 @@
+Artículo segundo: Incorpórese el siguiente nuevo artículo quinto a la resolución exenta N° 4.819, de 2020 , y sus modificaciones, de la Subsecretaría de Educación Superior:
+"Artículo quinto: Lo dispuesto en el artículo segundo, numeral 4.1.1.1, acápite "Etapa de inscripción a la prueba de admisión", subtítulo "Deberes", literal e.4, será aplicable a los postulantes del proceso de admisión 2022, que se encuentren en las situaciones descritas.".
