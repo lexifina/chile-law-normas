@@ -1,4 +1,0 @@
-1. Establézcase que, a contar desde la fecha del presente decreto exento, doña Cristina Andrea Torres Delgado, RUT Nº 16.017.038-7, Directora de Presupuestos, subrogará al Subsecretario de Hacienda en caso de que la ausencia o impedimento del titular coincida con las oportunidades en que también el Ministro de Hacienda titular esté ausente o impedido efectivamente de desempeñar su cargo.
-2. Dispóngase que, por razones impostergables de buen servicio, la subrogación que se establece precedentemente producirá sus efectos a contar de la fecha señalada, sin esperar la total tramitación del presente acto administrativo.
-3. Señálase que en los demás casos operará el orden de subrogación consagrado en la ley Nº 18.834, sobre Estatuto Administrativo.
-4. Déjase sin efecto, el decreto exento Nº 551, de 17 de diciembre de 2020, del Ministerio de Hacienda .
