@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese en la página web del Ministerio de Educación y en el Diario Oficial con cargo al Ministerio de Educación.- Gustavo Fuentes Gajardo, Subsecretario de Educación Superior (S).
