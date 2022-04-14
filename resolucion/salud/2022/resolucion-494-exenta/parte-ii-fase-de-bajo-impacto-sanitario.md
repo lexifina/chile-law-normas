@@ -1,0 +1,5 @@
+ii. Fase de Bajo Impacto Sanitario
+62. De las medidas. Serán aplicables a las localidades que estén en Fase de Bajo Impacto Sanitario las medidas dispuestas en el Capítulo I de esta resolución y las medidas que se especifican en los numerales siguientes, siendo estás últimas, las que prevalecen por sobre las primeras, en caso de conflicto.
+63. De los aforos en establecimientos cerrados. Los establecimientos cerrados no tendrán restricciones de aforo.
+Sin perjuicio de lo anterior, en el caso de establecimientos donde se consumen alimentos, las mesas deberán estar separadas entre sí por una distancia mínima de un metro lineal, medido desde los bordes de las mesas. En el caso de los gimnasios y análogos, las máquinas deberán estar separadas entre sí por una distancia mínima de un metro lineal.
+64. De los aforos en eventos masivos. El aforo máximo para los eventos masivos estará determinado por la capacidad del recinto, la cual será definida por la autoridad sanitaria y será requisito para la autorización del evento.
