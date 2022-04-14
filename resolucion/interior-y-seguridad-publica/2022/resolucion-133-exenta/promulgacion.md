@@ -1,0 +1,1 @@
+Anótese, comuníquese, archívese y publíquese en el Diario Oficial.- Por orden del Delegado Presidencial Regional de Los Ríos, Helmuth Palma Oyarzo, Delegado Presidencial Provincia del Ranco.- Eduardo Berger Silva, Secretario Regional Ministerial de Bienes Nacionales Región de Los Ríos.
