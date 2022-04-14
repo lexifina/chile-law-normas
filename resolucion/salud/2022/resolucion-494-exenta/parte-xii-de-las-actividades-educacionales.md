@@ -1,0 +1,3 @@
+xii. De las actividades educacionales
+36. Del funcionamiento de los establecimientos de educación parvularia, sala cuna, básica y media. El funcionamiento de los establecimientos de educación parvularia, sala cuna, básica y media, en cualquiera de las Fases de que trata el Capítulo II de esta resolución, deberá cumplir con la normativa, instrucciones y protocolos emitidos por los Ministerios de Salud y de Educación, con el objeto de asegurar las condiciones sanitarias de los establecimientos.
+37. Del funcionamiento de los establecimientos de educación superior. Los establecimientos de educación superior podrán tener clases presenciales, independiente de la Fase en que se encuentre la localidad que se trate.
