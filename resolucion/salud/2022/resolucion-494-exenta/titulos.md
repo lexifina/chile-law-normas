@@ -1,0 +1,3 @@
+1º Apruébase el siguiente Plan "Seguimos Cuidándonos Paso a Paso":
+CAPÍTULO I. DE LAS MEDIDAS SANITARIAS GENERALES
+CAPÍTULO II. MEDIDAS PLAN "SEGUIMOS CUIDÁNDONOS, PASO A PASO"

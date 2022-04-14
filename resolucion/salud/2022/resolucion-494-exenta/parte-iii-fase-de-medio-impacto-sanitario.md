@@ -1,0 +1,7 @@
+iii. Fase de Medio Impacto Sanitario
+65. De las medidas. Serán aplicables a las localidades que estén en Fase Medio de Impacto Sanitario las medidas dispuestas en el Capítulo I de esta resolución y las medidas que se especifican en los numerales siguientes, siendo estas últimas, las que prevalecen por sobre las primeras, en caso de conflicto.
+66. De los aforos en establecimientos cerrados. Los establecimientos cerrados tendrán un aforo máximo de 1 persona por cada metro cuadrado de la superficie útil del lugar.
+No obstante, en el caso de establecimientos donde se consumen alimentos, las mesas deberán estar separadas entre sí por una distancia mínima de dos metros lineales, medido desde los bordes de las mesas. En el caso de los gimnasios y análogos, las máquinas deberán estar separadas entre sí por una distancia mínima de dos metros lineales.
+Para el cálculo del aforo se considerarán las personas que trabajan en el lugar. Con todo, siempre podrá haber, tratándose de establecimientos comerciales, a lo menos, un cliente.
+En el caso de recintos cerrados con asientos fijos en el que se ejecute un espectáculo o evento, el aforo total no podrá superar el 75% del aforo habitual del recinto. El aforo habitual estará determinado por el total de asientos fijos disponibles.
+67. De los aforos en eventos masivos. El aforo máximo para los eventos masivos será de máximo 10.000 asistentes, según la capacidad del recinto, la cual será definida por la autoridad sanitaria y será requisito para la autorización del evento.
