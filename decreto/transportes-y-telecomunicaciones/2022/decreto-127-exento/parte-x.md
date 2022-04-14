@@ -1,0 +1,7 @@
+Modifícase la concesión de Servicio Público Telefónico Local Inalámbrico, a la Compañía Nacional de Teléfonos Telefónica del Sur S.A., RUT Nº 90.299.000-3, con domicilio en calle San Carlos Nº 107, comuna de Valdivia, Región de Los Ríos, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar la dirección y coordenadas geográficas de una (1) estación base autorizada mediante el decreto supremo Nº 612, de 2001, según se indica a continuación:
+2. Autorízase a la concesionaria para rectificar el nombre, región y coordenadas geográficas de una (1) estación base autorizada mediante el decreto supremo Nº 89, de 2003, según se indica a continuación:
+3. Autorízase a la concesionaria para rectificar la región y coordenadas geográficas de una (1) estación base autorizada mediante el decreto supremo Nº 89, de 2003, según se indica a continuación:
+4. Los plazos y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo Nº 612, de 2001, y decreto supremo Nº 89, de 2003, ambos del Ministerio de Transportes y Telecomunicaciones.
+5. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
