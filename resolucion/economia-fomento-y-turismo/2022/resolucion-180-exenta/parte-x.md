@@ -1,0 +1,2 @@
+1. Déjase sin efecto a contar de la entrada en vigencia de la presente resolución, la resolución exenta Nº 239, de 2021 y sus modificaciones, de este Instituto.
+2. Notifíquese la presente resolución a la encargada de Departamento de Administración y Finanzas, al encargado de Subdirección Jurídica y al encargado de la Subdirección de Fomento y Desarrollo, por parte del Sr. Claudio Liberona, funcionario de este Instituto.
