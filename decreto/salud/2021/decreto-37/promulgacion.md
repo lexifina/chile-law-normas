@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Enrique Paris Mancilla, Ministro de Salud.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.- Rodrigo Cerda Norambuena, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto N° 37 - 23 de diciembre de 2021.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Yasmina Viera Bernal, Jefa de la División Jurídica, Ministerio de Salud.
