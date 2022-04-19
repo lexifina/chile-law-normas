@@ -1,0 +1,1 @@
+Exímase de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la ley Nº 19.882, al cargo de Director del Fondo Nacional de Salud, de Primer Nivel jerárquico, afecto al Sistema de Alta Dirección Pública.
