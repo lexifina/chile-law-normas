@@ -1,0 +1,1 @@
+Artículo primero: Establézcase el calendario de los períodos de inscripción, aplicación, cierre de archivos, entrega de resultados y verificación de resultados para la prueba de admisión universitaria, en su aplicación de invierno, para el proceso de admisión 2023, según se indica a continuación:
