@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Javiera Alejandra Toro Cáceres, Ministra de Bienes Nacionales.- Marcela Ríos Tobar, Ministra de Justicia y Derechos Humanos.- Juan Carlos García Pérez de Arce, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marilen Cabrera Olmos, Subsecretaria de Bienes Nacionales.
