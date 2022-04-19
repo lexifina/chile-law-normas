@@ -1,0 +1,20 @@
+DECLARA ZONA DE ESCASEZ A LAS COMUNAS DE PADRE HURTADO, PEÑAFLOR, TALAGANTE Y EL MONTE, PROVINCIA DE TALAGANTE, REGIÓN METROPOLITANA DE SANTIAGO
+Núm. 25.- Santiago, 24 de febrero de 2022.
+Vistos:
+1. El oficio N° 21, de 18 de enero de 2021, del Delegado Presidencial Provincial de la Provincia de Talagante;
+2. El Informe Técnico denominado "Informe Condiciones Hidrometeorológicas Provincia de Talagante, comunas de Padre Hurtado, Peñaflor, Talagante, Isla de Maipo y El Monte, Informe N° 9", de 22 de febrero de 2022, de la División de Hidrología de la Dirección General de Aguas;
+3. El oficio Ord. DGA N° 83, de 24 de febrero de 2022, del Director General de Aguas;
+4. El decreto supremo N° 192, de 15 de septiembre de 2021 , del Ministerio de Obras Públicas, que declaró zona de escasez, entre otras, a la comuna de Isla de Maipo, Región Metropolitana de Santiago;
+5. El decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+6. La resolución DGA N° 1.674, de 12 de junio de 2012, que deja sin efecto la resolución DGA N° 39, de 1984 y establece los criterios para calificar épocas de extraordinaria sequía;
+7. Las facultades que me concede el artículo 314 inciso 1° del Código de Aguas , y
+Considerando:
+1. Que, por medio del oficio N° 21, de 18 de enero de 2022, el Delegado Presidencial Provincial de la Provincia de Talagante solicita decretar escasez hídrica a las comunas de Padre Hurtado, Peñaflor, Talagante y El Monte, de la provincia de Talagante, las que se encuentran afectadas por la crisis, con el objeto de arbitrar las medidas que sean necesarias para obtener el necesario abastecimiento del recurso hídrico.
+2. Que, el Informe Técnico denominado "Informe Condiciones Hidrometeorológicas Provincia de Talagante, comunas de Padre Hurtado, Peñaflor, Talagante, Isla de Maipo y El Monte, Informe N° 9", de 22 de febrero de 2022, de la División de Hidrología de la Dirección General de Aguas, indica que en dichas comunas se verifica la condición de sequía para las precipitaciones establecida en el numeral 6.a) de la resolución DGA N° 1.674, de 2012, ya que el IPE calculado es menor al índice límite definido en las estaciones analizadas.
+3. Que, asimismo, el citado informe señala que en las referidas comunas también se verifica la condición de sequía para los caudales establecida en el numeral 6.b) de la resolución DGA N° 1.674, de 2012, ya que el ICE calculado es menor al índice límite definido en las estaciones analizadas.
+4. Que, se hace presente, que, respecto a la comuna de Isla de Maipo existe una declaración de escasez vigente a la fecha, conforme el decreto supremo N° 192, de 15 de septiembre de 2021, del Ministerio de Obras Públicas, cuya vigencia es hasta el día 16 de marzo de 2022, motivo por el cual no fue considerada en la presente declaración.
+5. Que, el Director General de Aguas, mediante el oficio Ord. DGA N° 83, de 24 de febrero de 2022, solicitó se declare zona de escasez a las comunas de Padre Hurtado, Peñaflor, Talagante y El Monte, provincia de Talagante, Región Metropolitana de Santiago.
+6. Que, el artículo 314 inciso 1° del Código de Aguas, dispone que el Presidente de la República, a petición o con informe de la Dirección General de Aguas, podrá, en épocas de extraordinaria sequía, declarar zonas de escasez por períodos máximos de seis meses, no prorrogable.
+7. Que, debido a las razones señaladas, y con el objeto de implementar medidas extraordinarias, que contribuyan a superar la escasez del recurso hídrico, se requiere la dictación de un decreto de escasez en las comunas de Padre Hurtado, Peñaflor, Talagante y El Monte, provincia de Talagante, Región Metropolitana de Santiago.
+8. Que, teniendo presente los antecedentes previamente indicados, declarar zona de escasez a las comunas de Padre Hurtado, Peñaflor, Talagante y El Monte, de la provincia de Talagante, Región Metropolitana de Santiago.
+Decreto:
