@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que los vehículos institucionales señalados en el artículo anterior, una vez finalizada la jornada diaria de trabajo, deben ser guardados en los recintos que para este efecto determine la autoridad administrativa correspondiente, la cual debe establecer los controles internos y resguardos que procedan.
