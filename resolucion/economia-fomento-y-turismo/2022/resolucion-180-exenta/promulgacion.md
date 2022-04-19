@@ -1,0 +1,1 @@
+Anótese, notifíquese, publíquese en el Diario Oficial, regístrese y archívese.- Marcelo Silva Cabrera, Director Ejecutivo (S), Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala.
