@@ -1,0 +1,1 @@
+Tercero.- Desígnase en calidad de nuevo Consejero del Consejo Nacional de Desarrollo Indígena (Conadi), en conformidad con lo previsto en la letra c) del artículo 41 de la ley N° 19.253, al señor Diego Jovany Paco Mamani, cédula nacional de identidad N° 17.557.048-9.
