@@ -1,3 +1,0 @@
-1.- Nómbrase a contar del 1 de agosto de 2021, a don Hugo Luis Caneo Ormazábal, RUT Nº 10.067.272-3, en calidad de miembro del Consejo Directivo del Comité "Sistema de Empresas" de la Corporación de Fomento de la Producción, en representación del Ministerio de Hacienda, en reemplazo de don Matías Acevedo Ferrer, RUT Nº 9.000.791-2.
-2.- Dispóngase que, por razones impostergables de buen servicio, el señor Caneo Ormazábal asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación del presente acto administrativo.
-3.- Déjase establecido que el nombramiento de don Rafael Eleodoro Aldunate Valdés, contenido en el resuelvo 2 de la resolución Nº 10, de 2018 , de esta Cartera de Estado, se mantiene plenamente vigente.
