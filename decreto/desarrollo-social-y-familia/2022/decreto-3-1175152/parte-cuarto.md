@@ -1,0 +1,1 @@
+Cuarto.- Por razones de buen servicio, los Consejeros designados en los artículos Primero y Tercero de este acto administrativo asumirán sus funciones a contar del día 18 de enero de 2022, sin esperar su total tramitación.
