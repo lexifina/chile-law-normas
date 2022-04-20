@@ -1,0 +1,2 @@
+Por resolución exenta número DN-00784/2022, de fecha 12 de abril de 2022, se modificó la resolución exenta N° 2.101 , de fecha 8 de julio de 2014, ambas de este Servicio, relativas al Programa Sanitario General ante Sospecha de Enfermedades de Alto Riesgo Lista 1 y de Etiología Desconocida (PSGSO).
+El texto íntegro de la resolución indicada, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura, y en el sitio de dominio electrónico de la Subsecretaría de Pesca y Acuicultura.-
