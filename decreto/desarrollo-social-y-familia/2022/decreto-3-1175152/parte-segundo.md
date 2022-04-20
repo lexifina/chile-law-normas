@@ -1,0 +1,1 @@
+Segundo.- Acéptase a contar del día 10 de enero de 2022, la renuncia voluntaria de don Eugenio Manuel Hetereki Huke Ainsa, cédula nacional de identidad N° 15.486.055-K, Consejero Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi).
