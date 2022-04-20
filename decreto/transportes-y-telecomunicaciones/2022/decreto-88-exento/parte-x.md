@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telecomunicaciones en la Banda de Frecuencias de 3,30 - 3,35 GHz, otorgada a la empresa Entel Telefonía Local S.A., RUT Nº 96.697.410-9, con domicilio en Avenida Costanera Sur Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria a rectificar las direcciones y coordenadas geográficas de las estaciones base que a continuación se indica:
+2. Los plazos y demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto supremo N° 76, de 2021, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
