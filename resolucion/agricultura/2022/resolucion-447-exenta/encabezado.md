@@ -1,0 +1,10 @@
+APRUEBA RESOLUCIÓN PARA LA TRAMITACIÓN DE PROCESOS INFRACCIONALES, DELEGA FACULTAD QUE INDICA Y DEROGA RESOLUCIONES N° 3.435, DE 1998, Y Nº 6.828, DE 2021
+Núm. 447 exenta.- Santiago, 22 de enero de 2022.
+Vistos:
+Lo dispuesto en la ley 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; decreto exento Nº 112, de 2018, del Ministerio de Agricultura; resolución Nº 3.435 de 1998, aprueba Reglamento para la tramitación de procesos sancionatorios y delega facultad que indica; resolución Nº 6.828 de 2021, aprueba Reglamento para la tramitación de procesos sancionatorios y delega facultad que indica.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero, en adelante el Servicio, es la autoridad encargada de velar por el patrimonio fito y zoosanitario del país.
+2. Que, al Servicio le corresponde conocer y sancionar las infracciones a las normas jurídicas cuya fiscalización le compete y otorga al Director Nacional, la facultad de dictar las resoluciones generales y particulares necesarias para el cumplimiento de los objetivos del Servicio.
+3. Que, la ley 18.755, radica en los Directores Regionales la competencia sancionatoria, lo que hace necesario uniformar las prácticas procesales para el adecuado cumplimiento de las normas legales pertinentes, mediante la aprobación de una resolución para la tramitación de los procesos infraccionales.
+4. Que, la actual resolución que rige la tramitación de los procedimientos infraccionales, requiere ser actualizada en cuanto a establecer la utilización de nuevas herramientas tecnológicas, para lograr una mejor gestión de los procesos. Asimismo, es necesario establecer criterios uniformes para sustanciación de los procesos de competencia del Servicio a nivel nacional.
+Resuelvo:
