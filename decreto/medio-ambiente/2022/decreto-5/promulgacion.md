@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Javier Naranjo Solano, Ministro del Medio Ambiente.- María Emilia Undurraga Marimón, Ministra de Agricultura.
