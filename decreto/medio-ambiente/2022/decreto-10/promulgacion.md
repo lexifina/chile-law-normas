@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Javier Naranjo Solano, Ministro del Medio Ambiente.
+Lo que transcribo a Ud. para los fines que estime pertinente.- Maximiliano Proaño U., Subsecretario del Medio Ambiente.
