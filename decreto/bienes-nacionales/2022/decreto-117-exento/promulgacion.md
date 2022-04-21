@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Javiera Alejandra Toro Cáceres, Ministra de Bienes Nacionales.- Jeannette Jara Román, Ministra del Trabajo y Previsión Social.- Carlos Montes Cisternas, Ministro de Vivienda y Urbanismo.- Juan Carlos Muñoz Abogabir, Ministro de Transportes y Telecomunicaciones,
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marilen Cabrera Olmos, Subsecretaria de Bienes Nacionales.
