@@ -1,0 +1,3 @@
+1. Modifíquese la resolución N° 24, de 2 de julio de 1999 , del Ministerio de Transportes y Telecomunicaciones, que determina modelo de nómina de pasajeros para los efectos del Art. 59 bis del decreto N° 212, de 1992, en el siguiente sentido:
+Agréguese, el siguiente nuevo inciso segundo, al Resuelvo 1: "Cualquiera sea la modalidad en la que se confeccione la Nómina de Pasajeros, la información contenida en ella deberá ser ingresada en formato digital, a la aplicación dispuesta por la Subsecretaría de Transportes para dicho efecto, en un plazo máximo de 24 horas, contados desde la fecha y hora de llegada al destino de cada viaje o recorrido.".
+2. Publíquese la presente resolución en el Diario Oficial.
