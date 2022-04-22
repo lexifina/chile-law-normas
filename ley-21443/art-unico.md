@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el artículo 4° de la ley N° 20.765 , que Crea Mecanismo de Estabilización de Precios de los Combustibles que indica, el guarismo "750" por "1.500", las dos veces que aparece.".
