@@ -64,6 +64,8 @@ i) Reconocimiento de la condición de funcionario "de hecho".
 j) Fijar horarios del personal del establecimiento regido por las leyes 18.834 y 19.664.
 k) Emitir certificados de antigüedad, relación de servicios y otros atingentes al personal del establecimiento.
 l) Contratar a honorarios en los establecimientos del Servicio de Salud Ñuble, salvo los autogestionados, con independencia de su modalidad de pago.
+m) Otorgar permisos a los Directores de las Asociaciones de Funcionarios en conformidad a lo dispuesto en el artículo 31 de la ley 19.296, que establece normas sobre Asociaciones de Funcionarios de la Administración del Estado, y
+n) Autorizar los descansos reparatorios a que se refiere el artículo 3 de la ley 21.409, que establece un descanso reparatorio para las trabajadoras y los trabajadores de la salud que indica, en reconocimiento a la labor desempeñada durante la pandemia por covid-19.
 8.- EN EL JEFE DEL DEPARTAMENTO DE FORMACIÓN Y CAPACITACIÓN:
 En base a los procedimientos de selección vigentes, autorizar la asistencia y/o participación del personal de la Dirección de Servicio, a las actividades de capacitación, incluidas aquellas del art. 46 inciso 2º de la ley 19.664.
 9.- EN EL JEFE DE REMUNERACIONES:
@@ -73,4 +75,4 @@ a) Suscribir contratos de transacción extrajudicial para el pago de deudas que 
 b) Suscribir, en representación del Director de Servicio, certificados e información solicitada por autoridades judiciales, policiales incluyendo Juzgados de Policía Local, Ministerio Público y Defensoría Penal.
 II.- Todas las resoluciones que dicte el delegado en virtud de la facultad que por este acto se le atribuye deberán llevar, antes de la firma, la glosa "Por facultad delegada del Director del Servicio de Salud Ñuble" y expresar, además, que se dictan en virtud de la presente resolución delegatoria, individualizándola en su parte considerativa con número y fecha.
 III.- La presente resolución tendrá vigencia a contar de su publicación en el Diario Oficial.
-IV.- Pónese término a las resoluciones exentas 1C Nº 2417, de 6 de agosto de 2010 , Nº 356, de 4 de febrero de 2011 , Nº 3.166, de 3 de octubre de 2014 , Nº 1.302, de 24 de marzo de 2017 , Nº 3.554, de 27 de junio de 2018 , y N° 2.190, de 12 de abril de 2019 , todas referidas a la misma materia de la presente resolución.
+IV.- Pónese término a las resoluciones exentas 1C Nº 2417, de 6 de agosto de 2010, Nº 356, de 4 de febrero de 2011, Nº 3.166, de 3 de octubre de 2014, Nº 1.302, de 24 de marzo de 2017, Nº 3.554, de 27 de junio de 2018, y N° 2.190, de 12 de abril de 2019, todas referidas a la misma materia de la presente resolución.
