@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta N° 659 (V. y U.), de 2021 , en el siguiente sentido:
+1.1. Sustitúyanse en el resuelvo 3 el guarismo "2.337.330" por "2.338.690".
+1.2. Reemplázase la tabla inserta en el resuelvo 4 por la siguiente:
+2. Apruébase la siguiente nómina complementaria de postulantes seleccionados al llamado nacional dispuesto en el número 1 de la resolución exenta N° 659, de este Ministerio, de 2021, del Programa de Subsidio de Arriendo de Vivienda regulado por el DS N° 52 (V. y U.), de 2013, y en particular según lo establecido en sus artículos 29 y 30, los que se individualizan a continuación:
+3. El monto de recursos comprometidos en la selección de los postulantes que por este acto se aprueba, del total destinado al financiamiento del llamado nacional dispuesto en el número 1 de la resolución exenta N° 659, de este Ministerio, de 2021, del Programa de Subsidio de Arriendo de Vivienda regulado por el DS N° 52 (V. y U.), de 2013, es de 1.360 Unidades de Fomento, no quedando remanente de los recursos dispuestos en la resolución exenta antes indicada.
