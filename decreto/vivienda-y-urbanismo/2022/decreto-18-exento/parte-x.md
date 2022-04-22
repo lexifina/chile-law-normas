@@ -1,0 +1,2 @@
+1°.- Compleméntase el programa de expropiación de los inmuebles necesarios para ejecutar el Proyecto "Mejoramiento y Prolongación Avenida Alemania, Tramo A", de la comuna y Región de Valparaíso, aprobado mediante decreto exento N° 62 (V. y U.), de 26 de octubre de 2018 , en el sentido de adicionar a los lotes 26 y 27 las siguientes superficies:
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso.
