@@ -1,0 +1,6 @@
+# Decreto 170 de 2021, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESIÓN DE SERVICIO PÚBLICO DE VOZ SOBRE INTERNET A LA EMPRESA CELMEDIA SpA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1175287&idVersion=2022-04-23>
+- Date: 2022-04-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de abril de 2022 (2022-04-23); publicada en el Diario Oficial el 23 de abril de 2022, promulgada el 1 de septiembre de 2021)
+- Text layer: html
+- Units: full text (no article headings found)
