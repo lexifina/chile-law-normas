@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 15 de febrero de 2022, la renuncia voluntaria presentada por doña Bárbara Etcheberry Araos, RUN N° 7.574.178-2, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Antofagasta.
