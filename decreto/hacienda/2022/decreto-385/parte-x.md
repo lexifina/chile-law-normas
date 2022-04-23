@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada por el Sr. Alejandro Gabriel Weber Pérez, RUT N° 15.342.638-4, a su cargo de Subsecretario de Hacienda, del Escalafón Autoridades de Gobierno, grado C de la Escala Única de Sueldos, de la Secretaría y Administración General del Ministerio de Hacienda.
+2.- Señálase que la persona antes citada no se encuentra sometida a sumario administrativo.
