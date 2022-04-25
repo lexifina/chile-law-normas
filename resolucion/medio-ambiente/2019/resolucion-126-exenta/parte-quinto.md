@@ -1,1 +1,0 @@
-Quinto: Accesibilidad. El texto original que se aprueba mediante la presente resolución, será archivado en la Oficina de Partes y Archivo de la Superintendencia del Medio Ambiente y además estará accesible al público en su página web www.sma.gob.cl.
