@@ -1,0 +1,1 @@
+Primero: Dicta Instrucción de Carácter General que establece los requisitos para la autorización de las entidades técnicas de fiscalización ambiental e inspectores ambientales, los que se encuentran contenidos en el documento "Requisitos para la autorización de las entidades técnicas de fiscalización ambiental e inspectores ambientales", el que forma parte integrante de ésta.
