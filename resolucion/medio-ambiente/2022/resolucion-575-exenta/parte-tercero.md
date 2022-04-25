@@ -1,0 +1,1 @@
+Tercero: Periodo de Transición. Las personas naturales que, a la fecha de publicación de la presente resolución, hayan presentado una solicitud de autorización, de modificación de autorización o de renovación, tendrán un plazo de treinta días hábiles administrativos para adecuar tales solicitudes a los nuevos requisitos y perfiles establecidos en esta instrucción.
