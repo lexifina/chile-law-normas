@@ -1,1 +1,0 @@
-Primero: Dicta Instrucción de carácter general que establece directrices generales para la operatividad de las entidades técnicas de fiscalización ambiental e inspectores ambientales, contenidas en el "Documento para la operatividad general de las entidades técnicas de fiscalización ambiental e inspectores ambientales ETFA-GEN-02", el que forma parte integrante de esta.
