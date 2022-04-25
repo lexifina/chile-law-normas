@@ -1,3 +1,0 @@
-Tercero: De la operatividad de los Inspectores Ambientales
-Para efectos de la SMA, el Inspector Ambiental no puede operar en forma independiente a una ETFA, por lo tanto los titulares de un proyecto, sistema, actividad o fuente no podrán contratar a uno o más Inspectores Ambientales para ejecutar actividades de muestreo, medición, análisis, inspección y/o verificación, aunque posean autorización de la SMA para ello.
-La obligación de los titulares de un proyecto, sistema, actividad o fuente es contratar a una o más ETFA para la ejecución de las actividades comprometidas en los instrumentos de carácter ambiental que les aplique, tal como lo establece el artículo 21 del reglamento ETFA y la resolución exenta N° 986, de 2016, de la SMA o aquella que la reemplace.
