@@ -1,1 +1,0 @@
-Segundo: Ámbito de Aplicación. Esta instrucción es obligatoria para quienes deseen obtener una autorización de la Superintendencia del Medio Ambiente para actuar como entidad técnica de fiscalización ambiental o como inspector ambiental, así como para las ETFA e IA que deseen obtener una modificación de su autorización.
