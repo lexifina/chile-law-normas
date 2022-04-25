@@ -1,2 +1,0 @@
-Séptimo: De las exigencias asociadas a la vigilancia del cuerpo receptor
-La vigilancia o monitoreo del cuerpo receptor se encuentra asociado al seguimiento ambiental de un proyecto que cuenta con una RCA y se debe regir por lo dispuesto en la resolución exenta N° 223, de 2015, de la SMA o aquella que la reemplace. Las actividades deben ejecutarse por medio de una ETFA autorizada en los alcances correspondientes, teniendo en cuenta las excepciones contenidas en el apartado segundo del punto primero resolutivo de la resolución exenta N° 986, de 2016.
