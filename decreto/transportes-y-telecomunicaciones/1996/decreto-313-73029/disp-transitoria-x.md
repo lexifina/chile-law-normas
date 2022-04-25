@@ -1,1 +1,0 @@
-Artículo Transitorio: La Comisión se constituirá tan pronto como los Organismos indicados designen sus representantes, ante el Ministerio de Transportes y Telecomunicaciones, designaciones que deberán efectuarse dentro del plazo máximo de 20 días de publicado el presente decreto.
