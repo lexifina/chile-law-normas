@@ -1,1 +1,0 @@
-Primero: Dicta tercera instrucción de carácter general para la operatividad del reglamento de las Entidades Técnicas de Fiscalización Ambiental (ETFA), para titulares de instrumentos de carácter ambiental, cuyo contenido es el siguiente:

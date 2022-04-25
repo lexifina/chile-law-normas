@@ -1,4 +1,0 @@
-Primero: De los casos en que existan alcances no autorizados
-En todos aquellos casos en que exista un alcance no autorizado por la Superintendencia del Medio Ambiente (SMA), las actividades de muestreo, análisis y/o medición podrán ser ejecutadas por una entidad autorizada por un organismo de la Administración del Estado para llevar a cabo tales actividades, en la medida que tal autorización se encuentre vigente al momento de iniciar la actividad de que se trate.
-Lo anterior también se aplicará respecto de aquella entidad que cuente con acreditación vigente en el Sistema Nacional de Acreditación administrado por el Instituto Nacional de Normalización, o la entidad que la suceda, respecto de un área y alcance afín a las actividades de inspección ambiental.
-De no existir ninguna entidad que cumpla con lo establecido en los párrafos anteriores, el titular deberá ejecutar tales actividades con alguna persona natural o jurídica que preste el servicio.
