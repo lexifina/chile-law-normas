@@ -1,0 +1,8 @@
+1º Apruébese la modificación de los Pliegos Técnicos Normativos RPTD Nº 07 "Franjas y Distancias de Seguridad" y RPTD Nº 11 "Líneas de Alta y Extra Alta Tensión", que forman parte del "Reglamento de seguridad de las instalaciones eléctricas destinadas a la producción, transporte, prestación de servicios complementarios, sistemas de almacenamiento y distribución de energía eléctrica", según lo que se indica a continuación:
+En el Pliego Técnico Normativo RPTD Nº 07 "Franjas y Distancias de Seguridad", se modifican los numerales 4.10, 6.2.1 (tabla Nº 6), 6.2.2 (tabla Nº 7) y 6.3 (tabla Nº 8). Además, se agregan dos nuevos puntos, 4.17 y 4.18, que tienen por objeto regular, en la materia del pliego, a las líneas de transporte de HVDC.
+En el Pliego Técnico Normativo RPTD Nº 11 "Líneas de Alta y Extra Alta Tensión", se modifican los numerales 3.4, 3.6, 5.1.3, 5.7, 5.7.7 letras c y e, 5.8.1 (eliminación del anexo 11.1) 5.8.4, 6, 6.1.4 y 6.2.1. Además, se agregan tres nuevos puntos, 7 (Título), 7.1 y 7.2, que tienen por objeto regular, en la materia del pliego, a las líneas de transporte de HVDC.
+Los Pliegos Técnicos Normativos que se modifican se detallan en la siguiente tabla:
+1 Pliego Técnico Normativo - RPTD Nº 07. Franjas y Distancias de Seguridad
+2 Pliego Técnico Normativo - RPTD Nº 11. Líneas de Alta y Extra Alta Tensión
+2º Lo dispuesto en el Resuelvo 1º de la presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial.
+3º Los pliegos indicados en el Resuelvo 1º precedente, se encontrarán disponibles en el sitio web de esta Superintendencia, www.sec.cl, desde la fecha de publicación de la presente resolución en el Diario Oficial.
