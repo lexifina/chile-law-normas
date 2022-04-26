@@ -1,0 +1,2 @@
+1.- Sobreséese a Midas Inversiones Sociedad Anónima, Rol Único Tributario N° 76.110.838-7, representada legalmente por Milton Guzmán Camacho, cédula de identidad N° 21.490.878-6, respecto de los cargos impetrados a su haber por medio de la resolución exenta N° 4.616, de fecha 1 de octubre de 2021.
+2.- Notifíquese la presente resolución a Milton Guzmán Camacho, en su calidad de representante de Midas Inversiones Sociedad Anónima, en conformidad a lo dispuesto en el inciso final del artículo 45 de la ley N° 19.880.
