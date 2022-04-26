@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Bárbara Hennig Godoy, cédula de identidad Nº 11.736.134-9, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Ñuble, a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
