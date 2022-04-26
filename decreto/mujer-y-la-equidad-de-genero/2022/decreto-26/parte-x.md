@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Marcia Tatiana Palma González, cédula de identidad Nº 6.121.006-7, al cargo Directivo, Titular, grado 5º de la Escala Única de Sueldos (EUS), de Secretaría Regional Ministerial de la Mujer y la Equidad de Género de la Región del Libertador General Bernardo O'Higgins, a contar del día 11 de marzo de 2022.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
