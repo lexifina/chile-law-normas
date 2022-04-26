@@ -1,0 +1,2 @@
+1° Acéptase la renuncia voluntaria presentada por doña Ivón Elizabeth Guerra Aguilera, cédula de identidad N° 8.879.813-9, al cargo Directivo, Titular, grado 5° de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Coquimbo, a contar del día 11 de marzo de 2022.
+2° Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
