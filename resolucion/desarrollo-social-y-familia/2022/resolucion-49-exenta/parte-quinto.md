@@ -1,0 +1,1 @@
+Quinto: Remítase copia digital de la presente resolución, a la División de Promoción y Prevención, a la División de Planificación, y a la División de Administración y Finanzas (todas de la Subsecretaría de la Niñez); a la Fiscalía del Ministerio y una copia impresa a la Oficina de Partes.
