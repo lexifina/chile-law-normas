@@ -1,1 +1,1 @@
-Artículo segundo: El buceador deportivo autónomo que haya obtenido su licencia conforme al decreto supremo N° 87, de 1997, del Ministerio de Defensa Nacional, será asimilado a la licencia de buceador deportivo autónomo intermedio o avanzado, previa acreditación de un mínimo de 20 o 60 inmersiones, respectivamente. De lo contrario, será asimilado a la de buceador deportivo autónomo básico.
+Artículo SEGUNDO.- Derogado.
