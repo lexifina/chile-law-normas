@@ -1,0 +1,1 @@
+Tercero: Regístrese, a contar de la publicación del presente acto administrativo en el Diario Oficial, en los registros de Agenda Pública, señalados en el artículo 8º de la ley Nº 20.730, la información pertinente a los sujetos pasivos establecidos a través de la presente resolución.
