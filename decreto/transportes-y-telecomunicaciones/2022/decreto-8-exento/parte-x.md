@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Temuco, Región de la Araucanía, señal distintiva XQL-43, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era Club Deportivo Liceo Politécnico Pueblo Nuevo, RUT Nº 65.574.230-1.
