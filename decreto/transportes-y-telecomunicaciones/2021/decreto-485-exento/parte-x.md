@@ -1,0 +1,1 @@
+1. Certifícase la extinción de la concesión de radiodifusión comunitaria ciudadana, señal distintiva XQJ-95, para la comuna de La Florida, Región Metropolitana de Santiago, por renuncia de su titular, Corporación Iglesia Bautista Independiente de La Florida, RUT N° 74.502.500-5, de conformidad con lo dispuesto en el artículo 23° de la Ley.
