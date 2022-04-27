@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Pelarco, Región del Maule, señal distintiva XQK-94, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era Unión Comunal de Juntas de Vecinos de Pelarco, RUT N° 65.409.720-8.
