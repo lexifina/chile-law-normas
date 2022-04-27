@@ -1,1 +1,1 @@
-Artículo primero: Las licencias deportivas náuticas de navegación o de buceo obtenidas conforme al decreto supremo N° 87, de 1997, del Ministerio de Defensa Nacional, que se encuentren vigentes a la fecha de publicación del presente reglamento, mantendrán su vigencia hasta la fecha en ellas indicada. Sin embargo, deberán substituirse o renovarse de conformidad con las disposiciones del presente reglamento.
+Artículo PRIMERO.- Derogado.
