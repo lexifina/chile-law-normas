@@ -1,0 +1,1 @@
+Por resolución exenta N° 809, de 21 de abril de 2022, de esta Subsecretaría, fija listado de acuicultores/as de pequeña escala, individualizados en la resolución extractada y publicada íntegramente en www.subpesca.cl y en www.sernapesca.cl.
