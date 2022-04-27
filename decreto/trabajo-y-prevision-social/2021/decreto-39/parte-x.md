@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 16 de agosto de 2021, al señor Ricardo Enrique Ruiz de Viñaspre Rencoret, RUN Nº 16.094.826-4, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, grado 2º de la EUS, de la Planta de dicha institución, en calidad de titular, quien por razones impostergables de buen servicio, asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+2. Declárase que el señor Ricardo Ruiz de Viñaspre Rencoret tendrá derecho a un 90% de la asignación de alta dirección pública.
+3. Impútese el gasto que demande el presente decreto al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Servicio Nacional de Capacitación y Empleo.
