@@ -1,0 +1,1 @@
+Segundo: Desígnase, como sujeto pasivo de la ley Nº 20.730 que regula el lobby y las gestiones que representen intereses particulares, a don Víctor Manuel Herrera Díaz, dependiente de la División de Administración y Finanzas.
