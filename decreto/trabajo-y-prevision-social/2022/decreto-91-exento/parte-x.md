@@ -1,0 +1,1 @@
+Desígnase beneficiaria de los bienes del ex "Sindicato de Empresa Sociedad de Distribución Canje y Mensajería Limitada, establecimiento Valparaíso", a la "Federación de Trabajadores Marítimos, Portuarios y Afines de Valparaíso "FPT Valparaíso", Registro Sindical Único Nº 05.01.580.
