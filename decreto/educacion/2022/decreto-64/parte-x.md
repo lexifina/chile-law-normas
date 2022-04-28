@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por doña Jesús Honorato Errázuriz, cédula nacional de identidad N° 7.033.550-6, al cargo de Subsecretaria de Educación Parvularia, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
