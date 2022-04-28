@@ -1,0 +1,4 @@
+1°.- Acéptase, a contar del 22 de marzo de 2022, la renuncia No Voluntaria presentada por don Felipe Bettancourt Guglielmetti, cédula nacional de identidad N° 15.936.678-2, al cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social.
+2°.- Déjase constancia que mediante resolución exenta N° 263, de 2022, del Ministerio de Desarrollo Social y Familia, se instruye sumario administrativo, para investigar eventuales responsabilidades administrativas por parte de don Felipe Bettancourt Guglielmetti.
+3°.- Déjase establecido que tendrá derecho a la indemnización contemplada en el artículo 154º del DFL Nº 29, de 2004, del Ministerio de Hacienda.
+4°.- Remítase copia del presente acto administrativo al Fondo de Solidaridad e Inversión Social; al Departamento de Gestión y Desarrollo de Personas y Oficina de Partes, de la Subsecretaría de Servicios Sociales.
