@@ -1,6 +1,6 @@
 # Resolución 6774 EXENTA de 2015, Ministerio de Agricultura: ACTUALIZA PROGRAMA OFICIAL DE TRAZABILIDAD ANIMAL Y DEROGA RESOLUCIÓN Nº 1.546, DE 2014
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1083770&idVersion=2020-08-21>
-- Date: 2020-08-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de agosto de 2020 (2020-08-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1083770&idVersion=2022-04-28>
+- Date: 2022-04-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de abril de 2022 (2022-04-28))
 - Text layer: html
 - Units: full text (no article headings found)
