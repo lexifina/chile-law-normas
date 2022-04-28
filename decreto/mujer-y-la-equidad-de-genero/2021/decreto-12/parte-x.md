@@ -1,0 +1,4 @@
+1° Nómbrase a contar del día 30 de agosto de 2021, a doña Karla Daniela Gubernatis Alarcón, cédula de identidad N° 16.935.963-6, abogada, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Los Ríos, directivo, grado 5° de la EUS, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, correspondiéndole la asignación profesional de acuerdo con lo dispuesto en el artículo 19° de la ley N° 19.185.
+2° Déjase constancia que, por razones de buen servicio, doña Karla Daniela Gubernatis Alarcón asumirá sus funciones con esta misma fecha sin esperar la total tramitación del presente decreto.
+3° Déjase constancia que la funcionaria individualizada cumple con los requisitos exigidos por la ley para el desempeño de sus funciones.
+4° Impútese el gasto que demande este nombramiento al subtítulo 21, ítem 01, asignación 001, del presupuesto vigente del Ministerio de la Mujer y la Equidad de Género.
