@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por doña Milca Mara Pardo Álvarez, cédula de identidad Nº 10.019.902-5, al cargo titular de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Tarapacá, de la planta de directivos de la Subsecretaría de la Mujer y la Equidad de Género, grado ° de la Escala Única de Sueldos (EUS), a contar del día 31 de marzo de 2022.
+2º Déjase establecido que dicha funcionaria no está sometida a investigación sumaria ni sumario administrativo.
