@@ -1,0 +1,17 @@
+1.- Acéptese a contar del 11 de marzo de 2022, las renuncias presentadas a sus cargos de Delegados y Delegadas Presidenciales Regionales, grado 1-A EUR, del Escalafón del Servicio de Gobierno Interior en las Delegaciones Presidenciales Regionales que se indican:
+- Don Roberto William Erpel Seguel, RUN N° 7.715.986-K, en la Delegación Presidencial Regional de la Región de Arica y Parinacota.
+- Don Miguel Ángel Quezada Torres, RUN N° 10.706.023-5, en la Delegación Presidencial Regional de la Región de Tarapacá.
+- Don Daniel Isaías Agusto Pérez, RUN N°12.802.140-K, en la Delegación Presidencial Regional de la Región de Antofagasta.
+- Don Patricio Guillermo Hugo Urquieta García, RUN N°14.548.968-7, en la Delegación Presidencial Regional de la Región de Atacama.
+- Don Ignacio Fernando Pinto Retamal, RUN N° 15.056.101-9, en la Delegación Presidencial Regional de la Región de Coquimbo.
+- Don Jorge Antonio Martínez Durán, RUN N° 8.402.859-2, en la Delegación Presidencial Regional de la Región de Valparaíso.
+- Don Emardo Christian Hantelmann Godoy, RUN N° 13.055.922-0, en la Delegación Presidencial Regional de la Región Metropolitana de Santiago.
+- Don Ricardo Andrés Guzmán Millas, RUN N° 13.567.684-5, en la Delegación Presidencial Regional de la Región del Libertador General Bernardo O'Higgins.
+- Don Juan Eduardo Prieto Correa, RUN N° 15.772.661-7, en la Delegación Presidencial Regional de la Región del Maule.
+- Don Cristóbal Abdul Jardua Campos, RUN N° 16.219.079-2, en la Delegación Presidencial Regional de la Región de Ñuble.
+- Don Patricio Eduardo Kuhn Artigues, RUN N° 6.830.602-7, en la Delegación Presidencial Regional de la Región del Biobío.
+- Don Víctor Manuel Manoli Nazal, RUN N° 6.162.227-6, en la Delegación Presidencial Regional de la Región de la Araucanía.
+- Don César Raúl Asenjo Jerez, RUN N° 13.402.356-2, en la Delegación Presidencial Regional de la Región de Los Ríos.
+- Don Carlos Guillermo Geisse Mac-Evoy, RUN N° 6.856.507-3, en la Delegación Presidencial Regional de la Región de Los Lagos.
+- Doña Margarita María Ossa Rojas, RUN N° 8.493.580-8, en la Delegación Presidencial Regional de la Región Aysén del General Carlos Ibáñez del Campo.
+- Doña Jenniffer Carolina Rojas García, RUN N° 19.423.748-0, en la Delegación Presidencial Regional de la Región de Magallanes y de la Antártica Chilena.
