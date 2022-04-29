@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 1, Mauricio Leonardo Campos Cervela, RUN N° 14.376.895-3, a contar del 31 de enero de 2022, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 2, María José Rojas Gálvez, RUN N° 14.166.688-6, a contar del 31 de enero de 2022, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional Metropolitana.
+Orden de subrogación N° 3, Sergio Andrés Sánchez Muñoz, RUN N° 17.114.656-9, a contar del 31 de enero de 2022, quien se desempeña como Profesional grado 14° de la planta de Profesionales en Servicio de Tesorerías.
