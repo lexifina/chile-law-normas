@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Villa Alemana.
+Orden de subrogación Nº 1, Miguel Arnoldo Medel Mondaca, RUN Nº 8.654.648-5, a contar del 1 de enero de 2022, quien se desempeña como Profesional grado 8º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Villa Alemana.
+Orden de subrogación Nº 2, Mauro Alonso Flores Carreño, RUN Nº 14.149.899-1, a contar del 1 de enero de 2022, quien se desempeña como Profesional grado 14º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 8º, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Villa Alemana.
+Orden de subrogación Nº 3, Ludwig Claudio Zegers Zegers, RUN Nº 12.492.990-3, a contar del 1 de enero de 2022, quien se desempeña como Profesional grado 12º de la planta de Profesionales en Servicio de Tesorerías.
