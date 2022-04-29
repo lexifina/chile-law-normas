@@ -1,0 +1,1 @@
+1.- Autorízase la circulación en días y horas inhábiles y en sábado, domingo y festivos, sin sujeción a jornada ordinaria de trabajo, del vehículo asignado a la Secretaría Regional Ministerial de Agricultura de la Región de Coquimbo, que a continuación se individualiza.
