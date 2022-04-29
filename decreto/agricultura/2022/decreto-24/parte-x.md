@@ -1,0 +1,1 @@
+Acéptase, a contar del 4 de abril de 2022, la renuncia no voluntaria al cargo de Directora Nacional de la Oficina de Estudios y Políticas Agrarias, grado 1º C de la Escala Única de Sueldos, de doña María José Irarrázaval Jory, cédula de identidad Nº 14.148.491-5.
