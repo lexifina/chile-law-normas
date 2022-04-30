@@ -106,4 +106,6 @@ X. DISPOSICIONES FINALES
 45. Instrúyase a las autoridades sanitarias la difusión de estas medidas sanitarias por los medios de comunicación masivos.
 46. La presente resolución empezará a regir el 14 de abril de 2022.
 Sin perjuicio de lo anterior, las personas que ingresen al país antes de dicha fecha se regirán por las disposiciones contenidas en la resolución exenta Nº 672, de 2021, del Ministerio de Salud, hasta dar total cumplimiento a las obligaciones que en ella se señalan.
-2° Déjase sin efecto la resolución exenta Nº 672, de 2021 , que Establece plan "Fronteras Protegidas", del Ministerio de Salud.
+XI. DISPOSICIONES TRANSITORIAS
+Primer Transitorio. Excepción a la obligatoriedad del seguro médico. Suspéndase desde el 1 al 15 de mayo del año 2022, ambos días inclusive, la exigibilidad del seguro médico de viaje dispuesto en el acápite V, a quienes ingresen al territorio nacional por los pasos fronterizos terrestres habilitados establecidos por resolución del Servicio Nacional de Migraciones por razones humanitarias.
+2° Déjase sin efecto la resolución exenta Nº 672, de 2021, que Establece plan "Fronteras Protegidas", del Ministerio de Salud.
