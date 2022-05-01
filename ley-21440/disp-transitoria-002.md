@@ -1,0 +1,1 @@
+Artículo segundo.- El reglamento a que hace referencia el régimen de donaciones incorporado por el artículo 1 deberá dictarse dentro de los tres meses siguientes a su publicación en el Diario Oficial.
