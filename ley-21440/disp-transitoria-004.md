@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto que represente la aplicación de esta ley en su primer año de vigencia se financiará con cargo al Tesoro Público. En los años siguientes, se financiará con cargo a las leyes de presupuestos de cada año.".
