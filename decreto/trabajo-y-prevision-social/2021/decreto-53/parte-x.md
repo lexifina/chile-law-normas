@@ -1,0 +1,1 @@
+Artículo transitorio: Las modificaciones al decreto supremo Nº 215, de 1966, del Ministerio del Trabajo y Previsión Social, introducidas por el presente decreto supremo, entrarán en vigencia el primer día del tercer mes siguiente al de su publicación en el Diario Oficial.
