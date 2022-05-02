@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de abril de 2022, la renuncia voluntaria presentada por doña Aisén Etcheverry Escudero, RUN N° 14.131.587-0, al cargo de Directora Ejecutiva de la Agencia Nacional de Investigación y Desarrollo, grado 1B de la Escala Única de Sueldos de la Planta Directiva, del Primer Nivel Jerárquico de Alta Dirección Pública.
