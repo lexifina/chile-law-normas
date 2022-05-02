@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña Paulina Lisseth Assmann Segura, cédula de identidad Nº19.520.498-5, al cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 11 de marzo de 2022.
