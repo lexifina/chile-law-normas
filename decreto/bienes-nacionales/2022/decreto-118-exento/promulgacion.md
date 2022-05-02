@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese, y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Javiera Alejandra Toro Cáceres, Ministra de Bienes Nacionales.- Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Jeanette Vega Morales, Ministra de Desarrollo Social y Familia.- Esteban Valenzuela Van Treek, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marilen Cabrera Olmos, Subsecretaria de Bienes Nacionales.
