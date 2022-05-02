@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña María José Escobar Silva, cédula de identidad N° 13.190.935-7, al cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Valparaíso, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 11 de marzo de 2022.
