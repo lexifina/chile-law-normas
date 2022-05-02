@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña Daniela Paola Barría Díaz, cédula de identidad Nº 13.734.262-6, al cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Antofagasta, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación, a contar del 11 de marzo de 2022.
