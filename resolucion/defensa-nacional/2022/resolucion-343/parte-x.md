@@ -1,0 +1,2 @@
+Resolución D.G.T.M. y M.M. Ordinario N° 12.600/01/343 Vrs., del 22 de marzo de 2022, que establece porcentaje de períodos de embarco para Aspirantes al Título Nacional de Piloto Tercero, Piloto Costero, Ingeniero Tercero, Motorista Segundo, Tripulante General de Cubierta y Tripulante General de Máquinas.
+El texto íntegro de estas resoluciones se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
