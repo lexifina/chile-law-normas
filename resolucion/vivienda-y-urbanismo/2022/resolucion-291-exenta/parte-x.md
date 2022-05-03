@@ -1,0 +1,2 @@
+1) Prorrógase, desde el día 03.05.2022 y hasta el 04.05.2022, el plazo de postergación de los permisos de subdivisión, loteo o urbanización predial y de construcciones, dispuesto por el decreto alcaldicio N° 1.036 de la Municipalidad de Concepción , del 23.12.2021, publicado en el Diario Oficial el 02.02.2022, respecto de los terrenos localizados en la propuesta de humedal urbano "Pichi Mapu", presentada por la Municipalidad de Concepción.
+2) Publíquese el presente acto administrativo en el Diario Oficial y en un diario de los de mayor circulación de la comuna de Concepción.
