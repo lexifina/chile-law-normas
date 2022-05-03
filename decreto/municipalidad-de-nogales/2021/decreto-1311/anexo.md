@@ -1,0 +1,2 @@
+CERTIFICADO N° 47/2021
+Viviana García Gallardo, Secretaria Municipal de la I. Municipalidad de Nogales, certifica que en el Primer Concejo Ordinario del mes de junio de 2021, Acta N° 19, Acuerdo N° 129, de fecha 2 de junio de 2021, se sancionó con 5 votos a favor el borrador de la Ordenanza Municipal sobre sitios eriazos y propiedades abandonadas.- Viviana García Gallardo, Secretaria Municipal.- Otorgado en Nogales, 2 de junio de 2021.
