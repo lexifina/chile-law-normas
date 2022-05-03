@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Pedro Ignacio Pizarro Cañas, cédula nacional de identidad Nº 10.638.847-4, al cargo de Subsecretario de Previsión Social, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
