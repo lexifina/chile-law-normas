@@ -1,0 +1,1 @@
+Artículo único.- Desígnase al Ministro de Agricultura como integrante del Comité Interministerial de Negociaciones Económicas Internacionales, para efectos de conocer y ejercer las funciones establecidas en la normativa vigente, respecto del proceso de modernización del Acuerdo de Asociación entre la Unión Europea y la República de Chile.
