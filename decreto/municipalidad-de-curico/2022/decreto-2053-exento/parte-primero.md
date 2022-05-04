@@ -1,0 +1,1 @@
+Primero: Apruébase retrotraer el proceso de difusión pública reglamentado en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones, para complementar las estrategias de participación en el marco del Anteproyecto de la Modificación del Plan Regulador Comunal de Curicó e Informe Ambiental, para dar inicio al proceso de aprobación legal.
