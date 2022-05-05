@@ -1,0 +1,1 @@
+Segundo: Téngase presente que, según establece el PPDA RM, deberán paralizar todas las fuentes estacionarias correspondientes a calderas, procesos con y sin combustión, y hornos panaderos, pertenecientes al gran establecimiento industrial, definido en la tabla 1 del presente anexo.
