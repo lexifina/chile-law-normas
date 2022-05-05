@@ -1,0 +1,1 @@
+Sexto: Infórmese a la población de las comunas de Graneros, Rancagua, Doñihue, Olivar, Coltauco, Coinco, Quinta de Tilcoco, San Vicente de Tagua Tagua, Placilla, Mostazal, Codegua, Machalí, Malloa, Rengo, Requínoa, San Fernando y Chimbarongo de las presentes prohibiciones, restricciones y medidas a través de los medios de comunicación masiva.
