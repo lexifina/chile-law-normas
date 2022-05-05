@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Quintero, Región de Valparaíso, señal distintiva XQJ-267, otorgada mediante el decreto individualizado en la letra f) de los vistos, cuyo titular era Agrupación de Amigos por la Música, Comunicación, Cultura y Servicio, RUT Nº 65.087.311-4.
