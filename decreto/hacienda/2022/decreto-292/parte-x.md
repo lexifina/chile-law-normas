@@ -1,0 +1,2 @@
+1. Desígnase, a contar del 1 de mayo de 2022, a la Sra. Stepanka Jirina Novy Kafka, cédula nacional de identidad Nº 5.741.926-1, en el cargo de Consejera del Consejo del Banco Central de Chile, hasta el 24 de diciembre de 2025.
+2. Determínase que, por razones impostergables de buen servicio, la Sra. Novy Kafka asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto supremo.
