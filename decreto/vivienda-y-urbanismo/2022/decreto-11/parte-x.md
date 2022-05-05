@@ -1,0 +1,2 @@
+1.- Desígnase, a contar del 11 de marzo de 2022, a doña Tatiana Valeska Rojas Leiva, RUN 12.237.942-6, en el cargo de Subsecretaria de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
+2.- El gasto que demande el cumplimiento del presente decreto deberá imputarse a la partida 18.01.01, subtítulo 21.01.001, del presupuesto vigente de la Subsecretaría de Vivienda y Urbanismo.
