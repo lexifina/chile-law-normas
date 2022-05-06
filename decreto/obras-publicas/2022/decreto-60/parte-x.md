@@ -1,0 +1,3 @@
+1.- Acéptese la renuncia voluntaria, a contar del día 14 de marzo de 2022, presentada por don Carlos Rodolfo Guzmán Jara, RUN Nº 7.157.585-3, ingeniero civil, al cargo de Director General de Obras Públicas del Ministerio de Obras Públicas, con residencia en Santiago.
+2.- Déjese constancia, que la persona antes mencionada, no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3.- Comuníquese, el presente decreto, al interesado, a la Subsecretaría de Obras Públicas, a su División de Gestión y Desarrollo de Personas, y a su Unidad Jurídica; a la Dirección Contabilidad y Finanzas del Ministerio de Obras Públicas; a la Dirección General de Obras Públicas y a los demás Servicios que correspondan.
