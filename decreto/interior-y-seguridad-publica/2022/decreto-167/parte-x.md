@@ -1,0 +1,1 @@
+Declárese a las regiones de Valparaíso, Metropolitana, del Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, Araucanía, Los Ríos, Los Lagos, y de Aysén del General Carlos Ibáñez del Campo, en estado preventivo de emergencia durante los días 26, 27, 28 y 29 de abril del año 2022.
