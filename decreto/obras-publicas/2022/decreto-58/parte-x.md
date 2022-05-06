@@ -1,0 +1,3 @@
+1.- Acéptese la renuncia no voluntaria, a contar del 11 de marzo de 2022, presentada por don Pablo Andrés Álvarez Tuza, RUN N° 6.419.642-1, ingeniero civil industrial, al cargo de Director Nacional de Planeamiento, Jefe Superior de Servicio, cargo de Exclusiva Confianza, grado 1°C de la EUS, de la planta de la Dirección Nacional de Planeamiento del Ministerio de Obras Públicas, con residencia en Santiago.
+2.- Déjese constancia, que la persona antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
+3.- Comuníquese, el presente decreto, al interesado, a la Dirección Contabilidad y Finanzas del Ministerio de Obras Públicas, a la Dirección Nacional de Planeamiento, al Departamento de Personas SOP, y a la Unidad Jurídica SOP.
