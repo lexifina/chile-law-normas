@@ -1,0 +1,3 @@
+Modifícase las concesiones de Servicio Público de Voz sobre Internet y Servicio Público de Telefonía Móvil, señaladas en la letra e) de los Vistos, otorgadas a la empresa Industel Chile Limitada, N° 77.857.440-3, en el sentido que su nuevo titular es la sociedad Industel Telecom SpA, RUT N° 76.342.083-3, con domicilio para estos efectos en Av. Parral N° 7719, comuna de La Granja, Región Metropolitana de Santiago.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en las concesiones.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
