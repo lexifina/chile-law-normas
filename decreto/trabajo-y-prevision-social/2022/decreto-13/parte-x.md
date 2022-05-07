@@ -1,0 +1,2 @@
+1) Desígnese, a contar del día 11 de marzo de 2022, a don Giorgio Davide Boccardo Bosoni, RUN Nº 15.095.386-3, Sociólogo, en el cargo de Subsecretario del Trabajo, grado "C" de la EUS, quien, por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+2) Impútese el gasto que signifique el presente decreto al Subtítulo 21, Ítem 01, Asignación 001, de la Subsecretaría del Trabajo, vigente para el año 2022.
