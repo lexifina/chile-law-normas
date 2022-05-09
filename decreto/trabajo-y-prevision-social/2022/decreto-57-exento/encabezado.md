@@ -1,0 +1,6 @@
+APRUEBA EL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCIA
+Núm. 57 exento.- Santiago, 30 de marzo de 2022.
+Visto:
+Lo dispuesto en las leyes N°s. 16.395, artículo 24°, 11.764, artículo 134° y 17.538, Artículo Único; decreto supremo N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, que contiene el Reglamento General para los Servicios de Bienestar Fiscalizados por la Superintendencia de Seguridad Social; en el DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social; la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile; en la Ley N°21.302 de 2021, que crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legales que indica; en el decreto supremo N°71 de 2022, del Ministerio del Interior y Seguridad Pública, que nombra a Ministros de Estado; en el decreto supremo N°14, de 2022 del Ministerio del Trabajo y Previsión Social; y la resolución N° 7, de 26 de marzo de 2019, de la Contraloría General de la República.
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia:
