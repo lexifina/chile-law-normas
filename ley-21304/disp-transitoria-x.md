@@ -1,0 +1,1 @@
+Artículo transitorio.- Las disposiciones de esta ley entrarán en vigencia una vez que se dicte el reglamento dispuesto en el artículo 207-6, dentro del plazo de seis meses contado desde la publicación de esta ley en el Diario Oficial.".
