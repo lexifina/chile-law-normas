@@ -1,0 +1,1 @@
+Artículo segundo: Derógase a partir de la publicación del presente decreto en el Diario Oficial, el decreto supremo Nº236, de 2005, del entonces Ministerio de Economía, Fomento y Reconstrucción , hoy Ministerio de Economía, Fomento y Turismo.
