@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el inciso segundo del artículo 66 del Código del Trabajo la frase ", y por tres días hábiles, en caso de la muerte del padre o de la madre del trabajador" por la siguiente oración: ". En el caso de muerte de un hermano, del padre o de la madre del trabajador, dicho permiso se extenderá por cuatro días hábiles".".
