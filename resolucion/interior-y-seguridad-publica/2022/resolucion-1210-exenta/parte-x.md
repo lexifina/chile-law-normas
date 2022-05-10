@@ -1,0 +1,2 @@
+1.- Prorróguese la vigencia de los miembros del Consejo Consultivo Nacional para la Subsecretaría del Interior hasta la fecha en que la comisión electoral ratifique el resultado de las elecciones.
+2.- Publíquese la presente resolución exenta en el Diario Oficial, de acuerdo a lo previsto en el artículo 48 letra b) de la ley Nº19.880, y en el sitio web institucional de conformidad a lo dispuesto en el artículo 7º de la ley Nº20.285.
