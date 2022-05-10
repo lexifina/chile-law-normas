@@ -1,0 +1,10 @@
+1. Modifícase la resolución exenta Nº 259, de 6 de agosto de 2021, del Ministerio de Hacienda , que designa miembro titular, miembro subrogante y secretario técnico en el Comité para la Fijación de Límites a las Tasas de Intercambio, en el sentido de:
+a) Reemplazar el resuelvo Nº 1 por el siguiente:
+"1. Desígnase al Sr. Juan Pablo Loyola Mellado, cédula nacional de identidad Nº 17.408.214-6, Asesor de la Coordinación de Mercado de Capitales del Ministerio de Hacienda, en calidad de miembro titular del Comité para la Fijación de Límites a las Tasas de Intercambio.".
+b) Reemplazar el resuelvo N° 2 por el siguiente:
+"Desígnase a la Sra. Daniela Buchuk Gómez, cédula nacional de identidad Nº 16.366.572-7, Asesora del Ministerio de Hacienda, en la Coordinación de Finanzas y Asuntos Internacionales, en calidad de miembro subrogante del Comité para la Fijación de Límites a las Tasas de Intercambio.".
+c) Reemplazar el resuelvo Nº 3 por el siguiente:
+"3. Desígnase al Sr. Diego Veroiza Avello, cédula nacional de identidad Nº 19.729.618-6, Asesor de la Coordinación de Mercado de Capitales del Ministerio de Hacienda, en calidad de Secretario Técnico del Comité para la Fijación de Límites a las Tasas de Intercambio. Sin perjuicio de lo anterior, y para casos excepcionales de ausencia o impedimento del Sr. Diego Veroiza Avello, este será reemplazado, para la sesión respectiva, por otro funcionario del Ministerio de Hacienda, previa comunicación por escrito, dirigida a los integrantes del Comité, por parte del Coordinador de Mercado de Capitales del Ministerio de Hacienda, en la cual se individualice debidamente a la persona reemplazante.".
+d) Derogar el resuelvo 4.
+2. Determínase que, por razones impostergables de buen servicio, los Sres. Juan Pablo Loyola Mellado y Diego Veroiza Avello y la Sra. Daniela Buchuk Gómez, asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
+3. Establézcase que en todo lo no modificado, se mantiene vigente la resolución exenta Nº 259, de 6 de agosto de 2021, del Ministerio de Hacienda.
