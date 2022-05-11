@@ -1,0 +1,1 @@
+Artículo transitorio: El financiamiento del Subsidio durante el año 2022, se regirá por lo dispuesto en la partida 21, capítulo 01, programa 01, subtítulo 24, ítem 01, asignación 322 subsidio a la calefacción, glosa 17, de la ley N° 21.395, de presupuestos del Sector Público correspondiente al año 2022.
