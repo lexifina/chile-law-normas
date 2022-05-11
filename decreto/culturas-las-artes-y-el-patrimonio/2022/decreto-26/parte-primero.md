@@ -1,0 +1,1 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, el Archivo Judío de Chile y su colección de 28 objetos, ubicado en Avenida Ricardo Lyon Nº1933, comuna de Providencia, Región Metropolitana.
