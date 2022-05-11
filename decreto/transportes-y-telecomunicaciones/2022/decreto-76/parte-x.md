@@ -1,0 +1,2 @@
+Nómbrase, a contar del 11 de marzo de 2022, como Subsecretario de Telecomunicaciones, a don Claudio Marcelo Araya San Martín, cédula de identidad Nº 9.276.393-5, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos, quien por razones de buen servicio deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
+Impútese, el gasto que corresponda al subtítulo 21-01-001, remuneraciones del personal de planta, del presupuesto del servicio Subsecretaría de Telecomunicaciones.
