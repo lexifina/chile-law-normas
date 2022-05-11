@@ -1,6 +1,0 @@
-# Resolución 404 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A CONCURSO NACIONAL AÑO 2022 PARA PRESENTACIÓN DE PROYECTOS HABITACIONALES, DEL PROGRAMA DE INTEGRACIÓN SOCIAL Y TERRITORIAL DS Nº 19 (V. Y U.), DE 2016, EN LAS REGIONES Y COMUNAS QUE SE INDICAN. FIJA EL NÚMERO DE SUBSIDIOS PARA LA ATENCIÓN DE LOS PROYECTOS A SELECCIONAR Y SU FORMA DE DISTRIBUCIÓN REGIONAL
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1173796&idVersion=2022-05-11>
-- Date: 2022-05-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de mayo de 2022 (2022-05-11))
-- Text layer: html
-- Units: full text (no article headings found)
