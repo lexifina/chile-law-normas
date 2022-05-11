@@ -1,0 +1,1 @@
+Artículo primero: Establézcase el calendario de los períodos de inscripción, rendición, cierre de archivos y entrega de resultados de la aplicación regular de la prueba de admisión universitaria, y de postulación centralizada, resultados de selección y de matrícula, todo correspondiente al proceso de admisión 2023, según se indica a continuación:
