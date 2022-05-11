@@ -1,0 +1,5 @@
+NOMBRA SUBSECRETARIA DE LA NIÑEZ
+Núm. 2.- Santiago, 11 de marzo de 2022.
+Visto:
+Lo dispuesto en el artículo Nº 32 Nº7 de la Constitución Política de la República; en el artículo Nº 40 del decreto con fuerza de ley Nº1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en la Ley Nº 20.530 que Crea el Ministerio de Desarrollo Social y Familia y modifica cuerpos legales que indica; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley Nº 1, de 2018, fija la planta de personal de la Subsecretaría de la Niñez del Ministerio de Desarrollo Social; en la Ley Nº 21.395, de Presupuesto del Sector Público para el año 2022; y en la resolución Nº 6, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón de las materias de personal que se indican, y
+Decreto:
