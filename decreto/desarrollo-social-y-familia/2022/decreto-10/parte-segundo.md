@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que en todo lo no modificado por el presente acto administrativo, permanecerá vigente lo dispuesto en el decreto supremo N° 5, de 2013, del entonces Ministerio de Desarrollo Social, Subsecretaría de Servicios Sociales.
