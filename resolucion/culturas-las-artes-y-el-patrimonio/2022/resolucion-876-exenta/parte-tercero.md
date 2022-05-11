@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense por el Departamento de Fomento de Cultura y las Artes, a través de la Secretaría del Fondo de Fomento Audiovisual, en aplicación de la normativa vigente, las medidas administrativas que correspondan para cumplir lo ordenado en el artículo precedente.
