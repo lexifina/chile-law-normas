@@ -1,0 +1,2 @@
+1º Modifícase la resolución exenta Nº 1.434 (V. y U.), de fecha 7 de marzo de 2014, en el sentido de prorrogar la vigencia de las Soluciones Constructivas para Acondicionamiento Térmico, Acústico y Comportamiento al Fuego, indicadas en sus resuelvos 1º y 3º, por el plazo de 1 año corrido, contado desde la fecha de publicación del presente acto administrativo.
+2º Establécese que la resolución exenta Nº 1.434 (V. y U.), de 2014, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución exenta.
