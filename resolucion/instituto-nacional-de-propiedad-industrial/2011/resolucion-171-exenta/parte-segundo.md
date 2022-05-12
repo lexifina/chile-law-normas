@@ -1,1 +1,0 @@
-Segundo. El depósito de las Tasas establecidas en el artículo primero del presente acto administrativo, deberá efectuarse en la(s) cuenta(s) corriente(s) que para estos efectos determine el Instituto.
