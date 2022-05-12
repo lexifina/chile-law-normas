@@ -1,0 +1,5 @@
+Artículo quinto: Oportunidad para emitir informes.
+En virtud de lo dispuesto en el artículo 7º de la ley Nº 19.039, el Perito dispone del plazo de 60 días para emitir el informe pericial, prorrogable por otros 60 días, en su caso. En consecuencia, debe elaborar y entregar el informe en forma oportuna.
+En el caso de incumplimiento por el Perito del plazo indicado, se le suspenderá el nombramiento de nuevas solicitudes y se practicará una anotación en su Hoja de Vida Electrónica.
+En caso de que el Perito incurra en más de 5 incumplimientos en los plazos de entrega de los informes periciales dentro de un año calendario, se procederá a su eliminación inmediata del Registro de Peritos.
+El Perito podrá presentar, en forma escrita y debidamente fundada, una petición de reconsideración de las sanciones que se impongan en virtud de este acápite. Dicha petición deberá ser resuelta por el Director(a) Nacional y se dejará constancia tanto de ella como de su resolución en la Hoja de Vida del Perito.

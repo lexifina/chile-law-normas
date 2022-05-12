@@ -1,0 +1,3 @@
+Artículo octavo: Sanciones.
+El incumplimiento de los plazos legales o administrativos y/o de estándares de calidad, podrá dar lugar a la disminución total o parcial de la cantidad de nombramientos o la eliminación del Registro de Peritos, si procediere.
+La eliminación del registro correspondiente se aplicará, especialmente, cuando se determine que el Perito ha incurrido en un incumplimiento grave de sus deberes u obligaciones y principalmente en lo concerniente al no acatamiento de los plazos, criterios de examinación contenidas en las Directrices de Patentes y de los estándares de calidad exigidos por Inapi, variables que están directamente relacionadas con la evaluación a la que estará sujeto cada Perito.
