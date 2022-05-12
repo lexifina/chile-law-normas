@@ -1,1 +1,0 @@
-Artículo Cuarto: Déjase sin efecto la resolución exenta Nº 2, de 2006, de la Conservadora de Marcas del Departamento de Propiedad Industrial, que delega facultad de firmar por Orden del Conservador de Marcas del Departamento de Propiedad Industrial.
