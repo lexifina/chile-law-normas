@@ -1,0 +1,5 @@
+Artículo segundo: Déjanse sin efecto:
+1.- Circular N° 9, de 15 de noviembre de 2011 , que "Informa normas sobre registro de marcas colectivas y marcas de certificación".
+2.- Circular N° 96, de 11 de marzo de 2021 , circular que "Imparte Instrucciones sobre Plazos para Ingresar y Pagar Renovaciones, incorporando criterio del Tratado sobre el Derecho de Marcas (TLT)".
+3.- Circular N° 398, de 6 de junio de 2020, que "Informa aplicación en el Instituto Nacional de Propiedad Industrial de la ley 21.226, que establece un régimen jurídico de excepción para los procesos judiciales, en audiencias y actuaciones judiciales y para los plazos y ejercicio de las acciones que indica, por el impacto de la enfermedad COVID-19 en Chile".
+4.- Circular N° 455, de 20 de octubre de 2021 , que "Modifica y complementa oficio circular 398, de 2020, que informa aplicación en el INAPI de la ley 21.226, modificada y complementada por ley 21.379, que establece un régimen jurídico de excepción para los procesos judiciales, en las audiencias y actuaciones judiciales, y para los plazos y ejercicio de las acciones que indica, por el impacto de la enfermedad COVID-19 en Chile".
