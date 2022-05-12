@@ -1,4 +1,0 @@
-Primero. Establécese que los comparecientes en juicios de oposición o nulidad que se tramiten ante el Instituto Nacional de Propiedad Industrial, deberán anteponer al texto de la suma de todo escrito o presentación que efectúe en dichos procedimientos, los datos que a continuación se indican:
-1.- Materia: tiene por objeto especificar si el escrito o la presentación se interpone en un juicio de oposición o de nulidad.
-2.- Número de registro o solicitud impugnada: tiene por objeto informar de forma clara a qué expediente debe incorporarse el escrito. En los casos de juicios de oposición a solicitudes de marcas, deberá indicarse el número de solicitud y en los casos de juicios de nulidad deberá indicarse el número de registro vigente.
-Con la finalidad de facilitar el cumplimiento de lo anterior, la información que debe contener la presuma podrá ser incorporada mediante una hoja anexa, debidamente adosada a la presentación o escrito correspondiente.
