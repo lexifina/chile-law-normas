@@ -1,3 +1,0 @@
-Primero. Establécense las siguientes Tasas que INAPI cobrará como Oficina Designada/Elegida a los titulares de solicitudes PCT de patentes de invención y modelos de utilidad, presentadas en INAPI en fase nacional, cuyos valores se calcularán y pagarán conforme al valor en pesos chilenos de acuerdo al tipo de cambio dólar observado del día anterior a la fecha del pago, de acuerdo a la información publicada en informativo diario del Banco Central de Chile, a saber:
-1° Tasa de Restauración de Derecho de Prioridad: El equivalente en pesos chilenos a USD 500 (quinientos dólares de los Estados Unidos de América).
-2º Tasa de Restablecimiento de Derecho: El equivalente en pesos chilenos a USD 500 (quinientos dólares de los Estados Unidos de América).
