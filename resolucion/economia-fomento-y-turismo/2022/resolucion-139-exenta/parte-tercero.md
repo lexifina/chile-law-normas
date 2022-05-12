@@ -1,0 +1,5 @@
+Artículo tercero: Aceptación del Cargo.
+De conformidad con lo dispuesto en el artículo 75 del Reglamento de la ley Nº 19.039, el Perito debe aceptar formalmente el cargo dentro de un plazo no superior a 20 días desde su nombramiento, lo cual deberá constar en el expediente de la solicitud respectiva.
+La aceptación del cargo se efectuará por medios electrónicos e implica la declaración expresa del compromiso formal de desempeñar el cargo con responsabilidad, de manera fiel y con estricta sujeción a la normativa vigente, adquiriendo dicha obligación hasta la resolución definitiva de la solicitud.
+Si vencido el plazo de 20 días, contado desde la notificación por el estado diario electrónico de la resolución de "nombramiento de Perito", y éste no fuese formalmente aceptado, de acuerdo con lo dispuesto en el artículo 75 del Reglamento, se tendrá por rechazado y se procederá al nombramiento de otro Perito, quien gozará del mismo plazo para su aceptación o rechazo.
+La no aceptación del cargo deberá ser fundada y expresada por escrito.
