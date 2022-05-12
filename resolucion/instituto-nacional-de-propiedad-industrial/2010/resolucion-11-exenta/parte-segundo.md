@@ -1,1 +1,0 @@
-Segundo. Téngase presente que las copias de las distintas presentaciones que se acompañen estarán a disposición de las partes en el mesón de exhibición de expedientes contenciosos de marcas, por el plazo de un mes, en las instalaciones conocidas como Archivo del Edificio de INAPI. Pasado ese plazo se procederá a destruir las referidas copias.
