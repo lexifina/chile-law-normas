@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Alejandro Ariel Leiva Zamora, cédula de identidad número 16.971.835-0, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Valparaíso, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
