@@ -1,0 +1,1 @@
+Artículo tercero. Las Audiencias Públicas y Exposiciones se podrán desarrollar en forma presencial o virtual o telemática, debiendo el Municipio definir previamente la modalidad a realizar, dictando el correspondiente acto administrativo que así lo disponga y los procedimientos de participación ciudadana a desarrollar, según sea el caso.
