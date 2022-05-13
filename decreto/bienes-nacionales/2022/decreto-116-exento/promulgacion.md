@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Javiera Alejandra Toro Cáceres, Ministra de Bienes Nacionales.- Juan Carlos García Pérez de Arce, Ministro de Obras Públicas.- Esteban Valenzuela Van Treek, Ministro de Agricultura.- Claudio Huepe Minoletti, Ministro de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marilén Cabrera Olmos, Subsecretaria de Bienes Nacionales.
