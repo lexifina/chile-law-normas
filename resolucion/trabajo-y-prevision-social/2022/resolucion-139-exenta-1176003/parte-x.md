@@ -1,0 +1,1 @@
+Por resolución exenta N° 139, de 18 de abril de 2022, el Director Nacional del Instituto de Previsión Social, aprueba el documento "Convenio de Colaboración entre Servicio de Bienestar del Instituto de Previsión Social y Sociedad Servicio de Cuidadores Limitada", suscrito el 28 de marzo de 2022.-
