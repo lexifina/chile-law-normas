@@ -1,0 +1,1 @@
+Por resolución exenta N° 152, de 25 de abril de 2022, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N° 560032819, del Centro de Atención Previsional Integral IPS Arica, abierta en el Banco Scotiabank Chile.-
