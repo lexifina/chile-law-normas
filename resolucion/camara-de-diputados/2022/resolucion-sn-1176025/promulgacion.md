@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Raúl Soto Mardones, Presidente de la Cámara de Diputados.- Miguel Landeros Perkic, Secretario General de la Cámara de Diputados.
