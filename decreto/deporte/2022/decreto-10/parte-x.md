@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Christian Raúl Yantani Garcés, cédula de identidad número 12.747.340-4, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Los Ríos, grado 5 de la EUS, de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
