@@ -1,0 +1,1 @@
+Artículo segundo. En el marco de los procedimientos establecidos por la normativa legal vigente para la formulación y aprobación de los instrumentos de planificación urbana y de sus modificaciones, las Audiencias Públicas y Exposiciones serán parte de sus procesos de participación Ciudadana.
