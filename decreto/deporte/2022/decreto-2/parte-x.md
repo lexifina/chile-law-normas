@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 21 de febrero de 2022, de don Roberto Meza Poblete, cédula de identidad número 18.125.593-5, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Antofagasta, grado 5 de la EUS, de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
