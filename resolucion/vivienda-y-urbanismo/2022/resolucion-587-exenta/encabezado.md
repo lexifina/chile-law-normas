@@ -1,0 +1,20 @@
+LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS N° 27 (V. Y U.), DE 2016, CAPÍTULO TERCERO, PROYECTOS PARA CONDOMINIOS DE VIVIENDAS, PARA LAS REGIONES DE ARICA Y PARINACOTA, ATACAMA, COQUIMBO, ÑUBLE, LOS RÍOS Y MAGALLANES
+Santiago, 10 de mayo de 2022.- Hoy se resolvió lo que sigue:
+Núm. 587 exenta.
+Visto:
+1. La ley 21.442, de 2022, que Aprueba Nueva Ley de Copropiedad Inmobiliaria.
+2. El decreto supremo N° 4, del Ministerio de Salud, de fecha 5 de febrero de 2020 , que decreta alerta sanitaria por el período que se señala y otorga facultades extraordinarias que indica por Emergencia de Salud Pública de Importancia Internacional (ESPII) por brote del nuevo coronavirus (2019-NCOV).
+3. El decreto supremo N° 27 (V. y U.), de 2016, y sus modificaciones, que regula el Programa de Mejoramiento de Viviendas y Barrios, en especial lo dispuesto en su artículo 24.
+4. La resolución exenta N° 1.237 (V. y U.), de 2019, que fija Procedimientos para la Prestación de Servicios de Asistencia Técnica para el Programa de Mejoramiento de Viviendas y Barrios.
+5. La resolución exenta N° 380 (V. y U.), del 9 de marzo de 2022, que regula operaciones y actos que inciden en la aplicación práctica del Capítulo Tercero: Proyectos para Condominios de Vivienda del DS 27 (V. y U.), de 2016, que aprueba el Reglamento del Programa de Mejoramiento de Viviendas y Barrios.
+6. La resolución exenta N° 720 (V. y U.), de fecha 14 de marzo de 2019, que aprueba Itemizados Técnicos para proyectos de Energías Renovables: Sistemas Solares Térmicos y Sistemas Solares Fotovoltaicos, en el marco de los Programas Habitacionales del Ministerio de Vivienda y Urbanismo.
+7. La resolución exenta N° 2.007, de fecha 17 de diciembre de 2021, del Ministerio de Hacienda y Ministerio de Vivienda y Urbanismo, que autoriza a efectuar llamados a postulación y/o comprometer recursos en el otorgamiento de Subsidios Habitacionales durante el año 2022 en Sistemas y Programas Habitacionales que indica.
+8. El oficio ordinario N° 116, de fecha 28 de enero de 2021, del Jefe de la División Técnica de Estudio y Fomento Habitacional que adjunta el Itemizado Técnico de Obras y sus anexos respectivos, para proyectos asociados al Capítulo Tercero, Proyectos para Condominios de Vivienda, del Programa de Mejoramiento de Viviendas y Barrios, reglamentado por el DS N° 27 (V. y U.), de 2016, para ser aplicados, a modo piloto, en los proyectos que postulen a los llamados del mencionado Capítulo, durante el año 2021.
+9. El oficio ordinario N° 105, de fecha 14 enero de 2022, del Jefe (S) de la División Técnica de Estudio y Fomento Habitacional que señala que debe mantenerse el Itemizado Técnico de Obras y sus anexos respectivos en su versión oficializada mediante el ordinario citado en el Visto precedente.
+10. El oficio ordinario N° 354, de fecha 17 de febrero de 2022, del Jefe del Departamento de Condominios y de Atención del Déficit Cualitativo, que establece directrices operativas de los programas de mejoramiento Hogar Mejor (DS 255 y DS 27), y del Programa de Habitabilidad Rural (DS 10).
+11. El "Informe Precios de los Materiales Programas DS N° 49, DS N° 10", emitido por la División Técnica de Estudio y Fomento Habitacional del Minvu, de febrero 2022, que determina el impacto que la pandemia por COVID-19 ha generado en el aumento de los costos de las obras, y
+Considerando:
+a) La necesidad de atender a condominios de viviendas que presenten deterioro y sean considerados como objeto de atención del Programa del DS N° 27 (V. y U.), de 2016, de acuerdo con las condiciones señaladas en su artículo 4.
+b) Que las obras de reparación, normalización, mejoramiento y/o ampliación a realizar en los condominios de viviendas configuran acciones de alta relevancia para este Ministerio.
+c) Los correos electrónicos de fechas 9 de abril y 2 de mayo de 2022 que dan cuenta de la conformidad del Jefe de la División de Política Habitacional y de la Jefa de la División Jurídica, respectivamente, con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
