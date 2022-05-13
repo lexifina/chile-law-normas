@@ -1,0 +1,1 @@
+Por resolución exenta N° 128, de 30 de marzo de 2022, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N° 54400013023, del Centro de Atención Previsional Integral IPS Coronel, abierta en el Banco del Estado de Chile.-
