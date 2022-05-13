@@ -1,0 +1,1 @@
+Por resolución exenta I N° 11, de 14 de abril de 2022, el Jefe (S) del Departamento Administración e lnmobiliaria del Instituto de Previsión Social, aprobó el documento "Modificación de Contrato de Arriendo", suscrito el 5 de abril de 2022, entre el Instituto de Previsión Social y doña Otilia Benavente Contreras.-
