@@ -1,0 +1,1 @@
+Artículo sexto. En todo lo no previsto en este procedimiento, deberá estarse a lo dispuesto en el artículo 43 de la Ley General de Urbanismo y Construcciones, y artículo 2.1.11 de su Ordenanza; y, supletoriamente, a la Sección III de esta Ordenanza.
