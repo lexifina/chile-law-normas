@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Edgardo Andrés Rodríguez Hizmeri, cédula de identidad número 16.497.171-6, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Ñuble, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
