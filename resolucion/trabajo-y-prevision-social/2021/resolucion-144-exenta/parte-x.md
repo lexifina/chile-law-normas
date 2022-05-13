@@ -1,0 +1,1 @@
+Por resolución exenta N° 144, de 20 de abril de 2022, el Director Nacional del Instituto de Previsión Social, modifica el resuelvo N° 1 de la resolución exenta N° 24, de 22 de enero de 2021 , en el sentido que se indica.-
