@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Diego Roberto Ramírez Romero, cédula de identidad número 11.527.950-5, en el cargo de Secretario Regional Ministerial del Deporte de la Región del Libertador Bernardo O'Higgins, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
