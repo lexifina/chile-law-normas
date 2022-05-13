@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 11 de marzo de 2022, a don Julio Andrés Esteban Maturana Franca, cédula nacional de identidad Nº 16.803.363-K, en el cargo de Subsecretario de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+2.- Impútese el gasto irrogado por el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 del presupuesto del Ministerio.
