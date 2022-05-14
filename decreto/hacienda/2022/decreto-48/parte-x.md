@@ -1,0 +1,2 @@
+1. Modifícase el decreto supremo Nº 702, de 27 de mayo de 2011, del Ministerio de Hacienda , que aprueba nuevo reglamento de sociedades anónimas, en el sentido de reemplazar en el inciso primero parte final del artículo 104, el guarismo "15" por el guarismo "10".
+2. Establézcase que en todo lo no modificado se mantiene plenamente vigente el decreto supremo Nº 702, de 27 de mayo de 2011, del Ministerio de Hacienda, que aprueba nuevo reglamento de sociedades anónimas.
