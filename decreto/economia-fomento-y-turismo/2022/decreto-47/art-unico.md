@@ -1,0 +1,1 @@
+Artículo único: Declárase la vacancia del cargo de Director Ejecutivo del Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala -Indespa-, del primer nivel jerárquico, a contar del día 5 de abril de 2022, por no presentación oportuna de la renuncia al citado cargo.
