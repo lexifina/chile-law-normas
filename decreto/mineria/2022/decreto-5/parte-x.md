@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 11 de marzo de 2022, en el cargo de Subsecretario de Minería, a don Willy Andrés Kracht Gajardo, cédula nacional de identidad Nº 13.680.248-8, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto supremo.
+2.- Impútese el gasto correspondiente al presente nombramiento, al Subtítulo 21, Ítem 01, Asignación 001, del presupuesto vigente de la Secretaría y Administración General del Ministerio de Minería, para el año 2022.
