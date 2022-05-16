@@ -1,0 +1,1 @@
+Artículo único: Establézcase el calendario del proceso de admisión a las instituciones de educación superior del subsistema técnico profesional, correspondiente al proceso de admisión 2023, según se indica a continuación:
