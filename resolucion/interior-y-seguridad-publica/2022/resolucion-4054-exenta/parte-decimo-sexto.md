@@ -1,0 +1,1 @@
+Artículo décimo sexto: En caso que el gobierno regional determine que no hay recursos económicos asociados al ejercicio de la competencia, este deberá justificar dicha aseveración. De igual forma, si se plantea asumirlo con recursos propios, deberá ser ratificado con un acuerdo del consejo regional que apruebe la asignación de recursos.

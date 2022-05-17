@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la metodología para la solicitud, elaboración y envío de información que disponen el inciso tercero y quinto del artículo 12 del decreto supremo Nº 656 de 2019 , a que hacen referencia los artículos siguientes.
