@@ -1,0 +1,4 @@
+Artículo décimo séptimo: El gobierno regional deberá realizar una estimación razonada del personal que se requerirá para el ejercicio adecuado de la competencia, en caso de que le sea transferida, con indicación del número de funcionarios que deberían ejercer la competencia a transferir, señalando su especialización, estamento y las calidades jurídicas de su designación. En particular, si se requerirá del traspaso de funcionarios o si la competencia cuya transferencia se solicita podría ser ejercida por funcionarios del gobierno regional.
+Estamento, Número y Tipo de Contrato (para la región en que se solicita).
+En el siguiente cuadro se deberá consignar el número de personas y el gasto en personal (GP) en miles de pesos, por estamento y calidad jurídica.
+Una vez definidos el número de personas por estamento y calidad jurídica para el ejercicio de la competencia, señalar los perfiles requeridos para cada uno de ellos, de estimarse necesario.
