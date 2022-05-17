@@ -1,0 +1,1 @@
+Artículo décimo segundo: Si el órgano informante lo estima pertinente se podrán agregar otros antecedentes relevantes que permitan complementar la información anterior para un mejor análisis del ejercicio de la competencia.

@@ -1,0 +1,1 @@
+Artículo quinto: La información enviada por el órgano requerido, y preparada de acuerdo a la metodología señalada, será parte de los estudios fundantes, y no podrá ser modificada por el gobierno regional correspondiente. Todos los valores, a menos que se indique expresamente de forma distinta, deberán presentarse en miles de pesos, con separador de miles y sin decimales.
