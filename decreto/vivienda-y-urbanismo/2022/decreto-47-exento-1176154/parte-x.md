@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Subsecretario de Vivienda y Urbanismo, grado C de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subsecretario de Vivienda y Urbanismo, de Subsecretaría de Vivienda y Urbanismo, Nivel Central de la Subsecretaría de Vivienda y Urbanismo.
+Orden de subrogación N° 1, Carlos Enrique Araya Salazar, RUN N° 12487666-4 a contar del 11 de marzo de 2022, quien se desempeña como Jefe de División grado 3° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Subsecretario de Vivienda y Urbanismo, grado C de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subsecretario de Vivienda y Urbanismo, de Subsecretaría de Vivienda y Urbanismo, Nivel Central de la Subsecretaría de Vivienda y Urbanismo.
+Orden de subrogación N° 2, Vicente Burgos Salas, RUN N° 15641234-1 a contar del 11 de marzo de 2022, quien se desempeña como Jefe de División grado 3° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
