@@ -1,0 +1,1 @@
+Sanciónese a la localidad de Porvenir, de la comuna de Porvenir, provincia de Tierra del Fuego, y Región de Magallanes y de la Antártica Chilena, como Seleccionada, según lo dispuesto en numeral 9 de la resolución exenta N° 98, de 29 de marzo de 2022 .
