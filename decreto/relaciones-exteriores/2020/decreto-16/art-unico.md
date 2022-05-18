@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador sobre Cooperación en el Sector de la Defensa, suscrito en Galápagos, República del Ecuador, el 30 de octubre de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
