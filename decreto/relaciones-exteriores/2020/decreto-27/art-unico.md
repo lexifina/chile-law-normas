@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Japón, adoptado por Cambio de Notas de fechas 3 de diciembre de 2019 y 10 de enero de 2020, sobre los Programas Específicos de Cooperación Técnica con cargo al año fiscal japonés de 2018 y su anexo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
