@@ -1,0 +1,3 @@
+1.- Acéptase, la renuncia voluntaria presentada por doña Carolina Tapia Krug, cédula nacional de identidad número 15.855.585-9, a su cargo de Secretaria Regional Ministerial de las Culturas, las Artes y el Patrimonio de la Región del Biobío, en el que fue designada mediante decreto supremo N° 2, de 2020, del Ministerio de las Culturas, las Artes y el Patrimonio, ya citado.
+2.- Déjase constancia que doña Carolina Tapia Krug no se encuentra sometida a procedimiento disciplinario alguno.
+3.- Cúmplase por parte de doña Carolina Tapia Krug con la obligación establecida en la ley N° 20.880 sobre probidad en la función pública y prevención de los conflictos de intereses, de realizar una declaración de intereses y patrimonio, en los términos y plazos establecidos en ésta.
