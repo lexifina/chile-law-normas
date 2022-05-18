@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto exento N° 35, de 14 de febrero de 2020, del Ministerio del Trabajo y Previsión Social , que dispone orden de subrogación del Director del Servicio Nacional de Capacitación y Empleo.
