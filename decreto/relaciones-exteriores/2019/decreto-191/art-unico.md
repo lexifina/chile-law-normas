@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Coproducción Audiovisual entre el Gobierno de la República de Chile y el Gobierno de la Comunidad Francoparlante de Bélgica, suscrito en Bruselas, el 12 de mayo de 2017; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
