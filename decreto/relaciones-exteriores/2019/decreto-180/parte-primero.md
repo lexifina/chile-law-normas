@@ -1,0 +1,1 @@
+Artículo primero: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento de la Red de Protección y Promoción Social en Chile", suscrito en Santiago, el 23 de septiembre y el 24 de octubre de 2019; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
