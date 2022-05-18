@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 11 de marzo de 2022, como Subsecretaria General de Gobierno en calidad de titular, grado "C" de la EUS, a doña Valeska Naranjo Dawson, RUN N° 12.884.032-K, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+2. Impútese el gasto correspondiente con cargo al Subtítulo 21, ítem "Gastos en Personal" del presupuesto vigente del Ministerio Secretaría General de Gobierno.
