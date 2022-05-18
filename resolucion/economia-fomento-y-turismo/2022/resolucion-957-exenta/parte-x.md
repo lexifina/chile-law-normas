@@ -1,0 +1,1 @@
+Por resolución exenta N° 957, de 12 de mayo de 2022, de esta Subsecretaría, fíjase la cantidad máxima de colectores por superficie y la temporada de colecta, en la forma establecida en la resolución extractada y publicada íntegramente en www.subpesca.cl y en www.sernapesca.cl.
