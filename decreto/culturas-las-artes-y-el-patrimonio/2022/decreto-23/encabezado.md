@@ -1,0 +1,9 @@
+NOMBRA A DOÑA MARÍA PAULINA SOTO LABBÉ EN EL CARGO DE SUBSECRETARIA DEL PATRIMONIO CULTURAL
+Núm. 23.- Santiago, 11 de marzo de 2022.
+Visto:
+Lo dispuesto en el artículo 32 N° 7, de la Constitución Política de la República; en la ley N° 21.045, que Crea el Ministerio de las Culturas, las Artes y el Patrimonio; en el DFL N° 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo establecido en el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; y en la resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+Que, el Ministerio de las Culturas, las Artes y el Patrimonio es la Secretaría de Estado encargada de colaborar con el Presidente de la República en el diseño, formulación e implementación de políticas, planes y programas para contribuir al desarrollo cultural y patrimonial armónico y equitativo del país en toda su diversidad, reconociendo y valorando las culturas de los pueblos indígenas, la diversidad geográfica y las realidades e identidades regionales y locales.
+Que, en consonancia con dicha finalidad, la ley N° 21.045 ha creado la Subsecretaría del Patrimonio Cultural, entidad que tendrá como objeto proponer políticas al Ministro y diseñar y evaluar planes y programas en materias relativas al folclor, culturas tradicionales, culturas y patrimonio indígena, patrimonio cultural material e inmaterial, infraestructura patrimonial y participación ciudadana en los procesos de memoria colectiva y definición patrimonial .
+Que, de acuerdo a lo anterior es necesario proceder al nombramiento de la Subsecretaria del Patrimonio Cultural.
+Decreto:
