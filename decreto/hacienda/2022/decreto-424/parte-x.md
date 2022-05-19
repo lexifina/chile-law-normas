@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de marzo de 2022, a doña Javiera Martínez Fariña, RUT N° 16.360.508-2, en el cargo de Directora de Presupuestos, grado 1° B de la Escala Única de Sueldos de la Dirección de Presupuestos.
+2. Dispóngase que, por razones impostergables de buen servicio, la señora Javiera Martínez Fariña asumirá las funciones del cargo en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto supremo.
+3. Determínase que el gasto que irrogue el presente decreto se imputará al presupuesto de la Dirección de Presupuestos para el año 2022. Imputación: 08 02 01 21 01 001.
