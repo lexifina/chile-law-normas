@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de marzo de 2022, a don Felipe Esteban Melo Rivara, RUT Nº 10.359.215-1, en el cargo de Director Nacional de la Dirección Nacional del Servicio Civil, grado 1º C, de la Escala Única de Sueldos.
+2. Dispóngase que, por razones impostergables de buen servicio, el señor Melo Rivara asumirá las funciones del cargo en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto supremo.
+3. Determínase que el gasto que irroga el presente decreto supremo al presupuesto de la Dirección Nacional del Servicio Civil, Partida 08, Capítulo 15, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
