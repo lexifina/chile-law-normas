@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a don Cristóbal Felipe Pineda Andrádez, RUN 16.764.706-5, en el cargo de Subsecretario de Transportes, del escalafón de Autoridades de Gobierno, grado C de la EUS, de la Planta de la Subsecretaría de Transportes, quien por razones impostergables de buen servicio, asumirá sus funciones a partir de esa fecha, sin esperar la total tramitación del presente decreto.
+2.- Don Cristóbal Felipe Pineda Andrádez está obligado a rendir fianza equivalente a dos años de sueldo.
+3.- Impútese el presente gasto al Ítem 19-01-01-21-01, de la Secretaría y Administración General de Transportes, del Ministerio de Transportes y Telecomunicaciones.
