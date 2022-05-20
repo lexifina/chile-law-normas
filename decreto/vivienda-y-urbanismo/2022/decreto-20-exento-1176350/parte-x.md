@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento RA Nº 272/37/2018, de 19 de abril de 2018.
+2.- Establécese a contar del 1 de mayo de 2022, que durante la ausencia o impedimento del Director del Serviu Región de Los Lagos, este será subrogado en primer lugar por el Sr. Álvaro Luis Valenzuela Baeza, RUN 10.948.240-4, Jefe Departamento de Administración y Finanzas grado 05 EUR, y en segundo lugar por el Sr. Marcelo Tapia Hott, RUN 10.589.034-6, Jefe del Departamento Técnico de Construcciones y Urbanización grado 05 EUR, ambos del Serviu, de la Región de Los Lagos.
