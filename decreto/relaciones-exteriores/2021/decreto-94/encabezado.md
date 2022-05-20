@@ -1,0 +1,9 @@
+PROMULGA EL ACUERDO POR EL QUE SE AMPLÍA EL MEMORÁNDUM DE ENTENDIMIENTO ENTRE LA REPÚBLICA DE CHILE Y LA REPÚBLICA DEL PARAGUAY POR EL QUE SE CREA LA COMISIÓN DE ALTO NIVEL PARA IMPLEMENTAR Y HACER OPERATIVO EL CONVENIO ENTRE EL GOBIERNO DE LA REPÚBLICA DE CHILE Y EL GOBIERNO DE LA REPÚBLICA DEL PARAGUAY, PARA EL ESTABLECIMIENTO EN ANTOFAGASTA DE UN DEPÓSITO FRANCO Y ZONA FRANCA PARA LAS MERCADERÍAS EXPORTADAS O IMPORTADAS POR EL PARAGUAY, DEL 19 DE AGOSTO DE 1968
+Núm. 94.- Santiago, 21 de agosto de 2021.
+Vistos:
+Los artículos 32, N° 15, y 54, N° 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que por Intercambio de Notas entre la República de Chile y la República del Paraguay, fechadas en Santiago y Asunción, el 31 de agosto y el 1 de noviembre de 2017, respectivamente, se adoptó el Acuerdo por el cual se amplían los artículos I y II del Memorándum de Entendimiento entre la República de Chile y la República del Paraguay por el que se Crea la Comisión de Alto Nivel para Implementar y Hacer Operativo el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay, para el Establecimiento en Antofagasta de un Depósito Franco y Zona Franca para las Mercaderías Exportadas o Importadas por el Paraguay , de 19 de agosto de 1968, suscrito en la ciudad de Asunción, el 21 de agosto de 2015, y publicado en el Diario Oficial de 21 de noviembre de 2015.
+Que dicho Acuerdo se adoptó en el marco del Convenio para el Establecimiento en Antofagasta de un Depósito Franco y Zona Franca para las Mercaderías Exportadas o Importadas por el Paraguay , de 19 de agosto de 1968, publicado en el Diario Oficial de 20 de febrero de 1970.
+Que el Acuerdo antes mencionado entró en vigor internacional el 1 de noviembre de 2017, de conformidad a lo previsto en el párrafo tercero de las Notas que constituyen éste.
+Decreto:
