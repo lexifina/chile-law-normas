@@ -1,0 +1,4 @@
+1.- Adjudícase la Administración del Régimen del Seguro de Cesantía establecido en la ley 19.728 .- al "Grupo Nueva Providencia III" conformado por las siguientes instituciones: Administradora del Fondos de Pensiones Cuprum S.A.; Administradora de Fondos de Pensiones Plan Vital S.A.; Metlife Chile Inversiones Limitada y Sura Asset Management Chile S.A.".
+2.- Declárase que forman parte integrante del presente decreto supremo, las Bases de Licitación, las aclaraciones realizadas, y la oferta presentada por el adjudicatario.
+3.- Procédase por parte del adjudicatario a dar cumplimiento con lo previsto en el párrafo segundo del artículo 33 de la ley 19.728, dentro del plazo de 60 días contados desde la publicación del presente decreto.
+4.- Suscríbase el contrato de administración dentro de los plazos y en los términos establecidos en las Bases de la Licitación.
