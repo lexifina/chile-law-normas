@@ -1,0 +1,1 @@
+Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de esta Dirección General.- Patricio Carrillo Abarzúa, General de Brigada, Director General de Movilización Nacional.
