@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, señalada en la letra e) de los vistos, otorgada a la empresa Telecomunicaciones Net Uno, R.U.T. Nº76.042.700-4, en el sentido que su nuevo titular es la Sociedad Plintron Chile SpA., R.U.T. N°77.410.112-8, con domicilio para estos efectos en Mariano Sánchez Fontecilla N°310, oficina 210, comuna de Las Condes, Región Metropolitana de Santiago.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
