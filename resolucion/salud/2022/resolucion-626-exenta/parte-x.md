@@ -1,0 +1,1 @@
+1º Autorízase a la empresa Philip Morris Chile Comercializadora Limitada, para la comercialización en el país de la marca de productos de tabaco Marlboro, en su respectiva variante y versiones señaladas en el considerando 1º de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
