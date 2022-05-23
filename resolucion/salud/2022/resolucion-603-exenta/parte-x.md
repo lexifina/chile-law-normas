@@ -1,0 +1,1 @@
+6° Autorízase a la empresa British American Tobacco Chile Operaciones S.A., RUT N° 90.286.000-2, para la comercialización en el país de la marca de productos de tabaco Pall Mall, en sus respectivas variantes y versiones señaladas en el considerando 1° de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
