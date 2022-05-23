@@ -1,0 +1,2 @@
+1.- Amplíase en 20 días hábiles, el plazo fijado para la recepción de antecedentes sobre el procedimiento para la elaboración del "Plan de descontaminación atmosférica por material particulado respirable (MP10) como concentración de 24 horas y anual, a la zona de Copiapó y Tierra Amarilla", contados desde la publicación de la presente resolución en el Diario Oficial.
+2.- Publíquese la presente resolución en el Diario Oficial y en el sitio electrónico del Ministerio del Medio Ambiente.
