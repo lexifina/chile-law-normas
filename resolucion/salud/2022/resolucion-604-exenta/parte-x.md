@@ -1,0 +1,1 @@
+6º Autorízase a la empresa Andes Tabaco SpA, RUT Nº 76.306.474-6, para la comercialización en el país de la marca de productos de tabaco Flandria, en la variante y versión señaladas en el considerando 1° de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
