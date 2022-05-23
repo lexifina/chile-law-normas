@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Comercial Cigar Chile Limitada, para la comercialización en el país de las marcas de productos de tabaco, en sus respectivas variantes y formatos señaladas en el considerando 1º de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
