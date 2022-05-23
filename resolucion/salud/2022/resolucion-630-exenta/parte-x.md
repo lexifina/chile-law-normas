@@ -1,0 +1,1 @@
+1. Autorízase a la empresa Comercial Sabor de Siria Ltda. para la comercialización en el país de la marca Al Ostoura, en sus variantes y formatos señalados en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
