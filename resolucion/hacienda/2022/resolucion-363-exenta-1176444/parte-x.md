@@ -1,0 +1,1 @@
+Acéptase, a contar del 2 de mayo de 2022, la renuncia voluntaria presentada por el Sr. Hermann Alexander von Gersdorff Tromel, RUT Nº 6.989.481-K, al cargo de Director en el Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
