@@ -1,0 +1,2 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos N° 48 del 20 de mayo de 2022, establece forma de anotar las rentas que se encuentren pendientes de distribución a los respectivos accionistas de las sociedades plataforma de inversiones, al 31 de diciembre de 2021 o al 31 de diciembre del año anterior al que se hayan incorporado al régimen general.
+El texto íntegro de este documento, está publicado en "www.sii.cl".-
