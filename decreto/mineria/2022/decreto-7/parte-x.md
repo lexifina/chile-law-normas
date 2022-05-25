@@ -1,0 +1,2 @@
+1.- Delégase, a contar de la fecha de este acto, en el Ministro de Hacienda y en la Ministra de Minería, actuando conjuntamente, el ejercicio de las atribuciones y facultades que corresponden al Presidente de la República respecto de la Corporación Nacional del Cobre de conformidad con el artículo 11 A del decreto ley Nº 1.350 de 1976 .
+2.- Dispóngase que las facultades delegadas se ejercerán a partir de la fecha del presente acto por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto supremo.
