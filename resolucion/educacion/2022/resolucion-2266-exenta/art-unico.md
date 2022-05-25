@@ -1,0 +1,1 @@
+Artículo único: Fíjase en 16.877 (dieciséis mil ochocientos setenta y siete) los cupos correspondientes al año 2022 para el ingreso al sistema de desarrollo profesional docente de los profesionales de la educación, que forman parte de la dotación de establecimientos del sector particular subvencionado y establecimientos regidos por el decreto ley Nº 3.166, de 1980 .
