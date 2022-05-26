@@ -1,0 +1,2 @@
+1.- Enmiéndase el último numeral de la parte resolutiva de la resolución exenta Nº 1.439, de 3 de mayo de 2022 , emanada de esta Autoridad Sanitaria Regional, en el sentido de sustituir el término "Séptimo" y en su reemplazo consignar " Quinto ".
+2.- Déjase establecido que en lo no modificado por el presente instrumento, rige en todas sus partes la resolución exenta Nº 1.439, de 3 de mayo de 2022, aludida precedentemente.
