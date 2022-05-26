@@ -1,0 +1,2 @@
+1.- Prorrógase la vigencia del respectivo periodo 2018-2022 de los miembros del Consejo de la Sociedad Civil, de la Subsecretaría de Desarrollo Regional y Administrativo por un plazo de 150 días corridos, con el fin de dar curso al respectivo proceso eleccionario en los términos regulados en el respectivo reglamento.
+2.- Publíquese, la presente resolución exenta en el Diario Oficial, de acuerdo a lo previsto en el artículo 48 letra b) de la ley Nº 19.880 y en el sitio web institucional de conformidad a lo dispuesto en el artículo 7º de la ley Nº 20.285.
