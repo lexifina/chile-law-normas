@@ -1,0 +1,1 @@
+Artículo único.- La presente modificación entrará en vigor transcurridos 60 días hábiles a contar de su publicación en el Diario Oficial, en conjunto con aquello de la resolución exenta Nº 1.129 que no haya sido objeto de modificación.
