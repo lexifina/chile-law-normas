@@ -1,0 +1,1 @@
+1. Reemplácese, en el primer párrafo del numeral 35, Título VIII, de la resolución exenta Nº 495, de 14 de abril de 2022, del Ministerio de Salud , la oración "el acápite III" por la frase "los acápites III y V".
