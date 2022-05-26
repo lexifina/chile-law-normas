@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Teno, Región del Maule, señal distintiva XQC-404, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era Sociedad Radiodifusora Quilvo Limitada, RUT N° 76.193.415-5.
