@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación N° 1, Óscar Alfredo Navia Mancilla, RUN N° 6.148.712-3 a contar del 5 de mayo de 2022, quien se desempeña como Jefe de Sección, grado 9° de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación N° 2, Felipe Pablo Vargas Kaltwasser, RUN N° 14.141.795-9 a contar del 5 de mayo de 2022, quien se desempeña como Profesional, grado 12° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Tesorero Provincial, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Maipú.
+Orden de subrogación N° 3, Pablo César Ocares Valdebenito, RUN N° 13.451.595-3 a contar del 5 de mayo de 2022, quien se desempeña como Profesional, grado 13° de la planta de Profesionales en Servicio de Tesorerías.
