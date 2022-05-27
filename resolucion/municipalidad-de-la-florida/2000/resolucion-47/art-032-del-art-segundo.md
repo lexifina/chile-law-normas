@@ -599,5 +599,8 @@ Densidad Neta
 Máxima Libre
 10. Zonas Residenciales Mixtas
 .
+ZRM-MC Zona Residencial Mixta - María Cristina
+*Para los usos de suelo Espacio Público y Área Verde, regirá lo señalado en los artículos 2.1.30 y 2.1.31 de la OGUC, respectivamente.
+**A = Aislado.
 11. Disposiciones sobre Propaganda
 La instalación de propaganda y publicidad en la propiedad pública y/o privada dentro del límite urbano comunal, deberá ceñirse a lo establecido en el artículo 2.7.10 de la Ordenanza General de Urbanismo y Construcciones, y a los procedimientos que señala la Ordenanza Local sobre Publicidad y Propaganda, respetando las exigencias estipuladas para la solicitud de permisos, diseño, instalación y mantención, en la medida que esta Ordenanza Local de Publicidad y Propaganda no contravenga lo dispuesto por la OGUC.
