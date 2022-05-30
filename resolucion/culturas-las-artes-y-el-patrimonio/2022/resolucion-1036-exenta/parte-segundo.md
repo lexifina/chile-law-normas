@@ -1,0 +1,1 @@
+Artículo segundo: Verifíquese por el Departamento de Gestión y Desarrollo de las Personas que doña Verónica Tapia Courbis haya cumplido con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio, de conformidad a la normativa vigente.
