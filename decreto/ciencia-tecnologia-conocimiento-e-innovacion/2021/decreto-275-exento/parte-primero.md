@@ -1,0 +1,1 @@
+Artículo primero: Modifícase, el decreto supremo (E) Nº 54, de 2020, del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación , en su parte resolutiva, en el sentido de reemplazar el recuadro del artículo primero , por el siguiente:
