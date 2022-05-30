@@ -1,0 +1,3 @@
+Cuarto: Modifícase el resuelvo quinto de la RE N° 6/2022 a efectos de fijar nueva fecha y hora para la audiencia pública y nueva fecha para la inscripción en la misma, en el siguiente sentido:
+Donde dice: "Concédase Audiencia a los interesados para el día 2 de marzo de 2022, a las 9:00 horas (...)", debe decir: "Concédase Audiencia a los interesados para el día 28 de junio de 2022, a las 10:00 horas (...)".
+Donde dice: "1. Para participar en la audiencia pública, los interesados deberán inscribirse antes de las 13:00 horas del día 28 de febrero de 2022 (...)", debe decir: "1. Para participar en la audiencia pública, los interesados deberán inscribirse antes de las 13:00 horas del día 22 de junio de 2022 (...)".
