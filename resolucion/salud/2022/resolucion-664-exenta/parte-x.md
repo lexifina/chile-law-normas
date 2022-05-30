@@ -1,0 +1,1 @@
+Autorízase a Russo e Hijas Limitada, para la comercialización en el país de la marca de productos de tabaco Captain Black, en las variantes y formato indicados en el considerando 1° de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
