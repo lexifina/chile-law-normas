@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio para la Cooperación Científica y Tecnológica en la Construcción y Operación del ELT entre el Gobierno de la República de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral (ESO), suscrito en Santiago, el 15 de diciembre de 2021; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
