@@ -1,0 +1,3 @@
+Artículo único: Modifíquese el artículo primero transitorio del decreto supremo Nº 37, de 2021, del Ministerio del Trabajo y Previsión Social , en el siguiente sentido:
+1.- En el inciso segundo del artículo primero transitorio, después del punto aparte, que pasa a ser punto seguido se incorpora la siguiente frase: "Sin perjuicio de lo cual, su obligatoriedad se suspenderá por el plazo de 18 meses desde esa vigencia.".
+2.- Reemplázase los incisos tercero a séptimo del artículo primero transitorio, por el siguiente: "Las disposiciones contenidas en los literales E; F; H; I; J y K del artículo 3º y las del artículo 4º comenzarán a regir en el plazo de 20 meses contado desde su publicación en el Diario Oficial.".
