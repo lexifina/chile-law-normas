@@ -1,0 +1,1 @@
+1. Apruébese la aplicación de la rebaja de tasa en cálculo de Patentes Municipales en todo el territorio comunal, desde cuatro por mil a un dos coma cinco por mil del capital propio de cada contribuyente, a contar del año 2023, para todas las actividades que se ejerzan en la comuna y que queden afectas a patentes municipales según lo establecido en la Ley de Rentas Municipales.
