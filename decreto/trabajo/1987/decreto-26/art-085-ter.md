@@ -1,0 +1,1 @@
+Artículo 85 ter.- El empleador deberá registrar las horas diarias de trabajo y descanso a través de un formato entregado por la Dirección del Trabajo, conforme lo dispuesto en los incisos cuarto y final del artículo 115 del Código del Trabajo, incorporados por la ley Nº 21.376.
