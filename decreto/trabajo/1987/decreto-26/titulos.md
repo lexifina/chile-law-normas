@@ -34,4 +34,5 @@ TITULO V (Arts. 78-83) De la Jornada de Trabajo
 Párrafo 1° (ARTS. 78-80) De la Jornada Ordinaria
 Párrafo 2° (ARTS. 81-83) De la Jornada Extraordinaria
 TITULO VI (Arts. 84-85) De los Descansos
-TITULO VII (Arts. 86-88) Del Cuadro Regulador de Trabajo y del Reglamento Interno
+Título VII Del Registro de Horas Diarias de Trabajo y Descanso
+TITULO VIII (Arts. 86-88) Título VIII Del Cuadro Regulador de Trabajo, del Reglamento Interno y de los contratos de trabajo, de embarco y convenios colectivos
