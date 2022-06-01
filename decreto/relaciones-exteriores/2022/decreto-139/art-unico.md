@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Integración Comercial entre la República de Chile y la República del Ecuador, suscrito en Guayaquil, Ecuador y Santiago, Chile, el 13 de agosto de 2020, registrado como Acuerdo de Complementación Económica N° 75 (ACE N° 75); cúmplase y publíquese en la forma establecida en la ley N° 18.158.
