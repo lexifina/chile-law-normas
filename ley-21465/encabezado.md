@@ -1,0 +1,4 @@
+LEY NÚM. 21.465
+AUMENTA EL LÍMITE DEL MECANISMO DE ESTABILIZACIÓN DE PRECIOS DE LOS COMBUSTIBLES CREADO POR LA LEY N° 20.765 Y ACTUALIZA EL UMBRAL DE AJUSTE SEMANAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
