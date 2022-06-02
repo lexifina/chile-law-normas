@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea de Chile.- GABRIEL BORIC FONT, Presidente de la República.- Maya Fernández Allende, Ministra de Defensa Nacional.
