@@ -1,0 +1,1 @@
+Tercero: Comuníquese por la vía más expedita a los titulares indicados en el resuelvo primero de la presente resolución, sin perjuicio de la publicación de la presente resolución en el Diario Oficial para fines informativos.
