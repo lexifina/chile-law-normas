@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas a la Constitución de la Organización Internacional para las Migraciones (OIM), adoptadas mediante la resolución N° 997 (LXXVI) del Consejo de la Organización Internacional para las Migraciones, el 24 de noviembre de 1998, en Ginebra, Suiza; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
