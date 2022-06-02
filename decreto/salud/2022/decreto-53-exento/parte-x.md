@@ -1,0 +1,3 @@
+1. Modifícase el decreto exento Nº 94, de 31 de diciembre de 2021, del Ministerio de Salud que "Crea Mesa Técnica para efectos de lo dispuesto en la Glosa 34, de la Partida 16, Capítulo 10, Programa 01, de la Ley de Presupuestos del Sector Público año 2021", reemplazando el numeral 3 resolutivo, en la forma siguiente:
+"3. La Mesa Técnica estará integrada por representantes de las siguientes instituciones:
+2. Declárase que en todo lo no modificado mantiene plena vigencia el decreto Nº 94, de 31 de diciembre de 2021, de este Ministerio que "Crea Mesa Técnica para efectos de lo dispuesto en la Glosa 34 de la Partida 16, Capítulo 10, Programa 01, de la Ley de Presupuestos del Sector Público año 2021".
