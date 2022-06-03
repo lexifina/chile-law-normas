@@ -1,3 +1,0 @@
-Por resolución exenta Nº 52, de 13 de enero de 2022, de esta Subsecretaría, otórgase a Bracpesca S.A., un permiso extraordinario de pesca para la unidad de pesquería del recurso hidrobiológico Langostino colorado, fijada en el inciso 3º del artículo 4º transitorio del DS Nº 430 de 1991, del actual Ministerio de Economía, Fomento y Turismo, correspondiente al Lote 6 de la Res. Ex. Nº 3.056 de 2021, de esta Subsecretaría.
-Este permiso extraordinario tendrá vigencia para las temporadas de pesca que se fijen en los años 2022 a 2031, ambos inclusive, y faculta a su titular para pescar anualmente el 1,5% fijo de la cuota anual de captura.
-El titular deberá pagar en las fechas que a continuación se indican, los montos en dinero expresados en UTM que se señalan:
