@@ -1,0 +1,2 @@
+1. Nómbrase, a contar de esta fecha, como Subsecretario de Prevención del Delito, a don Eduardo Javier Vergara Bolbarán, cédula nacional de identidad Nº 13.719.690-5, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2. Impútase el gasto que irrogado por el presente decreto al subtítulo 21, ítem 01, asignación 001 del presupuesto vigente del Ministerio.
