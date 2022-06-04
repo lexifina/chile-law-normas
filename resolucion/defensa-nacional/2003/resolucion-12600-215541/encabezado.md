@@ -1,4 +1,0 @@
-APRUEBA DIRECTIVA DE LA DIRECCION GENERAL DEL TERRITORIO MARITIMO Y DE MARINA MERCANTE ORDINARIO O -
-80/011
-DGTM. y MM. Ordinario Nº12.600/449 VRS.- Valparaíso, 10 de septiembre de 2003.- Visto: las disposiciones del artículo 3º, letra a) del D.F.L. Nº 292, de 1953, que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; los artículos 35 y 88 del D.L. Nº 2.222, de 1978, Ley de Navegación; el artículo 11 del Reglamento de Practicaje y Pilotaje, aprobado por D.S. Nº 397, de 8 de Mayo de 1985; la Directiva DGTM. y MM. Ordinario O-71/010, de 21 de junio de 1999, que "Establece normas sobre construcción, equipamiento, inspecciones y otras exigencias de seguridad que deben cumplir las naves y artefactos navales menores", y la facultad que me confiere el artículo 345º del D.S. (M) Nº 1.340 bis, de 1941, Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República,
-R e s u e l v o:
