@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese en el Diario Oficial con cargo al Ministerio de Educación.- Por orden del Presidente de la República, Marco Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo para su conocimiento (decreto exento que revoca reconocimiento oficial de sedes que indica del Instituto Profesional Providencia).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
