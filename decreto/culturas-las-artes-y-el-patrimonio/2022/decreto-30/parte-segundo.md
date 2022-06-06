@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano Nº 19-2021 de límites de la Casa del Poeta Jorge Teillier, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
