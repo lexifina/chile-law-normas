@@ -1,0 +1,2 @@
+Artículo primero: Declárese Monumento Nacional, en la categoría de Monumento Histórico la Casa del Poeta Jorge Teillier, ubicada en la comuna de Lautaro, provincia de Cautín, Región de la Araucanía, en los siguientes términos:
+El área a proteger cubre una superficie de 1.457 m², delimitada por el polígono A - B - C - D - E - F - A, de acuerdo al plano Nº 19-2021, cuya descripción y coordenadas son las siguientes:
