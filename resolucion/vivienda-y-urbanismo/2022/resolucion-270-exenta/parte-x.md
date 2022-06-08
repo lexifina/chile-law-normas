@@ -1,0 +1,6 @@
+I.- Elimínese de la nómina de beneficiarios contenida en la resolución exenta Nº 528, de fecha 10 de septiembre de 2019 y Nº 500, de fecha 30 de septiembre de 2020 , a los beneficiarios doña Caterine Rentería Cuama, RUT 25.687.127-0 y a don Eliseo Colque Limache, RUT Nº 24.449.464-1.
+II.- Reemplácese a los beneficiarios eliminados por doña Cinthia Nayareth Lizama Alquinta, RUT Nº 19.144.839-1 y doña Clara Condori Canaviri, RUT Nº 24.419.662-4.
+III.- Téngase presente que el ahorro requerido será el establecido en el Art. 37 del DS 49 (V. y U.), de 2011 ; no obstante, las beneficiarias ingresadas como reemplazo, podrán no acreditar ahorro, pudiendo enterar las 10 UF al 17 de junio de 2022.
+IV.- Téngase presente que las nuevas beneficiarias deberán cumplir con las condiciones establecidas en la resolución exenta Nº 1.142, de fecha 16 de mayo de 2019, del Sr. Ministro de Vivienda y Urbanismo.
+V.- Publíquese el presente acto administrativo en el Diario Oficial, sin perjuicio de su difusión a través de periódico de circulación regional u otro medio de comunicación pública por parte de Serviu Antofagasta.
+VI.- Notifíquese el presente acto administrativo a la División de Política Habitacional del Minvu.
