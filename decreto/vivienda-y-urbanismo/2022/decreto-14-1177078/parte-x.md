@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Servicio Vivienda y Urbanismo, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Servicio de Vivienda y Urbanización Región de Coquimbo, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Coquimbo.
+Orden de Subrogación Nº 1, Javier Enrique Vega Vilches, RUN Nº 12.620.442-6 a contar del 1 de marzo de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Coquimbo, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Coquimbo.
+Orden de Subrogación Nº 2, Verónica Victoria Ibacache Parraguez, RUN Nº 12.942.145-2 a contar del 1 de marzo de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
