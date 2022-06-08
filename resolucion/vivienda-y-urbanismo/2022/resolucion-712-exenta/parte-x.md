@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta N° 509 (V. y U.), de fecha 18 de abril de 2022 en el sentido de agregar a continuación del apartado iii., en su Resuelvo 2. letra a., el apartado iv. que se indica a continuación, pasando los actuales iv., v. y vi., a ser los apartados v., vi. y vii., respectivamente:
+"iv. Asignar el subsidio complementario por grupo familiar, según corresponda, de acuerdo a lo establecido en la letra e) del artículo 35. del DS N° 49 (V. y U.), de 2011.".
+2. Establécese que la resolución exenta N° 509 (V. y U.), de 2022, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
