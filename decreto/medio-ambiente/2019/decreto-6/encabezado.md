@@ -1,0 +1,10 @@
+COMISIONA A LA MINISTRA DEL MEDIO AMBIENTE, MARÍA CAROLINA SCHMIDT ZALDÍVAR, A BERLÍN, ALEMANIA
+Núm. 6.- Santiago, 3 de mayo de 2019.
+Vistos:
+Lo dispuesto en los artículos 77 y 78 del D.F.L. N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en la Ley N° 21.125, de Presupuestos del Sector Público para el año 2019; en el decreto supremo Nº 1.147, de fecha 9 de agosto de 2018, del Ministerio del Interior y Seguridad Pública, que nombra Ministra del Medio Ambiente; en el decreto supremo Nº 69, de fecha 19 de junio de 2018, del Ministerio del Medio Ambiente, que nombra a Felipe Riesco Eyzaguirre en el cargo de Subsecretario del Medio Ambiente; en el decreto supremo Nº 246, de 2018, del Ministerio de Relaciones Exteriores, que nombra Subsecretaria de Relaciones Exteriores; en la resolución N° 6, de 2019, de Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón de las materias de personal que se indican; y
+Considerando:
+1. Que, entre los días 12 al 14 de mayo de 2019, en Berlín, Alemania, se realizará el X Diálogo Climático de Petersberg.
+2. Que, es de interés para esta Secretaría de Estado que asista a la referida actividad, doña María Carolina Schmidt Zaldívar, Ministra Titular de esta Cartera.
+3. Que, en razón de las actividades programadas en la agenda de la Ministra, las fechas de ida y regreso más próximos a la fecha de la actividad, supone viajar desde Santiago, Chile, el día 11 de mayo a las 11:35 hrs, llegando a Berlín, Alemania, el 12 de mayo a las 11:50 hrs. y regresar desde Berlín, Alemania, el día 14 de mayo a las 22:50 hrs, llegando a Santiago, Chile, el 15 de mayo a las 07:35 hrs.
+4. Que, los gastos por concepto de alojamiento, alimentación, traslados, pasajes aéreos y los reembolsos de pasajes terrestres, como transfer y otros, en que pudiere incurrir la referida autoridad en la comisión, serán financiados por la Subsecretaría del Medio Ambiente - Ministerio del Medio Ambiente.
+Decreto:
