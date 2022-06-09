@@ -1,0 +1,1 @@
+Anótese, publíquese en la página web de la Municipalidad de Cisnes, comuníquese a quien corresponda y archívese.- Jorge Eduardo Moya Delgado, Alcalde (S).- Alejandro del Pino Larzet, Secretario Municipal (S).- Luis Camilo Carrasco Muñoz, Director de Control.
