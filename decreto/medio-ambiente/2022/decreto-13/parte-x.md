@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 1 de febrero de 2022, la renuncia voluntaria presentada por el señor Pablo Bernar Vargas, cédula nacional de identidad 6.533.666-9, Directivo de Exclusiva Confianza, Planta, grado 4º EUS, con residencia en Arica, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Arica y Parinacota.
+2. Establécese que el señor Pablo Bernar Vargas no se encuentra sometido a sumarios administrativos en tramitación, y no presenta deudas con el Servicio.
+3. Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 1 de febrero de 2022, sin esperar la total tramitación del presente acto.
