@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Chanco-Pelluhue" al territorio conformado por parte de las comunas de Chanco y Pelluhue, de la Región del Maule, cuyo polígono es el siguiente:
