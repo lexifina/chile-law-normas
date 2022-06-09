@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 10 de enero de 2022, la renuncia voluntaria presentada por el señor Guillermo Ready Salamé, cédula nacional de identidad 15.381.362-0, Directivo de Exclusiva Confianza, Planta, grado 5° EUS, con residencia en Copiapó, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de Atacama.
+2. Establécese que, el señor Guillermo Ready Salamé, no se encuentra sometido a sumarios administrativos en tramitación, y no presenta deudas con el Servicio.
+3. Establécese que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 10 de enero de 2022, sin esperar la total tramitación del presente acto.
