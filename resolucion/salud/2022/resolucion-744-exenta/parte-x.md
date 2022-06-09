@@ -1,0 +1,1 @@
+1. Autorízase al fabricante Tabacos Apolo S.A., para la comercialización en el país de la marca de productos de tabaco, en sus respectivas variantes y formato señalados en el considerando 1° de la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
