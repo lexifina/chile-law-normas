@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica diversos cuerpos legales, en materia de Transformación Digital del Estado, correspondiente al Boletín N° 14969-06
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado de la República envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de los numerales 1 y 3 del artículo 1°, y del artículo 2°, del proyecto de ley; y por sentencia de 7 de junio de 2022, en los autos Rol 13.315-22-CPR.
+Se declara:
+Que esta Magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el artículo 1°, numerales 1 y 3, que modifica la Ley N° 21.180, de Transformación Digital del Estado, en sus artículos transitorios segundo, inciso segundo, y sexto, y en el artículo 2, que modifica el decreto con fuerza de ley N° 1, de 2020, del Ministerio Secretaría General de la Presidencia en sus artículos 6°, inciso segundo, y 7°, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 8 de junio de 2022.- María Angélica Barriga Meza, Secretaria.
