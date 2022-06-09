@@ -1,0 +1,2 @@
+1.- Apruébese cambio de nombre del actual pasaje Nuevo Reino que abarca desde esquina calle Juan José Latorre a Pasaje Nuevo Reino al Norte, al este de la manzana treinta y ocho de Puerto Cisnes, comuna de Cisnes a "Pasaje Bombero Juan Candia".
+2.- Notifíquese a los residentes del referido pasaje, personalmente, y a la comunidad por medio de publicación en página web de la Municipalidad de Cisnes, en Portal de Transparencia Activa y en el Diario Oficial de la República.
