@@ -1,0 +1,3 @@
+1°. Nómbrese, a don Juan Maximiliano Salvador Proaño Ugalde, cédula de identidad N° 15.355.516-8, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, grado C EUS, con residencia en la ciudad de Santiago, a contar del día 11 de marzo de 2022.
+2°. Establézcase que, por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones el día 11 de marzo de 2022 sin esperar la total tramitación del presente decreto.
+3°. Impútese el gasto que demande el presente nombramiento a la partida 25, capítulo 01, programa 01, Subtítulo 21, gastos de personal, ítem 01 personal de planta, del presupuesto de la Subsecretaría del Medio Ambiente, para el año 2022.
