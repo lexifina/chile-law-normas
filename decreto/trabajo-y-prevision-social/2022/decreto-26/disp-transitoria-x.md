@@ -1,0 +1,1 @@
+Disposición transitoria.- Los trabajadores que sean beneficiarios de la bonificación para el cuidado de niños o niñas menores de dos años y/o del IFE Laboral, otorgadas con anterioridad a la publicación del presente decreto, mantendrán dichos beneficios, los que continuarán rigiéndose por las normas vigentes a la fecha de su concesión.
