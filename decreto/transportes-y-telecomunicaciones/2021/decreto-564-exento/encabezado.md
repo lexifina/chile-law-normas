@@ -15,7 +15,7 @@ j) Los ingresos Subtel Nº 187.096, Nº 187.099, Nº 187.101 y Nº187.105, todos
 k) El ingreso Subtel Nº 250.048 de fecha 05.10.2020, por los cuales Luzparral S.A. da respuesta a los primeros requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) de los Vistos.
 l) El ingreso Subtel Nº 278.422 de fecha 06.11.2020 y Nº 283.821, de fecha 13.11.2020, por los cuales Luzparral S.A., da respuesta a los segundos requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) y los ingresos Subtel del literal k), ambos de los Vistos, correspondientes a los "Set A" y "Set B", respectivamente.
 m) El oficio Ord. Nº 19.590/GFDT Nº 457 de fecha 18.12.2020, de la Subsecretaría, por el cual se comunica a Luzparral S.A. la adjudicación de su Propuesta de los literales j), k) y l) de los Vistos, para la Zona 48 del Concurso Público del literal g) de los Vistos.
-n) El decreto supremo Nº 144 de 2006, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión y sus modificaciones posteriores.
+n) El decreto supremo Nº 143 de 2006, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión y sus modificaciones posteriores.
 Considerando:
 a) Lo solicitado por la interesada mediante ingreso Subtel Nº 3.622 de fecha 08.01.2021.
 b) El acta de fecha 10.12.2020, correspondiente a la LXIII Sesión del Consejo de Desarrollo de las Telecomunicaciones, que resolvió adjudicar el Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, y su respectivo Subsidio, para la Zona 48, a Luzparral S.A.
