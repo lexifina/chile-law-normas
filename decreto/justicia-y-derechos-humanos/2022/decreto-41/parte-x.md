@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria presentada por doña Lorena Recabarren Silva, cédula nacional de identidad Nº 14.376.171-1, al cargo de Subsecretario de Derechos Humanos, del escalafón de autoridades de Gobierno, grado C de la Escala Única de Sueldos.
