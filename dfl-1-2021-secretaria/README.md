@@ -1,6 +1,6 @@
 # DFL 1: ESTABLECE NORMAS DE APLICACIÓN DEL ARTÍCULO 1º DE LA LEY Nº 21.180, DE TRANSFORMACIÓN DIGITAL DEL ESTADO, RESPECTO DE LOS PROCEDIMIENTOS ADMINISTRATIVOS REGULADOS EN LEYES ESPECIALES QUE SE EXPRESAN A TRAVÉS DE MEDIOS ELECTRÓNICOS Y DETERMINA LA GRADUALIDAD PARA LA APLICACIÓN DE LA MISMA LEY, A LOS ÓRGANOS DE LA ADMINISTRACIÓN DEL ESTADO QUE INDICA Y LAS MATERIAS QUE LES RESULTAN APLICABLES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157806&idVersion=2021-04-06>
-- Date: 2021-04-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de abril de 2021 (2021-04-06); publicada en el Diario Oficial el 6 de abril de 2021, promulgada el 9 de noviembre de 2020)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1157806&idVersion=2022-06-09>
+- Date: 2022-06-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de junio de 2022 (2022-06-09))
 - Text layer: html
 - Units: 7
