@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a don José Andrés Herrera Chavarría, RUN N° 11.875.393-3, ingeniero de ejecución industrial, en el cargo de Subsecretario de Obras Públicas, Autoridad de Gobierno, Grado "C" de la EUS, de la Planta de la Subsecretaría de Obras Públicas.
+2.- Déjese constancia que, por razones impostergables de buen servicio, el Sr. José Andrés Herrera Chavarría, asume sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas del Ministerio de Obras Públicas, con cargo al Subtítulo 21, de la Ley de Presupuestos del año 2022, de la Subsecretaría de Obras Públicas.
