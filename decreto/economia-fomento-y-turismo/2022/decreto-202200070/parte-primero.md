@@ -1,0 +1,1 @@
+Artículo primero: Declárase la actualización de la Zona de Interés Turístico "Salar de Maricunga - Volcán Ojos del Salado" al territorio conformado en la comuna de Copiapó, de la Región de Atacama, cuyo polígono es el siguiente:
