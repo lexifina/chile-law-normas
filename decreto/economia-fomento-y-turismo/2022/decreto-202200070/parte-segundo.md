@@ -1,0 +1,1 @@
+Artículo segundo: Los límites del territorio de la Zona de Interés Turístico "Salar de Maricunga - Volcán Ojos del Salado" están determinados por los siguientes vértices con sus coordenadas geográficas referenciales:
