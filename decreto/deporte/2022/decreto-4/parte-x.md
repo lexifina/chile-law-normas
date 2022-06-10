@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Guillermo Alberto Procuriza Naim, cédula de identidad número 12.168.293-1, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Atacama, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
