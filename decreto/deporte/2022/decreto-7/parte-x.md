@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Juan Carlos Fritis Tapia, cédula de identidad número 13.873.883-3, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Coquimbo, grado 5 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
