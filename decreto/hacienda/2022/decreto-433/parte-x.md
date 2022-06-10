@@ -1,0 +1,2 @@
+1. Acéptase la renuncia no voluntaria, a contar del 1 de abril de 2022, del Sr. Fernando Javier Barraza Luengo, RUT Nº 9.403.994-0, en el cargo de Director del Servicio de Impuestos Internos, grado 1º de la Escala de Fiscalizadores, de la Planta Directiva de Primer Nivel Jerárquico del Servicio de Impuestos Internos.
+2. Déjase establecido que el Sr. Fernando Javier Barraza Luengo no se encuentra sujeto a sumario administrativo y que tendrá derecho a gozar la indemnización contemplada en el artículo 154 del DFL Nº 29, de 2004, del Ministerio de Hacienda.
