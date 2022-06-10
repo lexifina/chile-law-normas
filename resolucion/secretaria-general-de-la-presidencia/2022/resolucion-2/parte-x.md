@@ -1,0 +1,2 @@
+Rectifíquese el decreto promulgatorio de la ley Nº 21.448 , que "Modifica la Carta Fundamental para incorporar las Normas de la ley Nº 21.385, que Modifica la Legislación Electoral, para Privilegiar la Cercanía al Domicilio del Elector en la Asignación del Local de Votación, para el Plebiscito Constitucional", en el siguiente sentido:
+En el timbraje final, donde dice: "25 abril de 2021", debe decir "25 abril de 2022".
