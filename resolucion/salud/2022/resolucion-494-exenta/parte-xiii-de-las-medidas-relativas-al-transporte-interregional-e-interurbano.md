@@ -6,7 +6,7 @@ El transportista tendrá un plazo máximo de 4 horas a contar desde la solicitud
 Con todo, en el caso de los buses interurbanos, el transportista tendrá un plazo de 24 horas desde el inicio del viaje para informar a través de la plataforma que para dicho efecto ha dispuesto la autoridad sanitaria, la nómina de pasajeros a que alude este numeral.
 39. De la alimentación. No se podrá consumir alimentos dentro de los medios de transporte terrestre.
 Los buses interurbanos deberán detenerse en el camino para dar espacio a la alimentación de sus pasajeros y tripulantes.
-40. De la sanitización. Los medios de transporte deberán sanitizarse periódicamente.
+40. De la sanitización. Los medios de transporte deberán sanitizarse, con una periodicidad mínima de 24 horas..
 Los pasajeros que ingresen a buses para realizar viajes interurbanos deberán previamente sanitizarse las manos.
 41. Frazadas y almohadas. El transportista no podrá poner a disposición de los pasajeros frazadas o almohadas en buses interurbanos o aviones.
 42. De la exigencia del Pase de Movilidad o Test PCR. Todas las personas que realicen viajes superiores a 200 kilómetros en medios de transporte público o privado sujeto a pago deberán contar con su Pase de Movilidad habilitado.
