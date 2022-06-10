@@ -3,3 +3,4 @@ x. Información al público
 a. Mantener en todas las entradas información sobre el aforo máximo permitido, conforme a lo que corresponda a la Fase en que se encuentre, según lo establecido en el Capítulo II de la presente resolución.
 b. Disponer, en el interior del recinto, información que recuerde el distanciamiento físico mínimo que se debe respetar en conformidad con lo establecido en el numeral 24 de la presente resolución.
 c. Mantener en todas las entradas señalética que indique las obligaciones y recomendaciones generales de autocuidado, conforme a la normativa dispuesta por la autoridad sanitaria.
+d. Disponer, al interior y exterior del recinto, información que indique las puertas de entrada y salida del recinto, acorde a lo estipulado por el establecimiento.
