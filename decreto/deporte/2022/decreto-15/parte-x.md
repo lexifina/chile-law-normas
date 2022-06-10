@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Andrés Otero Klein, cédula de identidad número 14.045.086-3, en el cargo de Subsecretario del Deporte, grado C de la EUS del escalafón de Autoridades de Gobierno.
