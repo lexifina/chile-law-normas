@@ -1,0 +1,1 @@
+Desígnase, a contar de la fecha de la presente resolución exenta, al Sr. Juan Carlos Román Yáñez, RUT N° 6.395.069-6, en el cargo de Director del Directorio de la Empresa Nacional de Minería, en representación del Ministro de Hacienda.
