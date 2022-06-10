@@ -1,0 +1,3 @@
+1. Amplíese en diez días hábiles, contados desde la publicación del presente decreto alcaldicio, el plazo para conceder audiencias a los interesados en el procedimiento administrativo de invalidación iniciado a través del decreto alcaldicio exento sección segunda Nº 541, de 18 de mayo de 2022 ;
+2. Notifíquese a los interesados, por el Departamento de Recursos Humanos de la Dirección de Administración y Finanzas, por escrito, mediante carta certificada dirigida a los domicilios de los interesados, conteniendo texto íntegro del presente decreto, de conformidad con lo establecido en los artículos 45 y 46 de la ley Nº 19.880;
+3. Publíquese el texto íntegro del presente decreto en el Diario Oficial y en el sitio electrónico de la municipalidad;
