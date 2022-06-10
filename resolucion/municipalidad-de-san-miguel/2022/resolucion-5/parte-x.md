@@ -1,0 +1,5 @@
+1º Se rechaza la solicitud de invalidación deducida en contra de los Permisos de Edificación Nos 68, 32, 69 y 46, todos de 2019, de la Dirección de Obras Municipales de San Miguel, singularizada en los numerales 1 y 2 de la parte considerativa de la presente resolución.
+2º Se rechaza, asimismo, la solicitud de invalidación de los permisos mencionados en el numeral anterior, singularizados en los numerales 8 y 9 de la parte considerativa de esta resolución.
+3º Se reanudan los procedimientos administrativos o trámites que se encuentren pendientes y que están vinculados a los permisos de edificación de obra nueva que han sido objeto del presente procedimiento de invalidación, para que sean resueltos conforme al mérito de sus propios antecedentes, conforme a lo que en derecho correspondiera.
+4º No ha lugar, la solicitud de apertura de período de prueba.
+5º Publíquese, el contenido de la presente resolución a través de una inserción en el Diario Oficial, con la finalidad de que los interesados conozcan el resultado del procedimiento de invalidación de la especie, atendido a lo dispuesto en el artículo 48 de la ley N° 19.880.
