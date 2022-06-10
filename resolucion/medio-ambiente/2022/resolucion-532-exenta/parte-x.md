@@ -1,0 +1,4 @@
+1. Iníciese el proceso de declaración, de oficio por el Ministerio del Medio Ambiente, de los siguientes Humedales Urbanos:
+La cartografía y ficha descriptiva de cada uno de los humedales contenidos en el listado anterior se encuentra disponible en: https://humedaleschile.mma.gob.cl/procesos-de-oficio/.
+2. Fíjese un plazo de 15 días hábiles contados desde la publicación de la presente resolución en el Diario Oficial, con el objeto de que toda persona, natural o jurídica, pueda aportar antecedentes adicionales sobre los humedales urbanos que se pretenden declarar. Dichos antecedentes deberán entregarse por escrito en las oficinas de partes del Ministerio o de la Secretaría Regional Ministerial del Medio Ambiente respectiva. Asimismo, podrán entregarse en formato digital en la casilla humedalurbano@mma.gob.cl.
+3. Publíquese la presente resolución en el Diario Oficial y en la página electrónica del Ministerio del Medio Ambiente.
