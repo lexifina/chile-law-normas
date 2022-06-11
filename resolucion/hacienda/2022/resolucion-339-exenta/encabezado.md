@@ -1,0 +1,9 @@
+ESTABLECIMIENTO DE ORDEN DE SUBROGACIÓN
+Núm. RA 258/339/2022 exenta.- RM Región Metropolitana, 3 de junio de 2022.
+Vistos:
+El Art. 5º del DFL Nº 1, de 1994, del Ministerio de Hacienda, sobre Estatuto Orgánico del Servicio de Tesorerías, el D.H. Nº 1.257, de 2002, el Art. 21º Nº 1 de la ley Nº 19.738 y la resolución Nº 6, de 2019, de la Contraloría General de la República y el decreto exento RA Nº 289/89/2021, de 18 de marzo de 2021, del Ministerio de Hacienda.
+Considerando:
+Que, en virtud de las normas citadas en los vistos el Tesorero General de la República, está facultado para encomendar al personal el cumplimiento de funciones del servicio.
+Que, el (los) funcionarios mencionados se desempeñarán en la función que indica, en la Tesorería Provincial de San Antonio.
+Que, la presente resolución pone término a la resolución exenta RA Nº 258/179/2022, de fecha 10/03/2022 .
+Resuelvo:
