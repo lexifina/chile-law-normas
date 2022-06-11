@@ -1,0 +1,2 @@
+Artículo primero: Declárese Monumento Nacional, en la categoría de Monumento Histórico, la Iglesia San Luis Gonzaga de Vilches, ubicada en la comuna de San Clemente, Provincia de Talca, Región del Maule.
+El área protegida del polígono del Monumento Histórico tiene una superficie total de 7.632 m², como se grafica en el plano de límites oficial (Nº 6-2020) que se adjunta y que forma parte del presente decreto y cuyos límites son los siguientes:
