@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, la Iglesia Corpus Domini, ubicada en calle Santo Domingo N° 2027, provincia y comuna de Santiago, Región Metropolitana.
+El área protegida abarca una superficie de 1.512 m², como se grafica en el plano de límites oficial (N° 084-2017) que se adjunta y forma parte del presente decreto, y cuyos límites son los siguientes:
