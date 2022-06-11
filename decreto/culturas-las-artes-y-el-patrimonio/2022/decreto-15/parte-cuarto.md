@@ -1,0 +1,1 @@
+Artículo cuarto: Incorpórese por la Secretaría Técnica del Consejo de Monumentos Nacionales la presente declaración de Monumento Nacional, en la categoría de Monumento Histórico, de la Iglesia San Luis Gonzaga de Vilches, en el Registro de Monumentos Nacionales a que se refiere el Nº 4 del artículo 30 de la ley Nº 21.045.
