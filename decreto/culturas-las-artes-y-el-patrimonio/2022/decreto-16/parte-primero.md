@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, el Santuario de la Virgen del Tránsito de Metrenco, ubicado en el kilómetro Nº 683 de la Ruta 5 Sur, comuna de Padre Las Casas, Región de la Araucanía.
+El área protegida del polígono del Monumento Histórico tiene una superficie total de 10.769 m², como se grafica en el plano de límites oficial (Nº 022-2020), el cual se adjunta y que forma parte del presente decreto y cuyos límites son los siguientes:
