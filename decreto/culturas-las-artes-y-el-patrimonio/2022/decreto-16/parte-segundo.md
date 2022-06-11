@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano Nº 022-2020 de límites del Santuario de la Virgen del Tránsito de Metrenco, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
