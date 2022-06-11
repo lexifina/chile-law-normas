@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional, en la categoría de Monumento Histórico, del "Sitio de Memoria Centro Clandestino de Detención Subterráneo del ex Hospital Militar de Santiago", ubicado en Avenida Holanda Nº 60, comuna de Providencia, Región Metropolitana, cuya área protegida tiene una superficie total de 126 m², como se individualiza y grafica en el plano de límites oficial (Nº 25-2019), el cual se adjunta y forma parte del presente decreto, cuyos deslindes son los siguientes:
+Las coordenadas de los puntos de los tramos del polígono son:
