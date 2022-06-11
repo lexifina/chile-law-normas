@@ -1,0 +1,1 @@
+Artículo segundo: Archívese oficialmente el plano Nº 6-2020 de límites de la Iglesia San Luis Gonzaga de Vilches, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
