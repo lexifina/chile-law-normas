@@ -1,0 +1,4 @@
+1. Apruébase la Primera Enmienda a la Cuarta Edición del Programa Nacional de Instrucción de Seguridad de la Aviación Civil (PNISAC).
+2. Derógase la Resolución Exenta Nº0638, de 28 de junio de 2019 , de la Dirección General de Aeronáutica Civil, que aprueba la Tercera Edición de la Norma Aeronáutica Requisitos para la Certificación de Instructores y Aprobación de Programas de Instrucción en Materias de Seguridad de la Aviación Civil (DAN 1704).
+VIGENCIA
+El presente Programa entrará en vigencia a contar de la fecha de publicación de la presente edición. Sin perjuicio de ello, las personas o entidades que al momento de publicarse la edición a la presente norma tengan una acreditación o autorización vigente para realizar alguna actividad inherente a instrucción en materias de seguridad de la aviación, mantendrán su vigencia hasta la fecha de su vencimiento, debiendo cumplir con los requisitos del presente programa al momento de su renovación.
