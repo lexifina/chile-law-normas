@@ -1,0 +1,1 @@
+Artículo cuarto: Incorpórese por la Secretaría Técnica del Consejo de Monumentos Nacionales la presente declaración de Monumento Nacional, en la categoría de Monumento Histórico, de la Iglesia Corpus Domini, en el Registro de Monumentos Nacionales a que se refiere el N° 4 del artículo 30 de la ley N° 21.045.
