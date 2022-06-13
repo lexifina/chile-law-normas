@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Bahía Inglesa - Caldera" al territorio conformado por parte de la comuna de Caldera, de la Región de Atacama, cuyo polígono es el siguiente:
