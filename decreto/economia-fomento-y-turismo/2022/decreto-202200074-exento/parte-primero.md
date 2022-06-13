@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Río Bueno - Puyehue" al territorio conformado por parte de las comunas de Río Bueno y Puyehue, de la Región de Los Ríos y Región de Los Lagos, cuyo polígono es el siguiente:
