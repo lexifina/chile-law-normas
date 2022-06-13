@@ -1,0 +1,1 @@
+Anótese, regístrese, publíquese en el Diario Oficial y comuníquese a quienes corresponda, para su conocimiento y cumplimiento.- Jean Pierre Desgroux Ycaza, General de Aviación, Comandante del Comando Logístico.
