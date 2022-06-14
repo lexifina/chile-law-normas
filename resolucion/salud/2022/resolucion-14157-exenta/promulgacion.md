@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese un informe en el Diario Oficial y los documentos en la página web del Instituto www.ispch.cl.- Juan Roldán Saelzer, Jefe (S) Departamento Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
