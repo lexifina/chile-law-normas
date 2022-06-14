@@ -1,0 +1,3 @@
+1° Determínanse las localidades en las cuales los trabajadores beneficiarios de los Programas Inversión en la Comunidad y de Mejoramiento Urbano y Equipamiento Comunal podrán postular a los bonos establecidos en los artículos 47 y 51 de la ley N° 21.196 y su modificación, conforme a la siguiente tabla:
+2° Establécese que el plazo para que los beneficiarios de los Programas de las localidades definidas en el resuelvo anterior postulen a los bonos de incentivo al retiro y de complemento será a contar del 17 de junio de 2022 y hasta el 30 de septiembre del presente.
+3° Publíquese en el Diario Oficial y en el sitio web de la Subsecretaría del Trabajo.
