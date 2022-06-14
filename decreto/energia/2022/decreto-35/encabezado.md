@@ -1,0 +1,7 @@
+OTORGA A TRANSELEC S.A. CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER EL PROYECTO DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADO "SUBESTACIÓN PARINAS 500/220 KV", EN LA REGIÓN DE ANTOFAGASTA, PROVINCIA DE ANTOFAGASTA, COMUNA DE TALTAL
+Núm. 35.- Santiago, 22 de abril de 2022.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 10511/ACC 3022674/DOC 3051698, de 21 de marzo de 2022; lo dispuesto en los artículos 11° y 29° del decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante la "Ley General de Servicios Eléctricos", y sus modificaciones posteriores; en la ley N° 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado; en la resolución N° 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles, en su oficio Ord. N° 10511/ACC 3022674/DOC 3051698, de 21 de marzo de 2022, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley N° 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado.
+Decreto:
