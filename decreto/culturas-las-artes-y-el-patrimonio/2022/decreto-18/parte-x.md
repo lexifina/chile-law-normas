@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Juan Carlos Silva Aldunate, cédula nacional de identidad Nº 13.028.091-9, al cargo de Subsecretario de las Culturas y las Artes, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
