@@ -1,0 +1,12 @@
+Artículo primero: Apruébese los criterios de habilitación para la postulación a los cupos garantizados por el Programa de Acceso a la Educación Superior, "PACE", para el Proceso de Admisión 2023, que se señalan a continuación:
+1. Se considerarán prehabilitados aquellos estudiantes que cumplan copulativamente con los siguientes criterios:
+i) Haber cursado tercero y cuarto año de educación media en un establecimiento educacional que participe en el Programa PACE, y haber egresado, el año 2022, de cuarto año de educación media de un establecimiento educacional que cumpla esa misma condición.
+ii) Encontrarse, ya sea, dentro del 20% superior de puntaje ranking de notas del establecimiento de egreso(1); o, haber obtenido un puntaje ranking igual o superior a 863 (2) puntos a nivel nacional para el Proceso de Admisión 2023. A efectos de la segunda alternativa, en el referido puntaje ranking nacional, se considerarán los puntajes obtenidos por los estudiantes egresados de establecimientos educacionales municipales, de administración delegada, de servicios locales de educación y particulares subvencionados el año 2021 (3). Entre ambas opciones deberá optarse por la alternativa más beneficiosa para cada estudiante.
+Esta condición de prehabilitación será válida para los procesos de admisión 2023 y 2024.
+------------
+(1) El 20% superior de puntaje ranking de notas del establecimiento de egreso, se obtiene ordenando en forma decreciente a los estudiantes egresados de cada establecimiento de acuerdo a sus propios puntajes ranking, considerando para esto exclusivamente a aquellos estudiantes que cumplan el primer criterio de habilitación.
+(2) Puntaje expresado en la nueva escala que se utilizará a partir del proceso de admisión 2023, cuyo rango va desde los 100 a 1000 puntos.
+(3) Teniendo presente que el año escolar 2022 se encuentra en curso a la fecha de dictación de este acto administrativo, para efectos de esta segunda alternativa, se considerará el puntaje ranking del año escolar 2021.
+2. Se considerarán habilitados aquellos estudiantes prehabilitados que además cumplan con el siguiente criterio:
+Rendir las pruebas de admisión universitaria en la aplicación regular para el proceso de admisión 2023, que se indican: Prueba de Admisión a la Educación Superior (PAES) obligatoria de Competencia Lectora, y la PAES obligatoria de Competencia Matemática 1 además de alguna de las PAES electivas, vale decir, de Ciencias o Historia y Ciencias Sociales.
+Esta condición de habilitación será válida para los procesos de admisión 2023 y 2024.
