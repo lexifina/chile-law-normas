@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Emilio de la Cerda Errázuriz, cédula nacional de identidad N° 13.456.750-3, al cargo de Subsecretario del Patrimonio Cultural, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
