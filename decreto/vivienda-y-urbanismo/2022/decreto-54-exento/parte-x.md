@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Servicio Vivienda y Urbanización, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Servicio de Vivienda y Urbanización Región de Atacama, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Atacama.
+Orden de subrogación N° 1, Cristian Arturo Torres Rivera, Run N° 13.175.944-4, a contar del 23 de mayo de 2022, quien se desempeña como Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director Servicio Vivienda y Urbanización, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu Atacama, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Atacama.
+Orden de subrogación N° 2, Jorge Luis Matta Pizarro, Run N° 15.338.774-5, a contar del 23 de mayo de 2022, quien se desempeña como Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
