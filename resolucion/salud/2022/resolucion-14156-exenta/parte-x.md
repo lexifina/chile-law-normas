@@ -1,0 +1,3 @@
+Ábrese un período de información pública por un término de 10 días en procedimiento de Régimen de Control Sanitario, respecto del producto Omnilife -Iqu:
+1. La exhibición de los documentos estará disponible en la página web del Instituto de Salud Pública de Chile en el siguiente enlace: https://www.ispch.cl/anamed/regimen-de-control-sanitario/etapa-de-informacion-publica-o-debido-emplazamiento/.
+2. Entiéndase incorporado a la presente resolución y constituyente de este acto administrativo, un anexo que contiene el informe de Evaluación de Solicitud de Régimen Control Sanitario N° 10-A/22, el que se encontrará disponible en el portal web indicado en el numeral precedente.
