@@ -1,0 +1,3 @@
+Ábrese un periodo de información pública por un término de 10 días en procedimiento de Régimen de Control Sanitario, respecto del producto Palo Negro.
+1. La exhibición de los documentos estará disponible en la página web del Instituto de Salud Pública de Chile en el siguiente enlace https://www.ispch.cl/anamed/regimen-de-control-sanitario/etapa-de-informacion-publica-o-debido-emplazamiento/.
+2. Entiéndase incorporado a la presente resolución y constituyente de este acto administrativo, un anexo que contiene el Informe de Evaluación de Solicitud de Régimen de Control Sanitario N° 9-A/22, el que se encontrará disponible en el portal web indicado en el numeral precedente.
