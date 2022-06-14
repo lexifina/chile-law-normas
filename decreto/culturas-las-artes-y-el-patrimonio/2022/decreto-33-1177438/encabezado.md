@@ -1,0 +1,38 @@
+DECLARA MONUMENTO NACIONAL, EN LA CATEGORÍA ZONA TÍPICA O PINTORESCA EL CASCO HISTÓRICO, DE LA CIUDAD DE CASTRO
+Núm. 33.- Valparaíso, 18 de mayo de 2022.
+Vistos:
+Lo dispuesto en el artículo 32 N° 6 y 35 de la Constitución Política de la República; en la ley N° 21.045, que crea el Ministerio de las Culturas, las Artes y el Patrimonio; en la ley N° 17.288 que legisla sobre monumentos nacionales, modifica las leyes N° 16.617 y N° 16.719, deroga el decreto ley N° 651, de 17 de octubre de 1925; el decreto supremo N° 11, de 2018, del Ministerio de las Culturas, las Artes y el Patrimonio, que modifica el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República; en el decreto supremo N° 223, de 2016, del Ministerio de Educación, Reglamento sobre zonas típicas o pintorescas de la ley N° 17.288; en el acta de sesión extraordinaria de fecha 19 de julio de 2019, del Consejo de Monumentos Nacionales; en la resolución N° 7, de 2019 de la Contraloría General de la República que fija normas sobre exención del trámite de toma de razón, y en los antecedentes que obran en el expediente de declaratoria.
+Considerando:
+1.- Que, el Consejo de Monumentos Nacionales en su sesión extraordinaria de fecha 19 de julio de 2019, discutió acerca de la declaratoria de monumento nacional en la categoría de zona típica del Casco Histórico de la ciudad de Castro, ubicado en la Provincia de Chiloé, Región de Los Lagos.
+2.- Que, el proceso metodológico para la definición de las Zonas Típicas que corresponden a su vez a las zonas de amortiguamiento de las Iglesias de Chiloé tiene como fundamento esencial proteger el valor universal excepcional definido para el Sitio de Patrimonio Mundial por el Comité del Patrimonio Mundial al inscribirlo, bajo los criterios "ii) Las Iglesias de Chiloé son ejemplos excepcionales de la exitosa fusión entre las tradiciones culturales europeas e indígenas, cuyo fruto es una forma única de arquitectura en madera y iii) La cultura mestiza resultante de las actividades misioneras de los jesuitas en los siglos XVII y XVIII ha sobrevivido intacta en el Archipiélago de Chiloé, y logra su más alta expresión en las excepcionales iglesias de madera".
+3.- Que, los valores que configuran el carácter ambiental y propio del área a proteger son:
+Valor histórico y social:
+. Castro se constituye como la ciudad más austral de América en el siglo XVI y la tercera más antigua de Chile con existencia continua, siendo el centro de la colonización en el Archipiélago de Chiloé; la información arqueológica da cuenta de su ocupación en la época colonial.
+. Fue la cabecera de la misión jesuita de Chiloé, donde se establece el Colegio de Castro y el lugar desde el cual se continúa y dirige el cometido evangelizador en el Archipiélago y los territorios al sur.
+. Se conforma como centro de las misiones existentes en el territorio, primero con la llegada de la orden jesuita y posteriormente como sede de las actividades de las misiones franciscanas que instalan su núcleo de funcionamiento en Castro, evidenciado en la construcción de la Iglesia San Francisco.
+. En el siglo XX se constituyó como un núcleo fuerte de desarrollo industrial con la incorporación del ferrocarril que unía a las ciudades de Castro y Ancud, con el puerto, lugar desde donde se embarcaban los recursos madereros.
+. La Iglesia de Castro, con su significado y valores intrínsecos, es uno de los bienes culturales y patrimoniales más importantes del Archipiélago, pasando en el año 2000 a formar parte del sitio inscrito en la Lista de Patrimonio Mundial de la Unesco.
+Valor urbano:
+. El casco histórico de Castro se emplaza estratégicamente en la meseta geográfica, la cual tuvo relación a la vigilancia que se tenía desde este punto de la ciudad, considerando además que esta posición intermedia en la isla lo protege de los fuertes vientos y es hito en las líneas de navegación, además de contar geomorfológicamente con la presencia del río Gamboa.
+. El casco histórico de Castro mantiene una morfología urbana de damero ortogonal propio de las ciudades indianas, conservando hasta el día de hoy su emplazamiento y traza original.
+. Las reconstrucciones en la ciudad producto de los desastres que la han afectado a lo largo de la historia se han realizado manteniendo su emplazamiento y escala de ciudad, además del grano, proporción y volumetría de sus construcciones, todo lo cual ha permitido reconocer un mismo modelo de ciudad a través del tiempo.
+. El casco histórico cuenta con un desarrollo urbano armónico con las características geográficas de la meseta, en la que de manera espontánea se han resguardo las vistas desde y hacia el paisaje cultural circundante.
+. La escala del casco histórico de Castro ha permitido la preservación de la jerarquía de la Iglesia de San Francisco, a pesar de la construcción del Mall Paseo Chiloé en el sector nororiente del casco histórico.
+Valor arquitectónico:
+. La arquitectura e imagen urbana del Casco Histórico de la ciudad de Castro es representativa de los procesos históricos de la ciudad que han ido configurando su imagen actual.
+. Morfológicamente posee una heterogeneidad arquitectónica representada en los diseños, estilos y materialidades de sus construcciones, donde destacan edificaciones de estilo neoclásico, barroco de fines del siglo XIX y del movimiento moderno, que se generan a partir de los incendios que destruyeron las construcciones originales en madera, reemplazando la materialidad en alguna de ellas por hormigón armado.
+. La ciudad se caracteriza por su sincretismo arquitectónico, determinado a partir del desarrollo de la arquitectura racionalista en hormigón durante el siglo XX, particularmente en las calles Blanco y Lillo, representando una síntesis entre las ideas universales y la tecnología chilota.
+Valor de paisaje:
+. El Centro Histórico de Castro, debido a su emplazamiento, cuenta con un entorno paisajístico natural de notables características y conos visuales, donde destaca el fiordo de esta parte de la península, junto con las vistas desde y hacia la península de Rilán.
+. Destacan en el entorno las vistas desde y hacia el paisaje natural y construido de los palafitos Gamboa y Pedro Montt, los cuales aportan a la identidad de Chiloé.
+4.- Que, los atributos que se identifican son:
+. La traza urbana.
+. La escala, en cuanto a grano y altura de las edificaciones que se ha mantenido en el tiempo.
+. Tipología y composición de fachadas armónicas entre el lleno y vacío, conjugado con la techumbre a una o dos aguas de las construcciones en madera y cubierta plana para las edificaciones modernas.
+. Diversidad de revestimientos exteriores en fachada, como tinglados de madera, tejuelas, planchas metálicas y estucos lisos. En el revestimiento de techumbre, materiales como zinc y tejuelas de madera.
+. La plaza principal de Castro, cuya configuración permite relevar la Iglesia de San Francisco, con gran presencia de vegetación que aporta al entorno paisajístico.
+. Los conos visuales que se tienen desde diversos puntos del centro histórico hacia la Iglesia San Francisco de Castro.
+. Presencia de inmuebles de importantes arquitectos, como Emilio Duhart y Edward Rojas, Premios Nacionales de Arquitectura.
+. Las expresiones arquitectónicas del neoclásico, las propias de la arquitectura vernácula y las del movimiento moderno, así como del sincretismo arquitectónico.
+5.- Que, el Consejo de Monumentos Nacionales, en la mencionada sesión extraordinaria de fecha 19 de julio de 2019, aprobó la declaratoria como monumento nacional en la categoría de Zona Típica el Casco Histórico de la ciudad de Castro, ubicado en la Provincia de Chiloé, Región de Los Lagos, por tanto,
+Decreto:
