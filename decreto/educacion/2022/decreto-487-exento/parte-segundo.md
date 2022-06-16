@@ -1,0 +1,1 @@
+Segundo: Déjase sin efecto el decreto exento N° 321, de 29 de abril de 2021, del Ministerio de Educación , que estableció nuevo orden de subrogación para el cargo de Subsecretaria(o) de Educación Parvularia y dejó sin efecto el decreto exento N° 251, de 2020, de este Ministerio.
