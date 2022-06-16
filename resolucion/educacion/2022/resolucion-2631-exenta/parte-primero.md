@@ -1,0 +1,4 @@
+Artículo primero. Deléganse en el/la Jefe/a de la División Jurídica de la Subsecretaría de Educación Superior, del Ministerio de Educación, o quien le subrogue, las facultades que a continuación se detallan:
+a. Comparecer en representación de el/la Subsecretario/a de Educación Superior, en los recursos de protección que se intenten en contra de la Subsecretaría de Educación Superior, o en aquellos en que se tenga interés.
+b. Suscribir informes, presentaciones y solicitudes relativas a la tramitación de asuntos de la Subsecretaría de Educación Superior ante la Contraloría General de la República.
+c. Suscribir todo tipo de presentaciones ante los Tribunales de Justicia y/o entidades fiscalizadoras de la Administración del Estado, en materias legales y/o procesos judiciales que afecten a la institución.
