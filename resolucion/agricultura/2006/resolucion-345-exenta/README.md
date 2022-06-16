@@ -1,6 +1,6 @@
 # Resolución 345 EXENTA de 2006, Ministerio de Agricultura: ESTABLECE REQUISITOS FITOSANITARIOS DE INGRESO DESDE PERU, DE FRUTOS FRESCOS DE MANGOS (MANGIFERA INDICA)
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246842&idVersion=2022-03-17>
-- Date: 2022-03-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de marzo de 2022 (2022-03-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246842&idVersion=2022-06-16>
+- Date: 2022-06-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de junio de 2022 (2022-06-16))
 - Text layer: html
 - Units: full text (no article headings found)
