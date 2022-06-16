@@ -37,7 +37,7 @@ a) Asesorar a la Dirección y a otras Jefaturas del Instituto en la aplicación 
 b) Redactar y revisar los proyectos de formalización de actos, contratos y convenios con personas naturales o jurídicas nacionales en que participe el Instituto y realizar las gestiones tendientes a materializarlos.
 c) Intervenir en la elaboración de las resoluciones e instrucciones que deba aprobar la Dirección del Instituto, a requerimiento de ésta.
 d) Preparar los informes y las consultas a la Contraloría General de la República sobre la interpretación de normas legales y reglamentarias.
-e) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público.
+e) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público, con excepción de las facultades que en esta materia tenga el Subdepto. Gestión Financiera.
 2.3 La UNIDAD DE COMUNICACIONES E IMAGEN INSTITUCIONAL, que tendrá las siguientes funciones:
 a) Asesorar a la Dirección en materias relacionadas con la comunicación entre el Instituto y público interno y externo.
 b) Preparar contenido relativo a las actividades del Instituto para su difusión en medios de comunicación.
@@ -307,6 +307,8 @@ e) Resolver la solicitud de autorización especial para uso provisional de medic
 f) Oficiar al Ministerio de Salud para que se pronuncie en forma previa a la cancelación de un registro sanitario de un producto farmacéutico.
 g) Resolver las solicitudes de agotar stock de medicamentos.
 h) Instruir retiros del mercado de productos farmacéuticos y cosméticos.
+i) Suscribir los oficios a terceros relacionados con el control de serie y control de estantería.
+j) Resolver las presentaciones relativas a la obligación de entregar los informes periódicos de seguridad y plan de manejo de riesgo, así como lo solicitud de modificación de los mismos.
 6.1 El Depto. Agencia Nacional de Medicamentos tendrá las siguientes Coordinaciones, Unidades y Subdepartamentos que se indicarán a continuación:
 6.2 COORDINACIÓN REGULATORIA:
 a) Coordinar la agenda regulatoria anual del Departamento, realizando las actividades necesarias para levantar las necesidades del Instituto en esta materia, coordinando posteriormente el trabajo específico para elaborar propuestas.
@@ -620,10 +622,12 @@ a) Evaluar las solicitudes de registro de productos pesticidas de uso sanitario 
 b) Proponer la cancelación de productos pesticidas cuando corresponda.
 c) Realizar la fiscalización que la normativa establece en las materias de su competencia.
 9.4 Subdepartamento de Producción de Insumos Especiales de Laboratorio, el que estará compuesto de las siguientes Secciones, que tendrán las funciones que a continuación se indican:
-9.4.1 Centro Productor de Animales de Laboratorios:
-a) Producir reactivos biológicos, sangre y hemoderivados para uso de los laboratorios de la Institución, del sistema de vigilancia en salud pública y clientes externos.
-9.4.2 Medios de Cultivo:
-a) Producir medios de cultivo y soluciones especializadas para la ejecución de las funciones de los laboratorios del Instituto.
+9.4.1 Centro Productor Bioterio Santiago:
+a) Producir reactivos biológicos de la familia de CF1 y otras especies afines, para uso de los laboratorios de la institución, del sistema de vigilancia en salud pública y clientes externos.
+9.4.2 Centro Productor Bioterio Chena:
+a) Producir reactivos biológicos diferentes de CF1, huevos fértiles y embrionados, sangre y hemoderivados para uso de los laboratorios de la institución, del sistema de vigilancia en salud pública y clientes externos.
+9.4.3 Medios de Cultivo:
+a) Producir medios de cultivo y soluciones especializadas en el área biológica y microbiológica que permiten la ejecución de las funciones de los laboratorios del Instituto.
 9.5 Subdepartamento de Ambiente y Alimentos, el que estará compuesto de las siguientes secciones, que tendrán las funciones que a continuación se indican:
 9.5.1 Microbiología de Alimentos y Ambiente:
 a) Realizar ensayos microbiológicos en muestras de alimentos y aguas.
