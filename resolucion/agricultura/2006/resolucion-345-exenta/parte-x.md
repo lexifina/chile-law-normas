@@ -23,8 +23,9 @@ venir sellados por la autoridad
 fitosanitaria competente.
 1.2.3 En caso de transporte marítimo,
 los contenedores deberán venir
-con sello oficial. Cada contenedor
-deberá estar en buenas condiciones,
+con sello oficial. Cada
+contenedor deberá estar en
+buenas condiciones,
 operando con puertas de cierre
 hermético.
 1.2.4 En caso de transporte aéreo,
