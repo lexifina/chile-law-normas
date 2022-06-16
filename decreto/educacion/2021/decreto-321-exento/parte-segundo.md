@@ -1,1 +1,0 @@
-Segundo: Déjase sin efecto el decreto exento Nº 251, de 30 de marzo de 2020, del Ministerio de Educación , que estableció nuevo orden de subrogación para el cargo de Subsecretaria(o) de Educación Parvularia y dejó sin efecto decreto exento Nº 100, de 2019, de este Ministerio.
