@@ -1,0 +1,11 @@
+MODIFICA LA RESOLUCIÓN Nº 191 EXENTA, DEL 5 DE FEBRERO DE 2021, QUE ESTABLECE LA ESTRUCTURA ORGÁNICA, FUNCIONES Y DELEGACIÓN DE FIRMA Y FACULTADES DE LAS DISTINTAS DEPENDENCIAS DEL INSTITUTO DE SALUD PÚBLICA DE CHILE
+Núm. 1.202 exenta.- Santiago, 30 de mayo de 2022.
+Vistos:
+La providencia interna N° 1057, de 17 de mayo de 2022, del Jefe Asesoría Jurídica; la providencia Nº 686-A, de 13 de mayo de 2022, de Dirección; el memorándum N° 139/2022, de la Jefa del Depto. Nacional y de Referencia en Salud Ambiental; la resolución exenta N° 191, del 5 de febrero de 2021, que establece la estructura orgánica, funciones y delegación de firma y facultades de las distintas dependencias del Instituto de Salud Pública de Chile y deja sin efecto la resolución que indica, y
+Considerando:
+Primero: Que, a través de la resolución exenta Nº 191, del 5 de febrero de 2021, este Instituto ha determinado su nueva estructura orgánica, funciones y delegación de firma y facultades, la que fuera modificada con posterioridad a través de la dictación de la resolución exenta N° 13, del 5 de enero de 2022.
+Segundo: Que, por medio del memorándum N° 139/2021, la Jefa del Depto. Nacional y de Referencia en Salud Ambiental ha informado sobre la necesidad de modificar nuevamente la estructura orgánica de dicho departamento. Además, se ha tomado conocimiento de otros cambios necesarios de implementar en la Unidad de Asesoría Jurídica y en el Departamento Agencia Nacional de Medicamentos.
+Tercero: Que, en razón de lo antes indicado, resulta del todo procedente modificar la resolución exenta N° 191, lo que se oficializará a continuación, y
+Teniendo presente:
+Lo dispuesto en la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N° 18.933 y Nº 18.469; el decreto supremo Nº 1.222, del año 1996, que aprueba el reglamento del Instituto de Salud Pública de Chile; la resolución Nº 6, del año 2019, de la Contraloría General de la República, y las facultades que me confiere el decreto supremo N° 51, del año 2020, del Ministerio de Salud, dicto la siguiente:
+Resolución:
