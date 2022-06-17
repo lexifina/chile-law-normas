@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la construcción del Proyecto "Espacio Público Etapa 1 Corazón de Barrio, comuna de Padre Hurtado", para el año 2022, código BIP 40031980-0, que tendrá como finalidad la construcción de un espacio público en la comuna de Padre Hurtado, según lo detallado en el considerando 1. de este decreto y planos de expropiaciones singularizados en el Visto e), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Talagante, si lo hubiere.
