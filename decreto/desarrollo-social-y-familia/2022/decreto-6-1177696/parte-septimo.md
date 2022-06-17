@@ -1,0 +1,1 @@
+Séptimo.- El apoyo técnico y administrativo y los gastos que se requiere para el funcionamiento del Panel será proporcionado por el Ministerio de Desarrollo Social y Familia a través de la Subsecretaría de Evaluación Social. La asistencia técnica del Panel en materias de niñez será otorgada por la Subsecretaría de la Niñez, conforme a la normativa vigente.
