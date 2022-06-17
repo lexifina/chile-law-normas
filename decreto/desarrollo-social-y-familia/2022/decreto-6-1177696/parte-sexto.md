@@ -1,0 +1,1 @@
+Sexto.- Los integrantes del Panel deberán guardar y asegurar la confidencialidad de toda la información, documentos y datos de que tomen conocimiento con ocasión de sus respectivas labores, de acuerdo con lo dispuesto en la ley Nº 19.628, sobre Protección de la Vida Privada.

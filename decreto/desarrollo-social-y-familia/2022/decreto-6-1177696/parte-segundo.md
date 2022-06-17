@@ -1,0 +1,7 @@
+Segundo.- En el cumplimiento de las funciones señaladas en el artículo primero, le corresponderán al Panel las siguientes tareas:
+a) Asesorar al Ministerio en el proceso de diseño, levantamiento y procesamiento de la ELPI, mediante la proposición de sugerencias y cambios que sean necesarios para cumplir con el estándar de calidad esperado en encuestas de hogares de diseño complejo y a gran escala.
+b) Sesionar periódicamente para tomar conocimiento del estado de avance general del proceso de producción de la ELPI, desde su diseño muestral y de cuestionario, hasta la documentación, análisis y difusión de resultados de pobreza.
+c) Asesorar al Ministerio en la revisión y en la adopción de mejoras de la metodología utilizada en la aplicación de la ELPI.
+d) Invitar a sus sesiones a distintos actores relevantes para el proceso de producción de la ELPI con el propósito de realizar recomendaciones en resguardo de su calidad.
+e) Desarrollar otras actividades de asesoría directamente relacionadas con el objetivo específico de este Panel y que sean necesarias para el adecuado cumplimiento de sus funciones.
+Para el cumplimiento de sus funciones y tareas, el Panel será informado por el Ministerio, en cada sesión, de las decisiones clave a adoptar y las propuestas que el Ministerio le presente, de tal forma que se pueda retroalimentar oportunamente cada etapa del proceso. Asimismo, y sin perjuicio de lo anterior, el Panel podrá requerir información al Ministerio en todos los aspectos del proceso de producción de la ELPI que el Panel estime necesarios.
