@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Claudio Huepe Minoletti, Ministro de Energía.
+Lo que transcribo para su conocimiento.- Saluda Atte. a Ud., María Fernanda Riveros Inostroza, Jefa División Jurídica, Subsecretaría de Energía.
