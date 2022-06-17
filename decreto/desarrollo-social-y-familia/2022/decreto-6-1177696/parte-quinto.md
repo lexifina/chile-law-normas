@@ -1,0 +1,1 @@
+Quinto.- Sin perjuicio de lo indicado en los artículos anteriores, el Panel podrá invitar, a una o más sesiones, a otras personas que tengan una reconocida experiencia en el campo de la primera infancia, del diseño de instrumentos y del análisis de indicadores de desarrollo.
