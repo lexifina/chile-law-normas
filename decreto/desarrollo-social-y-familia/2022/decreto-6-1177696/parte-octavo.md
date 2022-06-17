@@ -1,0 +1,1 @@
+Octavo.- Notifíquese el presente decreto a las personas individualizadas en la tercera disposición de este, dentro del plazo de tres días hábiles una vez totalmente tramitado, para que manifiesten su voluntad en orden a participar en el Panel que por este acto se crea.
