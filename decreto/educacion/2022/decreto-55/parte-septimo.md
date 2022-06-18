@@ -1,0 +1,1 @@
+Artículo séptimo: Notifíquese el presente acto administrativo al Centro de Formación Técnica Estatal de la Región de Los Ríos.
