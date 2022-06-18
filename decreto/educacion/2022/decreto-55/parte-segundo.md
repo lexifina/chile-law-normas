@@ -1,0 +1,1 @@
+Artículo segundo: El Rector individualizado precedentemente, por razones impostergables de buen servicio, asumirá sus funciones a contar del 3 de mayo de 2022, sin esperar la total tramitación del presente decreto.
