@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 3 de mayo de 2022, a don Rodrigo Carlos Jarufe Fuentes, cédula de identidad Nº 10.166.992-0, en el cargo de Rector del Centro de Formación Técnica de la Región de Valparaíso, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, hasta el 3 de mayo de 2026.
