@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, cuyo titular es la Empresa Nacional de Telecomunicaciones S.A., RUT N° 92.580.000-7, con domicilio en Avenida Costanera Sur Río Mapocho N° 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar las coordenadas geográficas de la estación fija denominada "Cerro Cuesta", autorizada mediante el decreto exento N° 392 de 2018, según se indica a continuación:
+Los plazos y demás características técnicas se mantendrán inalterables de acuerdo al decreto exento N° 392 de 2018, del Ministerio de Transportes y Telecomunicaciones, que autorizó las instalaciones.
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
