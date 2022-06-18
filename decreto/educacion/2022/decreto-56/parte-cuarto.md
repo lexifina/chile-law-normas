@@ -1,0 +1,1 @@
+Artículo cuarto: De conformidad con lo dispuesto en el artículo 68 de la Ley Nº 10.336, Orgánica Constitucional de la Contraloría General de la República, el Rector antes designado deberá rendir fianza de fidelidad funcionaria, dentro del plazo de 120 días contados desde la total tramitación del presente decreto.
