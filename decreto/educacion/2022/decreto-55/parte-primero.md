@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 3 de mayo de 2022, a don Ramón Sebastián Rubio Donoso, cédula de identidad Nº 14.423.957-1, en el cargo de Rector del Centro de Formación Técnica de la Región de Los Ríos, en calidad de funcionario público sujeto a contrato de trabajo, por un periodo de 4 años, es decir, hasta el 3 de mayo de 2026.
