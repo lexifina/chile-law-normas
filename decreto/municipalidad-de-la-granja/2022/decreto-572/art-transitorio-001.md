@@ -1,0 +1,1 @@
+Artículo 1: La presente ordenanza deberá ser difundida a todas las Direcciones Municipales, sitio web de la Municipalidad de La Granja, diario comunal, Juzgado de Policía Local y Carabineros de Chile.
