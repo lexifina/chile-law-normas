@@ -1,0 +1,3 @@
+1.- Establécese los siguientes aranceles para las prestaciones de salud que el Instituto Psiquiátrico "Dr. José Horwitz Barak" otorgue a pacientes beneficiarios Convenio de prestación de servicios asistenciales, celebrado con la Dirección de Previsión de Carabineros de Chile (DIPRECA):
+3.- La presente resolución deberá publicarse en el Diario Oficial, de conformidad con lo establecido en el artículo 48 letra b) de la ley N° 19.880 y en el portal de Transparencia Activa por tener efectos respecto de terceros, de conformidad con lo dispuesto en el artículo 7 letra g) de la ley N° 20.285.
+4.- La presente resolución entrará en vigencia el primer día hábil siguiente a la fecha de su publicación en el Diario Oficial.
