@@ -1,0 +1,8 @@
+Artículo primero: Dense por reproducidos los cargos a usuarios finales del Sistema Eléctrico Nacional a que hace referencia el artículo 115º de la Ley, fijados mediante resolución exenta Nº 815 de la Comisión Nacional de Energía, de fecha 26 de diciembre de 2019, así como los antecedentes y cálculos contenidos en el informe técnico aprobado mediante la referida resolución, considerando los ajustes señalados en el presente instrumento.
+Tabla Nº 1: Cargos asociados al segmento de transmisión zonal para clientes regulados y libres
+Tabla Nº 2: Cargo asociado al segmento de transmisión dedicada utilizada por parte de usuarios sometidos a regulación de precios para clientes regulados
+Tabla Nº 3: Cargo asociado al segmento de transmisión nacional para clientes regulados y libres
+Tabla Nº 4: Cargo asociado a exenciones a que se refiere el numeral x. de la letra D. del artículo vigesimoquinto transitorio de la ley Nº 20.936 para clientes regulados y libres
+Tabla Nº 5: Cargo asociado a pagos por proporción sobre la reducción de pago de los generadores a que se refiere el literal a), y por retiro a que se refiere el literal b), ambos literales del numeral ix. de la letra D. del artículo vigesimoquinto transitorio de la ley Nº 20.936, para los clientes a que se refiere el numeral 2. del literal ix. de la letra D. del artículo vigesimoquinto de la ley Nº 20.936 (clientes no individualizados)
+Tabla Nº 6: Cargo asociado a Servicios Complementarios a que se refiere el artículo 72º de la ley y el decreto supremo Nº 113 para clientes regulados y libres
+Respecto del cargo referido en la tabla Nº 6, su valor queda definido igual a cero, en virtud de los saldos acumulados informados por el Coordinador de acuerdo con el artículo 149 del Reglamento.
