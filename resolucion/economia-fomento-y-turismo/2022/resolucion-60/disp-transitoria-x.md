@@ -1,0 +1,1 @@
+Durante el año 2022, las funciones del/de la Director/a Ejecutivo/a enumeradas en el artículo 13º, serán desempeñadas por el/la funcionario/a de Corfo que el Vicepresidente Ejecutivo designe, salvo que involucre la ejecución de recursos del presupuesto de la Corporación, en cuyo caso los actos deberán ser celebrados y dictados por la autoridad de Corfo competente.
