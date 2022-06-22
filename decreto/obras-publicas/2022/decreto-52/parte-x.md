@@ -1,0 +1,3 @@
+1. Acéptese la renuncia voluntaria, a contar del día 11 de marzo de 2022, presentada por don Juan Cristóbal Leturia Infante, RUN Nº 13.922.014-5, Ingeniero Civil Industrial, al cargo de Subsecretario de Obras Públicas.
+2. Establécese, que el funcionario antes mencionado no se encuentra sometido a sumario administrativo, ni tiene cargos pendientes.
+3. Comuníquese, el presente decreto al interesado, al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas del Ministerio de Obras Públicas, a la Subdivisión de Planificación y Gestión Financiera, al Departamento de Personas, y a la Unidad Jurídica, todas de la Subsecretaría de Obras Públicas y demás Unidades que correspondan.
