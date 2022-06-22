@@ -1,6 +1,6 @@
 # Resolución 50 AFECTA de 2015, Ministerio de Economía, Fomento y Turismo: EJECUTA PARCIALMENTE ACUERDO DE CONSEJO Nº 2.868, DE 2015, QUE MODIFICA ACUERDO DE CONSEJO Nº 2.550, DE 2009, REFERIDO AL "FONDO DE INNOVACIÓN TECNOLÓGICA DE LA REGIÓN DEL BÍO-BÍO" O "COMITÉ INNOVA BÍO-BÍO" Y CREA COMITÉS DE DESARROLLO PRODUCTIVO REGIONAL; Y APRUEBA TEXTO DEL REGLAMENTO DEL "COMITÉ DE DESARROLLO PRODUCTIVO REGIONAL DEL BÍO BÍO"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1078490&idVersion=2019-07-02>
-- Date: 2019-07-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de julio de 2019 (2019-07-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1078490&idVersion=2022-06-22>
+- Date: 2022-06-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de junio de 2022 (2022-06-22))
 - Text layer: html
 - Units: 16
