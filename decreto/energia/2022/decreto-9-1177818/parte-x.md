@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de junio de 2022, la renuncia no voluntaria de don Jaime Gabriel Jesús Salas Kurte, cédula nacional de identidad N° 8.336.189-1, al cargo de Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear.
