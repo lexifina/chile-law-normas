@@ -1,0 +1,1 @@
+1º Dispóngase la suspensión de las clases de todos los establecimientos de educación parvularia, básica y media de la Región de Tarapacá, desde el día 30 de junio hasta el día 6 de julio del año en curso.
