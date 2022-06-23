@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de abril de 2022, la renuncia no voluntaria de José Venegas Maluenda, cédula nacional de identidad Nº 7.893.919-2, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía.
