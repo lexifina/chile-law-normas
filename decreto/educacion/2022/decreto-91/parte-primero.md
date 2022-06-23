@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia no voluntaria presentada por doña Adriana Amelia Gaete Somarriva, RUT Nº 7.018.718-3, al cargo de Vicepresidenta Ejecutiva de la Junta Nacional de Jardines Infantiles, a contar del día 12 de abril de 2022.
