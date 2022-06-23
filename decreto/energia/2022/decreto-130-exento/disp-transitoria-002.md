@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Las empresas tendrán un plazo de 60 días, desde la publicación del presente decreto en el Diario Oficial, para remitir a las respectivas superintendencias la información necesaria para dar cumplimiento de lo dispuesto en el inciso tercero artículo 10° del presente acto.
