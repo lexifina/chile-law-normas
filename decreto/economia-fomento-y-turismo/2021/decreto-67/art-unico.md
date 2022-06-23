@@ -1,0 +1,4 @@
+Artículo único: Nómbrase, a contar del 9 de septiembre de 2021, a don Gustavo Guillermo La Micela Martínez, RUN N° 18.743.010-0, de profesión Ingeniero Comercial, con mención en Administración, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de la Araucanía, grado 5° de la EUS, de la planta de directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Déjese constancia que, por razones de buen servicio, el Sr. Gustavo Guillermo La Micela Martínez asumió sus funciones en la fecha indicada.
+Que, tendrá derecho a percibir Asignación Profesional según el artículo 19° de la ley N°19.185, por su título de Ingeniero Comercial con mención en Administración.
+Impútese el gasto que demande el presente decreto al Subtítulo 21, ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2021, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
