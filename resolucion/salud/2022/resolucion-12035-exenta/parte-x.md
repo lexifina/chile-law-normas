@@ -1,0 +1,4 @@
+I.- Modifíquese el numeral II de la resolución Nº 12.032/2022 de fecha 18 de junio de 2022 , en el sentido de aplicar la medida sanitaria de suspensión de las clases de todos los establecimientos de educación parvularia, básica y media de la Región de Los Lagos, desde el 30 de junio y hasta el 6 de julio del año en curso a la Provincia de Chiloé.
+II.- Téngase presente que en todo lo demás, se mantiene vigente la resolución Nº 12.032/2022 de fecha 18 de junio de 2022, que no haya sido modificada expresamente por la presente resolución.
+III.- Publíquese la presente resolución en la página web de esta Autoridad Sanitaria Regional: https://seremi10.redsalud.gob.cl/
+IV.- Publíquese la presente resolución en el Diario Oficial, conjuntamente con la resolución Nº 12.032/2022 de fecha 18 de junio de 2022, de conformidad a lo dispuesto en el artículo 45 de la ley 19.880.
