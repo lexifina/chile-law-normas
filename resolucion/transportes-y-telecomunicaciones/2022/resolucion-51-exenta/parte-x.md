@@ -1,0 +1,4 @@
+1. Autorícese, al servicio de taxi colectivo urbano de Chillán, Sociedad Comercial Transportes Colectivo Isabel Riquelme Limitada, Línea N° 40, Folio N° 122, para que pueda variar su trazado, siempre y cuando el vehículo haya completado su capacidad y ningún pasajero se oponga, utilizando las siguientes calles como alternativa:
+- IDA: Recorrido habitual - Paula Jaraquemada - Baquedano - O'Higgins - Recorrido Habitual - Libertad - Francisco Ramírez - Mario Vergara - 11 Oriente - Av. España - O'Brien - Av. Inglaterra - Los Puelches - Alonso de Ercilla -Recorrido Habitual.
+- REGRESO: Recorrido habitual - Alonso de Ercilla - Los Puelches - Av. Inglaterra - O'Brien - Av. España - 11 Oriente - Mario Vergara - Francisco Ramírez - Av. Coihueco - Diego Portales - Bulnes - Recorrido Habitual - Av. O'Higgins - Baquedano - Paula Jaraquemada - Recorrido Habitual.
+2. La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
