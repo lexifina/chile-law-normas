@@ -1,0 +1,1 @@
+Tercero: Doña Adriana Amelia Gaete Somarriva, tendrá derecho a percibir los beneficios que le correspondan de conformidad al Estatuto Administrativo. Asimismo, tendrá derecho a un 75% de asignación de Alta Dirección Pública.
