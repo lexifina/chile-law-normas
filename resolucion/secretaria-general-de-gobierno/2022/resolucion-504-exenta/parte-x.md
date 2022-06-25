@@ -1,0 +1,2 @@
+1.- Confírmese, mediante la presente resolución, la proclamación de los representantes de las organizaciones de interés público electos para el Consejo Nacional y los Consejos Regionales, según la individualización que a continuación se detalla:
+2.- Déjese constancia que los candidatos proclamados y electos asumirán sus funciones de inmediato, sin esperar la total tramitación del presente acto administrativo.
