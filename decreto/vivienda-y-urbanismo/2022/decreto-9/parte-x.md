@@ -1,0 +1,1 @@
+Acéptase a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Guillermo Ismael Rolando Vicente, cédula nacional de identidad N° 10.691.187-8, al cargo de Subsecretario de Vivienda y Urbanismo.
