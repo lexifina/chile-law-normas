@@ -1,6 +1,6 @@
 # Resolución 3751 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL LLAMADO EN CONDICIONES ESPECIALES 2018 Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN METROPOLITANA, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO SEGUNDO DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDA SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1127588&idVersion=2021-05-17>
-- Date: 2021-05-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de mayo de 2021 (2021-05-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1127588&idVersion=2022-06-28>
+- Date: 2022-06-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de junio de 2022 (2022-06-28))
 - Text layer: html
 - Units: full text (no article headings found)
