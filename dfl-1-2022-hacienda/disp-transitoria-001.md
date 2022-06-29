@@ -1,0 +1,1 @@
+Artículo primero.- Los cargos del artículo 1º del presente decreto con fuerza de ley, que serán provistos mediante el proceso de encasillamiento del personal establecido en el artículo cuarto transitorio de la ley Nº 21.327, serán los siguientes:
