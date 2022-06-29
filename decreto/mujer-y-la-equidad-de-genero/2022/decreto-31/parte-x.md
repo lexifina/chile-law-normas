@@ -1,0 +1,2 @@
+1° Nómbrase, a contar del día 11 de marzo de 2022, como Subsecretaria de la Mujer y la Equidad de Género a doña Luz Pascuala Vidal Huiriqueo, cédula de identidad Nº 12.711.058-1, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2° Impútese el gasto que irrogue el presente decreto al subtítulo 21, ítem 01, asignación 001, del presupuesto del Ministerio de la Mujer y la Equidad de Género.
