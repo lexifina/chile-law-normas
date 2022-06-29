@@ -1,0 +1,1 @@
+Artículo noveno.- Los requisitos para el desempeño de los cargos establecidos en este decreto con fuerza de ley no serán exigibles respecto de los funcionarios titulares y a contrata en los términos del literal e) del numeral 6 del artículo tercero transitorio de la ley Nº 21.327.
