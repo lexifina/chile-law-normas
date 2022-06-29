@@ -1,0 +1,10 @@
+ESTABLECE LAS BASES DE LA POLÍTICA FISCAL DE ACUERDO A LO DISPUESTO EN EL ARTÍCULO 1° DE LA LEY N° 20.128, SOBRE RESPONSABILIDAD FISCAL
+Núm. 755.- Santiago, 24 de mayo de 2022.
+Vistos:
+El artículo 32 N°6 de la Constitución Política de la República; en el artículo 1° de la ley N° 20.128 , sobre Responsabilidad Fiscal; en el decreto N° 71, de 2022, del Ministerio del Interior y Seguridad Pública, que nombra Ministros y Ministras de Estado en las carteras que indica; y la resolución N° 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
+Considerando:
+1°.- Que la política fiscal de la presente administración presidencial tendrá por objeto contribuir en el corto plazo a prestar apoyo a quienes han quedado rezagados de la recuperación luego de la crisis sanitaria y económica provocada por pandemia del Covid-19, como las mujeres, las Pymes y algunos sectores económicos; a la implementación de reformas que permitan un desarrollo económico más inclusivo, con enfoque de género y respetuoso con la naturaleza y las comunidades; a la ampliación de derechos sociales; asegurando, al mismo tiempo, que las finanzas públicas retomen una trayectoria de consolidación;
+2°.- Que la política fiscal guiará la acción del Estado sobre bases financieras sólidas y sostenibles, que buscarán atenuar las fluctuaciones cíclicas del producto y del empleo, con un crecimiento responsable y sostenible del gasto fiscal;
+3°.- Que, para estos efectos, la política fiscal estará basada en un análisis de sostenibilidad fiscal de la Deuda Bruta del Gobierno Central en el mediano plazo, y se incorporará explícitamente, como fundamento de la regla de Balance Estructural, un ancla de nivel prudente de deuda en el mediano plazo; y
+4°.- Que, de acuerdo a lo dispuesto en el artículo 1° de la ley N° 20.128, sobre responsabilidad fiscal, el Presidente de la República debe establecer las bases de la política fiscal que se aplicará durante su administración, incluyendo un pronunciamiento explícito acerca de las implicancias y efectos que tendrá dicha política sobre el Balance Estructural del Gobierno Central;
+Decreto:
