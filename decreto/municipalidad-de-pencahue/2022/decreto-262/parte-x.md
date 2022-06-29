@@ -1,0 +1,3 @@
+1.- Apruébese la aplicación de la rebaja de la tasa de cálculo del cinco por mil al dos coma cinco por mil del capital propio de cada contribuyente, a las Patentes de Sociedades de Inversión con domicilio en sector denominado el Morro, hasta el sector de Curtiduría, Km 14 al 16 Ruta K-660, según plano que se adjunta, la que no podrá ser inferior a una Unidad Tributaria Mensual ni superior a cuatro mil Unidades Tributarias Mensuales, a contar del 1° de enero de 2023.
+2.- Establézcase que en el resto de la comuna de Pencahue se mantiene inalterable la tasa del cinco por mil del capital propio vigente.
+3.- Publíquese el presente decreto alcaldicio en el Diario Oficial, de acuerdo a lo ordenado en el inciso sexto del artículo 24 del decreto ley N° 3.063, de 1979.
