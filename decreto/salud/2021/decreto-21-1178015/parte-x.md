@@ -1,0 +1,4 @@
+1°. Renuévase el nombramiento a D. Fernando Antonio Betanzo Vallejos, RUN 7.335.462-5 en el cargo de Director del Servicio de Salud Metropolitano Sur Oriente, grado 2º EUS, 100% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años a contar del 10 de julio de 2021.
+2°. Déjase constancia que esta renovación corresponde a la primera respecto del nombramiento original contenido en el decreto supremo Nº53 del 12 de julio de 2018.
+3°. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4°. Impútese el gasto que demande el presente decreto al Subtítulo 21, gastos en personal, del presupuesto del Servicio de Salud Metropolitano Sur Oriente.
