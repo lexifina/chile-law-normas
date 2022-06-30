@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase el estado de excepción constitucional de emergencia, declarado mediante decreto supremo N° 189, de 2022, del Ministerio del Interior y Seguridad Pública , por un plazo adicional de 15 días, a contar del vencimiento del período previsto en el decreto supremo N° 214, de 2022, del Ministerio del Interior y Seguridad Pública .
