@@ -1,4 +1,4 @@
-1.- Autorízase a la entidad denominada "Sociedad de Asistencia y Capacitación" para realizar una colecta pública en todo el territorio nacional, los días 2, 3 y 4 de septiembre del año 2022.
+1.- Autorízase a la entidad denominada "Sociedad de Asistencia y Capacitación" para realizar una colecta pública en todo el territorio nacional, los días 9, 10 y 11 de septiembre del año 2022.
 2.- La colecta deberá efectuarse dando estricto cumplimiento a la normativa sanitaria vigente, según lo dispuesto por la autoridad al momento de efectuarse la colecta.
 3.- Las utilidades que se generen producto de esta colecta, serán destinadas a financiar parte de la infraestructura, mantención y equipamiento de los programas sociales y educacionales que dicha Institución mantiene a nivel nacional.
 4.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por el Intendente o Gobernador respectivo o las personas que se designen en su representación.
