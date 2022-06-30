@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de San Javier, Región del Maule, señal distintiva XQK-142, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era Asociación Gremial San Javier, Cultura y Vino, RUT Nº 65.055.833-2.
