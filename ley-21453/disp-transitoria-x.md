@@ -1,0 +1,1 @@
+Artículo transitorio.- La obligación de informar a que se refiere el numeral 2 del artículo único de esta ley se aplicará respecto de los montos identificados a partir del tercer mes siguiente a la fecha de la publicación de la ley en el Diario Oficial.".
