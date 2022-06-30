@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del día 7 de marzo de 2022, la renuncia voluntaria presentada por don Ronie Fernando Navarrete Tapia, RUT Nº 13.252.036-4, Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Antofagasta, de planta directivo, grado 5º de la EUS.
