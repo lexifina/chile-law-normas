@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese el decreto exento Nº 3.611, de 2021, del Ministerio del Interior y Seguridad Pública , en el sentido de cambiar la fecha de realización de la colecta pública para los días 9, 10 y 11 de septiembre del año 2022.
