@@ -1,0 +1,1 @@
+Artículo segundo: Déjese constancia que la persona anteriormente individualizada no presenta cargos pecuniarios pendientes al momento de su renuncia, ni se encuentra sometida a sumario administrativo o investigación sumaria en trámite, según consta en certificado adjunto emitido por la Subsecretaría de Economía y Empresas de Menor Tamaño.
