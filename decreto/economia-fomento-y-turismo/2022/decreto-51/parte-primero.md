@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 20 de abril de 2022, la renuncia voluntaria presentada por doña Natalia Easton Cortesi, RUN 16.531.621-5, al cargo de Secretaria Regional Ministerial de Economía, Fomento y Turismo de la Región de Magallanes y la Antártica Chilena, grado 5° EUS, de la Planta de Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
