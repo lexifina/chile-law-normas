@@ -1,1 +1,0 @@
-Artículo segundo transitorio. El primer año de implementación de este decreto, el calendario de funcionamiento al que se refiere el artículo 27 será publicado dentro del plazo de 30 días hábiles contados desde publicado este decreto.
