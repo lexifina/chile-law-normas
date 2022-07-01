@@ -1,0 +1,1 @@
+Artículo tercero transitorio. Las personas que, antes de la entrada en vigencia de este decreto, integrarán los Comité al que se refiere el artículo 19, se mantendrán en sus funciones por el periodo remanente desde la publicación del Decreto Exento N° 145, del Ministerio de Hacienda, sin solución de continuidad, rigiéndose en todo lo demás por las normas de este decreto.
