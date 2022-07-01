@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Para el procedimiento de cálculo del BE de 2022 en base al artículo 3, se mantendrá el PIB Tendencial recalculado publicado en el Informe de Finanzas Públicas definitivo del primer trimestre de 2022.
