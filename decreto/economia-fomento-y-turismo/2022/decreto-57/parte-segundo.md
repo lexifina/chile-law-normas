@@ -1,0 +1,1 @@
+Artículo segundo: Déjese constancia que la persona anteriormente individualizada no presenta cargos pecuniarios pendientes con el Servicio al momento de su renuncia, ni se encuentra sometido a sumario administrativo o investigación sumaria en trámite, según consta en certificado adjunto emitido por el Servicio Nacional de Pesca y Acuicultura.
