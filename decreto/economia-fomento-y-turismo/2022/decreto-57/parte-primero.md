@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 1 de mayo de 2022, la renuncia voluntaria presentada por don Claudio Andrés Felipe Báez Beltrán, cédula de identidad N° 12.881.386-1, al cargo de Director Nacional del Servicio Nacional de Pesca y Acuicultura.
