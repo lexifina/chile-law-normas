@@ -1,0 +1,6 @@
+I.- Ordénese la restitución inmediata del bien nacional de uso público consistente en calle Dolores entre las intersecciones con calle Comercio y calle Kerima.
+II.- Requiérase administrativamente a todo ocupante ilegal del inmueble fiscal en comento, a través de la publicación del presente acto administrativo en el Diario Oficial, conforme al artículo 48 letra b) de la ley número 19.880, considerando que se ignora el número de personas a quienes afectará esta disposición.
+III.- Dispóngase que todos quienes se encuentren en calidad de ocupantes ilegales en el referido inmueble fiscal, deberán hacer abandono del mismo en un plazo no superior a 5 días corridos de efectuada la publicación de la presente resolución exenta, por carecer de derecho alguno para ocupar el inmueble.
+IV.- Déjese establecido que en caso de no cumplir con lo ordenado en el resuelvo anterior, se actuará debida y seguidamente al vencimiento del plazo otorgado, con el auxilio de la fuerza pública si fuere necesario y/o hubiere oposición de los actuales ocupantes.
+V.- Ofíciese, a este respecto a Carabineros de Chile, Prefectura de Pozo Almonte, para que proceda a cumplir forzadamente, en su caso, con el desalojo requerido, si hubiere lugar.
+VI.- Déjese establecido que, contra la presente resolución, proceden los recursos establecidos en la ley.
