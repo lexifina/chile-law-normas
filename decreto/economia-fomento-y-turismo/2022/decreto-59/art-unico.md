@@ -1,0 +1,1 @@
+Artículo único: Acéptese, a contar del 1 de junio de 2022, la renuncia voluntaria de doña Andrea Verónica Wolleter Eyheramendy, cédula nacional de identidad N° 12.660.238-3, en el cargo de Directora Nacional del Servicio Nacional de Turismo, plaza afecta al Sistema de Alta Dirección Pública.
