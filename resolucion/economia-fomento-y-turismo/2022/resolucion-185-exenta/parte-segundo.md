@@ -1,0 +1,1 @@
+Artículo segundo: Las Tasas informadas en el artículo primero del presente acto administrativo, se abonarán a la Oficina Internacional en francos suizos, en la forma especificada en las Instrucciones Administrativas de OMPI, conforme el Reglamento del Protocolo de Madrid, según el siguiente cuadro.
