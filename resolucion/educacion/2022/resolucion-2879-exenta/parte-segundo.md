@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que el tramo de desarrollo profesional docente asignado por este acto surtirá todos sus efectos legales a partir del mes de julio de 2022, en virtud de lo dispuesto en el artículo 19 Q del Estatuto Docente.
