@@ -1,0 +1,1 @@
+Artículo primero: Infórmase el importe de la tasa individual declarada por el Estado de Chile conforme a lo establecido en el artículo 8.7) a) del Protocolo de Madrid, formulada en el Instrumento de Adhesión, depositado en la OMPI el 4 de abril de 2022:
