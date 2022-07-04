@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta N° 399 (V. y U.) de 2022 , en el sentido de reemplazar en su resuelvo 1, la frase "los días 05 de mayo, 25 de agosto y 15 de diciembre" por "los días 05 de mayo, 02 de julio, 25 de agosto, 27 de octubre y 15 de diciembre".
+2. Modifícase la resolución exenta N° 403 (V. y U.) de 2022 , en el sentido de reemplazar en su resuelvo 1, la frase "los días 05 de mayo, 25 de agosto y 15 de diciembre" por "los días 05 de mayo, 02 de julio, 25 de agosto, 27 de octubre y 15 de diciembre".
+3. Modifícase la resolución exenta N° 412 (V. y U.) de 2022 , en el sentido de reemplazar en su resuelvo 1, la frase "los días 05 de mayo, 25 de agosto y 15 de diciembre" por "los días 05 de mayo, 2 de julio, 25 de agosto, 27 de octubre y 15 de diciembre".
+4. Establécese que las resoluciones exentas N°s. 399, 403 y 412 (V. y U.), de 2022, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
