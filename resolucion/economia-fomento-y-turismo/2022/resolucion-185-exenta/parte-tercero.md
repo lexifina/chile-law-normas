@@ -1,0 +1,1 @@
+Artículo tercero: La presente resolución comenzará a regir el 4 de julio de 2022, esto es, conjuntamente con el inicio de la vigencia del Protocolo concerniente al Arreglo de Madrid en Chile, sin perjuicio de su publicación en el Diario Oficial.
