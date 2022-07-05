@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 22 de noviembre del presente, como Delegado Presidencial Provincial de la Provincia de Isla de Pascua, grado 3 EUR, en el Escalafón del Servicio de Gobierno Interior, a don Mai Héctor Teao Osorio, cédula nacional de identidad Nº 13.754.654-K, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- La autoridad percibirá la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
