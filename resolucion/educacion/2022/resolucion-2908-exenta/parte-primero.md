@@ -1,0 +1,2 @@
+Artículo primero: Modifíquese el artículo único de la resolución exenta Nº 1.649, de 2022 , de la Subsecretaría de Educación Superior, incorporando el siguiente inciso final:
+"Para la aplicación regular de la prueba de admisión universitaria, en el caso que el o la postulante inscriba conjuntamente la Prueba de Competencia Matemática 1 y la Prueba de Competencia Matemática 2, el arancel de inscripción de esta última prueba será gratuito".
