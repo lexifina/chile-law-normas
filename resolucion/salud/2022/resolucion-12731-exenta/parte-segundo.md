@@ -1,0 +1,1 @@
+Segundo: Desígnase al Hospital "Dr. Ernesto Torres Galdames" ubicado en Avenida Héroes de La Concepción Nº 502, Iquique, como Hospital de Referencia, ello con el objeto de que las personas confirmadas por virus de la viruela del mono o viruela símica realicen su aislamiento dispuesto en el número precedente.
