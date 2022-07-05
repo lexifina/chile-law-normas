@@ -1,0 +1,1 @@
+Tercero: Dispóngase que el establecimiento designado como Hospital de Referencia deberá cumplir lo establecido en las orientaciones técnicas contenidas en el Protocolo de Vigilancia Epidemiológica de casos de la viruela del mono o viruela símica, contenidas en ordinario B51 Nº 2410 de Subsecretario de Salud Pública.
