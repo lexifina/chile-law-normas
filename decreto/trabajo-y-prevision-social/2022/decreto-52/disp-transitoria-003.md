@@ -1,0 +1,2 @@
+Artículo tercero.- A partir del 1 de agosto de 2022, el Instituto de Previsión Social evaluará por segunda vez las solicitudes de Pensión Garantizada Universal que, en los seis meses previos a esa fecha, haya rechazado por no reunir los requisitos a que se refiere la letra a) del inciso segundo del artículo segundo transitorio de la ley N° 21.419, sin necesidad de nueva solicitud del peticionario.
+Con todo, para efectos del devengamiento del beneficio, las referidas solicitudes se entenderán presentadas el 1 de agosto de 2022.
