@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y en su oportunidad, archívese.- José Miguel Carvajal Gallardo, Gobernador Regional de Tarapacá, Presidente Consejo Regional de Tarapacá.- Osvaldo Ardiles Álvarez, Asesor Jurídico, Gobierno Regional de Tarapacá.
