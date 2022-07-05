@@ -1,0 +1,1 @@
+2.- Apruébese el Plan Regulador Intercomunal Costero Región de Tarapacá, comunas de Iquique, Alto Hospicio y Huara y su plano síntesis de riesgo, de la Secretaria Regional Ministerial de Vivienda y Urbanismo Región de Tarapacá, de 2013.
