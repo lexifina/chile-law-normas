@@ -1,0 +1,6 @@
+1. Regularícese, la suspensión de las operaciones de la Unidad de Crédito de Quilpué, el día viernes 10 de junio de 2022, por razones de medidas sanitarias por protocolo Covid-19.
+2. Regularícese, la suspensión de las operaciones de las Unidades de Crédito de Valparaíso y Viña del Mar, los días 9 y 10 de junio de 2022, por razones de medidas sanitarias por protocolo Covid-19.
+3. Suspéndase, asimismo, el devengo de intereses respecto a la Unidad de Crédito de Quilpué desde el viernes 10 de junio al domingo 12 de junio, ambos de 2022 y de las Unidades de Crédito de Valparaíso y Viña del Mar, desde el día jueves 9 de junio al domingo 12 de junio, ambos de 2022, respecto a los créditos garantizados con especies que se encuentren vigentes a la fecha de suspensión de actividades en la Unidades de Quilpué, Valparaíso y Viña del Mar.
+4. Suspéndase, la expiración del derecho de cobro de excedentes dentro del periodo de suspensión de actividad de las Unidades de Crédito de Quilpué, Valparaíso y Viña del Mar.
+5. Aplíquese en forma retroactiva, lo resuelto anteriormente conforme a la norma del artículo 52 de la Ley 19.880 sobre Procedimiento Administrativo.
+6. Publíquese la presente resolución en el Diario Oficial de conformidad a lo dispuesto en la letra b) del artículo 48 de la ley Nº 19.880.
