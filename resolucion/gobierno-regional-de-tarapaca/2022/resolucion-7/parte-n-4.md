@@ -1,0 +1,1 @@
+4.- Llévese a efecto, Plan Regulador Intercomunal Costero Región de Tarapacá, comuna de Iquique, Alto Hospicio y Huara, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Tarapacá.
