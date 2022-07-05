@@ -1,0 +1,1 @@
+Anótese, archívese y publíquese en la página web del Ministerio de Educación y en el Diario Oficial con cargo al Ministerio de Educación.- Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
