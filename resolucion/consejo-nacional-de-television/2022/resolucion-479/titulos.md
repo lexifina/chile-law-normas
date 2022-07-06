@@ -1,0 +1,1 @@
+PRIMERO: Cúmplase el acuerdo de la sesión extraordinaria del Consejo Nacional de Televisión de fecha 23 de junio de 2022, que aprobó las "Normas para la Franja Televisiva del Plebiscito de Salida", y cuyo tenor literal es el siguiente: NORMAS PARA LA FRANJA TELEVISIVA DEL PLEBISCITO DE SALIDA
