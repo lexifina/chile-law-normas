@@ -1,0 +1,1 @@
+Tercero: Déjase sin efecto, a partir de la fecha de total tramitación del presente acto administrativo, la resolución exenta Nº 1040 de 2016, que Aprueba el Manual de Procedimientos de la Ficha Básica de Emergencia.
