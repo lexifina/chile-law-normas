@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- GABRIEL BORIC FONT, Presidente de la República.- Maya Fernández Allende, Ministra de Defensa Nacional.- Izkia Siches Pastén, Ministra del Interior y Seguridad Pública.
+Lo que se transcribe para su conocimiento.- Galo Eidelstein Silber, Subsecretario para las Fuerzas Armadas.
