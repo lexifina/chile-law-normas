@@ -1,0 +1,4 @@
+1º Autorízase, en la comuna de Villa Alemana, como experiencia de prueba, las siguientes demarcaciones en las intersecciones indicadas:
+a) Demarcaciones del Proyecto: calle Santiago con calle Condell; calle Santiago con calle La Torre; calle Santiago con calle Blanco; calle Santiago con calle Prat y calle Santiago con calle Patricio Lynch.
+b) Pictogramas a implementar:
+2º Dentro de un plazo no superior a seis meses, contados desde la fecha de recepción de las obras de señalización, el Director de Tránsito y Transporte Público de la Municipalidad de Villa Alemana deberá informar a la Subsecretaría de Transportes los resultados y conclusiones del proyecto piloto autorizado mediante la presente resolución, cuya metodología de evaluación será acordada con la División de Normas y Operaciones de la Subsecretaría de Transportes.
