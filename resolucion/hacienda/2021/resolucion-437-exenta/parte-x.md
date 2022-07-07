@@ -1,4 +1,0 @@
-1. Modifícase la resolución exenta N° 116, de 15 de abril de 2021, del Ministerio de Hacienda , que Designa nuevo representante titular y suplente en el Consejo Directivo del "Comité Innova Chile" de la Corporación de Fomento de la Producción, reemplazando el resuelvo N° 2, por el siguiente nuevo:
-"2. Desígnase al Sr. Álvaro José Cordero Brummer, cédula nacional de identidad N° 18.935.675-7, en calidad de representante suplente del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile.".
-2. Determínase que, por razones impostergables de buen servicio, el Sr. Cordero Brummer, asumirá sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
-3. Establézcase, que en todo lo no modificado sigue plenamente vigente la resolución exenta N° 116, de 15 de abril de 2021, del Ministerio de Hacienda.
