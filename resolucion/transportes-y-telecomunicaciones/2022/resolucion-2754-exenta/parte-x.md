@@ -1,0 +1,3 @@
+1° Modifíquese la resolución exenta Nº 1.079, de 2022, del Ministerio de Transportes y Telecomunicaciones , en el sentido de incorporar en los literales b), c) y d) a continuación de la última tabla de cada literal, el siguiente texto:
+"BE = Bus eléctrico, corresponde al incentivo adicional que se otorga si el vehículo entrante es eléctrico, según lo señalado en la letra l) del artículo 3 del decreto supremo Nº 44, de 2011, del Ministerio de Transportes y Telecomunicaciones, el cual corresponderá a un monto único de: $23.740.000.-".
+2° Déjase establecido que la resolución exenta Nº 1.079, de 28 de febrero de 2022, del Ministerio de Transportes y Telecomunicaciones, mantiene plena vigencia en todo lo que no ha sido modificado por el presente acto administrativo.
