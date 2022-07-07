@@ -1,0 +1,22 @@
+Artículo tercero: Señálanse los precios de energía y potencia obtenidos en la licitación de suministro a que se refieren los artículos 131° y siguientes de la ley, efectuada con anterioridad al período de vigencia del presente decreto, de acuerdo a lo dispuesto en el artículo 156° de la ley.
+1. Precios de nudo de largo plazo
+1.1. Precios de energía de largo plazo
+A continuación, se detallan los precios de energía de largo plazo (PNELP) obtenidos en la Licitación de Suministro 2021/01, adjudicada con fecha 7 de septiembre de 2021.
+1.1.1. Bloque de Suministro N° 1
+La adjudicación para el bloque de suministro N° 1, compuesto por los bloques de suministro horario N° 1-A, N° 1-B y N° 1-C, vigentes desde el 1 de enero de 2026 hasta el 31 de diciembre de 2040, se presenta a continuación para cada empresa adjudicataria:
+El Bloque de Suministro Horario N° 1-A abastece únicamente los consumos que durante los períodos horarios comprendidos entre las 00:00 hrs. y las 07:59 hrs. y entre las 23:00 hrs. y 23:59 hrs., realicen las empresas concesionarias de servicio público de distribución Compañía General de Electricidad S.A., Enel Distribución Chile S.A., Chilquinta Energía S.A., Compañía Eléctrica Osorno S.A., Compañía Eléctrica del Litoral S.A., Empresa Eléctrica de Casablanca S.A., Empresa Eléctrica de la Frontera S.A., Empresa Eléctrica Puente Alto S.A., Energía de Casablanca S.A., Luzlinares S.A., Luzparral S.A., Sociedad Austral de Electricidad S.A., Compañía Distribuidora de Energía Eléctrica CODINER S.A. (continuadora legal de Compañía Distribuidora de Energía Eléctrica CODINER Ltda.), Sociedad de Ingeniería Eléctrica Mataquito Ltda. y las Cooperativas Eléctricas: Cooperativa Eléctrica Curicó Ltda., Cooperativa de Consumo de Energía Eléctrica de Chillán Ltda., Cooperativa Eléctrica Los Ángeles Ltda., Cooperativa Eléctrica Paillaco Ltda., Cooperativa Regional Eléctrica Llanquihue Ltda., Cooperativa Rural Eléctrica Río Bueno Ltda., Sociedad Cooperativa de Consumo de Energía Eléctrica Charrúa Ltda., en adelante las Licitantes.
+El Bloque de Suministro Horario N° 1-B abastece únicamente los consumos que realicen las Licitantes durante el período horario comprendido entre las 08:00 hrs. y las 17:59 hrs.
+El Bloque de Suministro Horario N° 1-C abastece únicamente los consumos que realicen las Licitantes durante el período horario comprendido entre las 18.00 hrs. y las 22:59 hrs.
+Cabe señalar que, las ofertas adjudicadas a OPDE Chile SpA, Parque Eólico San Andrés SpA y Sonnedix PPA Holding SpA, corresponden a ofertas con restricción por igual número de sub-bloques en cada Bloque de Suministro Horario, por lo que la adjudicación resultante se considera como un solo bloque de suministro en modalidad de 24 horas para cada adjudicatario, de conformidad a lo dispuesto en las bases a que se sujetó el proceso de licitación.
+1.2. Precios de potencia de largo plazo
+El precio de potencia de largo plazo (PNPLP) en el punto de oferta del proceso, correspondiente a la barra Polpaico 220 kV, es igual a 7,7767 US$/kW/mes.
+2. Fórmulas de indexación de precios de nudo de largo plazo
+Las fórmulas de indexación aplicables a los precios de nudo de largo plazo son las siguientes:
+2.1. Fórmulas de indexación para el precio nudo de energía de largo plazo
+La fórmula de indexación aplicable a todos los precios de energía adjudicados correspondientes a los bloques de suministro horario N° 1-A, N° 1-B y N° 1-C es la siguiente:
+2.2. Fórmulas de indexación para el precio nudo de potencia de largo plazo
+La fórmula de indexación aplicable a los precios de potencia correspondientes a los bloques de suministro horarios N° 1-A, N° 1-B y N° 1-C es la siguiente:
+2.3. Definiciones de índices
+La definición de los índices contenidos en las fórmulas anteriores es la siguiente:
+2.4. Valores base de indexadores de precios de nudo de largo plazo
+Los valores base aplicables a las fórmulas de indexación del precio de nudo de energía de largo plazo y del precio de nudo de potencia de largo plazo son los siguientes:
