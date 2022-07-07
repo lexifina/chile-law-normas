@@ -1,0 +1,9 @@
+DESIGNA REPRESENTANTE TITULAR Y SUPLENTE EN EL CONSEJO DIRECTIVO DEL "COMITÉ INNOVA CHILE" DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN Y DEJA SIN EFECTO RESOLUCIONES EXENTAS QUE INDICA
+Núm. 417 exenta.- Santiago, 15 de junio de 2022.
+Vistos:
+Lo dispuesto en el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que Fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el decreto supremo N° 31, de 2021, del Ministerio del Interior y Seguridad Pública; la resolución N° 71, de 18 de junio de 2019, de la Corporación de Fomento de la Producción, que Aprueba normas por las que deberá regirse el "Comité Innova Chile"; las resoluciones exentas N°s. 116, de 15 de abril y 437, de 13 de octubre, ambas de 2021 y del Ministerio de Hacienda; y la resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el artículo 3° de la resolución N° 71, de 2019, de la Corporación de Fomento de la Producción, establece que el "Comité Innova Chile" estará dirigido por un Consejo Directivo, y en su letra e) dispone que será integrado por: "Un/a representante del Ministerio de Hacienda, designado/a por el Ministro de Hacienda". Asimismo, dispone, el inciso tercero de dicho artículo que, en caso de ausencia o impedimento de los Consejeros, ese representante será reemplazado por la persona que se designe al efecto en calidad de suplente.
+2. Que, mediante resoluciones exentas N°s. 116 y 437, ambas de 2021 y del Ministerio de Hacienda, se designó un representante titular y uno suplente del Ministerio de Hacienda, respectivamente, en el Consejo Directivo del Comité Innova Chile.
+3. Que, resulta necesario actualizar a quienes representarán al Ministerio de Hacienda, en el referido Consejo Directivo del Comité Innova Chile, de la Corporación de Fomento de la Producción.
+Resuelvo:
