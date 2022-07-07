@@ -1,0 +1,4 @@
+1. Desígnase a la Sra. Heidi Emma Berner Herrera, cédula nacional de identidad N° 10.557.740-0, en calidad de representante titular del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile, a contar de la fecha de la presente resolución exenta.
+2. Desígnase al Sr. Roman Yosif Capdeville, cédula nacional de identidad N° 16.606.347-7, en calidad de representante suplente del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile, a contar de la fecha de la presente resolución exenta.
+3. Determínase que, por razones impostergables de buen servicio, las personas señaladas en los resuelvos N°s. 1 y 2 precedentes, asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
+4. Déjanse sin efecto las resoluciones exentas N°s. 116 de 15 de abril y 437, de 13 de octubre , ambas de 2021 y del Ministerio de Hacienda.
