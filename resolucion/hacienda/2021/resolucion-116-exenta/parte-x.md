@@ -1,4 +1,0 @@
-1. Desígnase al Sr. Tomás Alejandro de la Maza Bengoa, cédula nacional de identidad Nº 17.537.996-7, en calidad de representante titular del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile, a contar de la fecha de la presente resolución exenta.
-2. Desígnase al Sr. Álvaro José Cordero Brummer, cédula nacional de identidad N° 18.935.675-7, en calidad de representante suplente del Ministerio de Hacienda, en el Consejo Directivo del Comité Innova Chile.
-3. Determínase que, por razones impostergables de buen servicio, los funcionarios señalados en los resuelvos Nos 1 y 2 precedentes, asumirán sus funciones a contar de la fecha del presente acto administrativo, sin esperar su total tramitación.
-4. Déjanse sin efecto las resoluciones exentas Nos 12, de 30 de julio de 2018; 102, de 15 de abril de 2020, y 180, de 9 de julio de 2020, todas del Ministerio de Hacienda.
