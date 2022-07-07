@@ -1,0 +1,3 @@
+Declárese situación de emergencia agrícola en la Región de Los Ríos, por los efectos de daño productivo derivados del déficit hídrico producido durante el año 2022 y la afectación productiva descrita en los considerandos precedentes:
+1. Determínese que las ayudas que tengan lugar en el marco de la presente resolución serán otorgadas y estarán destinadas a productores forestales, agrícolas, apícolas y ganaderos de la región anteriormente indicada, acorde a los procedimientos y/o lineamientos que disponga la autoridad competente.
+2. Remítase una copia de la presente resolución a la Dirección de Presupuestos.
