@@ -1,0 +1,9 @@
+ACEPTA RENUNCIA NO VOLUNTARIA AL CARGO DE DIRECTOR NACIONAL DE OBRAS HIDRÁULICAS DEL MINISTERIO DE OBRAS PÚBLICAS, A PERSONA QUE SE INDICA
+Núm. 96.- Santiago, 26 de abril de 2022.
+Visto:
+La facultad prevista en el artículo 32 Nº 10 de la Constitución Política de la República; lo dispuesto en el DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo señalado en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; la ley Nº 19.882, que regula nueva política de personal a los funcionarios públicos que indica; la resolución Nº 6, de 2019, de la Contraloría General de la República.
+Considerando:
+Que, el señor Claudio Hernán Darrigrandi Navarro, fue nombrado mediante decreto supremo MOP Nº 149, de fecha 26 de noviembre de 2018 , en el cargo de Director Nacional de Obras Hidráulicas, Jefe Superior de Servicio, cargo de exclusiva confianza para efectos de su remoción, grado 1º C de la EUS, con residencia en Santiago. Este nombramiento fue renovado, mediante decreto supremo MOP Nº 228, de fecha 17 de noviembre de 2021, actualmente en trámite.
+Que, por instrucciones del Sr. Presidente de la República, el Sr. Ministro de Obras Públicas, solicitó al Sr. Darrigrandi Navarro, su renuncia no voluntaria, al cargo de Director Nacional de Obras Hidráulicas, de conformidad a lo preceptuado en el artículo 148 del Estatuto Administrativo.
+Que, el señor Claudio Hernán Darrigrandi Navarro, mediante carta recepcionada con fecha 30 de marzo del presente, ha presentado su renuncia no voluntaria al cargo de Director Nacional de Obras Hidráulicas.
+Decreto:
