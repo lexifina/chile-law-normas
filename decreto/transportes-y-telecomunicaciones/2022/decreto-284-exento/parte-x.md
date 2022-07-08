@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión comunitaria ciudadana, para la comuna de Cunco, Región de la Araucanía, señal distintiva XQL-120, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era Junta de Vecinos Nº 7 Choroico, RUT Nº 73.170.800-2.
