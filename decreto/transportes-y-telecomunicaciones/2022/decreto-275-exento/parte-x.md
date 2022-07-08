@@ -1,0 +1,1 @@
+1. Certificase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CC-120, para la localidad de Los Ángeles, Región del Biobío, por renuncia de su titular, Radio Corporación S.A., RUT N° 96.677.320-0, de conformidad con lo dispuesto en el artículo 23º de la Ley.
