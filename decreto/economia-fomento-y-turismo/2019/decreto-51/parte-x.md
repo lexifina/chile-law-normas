@@ -117,5 +117,20 @@ En caso que la facturación se realice en períodos distintos de un mes, el carg
 5.3. FACTURACIÓN DEL CONSUMO DE AGUA POTABLE CORRESPONDIENTE A PILONES DE CARGO MUNICIPAL
 La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1.1 de este decreto, considerando un consumo estimado de acuerdo al que se determine por Resolución de la Superintendencia de Servicios Sanitarios, y un cargo fijo cliente, CFCL, por pilón.
 Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto los siguientes decretos supremos:
-Decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 63/2003 , a partir del 1 de noviembre del año 2018.
-Decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 90/2004 , a partir del 1 de noviembre del año 2018.
+Decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 63/2003, a partir del 1 de noviembre del año 2018.
+Decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 90/2004, a partir del 1 de noviembre del año 2018.
+5.4. FACTURACIÓN A EDIFICIOS Y CONJUNTOS RESIDENCIALES CON UN ARRANQUE DE AGUA POTABLE COMÚN
+La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1.1 de este decreto, en la forma que considera el artículo 108° del DS MOP N°1.199/04 o, en su defecto, el artículo 55° del Reglamento, según sea el caso, considerando las instrucciones de la Superintendencia de Servicios Sanitarios.
+6. FACTOR DE IMPUESTOS
+Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+.
+.
+7. REAJUSTE DE TARIFAS
+Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11º del DFL MOP N°70/88.
+La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
+8. IMPUESTO AL VALOR AGREGADO
+Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 4.3. de este decreto.
+9. NIVELES DE CALIDAD PARA ATENCIONES DE EMERGENCIAS
+Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122° del DS MOP N°1.199/04.
+10. PERÍODO DE VIGENCIA
+Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de noviembre del año 2018, las que tendrán una vigencia de cinco años.
