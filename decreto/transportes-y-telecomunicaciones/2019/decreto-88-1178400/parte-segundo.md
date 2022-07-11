@@ -1,0 +1,1 @@
+Artículo segundo: La Autoridad de gobierno no tuvo derecho a viáticos, ya que los gastos ocasionados fueron de cargo de la Dirección del Protocolo, Giras Presidenciales, del Ministerio de Relaciones Exteriores.

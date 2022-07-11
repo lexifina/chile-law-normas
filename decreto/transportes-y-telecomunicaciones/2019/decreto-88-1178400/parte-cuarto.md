@@ -1,0 +1,1 @@
+Artículo cuarto: Déjese establecido que durante el tiempo de duración de la presente comisión de servicios, la Autoridad de Gobierno conservó el derecho a la percepción total de sus remuneraciones en moneda nacional.
