@@ -1,0 +1,1 @@
+Tercero: Dispóngase que existiendo oposición para obtener el total y efectivo cumplimiento de la medida sanitaria impuesta en el numeral 1º precedente, podrá requerirse el auxilio de la fuerza pública directamente de la unidad de Carabineros de Chile más cercana, de acuerdo a lo establecido en el artículo 8º del Código Sanitario.
