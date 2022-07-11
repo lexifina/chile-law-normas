@@ -1,0 +1,1 @@
+Sexto: Instrúyase al Departamento de Administración y Finanzas de la Secretaría Regional Ministerial de Salud del Maule, para que una vez completada la tramitación de la presente resolución, proceda a su publicación en el Diario Oficial.
