@@ -1,0 +1,1 @@
+Quinto: Publíquese, por parte de la Unidad de Comunicaciones y RR.PP., una copia de la presente resolución en el sitio web de la Secretaría Regional Ministerial de Salud del Maule, por razones de publicidad.
