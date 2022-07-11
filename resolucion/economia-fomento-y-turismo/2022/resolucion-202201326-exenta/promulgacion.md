@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese en esta Subsecretaría de Estado y publíquese.- Por orden de la Subsecretaria de Economía y Empresas de Menor Tamaño, Montserrat Castro Hermosilla, Jefa de la División Jurídica, Subsecretaría de Economía y Empresas de Menor Tamaño.
