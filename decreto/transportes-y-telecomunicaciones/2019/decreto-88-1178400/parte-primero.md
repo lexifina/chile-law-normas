@@ -1,0 +1,2 @@
+Artículo primero: Regularízase comisión al extranjero de doña Gloria de los Ángeles Hutt Hesse, cédula nacional de identidad N° 6.069.264-5, Ministra de Transportes y Telecomunicaciones, grado B de la EUS, por el día 10 de octubre de 2019, quien participó como parte integrante de la Comitiva Presidencial que acompañó a S.E. el Presidente de la República en el III Gabinete Binacional Chile - Perú, el cual se realizó en Paracas, Perú.
+Por razones impostergables de buen servicio, la presente comisión se inició sin esperar la total tramitación del presente decreto.
