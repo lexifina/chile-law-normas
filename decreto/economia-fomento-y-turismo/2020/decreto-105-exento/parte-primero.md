@@ -1,0 +1,4 @@
+Artículo primero: Establécese que, a contar del 13 de octubre de 2020, el orden de subrogancia al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Biobío, en caso de ausencia o impedimento del titular, será el siguiente:
+Primer orden de subrogancia: don José Manuel Rebolledo Cáceres, cédula de identidad N° 8.408.187-6, Secretario Regional Ministerial de Hacienda de la Región del Biobío, grado: 4°, de la EUS.
+Segundo orden de subrogancia: don Alberto Moraga Kiel, cédula de identidad N°16.282.696-4, Secretario Regional Ministerial de Desarrollo Social y Familia de la Región del Biob�o, grado: 4°, de la EUS.
+Tercer orden de subrogancia: don Óscar Henríquez Arriagada, cédula de identidad N°10.995.670-8, Director Zonal de Pesca y Acuicultura, Regiones del Biobío y Ñuble, grado: 5°, de la EUS.

@@ -1,0 +1,2 @@
+Anótese, regístrese en Contraloría General de la República, publíquese y comuníquese a la Dirección Nacional del Servicio Civil.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Ignacio Briones Rojas, Ministro de Hacienda.- Karla Rubilar Barahona, Ministra de Desarrollo Social y Familia.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
