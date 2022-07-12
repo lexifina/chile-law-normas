@@ -1,0 +1,1 @@
+Por resolución exenta Nº 197, de 27 de mayo de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar cuenta corriente comercial giradora local Nº 2956918, del Banco del Estado de Chile, abierta para el Centro de Atención Previsional Integral Estación, del Instituto de Previsión Social, en el Funcionariado que indica.-
