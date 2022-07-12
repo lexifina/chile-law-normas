@@ -1,0 +1,2 @@
+I. Ejecútese el acuerdo del Consejo Directivo del Servicio Electoral, adoptado en la sesión extraordinaria N° 82, celebrada el 11 de julio de 2022, que establece los máximos de gastos electorales permitidos para el Plebiscito Constitucional de 04 de septiembre de 2020, cuya transcripción íntegra y fiel es del siguiente tenor:
+"ACUERDO QUE ESTABLECE LOS MÁXIMOS DE GASTOS ELECTORALES PERMITIDOS PARA EL PLEBISCITO CONSTITUCIONAL DE 4 SEPTIEMBRE DE 2022"
