@@ -1,0 +1,1 @@
+Primero: Dispóngase que toda persona confirmada por virus de la viruela del mono, independiente de su sistema previsional, deberá realizar un aislamiento que podrá extenderse hasta por veintiún (21) días corridos, contados desde el inicio del exantema, en alguno de los hospitales de referencia que se designarán en el siguiente numeral.
