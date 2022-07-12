@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, a la Empresa Nacional de Telecomunicaciones S.A., RUT Nº 92.580.000-7, con domicilio en Avda. Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar ciento nueve (109) radioenlaces punto a punto, a lo largo del territorio nacional, según se indica a continuación:
+Las frecuencias 73.500 y 83.500 MHz, corresponden a las frecuencias centrales de la banda 71-76 y 81-86 GHz, respectivamente. Resolución Exenta Nº 3 de 2010, que fija norma técnica para el uso de dichas bandas.
+2. Los plazos son los que se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
