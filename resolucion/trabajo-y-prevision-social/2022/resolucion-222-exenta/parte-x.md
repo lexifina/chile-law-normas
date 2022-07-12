@@ -1,0 +1,1 @@
+Por resolución exenta Nº 222, de 24 de junio de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar cuenta corriente comercial giradora local Nº 43300027092, del Banco del Estado de Chile, abierta para el Centro de Atención Previsional Integral Constitución, del Instituto de Previsión Social, en el Funcionariado que indica.-
