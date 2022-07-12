@@ -1,0 +1,1 @@
+Segundo: Desígnase al Hospital Regional Rancagua, ubicado en Av. Bernardo O'Higgins Nº 3095, de la comuna de Rancagua y al Hospital San Juan de Dios, ubicado en Negrete Nº 1401, de la comuna de San Fernando, como hospitales de Referencia, ello con el objeto de que las personas confirmadas por virus de la viruela del mono realicen el aislamiento dispuesto en el numeral precedente.
