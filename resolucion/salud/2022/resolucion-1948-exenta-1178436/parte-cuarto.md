@@ -1,0 +1,1 @@
+Cuarto: Déjase establecido que, en caso de ser necesario para el éxito de la medida dispuesta precedentemente, se podrá requerir el auxilio de la fuerza pública, directamente de la Unidad del Cuerpo de Carabineros de Chile más cercana, quienes estarán obligados a proporcionarla, conforme lo establece el artículo 8° del Código Sanitario.
