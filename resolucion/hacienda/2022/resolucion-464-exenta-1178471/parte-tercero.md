@@ -1,0 +1,1 @@
+Tercero: Déjase constancia que el actual Jefe de la División Jurídica y Asuntos Institucionales es don Francisco José Silva Durán, Directivo, grado 3° EUS, de la Dirección Nacional del Servicio Civil.
