@@ -1,0 +1,1 @@
+Tercero: Establézcase que la presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial. No obstante, lo anterior, todos aquellos procesos de contratación que se encuentren en curso, en cualquiera de sus etapas, deberán concluir según lo dispuesto en la normativa vigente.
