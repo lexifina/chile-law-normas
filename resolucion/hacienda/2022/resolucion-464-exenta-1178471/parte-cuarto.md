@@ -1,0 +1,1 @@
+Cuarto: Dispóngase, que por razones de buen servicio y con la finalidad de continuar con el normal funcionamiento que la presente resolución exenta entrará en vigencia a partir de esta misma fecha, sin esperar la total tramitación del presente acto administrativo.
