@@ -1,0 +1,1 @@
+Cuarto: Téngase presente que, de conformidad a lo dispuesto en el Párrafo 4° del Título III de la LOSMA, en contra de la presente resolución proceden los recursos de la LOSMA y de la ley N°19.880 que resulten pertinentes.
