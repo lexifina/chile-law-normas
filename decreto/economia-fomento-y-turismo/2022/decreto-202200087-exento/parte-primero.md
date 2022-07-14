@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Lago Colbún - Rari" al territorio conformado por parte de las comunas de San Clemente y Colbún, de la Región del Maule, cuyos polígonos son los siguientes:
