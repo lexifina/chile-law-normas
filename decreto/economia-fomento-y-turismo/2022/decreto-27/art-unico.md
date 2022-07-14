@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria de don Pablo Enrique Terrazas Lagos, cédula de identidad Nº 9.587.229-8, al cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
