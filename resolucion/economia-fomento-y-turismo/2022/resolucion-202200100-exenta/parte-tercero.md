@@ -1,0 +1,1 @@
+Artículo tercero: Déjese constancia que, en todo lo no dispuesto por la presente resolución, se mantiene vigente la delegación de facultades dispuesta por la resolución ministerial exenta Nº 202100026, de fecha 16 de abril de 2021, del Ministerio de Economía, Fomento y Turismo.
