@@ -1,0 +1,1 @@
+Artículo primero: Revóquese, la delegación de facultades indicadas en los numerales 1. y 7. de la resolución ministerial exenta Nº 202100026, de fecha 16 de abril de 2021, del Ministerio de Economía, Fomento y Turismo .
