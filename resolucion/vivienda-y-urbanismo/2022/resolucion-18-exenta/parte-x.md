@@ -30,6 +30,7 @@ En estos proyectos las construcciones correspondientes al equipamiento podrán s
 3.- TABLA DE COSTOS UNITARIOS POR METRO CUADRADO DE CONSTRUCCIÓN.
 1er TRIMESTRE 2022.
 (En pesos moneda nacional, base Enero 2021)
+.
 II. OTRAS CONSTRUCCIONES:
 1.- TABLA DE CLASIFICACIÓN DE OTRAS CONSTRUCCIONES, TALES COMO: GALPONES, BODEGAS, HANGARES Y EDIFICIOS SIMILARES.
 Definición: Construcciones de un piso diseñadas para cubrir grandes dimensiones. Sus elementos estructurales son sus apoyos verticales y su estructura de techumbre. Frecuentemente consisten en naves de plantas libres o con filas de apoyo. Su estructura no compromete las estructuras de construcciones interiores.
