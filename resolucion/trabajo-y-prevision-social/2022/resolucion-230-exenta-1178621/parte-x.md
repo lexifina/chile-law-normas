@@ -1,0 +1,6 @@
+1. Regularícese, la suspensión de las operaciones de las Unidades de Crédito de Iquique y Talca, los días martes 31 de mayo y 01 de junio de 2022, por razones de seguridad por no tener vigilante privado acreditado y armado.
+2. Regularícese, la suspensión de las operaciones de la Unidad de Crédito de La Serena a contar del 01 hasta el 03 de junio de 2022, por razones de seguridad por no tener vigilante privado acreditado y armado.
+3. Suspéndase, asimismo, el devengo de intereses respecto a las Unidades de Crédito de Iquique y Talca, los días 31 de mayo y 01 de junio de 2022 y la Unidad de Crédito de La Serena a contar del miércoles 01 hasta el domingo 05 de junio de 2022, respecto a los créditos garantizados con especies que se encuentren vigentes a la fecha de suspensión de actividades en la Unidad de Crédito Iquique; La Serena y Talca.
+4. Suspéndase, la expiración del derecho de cobro de excedentes dentro del período de suspensión de actividad de la Unidad de Crédito Iquique, La Serena y Talca.
+5. Aplíquese en forma retroactiva, lo resuelto anteriormente conforme a la norma del artículo 52 de la Ley 19.880 sobre Procedimiento Administrativo.
+6. Publíquese la presente resolución en el Diario Oficial de conformidad a lo dispuesto en la letra b) del artículo 48 de la Ley Nº 19.880.
