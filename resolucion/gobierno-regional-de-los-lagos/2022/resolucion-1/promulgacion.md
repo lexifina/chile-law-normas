@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Patricio Vallespín López, Gobernador Regional, Región de Los Lagos.- Marcela Alarcón Ojeda, Secretaria Ejecutiva y Ministro de Fe, Consejo Regional de Los Lagos.
