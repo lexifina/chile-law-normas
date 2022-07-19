@@ -1,0 +1,4 @@
+1º Apruébase el texto de la Norma Técnica N° 223 denominado "Norma Técnica de Medicina Nuclear para los Establecimientos de Salud", cuyo texto se adjunta y forma parte del presente decreto, el que consta de 60 páginas, visado por la División de Políticas Públicas Saludables y Promoción de la Subsecretaría de Salud Pública.
+Todas las copias de la norma en referencia deberán guardar estricta concordancia con el texto original.
+2º Publíquese, por el Departamento de Políticas y Regulaciones Farmacéuticas, Prestadores de Salud y Medicinas Complementarias, el texto íntegro de "Norma Técnica de Medicina Nuclear para los Establecimientos de Salud", y el del presente decreto en el sitio www.minsal.cl, a contar de la total tramitación de este último.
+3º Déjase constancia que el plazo de cumplimiento de la Norma Técnica Nº 223, denominada "Norma Técnica de Medicina Nuclear para los Establecimientos de Salud", será de 12 meses a contar de su total tramitación.
