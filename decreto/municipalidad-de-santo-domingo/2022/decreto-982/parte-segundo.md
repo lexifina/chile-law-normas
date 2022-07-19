@@ -1,0 +1,1 @@
+Segundo: Modifíquese el artículo 39 "ZONIFICACIÓN" de la Ordenanza Local del Plan Regulador de Santo Domingo, incorporándose al numeral 3. "ZONAS DE EQUIPAMIENTO", la Subzona ZQ-2 Acceso Norte (polígono A-B-C-D-E-F-G-H-A), denominada "ZQ-2A" y la Subzona ZI-1 Casas de la Boca (polígono I-J-K-L-M-N-O-P-I), denominada "ZI-1A".
