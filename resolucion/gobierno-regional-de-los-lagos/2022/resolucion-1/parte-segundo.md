@@ -1,0 +1,1 @@
+Segundo: Derógase el Límite Urbano de Maullín aprobado mediante decreto supremo Nº 1.366 del 12 de marzo de 1952, publicado en Diario Oficial el 25 de abril de 1952, según lo dispuesto en el Nº 1 del art. Nº 52 de la Ley de Organización y Atribuciones de las Municipalidades que fija el Límite Urbano.
