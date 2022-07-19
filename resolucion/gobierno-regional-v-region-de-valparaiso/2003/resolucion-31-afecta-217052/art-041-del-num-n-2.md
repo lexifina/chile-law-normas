@@ -754,11 +754,13 @@ Equipamiento Vivienda
 b.3 Coeficiente de constructibilidad:
 Equipamiento Vivienda
 0,4 0,2
-b.4 Sistema de Agrupamiento, Alturas y
-Distanciamiento:
-Aislado con una altura máxima de 7 metros
-con distanciamiento:
 Equipamiento Vivienda
+b.4 Sistema de Aislado con
+Agrupamiento, una altura
+Alturas y máxima de
+Distanciamiento 8,4 metros
+con
+distanciamiento:
 6 metros 4 metros
 b.5 Rasantes: 70°
 b.6 Antejardín mínimo: 6 metros
@@ -852,7 +854,9 @@ Industria-Bodega-Taller Vivienda
 1 c/50 m2 1 c/80 m2
 b.8 Estacionamientos: 1 cada 40 m2 de superficie
 útil construida.
-b.9 Densidad máxima: 160 habitantes/hectárea
+Vivienda
+b.9 Densidad máxima 153 habitantes/
+hectárea
 ZONA ZG
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos: Equipamiento de seguridad
