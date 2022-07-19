@@ -1,0 +1,1 @@
+Tercero: Publíquese la presente resolución exenta en el sitio electrónico del Ministerio de Desarrollo Social y Familia, de acuerdo a lo dispuesto por el inciso tercero del artículo 17° del decreto N° 5, de 2021 del Ministerio de Desarrollo Social y Familia, Subsecretaría de Evaluación Social.
