@@ -1,0 +1,1 @@
+Segundo: Notifíquese el presente acto administrativo a todos los servicios públicos que de acuerdo a lo dispuesto por el inciso segundo del artículo 3° del decreto N° 5, de 2021 del Ministerio de Desarrollo Social y Familia, Subsecretaría de Evaluación Social, se clasifican funcionalmente dentro del gasto público social.
