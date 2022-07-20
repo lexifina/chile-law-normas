@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Chelenko" al territorio conformado por parte de las comunas de Río Ibáñez y Chile Chico, de la Región de Aysén, cuyos polígonos son los siguientes:
