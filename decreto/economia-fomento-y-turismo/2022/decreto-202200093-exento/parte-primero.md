@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Corral" del territorio conformado por parte de la comuna de Corral, de la Región de Los Ríos, cuyos polígonos son los siguientes:
