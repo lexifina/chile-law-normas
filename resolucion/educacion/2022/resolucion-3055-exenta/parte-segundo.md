@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese la fila número 10 del listado señalado en el artículo primero de la resolución Nº 2.539, de 3 de junio de 2022 , donde dice "Licenciada en Piscología" debe decir "Licenciada en Psicología".
