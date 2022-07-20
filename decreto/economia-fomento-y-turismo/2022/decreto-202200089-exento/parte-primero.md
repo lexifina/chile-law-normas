@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Aysén Patagonia Queulat" a parte del territorio conformado por parte de las comunas de Lago Verde y Cisnes, de la Región de Aysén, cuyos polígonos son los siguientes:
