@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Lago Rapel" al territorio conformado por parte de las comunas de Las Cabras, La Estrella y Litueche, de la Región del Libertador General Bernardo O'Higgins, cuyos polígonos son los siguientes:
