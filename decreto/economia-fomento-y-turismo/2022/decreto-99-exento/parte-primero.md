@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Lago Ranco - Futrono" al territorio conformado por parte de las comunas de Lago Ranco y Futrono, de la Región de Los Ríos, cuyos polígonos son los siguientes:
