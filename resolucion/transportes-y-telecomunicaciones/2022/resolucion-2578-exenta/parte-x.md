@@ -1,0 +1,3 @@
+1.- Prohíbese el día 28 de mayo de 2022, por episodio crítico de preemergencia ambiental por material particulado respirable MP 10 y MP 2,5 la circulación de vehículos motorizados, según tipo de vehículo, último dígito de placa patente, horarios y perímetros que se indican en el presente cuadro:
+2.- Estarán exceptuados de esta restricción todos los vehículos a que se refiere el Resuelvo Nº 2° de la resolución exenta Nº 1.850, de 27 de abril de 2022 , ya citada.
+3.- La presente resolución producirá sus efectos desde la fecha de su dictación, sin perjuicio de su posterior publicación en el Diario Oficial, en la forma que se indica.
