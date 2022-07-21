@@ -1,0 +1,1 @@
+Artículo 34° bis: Las normas a las que se hace referencia en el presente decreto se mantendrán a disposición permanente del público en el sitio web del Ministerio de Transportes y Telecomunicaciones (www.mtt.gob.cl).".
