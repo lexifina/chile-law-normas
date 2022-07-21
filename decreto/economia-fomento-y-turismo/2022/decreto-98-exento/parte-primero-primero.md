@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Futaleufú - Palena" del territorio conformado por parte de las comunas de Futaleufú y Palena, de la Región de Los Lagos, cuyos polígonos son los siguientes:
