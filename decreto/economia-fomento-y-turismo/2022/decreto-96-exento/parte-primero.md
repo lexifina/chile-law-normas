@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Araucanía Lacustre" al territorio conformado por parte de las comunas de Villarrica, Curarrehue y Pucón, de la Región de La Araucanía, cuyos polígonos son los siguientes:
