@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese en esta repartición pública y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Marcela Ríos Tobar, Ministra de Justicia y Derechos Humanos.- Marcela Hernando Pérez, Ministra de Minería.- Juan Carlos Muñoz Abogabir, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Javiera Petersen Muga, Subsecretaria de Economía y Empresas de Menor Tamaño.
