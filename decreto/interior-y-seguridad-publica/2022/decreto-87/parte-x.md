@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a Paola Ximena Peña Marín, cédula nacional de identidad N° 12.872.473-7, como Delegada Presidencial Regional de la Región de Los Ríos, grado 1-A° en el Escalafón del Servicio de Gobierno Interior, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2.- Déjase constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútase el gasto correspondiente al ítem 21.01.001 del Presupuesto vigente del Servicio de Gobierno Interior.
