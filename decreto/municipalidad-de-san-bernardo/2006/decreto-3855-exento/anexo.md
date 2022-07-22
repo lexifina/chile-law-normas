@@ -2,8 +2,8 @@ ORDENANZA LOCAL
 PLAN REGULADOR DE SAN BERNARDO
 TITULO I
 DISPOSICIONES GENERALES
-Artículo 1.- El Plan Regulador de San Bernardo y localidad de Lo Herrera, en adelante el Plan, está conformado por la presente Ordenanza, los planos PRC-SB-01 y PRC-SB-02, escala 1:10.000, PRC-SB-03/2017, escala 1:2.000, y la Memoria Explicativa, que le complementan y que para los efectos de su aplicación constituyen un solo cuerpo legal.
-Artículo 2.- Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, de Edificación, de Urbanización y Vialidad, todas las cuales regirán dentro del área territorial del Plan graficada en los Planos PRC-SB-01, PRC-SB-02 y PRC-SB-03/2017.
+Artículo 1.- El Plan Regulador de San Bernardo y localidad de Lo Herrera, en adelante el Plan, está conformado por la presente Ordenanza, los planos PRC-SB-01 y PRC-SB-02, escala 1:10.000, PRC-SB-03/2017, y PRC-SB-04/2021, escala 1:2.000, y la Memoria Explicativa, que le complementan y que para los efectos de su aplicación constituyen un solo cuerpo legal.
+Artículo 2.- Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, de Edificación, de Urbanización y Vialidad, todas las cuales regirán dentro del área territorial del Plan graficada en los Planos PRC-SB-01, PRC-SB-02, PRC-SB-03/2017 y PRC-SB-04/2021..
 Artículo 3.- El área territorial de aplicación del Plan corresponde al área urbana comprendida y delimitada por tres poligonales cerradas cuya descripción se encuentra en el Artículo 7 de esta Ordenanza y que constituye el límite urbano de la ciudad de San Bernardo, la localidad de Lo Herrera y la industria Coats Cadena, respectivamente.
 Artículo 4.- Todas las materias relativas al desarrollo urbano y aquellas que no se encontraren normadas en esta Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, en adelante Ley General; por la Ordenanza General de Urbanismo y Construcciones, en adelante OGUC; por el Plan Regulador Metropolitano de Santiago, en adelante PRMS, y demás disposiciones legales y reglamentarias vigentes sobre la materia.
 Artículo 5.- Corresponde a la Dirección de Obras Municipales de la comuna de San Bernardo la responsabilidad en la aplicación y observancia de las normas de la presente Ordenanza, sin perjuicio de las facultades legales de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región Metropolitana.
@@ -2256,7 +2256,7 @@ Estas zonas se regirán por las normas establecidas en el Artículo 8.2.1.2. del
 TITULO V
 CIRCULACIONES, PLAZAS Y PARQUES
 PLAZAS Y PARQUES
-Artículo 82 bis.- Terrenos consultados para ser destinados a Plazas y Parques, de acuerdo a lo g raficado en Plano PRC-SB-03/2017, y singularizados en la siguiente tabla:
+Artículo 82 bis.- Terrenos consultados para ser destinados a Plazas y Parque s, de acuerdo a lo graficado en Plano PRC-SB-03/2017, y singularizados en la siguiente tabla:
 .
 VIALIDAD
 Artículo 83.- Las avenidas, calles, pasajes y, en general, todas las vías públicas del Plan Regulador son las actualmente existentes, manteniendo sus anchos entre Líneas Oficiales, salvo aquellos casos en que expresamente se dispongan ensanches o aperturas de nuevas vías.
