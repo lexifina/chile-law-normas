@@ -1,0 +1,2 @@
+Anótese, tómese de razón, publíquese en el Diario Oficial y notifíquese.- GABRIEL BORIC FONT, Presidente de la República.- Marco Antonio Ávila Lavanal, Ministro de Educación.- Flavio Salazar Onfray, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribo para su conocimiento (revoca decreto N° 74, de 2021, y pone término a Consejo Asesor para la Educación Superior).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
