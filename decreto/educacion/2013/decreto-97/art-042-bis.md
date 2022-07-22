@@ -1,0 +1,1 @@
+Artículo 42 bis.- La Subsecretaría podrá contemplar un esquema de priorización para carreras de pedagogía que presentan mayores déficits proyectados de docentes, el cual, de aplicarse, será fijado mediante un acto administrativo dictado para tal efecto, de conformidad a los requisitos establecidos cada año en la Ley de Presupuestos del Sector Público.
