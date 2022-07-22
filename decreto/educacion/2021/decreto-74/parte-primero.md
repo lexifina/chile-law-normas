@@ -1,1 +1,0 @@
-Artículo primero: Créase un consejo asesor del Ministerio de Educación, denominado Consejo Asesor para la Educación Superior, en adelante "el Consejo", cuya función será servir de instancia consultiva y asesora del Ministro de Educación y del Subsecretario de Educación Superior.
