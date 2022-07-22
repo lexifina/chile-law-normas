@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Mauricio Gejman Trenit, cédula de identidad número 8.441.690-8, en el cargo de Secretario Regional Ministerial del Deporte de la Región de la Araucanía, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
