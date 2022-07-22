@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Pedro Sebastián Sanhueza Cáceres, cédula de identidad número 17.127.211-4, en el cargo de Secretario Regional Ministerial del Deporte de la Región del Biobío, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
