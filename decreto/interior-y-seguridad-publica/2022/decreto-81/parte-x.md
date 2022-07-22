@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a Constanza Paz Martínez Gil, cédula nacional de identidad N° 16.369.752-1, como Delegada Presidencial Regional de la Región Metropolitana de Santiago, grado 1-A°, en el Escalafón del Servicio de Gobierno Interior, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Déjase constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútase el gasto correspondiente al ítem 21.01.001 del Presupuesto vigente del Servicio de Gobierno Interior.
