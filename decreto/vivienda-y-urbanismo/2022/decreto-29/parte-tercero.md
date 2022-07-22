@@ -1,0 +1,1 @@
+Artículo tercero: Reemplácese en el Artículo 2 de la Ordenanza Local, después de la expresión "PRC-SB-02", la letra "y" por el signo de puntuación "," y agréguese a continuación del código "PRC-SB-03/2017" la siguiente expresión "y PRC-SB-04/2021.".
