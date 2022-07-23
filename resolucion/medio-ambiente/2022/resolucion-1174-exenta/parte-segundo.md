@@ -1,0 +1,1 @@
+Segundo. Hacer presente que, respecto de los datos de biodiversidad levantados en el proceso de evaluación ambiental de los proyectos, estos se refieren tanto para la aprobación de un Estudio de Impacto Ambiental como para Declaraciones de Impacto Ambiental.
