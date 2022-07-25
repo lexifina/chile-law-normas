@@ -1,7 +1,8 @@
 1. Establézcanse los siguientes requisitos para la importación de las semillas de especies hortícolas, chacras, aromáticas y medicinales que a continuación se detallan, las que deben venir amparadas por el Certificado Fitosanitario emitido por la Organización Nacional de Protección Fitosanitaria del país de origen, en el cual se deberá especificar, para cada especie, las declaraciones adicionales que se señalan:
 .
 .
-2. Se aceptará para cada especie de semillas especificada en el Resuelvo Nº 1 de la presente Resolución, como Declaración Adicional alternativa, que la/s plaga/s no está/n presentes en el país de origen.
+2. Se aceptará para cada especie de semillas especificada en el Resuelvo N°1 de la presente resolución como Declaración Adicional alternativa, que la/s plaga/s no está(n) presentes en el país de origen.
+No obstante, para el caso de la plaga Tomato Brown Rugose Fruit Virus (ToBRFV) no se podrá certificar como Declaración Adicional alternativa, que la plaga no está presente en el país de origen, siendo obligatoria la certificación mediante muestreos y análisis oficiales de laboratorio.
 3. El tratamiento de fumigación contra insectos de la familia Bruchidae, se deberá efectuar en el país de origen o procedencia y se aceptarán las siguientes alternativas:
 a) Para las semillas de Cajanus cajan, Lablab purpureus (=Dolichos lablab), Lathyrus sativus, Lens culinaris, Phaseolus coccineus (= P. multiflorus), Phaseolus lunatus, Phaseolus vulgaris, Pisum sativum, Vigna angularis (Phaseoulus angularis), Vigna mungo (=Phaseolus mungo), Vigna radiata var radiata (= Phaseolus aureus) y Vigna unguiculata (=Vigna sinensis): Fumigación con Bromuro de Metilo en cámara a presión normal:
 .
