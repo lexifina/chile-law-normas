@@ -1,0 +1,5 @@
+1. Modifícase la resolución N° 7.675, de 2016 , que establece requisitos fitosanitarios para la importación de semillas de especies hortícolas, chacras, aromáticas y medicinales, procedentes de todo origen, reemplazando el resuelvo N° 2 por el siguiente:
+"Se aceptará para cada especie de semillas especificada en el Resuelvo N°1 de la presente resolución como Declaración Adicional alternativa, que la/s plaga/s no está(n) presentes en el país de origen.
+No obstante, para el caso de la plaga Tomato Brown Rugose Fruit Virus (ToBRFV) no se podrá certificar como Declaración Adicional alternativa, que la plaga no está presente en el país de origen, siendo obligatoria la certificación mediante muestreos y análisis oficiales de laboratorio".
+2. Los envíos que se encuentren en viaje hacia Chile y cuenten con una certificación de fecha anterior entrada en vigencia de esta norma, estarán exentos de este requisito.
+3. La presente resolución entrará en vigencia 60 días corridos después de su publicación en el Diario Oficial de Chile.
