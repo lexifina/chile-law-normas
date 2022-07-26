@@ -1,0 +1,1 @@
+Primero: Declárese zona de riesgo sanitario a la localidad de Hualpín, comuna de Teodoro Schmidt, debido a escurrimiento de aguas servidas provenientes del rebasamiento de sistemas de alcantarillado particulares y/o comunitarios, que afecta a las Villas Entre Ríos, Trehuaco, El Resplandor, Araucaria y Araucanía, en virtud de Vistos y Considerando de la presente resolución.
