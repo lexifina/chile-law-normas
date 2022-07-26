@@ -1,0 +1,1 @@
+Acéptase, a contar del 19 de marzo de 2022, la renuncia presentada por el Sr. Ricardo Andrés de Tezanos Pinto Domínguez, RUT N° 8.010.829-K, como Director del Consejo Directivo del Banco del Estado de Chile y como Presidente de esa entidad bancaria.
