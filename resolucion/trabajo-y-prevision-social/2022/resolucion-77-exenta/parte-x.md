@@ -1,0 +1,6 @@
+1° Fíjase el puntaje de focalización previsional a que se refiere el artículo 26 del decreto supremo N° 52, de 2022, del Ministerio del Trabajo y Previsión Social , para efecto de acreditar el requisito establecido en la letra b) del artículo 10 de la ley N° 21.419 , en 3.648 puntos.
+2° Fíjase la siguiente fórmula matemática de cálculo del puntaje de focalización previsional señalado en el resolutivo precedente, la que considera el ingreso per cápita del grupo familiar y un test de afluencia a éste:
+El Registro Social de Hogares a que se refiere esta resolución es aquel regulado en el decreto supremo N° 22, de 2015, del Ministerio de Desarrollo Social.
+El grupo familiar es aquel que se encuentra definido en el artículo 11 de la ley N° 21.419.
+3° Publíquese la presente resolución, una vez que se encuentre totalmente tramitada, en el sitio electrónico de transparencia activa de esta Subsecretaría de Previsión Social, en la categoría "Reconocimiento de derechos" de la sección "Actos y resoluciones con efectos sobre terceros".
+4° Remítase copia de esta resolución, una vez que se encuentre totalmente tramitada, al Ministerio de Hacienda, a la Superintendencia de Pensiones, al Instituto de Previsión Social y a la Dirección de Presupuestos, para su conocimiento y fines pertinentes.
