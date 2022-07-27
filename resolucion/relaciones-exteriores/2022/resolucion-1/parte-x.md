@@ -1,0 +1,2 @@
+I. Póngase término a la designación de don Felipe Lopeandía Wielandt (RUT Nº 10.705.554-1), como integrante en calidad de titular de la Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas, en representación del Ministerio de Relaciones Exteriores.
+II. Desígnase a don Sebastián Gómez Fiedler, como integrante en calidad de titular de la Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas, en representación del Ministerio de Relaciones Exteriores.
