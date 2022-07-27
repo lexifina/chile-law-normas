@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2022, la renuncia voluntaria a don Carlos Miguel Palacios Maldonado, RUN 12.784.580-8, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
