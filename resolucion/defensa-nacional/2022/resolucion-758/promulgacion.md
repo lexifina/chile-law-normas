@@ -1,0 +1,1 @@
+Valparaíso, 12 de julio de 2022.- Por orden del Sr. Director General, Alejandro Torres Horton, Capitán de Navío, Subdirector.- Jorge Arancibia Sinken, Capitán de Fragata JT, Jefe Depto. Jurídico Subrogante.
