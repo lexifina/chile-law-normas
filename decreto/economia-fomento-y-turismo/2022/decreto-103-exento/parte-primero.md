@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Valle del Elqui" al territorio conformado por parte de las comunas de Vicuña y Paihuano, de la Región de Coquimbo, cuyos polígonos son los siguientes:
