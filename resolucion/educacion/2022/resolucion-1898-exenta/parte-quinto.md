@@ -1,0 +1,1 @@
+Artículo quinto: Publíquese el presente acto administrativo en el Portal de Transparencia Activa del Servicio Local de Educación Pública de Colchagua, conforme a lo dispuesto en la ley N° 20.285, de 2008. Conforme lo dispuesto en su artículo 7°, letra g)
