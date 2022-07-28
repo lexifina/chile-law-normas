@@ -1,0 +1,1 @@
+Artículo primero: Iníciase Procedimiento Invalidatorio, el Plan Anual Local año 2022, del Servicio Local de Educación Pública de Colchagua, como asimismo, de todos los actos administrativos que sirven de sustento al instrumento de gestión, como igualmente de los actos accesorios al mismo.
