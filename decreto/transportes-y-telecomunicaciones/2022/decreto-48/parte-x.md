@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria a don Jaime Eduardo Aravena Selman, RUN: 9.146.127-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
