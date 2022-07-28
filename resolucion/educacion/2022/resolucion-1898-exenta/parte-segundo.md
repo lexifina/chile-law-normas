@@ -1,0 +1,1 @@
+Artículo segundo: Concédase audiencia a los interesados que sean afectados por el presente acto administrativo, otorgándose un plazo de cinco días contados a partir de la notificación de la presente resolución, para que alegue cuanto considere procedente la defensa de sus intereses. Dese traslado.
