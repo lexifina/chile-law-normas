@@ -1,0 +1,2 @@
+Acéptese, a contar del día 23 de mayo de 2022, la renuncia voluntaria de doña Natalia Andrea Rivera Velásquez, RUT 15.652.102-7, a su cargo de Secretaria Regional Ministerial de Bienes Nacionales de la Región de la Araucanía, grado 5º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Temuco.
+Se deja constancia que doña Natalia Andrea Rivera Velásquez no se encuentra sujeta a investigación sumaria ni sumario administrativo.
