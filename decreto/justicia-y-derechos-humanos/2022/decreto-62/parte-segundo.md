@@ -1,0 +1,1 @@
+ARTÍCULO SEGUNDO.- Déjese sin efecto el decreto supremo N° 37, de 3 de marzo de 2022, del Ministerio de Justicia y Derechos Humanos, que aprueba reglamento del Registro Nacional de Deudores de Pensiones de Alimentos, el que no fuera totalmente tramitado.
