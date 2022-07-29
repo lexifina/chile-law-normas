@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2022, la renuncia voluntaria a don Fabián Humberto Rojas Muñoz, RUN: 15.433.553-6 al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
