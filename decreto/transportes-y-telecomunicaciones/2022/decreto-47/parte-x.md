@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria a doña Bárbara Isabella Kopplin Lanata, RUN 15.173.047-7, al cargo de Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región de Ñuble, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
