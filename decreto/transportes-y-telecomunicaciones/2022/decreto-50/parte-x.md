@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2022, la renuncia voluntaria a doña Marcela Cecilia Villenas Obreque, RUN 10.408.707-8, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Ríos, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
