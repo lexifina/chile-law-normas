@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2022, la renuncia voluntaria a don Marco Antonio Mella Bórquez, RUN: 7.166.514-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y Antártica Chilena, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
