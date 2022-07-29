@@ -3,27 +3,45 @@
 3. Apruébase el proyecto técnico contenido en la solicitud de modificación presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 4. Autorízase a la concesionaria para cambiar de ubicación el estudio, la planta transmisora, cambiar características técnicas del sistema radiante, eliminar el estudio alternativo y el radioenlace estudio principal - planta, en los términos que a continuación se señalan:
 Estudio.
-- Dirección : Eliodoro Yáñez Nº 1783, Providencia, Región
+- Dirección : Eliodoro Yáñez Nº 1783,
+Providencia, Región
 Metropolitana.
-- Coordenadas Geográficas : 33º 25' 47" Latitud Sur; 70º 36' 37" Longitud
+- Coordenadas
+Geográficas : 33º 25' 47" Latitud Sur;
+70º 36' 37" Longitud
 Oeste. Datum PSAD 56.
 Planta Transmisora.
-- Dirección : Camino a Club Andino, Punta Arenas, XII Región.
-- Coordenadas Geográficas : 53º 09' 31" Latitud Sur; 71º 00' 33" Longitud
+- Dirección : Reserva Forestal
+Magallanes, comuna
+de Punta Arenas,
+Región de Magallanes
+y de la Antártica
+Chilena
+- Coordenadas
+Geográficas : 53º 09' 31" Latitud Sur;
+71º 00' 33" Longitud
 Oeste. Datum WGS 84.
 Sistema Radiante:
 - Polarización : Circular.
-- Tipo de antena : Anillo terminado en barras, con tilt eléctrico de 10,4º
-bajo la horizontal.
-- Ganancia antena : 4,52 dBd de ganancia máxima sin tilt y -2,93 dBd en
+- Tipo de
+antena : Anillo terminado en
+barras, con tilt eléctrico
+de 10,4º bajo la horizontal.
+- Ganancia antena : 4,52 dBd de ganancia máxima
+sin tilt y -2,93 dBd en
 el plano horizontal.
 - Nº antenas : 4.
-- Altura centro de radiación : 22,5 metros.
-- Pérdidas (cables,
+- Altura centro
+de radiación : 22,5 metros.
+- Pérdidas
+(cables,
 conectores) : 2,53 dB.
-- Pérdidas (divisor potencia): 0,2 dB.
+- Pérdidas
+(divisor
+potencia) : 0,2 dB.
 - Arreglo de antenas:
-- Largo cable alimentador : 25,5 metros.
+- Largo cable
+alimentador : 25,5 metros.
 - Diagrama de radiación horizontal, de acuerdo a la siguiente tabla:
 5. El presente decreto de modificación deberá publicarse en el Diario Oficial, dentro del plazo de 30 días hábiles, contados desde su notificación a la concesionaria. La no publicación de éste dentro del plazo indicado, producirá la extinción de dicho acto administrativo por el solo ministerio de la ley sin necesidad de declaración alguna, de conformidad a lo previsto en el inciso final del artículo 23º de la ley.
 6. Los plazos serán los que se indican a continuación:
