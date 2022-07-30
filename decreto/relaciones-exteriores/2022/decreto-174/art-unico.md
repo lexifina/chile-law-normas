@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo concerniente al Arreglo de Madrid relativo al Registro Internacional de Marcas, adoptado en Madrid el 27 de junio de 1989, modificado el 3 de octubre de 2006 y el 12 de noviembre de 2007; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
