@@ -1,0 +1,4 @@
+1. Absuélvase a Comercial Los Odres Limitada, ya individualizado(a), por no asistirle responsabilidad en los hechos materia de la denuncia.
+Si en el acto de la notificación no fuere habido el denunciado, se dejará copia íntegra de la presente resolución en su domicilio o en el de su apoderado, si lo tuviere, dejando testimonio escrito de tal actuación.
+2. Remítase copia del expediente a la Dirección Regional de Ñuble, a fin de que se inicien las acciones, sí así lo estima pertinente, en contra de Elizabeth Teresa González Sepúlveda, con domicilio en Aguas Negras PC B2, lote 3, Bularco, Ránquil.
+3. Manténgase la retención del producto, salvo que se constate por inspectores del servicio que se ha procedido a su inscripción conforme a la normativa vigente, lo que deberá constar en acta suscrita al efecto.
