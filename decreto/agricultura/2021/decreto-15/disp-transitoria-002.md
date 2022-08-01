@@ -1,0 +1,1 @@
+Artículo segundo.- Sin perjuicio de lo dispuesto en el artículo anterior, los procedimientos de toma, obtención, manipulación, conservación, transporte y custodia de muestras y contramuestras de la avena y del análisis de sus características, serán exigibles a contar del primer día hábil del mes de noviembre del año 2022.
