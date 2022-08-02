@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Compañía de Teléfonos de Coyhaique S.A., RUT Nº 92.047.000-9, con domicilio en calle Simón Bolívar Nº 161, comuna de Coyhaique, Región de Aysén del General Carlos Ibáñez del Campo, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicios de dos (2) radioenlaces, autorizados mediante decreto exento Nº 772 de 2021, del Ministerio de Transportes y Telecomunicaciones , cuyas características técnicas se indican a continuación:
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al decreto señalado precedentemente.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
