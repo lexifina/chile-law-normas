@@ -1,0 +1,2 @@
+1° Desígnase como integrantes del Consejo Directivo de la Academia Judicial a doña Carmen Domínguez Hidalgo, RUN N° 6.834.843-9, y a don Gonzalo Berríos Díaz, RUN N° 11.741.937-1, en conformidad a lo dispuesto en el artículo 2° letra h) de la ley N° 19.346 de 1994, y por el periodo que el mismo señala.
+2° Las personas nombradas, por razones de buen servicio, deberán asumir sus funciones de inmediato, sin esperar la total tramitación del presente decreto.
