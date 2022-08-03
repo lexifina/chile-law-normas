@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a doña Marcela González Guevara, cédula de identidad N° 14.194.774-5, profesional, contrata asimilada a grado 8° EUS, de la Subsecretaría de Economía y Empresas de Menor Tamaño, como miembro titular, representante del Ministerio de Economía, Fomento y Turismo, ante la Comisión Nacional de Acuicultura.
