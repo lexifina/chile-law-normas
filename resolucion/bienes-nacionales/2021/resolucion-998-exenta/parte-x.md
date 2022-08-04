@@ -52,6 +52,7 @@ b) Se les informará a los desarrolladores los nuevos polígonos libres de super
 c) Los desarrolladores de proyectos tendrán 10 días corridos para aceptar la propuesta del Ministerio.
 d) En caso de no aceptar o de presentarse discrepancias al respecto, se procederá a licitar el terreno comprometido por superposición.
 11.- El plazo de vigencia, procedimiento y condiciones para presentar solicitudes de concesión onerosa directa en el marco de este Plan, será definido por el Ministerio en un llamado público a realizarse a contar de la publicación del presente acto administrativo, según el siguiente cronograma:
+Los tiempos de tramitación de cada una de las solicitudes acogidas a trámite deberán cumplir con cada una de las etapas administrativas asociadas a las concesiones onerosas directas.
 III. PLAN DE ACCIÓN
 De acuerdo a los criterios definidos, el Ministerio de Bienes Nacionales en coordinación con el Ministerio de Energía, implementarán el siguiente Plan de Acción:
 1.- Apertura de un período de consultas donde desarrolladores de proyectos de producción de H2V podrán plantear sus dudas respecto al modelo de concesión onerosa vía directa sobre inmuebles fiscales, y consultar por la disponibilidad de territorio fiscal en áreas de su interés.
