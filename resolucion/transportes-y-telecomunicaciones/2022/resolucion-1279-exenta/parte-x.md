@@ -1,0 +1,6 @@
+1. Modifícase la resolución exenta N° 987, de fecha 19 de diciembre de 2002 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, incorporando el siguiente Resuelvo N° 5, pasando a ser el actual Resuelvo N° 5 el N° 6, y así sucesivamente:
+"5° Fíjense al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural con origen en la comuna de Casablanca y que ingresan a la comuna de Viña del Mar, por variante Agua Santa:
+Ida: Ruta 68 - Ruta 60 - variante Agua Santa - Álvarez - Quinta - Errázuriz - Montaña - Eduardo Grove - Plaza Sucre - Plaza Vergara - Arlegui - Acceso Puente Libertad - Avenida Libertad - Avenida Benidorm.
+Regreso: San Antonio - Quillota - 1 Norte - Puente Casino - Von Schroeder - Viana - variante Agua Santa - Ruta 60 - Ruta 68".
+2. La presente resolución entrará en vigencia transcurridos 7 días corridos desde la fecha de publicación en el Diario Oficial.
+3. En todo lo no modificado continúa vigente lo dispuesto mediante resolución exenta N° 987, de 19 de diciembre de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso.
