@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el documento "Clasificador Chileno de Ocupaciones, CIUO 08.CL", que pasa a formar parte de este decreto para todos los efectos legales, y cuyo contenido íntegro se encuentra a disposición de las personas en el sitio web institucional del Instituto Nacional de Estadísticas.
