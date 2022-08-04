@@ -1,0 +1,5 @@
+1.- Establézcase el siguiente orden de subrogación del cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas (Junaeb), en caso de ausencia o impedimento temporal de su titular:
+Primer orden de subrogación: Pablo Sebastián Baeza Valdivieso, cédula nacional de identidad Nº 13.657.772-7, Jefe de Departamento de Auditoría Interna, grado 7 EUS de la Junta Nacional de Auxilio Escolar y Becas, ADP segundo nivel jerárquico.
+Segundo orden de subrogación: Antonella Loreto Gilbert Bacciarini, cédula nacional de identidad Nº 10.742.315-K, Directora Regional Metropolitana, grado 6 EUS de la Junta Nacional de Auxilio Escolar y Becas, ADP segundo nivel jerárquico.
+2.- Dispónese que el orden de subrogación establecido en el presente decreto, entrará en vigencia desde el día 1 de agosto de 2022.
+3.- Déjase sin efecto el decreto exento Nº 1.871, de 2022 , de esta cartera, y cualquier otro acto que hubiera establecido o modificado con anterioridad el orden de subrogación para el mismo cargo, desde el día 1 de agosto de 2022.
