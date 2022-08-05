@@ -1,0 +1,2 @@
+1º. Nómbrase, a don Marcelo Rodrigo Fernández Gómez, cédula de identidad Nº 11.256.831-K, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, grado C EUS, con residencia en la ciudad de Santiago, a contar del día 23 de noviembre de 2021.
+2º. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones el día 23 de noviembre de 2021 sin esperar la total tramitación del presente decreto.
