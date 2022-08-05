@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 19 de marzo de 2022, la renuncia no voluntaria presentada por doña Lilia María Jerez Arévalo, RUN 15.664.300-9, al cargo de Directora del Trabajo, grado 1º de la escala de remuneraciones del decreto ley Nº 3.551, de 1980, Jefe Superior del Servicio.
+2º Déjase establecido que doña Lilia Jerez Arévalo no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
