@@ -1,0 +1,1 @@
+1.- Apruébese como Bien Nacional de Uso Público el denominado Camino a las Parcelas, ubicado en el sector El Guindo al costado poniente del Canal El Maule, desde Ruta K-31, hacia el sur en 462 mts por 7,5 de ancho. Comuna de Río Claro, Región del Maule.
