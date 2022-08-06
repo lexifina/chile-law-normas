@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 403 (V. y U.) de 2022 , en sentido de eliminar de dicho llamado toda referencia a las regiones de Arica y Parinacota, Tarapacá, Antofagasta, y Atacama, quedando la tabla de su resuelvo 2 y de su resuelvo 9, respectivamente, de la siguiente forma:
+2. Establécese que la resolución exenta Nº 403 (V. y U.), de 2022, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
