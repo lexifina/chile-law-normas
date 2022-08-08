@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Las Condes.
+Orden de subrogación N° 1, José Antonio Aguilera Fernández, RUN N° 14.073.138-2, a contar del 24 de junio de 2022, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Las Condes.
+Orden de subrogación N° 2, Víctor Hugo Villar Burgos, RUN N° 13.390.358-5, a contar del 24 de junio de 2022, quien se desempeña como Profesional grado 10° de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Profesional, grado 9°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Las Condes.
+Orden de subrogación N° 3, Diego Lazen Jofré, RUN N° 7.048.335-1, a contar del 24 de junio de 2022, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
