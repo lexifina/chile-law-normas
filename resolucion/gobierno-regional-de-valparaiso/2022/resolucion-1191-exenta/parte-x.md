@@ -1,0 +1,4 @@
+I. Revóquese, y, por tanto, déjese sin efecto, la resolución Nº 1.017 de fecha 30 de junio de 2022 , del Gobierno Regional de Valparaíso, que autorizó el cierre y ocupación de calle Portales, entre calles Luis Laulie y Manuel Montt, de la comuna de La Ligua, y que prohibió la circulación de vehículos motorizados en dichos tramos, desde el día 4 de julio de 2022 hasta el día 28 de julio de 2022.
+II. Adóptense, por parte del responsable, todas las medidas necesarias que permitan restituir el libre tránsito y circulación por las arterias indicadas.
+III. Fiscalización. El cumplimiento de la presente resolución podrá ser fiscalizada por Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones.
+IV. Publíquese la presente resolución en el Diario Oficial.
