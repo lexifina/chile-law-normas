@@ -1,0 +1,1 @@
+Por resolución exenta N° 242, de 6 de julio de 2022, el Director Nacional del Instituto de Previsión Social, aprueba el documento "Convenio de Colaboración entre Servicio de Bienestar del Instituto de Previsión Social y Telefónica Empresas Chile S.A.", suscrito el 28 de junio de 2022.-
