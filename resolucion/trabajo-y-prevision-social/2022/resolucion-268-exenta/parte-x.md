@@ -1,0 +1,1 @@
+Por resolución exenta N° 268, de 26 de julio de 2022, el Director Nacional del Instituto de Previsión Social, aprueba el documento "Convenio de Colaboración de Servicios de Entrega de Información Necesaria para la Protección Social del Estado", suscrito el 13 de julio de 2022 con el Servicio de Registro Civil e Identificación.-
