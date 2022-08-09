@@ -1,0 +1,1 @@
+Por resolución exenta N° 236, de 5 de julio de 2022, el Director Nacional del Instituto de Previsión Social, delega la facultad de operar la cuenta corriente bancaria comercial denominada Giradora Local N° 39300061161, del Centro de Atención Previsional Integral IPS San Vicente de Tagua Tagua, abierta en el Banco del Estado de Chile.-
