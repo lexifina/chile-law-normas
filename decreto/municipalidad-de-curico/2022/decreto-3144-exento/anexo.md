@@ -1,0 +1,4 @@
+CITACIÓN
+El Director de Obras de la Municipalidad de Curicó, que suscribe, tiene el agrado de invitar a Ud. a audiencia de invalidación el día jueves 8 de septiembre de 2022, a las 10:30 Hrs., a objeto de formular las alegaciones, reclamaciones o impugnaciones que considere procedente en defensa de sus intereses, de acuerdo a decreto exento N° 3.144, de fecha 22.06.2022, respecto de invalidación de Certificado de Informes Previos N° 2816/2022, de fecha 10.03.2022, otorgado al predio Rol de avalúo N° 8024-15, a celebrarse en dependencias de la Dirección de Obras Municipales, calle Estado N° 279, de la ciudad de Curicó.
+De acuerdo a lo anterior, le envía a Ud. copia del decreto exento N° 3.144, de fecha 22.06.2022, dándose así por notificado del referido documento.
+Curicó, agosto de 2022.- Sin otro particular, le saluda atentamente, Thelmo Patricio Mora Quiñones, Director de Obras Municipales.
