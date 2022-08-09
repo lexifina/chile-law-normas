@@ -1,1 +1,0 @@
-Artículo tercero: Derógase el decreto exento Nº 187, de 2014, del Ministerio de Agricultura, que dispone orden de subrogación del Secretario/a Regional Ministerial de Agricultura de la Región de Aysén.
