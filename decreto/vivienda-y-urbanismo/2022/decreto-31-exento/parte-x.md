@@ -1,0 +1,3 @@
+1º.- Apruébase el programa de expropiaciones de terrenos destinados al proyecto "Mejoramiento Av. Gabriela Mistral, entre Av. Andes y Pablo Neruda, Temuco", de la comuna de Temuco, Región de la Araucanía, Código B.I.P. 40027574-0, según dan cuenta los Planos de Expropiaciones Lote 01, Lote 01a, Lote 02, Lote 03, Lote 04, Lote 05, Lote 06 y Lote 07, elaborados por el Servicio de Vivienda y Urbanización de la Región de la Araucanía, referidos a los inmuebles que se singularizan a continuación:
+Superficie total aproximada a expropiar: 6.648,68 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cautín, si lo hubiere.
