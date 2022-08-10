@@ -1,0 +1,1 @@
+Artículo tercero.- Derógase la ley N° 21.206 , que prorrogó por cinco años, a contar del 31 de enero de 2020, el procedimiento simplificado de regularización de loteos a que se refiere el artículo 1 de la ley N° 20.234.".
