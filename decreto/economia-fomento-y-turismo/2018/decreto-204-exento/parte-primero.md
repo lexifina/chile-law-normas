@@ -1,4 +1,0 @@
-Artículo primero: Fíjese, en caso de ausencia o impedimento del titular, el siguiente orden de subrogación para el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Magallanes y de la Antártica Chilena:
-1°.- Doña Victoria Cortés Schiattino, cédula nacional de identidad N° 15.310.086-1, Secretaria Regional Ministerial de Trabajo y Previsión Social de la Región de Magallanes y de la Antártica Chilena.
-2°.- Don José Fernández Dübrock, cédula nacional de identidad Nº 6.460.478-3, Secretario Regional Ministerial de Agricultura de la Región de Magallanes y de la Antártica Chilena.
-3°.- Don Marco Antonio Mella Bórquez, cédula nacional de identidad Nº 7.166.514-3, Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y de la Antártica Chilena.
