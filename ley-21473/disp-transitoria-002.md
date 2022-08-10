@@ -1,0 +1,1 @@
+Artículo segundo.- Plazo para dictar los reglamentos. Los reglamentos señalados en el artículo 38 serán dictados dentro de los ciento veinte días siguientes a la fecha de la entrada en vigencia de esta ley.
