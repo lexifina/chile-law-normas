@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las enmiendas al Convenio Internacional sobre Búsqueda y Salvamento Marítimos , 1979, enmendado, adoptadas por la resolución MSC.155(78), de 20 de mayo de 2004, del Comité de Seguridad Marítima, MSC, de la Organización Marítima Internacional; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
