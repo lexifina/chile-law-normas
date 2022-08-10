@@ -1,0 +1,1 @@
+Artículo primero.- Los asentamientos irregulares que se encuentren en trámite de regularización a la fecha de publicación de esta ley y que no hayan obtenido la recepción definitiva, podrán acogerse a sus disposiciones, en todo aquello que les resulte favorable.
