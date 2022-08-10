@@ -1,0 +1,2 @@
+Artículo único: Modifícase la integración de la Mesa Público-Privada y actualícese el Plan de Acción de la Zona de Interés Turístico "Cabo de Hornos", incorporando a la Universidad de Magallanes.
+La modificación de la integración de la Mesa Público-Privada de la Zona de Interés Turístico "Cabo de Hornos", se publicará en la página institucional: www.subturismo.gob.cl, quedando a disposición del público para consulta, a partir de la dictación del presente acto.
