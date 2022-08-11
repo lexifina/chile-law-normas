@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y la página web del Instituto de Salud Pública.- Alexis Aceituno Álvarez, Jefe Subdepartamento de Registro Sanitario de Productos Farmacéuticos Bioequivalentes, Agencia Nacional de Medicamentos.
