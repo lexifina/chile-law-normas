@@ -1,0 +1,1 @@
+Segundo.- El documento anexo "Contenidos para la Capacitación en Reanimación Cardiopulmonar Básica y Uso de Desfibrilador Externo Automático en Caso de Emergencia" se encuentra debidamente impreso, foliado y anexo al presente decreto, entendiéndose formar parte integrante del presente documento.
