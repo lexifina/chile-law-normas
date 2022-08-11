@@ -1,0 +1,3 @@
+1. Desígnase a don Rodrigo Monardes Vignolo, RUT Nº 13.575.116-2, Asesor de Asuntos Internacionales de la Coordinación de Finanzas y Asuntos Internacionales del Ministerio de Hacienda, como representante del Ministro de Hacienda en la Comisión Técnica establecida en el artículo 4° de la ley Nº 18.634 .
+2. Determínase que, por razones impostergables de buen servicio, el Sr. Monardes Vignolo asumirá sus funciones a contar desde la fecha de la presente resolución exenta, sin esperar su total tramitación.
+3. Déjase sin efecto, la resolución exenta Nº 239, de 13 de septiembre de 2018, del Ministerio de Hacienda.
