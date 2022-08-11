@@ -1,0 +1,3 @@
+Declárese situación de emergencia agrícola en las regiones de Arica y Parinacota, Tarapacá, Antofagasta, Araucanía, Aysén, y Magallanes y Antártica Chilena, por los efectos de daño productivo derivados de las externalidades del mercado mundial de fertilizantes producido hasta el 31 de diciembre de 2022 y la afectación productiva descrita en los considerandos precedentes.
+1. Determínese que las ayudas que tengan lugar en el marco de la presente resolución serán otorgadas y estarán destinadas a productores forestales, agrícolas, apícolas y ganaderos de la región anteriormente indicada, acorde a los procedimientos y/o lineamientos que disponga la autoridad competente.
+2. Remítase una copia de la presente resolución a la Dirección de Presupuestos.
