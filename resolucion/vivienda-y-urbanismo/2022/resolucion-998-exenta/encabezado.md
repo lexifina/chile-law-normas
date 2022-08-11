@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN N° 512 EXENTA (V. Y U.), DE 2022, QUE AUTORIZA A LA SECRETARÍA REGIONAL MINISTERIAL DE VIVIENDA Y URBANISMO DE LA REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS, DEL PROGRAMA DE SUBSIDIO DE ARRIENDO DE VIVIENDA, REGULADO POR EL DS N° 52 (V. Y U.), DE 2013, PARA FAMILIAS RESIDENTES DEL CONJUNTO HABITACIONAL BALTAZAR CASTRO DE LA COMUNA DE RANCAGUA
+Santiago, 8 de agosto de 2022.- Hoy se resolvió lo que sigue:
+Núm. 998 exenta.
+Vistos:
+a) El DS N° 52 (V. y U.), de 2013, que regula el Programa Habitacional para el Arriendo de Vivienda y en especial lo dispuesto en sus artículos 12 y 13;
+b) La resolución exenta N° 512 (V. y U.), de 2022, que autoriza a llamar a postulación en condiciones especiales para el otorgamiento de subsidios, del Programa de Subsidio de Arriendo de Vivienda, regulado por el DS N° 52 (V. y U.), de 2013, a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins, para familias residentes del Conjunto Habitacional Baltazar Castro de la comuna de Rancagua, de la Región del Libertador General Bernardo O'Higgins;
+c) El oficio ordinario N° 652, de fecha 9 de mayo de 2022, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins, por el que solicita modificación de la resolución exenta indicada en el Visto b) precedente;
+d) El correo electrónico, de fecha 7 de junio de 2022, del Jefe del Departamento de Planes y Programas de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador General Bernardo O'Higgins, en el que incluye propuesta de modificaciones a la resolución exenta citada en el Visto b), y
+Considerando:
+a) Que por el oficio ordinario citado en el Visto c) y el correo citado en el Visto d), se solicita modificación de la resolución exenta indicada en el Visto b) precedente y se adjunta propuesta de las modificaciones, a fin de flexibilizar las condiciones dispuestas en el llamado respectivo.
+b) Que, se estima necesario modificar la resolución exenta antes indicada para posibilitar la postulación de las familias arrendatarias del Conjunto Habitacional Baltazar Castro de la comuna de Rancagua, acogido al Programa de Regeneración de Conjuntos Habitacionales, quienes requieren este apoyo, pues están en una situación especial de urgente necesidad habitacional.
+c) Los correos electrónicos de fechas 23 de junio y 8 de agosto, ambos de 2022, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica, ambos de este Ministerio, respectivamente, con el tenor del presente acto administrativo.
+Resuelvo:
