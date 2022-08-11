@@ -1,0 +1,1 @@
+Autorízase a British American Tobacco Chile Operaciones S.A., RUT Nº 90.286.000-2, para la comercialización en el país de la marca de productos de tabaco Pall Mall, en sus variantes Azul XL Big Pack, Gris XL Big Pack y Rojo XL Big Pack, todas ellas en formato cajetilla dura de 40 cigarrillos, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
