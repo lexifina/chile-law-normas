@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones a la empresa GTD Teleductos S.A., RUT Nº 88.983.600-8, con domicilio en calle Moneda N° 920, piso 11, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para rectificar las coordenadas geográficas del extremo B, denominado "Monticello Rancagua", del Tramo de Fibra Óptica Buin - Monticello Rancagua, autorizado por decreto exento N° 20, de 2022 , según se indica a continuación:
+Los plazos, ubicaciones y demás características técnicas, no contempladas en la presente modificación permanecerán inalterables, conforme al decreto exento N° 20, de 2022, del Ministerio de Transportes y Telecomunicaciones, que modificó la concesión.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
