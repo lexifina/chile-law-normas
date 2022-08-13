@@ -1,0 +1,5 @@
+1º Otórgase a Vía Aurora VR46 SpA, concesión eléctrica provisional para efectuar los estudios correspondientes al proyecto de transmisión de energía eléctrica denominado "Línea de Transmisión 23 kV Parque Solar Colina - Las Tórtolas".
+2º La presente concesión provisional se otorga en conformidad con la Ley General de Servicios Eléctricos, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+3º El plazo de la concesión provisional será de dos años, contados desde la publicación en el Diario Oficial de la resolución que otorga la concesión eléctrica provisional, iniciándose en dicho momento los estudios que se autorizan, los que se realizarán de manera conjunta y/o simultánea, de acuerdo con el siguiente cronograma:
+4º La concesión provisional que por este acto se otorga no exime el cumplimiento de las demás obligaciones legales, como lo es el acatamiento de la legislación ambiental.
+5º La presente resolución deberá ser reducida a escritura pública por el interesado, antes de treinta días contados desde su publicación en el Diario Oficial.
