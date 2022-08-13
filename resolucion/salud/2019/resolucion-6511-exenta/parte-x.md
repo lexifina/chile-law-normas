@@ -1,7 +1,8 @@
 I.- Delégase en el Jefe(a) del Departamento de Gestión de Personas, en materias afectas al trámite de toma de razón, las facultades que se indican, todas circunscritas en el marco de la gestión de la gestión de la Institución:
 Disponer el cese en el cargo del personal del establecimiento por declaración de vacancia en el caso de las leyes 18.834, 19.664 y 15.076, según las siguientes causales:
-- Salud irrecuperable de las leyes; - Pérdida sobreviniente de alguno de los requisitos de ingreso a la Administración del Estado;
+- Salud irrecuperable de las leyes;
+- Pérdida sobreviniente de alguno de los requisitos de ingreso a la Administración del Estado;
 - Calificación del funcionario en lista de Eliminación o Condicional, de acuerdo con lo dispuesto en el artículo 50 del DFL 29/2004 del Ministerio de Hacienda, que fijó el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834 y en el caso de los profesionales funcionarios según lo establecido en el artículo 74 del decreto supremo Nº 110 de 1963, que aprueba el reglamento para la aplicación de la ley Nº 15.076, que fija el estatuto para los médico-cirujanos, farmacéuticos o químico-farmacéuticos, bioquímicos y cirujanos dentistas.
 II.- Todas las resoluciones que dicte el delegado en virtud de la facultad que por este acto se le atribuye deberán llevar, antes de la firma, la glosa "Por facultad delegada del Director del Servicio de Salud Ñuble" y expresar, además, que se dictan en virtud de la presente resolución delegatoria, individualizándola en su parte considerativa con número y fecha.
 III.- La presente resolución tendrá vigencia a contar de la fecha de su publicación en el Diario Oficial.
-IV.- Pónese término a la resolución afecta Nº 6, de 24 de enero de 2018 , y a toda otra resolución referida a la misma materia.
+IV.- Pónese término a la resolución afecta Nº 6, de 24 de enero de 2018, y a toda otra resolución referida a la misma materia.
