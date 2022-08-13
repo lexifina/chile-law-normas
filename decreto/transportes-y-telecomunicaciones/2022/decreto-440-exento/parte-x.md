@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provee infraestructura física para telecomunicaciones, cuya titular es SBA Torres Chile SpA, RUT Nº 76.497.518-9, con domicilio en Málaga Nº 50, oficina 52, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para eliminar una (1) torre, denominada "Chillán Estadio" etapa 1, autorizada por decreto exento Nº 388 de 2021 , según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
