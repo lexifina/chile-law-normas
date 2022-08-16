@@ -1,0 +1,1 @@
+Tercero: Las facultades que por el presente acto administrativo se delegan comprenden además las de dictar los actos administrativos que complementen y/o aclaren, modifiquen, rectifiquen, dejen sin efecto, pongan término anticipado, revoquen o invaliden los actos administrativos que suscriba el/la Subdirector/a de Alta Dirección Pública y el/la Secretaría/o Técnico/a.
