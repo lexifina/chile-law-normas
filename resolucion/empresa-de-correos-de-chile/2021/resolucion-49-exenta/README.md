@@ -1,6 +1,6 @@
 # Resolución 49 EXENTA de 2021, Empresa de Correos de Chile: FIJA TARIFAS PARA EL SERVICIO CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES, DOCUMENTO EXPRESS, PAQUETE DOMICILIO, PAQUETE SUCURSAL, PEQUEÑO PAQUETE INTERNACIONAL, SERVICIO OPCIONAL DE EMBALAJE, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA INTERNACIONAL, EMS Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DEL MERCADO PERSONA, DE LA EMPRESA DE CORREOS DE CHILE, Y DEJA SIN EFECTO LAS RESOLUCIONES EXENTAS QUE SE SEÑALAN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1170757&idVersion=2022-01-03>
-- Date: 2022-01-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de enero de 2022 (2022-01-03); publicada en el Diario Oficial el 3 de enero de 2022, promulgada el 17 de diciembre de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1170757&idVersion=2022-08-16>
+- Date: 2022-08-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de agosto de 2022 (2022-08-16))
 - Text layer: html
 - Units: full text (no article headings found)
