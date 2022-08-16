@@ -1,0 +1,1 @@
+Artículo primero: Fíjense los antecedentes que deberá presentar y acompañar el interesado que solicite a InvestChile la carta de patrocinio a que alude la letra b) del artículo 63 del decreto Nº 177, de 2022, del Ministerio del Interior y Seguridad Pública .
