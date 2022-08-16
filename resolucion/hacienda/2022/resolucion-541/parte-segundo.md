@@ -1,0 +1,2 @@
+Segundo: Delégase la facultad de firmar "Por orden del Director/a", de la Dirección Nacional del Servicio Civil, el/la Secretario/a Técnica del Consejo de Alta Dirección Pública, respecto de:
+1. Certificados o certificación que acredita la integración en una determinada nómina de candidatos/as, con ocasión de la realización de un concurso público para la provisión de cargos regulados por las normas del Sistema de Alta Dirección Pública.
