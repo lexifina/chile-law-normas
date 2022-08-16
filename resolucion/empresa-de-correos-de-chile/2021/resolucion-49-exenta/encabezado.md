@@ -1,5 +1,0 @@
-FIJA TARIFAS PARA EL SERVICIO CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES, DOCUMENTO EXPRESS, PAQUETE DOMICILIO, PAQUETE SUCURSAL, PEQUEÑO PAQUETE INTERNACIONAL, SERVICIO OPCIONAL DE EMBALAJE, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA INTERNACIONAL, EMS Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DEL MERCADO PERSONA, DE LA EMPRESA DE CORREOS DE CHILE, Y DEJA SIN EFECTO LAS RESOLUCIONES EXENTAS QUE SE SEÑALAN
-Núm. 49 exenta.- Santiago, 17 de diciembre de 2021.
-Vistos y considerando:
-El DFL Nº 10 de 1981 y el artículo 5º del decreto Nº 642 de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 86/2021 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Undécima Ordinaria, de fecha 30 de noviembre de 2021; la resolución Nº 7 de 2019, de Contraloría General de la República; y en uso de las facultades que me confiere la resolución exenta Nº 91 de 2019 y la resolución exenta Nº 25 de 2021, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-Resolución:
