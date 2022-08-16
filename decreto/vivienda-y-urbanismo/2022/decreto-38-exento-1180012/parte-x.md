@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Servicio de Vivienda y Urbanización, Región de Aysén del General Carlos Ibáñez del Campo, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Aysén.
+Orden de subrogación Nº 1, Alejandro Mauricio Cortés Molina, RUN Nº 8.975.795-9 a contar del 25 de abril de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Servicio de Vivienda y Urbanización, Región de Aysén del General Carlos Ibáñez del Campo, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región de Aysén.
+Orden de subrogación Nº 2, Eduardo del Carmen Navarro Carrasco, RUN Nº 9.059.511-3 a contar del 25 de abril de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaria de Vivienda y Urbanismo.
