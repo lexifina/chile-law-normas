@@ -1,0 +1,1 @@
+Artículo cuarto: La presente resolución estará disponible en forma permanente y gratuita para todos los interesados en formato Portable Document Format (*.pdf), en el sitio web de InvestChile, www.investchile.gob.cl.

@@ -1,0 +1,1 @@
+Artículo quinto: Se hace presente que la Estrategia de Fomento de la Inversión Extranjera vigente al momento de la dictación de esta resolución está contenida en el decreto Nº 72, de 2022, del Ministerio de Economía, Fomento y Turismo.
