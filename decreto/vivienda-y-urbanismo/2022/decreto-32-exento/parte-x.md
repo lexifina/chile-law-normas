@@ -1,0 +1,3 @@
+1.- Apruébase el siguiente programa de expropiaciones para el año 2022 y siguientes, en la Región del Biobío, para la adquisición de los inmuebles ubicados en la comuna de San Pedro de la Paz, destinados a la ejecución del Proyecto "Habilitación Conjunto Habitacional Michaihue 716 para la Regeneración San Pedro de La Paz", código BIP 40032654-0, y que se singularizan a continuación:
+Superficie de terreno aproximada a expropiar: 7.987,45 metros cuadrados. Superficie total de superficie edificada aproximada a expropiar: 7.249,28 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
