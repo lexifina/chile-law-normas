@@ -1,0 +1,5 @@
+FIJA TARIFAS PARA EL SERVICIO CARTA CORREOS, CARTA NORMAL INTERNACIONAL, CASILLAS Y CLASIFICADORES, DOCUMENTO EXPRESS, PAQUETE DOMICILIO, PAQUETE SUCURSAL, PEQUEÑO PAQUETE INTERNACIONAL, SERVICIO OPCIONAL DE EMBALAJE, COURIER INTERNACIONAL DE SALIDA DE CORREOSCHILE, ENCOMIENDA INTERNACIONAL, EMS Y LOS SERVICIOS ADICIONALES NACIONALES E INTERNACIONALES QUE SE SEÑALAN, TODOS DEL MERCADO PERSONA, DE LA EMPRESA DE CORREOS DE CHILE Y DEJA SIN EFECTO LA RESOLUCIÓN EXENTA QUE SE SEÑALA
+Núm. 47 exenta.- Santiago, 8 de agosto de 2022.
+Vistos y considerando:
+El DFL N° 10 de 1981 y el artículo 5° del decreto N° 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo N° 78/2022 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Décima Ordinaria, de fecha 20 de julio de 2022; la resolución N° 7, de 2019, de Contraloría General de la República; y en uso de las facultades que me confiere la resolución exenta N° 91, de 2019, y la resolución exenta N° 23, de 2022, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
