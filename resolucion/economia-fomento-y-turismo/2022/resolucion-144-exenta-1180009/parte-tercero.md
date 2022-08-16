@@ -1,0 +1,1 @@
+Artículo tercero: Los documentos que presenten los interesados a InvestChile deberán adjuntarse en formato Portable Document Format (*.pdf) y si se encuentran en un idioma distinto del español o inglés, se tendrá que acompañar la respectiva traducción.
