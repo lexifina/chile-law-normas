@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 10 de febrero de 2022.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Francisco Galli Basili, Ministro del Interior y Seguridad Pública (S).- Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Alejandro Weber Pérez, Ministro de Hacienda (S).- Máximo Pavez Cantillano, Ministro Secretario General de la Presidencia (S).- Jorge Poblete Aedo, Ministro de Educación (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente, Cristián García-Huidobro Correa, Subsecretario del Interior (S).
