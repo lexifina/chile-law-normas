@@ -1,0 +1,3 @@
+1º. Desígnase, a contar del 11 de abril del año 2022, como Presidenta del directorio de la Empresa Televisión Nacional de Chile a la señora Andrea Carolina Fresard Lemmermann, cédula nacional de identidad Nº 15.318.328-7, de acuerdo a lo establecido en la letra a) del artículo 4º de la ley Nº 19.132 .
+2º. Déjase constancia que la persona designada asumirá de inmediato sus funciones por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+3º. Impútese el gasto que signifique el presente decreto a la Partida 20, Capítulo 02, Programa 01, Subtítulo 21 del Ministerio Secretaría General de Gobierno, Empresa Televisión Nacional de Chile, vigente para el año 2022.
