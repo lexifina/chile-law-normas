@@ -1,0 +1,3 @@
+1°. Desígnase, a contar del 11 de abril del año 2022, como Presidenta del Consejo Nacional de Televisión a la señora Alia Faride Zerán Chelch, cédula nacional de identidad N° 6.268.255-8, de acuerdo a lo establecido en la letra a) del artículo 2° de la ley N° 18.838.
+2°. Déjase constancia que la persona designada asumirá de inmediato sus funciones por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+3°. Impútese el gasto que signifique el presente decreto a la Partida 20, Capítulo 02, Programa 01, Subtítulo 21 del Ministerio Secretaría General de Gobierno, Consejo Nacional de Televisión, vigente para el año 2022.
