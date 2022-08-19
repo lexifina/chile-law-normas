@@ -24,13 +24,22 @@ a sus leyes orgánicas, o de
 productos, animales, mercancías u
 otras especies provenientes de los
 fundos de su propiedad.
+Asimismo, la Dirección General LEY 19806
+del Crédito Prendario efectuará Art. 51
+los remates de las especies D.O. 31.05.2002
+incautadas o decomisadas de
+conformidad con la Ley de
+Alcoholes, que mantendrá bajo
+su custodia. El remate se LEY 19925
+efectuará una vez que lo autorice Art. QUINTO
+el tribunal respectivo. D.O. 19.01.2004
 Inc. 3° Art. 32 La Dirección General del Crédito
 DFL. 263 de 1953. Prendario podrá, por intermedio
 Art. 38 DFL. de sus funcionarios especialmente
 33 de 1983. designados para este objeto,
 adquirir una o más de las especies
-que se subasten en conformidad a lo
-dispuesto en el Título VI, con el
-objeto de venderlas directamente al
-público, a través de sus
-Almacenes de Ventas.
+que se subasten en conformidad a
+lo dispuesto en el Título VI, con
+el objeto de venderlas
+directamente al público, a través
+de sus Almacenes de Ventas.

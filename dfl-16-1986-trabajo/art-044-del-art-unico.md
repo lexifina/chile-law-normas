@@ -10,7 +10,7 @@ interés que el Director General
 determine conforme al artículo 10°,
 letra c), de este texto, salvo los
 siguientes casos:
-1°.- Cuando se tratare de especies
+1°.- Cuando se tratare de especie
 de propiedad Fiscal o Municipal, y
 2°.- Cuando en la recepción de la
 prenda no se hayan observado las

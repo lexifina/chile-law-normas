@@ -30,9 +30,9 @@ dito 10 II
 tabilidad 10 II
 Jefaturas B
 4 Administrador 11 I
-6 Administrador 12 I
-6 Administrador 13 II
-1 Visitador Jefe 13 II
+7 Administrador 12 I LEY 18704
+7 Administrador 13 II Art. 1º
+1 Visitador Jefe 13 II D.O. 04.05.1988
 Abogados
 1 Abogado 6 I
 Asistentes So-
@@ -42,21 +42,21 @@ cial 14 II
 Contadores
 2 Contador 12 I
 4 Contador 14 II
-2 Contador 15 II
-4 Contador 16 II
-3 Contador 17 III
+4 Contador 15 II LEY 18704
+4 Contador 16 II Art. 1º
+3 Contador 17 III D.O. 04.05.1988
 2 Contador 18 III
 Peritos Tasadores
 2 Perito Tasador 14
 4 Perito Tasador 15
-5 Perito Tasador 16
-6 Perito Tasador 17
-7 Perito Tasador 18
+6 Perito Tasador 16 LEY 18704
+7 Perito Tasador 17 Art. 1º
+7 Perito Tasador 18 D.O. 04.05.1988
 Oficiales Admi-
 nistrativos
-8 Oficial Adminis-
-trativo 14 I
-10 Oficial Adminis-
+9 Oficial Adminis- LEY 18704
+trativo 14 I Art. 1º
+11 Oficial Adminis- D.O. 04.05.1988
 trativo 15 I
 12 Oficial Adminis-
 trativo 16 II
@@ -83,5 +83,6 @@ Auxiliares
 1 Auxiliar 26 II
 1 Auxiliar 28 III
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-268 Total
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+276 Total LEY 18704
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Art. 2º
+D.O. 04.05.1988
