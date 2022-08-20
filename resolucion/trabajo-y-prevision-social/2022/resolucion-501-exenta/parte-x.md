@@ -1,0 +1,3 @@
+1) Dese inicio al proceso de encasillamiento del personal de las plantas de la Dirección del Trabajo, de conformidad a lo previsto en los artículos segundo y tercero transitorios, del DFL N° 1, de 2022, del Ministerio de Hacienda y numerales 1, 2 y 3, del artículo cuarto transitorio de la ley N° 21.327.
+2) Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el artículo 48, de la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+3) Comuníquese la presente resolución exenta a través de los sitios web institucionales y/o de otros medios de difusión del Servicio.
