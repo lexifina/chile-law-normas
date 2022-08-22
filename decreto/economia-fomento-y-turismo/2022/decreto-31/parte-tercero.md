@@ -1,0 +1,1 @@
+Artículo tercero: El gasto que demande este decreto deberá imputarse a la partida 07, capítulo 21, programa 01, subtítulo 23, ítem 03, asignación 001, del presupuesto vigente de la Agencia de Promoción de la Investigación Extranjera, correspondiente al año 2022.
