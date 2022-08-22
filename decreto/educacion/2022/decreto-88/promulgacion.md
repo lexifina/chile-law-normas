@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, notifíquese, y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Marco Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo (decreto supremo acepta renuncia no voluntaria presentada por don Jorge Rodrigo Avilés Barros al cargo de Superintendente de Educación Superior) para su conocimiento.- Saluda atentamente a usted, Verónica Figueroa Huencho, Subsecretaria de Educación Superior.

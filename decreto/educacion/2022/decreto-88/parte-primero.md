@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia no voluntaria presentada por don Jorge Rodrigo Avilés Barros, RUT Nº 15.644.716-1, al cargo de Superintendente de Educación Superior, a contar del día 2 de abril de 2022.
