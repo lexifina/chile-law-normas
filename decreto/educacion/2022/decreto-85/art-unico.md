@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1 de marzo de 2022, la renuncia voluntaria presentada por doña María Soledad Carvallo Pardo, RUN Nº 8.382.342-9, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Talca.
