@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 23 de marzo de 2022, la renuncia de doña Loreto Alejandra Seguel King, cédula nacional de identidad N° 9.306.706-1, a la calidad de miembro y Presidenta del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
