@@ -1,0 +1,1 @@
+Artículo primero: Acéptese, a contar del 1 de abril de 2022, la renuncia no voluntaria de don Andrés Rodríguez Rowe, cédula nacional de identidad N° 8.690.055-6, en el cargo de Director de la Agencia de Promoción de la Inversión Extranjera, grado 1, primer nivel Jerárquico, plaza afecta al Sistema de Alta Dirección Pública.
