@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Hans Williams Samuel Curamil Aniñir, cédula de identidad N° 15.881.083-2, al cargo de Secretario Regional Ministerial de Agricultura, Región de la Araucanía, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4° de la EUS.
+2° Déjese establecido que don Hans Williams Samuel Curamil Aniñir no se encuentra sometido a Sumario Administrativo.
