@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Felipe Andrés Henríquez Raglianti, cédula de identidad N° 15.516.582-0, al cargo de Secretario Regional Ministerial de Agricultura, Región de Aysén del General Carlos Ibáñez del Campo, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5° de la EUS.
+2° Déjese establecido que don Felipe Andrés Henríquez Raglianti no se encuentra sometido a Sumario Administrativo.
