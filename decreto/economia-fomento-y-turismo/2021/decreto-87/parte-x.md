@@ -1,0 +1,9 @@
+1. Comisiónese, a don José Luis Uriarte Campos, RUN N° 13.273.200-0, Subsecretario de Turismo, Autoridad, Planta, grado C de la EUS de la Subsecretaría de Turismo, a la ciudad de Madrid, España, entre los días 28 de noviembre al 4 de diciembre de 2021, donde participará en la 24° Asamblea General de la OMT, de acuerdo a lo señalado en el "Considerando".
+2. Páguese, a don José Luis Uriarte Campos, con ocasión de la referida comisión de servicio, un viático por un monto total de US$1.902,91 de acuerdo al siguiente detalle:
+3. Déjase constancia:
+Que, no se pagará viático por los días 28 de noviembre y 4 de diciembre de 2021, debido a que el Subsecretario de Turismo se encontrará en vuelo de ida y regreso.
+Que, mientras permanezca en comisión de servicios don José Luis Uriarte Campos, continuará percibiendo la totalidad de sus remuneraciones en moneda nacional.
+Que, la Subsecretaría de Turismo, costeará los gastos de pasajes aéreos del Subsecretario de Turismo don José Luis Uriarte Campos, por un total de USD$9.379,00.-
+Que, por razones impostergables de buen servicio, se iniciará la presente comisión de servicios sin esperar la total tramitación del presente decreto.
+Que, la Subsecretaría de Turismo autorizará la habilitación de roaming internacional y el reembolso de los gastos que se irroguen a consecuencia del desempeño de funciones con motivo de la Comisión de Servicios, con cargo al ítem o los ítems y asignaciones correspondientes al subtítulo 22, de acuerdo a su naturaleza, previa aprobación de la jefatura directa.
+4. Impútese, el gasto que demande este decreto al programa 01, al ítem 21.01.004 (viáticos por comisiones de servicio al exterior para personal de Planta), ítem 22.05.006 (gastos de roaming) y al Subtítulo 22, por los gastos que se irroguen a consecuencia del desempeño de funciones con motivo de la presente Comisión de Servicios, de acuerdo a su naturaleza, del Presupuesto para el año 2021, de la Subsecretaría de Turismo.
