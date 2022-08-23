@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos a la empresa Telefónica Empresas Chile S.A., RUT Nº 78.703.410-1, con domicilio en Avenida Providencia Nº 111, comuna de Providencia, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria a modificar el tipo de acceso de un Establecimiento Educacional Subvencionado (EES), autorizado mediante decreto exento Nº 493, de 2021, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
