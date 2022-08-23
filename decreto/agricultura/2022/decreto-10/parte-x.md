@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Omar Rashid Sabat Guzmán, cédula de identidad Nº12.994.211-8, al cargo de Secretario Regional Ministerial de Agricultura, Región Metropolitana de Santiago, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don Omar Rashid Sabat Guzmán no se encuentra sometido a Sumario Administrativo.
