@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Juan Carlos Molina Guzmán, cédula de identidad N° 12.661.871-9, al cargo de Secretario Regional Ministerial de Agricultura, Región de Ñuble, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4° de la EUS.
+2° Déjese establecido que don Juan Carlos Molina Guzmán no se encuentra sometido a Sumario Administrativo.
