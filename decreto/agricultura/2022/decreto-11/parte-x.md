@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Joaquín Esteban Arriagada Mujica, cédula de identidad Nº 15.118.124-4, al cargo de Secretario Regional Ministerial de Agricultura, Región del Libertador General Bernardo O'Higgins, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4º de la EUS.
+2º Déjese establecido que don Joaquín Esteban Arriagada Mujica no se encuentra sometido a Sumario Administrativo.
