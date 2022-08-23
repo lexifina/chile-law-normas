@@ -1,0 +1,2 @@
+1° Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Eduardo Ernesto Winkler Hechenleitner, cédula de identidad N° 13.848.389-4, al cargo de Secretario Regional Ministerial de Agricultura, Región de Los Lagos, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 4° de la EUS.
+2° Déjese establecido que don Eduardo Ernesto Winkler Hechenleitner, no se encuentra sometido a Sumario Administrativo.
