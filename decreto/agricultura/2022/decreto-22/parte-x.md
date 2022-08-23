@@ -1,0 +1,1 @@
+Acéptase, a contar del 18 de marzo de 2022, la renuncia presentada por don Claudio Rodrigo Munita Necochea, cédula de identidad Nº 5.168.394-3, al cargo de Director Ejecutivo de la Corporación Nacional Forestal.
