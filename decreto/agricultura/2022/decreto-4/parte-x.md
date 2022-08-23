@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Jorge Luis Heiden Campbell, cédula de identidad Nº 13.211.399-8, al cargo de Secretario Regional Ministerial de Agricultura, Región de Arica y Parinacota, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5º de la E.U.S.
+2º Déjese establecido que don Jorge Luis Heiden Campbell no se encuentra sometido a Sumario Administrativo.
