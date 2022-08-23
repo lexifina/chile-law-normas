@@ -1,0 +1,2 @@
+1º Acéptese, a contar del día 11 de marzo de 2022, la renuncia presentada por don Fernando Osvaldo Chiffelle Ruff, cédula de identidad Nº 8.053.246-6, al cargo de Secretario Regional Ministerial de Agricultura Región de Tarapacá, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5º de la EUS.
+2º Déjese establecido que don Fernando Osvaldo Chiffelle Ruff, no se encuentra sometido a Sumario Administrativo.
