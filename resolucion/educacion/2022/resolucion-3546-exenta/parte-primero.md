@@ -1,0 +1,1 @@
+Artículo primero: Distribúyanse los recursos financieros que se señalan, para el pago de la subvención por refuerzo educativo del año 2022, a las regiones y en los montos que se indican a continuación:
