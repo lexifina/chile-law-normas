@@ -1,0 +1,1 @@
+Artículo segundo: Establézcase que el gasto que irroguen los actos de transferencia que dicten las Secretarías Regionales Ministeriales de Educación respecto de los recursos antes señalados, deberán imputarse a la partida 09.01.20.24.01.259 de la Ley Nº 21.395, de Presupuestos del Sector Público correspondiente al año 2022.
