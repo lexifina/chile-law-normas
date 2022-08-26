@@ -1,0 +1,6 @@
+APRUEBA EL NUEVO REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD AYSÉN Y DEROGA EL DECRETO CONTENIDO EN EL DS Nº 5, DE 1997, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 94 exento.- Santiago, 19 de abril de 2022.
+Vistos:
+Lo dispuesto en las leyes Nºs. 16.395, artículo 24º, 11.764, artículo 134º y 17.538, artículo único; decreto supremo Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social, que contiene el Reglamento General para los Servicios de Bienestar Fiscalizados por la Superintendencia de Seguridad Social; en el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el DS Nº 71 de 2022, del Ministerio del Interior y Seguridad Pública, que nombra a Ministros de Estado; en el DS Nº 14, de 2022, del Ministerio del Trabajo y Previsión Social, que nombra al Subsecretario de Previsión Social; lo informado por la Superintendencia de Seguridad Social; la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile; en la resolución Nº 7, de 26 de marzo de 2019, de la Contraloría General de la República.
+Decreto:
+Derógase el Reglamento contenido en el DS Nº 5, de 1997, del Ministerio del Trabajo y Previsión Social , y apruébase, el Reglamento del Servicio de Bienestar del Servicio de Salud Aysén, cuyo texto es el siguiente:
