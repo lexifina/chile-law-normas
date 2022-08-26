@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- M. Emilia Undurraga M., Ministra de Agricultura.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Zoran Ostoic Marroquín, Jefe de Gabinete, Subsecretario de Agricultura.
