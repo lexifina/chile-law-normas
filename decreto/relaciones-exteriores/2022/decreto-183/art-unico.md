@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974, enmendado, adoptadas por la resolución: MSC. 317 (89), de 20 de mayo de 2011, del Comité de Seguridad Marítima, MSC, de la Organización Marítima Internacional; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
