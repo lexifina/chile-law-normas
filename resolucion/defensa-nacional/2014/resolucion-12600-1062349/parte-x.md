@@ -1,2 +1,0 @@
-Por resolución DGTM y MM Ord. Nº 12.600/190 Vrs, del 9 abril de 2014, se aprueba Circular DGTM y MM Ord. Nº A-41/013, de la misma fecha, que establece las condiciones para el otorgamiento de autorización de zarpe, informe de recalada y reporte de posiciones de embarcaciones deportivas nacionales.
-El texto íntegro de esta Circular está publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl)
