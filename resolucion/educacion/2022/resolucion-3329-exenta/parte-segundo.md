@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que los profesionales de la educación que se encuentran en la situación descrita en el artículo anterior podrán completar su proceso de reconocimiento rindiendo el o los instrumentos del Sistema Nacional de Reconocimiento del Desarrollo Profesional Docente, a partir del año siguiente a su incumplimiento.
