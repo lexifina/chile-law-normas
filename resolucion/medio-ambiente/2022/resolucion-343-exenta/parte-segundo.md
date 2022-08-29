@@ -1,0 +1,1 @@
+Artículo segundo. Obligación de remitir datos utilizados en las actividades de muestreo, medición, análisis y/o control. Será obligatoria la entrega de la totalidad de los datos utilizados (datos brutos) para la elaboración de los informes de seguimiento ambiental, para los siguientes subcomponentes:

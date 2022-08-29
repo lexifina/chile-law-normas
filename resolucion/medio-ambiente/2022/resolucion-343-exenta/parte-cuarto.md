@@ -1,0 +1,1 @@
+Artículo cuarto. Plazo y frecuencia de entrega de información. La información solicitada deberá ser remitida en los plazos y frecuencias establecidos en las respectivas Resoluciones de Calificación Ambiental.
