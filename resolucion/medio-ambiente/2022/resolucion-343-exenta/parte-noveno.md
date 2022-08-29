@@ -1,0 +1,1 @@
+Artículo noveno. El análisis de cumplimiento de las Resoluciones de Calificación Ambiental que queden sujetos al cumplimiento de la presente Instrucción, se seguirá realizando según lo que el instrumento de carácter ambiental indique en cada caso.

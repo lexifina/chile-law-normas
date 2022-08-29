@@ -1,0 +1,1 @@
+Artículo séptimo. Reporte de información de línea base ambiental. Análogamente, se deberá reportar información correspondiente a la línea base ambiental asociada a la evaluación ambiental del proyecto, en las materias relacionadas y de acuerdo a las planillas disponibles en el sitio web de la Superintendencia del Medio Ambiente www.sma.gob.cl.
