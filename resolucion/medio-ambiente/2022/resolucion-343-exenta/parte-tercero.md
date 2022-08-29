@@ -1,0 +1,2 @@
+Artículo tercero. Forma y modo de entregar la información requerida. Los datos utilizados para la elaboración de los informes de seguimiento ambiental de los subcomponentes indicados en el artículo precedente, deberán ser remitidos como anexos al informe de seguimiento ambiental, en los formatos Excel establecidos por la SMA para tales efectos.
+Las planillas en formato Excel estarán disponibles en el sitio web de la Superintendencia del Medio Ambiente www.sma.gob.cl y deberán ser llenadas de acuerdo a las instrucciones específicas incorporadas en cada una de ellas.
