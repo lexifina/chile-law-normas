@@ -93,13 +93,9 @@ Art. 38.- Constituye extralimitación de las atribuciones que fija este Reglamen
 (1) Artículo sustituido, por el que aparece en el texto, por el artículo único, letra d), Nº 660 (556), de 26 de junio de 1987.
 Art. 39.- Los superiores que ejerciten las atribuciones disciplinarias deberán guardar la debida reserva y discreción.
 Art. 40.- Se evitará imponer castigos colectivos, en atención a que, generalmente, una acuciosa investigación permite establecer los verdaderos culpables de las faltas que se trata de reprimir.
-Art. 41.- Una vez notificado un castigo, sólo podrá suspenderlo, postergarlo o dejarlo sin efecto, por causa justificada, la autoridad que lo impuso o los superiores de ésta, sobre la base de una reclamación.
-No obstante, si el superior inmediato u otro directo de mayor categoría que la del que aplicó castigo tiene conocimiento oportuno de la sanción impuesta y opina que ella no es suficiente, que se ha procedido con demasiado rigor o que no ha existido falta, deberá ordenar, después de oír al que impuso el castigo, que lo aumente, disminuya o anule, aun cuando no haya mediado una reclamación del inculpado.
-En caso de que el Oficial que impuso el castigo no esté conforme con la apreciación del superior, podrá reclamar en la forma prescrita por este Reglamento.
+Art. 41.- Una vez notificado un castigo, sólo podrá suspenderlo, postergarlo o dejarlo sin efecto, por causa justificada, la autoridad que lo impuso o los superiores de ésta, sobre la base de una reclamación o apelación.
 Art. 42.- El que reiteradamente incurre en erradas aplicaciones de castigos, demuestra falta de criterio para ejercitar las atribuciones disciplinarias, y tal circunstancia deberá estamparse en su Hoja de Vida para los efectos de su calificación.
-Art. 43.- La facultad de sancionar faltas prescribe en el término de seis meses contados desde que tomó conocimiento de ella el superior que debe sancionarlas; pero si un proceso militar o una investigación sumaria administrativa da como resultado que el hecho en cuestión debe ser sancionado disciplinariamente, podrá aplicarse la sanción correspondiente aun después de transcurridos los seis meses a que se ha hecho referencia.(1)
-----------
-(1) Artículo sustituido, por el que aparece en el texto, por el Decreto Supremo (Sub. Guerra) N.° 100, de l-X-1985.
+Art. 43.- La acción disciplinaria contra el personal prescribirá en cuatro años contados desde el día en que éste hubiere incurrido en la acción u omisión que le da origen. No obstante, si hubiere hechos constitutivos de delitos, la acción disciplinaria prescribirá conjuntamente con la acción penal.
 Art. 44.- Salvo circunstancias especiales, los castigos disciplinarios se empezarán a cumplir inmediatamente de impuestos. El cumplimiento de un castigo, sólo puede ser postergado por causas muy justificadas o en virtud de una reclamación del afectado y siempre por orden o con autorización del superior competente
 Art 45.- El hecho de que una falta contra los deberes militares o contra la disciplina haya sido castigada conforme a este Reglamento, no impide que ella pueda ser sometida al ejercicio de una acción penal.
 Art 46.- Todo superior que tenga a sus órdenes Oficiales con atribuciones disciplinarias, deberá imponerse con frecuencia de las Hojas de Vida o Libros de Castigo, para conocer el criterio con que son aplicadas las prescripciones del presente Reglamento. Esta revisión es una garantía para el personal y permite al superior educar el criterio de sus subordinados en cuanto a la apreciación de las faltas cometidas y a la aplicación correcta de las facultades disciplinarias que concede este Reglamento.
@@ -293,7 +289,7 @@ d) Cuando la falta se derive del servicio de guarnición en general, guardias, r
 e) Cuando la falta sea cometida en ausencia de los superiores, con atribuciones disciplinarias, que deban sancionarla.
 Si Oficiales de categoría superior o más antiguos que el Comandante de Guarnición faltaren a lo prescrito en este artículo, el Comandante de Guarnición dará cuenta inmediata a quien corresponda.
 Art. 60.- Por regla general, es competente para conocer de un hecho que debe ser castigado disciplinariamente, el superior jerárquico del presunto culpable.
-Los superiores de un rango más alto son competentes cuando el hecho se ha cometido a su vista o contra su autoridad, por individuos de varias Unidades subordinadas; cuando el castigo ha sido sometido a su resolución; o cuando el superior competente en primera instancia no ha sancionado la acción punible, a pesar de tener conocimiento de ella.
+Los superiores de un rango solo serán competentes cuando el hecho se ha cometido a su vista o contra su autoridad, por individuos de varias unidades subordinadas y/o cuando el castigo ha sido sometido a su resolución, en virtud de lo dispuesto en el artículo siguiente.
 Art. 61.- Si un Oficial carece de atribuciones para sancionar una falta en la forma debida, solicitará que el castigo se aplique por el superior que tenga atribuciones suficientes.
 Art. 62.- Todo Oficial, Suboficial y Clase está autorizado para arrestar preventivamente y privar del derecho de visita a cualquier militar de grado inferior o menos antiguo, siempre que así lo exija el mantenimiento de la disciplina. Esta medida será puesta en conocimiento del superior inmediato, sin pérdida de tiempo, para que el hecho llegue a conocimiento de aquel que deba sancionarlo.
 ----------
@@ -316,7 +312,7 @@ Art. 72.- Cuando cometan la misma falta varios individuos subordinados a diverso
 El personal sometido a una doble subordinación será sancionado por el Oficial de mayor graduación o más antiguo del cual dependa. El de menor graduación o antigüedad dará cuenta a aquél de las faltas que deben castigarse.
 ---------
 (1) Véase el cuadro a que se refiere esta disposición al final de este Reglamento.
-Art. 73.- Cuando un individuo haya cambiado de subordinación después de cometida una falta, pero antes de haber sido sancionado por ella, la atribución de castigar esa falta pasará al superior común del Jefe que debió sancionarla primitivamente y del Jefe que actualmente depende.
+Art. 73.- Cuando haya variado la situación de subordinación de un individuo después de cometida una falta, pero antes de haber sido sancionado por ella, la atribución de castigarla corresponderá a la autoridad bajo cuyo mando se cometió.
 Capítulo VI
 FALTAS A LA DISCIPLINA
 Art. 74.- Se considerarán faltas a la disciplina todas las acciones u omisiones que importen quebrantamiento de los deberes militares o violación de los reglamentos u órdenes de los superiores, relacionados con el servicio, que no alcancen a constituir delito.
@@ -369,16 +365,15 @@ Art. 77.- Los Comandos en Jefe del Ejército, Armada y Fuerza Aérea podrán dic
 RECLAMACIONES
 Capítulo I
 GENERALIDADES
-Art. 78.- Todo miembro de las Fuerzas Armadas cuando estime que se le ha impuesto un castigo injusto o se le ha hecho una anotación en su Hoja de Vida que considera que le afecta en su carrera, tiene derecho a solicitar reconsideración y, posteriormente, interponer reclamación.
-Cuando juzgue que se le ha tratado indebidamente por sus superiores o compañeros, o cuando considere menoscabados sus derechos o atribuciones, entablará sólo reclamación de acuerdo con el procedimiento que para ello se señala en los artículos siguientes, conformándolos a la naturaleza del reclamo.
-Art. 79.- El afectado podrá solicitar al superior que adoptó la medida, su reconsideración. Si éste mantuviera su resolución, aquél podrá reclamar ante el superior directo del jefe y, por conducto regular, hasta el Comandante en Jefe institucional, en materias que digan relación con el mantenimiento de la disciplina, y hasta el Presidente de la República, en aquellos casos en que considere menoscabados sus derechos y atribuciones o cuando la sanción que se aplique sea la de retiro.(1)
-No se podrá interponer reclamación sin que antes se hubiere solicitado reconsideración al castigo o sanción impuesta, salvo el caso mencionado en el inciso segundo del artículo anterior.
------------
-(1) Artículo modificado, como aparece en el texto, por el artículo único, letra k), del Decreto N° 660 (556), de 26 de junio de 1987.
-Art. 80.- En el caso que la sanción fuese impuesta directamente por el Comandante en Jefe institucional, el afectado sólo podrá reclamar ante el Ministro de Defensa Nacional, salvo lo estipulado en el artículo anterior.
+Art. 78.- Todo miembro de las Fuerzas Armadas cuando estime que se le ha impuesto un castigo injusto o se le ha hecho una anotación en su Hoja de Vida que considera que le afecta en su carrera, tiene derecho a solicitar reconsideración y, posteriormente, interponer reclamación y apelación conforme a los artículos siguientes.
+De la misma manera, quien estime que ha sido tratado indebidamente por sus superiores o compañeros, o considere que se le han menoscabado sus derechos o atribuciones podrá recurrir ante sus superiores, entablando los recursos de reclamación y apelación en los términos señalados en los artículos siguientes.
+Art. 79.- El afectado podrá solicitar al superior que adoptó la medida su reconsideración, dentro del plazo de cinco días hábiles contado desde la notificación de la medida. Si este mantuviera su resolución, aquel podrá reclamar ante el superior directo del jefe, en el mismo plazo anterior. No conforme con lo resuelto, el afectado podrá interponer recurso de apelación ante el superior directo del jefe que resolvió la reclamación, en el plazo de cinco días hábiles, quien conocerá en última instancia, sin ulterior recurso.
+Sin perjuicio de lo dispuesto en el inciso anterior y tratándose del castigo disciplinario de licenciamiento del servicio impuesto al personal del cuadro permanente, personal de tropa profesional y gente de mar, siempre se podrá interponer recurso de apelación sucesivo y por conducto regular, hasta el Comandante en Jefe institucional.
+No se podrá interponer reclamación ni apelación, sin que antes se hubiere solicitado reconsideración al castigo impuesto.
+Art. 80.- En el caso que la sanción fuese impuesta directamente por el Comandante en Jefe institucional, el afectado solo podrá reclamar ante el Ministro de Defensa Nacional. En el caso de que se trate de una sanción aplicada por esta última autoridad, solo procederá el recurso de reconsideración ante la misma.
 Art. 81.- Quedan prohibidas las reclamaciones de carácter colectivo. Si un mismo hecho puede dar motivo a varios reclamos, cada uno de los afectados presentará separadamente el suyo.
 Art. 82. Si el reclamante estuviere imposibilitado para hacer las actuaciones por escrito, podrá efectuarlas a nombre suyo cualquier miembro más antiguo de su Unidad.
-Art. 83.- Las reclamaciones no podrán ser presentadas sino después de transcurrida una noche a contar desde el momento en que el reclamante ha tenido conocimiento del hecho que motiva el reclamo, y a más tardar dentro del plazo de tres días.
+Art. 83.- Las reclamaciones no podrán ser presentadas sino después de transcurrida una noche a contar desde el momento en que el reclamante ha tenido conocimiento del hecho que motiva el reclamo, y a más tardar dentro del plazo de cinco días hábiles.
 Capitulo II
 TRAMITES DE RECLAMACION
 Art. 84.- Toda reclamación se hará por escrito y será dirigida al superior directo del Jefe contra el cual se reclama. El escrito correspondiente será entregado por el reclamante a su superior directo, el cual lo hará llegar por conducto regular hasta el Jefe al cual va dirigido.
@@ -393,21 +388,19 @@ Art 89 Derogado (5)
 Art 90 Derogado (6)
 Capítulo III
 APELACION Y TRAMITES POSTERIORES
-Art. 91.- La apelación contra el fallo de una reclamación deberá interponerse en el plazo fatal de tres días contados desde el momento en que se le notificó al apelante el fallo de la reclamación.
+Art. 91.- La apelación contra el fallo de una reclamación deberá interponerse en el plazo fatal de cinco días hábiles contados desde el momento en que se le notificó al apelante el fallo de la reclamación.
 La apelación deberá expresar circunstanciadamente las razones en las cuales se fundamente.
 ----------
 (1)Artículo sustituido, por el que aparece en el texto, por el artículo único, letra l), del Decreto N° 660 (556), de 26 de junio de 1987.
 (2)Artículo sustituido, por el que aparece en el texto, por el artículo único, letra m), del Decreto N° 660 (556), de 26 de junio de 1987.
 (3)(4)(5)(6) Artículo derogado por el artículo único, letra n), del Decreto N° 660 (556), de 26 de junio de 1987.
 Art. 92.- Una vez recibidas las apelaciones por el superior de cuya resolución se apela, éste las elevará conjuntamente con el expediente en que inciden, a conocimiento de la autoridad que deba fallar la apelación.
-Art. 93.- El reclamante podrá apelar sucesivamente del fallo de sus anteriores apelaciones, repitiéndose el procedimiento indicado en los artículos 91 y 92, hasta llegar al Presidente de la República en los casos que correspondiere.
-Cuando la reclamación tenga por origen anotaciones hechas en las Hojas de Vida, las reclamaciones sólo llegarán hasta el Comandante en Jefe respectivo, cuyo fallo se tendrá por definitivo.(1)
+Art. 93.- Derogado.
 Art. 94. El expediente de reclamación será archivado en la Dirección del Personal, la que enviará una copia autorizada de la resolución final a la autoridad correspondiente para los efectos señalados en el artículo siguiente.
 Art. 95.- El resultado de toda reclamación, ya sea rechazada, aceptada o modificada, quedará anotado, por el superior que corresponda, en la Hoja de Vida o Libro de Conducta respectivo. Estas anotaciones se harán tanto respecto al reclamante como respecto al superior contra quien se reclama.
 Art 96. Toda reclamación, manifiestamente infundada o que no se ajuste en su forma y en su fondo a las normas que rigen la conducta militar, constituye falta a la disciplina y será sancionada.(2)
-Art. 97.- Cuando durante una reclamación ha variado la situación de subordinación del reclamante, pasará a ser competente para fallarla el superior que tenga atribuciones disciplinarias sobre ambos. En este caso, el Comandante de la Unidad, Buque, Base o Repartición en que hubiere tenido origen la reclamación deberá poner en conocimiento del superior que falla, el expediente respectivo.
+Art. 97.- Cuando durante una reclamación o apelación ha variado la situación de subordinación del recurrente, no se alterará por ello la competencia de las autoridades llamadas a conocer de estos recursos.
 ----------
-(1) Artículo modificado, como aparece en el texto, por el artículo único, letra ñ), del Decreto N° 660 (556), de 26 de junio de 1987.
 (2)Los incisos 2° y 3° de este artículo fueron derogados por el artículo único, letra o), del Decreto N° 660 (556), de 26 de junio de 1987.
 Art. 98.- Tan pronto aparezca que el hecho origen de la reclamación pudiere ser materia de conocimiento de los Tribunales y sin perjuicio de la sustanciación de la investigación sumaria pertinente, los antecedentes producidos, en copia autorizada, serán remitidos al Juzgado Militar o de Aviación que corresponda, por el debido conducto regular.
 Art. 99.- Los plazos fijados en los artículos 83, 84, 85 y 91 podrán ser suspendidos por los Comandos en Jefe de las respectivas Instituciones mediante una resolución fundada cuando las necesidades del servicio lo requieran y por el tiempo que en dicha resolución se establezca. Estas suspensiones se decretarán en forma general y abarcarán una o más zonas jurisdiccionales.(1)
