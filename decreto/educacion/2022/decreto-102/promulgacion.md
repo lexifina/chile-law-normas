@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Marco Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento (acepta renuncia voluntaria presentada por doña Luz María Reyes Santelices, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
