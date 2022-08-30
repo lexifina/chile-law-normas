@@ -1,6 +1,6 @@
 # Resolución 617 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2022, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS A OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA Y DE ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, TANTO EN LA LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y FIJA LA CANTIDAD DE RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1176314&idVersion=2022-07-23>
-- Date: 2022-07-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de julio de 2022 (2022-07-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1176314&idVersion=2022-08-30>
+- Date: 2022-08-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de agosto de 2022 (2022-08-30))
 - Text layer: html
 - Units: full text (no article headings found)
