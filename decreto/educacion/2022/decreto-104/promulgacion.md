@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Marco Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento (Acepta renuncia voluntaria presentada por don Matías Alejo Antonio Lira Avilés, como Representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
