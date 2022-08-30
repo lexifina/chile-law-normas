@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de abril de 2022, la renuncia voluntaria presentada por doña Luz María Reyes Santelices, RUN N° 4.901.010-9, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
