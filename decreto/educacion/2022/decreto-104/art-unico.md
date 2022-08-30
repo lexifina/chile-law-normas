@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 23 de marzo de 2022, la renuncia voluntaria presentada por don Matías Alejo Antonio Lira Avilés, RUN Nº 10.284.732-6, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación.
