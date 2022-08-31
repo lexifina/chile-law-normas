@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Marchigüe, Región del Libertador General Bernardo O'Higgins, señal distintiva XQC-568, otorgada mediante el decreto individualizado en la letra f) de los Vistos, cuyo titular era sociedad Sistemas Electrónicos y Comerciales Limitada, RUT N°76.040.207-9.
