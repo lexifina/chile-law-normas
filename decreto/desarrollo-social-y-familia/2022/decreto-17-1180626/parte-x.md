@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 9 de mayo de 2022, la renuncia no voluntaria presentada por don Ignacio Andrés Malig Meza, cédula nacional de identidad Nº 13.818.096-4, al cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena.
+2°.- Déjase constancia que el servidor público antes mencionado no se encuentra sometido a proceso disciplinario.
+3°.- Remítase copia del presente acto administrativo a la Corporación Nacional de Desarrollo Indígena; al Departamento de Gestión y Desarrollo de Personas de la Subsecretaría de Servicios Sociales y a la Oficina de Partes del Ministerio de Desarrollo Social y Familia.
