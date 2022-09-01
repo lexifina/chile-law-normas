@@ -1,0 +1,1 @@
+Artículo único: Clasifícase como servicio de transporte público remunerado de pasajeros de modalidad rural a los servicios de transporte público remunerado de pasajeros que unen las comunas de Arica y Camiña de las regiones de Arica y Parinacota, y Tarapacá, respectivamente.
