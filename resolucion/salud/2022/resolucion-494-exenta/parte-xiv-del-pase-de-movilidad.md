@@ -1,17 +1,10 @@
 xiv. Del Pase de Movilidad
 45. Requisitos. Las personas podrán obtener el Pase de Movilidad cumpliendo copulativamente los siguientes requisitos:
-a. Haber completado el esquema de vacunación contra SARS-CoV-2 en Chile hace al menos 14 días. En el caso de la vacunación en el extranjero, se estará a lo dispuesto en el numeral 46 de esta resolución. Será facultad de la autoridad sanitaria definir la incorporación de refuerzos al esquema de vacunación referido en el presente literal.
+a. Haber completado el esquema de vacunación contra SARS-CoV-2 en Chile hace al menos 14 días. En el caso de la vacunación en el extranjero, se entenderá que están totalmente vacunados quienes presenten el respectivo comprobante de vacunación completa contra SARS-CoV-2, conforme al país donde hubiesen sido administradas. Será facultad de la autoridad sanitaria definir la incorporación de refuerzos al esquema de vacunación referido en el presente literal.
 b. No estar afecto a la medida de aislamiento en virtud de lo dispuesto en los numerales 7, 8 y 11 de esta resolución, o por cualquiera de las causales dispuestas en la resolución exenta Nº 495, de 2022, del Ministerio de Salud, o la que la reemplace.
 c. No haber sido sancionado en virtud del libro X del Código Sanitario por infracción a las disposiciones señaladas en el literal anterior.
-Para acreditar el cumplimiento de dichos requisitos el solicitante deberá obtener un certificado de vacunación contra el SARS-CoV-2, el que está disponible en el sitio web https://mevacuno.gob.cl//.
-46. De la validación en Chile del esquema de vacunación en el extranjero. Se entenderá que se cumple con el requisito dispuesto en el literal a) del numeral 45 quienes hayan completado su esquema de vacunación en el extranjero, y acrediten dicha situación a través del procedimiento establecido por la autoridad sanitaria, en el sitio web https://mevacuno.gob.cl//.
-El solicitante deberá cumplir, además, con los siguientes requisitos:
-a) Haber sido inoculado con una vacuna contra el SARS-CoV-2 que haya sido autorizada por alguna de las siguientes agencias o entidades:
-i) Instituto de Salud Pública de Chile (ISP).
-ii) Organización Mundial de la Salud (OMS).
-iii) Administración de Alimentos y Medicamentos de los Estados Unidos (FDA)
-iv) Agencia Europea de Medicamentos (EMA).
-b) Adjuntar un documento de identificación personal y toda la información referente a la vacuna recibida. En caso de que estos documentos no se encuentren en el idioma castellano o inglés, deberá acompañarse una traducción autorizada en alguno de esos idiomas.
+Para acreditar el cumplimiento de dichos requisitos el solicitante deberá obtener un certificado de vacunación contra el SARS-CoV-2, el que está disponible en el sitio web https://mevacuno.gob.cl//. En el caso de vacunación en el extranjero, el certificado de vacunación emitido en el país que fue administrada equivaldrá, para todos los efectos, al pase de movilidad habilitado.
+46. Eliminado.
 47. De los efectos del Pase de Movilidad. El Pase de Movilidad habilitado no afectará la movilidad de su titular, y producirá los efectos que explícitamente se señalen en los actos administrativos dictados por la autoridad sanitaria.
 Los efectos del Pase de Movilidad habilitado serán aplicables a menores de 18 años de edad que no cuenten con esquema de vacunación completo, que estén en compañía de su padre, madre, tutor o curador, siempre que éste o ésta sea el titular de un Pase de Movilidad habilitado.
 Sin perjuicio de lo dispuesto en el párrafo anterior, los efectos del Pase de Movilidad de los padres, madres, tutores y curadores no alcanzarán a niños, niñas y adolescentes mayores de 6 años, quienes deberán cumplir individualmente lo dispuesto en la resolución exenta Nº 495, de 2022, del Ministerio de Salud o en aquella que la remplace.
