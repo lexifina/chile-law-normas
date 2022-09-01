@@ -1,0 +1,2 @@
+1. Acéptase la renuncia de doña Macarena Lobos Palacios, cédula de identidad Nº 10.315.314-K, como Consejera del Consejo Consultivo Previsional establecido en la ley Nº 20.255, de 2008, a contar del día 7 de marzo de 2022.
+2. Acéptase la renuncia de don Andras Uthoff Botka, cédula de identidad Nº 4.943.378-6, como Consejero del Consejo Consultivo Previsional establecido en la ley Nº 20.255, de 2008, a contar del día 9 de marzo de 2022.
