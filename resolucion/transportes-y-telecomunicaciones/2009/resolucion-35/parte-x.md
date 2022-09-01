@@ -1,14 +1,14 @@
 1° Establécese de acuerdo al artículo 15 inciso quinto de la Ley N° 20.378 la siguiente estructura tarifaria para el sistema de transporte público de la Provincia de Santiago y las comunas de San Bernardo y Puente Alto.
 a) Tarifa Servicios Puros:
 .
-Tarifa Metro Plebiscito 25 $0
-de octubre de 2020
+Tarifa Metro Plebiscito 25
+de octubre de 2020 $0
 Tarifa Trenes Plebiscito 25
 de octubre de 2020 $0
-Tarifa Metro Elecciones 15 $0
-y 16 de mayo de 2021
-Tarifa Trenes Elecciones 15 $0
-y 16 de mayo de 2021
+Tarifa Metro Elecciones 15
+y 16 de mayo de 2021 $0
+Tarifa Trenes Elecciones 15
+y 16 de mayo de 2021 $0
 Tarifa Metro Elecciones 13
 de junio de 2021 $0
 Tarifa Trenes Elecciones 13
@@ -25,6 +25,10 @@ Tarifa Metro Elecciones
 19 de diciembre de 2021 $0
 Tarifa Trenes Elecciones
 19 de diciembre de 2021 $0
+Tarifa Metro Plebiscito 04 de
+septiembre de 2022 $0
+Tarifa Trenes Plebiscito 04 de
+septiembre de 2022 $0
 Los valores contenidos en la presente tabla serán los que sirvan de base para la aplicación del procedimiento de ajuste de tarifas, contenido en el Artículo 14 literal a) de la ley N° 20.378 y el decreto supremo N° 140, de 2009, del Ministerio de Transportes y Telecomunicaciones, y del procedimiento de determinación de nivel de tarifas establecido en el artículo 14 literal c) y artículo 15 de la ley N° 20.378.
 La Tarifa Metro Baja comprende el período entre las 6:00:00 y las 6:59:59 horas, y entre las 20:45:00 y las 23:00:00 horas, de lunes a viernes, excepto festivos. La Tarifa Metro Período Punta comprende el período entre las 7:00:00 y las 8:59:59 horas y entre las 18:00:00 y las 19:59:59 horas, de lunes a viernes, excepto festivos. El resto de los horarios y de los días corresponde a la Tarifa Metro Valle.
 La Tarifa Trenes Baja comprende el período entre las 6:00:00 y las 6:59:59 horas, y entre las 20:45:00 y las 23:00:00 horas, de lunes a viernes, excepto festivos. La Tarifa Trenes Período Punta comprende el período entre las 7:00:00 y las 8:59:59 horas y entre las 18:00:00 y las 19:59:59 horas, de lunes a viernes, excepto festivos. El resto de los horarios y de los días corresponde a la Tarifa Trenes Valle.
