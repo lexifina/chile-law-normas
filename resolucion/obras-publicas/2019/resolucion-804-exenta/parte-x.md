@@ -1,4 +1,4 @@
-1. Ordénase a todos los titulares de derechos de aprovechamiento de aguas subterráneas, incluidos en éstos los derechos de aprovechamiento de aguas adquiridos por el solo ministerio de la ley, contemplados en el artículo 56 del Código de Aguas , cuyos puntos de captación se encuentran ubicados en los Sectores Hidrogeológicos de Aprovechamiento Común señalados a continuación, a instalar y mantener un Sistema de Monitoreo y Transmisión de Extracciones Efectivas en las obras de captación de aguas subterráneas autorizadas.
+1. Ordénase a todos los titulares de derechos de aprovechamiento de aguas subterráneas, incluidos en éstos los derechos de aprovechamiento de aguas adquiridos por el solo ministerio de la ley, contemplados en el artículo 56 del Código de Aguas, cuyos puntos de captación se encuentran ubicados en los Sectores Hidrogeológicos de Aprovechamiento Común señalados a continuación, a instalar y mantener un Sistema de Monitoreo y Transmisión de Extracciones Efectivas en las obras de captación de aguas subterráneas autorizadas.
 - Sector Nº 1: Aguas Arriba del Embalse Lautaro
 - Sector Nº 2: Embalse Lautaro - La Puerta
 - Sector Nº 3: La Puerta - Mal Paso
