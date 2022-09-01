@@ -1,0 +1,3 @@
+Primero. Modifíquese la resolución exenta Nº 490, de fecha 27 de abril de 2018 , de la Superintendencia del Medio Ambiente, que dicta Instrucciones generales sobre el registro y reporte del estado de avance del Plan de Prevención de Contaminación Atmosférica para la localidad de Huasco y su zona circundante, en los siguientes términos:
+a) Reemplácese los siguientes indicadores y medios de verificación de las medidas regulatorias de competencia de la Superintendencia del Medio Ambiente, consagradas en el artículo quinto de la R.E. Nº 490/2018, como se indica a continuación:
+Tabla 1. Modificación de indicadores y medios de verificación de la R.E. Nº 490/2018, respecto de las medidas que se indican de competencia de la SMA.
