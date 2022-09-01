@@ -1,0 +1,1 @@
+Artículo segundo.- Las empresas de plataformas digitales de servicios que a la fecha de entrada en vigencia de la presente ley no cumplieren con la exigencia establecida en el inciso primero del artículo 19 del Código del Trabajo, tendrán para hacerlo el plazo de tres años, contado desde la publicación de esta ley.
