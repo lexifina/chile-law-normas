@@ -1,0 +1,1 @@
+Declárase, a contar del día 11 de mayo del presente, la vacancia del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, por la no presentación de renuncia de don Enrique Zanoni Vinet Huerta, RUT N°8.024.181-K, Planta Directivo, grado 4° de la Escala Única de Sueldos.
