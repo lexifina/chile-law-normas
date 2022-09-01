@@ -1,0 +1,1 @@
+Tercero. Publicar la presente modificación en el Diario Oficial, época desde la cual se encontrará vigente para todos los efectos legales, sin perjuicio de su disponibilidad en el Sistema Nacional de Información Ambiental, al cual se puede acceder a través del siguiente hipervínculo https://snifa.sma.gob.cl/Resolucion/Instruccion.

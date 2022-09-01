@@ -1,0 +1,1 @@
+Segundo. Hacer presente que las medidas, indicadores y medios de verificación de la R.E. Nº 490/2018, que no han sido modificadas en el presente acto, se mantienen vigentes. No obstante, para el informe del año 2021, se utilizará la modificación propuesta en la presente resolución.
