@@ -1,2 +1,0 @@
-Primero: Desígnase en calidad de representante del Ministerio de Economía, Fomento y Turismo ante la Comisión Técnica contemplada en el artículo 4º de la ley Nº 18.634, a don Raúl Andrés Morales Chadwick, cédula nacional de identidad Nº 17.272.077-3, prestador de servicios de la Subsecretaría de Economía y Empresas de Menor Tamaño.
-Por razones de buen servicio, el presente nombramiento regirá a contar de la presente fecha sin esperar la total tramitación del presente acto.
