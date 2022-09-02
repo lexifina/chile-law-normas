@@ -1,0 +1,3 @@
+EXTRACTO
+Rectifica la parte resolutiva de la resolución exenta N° 447, Seremi de Vivienda y Urbanismo, Región de Coquimbo, de fecha 15 de julio de 2022, que "seleccionó a las juntas de vecinos que indica en llamado a postulación nacional en condiciones especiales para el desarrollo de proyectos del capítulo primero, equipamiento comunitario, del Programa de Mejoramiento de Vivienda y Barrios, regulado por el DS N° 27 (V. y U.), de 2016, a organizaciones comunitarias y juntas de vecinos, regidas por la ley 19.418. Fija condiciones para su aplicación, el monto de recursos disponibles y su distribución", cuyo resuelvo prescribe lo siguiente:
+Que la resolución exenta N° 559, de la Seremi de Vivienda y Urbanismo Región de Coquimbo, de fecha 23 de agosto de 2022, resolvió:
