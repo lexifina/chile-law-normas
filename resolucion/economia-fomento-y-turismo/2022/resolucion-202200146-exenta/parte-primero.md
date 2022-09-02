@@ -1,0 +1,1 @@
+Artículo primero: Desígnase en calidad de representante del Ministerio de Economía, Fomento y Turismo ante la Comisión Técnica contemplada en el artículo 4° de la l ey N° 18.634 , a don Jorge Soto Solar, RUT N° 8.777.190-3, funcionario de la División Política Comercial e Industrial, de la Subsecretaría de Economía y Empresas de Menor Tamaño, correo electrónico: jsoto@economia.cl.
