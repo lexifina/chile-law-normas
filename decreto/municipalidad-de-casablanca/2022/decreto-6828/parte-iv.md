@@ -1,0 +1,1 @@
+IV.- Remítase por parte de la Secretaría Comunal de Planificación, copia oficial del presente decreto y Ordenanza a la Secretaría Ministerial de Vivienda y Urbanismo de la Región de Valparaíso y a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo.

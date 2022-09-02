@@ -1,0 +1,1 @@
+I. Apruébese la Enmienda N° 1 al Plan Regulador Comunal de Casablanca, conformado por su Ordenanza, cuyo ejemplar forma parte integral del presente decreto. Enmienda que se expone a continuación: ENMIENDA 1-2022 A LAS ZONAS ZED Y ZHM-4 DEL PLAN REGULADOR COMUNAL DE CASABLANCA ORDENANZA LOCAL
