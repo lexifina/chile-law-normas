@@ -1,0 +1,1 @@
+Autorízase a British American Tobacco Chile Operaciones S.A., RUT N° 90.286.000-2, para la comercialización en el país de la marca de productos de tabaco Pall Mall, en sus variantes Exactos Rojo y Exactos Rojo Big Pack, todas ellas en formato cajetilla dura de 18 y 36 cigarrillos, respectivamente, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
