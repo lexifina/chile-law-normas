@@ -2,14 +2,21 @@
 2.- Apruébase el proyecto técnico, contenido en la solicitud de concesión presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría.
 3.- Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión comunitaria ciudadana, señal distintiva XQJ-298, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de las instalaciones de la radioemisora serán los que a continuación se indican:
 ELEMENTOS DE LA ESENCIA DE LA CONCESIÓN
-- Tipo de servicio : Radiodifusión Comunitaria
+- Tipo de servicio : Radiodifusión
+Comunitaria
 Ciudadana.
-- Zona de servicio : Comuna de Melipilla, Región
-Metropolitana de Santiago.
-Superficie delimitada por
-una intensidad de campo mayor
-o igual que 74 dB (µV/m),
-referida al punto de emisión de
+- Zona de servicio : Comuna de
+Melipilla,
+Región
+Metropolitana
+de Santiago.
+Superficie
+delimitada
+por una intensidad
+de campo mayor o
+igual que 74 dB
+(µV/m), referida al
+punto de emisión de
 la señal.
 - Período de la concesión : 10 años.
 - Plazo inicio de obras : 5 días.
@@ -22,7 +29,8 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Tipo de emisión : 180KF8EHF
 - Desviación máxima : ±75 kHz
 - Diagrama de Radiación : Direccional.
-- Ganancia : 2,17 dBd de ganancia máxima.
+- Ganancia : 2,45 dBd de
+ganancia máxima.
 - Polarización : Vertical.
 - Tipo de antenas : Dipolo.
 - Nº Antenas : 1.
@@ -38,12 +46,16 @@ conectores y otros : 0,4 dB.
 .
 Sin perjuicio de la potencia máxima radiada de 25 W autorizada a esta concesión, en cuanto elemento de su esencia, y a fin de cumplir con los requisitos previstos en el artículo 4° de la ley 20.433, la concesionaria deberá operar con una potencia máxima en el transmisor de 15 W, atendidas la actual ubicación de su planta transmisora y demás instalaciones y el conjunto de las restantes características técnicas del sistema radiante autorizadas en el presente decreto.
 UBICACIÓN DE LAS INSTALACIONES
-- Ubicación del Estudio, : Pasaje Pablo Lizama N° 349,
-Planta Transmisora y Villa Colonial 2, comuna de
-Sistema Radiante Melipilla, Región
-Metropolitana de Santiago.
-- Coordenadas Geográficas : 33º 40' 57" Latitud Sur.
-71º 13' 56" Longitud Oeste.
+- Ubicación del Estudio, : Pasaje Pablo Lizama
+Planta Transmisora y N° 349, Villa
+Sistema Radiante Colonial 2,
+comuna de Melipilla,
+Región Metropolitana
+de Santiago.
+- Coordenadas Geográficas : 33º 40' 57"
+Latitud Sur.
+71º 13' 56"
+Longitud Oeste.
 Datum WGS84.
 4.- Los plazos de inicio y término de obras, de inicio de servicio, que corresponden a días hábiles, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por el Ministerio de Transportes y Telecomunicaciones. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
