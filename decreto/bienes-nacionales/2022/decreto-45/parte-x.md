@@ -1,0 +1,2 @@
+Acéptese, a contar del día 9 de mayo de 2022, la renuncia voluntaria de don Cristian Karin Cerro Garrido, RUT 12.766.727-6, a su cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región del Biobío, grado 4º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en la ciudad de Concepción.
+Se deja constancia que don Cristian Karin Cerro Garrido, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
