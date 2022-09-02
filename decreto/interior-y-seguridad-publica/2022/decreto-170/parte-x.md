@@ -1,0 +1,1 @@
+Acéptase, a contar del 26 de abril de 2022, la renuncia presentada por don Carlos Charme Fuentes, RUN 13.335.399-2, al cargo de Director Nacional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol.
