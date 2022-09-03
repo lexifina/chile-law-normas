@@ -1,0 +1,11 @@
+REGULARIZA COMISIÓN DE SERVICIO DE DON TEODORO RIBERA NEUMANN, ENTONCES MINISTRO DE RELACIONES EXTERIORES, A MEDELLÍN, COLOMBIA, Y A CIUDAD DE PANAMÁ, PANAMÁ
+Núm. 55.- Santiago, 21 de febrero de 2022.
+Vistos:
+La ley 21.080, que modifica diversos cuerpos legales con el objeto de modernizar el Ministerio de Relaciones Exteriores; DFL 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575; el DFL N° 29 de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; la ley N° 21.395 sobre Presupuesto para el año 2022; el decreto del Ministerio de Hacienda N° 705 de 2016; el DFL N° 33 de 1979, el decreto N° 275 de 2017, del Ministerio de Relaciones Exteriores, y la resolución N° 6, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, el Ministerio de Relaciones Exteriores es la Secretaría de Estado encargada de la planificación, dirección, coordinación, ejecución, control e información de la política exterior que formula el Presidente de la República, por lo que resulta de interés público que el señor Ministro de Relaciones Exteriores participe en la referida Asamblea General y en la ceremonia de transmisión de mando, atendidas las funciones que tiene encomendadas.
+2. Que, desde el 26 y hasta el 28 de junio de 2019, el entonces Ministro de Relaciones Exteriores, Sr. Teodoro Ribera, se dirigió a la ciudad de Medellín, Colombia, a fin de participar en la Asamblea General de la OEA.
+3. Que, posteriormente, desde el 29 de junio y hasta el 1 de julio de 2019, viajó a Ciudad de Panamá, Panamá, con el objeto de participar de la transmisión del mando presidencial en dicho país.
+4. Que, la presente comisión de servicio no se ajustó a los plazos establecidos en el Instructivo Presidencial N° 2 del 11 de febrero de 2019, se debió al cambio de Gabinete efectuado el 13 de junio de 2019.
+5. Que, la comisión de servicios que por este acto se dispone, se enmarca dentro de la excepción a la irretroactividad de los actos administrativos, contemplada en el artículo 52 de la ley N°19.880, en tanto produce consecuencias favorables para el interesado y no lesiona derechos de terceros.
+Decreto:
