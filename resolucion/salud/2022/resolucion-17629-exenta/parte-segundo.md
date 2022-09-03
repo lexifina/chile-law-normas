@@ -1,0 +1,1 @@
+Segundo: Déjese establecido que la Municipalidad de Purén deberá implementar todas las medidas sanitarias de mitigación conducentes a asegurar que la salud de las personas del referido sector no se vea afectada producto del rebase de aguas servidas de los de sistemas de alcantarillado particulares y de las letrinas sanitarias.

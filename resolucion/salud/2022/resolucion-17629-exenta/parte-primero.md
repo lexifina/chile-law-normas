@@ -1,0 +1,1 @@
+Primero: Declárese zona de riesgo sanitario al sector correspondiente a la Villa Caupolicán, de la comuna de Purén, producto del rebase de aguas servidas de los de sistemas de alcantarillado particulares y letrinas sanitarias de dicho sector, en virtud de Vistos y Considerando de la presente resolución.
