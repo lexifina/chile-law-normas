@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del día 1 de mayo de 2022, la renuncia voluntaria presentada por don Christian Arnaldo Alveal Gutiérrez, RUN N° 11.351.205-9, al cargo de Director Nacional de Gendarmería de Chile, Directivo Superior, grado 1°C, de la Escala Única de Sueldos de ese Servicio.
+2°.- Déjase constancia que la persona individualizada precedentemente se encuentra siendo investigada en sumario administrativo ordenado incoar con anterioridad a su fecha de renuncia.
