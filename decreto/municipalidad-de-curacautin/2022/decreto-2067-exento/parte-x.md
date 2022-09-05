@@ -1,0 +1,4 @@
+1.- Modifíquese el actual sentido de tránsito de circulación vehicular de la calle Dos Norte y Tres Norte entre las calles Uno Oriente y Nueve Oriente de la población Manuel Rodríguez, la primera con sentido oriente a poniente, la segunda con sentido contrario de poniente a oriente.
+2.- El Departamento de Tránsito y Transporte Público deberá instalar la señalización y demarcación vial respectiva para identificar el nuevo sentido, según dicta el "M0anual de señalización de tránsito".
+3.- La Unidad de Comunicaciones del municipio será la responsable de que se publiquen los cambios de sentido de tránsito en los medios locales, publicando desde el momento que se dicte este decreto, el Departamento de Tránsito y Transporte realizará los procedimientos para publicar en Diario Oficial por al menos 3 días como lo enmarca el artículo Nº 172 de la ley 18.290.
+4.- El presente cambio de sentido de tránsito comenzará a regir a partir del 26 de septiembre de 2022.
