@@ -1,0 +1,1 @@
+Anótese y comuníquese la presente resolución a las Autoridades Fiscalizadoras de la Ley Nº 17.798 sobre Control de Armas. Remítase la resolución original a la Ayudantía General (Centro de Mensajes) de esta Dirección General para su registro y archivo.- Patricio Carrillo Abarzúa, General de Brigada, Director General de Movilización Nacional.
