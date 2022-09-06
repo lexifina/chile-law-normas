@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 1 de junio de 2022, la renuncia voluntaria presentada por don José Francisco Subercaseaux Irarrázaval, cédula nacional de identidad Nº 10.860.685-1, al cargo de Director Nacional del Servicio Nacional de la Discapacidad.
+2°.- Déjase constancia que el servidor antes mencionado no se encuentra sometido a proceso disciplinario.
+3°.- Remítase copia del presente acto administrativo al Servicio Nacional de la Discapacidad, al Departamento de Gestión y Desarrollo de Personas de la Subsecretaría de Servicios Sociales y Oficina de Partes del Ministerio de Desarrollo Social y Familia.
