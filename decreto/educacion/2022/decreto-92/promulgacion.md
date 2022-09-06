@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento (decreto para aceptar renuncia voluntaria presentada por don Gabriel González Lillo, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Magallanes).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
