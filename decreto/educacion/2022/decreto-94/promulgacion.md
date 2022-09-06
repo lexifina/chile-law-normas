@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Marco Antonio Ávila Lavanal, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento (Decreto para aceptar renuncia voluntaria presentada por don Álvaro Fischer Abeliuk, como representante del Presidente de la República ante el Consejo Universitario de la Universidad de Chile).- Saluda atentamente a Ud., Verónica Figueroa Huencho, Subsecretaria de Educación Superior.
