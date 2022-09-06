@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 10 de marzo de 2022, la renuncia voluntaria presentada por don Gabriel González Lillo, RUN Nº 3.547.295-9, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Magallanes.
