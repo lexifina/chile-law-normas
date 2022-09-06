@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 31 de marzo de 2022, la renuncia voluntaria presentada por don Álvaro Fischer Abeliuk, RUN Nº 6.400.719-K, como representante del Presidente de la República ante el Consejo Universitario de la Universidad de Chile.
