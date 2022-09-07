@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase a contar de la vigencia de este reglamento el decreto supremo N° 48, de 2008 , del Ministerio del Trabajo y Previsión Social, que establece el reglamento del subsidio para las personas con discapacidad mental, a que se refiere el artículo 35 de la ley N° 20.255.

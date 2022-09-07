@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- Aquellas personas que se encuentren percibiendo el subsidio para las personas con discapacidad mental al 1° de agosto de 2022, deberán someterse al proceso de revisión conforme a lo establecido en el presente reglamento y a las normas que al efecto dicte la Superintendencia de Seguridad Social.
