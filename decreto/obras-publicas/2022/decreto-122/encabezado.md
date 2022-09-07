@@ -1,0 +1,22 @@
+DECLARA ZONA DE ESCASEZ HÍDRICA A LAS PROVINCIAS DE RANCO Y VALDIVIA, REGIÓN DE LOS RÍOS
+Núm. 122.- Santiago, 18 de julio de 2022.
+Vistos:
+1. El oficio Ord. N° 412, de 8 de junio de 2022, del Director Regional (S) de Obras Hidráulicas, Región de Los Ríos;
+2. El oficio Ord. N° 580, de 8 de junio de 2022, de la Delegada Presidencial Regional de Los Ríos;
+3. El oficio Ord. N° 473, de 7 de julio de 2022, del Director Regional de Obras Hidráulicas, Región de Los Ríos;
+4. El informe técnico N° 22, de la División de Hidrología de la Dirección General de Aguas, denominado "Informe Condiciones por otros antecedentes técnicos para evaluación de impactos de Severa Sequía. Provincias de Ranco y Valdivia, Región de Los Ríos", de 7 de julio de 2022;
+5. El oficio Ord. DGA N° 293, de 14 de julio de 2022, del Director General de Aguas (S);
+6. El decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+7. La resolución DGA N° 1.331, de 7 de junio de 2022, que deja sin efecto la resolución DGA N° 1674, de 12 de junio de 2012 y establece criterios que determinan el carácter de severa sequía, de conformidad a lo dispuesto en el artículo 314 del Código de Aguas;
+8. Las facultades que me concede el artículo 314 del Código de Aguas;
+9. La atribución que me concede el artículo 111, inciso cuarto, del decreto con fuerza de ley N° 850, de 1997, del Ministerio de Obras Públicas, que fija el texto refundido, coordinado y sistematizado de la ley N° 15.840, de 1964, y del DFL N° 206, de 1960, y
+Considerando:
+1. Que, por medio del oficio Ord. N° 580, de 8 de junio de 2022, la Delegada Presidencial Regional de Los Ríos solicitó se decrete zona de escasez a toda la Región de Los Ríos, en atención a la situación actual hídrica en los APRs de su territorio, tomando en consideración lo informado por medio del oficio Ord. N° 412, de 8 de junio de 2022, del Director Regional (S) de Obras Hidráulicas.
+2. Que, luego, mediante el oficio Ord. N° 473, de 7 de julio de 2022, el Director Regional de Obras Hidráulicas de Los Ríos, informó al Director Regional (S) de la Dirección General de Aguas de la Región de Los Lagos, sobre la situación de los APRs regionales, solicitando las gestiones necesarias para emitir Decreto de Escasez Hídrica en dicha región.
+3. Que, el informe técnico N° 22 de la División de Hidrología de la Dirección General de Aguas, denominado "Informe Condiciones por otros antecedentes técnicos para evaluación de impactos de Severa Sequía. Provincias de Ranco y Valdivia, Región de Los Ríos", de 7 de julio de 2022, indica que, en las provincias mencionadas, se verifica la condición de severa sequía establecida para las aguas subterráneas en el Resuelvo N° 6.b) de la resolución DGA N° 1.331, de 2022, debido a la disminución de más del 50% de la capacidad de las obras de captación de aguas subterráneas dedicadas al abastecimiento de agua potable y saneamiento de sectores rurales.
+4. Que, agrega que se configura también la situación establecida en el Resuelvo N° 7, de la misma resolución, esto es, la ponderación en su mérito y pertinencia, de los antecedentes técnicos aportados por organismos públicos competentes a la Delegación Presidencial Regional de Los Ríos, en este caso, los aportados por la Dirección de Obras Hidráulicas, que indican que se dan condiciones de restricción al consumo humano y saneamiento que afectan o pueden afectar significativamente la calidad de vida de las personas y otras.
+5. Que, debido a las razones señaladas, y con el objeto de implementar medidas extraordinarias, que contribuyan a superar la escasez del recurso hídrico, se requiere la dictación de un decreto de escasez hídrica en las provincias de Ranco y Valdivia, Región de Los Ríos.
+6. Que, el Director General de Aguas (S) mediante el oficio Ord. DGA N° 293, de 14 de julio de 2022, solicitó se declare zona de escasez hídrica a la Región de Los Ríos.
+7. Que, el artículo 314 inciso 1° del Código de Aguas , dispone que el Presidente de la República, a petición y con informe de la Dirección General de Aguas, podrá declarar zonas de escasez hídricas ante una situación de severa sequía por un período máximo de un año, prorrogable sucesivamente, previo informe de la Dirección General de Aguas, para cada período de prórroga.
+8. Que, teniendo presente los antecedentes previamente indicados, procede declarar zona de escasez hídrica a la Región de Los Ríos.
+Decreto:
