@@ -1,4 +1,0 @@
-Por resolución exenta N° 1.382, de 11 de mayo de 2021, de esta Subsecretaría, oficialízase como miembros titulares y suplentes del sector privado del Comité de Manejo Bacalao de profundidad, a las siguientes personas:
-En representación del sector pesquero industrial, para la Unidad de Pesquería Licitada de la Región de Magallanes, primer cargo, titular Sr. Manuel Jesús Uriarte Araya, suplente Sr. Roberto Christian Jirón Martínez, Segundo cargo, titular Sr. Juan Eduardo Infante Larraguibel, suplente Sr. Alejandro René Zuleta Villalobos.
-Los representantes antes individualizados durarán cuatro años en sus cargos, contados desde la publicación en extracto de la presente resolución en el Diario Oficial.
-El texto íntegro de la resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
