@@ -18,4 +18,5 @@ Párrafo I: Generalidades
 Párrafo II: Derechos y Deberes Generales de Civismo y Convivencia
 Párrafo III: Fomento de la Conducta Cívica
 TÍTULO IV De la Corresponsabilidad
+TÍTULO V: DEL FOMENTO DE LA PARTICIPACIÓN DE LA NIÑEZ Y JUVENTUDES EN PEÑALOLÉN
 Disposiciones Transitorias
