@@ -1,0 +1,1 @@
+Ratifícanse las decisiones adoptadas en conjunto por el Ministro de Hacienda y la Ministra de Minería durante la Junta Ordinaria de Accionistas de la Corporación Nacional del Cobre de Chile de fecha 29 de abril de 2022, en ejercicio de las atribuciones y facultades delegadas por el Presidente de la República mediante el decreto supremo Nº 7, del Ministerio de Minería de 2022 .
