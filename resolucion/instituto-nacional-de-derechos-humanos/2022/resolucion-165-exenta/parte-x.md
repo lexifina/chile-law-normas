@@ -1,0 +1,1 @@
+Primero: Téngase por designada a doña Lieta Valeria Vivaldi Macho, como integrante del Consejo del INDH, por el Senado de la República, a contar del 28 de junio de 2022 y hasta el día 19 de julio de 2025.
