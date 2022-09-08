@@ -1,6 +1,6 @@
 # Resolución 202 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: COMPLEMENTA SELECCIÓN DE PROYECTOS CALIFICADOS AL AÑO 2021, QUE POSTULARON AL LLAMADO EN CONDICIONES ESPECIALES DISPUESTO POR LA RESOLUCIÓN Nº 1.705 EXENTA (V. Y U.), DE 2021, Y SUS MODIFICACIONES, QUE LLAMA A GRUPOS ORGANIZADOS A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA LA ADQUISICIÓN DE TERRENOS Y DESARROLLO DE PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172962&idVersion=2022-02-22>
-- Date: 2022-02-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de febrero de 2022 (2022-02-22); publicada en el Diario Oficial el 22 de febrero de 2022, promulgada el 17 de febrero de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172962&idVersion=2022-09-08>
+- Date: 2022-09-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de septiembre de 2022 (2022-09-08))
 - Text layer: html
 - Units: full text (no article headings found)
