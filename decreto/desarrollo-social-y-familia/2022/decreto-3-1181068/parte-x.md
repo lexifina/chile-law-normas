@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 1 de abril de 2022, la renuncia voluntaria presentada por doña María José Castro Rojas, cédula nacional de identidad Nº 11.888.129-K, al cargo de Directora Nacional del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia.
+2°.- Déjase constancia que la servidora pública antes mencionada no se encuentra sometida a proceso disciplinario.
+3°.- Remítase copia del presente acto administrativo al Servicio Nacional de Protección Especializada a la Niñez y Adolescencia; al Departamento de Gestión y Desarrollo de Personas de la Subsecretaría de la Niñez y Oficina de Partes del Ministerio de Desarrollo Social y Familia.
