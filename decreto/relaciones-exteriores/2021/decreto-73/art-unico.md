@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Técnica entre la República de Chile y el Estado de Palestina, suscrito en Ramala, el 27 de junio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
