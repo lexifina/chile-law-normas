@@ -1,0 +1,1 @@
+Artículo tercero: Archívese copia del presente acto administrativo conjuntamente con las resoluciones exentas N° 4.819, de 2020, N° 3.465 y N° 4.633, de 2021; N° 201, N° 569, N° 1.748, N° 1.959, N° 2.445, N° 2.907 y N° 3.351, de 2022, todas de la Subsecretaría de Educación Superior.
