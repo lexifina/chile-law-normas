@@ -1,0 +1,2 @@
+1.- Modifíquense, los plazos correspondientes a los procesos y fases de postulación y selección descritos en el resuelvo Nº 2 de la Res. Ex. Nº 561, de fecha 29 de julio de 2022 , por los siguientes:
+2.- En todo lo no modificado por el presente acto administrativo, la Res. Ex. Nº 561, de fecha 29 de julio de 2022 de la Seremi Minvu de la Región del Libertador General Bernardo O'Higgins, mantiene su total vigencia.
