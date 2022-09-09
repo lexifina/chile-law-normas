@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Checa sobre Cooperación Mutua en Materias de Defensa, suscrito en Santiago, el 12 de enero de 2022; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
