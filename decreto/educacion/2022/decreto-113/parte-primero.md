@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 24 de julio de 2022, a don Emilio René Rodríguez Ponce, cédula nacional de identidad N° 9.070.708-6, como Rector de la Universidad de Tarapacá, grado 1°, por un período legal de cuatro (4) años.
