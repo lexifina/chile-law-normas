@@ -1,3 +1,0 @@
-APRUEBA NORMA TÉCNICA N° 124, SOBRE PROGRAMAS DE PREVENCIÓN Y CONTROL DE LAS INFECCIONES ASOCIADAS A LA ATENCIÓN DE SALUD (IAAS)
-Núm. 350 exento.- Santiago, 24 de octubre de 2011.- Visto: Lo dispuesto en el artículo 4º Nº 2 y 7º del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes 18.469 y 18.933; en el Reglamento de Hospitales y Clínicas, aprobado por el decreto supremo Nº 161, de 1982 , y teniendo presente las facultades concedidas en el decreto supremo Nº 28, de 2009, del Ministerio de Salud, dicto el siguiente
-Decreto:
