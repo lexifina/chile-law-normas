@@ -1,1 +1,0 @@
-Artículo segundo.- Déjense sin efecto las Normas del Programa de IIH del Manual de Prevención y Control de las Infecciones Intrahospitalarias (IIH) y Normas del Programa Nacional de IIH de 1993, de este Ministerio.
