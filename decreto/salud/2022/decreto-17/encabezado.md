@@ -1,0 +1,12 @@
+DESIGNA SUPERINTENDENTE DE SALUD A DON VÍCTOR MARCELO TORRES JELDES
+Núm. 17.- Santiago, 22 de abril de 2022.
+Visto:
+Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en el decreto con fuerza de ley Nº 1, del Ministerio de Salud, del año 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, y de las leyes Nº 18.933 y Nº 18.469; en la Ley Nº 19.882, que regula nueva política de personal a los funcionarios públicos que indica; en los números 4 y 5 del artículo 1 de la Ley Nº 20.955, que perfecciona el Sistema de Alta Dirección Pública y Fortalece la Dirección Nacional del Servicio Civil; el decreto supremo Nº 306 de 2004, del Ministerio de Hacienda que incorporó a la Superintendencia de Salud al Sistema de Alta Dirección Pública, y
+Considerando:
+1) Que el decreto supremo Nº 306, de 2004, del Ministerio de Hacienda incorporó la Superintendencia de Salud al Sistema de Alta Dirección Pública.
+2) Que el decreto con fuerza de ley Nº 37, de 2003, del Ministerio de Hacienda, otorgó la calidad de alto directivo público al cargo de Superintendente de Salud, correspondiente al Primer Nivel Jerárquico.
+3) Que, mediante decreto supremo Nº 763, de 2006, del Ministerio de Hacienda, se fijó el porcentaje de Asignación de Alta Dirección Pública que corresponde al cargo de Superintendente de Salud.
+4) Que, la ley Nº 20.955 agregó un nuevo artículo a la Ley Nº 19.882, que pasa a denominarse trigésimo sexto bis, que faculta al Presidente de la República para eximir de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo sétimo de la misma ley, hasta doce cargos de jefes superiores de servicio que se encuentren afectos al Sistema de Alta Dirección Pública, añadiendo su inciso tercero, que esta facultad podrá ejercerse una sola vez respecto del cargo que se viene disponiendo en el presente decreto.
+5) Que, mediante decreto supremo Nº 475, de 5 de abril de 2022, del Ministerio de Hacienda y publicado en el Diario Oficial con fecha 22 de abril de 2022, el Presidente de la República eximió de la aplicación del mecanismo de selección de los altos directivos públicos y de lo dispuesto en los incisos primero a cuarto del artículo quincuagésimo séptimo de la Ley Nº 19.882, al cargo de Superintendente de Salud.
+6) Que, en base a las consideraciones precedentemente anotadas,
+Decreto:

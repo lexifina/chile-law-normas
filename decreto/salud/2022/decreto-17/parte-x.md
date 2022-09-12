@@ -1,0 +1,4 @@
+1°. Desígnase a don Víctor Marcelo Torres Jeldes, RUN Nº 12.847.019-0, en el cargo de Superintendente de Salud, grado 1º Escala de Fiscalizadores de la planta directiva de dicho organismo, 1% de asignación de Alta Dirección Pública, en calidad de titular, a contar del 5 de abril de 2022.
+Se deja constancia que la persona que se nombra por el presente acto, cumple con los requisitos legales y los perfiles del cargo para desempeñarlo, aprobados por el Consejo de Alta Dirección Pública, conforme lo previene el inciso segundo del artículo trigésimo sexto bis, de la ley Nº 19.882.
+2°. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3°. El gasto que irrogue esta designación deberá imputarse al Subtítulo 21 Gastos en Personal del Presupuesto de la Superintendencia de Salud.
