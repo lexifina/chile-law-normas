@@ -1,0 +1,1 @@
+Artículo segundo: Lo anterior regirá una vez publicada la presente modificación en el Diario Oficial y aprobada la correspondiente prórroga del estado de excepción contenido en el decreto supremo Nº 189, de 2022, del Ministerio del Interior y Seguridad Pública.
