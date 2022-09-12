@@ -1,2 +1,0 @@
-Artículo primero.- Apruébase la siguiente Norma Técnica sobre "Programas de Prevención y Control de las Infecciones Asociadas a la Atención de Salud (IAAS)", cuyo texto forma parte integrante de este decreto y deberá ser publicada en la página web del Ministerio de Salud www.minsal.cl para su adecuado conocimiento y difusión.
-Una copia debidamente visada de este decreto y su Norma Técnica se mantendrá en el Departamento de Asesoría Jurídica del Ministerio de Salud y en el Departamento de Calidad y Seguridad del Paciente de la Subsecretaría de Redes Asistenciales.
