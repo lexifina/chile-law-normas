@@ -1,0 +1,1 @@
+Artículo quinto: Déjese constancia que por el presente acto se formaliza la renuncia de don Domingo Cruzat Amunátegui al cargo de Consejero del Consejo Directivo del Comité Sistema de Empresas -SEP-, habiendo quedado vacante dicho cargo a contar del 11 de marzo de 2022.

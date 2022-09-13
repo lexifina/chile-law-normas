@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del 29 de marzo de 2022, a doña Lysette Henríquez Amestoy, cédula nacional de identidad Nº 5.678.225-7, en calidad de miembro del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, en reemplazo de don Domingo Cruzat Amunátegui.
