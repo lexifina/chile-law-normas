@@ -1,0 +1,1 @@
+Primero. Aprobar el Programa de Fiscalización para la Gestión de Episodios Críticos año 2022, del Plan de Prevención y Descontaminación Atmosférica para las comunas de Concón, Quintero y Puchuncaví, cuyo texto es del siguiente tenor:
