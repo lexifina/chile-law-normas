@@ -1,0 +1,1 @@
+Artículo tercero: Desígnase, a contar del 29 de marzo de 2022, a don Juan José Rivas Porter, cédula nacional de identidad Nº 5.598.950-8, en calidad de miembro del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, en reemplazo de doña Cecilia Alejandra Aranda Hernández.
