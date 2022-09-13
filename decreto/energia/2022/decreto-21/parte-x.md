@@ -1,0 +1,2 @@
+1° Desígnese a contar del día 31 de diciembre de 2021, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años, al Sr. Francisco Javier Torres Villa, General de Brigada Aérea (R), cédula nacional de identidad N° 7.024.909-K, en representación del Comandante en Jefe de la Fuerza Aérea de Chile.
+2° Déjase constancia que el Sr. Francisco Javier Torres Villa por razones de buen servicio asumió sus funciones a contar del día 31 de diciembre de 2021, sin esperar a total tramitación del presente acto administrativo.
