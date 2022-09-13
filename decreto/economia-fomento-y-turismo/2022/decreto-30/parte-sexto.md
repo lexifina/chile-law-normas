@@ -1,0 +1,1 @@
+Artículo sexto: Impútese el gasto que originen las designaciones precedentemente singularizadas a la partida 07, capítulo 06, programa 01, Subtítulo 24, ítem 03, asignación 397, del presupuesto vigente del año 2022, de la Corporación de Fomento de la Producción.
