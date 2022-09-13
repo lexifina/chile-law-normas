@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 11 de marzo de 2022, la renuncia voluntaria de don Francisco Javier López Díaz, cédula nacional de identidad Nº 14.121.327-K, al cargo de Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear.
+2. Desígnase, a contar de la fecha de este acto administrativo, a don Julio Andrés Esteban Maturana Franca, cédula de identidad Nº 16.803.363-K, como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, por un periodo de tres años.
+3. La persona designada, por razones de buen servicio, deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
