@@ -1,0 +1,1 @@
+Artículo primero: Autorízase comisión al extranjero de don Cristóbal Felipe Pineda Andradez, cédula nacional de identidad Nº 16.764.706-5, Subsecretario de Transportes, grado C de la EUS, por los días 9 al 13 de mayo de 2022, para participar en la "Semana de Transporte y Cambio Climático 2022", a realizarse en Bogotá, Colombia.
