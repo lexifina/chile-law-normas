@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Izkia Jasvin Siches Pastén, Ministra del Interior y Seguridad Pública.- Marcela Alejandra Ríos Tobar, Ministra de Justicia y Derechos Humanos.- María Vegoña Yarza Sáez, Ministra de Salud.- Esteban Manuel Valenzuela Van Treek, Ministro de Agricultura.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente, Manuel Zacarías Monsalve Benavides, Subsecretario del Interior.
