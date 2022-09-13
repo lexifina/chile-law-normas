@@ -1,0 +1,1 @@
+Dispóngase la subrogación en el mando supremo de la Nación con el título de Vicepresidenta de la República a la Ministra del Interior y Seguridad Pública, doña Izkia Siches Pastén, desde el momento en que me ausente del territorio nacional y hasta mi regreso.
