@@ -1,0 +1,22 @@
+LLAMADO ESPECIAL DE FORMULACIÓN DE PROPUESTAS PARA LA SELECCIÓN DE LOCALIDADES Y/O SISTEMA DE LOCALIDADES, DEL PROGRAMA PEQUEÑAS LOCALIDADES, UBICADAS EN LAS COMUNAS DE CHAÑARAL, DIEGO DE ALMAGRO, Y DE HUASCO, DE LA REGIÓN DE ATACAMA
+Núm. 369 exenta.- Copiapó, 6 de septiembre de 2022.
+Vistos y Considerando:
+1. La Ley N° 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado.
+2. Lo dispuesto en la ley N° 16.391, que crea el Ministerio de Vivienda y Urbanismo.
+3. Lo dispuesto en el decreto ley N° 1.305, de 1975, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo.
+4. El Programa para Pequeñas Localidades del Ministerio de Vivienda y Urbanismo, regulado por el decreto supremo N° 39 (V. y U.), de 2015 .
+5. El decreto supremo N° 397 (V. y U.) de 1977, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo.
+6. La resolución exenta N° 5.340 (V. y U.), de 2018, que aprueba el Listado de Pequeñas Localidades Objeto del Programa para Pequeñas Localidades.
+7. La resolución exenta N° 694, de fecha 6 de septiembre de 2022, del Gobierno Regional de Atacama que aprueba Convenio de Colaboración Gobierno Regional de la Región de Atacama y Ministerio de Vivienda y Urbanismo.
+8. La resolución exenta N° 68, de 6 de septiembre de 2022, de la Seremi de Vivienda y Urbanismo Atacama, que aprueba Convenio de Colaboración Gobierno Regional de la Región de Atacama y Ministerio de Vivienda y Urbanismo.
+9. Que, el Programa para Pequeñas Localidades, regulado por el DS N° 39 (V. y. U.), de 2015, impulsado por el Ministerio de Vivienda y Urbanismo, tiene por objeto contribuir, mediante la ejecución e implementación de un Plan de Desarrollo de la Localidad, a mejorar la calidad de vida de los habitantes y potenciar el desarrollo de las localidades que presentan déficit urbano y habitacional.
+10. Que, el artículo 4° del DS N° 39 (V. y U.), de 2015, establece que el Minvu mediante resoluciones, llamará a concurso para la selección de pequeñas localidades y/o sistema de localidades, para la implementación del Programa.
+11. Que, Chile está constituido por distintos territorios que, por sus características geográficas y diversidad cultural, poseen requerimientos específicos, particularidades y potencialidades. Sin embargo, existen disparidades y desigualdades territoriales relevantes entre localidades, que profundizan las brechas y determinan las oportunidades de sus habitantes.
+12. Que, a pesar de la lejanía, la vulnerabilidad o el aislamiento en la que se encuentra una localidad existe historia, identidad, cultura, memoria y, ante todo, personas que le dan vida a ese territorio, y tienen un arraigo y un sentido de pertenencia con el lugar donde viven, que es necesario cautelar y promover.
+13. Que, la desigualdad perjudica al desarrollo, dificulta el progreso económico, debilita la vida democrática, afecta la convivencia y amenaza la cohesión social. Reducirla no es solo un imperativo ético, es también una exigencia para la sostenibilidad del desarrollo de los países. La reducción de la desigualdad es uno de los 17 Objetivos de Desarrollo Sostenible (ODS) a los que Chile adhirió en el marco de la Agenda 2030 acordada por los países reunidos en las Naciones Unidas. Esto implica el compromiso de lograr un crecimiento económico inclusivo y la reducción de la desigualdad en todas sus dimensiones, de modo de cumplir con el mandato de "no dejar a nadie atrás" (PNUD, 2017).
+14. El oficio N° 45 de fecha 10 de marzo de 2022, del Ministerio de Vivienda y Urbanismo, que autoriza a realizar llamado regional para le selección de Pequeñas Localidades en las Regiones de Atacama, de Magallanes y de la Antártica Chilena.
+15. La resolución exenta N° 21 de 28 de julio de 2022, del Consejo Regional de Atacama, que informa compromiso de apoyo presupuestario para programa espejo de Programa para Pequeñas Localidades para las localidades de El Salado, Inca de Oro y Carrizal Bajo.
+16. La resolución exenta N° 301 (S.R.M.) de fecha 12 de agosto de 2021, que designa Encargada Regional para la Coordinación y Supervisión en la ejecución del Programa para Pequeñas Localidades en la Región de Atacama y establece subrogación.
+17. La resolución N° 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
+18. El decreto supremo N° 23 (V. y U.) de fecha 6 de mayo de 2022, que nombra a la Secretaria Regional Ministerial de Vivienda y Urbanismo de Atacama.
+Resolución:
