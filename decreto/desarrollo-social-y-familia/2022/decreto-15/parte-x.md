@@ -1,0 +1,4 @@
+1°.- Nómbrase, a contar del 28 de abril de 2022, a don Nicolás Andrés Navarrete Hernández, cédula nacional de identidad N° 15.837.202-9, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, en calidad de titular, grado 1° C de la Escala Única de Remuneraciones de dicha repartición.
+2°.- Por razones de buen servicio, el nombramiento de don Nicolás Andrés Navarrete Hernández, producirá sus efectos a contar desde la fecha antes señalada, sin esperar la total tramitación del presente acto administrativo.
+3°.- Don Nicolás Andrés Navarrete Hernández, tendrá derecho a percibir una asignación de alta dirección pública ascendente al 90%.
+4°.- El gasto que demande el presente decreto de nombramiento se imputará a la partida 21-02-01, Subtítulo 21 "Gastos de Personal" del Presupuesto del Fondo de Solidaridad e Inversión Social.
