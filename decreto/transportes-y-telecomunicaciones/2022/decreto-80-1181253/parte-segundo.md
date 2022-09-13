@@ -1,0 +1,1 @@
+Artículo segundo: Durante el desempeño de esta comisión, la Autoridad de Gobierno individualizada en el artículo precedente, no tendrá derecho a viáticos, ya que serán de costo de la institución patrocinante Sociedad Alemana para la Cooperación Internacional (GIZ).

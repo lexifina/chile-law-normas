@@ -1,0 +1,1 @@
+Artículo tercero: La Autoridad de Gobierno, asimismo, no tendrá derecho a pasajes aéreos ni traslados, ya que serán de cargo de la institución patrocinante Sociedad Alemana para la Cooperación Internacional (GIZ).
