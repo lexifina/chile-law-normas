@@ -1,0 +1,1 @@
+Artículo primero: Incorpórense al listado de sustancias o drogas estupefacientes o sicotrópicas del inciso primero del artículo 1º , del decreto supremo Nº 867, de 2007, del Ministerio del Interior , actual Ministerio del Interior y Seguridad Pública, que aprobó el reglamento de la ley Nº 20.000, las siguientes sustancias:
