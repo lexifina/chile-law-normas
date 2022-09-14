@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Javiera Toro Cáceres, Ministra de Bienes Nacionales.- Camila Vallejo Dowling, Ministra Secretaria General de Gobierno.- Carlos Montes Cisternas, Ministro de Vivienda y Urbanismo.- Antonia Orellana Guarello, Ministra de la Mujer y la Equidad de Género.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marilen Cabrera Olmos, Subsecretaria de Bienes Nacionales.
