@@ -1,0 +1,9 @@
+ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SECRETARIO(A) REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE VALPARAÍSO
+Núm. 298 exento.- Santiago, 18 de agosto de 2022.
+Vistos:
+Las necesidades del Servicio; lo establecido en los artículos 24, 38 y 110 de la Constitución Política de la República de Chile; artículos 1 y 2 del DFL N°1-19.653 que fija texto refundido, coordinado y sistematizado de la ley N°18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículos 61, 62 y 63 del DFL 1-19.175 que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N°19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; artículos 79 y siguientes del DFL N° 29 que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; ley N°19.880 sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; artículo 1° N° 22 del decreto N°19, que Faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; resolución N° 6, de 2019, de la Contraloría General de la República; y el oficio N°1941, del 26 de mayo de 2022, del Secretario Regional Ministerial de Bienes Nacionales de la Región de Valparaíso.
+Considerando:
+1. Que, es imprescindible establecer normas para la subrogación del cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Valparaíso, atendida la naturaleza de la función ejercida por esta autoridad.
+2. Que, mediante el decreto exento N° 119 de fecha 22 de marzo de 2022, se dejó sin efecto el decreto exento N° 548 de 19 de octubre de 2021 que establecía el orden de subrogancia para el cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Valparaíso.
+3. Que, por razones de buen servicio se requiere establecer orden de subrogación.
+Decreto:
