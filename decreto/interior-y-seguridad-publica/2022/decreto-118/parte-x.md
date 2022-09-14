@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a Paulina Odeth Purrán Purrán, cédula nacional de identidad N° 19.372.828-6, como Delegada Presidencial Provincial de la Provincia del Biobío, grado 3° del Escalafón del Servicio de Gobierno Interior, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2.- Déjese constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútese el gasto correspondiente al ítem 21.01.001 del Presupuesto vigente del Servicio de Gobierno Interior.
