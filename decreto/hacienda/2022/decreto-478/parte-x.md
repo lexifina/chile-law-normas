@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril de 2022, a doña Solange Michelle Berstein Jáuregui, RUT Nº 7.047.244-9, en el cargo de Comisionada y Presidenta del Consejo de la Comisión para el Mercado Financiero.
+2. Dispóngase que, por razones impostergables de buen servicio, la persona nombrada asumirá las funciones del cargo en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto supremo.
+3. Impútese, el gasto que irrogue este nombramiento al Presupuesto de la Comisión para el Mercado Financiero: Programa 01 - Comisión para el Mercado Financiero, Subtítulo 21 Ítem 01 "Personal a Planta".
