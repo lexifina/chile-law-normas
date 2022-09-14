@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones a Comunicación y Telefonía Rural S.A., RUT Nº 96.756.060-K, con domicilio en Avenida del Valle Norte Nº 928, comuna de Huechuraba, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Instalar, operar y explotar radioenlaces punto a punto, para las regiones: del Maule, del Biobío, de la Araucanía, de Los Ríos y de Los Lagos, cuyas características se indican a continuación:
+3. Los plazos serán los que se indican a continuación:
+4. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
