@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 25 de mayo de 2022, a la Sra. Elena Francisca Cayetana Serrano Pérez, RUT Nº 5.197.825-0, como Directora del Consejo Directivo del Banco del Estado de Chile.
+2. Establézcase que, por razones impostergables de buen servicio, la persona que por este decreto se nombra asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
