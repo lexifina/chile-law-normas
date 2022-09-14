@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril del año 2022, a la señora Nicolle Astrid del Río Vilches, cédula de identidad número 17.021.834-5, como Secretaria Regional Ministerial de Ministerio de la Mujer y la Equidad de Género de la Región del Libertador General Bernardo O'Higgins, grado 5º de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría de la Mujer y la Equidad de Género.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha del presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de la Mujer y la Equidad de Género.
