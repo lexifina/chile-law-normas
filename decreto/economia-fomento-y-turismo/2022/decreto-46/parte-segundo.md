@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que demande el presente nombramiento al Subtítulo 21, ítem 01, Asignación 001 (Personal de Planta), del presupuesto para el año 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
