@@ -1,0 +1,3 @@
+1. Nómbrase a contar del 1° de abril de 2022, a don Christian Ariel Gallardo Castro, RUT N° 16.066.441-K, en el cargo de Secretario Regional Ministerial de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4° de la Escala Única de Sueldos, destinado en la Región de Magallanes y de la Antártica Chilena.
+2. Determínase que don Christian Ariel Gallardo Castro, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto que irrogue este nombramiento al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda: 21.01.001.
