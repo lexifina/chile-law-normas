@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del día 4 de abril del año 2022, a don Rodrigo Alejandro Díaz Bogdanic, cédula nacional de identidad 10.977.860-5, como Secretario Regional Ministerial de Bienes Nacionales de la Región de Arica y Parinacota, grado 4° EUS de la Planta del Personal de Directivos de Exclusiva Confianza de la Subsecretaría de Bienes Nacionales.
+2. Déjase constancia que la autoridad asumió sus funciones a contar del día 4 de abril de 2022, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de Bienes Nacionales, para el año 2022.
