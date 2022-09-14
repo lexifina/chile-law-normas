@@ -77,8 +77,8 @@ ________________
 (9) Por ejemplo, el valor a reportar correspondiente a las 11 hrs. será el promedio de las mediciones realizadas a las 11:00, 11:05, 11:10, ..., 11:50 y 11:55.
 La transmisión del valor representativo de cada hora calendario deberá efectuarse durante los primeros 10 minutos de la hora calendario siguiente(10).
 d) Información de interrupciones
-Ante interrupciones por fallas que generen pérdida de datos, éstas deberán ser informadas a la SMA dentro de un plazo de 48 horas, a través de los medios que la SMA disponga para tal efecto, los cuales estarán disponibles en el módulo de Catastro API11 o en su defecto en el portal institucional.
-Incidentes que generen una interrupción en la transmisión, pero cuyos datos sean respaldados y enviados a la SMA de forma posterior, no será obligatorio informarlos, salvo cuando la interrupción supere las 48 horas seguidas.
+Ante interrupciones por fallas que generen pérdida de datos, éstas deberán ser informadas a la SMA en un consolidado semanal, de todas las interrupciones que haya sufrido durante la semana, a través de los medios que la SMA disponga para tal efecto, los cuales estarán disponibles en el módulo de Catastro API o en su defecto en el portal institucional.
+Para dar cumplimiento a lo anterior, el titular deberá cargar en los sistemas de la SMA, el primer día hábil de la semana siguiente a la que reporta.
 Sin perjuicio de lo anterior, el CES deberá garantizar el continuo monitoreo y envío de información, disponiendo de equipos de respaldo.
 8. Respaldo de la información
 Durante el ciclo productivo del CES, el titular deberá guardar y respaldar todo el registro de datos crudos obtenidos de las mediciones cada 05 minutos, por un periodo mínimo de 3 años12, los cuales podrán ser solicitados y auditados por la SMA, Sernapesca, Subpesca, y Directemar.
