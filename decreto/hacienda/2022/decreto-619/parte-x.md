@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 26 de abril de 2022, a la Sra. Jessica López Saffie, RUT Nº 7.060.733-6, como Directora del Consejo Directivo del Banco del Estado de Chile y como Presidenta de esa entidad bancaria.
+2. Establézcase que, por razones impostergables de buen servicio, la persona que por este decreto se nombra asumirá sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente acto administrativo.
