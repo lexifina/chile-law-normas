@@ -1,0 +1,3 @@
+1. Nómbrase a contar del 1º de abril de 2022, a don Alejandro Antonio Montalar Pereira, RUT Nº 13.076.138-0, en el cargo de Secretario Regional Ministerial de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la Región de Arica y Parinacota.
+2. Determínase que don Alejandro Antonio Montalar Pereira, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto que irrogue este nombramiento al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda: 21.01.001.
