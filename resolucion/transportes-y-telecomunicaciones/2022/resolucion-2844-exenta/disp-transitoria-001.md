@@ -1,0 +1,1 @@
+Artículo único: Las solicitudes que a la fecha de publicación de la presente resolución se encuentren en tramitación en la Subsecretaría de Telecomunicaciones, tanto para certificaciones o como parte de solicitudes de concesión o permiso, deberán ser reingresados o complementadas adaptándose a lo dispuesto en la presente resolución.
