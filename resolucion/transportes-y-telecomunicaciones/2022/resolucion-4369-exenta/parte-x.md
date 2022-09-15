@@ -1,0 +1,5 @@
+1.- Prohíbase la circulación de vehículos de carga de dos y más ejes, en Acceso Sur a Santiago (Ruta 79), sentido hacia el sur, entre km 0,3 (Enlace Vespucio) hasta km 46 (empalme Ruta 5), en los siguientes días y horarios:
+2.- Prohíbase la circulación de vehículos de carga de dos y más ejes, en Ruta 68, Ruta 5 Sur (tramo Santiago-Talca) y Ruta 5 Norte (tramo Santiago-Los Vilos) en los tramos, sentidos, fechas y horarios que se indican en el siguiente cuadro:
+3.- Las prohibiciones antes indicadas no se aplicarán a los vehículos de emergencia, los destinados a la recolección, extracción y transporte de residuos domiciliarios y los camiones destinados al transporte de combustibles.
+4.- Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y tramos de las vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite.
+5.- Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
