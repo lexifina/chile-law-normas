@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 4 de abril del año 2022, a doña Jennifer Jeannette Lazo Vergara, cédula nacional de identidad número 16.467.699-4, como Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Arica y Parinacota, grado 4º de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría del Trabajo.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha del presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Trabajo.
