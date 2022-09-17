@@ -1,0 +1,5 @@
+1.- Nómbrase, a contar de la fecha del presente decreto, a don Héctor Segundo Cumilaf Huentemil, cédula nacional de identidad Nº 15.245.066-4, como Secretario Regional Ministerial de Agricultura de la Región de la Araucanía, grado 4º EUS, de la planta de directivos de la Subsecretaría de Agricultura.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones a contar de esta fecha, sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el artículo 16 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo.
+3. El funcionario nombrado deberá rendir fianza conforme a la ley.
+4. La persona nombrada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Agricultura, Subtítulo 21, Ítem 01.
+5. A la persona individualizada en el Nº 1, le corresponderá la asignación por responsabilidad superior, de conformidad a lo establecido en el decreto ley Nº 1.770, de 1977, del Ministerio de Hacienda.
