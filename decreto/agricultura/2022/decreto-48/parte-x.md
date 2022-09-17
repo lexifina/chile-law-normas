@@ -1,0 +1,5 @@
+1.- Desígnase, a contar del 10 de mayo de 2022 y hasta el 11 de marzo de 2026, a don Wilson Wladimir Ureta Parraguez, Cédula Nacional de Identidad Nº 15.415.677-1, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Riego, de Primer Nivel Jerárquico, grado 2º de la Escala Única de Remuneraciones.
+2.- Por razones impostergables de buen servicio, la persona antes mencionada asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente decreto.
+3.- El presente nombramiento otorga al funcionario designado el derecho a recibir los beneficios del Estatuto Administrativo, cuando corresponda, y la asignación de alta dirección pública contemplada en la ley Nº 19.882, cuyo porcentaje será de un 70%, de acuerdo con lo establecido en el decreto Nº 1.405, de 2011, del Ministerio de Hacienda.
+4.- Declárase que el Sr. Ureta deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente de la Comisión Nacional de Riego.
