@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Bellolio Avaria, Ministro Secretario General de Gobierno.- Patricio Melero Abaroa, Ministro del Trabajo y Previsión Social.- Mónica Zalaquett Said, Ministra de la Mujer y la Equidad de Género.- Consuelo Valdés Chadwick, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a usted para su conocimiento.- Valeska Naranjo Dawson, Subsecretaria General de Gobierno.
