@@ -1,0 +1,1 @@
+Artículo primero: Integran el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, don Simón Lorenzo Farriol González, don Antonio Luco Busto y doña María Alejandra Carmona Cannobbio, en representación del Consejo de Rectores de Universidades Chilenas, por un período de cuatro años.
