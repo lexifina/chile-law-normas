@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, sin esperar la total tramitación de la presente resolución, doña Valentina del Pilar Roblero Arellano en representación del Consejo de Rectores de Universidades Chilenas.
