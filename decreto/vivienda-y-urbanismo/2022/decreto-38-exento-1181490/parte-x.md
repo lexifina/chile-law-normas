@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la ejecución del Proyecto "Mejoramiento calle Pitrantú, entre Av. Pedro de Valdivia y Yaupi, Temuco", para el año 2022, código BIP 40002287-0, según lo detallado en el considerando 1. de este decreto y planos de expropiaciones singularizados en el Visto f), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Cautín, si lo hubiere.
