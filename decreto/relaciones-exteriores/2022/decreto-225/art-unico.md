@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Cooperación Antártica entre el Gobierno de la República de Chile y el Gobierno de la República Federativa de Brasil, suscrito en Santiago, República de Chile, el 26 de enero de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
