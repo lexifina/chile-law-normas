@@ -1,0 +1,3 @@
+1. Apruébase el programa de expropiaciones para el año 2022 y siguientes, en la Región de la Araucanía, para la adquisición de los inmuebles ubicados en la comuna de Angol, destinados a la ejecución del Proyecto "Mejoramiento calle Las Rosas Oriente entre Los Héroes de La Concepción y vía Pavimentada, Angol", código BIP 40005818-0, según dan cuenta los Planos de Expropiaciones Lote 01-0, Lote 02-0, Lote 03-0, Lote 04-0 y Lote 05-0, elaborados por el Servicio de Vivienda y Urbanización de la Región de la Araucanía, referidos a los inmuebles que se singularizan a continuación:
+Superficie de terreno aproximada a expropiar: 266.82 metros cuadrados.
+2. El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Malleco, si lo hubiere.
