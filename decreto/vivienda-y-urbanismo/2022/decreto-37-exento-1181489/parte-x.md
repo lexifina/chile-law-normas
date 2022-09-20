@@ -1,0 +1,4 @@
+1°. Apruébase el siguiente programa de expropiaciones para el año 2022, en la Región de Magallanes y Antártica Chilena, para la adquisición de los inmuebles ubicados en la comuna de Punta Arenas, a ser destinados a la ejecución del proyecto "Construcción Conexión Mateo de Toro y Zambrano C. Videla", Código BIP N° 30125216-0, conforme al cuadro de expropiación SM 5432 y los planos de Expropiación rotulados SM 5427, SM 5428, SM 5430 y SM 5433 de la comuna de Punta Arenas, de febrero de 2021, aprobado por Serviu Región de Magallanes y de la Antártica Chilena y que se singularizan a continuación:
+Superficie total aproximada de terrenos a expropiar: 5.372,15 m².
+Superficie total edificada a expropiar: 69,85 m².
+2°. El presente decreto se publicará en el Diario Oficial y en un periódico de la Provincia de Magallanes.
