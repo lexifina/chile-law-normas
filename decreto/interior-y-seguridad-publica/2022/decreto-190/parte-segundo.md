@@ -1,0 +1,1 @@
+Artículo segundo: Dispónese al Subsecretario del Interior aprobar, dentro de los seis meses posteriores a la publicación del presente decreto, por medio de resolución, el Manual de Organización y Funcionamiento para la Comisión Ejecutiva y para el Programa de Cooperación Internacional del Gobierno de Chile para Policias Uniformadas (CECIPU).
