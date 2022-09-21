@@ -1,0 +1,2 @@
+Declárase totalmente destruido el siguiente Registro del Conservador de Bienes Raíces de Quillota: Registro de Propiedad correspondiente al año 1985, inscripción a fojas 583 número 882.
+Déjase constancia que para efectos de dar cumplimiento a lo establecido en el inciso 2° del artículo 1° de la ley N° 16.665 , el Conservador de Bienes Raíces de Quillota deberá agregar copia del presente decreto al final del Registro respectivo.
