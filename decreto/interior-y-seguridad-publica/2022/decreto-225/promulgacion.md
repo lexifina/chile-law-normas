@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Izkia Siches Pastén, Ministra del Interior y Seguridad Pública.- Claudia Sanhueza Riveros, Ministra (S) de Hacienda.- Jeanette Vega Morales, Ministra de Desarrollo Social y Familia.
+Lo que transcribo a usted para su conocimiento.- Atentamente, Nicolás Cataldo Astorga, Subsecretario de Desarrollo Regional y Administrativo.
