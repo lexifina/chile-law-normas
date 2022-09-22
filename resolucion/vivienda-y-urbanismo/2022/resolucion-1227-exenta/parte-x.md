@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta N° 957 (V. y U.), de 2022 , en el sentido de reemplazar el número 4.6 de su resuelvo 4° por lo siguiente: "4.6 De la prohibición de contar con certificado de subsidio habitacional vigente, establecida en la letra f del artículo 21 del DS N° 52 (V. y U.), de 2013.".
+2. Establécese que la resolución exenta N° 957 (V. y U.), de 2022, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
