@@ -1,0 +1,1 @@
+Artículo único: Delégase en la Subsecretaria de Ciencia, Tecnología, Conocimiento e Innovación la facultad referida a la tramitación, autorización y fiscalización de todo acto que diga relación con la Fundación Encuentros del Futuro.
