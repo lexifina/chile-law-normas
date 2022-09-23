@@ -1,0 +1,6 @@
+1º Declárese como Humedal Urbano, para efectos de lo dispuesto en la ley Nº 21.202, el humedal denominado Humedal Urbano Estero Las Gualtatas, cuya superficie aproximada es de 21,9 hectáreas, ubicado en la comuna de Lo Barnechea, Región Metropolitana.
+2º Establézcanse los límites del Humedal Urbano Estero Las Gualtatas, representados en la cartografía oficial, y que se detallan en coordenadas referenciales UTM según Datum WGS 84, huso 19 sur y son las siguientes:
+Para todos los efectos legales, la cartografía oficial, autorizada por el Subsecretario del Medio Ambiente como ministro de fe, forma parte integrante de la presente resolución y puede ser consultada en las dependencias del Ministerio del Medio Ambiente, así como en el siguiente enlace:
+https://humedaleschile.mma.gob.cl/wp-content/uploads/2022/07/Cartografia_H._U_Estero_Las_Gualtatas.pdf.
+3º Infórmese que la presente resolución es reclamable ante el Tribunal Ambiental competente de conformidad a lo dispuesto en el artículo 12 del Reglamento, dentro del plazo de 30 días contado desde su publicación en el Diario Oficial.
+4º Publíquese la presente resolución en el Diario Oficial y en la página electrónica del Ministerio del Medio Ambiente.
