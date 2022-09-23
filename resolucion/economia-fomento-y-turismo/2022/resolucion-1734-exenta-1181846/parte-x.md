@@ -1,0 +1,2 @@
+Por resolución exenta número DN-1.734/2022, de fecha 16 de agosto de 2022, de este Servicio, que rectificó la resolución exenta Nº DN-1.652/2022 igualmente de este Servicio, relativa a la calendarización de entrega de planes de acción ante contingencia, solo en cuanto a su fundamentación, en razón de lo que indica.
+El texto íntegro de la resolución indicada, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura, y en el sitio de dominio electrónico de la Subsecretaría de Pesca y Acuicultura.
