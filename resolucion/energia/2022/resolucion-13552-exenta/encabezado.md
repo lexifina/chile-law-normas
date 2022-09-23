@@ -1,0 +1,9 @@
+APRUEBA PLAN Y PROGRAMA DE ESTUDIOS DEL CENTRO DE FORMACIÓN TÉCNICA IPROSEC, SEDE OSORNO, PARA FINES QUE INDICA. CARRERA DE TÉCNICO DE NIVEL SUPERIOR EN ELECTRICIDAD
+Núm. 13.552 exenta.- Santiago, 26 de agosto de 2022.
+Visto:
+Lo dispuesto en el DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto supremo Nº 327, de 1997, del Ministerio de Minería; en el decreto supremo Nº 92, de 1983, del Ministerio de Economía, Fomento y Reconstrucción; en la Ley Nº 18.410, de 1985, Orgánica de esta Superintendencia; en las resoluciones exentas Nºs. 6, 7, 8, de 2019, de la Contraloría General de la República, y
+Considerando:
+1º Que, mediante oficio Nº 10, ingresada a la SEC Central con fecha 29.04.2022, la Rectora del CFT Iprosec, sede Osorno, solicita aprobación de plan y programa de estudios de la carrera de Técnico de Nivel Superior en Electricidad, a objeto de que sus alumnos titulados accedan a la Licencia de Instalador Eléctrico, clase B, sin más trámite.
+2º Que, mediante oficio Ord. Nº 115.321, de fecha 04.05.2022, esta Superintendencia informó a la Rectora del CFT Iprosec, sede Osorno, observaciones a los documentos relacionados con la presentación del plan y programa de estudios de la carrera de Técnico de Nivel Superior en Electricidad.
+3º Que, mediante oficio Nº 13, ingresado a la SEC Central con fecha 11.07.2022, la Rectora del CFT Iprosec, sede Osorno, señala haber corregido las observaciones consignadas en oficio Ord. Nº 115.321, de fecha 04.05.2022, de esta Superintendencia y adjunta Declaración Jurada de informe de infraestructura, fotografías y videos, de acuerdo a las instrucciones consignadas en el Oficio Circular Nº 5027, de fecha 20.08.2020, a objeto de dar cumplimiento a la etapa final del procedimiento SEC para la aprobación de plan y programa de estudios de la carrera de Técnico de Nivel Superior en Electricidad.
+Resuelvo:
