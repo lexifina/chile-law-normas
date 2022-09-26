@@ -1,0 +1,14 @@
+APRUEBA REGLAMENTO DE ESTABLECIMIENTOS QUE OTORGAN PRESTACIONES DE HOSPITALIZACIÓN DOMICILIARIA
+Núm. 1.- Santiago, 5 de enero de 2022.
+Visto:
+Lo dispuesto en los artículos 24 y 32, Nº 6 de la Constitución Política de la República; en los artículos 1º, 2º, 3º, 5º, 121° y en el Libro X del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el decreto con fuerza de ley Nº 1, de 2005 del Ministerio de Salud , que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469; y en la resolución Nº 7, de 2019, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+1. Que, al Ministerio de Salud le compete ejercer la función que le corresponde al Estado de garantizar el acceso libre e igualitario a las acciones de promoción, protección y recuperación de la salud y rehabilitación de la persona enferma, así como coordinar, controlar y, cuando corresponda, ejecutar tales acciones.
+2. Que, los establecimientos de salud pública y privada realizan hace varias décadas la prestación del servicio de hospitalización domiciliaria, contando con una evaluación positiva de usuarios, familia y cuidadores.
+3. Que, además de los buenos resultados que ha tenido en nuestro país la implementación en Chile de estrategias de asistencia sanitaria domiciliaria, esta cartera de Estado ha aprobado diversos programas de Salud vinculados con atenciones de esta naturaleza, referidos al alivio del dolor y a la atención a personas con dependencia severa, que se encuentran en hospitalización domiciliaria o reciben servicios integrales de atención domiciliaria.
+4. Que, no obstante, la demanda de nuevas alternativas a la hospitalización, que refuerzan el autocuidado de las personas, fortaleciendo la participación de la familia y la comunidad, en el tratamiento y su recuperación, no existe una regulación específica en nuestro país sobre la prestación de servicios de hospitalización domiciliaria.
+5. Que, existe evidencia internacional respecto del servicio de hospitalización domiciliaria en países como Estados Unidos, Francia, Canadá, Inglaterra, a lo que se suma que la Oficina Europea de la OMS desde el año 1996 coordina el "From Hospital to Home Health Care", constituyendo aquello una expresión de la tendencia mundial tendiente a generar alternativas a la hospitalización.
+6. Que, el presente reglamento tiene por objeto regular la oferta existente de servicios de hospitalización domiciliaria tanto pública como privada, de manera de garantizar la calidad, continuidad y oportunidad de atención de los pacientes desde el ingreso y hasta su alta.
+7. Que, en base a las consideraciones anotadas,
+Decreto:
+Apruébese el siguiente reglamento de establecimientos que otorgan prestaciones de Hospitalización Domiciliaria.
