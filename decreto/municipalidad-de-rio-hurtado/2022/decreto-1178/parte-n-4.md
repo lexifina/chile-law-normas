@@ -1,0 +1,1 @@
+4. Déjase establecido que los antecedentes del presente Plan Regulador Comunal de Río Hurtado, Localidades de Samo Alto, San Pedro, Pichasca, Serón y Hurtado, estarán disponibles a la comunidad en la Dirección de Obras Municipales y en la Secretaría Comunal de Planificación de la Ilustre Municipalidad de Río Hurtado.
