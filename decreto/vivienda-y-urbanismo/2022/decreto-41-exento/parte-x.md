@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la implementación del Plan de Emergencia Habitacional en la comuna de Arica, según lo detallado en el considerando 3. de este decreto y plano de expropiaciones singularizado en el Visto i), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Arica, si lo hubiere.
