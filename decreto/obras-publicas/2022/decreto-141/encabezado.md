@@ -1,0 +1,10 @@
+RATIFICA SUSPENSIÓN TEMPORAL DE COBRO DE PEAJE EN LA "PLAZA PEAJE CHAIMÁVIDA" A TODO TIPO DE VEHÍCULOS
+Núm. 141.- Santiago, 25 de agosto de 2022.
+Vistos:
+El decreto supremo Nº 236, de 2013, del Ministerio de Obras Públicas y sus modificaciones; las facultades que me confieren los artículos 29 Nº 5, 75 y 111 del decreto con fuerza de ley Nº 850, de 1997, del Ministerio de Obras Públicas; lo señalado en el artículo 2º del decreto con fuerza de ley Nº 25, de 2004, del Ministerio de Hacienda; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y sus modificaciones, y lo dispuesto en la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+Que, el pasado 23 de julio del año en curso, en la comuna de Quillón, Región de Ñuble, se registró una falla eléctrica, que afectó a toda la comuna y sus alrededores, alcanzando el lugar de emplazamiento de la Plaza de Peajes Chaimávida, ubicada en la Ruta N-48-O, Km 28.200, Región Ñuble y que, por lo prolongado de dicho corte los sistemas de respaldo de energía colapsaron dejando las instalaciones de luz de la plaza a oscuras y sin posibilidad de funcionamiento de los equipos detectores y clasificadores de vehículos, produciéndose una acumulación de vehículos en las pistas de peaje.
+Que, debido a lo anterior se adoptó la decisión de suspender temporalmente el cobro de la tarifa de peaje, en aras de permitir el rápido y pronto despeje del punto donde se encuentra la Plaza de Peaje Chaimávida.
+Que, ante la imposibilidad de efectuar un adecuado cobro de tarifa de peaje, se adoptó la decisión de levantar las barreras que se encuentran dispuestas en dicha plaza, para facilitar el flujo vehicular entre las 18:40 horas y las 19:28 horas del día señalado.
+Que, el numeral 2º del Capítulo IV sobre el "Ministerio de Obras Públicas", del artículo 1º del anotado decreto Nº 19, que faculta a este Ministro para firmar el presente acto administrativo "Por orden del Presidente de la República".
+Decreto:
