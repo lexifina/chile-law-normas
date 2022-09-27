@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN Nº 1.061 EXENTA (V. Y U.), DE 25 DE AGOSTO DE 2022, QUE LLAMA A FORMULACIÓN DE PROPUESTAS PARA LA SELECCIÓN DE NUEVOS BARRIOS PARA LA EJECUCIÓN DEL PROGRAMA DE RECUPERACIÓN DE BARRIOS EN LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, COQUIMBO, VALPARAÍSO, LIBERTADOR BERNARDO O'HIGGINS, MAULE, BIOBÍO, ÑUBLE; LA ARAUCANÍA, LOS RÍOS, LOS LAGOS, AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO, MAGALLANES Y LA ANTÁRTICA CHILENA Y REGIÓN METROPOLITANA, EN EL SENTIDO QUE INDICA
+Santiago, 21 de septiembre de 2022.- Hoy se resolvió lo que sigue:
+Núm. 1.231 exenta.
+Visto:
+Lo dispuesto en el decreto ley Nº 1.305, de 1975, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo; en el decreto supremo Nº 14 (V. y U.), de 2007, que reglamenta el Programa Recuperación de Barrios; en la resolución exenta Nº 4.119 (V. y U.), de 2008, que aprueba el Manual de Procedimientos del Programa Recuperación de Barrios y sus modificaciones; en la resolución exenta Nº 1.601 (V. y U.), de 25 de agosto de 2022, que llama a formular propuestas para seleccionar nuevos barrios en las regiones que indica; en la resolución Nº 7, de 2019, de la Contraloría General de República que fija normas sobre exención del trámite de toma de razón, y
+Considerando:
+La necesidad de modificar la resolución exenta Nº 1.061, citada en el visto, con el objeto de habilitar comunas, redistribuir los cupos de la modalidad Barrios de Interés Regional, establecer excepciones, ajustes a los criterios de elegibilidad, y ampliar los plazos de postulación y de las etapas que contempla el proceso de selección.
+Resuelvo:
