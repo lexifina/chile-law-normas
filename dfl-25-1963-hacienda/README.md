@@ -1,6 +1,6 @@
 # DFL 25: BONIFICACION Y COMERCIO DE FERTILIZANTES, DESINFECTANTES Y PESTICIDAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4078&idVersion=1983-04-26>
-- Date: 1983-04-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de abril de 1983 (1983-04-26); publicada en el Diario Oficial el 4 de abril de 1963, promulgada el 23 de febrero de 1963)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4078&idVersion=2022-09-27>
+- Date: 2022-09-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de septiembre de 2022 (2022-09-27))
 - Text layer: html
 - Units: 43
