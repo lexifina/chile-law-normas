@@ -1,0 +1,3 @@
+Artículo primero: Modifíquese la resolución exenta N° 2.625, de 2022 , de la Subsecretaría de Educación Superior, en la forma que a continuación se indica:
+. En el artículo segundo letra a) incorporar, luego de la frase "ya sea para el proceso de admisión 2023 o 2024.", la siguiente frase: "Entendiéndose como uso del cupo concretar una matrícula, por parte de un(a) estudiante habilitado(a), en alguna institución adscrita al Programa, independiente de su vía de ingreso".
+. En el artículo segundo, letra b) punto 4), se debe reemplazar la tabla que indica sólo 10 posibles preferencias por la que se señala a continuación:
