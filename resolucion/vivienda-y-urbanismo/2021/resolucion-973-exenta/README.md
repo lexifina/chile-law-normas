@@ -1,6 +1,6 @@
 # Resolución 973 EXENTA de 2021, Ministerio de Vivienda y Urbanismo: SELECCIONA A LAS COMUNIDADES QUE INDICA EN LLAMADO A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, CAPÍTULO TERCERO, PROYECTOS PARA CONDOMINIOS DE VIVIENDAS, DISPUESTO MEDIANTE LA RESOLUCIÓN Nº 276 EXENTA DE ESTA SEREMI MINVU, DE FECHA 31 DE MARZO DE 2021, Y DISPONE ASIGNACIÓN DE RECURSOS PARA LA REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, QUE SE DESTINARÁN AL FINANCIAMIENTO DE LOS PROYECTOS SELECCIONADOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1167243&idVersion=2021-12-30>
-- Date: 2021-12-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de diciembre de 2021 (2021-12-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1167243&idVersion=2022-09-27>
+- Date: 2022-09-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de septiembre de 2022 (2022-09-27))
 - Text layer: html
 - Units: full text (no article headings found)
