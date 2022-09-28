@@ -1,0 +1,1 @@
+Suspender, como medida provisional de conformidad con lo dispuesto en el artículo 32° de la ley 19.880, el proceso tarifario de la concesionaria Claro Servicios Empresariales S.A. correspondiente al período 2023-2028, de manera que se realice en forma conjunta con el de la concesionaria Claro Comunicaciones S.A.
