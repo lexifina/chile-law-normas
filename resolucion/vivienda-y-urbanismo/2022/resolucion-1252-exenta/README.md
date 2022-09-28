@@ -1,0 +1,6 @@
+# Resolución 1252 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 555 EXENTA, DE 6 DE MAYO DE 2021, QUE LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LA MODALIDAD PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA, Y RESOLUCIÓN Nº 2.038 EXENTA (V. Y U.), DE 27 DE DICIEMBRE DE 2021, QUE MODIFICA LA ANTERIOR Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL PRIMER CIERRE DE LLAMADO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1182008&idVersion=2022-09-28>
+- Date: 2022-09-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de septiembre de 2022 (2022-09-28); publicada en el Diario Oficial el 28 de septiembre de 2022, promulgada el 22 de septiembre de 2022)
+- Text layer: html
+- Units: full text (no article headings found)
