@@ -1,0 +1,3 @@
+I. Modifíquese la resolución exenta N° 1.084, de 21 de abril de 2022, de esta Subsecretaría de Relaciones Exteriores, en el sentido de incorporar en su número I, en calidad de sujetos pasivos de la ley 20.730, a los siguientes funcionarios: Director/a de la División de Medio Ambiente, Cambio Climático y Océanos y Director/a de la División de Derechos Humanos.
+II. Déjese constancia que, en lo no modificado, se encuentra vigente lo dispuesto en la resolución exenta N° 1.084, de 2022, de esta Subsecretaría de Relaciones Exteriores.
+III. Publíquese la presente resolución en el portal web de Gobierno Transparente de esta Secretaría de Estado, con el objeto de dar cumplimiento a lo previsto en el artículo 9° de la aludida ley N° 20.730.
