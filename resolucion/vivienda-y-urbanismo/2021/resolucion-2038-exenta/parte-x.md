@@ -1,7 +1,8 @@
-1. Modifícase la resolución exenta N° 555 (V. y U.), de fecha 6 de mayo de 2021 , en el sentido de reemplazar el resuelvo 29 por el siguiente:
+1. Modifícase la resolución exenta N° 555 (V. y U.), de fecha 6 de mayo de 2021, en el sentido de reemplazar el resuelvo 29 por el siguiente:
 "Los recursos involucrados para la selección ascienden a 888.882 UF y su distribución regional será la siguiente:
 Los montos indicados en el cuadro anterior podrán disminuir o aumentar con cargo a los recursos asignados para el Programa de Habitabilidad Rural del año 2021, por resolución del Ministro de Vivienda y Urbanismo, como también podrá determinarse su redistribución por región, de acuerdo a la necesidad de cada una de estas.
 2. Apruébanse las nóminas de familias seleccionadas para el otorgamiento de subsidios habitacionales, correspondientes al primer cierre de postulación del Llamado en Condiciones Especiales de 2021, del Programa de Habitabilidad Rural en su Título II, en la Modalidad Vivienda Nueva, las que se adjuntan a la presente resolución y se entenderá como parte integrante de ésta. Además, fíjase el número de postulantes seleccionados por Región.
 3. Comprométanse los recursos disponibles para la selección del primer cierre del Llamado en condiciones especiales, aprobado por la resolución exenta, citada en el visto d), los que se destinarán al financiamiento de subsidios habitacionales. La distribución de recursos por región se detalla en la siguiente Tabla:
-4. Los proyectos deberán ser calificados en los plazos establecidos en el artículo 44 del DS N° 10 (V. y U.), de 2015, y sus modificaciones, y en conformidad a las directrices establecidas en la circular N° 14, de 2019.
+.
+4. Mediante resolución fundada, el Director del Serviu podrá disponer la prórroga de los plazos establecidos en el Resuelvo 16. de la resolución exenta Nº 555 (V. y U.), de 2021, y sus modificaciones.
 5. Impútese el monto total de 114.113,470 Unidades de Fomento señaladas en el cuadro inserto en el resuelvo 3. de la presente resolución a los recursos disponibles en el Programa de Habitabilidad Rural correspondientes al año 2021.
