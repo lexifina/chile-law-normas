@@ -1,0 +1,7 @@
+OTORGA A LA EMPRESA TAMARICO SOLAR DOS SpA, CONCESIÓN ELÉCTRICA DEFINITIVA PARA ESTABLECER LAS INSTALACIONES CORRESPONDIENTES AL PROYECTO DE TRANSMISIÓN DE ENERGÍA ELÉCTRICA DENOMINADO "SISTEMA DE TRANSMISIÓN PROYECTO PARQUE SOLAR FOTOVOLTAICO TAMARICO" EN LA REGIÓN DE ATACAMA, PROVINCIA DE HUASCO, COMUNA DE VALLENAR
+Núm. 71.- Santiago, 22 de agosto de 2022.
+Vistos:
+Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio ordinario electrónico Nº 126606, de 15 de julio de 2022; lo dispuesto en los artículos 11º y 29º del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante la "Ley General de Servicios Eléctricos", y sus modificaciones posteriores; en la ley Nº 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración del Estado; en la resolución Nº 7, de 2019, de la Contraloría General de la República, y
+Considerando:
+Lo informado por la Superintendencia de Electricidad y Combustibles, en su oficio ordinario electrónico Nº 126606, de 15 de julio de 2022, el cual pasa a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración del Estado.
+Decreto:
