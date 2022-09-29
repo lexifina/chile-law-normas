@@ -11,7 +11,7 @@ f) Jeannette Dabanch. Infectóloga, académica Universidad de Chile, miembro del
 g) Rafael Araos. Epidemiólogo, académico Universidad del Desarrollo, exjefe Epidemiología MINSAL. Fue miembro del Consejo Asesor COVID-19.
 h) Mercedes López. Inmunóloga, académica UChile.
 i) Ana María Moraga. Epidemióloga, académica Universidad de Concepción, representante SOCHEPI.
-j) Maritza Labraña. Periodista experta en comunicación de riesgos, Jefa de Comunicaciones del Hospital San Juan de Dios.
+j) Eliminado.
 k) Andrea Repetto. Economista, académica Universidad Adolfo Ibáñez.
 l) Mónica Gerber. Socióloga, doctora en Métodos de Investigación Social London School of Economics and Political Science.
 La doctora Ximena Aguilera y el doctor Ignacio Silva tendrán los roles de Presidenta y Vicepresidente respectivo dentro del Consejo Asesor Externo.
