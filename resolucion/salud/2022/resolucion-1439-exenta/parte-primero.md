@@ -1,1 +1,0 @@
-Primero: Prohíbase desde la entrada en vigencia del presente acto administrativo y hasta el día 30 de septiembre de 2022, la quema de residuos vegetales y de vegetación viva o muerta en terrenos agrícolas, ganaderos o de aptitud preferentemente forestal en las comunas de Chépica, Nancagua, Santa Cruz, Lolol y Palmilla.
