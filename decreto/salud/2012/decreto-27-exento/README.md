@@ -1,6 +1,6 @@
 # Decreto 27 EXENTO de 2012, Ministerio de Salud: APRUEBA NORMA TÉCNICA Nº 131 NOMINADA "NORMA QUE DEFINE LOS CRITERIOS DESTINADOS A ESTABLECER LA EQUIVALENCIA TERAPÉUTICA EN PRODUCTOS FARMACÉUTICOS EN CHILE"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1036802&idVersion=2021-10-30>
-- Date: 2021-10-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de octubre de 2021 (2021-10-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1036802&idVersion=2022-09-30>
+- Date: 2022-09-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de septiembre de 2022 (2022-09-30))
 - Text layer: html
 - Units: full text (no article headings found)
