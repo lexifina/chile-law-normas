@@ -1,0 +1,3 @@
+Artículo primero: Créase un Consejo Asesor interno en la División de Fomento, Inversión e Industria para asesorar al Ministro de Economía, Fomento y Turismo en la revisión e introducción de mejoras al Sistema Unificado de Permisos, que tendrá las siguientes funciones:
+a) Asesorar al Ministro respecto de la celebración de posibles alianzas con entidades del sector público o privado que puedan contribuir a un mejor funcionamiento de SUPER.
+b) Asesorar al Ministro para detectar posibles modificaciones normativas o de gestión que puedan contribuir tanto a una óptima transformación digital como a una mayor eficiencia y previsibilidad de los trámites de permisos relevantes para proyectos de inversión.
