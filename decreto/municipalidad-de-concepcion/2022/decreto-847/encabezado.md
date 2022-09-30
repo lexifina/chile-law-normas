@@ -1,0 +1,5 @@
+POSTERGA PERMISOS DE SUBDIVISIÓN, LOTEO Y URBANIZACIÓN PREDIAL Y CONSTRUCCIONES EN POLÍGONO QUE INDICA
+Núm. 847.- Concepción, 12 de septiembre de 2022.
+Vistos:
+Artículos 3º de la Ley Nº 21.202 del Ministerio del Medio Ambiente de 2020; el artículo 117 de la Ley General de Urbanismo y Construcciones , y 1.4.18° de la Ordenanza General de Urbanismo y Construcciones; el oficio alcaldicio Nº 219 del 07.03.2022 mediante el que se solicita informe técnico para la postergación de permisos de los terrenos de la propuesta "Humedal Urbano Estero Cárcamo"; el informe favorable de la Secretaria Regional Ministerial de Vivienda y Urbanismo Región del Biobío, contenido en el Ord. Nº 1317 DDUI Nº 586 de fecha 16.06.2022; el artículo 3 de la Ley 19.880 que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado y en uso de las atribuciones que me confieren los artículos 12, 56 inciso primero y 63 letra i) de la Ley 18.695, Orgánica de Municipalidades.
+Decreto:
