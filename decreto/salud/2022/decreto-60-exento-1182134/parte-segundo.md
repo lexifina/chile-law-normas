@@ -1,0 +1,2 @@
+Artículo segundo.- Modifícase el decreto exento Nº 27, de 18 de enero de 2012, del Ministerio de Salud , que aprueba la Norma Técnica Nº 131 que "Define los criterios destinados a establecer equivalencia terapéutica en productos farmacéuticos en Chile", como se indica a continuación:
+a) Agrégase al numeral 7º: "LISTA DE PRINCIPIOS ACTIVOS NO NUEVOS (MADUROS) DE LARGA EXPERIENCIA DE USO", los siguientes "principios activos o asociaciones" y "forma farmacéutica sólida, administración oral tipo de liberación", cuyo detalle se indica a continuación:
