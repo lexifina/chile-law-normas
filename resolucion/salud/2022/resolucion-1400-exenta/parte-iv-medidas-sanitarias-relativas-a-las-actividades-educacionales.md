@@ -1,0 +1,2 @@
+iv. Medidas sanitarias relativas a las actividades educacionales.
+15. De los establecimientos de educación parvularia y sala cuna, básica, media y superior. Los establecimientos educacionales deberán cumplir con la normativa, instrucciones y protocolos emitidos por el Ministerio de Salud y el Ministerio de Educación, cuyo objeto sea asegurar las condiciones sanitarias para el adecuado funcionamiento de las unidades educativas o, en su defecto, las medidas sanitarias dispuestas en la presente resolución.
