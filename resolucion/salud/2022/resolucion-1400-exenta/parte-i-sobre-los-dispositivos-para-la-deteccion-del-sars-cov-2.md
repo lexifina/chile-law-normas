@@ -1,0 +1,3 @@
+i. Sobre los dispositivos para la detección del SARS-CoV-2.
+1. De los dispositivos de detección de SARS-CoV-2. Para efectos de la presente resolución se tendrá por válido el resultado que fuese obtenido por medio de un test PCR o una prueba de antígenos para SARS-CoV-2, realizado en un centro de salud o laboratorio con la autorización y/o la demostración sanitaria otorgada por la Secretaría Regional Ministerial de Salud correspondiente.
+Asimismo, se tendrá por válido el resultado que fuese obtenido por medio de una prueba de antígenos de tipo autotest para SARS-CoV-2, de acuerdo a la estrategia de testeo "Antígeno en 3 pasos".
