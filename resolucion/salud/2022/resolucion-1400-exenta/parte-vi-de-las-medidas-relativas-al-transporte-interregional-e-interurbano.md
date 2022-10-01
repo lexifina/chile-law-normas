@@ -1,0 +1,6 @@
+vi. De las medidas relativas al transporte interregional e interurbano.
+17. Nómina de pasajeros. Dispóngase que los buses de transporte público que presten servicios interurbanos e interregionales cuyo recorrido exceda los 200 kilómetros y las aeronaves, deberán confeccionar y portar una nómina de los pasajeros que transportan.
+La nómina debe especificar los nombres y apellidos de cada pasajero; número de cédula de identidad o número de pasaporte; el número de teléfono de contacto y el número de asiento.
+La nómina estará afecta a las disposiciones de las leyes Nº 19.628, Nº 20.584 y N° 21.096 en lo que les fuera aplicable.
+El transportista pondrá la nómina a disposición de la autoridad sanitaria dentro de un plazo máximo de 24 horas a contar de su requerimiento. En el caso de los buses que presten servicios interurbanos e interregionales cuya extensión exceda los 200 kilómetros, el referido plazo será de 24 horas contado desde el inicio del viaje.
+18. Medidas sanitarias en el traslado de viajeros hacia Isla de Pascua. Dispóngase la aplicación de las medidas sanitarias previstas en la resolución exenta Nº 1.057, de 2022, del Ministerio de Salud, o la resolución que la reemplace, en el traslado de viajeros hacia Isla de Pascua y el resto de los territorios del país que dicha resolución, o la que la reemplace, pueda incluir.
