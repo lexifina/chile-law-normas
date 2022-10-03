@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Subdirector, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subdirector de Vivienda y Equipamiento, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región Metropolitana.
+Orden de subrogación Nº 1, Jorge Horacio Davagnino Rojas, RUN Nº 13.668.747-6, a contar del 7 de marzo de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Subdirector, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Subdirector de Vivienda y Equipamiento, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región Metropolitana,
+Orden de subrogación Nº 2, Pamela del Carmen Díaz Núñez, RUN Nº 13.900.343-8, a contar del 7 de marzo de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
