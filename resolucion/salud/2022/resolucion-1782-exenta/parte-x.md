@@ -1,0 +1,1 @@
+1.- Déjase sin efecto, a contar de la fecha de este acto administrativo, la resolución exenta Nº 12, de 7 de enero de 2014 , que aprueba instructivo sobre procedimiento de criterios para aplicar el artículo 70 inciso segundo del Código Penal en multas aplicadas en sumarios sanitarios instruidos por el Instituto de Salud Pública de Chile.
