@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 17 de mayo del año 2022, a don Marco Antonio Canales Huenchuán, cédula nacional de identidad número 11.526.120-7, como Secretario Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana, grado 4° de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría del Trabajo.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha indicada en el presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Trabajo.
