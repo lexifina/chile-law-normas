@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secret. Regional Minist., grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Seremi, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Magallanes y la Antártica Chilena.
+Orden de subrogación N° 1, Atircio Alexis Aguilera Burgos, RUN N° 11.880.101-6, a contar del 4 de julio de 2022, quien se desempeña como Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Secret. Regional Minist., grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Seremi, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Magallanes y la Antártica Chilena.
+Orden de subrogación N° 2, Jorge Enrique Sánchez Hernández, RUN N° 8.658.664-9, a contar del 4 de julio de 2022, quien se desempeña como Profesional grado 7° de la planta de Profesionales en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Secret. Regional Minist., grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Seremi, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Magallanes y la Antártica Chilena.
+Orden de subrogación N° 3, Yanet Marisol Orellana Cárcamo, RUN N° 13.527.558-1, a contar del 4 de julio de 2022, quien se desempeña como Profesional grado 8° de la planta de Profesionales en Subsecretaría de Vivienda y Urbanismo.
