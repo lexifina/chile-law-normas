@@ -1,0 +1,4 @@
+LEY NÚM. 21.493
+MODIFICA EL RÉGIMEN DE LOS REGLAMENTOS QUE FIJEN O MODIFIQUEN LAS PLANTAS DE PERSONAL MUNICIPAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley iniciado en mociones refundidas; la primera, correspondiente al boletín N° 13.195-06, de las diputadas Joanna Pérez Olea y Daniella Cicardini Milla; del diputado Andrés Longton Herrera; de las exdiputadas Marcela Hernando Pérez, Karin Luck Urban y Andrea Parra Sauterel, y de los exdiputados Pablo Lorenzini Basso, Andrés Molina Magofke, Jorge Sabag Villalobos y Esteban Velásquez Núñez; y, la segunda, correspondiente al boletín N° 13.746-06, de la exdiputada Virginia Troncoso Hellman; del diputado Cristhian Moreira Barros; de la exdiputada Sandra Amar Mancilla, y del exdiputado Jorge Sabag Villalobos,
+Proyecto de ley:
