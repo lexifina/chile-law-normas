@@ -1,0 +1,1 @@
+Quinto: Notifíquese a la Unidad de Gestión de las Personas de esta Secretaría Regional Ministerial de Salud del Maule para que proceda a la ejecución de la presente resolución y realice las gestiones administrativas que en derecho correspondan.

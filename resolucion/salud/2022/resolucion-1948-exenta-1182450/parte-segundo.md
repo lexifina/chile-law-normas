@@ -1,0 +1,1 @@
+Segundo: Déjese constancia del término del contrato de prestación de servicio de Residencia Sanitaria, por fin del plazo convenido, con Hotel Insigne SpA, ubicado en la Ciudad de Talca, Región del Maule, autorizado mediante resolución exenta Nº1.947, de fecha 23 de septiembre de 2022.
