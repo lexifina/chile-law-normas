@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Por orden de la Subsecretaria de Economía y Empresas de Menor Tamaño, Nicky Arenberg Nissin, Jefe de la División Jurídica (S), Subsecretaría de Economía y Empresas de Menor Tamaño.
