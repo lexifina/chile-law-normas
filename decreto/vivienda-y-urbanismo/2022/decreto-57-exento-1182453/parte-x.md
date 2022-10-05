@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Secretario Regional Ministerial, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial Región de Atacama, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Atacama.
+Orden de subrogación Nº 1, Gianella Angelina Revello Aguirre, RUN Nº 13.647.945-8 a contar del 1 de junio de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Secretario Regional Ministerial, grado 4º de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Secretario Regional Ministerial de Atacama, de Subsecretaría de Vivienda y Urbanismo, Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Atacama.
+Orden de subrogación Nº 2, Paula Andrea Ovalle Molina, RUN Nº 10.338.945-3 a contar del 1 de junio de 2022, quien se desempeña como Jefe de Departamento grado 5º de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
