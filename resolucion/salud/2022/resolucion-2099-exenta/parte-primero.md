@@ -1,0 +1,1 @@
+Primero: Establézcase el término de la "Estrategia de Fiscalización" asociada a la Pandemia por COVID-19, en la Región de la Araucanía, a partir del 1 de octubre de 2022, en virtud de Vistos y Considerando, de la presente resolución.
