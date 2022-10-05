@@ -1,0 +1,1 @@
+Octavo: Agréguese como anexo de la presente resolución el siguiente documento: Minuta técnica denominada "Estrategia Testeo, Trazabilidad y Aislamiento enfermedad por SARS-CoV-2, Región del Maule", emanada del Departamento de Salud Pública y Planificación Sanitaria, de fecha 23 de septiembre de 2022.
