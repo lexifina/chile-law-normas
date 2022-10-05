@@ -1,0 +1,1 @@
+Quinto: Téngase presente que la presente resolución entrará en vigencia sin esperar su publicación en el Diario Oficial, en razón de la urgencia requerida para adoptar las medidas adoptadas, considerando que a partir del 01.10.2022, se da inicio al "Plan Seguimos Cuidándonos, Escenario de Apertura".
