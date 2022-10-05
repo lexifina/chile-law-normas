@@ -1,0 +1,2 @@
+Tercero: Hacer presente que la Superintendencia podrá incorporar a este listado nuevas estaciones de monitoreo sobre la base de una solicitud fundada del Ministerio del Medio Ambiente. Asimismo, en aquellos casos en los cuales una estación pierda representatividad, podrá será excluida del presente listado.
+La actualización de este listado se realizará anualmente, luego de una evaluación de los antecedentes que fundamentan la solicitud de incorporación y el cumplimiento de las instrucciones generales que establezca la Superintendencia para tal efecto.
