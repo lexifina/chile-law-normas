@@ -1,0 +1,1 @@
+Segundo: Declarar que toda estación de monitoreo que no se encuentra en este listado no cuenta con representatividad poblacional o representatividad de recursos naturales, sin perjuicio de la aptitud que tenga para fines distintos a los de política pública.
