@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 18 de mayo de 2022, la renuncia voluntaria presentada por don Héctor Manuel Garrido Henríquez, RUN Nº 16.784.467-7, al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Ñuble, de planta directivo, grado 5º EUS, de la Planta de Directivos de la Subsecretaría de Economía y Empresas de Menor Tamaño.
