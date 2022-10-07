@@ -1,0 +1,4 @@
+1. Renuévase, a contar del 8 de noviembre de 2021, a don Manuel Jesús Cañón Pino, Cédula Nacional de Identidad Nº 7.155.768-5, en el cargo de Director Nacional del Instituto de Seguridad Laboral, grado 1C de la EUS de la Planta de dicha Institución.
+2. En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, se deja constancia que la presente renovación de nombramiento corresponde a la primera y se extenderá por el plazo de tres años, contados desde la fecha señalada en el número anterior.
+3. Don Manuel Jesús Cañón Pino tendrá derecho a percibir el porcentaje correspondiente a la Asignación de Alta Dirección Pública, contemplada en la ley 19.882, de 2003, que asciende a un 75%.
+4. Por razones impostergables de buen servicio, el señor Manuel Jesús Canón Pino deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
