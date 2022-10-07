@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Rodrigo Andrés Kopaitic Valverde, cédula nacional de identidad Nº 11.736.611-1, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Valparaíso, grado 4 de la EUS, de la planta de directivos de la Subsecretaría del Trabajo.
+2º Déjase establecido que don Rodrigo Andrés Kopaitic Valverde no se encuentra sometido a ningún procedimiento disciplinario ni le ha sido aplicada medida disciplinaria alguna a la fecha del presente decreto supremo.
