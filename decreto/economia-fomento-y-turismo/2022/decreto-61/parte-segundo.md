@@ -1,0 +1,1 @@
+Artículo segundo: Déjese constancia que la persona anteriormente individualizada no presenta cargos pecuniarios con el servicio y no se encuentra en sumario administrativo en trámite al momento de su renuncia, según consta en certificado adjunto.
