@@ -1,0 +1,3 @@
+Por decreto supremo N° 7, de 4 de febrero de 2022, de este Ministerio, oficialízase como integrante del Consejo Zonal de Pesca de la Región de Magallanes y la Antártica Chilena, a la siguiente persona, en representación de las organizaciones gremiales del sector empresarial legalmente constituidas, cargo Armadores Industriales, suplente Sr. Roberto Christian Jirón Martínez.
+El miembro del Consejo Zonal de Pesca antes señalado, durará hasta el fin del periodo respectivo.
+El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
