@@ -1,0 +1,2 @@
+1. Establécese como área reglamentada denominada "El Inca", para el control de la plaga Polilla de Racimo de la Vid (Lobesia botrana), el área de la ciudad de Copiapó de la comuna del mismo nombre, de la Provincia de Copiapó, Región de Atacama, inserta en el polígono de 58 vértices determinados por las siguientes coordenadas UTM que se señalan a continuación:
+2. Aplíquese en forma inmediata las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la Res. Nº 5.916, de 21 de octubre de 2016 y sus modificaciones, al área definida en la presente resolución.
