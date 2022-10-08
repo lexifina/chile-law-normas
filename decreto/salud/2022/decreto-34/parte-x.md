@@ -1,0 +1,1 @@
+1º Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Keith Bernard Hood Lewis, RUT Nº10.098.301-K, Secretario Regional Ministerial de Salud de la Región de Los Ríos, funcionario titular, grado 2 de la EUS.
