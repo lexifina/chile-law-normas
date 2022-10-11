@@ -1,1 +1,0 @@
-Artículo segundo: Déjase constancia que el vehículo fiscal señalado debe ser guardado, una vez finalizada la jornada de trabajo, en los estacionamientos institucionales designados por la Subsecretaría de Economía y Empresas de Menor Tamaño.
