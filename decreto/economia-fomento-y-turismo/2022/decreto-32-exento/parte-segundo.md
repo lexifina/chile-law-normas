@@ -1,0 +1,1 @@
+Artículo segundo: Respecto de todos los vehículos anteriormente individualizados, cada Secretaría Regional Ministerial de Economía, Fomento y Turismo, a nivel nacional, estará obligada a establecer los controles internos y resguardos que sean aplicables, de acuerdo con lo establecido en el artículo 6° del decreto ley N° 799, de 1974, del Ministerio del Interior.
