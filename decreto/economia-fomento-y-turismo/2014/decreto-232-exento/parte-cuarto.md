@@ -1,1 +1,0 @@
-Artículo cuarto: Déjense sin efecto los siguientes decretos del Ministerio de Economía, Fomento y Turismo: decreto Nº 409, de 2011 , decreto Nº 1, de 2012 , decreto Nº 1.128, de 2012 , decreto Nº 1.400, de 2013 y decreto Nº 1.476, de 2013 .
