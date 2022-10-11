@@ -1,2 +1,0 @@
-Anótese, regístrese, comuníquese a la Dirección Nacional del Servicio Civil y publíquese.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Cristian Monckeberg Bruner, Ministro de Vivienda y Urbanismo.- Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.- Álvaro Pillado Irribarra, Ministro de Bienes Nacionales (S).
-Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
