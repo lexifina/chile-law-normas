@@ -1,0 +1,1 @@
+Artículo tercero: Se deja constancia que los vehículos ya singularizados deben ser guardados, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto, por cada Secretaría Regional Ministerial de Economía, Fomento y Turismo, a nivel nacional.
