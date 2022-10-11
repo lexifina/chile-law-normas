@@ -1,1 +1,0 @@
-Artículo tercero: La Subsecretaría de Economía y Empresas de Menor Tamaño deberá establecer los controles internos y resguardos que procedan, de acuerdo a lo establecido en el artículo 6º del DL Nº 799, de 1974, del Ministerio del Interior.
