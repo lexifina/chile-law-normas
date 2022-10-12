@@ -1,0 +1,4 @@
+LEY NÚM. 21.489
+DE PROMOCIÓN, PROTECCIÓN Y FOMENTO DE LA ACTIVIDAD APÍCOLA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley iniciado en una moción del exsenador señor Juan Pablo Letelier Morel; en moción del Honorable senador señor José García Ruminot, y de los exsenadores señores Felipe Harboe Bascuñán, Manuel Antonio Matta Aragay y Eugenio Tuma Zedán; en moción de los Honorables senadores señora Carmen Gloria Aravena Acuña, y señores Juan Castro Prieto, Álvaro Elizalde Soto y Manuel José Ossandón Irarrázabal, y de la exsenadora señora Adriana Muñoz D'Albora, y en moción de los Honorables senadores señora Carmen Gloria Aravena Acuña, y señores Juan Castro Prieto, Alfonso De Urresti Longton y Álvaro Elizalde Soto, y del exsenador señor Rabindranath Quinteros Lara,
+Proyecto de ley:
