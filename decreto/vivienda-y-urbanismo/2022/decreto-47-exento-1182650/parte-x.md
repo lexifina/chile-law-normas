@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la ejecución del Proyecto Urbano Habitacional "Barrio Parque Cornelio Baeza", para el año 2022 y siguientes, según lo detallado en el considerando 3. de este decreto y plano de expropiaciones singularizado en el Visto h), referido a los inmuebles que se indican a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
