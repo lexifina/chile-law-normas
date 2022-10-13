@@ -1,0 +1,2 @@
+1. Acéptese a contar del día 14 de abril de 2022, la renuncia no voluntaria presentada por don Cristóbal de la Maza Guzmán, cédula de identidad Nº 13.765.976-K, al cargo de Superintendente del Medio Ambiente, Grado 1 de la Escala de Sueldos de Instituciones Fiscalizadoras, Primer Nivel Jerárquico de Alta Dirección Pública.
+2. Establézcase que, por razones de buen servicio, el presente decreto producirá plenos efectos a contar del día 14 de abril de 2022, sin esperar su total tramitación.
