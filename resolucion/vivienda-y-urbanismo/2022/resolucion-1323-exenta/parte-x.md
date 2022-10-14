@@ -1,0 +1,1 @@
+1.- Declárase desierto el concurso público para proveer el cargo de Jefe de Departamento grado 5 EUR, con desempeño en el Departamento Jurídico, dependiente del Servicio de Vivienda y Urbanización de la Región de Aysén del General Carlos Ibáñez del Campo, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de junio de 2022.
