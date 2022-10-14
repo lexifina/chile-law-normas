@@ -1,0 +1,1 @@
+3º Déjese establecido que la Ordenanza Actualización del Plan Regulador de la Comuna de Angol, que junto con su Memoria Explicativa, Planos, Factibilidad Sanitaria, Evaluación Ambiental, se entiende formar parte integrante de la presente resolución, para todos sus efectos legales.
