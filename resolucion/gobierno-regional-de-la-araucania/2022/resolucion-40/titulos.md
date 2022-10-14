@@ -1,0 +1,1 @@
+4º Declárese que el texto íntegro de la Ordenanza, del Instrumento de Planificación Territorial, denominado Actualización del Plan Regulador de la comuna de Angol que por el siguiente acto se promulga, es el siguiente: " ORDENANZA ACTUALIZACIÓN PLAN REGULADOR COMUNAL DE ANGOL
