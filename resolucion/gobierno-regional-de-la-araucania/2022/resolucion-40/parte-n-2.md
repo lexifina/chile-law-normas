@@ -1,0 +1,1 @@
+2º Promúlguese la Actualización del Plan Regulador de la comuna de Angol en conformidad a lo indicado en la Ordenanza de la Localidad de Angol, aprobado por el Consejo Regional de La Araucanía en Sesión Ordinaria Nº 85, según consta en Acuerdo Nº 2434, de fecha 06.09.2017.
