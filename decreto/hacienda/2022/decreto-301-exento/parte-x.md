@@ -1,0 +1,1 @@
+Agréganse como puntos aduaneros habilitados permanentes en el artículo tercero , letra K., del decreto supremo Nº 1.230, de 1989, del Ministerio de Hacienda , los siguientes números 28. y 29. nuevos, del siguiente tenor:
