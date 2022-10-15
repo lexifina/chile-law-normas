@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto resolución exenta Nº J1 1.561, de fecha 18 de marzo de 2020 , de la Secretaría Regional Ministerial de Salud, Región de la Araucanía, publicada en el Diario Oficial con fecha 17 de abril de 2020, que instruye Protocolo de Sanitización, en virtud de Vistos y Considerando.
