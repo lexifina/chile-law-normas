@@ -1,0 +1,1 @@
+Apruébese, la incorporación al Registro de Árbitros Laborales a doña Valentina Inés Morales Mimica, cédula de identidad 16.606.971-8, a contar de la fecha de emisión de la presente resolución, por cuanto cumple con los requisitos exigidos por la normativa vigente, conforme se indica en el cuerpo del presente documento.
