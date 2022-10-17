@@ -1,0 +1,1 @@
+Por resolución exenta N° 333, de 12 de septiembre de 2022, el Director Nacional del Instituto de Previsión Social, designa asistentes técnicos del Director Nacional del Instituto de Previsión Social, sujeto pasivo de la Ley N° 20.730 , que regula el lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios.-
