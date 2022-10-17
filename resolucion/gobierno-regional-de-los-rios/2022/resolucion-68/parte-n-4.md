@@ -1,0 +1,1 @@
+4° Publíquese en conformidad con lo señalado en el artículo 2.1.11 del Decreto N° 47 de 1992 del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones, la presente Resolución en forma íntegra en el Diario Oficial, una vez se encuentre totalmente tramitada.
