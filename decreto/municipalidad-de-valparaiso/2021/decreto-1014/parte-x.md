@@ -1,0 +1,2 @@
+I. Apruébase la modificación a la liquidación aprobada por decreto alcaldicio N° 187, de fecha 15 de enero de 2020 , debiendo considerarse como parte de la misma, los descuentos que a continuación se señalan, de acuerdo al siguiente cuadro:
+II. Manténganse en lo no modificado, las estipulaciones contenidas en la liquidación de contrato aprobada por decreto alcaldicio N° 187, de fecha 15 de enero de 2020.
