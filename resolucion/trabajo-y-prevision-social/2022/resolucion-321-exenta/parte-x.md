@@ -1,0 +1,1 @@
+Por resolución exenta N° 321, de 7 de septiembre de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar Cuenta Corriente Bancaria Comercial Giradora Local N° 3150005665, del Banco Scotiabank Chile, abierta para el Centro de Atención Previsional Integral Chillán del Instituto de Previsión Social, en el funcionariado que se indica.-
