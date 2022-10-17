@@ -1,0 +1,1 @@
+Por resolución exenta N° 344, de 21 de septiembre de 2022, el Director Nacional del Instituto de Previsión Social, aprueba convenio de colaboración suscrito entre Servicio de Bienestar del Instituto y la Funeraria Los Apóstoles SpA, que tiene por finalidad otorgar a todos los beneficiarios del Bienestar el acceso a descuentos en materias de servicios funerarios.-
