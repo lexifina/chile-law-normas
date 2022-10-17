@@ -1,0 +1,1 @@
+1º Establécese el siguiente procedimiento para efectuar el monitoreo de la calidad de los CL que deberán realizar los distribuidores de instalaciones que abastecen Combustibles Líquidos a vehículos: PROCEDIMIENTO PARA EFECTUAR EL MONITOREO DE LA CALIDAD DE LOS CL EN LAS INSTALACIONES DESTINADAS AL ABASTECIMIENTO A VEHÍCULOS
