@@ -1,0 +1,1 @@
+Por resolución exenta N° 338, de 14 de septiembre de 2022, el Director Nacional del Instituto de Previsión Social, delega facultad para operar Cuenta Corriente Giradora Local N° 2500136785, del Banco del Estado de Chile, Sucursal Antofagasta, abierta para el Centro de Atención Previsional Integral Antofagasta del Instituto de Previsión Social, en los funcionarios que indica.-
