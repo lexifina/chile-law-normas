@@ -1,0 +1,1 @@
+3º La presente resolución deroga lo dispuesto en la resolución exenta Nº 19.049, de fecha 15.06.2017 , solo en lo concerniente al control permanente de la calidad del CL en los establecimientos de expendio al público, manteniéndose vigente la resolución antes citada respecto de las demás instalaciones de la cadena de distribución de CL.

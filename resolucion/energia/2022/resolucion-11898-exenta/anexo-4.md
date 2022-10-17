@@ -1,0 +1,4 @@
+ANEXO 4: REGISTRO DE RESULTADOS PARA LABORATORIOS DE ENSAYO.
+A continuación se indican las columnas que se deberán considerar secuencialmente en la planilla Excel o formato exportable, que cada Laboratorio de Ensayo deberá implementar para el registro de los resultados obtenidos. Cualquier dato no considerado en el presente listado deberá ser incorporado al final de la respectiva planilla.
+(1) Deberá remitirse a los literales indicados en el Punto 1 del Anexo 2, indicándose el incumplimiento de alguno de los requisitos allí indicados.
+(2) Detallar si se observaron comportamientos no esperados durante la realización del análisis, por ejemplo, fluctuaciones en la temperatura de destilación; destilaciones violentas; olores diferentes al tipo de producto; cambios de color durante la realización del análisis, etc.
