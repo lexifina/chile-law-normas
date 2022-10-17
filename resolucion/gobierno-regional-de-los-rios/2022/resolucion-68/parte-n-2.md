@@ -1,0 +1,1 @@
+2º Promúlgase la Modificación Plan Regulador Comunal de Paillaco, de acuerdo a la actualización propuesta por la Ilustre Municipalidad de Paillaco, aprobada por el Consejo Regional de Los Ríos en Sesión Ordinaria Nº374 celebrada el 6 de mayo de 2020, según consta del Acta respectiva y Certificado Nº134 de 7 de mayo de 2020 de su Secretario Ejecutivo.
