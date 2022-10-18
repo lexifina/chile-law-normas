@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2022, la renuncia voluntaria presentada por don Rodrigo Yáñez Benítez, cédula nacional de identidad Nº10.683.614-0, al cargo de Subsecretario de Relaciones Económicas Internacionales, del escalafón de Autoridades de Gobierno, grado C de la Escala Única de Sueldos.
