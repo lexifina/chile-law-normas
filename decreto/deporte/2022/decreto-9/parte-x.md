@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2022, de don Claus Lindemann Vierth, cédula de identidad número 8.019.983-K, en el cargo de Secretario Regional Ministerial del Deporte de la Región de Los Lagos, grado 4 de la EUS de la Planta de Directivos de Exclusiva Confianza de esta Secretaría de Estado.
