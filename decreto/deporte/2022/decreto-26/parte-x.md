@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 1 de abril del año 2022, a la señora Andrea Paola Saldaña León, cédula nacional de identidad número 14.373.178-2, como Secretaria Regional Ministerial del Deporte de la Región del Biobío, grado 4º EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría del Deporte.
+2. Déjase constancia que, por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Deporte, para el año 2022.
