@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 504 EXENTA (V. Y U.), DE 2022, Y APRUEBA GRUPOS SELECCIONADOS EN EL MES DE JUNIO DE 2022, SEGÚN LO DISPUESTO EN LA RESOLUCIÓN N° 504 EXENTA (V. Y U.), DE 2022 Y SUS MODIFICACIONES, QUE LLAMA A GRUPOS ORGANIZADOS A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011 Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA LA ADQUISICIÓN DE TERRENOS Y DESARROLLO DE PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS
+Santiago, 13 de octubre de 2022.- Hoy se resolvió lo que sigue:
+Núm. 1.337 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011 y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta N° 2.007 (V. y U.), de fecha 17 de diciembre de 2021 y sus modificaciones, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2022 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS N° 49 (V. y U.) de 2011;
+c) La resolución exenta N° 1.875 (V. y U.), de 2015 y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica, jurídica y social para el Programa Fondo Solidario de Elección de Vivienda;
+d) La resolución exenta N° 504 (V. y U.), de fecha 13 de abril de 2022 y sus modificaciones, que llama a grupos organizados a proceso de selección en condiciones especiales para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011 y sus modificaciones, en la alternativa de postulación colectiva, para la adquisición de terrenos y desarrollo de proyectos de construcción en nuevos terrenos.
+Considerando:
+a) Que, mediante la resolución señalada en el Visto d), se llamó a concurso en condiciones especiales, para el otorgamiento de subsidios del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, a grupos organizados, en la alternativa de postulación colectiva para la adquisición de terrenos y desarrollo de proyectos de Construcción en Nuevos Terrenos.
+b) Los correos electrónicos de fechas 3 y 6 de octubre de 2022, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y Jurídica con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
