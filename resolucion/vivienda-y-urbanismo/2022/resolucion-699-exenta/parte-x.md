@@ -1,0 +1,5 @@
+1. Modifica resolución exenta Nº 192 de fecha 23.05.2022 , y sus modificaciones que dispone el Llamado Regional a Postulación en Condiciones Especiales para el Desarrollo de Proyectos del Programa de Mejoramiento de Viviendas y Barrios, Capítulo III, regulado por el DS Nº 27 (V. y U.), 2016, para condominios de viviendas de la Región de Los Lagos, en el siguiente sentido:
+a) Remplácese el cuadro por el siguiente:
+b) Reemplácese íntegramente el resuelvo 11, de la Res. Ex. Nº 192 de fecha 23.05.2022, por el siguiente:
+"Se establece que, la lista de espera a la que se refiere el numeral 2 del artículo 27 del DS Nº 27 (V. y U.), de 2016 y el literal e) del numeral 16 de la resolución exenta Nº 380, de (V. y U.), individualizada en el visto 14 de la resolución exenta Nº 192, deberá ser equivalente, como máximo, al 100% de los recursos disponibles para la región".
+2. Téngase presente que la resolución exenta Nº 192 de fecha 23.05.2022, se mantendrá vigente en todo aquello que no ha sido modificado por el presente acto administrativo.
