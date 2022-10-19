@@ -11,9 +11,6 @@ Para efectos del presente Llamado, y en relación a lo señalado en el inciso se
 3. Los recursos involucrados para la selección de grupos postulantes por Región, comuna y área, según corresponda, son los siguientes:
 .
 .
-.
-.
-.
 El número de grupos a seleccionar en cada Región alcanzará hasta el número de subsidios susceptibles de ser financiados con los recursos previstos en la tabla anterior, incluidos sus respectivos servicios de Asistencia Técnica y Fiscalización Técnica de Obras, pudiendo practicarse redistribuciones y/o aumentos, los que serán sancionados mediante resolución.
 Para los efectos de imputar los recursos de este llamado, se considerará por beneficiario un monto promedio de subsidio de construcción de 950 Unidades de Fomento (UF), más el subsidio correspondiente a la adquisición de terreno a que hace referencia la letra a) del Resuelvo 7. de la presente resolución, y los recursos destinados al pago de la Asistencia Técnica y Fiscalización Técnica de Obras.
 4. Sin perjuicio de lo anterior, mediante resolución el Serviu deberá determinar, para la construcción del proyecto calificado, el valor real a pagar por subsidio que resulte de acuerdo a los montos de subsidios base, complementarios, Asistencia Técnica y Fiscalización Técnica de Obras, según corresponda, los que en todo caso no podrán superar los montos definidos en esta resolución. Para el presente llamado se aplicarán las disposiciones del DS Nº 49 (V. y U.), de 2011, con excepción de aquellas establecidas mediante esta resolución.
