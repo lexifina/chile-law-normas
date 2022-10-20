@@ -30,29 +30,46 @@ Todos los proyectos deberán contar con las aprobaciones de los Servicios compet
 Los ingenieros proyectistas deberán estar inscritos en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo.
 d) Indicación del monto total del aporte que efectuará el Comité, que deberá ser a lo menos el definido para las siguientes tres categorías:
 Las categorías definidas son las siguientes:
-Categoría 1: Programas estatales o de
-instituciones de ayuda social sin
-fines de lucro, consistentes en:
-operaciones sitio, sitio urbanizado
-con infraestructura sanitaria
-domiciliaria y vivienda progresiva.
-Categoría 2: Programas estatales o de
-instituciones de ayuda social sin
-fines de lucro consistentes en loteos
-con viviendas de hasta 60 m² de
-superficie, según el proyecto de
+Categoría 1: Programas estatales o
+de instituciones de
+ayuda social sin fines
+de lucro, consistentes
+en: operaciones sitio,
+sitio urbanizado
+con infraestructura
+sanitaria
+domiciliaria y vivienda
+progresiva.
+Categoría 2: Programas estatales o
+de instituciones de
+ayuda social sin
+fines de lucro
+consistentes en loteos
+con viviendas de
+hasta 60 m² de
+superficie, según el
+proyecto de
 loteo original.
-Categoría 3: Loteos y/o conjuntos habitacionales
-construidos por particulares. El
-Secretario Regional Ministerial de
-Vivienda y Urbanismo en conjunto con
-el Director del Serviu, podrá
-asimilar loteos y/o conjuntos
-habitacionales particulares de
-personas de escasos recursos a la
-categoría 2, previo informe social
+Categoría 3: Loteos y/o conjuntos
+habitacionales
+construidos por
+particulares. El
+Secretario Regional
+Ministerial de
+Vivienda y Urbanismo
+en conjunto con
+el Director del
+Serviu, podrá
+asimilar loteos
+y/o conjuntos
+habitacionales
+particulares de
+personas de escasos
+recursos a la
+categoría 2, previo
+informe social
 de la Municipalidad.
-Estarán exentos de efectuar el aporte financiero que requiere el presente Programa, los "Comités de Pavimentación muy Vulnerables", calificados como tales por la respectiva municipalidad. La calificación de "Comité de Pavimentación muy Vulnerable" procederá respecto de aquellos Comités en que a lo menos el 50% de las familias que lo integran se encuentren calificadas en el "Tramo 1" del Registro Social de Hogares. Para estos efectos, la municipalidad deberá adjuntar a la postulación el informe social que respalde y fundamente la calificación de "Comité de Pavimentación muy Vulnerable" firmado por el Alcalde respectivo, junto con la nómina de las familias que lo integran, indicando el Tramo en que cada una califica en el Registro Social de Hogares.
+Estarán exentos de efectuar el aporte financiero que requiere el presente Programa, los "Comités de Pavimentación muy Vulnerables", calificados como tales por la respectiva Municipalidad. La calificación de "Comité de Pavimentación muy Vulnerable" procederá respecto de aquellos Comités en que a lo menos el 50% de las familias que lo integran se encuentren calificadas en el "Tramo 1 y/o Tramo 2" del Registro Social de Hogares. Para estos efectos, la ''Municipalidad deberá adjuntar a la postulación el informe social que respalde y fundamente la calificación de "Comité de Pavimentación muy Vulnerable" firmado por el Alcalde respectivo, junto con la nómina de las familias que lo integran, indicando el Tramo en que cada una Califica en el Registro Social de Hogares.
 Igualmente estarán exentos de realizar el aporte financiero que requiere este Programa, los Comités de Pavimentación que pertenezcan a cualquiera de los Barrios priorizados en el Programa Recuperación de Barrios, por el Programa Pequeñas Localidades, por el Programa de Protección del Patrimonio Familiar, por el Programa de Mejoramiento de Viviendas y Barrios, por el Programa de Espacios Públicos o por el Programa de Asentamientos Precarios y la respectiva Municipalidad en relación a dichos proyectos.
 e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación: Región
 Comuna Aporte
