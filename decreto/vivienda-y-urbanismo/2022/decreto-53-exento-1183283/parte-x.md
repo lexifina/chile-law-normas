@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiaciones para la implementación del Plan de Emergencia Habitacional en la comuna de Mariquina, según lo detallado en el considerando 3. de este decreto y plano de expropiaciones singularizado en el Visto h), referido al inmueble que se indica a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Valdivia, si lo hubiere.
