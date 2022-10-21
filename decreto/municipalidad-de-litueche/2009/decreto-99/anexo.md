@@ -71,7 +71,9 @@ ARTÍCULO 16
 Para los efectos de la aplicación de la presente Ordenanza, el área urbana comprendida dentro de los límites del presente Plan Regulador, se divide en las siguientes zonas:
 A- Zonas Mixtas
 . Zona ZE1
+. Zona ZE-1A
 . Zona ZE2
+. Zona ZE-2A
 . Zona ZE3
 . Zona ZE4
 . Zona ZE5
@@ -104,6 +106,8 @@ Bodegas exteriores
 Comercio expendedor de combustibles
 Actividades productivas asimilables a todo tipo de industrias y aquellas instalaciones de impacto similar, tales como grandes depósitos, talleres o bodegas industriales.
 3. Condiciones de Subdivisión y Edificación
+NORMAS URBANÍSTICAS DE LA ZONA ZE-1A
+Área Central Continua y Comercial
 Zona ZE-2
 Áreas mixtas pericentrales de equipamiento preferente
 1. Uso de Suelo permitidos
@@ -120,6 +124,8 @@ Cabarets
 Venta de materiales de construcción a granel
 Actividades productivas asimilables a todo tipo de industrias y aquellas instalaciones de impacto similar, tales como grandes depósitos, talleres o bodegas industriales.
 3. Condiciones de Subdivisión y Edificación
+NORMAS URBANÍSTICAS DE LA ZONA ZE-2A
+Áreas Mixtas Pericentrales de Equipamiento Preferente
 Zona ZE-3:
 Preferentemente residencial en consolidación y densificación
 1. Uso de Suelo Permitidos
