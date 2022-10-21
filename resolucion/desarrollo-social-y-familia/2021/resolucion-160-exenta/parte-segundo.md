@@ -53,7 +53,7 @@ b) Módulo Dirección del Hogar
 . Huso y Localización N y E corresponde a las coordenadas geográficas en donde se ubica específicamente el hogar catastrado. Se deberá utilizar el sistema de coordenadas UTM WGS84. La zona apunta a identificar si la dirección corresponde a una zona urbana o rural, la que se deberá marcar con una equis o línea oblicua.
 c) Módulo Composición del Hogar
 . El primer registro siempre será siempre el/la jefe/a de hogar.
-. En el apartado "C.I/Documento de Identidad", se deberá incorporar el número de cédula de identidad u otro documento que identifique a la persona entrevistada o declarada por el informante. Para el caso de extranjeros sin RUT, deberá dejarse en blanco el espacio de cédula de identidad, a fin de que este dato sea registrado por el digitador. No corresponde ingresar el NIE (Número de Identificación Extranjero).
+. En el apartado "C.I/Documento de Identidad", se deberá incorporar el número de cédula de identidad u otro documento que identifique a la persona entrevistada o declarada por el informante.
 . Si el integrante es chileno, se deberá registrar el RUN.
 . Si el integrante es extranjero con RUN, se deberá registrar el RUN.
 . Si el integrante es extranjero sin RUN, se deberá registrar el número de su documento de identidad o pasaporte del país de origen.
