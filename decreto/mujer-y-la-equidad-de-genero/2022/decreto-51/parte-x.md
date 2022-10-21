@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril del año 2022, a doña Lucy Mirtha Ketterer Romero, cédula nacional de identidad número 9.732.726-2, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de la Araucanía, grado 5° de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría de la Mujer y la Equidad de Género.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha señalada precedentemente por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de la Mujer y la Equidad de Género.
