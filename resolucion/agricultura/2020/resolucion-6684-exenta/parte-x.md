@@ -1,4 +1,4 @@
-1. Se establecen las siguientes medidas de emergencia, con carácter provisional respecto de la internación de frutos frescos de plátano, procedentes de Ecuador y adicionales a los requisitos establecidos en la resolución exenta N° 3.920/1998 que establece requisitos de internación para frutos de piña, plátano y coco:
+1. Se establecen las siguientes medidas de emergencia, con carácter provisional respecto de la internación de frutos frescos, procedentes de Ecuador y adicionales a los requisitos establecidos en la resolución exenta N° 3.920/1998 que establece requisitos de internación para frutos de piña y coco:
 a. Se deberá consignar en el Certificado Fitosanitario:
 . El número o código del sello oficial del contenedor.
 . El número del contenedor.
@@ -27,8 +27,8 @@ h. Los envíos procedentes de Ecuador, que cuenten con una certificación fitosa
 4. Se modifica la resolución exenta N° 4.702/2014 que establece requisitos fitosanitarios para la importación de frutos frescos de piña, procedentes de Ecuador y aprueba plan de trabajo, en el siguiente sentido:
 - Se reemplaza el resuelvo 10° de acuerdo a lo siguiente:
 Donde dice:
-"10. Elimínese el origen Ecuador, de la resolución N° 3.920, de 1998, que establece requisitos de internación para frutos de piña, plátano y coco, para todo origen."
+"10. Elimínese el origen Ecuador, de la resolución N° 3.920, de 1998, que establece requisitos de internación para frutos de piña y coco, para todo origen."
 Debe decir:
-"10. Elimínese el origen Ecuador, de la resolución exenta N° 3.920/1998, que establece requisitos de internación para frutos de piña, plátano y coco, sólo respecto de la internación de frutos de piña."
-5. Entiéndase modificada, en el mismo sentido la resolución exenta N° 3.920/1998, que establece requisitos de internación para frutos de piña, plátano y coco.
+"10. Elimínese el origen Ecuador, de la resolución exenta N° 3.920/1998, que establece requisitos de internación para frutos de piña y coco, sólo respecto de la internación de frutos de piña."
+5. Entiéndase modificada, en el mismo sentido la resolución exenta N° 3.920/1998, que establece requisitos de internación para frutos de piña y coco.
 6. Se hace presente, que esta resolución entrará en vigencia al quinto día de publicación en el Diario Oficial.
