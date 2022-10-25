@@ -1,3 +1,0 @@
-1° Apruébese Actualización del Protocolo de Vigilancia de Riesgo Sicosocial en el Trabajo, documento que consta de dieciocho páginas, y que se entiende formar parte integrante de la presente resolución para todos los efectos legales.
-2° El documento original -visado por el Jefe de División de Políticas Públicas-, denominado Actualización del Protocolo de Vigilancia de Riesgo Sicosocial Laboral que se aprueba por el presente acto administrativo se mantendrá en el Departamento de Salud Ocupacional de la División de Políticas Públicas Saludables y Promoción de la Subsecretaría de Salud Pública de este Ministerio.
-3° La presente resolución reemplaza en todas sus partes el texto aprobado por resolución exenta 336/2013, la debe entenderse derogada.
