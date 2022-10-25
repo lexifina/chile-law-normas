@@ -1,0 +1,5 @@
+Modifíquese la concesión de Servicio Público de Transmisión de Datos Fijo y/o Móvil, otorgada a la empresa Will S.A., RUT Nº 96.833.480-8, con domicilio en Avda. Costanera Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar la dirección y coordenadas geográficas de una (1) estación base, autorizada mediante decreto supremo Nº 177, de 2012, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+Los plazos y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo Nº 177, de 2012, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
