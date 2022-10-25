@@ -1,0 +1,1 @@
+Autorízase a British American Tobacco Chile Operaciones S.A., RUT N° 90.286.000-2, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente, para la comercialización en el país de la marca de productos de tabaco Pall Mall, en su variante Exactos Mentol, en formato cajetilla dura de 12 cigarrillos.
