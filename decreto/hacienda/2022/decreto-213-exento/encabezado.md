@@ -1,0 +1,8 @@
+DECLARA INTERNACIONAL LA FERIA "MUNDOOUTDOOR 2022"
+Núm. 213 exento.- Santiago, 13 de julio de 2022.
+Vistos:
+Lo dispuesto en la Ley Nº 11.534; el decreto supremo Nº 159, de 1979, del Ministerio de Hacienda; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la solicitud presentada por Interexpo Exposiciones y Compañía Limitada; y, la resolución Nº 7, de 2019, de la Contraloría General de la República.
+Considerando:
+1. Que, Interexpo Exposiciones y Compañía Limitada, RUT Nº 78.055.020-1, solicitó la declaración de Internacional de la Feria "Mundooutdoor 2022".
+2. Que, el mencionado evento cumple con los requisitos establecidos en las disposiciones legales indicadas en el presente acto administrativo, de manera que es procedente acceder a la solicitud presentada.
+Decreto:
