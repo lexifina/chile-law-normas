@@ -1,0 +1,5 @@
+1º Apruébase el documento denominado "Actualización del Protocolo de Vigilancia de Riesgos Psicosociales en el Trabajo", cuyo texto se adjunta y forma parte de la presente resolución, el que consta de 30 (treinta) páginas, todas ellas visadas por la Jefatura de la División de Políticas Públicas Saludables y Promoción.
+2º El texto aprobado se mantendrá en poder del Departamento de Salud Ocupacional, de la Subsecretaría de Salud Pública, el que deberá asegurar que sus copias y reproducciones sean idénticas al texto original que se aprueba por este acto.
+3º Publíquese, el texto íntegro de la presente resolución en el sitio www.minsal.cl, a contar de la total tramitación de esta última.
+4º Remítase, por el Departamento de Salud Ocupacional, copia de la presente resolución a las Secretarías Regionales Ministeriales del país y a los Organismos Administradores del Seguro de la ley 16.744 y las Empresas con Administración Delegada.
+5º Déjase sin efecto la resolución exenta Nº 1.433, del Ministerio de Salud .
