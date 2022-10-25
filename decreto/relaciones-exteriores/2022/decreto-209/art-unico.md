@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Regional sobre el Acceso a la Información, la Participación Pública y el Acceso a la Justicia en Asuntos Ambientales en América Latina y el Caribe y su Anexo 1, adoptado en Escazú, República de Costa Rica, el 4 de marzo de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
