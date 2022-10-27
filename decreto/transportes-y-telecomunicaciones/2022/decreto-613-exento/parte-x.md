@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telecomunicaciones, cuyo actual titular es Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna N°1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria a rectificar la dirección de las siguientes Estaciones Base, autorizadas mediante decreto supremo N°78 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N°78 de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
