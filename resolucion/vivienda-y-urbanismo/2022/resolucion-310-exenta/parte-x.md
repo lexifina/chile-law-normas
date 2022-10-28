@@ -31,6 +31,7 @@ a. Proyectos de Mejoramiento de Bienes Comunes en Condominios de Viviendas Socia
 b. Proyectos de Mejoramiento de Bienes Comunes en Condominios de Viviendas Económicos:
 c. Proyectos de ampliación de viviendas en copropiedad:
 18. Los recursos disponibles para efectuar la selección de proyectos serán los siguientes, los cuales fueron designados de acuerdo a lo indicado en el artículo 22 del DS Nº 27 (V. y U.) de 2016:
+.
 Los cuales se distribuirán en un 60% del monto disponible para la comuna de Rancagua (tramo Nº 1) y un 40% para otras comunas de la región (Tramo Nº 2).
 Los cuales se dispondrán de la siguiente manera para las distintas postulaciones:
 Si en la demanda total no existiesen postulaciones de condominios económicos, el monto total será destinado para condominios sociales. Si quedaran saldos disponibles en algunos de los tramos Nº 1 y/o Nº 2, este será redistribuido en el tramo con mayor demanda, hasta completar el monto total disponible para el presente llamado.
