@@ -1,0 +1,9 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División Jurídica
+Cursa con alcances el decreto con fuerza de ley Nº 219, de 2022, del Ministerio de Defensa Nacional
+Nº E269596/2022.- Santiago, 21 de octubre de 2022.
+Esta Contraloría General ha dado curso al documento del epígrafe, que Fija Planta de Personal del Estado Mayor Conjunto, por encontrarse ajustado a derecho.
+No obstante, cabe manifestar que en el artículo 2°, letra B, del texto normativo en estudio, que establece los requisitos para el ingreso y promoción en la planta de profesionales, se señala que el requisito educacional alternativo que se fija para los grados 5°, 6°, 7°, 8°, 9° y 10°, de dicho estamento -consistente en un título profesional de una carrera de, a lo menos, diez semestres de duración-, es posible acreditarlo con aquellos títulos 'validos en Chile de acuerdo a la legislación vigente', lo que debe entenderse como aquellos "validados", tal como se establece respecto del título de ocho semestres con que se puede acceder a esos mismos empleos.
+Luego, en relación con la expresión "validados", utilizada en el citado artículo 2°, que según se señala, comprende el reconocimiento, revalidación y convalidación de títulos profesionales que le corresponde efectuar a la Universidad de Chile, sin perjuicio de lo que se establece en los Tratados Internacionales vigentes sobre la materia, cabe hacer presente que dicho término debe entenderse asimismo comprensivo de lo dispuesto en el artículo 143 de la ley Nº 21.325, inserto en el Título XI, denominado "Del reconocimiento, convalidación y revalidación de títulos profesionales y técnicos obtenidos en el extranjero".
+Con los alcances que anteceden, se ha tomado razón del decreto con fuerza de ley del rubro.
+Saluda atentamente a Ud., Jorge Andrés Bermúdez Soto, Contralor General de la República.
