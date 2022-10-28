@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.001, de 30 de septiembre de 2022, de esta Subsecretaría, renuévase por dos años la declaración de área de Florecimiento Algal Nocivo (FAN) de Alexandrium catenella, en los sectores y en la categoría que en cada caso se indican en la resolución extractada y publicada íntegramente en las páginas www.subpesca.cl y www.sernapesca.cl
