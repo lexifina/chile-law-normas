@@ -1,0 +1,1 @@
+Sexto: Téngase presente que, de conformidad con el inciso final del artículo 58 de la ley N° 21.196, se podrán interponer en contra de la presente resolución los recursos previstos en la ley N° 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de la Administracion del Estado.
