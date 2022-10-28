@@ -1,0 +1,8 @@
+Modifíquese para los efectos contemplados en el artículo 13 del decreto ley Nº 1.939, de 1977 , como vía de acceso a la playa de mar Panilonco o Playa "Los Leones", ubicada en comuna de Pichilemu, provincia de Cardenal Caro, Región del Libertador General Bernardo O'Higgins, el tramo final del camino original fijado por la resolución Nº 5, de 2 de julio de 1984, específicamente el tramo 1.2. de su parte resolutiva, que indica:
+Vía que atraviesa los predios de varios propietarios y sucesivamente las hijuelas números 4, 2, 3, y nuevamente la número 2 e hijuela número 1 del Fundo Panilonco, en la extensión que va desde el km 23,00 variante Las Garzas, siguiendo hasta el km 29,10 y allí hasta el km 39,50, que corresponde al mar chileno, playa Los Leones.
+Quedando en definitiva:
+a continuación del párrafo primero; Tramo final P-Q de 1.459,72 metros de Longitud, y 4 metros de ancho aproximadamente que va desde el Vértice P Coordenada Norte, 6.201.745,42, Este 227.292,85, al Vértice Q coordenada Norte, 6.200.731,65, Este 226.466,24. Según el plano Nº 06201-10.638 C.R el cual forma parte integrante de la presente resolución y de la resolución Nº 5, de 1984. Existiendo en los últimos 100 metros de dicho tramo, un bolsón de retorno de 24 metros de Longitud por 7 metros de Ancho.
+Téngase como oficial, el Plano Nº 06201-10.638 CR de la Secretaría Regional Ministerial de Bienes Nacionales Región del Libertador General Bernardo O'Higgins, que forma parte integrante de la presente resolución exenta modificatoria.
+Declárese habilitada la vía tanto para tránsito peatonal como acceso para vehículos livianos.
+Notifíquese esta resolución al propietario afectado.
+Publíquese en el Diario Oficial.
