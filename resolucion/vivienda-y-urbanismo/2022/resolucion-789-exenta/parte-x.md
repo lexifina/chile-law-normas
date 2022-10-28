@@ -1,0 +1,1 @@
+Aprueba, la Selección del Sistema de localidades Pichasca - Serón - Hurtado, de la comuna de Río Hurtado, para la intervención del Programa para Pequeñas Localidades, normado por el DS 39 (V. y U.), de 2015 .
