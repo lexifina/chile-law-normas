@@ -1,0 +1,1 @@
+Sanciónese a la localidad de Villa Tehuelches, de la comuna de Laguna Blanca, provincia de Magallanes, Región de Magallanes y de la Antártica Chilena, como Seleccionada, según lo dispuesto en numeral 8 de la resolución exenta N° 1.024, de fecha 12 de agosto de 2022, del Ministerio de Vivienda y Urbanismo .
