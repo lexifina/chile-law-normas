@@ -1,0 +1,1 @@
+Quinto: Notifíquese la presente resolución al correo electrónico informado por el trabajador en su postulación por parte del Departamento de Proempleo de la Subsecretaría del Trabajo. Se entenderá efectuada la notificación al trabajador en el plazo de 5 días hábiles, contado desde el referido envío del correo electrónico.

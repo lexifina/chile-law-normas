@@ -1,0 +1,1 @@
+Segundo: Establécese que las siguientes personas no renunciaron en tiempo y forma a sus contratos de trabajo y, por ende, renuncian irrevocablemente al bono de incentivo al retiro y al bono de complemento en virtud de los artículos 58 y 59 de la ley N° 21.196:
