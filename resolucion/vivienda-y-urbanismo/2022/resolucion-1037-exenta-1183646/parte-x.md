@@ -1,0 +1,2 @@
+1° Apruébase la selección de la localidad denominada San Gabriel, de la comuna de San José de Maipo, Región Metropolitana, para la intervención del Programa para Pequeñas Localidades, regulado por el DS Nº 39 (V. y U.), de 2016, de acuerdo a los puntajes ponderados otorgados por la Comisión Evaluadora y por la Mesa Regional.
+2° Publíquese un extracto de la presente resolución exenta en el Diario Oficial, en la página web del Minvu y en la del Serviu de la Región Metropolitana.
