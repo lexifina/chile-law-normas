@@ -1,0 +1,1 @@
+1. Selecciona a la localidad de Achao, comuna de Quinchao, provincia de Chiloé, Región de Los Lagos, para la intervención del Programa Pequeñas Localidades, de conformidad a lo establecido en el DS Nº 39 (V. y U.) , de 2015 y Res. Ex. Nº 1.024, del 12.08.2022 (V. y U.), modificada por medio de Res. Ex. Nº 1.232 (V. y U.), de fecha 21.09.2022.
