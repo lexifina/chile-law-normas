@@ -1,0 +1,2 @@
+1) Modifícase la resolución exenta Nº 606 del 23.08.2022 , en el sentido de que la prórroga del plazo de postergación de permisos dispuesta por ella, será de 9 meses o bien hasta que se dicte el acto administrativo que declara como humedal urbano al humedal "Paicaví-Tucapel Bajo", siempre que no exceda dicho lapso.
+2) Publíquese el presente acto administrativo en el Diario Oficial y en un diario de los de mayor circulación de la comuna de Concepción.
