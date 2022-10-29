@@ -1,0 +1,8 @@
+1. Establézcanse las siguientes exigencias sanitarias para el ingreso a Chile de artesanías y otros productos de origen animal por courrier o importación comercial.
+1.1) Los siguientes elementos: cráneos, cuernos, astas, huesos, dientes, pezuñas, cascos, garras, uñas, escamas, y los ítems confeccionados con uno o más de los elementos mencionados anteriormente o confeccionados con cuero, plumas, pelos, crines y cerdas, como: artículos de bisutería o joyería, artículos de decoración, artesanías, instrumentos musicales y vestimentas; podrán ingresar a Chile sin presentar certificado sanitario y solo si a la inspección física cumplen las siguientes condiciones:
+a. Deben encontrarse secos y limpios.
+b. No deben presentar vestigios de sangre, carne, piel, tendones, ligamentos, ni restos de cualquier tipo de materia orgánica animal o vegetal (fecas, tierra, etc.).
+c. No deben presentar mal olor asociado a un proceso de descomposición.
+1.2) En el caso de los mates de pezuña, además de cumplir lo señalado en el punto anterior, deben provenir de países reconocidos libres de fiebre aftosa (con o sin vacunación) por la Organización Mundial de Sanidad Animal (OMSA).
+2. Los productos mencionados en la presente resolución que correspondan a especímenes de especies protegidas por CITES, deben dar cumplimiento a las regulaciones específicas, cuando corresponda. No obstante lo anterior, los aspectos de salud animal o sanidad vegetal prevalecerán sobre la Ley CITES, debiendo ser aplicadas las medidas sanitarias que correspondan.
+3. La presente resolución entrará en vigencia 1 mes después de publicada en el Diario Oficial.
