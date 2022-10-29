@@ -1,0 +1,2 @@
+1. Declárese seleccionado para la ejecución del Programa para Pequeñas Localidades, reglamentado por el DS 39 (V. y U.), de 2015, correspondiente al llamado del año 2022, el sistema de localidades compuesto por Domeyko y Cachiyuyo de la comuna de Vallenar, de la Región de Atacama, conforme a evaluación que consta en acta de Mesa Regional de fecha 20 de octubre del año 2022.
+2. Publíquese extracto de la presente resolución en el Diario Oficial, en cumplimiento de lo establecido en el resuelvo Nº10 de la resolución exenta Nº1.024 (V. y U.) de fecha 12 de agosto de 2022.
