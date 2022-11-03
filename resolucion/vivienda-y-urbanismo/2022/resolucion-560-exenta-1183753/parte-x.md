@@ -1,0 +1,3 @@
+1. Declárese como admisibles las propuestas presentadas por las localidades/sistema de localidades de: Tres Esquinas, Cato, Vegas de Itata - Perales, Pemuco, Quillón, San Fabián de Alico.
+2. Declárese como elegibles las propuestas presentadas por las localidades/sistema de localidades de: Vegas de Itata - Perales, Pemuco y San Fabián de Alico.
+3. Declárese como seleccionada la propuesta presentada por el sistema de localidades de Vegas de Itata - Perales, comuna de Coelemu, para la intervención del Programa para Pequeñas Localidades, normado por el DS N°39 (V. y U.) de 2015, conforme a los considerandos 2°, 3° y 4° de la presente resolución.
