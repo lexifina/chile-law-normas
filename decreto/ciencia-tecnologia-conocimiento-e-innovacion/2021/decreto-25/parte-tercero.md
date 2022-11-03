@@ -1,0 +1,1 @@
+Artículo tercero: Se deja expresa constancia de que, en todo lo no modificado por el presente instrumento, seguirán rigiendo las demás estipulaciones del decreto supremo (A) N° 17, de 2020, del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación.
