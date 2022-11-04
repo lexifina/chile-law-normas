@@ -1,0 +1,1 @@
+Artículo cuarto: Incorpórase por la Secretaría Técnica del Consejo de Monumentos Nacionales la presente modificación del decreto supremo Nº 299 de 2016, del Ministerio de Educación, en el Registro de Monumentos Nacionales a que se refiere el Nº 4 del artículo 30 de la ley Nº 21.045.
