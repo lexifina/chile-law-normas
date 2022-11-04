@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona de Interés Turístico "Melipeuco Paraíso Cordillerano" al territorio conformado por parte de la comuna de Melipeuco, de la Región de la Araucanía, cuyo polígono es el siguiente:
