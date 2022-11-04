@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del día primero de abril del año 2022, a don Germán Andrés Pino Maturana, cédula nacional de identidad 13.835.637-K, como Secretario Regional Ministerial de Bienes Nacionales de la Región Metropolitana, grado 4° EUS de la Planta del Personal de Directivos de Exclusiva Confianza de la Subsecretaría de Bienes Nacionales.
+2. Déjase constancia que la autoridad asumió sus funciones a contar del día primero de abril de 2022, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de Bienes Nacionales, para el año 2022.
