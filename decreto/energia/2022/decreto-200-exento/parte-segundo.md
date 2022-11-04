@@ -1,0 +1,1 @@
+Artículo segundo. Las obras de ampliación que trata el artículo primero del presente decreto, deberán ser licitadas por el Coordinador Eléctrico Nacional, en conformidad a lo dispuesto en el artículo 95° de la Ley y de acuerdo a las disposiciones contenidas en el Título IV del Reglamento de Transmisión y Planificación.
