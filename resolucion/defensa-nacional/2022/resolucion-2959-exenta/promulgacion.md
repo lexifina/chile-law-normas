@@ -1,0 +1,1 @@
+4. Anótese, notifíquese mediante su publicación en el Diario Oficial. Remítase la resolución original con sus antecedentes a la Ayudantía General (Centro de Mensaje) de esta Dirección General y archívese junto con sus antecedentes en el Departamento de Control de Armas y Explosivos.- Patricio Carrillo Abarzúa, General de Brigada, Director General de Movilización Nacional.
