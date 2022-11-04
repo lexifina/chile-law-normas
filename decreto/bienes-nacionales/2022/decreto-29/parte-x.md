@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del día 31 de marzo del año 2022, a don Eduardo Andrés González Pérez, cédula nacional de identidad 13.097.987-4, como Secretario Regional Ministerial de Bienes Nacionales de la Región del Libertador General Bernarda O'Higgins, grado 4° EUS de la Planta del Personal de Directivos de Exclusiva Confianza de le Subsecretaría de Bienes Nacionales.
+2. Déjase constancia que la autoridad asumió sus funciones a contar del día 31 de marzo de 2022, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de Bienes Nacionales, para el año 2022.
