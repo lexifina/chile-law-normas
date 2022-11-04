@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 1 de abril de 2022, a don Alan Robinson Espinoza Ortiz, cédula nacional de identidad N° 15.823.435-1, como Secretario Regional Ministerial de Agricultura de la Región de Aysén del General Carlos Ibáñez del Campo, grado 5° EUS, de la planta de directivos de la Subsecretaría de Agricultura.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones a contar de esta fecha, sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el artículo 16 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo.
+3.- El funcionario nombrado deberá rendir fianza conforme a la ley.
+4.- La persona nombrada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Agricultura, Subtítulo 21, Ítem 01.
