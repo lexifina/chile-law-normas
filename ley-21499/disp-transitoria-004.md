@@ -1,0 +1,1 @@
+Artículo cuarto.- Sin perjuicio de las obligaciones establecidas en esta ley para los actores del mercado de biocombustibles sólidos, para los Pequeños Centros de Procesamiento de Biomasa la obligación de certificación será exigible veinticuatro meses después que a los demás Centros de Procesamiento de su comuna.
