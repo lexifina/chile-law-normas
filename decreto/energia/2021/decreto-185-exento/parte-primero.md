@@ -434,14 +434,14 @@ El V.I. referencial del Proyecto es de 2.266.082 dólares, moneda de los Estados
 El C.O.M.A. referencial se establece en 36.257 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
 2.3.19 AMPLIACIÓN EN S/E CELULOSA PACÍFICO 220 KV (BS)
 a. Descripción general y ubicación de la obra
-El proyecto consiste en la ampliación de la barra principal e instalaciones comunes del patio de 220 kV de la subestación Celulosa Pacífico, cuya configuración corresponde a barra simple, para una nueva posición, de manera de permitir la conexión de la línea 1x220 kV Epuleufu - Celulosa Pacífico, con su respectivo paño de línea, mediante la modificación de su acometida.
+El proyecto consiste en la ampliación del patio de 220 kV e instalaciones comunes de la subestación Celulosa Pacífico, mediante la construcción de una nueva sección de barra, tal que su configuración resulte en barra principal seccionada, de manera de permitir la conexión de la línea 1x220 kV Epuleufu - Celulosa Pacífico, la conexión de la línea 1x220 kV La Invernada - Celulosa Pacífico y la conexión de, al menos, un nuevo proyecto en la zona en esta nueva sección de barra.
 El proyecto incluye todas las obras, modificaciones y labores necesarias para la ejecución y puesta en servicio de las nuevas instalaciones, tales como adecuaciones en los patios respectivos, adecuación de las protecciones, comunicaciones, SCADA, obras civiles, montaje, malla de puesta a tierra y pruebas de los nuevos equipos. En las respectivas bases de licitación se podrán definir otros requisitos mínimos que deberán cumplir las instalaciones para el fiel cumplimiento del desarrollo del proyecto.
 A su vez, el proyecto contempla todas las tareas, labores y obras necesarias para evitar interrupciones en el suministro a clientes finales, considerando para ello una secuencia constructiva que evite o minimice dichas interrupciones.
 b. Entrada en operación
 El Proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 30 meses siguientes a la fecha de publicación en el Diario Oficial del respectivo Decreto a que hace referencia el artículo 96° de la Ley.
 c. Valor de inversión (V.I.) y costo de operación, mantenimiento y administración (COMA) referenciales
-El V.I. referencial del Proyecto es de 2.870.929 dólares, moneda de los Estados Unidos de América.
-El C.O.M.A. referencial se establece en 45.935 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
+El V.I. referencial del Proyecto es de 4.476.521 dólares, moneda de los Estados Unidos de América.
+El C.O.M.A. referencial se establece en 71.624 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
 d. Licitación
 La adjudicación de esta obra quedará condicionada a la adjudicación de la obra "Nueva S/E Seccionadora La Invernada", individualizada en el numeral 3.2.2 del Informe Técnico Definitivo de la Comisión, a la adjudicación de la obra de ampliación "Ampliación en S/E Angol 66 kV (BS)", fijada en el numeral 2.5.10 del artículo primero del Decreto Exento N° 171, de 2020, del Ministerio de Energía y a la adjudicación de las obras "Nueva S/E Seccionadora Epuleufu" y "Nueva Línea 1x66 kV Angol - Epuleufu", fijadas en los numerales 2.8 y 2.9, respectivamente, del artículo primero del Decreto Exento N° 185, de 2020, del Ministerio de Energía.
 e. Instalaciones del sistema de transmisión dedicado intervenidas por el proyecto
