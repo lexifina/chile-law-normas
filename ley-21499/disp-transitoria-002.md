@@ -1,0 +1,1 @@
+Artículo segundo.- La Superintendencia de Electricidad y Combustibles dentro del plazo de seis meses contado desde la publicación de esta ley establecerá los requisitos que deberán cumplir los organismos de certificación, conforme al párrafo tercero del numeral 14 del artículo 3° de la ley N° 18.410, que crea la Superintendencia de Electricidad y Combustibles.
