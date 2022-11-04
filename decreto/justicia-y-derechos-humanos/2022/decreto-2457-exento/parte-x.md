@@ -1,0 +1,2 @@
+1° Créase una novena notaría con asiento en la comuna de Temuco, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de Temuco.
+2° Numérase, en conformidad a lo prescrito en el inciso tercero del artículo 400 del Código Orgánico de Tribunales , el oficio notarial creado por el presente decreto exento, como Novena Notaría con Asiento en la Comuna de Temuco.
