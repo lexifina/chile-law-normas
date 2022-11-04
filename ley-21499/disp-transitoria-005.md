@@ -1,0 +1,1 @@
+Artículo quinto.- El mayor gasto que represente la aplicación de esta ley durante el primer año presupuestario de vigencia se financiará con cargo al presupuesto del Ministerio de Energía. En los años siguientes se estará a lo que considere la Ley de Presupuestos del Sector Público respectiva.".
