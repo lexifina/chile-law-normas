@@ -1,0 +1,10 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN EN LA REGIÓN DE TARAPACÁ
+Núm. 142.- Santiago, 27 de octubre de 2021.
+Vistos:
+Lo dispuesto en el artículo 32°, N° 10 y 35 de la Constitución Política de la República de Chile; en la ley N° 18.956, que Reestructura el Ministerio de Educación Pública; el DFL N° 29, promulgado en 2004 y publicado en el Diario Oficial en 2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 2, de 2016, de Educación, que fija la planta del Ministerio de Educación; el DFL N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; las resoluciones N° 6 y N° 7, de 2019, ambas de la Contraloría General de la República; el Ord. N° 1.541, de 2021, del Delegado Presidencial Regional de Tarapacá (S), mediante el cual se remite la propuesta formal de la terna para proveer el cargo de Secretario Regional Ministerial de Educación de la Región de Tarapacá y antecedentes adjuntos.
+Considerando:
+Que, mediante decreto N° 354, de 2019, de Educación , se nombró a don Claudio Alexandro Chamorro Olguín, en el cargo de Secretario Regional Ministerial de Educación en la Región de Tarapacá.
+Que, con fecha 07/10/2021, don Claudio Alexandro Chamorro Olguín presentó su renuncia voluntaria al mencionado cargo, a contar de 14/10/2021.
+Que, debido a lo anterior, debe ser nombrado un nuevo Secretario Regional Ministerial de Educación en la Región citada.
+Que, la persona que se nombra, don Leonardo Hermógenes Gálvez Castro, reúne los requisitos necesarios para el cargo de Secretario Ministerial de Educación de la Región de Tarapacá.
+Decreto:
