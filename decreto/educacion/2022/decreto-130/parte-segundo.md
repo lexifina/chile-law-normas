@@ -1,0 +1,1 @@
+Artículo segundo: Establécese la siguiente tabla de cálculo de la Remuneración Total Mínima en pesos, correspondiente al año 2022, para aquellos profesionales de la educación que tengan una designación o contrato inferior a 44 horas cronológicas semanales:
