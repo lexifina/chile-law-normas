@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones al DS N° 1 (V. y U.), de 2011, que por este decreto se disponen, regirán desde la fecha de su publicación en el Diario Oficial.
+Las modificaciones establecidas en este decreto podrán aplicarse a beneficiarios de llamados efectuados con anterioridad a su vigencia solo si estas resultan más favorables para el beneficiario, en cuyo caso únicamente se aplicarán a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
