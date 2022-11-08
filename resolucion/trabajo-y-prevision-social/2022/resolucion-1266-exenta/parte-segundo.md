@@ -1,0 +1,1 @@
+Segundo: Déjase sin efecto, a partir de la total tramitación de la presente resolución, la resolución exenta N° 448, de 23 de marzo 2015, de la Subsecretaría del Trabajo, que aprueba Reglamento del Consejo de la Sociedad Civil de este organismo.
