@@ -1,0 +1,2 @@
+Anótese, notifíquese, regístrese y publíquese.- Carolina Tohá Morales, Ministra del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Manuel Zacarías Monsalve Benavides, Subsecretario del Interior.

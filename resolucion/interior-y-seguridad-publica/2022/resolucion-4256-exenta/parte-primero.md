@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Jorge Fontecilla Contreras, cédula de identidad N° 16.691.225-3, como representante titular del Ministerio del Interior y Seguridad Pública ante el Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.
