@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación como integrante del Consejo del Arte y la Industria Audiovisual a don Pablo Gilberto Leiva Mercado, RUN Nº 6.656.039-2, como representante de los técnicos de la producción audiovisual, en conformidad con lo dispuesto en el artículo 5º , letra k) de la ley Nº 19.981 , sobre Fomento Audiovisual.
