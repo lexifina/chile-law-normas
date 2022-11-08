@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril del año 2022, a doña Andrea Viviana Méndez Valenzuela, cédula nacional de identidad número 15.844.379-1, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Aysén del General Carlos Ibáñez del Campo, grado 5 EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría de la Mujer y la Equidad de Género.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha del presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de la Mujer y la Equidad de Género.
