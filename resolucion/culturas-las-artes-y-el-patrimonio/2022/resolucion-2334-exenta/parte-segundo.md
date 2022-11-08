@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente desempeñará sus funciones por el período de dos años a contar de la total tramitación de la presente resolución, lo que incluye su publicación en el Diario Oficial, de conformidad a lo dispuesto en el artículo 5º de la ley Nº 19.981.
