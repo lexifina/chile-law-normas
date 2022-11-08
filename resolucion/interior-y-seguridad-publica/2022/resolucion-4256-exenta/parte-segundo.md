@@ -1,0 +1,1 @@
+Artículo segundo: Desígnese -en caso de ausencia o impedimento del representante titular- a don Jorge Figueroa Olate, cédula de identidad N° 18.185.996-2, como representante suplente del Ministerio del Interior y Seguridad Pública, ante el Consejo Directivo del Comité de Desarrollo y Fomento Indígena de la Corporación de Fomento de la Producción.
