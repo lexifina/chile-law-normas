@@ -1,0 +1,2 @@
+Artículo segundo: Los plazos dispuestos en los Títulos III y IV del presente reglamento podrán ser modificados por el Departamento de Diálogo Social, previa consulta y aprobación de la División Jurídica, exclusivamente en los procesos correspondiente a la primera elección desde la vigencia del presente reglamento, y siempre que no desnaturalice el proceso mismo u otorgue atisbos de vicio en él.
+Para lo anterior se requerirá resolución emitida por el/la Subsecretario/a del Trabajo, informando tal modificación y sus fundamentos.
