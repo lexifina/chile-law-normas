@@ -1,0 +1,1 @@
+Artículo cuarto: Archívese copia del presente acto administrativo conjuntamente con la resolución exenta Nº 4.819, de 2020, y con las resoluciones exentas Nº 3.465 y Nº 4.633, de 2021; Nº 201, Nº 569, Nº 1.748, Nº 1.959, Nº 2.445 y Nº 2.907, Nº 3.351 y Nº 4.494, de 2022, todas de la Subsecretaría de Educación Superior.
