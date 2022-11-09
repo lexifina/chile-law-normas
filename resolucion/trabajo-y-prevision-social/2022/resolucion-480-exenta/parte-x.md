@@ -1,0 +1,1 @@
+Aprueba el nombramiento de doña Ximena María Rivillo Oróstica, en el cargo de Secretaria Ejecutiva de la Comisión del Sistema Nacional de Certificación de Competencias Laborales -ChileValora- acordada en la cuadragésima segunda sesión extraordinaria de la respectiva comisión, a contar del día 16 de mayo de 2022.
