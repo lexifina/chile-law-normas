@@ -1,0 +1,1 @@
+Artículo tercero: Lo dispuesto en el artículo primero, numeral 4.1.1.1, acápite "Etapa de inscripción a la prueba de admisión", subtítulo "Deberes", literal e.4, será aplicable a los postulantes del proceso de admisión 2022, que se encuentren en las situaciones descritas.
