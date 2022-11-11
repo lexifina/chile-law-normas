@@ -1,6 +1,6 @@
 # Resolución 862 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, ALTERNATIVA INDIVIDUAL, MODALIDAD ADQUISICIÓN DE VIVIENDA CONSTRUIDA, NUEVA O USADA, ADSCRIPCIÓN A NÓMINA DE OFERTA DE PROYECTOS HABITACIONALES O LA MODALIDAD DE CONSTRUCCIÓN EN SITIO PROPIO O DENSIFICACIÓN PREDIAL, SEGÚN CORRESPONDA, A PERSONAS PERTENECIENTES AL CATASTRO DE CAMPAMENTOS DEL PROGRAMA DE ASENTAMIENTOS PRECARIOS DEL MINISTERIO DE VIVIENDA Y URBANISMO , DE LAS REGIONES DEL PAÍS QUE SE SEÑALAN, EN LAS FECHAS QUE SE INDICAN DEL MES DE AGOSTO DE 2022
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1178769&idVersion=2022-07-18>
-- Date: 2022-07-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de julio de 2022 (2022-07-18); publicada en el Diario Oficial el 18 de julio de 2022, promulgada el 13 de julio de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1178769&idVersion=2022-11-11>
+- Date: 2022-11-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de noviembre de 2022 (2022-11-11))
 - Text layer: html
 - Units: full text (no article headings found)
