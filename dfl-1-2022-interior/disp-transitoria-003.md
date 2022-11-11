@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Fíjase para el año 2023, en 152 funcionarios el número máximo de funcionarios que podrá percibir la asignación de turno establecida en los artículos 43 y 44 de la ley Nº 21.364, respecto del sistema integrado por 4 personas.
