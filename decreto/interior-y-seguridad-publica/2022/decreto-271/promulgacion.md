@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Carolina Tohá Morales, Ministra del Interior y Seguridad Pública.- Maya Fernández Allende, Ministra de Defensa Nacional.- Mario Marcel Cullell, Ministro de Hacienda.- Marcela Ríos Tobar, Ministra de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Manuel Zacarías Monsalve Benavides, Subsecretario del Interior.
