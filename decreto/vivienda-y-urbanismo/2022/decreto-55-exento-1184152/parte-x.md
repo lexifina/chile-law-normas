@@ -1,0 +1,2 @@
+1°.- Apruébase el programa de expropiación referente al inmueble ubicado en la comuna de Valdivia, Región de Los Ríos, de una superficie total de 38.853 metros cuadrados, el que se destinará al Plan de Emergencia Habitacional del Ministerio de Vivienda y Urbanismo de esa región, el que se singulariza en el siguiente cuadro:
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia, Región de Los Ríos, si lo hubiere.
