@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a la Ministra del Deporte, para que, en mi representación, participe en el órgano de dirección de la persona jurídica de derecho privado sin fines de lucro que se constituya, así como también, en su modificación, retiro, disolución, extinción y liquidación, con arreglo a sus estatutos.
