@@ -5,7 +5,13 @@ Artículo segundo: El Consejo será presidido por el Subsecretario del Interior,
 - Ministerio de Justicia y Derechos Humanos;
 - Carabineros de Chile;
 - Policía de Investigaciones de Chile;
+- Gendarmería de Chile;
 - Estado Mayor Conjunto;
 - Dirección General del Territorio Marítimo y de Marina Mercante;
 - Dirección General de Aeronáutica Civil;
+- Dirección General de Movilización Nacional;
+- Agencia Nacional de Inteligencia de Chile;
+- Servicio de Impuestos Internos;
+- Unidad de Análisis Financiero;
+- Comisión para el Mercado Financiero;
 - Servicio Nacional de Aduanas.
