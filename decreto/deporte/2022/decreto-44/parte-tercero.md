@@ -1,0 +1,1 @@
+Artículo tercero: Conforme a lo dispuesto en el artículo 6º de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, la referida entidad no podrá ejercer potestades públicas.
