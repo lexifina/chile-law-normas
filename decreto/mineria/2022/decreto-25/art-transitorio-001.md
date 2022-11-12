@@ -1,0 +1,1 @@
+Artículo 1º transitorio: El Reglamento Especial de Calificaciones del Servicio Nacional de Geología y Minería que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
