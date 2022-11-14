@@ -1,0 +1,1 @@
+Tercero: Establézcase, que en tanto no se determine las remuneraciones para los Directores del "Fondo de Infraestructura S.A.", ellos percibirán sus ingresos en la forma dispuesta en el artículo tercero transitorio de la ley Nº 21.082.
