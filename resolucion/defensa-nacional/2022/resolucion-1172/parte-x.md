@@ -1,0 +1,2 @@
+Resolución D.I.M. y M.A.A. ordinario N° 12.600/01/1172 Vrs., del 19 de octubre de 2022, autoriza al Centro de Instrucción y Capacitación Marítima, CIMAR, para ejecutar proceso de evaluación de competencia en Simulador en Puerto Montt.
+El texto íntegro de esta resolución se encuentra publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
