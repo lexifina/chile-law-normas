@@ -1,0 +1,1 @@
+Primero: Desígnase, por un período de cinco (5) años, a contar del 19 de diciembre de 2021, a don Felipe Alessandri Vergara, cédula nacional de identidad N° 9.006.894-6, Abogado, como Director Titular Perfil Jurídico, del Directorio de la sociedad "Fondo de Infraestructura S.A.", conforme a lo indicado en la letra b) del inciso segundo del artículo 15 de la ley N° 21.082 .
