@@ -1,0 +1,1 @@
+Segundo: Déjese constancia que, por razones impostergables de buen servicio, la persona indicada en el punto anterior debió asumir su designación en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
