@@ -1,0 +1,1 @@
+Declárase vacante el cargo de Vicepresidente Ejecutivo de la Caja de Previsión de la Defensa Nacional, Primer Nivel Jerárquico, Grado 2° de la Escala Única de Sueldos, ocupado por el Sr. Mauricio Andrés García Cuello, RUN N° 12.805.383-2, a contar del 24 de marzo de 2022.
