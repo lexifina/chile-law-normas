@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIÓN N° 2.281 EXENTA (V. Y U.), DE 2016, QUE FIJA CONDICIONES Y PROCEDIMIENTOS PARA QUE LOS SERVIU COMPROMETAN TERRENOS DE SU PROPIEDAD PARA LA POSTULACIÓN O DESARROLLO DE PROYECTOS HABITACIONALES, CONFORME LO DISPUESTO EN EL INCISO CUARTO DEL ARTÍCULO 19, DEL DS N° 49 (V. Y U.), DE 2011
+Santiago, 10 de noviembre de 2022.- Hoy se resolvió lo que sigue:
+Núm. 1.529 exenta.
+Visto:
+a) El DS N° 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Habitacional Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en su artículo 19;
+b) La resolución exenta N° 2.281 (V. y U.), y sus modificaciones, de fecha 13 de abril de 2016, que fija condiciones y procedimientos para que los Serviu comprometan terrenos de su propiedad para la postulación o desarrollo de proyectos habitacionales, conforme a lo dispuesto en el inciso cuarto del artículo 19, del DS N° 49 (V. y U.) de 2011, y
+Considerando:
+a) Que, el inciso cuarto del artículo 19, del DS N° 49 (V. y U.), de 2011, establece que los Serviu, conforme a las normas e instrucciones vigentes en la materia, podrán permitir la postulación de proyectos habitacionales en terrenos de su propiedad, para lo cual suscribirán una carta compromiso con el grupo postulante o con la Entidad Patrocinante, y dispone que, mediante resoluciones del Ministro de Vivienda y Urbanismo, se determinará la forma en que se comprometan dichos terrenos.
+b) Que, por resolución exenta N° 2.281 (V. y U.), citada en el Visto b), se fijaron las condiciones y procedimientos para que los Serviu comprometan terrenos de su propiedad para la postulación o desarrollo de proyectos habitacionales, conforme lo dispuesto en el inciso cuarto del artículo 19, del DS N° 49 (V. y U.), de 2011 y se estableció la exigencia a las familias de cumplir con un ahorro mínimo para financiar el proyecto para acceder al compromiso del terreno.
+c) Que es necesario ajustar los montos de ahorro establecidos para el compromiso de terrenos, de la resolución exenta citada en el considerando anterior, estableciendo un nuevo tramo asociado a suelos de menor valor y precisar el momento en que los ahorros deben acreditarse, de acuerdo a lo establecido en el numeral vi. de la letra c), del Resuelvo 1 de la misma resolución exenta.
+d) Los correos electrónicos de fecha 13 y 18 de octubre de 2022, que dan cuenta de la conformidad de los Jefes de División de Política Habitacional y de División Jurídica respectivamente, con el tenor del presente acto administrativo, dicto la siguiente:
+Resolución:
