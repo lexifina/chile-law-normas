@@ -1,0 +1,2 @@
+Anótese, tómese razón, y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.- Juan Carlos García Pérez de Arce, Ministro de Obras Públicas.- Esteban Valenzuela Van Treek, Ministro de Agricultura.- Marcela Hernando Pérez, Ministra de Minería.- Diego Pardow Lorenzo, Ministro de Energía.- Silvia Díaz Acosta, Ministra de Ciencias, Tecnología, Conocimiento e Innovación.
+Lo que transcribo para Ud. para los fines que estime pertinentes.- Marie Claude Plumer Bodin, Subsecretaria del Medio Ambiente (S).
