@@ -1,0 +1,1 @@
+Por resolución exenta N° 2.300, de 9 de noviembre de 2022, de esta Subsecretaría, actualiza y reemplaza resolución que establece agrupaciones de concesiones de acuicultura de salmónidos en regiones que indica, individualizadas íntegramente en la resolución extractada y publicada íntegramente en www.subpesca.cl y www.sernapesca.cl.
