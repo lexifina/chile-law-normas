@@ -1,0 +1,2 @@
+1. Por resolución C.P. Talcahuano Ord. Nº 12.600/302/Vrs., del 17 de agosto de 2022, "Establece condiciones de Operación para la Bahía de Concepción, jurisdicción de la Capitanía de Puerto de Talcahuano".
+Los textos íntegros de estas resoluciones están publicados en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante www.directemar.cl -usuario marítimo- resoluciones locales.-
