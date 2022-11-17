@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese en la Contraloría General de la República y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros de Chile.- Por orden del Presidente de la República, Baldo Prokurica Prokurica, Ministro de Defensa Nacional.- Rodrigo Delgado Mocarquer, Ministro del Interior y Seguridad Pública.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
