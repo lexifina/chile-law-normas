@@ -1,0 +1,8 @@
+DESTINA A DOÑA GLORIA PATRICIA DE JESÚS NAVARRETE PINTO, EMBAJADORA DE 1ª CATEGORÍA EXTERIOR, PARA QUE PRESTE SERVICIOS COMO EMBAJADORA DE CHILE EN BÉLGICA Y ANTE LA MISIÓN DE CHILE EN LA UNIÓN EUROPEA
+Núm. 165.- Santiago, 23 de mayo de 2022.
+Vistos:
+El DFL N° 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre el Estatuto Administrativo; el DFL N° 33 de 1979, del Ministerio de Relaciones Exteriores; el decreto N° 2.421 de 1964, del Ministerio de Hacienda; la Ley N° 21.395, de Presupuestos del Sector Público correspondiente al año 2022; los decretos N°s. 2.154 de 1997, 8 de 2021 y 114 de 2022, todos del Ministerio de Relaciones Exteriores; las resoluciones N°s. 30 de 2015 y 6 de 2019, ambas de la Contraloría General de la República.
+Considerando:
+1. Que, mediante decreto 114 de 2022, del Ministerio de Relaciones Exteriores, se destinó a prestar servicio en Chile, en calidad de Adscripto, al Sr. Patricio Torres Espinoza (RUN N° 5.894.805-5), Embajador de 1ª Categoría Exterior, de la Planta del Servicio Exterior de esta Cartera de Estado, a contar del 30 de marzo de 2022, fecha en la cual dejó de prestar funciones como Embajador de Chile en Bélgica y la Misión de Chile ante la Unión Europea.
+2. Que, mediante decreto N° 8 de 2021, del Ministerio de Relaciones Exteriores , se destinó a prestar servicio en Chile en calidad de Adscripta, a la Sra. Gloria Patricia de Jesús Navarrete Pinto (RUN N° 7.197.659-9), Embajadora de 1ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores, a contar del 1 de marzo de 2021.
+Decreto:
