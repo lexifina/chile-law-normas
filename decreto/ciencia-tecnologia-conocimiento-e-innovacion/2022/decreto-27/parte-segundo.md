@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que se mantienen inalterables las modificaciones introducidas por los decretos supremos Nº 402, de 2011, Nº 474, de 2015, Nº 78, de 2016, y Nº 261, del año 2016 al decreto supremo Nº 664, de 2008, todos del Ministerio de Educación.
