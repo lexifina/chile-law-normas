@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Flavio Salazar Onfray, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Mario Marcel Cullell, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento, decreto Nº 27 del 31 de mayo de 2022.- Atentamente, Juan Ernesto Sepúlveda Alonso, Subsecretario (S) de Ciencia, Tecnología, Conocimiento e Innovación.
