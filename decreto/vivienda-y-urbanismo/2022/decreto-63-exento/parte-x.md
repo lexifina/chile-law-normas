@@ -1,0 +1,2 @@
+1. Apruébase el programa de expropiación para la implementación del Plan de Emergencia Habitacional en la comuna de San Ignacio, Región de Ñuble, según lo detallado en el Considerando 3 y el plano de expropiación singularizado en el Considerando 4 referido al inmueble que se indica a continuación:
+2. Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Diguillín, si lo hubiere.
