@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de marzo de 2022, a Caroline Mireille Sireau Guajardo, cédula nacional de identidad Nº 9.032.833-6, como Delegada Presidencial Provincial de la Provincia de San Antonio, grado 3º del Escalafón del Servicio de Gobierno Interior, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2.- Déjase constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútase el gasto correspondiente al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
