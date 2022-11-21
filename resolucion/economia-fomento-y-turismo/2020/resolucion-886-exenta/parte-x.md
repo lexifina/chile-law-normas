@@ -1,2 +1,0 @@
-Por resolución exenta Nº 886, de 31 de marzo de 2020, de esta Subsecretaría, se dispone la suspensión de plazos, procedimientos y otras medidas por causa de fuerza mayor derivada de la pandemia del coronavirus Covid-19, que se indican en la resolución extractada.
-El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
