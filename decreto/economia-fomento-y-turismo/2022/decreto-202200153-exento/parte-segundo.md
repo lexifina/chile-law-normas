@@ -1,0 +1,1 @@
+Artículo segundo: Los límites del territorio de la Zona de Interés Turístico "María Elena y Pedro de Valdivia" están determinados por los siguientes vértices con sus coordenadas geográficas referenciales:
