@@ -5,6 +5,9 @@ De igual forma, entre el 1 de marzo de 2020 y el 1 de junio de 2020, podrán cir
 a) Que se trate de vehículos inscritos en servicios, cuyos trazados autorizados contemplen el citado tramo con anterioridad al 1 de marzo de 2020.
 b) Que los vehículos no realicen detenciones para tomar y/o dejar pasajeros en dichas pistas, en sus paraderos, ni en ningún sector del corredor de transporte público.
 c) Que, dentro del aludido tramo, no se exceda una frecuencia de 100 veh/hora, considerando para tal efecto la operación simultánea de todos los taxis colectivos autorizados.
+De igual forma, entre el 22 de noviembre de 2022 y el 22 de enero de 2023, podrán circular por estas pistas, en ambos sentidos de tránsito, taxis colectivos urbanos inscritos en el Registro Nacional de Servicios de Transporte de Pasajeros, siempre y cuando se cumplan las siguientes condiciones:
+a) Que se trate de vehículos correspondientes a servicios cuyos trazados autorizados contemplen la circulación por Av. Vicuña Mackenna, y que se hayan inscrito en el aludido Registro hasta el 30 de septiembre de 2022.
+b) Que los vehículos no realicen detenciones para tomar y/o dejar pasajeros en dichas pistas, en sus paraderos, ni en ningún sector del corredor de transporte público.
 2.- Las señaladas pistas se encontrarán debidamente segregadas del resto de la vía y señalizadas de conformidad con el Manual de Señalización de Tránsito.
 3.- Deróganse las resoluciones exentas Nº 989, de 22 de abril de 2008, Nº2.522, de 20 de noviembre de 2008 y Nº 922, de 14 de mayo de 2009, todas de esta Secretaría Regional.
 4.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
