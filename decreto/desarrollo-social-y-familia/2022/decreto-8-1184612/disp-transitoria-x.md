@@ -1,0 +1,1 @@
+Artículo transitorio: En el caso de que los/as funcionarios/as hayan sido traspasados/as desde el Servicio Nacional de Menores al Servicio Nacional de Protección Especializada a la Niñez y Adolescencia, se considerará como fecha de ingreso para efectos de determinar la primera evaluación, el 1 de octubre de 2021.
