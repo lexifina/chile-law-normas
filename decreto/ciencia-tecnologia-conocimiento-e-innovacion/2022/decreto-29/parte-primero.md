@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 18 de abril de 2022, a doña Sofía Alejandra Valenzuela Águila, cédula de identidad Nº 10.206.414-3, como Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
