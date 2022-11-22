@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 1 de abril de 2022, a don Sebastián Marcelo Rivera Yáñez, RUT N° 17.842.010-0, en el cargo de Secretario Regional Ministerial de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la Región del Biobío.
+2. Determínase que don Sebastián Marcelo Rivera Yáñez, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto supremo.
+3. Impútese el gasto que irrogue este nombramiento al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda: 21.01.001.
