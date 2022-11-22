@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 11 de abril de 2022, a don Jorge Andrés Soto Delgado, cédula de identidad N° 13.519.755-6, como Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Valparaíso, grado 4° EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
