@@ -1,0 +1,2 @@
+1.- Desígnese, a contar del día 23 de mayo del año 2022, por un período de 4 años, como Director de la Corporación Nacional del Cobre de Chile, en representación de la Federación de Trabajadores del Cobre, de acuerdo a lo dispuesto en la letra b) del artículo 8º del decreto ley Nº 1.350 , a don Nelson Germán Cáceres Hernández, cédula nacional de identidad Nº 14.379.277-3.
+2.- Déjase constancia que la persona anteriormente designada deberá asumir su cargo en la fecha referida por razones de buen servicio, sin esperar la total tramitación del presente decreto.
