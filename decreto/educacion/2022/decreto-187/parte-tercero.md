@@ -1,0 +1,1 @@
+Artículo tercero: Concédase el derecho a percibir una pensión vitalicia a don Sergio Alejandro Lavandero González, de acuerdo a lo estipulado en el artículo 17 numeral 3, de la ley N° 19.169, la que se pagará mensualmente a contra del día 1° de enero del año siguiente al del otorgamiento del premio, y que estará sujeta a las normas tributarias vigentes.
