@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 26 de mayo del año 2022, a la señora Macarena Ninostcka Chandía Pino, cédula nacional de identidad número 13.689.708-K, como Secretaria Regional Ministerial del Deporte de la Región del Libertador General Bernardo O'Higgins, grado 5° EUS de la planta de personal de directivos de exclusiva confianza de la Subsecretaría del Deporte.
+2. Déjase constancia que, por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Deporte, para el año 2022.
