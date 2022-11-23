@@ -1,0 +1,11 @@
+RECTIFICA DECRETO N° 72, DE 2022, DEL MINISTERIO DE SALUD, QUE APRUEBA GARANTÍAS EXPLÍCITAS EN SALUD RÉGIMEN GENERAL DE GARANTÍAS EN SALUD
+Núm. 1.589 exenta.- Santiago, 15 de noviembre de 2022.
+Visto:
+Lo dispuesto en el artículo 1° y 19 N° 9 del decreto supremo N° 100, de 2005, de la Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República; en el artículo 3 del decreto con fuerza de ley N° 1-19.653, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el artículo 62 de la ley N° 19.880 de procedimiento administrativo; en el artículo 9 y 27 del decreto supremo N° 136, de 2005, reglamento orgánico del Ministerio de Salud; en la ley N° 19.966, que establece un Régimen General de Garantías en Salud; en el decreto N° 72, de 2022, del Ministerio de Salud que Aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud; en la resolución N° 7, de 2019, de Contraloría General de la República, y
+Considerando:
+1.- Que, con fecha 8 de septiembre de 2022, el Ministerio de Salud dictó el decreto N° 72, que Aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud.
+2.- Que, posteriormente, en su diagramación, se detectó un manifiesto error de escritura en el Listado de Prestaciones Específico, al que alude el artículo 2°, inciso quinto; el artículo 6° inciso primero, y el artículo 17, del decreto N° 72, de 2022, del Ministerio de Salud.
+3.- Que, en el mismo sentido la Subsecretaría de Salud Pública, conforme al artículo 27 del decreto supremo N° 136, de 2004, del Ministerio de Salud, tiene la facultad de "o) Corregir errores manifiestos de escritura y numéricos en los decretos ya firmados por el Presidente de la República y por el Ministro de Salud o por éste, en su caso" y la de "r) Certificar toda clase de documentos que, en razón de su naturaleza, requieran constancia de su autenticidad por parte del Ministerio".
+4.- Que, los errores manifiestos detectados no afectan el fondo de lo aprobado por el referido decreto, no obstante para mayor certeza acerca del documento modificado se procede a rectificarlo.
+5.- Que, por lo anteriormente señalado y en uso de las facultades que confiere la ley, dicto la siguiente:
+Resolución:
