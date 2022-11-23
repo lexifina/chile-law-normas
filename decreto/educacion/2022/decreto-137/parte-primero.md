@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 17 de septiembre de 2022, a don Forlín Mauricio Aguilera Olivares, cédula de identidad Nº 13.760.526-0, como Rector de la Universidad de Atacama, Grado A-1, por un período legal de cuatro (4) años.
