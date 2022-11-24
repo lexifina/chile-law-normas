@@ -1,9 +1,0 @@
-1.- Establécense los siguientes márgenes de tolerancia para calificar los informes de resultado de análisis de fiscalización que realice el Servicio a productos fertilizantes que se internen, fabriquen y comercialicen en el país.
-a) En fertilizantes simples con más de diez unidades fertilizantes, se tolerará hasta una unidad menor o mayor a la composición declarada.
-b) En fertilizantes compuestos con más de diez unidades fertilizantes totales, se tolerará hasta una unidad menor o mayor de cada uno de los componentes.
-c) En fertilizantes con menos de diez unidades fertilizantes, se tolerará hasta una unidad menor o mayor sobre el total de lo declarado, cualquiera sea su composición de elementos principales, secundarios o microelementos.
-Sobrepasada en cualquier sentido esta tolerancia, el interesado podrá hacer uso de las contramuestras o en su defecto reetiquetar a los valores determinados por el resultado oficial de análisis de composición.
-2.- Establécense los siguientes márgenes de tolerancia para los elementos acompañantes contenidos en el producto fertilizante, sólo cuando la concentración determinada por el informe de resultado de análisis de fiscalización que realice el Servicio, supere al valor declarado:
-Sobrepasada esta tolerancia, el interesado podrá hacer uso de las contramuestras o en su defecto reetiquetar a los valores determinados por el resultado de análisis de composición. Dicho reetiquetado se hará exigible cuando los valores superen los 3,0 mg/kg en metales pesados y 0,12% en Biuret.
-3.- Respecto al contenido de carga microbiana en los productos fertilizantes, ésta deberá ser declarada como presente o ausente, sin indicación de tolerancia para su detección.
-4.- Derógase la resolución Nº 1.207, de 1983 , que establece margen de tolerancia en el contenido de elementos fertilizantes en la comercialización de abonos.
