@@ -1,0 +1,1 @@
+Artículo 9° bis.- El jefe o jefa del Servicio de Bienestar, que será designado por el ministro o la ministra de Desarrollo Social y Familia, de conformidad a lo señalado en el artículo 1º del presente reglamento, tendrá las funciones que le asigna el artículo 31º del decreto supremo Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social.
