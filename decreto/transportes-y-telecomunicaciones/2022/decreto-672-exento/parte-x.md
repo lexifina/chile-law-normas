@@ -1,0 +1,4 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, otorgadas a la empresa Wom S.A., RUT N° 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio de una (1) estación base , según se indica a continuación:
+2. La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N° 458 de 2020, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones
