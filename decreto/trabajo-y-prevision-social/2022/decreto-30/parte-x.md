@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 4 de abril del año 2022, a don Ángel Francisco Cabrera Mancilla, cédula nacional de identidad número 16.337.983-K, como Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, grado 5º de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaría del Trabajo.
+2. Déjase constancia que autoridad asumirá sus funciones desde la fecha del presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Trabajo.
