@@ -1,0 +1,1 @@
+Valparaíso, 18 de noviembre de 2022.- Por orden del Sr. Director General, Sigfrido Ramírez Braun, Capitán de Navío LT., Subdirector Suplente.- Cristian Pfeifer Rojas, Capitán de Navío JT., Jefe Depto. Jurídico.
