@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 16 de mayo del año 2022, a doña Doris Edith Rodríguez Zavalla, cédula nacional de identidad número 15.527.892-7, como Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de O'Higgins, grado 5º de la E.U.S. de la planta del personal de directivos de exclusiva confianza de la Subsecretaría del Trabajo.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha indicada en el presente decreto por razones impostergables de buen servicio, sin esperar la total tramitación de este.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Trabajo.
