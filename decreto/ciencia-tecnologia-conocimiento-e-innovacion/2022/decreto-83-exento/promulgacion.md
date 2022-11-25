@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Silvia Díaz Acosta, Ministra de Ciencia, Tecnología, Conocimiento e Innovación.- Carolina Tohá Morales, Ministra del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento, decreto exento Nº 83, del 7 de octubre de 2022.- Atentamente, Juan Ernesto Sepúlveda Alonso, Subsecretario de Ciencia, Tecnología, Conocimiento e Innovación (S).
