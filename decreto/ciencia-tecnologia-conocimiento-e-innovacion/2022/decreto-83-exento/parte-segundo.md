@@ -1,0 +1,1 @@
+Artículo segundo: La Agencia Nacional de Investigación y Desarrollo estará obligada a establecer los controles internos y de resguardo que procedan, de acuerdo con lo indicado en el artículo 6º del DL Nº 799, de 1974.
