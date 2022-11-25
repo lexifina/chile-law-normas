@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 4 de abril de 2022, a don Rubén Joaquín Moraga Mamani, cédula de identidad Nº 10.087.965-4, como Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Antofagasta, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
