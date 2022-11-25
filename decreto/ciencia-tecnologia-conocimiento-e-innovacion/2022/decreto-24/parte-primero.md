@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 18 de abril de 2022, a doña Maite Aintzane Castro Gallastegui, cédula de identidad Nº 9.797.406-3, como Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
