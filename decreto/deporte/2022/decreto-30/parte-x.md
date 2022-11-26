@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril del año 2022, al señor Leonidas Hernández Velásquez, cédula nacional de identidad número 15.307.415-1, como Secretario Regional Ministerial del Deporte de la Región de Magallanes y de la Antártica Chilena, grado 5° EUS de la planta de personal de directivos de exclusiva confianza de la Subsecretaría del Deporte.
+2. Déjase constancia que, por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
+3. Impútase el gasto que demande el presente decreto al Subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría del Deporte, para el año 2022.
