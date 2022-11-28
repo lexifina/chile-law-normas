@@ -1,0 +1,3 @@
+1. Desígnase, a contar del 26 de mayo de 2022, al Sr. Jorge Cristián Rodríguez Cabello, cédula nacional de identidad N° 10.534.458-9, como Presidente del Consejo Fiscal Autónomo, por un período de tres años.
+2. Determínase que, por razones impostergables de buen servicio, la persona designada asumirá sus funciones a contar desde la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
+3. Impútese el gasto que irrogue el presente decreto supremo al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda, Subtítulo 24, ítem 03, Asignación 003, Partida 08, Capítulo 01, Programa 01.
