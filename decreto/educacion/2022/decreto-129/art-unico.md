@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1 de abril de 2022, la renuncia voluntaria presentada por doña Gisela Erika Massmann Schilling, RUN N° 6.656.467-3, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Talca.
