@@ -1,9 +1,0 @@
-DEJA SIN EFECTO DECRETO Nº 150, DE 2018, Y ESTABLECE ORDEN DE SOBROGANCIA PARA EL CARGO DE SECRETARIO(A) REGIONAL MINISTERIAL DE BIENES NACIONALES DE LA REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA
-Núm. 119 exento.- Santiago, 1 de marzo de 2021.
-Vistos:
-Las necesidades del Servicio; lo establecido en el artículo 24, 38 y 110 de la Constitución Política de la República de Chile; artículos 1 y 2 del DFL Nº 1-19.653, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículos 61, 62 y 63 del DFL 1-19.175, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; artículos 79 y siguientes del DFL Nº 29, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; ley Nº 19.880 sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; artículo 1º Nº 22 del decreto Nº 19, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; resolución Nº 6, de 2019, de la Contraloría General de la República.
-Considerando:
-Que, es imprescindible establecer normas para la subrogación del cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Magallanes y de la Antártica Chilena, atendida la naturaleza de la función ejercida por esta autoridad.
-Que, mediante decreto exento Nº 150, de fecha 19 de junio de 2018, se estableció orden de subrogación para el cargo de Secretario(a) Regional Ministerial de Bienes Nacionales de la Región de Magallanes y de la Antártica Chilena.
-Que, por razones de buen servicio se requiere modificar el orden de subrogación.
-Decreto:
