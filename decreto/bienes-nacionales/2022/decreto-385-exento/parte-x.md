@@ -1,0 +1,5 @@
+I. Establézcase que, en el caso de ausencia o impedimento de la Secretaria/o Regional Ministerial de Bienes Nacionales de la Región de Magallanes y la Antártica Chilena, grado 5º de la Escala Única de Remuneraciones de la Planta de Directivos, será subrogada/o en el siguiente orden:
+1) Secretario/a Regional Ministerial de Energía de la Región de Magallanes y la Antártica Chilena; y
+2) Secretario/a Regional Ministerial del Medio Ambiente de la Región de Magallanes y la Antártica Chilena.
+II. Déjese sin efecto el decreto exento Nº 119, de fecha primero de marzo de 2021, del Ministerio de Bienes Nacionales .
+III. Por razones impostergables de buen servicio, los funcionarios/as que ocupan los cargos señalados en el número I precedente, según el orden de prelación establecido, asumirán de inmediato sus funciones sin esperar total tramitación del presente decreto, en caso de producirse algún impedimento por cualquier motivo, para que la Secretaria/o Regional Ministerial titular desempeñe su cargo.
