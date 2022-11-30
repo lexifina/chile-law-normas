@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de abril del año 2022, a doña Cristina Andrea Martin Sáez, cédula nacional de identidad número 15.677.659-9, como Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región de Ñuble, grado 5° de la EUS de la planta del personal de directivos de exclusiva confianza de la Subsecretaria de la Mujer y la Equidad de Género.
+2. Déjase constancia que la autoridad asumirá sus funciones desde la fecha señalada precedentemente por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+3. Impútase el gasto que demande el presente decreto al subtítulo 21, Gastos en Personal, del Presupuesto vigente de la Subsecretaría de la Mujer y la Equidad de Género.
