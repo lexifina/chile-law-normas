@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria presentada por doña Nicolle Astrid del Río Vilches, cédula de identidad Nº 17.021.834-5, al cargo Directivo, Titular, grado 5º de la Escala Única de Sueldos (EUS), de Secretaria Regional Ministerial de la Mujer y la Equidad de Género de la Región del Libertador General Bernardo O'Higgins, a contar del día 12 de septiembre de 2022.
