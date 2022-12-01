@@ -1,0 +1,4 @@
+1º Numeral único.- Incorpórase en la resolución exenta Nº 1.472, de 17 de octubre de 2022, del Ministerio de Salud , que Establece medidas sanitarias para el traslado de personas a la Isla de Pascua, las siguientes modificaciones:
+i. Elimínanse los numerales 1, 2 y 3 del Título I. De las medidas sanitarias; pasando el actual numeral 4 a ser 1.
+ii. Intercálase a continuación del numeral 4 que ha pasado a ser 1, del Título I. De las medidas sanitarias, el siguiente numeral 2, nuevo, pasando el actual numeral 5 a ser 3 y así, sucesivamente:
+"2. De las facultades de la autoridad sanitaria. La autoridad sanitaria u otra persona mandatada por ella podrá fijar un punto de control sanitario en las instalaciones de puertos y aeropuertos de la Isla de Pascua, y proporcionar dispositivos de detección para SARS-CoV-2 para las personas que ingresen al territorio insular.".
