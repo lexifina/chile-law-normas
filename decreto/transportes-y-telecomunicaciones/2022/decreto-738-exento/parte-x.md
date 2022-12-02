@@ -1,0 +1,12 @@
+Modifícase la concesión de Servicio Público de trasmisión de datos, señalada en la letra n) de los Vistos , otorgada a la empresa VTR Comunicaciones SpA , RUT Nº 76.114.143-0, con domicilio en Av. Apoquindo N°4.00, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Reemplazar la tecnología de acceso de dos (2) EES (RBD) autorizado mediante decreto supremo N°142 de 2021 , según se indica a continuación:
+2. Eliminar catorce (14) Establecimientos Educacionales Subvencionados (EES), adjudicados en el marco del Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, autorizados por decreto supremo del literal n) de los Vistos, según se indica a continuación:
+3. Eliminar los siguientes tramos de fibra óptica, correspondientes a la red de transporte, autorizados mediante el decreto supremo N°142 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+4. Instalar, operar y explotar el siguiente tramo de fibra óptica, correspondiente a la red de transporte, según se indica a continuación:
+5. Eliminar los siguientes Nodos de fibra óptica, correspondientes a las redes de acceso, autorizados mediante decreto supremo N°142, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+6. Instalar, operar y explotar el siguiente Nodo de fibra óptica, correspondiente a la red de acceso, según se indica a continuación:
+7. Modificar la ubicación del NOC según se indica a continuación:
+8. Las interconexiones a las redes públicas existentes serán a través de medios propios o de terceros debidamente autorizados.
+9. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+10. La resolución exenta N° 1.053 de 2022 que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+11. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
