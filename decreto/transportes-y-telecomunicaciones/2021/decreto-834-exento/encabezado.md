@@ -1,4 +1,4 @@
-MODIFICA CONCESIÓN DE SERVICIO PÚBLICO TELEFÓNICO A LA EMPRESA VTR COMUNICACIONES SpA
+MODIFICA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS A LA EMPRESA VTR COMUNICACIONES SpA
 Santiago, 21 de diciembre de 2021.- Con esta fecha se ha decretado lo que sigue:
 Núm. 834 exento.
 Vistos:
@@ -15,9 +15,9 @@ j) Los ingresos Subtel Nº 187.252, Nº 186.693, Nº 187.256 y Nº 186.762, todo
 k) Los ingresos Subtel Nº 249.556, Nº 249.557 y Nº 249.558, todos de fecha 05.10.2020, por los cuales VTR Comunicaciones SpA da respuesta a los primeros requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) de los Vistos.
 l) Los ingresos Subtel Nº 278.129 y Nº 278.164, ambos de fecha 06.11.2020 y Nº 283.766, de fecha 13.11.2020, por los cuales VTR Comunicaciones SpA, da respuesta a los segundos requerimientos aclaratorios formulados por Subtel a su Propuesta del literal j) y los ingresos Subtel del literal k), ambos de los Vistos, correspondientes a los "Set A" y "Set B", respectivamente.
 m) El oficio Ord. Nº 19.852/GFDT Nº 449, de fecha 18.12.2020, de la Subsecretaría, por el cual se comunica a VTR Comunicaciones SpA la adjudicación de su Propuesta de los literales j), k) y l) de los Vistos, para la Zona 1 del Concurso Público del literal g) de los Vistos.
-n) El decreto supremo Nº 133 de 2021, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión para la Zona 1 del Concurso Público del literal g) de los Vistos.
+n) El decreto supremo Nº 133 de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión para la Zona 1 del Concurso Público del literal g) de los Vistos.
 Considerando:
 a) Lo solicitado por la interesada mediante ingreso Subtel Nº 190.593 de 23.11.2021.
 b) Que la solicitud modifica elementos de la concesión no contemplados en el inciso quinto del artículo 14º, de la Ley, por lo que en la especie no son aplicables las normas de los artículos 15º y 16º de la misma, es decir, no requiere de publicación del extracto de la solicitud.
-c) El informe Técnico de fecha XX de diciembre de 2021, elaborado por el Departamento de Ingeniería de la Gerencia del Fondo de Telecomunicaciones, que da cuenta que la solicitud del Ingreso del considerando a) no presenta un detrimento al Proyecto Comprometido para la Zona 1, autorizado mediante decreto supremo del literal n) de los Vistos.
+c) El informe Técnico de fecha 7 de diciembre de 2021, elaborado por el Departamento de Ingeniería de la Gerencia del Fondo de Telecomunicaciones, que da cuenta que la solicitud del Ingreso del considerando a) no presenta un detrimento al Proyecto Comprometido para la Zona 1, autorizado mediante decreto supremo del literal n) de los Vistos.
 Decreto:
