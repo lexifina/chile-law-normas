@@ -1,0 +1,11 @@
+Modifícase la concesión de Servicio Público de Trasmisión de Datos, señalada en la letra n) de los vistos, otorgada a la empresa VTR Comunicaciones SpA, RUT N° 76.114.143-0, con domicilio en Av. Apoquindo N° 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Eliminar los siguientes tramos de fibra óptica, autorizados mediante el decreto supremo N°154 de 2021, del Ministerio de Transportes y Telecomunicaciones:
+2. Instalar, operar y explotar los siguientes tramos de fibra óptica, correspondientes a la red de transporte, según se indica a continuación:
+3. Eliminar los siguientes Nodos de fibra óptica, autorizados mediante el decreto supremo N°154 de 2021, del Ministerio de Transportes y Telecomunicaciones:
+4. Instalar, operar y explotar los siguientes Nodos de fibra óptica, correspondientes a la red de acceso, según se indica a continuación:
+5. Modificar la ubicación del NOC según se indica a continuación:
+Las demás características no contempladas en la presente modificación se mantendrán inalterables, de acuerdo al decreto supremo N° 154 de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+6. Las interconexiones a las redes públicas existentes serán a través de medios propios o de terceros debidamente autorizados.
+7. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+8. Las resoluciones exentas N° 1.069 y 1.164 de 2022 que autorizaron provisoriamente la modificación de la concesión, dictadas por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en sus solicitudes indicadas en la letra b) de los considerandos, se extinguirán al momento de la publicación del presente decreto en el Diario Oficial.
+9. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables
