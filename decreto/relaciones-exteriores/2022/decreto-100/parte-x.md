@@ -1,0 +1,3 @@
+1. Regularízase la prórroga de la contrata del Sr. Cristian Gonzalo Faúndes Sánchez (RUN N° 10.358.802-2), a contar del 1 de enero al 31 de diciembre de 2021, asimilado a 5ª Categoría Exterior, a fin de que prestara funciones como agregado en la Embajada de Chile en Perú.
+2. Por razones impostergables de buen servicio, la persona antes individualizada continuó sus funciones, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente al Subtítulo 21-02-001, del presupuesto corriente en moneda extranjera convertida en dólares del Ministerio de Relaciones Exteriores, del año presupuestario vigente.
