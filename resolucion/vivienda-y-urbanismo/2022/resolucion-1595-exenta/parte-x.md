@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta N°504 (V. y U.), de 2022 , en el siguiente sentido:
+a) Agrégase en el inciso segundo del Resuelvo 2., a continuación de su primer punto seguido y luego de la frase "al 3 de noviembre de 2022.", la siguiente frase "En el caso de la Región del Maule y de Los Ríos, los antecedentes podrán ser ingresados hasta el 30 de noviembre de 2022.".
+b) Modifícase el cuadro inserto en el Resuelvo 3 en el sentido de reemplazar las filas correspondientes a la Región del Maule y Región de Los Ríos por las siguientes:
+c) Sustitúyase la fila Áreas Verdes de la tabla inserta en el número iv, del numeral iii), de la letra a), del Resuelvo 7, referida al ÁMBITO: ÁREAS VERDES, INDICADOR: distancia máxima recorrible peatonalmente a través de un bien nacional de uso público existente o en ejecución, desde el punto más cercano del terreno la siguiente:
+2. Establécese que la resolución exenta N° 504 (V. y U.), de 2022, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
