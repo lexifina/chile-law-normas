@@ -1,6 +1,6 @@
 # Resolución 612 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: AUTORIZA A LA SEREMI DE VIVIENDA Y URBANISMO DE LA REGIÓN DE ARICA Y PARINACOTA, A REALIZAR LLAMADO REGIONAL EN CONDICIONES ESPECIALES, A TRAVÉS DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, REGULADO POR EL DS N° 27 (V. Y U.), DE 2016, CORRESPONDIENTE AL CAPÍTULO II, PROYECTOS PARA LA VIVIENDA, DESTINADO A LA ATENCIÓN DE VIVIENDAS EMPLAZADAS EN SUELO SALINO CORRESPONDIENTES AL POLÍGONO DE INTERVENCIÓN ETAPA PILOTO, PILOTO I Y PILOTO II DEL PLAN DE SUELO SALINO SECTOR SUR, DE LA COMUNA DE ARICA, COMO TAMBIÉN VIVIENDAS EMPLAZADAS EN EL POLÍGONO SECTOR NORTE DE LA COMUNA DE ARICA, REGIÓN DE ARICA Y PARINACOTA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1176312&idVersion=2022-05-19>
-- Date: 2022-05-19 (LeyChile (BCN), versión «Texto Original» vigente desde el 19 de mayo de 2022 (2022-05-19); publicada en el Diario Oficial el 19 de mayo de 2022, promulgada el 16 de mayo de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1176312&idVersion=2022-12-03>
+- Date: 2022-12-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de diciembre de 2022 (2022-12-03))
 - Text layer: html
 - Units: full text (no article headings found)
