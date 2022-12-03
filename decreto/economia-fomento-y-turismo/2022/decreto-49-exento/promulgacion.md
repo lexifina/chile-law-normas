@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese y publíquese.- Por orden del Presidente de la República, Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Jeanette Alejandra Jara Román, Ministra del Trabajo y Previsión Social.- Marcela Hernando Pérez, Ministra de Minería.- Silvia Díaz Acosta, Ministra de Ciencia, Tecnología, Conocimiento e Innovación.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Javiera Petersen Muga, Subsecretaria de Economía y Empresas de Menor Tamaño.
