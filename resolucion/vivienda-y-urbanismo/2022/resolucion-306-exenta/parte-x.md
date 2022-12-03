@@ -2,7 +2,9 @@
 2. Los plazos correspondientes a los procesos y fases de postulación y selección de este llamado serán los siguientes:
 a) Fechas Presentación Proyectos Condominios Emplazados en Suelo de Condición Salina
 SEGUNDA SELECCIÓN
+.
 b) Fechas Presentación Proyectos Condominios ubicados en la comuna de Iquique que no se encuentren Emplazados en Suelo de Condición Salina
+.
 La Seremi deberá publicar un extracto de las resoluciones en el Diario Oficial. En tanto, Serviu, mediante un aviso en al menos un periódico de circulación regional, pondrá en conocimiento de los postulantes el lugar y la fecha en que serán publicadas las nóminas de los proyectos y beneficiarios seleccionados.
 3. Podrán postular al presente llamado los Condominios que cumplan con la condición de ser objeto de atención del Programa, la cual será acreditada por la Seremi Minvu Tarapacá, en atención a los requisitos señalados en el artículo 89 del DS N°27, (V. y U.), de 2016.
 Adicionalmente, de acuerdo con las facultades establecidas en el artículo 24 del DS N°27 (V. y U.), de 2016, se solicitarán los antecedentes generales del conjunto habitacional y la copropiedad: el diagnóstico técnico constructivo, a fin de establecer los niveles de deterioro físico existentes en los bienes comunes y las características socio-comunitarias por medio de un Diagnóstico Socio-Jurídico que busca identificar la existencia de los órganos de la administración de la copropiedad y las características organizativas entre copropietarios y residentes, de acuerdo a los formatos proporcionados por el Minvu, los que deberán ser ingresados a través de los canales dispuestos por la Seremi y en el plazo indicado en el Resuelvo N°2.
