@@ -1,0 +1,1 @@
+Artículo transitorio: El presente decreto modificatorio entrará en vigencia 30 días después de su publicación en el Diario Oficial, fecha en la cual se entenderá derogada cualquier otra norma, resolución o disposición que fuere contraria o incompatible con las contenidas en este decreto supremo.
