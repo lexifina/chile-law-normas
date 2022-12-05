@@ -1,0 +1,3 @@
+1. Trasládase, a contar del 19 de diciembre de 2022, la Suboficina del Servicio de Registro Civil e Identificación Sector Bonilla, dentro de la Circunscripción de Antofagasta, a su nueva ubicación en Avenida Pedro Aguirre Cerda Nº 8251, comuna de Antofagasta, de la Provincia y Región del Antofagasta.
+2. Cámbiase el nombre de la Suboficina del Servicio de Registro Civil e Identificación de Sector Bonilla, según lo indica la Ley Orgánica del Servicio de Registro Civil e Identificación en su artículo 26 , a "Suboficina Norte Antofagasta", a contar del 19 de diciembre de 2022.
+3. Publíquese, una vez tramitada la presente resolución, en la Plataforma de Transparencia Activa del Servicio de Registro Civil e Identificación.
