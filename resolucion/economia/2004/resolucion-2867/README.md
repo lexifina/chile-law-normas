@@ -1,6 +1,6 @@
 # Resolución 2867 de 2004, Ministerio de Economía, publicado el 27 de octubre de 2004
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=231809&idVersion=2004-10-27>
-- Date: 2004-10-27 (LeyChile (BCN), versión «Texto Original» vigente desde el 27 de octubre de 2004 (2004-10-27); publicada en el Diario Oficial el 27 de octubre de 2004, promulgada el 14 de octubre de 2004)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=231809&idVersion=2022-12-05>
+- Date: 2022-12-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de diciembre de 2022 (2022-12-05))
 - Text layer: html
 - Units: full text (no article headings found)
