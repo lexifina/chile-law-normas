@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA DEL DELEGADO PRESIDENCIAL REGIONAL QUE INDICA
+Núm. 286.- Santiago, 30 de septiembre de 2022.
+Visto:
+Lo dispuesto en los artículos 32 Nº 7, 115 bis, y en la disposición vigésima octava transitoria de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; en el decreto con fuerza de ley Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto con fuerza de ley Nº 60, del año 1990, del Ministerio del Interior, que adecúa plantas y escalafones del Servicio de Gobierno Interior; en la resolución Nº 6, del año 2019, de la Contraloría General de la República; el decreto 86, de 2022, del Ministerio del Interior y Seguridad Pública; y teniendo en consideración la renuncia voluntaria presentada por don Raúl Alfredo Allard Soto a su cargo de Delegado Presidencial Regional de la Araucanía.
+Decreto:
