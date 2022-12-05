@@ -1,0 +1,3 @@
+1. Desígnase, a contar del 25 de julio de 2022, a la Sra. Jeannette Schiess Von Wolfersdorff, cédula nacional de identidad N° 21.217.935-3, como Consejera del Consejo Fiscal Autónomo, por un período de cinco años.
+2. Determínase que, por razones impostergables de buen servicio, la persona designada asumirá sus funciones a contar desde la fecha señalada precedentemente, sin esperar la total tramitación del presente acto administrativo.
+3. Impútese el gasto que irrogue el presente decreto supremo al Presupuesto de la Secretaría y Administración General del Ministerio de Hacienda, subtítulo 24, ítem 03, Asignación 003, Partida 08, Capítulo 01, Programa 01.
