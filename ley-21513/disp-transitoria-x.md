@@ -1,0 +1,1 @@
+Disposición transitoria.- El mayor gasto fiscal que signifique la aplicación de esta ley durante su vigencia se financiará con cargo a los recursos establecidos en el presupuesto del Ministerio de Salud y, en lo que faltare, con cargo a la Partida Presupuestaria del Tesoro Público.".
