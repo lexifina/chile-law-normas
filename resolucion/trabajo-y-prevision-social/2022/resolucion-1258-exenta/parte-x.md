@@ -1,0 +1,3 @@
+1) Individualízase los cargos que quedan vacantes en las plantas de Profesionales, de Fiscalizadores, de Técnicos, de Administrativos y de Auxiliares de la Dirección del Trabajo de conformidad a lo siguiente:
+2) Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el artículo 48 de la ley Nº 19.880 que Establece Bases de los Procedimientos Administrativos que Rigen los Actos de los Órganos de la Administración del Estado.
+3) Comuníquese la presente resolución exenta a través de los sitios web institucionales y/o de otros medios de difusión del Servicio.
