@@ -1,2 +1,0 @@
-Artículo 15°.- El reintegro de los préstamos señalados en el artículo 13, deberá hacerse en cuotas mensuales iguales y sucesivas.
-La tasa de interés que devengarán estos préstamos, será determinada anualmente por el Consejo Administrativo y consistirá en un porcentaje del interés corriente para operaciones reajustables, fijado por la Superintendencia de Bancos e Instituciones Financieras, vigente al primero del mes en que se otorga el préstamo.
