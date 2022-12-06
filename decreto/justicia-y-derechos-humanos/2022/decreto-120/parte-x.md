@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de octubre de 2022, la renuncia no voluntaria presentada por María Rosario Martínez Marín, RUN N° 15.637.835-6, como Directora Nacional del Servicio Nacional de Menores, Directivo Superior, grado 2° de la EUS de ese Servicio.
