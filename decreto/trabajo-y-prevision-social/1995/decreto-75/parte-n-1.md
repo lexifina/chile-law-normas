@@ -1,1 +1,0 @@
-1. Derógase el Reglamento del Servicio de Bienesar de la Universidad de La Serena, aprobado por el D.S. N° 43, de 1993, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

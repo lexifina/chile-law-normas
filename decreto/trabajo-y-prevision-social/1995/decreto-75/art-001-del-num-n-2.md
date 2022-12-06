@@ -1,2 +1,0 @@
-Artículo 1°.- El Servicio de Bienestar de la Universidad de La Serena, en adelante ''el Servicio'', tiene por objeto contribuir al bienestar del afiliado y sus causantes de asignación familiar, cooperando a su adaptación al medio y a la elevación de sus condiciones de vida.
-El referido Servicio se regirá por el artículo 134 de la Ley N° 11.764, la Ley N° 17.538, el artículo 24 de la Ley N° 16.395, el D.S. N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante ''El Reglamento General'' y por el presente Reglamento.
