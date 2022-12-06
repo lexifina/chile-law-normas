@@ -1,0 +1,1 @@
+Determínase de conformidad a lo dispuesto en el artículo 2º , incisos séptimo y noveno, de la ley Nº 20.765 , que el número de semanas para calcular el precio de paridad de importación para el petróleo diésel será de una semana, para los precios que se establezcan al menos durante las próximas cuatro semanas, a partir del día jueves 8 de diciembre 2022.
