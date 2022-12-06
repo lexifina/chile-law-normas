@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del día 1 de diciembre de 2022, la renuncia voluntaria presentada por don Gabriel Ramón Zamora Salinas, RUN Nº 5.576.241-4, al cargo de Director Nacional del Servicio Médico Legal, grado 2° de la Escala Única de Sueldos de ese Servicio.
+2º.- Déjase constancia que la persona individualizada precedentemente se encuentra siendo investigada en sumario administrativo ordenado incoar con anterioridad a su fecha de renuncia.
