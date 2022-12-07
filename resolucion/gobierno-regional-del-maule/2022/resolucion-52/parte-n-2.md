@@ -1,0 +1,1 @@
+2. Promúlgase el Plan Regulador Comunal de Molina, aprobado por el Consejo Regional del Maule en su Sesión Ordinaria N° 777 de fecha 22 de febrero de 2022, según se ha hecho constar en el número 68 de los Vistos de la presente resolución;

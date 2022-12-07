@@ -1,0 +1,1 @@
+1. No habiendo alcanzado su total tramitación, déjanse sin efecto las resoluciones afectas N° UGD 135 de 26 de julio de 2013 y N° 33 de 5 de mayo de 2017, ambas del Gobierno Regional del Maule, que promulgaban, respectivamente, el Plan Regulador Comunal de Molina;
