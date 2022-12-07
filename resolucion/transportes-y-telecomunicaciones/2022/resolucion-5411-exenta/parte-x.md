@@ -1,0 +1,8 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por la Ruta 68 (Santiago - Valparaíso), desde enlace Vespucio (km. 6,200), comuna de Pudahuel, hasta límite regional, sector Túnel Zapata km. 56,250, boca poniente, comuna de Curacaví, en los días y horarios que se indican a continuación:
+a) Miércoles 7 de diciembre de 2022, desde las 18:30 hrs. y hasta las 24:00 hrs., en ambos sentidos de tránsito.
+b) Jueves 8 de diciembre de 2022, desde las 00:00 hrs. y hasta las 08:00 hrs., en ambos sentidos de tránsito.
+2.- Estarán exceptuados de la prohibición antes señalada, los siguientes vehículos:
+a) Los pertenecientes a residentes de aquellos lugares ubicados en las inmediaciones de la Ruta 68, siempre que la única alternativa de circulación sea esta vía, en cuyo caso Carabineros de Chile dispondrá las medidas que aseguren su normal desplazamiento.
+b) Buses de servicios de transporte público urbano de pasajeros (Red Metropolitana de Movilidad) en cuyo trazado se contemple el ingreso a algún tramo de la Ruta 68.
+c) Buses de transporte público rural que se encuentren inscritos y vigentes en el Registro Nacional de Servicios de Transporte de Pasajeros, en cuyos itinerarios o trazados autorizados se incluya la Ruta 68.
+3.- Carabineros de Chile dispondrá de las medidas y desvíos necesarios que aseguren el buen desplazamiento de peatones y vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución. También podrá disponer la ampliación o disminución de los horarios y tramos de corte de tránsito señalados, en caso de que la situación vial del momento así lo a merite.
