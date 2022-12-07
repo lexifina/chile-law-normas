@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 28 de agosto de 2022, a don Benito Eliot Umaña Hermosilla, cédula de identidad Nº 10.626.149-0, como Rector de la Universidad del Bío-Bío, grado 1A, por un período legal de cuatro (4) años.
