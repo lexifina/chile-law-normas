@@ -1,0 +1,9 @@
+1. Apruébase el "Instructivo Técnico para el diagnóstico de Leucosis Enzoótica Bovina mediante las pruebas de ELISA e IDAG", código D-ATR-AAT-60, versión 01, y los siguientes documentos anexos y formularios relacionados, todos los cuales forman parte integrante de la presente resolución:
+1.1 Documento anexo "Requisitos para un laboratorio autorizado para ELISA y/o IDAG LEB: Laboratorio de Nivel de Bioseguridad 2", código D-ATR-AAT-068, versión 01.
+1.2. Formulario "Kit comerciales a utilizar para el Diagnóstico de LEB", código F-ATR-AAT-264, versión 01.
+1.3. Formulario "Formato informe trimestral Diagnóstico de LEB", código F-ATR-AAT-265, versión 01.
+1.4. Formulario "Declaración jurada simple para la autorización (personas naturales y jurídicas)", código F-ATR-AAT-312, versión 02.
+1.5. Formulario "Autorización para la publicación de datos de terceros autorizados por el SAG", código F-ATR-AAT-314, versión 04.
+2. El Instructivo Técnico, el documento anexo y los formularios relacionados aprobados por la presente resolución entrarán en vigencia a contar de la publicación de esta resolución en el Diario Oficial.
+3. La presente resolución, el Instructivo Técnico, el documento anexo y formularios relacionados que esta norma aprueba, estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la ley N° 20.285 sobre acceso a la Información Pública.
+4. Se instruye a la División de Protección Pecuaria, al Departamento Red SAG de Laboratorios y al Departamento de Transacciones Comerciales y Autorización de Terceros de este Servicio para que realicen de manera coordinada las acciones tendientes a la implementación y difusión de estos documentos, de acuerdo a sus respectivas funciones y competencias.
