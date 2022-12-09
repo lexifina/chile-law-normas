@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Coquimbo.
+Orden de subrogación Nº 1, Cristian Rodrigo Pinochet Arriagada, RUN Nº 12.525.420-9, a contar del 2 de diciembre de 2022, quien se desempeña como Profesional grado 8º de la planta de Profesionales en Servicio de Tesorerías.
+Cargo de Director Regional Tesorero, grado 6º, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Coquimbo.
+Orden de subrogación Nº 2, Rubén Jorge Sacre Barlaro, RUN Nº 7.737.777-8, a contar del 2 de diciembre de 2022, quien se desempeña como Profesional grado 8º de la planta de Profesionales en Servicio de Tesorerías.
