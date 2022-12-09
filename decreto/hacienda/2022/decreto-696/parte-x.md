@@ -1,0 +1,3 @@
+1. Nómbrase a doña Carolina Alejandra Rivera Tobar, RUT Nº 13.756.259-6, como juez integrante del Tribunal de Contratación Pública, en calidad de suplente, en conformidad a lo establecido en el artículo 22 de la ley Nº 19.886.
+2. Determínase que, por razones de buen servicio, la señora Rivera Tobar asumirá sus funciones a contar de la fecha de la total tramitación del presente acto administrativo y por el plazo de cinco años.
+3. Impútese el gasto correspondiente a la Partida 08, Capítulo 07, Programa 01, Subtítulo 24, Ítem 03, Asignación 032 "Tribunal de Compras Públicas", de la Dirección de Compras y Contratación Pública.
