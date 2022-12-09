@@ -1,0 +1,7 @@
+I. Establézcase que, en el caso de ausencia o impedimento de la Secretaria/o Regional Ministerial de Bienes Nacionales de la Región de Arica y Parinacota, grado 4° de la Escala Única de Remuneraciones de la Planta de Directivos, será subrogada/o en el siguiente orden:
+1) Secretario/a Regional Ministerial del Trabajo y Previsión Social de la Región de Arica y Parinacota.
+2) Secretario/a Regional Ministerial de Energía de la Región de Arica y Parinacota.
+3) Secretario/a Regional del Medio Ambiente de la Región de Arica y Parinacota, y
+4) Doña Cecilia Javiera del Sagrado Corazón Romo Silva, cédula nacional de identidad N° 17.596.931-4, funcionaria a contrata, asimilada al grado 9° de la planta profesional de la EUS, quien se desempeña como Encargada de la Unidad Jurídica de la Secretaría Regional Ministerial de Bienes Nacionales de la Región de Arica y Parinacota.
+II. Por razones impostergables de buen servicio, los funcionarios/as que ocupan los cargos señalados en el número I precedente, según el orden de prelación establecido, asumirán de inmediato sus funciones sin esperar total tramitación del presente decreto, en caso de producirse algún impedimento por cualquier motivo, para que la Secretaria/o Regional Ministerial titular desempeñe su cargo.
+III. Una vez tramitado el presente acto administrativo, se procederá a dejar sin efecto el decreto exento RA N° 324/185/2022, de fecha 20 de junio de 2022, del Ministerio de Bienes Nacionales, en el Sistema de Información del Personal de la Administración de la Contraloría General de la República ("Siaper").
