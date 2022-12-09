@@ -1,0 +1,3 @@
+1. Acéptese, a contar del 1 de octubre de 2022, la renuncia voluntaria presentada por don Joaquín Rolando Henríquez Alvear, cédula nacional de identidad número 18.147.913-2, Directivo de Exclusiva Confianza, Planta, Grado 5º EUS, con residencia en Temuco, al cargo de Secretario Regional Ministerial del Medio Ambiente de la Región de la Araucanía.
+2. Establézcase que, don Joaquín Rolando Henríquez Alvear no se encuentra sometido a procedimientos disciplinarios en tramitación, y no presenta deudas con el Servicio.
+3. Establézcase que, por razones impostergables de buen servicio, la presente renuncia se hará efectiva a contar del 1 de octubre de 2022, sin esperar la total tramitación del presente acto.
