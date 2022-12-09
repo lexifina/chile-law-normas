@@ -1,0 +1,2 @@
+Anótese, notifíquese, publíquese en el Diario Oficial y archívese.- Por orden del Presidente de la República, Javiera Toro Cáceres, Ministra de Bienes Nacionales.- Jeannette Jara Román, Ministra del Trabajo y Previsión Social.- Diego Pardow Lorenzo, Ministro de Energía.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud., Marilén Cabrera Olmos, Subsecretaria de Bienes Nacionales.
