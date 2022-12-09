@@ -1,0 +1,1 @@
+Delégase al Ministro o Ministra de Bienes Nacionales la facultad de suscribir bajo la fórmula "Por orden del Presidente de la República" los decretos expropiatorios, además de los convenios y actos del procedimiento expropiatorio del decreto ley Nº 2.186 , en virtud de la declaración de utilidad pública dispuesta en el artículo 29 de la ley Nº 21.027 .
