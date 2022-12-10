@@ -1,6 +1,0 @@
-1°.- Establécese el siguiente orden de subrogación para el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Valparaíso, en caso de ausencia o impedimento del titular, a contar del 1 de marzo de 2021:
-. 1er subrogante: Quien sirva en calidad de titular, el cargo de Secretario/a Regional Ministerial de la Mujer y la Equidad de Género, Región de Valparaíso, de la Planta de Directivos, grado 4º de la E.U.S.
-. 2do subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio de Registro Civil e Identificación de la Región de Valparaíso, de la Planta de Directivos, grado 4º de la E.U.S.
-. 3er subrogante: Quien sirva en calidad de titular, el cargo de Defensor/a Regional de la Defensoría Penal Pública, Región de Valparaíso, de la Planta de Directivos, grado 3º de la E.U.S.
-Por razones impostergables de buen servicio, el orden de subrogación que se establece en este numeral regirá a contar del 1 de marzo de 2021, sin esperar la total tramitación del presente acto.
-2°.- Déjase sin efecto el decreto exento Nº 1.820, de 2017 , de esta Cartera de Estado, que designa subrogantes en el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Valparaíso.
