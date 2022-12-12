@@ -1,0 +1,6 @@
+1º Determínase que el período de postulación para el otorgamiento del subsidio a que se refiere el artículo primero transitorio de la ley Nº 20.696 para el proceso 2022-2023, será entre el 12 de diciembre del año 2022 y el 28 de febrero del año 2023.
+2º Determínase que las postulaciones serán de manera digital en el sitio web de la Tesorería General de la República, mediante el uso de la Ventanilla Virtual de Trámites desplegada en www.tgr.cl.
+3º Determínase, para los efectos previstos en el Nº 1, del artículo 3º del decreto supremo Nº 1 de 2010, del Ministerio de Transportes y Telecomunicaciones , suscrito en conjunto con el Ministerio de Hacienda, que el conjunto de zonas o ciudades que cuentan con información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+4º Determínase, para los efectos previstos en el artículo primero transitorio de la ley Nº 20.696, que los montos diferenciados de subsidio a entregar por vehículo para el proceso de entrega 2022-2023, según zona de prestación de servicios e información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+5º Publíquese la presente resolución en el Diario Oficial.
+6º Infórmese la presente resolución, mediante publicación en el sitio electrónico del Ministerio de Transportes y Telecomunicaciones www.mtt.gob.cl y sitios electrónicos relacionados.
