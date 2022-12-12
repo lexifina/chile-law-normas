@@ -1,0 +1,8 @@
+1. Fíjese de manera temporal, a contar del 5 de diciembre de 2022 y hasta el 30 de diciembre de 2022, el monto máximo de préstamos para el rubro alhajas, según se indica a continuación:
+RUBRO MONTO MÁXIMO PRÉSTAMO
+ALHAJAS $750.000
+2. Establécese, que será responsabilidad de los Administradores de las Unidades de Crédito la difusión de lo resuelto en el numeral precedente entre el personal a su cargo, como así también será responsabilidad del Subdepartamento de Informática y del Departamento de Crédito realizar, en la fecha indicada en el numeral precedente, los ajustes que correspondan al Sistema OCP para la adecuada aplicación de las instrucciones impartidos en el presente documento.
+3. Déjese establecido que una vez finalizado el periodo indicado en el considerando 1 del presente documento y hasta que el Director General de Dicrep lo disponga, rige el monto máximo de préstamos para el rubro alhajas establecido en la resolución exenta Nº 41 de 2021 .
+4. Difúndase por parte de la Oficina de Comunicaciones y los Administradores de las Unidades de Crédito del país, en todo el territorio de la República, el contenido del presente acto administrativo, a través de los medios de prensa escrito, radial o audiovisual. Así también, en todas las Unidades de Crédito confecciónense avisos destacados informando sobre el nuevo monto máximo de crédito para el rubro alhaja.
+5. Publíquese en el Diario Oficial de conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 sobre procedimientos administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
+6. Déjase sin efecto toda disposición contraria a la presente resolución.
