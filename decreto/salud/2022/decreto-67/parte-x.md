@@ -1,0 +1,1 @@
+1° Acéptase, a contar del día 1 de agosto de 2022, la renuncia voluntaria presentada por don José David Llambias Gallardo, RUT N° 8.711.485-6, Secretario Regional Ministerial de Salud de la Región de Los Ríos, funcionario titular, grado 2 de la EUS.
