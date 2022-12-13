@@ -1,0 +1,9 @@
+COMPLEMENTA PROGRAMA DE EXPROPIACIÓN DE LOS INMUEBLES NECESARIOS PARA EJECUTAR EL PROYECTO "MEJORAMIENTO AV. GABRIELA MISTRAL, ENTRE AV. ANDES Y PABLO NERUDA, TEMUCO" DE LA COMUNA DE TEMUCO, REGIÓN DE LA ARAUCANÍA, APROBADO MEDIANTE DECRETO Nº 31 EXENTO (V. Y U.), DE 2022
+Santiago, 7 de diciembre de 2022.- Hoy se decretó lo que sigue:
+Núm. 73 exento.
+Visto:
+El artículo 51 de la Ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.) de 1983; el decreto exento Nº 17 (V. y U.) de 2019; el decreto exento Nº 31 (V. y U.) de 2022; el Informe Técnico DDUI Nº 99/2022 del 3 de noviembre de 2022 del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial de Vivienda y Urbanismo de la Región de la Araucanía; el oficio ordinario Nº 3.536 de 2022 del Director (S) del Serviu de la Región de la Araucanía; el oficio ordinario Nº 2.142 de 2022, del Jefe de la División Técnica de Estudio y Fomento Habitacional, y
+Considerando:
+1. Que, mediante el decreto exento Nº 31 (V. y U.) del 3 de agosto de 2022, fue aprobado el programa de expropiaciones en la Región de la Araucanía, para la adquisición de los inmuebles destinados a la ejecución del proyecto "Mejoramiento Av. Gabriela Mistral, entre Av. Andes y Pablo Neruda, Temuco", en la comuna de Temuco, identificando 8 lotes a expropiar, por una superficie total aproximada de 6.648,68 m².
+2. Que, según en el oficio Nº 2.142, del 24 de noviembre 2022, del Jefe de la División Técnica de Estudio y Fomento Habitacional, y lo señalado en el Informe Técnico DDUI Nº 99/2022, del 3 de noviembre de 2022, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial de Vivienda y Urbanismo de la Región de la Araucanía, se requiere aumentar la superficie de expropiación del terreno consignado como Lote 6, en el decreto citado en el Considerando anterior, en 2.223,68 m², por lo que
+Decreto:
