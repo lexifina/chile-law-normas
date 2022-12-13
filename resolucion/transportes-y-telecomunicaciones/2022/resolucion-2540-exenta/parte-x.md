@@ -1,4 +1,0 @@
-1. Derógase la resolución exenta Nº 12, de 1992 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso.
-2. Prohíbese, en la Ruta 57, entre el Km 63 y el Km 81, incluido el Túnel Chacabuco, la circulación de vehículos de carga que transporten explosivos. Esta prohibición regirá también para los vehículos-estanques de transporte de los productos antes señalados, aunque transiten vacíos.
-3. Debido a la premura y gravedad que motivan su emisión, la presente resolución regirá desde su dictación, sin perjuicio de su posterior publicación en el Diario Oficial.
-4. Comuníquese a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana para efectos de efectuar las gestiones pertinentes para hacer efectiva la autorización descrita en el resuelvo Nº 1 de la presente resolución.
