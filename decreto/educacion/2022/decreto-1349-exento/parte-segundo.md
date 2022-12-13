@@ -1,0 +1,1 @@
+Segundo: Déjase sin efecto el decreto exento Nº 487, de 10 de junio de 2022, del Ministerio de Educación , que estableció nuevo orden de subrogación para el cargo de Subsecretaria(o) de Educación Parvularia y dejó sin efecto decreto exento Nº 321, de 2021, de este Ministerio.
