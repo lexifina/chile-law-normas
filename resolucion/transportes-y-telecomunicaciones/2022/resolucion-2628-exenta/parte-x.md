@@ -1,0 +1,3 @@
+1. Prohíbase, en la Ruta 57, entre el km 63 y el km 81, incluido el Túnel Chacabuco, la circulación de vehículos de carga que transporten cualquiera de las siguientes sustancias peligrosas: gasolina, petróleo diésel, kerosene, gas licuado de petróleo, explosivos y sustancias corrosivas. Esta prohibición regirá también para los vehículos-estanques de transporte de los productos antes señalados aun cuando transiten vacíos.
+2. Déjese sin efecto la resolución exenta Nº 2.540, de 25 de noviembre de 2022 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso.
+3. Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su dictación.
