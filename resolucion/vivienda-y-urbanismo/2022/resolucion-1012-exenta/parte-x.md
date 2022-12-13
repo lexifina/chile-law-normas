@@ -1,0 +1,2 @@
+1) Selecciónase las propuestas de nuevos barrios a intervenir a contar del año 2022, por el Programa de Recuperación de Barrios, en la Región del Biobío, en la modalidad de línea concursable, a los siguientes barrios:
+2) Selecciónase los siguientes barrios a intervenir a contar del año 2022, por el Programa de Recuperación de Barrios, en la Región del Biobío, en la modalidad Barrios de Interés Regional:
