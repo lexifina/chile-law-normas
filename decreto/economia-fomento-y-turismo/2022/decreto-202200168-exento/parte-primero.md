@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Provincia de los Glaciares" al territorio conformado por parte de las comunas de Tortel, Cochrane y O'Higgins, de la Región de Aysén, cuyos polígonos son los siguientes:
