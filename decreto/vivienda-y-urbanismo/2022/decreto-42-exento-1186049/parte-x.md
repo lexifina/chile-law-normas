@@ -1,0 +1,5 @@
+Establécese el siguiente orden de subrogación:
+Cargo de Director, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Servicio de Vivienda y Urbanización Región del Libertador General Bernardo O'Higgins, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región del Libertador General Bernardo O'Higgins.
+Orden de subrogación N° 1, Daniela Soledad Soto Villalón, RUN N° 13.058.691-0, a contar del 1 de mayo de 2022, quien se desempeña como Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
+Cargo de Director Servicio Vivienda y Urbanismo, grado 4° de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director Serviu O'Higgins, de Subsecretaría de Vivienda y Urbanismo, Servicio de Vivienda y Urbanización Región del Libertador General Bernardo O'Higgins.
+Orden de subrogación N° 2, Guillermina Adriana Vergara Herrera, RUN N° 15.916.784-4, a contar del 1 de mayo de 2022, quien se desempeña coma Jefe de Departamento grado 5° de la planta de Directivos en Subsecretaría de Vivienda y Urbanismo.
