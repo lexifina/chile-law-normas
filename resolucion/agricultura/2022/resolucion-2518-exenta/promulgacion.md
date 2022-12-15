@@ -1,0 +1,1 @@
+Firmó: Rebeca Castillo Granadino, Directora Regional (S) SAG Región Metropolitana, el documento íntegro del presente extracto se encuentra disponible en todas las oficinas del Servicio Agrícola y Ganadero a lo largo del país.
