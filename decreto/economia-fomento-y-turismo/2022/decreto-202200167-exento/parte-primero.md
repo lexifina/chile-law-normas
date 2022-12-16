@@ -1,0 +1,1 @@
+Artículo primero: Declárase la prórroga de la Zona de Interés Turístico "Casablanca" al territorio conformado por parte de la comuna de Casablanca, de la Región de Valparaíso, cuyos polígonos son los siguientes:
