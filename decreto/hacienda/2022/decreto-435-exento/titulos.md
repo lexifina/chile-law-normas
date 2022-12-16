@@ -1,0 +1,7 @@
+Artículo primero: Apruébase el "Reglamento de Administración del Fondo de Garantía para Pequeños y Medianos Empresarios, aplicable a Fogape Chile Apoya", el cual tendrá el siguiente tenor:
+TÍTULO PRELIMINAR
+TÍTULO I BENEFICIARIOS
+TÍTULO II PROCEDIMIENTO DE LICITACIÓN O ASIGNACIÓN Y UTILIZACIÓN DE LA GARANTÍA CHILE APOYA
+TÍTULO III FINANCIAMIENTOS GARANTIZADOS POR EL FONDO
+TÍTULO IV DEDUCIBLES, COMISIONES Y GASTOS DE OPERACIÓN
+TÍTULO V OTRAS DISPOSICIONES
