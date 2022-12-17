@@ -1,0 +1,3 @@
+Artículo tercero: La verificación de conformidad de estos dispositivos deberá efectuarse según la siguiente norma:
+NCh-ISO 16142/2:2021 Dispositivos médicos - Principios esenciales de seguridad y desempeño reconocidos - Parte 2: Principios esenciales generales y principios esenciales específicos adicionales para todos los dispositivos médicos DIV y orientación para la selección de normas.
+De forma adicional, los dispositivos señalados en los literales A y B del artículo primero (Ensayos instrumentales para determinación de anticuerpos anti VIH y ensayos visuales / rápidos para determinación de anticuerpos anti VIH), deberán ser sometidos a una evaluación del Instituto de Salud Pública, referida al desempeño de los productos en cuanto a sensibilidad y especificidad.
