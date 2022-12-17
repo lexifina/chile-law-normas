@@ -1,0 +1,1 @@
+Cuarto: Fíjase como medio de comunicación y notificación de los actos que se dicten en el presente procedimiento, de don Sebastián Rodoni Palma, en su calidad de solicitante, el correo electrónico srodoni@gmail.com, para dar cumplimiento a lo dispuesto en la letra a) del artículo 30, en relación al artículo 46 de la LBPA.
