@@ -1,0 +1,3 @@
+1. Prorrógase por un plazo de 9 (nueve) meses la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones en un sector de Punta de Tralca a contar del plazo de expiración de la postergación de permisos vigente, originalmente dispuesta por decreto alcaldicio Nº 3068 de fecha 13.09.2022, de la I. Municipalidad de El Quisco , publicado en el Diario Oficial de 22.09.2022.
+La medida de postergación de permisos cuyo plazo de vigencia se prorroga, afectará el perímetro comprendido dentro de los siguientes Polígonos.
+2. La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
