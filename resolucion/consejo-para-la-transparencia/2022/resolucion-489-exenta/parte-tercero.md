@@ -1,0 +1,1 @@
+Artículo tercero: Notifíquese electrónicamente la presente resolución, mediante copia digital, a los directores del Consejo para la Transparencia, al Coordinador de Datos y Seguridad de la Información, a la Coordinación de Oficina de Partes y al Jefe de la Unidad de Normativa y Regulación.
