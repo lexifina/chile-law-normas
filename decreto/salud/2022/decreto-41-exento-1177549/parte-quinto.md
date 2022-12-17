@@ -1,0 +1,1 @@
+Artículo quinto: La verificación de conformidad se efectuará conforme al Título IV del decreto N° 825, de 1998, del Ministerio de Salud, mediante la revisión de documentos, los cuales podrán incorporar antecedentes y procesos de verificación de origen extranjero.
