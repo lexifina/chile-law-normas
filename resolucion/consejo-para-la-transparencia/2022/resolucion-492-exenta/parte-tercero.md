@@ -1,0 +1,1 @@
+Tercero: Publíquese la presente resolución exenta en el Diario Oficial y en el sitio electrónico del Consejo para la Transparencia, www.consejoparalatransparencia.cl, en el apartado "actos y resoluciones con efectos sobre terceros".

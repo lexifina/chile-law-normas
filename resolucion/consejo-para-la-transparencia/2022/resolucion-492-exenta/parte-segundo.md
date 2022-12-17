@@ -1,0 +1,1 @@
+Segundo: Déjese sin efecto la resolución exenta N°283, de fecha 3 de mayo de 2019 , del Consejo, que delegó en la Coordinadora de Transparencia de la Unidad de Fiscalía y en la Fiscal, la facultad de firmar "Por orden del Director General del Consejo para la Transparencia" los documentos que se indican y deja sin efecto la resolución exenta N°292, de 30 de mayo de 2014.
