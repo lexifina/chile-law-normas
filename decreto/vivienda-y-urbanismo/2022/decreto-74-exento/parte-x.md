@@ -1,0 +1,2 @@
+1º.- Compleméntase el programa de expropiación para la adquisición de los inmuebles destinados al proyecto "Mejoramiento Avenida Huambalí, Chillán", de la Región de Ñuble, aprobado mediante decreto exento Nº 57 (V. y U.), de 2 de diciembre de 2019 , en el sentido de adicionar el siguiente inmueble a expropiar:
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Diguillín, si lo hubiera.
