@@ -1,0 +1,12 @@
+MODIFICA LAS RESOLUCIONES EXENTAS Nº 1.312 Y Nº 1.442, AMBAS DE VIVIENDA Y URBANISMO DE 2022, QUE EFECTÚAN LLAMADOS A POSTULACIÓN EN LA MODALIDAD DE CONSTRUCCIÓN DE VIVIENDA NUEVA, Y DE MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y DE MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, RESPECTIVAMENTE, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, EN EL SENTIDO QUE INDICA
+Santiago, 14 de diciembre de 2022.- Hoy se resolvió lo que sigue:
+Núm. 1.716 exenta.
+Visto:
+a) El DS Nº 10 (V. y U.), de 2015, y sus modificaciones, que reglamenta el Programa Habitabilidad Rural.
+b) La resolución exenta Nº 1.312 (V. y U.) de fecha 5 de octubre de 2022, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Título II en la Modalidad de Construcción de Vivienda Nueva, con proyecto desarrollado, del Programa de Habitabilidad Rural, regulado por el DS Nº 10 (V. y U.) de 2015 y sus modificaciones, a las regiones que indica, en la alternativa de postulación individual o colectiva.
+c) La resolución exenta Nº 1.442 (V. y U.) de fecha 26 de octubre de 2022, que llama a proceso de selección en condiciones especiales para el otorgamiento de subsidios habitacionales del Título II en las Modalidades de Mejoramiento y Ampliación de Viviendas Existentes y de Mejoramiento del Entorno y Equipamiento Comunitario con proyecto desarrollado, del Programa de Habitabilidad Rural, regulado por el DS Nº 10 (V. y U.) de 2015 y sus modificaciones, a todas las regiones del país, en la alternativa de postulación individual o colectiva.
+Considerando:
+1. Que ha existido un aumento considerable en la participación de familias en el Llamado a postulación, lo cual ha afectado directamente a los plazos definidos en los cronogramas de los equipos SERVIU, por lo que es necesario flexibilizar la programación de los procesos de selección, conforme la realidad de cada región.
+2. Que, en el marco del Plan de Emergencia Habitacional, es necesario efectuar ajustes a algunos requisitos de postulación, atendiendo a la necesidad de facilitar el acceso a soluciones habitacionales, en especial de familias que residen en comunas en que el MINVU no ha otorgado subsidios del Programa de Habitabilidad Rural.
+3. Los correos electrónicos de fecha 28 de noviembre y 12 de diciembre 2022, de los Jefes de la División de Política Habitacional y de la División Jurídica, respectivamente, que dan cuenta de su conformidad con el tenor del presente acto administrativo, dicto la siguiente
+Resolución:
