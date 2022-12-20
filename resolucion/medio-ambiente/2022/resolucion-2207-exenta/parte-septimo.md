@@ -1,0 +1,1 @@
+Artículo séptimo. Transparencia activa. La Superintendencia del Medio Ambiente publicará un listado de los fabricantes o sus representantes legales en Chile, distribuidores o importadores, de maquinaria móvil y grupos electrógenos que han cumplido con los deberes de registro y declaración.
