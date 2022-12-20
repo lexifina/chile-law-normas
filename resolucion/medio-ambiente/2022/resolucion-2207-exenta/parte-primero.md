@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Las presentes instrucciones generales se establecen para los fabricantes o sus representantes legales en Chile, distribuidores o importadores, de maquinaria móvil fuera de ruta y grupos electrógenos.
