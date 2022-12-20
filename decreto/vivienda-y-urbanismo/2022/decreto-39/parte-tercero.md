@@ -1,0 +1,1 @@
+Artículo tercero: Fíjase "Zona de Remodelación Sector Maestranza San Eugenio 2, comuna Estación Central", propuesta por la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo, en virtud de la facultad dispuesta por el Artículo 72°, inciso 2° de la Ley General de Urbanismo y Construcciones.
