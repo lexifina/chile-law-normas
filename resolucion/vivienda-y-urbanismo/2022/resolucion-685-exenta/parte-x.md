@@ -15,7 +15,7 @@ Los proyectos de reparación deberán contar con un Diagnóstico Técnico Constr
 Para estas obras podrán destinar una parte menor del monto presupuestado del proyecto evaluado para Obras de Instalaciones. Lo anterior, deberá ser debidamente justificado en el Diagnostico Técnico Constructivo.
 2.3. Incremento de Regularización: Aplicará de acuerdo a lo dispuesto en el artículo 78 del DS N° 27 (V. y U.), de 2016.
 3. Fechas del llamado.
-El Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Tarapacá seleccionará los postulantes y los respectivos proyectos según fechas de selección indicadas a continuación y a partir de la fecha de publicación del Llamado que se autoriza por la presente resolución y hasta el día 30 de noviembre del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para la Región.
+El Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Tarapacá seleccionará los postulantes y los respectivos proyectos según fechas de selección indicadas a continuación y a partir de la fecha de publicación del Llamado que se autoriza por la presente resolución y hasta el día 30 de diciembre del presente año, ambas fechas inclusive, o hasta que se agoten los recursos disponibles para la Región.
 Este llamado contará con procesos de selección regional, en los cuales podrán ser digitados únicamente en el sistema Rukan los proyectos previamente calificados por la Comisión Técnica Evaluadora - CTE del Serviu Región de Tarapacá.
 Para efectos de dichos procesos, se podrán identificar los Hitos del proceso propuestos por la región como son:
 . Ingreso de proyectos (PSAT).
