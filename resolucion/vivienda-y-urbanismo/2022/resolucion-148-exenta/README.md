@@ -1,6 +1,6 @@
 # Resolución 148 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL Y COLECTIVA PARA LAS TIPOLOGÍAS DE PEQUEÑO CONDOMINIO, DENSIFICACIÓN PREDIAL Y CONSTRUCCIÓN EN SITIO PROPIO, INCLUYENDO EL PROCEDIMIENTO DE AUTOCONSTRUCCIÓN ASISTIDA EN LOS CASOS QUE PROCEDE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172453&idVersion=2022-11-03>
-- Date: 2022-11-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de noviembre de 2022 (2022-11-03))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172453&idVersion=2022-12-20>
+- Date: 2022-12-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de diciembre de 2022 (2022-12-20))
 - Text layer: html
 - Units: full text (no article headings found)
