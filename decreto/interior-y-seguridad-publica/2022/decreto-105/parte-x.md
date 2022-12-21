@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, a Fidel Rodrigo Cueto Rosales, cédula nacional de identidad Nº 8.846.795-7, como Delegado Presidencial Provincial de la Provincia de Marga Marga, grado 3º del Escalafón del Servicio de Gobierno Interior, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2.- Déjase constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútase, el gasto correspondiente, al Ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
