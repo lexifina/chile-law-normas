@@ -1,0 +1,1 @@
+Artículo quinto: Notifíquese la presente resolución al Coordinador Eléctrico Nacional, para que, dentro del siguiente día hábil a su recepción, la comunique a los coordinados del Sistema Eléctrico Nacional.
