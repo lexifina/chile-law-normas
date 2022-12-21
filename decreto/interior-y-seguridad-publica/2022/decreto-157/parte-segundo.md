@@ -1,0 +1,2 @@
+Artículo segundo: Nómbrese, desde el 12 de abril de 2022, a don Luis Francisco Marco Rodríguez, RUN 8.032.485-5, como Director de la Agencia Nacional de Inteligencia, grado 1º-C, de la planta del personal de dicha institución, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+Impútese el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente de la Agencia Nacional de Inteligencia.
