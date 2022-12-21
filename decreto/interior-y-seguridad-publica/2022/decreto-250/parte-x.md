@@ -1,0 +1,1 @@
+Nómbrase, a contar del día 6 de septiembre de 2022, como Ministra del Interior y Seguridad Pública, a doña Carolina Montserrat Tohá Morales, cédula nacional de identidad Nº 8.008.573-7, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
