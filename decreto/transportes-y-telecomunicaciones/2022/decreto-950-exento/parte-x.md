@@ -1,0 +1,25 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones que únicamente provea infraestructura física, otorgada a la empresa Wom S.A RUT Nº 78.921.690-8, con domicilio en Avenida General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar:
+1.1 La ubicación de los PIX de la Macrozona Centro Norte, según se indica a continuación:
+1.1.1 La ubicación del PIX Coquimbo, según se indican a continuación:
+1.1.2 La ubicación del PIX Valparaíso, según se indica a continuación:
+1.2 La ubicación de los POIIT Terrestres de la Macrozona Centro Norte, según se indica a continuación:
+1.2.1 La ubicación de los POIIT Terrestre del Trazado Regional de Infraestructura Óptica Coquimbo, según se indica a continuación:
+1.2.2 La ubicación de los POIIT Terrestre del Trazado Regional de Infraestructura Óptica Valparaíso, según se indica a continuación:
+1.3 La ubicación de los TRIOT Terrestres, según origen-destino de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Norte, según se indica a continuación:
+1.3.1 La ubicación de los TRIOT Terrestres, según origen y destino del Trazado Regional de Infraestructura Óptica Coquimbo, según se indica a continuación:
+1.3.2 La ubicación de los TRIOT Terrestre, según origen y destino del Trazado Regional de Infraestructura Óptica Valparaíso, según se indica a continuación:
+1.4 Las características técnicas de los TRIOT Terrestre de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Norte, según se indica a continuación:
+1.4.1 Las características de los TRIOT Terrestre del Trazado Regional de Infraestructura Óptica Coquimbo, según se indica a continuación:
+1.4.2 Las características de los TRIOT Terrestre del Trazado Regional de Infraestructura Óptica Valparaíso, según se indica a continuación:
+1.5 La ubicación de los Puntos de Derivación de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Norte, según se indica a continuación:
+1.5.1 La ubicación de los Puntos de Derivación del Trazado Regional de Infraestructura Óptica Coquimbo, según se indica a continuación:
+1.5.2. La ubicación de los Puntos de Derivación del Trazado Regional de Infraestructura Óptica Valparaíso, según se indica a continuación:
+1.6 La Zona de Servicio y Zona de Servicio Mínima
+1.6.1 La Zona de Servicio Mínima corresponde a las áreas de emplazamiento (sitios) y la ubicación de los PIX, Puntos de Derivación y POIIT Terrestre. Por su parte la superficie de los PIX y los POIIT Terrestres de cada Trazado Regional de Infraestructura Óptica de la Macrozona Centro Norte corresponden a los siguientes:
+1.6.1.1 La Zona de Servicio Mínima del PIX y POIIT Terrestre del Trazado de Infraestructura Óptica Coquimbo, según se indica a continuación:
+1.6.1.2 La Zona de Servicio Mínima del PIX y POIIT Terrestre del Trazado de Infraestructura Óptica Valparaíso, según se indica a continuación:
+1.7 El Centro de Control y Monitoreo de la Infraestructura Óptica (NOC) de la Macrozona Centro Norte corresponde al NOC de Wom S.A., ubicado en la ciudad de Santiago, Región Metropolitana de Santiago. En dicha locación se instalará y operará el equipamiento necesario para llevar a cabo el control, monitoreo y supervisión centralizados de todos los componentes y elementos que conforman a la Macrozona Centro Norte. Se usará el COEOIT junto con los medios propios o de terceros debidamente autorizados que se requieren para el transporte de la información de monitoreo entre los PIX y los POIIT Terrestres de la Macrozona Centro Norte, y el referido Centro de Control y Monitoreo de la Infraestructura Óptica. Asimismo, la concesionaria debe posibilitar el acceso remoto al sistema de monitoreo y supervisión de Macrozona Centro Norte desde las oficinas de atención a Clientes que serán instaladas las comunas de La Serena, Valparaíso y San Bernardo, las cuales deberán contar con los elementos necesarios para efectuar pruebas y acceder a dicho sistema, según se indica a continuación:
+2. Las demás características técnicas, plazos, ubicaciones y otras obligaciones, se mantendrán inalterables de acuerdo con el decreto supremo Nº 67 de 2020, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébese el proyecto técnico , base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan el servicio de telecomunicaciones concesionado, en lo que le sea aplicable. Asimismo, lo establecido en las Bases de Concurso, lo comprometido por la concesionaria y lo autorizado por este organismo de Estado, según se indica en los literales h), i), j), k), l), m), n) y o) de los Vistos y la solicitud de modificación de concesión referenciada en el literal a) de los Considerandos.
