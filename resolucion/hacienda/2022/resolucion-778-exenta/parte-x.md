@@ -1,0 +1,7 @@
+Establécese el siguiente orden de subrogación de:
+Cargo de Profesional, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Viña del Mar.
+Orden de subrogación N° 1, Eduardo Enrique Godoy Núñez, RUN N° 7.650.729-5 a contar del 24 de noviembre de 2022, quien se desempeña como Jefe de Oficina grado 13° de la planta de Directivos en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Viña del Mar.
+Orden de subrogación N° 2, Víctor Eugenio Núñez Carreño, RUN N° 10.513.347-2 a contar del 24 de noviembre de 2022, quien se desempeña como Administrativo grado 16° de la planta de Administrativos en Servicio de Tesorerías.
+Cargo de Profesional, grado 8°, nivel No Aplica Nivel, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Tesorero/a Provincial, de Servicio de Tesorerías, Tesorería Provincial de Viña del Mar.
+Orden de subrogación N° 3, María Florinda Valdés Díaz, RUN N° 7.980.604-8 a contar del 24 de noviembre de 2022, quien se desempeña como Jefe de Oficina grado 12° de la planta de Directivos en Servicio de Tesorerías.
