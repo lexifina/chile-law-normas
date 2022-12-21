@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2022, como Delegada Presidencial Provincial de la Provincia de Punilla, grado 3° EUR, en el Escalafón del Servicio de Gobierno Interior, a Rocío Belén Hizmeri Fernández, cédula nacional de identidad N° 17.423.081-1, quien deberá asumir sus funciones en la fecha antes señalada por razones impostergables de buen servicio, sin esperar la total tramitación del presente decreto.
+2.- Déjese constancia que la autoridad percibirá la asignación de responsabilidad superior de un 40%.
+3.- Impútese el gasto correspondiente al ítem 21.01.001 del Presupuesto vigente del Servicio de Gobierno Interior.
