@@ -1,0 +1,1 @@
+Artículo segundo transitorio: En el caso de los productos sanitarios indicados en los literales A. y B. del artículo primero, las disposiciones del presente decreto comenzarán a regir a partir del 31 de diciembre de 2023.
