@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Las modificaciones efectuadas al artículo cuarto del decreto exento Nº 41, de 16 de junio de 2022, del Ministerio de Salud, introducidas por el presente acto, comenzarán a regir desde el 30 de junio de 2023.
