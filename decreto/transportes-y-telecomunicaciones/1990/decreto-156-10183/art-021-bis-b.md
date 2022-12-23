@@ -1,8 +1,6 @@
-Artículo 21º bis B.- El cierre de una Planta Revisora procederá en caso de que se verifique alguno de los siguientes incumplimientos:
-a) Cuando no se cumpla con el plazo de puesta en marcha de los servicios, de acuerdo a lo previsto en las Bases de Licitación respectivas;
-b) Cuando se infrinjan las tarifas que resulten de la aplicación de los reajustes que se establecen en las Bases de Licitación respectivas;
-c) Cuando no se cumpla con la obligación de establecer un sistema de transferencia electrónica de datos previsto en las Bases de Licitación respectivas, en el plazo fijado en éstas, sin causa justificada, en cualquiera de las Plantas que formen parte de la concesión;
-d) Cuando en un año calendario, cualquiera de las Plantas que forman parte de la concesión haya totalizado más de quince días de suspensión;
-e) Cuando el concesionario desarrolle actividades incompatibles con el cumplimiento o ejecución del contrato, de conformidad a lo señalado en el presente decreto y en las Bases de Licitación respectivas.
-El cierre de una Planta implicará la terminación total y definitiva de sus actividades, dará lugar al cobro de todas las garantías que digan relación con esa Planta y no dará al concesionario derecho a indemnización alguna por parte del Estado.
-En caso de que la concesión contemple la operación de una sola Planta Revisora, el cierre de ésta importará la caducidad de la concesión.
+Artículo 21° bis B.- El cierre de una Planta Revisora importa la imposibilidad definitiva del concesionario de operarla. Procederá esta sanción en caso que se verifique alguno de los siguientes incumplimientos:
+a) Cuando se incumpla con la puesta en operación de una Planta Revisora, lo cual se produce por falta o cese de la implementación de una planta revisora.
+b) Si se verifica en una Planta Revisora el desarrollo de actividades económicas no autorizadas por el correspondiente Secretario Regional Ministerial de Transportes y Telecomunicaciones, conforme a lo señalado en el artículo 4° del presente decreto.
+c) Falta de prestación del servicio en una Planta Revisora que compone la concesión, por causas imputables al concesionario en un periodo menor a 15 días hábiles.
+d) Por incurrir el concesionario en una o más prohibiciones o inhabilidades establecidas en el artículo 4° del presente decreto o en las Bases de Licitación.
+El cierre de una Planta Revisora dará lugar al cobro de todas las garantías de fiel cumplimiento de contrato que para dichos efectos establezcan las Bases de Licitación y no dará al concesionario derecho a indemnización alguna por parte del Estado.
