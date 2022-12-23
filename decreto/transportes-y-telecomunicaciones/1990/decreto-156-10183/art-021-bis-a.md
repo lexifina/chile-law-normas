@@ -1,7 +1,9 @@
-Artículo 21º bis A.- Sin perjuicio de las demás causales de caducidad establecidas en el presente decreto, procederá siempre la aplicación de la sanción de caducidad de la concesión en los siguientes casos:
-a) Cuando se verifique en la o las Plantas concesionadas el otorgamiento de certificados de revisión técnica o de verificación de emisiones sin haberse practicado éstas;
-b) Cuando se verifique la prestación de servicios por parte de una o más Plantas Revisoras que se encuentran suspendidas o cerradas, o utilizando una o más líneas de revisión que se encuentren suspendidas;
-c) Por haberse aplicado la sanción de cierre a más de una de las Plantas que forman parte de la concesión;
-d) Por declaración de quiebra del concesionario, y
-e) Por la disolución del concesionario, en caso de que se trate de persona jurídica.
-La caducidad del contrato dará lugar al cobro de todas las garantías y no dará al concesionario derecho a indemnización alguna por parte del Estado.
+Artículo 21° bis A.- Sin perjuicio de las demás causales de caducidad establecidas en el presente decreto, procederá aplicar la sanción de caducidad de la concesión en los siguientes casos:
+a) Por la renuncia expresa total o parcial del concesionario a la concesión.
+b) Falta de prestación del servicio en cualquiera de las Plantas Revisoras que componen la concesión, por causas imputables al concesionario en un periodo consecutivo de 15 días hábiles o más.
+c) Cuando se verifique en la o las Plantas concesionadas el otorgamiento de uno o más certificados de revisión técnica o de verificación de emisiones contaminantes sin haberse practicado éstas.
+d) Cuando se verifique la prestación de servicios de una o más Plantas Revisoras a las que se haya aplicado la sanción de cierre.
+e) Por haberse aplicado la sanción de cierre de una Planta Revisora de un concesionario, cuyo contrato comprende la operación de una (1) o dos (2) Plantas Revisoras o bien, por haberse decretado la sanción de cierre de dos (2) Plantas Revisoras, cuando el contrato comprende la operación de tres (3) o más Plantas Revisoras.
+f) Por resolución ejecutoriada que disponga el inicio de un procedimiento concursal de liquidación de la empresa del concesionario.
+g) Por haberse incumplido la puesta en operación de una Planta Revisora, de una concesión cuyo contrato comprendía la operación de una (1) o dos (2) Plantas Revisoras o bien, en caso de que dicho incumplimiento sea el de una segunda Planta Revisora, de un concesionario cuyo contrato comprende la operación de tres (3) o más Plantas Revisoras.
+La caducidad del contrato de concesión dará lugar al cobro de todas las garantías de fiel cumplimiento de contrato que para dichos efectos establezcan las Bases de Licitación y no dará al concesionario derecho a indemnización alguna por parte del Estado.
