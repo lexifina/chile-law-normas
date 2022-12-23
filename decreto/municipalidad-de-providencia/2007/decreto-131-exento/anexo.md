@@ -1038,7 +1038,7 @@ ART. 4.3.02. Normas de edificación en áreas de
 protección de recursos de valor
 patrimonial cultural
 Los proyectos de edificación nueva y los proyectos de modificación o ampliación de la edificación existente que se proyecten en las áreas de protección de recursos de valor patrimonial cultural (ZT, MH, ZCH, ICH) se regirán por las normas de las zonas de edificación patrimonial (ZEP) descritas en el cuadro a continuación.
-A cada ZT, MH, ZCH, ICH le corresponde una ZEP específica, como aparece en los cuadr os 20, 21, 22 y 23 del título 5 de la presente OL.
+A cada ZT, MH, ZCH, ICH le corresponde una ZEP específica, como aparece en los cuadros 20, 21, 22 y 23 del título 5 de la presente OL.
 ART. 4.3.03. EC3 - Zona de Edificación Continua, de
 máximo 3 pisos.
 Son zonas con una faja de edificación continua obligatoria en la línea de edificación, con excepción a la continuidad conforme al Art. 2.6.1. de la OGUC, siempre que el retranqueo no se produzca con un medianero, de hasta 3 pisos y 10,00 mts de altura como máximo, con o sin antejardín, según se señale en el plano respectivo. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 08 siguiente:
@@ -1121,20 +1121,20 @@ Las áreas de protección de recursos de valor patrimonial cultural son:
 . los inmuebles de conservación histórica (ICH), declarados por el Plan Regulador Comunal de Providencia.
 Estas áreas de protección de recursos de valor patrimonial cultural aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos"."
 ART. 5.2.02. Zonas típicas (ZT).
-Las zonas típicas declaradas en la comuna de Providencia se enumeran en el cuadro 20 y aparecen representadas en el plano "L4/4 Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de la s ZT, en caso de discordancia entre el plano mencionado y el cuadro 20, la información contenida en el plano es la que prima.
+Las zonas típicas declaradas en la comuna de Providencia se enu meran en el cuadro 20 y aparecen representadas en el plano "L4/4 Áreas, zonas e inmuebles protegidos".
+Respecto de la localización de las ZT, en caso de discordancia entre el plano mencionado y el cuadro 20, la información contenida en el plano es la que prima.
 .
 ART. 5.2.03. Monumentos históricos (MH).
-Los monumentos históricos declarados en la comuna de Providencia se enumeran en el cuadro 21 a continuación, y aparecen representados en el plano L4/4 "Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los MH, en caso de discordanci a entre el plano mencionado y el cuadro 21, la información contenida en el plano es la que prima.
+Los monumentos históricos declarados en la comuna de Providencia se enumeran en el cuadro 21 a continuación, y aparecen representados en el pl ano L4/4 "Áreas, zonas e inmuebles protegidos".
+Respecto de la localización de los MH, en caso de discordancia entre el plano mencionado y el cuadro 21, la información contenida en el plano es la que prima.
 .
 ART. 5.2.04. Zonas de conservación histórica (ZCH)
-Las zonas de conservación histórica declaradas en la comuna de Providencia se enumeran en el cuadro 22 y aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los ZCH, en caso de discordancia entre el plano m encionado y el cuadro 22, la información contenida en el plano es la que prima.
+Las zonas de conservación histórica declaradas en la comuna de Providencia se enumeran en el cuadro 22 y aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles pr otegidos".
+Respecto de la localización de los ZCH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 ART. 5.2.05. Inmuebles de conservación histórica (ICH).
 Los inmuebles de conservación histórica declarados en la comuna de Providencia se enumeran en el cuadro 23 y aparecen representados en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los ICH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
+Respecto de la localización de los ICH, en cas o de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 * Ver Art. 4.3.02 de esta OL.
 CAPITULO 5.3. Derogado
@@ -1187,8 +1187,8 @@ c) Plazas (Pz) Declaradas por el presente PRCP, según sus distintas categorías
 ART 5.7.02. Derogado
 TITULO 6.
 DE LAS NORMAS DE USOS DE SUELO
-CAPITULO 6.1.
-DE LAS NORMAS GENERALES DE USOS D E SUELO.
+CA PITULO 6.1.
+DE LAS NORMAS GENERALES DE USOS DE SUELO.
 Art. 6.1.01. Tipos de uso de suelo
 Para efectos de esta Ordenanza Local, los usos de suelo se clasifican en seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde.
 A su vez, los tipos de uso de suelo "equipamiento" e "infraestructura" se dividen en clases.
@@ -1243,19 +1243,19 @@ ART. 6.2.09. DEROGADO.
 ART. 6.2.10. DEROGADO.
 ART. 6.2.11. DEROGADO.
 Art. 6.2.12. Zona de uso residencial, UR
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo residencial (UR) se consignan en el cuadro 32 a continuación:
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo residencial (UR) se consignan en el cuadro 32 a continua ción:
 .
 Nota: En el cuadro 32 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
 ART. 6.2.13. DEROGADO.
 Art. 6.2.14. Zona de uso preferentemente residencial y equipamiento restringido, UpR y Er
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continuación.
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continu ación.
 .
 Nota: En el cuadro 34 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
 Art. 6.2.15. Zona de uso preferentemente residencial y de equipamiento, UpR y E
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento (UpR y E) se consignan en el cuadro 35 a continuación.
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento (UpR y E) se consignan en el cuadro 35 a continua ción.
 .
 Nota: En el cuadro 35 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
-UpR y E-CC - Subzona de uso preferentemente residencial y de equipamiento culto y cultura Las actividades específicas permitidas o prohibidas en la subzona de uso preferentemente residencial y de equipamiento culto y cultura (UpR y E-CC) se consignan en el cuadro 35 bis a continuación.
+UpR y E-CC - Subzona de uso preferentemente residencial y de equipamiento culto y cultura Las actividades específicas permitidas o prohibidas en la subzona de uso preferentemente residencial y de equipamiento culto y cultura (UpR y E-CC) se consignan en el cuadro 35 bis a continuación .
 .
 Art. 6.2.16. Zona de uso preferentemente residencial y equipamiento de comercio restringido, UpR y ECr
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento comercial restringido (UpR y ECr) se consignan en el cuadro 36 a continuación.
@@ -1276,7 +1276,7 @@ En las Áreas Verdes Complementarias (AVC), cuyo objetivo es albergar equipamien
 ART. 6.2.20. Usos en Zona Especial Ex - CCU.
 El siguiente artículo define los usos permitidos y excluidos, en el terreno de la Ex - CCU, no siendo aplicables en al resto del territorio comunal. Esta Zona Especial, así definida y graficada en los planos PRCP 2007 L 2/4, 3/4 y 4/4, contempla:
 a) Usos Permitidos: Residencial, Comercio y Oficinas, Equipamiento Turístico, Recreacional y Deportivo, Industria Inofensiva y Areas Verdes.
-b) Usos Excluidos: Industria Molesta.
+b) Usos Excluidos: Industria Molesta; black-kitchen, dark-kitchen, cocinas fantasmas, cocinas negras, restaurantes virtuales y similares; apart-hoteles.
 CAPITULO 6.3.
 NORMAS ESPECIALES PARA ACTIVIDADES PRODUCTIVAS
 O DE SERVICIOS.
@@ -1338,7 +1338,7 @@ ART. 8.1.01. Derogado.
 ART. 8.1.02. Derogado.
 ART. 8.1.03. Exigencias de estacionamiento.
 En el cuadro 40 a continuación se establece el número de estacionamientos exigido para cada tipo de uso de suelo y sus destinos, así como para cada clase de equipamiento, que varía según se trate de la zona A o B del territorio comunal.
-En las edificaciones con dos o más destinos, el número total de estacionamientos exigidos corresponderá a la su ma de los estacionamientos requeridos para cada destino.
+En las edificaciones con dos o más destinos, el número total de estacionamientos exigidos corresponderá a la suma de los estacionamientos requeridos para cada destino.
 La exigencia de estacionamientos para personas con discapacidad será aquella establecida en la OGUC."
 .
 ART. 8.1.04. Restricción a la ubicación de los
