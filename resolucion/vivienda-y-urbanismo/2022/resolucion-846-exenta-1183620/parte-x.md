@@ -1,3 +1,3 @@
-1.- Modifíquese el plazo de los procesos de "revisión y calificación de proyectos" y el de "selección de beneficiarios" descritos en el resuelvo Nº 1), de la Res. Ex. Nº 684, de fecha 1 de septiembre de 2022 , por los siguientes:
-2.- Modifíquese los recursos disponibles para efectuar la selección de proyectos, indicados en la tabla inserta en el resuelvo Nº 18) de la Res. Ex. Nº 310, de fecha 18 de mayo de 2022 , por los siguientes:
+1.- Modifíquese el plazo de los procesos de "revisión y calificación de proyectos" y el de "selección de beneficiarios" descritos en el resuelvo Nº 1), de la Res. Ex. Nº 684, de fecha 1 de septiembre de 2022, por los siguientes:
+2.- Modifíquese los recursos disponibles para efectuar la selección de proyectos, indicados en la tabla inserta en el resuelvo Nº 18) de la Res. Ex. Nº 310, de fecha 18 de mayo de 2022, por los siguientes:
 3.- En todo lo no modificado por el presente acto administrativo, la Res. Ex. Nº 684, de fecha 1 de septiembre de 2022, y la Res. Ex. Nº 310, de fecha 18 de mayo de 2022, ambas de esta Seremi Minvu de la Región del Libertador General Bernardo O'Higgins, mantienen su total vigencia.
