@@ -1,1 +1,0 @@
-Artículo tercero. Reemplázase, el artículo primero y segundo de la Resolución Exenta Nº 6.687, de 2019, de esta Subsecretaría, en los términos que se indicarán en el texto refundido y sistematizado de dicho acto, el cual se aprueba en el artículo siguiente y que, por economía administrativa, se dan expresamente por reproducidos.
