@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el "Convenio entre la República de Chile y la República de la India para Eliminar la Doble Imposición y para Prevenir la Evasión y Elusión Fiscal con Relación a los Impuestos sobre la Renta", y su Protocolo, suscritos el 9 de marzo de 2020 en Santiago, Chile; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
