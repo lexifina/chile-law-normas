@@ -3,10 +3,14 @@ I. Cargos de Exclusiva Confianza:
 SITUACION ACTUAL
 Escalafón Grado
 DFL (H) N° 90/77 Cargo Nivel E.U.S.
-Directivos Sup. Directivo Superior I 2°
-Directivos Sup. Directivos Superiores II 3°
-Directivos Sup. Asesor Coordinador III 4°
-Directivos Sup. Secretarios Regionales III 4°
+Directivos Sup. Directivo I 2°
+Superior
+Directivos Sup. Directivos II 3°
+Superiores
+Directivos Sup. Asesor III 4°
+Coordinador
+Directivos Sup. Secretarios III 4°
+Regionales
 Ministeriales
 PLANTA ADECUADA A LEY N° 18.834
 N° de Grado N° de
@@ -14,48 +18,85 @@ Cargos Planta/Cargo E.U.S. Cargos
 1 Jefe División 2° 1
 2 Jefes División 3° 2
 1 Jefe División 4° 1
-4 Secretarios Regionales
+4 Secretarios
+Regionales
 Ministeriales 4° 4
 ___
 TOTAL 8
 II. Cargos de Carrera:
 SITUACION ACTUAL
 Escalafón Grado N° de
-DFL (H) N°90/77 Cargo Nivel E.U.S. Cargos
-Directivos Jefe Depto.
+DFL (H) Cargo Nivel E.U.S. Cargos
+N°90/77
+Directivos Jefe
+Depto.
 Financiero I 5° 1
-Directivos Jefe Depto. Admtvo. I 5° 1
-Jefaturas A 2° Jefe Depto.Admtvo. I 9° 1
+Directivos Jefe
+Depto.
+Admtvo. I 5° 1
+Jefaturas A 2° Jefe I 9° 1
+Depto.
+Admtvo.
 Jefaturas A Jefaturas A I 9° 1
-Jefaturas A Jefe Oficina Ppto. II 10° 1
-Jefaturas A Jefe Oficina de Partes,
-Archivo e InformacionesII 10° 1
-Jefaturas B Informaciones II 13° 1
-Jefaturas B Jefaturas B Jefe
-Sección Depto.PensionesII 13° 1
-Prof. y Tec. Univ. Profesionales 4° 3
-Prof. y Tec. Univ. Profesionales 5° 3
-Prof. y Tec. Univ. Profesionales 6° 3
-Prof. y Tec. Univ. Profesional 7° 1
-Prof. y Tec. Univ. Profesionales 10° 2
-Prof. y Tec. Univ. Prof.y Téc.Univ. 14° 1
-Prof. y Tec. Univ. Prof.y Téc.Univ. 15° 1
-Prof. y Tec. Univ. Prof.y Téc.Univ. 17° 2
+Jefaturas A Jefe
+Oficina
+Ppto. II 10° 1
+Jefaturas A Jefe
+Oficina
+de Partes,
+Archivo e
+Informaciones II 10° 1
+Jefaturas B Informa- II 13° 1
+ciones
+Jefaturas B Jefaturas B
+Jefe
+Sección
+Depto.
+Pensiones II 13° 1
+Prof. y Tec. 4° 3
+Univ. Profesionales
+Prof. y Tec. 5° 3
+Univ. Profesionales
+Prof. y Tec. 6° 3
+Univ. Profesionales
+Prof. y Tec. 7° 1
+Univ. Profesional
+Prof. y Tec. 10° 2
+Univ. Profesionales
+Prof. y Tec. 14° 1
+Univ. Prof.y Téc.Univ.
+Prof. y Tec. 15° 1
+Univ. Prof.y Téc.Univ.
+Prof. y Tec. 17° 2
+Univ. Prof.y Téc.Univ.
 Contadores Contador I 10° 1
 Contadores Contador I 12° 2
-Sec.Ejecutivas Sec. Ejecutivas I 10° 2
-Sec.Ejecutivas Sec. Ejecutivas I 11° 2
-Secretarias Secretarias I 14° 2
-Of.Administr. Of. Administrativo I 14° 1
-Of.Administr. Of. Administrativo I 15° 2
-Secretarias Secretarias II 16° 2
-Of.Administr. Of. Administrativos II 16° 3
-Of.Administr. Of. Administrativos II 17° 5
-Of.Administr. Of. Administrativos II 18° 5
-Of.Administr. Of. Administrativos II 19° 3
-Of.Administr. Of. Administrativos III 20° 1
-Of.Administr. Of. Administrativos IV 25° 2
-Of.Administr. Of. Administrativos IV 28° 2
+Sec.Ejecutivas
+Sec. Ejecutivas I 10° 2
+Sec.Ejecutivas
+Sec. Ejecutivas I 11° 2
+Secretarias
+Secretarias I 14° 2
+Of.Administr.
+Of. Administrativo I 14° 1
+Of.Administr.
+Of. Administrativo I 15° 2
+Secretarias
+Secretarias II 16° 2
+Of.Administr.
+Of. Administrativos II 16° 3
+Of.Administr.
+Of. Administrativos II 17° 5
+Of.Administr.
+Of. Administrativos II 18° 5
+Of.Administr.
+Of. Administrativos II 19° 3
+Of.Administr.
+Of. Administrativos III 20° 1
+Of.Administr.
+Of. Administrativos IV 25° 2
+Of.Administr.
+Of. Administrativos IV 28° 2
 Mayordomos Mayordomo I 19° 1
 Choferes Choferes I 20° 2
 Auxiliares Auxiliares I 21° 2
@@ -136,7 +177,14 @@ Requisitos Adicionales:
 a) Jefes de Departamento Financiero: Experiencia en el área de financiera y del comercio exterior de a lo menos 4 años. b) Jefe de Departamento Administrativo: Experiencia profesional en el desempeño de cargos relacionados con la administración del personal, financiera o presupuestaria de a lo menos 4 años.
 c) Jefes de Sección: Experiencia profesional de a lo menos 2 años.
 d) Jefes de Oficina: Experiencia profesional de a lo menos 1 año.
-e) Profesional de los grados 4° al 7° inclusive: Título de Abogado, Administrador Público, Contador Auditor o Ingeniero Comercial mención en Economía o Administración de Empresas.
+e) Profesional de los grados 4° al 7° inclusive:
+Grados 4° y 5°, alternativamente:
+- Título profesional de una carrera de a lo menos diez semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocida por éste, o aquellos títulos validados en Chile de acuerdo a la legislación vigente, y acreditar una experiencia profesional no inferior a cinco años; o
+- Título profesional de una carrera de a lo menos ocho semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste, o aquellos títulos validados en Chile de acuerdo a la legislación vigente y, acreditar una experiencia profesional no inferior a seis años.
+Grados 6° a 7°, alternativamente:
+- Título profesional de una carrera de a lo menos diez semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste, o aquellos títulos validados en Chile de acuerdo a la legislación vigente y, acreditar una experiencia profesional no inferior a cuatro años;
+- Título profesional de una carrera de a lo menos ocho semestres de duración otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste, o aquellos títulos validados en Chile de acuerdo a la legislación vigente y, acreditar una experiencia profesional no inferior a cinco años.
+La expresión "validados", utilizada en los párrafos precedentes, debe entenderse que comprende el reconocimiento, revalidación y convalidación de títulos profesionales obtenidos en el extranjero, que le corresponde efectuar a la Universidad de Chile, de acuerdo a lo establecido en el artículo 6º del decreto con fuerza de ley Nº3, de 2006, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº153, de 1981, de la misma Secretaría de Estado, que aprueba los Estatutos de esa Casa de Estudios Superiores, sin perjuicio de lo establecido en los tratados internacionales vigentes sobre la materia y de lo dispuesto en el artículo 143 de la ley Nº21.325.
 f) Administrativos de los grados 10° y 11°:
 - Curso de secretariado o técnicas administrativas de a lo menos 500 horas y
 - Experiencia laboral desempeñando funciones administrativas de a lo menos 6 años.
