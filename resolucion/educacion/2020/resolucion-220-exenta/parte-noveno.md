@@ -1,1 +1,0 @@
-Noveno. Ordénase que, sin perjuicio de lo señalado en el numeral anterior, los procesos de contratación regulados por la ley Nº 19.886, ya en curso e iniciados al amparo de la resolución exenta Nº 356/2018, que por este acto se deja sin efecto, deberán concluir según lo dispuesto en la normativa ya citada hasta su conclusión.
