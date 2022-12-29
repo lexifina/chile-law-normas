@@ -1,7 +1,0 @@
-Establécese el siguiente orden de subrogación de:
-Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Santiago Oriente.
-Orden de subrogación N° 1, Andrea Ivonne Jaramillo Villar, RUN N° 15.252.739-K, a contar del 10 de diciembre de 2021, quien se desempeña como Profesional grado 9° de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Santiago Oriente.
-Orden de subrogación N° 2, Florencio Eduardo Miranda Avendaño, RUN N° 8.888.439-6, a contar del 10 de diciembre de 2021, quien se desempeña como Profesional grado 11° de la planta de Profesionales en Servicio de Tesorerías.
-Cargo de Director Regional Tesorero Metropolitano, grado 4°, nivel 2, categoría No Aplica Categoría de Escala Única de Sueldos, con 44 horas semanales, para desempeñar funciones de Director/a Regional Tesorero/a, de Servicio de Tesorerías, Tesorería Regional de Santiago Oriente.
-Orden de subrogación N° 3, Patricio del Tránsito Flores Contreras, RUN N° 12.991.489-0, a contar del 10 de diciembre de 2021, quien se desempeña como Profesional grado 12° de la planta de Profesionales en Servicio de Tesorerías.
