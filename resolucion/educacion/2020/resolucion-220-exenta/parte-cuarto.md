@@ -1,1 +1,0 @@
-Cuarto. Prescríbase que las facultades a que se refiere la presente resolución, que por su naturaleza impliquen gastos, solo podrán ejercerse cuando exista la pertinente disponibilidad presupuestaria, lo cual será certificado por el Departamento de Finanzas de la División de Administración General, de acuerdo a los procedimientos vigentes.

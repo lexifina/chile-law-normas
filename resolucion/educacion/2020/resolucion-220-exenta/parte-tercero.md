@@ -1,1 +1,0 @@
-Tercero. Señálese que las facultades que por el presente acto se delegan comprenden, además, las de dictar los actos administrativos que complementen y/o aclaren, modifiquen, rectifiquen, dejen sin efecto, dispongan el término anticipado, revoquen o invaliden dichos actos administrativos.
