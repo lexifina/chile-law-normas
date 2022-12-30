@@ -1,4 +1,4 @@
-1. Amplíese el área reglamentada definida mediante resolución exenta Nº 311, de 12 de julio de 2022 , de la Dirección Regional de Atacama del Servicio Agrícola y Ganadero, estableciendo el polígono de 30 vértices, determinado por las coordenadas UTM, señaladas en el considerando 7º de esta resolución, según los hechos descritos y detallados precedentemente.
+1. Amplíese el área reglamentada definida mediante resolución exenta Nº 311, de 12 de julio de 2022, de la Dirección Regional de Atacama del Servicio Agrícola y Ganadero, estableciendo el polígono de 30 vértices, determinado por las coordenadas UTM, señaladas en el considerando 7º de esta resolución, según los hechos descritos y detallados precedentemente.
 2. Dispóngase la aplicación en el área ampliada por esta resolución de las medidas fitosanitarias dispuestas mediante la resolución exenta Nº 311, de 12 de julio de 2022, de la Dirección Regional de Atacama del Servicio Agrícola y Ganadero.
 3. Dispóngase la notificación de la presente resolución.
 4. Déjese establecido que las infracciones a lo resuelto serán sancionadas según lo dispone el decreto ley 3.557 de 1980, sobre Protección Agrícola.
