@@ -1,1 +1,0 @@
-Por decreto exento Nº 2.273, de fecha 30 de junio de 2008 del Ministerio de Educación, se reemplaza a contar del año 2008, las normas de evaluación, promoción y titulación del Centro de Formación Técnica de Tarapacá que fueran aprobadas por decreto exento de Educación Nº 273 de fecha 8 de abril de 2002.
