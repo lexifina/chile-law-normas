@@ -1,1 +1,0 @@
-Por decreto exento Nº 1.118 de fecha 29 de diciembre de 1998 del Ministerio de Educación, se reemplazaron a contar del año 1998, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Centro de Enseñanza de Alta Costura Paulina Diard, que fueran aprobadas por resolución exenta Nº 2.233 del 29 de septiembre de 1982.
