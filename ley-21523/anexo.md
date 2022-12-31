@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica diversos cuerpos legales para mejorar las garantías procesales, proteger los derechos de las víctimas de los delitos sexuales, y evitar su revictimización, correspondiente al boletín N° 13.688-25
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Cámara de Diputadas y Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del número 5 del artículo 2 y del artículo 3 del proyecto de ley; y por sentencia de 17 de noviembre de 2022, en los autos Rol 13680-22-CPR.
+Se declara:
+Que esta Magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el número 5 del artículo 2 y del artículo 3 del proyecto de ley que modifica diversos cuerpos legales para mejorar las garantías procesales, proteger los derechos de las víctimas de los delitos sexuales, y evitar su revictimización, correspondiente al Boletín N° 13.688-25, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 22 de noviembre de 2022.- María Angélica Barriga Meza, Secretaria.
