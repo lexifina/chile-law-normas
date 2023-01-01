@@ -1,1 +1,0 @@
-ARTICULO 2° El encasillamieto a que se refiere el artículo anterior se efectuará a contar del 1° de enero de 1974, debiendo consultarse los fondos correspondientes en la Ley de Presupuestos de la Nación.
