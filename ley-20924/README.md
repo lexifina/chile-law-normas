@@ -1,6 +1,6 @@
 # Ley 20.924: OTORGA UNA ASIGNACIÓN EXTRAORDINARIA, POR ÚNICA VEZ, PARA LOS FUNCIONARIOS PÚBLICOS DE MENORES REMUNERACIONES DE LA REGIÓN DE ATACAMA, QUE CUMPLAN LAS CONDICIONES QUE SE INDICAN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1091148&idVersion=2022-01-01>
-- Date: 2022-01-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de enero de 2022 (2022-01-01))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1091148&idVersion=2023-01-01>
+- Date: 2023-01-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de enero de 2023 (2023-01-01))
 - Text layer: html
 - Units: 4
