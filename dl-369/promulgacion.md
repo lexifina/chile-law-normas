@@ -1,1 +1,0 @@
-Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros de Chile, Investigaciones y en la Recopilación oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE.- José T. Merino Castro.- Gustavo Leigh Guzmán.- César Mendoza Durán.- Oscar Bonilla.- Lorenzo Gotuzzo.
