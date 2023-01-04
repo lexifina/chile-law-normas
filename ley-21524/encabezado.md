@@ -1,0 +1,4 @@
+LEY NÚM. 21.524
+MODIFICA LA CARTA FUNDAMENTAL PARA RESTABLECER EL VOTO OBLIGATORIO EN LAS ELECCIONES POPULARES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley iniciado en mociones refundidas; la primera, correspondiente al boletín N° 13.212-07, del exdiputado Esteban Velásquez Núñez; de los diputados René Alinco Bustos y Jaime Mulet Martínez y de la exdiputada Alejandra Sepúlveda Orbenes; y, la segunda, correspondiente al boletín N° 13.213-07, de las diputadas Joanna Pérez Olea, Daniella Cicardini Milla, Carmen Hertz Cádiz, Erika Olivera De La Fuente, Ximena Ossandón Irarrázabal y Catalina Pérez Salinas; de las exdiputadas Natalia Castillo Muñoz, Marcela Hernando Pérez y Andrea Parra Sauterel, y del exdiputado Pepe Auth Stewart,
+Proyecto de reforma constitucional:
