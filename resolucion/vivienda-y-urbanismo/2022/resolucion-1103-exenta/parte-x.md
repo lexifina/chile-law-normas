@@ -81,6 +81,7 @@ ________________
 9. OFERTA POR EL VALOR DE SUELO
 El presente llamado establece una Oferta mínima por valor de suelo, señalada en el siguiente cuadro, para lo cual se otorgará un puntaje base de 95 puntos. Se establece asimismo una Oferta máxima por valor de suelo, correspondiente a la Tasación Comercial Serviu sobre la superficie neta del terreno. Los valores máximo y mínimo a ofertar se detallan en la siguiente tabla:
 El puntaje por concepto de Oferta de Valor de Suelo pondera un 15% del puntaje total y se calculará de acuerdo a la siguiente fórmula:
+.
 La oferta de Valor de Suelo se presentará utilizando el formato contenido en el Anexo N°15: Declaración Oferta Económica, y no podrá ser modificada en el proceso de reingreso de subsanación de observaciones del proyecto ni posterior a la selección.
 9.1. Forma de pago del terreno.
 Para el presente llamado, la Oferta mínima por el valor de suelo deberá ser pagada bajo la modalidad de Pago con Especies3, considerando la materialización de Viviendas, una superficie edificada para Jardín infantil y un Centro Comunitario, los que deberán ser transferidos al Serviu Metropolitano una vez obtenida la recepción final del proyecto (ver requisitos N°6, N°7 y N°18 en resuelvo 5.2. de la presente resolución).
