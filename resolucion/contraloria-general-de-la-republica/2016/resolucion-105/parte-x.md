@@ -6,6 +6,7 @@
 5. Oficios de decisión sobre desistimiento de solicitudes.
 6. Oficios de pronunciamientos sobre situaciones superadas, de acuerdo a los antecedentes del expediente.
 7. Oficios de pronunciamientos sobre solicitudes de eliminación de datos y antecedentes.
+8. Oficios que desestimen recursos extraordinarios de revisión, por no configurarse las causales que lo hacen procedente.
 2.- Delégase en el Jefe y/o Subjefe de la División Jurídica la facultad de firmar "Por orden del Contralor General", la toma de razón, junto a los oficios de alcance y de representación que procedan, de los siguientes actos administrativos de competencia de la División Jurídica:
 1. Otorgamiento de franquicias aduaneras.
 2. Otorgamiento, modificación o terminación de concesiones marítimas y acuícolas.
