@@ -1,6 +1,6 @@
 # Resolución 203 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 1.705 EXENTA (V. Y U.), DE 2021 Y APRUEBA GRUPOS SELECCIONADOS EN EL MES DE DICIEMBRE DE 2021, SEGÚN LO DISPUESTO EN LA RESOLUCIÓN Nº 1.705 EXENTA (V. Y U.), DE 2021, Y SUS MODIFICACIONES, QUE LLAMA A GRUPOS ORGANIZADOS A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA LA ADQUISICIÓN DE TERRENOS Y DESARROLLO DE PROYECTOS DE CONSTRUCCIÓN EN NUEVOS TERRENOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172963&idVersion=2022-02-22>
-- Date: 2022-02-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de febrero de 2022 (2022-02-22); publicada en el Diario Oficial el 22 de febrero de 2022, promulgada el 17 de febrero de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1172963&idVersion=2023-01-06>
+- Date: 2023-01-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de enero de 2023 (2023-01-06))
 - Text layer: html
 - Units: full text (no article headings found)
