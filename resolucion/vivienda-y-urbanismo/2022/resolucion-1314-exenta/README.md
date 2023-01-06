@@ -1,6 +1,6 @@
 # Resolución 1314 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: AUTORIZA A LA SEREMI DE VIVIENDA Y URBANISMO DE LA REGIÓN DE LA ARAUCANÍA A REALIZAR LLAMADO REGIONAL Y SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES, EN LA TIPOLOGÍA DE CONSTRUCCIÓN EN SITIO DEL RESIDENTE, CON PROYECTO DESARROLLADO, DEL PROGRAMA DE HABITABILIDAD RURAL REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, DESTINADO A LA ATENCIÓN DE FAMILIAS QUE CUENTEN CON ASESORÍA OTORGADA POR UNA ENTIDAD DE GESTIÓN RURAL CON CONVENIO REGIONAL DE ASISTENCIA TÉCNICA VIGENTE A LA FECHA DE POSTULACIÓN, EN LA REGIÓN DE LA ARAUCANÍA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1182685&idVersion=2022-10-13>
-- Date: 2022-10-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de octubre de 2022 (2022-10-13); publicada en el Diario Oficial el 13 de octubre de 2022, promulgada el 6 de octubre de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1182685&idVersion=2023-01-06>
+- Date: 2023-01-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de enero de 2023 (2023-01-06))
 - Text layer: html
 - Units: full text (no article headings found)
