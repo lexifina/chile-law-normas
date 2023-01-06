@@ -1,6 +1,6 @@
 # Decreto 1164 de 2021, Municipalidad de la Granja: APRUEBA ORDENANZA DE FERIAS LIBRES COMUNA DE LA GRANJA, SEGÚN INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1162282&idVersion=2021-07-06>
-- Date: 2021-07-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de julio de 2021 (2021-07-06); publicada en el Diario Oficial el 6 de julio de 2021, promulgada el 23 de junio de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1162282&idVersion=2023-01-06>
+- Date: 2023-01-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de enero de 2023 (2023-01-06))
 - Text layer: html
 - Units: 59
