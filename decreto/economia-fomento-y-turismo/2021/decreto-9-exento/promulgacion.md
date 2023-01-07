@@ -1,2 +1,0 @@
-Anótese, comuníquese, regístrese en la Contraloría General de la República y publíquese en el Diario Oficial.- Por orden el Presidente de República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Carla Rubilar Barahona, Ministra de Desarrollo Social y Familia.- José Ignacio Pinochet, Ministro de Agricultura (S).
-Lo que transcribe, para su conocimiento.- Saluda atentamente a usted, Julio Pertuzé Salas, Subsecretario de Economía y Empresas de Menor Tamaño.
