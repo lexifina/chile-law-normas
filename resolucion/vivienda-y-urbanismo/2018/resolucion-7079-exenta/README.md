@@ -1,6 +1,6 @@
 # Resolución 7079 EXENTA de 2018, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II EN LA MODALIDAD MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS Nº 10 (V. Y U.), DE 2015, A LAS REGIONES QUE INDICA, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA, A LAS FAMILIAS QUE SE ENCUENTREN EN CONDICIÓN DE DEMANDA HÁBIL EN EL BANCO DE POSTULACIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1123365&idVersion=2018-11-24>
-- Date: 2018-11-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de noviembre de 2018 (2018-11-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1123365&idVersion=2023-01-07>
+- Date: 2023-01-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de enero de 2023 (2023-01-07))
 - Text layer: html
 - Units: full text (no article headings found)
