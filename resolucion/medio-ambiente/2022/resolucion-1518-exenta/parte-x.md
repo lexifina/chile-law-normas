@@ -15,7 +15,7 @@ Se considerará sobrepasada la norma primaria de calidad de aire para dióxido d
 a. El promedio aritmético de tres años calendario sucesivos de los valores del percentil 99 de los máximos diarios de concentración de 1 hora registrados cada año, fuere mayor o igual al valor de la norma que se establece.
 b. Si en el primer o segundo periodo de 12 meses a partir del mes de inicio de las mediciones y, al reemplazar el percentil 99 de los máximos diarios de concentración de 1 hora para los periodos faltantes por cero, el promedio aritmético de los tres periodos resultare mayor o igual al nivel de la norma.
 Niveles de Emergencia Ambiental para dióxido de nitrógeno
-Los siguientes niveles originarán situaciones de emergencia ambiental para benceno, expresados como concentración de 1 hora:
+Los siguientes niveles originarán situaciones de emergencia ambiental para dióxido de nitrógeno, expresados como concentración de 1 hora:
 Niveles de emergencia
 Estaciones de Monitoreo y Metodología de Medición. La facultad de calificar una estación de monitoreo como EMRPG para dióxido de nitrógeno corresponde a la Superintendencia del Medio Ambiente.
 Las metodologías de medición para el control de la presente norma de calidad serán establecidas por la Superintendencia del Medio Ambiente mediante resolución que se publicará en el Diario Oficial, previo informe del Ministerio del Medio Ambiente.
