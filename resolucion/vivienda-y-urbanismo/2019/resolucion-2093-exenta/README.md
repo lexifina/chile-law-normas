@@ -1,6 +1,6 @@
 # Resolución 2093 EXENTA de 2019, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN Y PROCESO DE SELECCIÓN REGIONAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II, EN LAS MODALIDADES DE PROYECTOS DE CONSTRUCCIÓN DE VIVIENDAS NUEVAS, MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.), DE 2015, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA DE LA REGIÓN DE ARICA Y PARINACOTA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136624&idVersion=2021-11-24>
-- Date: 2021-11-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de noviembre de 2021 (2021-11-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1136624&idVersion=2023-01-07>
+- Date: 2023-01-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de enero de 2023 (2023-01-07))
 - Text layer: html
 - Units: full text (no article headings found)
