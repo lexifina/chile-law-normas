@@ -1,6 +1,6 @@
 # Resolución 1044 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 855 EXENTA (V. Y U.), DE 2022, Y SUS MODIFICACIONES, Y APRUEBA PROYECTO SELECCIONADO SEGÚN LO DISPUESTO EN LA RESOLUCIÓN Nº 855 EXENTA (V. Y U.), DE 2022, QUE LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES DE PROYECTOS PARA LA CONSTRUCCIÓN, REHABILITACIÓN O ADQUISICIÓN DE VIVIENDAS PÚBLICAS PARA EL ARRIENDO, MEDIANTE EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, CONFORME A LA LETRA I) DE LA GLOSA 03 DE VIVIENDA ASOCIADA AL SUBTÍTULO 33, ÍTEM 01, DE LA LEY DE PRESUPUESTOS DEL SECTOR PÚBLICO DEL AÑO 2022
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1180308&idVersion=2022-08-23>
-- Date: 2022-08-23 (LeyChile (BCN), versión «Texto Original» vigente desde el 23 de agosto de 2022 (2022-08-23); publicada en el Diario Oficial el 23 de agosto de 2022, promulgada el 17 de agosto de 2022)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1180308&idVersion=2023-01-07>
+- Date: 2023-01-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de enero de 2023 (2023-01-07))
 - Text layer: html
 - Units: full text (no article headings found)
