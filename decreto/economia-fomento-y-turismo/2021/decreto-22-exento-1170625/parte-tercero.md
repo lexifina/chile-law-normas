@@ -1,1 +1,0 @@
-Artículo tercero: Respecto de todos los vehículos anteriormente individualizados, el Servicio Nacional de Pesca y Acuicultura estará obligado a establecer los controles internos y resguardos que sean aplicables, de acuerdo con lo establecido en el artículo 6º del decreto ley Nº 799, de 1974, del Ministerio del Interior.
