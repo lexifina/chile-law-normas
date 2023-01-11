@@ -1,1 +1,0 @@
-Artículo cuarto: Se deja constancia que los vehículos ya singularizados deben ser guardados, una vez finalizada la jornada de trabajo, en los estacionamientos designados al efecto, por el Servicio Nacional de Pesca y Acuicultura.
