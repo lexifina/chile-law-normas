@@ -1090,3 +1090,11 @@ Paso de personas y
 todo tipo de
 operaciones
 aduaneras
+33. Terminal Permanente Paso de personas
+Marítimo y todo tipo de
+Bahía Chilota operaciones
+aduaneras.
+34. Terminal Permanente Paso de personas
+Marítimo y todo tipo de
+Bahía Azul operaciones
+aduaneras.
