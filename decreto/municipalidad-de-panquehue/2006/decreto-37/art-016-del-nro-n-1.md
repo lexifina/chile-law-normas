@@ -1,0 +1,1 @@
+Artículo Nº 16.- El incumplimiento de pago sobre el derecho de aseo municipal, generará intereses por morosidad, las que se calcularán de acuerdo a la Tabla de Cálculos de Reajuste para Impuestos Morosos, publicada mensualmente por la Tesorería General de la Republica, cuya fórmula indica que es el 1,5% + IPC de intereses progresivo sobre el valor a pagar.

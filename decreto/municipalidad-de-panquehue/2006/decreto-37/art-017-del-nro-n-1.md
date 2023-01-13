@@ -1,0 +1,1 @@
+Artículo Nº 17.- Delégase a la Dirección de Desarrollo Comunitario (DIDECO), la facultad de evaluar y determinar, conforme a los antecedentes presentados por los postulantes, el beneficio de exención o rebaja en el cobro de los derechos de aseo domiciliario.
