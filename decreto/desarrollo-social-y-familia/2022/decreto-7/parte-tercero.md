@@ -2,7 +2,7 @@ Tercero.- El Panel estará constituido por las siguientes personas:
 1) Osvaldo Alejandro Larrañaga Jiménez, RUN 6.844.419-5.
 2) Berta Rivska Teitelboim Grinblatt, RUN 6.386.483-K.
 3) Pablo Marshall Rivera, RUN 7.044.604-9.
-4) Leonardo Andrés Moreno Núñez, RUN 7.689.070-6.
+4) Ernesto Eduardo González Navarrete, RUN 8.707.075-1.
 5) Marcela Cecilia Perticara Torilo, RUN 14.758.597-7.
 6) Orizimba Iris Delgado Becerra, RUN Nº 7.013.598-1.
 7) Sergio Yuri Alejandro Toro Maureira, RUN Nº 12.655.140-1.
