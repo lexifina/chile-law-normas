@@ -1,1 +1,0 @@
-3.- La nueva "Ordenanza Local que Regula el Cierre de Calles y Pasajes por Motivo de Seguridad Ciudadana" de la comuna de Peñalolén, comenzará a regir desde la fecha de su publicación en el Diario Oficial, de acuerdo a la ley Nº 20.499.
