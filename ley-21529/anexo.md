@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la ley N° 19.995, sobre expendio y consumo de bebidas alcohólicas, para facilitar la obtención de patente de salones de música en vivo por parte de los establecimientos que indica, correspondiente al Boletín N° 14.534-06
+La Secretaria abogada del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del numeral 2 del artículo único del proyecto de ley; y por sentencia de 21 de diciembre de 2022, en los autos Rol N° 13.781-22-CPR.
+Se declara:
+Que esta Magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el numeral 2 del artículo único del proyecto de ley que modifica la ley N° 19.925, sobre expendio y consumo de bebidas alcohólicas, para facilitar la obtención de patente de salones de música en vivo por parte de los establecimientos que indica, correspondiente al Boletín N° 14.534-06, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 27 de diciembre de 2022.- María Angélica Barriga Meza, Secretaria.
