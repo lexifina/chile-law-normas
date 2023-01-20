@@ -1,2 +1,0 @@
-Segundo. Los cierres de calles o pasajes existentes al 30 de julio de 2010 deberán regularizar su situación en conformidad a la presente ordenanza y la ley Nº 20.499 hasta el día ocho de febrero de dos mil doce.
-En caso que las calles o pasajes cerrados no fueren regularizados en el plazo estipulado, serán denunciados ante el Juzgado de Policía Local competente, quien podrá ordenar el retiro inmediato del cierre a costa de los residentes involucrados, sin perjuicio de las demás sanciones que establezca la ley y la presente ordenanza.
