@@ -1,1 +1,0 @@
-4.- Publíquese en el Diario Oficial y en la página web de la Municipalidad la nueva "Ordenanza Local que Regula el Cierre de Calles y Pasajes por Motivo de Seguridad Ciudadana" de la comuna de Peñalolén, en conformidad a lo dispuesto en el artículo 48 de la ley Nº 19.880.

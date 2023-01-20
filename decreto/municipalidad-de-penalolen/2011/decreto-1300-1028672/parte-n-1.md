@@ -1,1 +1,0 @@
-1.- Deróguese la ordenanza Nº 15 de fecha uno de junio de dos mil ocho que fija el texto actualizado, coordinado y sistematizado de la "Ordenanza sobre Cierros de Calles y Pasajes", a partir de la fecha de publicación en el Diario Oficial de la nueva ordenanza municipal que regula el cierre de calles y pasajes por motivo de seguridad ciudadana.
