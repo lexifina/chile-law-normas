@@ -1,39 +1,67 @@
 I. CLASIFICACION INSTITUCIONAL
 Corresponde a la agrupación presupuestaria de los organismos que se incluyen en la Ley de Presupuestos del Sector Público, como sigue:
-PARTIDA : Nivel superior de agrupación asignada
-a la Presidencia de la República, al
-Congreso Nacional, al Poder Judicial,
-a la Contraloría General de la
-República, Ministerio Público, a cada
-uno de los diversos Ministerios y a la
-Partida "Tesoro Público" que
-contiene la estimación de ingresos del
-Fisco y de los gastos y aportes de
+PARTIDA : Nivel superior de
+agrupación asignada
+a la Presidencia
+de la República, al
+Congreso Nacional,
+al Poder Judicial,
+a la Contraloría
+General de la
+República,
+Ministerio Público,
+a cada uno de los
+diversos Ministerios
+y a la Partida
+"Tesoro Público" que
+contiene la
+estimación de
+ingresos del
+Fisco y de los
+gastos y aportes de
 cargo fiscal.
-CAPITULO : Subdivisión de la Partida, que
-corresponde a cada uno de los
-organismos que se identifican con
-presupuestos aprobados en forma
-directa en la Ley de Presupuestos.
-PROGRAMA : División presupuestaria de los
-Capítulos, en relación a funciones
-u objetivos específicos identificados
-dentro de los presupuestos de los
+CAPITULO : Subdivisión de
+la Partida, que
+corresponde a
+cada uno de los
+organismos que
+se identifican con
+presupuestos
+aprobados en forma
+directa en la
+Ley de Presupuestos.
+PROGRAMA : División
+presupuestaria de los
+Capítulos, en relación
+a funciones u objetivos
+específicos identificados
+dentro de los
+presupuestos de los
 organismos públicos.
 II. CLASIFICACION POR OBJETO O NATURALEZA
 Corresponde al ordenamiento de las transacciones presupuestarias de acuerdo con su origen, en lo referente a los ingresos, y a los motivos a que se destinen los recursos, en lo que respecta a los gastos. Contiene las siguientes divisiones:
-SUBTITULO : Agrupación de operaciones
-presupuestarias de
-características o naturaleza
-homogénea, que comprende un
+SUBTITULO : Agrupación de
+operaciones
+presupuestarias
+de características
+o naturaleza
+homogénea, que
+comprende un
 conjunto de ítem.
-ITEM : Representa un "motivo
-significativo" de ingreso o
+ITEM : Representa un
+"motivo
+significativo"
+de ingreso o
 gasto.
-ASIGNACION : Corresponde a un "motivo
-específico" del ingreso o gasto.
-SUB-ASIGNACION : Subdivisión de la asignación en
-conceptos de "naturaleza más
+ASIGNACION : Corresponde a
+un "motivo
+específico"
+del ingreso o
+gasto.
+SUB-ASIGNACION : Subdivisión
+de la asignación
+en conceptos
+de "naturaleza más
 particularizada".
 III. CLASIFICACION POR MONEDAS
 Corresponde a la identificación presupuestaria en forma separada, de ingresos y gastos en moneda nacional y en monedas extranjeras convertidas a dólares.
@@ -53,69 +81,126 @@ INGRESOS
 01 IMPUESTOS
 01 Impuestos a la Renta
 001 Primera Categoría
-002 Segunda Categoría, Sueldos,
-Salarios y Pensiones
+002 Segunda Categoría,
+Sueldos,
+Salarios
+y Pensiones
 003 Global Complementario
 004 Adicional
-005 Tasa 40% DL N° 2.398 de 1978
-006 Artículo 21 Ley Impuesto a la
-Renta
+005 Tasa 40%
+DL N° 2.398
+de 1978
+006 Artículo 21
+Ley Impuesto
+a la Renta
 007 Término de Giro
 Subt. Item Asig.
-02 Impuesto al Valor Agregado
-001 Tasa General Débitos
-002 Tasa General Créditos
-101 Tasas Especiales Débitos
-102 Tasas Especiales Créditos
-201 Tasa General de Importaciones
-03 Impuestos a Productos Específicos
-001 Tabacos, Cigarros y Cigarrillos
-002 Derechos de Explotación ENAP
-003 Gasolinas, Petróleo Diesel y Otros
-01 03 004 Derechos de Extracción Ley de Pesca
-04 Impuestos a los Actos Jurídicos
-05 Impuestos al Comercio Exterior
-001 Derechos Específicos de
+02 Impuesto al
+Valor Agregado
+001 Tasa General
+Débitos
+002 Tasa General
+Créditos
+101 Tasas Especiales
+Débitos
+102 Tasas Especiales
+Créditos
+201 Tasa General de
+Importaciones
+03 Impuestos a
+Productos
+Específicos
+001 Tabacos,
+Cigarros y
+Cigarrillos
+002 Derechos de
+Explotación ENAP
+003 Gasolinas,
+Petróleo
+Diesel y Otros
+01 03 004 Derechos de
+Extracción Ley de Pesca
+04 Impuestos a los
+Actos Jurídicos
+05 Impuestos al
+Comercio Exterior
+001 Derechos
+Específicos de
 Internación
 002 Derechos Ad-Valorem
 003 Otros
 004 Sistemas de Pago
 06 Impuestos Varios
-001 Herencias y Donaciones
+001 Herencias y
+Donaciones
 002 Patentes Mineras
 004 Juegos de Azar
 006 Otros
-07 Otros Ingresos Tributarios
-001 Reajuste de Impuestos de
+07 Otros Ingresos
+Tributarios
+001 Reajuste de Impuestos
+de Declaración Anual
+002 Multas e Intereses
+por Impuestos
+09 Sistema de Pago
+de Impuestos
+001 Pagos Provisionales
+del Año
+002 Créditos para
 Declaración Anual
-002 Multas e Intereses por Impuestos
-09 Sistema de Pago de Impuestos
-001 Pagos Provisionales del Año
-002 Créditos para Declaración Anual
 de Renta
-003 Devoluciones Determinadas
-Declaración Anual de Renta
-004 Devoluciones de Renta
-005 Reintegro de Devoluciones de Renta
-101 IVA Remanente Crédito del Período
-102 IVA Remanente Crédito Períodos
+003 Devoluciones
+Determinadas
+Declaración
+Anual de Renta
+004 Devoluciones
+de Renta
+005 Reintegro de
+Devoluciones
+de Renta
+101 IVA Remanente
+Crédito del
+Período
+102 IVA Remanente
+Crédito Períodos
 Anteriores
-103 Devoluciones de IVA
-104 Reintegro de Devoluciones de IVA
-201 Devoluciones de Aduanas
-202 Devoluciones de Otros Impuestos
-301 Fluctuación Deudores del Período
-302 Fluctuación Deudores de Períodos
+103 Devoluciones de
+IVA
+104 Reintegro de
+Devoluciones de
+IVA
+201 Devoluciones de
+Aduanas
+202 Devoluciones de
+Otros Impuestos
+301 Fluctuación
+Deudores del
+Período
+302 Fluctuación
+Deudores de
+Períodos
 Anteriores
-303 Reajuste por Pago Fuera de Plazo
-401 Diferencias de Pago
-501 Impuestos de Declaración y Pago
-Simultáneo Mensual de Empresas
+303 Reajuste por
+Pago Fuera de
+Plazo
+401 Diferencias de
+Pago
+501 Impuestos de
+Declaración y
+Pago
+Simultáneo
+Mensual de
+Empresas
 Constructoras
-502 Recuperación Peajes Ley N° 19.764
-601 Aplicación Artículo 8° Ley N°
+502 Recuperación
+Peajes
+Ley N° 19.764
+601 Aplicación
+Artículo 8°
+Ley N°
 18.566
-701 Conversión de Pagos en Moneda
+701 Conversión
+de Pagos en Moneda
 Extranjera
 03 TRIBUTOS SOBRE EL USO DE BIENES Y
 LA REALIZACION DE ACTIVIDADES
@@ -123,79 +208,130 @@ LA REALIZACION DE ACTIVIDADES
 001 Patentes Municipales
 002 Derechos de Aseo
 003 Otros derechos
-004 Derechos de Explotación
+004 Derechos de
+Explotación
 999 Otras
-02 Permisos y Licencias
-001 Permisos de Circulación
-002 Licencias de Conducir y similares
+02 Permisos y
+Licencias
+001 Permisos de
+Circulación
+002 Licencias de
+Conducir y
+similares
 999 Otros
-03 Participación en Impuesto
-Territorial - Art. 37 D.L.
+03 Participación
+en Impuesto
+Territorial -
+Art. 37 D.L.
 N° 3.063, de 1979
 04 SUPRIMIDO
 99 Otros Tributos
-04 IMPOSICIONES PREVISIONALES
-01 Aportes del Empleador
-001 Cotizaciones para la Ley de
-Accidentes del Trabajo
+04 IMPOSICIONES
+PREVISIONALES
+01 Aportes del
+Empleador
+001 Cotizaciones
+para la Ley de
+Accidentes del
+Trabajo
 999 Otros
-02 Aportes del Trabajador
-001 Cotizaciones para el Fondo de
-Pensiones
-002 Cotizaciones para Salud
+02 Aportes del
+Trabajador
+001 Cotizaciones
+para el Fondo
+de Pensiones
+002 Cotizaciones
+para Salud
 999 Otros
 05 TRANSFERENCIAS CORRIENTES
 01 Del Sector Privado
 Subt. Item Asig.
-02 Del Gobierno Central
-03 De Otras Entidades Públicas
-04 De Empresas Públicas no
+02 Del Gobierno
+Central
+03 De Otras
+Entidades
+Públicas
+04 De Empresas
+Públicas no
 Financieras
-05 De Empresas Públicas Financieras
-06 De Gobiernos Extranjeros
-07 De Organismos Internacionales
+05 De Empresas
+Públicas
+Financieras
+06 De Gobiernos
+Extranjeros
+07 De Organismos
+Internacionales
 06 RENTAS DE LA PROPIEDAD
-01 Arriendo de Activos No Financieros
+01 Arriendo de Activos
+No Financieros
 02 Dividendos
 03 Intereses
-04 Participación de Utilidades
-99 Otras Rentas de la Propiedad
+04 Participación de
+Utilidades
+99 Otras Rentas de la
+Propiedad
 07 INGRESOS DE OPERACION
 01 Venta de Bienes
 02 Venta de Servicios
-08 OTROS INGRESOS CORRIENTES
-01 Recuperaciones y Reembolsos por
+08 OTROS INGRESOS
+CORRIENTES
+01 Recuperaciones y
+Reembolsos por
 Licencias Médicas
-001 Reembolsos Art. 4° Ley N° 19.345
-y Ley Nº 19.117 Art. Único
-002 Recuperaciones Art. 12 Ley
-N° 18.196 y Ley Nº 19.117 Art.
-Único
-02 Multas y Sanciones Pecuniarias
-03 Participación del Fondo Común
-Municipal - Art. 38 D.L. N° 3.063,
+001 Reembolsos
+Art. 4°
+Ley N° 19.345
+y Ley Nº 19.117
+Art. Único
+002 Recuperaciones
+Art. 12 Ley
+N° 18.196 y
+Ley Nº 19.117
+Art. Único
+02 Multas y
+Sanciones
+Pecuniarias
+03 Participación
+del Fondo Común
+Municipal -
+Art. 38 D.L.
+N° 3.063,
 de 1979
-001 Participación Anual
-002 Compensaciones Fondo Común
+001 Participación
+Anual
+002 Compensaciones
+Fondo Común
 Municipal
 003 Aportes Extraordinarios
-004 Compensación Ley N° 19.850
+004 Compensación
+Ley N° 19.850
 005 SUPRIMIDA
-04 Fondos de Terceros
+04 Fondos de
+Terceros
 99 Otros
 001 Devoluciones y Reintegros no
-Provenientes de Impuestos
+Provenientes
+de Impuestos
 002 SUPRIMIDA
-003 Fondos en Administración en Banco
+003 Fondos en
+Administración
+en Banco
 Central
-004 Integros Ley N° 19.030
-100 Administradora del Fondo para Bonificación por Retiro.
+004 Integros
+Ley N° 19.030
+100 Administradora
+del Fondo para
+Bonificación por
+Retiro.
 999 Otros
 09 APORTE FISCAL
 01 Libre
-02 Servicio de la Deuda Interna
-03 Servicio de la Deuda Externa
-10 VENTA DE ACTIVOS NO FINANCIEROS
+02 Servicio de
+la Deuda Interna
+03 Servicio de la
+Deuda Externa
+10 VENTA DE ACTIVOS
+NO FINANCIEROS
 01 Terrenos
 02 Edificios
 03 Vehículos
@@ -203,128 +339,201 @@ Central
 05 Máquinas y Equipos
 06 Equipos Informáticos
 07 Programas Informáticos
-99 Otros Activos no Financieros
-11 VENTA DE ACTIVOS FINANCIEROS
-01 Venta o Rescate de Títulos y
+99 Otros Activos
+no Financieros
+11 VENTA DE ACTIVOS
+FINANCIEROS
+01 Venta o Rescate
+de Títulos y
 Valores
 001 Depósitos a Plazo
-002 Pactos de Retrocompra
-003 Cuotas de Fondos Mutuos
+002 Pactos de
+Retrocompra
+003 Cuotas de
+Fondos Mutuos
 004 Bonos o Pagarés
 005 Letras Hipotecarias
 999 Otros
 02 Venta de Acciones y
-Participaciones de Capital
-03 Operaciones de Cambio
-99 Otros Activos Financieros
-12 RECUPERACION DE PRESTAMOS
+Participaciones
+de Capital
+03 Operaciones de
+Cambio
+99 Otros Activos
+Financieros
+12 RECUPERACION DE
+PRESTAMOS
 01 De Asistencia Social
 02 Hipotecarios
 03 Pignoraticios
 04 De Fomento
 05 Médicos
-06 Por Anticipos a Contratistas
-07 Por Anticipos por Cambio de
+06 Por Anticipos a
+Contratistas
+07 Por Anticipos por
+Cambio de
 Residencia
-09 Por Ventas a Plazo
-10 Ingresos por Percibir
+09 Por Ventas a
+Plazo
+10 Ingresos por
+Percibir
 Subt. Item Asig.
-13 TRANSFERENCIAS PARA GASTOS
+13 TRANSFERENCIAS
+PARA GASTOS
 DE CAPITAL
 01 Del Sector Privado
-02 Del Gobierno Central
-03 De Otras Entidades Públicas
-04 De Empresas Públicas no
+02 Del Gobierno
+Central
+03 De Otras
+Entidades Públicas
+04 De Empresas
+Públicas no
 Financieras
-05 De Empresas Públicas Financieras
-06 De Gobiernos Extranjeros
-07 De Organismos Internacionales
+05 De Empresas
+Públicas Financieras
+06 De Gobiernos
+Extranjeros
+07 De Organismos
+Internacionales
 14 ENDEUDAMIENTO
-01 Endeudamiento Interno
-001 Colocación de Valores
+01 Endeudamiento
+Interno
+001 Colocación de
+Valores
 002 Empréstitos
-003 Créditos de Proveedores
-02 Endeudamiento Externo
-001 Colocación de Valores
+003 Créditos de
+Proveedores
+02 Endeudamiento
+Externo
+001 Colocación de
+Valores
 002 Empréstitos
-003 Créditos de Proveedores
-15 SALDO INICIAL DE CAJA
+003 Créditos de
+Proveedores
+15 SALDO INICIAL
+DE CAJA
 Subt. Item Asig.
 GASTOS
 21 GASTOS EN PERSONAL
 01 Personal de Planta
 001 Sueldos y Sobresueldos
 002 Aportes del Empleador
-003 Asignaciones por Desempeño
-004 Remuneraciones Variables
-005 Aguinaldos y Bonos
+003 Asignaciones
+por Desempeño
+004 Remuneraciones
+Variables
+005 Aguinaldos y
+Bonos
 02 Personal a Contrata
-001 Sueldos y Sobresueldos
-002 Aportes del Empleador
-003 Asignaciones por Desempeño
-004 Remuneraciones Variables
-005 Aguinaldos y Bonos
-03 Otras Remuneraciones
+001 Sueldos y
+Sobresueldos
+002 Aportes del
+Empleador
+003 Asignaciones
+por Desempeño
+004 Remuneraciones
+Variables
+005 Aguinaldos y
+Bonos
+03 Otras
+Remuneraciones
 001 Honorarios a Suma
-Alzada - Personas Naturales
-002 Honorarios Asimilados a Grados
+Alzada -
+Personas Naturales
+002 Honorarios
+Asimilados a Grados
 003 Jornales
-004 Remuneraciones Reguladas por
+004 Remuneraciones
+Reguladas por
 el Código del Trabajo
-005 Suplencias y Reemplazos
-006 Personal a Trato y/o Temporal
+005 Suplencias y
+Reemplazos
+006 Personal a Trato
+y/o Temporal
 007 Alumnos en Práctica
 999 Otras
-04 Otros Gastos en Personal
-001 Asignación de Traslado
+04 Otros Gastos en
+Personal
+001 Asignación de
+Traslado
 002 Dieta Parlamentaria
-003 Dietas a Juntas, Consejos
+003 Dietas a
+Juntas, Consejos
 y Comisiones
-004 Prestaciones de Servicios
-en Programas Comunitarios.
-22 BIENES Y SERVICIOS DE CONSUMO
+004 Prestaciones de
+Servicios
+en Programas
+Comunitarios.
+22 BIENES Y SERVICIOS
+DE CONSUMO
 01 Alimentos y Bebidas
 001 Para Personas
 002 Para Animales
-02 Textiles, Vestuario y Calzado
-001 Textiles y Acabados Textiles
-002 Vestuario, Accesorios y Prendas
+02 Textiles, Vestuario
+y Calzado
+001 Textiles y Acabados
+Textiles
+002 Vestuario,
+Accesorios y Prendas
 Diversas
 003 Calzado
-03 Combustibles y Lubricantes
+03 Combustibles y
+Lubricantes
 001 Para Vehículos
-002 Para Maquinarias, Equipos
-de Producción, Tracción y
+002 Para Maquinarias,
+Equipos
+de Producción,
+Tracción y
 Elevación
 003 Para Calefacción
 999 Para Otros
-04 Materiales de Uso o Consumo
-001 Materiales de Oficina
-002 Textos y Otros Materiales
+04 Materiales de
+Uso o Consumo
+001 Materiales de
+Oficina
+002 Textos y Otros
+Materiales
 de Enseñanza
-003 Productos Químicos
-004 Productos Farmacéuticos
-005 Materiales y Utiles Quirúrgicos
-006 Fertilizantes, Insecticidas,
-Fungicidas y Otros
-007 Materiales y Utiles de Aseo
-008 Menaje para Oficina, Casino
+003 Productos
+Químicos
+004 Productos
+Farmacéuticos
+005 Materiales y
+Utiles Quirúrgicos
+006 Fertilizantes,
+Insecticidas,
+Fungicidas y
+Otros
+007 Materiales y
+Utiles de Aseo
+008 Menaje para
+Oficina, Casino
 y Otros
-009 Insumos, Repuestos y Accesorios
+009 Insumos,
+Repuestos
+y Accesorios
 Computacionales
-010 Materiales para Mantenimiento
-y Reparaciones de Inmuebles
-011 Repuestos y Accesorios para
-Mantenimiento y Reparaciones
+010 Materiales para
+Mantenimiento
+y Reparaciones
+de Inmuebles
+011 Repuestos y
+Accesorios para
+Mantenimiento
+y Reparaciones
 de Vehículos
-012 Otros Materiales, Repuestos
+012 Otros Materiales,
+Repuestos
 y Utiles Diversos
 013 Equipos Menores
-014 Productos Elaborados de Cuero,
+014 Productos Elaborados
+de Cuero,
 Caucho y Plásticos
-015 Productos Agropecuarios y
+015 Productos
+Agropecuarios y
 Forestales
-016 Materias Primas y Semielaboradas
+016 Materias Primas y
+Semielaboradas
 999 Otros
 Subt. Item Asig.
 05 Servicios Básicos
@@ -335,29 +544,42 @@ Subt. Item Asig.
 005 Telefonía Fija
 006 Telefonía Celular
 007 Acceso a Internet
-008 Enlaces de Telecomunicaciones
+008 Enlaces de
+Telecomunicaciones
 999 Otros
-06 Mantenimiento y Reparaciones
-001 Mantenimiento y Reparación
+06 Mantenimiento y
+Reparaciones
+001 Mantenimiento y
+Reparación
 de Edificaciones
-002 Mantenimiento y Reparación de
+002 Mantenimiento y
+Reparación de
 Vehículos
-003 Mantenimiento y Reparación
+003 Mantenimiento y
+Reparación
 Mobiliarios y Otros
-004 Mantenimiento y Reparación de
-Máquinas y Equipos de Oficina
-005 Mantenimiento y Reparación de
-Maquinaria y Equipos de Producción
-006 Mantenimiento y Reparación de
-Otras Maquinarias y Equipos
-007 Mantenimiento y Reparación
+004 Mantenimiento y
+Reparación de
+Máquinas y Equipos
+de Oficina
+005 Mantenimiento y
+Reparación de
+Maquinaria y
+Equipos de Producción
+006 Mantenimiento y
+Reparación de
+Otras Maquinarias
+y Equipos
+007 Mantenimiento y
+Reparación
 de Equipos Informáticos
 999 Otros
 07 Publicidad y Difusión
-001 Servicios de Publicidad
+001 Servicios
+de Publicidad
 002 Servicios de Impresión
-003 Servicios de Encuadernación y
-Empaste
+003 Servicios de Encuadernación
+y Empaste
 999 Otros
 08 Servicios Generales
 001 Servicios de Aseo
@@ -367,156 +589,242 @@ de Jardines
 004 Servicios de Mantención de
 Alumbrado Público.
 005 Servicios de Mantención de Semáforos
-006 Servicios de Mantención de
-Señalizaciones de
+006 Servicios de Mantención
+de Señalizaciones de
 Tránsito.
-007 Pasajes, Fletes y Bodegajes
-008 Salas Cunas y/o Jardines
+007 Pasajes, Fletes
+y Bodegajes
+008 Salas Cunas y/o
+Jardines
 Infantiles
-009 Servicios de Pago y Cobranza
-010 Servicios de Suscripción y
+009 Servicios de
+Pago y Cobranza
+010 Servicios de
+Suscripción y
 Similares.
-011 Servicios de Producción y
-Desarrollo de Eventos.
+011 Servicios de
+Producción y
+Desarrollo de
+Eventos.
 999 Otros
 09 Arriendos
 001 Arriendo de Terrenos
 002 Arriendo de Edificios
 003 Arriendo de Vehículos
-004 Arriendo de Mobiliario y Otros
-005 Arriendo de Máquinas y Equipos
-006 Arriendo de Equipos Informáticos
+004 Arriendo de
+Mobiliario y Otros
+005 Arriendo de
+Máquinas y Equipos
+006 Arriendo de
+Equipos Informáticos
 999 Otros
-10 Servicios Financieros y de Seguros
-001 Gastos Financieros por Compra y
-Venta de Títulos y Valores
-002 Primas y Gastos de Seguros
-003 Servicios de Giros y Remesas
+10 Servicios
+Financieros y
+de Seguros
+001 Gastos Financieros
+por Compra y
+Venta de Títulos
+y Valores
+002 Primas y Gastos
+de Seguros
+003 Servicios de
+Giros y Remesas
 004 Gastos Bancarios
 999 Otros
-11 Servicios Técnicos y Profesionales
-001 Estudios e Investigaciones
+11 Servicios
+Técnicos y
+Profesionales
+001 Estudios e
+Investigaciones
 002 Cursos de Capacitación
-003 Servicios Informáticos
+003 Servicios
+Informáticos
 999 Otros
-12 Otros Gastos en Bienes y Servicios
+12 Otros Gastos en
+Bienes y Servicios
 de Consumo
 001 Gastos Reservados
 002 Gastos Menores
 003 Gastos de Representación,
 Protocolo y Ceremonial
-004 Intereses, Multas y Recargos
+004 Intereses, Multas y
+Recargos
 005 Derechos y Tasas
 006 Contribuciones
 999 Otros
-23 PRESTACIONES DE SEGURIDAD SOCIAL
+23 PRESTACIONES DE
+SEGURIDAD SOCIAL
 01 Prestaciones Previsionales
 001 Jubilaciones, Pensiones y
 Montepíos
 002 Bonificaciones
 003 Bono de Reconocimiento
-004 Desahucios e Indemnizaciones
-005 Fondo de Seguro Social de los
+004 Desahucios e
+Indemnizaciones
+005 Fondo de Seguro
+Social de los
 Empleados Públicos
 006 Asignación por Muerte
 007 Seguro de Vida
-008 Devolución de Imposiciones
-009 Bonificaciones de Salud
-010 Subsidios de Reposo Preventivo
-011 Subsidio de Enfermedad y Medicina
+008 Devolución de
+Imposiciones
+009 Bonificaciones de
+Salud
+010 Subsidios de Reposo
+Preventivo
+011 Subsidio de
+Enfermedad y Medicina
 Curativa
-012 Subsidios por Accidentes del
+012 Subsidios por
+Accidentes del
 Trabajo
-013 Subsidios de Reposo Maternal,
-Artículo 196 Código del Trabajo
-014 Subsidio Cajas de Compensación
+013 Subsidios de Reposo
+Maternal,
+Artículo 196
+Código del Trabajo
+014 Subsidio Cajas de
+Compensación
 de Asignación Familiar
-015 Aporte Fondo de Cesantía Solidario
+015 Aporte Fondo de
+Cesantía Solidario
 Ley N° 19.728
 Subt. Item Asig.
-02 Prestaciones de Asistencia Social
+02 Prestaciones de
+Asistencia Social
 001 Asignación Familiar
 002 Pensiones Asistenciales
-003 Garantía Estatal Pensiones Mínimas
-004 Ayudas Económicas y Otros Pagos
+003 Garantía Estatal
+Pensiones Mínimas
+004 Ayudas Económicas
+y Otros Pagos
 Preventivos
-005 Subsidios de Reposo Maternal y
+005 Subsidios de Reposo
+Maternal y
 Cuidado del Niño
-006 Subsidio de Cesantía
-012 Aporte Familiar Permanente de marzo
-013 Garantía Estatal Artículo 82 DL Nº 3.500
-03 Prestaciones Sociales del
+006 Subsidio
+de
+Cesantía
+012 Aporte Familiar
+Permanente
+de marzo
+013 Garantía Estatal
+Artículo 82
+DL Nº 3.500
+03 Prestaciones
+Sociales del
 Empleador
-001 Indemnización de Cargo Fiscal
+001 Indemnización de
+Cargo Fiscal
 002 Beneficios Médicos
-003 Fondo Retiro Funcionarios
-Públicos Ley Nº 19.882
-004 Otras indemnizaciones
-012 Aporte Familiar Permanente de marzo
+003 Fondo Retiro
+Funcionarios
+Públicos Ley
+Nº 19.882
+004 Otras
+indemnizaciones
+012 Aporte Familiar
+Permanente de marzo
 24 TRANSFERENCIAS CORRIENTES
 01 Al Sector Privado
 02 Al Gobierno Central
-03 A Otras Entidades Públicas
-04 A Empresas Públicas no Financieras
-05 A Empresas Públicas Financieras
-06 A Gobiernos Extranjeros
-07 A Organismos Internacionales Podrá
-incluir las gastos que se
-efectúen en virtud de convenios
-o contratos con Organismos
-Internacionales, con acuerdo
-a la normativa vigente.
+03 A Otras Entidades
+Públicas
+04 A Empresas Públicas
+no Financieras
+05 A Empresas Públicas
+Financieras
+06 A Gobiernos
+Extranjeros
+07 A Organismos
+Internacionales
+Podrá incluir
+los gastos que se
+efectúen en
+virtud de convenios
+o contratos con
+Organismos
+Internacionales,
+con acuerdo
+a la normativa
+vigente.
 25 INTEGROS AL FISCO
 01 Impuestos
-02 Anticipos y/o Utilidades
+02 Anticipos
+y/o Utilidades
 03 Excedentes de Caja
-99 Otros Integros al Fisco
+99 Otros Integros al
+Fisco
 26 OTROS GASTOS CORRIENTES
 01 Devoluciones
-02 Compensaciones por Daños a
-Terceros y/o a la Propiedad
-También comprende los gastos
-por conceptos de indemnizaciones
-y todo tipo de gasto que surja
-de reclamaciones administrativas
-o judiciales, con motivo de
-contratos por iniciativas de
-inversión cerrados en el Banco
-Integrado de Proyectos, que no
-puedan imputarse en otro ítem
+02 Compensaciones por
+Daños a
+Terceros y/o a la
+Propiedad
+También comprende
+los gastos
+por conceptos de
+indemnizaciones
+y todo tipo de gasto
+que surja
+de reclamaciones
+administrativas
+o judiciales, con
+motivo de contratos
+por iniciativas de
+inversión cerrados
+en el Banco Integrado
+de Proyectos, que no
+puedan imputarse
+en otro ítem
 o subtítulo. En el acto
-administrativo que dispone el
-pago se deberá asociar la
+administrativo que
+dispone el pago se
+deberá asociar la
 respectiva imputación con
-el correspondiente proyecto
+el correspondiente
+proyecto
 de inversión.
 03 2% Constitucional
-04 Aplicación Fondos de Terceros
+04 Aplicación Fondos de
+Terceros
 27 APORTE FISCAL LIBRE
-28 APORTE FISCAL PARA SERVICIO DE
+28 APORTE FISCAL PARA
+SERVICIO DE
 LA DEUDA
-29 ADQUISICION DE ACTIVOS NO
+29 ADQUISICION DE
+ACTIVOS NO
 FINANCIEROS
 01 Terrenos
 02 Edificios
 03 Vehículos
 04 Mobiliario y Otros
 05 Máquinas y Equipos
-001 Máquinas y Equipos de Oficina
-002 Maquinarias y Equipos para la
+001 Máquinas y Equipos
+de Oficina
+002 Maquinarias y Equipos
+para la
 Producción
 999 Otras
 06 Equipos Informáticos
-001 Equipos Computacionales y
+001 Equipos
+Computacionales y
 Periféricos
-002 Equipos de Comunicaciones
-para Redes Informáticas
-07 Programas Informáticos
-001 Programas Computacionales
-002 Sistemas de Información
-99 Otros Activos no Financieros
-30 ADQUISICION DE ACTIVOS FINANCIEROS
-01 Compra de Títulos y Valores
+002 Equipos de
+Comunicaciones
+para Redes
+Informáticas
+07 Programas
+Informáticos
+001 Programas
+Computacionales
+002 Sistemas de
+Información
+99 Otros Activos no
+Financieros
+30 ADQUISICION DE
+ACTIVOS FINANCIEROS
+01 Compra de Títulos
+y Valores
 001 Depósitos a Plazo
 002 Pactos de Retrocompra
 003 Cuotas de Fondos Mutuos
@@ -524,12 +832,16 @@ para Redes Informáticas
 005 Letras Hipotecarias
 999 Otros
 02 Compra de Acciones y
-Participaciones de Capital
+Participaciones de
+Capital
 03 Operaciones de Cambio
-99 Otros Activos Financieros
-31 INICIATIVAS DE INVERSION
+99 Otros Activos
+Financieros
+31 INICIATIVAS DE
+INVERSION
 01 Estudios Básicos
-001 Gastos Administrativos
+001 Gastos
+Administrativos
 002 Consultorías
 02 Proyectos
 001 Gastos Administrativos
@@ -551,24 +863,31 @@ Subt. Item Asig.
 03 Pignoraticios
 04 De Fomento
 05 Médicos
-06 Por Anticipos a Contratistas
-07 Por Anticipos por Cambio de
+06 Por Anticipos a
+Contratistas
+07 Por Anticipos por
+Cambio de
 Residencia
 09 Por Ventas a Plazo
 33 TRANSFERENCIAS DE CAPITAL
 01 Al Sector Privado
 02 Al Gobierno Central
 03 A Otras Entidades Públicas
-04 A Empresas Públicas no Financieras
-05 A Empresas Públicas Financieras
+04 A Empresas Públicas no
+Financieras
+05 A Empresas Públicas
+Financieras
 06 A Gobiernos Extranjeros
-07 A Organismos Internacionales
+07 A Organismos
+Internacionales
 34 SERVICIO DE LA DEUDA
-01 Amortización Deuda Interna
+01 Amortización Deuda
+Interna
 001 Rescate de Valores
 002 Empréstitos
 003 Créditos de Proveedores
-02 Amortización Deuda Externa
+02 Amortización Deuda
+Externa
 001 Rescate de Valores
 002 Empréstitos
 003 Créditos de Proveedores
@@ -596,120 +915,174 @@ Deuda Externa
 Sub. Item Asig.
 CLASIFICADOR DE INGRESOS
 01 IMPUESTOS
-Comprende los ingresos recaudados
-exclusivamente por el Estado, por vía
-tributaria, por concepto de impuestos
-directos e indirectos provenientes de
-transferencias obligatorias de agentes
-económicos, exigidas por la autoridad
-competente, sin ofrecer a cambio una
+Comprende los ingresos
+recaudados exclusivamente
+por el Estado, por vía
+tributaria, por concepto
+de impuestos directos e
+indirectos provenientes de
+transferencias
+obligatorias de agentes
+económicos, exigidas
+por la autoridad
+competente, sin ofrecer
+a cambio una
 contraprestación directa.
 01 IMPUESTOS A LA RENTA
-Corresponde al gravamen sobre el ingreso,
-las utilidades y las ganancias de
-capital, aplicado a las personas
-naturales y jurídicas, de acuerdo a lo
-dispuesto en el artículo 1° del decreto
+Corresponde al gravamen
+sobre el ingreso,
+las utilidades y las
+ganancias de
+capital, aplicado a las
+personas naturales y
+jurídicas, de acuerdo a lo
+dispuesto en el artículo 1°
+del decreto
 ley N° 824, de 1974.
 02 IMPUESTO AL VALOR AGREGADO
-Impuesto sobre los bienes y servicios
-recaudado en etapas por las empresas,
-pero cobrado en última instancia y en
-su totalidad a los compradores finales,
-de acuerdo a lo establecido en el decreto
+Impuesto sobre los bienes y
+servicios recaudado en etapas
+por las empresas,
+pero cobrado en última
+instancia y en
+su totalidad a los
+compradores finales,
+de acuerdo a lo
+establecido en el decreto
 ley N° 825, de 1974.
 03 IMPUESTOS A PRODUCTOS ESPECIFICOS
-Impuestos selectivos que gravan a una
+Impuestos selectivos que
+gravan a una
 gama limitada de productos.
 04 IMPUESTOS A LOS ACTOS JURIDICOS
-Comprende los impuestos sobre la emisión,
-compra y venta de valores, los impuestos
-sobre los cheques y otras formas de pago
-y los impuestos sobre transacciones
-legales específicas, como la validación
+Comprende los impuestos
+sobre la emisión,
+compra y venta de valores,
+los impuestos sobre los
+cheques y otras formas de pago
+y los impuestos sobre
+transacciones legales
+específicas, como la validación
 de contratos.
 05 IMPUESTOS AL COMERCIO EXTERIOR
-Corresponde a los ingresos provenientes
-de los impuestos que gravan el comercio
+Corresponde a los ingresos
+provenientes de los impuestos
+que gravan el comercio
 exterior.
 06 IMPUESTOS VARIOS
-Incluye el ingreso procedente de los
-impuestos aplicados predominantemente
-sobre una base o bases diferentes de
-las descritas en las categorías de
+Incluye el ingreso
+procedente de los
+impuestos aplicados
+predominantemente
+sobre una base o
+bases diferentes de
+las descritas en
+las categorías de
 impuestos anteriores.
 07 OTROS INGRESOS TRIBUTARIOS
-Incluye los ingresos provenientes de la
-aplicación de factores de reajuste o
-actualización sobre los impuestos de
-declaración anual, y de la aplicación
-de intereses y multas sobre los impuestos
-no pagados en su oportunidad.
+Incluye los ingresos
+provenientes de la
+aplicación de factores
+de reajuste o
+actualización sobre los
+impuestos de
+declaración anual, y
+de la aplicación
+de intereses y multas
+sobre los impuestos
+no pagados en su
+oportunidad.
 09 SISTEMA DE PAGO DE IMPUESTOS
 Corresponde a los diferentes
-procedimientos contables implementados
-para el registro y administración del
+procedimientos contables
+implementados para el registro
+y administración del
 movimiento tributario del período.
-03 TRIBUTOS SOBRE EL USO DE BIENES Y LA
-REALIZACION DE ACTIVIDADES
-Comprende los ingresos de naturaleza
-coercitiva, asociados a la propiedad que
-ejerce el Estado sobre determinados
-bienes y a las autorizaciones que otorga
-para la realización de ciertas
-actividades, que por su naturaleza
+03 TRIBUTOS SOBRE EL USO DE BIENES
+Y LA REALIZACION DE ACTIVIDADES
+Comprende los ingresos de
+naturaleza coercitiva,
+asociados a la propiedad que
+ejerce el Estado sobre
+determinados bienes y a
+las autorizaciones que
+otorga para la realización
+de ciertas actividades,
+que por su naturaleza
 requieren ser reguladas.
 01 PATENTES Y TASAS POR DERECHOS
-Son entradas, provenientes de la
-propiedad que el Estado ejerce sobre
-determinados bienes, por la autorización
-para el ejercicio de ciertas actividades,
-por la obtención de ciertos servicios
+Son entradas, provenientes
+de la propiedad que el Estado
+ejerce sobre determinados bienes,
+por la autorización
+para el ejercicio de ciertas
+actividades, por la obtención
+de ciertos servicios
 estatales, etc.
-Comprende las siguientes asignaciones:
+Comprende las siguientes
+asignaciones:
 001 Patentes Municipales
 002 Derechos de Aseo
 003 Otros Derechos
 004 Derechos de Explotación
 999 Otras
 02 PERMISOS Y LICENCIAS
-Corresponde a los ingresos provenientes
-del cobro por autorizaciones de carácter
-obligatorio para realizar ciertas
+Corresponde a los ingresos
+provenientes
+del cobro por
+autorizaciones de carácter
+obligatorio para
+realizar ciertas
 actividades.
-Comprende las siguientes asignaciones:
+Comprende las siguientes
+asignaciones:
 001 Permisos de Circulación
-002 Licencias de Conducir y similares
+002 Licencias de Conducir y
+similares
 999 Otros
 03 PARTICIPACION EN IMPUESTO
 TERRITORIAL - ART. 37 D.L.
 N° 3.063, DE 1979
 04 SUPRIMIDO
 99 OTROS TRIBUTOS
-Otros Tributos no especificados en las
+Otros Tributos no
+especificados en las
 categorías anteriores.
 04 IMPOSICIONES PREVISIONALES
-Comprende los ingresos que perciben los
-organismos públicos y los fondos de
-seguridad social, constituidos por los
-aportes que de acuerdo a la legislación
-previsional vigente corresponde enterar
-tanto a los empleadores como a los
-trabajadores, según corresponda, ya
-sean del sector público o privado.
+Comprende los ingresos que
+perciben los organismos
+públicos y los fondos de
+seguridad social,
+constituidos por los
+aportes que de acuerdo
+a la legislación
+previsional vigente
+corresponde enterar
+tanto a los empleadores
+como a los trabajadores,
+según corresponda, ya
+sean del sector público
+o privado.
 01 APORTES DEL EMPLEADOR
-Son aquellos, que por ley le corresponde
-pagar directamente a los empleadores en
+Son aquellos, que por ley
+le corresponde
+pagar directamente a los
+empleadores en
 nombre de sus empleados.
 Sub. Item Asig.
-Comprende las siguientes asignaciones:
-001 Cotizaciones para la Ley de Accidentes
+Comprende las siguientes
+asignaciones:
+001 Cotizaciones para la Ley
+de Accidentes
 del Trabajo
 999 Otros
 02 APORTES DEL TRABAJADOR
-Son aportes deducidos de los sueldos y
-salarios de los empleados y enterados por
-el empleador en nombre de ellos.
+Son aportes deducidos de
+los sueldos y
+salarios de los empleados
+y enterados por
+el empleador en nombre
+de ellos.
 Comprende las siguientes asignaciones:
 001 Cotizaciones para el Fondo de Pensiones
 002 Cotizaciones para Salud
@@ -2674,148 +3047,264 @@ Item Asig. SubAsig.
 01 Personal de Planta
 001 Sueldos y Sobresueldos
 001 Sueldos Bases
-002 Asignación de Antigüedad
-003 Asignación Profesional
-004 Asignación de Zona
-005 Asignación de Rancho
-006 Asignaciones del DL N º 2.411, de
+002 Asignación de
+Antigüedad
+003 Asignación
+Profesional
+004 Asignación de
+Zona
+005 Asignación de
+Rancho
+006 Asignaciones del
+DL N º 2.411, de
 1978
-007 Asignaciones del DL N º 3.551, de
+007 Asignaciones del
+DL N º 3.551, de
 1981
-008 Asignación de Nivelación
-009 Asignaciones Especiales
-010 Asignación de Pérdida de Caja
-011 Asignación de Movilización
-012 Gastos de Representación
-013 Asignación de Dirección Superior
-014 Asignaciones Compensatorias
-015 Asignaciones Sustitutivas
-016 Asignación de Dedicación Exclusiva
-017 Asignación para Operador de
+008 Asignación de
+Nivelación
+009 Asignaciones
+Especiales
+010 Asignación de
+Pérdida de Caja
+011 Asignación de
+Movilización
+012 Gastos de
+Representación
+013 Asignación de
+Dirección Superior
+014 Asignaciones
+Compensatorias
+015 Asignaciones
+Sustitutivas
+016 Asignación de
+Dedicación Exclusiva
+017 Asignación
+para Operador de
 Maquinaria Pesada
-018 Asignación de Defensa Judicial
+018 Asignación de
+Defensa Judicial
 Estatal
-019 Asignación de Responsabilidad
+019 Asignación de
+Responsabilidad
 020 Asignación por Turno
-021 Asignación Artículo 1° Ley N° 19.264
-022 Componente Base Asignación de
+021 Asignación
+Artículo 1°
+Ley N° 19.264
+022 Componente Base
+Asignación de
 Desempeño
 023 Asignación de Control
-024 Asignación de Defensa Penal Pública
-025 Asignación Artículo 1° Ley N° 19.112
-026 Asignación Artículo 1° Ley N° 19.432
-027 Asignación de Estímulo Personal
+024 Asignación de
+Defensa Penal Pública
+025 Asignación
+Artículo 1°
+Ley N° 19.112
+026 Asignación
+Artículo 1°
+Ley N° 19.432
+027 Asignación de
+Estímulo Personal
 Médico Diurno
-028 Asignación de Estímulo Personal
+028 Asignación de
+Estímulo Personal
 Médico y Profesores
-029 Aplicación Artículo 7° Ley N° 19.112
-030 Asignación de Estímulo Por Falencia
-031 Asignación de Experiencia Calificada
-032 Asignación de Reforzamiento
+029 Aplicación
+Artículo 7°
+Ley N° 19.112
+030 Asignación de
+Estímulo Por
+Falencia
+031 Asignación de
+Experiencia Calificada
+032 Asignación de
+Reforzamiento
 Profesional Diurno
 033 Asignación Judicial
 034 Asignación de Casa
 035 Asignación Legislativa
-036 Asignación Artículo 11° Ley N° 19.041
+036 Asignación
+Artículo 11°
+Ley N° 19.041
 037 Asignación Única
-038 Asignación Zonas Extremas
-039 Asignación de Responsabilidad
+038 Asignación Zonas
+Extremas
+039 Asignación de
+Responsabilidad
 Superior
 040 Asignación Familiar en el Exterior
-041 Asignaciones Exclusivas de las
-Fuerzas Armadas y de Orden
-042 Asignaciones por Desempeño en el
+041 Asignaciones Exclusivas
+de las Fuerzas
+Armadas y de Orden
+042 Asignaciones por
+Desempeño en el
 Exterior
-043 Asignación Inherente al Cargo
+043 Asignación
+Inherente al Cargo
 Ley N ° 18.695
-044 Asignación de Atención Primaria
+044 Asignación de
+Atención Primaria
 Municipal
-055 Bono de Modernización Ley Nº 21.132
+055 Bono de
+Modernización
+Ley Nº 21.132
+998 Aplicación inciso 5to
+del artículo 1
+de la ley Nº 21.526.
 999 Otras Asignaciones
 002 Aportes del Empleador
-001 A Servicios de Bienestar
-002 Otras Cotizaciones Previsionales
-003 Cotización Adicional, Artículo
+001 A Servicios de
+Bienestar
+002 Otras Cotizaciones
+Previsionales
+003 Cotización
+Adicional, Artículo
 8 ° Ley N º 18.566
 003 Asignaciones por Desempeño
 001 Desempeño Institucional
 002 Desempeño Colectivo
 003 Desempeño Individual
 004 Remuneraciones Variables
-001 Asignación Artículo 12° Ley
+001 Asignación
+Artículo 12° Ley
 N º 19.041
-002 Asignación de Estímulo Jornadas
+002 Asignación de
+Estímulo Jornadas
 Prioritarias
-003 Asignación Artículo 3° Ley N° 19.264
-004 Asignación por Desempeño de Funciones
+003 Asignación
+Artículo 3°
+Ley N° 19.264
+004 Asignación por
+Desempeño de
+Funciones
 Críticas
-005 Trabajos Extraordinarios
-006 Comisiones de Servicios en el País
-007 Comisiones de Servicios en el
+005 Trabajos
+Extraordinarios
+006 Comisiones de
+Servicios en el País
+007 Comisiones de
+Servicios en el
 Exterior
 005 Aguinaldos y Bonos
 001 Aguinaldos
 002 Bono de Escolaridad
 003 Bonos Especiales
-004 Bonificación Adicional al Bono
+004 Bonificación Adicional
+al Bono
 de Escolaridad
 02 Personal a Contrata
 001 Sueldos y Sobresueldos
 001 Sueldos Bases
-002 Asignación de Antigüedad
-003 Asignación Profesional
-004 Asignación de Zona
-005 Asignación de Rancho
-006 Asignaciones del DL N º 2.411,
+002 Asignación de
+Antigüedad
+003 Asignación
+Profesional
+004 Asignación de
+Zona
+005 Asignación de
+Rancho
+006 Asignaciones del
+DL N º 2.411,
 de 1978
-007 Asignaciones del DL N º 3.551,
+007 Asignaciones del
+DL N º 3.551,
 de 1981
-008 Asignación de Nivelación
-009 Asignaciones Especiales
-010 Asignación de Pérdida de Caja
-011 Asignación de Movilización
-012 Gastos de Representación
-013 Asignaciones Compensatorias
-014 Asignaciones Sustitutivas
-015 Asignación de Dedicación Exclusiva
-016 Asignación para Operador de
-Maquinaria Pesada
-017 Asignación de Defensa Judicial
+008 Asignación de
+Nivelación
+009 Asignaciones
+Especiales
+010 Asignación de
+Pérdida de Caja
+011 Asignación
+de Movilización
+012 Gastos de
+Representación
+013 Asignaciones
+Compensatorias
+014 Asignaciones
+Sustitutivas
+015 Asignación de
+Dedicación
+Exclusiva
+016 Asignación
+para Operador de
+Maquinaria
+Pesada
+017 Asignación de
+Defensa Judicial
 Estatal
-018 Asignación de Responsabilidad
-019 Asignación por Turno
-020 Asignación Artículo 1° Ley N° 19.264
-021 Componente Base Asignación de
+018 Asignación de
+Responsabilidad
+019 Asignación por
+Turno
+020 Asignación
+Artículo 1°
+Ley N° 19.264
+021 Componente
+Base Asignación de
 Desempeño
 022 Asignación de Control
-023 Asignación de Defensa Penal Pública
-024 Asignación Artículo 1° Ley N° 19.112
-025 Asignación Artículo 1° Ley N° 19.432
-026 Asignación de Estímulo Personal
+023 Asignación de
+Defensa Penal Pública
+024 Asignación
+Artículo 1° Ley N° 19.112
+025 Asignación
+Artículo 1° Ley N° 19.432
+026 Asignación
+de Estímulo Personal
 Médico Diurno
-027 Asignación de Estímulo Personal
+027 Asignación de
+Estímulo Personal
 Médico y Profesores
-028 Aplicación Artículo 7° Ley N° 19.112
-029 Asignación de Estímulo Por Falencia
-030 Asignación de Experiencia Calificada
-031 Asignación de Reforzamiento
+028 Aplicación
+Artículo 7°
+Ley N° 19.112
+029 Asignación de
+Estímulo Por
+Falencia
+030 Asignación de
+Experiencia
+Calificada
+031 Asignación
+de Reforzamiento
 Profesional Diurno
-032 Asignación Judicial
-033 Asignación de Casa
-034 Asignación Legislativa
-035 Asignación Artículo 11° Ley N° 19.041
-036 Asignación Única
-037 Asignación Zonas Extremas
+032 Asignación
+Judicial
+033 Asignación
+de Casa
+034 Asignación
+Legislativa
+035 Asignación
+Artículo 11°
+Ley N° 19.041
+036 Asignación
+Única
+037 Asignación
+Zonas Extremas
 038 Asignación de Responsabilidad
 Superior
-039 Asignación Familiar en el Exterior
-040 Asignaciones Exclusivas de las
-Fuerzas Armadas y de Orden
-041 Asignaciones por Desempeño en el
+039 Asignación
+Familiar en
+el Exterior
+040 Asignaciones
+Exclusivas de
+las Fuerzas
+Armadas y de
+Orden
+041 Asignaciones
+por Desempeño
+en el
 Exterior
-042 Asignación de Atención Primaria
+042 Asignación de
+Atención Primaria
 Municipal
-055 Bono de Modernización Ley Nº 21.132
+055 Bono de
+Modernización
+Ley Nº 21.132
+998 Aplicación
+inciso 5to del
+artículo 1 de
+la ley Nº 21.526.
 999 Otras Asignaciones
 002 Aportes del Empleador
 001 A Servicios de Bienestar
