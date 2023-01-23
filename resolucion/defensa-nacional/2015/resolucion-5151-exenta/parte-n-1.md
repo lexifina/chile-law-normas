@@ -1,1 +1,0 @@
-1. Derógase el "Reglamento de Beneficios de Asistencia Social", denominado CPDN I-1084 del año 2001, a excepción de lo señalado en el Título II "De los Préstamos de Asistencia Social", lo que subsistirá hasta la entrada en vigencia del Reglamento General de Préstamos de Capredena.
