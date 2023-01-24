@@ -1,1 +1,1 @@
-Artículo 11 bis: "Quedarán afectos a toma de razón todos los actos aprobatorios de contratos a honorarios de un Ministerio, Subsecretaría o servicio, salvo los convenios a que se alude en el artículo 12 bis de la presente resolución.
+Artículo 11 bis: Derogado.
