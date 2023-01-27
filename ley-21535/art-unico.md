@@ -1,0 +1,2 @@
+"Artículo único.- Sustitúyense los incisos segundo y tercero del artículo 66 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado se encuentra establecido en el decreto N° 100, de 2005, del Ministerio Secretaría General de la Presidencia , por el siguiente:
+"Las normas legales a las cuales la Constitución confiere el carácter de ley orgánica constitucional y las leyes de quórum calificado se establecerán, modificarán o derogarán por la mayoría absoluta de los diputados y senadores en ejercicio.".".
