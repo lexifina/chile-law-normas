@@ -1,2 +1,0 @@
-Por resolución exenta Nº 2.775, de 13 de octubre de 2021, de esta Subsecretaría, se dispone la suspensión de la ejecución de las resoluciones exentas Nº 2.504 de 2020, Nº 1.181 y Nº E-2021-316, ambas de 2021, todas de la Subsecretaría de Pesca y Acuicultura.
-El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
