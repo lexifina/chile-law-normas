@@ -6,7 +6,9 @@ iii. Las personas que no puedan materializar su postulación a través de las al
 Para la alternativa de postulación colectiva, la Entidad Patrocinante deberá coordinar con el Serviu la entrega de los antecedentes de postulación del grupo y sus integrantes, los que serán recibidos a partir de las 8:30 horas del 24 de octubre de 2022 y hasta las 14:00 horas del 28 de octubre de 2022.
 2º.- El monto de Unidades de Fomento (UF) que se destinarán al financiamiento del subsidio directo, conforme a las disposiciones del DS Nº 1 (V. y U.), de 2011, y su distribución regional por modalidad, tramo, y alternativa de postulación, se detalla en los cuadros que se presentan a continuación, pudiendo practicarse redistribuciones que serán sancionadas mediante Resolución del Ministro de Vivienda y Urbanismo:
 2.1. Modalidad de adquisición de viviendas
+.
 2.2. Modalidad de construcción en sitio propio o densificación predial
+.
 3º.- El número de postulantes seleccionados en cada región dentro de la respectiva modalidad, tramo y alternativa de postulación, alcanzará hasta el número de Certificados de Subsidio susceptibles de ser financiados con los recursos previstos para el otorgamiento del subsidio directo, que para cada modalidad se fija en los cuadros insertos en los puntos 2.1. y 2.2. del número 2º de esta resolución.
 4º.- Para los efectos de determinar el número de Certificados de Subsidio susceptibles de financiar, se atenderá a lo siguiente:
 4.1. En la modalidad de adquisición de viviendas, tratándose de postulaciones a los tramos 1, 2 y 3, se considerarán los valores promedio que a continuación se indican, sin perjuicio que, para su aplicación deba determinarse el valor real de pago que resulte de aplicar las fórmulas correspondientes, según lo indicado en los artículos 64 y 67 del DS Nº 1 (V. y U.), de 2011, respectivamente, según corresponda:
