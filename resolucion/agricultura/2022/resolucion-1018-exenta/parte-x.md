@@ -1,4 +1,0 @@
-1. Amplíese el área reglamentada definida mediante resoluciones exentas Nºs 752 de 12 de abril de 2022; 783 de 14 de abril de 2022, ambas de la Dirección Regional Metropolitana del Servicio Agrícola y Ganadero, estableciendo el polígono de 96 vértices, determinado por las coordenadas UTM, señaladas en el considerando 7º de esta resolución, según los hechos descritos y detallados precedentemente.
-2. Dispóngase la aplicación en el área ampliada por esta resolución de las medidas fitosanitarias dispuestas mediante las resoluciones exentas Nºs 752 de 12 de abril de 2022; 783 de 14 de abril de 2022; 625 de 22 de marzo de 2022 y 628 de 22 de marzo de 2022, todas de la Dirección Regional Metropolitana del Servicio Agrícola y Ganadero.
-3. Dispóngase la notificación de la presente resolución.
-4. Déjase establecido que las infracciones a la presente resolución serán sancionadas según lo que dispone el decreto ley 3.557 de 1980, sobre Protección Agrícola.
