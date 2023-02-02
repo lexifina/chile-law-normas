@@ -45,5 +45,4 @@ Para los demás proyectos se regirán únicamente por el anexo titulado estánda
 23. La Seremi deberá otorgar un acta de conformidad a la ejecución de las obras y a la Asistencia Técnica asociada a la Ley de Copropiedad, que serán requisito para el último estado de pago de las obras y del pago en el caso de la Asistencia Técnica asociada a la Ley de Copropiedad.
 24. Se establece que todo aquello no indicado expresamente por la resolución del llamado, deberá aplicar lo dispuesto en la resolución exenta N° 380 (V. y U.), 2016, y el DS N° 27 (V. y U.), 2016, para su Cap. III.
 25. La distribución de recursos para efectuar la selección de proyectos es:
-.
 26. Los subsidios que se otorguen conforme al presente llamado, se imputarán a los recursos dispuestos en el año 2022, según Circ. N° 2 para la Región de la Araucanía, en el Programa de Mejoramiento de Viviendas y Barrios, para su capítulo III, regulado por el DS N° 27 (V. y U.), de 2016.
