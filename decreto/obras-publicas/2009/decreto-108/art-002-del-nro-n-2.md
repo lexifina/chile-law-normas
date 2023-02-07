@@ -4,9 +4,9 @@ Las licitaciones y contratos a que se refieren estas Bases Administrativas Gener
 2- Las presentes Bases Administrativas Generales.
 3- Las Bases Administrativas Especiales.
 4- Las aclaraciones a que se refiere el Art 5º de las presentes Bases Administrativas Generales, si las hubiere.
-5- Bases y Disposiciones Técnicas mínimas entregadas por la Dirección para la Licitación.
-6- Las Especificaciones Técnicas Especiales aceptadas por la Dirección, correspondientes a la obra que se contrata.
-7- Los Estudios de Suelos y Levantamiento Topográfico, si fuese el caso.
-8- El Proyecto aceptado por la Dirección.
-9- Los documentos y antecedentes de la propuesta adjudicada.
-10- Términos de Referencia.
+5- Términos de referencia, incluyendo los estudios pertinentes, tales como estudios de suelo, levantamientos topográficos, entre otros, si corresponde, así como los requisitos técnicos del proyecto entregados por la Dirección.
+6- El Proyecto aceptado por la Dirección y sus especificaciones técnicas.
+7- Los documentos y antecedentes de la propuesta adjudicada.
+8- Suprimido.
+9- Suprimido.
+10- Suprimido.
