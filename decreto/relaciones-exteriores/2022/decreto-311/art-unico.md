@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de Japón, sobre Licencias de Conductor, suscrito en Santiago, República de Chile, el 22 de abril de 2022; cúmplase y publíquese copla autorizada de su texto en el Diario Oficial.
