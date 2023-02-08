@@ -1,0 +1,30 @@
+PROTOCOLO
+Con respecto al Convenio concluido entre el Reino de los Países Bajos, respecto de los Países Bajos, y la República de Chile para la eliminación de la doble imposición respecto de impuestos a la renta y al patrimonio y la prevención de la evasión y elusión tributaria, los firmantes han acordado que las siguientes disposiciones formarán parte integral del Convenio.
+I. General
+1. Se entiende que los Comentarios a los Modelos de Convenios de la OCDE y de las Naciones Unidas, según sean revisados ocasionalmente, constituyen un medio de interpretación en el sentido de la Convención de Viena sobre el Derecho de los Tratados de 23 de Mayo de 1969, en la medida que las disposiciones del presente Convenio corresponden a los Modelos de Convenio de OCDE y Naciones Unidas y con sujeción a las interpretaciones en contrario estipuladas en el presente Protocolo y cualquier interpretación en contrario acordada por las autoridades competentes después de la entrada en vigor del presente Convenio y a futuras reservas u observaciones a los Modelos de la OCDE y de Naciones Unidas o sus Comentarios por cualquiera de los Estados Contratantes.
+2. Los Estados Contratantes podrán acordar la aplicación del Convenio, ya sea en su totalidad o con cualquier modificación necesaria, a Aruba, Curazao o San Martín, si los Estados Contratantes acuerdan que dichas partes del Reino de los Países Bajos imponen tributos de similares o suficientemente similares características y tasas a aquellos sobre los que el Convenio aplica.
+II. Ad artículos 5, 6, 7 y 13
+Se entiende que los derechos de exploración y explotación de recursos naturales serán considerados como bienes inmuebles ubicados en el Estado Contratante a cuyos recursos naturales estos derechos apliquen, y que esos derechos serán considerados como activos de un establecimiento permanente en ese Estado. Además, se entiende que los derechos mencionados incluyen derechos sobre intereses en, o beneficios de activos que provienen de, esa exploración o explotación.
+III. Ad artículo 10 del Convenio
+a) Cuando en cualquier otro Convenio, Chile acuerde limitar la aplicación del Impuesto Adicional exigible en Chile, los Estados Contratantes se consultarán mutuamente con miras a modificar el Convenio en orden a restablecer el equilibrio de beneficios bajo el Convenio.
+b) Cuando
+(i) la tasa del Impuesto Adicional establecido en la legislación interna de Chile exceda el 35 por ciento; o
+(ii) el Impuesto de Primera Categoría deje de ser totalmente acreditable en el cálculo del monto del Impuesto Adicional a pagar, el párrafo 4 del Artículo 10 del Convenio no se aplicará y el impuesto aplicable según los subpárrafos (a) y (b) del párrafo 2 del Artículo 10 del Convenio no excederá el 20 por ciento del importe bruto de los dividendos pagados por una sociedad que sea residente de un Estado Contratante y cuyo beneficiario efectivo sea un residente del otro Estado Contratante. En este caso, los Estados Contratantes se consultarán mutuamente en miras de modificar el Convenio para restablecer el equilibrio de beneficios en el Convenio.
+IV. Ad artículos 10, 11 y 12
+Cuando un impuesto ha sido cobrado en la fuente en exceso del monto del impuesto establecido bajo las disposiciones de los Artículos 10, 11 o 12, las solicitudes de devolución del exceso del monto del impuesto deben ser presentadas ante la autoridad competente del Estado en que se ha cobrado el impuesto, dentro de un período de tres años contados desde la expiración del año calendario en que el impuesto ha sido cobrado.
+V. Ad artículo 11 párrafo 2, artículo 12 párrafo 2 y artículo 13
+Si Chile acuerda en un tratado tributario con cualquier otro Estado, que entre en vigor después de la fecha de entrada en vigor de este Convenio:
+a) limitar el impuesto retenido en Chile sobre intereses provenientes de Chile a una tasa más baja que aquella especificada en el párrafo 2 del Artículo 11 de este Convenio, o
+b) limitar el impuesto retenido en Chile sobre regalías provenientes de Chile a una tasa más baja que aquella establecida en el párrafo 2, del Artículo 12 de este Convenio, o
+c) que los pagos por equipamiento industrial, comercial o científico no serán tratados como regalías para los fines de ese tratado, o
+d) términos que limiten aún más el derecho de Chile a gravar las ganancias de capital bajo el Artículo 13 de este Convenio,
+los Estados Contratantes deberán, a requerimiento de los Países Bajos, consultarse con miras a modificar el Convenio para incorporar dichas rebajas en tasas o limitaciones en este Convenio.
+VI. Ad artículos 10 y 13
+Para los fines de este Convenio, la renta recibida que esté relacionada con la liquidación (parcial) de una sociedad o con la compra de acciones de propia emisión por una sociedad será tratada como renta de acciones y no como ganancias de capital.
+VII. Ad párrafo 3 del artículo 25 del Convenio
+Se entiende que la expresión "dificultades o dudas que plantee la interpretación o aplicación del Convenio" en el párrafo 3 del Artículo 25 del Convenio, incluye aquellos casos en que las disposiciones del Convenio sean utilizadas de una manera en que se obtengan beneficios no contemplados o no deseados, considerando que el objeto y finalidad del Convenio es prevenir la doble imposición internacional y la prevención de la evasión y elusión fiscal.
+VIII. Ad artículos 26 y 27
+Las contribuciones previsionales cobradas y los beneficios otorgados por un Estado Contratante bajo su sistema relacionado con ingresos, se considerarán como impuestos y obligaciones impositivas de los mismos para fines de la aplicación de los Artículos 26 y 27.
+En fe de lo cual los signatarios, debidamente autorizados al efecto, han firmado el presente Protocolo.
+Hecho en duplicado, en Santiago, Chile, el día veinticinco de enero de 2021, en idiomas español, neerlandés e inglés, todos los textos siendo igualmente auténticos. En caso de divergencia en la interpretación, el texto en inglés prevalecerá.
+Por el Gobierno de la República de Chile.- Por el Gobierno del Reino de los Países Bajos.
