@@ -1,0 +1,1 @@
+Artículo 2º bis.- Los productos y elementos de uso médico que se señalan en el artículo primero y que se incorporen al sistema de verificación de conformidad, quedan sometidos a verificación lote a lote.
