@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Asunción sobre Compromiso con la Promoción y Protección de los Derechos Humanos del Mercosur, suscrito en la ciudad de Asunción, República del Paraguay, el 20 de junio de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
