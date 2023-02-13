@@ -1,0 +1,1 @@
+Artículo primero.- El Ministerio de Transportes y Telecomunicaciones dispondrá del plazo de nueve meses, contado desde la fecha de la publicación de esta ley, para dictar el reglamento señalado en el número 3 del artículo 54 de la ley N° 18.290, de Tránsito.
