@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Sultanato de Omán sobre Exención Mutua de Visa para Titulares de Pasaportes Diplomáticos, Especiales, de Servicio y Oficiales, suscrito en El Cairo, República Árabe de Egipto, el 22 de marzo de 2022; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
