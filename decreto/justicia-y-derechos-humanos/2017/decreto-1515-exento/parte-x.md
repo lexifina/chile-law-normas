@@ -377,8 +377,8 @@ III.- Numéranse, en conformidad a lo prescrito en el inciso tercero del artícu
 32. Como Sexta Notaría con asiento en la Comuna de Puente Alto, el oficio actualmente vacante creado por el presente decreto exento;
 33. Como Séptima Notaría de Puente Alto con asiento en la Comuna de San José de Maipo y Conservador de San José de Maipo, el oficio actualmente vacante creado por el presente decreto exento;
 34. Como Conservador y Archivero de San Bernardo, el oficio actualmente servido por doña Amelia Teresa Gálvez Carvallo;
-35. Como Primera Notaría de San Bernardo, el oficio actualmente servido por doña Marta Lylian Jacques Parraguez;
-36. Como Segunda Notaría de San Bernardo, el oficio actualmente servido por don Carlos Virgilio Ruiz Bahamondes;
+35. Como Primera Notaría de San Bernardo, el oficio actualmente servido por don Carlos Virgilio Ruiz Bahamondes;
+36. Como Segunda Notaría de San Bernardo, el oficio actualmente servido por doña Marta Lylian Jacques Parraguez;
 37. Como Tercera Notaría de San Bernardo, el oficio actualmente servido por don Claudio Alfonso Ortiz Cerda;
 38. Como Cuarta Notaría con asiento en la Comuna de San Bernardo, el oficio actualmente vacante creado por el presente decreto exento;
 39. Como Quinta Notaría de San Bernardo con asiento en la Comuna de Calera de Tango y Conservador de Calera de Tango, el oficio actualmente vacante creado por el presente decreto exento;
