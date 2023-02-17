@@ -1,1 +1,0 @@
-Artículo primero: Desígnase a don David Calderón Mora, funcionario a contrata, cédula de identidad Nº 18.051.526-7, en calidad de representante titular del Ministerio de Economía, Fomento y Turismo en el Comité de Desarrollo Productivo Regional de la Región de Antofagasta.
