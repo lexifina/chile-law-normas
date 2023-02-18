@@ -1,8 +1,0 @@
-MODIFICA DECRETO Nº 202100016 EXENTO, DE 4 DE FEBRERO DE 2021, QUE FIJA ORDEN DE SUBROGACIÓN DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE PESCA Y ACUICULTURA
-Núm. 24 exento.- Santiago, 28 de diciembre de 2021.
-Visto:
-Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; el decreto con fuerza de ley Nº 1/19.653 de 2001, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de las Bases Generales de la Administración del Estado; el decreto con fuerza de ley Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo, y sus modificaciones; el Nº 22, del capítulo I, del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 202100016, de 4 de febrero de 2021, de este Ministerio; y las resoluciones Nº 18 de 2017 y Nº 6 de 2019, ambas de la Contraloría General de la República.
-Considerando:
-1. Que, mediante decreto exento Nº 202100016, de 4 de febrero de 2021, se fija a contar de dicha fecha un orden de subrogación distinto al legal, respecto del cargo de Director Nacional del Servicio Nacional de Pesca y Acuicultura.
-2. Que, por razones de buen servicio y de resguardo de la continuidad de la función pública, es que se hace necesario modificar el referido orden de subrogación, respecto del cargo de Director Nacional del Servicio de Pesca y Acuicultura, en caso de ausencia o impedimento de su titular, en los términos que se expresan en lo resolutivo de este acto administrativo.
-Decreto:
