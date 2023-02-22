@@ -1,1 +1,0 @@
-Artículo segundo: Déjese sin efecto la resolución exenta Nº 409, de 2011, del Instituto Nacional de Propiedad Industrial , que establecía la anterior Norma General de Participación Ciudadana para INAPI.
