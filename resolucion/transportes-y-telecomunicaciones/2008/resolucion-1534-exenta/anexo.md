@@ -1,160 +1,174 @@
 APÉNDICE
 Este apéndice es parte integrante de la norma técnica que establece la numeración para servicios de emergencia y el procedimiento de asignación correspondiente.
-Número Servicio de Para tener acceso a:
+Número Servicio Para tener acceso a:
+de
 Emergencia
-130 Incendios La recepción de llamadas de
-Forestales emergencia, atendidas por
-personal de CONAF,
+130 Incendios La recepción de llamadas
+Forestales de emergencia, atendidas
+por personal de CONAF,
 correspondientes a la
 prevención
 y aviso de ocurrencia de
 incendios forestales.
-131 Ambulancias La recepción de llamadas de
-emergencia, atendidas por
-personal del Ministerio de
-Salud, que tienen relación
-con la salud de las
+131 Ambulancias La recepción de llamadas
+de emergencia, atendidas
+por personal del
+Ministerio de Salud,
+que tienen relación con
+la salud de las
 personas.
-132 Bomberos La recepción de llamadas de
-emergencia atendidas por
-personal del Cuerpo de
-Bomberos de Chile.
-133 Carabineros de Chile La recepción de llamadas de
-emergencia, es decir, robos,
-asaltos, homicidios,
-agresiones, accidentes de
-tránsito u otros
-hechos que afecten
-gravemente a
+132 Bomberos La recepción de llamadas
+de emergencia atendidas
+por personal del Cuerpo
+de Bomberos de Chile.
+133 Carabineros La recepción de llamadas
+de Chile de emergencia, es decir,
+robos, asaltos,
+homicidios, agresiones,
+accidentes de tránsito
+u otros hechos que
+afecten gravemente a
 las personas.
-134 Investigaciones La recepción de llamadas de
-emergencia atendidas por
-personal de la Policía de
+134 Investigaciones La recepción de llamadas
+de emergencia atendidas
+por personal de la
+Policía de
 Investigaciones.
-135 Fono Drogas La atención de denuncias y
-recepción de información por
-personal de Carabineros de
+135 Fono Drogas La atención de denuncias
+y recepción de
+información por personal
+de Carabineros de
 Chile, sobre focos de
-tráfico y consumo
-de drogas.
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-136 Cuerpo de Socorro La recepción de
-Andino de Chile llamadas
-Atendidas
-por personal
-del Cuerpo de
-Socorro Andino
-de Chile,
-respecto de
-accidentes y
-emergencias que
-ocurran en
-lugares
-cordilleranos
-y agrestes.
-137 Búsqueda y La recepción de llamadas de
-Salvamento Marítimo emergencia atendidas
-por personal de la Armada de
-Chile, correspondientes a
-accidentes en Playas y
-roqueríos, accidentes
+tráfico y consumo de
+drogas.
+NÚMERO SERVICIO PARA TENER ACCESO A:
+DE
+EMERGENCIA
+136 Cuerpo La recepción de llamadas
+de Socorro Atendidas por personal
+Andino del Cuerpo de Socorro
+de Chile Andino de Chile,
+respecto de accidentes
+y emergencias que
+ocurran en lugares
+cordilleranos y agrestes.
+137 Búsqueda y La recepción de llamadas
+Salvamento de emergencia atendidas
+Marítimo por personal de la
+Armada de Chile,
+correspondientes
+a accidentes en Playas
+y roqueríos, accidentes
 portuarios, alertas de
 naves en emergencia y
 situaciones similares,
-con el objeto de
-brindar auxilio a las
-personas accidentadas.
-138 Aéreo de La recepción de llamadas de
-Rescate (SAR) emergencia atendidas por
-personal de la Fuerza Aérea
-de Chile, correspondientes a
-la búsqueda de aeronaves
+con el objeto de brindar
+auxilio a las personas
+accidentadas.
+138 Aéreo de La recepción de llamadas
+Rescate de emergencia atendidas
+(SAR) por personal de la Fuerza
+Aérea de Chile,
+correspondientes a la
+búsqueda de aeronaves
 y salvamento de sus
 ocupantes que estén en
 peligro o perdidos en el
 territorio chileno, a la
 búsqueda de personas
-extraviadas o accidentadas
-en la cordillera y a la
-evacuación de damnificados
-durante catástrofes
-naturales.
+extraviadas o
+accidentadas en la
+cordillera y a la
+evacuación de
+damnificados durante
+catástrofes naturales.
 139 Informaciones La recepción de llamadas
-Policiales por personal de Carabineros
-de Chile para la atención de
-Consultas relativas a la
-actividad policial
+Policiales por personal de
+Carabineros de Chile
+para la atención
+de Consultas relativas
+a la actividad policial
 143 Fonoacción La recepción de llamadas
 para la atención de
-consultas o presentación de
-denuncias al Ministerio de
-Transpones y
-Telecomunicaciones, por
-humos visibles en vehículos
-motorizados, por calidad de
-servicio del transporte
-público o de las plantas de
+consultas o presentación
+de denuncias al
+Ministerio de Transportes
+y Telecomunicaciones, por
+humos visibles en
+vehículos motorizados,
+por calidad de servicio
+del transporte público
+o de las plantas de
 revisión técnica.
-147 Fono Niños La recepción de llamadas de
-emergencia atendidas por
-personal especializado de
+147 Fono Niños La recepción de llamadas
+de emergencia atendidas
+por personal
+especializado de
 Carabineros de Chile,
 respecto de amenazas o
 vulneraciones de los
-derechos de los niños, niñas
-y adolescentes menores de
-edad, en el ámbito del
-maltrato infantil y abuso
+derechos de los niños,
+niñas y adolescentes
+menores de edad, en el
+ámbito del maltrato
+infantil y abuso
 sexual.
-149 Fono Familia La recepción de llamadas por
-personal de Carabineros
-de Chile para la atención de
+149 Fono Familia La recepción de llamadas
+por personal de
+Carabineros de Chile
+para la atención de
 consultas, con el objeto
-de solicitar información de
-orientación y efectuar
+de solicitar información
+de orientación y efectuar
 denuncias relativas a
-maltrato dentro del núcleo
-familiar.
-1400 Botes Salvavidas La recepción de llamadas de
-Puerto Montt emergencia atendidas por
-personal del Cuerpo de
-Voluntarios de Botes
-Salvavidas de Puerto Montt,
-a objeto de proveer, entre
+maltrato dentro del
+núcleo familiar.
+1400 Botes La recepción de llamadas
+Salvavidas de emergencia atendidas
+Puerto por personal del Cuerpo
+Montt de Voluntarios de Botes
+Salvavidas de Puerto
+Montt, a objeto de
+proveer, entre
 otros servicios,
-rescate marítimo y terrestre
-de personas con riesgo
-vital, en la zona primaria
+rescate marítimo y
+terrestre de personas
+con riesgo vital,
+en la zona primaria
 de Puerto Montt, que
-comprende las Provincias de
-Llanquihue, Chiloe y Palena.
+comprende las Provincias
+de Llanquihue, Chiloe
+y Palena.
 1402 Fono La recepción de llamadas
-Emergencia atendidas por personal de la
-Las Condes Dirección de Seguridad
-Ciudadana y Emergencias de
-la Municipalidad
-de Las Condes, respecto de
+Emergencia atendidas por personal
+Las Condes de la Dirección de
+Seguridad Ciudadana y
+Emergencias de la
+Municipalidad de
+Las Condes, respecto de
 situaciones de emergencia
-que ocurran en dicha comuna.
+que ocurran en dicha
+comuna.
 1403 Fono La recepción de llamadas
 Emergencia atendidas por personal
 Vitacura de la Dirección de
-Operaciones de
-la Municipalidad de
-Vitacura,
-respecto de situaciones de
-emergencia que ocurran en
-dicha comuna
-1404 Servicio de Rescate La recepción de llamadas de
-Asociación Chilena emergencia por personal de
-de Seguridad Empresas de Servicios
-Externos Asociación Chilena
-de Seguridad S. A. (ESACHS),
+Operaciones de la
+Municipalidad de
+Vitacura, respecto de
+situaciones de emergencia
+que ocurran en dicha
+comuna
+1404 Servicio La recepción de llamadas
+de Rescate de emergencia por
+Asociación personal de Empresas
+Chilena de de Servicios Externos
+Seguridad Asociación Chilena de
+Seguridad S. A. (ESACHS),
 a objeto de gestionar la
 asistencia médica
-y el respectivo despacho de
-ambulancias en todas las
-regiones del país.
+y el respectivo despacho
+de ambulancias en todas
+las regiones del país.
 1411 Fono El Metro La recepción de
 Emergencia llamadas atendidas por
 El Metro personal del Metro
@@ -164,11 +178,12 @@ que ocurran en sus
 instalaciones y red de
 transporte, en la Región
 Metropolitana.
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1414 Municipalidad de
-Providencia La recepción de llamadas
-atendidas por personal
-de la Dirección de
+NÚMERO SERVICIO PARA TENER ACCESO A:
+DE
+EMERGENCIA
+1414 Municipalidad La recepción de llamadas
+de atendidas por personal
+Providencia de la Dirección de
 Protección Civil y
 Seguridad Vecinal de
 la Municipalidad de
@@ -177,130 +192,124 @@ Metropolitana, respecto
 de situaciones de
 emergencia que ocurran
 en dicha comuna.
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1407 Mutual de Seguridad La recepción de llamadas
-atendidas por personal de
-la Mutual de Seguridad,
+NÚMERO SERVICIO PARA TENER ACCESO A:
+DE
+EMERGENCIA
+1407 Mutual La recepción de llamadas
+de atendidas por personal de
+Seguridad la Mutual de Seguridad,
 para el servicio de
 atención de urgencia
 de dicha entidad a nivel
 nacional.
-Número Servicio de Para tener acceso a
+Número Servicio Para tener acceso a:
+de
 Emergencia
-1410 Fono Emergencia La recepción de llamadas
-Peñaflor atendidas por personal
-de la Oficina de Seguridad
-Ciudadana de la
-Municipalidad
-de Peñaflor, respecto de
+1410 Fono La recepción de llamadas
+Emergencia atendidas por personal
+Peñaflor de la Oficina de
+Seguridad Ciudadana de la
+Municipalidad de
+Peñaflor, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
-Número Servicio de Emergencia Para tener acceso a
-1408 Fono Emergencia Zapallar La recepción de llamadas
-atendidas por personal
-del Servicio de
-Atención de
-Seguridad
-y Emergencia
-Ciudadana
-de la Municipalidad de
+Número Servicio Para tener acceso a:
+de
+Emergencia
+1408 Fono La recepción de llamadas
+Emergencia atendidas por personal
+Zapallar del Servicio de Atención
+de Seguridad y Emergencia
+Ciudadana de la
+Municipalidad de
 Zapallar, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
-1416 Fono Emergencia La recepción de
-La Florida llamadas
-atendidas por personal
-de la Municipalidad
-de La Florida,
-respecto de
-situaciones de
-emergencia
-que ocurran en dicha
-comuna.
-1417 Fono Emergencia La recepción de
-Huechuraba llamadas
-atendidas por
-personal de
-la Municipalidad
-de Huechuraba,
-respecto de
-situaciones de
-emergencia
-que ocurran en dicha
-comuna.
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1412 FONODROGAS de SENDA La recepción
-de llamadas
-atendidas por
-personal
-del Servicio
-Nacional
-para la Prevención
-y Rehabilitación del
+1416 Fono La recepción de llamadas
+Emergencia atendidas por
+La Florida personal de la
+Municipalidad de La
+Florida, respecto
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
+1417 Fono La recepción de llamadas
+Emergencia atendidas por personal
+Huechuraba de la Municipalidad de
+Huechuraba, respecto
+de situaciones de
+emergencia que ocurran
+en dicha comuna.
+NÚMERO SERVICIO PARA TENER ACCESO A:
+DE
+EMERGENCIA
+1412 FONODROGAS La recepción de llamadas
+de SENDA atendidas por personal
+del Servicio Nacional
+para la Prevención y
+Rehabilitación del
 Consumo de Drogas y
 Alcohol - SENDA, en
 todas las regiones
 del país.
-Número Servicio de Emergencia Para tener acceso a
-1413 Fono Emergencia Talagante La recepción de llamadas
-Atendidas por personal
-del Departamento de
+Número Servicio Para tener acceso a:
+de
+Emergencia
+1413 Fono La recepción de llamadas
+Emergencia Atendidas por personal
+Talagante del Departamento de
 Seguridad e Información
 de la Municipalidad de
 Talagante, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
-1409 Fono Emergencia Temuco La recepción de llamadas
-atendidas por personal
-del Departamento
-de Seguridad
-e Información de la
-Municipalidad de
+1409 Fono La recepción de llamadas
+Emergencia atendidas por personal
+Temuco del Departamento de
+Seguridad e Información
+de la Municipalidad de
 Temuco, respecto de
-situaciones
-de emergencia que ocurran
-en dicha comuna.
-1415 Fono Emergencia El La recepción de
-Quisco llamadas
-atendidas por personal
-de la Unidad de
-Inspección
-y Vigilancia de la
-Municipalidad de El
-Quisco, respecto de
 situaciones de
-emergencia
+emergencia que ocurran
+en dicha comuna.
+1415 Fono La recepción de llamadas
+Emergencia atendidas por personal
+El Quisco de la Unidad de
+Inspección y Vigilancia
+de la Municipalidad de
+El Quisco, respecto de
+situaciones de emergencia
 que ocurran en dicha
 comuna.
 NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
-1418 Fono Emergencia Maipú La recepción
-de llamadas
-atendidas por personal
-de la Municipalidad de
+1418 Fono La recepción de llamadas
+Emergencia atendidas por personal
+Maipú de la Municipalidad de
 Maipú, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
-1419 Fono Emergencia La recepción de
-La Reina llamadas
-atendidas por personal
-de la Central de
-Operaciones de
-Emergencia
-de la Municipalidad de
+1419 Fono La recepción de llamadas
+Emergencia atendidas por
+La Reina personal de la
+Central de Operaciones
+de Emergencia de la
+Municipalidad de
 La Reina, respecto de
-situaciones de emergencia
-que ocurran en dicha
+situaciones de
+emergencia que
+ocurran en dicha
 comuna.
-1420 Fono Emergencia La recepción de llamadas
-Coquimbo atendidas por personal de
-la Dirección de Seguridad
+1420 Fono La recepción de llamadas
+Emergencia atendidas por
+Coquimbo personal de la
+Dirección de Seguridad
 Ciudadana de la
-Municipalidad
-de Coquimbo, respecto de
+Municipalidad de
+Coquimbo, respecto de
 situaciones de
 emergencia que
 ocurran en dicha
@@ -1131,9 +1140,9 @@ ayuda y asistencia
 de emergencias
 referidas a
 incendios.
-1514 Fono Emergencia Las llamadas serán
-Pudahuel recepcionadas por
-el Departamento de
+1514 Fono Las llamadas serán
+Emergencia recepcionadas por el
+Pudahuel Departamento de
 Seguridad Pública de
 la Ilustre Municipalidad
 de Pudahuel (calle
@@ -1144,27 +1153,23 @@ público y seguridad en
 dicha comuna. De esta
 manera, las llamadas
 serán canalizadas por
-medio de los
-dispositivos de
-respuesta y despliegue
+medio de los dispositivos
+de respuesta y despliegue
 territorial al lugar
 de la emergencia con
 patrullaje preventivo
 de seguridad ciudadana
-para,por ejemplo,
+para, por ejemplo,
 incendios, accidentes
-de tránsito o
-emergencias en espacio
-público, atender a
-víctimas de todo
-tipo de delitos,
-situaciones
-visualizadas por
-vecinos, denuncias
-asociadas a
-actividades irregulares
-en espacios públicos,
-atención de
+de tránsito o emergencias
+en espacio público,
+atender a víctimas de
+todo tipo de delitos,
+situaciones visualizadas
+por vecinos, denuncias
+asociadas a actividades
+irregulares en espacios
+públicos, atención de
 problemáticas de
 convivencia vecinal
 y comunitaria,
@@ -1176,42 +1181,48 @@ con otros organismos
 de emergencia para
 la atención de
 emergencias.
-1516 Fono Emergencia La recepción de
-Romeral llamadas por la Oficina
-de Seguridad Ciudadana
-de la Ilustre Municipalidad
-de Romeral, que al recibir
-solicitudes en situaciones
-de emergencia que requieran
-soluciones rápidas para los
-ciudadanos, derivarán cada
-caso al patrullero de
-seguridad más cercano al
-domicilio o lugar de los
-hechos.
-1517 Fono Emergencia La recepción de llamadas
-Paine por parte de la Dirección
-de Seguridad Pública de la
-lustre Municipalidad de
+1516 Fono La recepción de
+Emergencia llamadas por la Oficina
+Romeral de Seguridad Ciudadana
+de la Ilustre
+Municipalidad de Romeral,
+que al recibir
+solicitudes en
+situaciones
+de emergencia que
+requieran
+soluciones rápidas para
+ciudadanos, derivarán
+cada caso al patrullero
+de seguridad más cercano
+al domicilio o lugar de
+los hechos.
+1517 Fono La recepción de llamadas
+Emergencia por parte de la
+Paine Dirección de Seguridad
+Pública de la Ilustre
+Municipalidad de
 Paine, donde se efectuará
 la coordinación inmediata
 con Carabineros, Bomberos
 y Ambulancia, según lo
-requiera la situación. Las
-acciones concretas e
+requiera la situación.
+Las acciones concretas e
 inmediatas que adoptará
 dicha Dirección incluyen
 acudir con vehículos
-municipales al lugar donde
-fueron reportados los
-hechos, en el cual se
-restará la primera atención
-de las víctimas. Asimismo,
-se colaborará en el cierre
-de calles o perímetro del
+municipales al lugar
+donde fueron reportados
+los hechos, en el cual
+se restará la primera
+atención de las víctimas.
+Asimismo, se colaborará
+en el cierre de calles
+o perímetro del
 lugar; y, por último,
-apoyo y contención telefónica
-de la persona que está
+apoyo y contención
+telefónica de la
+persona que está
 siendo afectada por un
 delito o accidente.
 1518 Fono La recepción de llamadas
@@ -1272,3 +1283,18 @@ coordinación con los
 organismos y autoridades
 correspondientes, según
 lo requiera la situación.
+1520 Iquique Recepción de llamadas
+del servicio de
+emergencia de la
+comuna de Iquique,
+recibidas por el
+Área de Emergencias
+y Seguridad Pública
+de la Ilustre
+Municipalidad de
+Iquique, donde serán
+atendidas las inquietudes
+o solicitudes tendientes
+a salvaguardar la vida y
+los bienes de las
+personas.
