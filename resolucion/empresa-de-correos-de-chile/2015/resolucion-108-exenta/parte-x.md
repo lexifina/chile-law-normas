@@ -1,4 +1,4 @@
-I. Déjese sin efecto parcialmente la resolución exenta Nº 89, de 2008, de la Empresa de Correos de Chile , en el sentido de suprimir el servicio postal Courier Nacional de Correos Chile paquetería y reemplazarlo por el servicio postal "Paquete Express Domicilio".
+I. Déjese sin efecto parcialmente la resolución exenta Nº 89, de 2008, de la Empresa de Correos de Chile, en el sentido de suprimir el servicio postal Courier Nacional de Correos Chile paquetería y reemplazarlo por el servicio postal "Paquete Express Domicilio".
 II. Créase y reglaméntese el servicio postal denominado "Paquete Express Domicilio" de la Empresa de Correos de Chile, que consiste en la admisión, encaminamiento, distribución y entrega de envíos de paquetería nacional, en tiempos definidos, con seguimiento en línea y prueba de entrega, de acuerdo a las siguientes características:
 1. Mercado Objetivo: Personas y empresas
 2. Características del Servicio:
@@ -9,10 +9,11 @@ II. Créase y reglaméntese el servicio postal denominado "Paquete Express Domic
 . Entrega a persona mayor de 18 años que esté en el domicilio de destino, previo registro de su nombre, cédula de identidad o teléfono y firma.
 . Se podrá operar con envíos multipiezas consistente en dos o más piezas con un mismo origen y un mismo destino y con un mismo remitente y un mismo destinatario, que serán transportados con una sola guía y un único número de seguimiento.
 3. Intentos de Entrega y Devoluciones:
-. Se realizan 2 intentos de entrega:
-o El envío se entrega en el domicilio señalado por el remitente a persona mayor de 18 años.
-o En caso de fallar el primer intento de entrega, se devuelve a la unidad "zona amarilla", quien coordinará con el remitente un segundo intento de entrega.
-. Será devuelta al remitente toda aquella correspondencia que después de cumplir con los procedimientos de entrega a persona mayor de 18 años en la dirección de destino, hayan fallado.
+. Se realiza 2 intentos de entrega:
+- En el domicilio señalado por el remitente, a persona mayor de 18 años.
+- En caso de fallar en el primer intento de entrega, se devuelve a unidad de "zona amarilla" quien coordinará con remitente para el segundo intento de entrega.
+- En caso que la resolución de la incidencia determine -por indicación del remitente- la derivación a una Sucursal o Agencia, el tiempo de permanencia será de 10 días hábiles. Cumplidos los tiempos de permanencia en la oficina de destino, el envío será devuelto al remitente.
+. Serán devueltos al remitente los envíos que después de cumplir los procedimientos, no han podido ser entregados.
 4. Tiempo de Entrega Referenciales: Según malla de cobertura, desde 24 a 48 horas en días hábiles, dependiendo de los puntos origen - destino a lo largo de todo el país.
 5. Límite de Peso y Dimensiones:
 . Peso máximo: 50 kilos físicos.
