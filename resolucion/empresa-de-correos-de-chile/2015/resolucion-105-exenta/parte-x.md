@@ -1,4 +1,4 @@
-I. Déjese sin efecto, parcialmente, la resolución exenta Nº 89, de 2008, de la Empresa de Correos de Chile , en el sentido de suprimir el servicio postal Courier Nacional de CorreosChile documentos y reemplazarlo por el servicio postal "Documento Express".
+I. Déjese sin efecto, parcialmente, la resolución exenta Nº 89, de 2008, de la Empresa de Correos de Chile, en el sentido de suprimir el servicio postal Courier Nacional de CorreosChile documentos y reemplazarlo por el servicio postal "Documento Express".
 II. Créase y reglaméntese el servicio postal denominado "Documento Express" de la Empresa de Correos de Chile, que consiste en la admisión, clasificación, distribución y entrega de envíos de correspondencia nacional, en tiempos definidos, con seguimiento en línea y prueba de entrega, de acuerdo a las siguientes características:
 1. Mercado Objetivo: personas y empresas.
 2. Características del servicio:
@@ -7,11 +7,11 @@ II. Créase y reglaméntese el servicio postal denominado "Documento Express" de
 . Retorno de Información del resultado del proceso de distribución del envío.
 . Distribución domiciliaria, a través de móviles y carteros, y también en las sucursales y agencias en todo el territorio nacional.
 . Entrega a persona mayor de 18 años que esté en el domicilio de destino, previo registro de su nombre, cédula de identidad y firma.
-3. Intentos de Entrega y Devoluciones.
-. Se realizan 2 intentos de entrega:
-º El envío se entrega en el domicilio señalado por el remitente, a persona mayor de 18 años.
-º En caso de fallar el primer intento de entrega, se devuelve a la unidad "zona amarilla" quien coordinará con el remitente un segundo intento de entrega.
-. Será devuelta al remitente toda aquella correspondencia que después de cumplir con los procedimientos de entrega a persona mayor de 18 años en la dirección de destino, hayan fallado.
+3. Intentos de Entrega y Devoluciones:
+. Se realiza 2 intentos de entrega en el domicilio señalado por el remitente, a persona mayor de 18 años.
+- En caso de fallar en el primer intento de entrega, se devuelve a unidad de "zona amarilla" quien coordinará con remitente para el segundo intento de entrega.
+- En caso que la resolución de la incidencia determine -por indicación del remitente- la derivación a una Sucursal o Agencia, el tiempo de permanencia será de 10 días hábiles. Cumplidos los tiempos de permanencia en la oficina de destino, el envío será devuelto al remitente.
+. Serán devueltos al remitente los envíos que después de cumplir los procedimientos, no han podido ser entregados.
 4. Cobertura de Admisión:
 . En todas las sucursales de la Empresa de Correos de Chile.
 . En plantas regionales y planta CEP de la Región Metropolitana, para envíos retirados en domicilio en localidades con cobertura de retiro en domicilio.
