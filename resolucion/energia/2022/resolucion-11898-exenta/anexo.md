@@ -14,7 +14,7 @@ II. Del Muestreo de los Laboratorios.
 2. La Superintendencia informará a los laboratorios -propios o de tercera parte- la selección de las instalaciones a muestrear en los últimos 10 días hábiles del mes inmediatamente anterior a aquel en que se llevará a cabo el muestreo correspondiente.
 3. Aquellos tanques no operativos al momento del muestreo, que vuelvan a su condición de operación normal, deberán ser muestreados en la fecha que indique la Superintendencia.
 4. En aquellas instalaciones en que los tanques de un mismo producto se encuentren interconectados, se deberá tomar solo una muestra y consignar en el Acta tal condición.
-5. En aquellas instalaciones en que la gasolina de 95 octanos se obtenga por mezcla (blender), se deberá muestrear al igual que el resto de los productos que se expendan en la instalación, debiendo consignar en el Acta tal condición.
+5. En aquellas instalaciones en que la gasolina de 95 octanos se obtenga por mezcla (blender), se deberá muestrear al menos una de las mezcladoras que expendan dicho CL, debiendo consignar en el Acta tal condición. Para dichas muestras se deberán realizar todos los análisis indicados en la Tabla I: "Ensayos a realizar en tanques de instalaciones de abastecimiento a vehículos".
 6. Deberán realizar la correcta identificación de cada acta y muestra, manteniendo un control de los correlativos de éstas.
 III. De la aceptabilidad de la muestra.
 1. Se entenderá por muestra conforme cuando todos los parámetros analizados de la Tabla I cumplan con las especificaciones de calidad establecidas en la reglamentación vigente y con sus respectivos límites de aceptabilidad, según lo dispuesto en el Oficio Circular SEC Nº 5100, de 1999.
