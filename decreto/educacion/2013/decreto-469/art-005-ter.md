@@ -1,0 +1,1 @@
+Artículo 5 ter.- La Superintendencia de Educación establecerá, mediante instrucciones de carácter general, los procesos de rectificación de la rendición de cuenta respecto de todas las subvenciones y aportes públicos adscritos a fines educativos, en la forma, plazos y periodos que ésta determine.
