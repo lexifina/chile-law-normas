@@ -1,0 +1,1 @@
+Artículo 28° Transitorio: En el 33° Proceso de Selección de Proyectos, para determinar los valores referenciales del m² de pavimentación y de repavimentación, según el procedimiento establecido en el Resuelvo 7° de la presente resolución, se podrán considerar aquellos contratos cuyos costos reales no superen en más de un 50% su presupuesto original.
