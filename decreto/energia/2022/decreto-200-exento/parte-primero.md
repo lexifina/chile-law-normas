@@ -387,21 +387,7 @@ b. Justificación
 La modificación a la obra obedece al surgimiento de nuevos antecedentes obtenidos como consecuencia del avance del Estudio de Franjas al que se encuentra sometida la obra en cuestión, los que fueron remitidos a la Comisión mediante Oficio Ordinario N°1667, de 30 de diciembre de 2021, del Ministerio de Energía.
 En dicha comunicación se entregan elementos suficientes respecto de las ventajas de modificar la descripción de la obra original, de modo tal que no se fije su conexión a la S/E Río Malleco, en atención a las dificultades ambientales y socioculturales de alta sensibilidad, lo que podría poner en riesgo la materialización posterior de la obra en tiempo y forma.
 Por su parte, los análisis desarrollados por la Comisión muestran que es factible modificar el alcance de la obra en el sentido señalado, sin comprometer su objetivo final, cual es conectar las subestaciones Entre Ríos y Ciruelos mediante una nueva línea de transmisión.
-3.3. DECRETO N° 185/2021
-3.3.1. AMPLIACIÓN EN S/E CELULOSA PACÍFICO 220 KV (BPS)
-a. Modificaciones
-Reemplácese el párrafo primero del literal a. del numeral 2.3.19. "AMPLIACIÓN EN S/E CELULOSA PACÍFICO 220 KV (BS)" del artículo primero del Decreto Exento N°185, de 2021, del Ministerio de Energía , por el siguiente:
-"El proyecto consiste en la ampliación del patio de 220 kV e instalaciones comunes de la subestación Celulosa Pacífico, mediante la construcción de una nueva sección de barra, tal que su configuración resulte en barra principal seccionada, de manera de permitir la conexión de la línea 1x220 kV Epuleufu - Celulosa Pacífico, la conexión de la línea 1x220 kV La Invernada - Celulosa Pacífico y la conexión de, al menos, un nuevo proyecto en la zona en esta nueva sección de barra."
-Reemplácese el literal c. del numeral 2.3.19. "AMPLIACIÓN EN S/E CELULOSA PACÍFICO 220 KV (BS)" del artículo primero del Decreto Exento N°185, de 2021, del Ministerio de Energía, por el siguiente:
-"c. Valor de inversión (V.I.) y costo de operación, mantenimiento y administración (COMA) referenciales
-El V.I. referencial del Proyecto es de 4.476.521 dólares, moneda de los Estados Unidos de América.
-El C.O.M.A. referencial se establece en 71.624 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América."
-Reemplácese en el Nº 19 de la Tabla Nº 4: Obras de Ampliación del Sistema de Transmisión E, del numeral 2.3 Sistema E del artículo primero del Decreto Exento N°185, de 2021, del Ministerio de Energía, lo siguiente:
-a. En la columna "V.I. Referencial USD" , la cifra "2.870.929" por "4.476.521";
-b. En la columna "C.O.M.A. Referencial USD", la cifra "45.935" por "71.624"; y
-En la columna "Vida Útil años", la cifra "24" por "26".
-b. Justificación
-La modificación a la obra obedece esencialmente a la búsqueda de eficiencias constructivas que permitan contar con nuevos puntos de conexión al sistema eléctrico en instalaciones que serán intervenidas con motivo del desarrollo de obras de expansión en los sistemas de transmisión.
+3.3. Eliminado.
 3.4. DECRETO N° 229/2021
 3.4.1. NUEVA S/E COIQUÉN Y NUEVA LÍNEA 1X66 KV COIQUÉN - HUALTE
 a. Modificaciones
