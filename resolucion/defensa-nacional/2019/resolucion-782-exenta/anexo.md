@@ -257,7 +257,9 @@ f) Participar en el Comité Local de Seguridad de la Aviación Civil del aeródr
 2.7.3 La participación de las Fuerzas de Orden y Seguridad Pública estará contemplada en el Plan de Contingencia de Aeródromo (PCA), Programa de Seguridad de Aeródromo (PSA) y Procedimientos Locales del Aeródromo.
 2.7.4 Las Fuerzas de Orden y Seguridad Pública deberán instruir a su personal en los procedimientos de seguridad de la aviación civil, pertinentes a las tareas asignadas en el PCA.
 2.8 Fuerzas Armadas
-2.8.1 En conformidad a lo establecido en el Reglamento DAR-17, la Dirección General de Aeronáutica Civil podrá solicitar, de acuerdo a las circunstancias, el apoyo a las Fuerzas Armadas, con el propósito de hacer frente a un acto de interferencia ilícita. La participación de las Fuerzas Armadas estará contemplada en los Planes de Contingencia de los Aeródromos (PCA).
+2.8.1 En conformidad a lo establecido en el Reglamento DAR-17, la Dirección General de Aeronáutica Civil podrá solicitar, de acuerdo a las circunstancias, el apoyo a las Fuerzas Armadas, con el propósito de hacer frente a un acto de interferencia ilícita.
+2.8.1.1 En virtud de lo señalado en el párrafo anterior la DGAC podrá requerir el apoyo de la Agrupación Antisecuestro de Aeronaves-Unidad Fundamental de Fuerzas Especiales (ASA-UTAFE) de la Fuerza Aérea de Chile, para hacer frente a actos de interferencia ilícita, en medidas de prevención y respuesta, contando con personal capacitado y calificado, que pueda desplazarse rápidamente a los aeródromos, cuando se sospeche que pueda ocurrir u ocurra un acto de interferencia ilícita.
+2.8.1.2 La participación de las Fuerzas Armadas estará contemplada en los Planes de Contingencia de los Aeródromos (PCA).
 2.8.2 Las Fuerzas Armadas podrán desempeñar funciones de apoyo a la autoridad aeronáutica, en el ámbito de su competencia.
 2.9 Otros Servicios Públicos
 2.9.1 Los servicios públicos que cumplen funciones en los aeródromos, distintos a los enunciados en los párrafos 2.7 y 2.8, son entre otros:
