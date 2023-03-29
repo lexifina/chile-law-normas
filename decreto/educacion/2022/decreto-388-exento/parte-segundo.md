@@ -1,1 +1,0 @@
-Segundo: Déjase sin efecto el decreto exento N° 1.332, de 2021, del Ministerio de Educación , que establece nuevo orden de subrogación para el cargo de Director Ejecutivo del Servicio Local de Educación Pública de Atacama.
