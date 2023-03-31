@@ -1,1 +1,0 @@
-Anótese, regístrese, comuníquese a la Dirección Nacional del Servicio Civil y publíquese.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.
