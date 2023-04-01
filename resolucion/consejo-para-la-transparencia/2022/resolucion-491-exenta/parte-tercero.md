@@ -1,0 +1,1 @@
+Artículo tercero: Notifíquese electrónicamente la presente resolución, mediante copia digital, a los órganos o servicios obligados bajo la Ley de Transparencia, a los integrantes del Consejo Directivo, al cuerpo directivo del Servicio; y al Jefe de la Unidad de Normativa y Regulación del Consejo para la Transparencia.
