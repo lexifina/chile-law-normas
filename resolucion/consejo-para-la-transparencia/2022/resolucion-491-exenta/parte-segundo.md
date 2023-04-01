@@ -1,0 +1,1 @@
+Artículo segundo: Publíquese en el Diario Oficial y en el sitio electrónico de transparencia activa del Consejo para la Transparencia, en los apartados "Actos y documentos publicados en el Diario Oficial" y "Actos y resoluciones que tengan efectos sobre terceros".
