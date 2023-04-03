@@ -1,1 +1,0 @@
-Artículo 11°. Corresponderá al Consejo Administrativo determinar los criterios y procedimientos internos para el otorgamiento de los beneficios establecidos en este Reglamento, como asimismo, precisar los antecedentes que los afiliados deberán presentar para la obtención de beneficios.
