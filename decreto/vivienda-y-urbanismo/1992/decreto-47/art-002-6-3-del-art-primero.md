@@ -4,10 +4,7 @@ Las normas de distanciamiento y rasantes contenidas en el presente artículo se 
 El nivel de aplicación general de las rasantes corresponde al nivel de suelo natural, excepto cuando el Plan Regulador Comunal o Seccional permite construcción aislada por sobre la construcción continua, en cuyo caso el nivel de aplicación de las rasantes será el de la altura máxima permitida para la construcción continua.
 En todos los casos las rasantes se aplicarán haciéndolas rotar verticalmente sobre sus puntos de aplicación, con el grado de inclinación que corresponda según el presente artículo.
 El ángulo máximo de las rasantes con respecto al plano horizontal, expresado en grados sexagesimales, será el que se indica en la siguiente tabla:
-Regiones Angulo de las rasantes
-I a III y XV Región 80°
-IV a IX Región y R.M. 70°
-X a XII y XIV Región 60°
+.
 En cualquier caso, los edificios aislados de cinco o más pisos ubicados en zonas sin límite de altura, no podrán ocupar un volumen edificado superior al 90% del volumen teórico.
 Los distanciamientos, medidos en cada una de las alturas de la edificación que se señalan en la siguiente tabla, consideradas separadamente, serán:
 Altura de la Distanciamiento
@@ -45,4 +42,4 @@ Las salas de máquinas, salidas de cajas de escaleras, chimeneas, estanques, y s
 El resto de la superficie de la azotea del último piso del edificio no ocupada por los elementos y construcciones mencionados, podrá ser destinada a terrazas, piscinas, vegetación, jardineras y elementos ornamentales, en tanto no sobrepasen la mitad de la altura de las barandas o paramentos perimetrales, como a albergar la instalación de paneles solares, los que no podrán sobrepasar los 2 m de altura desde el nivel de la azotea.
 Las barandas o paramentos perimetrales de la azotea del último piso del edificio no podrán tener una altura mayor a 1,5 m desde el nivel de piso terminado, debiendo tener a lo menos un 80% de transparencia y no ser escalables.
 El piso mecánico no se contabilizará para la altura máxima permitida ni para el coeficiente de constructibilidad, siempre que se ubique en la parte superior de los edificios y se contemplen paramentos que impidan la visión de las instalaciones desde el exterior.
-Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las Regiones I, II, XI, XII y XV, los Planes Reguladores Comunales podrán disponer menores exigencias.
+Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las Regiones de Arica y Parinacota, de Tarapacá, de Antofagasta, de Aysén del General Carlos Ibáñez del Campo y de Magallanes y de la Antártica Chilena, los Planes Reguladores Comunales podrán disponer menores exigencias.
