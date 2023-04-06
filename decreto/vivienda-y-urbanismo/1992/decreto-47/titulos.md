@@ -8,7 +8,7 @@ CAPÍTULO 5 DISPOSICIONES COMUNES A LOS PERMISOS DE URBANIZACIÓN Y EDIFICACIÓN
 TITULO 2 DE LA PLANIFICACIÓN Y DE LOS PLANES DE INVERSIONES EN INFRAESTRUCTURA DE MOVILIDAD Y ESPACIO PÚBLICO
 CAPITULO 1. DE LA PLANIFICACION URBANA Y SUS INSTRUMENTOS
 Disposiciones generales
-De la planificación urbana regional
+De la Imagen Objetivo y de los Sistemas de Información de los Instrumentos de Planificación Territorial
 De la planificación urbana intercomunal
 De la planificación urbana comunal
 De los planes seccionales
