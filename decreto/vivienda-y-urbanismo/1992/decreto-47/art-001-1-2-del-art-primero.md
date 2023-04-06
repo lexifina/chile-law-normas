@@ -98,12 +98,13 @@ a 100 personas.
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 "Huella podotáctil": recorrido de pavimento con texturas en sobre relieve y contraste cromático respecto del pavimento circundante, destinada a guiar y/o alertar de los cambios de dirección o de nivel en una circulación peatonal.
+'Imagen Objetivo': Propuesta de desarrollo urbano del territorio a planificar, a través de la cual se pretende dar cumplimiento a los objetivos de planificación, cuyos contenidos y procedimiento de formulación se establecen en el artículo 2.1.5. de esta Ordenanza.
 "Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
 "Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
 Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
 "Instalación de publicidad": todo elemento publicitario ubicado en la vía pública o que pueda ser visto u oído desde la misma.
-"Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
+"Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional cuando el anterior no exista o al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
 "Límite urbano": línea imaginaria que delimita las áreas urbanas y de extensión urbana establecidas en los instrumentos de planificación territorial, diferenciándolos del resto del área comunal.
 "Límite de extensión urbana": línea imaginaria que determina la superficie máxima destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
@@ -225,10 +226,10 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Volumen de la edificación": volumen resultante de unir los planos exteriores de una edificación para los efectos de representar la sombra que proyecta sobre los predios vecinos.
 "Volumen teórico": volumen o envolvente máxima, expresado en metros cúbicos, resultante de la aplicación de las disposiciones sobre superficies de rasante, distanciamientos, antejardines y alturas máximas, cuando las hubiere, en un terreno determinado.
 "Zona": porción de territorio regulado por un Instrumento de Planificación Territorial con iguales condiciones de uso de suelo o de edificación.
-"Zona central": regiones V a VII y metropolitana.
+"Zona central": regiones de Valparaíso, Metropolitana de Santiago, del Libertador General Bernardo O'Higgins y del Maule.
 "Zona de conservación histórica": área o sector identificado como tal en un Instrumento de Planificación Territorial, conformado por uno o más conjuntos de inmuebles de valor urbanístico o cultural cuya asociación genera condiciones que se quieren preservar.
 "Zona de Protección Costera": área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
-"Zona norte": regiones I a IV y XV.
-"Zona sur": regiones VIII a XII y XIV.
+"Zona norte": regiones de Arica y Parinacota, de Tarapacá, de Antofagasta, de Atacama y de Coquimbo.
+"Zona sur": regiones de Ñuble, del Biobío, de La Araucanía, de Los Ríos, de Los Lagos, de Aysén del General Carlos Ibáñez del Campo, y de Magallanes y de la Antártica Chilena.
 "Zona vertical de seguridad": vía vertical de evacuación protegida de los efectos del fuego que, desde cualquier nivel hasta el de salida, permite a los usuarios evacuar el edificio sin ser afectados por el fuego, humo o gases.
 Las definiciones de los vocablos contenidos en este artículo prevalecerán sobre toda otra que contengan los Instrumentos de Planificación Territorial relativas a la misma materia.
