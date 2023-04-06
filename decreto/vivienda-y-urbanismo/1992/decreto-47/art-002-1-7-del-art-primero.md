@@ -1,6 +1,6 @@
 Artículo 2.1.7. La Planificación Urbana Intercomunal regulará el desarrollo físico de las áreas urbanas y rurales de diversas comunas que, por sus relaciones, se integran en una unidad urbana, a través de un Plan Regulador Intercomunal.
-Cuando esta unidad sobrepase los 500.000 habitantes, le corresponderá la categoría de área metropolitana para los efectos de su planificación.
-El ámbito propio de acción de este nivel de planificación territorial será el siguiente:
+Cuando esta unidad sobrepase los 500.000 habitantes, le corresponderá la categoría de área metropolitana para los efectos de su planificación. A las áreas metropolitanas definidas de conformidad al artículo 104 bis de la ley N°19.175, incorporado por la ley N° 21.074, que no superen dicho umbral, les corresponderá aprobar un Plan Regulador Intercomunal.
+El ámbito de competencia propio de este nivel de planificación territorial será el siguiente:
 1. La definición del límite del territorio comprendido por el respectivo Plan Regulador Intercomunal.
 2. En el área urbana:
 a) La definición de los límites de extensión urbana, para los efectos de diferenciar el área urbana del resto del territorio, que se denominará área rural.
