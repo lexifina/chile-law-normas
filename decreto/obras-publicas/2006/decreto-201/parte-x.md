@@ -40,9 +40,8 @@ Ruta F-10-G, Til Til - Limache, sector: Cuesta La
 Dormida - Limache.
 Ruta F-74-G, Melipilla - Bollenar - Casablanca, Tramo:
 Cuesta Ibacache - Ruta F-90.
-Ruta F-98-G, Cruce Ruta 78 - San Sebastián - Algarrobo
-- Mirasol, tramo: Nuevo Camino La Pólvora -
-Laguna Verde.
+Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
+- Mirasol - Cruce G-812 (El Yeco).
 Ruta G-82, Cruce Ruta 78 (Agua Buena) - San Antonio.
 Ruta G-80-I, Cruce Ruta 66 (Retén Atalaya) - La Rosa,
 sector: Cruce Ruta 66 - Límite Regional.
@@ -68,14 +67,14 @@ Ruta F-818, Acceso a Tunquén, tramo: Llampaiquillo -
 Ruta F-814.
 Ruta F-814 - San José de Mirasol - Los Cardos, tramo:
 Ruta F-818 - Los Cardos.
-Ruta F-98-G, Cruce Ruta 78 - San Sebastián - Algarrobo
-- Mirasol, tramo: Los Cardos - Ruta F-832.
+Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
+- Mirasol - Cruce G-812 (El Yeco).
 Ruta F-832, Cruce Ruta F-90 - Aguas Marinas -
 Algarrobo.
 Ruta F-90, Cruce Ruta 68 (Casablanca) - Algarrobo,
 tramo: Ruta F-832 - Ruta F-98-G.
-Ruta F-98-G, Cruce Ruta 78 San Sebastián - Algarrobo -
-Mirasol, tramo: Ruta F-90 - Ruta 78.
+Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
+- Mirasol - Cruce G-812 (El Yeco).
 Red Vial Litoral Central:
 Nuevo Camino Costero Cartagena - Algarrobo.
 Ruta F-950, Punta de Tralca - Loma Verde, tramo: Ruta
@@ -205,4 +204,6 @@ Limache
 . El sistema vial urbano que interconecta las Rutas F-62 y F-590, desde el límite urbano poniente hasta el límite urbano oriente, a través de calle Mercedes, calle Hernán Cortés y Avda. Eastman.
 Olmué
 . El sistema vial urbano que interconecta las Rutas F-590 y F-660, desde el límite urbano poniente hasta el límite urbano sur, a través de Av. Eastman, calle Colegio y Av. Narváez.
+EL QUISCO
+. El tramo urbano que permite dar continuidad a la ruta G-986, en el sector de la desembocadura del Estero El Totoral, a través de: Camino Antiguo San Antonio - Algarrobo.
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
