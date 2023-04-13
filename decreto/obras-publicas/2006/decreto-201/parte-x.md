@@ -1,94 +1,118 @@
 1º Déjese sin efecto el DS Nº 236 del 11/08/89, DS Nº 844 del 14/10/96, DS Nº 1.660 del 31/10/01 y DS Nº 1.464 del 30/08/02.
 2º Declárese caminos públicos en la V Región de Valparaíso, todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades, de las siguientes rutas:
-Ruta 5, Longitudinal Norte, sector: Montenegro - Los
-Ermitaños.
-Ruta 57, A. Vespucio - Túnel Chacabuco - San Vicente -
-Cruce Ruta 60 CH, sector: Túnel Chacabuco - San
-Vicente - Cruce Ruta 60 CH.
-Ruta 60 CH, Cruce Longitudinal (Hijuelas) - Villa Dulce
-- Cruce Ruta 68.
-Ruta 60 CH, Cruce Longitudinal (Llay-Llay) - Túnel
-Cristo Redentor.
-Ruta 60 CH, nuevo trazado en construcción tramo: San
-Pedro - Enlace Peñablanca.
-Ruta 60 CH, nuevo trazado en construcción tramo: Llay-
-Llay - Los Andes.
-Ruta 62, Cruce Longitudinal (La Calera) - Quilpué -
-Cruce Ruta 60 CH, tramo: Limache - Ruta 60 CH,
-nuevo trazado en construcción.
-Ruta 66, Cruce Longitudinal (Pelequén) - San Antonio,
-sector: Límite Regional - San Antonio.
-Ruta 68, Santiago - Valparaíso, sector: Túnel Zapata -
-Valparaíso.
-Ruta 78, Santiago - San Antonio, sector: Paso Sepultura
-- San Antonio.
-Ruta E-37-D, Illapel - Pedegua, sector: Límite Regional
-- Pedegua.
-Ruta E-35, Cruce Longitudinal (Quebradilla) - La Ligua
-- Petorca - Chincolco.
-Ruta E-39, Cruce Longitudinal (Quínquimo) - La Ligua.
-Ruta E-41, Cabildo - La Vega - Guayacán - El Tártaro -
-Putaendo.
-Ruta E-46, Cruce Longitudinal (Catapilco) - La Laguna.
+Ruta 5, Longitudinal Norte, sector:
+Montenegro - Los Ermitaños.
+Ruta 57, A. Vespucio - Túnel Chacabuco -
+San Vicente - Cruce Ruta 60 CH, sector:
+Túnel Chacabuco - San Vicente - Cruce
+Ruta 60 CH.
+Ruta 60 CH, Cruce Longitudinal (Hijuelas) -
+Villa Dulce - Cruce Ruta 68.
+Ruta 60 CH, Cruce Longitudinal
+(Llay-Llay) - Túnel Cristo Redentor.
+Ruta 60 CH, nuevo trazado en construcción
+tramo: San Pedro - Enlace Peñablanca.
+Ruta 60 CH, nuevo trazado en construcción
+tramo: Llay-Llay - Los Andes.
+Ruta 62, Cruce Longitudinal (La Calera) -
+Quilpué - Cruce Ruta 60 CH, tramo:
+Limache - Ruta 60 CH, nuevo trazado en
+construcción.
+Ruta 66, Cruce Longitudinal (Pelequén) -
+San Antonio, sector: Límite Regional -
+San Antonio.
+Ruta 68, Santiago - Valparaíso, sector:
+Túnel Zapata - Valparaíso.
+Ruta 78, Santiago - San Antonio, sector:
+Paso Sepultura - San Antonio.
+Ruta E-37-D, Illapel - Pedegua, sector:
+Límite Regional - Pedegua.
+Ruta E-35, Cruce Longitudinal (Quebradilla) -
+La Ligua - Petorca - Chincolco.
+Ruta E-39, Cruce Longitudinal (Quínquimo) -
+La Ligua.
+Ruta E-41, Cabildo - La Vega - Guayacán -
+El Tártaro - Putaendo.
+Ruta E-46, Cruce Longitudinal (Catapilco) -
+La Laguna.
 Ruta E-71, San Felipe - Putaendo.
 Ruta E-85, San Felipe - Los Andes.
-Ruta E-89, Auco - Rinconada - Cruce Ruta 60 CH.
-Ruta F-30-E Cruce Ruta 5 - Papudo - Cruce Ruta 60 CH.
+Ruta E-89, Auco - Rinconada - Cruce
+Ruta 60 CH.
+Ruta F-30-E Cruce Ruta 5 - Papudo -
+Cruce Ruta 60 CH.
 Ruta F-20, Nogales - Puchuncaví.
-Ruta F-50, Cruce Ruta 68 - Lo Orozco - Quilpué.
-Ruta F-10-G, Til Til - Limache, sector: Cuesta La
-Dormida - Limache.
-Ruta F-74-G, Melipilla - Bollenar - Casablanca, Tramo:
-Cuesta Ibacache - Ruta F-90.
-Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
-- Mirasol - Cruce G-812 (El Yeco).
-Ruta G-82, Cruce Ruta 78 (Agua Buena) - San Antonio.
-Ruta G-80-I, Cruce Ruta 66 (Retén Atalaya) - La Rosa,
-sector: Cruce Ruta 66 - Límite Regional.
+Ruta F-50, Cruce Ruta 68 - Lo Orozco -
+Quilpué.
+Ruta F-10-G, Til Til - Limache, sector:
+Cuesta La Dormida - Limache.
+Ruta F-74-G, Melipilla - Bollenar -
+Casablanca, Tramo: Cuesta Ibacache -
+Ruta F-90.
+Ruta G-986, Cruce G-948 (San Sebastián) -
+Algarrobo - Mirasol - Cruce G-812 (El Yeco).
+Ruta G-82, Cruce Ruta 78 (Agua Buena) -
+San Antonio.
+Ruta G-80-I, Cruce Ruta 66 (Retén Atalaya) -
+La Rosa, sector: Cruce Ruta 66 - Límite Regional.
 Ruta E-253, Longotoma - Artificio.
 Ruta F-190, Colmo - Puchuncaví.
 Ruta G-904, Leyda - San Juan - Tejas Verdes.
 By Pass Zapallar.
-Nuevo Troncal Sur, Viña del Mar - Enlace
-Peñablanca.
+Nuevo Troncal Sur, Viña del Mar -
+Enlace Peñablanca.
 Nuevo Camino La Pólvora:
-Nuevo trazado de acceso al Puerto.
-Ruta F-724, Acceso La Pólvora, tramo: Nuevo Trazado -
-Ruta F-730.
-Ruta F-730, Camino La Pólvora - Laguna Verde por cuesta
-Balmaceda, tramo: Ruta F-724 - Ruta F-718.
-Ruta F-718, Las Taguas - Placilla, tramo: Ruta F-730 -
-Nuevo trazado.
-Nuevo trazado, tramo: Ruta F-718 - Ruta 68.
-Circuito Costero del Litoral Central:
-Ruta F-800, Cruce Ruta 68 - Las Tablas - Quintay,
-tramo: Ruta 68 - Llampaiquillo.
-Ruta F-818, Acceso a Tunquén, tramo: Llampaiquillo -
-Ruta F-814.
-Ruta F-814 - San José de Mirasol - Los Cardos, tramo:
-Ruta F-818 - Los Cardos.
-Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
-- Mirasol - Cruce G-812 (El Yeco).
+Nuevo trazado de acceso al
+Puerto.
+Ruta F-724, Acceso La Pólvora, tramo: Nuevo
+Trazado - Ruta F-730.
+Ruta F-730, Camino La Pólvora - Laguna Verde
+por cuesta Balmaceda, tramo:
+Ruta F-724 - Ruta F-718.
+Ruta F-718, Las Taguas - Placilla, tramo:
+Ruta F-730 - Nuevo trazado.
+Nuevo trazado, tramo: Ruta F-718
+- Ruta 68.
+Circuito Costero del Litoral
+Central:
+Ruta F-800, Cruce Ruta 68 - Las Tablas -
+Quintay, tramo: Ruta 68 -
+Llampaiquillo.
+Ruta F-818, Acceso a Tunquén, tramo:
+Llampaiquillo - Ruta F-814.
+Ruta F-814 - San José de Mirasol - Los
+Cardos, tramo: Ruta F-818 -
+Los Cardos.
+Ruta G-986, Cruce G-948 (San Sebastián) -
+Algarrobo - Mirasol - Cruce
+G-812 (El Yeco).
 Ruta F-832, Cruce Ruta F-90 - Aguas Marinas -
 Algarrobo.
-Ruta F-90, Cruce Ruta 68 (Casablanca) - Algarrobo,
-tramo: Ruta F-832 - Ruta F-98-G.
-Ruta G-986, Cruce G-948 (San Sebastián) - Algarrobo
-- Mirasol - Cruce G-812 (El Yeco).
+Ruta F-90, Cruce Ruta 68 (Casablanca) -
+Algarrobo, tramo: Ruta F-832 -
+Ruta F-98-G.
+Ruta G-986, Cruce G-948 (San Sebastián) -
+Algarrobo - Mirasol - Cruce G-812
+(El Yeco).
 Red Vial Litoral Central:
-Nuevo Camino Costero Cartagena - Algarrobo.
-Ruta F-950, Punta de Tralca - Loma Verde, tramo: Ruta
-F-98-G - Nuevo Camino Costero Cartagena - Algarrobo.
-Ruta G-984, Quillaicillo - Las Cruces, tramo: Ruta
-F-98-G - Nuevo Camino Costero Cartagena - Algarrobo.
+Nuevo Camino Costero Cartagena -
+Algarrobo.
+Ruta F-950, Punta de Tralca - Loma Verde, tramo:
+Ruta F-98-G - Nuevo Camino Costero
+Cartagena - Algarrobo.
+Ruta G-984, Quillaicillo - Las Cruces, tramo:
+Ruta F-98-G - Nuevo Camino Costero
+Cartagena - Algarrobo.
 Ruta G-996, El Tabo - El Membrillo.
-Ruta F-90, Cruce Ruta 68 (Casablanca) - Algarrobo,
-tramo: Ruta 68 - Ruta F-832.
-Camino Costero Interior Variante Las
-Pataguas.
-Ruta F-962-G, Cruce Ruta 78 (Malvilla) - Lo Zárate -
-Orrego Abajo, tramo: Camino Costero Interior
-Variante Las Pataguas - Orrego Abajo.
+Ruta F-90, Cruce Ruta 68 (Casablanca) -
+Algarrobo, tramo: Ruta 68 - Ruta
+F-832. Camino Costero Interior
+Variante Las Pataguas.
+Ruta F-962-G, Cruce Ruta 78 (Malvilla) -
+Lo Zárate - Orrego Abajo, tramo:
+Camino Costero Interior
+Variante Las Pataguas - Orrego
+Abajo.
 Ruta F-210, Cruce F-30-E - Quintero
 Ruta F-218, Cruce F-210 - Ritoque
 Ruta F-730, Cruce Ruta 60 CH (La Pólvora) - Cuesta Balmaceda - Cruce F-986 (Laguna Verde).
@@ -96,76 +120,101 @@ F-840-G, Cruce F-718 (Paso Hondo) - Las Dichas - Cruce G-986 (Mirasol).
 G-966, Cruce G-948 - Lo Abarca - Cruce G-988.
 Ruta G-820, Cruce G-986 (Mirasol) - Cruce G-812 (San José).
 Ruta F-528, Cruce Ruta 64 (Colmo) - Fuerte Aguayo - Cruce Ruta 64 (Reñaca Alto).
+Ruta E-61, Cruce Ruta 60 CH (Los Andes) - Cruce Ruta 60 CH (Tres Esquinas).
+F-180, Cruce E-30-F - Los Maitenes - Cruce F-190.
 3º Declárese Caminos Públicos en las áreas urbanas de las siguientes Capitales de provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Valparaíso:
-. El tramo urbano del Nuevo Camino La Pólvora, desde
-el Puerto de Valparaíso hasta el límite urbano Sur;
-a través de Nuevo trazado de acceso al Puerto y Av.
-Altamirano.
-. El tramo urbano de la Ruta 68, desde Av. Argentina
-hasta el límite urbano Sur; a través de Av. Santos
+. El tramo urbano del Nuevo Camino
+La Pólvora, desde el Puerto de
+Valparaíso hasta el límite urbano
+Sur; a través de Nuevo trazado de
+acceso al Puerto y Av. Altamirano.
+. El tramo urbano de la Ruta 68,
+desde Av. Argentina hasta el límite
+urbano Sur; a través de Av. Santos
 Ossa.
 La Ligua:
-. El tramo urbano de la Ruta E-35, desde Ruta E-39
-hasta el límite urbano Sur; a través de calle sin
-nombre, en el sector El Rayado.
-. El tramo urbano de la Ruta E-39, desde el límite
-urbano Poniente hasta Ruta E-35; a través de
-Portales.
-. El tramo urbano del trazado proyectado por Plan
-Intercomunal de Valparaíso en plano MPIV-02 del By
-Pass La Ligua.
+. El tramo urbano de la Ruta E-35,
+desde Ruta E-39 hasta el límite urbano
+Sur; a través de calle sin nombre,
+en el sector El Rayado.
+. El tramo urbano de la Ruta E-39, desde
+el límite urbano Poniente hasta Ruta
+E-35; a través de Portales.
+. El tramo urbano del trazado proyectado
+por Plan Intercomunal de Valparaíso en
+plano MPIV-02 del By Pass La Ligua.
 Los Andes:
-. El tramo urbano de la Ruta 60 CH, nuevo trazado en
-construcción, desde el límite urbano Norte hasta
-empalmar con Ruta 57; a través de vía proyectada.
-. El tramo urbano de la Ruta 60 CH, desde el límite
-urbano Poniente hasta el límite urbano Oriente; a
-través de: San Rafael, Av. Argentina Poniente, Av.
-Argentina, Av. Argentina Oriente, General del Canto
-y Camino Internacional.
-. El sistema vial que interconecta la Ruta 60 CH
-con la Ruta-57CH, a través de: Av. Santa Teresa
-y Calle Larga, desde su intersección con Av.
-Argentina hasta el límite urbano Sur, y el tramo
-urbano del By Pass Auco-Los Andes, desde el
-límite urbano Oriente hasta su intersección con
-la Ruta 60 CH; a través de By Pass Auco - Los
-Andes.
+. El tramo urbano de la Ruta 60 CH,
+nuevo trazado en construcción, desde
+el límite urbano Norte hasta empalmar
+con Ruta 57; a través de vía
+proyectada.
+. El tramo urbano de la Ruta E-61,
+desde el límite urbano poniente hasta
+el límite urbano oriente; a través de:
+San Rafael, Av. Argentina Poniente,
+Av. Argentina, Av. Argentina Oriente,
+General Del Canto y Camino Internacional
+a Mendoza.
+. El sistema vial que interconecta la
+Ruta 60 CH con la Ruta-57CH, a
+través de: Av. Santa Teresa y Calle
+Larga, desde su intersección con
+Av. Argentina hasta el límite urbano
+Sur, y el tramo urbano del By Pass
+Auco-Los Andes, desde el límite urbano
+Oriente hasta su intersección con
+la Ruta 60 CH; a través de By Pass
+Auco - Los Andes.
 San Antonio:
-. El tramo urbano de la Ruta G-82, desde el límite
-urbano Oriente hasta la intersección de Av.
-Balmaceda con Av. Centenario; a través de Camino de
+. El tramo urbano de la Ruta G-82,
+desde el límite urbano Oriente hasta
+la intersección de Av. Balmaceda con
+Av. Centenario; a través de Camino de
 Acceso a San Antonio.
-. El tramo urbano de la Ruta 78, desde la entrada Sur
-al Recinto Portuario hasta el límite urbano
-Oriente; a través de: 1º de Enero, Aníbal Pinto,
+. El tramo urbano de la Ruta 78, desde
+la entrada Sur al Recinto Portuario
+hasta el límite urbano Oriente;
+a través de: 1º de Enero, Aníbal Pinto,
 Diputado Carlos Demarchi, 10 Sur y Av.
 Circunvalación Barrancas.
-. El tramo urbano de la Ruta 66, desde la Ruta G-904
-hasta el límite urbano Sur; a través de Calle del
-Puente. Y su prolongación al Norte hasta Av.
-Circunvalación Barrancas; a través de Av. Chile.
-. El tramo urbano de la Ruta G-904, desde la Ruta 66
-hasta el límite urbano Sur; a través de Camino San
-Juan - Leyda.
+. El tramo urbano de la Ruta 66, desde
+la Ruta G-904 hasta el límite urbano
+Sur; a través de Calle del Puente.
+Y su prolongación al Norte hasta Av.
+Circunvalación Barrancas; a través
+de Av. Chile.
+. El tramo urbano de la Ruta G-904,
+desde la Ruta 66 hasta el límite urbano
+Sur; a través de Camino San Juan - Leyda.
+. Sistema Vial Urbano que conecta
+la Ruta G-82 con el Puerto de Panul, a
+través de: Camino Viejo a Santiago-
+Cartagena, Camino de Acceso al
+Muelle Panul y Av. Antonio Núñez de
+Fonseca.
 San Felipe:
-. El tramo urbano de la Ruta 60 CH nuevo trazado en
-construcción, desde el límite urbano Poniente hasta
-el límite urbano Oriente; a través de nuevo trazado
+. El tramo urbano de la Ruta 60 CH
+nuevo trazado en construcción, desde el
+límite urbano Poniente hasta el límite
+urbano Oriente; a través de nuevo trazado
 en construcción.
-. El tramo urbano de la Ruta E-85 desde su conexión
-con la Ruta 60 CH nuevo trazado en construcción
-hasta el límite urbano Oriente; a través de Nueva
+. El tramo urbano de la Ruta E-85 desde
+trazado su conexión con la Ruta 60 CH
+nuevo en construcción hasta el límite
+urbano Oriente; a través de Nueva
 Avenida Circunvalación y Tocornal.
-. El tramo urbano de la Ruta 60 CH, desde el límite
-urbano Poniente hasta el límite urbano Oriente; a
-través de Ruta 60.
-. El tramo urbano de la Ruta E-71, desde el límite
-urbano Norte hasta el límite urbano Sur; a través
-de: Camino a Encón, Alameda Maipú y J.M. Velasco.
-. El tramo urbano de la Ruta E-89, desde Ruta 60 CH
-hasta el límite urbano Sur; a través de San Martín.
+. El tramo urbano de la Ruta 60 CH, desde
+el límite urbano Poniente hasta el límite
+urbano Oriente; a través de Ruta 60.
+. El tramo urbano de la Ruta E-71, desde
+el límite urbano Norte hasta el límite
+urbano Sur; a través de: Camino a Encón,
+Alameda Maipú y J.M. Velasco.
+. El tramo urbano de la Ruta E-89, desde
+Ruta 60 CH hasta el límite urbano Sur;
+a través de San Martín.
 4º Declárese Caminos Públicos en las áreas urbanas de las siguientes Ciudades, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Cabildo:
 . El Sistema Vial Urbano que interconecta las Rutas E-35 y E-41, dentro de los límites urbanos; a través de: Av. Costanera Sur, San José y camino a Alicahue.
@@ -206,4 +255,8 @@ Olmué
 . El sistema vial urbano que interconecta las Rutas F-590 y F-660, desde el límite urbano poniente hasta el límite urbano sur, a través de Av. Eastman, calle Colegio y Av. Narváez.
 EL QUISCO
 . El tramo urbano que permite dar continuidad a la ruta G-986, en el sector de la desembocadura del Estero El Totoral, a través de: Camino Antiguo San Antonio - Algarrobo.
+LOS ANDES - SAN ESTEBAN
+. Sistema Vial Urbano que interconecta las Rutas E-85, E-741 y E-61, a través de: Los Olmos, Callejón Las Juntas, puente sobre río Aconcagua y Avda. Salvador Allende.
+PUCHUNCAVÍ
+. El tramo urbano de la Ruta F-180, a través de vía troncal VT-8q.
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
