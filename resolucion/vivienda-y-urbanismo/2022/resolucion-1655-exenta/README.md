@@ -1,6 +1,6 @@
 # Resolución 1655 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 855 EXENTA (V. Y U.), DE 2022, QUE LLAMA A POSTULACIÓN EN CONDICIONES ESPECIALES DE PROYECTOS PARA LA CONSTRUCCIÓN, REHABILITACIÓN O ADQUISICIÓN DE VIVIENDAS PÚBLICAS PARA EL ARRIENDO, MEDIANTE EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, CONFORME A LA LETRA I) DE LA GLOSA 03 DE VIVIENDA ASOCIADA AL SUBTÍTULO 33, ÍTEM 01, DE LA LEY DE PRESUPUESTOS DEL SECTOR PÚBLICO DEL AÑO 2022, Y APRUEBA SELECCIÓN DE LOS CIERRES DE LOS DÍAS 29 DE JULIO Y 30 DE AGOSTO, AMBOS DE 2022
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1185898&idVersion=2023-01-07>
-- Date: 2023-01-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de enero de 2023 (2023-01-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1185898&idVersion=2023-04-14>
+- Date: 2023-04-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de abril de 2023 (2023-04-14))
 - Text layer: html
 - Units: full text (no article headings found)
