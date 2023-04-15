@@ -1,19 +1,24 @@
 Fíjanse las siguientes fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas de la empresa Aguas del Altiplano S.A., en adelante la empresa, en los siguientes términos:
 1. DE LAS FÓRMULAS TARIFARIAS
 1.1. Definición de las Fórmulas Tarifarias
-1.1.1. Cargo fijo mensual por cliente ($/mes): CFCL
+1.1.1. Cargo fijo mensual por cliente
+($/mes): CFCL
 CFCL = CF * IN1
-1.1.2. Cargo variable por consumo de agua potable en
-período no punta ($/m³): CVAP
+1.1.2. Cargo variable por consumo de
+agua potable en período no
+punta($/m³): CVAP
 CVAP = CV1 * IN2 + CV4 * IN5
-1.1.3. Cargo variable por consumo de agua potable en
-período punta ($/m³): CVAPP
+1.1.3. Cargo variable por consumo de
+agua potable en período punta
+($/m³): CVAPP
 CVAPP = CV2 * IN3 + CV5 * IN6
-1.1.4. Cargo variable por sobreconsumo de agua
-potable en período punta ($/m³): CVAPP2
+1.1.4. Cargo variable por sobreconsumo
+de agua potable en período punta
+($/m³): CVAPP2
 CVAPP2 = CV3 * IN4 + CV6 * IN7
-1.1.5. Cargo variable por servicio de alcantarillado
-de aguas servidas ($/m³): CVAL
+1.1.5. Cargo variable por servicio de
+alcantarillado de aguas servidas
+($/m³): CVAL
 CVAL = CV7 * IN8 + CV8 * IN9
 1.2. Definición y Valores de los Cargos Tarifarios
 La definición de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 2011, son los indicados a continuación, para los grupos de sistemas que se señalan:
@@ -29,30 +34,38 @@ Comprende los sistemas de las localidades de: Pica y Matilla.
 Se definen IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16, IN17, IN18: Como los polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai * IIPC + bi * IIPMII + ci * IIPMNI
 Donde:
-IIPC: Índice del Índice de Precios al Consumidor, o el
-que lo reemplace, calculado como IPC/IPCo, en que
-IPC es el Índice de Precios al Consumidor,
-publicado por el INE e IPCo el correspondiente a
-diciembre de 2011, IPCo = 107,02 (Base, anual
+IIPC: Índice del Índice de Precios
+al Consumidor, o el que lo
+reemplace, calculado como IPC/IPCo,
+en que IPC es el Índice de Precios
+al Consumidor, publicado por el INE
+e IPCo el correspondiente a diciembre
+de 2011, IPCo = 107,02 (Base, anual
 2009=100).
-IIPMII: Índice del Índice de Precios al por Mayor de
-Productos Importados Categoría Industrias
-Manufactureras, o el que lo reemplace, calculado
-como IPMII/IPMIIo, en que IPMII es el Índice de
-Precios al por Mayor de Productos Importados
-Categoría Industrias Manufactureras, publicado
-por el INE e IPMIIo el correspondiente a
-diciembre de 2011, IPMIIo = 115,55 (Base,
+IIPMII: Índice del Índice de Precios al
+por Mayor de Productos Importados
+Categoría Industrias Manufactureras,
+o el que lo reemplace, calculado
+como IPMII/IPMIIo, en que IPMII es
+el Índice de Precios al por Mayor
+de Productos Importados Categoría
+Industrias Manufactureras, publicado
+por el INE e IPMIIo el
+correspondiente a diciembre de
+2011, IPMIIo = 115,55 (Base,
 noviembre 2007=100).
-IIPMNI: Índice del Índice de Precios al por Mayor de
-Productos Nacionales Categoría Industrias
-Manufactureras, o el que lo reemplace, calculado
-como IPMNI/IPMNIo, en que IPMNI es el Índice de
-Precios al por Mayor de Productos Nacionales
-Categoría Industrias Manufactureras, publicado
-por el INE e IPMNIo el correspondiente a
-diciembre de 2011, IPMNIo = 119,70 (Base,
-noviembre 2007=100).
+IIPMNI: Índice del Índice de Precios
+al por Mayor de Productos Nacionales
+Categoría Industrias Manufactureras,
+o el que lo reemplace, calculado
+como IPMNI/IPMNIo, en que IPMNI
+es el Índice de Precios al por Mayor
+de Productos Nacionales Categoría
+Industrias Manufactureras, publicado
+por el INE e IPMNIo el
+correspondiente a diciembre de
+2011, IPMNIo = 119,70
+(Base, noviembre 2007=100).
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 .
 2. CONDICIONES DE APLICACIÓN DE LOS CARGOS TARIFARIOS DE LOS SERVICIOS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS
@@ -68,15 +81,24 @@ Grupo 1: 1,5 pesos por metro cúbico cuando se aprueben las condiciones para el 
 Grupo 2: 21,69 pesos por metro cúbico cuando se aprueben las condiciones para el abastecimiento de las localidades de Iquique, Pozo Almonte, La Tirana y Huara.
 Para la aplicación de este incremento se requiere previamente la autorización de la Superintendencia de Servicios Sanitarios. Tal autorización deberá requerirse una vez que entren en operación las obras que permitan cumplir con la norma de arsénico y se cumplan las siguientes condiciones:
 . Sea posterior al 01.01.2017, y
-. La ejecución de las obras consideradas en su
-Plan de Desarrollo para dar cumplimiento a la
-norma de arsénico o que hayan sido instruidas
-por la Superintendencia de Servicios Sanitarios
-para dar cumplimiento a la calidad de servicio,
-según corresponda. Cuando no existan obras
-comprometidas en el Plan de Desarrollo o la
-Superintendencia no hubiere instruido al
-respecto, deberá verificar el cumplimiento de la
+. La ejecución de las obras
+consideradas en su Plan de
+Desarrollo para dar
+cumplimiento a la norma de
+arsénico o que hayan sido
+instruidas por la
+Superintendencia de
+Servicios Sanitarios
+para dar cumplimiento a
+la calidad de servicio,
+según corresponda. Cuando
+no existan obras
+comprometidas en el Plan
+de Desarrollo o la
+Superintendencia no
+hubiere instruido al
+respecto, deberá verificar
+el cumplimiento de la
 norma NCH409.
 2.3. Cargo variable por servicio de agua potable en período punta
 Se cobrará CVAPP pesos por metro cúbico facturado que se determine de las lecturas que se realicen durante el período comprendido entre el 1 de diciembre de cada año y el 31 de marzo del año siguiente. Sin perjuicio de lo anterior, el número de facturaciones por cliente no podrá exceder el número de meses punta (en consecuencia, en dicho período no se podrán realizar más de cuatro facturaciones correspondientes a períodos mensuales o su equivalente en caso de ser períodos distintos a 30 días).
@@ -87,16 +109,24 @@ Grupo 1: 1,24 pesos por metro cúbico cuando se aprueben las condiciones para el
 Grupo 2: 20,86 pesos por metro cúbico cuando se aprueben las condiciones para el abastecimiento de las localidades de Iquique, Pozo Almonte, La Tirana y Huara.
 Para la aplicación de este incremento se requiere previamente la autorización de la Superintendencia de Servicios Sanitarios. Tal autorización deberá requerirse una vez que entren en operación las obras que permitan cumplir con la norma de arsénico y se cumplan las siguientes condiciones:
 . Sea posterior al 01.01.2017, y
-. La ejecución de las obras consideradas en su
-Plan de Desarrollo para dar cumplimiento a la
-norma de arsénico o que hayan sido instruidas
-por la Superintendencia de Servicios Sanitarios
-para dar cumplimiento a la calidad de servicio,
-según corresponda. Cuando no existan obras
-comprometidas en el Plan de Desarrollo o la
-Superintendencia no hubiere instruido al
-respecto, deberá verificar el cumplimiento de la
-norma NCH409.
+. La ejecución de las obras
+consideradas en su Plan de
+Desarrollo para dar
+cumplimiento a la norma de
+arsénico o que hayan sido
+instruidas por la
+Superintendencia de
+Servicios Sanitarios para
+dar cumplimiento a
+la calidad de servicio,
+según corresponda. Cuando no
+existan obras comprometidas
+en el Plan de Desarrollo
+o la Superintendencia
+no hubiere instruido al
+respecto, deberá
+verificar el cumplimiento
+de la norma NCH409.
 2.4. Cargo variable por servicio de sobreconsumo de agua potable en período punta
 El sobreconsumo, entendiéndose como tal el exceso de volumen facturado sobre 40 metros cúbicos mensuales o sobre el promedio de los consumos mensuales que se determinen de las lecturas realizadas entre el 1 de abril y 30 de noviembre de cada año, en caso que dicho promedio sea superior, se facturará a CVAPP2 pesos por metro cúbico.
 En las zonas abastecidas por sistemas de producción que incorporen la fluoruración del agua potable, el cargo CV3 se incrementará en 4,31 pesos por metro cúbico para las localidades del Grupo 1, en 1,88 pesos por metro cúbico para las localidades del Grupo 2, y en 34,34 pesos por metro cúbico para las localidades del Grupo 3.
@@ -106,33 +136,54 @@ Grupo 1: 6,23 pesos por metro cúbico cuando se aprueben las condiciones para el
 Grupo 2: 62,56 pesos por metro cúbico cuando se aprueben las condiciones para el abastecimiento de las localidades de Iquique, Pozo Almonte, La Tirana y Huara.
 Para la aplicación de este incremento se requiere previamente la autorización de la Superintendencia de Servicios Sanitarios. Tal autorización deberá requerirse una vez que entren en operación las obras que permitan cumplir con la norma de arsénico y se cumplan las siguientes condiciones:
 . Sea posterior al 01.01.2017, y
-. La ejecución de las obras consideradas en su
-Plan de Desarrollo para dar cumplimiento a la
-norma de arsénico o que hayan sido instruidas
-por la Superintendencia de Servicios Sanitarios
-para dar cumplimiento a la calidad de servicio,
-según corresponda. Cuando no existan obras
-comprometidas en el Plan de Desarrollo o la
-Superintendencia no hubiere instruido al
-respecto, deberá verificar el cumplimiento de la
-norma NCH409.
+. La ejecución de las obras
+consideradas en su Plan de
+Desarrollo para dar
+cumplimiento a la norma de
+arsénico o que hayan sido
+instruidas por la
+Superintendencia de Servicios
+Sanitarios para dar
+cumplimiento a la calidad
+de servicio, según corresponda.
+Cuando no existan obras
+comprometidas en el Plan
+de Desarrollo o la
+Superintendencia no hubiere
+instruido al respecto, deberá
+verificar el cumplimiento
+de la norma NCH409.
 2.5. Cargo variable por servicio de alcantarillado de aguas servidas
 Se cobrará CVAL pesos por metro cúbico facturado de agua potable a los usuarios del servicio de alcantarillado de aguas servidas.
 SubGrupo 1: En el sistema de Arica, para el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $CAT1 x FAT.
 SubGrupo 2: En los sistemas en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $CAT2 x FAT, considerando, para este efecto, las siguientes dos situaciones:
-Situación inicial: Considera los sistemas de las
-localidades de Iquique, Pozo
-Almonte, La Tirana, Huara, Pica y
-Matilla.
-Situación final: Se aplica cuando se agregan las
-localidades de La Huayca y/o
-Pisagua a las localidades
-consideradas en la Situación
-Inicial, esto es, cuando se
-complete la construcción y puesta
-en marcha del alcantarillado y
-tratamiento de aguas servidas de
-estas localidades.
+Situación inicial: Considera los
+sistemas de las
+localidades de
+Iquique, Pozo
+Almonte,
+La Tirana,
+Huara, Pica
+y Matilla.
+Situación final: Se aplica cuando
+se agregan las
+localidades
+de La Huayca
+y/o Pisagua
+a las localidades
+consideradas
+en la Situación
+Inicial, esto es,
+cuando se complete
+la construcción
+y puesta
+en marcha del
+alcantarillado
+y tratamiento
+de aguas
+servidas de
+estas
+localidades.
 Donde CAT1, CAT2, se definen como el Cargo Adicional por Tratamiento (CAT) de aguas servidas, cuyos valores son los siguientes:
 CAT1 = 60,54 $/m³
 CAT2 inicial = 115,29 $/m³
@@ -165,11 +216,13 @@ Grupo 6 8.806
 Grupo 7 40.129
 La definición de los grupos es la siguiente:
 Grupo 1: Ph y temperatura.
-Grupo 2: Sólidos suspendidos y sólidos
-sedimentables.
-Grupo 3: DBO5, aceites y grasas, CN y B.
-Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total,
-Cr+6, Ptotal, Nitrógeno amoniacal,
+Grupo 2: Sólidos suspendidos y
+sólidos sedimentables.
+Grupo 3: DBO5, aceites y grasas,
+CN y B.
+Grupo 4: Cd, Ni, Pb, Zn, Cu, Al,
+Mn, Cr total, Cr+6, Ptotal,
+Nitrógeno amoniacal,
 sulfuros, sulfatos.
 Grupo 5: PE.
 Grupo 6: As y Hg.
@@ -184,17 +237,30 @@ $1.166 * IN10 pesos por grifo.
 El índice IN10 corresponde a lo definido en el punto 1.3 de este decreto.
 3.3. Cargo por corte y reposición
 La empresa podrá cobrar por concepto de corte y reposición del suministro a usuarios morosos los siguientes cargos en las instancias que se indican:
-Visita por Corte: Opera cuando el prestador,
-concurriendo al domicilio en
-mora, le concede último plazo de
-pago de a lo menos 3 días.
-1a Instancia: Cargo por corte y reposición normal en
-llave de paso.
-2a Instancia: Cargo por corte y reposición con retiro
-de pieza en llave de paso o
-alternativamente instalando un
-dispositivo especial de bloqueo de la
-llave de paso, o utilizando obturador u
+Visita por Corte: Opera cuando
+el prestador,
+concurriendo
+al domicilio
+en mora, le
+concede último
+plazo de pago
+de a lo menos
+3 días.
+1a Instancia: Cargo por corte y
+reposición normal
+en llave de paso.
+2a Instancia: Cargo por corte y
+reposición con
+retiro de pieza
+en llave de paso
+o alternativamente
+instalando un
+dispositivo
+especial de
+bloqueo de la
+llave de paso,
+o utilizando
+obturador u
 otro mecanismo.
 Las acciones de corte señaladas deben realizarse en forma secuencial, es decir, en el mismo orden que se indican, no debiendo realizarse acción alguna, si no se ha efectuado la instancia previa.
 Los valores a cobrar serán: Cargo x IN11, de acuerdo a las siguientes tablas:
@@ -212,21 +278,25 @@ El índice IN14 corresponde al definido en el punto 1.3 de este decreto.
 4. APORTES DE FINANCIAMIENTO REEMBOLSABLES
 4.1. Fórmulas para cobro de aportes de financiamiento reembolsables
 Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsables por capacidad serán los siguientes:
-4.1.1. Aportes de financiamiento reembolsables por
-capacidad de producción de agua potable
+4.1.1. Aportes de financiamiento
+reembolsables por capacidad
+de producción de agua potable
 ($/m³): AFRP.
 AFRP = CCP*IN15
-4.1.2. Aportes de financiamiento reembolsables por
-capacidad de distribución de agua potable
-($/m³): AFRD.
+4.1.2. Aportes de financiamiento
+reembolsables por capacidad
+de distribución de agua
+potable ($/m³): AFRD.
 AFRD = CCD*IN16
-4.1.3. Aportes de financiamiento reembolsables por
-capacidad de recolección de aguas servidas
-($/m³): AFRR.
+4.1.3. Aportes de financiamiento
+reembolsables por capacidad
+de recolección de aguas
+servidas ($/m³): AFRR.
 AFRR = CCR*IN17
-4.1.4. Aportes de financiamiento reembolsables por
-capacidad de disposición de aguas servidas
-($/m³): AFRT.
+4.1.4. Aportes de financiamiento
+reembolsables por capacidad
+de disposición de aguas
+servidas($/m³): AFRT.
 AFRT = CCT*IN18
 4.2. Definición y valor de los costos de capacidad por sistema
 La definición de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación para los sistemas correspondientes a los grupos y subgrupos señalados en los puntos 1.2 y 2.5 de este decreto:
