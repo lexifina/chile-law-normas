@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que entrega facilidades de pago para los derechos de aseo municipal y faculta al Servicio de Tesorerías su cobro, en los casos que indica, correspondiente a los boletines Nos. 10.858-06, 11.889-06, 14.252-06, 14.475-06 y 14.797-06, refundidos
+La Secretaria Abogada del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo 1° y del inciso primero del artículo 2 bis contenido en el número 1 del artículo 2°, del proyecto; y por sentencia de 30 de marzo de 2023, en los autos Rol N° 13.992-23-CPR.
+Se resuelve:
+1°. Que el artículo 1°, incisos primero, segundo, tercero, cuarto y N° 1 del inciso cuarto, del proyecto de ley que entrega facilidades de pago para los derechos de aseo municipal y faculta al Servicio de Tesorerías su cobro, en los casos que indica, correspondiente a los Boletines N°s. 10.858-06, 11.889-06, 14.252-06, 14.475-06 y 14.797-06, refundidos es conforme con la Constitución Política.
+2°. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley, por no versar sobre materias reguladas en Ley Orgánica Constitucional.
+Santiago, 31 de marzo de 2023.- María Angélica Barriga Meza, Secretaria.
