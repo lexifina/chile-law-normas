@@ -1,0 +1,9 @@
+LEY NÚM. 21.554
+ENTREGA FACILIDADES DE PAGO PARA LOS DERECHOS DE ASEO MUNICIPAL Y FACULTA AL SERVICIO DE TESORERÍAS SU COBRO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en un mensaje y varias mociones, refundidos. El mensaje, correspondiente a:
+- Boletín N° 14.797-06 del ex Presidente de la República señor Sebastián Piñera Echeñique;
+- Boletín N° 10.858-06 de los exdiputados señores Víctor Torres Jeldes, Claudio Arriagada Macaya, Pepe Auth Stewart, Marcelo Chávez Velásquez, Ramón Farías Ponce y Sergio Ojeda Uribe, del exdiputado y hoy senador David Sandoval Plaza, de las exdiputadas señoras Marcela Hernando Pérez, María José Hoffmann Opazo y de la diputada señora Daniella Cicardini Milla;
+- Boletín N° 11.889-06 de los exdiputados señores Víctor Torres Jeldes, Gabriel Ascencio Mansilla, Pepe Auth Stewart, Pablo Lorenzini Basso, Manuel Matta Aragay, José Miguel Ortiz Novoa, de los exdiputados y hoy senadores Matías Walker Prieto e Iván Flores García, de la diputada señora Joanna Pérez Olea y del diputado señor Raúl Soto Mardones;
+- Boletín N° 14.252-06 de los exdiputados señores Víctor Torres Jeldes, Luis Rocafull López, Raúl Saldívar Auger, Pedro Velásquez Seguel y Mario Venegas Cárdenas, del exdiputado y hoy senador Matías Walker Prieto, de las exdiputadas señoras Marcela Hernando Pérez y Andrea Parra Sauterel y de las diputadas señoras Joanna Pérez Olea y Catalina Pérez Salinas;
+- Boletín N° 14.475-06 de los exdiputados señores Ricardo Celis Araya, Rodrigo González Torres, Tucapel Jiménez Fuentes y Víctor Torres Jeldes, las exdiputadas señoras Cristina Girardi Lavín, Andrea Parra Sauterel y Patricia Rubio Escobar, de los diputados señores René Alinco Bustos y Raúl Soto Mardones y de la diputada señora Carolina Marzán Pinto,
+Proyecto de ley:
