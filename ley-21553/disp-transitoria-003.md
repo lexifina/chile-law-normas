@@ -1,0 +1,1 @@
+Artículo tercero.- Durante los primeros doce meses de vigencia de la presente ley, no será exigible a los conductores adscritos a las empresas de aplicación de transportes la licencia profesional a que se refiere el inciso primero del artículo 6. Transcurrido ese plazo, aquéllos deberán poseer dicho instrumento para operar válidamente.
