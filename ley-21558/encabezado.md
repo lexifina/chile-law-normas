@@ -1,0 +1,4 @@
+LEY NÚM. 21.558
+MODIFICA DIVERSOS CUERPOS NORMATIVOS PARA ADECUARLOS AL PLAN DE EMERGENCIA HABITACIONAL Y FACILITAR LA EJECUCIÓN DE OBRAS URBANAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
