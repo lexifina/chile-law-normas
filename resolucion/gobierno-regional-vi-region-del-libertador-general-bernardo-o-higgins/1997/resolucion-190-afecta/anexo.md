@@ -56,10 +56,12 @@ Paniahue 3 con el costado
 sur de la ruta 1-50.
 Tramo 4-5
 Línea
-correspondiente al
+al
+correspondiente
 costado sur
 oriente de la
-antigua línea férrea
+antigua línea
+férrea
 de Santa Cruz que
 une los puntos 4
 y 5.
@@ -103,10 +105,11 @@ paralela trazada 570 metros
 al surponiente del eje del
 camino El Guindo. Tramo 8-9
 Línea imaginaria
-trazada por el eje
-del antiguo canal
-de regadío Paniahue
-entre los puntos
+trazada por el
+eje del antiguo
+canal de regadío
+Paniahue entre
+los puntos
 8 y 9.
 9.- Ubicado en la intersección
 de la línea imaginaria
@@ -116,9 +119,10 @@ Paniahue con el eje del
 canal de regadío
 Capellanía. Tramo 9-10
 Línea imaginaria
-trazada por el eje
-del canal de
-regadío Capellanía
+trazada por el
+eje del canal de
+regadío
+Capellanía
 entre los puntos
 9 y 10.
 10.- Ubicado en la intersección
@@ -128,8 +132,8 @@ canal de regadio Capellanía
 con el eje del estero
 Guirivilo. Tramo 10-11
 Línea imaginaria
-trazada por el eje
-del estero
+eje trazada por
+el del estero
 Guirivilo entre
 los puntos 10
 y 11.
@@ -144,7 +148,8 @@ del eje de callejón
 Malermo. Tramo 11-12
 Línea recta
 trazada
-entre los puntos
+entre los
+puntos
 11 y 12.
 12.- Ubicado en la intersección
 de la recta trazada
@@ -304,9 +309,11 @@ Mujica. Tramo 21-1
 Línea imaginaria
 trazada
 paralela a 160
-metros al norponiente
+metros al
+norponiente
 del eje de calle
-Gobernador N. Mujica
+Gobernador N.
+Mujica
 entre los puntos
 21 y 1.
 CAPITULO III
@@ -716,7 +723,7 @@ Construcciones.
 Antejardín mínimo : 3 m.
 Adosamiento máximo : 40 % retirado 3 m. de la
 línea de edificación
-Densidad Bruta Máxima : 75 Hab/Há.
+Densidad Bruta Máxima : 90 Hab/Há.
 Disposiciones complementarias:
 - Los sitios existentes inferiores a 450 m² , o 15 m. de frente se regirán por la misma normativa.
 ZONA Z - 6 Paniahue Centro.
