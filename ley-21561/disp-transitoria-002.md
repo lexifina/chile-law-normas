@@ -1,0 +1,1 @@
+Artículo segundo.- Las modificaciones introducidas por esta ley relativas a la rebaja de la jornada de trabajo se entenderán incorporadas en los contratos individuales, instrumentos colectivos de trabajo y reglamentos internos por el solo ministerio de la ley, sin que sea necesaria su adecuación para que las modificaciones introducidas cumplan sus efectos.

@@ -1,0 +1,1 @@
+Artículo quinto.- El reglamento al que se refiere el artículo 38 del Código del Trabajo deberá ser dictado en el plazo de seis meses contado desde la publicación de la presente ley en el Diario Oficial.
