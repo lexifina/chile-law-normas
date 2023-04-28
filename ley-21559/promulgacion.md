@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 14 de abril de 2023.- GABRIEL BORIC FONT, Presidente de la República.- Ximena Aguilera Sanhueza, Ministra de Salud.
+Transcribo para su conocimiento Ley N° 21.559 que regula el acceso a servicios sanitarios y atención preferente a personas con enfermedades inflamatorias intestinales, promueve su conocimiento y la no discriminación.- Por orden de la Subsecretaria de Salud Pública.- Saluda atentamente a Ud., Yasmina Viera Bernal, Jefa División Jurídica, Ministerio de Salud.
