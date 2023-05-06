@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América para la Investigación, Desarrollo, Prueba y Evaluación de Proyectos en Materia de Defensa, suscrito en Puerto España, Trinidad y Tobago, el 11 de octubre de 2016; cúmplase y publíquese en la forma establecida en la Ley 18.158.
