@@ -1,0 +1,2 @@
+"Artículo único.- Renuévase la vigencia de las disposiciones de la ley N° 21.031 , que establece un procedimiento simplificado para la regularización de edificaciones de Bomberos de Chile, hasta el 31 de diciembre de 2025.
+Dicho plazo corresponde al que tienen los Cuerpos de Bomberos y la Junta Nacional de Cuerpos de Bomberos de Chile para ingresar las solicitudes de regularización ante las respectivas direcciones de obras municipales, sin perjuicio de que la tramitación culmine en una fecha posterior.".
