@@ -1,0 +1,4 @@
+LEY NÚM. 21.564
+DEROGA LA LEY N° 8.834, DE 1947, Y REGULA BENEFICIOS PARA PROMOVER LA REALIZACIÓN EN CHILE DE EVENTOS DEPORTIVOS OFICIALES DE RELEVANCIA INTERNACIONAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
