@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente ley entrará en vigencia a partir de los ciento ochenta días posteriores a la publicación de la misma. Los responsables de los registros o bancos de datos personales que almacenan y comunican información sobre las obligaciones a que se refiere esta ley deberán eliminar todos los datos relacionados con éstas, en el plazo señalado anteriormente.".
