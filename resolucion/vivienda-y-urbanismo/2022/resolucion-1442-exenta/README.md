@@ -1,6 +1,6 @@
 # Resolución 1442 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A PROCESO DE SELECCIÓN EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL TÍTULO II EN LAS MODALIDADES MEJORAMIENTO Y AMPLIACIÓN DE VIVIENDAS EXISTENTES Y MEJORAMIENTO DEL ENTORNO Y EQUIPAMIENTO COMUNITARIO CON PROYECTO DESARROLLADO, DEL PROGRAMA DE HABITABILIDAD RURAL, REGULADO POR EL DS N° 10 (V. Y U.) DE 2015 Y SUS MODIFICACIONES, A TODAS LAS REGIONES DEL PAÍS, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL O COLECTIVA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1183749&idVersion=2022-12-20>
-- Date: 2022-12-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de diciembre de 2022 (2022-12-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1183749&idVersion=2023-05-10>
+- Date: 2023-05-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de mayo de 2023 (2023-05-10))
 - Text layer: html
 - Units: full text (no article headings found)
