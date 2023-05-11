@@ -11,8 +11,10 @@ II. Dimensión Gestión Estratégica y Recursos Institucionales
 Criterio 4. Entorno institucional
 El conjunto de políticas de la institución permite el desarrollo de programas de especialidades médicas y odontológicas, promoviendo la orientación hacia la calidad y el mejoramiento continuo de su quehacer, disponiendo de mecanismos y recursos para su gestión y evaluación.
 En caso de que el programa sea desarrollado de forma interinstitucional, las universidades cumplen con lo señalado en el presente documento.
+.
 Criterio 5. Organización interna
 El programa dispone de una organización interna formal. Un reglamento regula las relaciones de las y los académicos y las y los estudiantes con el programa y la universidad, incluyendo mecanismos para evaluar el grado de cumplimiento de sus objetivos. Dispone de un cuerpo directivo con funciones claramente establecidas para su gestión.
+.
 Criterio 6. Infraestructura y recursos para el aprendizaje
 El programa dispone de la infraestructura, recursos de aprendizaje, equipamiento clínico y tecnológico, y acceso a campos clínicos, para garantizar el logro del perfil de egreso.
 III. Dimensión Aseguramiento Interno de la Calidad
