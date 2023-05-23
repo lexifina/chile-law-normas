@@ -1,0 +1,1 @@
+Artículo primero.- Los reglamentos de la ley N°20.000 en los que incidan las modificaciones que esta ley introduce deberán ser actualizados dentro del plazo de tres meses, contado desde su publicación.
