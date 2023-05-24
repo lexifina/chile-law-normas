@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Convenio entre la República de Chile y los Emiratos Árabes Unidos para Eliminar la Doble Imposición con Relación a los Impuestos sobre la Renta y para Prevenir la Evasión y Elusión Fiscal", suscrito en Santiago, Chile, el 31 de diciembre de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
