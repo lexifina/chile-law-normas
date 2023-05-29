@@ -1,0 +1,1 @@
+Artículo tercero.- Con todo, las modificaciones referidas a los artículos 2°, 43 bis, nuevo, y 44 de la ley N° 19.300 entrarán en vigencia al momento de la publicación en el Diario Oficial de la presente ley.".
