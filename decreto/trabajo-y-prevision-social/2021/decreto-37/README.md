@@ -1,6 +1,6 @@
 # Decreto 37 de 2021, Ministerio del Trabajo y Previsión Social: APRUEBA REGLAMENTO CONFORME A LO DISPUESTO EN EL INCISO SEGUNDO DEL ARTÍCULO 515 DEL CÓDIGO DEL TRABAJO, INCORPORADO POR LA LEY Nº 21.327, QUE DETERMINA LOS DATOS Y LA DOCUMENTACIÓN QUE LOS EMPLEADORES DEBERÁN MANTENER OBLIGATORIAMENTE EN EL REGISTRO ELECTRÓNICO LABORAL, Y LAS MODALIDADES Y PROCEDIMIENTOS MEDIANTE LOS CUALES SE IMPLEMENTARÁ Y MANTENDRÁ ACTUALIZADO DICHO REGISTRO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1167116&idVersion=2022-05-31>
-- Date: 2022-05-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de mayo de 2022 (2022-05-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1167116&idVersion=2023-06-08>
+- Date: 2023-06-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de junio de 2023 (2023-06-08))
 - Text layer: html
 - Units: 9
