@@ -1,6 +1,6 @@
 # Resolución 46 de 1993, Ministerio de Transportes y Telecomunicaciones: FIJA CARACTERISTICAS DE TAXIMETRO QUE INDICA Y DE SU FUNCIONAMIENTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=32576&idVersion=2020-12-07>
-- Date: 2020-12-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de diciembre de 2020 (2020-12-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=32576&idVersion=2023-06-09>
+- Date: 2023-06-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de junio de 2023 (2023-06-09))
 - Text layer: html
 - Units: 11
