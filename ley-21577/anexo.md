@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que actualiza los delitos que sancionan la delincuencia organizada, aplica comiso de ganancias y establece técnicas especiales para su investigación, correspondiente al boletín N° 13.982-25
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados y Diputadas envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control preventivo de constitucionalidad respecto del artículo 2, N° 24, sólo en cuanto al artículo 415 octies que incorpora, y del artículo 5 del proyecto de ley; y por sentencia de 23 de mayo de 2023, en los autos Rol N° 14.199-23-CPR.
+Se declara:
+1) Que las disposiciones contenidas en el artículo 2, N° 4, sólo en cuanto al inciso final del artículo 218 ter que incorpora; en el artículo 2, N° 24, sólo en cuanto al inciso segundo del artículo 415 bis, que incorpora, y en el artículo 5 del Proyecto de Ley remitido por el Congreso Nacional a control preventivo, son propias de Ley Orgánica Constitucional y se encuentran ajustadas a la Constitución Política de la República.
+2) Que este Tribunal no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de la disposición contenida en el artículo 2, N° 24, sólo en cuanto al artículo 415 octies, que incorpora, el proyecto, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 24 de mayo de 2023.- María Angélica Barriga Meza, Secretaria.
