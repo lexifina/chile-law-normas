@@ -323,6 +323,12 @@ Ley N° 19.030
 del Fondo para
 Bonificación por
 Retiro.
+201 Ingresos por
+Cobro de Pagos
+en Exceso
+202 Ingresos por
+Cobro de Pagos
+Duplicados
 999 Otros
 09 APORTE FISCAL
 01 Libre
@@ -754,6 +760,21 @@ y/o Utilidades
 03 Excedentes de Caja
 99 Otros Integros al
 Fisco
+001 Integros por
+Recuperación
+de Licencias
+Médicas
+002 Integros por
+Saldos No
+Utilizados de
+Transferencias
+201 Integros por
+Cobro de Pagos
+en Exceso
+202 Integros por
+Cobro de Pagos
+Duplicados
+999 Otros
 26 OTROS GASTOS CORRIENTES
 01 Devoluciones
 02 Compensaciones por
@@ -1254,6 +1275,12 @@ de Impuestos
 003 Fondos en Administración en Banco Central
 004 Integros Ley N° 19.030
 100 Administradora del Fondo para Bonificación por Retiro
+201 Ingresos por
+Cobro de Pagos
+en Exceso
+202 Ingresos por
+Cobro de Pagos
+Duplicados
 999 Otros
 09 APORTE FISCAL
 01 LIBRE
@@ -2563,6 +2590,17 @@ Comprende los siguientes ítem:
 02 ANTICIPOS Y/O UTILIDADES
 03 EXCEDENTES DE CAJA
 99 OTROS INTEGROS AL FISCO
+001 Integros por
+Recuperación de
+Licencias Médicas
+002 Integros por
+Saldos No Utilizados
+de Transferencias
+201 Integros por Cobro
+de Pagos en Exceso
+202 Integros por Cobro
+de Pagos Duplicados
+999 Otros.
 26 OTROS GASTOS CORRIENTES
 01 Devoluciones
 Comprende las devoluciones de gravámenes,
