@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo de Transporte Aéreo entre la República de Chile y la República Checa", suscrito en Nairobi, el 11 de diciembre de 2018; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
