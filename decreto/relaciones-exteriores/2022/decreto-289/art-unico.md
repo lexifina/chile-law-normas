@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Enmienda de Doha al Protocolo de Kyoto de la Convención Marco de las Naciones Unidas sobre el Cambio Climático , adoptada en Doha, Qatar, el 8 de diciembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
