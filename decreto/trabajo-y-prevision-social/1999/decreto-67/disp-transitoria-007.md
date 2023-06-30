@@ -1,0 +1,1 @@
+Artículo séptimo transitorio: Para la determinación de la magnitud de la siniestralidad efectiva de los procesos de evaluación correspondientes a los años 2023 y 2025, se excluirá la enfermedad causada por el COVID-19, y aquellas patologías de origen laboral que afecten a trabajadores contagiados con COVID-19 y que deriven de esta enfermedad.
