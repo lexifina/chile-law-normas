@@ -7,27 +7,6 @@ Red secundaria (tubería de acero - 10 bar). Nacerá de la estación reductora d
 Red terciaria (polietileno - 4 bar): Desde la estación reductora en Chillán se proyecta entregar el gas a 4 bar de presión con tubería de distribución en polietileno, con ramales principales de 180 mm, 125 mm y 90 mm de diámetro. La entrega a los consumidores se efectuará por medio de anillos con diámetros de 63 mm y 50 mm respectivamente.
 La ubicación de las instalaciones principales se señala a continuación:
 Estación de Transferencia Pinto, VIII Región (que se ubicará al lado oriente de dicha ciudad, en la actual Estación de Válvulas Pinto).
-Sistema de Coordenadas PSAD 56
-Punto Norte (Km) Este (Km) Huso
-Estación de Transferencia 5.929,6 248,2 19
-Pinto
 Puntos principales de la red primaria (tubería, de acero de 8" - 30 bar de presión).
-Sistema de Coordenadas PSAD 56
-Punto Norte (Km.) Este (Km.) Huso
-I - (Estación
-Pinto) 5.929,6 248,2 19
-II 5.931,2 249,0 19
-III 5.935,3 246,8 19
-IV 5.936,7 245,4 19
-V 5.940,0 240,2 19
-VI 5.941,5 237,2 19
-VII 5.944,2 232,1 19
-VIII - (Estación
-Chillán) 5.946,3 762,2 18
-Nota: En el artículo octavo se detallan otros
-puntos de la red primaria.
-Ubicación de Coordenadas ¹)
-Punto Norte (km) Este (km) Huso
-Estación Pinto 5929,9 248,0 19
-Estación Chillán 5946,6 763,4 18
-Nota: (1) Basadas en el Datum Geodésico Provisorio Sudamericano de 1956 (PSAD 56)
+Nota: En el artículo octavo se detallan otros puntos de la red primaria.
+Ubicación Estación Reductora de Chillán
