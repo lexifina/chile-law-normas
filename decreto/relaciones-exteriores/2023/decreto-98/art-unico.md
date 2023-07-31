@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de la República de Turquía", suscrito en Colombo el 7 de diciembre de 2017; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
