@@ -1,1 +1,1 @@
-Artículo 64.- La I.T.O., tendrá acceso a toda la documentación oficial de la obra. Podrá asimismo, requerir copia de todos y cada uno de los antecedentes que precise relacionados con los trabajos y/o con el contrato.
+Artículo 64.- La FTO, tendrá acceso a toda la documentación oficial de la obra. Podrá asimismo, requerir copia de todos y cada uno de los antecedentes que precise relacionados con los trabajos y/o con el contrato.
