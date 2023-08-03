@@ -4,7 +4,7 @@ b) Por quiebra, cesión de bienes o notoria insolvencia. Se presumirá notoria i
 c) Si el contratista no concurriere, dentro de los plazos establecidos en este reglamento, a recibirse del terreno.
 d) Si por causa imputable al contratista el avance de las obras no alcanzare el límite establecido en el artículo 82 de este reglamento, no se iniciaren oportunamente las obras, o se incurriere en paralizaciones superiores a las permitidas en este reglamento, o en el Manual de Inspección Técnica de Obras.
 e) Por incumplimiento reiterado de las condiciones técnicas de ejecución del proyecto.
-f) Si el contratista no acatare las órdenes e instrucciones que le imparta la I.T.O., o las autoridades del Serviu directamente, conforme a lo dispuesto en este reglamento.
+f) Si el contratista no acatare las órdenes e instrucciones que le imparta la FTO, o las autoridades del Serviu directamente, conforme a lo dispuesto en este reglamento.
 g) Por incumplimiento del estándar de las obras requerido por el contrato, de acuerdo a los procedimientos establecidos en el Manual.
 h) Por la negativa del contratista a la presentación de las cartillas de control exigidas por el Manual.
 i) Si las obras quedaren con defectos graves que no pudieran ser reparados y comprometieran la seguridad de ellas u obligaren a modificaciones sustanciales del proyecto, sin perjuicio que el Serviu adopte otras medidas que estimare procedentes.
