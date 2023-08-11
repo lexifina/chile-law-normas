@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que moderniza los procedimientos concursales contemplados en la ley N°20.720, y crea nuevos procedimientos para micro y pequeñas empresas, correspondiente al boletín N°13.802-0
+La Secretaria abogada del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del párrafo segundo del numeral 10 del inciso cuarto del artículo 52, contenido en el número 18; del inciso final del artículo 69, contenido en la letra c) del número 27; del inciso final del artículo 281 A, contenido en el número 99; y del inciso final del artículo 286 H, contenido en el número 115, todos numerales del artículo 1 del texto del proyecto de ley; y por sentencia de 12 de abril de 2023, en los autos Rol N° 14.004-23-CPR.
+Se resuelve:
+1°. Que el inciso final del artículo 69, contenido en la letra c) del número 27 del artículo 1 del proyecto de ley que moderniza los procedimientos concursales contemplados en la ley N° 20.720, y crea nuevos procedimientos para micro y pequeñas empresas, correspondiente al boletín N° 13.802-03, es conforme con la Constitución Política.
+2°. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley, por no versar sobre materias reguladas en Ley Orgánica Constitucional.
+Santiago, 14 de abril de 2023.- María Angélica Barriga Meza, Secretaria.
