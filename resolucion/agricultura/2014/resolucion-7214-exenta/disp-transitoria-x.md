@@ -1,0 +1,2 @@
+Disposición transitoria:
+En relación a la declaración adicional sobre la plaga Xylella fastidiosa establecida en el Resuelvo 5, para las especies Fraxinus americana, Fraxinus dipetala, Fraxinus pennsylvanica, Geranium dissectum, Hedara hélix, Lavandula angustifolia, Lavandula dentata, Lavandula stoechaas, Nandina domestica, Phoenix reclinata, Phoenix roebelenii, Rosa californica, Rosa floribunda, Tillandsia usneoides, Verbena litoralis y Vinca spp., esta obligación comenzará a regir a partir del 1 de septiembre de 2018.
