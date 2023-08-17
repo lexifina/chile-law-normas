@@ -1,1 +1,0 @@
-2° Vigencia: La presente resolución comenzará a regir transcurridos 30 días contados desde la fecha de su publicación en el Diario Oficial y se entenderá prorrogada su vigencia anualmente, de manera automática, mientras no se modifique el valor del arancel de los servicios de defensa penal pública o el procedimiento para la determinación de su eventual cobro.
