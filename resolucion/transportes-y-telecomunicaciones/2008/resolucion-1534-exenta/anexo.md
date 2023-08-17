@@ -1298,3 +1298,32 @@ o solicitudes tendientes
 a salvaguardar la vida y
 los bienes de las
 personas.
+1521 Fono La recepción de llamadas
+Emergencia por parte del Área de
+Talcahuano Emergencias y
+Seguridad Pública
+de la Ilustre
+Municipalidad de
+Talcahuano, ante
+situaciones de
+seguridad y emergencias
+ciudadana, que ocurran en
+la comuna. El personal
+de dicha unidad recibirá
+la llamada y efectuará la
+coordinación con
+Carabineros, Bomberos o
+Ambulancias, según
+requerimiento. Asimismo,
+se dispone de una Oficina
+de Seguridad que
+permitirá prevenir el
+delito y ser un
+ente activo en la defensa
+y el apoyo a las víctimas
+de delitos violentos
+que residen en la comuna
+con la finalidad
+de salvaguardar la vida y
+los bienes de las
+personas.
