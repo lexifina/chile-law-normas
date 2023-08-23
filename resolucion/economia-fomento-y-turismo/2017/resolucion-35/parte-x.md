@@ -40,7 +40,7 @@ Uno o más participantes deberán cofinanciar, al menos, el 10% (diez por ciento
 CORFO podrá financiar la totalidad de los demás Gastos de Capacitación y Gastos de Operación contemplados en el Proyecto, de forma tal de asegurar la publicidad del proceso y la concurrencia de los interesados.
 Los Gastos de Operación asociados a los Ítems de Difusión y Promoción no podrán superar el 15% (quince por ciento) del aporte total realizado por CORFO para la Actividad de Desarrollo de Competencias y/o Actividad de Certificación de Competencias.
 7. COSTOS DE ADMINISTRACIÓN
-La administración estará entregada a los Agentes Operadores Intermediarios, a los que CORFO pagará adicionalmente hasta un 15% del financiamiento o cofinanciamiento otorgado para la ejecución del Proyecto, según determine el Comité de Asignación de Fondos - CAF o el Comité de Asignación Zonal de Fondos - CAZ.
+La administración estará entregada a los Agentes Operadores Intermediarios, a los que Corfo pagará adicionalmente hasta un 15%, impuestos incluidos, del financiamiento o cofinanciamiento otorgado para la ejecución del Proyecto, según determine el órgano asignador de recursos correspondiente.
 Si un Proyecto termina anticipadamente, se resuelve su administración directa o se modifica su Agente Operador Intermediario, el Director Regional o el Gerente General, según la categoría del Proyecto, deberá determinar fundadamente el monto o porcentaje de pago que por este concepto deberá efectuarse.
 8. PROCESOS, CRITERIOS Y PLAZOS
 El plazo para la ejecución de un Proyecto no podrá superar los 2 (dos) años, siendo prorrogables, en casos extraordinarios, hasta por 6 (seis) meses, por el Gerente General o el Director Regional, según la categoría del Proyecto.
