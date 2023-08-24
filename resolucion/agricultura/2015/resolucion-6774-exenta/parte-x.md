@@ -47,7 +47,7 @@ s) Eliminado.
 8.2. En el caso de los animales beneficiados que tengan DIIO, los mataderos y CFA deben realizar la verificación de la correspondencia de los números de cada DIIO respecto a lo registrado en el FMA. En el caso de detectar irregularidades en la información contenida en el FMA, los mataderos y CFA deben registrar las diferencias en el recuadro "observaciones" del mismo FMA o informar al Servicio según como este lo establezca.
 8.3. Los mataderos y CFA deberán incorporar en sus registros de faena los folios del FMA asociados a cada lote de faena.
 9. Para apoyar la implementación del Programa Oficial de Trazabilidad Animal, el Servicio podrá establecer Convenios de Colaboración con las Instituciones que éste determine. Ambas partes involucradas establecerán de manera conjunta las actividades a ejecutar en el marco del Programa.
-10. Todo movimiento o transporte de bovinos, equinos, porcinos, ovinos, caprinos, cérvidos, camélidos sudamericanos domésticos, jabalíes y bubalinos, debe ser acompañado durante todo el transporte por el FMA ya sea en su formato papel o emitido por el Sistema de Información Pecuaria Oficial en forma digital o impreso.
+10. Todo movimiento o transporte de bovinos, equinos, porcinos, ovinos, caprinos, cérvidos, camélidos sudamericanos domésticos, jabalíes y bubalinos, debe ser acompañado durante todo el transporte por el FMA ya sea en su formato papel o emitido por el Sistema de Información Pecuaria Oficial en forma digital o impreso. El Servicio podrá autorizar movimientos en situaciones especiales, como por ejemplo a veranadas, con un documento transitorio que posteriormente el Servicio registrará a través de un FMA en el sistema informático Oficial.
 10.1. Cuando en un mismo medio de transporte se efectúen movimientos de animales desde distintos establecimientos de origen y hacia distintos establecimientos de destino, se debe completar un FMA por cada uno de los movimientos.
 10.2. El titular del predio, feria y lugares de concentración de ganado, al momento de realizar un movimiento, cuando corresponda, será responsable de:
 a. Emitir un FMA, verificando que todos los campos sean llenados correctamente y con la información fidedigna.
@@ -71,6 +71,7 @@ ix. Fecha y hora de llegada al establecimiento de destino.
 x. Número total de animales transportados por especie. Se deben tarjar aquellos recuadros que no sean utilizados.
 xi. Individualización oficial de los animales, cuando corresponda.
 xii. Fecha de recepción en la Oficina del Servicio.
+xiii. El titular debe completar una declaración de responsabilidad respecto al movimiento de animales que puedan tener periodos de resguardo no finalizados de medicamentos aplicados, o sintomatología compatible con Enfermedades de Denuncia Obligatoria (EDO).
 b. El FMA formato electrónico deberá ser emitido directamente desde el Sistema de Información Pecuaria Oficial, debiendo contener la siguiente información:
 i. Número de identificación del formulario.
 ii. Individualización del establecimiento de origen.
@@ -81,9 +82,10 @@ vi. Fecha y hora de llegada al establecimiento de destino.
 vii. Número total de animales transportados por especie. Se deben tarjar aquellos recuadros que no sean utilizados.
 viii. Individualización oficial de los animales, cuando corresponda.
 ix. Fecha de recepción en la Oficina del Servicio.
-c. Las Ferias podrán generar e imprimir el FMA de salida de dicho recinto desde sus sistemas informáticos, si cumplen con todas las especificaciones técnicas del FMA formato electrónico, descritas en la letra b) precedente.
+x. El titular debe completar una declaración de responsabilidad respecto al movimiento de animales que puedan tener periodos de resguardo no finalizados de medicamentos aplicados, o sintomatología compatible con Enfermedades de Denuncia Obligatoria (EDO).
+c. Las Ferias podrán generar e imprimir el FMA de salida de dicho recinto desde sus sistemas informáticos, si cumplen con todas las especificaciones técnicas del FMA formato electrónico, descritas en la letra b) precedente. Además, en caso que ingresen animales con información de periodos de resguardo no finalizados desde el predio de origen del movimiento, esta información debe acompañar a los animales hasta su destino final.
 13. Sólo los titulares de establecimientos pecuarios inscritos en el programa o su mandatario, podrán solicitar el FMA en formato papel en las oficinas del Servicio o en Carabineros.
-13.1. El titular o su mandatario deberá presentar su cédula de identidad al momento de requerir el o los FMA y firmar las colillas de recepción del FMA.
+13.1. El titular o su mandatario deberá presentar su cédula de identidad al momento de requerir el o los FMA y firmar las colillas de recepción del FMA. El formulario debe ser utilizado sólo en el RUP informado y consignado al momento de la entrega del formulario.
 13.2. Sólo se entregará el FMA para establecimientos pecuarios que cuenten con la DEA vigente.
 13.3. Se entregará un máximo de cinco FMA por RUP. En caso de no retorno de estos al Servicio, sólo se realizará la entrega de un FMA por el RUP. La señalada entrega no procederá si el titular no retorna los FMA previamente entregados o aclara debidamente, a juicio del Servicio, lo sucedido con ellos.
 13.4. Cuando el titular requiera más de cinco FMA por RUP, deberá emitir FMA formato electrónico a través del Sistema de Información Pecuaria oficial.
