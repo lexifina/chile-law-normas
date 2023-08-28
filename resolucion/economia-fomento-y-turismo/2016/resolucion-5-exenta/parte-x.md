@@ -14,6 +14,7 @@ BENEFICIARIO/A EJECUTOR/A
 Es Beneficiario/a Ejecutor/a, toda persona natural o jurídica con experiencia en generar espacio de encuentro de emprendedores/as, micro y pequeñas empresas de la Región, para la generación de redes de trabajo empresarial y/o encadenamientos productivos, la difusión y transferencia de información comercial y conocimientos relevantes para los participantes, cuya función será la ejecución y gestión técnica del proyecto.
 Deberá poseer las capacidades técnicas suficientes, de acuerdo al objeto del instrumento y las características específicas del proyecto, así como contar con un giro u objeto idóneo, para lo cual se tendrá como antecedentes su currículum personal o institucional y aquellos datos que consten en la declaración de iniciación de actividades ante el Servicio de Impuestos Internos.
 De resultar adjudicado, antes de la transferencia de los recursos, el/la Beneficiario/a Ejecutor/a deberá acreditar el cumplimiento de las normas laborales y tributarias aplicables a Corfo para la entrega de subsidios.
+Asimismo, no podrán ser Beneficiario/a Ejecutor/a, las personas naturales que tengan inscripción vigente en el Registro Nacional de Deudores de Pensiones de Alimentos, regulado por la Ley N° 21.389, que "Crea el Registro Nacional de Deudores de Pensiones de Alimentos y Modifica Diversos Cuerpos Legales para Perfeccionar el Sistema de Pago de las Pensiones de Alimentos.
 Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrumento.
 BENEFICIARIOS/AS ATENDIDOS/AS
 Podrán ser Beneficiarios/as Atendidos/as:
@@ -22,6 +23,7 @@ Podrán ser Beneficiarios/as Atendidos/as:
 No podrán ser Beneficiarios/as Atendidos/as de este instrumento las cooperativas de ahorro y crédito, escolares, de consumo, eléctricas, de agua potable y de vivienda.
 3) Los emprendedores/as, que para los efectos de este instrumento, será toda persona natural que no habiendo efectuado inicio de actividades, desee desarrollar una actividad empresarial y participar del Programa.
 El cumplimiento de los requisitos para ser calificado como Beneficiario/a Atendido/a deberá ser realizado en forma previa a su incorporación al proyecto, por el/la Beneficiario/a Ejecutor/a, informándose dicha calificación al Agente Operador Intermediario en sus Informes de Avance y Final.
+No podrán ser Beneficiarios/as Atendidos/as, las personas naturales que tengan inscripción vigente en el Registro Nacional de Deudores de Pensiones de Alimentos, regulado por la Ley N° 21.389, que "Crea el Registro Nacional de Deudores de Pensiones de Alimentos y Modifica Diversos Cuerpos Legales para Perfeccionar el Sistema de Pago de las Pensiones de Alimentos
 ASOCIADO/A
 Es una o más personas naturales o jurídicas que concurren cofinanciando el proyecto mediante la formalización de un aporte pecuniario o valorado, el que deberá constar en una carta compromiso. Su participación no es obligatoria.
 3. CRITERIOS DE EVALUACIÓN
