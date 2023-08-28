@@ -15,12 +15,14 @@ BENEFICIARIO/A EJECUTOR/A
 Es Beneficiario/a Ejecutor/a, toda persona natural o jurídica con experiencia en la implementación de ferias y/o eventos de exposición que apoyen la promoción, difusión y/o comercialización de los productos o servicios de micro y pequeñas empresas, cuya función será la ejecución y gestión técnica del proyecto.
 Deberá poseer las capacidades técnicas suficientes, de acuerdo al objeto del instrumento y las características específicas del proyecto, así como contar con un giro u objeto idóneo, para lo cual se tendrá como antecedentes su currículum personal o institucional y aquellos datos que consten en la declaración de iniciación de actividades ante el Servicio de Impuestos Internos.
 De resultar adjudicado, antes de la transferencia de los recursos, el/la Beneficiario/a Ejecutor/a deberá acreditar el cumplimiento de las normas laborales y tributarias aplicables a Corfo para la entrega de subsidios.
+Asimismo, no podrán ser Beneficiario/a Ejecutor/a, las personas naturales que tengan inscripción vigente en el Registro Nacional de Deudores de Pensiones de Alimentos, regulado por la Ley N° 21.389, que "Crea el Registro Nacional de Deudores de Pensiones de Alimentos y Modifica Diversos Cuerpos Legales para Perfeccionar el Sistema de Pago de las Pensiones de Alimentos.
 Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el sólo hecho de la postulación al instrument
 BENEFICIARIOS/AS ATENDIDOS/AS
 Podrán ser Beneficiarios/as Atendidos/as:
 1. Las personas naturales o jurídicas, que tributen en primera o segunda categoría, que demuestren ventas netas o rentas líquidas imponibles, respectivamente, que no superen 25.000.- UF anuales.
 2. Las cooperativas: El máximo de ventas netas de 25.000.- UF por cooperado se calcula con las ventas netas totales de la cooperativa, dividida por el número de cooperados durante los últimos 12 (doce) meses.
 No podrán ser Beneficiarios/as Atendidos/as de este instrumento las cooperativas de ahorro y crédito, escolares, de consumo, eléctricas, de agua potable y de vivienda.
+No podrán ser Beneficiarios/as Atendidos/as, las personas naturales que tengan inscripción vigente en el Registro Nacional de Deudores de Pensiones de Alimentos, regulado por la Ley N° 21.389, que "Crea el Registro Nacional de Deudores de Pensiones de Alimentos y Modifica Diversos Cuerpos Legales para Perfeccionar el Sistema de Pago de las Pensiones de Alimentos.
 El cumplimiento de los requisitos para ser calificado como Beneficiario/a Atendido/a deberá ser realizado en forma previa a su incorporación al proyecto, por el Beneficiario Ejecutor, informándose dicha calificación al Agente Operador Intermediario en sus Informes de Avance y Final.
 ASOCIADO/A
 Es una o más personas naturales o jurídicas que concurren cofinanciando el proyecto mediante la formalización de un aporte pecuniario o valorado, el que deberá constar en una carta compromiso. Su participación no es obligatoria.
@@ -40,9 +42,8 @@ La diferencia deberá ser cofinanciada por el Beneficiario Ejecutor y por el/la 
 El aporte del/de la Beneficiario/a Ejecutor/a y/o del/de la Asociado/a podrá ser pecuniario o valorado.
 No se podrán cofinanciar a través de este Programa impuestos recuperables, gastos de operación ni de inversión de las empresas que integran el proyecto "Promoción y Canales de Comercialización", ni gastos de inversión del proyecto.
 Todo gasto deberá detallarse y guardar relación con el Plan de Trabajo y los resultados esperados.
-6. COSTO DE ADMINISTRACIÓN.
-Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración del proyecto, hasta un 15% del monto del cofinanciamiento otorgado, con un tope máximo de hasta $3.000.000.- (tres millones de pesos).
-Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
+6.NOTA COSTO DE ADMINISTRACIÓN.
+Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración de la Etapa de Desarrollo, hasta la suma de $4.000.000.- (cuatro millones de pesos) impuestos incluidos, por año y por proyecto.
 7. PROCEDIMIENTO Y TRANSFERENCIA DE FONDOS.
 Este instrumento operará mediante alguno de los mecanismos que se describen a continuación:
 a) Ventanilla abierta: Permite postular en cualquier día del año durante la vigencia del instrumento.
