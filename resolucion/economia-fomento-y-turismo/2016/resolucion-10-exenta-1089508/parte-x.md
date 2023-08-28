@@ -11,6 +11,7 @@ b) Ser cooperativas: El máximo de ventas netas de 25.000.- UF por cooperado se 
 No podrán ser beneficiarios/as de este instrumento las cooperativas de ahorro y crédito, escolares, de consumo, eléctricas, de agua potable y de vivienda.
 De resultar adjudicado, antes de la transferencia de los recursos, los beneficiarios/as deberán acreditar el cumplimiento de las normas laborales y tributarias aplicables a CORFO para la entrega de subsidios.
 Sercotec podrá verificar esta información directamente con los organismos pertinentes, entendiendo que el beneficiario/a consiente en ello por el solo hecho de la postulación al instrumento.
+Asimismo, no podrán ser beneficiarios/as de este instrumento, las personas naturales que tengan inscripción vigente en el Registro Nacional de Deudores de Pensiones de Alimentos, regulado por la ley N° 21.389, que "Crea el Registro Nacional de Deudores de Pensiones de Alimentos y Modifica Diversos Cuerpos Legales para Perfeccionar el Sistema de Pago de las Pensiones de Alimentos.
 3. ETAPAS Y PLAZOS.
 Los Programas se ejecutarán en dos etapas sucesivas:
 Etapa de selección de beneficiarios/as, empresas consultoras y de mejora del plan de trabajo.
