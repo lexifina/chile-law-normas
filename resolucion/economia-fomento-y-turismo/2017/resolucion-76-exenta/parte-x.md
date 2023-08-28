@@ -61,13 +61,15 @@ Modalidad 3 de Creación y Desarrollo: tope máximo de hasta $10.000.000.- (diez
 Monto del Cofinanciamiento:
 En caso que se declare un Estado de Excepción Constitucional, de emergencia o de catástrofe, en la forma dispuesta en la ley Nº 18.415, Orgánica Constitucional de Estados de Excepción, o se declare zonas afectadas de sismo o catástrofe, en virtud de lo dispuesto en la ley Nº 16.282, sobre Disposiciones Permanentes para Casos de Sismos o Catástrofes, se podrán realizar convocatorias en las que el financiamiento del Comité podrá llegar hasta el 100% del costo total del Proyecto, tanto en la Línea Cooperativas y como en la Línea Asociaciones Gremiales o Cooperativas -ambas, en cualquiera de sus modalidades-, con los topes indicados en los párrafos precedentes.
 6. COSTOS DE ADMINISTRACIÓN
-Con los recursos otorgados por el Comité de Desarrollo Productivo Regional, Sercotec podrá pagar a los Agentes Operadores Intermediarios, por la evaluación, supervisión y administración de cada proyecto, un monto máximo de 15% del costo total de cofinanciamiento otorgado por éste.
-Si un proyecto termina anticipadamente o el Agente Operador Intermediario incumpliere sus obligaciones, el Director Ejecutivo del Comité de Desarrollo Productivo Regional deberá determinar fundadamente el monto o porcentaje de pago por este concepto.
+Por la evaluación, supervisión y administración de cada proyecto, además se pagará un monto máximo de 15% del costo total del cofinanciamiento otorgado por el Comité de Desarrollo Productivo Regional, impuestos incluidos.
 7. CRITERIOS DE EVALUACIÓN
 Las evaluaciones se realizarán de conformidad con los criterios que se indicarán más adelante, asignándosele una nota de 1 a 10, donde 1 es la más baja y 10 la más alta. La evaluación se realizará en base a números enteros.
 No podrán ser recomendados para su aprobación aquellos que obtengan una evaluación total inferior a 7 o que en uno de sus criterios obtengan una calificación inferior a 5.
 Los criterios de evaluación y su ponderación para los Proyectos serán los siguientes:
 .
+De conformidad con lo señalado en el artículo séptimo transitorio de la ley N° 21.561, se otorgará un puntaje adicional, consistente en una bonificación de un 5% sobre la nota final obtenida, a aquellos proyectos cuyo beneficiario/a, cumpla con los siguientes requisitos copulativos:
+a) Sea una empresa de menor tamaño.
+b) Se le haya otorgado, por el Ministerio del Trabajo y Previsión Social, el sello que certifique que implementó de forma anticipada la reducción de jornada laboral establecida en la ley N° 21.561 y éste se encuentre vigente al momento de la decisión de adjudicación.
 8. POSTULACIÓN, ASIGNACIÓN Y TRANSFERENCIAS DE FONDOS
 Este instrumento opera mediante el mecanismo de ventanilla abierta.
 Los interesados postularán a través de un Agente Operador Intermediario de su elección.
