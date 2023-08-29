@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y la República del Paraguay sobre Reconocimiento Recíproco y Canje de Licencias de Conducir, suscrito en Santiago, República de Chite, el 1 de diciembre de 2021; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
