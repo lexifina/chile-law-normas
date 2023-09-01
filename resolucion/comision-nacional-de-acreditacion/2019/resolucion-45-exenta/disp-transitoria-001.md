@@ -1,1 +1,0 @@
-Artículo único: De manera excepcional y transitoria, los programas de magíster y doctorado, así como las especialidades médicas y odontológicas, no acreditados, podrán solicitar su incorporación entre el 1 de septiembre del año 2019 hasta el 31 de diciembre del año 2020.
