@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 405, de fecha 16.04.2021 , de la Seremi Metropolitana de Vivienda y Urbanismo, en el siguiente sentido:
+1. Modifícase la resolución exenta Nº 405, de fecha 16.04.2021, de la Seremi Metropolitana de Vivienda y Urbanismo, en el siguiente sentido:
 a) En el Resuelvo Nº 1:
 Donde dice: "Este llamado a postulación regional tendrá una duración de 70 días hábiles"
 Debe decir: "Este llamado a postulación regional tendrá una duración de 90 días hábiles"
