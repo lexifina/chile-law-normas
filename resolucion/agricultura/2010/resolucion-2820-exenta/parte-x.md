@@ -1,4 +1,4 @@
-Establécense los siguientes requisitos de importación para plantas, estacas o ramillas de granado (Punica granatum) y chinese wild peach (Prunus davidiana), procedentes de los estados miembros de la Comunidad Europea:
+Establécense los siguientes requisitos de importación para plantas, estacas o ramillas de granado (Punica granatum), procedentes de los estados miembros de la Comunidad Europea:
 1. El material deberá venir amparado por un Certificado Fitosanitario de la Organización Nacional de Protección Fitosanitaria (ONPF) del estado miembro de la Comunidad Europea correspondiente, en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1 El material procede de un programa de producción bajo certificación oficial o de viveros o centros repositorios de germoplasma, que se encuentren bajo el control del organismo oficial del estado miembro de la Comunidad Europea.
 1.2 Además, se debe indicar en el Certificado Fitosanitario las siguientes declaraciones adicionales específicas para cada especie y tipo de material de reproducción que a continuación se señalan:
