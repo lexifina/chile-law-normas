@@ -1,4 +1,4 @@
-Establécense las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Prunus avium, Prunus amygdalus (= P. dulcis), Prunus cerasus, Prunus domestica, Prunus salicina, Prunus persica, Prunus persica var. nucipersica, Prurlus armeniaca, Malus domestica (=M.pumila), Pyrus communis, Citrus spp., Rubus idaeus, Rubus occidentalis y Vaccinium spp.; para esquejes enraizados y sin enraizar de Fragaria x ananassa, procedentes de los Estados Miembros de la Comunidad Europea:
+Establécense las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Malus domestica (=M.pumila), Pyrus communis, Citrus spp., Rubus idaeus, Rubus occidentalis y Vaccinium spp.; para esquejes enraizados y sin enraizar de Fragaria x ananassa, procedentes de los Estados Miembros de la Comunidad Europea:
 1. El material deberá venir amparado por un Certificado Fitosanitario oficial de la autoridad fitosanitaria del Estado Miembro de la Comunidad Europea correspondiente, en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1. El material procede de
 un programa de producción
