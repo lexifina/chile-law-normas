@@ -1327,3 +1327,12 @@ con la finalidad
 de salvaguardar la vida y
 los bienes de las
 personas.
+1522 Fono La recepción de llamadas
+Emergencia por parte del Área de
+Talca a Emergencias y Seguridad
+Pública de la Ilustre
+Municipalidad de Talca,
+ante situaciones de
+seguridad y emergencia
+ciudadana, que ocurran
+en la comuna.
