@@ -20,4 +20,10 @@ c) Autorización del Ministerio de Transportes y Telecomunicaciones, en conformi
 d) Instrumento en que conste el cumplimiento de los requisitos establecidos por la Dirección General de Aeronáutica Civil, cuando corresponda.
 La instalación de antenas adosadas a edificios existentes no requerirá del mencionado aviso.
 8. La ejecución de obras de jardinería y ornato en predios privados, incluida su correspondiente solución de riego, siempre que no correspondan a las obras de urbanización señaladas en el artículo 3.2.11. de esta Ordenanza.
+9. Las instalaciones en una edificación existente necesarias para la generación de energía eléctrica distribuida para el autoconsumo mediante tecnología solar fotovoltaica, de manera individual o colectiva, que se ajusten a la capacidad máxima instalada y demás requisitos establecidos en el artículo 149 bis del decreto con fuerza de ley Nº 4, del Ministerio de Economía, Fomento y Reconstrucción, de 2006, y sus reglamentos.
+Respecto de estas instalaciones, al finalizar las respectivas obras, el propietario deberá presentar un expediente a la Dirección de Obras Municipales que contendrá los siguientes documentos y antecedentes:
+a) Planos de las instalaciones que se incorporan o modifican, con indicación de los distanciamientos, altura máxima y rasantes aplicables en el predio.
+b) Copia de la respuesta a la Solicitud de Conexión emitida por la Empresa Distribuidora de Electricidad.
+c) Copia de Comunicación de Energización, con constancia de acuso de recibo en la Superintendencia de Electricidad y Combustibles.
+Para estos efectos, la Dirección de Obras Municipales deberá dar cumplimiento al procedimiento descrito en el párrafo tercero del numeral 1. del presente artículo.
 En todos los casos previstos en este artículo, la ejecución de las obras que no requieren permiso del Director de Obras Municipales, no exime al propietario del cumplimento de todas y cada una de las normas legales, reglamentarias o técnicas aplicables a estas obras, así como tampoco lo exime de la obligación de contar con los profesionales competentes o técnicos responsables que señale esa misma normativa.
