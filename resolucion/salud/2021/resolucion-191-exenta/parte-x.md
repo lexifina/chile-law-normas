@@ -1,4 +1,4 @@
-1. Establécese la siguiente ESTRUCTURA ORGÁNICA DEL INSTITUTO DE SALUD PÚBLICA DE CHILE, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, siete unidades asesoras y seis departamentos, los que contarán con las FUNCIONES Y DELEGACIÓN de firma que se definirán a continuación.
+1. Establécese la siguiente ESTRUCTURA ORGÁNICA DEL INSTITUTO DE SALUD PÚBLICA DE CHILE, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, cinco unidades asesoras y siete departamentos, los que contarán con las FUNCIONES Y DELEGACIÓN de firma que se definirán a continuación.
 2. La DIRECCIÓN del Instituto, la que estará a cargo de un Director, elegido de conformidad a la disposiciones de la Ley Nº 19.882, a quien le corresponderá ejercer la jefatura superior del Instituto y tendrá su representación judicial y extrajudicial, con las facultades definidas en los artículos 59 del Decreto con Fuerza de Ley Nº 1, del año 2005, que fija texto refundido, coordinado y sistematizado del Decreto Ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469 y 10 del Decreto Supremo Nº 1.222, del año 1996, que contiene el reglamento de este Instituto.
 Para el debido cumplimiento de sus funciones, el Director del Instituto será asesorado por un Consejo Técnico, que será presidido por el Director y que estará integrado por las jefaturas de los departamentos y de las unidades asesoras, pudiendo convocar a otros funcionarios internos o externos, de ser necesario.
 Este Consejo Técnico se reunirá a requerimiento de la Dirección, para considerar los asuntos que su presidente indique al elaborar la tabla respectiva, por parte de la jefatura de gabinete. Asimismo, el Consejo Técnico tendrá la calidad de Comité de Emergencia y de Crisis, en caso de cualquier tipo de emergencia o calamidad pública. Para estos efectos, los objetivos del Comité de Emergencia y Crisis serán los siguientes:
@@ -12,22 +12,22 @@ a) Administrar las actas y registros de las actividades del comité y mantener a
 b) Ser el punto de contacto con las entidades interesadas. Asimismo, deberá convocar las actividades del comité contenidas en el plan de emergencias, como también aquellas no planificadas, cuando sea necesario.
 c) Difundir al comité toda la información que sea de interés, como también consolidar información institucional para responder requerimientos de otros actores externos.
 d) Las demás funciones específicas que le sean asignadas en el plan de emergencias.
-2.1 Dependerá de Dirección, un GABINETE, a cargo de una jefatura, a la que le corresponderán las siguientes funciones:
-a) Apoyar en la labor administrativa que se deriva del funcionamiento de la gestión diaria que desarrolla la Dirección.
-b) Coordinar el trabajo y relaciones jerárquicas de las unidades que componen la Institución, tanto de las que dependen directamente, como los departamentos y asesores, requiriendo informes de compromiso de gestión y antecedentes al efecto.
-c) Coordinar la comunicación tanto con autoridades y funcionarios de instituciones externas, con los cuales se vincula la institución en el desarrollo de sus funciones.
+2.1 Dependerá de Dirección, un Gabinete, a cargo de una jefatura, a la cual se le delega la facultad de dictar providencias de mero trámite, fijar plazos a los requerimientos de la Dirección, fijar reuniones y requerir directamente a cualquier departamento, Subdepartamento, Sección u Oficina, informes, antecedentes u otros documentos que estime necesarios y pertinentes y fijar plazo para su respuesta. A esta jefatura le corresponderán las siguientes funciones:
+a) Planificar, programar, coordinar y dirigir el apoyo administrativo que la Dirección requiera para el desempeño de sus funciones, pudiendo impartir instrucciones generales que tengan por objeto mejorar la gestión interna de la documentación institucional.
+b) Recibir y atender a las autoridades, representantes de organizaciones, funcionarios y otras personas, de acuerdo con las pautas generales que el Director le indique.
+c) Coordinar la comunicación con autoridades y jefaturas de instituciones externas, con los cuales se vincula la institución en el desarrollo de sus funciones.
 d) Organizar, programar, coordinar y administrar la agenda de actividades administrativas y reuniones internas como externas de la Dirección.
 e) Coordinar el contenido, la forma y oportunidad en que se entrega la información hacia el público general, en conjunto con la Unidad de Comunicaciones e Imagen Institucional.
 f) Dar visto bueno a los actos administrativos que suscriba el Director.
-g) Coordinar con la Unidad de Comunicaciones e Imagen Institucional, el desarrollo de ceremonias y otras actividades sociales en donde participe la Dirección.
-h) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que el Director encomiende.
+g) Supervisar las actividades y asegurar la adecuada gestión de los requerimientos asociados a Participación Ciudadana, Ley de Lobby y la Ley de Transparencia, sin perjuicio de las facultades de la jefatura de atención de Clientes y usuarios.
+h) Dictar providencias de mero trámite.
+i) Agilizar todas aquellas materias que el Director estime de relevancia.
+j) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que el Director encomiende.
 2.1.1 Suprimido.
-2.2 La UNIDAD DE ASESORÍA JURÍDICA, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
-a) Oficios que sean requeridos por los Tribunales de Justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, Fiscalías Militares y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas.
-b) Redactar o revisar la legalidad, según corresponda, de los proyectos de formalización de actos administrativos y contratos que suscriba el Director.
-c) Resoluciones que denieguen totalmente el acceso a la información pública, en el marco de la Ley Nº 20.285.
-d) En materia de sumarios sanitarios, dictar y modificar el acto administrativo por el cual se ordena la instrucción del proceso en cuestión, designar al funcionario que hará las veces de fiscal, y modificar dicha designación, cuando proceda. Asimismo, firmará las resoluciones que dicten sentencia en los sumarios sanitarios, aquellas que se pronuncien sobre la solicitud de suspensión de las mismas, así como resolver los recursos de reposición y cualquier otro tipo de impugnación, presentación o solicitud, a propósito de la sentencia dictada en dichos procesos. Respecto de lo anterior, se exceptúan las sentencias, recursos y demás presentaciones sobre aquellos procedimientos en que la sanción aplicable o aplicada sea la de cancelación de los permisos concedidos.
-e) Resolver las solicitudes de invalidación, los recursos de reposición y otras impugnaciones, de todo tipo, que se presenten contra actos emanados de este Instituto, así como las solicitudes de suspensión contenidas en dichas presentaciones. Lo anterior, con excepción de la revisión cuya facultad se delega en las letras c) y d) del número 6.10 de la presente resolución.
+2.2 Dependerá de la Dirección del Instituto, un Jefe de Unidades Asesoras, que estará facultado para ejercer control y seguimiento de las tareas encomendadas a las Unidades Asesoras, informando de ello al Jefe de Gabinete y la Dirección del Instituto, pudiendo también dictar providencias de mero trámite, fijar plazos a los requerimientos de la Dirección y del Jefe de Gabinete, fijar reuniones y requerir directamente a cualquiera de las Unidades asesoras, informes, antecedentes u otros documentos que estime necesarios y pertinentes y fijar plazo para su respuesta. A esta jefatura le corresponderán las siguientes funciones:
+a) Ejecutar las tareas de apoyo técnico que el Director le encomiende orientadas a fortalecer la gestión de las Unidades que están bajo su supervisión directa.
+b) Apoyar en el diseño de iniciativas, proyectos y políticas que el Director estime de relevancia.
+c) Apoyar al Jefe de Gabinete en las demás tareas que le encomiende.
 2.2.1 Se delega también en los funcionarios de la Unidad de Asesoría Jurídica que ejerzan la labor de fiscalía en sumarios sanitarios, la facultad de suscribir los memorandos y oficios destinados a recabar información relacionada con la investigación que tienen a su cargo. Del mismo modo, estos funcionarios podrán dictar resoluciones que abran términos probatorios, resuelvan solicitudes de ampliaciones de plazos sobre los mismos y, en general, aquellas que sean necesarias para dar curso progresivo a los autos.
 2.2.2 Le corresponderán a la Unidad de Asesoría Jurídica, las siguientes funciones:
 a) Asesorar a la Dirección y a otras Jefaturas del Instituto en la aplicación de las normas legales, reglamentarias y otras disposiciones, emitiendo los informes que le sean requeridos.
@@ -56,7 +56,7 @@ e) Apoyar metodológicamente el análisis de la cartera de bienes y servicios y 
 f) Velar por el cumplimiento y mejoramiento continuo de los procesos, a través del control de la gestión.
 g) Coordinar y entregar información que permita dar cuenta pública de la gestión institucional y responder respecto de los compromisos institucionales gubernamentales.
 h) Velar por el cumplimiento de la estrategia institucional, incorporando los planes particulares de cada departamento, en vías de lograr los objetivos y metas propuestas por la Dirección.
-2.5 La UNIDAD DE GESTIÓN DE LA CALIDAD, a la que corresponderán las funciones que a continuación se indican:
+2.5 La Unidad de Gestión de la Calidad, cuya jefatura tendrá delegada la facultad de aprobar por resolución los listados maestros que correspondan, y a la que corresponderán las funciones que a continuación se indican:
 a) Coordinar, controlar y apoyar los procesos de implementación, mantención y ampliación de certificaciones y acreditaciones del Sistema de Gestión de la Calidad institucional y la gestión de riesgo.
 b) Proponer a la alta dirección líneas de acción respecto al Sistema de Gestión de la Calidad.
 c) Mantener informada a la Dirección institucional respecto al desempeño del Sistema de Gestión Integrado.
@@ -64,35 +64,7 @@ d) Coordinar y asesorar técnicamente la gestión del Comité Único de Riesgo, 
 e) Asesorar a los Departamentos y Unidades, que lo requieran, en temas relativos a la calidad.
 f) Apoyar y coordinar la gestión en materias de la calidad en el ámbito institucional, favoreciendo la interacción entre procesos operacionales y de soporte.
 g) Ser contraparte institucional con organismos externos -Instituto Nacional de Normalización, casas certificadoras y acreditadoras-, en el ámbito de la calidad.
-2.6 La Unidad de Participación y Atención Ciudadana (UPAC), destinada a gestionar el uso de las herramientas disponibles para ejercer la participación y atención ciudadana, potenciando la gestión pública, tanto con la ciudadanía y las partes interesadas, en coherencia con la planificación estratégica institucional. Esta unidad estará compuesta por las siguientes oficinas y secciones, detallándose a continuación sus funciones:
-2.6.1. Oficina de Participación Ciudadana y Lobby:
-a) Realizar las gestiones referentes a la participación ciudadana en relación a la cuenta pública institucional.
-b) Ser el área responsable de la implementación y ejecución de los mecanismos de participación ciudadana contemplados en la ley N° 20.500, como son el consejo de la sociedad civil y otras instancias.
-c) Velar por el cumplimiento del instructivo presidencial vigente sobre esta materia, a través de las actividades ahí descritas, como son, por ejemplo, facilitar el acceso a información pertinente y útil a las organizaciones de la sociedad civil, y fomentar la participación política y organizacional, con perspectiva de género, entre otras.
-d) Ser responsable de administrar la plataforma que ha dispuesto la ley N° 20.730, que regula el lobby y las gestiones de interés particular, ejerciendo como punto de enlace para los sujetos pasivos del Instituto.
-2.6.2. Oficina de Capacitación Externa:
-a) Liderar, planificar, organizar y coordinar las tareas administrativas requeridas para la ejecución de las actividades de capacitaciones externas del Instituto.
-b) Proponer la planificación de actividades y presupuesto de capacitación externa para cada año, de acuerdo a lo pesquisado a partir de los mecanismos de participación ciudadana y de interés institucional.
-d) Difundir los programas de capacitación externa del Servicio, coordinar y supervisar la ejecución de las actividades contempladas en ellos.
-e) Coordinar visitas educativas de la institución.
-f) Administrar las dependencias y equipos destinados para el desarrollo de actividades de capacitación externas.
-2.6.3. Sección Oficina de Información, Reclamos y Sugerencias (OIRS) cuya jefatura tendrá delegada la facultad de derivar directamente a los responsables las solicitudes de acceso a la información que se presenten al Instituto, en conformidad a lo dispuesto en el decreto N° 680, de 1990, del Ministerio del Interior, y la ley N° 20.285, sobre acceso a la información pública, informar la prórroga al Consejo para la Transparencia, respecto de cualquier trámite ante dicha entidad:
-2.6.3.1. La Oficina de Informaciones, Reclamos y Sugerencias (OIRS) tendrá las siguientes funciones:
-a) Informar al cliente sobre la organización, competencia y funcionamiento del Instituto, formalidades y plazos de las presentaciones o solicitudes presentadas; la documentación y antecedentes que deben acompañarse a éstas; los procedimientos y su tramitación; y las demás indicaciones necesarias a fin de que el público tenga un acceso expedito y oportuno a sus diversas prestaciones y solicitudes, así como el resultado de éstas.
-b) Informar sobre la ubicación, competencia y horarios de las unidades de la Administración del Estado perteneciente a otros órganos, servicios o empresas relacionadas con las prestaciones que se requieran.
-c) Recibir y gestionar las sugerencias que los usuarios presenten ante ella, que tengan por objeto mejorar el funcionamiento del Servicio.
-d) Recibir y gestionar los reclamos que los usuarios presenten en relación al Instituto o respecto de alguno de sus funcionarios, que tengan por objeto representar deficiencias, abusos, faltas, omisiones o cualquier otra irregularidad que afecten al interés personal legítimo del reclamante.
-e) Dar respuesta en forma efectiva a las solicitudes de información presentadas por clientes, usuarios o beneficiarios, cumpliendo en forma y fondo con el espíritu de las leyes sobre acceso a la información pública y de procedimientos administrativos.
-f) Velar por la publicidad de los actos de la administración, verificando la publicación completa y oportuna de la información pública.
-g) Administrar la central telefónica institucional.
-h) Ser el espacio en el cual se difunda la Carta de Derechos Ciudadanos elaborada por la Institución.
-2.6.4. Sección Relaciones Internaciones y Cooperación Nacional.
-a) Asesorar, apoyar y actuar como enlace entre la Dirección, Departamentos y a las demás Unidades Asesoras en la definición de los lineamientos de cooperación nacional e internacional del Instituto.
-b) Velar por el cumplimiento de los compromisos adquiridos por el Instituto ante organismos nacionales e internacionales, mediante el seguimiento de los convenios, declaraciones, acuerdos o proyectos.
-c) Coordinar con el Ministerio de Relaciones Exteriores las actividades que se deriven de los procesos de relación y cooperación internacional, según corresponda.
-d) Coordinar con la Oficina de Cooperación y Asuntos Internacionales del Ministerio de Salud, las actividades que se deriven de los procesos de relación y cooperación internacional, según corresponda.
-e) Generar y coordinar redes de cooperación entre las diversas instancias del sector público, centralizado o descentralizado, especializadas en asuntos nacionales e internacionales o de cooperación.
-f) Actuar como enlace del Instituto en la celebración de convenios con entidades nacionales y extranjeras, redactarlos -cuando proceda-, revisar su pertinencia, elaborar las resoluciones que aprueben dichos convenios -con el visto bueno de la Asesoría Jurídica-, y mantener un listado actualizado de los mismos, debiendo efectuar el seguimiento y control de las obligaciones contenidas en los compromisos suscritos.
+2.6 Eliminado.
 2.7 La UNIDAD DE AUDITORÍA INTERNA, la que cumplirá con las funciones que se mencionan a continuación:
 a) Evaluar en forma permanente el sistema de control interno institucional, efectuando las recomendaciones con el debido seguimiento, para el mejoramiento continuo de la institución.
 b) Planificar, programar, ejecutar, informar y realizar seguimiento de las auditorías planificadas y de contingencias, como así mismo a las auditorías gubernamentales y ministeriales.
@@ -230,15 +202,12 @@ d) Mantener el sistema de control horario.
 5.6.7 Desarrollo Organizacional:
 a) Ser responsables de la implementación de las normas en materia de gestión y desarrollo de personas, en lo relativo a gestión del desempeño, concursabilidad, reclutamiento y selección, programas de inducción, rol de jefaturas en dirección de equipos y ambientes laborales.
 b) Asesorar y apoyar a la jefatura del Subdepartamento en la implementación de políticas, planes y programas de trabajo de gestión de personas.
-5.6.8 Formación y Capacitación:
-a) Liderar, planificar, organizar y coordinar las tareas administrativas requeridas para la ejecución de las actividades de capacitaciones internas del Instituto.
-b) Proponer la planificación de actividades y presupuesto de capacitación para cada año.
-c) Ejecutar el presupuesto correspondiente a capacitación y perfeccionamiento de los funcionarios.
-d) Coordinar las tareas y acciones del Comité Bipartito de capacitación institucional, para canalizar dudas, informaciones u otros que se requieran en forma recíproca y darle apoyo técnico en el funcionamiento de éste.
-e) Difundir los programas de capacitación del Servicio y coordinar y supervisar la ejecución de las actividades contempladas en ellos.
-f) Coordinar prácticas y pasantías de la institución.
-g) Eliminado.
-h) Administrar las dependencias y equipos destinados para el desarrollo de actividades de capacitación.
+5.6.8 Formación y Capacitación, cuya jefatura tendrá delegada la facultad de firmar certificados correspondientes a participación en actividades de capacitación, prácticas profesionales y pasantías. Dicha Sección tendrá las siguientes funciones:
+a) Planificar y coordinar las tareas administrativas requeridas para la realización de las actividades de capacitaciones internas y perfeccionamiento de los funcionarios y funcionarias del Instituto, ejecutando el presupuesto destinado para ello.
+b) Organizar y coordinar las actividades de capacitación externa para cada año, de acuerdo a lo pesquisado a partir de los mecanismos de participación ciudadana y de interés institucional, velando por su correcta utilización, difundiendo estos programas y su ejecución.
+c) Coordinar las tareas y acciones del Comité Bipartito de capacitación institucional, para canalizar dudas, informaciones u otros que se requieran en forma recíproca y darle apoyo técnico en el funcionamiento de éste.
+d) Coordinar prácticas, pasantías y visitas educativas a la Institución.
+e) Administrar las dependencias y equipos destinados para el desarrollo de actividades de capacitación".
 5.7 SUBDEPARTAMENTO DE OPERACIONES E INFRAESTRUCTURA, el que estará compuesto por las siguientes Secciones, las que cumplirán con las labores que se señalan a continuación:
 5.7.1 Servicios Generales:
 a) Asegurar la continuidad del funcionamiento de los servicios de energía eléctrica, agua potable, gas y ascensores a las distintas dependencias del Instituto.
@@ -310,6 +279,21 @@ e) Informar al público sobre la tramitación y resultados de prestaciones asoci
 5.9.6 Devoluciones y post venta:
 a) Recibir y analizar solicitudes de devolución de arancel, generando las resoluciones que se pronuncien sobre las mismas, notificándolas.
 b) Gestionar las consultas de post venta relacionadas con la gestión administrativas de devolución.
+5.9.7 Gestión Ciudadana, cuya jefatura tendrá delegada la facultad de:
+a) Derivar directamente a los responsables las solicitudes de acceso a la información que se presenten al Instituto, en conformidad a lo dispuesto en el decreto ley N° 680 de 1990, del Ministerio del Interior, y la ley N° 20.285, sobre acceso a la información pública.
+b) Informar al Consejo para la Transparencia la prórroga de una respuesta que se efectúe al alero de la ley.
+c) Firmar las respuestas que se entreguen a los usuarios en el marco de la ley N° 20.285, con excepción de aquellas que denieguen total o parcialmente el acceso a la información.
+5.9.7.1 La Sección Gestión Ciudadana tendrá las siguientes funciones:
+a) Realizar las gestiones referentes a la participación ciudadana en relación a la cuenta pública institucional. Del mismo modo, ser el área responsable de la implementación y ejecución de los mecanismos de participación ciudadana contemplados en la ley N° 20.500, como son el Consejo de la Sociedad Civil y otras instancias.
+b) Ser responsable de administrar la plataforma que ha dispuesto la ley N° 20.730, que regula el lobby y las gestiones de interés particular, ejerciendo como punto de enlace para los sujetos pasivos del Instituto.
+c) Informar a los clientes y usuarios sobre la organización, competencia y funcionamiento del Instituto, formalidades y plazos de las presentaciones o solicitudes presentadas; la documentación y antecedentes que deben acompañarse a éstas; los procedimientos y su tramitación; y las demás indicaciones necesarias a fin de que el público tenga un acceso expedito y oportuno a sus diversas prestaciones y solicitudes, así como el resultado de éstas.
+d) Informar sobre la ubicación, competencia y horarios de las unidades de la Administración del Estado perteneciente a otros órganos, servicios o empresas relacionadas con las prestaciones que se requieran.
+e) Recibir y gestionar las sugerencias que los usuarios presenten ante ella, que tengan por objeto mejorar el funcionamiento del Servicio.
+f) Recibir y gestionar los reclamos que los usuarios presenten en relación al Instituto o respecto de alguno de sus funcionarios, que tengan por objeto representar deficiencias, abusos, faltas, omisiones o cualquier otra irregularidad que afecten al interés personal legítimo del reclamante.
+g) Dar respuesta en forma efectiva a las solicitudes de información presentadas por clientes, usuarios o beneficiarios, cumpliendo en forma y fondo con el espíritu de las leyes sobre acceso a la información pública y de procedimientos administrativos.
+h) Velar por la publicidad de los actos de la administración, verificando la publicación completa y oportuna de la información pública.
+i) Administrar el contact center institucional.
+j) Ser el espacio en el cual se difunda la Carta de Derechos Ciudadanos elaborada por la Institución.
 6. DEPARTAMENTO AGENCIA NACIONAL DE MEDICAMENTOS, el que será dirigido por una jefatura de Departamento que tendrá delegada la firma en las siguientes actuaciones:
 a) Cancelar y denegar los registros sanitarios de productos cosméticos.
 b) Conceder los registros sanitarios de productos farmacéuticos, salvo los productos biológicos y demás productos que contengan moléculas que se incorporen por primera vez al país.
@@ -739,6 +723,26 @@ c) Realizar prestaciones analíticas, según demanda, para la medición de conta
 a) Conceder o denegar el uso de permiso administrativo, interferiado, permisos de salida y recuperables.
 b) Autorizar el uso de horas compensatorias y cometidos funcionarios que no impliquen gastos.
 c) Autorizar el uso del derecho a feriado de sus subordinados, sobre los que ejercen supervisión directa, su postergación, así como su acumulación para el año siguiente.
+11. Departamento Jurídico, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
+a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento judicial a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880.
+b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
+c) En materia de sumarios sanitarios, firmará las resoluciones en que se instruya cada procedimiento, como también aquellas que dicten sentencia en dichos sumarios y las que se pronuncien sobre la solicitud de suspensión de los efectos de aquellas sentencias, así como resolver los recursos de reposición a propósito del sumario, en general.
+d) Resoluciones que se pronuncien sobre los recursos de reposición que se interpongan en contra de las actuaciones suscritas por las jefaturas de cualquier departamento, subdepartamento o unidad del Instituto.
+e) En el ámbito de compras públicas, firmar los oficios que deban ser enviados a Controlaría General de la República para solicitar el retiro de actos administrativos relacionados con procesos de adquisición de bienes o servicios que hayan sido enviadas a dicho ente de control para el trámite de toma de razón.
+f) Suscribir los oficios que se envíen a Controlaría General de la República, en que se solicite prórroga para dar respuesta a un requerimiento desde dicha entidad.
+11.1. El Departamento Jurídico tendrá las siguientes funciones:
+a) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público, con excepción de las facultades que tenga en esta materia el Subdepartamento Gestión Financiera.
+b) Asesorar a la Dirección y a otras jefaturas del Instituto en la aplicación de normas legales, reglamentarias y otras disposiciones, emitiendo los informes que le sean requeridos.
+c) En materia de convenios le corresponderá, previa evaluación de la Dirección, redactarlos o revisarlos, según corresponda, y elaborar las resoluciones que aprueben dichos acuerdos.
+d) Conocer de las presentaciones e informar sobre temas relacionados con materias administrativas y regulatorias, elaborando los documentos internos que se requieran.
+e) Redactar o revisar la legalidad, según corresponda, de las resoluciones y contratos que suscriba la Dirección, en materia de compras públicas.
+f) Elaborar los actos administrativos relacionados con procedimientos disciplinarios. Además, se encargará de la formación y asesoría a los investigadores y fiscales de estos procedimientos, sin perjuicio del control que ha sido asignado en esta materia a la Unidad de Auditoría Interna.
+g) Conocer los recursos presentados ante decisiones de cualquier jefatura del Instituto, relacionadas con las facultades que le confiere a este Servicio el Código Sanitario, sus reglamentos y demás leyes especiales.
+h) Confeccionar los informes jurídicos solicitados en el ámbito de los procedimientos de registro de productos sujetos a control sanitario, así como también aquellos requeridos para las transferencias, cambios y autorizaciones de establecimientos y productos que este Instituto concede.
+i) Evaluar e informar en relación de propuestas normativas en el ámbito regulatorio, redactando los oficios que las envíen a la autoridad competente.
+j) Intervenir en la elaboración de las resoluciones, pronunciamientos e instrucciones que deba aprobar la Dirección del Instituto, a requerimiento de esta, en el ámbito de su competencia.
+k) Preparar los informes y las consultas a la Contraloría General de la República sobre la interpretación de normas legales y reglamentarias.
+11.2. Se delega también en los funcionarios del Departamento Jurídico que ejerzan la labor de fiscalía en sumarios sanitarios, la facultad de suscribir los memorandos y oficios destinados a recabar información relacionada con la investigación que tienen a su cargo. Del mismo modo, estos funcionarios podrán dictar resoluciones que abran términos probatorios, resuelvan solicitudes de ampliaciones de plazos sobre los mismos y, en general, aquellas que sean necesarias para dar curso progresivo a los autos.
 12. Delégase en todas las jefaturas de Departamento, Subdepartamento y Unidades, cuando corresponda, en el ámbito de la Ley Nº 20.285, sobre acceso a la información pública, la facultad de firmar el oficio o suscribir el correo electrónico, según proceda, para poner en conocimiento de terceros ajenos al Instituto, sobre la facultad que les asiste de oponerse a la entrega de información que sea requerida a este Servicio, conforme lo establecido en el artículo 20 del cuerpo legal antes aludido.
 13. Delégase en cada una de las jefaturas de Departamento y Unidades, cuando corresponda, la facultad de dictar los siguientes actos administrativos en la tramitación de los procedimientos y expedientes que sean de su competencia, en el ámbito de la Ley Nº 19.880, de bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado:
 a) Abrir periodos de información pública (artículo 39).
