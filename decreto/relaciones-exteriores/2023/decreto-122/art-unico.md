@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio 190 sobre la violencia y el acoso, adoptado por la Conferencia General de la Organización Internacional del Trabajo, el 21 de junio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
