@@ -14,8 +14,7 @@ En su recorrido, la línea proyectada afectará las instalaciones existentes que
 Estos cruzamientos se ejecutarán en conformidad con las prescripciones que establecen los reglamentos, de manera que garanticen la seguridad de las personas y propiedades.
 9° La presente concesión se otorga en conformidad a lo dispuesto en la Ley General de Servicios Eléctricos y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
 10° Esta concesión se otorga por plazo indefinido.
-11° El plazo total de las obras será de 12 meses, considerando el inicio de ellas después de 3 meses de la reducción a escritura pública del decreto que otorga la presente concesión eléctrica. Por su parte, los plazos para su terminación por etapas y secciones serán los siguientes:
-.
+11° El plazo de construcción de las obras será de 48 meses. Las obras se iniciarán dentro de los 36 meses contados desde la fecha de reducción a escritura pública del decreto que otorga la presente concesión eléctrica. Los plazos para su terminación por etapas y secciones serán las que se indican a continuación:
 12° El presente decreto deberá ser reducido a escritura pública por el interesado, antes de quince días contados desde su publicación en el Diario Oficial.
 13° El concesionario estará obligado a prestar el servicio de transporte de energía eléctrica en las condiciones de calidad y continuidad que establezca la ley y los reglamentos.
 14° El concesionario estará obligado a levantar íntegramente las instalaciones cuando ellas queden inutilizadas para el objetivo de la presente concesión. Esta obligación sólo es válida para aquellas instalaciones que hagan uso de bienes nacionales de uso público, terrenos fiscales o terrenos particulares, en virtud de servidumbres constituidas.
