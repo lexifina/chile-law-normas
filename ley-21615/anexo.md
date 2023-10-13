@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica el decreto con fuerza de ley N° 2, de 2017, que fija texto refundido, coordinado y sistematizado de la ley N° 18.700, orgánica constitucional sobre Votaciones Populares y Escrutinios, para optimizar la transparencia procedimental en votaciones populares, correspondiente al Boletín N° 15.210-06
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control de constitucionalidad de su artículo único y por sentencia de 20 septiembre de 2023, en los autos Rol N° 14.712-23-CPR.
+Se declara:
+Que las modificaciones introducidas por el artículo único del proyecto de ley contenido en el Boletín N° 15.210-06 al artículo 185 de la ley N° 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley N° 2, de 2017, del Ministerio Secretaría General de la Presidencia, son conformes con la Constitución Política de la República.
+Santiago, 21 de septiembre de 2023.- María Angélica Barriga Meza, Secretaria Tribunal Constitucional.
