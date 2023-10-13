@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia, se financiará con cargo al presupuesto del Ministerio de Educación. En los años siguientes se estará a lo que considere la ley de Presupuestos respectiva.".
