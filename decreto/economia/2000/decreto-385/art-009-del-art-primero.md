@@ -1,0 +1,1 @@
+Artículo 9º.- La Comisión deberá velar por mantener la consistencia global de la estructura tarifaria. Para cumplir con esta obligación, podrá modificar parámetros distintos de aquellos sobre los que verse la discrepancia, para lo cual deberá ser coherente con la metodología y criterios aplicados.

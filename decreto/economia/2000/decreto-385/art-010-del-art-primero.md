@@ -1,0 +1,1 @@
+Artículo 10º.- Los expertos deberán ser personas de reconocido prestigio y pericia técnica, y tendrán que actuar con imparcialidad, ciñéndose al análisis objetivo de las discrepancias y de los fundamentos o antecedentes que le sirven de sustento.
