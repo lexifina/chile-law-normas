@@ -1,0 +1,1 @@
+Artículo 20º.- La Comisión, en su sesión de constitución designará, a su costa, un Ministro de Fe que autorizará las resoluciones que adopte la Comisión, practicando las notificaciones previstas en este Reglamento y levantando actas de las sesiones.

@@ -1,0 +1,1 @@
+Artículo 6º.- De acuerdo con el inciso 6º del artículo 10º del DFL MOP Nº 70/88, la Comisión de Expertos se constituirá con el solo objeto de que ella se pronuncie sobre cada una de las discrepancias en que no hubo un acuerdo directo previo entre las partes, en el plazo de 45 días a que se refiere el inciso 5º del artículo 10º citado precedentemente.

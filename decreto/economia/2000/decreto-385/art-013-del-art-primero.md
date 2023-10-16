@@ -1,0 +1,1 @@
+Artículo 13º.- Los decretos con fuerza de ley del Ministerio de Obras Públicas Nºs. 70 y 382 de 1988; sus respectivos Reglamentos; el presente Reglamento; las bases definitivas de los estudios, constituyen el marco normativo al cual debe ceñirse estrictamente la Comisión de Expertos en el pronunciamiento de su dictamen.
