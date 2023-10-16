@@ -1,0 +1,1 @@
+Artículo 28º.- Los reemplazantes designados deberán aceptar el cargo al día siguiente de comunicada su designación. El o los expertos reemplazantes deberán abocarse al conocimiento de las discrepancias aún no tratadas y resueltas por la Comisión a la fecha de su nombramiento.

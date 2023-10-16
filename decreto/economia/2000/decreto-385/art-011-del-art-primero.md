@@ -1,0 +1,1 @@
+Artículo 11º.- Los expertos sólo podrán solicitar informes de terceros o decretar otras medidas para mejor resolver, si así lo acuerdan por simple mayoría. En igual sentido, la Comisión podrá solicitar a la Superintendencia informes interpretativos de la normativa que es de su competencia.

@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO PARA DESIGNACION Y FUNCIONAMIENTO DE LAS COMISIONES DE EXPERTOS ESTABLECIDAS EN EL ART. 10º DEL DFL MOP Nº 70/88
+Núm. 385.- Santiago, 19 de julio de 2000.- Vistos: Lo dispuesto en los artículos 24º, 32º Nº 8 y 35º de la Constitución Política de la República; en el artículo 10º del DFL MOP Nº 70/88, Ley de Tarifas de Servicios Sanitarios; en el DFL MOP Nº 382/88, Ley General de Servicios Públicos Sanitarios; en los artículos 7º y siguientes del D.S. Minecon Nº 453/89, Reglamento del DFL MOP Nº 70/88;
+Considerando:
+a) Que, el artículo 10º de la Ley de Tarifas de los Servicios Sanitarios contempla la constitución de una Comisión de Expertos para que se pronuncie y resuelva las discrepancias presentadas formalmente por el prestador y que no se hayan solucionado por acuerdo directo con la Superintendencia de Servicios Sanitarios, con ocasión de un proceso de fijación de tarifas;
+b) Que, es necesario aplicar las normas respectivas en lo relativo a esta etapa del proceso tarifario previsto en el artículo 10º antes citado, estableciendo, de acuerdo al mismo, un reglamento que rija los procedimientos y formalidades aplicables al trabajo y funcionamiento de la comisión de expertos;
+c) Que, en el contexto señalado y con ocasión de la referida reglamentación, es necesario efectuar algunas modificaciones al D.S. Nº 453/89 del Ministerio de Economía, Fomento y Reconstrucción.
+D e c r e t o:
