@@ -1,0 +1,1 @@
+Artículo 12º.- Ante los expertos, las partes no podrán alegar hechos nuevos, aportar antecedentes o fundamentos que no hayan sido los entregados de conformidad con los artículos 7º, 17º y 22º de este Reglamento, ni presentar escritos o pruebas de ningún género, debiendo la Comisión rechazarlas de plano.

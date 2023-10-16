@@ -1,0 +1,1 @@
+Disposición transitoria: El presente decreto no se aplicará a los procesos tarifarios en los cuales hayan sido formuladas discrepancias con anterioridad a la fecha de su publicación, los que se regirán por las normas entonces vigentes.

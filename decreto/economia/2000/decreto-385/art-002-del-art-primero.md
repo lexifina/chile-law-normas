@@ -1,0 +1,2 @@
+Artículo 2º.- El Reglamento se aplicará en todo proceso de fijación de tarifas de un servicio público sanitario, en que la comisión de expertos sea convocada por la Superintendencia de Servicios Sanitarios, acorde con lo previsto en el artículo 10º del DFL MOP Nº 70/88, Ley de Tarifas de Servicios Sanitarios.
+Igualmente, el presente Reglamento se aplicará, en lo que corresponda, al caso previsto en el artículo 15º del DFL MOP Nº 382/88, Ley General de Servicios Sanitarios.

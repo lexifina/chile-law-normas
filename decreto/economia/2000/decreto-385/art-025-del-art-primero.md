@@ -1,0 +1,1 @@
+Artículo 25º.- Con el mérito de los estudios tarifarios respectivos y del dictamen de la Comisión de expertos, la SISS someterá a consideración del Ministerio de Economía el correspondiente decreto que fijará las tarifas del nuevo período y procederá, de oficio, a corregir los errores de orden numérico que aparezcan de manifiesto en el dictamen.
