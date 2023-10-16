@@ -1,0 +1,1 @@
+Artículo 5º.- El día hábil siguiente al vencimiento del plazo de 15 días de que disponen las partes para llegar a acuerdo directo sin que éste se produjere, la Superintendencia convocará a una Comisión de Expertos encargada de dirimir las discrepancias no solucionadas directamente. Para ello, dictará una resolución, la que se notificará a la empresa sanitaria respectiva.
