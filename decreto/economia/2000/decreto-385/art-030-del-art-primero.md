@@ -1,0 +1,1 @@
+Artículo 30º.- En todas aquellas materias que digan relación con los procedimientos y formalidades aplicables al trabajo y funcionamiento de la comisión de expertos, se aplicarán las disposiciones del presente reglamento con preferencia a cualquiera otra disposición reglamentaria y, en especial, a las contenidas en el DS Minecon Nº 453/89.

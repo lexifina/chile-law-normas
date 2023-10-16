@@ -1,0 +1,2 @@
+Artículo 29º.- Los honorarios de la Comisión de expertos se pagarán por mitades entre la Superintendencia y el prestador que haya discrepado del estudio tarifario efectuado por la Superintendencia y su pago procederá una vez que la Comisión haya entregado su dictamen definitivo y se haya pronunciado en su caso sobre el recurso a que alude el artículo 24 del presente reglamento.
+Los honorarios de los expertos reemplazados y de los reemplazantes serán determinados en proporción a los días que integraron la respectiva comisión.

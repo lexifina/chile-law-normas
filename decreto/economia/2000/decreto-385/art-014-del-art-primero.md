@@ -1,0 +1,1 @@
+Artículo 14º.- La Comisión de Expertos se compondrá de tres miembros, uno nominado por el prestador, otro por la Superintendencia y, el tercero, elegido por ésta de una lista de expertos acordada entre la Superintendencia y el prestador antes del inicio de cada proceso de fijación tarifaria.

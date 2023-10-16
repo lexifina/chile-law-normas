@@ -1,0 +1,1 @@
+Artículo 22º.- En la reunión de constitución de la Comisión a que se refieren los artículos anteriores, tanto la Superintendencia como el prestador deberán hacer entrega de todos los antecedentes que respaldaron sus respectivos estudios, a que se refiere el artículo 7º de este reglamento, los que se entregarán en tres ejemplares.

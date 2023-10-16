@@ -1,0 +1,3 @@
+Artículo 4º.- Las discrepancias que no fueren solucionadas directamente por la Superintendencia y el prestador respectivo, en los términos y formas que señala este Reglamento, se someterán a la decisión de la Comisión de Expertos.
+Se entenderá para estos efectos que no ha habido acuerdo directo entre la Superintendencia y el prestador si ello no se produce vencido el plazo de 15 días, contados desde la recepción por parte de la Superintendencia de la presentación formal y pormenorizada de las discrepancias del prestador.
+A través de los acuerdos directos, las partes podrán llegar a valores distintos de los resultados de sus respectivos estudios.
