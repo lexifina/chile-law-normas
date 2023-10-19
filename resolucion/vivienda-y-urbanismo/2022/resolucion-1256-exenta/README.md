@@ -1,6 +1,6 @@
 # Resolución 1256 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A MUNICIPALIDADES A POSTULACIÓN EN CONDICIONES ESPECIALES, PARA LA PRESENTACIÓN DE PROYECTOS DE CONSTRUCCIÓN, REHABILITACIÓN O ADQUISICIÓN DE VIVIENDAS PARA DESTINAR A POLÍTICAS SOCIOHABITACIONALES LOCALES, MEDIANTE EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS Nº 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, CONFORME A LA LETRA i) DE LA GLOSA 03 DE VIVIENDA ASOCIADA AL SUBTÍTULO 33, ÍTEM 01, DE LA LEY DE PRESUPUESTOS DEL SECTOR PÚBLICO DEL AÑO 2022
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1181994&idVersion=2023-04-06>
-- Date: 2023-04-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de abril de 2023 (2023-04-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1181994&idVersion=2023-10-19>
+- Date: 2023-10-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de octubre de 2023 (2023-10-19))
 - Text layer: html
 - Units: full text (no article headings found)
