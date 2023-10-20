@@ -121,41 +121,66 @@ labores de aseo de bienes
 nacionales de uso público
 y/o extracción y transporte
 de residuos sólidos domiciliarios.
+l) vehículos destinados a prestar
+servicios de transporte para los
+XIX Juegos Panamericanos y
+VII Parapanamericanos Santiago 2023,
+debidamente identificados como tales
+por el Comité Organizador, entre
+los días 20 de octubre y 30 de
+noviembre de 2023.
 Tratándose de las letras g) e i)
-precedentes, el interesado deberá obtener
-autorización previa de la Secretaría Regional
-Ministerial Metropolitana de Transportes y
-Telecomunicaciones, la que se otorgará
-mediante resolución, siempre que se acredite,
-con la documentación respectiva, que el o
-los vehículos presentados se comprenden en
-alguna de las situaciones allí descritas. En
-dicha resolución deberán establecerse en forma
-determinada los vehículos que se autoricen,
-el plazo, horario, tramos y demás condiciones
-de circulación vial que se estimen
-necesarias. El documento en que conste
-dicha autorización o su copia autorizada,
-deberá portarse siempre en el vehículo.
-Los vehículos no contemplados en las letras
-precedentes y que deban necesariamente utilizar estas
-vías exclusivas con el único objetivo de ingresar o
-egresar desde sus lugares de residencia o
-estacionamiento habitual, podrán hacerlo
-restringidamente siempre y cuando acrediten dicha
-circunstancia. Para tal efecto, deberán ingresar y salir
-de la vía exclusiva de que se trate en los cruces más
-próximos al lugar en que se ubique la respectiva
-residencia o estacionamiento.
-3.- Carabineros de Chile, inspectores municipales e
-inspectores del Ministerio de Transportes y
-Telecomunicaciones, son los encargados de fiscalizar el
-estricto cumplimiento de la medida precedentemente
-descrita, de conformidad a lo dispuesto en la ley
-N°18.290.
-4.- La vigencia de la presente medida será
-reevaluada en atención a los resultados que arroje sobre
-los tiempos de viaje de los usuarios del transporte
-público.
-5.- El presente acto administrativo entrará en
-vigencia a contar del 10 de febrero de 2007.
+precedentes, el interesado deberá
+obtener autorización previa de la
+Secretaría Regional Ministerial
+Metropolitana de Transportes y
+Telecomunicaciones, la que se
+otorgará mediante resolución,
+siempre que se acredite, con la
+documentación respectiva, que
+el o los vehículos presentados
+se comprenden en alguna de las
+situaciones allí descritas.
+En dicha resolución deberán
+establecerse en forma
+determinada los vehículos que
+se autoricen, el plazo, horario,
+tramos y demás condiciones
+de circulación vial que se
+estimen necesarias. El documento
+en que conste dicha autorización
+o su copia autorizada, deberá
+portarse siempre en el vehículo.
+Los vehículos no contemplados
+en las letras precedentes y que
+deban necesariamente utilizar
+estas vías exclusivas con el único
+objetivo de ingresar o egresar
+desde sus lugares de residencia
+o estacionamiento habitual,
+podrán hacerlo restringidamente
+siempre y cuando acrediten
+dicha circunstancia. Para tal
+efecto, deberán ingresar y salir
+de la vía exclusiva de que se
+trate en los cruces más próximos
+al lugar en que se ubique la
+respectiva residencia o
+estacionamiento.
+3.- Carabineros de Chile,
+inspectores municipales e inspectores
+del Ministerio de Transportes
+y Telecomunicaciones, son
+los encargados de fiscalizar el
+estricto cumplimiento de la
+medida precedentemente descrita,
+de conformidad a lo dispuesto en
+la ley N°18.290.
+4.- La vigencia de la presente
+medida será reevaluada en atención a
+los resultados que arroje sobre los
+tiempos de viaje de los usuarios del
+transporte público.
+5.- El presente acto administrativo
+entrará en vigencia a contar del 10 de
+febrero de 2007.
