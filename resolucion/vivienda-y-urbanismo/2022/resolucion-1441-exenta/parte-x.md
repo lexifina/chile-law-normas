@@ -1,7 +1,8 @@
 1. Llámase a postulación en condiciones especiales para la presentación de proyectos de adquisición o de construcción de viviendas que se destinarán al arriendo a personas beneficiarias del Programa de Subsidio de Arriendo de Vivienda, regulado por el DS Nº 52 (V. y U.), de 2013, a través del Sistema Integrado de Subsidio Habitacional regulado por el DS Nº 1 (V. y U.), de 2011 (en adelante DS Nº 1), a partir de la fecha de publicación en el Diario Oficial de la presente resolución y hasta el 30 de noviembre de 2022.
 En el presente Llamado sólo podrán participar personas jurídicas de derecho público o privado sin fines de lucro, que tengan como objeto desarrollar proyectos habitacionales y/o técnicos destinados a la adquisición y/o construcción de viviendas, y que deberán ser propietarias y/o administradoras con facultades de gravar y enajenar las viviendas que se adquieran o construyan.
 Para la aplicación de los subsidios que se otorgan, regirán supletoriamente las disposiciones del DS Nº 1, en todo aquello que no se contraponga con lo dispuesto por la presente resolución.
-2. El monto de los recursos que se destinarán para el subsidio directo en el presente llamado, conforme a las disposiciones del DS Nº 1, será de 217.734 Unidades de Fomento (UF), de acuerdo a la siguiente distribución regional, la que podrá modificarse en atención a la oferta presentada:
+2. El monto de los recursos que se destinarán para el subsidio directo en el presente llamado, conforme a las disposiciones del DS Nº 1, será de 236.684 Unidades de Fomento (UF), de acuerdo a la siguiente distribución regional, la que podrá modificarse en atención a la oferta presentada:
+.
 3. Tipologías de intervención:
 3.1. Adquisición de Viviendas: Corresponderá a la adquisición de viviendas que podrán formar parte de conjuntos habitacionales.
 3.2. Construcción de Viviendas: Corresponderá a la edificación de viviendas o de conjuntos de viviendas.
