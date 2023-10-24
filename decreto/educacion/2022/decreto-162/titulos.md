@@ -21,6 +21,7 @@ TÍTULO VII Del Servicio Local de Educación Pública de Valle Cachapoal
 TÍTULO VIII Del Servicio Local de Educación Pública de Los Álamos
 TÍTULO IX Del Servicio Local de Educación Pública de Valle Diguillín
 TÍTULO X Del Servicio Local de Educación Pública de Puelche
+TÍTULO XI Del Servicio Local de Educación Pública de Chiloé
 CAPÍTULO III Servicios Locales de Educación Pública que entrarán en funcionamiento en el año 2025
 TÍTULO I Del Servicio Local de Educación Pública del Litoral
 TÍTULO II Del Servicio Local de Educación Pública Hanga Roa
@@ -32,7 +33,7 @@ TÍTULO VII Del Servicio Local de Educación Pública de Los Cerezos
 TÍTULO VIII Del Servicio Local de Educación Pública de Maule Valle
 TÍTULO IX Del Servicio Local de Educación Pública de Los Copihues
 TÍTULO X Del Servicio Local de Educación Pública del Reloncaví
-TÍTULO XI Del Servicio Local de Educación Pública de Chiloé
+TÍTULO XI Suprimido.
 CAPÍTULO IV Servicios Locales de Educación Pública que entrarán en funcionamiento en el año 2026
 TÍTULO I Del Servicio Local de Educación Pública de Choapa
 TÍTULO II Del Servicio Local de Educación Pública del Limarí
