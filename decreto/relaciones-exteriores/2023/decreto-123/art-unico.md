@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Convenio de Transporte Aéreo entre el Gobierno de la República de Chile y el Gobierno del Estado de Qatar" suscrito en Colombo, Sri Lanka, el 5 de diciembre de 2017; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
