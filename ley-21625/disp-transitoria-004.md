@@ -1,0 +1,1 @@
+Artículo cuarto.- Mientras la ley N° 21.180, de Transformación Digital del Estado no se encuentre en régimen, las notificaciones a las que refieren los artículos 18 M y 18 S podrán ser realizadas al correo electrónico que indiquen los docentes principiantes y mentores para tal efecto.
