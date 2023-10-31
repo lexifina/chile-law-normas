@@ -1,3 +1,0 @@
-Artículo segundo: Adóptense por cada dependencia a cargo del seguimiento de convenios en esta Subsecretaría de las Culturas y las Artes, así como por cada una de las Secretarías Regionales Ministeriales de las Culturas, las Artes y el Patrimonio, las medidas administrativas necesarias para llevar a cabo las siguientes acciones:
-1) Se deberá dejar constancia en cada expediente de todas las actuaciones que digan relación con la solicitud de modificación de convenio, a saber, copia de solicitud y sus antecedentes, notificaciones, copia de acto administrativo, etc.
-2) Se deberá velar, asimismo, por el resguardo en medios de almacenamiento digital de todas las actuaciones que digan relación con la solicitud de modificación de convenio respectiva.
