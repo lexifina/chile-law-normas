@@ -1,0 +1,1 @@
+Artículo segundo.- El número 7 del artículo único entrará en vigencia desde la publicación en el Diario Oficial del decreto a que dicha disposición hace referencia por parte del Ministerio del Trabajo y Previsión Social.
