@@ -1336,3 +1336,66 @@ ante situaciones de
 seguridad y emergencia
 ciudadana, que ocurran
 en la comuna.
+1523 Fono La recepción de llamadas
+Emergencia por parte la Dirección de
+San Seguridad Pública de la
+Bernardo Ilustre Municipalidad de
+San Bernardo, ante
+situaciones de seguridad
+y/o emergencias
+ciudadana, que ocurran en
+la comuna. El personal
+de dicha unidad recibirá
+la llamada y efectuará
+las siguientes acciones:
+Coordinación con
+Carabineros, Bomberos y/o
+Ambulancias, según
+requerimiento; acudir con
+los vehículos de la
+Dirección de Seguridad
+Pública al lugar de los
+hechos, para prestar
+atención a las víctimas
+y coordinaciones
+necesarias, cierre de
+calles o perímetro
+del lugar donde
+se produjeron los hechos
+y el apoyo y contención
+telefónica de la persona
+que está siendo
+afectada por un delito o
+accidente.
+1524 Fono La recepción de llamadas
+Emergencia por parte la Dirección de
+Quinta Seguridad Pública de la
+Normal Ilustre Municipalidad de
+Quinta Normal, ante
+situaciones de seguridad
+y/o emergencias
+ciudadana, que ocurran en
+la comuna. El personal
+de dicha unidad recibirá
+la llamada y efectuará
+las siguientes acciones:
+Coordinación con
+Carabineros, Bomberos y/o
+Ambulancias, según
+requerimiento; acudir con
+los vehículos de la
+Dirección de Seguridad
+Pública al lugar de los
+hechos, para prestar
+atención a las víctimas
+y coordinaciones
+necesarias, cierre de
+calle o perímetro
+del lugar donde
+se produjeron los
+hechos y el apoyo
+y contención telefónica
+de la persona que
+está siendo afectada
+por un delito o
+accidente.
