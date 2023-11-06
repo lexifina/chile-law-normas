@@ -1,6 +1,6 @@
 # Resolución 1544 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 617 EXENTA (V. Y U.), DE 2022, LLAMADO NACIONAL EN CONDICIONES ESPECIALES DEL AÑO 2022 PARA PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DESTINADOS A PROYECTOS DE OBRAS DE INNOVACIÓN DE EFICIENCIA ENERGÉTICA, DE ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS TANTO EN SU LÍNEA GENERAL COMO EN EL MARCO DE LOS PLANES DE DESCONTAMINACIÓN ATMOSFÉRICA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS EN SU PRIMER PROCESO DE POSTULACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1184547&idVersion=2023-05-31>
-- Date: 2023-05-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de mayo de 2023 (2023-05-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1184547&idVersion=2023-11-06>
+- Date: 2023-11-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de noviembre de 2023 (2023-11-06))
 - Text layer: html
 - Units: full text (no article headings found)
