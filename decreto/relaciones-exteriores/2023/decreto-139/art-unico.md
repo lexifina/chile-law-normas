@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Austria relativo al Ejercicio de Actividades Remuneradas por parte de Familiares de Agentes de Misiones Oficiales de cada Estado en el Otro Estado, suscrito en Viena, el 10 de marzo de 2022; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
