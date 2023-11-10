@@ -1,4 +1,4 @@
-PROHIBE LA IMPORTACION, FABRICACION, VENTA, DISTRIBUCION Y APLICACION DE PLAGUICIDAS DE USO AGRICOLA QUE CONTENGAN HEXACLOROBENCENO
+PROHIBE LA IMPORTACION, FABRICACION, VENTA, DISTRIBUCION Y APLICACION DE PLAGUICIDAS DE USO AGRICOLA DE SUSTANCIA ACTIVA HEXACLOROBENCENO
 Núm. 90 exenta.- Santiago, 15 de enero de 2002.- Vistos: El decreto ley Nº3.557 de 1980 sobre Protección Agrícola, la ley Nº18.755 de 1989 modificada por la ley Nº19.283 de 1994, y lo informado en la publicación UNEP Chemicals Newsletter Vol. 5, Nº1, May. 2001 "Conference of Plenipotentiaries for the Adoption and Signing of the Stockholm Convention on Persistent Organic Pollutants", y
 Considerando:
 1. Que la Convención de Estocolmo promueve la acción internacional para proteger la salud humana y el medio ambiente a través de medidas para reducir y/o eliminar las liberaciones de Contaminantes Orgánicos Persistentes (COPs).
