@@ -23,7 +23,7 @@ A.11.- Indicación de si el producto es inflamable, corrosivo o explosivo.
 A.12.- Leyenda de Advertencia (en mayúscula):
 "LEA ATENTAMENTE LA ETIQUETA (Y EL FOLLETO ADJUNTO)
 ANTES DE USAR EL PRODUCTO".
-B.- Area de Recomendaciones de Uso.
+B.- Área de Instrucciones de Uso.
 B.1.- Breve descripción de las características y forma de acción del producto.
 B.2.- Instrucciones de uso.
 B.2.1.- Nombre común de las plagas, enfermedades o malezas que pueden controlarse o efectos que se pueden obtener con la aplicación.
@@ -34,6 +34,7 @@ B.2.5.- Método adecuado de preparar las dispersiones o diluciones.
 B.2.6.- Incompatibilidades y fitotoxicidad.
 B.2.7.- Tiempo que debe mediar entre la aplicación y la cosecha, uso o consumo (período de carencia) para cada interrelación cultivo/producto, y entre la aplicación y la reentrada al cultivo tratado (tiempo de reingreso).
 B.2.8.- Otras informaciones que se consideren necesarias.
+- Se deberá incluir información relevante, como manejo y consideraciones para prevenir resistencia, alguna recomendación particular respecto al equipo de aplicación u otra información indicada por el Servicio. - Para plaguicidas que quedan exentos de Límites Máximos de Residuos de plaguicidas (LMR) en conformidad a la Norma CODEX CXG 97-2002, podrán incorporar la siguiente frase: "Este plaguicida está exento de límites máximos de residuos (LMR).
 C.- Area de Precauciones y Advertencias.
 C.1.- Grupo químico a que pertenece el plaguicida.
 C.2.- Precauciones para evitar daños a las personas que lo aplican o manipulan y a terceros, como equipos de protección personal (EPP) a utilizar durante la preparación de la dispersión y su aplicación, y cuando corresponda, observaciones específicas en el caso de aplicación aérea.
