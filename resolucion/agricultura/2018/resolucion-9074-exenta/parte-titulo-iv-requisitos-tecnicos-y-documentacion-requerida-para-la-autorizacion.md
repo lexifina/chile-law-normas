@@ -4,8 +4,14 @@ REQUISITOS TÉCNICOS Y DOCUMENTACIÓN REQUERIDA PARA LA AUTORIZACIÓN
 10.1 Identidad del microorganismo y de sus productos metabólicos activos.
 10.1.1. Productor
 10.1.1.1. Nombre
-10.1.1.2 Dirección
-Estos antecedentes deben venir respaldados por el certificado de inscripción o de exportación, donde se produce el microorganismo, emitido por la autoridad competente del país de origen, o en su defecto, el certificado de manufactura emitido por quien lo produce.
+10.1.1.2 Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se produce la sustancia natural,
+ii) Indicación explícita que en dicha planta se produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 10.1.2 Nombre y descripción de la especie y caracterización de la cepa.
 10.1.2.1 Taxonomía: la identificación deberá realizarse al menor nivel taxonómico en que se produzcan diferencias en el accionar del microorganismo o sus productos metabólicos, clarificando nombre de la especie; nombre científico; clasificación taxonómica (reino, filo, clase, orden, familia, género, especie (incluyendo autoridad científica), subespecie, cepa, serotipo, patovar según corresponda al microorganismo) y las siguientes especificaciones del microorganismo:
 a. es nativo, a nivel de especie.
@@ -113,8 +119,14 @@ Informar sobre la toxicidad, infecciosidad y patogenicidad para:
 11.1 Descripción general.
 11.1.1 Productor del producto formulado.
 11.1.1.1 Nombre (y RUT si es nacional).
-11.1.1.2 Dirección.
-Deberá respaldarse con el certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen, o en su defecto certificado de manufactura de quien lo formula.
+11.1.1.2 Dirección de la planta.
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícita que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 11.1.2 Nombre comercial.
 11.1.3 Código experimental, si corresponde.
 11.1.4 Otros nombres.
