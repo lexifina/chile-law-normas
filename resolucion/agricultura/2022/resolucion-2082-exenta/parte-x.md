@@ -35,9 +35,10 @@ TÍTULO II. REQUERIMIENTOS PREVIOS
 5. Condiciones de la documentación.
 La solicitud de autorización y los documentos que la acompañen podrán presentarse en forma presencial en original impreso, debidamente foliados en la medida que no esté disponible y operativa la presentación en forma digital, mediante la plataforma informática o sistema en línea que el Servicio definida para estos efectos. Sin perjuicio de lo anterior, los certificados deben presentarse en originales impresos y debidamente legalizados de acuerdo a la normativa vigente del país emisor.
 Toda la documentación que se adjunte como antecedente para la autorización de un semioquímico, debe estar escrita en idioma español, inglés o portugués, en este último caso acompañado de su traducción al español. Con todo, es responsabilidad del solicitante la veracidad de los antecedentes que proporcione.
-En el caso que los siguientes tipos de documento se emitan en el extranjero, deberán cumplir con las formalidades establecidas en la legislación vigente del país emisor para que tengan validez en Chile:
-a. Documentos: Certificados de Composición cualicuantitativo; Certificados de Inscripción, Inscripción y Libre Venta o Exportación legalizados o apostillados por las autoridades competentes.
-b. Documentos emitidos por el productor o fabricante, o un tercero por contrato en el extranjero: Certificado de Fabricación/Formulación/Producción de la sustancia activa, Certificados de Producto Libre de OGM emitido de la sustancia activa, Certificados de Confirmación de Compatibilidad para Uso en Agricultura Orgánica.
+En el caso de haberse emitido en el extranjero los siguientes documentos deberán cumplir con las formalidades establecidas en la legislación vigente para que tengan validez en el país:
+a. Documentos emitidos por las autoridades competentes: Certificados que demuestren la dirección del productor o fabricante y que en dicha planta se produce la sustancia natural o se produce o fabrica el producto formulado.
+b. Documentos emitidos por el productor o fabricante, o un tercero por contrato en el extranjero: Certificados de Composición cualicuantitativo, Certificado de Fabricación/Formulación/Producción de la sustancia natural o producto formulado, Certificados de Producto Libre de organismos genéticamente modificados (OGM) de la emitido por el productor de la sustancia natural o producto formulado, Certificados de Confirmación de Compatibilidad para Uso en Agricultura Orgánica.
+c. Documentos emitidos por la Cámara de Comercio del país de origen: Certificados que demuestren la dirección del productor o fabricante y que en dicha planta se produce la sustancia natural o se produce o fabrica el producto formulado.
 En el caso de los certificados de composición cualicuantitativo sean emitidos en Chile, estos deberán ser autorizados ante notario.
 6. Estudios realizados para el respaldo del expediente.
 Para los estudios de eficacia realizados en el país para respaldar los usos del semioquímico, el solicitante de la autorización de este semioquímico deberá previamente haber finalizado los ensayos de verificación de eficacia, los cuales deben ser preliminarmente autorizados por el Servicio de conformidad con lo dispuesto en la resolución de este Servicio que establece normas para las muestras de plaguicidas para experimentación. Dichos ensayos deberán realizarse a través de protocolos específicos para la evaluación de la eficacia agronómica validados por resolución del Servicio. Mientras el SAG no cuente con lineamientos específicos, se podrán utilizar como referencias los protocolos de la EPPO (Organización Europea y Mediterránea de Protección Vegetal) para feromonas u otros específicos para semioquímicos.
@@ -70,8 +71,14 @@ TÍTULO IV. REQUISITOS TÉCNICOS Y DOCUMENTACIÓN REQUERIDA POR ESQUEMA DE IDENT
 10.1 Identidad de la sustancia activa
 10.1.1 Productor o Fabricante de la sustancia activa
 10.1.1.1 Nombre
-10.1.1.2 Dirección
-Estos antecedentes deben venir respaldados por el certificado de inscripción o de exportación, donde se produce o fabrica la sustancia activa grado técnico o donde se produce el aleloquímico, emitido por la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+10.1.1.2 Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se produce la sustancia natural,
+ii) Indicación explícita que en dicha planta se produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 10.1.2. Nombre común:
 10.1.2.1. Aceptado por ISO.
 10.1.2.2. Propuesto por ISO.
@@ -183,8 +190,14 @@ Sin perjuicio de lo anterior, el Servicio podrá solicitar información compleme
 11.1. Descripción general.
 11.1.1. Productor o Fabricante del producto formulado
 a. Nombre (y RUT si es nacional)
-b. Dirección
-Deberá respaldarse con el certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+b. Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícita que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 11.1.2. Productor o Fabricante de la(s) sustancia(s) activa(s)
 a. Nombre (y RUT si es nacional)
 b. Dirección
@@ -319,8 +332,14 @@ Los requisitos se refieren a feromonas de artrópodos aplicadas para el control 
 12.1. Identidad de la sustancia activa
 12.1.1. Productor o Fabricante de la sustancia activa
 12.1.1.1. Nombre
-12.1.1.2. Dirección
-Estos antecedentes deben venir respaldados por el certificado de inscripción o de exportación, donde se produce o fabrica la sustancia activa grado técnico o donde se produce la feromona, emitido por la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+12.1.1.2. Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se produce la sustancia natural,
+ii) Indicación explícita que en dicha planta se produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 12.1.2. Nombre común:
 12.1.2.1. Aceptado por ISO.
 12.1.2.2. Propuesto por ISO.
@@ -371,7 +390,7 @@ c. Olor (p y t).
 a. Velocidad de hidrólisis (p).
 b. Degradación fotoquímica (p).
 c. Constante de disociación en medio neutro y, cuando es ionizable, en medios ácidos y alcalinos en rango de pH 4 a 10 (p).
-12.2.11. Inflamabilidad (t), para l�quidos inflamables o combustibles, y para sólidos gases o sustancias que desprendan gases inflamables.
+12.2.11. Inflamabilidad (t), para líquidos inflamables o combustibles, y para sólidos gases o sustancias que desprendan gases inflamables.
 12.2.12. Corrosividad (t)
 12.2.13. pH (t).
 12.2.14. Viscosidad (t) (para sustancias líquidas).
@@ -431,8 +450,14 @@ Se deberán presentar los siguientes antecedentes:
 13.1. Descripción general.
 13.1.1. Productor o Fabricante del producto formulado
 a. Nombre (y RUT si es nacional)
-b. Dirección
-Deberá respaldarse con el certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+b. Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícita que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 13.1.2. Productos o Fabricante de la(s) sustancia(s) activa(s)
 a. Nombre (y RUT si es nacional)
 b. Dirección
@@ -556,8 +581,14 @@ Se deberán presentar los siguientes antecedentes:
 14.1. Identidad de la sustancia activa
 14.1.1. Productor o Fabricante de la sustancia activa
 14.1.1.1. Nombre
-14.1.1.2. Dirección
-Estos antecedentes deben venir respaldados por el certificado de inscripción o de exportación, donde se produce o fabrica la sustancia activa grado técnico o donde se produce la feromona, emitido por la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+14.1.1.2. Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se produce la sustancia natural,
+ii) Indicación explícita que en dicha planta se produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 14.1.2. Nombre común:
 14.1.2.1. Aceptado por ISO.
 14.1.2.2. Propuesto por ISO.
@@ -638,8 +669,14 @@ Los requisitos especifican si se refieren a feromonas sexuales de lepidópteros 
 15.1. Descripción general.
 15.1.1. Productor o Fabricante del producto formulado
 a. Nombre (y RUT si es nacional)
-b. Dirección
-Deberá respaldarse con el certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen. En el caso de no poder cumplir con lo anterior, excepcionalmente, y previa evaluación de parte del Servicio, se podrá presentar el certificado de manufactura emitido por quien lo produce.
+b. Dirección de la planta
+Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícita que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 15.1.2. Productor o Fabricante de la(s) sustancia(s) activa(s)
 a. Nombre (y RUT si es nacional)
 b. Dirección
