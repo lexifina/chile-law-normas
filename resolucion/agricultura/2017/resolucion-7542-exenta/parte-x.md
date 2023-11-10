@@ -32,16 +32,23 @@ En caso que la documentación señalada se encuentre en poder del Subdepartament
 7.2. Copia de la publicación del extracto en el Diario Oficial.
 8. Antecedentes técnicos.
 Los antecedentes que se solicitan en el presente numeral, deben proporcionarse de acuerdo a las características inherentes del plaguicida motivo de evaluación. No obstante, la no presentación de cualquier información establecida en este numeral, deberá estar acompañada de una justificación técnica.
-En el caso que los siguientes tipos de documento se emitan en el extranjero, deberán cumplir con las formalidades establecidas en la legislación vigente para que tengan validez en el país:
-. Documentos emitidos por las autoridades competentes: Certificado de Inscripción, Certificado de Inscripción y Libre Venta, Certificado de Exportación.
-. Documentos emitidos por el fabricante de la sustancia activa, o un tercero por contrato en el extranjero: Certificado de Composición cualicuantitativo, Certificado de Fabricación.
+En el caso de haberse emitido en el extranjero los siguientes documentos deberán cumplir con las formalidades establecidas en la legislación vigente para que tengan validez en el país:
+a. Documentos emitidos por las autoridades competentes: Certificados que demuestren la dirección del fabricante o productor y que en dicha planta se fabrica la sustancia activa grado técnico, se produce la sustancia natural o se produce o fabrica el producto formulado.
+b. Documentos emitidos por el productor o fabricante, o un tercero por contrato en el extranjero: Certificados de Composición cualicuantitativo, Certificado de Fabricación/Formulación/Producción de la sustancia activa grado técnico, sustancia natural o producto formulado.
+c. Documentos emitidos por la Cámara de Comercio del país de origen: Certificados que demuestren la dirección del fabricante o productor y que en dicha planta se fabrica la sustancia activa grado técnico, se produce la sustancia natural o se produce o fabrica el producto formulado.
 En el caso de los certificados de composición cuali-cuantitativo emitidos en el país, estos deberán ser autorizados ante notario.
 8.1. De la sustancia activa grado técnico.
 a) Si la solicitud corresponde a un plaguicida de la categoría descrita en la letra a) del numeral 3 de la presente resolución, se deberán presentar los siguientes documentos:
 i. Declaración ante notario en que se indique que la sustancia activa grado técnico a utilizar es idéntica a la de un plaguicida que ya cuenta con autorización del Servicio. Esta declaración deberá ser suscrita por el representante legal de la empresa titular del plaguicida autorizado y en el caso que corresponda a una persona distinta al solicitante, la declaración deberá indicar además, su voluntad de facultar al tercero para utilizar los datos de la sustancia activa grado técnico.
 ii. Copia simple del certificado de composición cuali-cuantitativa emitido por el fabricante, que demuestre que corresponde a la misma sustancia activa grado técnico.
 b) Si la solicitud corresponde a un plaguicida de la categoría descrita en la letra b) del numeral 3 de la presente resolución, se deberán presentar los siguientes antecedentes:
-i. Origen: nombre, dirección y país del fabricante de la sustancia activa grado técnico. Esta información deberá respaldarse con el certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen, o en su defecto, certificado de quien lo fabrica.
+i. Origen: nombre, dirección de la planta y país del fabricante de la sustancia activa grado técnico. Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente
+i) Indicar la dirección de la planta donde se fabrica la sustancia activa grado técnico o se produce la sustancia natural,
+ii) Indicación explícitamente que en dicha planta se fabrica la sustancia activa grado técnico o se produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 ii. Nombre común, aceptado o propuesto por ISO, o cualquier otro nombre común o sinónimo (si tiene).
 iii. Nombre químico (aceptado o propuesto por UIQPA).
 iv. Fórmula empírica, fórmula estructural (incluyendo estereoquímica de isómeros activos si corresponde) y masa molecular.
@@ -62,7 +69,13 @@ La información sobre grado de pureza, isómeros, impurezas y subproductos, y ad
 La información relativa de los literales xiii y xiv podrá respaldarse con Hoja de Datos de Seguridad emitida por el fabricante de la sustancia activa grado técnico en la medida que este documento contenga la información requerida, o bien, una declaración en original de éste.
 8.2 Del producto formulado.
 El solicitante deberá presentar la siguiente información:
-i. Nombre y dirección del fabricante del producto formulado.
+i. Nombre, dirección de la planta del fabricante del producto formulado. Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o se produce el producto formulado,
+ii) Indicación explícitamente que en dicha planta se fabrica o se produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 ii. Nombre comercial propuesto para el producto formulado.
 iii. Clase de uso.
 iv. Tipo de formulación del plaguicida.
@@ -96,5 +109,5 @@ TÍTULO VII. OTRAS DISPOSICIONES
 20. Los plaguicidas autorizados por el Servicio solo para exportación deberán incluir un rótulo en sus envases o una nota en las unidades de embalaje, que señale en forma indeleble y destacada la leyenda "PLAGUICIDA SOLO PARA EXPORTACIÓN, NO AUTORIZADO PARA SU COMERCIALIZACIÓN Y USO EN CHILE", y el número CAS de la(s) sustancia(s) activa(s) grado técnico.
 21. El titular de la autorización del plaguicida solo para exportación deberá informar al Servicio, en los meses de enero y julio de cada año, los volúmenes exportados semestralmente de cada plaguicida, indicando, a lo menos, el nombre del producto formulado, número de autorización SAG, clave o código del lote, cantidad del producto exportado y país de destino.
 22. Las infracciones a esta resolución se sancionarán de acuerdo a lo dispuesto en el decreto ley Nº 3.557, y en la forma prevista en la Ley Nº 18.755.
-23. Derógase la resolución Nº 7.341, de 2012 , que establece requisitos para autorizar la fabricación de plaguicidas formulados solo para exportación, con excepción del numeral 1.8, el cual se mantendrá vigente hasta el plazo de 90 días corridos desde la publicación en el Diario Oficial. Transcurrido el plazo antes indicado se entenderá completamente derogada la resolución Nº 7.341 de 2012.
+23. Derógase la resolución Nº 7.341, de 2012, que establece requisitos para autorizar la fabricación de plaguicidas formulados solo para exportación, con excepción del numeral 1.8, el cual se mantendrá vigente hasta el plazo de 90 días corridos desde la publicación en el Diario Oficial. Transcurrido el plazo antes indicado se entenderá completamente derogada la resolución Nº 7.341 de 2012.
 24. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial, con excepción de lo establecido en los numerales 20 y 21, cuyas disposiciones comenzarán a regir a contar de 90 días corridos desde la publicación de la presente resolución.
