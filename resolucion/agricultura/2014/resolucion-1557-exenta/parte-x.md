@@ -17,17 +17,20 @@ k. Lote de fabricación: La cantidad definida de un material producida en una so
 l. Patrón de referencia o patrón: Aquella sustancia activa grado técnico que luego de su evaluación, determinación y autorización respectiva, se establece como la referencia vigente para la autorización de un plaguicida por equivalencia.
 m. Plaguicida: Compuesto químico, orgánico o inorgánico, o sustancia natural que se utilice para combatir malezas, enfermedades o plagas potencialmente capaces de causar perjuicios en organismos u objetos. Se considerará como tal, el producto formulado y las sustancias activas con las que se formulan, con aptitudes insecticidas, reguladores de crecimiento de insectos, agentes sofocantes, acaricidas, nematicidas, molusquicidas, rodenticidas, lagomorficidas, fumigantes, fungicidas, bactericidas, desinfectantes, viricidas, microbicidas, preservantes de madera, alguicidas, herbicidas, defoliantes, desecantes, fitorreguladores, coadyuvantes, antitranspirantes, atrayentes, feromonas, aleloquímicos, repelentes, recubrimientos protectores de cultivos, inductores de resistencia y otros que se empleen en las actividades agrícolas y forestales y en otros ámbitos en los que este Servicio tenga competencia.
 n. Plaguicida Natural: Son los plaguicidas basados en sustancias naturales pudiendo utilizarse por sí solos o en una formulación. Dentro de ellos podemos encontrar:
-i. Plaguicidas biológicos, basados en agentes de control de biológico (microorganismos y macroorganismos) nativos o exóticos, y extractos de fermentación microbiológica;
-ii. Plaguicidas naturales químicos, basados en extractos de origen vegetal, animal o mineral;
+i. Plaguicidas biológicos, basados en agentes de control biológico (microorganismos y macroorganismos) nativos o exóticos, y basados en microorganismos acompañados de sus toxinas y metabolitos con acción plaguicida;
+ii. Plaguicidas naturales químicos, basados en extractos de origen vegetal, animal, mineral y extractos de fermentación microbiológica por sí solos;
 iii. Plaguicidas semioquímicos, basados en feromonas que actúan entre miembros de una especie, y en aleloquímicos tales como cairomonas, alomonas, sinomonas y antimonas, que actúan entre miembros de diferentes especies, que pueden actuar como atrayentes o repelentes, las que pueden ser de origen natural o en algunos casos sintetizadas.
-n. bis. Producción: Fabricación de sustancias activas de un plaguicida natural.
-ñ. Productor: Fabricante de sustancias activas de un plaguicida natural.
+n bis. Producción: Fabricación de sustancias naturales o de productos formulados, cuando se trate de plaguicidas naturales
+ñ. Productor: Fabricante de sustancias naturales o de productos formulados, cuando se trate de plaguicidas naturales
 o. Resumen Ejecutivo: Informe impreso o en formato digital con una síntesis de la información requerida en los Antecedentes del Titular, los Requisitos Técnicos para la Evaluación de Plaguicidas y en los Documentos solicitados en esta norma, correspondiente al plaguicida objeto de la solicitud de autorización.
 p. Sustancia Activa: Componente que confiere la acción biológica esperada a un plaguicida, o modifica el efecto de otro plaguicida.
 q. Sustancia Activa Equivalente: Aquella que luego de la evaluación efectuada por el Servicio, cumple con las especificaciones de la Sustancia Activa Patrón.
 r. Sustancia Activa Grado Técnico: Sustancia activa tal cual se obtiene de la síntesis industrial; se compone del ingrediente activo, subproductos relacionados e impurezas, pudiendo contener pequeñas cantidades de aditivos.
 s. Sustancia Activa Nueva: Aquella entidad química nueva que cumple con las condiciones sobre Ley de Propiedad Industrial y goza de los beneficios que ésta indica.
-t. ELIMINADO.
+t. Sustancia natural: Son las sustancias activas que pueden corresponder a:
+i. extractos naturales de origen vegetal, animal, mineral o extractos de fermentación microbiológica por sí solos;
+ii. aleloquímicos (cairomonas, alomonas, sinomonas o antimonas), o feromonas (tales como feromonas de artrópodos o feromonas de lepidópteros), los que pueden ser de origen natural o en algunos casos sintetizados; o
+iii. agentes de control biológico (microorganismos y macroorganismos) nativos o exóticos, o microorganismos acompañados de sus toxinas y metabolitos con acción plaguicida.
 Para los efectos de esta Resolución se utilizarán los siguientes acrónimos:
 3. De la autorización y sus tipos
 Sólo se podrá fabricar, importar, exportar, distribuir, vender, tener o aplicar, plaguicidas de uso en agricultura autorizados por el Servicio. La autorización no constituye propiedad del plaguicida ni de la sustancia activa que contiene.
@@ -57,7 +60,10 @@ La información que se solicita, por esta Resolución y según el caso, debe pro
 Toda la documentación que se adjunte como antecedente para la autorización de un plaguicida, debe estar escrita en idioma español, inglés o portugués, en este último caso acompañado de su traducción al español. Con todo, es responsabilidad del solicitante la veracidad de los antecedentes que proporcione.
 El Resumen ejecutivo debe estar en idioma español.
 Los documentos que se acompañen a la solicitud de autorización, deberán presentarse en original impreso, debidamente foliado y una copia digital.
-En el caso de haberse emitido en el extranjero, los siguientes documentos deberán cumplir con las formalidades establecidas en la legislación vigente para que tengan validez en el país: Certificados de Composición cualicuantitativo; Certificados de Inscripción, Inscripción y Libre Venta o Exportación emitidos por autoridades competentes; Certificado de Fabricación/Formulación/Producción emitido por el fabricante de sustancia activa/fabricante de producto formulado/productor, o un tercero por contrato en el extranjero; Certificados de Producto Libre de OGM emitido por el fabricante de sustancia activa/fabricante de producto formulado/productor en el extranjero; y Certificados de Confirmación de Compatibilidad para Uso en Agricultura Orgánica emitidos por organismos competentes .
+En el caso de haberse emitido en el extranjero los siguientes documentos deberán cumplir con las formalidades establecidas en la legislación vigente para que tengan validez en el país:
+a. Documentos emitidos por las autoridades competentes: Certificados que demuestren la dirección del fabricante o productor y que en dicha planta se fabrica la sustancia activa grado técnico, se produce la sustancia natural o se produce o fabrica el producto formulado.
+b. Documentos emitidos por el productor o fabricante, o un tercero por contrato en el extranjero: Certificados de Composición cualicuantitativo, Certificado de Fabricación/Formulación/Producción de la sustancia activa grado técnico, sustancia natural o producto formulado, Certificados de Producto Libre de organismos genéticamente modificados (OGM) de la emitido por el productor de la sustancia natural o producto formulado, Certificados de Confirmación de Compatibilidad para Uso en Agricultura Orgánica.
+c. Documentos emitidos por la Cámara de Comercio del país de origen: Certificados que demuestren la dirección del fabricante o el productor y que en dicha planta se fabrica la sustancia activa grado técnico, se produce la sustancia natural o se produce o fabrica el producto formulado.
 En el caso de los Certificados de Composición cualicuantitativo emitidos en el país, estos deberán ser autorizados ante notario.
 Todo documento, declaración, justificación técnica o informe complementario a los antecedentes presentados al momento de presentar solicitud de registro, deberá estar respaldado con firma autorizada por el solicitante del profesional del área correspondiente o facultado por el solicitante para ese fin.
 4.3. Estudios realizados para el respaldo del expediente.
@@ -113,8 +119,13 @@ Se deberán presentar los siguientes antecedentes:
 8.1. Identidad de la Sustancia Activa
 8.1.1. Fabricante de la sustancia activa
 8.1.1.1. Nombre.
-8.1.1.2. Dirección.
-Estos antecedentes deben venir respaldados por el Certificado de inscripción o de exportación, donde se fabrica la sustancia activa grado técnico, o se produce el extracto natural, microorganismo o macroorganismo, emitido por la autoridad competente del país de origen, o en su defecto, por quien lo fabrica o produce .
+8.1.1.2. Dirección de la planta. Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) indicar la dirección de la planta donde se fabrica la sustancia activa grado técnico o se produce la sustancia natural,
+ii) indicación explícitamente que en dicha planta se fabrica la sustancia activa grado técnico o se produce la sustancia natural en cuestión, y
+iii) este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 8.1.2. Nombre común:
 8.1.2.1. Aceptado por ISO.
 8.1.2.2. Propuesto, por ISO.
@@ -344,8 +355,13 @@ Se deberán presentar los siguientes antecedentes:
 9.1. Descripción general.
 9.1.1. Fabricante del producto formulado.
 a. Nombre (y RUT si es nacional).
-b. Dirección.
-Deberá respaldarse con el Certificado de inscripción y libre venta, o de exportación de la autoridad competente del país de origen del producto, o en su defecto certificado de quien lo formula.
+b. Dirección de la planta. Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícitamente que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 9.1.2. Fabricante de la(s) sustancia(s) activa(s).
 a. Nombre (y RUT si es nacional).
 b. Dirección.
@@ -565,8 +581,13 @@ PÁRRAFO SUPRIMIDO
 La información de los puntos 14.1.1.j-k-l-m, deberá venir respaldada con certificado de composición cualicuantitativo, emitido por el fabricante de la sustancia activa, y por el perfil analítico de lotes.
 a. Fabricante de la sustancia activa.
 a.1. Nombre.
-a.2. Dirección.
-Estos antecedentes deben venir respaldado por el Certificado de inscripción o de exportación, donde se fabrica la sustancia activa grado técnico, emitido por la autoridad competente del país de origen o en su defecto por quien lo fabrica.
+a.2. Dirección de la planta. Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica la sustancia activa grado técnico,
+ii) Indicación explícitamente que en dicha planta se fabrica la sustancia activa grado técnico en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 b. Nombre común.
 b.1. Aceptado por ISO, o
 b.2. Propuesto, por ISO.
@@ -918,13 +939,25 @@ Será aplicable sólo a plaguicidas autorizados por identidad. Se procederá a u
 27.3.1. Modificación o inclusión de nuevo origen para la sustancia activa grado técnico.
 El solicitante deberá presentar los siguientes documentos:
 i) Certificado de composición cualicuantitativo de la sustancia activa grado técnico del nuevo origen de ésta, emitido por el fabricante de ésta.
-ii) Certificado de inscripción o de exportación donde se fabrica la sustancia activa grado técnico del nuevo origen, emitido por la autoridad competente o en su defecto por quien lo fabrica en el nuevo origen.
+ii) Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica la sustancia activa grado técnico o se produce la sustancia natural,
+ii) Indicación explícita que en dicha planta se fabrica la sustancia activa grado técnico o produce la sustancia natural en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 iii) Actualización del Resumen ejecutivo en sus numerales correspondientes, en cuanto al certificado de composición de la sustancia activa grado técnico.
 iv) Otra información que el Servicio requiera de acuerdo al caso en estudio.
 27.3.2. Modificación o inclusión de nuevo origen para el producto formulado.
 El solicitante deberá presentar los siguientes documentos:
 i) Certificado de composición cualicuantitativo del nuevo origen del producto formulado emitido por el fabricante de este.
-ii) Certificado de inscripción y libre venta, o de exportación de la autoridad competente del nuevo origen del producto, o en su defecto certificado de quien lo formula en el nuevo origen.
+ii) Se establece la siguiente secuencia de criterios priorizados, en donde el documento a presentar debe contener, al menos, lo siguiente:
+i) Indicar la dirección de la planta donde se fabrica o produce el producto formulado,
+ii) Indicación explícita que en dicha planta se fabrica o produce el producto formulado en cuestión, y
+iii) Este documento deberá presentarse con la apostilla del país de dicha planta. La prioridad es la siguiente:
+1º Certificado emitido por la Autoridad Competente del país de origen,
+2º Certificado emitido por la Cámara de Comercio del país de origen,
+3º Certificado emitido por el fabricante. Cuando se presente un documento prioridad 2 o 3, se deberá justificar debidamente la no presentación del documento de mayor prioridad.
 iii) Actualización del Resumen ejecutivo en sus numerales correspondientes, en cuanto al certificado de composición del producto formulado.
 iv) Dos ejemplares de la etiqueta con las modificaciones propuestas.
 v) Otra información que el Servicio requiera de acuerdo al caso en estudio.
@@ -959,11 +992,11 @@ iv) Resumen ejecutivo debidamente actualizado.
 27.5.3. Modificación o inclusión de un nuevo destino.
 Se procederá a una modificación de destino o inclusión de un nuevo destino, cuando se demuestre que la sustancia activa grado técnico o el producto formulado se encuentre registrado o en proceso de autorización en el país de destino.
 27.5.3.1. Modificación o inclusión de nuevo destino para la sustancia activa grado técnico. El solicitante deberá presentar los siguientes documentos:
-i) Certificado de inscripción de la sustancia activa grado técnico del nuevo destino, emitido por la autoridad competente, o un documento en que conste que se encuentra en proceso de autorización.
+i) Certificado emitido por la autoridad competente del país del nuevo destino, en el cual se demuestre que esa sustancia activa grado técnico o sustancia natural está autorizada en ese país con la apostilla correspondiente, o un documento en que conste que se encuentra en proceso de autorización.
 ii) Actualización del Resumen Ejecutivo en sus numerales correspondientes, en cuanto al certificado de composición de la sustancia activa grado técnico.
 27.5.3.2. Modificación o inclusión de nuevo destino para el producto formulado.
 El solicitante deberá presentar los siguientes documentos:
-i) Certificado de inscripción y libre venta, de la autoridad competente del nuevo destino del producto, o un documento en que conste que se encuentra en proceso de autorización en el nuevo destino.
+i) Certificado emitido por la autoridad competente del país del nuevo destino, en el cual se demuestre que ese producto formulado está autorizado en ese país con la apostilla correspondiente, o un documento en que conste que se encuentra en proceso de autorización.
 ii) Actualización del Resumen Ejecutivo en sus numerales correspondientes, en cuanto al certificado de composición del producto formulado.
 28. Tratamiento de la información no divulgada.
 A la información entregada por el interesado le será además aplicable, en lo que corresponda, la Ley de Propiedad Industrial u otra normativa complementaria, en cuanto a la protección de la información no divulgada.
@@ -988,7 +1021,7 @@ Las claves estarán formadas por números o por combinaciones de letras y númer
 31.2. Cada fabricante de sustancia activa, productor, importador, fabricante de producto formulado y distribuidor, será responsable, según lo determine el Servicio, de la recuperación oportuna y expedita de un lote en cualquier parte de la cadena de comercialización o producción, cuando los plaguicidas no correspondan con lo autorizado, o se encuentren vencidos, suspendidos, prohibidos o cancelados, adulterados, falsificados o alterados.
 31.3. Previo al retiro de un plaguicida del mercado, el responsable deberá comunicar al Servicio indicando el motivo y disposición final de éste.
 32. La presente Resolución entrará en vigencia 12 meses después de la publicación en el Diario Oficial.
-33. Derógase la Resolución Exenta del Servicio Nº 3 .670 de 1999, que establece normas para la evaluación y autorización de plaguicidas.
+33. Derógase la Resolución Exenta del Servicio Nº 3.670 de 1999, que establece normas para la evaluación y autorización de plaguicidas.
 TITULO VIII. DISPOSICIONES TRANSITORIAS
 34. Los plaguicidas en proceso de evaluación al momento de la entrada en vigencia de esta Resolución, continuarán siendo evaluados de acuerdo a la normativa vigente a la fecha de la presentación de la solicitud de la autorización.
 35. Los titulares de las autorizaciones de los plaguicidas autorizados bajo la resolución Nº 3.670, de 1999, de este Servicio, podrán renovar dichas autorizaciones conforme a los plazos y el proceso contemplados en el numeral 25 de la presente resolución.
