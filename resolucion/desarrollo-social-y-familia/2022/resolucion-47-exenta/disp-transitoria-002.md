@@ -1,1 +1,0 @@
-Artículo segundo transitorio: Durante los primeros seis meses de vigencia de esta resolución, las menciones que la misma realice al Sistema de Pensiones Solidarias, se entenderán referidas, además, a la pensión no contributiva que reemplace al Aporte Previsional Solidario de Vejez y a la Pensión Básica Solidaria de Vejez.
