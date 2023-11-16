@@ -1,1 +1,0 @@
-Tercero: Establécese que la presente resolución entrará en vigencia a partir del 1º de febrero de 2022, y derógase, a contar de la referida entrada en vigencia, la resolución exenta Nº 68, de 2018 , de la Subsecretaría de Evaluación Social.
