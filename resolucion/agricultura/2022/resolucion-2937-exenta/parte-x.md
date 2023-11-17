@@ -25,7 +25,7 @@ Tabla 1. Número de inspecciones.
 Se realizará inspecciones adicionales en el caso de verificación de eliminación de plantas voluntarias, rechazo parcial, u otros que el Servicio estime conveniente, las cuales serán de costo del Productor.
 8. Exigencias al productor.
 El productor deberá cumplir con las siguientes exigencias previo a las inspecciones:
-a) Identificar cada uno de los potreros del semillero mediante un letrero fácilmente visible y localizable, en el que deberá consignar al menos el número de solicitud de certificación, superficie, denominación de cada uno de los potreros y aplicaciones de plaguicidas.
+a) Informar al SAG, a través del Sistema Informático de Semillas, la fecha del estado de inicio de floración, el cual corresponde al 5% de plantas del parental femenino o receptor de polen con sedas visibles con al menos 24 horas de anticipación.
 b) Informar al SAG, a través del Sistema Informático de Semillas, la fecha del estado fenológico de prefloración de la hembra, en 2 a 3 hojas envolviendo completamente la panoja y antes de la aparición de la seda, con al menos 48 horas de anticipación.
 c) Informar durante el período de las inspecciones, a través del Sistema Informático de Semillas, las aplicaciones de plaguicidas indicando ingrediente activo, fecha, hora, nombre producto comercial y el tiempo de reingreso, con al menos 24 horas de anticipación. Con excepción del ingrediente activo, toda la información anteriormente señalada deberá consignarse en el letrero o cartel de los potreros del semillero. Lo anterior es sin perjuicio de las exigencias establecidas por la aplicación terrestre y aérea de plaguicidas.
 Asimismo, el incumplimiento de estas obligaciones podrá ser motivo de rechazo del semillero, si a causa de ello no fuera posible realizar oportunamente las inspecciones establecidas en esta norma.
@@ -69,5 +69,5 @@ Los requisitos que deben cumplir los lotes de semilla certificada son los siguie
 Tabla 4. Requisitos para de la semilla certificada.
 La presente resolución no excluye lo establecido en la resolución Nº 7.688 de 2013, que establece lista de malezas no cuarentenarias reglamentadas para el comercio de semillas.
 Una vez cumplido con el proceso, el SAG otorgará un Certificado Final que acredite la certificación de la semilla.
-13. Deróguese la resolución 6.312 de 2012 , que Establece Norma Específica de Certificación de Semillas de Maíz y Modifica resolución 2.091 de 1994.
+13. Deróguese la resolución 6.312 de 2012, que Establece Norma Específica de Certificación de Semillas de Maíz y Modifica resolución 2.091 de 1994.
 14. La presente resolución entra en vigencia con su publicación en el Diario Oficial.
