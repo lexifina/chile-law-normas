@@ -1,0 +1,4 @@
+LEY NÚM. 21.622
+ESTABLECE REQUISITOS PARA ASIMILAR LAS ENTIDADES QUE PRESTAN SERVICIOS CULTURALES A LAS SOCIEDADES DE PROFESIONALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
