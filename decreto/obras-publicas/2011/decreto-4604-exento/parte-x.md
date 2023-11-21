@@ -1,4 +1,0 @@
-1. Autorízase la circulación en los días sábado en la tarde, domingo y festivos, en conformidad a lo señalado en el decreto ley Nº 799, de 1974, y sus modificaciones, al vehículo que a continuación se indica:
-.
-2.- Exímese al tenor de lo señalado en los Considerando, al vehículo individualizado anteriormente, de la obligación de llevar pintado el disco estatal distintivo, a que se refiere el artículo Nº 3, del decreto ley Nº 799, que indica que estarán exceptuados de la obligación de llevar pintado el disco que señala la calidad de estatal, mediante decreto fundado del Ministerio que corresponda a la entidad u organismo al cual estén asignados dichos vehículos, el que deberá ser firmado, además, por el Ministro del Interior.
-3.- Comuníquese el presente decreto al Departamento de Administración de la Dirección General de Obras Públicas, a la Unidad de Servicios Generales de la CCOP, al Sr. Francisco Larenas - abogado DGOP.
