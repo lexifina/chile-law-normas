@@ -1399,3 +1399,31 @@ de la persona que
 está siendo afectada
 por un delito o
 accidente.
+1526 Fono La recepción de llamadas
+Emergencia por parte del Área de
+Arica Emergencias y Seguridad
+Pública de la Ilustre
+Municipalidad de Arica,
+ante situaciones de
+seguridad y emergencia
+ciudadana, que ocurran
+en la comuna. El personal
+de dicha unidad recibirá
+la llamada y efectuará
+la coordinación con
+Carabineros, Policía de
+Investigaciones,
+Bomberos, Ambulancias,
+etc. según requerimiento.
+Asimismo, se dispone de
+una Oficina de Seguridad
+que permitirá prevenir
+el delito y ser un ente
+activo en la defensa
+y el apoyo a las víctimas
+de delitos violentos
+que residen en la comuna
+con la finalidad de
+salvaguardar la vida y
+los bienes de las
+personas.
