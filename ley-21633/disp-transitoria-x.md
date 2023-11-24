@@ -1,0 +1,3 @@
+Artículo transitorio.- No podrá ser detenida conforme al artículo 134 del Código Procesal Penal la persona que estuviere imputada por alguno de los delitos descritos en los artículos 457 , 457 bis , 458 y 458 bis del Código Penal si se encontrare ocupando un inmueble que forme parte de un campamento incluido en el Catastro Nacional de Campamentos elaborado por el Ministerio de Vivienda y Urbanismo vigente al 1 de marzo de 2024.
+Entre la fecha de publicación de la presente ley y el 1 de marzo de 2024 regirá el Catastro Nacional de Campamentos vigente, para los efectos de lo dispuesto en el inciso anterior.
+Tampoco procederá lo dispuesto en el artículo 189 del Código Procesal Penal respecto de las personas referidas en el presente artículo.".
