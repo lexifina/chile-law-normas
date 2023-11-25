@@ -1,3 +1,0 @@
-Por resolución exenta N° 3.224, de 10 de diciembre de 2021, de esta Subsecretaría, declárese vacante los cargos previstos, en calidad de titulares y suplentes, para representar al sector pesquero artesanal, correspondientes a las provincias de Tierra del Fuego y de la Antártica Chilena.
-Para efectos de proceder a la nominación de los cargos individualizados en el artículo anterior, declárese abierto un periodo extraordinario de nominación de un mes, contado desde la publicación, en el Diario Oficial, de la presente resolución.
-El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
