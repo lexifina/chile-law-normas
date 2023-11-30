@@ -3,6 +3,7 @@ Artículo segundo: El Consejo será presidido por el Subsecretario del Interior,
 - Ministerio de Defensa Nacional;
 - Ministerio de Hacienda;
 - Ministerio de Justicia y Derechos Humanos;
+- Ministerio de Relaciones Exteriores;
 - Carabineros de Chile;
 - Policía de Investigaciones de Chile;
 - Gendarmería de Chile;
