@@ -1,1 +1,0 @@
-Artículo segundo: En lo no expresamente modificado por el presente acto administrativo manténgase plenamente vigente lo dispuesto en el decreto exento Nº 107, de 2020, del Ministerio de Economía, Fomento y Turismo.
