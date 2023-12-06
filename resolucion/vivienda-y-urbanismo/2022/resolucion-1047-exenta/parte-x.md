@@ -84,4 +84,4 @@ Las funciones a desarrollar son:
 . Desarrollar y administrar la plataforma, canales de información, consultas y denuncias de inobservancias éticas.
 . Apoyar procesos vinculados al Sistema de Integridad en las Seremi de V. y U.
 . Asesorar y evaluar avances de los Sistemas de Integridad en los Serviu y PMS.
-4. Nómbrase a la Contralora Interna Ministerial, doña Alejandra Fuentes Burotto, Jefa de la División Jurídica de este Ministerio, como Coordinadora del Sistema de Integridad de la Subsecretaría de Vivienda y Urbanismo y del Comité del mismo nombre.
+4. Nómbrase a la Contralora Interna Ministerial, doña Carmen Gloria Barrera Miranda, abogada, Contralora Interna Ministerial, como Coordinadora del Sistema de Integridad de la Subsecretaría de Vivienda y Urbanismo y del Comité del mismo nombre.
