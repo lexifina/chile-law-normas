@@ -1,0 +1,1 @@
+Artículo 33º Transitorio: Durante el año 2023 y para participar en el 33º Proceso de Selección de Proyectos, la recepción de postulaciones municipales en la Secretaría Regional Ministerial de Vivienda y Urbanismo Metropolitana tendrá como fecha de cierre el día martes 5 de diciembre, de la presente anualidad.
