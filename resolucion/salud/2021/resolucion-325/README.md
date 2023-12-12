@@ -1,6 +1,6 @@
 # Resolución 325 de 2021, Ministerio de Salud: APRUEBA ARSENAL FARMACOLÓGICO DE PRIMER NIVEL DE ATENCIÓN QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1161941&idVersion=2021-06-24>
-- Date: 2021-06-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de junio de 2021 (2021-06-24); publicada en el Diario Oficial el 24 de junio de 2021, promulgada el 11 de mayo de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1161941&idVersion=2023-12-12>
+- Date: 2023-12-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de diciembre de 2023 (2023-12-12))
 - Text layer: html
 - Units: full text (no article headings found)
