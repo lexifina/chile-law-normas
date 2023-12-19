@@ -1427,3 +1427,17 @@ con la finalidad de
 salvaguardar la vida y
 los bienes de las
 personas.
+1525 Fono La recepción de llamadas de
+Emergencia emergencia por parte del
+Instituto Centro de Contacto del
+Nacional de Instituto Nacional de
+Estadísticas Estadísticas, para el
+(INE) proceso de Censo de
+Población y Vivienda
+2024, con la finalidad
+de atender requerimientos
+que presente la ciudadanía,
+como la verificación de
+identidad de Censistas
+que participarán del
+proceso y consultas varias.
