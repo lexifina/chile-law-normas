@@ -1,1 +1,1 @@
-Artículo 200.- La comercialización sólo podrá ser efectuada a mayores de 18 años y en locales comerciales legalmente inscritos. La Autoridad Fiscalizadora comprobará la seguridad y capacidad del lugar donde quedarán almacenados estos productos, quedando prohibida su venta en la vía pública o en otro lugar no autorizado.
+Artículo 200.- La comercialización solo podrá ser efectuada a mayores de edad y en locales comerciales legalmente inscritos.

@@ -2,8 +2,8 @@ Artículo 61. Importación de Elementos Sometidos a Control
 a) Particulares para propio consumo.
 1.- Solicitud del interesado, cuyo formulario será entregado por la Dirección General y Autoridades Fiscalizadoras.
 2.- Fotocopia de factura proforma con timbre de la empresa o del particular.
-3.- Certificado de Antecedentes para Fines
-Especiales. Para el caso de extranjeros que no cuenten con este tipo de certificado, deberán presentar un documento otorgado por la Embajada o Consulado correspondiente, en el cual certifique su honorabilidad.
+3.- Certificado de Antecedentes para Fines Especiales. Para el caso de extranjeros que no cuenten con este tipo de certificado, deberán presentar un documento otorgado por la Embajada o Consulado correspondiente, en el cual certifique su honorabilidad.
+4.- Ser mayor de edad y contar con la nacionalidad chilena o residencia definitiva, lo que deberá acreditarse adjuntando copia del correspondiente documento.
 Para el caso de las armas, la Dirección General deberá verificar que el interesado cuenta con cupo para inscribir las armas que desea importar.
 b) Comerciantes
 Toda empresa que desee importar elementos sometidos a control deberá estar inscrita en el registro nacional como importador, comerciante o consumidor habitual en el rubro y no podrá sobrepasar los cupos permitidos de almacenamiento, los requisitos son los siguientes:

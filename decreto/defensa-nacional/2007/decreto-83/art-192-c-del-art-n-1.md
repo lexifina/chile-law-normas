@@ -1,0 +1,1 @@
+Artículo 192 C.- Si un coleccionista mantiene almacenadas sus municiones en más de un lugar, deberá tener una inscripción para cada uno de ellos, cumpliendo con las medidas de seguridad dispuestas y cantidades autorizadas para cada persona.
