@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República del Perú en el Área de la Coproducción Audiovisual, suscrito en Santiago, el 27 de noviembre de 2018; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
