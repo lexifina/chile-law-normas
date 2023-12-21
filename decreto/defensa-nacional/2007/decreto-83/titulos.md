@@ -15,14 +15,14 @@ CAPITULO III De los Permisos para Comercio Exterior
 V. TITULO QUINTO DE LAS ARMAS, MUNICIONES Y ELEMENTOS SIMILARES
 CAPITULO I De la definición de las Armas de Fuego de acuerdo con su funcionamiento
 CAPITULO II De la clasificación de las Armas y Municiones en relación con su Uso, Posesión o Tenencia
-CAPITULO III De la Inscripción, Actualización, Posesión, Tenencia y Extravío de Armas de Fuego.
+CAPITULO III De la Inscripción, Actualización, Transferencia, Posesión, Tenencia, Comodato y Extravío de Armas de fuego, fogueo y basadas en pulsaciones eléctricas.
 De la Actualización de Datos en la Inscripción de Armas
 De las Transferencias de Armas de Fuego
 De la tenencia, adquisición e Inscripción de más de dos armas
 De las Armas de Fuego entregadas en Comodato
 CAPITULO IV De las Instalaciones para Almacenamiento de Armas y Municiones
 CAPÍTULO V De la entrega de información ante consultas Judiciales y Policiales
-CAPÍTULO VI De las especies Incautadas y Decomisadas
+CAPÍTULO VI De los Elementos Sometidos a Control Incautados, Retenidos o Decomisados
 CAPITULO VII De los permisos para portar y transportar armas de fuego
 Porte de Arma de Defensa Personal
 @
@@ -34,9 +34,11 @@ CAPÍTULO X De la Adquisición y Tenencia de Sistemas Especiales de Puntería
 CAPÍTULO XI De las Máquinas Recargadoras de Cartuchos de Caza y Proyectil único
 CAPÍTULO XII De los Coleccionistas
 CAPÍTULO XIII De los Deportistas Calificados
-CAPÍTULO XIV De los Elementos de Defensa Personal o Autoprotección
-Elementos Lacrimógenos
-Bastones Eléctricos o Electroshock
+CAPÍTULO XIV De las Armas Basadas en Pulsaciones Eléctricas y de Autoprotección
+A. De las Armas de Pulsaciones eléctricas
+B. De los Elementos Lacrimógenos
+C. Bastones Eléctricos o Electroshock
+CAPÍTULO XV Del Plan Anual de Fiscalizaciones de Armas de Fuego y Municiones
 VI. TITULO SEXTO DE LOS EXPLOSIVOS, PRODUCTOS QUIMICOS, Y ARTIFICIOS PIROTECNICOS
 De la Definición de Explosivo
 CAPITULO I De los Consumidores de Explosivos

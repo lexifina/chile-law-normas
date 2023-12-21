@@ -1,6 +1,6 @@
 Artículo 15.- A las Autoridades Fiscalizadoras locales les corresponde:
 a) Inscribir las armas de fuego a nombre de las personas naturales y jurídicas, de acuerdo a los requisitos establecidos en el artículo N° 76° del presente Reglamento.
-b) Otorgar los permisos para porte de armas, de acuerdo a los requisitos y modalidades establecidos en el Capítulo VII del presente Reglamento.
+b) Otorgar los permisos para porte de armas, de acuerdo a los requisitos y modalidades establecidos en el Capítulo VII del Título Quinto, del presente Reglamento.
 c) Autorizar el transporte de armas de los cazadores y deportistas.
 d) Autorizar la renovación de las Inscripciones de las instalaciones destinadas a fabricar, reparar, probar y almacenar armas, explosivos, artificios pirotécnicos, y elementos sometidos a control, como también a los comerciantes, importadores, exportadores y consumidores habituales de dichos elementos, informando a la Dirección General.
 e) Autorizar la transferencia, compra e inscripción de las Máquinas Recargadoras de proyectil único y múltiple conforme a requisitos establecidos en este Reglamento.

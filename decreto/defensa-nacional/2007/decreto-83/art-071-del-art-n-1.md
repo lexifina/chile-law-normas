@@ -39,3 +39,14 @@ g) De Colección
 Cualquier tipo de arma permitida, nueva o usada, apta o no para el disparo, que por su estética, diseño, lugar y año de fabricación, interés histórico, características especiales, línea secuencial de fabricación, mecanismos especiales u otros calificados por sus dueños como tales.
 h) De Control de la Fauna Dañina
 Escopetas de carga única o repetición de cualquier calibre.
+i) De fogueo:
+i. Adiestramiento canino profesional.
+ii. Control de fauna dañina.
+iii. Espectáculos públicos.
+iv. Filmaciones cinematográficas y artes escénicas.
+v. Recreaciones históricas.
+vi. Actividades deportivas.
+vii. Pruebas acústicas.
+viii. Disuasión (para las personas que tengan este tipo de armas en su poder).
+ix. Otras debidamente calificadas por la DGMN mediante resolución fundada.
+En el caso de las réplicas o maquetas, que se caracterizan por ser copias de armas no aptas para el disparo, dicha condición deberá ser acreditada mediante un informe técnico del BPCH.

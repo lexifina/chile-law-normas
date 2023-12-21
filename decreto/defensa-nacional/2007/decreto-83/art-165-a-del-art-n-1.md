@@ -1,0 +1,1 @@
+Artículo 165 A.- Los poseedores o tenedores de armas de fogueo que necesiten trasladarlas, ya sea por cambio de domicilio, reparaciones, certificación del banco de pruebas, vacaciones, etc., deberán solicitar una Guía de Libre Tránsito en cualquier A.F. del país.
