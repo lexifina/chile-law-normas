@@ -1,0 +1,1 @@
+Artículo 323 A.- La DGMN será el único organismo autorizado para disponer, respecto de los usuarios de la Ley de Control de Armas, medidas administrativas que podrán tener aplicación en todo el territorio nacional.

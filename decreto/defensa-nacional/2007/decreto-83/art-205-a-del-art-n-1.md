@@ -1,0 +1,1 @@
+Artículo 205 A.- Las instalaciones para el almacenamiento de electroshock y elementos lacrimógenos deberán cumplir con los requisitos establecidos en el artículo 112 letras a, b, c, d, e, f, y otras medidas o ingenios que el usuario pueda implementar a futuro para mayor seguridad del recinto.
