@@ -1,0 +1,1 @@
+Artículo 80 A.- Las inscripciones de más de dos armas de fuego para defensa personal, a nombre de personas naturales, realizadas hasta el año 1979, mantendrán su vigencia y podrán ser transferidas a personas naturales o jurídicas que cumplan con los requisitos actuales.

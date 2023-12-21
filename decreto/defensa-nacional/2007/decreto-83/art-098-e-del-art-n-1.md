@@ -1,0 +1,1 @@
+Artículo 98 E.- Deberá disponer de un polígono de tiro para efectuar la fase práctica del curso especializado. El polígono deberá estar inscrito y contar con certificación vigente en los términos de este reglamento.
