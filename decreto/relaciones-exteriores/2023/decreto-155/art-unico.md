@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Corea en materia de Cooperación en Defensa, suscrito en Seúl, el 29 de abril de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
