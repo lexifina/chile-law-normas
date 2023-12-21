@@ -1,10 +1,10 @@
 Artículo 10.- A la Dirección General de Movilización Nacional, le corresponde cumplir las siguientes funciones:
 a) Proponer al Presidente de la República a través del Ministro de Defensa Nacional, la reinscripción de las armas poseídas por particulares y la prohibición de su comercio y tránsito, cuando así lo aconsejaren las circunstancias.
 b) Proponer al Ministro de Defensa Nacional:
-1) El personal técnico de las Fuerzas Armadas y Carabineros de Chile, que integrará la Comisión de Material de Guerra, a que se refiere el artículo 23°, inciso quinto de la Ley.
+1) Proponer, en conjunto con el General Director de Carabineros y Director General de la Policía de Investigaciones de Chile, a los Ministerios de Defensa Nacional y del Interior y Seguridad Pública, el decreto supremo que designa al personal técnico de las FF.AA. y Fuerzas de Orden y Seguridad Pública, que integrarán la Comisión de Material de Guerra a que se refiere el inciso séptimo del artículo 23 de la Ley N° 17.798, sobre Control de Armas, y sus disposiciones.
 2) Las Comandancias de Guarnición de las FF.AA., las Autoridades de Carabineros de Chile de mayor jerarquía y otras Autoridades Militares o de Carabineros de Chile, que ejercerán las funciones de Autoridades Fiscalizadoras, con sus correspondientes áreas jurisdiccionales, como asimismo sus modificaciones, cuando sea necesario.
 3) Los proyectos que sean necesarios para modificar la Ley de Control de Armas y su Reglamento Complementario.
-4) El Decreto Supremo que fije la tasa de derechos semestral por actuaciones relacionadas con la ley.
+4) El decreto supremo semestral que fija las tasas de derechos por actuaciones relacionadas con la ley y de las actuaciones del Banco de Pruebas de Chile.
 5) Solicitar la asesoría técnica de personal u organismos dependientes de las instituciones de las Fuerzas Armadas, para supervisar en las fábricas de material de uso bélico autorizadas, el proceso de fabricación, producción y los inventarios.
 c) Actuar como Autoridad Central de Coordinación en las materias de su competencia, ya sea por sí o por intermedio de las Autoridades Fiscalizadoras designadas por el Ministro de Defensa Nacional.
 d) Presentar, directamente o a través de las Autoridades Fiscalizadoras, las denuncias correspondientes a los Tribunales respectivos y actuar administrativamente en los casos de transgresión y faltas a la Ley o de este Reglamento.
@@ -31,6 +31,7 @@ r) Actuar directamente respecto de todas aquellas inscripciones, autorizaciones 
 s) Llevar los siguientes Registros Nacionales, conforme a las actuaciones realizadas por todas las Autoridades Fiscalizadoras y Dirección General:
 1) Armas de fuego de propiedad particular.
 2) Personas sobre quienes se ha dictado auto de apertura de juicio oral, conforme a los antecedentes entregados por los Jueces de Garantía.
+Personas sujetas a medidas cautelares personales que impida la tenencia, posesión o porte de armas de fuego, municiones o cartuchos, de conformidad con lo dispuesto en el artículo 155 del Código Procesal Penal o el N° 6 del artículo 92 de la ley N° 19.968, que crea los Tribunales de Familia.
 3) Armas extraviadas o robadas.
 4) Armas en custodia y decomiso.
 5) Armas entregadas en forma voluntaria por particulares o personas jurídicas.
@@ -52,6 +53,8 @@ s) Llevar los siguientes Registros Nacionales, conforme a las actuaciones realiz
 21) Registro de medidas administrativas aplicadas a los usuarios de esta Ley.
 22) Otros registros nacionales que estime necesario la Dirección General.
 t) De acuerdo a lo estipulado en el artículo 26 inciso cuarto de la ley, remitir directamente a las Direcciones de Finanzas respectivas, el 50% de los fondos recaudados por las actuaciones realizadas en las Autoridades Fiscalizadoras de la Ley de 'Control de Armas y Elementos Similares', los que serán reinvertidos por las Autoridades Fiscalizadoras única y exclusivamente en bienes y servicios de consumo e inversión real, necesarios para el cumplimiento integral de las funciones que la Ley les encomienda.
+En el caso de las FF.AA., lo anterior se materializará a través de los correspondientes organismos de finanzas de cada institución y, en el caso de Carabineros de Chile, a través de la Zona de Seguridad Privada, Control de Armas y Explosivos, para lo cual deberá verificarse la apertura de una Cuenta Única Fiscal.
+Los fondos deberán ser destinados, única y exclusivamente para la adquisición de bienes y servicios necesarios para el cumplimiento integral de las funciones que la ley les encomienda.
 La Dirección General deberá considerar en su programa de fiscalización anual, el control de esta norma reglamentaria o solicitándolo, si fuere el caso, a las Instituciones respectivas.
 u) Atención de público para las siguientes actuaciones:
 1) Autorizaciones de Compra.
@@ -60,4 +63,5 @@ u) Atención de público para las siguientes actuaciones:
 4) Guía de libre tránsito de casas comerciales.
 5) Actualización de datos en la inscripción de las armas.
 6) Permisos de transporte de armas para caza y deporte.
+u bis) Para efectos de determinar la procedencia de las solicitudes de exportación de material de uso bélico que se le presenten, convocará a la Comisión Asesora del Ministerio de Defensa Nacional en los casos que corresponda, para que esta efectúe una proposición al Ministro o Ministra de Defensa, quien resolverá la solicitud.
 v) Las demás funciones que establezca la normativa vigente sobre la materia.
