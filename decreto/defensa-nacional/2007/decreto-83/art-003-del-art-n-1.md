@@ -1,5 +1,5 @@
 Artículo 3.- Quedan sometidos a este control:
-a) Las armas de fuego, incluyendo sus partes, repuestos, piezas, dispositivos, implementos o accesorios que puedan ser acoplados a la misma, destinados a su funcionamiento o efectividad en el disparo, y todo artefacto, ingenio o dispositivo que permita lanzar municiones, objetos explosivos, balas, balines, perdigones y otros proyectiles, aprovechando la fuerza de la expansión de los gases de la pólvora, o cualquier compuesto químico, sea cual fuere su calibre, tipo, tamaño, forma o empleo a que se destinen.
+a) Las armas de fuego, sea cual fuere su calibre, incluyendo sus partes, dispositivos y piezas. Se entenderá por arma de fuego toda aquella que tenga cañón y dispare, que esté concebida para disparar o que pueda adaptarse o transformarse para disparar municiones o cartuchos, aprovechando la fuerza de la expansión de los gases de la pólvora, o cualquier compuesto químico. Las armas de fuego se clasifican, conforme a su uso, en armas de defensa personal, de seguridad privada y protección, deportivas, de caza menor o mayor, de control de fauna dañina, de caza submarina, de uso industrial, de colección, ornato o adorno, de museo, de muestra, de señales, y veterinario.
 b) Los elementos lacrimógenos o de efecto fisiológico, entendiéndose por tales, todo artefacto, ingenio o dispositivo destinado a emitir, producir o lanzar gases, humo o niebla, llamas, descargas eléctricas o sustancias químicas, sean ellas deletéreas o dañinas, denominados normalmente como artificios.
 c) Todo ingenio o proyectil arrojadizo, cargado o sin cargar, provisto de una espoleta o dispositivo para producir el encendido o que contenga sustancias explosivas, químicas, incendiarias, fumígenas, lacrimógenas, vomitivas, paralizantes y otras similares.
 d) Los cartuchos o municiones usados en armas o dispositivos y sus partes componentes. Para este efecto se considerarán partes componentes sujetas a control los fulminantes, la pólvora o cualquier compuesto químico empleado para la proyección de estos proyectiles.
@@ -8,15 +8,19 @@ f) Los artificios y elementos auxiliares de la tronadura o explosión, tales com
 g) Las fábricas, plantas, camiones fábricas, industrias o talleres, cuyas finalidades sean fabricar armas, explosivos o productos químicos sometidos a control y acondicionar o reparar material de uso bélico, armas o sus repuestos esenciales, proyectiles, misiles o cohetes, bombas, cartuchos y elementos lacrimógenos o de efecto fisiológico o cualquier otro ingenio o proyectil arrojadizo.
 h) Los artificios pirotécnicos y otros artefactos de similar naturaleza, incluyendo sus partes y piezas.
 i) Instalaciones utilizadas o destinadas al uso de almacenes, polvorines, canchas, túneles y campos de pruebas o dispositivos de armas, explosivos, artificios pirotécnicos y otros elementos sometidos a control, sean construcciones definitivas, transitorias o móviles, estén ubicadas en la superficie o sean subterráneas, enterradas o móviles.
-j) Instalaciones de Prueba y Polígonos de tiro respecto de las armas, municiones y permisos otorgados en conformidad a la Ley.
+j) Polígonos de Tiro de Federaciones y Clubes para prácticas de sus socios respecto de los permisos otorgados en conformidad a la ley, en relación con las armas, municiones almacenamiento y transporte.
+Polígonos de Tiro de Federaciones, Clubes o personas naturales o jurídicas que cumplan la función de capacitar de forma teórica y práctica y certificar, respecto de los conocimientos, manejo y cuidado de quienes soliciten inscripción de armas de fuego.
 k) Las máquinas recargadoras de munición cualquiera que sea su tipo.
-l) Los repuestos, partes, piezas y accesorios de los elementos sujetos a control.
+l) Los dispositivos, repuestos, partes, piezas y accesorios de los elementos sujetos a control.
+m) Las armas de fogueo y sus municiones.
+n) Las armas basadas en pulsaciones eléctricas tales como bastones eléctricos o de electroshock y otras similares.
 1) Partes sometidas a control:
 Son aquellos conjuntos en los que puede ser separado o subdividido físicamente el elemento completo, sea éste arma, medio de combate, objeto explosivo, munición o artefacto.
 2) Piezas sometidas a control:
 Son elementos componentes importantes de las partes, ya sea por su finalidad, tecnología de fabricación, su peligrosidad o sus efectos; y que no sean de uso común en el mecanismo de otros elementos diversos.
 3) Accesorios y dispositivos sometidos a control:
-Son elementos complementarios y auxiliares, no componentes del elemento completo, tales como tornillos, tuercas, muelles, percutores, cantoneras y otros, que posibilitan la activación o funcionamiento del elemento.
+Accesorios sometidos a control: Son elementos complementarios y auxiliares, no componentes del elemento completo, tales como tornillos, tuercas, muelles, percutores, cantoneras y otros, que posibilitan la activación o funcionamiento del elemento.
+Dispositivos sometidos a control: Son mecanismos y artificios dispuestos para producir una acción prevista de mejorar los efectos o hacer más eficientes las armas, explosivos o elementos similares.
 Para este efecto, no se considerarán elementos controlados todos aquellos que a juicio de la Dirección General sean prescindibles en el funcionamiento de un arma, previo informe del Banco de Pruebas de Chile.
 4) Partes o accesorios de explosivos o sustancias:
 Se considerará también sometido a control el recubrimiento exterior, cartucho o contenedor, que forma parte de un producto compuesto de uno o más explosivos o sustancias y elementos químicos sometidos a control de la Ley.

@@ -1,0 +1,1 @@
+Artículo 98 A.- Las entidades inscritas, deberán enviar por medios electrónicos y en forma trimestral en los meses de enero, abril, julio y octubre a la A.F. competente una relación actualizada de sus socios.
