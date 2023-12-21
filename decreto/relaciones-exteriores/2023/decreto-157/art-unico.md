@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Artículo 8 del Estatuto de Roma de la Corte Penal Internacional, adoptadas por la Asamblea de Estados Partes del Estatuto de Roma de la Corte Penal Internacional, el 14 de diciembre de 2017; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
