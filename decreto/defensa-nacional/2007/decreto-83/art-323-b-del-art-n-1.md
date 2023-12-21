@@ -1,0 +1,1 @@
+Artículo 323 B.- Ante algún pronunciamiento de la Contraloría General de la República sobre alguno de los aspectos regulados por la ley o el presente Reglamento, corresponderá a la DGMN coordinar la aplicación estricta de lo que disponga el órgano contralor.

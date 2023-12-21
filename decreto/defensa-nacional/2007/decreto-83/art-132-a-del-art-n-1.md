@@ -1,0 +1,1 @@
+Artículo 132 A.- Sin perjuicio de las sanciones penales dispuestas en la ley para los incumplimientos de la obligación de reserva mencionada, la infracción a ésta acarreará para el infractor las sanciones administrativas correspondientes.
