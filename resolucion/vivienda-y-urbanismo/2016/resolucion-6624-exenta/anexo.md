@@ -375,7 +375,7 @@ a) Calicatas:
 . La correcta dosificación del hormigón, así como la faena de vibrado, debe considerar la docilidad necesaria de acuerdo al tipo de elementos que se deban hormigonar.
 2.5.3. Enfierradura
 . Las cuantías deben quedar indicadas por el calculista en la memoria de cálculo, justificando detalladamente las hipótesis de diseño, las que deberán ser evaluadas y aprobadas por Serviu.
-. En el caso de edificios de más de 5 niveles, se debe aplicar las indicaciones de carácter constructivo establecidas en el DS 60 Minvu. En caso de 5 o menos niveles, se debe aplicar los siguien tes detalles:
+. En el caso de edificios de más de 5 niveles, se debe aplicar las indicaciones de carácter constructivo establecidas en el DS 60 Minvu. En caso de 5 o menos niveles, se debe aplicar los siguientes detall es:
 .
 2.6. MUROS Y ELEMENTOS ESTRUCTURALES CON ENTRAMADOS VERTICALES DE MADERA O ACERO
 2.6.1. Madera
@@ -870,7 +870,7 @@ f. Riego
 . El pavimento de las circulaciones debe ser estable, liso, antideslizante (tanto seco como húmedo) y sin resaltes.
 . Las juntas entre pavimentos deben ser máximo de 1,5 cm de ancho.
 . Los pavimentos pueden ser de hormigón, asfalto, baldosas, bloques de hormigón, pastelones de hormigón lisos o texturados y ejecutados según el Código de Normas y Especificaciones Técnicas de Obras de Pavimentación.
-6.3. AGUA POTABLE LOTEO
+6.3. AGUA POTABLE LOTEOS Y CONDOMINIOS
 6.3.1. General
 . Para zonas dentro de áreas concesionadas o con factibilidad de extensión de redes, no se aceptan soluciones particulares de agua.
 . Para el caso de edificación colectiva acogida a ley de copropiedad, se deben colocar remarcadores individuales, considerando además los destinados para consumo de áreas comunes.
@@ -879,6 +879,7 @@ a) Las escotillas pasa hombres no deben comunicar el estanque de agua con la sal
 b) La incorporación de un sistema de alarma para rebalse, de acuerdo a necesidad del proyecto, evaluada por Serviu.
 c) Las motobombas deben quedar protegidas de las vibraciones mediante uniones elásticas, las cuales deben instalarse en las tuberías de aspiración e impulsión.
 d) Las llaves de paso (de corte) de las bombas deben instalarse de tal forma que permitan el retiro de las bombas sin cortar el suministro de agua potable a la edificación, como asimismo para el reemplazo de piezas (válvula de retención, uniones desmontables, uniones elásticas, etc.).
+e) Todos los elementos que conforman el sistema de bombas a utilizar, deberán contar con servicio técnico autorizado por la marca en el país.
 . Sólo se acepta grifería metálica.
 . La red debe ser enterrada o embutida en todos sus tramos, nunca a la vista.
 . Previo al inicio de obras, se debe entregar a Serviu el informe de la concesionaria donde conste que el proyecto fue ingresado, incluyendo la red de incendios y no tiene observaciones pendientes.
