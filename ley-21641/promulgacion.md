@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 21 de diciembre de 2023.- GABRIEL BORIC FONT, Presidente de la República.- Mario Marcel Cullell, Ministro de Hacienda.- Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Luis Cordero Vega, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Heidi Berner Herrera, Subsecretaria de Hacienda.
