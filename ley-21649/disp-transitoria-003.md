@@ -1,0 +1,1 @@
+Artículo tercero.- Dentro de los seis meses siguientes a la publicación de la presente ley, deberá procederse a la modificación del reglamento del Código de Minería y de todos los demás reglamentos o normas administrativas que fueren necesarias atendido lo dispuesto en el artículo 10 de la ley N° 21.420 , que reduce o elimina exenciones tributarias que indica.".
