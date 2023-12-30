@@ -1,6 +1,0 @@
-AUTORIZA CIRCULACIÓN EN DÍAS QUE INDICA Y EXCEPTÚA DE USO DISTINTIVO ESTATAL A VEHÍCULO DEL CONSEJO DE DEFENSA DEL ESTADO
-Núm. 182 exento.- Santiago, 12 de febrero de 2008.- Vistos: El decreto ley Nº 799, de 1974; el decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 22 de enero de 2001; la resolución Nº 520, de 15 de noviembre de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55, de la Contraloría General de la República; los oficios Ord. Nºs 446 y 533, de 28 de enero y 1 de febrero de 2008, respectivamente; el oficio Circ. Nº 26, de 15 de abril de 2003, de los Ministros de Hacienda y de Interior; el Of. Ord. Nº A 0779, de 5 de diciembre de 2001, del Ministro del Interior, y
-Considerando:
-Que el Consejo de Defensa del Estado, en razón de la naturaleza y oportunidad de diversas actividades que deben realizarse fuera de la jornada ordinaria de trabajo, requiere contar con la posibilidad de que los vehículos de su dotación puedan circular los días sábado en la tarde, domingo y festivos.
-Además, el vehículo a que se refiere el presente decreto será utilizado también por la Presidencia del Consejo de Defensa del Estado, estimándose, por razones de seguridad, que se le exima de llevar pintado el disco distintivo estatal,
-Decreto:
