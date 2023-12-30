@@ -113,8 +113,8 @@ d) Participar en la gestión del proceso de riesgos.
 5. DEPARTAMENTO ADMINISTRACIÓN Y FINANZAS, cuya jefatura tendrá delegada la firma de las siguientes actuaciones:
 a) Oficios y documentos dirigidos a los servicios públicos en las materias delegadas, salvo al Ministerio de Hacienda, al Ministerio de Salud y a la Contraloría General de la República y suscribir las certificaciones de responsabilidad patrimonial respecto de los funcionarios que manejen o administren fondos o bienes del Instituto.
 b) Oficios y comunicaciones dirigidos a las personas naturales o jurídicas que han contratado con el Instituto. No obstante, se excluyen aquellos oficios o comunicaciones que impliquen el término de los servicios, liberación de obligaciones o disminución de garantías.
-c) Resolver las solicitudes de devoluciones de arancel, cuando estas sean de montos iguales e inferiores a los $500.000.- (quinientos mil pesos), así como también aquellas que se funden en diferencias entre el arancel y el monto efectivamente pagado por el usuario, con independencia del monto.
-d) En el ámbito de compras públicas, firmar los oficios que deban ser enviados a Contraloría General de la República para solicitar el retiro de bases de licitaciones públicas que hayan sido enviadas a dicho ente de control para el trámite de toma de razón.
+c) Eliminado.
+d) Eliminado.
 5.1 El Departamento Administración y Finanzas estará integrado por las siguientes Unidades y Subdepartamentos:
 5.2 UNIDAD DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS (SALPRI):
 a) Identificar y evaluar los riesgos inherentes del ejercicio de las funciones que ejecutan los funcionarios del Instituto de Salud Pública, promoviendo la prevención y autocuidado de los funcionarios al interior de la institución.
@@ -149,65 +149,70 @@ a) Recibir, almacenar y distribuir los productos adquiridos.
 b) Realizar el seguimiento de las recepciones de las órdenes de compra relativas a la adquisición de bienes.
 5.6 SUBDEPARTAMENTO GESTIÓN Y DESARROLLO DE PERSONAS, cuya jefatura tendrá delegadas la firma de las siguientes actuaciones:
 a) Declaración de vacancia de cargos por fallecimiento y el término de contrato por fallecimiento, informando de ello a la Dirección.
-b) Certificados relativos a:
-i. La calidad de funcionario y antigüedad en la institución.
-ii. Participación en cursos de capacitación interna.
-iii. Participación en cursos impartidos por la institución a usuarios externos.
-iv. Prácticas laborales.
-c) Autorización, concesión o reconocimiento, en su caso, de los derechos y beneficios que siguen:
-i. Licencias por enfermedad y reposos maternales, paternales y permiso post natal parental.
-ii. Reconocimiento, prórroga y término de asignaciones familiares y prenatal.
-iii. Asignaciones de movilización y pérdida de caja.
-iv. Asignación de antigüedad.
-d) Resoluciones sobre:
-i. Feriado legal, su anticipo o postergación dentro del año respectivo o su acumulación al año siguiente.
-ii. Permisos con goce de remuneraciones hasta por 6 días hábiles en cada año calendario.
-iii. Permisos por los días hábiles insertos entre dos feriados, o un feriado y un día sábado o domingo, según el caso, en tanto se recuperen con otra jornada y horas de trabajo.
-iv. Horarios especiales.
-v. Comisiones de servicio dentro del territorio nacional, previa instrucción por escrito de la Dirección.
-vi. Horas extraordinarias, sean estas remuneradas o con tiempo compensatorio, previa autorización por escrito del Director.
-e) Contrataciones ad honorem de alumnos en práctica.
+b) Resoluciones sobre autorización, concesión o reconocimiento de los derechos y beneficios que siguen:
+i. Licencias médicas y permiso post natal parental.
+ii. Reconocimiento, prórroga y término de asignaciones familiares.
+iii. Asignaciones de movilización, antigüedad y pérdida de caja.
+iv. Bonificación de escolaridad.
+v. Feriado legal, su anticipo, postergación o su acumulación al año siguiente.
+vi. Permisos con goce de remuneraciones hasta por 6 días hábiles en cada año calendario.
+vii. Permisos por los días hábiles insertos entre dos feriados, o un feriado y un día sábado o domingo, según el caso, en tanto se recuperen con otra jornada y horas de trabajo.
+viii. Permisos por descanso preparatorio, fallecimiento, nacimiento, matrimonio o acuerdo de unión civil.
+ix. Horarios especiales y permiso de alimentación por hijo menor de dos años.
+x. Comisiones de servicio y cometidos funcionarios, previa instrucción de la Dirección.
+xi. Trabajos extraordinarios, sean estos remunerados o con tiempo compensatorio, previa autorización de la Jefatura Superior del Servicio o de la Jefatura del Departamento Administración y Finanzas.
+xii. Calificaciones ejecutoriadas.
+xiii. Prórrogas de contrata.
+c) Contrataciones ad honorem de alumnos en práctica.
+d) Oficios dirigidos a:
+i. La Contraloría General de la República para solicitar póliza de fidelidad funcionaria por manejo de valores fiscales y para conducir vehículos fiscales.
+ii. A Compin e Isapres, solicitando información sobre estado de licencias médicas.
 5.6.1 El Subdepartamento Gestión y Desarrollo de Personas estará compuesto por la sala cuna y el jardín infantil, además de las siguientes Secciones y Unidades, que tendrán las funciones y delegación de firma, que a continuación se indican:
-5.6.2 Unidad de control de gestión:
-a) Coordinar, controlar, hacer seguimiento y ejecución de las Metas de Desempeño Colectivo, Plan Operativo, BGI y PMG, por Sección, del Subdepartamento.
-b) Organización de la información, elaboración de reportes, planes y programas de los distintos procesos asociados al Subdepartamento.
+5.6.2 Unidad de Proyectos, Control y Apoyo a la Gestión:
+a) Coordinar, controlar, hacer seguimiento y ejecución de metas, reportes, indicadores y planes del Subdepartamento Gestión y Desarrollo de Personas.
+b) Liderar, coordinar y apoyar, según corresponda, el desarrollo de proyectos originados en el Subdepartamento GDP, que tengan impacto transversal en la institución.
+c) Coordinar las acciones tendientes a representar a la institución, en todas las instancias participativas que promueva la Dirección Nacional del Servicio Civil u otras entidades de la Administración del Estado, en materia de Gestión y Desarrollo de Personas.
+d) Gestionar las acciones que conlleven el cumplimiento de las leyes Nº 20.422 y Nº 21.015.
 5.6.3 Servicio de Bienestar:
 a) Otorgar beneficios de carácter médico y odontológico a sus afiliados y cargas familiares.
-b) Otorgar ayudas en dineros o especies, no sujetos a restitución por matrimonio, nacimiento, fallecimiento, educación, becas de estudio, ayuda médica, incendio, catástrofe y desgravamen a sus afiliados y cargas familiares.
+b) Otorgar ayudas en dineros o especies, no sujetos a restitución por matrimonio, acuerdo de unión civil, nacimiento, adopción, fallecimiento, educación, becas de estudio, ayuda médica, incendio, catástrofe y desgravamen a sus afiliados y cargas familiares.
 c) Otorgar préstamos a sus afiliados de carácter médico, auxilio y habitacional.
-d) Fomentar actividades que tiendan al progreso social, cultural, educacional, deportivo y artístico de sus afiliados y familiares.
-e) Gestión de convenios para sus afiliados y difusión de los mismos.
-f) Proponer al Consejo Administrativo el proyecto de presupuesto de ingresos y gastos anuales como, asimismo, las medidas, proyectos, acuerdos, normas y procedimientos que requieran de su aprobación y que tiendan al mejor cumplimiento de los objetivos del Servicio de Bienestar. Someter a la aprobación del Consejo Administrativo el anteproyecto presupuestario y el balance anual.
+d) Fomentar actividades que tiendan al progreso social, cultural, educacional, deportivo y artístico de sus afiliados y cargas familiares.
+e) Gestionar convenios para sus afiliados y difusión de los mismos.
+f) Proponer al Consejo Administrativo el proyecto de presupuesto de ingresos y gastos anuales como, asimismo, las medidas, proyectos, acuerdos, normas y procedimientos que requieran de su aprobación y que tiendan al mejor cumplimiento de los objetivos del Servicio de Bienestar. Someter a la aprobación del Consejo Administrativo el anteproyecto presupuestario y el balance anual, para remitirlos formalmente a la Suseso.
 g) Efectuar, conforme a los acuerdos del Consejo Administrativo todos los gastos y pagos que deba hacer el Servicio de Bienestar.
-h) Rendir cuenta cada vez que la Superintendencia de Seguridad Social, la Autoridad institucional o el Consejo Administrativo lo precisen.
+h) Rendir cuenta cada vez que la Superintendencia de Seguridad Social, la Autoridad Institucional o el Consejo Administrativo lo precisen.
 i) Atención individual de afiliados y afiliadas.
-j) Velar por el buen funcionamiento del Club Escolar y demás acciones de protección social.
-5.6.4 Compensaciones, que tendrá la función de efectuar el cálculo, liquidación y distribución de las remuneraciones del personal.
-5.6.4.1 La jefatura de la Sección Compensaciones tendrá delegada la firma de las siguientes actuaciones:
+j) Velar por el buen funcionamiento del Club Escolar, como unidad dependiente.
+5.6.4 Compensaciones, que tendrá la función de efectuar el cálculo, liquidación y distribución de las remuneraciones del personal y cuya jefatura tendrá delegada la firma de las siguientes actuaciones:
 a) Certificados de renta.
 b) Liquidaciones de remuneraciones de los funcionarios.
 c) Autorizar, a petición escrita del respectivo funcionario, que se deduzcan de la remuneración de este último, sumas o porcentajes determinados destinados a efectuar pagos de cualquier naturaleza. Tales descuentos no podrán exceder en conjunto del quince por ciento de la remuneración del funcionario que lo haya solicitado, pero si paralelamente existieren deducciones que le afecten ordenadas por el sistema de bienestar, el límite indicado se reducirá en el monto que éstas representen.
 5.6.5 Calidad de Vida:
 a) Proponer y preparar programas con el propósito de velar por una vida sana para los funcionarios, procurando su bienestar y satisfacción de sus necesidades de trabajo y requerimientos para poder tener un buen desempeño.
 b) Mantener contacto, prestar apoyo y monitorear a aquellos funcionarios que se encuentren con necesidades asociadas a su condición de salud, económica o social.
-c) Elaborar programas en conjunto con el Servicio de Bienestar: recreativos, culturales y educativos para los funcionarios y funcionarias, ampliándolo a su grupo familiar cuando la situación lo permita.
-d) Coordinar y controlar el buen funcionamiento del Centro Médico, área Dental y Social Institucional.
-e) Proponer y ejecutar los programas de Inmunizaciones del personal: Influenza y hepatitis.
+c) Coordinar y controlar el buen funcionamiento del Centro Médico y de las áreas Dental, Psicológica y Social Institucional.
+d) Proponer y ejecutar los programas de Inmunizaciones del personal.
 5.6.6 Administración de Personal:
 a) Elaborar resoluciones y otros actos administrativos en materias tales como, designaciones, término de servicios, comisiones de servicio, feriados legales, permisos administrativos, licencias médicas, reconocimiento de beneficios económicos, y en general, cualquier documento asociado a reconocer los derechos y obligaciones de los funcionarios, resguardando que estas actuaciones se encuentren debidamente registradas en las hojas de vida funcionaria.
 b) Llevar a cabo el proceso de calificación anual del personal y confeccionar y comunicar los escalafones.
 c) Practicar a los funcionarios las notificaciones a que den lugar las sanciones aplicadas en investigaciones sumarias y sumarios administrativos instruidos.
 d) Mantener el sistema de control horario.
-5.6.6.1 La jefatura de la Sección Administración de personal tendrá delegada la facultad de firmar mediante firma electrónica simple, las declaraciones de intereses y patrimonio de los funcionarios y el envío de las mismas a la Contraloría General de la República.
+5.6.6.1 La jefatura de la Sección Administración de Personal, tendrá delegadas la firma de las siguientes actuaciones:
+a) Firmar mediante firma electrónica simple, las declaraciones de intereses y patrimonio de los funcionarios y el envío de las mismas a la Contraloría General de la República.
+b) Certificados relativos a la calidad de funcionario y antigüedad en la institución.
 5.6.7 Desarrollo Organizacional:
-a) Ser responsables de la implementación de las normas en materia de gestión y desarrollo de personas, en lo relativo a gestión del desempeño, concursabilidad, reclutamiento y selección, programas de inducción, rol de jefaturas en dirección de equipos y ambientes laborales.
-b) Asesorar y apoyar a la jefatura del Subdepartamento en la implementación de políticas, planes y programas de trabajo de gestión de personas.
-5.6.8 Formación y Capacitación, cuya jefatura tendrá delegada la facultad de firmar certificados correspondientes a participación en actividades de capacitación, prácticas profesionales y pasantías. Dicha Sección tendrá las siguientes funciones:
-a) Planificar y coordinar las tareas administrativas requeridas para la realización de las actividades de capacitaciones internas y perfeccionamiento de los funcionarios y funcionarias del Instituto, ejecutando el presupuesto destinado para ello.
-b) Organizar y coordinar las actividades de capacitación externa para cada año, de acuerdo a lo pesquisado a partir de los mecanismos de participación ciudadana y de interés institucional, velando por su correcta utilización, difundiendo estos programas y su ejecución.
-c) Coordinar las tareas y acciones del Comité Bipartito de capacitación institucional, para canalizar dudas, informaciones u otros que se requieran en forma recíproca y darle apoyo técnico en el funcionamiento de éste.
-d) Coordinar prácticas, pasantías y visitas educativas a la Institución.
-e) Administrar las dependencias y equipos destinados para el desarrollo de actividades de capacitación".
+a) Ser responsables de la aplicación de las normas en materia de gestión y desarrollo de personas, en lo relativo a gestión del desempeño, concursabilidad, reclutamiento y selección, programas de inducción, rol de jefaturas en dirección de equipos y ambientes laborales.
+b) Diseñar y ejecutar programas de trabajo que contribuyan al mejoramiento de ambientes laborales y la promoción de la salud mental.
+c) Asesorar y apoyar a la jefatura del Subdepartamento en la implementación de políticas, planes y programas de trabajo de gestión y desarrollo de personas, con énfasis en la gestión del cambio.
+5.6.8 Formación y Capacitación, cuya jefatura tendrá delegada la facultad de firmar certificados correspondientes a participación en actividades de capacitación interna, prácticas profesionales y pasantías, teniendo la Sección las siguientes funciones:
+a) Liderar, planificar, organizar y coordinar las tareas administrativas requeridas para la ejecución de las actividades de capacitaciones internas y externas del Instituto.
+b) Proponer la planificación de actividades y presupuesto de capacitación para cada año.
+c) Ejecutar el presupuesto correspondiente a capacitación y coordinar actividades pertinentes al perfeccionamiento de funcionarios y funcionarias.
+d) Coordinar las tareas y acciones del Comité Bipartito de capacitación institucional, para canalizar dudas, informaciones u otros que se requieran en forma recíproca y darle apoyo técnico en el funcionamiento de éste.
+e) Difundir los programas de capacitación del Servicio y coordinar y supervisar la ejecución de las actividades contempladas en ellos.
+f) Coordinar prácticas y pasantías.
+g) Administrar las dependencias y equipos destinados para el desarrollo de actividades de capacitación.
 5.7 SUBDEPARTAMENTO DE OPERACIONES E INFRAESTRUCTURA, el que estará compuesto por las siguientes Secciones, las que cumplirán con las labores que se señalan a continuación:
 5.7.1 Servicios Generales:
 a) Asegurar la continuidad del funcionamiento de los servicios de energía eléctrica, agua potable, gas y ascensores a las distintas dependencias del Instituto.
@@ -252,7 +257,7 @@ d) Efectuar la cobranza de las licencias médicas adeudadas por las institucione
 5.8.6 Administración de Bienes:
 a) Cautelar el patrimonio y los activos de la institución, a través del registro y control de inventario de bienes tangibles e intangibles (licencias, programas, etc.), manteniendo actualizado el sistema de registro auxiliar de los bienes inventariables.
 b) Determinar la depreciación mensual y anual de los bienes sujetos a la normativa legal vigente.
-5.9 SUBDEPARTAMENTO ATENCIÓN A CLIENTES Y USUARIOS, cuya jefatura tendrá delegada las facultades de resolver las solicitudes de exención de arancel, previa instrucción emitida por la Dirección del Instituto y de suscribir la carta que comunica sobre la necesidad de formalizar la venta de las prestaciones relacionadas con exámenes de histocompatibilidad. Dicho Subdepartamento estará compuesto de las siguientes Secciones y Oficinas, que tendrán las funciones y delegaciones que se indican a continuación:
+5.9 SUBDEPARTAMENTO ATENCIÓN A CLIENTES Y USUARIOS, cuya jefatura tendrá delegada las facultades de resolver las solicitudes de exención de arancel, previa instrucción emitida por la Dirección del Instituto y de suscribir la carta que comunica sobre la necesidad de formalizar la venta de las prestaciones relacionadas con exámenes de histocompatibilidad. Asimismo, podrá suscribir el acto administrativo que resuelva las solicitudes de devoluciones de arancel, cuando estas sean de montos iguales e inferiores a los $500.000.- (quinientos mil pesos), así como también aquellas que se funden en diferencias entre el arancel y el monto efectivamente pagado por el usuario, con independencia del monto. Dicho Subdepartamento estará compuesto de las siguientes Secciones y Oficinas, que tendrán las funciones y delegaciones que se indican a continuación:
 5.9.1 Unidad de control de gestión:
 a) Coordinar, controlar, hacer seguimiento y ejecución de las Metas de Desempeño Colectivo, Plan Operativo, BGI y PMG, por Sección, del Subdepartamento.
 b) Organización de la información, elaboración de reportes, planes y programas de los distintos procesos asociados al Subdepartamento.
@@ -522,13 +527,26 @@ a) Desarrollar investigación aplicada y desarrollo tecnológico con impacto en 
 a) Firmar y enviar a las autoridades competentes, con copia a la Dirección, los informes periódicos de vigilancia epidemiológica de los siguientes agentes: hanta, hepatitis B, hepatitis C, hepatitis A, rabia, sarampión y rubeola, rotavirus, dengue, HTLV y parálisis flácida aguda.
 b) Firmar certificado anual de participación en PEEC por cada participante.
 8.1 El Departamento Laboratorio Biomédico Nacional y de Referencia tendrá los siguientes Subdepartamentos que a continuación se indican:
-8.2 SUBDEPARTAMENTO GENÉTICA MOLECULAR, que tendrá como funciones:
-a) Desarrollar e implementar protocolos de ensayos genéticos de laboratorio y mantención de una vigilancia molecular, de acuerdo programas y estrategias del Ministerio de Salud.
-b) Mantener y administrar bases de datos genéticas de los principales agentes infecciosos presentes en el país.
-c) Compartir las bases de datos genéticas de los agentes de enfermedades transmitidas por alimentos y enfermedades emergentes.
-d) Caracterizar genéticamente enfermedades y/o agentes causales de importancia en salud pública.
-e) Actuar como laboratorio nacional de referencia de entomología, de acuerdo a la normativa y estrategias del Ministerio de Salud.
-f) Realizar investigación aplicada de interés en salud pública en el ámbito de la genética Molecular.
+8.2 SUBDEPARTAMENTO GENÓMICA Y GENÉTICA MOLECULAR, el que estará formado por las Secciones que se señalan a continuación, las que tendrán las siguientes funciones:
+8.1.1 Genética de agentes infecciosos:
+a) Actuar como laboratorio nacional de referencia en el área de la vigilancia genómica de agentes infecciosos, de acuerdo a la normativa y estrategias del Ministerio de Salud.
+b) Desarrollar sistemas de RT-PCR y PCR en tiempo real para el diagnóstico rápido y oportuno de agentes infecciosos emergentes y de importancia para la salud pública del país.
+c) Implementar nuevos sistemas de secuenciación genómica para la caracterización genética de agentes emergentes y reemergentes.
+d) Realizar investigación aplicada en el ámbito de su competencia y de acuerdo a las necesidades que exija la salud pública nacional.
+8.1.2 Genética humana:
+a) Actuar como laboratorio nacional de referencia en la caracterización genética de algunas enfermedades humanas, de acuerdo a la normativa y estrategias del Ministerio de Salud.
+b) Realizar, mediante sistemas de secuenciación genómica, la identificación de marcadores moleculares, asociados a enfermedades genéticas humanas, de importancia en salud pública.
+c) Realizar investigación aplicada en el ámbito de su competencia y de acuerdo a las necesidades que exija la salud pública nacional.
+8.1.3 Bioinformática y modelamiento molecular:
+a) Actuar como laboratorio nacional de referencia en los análisis bioinformáticos genómicos, de acuerdo a la normativa y estrategias del Ministerio de Salud.
+b) Desarrollar nuevos pipelines bioinformáticos que permitan el análisis oportuno de lecturas de secuenciación de agentes infecciosos emergentes y enfermedades humanas en diferentes plataformas.
+c) Organizar una plataforma que permita disponer de los datos genéticos de agentes infecciosos emergentes y enfermedades humanas.
+d) Realizar investigación aplicada en el ámbito de su competencia y de acuerdo a las necesidades que exija la salud pública nacional.
+8.1.4 Entomología y genética de vectores:
+a) Actuar como laboratorio nacional de referencia en el campo de la entomología, de acuerdo a la normativa y estrategias del Ministerio de Salud.
+b) Desarrollar e implementar protocolos de colecta y análisis de laboratorio de artrópodos vectores de acuerdo a los protocolos de referencia nacionales e internacionales.
+c) Determinar y caracterizar agentes infecciosos de importancia médica transmitidos por artrópodos vectores.
+d) Realizar investigación aplicada en el ámbito de su competencia y de acuerdo a las necesidades que exija la salud pública nacional".
 8.3 SUBDEPARTAMENTO DE ENFERMEDADES VIRALES, el que estará constituido por las Secciones que se indican a continuación, las que tendrán las siguientes funciones:
 8.3.1 VIH/SIDA:
 a) Actuar como laboratorio nacional de referencia de VIH, de acuerdo a la normativa y estrategias del Ministerio de Salud.
@@ -719,41 +737,47 @@ d) Desarrollar investigación aplicada y capacitaciones en el área de su compet
 a) Actuar como laboratorio nacional y de referencia en el campo de la salud ocupacional estableciendo los métodos de análisis para la medición de agentes químicos de interés laboral, según lo indique la normativa vigente del país.
 b) Proveer y ejecutar el Programa de Evaluación Externa de la Calidad en Ensayos de Aptitud (PEEC-EA) según impacto sanitario y demanda nacional.
 c) Realizar prestaciones analíticas, según demanda, para la medición de contaminantes químicos ambientales y marcadores biológicos de exposición laboral.
-11. Delégase en todas las jefaturas de Departamento, Subdepartamento, Unidades, Secciones y Oficinas las siguientes facultades, en materia de personal:
+11. Departamento Jurídico, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
+a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento de cualquier autoridad a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880, siempre que este no sea relativo a la ley N° 20.285.
+b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
+c) En materia de sumarios sanitarios, firmará las resoluciones que dicten sentencia en dichos sumarios, aquellas que se pronuncien sobre la solicitud de suspensión de los efectos de aquellas sentencias, así como resolver los recursos de reposición y cualquier otro tipo de impugnación, presentación o solicitud, a propósito del sumario, en general.
+d) Resolver los recursos de reposición y otras impugnaciones de todo tipo que se presenten contra actos emanados de este Instituto, así como las solicitudes de suspensión contenidas en dichas presentaciones. Lo anterior, con excepción de la revisión cuya facultad se delega en las letras c) y d) del número 6.10 de la presente resolución y de aquellas decisiones suscritas por el Director del Instituto, las que serán resueltas por esa autoridad.
+e) En el ámbito de compras públicas, firmar los oficios que deban ser enviados a Contraloría General de la República para solicitar el retiro de actos administrativos relacionados con procesos de adquisición de bienes o servicios que hayan sido enviadas a dicho ente de control para el trámite de toma de razón.
+f) Suscribir los oficios que se envíen a Contraloría General de la República, en que se solicite prórroga para dar respuesta a un requerimiento desde dicha entidad.
+11.1 El Departamento Jurídico estará conformado por los siguientes Subdepartamentos y Oficina, con las funciones y delegaciones que se describen:
+11.2 Oficina Judicial:
+a) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público, con excepción de las facultades que tenga en esta materia el Subdepartamento Gestión Financiera.
+b) En materia de convenios con entidades nacionales y extranjeras, le corresponderá, previa evaluación de la Dirección, redactarlos -cuando proceda-, revisar su pertinencia, elaborar las resoluciones que aprueben dichos acuerdos, con el visto bueno de la jefatura del Departamento Jurídico.
+11.3 Subdepartamento Administrativo:
+a) Conocer de las presentaciones e informar sobre temas relacionados con materias administrativas, incluyendo dentro de ello, el ámbito relacionado con el Depto. Administración y Finanzas, Gestión y Desarrollo de Personas, solicitudes de acceso a la información pública y demás requerimientos similares, elaborando los documentos internos que se requieran.
+b) Redactar o revisar la legalidad, según corresponda, de las resoluciones y contratos que suscriba la Dirección, en materia de compras públicas.
+c) Elaborar los actos administrativos tendientes a dar inicio a procedimientos disciplinarios, así como también aquel que prorroga los mismos, resuelve la solicitud de recusación del fiscal, las que declaran el sobreseimiento o la absolución, dictan la sentencia, resuelve recursos y aprueba dichos procesos. Además, se encargará de la formación y asesoría a los investigadores y fiscales de estos procedimientos, sin perjuicio del control que ha sido asignado en esta materia a la Unidad de Auditoría Interna.
+d) Evaluar e informar en relación de propuestas normativas en el ámbito administrativo, redactando los oficios que las envíen a la autoridad competente.
+e) Intervenir en la elaboración de las resoluciones, pronunciamientos e instrucciones que deba aprobar la Dirección del Instituto, a requerimiento de ésta, en el ámbito de su competencia.
+f) Preparar los informes y las consultas a la Contraloría General de la República sobre la interpretación de normas legales y reglamentarias, en el ámbito administrativo.
+11.4 Subdepartamento Asuntos Regulatorios: cuya jefatura tendrá delegada la facultad de firmar la resolución que instruye un sumario sanitario, pudiendo también dictar el acto administrativo que designa al fiscal de ese proceso y su modificación, así como también aquella en que se cita a audiencia. Dicho Subdepartamento tendrá las siguientes funciones:
+a) Conocer los recursos presentados ante decisiones de cualquier jefatura del Instituto, relacionadas con las facultades que le confiere a este Servicio el Código Sanitario y sus reglamentos.
+b) Confeccionar los informes jurídicos solicitados en el ámbito de los procedimientos de registro de productos sujetos a control sanitario, así como también aquellos requeridos para las transferencias, cambios y autorizaciones de establecimientos y productos que este Instituto concede.
+c) Evaluar e informar en relación de propuestas normativas en el ámbito regulatorio, redactando los oficios que las envíen a la autoridad competente.
+d) Conocer de las presentaciones relacionadas con materias regulatorias, elaborando los documentos internos que se requieran.
+e) Intervenir en la elaboración de las resoluciones, pronunciamientos e instrucciones que deba aprobar la Dirección del Instituto, a requerimiento de ésta, en el ámbito de su competencia.
+f) Preparar los informes y las consultas a la Contraloría General de la República sobre la interpretación de normas legales y reglamentarias, en el ámbito administrativo.
+11.4.1 Se delega también en los funcionarios del Subdepartamento Asuntos Regulatorios que ejerzan la labor de fiscalía en sumarios sanitarios, la facultad de suscribir los memorandos y oficios destinados a recabar información relacionada con la investigación que tienen a su cargo. Del mismo modo, estos funcionarios podrán dictar resoluciones que abran términos probatorios, resuelvan solicitudes de ampliaciones de plazos sobre los mismos y, en general, aquellas que sean necesarias para dar curso progresivo a los autos.
+12. Delégase en todas las jefaturas de Departamento, Subdepartamento, Unidades, Secciones y Oficinas las siguientes facultades, en materia de personal:
 a) Conceder o denegar el uso de permiso administrativo, interferiado, permisos de salida y recuperables.
 b) Autorizar el uso de horas compensatorias y cometidos funcionarios que no impliquen gastos.
 c) Autorizar el uso del derecho a feriado de sus subordinados, sobre los que ejercen supervisión directa, su postergación, así como su acumulación para el año siguiente.
-11. Departamento Jurídico, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
-a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, salvo aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento judicial a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880.
-b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
-c) En materia de sumarios sanitarios, firmará las resoluciones en que se instruya cada procedimiento, como también aquellas que dicten sentencia en dichos sumarios y las que se pronuncien sobre la solicitud de suspensión de los efectos de aquellas sentencias, así como resolver los recursos de reposición a propósito del sumario, en general.
-d) Resoluciones que se pronuncien sobre los recursos de reposición que se interpongan en contra de las actuaciones suscritas por las jefaturas de cualquier departamento, subdepartamento o unidad del Instituto.
-e) En el ámbito de compras públicas, firmar los oficios que deban ser enviados a Controlaría General de la República para solicitar el retiro de actos administrativos relacionados con procesos de adquisición de bienes o servicios que hayan sido enviadas a dicho ente de control para el trámite de toma de razón.
-f) Suscribir los oficios que se envíen a Controlaría General de la República, en que se solicite prórroga para dar respuesta a un requerimiento desde dicha entidad.
-11.1. El Departamento Jurídico tendrá las siguientes funciones:
-a) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público, con excepción de las facultades que tenga en esta materia el Subdepartamento Gestión Financiera.
-b) Asesorar a la Dirección y a otras jefaturas del Instituto en la aplicación de normas legales, reglamentarias y otras disposiciones, emitiendo los informes que le sean requeridos.
-c) En materia de convenios le corresponderá, previa evaluación de la Dirección, redactarlos o revisarlos, según corresponda, y elaborar las resoluciones que aprueben dichos acuerdos.
-d) Conocer de las presentaciones e informar sobre temas relacionados con materias administrativas y regulatorias, elaborando los documentos internos que se requieran.
-e) Redactar o revisar la legalidad, según corresponda, de las resoluciones y contratos que suscriba la Dirección, en materia de compras públicas.
-f) Elaborar los actos administrativos relacionados con procedimientos disciplinarios. Además, se encargará de la formación y asesoría a los investigadores y fiscales de estos procedimientos, sin perjuicio del control que ha sido asignado en esta materia a la Unidad de Auditoría Interna.
-g) Conocer los recursos presentados ante decisiones de cualquier jefatura del Instituto, relacionadas con las facultades que le confiere a este Servicio el Código Sanitario, sus reglamentos y demás leyes especiales.
-h) Confeccionar los informes jurídicos solicitados en el ámbito de los procedimientos de registro de productos sujetos a control sanitario, así como también aquellos requeridos para las transferencias, cambios y autorizaciones de establecimientos y productos que este Instituto concede.
-i) Evaluar e informar en relación de propuestas normativas en el ámbito regulatorio, redactando los oficios que las envíen a la autoridad competente.
-j) Intervenir en la elaboración de las resoluciones, pronunciamientos e instrucciones que deba aprobar la Dirección del Instituto, a requerimiento de esta, en el ámbito de su competencia.
-k) Preparar los informes y las consultas a la Contraloría General de la República sobre la interpretación de normas legales y reglamentarias.
-11.2. Se delega también en los funcionarios del Departamento Jurídico que ejerzan la labor de fiscalía en sumarios sanitarios, la facultad de suscribir los memorandos y oficios destinados a recabar información relacionada con la investigación que tienen a su cargo. Del mismo modo, estos funcionarios podrán dictar resoluciones que abran términos probatorios, resuelvan solicitudes de ampliaciones de plazos sobre los mismos y, en general, aquellas que sean necesarias para dar curso progresivo a los autos.
-12. Delégase en todas las jefaturas de Departamento, Subdepartamento y Unidades, cuando corresponda, en el ámbito de la Ley Nº 20.285, sobre acceso a la información pública, la facultad de firmar el oficio o suscribir el correo electrónico, según proceda, para poner en conocimiento de terceros ajenos al Instituto, sobre la facultad que les asiste de oponerse a la entrega de información que sea requerida a este Servicio, conforme lo establecido en el artículo 20 del cuerpo legal antes aludido.
-13. Delégase en cada una de las jefaturas de Departamento y Unidades, cuando corresponda, la facultad de dictar los siguientes actos administrativos en la tramitación de los procedimientos y expedientes que sean de su competencia, en el ámbito de la Ley Nº 19.880, de bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado:
+13. Delégase en todas las jefaturas de Departamento, Subdepartamento y Unidades, cuando corresponda, en el ámbito de la Ley Nº 20.285, sobre acceso a la información pública, la facultad de firmar el oficio o suscribir el correo electrónico, según proceda, para poner en conocimiento de terceros ajenos al Instituto, sobre la facultad que les asiste de oponerse a la entrega de información que sea requerida a este Servicio, conforme lo establecido en el artículo 20 del cuerpo legal antes aludido.
+14. Delégase en cada una de las jefaturas de Departamento y Unidades, cuando corresponda, la facultad de dictar los siguientes actos administrativos en la tramitación de los procedimientos y expedientes que sean de su competencia, en el ámbito de la Ley Nº 19.880, de bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado:
 a) Abrir periodos de información pública (artículo 39).
 b) Declarar el desistimiento o renuncia de un derecho cuando no esté prohibida por la ley (artículo 42), así como el abandono del procedimiento (artículo 43).
-14. Delégase en cada una de las jefaturas de Subdepartamentos y Unidades, cuando corresponda, la facultad de dictar durante la tramitación de los procedimientos y expedientes que sean de su competencia, los siguientes actos administrativos, en el ámbito de la Ley Nº 19.880, de bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado:
+15. Delégase en cada una de las jefaturas de Subdepartamentos y Unidades, cuando corresponda, la facultad de dictar durante la tramitación de los procedimientos y expedientes que sean de su competencia, los siguientes actos administrativos, en el ámbito de la Ley Nº 19.880, de bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado:
 a) Verificar la calidad de apoderado de un solicitante (artículo 22).
 b) Ampliar plazos (artículo 26).
 c) Requerir mayores antecedentes en la etapa de admisibilidad (artículo 31).
 d) Acumular o desacumular procedimientos (artículo 33).
 e) Abrir términos probatorios (artículo 35).
-15. Delégase en todas las jefaturas la potestad de dictar el acto administrativo a que se refiere el artículo 62 de la Ley Nº 19.880, que aprueba bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, con el fin de aclarar los puntos dudosos u obscuros y rectificar los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparecieren de manifiesto. Esta facultad podrá ser ejercida en cualquier momento, de oficio o a petición de un tercero interesado, con la única limitación que el acto rectificado debe haber sido dictado por la misma jefatura que ejecuta la rectificación.
-16. Delégase en todos los funcionarios que han sido designados por la Dirección, en sus respectivas áreas de competencia, como responsables de responder requerimientos formulados a través de la Plataforma OIRS, la facultad de dar respuesta a las consultas recibidas y derivadas por dicho Sistema.
-17. Instrúyese a todas las jefaturas que tengan delegada la firma de actos administrativos, que deberán reportar mensualmente a su jefatura directa, respecto de la forma en que se ha ejercido dicha delegación.
-18. Déjase sin efecto la resolución exenta Nº 2.460, del 13 de octubre de 2020, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+16. Delégase en todas las jefaturas la potestad de dictar el acto administrativo a que se refiere el artículo 62 de la Ley Nº 19.880, que aprueba bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, con el fin de aclarar los puntos dudosos u obscuros y rectificar los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparecieren de manifiesto. Esta facultad podrá ser ejercida en cualquier momento, de oficio o a petición de un tercero interesado, con la única limitación que el acto rectificado debe haber sido dictado por la misma jefatura que ejecuta la rectificación.
+17. Delégase en todos los funcionarios que han sido designados por la Dirección, en sus respectivas áreas de competencia, como responsables de responder requerimientos formulados a través de la Plataforma OIRS, la facultad de dar respuesta a las consultas recibidas y derivadas por dicho Sistema.
+18. Instrúyese a todas las jefaturas que tengan delegada la firma de actos administrativos, que deberán reportar mensualmente a su jefatura directa, respecto de la forma en que se ha ejercido dicha delegación.
+19. Déjase sin efecto la resolución exenta Nº 2.460, del 13 de octubre de 2020, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
