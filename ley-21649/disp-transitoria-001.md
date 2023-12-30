@@ -1,0 +1,1 @@
+Artículo primero.- Las normas contenidas en la presente ley entrarán en vigencia a partir de su publicación en el Diario Oficial, salvo las disposiciones contenidas en los artículos 3 y 4, que entrarán en vigencia a partir del 1 de enero de 2024.
