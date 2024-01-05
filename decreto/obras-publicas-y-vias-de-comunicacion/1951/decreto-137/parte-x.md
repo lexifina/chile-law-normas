@@ -5,7 +5,7 @@ Inditecnor 2.30-30, Determinación de la consistencia normal de los cementos;
 Inditecnor 2.30-31, Determinación del tiempo de fraguado de los cementos;
 Inditecnor 2.30-32, Pruebas de indeformabilidad de los cementos;
 Inditecnor 2.30-33, Determinación del peso específico de los cementos;
-Inditecnor 2.61-10, Grava y arena para filtros de agua potable;
+Inditecnor 2.61-10 Derogada.
 Inditecnor 2.68-3, Protecciones de uso personal;
 Inditecnor 2.68-4, Señales para prevención de accidentes en la industria.
 2.o Corresponderá al expresado Instituto certificar la conformidad del texto de toda norma oficial de la República de Chile, que se reproduzca por cualquier medio, con el texto aprobado por decreto supremo y publicar una minuta del presente decreto en el "Diario Oficial".
