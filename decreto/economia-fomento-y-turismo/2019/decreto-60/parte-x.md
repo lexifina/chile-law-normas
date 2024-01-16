@@ -140,4 +140,4 @@ Los niveles de calidad para las atenciones de emergencias son los establecidos e
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 15 de enero del año 2019, las que tendrán una vigencia de cinco años.
 Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N°70/88, déjese sin efecto el siguiente decreto supremo:
-- Decreto supremo del Ministerio de Economía, Fomento y Turismo N° 41/2014 , a partir del 15 de enero del año 2019.
+- Decreto supremo del Ministerio de Economía, Fomento y Turismo N° 41/2014, a partir del 15 de enero del año 2019.
