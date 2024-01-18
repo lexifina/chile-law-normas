@@ -1,6 +1,0 @@
-# Resolución 114 EXENTA de 2021, Consejo para la Transparencia: EJECUTA ACUERDOS DEL CONSEJO DIRECTIVO QUE DEROGA RESOLUCIÓN EXENTA N° 102, DE 4 DE ABRIL DE 2017, DEL CONSEJO, QUE EJECUTA EL ACUERDO DEL CONSEJO DIRECTIVO QUE APROBÓ EL REGLAMENTO DE PROCEDIMIENTOS SANCIONATORIOS TRAMITADOS POR EL CONSEJO Y DELEGA LAS FACULTADES QUE SE INDICAN; Y QUE RATIFICA Y PRECISA FACULTAD QUE SEÑALA CONTENIDA EN LA RESOLUCIÓN N° 368 EXENTA, DE 7 DE NOVIEMBRE DE 2018, DEL CONSEJO
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1159480&idVersion=2024-01-18>
-- Date: 2024-01-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de enero de 2024 (2024-01-18))
-- Text layer: html
-- Units: full text (no article headings found)
