@@ -1,0 +1,5 @@
+"Artículo único.- Incorpóranse en el artículo 42 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fija el decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia , los siguientes incisos cuarto, quinto, sexto y séptimo, nuevos:
+"Sin perjuicio de lo anterior, a contar de la sexta prórroga sucesiva, el Presidente de la República podrá prorrogarlo por períodos de treinta días, para lo cual requerirá siempre del acuerdo del Congreso Nacional, en los términos del inciso primero.
+Una vez decretada la prórroga en la forma prevista en el inciso precedente, la información a que alude el inciso tercero será evacuada cada quince días, mediante un informe escrito dirigido a ambas Cámaras.
+Con todo, una vez autorizada la prórroga en los términos del inciso cuarto, el Congreso Nacional podrá, por la mayoría absoluta de los senadores y diputados en ejercicio, revocar el acuerdo.
+En el caso del inciso anterior, la solicitud de revocación deberá ser pedida por la cuarta parte de los diputados o senadores en ejercicio.".
