@@ -1,0 +1,1 @@
+Artículo transitorio.- Si al publicarse la presente reforma constitucional se encontrare vigente la prórroga de un estado de excepción constitucional de emergencia, que hubiere sido ya prorrogado en más de seis oportunidades, se entenderá que dicha prórroga regirá por treinta días.".
