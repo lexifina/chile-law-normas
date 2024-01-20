@@ -1,4 +1,4 @@
-FIJA NORMA TÉCNICA PARA EL USO DE LAS BANDAS DE FRECUENCIAS 380 - 395 MHz y 2.300 - 2.325 MHz POR SERVICIOS LIMITADOS DE TELECOMUNICACIONES
+FIJA NORMA TÉCNICA PARA EL USO DE LAS BANDAS DE FRECUENCIAS 380 - 395 MHz y 2.300 - 2.340 MHz POR SERVICIOS LIMITADOS DE TELECOMUNICACIONES
 Santiago, 10 de julio de 2017.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 1.321 exenta.
 Vistos:
@@ -10,4 +10,4 @@ Considerando:
 a) La necesidad de permitir el despliegue de soluciones de banda ancha de carácter privado destinadas esencialmente al desarrollo industrial;
 b) La necesidad de administrar eficientemente la utilización del espectro radioeléctrico; y, en uso de mis atribuciones legales,
 Resuelvo:
-Fíjese la siguiente norma técnica para el uso de la las bandas de frecuencias 380 - 395 MHz y 2.300 - 2.325 MHz por servicios limitados de telecomunicaciones.
+Fíjese la siguiente norma técnica para el uso de la las bandas de frecuencias 380 - 395 MHz y 2.300 - 2.340 MHz por servicios limitados de telecomunicaciones.
