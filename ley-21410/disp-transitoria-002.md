@@ -1,0 +1,1 @@
+Artículo segundo.- Los desechos inorgánicos existentes a la fecha de publicación de esta ley en el fondo del área de la concesión deberán ser retirados por el titular de la concesión de acuicultura o por quien tenga un derecho para ejercer la actividad en ella en el plazo máximo de seis meses, contado desde la publicación de la presente ley.".
