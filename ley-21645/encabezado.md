@@ -1,0 +1,4 @@
+LEY NÚM. 21.645
+MODIFICA EL TÍTULO II DEL LIBRO II DEL CÓDIGO DEL TRABAJO "DE LA PROTECCIÓN A LA MATERNIDAD, PATERNIDAD Y VIDA FAMILIAR" Y REGULA UN RÉGIMEN DE TRABAJO A DISTANCIA Y TELETRABAJO EN LAS CONDICIONES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en Mensaje de Su Excelencia el Presidente de la República; en moción de los Honorables Senadores señoras Paulina Núñez Urrutia, Loreto Carvajal Ambiado y Yasna Provoste Campillay y señor David Sandoval Plaza; en moción de la Honorable Senadora señora Fabiola Campillai Rojas; en moción de los Honorables Senadores señor Gastón Saavedra Chandía, señoras Loreto Carvajal Ambiado y Paulina Núñez Urrutia y señor Iván Moreira Barros, y del exsenador señor Álvaro Elizalde Soto, y en moción del Honorable Senador señor Karim Bianchi Retamales,
+Proyecto de ley:
