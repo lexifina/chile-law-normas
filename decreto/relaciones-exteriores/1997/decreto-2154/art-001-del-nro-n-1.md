@@ -5,3 +5,5 @@ Consejeros : 21 m³ o su equivalente en kilos.
 Primeros Secretarios : 19 m³ o su equivalente en kilos.
 Segundos Secretarios : 18 m³ o su equivalente en kilos.
 Terceros Secretarios : 16 m³ o su equivalente en kilos.
+Terceros Secretarios : 14 m3 o su
+de Segunda Clase equivalente en kilos.
