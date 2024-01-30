@@ -1,2 +1,0 @@
-Anótese, comuníquese, regístrese y publíquese.- Por orden del Presidente de la República, Lucas Palacios Covarrubias, Ministro de Economía, Fomento y Turismo.- Marcela Cubillos Sigall, Ministra de Educación.- Baldo Prokurica Prokurica, Ministro de Minería.- Juan Carlos Jobet Eluchans, Ministro de Energía.
-Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Esteban Carrasco Zambrano, Subsecretario de Economía y Empresas de Menor Tamaño.
