@@ -1,3 +1,0 @@
-Por resolución exenta No. 1.212 de fecha 09.06.87 del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica Instituto de Massachusets Limitada de Talca, de la carrera y título técnico que se indica, para impartirse a contar del año 1987:
-Carrera: Contabilidad General Título: Contador General Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por resolución exenta de Educación No. 711 de 1983, modificada por resolución exenta de Educación No.
-1.615 de 1985, para el Centro mencionado. -
