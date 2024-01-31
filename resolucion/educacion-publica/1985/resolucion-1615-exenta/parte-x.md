@@ -1,2 +1,0 @@
-Por resolución exenta No. 1.615, de fecha 28 de Junio de 1985, del Subsecretario de Educación Pública subrogante, se modificó en su art. 2° la resolución exenta de Educación No. 711, de 1983, correspondiente al Centro de Formación Técnica "Instituto de Massachusetts Ltda.", sobre normas de evaluación, promoción y titulación a partir del año 1985.
-Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por resolución exenta No. 1.615, de 1985.-
