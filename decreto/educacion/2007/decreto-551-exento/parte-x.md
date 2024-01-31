@@ -1,1 +1,0 @@
-Por decreto supremo Nº 551, de fecha 5 de marzo de 2007 del Ministerio de Educación, se reemplazan a contar del año 2007, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Massachusetts, que fueran aprobadas por decreto exento de Educación Nº 784 del 29 de agosto de 2002.
