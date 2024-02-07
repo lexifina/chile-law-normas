@@ -1,0 +1,1 @@
+Artículo primero.- En el caso de los Comités de Manejo de Recursos Bentónicos conformados de acuerdo a las disposiciones de la ley Nº 20.657, éstos deberán adecuar su conformación según lo dispuesto en la presente ley en un plazo máximo de dos años contado desde su publicación.
