@@ -1,1 +1,0 @@
-Por resolución exenta Nº 9 de 07.02.2008, otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada "Magma Tecnologías para el Desarrollo Limitada" o "Magma Limitada", para impartir los cursos conducentes a la obtención de licencias profesionales clase A2, A3 y A4, en la sede ubicada en calle Beauchef Nº 684, comuna de Valdivia, Región de Los Ríos.
