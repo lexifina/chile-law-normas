@@ -1,1 +1,0 @@
-1°.- Ejecútase el Acuerdo de Consejo N° 3.078, de 2020, que "Deja sin Efecto Acuerdos de Consejo N° 2.815, de 2014; N° 2.864, de 2015 y N° 3.007, de 2018; y Fija Nuevas Normas que Regularán a los "Comités de Asignación Regional-CAR"".
