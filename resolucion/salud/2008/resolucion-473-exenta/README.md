@@ -1,6 +1,6 @@
 # Resolución 473 EXENTA de 2008, Ministerio de Salud: APRUEBA ARANCELES DE PRESTACIONES DE SALUD AMBIENTAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=275933&idVersion=2023-04-26>
-- Date: 2023-04-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de abril de 2023 (2023-04-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=275933&idVersion=2024-02-08>
+- Date: 2024-02-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de febrero de 2024 (2024-02-08))
 - Text layer: html
 - Units: full text (no article headings found)
