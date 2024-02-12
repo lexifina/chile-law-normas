@@ -1,0 +1,1 @@
+Art. 28 bis. Elementos probatorios y apreciación de la prueba. Los hechos relevantes para la decisión del procedimiento podrán acreditarse por cualquier medio de prueba admisible en derecho, apreciándose en conciencia.
