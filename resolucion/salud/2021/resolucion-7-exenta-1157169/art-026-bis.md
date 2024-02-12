@@ -1,0 +1,2 @@
+Art. 26 bis. Prueba. Cuando a la Administración no le consten los hechos alegados por los interesados, el instructor del mismo ordenará la apertura de un período de prueba, por un plazo no superior a treinta días ni inferior a diez, a fin de que puedan practicarse cuantas juzgue pertinentes.
+El instructor del procedimiento sólo podrá rechazar las pruebas propuestas por los interesados cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada.
