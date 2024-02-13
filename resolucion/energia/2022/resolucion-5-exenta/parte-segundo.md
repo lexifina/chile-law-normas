@@ -1,0 +1,2 @@
+Artículo segundo: El estándar que fija la presente resolución entrará en vigencia una vez transcurridos 24 meses contados desde su publicación en el Diario Oficial.
+El cumplimiento del estándar durante el año en que éste entre en vigencia, se fiscalizará considerando los certificados de homologación individual emitidos válidamente por cada responsable entre el primer día del mes siguiente a la entrada en vigencia antes indicada y el 31 de diciembre de dicho año.
