@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 1 de febrero de 2024.- GABRIEL BORIC FONT, Presidente de la República.- Ximena Aguilera Sanhueza, Ministra de Salud.- Javiera Petersen Muga, Ministra de Economía, Fomento y Turismo (S).
+Transcribo para su conocimiento ley N° 21.656 del 1 de febrero 2024. Modifica la ley N° 21.258 para consagrar el derecho al olvido oncológico.- Por orden de la Subsecretaría de Salud Pública.- Saluda atentamente a Ud., Marcelo Olivares Pacheco, Jefe de la División Jurídica (S), Ministerio de Salud.
