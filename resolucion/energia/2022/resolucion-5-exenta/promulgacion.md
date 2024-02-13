@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en el sitio web del Ministerio de Energía.- Juan Carlos Jobet Eluchans, Ministro de Energía.- José Luis Domínguez Covarrubias, Ministro de Transportes y Telecomunicaciones (S).
