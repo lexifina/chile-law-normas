@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y el Reino de España para el Intercambio y Protección Recíproca de Información Clasificada en el Ámbito de la Defensa, suscrito en Madrid, el 3 de diciembre de 2020; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
