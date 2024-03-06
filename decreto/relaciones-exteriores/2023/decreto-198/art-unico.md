@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador en el Área de la Coproducción Audiovisual, suscrito en Santiago, Chile, el 6 de junio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
