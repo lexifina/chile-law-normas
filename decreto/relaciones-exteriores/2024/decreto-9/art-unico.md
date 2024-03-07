@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Internacional Administrativo en Materia de Coproducción Cinematográfica y Audiovisual entre la República de Chile y el Reino de España, suscrito en Madrid, el 14 de julio de 2023; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
