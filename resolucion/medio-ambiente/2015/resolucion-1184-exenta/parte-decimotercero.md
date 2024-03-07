@@ -1,3 +1,0 @@
-Artículo decimotercero. Término de la visita en terreno. Concluida la visita en terreno, el encargado de la inspección ambiental elaborará un acta de inspección ambiental, la cual será suscrita por los fiscalizadores, entregando copia íntegra al encargado o responsable de la unidad fiscalizable, haciendo presente que la recepción de la misma no significa la aceptación de su contenido.
-Si el encargado o responsable de la unidad fiscalizable se negase a recibir la copia del acta, se dejará constancia de ello en la misma.
-En caso de que no hubiese nadie en el lugar que pudiese o quiera recibir el acta, se dejará constancia de ello en la misma y la Superintendencia la remitirá posteriormente, de ser posible, al contacto de la unidad fiscalizable que figure en sus registros.
