@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y archívese.- GABRIEL BORIC FONT, Presidente de la República de Chile.- Albert van Klaveren Stork, Ministro de Relaciones Exteriores.- Carolina Arredondo Marzán, Ministra de las Culturas, las Artes y el Patrimonio.
+Lo que transcribo a Us. para su conocimiento.- Claudia Rojo, Directora General Administrativa.
