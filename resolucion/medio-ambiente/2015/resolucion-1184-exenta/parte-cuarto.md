@@ -1,2 +1,0 @@
-Artículo cuarto. Deberes de colaboración y respeto de los sujetos fiscalizados. Los sujetos fiscalizados, y sus dependientes, deberán dar a los fiscalizadores todas las facilidades para el correcto y adecuado desarrollo de las actividades de fiscalización y no podrán negarse a proporcionar la información requerida sobre los aspectos de la materia a fiscalizar.
-El incumplimiento del deber de colaboración será constatado por los fiscalizadores en el acta de inspección ambiental o en el informe técnico de fiscalización ambiental, según corresponda.
