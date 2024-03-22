@@ -1,2 +1,0 @@
-Por resolución N° 120, de 22 de enero de 2021, del Servicio Nacional de Pesca y Acuicultura, se modificó la resolución exenta N° 565, de 2020 , y sus modificaciones, del Servicio Nacional de Pesca y Acuicultura, y estableció, por causa de fuerza mayor, las medidas que en dicho acto administrativo se indicaron.
-El texto íntegro de la resolución se encuentra publicado en la página de dominio electrónico del Servicio y de la Subsecretaría de Pesca y Acuicultura.
