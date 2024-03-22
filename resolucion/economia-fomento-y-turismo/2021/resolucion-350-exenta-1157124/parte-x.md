@@ -1,2 +1,0 @@
-Por resolución exenta número 350/2021, de 2 de marzo de 2021, de este Servicio, se modificó el Procedimiento remoto para la realización de auditorías de Certificación y Recertificación de los Programas de Aseguramiento de Calidad (PAC).
-El texto íntegro de la resolución indicada y su respectivo informe técnico, se encuentra publicado con esta fecha, en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.-
