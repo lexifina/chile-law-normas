@@ -1,0 +1,1 @@
+"Artículo único.- Suprímese, en el encabezamiento del inciso segundo del artículo trigésimo sexto transitorio de la ley N° 20.903 , la frase "implementados con anterioridad al año 2019 que cuenten con una acreditación mínima de tres años".".
