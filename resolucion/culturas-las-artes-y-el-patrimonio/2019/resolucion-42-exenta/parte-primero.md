@@ -1,1 +1,0 @@
-Artículo primero: La asignación correspondiente a "Actividades de fomento y desarrollo cultural" se ejecutará conforme a lo dispuesto en la Glosa Nº 12, asignación 087, ítem 03, subtítulo 24 del programa 01, capítulo 01, partida 29, del presupuesto del Ministerio de las Culturas, las Artes y el Patrimonio.
