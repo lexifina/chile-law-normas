@@ -9,5 +9,6 @@ TÍTULO III De la Estructura Académica
 TÍTULO IV De los Académicos
 TÍTULO V De la Organización de los Estudios
 TÍTULO VI Del Consejo de Evaluación
-TITULO VII Disposiciones Varias
+TÍTULO VII De la Defensoría de la Comunidad Universitaria
+TITULO VIII Disposiciones Varias
 ARTÍCULOS TRANSITORIOS DEL DFL Nº 1 de 2006

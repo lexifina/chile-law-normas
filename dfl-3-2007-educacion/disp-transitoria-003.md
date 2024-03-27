@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Las normas sobre la Defensoría de la Comunidad Universitaria entrarán en vigencia una vez se encuentre aprobado su Reglamento por parte del Senado Universitario y dictado el respectivo decreto por parte del/la Rector/a.

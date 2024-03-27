@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- La puesta en marcha de la Defensoría de la Comunidad Universitaria deberá realizarse en un plazo no superior a un año desde la completa tramitación de la modificación estatutaria y la promulgación de su reglamento.
