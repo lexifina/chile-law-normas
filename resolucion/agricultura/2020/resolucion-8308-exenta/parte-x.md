@@ -14,9 +14,7 @@
 .
 .
 .
-2.2.2. Otros productos
-.
-.
+2.2.2. Eliminado.
 3. Se aceptará para cada especie especificada en el Resuelvo N° 3 de la presente resolución, como Declaración Adicional alternativa, que:
 3.1. La/s plaga/s no está(n) presentes en el país de origen, o
 3.2. El envío proviene de área libre de la plaga, reconocida oficialmente por el Servicio.
