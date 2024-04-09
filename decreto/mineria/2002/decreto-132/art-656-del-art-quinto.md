@@ -1,1 +1,1 @@
-Artículo 656.- Se deberá impedir el acceso mediante barreras duras y señalización a sectores que se encuentren abandonados. Del mismo modo deberá procederse con respecto a los sectores o labores que no fueron considerados al momento de aprobarse el proyecto de explotación.
+Artículo 656.- Se deberá impedir el acceso mediante barreras duras y señalización a sectores que se encuentren abandonados. Del mismo modo deberá procederse con respecto a los sectores o labores que no fueron considerados al momento de autorizarse la explotación.
