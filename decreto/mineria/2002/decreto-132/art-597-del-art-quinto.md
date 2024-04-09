@@ -1,10 +1,10 @@
-Artículo 597.- La modificación mayor de un Proyecto de Explotación deberá ser informada al Servicio para su aprobación.
-Se entiende por modificación mayor, para estos efectos, a lo siguiente:
-a. Aumentos importantes de ritmos de explotación o tratamiento de minerales, entendiendo por tales, para el Proyecto de Explotación Artesanal, un exceso en su rango de producción de hasta 500 toneladas de mineral por mes y en un 50% del rango en más de dos meses durante un año corrido o natural, y una extracción acumulada anual de hasta 6.500 toneladas.
-b. Para el caso del Proyecto de Explotación Simplificado, se entenderá por modificación mayor a aumentos importantes en ritmos de producción un exceso en su rango de producción máximo en un 25% de lo aprobado, mientras no exceda el límite de 2.000 toneladas mensuales de mineral establecido para este tipo de proyecto.
-c. Para el caso del Proyecto de Explotación y/o Tratamiento, se entenderá por modificación mayor a aumentos importantes en ritmos de producción o tratamiento un exceso en su rango de producción máximo en un 25% de lo aprobado, mientras no exceda el límite de 5.000 toneladas mensuales de mineral establecido para este permiso.
-d. Cambios tecnológicos que incidan considerablemente en las condiciones de seguridad y salubridad del proceso minero, por ejemplo, la inclusión de sistemas de electrificación; cambio de ventilación natural a forzada; la dimensión de los equipos, entre otros.
-e. Cambios de diseño y/o de métodos de explotación o tratamiento o secciones de labores mineras aprobadas por el Servicio, cambios en los volúmenes y diseños de los acopios de minerales y estériles.
-f. Extensión de las labores de explotación fuera del ámbito de la concesión que ampara originalmente al proyecto, y
-g. Nuevos lugares de ubicación de acopios y/o nuevos puntos de extracción mientras no se extienda el rango máximo de producción de acuerdo al tipo de permiso.
-Las modificaciones mayores deberán ser informadas al Servicio para su aprobación, en cuyo caso se deberán presentar todos aquellos antecedentes que tengan directa relación con lo que se modifica o incorpora al proyecto. La letra g) de este artículo se tramitará y aprobará conforme el procedimiento abreviado del artículo 605 de este Reglamento.
+Artículo 597.- Independientemente de la capacidad de extracción o producción, se deberá presentar un Proyecto Minero (PM) en los siguientes casos:
+a. Una explotación minera que contempla el adelgazamiento, reducción de sección o recuperación de pilares.
+b. Una explotación en minas subterráneas que considere el ingreso a caserones explotados y donde no exista control de techos o cajas.
+c. Una explotación a rajo abierto que considere el ingreso o explotación próxima a sectores con taludes verticales naturales o bancos de gran altura sin control para evitar su desmoronamiento.
+d. Aquellas explotaciones mineras que correspondan a lavaderos o que contemplen intervención de cauces de ríos, esteros, embalses o acumulaciones de agua en general.
+e. Aquellas explotaciones mineras que consideren métodos de extracción con hundimiento de bloques o micro-bloques, y que su proyección en superficie sea susceptible de generar subsidencias.
+f. Los proyectos de retiro o explotación de desmontes, relaves antiguos o preexistentes, disfrutes o depósitos de baja ley o estériles preexistentes.
+g. Una explotación minera que contempla su desarrollo al interior de una ciudad o centro urbano, o cuya proximidad sea inferior a quinientos (500) metros de zonas pobladas.
+h. Proyectos subterráneos que involucren secciones de socavones que excedan los cuatro (4) metros de altura y/o cuatro (4) metros de ancho.
+i. Proyectos de minería a rajo abierto o canteras que involucren bancos por sobre los cinco (5) metros de altura.
