@@ -1,2 +1,1 @@
-Artículo 612.- El Servicio pondrá a disposición de las empresas y productores mineros en la página web del Servicio y en sus direcciones regionales, guías que orienten la elaboración de métodos de explotación conforme lo exige este Título y también modelos o formatos de los procedimientos señalados en el artículo 609 letra b) del presente Reglamento y otros que el Servicio estime necesario. También pondrá a disposición de las empresas, productores mineros y trabajadores formatos de análisis de riesgo de la tarea.
-Las guías, modelos y formatos referidos en el inciso anterior deberán ser aprobados previamente por resolución del Servicio.
+Artículo 612.- Derogado.
