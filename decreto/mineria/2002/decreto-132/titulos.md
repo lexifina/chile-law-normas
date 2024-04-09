@@ -61,7 +61,7 @@ TITULO XIII SANCIONES
 TITULO XIV DISPOSICIONES FINALES
 Título XV Normas de seguridad minera aplicables a faenas mineras que indica
 Capítulo primero Ámbito de aplicación
-Capítulo segundo Del proyecto minero y del inicio de la actividad minera
+Capítulo segundo De los permisos y la iniciación de actividades mineras
 Capítulo tercero Normas Generales
 Párrafo 1. Obligaciones de las empresas
 Capítulo cuarto Normas de diseño y operaciones en minería
