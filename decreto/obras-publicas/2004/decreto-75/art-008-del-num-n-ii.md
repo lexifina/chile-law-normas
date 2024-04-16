@@ -13,5 +13,6 @@ j) Calificación alcanzada en cada uno de los contratos ejecutados para el Minis
 k) Registros en que se encuentre inscrita en otras instituciones señalando especialidades y categorías;
 l) Capacidad económica;
 m) Copia o fotocopia legalizada de la declaración de impuesto anual a la Renta, correspondiente al año tributario respectivo;
-n) Autorización del contratista para que el Jefe del Departamento de Registros pueda solicitar al SII una certificación de su declaración de renta, y
-ñ) Cualquiera otra información que pueda exigir el Ministerio para precisar, aclarar o verificar la idoneidad del contratista en relación a lo establecido en las letras anteriores.
+n) Autorización del contratista para que el Jefe del Departamento de Registros pueda solicitar al SII una certificación de su declaración de renta;
+ñ) Declaración jurada mediante la cual se deje constancia de la singularización de los contratistas con que se encuentra relacionado, según lo definido en el Nº 45 del artículo 4º de este reglamento, o de que no se halla en esa circunstancia, y
+o) Cualquiera otra información que pueda exigir el Ministerio para precisar, aclarar o verificar la idoneidad del contratista en relación a lo establecido en las letras anteriores.
