@@ -1,1 +1,0 @@
-VI. Determínase que, en caso de ausencia temporal del Delegado de Protección de Datos Personales, el Contralor General de Carabineros designará en su reemplazo, preferentemente, a un Oficial Jefe o Superior del Escalafón de Orden y Seguridad o del Escalafón de Justicia, cualquiera fuere su dotación o dependencia.
