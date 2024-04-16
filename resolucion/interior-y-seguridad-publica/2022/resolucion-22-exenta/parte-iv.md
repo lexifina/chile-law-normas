@@ -1,1 +1,0 @@
-IV. Precísase que todo estamento institucional deberá prestar plena colaboración al Oficial Superior (J) designado como Delegado de Protección de Datos Personales, para el cumplimiento de su cometido, y que toda nueva normativa interna que se refiera a datos personales ha de ajustarse a la Política de protección que se dicte.
