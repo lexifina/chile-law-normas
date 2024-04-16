@@ -1,1 +1,0 @@
-I. Desígnase al Coronel (J) Heriberto Andrés Navarro Vásquez de dotación de la Contraloría General de Carabineros, como Delegado de Protección de Datos Personales de Carabineros de Chile, en carácter de titular, quien en ejercicio de esta designación dependerá directamente del Contralor General de Carabineros de Chile.
