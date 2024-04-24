@@ -4,13 +4,6 @@ Fabricante : Industria Electrónica Eko-Maiko Limitada.
 Dirección : Rengo 538, Ñuñoa, Santiago, Chile. Teléfono: 2-2205-2115.
 Marca y modelo del Taxímetro: Eko-Maiko, modelo EM-800.
 Código de Acreditación: 3CV-ATX-EM-EM8-2014-001.
-Fabricante : Pablo Freymuth Fuentes.
-Dirección : Salomón Sack 914, Independencia,
-Santiago, Chile.
-Teléfono: +562-2401-5246.
-Marca y modelo del
-Taxímetro : Clinitaxi, modelo Metrix F-185
-Código de Acreditación : 3CV-ATX-CN-MF1-2018-003.
 Fabricante : Industria Electrónica Eko-Maiko Limitada.
 Dirección : Rengo 538, Ñuñoa, Santiago, Chile.
 Teléfono : +562-2205-2115.
