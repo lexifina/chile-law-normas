@@ -15,28 +15,40 @@ Sector 2 (solo AP) corresponde a Parcelación Hijuela Cuarta de Fundo Las Casas 
 Se definen IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13 e IN14: como los polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai * IIPC + bi * IIPBI + ci * IIPPI
 donde:
-IIPC: Índice del Índice de Precios al Consumidor,
-o el que lo reemplace, calculado como
-IPC/IPCo, en que IPC es el Índice de
-Precios al Consumidor, publicado por el INE
-e IPCo el correspondiente a diciembre de
-2018, IPCo = 100,64 (Base, anual 2018=100).
-IIPBI: Índice del Índice de Precios de Bienes
-Importados Sector Manufacturero, o el que
-lo reemplace, calculado como IPBI/IPBIo,
-en que IPBI es el índice de Precios de
-Bienes Importados Sector Manufacturero,
-informado por el INE e IPBIo el
-correspondiente a diciembre de 2018,
-IPBIo = 131,24 (Base, noviembre 2007=100).
-IIPPI: Índice del Índice de Precios de Productor
-Sector Industria Manufacturera, o el que
-lo reemplace, calculado como IPPI/IPPIo,
-en que IPPI es el Índice de Precios de
-Productor Sector Industria Manufacturera,
-publicado por el INE e IPPIo el
-correspondiente a diciembre de 2018,
-IPPIo = 114,69 (Base, anual 2014=100).
+IIPC: Índice del Índice de Precios
+al Consumidor, o el que lo
+reemplace, calculado como
+IPC/IPCo, en que IPC es el
+Índice de Precios al Consumidor,
+publicado por el INE e IPCo
+el correspondiente a diciembre
+de 2018, IPCo = 100,64
+(Base, anual 2018=100).
+IIPBI: Índice del Índice de Precios
+de Bienes Importados Sector
+Manufacturero, o el que lo
+reemplace, calculado como
+IPBI/IPBIo, en que IPBI
+es el índice de Precios de
+Bienes Importados Sector
+Manufacturero, informado
+por el INE e IPBIo el
+correspondiente a diciembre
+de 2018, IPBIo = 131,24
+(Base, noviembre 2007=100).
+IIPPI: Índice del Índice de Precios
+de Productor Sector Industria
+Manufacturera, o el que lo
+reemplace, calculado como
+IPPI/IPPIo, en que IPPI
+es el Índice de Precios
+de Productor Sector
+Industria Manufacturera,
+publicado por el INE e
+IPPIo el correspondiente
+a diciembre de 2018,
+IPPIo = 114,69
+(Base, anual 2014=100).
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi:
 2. CONDICIONES DE APLICACIÓN DE LOS CARGOS TARIFARIOS DE LOS SERVICIOS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS
 Las tarifas a cobrar a los usuarios finales corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto 1.1, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
@@ -144,4 +156,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122º del DS MOP Nº 1.199/04.
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 4 de febrero del año 2020, las que tendrán una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el decreto supremo del Ministerio de Economía, Fomento y Turismo Nº 21/2015 , a partir del 4 de febrero del año 2020.
+Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2º del artículo 12º del DFL MOP Nº 70/88, déjese sin efecto el decreto supremo del Ministerio de Economía, Fomento y Turismo Nº 21/2015, a partir del 4 de febrero del año 2020.
