@@ -1,240 +1,455 @@
 I. Apruébense las siguientes Normas Técnico Administrativas para la aplicación del Arancel del Régimen de Prestaciones de Salud en la Modalidad de libre elección.
 1. DEFINICIONES
 Para efectos de la presente Resolución los términos que a continuación se indican tendrán el sentido que se señala, y los plazos de días en los que se hace mención en la presente norma se entenderán en días hábiles, salvo disposiciones expresas en contrario, sin perjuicio de las demás definiciones contenidas para materias específicas en las presentes Normas:
-a) "Libro II": Libro II del Decreto con Fuerza de
-Ley Nº 1 del 2005, del Ministerio de Salud,
-que fija texto refundido, coordinado y
-sistematizado de la Ley Nº 18.469, que crea
-el Régimen de Prestaciones de Salud.
-b) "Reglamento": El Decreto Supremo Nº 369 de
-1985, del Ministerio de Salud, que aprobó
-el Reglamento del Régimen de Prestaciones
+a) "Libro II": Libro II del
+Decreto con Fuerza de
+Ley Nº 1 del 2005, del
+Ministerio de Salud,
+que fija texto
+refundido, coordinado
+y sistematizado de la
+Ley Nº 18.469, que crea
+el Régimen de
+Prestaciones de Salud.
+b) "Reglamento": El Decreto
+Supremo Nº 369 de
+1985, del Ministerio
+de Salud, que aprobó
+el Reglamento del
+Régimen de Prestaciones
 de Salud.
-c) "El Fondo" o "FONASA": el Fondo Nacional de
+c) "El Fondo" o "FONASA":
+el Fondo Nacional de
 Salud.
-d) "Modalidad Libre Elección" o M.L.E.: Una de las
-dos Modalidades de Atención que establece el
-Libro II, bajo la tuición y fiscalización del
-Fondo Nacional de Salud, en la cual el
-beneficiario elige libremente al profesional
-y/o entidad, del sector público o privado, que
-se encuentre inscrito en el Rol de FONASA,
-haya celebrado convenio con éste y
-otorgue las prestaciones que se requieran.
-e) "Rol": La nómina de Profesionales y entidades
-o establecimientos inscritos a que se refiere
-el artículo 143 del Libro II.
-f) "Profesional": Persona natural con título
-emitido por una universidad reconocida por el
-Estado o por una universidad extranjera, que de
-acuerdo a la normativa jurídica vigente la
-habilita legalmente para otorgar prestaciones
-de salud del arancel a que se refiere el
-artículo 159 del Libro II del DFL
-Nº 1/2005, del Ministerio de Salud.
-g) "Entidad o Establecimiento": Institución
-asistencial de salud constituida por persona
-jurídica, privada o pública, que se encuentre
-inscrita en el Rol de FONASA, y que haya
-celebrado convenio con éste, para otorgar
-prestaciones de salud mediante la Modalidad de
-libre elección.
-Deberá contar con infraestructura, equipamiento
-y personal, cumpliendo con los requisitos
-establecidos en la resolución sobre
-procedimiento de celebración de convenios que
-para estos efectos dicta el Fondo Nacional de
-Salud.
-h) "Arancel": El conjunto formado por el catálogo
-de prestaciones y conjunto de prestaciones de
-salud, del Libro II del D.F.L. Nº 01 de 2005,
-su clasificación, codificación y valores
-establecidos en la resolución exenta N°176/99
-de los Ministerios de Salud y de Hacienda y
-sus modificaciones posteriores.
-El Arancel se divide en títulos y en ellos
-cada prestación o conjunto de prestaciones, se
-identifica con un código de siete dígitos que
-representa lo siguiente:
-- El primer y segundo dígito del código de la
-prestación identifican el grupo.
-- El tercer y cuarto dígito del código de la
-prestación identifican el subgrupo.
-- El quinto, sexto y séptimo dígito
-identifican dentro de cada subgrupo, el
-código específico de la prestación.
-En general, los grupos del Arancel se han
-estructurado en una forma que puedan identificar
-y agrupar las prestaciones y el conjunto de
-prestaciones de salud correspondientes a
-diferentes áreas, tales como, atención abierta,
-atención cerrada, laboratorio clínico,
-imagenología, profesiones, especialidades
+d) "Modalidad Libre
+Elección" o M.L.E.:
+Una de las dos
+Modalidades de Atención
+que establece el
+Libro II, bajo la
+tuición y fiscalización
+del Fondo Nacional de
+Salud, en la cual el
+beneficiario elige
+libremente al profesional
+y/o entidad, del sector
+público o privado, que
+se encuentre inscrito
+en el Rol de FONASA,
+haya celebrado convenio
+con éste y otorgue las
+prestaciones que se
+requieran.
+e) "Rol": La nómina de
+Profesionales y entidades
+o establecimientos
+inscritos a que se refiere
+el artículo 143 del
+Libro II.
+f) "Profesional": Persona
+natural con título
+emitido por una
+universidad reconocida
+por el Estado o por una
+universidad extranjera,
+que de acuerdo a la
+normativa jurídica
+vigente la habilita
+legalmente para otorgar
+prestaciones de salud
+del arancel a que se
+refiere el artículo
+159 del Libro II del
+DFL Nº 1/2005, del
+Ministerio de Salud.
+g) "Entidad o Establecimiento":
+Institución asistencial
+de salud constituida
+por persona jurídica,
+privada o pública,
+que se encuentre
+inscrita en el Rol
+de FONASA, y que haya
+celebrado convenio con
+éste, para otorgar
+prestaciones de salud
+mediante la Modalidad
+delibre elección.
+Deberá contar con
+infraestructura,
+equipamiento
+y personal, cumpliendo
+con los requisitos
+establecidos en la
+resolución sobre
+procedimiento de
+celebración de
+convenios que
+para estos efectos
+dicta el Fondo Nacional
+de Salud.
+h) "Arancel": El conjunto
+formado por el catálogo
+de prestaciones y
+conjunto de prestaciones
+de salud, del Libro
+II del D.F.L. Nº 01 de
+2005, su clasificación,
+codificación y valores
+establecidos en la
+resolución exenta N°176/99
+de los Ministerios
+de Salud y de Hacienda y
+sus modificaciones
+posteriores.
+El Arancel se divide
+en títulos y en ellos
+cada prestación o
+conjunto de prestaciones,
+se identifica con un
+código de siete dígitos
+que representa lo
+siguiente:
+- El primer y segundo
+dígito del código
+de la prestación
+identifican el grupo.
+- El tercer y cuarto
+dígito del código
+de la prestación
+identifican el
+subgrupo.
+- El quinto, sexto y
+séptimo dígito
+identifican dentro
+de cada subgrupo,
+el código específico
+de la prestación.
+En general, los grupos
+del Arancel se han
+estructurado en una
+forma que puedan identificar
+y agrupar las prestaciones
+y el conjunto de
+prestaciones de salud
+correspondientes a
+diferentes áreas, tales
+como, atención abierta,
+atención cerrada, laboratorio
+clínico, imagenología,
+profesiones, especialidades
 médicas, etc.
-i) "Atención Electiva o Programada": Es aquella
-atención de salud que se realiza en la fecha
-y hora que el profesional o entidad acuerde
-con el beneficiario, y que puede ser postergada,
-sin afectar la evolución o estado de un
-paciente. Las prestaciones electivas o
-programadas, no recibirán recargo, aunque se
-efectúen fuera de horario hábil.
-j) "Atenciones con recargo arancelario":
-Corresponden a aquellas atenciones realizadas
-en días festivos o fuera de horario hábil, y que
-por las condiciones clínicas del paciente, y que
-por expresa indicación y calificación médica,
-deben efectuarse de inmediato sin sufrir
-postergaciones y que no constituyan una
-emergencia-urgencia en los términos
-definidos a continuación, y en el punto 28
+i) "Atención Electiva o
+Programada": Es aquella
+atención de salud
+que se realiza en la
+fecha y hora que el
+profesional o entidad
+acuerde con el beneficiario,
+y que puede ser
+postergada, sin afectar
+la evolución o estado
+de un paciente. Las
+prestaciones electivas o
+programadas, no recibirán
+recargo, aunque se
+efectúen fuera de
+horario hábil.
+j) "Atenciones con recargo
+arancelario":
+Corresponden a
+aquellas atenciones
+realizadas en días festivos
+o fuera de horario hábil,
+y que por las condiciones
+clínicas del paciente,
+y que por expresa indicación
+y calificación médica,
+deben efectuarse de
+inmediato sin sufrir
+postergaciones y que
+no constituyan una
+emergencia-urgencia
+en los términos
+definidos a continuación,
+y en el punto 28
 de estas normas.
-k) "Horario hábil": Es aquel período de tiempo
-que se extiende desde las 8:00 a las 20 horas
-en días no festivos y sábados de 8:00 a 13
-horas, salvo las excepciones que contempla
+k) "Horario hábil": Es
+aquel período de tiempo
+que se extiende desde
+las 8:00 a las 20 horas
+en días no festivos y
+sábados de 8:00 a 13
+horas, salvo las
+excepciones que contempla
 el Arancel.
-l) "Fiscalización de la M.L.E.": Atribución
-del Fondo Nacional de Salud establecida en
-el art. 143 del DFL1 /2005 en su Libro II,
-que fija texto refundido, coordinado y
-sistematizado del Decreto Ley N°2.763/79,
-de la Ley N°18.933 y de la Ley N°18.469.
-m) "Secreto Profesional": Es el deber que
-tienen los profesionales de mantener en
-absoluta reserva las informaciones, hechos
-y datos revelados por la persona que ha
-sido atendida, o que obtengan con
-ocasión de la atención prestada a un
+l) "Fiscalización de la
+M.L.E.": Atribución
+del Fondo Nacional de
+Salud establecida en
+el art. 143 del DFL1
+/2005 en su Libro II,
+que fija texto refundido,
+coordinado y
+sistematizado del
+Decreto Ley N°2.763/79,
+de la Ley N°18.933 y
+de la Ley N°18.469.
+m) "Secreto Profesional": Es
+el deber que
+tienen los profesionales
+de mantener en
+absoluta reserva las
+informaciones, hechos
+y datos revelados por
+la persona que ha
+sido atendida, o que
+obtengan con
+ocasión de la atención
+prestada a un
 paciente.
-El secreto profesional es un derecho objetivo
-del paciente, que el profesional está obligado
-a respetar en forma absoluta, por ser un derecho
-natural, no prometido ni pactado.
-El profesional sólo podrá informar, cuando así
-lo establezcan las leyes, o sea imprescindible
-para salvar la vida del paciente, de sus
-familiares y contactos, o cuando los datos
-sean necesarios para la determinación u
-otorgamiento de beneficios de salud que
-correspondan a sus titulares conforme
-preceptúa el art. 10 de la Ley 19.628.
-También podrá tener acceso a información
-reservada o confidencial, el profesional
-que actúe en cumplimiento de funciones
-administrativas, legales o judiciales,
-quedando sujeto por ello al secreto
+El secreto profesional
+es un derecho objetivo
+del paciente, que el
+profesional está obligado
+a respetar en forma
+absoluta, por ser un derecho
+natural, no prometido
+ni pactado.
+El profesional sólo podrá
+informar, cuando así
+lo establezcan las leyes,
+o sea imprescindible
+para salvar la vida del
+paciente, de sus
+familiares y contactos,
+o cuando los datos
+sean necesarios para
+la determinación u
+otorgamiento de beneficios
+salud que
+correspondan a sus
+titulares conforme
+preceptúa el art. 10
+de la Ley 19.628.
+También podrá tener
+acceso a información
+reservada o confidencial,
+el profesional
+que actúe en cumplimiento
+de funciones
+administrativas, legales
+o judiciales,
+quedando sujeto por
+ello al secreto
 profesional.
-n) "Recién Nacido, Lactante, Niño": Se considerará
-como recién nacido (R.N.) hasta los 28 días de
-vida, Lactante al menor de 2 años y Niño al
+n) "Recién Nacido, Lactante,
+Niño": Se considerará
+como recién nacido (R.N.)
+hasta los 28 días de
+vida, Lactante al menor
+de 2 años y Niño al
 menor de 15 años.
-ñ) Las órdenes de atención o bonos, son documentos
-nominados con nombre y RUT del beneficiario
-y del prestador, que contiene código de
-prestaciones y valores, que constituyen el
-único medio de pago para las prestaciones
-que se otorguen a través de la modalidad de
-libre elección, son emitidas en sucursal de
-Fonasa, sitio web habilitado o por convenio
-con tercero (entidad delegada o prestador
-de libre elección), mediante soporte de
-papel o digitalmente, y también permiten
-al Fondo requerir al prestador la devolución
-del dinero pagado por ellas, en caso de
+ñ) Las órdenes de
+atención o bonos, son
+documentos nominados con
+nombre y RUT del beneficiario
+y del prestador, que
+contiene código de
+prestaciones y valores,
+que constituyen el
+único medio de pago para
+las prestaciones
+que se otorguen a través
+de la modalidad de
+libre elección, son
+emitidas en sucursal de
+Fonasa, sitio web
+habilitado o por convenio
+con tercero (entidad
+delegada o prestador
+de libre elección),
+mediante soporte de
+papel o digitalmente, y
+también permiten
+al Fondo requerir al
+prestador la devolución
+del dinero pagado
+por ellas, en caso de
 prestaciones no realizadas
-o) "Programa de Atención de Salud": Es un documento
-emitido y valorizado por el Fondo Nacional de
-Salud o por un tercero en convenio (entidad
-delegada o prestador de libre elección), que
-registra el total de las prestaciones de salud
-del arancel de la modalidad de libre elección,
-otorgadas a un beneficiario, en un tiempo
+o) "Programa de Atención de
+Salud": Es un documento
+emitido y valorizado por
+el Fondo Nacional de
+Salud o por un tercero
+en convenio (entidad
+delegada o prestador de
+libre elección), que
+registra el total de
+las prestaciones de salud
+del arancel de la modalidad
+de libre elección,
+otorgadas a un beneficiario,
+en un tiempo
 determinado.
 2. INSCRIPCIÓN EN EL ROL DE LA M. L. E.
 2.1. Normas Generales.
-a) Para que los profesionales y entidades puedan
-atender en Modalidad Libre Elección, deberán
-suscribir previamente un convenio con el Fondo,
-el que estará sometido a las disposiciones
-contenidas en los artículos 142 y 143 del
-Libro II, al Reglamento del Régimen de
-Prestaciones de salud y a las exigencias técnicas
-y administrativas presentes y futuras
+a) Para que los profesionales
+y entidades puedan
+atender en Modalidad
+Libre Elección, deberán
+suscribir previamente
+un convenio con el Fondo,
+el que estará sometido
+a las disposiciones
+contenidas en los
+artículos 142 y 143
+del Libro II, al
+Reglamento del Régimen
+de Prestaciones de salud y a las
+exigencias técnicas
+y administrativas
+presentes y futuras
 fijadas por el Fondo.
-b) El convenio es un acuerdo de voluntades
-destinado a crear derechos y obligaciones,
-acuerdo que debe ser de interés y beneficio
-para ambos contratantes y cuya suscripción no
-es obligatoria para el Fondo.
-De acuerdo a ello, la ponderación de los
-antecedentes para la aceptación o rechazo
-de las solicitudes de inscripción, se efectuará
-conforme a los mecanismos establecidos por el
-Fondo, otorgando un trato igualitario a los
-solicitantes, tanto respecto de los aspectos
-legales como técnicos, y resguardando en todo
-caso, que no se burlen los mecanismos de
-fiscalización y sanciones que utiliza
-el Fondo con sus prestadores como por ejemplo,
-cambiando razón social, pero manteniendo a
-similares socios, profesionales y/o
+b) El convenio es un
+acuerdo de voluntades
+destinado a crear
+derechos y obligaciones,
+acuerdo que debe ser
+de interés y beneficio
+para ambos contratantes
+y cuya suscripción no
+es obligatoria
+para el Fondo.
+De acuerdo a ello,
+la ponderación de los
+antecedentes para la
+aceptación o rechazo
+de las solicitudes
+de inscripción, se
+efectuará conforme a
+los mecanismos
+establecidos por el
+Fondo, otorgando un
+trato igualitario a los
+solicitantes, tanto
+respecto de los aspectos
+legales como técnicos,
+y resguardando en todo
+caso, que no se burlen
+los mecanismos de
+fiscalización y
+sanciones que utiliza
+el Fondo con sus
+prestadores como por
+ejemplo, cambiando
+razón social, pero
+manteniendo a
+similares socios,
+profesionales y/o
 responsables del convenio.
-c) Los profesionales, establecimientos y
-entidades asistenciales inscritos
-quedan obligados, por la sola inscripción,
-a aceptar como máxima retribución por
-sus servicios, los valores del arancel
-correspondiente al respectivo grupo,
-salvo que, para determinadas prestaciones,
-el Ministerio de Salud, mediante decreto
-supremo, autorice, respecto de ellas,
-una retribución mayor a la del arancel.
-d) Los prestadores (profesionales y entidades) que
-tengan convenio de inscripción en el rol del
-Fondo, deberán cumplir con las instrucciones
-impartidas por la Superintendencia de Salud
-informando a los beneficiarios del Libro II,
-que se les ha confirmado el diagnóstico de
-alguno de los problemas de salud contenidos en
-las garantías explícitas de salud. A contar de
-esta confirmación, tendrán derecho a tales
-garantías y para lo cual, deberán ingresar a
-través de un consultorio de atención primaria
-y continuar la atención en la red asistencial
-pública de salud de prestadores que le
+c) Los profesionales,
+establecimientos y
+entidades asistenciales
+inscritos quedan obligados,
+por la sola inscripción,
+a aceptar como máxima
+retribución por sus
+servicios, los valores del
+arancel correspondiente
+al respectivo grupo,
+salvo que, para
+determinadas prestaciones,
+el Ministerio de Salud,
+mediante decreto
+supremo, autorice,
+respecto de ellas,
+una retribución mayor
+a la del arancel.
+d) Los prestadores
+(profesionales y entidades)
+que tengan convenio
+de inscripción en el
+rol del Fondo, deberán
+cumplir con las instrucciones
+impartidas por la
+Superintendencia de Salud
+informando a los
+beneficiarios del Libro II,
+que se les ha confirmado
+el diagnóstico de
+alguno de los problemas
+de salud contenidos en
+las garantías explícitas
+de salud. A contar de
+esta confirmación, tendrán
+derecho a tales
+garantías y para lo
+cual, deberán ingresar a
+través de un consultorio
+de atención primaria
+y continuar la atención
+en la red asistencial
+pública de salud de
+prestadores que le
 corresponda.
-El Fondo Nacional de Salud informará a la
-Superintendencia el incumplimiento de dichas
-instrucciones cada vez que tome conocimiento
+El Fondo Nacional de
+Salud informará a la
+Superintendencia el
+incumplimiento de dichas
+instrucciones cada vez
+que tome conocimiento
 de ello.
-e) En el caso de prestadores que no presenten
-cobranza de órdenes o bonos de atención de
-Salud, en un plazo de doce meses, se entenderá
-que el convenio suscrito para atención en la
-Modalidad de Libre Elección, se encuentra en
-condición de "inactivo", pudiendo el prestador
-reactivar los cobros de prestaciones en
-cualquier momento, en la medida que se
-mantengan las condiciones técnicas iniciales
-del convenio, y no existan sanciones o medidas
-administrativas pendientes de cumplimiento.
-En caso que la condición de inactivo supere 5
-años, el Fondo determinará previa evaluación
-de las competencias, infraestructura e
-instalaciones, del prestador, si para la
-reactivación se requerirá la celebración de
-un nuevo convenio de inscripción.
-2.2 Inscripción de Profesionales y Convenios.
-a) Los profesionales al momento de
-solicitar la inscripción en el rol
-que lleva el Fondo, deberán indicar el
-o los grupos o niveles 1, 2 o 3, en
-que efectuarán las prestaciones de
-salud; completarán los formularios
-dispuestos para el efecto y adjuntarán
-la documentación que exija la resolución
-de convenios dictada por el Fondo. En
+e) En el caso de prestadores
+que no presenten
+cobranza de órdenes
+o bonos de atención de
+Salud, en un plazo de
+doce meses, se entenderá
+que el convenio suscrito
+para atención en la
+Modalidad de Libre
+Elección, se encuentra en
+condición de "inactivo",
+pudiendo el prestador
+reactivar los cobros
+de prestaciones en
+cualquier momento, en
+la medida que se
+mantengan las condiciones
+técnicas iniciales
+del convenio, y no existan
+sanciones o medidas
+administrativas pendientes
+de cumplimiento.
+En caso que la condición
+de inactivo supere 5
+años, el Fondo determinará
+previa evaluación
+de las competencias,
+infraestructura e
+instalaciones, del
+prestador, si para la
+reactivación se requerirá
+la celebración de
+un nuevo convenio de
+inscripción.
+2.2 Inscripción de Profesionales
+y Convenios.
+a) Los profesionales
+al momento de
+solicitar la inscripción
+en el rol que lleva el Fondo,
+deberán indicar el o los grupos
+o niveles 1, 2 o 3, en
+que efectuarán las
+prestaciones de
+salud; completarán los
+formularios dispuestos para
+el efecto y adjuntarán
+la documentación que exija
+la resolución de convenios
+dictada por el Fondo. En
 los formularios, se indicará:
 Nombre completo, RUT y nacionalidad.
 . Título profesional, fecha de título y
@@ -471,7 +686,7 @@ determine.
 a) Se entenderán, como tal, los datos específicos que respaldan la ejecución de una prestación de salud efectuada y presentada a cobro por un prestador inscrito en el rol de la Modalidad de libre elección.
 b) Respaldos en ficha del paciente: La ficha clínica es un documento único, ordenado y completo, que en forma física o electrónica, consigna los antecedentes personales del paciente, su historia clínico-médica, y otros datos sensibles, que son indispensables para el juicio acabado de la enfermedad actual, y para determinar el otorgamiento de los beneficios de salud, contemplados en el Régimen General de Prestaciones de Salud.
 En ese sentido, el registro pertinente en ficha es el único instrumento con que el Fondo puede verificar la realización de las prestaciones efectuadas en cumplimiento a las normas que regulan la modalidad y la procedencia o no, del pago por prestaciones cobradas. Este documento en ningún caso podrá ser adulterado, quedará en poder del prestador y debe estar permanentemente a disposición del Fondo cuando le sea requerido.
-c) Los profesionales deberán registrar, en la ficha clínica, todas las atenciones que realizan al paciente, en estricto orden cronológico, y conservarán las diferencias generales propias del tipo de atención de que se trate, y según las consideraciones siguientes:
+c) Los profesionales deberán registrar, en la ficha clínica, todas las atenciones que realizan al paciente, en estricto orden cronológico, y de efectuarse prestaciones con distinto código el mismo día, deberán consignar el registro de respaldo de cada una de ellas y su hora de realización. En el caso de efectuarse prestaciones domiciliarias siempre que se encuentren suscritas en el convenio del prestador, se deberá indicar la dirección en la cual se otorgó dicha prestación, asimismo, deberán conservar las diferencias generales propias del tipo de atención de que se trate, y según las consideraciones siguientes:
 c.1 Fichas de atención cerrada (hospitalizada), que permitirán registrar a lo menos los datos de identificación del beneficiario, la información del ingreso del enfermo al establecimiento asistencial, las atenciones otorgadas, la identificación completa de los profesionales tratantes, los medicamentos administrados, los procedimientos y cirugías practicadas, los resultados de exámenes de laboratorio, imagenología, anatomía patológica. En caso de no disponerse de este registro, las prestaciones se tendrán por no efectuadas, salvo que el prestador acredite fehacientemente que las prestaciones fueron realizadas.
 c.2 Fichas de atención abierta (ambulatoria), que permiten registrar los datos de identificación del beneficiario, la fecha de atención, la identificación completa del profesional que otorga la prestación y el tipo de prestación de salud que se le ha otorgado en consultas individuales, centros médicos generales, centros de especialidad o en su domicilio, constituido éste documento, como el instrumento único de respaldo, para las atenciones cobradas.
 Adicionalmente, se podrán anotar instrucciones del profesional tratante, en cuadernos de registro simple, para los padres de menores atendidos; para embarazadas en control complementario en otra especialidad o consultorio; para la familia de beneficiarios atendidos en su domicilio; y para otras atenciones ambulatorias similares a las descritas. Este tipo de registro no reemplaza, en ningún caso, a la ficha ambulatoria descrita en párrafo anterior.
@@ -487,7 +702,7 @@ e) Revisión y Fiscalización de Programas y Órdenes de Atención de Salud.
 El Fondo podrá revisar los Programas y Órdenes de Atención de Salud, estando facultada esta Institución, para solicitar mayores antecedentes en los casos que estime conveniente.
 El Fondo Nacional de Salud, para ejercer su facultad fiscalizadora, podrá solicitar al profesional o entidad, copia de la ficha clínica, protocolo de intervención quirúrgica y cualquier otro antecedente, adoptando todas las medidas que sean necesarias para garantizar el secreto profesional, considerando fundamentalmente criterios técnicos en su revisión.
 Los profesionales o directores de las entidades asistenciales, estarán obligados a enviar la documentación antes mencionada y que sea requerida por el Fondo para su revisión, en un plazo no superior a cinco días hábiles contados de la fecha de solicitud. Para todos los efectos legales, los antecedentes clínicos tendrán el carácter de reservados.
-f) En la eventualidad de que un beneficiario, por su propia voluntad decida renunciar a su derecho de hacer uso de la modalidad de libre elección, con un determinado prestador inscrito en dicha modalidad, deberá manifestarlo por escrito y el prestador deberá disponer de este documento, cuando le sea requerido por el Fondo.
+f) En la eventualidad de que un beneficiario, por su propia voluntad decida renunciar a su derecho de hacer uso de la modalidad de libre elección, con un determinado prestador inscrito en dicha modalidad, deberá manifestarlo por escrito y el prestador deberá disponer de este documento, cuando le sea requerido por el Fondo. Esta regla aplica a todo evento.
 5. PRÉSTAMOS MÉDICOS
 Los afiliados al Régimen de Prestaciones de Salud de acuerdo a lo señalado en el Libro II, tendrán derecho a solicitar al Fondo el otorgamiento de préstamos, de conformidad al D. S. N° 369 de 1985, de Salud, destinados a financiar total o parcialmente, aquella parte del valor de las prestaciones que les corresponda pagar, y que requieran para sí o para los beneficiarios que de ellos dependan, en las condiciones que se establecen a continuación:
 a) Para acceder a préstamos médicos, los afiliados personalmente presentarán una solicitud al Fondo, debidamente firmada. En los casos que los afiliados no puedan concurrir personalmente, podrán delegar la tramitación del mismo en otra persona, que en ningún caso podrá ser el prestador o representantes del mismo. Constituyen una excepción a esta norma, las situaciones que expresamente se encuentran autorizadas por el Fondo.
@@ -788,20 +1003,6 @@ el estudio de toda la extremidad
 o el estudio de uno o más
 segmentos y/o articulaciones de una
 misma extremidad.
-. El Fondo podrá autorizar la
-valorización en forma conjunta
-de las prestaciones códigos
-0405001 y 0405008, para los
-casos especiales que se
-justifiquen técnicamente.
-y se pagará la primera
-prestación al 100% y la
-segunda al 50%.
-. No corresponde el cobro de
-Angioresonancia venosa y
-arterial por separado. El
-código 0405008, incluye
-ambas fases.
 g) La prestación código 0403007, TAC Orbitas
 Maxilofacial", incluye cavidades perinasales.
 h) La prestación Videofluoroscopia para estudio de deglución código 04-01-073, deberá ser efectuada por médico especialista Radiólogo, deberá realizarse el registro con video de la deglución.
@@ -863,11 +1064,10 @@ f) Para la emisión de prescripción médica, el médico tratante deberá regist
 Deberá el prestador mantener la orden médica por un plazo no inferior a 5 años, desde la fecha de cobro de la prestación.
 g) El código arancelario, 06-01-101, Evaluación Kinesiológica Integral, en atención ambulatoria, no requiere que la orden médica señale expresamente la evaluación integral por parte del profesional, sin embargo, para acceder al cobro de la prestación deberá contar con la prescripción médica, que señala la derivación terapéutica por parte del profesional tratante, en los casos de atención cerrada, esta prestación requiere de una orden de derivación médica y/o indicación en la Ficha Clínica.
 h) Eventualmente, si un paciente requiere prolongar un tratamiento kinesiológico ambulatorio, el médico tratante deberá extender una nueva orden médica, excepto para los beneficiarios inscritos en el Registro Nacional de Discapacidad y que pertenezcan a FONASA, quienes podrán acceder a estas prestaciones sin tope de atenciones.
-i) Sólo cuando se trate de prestaciones diferentes incluidas en un mismo código, se acepta el cobro de códigos repetidos en un mismo Bono de Atención de Salud (BAS).
 12.1.1.- Definiciones.
 Las prestaciones integrales incluyen todas las terapias y procedimientos de kinesiterapia que deba realizar el profesional a un beneficiario en una sesión o prestación, entiéndase en este caso, sesión igual a prestación. Las 4 prestaciones del grupo 06 subgrupo 01, consideran evaluación y atención kinésica, todas integrales, que adquieren el nombre dependiendo del lugar donde se efectúa, pudiendo ser ambulatoria (box de atención, sala de rehabilitación o domicilio), hospitalizada en servicios de menor complejidad y hospitalizada en Unidad de Paciente Crítico (UPC).
 a) Evaluación Kinesiológica Integral código 06-01-101. Atención destinada a realizar pesquisa, evaluación y valoración funcional, que permita, de acuerdo al razonamiento clínico, realizar un diagnóstico kinesiológico y de esta forma programar la intervención terapéutica y sus objetivos de tratamiento. Incluye mediciones kineantropométricas y otras valoraciones estáticas o funcionales del ser humano, en paciente ambulatorio y hospitalizado.
-Esta prestación deberá, ser efectuada de forma independiente, asimismo, deberá ser efectuada en días distintos al inicio de las sesiones de tratamiento. Se considera una evaluación inicial para programar las terapias o procedimientos y el cobro de una segunda evaluación, para finalizar tratamiento. La continuación del tratamiento no podrá incluir cobro de nuevas evaluaciones.
+Esta prestación deberá ser efectuada en forma independiente. Se considera una evaluación inicial, en la que además se programarán las terapias y/o procedimientos a realizar y el cobro de una segunda evaluación para finalizar tratamiento. La continuación del tratamiento no podrá incluir cobro de nuevas evaluaciones.
 b) Atención Kinesiológica Integral Ambulatoria código 06-01-105 y Atención Kinesiológica Integral Domiciliaria código 06-01-106, esta última a efectuar en el domicilio del paciente. Atenciones destinadas a desarrollar, mantener, mejorar o recuperar el movimiento y la función de una persona en cualquier condición de salud a lo largo del curso de la vida, así como, la prevención de disfunciones a través de la prescripción, supervisión, autocuidado y facilitación de ejercicio terapéutico, entrenamiento funcional de ayudas técnicas y prótesis, más aplicación de terapias manuales, instrumentales o agentes físicos y otras estrategias terapéuticas que el avance de la ciencia y tecnología lo permita, siempre que estas cuenten con estudios clínicos que avalen su ejecución en concordancia con los lineamientos ministeriales vigentes. El uso de las diferentes estrategias terapéuticas estará en relación con el diagnóstico médico de derivación y las necesidades de cada beneficiario. Estas prestaciones no incluyen la evaluación integral del profesional. Estos códigos arancelarios requieren de derivación del médico profesional tratante. Ambas prestaciones incluyen los insumos y equipamiento necesarios para entregar la atención integral al beneficiario.
 c) Atención Kinesiológica Integral en Pacientes hospitalizados código 06-01-103. Es un conjunto de prestaciones que incluye todos los procedimientos de kinesiterapia que deba realizar el profesional a un beneficiario hospitalizado, en una prestación, con excepción de las evaluaciones. Incluye prestaciones de rehabilitación física, respiratoria, entre otras. Esta prestación se realiza en unidades de médico-quirúrgico, baja o mediana complejidad. Excepto pacientes UPC (Unidad Paciente Crítico).
 d) Atención Kinesiológica Integral UPC (Intensivo e Intermedio) código 06-01-104. Es un conjunto de prestaciones que incluye todos los procedimientos de kinesiterapia que deba realizar el profesional a un beneficiario que permanece en unidad de paciente crítico en una prestación, ya sea, con algún sistema de ventilación mecánica (invasiva o no invasiva), con excepción de las evaluaciones. Incluye la conexión y adaptación del ventilador mecánico invasivo o no invasivo al usuario, destete, extubación, asistencia a intubación, fijaciones, rehabilitación de vía aérea artificial (Traqueostomía), prueba de tolerancia Ortostática, otros. Además de las prestaciones de rehabilitación intensiva y precoz.
@@ -1030,7 +1230,7 @@ d) Los límites financieros de las prestaciones del grupo 09 sub grupo 08, se en
 15.5 Límites Financieros.
 Las prestaciones de este Subgrupo, tendrán los siguientes máximos financieros:
 . La prestación consulta psicólogo código 09-02-001, tendrá un límite de dos al año por beneficiario.
-. Las prestaciones de psicoterapia códigos 09-02-002 y 09-02-003, tendrán un máximo de veinticuatro al año por beneficiario.
+. Las prestaciones de psicoterapia códigos 09-02-002 y 09-02-003, tendrán un máximo de veinticuatro al año por beneficiario, debiendo emitirse una prestación diaria, por código, por beneficiario.
 . La emisión de Bono de Atención de Salud código 09-02-003 será por cada miembro de la pareja, quienes deberán asistir en forma conjunta a cada sesión.
 . Para los códigos desde 09-02-010 hasta el 09-02-020, se incluirán un máximo de 3 prestaciones por Bono de Atención de Salud, y un máximo de 2 Bonos de Atención de Salud por año, por beneficiario.
 16. FONOAUDIOLOGÍA (GRUPO 13 SUB-GRUPO 03).
@@ -1098,6 +1298,18 @@ Colecistostomía (proc.aut.)
 Gastroenteroanastomosis (proc. aut.)
 17.2 Procedimiento Diagnóstico Terapéuticos
 a) En caso de efectuarse en un solo acto un procedimiento diagnóstico o terapéutico asociado a una intervención quirúrgica, o dos procedimientos diferentes, corresponderá valorizar en un 100% la prestación de mayor valor y en un 50% la prestación de menor valor, tanto para los honorarios profesionales como para el Derecho de Pabellón.
+En los casos en los que se requiera efectuar procedimientos diagnósticos terapéuticos endoscópicos en el sistema digestivo con vías de acceso diferentes (alta y baja), y en un mismo procedimiento, corresponderá que ambos códigos del arancel sean cobrados al 100%, por lo que se deberán valorizar en programas distintos.
+Para las reglas de los honorarios profesionales y de derecho a pabellón, se aplicará lo señalado en el primer párrafo de esta letra.
+Ejemplo:
+Prestaciones requeridas a un mismo beneficiario en un mismo procedimiento.
+Códigos:
+1801001 Gastroduodenoscopía (incluye esofagoscopía).
+1801006 Colonoscopía larga (incluye sigmoidoscopía y colonoscopía izquierda).
+1801045 Polipectomía o Mucosectomía endoscópica baja
+En este caso procede la presentación a cobro como se detalla a continuación:
+1801045 Polipectomía o Mucosectomía endoscópica baja, corresponde efectuar su valorización al 100%.
+1801006 Colonoscopía larga (incluye sigmoidoscopía y colonoscopía izquierda), corresponde efectuar su valorización al 50%.
+1801001 Gastroduodenoscopía (incluye esofagoscopía), corresponde efectuar su valorización al 100%.
 b) En los procedimientos diagnósticos y terapéuticos, que no tengan contemplado los honorarios de anestesia y en los cuales se requiera anestesia general o regional, el uso de ésta deberá ser fundamentado por el médico tratante en el Programa respectivo, de acuerdo a lo señalado en la letra a) del punto 20 y en letra a.1) del punto 3.3.
 c) El médico tratante deberá llevar registros, ya sea en una ficha clínica y/o en un protocolo operatorio de los procedimientos diagnósticos o terapéuticos que realice.
 d) Toma de biopsia con aguja bajo visión ecográfica de la Mama (Biopsia Core) código 20-01-025, prestación dirigida para población beneficiaria de 15 años y más, debe ser realizada por Médico especialista en Imagenología, en instituciones que cuenten con sala de procedimientos radiológicos, requiere de orden médica de derivación del profesional tratante, incluye aguja y pistola para la muestra, anestésico local e insumos para la toma de muestra, ecografía mamaria bilateral código 0404012, imágenes e informe radiológico del procedimiento en concordancia con el informe de anatomía patológica, debiendo entregarse los informes de ambas áreas de análisis. Para su realización debe contar con consentimiento informado.
@@ -1108,10 +1320,11 @@ g) Código 1801033 Inyectoterapia Hemostática, Hemostasia Mecánica, Hemostasia
 h) Código 0404218 Elastografía Hepática, realizada mediante ondas pulsátiles vibratorias y ondas de ultrasonido que permiten la evaluación de la elasticidad o rigidez hepática, el operador puede ser médico o un profesional de la salud capacitado, pero el informe sólo puede ser realizado por médico especialista.
 i) Prestaciones 2004007 (Aspiración manual endouterina (AMEU) y 1901035 (Biopsia estereotáxica digital de próstata), incluyen honorario médico, insumos y dispositivos necesarios. En el caso de AMEU incluye sala de procedimientos.
 j) La prestación código 2001023, Biopsia estereotáxica digital de mama, corresponde a un procedimiento diagnóstico-terapéutico invasivo (por la punción). Se realiza en sala de rayos, por médico especialista en Radiología y se cobra por cada mama independiente de la cantidad de focos existentes. Incluye: Anestesia, imágenes, además del informe radiológico, insumos (aguja de biopsia mamaria y otros), toma de muestras: incluidas, a través de la punción correspondiente.
+k) Las prestaciones códigos 1703066 Instalación de catéter venoso de larga duración tunelizado (incluye catéter), 1703074 Retiro de catéter venoso de larga duración tunelizado, 1703075 Fístula Arteriovenosa Protésica, 1703076 Transposición de vena basílica para hemodiálisis (prestación incluye catéter) y 1703080 Implante y retiro de implante venoso (filtro de vena cava) por vía endovascular requieren de orden médica y deben ser efectuadas por Cirujano vascular periférico/médico cirujano con especialidad en cirugía, incluyen insumos, dispositivos y los equipos necesarios. Cuentan con un límite financiero de 1 prestación por año por beneficiario.
+l) El código 1701078 Instalación de reservorio subcutáneo (catéter de quimioterapia), incluye catéter, equipos e insumos, su instalación debe ser efectuada por médico Cirujano vascular periférico/médico cirujano con especialidad en cirugía.
+m) Las prestaciones códigos 1703081 Ablación troncos venosos con técnica térmica (láser, radiofrecuencia u otras) y 1703082 Ablación troncos venosos con técnica no térmica no tumescente (cianocrilato, fármaco, mecánico u otras), incluyen los insumos para el procedimiento, requieren orden de prescripción médica, deben ser efectuadas por médico cirujano con especialidad en cirugía/Cirujano vascular periférico. Límite financiero establecido para cada uno de los códigos señalados corresponde a 2 prestaciones por año por beneficiario.
 17.3 Hemodiálisis y Peritoneodiálisis.
 a) De acuerdo a lo establecido en la letra b) del punto 3.3, deberán cobrarse a través de Programa de Atención de Salud, los siguientes códigos:
-. Hemodiálisis con insumos incluidos 19-01-023
-. Hemodiálisis sin insumos 19-01-024
 . Peritoneodiálisis (incluye insumos) 19-01-025
 por sesión (incluye insumos)
 . Peritoneodiálisis continua en paciente
@@ -1166,8 +1379,8 @@ Los marcadores virales (cód. 03-06-169, 03-06-079 y 03-06-081) deben determinar
 Otros exámenes requeridos por el paciente para el control o derivados del estudio de otras patologías, no deben entenderse incorporados en el valor de la prestación y pueden ser solicitados por el médico tratante de dichas patologías, en forma independiente.
 c) El 19-01-029 "Hemodiálisis con Bicarbonato con insumos, tratamiento mensual", incluyen todas las hemodiálisis y todas sus variedades, como ultrafiltraciones, insumos y exámenes, que el paciente requiera en el mes. Deberán anotarse en el Formulario de Confección del Programa de Atención de Salud las fechas de las diálisis realizadas.
 Cuando por diversas circunstancias se realicen menos de trece hemodiálisis o ultrafiltraciones, deberá confeccionarse (o rehacerse) el programa de atención de salud con el número exacto de ellas con un máximo de 12 en un mes, usando el cód. 19-01-023, o el cód. 19-01-028.
-Excepcionalmente y sólo en casos de tratamientos trisemanales completos, en los cuales resulten 12 hemodiálisis mensuales por el número de días del mes, corresponderá el cobro del cód. 19-01-027, o el cód. 19-01-029.
-Los valores del cód. 19-01-027 y cód. 19-01-029, han sido calculados con 13,5 hemodiálisis a fin de cubrir los meses de 14 hemodiálisis y aquellas extras que deban efectuarse.
+Excepcionalmente y sólo en casos de tratamientos trisemanales completos, en los cuales resulten 12 hemodiálisis mensuales por el número de días del mes, corresponderá el cobro del cód. 19-01-029.
+Los valores del cód. 19-01-029, han sido calculados con 13,5 hemodiálisis a fin de cubrir los meses de 14 hemodiálisis y aquellas extras que deban efectuarse.
 d) Los Centros de Diálisis con autorización de instalación y funcionamiento otorgada por la autoridad sanitaria respectiva, cumplirán las disposiciones normativas fijadas en el Decreto Supremo N° 2.357/de 1994 del Ministerio de Salud y sus modificaciones, que aprobó el Reglamento sobre Centros de Diálisis. Asimismo, los Centros acreditados y que opten por inscripción en el Fondo, se regirán, para efectos de convenios y cobranzas de prestaciones de Diálisis, por las normas e instrucciones emitidas por el Fondo.
 e) La peritoneodiálisis continua en paciente crónico (cód. 19-01-026) sólo puede ser otorgada y cobrada por prestadores que cuenten con acreditación y aprobación ante el Fondo Nacional de Salud. Deberán acompañar antecedentes de Programas de entrenamiento y seguimiento de pacientes, así como de los exámenes periódicos que se realizarán de acuerdo al siguiente detalle:
 Exámenes mensuales
@@ -1204,7 +1417,8 @@ a) Las sesiones de inmunoterapia se pagarán con el código 17-07-036, atención
 b) Para la aplicación del código 19-01-019, se aceptará un máximo de 10 instilaciones vesicales por Programa. Este código incluye la colocación de la sonda vesical más el procedimiento de instilación.
 c) Las prestaciones "Monitoreo Basal" (código 20-01-009) y "Monitoreo fetal estresante, con control permanente del especialista y tratamiento de las posibles complicaciones" (código 20-01-010), no podrán ser cobrados una vez iniciado el trabajo de parto.
 d) En infiltraciones de nervios y/o raíces nerviosas se pagará el valor unitario por sesión, sin considerar el número de infiltraciones.
-e) La Polisomnografía (cód. 11-01-045) comprende a lo menos los siguientes exámenes: electroencefalograma, electrocardiograma, electronistagmografía y monitoreo de apnea.
+e) Los códigos 11-01-050 Polisomnografía basal hospitalizado; 11-01-051 Polisomnografía noche dividida; 11-01-052 Polisomnografía basal ambulatoria y 11-01-053 Polisomnografía con titulación de CPAP y/o VMNI noche completa, deberán ser efectuados por profesionales médicos especialistas (neurólogo, especialista en enfermedades respiratorias, otorrinolaringólogo, psiquiatra, adultos o pediátricos). Estos códigos arancelarios consisten en procedimientos no invasivos y consideran en su valor el registro en forma simultánea de variables neurológicas y cardiorrespiratorias: electroencefalograma, electrooculograma, flujo aéreo oronasal (PTAF y NAF), movimientos respiratorios toracoabdominales, frecuencia cardiaca, saturación de oxígeno, electromiografía de mentón y tibiales anteriores, micrófono para ronquidos, registro videográfico, consideran una duración de 12 horas. No incluyen en su valor el día cama de observación.
+El código 11-01-051 Polisomnografía noche dividida, además considera en su valor la ejecución de polisomnografía basal la primera mitad de la noche y titulación con dispositivo de presión positiva continua (CPAP) la segunda mitad de la noche. Esta prestación debe efectuarse en modalidad hospitalizado. La prestación código 11 01 053 Polisomnografía con titulación de CPAP y/o VMNI noche completa, debe ser efectuada en modalidad hospitalizado.
 f) Las prestaciones del Grupo 05 Medicina Nuclear y Radioterapia, no estarán afectas a recargo horario. De acuerdo a lo señalado en el punto 3 letra a.1), para la emisión de las respectivas órdenes, se requiere la confección de un Programa de Atención de Salud, con excepción del Subgrupo 01.
 g) En aquellos procedimientos diagnósticos y terapéuticos, que de acuerdo a criterios técnicos requieran sedación y ésta sea efectuada por el mismo médico, corresponderá la valorización del 10% de los honorarios del primer cirujano. Este valor incluye la administración, el control posterior al procedimiento y el tratamiento de las eventuales reacciones adversas.
 h) La prestación 11-01-140 Esclerosis Múltiple Remitente Recurrente, tratamiento médico-farmacológico- anual (incluye inmunomoduladores), podrá ser inscrita por prestadores jurídicos, que suscriban un convenio en el rol MLE para la atención de pacientes con E.M. en el estadío que se indica.
@@ -1212,17 +1426,18 @@ La incorporación de beneficiarios FONASA al tratamiento y prestación indicada,
 . Indicación de terapia debe efectuarla el
 médico tratante de especialidad.
 . La emisión de la orden de atención se hará a
-partir del formulario de confección de programa
-médico que adjuntará la prescripción del médico
-tratante.
-. El código 11-01-140, no tiene recargos, por nivel
-del prestador ni horario de atención.
-. El máximo de prestaciones 11-01-140, será una por
-año, por beneficiario.
-. El valor de la prestación incluye: evaluaciones y
-controles médicos, entrega y otorgamiento de
-inmunomoduladores, resonancia nuclear magnética
-cuando corresponda.
+partir del formulario de confección de
+programa médico que adjuntará la
+prescripción del médico tratante.
+. El código 11-01-140, no tiene recargos, por
+nivel del prestador ni horario de atención.
+. El máximo de prestaciones 11-01-140, será
+una por año, por beneficiario.
+. El valor de la prestación incluye:
+evaluaciones y controles médicos, entrega
+y otorgamiento de inmunomoduladores,
+resonancia nuclear magnética cuando
+corresponda.
 Las prestaciones 11-01-141 y 11-01-142, tendrán los mismos conceptos y fundamentos precedentes, excepto la restricción de frecuencias máximas.
 i) La emisión y cobro de prestaciones de Dermatología y Tegumentos (Grupo 16), se efectuará en cumplimiento de la normativa general establecida para procedimientos y cirugías, además de las normas específicas siguientes:
 . Previo a la emisión de órdenes de atención por prestaciones de Fototerapia, códigos 16-01-112 y 16-01-113, se completará un formulario de confección de programa de atención de salud, de acuerdo a las condiciones establecidas en el artículo 3.3 de esta normativa.
@@ -1233,7 +1448,7 @@ jeringas desechables, antisépticos y desinfectantes.
 . Cuando se requiera la combinación de distintos códigos del subgrupo 16-01, con un límite máximo de 3 prestaciones, se deberá confeccionar un programa de atención de salud.
 - En los casos, en que por indicación médica deba retirarse un implante subcutáneo, el médico cirujano que efectúe el procedimiento, cobrará la prestación 16-01-115 valorizada en un 100%.
 j) La Poligrafía cardiorrespiratoria del sueño código 17-07-038, corresponde ser realizado en modalidad hospitalizado, incluye el registro durante 12 horas en forma simultánea del flujo aéreo, movimientos respiratorios, frecuencia cardiaca, saturación de oxígeno. Debe ser efectuado por un médico especialista (neurólogo, broncopulmonar, otorrinolaringólogo, psiquiatra adultos o pediátricos, con subespecialidad en sueño) o por un profesional de la salud capacitado, solo podrá ser efectuado en Establecimientos de salud y Sociedades de Profesionales. Este examen incorpora su respectivo informe, el que deberá ser efectuado solo por el médico de las especialidades enunciadas anteriormente.
-La Poligrafía cardiorrespiratoria del sueño ambulatoria código 17-07-063, incluye el registro ambulatorio de 12 horas, en forma simultánea del flujo aéreo, movimientos respiratorios, frecuencia cardiaca, saturación de oxígeno. Debe ser efectuado por un médico especialista (neurólogo, broncopulmonar, otorrinolaringólogo, psiquiatra adultos o pediátricos, con subespecialidad en sueño) o por un profesional de la salud capacitado, solo podrá ser efectuado por Establecimientos de salud y Sociedades de Profesionales. Este examen incorpora su respectivo informe, el que deberá ser efectuado solo por el médico de las especialidades enunciadas anteriormente. Las prestaciones código 1707052 Monitorización saturación de O2 durante el sueño y 1707053 Estudio polisomnográfico de apneas del sueño con titulación de CPAP son excluyentes entre sí, ya que, corresponden a saturación nocturna y a titulación autónoma de CPAP respectivamente. La prestación código 1707053 Estudio polisomnográfico de apneas del sueño con titulación de CPAP, posee un límite financiero de dos prestaciones por año por beneficiario.
+La Poligrafía cardiorrespiratoria del sueño ambulatoria código 17-07-063, incluye el registro ambulatorio de 12 horas, en forma simultánea del flujo aéreo, movimientos respiratorios, frecuencia cardiaca, saturación de oxígeno. Debe ser efectuado por un médico especialista (neurólogo, broncopulmonar, otorrinolaringólogo, psiquiatra adultos o pediátricos, con subespecialidad en sueño) o por un profesional de la salud capacitado, solo podrá ser efectuado por Establecimientos de salud y Sociedades de Profesionales. Este examen incorpora su respectivo informe, el que deberá ser efectuado solo por el médico de las especialidades enunciadas anteriormente. Las prestaciones código 1707052 Saturometría nocturna del sueño y 1707053 Titulación Automática de CPAP son excluyentes entre sí, ya que, corresponden a saturación nocturna y a titulación autónoma de CPAP respectivamente. La prestación código 1707053 Estudio polisomnográfico de apneas del sueño con titulación de CPAP, posee un límite financiero de dos prestaciones por año por beneficiario.
 17.5 "Neumología Endosonografía Bronquial (EBUS) Código 1707056":
 Generalidades
 El EBUS, es una técnica de ultrasonido que permite visualizar las estructuras adyacentes a la vía aérea y el parénquima pulmonar, con ella se puede tomar biopsias transbronquiales mediante ecobroncoscopía.
@@ -1304,6 +1519,20 @@ h) En aquellos casos en que el primer cirujano no esté inscrito en el Rol, podr
 En el caso que el primer cirujano fundamente la decisión de no cobrar ningún honorario, el resto del equipo médico cobrará en el nivel correspondiente a cada profesional que haya participado en la intervención.
 No obstante, todas las demás prestaciones que requiera el paciente podrán ser pagadas mediante Órdenes de Atención.
 i) Cuando un mismo equipo y en un mismo acto quirúrgico practique dos o más intervenciones de distinto código, ya sea por la misma u otra incisión o por diferentes vías de acceso, deberán cobrar el 100% de aquella de mayor valor y el 50% de la de segundo mayor valor.
+Para los códigos 1103069 y 1103049, se podrá efectuar el cobro dos veces de cada uno de estos códigos, en el mismo acto quirúrgico, de acuerdo con los segmentos vertebrales que se requieran intervenir. El cobro se realizará para el primero al 100% y los siguientes que actúan como un segundo o tercer procedimiento al 50%. La presentación a cobro asociado a pabellón corresponderá valorizarlo solo por una vez.
+Ejemplo:
+Prestaciones requeridas:
+1103069 Fijación de columna (cervical-dorsal-lumbar) cualquier vía abordaje, c/s osteosíntesis.
+1103049 Hernia núcleo pulposo, estenorraquis, aracnoiditis, fibrosis perirradicular cervical, dorsal o lumbar, trat. quir.
+Para intervención de dos segmentos vertebrales, por degeneración severa del disco intervertebral, que requiere dos fijaciones de columna, en un mismo acto quirúrgico.
+Corresponderá su valorización como a continuación se detalla:
+Primer código (intervención primaria) 1103049 Hernia núcleo pulposo, estenorraquis, aracnoiditis, fibrosis perirradicular cervical, dorsal o lumbar, trat. quir., valorizar al 100%.
+Primer código (intervención secundaria) 1103069 Fijación de columna (cervical-dorsal-lumbar) cualquier vía abordaje, c/s osteosíntesis, valorizar al 50%.
+Segundo código (intervención primaria) 1103049 Hernia núcleo pulposo, estenorraquis, aracnoiditis, fibrosis perirradicular cervical, dorsal o lumbar, trat. quir, valorizar al 50%.
+Segundo código (intervención secundaria) 1103069 Fijación de columna (cervical-dorsal-lumbar) cualquier vía abordaje, c/s osteosíntesis, valorizar al 50%.
+En estos casos particulares corresponderá la valorización de pabellón solamente para:
+Primer código (intervención primaria) 1103049 Hernia núcleo pulposo, estenorraquis, aracnoiditis, fibrosis perirradicular cervical, dorsal o lumbar, trat. quir., valorizando pabellón al 100%.
+Primer código (intervención secundaria) 1103069 Fijación de columna (cervical-dorsal-lumbar) cualquier vía abordaje, c/s osteosíntesis, valorizando pabellón al 50%.
 Para efecto del cálculo de la prestación de mayor valor, se considerará la suma del total de los honorarios del equipo quirúrgico (No incluye honorarios de anestesista, para cuyo cálculo debe aplicarse lo establecido en el punto 20 letra d) de estas Normas.
 j) En los casos de cirugía bilateral de la misma prestación, por el mismo equipo, se pagará el 100% del valor arancelario de una intervención y el 50% de la otra, salvo que el Arancel expresamente especifique un procedimiento diferente.
 k) Cuando a un mismo paciente se le practiquen en un mismo acto quirúrgico en forma simultánea o sucesiva, dos o más operaciones por distintos equipos de cirujanos, a través de la misma o diferentes incisiones, cada equipo cobrará sus honorarios en forma independiente. El Fondo pagará el 100% del valor de las respectivas prestaciones efectuadas.
@@ -1343,6 +1572,9 @@ Para este efecto, se confeccionará un segundo y/o tercer Programa de Atención 
 g) En todos aquellos casos de "Ampliación de Márgenes Quirúrgicos de Tumor Maligno Extirpado previamente", códigos 16-02-213 y 16-02-214, el PAS con los antecedentes clínicos correspondientes, será remitido a FONASA para su aprobación o rechazo según procedencia técnica".
 h) El código 1703053 incluye la Implantación de cualquier tipo de Marcapaso.
 i) La Intervención quirúrgica implante coclear código 13-02-074, incluye la hospitalización e intervención quirúrgica para implantar el dispositivo. No incluye el dispositivo.
+j) Prestación código 1802153 Hernia sin malla por vía anterior, con acceso abierto, corresponde a la reparación de una hernia inguinal, umbilical, epigástrica, Spiegel, incisional, traumática, con abordaje abierto.
+El código 1802154 Hernia con malla preperitoneal, acceso mininvasivo. Corresponde a la reparación de una hernia inguinal, umbilical, epigástrica, Spiegel, incisional, traumática, con abordaje mininvasivo con la utilización de una malla en el plano preperitoneal. Prestación, no incluye la prótesis, solo considera dentro del valor la instalación de esta.
+El código 1802155 Hernia con malla retromuscular, hernia diafragmática por vía abdominal, hernia hiatal, acceso mininvasivo, corresponde a la reparación de una hernia umbilical, incisional, epigástrica, traumática, con abordaje mininvasivo con la utilización de una malla en el plano retromuscular, hernias diafragmáticas y hiatales con abordaje mininvasivo. Prestación, no incluye la prótesis, solo considera dentro del valor la instalación de esta.
 20. PRESTACIONES DE ANESTESIA
 a) En las prestaciones que no tengan contemplado valor de anestesia y en las cuales se requiera anestesia general o regional, el uso de ésta, se deberá fundamentar en el Programa respectivo.
 En base a este Programa, se emitirá la Orden de Atención para el anestesista, correspondiendo en estos casos el valor establecido para la anestesia general o regional (código 22-01-001).
@@ -1383,8 +1615,8 @@ d) Tendrán derecho a realizar y cobrar la prestación código 20-01-015 Colocac
 23.1 Emisión de órdenes de atención.
 Requisitos para la bonificación en base al arancel vigente:
 a) El beneficiario deberá presentar Factura, boleta o voucher (con certificado de compra) original o fotocopia de la prótesis adquirida. A la falta de los documentos anteriormente señalados, también será válida la Cuenta médica o factura Hospitalaria pagada del paciente, que incluya la prótesis implantada.
-b) La codificación de la prótesis deberá regirse estrictamente a la prescripción efectuada por el médico especialista.
-c) Se deberá acompañar la prescripción médica, que deberá señalar los datos del beneficiario, la prótesis a bonificar e indicar, el nombre, RUT, firma y especialidad del profesional que la emite. El profesional médico que prescriba estos códigos arancelarios deberá estar registrado en la Superintendencia de Salud.
+b) La codificación de la prótesis deberá regirse estrictamente a la prescripción efectuada por el médico tratante.
+c) Se deberá acompañar la prescripción médica, que deberá señalar los datos del beneficiario, la prótesis a bonificar e indicar, el nombre, RUT, firma del profesional que la emite. El profesional médico que prescriba estos códigos arancelarios deberá estar registrado en la Superintendencia de Salud.
 d) La fecha de la prescripción médica no deberá ser superior a 1 año.
 e) Las ópticas deberán estar acreditadas y cumplir con las disposiciones del decreto supremo N° 4/1985, del Ministerio de Salud, Reglamento de ópticas o el que lo reemplace.
 f) Se entenderá que la prestación 23-01-071 está referida a lentes ópticos de cualquier tipo o de contacto.
@@ -1410,15 +1642,16 @@ bloqueo 1
 gancho, mano y guante 1
 23-01-059 Prótesis desarticulado de hombro con
 gancho, mano y guante 1
-23-01-063 Prótesis sobre rodilla, con rodilla de
-seguridad 1
+23-01-063 Prótesis sobre rodilla, con rodilla
+de seguridad 1
 23-01-071 Lentes ópticos o de contacto 2
 23-01-072 Plantilla ortopédicas (par) 2
 23-01-080 Lente Intraocular 2
 23-01-081 Audífonos 2
 CODIGO GLOSA MAX. ANUAL
-2301073 Monitor de glicemia 1
-2301074 Sensor (Monitoreo Continuo Glucosa) 24
+2301073 Dispositivo para monitoreo
+continuo de glucosa 1
+2301074 Sensor (para monitoreo de glucosa). 24
 b) El Fondo Nacional de Salud, podrá establecer otros límites financieros máximos, de acuerdo a lo establecido en el punto 6.1 letra i) de estas normas.
 24. TRASLADOS (Grupo 24).
 24.1 De la inscripción de los prestadores: para el cobro de las prestaciones del Grupo 24 los prestadores deberán estar inscritos en el Rol que para estos efectos lleva el Fondo Nacional de Salud, debiendo cumplirse las siguientes exigencias:
@@ -1603,6 +1836,7 @@ d) Para las intervenciones quirúrgicas, en las cuales por razones técnicas es 
 a) En aquellas prestaciones PAD, cuyas cirugías trazadoras son susceptibles de realizarse en forma bilateral, la definición del precio final consideró el costo de la bilateralidad, por tanto cuando un mismo equipo y en el mismo acto quirúrgico, practique en forma bilateral la cirugía que conforma el PAD, sólo corresponderá valorizar el 100% de la prestación correspondiente al Grupo 25. En aquellas prestaciones PAD cuyas trazadoras no consideren la bilateralidad y en el mismo acto quirúrgico, el mismo equipo practique en forma bilateral la cirugía, se deberá valorizar el PAD al 100% y la segunda incisión con el código de la trazadora en un programa complementario al 50%.
 b) En este caso, tampoco proceden cobros de diferencias por ningún concepto al beneficiario, ni por día cama, derecho de pabellón, arsenalera, medicamentos o insumos.
 c) Si el mismo equipo y en el mismo acto quirúrgico, realiza simultáneamente otra intervención que no corresponda a la cirugía trazadora del PAD, esta última intervención deberá cobrarse en forma individual en un Programa Complementario que será visado por el Fondo, aun cuando exista un PAD específico para su tratamiento.
+La resolución de las complicaciones asociadas a los eventos quirúrgicos, del párrafo anterior, serán resueltas de acuerdo con la definición de integralidad del PAD definida en el numeral 27.3.
 La segunda cirugía, se valorizará en el nivel de inscripción de la entidad prestadora, correspondiendo un 50% por los honorarios profesionales y un 50% por el derecho de pabellón.
 Excepto en los códigos 2505939 y 2505456, que presenten una complicación derivada del procedimiento efectuado y que requieran manejo impostergable para superar el riesgo de muerte del paciente, donde podrán cobrarse programas complementarios.
 d) En los casos de hospitalización y tratamiento, por patología diferente, no derivada de la tratada, que no corresponda a lesiones iatrogénicas y que aparezca hasta 15 días después del egreso del paciente, deberá confeccionarse un Programa Complementario, al Programa del PAD.
@@ -1784,7 +2018,7 @@ Cada PAD de tratamiento mensual integral constará de:
 d) Eliminado.
 e) Eliminado.
 C. Prestaciones Dentales Grupo 25 Subgrupo 03.
-Procede el cobro de las prestaciones del Grupo 25-03, cuando la resolución del diagnóstico se efectúa a través de las prestaciones identificadas en la letra c) de est e apartado:
+Procede el cobro de las prestaciones del Grupo 25-03, cuando la resolución del diagnóstico se efectúa a través de las prestaciones identificadas en la let ra c) de este apartado:
 Las prestaciones de atención dental, obturaciones y endodoncias, códigos 25-03-001 hasta 25-03-006, además de las condiciones generales establecidas para las prestaciones P.A.D., deben cumplir con la normativa específica siguiente:
 a) Es responsabilidad del cirujano dentista cumplir con las disposiciones técnicas siguientes:
 - Registrar en la ficha del paciente los tratamientos efectuados y su descripción detallada, la evolución y las radiografías realizadas y regirse por lo establecido en el punto 4 de esta normativa en materia de registros.
@@ -1815,7 +2049,8 @@ c) Disposiciones específicas.
 . Código 25-03-005 Tratamiento de Endodoncia Birradicular, un diente, considera el examen de salud oral, 3 radiografías retroalveolares, una endodoncia birradicular y la obturación con resina compuesta o composite, todos los insumos que se requieran y las complicaciones que deriven del tratamiento.
 . Código 25-03-006 Tratamiento de Endodoncia Multirradicular, un diente, considera el examen de salud oral, 3 radiografías retroalveolares, una endodoncia multirradicular y la obturación con resina compuesta o composite, todos los insumos que se requieran y las complicaciones que deriven del tratamiento.
 D) Prestaciones trazadoras
-Las prestaciones identificadas como trazadoras para los PAD corresponden a las que se detallan a continuac ió n:
+Las prestaciones identificadas como trazadoras para los PAD corresponden a las que se detallan a continuación:
+.
 27.6 Normas Específicas
 a) El PAD Parto considera la atención profesional del equipo completo incluyendo médico obstetra, matrona, anestesista, pediatra o neonatólogo.
 Para el precio de esta prestación se han considerado valores promedio de atención de parto incluidos la madre y el recién nacido, en embarazos con evolución y desarrollo que cursa en condiciones de normalidad, excluyendo aquellos embarazos que cuenten con una ponderación de alto riesgo obstétrico y perinatal, así como en situaciones de embarazo gemelar o múltiple, debiendo recurrir en dichos casos a una atención integral en centros de alta complejidad tanto durante el embarazo como en el parto y post parto, dado que requieren intervenciones sanitarias de mayor complejidad. La inscripción para este programa se debe realizar a las 37 semanas de la edad gestacional.
@@ -1917,6 +2152,7 @@ Las prestaciones P.A.D. códigos 25-02-009 Tratamiento de Baja Complejidad en Ho
 La cobertura financiera será otorgada sólo a beneficiarios que puedan acceder a la Modalidad de Libre Elección e incluye las consultas de especialidad, exámenes de laboratorio e imagenología propios de este tratamiento, procedimiento de criopreservación espermática, capacitación espermática, inseminación artificial y los fármacos e insumos requeridos para realizar el tratamiento señalado.
 El PAD código 25-02-010 no cubre las complicaciones que se puedan presentar en la ejecución de este tratamiento, entre ellas, el síndrome de hiperestimulación ovárica leve, moderado o severo y/o infecciones pelvianas.
 La frecuencia máxima para el tratamiento de baja complejidad, en el año calendario, es de 3 prestaciones para hombre y tres prestaciones para mujer.
+Para el acceso de aquellas personas con capacidad de gestar, Fonasa establecerá protocolo.
 i) PAD Fertilización Asistida de Alta Complejidad (FAAC).
 DEFINICIONES:
 El proceso completo considera 8 PAD, cada uno de los cuales conforma una etapa de dicho proceso, y sus definiciones corresponden a:
@@ -1930,7 +2166,7 @@ El proceso completo considera 8 PAD, cada uno de los cuales conforma una etapa d
 . PAD código 2502018.- Descongelación en tratamiento de Fertilización Asistida de Alta Complejidad: La descongelación de embriones es un procedimiento que consiste en aumentarles la temperatura retirando los compuestos crioprotectores. Luego se hidratan nuevamente para reanudar su crecimiento y ser depositados posteriormente en la cavidad uterina, mediante el proceso de transferencia embrionaria.
 GENERALIDADES:
 . Los prestadores que deseen inscribir estas prestaciones, deberán dar cumplimiento a todas las normas del Ministerio de Salud sobre la materia acorde a lo recomendado en la "Guía para el Estudio y Tratamiento de la Infertilidad", adicionalmente el prestador deberá cumplir las siguientes normas de calidad:
-a. Contar con indicadores de calidad (para reporte), que aseguren la calidad del laboratorio y de los procesos clínicos que allí se realiza n. Entre ellos:
+a. Contar con indicadores de calidad (para reporte), que aseguren la calidad del laboratorio y de los procesos clínicos que all í se realizan. Entre ellos:
 .
 . Los indicadores informados serán puestos a disposición del público por el Fondo Nacional de Salud.
 . Por otra parte, deberán estar en condiciones y contar con capacidad resolutiva para cumplir con el proceso clínico en su totalidad; es decir, otorgar todos los PAD relativos a FAAC.
@@ -1944,7 +2180,7 @@ En caso de abandonar el tratamiento, por alguna causa de tipo médica o de fuerz
 . El prestador no podrá efectuar de manera aislada la prestación cód. 2502014 "Transferencia en tratamiento de Fertilización Asistida de Alta Complejidad". Tampoco podrá efectuar el traslado de embriones desde un centro a otro, con excepción de situaciones de fuerza mayor.
 . El prestador debe llevar un registro fechado en ficha clínica y protocolos que permitan identificar a los beneficiarios en tratamiento (RUT, nombre, entre otras) y especificaciones de el o lostratamientos realizados, con su diagnóstico, consentimientos informados y respectivasindicaciones, resultados de cada PAD, entre otras, con el objeto de que Fonasa efectúe las fiscalizaciones correspondientes. Además debe indicar que la pareja o beneficiaria ya agotó todaslas posibilidades en tratamientos de baja complejidad, ello cuando el diagnóstico lo permita.
 ACCESO:
-. Para acceder a la cobertura financiera, la mujer debe ser beneficiaria de Fonasa (tramo B, C, D), y cumplir alguna de estas dos condiciones:
+. Para acceder a la cobertura financiera, existirán dos vías de ingreso, la primera vía será por el diagnóstico de infertilidad, en la cual la mujer debe ser beneficiaria del Fonasa (tramo B, C, D), y cumplir alguna de estas dos condiciones:
 1.- Contar con diagnóstico previo de infertilidad.
 2.- Su pareja, siendo asegurado de Fonasa (Tramo B, C, D) cuente con diagnóstico previo de infertilidad.
 . La pareja o la beneficiaria, que deseen ingresar al proceso, deberán haber agotado previamente todas las posibilidades clínicas en tratamientos de fertilidad de baja complejidad, tales como Estimulación de la Ovulación e Inseminación Intrauterina, de acuerdo a la etiología de la infertilidad que presenten, manejo de patologías como la endometriosis leve a moderada, entre otras o que la pareja o beneficiaria por indicación clínica es candidata directa sólo a este tipo de procedimientos y cumplir con las indicaciones de procedimientos de fertilización asistida definidas en la "Guía para el Estudio y Tratamiento de la Infertilidad" del Ministerio de Salud. Lo cual podrá ser verificado mediante procesos de fiscalización.
@@ -1954,6 +2190,7 @@ ACCESO:
 . Toda mujer que cuente con Reserva Ovárica, medida mediante Procedimientos de Imagenología y Laboratorio. Prevalecerá el criterio de Reserva Ovárica, por sobre la edad para la mujer, según criterio médico. La determinación de la reserva ovárica permite identificar el tipo de respuesta que podría tener la mujer; ya sea inadecuada o excesiva, al realizarse el tratamiento de reproducción asistida, lo cual deberá ser evaluado por el médico tratante, quien emite la orden de atención.
 . Las Mujeres deben encontrarse libres de patologías concomitantes que impidan comenzar el tratamiento. Si cursa alguna patología crónica, ésta debe estar compensada para su derivación y posterior inicio de tratamiento de infertilidad de alta complejidad.
 . No podrán optar a este tratamiento, las parejas en que uno o ambos miembros de ella padezca(n) alguna Infección de Transmisión Sexual (ITS) activa, especialmente Chlamydia Trachomatis y Gonorrea; y VIH (+) con carga viral detectable.
+. La segunda vía de acceso será para personas con capacidad de gestar de acuerdo con protocolo establecido por el Fonasa.
 INCLUYE:
 . Tratamiento hormonal necesario y completo con sus respectivos medicamentos.
 . Honorarios médicos y todas las consultas de matrona y de psicólogo del equipo tratante.
@@ -1967,7 +2204,7 @@ NO INCLUYE EL FINANCIAMIENTO DE:
 . La evaluación previa de la paciente, por parte del equipo de Reproducción Asistida, desde la cual se obtendrá la respectiva "Orden Médica" para realizar las técnicas de fertilización de alta complejidad.
 . Anestesia general o regional-espinal para aspiración folicular en caso de ser requerida por voluntad expresa de la paciente.
 LÍMITE FINANCIERO:
-La mujer en tratamiento de Fertilización Asistida de Alta Complejidad, podrá optar a dos ciclos completos, de acuerdo a las siguientes alternativ as:
+La mujer en tratamiento de Fertilización Asistida de Alta Complejidad, podrá optar a dos ciclos completos, de acuerdo a las siguiente s alternativas:
 .
 j) PAD Clínica de Lactancia (0 a 6 meses de edad) Código: 2502020":
 Descripción:
@@ -2023,6 +2260,13 @@ Límite financiero
 Los PAD de los códigos 2505940 Embolizaciones de Malformaciones Vasculares No Rotas (exceptúa tratamiento endovascular del aneurisma), 2505941 Tratamiento Endovascular de Aneurisma Cerebral No Roto, 2505939 Trombectomía Mecánica en el Infarto Cerebral tienen como límite financiero establecido un máximo de dos prestaciones por beneficiario por año.
 El PAD código 2505456 Trombólisis de Urgencia Infarto Cerebral tiene como límite financiero establecido un máximo de una prestación por año por beneficiario.
 Los PAD de los códigos 2504103 Angiografía Diagnóstica Cerebral, 2505936 Angioplastía y Colocación de Stent en la Arteria Carótida, 2505937 Endarterectomía Carotidea, no presentan límite financiero establecido.
+27.8 Pago Asociado A Diagnóstico (PAD) Grupo 25 Subgrupo 05
+. PAD código 2505942 Reconstrucción Mamaria Inmediata con Implante (1º tiempo quirúrgico, colocación expansor). Intervención quirúrgica que reconstruye la mama o seno a quien ha tenido mastectomía (extirpación de la mama por prevención o cáncer de seno). La intervención quirúrgica se hace al momento de la mastectomía (inmediata).
+. PAD código 2505943 Reconstrucción Mamaria Diferida con Implante (1º tiempo quirúrgico, colocación expansor). Intervención quirúrgica que reconstruye la mama o seno a quien ha tenido mastectomía (extirpación de la mama por prevención o cáncer de seno). La intervención quirúrgica se puede hacer después que las incisiones de la mastectomía hayan cicatrizado y la terapia del cáncer de seno se haya completado.
+. PAD código 2505944 Reconstrucción Mamaria sólo con Implante (2º tiempo quirúrgico) y PAD código 2505945 Reconstrucción Mamaria Diferida con Implante (2º tiempo quirúrgico, cambio expansor a prótesis definitiva), corresponden a la intervención quirúrgica en segunda etapa, una vez extraído el expansor, este se reemplaza por un implante o prótesis.
+. PAD código 2505946 Reconstrucción Mamaria con Colgajo TRAM (colgajo musculocutáneo de recto abdominal transverso) o Colgajo Microquirúrgico DIEP (tipo de colgajo sin afectación de músculo) o sus variantes, esta prestación incluye colgajo, el cual puede extirparse de sitios diferentes del cuerpo para la reconstrucción del seno. Incluye intervención quirúrgica para toma de colgajo.
+. PAD código 2505947 Reconstrucción Mamaria Complejo Aréola y/o Pezón (Procedimientos autónomos), prestación para reconstrucción del pezón y la aréola, posterior a la cirugía de reconstrucción mamaria.
+Estas prestaciones deben ser efectuadas por médico cirujano con especialidad en cirugía/ cirujano con especialidad en obstetricia y ginecología o médico cirujano con especialidad en cirugía plástica y reparadora, ambos PAD incluyen fármacos, dispositivos, insumos, expansor/implante/prótesis. Límite financiero 2 prestaciones vida a excepción del PAD 2505947, el cual tiene un límite financiero de 1 prestación año beneficiario. Solo podrán acceder a los PAD del grupo 25 subgrupo 05 beneficiarios con diagnóstico de cáncer de mama en etapa diagnóstica, terapéutica o recidiva, la orden médica para la emisión del PAD debe ser suscrita por médico especialista en oncología, indicando el diagnóstico del beneficiario.
 28. PAGO ASOCIADO ATENCIÓN EMERGENCIA (P.A.E.).
 28.1 Definiciones:
 a) "Pago Asociado Atención de Emergencia": Es la atención o conjunto de prestaciones que se otorga a una persona, desde que su condición de salud o cuadro clínico de emergencia ha sido debidamente certificada por un médico cirujano, en una unidad de emergencia privada, hasta que el paciente se encuentra estabilizado.
@@ -2311,9 +2555,10 @@ k) La obstaculización, por cualquier medio, por parte del prestador de la inspe
 l) Atención de beneficiarios y cobro de órdenes de atención cuando por vigencia de los BAS éstos hayan caducado, por ejemplo, en modalidad de venta digital en un día distinto al de emisión del bono electrónico, punto 3.2 letra a).
 m) Maltrato o discriminación a los beneficiarios de FONASA, por esta calidad, tales como postergación de días u horarios para su atención, o dilación en las fechas otorgadas para consultas, etc.
 n) No contar con autorización sanitaria, cuando la norma la exija, sin perjuicio de la cancelación administrativa inmediata en virtud de lo dispuesto por el artículo 52 del decreto supremo N° 369 de 1985, del Ministerio de Salud.
-o) Incumplimiento de la obligación de informar contenida en el Art.24 de la Ley 19.966/2004: El Prestador deberá informar a los beneficiarios del Libro II en todos los casos en que se efectúe el diagnóstico de un problema de salud garantizado. Deberá dejar constancia escrita en el Formulario de Constancia de Información Pacientes GES, dispuesto por la Superintendencia de Salud para tales efectos, acerca de los derechos de los beneficiarios a las garantías establecidas en la Ley 19.966, en los establecimientos de salud públicos de la red asistencial y privados en convenio para tales efectos, que dispone FONASA.
+o) Incumplimiento de la obligación de informar contenida en el Art.24 de la Ley 19.966/2004: El Prestador deberá informar a los beneficiarios del Libro II en todos los casos en que se efectúe la sospecha de un problema de salud garantizado. Deberá dejar constancia escrita en el Formulario de Constancia de Información Pacientes GES, dispuesto por la Superintendencia de Salud para tales efectos, acerca de los derechos de los beneficiarios a las garantías establecidas en la Ley 19.966, en los establecimientos de salud públicos de la red asistencial y privados en convenio para tales efectos, que dispone FONASA.
 p) No se aceptará la renuncia al rol de prestadores, cuando éste se encuentre en un proceso administrativo de fiscalización, el que continuará hasta su término. Durante el período que dure el procedimiento de fiscalización, y cuando el prestador haya manifestado su intención de renunciar al rol, se le considerará no vigente para estos efectos.
 31.- "Tratamientos integrales de Braquiterapia, Radioterapia y Quimioterapia (grupo 29)"
+Las prestaciones del arancel que conforman el grupo 29 están destinadas exclusivamente al tratamiento de beneficiarios que presenten un diagnóstico de Cáncer.
 a) Tratamientos integrales de Braquiterapia y Radioterapia.
 Los Centros que otorguen estas prestaciones, deben regirse por lo señalado en el DS Nº 18/2015 del Minsal, que Aprueba el Reglamento Sanitario sobre Establecimientos de Radioterapia Oncológica y las Normas que dicte el Ministerio de Salud sobre la materia.
 Por tratarse de TratamientosIntegrales, consideran incluida la Planificación, Marcación, Simulación y Dosimetría, así como todas las sesiones que sean necesarias para cada tratamiento, a excepción de la Braquiterapia, cuyo valor es por sesión.
@@ -2331,7 +2576,8 @@ Uno de los componentes que se consideró para clasificar los esquemas, fue el ri
 Alto riesgo: es el esquema que se puede administrar por vía endovenosa con necesidad de un catéter con reservorio, por vía intratecal, y que puede necesitar o no supervisión la administración en forma semanal o bien es necesaria la hospitalización del paciente para que el esquema sea administrado. En este esquema está considerada la profilaxis primaria, cuando se pueda desarrollar neutropenia. En este caso el fármaco, generalmente, produce daño.
 Riesgo intermedio: es aquel esquema que requiere de supervisión de enfermería en forma periódica (por ejemplo 2 veces al mes). El fármaco puede producir daño.
 Bajo riesgo: consiste, generalmente en indicar una monodroga, cuya administración puede ser por vía oral o intramuscular y que no tiene una mayor complejidad su administración. El fármaco no debería producir daños.
-Esquemas terapéuticos incorporados en el arancel MLE, en base al ries go.
+Esquemas terapéuticos incorporados en el arancel MLE, en base al riesgo.
+.
 .
 Generalidades
 Los prestadores que deseen inscribir estas prestaciones, deberán dar cumplimiento a todos los Protocolos y Guías de Práctica Clínica del Ministerio de Salud sobre la materia, y cumplir con todos los requisitos especificados en la resolución que regula la inscripción de prestadores de la Modalidad Libre Elección (MLE).
@@ -2354,7 +2600,7 @@ Los valores de los esquemas corresponden a un ciclo en los tratamientos de quimi
 Un ciclo es, el periodo de administración del tratamiento y el de descanso, hasta la siguiente administración. Para los efectos de este programa se ha considerado como promedio 6 ciclos. Sin embargo, dependiendo de las condiciones del paciente los esquemas se pueden administrar en más de 6 ciclos si la indicación así lo requiere.
 Los esquemas agrupados en las intervenciones sanitarias aranceladas en Modalidad Libre Elección tienen en común un mismo nivel de riesgo y similar costo de acuerdo al valor de adquisición.
 Los Tratamientos de inhibidores tirosin kinasa, considera un valor trimestral. Por tanto, un paciente en 12 meses no puede adquirir más de 4 bonos de prestaciones asociadas a tratamiento con inhibidores de tirosin kinasa.
-32. Se eliminan los límites financieros para los menores de 6 años, no siendo necesario acreditar ninguna condición o diagnóstico particular, en las prestaciones que se detallan a contin uación:
+32. Se eliminan los límites financieros para los menores de 6 años, no siendo necesario acreditar ninguna condición o diagnóstico particular, en las prestaciones que se detal lan a continuación:
 33. Déjase establecido que lo señalado en la presente resolución, el prestador o el otorgamiento de la prestación deberá cumplir con la totalidad de la normativa sanitaria vigente, esto es, entre otras, decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, el Código Sanitario y toda su normativa complementarias.
 II. La presente Resolución entrará en vigencia a contar del primer día hábil posterior a la fecha de su publicación en el Diario Oficial, fecha a partir de la cual se deja sin efecto la resolución exenta Nº 49 del 30.01.2009 del Ministerio de Salud.
 Descargar 204-1.pdf (PDF, 683 K)
