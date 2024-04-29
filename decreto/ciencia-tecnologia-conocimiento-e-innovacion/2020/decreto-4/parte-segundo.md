@@ -1,1 +1,0 @@
-Artículo segundo: El gasto que genere la ejecución de la Política Nacional de Ciencia, Tecnología, Conocimiento e Innovación deberá ser asumido por las respectivas instituciones responsables de su implementación y deberá ser incorporado en sus presupuestos institucionales anuales.
