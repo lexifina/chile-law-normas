@@ -134,4 +134,4 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el articulo 122° del DS MOP N° 1.199/04.
 10. PERÍODO DE VIGENCIA
 Las fórmulas tarifarias a que se refiere este decreto se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 22 de diciembre del año 2019, las que tendrán una vigencia de cinco años.
-Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjese sin efecto el decreto supremo N° 260/2014 del Ministerio de Economía, Fomento y Turismo , a partir del 22 de diciembre del año 2019.
+Sin perjuicio de las reliquidaciones a las que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjese sin efecto el decreto supremo N° 260/2014 del Ministerio de Economía, Fomento y Turismo, a partir del 22 de diciembre del año 2019.
