@@ -1,1 +1,0 @@
-Anótese, regístrese en el Comité de Desarrollo Productivo Regional del Bío Bío, CORFO y publíquese en el Diario Oficial.- Juan Mardones Alarcón, Director Ejecutivo, Comité de Desarrollo Productivo Regional del Bío Bío.
