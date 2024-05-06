@@ -1,5 +1,0 @@
-1.- Establécese el siguiente orden de subrogancia para el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Los Lagos, a contar de esta fecha, a las personas que se indican, para el caso de ausencia o impedimento del titular:
-. 1° Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Médico Legal, correspondiente al grado 5° de la EUS, de la Región de Los Lagos.
-. 2° Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Nacional de Menores, correspondiente al grado 7° de la EUS, de la Región de Los Lagos.
-. 3° Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional de Gendarmería de Chile, correspondiente al grado 4° de la EUS de la Región de Los Lagos.
-2.- Déjase sin efecto el decreto exento N° 305, de 13 de febrero de 2019 , de esta Cartera de Estado, que designa subrogantes en el cargo de Secretario/a Regional Ministerial de Justicia y Derechos Humanos de la Región de Los Lagos.
