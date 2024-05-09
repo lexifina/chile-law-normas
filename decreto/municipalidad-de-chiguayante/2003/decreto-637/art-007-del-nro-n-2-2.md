@@ -1,1 +1,1 @@
-Artículo 7. Cuando el límite de una zona considere una franja que enfrenta una vía, se entenderá que ella se conforma por los predios que enfrentan dicha vía, hasta sus respectivos fondos de sitio, con un máximo de 50,00 metros de profundidad.
+Artículo 7. Para los efectos de la aplicación de la presente Ordenanza, el territorio urbano comunal de Chiguayante se dividirá en zonas, según se grafica en el (los) plano(s) respectivo(s) que forma parte de Plan Regulador Comunal.

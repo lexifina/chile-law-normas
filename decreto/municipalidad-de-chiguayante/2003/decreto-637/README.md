@@ -1,6 +1,6 @@
 # Decreto 637 de 2003, Municipalidad de Chiguayante: PROMULGA PLAN REGULADOR COMUNAL DE CHIGUAYANTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=212051&idVersion=2018-02-16>
-- Date: 2018-02-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de febrero de 2018 (2018-02-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=212051&idVersion=2024-05-09>
+- Date: 2024-05-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de mayo de 2024 (2024-05-09))
 - Text layer: html
-- Units: 21
+- Units: 22
