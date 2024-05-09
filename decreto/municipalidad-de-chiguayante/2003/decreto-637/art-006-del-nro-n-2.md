@@ -1,1 +1,1 @@
-Artículo 6. Para los efectos de la aplicación de la presente Ordenanza, el territorio urbano comunal de Chiguayante se dividirá en zonas, según se grafica en el (los) plano(s) respectivo(s) que forma parte de Plan Regulador Comunal.
+Artículo 6.
