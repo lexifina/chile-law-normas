@@ -49,7 +49,7 @@ Talleres mecánicos : 2 por cada unidad
 de atención.
 Culto y Cultura:
 Cines, teatro, auditorios y
-salas de espectáculos, : 1 cada 15 m²
+salas de espectáculos, : 1 cada 20 m²
 salas multiuso y eventos construidos.
 Recintos religiosos y de
 desarrollo espiritual : 1 cada 20 m²
@@ -98,9 +98,9 @@ construidos
 Salud:
 Clínicas y hospitales : 3 cada 5 camas
 con un mínimo de 5.
-Consultorios y policlínicos : 2 cada 60 m²
+Consultorios y policlínicos : 2 cada 80 m²
 construidos, con
-un mínimo de 5
+un mínimo de 5.
 Centros de tratamiento : 2 cada 30 m²
 y rehabilitación construidos, con
 un mínimo de 5.
@@ -108,14 +108,14 @@ Hogares de acogida : 2 cada 100 m2 con
 un mínimo de 5.
 Seguridad:
 Cuarteles, bomberos y
-unidades policiales : 1 cada 30 m²
+unidades policiales : 1 cada 40 m²
 construidos.
 Servicios:
 Servicios profesionales
 públicos y privados, como centros y consultas médicas y dentales, oficinas en general, bancos, financieras,
-centros de pago. : 2 cada 50 m2
+centros de pago. : 2 cada 70 m2
 construidos.
-Servicios artesanales : 1 cada 30 m2, con
+Servicios artesanales : 1 cada 40 m2, con
 un mínimo de 2.
 Social:
 Clubes Sociales, juntas de vecinos, centros de madres y
