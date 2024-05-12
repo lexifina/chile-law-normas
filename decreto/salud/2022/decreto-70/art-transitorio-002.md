@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Sin perjuicio de lo indicado en el artículo anterior, el rango de concentración de yodo en la sal entrará en vigencia en forma progresiva, según se indica en la siguiente tabla:
