@@ -1,0 +1,1 @@
+Artículo primero.- La resolución a la que se refiere el artículo 144 ter del decreto con fuerza de ley N° 1, promulgado en 2005 y publicado en 2006, del Ministerio de Salud, deberá ser dictada por el Ministerio de Salud y suscrita además por el Ministerio de Hacienda dentro del plazo de tres meses contado desde la publicación de esta ley.
