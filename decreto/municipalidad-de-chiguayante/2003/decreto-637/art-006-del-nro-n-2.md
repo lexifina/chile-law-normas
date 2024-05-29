@@ -1,1 +1,1 @@
-Artículo 6.
+Artículo 6. Cuerpos salientes de la línea de edificación sobre antejardines: Desde el segundo piso de la edificación, se permitirán cuerpos salientes sobre el antejardín hasta 1,20 metros de extensión medidos desde el plano vertical de la línea de edificación y respetando los distanciamientos hacia deslindes laterales que se definen para la edificación aislada en la OGUC.
