@@ -1,1 +1,1 @@
-Artículo 43: La Potencia Inicial de las unidades generadoras hidroeléctricas sin capacidad de regulación será determinada en función de la potencia equivalente al caudal afluente generable promedio anual de la condición hidrológica indicada en el Artículo 39 del presente reglamento.
+Artículo 43: La Potencia Inicial de las Unidades Generadoras hidroeléctricas sin capacidad de regulación será determinada en función de la potencia equivalente al caudal afluente generable promedio anual de la condición hidrológica indicada en el Artículo 39 del presente reglamento.

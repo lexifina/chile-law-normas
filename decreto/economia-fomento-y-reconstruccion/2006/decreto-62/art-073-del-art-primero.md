@@ -1,1 +1,1 @@
-Artículo 73: Las Unidades Generadoras que se conecten en el Sistema de Distribución deberán considerarse inyectando potencia en la barra asociada a dicha unidad en la subestación de distribución primaria.
+Artículo 73: Las Unidades Generadoras o Sistemas de Almacenamiento de Energía que se conecten en el Sistema de Distribución deberán considerarse inyectando potencia en la barra asociada a dicha unidad o sistema de almacenamiento en la subestación de distribución primaria.
