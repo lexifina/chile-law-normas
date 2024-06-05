@@ -1,0 +1,1 @@
+Artículo 59 bis: La potencia de suficiencia definitiva de una Central Renovable con Capacidad de Almacenamiento no podrá ser superior a la potencia instantánea que es capaz de inyectar al sistema, de acuerdo con la capacidad técnica de sus equipos en serie tales como inversores, transformadores y/o reconectadores, conforme lo determine el Coordinador.
