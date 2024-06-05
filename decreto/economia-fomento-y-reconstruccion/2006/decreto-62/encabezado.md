@@ -1,4 +1,4 @@
-APRUEBA REGLAMENTO DE TRANSFERENCIAS DE POTENCIA ENTRE EMPRESAS GENERADORAS ESTABLECIDAS EN LA LEY GENERAL DE SERVICIOS ELECTRICOS
+APRUEBA REGLAMENTO DE TRANSFERENCIAS DE POTENCIA ESTABLECIDAS EN LA LEY GENERAL DE SERVICIOS ELECTRICOS
 Núm. 62.- Santiago, 1 de febrero de 2006.- Vistos:
 1) Lo dispuesto en el Decreto con Fuerza de Ley N° 1 de 1982, del Ministerio de Minería, que establece la Ley General de Servicios Eléctricos, y las modificaciones introducidas por las Leyes N° 19.940 de 2004 y N° 20.018 de 2005;
 2) Lo dispuesto en el Decreto Supremo N° 327, de 12 de diciembre de 1997, del Ministerio de Minería, que establece el Reglamento de la Ley General de Servicios Eléctricos, y
