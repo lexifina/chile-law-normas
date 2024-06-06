@@ -1,6 +1,6 @@
 # Decreto 122 de 1984, Ministerio de Transportes y Telecomunicaciones: ESTABLECE REQUISITOS PARA EL OTORGAMIENTO DE PERMISOS DE CIRCULACION PROVISIONAL PARA VEHICULOS NUEVOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=183793&idVersion=1985-03-22>
-- Date: 1985-03-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de marzo de 1985 (1985-03-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=183793&idVersion=2024-06-06>
+- Date: 2024-06-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de junio de 2024 (2024-06-06))
 - Text layer: html
 - Units: 8
