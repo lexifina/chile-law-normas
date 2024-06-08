@@ -3,6 +3,7 @@ TÍTULO I Del Registro de Vehículos Motorizados
 TÍTULO II De la solicitud de inscripción o anotación
 Párrafo 1º Disposiciones generales
 Párrafo 2º De la primera inscripción de vehículos motorizados y de la inscripción de las variaciones del dominio de vehículos previamente inscritos
+Párrafo 2º bis De la nómina de habilitados para emitir factura de primera venta
 Párrafo 3º De las anotaciones de gravámenes, prohibiciones, embargos, medidas precautorias y otras limitaciones al dominio de origen contractual
 Párrafo 4º De la anotación de la alteración de las características de un vehículo
 Párrafo 5º De la anotación de denuncia por apropiación de un vehículo inscrito
