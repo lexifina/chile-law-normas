@@ -1,2 +1,0 @@
-La resolución exenta N° 355, de 19 de enero de 2022, del Director Nacional del Servicio Nacional de Capacitación y Empleo, autorizó la presentación de documentos digitalizados y en formato electrónico que consten con firma electrónica de sus otorgantes, respecto de actividades de contrato de capacitación y declaraciones juradas de cursos bajo modalidad a distancia.
-El texto íntegro de la resolución exenta N° 355 de 2022 de Capacitación y Empleo, www.sence.cl.
