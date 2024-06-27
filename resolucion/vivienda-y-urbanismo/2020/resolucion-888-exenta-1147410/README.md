@@ -1,6 +1,6 @@
 # Resolución 888 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN EN CONDICIONES ESPECIALES PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE MEJORAMIENTO DE VIVIENDAS Y BARRIOS, CAPÍTULO TERCERO, PROYECTOS PARA CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LA REGIÓN METROPOLITANA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147410&idVersion=2020-10-21>
-- Date: 2020-10-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de octubre de 2020 (2020-10-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1147410&idVersion=2024-06-27>
+- Date: 2024-06-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de junio de 2024 (2024-06-27))
 - Text layer: html
 - Units: full text (no article headings found)
