@@ -7,58 +7,70 @@ sido suscritos a su amparo
 ACUERDO DE LIBRE COMERCIO CHILE - PERÚ
 PREÁMBULO
 El Gobierno de la República de Chile y el
-Gobierno de la República del Perú, en adelante "las
-Partes", considerando:
-La voluntad de estrechar los lazos especiales de
-amistad, solidaridad y cooperación entre sus pueblos;
+Gobierno de la República del Perú, en adelante
+"las Partes", considerando:
+La voluntad de estrechar los lazos
+especiales de amistad, solidaridad y
+cooperación entre sus pueblos;
 El desarrollo de sus respectivos derechos y
-obligaciones derivados del Acuerdo de Marrakech por
-el que se establece la Organización Mundial del
-Comercio y del Tratado de Montevideo 1980, así como
-de otros instrumentos bilaterales y multilaterales de
-integración y cooperación de los que sean Parte;
-La necesidad de fortalecer el proceso de
-integración de América Latina, a fin de alcanzar los
-objetivos previstos en el Tratado de Montevideo 1980,
-mediante la concertación de acuerdos bilaterales y
+obligaciones derivados del Acuerdo de Marrakech
+por el que se establece la Organización Mundial
+del Comercio y del Tratado de Montevideo 1980,
+así como de otros instrumentos bilaterales y
+multilaterales de integración y cooperación
+de los que sean Parte;
+La necesidad de fortalecer el proceso
+de integración de América Latina, a fin de
+alcanzar los objetivos previstos en el
+Tratado de Montevideo 1980, mediante
+la concertación de acuerdos bilaterales y
 multilaterales lo más amplios posibles;
-La participación activa de Chile y el Perú en la
-Asociación Latinoamericana de Integración (ALADI),
-así como en el Foro de Cooperación Económica Asia-
+La participación activa de Chile
+y el Perú en la Asociación Latinoamericana
+de Integración (ALADI), así como en el
+Foro de Cooperación Económica Asia-
 Pacífico (APEC);
-La participación del Perú en el Acuerdo de
-Cartagena y los compromisos que de él se derivan para
-este país;
-Los diferentes esfuerzos de revitalización de la
-integración en el continente americano, que muestran
-la necesidad de la complementación económica-
-comercial orientada a cimentar un regionalismo
-abierto, que se inserte eficientemente en un mundo
-globalizado y con iniciativas de regionalización en
-otras latitudes;
-La necesidad de alcanzar un mejor equilibrio en
-sus relaciones comerciales;
-Las coincidencias de la apertura económica y
-comercial de ambos países, tanto en materia
-arancelaria como en la eliminación de restricciones
-no-arancelarias y en las orientaciones básicas de sus
-políticas económicas;
-Las ventajas de ofrecer a los agentes económicos
-reglas claras y predecibles para el desarrollo del
-comercio de mercancías y servicios, como para el
-flujo de las inversiones;
-La trascendencia que para el desarrollo
-económico de ambas Partes tiene una adecuada
-cooperación en las áreas productivas de mercancías y
+La participación del Perú en el
+Acuerdo de Cartagena y los compromisos
+que de él se derivan para este país;
+Los diferentes esfuerzos de
+revitalización de la integración
+en el continente americano, que muestran
+la necesidad de la complementación
+económica- comercial orientada a
+cimentar un regionalismo abierto,
+que se inserte eficientemente en un mundo
+globalizado y con iniciativas de
+regionalización en otras latitudes;
+La necesidad de alcanzar un
+mejor equilibrio en sus relaciones
+comerciales;
+Las coincidencias de la apertura
+económica y comercial de ambos países,
+tanto en materia arancelaria como en
+la eliminación de restricciones
+no-arancelarias y en las orientaciones
+básicas de sus políticas económicas;
+Las ventajas de ofrecer a los
+agentes económicos reglas claras y
+predecibles para el desarrollo del
+comercio de mercancías y servicios,
+como para el flujo de las inversiones;
+La trascendencia que para el
+desarrollo económico de ambas Partes
+tiene una adecuada cooperación en
+las áreas productivas de mercancías y
 servicios;
-La conveniencia de lograr una participación más
-activa de los agentes económicos de ambos países;
-La creación de nuevas oportunidades de empleo, la
-mejora de las condiciones laborales y de los niveles
+La conveniencia de lograr una
+participación más activa de los agentes
+económicos de ambos países;
+La creación de nuevas oportunidades
+de empleo, la mejora de las condiciones
+laborales y de los niveles
 de vida en sus respectivos territorios;
-Emprender todo lo anterior de manera congruente
-con la protección y la conservación del
-medioambiente;
+Emprender todo lo anterior de manera
+congruente con la protección y la
+conservación del medioambiente;
 Convienen en celebrar el siguiente Acuerdo,
 Capítulo 1
 Disposiciones Iniciales
@@ -735,47 +747,73 @@ transformación de dichas mercancías.
 2. El presente criterio se aplicará tanto a las
 Normas Generales de Origen como a los
 Requisitos Específicos de Origen.
-Artículo 4.7: De la Expedición, Transporte y
-Tránsito de las Mercancías
-1. Para que las mercancías se beneficien de los
-tratamientos preferenciales, éstas deberán
-haber sido expedidas directamente de la Parte
-exportadora a la Parte importadora. A tal fin,
-se considera expedición directa:
-(a) las mercancías transportadas sin pasar por
-territorio de algún país no Parte;
-(b) las mercancías en tránsito, a través de
-uno o más países no Parte, con o sin
-transbordo o almacenamiento temporal,
-bajo la vigilancia de la autoridad
-aduanera del país transitado, siempre
-que
-(i) el tránsito estuviera justificado
-por razones geográficas o
-consideraciones relativas a
-requerimientos de transporte,
-(ii) no estuvieran destinadas al
-comercio, uso o empleo en el país
-de tránsito, y
-(iii)no sufran, durante su transporte o
-depósito, ninguna operación
-distinta a la carga, descarga o
-manipuleo para mantenerlas en
-buenas condiciones o asegurar su
+Artículo 4.7: De la Expedición, Transporte
+y Tránsito de las Mercancías
+1. Para que las mercancías originarias
+se beneficien del trato arancelario
+preferencial, estas deberán haber
+sido expedidas directamente de
+la Parte exportadora a la Parte
+importadora. A tal fin, se
+considera expedición directa:
+(a) las mercancías transportadas
+sin pasar por el territorio
+de algún país no Parte;
+(b) las mercancías en tránsito,
+a través de uno o más
+países no Parte, con o
+sin transbordo o almacenamiento
+temporal, bajo el control de
+la autoridad aduanera del
+país o de los países no Parte,
+siempre que no sufran durante
+su transporte o almacenamiento
+ninguna operación distinta a
+la carga, descarga,
+fraccionamiento o manipuleo
+para mantenerlas en buenas
+condiciones o asegurar su
 conservación.
-En caso que las mercancías sean depositadas,
-podrán permanecer almacenadas por un plazo
-máximo de 6 meses, contado desde el ingreso de
-las mercancías al país de tránsito no Parte.
-2. Para los efectos de lo dispuesto en el párrafo
-1(b), el importador de las mercancías, a
-solicitud de la autoridad aduanera de la Parte
-importadora, deberá entregar una copia de
-cualquier documento de control aduanero que, a
-satisfacción de dicha autoridad aduanera,
-indique que la mercancía permaneció bajo la
-supervisión aduanera del país transitado, en el
-territorio del país no Parte.
+2. Para los efectos de lo
+dispuesto en el párrafo 1(b),
+la autoridad aduanera de la
+Parte importadora podrá
+solicitar los siguientes
+documentos, que deberán
+ser presentados por el
+importador:
+(a) documentos de transporte,
+tales como la guía aérea,
+el conocimiento de
+embarque o la carta de
+porte, según sea el caso,
+cuando las mercancías
+realicen tránsito, con
+o sin transbordo, pero
+sin almacenamiento
+temporal por el
+territorio de uno o
+más países no Parte.
+(b) documentos de transporte,
+tales como la guía aérea,
+el conocimiento de
+embarque o la carta de
+porte, según sea el caso,
+y documentos emitidos
+por la autoridad aduanera
+u otra entidad competente
+que de conformidad con
+la legislación del país
+o de los países no Parte
+acrediten el almacenamiento
+de las mercancías, cuando
+las mercancías realicen
+tránsito, con o sin
+transbordo, por el
+territorio de uno o
+más países no Parte,
+con almacenamiento
+temporal.
 Artículo 4.8: Facturación por un Operador de un
 País no Parte
 1. Cuando la mercancía objeto de intercambio sea
@@ -862,10 +900,11 @@ firmas autógrafas de los funcionarios
 acreditados para tal fin, debidamente
 registrados en la Secretaría General de la
 ALADI.
-8. Las modificaciones que se operen en dichos
-registros entrarán en vigor en el plazo de 30
-días, contados desde la fecha de comunicación a
-la Secretaría General de la ALADI.
+8. Las modificaciones que se operen en
+dichos registros entrarán en vigor
+en el plazo de 15 días, contados
+desde la fecha de comunicación a
+la Secretaria General de la ALADI
 9. El certificado de origen deberá ser emitido
 dentro de los 7 días siguientes a la
 presentación de la solicitud respectiva y
