@@ -1,0 +1,1 @@
+Artículo primero.- La presente ley entrará en vigencia a la fecha de su publicación, con excepción de las modificaciones dispuestas por los artículos 10, 11 y 12, que lo harán a partir del 1 de abril de 2024.
