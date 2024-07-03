@@ -19,6 +19,7 @@ que acredite haber efectuado los gastos de funeral;
 d) Escolaridad: Se otorgará por una vez en el año
 al afiliado y por cada una de sus cargas familiares que
 acrediten seguir cursos regulares de enseñanza
+parvularia del 1° o 2° nivel de transición
 diferencial, básica, media, técnica especializada o
 superior y prácticas de estudios de a lo menos seis
 meses de duración, en establecimientos estatales o
