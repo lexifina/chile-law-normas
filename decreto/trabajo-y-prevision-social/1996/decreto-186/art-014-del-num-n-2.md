@@ -1,1 +1,2 @@
-Artículo 14.- El Bienestar podrá, cuando sus recursos financieros lo permitan, organizar y financiar la celebración de la Navidad, Año Nuevo y Fiestas Patrias de sus afiliados.
+El Bienestar podrá, cuando sus recursos financieros lo permitan, organizar, financiar o entregar un bono de libre disposición para la celebración de la Navidad, Año Nuevo y Fiestas Patrias de sus afiliados/as.
+Asimismo, si sus recursos lo permiten, podrá organizar, financiar o entregar un bono para las siguientes celebraciones: Día del Padre, Día de la Madre, Día del Niño, Día Internacional de la Mujer, Aniversario del Servicio de Bienestar, cumpleaños de sus afiliados/as y otras celebraciones o festividades.
