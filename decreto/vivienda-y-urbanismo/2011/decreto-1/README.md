@@ -1,6 +1,6 @@
 # Decreto 1 de 2011, Ministerio de Vivienda y Urbanismo: APRUEBA REGLAMENTO DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL Y DEROGA EL D.S. Nº40, DE 2004, Y EL CAPÍTULO SEGUNDO DEL D.S. Nº 174, DE 2005
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1026260&idVersion=2024-04-08>
-- Date: 2024-04-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de abril de 2024 (2024-04-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1026260&idVersion=2024-07-09>
+- Date: 2024-07-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de julio de 2024 (2024-07-09))
 - Text layer: html
-- Units: 82
+- Units: 83
