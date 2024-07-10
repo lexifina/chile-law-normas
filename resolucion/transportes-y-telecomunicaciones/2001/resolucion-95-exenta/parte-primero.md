@@ -46,7 +46,7 @@ c) Estación repetidora comunitaria: Estación repetidora cuya utilización es c
 - Recepción: 806,00 MHz a 816,00 MHz
 - Transmisión: 851,00 MHz a 861,00 MHz
 Dichas sub-bandas también podrán ser asignadas a sistemas digitales del servicio móvil de radiocomunicaciones especializado.
-La canalización de frecuencias en las referidas sub-bandas será de modo uniforme a 25 kHz, lo que corresponderá a la separación mínima entre dos frecuencias portadoras adyacentes.
+La canalización de frecuencias en las referidas sub-bandas será de modo uniforme a 25 kHz, lo que corresponderá a la separación mínima entre dos frecuencias portadoras adyacentes. No obstante, el permisionario, concesionario o Institución del artículo 11º de la Ley, según corresponda, podrá implementar canales con canalización menor a 25 kHz dentro del mismo ancho de banda, en la medida que dichas emisiones no interfieran a los canales adyacentes.
 5.2 El empleo de las sub-bandas de frecuencias de la banda 806-861 MHz, distintas a las especificadas en esta norma, será destinado para otros fines, en la forma que lo determine la Subsecretaría.
 5.3 Para la utilización de las frecuencias pertenecientes a las sub-bandas 806-816 MHz y 851-861 MHz, los 400 canales se dividirán en 20 bloques de 4 grupos cada uno. A su vez, cada grupo tendrá 5 canales cada uno. La conformación de los bloques y de los grupos, se detalla en Apéndice N° 2.
 5.4 Los servicios limitados de telecomunicaciones que empleen la misma tecnología y equipos de los sistemas Multi-RTA del Servicio Público Móvil de Radiocomunicaciones Especializado, podrán compartir con este servicio la banda 806-861 MHz de conformidad con las disposiciones que les sean aplicables.
@@ -59,7 +59,7 @@ Sólo en casos debidamente justificados la Subsecretaría podrá autorizar a una
 5.8 Se utilizarán también las sub-bandas 816-819 MHz y 861-864 MHz, contenidas en la adjudicación que se especifica en el Apéndice N° 3 de esta norma, para el Servicio Público Móvil de Radiocomunicaciones Especializado, tanto para sistemas analógicos como digitales, de la siguiente manera:
 - Recepción: 816,00 MHz a 819,00 MHz
 - Transmisión: 861,00 MHz a 864,00 MHz
-5.9 La canalización de frecuencias en las sub-bandas 816-819 MHz y 861-864 MHz será uniforme a 25 kHz, lo que corresponde a la separación mínima entre dos frecuencias portadoras adyacentes. Los 120 canales que utilizarán dichas sub-bandas se dividirán en 3 bloques según se detalla en el Apéndice N° 3 de esta norma.
+5.9 La canalización de frecuencias en las sub-bandas 816-819 MHz y 861-864 MHz será uniforme a 25 kHz, lo que corresponde a la separación mínima entre dos frecuencias portadoras adyacentes. No obstante, los concesionarios podrán implementar canales con canalización menor a 25 kHz, dentro del mismo ancho de banda, en la medida que dichas emisiones no interfieran a los canales adyacentes. Los 120 canales que utilizarán dichas sub-bandas se dividirán en 3 bloques según se detalla en el Apéndice Nº 3 de esta norma.
 5.10 En una misma área geográfica el Servicio Público Móvil de Radiocomunicaciones Especializado en las sub-bandas 816 - 819 MHz y 861 - 864 MHz, podrá ser suministrado hasta por tres concesionarias. La zona de servicio de cada concesión podrá abarcar todo el territorio nacional.
 6. ZONA DE SERVICIO Y CRITERIOS DE PROTECCIÓN
 6.1 La zona de servicio de un sistema de repetidora comunitaria, estará definida por el contorno donde la intensidad de campo nominal utilizable sea la que se indica a continuación:
