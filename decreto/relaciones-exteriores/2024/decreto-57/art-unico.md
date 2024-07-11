@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Instrumento de Enmienda a la Constitución de la Organización Internacional del Trabajo, 1997", adoptado con fecha 19 de junio de 1997, por la Conferencia Internacional del Trabajo, en Ginebra, en su octogésima quinta reunión; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
