@@ -1,9 +1,0 @@
-APRUEBA ARSENAL FARMACOLÓGICO DE PRIMER NIVEL DE ATENCIÓN QUE INDICA
-Núm. 323.- Valparaíso, 11 de mayo de 2021.
-Vistos:
-La solicitud efectuada mediante el Ord. Nº 8, de fecha 07.01.2021, por el Director del Servicio de Salud Viña del Mar - Quillota, mediante el cual solicita la aprobación del Arsenal Farmacológico para establecimientos de Atención Primaria pertenecientes a la jurisdicción del Servicio de Salud Viña del Mar - Quillota; Ord. Nº 169, de fecha 09.02.2021, de la Secretaría Regional Ministerial de Salud Región Valparaíso, y Ord. Nº 603, de fecha 29.04.2021, del Director del Servicio de Salud Viña del Mar - Quillota.
-Considerando:
-La resolución Nº 356, de 23 de julio de 2018, de la Secretaría Regional Ministerial de Salud de la Región de Valparaíso, y
-Teniendo presente:
-Lo dispuesto en los artículos 5º y 9º del Código Sanitario; DL Nº 2.763/79 modificado por la ley Nº 19.937/04; DS Nº 136/04 que aprueba Reglamento Orgánico del Ministerio de Salud; resolución exenta Nº 757/1997; resolución Nº 504/09 que aprueba Norma General Técnica Nº 113, sobre Organización y Funcionamiento de los Comités de Farmacia y Terapéutica para la Red Asistencial de Salud Pública; Guía Organización y Funcionamiento de la Atención Farmacéutica en Hospitales del S.N.S.S.; DS 194/03 que Aprueba el Formulario Nacional de Medicamentos; resolución Nº 135/06 que establece Normas Técnico Administrativas para la Aplicación del Arancel del Régimen de Prestaciones de Salud de la ley Nº 18.469 en la Modalidad de Atención Institucional; ley Nº 19.880 que establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; ley Nº 19.966 Ley Auge; DS Nº 22/2019 que Aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud, y sus modificaciones, y en uso de las facultades que me confiere el DS Nº 7, de 24 de febrero de 2021, del Ministerio de Salud, dicto lo siguiente:
-Resolución:
