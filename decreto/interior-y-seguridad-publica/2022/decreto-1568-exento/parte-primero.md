@@ -1,35 +1,8 @@
 Artículo primero: Autorízase la circulación en horario inhábil y en días sábados en la tarde, domingos y festivos, a los vehículos institucionales asignados al uso de la Fiscalía Regional y Fiscalías Locales de las Regiones del Maule y de Los Lagos, que se individualizan a continuación:
 I.- FISCALÍA REGIONAL DEL MAULE:
-1.- Fiscalía Local de Constitución:
-Vehículo Camioneta
-Marca Chevrolet
-Modelo D MAX E5 DCAB 4X4 2.5
-Año 2022
-Motor WK4253
-Chasis MPATFS86JNT000146
-Color Blanco
-INRVM RKHV.96-3
-Patente RKHV.96.
-2.- Fiscalía Local de Cauquenes:
-Vehículo Camioneta
-Marca Chevrolet
-Modelo D MAX E5 DCAB 4X4 2.5
-Año 2022
-Motor WK4245
-Chasis MPATFS86JNT000154
-Color Blanco
-INRVM RKHV.98-K
-Patente RKHV.98.
-3.- Fiscalía Local de Licantén:
-Vehículo Camioneta
-Marca Chevrolet
-Modelo D MAX E5 DCAB 4X4 2.5
-Año 2022
-Motor WK9944
-Chasis MPATFS86JNT000161
-Color Blanco
-INRVM RKHV.99-8
-Patente RKHV.99.
+1.- Derogado.
+2.- Derogado.
+3.- Derogado.
 II. FISCALÍA REGIONAL DE LOS LAGOS:
 1.- Fiscalía Regional de Los Lagos:
 Vehículo Camioneta
