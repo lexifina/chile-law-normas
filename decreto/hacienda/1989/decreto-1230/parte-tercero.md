@@ -1057,39 +1057,37 @@ líquidos.
 68°36'28",2 W importación de
 graneles gaseosos
 y líquidos.
-30 Paso Cóndor II
-52°13'24,80" S
-68°56'54" W Permanente Paso de personas y
-herramientas
-pertenecientes al
-personal técnico de la
-empresa Gas del Sur,
-TGS S.A., encargado
-del mantenimiento de
-la infraestructura del
-gasoducto que conecta
-las localidades de
-Posesión en Chile y el
-Cóndor en Argentina
-31. Puerto Otway
-52º56,5'S
-71º43,5'W
-Permanente
-Paso de personas y
-todo tipo de
-operaciones
+30. Paso Permanente Paso de
+Cóndor II personas y
+52°13'24,80" S herramientas
+68°56'54" W pertenecientes
+al personal
+técnico de la
+empresa Gas
+del Sur,
+TGS S.A.,
+encargado del
+mantenimiento
+de la
+infraestructura
+del gasoducto
+que conecta
+las
+localidades
+de Posesión
+en Chile y el
+Cóndor en
+Argentina
+31. Puerto Otway Permanente Paso de personas
+52º56,5'S y todo tipo
+71º43,5'W de operaciones
 aduaneras
-32. Terminal
-Marítimo
-Patagonia
-Sur Ltda.
+32. Terminal Permanente Paso de personas
+Marítimo y todo tipo de
+Patagonia operaciones
+Sur Ltda. aduaneras
 51º41'51" S
 72º31'32" W
-Permanente
-Paso de personas y
-todo tipo de
-operaciones
-aduaneras
 33. Terminal Permanente Paso de personas
 Marítimo y todo tipo de
 Bahía Chilota operaciones
@@ -1098,3 +1096,10 @@ aduaneras.
 Marítimo y todo tipo de
 Bahía Azul operaciones
 aduaneras.
+35. Aeródromo Permanente Paso de
+Teniente personas y
+Julio todo tipo de
+Gallardo operaciones
+51°40'15" S aduaneras.
+y
+72°31'43" O
