@@ -1,0 +1,3 @@
+"Artículo único.-Introdúcense las siguientes modificaciones en el artículo 4 de la ley N° 21.643 , que modifica el Código del Trabajo y otros cuerpos legales, en materia de prevención, investigación y sanción del acoso laboral, sexual o de violencia en el trabajo:
+1. Reemplázase en el inciso segundo, incorporado por el numeral 6 en el artículo 124 de la ley N° 18.883 , que Aprueba Estatuto Administrativo para Funcionarios Municipales, la referencia al "artículo 84" por otra al "artículo 82".
+2. Sustitúyese en el inciso tercero, incorporado por el literal a) del numeral 8 en el artículo 127 de la ley N° 18.883 , que Aprueba Estatuto Administrativo para Funcionarios Municipales, la referencia al "artículo 84" por otra al "artículo 82".
