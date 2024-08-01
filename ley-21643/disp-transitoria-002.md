@@ -1,0 +1,1 @@
+Artículo segundo.- Los procesos o investigaciones sobre acoso sexual, laboral o de violencia en el trabajo, iniciados antes de la vigencia de la presente ley, se regirán por las normas vigentes a la fecha de la presentación de la respectiva denuncia.".
