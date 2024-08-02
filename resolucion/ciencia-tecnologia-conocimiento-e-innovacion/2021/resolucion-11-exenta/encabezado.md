@@ -1,9 +1,0 @@
-DESIGNA INTEGRANTES DEL COMITÉ ASESOR TÉCNICO DE LA SUBDIRECCIÓN DE INVESTIGACIÓN APLICADA DE LA AGENCIA NACIONAL DE INVESTIGACIÓN Y DESARROLLO QUE INDICA
-Núm. 11 exenta.- Santiago, 27 de mayo de 2021.
-Visto:
-La ley Nº 21.105, que Crea el Ministerio de Ciencia, Tecnología, Conocimiento e Innovación; la ley Nº 19.880, que establece bases de los procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado, y la resolución Nº 7, de 2019, de la Contraloría General de la República.
-Considerando:
-1. Que, el Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, de acuerdo a la ley Nº 21.105, tiene por objeto asesorar y colaborar con el Presidente de la República en el diseño, formulación, coordinación, implementación y evaluación de las políticas, planes y programas destinados a fomentar y fortalecer la ciencia, la tecnología y la innovación derivada de la investigación científico-tecnológica, con el propósito de contribuir al desarrollo, incrementando el patrimonio cultural, educativo, social y económico del país y sus regiones, y propendiendo al bien común, al fortalecimiento de la identidad nacional y regional y a la sustentabilidad del medio ambiente.
-2. Que, el artículo 9 de la ley Nº 21.105 establece que el Consejo Asesor Ministerial deberá, dentro de sus labores, asesorar al Ministro o Ministra de Ciencia, Tecnología, Conocimiento e Innovación en la conformación de los comités técnicos o de expertos, permanentes o temporales, que apoyarán y asesorarán al Director o Directora de la Agencia Nacional de Investigación y Desarrollo (ANID) en la elaboración de bases y en la adjudicación de concursos o convocatorias que ésta ejecute.
-3. Que, en ejercicio de la facultad citada en el considerando anterior, el Consejo Asesor Ministerial ha llegado a consenso en torno a la integración del Comité Técnico Asesor de la Subdirección de Investigación Aplicada de la ANID,
-Resuelvo:
