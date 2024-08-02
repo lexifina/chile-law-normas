@@ -1,1 +1,0 @@
-Artículo segundo. Antes de la entrada en vigencia del Reglamento, el Servicio deberá dictar una resolución exenta que contenga el Programa de Requerimiento de Información aplicable a lo que resta de ese año.
