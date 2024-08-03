@@ -7,13 +7,14 @@ El Secado en Estufa, en adelante KD y la Impregnación Química a Presión podr�
 1.2 Fumigación con Bromuro de Metilo, en adelante MB: La norma mínima para el tratamiento de fumigación con Bromuro de Metilo aplicado a embalajes de madera es la siguiente:
 Temperatura Dosis Registro mínimos de
 concentración (g/m3) para:
-( g/m3) 2h 4h 12h 24h
+(g/m3) 2h 4h 12h 24h
 21° C o mayor 48 36 31 28 24
 16° C o mayor 56 42 36 32 28
 10° C o mayor 64 48 42 36 32
 La temperatura mínima de la cámara de fumigación no deberá ser inferior a 10º C y el tiempo de exposición deberá ser 24 horas. La concentración deberá medirse como mínimo a las 2, 4 y 24 horas.
 1.3 Tratamiento térmico mediante calentamiento dieléctrico, en adelante DH: La norma mínima para el tratamiento aplicado a embalajes de madera es la siguiente:
 Cuando se utiliza calentamiento dieléctrico (por ejemplo, microondas) el embalaje de madera compuesto de piezas que no excedan de 20 cm, medidos a través de la dimensión más pequeña de la pieza o de la pila, debe calentarse hasta alcanzar una temperatura mínima de 60ºC durante 1 minuto continuo en todo el perfil de la madera (incluida su superficie). La temperatura prescrita debe alcanzarse dentro de los 30 minutos a partir del comienzo del tratamiento.
+1.4 Tratamiento con fluoruro de sulfurilo, en adelante SF: El embalaje de madera deberá fumigarse según lo establecido en la NIMF 15
 2. Todo embalaje de madera que ingrese al país deberá presentar la siguiente Marca para certificar que ha sido sometido a alguno de los tratamientos fitosanitarios aprobados, señalados precedentemente.
 VER DIARIO OFICIAL DE 26.01.2005, PÁGINA 4.
 La Marca deberá incluir:
@@ -21,7 +22,7 @@ La Marca deberá incluir:
 - XX: Indica el Código de dos letras del país de origen de la mercadería, según la norma ISO.
 - 000: Indica un número especial que la Organización Nacional de Protección Fitosanitaria (ONPF) le asigne al productor del embalaje de madera.
 - YY: Representa la abreviatura que identifica la medida de tratamiento fitosanitario que se ha utilizado (ej. HT o MB). Podrá complementarse esta simbología con las acronimias KD para maderas con tratamiento de secado al horno y DB para maderas descortezadas.
-La Marca deberá ser legible, permanente y no transferible, de color negro, azul o café oscuro.
+La marca deberá ser legible, duradera, no transferible, debiéndose evitar los colores rojo y naranja, puesto que se utilizan para identificar las mercaderías peligrosas.
 3. Esta marca deberá venir estampada en a lo menos dos caras externas visibles de cada unidad de embalaje procedente del extranjero y en cada unidad de madera de estiba de carga.
 4. Si el embalaje de madera no exhibe la marca exigida, o si en cualquier pieza de embalaje se detecta insectos vivos, signos de insectos vivos o de corteza, los inspectores del Servicio Agrícola y Ganadero deberán disponer su eliminación o tratamiento mediante una Orden de Tratamiento Cuarentenario, lo que será aplicado a la totalidad del envío.
 5. La presente resolución no incluye a los embalajes de madera fabricados en su totalidad de tableros de contrachapado, tableros de partículas, tableros de fibra orientada o las hojas de chapas que se han producido utilizando pegamento, calor y presión o una combinación de los mismos, como tampoco a los barriles y duelas de uso enológico.
