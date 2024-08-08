@@ -2,15 +2,6 @@
 2.- Incorpóranse a la nómina que por la presente resolución se establece, a los fabricantes o proveedores de taxímetros que han acreditado que el taxímetro cuyo tipo y modelo se indica, cumple con los requisitos estipulados en el artículo 1º de la resolución Nº 46 de 1993, en su texto fijado por la resolución Nº 22 de 1999, ya citada:
 Fabricante : Industria Electrónica
 Eko-Maiko Limitada.
-Dirección : Rengo 538, Ñuñoa, Santiago,
-Chile. Teléfono: 2-2205-2115.
-Marca y : Eko-Maiko, modelo EM-800.
-modelo del
-Taxímetro
-Código de : 3CV-ATX-EM-EM8-2014-001.
-Acreditación
-Fabricante : Industria Electrónica
-Eko-Maiko Limitada.
 Dirección : Rengo 538, Ñuñoa,
 Santiago, Chile.
 Teléfono : +562-2205-2115.
@@ -28,3 +19,9 @@ Taxímetro : Marca Clinitaxi, modelo
 Metrix F-185.
 Código de : 3CV-ATX-CN-MF1-2024-005.
 Acreditación
+Fabricante : Industria Electrónica Eko Maiko Ltda.
+Dirección : Rengo 538, Ñuñoa, Santiago, Chile.
+Teléfono : +562-2205-2115.
+Taxímetro : Marca Eko Maiko, modelo EM-900.
+Código de
+Acreditación: 3CV-ATX-EM-EM9-2024-006.
