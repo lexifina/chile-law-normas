@@ -1,6 +1,0 @@
-APRUEBA INSTRUCTIVO TÉCNICO ESPECÍFICO RATITES
-Núm. 7.108 exenta.- Santiago, 17 de noviembre de 2010.- Vistos: Lo dispuesto en la Ley Nº18.755, Orgánica del Servicio Agrícola y Ganadero; Ley Nº20.380, sobre Protección de Animales; DFL R.R.A. Nº16, de 1963, sobre Sanidad y Protección Animal; Resolución Nº2.592, de 2003, que establece requisitos para la Inspección y Certificación Sanitaria de Exportación de Productos y Subproductos Comestibles de Origen Animal; Resolución Nº3.179, de 2002, que delega facultades que indica; Resolución Nº417, de 2010, que fija tiempos estándares para actividades relacionadas con el programa de planteles animales bajo certificación oficial; Resolución Nº6.976, de 2010 , que actualiza programa de planteles de animales bajo certificación oficial, PABCO, y
-Considerando:
-1. Que existe un Manual de Procedimiento para Animales No Tradicionales Bajo Certificación Oficial P-PP-IT-002 oficializado según Resolución exenta Nº6.976, de 2010.
-2. Que es necesario mantener un programa que permita proporcionar garantías a nivel de producción de ratites para respaldar la certificación de productos aptos para consumo humano, exigidos por la Normativa Nacional y los Servicios Oficiales de los países de destino de las exportaciones,
-Resuelvo:
