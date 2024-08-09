@@ -1,7 +1,0 @@
-APRUEBA INSTRUCTIVO PLANTELES DE AVES DE CORRAL BAJO CERTIFICACIÓN OFICIAL Y DERÓGASE RESOLUCIÓN QUE INDICA
-Núm. 7.106 exenta.- Santiago, 17 de noviembre de 2010.- Vistos: Lo dispuesto en la Ley N° 18.755 Orgánica del Servicio Agrícola y Ganadero; Ley N°20.380, sobre Protección de Animales; DFL R.R.A. N° 16 de 1963, sobre Sanidad y Protección Animal; resolución N° 2.592 de 2003, que Establece Requisitos para la Inspección y Certificación Sanitaria de Exportación de Productos y Subproductos Comestibles de Origen Animal; resolución N° 3.179 de 2002, que Delega Facultades que indica; resolución N° 417 de 2010, que Fija Tiempos Estándares para Actividades Relacionadas con el Programa de Planteles Animales Bajo Certificación Oficial; resolución N° 6.976, de 2010, que Actualiza Programa de Planteles de Animales Bajo Certificación Oficial, PABCO, y
-Considerando:
-1.- Que es necesario actualizar el Programa de Planteles de Aves de Corral bajo Certificación Oficial, PABCO.
-2.- Que existe un Manual de Procedimiento para Animales Tradicionales bajo Certificación Oficial P-PP-IT-007 oficializado según resolución exenta N° 6.976 de 2010.
-3. Que es necesario mantener un programa que permita proporcionar garantías a nivel de producción avícola para respaldar la certificación de productos aptos para consumo humano, exigidos por la Normativa Nacional y los Servicios Oficiales de los países de destino de las exportaciones,
-Resuelvo:
