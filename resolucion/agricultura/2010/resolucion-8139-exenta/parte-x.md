@@ -1,2 +1,0 @@
-1. Apruébase el Instructivo Técnico Específico Jabalí, I-PP-IT-006.
-2. Los establecimientos actualmente inscritos en el Programa PABCO de jabalí, deberán cumplir con los requerimientos que están establecidos en el Manual de Procedimiento para Animales No Tradicionales Bajo Certificación Oficial, P-PP-IT-002, y en el presente Instructivo y se considerarán incorporados al mismo, todos aquellos planteles de jabalí que a la fecha de publicación de esta resolución se encontraban ingresados al programa.
