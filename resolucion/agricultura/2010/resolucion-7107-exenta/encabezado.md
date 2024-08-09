@@ -1,6 +1,0 @@
-APRUEBA INSTRUCTIVO TÉCNICO ESPECÍFICO CIERVO
-Núm. 7.107 exenta.- Santiago, 17 de noviembre de 2010.- Vistos: Lo dispuesto en la ley Nº18.755 Orgánica del Servicio Agrícola y Ganadero; ley Nº20.380, sobre Protección de Animales; DFL R.R.A. Nº16, de 1963, sobre Sanidad y Protección Animal; resolución Nº2.592, de 2003, que Establece Requisitos para la Inspección y Certificación Sanitaria de Exportación de Productos y Subproductos Comestibles de Origen Animal; resolución Nº3.179, de 2002, que Delega Facultades que Indica; resolución Nº417, de 2010, que Fija Tiempos Estándares para Actividades Relacionadas con el Programa de Planteles Animales Bajo Certificación Oficial; resolución Nº6.976, de 2010 , que Actualiza Programa de Planteles de Animales Bajo Certificación Oficial, PABCO, y
-Considerando:
-1. Que existe un Manual de Procedimiento para Animales No Tradicionales Bajo Certificación Oficial P-PP-IT-002 oficializado según resolución exenta Nº6.976, de 2010.
-2. Que es necesario mantener un programa que permita proporcionar garantías a nivel de producción de ciervos para respaldar la certificación de productos aptos para consumo humano, exigidos por la Normativa Nacional y los Servicios Oficiales de los países de destino de las exportaciones,
-Resuelvo:
