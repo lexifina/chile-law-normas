@@ -16,6 +16,18 @@ Permanganato de Potasio 2841.61.00 7722-64-7
 Piperonal 2932.93.00 120-57-0
 Safrol 2932.94.00 94-59-7
 Seudoefedrina 2939.42.00 90-82-4
+Ácido 3,4-MDP-2-P
+metilglicídico 2932.9900 2167189-50-4
+Alfa-Fenilacetoacetato
+de metilo (MAPA) 2918.3000 16648-44-5
+4- (fenilamino)
+piperidina-1-
+carboxilato de
+terc-butilo
+(1-boc-4-AP) 2933.3999 125541-22-2
+Norfentanilo 2933.3999 1609-66-1
+N-fenil-4-piperidinamina
+(4-AP) 2933.3999 23056-29-3
 Lista II
 Sustancia Sistema Armonizado Número CAS
 Acetona 2914.11.00 67-64-1
@@ -34,7 +46,7 @@ Acetato de Etilo 2915.31.00 141-78-6
 Acetato de Metilo 2915.39.20 79-20-9
 Acetato de Propilo 2915.39.30 109-60-4
 Acido Acético (Glacial) 2915.21.10 64-19-7
-Alcohol Amilico 2905.15.00 71-41-0
+Alcohol Amilico 2905.19.30 71-41-0
 Alcohol Butílico 2905.13.00 71-36-3
 Alcohol Isopropílico 2905.12.20 67-63-0
 Alcohol Metílico 2905.11.00 67-56-1
@@ -60,8 +72,8 @@ Hidróxido de Sodio 2815.11.00 1310-73-2
 Hidróxido de Sodio
 (solución) 2815.12.00 1310-73-2
 Metil Isobutil Cetona 2914.13.00 108-10-1
-Metilbutilcetona 2914.19.20 591-78-6
-Metilpropilcetona 2914.19.20 107-87-9
+Metilbutilcetona 2914.19.10 591-78-6
+Metilpropilcetona 2914.19.10 107-87-9
 Oxido de Calcio 2825.90.10 1305-78-8
 Sulfato de Sodio 2833.11.00 7757-82-6
 Sulfuro de Carbono 2813.10.00 7783-41-7
@@ -71,5 +83,7 @@ Trementina 3805.10.00 8006-64-2
 Tricloroetano 2903.19.10 79-00-5
 Tricloroetileno 2903.22.00 79-01-6
 Para-Xileno 2902.43.00 106-42-3
+Cloruro de calcio 2827.2000 10043-52-4
+Xilacina 2934.9990 7361-61-7
 La persona natural o jurídica que realice alguna de las actividades reguladas a las que se alude en el artículo tercero de este Reglamento, con sustancias químicas controladas indicadas en las Listas I, II y III precedentes, deberá al momento de solicitar su inscripción, dar cuenta de tal circunstancia a la Subsecretaría del Interior, a través de la plataforma informática dispuesta para estos efectos.
 La Subsecretaría del Interior, se coordinará con el Servicio Nacional de Aduanas y las demás entidades públicas con competencia en el control de Sustancias Químicas Controladas, para el adecuado funcionamiento del sistema establecido en el presente Reglamento.
