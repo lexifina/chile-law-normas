@@ -34,7 +34,7 @@ Los titulares de las licencias aeronáuticas dejarán de ejercer las atribucione
 (a) Los Instructores de Vuelo, los Centros de Instrucción-Entrenamiento Aeronáutico Civil (CIAC/CEAC), Clubes Aéreos y/o Empresas Aéreas, deberán efectuar la instrucción o entrenamiento conforme a los conocimientos teóricos, instrucción de vuelo, experiencia aeronáutica y pericia previstos en el presente Reglamento y la Norma Técnica Aeronáutica respectiva, para cada tipo de licencia o habilitación aeronáutica.
 (b) Determinadas Operaciones Aéreas como Vuelo Agrícola, Prospección Pesquera, Combate de Incendios Forestales, Lanzamiento de Paracaidistas, o Remolcador requerirán de una instrucción teórica y práctica con un Instructor de Vuelo habilitado y vigente, la cual quedará registrada en la bitácora personal de vuelo del piloto.
 61.21 Convalidación de licencias
-(a) El personal aeronáutico procedente de otros Estados podrá ejercer sus atribuciones en Chile en aeronaves de matrícula chilena sólo si su licencia es convalidada por la resolución del Director de la DGAC o por quien tenga la delegación de esta función.
+(a) El personal aeronáutico procedente de otros Estados podrá ejercer sus atribuciones en aeronaves de matrícula chilena sólo si su licencia es convalidada por la resolución del Director de la DGAC o por quien tenga la delegación de esta función.
 (b) Requisitos para la convalidación:
 (1) La DGAC confirmará la vigencia de la licencia aeronáutica expedida por la Autoridad Aeronáutica Civil (AAC) que ha otorgado la licencia;
 (2) La licencia extranjera debe haber sido otorgada cumpliendo requisitos iguales o superiores a los establecidos en este Reglamento;
@@ -42,6 +42,7 @@ Los titulares de las licencias aeronáuticas dejarán de ejercer las atribucione
 Sin perjuicio de lo establecido en los puntos precedentes, la DGAC podrá exigir al titular de una licencia y habilitaciones convalidadas que demuestre alguno o todos los requisitos que dieron lugar al otorgamiento en el país de origen.
 (c) La vigencia de la convalidación no podrá exceder el plazo de vigencia de la licencia extranjera, lo cual debe constar en el documento pertinente.
 (d) Dar cumplimiento a las normas de extranjería vigentes.
+e) Para la renovación de la convalidación de una licencia extranjera por vencimiento del plazo de vigencia, el titular deberá exhibir ésta debidamente renovada por el país emisor, sin perjuicio de la posibilidad de la DGAC de ejercer la facultad establecida en el inciso 2° del numeral (3) del literal (b) precedente.
 61.23 Renovación de licencias obtenidas en Chile ejerciendo atribuciones fuera del país
 Tratándose de titulares de licencias o habilitaciones otorgadas en Chile y cuyas atribuciones se ejercen fuera del país mediante licencia convalidada en otro Estado miembro de la Organización de Aviación Civil Internacional (OACI), la DGAC podrá reconocer los requisitos para renovar la licencia y habilitaciones chilenas cumplidos (comprobados/certificados/acreditados) ante la autoridad aeronáutica extranjera, no siendo necesaria la comparecencia del interesado a la DGAC y bastando la remisión de los documentos oficiales que acrediten los requisitos reconocidos.
 61.25 Licencias provisionales
