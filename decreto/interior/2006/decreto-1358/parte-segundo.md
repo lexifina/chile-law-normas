@@ -81,5 +81,12 @@ Artículo Segundo: Califícase como sustancias químicas controladas, cualquiera
 80 Lidocaína
 81 Metabisulfito de Sodio
 82 Metilamina
-Déjase expresamente establecido que las sales y mezclas derivadas de la utilización de alguno de los precursores o sustancias químicas esenciales señaladas en el listado precedente se considerarán también como sustancias químicas controladas, salvo las sales del Acido Clorhídrico y del Acido Sulfúrico.
+83 Ácido 3,4-MDP-2-P metilglicídico
+84 Alfa-Fenilacetoacetato de metilo (MAPA)
+85 4-(fenilamino) piperidina-1-carboxilato de terc-butilo (1-boc-4-AP)
+86 Norfentanilo
+87 N-fenil-4-piperidinamina (4-AP)
+88 Cloruro de Calcio
+89 Xilacina
+Déjase expresamente establecido que las sales y mezclas derivadas de la utilización de alguno de los precursores o sustancias químicas esenciales señaladas en el listado precedente se considerarán también como sustancias químicas controladas, salvo las sales del Acido Clorhídrico y del Acido Sulfúrico, y aquellas mezclas compuestas de forma tal que sus componentes o las propiedades de estos últimos no puedan utilizarse fácilmente en la producción de drogas estupefacientes o sicotrópicas.
 En conformidad a lo previsto en la Ley N° 20.000, el presente listado será actualizado por la Subsecretaría del Interior en los casos y oportunidades que ello sea necesario, mediante la dictación del respectivo Decreto Supremo. Para estos efectos, dicha Cartera podrá requerir información a los órganos que corresponda. Registro Especial de Usuarios de Sustancias Químicas Controladas
