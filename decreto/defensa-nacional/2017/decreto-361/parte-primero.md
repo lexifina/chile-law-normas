@@ -38,7 +38,7 @@ Los titulares de las licencias aeronáuticas dejarán de ejercer las atribucione
 63.19 Instrucción
 Los instructores, los Centros de Instrucción - Entrenamiento Aeronáutico Civil (CIAC/CEAC) o empresas aéreas, según corresponda, deberán solicitar a la DGAC la aprobación de sus programas de instrucción o entrenamiento.
 63.21 Convalidación de Licencias
-(a) El personal aeronáutico procedente de otros Estados podrá ejercer sus atribuciones en Chile, en aeronaves de matrícula chilena sólo si su licencia y habilitaciones son convalidadas por la resolución del Director de la DGAC o por quien tenga la delegación de esta función.
+(a) El personal aeronáutico procedente de otros Estados podrá ejercer sus atribuciones, en aeronaves de matrícula chilena sólo si su licencia y habilitaciones son convalidadas por la resolución del Director de la DGAC o por quien tenga la delegación de esta función.
 (b) Requisitos para la convalidación:
 (1) La DGAC confirmará la vigencia de la licencia aeronáutica expedida por la Autoridad Aeronáutica Civil (AAC) que ha otorgado la licencia;
 (2) La licencia extranjera debe haber sido otorgada cumpliendo requisitos iguales o superiores a los establecidos en este Reglamento;
@@ -46,6 +46,7 @@ Los instructores, los Centros de Instrucción - Entrenamiento Aeronáutico Civil
 (4) Sin perjuicio de lo establecido en los puntos precedentes, la DGAC podrá exigir al titular de una licencia y habilitaciones convalidadas que demuestre alguno o todos los requisitos que dieron lugar al otorgamiento en el país de origen.
 (c) La vigencia de la convalidación no podrá exceder el plazo de vigencia de la licencia extranjera, lo cual debe constar en el documento pertinente.
 (d) Dar cumplimiento a las normas de extranjería vigentes.
+e) Para la renovación de la convalidación de una licencia extranjera por vencimiento del plazo de vigencia, el titular deberá exhibir ésta debidamente renovada por el país emisor, sin perjuicio de la posibilidad de la DGAC de ejercer facultad establecida en el numeral (4) del literal (b) precedente.
 63.23 Licencias provisionales
 La DGAC podrá otorgar una licencia provisional al solicitante que reúna los siguientes requisitos:
 (1) Esté en posesión de una licencia;
