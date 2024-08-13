@@ -39,12 +39,13 @@ Quien desee obtener, renovar o convalidar una licencia o habilitación aeronáut
 65.17 Disminución de la aptitud psicofísica, uso y control de sustancias psicoactivas
 Los titulares de las licencias aeronáuticas dejarán de ejercer las atribuciones que éstas les confieren en las situaciones contempladas en el reglamento pertinente.
 65.19 Convalidación de licencias
-(a) La persona que haya obtenido una licencia o habilitación para ejercer funciones técnicas propias de la aeronáutica de una autoridad aeronáutica extranjera podrá ejercer sus atribuciones en Chile sólo si su licencia y habilitaciones son convalidadas por resolución del Director de la DGAC.
+(a) La persona que haya obtenido una licencia o habilitación para ejercer funciones técnicas propias de la aeronáutica de una autoridad aeronáutica extranjera podrá ejercer sus atribuciones sólo si su licencia y habilitaciones son convalidadas por resolución del Director de la DGAC.
 (b) Requisitos para la convalidación:
 (1) La DGAC confirmará la vigencia de la licencia aeronáutica expedida por la Autoridad Aeronáutica Civil (AAC) que ha otorgado la licencia;
 (2) La licencia extranjera debe haber sido otorgada cumpliendo requisitos iguales o superiores a los establecidos en este Reglamento;
 (3) La licencia, habilitación y las certificaciones médicas aeronáuticas vigentes otorgadas por la Autoridad Aeronáutica pertinente deberán estar impresas en idioma español o inglés; y
 (4) Dar cumplimiento a las normas de extranjería vigentes.
+c) Para la renovación de la convalidación de una licencia extranjera por vencimiento del plazo de vigencia, el titular deberá exhibir ésta debidamente renovada por el país emisor, sin perjuicio de la posibilidad de la DGAC de ejercer la facultad establecida en el inciso 2° del numeral (4) del literal (b) precedente.
 Sin perjuicio de lo establecido en los puntos precedentes, la DGAC podrá exigir al titular de una licencia y habilitaciones convalidadas que demuestre alguno o todos los requisitos que dieron lugar al otorgamiento en el país de origen.
 La vigencia de la convalidación no podrá exceder el plazo de vigencia de la licencia extranjera, lo cual debe constar en el documento pertinente.
 65.21 Licencias provisionales
