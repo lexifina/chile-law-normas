@@ -447,13 +447,10 @@ Ciudad : Purranque
 Jurisdicción : Purranque
 Mod. atención : Intermitente
 XI REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
-Inspección Provincial del Trabajo de Coyhaique
-Ciudad : Coyhaique
-Jurisdicción : Coyhaique, Chile Chico,
-Río Ibáñez,
-Cochrane, Villa O'Higgins,
-Tortel
-Mod. atención : Permanente
+Inspección Provincial del Trabajo de Coyhaique.
+Ciudad : Coyhaique.
+Jurisdicción : Coyhaique, Río Ibáñez.
+Mod. atención : Permanente.
 Inspección Provincial del Trabajo de Aysén
 Ciudad : Aysén
 Jurisdicción : Puerto Aysén
@@ -463,10 +460,11 @@ Ciudad : Puerto Cisnes
 Jurisdicción : Puerto Cisnes, Lago Verde,
 Guaitecas(Melinka)
 Mod. atención : Permanente
-Inspección Provincial del Trabajo de General Carrera
-Ciudad : Chile Chico
-Jurisdicción : Chile Chico
-Mod. atención : Intermitente
+Inspección Provincial del Trabajo de General Carrera.
+Ciudad : Chile Chico.
+Jurisdicción : Chile Chico, Cochrane,
+O'Higgins, Tortel.
+Mod. atención : Permanente.
 Inspección Provincial del Trabajo de Capitán Prat
 Ciudad : Cochrane
 Jurisdicción : Cochrane
