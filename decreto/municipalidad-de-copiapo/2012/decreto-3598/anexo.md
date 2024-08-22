@@ -74,7 +74,6 @@ Artículo 15
 Los límites de las zonas corresponderán a la vialidad que se diseñe para generar la interconexión de las mismas y la totalidad del área urbana que defina el Plan Regulador Comunal de Copiapó.
 CAPÍTULO 1 Zonificación, Usos de Suelo y Normas Específicas
 Las normas específicas para el tratamiento de las zonas contenidas en el Cuadro 2 se establecen en los artículos siguientes:
-.
 Artículo 21 ZU-RÍO-6: ZONA DE RESTRICCIÓN POR INUNDACIÓN
 En esta zona no se permite alteración de la geomorfología, por tanto queda prohibido cualquier tipo de edificación permanente. Sólo se permiten instalaciones provisorias no estructurales asociadas a los siguientes usos:
 - Culto cultura
