@@ -1,0 +1,2 @@
+Artículo cuarto.- El artículo 157 sexies del Código del Trabajo, incorporado por el artículo 1°, número 7, de la presente ley, entrará en vigencia el año siguiente a la fecha de publicación de esta ley.
+Las infracciones que sean objeto de procedimientos sancionadores iniciados por la Dirección del Trabajo con anterioridad a la entrada en vigencia del artículo 157 sexies del Código del Trabajo serán sancionadas conforme a las normas vigentes a la fecha de su iniciación.
