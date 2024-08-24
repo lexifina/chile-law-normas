@@ -1,0 +1,4 @@
+LEY NÚM. 21.690
+INTRODUCE MODIFICACIONES AL CÓDIGO DEL TRABAJO Y OTROS CUERPOS LEGALES EN MATERIA DE INCLUSIÓN LABORAL DE PERSONAS CON DISCAPACIDAD Y ASIGNATARIAS DE PENSIÓN DE INVALIDEZ
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en Mensaje de Su Excelencia el ex Presidente de la República, señor Sebastián Piñera Echenique; en Moción de los Honorables Senadores señor Francisco Chahuán Chahuán, señora Carmen Gloria Aravena Acuña y señor Iván Moreira Barros, y de las exsenadoras señoras Carolina Goic Boroevic y Adriana Muñoz D'Albora; y en Moción del Honorable Senador señor Rodrigo Galilea Vial, y de las exsenadoras señoras Carolina Goic Boroevic, Adriana Muñoz D'Albora y Jacqueline Van Rysselberghe Herrera, y del exsenador señor Juan Pablo Letelier Morel,
+Proyecto de ley:
