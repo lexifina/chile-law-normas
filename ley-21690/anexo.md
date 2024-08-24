@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que introduce modificaciones al Código del Trabajo y otros cuerpos legales en materia de inclusión laboral de personas con discapacidad y asignatarias de pensión de invalidez, correspondiente a los Boletines N° 14.445-13, 13.011-11 y 14.449-13, refundidos
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado de la República envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control de constitucionalidad respecto de los artículos 2°, 3° y 4° del proyecto de ley, por sentencia de 31 de julio de 2024, en el proceso Rol Nº 15.550 -24-CPR.
+Se declara:
+Que esta magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de los artículos 2°, 3° y 4° del proyecto de ley que introduce modificaciones al Código del Trabajo y otros cuerpos legales en materia de inclusión laboral de personas con discapacidad y asignatarias de pensión de invalidez, correspondiente a los Boletines N° 14.445-13, 13.011-11 y 14.449-13, refundidos, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 2 de agosto de 2024.- María Angélica Barriga Meza, Secretaria Abogado.
