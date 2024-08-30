@@ -1,0 +1,1 @@
+Artículo 35° transitorio: En el 34° Proceso de Selección de Proyectos, para determinar los valores referenciales del m² de pavimentación y de repavimentación, según el procedimiento establecido en el Resuelvo 7° de la resolución exenta N° 1.820 (V. y U.), de 2003, se podrán considerar aquellos contratos cuyos costos reales no superen en más de un 50% su presupuesto original.
