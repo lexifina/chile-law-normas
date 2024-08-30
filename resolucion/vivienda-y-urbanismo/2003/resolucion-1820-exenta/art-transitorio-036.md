@@ -1,0 +1,1 @@
+Artículo 36° transitorio: Durante el año 2024 en la Región Metropolitana se suspende de manera excepcional la realización del 34° Proceso de Selección de Proyectos del Programa de Pavimentación Participativa.
