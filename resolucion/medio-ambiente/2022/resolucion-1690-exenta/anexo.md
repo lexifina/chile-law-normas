@@ -1,2 +1,2 @@
 ANEXO
-Tabla 1. Estaciones con representatividad poblacional y/o representatividad de recursos naturales
+Tabla 1. Estaciones con representatividad poblacional, representatividad de recursos naturales y/o representatividad poblacional de gases
