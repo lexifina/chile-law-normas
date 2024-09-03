@@ -25,3 +25,13 @@ Teléfono : +562-2205-2115.
 Taxímetro : Marca Eko Maiko, modelo EM-900.
 Código de
 Acreditación: 3CV-ATX-EM-EM9-2024-006.
+Fabricante : Carlos Paulino
+Cabrera Reyes.
+Dirección : Chiloé 4032, San
+Miguel, Santiago,
+Chile.
+Teléfono : +562 - 2310 9757.
+Taxímetro : Marca Carca,
+modelo G-3000.
+Código de
+Acreditación: 3CV-ATX-CR-G30-2024-006.
