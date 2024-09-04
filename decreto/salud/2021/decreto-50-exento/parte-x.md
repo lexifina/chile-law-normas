@@ -4,7 +4,7 @@
 .
 .
 .
-.
+14.
 .
 2º Derógase el decreto exento Nº 6, de 2010, del Ministerio de Salud.
 3º Déjase establecido que estas prestaciones de salud no pueden ser denegadas a ninguna persona migrante por carecer de documentos o permisos de residencia.
