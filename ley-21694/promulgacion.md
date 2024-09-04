@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 27 de agosto de 2024.- GABRIEL BORIC FONT, Presidente de la República.- Luis Cordero Vega, Ministro de Justicia y Derechos Humanos.- Carolina Tohá Morales, Ministra del Interior y Seguridad Pública.- Mario Marcel Cullell, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jaime Gajardo Falcón, Subsecretario de Justicia.
