@@ -1,2 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 127, de fecha 30 de septiembre de 2020, establece forma y plazo para los contribuyentes que tributen conforme a lo dispuesto en los artículos 14 letra B) Nº 1 y Nº 2 y Nº 34 de la Ley sobre Impuesto a la Renta, entreguen y certifiquen la información que se detalla. Deja sin efecto resolución Ex. SII Nº 102, de 2017 .
-El texto íntegro de este documento está publicado en "www.sii.cl".
