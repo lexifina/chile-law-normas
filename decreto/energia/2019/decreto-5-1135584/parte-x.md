@@ -834,7 +834,7 @@ Para realizar cada una de las obras de la subestación descritas anteriormente, 
 Los conjuntos de aislación utilizados en subestaciones deberán ser de vidrio o porcelana y los aisladores de los equipos deberán ser de porcelana.
 Los equipos de protección, control, comunicaciones deben instalarse en casetas construidas para cada diagonal.
 La disposición y capacidad de los edificios, equipos, estructuras y otros elementos que conformen la subestación, deberá permitir que las expansiones futuras se realicen de manera adecuada, haciendo posible el ingreso ordenado y sin interferencias de futuras líneas y circuitos, evitando generar espacios ciegos que impidan la plena utilización de las barras.
-25. S/E NUEVA METRENCO 220/66 KV
+25. S/E Quepe 2x66 kV
 25.1 Descripción General de la Obra
 El proyecto consiste en la construcción de una nueva S/E en un radio de 3 kms desde el cruce de las líneas 2x220 kV Cautín - Ciruelos y 2x66 kV Temuco - Loncoche, con un patio de 220 kV, en configuración interruptor y medio, que permita seccionar la línea 2x220 kV Cautín - Ciruelos y un patio de 66 kV, en configuración doble barra más transferencia, que seccione la línea 2x66 kV Temuco - Loncoche. Ambos patios serán conectados a través de la instalación de dos nuevos transformadores de 220/66 kV de capacidad de 60 MVA, los que no podrán compartir la misma diagonal. En el patio de 220 kV se deberá dejar espacio para al menos dos diagonales completas y en el patio de 66 kV se deberá dejar espacio para al menos cinco paños.
 Para el correcto diseño de la subestación se deben considerar las siguientes capacidades por barra:
@@ -909,7 +909,7 @@ Se entenderá que el "espacio disponible" destinado a las futuras obras quedará
 Para realizar cada una de las obras de la subestación descritas anteriormente, se debe considerar además la adquisición del terreno que se destinará a la construcción de la Nueva Subestación Enlace Imperial.
 Los conjuntos de aislación utilizados en subestaciones deberán ser de vidrio o porcelana y los aisladores de los equipos deberán ser de porcelana.
 La disposición y capacidad de los edificios, equipos, estructuras y otros elementos que conformen la subestación, deberá permitir que las expansiones futuras se realicen de manera adecuada, haciendo posible el ingreso ordenado y sin interferencias de futuras líneas y circuitos, evitando generar espacios ciegos que impidan la plena utilización de las barras.
-27. LÍNEA 2X66 KV NUEVA METRENCO - ENLACE IMPERIAL
+27. Línea 2x66 kV Quepe - Enlace Imperial
 27.1 Descripción General de la Obra
 El proyecto consiste en la construcción de una nueva línea 2x66 kV, de aproximadamente 40 km de extensión, entre la S/E Nueva Metrenco y la Nueva S/E Enlace Imperial, con una capacidad de, a lo menos, 52 MVA por circuito, a 35° C con sol.
 El proyecto incluye los respectivos paños de línea en las subestaciones mencionadas, como también todas las obras, modificaciones y labores necesarias para la ejecución y puesta en servicio, tales como comunicaciones, teleprotecciones, SCADA, obras civiles, montaje, pruebas de los nuevos equipos, adecuaciones en el patio de media tensión, entre otras.
@@ -917,7 +917,7 @@ Será de responsabilidad del Adjudicatario asegurar la compatibilidad tecnológi
 Para el diseño se debe considerar la determinación de todos los materiales necesarios para ejecutar las obras, los que deberán ser propuestos y deberán garantizar el correcto funcionamiento de las instalaciones, de acuerdo con la normativa indicada en el documento "Especificaciones Técnicas Generales", de las respectivas bases de licitación.
 Asimismo, respecto a la coordinación de las obras, será responsabilidad de los propietarios de las diferentes instalaciones de generación y/o transporte, efectuar las adecuaciones que se requieran en sus propias instalaciones, producto de las obras nuevas. En este sentido, es de responsabilidad y costo de los propietarios de las instalaciones existentes efectuar las adecuaciones que se requieran en ellas, producto de las obras nuevas, y que no se encuentren incorporadas en el alcance del presente proyecto.
 27.2 Ubicación de la Obra
-La Nueva Línea 2x66 kV Nueva Metrenco - Enlace Imperial se encuentra ubicada en su totalidad en la Región de la Araucanía y comienza su recorrido en la comuna de Freire para terminar su trazado en la comuna de Nueva Imperial. El Adjudicatario será el responsable de realizar los estudios correspondientes y establecer la mejor opción de trazado que satisfaga los requerimientos del proyecto.
+La Nueva Línea 2x66 kV Quepe - Enlace Imperial se encuentra ubicada en su totalidad en la Región de la Araucanía y comienza su recorrido en la comuna de Freire para terminar su trazado en la comuna de Nueva Imperial. El Adjudicatario será el responsable de realizar los estudios correspondientes y establecer la mejor opción de trazado que satisfaga los requerimientos del proyecto.
 27.3 Características Técnicas Mínimas de la Línea
 El proyecto de línea debe considerar el diseño del conductor, estructuras y su puesta a tierra; además de los cruces y paralelismos que existan dentro del trazado.
 Las características técnicas mínimas para el diseño son:
@@ -932,10 +932,10 @@ viento de 0,61 m/s
 - Cable de Guardia: OPGW o equivalente
 27.4 Características Técnicas Mínimas para los Paños de Línea en S/E Nueva Metrenco y Enlace Imperial.
 La nueva línea de transmisión debe incluir la construcción del paño en 66 kV para la llegada de línea en la nueva S/E Nueva Metrenco, la construcción del paño en 66 kV para la llegada de la línea en la S/E Enlace Imperial y las obras comunes asociadas a estos paños.
-27.4.1 S/E Nueva Metrenco 220/66 kV.
-Se dispondrá de la extensión de las barras, plataforma, malla de puesta a tierra, instalaciones comunes y servicios auxiliares para dos paños de línea destinadas a la conexión de la Nueva Línea 2x66 kV Nueva Metrenco - Enlace Imperial. El Adjudicatario será el encargado de hacer todas las obras necesarias para dicha conexión y sus respectivos paños.
+27.4.1 S/E Quepe 2x66 kV.
+Se dispondrá de la extensión de las barras, plataforma, malla de puesta a tierra, instalaciones comunes y servicios auxiliares para dos paños de línea destinadas a la conexión de la Nueva Línea 2x66 kV Quepe - Enlace Imperial. El Adjudicatario será el encargado de hacer todas las obras necesarias para dicha conexión y sus respectivos paños.
 27.4.2 S/E Enlace Imperial 66/23 kV
-Se dispondrá de la extensión de las barras, plataforma, malla de puesta a tierra, instalaciones comunes y servicios auxiliares para dos paños de línea destinadas a la conexión de la Nueva Línea 2x66 kV Nueva Metrenco - Enlace Imperial. El Adjudicatario será el encargado de hacer todas las obras necesarias para dicha conexión y sus respectivos paños.
+Se dispondrá de la extensión de las barras, plataforma, malla de puesta a tierra, instalaciones comunes y servicios auxiliares para dos paños de línea destinadas a la conexión de la Nueva Línea 2x66 kV Quepe - Enlace Imperial. El Adjudicatario será el encargado de hacer todas las obras necesarias para dicha conexión y sus respectivos paños.
 28. NUEVA LÍNEA 2X66 KV NUEVA VALDIVIA - PICARTE, TENDIDO DEL PRIMER CIRCUITO
 28.1 Descripción General de la Obra
 El proyecto consiste en la construcción de una nueva línea soterrada de 2x66 kV, con un circuito instalado de aproximadamente 3,7 km de extensión, entre la nueva S/E Nueva Valdivia y la S/E Picarte, con una capacidad de 60 MVA por circuito. La línea deberá contar con un cable de reserva común para los dos circuitos proyectados, además de considerar los respectivos paños de línea en las S/E antes referidas.
