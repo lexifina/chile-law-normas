@@ -1,2 +1,0 @@
-Resolución exenta Nº 1.723, de 3 de septiembre de 2021, Aprueba Bases Técnicas del Programa de Evaluación de la Calidad en Radioterapia (PECRT), y Anexos A, B, D, E, F, G del Departamento Agencia Nacional de Dispositivos Médicos, Innovación y Desarrollo, y deja sin efecto resolución exenta Nº 1.141 del 8 de mayo de 2018 y resolución exenta Nº 1.806 del 18 de julio de 2018.
-El texto íntegro de la presente resolución se encuentra disponible en la página web del Instituto de Salud Pública de Chile, www.ispch.cl.-
