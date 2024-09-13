@@ -1,55 +1,19 @@
-ARTÍCULO 51º
-Áreas de Restricción: Las áreas de restricción son las definidas por el Plan Regulador Metropolitano de Santiago y las incorporadas en virtud de los resultados del Estudio de Riesgos Naturales y Protección Ambiental realizado para el Plan Regulador Comunal. En general se regirán de acuerdo a lo indicado en la ordenanza del Plan Regulador Metropolitano de Santiago. Se encuentran graficadas en el Plano PRCM-3 y su definición y regulaciones son las siguientes:
-AR-1 De Riesgo de Origen Natural por Inundación.
-AR-1A Recurrentemente Inundables.
-Corresponden a áreas con riesgo de inundación medio y alto, debido a crecidas del Zanjón de la Aguada con períodos de retorno de entre 2 y 10 años y menores de dos años respectivamente.
-AR-1B Áreas Amagadas por Inundación.
-Corresponden a áreas con riesgo bajo, por crecidas del Zanjón de la Aguada con períodos de retorno desde 10 y hasta 100 y más años.
-AR-1C Lugares Críticos de Concentración de Aguas.
-Corresponden a áreas con riesgo medio y alto. Las edificaciones que se emplacen en las áreas AR-1A, AR-1B y AR-1C, deberán cumplir con las siguientes restricciones:
-Con el fin de minimizar el riesgo de inundación de cualquier edificación que se emplace dentro de estas áreas, se exigirá que el nivel de construcción del primer piso terminado se ubique a lo menos a 30 cm. sobre la cota de solera de la acera adyacente.
-Asimismo, todos los proyectos de loteo, urbanización y construcción deben incluir aquellas obras destinadas a controlar y mitigar posibles inundaciones, entre las que se cuentan colectores, áreas verdes y otras que contribuyen a la absorción y evacuación de las aguas lluvia. Estas obras deben ser informadas favorablemente por un profesional competente.
-Sin perjuicio de lo anterior, no se permitirá la construcción de edificaciones que contemplen la permanencia temporal o permanente de personas en las áreas indicadas como AR-1A ni el otorgamiento de permisos de loteo, subdivisión y/o edificación en las áreas indicadas como AR-1A y AR-1B hasta que se encuentren ejecutadas y recibidas por parte del MOP, las obras de mejoramiento del cauce del Zanjón de la Aguada.
-La restricción en la zona AR-1C podrá ser levantada una vez que se encuentren en operación las obras correspondientes a los colectores primarios y secundarios establecidos para Maipú por el Plan Maestro de Aguas Lluvia del Gran Santiago, vigente desde el año 2003, y elaborado por el Ministerio de Obras Públicas.
-AR-1D Cauces Artificiales.
-Se rigen según lo indicado en el Art. 8.2.1.1. c. del Plan Regulador Metropolitano de Santiago.
-Sin perjuicio que las normas de esta zona son aplicables a todos los canales ubicados en el territorio de aplicación del Plan Regulador Comunal, se indican en el Plano PRCM-3, los siguientes: Canal Ortuzano, Canal Santa Marta, y una red de canales correspondiente a un canal de derrame de regadío que entra a la comuna en Camino Lonquén con Av. Américo Vespucio y que cruza hasta Serafín Zamora con Santa Adela.
-Respecto a las fajas de protección de los canales, estas se regularan de acuerdo a lo dispuesto por los organismos competentes. Sin embargo en ausencia de regulación especifica sobre la materia, las fajas de protección de los canales serán de un mínimo de 2 m a cada costado del cauce o de un 1/2 del ancho del cauce, primando la norma más restrictiva.
-Si producto de un proyecto de loteo y/o urbanización se generase la modificación de cauces artificiales, ésta deberá contar con la aprobación previa del proyecto de ingeniería hidráulica por parte de la Dirección General de Aguas Región Metropolitana, de acuerdo con lo indicado en los artículos 41 y 171 del Código de Aguas, y con la autorización de los propietarios del cauce.
-En caso de no estar entubados, la faja de protección tendrá el uso de área verde según lo establece el Plan Regulador Metropolitano de Santiago y deberán contemplar una reja de 1,80 m de alto en todo el largo de la faja, con accesos para limpieza y mantención cada 500 m. En caso de entubarse los canales, el uso de suelo del suelo de las fajas de protección será área verde, deporte y esparcimiento al aire libre, vialidad e infraestructura de aguas lluvia y espacio público.
-AR-2 De Riesgo de Origen Natural Geofísico Sísmico
-Son las graficadas en el plano PRCM-3, y en los planos PRCM-1A, PRCM-1B y PRCM 1C, corresponden en general, a áreas que se encuentran actualmente urbanizadas, y sus regulaciones son las siguientes:
-Los proyectos de subdivisión, loteo y edificación emplazados en zonas de riesgo sísmico deberán presentar un estudio de mecánica de suelos, el que será realizado por un profesional competente y considerar las obras necesarias para asegurar la estabilidad de las edificaciones en caso de sismo. Dicho estudio será exigido por la Dirección de Obras Municipales que condicionará los permisos de construcción.
-AR-3 Riesgo de Derrumbes y Asentamiento del Suelo
-Corresponde al ex pozo de extracción de áridos Santa Adela, y las normas que se le aplican, y los usos de suelo permitidos son las definidas por el Art.
-8.2.1.2. del Plan Regulador Metropolitano de Santiago.
-Para esta zona se define un buffer de restricción de 20 metros, medidos desde el borde superior del talud de la excavación hacia el exterior del pozo, en el cual no podrá ejecutarse construcciones permanentes, y la que deberá contemplar arborización con el fin de mejorar las condiciones de estabilidad del terreno que bordea el pozo. Esta restricción podrá ser levantada una vez rellenado el pozo y toda vez que se compruebe la estabilidad del terreno circundante mediante estudios técnicos especiales.
-Áreas de Restricción AR-4 De Terminales y plantas Combustible de Maipú" el siguiente inciso:
-Para el área y predios que queda en radio de influencia de 800 metros por BLEVE graficado en plano MPRCM-3, el uso permitido es el indicado como permitido en Plan Regulador Metropolitano de Santiago según artículo 8.2.2.2 según proyecto aprobado por el Ministerio de Salud.
-AR-5 De Resguardo de Infraestructura de Transporte y Comunicaciones
-AR-5A Fajas de Resguardo de Vías Ferroviarias. Según Art. 8.4.1.1. del Plan Regulador Metropolitano de Santiago y lo indicado en los artículos 34°, 35°, 36°, 42° y 43° de la Ley General de Ferrocarriles.
-AR-5B De Aeropuertos, Aeródromos y Radioayudas, y Área de Peligro Aviario.
-Según Art. 8.4.1.3 y 8.4.1.4. del Plan Regulador Metropolitano de Santiago
-. Aeropuerto Arturo Merino Benítez y Radio Ayuda, según plano PP-03-01 D.S. Nº173 de fecha 16.10.2003 publicado en D.O. con fecha 19.02.2004.
-. Aeródromo Cerrillos y Radio Ayuda, según plano PP-91-01 D.S. Nº146, publicado en D.O. con fecha 23.05.1992
-AR-5C De resguardo de Infraestructura Vial Metropolitana.
-Según lo indicado en Art. 8.4.1.5. del Plan Regulador Metropolitano de Santiago.
-AR-6 De Resguardo de Infraestructura Energética
-AR-6A Oleoductos, Gasoductos y Poliductos.
-Según lo indicado en Art. 8.4.3. a. del Plan Regulador Metropolitano de Santiago.
-Las fajas de resguardo correspondientes serán definidas para cada caso en particular por los organismos competentes.
-AR-6B Sub-Estaciones y Líneas de Trasmisión de Energía Eléctrica.
-Según lo establecido en el Art. 8.4.3. b. del Plan Regulador Metropolitano de Santiago.
-Se grafican en el plano PRCM-1A y PRCM-1C, y se regirán además por las normativas emanadas de la Superintendencia de Electricidad y Combustibles.
-Distancia mínima a cada costado del eje de la línea según tensión
-Tensión
-(KV) Faja de
-protección
-a eje (m) Ancho total
-faja de
-protección (m)
-66 7 14
-110 10 20
-154 15 30
-220 20 40
-500 27 54
+Incentivos Normativos
+De conformidad con lo señalado en el artículo 184 de la Ley General de Urbanismo y Construcciones se establecen incentivos en las normas urbanísticas, en correspondencia con los requisitos que se indican a continuación:
+a. Incentivo a proyectos de viviendas de interés público
+Todo proyecto de edificación o urbanización que contemple en una proporción de viviendas destinadas a personas beneficiadas de programas habitacionales del Ministerio de Vivienda y Urbanismo, podrán acogerse al beneficio de incrementar la altura máxima de edificación definidas en el artículo 51° de la presente ordenanza.
+b. Incentivo a equipamiento de clase comercio, deporte, cultura, servicios y esparcimiento:
+Todo proyecto que contemple equipamiento de clase comercio, deporte, cultura, servicios y esparcimiento en su primer piso, con acceso a público y con frente hacia un bien nacional de uso público, que induzcan y colaboren en el mejoramiento de los niveles de integración social, al encuentro de las personas, a la activación del espacio público y sustentabilidad urbana, podrán acogerse al beneficio de incrementar la altura máxima de edificación definidas en el artículo 51° de la presente ordenanza.
+c. Incentivo al mejoramiento de espacio público, espacio público libre tránsito y áreas verdes:
+Para la zona "ZC 2 Centro Comercial", en cuadro de "condiciones de edificación y subdivisión", en la condición "Altura de edificación máxima (m)" en "Edificación continua y aislada sobre continua" modifíquese lo existente por "4 pisos o 12 metros".
+Los proyectos que aporten a la materialización, mejoramiento o recuperación de áreas verdes y espacio público, o cedan espacio privado a uso público y/o circulación libre tránsito, de manera adicional a las cesiones gratuitas y obligatorias establecidas en la LGUC y su Ordenanza, podrán acogerse al beneficio de incrementar la altura máxima de edificación definidas en el artículo 51° de la presente ordenanza.
+En el caso de cesión de espacio privado a libre tránsito se considera un mínimo del 15% de la superficie a intervenir. Como estrategias de diseño se considera la construcción de paseos peatonales, instalación de iluminación peatonal, instalación de mobiliario, paisajismo, entre otras. Debiendo contar con un proyecto de diseño aprobado por Asesoría Urbana.
+En el caso de la materialización, mejoramiento o recuperación de áreas verdes, la superficie intervenida será equivalente a un estándar mínimo de 4,5m2/hab. calculado en relación con la densidad bruta máxima contemplada en el proyecto.
+En el caso de materialización, mejoramiento o recuperación de espacio público se considera una superficie mínima de 250m2. Debiendo contar con un proyecto de diseño aprobado por Asesoría Urbana.
+El cumplimiento de los requisitos establecidos en los incentivos señalados precedentemente será condición para la obtención de la recepción definitiva de los proyectos, de conformidad con lo establecido en el artículo 173 de la LGUC.
+Los proyectos que se acogen al incentivo a) deberán cumplir con lo indicado en el artículo 184 bis de la LGUC para la obtención de la recepción definitiva.
+Las zonas donde se contempla la aplicación de los presentes incentivos normativos corresponden a las zonas afectas en la modificación N° 4: ZC 2 Centro Comercial, ZC 3 Mixta Comercio y servicios, ZC 4 Mixta Equipamiento y Vivienda (Ex FISA) y ZH 8 Habitacional 8, donde queda sin efecto la aplicación de los artículos 63, 107, 108 y 109 de la Ley General de Urbanismo y Construcciones.
+El cálculo de los beneficios normativo se realizará según lo indicado en las tablas a continuación:
+Tabla 1 Cálculo de Incentivos
+Incremento de altura máxima según puntaje:
+Tabla 2 Puntajes

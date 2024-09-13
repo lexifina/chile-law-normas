@@ -1,2 +1,2 @@
-ARTÍCULO 53º.- Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
-Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el presente Plan, en los loteos y en las subdivisiones incorporadas a éstos.
+ARTÍCULO 53º.- La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras, de servicio y locales graficadas en los planos PRCM-2A, PRCM-2B y PRCM-2C y cuya identificación, ancho entre líneas oficiales y demás características, se señalan más adelante.
+Sin perjuicio de lo anterior, en la zona excluida al desarrollo urbano la vialidad estructurante de la comuna será la que define el Plan Regulador Metropolitano de Santiago.
