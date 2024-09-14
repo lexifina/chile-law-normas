@@ -1,0 +1,1 @@
+"Artículo único.- Declárase feriado el día 21 de septiembre de 2024 para la Región de Magallanes y de la Antártica Chilena, y para la Provincia de Chiloé, con motivo de la conmemoración de la toma de posesión del Estrecho de Magallanes por la goleta "Ancud".".
