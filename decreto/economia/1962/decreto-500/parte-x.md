@@ -240,6 +240,7 @@ Ramal de Los Lagos a Riñihue
 SUPRIMIDO
 Ramal de La Unión a Lago Ranco
 Km. 13,940, entre estaciones Cocule y Río Bueno.
+Km. 7.735, Lucas Martínez Vegazo FCALP
 2º Establécese la siguiente nómina de cruces públicos a nivel, ubicados en la Red Sur (Puerto a Puerto Montt y Ramales), en que los caminos públicos atraviesan la vía férrea, en los cuales la Empresa de los Ferrocarriles del Estado no mantendrá guardacruzadas ni barreras, pero, estará obligada a mantener en funciones un servicio práctico de señales, que permita a los que transiten por ellos percibir a la distancia la proximidad de un cruzamiento.
 Sector Mapocho a Puerto y ramales línea central
 UBICACION
@@ -847,5 +848,3 @@ Km. 64,300, lado oriente estación Río Frío.
 Km. 64,920, lado poniente estación Río Frío.
 Km. 74,980, lado oriente estación Los Muermos.
 Km. 75,720, lado poniente estación Los Muermos.
-&lt;NOTAQA id="8984315"&gt;&lt;/NOTAQA
-&gt;
