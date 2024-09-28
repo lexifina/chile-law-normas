@@ -1441,3 +1441,20 @@ como la verificación de
 identidad de Censistas
 que participarán del
 proceso y consultas varias.
+1527 Fono La recepción de llamadas
+Emergencia de emergencia por parte
+Quilpué de la Dirección de
+Seguridad Comunitaria
+de la Ilustre
+Municipalidad de
+Quilpué, ante
+situaciones de seguridad
+y emergencia ciudadana,
+que ocurran en la
+comuna. El personal de
+dicha unidad recibirá la
+llamada y efectuará la
+coordinación, según lo
+requiera la situación,
+ya sean de tránsito,
+delictual, emergencia.
