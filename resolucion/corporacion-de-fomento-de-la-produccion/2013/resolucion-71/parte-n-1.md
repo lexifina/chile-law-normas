@@ -1,1 +1,0 @@
-1º Ejecútase el Acuerdo de Consejo Nº 2.773, de 18 de marzo de 2013, que modifica el Acuerdo de Consejo Nº 2.626, de 2010, modificado a su vez por el Acuerdo de Consejo Nº 2.648, de 2010, que autorizó la creación del "Programa de Cobertura a Préstamos de Largo Plazo de Bancos e Intermediarios Financieros - Fogain".
