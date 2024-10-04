@@ -1,9 +1,0 @@
-APRUEBA ARSENAL FARMACOLÓGICO
-Núm. 122 .- Valparaíso, 18 de marzo de 2022.
-Vistos:
-La solicitud efectuada mediante el Ord. N° 2160 de fecha 15.12.2021 por el Director (S) del Servicio de Salud Valparaíso-San Antonio mediante el cual solicita la aprobación del Arsenal Farmacológico para establecimientos de Atención Primaria de Salud pertenecientes a la jurisdicción del Servido de Salud Valparaíso-San Antonio; Ord. N° 132 de fecha 03.02.2022 de la Secretaría Regional Ministerial de Salud Región Valparaíso y Ord. N° 424 de fecha 09.03.2022 del Director (S) del Servicio de Salud Valparaíso-San Antonio.
-Considerando:
-La resolución N° 392, del 6 de junio de 2019, de la Secretaría Regional Ministerial de Salud de la Región de Valparaíso, y
-Teniendo presente:
-Lo dispuesto en los artículos 5° y 9° del Código Sanitario; DL N° 2.763/79 modificado por la ley N° 19.937/04, DS N° 136/04 que aprueba Reglamento Orgánico del Ministerio de Salud; resolución exenta N° 757/1997; resolución N° 504/09 que aprueba Norma General Técnica N° 113 sobre Organización y Funcionamiento de los Comités de Farmacia y Terapéutica para la Red Asistencial de Salud Pública; Guía Organización y Funcionamiento de la Atención Farmacéutica en Hospitales del S.N.S.S.; DS. 194/03 que Aprueba el Formulario Nacional de Medicamentos; resolución N° 135/06 que establece Normas Técnico Administrativas para la Aplicación del Arancel del Régimen de Prestaciones de Salud de la ley N° 18.469 en la Modalidad de Atención Institucional; ley N° 19.880 que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; ley N° 19.966 Ley Auge; DS N° 22/2019 que Aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud y sus modificaciones, y en uso de las facultades que me confiere el DS N° 6, del 1 de febrero de 2021, del Ministerio de Salud, dicto lo siguiente:
-Resolución
