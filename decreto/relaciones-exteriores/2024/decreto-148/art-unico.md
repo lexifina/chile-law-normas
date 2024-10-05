@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Convenio Nº 176 sobre Seguridad y Salud en las Minas", de la Organización Internacional del Trabajo, adoptado con fecha 22 de junio de 1995, durante la octogésima segunda Reunión de la Conferencia Internacional del Trabajo, en Ginebra; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
