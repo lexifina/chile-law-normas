@@ -1,2 +1,0 @@
-Por resolución Nº 3.007, de 27 de diciembre de 2002, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.474 de 1996, y el numeral 2º de la resolución Nº 1.915 de 1998, ambas de esta Subsecretaría, que autorizaron a PESQUERA ISLADAMAS S.A. para desarrollar actividades pesqueras con la nave "Lonquimay", en orden a incorporar las siguientes características náuticas de ésta:
-Manga 6,63 mt.
