@@ -1,3 +1,0 @@
-Artículo 4 bis. Empresas afectadas por emergencias o catástrofes.
-Para efectos del cumplimiento del requisito establecido en la letra b) del artículo 2 del presente reglamento, las personas naturales o jurídicas elegibles deberán encontrarse incorporadas en alguno de los catastros de emergencia elaborados por el Ministerio de Economía, Fomento y Turismo o el Ministerio de Agricultura.
-Los Ministerios a los que se refiere el inciso anterior remitirán mensualmente al Administrador el listado de empresas afectadas por emergencias o catástrofes durante el 2024, para efectos de ser incorporadas en el mecanismo de consulta de elegibilidad al que se refiere el artículo 3 de este Reglamento.
