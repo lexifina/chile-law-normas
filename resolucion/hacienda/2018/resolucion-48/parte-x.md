@@ -1,2 +1,0 @@
-Extracto de resolución del Servicio de Impuestos Internos N° 48, del 31 de mayo de 2018, que establece obligación de presentar anualmente información sobre cuentas financieras, de conformidad al artículo 62 ter del Código Tributario.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII en mayo de 2018.
