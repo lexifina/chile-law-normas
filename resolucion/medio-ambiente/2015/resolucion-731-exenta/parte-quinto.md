@@ -1,1 +1,0 @@
-Quinto. Déjese sin efecto la resolución exenta Nº 136, de 25 de febrero de 2015, de la Superintendencia del Medio Ambiente , mediante la cual se aprueba "Protocolo de Análisis y Ensayo de producto eléctrico para la determinación del cumplimiento de protección de la contaminación lumínica, D.S. Nº 43 de 2012, MMA".
