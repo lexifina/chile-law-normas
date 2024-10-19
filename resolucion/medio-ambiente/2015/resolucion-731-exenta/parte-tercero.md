@@ -1,1 +1,0 @@
-Tercero. El texto original de los protocolos que se aprueban mediante la presente resolución será archivado en la Oficina de Partes de la Superintendencia del Medio Ambiente, y además estará accesible al público en su página web: www.sma.gob.cl.
