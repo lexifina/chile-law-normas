@@ -1,1 +1,0 @@
-Artículo transitorio.- Sin perjuicio de lo dispuesto en el artículo 22º, continuarán vigentes las disposiciones del DS Nº 686, de 1998, del Ministerio de Economía, Fomento y Reconstrucción, en tanto no entren en vigencia todas las disposiciones del presente decreto.
