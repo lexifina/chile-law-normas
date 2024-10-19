@@ -1,1 +1,0 @@
-Segundo. La aplicación del presente protocolo será de carácter obligatorio para los laboratorios que sean autorizados por la Superintendencia de Electricidad y Combustibles (SEC), para los fabricantes y/o distribuidores y para los titulares de proyectos de instalación y recambio de las fuentes emisoras reguladas por la presente Norma de Emisión.
