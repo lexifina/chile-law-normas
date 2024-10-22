@@ -1,6 +1,6 @@
 # Decreto 306 EXENTO de 2021, Ministerio del Interior y Seguridad Pública: AUTORIZA CIRCULACIÓN DE VEHÍCULOS EN LOS TÉRMINOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158422&idVersion=2021-04-16>
-- Date: 2021-04-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de abril de 2021 (2021-04-16); publicada en el Diario Oficial el 16 de abril de 2021, promulgada el 26 de enero de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158422&idVersion=2024-10-22>
+- Date: 2024-10-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de octubre de 2024 (2024-10-22))
 - Text layer: html
 - Units: full text (no article headings found)
