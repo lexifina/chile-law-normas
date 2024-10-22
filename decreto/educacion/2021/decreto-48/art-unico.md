@@ -63,7 +63,7 @@ Los estudios muestrales corresponden a aplicaciones donde se evalúa a un subgru
 Green & Oates (2009) señalan que cuando los estudios muestrales están bien diseñados e implementados, entregan información válida y confiable sobre los aprendizajes de los estudiantes, permiten informar a distintas audiencias y tener una visión del cambio o estabilidad de los resultados a lo largo del tiempo. Los estudios muestrales son apropiados para monitorear el funcionamiento general del sistema educativo y obtener información para orientar la política pública (Greaney & Kellaghan, 2008). A pesar de que estos estudios no entregan información a nivel de escuela o curso, pueden identificar y reportar según categorías relevantes para la política educativa, por ejemplo, escuelas pequeñas, género, ruralidad y regiones, entre otras (Phelps, 2014).
 En la siguiente tabla se indica el plan de estudios muestrales nacionales para el período 2021-2026:
 Tabla 2. Plan de estudios muestrales 2021-2026
-Educación física
+Educació n física
 Evaluación sobre el estado físico a nivel nacional de los estudiantes de 8º básico:
 Inglés 3º medio
 Evaluación de las habilidades de comprensión lectora y de comprensión auditiva de los estudiantes de 3º medio según los niveles del Marco Común Europeo presentes en las Bases Curriculares.
@@ -77,26 +77,30 @@ V. ESTUDIOS INTERNACIONALES
 Los estudios internacionales otorgan la oportunidad de evaluar el sistema escolar externamente, mediante pruebas muestrales. Esto posibilita tanto la comparación de los propios resultados en el tiempo como la comparación con otros sistemas educativos.
 Contar con información recogida a través de marcos internacionales favorece la discusión desde una perspectiva internacional, lo que permite la generación de un contexto de mayor profundidad y amplitud para la formulación de políticas, reduce el espacio para la toma de decisiones arbitrarias y proporciona una base sólida para la construcción de respuestas informadas a problemáticas públicas (Cox & Meckes, 2016).
 A continuación, se señalan los estudios en los que participará Chile durante el periodo 2021-2026:
-. PIRLS: Estudio Internacional del Progreso en Competencia Lectora.
 . TIMSS: Estudio Internacional de Tendencias en Matemática y Ciencias.
 . ICILS: Estudio Internacional de Alfabetización Computacional y Manejo de Información.
 . PISA: Programa Internacional para la Evaluación de Estudiantes.
 . OCDE: Estudio de Competencias Socioemocionales.
-Cada uno de estos estudios tiene un ciclo de aplicación: PIRLS, 5 años; TIMSS, 4 años; ICILS, 5 años ; PISA, 3 años y OCDE, 4 años. Cada uno requiere de una aplicación experimental y una aplicación definitiva, las que son presentadas en la siguiente tabla:
+. ERCE: Estudio Regional Comparativo y Explicativo.
+. ICCS: Estudio internacional sobre Educación Cívica y Ciudadana.
+Cada uno de estos estudios tiene un ciclo de aplicación: TIMSS, 4 años; ICILS, 5 años ; PISA, 4 años; OCDE, 4 años; ERCE, el año 2025 e ICCS el año 2027. Cada uno requiere de una aplicación experimental y una aplicación definitiva, las que son presentadas en la siguiente tabla:
 Tabla 3. Plan de estudios internacionales 2021-2030ª
-Notas:
+Nota s:
 Exp.: Aplicación experimental, calendario hemisferio sur.
 ✔ : Aplicación definitiva, calendario hemisferio sur.
 a El calendario es de diez años dada la extensión de los ciclos establecidos por los consorcios que administran estas evaluaciones.
 b Módulos opcionales.
-VI. DESAGREGACIONES Y MODOS DE INFORMAR LOS RESULTADOS
+VI. PRUEBA EXPLORATORIA DE PRECURSORES DE LA LECTURA
+Se contempla la realización de una medición estandarizada de lectura para 2º básico, de carácter censal y no obligatoria, de modo de reportar los logros en habilidades precursoras de la lectura y niveles de desarrollo de la capacidad lectora en este curso, sin consecuencias para los establecimientos y, por tanto, sin incidencia en la ordenación. La prueba se pondrá a disposición de todos los establecimientos que impartan el nivel y los resultados serán entregados por curso y para exclusivo uso pedagógico al interior de los establecimientos educacionales.
+Para estos efectos, durante el año 2024 se desarrollará un estudio exploratorio para testear las preguntas, diseño y modalidad de aplicación, contando con una aplicación experimental el 2025 que permita tener información para ajustar el instrumento. Para el 2026, se escala esta evaluación a una de carácter censal. Se contempla que este instrumento sea adecuado a la edad, conforme a su formato, extensión y modalidad de aplicación.
+VII. DESAGREGACIONES Y MODOS DE INFORMAR LOS RESULTADOS
 1. Desagregaciones
 A continuación, se detallan las desagregaciones de información que estarán a disposición de los sostenedores y servicios locales de educación, directores, docentes, padres y apoderados, y público en general.
 Tabla 4. Desagregaciones por actor
 En la siguiente tabla se detalla la desagregación de información que estará disponible a nivel nacional, regional y comunal.
 Tabla 5. Desagregaciones a nivel nacional, regional y comunal
 2. Modos de informar resultados
-La Agencia de Calidad de la Educación, mediante los distintos modos de informar que dispone, garantizará el oportuno y fácil acceso a la información desagregada, expuesta anteriormente, a los actores de la comunidad educativa y a los diferentes interesados.
+La Agencia de Calidad de la Educación, mediante los distintos modos de informar que dispone, garantizará el oportuno y fácil acces o a la información desagregada, expuesta anteriormente, a los actores de la comunidad educativa y a los diferentes interesados.
 Para esto, la Agencia mantendrá e implementará los siguientes medios para entregar la información:
 . Página web
 - Se desarrollará una página para reunir en un solo portal todos los datos que puedan ser útiles para cada uno de los actores que componen la comunidad educativa.
