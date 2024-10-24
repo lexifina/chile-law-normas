@@ -1,0 +1,1 @@
+Artículo quinto.- Las modificaciones incorporadas por el artículo 5 de esta ley en el artículo 9 de la ley 21.420, que reduce o elimina exenciones tributarias que indica, entrarán en vigencia según lo dispuesto en el artículo transitorio final.
