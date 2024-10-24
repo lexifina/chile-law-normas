@@ -1,0 +1,1 @@
+Artículo decimoquinto.- El Director Nacional del Servicio de Impuestos Internos, mediante resolución, establecerá las normas complementarias orientadas a asegurar la objetividad, transparencia, no discriminación, calidad técnica de los concursos de asignación de funciones de jefaturas.

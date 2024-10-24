@@ -1,0 +1,1 @@
+Artículo sexto.- Las modificaciones incorporadas por el artículo 6 de esta ley en el decreto ley N° 3.063, de 1979, sobre Rentas Municipales cuyo texto refundido y sistematizado fue fijado por el decreto N° 2.385, de 1996, del Ministerio del Interior, entrarán en vigencia según lo dispuesto en el artículo transitorio final.
