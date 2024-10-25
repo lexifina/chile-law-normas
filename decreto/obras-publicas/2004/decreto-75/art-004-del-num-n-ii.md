@@ -453,3 +453,10 @@ calidades indicadas en el presente
 numeral, relativas a la participación
 social o accionaria, administración,
 gestión o representación.
+Con todo, no se considerarán
+relacionados los contratistas que,
+sin tener previamente una de las
+vinculaciones señaladas,
+conformen un consorcio en los
+términos previstos en el
+artículo 11 de este reglamento.
