@@ -1,1 +1,0 @@
-Artículo tercero. Forma y modo de entrega de la información: La información requerida deberá remitirse a través del módulo de reporte incluido en el SISAT, en el cual se deberán cargar los certificados sobre contaminación lumínica, junto con otros datos solicitados.
