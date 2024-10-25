@@ -1,1 +1,0 @@
-Segundo. Dicta Instrucciones Generales sobre deberes de remisión de información para fuentes emisoras reguladas por la Norma de Emisión para la regulación de la contaminación lumínica, decreto supremo Nº43, de 2012, del Ministerio del Medio Ambiente :
