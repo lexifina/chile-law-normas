@@ -8,7 +8,7 @@ Párrafo IV Del Consejo de Defensoría del Contribuyente
 Título III Personal
 Título IV Normas generales
 Título V Servicios prestados por la Defensoría
-Párrafo I Orientación
+Párrafo I Orientación y Acompañamiento
 Párrafo II Queja
 Párrafo III Representación administrativa
 Párrafo IV Mediación
@@ -18,7 +18,7 @@ Párrafo II Informes sobre problemas que vulneren o pongan en riesgo la aplicaci
 Párrafo III Propuestas de modificación de normativa tributaria
 Párrafo IV Opiniones técnicas sobre la regulación administrativa
 Párrafo V Opiniones técnicas sobre la normativa tributaria
-Párrafo VI Reuniones con el Servicio de Impuestos Internos
+Párrafo VI Reuniones con el Servicio de Impuestos Internos, el Servicio de Tesorerías y el Servicio Nacional de Aduanas
 Párrafo VII Solicitud de aclaración
 Artículo trigésimo segundo.- Establécese la siguiente contribución para el desarrollo regional.
 DISPOSICIONES TRANSITORIAS
