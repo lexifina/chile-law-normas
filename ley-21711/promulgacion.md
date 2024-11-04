@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 24 de octubre de 2024.- GABRIEL BORIC FONT, Presidente de la República.- Diego Pardow Lorenzo, Ministro de Energía.- Mario Marcel Cullell, Ministro de Hacienda.- Jessica López Saffie, Ministra de Obras Públicas.- Aurora Williams Baussa, Ministra de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Luis Felipe Andrés Ramos Barrera, Subsecretario de Energía.

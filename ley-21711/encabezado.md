@@ -1,0 +1,4 @@
+LEY NÚM. 21.711
+PERFECCIONA LA LEY N° 19.657, SOBRE CONCESIONES DE ENERGÍA GEOTÉRMICA, PARA EL DESARROLLO DE PROYECTOS DE APROVECHAMIENTO SOMERO DE ENERGÍA GEOTÉRMICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
