@@ -18,8 +18,7 @@ Se eximen de la aplicación de esta condición las comunas insulares de Isla de 
 Los Condominios de Viviendas Económicas podrán postular al Programa de Pavimentación Participativa para la pavimentación o repavimentación de sus calles, pasajes y/o aceras interiores. Esta postulación deberá cumplir con los mismos requisitos exigidos a los Comités de Pavimentación. Para estos efectos, se considerarán "Viviendas Económicas" las que cumplan con los requisitos señalados en el Artículo 6.1.2. de la Ordenanza General de Urbanismo y Construcciones y en el Artículo 1° del DFL N° 2, de 1959, del Ministerio de Hacienda, sobre Plan Habitacional.
 2º.- Los interesados en participar en los procesos de selección que efectúen las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, deberán concurrir a inscribirse a través de grupos organizados, denominados Comités de Pavimentación, que tengan representante legal o mandatario que los represente con facultades suficientes, que actuarán en nombre y representación de cada integrante que postula por su intermedio.
 3º.- Las solicitudes de inscripción para postular obras de pavimentación conforme al Programa de Pavimentación Participativa, deberán contener las menciones y datos que se señalan a continuación, que deberán ser consignados por el representante legal o mandatario del Comité interesado, en el formulario correspondiente que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad respectiva, debiendo acompañarse a dicha solicitud los documentos que en cada caso se indica:
-a) Nómina que incluya individualización completa de cada integrante del Comité, señalando sus
-nombres y apellidos, domicilios, su Cédula Nacional de Identidad, y firma de cada uno de ellos.
+a) Nómina que incluya individualización completa de cada integrante del Comité, señalando sus nombres y apellidos, domicilios, su Cédula Nacional de Identidad, y firma de cada uno de ellos.
 b) Identificación de la comuna, centro poblado (ciudad, pueblo o villorrio), calle, pasaje o acera y el tramo respectivo. En el caso de aceras, el nombre del proyecto deberá indicar si contempla ambos costados de la vía o sólo uno, identificándolo mediante el punto cardinal correspondiente (norte, sur, oriente o poniente). Se deberá señalar si el proyecto postula a pavimentación o a repavimentación.
 c) Oficio del Serviu correspondiente a la Región en que se ubica la obra de pavimentación, en que conste la aprobación del proyecto respectivo y su elaboración. La elaboración del proyecto de pavimentación o repavimentación es requisito de postulación. El proyecto de pavimentación deberá contener, a lo menos, los siguientes antecedentes: Memoria explicativa y de cálculos; informe de mecánica de suelos; topografía, catastro y levantamiento de obras y servicios que interfieren con las obras de pavimentación; especificaciones técnicas generales y específicas; cubicación y presupuesto; planos del proyecto; plano del loteo y/o perfiles tipos de las vías, aprobados por la respectiva Dirección de Obras Municipales; otros antecedentes técnicos que requiera el Serviu para el correcto diseño de las obras de pavimentación. A la plataforma informática de este Programa, SPP, se deben subir al menos los siguientes antecedentes del proyecto de pavimentación elaborado que se postula: Memoria explicativa y de cálculos; cubicación y presupuesto; planos del proyecto.
 Tratándose de obras de repavimentación, se deberá incluir adicionalmente lo siguiente: monografía de los pavimentos existentes (materialidad; ubicación, tipo y magnitud de deterioros;espesores de capas estructurales; otro que requiera el SERVIU); obras de pavimentación que se mantienen; materiales que se reciclan (localización; tipo; cantidad; costo). El respectivo SERVIU deberá verificar en terreno los antecedentes técnicos de estos proyectos.
@@ -71,8 +70,8 @@ informe social
 de la Municipalidad.
 Estarán exentos de efectuar el aporte financiero que requiere el presente Programa, los "Comités de Pavimentación muy Vulnerables", calificados como tales por la respectiva Municipalidad. La calificación de "Comité de Pavimentación muy Vulnerable" procederá respecto de aquellos Comités en que a lo menos el 50% de las familias que lo integran se encuentren calificadas en el "Tramo 1 y/o Tramo 2" del Registro Social de Hogares. Para estos efectos, la ''Municipalidad deberá adjuntar a la postulación el informe social que respalde y fundamente la calificación de "Comité de Pavimentación muy Vulnerable" firmado por el Alcalde respectivo, junto con la nómina de las familias que lo integran, indicando el Tramo en que cada una Califica en el Registro Social de Hogares.
 Igualmente estarán exentos de realizar el aporte financiero que requiere este Programa, los Comités de Pavimentación que pertenezcan a cualquiera de los Barrios priorizados en el Programa Recuperación de Barrios, por el Programa Pequeñas Localidades, por el Programa de Protección del Patrimonio Familiar, por el Programa de Mejoramiento de Viviendas y Barrios, por el Programa de Espacios Públicos o por el Programa de Asentamientos Precarios y la respectiva Municipalidad en relación a dichos proyectos.
-e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación: Región
-Comuna Aporte
+e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación:
+Región Comuna Aporte
 Comunal
 (en %) Comuna Aporte
 Comunal
@@ -106,8 +105,8 @@ COQUIMBO 9 PUNITAQUI 0
 ANDACOLLO 0 ILLAPEL 7
 VICUÑA 6 SALAMANCA 6
 PAIHUANO 6 LOS VILOS 6
-OVALLE 6 CANELA O MINCHA 6
-RÍO HURTADO 5
+OVALLE 6 CANELA
+RÍO HURTADO 5 O MINCHA 6
 REGIÓN V VALPARAÍSO
 LA LIGUA 6 HIJUELAS 6
 PETORCA 5 LIMACHE 6
@@ -251,52 +250,42 @@ El monto de aporte mínimo municipal anteriormente definido es válido tanto par
 f) Individualización completa del representante legal o mandatario del Comité, con indicación de su Cédula Nacional de Identidad, acompañando fotocopia de dicha cédula, como asimismo del instrumento en que conste su designación, extendido con una anticipación no mayor de seis meses a la fecha de la postulación.
 g) Acreditación de existencia de redes públicas de alcantarillado de aguas servidas y agua potable.
 h) Acta de Reunión en que conste que el proyectista expuso el proyecto al respectivo Comité de Pavimentación, acogiendo las observaciones planteadas por sus integrantes, que fueren atendibles, y que dicho Comité está de acuerdo con el diseño realizado.
-i) Pres upuesto del proyecto que señale claramente el valor unitario del metro cuadrado de pavimentación o de repavimentación a aplicar, según sea el caso, el cual deberá ser igual o inferior a los valores indicados para cada región en las siguientes tablas respectivamente:
-.
-.
-.
+i) Presupuesto del proyecto que señale claramente el valor unitario del metro cuadrado de pavimentación o de repavimentación a aplicar, según sea el caso, el cual deberá ser igual o inferior a los valores indicados para cada región en las siguientes tablas respectivamente:
 (1) El valor límite ($/m2) de los pavimentos y/o repavimentos para la comuna de Camarones es:
-.
 El valor límite ($/m2) de los pavimentos y/o repavimentos para la comuna de Putre es:
-.
-El valor límite ($/m2) de los pavimentos y/o repavimentos para la comuna de Gral. Lagos es:
-.
-Para las aceras en adocreto de la comuna de Arica, su valor límite en pavimentos es de $53.100/m2 y en repavimentos es de $58.600/m2.
-(2) Para la comuna de Colchane, los valores límites de pavimentos y repavimentos en adocretos es $105.000/m2 y $107.000/m2, respectivamente, tanto para calles como pasajes. Los valores límites de pavimentos y repavimentos en adoquín de piedra canteada es $123.200/m2 y $128.100/m2, respectivamente, tanto para calles como pasajes.
-El valor límite de aceras para la comuna de Colchane es de $68.100/m2 en pavimentos y $72.200/m2 en repavimentos.
-Para la comuna de Camiña, el valor límite de pavimentos de adocretos en calles y pasajes es $104.800/m2 y en repavimentos es $106.700/m2, y en pavimentos de calles y pasajes de adoquín canteado es $111.300/m2, y en repavimentos es $118.000/m2.
-El valor límite de aceras para la comuna de Camiña es $67.100/m2 en pavimentos y $71.100/m2 en repavimentos.
-El valor límite para centros poblados localizados en quebradas al interior de Huara, para pavimentos de adocretos en calles y pasajes es $98.700/m2 y para repavimentos de adocretos en calles y pasajes es $109.000/m2.
-El valor límite en Pisagua para pavimentos de adocretos prefabricados en calles y pasajes es $91.800/m2, y para repavimentos de adocretos en calles y pasajes es $101.400/m2.
-En el caso de pavimentos en adocretos prefabricados para las restantes comunas de la Provincia del Tamarugal, el valor límite de pavimentación es $81.600/m2, y de $84.000/m2 en repavimentos. En pavimentos de adoquín canteado es $99.900/m2 y $103.300/m2 en repavimentos, tanto para calles como pasajes.
-(3) En el caso de los pavimentos y/o repavimentos en adocretos prefabricados de calzadas, el valor límite para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $187.200/m2, y para las localidades de Socaire y Toconao es de $201.600/m2, tanto para calles como para pasajes. Para solo veredas de adocretos prefabricados, el valor límite de pavimentos y repavimentos para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $89.500/m2, y para las localidades de Socaire y Toconao es de $92.200/m2.
-En el caso de los pavimentos y/o repavimentos de aceras en piedra canteada, el valor límite para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $235.200/m2 y para las localidades de Socaire y Toconao es $247.400/m2.
-(4) En las comunas de la Provincia de Cardenal Caro y comunas de Lolol y Pumanque, los valores límites de pavimentación y de repavimentación son:
-.
-(6) En las comunas de la Provincia de Palena, los valores límites de pavimentación son $118.100/m2 en calles, $106.200/m2 en pasajes y $57.300/m2 en aceras, y de repavimentación son $120.500/m2 en calles, $108.600/m2 en pasajes y $59.700/m2 en aceras.
-(7) En las soluciones peatonales en madera calificadas por la respectiva Seremi el correspondiente valor límite de pavimentación para Caleta Tortel es $235.100/m2 en calles y pasajes y para Grupo Gala de $213.700/m2 en calles y pasajes.
-En repavimentación las soluciones en madera su valor límite para Caleta Tortel es $261.100/m2 en calles y pasajes y para el Grupo Gala $242.000/m2 en calles y pasajes.
-En el caso de las islas que forman parte de la comuna de Guaitecas, el valor límite de pavimentación en adocreto es $160.700/m2 para calles y pasajes y el valor límite de repavimentación en adocreto es $195.500/m2 para calles y pasajes. Para las aceras en HCV, el valor límite de los pavimentos es $45.900/m2 y en repavimentos es $58.600/m2.
-En las islas que forman parte de la comuna de Aysén, el valor límite de pavimentación en adocreto para calles y pasajes es 196.500/m2., y el valor límite de repavimentación en adocreto para calles y pasajes es $238.800/m2.
-Para la comuna de O'Higgins, el valor límite de pavimentación en adocreto es $218.500/m2 en calles y pasajes y para repavimentos en adocreto es $265.400/m2 en calles y pasajes.
-Para la localidad de Raúl Marín de comuna Cisnes, el valor límite en adocreto para pavimentación en calles y en pasajes es $186.600/m2 y para repavimentos es $248.600/m2, tanto para calles y pasajes.
-Para la localidad de Puyuhuapi de comuna de Cisnes el valor límite en adocreto para pavimentos en calles y en pasajes es $92.400/m2 y para repavimentos es $102.800/m2 respectivamente, tanto para pasajes y calles.
-Para la localidad de La Junta de comuna de Cisnes el valor límite en adocreto para pavimentos en calles y en pasajes es $120.100/m2 y para repavimentos es $133.700/m2 respectivamente, tanto para pasajes y calles.
-En localidad de Ñirehuao, comuna de Coyhaique, en adocreto el valor límite de los pavimentos es $116.800/m2, tanto para calles como pasajes y en repavimentos es $141.900/m2, tanto para calles como pasajes.
-En localidad de La Tapera, comuna de Lago Verde, en adocreto el valor límite de los pavimentos es $138.700/m2, tanto para calles como pasajes.
-Para las localidades de Chile Chico, en adocreto el valor límite de pavimentación es $149.100 y de repavimentación es $181.200/m2.
-En las localidades Puyuhuapi y La Junta de comuna de Cisnes el valor límite para pavimentos en hormigón de cemento vibrado respectivamente es $113.500/m2 y $122.100/m2 en calles y $106.800/m2 y $115.700/m2 en pasajes. El valor límite para repavimentos en hormigón de cemento vibrado en las localidades Puyuhuapi y La Junta de comuna de Cisnes respectivamente es $127.200/m2 y $137.800/m2 en calles y $118.000/m2 y $127.800/m2 en pasajes.
-En la comuna de O'Higgins el valor límite para pavimentos en Hormigón de Cemento Vibrado (HCV) es $160.700/m2 en calles y $150.000/m2 para pasajes. Para aceras en la comuna de O'Higgins el valor límite de los pavimentos es $63.000/m2 y de repavimentos $85.500/m2.
-En el caso de las comunas Lago Verde para aceras de HCV el valor límite de los pavimentos es $52.600/m2 y en repavimentos respectivamente es $57.500/m2.
+El valor límite ($/m2) de los pavimentos y/o repavimentos para la comuna de General Lagos es:
+Para las aceras en adocreto de la comuna de Arica, su valor límite en pavimentos es de $85.000/m2 y en repavimentos es de $94.000/m2.
+(2) Para la comuna de Colchane, los valores límites de pavimentos y repavimentos en adocretos es $115.500/m2 y $117.500/m2, respectivamente, tanto para calles como pasajes. Los valores límites de pavimentos y repavimentos en adoquín de piedra canteada es $135.500/m2 y $141.000/m2, respectivamente, tanto para calles como pasajes.
+El valor límite de aceras para la comuna de Colchane es de $72.500/m2 en pavimentos y $76.500/m2 en repavimentos.
+Para la comuna de Camiña, el valor límite de pavimentos de adocretos en calles y pasajes es $115.500/m2 y en repavimentos es $117.500/m2, y en pavimentos de calles y pasajes de adoquín canteado es $122.500/m2, y en repavimentos es $130.000/m2.
+El valor límite de aceras para la comuna de Camiña es $71.500/m2 en pavimentos y $75.500/m2 en repavimentos.
+El valor límite para centros poblados localizados en quebradas al interior de Huara, para pavimentos de adocretos en calles y pasajes es $109.000/m2 y para repavimentos de adocretos en calles y pasajes es $120.000/m2.
+El valor límite en la localidad de Pisagua para pavimentos de adocretos prefabricados en calles y pasajes es $101.000/m2, y para repavimentos de adocretos en calles y pasajes es $112.000/m2.
+En el caso de pavimentos en adocretos prefabricados para las restantes comunas de la Provincia del Tamarugal, el valor límite de pavimentación es $90.000/m2, y de $92.500/m2 en repavimentos. En pavimentos del adoquín canteado es $110.000/m2 y $114.000/m2 en repavimentos, tanto para calles como pasajes.
+(3) En el caso de los pavimentos y/o repavimentos en adocretos prefabricados de calzadas, el valor límite para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $202.000/m2, y para las localidades de Socaire y Toconao es de $217.000/m2, tanto para calles como para pasajes. Para solo veredas de adocretos prefabricados, el valor límite de pavimentos y repavimentos para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $97.000/m2, y para las localidades de Socaire y Toconao es de $100.000/m2.
+En el caso de los pavimentos y/o repavimentos de aceras en piedra canteada, el valor límite para la comuna de San Pedro de Atacama y localidades de Alto del Loa es $254.000/m2 y para las localidades de Socaire y Toconao es $266.000/m2.
+(4) En las comunas de la Provincia de Cardenal Caro y comunas de Lolol y Pumanque, los valores límites de pavimentación y de repavimentación ($/m2) son:
+(6) En las comunas de la Provincia de Palena, los valores límites ($/m2) son:
+(7) En las soluciones peatonales en madera calificadas por la respectiva Seremi el correspondiente valor límite de pavimentación para la localidad de Caleta Tortel es $305.500/m2 en calles y pasajes y para Grupo Gala de $278.000/m2 en calles y pasajes.
+En repavimentación las soluciones en madera su valor límite para la localidad de Caleta Tortel es $339.500/m2 en calles y pasajes y para el Grupo Gala $315.000/m2 en calles y pasajes.
+En el caso de las islas que forman parte de la comuna de Guaitecas, el valor límite de pavimentación en adocreto es $209.000/m2 para calles y pasajes y el valor límite de repavimentación en adocreto es $254.000/m2 para calles y pasajes. Para las aceras en HCV, el valor límite de los pavimentos es $57.000/m2 y en repavimentos es $76.500/m2.
+En las islas que forman parte de la comuna de Aysén, el valor límite de pavimentación en adocreto para calles y pasajes es 255.500/m2., y el valor límite de repavimentación en adocreto para calles y pasajes es $310.500/m2.
+Para la comuna de O'Higgins, el valor límite de pavimentación en adocreto es $284.000/m2 en calles y pasajes y para repavimentos en adocreto es $345.000/m2 en calles y pasajes.
+Para la localidad de Raúl Marín de comuna Cisnes, el valor límite en adocreto para pavimentación en calles y en pasajes es $243.000/m2 y para repavimentos es $323.500/m2, tanto para calles y pasajes.
+Para la localidad de Puyuhuapi de comuna de Cisnes el valor límite en adocreto para pavimentos en calles y en pasajes es $120.500/m2 y para repavimentos es $134.000/m2 respectivamente, tanto para pasajes y calles.
+Para la localidad de La Junta de comuna de Cisnes el valor límite en adocreto para pavimentos en calles y en pasajes es $156.500/m2 y para repavimentos es $174.000/m2 respectivamente, tanto para pasajes y calles.
+En localidad de Ñirehuao, comuna de Coyhaique, en adocreto el valor límite de los pavimentos es $152.000/m2, tanto para calles como pasajes y en repavimentos es $184.500/m2, tanto para calles como pasajes.
+En localidad de La Tapera, comuna de Lago Verde, en adocreto el valor límite de los pavimentos es $180.500/m2, tanto para calles como pasajes.
+Para las localidades de Chile Chico, en adocreto el valor límite de pavimentación es $194.000 y de repavimentación es $236.000/m2.
+En las localidades Puyuhuapi y La Junta de comuna de Cisnes el valor límite para pavimentos en hormigón de cemento vibrado respectivamente es $148.000/m2 y $159.000/m2 en calles y $139.000/m2 y $151.000/m2 en pasajes. El valor límite para repavimentos en hormigón de cemento vibrado en las localidades Puyuhuapi y La Junta de comuna de Cisnes respectivamente es $166.000/m2 y $179.000/m2 en calles y $154.000/m2 y $167.000/m2 en pasajes.
+En la comuna de O'Higgins el valor límite para pavimentos en Hormigón de Cemento Vibrado (HCV) es $209.000/m2 en calles y $195.000/m2 para pasajes. Para aceras en la comuna de O'Higgins el valor límite de los pavimentos es $81.500/m2 y de repavimentos $111.000/m2.
+En el caso de la comuna de Lago Verde para aceras de HCV el valor límite de los pavimentos es $68.500/m2 y en repavimentos respectivamente es $75.000/m2.
 (8) En la comuna de Cabo de Hornos, los valores límites en $/m2 son:
-.
-(9) El valor límite tanto para la acción pavimentación como repavimentación para solución de aceras en baldosas tipo municipal es $64.200/m2.
-(10) El valor límite tanto para la acción pavimentación como repavimentación para solución de aceras en baldosas tipo colonial es $76.800/m2.
+(9) El valor límite tanto para la acción pavimentación como repavimentación para solución de aceras en baldosas tipo municipal es $81.000/m2.
+(10) El valor límite tanto para la acción pavimentación como repavimentación para solución de aceras en baldosas tipo colonial es $86.100/m2.
 (11) El valor límite tanto para la acción pavimentación como repavimentación para solución de aceras en baldosas tipo HCV micro vibrada es $70.000/m2.
-(12) Para la comuna de Cobquecura, los valores límites en veredas solas es $46.400/m2 en pavimentos y $51.800/m2 en repavimentos. En pasajes es $69.000/m2 en pavimentos y $82.500/m2 en repavimentos. Para el valor límite de calles es $73.500/m2 en pavimentos y $88.500/m2 en repavimentos.
-(13) Para solo aceras de baldosas el valor límite en pavimentos es $39.000/m2 y en repavimentos es $43.000/m2.
-(14) Valores Límites para la comuna de El Carmen en adocretos, en $/m2:
-.
+(12) Para la comuna de Cobquecura, los valores límites son:
+(13) Para solo aceras de baldosas el valor límite en pavimentos es $42.000/m2 y en repavimentos es $46.000/m2.
 j) Tabla que consigne los siguientes datos estadísticos de cada familia beneficiaria del Programa, integrante del respectivo Comité de Pavimentación. Por cada vivienda se registrarán los siguientes datos: cantidad de integrantes, edades, sexo, ingresos del grupo familiar, sexo del jefe de hogar. La SEREMI MINVU deberá mantener los antecedentes recogidos en la postulación del Comité de Pavimentación, de los grupos familiares que lo integran, según cuadro modelo, y de la evaluación efectuada al finalizar la ejecución de las obras de pavimentación, para los efectos de su posterior sistematización y análisis en estudios de evaluación de impacto y de beneficios del Programa.
 Se eximen de la aplicación de Valores Límites de Pavimentación, las comunas insulares de Isla de Pascua y archipiélago de Juan Fernández, pertenecientes a la V Región, atendida su situación de aislamiento.
 Los montos de los aportes definidos en las letras d) y e) anteriores serán calculados en base al valor total de la obra según el valor referencial del metro cuadrado de pavimento a que se refiere el número 7º de la presente resolución.
