@@ -8,40 +8,37 @@ por el arquitecto
 proyectista.
 b) Declaración simple del
 propietario de ser
-titular del dominio del
-predio.
+titular del dominio
+del predio.
 c) Las disposiciones especiales
 a que se acoge el proyecto,
 en su caso.
-d) Los profesionales
-competentes que
-intervienen en los
+d) Los profesionales competentes
+que intervienen en los
 proyectos.
 e) Si el proyecto consulta,
-en todo o parte,
-edificios de uso público.
+en todo o parte, edificios
+de uso público.
 f) Si cuenta con informe
-favorable de un
-Revisor Independiente
-y la individualización
-de éste.
+favorable de un Revisor
+Independiente y la
+individualización de éste.
 g) Si cuenta con informe
 favorable de Revisor
 de Proyecto de Cálculo
 Estructural y la
-individualización de
-éste.
+individualización de éste.
 h) Si cuenta con anteproyecto
-aprobado y vigente que
-haya servido de base para
-el desarrollo del proyecto,
-acompañando fotocopia de
-la resolución de aprobación.
+aprobado y vigente que haya
+servido de base para el
+desarrollo del proyecto,
+acompañando fotocopia
+de la resolución de aprobación.
 2. Fotocopia del Certificado de Informaciones Previas vigente o bien del que sirvió de base para desarrollar el anteproyecto vigente y de la plancheta catastral si ésta hubiere sido proporcionada .
 3. Formulario único de estadísticas de edificación.
 4. Informe del Revisor Independiente, cuando corresponda, o del arquitecto proyectista, bajo declaración jurada, en los casos de permisos de construcción de un proyecto referido a una sola vivienda o a una o más viviendas progresivas o infraestructuras sanitarias.
 5. Informe favorable de Revisor de Proyecto de Cálculo Estructural, cuando corresponda su contratación.
-6. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, emitido por la empresa de servicios sanitarios correspondiente. De no existir empresa de servicios sanitarios en el área se deberá presentar un proyecto de agua potable y alcantarillado, aprobado por la autoridad respectiva.
+6. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, emitido por la empresa concesionaria de servicios sanitarios correspondiente. De no existir empresa concesionaria de servicios sanitarios en el área se deberá presentar un proyecto de agua potable y alcantarillado, aprobado por la autoridad respectiva. Tratándose de proyectos que incorporen sistemas de reutilización de aguas grises, en áreas donde exista una empresa concesionaria de servicios sanitarios, junto con el certificado de factibilidad se deberá presentar el comprobante de solicitud de aprobación del proyecto de reutilización de aguas grises ante la autoridad sanitaria regional. Tratándose de estos mismos proyectos, en áreas donde no exista una empresa concesionaria de servicios sanitarios, se deberá presentar copia de la resolución que aprueba el proyecto de reutilización de aguas grises emitida por la autoridad sanitaria regional.
 7. Planos de arquitectura numerados, que deberán contener :
 a) Ubicación del predio,
 señalando su posición
@@ -53,12 +50,12 @@ podrá consultarse dentro
 del plano de emplazamiento.
 b) Emplazamiento de el o los
 edificios, en que aparezca
-su silueta en sus partes
-más salientes, debidamente
-acotada y con indicación
-de sus distancias hacia
-los deslindes respectivos
-o entre edificios, si
+su silueta en sus partes más
+salientes, debidamente
+acotada y con indicación de
+sus distancias hacia los
+deslindes respectivos o
+entre edificios, si
 correspondiera, incluyendo
 los puntos de aplicación
 de rasantes y sus cotas
@@ -70,46 +67,43 @@ vehiculares desde la vía
 pública.
 c) Planta de todos los pisos,
 debidamente acotadas, señalando
-el o los destinos
-contemplados. Las cotas
-deberán ser suficientes
-para permitir calcular
-la superficie edificada
-de cada planta.
+el o los destinos contemplados.
+Las cotas deberán ser
+suficientes para permitir
+calcular la superficie
+edificada de cada planta.
 d) Cortes y elevaciones que
 ilustren los puntos más
 salientes de la edificación,
 sus pisos y niveles
-interiores, la línea de
-suelo natural y la
-rectificada del proyecto,
-las rasantes en sus puntos
-más críticos con indicación
-de sus cotas de nivel,
-salvo que se ilustren en
-plano anexo, sus distancia-
-mientos y la altura de la
-edificación. En caso que haya
-diferencias de nivel con el
-terreno vecino o con el
+interiores, la línea de suelo
+natural y la rectificada del
+proyecto, las rasantes en sus
+puntos más críticos con
+indicación de sus cotas de
+nivel, salvo que se ilustren
+en plano anexo, sus
+distanciamientos y la altura
+de la edificación. En caso
+que haya diferencias de nivel
+con el terreno vecino o con el
 espacio público, se indicarán
-las cotas de éstos y
-el punto de aplicación de
-las rasantes. Si se tratare
-de edificación continua, se
-acotará la altura de ésta,
-sobre la cual se aplicarán
-las rasantes respectivas a la
-edificación aislada que
-se permita sobre ella. Los
-cortes incluirán las escaleras
-y ascensores si los hubiere,
-las cotas verticales
+las cotas de éstos y el punto
+de aplicación de las rasantes.
+Si se tratare de edificación
+continua, se acotará la altura
+de ésta, sobre la cual se
+aplicarán las rasantes
+respectivas a la edificación
+aislada que se permita sobre
+ella. Los cortes incluirán las
+escaleras y ascensores si los
+hubiere, las cotas verticales
 principales y la altura libre
 bajo las vigas.
 e) Planta de cubiertas.
-f) Plano de cierro, cuando el proyecto lo
-consulte.
+f) Plano de cierro, cuando el
+proyecto lo consulte.
 8. Cuadro de superficies, indicando las superficies parciales necesarias según el tipo de proyecto y cálculo de carga de ocupación de acuerdo a estas superficies y a los destinos contemplados en el proyecto.
 9. Plano comparativo de sombras, en caso de acogerse al artículo 2.6.11. de la presente Ordenanza.
 10. Proyecto de cálculo estructural cuando corresponda de acuerdo con el artículo 5.1.7. de la presente Ordenanza.
@@ -122,10 +116,8 @@ c) Estudio de Ascensores, cuando corresponda.
 14. Plano de Accesibilidad en caso de edificios a los que se refiere el Artículo 4.1.7. de esta Ordenanza, a una escala adecuada, que grafique el cumplimiento de las normas de accesibilidad universal y discapacidad que correspondan, detallando en éste los datos usados para el cálculo de cada rampa del proyecto incluyendo esquemas en planta y corte, además del trazado y ancho de la ruta accesible, incorporando, según sea el caso, los accesos del edificio, los recintos y áreas del edificio que esta ruta conecta.
 Se incorporará además una Memoria de Accesibilidad del proyecto suscrita por el arquitecto a través de la cual se demuestre el cumplimiento de las disposiciones de accesibilidad universal y discapacidad que corresponda al proyecto y otras que se desee incorporar en éste, tendientes al mismo fin.
 15. Proyecto de telecomunicaciones junto con sus planos y respectivas especificaciones técnicas, suscritos por el proyectista de telecomunicaciones, cuando se trate de proyectos de edificación que deban registrarse en el Registro de Proyectos Inmobiliarios.
-16. Comprobante de ingreso del Informe de Mitigación de Impacto Vial o del certificado que acredite que el proyecto no requiere de dicho informe, en ambos casos emitido por el sistema electrónico.
 Los niveles y superficies declaradas serán responsabilidad del profesional competente suscriptor del proyecto.
 En los dibujos de las plantas, cortes y elevaciones se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado se admitirán planos a otra escala.
 Respecto de los antecedentes identificados con los números 7., 8., 10. y 11. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso. Igualmente y cuando el proyecto contemple ascensores y otras instalaciones similares, se agregarán dos copias adicionales de la carpeta señalada en el numeral 13 de este artículo, con todos sus antecedentes.
 Las solicitudes de permiso de edificación de las construcciones ubicadas fuera de los límites urbanos establecidos en los Instrumentos de Planificación Territorial, deberán dar cumplimiento a lo dispuesto en el artículo 55 de la Ley General de Urbanismo y Construcciones, debiendo adjuntar las autorizaciones o informes que correspondan.
 Se entienden incluidos en el permiso de edificación todas las autorizaciones o los permisos necesarios para la ejecución de una obra, tales como permisos de demolición, instalación de faenas, instalación de grúas y similares, cuando se hayan adjuntado los antecedentes respectivos.
-En los casos que sea obligatorio la elaboración de un Informe de Mitigación de Impacto Vial, será requisito para otorgar el permiso que se acompañe a la Dirección de Obras la resolución que lo apruebe o, la certificación del silencio positivo de acuerdo al artículo 64 de la ley N° 19.880, según sea el caso.
