@@ -89,7 +89,7 @@ Cierros Provisionales.
 Andamios.
 Excavaciones para subterráneos.
 Demoliciones
-CAPITULO 9 INSTALACIONES Y PAVIMENTACION DE CALZADAS DE INTERIORES
+CAPITULO 9 Instalaciones domiciliarias de agua potable, alcantarillado de aguas servidas e instalaciones de aguas grises.
 Instalaciones domiciliarias de agua potable y desagües.
 Instalaciones eléctricas interiores.
 Instalaciones interiores de gas.
