@@ -1,4 +1,0 @@
-1. Modifícase, por cambio de titular, la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Curicó otorgada a don Francisco Eduardo Rodríguez Cea, por Decreto Supremo del Ministerio de Transportes y Telecomunicaciones Nº 82, de 1988, en el sentido que su nuevo titular es don Fernando Verdejo Moya, Rol Unico Tributario Nº 4.143.964-5, domiciliado en calle Diagonal Isidoro del Solar Nº 241, Comuna de Talca, Provincia de Talca, Región del Maule.
-2. El nuevo concesionario gozará de los mismos derechos y estará afecto a las mismas responsabilidades que el anterior concesionario.
-3. Será obligación del nuevo concesionario el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, reglamentos y normas técnicas en lo que le sea aplicable.
-4. El presente decreto deberá ser publicado en el Diario Oficial, a costa del nuevo concesionario, dentro del plazo de 30 días contados desde la fecha de su notificación.
