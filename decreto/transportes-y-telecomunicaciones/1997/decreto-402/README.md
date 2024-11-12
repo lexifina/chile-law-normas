@@ -1,6 +1,6 @@
 # Decreto 402 de 1997, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESION DE SERVICIO PUBLICO TELEFONICO A EMPRESA IPANEMA S.A.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=79327&idVersion=1997-11-26>
-- Date: 1997-11-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de noviembre de 1997 (1997-11-26); publicada en el Diario Oficial el 26 de noviembre de 1997, promulgada el 7 de octubre de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=79327&idVersion=2024-11-12>
+- Date: 2024-11-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de noviembre de 2024 (2024-11-12))
 - Text layer: html
 - Units: full text (no article headings found)
