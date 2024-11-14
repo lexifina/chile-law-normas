@@ -14,12 +14,12 @@ a) Generalidades y Cuestiones Preliminares
 b) Criterios de Calificación
 4.- EFECTOS DE LA CALIFICACION DE COMPORTAMIENTO SOBRESALIENTE
 a) Beneficio de reducción de condena
-b) Anticipación de postulación a Libertad Condicional
+b) Anticipación de postulación a Libertad Condicional Eliminado .-
 5.- DE LA CESACION DEL COMPORTAMIENTO SOBRESALIENTE
 T I T U L O V Beneficio para Condenados en Libertad Condicional
-T I T U L O VI Beneficio para Personas Condenadas en Reclusión Nocturna
-T I T U L O VII Reconocimiento del Beneficio
+T I T U L O VI Eliminado.-
+T I T U L O VII Reconocimiento o rechazo del Beneficio
 1.- DE LA SOLICITUD
-Reconocimiento del Beneficio
+2. Dictación del Decreto
 3.- DE LA NOTIFICACION DEL DECRETO SUPREMO
 Disposiciones Transitorias
