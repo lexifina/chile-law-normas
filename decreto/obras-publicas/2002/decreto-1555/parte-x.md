@@ -88,4 +88,12 @@ CAÑETE
 Coronel - Lota
 . El tramo urbano de la Ruta O-852, desde la Ruta O-846 hasta la Ruta 156, a través de Ruta Patagual.
 . El tramo urbano de la Ruta O-846, desde la Ruta 160 hasta la Ruta O-852, a través de Ruta Patagual Sur.
+Cabrero
+. El tramo urbano de la Ruta Q-60-O, desde la Ruta 146 hasta el límite urbano sur; a través de: General Cruz (Camino M. Águila).
+Monte Águila
+. El tramo urbano de la Ruta Q-60-O, desde el límite urbano norte hasta el límite urbano poniente; a través de: Prieto, Av. Prat y J. M. Echeverría.
+Millantú
+. El tramo urbano de la Ruta Q-34, desde el límite urbano norte hasta el límite urbano sur; a través de: Bernardo O'Higgins.
+Santa Fe
+. El tramo urbano de la Ruta Q-34, desde el límite urbano norte hasta el límite urbano oriente; a través de: Avenida Estación, La Montaña y O'Higgins.
 6º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
