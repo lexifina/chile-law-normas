@@ -1,8 +1,7 @@
 1.- Modifícase el decreto N° 656, del 29 de julio del año 2004, del Ministerio de Obras Públicas , en el siguiente sentido:
 1.1 Elimínase el acápite 4°, del numeral 3°, La Serena, que declara camino público el sistema vial urbano que interconecta la Ruta 41CH con la Ruta 43 en Coquimbo, desde Avenida Colo Colo hasta el límite urbano oriente, a través de Av. Panorámica, Ruta D-403, Raúl Bitrán, Guillermo Ulriksen y Avenida Cuatro Esquinas.
 1.2 Elimínase el acápite 9° del numeral 3°, Coquimbo, que declara camino público el sistema vial urbano que interconecta la Ruta 41CH en La Serena con la Ruta 43, desde el límite urbano oriente hasta la Ruta 43, a través de camino San Ramón.
-1.3 Reemplázase el acápite 2° del numeral 3°, Coquimbo, por lo siguiente:
-El tramo urbano de la Ruta 43, desde calle Mirador Norte hasta límite urbano sur, a través de camino a Ovalle.
+1.3 Eliminado.
 2.- Modifícase el decreto N° 2.214, del 25 de octubre de 2010, del Ministro de Obras Públicas , en el siguiente sentido:
 2.1 Elimínase el acápite 4° del numeral 2°, que declara Avenida Balmaceda entre calle Mirador y Ruta D-403, en la comuna de Coquimbo.
 3.- Téngase presente que las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza y de los Planes Reguladores, como lo ha declarado la Contraloría General de la República en el dictamen N° 5.207, de 2001, entre otros.
