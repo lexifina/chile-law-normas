@@ -1,1 +1,0 @@
-Artículo 19°: Aquellos afiliados que se incorporen al Servicio a partir del 1 de agosto de 2009, tendrán derecho a percibir la totalidad de los beneficios que otorgue el Servicio, a contar del sexto mes de su incorporación, salvo tratándose de los préstamos, que se rigen por el artículo 7° para estos efectos.
