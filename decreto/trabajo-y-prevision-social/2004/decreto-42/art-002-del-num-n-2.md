@@ -1,1 +1,0 @@
-Artículo 2º: Bienestar otorgará a sus afiliados y cargas familiares reconocidas, en la medida que sus recursos lo permitan, los beneficios previstos en el presente Título, en la forma y condiciones que señalan las normas siguientes, y de conformidad a los acuerdos que sobre la materia adopte el Consejo Administrativo de Bienestar, en adelante también "El Consejo".

@@ -1,2 +1,0 @@
-Artículo 3º: El Servicio podrá otorgar los beneficios de carácter médico y odontológico contemplados en el artículo 15º del Reglamento General, de acuerdo a sus posibilidades presupuestarias, para sus afiliados y causantes de asignación familiar.
-Con el fin de alcanzar una equitatividad en la percepción de los beneficios señalados en el inciso anterior, el Consejo Administrativo de Bienestar podrá dictar una política que fije un monto máximo de bonificación anual por afiliado, el que deberá repartirse entre éste y sus cargas familiares.
