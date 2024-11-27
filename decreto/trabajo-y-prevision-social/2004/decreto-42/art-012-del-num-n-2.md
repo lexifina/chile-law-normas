@@ -1,1 +1,0 @@
-Artículo 12º: Bienestar administrará todos los servicios dependientes, quedando facultado el Servicio de Bienestar, para suscribir convenios de prestaciones de servicios afines a los objetivos que persigue.

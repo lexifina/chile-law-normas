@@ -1,2 +1,0 @@
-Artículo 11º: El Servicio propenderá al desarrollo cultural, educacional, deportivo y artístico de sus afiliados y sus cargas familiares, utilizando al máximo los recursos propios como también los ajenos que otras entidades pudieren facilitarle.
-Con este objeto, el Servicio podrá financiar actividades deportivas, artísticas, vacacionales y en general, otras actividades que propendan a los fines señalados en el inciso anterior y que beneficien directamente a sus afiliados.

@@ -1,3 +1,0 @@
-Artículo 20º: El derecho a impetrar los beneficios que otorgue Bienestar a sus afiliados por sí o sus cargas, se concederá siempre y cuando dicha causal se haya generado siendo el beneficiado socio activo de Bienestar.
-Sin perjuicio de lo anterior, este derecho caducará luego de transcurridos seis meses desde la fecha del hecho constitutivo de la causal que se invoque para solicitarlo.
-En el caso de los funcionarios que se acojan a pensión de retiro, dicho plazo comenzará a regir desde la fecha en que se declare su calidad de pensionado, para los beneficios causados en el período comprendido entre esa época y la de cese de sus funciones.

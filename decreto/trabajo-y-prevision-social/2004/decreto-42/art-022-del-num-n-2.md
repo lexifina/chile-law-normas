@@ -1,1 +1,0 @@
-Artículo 22º: Las materias no previstas o tratadas en el presente reglamento, se regirán por lo dispuesto en el Reglamento General para los Servicios de Bienestar, fiscalizados por la Superintendencia de Seguridad Social, aprobado por el Decreto Supremo Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

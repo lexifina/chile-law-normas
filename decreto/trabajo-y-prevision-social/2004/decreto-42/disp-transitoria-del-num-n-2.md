@@ -1,1 +1,0 @@
-Artículo transitorio: El presente reglamento comenzará a regir desde la fecha de su publicación en el Diario Oficial, manteniéndose en sus cargos los representantes titulares y suplentes de los socios, los que se entenderán electos en los términos que establece el presente Reglamento hasta el término de su período, sin necesidad de ratificación de ninguna especie.
