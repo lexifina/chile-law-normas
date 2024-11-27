@@ -1,1 +1,0 @@
-Artículo 10º: Las cuotas que el afiliado adeude al Servicio, por préstamos y/o por concepto de crédito en casas comerciales o de cualquier índole, no podrán exceder del 30% de la remuneración imponible para pensiones del afiliado, o de la pensión, según corresponda.

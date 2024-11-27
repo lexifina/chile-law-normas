@@ -1,1 +1,0 @@
-1.- Derógase, el Reglamento particular del Servicio de Bienestar de la Dirección de Previsión de Carabineros de Chile, aprobado por el decreto supremo Nº 174, de 1995, del Ministerio del Trabajo y Previsión Social.

@@ -1,1 +1,0 @@
-Artículo 5º: El Servicio podrá adquirir a través de la Dirección de Previsión de Carabineros de Chile, bienes o mercaderías para venderlas a sus afiliados, en las condiciones y plazos que determine el Consejo Administrativo.
