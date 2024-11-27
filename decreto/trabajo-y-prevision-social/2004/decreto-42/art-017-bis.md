@@ -1,1 +1,0 @@
-Artículo 17º bis: Quedan comprendidas dentro de las facultades de este Servicio de Bienestar las de financiar a sus servicios dependientes, otorgar aportes para su mantención y beneficiarse de los excedentes que se produzcan en su administración, recursos que deberán ocuparse en mejorar el servicio administrado o abaratar el precio de éste.
