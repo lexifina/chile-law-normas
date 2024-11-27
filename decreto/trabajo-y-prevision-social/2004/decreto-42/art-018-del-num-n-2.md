@@ -1,1 +1,0 @@
-Artículo 18º: Los fondos de Bienestar serán depositados en una cuenta corriente bancaria del Banco Estado (del Estado), contra la cual podrán girar el Contador General de la Institución y el Director de Previsión o la persona que presida el Consejo Administrativo en su reemplazo, como titulares, y como suplentes, quienes serán designados por el Jefe Superior del Servicio.
