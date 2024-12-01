@@ -1,5 +1,0 @@
-Primero: Modifícase el artículo 1º de la resolución Nº 89, de 2018 , de la Subsecretaría de Evaluación Social, que Establece las condiciones de calidad, estándares y periodicidad de la información, y las variables del Registro Social de Hogares, del decreto supremo Nº 22, de 2015, del Ministerio de Desarrollo Social, en el siguiente sentido:
-1) Reemplázase la tabla del numeral 1. "Datos recopilados de fuente primaria o autorreporte:", del literal B) "Datos incorporados al Registro Social de Hogares", por la siguiente:
-2) Reemplázase la tabla del numeral 2. "Datos equivalentes y de fuente secundaria:", del literal B) "Datos incorporados al Registro Social de Hogares", por la siguiente:
-3) Sustitúyase, en la tabla del numeral 3. "Datos administrativos complementarios:", el nombre "Ministerio de Desarrollo Social", por "Ministerio de Desarrollo Social y Familia".
-4) Reemplázase, en el literal C) del artículo 1°, el nombre "Ministerio de Desarrollo Social" por "Ministerio de Desarrollo Social y Familia".
