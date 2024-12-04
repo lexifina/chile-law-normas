@@ -32,7 +32,9 @@ Versión/ Revisión de Hardware:
 Versión de Sistema Operativo:
 Versión de Software de personalización fabricante:
 Versión de Software de personalización concesionaria(de existir):
-IMEI
+IMEIs
+Cumple(n) (el /los) IMEI con el TAC GSMA
+Cumple(n) (el /los) IMEI con el dígito verificador GSMA
 Fecha término homologación:
 Indicar Valor Máximo de SAR, según lo establecido en el artículo 18° de la resolución exenta N° 403, de 2008, y sus modificaciones, de la Subsecretaría de Telecomunicaciones.
 Dispone de Servicio de Radiodifusión: (SI/NO)
