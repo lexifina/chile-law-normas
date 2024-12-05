@@ -469,9 +469,25 @@ h) El agrupamiento, alineación, ubicación, altura, coeficiente de ocupación d
 i) El uso del suelo del espacio público y privado, incluido el subsuelo del espacio privado, en cuanto a destinos preferentes, restringidos o prohibidos y en cuanto a densidades de uso, así como exigencias de estacionamientos;
 j) Características y exigencias sobre tratamiento y plantaciones de los espacios libres de edificación,
 k) Densidades e intensidades de usos, estándares de estacionamientos y la publicidad y propaganda en el BNUP.
-ART.1.1.04 Planos Seccionales de aplicación y
-precisión.
-Sin perjuicio de las normas y características contenidas en esta OL y en los Planos Oficiales nombrados en el Art. 1.1.01. de esta OL, las urbanizaciones, loteos, subdivisiones, fusiones, edificaciones, proyectos y obras en general deberán atenerse a lo que establezcan las Modificaciones al PRC o Planos Seccionales, según corresponda, que apruebe la Municipalidad, a fin de precisar la aplicación del Plan Regulador en aquellas áreas que fuere necesario, conforme a lo establecido en el Art. 2.1.14. de la OGUC.
+ART.1.1.04 Planos de Detalle.
+Sin perjuicio de las normas y características contenidas en esta OL y en los Planos Oficiales nombrados en el Art. 1.1.01. de esta OL, las urbanizaciones, loteos, subdivisiones, fusiones, edificaciones, proyectos y obras en general deberán atenerse a lo que establezcan las Modificaciones al PRC o Planos de Detalle, según corresponda, que apruebe la Municipalidad, a fin de precisar la aplicación del Plan Regulador en aquellas áreas que fuere necesario, conforme a lo establecido en los Art. 2.1.10 bis y 2.1.14. de la OGUC.
+Forman parte de este Plan Regulador los siguientes Planos de Detalle:
+Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile.
+El Plano de Detalle de la ZCH Población Salvador Legión Militar de Chile está conformado por los siguientes documentos:
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; Memoria explicativa.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L1: Objetivo general y límites del Plano de Detalle. Espacio público - Situación existente.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L2: Espacio público - Lineamientos.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L3: Espacio público Lineamientos.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L4: Espacio privado - Tipologías originales y sus alteraciones.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L5: Espacio privado - Tipologías originales y sus alteraciones.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L6 Espacio privado - Características de las tipologías originales.
+- Plano de Detalle 01: ZCH 04 Población Salvador Legión Militar de Chile; L7 Espacio privado - Normas para la edificación.
+Plano de Detalle 02: ZCH 14 Conjunto Calle Triana.
+El Plano de Detalle de la ZCH Conjunto Calle Triana está conformado por los siguientes documentos:
+- Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; Memoria explicativa.
+- Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L1: Objetivo general y límites del Plano de Detalle. Espacio público - Situación existente y lineamientos.
+- Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L2: Espacio privado - Edificaciones originales y sus alteraciones.
+- Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L3: Espacio privado - Características de las edificaciones originales - Normas para la edificación.
 ART. 1.1.05 Area de aplicación del PRCP.
 El área en la cual se aplicará el PRCP y las normas de la presente OL, corresponde a todo el actual territorio de la Comuna de Providencia, el cual se encuentra detallado en el Cuadro Nº 01 de esta OL y graficado con una poligonal en todos los Planos Oficiales enunciados en el Art 1.1.01. de la presente OL.
 NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 7
@@ -1097,11 +1113,11 @@ Esta Zona Especial, así definida y graficada en los planos PRCP 2007 L 2/4, L 3
 a) Agrupamiento: Las edificaciones serán aisladas y deberán cumplir con las normas sobre rasante y distanciamiento establecidas en la OGUC. No obstante lo anterior, se aceptarán edificaciones continuas de hasta 10,00 m de altura en el 100% de los deslindes.
 b) Capacidad máxima de edificación: La capacidad máxima de edificación quedará regulada por la estricta aplicación de las normas sobre agrupamiento de los edificios, distanciamientos, rasantes, superficie mínima de patios, establecidas por el presente artículo y por la OGUC, en aquellos aspectos que este, no contempla.
 c) Rasante y Distanciamientos: Se aplicarán las normas contenidas en la OGUC. No obstante, con el propósito de resguardar las actuales condiciones de privacidad y asoleamiento de los edificios existentes dentro del área regulada por este Seccional, las nuevas edificaciones que se construyan dentro de los terrenos colindantes a estos, deberán quedar inscritos bajo rasante de 60º, levantada en el eje del deslinde común sobre el terreno natural, sin perjuicio de los adosamientos permitidos según normas de la OGUC.
-De existir entre los propietarios vecinos una expresa y mutua autorización, se podrá aplicar a ambos terrenos, las disposiciones sobre agrupamiento contenidas en el presente artículo.
+De existir entre los propietarios vecinos una expresa y mutua autorización, se podrá aplicar a ambos terrenos, las disposiciones sobre agrupamiento contenid as en el presente artículo.
 De no lograrse dicho acuerdo, las nuevas construcciones por ampliación, remodelación o renovación de los edificios existentes, deberán a su vez, quedar inscritas dentro de rasantes a 60º, trazadas en el deslinde común a nivel de terreno natural.
 d) Otras disposiciones: En todos los demás aspectos, se aplicarán las normas de edificación vigentes, contenidas en la citada OGUC.
 TITULO 5.
-AREAS, ZONAS E INMUEBLES PROTEGIDOS
+AREAS, ZON AS E INMUEBLES PROTEGIDOS
 CAPÍTULO 5.1.
 DISPOSICIONES GENERALES
 ART. 5.1.01. Áreas, zonas e inmuebles protegidos.
@@ -1115,26 +1131,26 @@ CAPÍTULO 5.2.
 ÁREAS DE PROTECCIÓN DE RECURSOS DE VALOR PATRIMONIAL CULTURAL
 ART. 5.2.01. Enumeración de áreas de protección de recursos de valor patrimonial cultural.
 Las áreas de protección de recursos de valor patrimonial cultural son:
-. las zonas típicas (ZT), declaradas por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educación,
+. las zonas típicas (ZT), declaradas por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educac ión,
 . los monumentos históricos (MH), declarados por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educación,
 . las zonas de conservación histórica (ZCH), declaradas por el Plan Regulador Comunal de Providencia, y
 . los inmuebles de conservación histórica (ICH), declarados por el Plan Regulador Comunal de Providencia.
 Estas áreas de protección de recursos de valor patrimonial cultural aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos"."
 ART. 5.2.02. Zonas típicas (ZT).
-Las zonas típicas declaradas en la comuna de Providencia se enu meran en el cuadro 20 y aparecen representadas en el plano "L4/4 Áreas, zonas e inmuebles protegidos".
+Las zonas típicas declaradas en la comuna de Providencia se enumeran en el cuadro 20 y aparecen representadas en el plano "L4/4 Áreas, zonas e inmuebles protegidos".
 Respecto de la localización de las ZT, en caso de discordancia entre el plano mencionado y el cuadro 20, la información contenida en el plano es la que prima.
 .
 ART. 5.2.03. Monumentos históricos (MH).
-Los monumentos históricos declarados en la comuna de Providencia se enumeran en el cuadro 21 a continuación, y aparecen representados en el pl ano L4/4 "Áreas, zonas e inmuebles protegidos".
+Los monumentos históricos declarados en la comuna de Providencia se enumeran en el cuadro 21 a continuación, y aparecen representados en el plano L4/4 "Áreas, zonas e inmuebles protegidos".
 Respecto de la localización de los MH, en caso de discordancia entre el plano mencionado y el cuadro 21, la información contenida en el plano es la que prima.
 .
 ART. 5.2.04. Zonas de conservación histórica (ZCH)
-Las zonas de conservación histórica declaradas en la comuna de Providencia se enumeran en el cuadro 22 y aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles pr otegidos".
+Las zonas de conservación histórica declaradas en la comuna de Providencia se enumeran en el cuadro 22 y aparecen representadas en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
 Respecto de la localización de los ZCH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 ART. 5.2.05. Inmuebles de conservación histórica (ICH).
 Los inmuebles de conservación histórica declarados en la comuna de Providencia se enumeran en el cuadro 23 y aparecen representados en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los ICH, en cas o de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
+Respecto de la localización de los ICH, en caso de discorda ncia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 * Ver Art. 4.3.02 de esta OL.
 CAPITULO 5.3. Derogado
@@ -1142,9 +1158,9 @@ ART. 5.3.01. Derogado
 ART. 5.3.02. Derogado
 ART. 5.3.03. Derogado
 CAPÍTULO 5.4.
-NORMAS DE EXCEPCIÓN PARA LAS ÁREAS DE PROTECCIÓN DE RECURSOS DE VALOR PATRIMONIAL CULTURAL
+NORMAS DE EXCEPCIÓN PARA LAS ÁREAS DE PROTECCIÓN DE RE CURSOS DE VALOR PATRIMONIAL CULTURAL
 ART. 5.4.01. Normas generales y de excepción aplicables a las áreas de protección de recursos de valor patrimonial cultural.
-Toda intervención en un área de protección de recursos de valor patrimonial cultural deberá cumplir con las normas de las zonas de edificación patrimonial, descritas en el artículo 4.3.02, y asignadas a cada una de estas áreas en los cuadros 20, 21, 22 y 23, así como las zonas de uso de suelo respectivas.
+Toda intervención en un área de protección de recursos de valor patrimonial cultural deberá cumplir con las normas de las zonas de edificación patrimonial, descritas en el artículo 4.3.02, y asignadas a cada u na de e stas áreas en los cuadros 20, 21, 22 y 23, así como las zonas de uso de suelo respectivas.
 A estas disposiciones se suman las normas de excepción de los artículos 4.1.07 y 6.1.09 de esta OL.
 ART. 5.4.02. Restricciones a la instalación de publicidad y propaganda en las áreas de protección de recursos de valor patrimonial cultural.
 Toda publicidad o propaganda que se proponga instalar en áreas de protección de recursos de valor patrimonial cultura deberá cumplir con la ordenanza sobre publicidad y propaganda en la comuna de Providencia.
@@ -1175,6 +1191,26 @@ Artículo 5.6.04. Normas de uso de suelo ZEMoI y ZIM
 Las actividades específicas permitidas o prohibidas para las ZEMoI y ZIM se consignan en el cuadro a continuación:
 .
 .
+Art. 5.6.05. Incentivos normativos ZEMoI de Salud.
+En aquellas Zonas de Equipamiento Metropolitano o Intercomunal con equipamiento de Salud, se podrán aplicar los siguientes incentivos normativos:
+a) Para la ZEMoI N° 2 Hospital del Salvador e Instituto Nacional del Tórax se permitirá el aumento de las normas base señaladas en el artículo 5.6.03 bajo los siguientes incentivos normativos:
+i) Incentivo a la generación de espacios privados de uso público al interior del predio.
+En aquellos nuevos proyectos que se desarrollen al interior del predio ZEMoI N° 2, se podrá superar la altura máxima permitida, hasta una altura máxima de 8 pisos (equivalente a 28 m), a condición que se habilite un área libre con las siguientes características:
+- Por cada área libre proyectada con una superficie equivalente a un 2% del predio, se podrá incrementar la altura máxima permitida en 5,25 m.
+- El área libre deberá estar ubicada a nivel de terreno natural.
+- Al menos un 75% del área libre no podrá tener construcciones subterráneas, y deberá contemplar áreas verdes, con especies de bajo requerimiento hídrico y adaptadas al cambio climático.
+- Esta área deberá ser accesible y estar abierta a todo tipo de público en horario diurno.
+ii) Incentivo a la sustentabilidad urbana: conservación y protección del patrimonio.
+Aquellos nuevos proyectos que se desarrollen al interior del predio ZEMoI N° 2 podrán aumentar su coeficiente de ocupación de suelo hasta un máximo de 0,5 a condición que se conserven edificaciones de valor patrimonial existentes en el predio, que no estén explícitamente protegidas por el PRCP y/o por el CMN.
+- Por cada 1 m² de edificación patrimonial que se conserve, se premiará con 2 m² adicionales de ocupación de suelo.
+b) Para la ZEMoI N° 4 Hospital Luis Calvo Mackenna se permitirá el aumento de las normas base señaladas en el artículo 5.6.03 bajo los siguientes incentivos normativos:
+i) Incentivo a la generación de espacios privados de uso público al interior del predio.
+En aquellos nuevos proyectos que se desarrollen al interior del predio ZEMoI N° 4, se podrá superar la altura máxima permitida, hasta una altura máxima de 8 pisos (equivalente a 28 m), y se podrá aumentar el coeficiente de constructibilidad hasta un máximo de 2,5 a condición que se habilite un área libre bajo las siguientes condiciones:
+- Por cada área libre proyectada con una superficie equivalente a un 2,5% del predio, se podrá incrementar la altura máxima permitida en 5,25 m.
+- El área libre deberá estar ubicada a nivel de terreno natural.
+- Al menos un 50% del área libre deberá contemplar áreas verdes, con especies de bajo requerimiento hídrico y adaptadas al cambio climático.
+ii) Incentivo a la sustentabilidad urbana: gestión de estacionamientos.
+Aquellos nuevos proyectos que se desarrollen al interior del predio ZEMoI N° 4 podrán aumentar su coeficiente de ocupación de suelo hasta un máximo de 0,5 a condición que no se construyan estacionamientos de superficie en el primer piso, con excepción de aquellos destinados a servicios de urgencia, abastecimiento y operación del establecimiento y/o a personas con discapacidad."
 CAPITULO 5.7.
 AREAS VERDES PUBLICAS Y PRIVADAS PROTEGIDAS.
 ART. 5.7.01. De las Areas Verdes Públicas y Privadas
@@ -1187,7 +1223,7 @@ c) Plazas (Pz) Declaradas por el presente PRCP, según sus distintas categorías
 ART 5.7.02. Derogado
 TITULO 6.
 DE LAS NORMAS DE USOS DE SUELO
-CA PITULO 6.1.
+CAPITULO 6.1.
 DE LAS NORMAS GENERALES DE USOS DE SUELO.
 Art. 6.1.01. Tipos de uso de suelo
 Para efectos de esta Ordenanza Local, los usos de suelo se clasifican en seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde.
@@ -1212,13 +1248,14 @@ Art. 6.1.09. Usos de suelo en zonas e inmuebles protegidos
 Además de las actividades permitidas en la zona de uso de suelo donde se encuentren, los monumentos históricos, los inmuebles que pertenezcan a una zona típica, los inmuebles de conservación histórica y los inmuebles que pertenezcan a una zona de conservación histórica podrán, previo cambio de destino, destinarse a:
 - residencia: anexos de hoteles, hoteles y hosterías; hoteles de turismo;
 - equipamientos de las siguientes clases:
-- servicios, centros de pago, salones de belleza, lavasecos, tintorerías, servicios artesanales; oficinas, agencias, agencias de viñas o de industrias de licores establecidas fuera de la comuna; centros de llamados o de internet; notarías, correos; instituciones de salud previsional, instituciones financieras, cajas de compensación, administradoras de fondos de pensiones, compañías de seguros, bancos; productoras artísticas, audiovisuales y publicitarias;
+- servicios, centros de pago, salones de belleza, lavasecos, tintorerías, servicios artesanales; oficinas, agencias, agencias de viñas o de industrias de licores establecidas fuera de la comuna; centros de llamados o de internet; notarías, correos; instituciones de salud previsional, instituciones financieras, cajas de compensación, administradoras de fondos de pensiones, compañía s de seguros, bancos; productoras artísticas, audiovisuales y publicitarias;
 - científico, edificaciones destinadas principalmente a la investigación y divulgación científica, al desarrollo y transferencia tecnológica e innovación técnica;
 - educación, establecimientos de educación básica, media, diferencial o especial; institutos de idiomas, academias e institutos profesionales en carreras u oficios artísticos, educación de adultos;
 - salud, terapias alternativas o complementarias;
-- culto y cultura, capillas, oratorios, iglesias, sinagogas, mezquitas, templos, parroquias; bibliotecas, galerías de arte, museos; auditorios, centros culturales, centros de convenciones; radioemisoras, prensa escrita; cines y teatros.
+- culto y cultura, capillas, oratorios, iglesias, sinagogas, mezquitas, templos, parroquias; bibliotecas, galerías de arte, museos; auditorios, centros culturales, centros de convenciones; radioemisoras, pr ensa escrita; cines y teatros.
 - comercial de los siguientes tipos: bazar, paquetería, librería, boutique; salones de té y cafeterías; restaurantes diurnos y nocturnos; tiendas de vestuario y calzado.
 Las actividades productivas y la infraestructura quedan expresamente prohibidas
+Este artículo no será aplicable en aquellas zonas o inmuebles protegidos que tengan asignada una zona de uso de suelo patrimonial (ZUSP).
 ART. 6.1.10. DEROGADO
 ART. 6.1.11. DEROGADO
 ART. 6.1.12. DEROGADO
@@ -1226,36 +1263,37 @@ CAPITULO 6.2.
 NORMAS DE LAS DISTINTAS ZONAS DE USO DEL SUELO
 Art. 6.2.01. Delimitación de las zonas de uso de suelo
 Los límites territoriales de las diversas zonas de uso de suelo incluyen los predios graficados en los planos con el color correspondiente; aquellas que se grafican enfrentando vías se extenderán hasta una profundidad máxima de 50 metros o hasta la mitad de la distancia entre la vía que genera la norma y la vía posterior que delimita la respectiva manzana, primando la medida más restrictiva. Ello también valdrá cuando se fusionen predios.
-Las diferentes zonas de uso de suelo se grafican en el plano L 3/4 "Espacio privado: zonas de usos de suelo.
+Las diferentes zonas de uso de suelo se grafican en el plano L 3/4 "Espaci o privado: zonas de usos de suelo.
 Los límites de las Zonas de Uso se grafican en plano PRCP 2007 - L3/4 "Espacio Privado: Zonas de Uso de Suelo".
 Art. 6.2.02. Zonas de uso de suelo
 Las zonas de uso de suelo que se asigna a los predios del territorio comunal son los señalados en el cuadro 28 a continuación.
 .
-ART. 6.2.03. DEROGADO.
+ART. 6.2.03. Zonas de uso de suelo en áreas de protección de recursos de valor patrimonial.
+Los proyectos de edificación nueva o refacción de la edificación existente que se proyecten en las áreas de protección de recursos de valor patrimonial cultural se regirán por las normas de las zonas de uso de suelo patrimonial (ZUSP) descritas en el cuadro a continuación.
 ART. 6.2.04. DEROGADO.
 ART. 6.2.05. DEROGADO.
 Art. 6.2.06. Establecimientos industriales y de bodegaje
-Los establecimientos industriales, que solo podrán ser inofensivos o molestos, se permitirán únicamente en la zona de uso de suelo UpAP e Ir.
+Los establecimientos industriales, q ue solo podrán ser inofensivos o molestos, se permitirán únicamente en la zona de uso de suelo UpAP e Ir.
 Los establecimientos de bodegaje quedan expresamente prohibidos en todo el territorio comunal.
 ART. 6.2.07. DEROGADO.
 ART. 6.2.08. DEROGADO.
 ART. 6.2.09. DEROGADO.
 ART. 6.2.10. DEROGADO.
-ART. 6.2.11. DEROGADO.
+ART. 6.2.11. DE ROGADO.
 Art. 6.2.12. Zona de uso residencial, UR
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo residencial (UR) se consignan en el cuadro 32 a continua ción:
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo residencial (UR) se consignan en el cuadro 32 a continuación:
 .
 Nota: En el cuadro 32 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
 ART. 6.2.13. DEROGADO.
-Art. 6.2.14. Zona de uso preferentemente residencial y equipamiento restringido, UpR y Er
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continu ación.
+Art. 6.2.14. Zona de uso preferente mente residencial y equipamiento restringido, UpR y Er
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continuación.
 .
 Nota: En el cuadro 34 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
-Art. 6.2.15. Zona de uso preferentemente residencial y de equipamiento, UpR y E
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento (UpR y E) se consignan en el cuadro 35 a continua ción.
+Art. 6.2.15. Zona de uso preferentemente residencial y de eq uipamiento, UpR y E
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento (UpR y E) se consignan en el cuadro 35 a continuación.
 .
 Nota: En el cuadro 35 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
-UpR y E-CC - Subzona de uso preferentemente residencial y de equipamiento culto y cultura Las actividades específicas permitidas o prohibidas en la subzona de uso preferentemente residencial y de equipamiento culto y cultura (UpR y E-CC) se consignan en el cuadro 35 bis a continuación .
+UpR y E-CC - Subzona de uso preferentemente residencial y de equipamiento culto y cultura Las actividades específicas permitidas o prohibidas en la subzona de uso preferentemente residencial y de equipamiento culto y cultura (UpR y E-CC) se consignan en el cuadro 35 bis a continuación.
 .
 Art. 6.2.16. Zona de uso preferentemente residencial y equipamiento de comercio restringido, UpR y ECr
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento comercial restringido (UpR y ECr) se consignan en el cuadro 36 a continuación.
@@ -1277,6 +1315,14 @@ ART. 6.2.20. Usos en Zona Especial Ex - CCU.
 El siguiente artículo define los usos permitidos y excluidos, en el terreno de la Ex - CCU, no siendo aplicables en al resto del territorio comunal. Esta Zona Especial, así definida y graficada en los planos PRCP 2007 L 2/4, 3/4 y 4/4, contempla:
 a) Usos Permitidos: Residencial, Comercio y Oficinas, Equipamiento Turístico, Recreacional y Deportivo, Industria Inofensiva y Areas Verdes.
 b) Usos Excluidos: Industria Molesta; black-kitchen, dark-kitchen, cocinas fantasmas, cocinas negras, restaurantes virtuales y similares; apart-hoteles.
+ART. 6.2.21. Zona de uso de suelo patrimonial residencial.
+Las actividades específicas permitidas o prohibidas en la zona de suelo patrimonial residencial se consignan en el cuadro a continuación.
+ART. 6.2.22. Zona de uso de suelo patrimonial residencial y de servicios.
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo patrimonial residencial y de servicios se consignan en el cuadro a continuación.
+ART. 6.2.23. Zona de uso de suelo patrimonial cultural mixta.
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo patrimonial cultural mixta se consignan en el cuadro a continuación.
+ART. 6.2.24. Zona de uso de suelo patrimonial comercial mixta.
+Las actividades específicas permitidas o prohibidas en la zona de uso de suelo patrimonial comercial mixta se consignan en el cuadro a continuación.
 CAPITULO 6.3.
 NORMAS ESPECIALES PARA ACTIVIDADES PRODUCTIVAS
 O DE SERVICIOS.
