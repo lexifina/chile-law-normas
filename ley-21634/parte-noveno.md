@@ -1,0 +1,1 @@
+Artículo noveno.- Todas las referencias hechas a la Unidad Administradora de los Tribunales Tributarios y Aduaneros, en ésta u otras leyes, se entenderá realizada a la Unidad Administradora de los Tribunales Tributarios y Aduaneros, y del Tribunal de Contratación Pública.
