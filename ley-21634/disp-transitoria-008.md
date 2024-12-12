@@ -1,0 +1,1 @@
+Artículo octavo transitorio.- Lo dispuesto en el artículo 57 de la ley N° 19.886 , contenido en el número 50 del artículo primero, no aplicará respecto de los Convenios Marco cuyas bases de licitación hayan sido publicadas en el Sistema de Información y Gestión de Compras y Contrataciones del Estado con anterioridad a la entrada en vigencia de la presente ley.
