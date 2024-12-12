@@ -1,0 +1,19 @@
+Tribunal Constitucional
+Proyecto de ley que moderniza la ley N° 19.886 y otras leyes, para mejorar la calidad del gasto público, aumentar los estándares de probidad y transparencia e introducir principios de economía circular en las compras del Estado, correspondiente al boletín N° 14.137-05
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados, envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el c ontrol de constitucionalidad respecto de los números 1; 31; 32; 33; 36; 39 (en lo que respecta al inciso segundo del artículo 25 ter que propone); 41 (en lo que importa a los artículos 26 quinquies, 26 sexies y 26 septies); todos ellos del artículo primero permanente; el artículo tercero permanente y el artículo séptimo transitorio del Proyecto de Ley por sentencia de 15 de noviembre de 2023, en l os autos Rol N° 14.707-23-CPR.
+Se declara:
+1° Que los artículos siguientes del proyecto de ley que moderniza la ley N° 19.886 y otras leyes, para mejorar la calidad del gasto público, aumentar los estándares de probidad y transparencia e introducir princip ios de economía circular en las compras del Estado, correspondient e al Boletín N° 14.137-05, son conformes con la Constitución Política:
+a) Artículo primero N° 1 incisos primero; segundo en la oración: "Respecto de las empresas públicas creadas por ley, la Contraloría General de la República y el Banco Central, les será aplicable en los términos señalados en los incisos siguientes"; quinto y sexto.
+b) Artículo primero N° 31.
+c) Artículo primero N° 32 en lo que respecta a los artículos incorporados 22 bis, 22 ter, incisos primero y segundo, 22 quáter, 22 sexies, incisos primero a tercero, 22 septies incisos primero, segundo, tercero; y 22 octies.
+d) Artículo primero N° 33, incisos primero, segundo y tercero del artículo 23.
+e) Artículo primero N° 36, inciso primero del artículo 24.
+f) Artículo primero N° 39, en lo que respecta al incorporado artículo 25 ter, inciso segundo.
+g) Artículo primero N° 41 en lo que respecta a los incorporados artículos 26 quinquies inciso primero; 26 sexies, inciso segundo en la expresión "En contra de dichas resoluciones también procederá la apelación, la que sólo podrá interponerse en el carácter de subsidiaria de la reposición pedida y para el caso de que ésta no sea acogida. La apelación se concederá sólo en el efecto devolutivo"; y 26 septies, inciso primero, en la oración "Cuando por sentencia firme y ejecutoriada se hubiere dado lugar a alguna de las acciones de impugnación o de nulidad señaladas en los numerales 1, 2 y 4 del artículo 24, la parte interesada podrá interponer ante el tribunal ordinario de justicia competente en su domicilio o en el domicilio del Tribunal de Contratación Pública, demanda de indemnización de perjuicios".
+h) Artículo tercero.
+i) Artículo primero N°s 11, en lo que respecta al artículo 8 bis, inciso final, y 17 en la oración "Dichos funcionarios y funcionarias deberán realizar una declaración de patrimonio e intereses, en la forma dispuesta en la ley N° 20.880, sobre probidad en la función pública y prevención de los conflictos de intereses, y actualizarla conforme a lo dispuesto en dicha ley" del incorporado artículo 12 bis, inciso segundo".
+j) Artículo primero N° 39, respecto del artículo agregado 25 bis, inciso octavo en la expresión "será conocida por la Corte de Apelaciones de Santiago".
+k) Artículo primero N° 43 e) que incorpora una letra J, en lo que respecta a su inciso final.
+l) Artículo primero N° 46.
+2° Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley, por no versar sobre materias que inciden en Ley Orgánica Constitucional.
+Santiago, 17 de noviembre de 2023.- María Angélica Meza Barriga, Secretaria.
