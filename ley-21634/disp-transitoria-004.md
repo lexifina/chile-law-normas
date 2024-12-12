@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- Los contratos administrativos y procedimientos de contratación cuyas bases o términos de referencia hayan sido aprobadas antes de la entrada en vigencia de la presente ley, se regularán por la normativa vigente a la fecha de dicha aprobación.
