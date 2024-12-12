@@ -5,20 +5,20 @@ Tercero: Delégase en el Jefe de la División Concesiones, la facultad de suscri
 4. Oficios que asignan numeración a servicios públicos de telecomunicaciones y a prestadores de servicios complementarios.
 5. Oficios que notifiquen los reparos efectuados a las solicitudes de otorgamiento o modificación de concesión de radiodifusión sonora y de permisos de servicios limitados de telecomunicaciones. Asimismo, oficios que notifiquen los informes a que se refiere el inciso cuarto, del artículo 13 A de la ley Nº 18.168.
 6. Oficios de solicitud de informes referidos en el artículo 17 de la ley Nº 18.168, respecto de las solicitudes de servicios públicos, intermedios, de radiodifusión sonora y limitados de telecomunicaciones.
-7. Oficios dirigidos a los adjudicatarios de las licitaciones que se realicen en el marco de los concursos públicos de radiodifusión sonora a que se refiere el artículo 13 y 13 A de la ley Nº 18.168, informándoles del plazo dentro del cual deberá efectuar el pago de la referida licitación, de conformidad con lo dispuesto en las bases del concurso respectivo.
+7. Eliminado.
 8. Resoluciones u oficios, según corresponda, de autorización de modificación por cambio de equipos de radiocomunicaciones de servicios limitados de telecomunicaciones, incluidos los servicios limitados de televisión, así como los equipos de radiodifusión sonora cuando corresponda.
 9. Oficios dirigidos al Consejo Nacional de Televisión, informando sobre solicitudes de modificación de una concesión de radiodifusión televisiva de libre recepción cuando ella sea de carácter técnico, según el artículo 30º de la ley Nº 18.838.
-10. Oficios dirigidos a la Tesorería General de la República solicitando el envío de formularios de Orden de Ingreso Fiscal (OIF); oficios solicitando a concesionarios o permisionarios la devolución de la Orden de Ingreso Fiscal (OIF) o Formulario Nº 20, relacionadas con el cobro de derechos de uso del espectro radioeléctrico; oficios dirigidos a las Secretarías Regionales Ministeriales que remiten talonarios de Órdenes de Ingreso Fiscal (OIF) o Formulario Nº 20, relacionadas con el cobro de derechos de uso del espectro radioeléctrico; y todo otro oficio dirigido a los titulares de servicios de telecomunicaciones que digan relación con el cobro y pago del uso del espectro radioeléctrico y oficios conductores que remiten resoluciones de exención del cobro y pago de derechos por el uso del espectro radioeléctrico.
+10. Oficios dirigidos a entidades públicas, concesionarios y/o permisionarios de servicios de telecomunicaciones, solicitando o proporcionando información, documentación y/o antecedentes relevantes sobre el uso, cobro y pago de los derechos por el uso del espectro radioeléctrico, así como cualquier otra gestión o trámite relacionado con dichos derechos.
 11. Resoluciones de otorgamiento, rechazo, modificación, renovación, certificación de la extinción y de autorización previa para transferir permisos de servicios limitados de telecomunicaciones, a excepción de los servicios limitados de televisión que ocupen espectro radioeléctrico.
 12. Resoluciones que declaren la exclusión de localidades y/o comunas de los llamados a concurso público de radiodifusión sonora, conforme a lo dispuesto en el artículo 13 de la ley Nº 18.168.
 13. Certificados de vigencia de concesiones y permisos de telecomunicaciones.
 14. Certificados que acrediten el hecho de haber sido presentada una solicitud de otorgamiento o modificación de concesión de un servicio de telecomunicaciones, cuyo proyecto técnico establezca que los sistemas y equipos respectivos se emplazarán en la torre cuyo permiso de instalación se solicita.
 15. Oficios que formulen reparos, observaciones, soliciten antecedentes adicionales, a peticionarios, concesionarios y permisionarios de servicios de telecomunicaciones, salvo en el contexto de procedimientos concursales establecidos en el artículo 13 c) de la Ley General de Telecomunicaciones.
-16. Eliminado.
+16. Oficios de requerimiento de antecedentes e informes dirigidos a concesionarios de servicios públicos e intermedios de telecomunicaciones, concesionarios de radiodifusión sonora y televisiva, y permisionarios de servicios limitados de telecomunicaciones, con el propósito de solicitar o proporcionar información, documentación y/o antecedentes pertinentes sobre el inicio del proceso de caducidad de la concesión o permiso, conforme a la causal establecida en el numeral 4, letra g), del artículo 36 de la ley N° 18.168, Ley General de Telecomunicaciones".
 17. Eliminado.
 18. Eliminado.
 19. Resoluciones de autorización previa de transferencia, arriendo o cesión de concesiones de servicios de radiodifusión.
-20. Eliminado.
+20. Resoluciones que aprueban o modifican bases de concursos para el servicio de radiodifusión sonora
 21. Resoluciones que excluyen solicitudes presentadas en el marco de concursos de radiodifusión sonora.
 22. Resoluciones que rechazan solicitudes de modificación de concesiones de radiodifusión sonora, conforme lo dispuesto en el inciso tercero del artículo 16 de la Ley N° 18.168, General de Telecomunicaciones.
 23. Eliminado.
@@ -35,5 +35,5 @@ Tercero: Delégase en el Jefe de la División Concesiones, la facultad de suscri
 34. Resoluciones que designa Comisión de Sorteo de los Concursos de Radiodifusión Sonora.
 35. Resoluciones que Rechazan las solicitudes de autorizaciones previas de transferencia, arriendo, cesión u otro derecho de concesión de servicio de radiodifusión.
 36. Las resoluciones que modifiquen o dejen sin efecto cualquiera de las resoluciones de los numerales anteriores del presente artículo.
-37. Documentos concernientes al otorgamiento de licencias de radioaficionados, de banda local y radiocomunicación personal.
-38. Oficios de remisión de licencias de radioaficionados a las Secretarías Regionales Ministeriales de Transportes y Telecomunicaciones".
+37. Eliminado.
+38. Eliminado.
