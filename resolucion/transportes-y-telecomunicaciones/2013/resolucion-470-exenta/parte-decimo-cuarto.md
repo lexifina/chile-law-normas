@@ -21,5 +21,3 @@ Décimo cuarto: Delégase en el Jefe del Departamento Gestión de Personas, la f
 20. Resoluciones exentas que autorizan pago por concepto de aguinaldo a personas contratadas a honorarios.
 21. Oficios dirigidos al Banco del Estado relacionados con las cuentas corrientes de la Subsecretaría de Telecomunicaciones, para efectuar trámites que digan relación con la administración de dichas cuentas.
 22. Autorizar los formularios de solicitud de descuentos voluntarios presentados por los funcionarios, cuando sea procedente.
-23. Resoluciones que autorizan descuento y/o reintegro por reducción o rechazo de licencias médicas de funcionarios de la Subsecretaría y servidores a honorarios, y las que modifiquen o dejen sin efecto.
-24. Resoluciones que autoriza a efectuar labores de docencia a funcionario, y las que modifiquen o dejen sin efecto.
