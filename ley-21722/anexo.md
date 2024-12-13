@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de Ley de Presupuestos para el Sector Público correspondiente al año 2025, contenido en el Boletín N° 17.142-05
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputadas y Diputados, envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control preventivo de constitucionalidad respecto del inciso séptimo de la Glosa 01, común a la Partida 31, y del inciso final de la Glosa 09, común al Capítulo 01, Gobiernos Regionales, de la Partida 31; y por sentencia de 12 de diciembre de 2024, en los autos Rol Nº 15.982-24-CPR.
+Se declara:
+Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, respecto del inciso séptimo de la glosa 01, común a la partida 31, y del inciso final de la glosa 09, común al Capítulo 01, Gobiernos Regionales, de la partida 31, contenidos en el Proyecto de Ley de Presupuestos para el Sector Público correspondiente al año 2025, boletín N° 17.142-05, aprobado por el Congreso Nacional, por no regular materias reservadas a la Ley Orgánica Constitucional.
+Santiago, 13 de diciembre de 2024.- María Angélica Meza, Tribunal Constitucional.
