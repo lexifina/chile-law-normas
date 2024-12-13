@@ -1,2 +1,0 @@
-Artículo 6º bis.- Deber de abstención:
-Las autoridades y funcionarios, así como los contratados a honorarios en los casos en que excepcionalmente participen en procedimientos de contratación, de los organismos regidos por la ley Nº 19.886 y el presente Reglamento, deberán abstenerse de participar en los procedimientos de contratación regulados por dichos cuerpos normativos, cuando exista cualquier circunstancia que les reste imparcialidad, en los términos del artículo 62, Nº 6, de la Ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado.
