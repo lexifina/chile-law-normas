@@ -1,0 +1,1 @@
+Artículo séptimo.- Las instituciones y organismos señalados en el artículo 54 deberán dictar las políticas, normas e instrucciones a las que se refiere su inciso segundo, dentro de los dieciocho meses siguientes a la publicación de la presente ley en el Diario Oficial.
