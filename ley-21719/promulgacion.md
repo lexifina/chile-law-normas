@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 25 de noviembre de 2024.- GABRIEL BORIC FONT, Presidente de la República.- Álvaro Elizalde Soto, Ministro Secretario General de la Presidencia.- Mario Marcel Cullell, Ministro de Hacienda.- Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Macarena Lobos Palacio, Subsecretaria General de la Presidencia.
