@@ -1,2 +1,0 @@
-Artículo 12 bis: Delimitación de funciones:
-Las entidades procurarán promover medidas tendientes a delimitar las funciones y ámbitos de competencia de los distintos funcionarios que participan en las múltiples etapas de los procesos de compra, en cuanto a que la estimación del gasto; la elaboración de los requerimientos técnicos y administrativos de la compra; la evaluación y la adjudicación; y la administración del contrato y la gestión de los pagos, sean conducidos por funcionarios o equipos de trabajo distintos.

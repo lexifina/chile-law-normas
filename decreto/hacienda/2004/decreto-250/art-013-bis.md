@@ -1,3 +1,0 @@
-Artículo 13 bis.- Consultas al Mercado:
-Las entidades licitantes podrán efectuar, antes de la elaboración de las bases de licitación, procesos formales de consultas o reuniones con proveedores, mediante llamados públicos y abiertos, convocados a través del Sistema de Información, con el objeto de obtener información acerca de los precios, características de los bienes o servicios requeridos, tiempos de preparación de las ofertas, o cualquier otra que requieran para la confección de las bases.
-Con el objeto de aumentar la difusión a los llamados, las entidades podrán publicarlos por medio de uno o más avisos en diarios o medios de circulación internacional, nacional o regional, según sea el caso.
