@@ -1,1 +1,0 @@
-Artículo 39º: Es obligación de cada titular contar con el permiso o patente de feria, otorgado por la Dirección de Finanzas del Municipio, en el que exprese claramente las ferias y días que está autorizado para funcionar, el cual deberá ser renovado semestralmente.
