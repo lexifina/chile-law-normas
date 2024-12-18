@@ -1,1 +1,0 @@
-Artículo 50º: El Departamento de Inspección de la Dirección de Operaciones e Inspección del Municipio podrá efectuar, con el sólo mérito del Acta levantada, el comiso de las mercaderías, cuando exista inminente riesgo para la salud del público consumidor. Además del comiso de balanzas cuando éstas estén afectando al consumidor.

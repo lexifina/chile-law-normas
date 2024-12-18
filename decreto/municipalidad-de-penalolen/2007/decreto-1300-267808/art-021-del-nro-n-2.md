@@ -1,3 +1,0 @@
-Artículo 21º: El horario de funcionamiento de la feria de martes a viernes se iniciará a las 7:00 horas con la instalación de los puestos, los que deben estar completamente instalados a las 9:00 horas, para terminar todas las ventas y tener levantadas todas las instalaciones a las 16:00 horas.
-Los días sábados, domingos y festivos el horario de funcionamiento se iniciará a las 7:00 horas con la instalación de los puestos, los que deben estar completamente instalados a las 9:00 horas, para terminar todas las ventas y tener levantadas todas las instalaciones a las 17:00 horas.
-El desarme de puestos sólo podrá hacerse dentro de la última hora de funcionamiento de la feria.
