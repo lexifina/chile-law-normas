@@ -1,1 +1,0 @@
-Artículo 1º: Se entenderá por ferias libres, persas y otras ferias, el comercio que se ejerce en la vía pública o recintos públicos en días, horas y lugares que autorice la Ilustre Municipalidad de Peñalolén entre productores o intermediarios y consumidores.

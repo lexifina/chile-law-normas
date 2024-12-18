@@ -1,1 +1,0 @@
-Artículo 16º: Estas ferias deberán ubicarse en lugares alejados de cualquier foco de insalubridad ambiental. La ubicación exacta será determinada por la Municipalidad mediante Decreto Alcaldicio. Dichos lugares son temporales y su traslado podrá ser decretado por razones de interés público.

@@ -1,1 +1,0 @@
-Artículo 33º: Los pescados y mariscos deberán exhibirse en bandejas metálicas, perforadas e inoxidables y plásticas y mantenerse en hielo picado, mariscos y demás productos. Todas estas mercaderías deberán ser mantenidas en el interior de los carros y por ningún motivo fuera de ellos. Además, la faenación de estos productos deberá hacerse en el interior del carro.
