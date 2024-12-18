@@ -1,1 +1,0 @@
-Artículo 17º: Al inicio y término del lugar de funcionamiento de la feria, deberá colocarse una barrera móvil de contención que indique "Feria Funcionando, no se admite el comercio ilegal o ambulante", la cual será provista por los comerciantes y será instalada por quien tenga a su cargo la administración de los baños.

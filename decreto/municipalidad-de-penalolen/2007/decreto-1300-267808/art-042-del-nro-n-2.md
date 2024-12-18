@@ -1,1 +1,0 @@
-Artículo 42º: Los informes entregados por los delegados de ferias que se refieran al arrendamiento de permiso se considerarán documentos con plena validez para hacer efectiva la anulación del permiso, lo anterior deberá ser investigado por un inspector municipal, quien aportará mayores antecedentes.
