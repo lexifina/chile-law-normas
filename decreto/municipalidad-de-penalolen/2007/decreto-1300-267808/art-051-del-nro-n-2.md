@@ -1,2 +1,0 @@
-Artículo 51º: Cuando las mercaderías requisadas sean perecibles y estuviesen en buen estado, los funcionarios ya individualizados las enviarán directamente a una institución de beneficencia, debiendo dejarse constancia escrita de este acto y poner dicha circunstancia en conocimiento del Juez.
-Si se encontraren las mercaderías requisadas en malas condiciones, deberán ser inutilizadas o destruidas, debiendo certificarse el destino de éstas y debiéndose dar informe de esto al Juez de Policía Local.

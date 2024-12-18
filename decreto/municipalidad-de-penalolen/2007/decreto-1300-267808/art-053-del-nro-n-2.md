@@ -1,1 +1,0 @@
-Artículo 53º: Se entiende por otras ferias el comercio que se ejerce en la vía o recintos públicos, en días, horas y lugares que autorice la Ilustre Municipalidad de Peñalolén entre productores o intermediarios y consumidores. Entre las cuales se encuentran las ferias navideñas, de calzado, artesanales y otras de carácter esporádico.

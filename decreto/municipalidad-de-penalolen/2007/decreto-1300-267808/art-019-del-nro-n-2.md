@@ -1,2 +1,0 @@
-Artículo 19º: Todos los puestos o locales de las ferias libres y ferias persas estarán protegidos con carpas de lona, diferenciándose entre feria libre y persa, de forma que tengan un color distintivo, a elección de los comerciantes, previa aprobación de la Dirección de Operaciones e Inspección, siendo objetivo principal darle a la feria un aspecto ordenado.
-Las carpas de lona deben contar con armazón de metal, de igual altura, desarmable y de fácil transporte.
