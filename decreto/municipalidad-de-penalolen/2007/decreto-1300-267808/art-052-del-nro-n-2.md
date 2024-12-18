@@ -1,2 +1,0 @@
-Artículo 52º: Sin perjuicio de lo anterior, la Municipalidad podrá mediante resolución de la Dirección de Operaciones e Inspección, aplicar las medidas de suspensión temporal del permiso para comerciar en feria.
-Si el conjunto de comerciantes de una feria libre o feria persa infringe normas mínimas de aseo y orden se podrá suspender la totalidad de la feria durante el tiempo que se estime conveniente.

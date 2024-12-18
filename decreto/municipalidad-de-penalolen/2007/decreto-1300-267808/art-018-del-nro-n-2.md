@@ -1,1 +1,0 @@
-Artículo 18º: La Dirección de Operaciones e Inspección del Municipio, una vez aprobado el lugar de funcionamiento de la feria, proveerá de los materiales necesarios a los comerciantes para la demarcación de los puestos. La labor de demarcación de puestos será supervisada por los inspectores, fiscalizando que se cumpla con las medidas estipuladas para cada puesto.
