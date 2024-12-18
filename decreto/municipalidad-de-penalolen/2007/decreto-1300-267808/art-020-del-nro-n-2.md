@@ -1,1 +1,0 @@
-Artículo 20º: Las medidas de cada uno de los puestos será de 3 x 3 metros en feria persa, y 4 x 4 metros en feria libre, espacio que deberá mantenerse demarcado en conformidad al Decreto Alcaldicio que determine el emplazamiento.

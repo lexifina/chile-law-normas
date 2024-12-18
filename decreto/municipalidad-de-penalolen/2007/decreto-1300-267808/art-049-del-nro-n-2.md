@@ -1,1 +1,0 @@
-Artículo 49º: Las ferias libres, ferias persas y otras ferias serán controladas, además de por la fuerza pública, por el Departamento de Inspección de la Dirección de Operaciones e Inspección, cuyas instrucciones deberán ser acatadas por los comerciantes, procediendo a denunciar al Juzgado de Policía Local las infracciones que detecten por parte de los comerciantes.

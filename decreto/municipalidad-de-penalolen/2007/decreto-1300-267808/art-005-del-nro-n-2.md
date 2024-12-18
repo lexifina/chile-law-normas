@@ -1,2 +1,0 @@
-Artículo 5º: El ejercicio del comercio al que se refiere esta Ordenanza estará afecto al pago de la patente correspondiente, en conformidad a lo establecido en el decreto ley Nº 3.063 sobre Rentas Municipales, al permiso municipal por ocupación del Bien Nacional de Uso Público, determinado en la Ordenanza respectiva, y al pago por aseo del lugar de emplazamiento.
-El pago a que alude el inciso anterior se efectuará en la Dirección de Administración y Finanzas de la Municipalidad.
