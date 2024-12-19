@@ -1,2 +1,0 @@
-1. Apruébase el "Reglamento específico de acreditación de terceros para la realización de muestreos en el marco del Programa de Control Oficial de Plum Pox Virus Raza D", el cual se entenderá parte integrante de la presente resolución.
-2. El texto completo de la presente resolución, así como el "Reglamento específico de acreditación de terceros para la realización de muestreos en el marco del Programa de Control Oficial de Plum Pox Virus Raza D", estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.gob.cl).
