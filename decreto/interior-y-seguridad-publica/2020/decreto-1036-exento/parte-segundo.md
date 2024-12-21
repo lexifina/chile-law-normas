@@ -1,1 +1,0 @@
-Artículo segundo: Déjense sin efecto las autorizaciones para circulación en horario inhábil de los vehículos arrendados para su uso en la Región de Aysén, dispuesta por el decreto exento Nº 4.131, de fecha 26 de octubre de 2015, del Ministerio del Interior y Seguridad Pública , por cuanto los contratos de arrendamiento respectivos han sido finiquitados.
