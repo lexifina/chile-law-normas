@@ -1,6 +1,6 @@
 # Ley 20.363: INSTITUYE EL DÍA DEL MINERO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1004876&idVersion=2009-08-10>
-- Date: 2009-08-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de agosto de 2009 (2009-08-10); publicada en el Diario Oficial el 10 de agosto de 2009, promulgada el 6 de julio de 2009)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1004876&idVersion=2024-12-23>
+- Date: 2024-12-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de diciembre de 2024 (2024-12-23))
 - Text layer: html
 - Units: 1
