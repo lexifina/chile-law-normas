@@ -1,5 +1,0 @@
-I.- Agréganse las siguientes letras m) y n) al punto 7, delegación de facultades "en el Jefe del Departamento de Gestión de Personas" de la resolución exenta 1C Nº 6.512, de 17 de diciembre de 2019 :
-"m) Otorgar permisos a los Directores de las Asociaciones de Funcionarios en conformidad a lo dispuesto en el artículo 31 de la ley 19.296, que establece normas sobre Asociaciones de Funcionarios de la Administración del Estado, y
-n) Autorizar los descansos reparatorios a que se refiere el artículo 3 de la ley 21.409, que establece un descanso reparatorio para las trabajadoras y los trabajadores de la salud que indica, en reconocimiento a la labor desempeñada durante la pandemia por covid-19".
-II.- En lo demás, se mantiene sin variación la resolución exenta 1C Nº 6.512, de 17 de diciembre de 2019, publicada en el Diario Oficial de 31 de diciembre de 2019, sobre delegación de facultades en los Directivos del Servicio de Salud Ñuble en materias exentas del trámite de toma de razón y pone término a resoluciones que indica.
-III.- La presente resolución tendrá vigencia a contar de la fecha de su publicación en el Diario Oficial.
