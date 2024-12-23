@@ -1,7 +1,0 @@
-MODIFICA RESOLUCIÓN EXENTA 1C Nº 6.512/2019, QUE DELEGA FACULTADES EN LOS DIRECTIVOS DE LA DIRECCIÓN DEL SERVICIO DE SALUD ÑUBLE EN MATERIAS EXENTAS DEL TRÁMITE DE TOMA DE RAZÓN Y PONE TÉRMINO A RESOLUCIONES QUE INDICA
-Núm. 1C 1.913 exenta.- Chillán, 11 de abril de 2022.
-Vistos:
-El DFL Nº 1/05, texto refundido, coordinado y sistematizado del decreto ley Nº 2.763/79, que crea, entre otros, a los Servicios de Salud; la Ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; el DS Nº 140/04, Reglamento Orgánico de los Servicios de Salud; el decreto supremo Nº 36/2022, de Salud, sobre subrogancia del Director del Servicio de Salud; la resolución Nº 6/2019, de la Contraloría General de la República, sobre exención del trámite de toma de razón; la resolución exenta 1C Nº 6.512/2019, sobre delegación de facultades en los directivos del Servicio de Salud Ñuble en materias exentas del trámite de toma de razón y pone término a resoluciones que indica.
-Considerando:
-La necesidad y conveniencia de ampliar las facultades delegadas en el (la) Jefe(a) del Departamento de Gestión de Personas de la Subdirección de Gestión y Desarrollo de Personas del Servicio de Salud Ñuble en materias exentas del trámite de toma de razón que se señalan, dicto la siguiente
-Resolución:
