@@ -1,1 +1,0 @@
-Artículo transitorio: La elección del primer Consejo deberá realizarse dentro del primer semestre del año 2021, procediendo a su instalación en un plazo máximo de 15 días corridos desde la publicación de los resultados de la elección. La sesión de instalación será presencial si las condiciones sanitarias del país lo permitan o, en su defecto, por medios remotos.
