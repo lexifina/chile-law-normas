@@ -45,28 +45,30 @@ Pucciniastrum vaccinii
 * El material se encuentra
 libre de los
 siguientes artrópodos:
-Acrobasis vaccinü
+1. Acrobasis vaccinii
 (Lep. Pyralidae)
-Argyrotaenia citrana
+2. Argyrotaenia citrana
 (Lep. Tortricidae)
-Brevipalpus lilium
-(Ac. Tenuipalpidade)
-Choristoneura rosaceae
+3. Brevipalpus lilium
+(Ac. Tenuipalpidae)
+4. Choristoneura rosaceae
 (Lep. Tortricidae)
-Conotrachelus nenúfar
+5. Conotrachelus nenufar
 (Col. Curculionidae)
-Dasineura oxicoccana
+6. Dasineura oxicoccana
 (Dip. Cecidonidae)
-Grapholita (Cydia)
-packardi (Lep. Tortricidae)
-Operophtera brumata
+7. Epiphyas postvittana
 (Lep. Tortricidae)
-Scaphytopius magdalensis
+8. Grapholita (=Cydia)
+packardi (Lep. Tortricidae)
+9. Operophtera brumata
+(Lep. Tortricidae)
+10. Scaphytopius magdalensis
 (Hem. Cicadellidae)
-Synanthedon scitula
+11. Synanthedon scitula
 (Lep. Sessidae)
 * El material se encuentra
-librede Acalitus vaccini
+libre de Acalitus vaccini
 (Ac. Eriophyidae), de
 acuerdo con el
 resultado de análisis
@@ -227,36 +229,38 @@ viroid, indicando la
 técnica analítica
 utilizada en el
 diagnóstico de la plaga.
-* El material se encuentra libre de los
-siguientes artrópodos:
-Aonidiella orientalis
+* El material se encuentra libre
+de los siguientes artrópodos:
+1. Aonidiella orientalis
 (Hem. Diaspididae)
-Aleurocanthus woglumi
+2. Aleurocanthus woglumi
 (Hem. Aleyrodidae)
-Aleurodicus spp.
+3. Aleurodicus spp.
 (Hem. Aleyrodidae)
-Aspidiotus destructor
+4. Aspidiotus destructor
 (Hem. Diaspididae)
-Ceroplastes floridensis
+5. Ceroplastes floridensis
 (Hem. Coccidae)
-Homalodisca coagulata
+6. Epiphyas postvittana
+(Lep. Tortricidae)
+7. Homalodisca coagulata
 (Hem. Cicadellidae)
-Marmara gulosa
+8. Marmara gulosa
 (Lep. Gracillariae)
-Nipacoccus nipae
+9. Nipacoccus nipae
 (Hem. Pseudoccidae)
-Oligonychus persea
-(Ac.Tetranychidae)
-Parabemisia myricae
+10. Oligonychus persea
+(Ac. Tetranychidae)
+11. Parabemisia myricae
 (Hem. Aleyrodidae)
-Paraleyrodes persea
+12. Paraleyrodes persea
 (Hem. Aleyrodidae)
-Scirtothrips persea
+13. Scirtothrips persea
 (Thy. Thripidae)
-Selenothrips rubrocinctus
+14. Selenothrips rubrocintus
 (Thy. Thripidae)
-Tetranychus neocaledonicus
-(Ac.Tetranychidae)
+15. Tetranychus neocaledonicus
+(Ac. Tetranychidae)
 * Adicionalmente en envíos
 de material con raíces,
 se debe indicar que se
