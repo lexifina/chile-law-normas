@@ -1,1 +1,1 @@
-Art. 307 A.- Esta tarifa estará sujeta, cuando se solicite, al pago de pilotaje desde el puerto hacia otras zonas situadas dentro de un radio de 50 millas de distancia y cuyo valor será de US$52.86 por cada mil toneladas de registro grueso o fracción.
+Art. 307 A.- Esta tarifa estará sujeta, cuando se solicite, al pago de pilotaje desde el puerto hacia otras zonas situadas dentro de un radio de 50 millas de distancia y cuyo valor será de US$29.69 por cada mil toneladas de registro grueso o fracción.
