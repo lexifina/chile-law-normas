@@ -1,1 +1,0 @@
-Artículo noveno. La Comisión estará integrada por un representante de la Subsecretaría General de la Presidencia, un representante de la Agencia Nacional de Inteligencia, un representante de la Subsecretaría de Hacienda, un representante de la Subsecretaría de Defensa y un representante de la Subsecretaría del Interior, quien presidirá la referida Comisión.
