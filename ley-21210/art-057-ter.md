@@ -1,0 +1,1 @@
+Artículo 57 ter.- Cuando las pretensiones carezcan de mérito jurídico o no existan los antecedentes suficientes para su interposición o tramitación, la Defensoría podrá abstenerse de representar judicialmente a contribuyentes, mediante resolución fundada.
