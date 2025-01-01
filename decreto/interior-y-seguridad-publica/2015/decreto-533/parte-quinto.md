@@ -1,2 +1,0 @@
-Artículo quinto.El Comité contará con una Secretaría Ejecutiva radicada en la Subsecretaría del Interior, que prestará el apoyo técnico y de contenidos para el desarrollo de las reuniones del Comité.
-La Secretaría Ejecutiva será dirigida por un profesional designado por la Subsecretaría del Interior, y le corresponderá, entre otras funciones, coordinar y registrar las sesiones del Comité e implementar los acuerdos que se adopten en su seno.
