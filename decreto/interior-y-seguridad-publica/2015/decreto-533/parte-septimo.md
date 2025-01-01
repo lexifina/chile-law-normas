@@ -1,2 +1,0 @@
-Artículo séptimo. Los integrantes del Comité colaborarán dentro del ámbito de sus respectivas competencias y atribuciones para el cumplimiento de los objetivos previstos en el presente decreto.
-Las autoridades, directivos y funcionarios de los órganos de la Administración del Estado y empresas públicas, deberán prestar al Comité toda la colaboración que éste les solicite en el ámbito de sus competencias.
