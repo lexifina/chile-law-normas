@@ -1,6 +1,6 @@
 # Ley 21.003: EXTIENDE LOS BENEFICIOS DE LA LEY Nº 20.948 A LOS FUNCIONARIOS Y FUNCIONARIAS DE LA JUNTA NACIONAL DE JARDINES INFANTILES, ESTABLECE NORMAS ESPECÍFICAS PARA EL INCENTIVO DE LA LEY Nº 20.213 Y MODIFICA LOS REQUISITOS DE INGRESO Y PROMOCIÓN DE LA FUNCIÓN DE SUPERVISIÓN DE LA PLANTA DE PROFESIONALES DE DICHO SERVICIO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1102113&idVersion=2023-12-23>
-- Date: 2023-12-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de diciembre de 2023 (2023-12-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1102113&idVersion=2025-01-03>
+- Date: 2025-01-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de enero de 2025 (2025-01-03))
 - Text layer: html
 - Units: 4
