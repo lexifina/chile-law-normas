@@ -18,4 +18,9 @@ Párrafo 5° De las destinaciones y comisiones al exterior del personal de Secre
 CAPITULO IV Disposiciones especiales comunes a todos los funcionarios del Ministerio de Relaciones Exteriores
 CAPITULO V De las plantas
 CAPITULO VI Disposiciones Complementarias
+CAPÍTULO VII De las destinaciones al extranjero del personal de la Subsecretaría de Relaciones Económicas Internacionales y de la Dirección General de Promoción de Exportaciones
+Párrafo 1° Del Personal de las Plantas de Directivos, de Profesionales y de Técnicos
+Párrafo 2° Del Personal de la Planta de Administrativos
+Párrafo 3° Del Personal de la Planta de Auxiliares
+Párrafo 4° Disposiciones generales
 ARTICULOS TRANSITORIOS
