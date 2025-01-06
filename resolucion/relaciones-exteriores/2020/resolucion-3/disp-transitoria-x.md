@@ -1,1 +1,0 @@
-Artículo transitorio.- A contar de la fecha de su entrada en vigencia, la presente organización interna dejará sin efecto y sustituirá en todas sus partes a la anterior, sancionada mediante resolución Nº 9, de 30 de marzo de 2015, del Director Ejecutivo de la Agencia.
