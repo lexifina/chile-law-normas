@@ -1,0 +1,1 @@
+Artículo primero.- Lo dispuesto en esta ley entrará en vigencia transcurrido el plazo de cuarenta y cinco días corridos, contado desde la fecha de su publicación en el Diario Oficial, con excepción de lo señalado en los artículos segundo y tercero y quinto, transitorios.
