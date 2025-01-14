@@ -1,4 +1,4 @@
-Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Vaccinium corymbosum, Corylus avellana, Punica granatum, Persea americana; para esquejes enraizados y sin enraizar de Fragaria x ananassa, procedentes Estados Unidos de Norteamérica, a condición de cumplir en lo general con las resoluciones del Servicio Agrícola y Ganadero Nº 3.280 de 1999, que establece requisitos para el ingreso de material vegetal en régimen de Cuarentena de Post-Entrada, y Nº 2.863 de 2001 que la complementa, y en lo particular con lo que se establece en la presente resolución:
+Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Vaccinium corymbosum, Corylus avellana, Punica granatum, Persea americana; procedentes Estados Unidos de Norteamérica, a condición de cumplir en lo general con las resoluciones del Servicio Agrícola y Ganadero Nº 3.280 de 1999, que establece requisitos para el ingreso de material vegetal en régimen de Cuarentena de Post-Entrada, y Nº 2.863 de 2001 que la complementa, y en lo particular con lo que se establece en la presente resolución:
 1. El material, deberá venir amparado por un Certificado Fitosanitario del Departamento de Agricultura de Estados Unidos (USDA/APHIS), en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1 El material procede de un programa de producción bajo Certificación Oficial o de Viveros o Centros Repositorios de Germoplasma, que se encuentren bajo el control del Organismo Fitosanitario oficial del Estado correspondiente.
 1.2 Además, se debe indicar en el Certificado Fitosanitario las siguientes declaraciones adicionales, específicas para cada especie y tipo de material de reproducción que a continuación se señalan:
@@ -68,7 +68,7 @@ packardi (Lep. Tortricidae)
 11. Synanthedon scitula
 (Lep. Sessidae)
 * El material se encuentra
-libre de Acalitus vaccini
+librede Acalitus vaccini
 (Ac. Eriophyidae), de
 acuerdo con el
 resultado de análisis
@@ -124,59 +124,7 @@ diagnóstico de disección
 de yemas bajo microscopio
 binocular de laboratorio.
 * ELIMINADO.
-Frutilla * El material procede
-de plantas madres que
-han sido inspeccionadas
-(Fragaria x durante el último
-ananassa) período de crecimiento
-activo y encontradas libres
-de Xanthomonas fragariae,
-Colletotrichum
-acutatum, Colleto-
-Esquejes trichum fragariae y
-enraizados o Peronospora fragariae.
-sin enraizar
-* El material se encuentra
-libre de los
-siguientes artrópodos:
-Archips spp. (Lep.Tortricidae)
-Cacoecimorpha pronubana
-(Lep.Tortricidae)
-Choristoneura rosaceana
-(Lep.Tortricidae)
-Cnephasia longana
-(Lep.Tortricidae)
-Erythoneura elegantula
-(Hem. Cicadellidae)
-Lygus lineolaris
-(Hem. Lygaeidae)
-Monochroa fragariae
-(Lep. Gelechiidae)
-Otiorhynchus ovatus
-(Col. Curculionidae)
-Philaenus spumarius
-(Hem. Cercopidae)
-Synanthedon bibionipennis
-(Lep. Sessidae)
-Tetranychus mcdanieli
-(Ac.Tetranychidae)
-Tetranychus turkestani
-(Ac.Tetranychidae)
-Tyloderma fragariae
-(Col. Curculionidae)
-* En envíos de esquejes con
-raíz, además se debe
-indicar que se encuentran
-libres de los nemátodos:
-Aphelenchoides besseyi,
-Aphelenchoides
-fragariae, Ditylenchus
-dipsaci raza frutilla,
-Longidorus elongatus,
-y Xiphinema
-diversicaudatum,
-de acuerdo a análisis
-oficial de laboratorio.
+* ELIMINADO
 Granado
 (Punica * El material procede de
 granatum) plantas madres que
