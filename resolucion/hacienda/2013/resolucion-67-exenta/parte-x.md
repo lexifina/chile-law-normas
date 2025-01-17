@@ -1,2 +1,0 @@
-Extracto de resolución Ex. SII Nº 67, del 21 de junio de 2013, que establece la forma en que los contribuyentes deben presentar una solicitud de ajuste correspondiente de precios de transferencia, de acuerdo a lo establecido en el Nº 8 del artículo 41 E de la Ley sobre Impuesto a la Renta .
-El texto íntegro de esta resolución está publicado en el sitio web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de junio de 2013.
