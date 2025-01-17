@@ -1,1 +1,0 @@
-Artículo 22.- AGCI abrirá y mantendrá un registro público de asociaciones en el que se inscribirán todas aquellas que deseen participar en el proceso de selección del o los consejeros que las representarán. En dicho registro deberán constar la integración de su directiva, el número de miembros que la componen, su cobertura territorial y los fines que persigue.
