@@ -1,1 +1,0 @@
-Artículo segundo: Déjese sin efecto las autorizaciones para circulación en horario inhábil de los vehículos arrendados para su uso en la Región de la Araucanía, dispuesta por el decreto exento Nº 1.702, de fecha 13 de junio de 2016, del Ministerio del y Seguridad Pública , por cuanto los contratos de arrendamiento respectivos han sido finiquitados.
