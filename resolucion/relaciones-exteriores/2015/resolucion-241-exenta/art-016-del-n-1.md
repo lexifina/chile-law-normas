@@ -1,1 +1,0 @@
-Artículo 16.- El informe se publicará por medios electrónicos, dentro del plazo de 20 días hábiles, contados desde el cierre de la etapa de consultas. Este plazo podrá prorrogarse por 10 días más por una vez.

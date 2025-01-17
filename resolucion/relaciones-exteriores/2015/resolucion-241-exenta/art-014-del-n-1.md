@@ -1,2 +1,0 @@
-Artículo 14.- AGCI deberá publicar por medios electrónicos, con 15 días de anticipación el anuncio de la instancia, electrónica o de otro tipo, en que se desarrollará la discusión o intercambio.
-Para recabar las opiniones, propuestas y preguntas se otorgará un plazo de 20 días hábiles, el que podrá prorrogarse hasta por otros 10 días si la naturaleza de la materia consultada así lo requiere. El plazo que se fije se informará al iniciarse el proceso de consulta.
