@@ -1,1 +1,0 @@
-Artículo 28.- Los acuerdos del Consejo se adoptaran por la mayoría absoluta de sus miembros presentes, y en caso de empate, el asunto será dirimido por quien lo preside. Dichos acuerdos no serán vinculantes para AGCI.
