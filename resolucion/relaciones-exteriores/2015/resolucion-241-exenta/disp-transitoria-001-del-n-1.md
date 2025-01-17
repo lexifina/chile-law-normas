@@ -1,1 +1,0 @@
-Artículo único transitorio.- La Cuenta Pública correspondiente a la gestión del año 2014 se realizará en la fecha que determine el Director Ejecutivo de AGCI, con la información disponible, y a más tardar el día 31 de diciembre de 2015.

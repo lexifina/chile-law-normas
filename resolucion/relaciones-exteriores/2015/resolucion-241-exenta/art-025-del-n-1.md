@@ -1,1 +1,0 @@
-Artículo 25.- Para los efectos del artículo anterior, los integrantes del Consejo deberán acreditar que no se encuentran afectos a alguna de las causales de inhabilidad previstas en ese artículo, en la forma que se establezca en el reglamento que se señala en el artículo 29.
