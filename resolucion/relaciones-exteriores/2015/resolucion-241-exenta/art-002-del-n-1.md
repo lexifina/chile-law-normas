@@ -1,4 +1,0 @@
-Artículo 2.- La participación ciudadana en la gestión de la Agencia de Cooperación Internacional de Chile tiene los siguientes fundamentos:
-a. El Estado reconoce a las personas el derecho de participar en sus políticas, planes, programas y acciones.
-b. Es contraria a la participación ciudadana toda conducta destinada a excluir o discriminar, sin razón justificada, el ejercicio del derecho de participación ciudadana en la forma antes señalada.
-c. La necesidad de promover y orientar las acciones de participación ciudadana hacia el mejoramiento de la eficacia, eficiencia y efectividad de las políticas públicas, mejorar y fortalecer los canales y espacios de información y opinión de la ciudadanía y fortalecer las organizaciones de la sociedad civil introduciendo una cultura de la corresponsabilidad.
