@@ -1,1 +1,0 @@
-Artículo 15.- Concluido el período de consulta, se elaborará un informe con las opiniones, propuestas y preguntas. Asimismo, se dará respuesta a todas las preguntas que originaron la consulta y podrá hacerse en forma agrupada si muchas opiniones se refieren al mismo tema.
