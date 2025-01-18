@@ -1,4 +1,0 @@
-Por Resolución Nº 1.463, de 5 de noviembre de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PEMESA S.A. para ampliar actividades pesqueras extractivas con la nave "Don Manuel", matrícula 2900, en orden a realizar actividades pesqueras con la nave señalada precedentemente, en el litoral que a continuación se indica, donde podrá capturar con red de cerco los siguientes recursos hidrobiológicos:
-a) Litoral de la V, VI, VII y IX Regiones, por fuera del área de reserva artesanal, en calidad de fauna acompañante de Jurel: Agujilla, Anchoveta, Bonito, Caballa, Cojinoba del norte, Merluza de cola y Sardina española.
-b) Litoral de la X Región, por fuera del área de reserva artesanal: Agujilla, Anchoveta, Caballa, Cojinoba del norte, Merluza de cola y Jurel.
-Deniégase la autorización solicitada respecto de los recursos y áreas no mencionados en la presente Resolución, en virtud de los informes y normas legales.
