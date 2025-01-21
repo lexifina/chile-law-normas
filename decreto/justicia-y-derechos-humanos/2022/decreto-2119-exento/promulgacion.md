@@ -1,2 +1,0 @@
-Anótese, comuníquese, publíquese y archívese.- Marcela Ríos Tobar, Ministra de Justicia y Derechos Humanos.- Camila Vallejo Dowling, Ministra Secretaria General de Gobierno.- Antonia Orellana Guarello, Ministra de la Mujer y la Equidad de Género.- Julieta Brodsky Hernández, Ministra de las Culturas, las Artes y el Patrimonio.
-Lo que transcribo para su conocimiento.- Jaime Gajardo Falcón, Subsecretario de Justicia.
