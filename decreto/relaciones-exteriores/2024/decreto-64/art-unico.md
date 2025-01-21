@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Modificaciones a los artículos 38 y 14 de los Estatutos de la Organización Mundial del Turismo , adoptadas por su Asamblea General mediante las resoluciones 61(III), de 1979, 134(V), de 1983, y 521(XVII), de 2007; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
