@@ -1,0 +1,5 @@
+Artículo 45° bis.- Periódicamente, al menos cada dos años, la Comisión remitirá informe al Ministerio del Trabajo y Previsión Social, con un análisis de la fijación arancelaria y eventuales variaciones a su base de cálculo, sujetándose al siguiente procedimiento:
+1. Se deberá distinguir si se trata del servicio de acreditación de los Centros solicitado por primera vez o corresponde a su renovación y ampliación a otros perfiles ocupacionales, ya sea pertenecientes al mismo subsector productivo acreditado inicialmente o a otro diferente, según se trate.
+2. Los aranceles relativos a la letra a) y b) del artículo precedente podrán considerar factores de orden territorial.
+3. El monto máximo de arancel que la Comisión podrá cobrar será establecida en Unidades Tributarias Mensuales.
+4. Ante la variación de los valores que representen los factores o variables regulados en el N° 2 del artículo anterior o se sumen o resten otros, la Comisión dirigirá un informe con una propuesta fundada sobre eventual cambio arancelario, al Ministerio del Trabajo y Previsión Social.
