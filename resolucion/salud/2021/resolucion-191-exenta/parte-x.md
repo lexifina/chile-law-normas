@@ -1,4 +1,4 @@
-1. Establécese la siguiente ESTRUCTURA ORGÁNICA DEL INSTITUTO DE SALUD PÚBLICA DE CHILE, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, cinco unidades asesoras y siete departamentos, los que contarán con las FUNCIONES Y DELEGACIÓN de firma que se definirán a continuación.
+1. Establécese la siguiente estructura orgánica del Instituto de Salud Pública de Chile, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, cuatro unidades asesoras y siete departamentos, los que contarán con las funciones y delegación de firma que se definirán a continuación.
 2. La DIRECCIÓN del Instituto, la que estará a cargo de un Director, elegido de conformidad a la disposiciones de la Ley Nº 19.882, a quien le corresponderá ejercer la jefatura superior del Instituto y tendrá su representación judicial y extrajudicial, con las facultades definidas en los artículos 59 del Decreto con Fuerza de Ley Nº 1, del año 2005, que fija texto refundido, coordinado y sistematizado del Decreto Ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469 y 10 del Decreto Supremo Nº 1.222, del año 1996, que contiene el reglamento de este Instituto.
 Para el debido cumplimiento de sus funciones, el Director del Instituto será asesorado por un Consejo Técnico, que será presidido por el Director y que estará integrado por las jefaturas de los departamentos y de las unidades asesoras, pudiendo convocar a otros funcionarios internos o externos, de ser necesario.
 Este Consejo Técnico se reunirá a requerimiento de la Dirección, para considerar los asuntos que su presidente indique al elaborar la tabla respectiva, por parte de la jefatura de gabinete. Asimismo, el Consejo Técnico tendrá la calidad de Comité de Emergencia y de Crisis, en caso de cualquier tipo de emergencia o calamidad pública. Para estos efectos, los objetivos del Comité de Emergencia y Crisis serán los siguientes:
@@ -24,11 +24,7 @@ h) Dictar providencias de mero trámite.
 i) Agilizar todas aquellas materias que el Director estime de relevancia.
 j) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que el Director encomiende.
 2.1.1 Suprimido.
-2.2 Dependerá de la Dirección del Instituto, un Jefe de Unidades Asesoras, que estará facultado para ejercer control y seguimiento de las tareas encomendadas a las Unidades Asesoras, informando de ello al Jefe de Gabinete y la Dirección del Instituto, pudiendo también dictar providencias de mero trámite, fijar plazos a los requerimientos de la Dirección y del Jefe de Gabinete, fijar reuniones y requerir directamente a cualquiera de las Unidades asesoras, informes, antecedentes u otros documentos que estime necesarios y pertinentes y fijar plazo para su respuesta. A esta jefatura le corresponderán las siguientes funciones:
-a) Ejecutar las tareas de apoyo técnico que el Director le encomiende orientadas a fortalecer la gestión de las Unidades que están bajo su supervisión directa.
-b) Apoyar en el diseño de iniciativas, proyectos y políticas que el Director estime de relevancia.
-c) Apoyar al Jefe de Gabinete en las demás tareas que le encomiende.
-d) Asesorar a la Dirección en las relaciones con organismos internacionales o extranjeros.
+2.2 Eliminado.
 2.2.1 Eliminado.
 2.2.2 Eliminado.
 2.3 La UNIDAD DE COMUNICACIONES E IMAGEN INSTITUCIONAL, que tendrá las siguientes funciones:
@@ -52,14 +48,8 @@ e) Apoyar metodológicamente el análisis de la cartera de bienes y servicios y 
 f) Velar por el cumplimiento y mejoramiento continuo de los procesos, a través del control de la gestión.
 g) Coordinar y entregar información que permita dar cuenta pública de la gestión institucional y responder respecto de los compromisos institucionales gubernamentales.
 h) Velar por el cumplimiento de la estrategia institucional, incorporando los planes particulares de cada departamento, en vías de lograr los objetivos y metas propuestas por la Dirección.
-2.5 La Unidad de Gestión de Calidad y Riesgos Institucionales, cuya jefatura tendrá delegada la facultad de aprobar por resolución los listados maestros que correspondan, y a la que corresponderán las funciones que a continuación se indican:
-a) Coordinar, controlar y apoyar los procesos de implementación, mantención y ampliación de certificaciones y acreditaciones del Sistema de Gestión de la Calidad institucional y la gestión de riesgo.
-b) Proponer a la alta dirección líneas de acción respecto al Sistema de Gestión de la Calidad.
-c) Mantener informada a la Dirección institucional respecto al desempeño del Sistema de Gestión Integrado.
-d) Coordinar y asesorar técnicamente la gestión del Comité Único de Riesgo, de Calidad y de Seguridad de la Información del Instituto de Salud Pública de Chile.
-e) Asesorar a los Departamentos y Unidades, que lo requieran, en temas relativos a la calidad.
-f) Apoyar y coordinar la gestión en materias de la calidad en el ámbito institucional, favoreciendo la interacción entre procesos operacionales y de soporte.
-g) Ser contraparte institucional con organismos externos -Instituto Nacional de Normalización, casas certificadoras y acreditadoras-, en el ámbito de la calidad.
+i) Otorgar permanente y oportuno aseguramiento al proceso de gestión de riesgos de la institución, según las directrices entregadas por el Consejo de Auditoría Interna General de Gobierno.
+2.5 Eliminado.
 2.6 Eliminado.
 2.7 La UNIDAD DE AUDITORÍA INTERNA, la que cumplirá con las funciones que se mencionan a continuación:
 a) Evaluar en forma permanente el sistema de control interno institucional, efectuando las recomendaciones con el debido seguimiento, para el mejoramiento continuo de la institución.
@@ -69,6 +59,8 @@ d) Visar los balances institucionales emitidos por el Subdepartamento de Gestió
 e) Promover la coherencia de la política institucional y actividades de la Unidad de Auditoría Interna del Instituto, con aquellas emanadas de la Autoridad Presidencial, las orientaciones dadas por el Consejo de Auditoría Interna General de Gobierno (CAIGG) y respecto de la acción de otros organismos de Estado.
 f) Efectuar el seguimiento de los compromisos emanados de los informes de auditoría, aprobados por el Jefe de Servicio.
 g) Otorgar permanente y oportuno aseguramiento al proceso de gestión de riesgo de la institución, según las directrices entregadas por el Consejo de Auditoría.
+h) Prestar asesoría técnica especializada a la institución en materia de gestión de calidad, proponiendo medidas necesarias para el fortalecimiento de la gestión institucional.
+A la jefatura de esta Unidad se le delega la facultad de aprobar por resolución los listados maestros de documentos del sistema de gestión de calidad institucional
 2.8 La UNIDAD TECNOLOGÍA DE LA INFORMACIÓN Y COMUNICACIONES (TIC), la que estará compuesta por las siguientes secciones, detallándose a continuación sus funciones:
 2.8.1 Administración de Plataformas e Infraestructura Tecnológica:
 a) Controlar la plataforma tecnológica, en lo relacionado a hardware, software y comunicaciones, asegurando la disponibilidad y uso de la información, a través de respaldos oportunos y sistemáticos.
