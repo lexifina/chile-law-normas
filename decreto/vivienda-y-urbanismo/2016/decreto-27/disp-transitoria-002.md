@@ -1,0 +1,1 @@
+Artículo Segundo Transitorio.- Establécese que a los proyectos que no iniciaron obras entre los años 2020 y 2024, no les será aplicable lo dispuesto en el inciso primero del artículo 56 del decreto supremo Nº 27, del Ministerio de Vivienda y Urbanismo, de 2016, que reglamenta el Programa de Mejoramiento de Viviendas y Barrios.
