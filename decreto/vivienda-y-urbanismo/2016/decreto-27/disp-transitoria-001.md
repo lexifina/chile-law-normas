@@ -1,1 +1,1 @@
-Artículo único transitorio .- Establécese que los incrementos de subsidio que se otorguen en virtud del Reglamento que se aprueba por el presente decreto, podrán aplicarse a proyectos beneficiados por el DS N° 255 (V. y U.), de 2006, homologando sus exigencias a las del nuevo reglamento.
+Artículo primero transitorio .- Establécese que los incrementos de subsidio que se otorguen en virtud del Reglamento que se aprueba por el presente decreto, podrán aplicarse a proyectos beneficiados por el DS N° 255 (V. y U.), de 2006, homologando sus exigencias a las del nuevo reglamento.
