@@ -1,0 +1,7 @@
+LEY NÚM. 21.646
+MODIFICA LOS TEXTOS LEGALES QUE INDICA, PARA PROHIBIR LA EXPERIMENTACIÓN EN ANIMALES EN LA ELABORACIÓN DE PRODUCTOS COSMÉTICOS Y LA VENTA, COMERCIALIZACIÓN, IMPORTACIÓN E INTRODUCCIÓN EN EL MERCADO NACIONAL DE DICHOS PRODUCTOS CUANDO HAN SIDO TESTEADOS EN ANIMALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en mociones refundidas:
+- la primera, correspondiente al boletín Nº 13.966-11, de los diputados Vlado Mirosevic Verdugo, Alejandro Bernales Maldonado, Tomás Hirsch Goldschmidt, Diego Ibáñez Cotroneo y Patricio Rosas Barrientos; de las diputadas Karol Cariola Oliva, Carolina Marzán Pinto, Claudia Mix Jiménez y Erika Olivera De La Fuente; y de la exdiputada Maya Fernández Allende;
+- la segunda, correspondiente al boletín Nº 14.180-11, de los diputados José Miguel Castro Bascuñán y Jorge Brito Hasbún; de las diputadas Sofía Cid Versalovic y Ximena Ossandón Irarrázabal; de los exdiputados Juan Luis Castro González, Pablo Prieto Lorca y Víctor Torres Jeldes; y de las exdiputadas Cristina Girardi Lavín y Paulina Núñez Urrutia;
+- y, la última, correspondiente al boletín Nº 14.193-11, de las diputadas Sofía Cid Versalovic, Camila Flores Oporto, Erika Olivera De La Fuente y Ximena Ossandón Irarrázabal; del diputado José Miguel Castro Bascuñán; y de los exdiputados Tomás Andrés Fuentes Barros, Ramón Galleguillos Castillo y Pablo Prieto Lorca.
+Proyecto de ley:
