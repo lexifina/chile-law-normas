@@ -1,5 +1,6 @@
-1. Establécese la siguiente estructura orgánica del Instituto de Salud Pública de Chile, la cual constará de una Dirección que trabajará con un Consejo Técnico, un gabinete, cuatro unidades asesoras y siete departamentos, los que contarán con las funciones y delegación de firma que se definirán a continuación.
+1. Establécese la siguiente estructura orgánica del Instituto de Salud Pública de Chile, la cual constará de una Dirección que trabajará con un consejo técnico, un gabinete, cinco unidades asesoras y siete departamentos, de acuerdo a la organización que se plantea a continuación:
 2. La DIRECCIÓN del Instituto, la que estará a cargo de un Director, elegido de conformidad a la disposiciones de la Ley Nº 19.882, a quien le corresponderá ejercer la jefatura superior del Instituto y tendrá su representación judicial y extrajudicial, con las facultades definidas en los artículos 59 del Decreto con Fuerza de Ley Nº 1, del año 2005, que fija texto refundido, coordinado y sistematizado del Decreto Ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469 y 10 del Decreto Supremo Nº 1.222, del año 1996, que contiene el reglamento de este Instituto.
+La Dirección del Instituto establecerá los objetivos de la organización, asignando responsabilidades para alcanzarlos. Asimismo, definirá la visión, misión y valores institucionales y el grado de calidad y aceptación de riesgos dentro de la misma.
 Para el debido cumplimiento de sus funciones, el Director del Instituto será asesorado por un Consejo Técnico, que será presidido por el Director y que estará integrado por las jefaturas de los departamentos y de las unidades asesoras, pudiendo convocar a otros funcionarios internos o externos, de ser necesario.
 Este Consejo Técnico se reunirá a requerimiento de la Dirección, para considerar los asuntos que su presidente indique al elaborar la tabla respectiva, por parte de la jefatura de gabinete. Asimismo, el Consejo Técnico tendrá la calidad de Comité de Emergencia y de Crisis, en caso de cualquier tipo de emergencia o calamidad pública. Para estos efectos, los objetivos del Comité de Emergencia y Crisis serán los siguientes:
 a) Planificar y coordinar acciones con organismos relacionados con el Instituto para dar respuestas oportunas frente a emergencias o catástrofes.
@@ -24,43 +25,29 @@ h) Dictar providencias de mero trámite.
 i) Agilizar todas aquellas materias que el Director estime de relevancia.
 j) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que el Director encomiende.
 2.1.1 Suprimido.
-2.2 Eliminado.
-2.2.1 Eliminado.
-2.2.2 Eliminado.
-2.3 La UNIDAD DE COMUNICACIONES E IMAGEN INSTITUCIONAL, que tendrá las siguientes funciones:
-a) Asesorar a la Dirección en materias relacionadas con la comunicación entre el Instituto y público interno y externo.
-b) Preparar contenido relativo a las actividades del Instituto para su difusión en medios de comunicación.
-c) Organizar conferencias de prensa y actividades similares, a requerimiento de la Dirección.
-d) Comunicar oportunamente a las autoridades correspondientes las informaciones relacionadas con el Instituto y con el sector salud, proponiendo o recomendando las acciones comunicacionales que sean pertinentes.
-e) Mantener contactos con las Unidades o Departamentos de Comunicaciones del Ministerio de Salud y de los demás organismos del Sistema Nacional de Servicios de Salud y de otras instituciones y entidades en lo referente a actividades o asuntos relacionados con la competencia del Instituto.
-f) Recabar de los distintos Departamentos del Instituto, la información que ella requiera, para el cumplimiento de sus funciones.
-g) Vigilar el adecuado cumplimiento de las normas vinculadas con el protocolo en cada una de las actividades públicas donde participe la Dirección.
-h) Diseñar y producir los contenidos que serán publicados en la página web institucional.
-i) Diseñar, sistematizar y diagramar el contenido de la cuenta pública institucional, así como también coordinar los aspectos logísticos y protocolares de la misma.
-j) Suprimido.
-k) Suprimido.
-2.4 La UNIDAD DE PLANIFICACIÓN ESTRATÉGICA Y CONTROL DE GESTIÓN, la que tendrá las siguientes funciones:
-a) Conducir y coordinar el proceso de planificación estratégica institucional, y establecer su relación con el proceso presupuestario.
-b) Gestionar el alineamiento estratégico entre lo técnico y lo administrativo, orientado al cumplimiento del Plan de Desarrollo Estratégico Institucional y a los compromisos de gestión asociados a incentivos.
-c) Asesorar a la Dirección y a los Departamentos del Instituto de Salud Pública, en materias de gestión interna y externa.
-d) Generar y evaluar proyectos estratégicos (como son proyectos de expansión, de tecnología o de inversión, entre otros), para el desarrollo de la Institución.
-e) Apoyar metodológicamente el análisis de la cartera de bienes y servicios y la estructura de costos correspondiente.
-f) Velar por el cumplimiento y mejoramiento continuo de los procesos, a través del control de la gestión.
-g) Coordinar y entregar información que permita dar cuenta pública de la gestión institucional y responder respecto de los compromisos institucionales gubernamentales.
-h) Velar por el cumplimiento de la estrategia institucional, incorporando los planes particulares de cada departamento, en vías de lograr los objetivos y metas propuestas por la Dirección.
-i) Otorgar permanente y oportuno aseguramiento al proceso de gestión de riesgos de la institución, según las directrices entregadas por el Consejo de Auditoría Interna General de Gobierno.
+2.2. Fiscalía, que será la unidad asesora de la Dirección que tendrá como función asesorar jurídica y judicialmente a la jefatura de Servicio, definir los criterios jurídicos que deba aplicar la institución en todas las materias de su competencia, y asesorar a los departamentos y unidades en la adopción de decisiones y políticas institucionales con el fin de incorporar el análisis de juridicidad en sus actuaciones.
+2.2.1 La jefatura de la Fiscalía tendrá delegada la firma de las siguientes actuaciones:
+a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, con excepción de la Contraloría General de la República y aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento de cualquier autoridad a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880.
+b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
+c) Resoluciones que dicten sentencia en sumarios sanitarios y aquellas que se pronuncien sobre la solicitud de suspensión de los efectos de aquellas sentencias, así como también resolver los recursos de reposición.
+d) Resoluciones que se pronuncien sobre los recursos de reposición que se presenten contra actos emanados de este Instituto, así como las solicitudes de suspensión de los mismos, con excepción de las decisiones suscritas por la jefatura de Servicio del Instituto, las que serán resueltas por esa autoridad.
+e) Oficios que deban ser enviados a Contraloría General de la República para solicitar el retiro de actos administrativos que hayan sido enviadas a dicho ente de control para el trámite de toma de razón, así como aquellos que soliciten prórrogas para dar respuesta a un requerimiento desde dicha entidad.
+2.2.2 La Fiscalía estará conformada por las siguientes oficinas, con las funciones y delegaciones que se describen:
+2.2.2.1 Oficina Judicial y Convenios, que tiene la función de asumir la defensa judicial del Instituto y, en general, representar al Servicio ante los tribunales de justicia, con excepción de las responsabilidades que en esta materia tenga asignado el Subdepartamento de Gestión Financiera. Asimismo, es la responsable de gestionar los convenios que suscribe la institución con otras entidades, velando por la juridicidad de los mismos.
+2.2.2.2 Oficina Jurídica, cuya función es la de asesorar estratégicamente a la institución, proponiendo acciones y decisiones que consideren el cumplimiento de las normas sobre la Administración del Estado y respecto de la función pública en general, con énfasis en lo referido la juridicidad de las adquisiciones que requieren revisión de legalidad de acuerdo a los lineamientos de la Dirección, como también la asesoría en materia de procesos disciplinarios. Asimismo, es la responsable de gestionar las solicitudes que se realicen por los usuarios en relación con la Ley N° 20.285, sobre acceso a la información pública.
+La jefatura de la Oficina Jurídica tendrá las siguientes delegaciones de firma, en el ámbito de la Ley N° 20.285:
+a) Derivar directamente a los responsables las solicitudes de acceso a la información que se presenten al Instituto, en conformidad la ley N° 20.285.
+b) Informar al Consejo para la Transparencia la prórroga de una respuesta que se efectúe al alero de la ley.
+c) Firmar las respuestas que se entreguen a los usuarios en el marco de la citada ley, con excepción de aquellas que denieguen total o parcialmente el acceso a la información.
+2.2.2.3 Oficina de Asuntos Regulatorios, cuya función es la de velar por el cumplimiento de las disposiciones legales y reglamentarias referidas a la función de laboratorio nacional y de referencia, así como respecto de los productos sanitarios regulados por el Instituto y los establecimientos relacionados, elaborando los actos administrativos que le sean requeridos y participando en la elaboración de las propuestas regulatorias que emanen del Servicio. Esta oficina es, además, la responsable de la tramitación de los sumarios sanitarios regulados en el Libro X del Código Sanitario.
+La jefatura de la Oficina de Asuntos Regulatorios tendrá delegada la facultad de firmar la resolución que instruye los sumarios sanitarios, designar fiscal en ellos y citar a las respectivas audiencias. Por otro lado, los funcionarios de la Oficina de Asuntos Regulatorios que ejerzan como fiscales en el marco de los sumarios sanitarios, podrán suscribir las resoluciones que abran términos probatorios, los oficios que requieren información a otras entidades y, en general, resolver sobre todo aquello que permita dar curso progresivo a estos procedimientos.
+2.3. La Unidad de Comunicaciones y Participación Ciudadana será la unidad asesora de la Dirección que tiene como función la de asesorar a la Dirección en materias relacionadas con la comunicación entre el Instituto y público interno y externo, estando a cargo de preparar el contenido relativo a las actividades del Instituto para su difusión en medios de comunicación y en la página web institucional y de coordinar actividades de prensa.
+Por otra parte, será el área encargada de vigilar el adecuado cumplimiento de las normas vinculadas con el protocolo en cada una de las actividades públicas donde participe la Dirección y de diseñar el contenido de la cuenta pública institucional. Asimismo, esta unidad es la encargada de la gestión de la participación ciudadana, conforme al Título IV del decreto con fuerza de ley N° 1-19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado y de administrar la plataforma que ha dispuesto la ley N° 20.730, que regula el lobby y las gestiones de interés particular, ejerciendo como punto de enlace para los sujetos pasivos del Instituto.
+2.4. La Unidad de Control de Gestión y Riesgos Institucionales será la unidad asesora de la Dirección que tiene como función colaborar en la formulación de los instrumentos de gestión y el control y seguimiento de las metas del Instituto, de sus departamentos y unidades dependientes, así como la implementación y seguimiento del programa de gestión de riesgos institucionales.
 2.5 Eliminado.
 2.6 Eliminado.
-2.7 La UNIDAD DE AUDITORÍA INTERNA, la que cumplirá con las funciones que se mencionan a continuación:
-a) Evaluar en forma permanente el sistema de control interno institucional, efectuando las recomendaciones con el debido seguimiento, para el mejoramiento continuo de la institución.
-b) Planificar, programar, ejecutar, informar y realizar seguimiento de las auditorías planificadas y de contingencias, como así mismo a las auditorías gubernamentales y ministeriales.
-c) Verificar la existencia de adecuados sistemas de información, su confiabilidad y oportunidad.
-d) Visar los balances institucionales emitidos por el Subdepartamento de Gestión Financiera y el Servicio de Bienestar.
-e) Promover la coherencia de la política institucional y actividades de la Unidad de Auditoría Interna del Instituto, con aquellas emanadas de la Autoridad Presidencial, las orientaciones dadas por el Consejo de Auditoría Interna General de Gobierno (CAIGG) y respecto de la acción de otros organismos de Estado.
-f) Efectuar el seguimiento de los compromisos emanados de los informes de auditoría, aprobados por el Jefe de Servicio.
-g) Otorgar permanente y oportuno aseguramiento al proceso de gestión de riesgo de la institución, según las directrices entregadas por el Consejo de Auditoría.
-h) Prestar asesoría técnica especializada a la institución en materia de gestión de calidad, proponiendo medidas necesarias para el fortalecimiento de la gestión institucional.
-A la jefatura de esta Unidad se le delega la facultad de aprobar por resolución los listados maestros de documentos del sistema de gestión de calidad institucional
+2.7. La Unidad de Auditoría Interna será la unidad asesora de la Dirección que tiene como función prestar asesoría técnica especializada a la jefatura superior del servicio en materias de auditoría y control interno, a objeto de evaluar y contribuir a la mejora de la eficacia del proceso de administración, gestión de calidad y control preventivo, proponiendo medidas necesarias para el fortalecimiento de la gestión institucional.
+A la jefatura de esta unidad se le delega la facultad de suscribir la resolución que aprueba los listados maestros de documentos del sistema de gestión de calidad institucional.
 2.8 La UNIDAD TECNOLOGÍA DE LA INFORMACIÓN Y COMUNICACIONES (TIC), la que estará compuesta por las siguientes secciones, detallándose a continuación sus funciones:
 2.8.1 Administración de Plataformas e Infraestructura Tecnológica:
 a) Controlar la plataforma tecnológica, en lo relacionado a hardware, software y comunicaciones, asegurando la disponibilidad y uso de la información, a través de respaldos oportunos y sistemáticos.
@@ -263,21 +250,14 @@ e) Informar al público sobre la tramitación y resultados de prestaciones asoci
 5.9.6 Devoluciones y post venta:
 a) Recibir y analizar solicitudes de devolución de arancel, generando las resoluciones que se pronuncien sobre las mismas, notificándolas.
 b) Gestionar las consultas de post venta relacionadas con la gestión administrativas de devolución.
-5.9.7 Gestión Ciudadana, cuya jefatura tendrá delegada la facultad de:
-a) Derivar directamente a los responsables las solicitudes de acceso a la información que se presenten al Instituto, en conformidad a lo dispuesto en el decreto ley N° 680 de 1990, del Ministerio del Interior, y la ley N° 20.285, sobre acceso a la información pública.
-b) Informar al Consejo para la Transparencia la prórroga de una respuesta que se efectúe al alero de la ley.
-c) Firmar las respuestas que se entreguen a los usuarios en el marco de la ley N° 20.285, con excepción de aquellas que denieguen total o parcialmente el acceso a la información.
+5.9.7. Gestión Ciudadana, cuya jefatura tendrá delegada la facultad de derivar directamente a los responsables las solicitudes que se presenten al Instituto, en conformidad a lo dispuesto en el decreto N° 680, de 1990, del Ministerio del Interior, relativo a las oficinas de información para el público usuario.
 5.9.7.1 La Sección Gestión Ciudadana tendrá las siguientes funciones:
-a) Realizar las gestiones referentes a la participación ciudadana en relación a la cuenta pública institucional. Del mismo modo, ser el área responsable de la implementación y ejecución de los mecanismos de participación ciudadana contemplados en la ley N° 20.500, como son el Consejo de la Sociedad Civil y otras instancias.
-b) Ser responsable de administrar la plataforma que ha dispuesto la ley N° 20.730, que regula el lobby y las gestiones de interés particular, ejerciendo como punto de enlace para los sujetos pasivos del Instituto.
-c) Informar a los clientes y usuarios sobre la organización, competencia y funcionamiento del Instituto, formalidades y plazos de las presentaciones o solicitudes presentadas; la documentación y antecedentes que deben acompañarse a éstas; los procedimientos y su tramitación; y las demás indicaciones necesarias a fin de que el público tenga un acceso expedito y oportuno a sus diversas prestaciones y solicitudes, así como el resultado de éstas.
-d) Informar sobre la ubicación, competencia y horarios de las unidades de la Administración del Estado perteneciente a otros órganos, servicios o empresas relacionadas con las prestaciones que se requieran.
-e) Recibir y gestionar las sugerencias que los usuarios presenten ante ella, que tengan por objeto mejorar el funcionamiento del Servicio.
-f) Recibir y gestionar los reclamos que los usuarios presenten en relación al Instituto o respecto de alguno de sus funcionarios, que tengan por objeto representar deficiencias, abusos, faltas, omisiones o cualquier otra irregularidad que afecten al interés personal legítimo del reclamante.
-g) Dar respuesta en forma efectiva a las solicitudes de información presentadas por clientes, usuarios o beneficiarios, cumpliendo en forma y fondo con el espíritu de las leyes sobre acceso a la información pública y de procedimientos administrativos.
-h) Velar por la publicidad de los actos de la administración, verificando la publicación completa y oportuna de la información pública.
-i) Administrar el contact center institucional.
-j) Ser el espacio en el cual se difunda la Carta de Derechos Ciudadanos elaborada por la Institución.
+a) Informar a los clientes y usuarios sobre la organización, competencia y funcionamiento del Instituto, formalidades y plazos de las presentaciones o solicitudes presentadas; la documentación y antecedentes que deben acompañarse a éstas; los procedimientos y su tramitación; y las demás indicaciones necesarias a fin de que el público tenga un acceso expedito y oportuno a sus diversas prestaciones y solicitudes, así como el resultado de éstas.
+b) Informar sobre la ubicación, competencia y horarios de las unidades de la Administración del Estado perteneciente a otros órganos, servicios o empresas relacionadas con las prestaciones que se requieran.
+c) Recibir y gestionar las sugerencias que los usuarios presenten ante ella, que tengan por objeto mejorar el funcionamiento del Servicio.
+d) Recibir y gestionar los reclamos que los usuarios presenten en relación al Instituto o respecto de alguno de sus funcionarios, que tengan por objeto representar deficiencias, abusos, faltas, omisiones o cualquier otra irregularidad que afecten al interés personal legítimo del reclamante.
+e) Administrar el contact center institucional.
+f) Ser el espacio en el cual se difunda la Carta de Derechos Ciudadanos elaborada por la institución.
 6. DEPARTAMENTO AGENCIA NACIONAL DE MEDICAMENTOS, el que será dirigido por una jefatura de Departamento que tendrá delegada la firma en las siguientes actuaciones:
 a) Cancelar y denegar los registros sanitarios de productos cosméticos.
 b) Conceder los registros sanitarios de productos farmacéuticos, salvo los productos biológicos y demás productos que contengan moléculas que se incorporen por primera vez al país.
@@ -456,47 +436,29 @@ a) Revisar las solicitudes de evaluación de protocolos y reportes de validació
 b) Evaluar los antecedentes de calidad farmacéuticos inherentes a los procesos de registro y modificaciones de productos farmacéuticos, exceptuando los productos nuevos y biológicos.
 c) Evaluar las solicitudes de modificaciones post validación del proceso de manufactura.
 d) Evaluar la mantención del proceso de validación del proceso de manufactura a través de la vigilancia sobre la vigencia de los certificados de cumplimiento de Buenas Prácticas de Manufactura y certificado de producto farmacéutico (CPP).
-7. DEPARTAMENTO AGENCIA NACIONAL DE DISPOSITIVOS MÉDICOS, INNOVACIÓN Y DESARROLLO (ANDID), estará a cargo de una jefatura, que tendrá delegada la firma de las siguientes actuaciones:
-a) Documentos relativos a la postulación que se realice ante entidades que administran los fondos concursables destinados a estimular y promover el desarrollo de investigación científica y tecnológica. Lo anterior, siempre y cuando la postulación haya sido autorizada por escrito previamente por la Dirección.
-b) Resolver las solicitudes de evaluación de la conformidad de reactivos de diagnóstico in vitro.
-c) Resolver las solicitudes de inscripción o registro de dispositivos médicos sometidos a control obligatorio y su modificación.
-d) Resolver las solicitudes de revisión de antecedentes de dispositivos médicos no sometidos a verificación de la conformidad obligatoria.
-e) Firmar los certificados de exportación de dispositivos médicos.
-f) Resolver las solicitudes de autorización de instalación y funcionamiento de bodegas de almacenamiento de dispositivos médicos.
-g) Emitir el oficio a los establecimientos de radioterapia por el cual se remitan los informes derivados de la evaluación de infraestructura técnica o de las evaluaciones realizadas a través del Programa de Vigilancia.
-h) Resolver las solicitudes de inscripción de fabricantes, exportadores, importadores o distribuidores de dispositivos médicos.
+7. Departamento Agencia Nacional de Dispositivos Médicos, el que es el encargado de garantizar la seguridad y el desempeño de los dispositivos médicos, incluyendo los dispositivos médicos de diagnóstico in vitro- utilizados en el país, a través de acciones de autorización, control, fiscalización y vigilancia en todas las etapas de su ciclo de vida, lo anterior con un enfoque de innovación en la gestión. Estará a cargo de una jefatura, que tendrá delegada la firma de las siguientes actuaciones:
+a) Resolver las solicitudes de evaluación de la conformidad de reactivos de diagnóstico in vitro.
+b) Resolver las solicitudes de inscripción o registro de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro, sometidos a control obligatorio y su modificación.
+c) Resolver las solicitudes de revisión de antecedentes de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro no sometidos a verificación de la conformidad obligatoria y su modificación.
+d) Resolver las solicitudes de certificados de exportación de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro.
+e) Resolver las solicitudes de declaración de situación regulatoria de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro.
+f) Resolver las solicitudes de autorización de instalación y funcionamiento de establecimientos de almacenamiento de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro y Organismos Certificadores.
+g) Emitir el oficio a los establecimientos que realizan prácticas radiológicas por el cual se remitan los informes derivados de la evaluación de infraestructura técnica o de las evaluaciones realizadas a través del Programa de Vigilancia.
+h) Resolver las solicitudes de inscripción de fabricantes, exportadores, importadores o distribuidores de dispositivos médicos incluyendo los dispositivos médicos de diagnóstico in vitro y su modificación.
 i) Emitir los informes de cumplimiento de las obligaciones de tecnovigilancia.
-7.1 El Departamento Agencia Nacional de Dispositivos Médicos, Innovación y Desarrollo tendrá a su cargo la biblioteca del Instituto y contará con los siguientes Subdepartamentos, que a continuación se mencionan:
-7.2 SUBDEPARTAMENTO AUTORIZACIÓN Y REGISTRO DE DISPOSITIVOS MÉDICOS, que estará compuesto de las siguientes Secciones que tendrán las funciones que a continuación se detallan:
-7.2.1 Registro de dispositivos médicos:
-a) Evaluar las autorizaciones de importación de los dispositivos médicos que constituyen excepciones a la exigencia de registro sanitario.
-b) Evaluar las solicitudes de verificación de la conformidad de dispositivos médicos.
-c) Evaluar las solicitudes de revisión de antecedentes de los dispositivos médicos no sometidos a verificación de la conformidad obligatoria.
-d) Emitir los certificados de exportación de dispositivos médicos.
-e) Evaluar las solicitudes de inscripción o registro de dispositivos médicos sometidos a control obligatorio y su modificación.
-f) Evaluar las solicitudes de autorización de fabricación, importación y uso de dispositivos médicos en ensayos clínicos, ya sea con dispositivos médicos sin registro sanitario o con registro sanitario nacional, pero usado en una finalidad diferente a la autorizada y sus modificaciones.
+7.1 El Departamento Agencia Nacional de Dispositivos Médicos contará con los siguientes subdepartamentos, que a continuación se mencionan:
+7.1.1 Registro y Autorizaciones: Al que le corresponderá conocer de las solicitudes de registro de dispositivos médicos, incluidos los dispositivos médicos de diagnóstico in vitro, así como también las autorizaciones de establecimientos del área y de ensayos clínicos que involucren este tipo de elementos.
+7.1.2 Vigilancia: que estará a cargo de las labores de tecnovigilancia, de fiscalización de las entidades que realizan la verificación de la conformidad y certificación de dispositivos médicos bajo control obligatorio, la vigilancia del punto de entrada. Además, estará a cargo de la supervisión de las exposiciones médicas en los campos de imagenología y radioterapia.
+7.2 Eliminado.
+7.2.1 Eliminado.
 7.2.2 Eliminado.
-7.2.3 Autorización de establecimientos:
-a) Evaluar las solicitudes de autorización de las entidades que realizan la verificación de la conformidad y certificación de dispositivos médicos bajo control obligatorio.
-b) Autorizar los establecimientos que realizan actividades de almacenamiento de los dispositivos médicos.
-7.3 SUBDEPARTAMENTO VIGILANCIA SANITARIA Y POST-MERCADO, que estará compuesto de las siguientes Secciones que tendrán las funciones que se indican a continuación:
-7.3.1 Gestión de la información:
-a) Generar información veraz, oportuna y con respaldo científico, a partir del análisis de los resultados de la vigilancia proveniente de las diversas áreas técnicas de la institución, promoviendo el enfoque transversal de los problemas de salud pública y la difusión de los resultados.
-7.3.2 Tecnovigilancia:
-a) Gestionar y mantener el Sistema Nacional de Tecnovigilancia en el país.
-b) Verificar las importaciones de dispositivos médicos y realizar vigilancia en el punto de entrada.
-c) Ejercer la vigilancia sanitaria sobre los eventos adversos asociados al uso de los dispositivos médicos y dispositivos médicos de diagnóstico in vitro.
-7.3.3 Fiscalización:
-a) Fiscalizar a las entidades que realizan la verificación de la conformidad y certificación de dispositivos médicos bajo control obligatorio.
-7.4 SUBDEPARTAMENTO SALUD RADIOLÓGICA, que tendrá como función ejercer el rol de laboratorio nacional y de referencia, normalizador y supervisor en los campos de imagenología y radioterapia, estableciendo directrices para el control de los dispositivos médicos asociados a los equipos y fuentes emisoras de radiaciones empleadas en las prácticas radiológicas.
-7.5 Subdepartamento Innovación y Desarrollo, que tendrá las funciones que se definen a continuación:
-a) Apoyar, impulsar y desarrollar en la institución estudios de investigación científica aplicada respecto de los principales problemas de salud de la población del país.
-b) Generar base de datos actualizadas con fondos concursables para investigación científica en el área de salud pública.
-c) Generar alianzas estratégicas con instituciones científicas nacionales e internacionales.
-d) Apoyar el desarrollo y edición de la Revista del Instituto de Salud Pública de Chile y promover publicación científica en revistas científicas de alto impacto.
-e) Apoyar la organización y desarrollo de las jornadas científicas de la institución.
-f) A través de la biblioteca, mediar en los procesos de adquisición de información y conocimiento de los funcionarios del Instituto, resguardando como patrimonio de la institución la ubicación, tratamiento, preservación y visualización de la información científico/documental; facilitando la actualización de contenidos de referencia, reduciendo tiempos de búsqueda y obtención de material asertivo.
-g) Desarrollar investigación aplicada y desarrollo tecnológico con impacto en la salud pública, aplicable al ámbito de las competencias del ISP"
+7.2.3 Eliminado.
+7.3 Eliminado.
+7.3.1 Eliminado.
+7.3.2 Eliminado.
+7.3.3 Eliminado.
+7.4 Eliminado.
+7.5 Eliminado.
 7.5.1 Eliminado.
 7.5.2 Eliminado.
 8. DEPARTAMENTO LABORATORIO BIOMÉDICO NACIONAL Y DE REFERENCIA, cuya jefatura tendrá delegada la firma de las siguientes actuaciones:
@@ -713,28 +675,20 @@ d) Desarrollar investigación aplicada y capacitaciones en el área de su compet
 a) Actuar como laboratorio nacional y de referencia en el campo de la salud ocupacional estableciendo los métodos de análisis para la medición de agentes químicos de interés laboral, según lo indique la normativa vigente del país.
 b) Proveer y ejecutar el Programa de Evaluación Externa de la Calidad en Ensayos de Aptitud (PEEC-EA) según impacto sanitario y demanda nacional.
 c) Realizar prestaciones analíticas, según demanda, para la medición de contaminantes químicos ambientales y marcadores biológicos de exposición laboral.
-11. Departamento Jurídico, que estará a cargo de una jefatura que tendrá delegada la firma de las siguientes actuaciones:
-a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, con excepción de la Contraloría General de la República y aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento de cualquier autoridad a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880, siempre que este no sea relativo a la ley N° 20.285.
-b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
-c) En materia de sumarios sanitarios, firmará las resoluciones que dicten sentencia en dichos sumarios y aquellas que se pronuncien sobre la solicitud de suspensión de los efectos de aquellas sentencias, así como también resolver los recursos de reposición.
-d) Resolver los recursos de reposición que se presenten contra actos emanados de este Instituto, así como las solicitudes de suspensión. Lo anterior, con excepción de la revisión cuya facultad se delega en las letras c) y d) del número 6.10 de la presente resolución y de aquellas decisiones suscritas por el Director del Instituto, las que serán resueltas por esa autoridad.
-e) Firmar los oficios que deban ser enviados a Contraloría General de la República para solicitar el retiro de actos administrativos que hayan sido enviadas a dicho ente de control para el trámite de toma de razón.
-f) Suscribir los oficios que se envíen a Contraloría General de la República, en que se solicite prórroga para dar respuesta a un requerimiento desde dicha entidad.
-11.1 El Departamento Jurídico estará conformado por los siguientes Subdepartamentos y Oficina, con las funciones y delegaciones que se describen:
-11.2 Oficina Judicial y Gestión de Convenios:
-a) Asumir la defensa del Instituto en los juicios en que sea parte o en los asuntos en que tenga interés ante los tribunales de justicia o el Ministerio Público, con excepción de las facultades que tenga en esta materia el Subdepartamento Gestión Financiera.
-b) En materia de convenios con entidades nacionales y extranjeras, le corresponderá, previa evaluación de la Dirección, redactarlos -cuando proceda-, revisar su pertinencia, elaborar las resoluciones que aprueben dichos acuerdos, con el visto bueno de la jefatura del Departamento Jurídico.
-11.3 Subdepartamento Administrativo:
-a) Conocer de las presentaciones e informar sobre temas relacionados con materias administrativas, incluyendo dentro de ello, el ámbito relacionado con el Depto. Administración y Finanzas, Gestión y Desarrollo de Personas, solicitudes de acceso a la información pública y demás requerimientos similares, elaborando los documentos internos que se requieran.
-b) Redactar o revisar la legalidad, según corresponda, de las resoluciones y contratos que suscriba la Dirección, en materia de compras públicas.
-c) Elaborar los actos administrativos tendientes a dar inicio a procedimientos disciplinarios, así como también aquel que prorroga los mismos, resuelve la solicitud de recusación del fiscal, las que declaran el sobreseimiento o la absolución, dictan la sentencia, resuelve recursos y aprueba dichos procesos. Además, se encargará de la formación y asesoría a los investigadores y fiscales de estos procedimientos, sin perjuicio del control que ha sido asignado en esta materia a la Unidad de Auditoría Interna.
-d) Eliminado.
-e) Eliminado.
-f) Eliminado.
-11.4 Subdepartamento Asuntos Regulatorios: cuya jefatura tendrá delegada la facultad de firmar la resolución que instruye un sumario sanitario, pudiendo también dictar el acto administrativo que designa al fiscal de ese proceso y su modificación, así como también aquella en que se cita a audiencia. Dicho Subdepartamento tendrá las siguientes funciones:
-a) Conocer los recursos presentados ante decisiones de cualquier jefatura del Instituto, relacionadas con las facultades que le confiere a este Servicio el Código Sanitario y sus reglamentos, así como también le corresponderá emitir los actos administrativos que correspondan, a estas materias.
-b) Evaluar e informar en relación de propuestas normativas en el ámbito regulatorio, redactando los oficios que las envíen a la autoridad competente.
-11.4.1 Se delega también en los funcionarios del Subdepartamento Asuntos Regulatorios que ejerzan la labor de fiscalía en sumarios sanitarios, la facultad de suscribir los memorandos y oficios destinados a recabar información relacionada con la investigación que tienen a su cargo. Del mismo modo, estos funcionarios podrán dictar resoluciones que abran términos probatorios, resuelvan solicitudes de ampliaciones de plazos sobre los mismos y, en general, aquellas que sean necesarias para dar curso progresivo a los autos.
+11. Departamento Vigilancia Sanitaria e Investigación, que tiene como objetivo principal asesorar, recopilar, analizar y utilizar información relevante para proponer estrategias que garanticen el cumplimiento de la misión y funciones institucionales. Además, fomentará la realización de investigaciones que contribuyan al conocimiento científico, la innovación y a la mejora de la salud de la población. En particular, tendrá las siguientes funciones:
+1. Efectuar análisis avanzado de datos para la toma de decisiones, lo que contempla identificar tendencias y factores asociados a eventos de interés en vigilancia sanitaria, así como también detectar cambios en los patrones de ocurrencia, distribución y propagación de eventos bajo vigilancia, estimando riesgos asociados a actividades de vigilancia sanitaria, las que serán monitoreadas continuamente.
+2. Identificar necesidades de investigación e innovación relevantes para el país, en las áreas de competencia del Instituto. Asimismo, desarrollar y promover la generación de evidencia científica que respalde la toma de decisiones institucionales.
+3. Promover la colaboración con diversas entidades y potenciar el trabajo conjunto con los otros departamentos de este Servicio, además de brindar asistencia técnica para implementar, investigar y evaluar el Sistema de Vigilancia en Salud Pública.
+4. Facilitar la planificación en salud pública y definir, en conjunto con los otros departamentos, medidas de prevención y control de riesgos en materias de competencia del Instituto.
+5. Garantizar el seguimiento y la evaluación de intervenciones relacionadas con la vigilancia sanitaria y la investigación.
+6. Colaborar con el Ministerio de Salud en el desarrollo del sistema de vigilancia epidemiológica, en la formulación de políticas de salud pública y en la coordinación de acciones de vigilancia sanitaria entre los integrantes del Sistema de Salud.
+7. Coordinar la comunicación de los resultados de la vigilancia sanitaria al Ministerio de Salud, la comunidad, clientes internos y externos del Instituto, tanto a nivel nacional como internacional.
+8. Brindar asesoramiento a la jefatura superior del Instituto en temas relacionados con la vigilancia sanitaria e investigación.
+11.1 El Departamento Vigilancia Sanitaria e Investigación tendrá a su cargo la Biblioteca del Instituto y estará conformado por las Unidades y Subdepartamentos que se indican a continuación:
+11.2 Unidad de Apoyo, que tendrá a su cargo la gestión administrativa del Departamento, así como también los aspectos de gestión de las personas y de finanzas.
+11.3 Unidad de Bioestadística.
+11.4 Subdepartamento Investigación e Innovación, que será la responsable de la coordinación de proyectos de investigación, ensayos clínicos y demás iniciativas de dicha índole.
+11.5 Subdepartamento Desarrollo y Análisis Avanzado de Datos, que tendrá a su cargo la generación y análisis de datos de interés en salud pública, así como en la vigilancia sanitaria de las distintas materias que son de competencia de este Instituto.
 12. Delégase en todas las jefaturas de Departamento, Subdepartamento, Unidades, Secciones y Oficinas las siguientes facultades, en materia de personal:
 a) Conceder o denegar el uso de permiso administrativo, interferiado, permisos de salida y recuperables.
 b) Autorizar el uso de horas compensatorias y cometidos funcionarios que no impliquen gastos.
