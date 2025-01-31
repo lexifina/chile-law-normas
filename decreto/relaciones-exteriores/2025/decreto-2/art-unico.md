@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo Interino de Comercio entre la República de Chile y la Unión Europea", sus Anexos, Apéndices, Notas, Protocolo y Declaración, suscrito en Bruselas, Bélgica, el 13 de diciembre de 2023, que entrará en vigor el 1 de febrero de 2025; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
