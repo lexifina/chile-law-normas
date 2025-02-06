@@ -1,1 +1,0 @@
-Artículo 13: Para el otorgamiento de préstamos, créditos en casas comerciales o similares, debe verificarse previamente que las cuotas que el afiliado adeude al Servicio de Bienestar por dichos conceptos, no excedan, en ningún caso, del 30% de la remuneración mensual imponible para pensiones del afiliado o de su pensión, según corresponda.

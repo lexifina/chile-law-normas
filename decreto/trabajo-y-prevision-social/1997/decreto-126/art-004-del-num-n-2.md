@@ -1,1 +1,0 @@
-Artículo 4: Para ser elegido representante de los afiliados se requiere, además de los requisitos señalados en el artículo 20 del Reglamento General, tener una antigüedad como afiliado al Servicio de Bienestar, no inferior a cinco años.
