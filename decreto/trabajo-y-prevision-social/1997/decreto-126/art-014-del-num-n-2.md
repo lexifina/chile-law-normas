@@ -1,1 +1,0 @@
-Artículo 14: Será necesario también la presentación previa de dos codeudores solidarios con más de un año de afiliación. Dicha garantía deberá renovarse anualmente, o en la periodicidad que determine el Servicio.
