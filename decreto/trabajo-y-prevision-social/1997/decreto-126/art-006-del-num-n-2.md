@@ -1,4 +1,0 @@
-Artículo 6: El Jefe del Servicio de Bienestar concurrirá a las sesiones del Consejo Administrativo sólo con derecho a voz, y tendrá, además de las funciones señaladas en el Reglamento General, las siguientes:
-a) Estudiar los antecedentes que deben presentar los afiliados para la obtención de cualquier beneficio e informar al Consejo Administrativo respecto de la procedencia de su otorgamiento;
-b) Girar, conjuntamente con el Presidente del Consejo Administrativo, los fondos del Servicio en la forma establecida en el artículo 8 de este Reglamento;
-c) Proponer al Consejo Administrativo el monto de los beneficios que concederá el Servicio, de acuerdo con las disponibilidades presupuestarias, y d) Ejercer, en general, todas las funciones y facultades que en materia de administración del Servicio no estén asignadas al Consejo Administrativo.
