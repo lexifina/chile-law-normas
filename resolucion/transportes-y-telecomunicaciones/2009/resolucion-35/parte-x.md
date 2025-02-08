@@ -1,16 +1,16 @@
 1° Establécese de acuerdo al artículo 15 inciso quinto de la Ley N° 20.378 la siguiente estructura tarifaria para el sistema de transporte público de la Provincia de Santiago y las comunas de San Bernardo y Puente Alto.
 a) Tarifa Servicios Puros:
-Tarifa Buses Adulto $750 (setecientos cincuenta pesos)
-Tarifa Metro Valle $770 (setecientos setenta pesos)
-Tarifa Metro Periodo Punta $850 (ochocientos cincuenta pesos)
-Tarifa Metro Baja $690 (seiscientos noventa pesos)
-Tarifa Trenes Valle $770 (setecientos setenta pesos)
-Tarifa Trenes Periodo Punta $850 (ochocientos cincuenta pesos)
-Tarifa Trenes Baja $690 (seiscientos noventa pesos)
+Tarifa Buses Adulto $770 (setecientos setenta pesos)
+Tarifa Metro Valle $790 (setecientos noventa pesos)
+Tarifa Metro Periodo Punta $870 (ochocientos setenta pesos)
+Tarifa Metro Baja $710 (setecientos diez pesos)
+Tarifa Trenes Valle $790 (setecientos noventa pesos)
+Tarifa Trenes Periodo Punta $870 (ochocientos setenta pesos)
+Tarifa Trenes Baja $710 (setecientos diez pesos)
 Escolar Sup. y Media Buses $250 (doscientos cincuenta pesos)
-Escolar Sup. y Media Metro
-y Trenes Periodo Punta,
-Baja y Valle $250 (doscientos cincuenta pesos)
+Escolar Sup. y Media Metro y
+Trenes Período Punta, Baja y
+Valle $250 (doscientos cincuenta pesos)
 Escolar Básica $0
 Tarifa Metro Plebiscito 25
 de octubre de 2020 $0
