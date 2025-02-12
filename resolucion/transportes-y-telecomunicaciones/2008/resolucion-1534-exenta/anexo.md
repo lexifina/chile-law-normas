@@ -1495,3 +1495,35 @@ un ente activo en la
 defensa y el apoyo a
 las víctimas de delitos
 violentos.
+1528 Fono La recepción de llamadas
+Emergencia de emergencia por parte
+Quillota de la Oficina de Gestión
+de Riesgo de Desastres
+ECO-31, de la Ilustre
+Municipalidad de Quillota,
+la cual entre sus
+tareas contempla la
+Municipalidad de Quillota,
+la cual entre sus tareas
+contempla la implementación
+de acciones de prevención
+en el ámbito de la
+seguridad y emergencia en
+la comuna. El personal de
+dicha unidad recibirá la
+llamada y efectuará las
+acciones concretas e
+inmediatas para afrontar
+la situación, sea esta
+de tránsito, incendios,
+estructurales, incendios
+forestales, emergencias
+meteorológicas,
+emergencias de materiales
+peligrosos, derrame de
+combustible, etc. y
+coordinación, según lo
+requiera, con las
+distintas instituciones
+de emergencia y recursos
+comunales.
