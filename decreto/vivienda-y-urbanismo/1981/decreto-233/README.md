@@ -1,6 +1,6 @@
 # Decreto 233 de 1981, Ministerio de Vivienda y Urbanismo: APRUEBA PLAN REGULADOR COMUNAL DE IQUIQUE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=150977&idVersion=1981-11-25>
-- Date: 1981-11-25 (LeyChile (BCN), versión «Texto Original» vigente desde el 25 de noviembre de 1981 (1981-11-25); publicada en el Diario Oficial el 25 de noviembre de 1981, promulgada el 29 de octubre de 1981)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=150977&idVersion=2025-02-17>
+- Date: 2025-02-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de febrero de 2025 (2025-02-17))
 - Text layer: html
 - Units: 29
