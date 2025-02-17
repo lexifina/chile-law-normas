@@ -1,1 +1,0 @@
-ARTICULO 13.- Aquellos predios cuyas subdivisión y frentes existente sean menores a las establecidas en la presente ordenanza se permitirá construirlo en conformidad con las condiciones de edificación de esta ordenanza siempre que con ello no se contravengan las normas de la Ordenanza General de Construcciones y otras disposiciones vigentes sobre la materia.
