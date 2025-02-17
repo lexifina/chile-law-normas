@@ -1,1 +1,0 @@
-ARTICULO 19.- En los edificios que consulten vivienda deberá contemplarse, como mínimo, una superficie libre común de 7 m2. por habitante, para lo cual se pueden contabilizar terrazas comunes en cualquier piso, así como también, las superficies destinadas a jardines, patio, etc. de uso común.
