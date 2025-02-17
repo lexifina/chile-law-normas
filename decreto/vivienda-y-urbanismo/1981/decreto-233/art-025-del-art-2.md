@@ -1,1 +1,0 @@
-ARTICULO 25.- La aprobación de los proyectos de agua potable, alcantarillado, luz eléctrica, gas y pavimentación, como también la ejecución y recepción de las respectivas obras, se regirán por las normas vigentes del servicio técnico que corresponda.

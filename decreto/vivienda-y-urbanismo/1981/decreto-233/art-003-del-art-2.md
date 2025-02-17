@@ -1,1 +1,0 @@
-ARTICULO 3.- Corresponderá a la Dirección de Obras Municipales de Iquique la responsabilidad de la aplicación del Plan Regulador y a la Secretaría Regional Ministerial de Vivienda y Urbanismo I Región, la supervigilancia de su cumplimiento y la interpretación de sus disposiciones y normas técnicas.
