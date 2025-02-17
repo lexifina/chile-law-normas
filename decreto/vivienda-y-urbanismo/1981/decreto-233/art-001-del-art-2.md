@@ -1,1 +1,0 @@
-ARTICULO 1.- El Plan Regulador Comunal de Iquique es el instrumento de planificación que establece las normas sobre el uso de suelo, de edificación, de urbanización del área urbana de la ciudad de Iquique y en general, el proceso de desarrollo urbano de dicha área. Complementan a la presente Ordenanza el Plano Nº 1 de Sectorización y el Plano Nº 2 de Vialidad.

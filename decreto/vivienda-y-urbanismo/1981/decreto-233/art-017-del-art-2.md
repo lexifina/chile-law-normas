@@ -1,2 +1,0 @@
-ARTICULO 17.- En materias de adosamientos se observarán las normas que contempla la Ordenanza General de Construcciones y Urbanización, salvo en la altura máxima que será de 3 m. Además el cuerpo adosado deberá rematar en un parámetro de borde superior horizontal.
-En los casos que un mismo medianero coexista una situación de adosamiento con una de pareo, para el cálculo del porcentaje máximo del 30% de adosamiento, se descontará del deslinde común el tramo correspondiente al pareo.
