@@ -1,1 +1,0 @@
-Artículo segundo: Establézcase que los funcionarios designados actuarán en esta calidad siguiendo estrictamente el orden de prelación establecido en el resuelvo anterior, cuando quien le procede se encuentre por cualquier circunstancia impedido de ejercer la función.
