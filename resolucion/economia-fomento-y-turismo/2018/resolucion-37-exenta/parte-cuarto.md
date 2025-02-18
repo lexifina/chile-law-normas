@@ -1,1 +1,0 @@
-Artículo cuarto: Déjese sin efecto, a contar de la publicación en el Diario Oficial del presente acto administrativo, la resolución exenta N° 22, de 2010, que delega facultad de firmar resoluciones por orden del Conservador de Marcas del Instituto Nacional de Propiedad Industrial y su modificatoria, resolución exenta N° 287, de 2013, ambas de este Instituto.
