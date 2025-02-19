@@ -1,4 +1,0 @@
-1. Quienes vendan plaguicidas de uso agrícola deberán presentar al Servicio Agrícola y Ganadero, en los meses de enero y julio de cada año, una declaración de las cantidades de dichos productos que hayan vendido a los agricultores durante el semestre anterior al del mes en que se presenta la declaración. Deberán incluirse en la declaración las ventas efectuadas a los revendedores locales, los que no estarán afectos a la obligación de declarar.
-2. Los productos a que se refiere el número anterior se identificarán por su nombre comercial y número de inscripción en el Registro de Plaguicidas de Uso Agrícola y las ventas se expresarán en kilos o litros según corresponda, desglosadas por Regiones.
-3. La presente Resolución entrará en vigencia a contar desde el primer semestre del año 1998, por lo que la primera declaración deberá efectuarse durante el mes de julio de dicho año.
-4. Derógase la Resolución Nº 2.283 de 27 de octubre de 1981 de este Servicio.
