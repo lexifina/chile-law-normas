@@ -1,6 +1,6 @@
 # Resolución 71 EXENTA de 2021, Ministerio de Economía, Fomento y Turismo: OTORGA PERMISO EXTRAORDINARIO DE PESCA PARA LA UNIDAD DE PESQUERÍA DEL RECURSO LANGOSTINO COLORADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155459&idVersion=2021-02-03>
-- Date: 2021-02-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de febrero de 2021 (2021-02-03); publicada en el Diario Oficial el 3 de febrero de 2021, promulgada el 21 de enero de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1155459&idVersion=2025-02-21>
+- Date: 2025-02-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de febrero de 2025 (2025-02-21))
 - Text layer: html
 - Units: full text (no article headings found)
