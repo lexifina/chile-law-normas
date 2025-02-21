@@ -1,6 +1,6 @@
 # Resolución 1650 EXENTA de 2021, Ministerio de Economía, Fomento y Turismo: OTORGA PERMISO EXTRAORDINARIO DE PESCA PARA LA UNIDAD DE PESQUERÍA DEL RECURSO LANGOSTINO COLORADO Y DEJA SIN EFECTO RESOLUCIÓN EXENTA QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1161008&idVersion=2021-06-11>
-- Date: 2021-06-11 (LeyChile (BCN), versión «Texto Original» vigente desde el 11 de junio de 2021 (2021-06-11); publicada en el Diario Oficial el 11 de junio de 2021, promulgada el 28 de mayo de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1161008&idVersion=2025-02-21>
+- Date: 2025-02-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de febrero de 2025 (2025-02-21))
 - Text layer: html
 - Units: full text (no article headings found)
