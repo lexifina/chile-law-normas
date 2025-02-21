@@ -7,7 +7,6 @@ a) Reemplazar la tabla inserta en el resuelvo 1.1, por la siguiente:
 .
 b) Reemplazar tabla correspondiente a la nómina de postulantes seleccionados, que forma parte y que se adjunta a la resolución exenta Nº 281 de la Seremi Metropolitana de Vivienda y Urbanismo, de fecha 10 de febrero 2020, por la siguiente:
 .
-.
 c) Reemplazar la tabla inserta en el resuelvo 3., por la siguiente:
 .
 Establécese que la resolución exenta Nº 281 del Seremi Metropolitano de V. y U., de fecha 10 de febrero de 2020, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
