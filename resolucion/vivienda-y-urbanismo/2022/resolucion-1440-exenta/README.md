@@ -1,6 +1,6 @@
 # Resolución 1440 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011, Y SUS MODIFICACIONES, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDA CONSTRUIDA O PARA LA ASOCIACIÓN O ADSCRIPCIÓN A UNA VIVIENDA DE LA NÓMINA DE OFERTA, EN LAS REGIONES QUE INDICA, Y FACULTA LA HOMOLOGACIÓN DE SUBSIDIOS VIGENTES NO PAGADOS, OTORGADOS POR LOS LLAMADOS DEL PROGRAMA HABITACIONAL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, ALTERNATIVA INDIVIDUAL, REGULADO POR EL DS N° 49 (V. Y U.), DE 2011
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1183747&idVersion=2023-11-07>
-- Date: 2023-11-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de noviembre de 2023 (2023-11-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1183747&idVersion=2025-03-03>
+- Date: 2025-03-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de marzo de 2025 (2025-03-03))
 - Text layer: html
 - Units: full text (no article headings found)
