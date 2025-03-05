@@ -1,1 +1,1 @@
-Artículo transitorio.- El deber de incluir junto a los receptores de televisión digital terrestre una antena que permita su correcto funcionamiento, establecido en el artículo 2° de la presente Norma Técnica, será exigible a contar del 17 de marzo de 2025.
+Artículo transitorio.- El deber de incluir junto a los receptores de televisión digital terrestre una antena que permita su correcto funcionamiento, establecido en el artículo 2° de la presente Norma Técnica, será exigible a contar del 17 de abril de 2025.
