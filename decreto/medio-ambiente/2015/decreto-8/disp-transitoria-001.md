@@ -1,1 +1,0 @@
-Primero: Las calderas existentes, sometidas al decreto supremo Nº 78/2009, del MINSEGPRES, deberán continuar cumpliendo con las disposiciones allí establecidas, hasta la fecha en que entre en vigencia lo dispuesto en el Capítulo IV del presente Decreto.
