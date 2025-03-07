@@ -1,1 +1,0 @@
-Tercero: Las disposiciones de los artículos 32y 33 entrarán en vigencia, una vez que se modifique la Ordenanza General de Urbanismo y Construcciones, en el sentido de contemplar expresamente la posibilidad de modificar el estándar de exigencias de acondicionamiento térmico mediante un Plan de Prevención y, o Descontaminación Atmosférica.
