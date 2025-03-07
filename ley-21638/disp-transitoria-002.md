@@ -1,0 +1,1 @@
+Artículo segundo.- El Ministerio del Interior y Seguridad Pública deberá informar semestralmente a las comisiones de Hacienda de ambas cámaras, y a las comisiones de Seguridad Ciudadana y de Seguridad Pública de la Cámara de Diputados y del Senado, respectivamente, de manera desagregada y detallada por región, sobre la ejecución de los recursos asociados a esta ley.
