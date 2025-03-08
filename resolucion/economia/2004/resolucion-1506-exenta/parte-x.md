@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.506, de 1 de junio de 2004, de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para ampliar actividades pesqueras extractivas con la nave "Kings Bay", en el área marítima de la V a VII y IX a X Regiones, por fuera del área de reserva artesanal, donde podrá capturar con cerco, el recurso hidrobiológico Jibia.
