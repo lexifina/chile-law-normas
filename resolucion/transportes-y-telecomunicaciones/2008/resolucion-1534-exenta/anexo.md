@@ -1527,3 +1527,19 @@ requiera, con las
 distintas instituciones
 de emergencia y recursos
 comunales.
+1210 Fono La recepción de llamadas
+Emergencia por parte de la
+San Antonio Dirección de Seguridad
+Comunitaria de la
+Ilustre Municipalidad
+de San Antonio, la cual
+entre sus tareas
+contempla atender las
+llamadas vinculadas a
+situaciones de seguridad
+y emergencia que
+ocurran en la comuna
+de San Antonio,
+coordinando las acciones,
+según lo requiera la
+situación.
