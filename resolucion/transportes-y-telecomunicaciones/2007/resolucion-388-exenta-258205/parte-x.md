@@ -29,10 +29,6 @@ EXCLUSIVA
 AV. JOSÉ Av. Teniente Av. Walker Sólo calzada
 JOAQUÍN PÉREZ Cruz Martínez P-O
 e) SAN PABLO
-VÍA DESDE HASTA SENTIDO VÍA
-EXCLUSIVA
-SAN PABLO Av. La Barros Sólo calzada
-Estrella Arana P-O
 f) IRARRÁZAVAL
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
@@ -49,7 +45,7 @@ O'Higgins
 (Alameda)
 Si durante el período de aplicación del plan operacional de gestión de episodios críticos (GEC), conforme el DS N° 31, de 11 de octubre de 2016, del Ministerio del Medio Ambiente, que Establece Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana de Santiago, se declara, por la autoridad competente, condición de emergencia ambiental, operaran también como vías exclusivas de transporte público, las señaladas en el cuadro siguiente, conforme los tramos, sentidos de tránsito y horarios que allí se indican:
 Las referidas vías exclusivas funcionarán sólo mientras persista la declaración ambiental correspondiente, de lunes a viernes, excepto festivos.
-Sin perjuicio de lo anterior, el Secretario Regional, en la misma resolución que disponga la restricción vehicular que corresponda, según último dígito de placa patente, durante el aludido episodio de emergencia ambiental, podrá disponer que sólo parte de las vías y tramos indicados en el cuadro anterior, funcionen como vías exclusivas, como asimismo, podrá asignarles horarios de funcionamiento distintos a los establecidos.
+Sin perjuicio de lo anterior, el Secretario Regi onal, en la misma resolución que disponga la restricción vehicular que corresponda, según último dígito de placa patente, durante el aludido episodio de emergencia ambiental, podrá disponer que sólo parte de las vías y tramos indicados en el cuadro anterior, funcionen como vías exclusivas, como asimismo, podrá asignarles horarios de funcionamiento distintos a los establecidos.
 2.- Los vehículos que podrán circular por estas vías exclusivas serán los siguientes:
 a) Buses de servicios de transporte público
 urbano de pasajeros;
