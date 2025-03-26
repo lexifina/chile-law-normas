@@ -1,2 +1,0 @@
-Artículo primero: Modifícase el artículo primero de la resolución administrativa exenta Nº RAEX202200895, de 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño, fijándose el siguiente texto para la sección correspondiente a la nómina de conductores de la Secretaria Regional Ministerial de Economía, Fomento y Turismo, de la Región del Libertador Bernardo O'Higgins:
-Nómina de conductores:

@@ -1,1 +1,0 @@
-Artículo tercero: Se deja constancia de que las modificaciones a la cual se refieren los artículos precedentes tienen efecto retroactivo a contar del 18 de julio y 26 de agosto de esta anualidad, respectivamente, conforme a lo dispuesto en el artículo 52 de la ley Nº 19.880.
