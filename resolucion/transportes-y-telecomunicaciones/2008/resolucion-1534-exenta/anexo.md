@@ -1543,3 +1543,15 @@ de San Antonio,
 coordinando las acciones,
 según lo requiera la
 situación.
+1211 Fono Municipalidad de Villa
+Emergencia Alemana,la cual entre
+Villa sus tareas
+Alemana contempla atender las
+llamadas vinculadas a
+situaciones de
+seguridad y emergencia
+que ocurran en la
+comuna de Villa Alemana,
+coordinando las acciones,
+según lo requiera la
+situación.
