@@ -1,2 +1,0 @@
-Anótese, notifíquese y publíquese.- Por orden del Presidente de la República, Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.
-Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Angel Custodio Maulén Ríos, Subsecretario de Economía, Fomento y Reconstrucción.
