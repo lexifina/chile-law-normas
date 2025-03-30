@@ -1,1 +1,1 @@
-Artículo único: Los artículos 2º a 8º, ambos inclusive, de este decreto, comenzarán a regir treinta días después de la publicación de la última de las resoluciones de la Superintendencia de Electricidad y Combustibles a que se refieren las disposiciones permanentes de este decreto. El artículo 1º regirá desde la publicación de este decreto.
+Artículo UNICO (T).- Derogado.
