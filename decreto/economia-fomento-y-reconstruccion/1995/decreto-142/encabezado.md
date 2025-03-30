@@ -1,3 +1,0 @@
-DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 142 exento.- Santiago, 27 de julio de 1995.- Visto: Estos antecedentes: El oficio N° 11284-400 de fecha 6 de junio de 1995 del Instituto Nacional de Normalización; lo informado por el Sr. Superintendente de Electricidad y Combustibles mediante el Ord. N° 2.271, de fecha 30 de junio de 1995 y por la Secretaría Ejecutiva de la Comisión Nacional de Energía mediante el Ord. N° 623/95, de fecha 14 de julio de 1995; el D.F.L.
-N° 1, de Minería de 1978; el D.F.L. N° 88, de Hacienda de 1953, y lo previsto en el Decreto N° 654 de 1994, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
-Decreto:
