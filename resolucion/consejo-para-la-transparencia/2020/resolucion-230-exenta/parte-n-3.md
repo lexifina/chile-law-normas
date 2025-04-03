@@ -1,1 +1,0 @@
-3°. Publíquese la presente resolución exenta en el Diario Oficial, según lo dispuesto en la letra b) del artículo 48 de la ley N° 19.880 y en la página web de esta Corporación, sin perjuicio de su difusión a la ciudadanía a través de otros medios y soportes.
