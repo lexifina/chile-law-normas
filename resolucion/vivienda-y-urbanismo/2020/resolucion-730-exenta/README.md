@@ -1,6 +1,6 @@
 # Resolución 730 EXENTA de 2020, Ministerio de Vivienda y Urbanismo: COMPLEMENTA SELECCIÓN DE PROYECTOS CORRESPONDIENTES AL LLAMADO 2019 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN LA MODALIDAD REGULADA POR SU CAPÍTULO SEGUNDO, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES, PARA LAS REGIONES QUE SE INDICA, DISPUESTO POR LA RESOLUCIÓN N° 1.115 EXENTA (V. Y U.), DE 2019, Y LA SELECCIÓN DE PROYECTOS CORRESPONDIENTE AL LLAMADO REGIONAL A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DISPUESTO POR LA RESOLUCIÓN N° 798 (SEREMI MINVU O'HIGGINS), DE 2019
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1144971&idVersion=2021-08-24>
-- Date: 2021-08-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de agosto de 2021 (2021-08-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1144971&idVersion=2025-04-04>
+- Date: 2025-04-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de abril de 2025 (2025-04-04))
 - Text layer: html
 - Units: full text (no article headings found)
