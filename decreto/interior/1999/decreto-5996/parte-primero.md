@@ -1,1 +1,0 @@
-Artículo primero: Dispónese la creación de una Red de Conectividad y Comunicaciones del Estado (o INTRANET del Estado) que basada en el Protocolo IP proveerá servicios de interconexión a todos los Ministerios y Servicios Públicos que deberán integrarse a ella.
