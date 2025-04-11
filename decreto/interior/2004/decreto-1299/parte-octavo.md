@@ -1,1 +1,0 @@
-Artículo octavo: Para efectos del cumplimiento de las actividades, tareas y competencias que dispone el presente decreto como por el decreto supremo Nº 5.996, de Interior, de 1999, deberá entenderse como una misma la denominada Red de Conectividad y Comunicaciones del Estado y Red de Conectividad del Estado.
