@@ -1,2 +1,0 @@
-Artículo sexto: Las redes interconectadas deberán operar basadas en protocolos y estándares abiertos para redes de paquetes, debiendo ser compatibles con las normas y estándares de Internet Protocol (IP) o aquellas que le reemplacen.
-Todas las redes interconectadas deberán cumplir con las recomendaciones y estándares internacionales emitidos por ISO (International Organization for Standardization), IEEE (Institute of Electrical and Electronic Engineers de los EE.UU.) y los estándares técnicos que en concordancia emita el Ministerio del Interior.
