@@ -1,1 +1,0 @@
-Artículo quinto: Será función del Ministerio Secretaría General de la Presidencia fijar políticas generales y actuar como instancia de coordinación interministerial en lo relativo a la proposición de los contenidos de información de la Red de Conectividad y Comunicaciones del Estado que se crea, labores que ejercerá con cargo a los fondos que para estos efectos se le proporcione.

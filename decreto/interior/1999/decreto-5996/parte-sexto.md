@@ -1,1 +1,0 @@
-Artículo sexto: Declárase que el presente decreto tendrá trámite extraordinario de urgencia, atendida la inmediata iniciación que requiere la implementación y puesta en marcha de la Red de Conectividad de Comunicaciones para el Estado o INTRANET que se crea.
