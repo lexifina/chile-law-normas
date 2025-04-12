@@ -1,1 +1,0 @@
-Tercero: Déjase sin efecto, una vez totalmente tramitado el presente acto administrativo, la resolución exenta Nº 311, de 2020 , de la Subsecretaría de Servicios Sociales, que aprueba formato y guía de aplicación de la Ficha Básica de Emergencia "FIBE".
