@@ -25,20 +25,21 @@ TÍTULO XI Del Servicio Local de Educación Pública de Chiloé
 CAPÍTULO III Servicios Locales de Educación Pública que entrarán en funcionamiento en el año 2025
 TÍTULO I Del Servicio Local de Educación Pública del Litoral
 TÍTULO II Del Servicio Local de Educación Pública Hanga Roa
-TÍTULO III Del Servicio Local de Educación Pública de Manquehue
+TÍTULO III Del Servicio Local de Educación Pública de Manquehue.- Suprimido.
 TÍTULO IV Del Servicio Local de Educación Pública de La Quebrada
 TÍTULO V Del Servicio Local de Educación Pública de Talagante
-TÍTULO VI Del Servicio Local de Educación Pública de Costa Colchagua
+TÍTULO VI Del Servicio Local de Educación Pública de Costa Colchagua.- Suprimido.
 TÍTULO VII Del Servicio Local de Educación Pública de Los Cerezos
-TÍTULO VIII Del Servicio Local de Educación Pública de Maule Valle
+TÍTULO VIII Del Servicio Local de Educación Pública de Maule Valle.- Suprimido.
 TÍTULO IX Del Servicio Local de Educación Pública de Los Copihues
 TÍTULO X Del Servicio Local de Educación Pública del Reloncaví
-TÍTULO XI Suprimido.
+TÍTULO XI Del Servicio Local de Educación Pública de Chacabuco
+TÍTULO XII Del Servicio Local de Educación Pública de Los Viñedos
 CAPÍTULO IV Servicios Locales de Educación Pública que entrarán en funcionamiento en el año 2026
 TÍTULO I Del Servicio Local de Educación Pública de Choapa
 TÍTULO II Del Servicio Local de Educación Pública del Limarí
-TÍTULO III Del Servicio Local de Educación Pública de Chacabuco
-TÍTULO IV Del Servicio Local de Educación Pública de Los Viñedos
+TÍTULO III Del Servicio Local de Educación Pública de Costa Colchagua
+TÍTULO IV Del Servicio Local de Educación Pública de Maule Valle
 TÍTULO V Del Servicio Local de Educación Pública de Maipo Sur
 TÍTULO VI Del Servicio Local de Educación Pública de Mapocho
 TÍTULO VII Del Servicio Local de Educación Pública de Cachapoal Costa
@@ -58,3 +59,4 @@ TÍTULO VIII Del Servicio Local de Educación Pública de Malleco Costa
 TÍTULO IX Del Servicio Local de Educación Pública de Malleco Cordillera
 TÍTULO X Del Servicio Local de Educación Pública de Ranco
 TÍTULO XI Del Servicio Local de Educación Pública de Osorno
+TÍTULO XII Del Servicio Local de Educación Pública Manquehue

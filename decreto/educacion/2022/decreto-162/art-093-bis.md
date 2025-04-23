@@ -1,0 +1,1 @@
+Artículo 93 bis.- Se denominará Servicio Local de Educación Pública de Los Viñedos (en adelante también "Servicio Local de Los Viñedos") al Servicio Local de Educación Pública de la Región Metropolitana señalado en el numeral 12. del artículo 12 del decreto N° 73, de 2018, del Ministerio de Educación.
