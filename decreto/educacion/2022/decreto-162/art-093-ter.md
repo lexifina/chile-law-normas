@@ -1,0 +1,1 @@
+Artículo 93 ter.- El ámbito de competencia territorial del Servicio Local de Los Viñedos comprenderá las comunas de Puente Alto, Pirque y San José de Maipo, y tendrá su domicilio en la comuna de Puente Alto.
