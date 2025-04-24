@@ -3,7 +3,7 @@ Núm. 1.018.- Santiago, 16 de abril de 2013.- Vistos: Lo establecido en los art�
 Considerando:
 Que, acorde con lo previsto en el citado inciso segundo, del artículo 1º, del DFL Nº 22, de 1959, del Ministerio del Interior, modificado por el artículo 27, de la ley Nº 20.502, el Subsecretario del Interior tiene la calidad de Jefe Superior del Servicio de Gobierno Interior.
 Que, conforme a lo dispuesto en el artículo 3º, de Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, los Órganos de la Administración del Estado se encuentran obligados a observar, entre otros, los principios de eficiencia y eficacia.
-Que, en consecuencia, es preciso facilitar el expedito funcionamiento de las Intendencias y Gobernaciones, dado que aquél se podría ver entorpecido por la necesidad de resolver determinadas materias de ordinario acaecimiento, por parte de la Jefatura Superior del Servicio de Gobierno Interior.
-Que, lo señalado precedentemente se ve agudizado por la distancia geográfica que separa a las diversas Intendencias y Gobernaciones de esta Jefatura Superior.
-Que, a fin de asegurar los propósitos antes enunciados, es menester delegar en Intendentes Regionales y Gobernadores Provinciales determinadas atribuciones.
+Que, en consecuencia, es preciso facilitar el expedito funcionamiento de las Intendencias y Delegaciones Presidenciales Provinciales, dado que aquél se podría ver entorpecido por la necesidad de resolver determinadas materias de ordinario acaecimiento, por parte de la Jefatura Superior del Servicio de Gobierno Interior.
+Que, lo señalado precedentemente se ve agudizado por la distancia geográfica que separa a las diversas Intendencias y Delegaciones Presidenciales Provinciales de esta Jefatura Superior.
+Que, a fin de asegurar los propósitos antes enunciados, es menester delegar en Delegados Presidenciales Regionales y Delegados Presidenciales Provinciales determinadas atribuciones.
 Resuelvo:
