@@ -1,2 +1,0 @@
-Anótese, comuníquese, regístrese en esta repartición pública y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Nicolás Grau Veloso, Ministro de Economía, Fomento y Turismo.- Carlos Montes Cisternas, Ministro de Vivienda y Urbanismo.- Juan Carlos Muñoz Abogabir, Ministro de Transportes y Telecomunicaciones.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.
-Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Montserrat Castro Hermosilla, Subsecretaria de Economía y Empresas de Menor Tamaño (S).
