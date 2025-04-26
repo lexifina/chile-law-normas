@@ -1,0 +1,4 @@
+LEY NÚM. 21.741
+MODIFICA DIVERSOS CUERPOS LEGALES CON EL OBJETO DE ATENDER FENÓMENOS URBANOS CONSOLIDADOS EN EL TERRITORIO, URGENTES, QUE AFECTAN A LA POBLACIÓN
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
