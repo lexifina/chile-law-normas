@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto que modifica diversos cuerpos legales con el objeto de atender fenómenos urbanos consolidados en el territorio, urgentes, que afectan a la población, correspondiente al boletín N° 16.772-14
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control de constitucionalidad respecto de los incisos primero, décimo, undécimo, duodécimo y decimotercero del artículo segundo transitorio, y de los incisos sexto y séptimo del artículo tercero transitorio del proyecto ley, en el proceso Rol N° 16.178-25-CPR.
+Se declara:
+Que esta magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de los incisos primero, décimo, undécimo, duodécimo y décimo tercero, del artículo segundo transitorio; incisos sexto y séptimo, del artículo tercero transitorio del proyecto de ley que modifica diversos cuerpos legales con el objeto de atender fenómenos urbanos consolidados en el territorio, urgentes, que afectan a la población, correspondiente al boletín N° 16.772-14, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 31 de marzo de 2025.- María Angélica Barriga Meza, Secretaria Abogado.
