@@ -281,11 +281,11 @@ a) Calicatas:
 . Se evitarán puentes térmicos en estructuras metálicas conformadas por perfiles abiertos, rellenándolos con material aislante.
 . No se aceptan aislantes a granel o sueltos.
 . El material aislante térmico se debe almacenar protegido de la intemperie y la humedad. Además, se debe instalar sin forzarlo, manteniendo su densidad de fabricación. Para asegurar la continuidad de la aislación térmica, se debe traslapar el aislante en los puntos de unión.
-1.6.3. Ventilación y Condensación
+1.6.3. Ventilación y Condensación.
 . Para cada caso particular, según ubicación geográfica, diseño (sistema constructivo y grado de ventilación) y uso de la vivienda (generación de vapor de agua y calor), se deberá asegurar la disminución del riesgo de condensación superficial e intersticial en muros. El análisis del riesgo de condensación será realizado en base a la NCh 1973.
 . En el caso de requerir barreras de vapor para disminuir el riesgo de condensación intersticial, es necesario asegurar su continuidad y su instalación debe realizarse bajo el revestimiento interior o sobre éste. En el caso de utilizar pinturas como barrera de vapor, éstas sólo podrán ejecutarse sobre el revestimiento interior y con el adecuado tratamiento de juntas entre placas, de acuerdo a las indicaciones o especificaciones técnicas del fabricante del material de revestimiento, para impedir la discontinuidad de la barrera.
 . Los muros deberán considerar un tratamiento hidrófugo que impida el paso de la humedad exterior al interior del muro y que permita el paso del vapor de agua desde el interior, esto podrá estar contenido en la solución de revestimiento o paquete constructivo y en ningún caso debe ser instalado hacia el interior de la vivienda.
-. En cocina y baño se debe instalar extractores de aire forzados con higrostato, en caso contrario, es necesario incluir algún sistema pasivo que asegure el mínimo de renovaciones requeridas para eliminar la producción de vapor al interior de los ambientes, según cálculo y aprobado por Serviu.
+. En cocina y baño se debe instalar extractores de aire forzados con control de higrostato, seteados al 60%.
 1.6.4. Condiciones de Seguridad Contra Incendios
 . Todos los elementos que conforman la vivienda deben cumplir con las condiciones de seguridad contra incendios indicadas en la OGUC, que determina también la resistencia al fuego requerida para cada uno de los elementos.
 . El número de pisos de la edificación se determina de acuerdo a lo que define la ordenanza como "Primer piso" y lo que establece para la determinación del número de pisos, independiente de la existencia de accesos intermedios.
@@ -493,17 +493,16 @@ a) Calicatas:
 . Se debe incluir en puerta de baño, una rejilla o celosía de ventilación de mínimo 225 cm2 ubicada a 15cm del borde inferior de la puerta. Esta celosía debe ser instalada sobre una perforación mínima de 165 cm2 y debe ser concordante con la dimensión de la rejilla colocada.
 . La puerta de baño debe considerar impermeabilización en la cara interior.
 . Todas las puertas deben consultar topes, ya sea en piso, muro o la misma puerta.
-3.4. VENTANAS
-. En recintos habitables se debe considerar un tamaño mínimo de ventana de un 15% de la superficie del recinto que sirve, con un mínimo de 1m2 y la apertura total de al menos el 50% del paño, no obstante lo anterior, Serviu podrá evaluar un área de apertura mínima correspondiente al 25% del paño, en consideración a las características del clima donde se emplace el proyecto.
-. En recintos no habitables (baño y cocina) que consulten ventanas, se debe considerar un tamaño no menor al 8% de la superficie del recinto, con un ancho mínimo de 0,45 m, con celosía transparente con operador de cierre, con un mínimo de 3 láminas o ventana practicable.
+3.4. VENTANAS.
+. En recintos habitables se debe considerar un tamaño mínimo de ventana de un 15% de la superficie del recinto que sirve, con un mínimo de 1 m² y la apertura total de al menos el 50% del paño, no obstante lo anterior, Serviu podrá evaluar un área de apertura mínima correspondiente al 25% del paño, en consideración a las características del clima donde se emplace el proyecto.
+. En recintos no habitables (baño y cocina) que consulten ventanas, se debe considerar un tamaño no menor al 8% de la superficie del recinto, con un ancho mínimo de 0,45 m.
 . Se debe considerar sistema de desagüe hacia el exterior para aguas de condensación superficial interior. No se aceptan soluciones in situ.
 . Se requiere garantizar la impermeabilidad al agua de las ventanas. Considerar todos los traslapes, burletes y sellos necesarios para asegurar su cumplimiento.
 . Para el control de infiltraciones de aire todas las ventanas deben considerar un sello de silicona neutra por dentro de la vivienda, y un sello elastomérico en base a poliuretano por fuera de la vivienda. Estos sellos se deberán instalar en toda el área de contacto entre el marco de la ventana y el muro, de acuerdo a las especificaciones del fabricante.
-. Para el control de infiltraciones de aire, en el caso de ventanas correderas, se debe considerar un burlete adhesivo de caucho perfil E, colocado sobre todo el riel interior del marco de la ventana y un burlete de caucho adhesivo perfil P instalado por todo el resto del perímetro del marco, por ambos costados del perfil que lo constituye de acuerdo a las instrucciones del fabricante.
-. Para el caso de ventanas abatibles se deberá instalar un burlete perfil P por todo el perímetro del marco interior de la ventana, en la zona de contacto entre la hoja y el marco. Este burlete deberá ser instalado de forma continua, de acuerdo a las especificaciones del fabricante.
 . Todas las ventanas deben contar con seguro, de acuerdo a la materialidad de la solución especificada. Para el caso de ventanas de corredera y de guillotina, además debe considerar tiradores para todas las hojas móviles.
-. La ventana instalada debe corresponder a la dimensión del rasgo especificado en planos. No se acepta más de 5mm de sello en los contornos de la ventana.
-. Todas las ventanas deben permitir el fácil acceso para la limpieza de la totalidad del vidrio por el exterior. No se aceptan soluciones de ventanas de fierro.
+. La ventana instalada debe corresponder a la dimensión del rasgo especificado en planos. No se acepta más de 5 mm de sello en los contornos de la ventana.
+. Todas las ventanas deben permitir el fácil acceso para la limpieza de la totalidad del vidrio por el exterior.
+. No se aceptan soluciones de ventanas de fierro.
 3.5. QUINCALLERÍA
 3.5.1. Cerraduras de puertas
 . Todas las cerraduras deben cumplir con la norma respectiva.
@@ -579,6 +578,15 @@ Todas las Instalaciones deben diseñarse y ejecutarse cumpliendo con la normativ
 A continuación, se establecen requisitos mínimos obligatorios que pueden estar sobre el estándar normativo en cada una de las especialidades. En caso de existir contradicciones con la normativa específica vigente, primará lo establecido en esta última.
 Los proyectistas serán los profesionales competentes definidos por los reglamentos respectivos, así como los instaladores deberán ser autorizados por los organismos correspondientes.
 Los artefactos, aparatos, accesorios y materiales en general deben estar certificados por el organismo correspondiente.
+Las obras deberán ejecutarse en estricto apego a este Itemizado y a la normativa vigente aplicable en cada caso y en complemento a las recomendaciones del fabricante de los productos respectivos, sin perjuicio de lo anterior, se deberán respetar las siguientes consideraciones:
+. Los tubos deben estar uniformemente apoyados sobre una superficie plana cuando se instalan en el proyecto.
+. La superficie del transporte debe estar libre de elementos con filos o cortantes.
+. Los tubos deben estar sujetos o amarrados sólo con bandas o cuerdas textiles o de Nylon, cuando sea necesario.
+. Se deberá proteger los tubos de los rayos ultravioleta, la lluvia y los impactos de obra, especialmente en su superficie y los extremos (verificando que no existan grietas).
+. Cargue y/o descargue de los tubos debe ejecutarse evitando golpes o caídas violentas, que dañen la superficie y los extremos.
+. Los tubos deben ser acopiados sobre una superficie plana.
+. Antes de instalar los tubos, asegurar que están limpios, secos y libre de cualquier humedad, especialmente en área a soldar y/o unir.
+. El proceso de unión y/o termofusión debe ser realizado conforme a Ficha Técnica del producto.
 4.1. AGUA POTABLE DOMICILIARIA
 4.1.1. General
 . Para zonas dentro de áreas concesionadas o con factibilidad de extensión de redes, no se aceptan soluciones particulares de agua potable para dar solución a subdivisiones de terreno.
@@ -590,6 +598,7 @@ Los artefactos, aparatos, accesorios y materiales en general deben estar certifi
 . Toda la grifería debe contar con un diseño de corte efectivo.
 . La ubicación de los artefactos debe ser coincidente en los proyectos de arquitectura e instalaciones.
 . Para la red de distribución se debe considerar como mínimo una dotación de 150lt/hab/día.
+. Las instalaciones de agua potable que se proyecten en materialidades como PP-R o PP-RCT, PVC y CPVC, deberán ser ejecutadas por mano de obra especializada, que cuente con los conocimientos específicos, capacitados en instituciones reconocidas OTIC y OTEC registradas en Sence. Las materialidades deberán cumplir con la normativa nacional vigente. El PP-R o PP-RCT deberá cumplir con la NCh 3151/1, el PVC con la NCh 1721 y el CPVC con la NCh 3161/1.
 4.1.2. Factibilidad
 . Se debe considerar para todas las viviendas, áreas verdes y equipamiento comunitario indicando si existen obras adicionales. Puede ser demostrada mediante boletas de servicios en caso de CSP o DP.
 . En zonas fuera del área de concesión de una empresa sanitaria o donde no exista red pública en frente de la propiedad o inmueble, deberá construirse solución particular de agua potable, la que deberá ser aprobada y autorizada por la Seremi de Salud respectiva.
@@ -774,6 +783,10 @@ d. Para la cocina se deja el arranque equipado con su correspondiente válvula d
 . Los cierros dependiendo de su materialidad deben considerar protección contra los agentes medio ambientales.
 5.4. PROYECTO DE EVACUACIÓN DE BASURAS
 . Es requisito para los proyectos de edificación en altura, contar con un sistema y evacuación de basura, el cual deberá obtener la aprobación de la Seremi de Salud respectiva cumpliendo con los requisitos específicos que cada una exija y con lo que indica la resolución Nº 7.328/76 del Ministerio de Salud, "Aprobación de proyectos de salas de basura en edificios elevados".
+5.5. CIRCULACIONES.
+. En circulaciones exteriores aéreas (del nivel 2 hacia arriba) y cajas de escala en edificaciones en altura, se deberá utilizar pavimentos de terminación antideslizante que generen superficies opacas y uniformes.
+. No se aceptan terminaciones traslucidas.
+. La unión entre los elementos que conformen la circulación deberá ser pareja, continua y sin diferencias de nivel.
 6. URBANIZACIÓN
 6.1. LOTEOS Y CONDOMINIOS
 Se aplicarán las normas y consideraciones de diseño establecidas en el artículo 2.2.4 y 2.6.17. de la OGUC, las ordenanzas locales, los instrumentos de planificación territorial, el Redevu, el Manual de Señalización de Tránsito, MST. En caso que los Instrumentos de Planificación Territorial o las Ordenanzas Municipales locales vigentes exijan mayores estándares, sus disposiciones prevalecen por sobre las señaladas.
