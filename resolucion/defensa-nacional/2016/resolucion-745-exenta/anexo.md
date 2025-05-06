@@ -16,10 +16,16 @@ ALCANCE VISUAL EN LA PISTA (RVR).
 Distancia hasta la cual el piloto de una aeronave que se encuentra sobre el eje de una pista puede ver las señales de superficie de la pista o las luces que la delimitan o que señalan su eje.
 ALTITUD DE DECISIÓN (DA) O ALTURA DE DECISIÓN (DH).
 Altitud o altura especificada en una operación de aproximación por instrumentos 3D, a la cual debe iniciarse una maniobra de aproximación frustrada si no se ha establecido la referencia visual requerida para continuar la aproximación.
+Nota 1 Para la altitud de decisión (DA) se toma como referencia el nivel medio del mar y para la altura de decisión (DH), la elevación del umbral.
+Nota 2 La referencia visual requerida significa aquella sección de las ayudas visuales o del área de aproximación que debería haber estado a la vista durante tiempo suficiente para que el piloto pudiera hacer una evaluación de la posición y de la rapidez del cambio de posición de la aeronave, en relación con la trayectoria de vuelo deseada. En operaciones de Categoría III con altura de decisión, la referencia visual requerida es aquella especificada para el procedimiento y operación particulares.
+Nota 3. Cuando se utilicen estas dos expresiones, pueden citarse convenientemente como "altitud/altura de decisión" y abreviarse en la forma "DA/H
 ALTITUD DE FRANQUEAMIENTO DE OBSTÁCULOS (OCA) O ALTURA DE FRANQUEAMIENTO DE OBSTÁCULOS (OCH).
 La altitud más baja o la altura más baja por encima de la elevación del umbral de la pista pertinente o por encima de la elevación del aeródromo, según corresponda, utilizada para respetar los correspondientes criterios de franqueamiento de obstáculos.
 ALTITUD MÍNIMA DE DESCENSO (MDA) O ALTURA MÍNIMA DE DESCENSO (MDH).
 Altitud o altura especificada en una operación de aproximación por instrumentos 2D o en una operación de aproximación en circuito, por debajo de la cual no debe efectuarse el descenso sin la referencia visual requerida.
+Nota 1: Para la altitud mínima de descenso (MDA) se toma como referencia el nivel medio del mar y para la altura mínima de descenso (MDH), la elevación del aeródromo o la elevación del umbral, si éste estuviera a más de 2 metros (7 pies) por debajo de la elevación de aeródromo. Para la altura mínima de descenso en aproximaciones en circuito se toma como referencia la elevación del aeródromo.
+Nota 2: La referencia visual requerida significa aquella sección de las ayudas visuales o del área de aproximación que debería haber estado a la vista durante tiempo suficiente para que el piloto pudiera hacer una evaluación de la posición y de la rapidez del cambio de posición de la aeronave, en relación con la trayectoria de vuelo deseada. En el caso de la aproximación en circuito, la referencia visual requerida es el entorno de la pista.
+Nota 3: Cuando se utilicen estas dos expresiones, pueden citarse convenientemente como "altitud/altura mínima de descenso" y abreviarse en la forma "MDA/H.
 APROBACIÓN ESPECÍFICA.
 Aprobación documentada en las especificaciones relativas a las operaciones para las operaciones de transporte aéreo comercial o en la lista de aprobaciones específicas para operaciones no comerciales.
 APROXIMACIÓN FINAL EN DESCENSO CONTINUO (CDFA).
@@ -141,8 +147,10 @@ MOTOR.
 Unidad que se utiliza o se tiene la intención de utilizar para propulsar una aeronave. Consiste, como mínimo, en aquellos componentes y equipos necesarios para el funcionamiento y control, pero excluye las hélices/los rotores (si corresponde).
 NAVEGACIÓN BASADA EN LA PERFORMANCE (PBN).
 Requisitos para la navegación de área basada en la performance que se aplican a las aeronaves que realizan operaciones en una ruta ATS, en un procedimiento de aproximación por instrumentos o en un espacio aéreo designado.
+Nota: Los requisitos de performance se expresan en las especificaciones para la navegación (especificaciones RNAV y RNP) en función de la precisión, integridad, continuidad, disponibilidad y funcionalidad necesarias para la operación propuesta en el contexto de un concepto para un espacio aéreo particular.
 NAVEGACIÓN DE ÁREA (RNAV).
 Método de navegación que permite la operación de aeronaves en cualquier trayectoria de vuelo deseada, dentro de la cobertura de las ayudas para la navegación basadas en tierra o en el espacio, o dentro de los límites de capacidad de las ayudas autónomas, o una combinación de ambas.
+Nota: La navegación de área incluye la navegación basada en la performance, así como otras operaciones no incluidas en la definición de navegación basada en la performance
 NOCHE.
 Las horas comprendidas entre el fin del crepúsculo civil vespertino y el comienzo del crepúsculo civil matutino, o cualquier otro período entre la puesta y la salida del sol que prescriba la autoridad correspondiente.
 OPERACIÓN.
@@ -155,6 +163,9 @@ OPERACIONES DE APROXIMACIÓN POR INSTRUMENTOS.
 Aproximación o aterrizaje en que se utilizan instrumentos como guía de navegación basándose en un procedimiento de aproximación por instrumentos. Hay dos métodos para la ejecución de operaciones de aproximación por instrumentos:
 a) una operación de aproximación por instrumentos bidimensional (2D), en la que se utiliza guía de navegación lateral únicamente; y
 b) una operación de aproximación por instrumentos tridimensional (3D), en la que se utiliza guía de navegación tanto lateral como vertical.
+Nota: Guía de navegación lateral y vertical se refiere a la guía proporcionada por:
+a) una radioayuda terrestre para la navegación; o bien
+b) datos de navegación generados por computadora a partir de ayudas terrestres, con base espacial, autónomas para la navegación o una combinación de las mismas.
 OPERACIONES EN CONDICIONES DE BAJA VISIBILIDAD (LVO).
 Operaciones de aproximación con un RVR inferior a 550 m y/o con una DH inferior a 60 m (200 ft) u operaciones de despegue con un RVR inferior a 400 m.
 ORGANIZACIÓN DE MANTENIMIENTO APROBADA (OMA).
@@ -168,7 +179,9 @@ Período que comienza cuando se requiere que un miembro de la tripulación de vu
 PILOTO AL MANDO.
 Piloto designado por el explotador, o por el propietario en el caso de la aviación general, para estar al mando y encargarse de la realización segura de un vuelo.
 PLAN DE VUELO.
-Información especificada que, respecto a un vuelo proyectado o a parte de un vuelo de una aeronave, se somete a las dependencias de los servicios de tránsito aéreo.
+Información especificada respecto a un vuelo o a parte de un vuelo previsto de una aeronave.
+Nota 1: El término "plan de vuelo" puede ir acompañado de los adjetivos "preliminar", "presentado", "actualizado" u "operacional" a fin de señalar el contexto y las diferentes etapas de un vuelo.
+Nota 2: Cuando se utilizan las palabras "mensaje de" delante de esta expresión, se refiere al contenido y formato de los datos del plan de vuelo tal como han sido transmitidos
 PLAN OPERACIONAL DE VUELO.
 Plan del explotador para la realización segura del vuelo, basado en la consideración de la performance del helicóptero, en otras limitaciones de utilización y en las condiciones previstas pertinentes a la ruta que ha de seguirse y a los helipuertos de que se trate.
 PRINCIPIOS RELATIVOS A FACTORES HUMANOS.
@@ -183,6 +196,9 @@ Procedimiento de aproximación de precisión (PA).
 Procedimiento de aproximación por instrumentos, basado en sistemas de navegación (ILS, MLS, GLS, y SBAS CAT I), diseñado para operaciones de aproximación por instrumentos 3D de Tipo A o B.
 PROGRAMA DE MANTENIMIENTO.
 Documento que describe las tareas concretas de mantenimiento programadas y la frecuencia con que han de efectuarse y procedimientos conexos, por ejemplo, el programa de fiabilidad, que se requieren para la seguridad de las operaciones de aquellas aeronaves a las que se aplique el programa.
+PROPÓSITO
+Establecer la normativa técnica de las Operaciones Comerciales en Helicópteros que, derivada del Reglamento DAR 06 "Operaciones de Aeronaves" y basada en el Anexo 6 Parte 3 "Operación de Aeronaves: Operaciones internacionales - Helicópteros" de OACI, regule el tránsito aéreo, las maniobras de vuelo, el movimiento de este tipo de aeronaves en la superficie y la utilización del espacio aéreo dentro del territorio nacional y espacios aéreos delegados.
+Asimismo, fijar pautas, requisitos, obligaciones y restricciones a cumplir para obtener una autorización de operación, de las aeronaves del tipo Helicópteros, a fin de mantener los niveles de seguridad operacionales adecuados.
 PUNTO DE DECISIÓN PARA EL ATERRIZAJE (LDP).
 Punto que se utiliza para determinar la performance de aterrizaje y a partir del cual, al ocurrir una falla de motor en dicho punto, se puede continuar el aterrizaje en condiciones de seguridad o bien iniciar un aterrizaje interrumpido.
 PUNTO DE DECISIÓN PARA EL DESPEGUE (TDP).
@@ -231,6 +247,14 @@ Nota: Para fines de esta norma se entiende por operador al explotador de la aero
 135.5 (b) Los Inspectores serán funcionarios de la DGAC y contarán con una credencial que los identifique como tales.
 (c) Los Inspectores tendrán respectivamente durante las fiscalizaciones que efectúen, la facultad de:
 (d) Los Operadores deberán otorgar facilidades a los Inspectores para que en el cumplimiento de sus funciones tengan acceso a la aeronave, cabina de mando siempre que la operación lo permita, facilidades para verificar las licencias del personal aeronáutico y tengan el derecho de inspeccionar toda la documentación relacionada con las operaciones, tanto a bordo de los aviones como en las dependencias de tierra.
+Nota: La velocidad citada anteriormente puede medirse por instrumentos o bien lograrse mediante un procedimiento indicado en el manual de vuelo.
+AUTORIDAD ATS COMPETENTE
+La autoridad apropiada designada por la DGAC responsable de proporcionar los servicios de tránsito aéreo en el espacio aéreo de que se trate.
+PLAN DE VUELO PRESENTADO (FPL O EFPL)
+Último plan de vuelo presentado por el piloto, un explotador o un representante designado, para ser utilizado por las dependencias ATS.
+Nota: La abreviatura FPL indica un plan de vuelo presentado, intercambiado mediante el servicio fijo aeronáutico, mientras que la abreviatura eFPL indica un plan de vuelo presentado, intercambiado mediante los servicios FF-ICE. El eFPL permite el intercambio de información adicional que no se incluye en el FPL.
+PLAN DE VUELO PRELIMINAR (PFP)
+Información relativa a un vuelo presentada por un explotador o un representante designado para planificar un vuelo en colaboración antes de presentar un plan de vuelo.
 135.7 APROBACIÓN ESPECÍFICA
 (a) El piloto al mando no realizará operaciones para las cuales se requiera una aprobación específica según se especifica en (b) siguiente, a menos que dicha aprobación haya sido otorgada por la DGAC o el Estado de Matrícula. Las aprobaciones específicas seguirán el formato de Apéndice 14 y contendrán por lo menos la información que se enumera en dicho Apéndice.
 (b) A partir del 20 nov 2025, las siguientes actividades requerirán de una Aprobación Específica.
@@ -242,6 +266,10 @@ Nota: Para fines de esta norma se entiende por operador al explotador de la aero
 (6) Mercancías peligrosas; y
 (7) Otras que defina el Estado.
 135.9 Eliminado.
+Nota: Los términos autorización, aprobación y aceptación se describen como sigue:
+1. Autorización: faculta a un explotador, propietario o piloto al mando para realizar las operaciones autorizadas. Las autorizaciones pueden ser en forma de aprobaciones específicas, aprobaciones o aceptaciones.
+2. Aprobación: constituye una constatación o determinación de cumplimiento de las normas pertinentes. La aprobación se demostrará mediante la firma del funcionario que aprueba, la expedición de un documento o certificado, u otra medida oficial que adopte el Estado.
+3. Aceptación: Se utiliza el concepto como método oficial para garantizar que el Estado ha examinado todos los aspectos críticos de la certificación del explotador antes de la expedición oficial del AOC
 CAPÍTULO B
 REGLAS GENERALES DE OPERACIÓN
 135.101 (a) El Operador se cerciorará que:
@@ -842,6 +870,7 @@ Deben considerarse diversos factores para decidir sobre el contenido del botiqu�
 APÉNDICE 7
 INFORME DE DIFICULTADES EN SERVICIO (IDS)
 (b) (1) Todo operador que opere helicópteros cuyo peso máximo de despegue sea de más de 3.175 Kg., deberá notificar simultáneamente a la DGAC (SDTP/SDA, según corresponda), y a la Organización responsable del Diseño de Tipo de su helicóptero o a la persona u organización del diseño de una modificación o reparación cuando corresponda, su experiencia operacional y de mantenimiento a través de un "Informe de Dificultades en Servicio" (IDS).
+(2) Para efectos de este apéndice, la expresión "durante el vuelo" implica el período comprendido en "Tiempo de Vuelo", como se establece en Definiciones
 APÉNDICE N° 10
 MANUAL DEL SISTEMA DE ANÁLISIS Y VIGILANCIA CONTINUA
 a. Este Manual deberá contener la información especificada en este apéndice. La información del manual deberá ser ordenada y clara para proporcionar al personal involucrado en el sistema SAVIC la información necesaria para que pueda cumplir sus diversas funciones de manera efectiva de conformidad con los requisitos de aeronavegabilidad requeridos por esta DAN. El manual deberá contener un anexo con referencias cruzadas que será usada como un índice, con una explicación de dónde el manual aborda cada tema. El MSAVIC también, podrá ser parte del MCM, sin perjuicio del cumplimiento de este apéndice.
@@ -1076,6 +1105,6 @@ g) cualificaciones y experiencia del piloto; y
 h) manual de operaciones, que incluya limitaciones, procedimientos de emergencia, rutas o áreas de operaciones, la MEL y los procedimientos normales relacionados con el equipo.
 5. APROBACIÓN PARA LAS OPERACIONES Y REQUISITOS DEL PROGRAMA DE MANTENIMIENTO
 5.1 La aprobación para las operaciones de helicópteros en Clase de performance 3 en IMC especificada en un certificado de explotador de servicios aéreos o un documento equivalente debería incluir las combinaciones particulares de célula y motor, incluso la norma de diseño de tipo vigente para esas operaciones, los helicópteros específicos aprobados y las áreas o rutas en que se realizarán esas operaciones.
-5.2 El manual del explotador sobre control del mantenimiento debería incluir una declaración de certificación del equipo adicional requerido, y del programa de mantenimiento y fiabilidad para dicho equipo, incluido el motor.
+5.2 El manual del explotador sobre control del mantenimiento debería incluir una declaración de cert i ficación del equipo adicional requerido, y del programa de mantenimiento y fiabilidad para dicho equipo, incluido el motor.
 APÉNDICE 14
 APROBACIÓN ESPECÍFICA
