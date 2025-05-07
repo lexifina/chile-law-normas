@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo sobre Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno del Estado Federal de Austria", suscrito en Santiago, Chile, el 7 de abril de 2022, que entró en vigor el 22 de diciembre de 2024; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
