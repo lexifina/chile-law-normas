@@ -3,7 +3,6 @@ Artículo primero. Fíjanse las siguientes obras de ampliación, referidas a los
 El siguiente cuadro presenta las obras de ampliación contenidas en el Plan de Expansión del Sistema de Transmisión Nacional, las que deberán dar inicio a su licitación, adjudicación y construcción, conforme se indica a continuación:
 Tabla 1: Obras de Ampliación del Sistema de Transmisión Nacional
 .
-.
 El plazo constructivo se entenderá contado desde la publicación en el Diario Oficial del decreto respectivo a que hace referencia el artículo 96º de la ley.
 Las descripciones de las obras de ampliación son las que a continuación se indican.
 1.1 AMPLIACIÓN EN S/E FRONTERA Y SECCIONAMIENTO LÍNEA 2X220 KV LAGUNAS - ENCUENTRO
