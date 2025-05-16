@@ -66,8 +66,7 @@ CAPÍTULO V: OPERATORIA...........................164
 REGLAS CONTABLES DE OPERATORIA...................165
 CAPÍTULO VI: GLOSARIO............................167
 Nota Diario Oficial
-Los números de páginas arriba mencionados corresponden al
-documento original y no al Diario Oficial.
+Los números de páginas arriba mencionados corresponden al documento original y no al Diario Oficial.
 DECLARACIÓN DE RECONOCIMIENTO
 Este texto se basa en o reproduce, con el permiso de la Federación Internacional de Contadores (IFAC), partes de la Traducción Autorizada del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público, Edición 2013 del Consejo de Normas Internacionales de Contabilidad del Sector Público (IPSASB), publicado por la Federación Internacional de Contadores (IFAC), en junio de 2013.
 La Contraloría General de la República se encuentra autorizada para completar todos los procedimientos administrativos asociados a la total tramitación de la resolución que contiene la "Normativa del Sistema de Contabilidad General de la Nación". El permiso para la reproducción y distribución de este texto en Chile, en español y para uso no comercial, está supeditada a la aprobación del "Convenio de reproducción y cesión limitada de aplicación de derechos de autor para efectos de la adopción oficial de normas internacionales por una entidad gubernamental en Chile" que actualmente las partes están gestionando. Todos los otros derechos existentes están reservados por IFAC. El texto aprobado del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público, Edición 2013, es publicado por la IFAC en el idioma inglés. La IFAC no asume ninguna responsabilidad por la exactitud e integridad de la traducción o de las acciones que puedan derivarse como consecuencia de la misma. Para más información, consultas y solicitudes de reproducción para uso comercial, por favor póngase en contacto con permissions@ifac.org.
