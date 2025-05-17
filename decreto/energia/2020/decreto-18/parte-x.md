@@ -1,7 +1,7 @@
 1º Fíjanse los propietarios, empresas adjudicatarias encargadas de la construcción y ejecución, valor de inversión ("V.I.") adjudicado y plazo máximo para la entrada en operación de las obras de ampliación de los Sistemas de Transmisión Nacional y Zonal correspondientes al Plan de Expansión del año 2018, que se indican a continuación:
 _______________
 (¹)Tanto la obra "Ampliación en S/E Calama 220 kV" como la obra "Ampliación en S/E Calama 110 kV" son proyectos en la subestación denominada "Calama Nueva" de propiedad de Transemel S.A.
-Los proyectos deberán estar construidos y entrar en operación, a más tardar, dentro de los plazos constructivos indicados en la tabla anterior, contados desde la publicación del presente decreto en el Diario Oficial.
+Los proyectos deberán estar construidos y entrar en operación, a más tardar, dentro de los plazos constructivos indicados en la tabla anterior, contados desde la publicación del Decreto Supremo N°18T, de 2020, del Ministerio de Energía, en el Diario Oficial, con la sola excepción de los proyectos singularizados con el N°1 -Ampliación en S/E Pozo Almonte-, N°19 -Ampliación en S/E Polpaico (Enel Distribución)-, N°20 -Ampliación en S/E Rungue- N°21 -Refuerzo Tramo Tap Vitacura - Vitacura-, N°34 -Ampliación en S/E Escuadrón- y N°39 -Ampliación en S/E Pumahue-, los cuales deberán estar construidos y entrar en operación dentro de los plazos indicados a su respecto, contado desde la publicación del Decreto Supremo N°2T, de 3 de marzo de 2025, del Ministerio de Energía, en el Diario Oficial.
 En caso de que el día de entrada en operación de un determinado proyecto de los indicados anteriormente sea un día sábado, domingo o festivo, éste deberá ser prorrogado al primer día hábil siguiente.
 2º Fíjanse las características técnicas mínimas de las obras de ampliación señaladas en el numeral anterior.
 1. AMPLIACIÓN EN S/E POZO ALMONTE
@@ -232,6 +232,9 @@ El proyecto incluye todas las obras civiles y labores necesarias para la ejecuci
 Asimismo, el proyecto incluye todas las obras y labores establecidas en las Bases de Licitación elaboradas por el Coordinador y en la Oferta Técnica del adjudicatario.
 3º Fíjase el Valor Anual de la Transmisión por Tramo ("V.A.T.T.") de las obras de ampliación.
 Conforme a lo informado por la Comisión en su informe técnico, a continuación se indican el V.A.T.T., el A.V.I., el C.O.M.A. y el Ajuste por Efecto de Impuesto a la Renta, en adelante "A.E.I.R.", calculados respecto al V.I. adjudicado:
+Conforme a lo informado por la Comisión en su Informe Técnico, aprobado por su Resolución Exenta N°60, de 2025, a continuación se indican el V.A.T.T., el A.V.I., el C.O.M.A. y el A.I.E.R. calculados tanto respecto del V.I. pagado a los anteriores adjudicatarios de las obras como del V.I. adjudicado en la nueva licitación:
+Componente del Valor Anual de la Transmisión por Tramo asociado al pago del V.I. previo
+Componente del Valor Anual de la Transmisión por Tramo asociado al nuevo V.I. adjudicado
 4º Fíjanse las fórmulas de indexación.
 El A.V.I., C.O.M.A. y A.E.I.R. de las obras de ampliación adjudicadas se reajustará anualmente, en dólares de los Estados Unidos de Norte América, según las siguientes fórmulas de indexación:
 Donde, para las fórmulas anteriores:
@@ -244,6 +247,9 @@ COMAn,0 OA Valor del C.O.M.A. que compone el V.A.T.T. de la obra de ampliación 
 AEIRn,0 OA Valor del A.E.I.R. que compone el V.A.T.T. de la obra de ampliación n, indicado en el numeral 3º del presente decreto.
 Respecto al subíndice 0 de las fórmulas anteriores, éste corresponde al mes del último día de recepción de ofertas, con el fin de conformar los valores base de los índices, de forma tal que, al mes de la entrega de oferta, la aplicación de las fórmulas de indexación para el A.V.I., C.O.M.A. y A.E.I.R. dé como resultado el A.V.I., C.O.M.A. y A.E.I.R. que conforman el V.A.T.T. indicado en el numeral 3º del presente decreto.
 Los valores base para los índices antes definidos corresponden a los que a continuación se indican:
+Los valores base para los índices asociados a la componente V.A.T.T relativa al monto de V.I pagado a los anteriores adjudicatarios de las obras Ampliación en S/E Pozo Almonte, Ampliación en S/E Polpaico (Enel Distribución), Ampliación en S/E Rungue, Refuerzo Tramo Tap Vitacura - Vitacura, Ampliación en S/E Escuadrón y Ampliación en S/E Pumahue son los siguientes:
+En la tabla anterior los valores considerados hacen referencia al momento de entrega de ofertas del proceso en el cual fueron adjudicadas inicialmente las obras de ampliación que, con posterioridad, se licitaron según lo dispuesto en el artículo 157 del Decreto N°37, de 2019, del Ministerio de Energía.
+Por su parte, para la indexación de las componentes de V.A.T.T. asociadas al nuevo V.I. adjudicado indicadas en la tabla denominada "Componente del Valor Anual de la Transmisión por Tramo asociado a nuevo V.I. adjudicado", se consideran los valores base para los índices establecidos en la siguiente tabla:
 5º Fíjase el régimen y período de remuneración de los proyectos.
 El propietario de la obra de ampliación será el responsable de pagar al respectivo adjudicatario de la obra el valor de la adjudicación, de acuerdo con los V.I. señalados en el numeral 1º del presente decreto, según lo establecido en las bases de licitación y en el contrato respectivo.
 El pago del A.V.I., C.O.M.A. y A.E.I.R. señalados en el numeral 3º y las fórmulas de indexación del numeral 4º, ambos del presente decreto, constituirán la remuneración del propietario de la respectiva obra de ampliación.
