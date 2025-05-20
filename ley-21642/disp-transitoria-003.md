@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto fiscal que ocasione la aplicación de esta ley durante el primer año de su vigencia se financiará con cargo a los recursos del presupuesto de la Subsecretaría de Salud Pública. En los años siguientes se financiará de acuerdo a lo que disponga la respectiva Ley de Presupuestos del Sector Público.".
