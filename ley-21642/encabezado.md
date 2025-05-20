@@ -1,0 +1,4 @@
+LEY NÚM. 21.642
+MODIFICA LA LEY Nº 19.419, PARA PROHIBIR LA VENTA DE CIGARRILLOS ELECTRÓNICOS A MENORES DE EDAD; ASIMILAR A PRODUCTOS DE TABACO LOS SISTEMAS ELECTRÓNICOS DE ADMINISTRACIÓN DE NICOTINA, MECANISMOS SEMEJANTES SIN NICOTINA Y PRODUCTOS DE TABACO CALENTADO; Y, REGULAR LOS DISPOSITIVOS ALTERNATIVOS CON O SIN NICOTINA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en una moción del Honorable Senador señor Francisco Chahuán Chahuán y de los exsenadores señoras Carolina Goic Boroevic y Jacqueline Van Rysselberghe Herrera, y señores Guido Girardi Lavín y Rabindranath Quinteros Lara; en Moción de los exsenadores señor Guido Girardi Lavín, señora Carolina Goic Boroevic y señor Rabindranath Quinteros Lara, y en Mensaje del ex Presidente de la República, señor Sebastián Piñera Echenique,
+Proyecto de ley:
