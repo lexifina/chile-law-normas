@@ -1,0 +1,1 @@
+Artículo tercero.- Sin perjuicio de las acciones que realiza el Servicio de Impuestos Internos, los contribuyentes cuya actividad sea la venta de bienes en ferias libres tendrán acceso preferente a la orientación y acompañamiento de la Defensoría del Contribuyente, para el cumplimiento de la presente ley.
