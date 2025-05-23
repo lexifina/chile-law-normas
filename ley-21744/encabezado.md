@@ -1,0 +1,5 @@
+LEY NÚM. 21.744
+CREA EL SERVICIO NACIONAL FORESTAL Y MODIFICA LA LEY GENERAL DE URBANISMO Y CONSTRUCCIONES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
+"DEL SERVICIO NACIONAL FORESTAL
