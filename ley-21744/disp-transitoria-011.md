@@ -1,0 +1,1 @@
+Artículo undécimo.- El reglamento a que se refiere el literal j) del artículo 4, que deberá dictarse dentro del plazo de un año desde la publicación de esta ley de conformidad con el inciso tercero del artículo cuarto transitorio, deberá ser revisado y actualizado cada cinco años.
