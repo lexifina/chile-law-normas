@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 7 de mayo de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Esteban Valenzuela van Treek, Ministro de Agricultura.- Álvaro Elizalde Soto, Ministro del Interior.- Mario Marcel Cullell, Ministro de Hacienda.- Carlos Montes Cisternas, Ministro de Vivienda y Urbanismo.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Héctor Sepúlveda Gallegos, Jefe División de Administración y Finanzas, Subsecretaría de Agricultura.
