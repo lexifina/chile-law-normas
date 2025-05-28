@@ -1,25 +1,27 @@
 1. Para efectos de la presente resolución se entenderá por tripas de cerdos, los intestinos de cerdos que, tras limpiarse, se han procesado por raspado, desengrasado y lavado, y se han tratado con sal.
 2. Fíjanse las siguientes exigencias sanitarias para la internación a Chile de tripas de cerdo:
 I. Del país o zona de origen:
-a. Se encuentra reconocido oficialmente por la Organización Mundial de Sanidad Animal (OIE) como libre de fiebre aftosa con o sin vacunación y peste porcina clásica, y esta condición ha sido evaluada favorablemente por el SAG.
-b. Cumple con las disposiciones establecidas por el código sanitario de los animales terrestres de la OIE para ser considerado libre de peste porcina africana, y esta condición ha sido evaluada favorablemente por el SAG.
+a. Se encuentra reconocido oficialmente por la Organización Mundial de Sanidad Animal (OMSA) como libre de fiebre aftosa con o sin vacunación y peste porcina clásica, y esta condición ha sido evaluada favorablemente por el SAG.
+b. Cumple con las disposiciones establecidas por el código sanitario de los animales terrestres de la OMSA para ser considerado libre de peste porcina africana, y esta condición ha sido evaluada favorablemente por el SAG.
 c. El plantel de procedencia de los animales se encuentra libre de Enfermedad Vesicular Porcina.
 II. De los animales:
 a. Los animales que dieron origen al producto son nacidos, criados y beneficiados en el país o zona de procedencia, o han sido importados cumpliendo las exigencias sanitarias que establece Chile para la importación de cerdos destinados a reproducción.
-b. No han sido sacrificados como consecuencia de programas de erradicación de enfermedades infectocontagiosas o parasitarias y no proceden de áreas sujetas a medidas de restricción sanitaria, de acuerdo con las recomendaciones del código sanitario para los animales terrestres de la OIE.
+b. No han sido sacrificados como consecuencia de programas de erradicación de enfermedades infectocontagiosas o parasitarias y no proceden de áreas sujetas a medidas de restricción sanitaria, de acuerdo con las recomendaciones del código sanitario para los animales terrestres de la OMSA.
 c. Han sido faenados en establecimientos bajo control médico veterinario oficial, inspeccionados ante y post mortem, reconocidos como libres de enfermedades transmisibles, encontrándose aptos para el consumo humano.
-III. Del establecimiento de origen:
+III. De las materias primas:
+Las materias primas con las que se elaboren los productos deben ser originarias del país o la zona exportadora, o bien, deben ser importadas cumpliendo las exigencias sanitarias establecidas por Chile.
+IV. Del establecimiento de origen:
 a. Los establecimientos faenadores y elaboradores de tripas se deben encontrar habilitados por el Servicio Agrícola y Ganadero (SAG) para exportar a Chile.
 b. Los establecimientos faenadores deben contar con inspección médico veterinaria oficial permanente.
 c. Los establecimientos elaboradores de tripas (triperías) deben contar con un programa de supervisión oficial.
-IV. De los productos:
+V. De los productos:
 a. Si las tripas de cerdo proceden de países o zonas infectadas por fiebre aftosa, peste porcina clásica o peste porcina africana, deben haber sido sometidas a uno de los siguientes tratamientos para la inactivación de los virus presentes:
 b. Si las tripas de cerdo proceden de un país o zona infectada por dos o más de las enfermedades indicadas en el punto anterior, deben ser sometidas a uno de los tratamientos más rigurosos señalados para la inactivación de los virus presentes en el país o zona de procedencia.
-V. Del transporte de los productos:
+VI. Del transporte de los productos:
 a. Deben ser inspeccionados por la autoridad competente previo al embarque, verificándose que los productos:
 O Han sido trasladados desde el establecimiento de origen hasta el lugar de embarque en medios de transporte cerrados y precintados, previamente lavados y desinfectados, con productos registrados por la autoridad sanitaria competente, asegurando así la mantención de las condiciones higiénicas y sanitarias.
-b. El embalaje o envases de las tripas a utilizar deben ser de primer uso y deben estar sellados y etiquetados. En ellos se debe indicar el país o zona de origen, el establecimiento de procedencia, la identificación del producto, su cantidad y peso neto, y unidades de embalaje.
-VI. De la certificación:
+b. El embalaje o envases de las tripas a utilizar deben ser de primer uso o, en su defecto, encontrarse lavados y desinfectados. Además, deben estar sellados y etiquetados (embalaje y/o envase), indicando el país o la zona de origen, el establecimiento de procedencia, la identificación del producto, su cantidad y peso neto, y las unidades de embalaje.
+VII. De la certificación:
 a. Las tripas de cerdos que se importen al país, deben venir amparadas por un certificado sanitario oficial otorgado, firmado y timbrado por la autoridad sanitaria competente del país de procedencia, que acredite el cumplimiento de las exigencias sanitarias establecidas por la presente resolución, y extendido en idioma español y en el idioma oficial del país de origen.
 b. El certificado sanitario oficial debe estipular el país de procedencia, el nombre, dirección y número oficial del establecimiento de origen, la identificación de los productos, la cantidad y el peso neto, nombre y dirección del consignatario, la identificación del medio de transporte, el número de unidades de embalaje y el número del precinto.
 3. Al arribo al país las tripas podrán ser sometidas a los controles y exámenes que determine en casos fundamentados el Servicio Agrícola y Ganadero, los que serán con cargo a los usuarios.
