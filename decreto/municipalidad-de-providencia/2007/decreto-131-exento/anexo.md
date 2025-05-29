@@ -488,6 +488,17 @@ El Plano de Detalle de la ZCH Conjunto Calle Triana está conformado por los sig
 - Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L1: Objetivo general y límites del Plano de Detalle. Espacio público - Situación existente y lineamientos.
 - Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L2: Espacio privado - Edificaciones originales y sus alteraciones.
 - Plano de Detalle 02: ZCH 14 Conjunto Calle Triana; L3: Espacio privado - Características de las edificaciones originales - Normas para la edificación.
+Plano de Detalle 03: Barrio El Aguilucho.
+El Plano de Detalle del Barrio El Aguilucho está conformado por los siguientes documentos:
+- Plano de Detalle 03: Barrio El Aguilucho; Memoria explicativa.
+- Plano de Detalle 03: Barrio El Aguilucho; L1: Objetivo general y límites del Plano de Detalle. Espacio público - Situación existente.
+- Plano de Detalle 03: Barrio El Aguilucho; L2: Espacio público - Lineamientos.
+- Plano de Detalle 03: Barrio El Aguilucho; L3: Espacio público - Lineamientos.
+- Plano de Detalle 03: Barrio El Aguilucho; L4: Espacio privado - Edificaciones en calle El Aguilucho.
+- Plano de Detalle 03: Barrio El Aguilucho; L5: Espacio privado - Edificaciones en calle El Aguilucho.
+- Plano de Detalle 03: Barrio El Aguilucho; L6 Espacio privado - Características morfológicas en calle El Aguilucho.
+- Plano de Detalle 03: Barrio El Aguilucho; L7 Espacio privado - Edificaciones en el Barrio El Aguilucho.
+- Plano de Detalle 03: Barrio El Aguilucho; L8 Espacio privado - Normas para la edificación.
 ART. 1.1.05 Area de aplicación del PRCP.
 El área en la cual se aplicará el PRCP y las normas de la presente OL, corresponde a todo el actual territorio de la Comuna de Providencia, el cual se encuentra detallado en el Cuadro Nº 01 de esta OL y graficado con una poligonal en todos los Planos Oficiales enunciados en el Art 1.1.01. de la presente OL.
 NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 7
@@ -1002,6 +1013,26 @@ educación: salas cuna, jardines infantiles, establecimientos de educación bás
 salud: centros de salud pública (policlínicos, Centros Comunitarios de Salud Mental COSAM, Centros de Salud Familiar CESFAM, Centros Comunitarios de Salud Familiar CECOF, Centros Comunitarios de Rehabilitación CCR, Centro de Salud Urbano CSU); Servicios de Atención Primaria de Urgencia (SAPU).
 seguridad: unidades policiales, cuarteles de bomberos;
 social: sedes de juntas de vecinos, centros de madres, centros del adulto mayor, centros de la juventud, centros integrales de desarrollo social, locales y centros comunitarios y sedes de organizaciones funcionales.
+Art. 4.2.28. Incentivos en las normas urbanísticas.
+Conforme a lo dispuesto en los Art. 184 y 184 bis de la LGUC se permitirá el aumento de las normas base señaladas en los artículos 4.3.07, 4.3.10 bis, 4.3.11 y 4.3.12 bajo los siguientes incentivos normativos. La aplicación de este artículo deja sin efecto lo dispuesto en los artículos 3.3.04 y 3.3.05 de esta OL y comprende los predios del polígono del Plano de Detalle de la Modificación Nº 7 Barrio El Aguilucho delimitado por las calles Diego de Almagro, Hernando de Aguirre, Chile España, Jaime Guzmán Errázuriz y Los Leones.
+Para todos los incentivos propuestos será responsabilidad de los propietarios mantener a perpetuidad las condiciones que dieron origen al incentivo. Si las condiciones dejan de cumplirse, se considerará como una infracción a las disposiciones establecidas en la LGUC.
+a) Incentivo a la sustentabilidad de la edificación
+Los proyectos con destino residencial que cuenten con Certificación de Vivienda Sustentable (CVS), podrán acogerse a beneficios en la norma urbanística según los valores que se disponen en el cuadro a continuación.
+Para acceder al presente beneficio, al momento de solicitar el Permiso de Edificación deberá presentar la Precertificación de Vivienda Sustentable del Ministerio de Vivienda y Urbanismo, según lo establecido en la normativa correspondiente.
+Para la Recepción Definitiva de las Obras deberá presentar la Certificación de Vivienda Sustentable, con nivel "Certificado" o superior, conforme a lo consignado en el Permiso de Edificación, o bien una declaración jurada del profesional responsable que certifique la obtención de la Certificación de Vivienda Sustentable.
+b) Incentivo al aumento de la superficie vegetal
+Los proyectos que contemplen alguno de los aportes detallados a continuación podrán acceder al siguiente beneficio:
+Para acceder al presente beneficio será condición que el proyecto cumpla con uno de los siguientes requisitos de acuerdo al tipo de aporte:
+. Techos verdes: techos, cubiertas o terrazas verdes de acuerdo a la NCh 3626 Techos Verdes o Norma Chilena Oficial vigente de la misma materia.
+. Área libre plantada: el área libre deberá estar ubicada a nivel de terreno natural y deberá contemplar áreas verdes, con especies vegetales y árboles de bajo requerimiento hídrico y adaptadas al cambio climático. Esta área libre se recibirá plantada y con sistema de riego instalado.
+Para acceder al presente beneficio en las zonas de edificación E3, EA3, EA5, EA 5/pa y EA7 /pa, será condición que el aporte cumpla con los siguientes requisitos:
+. Apertura del antejardín al uso público: este espacio deberá quedar abierto de forma permanente y perpetua al tránsito peatonal. Esta apertura deberá quedar singularizada en el Permiso de Edificación y al momento de solicitar la Recepción Definitiva, se deberá verificar que se haya materializado. Será responsabilidad del propietario la mantención de este espacio privado de uso público.
+. El antejardín deberá estar a nivel de la vereda en toda su profundidad.
+. No se permitirán estacionamientos de visitas en este espacio debiendo estos situarse al interior de la línea de edificación correspondiente. En el caso de medidores de servicios domiciliarios, estos deberán instalarse enterrados.
+. Esta faja deberá entregarse urbanizada y plantada con especies de bajo requerimiento hídrico y adaptadas al cambio climático. No se autorizará la construcción de rampas, ni subterráneos, ni casetas de ningún tipo (ni para porteros, guardias o vigilantes).
+. Los pavimentos que se proyecten deberán ser exclusivamente para el paso de peatones y vehículos, debiendo ser permeables en el caso de estos últimos.
+c) Incentivo al mejoramiento de los niveles de integración social
+Todo proyecto de edificación que incluya una proporción de viviendas de interés público de los programas habitacionales del Ministerio de Vivienda y Urbanismo del total de unidades habitacionales, podrá acceder a los beneficios que se detallan en el siguiente cuadro:
 ZONAS DE EDIFICACIÓN
 NORMAS DE EDIFICACIÓN CONTINUA AISLADA
 (EC y EC + A) (EA/pa Y EA)
@@ -1071,10 +1102,8 @@ ART. 4.3.06. EC12 - Zona de Edificación Continua, de
 máximo 12 pisos.
 Son zonas con una faja de edificación continua obligatoria en la línea de edificación, con excepción a la continuidad conforme al Art. 2.6.1.de la OGUC, siempre que el retranqueo no se produzca con un medianero, de hasta 12 pisos y 37,00 mts de altura como máximo, con o sin antejardín, según se señala en el plano respectivo. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 11 siguiente:
 NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 19
-ART. 4.3.07. EC2 + A5 - Zona de Edif. Continua, de máx
-2 pisos, más Aislada de máx. 5 pisos.
-Son zonas con una faja de edificación continua obligatoria en la línea de edificación, de 7,00 mts de altura obligatoria, con un máximo de 2 pisos, con excepción a la continuidad conforme al Art. 2.6.1. de la OGUC, siempre que el retranqueo no se produzca con un medianero; más edificación aislada sobre o tras la edificación continua, de hasta 5 pisos y 17,50 mts de altura como máximo. La altura total permitida para esta zona es de 7 pisos y 25,50 mts, con o sin antejardín, según se señale en el plano respectivo. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 12 siguiente:
-NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 20
+Art 4.3.07. E5 (C+A) - Zona de Edificación de máx 5 pisos, continua más Aislada.
+Son zonas con un volumen continuo obligatorio en la línea de edificación, sin antejardín, de máximo 6 m de altura, con un máximo de 2 pisos y una profundidad máxima de 20 m desde la línea de edificación, sin retranqueos ni cuerpos salientes de más de 20 cm; más volumen aislado retirado 3 m del volumen continuo. La altura total permitida para esta zona es de 5 pisos y 15 m. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 12 siguiente:
 ART. 4.3.08. EC2 + A8 - Zona de Edif. Continua, de
 máximo 2 pisos, más Aislada de máx. 8
 pisos.
@@ -1087,7 +1116,9 @@ NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 20
 ART. 4.3.10. EA3 - Zona de Edificación Aislada, de
 máximo 3 pisos.
 Son zonas de edificación aislada de hasta 3 pisos y un máximo de 10,00 m de altura, con baja ocupación de suelo, con antejardín y con adosamientos, conforme a las condiciones de envolvente que señala el Art. 2.6.2. de la OGUC y los Arts. 4.2.14. y 4.2.15. de esta OL. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 15 siguiente:
-NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 20
+NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 20.
+Art. 4.3.10 bis. E3 - Zona de Edificación de máximo 3 pisos; Aislada, Pareada o Continua.
+Son zonas de edificación de hasta 3 pisos y un máximo de 9 m de altura, con antejardín y que permite sistema de agrupamiento aislado, pareado o continuo, conforme a las condiciones de envolvente que señala el Art. 2.6.2 de la OGUC y los Arts. 4.2.14. y 4.2.15. de esta OL. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 15 bis siguiente:
 ART. 4.3.11. EA5 - Zona de Edificación Aislada, de
 máximo 5 pisos; permite o no adosamiento.
 Son zonas de edificación aislada de hasta 5 pisos y un máximo de 16,00 m de altura, con baja ocupación de suelo, con antejardín y que permiten o no adosamientos, conforme a las condiciones que señalan los Arts. 4.2.14. y 4.2.15. de esta OL. En algunos sectores y según se señale en el plano respectivo, se permite adosamiento, de hasta 2 pisos y 7,00 mts de altura como máximo, conforme a las condiciones que señala el Art. 2.6.2. de la OGUC; sin retiro a la línea de edificación y con antejardín. Los parámetros que fijan sus condiciones se describen en el Cuadro Nº 16 siguiente:
@@ -1112,12 +1143,12 @@ El siguiente artículo define las normas y condiciones para la edificación, en 
 Esta Zona Especial, así definida y graficada en los planos PRCP 2007 L 2/4, L 3/4 y L 4/4, contempla:
 a) Agrupamiento: Las edificaciones serán aisladas y deberán cumplir con las normas sobre rasante y distanciamiento establecidas en la OGUC. No obstante lo anterior, se aceptarán edificaciones continuas de hasta 10,00 m de altura en el 100% de los deslindes.
 b) Capacidad máxima de edificación: La capacidad máxima de edificación quedará regulada por la estricta aplicación de las normas sobre agrupamiento de los edificios, distanciamientos, rasantes, superficie mínima de patios, establecidas por el presente artículo y por la OGUC, en aquellos aspectos que este, no contempla.
-c) Rasante y Distanciamientos: Se aplicarán las normas contenidas en la OGUC. No obstante, con el propósito de resguardar las actuales condiciones de privacidad y asoleamiento de los edificios existentes dentro del área regulada por este Seccional, las nuevas edificaciones que se construyan dentro de los terrenos colindantes a estos, deberán quedar inscritos bajo rasante de 60º, levantada en el eje del deslinde común sobre el terreno natural, sin perjuicio de los adosamientos permitidos según normas de la OGUC.
-De existir entre los propietarios vecinos una expresa y mutua autorización, se podrá aplicar a ambos terrenos, las disposiciones sobre agrupamiento contenid as en el presente artículo.
+c) Rasante y Distanciamientos: Se aplicarán las normas contenidas en la OGUC. No obstante, con el propósito de resguardar las actuales condiciones de privacidad y asoleamiento de los edificios existentes dentro del ár ea regulada por este Seccional, las nuevas edificaciones que se construyan dentro de los terrenos colindantes a estos, deberán quedar inscritos bajo rasante de 60º, levantada en el eje del deslinde común sobre el terreno natural, sin perjuicio de los adosamientos permitidos según normas de la OGUC.
+De existir entre los propietarios vecinos una expresa y mutua autorización, se podrá aplicar a ambos terrenos, las disposiciones sobre agrupamiento contenidas en e l presente artículo.
 De no lograrse dicho acuerdo, las nuevas construcciones por ampliación, remodelación o renovación de los edificios existentes, deberán a su vez, quedar inscritas dentro de rasantes a 60º, trazadas en el deslinde común a nivel de terreno natural.
 d) Otras disposiciones: En todos los demás aspectos, se aplicarán las normas de edificación vigentes, contenidas en la citada OGUC.
 TITULO 5.
-AREAS, ZON AS E INMUEBLES PROTEGIDOS
+AREAS, Z ONAS E INMUEBLES PROTEGIDOS
 CAPÍTULO 5.1.
 DISPOSICIONES GENERALES
 ART. 5.1.01. Áreas, zonas e inmuebles protegidos.
@@ -1126,12 +1157,12 @@ Este título trata de lo siguiente:
 . zonas de equipamiento metropolitano o intercomunal (ZEMoI),
 . zonas de interés metropolitano (ZIM) y
 . áreas verdes públicas y privadas consideradas protegidas.
-Estas áreas, zonas e inmuebles aparecen representados en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
+Estas áreas, zonas e inmuebles aparecen representad os en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
 CAPÍTULO 5.2.
 ÁREAS DE PROTECCIÓN DE RECURSOS DE VALOR PATRIMONIAL CULTURAL
 ART. 5.2.01. Enumeración de áreas de protección de recursos de valor patrimonial cultural.
 Las áreas de protección de recursos de valor patrimonial cultural son:
-. las zonas típicas (ZT), declaradas por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educac ión,
+. las zonas típicas (ZT), declaradas por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educación,
 . los monumentos históricos (MH), declarados por el Consejo de Monumentos Nacionales mediante decreto supremo del Ministerio de Educación,
 . las zonas de conservación histórica (ZCH), declaradas por el Plan Regulador Comunal de Providencia, y
 . los inmuebles de conservación histórica (ICH), declarados por el Plan Regulador Comunal de Providencia.
@@ -1149,22 +1180,22 @@ Las zonas de conservación histórica declaradas en la comuna de Providencia se 
 Respecto de la localización de los ZCH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 ART. 5.2.05. Inmuebles de conservación histórica (ICH).
-Los inmuebles de conservación histórica declarados en la comuna de Providencia se enumeran en el cuadro 23 y aparecen representados en el plano "L4/4. Áreas, zonas e inmuebles protegidos".
-Respecto de la localización de los ICH, en caso de discorda ncia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
+Los inmuebles de conservación histórica declarados en la comuna de Providencia se enumeran en el cuadro 23 y aparecen representados en el plano "L4/4. Áreas, zona s e inmuebles protegidos".
+Respecto de la localización de los ICH, en caso de discordancia entre el plano mencionado y el cuadro 22, la información contenida en el plano es la que prima.
 .
 * Ver Art. 4.3.02 de esta OL.
 CAPITULO 5.3. Derogado
 ART. 5.3.01. Derogado
 ART. 5.3.02. Derogado
 ART. 5.3.03. Derogado
-CAPÍTULO 5.4.
-NORMAS DE EXCEPCIÓN PARA LAS ÁREAS DE PROTECCIÓN DE RE CURSOS DE VALOR PATRIMONIAL CULTURAL
+C APÍTULO 5.4.
+NORMAS DE EXCEPCIÓN PARA LAS ÁREAS DE PROTECCIÓN DE RECURSOS DE VALOR PATRIMONIAL CULTURAL
 ART. 5.4.01. Normas generales y de excepción aplicables a las áreas de protección de recursos de valor patrimonial cultural.
-Toda intervención en un área de protección de recursos de valor patrimonial cultural deberá cumplir con las normas de las zonas de edificación patrimonial, descritas en el artículo 4.3.02, y asignadas a cada u na de e stas áreas en los cuadros 20, 21, 22 y 23, así como las zonas de uso de suelo respectivas.
+Toda intervención en un área de protección de recursos de valor patrimonial cultural deberá cumplir con las normas de las zonas de edificación patrimonial, descritas en el artículo 4.3.02, y asignadas a cada una de estas áreas en los cuadros 20, 21, 22 y 23, así como las zonas de uso de suelo respectivas.
 A estas disposiciones se suman las normas de excepción de los artículos 4.1.07 y 6.1.09 de esta OL.
 ART. 5.4.02. Restricciones a la instalación de publicidad y propaganda en las áreas de protección de recursos de valor patrimonial cultural.
 Toda publicidad o propaganda que se proponga instalar en áreas de protección de recursos de valor patrimonial cultura deberá cumplir con la ordenanza sobre publicidad y propaganda en la comuna de Providencia.
-Además, toda publicidad o propaganda que se proponga instalar en zonas típicas o monumentos históricos deberá contar con el visto bueno del Consejo de Monumentos Nacionales.
+Además, toda publicidad o propaganda que se proponga instalar en zonas típicas o monumentos históricos deberá contar con el visto bueno del Consejo de Monumentos Naciona les.
 CAPITULO 5.5. Derogado
 ART. 5.5.01. Derogado
 ART. 5.5.02. Derogado
@@ -1246,13 +1277,13 @@ Los predios especiales definidos en el artículo 4.3.15 de esta Ordenanza que es
 - culto y cultura, capillas, oratorios, iglesias, sinagogas, mezquitas, templos, parroquias; bibliotecas, galerías de arte, museos; auditorios, centros culturales, centros de convenciones; radioemisoras, prensa escrita; cines y teatros.
 Art. 6.1.09. Usos de suelo en zonas e inmuebles protegidos
 Además de las actividades permitidas en la zona de uso de suelo donde se encuentren, los monumentos históricos, los inmuebles que pertenezcan a una zona típica, los inmuebles de conservación histórica y los inmuebles que pertenezcan a una zona de conservación histórica podrán, previo cambio de destino, destinarse a:
-- residencia: anexos de hoteles, hoteles y hosterías; hoteles de turismo;
+- residencia: anexos de hoteles, hoteles y ho sterías; hoteles de turismo;
 - equipamientos de las siguientes clases:
-- servicios, centros de pago, salones de belleza, lavasecos, tintorerías, servicios artesanales; oficinas, agencias, agencias de viñas o de industrias de licores establecidas fuera de la comuna; centros de llamados o de internet; notarías, correos; instituciones de salud previsional, instituciones financieras, cajas de compensación, administradoras de fondos de pensiones, compañía s de seguros, bancos; productoras artísticas, audiovisuales y publicitarias;
+- servicios, centros de pago, salones de belleza, lavasecos, tintorerías, servicios artesanales; oficinas, agencias, agencias de viñas o de industrias de licores establecidas fuera de la comuna; centros de llamados o de internet; notarías, correos; instituciones de salud previsional, instituciones financieras, cajas de compensación, administradoras de fondos de pensiones, compañías de seguros, bancos; productoras artísticas, audiovisuales y publicitarias;
 - científico, edificaciones destinadas principalmente a la investigación y divulgación científica, al desarrollo y transferencia tecnológica e innovación técnica;
 - educación, establecimientos de educación básica, media, diferencial o especial; institutos de idiomas, academias e institutos profesionales en carreras u oficios artísticos, educación de adultos;
 - salud, terapias alternativas o complementarias;
-- culto y cultura, capillas, oratorios, iglesias, sinagogas, mezquitas, templos, parroquias; bibliotecas, galerías de arte, museos; auditorios, centros culturales, centros de convenciones; radioemisoras, pr ensa escrita; cines y teatros.
+- culto y cultura, capillas, oratorios, iglesias, sinagogas, mezquitas, templos, parroquias; bibliotecas, galerías de arte, museos; auditorios, centros culturales, centros de convenciones; radioemisoras, prensa escrita; cines y teatros.
 - comercial de los siguientes tipos: bazar, paquetería, librería, boutique; salones de té y cafeterías; restaurantes diurnos y nocturnos; tiendas de vestuario y calzado.
 Las actividades productivas y la infraestructura quedan expresamente prohibidas
 Este artículo no será aplicable en aquellas zonas o inmuebles protegidos que tengan asignada una zona de uso de suelo patrimonial (ZUSP).
@@ -1263,33 +1294,33 @@ CAPITULO 6.2.
 NORMAS DE LAS DISTINTAS ZONAS DE USO DEL SUELO
 Art. 6.2.01. Delimitación de las zonas de uso de suelo
 Los límites territoriales de las diversas zonas de uso de suelo incluyen los predios graficados en los planos con el color correspondiente; aquellas que se grafican enfrentando vías se extenderán hasta una profundidad máxima de 50 metros o hasta la mitad de la distancia entre la vía que genera la norma y la vía posterior que delimita la respectiva manzana, primando la medida más restrictiva. Ello también valdrá cuando se fusionen predios.
-Las diferentes zonas de uso de suelo se grafican en el plano L 3/4 "Espaci o privado: zonas de usos de suelo.
+Las diferentes zonas de uso de suelo se grafican en el plano L 3/4 "Espacio privado: zonas de usos de suelo.
 Los límites de las Zonas de Uso se grafican en plano PRCP 2007 - L3/4 "Espacio Privado: Zonas de Uso de Suelo".
 Art. 6.2.02. Zonas de uso de suelo
 Las zonas de uso de suelo que se asigna a los predios del territorio comunal son los señalados en el cuadro 28 a continuación.
 .
 ART. 6.2.03. Zonas de uso de suelo en áreas de protección de recursos de valor patrimonial.
 Los proyectos de edificación nueva o refacción de la edificación existente que se proyecten en las áreas de protección de recursos de valor patrimonial cultural se regirán por las normas de las zonas de uso de suelo patrimonial (ZUSP) descritas en el cuadro a continuación.
-ART. 6.2.04. DEROGADO.
+ART. 6.2.04. DE ROGADO.
 ART. 6.2.05. DEROGADO.
 Art. 6.2.06. Establecimientos industriales y de bodegaje
-Los establecimientos industriales, q ue solo podrán ser inofensivos o molestos, se permitirán únicamente en la zona de uso de suelo UpAP e Ir.
+Los establecimientos industriales, que solo podrán ser inofensivos o molestos, se permitirán únicamente en la zona de uso de suelo UpAP e Ir.
 Los establecimientos de bodegaje quedan expresamente prohibidos en todo el territorio comunal.
 ART. 6.2.07. DEROGADO.
 ART. 6.2.08. DEROGADO.
 ART. 6.2.09. DEROGADO.
 ART. 6.2.10. DEROGADO.
-ART. 6.2.11. DE ROGADO.
-Art. 6.2.12. Zona de uso residencial, UR
+ART. 6.2.11. DEROGADO.
+Art. 6 .2.12. Zona de uso residencial, UR
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo residencial (UR) se consignan en el cuadro 32 a continuación:
 .
 Nota: En el cuadro 32 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
 ART. 6.2.13. DEROGADO.
-Art. 6.2.14. Zona de uso preferente mente residencial y equipamiento restringido, UpR y Er
-Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continuación.
+Art. 6.2.14. Zona de uso preferentemente residencial y equipamiento restringido, UpR y Er
+Las activida des esp ecíficas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento restringido (UpR y Er) se consignan en el cuadro 34 a continuación.
 .
 Nota: En el cuadro 34 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
-Art. 6.2.15. Zona de uso preferentemente residencial y de eq uipamiento, UpR y E
+Art. 6.2.15. Zona de uso preferentemente residencial y de equipamiento, UpR y E
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo preferentemente residencial y de equipamiento (UpR y E) se consignan en el cuadro 35 a continuación.
 .
 Nota: En el cuadro 35 las actividades señaladas en cursiva están asociadas a patentes de alcohol, de acuerdo con lo establecido en la Ley Nº 19.925 sobre expendio y consumo de bebidas alcohólicas.
@@ -1313,11 +1344,11 @@ Verdes Complementarias (AVC).
 En las Áreas Verdes Complementarias (AVC), cuyo objetivo es albergar equipamientos recreacionales, deportivos y proteger espacios naturales culturales, se podrá otorgar patente de restoranes turísticos para realizar eventos sociales, aún con venta de bebidas alcohólicas, debiendo tomarse las medidas de mitigación de los impactos negativos, en el lugar y el entorno.
 ART. 6.2.20. Usos en Zona Especial Ex - CCU.
 El siguiente artículo define los usos permitidos y excluidos, en el terreno de la Ex - CCU, no siendo aplicables en al resto del territorio comunal. Esta Zona Especial, así definida y graficada en los planos PRCP 2007 L 2/4, 3/4 y 4/4, contempla:
-a) Usos Permitidos: Residencial, Comercio y Oficinas, Equipamiento Turístico, Recreacional y Deportivo, Industria Inofensiva y Areas Verdes.
+a) Usos Permitidos: Residencial, Comercio y Oficin as, Eq uipamiento Turístico, Recreacional y Deportivo, Industria Inofensiva y Areas Verdes.
 b) Usos Excluidos: Industria Molesta; black-kitchen, dark-kitchen, cocinas fantasmas, cocinas negras, restaurantes virtuales y similares; apart-hoteles.
-ART. 6.2.21. Zona de uso de suelo patrimonial residencial.
+ART . 6.2.21. Zona de uso de suelo patrimonial residencial.
 Las actividades específicas permitidas o prohibidas en la zona de suelo patrimonial residencial se consignan en el cuadro a continuación.
-ART. 6.2.22. Zona de uso de suelo patrimonial residencial y de servicios.
+ART. 6.2.22 . Zona de uso de suelo patrimonial residencial y de servicios.
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo patrimonial residencial y de servicios se consignan en el cuadro a continuación.
 ART. 6.2.23. Zona de uso de suelo patrimonial cultural mixta.
 Las actividades específicas permitidas o prohibidas en la zona de uso de suelo patrimonial cultural mixta se consignan en el cuadro a continuación.
@@ -1364,7 +1395,6 @@ ART. 7.1.02. Densidades máximas en los usos
 residenciales.
 Los usos al margen de tener que cumplir con las normas de cada Zona en cuanto a actividades permitidas, restringidas o prohibidas, cuando se contemple el destino residencial, deberán enmarcarse dentro de las densidades residenciales máximas que se indican a continuación.
 La densidad residencial neta máxima, expresada en Hab./ há y Viv./ há, para cada Zona de Edificación que contemple dicho destino, será la que se indica en el Cuadro Nº 39 siguiente, debiendo cumplirse en cada caso con la más restrictiva:
-NOTA: VER DIARIO OFICIAL DE 23.01.2007, PAGINA 32
 ART. 7.1.03. Equivalencia de la densidad residencial
 en número de viviendas.
 La equivalencia de la densidad residencial en habitantes según el número y tamaño de las viviendas en cada proyecto, la verificará el Director de Obras según el tamaño de cada unidad de vivienda proyectada conforme lo estipula en el Art. 2.1.22. de la OGUC.
