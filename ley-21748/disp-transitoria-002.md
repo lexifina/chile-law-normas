@@ -1,0 +1,1 @@
+Artículo segundo.- La modificación introducida por el numeral 2 del artículo 2 de esta ley comenzará a regir al momento de la publicación del decreto del Programa de Garantías Apoyo a la Vivienda Nueva, el que deberá ser dictado dentro de los seis meses siguientes a la publicación de la presente ley.
