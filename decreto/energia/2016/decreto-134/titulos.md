@@ -6,4 +6,5 @@ TÍTULO II DEL PROCESO DE PLANIFICACIÓN ENERGÉTICA
 CAPÍTULO 1 Consideraciones generales
 CAPÍTULO 2 Etapas previas del proceso y registro de interesados
 CAPÍTULO 3 Desarrollo del Proceso de Planificación Energética
+TÍTULO III DE LOS PLANES ESTRATÉGICOS DE ENERGÍA EN REGIONES
 DISPOSICIÓN TRANSITORIA
