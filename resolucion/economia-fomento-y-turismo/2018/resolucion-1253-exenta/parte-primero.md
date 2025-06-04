@@ -7,7 +7,9 @@ B.- MATERIAS RELACIONADAS CON CONTRATACIONES, PROCESOS LICITATORIOS Y COMPRAS P�
 4. Firmar la resolución que llame a licitación y apruebe bases administrativas, siempre que esté exenta del trámite de toma de razón.
 5. Firmar la resolución que designe o modifique a la contraparte técnica de los contratos que suscriba la Subsecretaría.
 6. Firmar la resolución que designa la comisión evaluadora de licitación.
-7. Firmar la resolución que autoriza contratación directa y aprueba los respectivos términos de referencia, salvo en caso de urgencia, emergencia o imprevisto.
+7. Firmar la resolución que autoriza contratación directa y aprueba los respectivos términos de referencia, salvo en los siguientes casos:
+- Urgencia, emergencia o imprevisto.
+- En que por la magnitud o importancia que implica la contratación se hace indispensable recurrir a un proveedor determinado, debido a la confianza y seguridad que se derivan de su experiencia comprobada en la provisión de los bienes o servicios requeridos y no existieran otros proveedores que otorguen esa misma confianza y seguridad.
 8. Firmar la resolución que declara desierta licitación.
 9. Firmar la resolución que declara inadmisibles las ofertas que se presenten a una licitación y, a su vez, la resolución que reincorpore ofertas a un proceso licitatorio.
 10. Derogado.
@@ -20,7 +22,7 @@ B.- MATERIAS RELACIONADAS CON CONTRATACIONES, PROCESOS LICITATORIOS Y COMPRAS P�
 17. Firmar oficios que den respuesta a los reclamos ocasionados en materias de compras que deriven de la Plataforma de Mercado Público y del Observatorio de ChileCompra.
 18. Firmar oficios a proveedores, destinados a informar aplicación de multa en materia de compras públicas que lleve la Subsecretaría.
 19. Firmar la resolución que aplica multa a proveedores, en el contexto de las compras públicas que lleve la Subsecretaría.
-20. Firmar los contratos con personas naturales y jurídicas; y convenios de cooperación interinstitucional, cuyo monto total no exceda de 2.000 UTM.
+20. Firmar los contratos con personas naturales y jurídicas cuyo monto total no exceda de 2.000 UTM.
 C.- MATERIAS DE PERSONAL
 21. Firmar las notificaciones, comunicaciones y/o avisos a los funcionarios de la Subsecretaría sobre asunción de funciones, medidas disciplinarias resultantes de investigaciones sumarias y sumarios administrativos debidamente afinados, encasillamientos y nombramientos.
 22. Firmar convenciones que modifiquen contratos o que aprueben resciliaciones o terminaciones jurídicas, salvo que impliquen aumentos del precio por montos superiores a los establecidos en el numeral 20).
