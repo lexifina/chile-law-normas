@@ -1,4 +1,4 @@
-Establécense las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Malus domestica (=M.pumila), Pyrus communis, Rubus idaeus, Rubus occidentalis y Vaccinium spp.; para esquejes enraizados y sin enraizar de Fragaria x ananassa, procedentes de los Estados Miembros de la Comunidad Europea:
+Establécense las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Malus domestica (=M.pumila), Pyrus communis, Citrus spp., Rubus idaeus, Rubus occidentalis y Vaccinium spp.; procedentes de los Estados Miembros de la Comunidad Europea:
 1. El material deberá venir amparado por un Certificado Fitosanitario oficial de la autoridad fitosanitaria del Estado Miembro de la Comunidad Europea correspondiente, en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1. El material procede de
 un programa de producción
@@ -24,7 +24,7 @@ continuación se señalan:
 3. Adicionalmente, el envío deberá cumplir con los siguientes requisitos fitosanitarios que se verificarán en la inspección fitosanitaria en el puerto de ingreso:
 a. Libre de suelo.
 b. Libre de flores y restos de frutos.
-c. Adicionalmente, los envíos de Cydonia oblonga, Malus domestica (=M. pumila) y Pyrus communis deberán venir desprovistos de hojas.
+c. Adicionalmente, los envíos de Citrus spp., Cydonia oblonga, Malus domestica (=M. pumila) y Pyrus communis deberán venir desprovistos de hojas.
 d. Embalados en envases nuevos de primer uso, cerrados, resistentes a la manipulación, factibles de sellar y etiquetados o rotulados de acuerdo a la normativa vigente.
 e. Los materiales de acondicionamiento destinados a amortiguar o conservar la humedad deben corresponder a materiales inertes, tales como turba, musgo esfangíneo, vermiculita, perlita o geles higroscópicos, de acuerdo a normativa vigente.
 4. Cada partida será inspeccionada por el Servicio en el puerto de ingreso para la verificación física y documental de los requisitos fitosanitarias establecidos. Ante la detección de plagas cuarentenarias listadas en la resolución Nº 3.080 de 2003, o no listadas que sean caracterizadas como plagas cuarentenarias de acuerdo a un Análisis de Riesgo de Plagas (ARP), se evaluará la aplicación de medidas fitosanitarias de manejo de riesgo, acordes con el riesgo identificado.
