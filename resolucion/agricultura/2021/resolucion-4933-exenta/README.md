@@ -1,6 +1,6 @@
 # Resolución 4933 EXENTA de 2021, Ministerio de Agricultura: APRUEBA TEXTO COORDINADO Y SISTEMATIZADO DE LAS RESOLUCIONES QUE ESTABLECEN REQUISITOS FITOSANITARIOS PARA LA INTERNACIÓN DE MADERAS ASERRADAS SECAS EN HORNO, DE UN ESPESOR SUPERIOR A 6 MM. Y REGULACIONES CUARENTENARIAS PARA LA INTERNACIÓN DE MADERAS ASERRADAS Y EN TROZAS, AGREGA SIN USO Y USADAS, ACTUALIZA TRATAMIENTOS Y DEROGA RESOLUCIONES Nº 4.836 DE 2008 Y Nº 1.827 DE 1994
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1163750&idVersion=2022-03-07>
-- Date: 2022-03-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de marzo de 2022 (2022-03-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1163750&idVersion=2025-06-09>
+- Date: 2025-06-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de junio de 2025 (2025-06-09))
 - Text layer: html
 - Units: full text (no article headings found)
