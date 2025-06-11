@@ -1,0 +1,1 @@
+Artículo tercero.- La primera entrega del premio de literatura, una vez entrada en vigencia la presente ley, deberá considerar el otorgamiento del mismo a una disciplina -narrativa o poesía- distinta a la galardonada en el año inmediatamente anterior.
