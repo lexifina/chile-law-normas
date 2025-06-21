@@ -1,2 +1,0 @@
-Artículo décimo: Observación de Fauna Marina.
-En el caso de que la embarcación en su trayecto a la Reserva Marina coincida con el desplazamiento de fauna marina protegida, el patrón de la nave deberá respetar íntegramente el decreto supremo Nº 38/2011 "Reglamento General de Observación de Mamíferos, Reptiles y Aves Hidrobiológicas y del Registro de Avistamiento de Cetáceos". Para esto se prohíbe el uso de embarcaciones unipersonales motorizadas, tales como motos de agua o jet-ski.
