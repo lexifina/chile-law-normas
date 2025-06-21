@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Emiratos Árabes Unidos sobre Cooperación y Asistencia Mutua Administrativa en Materias Aduaneras, suscrito en Nueva York, el 27 de septiembre de 2019, el cual entró en vigor el 1 de septiembre de 2024; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
