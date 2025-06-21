@@ -1,1 +1,0 @@
-Primero: Delégase en los Directores Regionales del Servicio Nacional de Pesca y Acuicultura la facultad de deducir querellas para la investigación de delitos denunciados por ellos mismos dentro de su ámbito jurisdiccional contemplados en la normativa pesquera y de acuicultura.
