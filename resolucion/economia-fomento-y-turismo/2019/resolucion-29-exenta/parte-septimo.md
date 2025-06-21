@@ -1,2 +1,0 @@
-Artículo séptimo: Aceptación o Rechazo de la Solicitud de Autorización para Desarrollar el Servicio Guiado de Buceo Recreativo dentro de la Reserva.
-En la medida que la solicitud sea admisible y cumpla con los requisitos para el desarrollo de la actividad indicados en el artículo anterior, el Director Regional de Pesca y Acuicultura le remitirá al Director Nacional de este Servicio la solicitud, junto con el informe técnico de rechazo o aprobación de la misma, con el objeto que se dicte la resolución correspondiente.
