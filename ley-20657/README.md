@@ -1,6 +1,6 @@
 # Ley 20.657: MODIFICA EN EL ÁMBITO DE LA SUSTENTABILIDAD DE RECURSOS HIDROBIOLÓGICOS, ACCESO A LA ACTIVIDAD PESQUERA INDUSTRIAL Y ARTESANAL Y REGULACIONES PARA LA INVESTIGACIÓN Y FISCALIZACIÓN, LA LEY GENERAL DE PESCA Y ACUICULTURA CONTENIDA EN LA LEY N°18.892 Y SUS MODIFICACIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1048776&idVersion=2015-05-28>
-- Date: 2015-05-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de mayo de 2015 (2015-05-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1048776&idVersion=2025-06-25>
+- Date: 2025-06-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de junio de 2025 (2025-06-25))
 - Text layer: html
 - Units: 8
