@@ -12,6 +12,8 @@ e) Coordinar el contenido, la forma y oportunidad en que se entrega la informaci
 f) Dar visto bueno a los actos administrativos que suscriba la Directora.
 g) Hacer seguimiento de todas aquellas materias que la Directora estime de relevancia.
 h) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que la Directora encomiende.
+i) Autorizar las comisiones de servicio y cometidos funcionarios.
+j) Autorizar los permisos administrativos y feriados legales que le corresponda autorizar a la jefatura superior del servicio.
 2.1.1 Dependerá de Dirección, un Gabinete Técnico, a cargo de una jefatura, a la cual se le delega la facultad de dictar providencias de mero trámite, fijar plazos de respuesta a los requerimientos de la Dirección, fijar reuniones y requerir directamente a cualquier Departamento, Subdepartamento, Sección u Oficina, informes, antecedentes u otros documentos de carácter técnico, que estime necesarios y pertinentes.
 A esta jefatura le corresponderán las siguientes funciones:
 a) Recibir y atender a las autoridades, representantes de organizaciones, funcionarios y otras personas, de acuerdo con las pautas generales que la Directora le indique, en el área de su competencia.
@@ -21,7 +23,7 @@ d) Dar visto bueno a los actos administrativos que suscriba la Directora, en las
 e) Hacer seguimiento a todas aquellas materias que la Directora estime de relevancia.
 f) Supervisar materias internacionales.
 g) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que la Directora encomiende, respecto de su ámbito de competencia.
-2.2. Fiscalía, que será la unidad asesora de la Dirección que tendrá como función asesorar jurídica y judicialmente a la jefatura de Servicio, definir los criterios jurídicos que deba aplicar la institución en todas las materias de su competencia, y asesorar a los departamentos y unidades en la adopción de decisiones y políticas institucionales con el fin de incorporar el análisis de juridicidad en sus actuaciones.
+2.2 Fiscalía, que será la unidad asesora de la Dirección que tendrá como función asesorar jurídica y judicialmente a la jefatura de Servicio, definir los criterios jurídicos que deba aplicar la institución en todas las materias de su competencia, y asesorar a los departamentos y unidades en la adopción de decisiones y políticas institucionales con el fin de incorporar el análisis de juridicidad en sus actuaciones. Le corresponderá, también, ser el punto de enlace directo con la Tesorería General de la República, solo para efectos de la cobranza que ese organismo debe ejecutar respecto de las multas que aplique el Instituto en los sumarios sanitarios, conforme lo dispuesto en el artículo 174 bis del Código Sanitario.
 2.2.1 La jefatura de la Fiscalía tendrá delegada la firma de las siguientes actuaciones:
 a) Oficios que sean requeridos por los tribunales de justicia, Ministerio Público, Carabineros de Chile, Policía de Investigaciones, fiscalías militares y jefaturas jurídicas de otros órganos de la Administración del Estado, con excepción de la Contraloría General de la República y aquellos que estén especialmente delegados en otras áreas técnicas. Asimismo, podrá suscribir el oficio por el cual se derive un requerimiento de cualquier autoridad a la entidad competente, en aplicación del inciso segundo del artículo 14 de la ley N° 19.880.
 b) Resoluciones que denieguen parcial o totalmente el acceso a la información pública, en el marco de la ley N° 20.285.
@@ -29,8 +31,9 @@ c) Resoluciones que dicten sentencia en sumarios sanitarios y aquellas que se pr
 d) Resoluciones que se pronuncien sobre los recursos de reposición que se presenten contra actos emanados de este Instituto, así como las solicitudes de suspensión de los mismos, con excepción de las decisiones suscritas por la jefatura de Servicio del Instituto, las que serán resueltas por esa autoridad.
 e) Oficios que deban ser enviados a Contraloría General de la República para solicitar el retiro de actos administrativos que hayan sido enviadas a dicho ente de control para el trámite de toma de razón, así como aquellos que soliciten prórrogas para dar respuesta a un requerimiento desde dicha entidad.
 f) Firmar las comunicaciones dirigidas al Diario Oficial, para solicitar la publicación de actos administrativos emitidos por este Instituto.
+g) Firmar las comunicaciones dirigidas a Tesorería General de la República, solo en el caso que estas que digan relación con la cobranza de sumarios sanitarios, con arreglo a lo establecido en el artículo 174 bis del Código Sanitario.
 2.2.2 La Fiscalía estará conformada por las siguientes oficinas, con las funciones y delegaciones que se describen:
-2.2.2.1 Oficina Judicial y Convenios, que tiene la función de asumir la defensa judicial del Instituto y, en general, representar al Servicio ante los tribunales de justicia, con excepción de las responsabilidades que en esta materia tenga asignado el Subdepartamento de Gestión Financiera. Asimismo, es la responsable de gestionar los convenios que suscribe la institución con otras entidades, velando por la juridicidad de los mismos.
+2.2.2.1 Oficina Judicial y Convenios, que tiene la función de asumir la defensa judicial del Instituto y, en general, representar al Servicio ante los tribunales de justicia. Asimismo, es la responsable de gestionar los convenios que suscribe la institución con otras entidades, velando por la juridicidad de los mismos.
 2.2.2.2 Oficina Jurídica, cuya función es la de asesorar a la institución, proponiendo acciones y decisiones que consideren el cumplimiento de las normas sobre la Administración del Estado y respecto de la función pública en general, con énfasis en lo referido la juridicidad de las adquisiciones que requieren revisión de legalidad, como también la asesoría en materia de procesos disciplinarios. Asimismo, es la responsable del cumplimiento de las obligaciones asociadas a transparencia activa, así como también de gestionar las solicitudes que se realicen por los usuarios en relación con la ley Nº 20.285, sobre acceso a la información pública. A esta oficina le corresponderá también pronunciarse e impartir directrices en relación al cumplimiento de las normas contenidas en la ley Nº 20.730, que regula el lobby y las gestiones de interés particular, tanto a quienes ejerzan como punto de enlace, como a los sujetos pasivos.
 La jefatura de la Oficina Jurídica tendrá las siguientes delegaciones de firma, en el ámbito de la Ley N° 20.285:
 a) Derivar directamente a los responsables las solicitudes de acceso a la información que se presenten al Instituto, en conformidad la ley N° 20.285.
@@ -107,7 +110,7 @@ f) Recibir, registrar, almacenar y gestionar la eliminación de los residuos tan
 5.3 UNIDAD DE MANTENCIÓN DE EQUIPOS DE LABORATORIO, cuya función es diseñar y ejecutar programas de mantención con énfasis en lo preventivo y reparación de los equipos médicos y de laboratorio, de refrigeración y climatización del Instituto, ejerciendo además seguimiento de los servicios contratados.
 5.4 Eliminado.
 5.5 SUBDEPARTAMENTO ABASTECIMIENTO, cuya jefatura tendrá delegada la firma de las siguientes actuaciones:
-a) Suscribir las órdenes de compra y actos administrativos necesarios para la adquisición de bienes y contratación de servicios sujetos a la ley Nº 19.886, que se efectúen por compra ágil, siempre y cuando no se trate de contrataciones relativas a personal, asesorías, materias de infraestructura, equipos y sistemas informáticos y estudios e investigaciones.
+a) Suscribir las órdenes de compra y actos administrativos necesarios para la adquisición de bienes y contratación de servicios sujetos a la ley N° 19.886, por un monto inferior a 100 UTM, siempre y cuando no se trate de contrataciones relativas a personal, asesorías, materias de infraestructura, equipos y sistemas informáticos y estudios e investigaciones.
 b) Firmar y endosar los documentos mercantiles de transporte de mercaderías requeridos en los procesos de importaciones.
 c) Firmar los oficios enviados a los proveedores del Instituto, en el contexto de la evaluación anual de proveedores que dicho Subdepartamento debe realizar.
 5.5.1 El Subdepartamento Abastecimiento estará compuesto, a su vez, por las siguientes Secciones, que realizarán las labores que a continuación se mencionan:
@@ -140,10 +143,8 @@ vi. Permisos con goce de remuneraciones hasta por 6 días hábiles en cada año 
 vii. Permisos por los días hábiles insertos entre dos feriados, o un feriado y un día sábado o domingo, según el caso, en tanto se recuperen con otra jornada y horas de trabajo.
 viii. Permisos por descanso preparatorio, fallecimiento, nacimiento, matrimonio o acuerdo de unión civil.
 ix. Horarios especiales y permiso de alimentación por hijo menor de dos años.
-x. Comisiones de servicio y cometidos funcionarios, previa instrucción de la Dirección.
-xi. Trabajos extraordinarios, sean estos remunerados o con tiempo compensatorio, previa autorización de la Jefatura Superior del Servicio o de la Jefatura del Departamento Administración y Finanzas.
-xii. Calificaciones ejecutoriadas.
-xiii. Prórrogas de contrata.
+x. Calificaciones ejecutoriadas.
+xi. Prórrogas de contrata.
 c) Contrataciones ad honorem de alumnos en práctica.
 d) Oficios dirigidos a:
 i. La Contraloría General de la República para solicitar póliza de fidelidad funcionaria por manejo de valores fiscales y para conducir vehículos fiscales.
@@ -227,10 +228,9 @@ b) Recaudar los ingresos generados por la comercialización de los productos y s
 c) Efectuar los pagos de las obligaciones de la institución.
 d) Tramitar y manejar los fondos y cuentas bancarias de la institución.
 5.8.5 Cobranzas:
-a) Recaudar y efectuar las gestiones de cobranza judicial y extrajudicial de deudores morosos.
-b) Ser el punto de enlace directo con la Tesorería General de la República, para efectos de la cobranza que ese organismo debe ejecutar respecto de las multas que aplique el Instituto en los sumarios sanitarios, conforme lo dispuesto en el artículo 174 bis del Código Sanitario
-c) Efectuar la rendición de lo recaudado, por pagos obtenidos de clientes e instituciones de salud previsional y privadas.
-d) Efectuar la cobranza de las licencias médicas adeudadas por las instituciones de salud previsional públicas y privadas.
+a) Recaudar y efectuar las gestiones de cobranza extrajudicial de deudores morosos.
+b) Efectuar la rendición de lo recaudado, por pagos obtenidos de clientes e instituciones de salud previsional y privadas.
+c) Efectuar la cobranza de las licencias médicas adeudadas por las instituciones de salud previsional públicas y privadas.
 5.8.6 Administración de Bienes:
 a) Cautelar el patrimonio y los activos de la institución, a través del registro y control de inventario de bienes tangibles e intangibles (licencias, programas, etc.), manteniendo actualizado el sistema de registro auxiliar de los bienes inventariables.
 b) Determinar la depreciación mensual y anual de los bienes sujetos a la normativa legal vigente.
