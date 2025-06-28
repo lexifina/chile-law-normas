@@ -1,0 +1,4 @@
+LEY NÚM. 21.751
+REAJUSTA EL MONTO DEL INGRESO MÍNIMO MENSUAL, LA ASIGNACIÓN FAMILIAR Y MATERNAL, EL SUBSIDIO ÚNICO FAMILIAR, Y MODIFICA OTRAS LEYES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
