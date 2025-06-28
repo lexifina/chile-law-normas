@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto que represente la aplicación de las disposiciones contenidas en esta ley en el año 2025 se financiará con cargo a los recursos del Tesoro Público. En los años siguientes se estará a lo que considere la Ley de Presupuestos del Sector Público respectiva.".
