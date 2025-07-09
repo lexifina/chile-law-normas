@@ -1,4 +1,0 @@
-Artículo primero: Modifícase el artículo primero de la resolución exenta Nº 3.724, de 2016, del Ministerio de Educación , que asigna tramos para la transición al Sistema de Desarrollo Profesional Docente, de conformidad al párrafo 2º transitorio de la ley Nº 20.903, de los profesionales de la educación que indica, y señala bienios que corresponda, en el siguiente sentido:
-1. Incorpóranse al listado de profesionales de la educación, aquellos que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex3724_modificaciones.Incorpora".
-2. Sustitúyase el tramo de los profesionales de la educación que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex3724_modificaciones.Directores".
-3. Reemplázase a los siguientes profesionales de la educación que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex3724_modificaciones.Bienios".
