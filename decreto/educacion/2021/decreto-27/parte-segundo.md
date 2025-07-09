@@ -1,1 +1,0 @@
-Artículo segundo: Se deja constancia que la tutela y acompañamiento se prestará de conformidad a lo que se establezca en el convenio y plan de tutoría respectivos, los que deberán contemplar labores de asesoría y apoyo en el área académica, administrativa y financiera, y en la elaboración del Proyecto de Desarrollo Institucional del Centro de Formación Técnica.
