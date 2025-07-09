@@ -1,1 +1,0 @@
-Artículo primero: Desígnase a la Universidad de Santiago de Chile, a contar de la total tramitación del presente decreto, como Universidad Vinculada del Centro de Formación Técnica de la Región del Libertador General Bernardo O'Higgins en los términos del artículo 5º de la ley Nº 20.910 .
