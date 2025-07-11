@@ -1,6 +1,6 @@
 CREA SISTEMA DE PRONOSTICOS DEPORTIVOS
 Núm. 1.298.- Santiago, 23 de Diciembre de 1975.-
-Vistos: lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973, y 527, de 1974, y
+Vistos: lo dispuesto en los decretos leyes N.os 1 y 128, de 1973, y 527, de 1974, y
 Considerando:
 a) Que forma parte de la política de desarrollo del país, el fomento de las actividades de deporte y recreación;
 b) Que se hace necesario arbitrar los medios para generar los recursos que permitan elevar el nivel de desarrollo deportivo y que éste llegue a todos los sectores de la población en forma adecuada y suficiente, y
