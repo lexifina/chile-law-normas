@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Tratado de Libre Comercio entre la Alianza del Pacífico y Singapur" y las cartas intercambias con motivo de la firma del mismo en Bahía Málaga, Colombia, el 26 de enero de 2022, que entrará en vigor el 3 de mayo de 2025; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
