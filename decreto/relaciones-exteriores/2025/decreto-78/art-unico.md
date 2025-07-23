@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo sobre Transporte Aéreo entre el Gobierno de la República del Ecuador y el Gobierno de la República de Chile", suscrito en Cartagena de Indias, Colombia, el 27 de enero de 2022, que entró en vigor el 14 de febrero de 2025; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
