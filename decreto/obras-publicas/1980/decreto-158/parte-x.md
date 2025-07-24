@@ -23,6 +23,9 @@ Entiéndase que los ejes simples con rodado múltiple, de 4 u 8 ruedas, deben ir
 Entiéndase por eje doble a un conjunto de dos ejes, cuya distancia entre centros de ruedas es superior a 1,20 metros e inferior a 2,40 metros.
 Entiéndase por eje triple a un conjunto de tres ejes, cuya distancia entre centros de ruedas extremas es superior a 2,40 metros e inferior a 3,60 metros.
 No obstante, los límites señalados anteriormente para cada conjunto de ejes, cualquier subcombinación de ejes del conjunto deberá respetar los límites máximos asignados a ella en forma individual.
+2.1.1. Establézcase, como peso máximo del primer eje (delantero), el siguiente:
+Entiéndase, por eje simple rodado simple, al elemento constituido por un solo Eje no articulado y neumáticos a cada lado del Eje, con ancho de rodadura mayor o igual a 315 mm.
+Los vehículos que no cumplan con estas características establecidas, o que en su diseño no permita aumentar su límite de peso en forma segura, seguirán teniendo un límite de 7 toneladas en el primer eje conforme a lo establecido en el N° 2.1. del decreto supremo N° 158, de 1980 del Ministerio de Obras Públicas.
 2.2. Peso bruto total, medido en toneladas, en función de la distancia entre centros de ruedas extremas del vehículo, medido en metros.
 2.2.1. Combinación de un camión con uno o varios remolques: 45, cualquiera sea la distancia entre centros de ruedas extremas.
 2.2.2. Combinación de un camión con un semi-remolque, con eje posterior simple o doble:
