@@ -1,1 +1,0 @@
-Tómese razón, anótese, comuníquese, archívese en el Conservador de Bienes Raíces de Puerto Varas y publíquese en el Diario Oficial.- Humberto Yáñez Serrano, Secretario Regional Ministerial MINVU Décima Región.
