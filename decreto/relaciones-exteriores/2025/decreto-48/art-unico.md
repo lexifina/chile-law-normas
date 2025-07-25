@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo sobre Servicios Aéreos entre el Gobierno de Islandia y el Gobierno de la República de Chile", suscrito en Oslo, Noruega, el 24 de marzo de 2022, que entró en vigor el 24 de octubre de 2024; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
