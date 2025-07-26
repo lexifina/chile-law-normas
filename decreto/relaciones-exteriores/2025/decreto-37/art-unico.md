@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la "Convención relativa a la Organización Internacional de Ayudas a la Navegación Marítima", adoptada en la ciudad de París con fecha 27 de enero de 2021, la que entrará en vigor para la República de Chile el 16 de febrero de 2025; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
