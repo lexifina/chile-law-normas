@@ -1,1 +1,0 @@
-Artículo único: Desígnense, a contar de la fecha del presente decreto, como integrantes permanentes del Comité de Ministros para el Fomento y Promoción de la Inversión Extranjera, al Ministro de Hacienda, al Ministro de Relaciones Exteriores, al Ministro de Obras Públicas, al Ministro de Agricultura, a la Ministra de Minería y al Ministro de Energía.
