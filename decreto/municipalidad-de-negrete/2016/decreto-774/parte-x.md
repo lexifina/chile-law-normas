@@ -1,3 +1,0 @@
-1. Apruébese en todas sus partes el Plano Seccional "Sector La Toma", el cual se acoge al procedimiento señalado en el 2.1.14. inciso 3º de la Ordenanza General de Urbanismo y Construcciones, en el predio ubicado entre las calles Pedro Montt y Alberto Moller, lado sur oriente, comuna de Negrete.
-2. Publíquese en el Diario Oficial el Acuerdo del Concejo Municipal y el presente decreto alcaldicio.
-3. Remítase copia del expediente Plano Seccional "Sector La Toma" al Conservador de Bienes Raíces de Nacimiento, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Biobío.
