@@ -5,4 +5,5 @@ Capítulo II De la permanencia del Deportista Becario en el Sistema
 Capítulo III De la Suspensión y la Exclusión del Deportista Becario del Sistema
 Capítulo IV De la administración del Sistema
 Capítulo V Del deporte paralímpico en el Sistema
+Capítulo VI De la Protección Integral al Deportista
 Disposiciones transitorias:
