@@ -1091,10 +1091,12 @@ de emergencia, entre
 otros, que se apoye con
 la asistencia de
 móviles en terreno.
-1513 Fono Emergencia Las llamadas serán
-San Pedro de recepcionadas por el
-Atacama centro de monitoreo de
-la Ilustre Municipalidad
+1513 Fono Las llamadas serán
+Emergencia recepcionadas
+San Pedro por el centro
+de Atacama de monitoreo
+de la Ilustre
+Municipalidad
 de San Pedro de Atacama
 (Toconao 413), respecto
 de situaciones de
@@ -1621,3 +1623,42 @@ no autorizadas tras
 un hurto, robo o
 pérdida de celular
 o tarjetas.
+1214 Fono La recepción de
+Emergencia llamadas de emergencia
+Copiapó por parte de la
+Direcciónde Seguridad
+Comunitaria de la
+Ilustre Municipalidad
+de Copiapó, ante
+una situación
+de seguridad y/o
+emergencia
+comunitaria que
+ocurraen la comuna
+(tránsito, delictual,
+emergencia). El
+personal de dicha
+unidad recibirá
+la llamada y
+efectuará las
+acciones concretas
+e inmediatas para
+afrontar la
+emergencia y, de
+esta manera,
+anticipar y facilitar
+las labores de
+las instituciones
+que tienen como
+fin la atención
+de estas mismas
+(Carabineros,
+Policía de
+Investigaciones,
+Bomberos, Ambulancias,
+etc.), excluyéndose
+de esta forma la
+simple desviación
+de estos llamados
+a dichas
+instituciones.
