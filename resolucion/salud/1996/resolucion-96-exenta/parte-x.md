@@ -8,8 +8,14 @@ d) Toda prestación que no figure en el presente arancel será cobrada por los S
 e) Los Directores de los Secretarías Regionales Ministeriales de Salud podrán rebajar los aranceles o eximir de su pago, mediante resolución fundada, a las personas jurídicas en las que el Estado tenga aporte de capital, participación o representación.
 f) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Indice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre de cada año.
 g) Cuando un establecimiento deba ser objeto de más de una autorización sanitaria específica simultánea procederá el cobro de un arancel único, correspondiente a la prestación que tenga asignado el mayor valor más el 50% de los aranceles de las otras autorizaciones.
-h) El arancel total a cobrar para aquellas empresas que, de acuerdo a lo establecido en el artículo segundo de la ley Nº 20.416, acrediten ser microempresas, pequeñas o medianas empresas, será de $1.000.
-i) El arancel total a cobrar a la persona natural que acredite que ha cumplido sesenta años de edad y que sea el beneficiario directo de la actuación administrativa, será de $1.000.
+h) El arancel total a cobrar para aquellas empresas que, de acuerdo a lo establecido en el artículo segundo de la ley Nº 20.416, acrediten ser microempresas, pequeñas o medianas empresas, se realizará conforme lo siguiente:
+1) Desde el 11 de agosto de 2025 y hasta el 30 de septiembre de 2025, corresponderá al monto total del arancel vigente para la respectiva prestación, con un descuento del 50%.
+2) Desde el 1 de octubre de 2025 y hasta el 31 de diciembre de 2025, corresponderá al monto total del arancel vigente para la respectiva prestación, con un descuento del 25%.
+3) A contar del 1 de enero de 2026, corresponderá al monto total del arancel vigente para la respectiva prestación.
+i) El arancel total a cobrar a la persona natural que acredite que ha cumplido sesenta años de edad y que sea el beneficiario directo de la actuación administrativa, se realizará conforme lo siguiente:
+1) Desde el 11 de agosto de 2025 y hasta el 30 de septiembre de 2025, corresponderá al monto total del arancel vigente para la respectiva prestación, con un descuento del 50%.
+2) Desde el 1 de octubre de 2025 y hasta el 31 de diciembre de 2025, corresponderá al monto total del arancel vigente para la respectiva prestación, con un descuento del 25%.
+3) A contar del 1 de enero de 2026, corresponderá al monto total del arancel vigente para la respectiva prestación.
 II. Aranceles de Prestaciones
 VER DIARIO OFICIAL DE 21.02.1996, PAGINAS 4 - 6 |!
 III. VIGENCIA Y DEROGACION
