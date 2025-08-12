@@ -1,7 +1,7 @@
 Artículo primero: Deléguese en la (el) Jefa de la División Jurídica, y sucesivamente, en ausencia o impedimento de esta(e) en la (el) Jefa(e) de la División de Empresas de Menor Tamaño, en la (el) Secretaria(o) Regional Ministerial de Economía, de la Región Metropolitana, en la (el) Jefa(e) de la División de Asociatividad y Cooperativas o en quien subrogue a la Jefa(e) de la División Jurídica, el ejercicio de atribuciones y la facultad de firmar bajo la fórmula "Por orden del Subsecretario" -según corresponda- así como la de rectificar, modificar y dejar sin efectos o revocar, los actos que se describen a continuación por materia:
 A.- MATERIAS GENERALES DE BUEN SERVICIO, VISACIÓN Y SUSCRIPCIÓN DE OFICIOS DE TRÁMITE
 1. Firmar oficios dirigidos a funcionarios de un rango jerárquico no superior al de primer nivel jerárquico.
-2. Visación de los actos administrativos que aprueben los contratos referidos en el numeral 20) del presente artículo.
+2. Visación de los actos administrativos que aprueben los contratos y convenios suscritos por el Subsecretario(a) o por quien este(a) haya delegado dicha atribución.
 B.- MATERIAS RELACIONADAS CON CONTRATACIONES, PROCESOS LICITATORIOS Y COMPRAS PÚBLICAS
 3. Firmar la resolución que llame a licitación y apruebe bases técnicas, siempre que esté exenta del trámite de toma de razón.
 4. Firmar la resolución que llame a licitación y apruebe bases administrativas, siempre que esté exenta del trámite de toma de razón.
@@ -23,9 +23,7 @@ B.- MATERIAS RELACIONADAS CON CONTRATACIONES, PROCESOS LICITATORIOS Y COMPRAS P�
 18. Firmar oficios a proveedores, destinados a informar aplicación de multa en materia de compras públicas que lleve la Subsecretaría.
 19. Firmar la resolución que aplica multa a proveedores, en el contexto de las compras públicas que lleve la Subsecretaría.
 20. Firmar los contratos con personas naturales y jurídicas cuyo monto total no exceda de 2.000 UTM.
-C.- MATERIAS DE PERSONAL
-21. Firmar las notificaciones, comunicaciones y/o avisos a los funcionarios de la Subsecretaría sobre asunción de funciones, medidas disciplinarias resultantes de investigaciones sumarias y sumarios administrativos debidamente afinados, encasillamientos y nombramientos.
-22. Firmar convenciones que modifiquen contratos o que aprueben resciliaciones o terminaciones jurídicas, salvo que impliquen aumentos del precio por montos superiores a los establecidos en el numeral 20).
+C.- Derogada.
 D.- MATERIAS RELACIONADAS CON RENDICIONES
 23. Firmar las órdenes de rendición de las cauciones establecidas en el capítulo XI de la ley N° 10.336 y respectiva solicitud de pago.
 E.- MATERIAS RELACIONADAS CON ACCESO A LA INFORMACIÓN PÚBLICA
@@ -33,5 +31,4 @@ E.- MATERIAS RELACIONADAS CON ACCESO A LA INFORMACIÓN PÚBLICA
 25. Firmar los oficios mediante los cuales la Subsecretaría realice descargos en los amparos administrativos.
 F.- MATERIAS RELACIONADAS CON BIENES MUEBLES FISCALES
 26. Firmar las resoluciones que asignan vehículos a la Subsecretaría, que designen conductores a tales vehículos y que establezcan sus respectivos lugares de estacionamiento.
-G.- MATERIAS FINANCIERAS
-27. Firmar las resoluciones que aprueben o rechacen la elegibilidad de los institutos, centros tecnológicos o centros de transferencia tecnológica, en los términos previstos en el decreto supremo N° 68, de 23 de febrero de 2009, del ex Ministerio de Economía, Fomento y Reconstrucción, que aprobó el reglamento para la elegibilidad de instituciones receptoras de recursos provenientes de la provisión del Fondo de Innovación para la Competitividad, de decisión regional, y la pérdida o recuperación de la citada elegibilidad.
+G.- Derogada.
