@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 31 de julio de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Javiera Toro Cáceres, Ministra de Desarrollo Social y Familia.- Macarena Lobos Palacios, Ministra Secretaria General de la Presidencia.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.- Giorgio Boccardo Bosoni, Ministro del Trabajo y Previsión Social.
+Lo que comunico a Ud. para su conocimiento.- Verónica Silva Villalobos, Subsecretaria de la Niñez.
