@@ -1,0 +1,1 @@
+Artículo primero.- Entrada en vigencia. La presente ley entrará en vigencia cuando hayan transcurrido tres meses desde que el reglamento y todas las actualizaciones reglamentarias señaladas en el artículo segundo transitorio se publiquen en el Diario Oficial, y haya transcurrido un mes desde el término del período de acreditación al que alude el artículo cuarto transitorio.
