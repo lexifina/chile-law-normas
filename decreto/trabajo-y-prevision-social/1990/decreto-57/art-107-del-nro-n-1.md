@@ -1,1 +1,1 @@
-Artículo 107º. Los miembros designados de conformidad a lo previsto en las letras c) y d) del artículo 105º, deberán ser nominados a lo menos 30 días antes de la fecha de cesación en el cargo de los consejeros cuyo período finaliza.
+Artículo 107º. Los miembros designados de conformidad a lo previsto en la letra c) del artículo 105º, deberán ser nominados a lo menos 30 días antes de la fecha de cesación en el cargo de los consejeros cuyo período finaliza.
