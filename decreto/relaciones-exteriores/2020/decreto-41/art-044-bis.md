@@ -1,0 +1,1 @@
+Artículo 44 bis.- El Departamento de Inmigración tendrá la función de procesar las solicitudes de visas que autorizan el ingreso de extranjeros al país, en coordinación con los órganos de la Administración del Estado competentes y en conformidad con la normativa legal y reglamentaría vigente.
