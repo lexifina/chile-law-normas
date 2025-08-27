@@ -16,6 +16,7 @@ Sección 11ª De la División de Ciencia, Energía, Educación, Innovación y As
 Sección 12ª De la División de Derechos Humanos
 Sección 13ª De la División de Seguridad Internacional y Humana
 Sección 14ª De la División de Integración Regional Multilateral
+Sección 15ª De la División de Asuntos de Género
 Párrafo 2º De la Dirección de Planificación Estratégica
 Sección 1ª De las funciones de la Dirección de Planificación Estratégica
 Sección 2ª De la División de Prospectiva y Política Exterior
@@ -37,10 +38,10 @@ Sección 7ª De la División de Asesoría Legal Administrativa
 Sección 8ª De la División de Atención Ciudadana y Transparencia
 Párrafo 5º De la Dirección General de Asuntos Jurídicos
 Sección 1ª De las funciones de la Dirección General de Asuntos Jurídicos
-Sección 2ª De la División de Derecho Internacional, Tratados y Asuntos Legislativos.
+Sección 2ª De la División de Derecho Internacional.
 Sección 3ª De la División de Derecho Nacional
-Sección 4ª De la División de Cooperación Judicial
-Sección 5ª De la División de Fiscalización Interna
+Sección 4ª De la División de Cooperación Jurídica Internacional
+Sección 5ª De la División de Tratados y Asuntos Legislativos
 Párrafo 6º De la Dirección General del Ceremonial y Protocolo
 Sección 1ª De las funciones de la Dirección General del Ceremonial y Protocolo
 Sección 2ª De la División de Protocolo
