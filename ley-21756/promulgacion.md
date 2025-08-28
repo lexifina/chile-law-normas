@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 21 de agosto de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Aldo Valle Acevedo, Ministro de Ciencia, Tecnología, Conocimiento e Innovación.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.- Antonia Orellana Guarello, Ministra de la Mujer y la Equidad de Género.
+Lo que transcribo a Ud. para su conocimiento, ley N° 21.756, de 21 de agosto de 2025.- Atentamente, Cristian Cuevas Vega, Subsecretario de Ciencia, Tecnología, Conocimiento e Innovación.
