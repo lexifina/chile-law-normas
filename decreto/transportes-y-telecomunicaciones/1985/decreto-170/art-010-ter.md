@@ -4,7 +4,7 @@ Artículo 10º ter: Para la obtención de la licencia de conductor No Profesiona
 - Acumular seis errores leves o más;
 - Acumular un error grave y a lo menos tres errores leves.
 Son errores leves:
-1. No identificar correctamente los documentos obligatorios para el tránsito de un vehículo, señalados en los artículos 51 y 89 del decreto con fuerza de ley Nº 1, de 2007, de Transportes y Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito.
+1. No identificar correctamente los documentos obligatorios para el tránsito de un vehículo, señalados en los artículos 51 y 89 de la Ley de Tránsito.
 2. No ser capaz de colocar el vehículo que se permita conducir con licencia Clase C no restringida o restringida, según corresponda, sobre el soporte o dejarla caer al intentarlo.
 3. No ajustar espejos retrovisores antes de iniciar por primera vez la conducción del examen.
 4. Insistir en la puesta en marcha con el motor encendido.
