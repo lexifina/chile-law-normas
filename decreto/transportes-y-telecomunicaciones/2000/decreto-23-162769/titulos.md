@@ -1,1 +1,1 @@
-Disposiciones transitorias
+Disposiciones transitorias (T).- Eliminado.
