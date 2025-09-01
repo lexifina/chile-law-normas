@@ -1,0 +1,1 @@
+Artículo 5° bis.- Las calificaciones de las idoneidades físicas y psíquicas deberán realizarse considerando lo estipulado por los instructivos que al amparo del artículo 3° bis de este Decreto, dicten el Ministerio de Transportes y Telecomunicaciones y el Ministerio de Salud.
