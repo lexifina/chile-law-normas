@@ -1,0 +1,1 @@
+Artículo 6° ter: La información a mostrar por el aplicativo consistirá en, al menos: la imagen de la licencia de conductor física por ambos lados, código de respuesta rápida dinámico e información sobre el documento impreso respecto de su estado y vigencia de acuerdo a la información que provea el Registro Nacional de Conductores de Vehículos Motorizados.

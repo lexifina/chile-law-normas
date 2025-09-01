@@ -1,1 +1,1 @@
-Artículo 4º.- Las personas que sean titulares de licencias de conducir clase A-1 o A-2, obtenidas y/o renovadas durante la vigencia del decreto supremo Nº 23/2000 del Ministerio de Transportes y Telecomunicaciones y la fecha de publicación del presente decreto, podrán requerir de la Municipalidad respectiva, a costa del solicitante, el reemplazo del documento, el que en ningún caso podrá llevar impresa la expresión ''Profesional'', ''Prof.'', ''No profesional'' o ''No prof.''.
+Artículo 4 (T).- Eliminado.
