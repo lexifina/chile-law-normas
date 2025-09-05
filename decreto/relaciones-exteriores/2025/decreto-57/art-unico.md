@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado Relativo a la Transmisión Electrónica de Solicitudes de Cooperación Jurídica Internacional entre Autoridades Centrales, suscrito en la ciudad de Medellín, Colombia, el 24 y 25 de julio de 2019, el cual entrará en vigor el 19 de abril de 2025; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
