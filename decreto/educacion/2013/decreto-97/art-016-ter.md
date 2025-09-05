@@ -1,0 +1,1 @@
+Artículo 16 ter.- Respecto de los estudiantes que sean renovantes, y que sean informados por las instituciones de educación superior con fecha de obtención de título posterior al 30 de abril, solo se renovará por un semestre el beneficio, siempre que esté contemplado dentro de la duración restante de la beca.
