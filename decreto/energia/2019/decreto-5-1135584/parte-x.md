@@ -480,7 +480,7 @@ Será de responsabilidad del Adjudicatario asegurar la compatibilidad tecnológi
 Para el diseño se debe considerar la determinación de todos los materiales necesarios para ejecutar las obras, los que deberán ser propuestos y deberán garantizar el correcto funcionamiento de las instalaciones, de acuerdo con la normativa indicada en el documento "Especificaciones Técnicas Generales", de las respectivas bases de Licitación.
 Asimismo, respecto a la coordinación de las obras, será responsabilidad de los propietarios de las diferentes instalaciones de generación y/o transporte, efectuar las adecuaciones que se requieran en sus propias instalaciones, producto de las obras nuevas. En este sentido, es de responsabilidad y costo de los propietarios de las instalaciones existentes efectuar las adecuaciones que se requieran en ellas, producto de las obras nuevas, y que no se encuentren incorporadas en el alcance del presente proyecto.
 14.2 Ubicación de la Obra
-El proyecto deberá ubicarse en un radio de 1.000 metros en torno al punto definido por las siguientes coordenadas:
+El proyecto deberá ubicarse en un radio de 3.000 metros en torno al punto definido por las siguientes coordenadas:
 Sistema WGS84
 Este 743170
 Norte 6016862
