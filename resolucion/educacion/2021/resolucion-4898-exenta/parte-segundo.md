@@ -1,1 +1,0 @@
-Artículo segundo: Téngase presente, que los profesionales individualizados en el archivo señalado en el artículo anterior se entenderán asignados al tramo Avanzado, a partir de la publicación de la ley N° 21.152.
