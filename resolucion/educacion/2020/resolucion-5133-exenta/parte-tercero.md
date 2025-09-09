@@ -1,1 +1,0 @@
-Artículo tercero: Efectúense, por el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas del Ministerio de Educación, las reliquidaciones que correspondan de conformidad a la ley considerando el tramo asignado.
