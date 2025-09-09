@@ -1,1 +1,0 @@
-Artículo cuarto: Establézcase que, para asegurar la confidencialidad de las asignaciones a que se refiere el artículo primero de la presente resolución, y con el objeto de dar cumplimiento a las obligaciones establecidas en la ley N° 19.628 sobre protección de la vida privada, el CPEIP resguardará y custodiará la información en un disco compacto caratulado "REX 6015 Directores".
