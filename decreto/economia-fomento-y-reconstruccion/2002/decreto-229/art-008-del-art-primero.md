@@ -1,1 +1,0 @@
-Artículo 8°.- El precio de venta y el precio por unidad de medida deberán indicarse de un modo claramente visible, en el producto, estantería o vitrina, de manera tal que permita al consumidor el ejercicio de su derecho a la libre elección del bien, antes de formalizar o perfeccionar el acto de consumo.
