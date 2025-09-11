@@ -1,1 +1,0 @@
-Artículo 10.- En los casos en que las disposiciones reglamentarias requieran la indicación del peso neto y del peso drenado de determinados productos envasados, bastará la indicación del precio por unidad de medida respecto del peso drenado.

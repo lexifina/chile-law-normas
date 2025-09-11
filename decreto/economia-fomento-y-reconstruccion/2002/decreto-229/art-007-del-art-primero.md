@@ -1,1 +1,0 @@
-Artículo 7°.- Los productos sujetos a las disposiciones de este Reglamento serán identificados mediante decreto del Ministerio de Economía, Fomento y Reconstrucción, previo informe del Servicio Nacional del Consumidor, con audiencia de organizaciones de consumidores y de los sectores gremiales respectivos.
