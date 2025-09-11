@@ -1,1 +1,0 @@
-Artículo 14.- El Servicio Nacional del Consumidor velará por el cumplimiento de las disposiciones del presente Reglamento, de conformidad con las facultades y atribuciones establecidas en la ley N° 19.496.
