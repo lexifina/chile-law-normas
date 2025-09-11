@@ -1,1 +1,0 @@
-Artículo 9°.- El precio de venta y el precio por unidad de medida deberán indicarse de acuerdo a la unidad monetaria vigente en el país, sin perjuicio que, adicionalmente, se informe en una unidad monetaria distinta.

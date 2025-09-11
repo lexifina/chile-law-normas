@@ -1,2 +1,0 @@
-Artículo 1°.- El presente Reglamento establece la obligación de los supermercados de informar al consumidor final el precio por unidad de medida, conjuntamente con el precio de venta de cada uno de los productos que ofrezcan, en aplicación del artículo 30 de la ley N° 19.496, sobre Protección de los Derechos de los Consumidores.
-El precio por unidad de medida constituye información básica comercial en los términos previstos en el número 3 del artículo 1° de la ley N° 19.496.
