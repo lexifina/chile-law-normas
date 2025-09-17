@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
+Santiago, 5 de septiembre de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Luis Cordero Vega, Ministro de Seguridad Pública.- Nicolás Grau Veloso, Ministro de Hacienda.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.- Juan Carlos Muñoz Abogabir, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribe a Ud. para su conocimiento.- Iván Alejandro Heredia Riquelme, Encargado Unidad de Gestión Documental y Archivo Central, Ministerio de Seguridad Pública.
