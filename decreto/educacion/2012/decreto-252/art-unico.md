@@ -1,2 +1,2 @@
 Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al Campo de Prisioneros Políticos Tres y Cuatro Álamos, ubicado en calle Canadá N° 5351, Comuna de San Joaquín, Provincia de Santiago, Región Metropolitana.
-El área protegida tiene una superficie de 6.968,97 m2, como se grafica en el polígono con las letras A - B - C - D - E - F - G - H - I - J - A, de los planos adjuntos Nº 047-1-2017 y Nº 047-2-2017, ambos de 06/10/2017, visados por el Consejo de Monumentos Nacionales, que forman parte del presente decreto cuyos límites son los siguientes:
+El área protegida tiene una superficie de 19.761 m², como se grafica en el plano de límites oficial Nº 4-2025, en los siguientes términos:
