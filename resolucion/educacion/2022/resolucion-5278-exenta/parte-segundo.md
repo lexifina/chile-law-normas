@@ -1,1 +1,0 @@
-Artículo segundo: Téngase presente que los profesionales individualizados en el presente acto se entenderán asignados al tramo correspondiente a partir del mes de julio de 2022, en virtud de lo dispuesto en el artículo 19 Q del Estatuto Docente.
