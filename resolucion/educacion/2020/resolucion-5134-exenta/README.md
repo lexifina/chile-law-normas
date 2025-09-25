@@ -1,6 +1,6 @@
 # Resolución 5134 EXENTA de 2020, Ministerio de Educación: MODIFICA RESOLUCIÓN N° 3.195 EXENTA, DE 2019, DE LA SUBSECRETARÍA DE EDUCACIÓN Y ORDENA LAS RELIQUIDACIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1153870&idVersion=2020-12-23>
-- Date: 2020-12-23 (LeyChile (BCN), versión «Texto Original» vigente desde el 23 de diciembre de 2020 (2020-12-23); publicada en el Diario Oficial el 23 de diciembre de 2020, promulgada el 11 de diciembre de 2020)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1153870&idVersion=2025-09-25>
+- Date: 2025-09-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de septiembre de 2025 (2025-09-25))
 - Text layer: html
 - Units: full text (no article headings found)
