@@ -1,3 +1,0 @@
-Artículo primero: Modifícase el artículo primero de la resolución exenta Nº 5.076, de 2017, del Ministerio de Educación , que asigna tramos para la transición al Sistema de Desarrollo Profesional Docente, de conformidad al párrafo 2º transitorio de la ley Nº 20.903, a los Jefes de departamento de administración de educación municipal y Directores de educación municipal y señala bienios que corresponda, en el siguiente sentido:
-1. Incorpóranse al listado de profesionales de la educación, aquellos que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex5076_Agrega".
-2. Elimínase al profesional de la educación que se encuentra individualizado en el documento de formato portátil, bajo el título "Rex5076_Elimina".
