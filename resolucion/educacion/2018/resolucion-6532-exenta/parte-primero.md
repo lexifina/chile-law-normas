@@ -1,4 +1,0 @@
-Artículo primero: Modifícase el artículo primero de la resolución exenta Nº 3.263, de 2017, del Ministerio de Educación , que asigna tramos para los profesionales de la educación que indica, y señala bienios correspondientes, en el siguiente sentido:
-1. Incorpóranse al listado de profesionales de la educación aquellos que se encuentran individualizados en los siguientes documentos de formato portátil, bajo los títulos "Rex3263_modificaciones.asimilación" y "Rex6778_Elimina".
-2. Sustitúyase la información de los siguientes profesionales de la educación que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex3263_modificaciones.bienios".
-3. Reemplázase el tramo de los siguientes profesionales de la educación que se encuentran individualizados en el documento de formato portátil, bajo el título "Rex6778_modifica".
