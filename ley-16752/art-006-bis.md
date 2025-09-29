@@ -1,0 +1,1 @@
+Artículo 6° bis.- Vencido el plazo legal para resolver acerca de una solicitud de autorización sin que la Dirección General de Aeronáutica Civil se pronuncie sobre ella, el interesado estará legitimado para hacer valer el silencio administrativo negativo.
