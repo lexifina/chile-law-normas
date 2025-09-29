@@ -1,1 +1,1 @@
-Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- R. Vergara H.
+Tómese razón, comuníquese y publíquese.- JORGE ALESSANDRI RODRIGUEZ.- Roberto Vergara.
