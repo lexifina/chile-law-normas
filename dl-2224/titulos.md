@@ -1,3 +1,4 @@
-TITULO I De la Comisión Nacional de Energía y de sus Atribuciones
-TITULO II De la Organización, Personal y Patrimonio
+TITULO I Del Ministerio de Energía
+TITULO II De la Comisión Nacional de Energía
+TÍTULO III Disposiciones Comunes
 Artículos transitorios
