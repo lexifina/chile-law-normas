@@ -1,2 +1,0 @@
-1º.- Modifíquese la resolución exenta Nº 915, de 7 de diciembre de 2015, del Ministerio de Salud , que autoriza la comercialización de productos de tabaco que indica, en el sentido de corregir el nombre de la marca cuya comercialización se autoriza, reemplazándose el nombre "Shunghwa 5000" por su nombre correcto "Chunghwa 5000".
-2º.- Déjase establecido que, en todo lo no modificado por la presente resolución, seguirá plenamente vigente lo dispuesto en la resolución exenta Nº 915, de 7 de diciembre de 2015, del Ministerio de Salud.
