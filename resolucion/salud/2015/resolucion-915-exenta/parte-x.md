@@ -1,1 +1,0 @@
-1. Autorízase a la empresa South Partners SpA, para la comercialización en el país de la marca de productos de tabaco Chunghwa 5000, en la variedad indicada en la presente resolución, por cuanto se da cumplimiento a lo dispuesto en la normativa vigente.
