@@ -1,1 +1,0 @@
-Artículo segundo: Efectúense las reliquidaciones que correspondan de conformidad a la ley considerando el nuevo tramo asignado a los profesionales de la educación a que hace referencia el artículo primero precedente.
