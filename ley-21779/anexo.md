@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la ley Nº 18.700, Orgánica Constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica, correspondiente al Boletín Nº 13.105-06
+El Secretario Abogado interino del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control de constitucionalidad respecto de la totalidad del proyecto de ley; y por sentencia de 16 de octubre de 2025, en los autos Rol Nº 17.010-25-CPR.
+Se declara:
+Que el artículo único del proyecto de ley contenido en el Boletín Nº 13.105-06, que introduce modificaciones en la ley Nº 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 2, de 2017, del Ministerio Secretaría General de la Presidencia, aprobado por el Congreso Nacional, es conforme con la Constitución Política de la República.
+Santiago, 16 de octubre de 2025.- Sebastián Andrés López Magnasco, Secretario Abogado (I), Tribunal Constitucional.
