@@ -7,6 +7,6 @@ d) Tres representantes de los afiliados, uno de los cuales será designado por l
 De acuerdo al artículo Nº 30 del D.S. Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social, el Jefe del Departamento de Bienestar será el secretario del Consejo Administrativo."
 Para ser elegido representante de los afiliados se requiere, además de los requisitos indicados en el artículo Nº 20 de Reglamento General:
 1. Ser afiliado al Departamento de Bienestar con una antigüedad no inferior a dos años, y
-2. Residir en la Región Metropolitana.
+2. Eliminado.
 Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo durarán dos años en sus funciones y podrán ser reelegidos hasta por dos períodos adicionales.
 Los funcionarios del Departamento de Bienestar del Poder Judicial no podrán ser miembros de su Consejo Administrativo en representación de los afiliados.
