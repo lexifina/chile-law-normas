@@ -588,7 +588,7 @@ Las frecuencias 4210 kHz, 6314 kHz, 8416,5 kHz, 12579 kHz, 16806,5 kHz, 19680,5 
 122 - 123 GHz (frecuencia central 122,5 GHz), y
 244 - 246 GHz (frecuencia central 245 GHz)
 están designadas para aplicaciones industriales, científicas y médicas (ICM).
-34. ELIMINADO.
+34. La utilización de la banda de frecuencias 40-50 MHz por el servicio de exploración de la Tierra por satélite (activo) será conforme con las restricciones de zona geográfica y las condiciones técnicas y operativas definidas en la resolución N° 677 (CMR-23). Lo dispuesto en este número en modo alguno exime al servicio de exploración de la Tierra por satélite (activo) de la obligación de operar como un servicio secundario de conformidad con los números 5.29 y 5.30, del Reglamento de Radiocomunicaciones. (CMR-23).
 35. La utilización de la banda 7200-7300 kHz por el servicio de radioaficionados no deberá imponer limitaciones al servicio de radiodifusión destinado a utilizarse en la Región 1 y en la Región 3.
 36. La banda 7300-7400 kHz, podrá ser utilizada por el servicio fijo y móvil terrestre a condición de que no se cause interferencia perjudicial al servicio de radiodifusión y sólo para comunicaciones dentro del país. Cuando se utilicen frecuencias para estos servicios, se deberá utilizar la mínima potencia necesaria y tener en cuenta la utilización estacional de frecuencias por el servicio de radiodifusión.
 37. ELIMINADO.
@@ -721,7 +721,7 @@ En la banda 1467-1492 MHz los enlaces del servicio fijo, amparados en concesione
 tal efecto.
 102. ELIMINADO.
 103. La utilización de la banda 1518-1525 MHz por el servicio móvil por satélite está sujeta a la coordinación internacional. Las estaciones del servicio móvil por satélite en la banda de 1518-1525 MHz no pueden reclamar protección contra las estaciones del servicio fijo.
-104. ELIMINADO.
+104. Las bandas 703-748 MHz, 758-803 MHz, 824-849 MHz, 869-894 MHz, 1710-1770 MHz, 1850-1990 MHz, 2110-2160 MHz y 2500-2690 MHz, se atribuyen adicionalmente en forma secundaria al móvil por satélite para ser empleadas exclusivamente en la provisión del servicio denominado directo al dispositivo (D2D, por sus siglas en inglés). Este servicio no debe causar interferencias perjudiciales a ningún servicio de telecomunicaciones. Con todo, la instalación, operación y explotación de este servicio estará supeditada a las condiciones técnicas que establezca la normativa correspondiente de la Subsecretaría de Telecomunicaciones.
 105. Las bandas 1525 - 1544 MHz, 1545 - 1559 MHz, 1626,5 - 1645,5 MHz y 1646,5 - 1660,5 MHz no se utilizarán para enlaces de conexión de ningún servicio. No obstante, en circunstancias excepcionales, se podrá autorizar a una estación terrena situada en un punto fijo determinado de cualquiera de los servicios móviles por satélite a comunicar a través de estaciones espaciales que utilicen estas bandas.
 106. En lo que respecta a la utilización de las bandas 1518-1544 MHz, 1545-1559 MHz, 1610-1645,5 MHz, 1646,5-1660,5 MHz, 1668-1675 MHz, 1990-2010 MHz, 2170-2200 MHz y 2483,5-2500 MHz por el servicio móvil por satélite, véanse las Resoluciones 212 (Rev.CMR-07) y 225 (Rev.CMR-07).
 107. Cuando se aplican los procedimientos de
@@ -875,7 +875,7 @@ Puede utilizarse control automático de potencia para aumentar la densidad de p.
 29,46 - 30 GHz (Tierra-espacio)
 48,2 - 50,2 GHz (Tierra-espacio)
 Esta identificación no impide el empleo de tales bandas por otras aplicaciones del servicio fijo por satélite o por otros servicios a los cuales se encuentran atribuidas dichas bandas a título coprimario y no establece prioridad alguna entre los usuarios de las bandas estipuladas en el presente Decreto.
-206. ELIMINADO.
+206. El servicio fijo por satélite (espacio-Tierra) en la banda de frecuencias 17,3-17,8 GHz no deberá causar interferencia perjudicial ni reclamar protección contra las asignaciones del servicio de radiodifusión por satélite que funciona de conformidad con el Reglamento de Radiocomunicaciones.
 207. ELIMINADO.
 208. La banda 18,0-18,3 GHz está también atribuida, a título primario, al servicio de meteorología por satélite (espacio-Tierra). Su utilización está limitada solamente a los satélites geoestacionarios.
 209. La utilización de la banda 18,1-18,4 GHz por el servicio fijo por satélite (Tierra espacio) se limita a los enlaces de conexión de los sistemas de satélites geoestacionarios del servicio de radiodifusión por satélite.
