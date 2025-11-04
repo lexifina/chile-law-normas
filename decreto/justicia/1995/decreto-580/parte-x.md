@@ -1,0 +1,2 @@
+1° Créase en la Comuna de Til-Til, Provincia de Chacabuco de la Región Metropolitana, Unidad Penal que se denominará "Centro de Cumplimiento Penitenciario Tiltil".
+2° Se deja constancia que la dirección y administración interna del establecimiento penitenciario que se crea corresponderá a Gendarmería de Chile y se regirá por lo establecido en el decreto supremo N° 518, de 1998, del Ministerio de Justicia, que aprueba el "Reglamento de Establecimientos Penitenciarios" y por la demás normativa vigente aplicable.
