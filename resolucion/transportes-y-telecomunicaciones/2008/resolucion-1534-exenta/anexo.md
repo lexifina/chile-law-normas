@@ -1662,3 +1662,44 @@ simple desviación
 de estos llamados
 a dichas
 instituciones.
+1215 Fono La recepción de
+Emergencia llamadas de emergencia
+Ovalle por parte de
+la Dirección de
+Seguridad Pública e
+Inspección Municipal
+de la Ilustre
+Municipalidad de
+Ovalle, ante
+situaciones de
+seguridad y/o
+emergencia ciudadana
+que ocurran
+en la comuna (tránsito,
+delictual, etc.), las
+que serán canalizadas
+a los organismos
+pertinentes (Cara-
+bineros, Bomberos y/o
+Ambulancia), o bien
+atendidas por los
+dispositivos de
+respuesta y despliegue
+territorial de
+vehículos de la
+municipalidad
+al lugar donde fueron
+reportados los hechos,
+en el cual se presta la
+primera atención de las
+víctimas y se realizan
+las coordinaciones
+necesarias. Asimismo,
+cierre de calle o
+perímetro del lugar
+donde se produjeron
+los hechos y el apoyo y
+contención telefónica
+de la persona que está
+siendo afectada por un
+delito o accidente.
