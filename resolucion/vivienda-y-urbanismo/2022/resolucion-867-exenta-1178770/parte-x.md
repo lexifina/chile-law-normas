@@ -104,7 +104,7 @@ En el caso de terrenos privados, se deberá presentar, al momento de la postulac
 Con todo, el Serviu podrá eximir de hasta dos de las exigencias señaladas en este resuelvo.
 6. Montos de Subsidio y ahorro mínimo.
 Los montos de subsidio y ahorro mínimo, según el precio de la vivienda, serán los siguientes:
-6.1. Regiones de Coquimbo, Valparaíso, Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, la Araucanía, Los Ríos, Los Lagos y Metropolitana.
+6.1. Regiones de Coquimbo, Valparaíso, Libertador General Bernardo O'Higgins, Maule, Ñuble, Biobío, La Araucanía, Los Ríos, Los Lagos y Metropolitana.
 6.2. Regiones de Arica y Parinacota, de Tarapacá, Antofagasta, Atacama y Provincia de Chiloé.
 6.3. Regiones de Aysén del General Carlos Ibáñez del Campo y de Magallanes y Antártica Chilena.
 Los montos de subsidios de las tablas precedentes, incluyen el subsidio adicional de 200 UF, establecidos en la letra d) del artículo 64 y letra f) del artículo 67 del DS Nº 1 (V. y U.), de 2011.
