@@ -1,6 +1,6 @@
 # Resolución 867 EXENTA de 2022, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN Y PRESENTACIÓN DE PROYECTOS DE INTEGRACIÓN SOCIAL EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL, REGULADO POR EL DS Nº 1 (V. Y U.), DE 2011, TRAMOS 1 Y 2, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA CON PROYECTO HABITACIONAL, PARA UN PROGRAMA DE VIVIENDA PARA ORGANIZACIONES DE TRABAJADORES Y FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1178770&idVersion=2022-12-27>
-- Date: 2022-12-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de diciembre de 2022 (2022-12-27))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1178770&idVersion=2025-11-07>
+- Date: 2025-11-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de noviembre de 2025 (2025-11-07))
 - Text layer: html
 - Units: full text (no article headings found)
