@@ -1,1 +1,0 @@
-Artículo Transitorio.- En el primer concurso público que se efectúe de cada comité científico técnico, de conformidad con el artículo 4° del presente reglamento, se deberá indicar el número de integrantes que durarán dos y cuatro años en sus cargos.
