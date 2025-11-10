@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Acuerdo que crea la Fundación Internacional EU-ALC", suscrito en Santo Domingo, República Dominicana, con fecha 25 de octubre de 2016, que entrará en vigor para la República de Chile el 22 de junio de 2025; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
