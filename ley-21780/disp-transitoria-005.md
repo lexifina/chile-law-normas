@@ -1,0 +1,1 @@
+Artículo quinto.- El Director o Directora del Servicio, en el plazo de nueve meses contado desde su nombramiento, deberá determinar la organización interna del Servicio, de conformidad con lo dispuesto en el número 5 del artículo 6, y dictar el reglamento interno de orden, higiene y seguridad del Servicio.
