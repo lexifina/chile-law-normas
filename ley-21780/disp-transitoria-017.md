@@ -1,0 +1,1 @@
+Artículo décimo séptimo.- En tanto no se constituyan el o los servicios de bienestar del Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas, sus funcionarios y funcionarias podrán afiliarse o continuar afiliados a sus actuales servicios de bienestar.
