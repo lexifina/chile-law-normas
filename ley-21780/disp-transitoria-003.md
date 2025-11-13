@@ -1,0 +1,1 @@
+Artículo tercero.- Suprimido.
