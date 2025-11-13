@@ -1,0 +1,1 @@
+Artículo duodécimo.- Quienes se desempeñen en las Corporaciones de Asistencia Judicial hasta su supresión y que postulen a un cargo de la planta directiva a que se refiere el artículo 13 deberán renunciar a sus cargos antes de asumir en el que fueron designados.
