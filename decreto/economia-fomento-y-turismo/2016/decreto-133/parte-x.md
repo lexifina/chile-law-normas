@@ -154,5 +154,5 @@ Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuá
 9. NIVELES DE CALIDAD PARA ATENCIONES DE EMERGENCIAS
 Los niveles de calidad para las atenciones de emergencias son los establecidos en el estudio tarifario de acuerdo a lo prescrito en el artículo 122° del DS MOP N°1.199/04.
 10. PERÍODO DE VIGENCIA
-Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de julio del año 2016, las que tendrán una vigencia de cinco años.
+Las fórmulas tarifarias a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar del 1 de julio del año 2016, las que tendrán una vigencia de cinco años.NOTA 1
 Sin perjuicio de las reliquidaciones a que haya lugar conforme a lo dispuesto en el inciso 2° del artículo 12° del DFL MOP N° 70/88, déjese sin efecto el decreto supremo N° 67/2011 del Ministerio de Economía, Fomento y Turismo, a partir del 1 de julio del año 2016.
