@@ -26,9 +26,10 @@ Eliminado.
 d) AV. JOSÉ JOAQUÍN PÉREZ
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-AV. JOSÉ Av. Teniente Av. Walker Sólo calzada
-JOAQUÍN PÉREZ Cruz Martínez P-O
-e) SAN PABLO
+AV. JOSÉ Las Torres Av. Walker P-O
+JOAQUÍN Martínez
+PÉREZ
+e) Eliminado
 f) IRARRÁZAVAL
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
