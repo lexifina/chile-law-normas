@@ -112,8 +112,16 @@ Av. Manuel
 Antonio Av. Viel Av. Vicuña Mackenna Ambos sentidos.
 Matta
 .
-Blanco Encalada Viel Exposición O-P
-Blanco Encalada Exposición Viel P-O
+Eje Av. Almirante Viel Exposición O-P
+Blanco Encalada
+- Plaza Ercilla
+- Av. Tupper -
+El Parque
+Eje Av. Almirante Exposición Viel P-O
+Blanco Encalada -
+Plaza Ercilla -
+Av. Tupper -
+El Parque
 Compañía Matucana Manuel Rodríguez P-O
 Mapocho Matucana Almirante Barroso P-O
 Merced José Miguel Irene Morales P-O
@@ -179,7 +187,7 @@ ii) La salida desde la pista exclusiva podrá efectuarse en cualquiera de las de
 f) Vehículos asignados para el traslado del Presidente de la República, Ministros de Estado, Subsecretarios, Contralor General de la República, Presidente, Ministros y Fiscal de la Corte Suprema y, Presidentes de las Cortes de Apelaciones de Santiago y de San Miguel, Presidente del Senado y de la Cámara de Diputados. En la referida asignación quedarán también comprendidos aquellos vehículos que sirvan de escolta a los primeros, por motivos de seguridad pública. Para acreditar la condición de los señalados vehículos, la institución a la cual pertenezcan dichas autoridades deberá remitir a esta Secretaría Regional una nómina con el detalle de dichos vehículos, la que deberá renovarse cada vez que exista una modificación de la misma.
 g) vehículos destinados o autorizados exclusivamente por las municipalidades para realizar labores de aseo de bienes nacionales de uso público y/o extracción y transporte de residuos sólidos domiciliarios.
 El municipio, a través de la unidad que corresponda, para acreditar lo anterior, deberá certificar aquellos vehículos que cumplan las señaladas condiciones, enviando una nómina actualizada de los mismos a esta Secretaría Regional Ministerial, la que deberá renovarse cada vez que exista un cambio en la misma.
-h) buses de transporte privado remunerado de pasajeros, regidos por el DS Nº 80, de 2004, del Ministerio de Transportes y Telecomunicaciones, que presten servicios continuos para alumnos de instituciones de educación superior y transporte de personal de instituciones públicas y empresas determinadas, que cuenten con una autorización especial vigente para circular en todo o parte por las pistas de uso exclusivo de las siguientes vías, en ambos sentidos de tránsito:
+h) buses de transporte privado remunerado de pasajeros, regidos por el DS Nº 80, de 2004, del Ministerio de Transportes y Telecomunicaciones, que presten servicios continuos para alumnos de instituciones de educación superior y transporte de personal de instituciones públicas y empresas determinadas, que cuenten con una autorización especial vigente para circular en todo o parte por las pistas de uso exclusivo de las siguientes vías, en ambos sentidos de tránsito :
 Para obtener la autorización especial a que alude el párrafo anterior el responsable del servicio de transporte privado remunerado de pasajeros deberá, a más tardar hasta el 30 de agosto de 2019, mediante el formulario dispuesto al efecto, presentar en la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, al menos, lo siguiente:
 a) La individualización de los vehículos de la flota que se incluirán en la petición. Solo podrán incorporarse buses que cuenten con autorización general otorgada por la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, a la fecha de publicación de la presente resolución.
 b) La o las vías o tramos de las mismas, que serán solicitadas y la justificación del uso de las mismas.
