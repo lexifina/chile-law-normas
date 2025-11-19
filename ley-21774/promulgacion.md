@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 30 de octubre de 2025.- ÁLVARO ELIZALDE SOTO, Vicepresidente de la República.- Juan Carlos Muñoz Abogabir, Ministro de Transportes y Telecomunicaciones.- Gloria de la Fuente González, Ministra de Relaciones Exteriores (S).- Adriana Delpiano Puelma, Ministra de Defensa Nacional.- Nicolás Grau Veloso, Ministro de Hacienda.- Álvaro García Hurtado, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jorge Antonio Daza Lobos, Subsecretario de Transportes.
