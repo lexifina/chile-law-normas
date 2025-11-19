@@ -1,0 +1,1 @@
+Artículo primero.- Dentro de los doce meses de publicada esta ley el reglamento del decreto ley número 3.059, de 1979, Ley de Fomento a la Marina Mercante, debe adecuarse a sus disposiciones y ser sometido a consulta de la Autoridad Marítima.
