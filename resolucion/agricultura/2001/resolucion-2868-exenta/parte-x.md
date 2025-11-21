@@ -1,24 +1,28 @@
 1. Se autoriza el ingreso de frutos frescos de naranja (Citrus sinensis), Toronja (C. paradisi), pomelo (Citrus grandis), mandarina (Citrus reticulata) tangerina (Citrus reticulata X Citrus sinensis), y limón real (Citrus limonium) producidos en el Estado de Arizona, Estados Unidos de Norteamérica, a condición de cumplir con las condiciones que se detallan en los puntos siguientes.
 2. Para su ingreso al país los frutos cítricos frescos para consumo, individualizados en el punto anterior, producidas en el Estado de Arizona de Estados Unidos de Norteamérica, deberán estar amparadas por un Certificado Fitosanitario Oficial del país de origen, en original, en el cual se deberá indicar el Condado de procedencia de la fruta y las declaraciones adicionales que se indican a continuación:
-* El envío de frutos cítricos frescos procede de
-área reconocida oficialmente como libre de moscas
-de la fruta de relevancia económica de los géneros
-Ceratitis, Bactrocera, Dacus y Anastrepha y de
-área libre de Xanthomonas axonopodis pv. citri, no
-pudiendo proceder de áreas reglamentadas o áreas
-en las cuales el Departamento de Agricultura del
-Estado de Arizona haya determinado que se
-encuentran bajo cuarentena por las mismas.
-* El envío de frutos cítricos frescos deberá estar
-libre de Scirtothrips citri (Thysanoptera,
-Thrypidae), Brevipalpus lewisii, Brevipalpus
-phoenicis (Acarina Tenuipalpidae), Marmara spp.
-(Lep. Gracillariidae) y Homalodisca coagulata
-(Hom. Cidadellidae).
+* El envío de frutos cítricos frescos
+procede de área reconocida
+oficialmente como libre de moscas
+de la fruta de relevancia económica
+de los géneros Ceratitis, Bactrocera,
+Dacus y Anastrepha y de área libre
+de Xanthomonas axonopodis pv. citri,
+no pudiendo proceder de áreas
+reglamentadas o áreas en las cuales
+el Departamento de Agricultura del
+Estado de Arizona haya determinado
+que se encuentran bajo cuarentena por
+las mismas.
+* El envío fue inspeccionado y se encuentra
+libre de Brevipalpus lewisi, Brevipalpus
+phoenicis, Epiphyas postvittana,
+Homalodisca coagulata, Marmara spp. y
+Scirtothrips citri.
 * El envío deberá realizarse según las
-especificaciones establecidas en el Protocolo
-USDA-SAG para la importación de frutos cítricos
-frescos desde el Estado de Arizona, el cual se
+especificaciones establecidas en el
+Protocolo USDA-SAG para la importación
+de frutos cítricos frescos desde el
+Estado de Arizona, el cual se
 considera parte de esta resolución.
 3. Complementariamente cada partida de importación deberá cumplir con los siguientes requisitos fitosanitarios:
 3.1. La partida deberá venir libre de suelo
