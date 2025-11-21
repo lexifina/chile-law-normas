@@ -1,4 +1,4 @@
-1. Compleméntese las resoluciones del Servicio Agrícola y Ganadero Nºs 1.877 de 2001; 2.867 de 2001; 3.679 de 2003; 3.435 de 2004; 5.479 de 2006 y 5.695 de 2006, con relación a los requisitos fitosanitarios de importación, para las plantas y/o partes de plantas (frutos, estacas, ramillas, púas y esquejes), de las siguientes especies hospederas de Epiphyas postvittana (Lep.:Tortricidae), procedentes de los Estados de California y Hawaii de los Estados Unidos de Norteamérica :
+1. Compleméntese las resoluciones del Servicio Agrícola y Ganadero Nºs 1.877 de 2001; 3.679 de 2003; 3.435 de 2004; 5.479 de 2006 y 5.695 de 2006, con relación a los requisitos fitosanitarios de importación, para las plantas y/o partes de plantas (frutos, estacas, ramillas, púas y esquejes), de las siguientes especies hospederas de Epiphyas postvittana (Lep.:Tortricidae), procedentes de los Estados de California y Hawaii de los Estados Unidos de Norteamérica :
 1.1 Material de propagación (plantas,
 estacas, ramillas, púas y
 esquejes):
