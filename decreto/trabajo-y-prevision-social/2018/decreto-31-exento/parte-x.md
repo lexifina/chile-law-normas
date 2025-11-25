@@ -1,5 +1,0 @@
-1. Apruébese el Programa Nacional de Seguridad y Salud en el Trabajo, elaborado de conformidad a lo establecido por el Convenio N° 187 de la Organización Internacional del Trabajo y por el decreto supremo N° 47, de fecha 4 de agosto de 2016, del Ministerio del Trabajo y Previsión Social .
-2. Deposítese un ejemplar del texto oficial del Programa Nacional de Seguridad y Salud en el Trabajo, autorizado por el Ministerio del Trabajo y Previsión Social en la Subsecretaría de Previsión Social, y a él deberán ajustarse las copias que se otorguen, así como las publicaciones que se efectúen.
-3. Declárese, que la Subsecretaría de Previsión Social, será la encargada de dar seguimiento al cumplimiento del Programa Nacional, y difundirá por medios impresos y digitales su texto o sus principales contenidos y de sus avances.
-4. Téngase como parte integrante de esta resolución, el texto íntegro del Programa Nacional de Seguridad y Salud en el Trabajo.
-5. El presente Programa Nacional de Seguridad y Salud en el Trabajo deberá ser revisado de acuerdo a lo indicado en la Política Nacional de Seguridad y Salud en el Trabajo.
