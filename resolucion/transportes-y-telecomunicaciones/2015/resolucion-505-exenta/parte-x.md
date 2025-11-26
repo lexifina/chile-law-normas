@@ -5,3 +5,6 @@ c) Formulación, vía oficio, de observaciones o reparos a la solicitud de incor
 d) Emisión de certificados de inscripción provisorios, aludidos en el inciso final del artículo 3º del DS Nº212/92 del Ministerio de Transportes y Telecomunicaciones.
 e) Emisión de certificados provisorios de RENASTRE, según lo señalado en el inciso final del artículo 3, del DS 38/2003 del Ministerio de Transportes y Telecomunicaciones.
 f) Emisión certificados provisorios de Transporte Privado Remunerado de Pasajeros, según lo señalado en el artículo 7, inciso final, del DS 80/2004 del Ministerio de Transportes y Telecomunicaciones.
+g) Emisión de certificados de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros, aludidos en el artículo 3º del DS Nº212/92 del Ministerio de Transportes y Telecomunicaciones.
+h) Emisión de certificados de inscripción en el Registro Nacional de Servicios de Transporte Remunerado de Escolares, aludido en el artículo 4, del DS 38/2003 del Ministerio de Transportes y Telecomunicaciones.
+i) Emisión de la constancia de autorización general de Servicios de Transporte Privado Remunerado de Pasajeros, según lo señalado en el artículo 11, del DS 80/2004 del Ministerio de Transportes y Telecomunicaciones.
