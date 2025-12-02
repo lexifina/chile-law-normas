@@ -432,22 +432,20 @@ El Proyecto deberá ser construido y entrar en operación, a más tardar, dentro
 c. Valor de inversión (V.I.) y costo de operación, mantenimiento y administración (COMA) referenciales
 El V.I. referencial del Proyecto es de 2.266.082 dólares, moneda de los Estados Unidos de América.
 El C.O.M.A. referencial se establece en 36.257 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
-2.3.19 AMPLIACIÓN EN S/E CELULOSA PACÍFICO 220 KV (BS)
+2.3.19. AMPLIACIÓN EN S/E CELULOSA PACÍFICO (BPS)
 a. Descripción general y ubicación de la obra
 El proyecto consiste en la ampliación del patio de 220 kV e instalaciones comunes de la subestación Celulosa Pacífico, mediante la construcción de una nueva sección de barra, tal que su configuración resulte en barra principal seccionada, de manera de permitir la conexión de la línea 1x220 kV Epuleufu - Celulosa Pacífico, la conexión de la línea 1x220 kV La Invernada - Celulosa Pacífico y la conexión de, al menos, un nuevo proyecto en la zona en esta nueva sección de barra.
-El proyecto incluye todas las obras, modificaciones y labores necesarias para la ejecución y puesta en servicio de las nuevas instalaciones, tales como adecuaciones en los patios respectivos, adecuación de las protecciones, comunicaciones, SCADA, obras civiles, montaje, malla de puesta a tierra y pruebas de los nuevos equipos. En las respectivas bases de licitación se podrán definir otros requisitos mínimos que deberán cumplir las instalaciones para el fiel cumplimiento del desarrollo del proyecto.
+A su vez, el proyecto contempla la construcción de los paños de conexión asociados a las líneas 1x220 kV Epuleufu - Celulosa Pacífico y 1x220 kV La Invernada - Celulosa Pacífico en la nueva sección de barra de subestación Celulosa Pacífico.
+El proyecto incluye todas las obras, modificaciones y labores necesarias para la ejecución y puesta en servicio de las nuevas instalaciones, tales como adecuaciones en los patios respectivos, adecuación de las protecciones, comunicaciones, SCADA, obras civiles, montaje, malla de puesta a tierra y pruebas de los nuevos equipos, entre otras. En las respectivas bases de licitación se podrán definir otros requisitos mínimos que deberán cumplir las instalaciones para el fiel cumplimiento del desarrollo del proyecto.
 A su vez, el proyecto contempla todas las tareas, labores y obras necesarias para evitar interrupciones en el suministro a clientes finales, considerando para ello una secuencia constructiva que evite o minimice dichas interrupciones.
 b. Entrada en operación
-El Proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 30 meses siguientes a la fecha de publicación en el Diario Oficial del respectivo Decreto a que hace referencia el artículo 96° de la Ley.
-c. Valor de inversión (V.I.) y costo de operación, mantenimiento y administración (COMA) referenciales
-El V.I. referencial del Proyecto es de 4.476.521 dólares, moneda de los Estados Unidos de América.
-El C.O.M.A. referencial se establece en 71.624 dólares (1,6% del V.I. referencial), moneda de los Estados Unidos de América.
-d. Licitación
-La adjudicación de esta obra quedará condicionada a la adjudicación de la obra "Nueva S/E Seccionadora La Invernada", individualizada en el numeral 3.2.2 del Informe Técnico Definitivo de la Comisión, a la adjudicación de la obra de ampliación "Ampliación en S/E Angol 66 kV (BS)", fijada en el numeral 2.5.10 del artículo primero del Decreto Exento N° 171, de 2020, del Ministerio de Energía y a la adjudicación de las obras "Nueva S/E Seccionadora Epuleufu" y "Nueva Línea 1x66 kV Angol - Epuleufu", fijadas en los numerales 2.8 y 2.9, respectivamente, del artículo primero del Decreto Exento N° 185, de 2020, del Ministerio de Energía.
-e. Instalaciones del sistema de transmisión dedicado intervenidas por el proyecto
-El proyecto considera la expansión de instalaciones pertenecientes al sistema de transmisión dedicado para la conexión de la obra de ampliación del Sistema de Transmisión Zonal E descrita en el presente numeral. De acuerdo a lo establecido en el inciso final del artículo 87° de la Ley, las instalaciones dedicadas existentes que sean intervenidas con obras de expansión de los sistemas de transmisión nacional, zonal o para polos de desarrollo, según corresponda, cambiarán su calificación y pasarán a integrar uno de dichos segmentos a partir de la publicación en el Diario Oficial de los decretos a que hace referencia el artículo 92° de la ley.
-El proyecto interviene las siguientes instalaciones del sistema de transmisión dedicado:
-Tabla 6: Instalaciones dedicadas intervenidas en el proyecto "Ampliación en S/E Celulosa Pacífico 220 kV (BS)"
+El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 36 meses siguientes a la fecha de publicación en el Diario Oficial del respectivo decreto al que hace referencia el artículo 96° de la ley.
+c. Valor de inversión (V.I.) y costo de operación, mantenimiento y administración (C.O.M.A.) referenciales
+El V.I. referencial del proyecto es de 7.574.117 dólares, moneda de los Estados Unidos de América.
+El C.O.M.A. referencial se establece en 218.892 dólares (2,89% del V.I. referencial), moneda de los Estados Unidos de América.
+d. Instalaciones del sistema de transmisión dedicado intervenidas por el proyecto
+El proyecto considera la expansión de una instalación perteneciente al sistema de transmisión dedicado para la conexión de la obra nueva del Sistema de Transmisión Nacional descrita en el presente numeral. De acuerdo a lo establecido en el inciso final del artículo 87º de la ley, las instalaciones dedicadas existentes que sean intervenidas con obras de expansión nacional, zonal o para polo de desarrollo, según corresponda, cambiarán su calificación y pasarán a integrar uno de dichos segmentos a partir de la publicación en el Diario Oficial de los decretos a los que hace referencia el artículo 92º de la ley. El proyecto interviene las siguientes instalaciones del sistema de transmisión dedicado.
+Tabla 6: Instalaciones dedicadas intervenidas en el proyecto 'Ampliación en S/E Celulosa Pacífico 220 kV (BPS)'
 2.4 SISTEMA F
 El Sistema F comprende aquellas instalaciones que se encuentran interconectadas entre las subestaciones Temuco y Quellón del Sistema Eléctrico Nacional.
 El siguiente cuadro presenta las obras de ampliación necesarias para el Sistema F de Transmisión Zonal.
