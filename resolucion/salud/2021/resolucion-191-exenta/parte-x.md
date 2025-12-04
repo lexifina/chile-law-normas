@@ -12,7 +12,7 @@ e) Coordinar el contenido, la forma y oportunidad en que se entrega la informaci
 f) Dar visto bueno a los actos administrativos que suscriba la Directora.
 g) Hacer seguimiento de todas aquellas materias que la Directora estime de relevancia.
 h) Efectuar el seguimiento de los acuerdos que se generen en el Consejo Técnico, así como de las otras tareas que la Directora encomiende.
-i) Autorizar las comisiones de servicio y cometidos funcionarios.
+i) Autorizar las comisiones de servicio y cometidos funcionarios, lo que después será oficializado a través de resolución que dictará el Subdepto. Gestión y Desarrollo de Personas.
 j) Autorizar los permisos administrativos y feriados legales que le corresponda autorizar a la jefatura superior del servicio.
 2.1.1 Dependerá de Dirección, un Gabinete Técnico, a cargo de una jefatura, a la cual se le delega la facultad de dictar providencias de mero trámite, fijar plazos de respuesta a los requerimientos de la Dirección, fijar reuniones y requerir directamente a cualquier Departamento, Subdepartamento, Sección u Oficina, informes, antecedentes u otros documentos de carácter técnico, que estime necesarios y pertinentes.
 A esta jefatura le corresponderán las siguientes funciones:
@@ -43,11 +43,10 @@ c) Firmar las respuestas que se entreguen a los usuarios en el marco de la citad
 La jefatura de la Oficina de Asuntos Regulatorios tendrá delegada la facultad de firmar la resolución que instruye los sumarios sanitarios, designar fiscal en ellos y citar a las respectivas audiencias. Por otro lado, los funcionarios de la Oficina de Asuntos Regulatorios que ejerzan como fiscales en el marco de los sumarios sanitarios, podrán suscribir las resoluciones que abran términos probatorios, los oficios que requieren información a otras entidades y, en general, resolver sobre todo aquello que permita dar curso progresivo a estos procedimientos.
 2.3. La Unidad de Comunicaciones y Participación Ciudadana será la unidad asesora de la Dirección que tiene como función la de asesorar a la Dirección en materias relacionadas con la comunicación entre el Instituto y público interno y externo, estando a cargo de preparar el contenido relativo a las actividades del Instituto para su difusión en medios de comunicación y en la página web institucional y de coordinar actividades de prensa.
 Por otra parte, será el área encargada de vigilar el adecuado cumplimiento de las normas vinculadas con el protocolo en cada una de las actividades públicas donde participe la Dirección y de diseñar el contenido de la cuenta pública institucional. Asimismo, esta unidad es la encargada de la gestión de la participación ciudadana, conforme al Título IV del decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y supervisar las actividades y la adecuada gestión de los requerimientos asociados a la ley Nº 20.730, que regula el lobby y las gestiones de interés particular, administrando la plataforma que ha dispuesto para esos efectos y ejerciendo como punto de enlace para los sujetos pasivos del Instituto.
-2.4. La Unidad de Control de Gestión y Riesgos Institucionales será la unidad asesora de la Dirección que tiene como función colaborar en la formulación de los instrumentos de gestión y el control y seguimiento de las metas del Instituto, de sus departamentos y unidades dependientes, así como la implementación y seguimiento del programa de gestión de riesgos institucionales.
+2.4. La Unidad de Control de Gestión y Riesgos Institucionales será la unidad asesora de la Dirección que tiene como función colaborar en la formulación de los instrumentos de gestión y el control y seguimiento de las metas del Instituto, de sus departamentos y unidades dependientes, así como la implementación y seguimiento del programa de gestión de riesgos institucionales y de los compromisos asociados a la gestión de calidad. Dicha jefatura tendrá delegada la facultad de suscribir la resolución que aprueba los listados maestros de documentos del sistema de gestión de calidad institucional.
 2.5 Eliminado.
 2.6 Eliminado.
-2.7. La Unidad de Auditoría Interna será la unidad asesora de la Dirección que tiene como función prestar asesoría técnica especializada a la jefatura superior del servicio en materias de auditoría y control interno, a objeto de evaluar y contribuir a la mejora de la eficacia del proceso de administración, gestión de calidad y control preventivo, proponiendo medidas necesarias para el fortalecimiento de la gestión institucional.
-A la jefatura de esta unidad se le delega la facultad de suscribir la resolución que aprueba los listados maestros de documentos del sistema de gestión de calidad institucional.
+2.7. La Unidad de Auditoría Interna será la unidad asesora de la Dirección que tiene como función prestar asesoría técnica especializada a la jefatura superior del servicio en materias de auditoría y control interno, a objeto de evaluar y contribuir a la mejora de la eficacia del proceso de administración y control preventivo, proponiendo medidas necesarias para el fortalecimiento de la gestión institucional.
 2.8 La Unidad de Sistemas de Información, dependiente de la Dirección, tiene los roles y responsabilidades relacionados con el diseño, desarrollo e implementación de los sistemas de información que respaldan los objetivos y operaciones del Instituto. Éstos consideran infraestructura y comunicaciones tecnológicas, continuidad operacional, seguridad de información, reingeniería de procesos en pro de la eficiencia, modelo y gobierno de datos, así como el cumplimiento de la Estrategia de Gobierno Digital 2030.
 2.8.1 La Unidad de Sistemas de Información tendrá las siguientes oficinas:
 2.8.2 Procesos: Responsable de establecer los modelos operacionales para asegurar la eficiencia, trazabilidad y calidad a través de la homologación y simplificación de los procesos. Ello implica liderar, elaborar e implantar de manera integral todos los proyectos y requerimientos de carácter operacional y tecnológico que se originen en las diferentes áreas del Instituto, siendo también responsable del soporte funcional de todos los sistemas de información.
@@ -91,7 +90,7 @@ e) Trabajar coordinadamente con las áreas de soporte institucional en pos de la
 f) Participar en la gestión del proceso de riesgos.
 4. Todos los jefes de Departamentos de este Instituto tendrán un COORDINADOR DE CALIDAD, que dependerá directamente de ellos, y que asesorará a dicha jefatura y a los respectivos dueños de procesos en materias referidas al Sistema de Gestión Integrado del Instituto, correspondiéndole la implementación y mantención del mismo en los procesos departamentales, con apego a los requisitos normativos correspondientes. Para ello, el coordinador de calidad departamental cumplirá las siguientes funciones:
 a) Gestionar el Sistema de Gestión Integrado en el ámbito departamental.
-b) Ser contraparte técnica de la Unidad de Auditoría Interna.
+b) Ser contraparte técnica de la Unidad de Control de Gestión y Riesgos Institucionales, para efectos de la gestión de calidad.
 c) Representar al departamento frente a otras áreas institucionales en materias de gestión de la calidad.
 d) Participar en la gestión del proceso de riesgos.
 5. DEPARTAMENTO ADMINISTRACIÓN Y FINANZAS, cuya jefatura tendrá delegada la firma de las siguientes actuaciones:
@@ -145,6 +144,7 @@ viii. Permisos por descanso preparatorio, fallecimiento, nacimiento, matrimonio 
 ix. Horarios especiales y permiso de alimentación por hijo menor de dos años.
 x. Calificaciones ejecutoriadas.
 xi. Prórrogas de contrata.
+xii. Sobre comisiones de servicio y cometidos funcionarios, previa autorización del Jefe de Gabinete.
 c) Contrataciones ad honorem de alumnos en práctica.
 d) Oficios dirigidos a:
 i. La Contraloría General de la República para solicitar póliza de fidelidad funcionaria por manejo de valores fiscales y para conducir vehículos fiscales.
@@ -330,7 +330,7 @@ c) Oficios dirigidos a los sujetos fiscalizados, informando sobre el otorgamient
 a) Verificar, inspeccionar y fiscalizar el cumplimiento de las buenas prácticas en los establecimientos farmacéuticos de producción, control de calidad y acondicionadores, droguerías, depósitos y recetarios magistrales estériles, de acuerdo a la legislación vigente, elaborando los informes técnicos que deriven de dicha actividad, para incoar los sumarios sanitarios que resulten procedentes.
 b) Efectuar la inspección, fiscalización y control sanitario de los establecimientos de fabricación de productos cosméticos.
 c) Efectuar inspección conjunta con otras áreas del departamento, de las entidades y establecimientos que realizan estudios clínicos, centros de bioequivalencia, entre otros, en relación con el uso de los medicamentos.
-d) Efectuar inspecciones a los sistemas de farmacovigilancia de los titulares de registros sanitarios.
+d) Eliminado.
 6.7.4 Denuncias de Calidad:
 a) Efectuar la investigación de las denuncias por faltas a la calidad de productos farmacéuticos y cosméticos de uso humano con registro sanitario, elaborando los informes técnicos que deriven de dicha actividad para incoar los sumarios sanitarios que resulten procedentes.
 b) Efectuar la inspección, control y fiscalización relativos a denuncias de productos farmacéuticos y cosméticos de uso humano, incluyendo productos magistrales estériles, y notificaciones de fallas de calidad.
@@ -357,11 +357,13 @@ d) Analizar información de seguridad recibida a través de los informes periód
 e) Evaluar planes de manejo de riesgos.
 f) Desarrollar las actividades relativas a la vigilancia de las sospechas de efectos no deseados de productos cosméticos.
 g) Gestión y control de requerimientos de farmacovigilancia para titulares de registro sanitario.
+h) Realizar inspecciones a los sistemas de farmacovigilancia de los titulares de registros sanitarios.
 6.9.3 Información de medicamentos:
 a) Proporcionar información científica, efectiva y actualizada sobre medicamentos y farmacovigilancia a otras unidades del Instituto, otros organismos, entidades y profesionales de la salud.
 b) Identificar y analizar información emergente sobre seguridad de medicamentos a partir de la revisión de información publicada por sitios web de otras agencias de medicamentos y organizaciones internacionales de referencia, publicaciones científicas, prensa y otras fuentes afines.
 c) Proponer medidas sanitarias y regulatorias sobre situaciones emergentes de riesgo para las personas, derivado del uso de medicamentos y cosméticos.
 d) Actuar como centro de información de medicamentos de referencia a nivel nacional.
+e) Realizar inspecciones a los titulares de registros sanitarios para verificación del cumplimiento de medidas regulatorias de seguridad.
 6.9.4 Farmacovigilancia de vacunas:
 a) Registrar, analizar e informar acerca de las notificaciones de eventos supuestamente atribuidos a la vacunación e inmunización (ESAVI) en la base de datos de RAM y ESAVI, haciendo seguimiento de los casos prioritarios y elaborando informes colaborativos dirigidos a los notificadores.
 b) Colaborar con el Departamento de Inmunizaciones del Ministerio de Salud, y otras áreas relacionadas, para contribuir a la vacunación segura mediante las herramientas que aporta la farmacovigilancia.
@@ -689,11 +691,11 @@ c) Realizar prestaciones analíticas, según demanda, para la medición de conta
 6. Colaborar con el Ministerio de Salud en el desarrollo del sistema de vigilancia epidemiológica, en la formulación de políticas de salud pública y en la coordinación de acciones de vigilancia sanitaria entre los integrantes del Sistema de Salud.
 7. Coordinar la comunicación de los resultados de la vigilancia sanitaria al Ministerio de Salud, la comunidad, clientes internos y externos del Instituto, tanto a nivel nacional como internacional.
 8. Brindar asesoramiento a la jefatura superior del Instituto en temas relacionados con la vigilancia sanitaria e investigación.
-11.1 El Departamento Vigilancia Sanitaria e Investigación tendrá a su cargo la Biblioteca del Instituto y estará conformado por las Unidades y Subdepartamentos que se indican a continuación:
+11.1 El Departamento Vigilancia Sanitaria e Investigación tendrá a su cargo la Biblioteca del Instituto y estará conformado por las Unidades y Secciones que se indican a continuación:
 11.2 Unidad de Apoyo, que tendrá a su cargo la gestión administrativa del Departamento, así como también los aspectos de gestión de las personas y de finanzas.
 11.3 Unidad de Bioestadística.
-11.4 Subdepartamento Investigación e Innovación, que será la responsable de la coordinación de proyectos de investigación, ensayos clínicos y demás iniciativas de dicha índole.
-11.5 Subdepartamento Desarrollo y Análisis Avanzado de Datos, que tendrá a su cargo la generación y análisis de datos de interés en salud pública, así como en la vigilancia sanitaria de las distintas materias que son de competencia de este Instituto.
+11.4 Sección Investigación e Innovación, que será la responsable de la coordinación de proyectos de investigación, ensayos clínicos y demás iniciativas de dicha índole.
+11.5 Sección Desarrollo y análisis avanzado de datos, que tendrá a su cargo la generación y análisis de datos de interés en salud pública, así como en la vigilancia sanitaria de las distintas materias que son de competencia de este Instituto.
 12. Delégase en todas las jefaturas de Departamento, Subdepartamento, Unidades, Secciones y Oficinas las siguientes facultades, en materia de personal:
 a) Conceder o denegar el uso de permiso administrativo, interferiado, permisos de salida y recuperables.
 b) Autorizar el uso de horas compensatorias y cometidos funcionarios que no impliquen gastos.
