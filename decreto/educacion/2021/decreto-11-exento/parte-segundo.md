@@ -1,1 +1,0 @@
-Segundo: Déjase sin efecto el artículo tercero del decreto exento N° 894, de 2019, del Ministerio de Educación , que establece orden de subrogación para el cargo de Director Ejecutivo del Servicio Local de Educación Pública de Chinchorro.
