@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 2 de diciembre de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.- Nicolás Grau Veloso, Ministro de Hacienda.- Javiera Toro Cáceres, Ministra de Desarrollo Social y Familia.- Jessica López Saffie, Ministra de Obras Públicas.- Carlos Montes Cisternas, Ministro de Vivienda y Urbanismo.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., María Ester Torres Hidalgo, Subsecretaria de Justicia (S).
