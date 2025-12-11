@@ -1,0 +1,4 @@
+LEY NÚM. 21.783
+EXIME DE TRÁMITES Y REDUCE PLAZOS PARA LA ALTERACIÓN, AMPLIACIÓN, REPARACIÓN O CONSTRUCCIÓN DE NUEVOS ESTABLECIMIENTOS PENITENCIARIOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
