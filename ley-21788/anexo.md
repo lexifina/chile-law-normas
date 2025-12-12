@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Control de constitucionalidad del proyecto de ley, aprobado por el Congreso Nacional, que dicta normas sobre protección y fomento de la artesanía, correspondiente al boletín N° 16.371-24
+El Secretario (i) del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control de constitucionalidad respecto del artículo 7; el inciso primero del artículo 8; el inciso primero del artículo 9; el artículo 17; el numeral 2 del artículo 21; y el inciso primero del artículo 23 del proyecto de ley; y por sentencia de 20 de noviembre de 2025, en el proceso Rol Nº 17.011-25-CPR.
+Se declara:
+Que esta Magistratura no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto del artículo 7; el inciso primero del artículo 8; el inciso primero del artículo 9; el artículo 17; el numeral 2 del artículo 21; y el inciso primero del artículo 23 del proyecto de ley que dicta Normas sobre Protección y Fomento de la Artesanía, correspondiente al Boletín N° 16.371-24, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 24 de noviembre de 2025.- Sebastián Andrés López Magnasco, Secretario Abogado (i), Tribunal Constitucional.
