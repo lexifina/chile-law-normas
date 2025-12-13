@@ -68,12 +68,17 @@ Tarifa de Trenes Elecciones $0
 de 24 de noviembre de
 2024, para todo contrato y
 etapa de viaje.
+Tarifa
+Tarifa de Trenes Elecciones $0
+de 16 de noviembre de 2025,
+para todo contrato y
+etapa de viaje
 Tarifa de Metro Elecciones de $0
-16 de noviembre de 2025,
+14 de diciembre de 2025,
 para todo contrato y
 etapa de viaje
 Tarifa de Trenes Elecciones $0
-de 16 de noviembre de 2025,
+de 14 de diciembre de 2025,
 para todo contrato y
 etapa de viaje
 Los valores contenidos en la presente tabla serán los que sirvan de base para la aplicación del procedimiento de ajuste de tarifas, contenido en el Artículo 14 literal a) de la ley N° 20.378 y el decreto supremo N° 140, de 2009, del Ministerio de Transportes y Telecomunicaciones, y del procedimiento de determinación de nivel de tarifas establecido en el artículo 14 literal c) y artículo 15 de la ley N° 20.378.
