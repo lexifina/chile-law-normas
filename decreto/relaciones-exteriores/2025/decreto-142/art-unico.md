@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asociación Económica Integral entre la República de Chile y los Emiratos Árabes Unidos y sus Anexos, suscrito en Abu Dabi, Emiratos Árabes Unidos, el 29 de julio de 2024, que entrará en vigor el 24 de noviembre de 2025; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
