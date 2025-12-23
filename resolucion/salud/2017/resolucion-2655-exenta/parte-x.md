@@ -1,2 +1,0 @@
-Deléganse en el Director(a) de la Dirección de Atención Primaria de Salud del Servicio de Salud Metropolitano Central, sea en calidad de titular, subrogante, suplente o funcionario que ejerza funciones directivas de acuerdo a lo dispuesto en la ley, relativas a administración de personal; materias financieras, presupuestarias y contables; y de recursos físicos y gestión, que indica.
-El texto íntegro de esta resolución se encuentra publicado en la página web del Servicio de Salud Metropolitano Central (www.ssmc.cl).-
