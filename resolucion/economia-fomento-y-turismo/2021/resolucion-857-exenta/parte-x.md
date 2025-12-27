@@ -1,2 +1,0 @@
-Por resolución exenta DN-00857/2021 de 17 de mayo de 2021, de este Servicio, se modificó la resolución exenta Nº 2.952 de 1 de julio de 2019 que establece requisitos, condiciones y procedimientos de certificación de desembarque de acuerdo con el artículo 64 E de la Ley General de Pesca y Acuicultura.
-El texto íntegro de la presente resolución se encuentra publicado con esta fecha en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura y en el de la Subsecretaría de Pesca y Acuicultura.
