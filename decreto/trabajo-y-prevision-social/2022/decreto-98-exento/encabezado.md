@@ -1,8 +1,0 @@
-MODIFICA DECRETO N° 216 EXENTO, DE 2020, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL, Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE DIRECTOR NACIONAL DEL INSTITUTO DE SEGURIDAD LABORAL
-Núm. 98 exento.- Santiago, 10 de mayo de 2022.
-Visto:
-Lo dispuesto en el DFL N° 29, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; lo señalado en el DFL N° 1/19.653, de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 4, de 2009, del Ministerio del Trabajo y Previsión Social; en el decreto supremo N° 6, de 2009, del Ministerio del Trabajo y Previsión Social; en el artículo N° 22 del decreto N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto supremo N° 178, de 2006; en el decreto exento N° 24, de 2019; en el decreto supremo N° 100, de 2018; en el decreto supremo N° 14, de 2022; en el decreto supremo N° 13, de 2022; en el DFL 17, de 1989, todos del Ministerio del Trabajo y Previsión Social; en el decreto supremo N° 71, de 2022, del Ministerio del Interior y Seguridad Pública; en la ley 20.255, de 2008, que establece la Reforma Previsional, y
-Considerando:
-1. Que, mediante decreto exento N° 216, de 2020, del Ministerio del Trabajo y Previsión Social, se estableció el orden de Subrogación en el cargo de Director(a) Nacional del Instituto de Seguridad Laboral.
-2. Que, para asegurar la continuidad del servicio, mediante correo electrónico de fecha 9 de mayo de 2022, la Directora Nacional (S) del Instituto de Seguridad Laboral, solicitó modificar el orden de subrogación en el cargo de Director(a) Nacional del Instituto de Seguridad Laboral.
-Decreto:
