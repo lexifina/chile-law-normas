@@ -366,6 +366,10 @@ de Otros Ingresos No
 Tributarios
 09 APORTE FISCAL
 01 Libre
+001 Remuneraciones
+002 Resto
+003 Resto Plataforma
+Pago Automatizado.
 02 Servicio de
 la Deuda Interna
 03 Servicio de la
@@ -1421,11 +1425,49 @@ a deudas pendientes
 e Ingresos esperados.
 09 APORTE FISCAL
 01 LIBRE
-Aporte complementario que otorga el
-Estado a través de la Ley de Presupuestos
-y sus modificaciones, destinado al
-financiamiento de gastos de los
+Aporte complementario
+que otorga el Estado
+a través de la Ley de
+Presupuestos y sus
+modificaciones,
+destinado al
+financiamiento de
+gastos de los
 organismos públicos.
+001 Remuneraciones.
+Comprende los fondos de
+aporte fiscal libre
+destinados a financiar
+los gastos en personal
+de las instituciones
+y organismos públicos.
+002 Resto.
+Comprende los fondos de
+aporte fiscal libre
+destinados a financiar
+el resto de gastos de
+las instituciones y
+organismos públicos,
+con excepción de los
+que se paguen a través
+de la Plataforma de
+Pago Automatizado.
+003 Resto Plataforma
+Pago Automatizado.
+Comprende los fondos de
+aporte fiscal libre que
+otorga el Fisco, por
+concepto de los pagos
+que realiza el Servicio
+de Tesorerías a través
+de la plataforma de
+pago automatizado (PPA)
+de documentos tributarios
+electrónicos (DTE) de
+proveedores asociados a
+obligaciones contraídas
+por las instituciones
+y organismos públicos.
 02 SERVICIO DE LA DEUDA INTERNA
 Aporte complementario que entrega el
 Estado, cuando corresponda, destinado a
@@ -3378,6 +3420,24 @@ Previsionales
 003 Cotización
 Adicional, Artículo
 8 ° Ley N º 18.566
+004 Cotización Cuenta
+Capitalización
+Individual, del
+literal a) numeral
+1 del Artículo 1,
+Ley Nº 21.735.
+005 Cotización
+Rentabilidad
+Protegida,
+del literal b)
+numeral 1 del
+Artículo 1,
+Ley Nº 21.735.
+006 Cotización
+Adicional FAPP,
+del numeral 2
+del Artículo 1,
+Ley Nº 21.735.
 003 Asignaciones por Desempeño
 001 Desempeño Institucional
 002 Desempeño Colectivo
@@ -3525,10 +3585,32 @@ artículo 1 de
 la ley Nº 21.526.
 999 Otras Asignaciones
 002 Aportes del Empleador
-001 A Servicios de Bienestar
-002 Otras Cotizaciones Previsionales
-003 Cotización Adicional, Artículo
-8 ° Ley N º 18.566
+001 A Servicios de
+Bienestar
+002 Otras Cotizaciones
+Previsionales
+003 Cotización Adicional,
+Artículo 8 °
+Ley N º 18.566
+004 Cotización Cuenta
+Capitalización
+Individual,
+del literal a)
+numeral 1 del
+Artículo 1,
+Ley Nº 21.735.
+005 Cotización
+Rentabilidad
+Protegida, del
+literal b)
+numeral 1 del
+Artículo 1,
+Ley Nº 21.735.
+006 Cotización
+Adicional FAPP,
+del numeral 2 del
+Artículo 1,
+Ley Nº 21.735.
 003 Asignaciones por Desempeño
 001 Desempeño Institucional
 002 Desempeño Colectivo
