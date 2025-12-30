@@ -1,3 +1,0 @@
-1. Modifíquese el reglamento específico para la autorización de terceros en el área pecuaria, aprobado mediante resolución exenta N° 5.578 de 2004 , en el sentido de incorporar a la ejecución de labores o actividades que tengan relación con la certificación de animales vivos realizadas por los MVA, las especies Camélidos Sudamericanos y Équidos en general.
-2. La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
-3. La presente resolución estará a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl), conforme a lo dispuesto en el artículo 7, letra j) de la Ley N° 20.285 sobre acceso a la Información Pública.
