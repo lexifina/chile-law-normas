@@ -190,7 +190,7 @@ e) Revisar los registros de las cantidades de sustancias y materiales utilizados
 f) Constatar el registro de las situaciones anormales de funcionamiento presentadas por la fuente.
 8.3. Otros aspectos relacionados con el cumplimiento de la norma de emisión
 Además de los puntos mencionados anteriormente, es importante la verificación de otros aspectos durante la inspección. Al efecto:
-a) Se recomienda registrar la ubicación de las fuentes a través de las coordenadas UTM.
+a) Se recomienda registrar la ubicación de las fuentes a través de las coordenadas UTM, en Sistema de Referencia de Coordenadas WGS-84, indicando coordenadas Este, Norte y Huso, acorde a lo indicado en la "INSTRUCCIÓN GENERAL PARA EL REPORTE DE INFORMACIÓN GEOESPACIAL".
 b) Realizar registro fotográfico de los aspectos relevantes levantados durante la fiscalización (fuente, sala de control, etc.).
 c) Registrar en forma manual o fotográfica los valores de emisiones que entregan los distintos analizadores ubicados en las casetas de los CEMS.
 d) La información obtenida en terreno deberá ser contrastada con el reporte anual del D.S. N°29/2013 MMA ingresados a través del Sistema Ventanilla Única del Registro de Emisiones y Transparencia de Contaminantes RETC en el sistema de seguimiento ambiental (SISAT).
