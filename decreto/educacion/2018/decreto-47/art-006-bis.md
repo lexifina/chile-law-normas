@@ -1,0 +1,12 @@
+Artículo 6 bis. Proceso de postulación año 2026.- Se asignarán 200 cupos para el personal académico y directivo, y 50 cupos para el personal profesional no académico. A este proceso podrá postular el personal que a continuación se indica, a partir del primer día hábil de marzo y hasta el último día hábil de agosto de 2026:
+a) Personal académico y directivo indicado en el número 1 del artículo 2 de este reglamento que, entre el 1 de enero y el 31 de diciembre de 2026, cumpla 65 años de edad.
+b) Personal profesional no académico indicado en el número 3 del artículo 2 de este reglamento que, entre el 1 de enero y el 31 de diciembre de 2026, cumpla 65 años de edad.
+c) Las funcionarias, sea que formen parte del personal académico, directivo o profesional no académico, a que se refiere el inciso segundo del artículo 2 de la ley Nº 21.043, que cumplan entre 60 y 64 años de edad, entre el 1 de enero y el 31 de diciembre del 2026.
+d) Personal académico y directivo que, al 31 de diciembre de 2025, tenga 65 años o más de edad y cumpla con los requisitos establecidos en la ley Nº 21.043.
+e) Personal profesional no académico que, al 31 de diciembre de 2025, tenga 65 años de edad o más y cumpla con los demás requisitos establecidos en la ley Nº 21.043.
+f) Los funcionarios y funcionarias señalados en el número 5 del artículo 2 del presente reglamento, podrán postular en este proceso siempre que reúnan los siguientes requisitos:
+I. Que, con anterioridad al inicio de este proceso de postulación, hayan obtenido una pensión de invalidez del decreto ley Nº 3.500, de 1980, o hayan cesado en sus funciones por declaración de vacancia, por salud irrecuperable o incompatible con el desempeño del cargo.
+II. Alternativamente:
+i. Hayan cumplido 60 años de edad si son mujeres, o 65 años de edad si son hombres, a partir del 1 de enero de 2026 y antes del inicio de este proceso de postulación. Dichas edades deben cumplirse dentro de los tres años siguientes a la obtención de la referida pensión de invalidez o cese en sus funciones por declaración de vacancia por las causales antes señaladas, o
+ii. Al cesar sus funciones tenían 30 o más años de servicio, continuos o discontinuos, y siempre que, al 31 de diciembre del año anterior al cese de funciones, haya tenido un mínimo de diez años de desempeño continuo o discontinuo, en cargos de planta o a contrata, según lo señalado en el número 5 del artículo 2 del presente reglamento.
+III. Reunir los demás requisitos que establece el número 5 del artículo 2 de este reglamento.
