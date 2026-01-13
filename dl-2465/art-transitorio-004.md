@@ -1,1 +1,0 @@
-Artículo 4°.- El Director Nacional podrá designar libremente, en cada una de las Regiones en que aún no haya entrado en funcionamiento la respectiva Dirección Regional, a los integrantes del correspondiente Comité Consultivo, a fin de que éste asesore al representante del Director Nacional.
