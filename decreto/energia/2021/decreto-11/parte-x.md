@@ -257,7 +257,7 @@ Conforme a lo informado por la Comisión en su informe técnico, a continuación
 4º Fíjanse las fórmulas de indexación.
 El A.V.I., C.O.M.A. y A.E.I.R. de las obras de ampliación adjudicadas se reajustará anualmente, en dólares de los Estados Unidos de Norte América, según las siguientes fórmulas de indexación:
 Donde, para las fórmulas anteriores:
-Respecto al subíndice 0 de las fórmulas anteriores, éste corresponde al segundo mes anterior al mes del último día de recepción de ofertas, con el fin de conformar los valores base de los índices, de forma tal que, al mes de la entrega de oferta, la aplicación de las fórmulas de indexación para el A.V.I., C.O.M.A. y A.E.I.R. dé como resultado el A.V.I., C.O.M.A. y A.E.I.R. que conforman el V.A.T.T. indicado en el numeral 3º del presente decreto.
+La fórmula de indexación del V.I. de las obras 'Ampliación en S/E Ana María y Seccionamiento Línea 2x220 kV Frontera - María Elena', 'Aumento Capacidad de Línea 1x66 kV Pelequén - Malloa', 'Ampliación en S/E Mulchén y Seccionamiento Línea 1x220 kV Charrúa - Temuco' y 'Aumento de capacidad Líneas 2x220 kV Frontera - María Elena y 2x220 kV María Elena - Kimal' fijados en los términos establecidos en el presente acto administrativo será la siguiente:
 Los valores base para los índices antes definidos corresponden a los que a continuación se indican:
 5º Fíjase el régimen y período de remuneración de los proyectos.
 El propietario de la obra de ampliación será el responsable de pagar al respectivo adjudicatario de la obra el valor de la adjudicación, de acuerdo con los V.I. señalados en el numeral 1º del presente decreto, según lo establecido en las bases de licitación y en el contrato respectivo.
