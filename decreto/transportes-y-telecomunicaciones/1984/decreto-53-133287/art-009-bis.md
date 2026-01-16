@@ -1,0 +1,1 @@
+Artículo 9º bis.- La confección de las distintas placas patente únicas de vehículos motorizados reguladas en el presente reglamento, será realizada por quien determine el Servicio de Registro Civil e Identificación conforme a sus facultades, y de acuerdo al procedimiento y al marco normativo aplicable.
