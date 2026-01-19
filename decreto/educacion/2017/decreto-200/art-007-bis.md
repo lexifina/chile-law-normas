@@ -1,0 +1,10 @@
+Artículo 7 bis. Del décimo proceso de postulación de asignación de cupos correspondiente al año 2026.- En el décimo proceso de postulación, se asignarán 450 cupos correspondientes al año 2026. Podrá postular a este proceso, el personal que a continuación se indica, a partir del primer día hábil de marzo de 2026 y hasta el último día hábil de agosto de dicho año:
+i) Los funcionarios y funcionarias señalados en el número 1 del artículo 2 que, entre el 1 de enero de 2026 y el 31 de diciembre del año 2026, cumplan 65 años.
+ii) Las funcionarias a que se refiere el número 1 del artículo 2 de este reglamento, que cumplan entre 60 y 64 años de edad, entre el 1 de enero de 2026 y el 31 de diciembre del año 2026.
+iii) Los funcionarios y funcionarias señalados en el número 1 del artículo 2 que, al 31 de diciembre de 2025, tengan 65 años de edad o más y cumplan con los requisitos establecidos en la ley Nº 20.996.
+iv) Los funcionarios y funcionarias señalados en el número 3 del artículo 2 podrán postular en este proceso, siempre que reúnan los siguientes requisitos:
+1. Que, con anterioridad al inicio de este proceso de postulación, hayan obtenido una pensión de invalidez del decreto ley Nº 3.500, de 1980, o hayan cesado en sus funciones por declaración de vacancia, por salud irrecuperable o incompatible con el desempeño del cargo.
+2. Alternativamente:
+2.1.- Hayan cumplido 60 años de edad si son mujeres, o 65 años de edad si son hombres, a partir del 1 de enero de 2026 y hasta antes del inicio de este proceso de postulación. Dichas edades deben cumplirse dentro de los tres años siguientes a la obtención de la referida pensión de invalidez o cese en sus funciones por declaración de vacancia por las causales antes señaladas, o
+2.2.- Al cesar sus funciones tenían 30 o más años de servicios y siempre que al 31 de diciembre del año anterior al cese de funciones, haya tenido un mínimo de cinco años de desempeño continuo o discontinuo en cargos de planta o a contrata, según lo señalado en el numeral 3 del artículo 2 del presente reglamento.
+3. Reunir los demás requisitos que establece el número 3 del artículo 2 de este reglamento.
