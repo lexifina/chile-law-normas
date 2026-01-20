@@ -1703,3 +1703,20 @@ contención telefónica
 de la persona que está
 siendo afectada por un
 delito o accidente.
+1220 SINAPROC Recepción de llamadas por
+Ñuble parte del personal del
+Centro Integrado de
+Emergencia y Seguridad
+(CIES) de la Región de
+Ñuble, del Gobierno
+Regional de Ñuble, que
+gestionará las acciones
+ejecutadas y coordinadas
+por distintos organismos
+del Estado y privados,
+destinados a responder
+de forma continua las
+alertas ciudadanas ante
+los riesgos, peligros
+y amenazas de seguridad
+pública.
