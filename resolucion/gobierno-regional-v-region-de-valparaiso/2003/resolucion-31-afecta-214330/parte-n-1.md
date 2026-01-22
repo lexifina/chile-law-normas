@@ -1,1 +1,0 @@
-1º Téngase por Aprobada la Reformulación al Plan Regulador Comunal de Los Andes y Seccional Río Blanco, aprobado por decreto supremo Nº 209 Minvu, publicado en el Diario Oficial el 17 de marzo de 1984.
