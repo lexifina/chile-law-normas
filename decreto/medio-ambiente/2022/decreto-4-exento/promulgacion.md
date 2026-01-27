@@ -1,2 +1,0 @@
-Anótese, comuníquese, regístrese, publíquese y archívese.- Por orden del Presidente de la República, María Heloísa Rojas Corradi, Ministra del Medio Ambiente.- Esteban Manuel Valenzuela van Treek, Ministro de Agricultura.- Javiera Alejandra Toro Cáceres, Ministra de Bienes Nacionales.- Claudio Alberto Huepe Minoletti, Ministro de Energía.
-Lo que transcribo para Ud. para los fines que estime pertinentes.- Marie Claude Plumer B., Subsecretaria (S) del Medio Ambiente.
