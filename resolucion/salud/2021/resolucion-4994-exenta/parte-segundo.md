@@ -1,1 +1,0 @@
-Segundo: Déjase establecido que la Municipalidad de Perquenco, deberá implementar todas las medidas conducentes a asegurar que la salud de la población de la comuna de Perquenco no se vea afectada por la situación sanitaria descrita precedentemente.
