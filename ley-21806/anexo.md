@@ -1,0 +1,14 @@
+Tribunal Constitucional
+Proyecto de ley que otorga reajuste general de remuneraciones a las y los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica y modifica diversos cuerpos legales, correspondiente al boletín Nº 18.036-05
+El Secretario Interino del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputadas y Diputados, envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control preventivo de constitucionalidad respecto de sus artículos 108, 113, 120, 121 y 123 del proyecto de ley; y por sentencia de 30 de enero de 2026, en los autos Rol Nº 17307-26-CPR.
+Se declara:
+I. Que las siguientes disposiciones del proyecto de ley, aprobado por el Congreso Nacional, que otorga reajuste general de remuneraciones a las y los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica y modifica diversos cuerpos legales, correspondiente al Boletín N° 18.036-05, son conformes con la Constitución Política de la República:
+- El artículo 76, numeral 1, literal b), en la modificación al artículo 1 inciso tercero de la Ley N° 21.681, que Crea el Fondo de Emergencia Transitorio por Incendios y Establece Otras Medidas para la Reconstrucción.
+- En el artículo 108, en el inciso primero del numeral 4 del artículo primero transitorio de la Ley N° 21.713, que dicta normas para asegurar el cumplimiento de las obligaciones tributarias dentro del pacto por el crecimiento económico, el progreso social y la responsabilidad fiscal.
+- El artículo 113, en la modificación al artículo 8° transitorio del decreto con fuerza de ley N° 2, de 2009, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado de la ley N° 20.370 con las normas no derogadas del decreto con fuerza de ley N° 1, de 2005.
+- El artículo 117, en que agrega una nueva oración al inciso tercero del artículo 9 de la Ley N° 21.603.
+- El artículo 120.
+- El artículo 121, en que reemplaza una frase en la letra f) del artículo 2 de la Ley N° 19.884, orgánica constitucional sobre transparencia, límite y control del gasto electoral, cuyo texto refundido, coordinado y sistematizado se encuentra en el decreto con fuerza de ley N° 3, de 2017, del Ministerio Secretaría General de la Presidencia.
+II. Que el artículo 123 es contrario a la Constitución Política de la República, por lo que debe eliminarse del texto del proyecto de ley sometido a control preventivo de constitucionalidad.
+III. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley por no versar sobre materias que inciden en Ley Orgánica Constitucional.
+Santiago, 30 de enero de 2026.- Sebastián Andrés López Magnasco, Secretario (I), Tribunal Constitucional.
