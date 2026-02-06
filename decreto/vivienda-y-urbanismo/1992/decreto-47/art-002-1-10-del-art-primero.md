@@ -4,7 +4,7 @@ Deberá contener al menos:
 a) Un resumen ejecutivo de la imagen objetivo y los acuerdos alcanzados, conforme a lo dispuesto en el artículo 2.1.5. de esta Ordenanza. Se deberá incluir la fundamentación acerca de cómo fueron incluidos en el diseño del Plan, los términos que estableció la imagen objetivo para la elaboración del anteproyecto.
 b) Los objetivos del Plan, incluyendo metas e indicadores de seguimiento, en armonía con lo señalado en la Ley sobre Bases Generales del Medio Ambiente.
 c) El diagnóstico territorial y ambiental estratégico, que contendrá un análisis sistémico territorial, proyecciones y tendencias, condicionantes y potencialidades.
-d) La descripción de los principales elementos o normas del Plan, señalando los antecedentes que los justifican según el ámbito de competencia del instrumento, contenidas en el artículo 2.1.1.0. bis de esta Ordenanza y las condiciones específicas del territorio a planificar, debiendo incluir, además, las metodologías empleadas.
+d) La descripción de los principales elementos o normas del Plan, señalando los antecedentes que los justifican según el ámbito de competencia del instrumento, contenidas en el artículo 2.1.10. bis de esta Ordenanza y las condiciones específicas del territorio a planificar, debiendo incluir, además, las metodologías empleadas.
 e) Los siguientes estudios técnicos, los que necesariamente deberán estar en coordinación con las políticas sectoriales asociadas a cada materia:
 - Estudio de Movilidad Urbana, para satisfacer el crecimiento urbano en un horizonte de, al menos, 10 años.
 - Estudio de Infraestructura Energética, como soporte al crecimiento urbano y seguridad de suministro.
