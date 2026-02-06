@@ -1,5 +1,5 @@
 Artículo 2.1.9. bis. Podrán aprobarse enmiendas a los Planes Reguladores Intercomunales o Metropolitanos, cuando se trate de las siguientes modificaciones calificadas como no sustantivas y recaigan solo en disposiciones relativas al ámbito de competencia que le es propio.
-a) Establecer declaratorias de utilidad pública destinadas a vías expresas y troncales, solo cuando se trate de ensanches, sin perjuicio de lo dispuesto en la letra j) de este inciso.
+a) Establecer declaratorias de utilidad pública destinadas a vías expresas y troncales, solo cuando se trate de ensanches, sin perjuicio de lo dispuesto en la letra i) de este inciso.
 b) Reclasificar o asimilar la vialidad.
 c) Disminuir la calificación de los usos permitidos, según sus riesgos conforme al artículo 4.14.2. de esta Ordenanza, para actividades productivas, en zonas o subzonas que permitan dichos usos.
 d) Incrementar o disminuir hasta en un 20% las densidades promedio y/o densidades máximas fijadas por el instrumento conforme al literal f) del numeral 2 del artículo 2.1.7. de esta Ordenanza.
