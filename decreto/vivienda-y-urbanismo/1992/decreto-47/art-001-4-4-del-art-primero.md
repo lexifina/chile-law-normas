@@ -25,7 +25,7 @@ m) Exigencias de plantaciones y obras de ornato en las áreas afectas a utilidad
 n) El límite urbano o de extensión urbana.
 o) Incentivos en normas urbanísticas contenidos en los Planes Reguladores Comunales conforme a lo dispuesto en el artículo 184 de la Ley General de Urbanismo y Construcciones.
 6. Identificación de la resolución aprobatoria del Informe de Mitigación de Impacto Vial del loteo que dio origen al lote o del certificado que dé cuenta de su aprobación por silencio positivo, cuando el loteo haya debido elaborar dicho informe.
-6. Otras condiciones que afecten al predio:
+7. Otras condiciones que afecten al predio:
 a) Declaratoria de postergación de permisos, señalando el plazo de vigencia y el decreto o resolución correspondiente.
 b) Condiciones establecidas en el Plan Regulador Intercomunal o Metropolitano, conforme a lo dispuesto en el artículo 183 de la Ley General de Urbanismo y Construcciones.
 En el Certificado de Informaciones Previas, el Director de Obras Municipales podrá exigir que se acompañe a la solicitud de permiso un informe sobre calidad del subsuelo, de acuerdo al artículo 5.1.15. de esta Ordenanza.
