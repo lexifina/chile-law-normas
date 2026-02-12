@@ -11,7 +11,7 @@ PLANTA DE PROFESIONALES
 PLANTA DE TÉCNICOS/AS
 PLANTA DE ADMINISTRATIVOS/AS
 PLANTA DE AUXILIARES
-2° Los cargos de la Planta de Directivos/as serán de exclusiva confianza, sin perjuicio de las normas especiales de remoción aplicables al rector/a y al contralor/a.
+2° Los cargos de la Planta de Directivos/as serán de exclusiva confianza, sin perjuicio de las causales especiales de remoción contenidas en las siguientes normas: 1) artículo 46 del estatuto de la Universidad aplicable al rector/a, a los decanos/as y a los directores/as de escuela o instituto; 2) artículo 52 del mismo estatuto aplicable al contralor/a universitario/a; y 3) reglamento orgánico de facultades que se dicte de conformidad al artículo 43 del citado estatuto aplicable a los vicedecanos/as.
 3° Los requisitos para servir un cargo de la planta esquemática funcionaria universitaria serán los siguientes, sin perjuicio de los contenidos en la normativa general y aquellos que se contemplen para la nominación de autoridades unipersonales:
 Los requisitos anteriores serán igualmente obligatorios para los efectos de las designaciones a contrata.
 El o la rector/a, mediante decreto exento, podrá autorizar la contratación o nombramiento de personas que cumplan los requisitos educacionales en virtud de estudios de enseñanza media cursados en el extranjero, o a través de títulos o grados obtenidos fuera del país. Los certificados o diplomas que acrediten el cumplimiento de dichos requisitos educacionales deberán estar debidamente legalizados o apostillados, salvo que se trate de aquellas profesiones u oficios que requieran para su ejercicio en Chile del reconocimiento, revalidación o convalidación de acuerdo a la legislación chilena.
