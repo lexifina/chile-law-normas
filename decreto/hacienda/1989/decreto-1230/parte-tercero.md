@@ -632,50 +632,12 @@ y salida
 temporal de
 mercancías
 por turistas.
-16.Lonquimay Permanente Paso de
-personas
-y todo
-tipo de
-operaciones
-aduaneras.
-17.Paso Pino Permanente Paso de
-Hachado personas
-38º40'S y todo
-70º53'W tipo de
-operaciones
-aduaneras,
-controladas
-en punto
-Lonquimay.
-18.Aeródromo Permanente Paso de
-Manquehue personas
-y todo
-tipo de
-operaciones
-aduaneras.
-19.Paso Permanente Paso de
-Icalma personas
-36º50'S y todo
-71º16'W tipo de
-operaciones
-aduaneras,
-controladas
-en punto
-Lonquimay.
-20.Pucón Permanente Paso de
-personas y
-todo tipo
-de operaciones
-aduaneras.
-21.Paso Permanente Paso de
-Mamuil personas
-Malal y todo
-39º35'S tipo de
-71º27'W operaciones
-aduaneras,
-controladas
-en punto
-Pucón.
+16. Eliminado.
+17. Eliminado.
+18. Eliminado.
+19. Eliminado.
+20. Eliminado.
+21. Eliminado.
 22.Terminal Ocasional Paso de
 Marítimo personas
 Escuadrón y todo
@@ -694,16 +656,8 @@ y tránsito
 de graneles
 líquidos
 y gaseosos.
-24. Paso de Temporal Paso de
-Reigolil Personas
-39°07' S (Rogativas
-71°25' W" Indígenas)
-25. Aeródromo Permanente Paso de
-La Araucanía personas
-38º55'33.24" S y todo
-72º39'05.73" W tipo de
-operaciones
-aduaneras
+24. Eliminado.
+25. Eliminado.
 26. Puerto Permanente Operaciones
 Industrial de importación
 Cabo Froward y exportación.
@@ -722,7 +676,8 @@ ENAP operaciones
 aduaneras
 de graneles
 líquidos
-L. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
+L. Sujetos a la Jurisdicción de la Aduana de La Araucanía:
+M. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Valdivia Permanente Paso de personas y
 todo tipo de
@@ -733,7 +688,7 @@ operaciones aduaneras.
 3.Puerto de Niebla Permanente Paso de personas y
 todo tipo de
 operaciones aduaneras.
-M. SUJETOS A LA JURISDICCION DE LA ADUANA DE OSORNO:
+N. SUJETOS A LA JURISDICCION DE LA ADUANA DE OSORNO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Aeródromo de Pichoy Ocasional Paso de personas
 (Valdivia) y todo tipo de
@@ -751,7 +706,7 @@ Antonio Samoré y todo tipo de
 5. Paso Huahum Permanente Paso de personas y todo
 40°06' S tipo de operaciones
 71°41' W aduaneras
-N. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO MONTT:
+Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO MONTT:
 Punto Habilitado Habilitación Operaciones
 aduaneras
 1.Puerto de Permanente Paso de
@@ -856,7 +811,7 @@ y todo tipo
 de
 Operaciones
 aduaneras.
-Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
+O. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Pampas- Permanente Paso de personas y
 Lago Verde todo tipo de opera-
@@ -910,7 +865,7 @@ Turismo).
 14. Paso Marconi Permanente Paso de personas
 49°10' S (Expediciones
 73°07' W y Turismo).
-O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
+P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto Chacabuco Permanente Paso de personas y
 todo tipo de opera-
@@ -927,7 +882,7 @@ Huilliches
 Portuario Raúl y todo tipo de
 Marín Balmaceda operaciones
 aduaneras
-P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
+Q. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Río Permanente Paso de personas y
 Don Guillermo todo tipo de opera-
