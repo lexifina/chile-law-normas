@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 2 de febrero de 2026.- GABRIEL BORIC FONT, Presidente de la República.- Álvaro García Hurtado, Ministro de Energía.- Álvaro Elizalde Soto, Ministro del Interior.- Álvaro García Hurtado, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Luis Felipe Andrés Ramos Barrera, Subsecretario de Energía (S), Subsecretaría de Energía.
