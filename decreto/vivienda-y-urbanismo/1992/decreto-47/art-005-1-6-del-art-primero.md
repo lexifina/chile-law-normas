@@ -19,7 +19,21 @@ intervienen en los
 proyectos.
 e) Si el proyecto consulta,
 en todo o parte,
-edificios de uso público.
+edificios de uso público
+o viviendas de interés
+público resultantes de
+la aplicación de las
+condiciones, exigencias,
+beneficios o incentivos
+referidos en los artículos
+27, 34, 45, 183 y 184 de
+la Ley General de Urbanismo
+y Construcciones, o en
+otras leyes. En este último
+caso, deberá indicarse la
+cantidad de viviendas, así
+como los metros cuadrados
+construidos y su emplazamiento.
 f) Si cuenta con informe
 favorable de un
 Revisor Independiente
@@ -65,6 +79,9 @@ de rasantes y sus cotas
 con relación al nivel de
 suelo natural. En este
 plano se indicarán, además,
+las viviendas de interés
+público que se contemplen
+cuando corresponda, y
 los accesos peatonales y
 vehiculares desde la vía
 pública.
@@ -123,6 +140,7 @@ c) Estudio de Ascensores, cuando corresponda.
 Se incorporará además una Memoria de Accesibilidad del proyecto suscrita por el arquitecto a través de la cual se demuestre el cumplimiento de las disposiciones de accesibilidad universal y discapacidad que corresponda al proyecto y otras que se desee incorporar en éste, tendientes al mismo fin.
 15. Proyecto de telecomunicaciones junto con sus planos y respectivas especificaciones técnicas, suscritos por el proyectista de telecomunicaciones, cuando se trate de proyectos de edificación que deban registrarse en el Registro de Proyectos Inmobiliarios.
 16. Comprobante de ingreso del Informe de Mitigación de Impacto Vial o del certificado que acredite que el proyecto no requiere de dicho informe, en ambos casos emitido por el sistema electrónico.
+17. Estudio de impacto urbano aprobado por la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo, en caso de corresponder conforme a lo dispuesto en el artículo 183 de la Ley General de Urbanismo y Construcciones y el artículo 2.1.7. bis de esta Ordenanza.
 Los niveles y superficies declaradas serán responsabilidad del profesional competente suscriptor del proyecto.
 En los dibujos de las plantas, cortes y elevaciones se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado se admitirán planos a otra escala.
 Respecto de los antecedentes identificados con los números 7., 8., 10. y 11. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso. Igualmente y cuando el proyecto contemple ascensores y otras instalaciones similares, se agregarán dos copias adicionales de la carpeta señalada en el numeral 13 de este artículo, con todos sus antecedentes.
