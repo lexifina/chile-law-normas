@@ -1,0 +1,1 @@
+Artículo quinto.- La obligación establecida en el artículo 38, que establece el Registro Nacional de Prestadores de Servicios de Apoyos y Cuidados, será exigible transcurridos doce meses contados desde la publicación en el Diario Oficial del reglamento a que se refiere el artículo 41.
