@@ -1,0 +1,1 @@
+Artículo quinto.- El reglamento de zonas de interés público a que hace referencia el artículo 2° de la ley N° 16.391, que crea el Ministerio de la Vivienda y Urbanismo, modificado por la presente ley, será dictado dentro del plazo de seis meses, contado desde la publicación de esta última en el Diario Oficial.
