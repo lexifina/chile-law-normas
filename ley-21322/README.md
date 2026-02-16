@@ -1,6 +1,6 @@
 # Ley 21.322: ESTABLECE EL SISTEMA RED INTEGRAL DE PROTECCIÓN SOCIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158583&idVersion=2021-04-21>
-- Date: 2021-04-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de abril de 2021 (2021-04-21); publicada en el Diario Oficial el 21 de abril de 2021, promulgada el 14 de abril de 2021)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158583&idVersion=2026-02-16>
+- Date: 2026-02-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de febrero de 2026 (2026-02-16))
 - Text layer: html
 - Units: 12
