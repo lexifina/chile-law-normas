@@ -1,0 +1,1 @@
+Artículo tercero.- El Ministerio de Vivienda y Urbanismo deberá informar los programas de formación, capacitación y certificación disponibles en planificación urbana y materias afines dentro del plazo máximo de dieciocho meses contado desde la fecha de publicación de esta ley. Para lo anterior, podrá proponer un proceso gradual, tanto a nivel regional como comunal.
