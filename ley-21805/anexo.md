@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que reconoce el derecho al cuidado y crea el Sistema Nacional de Apoyos y Cuidados, correspondiente al Boletín N° 16.905-31
+El Secretario Subrogante del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputadas y Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control de constitucionalidad respecto del nuevo artículo 16 ter que se incorpora a la ley N° 20.530, contenido en el numeral 6 del artículo 44, del proyecto de ley; y por sentencia de 29 de enero de 2026, en el proceso Rol Nº 17.303-26-CPR.
+Se resuelve:
+1) Que las disposiciones contenidas en el numeral 1 y en el numeral 2 del artículo 48 del proyecto de ley remitido por el Congreso Nacional, son propias de Ley Orgánica Constitucional y se encuentran ajustadas a la Constitución Política de la República.
+2) Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el nuevo artículo 16 Ter que se incorpora a la ley N° 20.530, contenido en el numeral 6 del artículo 44 del proyecto de ley de ley remitido a control preventivo, por no versar sobre materias propias de Ley Orgánica Constitucional.
+Santiago, 29 de enero de 2026.- Sebastián Andrés López Magnasco, Secretario Abogado (i) Tribunal Constitucional.
