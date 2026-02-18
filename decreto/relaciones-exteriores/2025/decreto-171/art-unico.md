@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Arreglo de Locarno por el que se establece una Clasificación Internacional para los Dibujos y Modelos Industriales, adoptado en Locarno el 8 de octubre de 1968 y enmendado el 28 de septiembre de 1979, que entró en vigor para República de Chile con fecha 12 de octubre de 2025; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
