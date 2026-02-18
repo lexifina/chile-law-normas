@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Arreglo de Estrasburgo relativo a la Clasificación Internacional de Patentes adoptado el 24 de marzo de 1971 y enmendado el 28 de septiembre de 1979, que entrará en vigor para República de Chile con fecha 12 de julio de 2026; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
