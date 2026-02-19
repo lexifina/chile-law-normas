@@ -1,0 +1,1 @@
+Artículo 1 bis.- Los miembros del Panel deberán ejercer sus funciones con estricto apego a la ley y de manera objetiva y estarán obligados a guardar estricta reserva de toda la información de la que tomen conocimiento con motivo u ocasión del ejercicio de sus funciones.
