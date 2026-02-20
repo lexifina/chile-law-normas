@@ -44,7 +44,7 @@ Hedya nubiferana (Lep. Tortricidae)
 Spilonota ocellana (Lep. Tortricidae)
 Yponomeuta malinellus (Lep. Yponomeutidae)
 Taeniothrips inconsequens (Thy. Thripidae).
-1.1.3 El material vegetal deriva de plantas madres que fueron inspeccionadas y analizadas mediante (especificar técnica de diagnóstico para cada caso) en el momento óptimo para la detección de la plaga, y encontradas libres de Cherry rasp leaf virus, Erwinia amylovora y Pseudomonas syringae pv. papulans.
+1.1.3 El material vegetal deriva de plantas madres que fueron inspeccionadas y analizadas mediante (especificar técnica de diagnóstico para cada caso) en el momento óptimo para la detección de la plaga, y encontradas libres de Cherry rasp leaf virus y Erwinia amylovora.
 1.1.4 El lugar de producción del material fue inspeccionado durante el momento óptimo para la detección de la plaga y las muestras extraídas de las plantas madres fueron sometidas a análisis oficial de laboratorio, encontrándose libres de Colletotrichum acutatum, Neofabraea perennans, Neofabraea malicorticis y Phyllosticta solitaria.
 1.1.5 Para los envíos de plantas y estacas con raíz, se deberán señalar, además, las siguientes declaraciones adicionales:
 1.1.5.1 El material se encuentra libre de Phytophthora cambivora, Xiphinema americanum sensu lato, excepto poblaciones chilenas, Xiphinema americanum sensu stricto y Xiphinema diversicaudatum, de acuerdo con el resultado de análisis oficial de laboratorio.
@@ -60,9 +60,9 @@ Taeniothrips inconsequens (Thy. Thripidae).
 6. La totalidad del material deberá cumplir con régimen de Cuarentena de Posentrada, instancia en que el SAG realizará los controles oficiales tendientes a la verificación de la ausencia de Plagas Reglamentadas. Para tal efecto, el importador deberá contar, previamente, con la autorización del lugar de cuarentena, la que debe ser presentada en el punto de ingreso, junto con el resto de la documentación que ampara el envío.
 7. La cuarentena de posentrada podrá obviarse o simplificarse al optar por el Sistema de Reconocimiento de Centros productores de material de propagación ubicados en el extranjero, de acuerdo a los requerimientos establecidos en la resolución Nº 2.878 de 2004.
 8. El importador deberá declarar la condición genética de los Materiales Modificados Genéticamente por Biotecnología Moderna y cumplir con las normativas del Servicio Agrícola y Ganadero que establecen los requisitos para la internación e introducción al medio ambiente de este tipo de materiales.
-9. Modifíquese la resolución Nº 5.479 de 2006 en lo siguiente:
+9. Modifíquese la resolu ción Nº 5.479 de 2006 en lo siguiente:
 9.1 Elimínese del primer párrafo de la parte resolutiva, la frase "Malus spp.,".
 9.2 Elimínese del punto 1.2 de la parte resolutiva, el subtítulo de "MANZANO (Malus spp.) Plantas, estacas o ramillas" con todos sus incisos.
 9.3 Elimínese de la segunda viñeta del numeral 3 de la parte resolutiva, la frase "Malus spp.,".
-10. Modifíquese la resolución Nº 1.423 de 2010 en el sentido de eliminar del punto 1.1 del primer resuelvo a "Malus spp.".
+10. Modifíquese la resolu ción Nº 1.423 de 2010 en el sentido de eliminar del punto 1.1 del primer resuelvo a "Malus spp.".
 11. La presente resolución entrará en vigencia 60 días corridos después de su publicación en el Diario Oficial de Chile.
