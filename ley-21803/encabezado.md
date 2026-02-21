@@ -1,0 +1,4 @@
+LEY NÚM. 21.803
+ESTABLECE LOS REQUISITOS PARA OTORGAR LA CALIDAD DE TITULAR A LOS PROFESIONALES DE LA EDUCACIÓN PARVULARIA, BÁSICA O MEDIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en mociones refundidas; la primera, correspondiente al boletín N° 17.489-04, de los diputados Nelson Venegas Salazar, Daniel Manouchehri Lobos, Daniel Melo Contreras y Jaime Naranjo Ortiz; la segunda, correspondiente al boletín N° 17.749-04, de la diputada Mónica Arce Castro; y, la tercera, correspondiente al boletín N° 17.755-04, de las diputadas Camila Rojas Valderrama, Mónica Arce Castro, Claudia Mix Jiménez, Emilia Schneider Videla y Daniela Serrano Salazar; y de los diputados Héctor Barría Angulo, Diego Ibáñez Cotroneo, Luis Malla Valenzuela y Juan Santana Castillo,
+Proyecto de ley:
