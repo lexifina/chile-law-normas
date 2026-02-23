@@ -1,0 +1,1 @@
+Artículo 7.3.1. Las normas contenidas en los artículos 5.2.1., 5.2.2., 5.2.3. y 5.2.4. de esta Ordenanza, serán aplicables a las obras que se ejecuten de conformidad a los artículos 7.2.2. y 7.2.3. de esta Ordenanza.
