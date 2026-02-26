@@ -70,4 +70,4 @@ E. EN EL ÁREA ISLA MOCHA
 E.1. Sector Isla Mocha: Punta Carrizos a sector Los Cauyes
 Plano VIII-13-SSP, escala 1:20.000, datum WGS 84, proyección UTM 18 sur, primera edición de 2012.
 Nota: Reemplaza la cartografía del sector denominado Isla Mocha, fijada en la Carta SHOA N° 6231, escala 1:40.000, segunda edición de 1954, datum local, establecida mediante el DS N° 491 de 2002, del Ministerio de Defensa Nacional, por el Plano VIII-13-SSP. Además, al ser traspasado a la nueva cartografía el sector cambia de nombre en la forma indicada.
-II. Déjase sin efecto el DS N° 537, de 1993 , modificado por los DS N°s. 84 de 1997 y 491 de 2002, todos del Ministerio de Defensa Nacional.
+II. Déjase sin efecto el DS N° 537 de 1993 , modificado por los DS N°s. 84 de 1997y 491 de 2002 todos del Ministerio de Defensa Nacional, sólo respecto a lo referente a las Áreas Apropiadas para el Ejercicio de la Acuicultura de la Región del Biobío.
