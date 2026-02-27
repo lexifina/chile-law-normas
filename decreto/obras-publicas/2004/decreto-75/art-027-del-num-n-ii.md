@@ -3,9 +3,9 @@ La capacidad económica corresponderá al patrimonio disminuido en:
 - los valores del activo que no representan inversiones reales,
 - las reservas susceptibles de retiro.
 Las reservas susceptibles de retiro netas al 31 de Diciembre inmediatamente anterior, podrán ser consideradas, total o parcialmente, para incrementar la capacidad económica.
-La opción anterior será válida sólo si se manifiesta en declaración jurada ante notario y autorizada por el Acta de la Junta de Accionistas o Directorio, cuando corresponda.
+La opción anterior será válida sólo si se manifiesta en declaración jurada simple y autorizada por el Acta de la Junta de Accionistas o Directorio, cuando corresponda.
 En dicha declaración deberá indicarse explícitamente el compromiso que no se procederá al retiro de los referidos valores en el ejercicio financiero siguiente.
-El no cumplimiento, parcial o total, de dicho compromiso, ameritará la rebaja del valor no cumplido y la no aceptación futura de esta opción.
+El no cumplimiento, parcial o total, de dicho compromiso, ameritará la rebaja del valor no cumplido y la no aceptación futura de esta opción en la determinación de capacidad económica por dos años. En el caso que exista incumplimiento en una segunda ocasión, la no aceptación de esta opción se extenderá por cinco años, y por diez años de verificarse un tercer incumplimiento.
 La fórmula para determinar la capacidad económica, es la siguiente:
 CE = P - ANI - RSR + DJ
 Siendo:
