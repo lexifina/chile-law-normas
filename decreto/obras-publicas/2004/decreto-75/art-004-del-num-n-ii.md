@@ -422,8 +422,7 @@ por acciones o como agente o
 representante de empresa extranjera,
 del contratista persona natural
 que sea su cónyuge, conviviente
-civil y los parientes, ascendientes
-o descendientes, hasta el segundo
+civil y los parientes hasta el segundo
 grado de consanguinidad o afinidad,
 o del contratista persona jurídica,
 en que alguno de éstos tengan
@@ -445,10 +444,10 @@ sobre Sociedades Anónimas. Asimismo,
 se considerarán contratistas
 relacionados, las personas jurídicas
 distintas, en las que existan cónyuges,
-convivientes civiles y parientes,
-ascendientes o descendientes, hasta
-el segundo grado de consanguinidad o
-afinidad, que tengan en éstas las
+convivientes civiles y parientes
+hasta el segundo grado de
+consanguinidad o afinidad, que
+tengan en éstas las
 calidades indicadas en el presente
 numeral, relativas a la participación
 social o accionaria, administración,
@@ -460,3 +459,34 @@ vinculaciones señaladas,
 conformen un consorcio en los
 términos previstos en el
 artículo 11 de este reglamento.
+46) Subcontratación: Acuerdo contractual
+de naturaleza privada en virtud del
+cual el contratista de una obra
+pública, previa autorización de la
+Dirección respectiva, le encarga
+a un tercero, persona natural o
+jurídica, denominado subcontratista,
+ejecutar parte de las obras,
+manteniendo el contratista la
+total responsabilidad de la
+ejecución del contrato, con
+estricto arreglo a lo dispuesto
+en este reglamento, las Bases
+Administrativas, Especificaciones
+Técnicas, planos y los demás
+antecedentes y documentos que
+lo integran, incluido el
+cumplimiento de las obligaciones
+normativas, administrativas y
+convencionales derivadas de su
+relación contractual con la
+Dirección.
+No se considerarán subcontratos
+para los efectos de este
+reglamento, sin perjuicio de
+lo dispuesto en la demás
+normativa vigente, aquellos
+acuerdos que puedan suscribir
+los contratistas con terceros,
+que no tengan por objeto la
+ejecución de parte de la obra.

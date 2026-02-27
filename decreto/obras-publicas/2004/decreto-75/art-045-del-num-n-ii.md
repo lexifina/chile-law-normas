@@ -119,7 +119,13 @@ contratista, no
 informado por el contratista
 en el plazo que
 se establece en el artículo
-42° del Reglamento, el Registro
+42° del Reglamento o si se
+verifica la inexistencia del
+contrato de trabajo o la
+jornada laboral no cumple
+la condición dispuesta en
+el artículo 37 de este
+reglamento, el Registro
 procederá de acuerdo
 a una de las siguientes
 maneras:
@@ -182,18 +188,7 @@ de 6 meses, contados desde
 la verificación de dicha
 circunstancia por el Jefe/a
 del Registro.
-4.4) Si el contratista participa
-o se le adjudica una licitación
-en contravención a lo previsto
-en el artículo 68 de este
-reglamento, se le suspenderá
-del Registro por un plazo de
-5 años. En estos casos, la
-sanción de suspensión será
-aplicada por la Comisión del
-Registro, previo estudio de
-los antecedentes presentados
-por el contratista.
+4.4) Eliminado.
 5) Sanciones por presentación de documentación falsificada:
 La presentación de documentos falsificados o de información falsa al Ministerio será causal suficiente para el rechazo de la solicitud de inscripción, actualización y modificación, aplicándose la sanción de suspensión del Registro General de Contratistas por un período de hasta 8 años, sin perjuicio de las acciones judiciales que correspondan. En estos casos, la sanción de suspensión será aplicada por la Comisión de Registros, previo estudio de los antecedentes presentados por el contratista.
 En todos los casos de suspensión automática que se prolongue por un plazo superior a un año, una vez superada la causal de suspensión, el contratista podrá solicitar que se le considere con su inscripción vigente, para lo que deberá actualizar toda la información requerida normalmente por el Registro. Si el plazo de suspensión automática es menor, sólo deberá informar si hay cambios en su situación como empresa, que tengan efecto en su inscripción, en lo relativo a los registros y sus respectivas categorías.
