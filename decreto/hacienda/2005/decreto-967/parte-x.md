@@ -6,7 +6,7 @@ En uso de esta facultad, cualquiera de las autoridades antes mencionadas podrá,
 3. Las características y condiciones financieras de los Bonos BTU-20 serán las siguientes:
 (a) Emisor: El Fisco a través de la Tesorería;
 (b) Series, Cauciones y Preferencias: Los Bonos BTU- 20 serán emitidos en una misma serie, sin cauciones ni preferencias de clase alguna;
-(c) Expresión y Cortes: Los Bonos BTU-20 serán expresados en UFs y serán emitidos en cortes mínimos de 500,00 UFs (quinientas UFs);
+(c) Expresión: Los Bonos BTU-20 serán expresados en UFs;
 (d) Forma de Emisión: Los Bonos BTU-20 serán emitidos en la forma indicada en la sección 5 de este decreto supremo;
 (e) Transferibilidad: La transferencia del dominio de los Bonos BTU-20 se efectuará en la forma indicada en la sección 5(f) de este decreto supremo o en el inciso tercero de la sección 5(g) de este decreto supremo, según corresponda;
 (f) Fecha de Emisión: Los Bonos BTU-20 tendrán como fecha de emisión el 1 de septiembre de 2005;
@@ -30,7 +30,7 @@ La adquisición de los Bonos BTU-20, ya sea en mercado primario o secundario, im
 4. LAS CARACTERISTICAS y condiciones financieras de los Bonos BTU-10 serán las siguientes:
 (a) Emisor: El Fisco a través de la Tesorería;
 (b) Series, Cauciones y Preferencias: Los Bonos BTU- 10 serán emitidos en una misma serie, sin cauciones ni preferencias de clase alguna;
-(c) Expresión y Cortes: Los Bonos BTU-10 serán expresados en UFs y serán emitidos en cortes mínimos de 500,00 UFs (quinientas UFs);
+(c) Expresión: Los Bonos BTU-10 serán expresados en UFs;
 (d) Forma de Emisión: Los Bonos BTU-10 serán emitidos en la forma indicada en la sección 5 de este decreto supremo;
 (e) Transferibilidad: La transferencia del dominio de los Bonos BTU-10 se efectuará en la forma indicada en la sección 5(f) de este decreto supremo o en el inciso tercero de la sección 5(g) de este decreto supremo, según corresponda;
 (f) Fecha de Emisión: Los Bonos BTU-10 tendrán como fecha de emisión el 1 de septiembre de 2005;
