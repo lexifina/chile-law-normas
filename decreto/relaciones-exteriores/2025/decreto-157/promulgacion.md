@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y archívese.- GABRIEL BORIC FONT, Presidente de la República de Chile.- Albert van Klaveren Stork, Ministro de Relaciones Exteriores.- Adriana Delpiano Puelma, Ministra de Defensa Nacional.- Álvaro García Hurtado, Ministro de Economía, Fomento y Turismo.- María Heloísa Rojas Corradi, Ministra del Medio Ambiente.
+Lo que transcribo a Us., para su conocimiento.- Jorge Vidal Mercado, Director General Administrativo (S).
