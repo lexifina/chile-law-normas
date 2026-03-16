@@ -1,1 +1,1 @@
-Artículo transitorio. Se entenderán prorrogados por dieciocho meses adicionales, aquellos permisos de construcción que, encontrándose vigentes a la fecha de entrada en vigencia de esta norma, no han iniciado las obras correspondientes.
+Artículo transitorio. Se entenderán prorrogados por treinta meses adicionales, aquellos permisos de construcción que, encontrándose vigentes a la fecha de entrada en vigencia de esta norma, no han iniciado las obras correspondientes.
