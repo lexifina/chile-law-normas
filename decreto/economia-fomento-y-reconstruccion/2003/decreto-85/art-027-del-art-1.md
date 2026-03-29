@@ -1,2 +1,0 @@
-Artículo 27. En caso de ausencia temporal o permanente del consejero titular, será reemplazado por el respectivo suplente.
-En el evento de renuncia o muerte de un consejero en ejercicio, el consejero suplente asumirá la titularidad del cargo, procediéndose a la designación de un nuevo suplente por la organización que haya efectuado la respectiva nominación. Ambos cargos durarán hasta la terminación del período para el cual fue elegido el consejero reemplazado.
