@@ -1,1 +1,0 @@
-Artículo 2º. La nominación de los siete consejeros a efectuarse por el Presidente de la República, con el acuerdo de los tres quintos del Senado, se efectuará en conformidad a las normas del Nº 5 del artículo 146 de la Ley.

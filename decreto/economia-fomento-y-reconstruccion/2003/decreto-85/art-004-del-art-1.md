@@ -1,1 +1,0 @@
-Artículo 4º. Cada organización gremial sólo podrá hacer nominaciones para un consejero titular y su correspondiente suplente por cada uno de los cargos por llenar. En ningún caso los nominados podrán ser propuestos para dos o más cargos en forma simultánea.
