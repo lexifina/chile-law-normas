@@ -1,2 +1,0 @@
-Artículo 3º. Los cinco consejeros representantes de las organizaciones gremiales del sector empresarial legalmente constituidas deberán ser designados por las organizaciones respectivas, entre los cuales deberán quedar representadas las siguientes macrozonas del país: I y II Regiones; III y IV Regiones; V a IX Regiones e Islas Oceánicas y X a XII Regiones; y un representante de los pequeños armadores industriales.
-Además integrará el Consejo un representante de las organizaciones gremiales legalmente constituidas del
