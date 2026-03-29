@@ -1,4 +1,0 @@
-Artículo 13. Serán designados como miembros titulares y suplentes en representación del sector laboral, las nominaciones que cumplan con los requisitos establecidos en el presente título, según corresponda al cargo por llenar.
-En el evento que se hubieren recibido más nominaciones que cargos a llenar, se preferirá a aquella que cuente con el respaldo de las organizaciones del sector laboral cuyos afiliados representen el mayor número.
-En caso de empate se preferirá a la nominación que cuente con el respaldo de la organización gremial de más antigua constitución.
-Si una persona estuviese afiliada a más de una organización que respalden a una misma nominación, será considerado sólo una vez para efectos del cómputo. Asimismo, si una persona estuviese afiliada a más de una organización que respalden a distintas nominaciones, será descontada una vez por cada una de las nominaciones.

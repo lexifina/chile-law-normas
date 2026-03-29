@@ -1,1 +1,0 @@
-Artículo 2º transitorio. Para efectos de la primera nominación de los representantes de la pesca artesanal, la fecha de inscripción de los afiliados a las organizaciones en el Registro Pesquero Artesanal será el 31 de marzo del 2003.
