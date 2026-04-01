@@ -1,0 +1,1 @@
+Artículo sexto.- Sin perjuicio de la periodicidad establecida en el inciso primero del artículo 94 de la ley N° 19.640, la primera evaluación del funcionamiento del Ministerio Público deberá realizarse al cuarto año contado desde la publicación de esta ley.
