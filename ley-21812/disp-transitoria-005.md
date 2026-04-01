@@ -1,0 +1,1 @@
+Artículo quinto.- El reglamento a que se refiere el artículo 95, contenido en el numeral 21 del artículo 1° de esta ley, deberá dictarse dentro del plazo de ciento ochenta días, contado desde la publicación de ésta.
