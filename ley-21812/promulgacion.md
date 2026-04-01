@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 30 de marzo de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.- Claudio Alvarado Andrade, Ministro del Interior.- Jorge Quiroz Castro, Ministro de Hacienda.- Constanza Castillo Gamboa, Ministra Secretaria General de la Presidencia (S).- María Trinidad Steinert Herrera, Ministra de Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Luis Silva Irarrázaval, Subsecretario de Justicia.
