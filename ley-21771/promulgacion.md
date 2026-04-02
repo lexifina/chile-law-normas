@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 16 de septiembre de 2025.- GABRIEL BORIC FONT, Presidente de la República.- Jaime Gajardo Falcón, Ministro de Justicia y Derechos Humanos.- Álvaro Elizalde Soto, Ministro del Interior.- Heidi Berner Herrera, Ministra de Hacienda (S).- Macarena Lobos Palacios, Ministra Secretaria General de la Presidencia.- Luis Cordero Vega, Ministro de Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Ernesto Muñoz Lamartine, Subsecretario de Justicia.
