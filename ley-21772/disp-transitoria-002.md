@@ -1,0 +1,1 @@
+Artículo segundo.- Respecto de los auxiliares de la Administración de Justicia con nombramiento previo al 30 de mayo de 1995, no tendrá aplicación lo dispuesto en el artículo 495 bis del Código Orgánico de Tribunales, sino transcurridos seis meses contados desde la entrada en vigencia de esta ley.
