@@ -1,0 +1,1 @@
+Art. 5° ter.- Los conservadores deberán dar respuesta a los requerimientos de información que hagan órganos del Estado en el cumplimiento de sus funciones, en el plazo de treinta días corridos, sin perjuicio de los términos dispuestos en normas especiales.
