@@ -7,6 +7,6 @@ La certificación sanitaria debe acreditar que se cumplen las siguientes condici
 5. Si los animales son genéticamente modificados, deberán cumplir además con las disposiciones vigentes en estas materias.
 6. El transporte desde el lugar de origen hasta el lugar de embarque se realizó bajo control oficial en vehículos aseados y desinfectados, sin entrar en contacto con animales ajenos a la exportación.
 7. El importador deberá acreditar su condición de laboratorio de investigación o diagnóstico y cumplir con condiciones que aseguren la adecuada mantención de los animales.
-8. Al arribo al país los animales serán sometidos a un período cuarentenario de 21 días como mínimo, durante el cual se realizarán exámenes de laboratorio y necropsia de todos los animales que lleguen muertos o mueran durante este período, el costo de esta prueba será de cargo del importador.
+8. Eliminado.
 9.- Al ingreso al país, los interesados, junto con el certificado sanitario, deben presentar la Resolución de autorización de fauna silvestre exótica emitida por la División de Recursos Naturales Renovables del SAG.
 10.- Si la especie a importar está incluida en los apéndices de la Convención CITES, los interesados deberán dar cumplimiento a las exigencias de la misma y a la normativa vigente en la materia.
