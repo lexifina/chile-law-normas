@@ -20,3 +20,4 @@ II. Aranceles de Prestaciones
 VER DIARIO OFICIAL DE 21.02.1996, PAGINAS 4 - 6 |!
 III. VIGENCIA Y DEROGACION
 El presente arancel entrará en vigencia a contar del 1º de marzo de 1996, fecha en que quedará derogada la resolución exenta N° 982, de 31 de julio de 1986, del Ministerio de Salud.
+El numeral 2 de la Resolución 331 Exenta, Salud, publicada el 09.04.2026, actualiza los valores arancelarios establecidos en la tabla del apartado "II. Aranceles de Prestaciones", conforme a la manera dispuesta por la tabla inserta en la citada norma.
