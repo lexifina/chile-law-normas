@@ -30,5 +30,5 @@ En el caso de los animales de compañía, deben permanecer aislados bajo control
 6.4 Los animales deberán contar, cuando corresponda, con la certificación Cites.
 6.5 Se debe presentar la resolución de autorización de fauna silvestre exótica emitida por la División de Recursos Naturales Renovables del SAG.
 7. Del ingreso de los animales a Chile:
-7.1 A su arribo al país los animales serán sometidos a un periodo de aislamiento mínimo de 15 días, en un lugar autorizado por el Servicio Agrícola y Ganadero mediante resolución regional.
+7.1 Eliminado.
 8. Se deroga resolución Nº 2.875, de 2007, que fija exigencias sanitarias para la internación de cobayos a Chile.
