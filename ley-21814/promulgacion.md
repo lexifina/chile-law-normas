@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 16 de abril de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Martín Arrau García-Huidobro, Ministro de Obras Públicas.- Jorge Quiroz Castro, Ministro de Hacienda.- Daniel Mas Valdés, Ministro de Economía, Fomento y Turismo.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Joaquín Dagá Kunze, Subsecretario de Obras Públicas (S).
