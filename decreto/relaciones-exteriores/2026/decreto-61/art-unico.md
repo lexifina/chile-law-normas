@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el "Protocolo sobre los Privilegios e Inmunidades de la Organización Europea para la Investigación Nuclear (CERN)", adoptado el 18 de marzo de 2004, en Ginebra, Suiza, suscrito por Chile el 19 de febrero de 2026 en Ginebra, Suiza, y el cual entrará en vigor el 2 de abril de 2026; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
