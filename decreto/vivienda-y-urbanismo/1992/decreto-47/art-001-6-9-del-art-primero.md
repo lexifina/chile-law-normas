@@ -1,0 +1,1 @@
+Artículo 1.6.9. Si al introducir modificaciones, el proyecto deja de ser de aquellos cuya ejecución se habilita mediante declaración jurada de inicio de obra, no podrá continuarse con su ejecución sino hasta obtener el respectivo permiso de edificación.

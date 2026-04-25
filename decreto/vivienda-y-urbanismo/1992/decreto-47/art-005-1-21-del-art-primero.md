@@ -1,5 +1,5 @@
 Artículo 5.1.21. El Director de Obras Municipales podrá ordenar la paralización de la ejecución de las obras en los siguientes casos:
-1. Si la obra se estuviere ejecutando sin el permiso correspondiente.
+1. Si la obra se estuviere ejecutando sin el permiso o declaración jurada correspondiente; en disconformidad con aquellos o con la normativa aplicable.
 2. Si la obra no tuviere un constructor a cargo.
 3. Si no se mantienen en la obra copia de los documentos a que se refiere el artículo 5.1.16. inciso tercero.
 4. Si se comprobare que no se ha dado cumplimiento a lo dispuesto en el artículo 5.1.20. en el evento de producirse un cambio de profesionales competentes o de propietario durante la ejecución de una obra.
