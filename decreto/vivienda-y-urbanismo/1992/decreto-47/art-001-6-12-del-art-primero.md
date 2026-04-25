@@ -1,0 +1,1 @@
+Artículo 1.6.12. El propietario y el arquitecto que suscriba la declaración jurada de término de ejecución certificarán que el proyecto se ejecutó conforme a la declaración jurada de inicio de obra archivada y en cumplimiento de la normativa aplicable. Asimismo, certificarán que se presentan todos los antecedentes exigidos para cada caso.
