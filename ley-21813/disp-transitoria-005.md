@@ -1,0 +1,1 @@
+Artículo quinto.- El Ministerio del Medio Ambiente podrá desarrollar una norma de emisión que regule específicamente la descarga de salmueras y otros productos provenientes de las instalaciones y procesos de las plantas desaladoras a aguas marinas reguladas en esta ley.
