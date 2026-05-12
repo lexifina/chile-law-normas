@@ -1,0 +1,1 @@
+Artículo segundo.- Las referencias al ministerio competente efectuadas en la presente ley se entenderán aludidas al Ministerio de Defensa Nacional o aquel que lo reemplace en las funciones de administración del borde costero.
