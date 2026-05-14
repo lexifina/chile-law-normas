@@ -13,3 +13,4 @@ TÍTULO V De la patente única
 TÍTULO VI De los certificados
 TÍTULO VII De la cancelación de la inscripción
 TÍTULO VIII De la rectificación, modificación y denegación de las inscripciones
+Título IX De las especificaciones que deberá cumplir el duplicado de placa patente y requisitos y procedimiento para su otorgamiento.
