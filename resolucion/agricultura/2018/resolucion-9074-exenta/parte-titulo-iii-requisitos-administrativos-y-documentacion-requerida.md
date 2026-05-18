@@ -17,3 +17,4 @@ e. Copia de la escritura donde conste el poder otorgado con certificado de vigen
 Si la fecha de constitución de sociedad o de otorgación de poderes es inferior a 6 meses, no será necesario el certificado de vigencia.
 En caso que la documentación señalada se encuentre en poder del Subdepartamento de Plaguicidas y Fertilizantes del Servicio Agrícola y Ganadero, y cuyas vigencias no se encuentren vencidas (es decir que no haya transcurrido más de 6 meses desde la certificación), no será necesario presentarla nuevamente, bastando hacer referencia explícita de la anterior solicitud en que fue presentada al Servicio.
 9.2 Copia publicación extracto del Diario Oficial.
+9.3 El solicitante deberá cumplir con lo indicado en el numeral 4.1.4 de la resolución Nº 1.557, de 2014.

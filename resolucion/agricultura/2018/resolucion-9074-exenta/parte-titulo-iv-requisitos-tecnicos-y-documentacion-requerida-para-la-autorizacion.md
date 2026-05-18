@@ -37,6 +37,7 @@ Indicar identidad y contenido del resto de los componentes (como condensados, me
 Indicar identidad, función y contenido máximo de aditivos, cuando corresponda. La información del numeral 10.1.4, deberá venir respaldada con certificado de composición cualicuantitativo oficial del país de origen, o emitido por el productor, debiendo en este último caso, adjuntar los métodos analíticos según lo establecido en el numeral 10.3.1.
 Para la identificación de las sustancias químicas señalar nombre químico UIQPA y CAS; nombre común, si existe; número CAS, CE y CICAP (Si existe).
 10.1.4.3 Material importado o introducido al país. En el caso de plaguicidas microbianos elaborados en base a microorganismos que serán importados o introducidos al país, deberá indicarse la cantidad del agente a ser internado y una descripción detallada de los sustratos orgánicos e inorgánicos que se utilizarán para el transporte del agente al país.
+10.1.5. Países a los que se exportará el material compuesto por microorganismos de producción nacional. Debe respaldarse con certificado emitido por la autoridad competente del país, en el cual se demuestre que ese microorganismo está autorizado en ese país de destino con la apostilla correspondiente, o un documento en que conste que se encuentra en proceso de autorización.
 10.2. Propiedades biológicas y utilización. Los documentos que respalden este numeral deberán ser de carácter científico o emitidos por el productor del microorganismo y/o subproductos metabólicos (resúmenes, artículos de revistas científicas indexadas, documentos de organismos gubernamentales internacionales).
 10.2.1. Origen y presencia natural. Señalar la región geográfica y lugar del ecosistema del que se haya aislado el microorganismo (por ejemplo, vegetal hospedante, animal hospedante o suelo).
 Enviar información de las áreas geográficas y ecológicas de distribución natural, y la distribución mundial del microorganismo.
@@ -115,6 +116,7 @@ Informar sobre la toxicidad, infecciosidad y patogenicidad para:
 10.8.2.4. Lombrices o microorganismos del suelo no objetivo.
 10.9 Tratándose de plaguicidas microbianos en base a microorganismos modificados genéticamente, el solicitante deberá presentar al Servicio información respecto de las técnicas de ingeniería genética utilizadas, la identidad del segmento de gen insertado o suprimido (datos de secuencia de base o mapa de restricción enzimática del gen), información sobre la región de control del gen en cuestión, una descripción de los nuevos rasgos o características que se pretende expresar, pruebas para evaluar la estabilidad genética y el intercambio, entre otros.
 10.10. Información complementaria. Sin perjuicio de lo anterior, el Servicio podrá solicitar información complementaria adicional sobre el microorganismo y/o subproductos metabólicos para el proceso de evaluación.
+10.11. Proyecto de la etiqueta de transporte de la unidad de embalaje del microorganismo (sustancia activa grado técnico), de acuerdo a lo que está establecido en el numeral 5.1 de la resolución Nº 1.557, de 2014.
 11. Requisitos técnicos para la evaluación de productos formulados a base de microorganismos.
 11.1 Descripción general.
 11.1.1 Productor del producto formulado.
@@ -132,7 +134,7 @@ iii) Este documento deberá presentarse con la apostilla del país de dicha plan
 11.1.4 Otros nombres.
 11.1.5 Clase de uso a la que se destina o aptitud: acción sobre bacterias, hongos, insectos, ácaros, moluscos, nematodos, malezas, otro tipo (especificar).
 11.1.6 Denominación y código de formulación. Cuando algún formulado no se halle exactamente definido en la normativa vigente, deberá ofrecerse una descripción completa de la naturaleza y el estado físico del producto, junto con una propuesta de descripción del tipo de producto.
-11.1.7 Países de destino a los que se exportará, en el caso de un plaguicida de formulación nacional y cuando corresponda.
+11.1.7 Países de destino a los que se exportará, en el caso de un plaguicida de formulación nacional y cuando corresponda. Debe respaldarse con certificado emitido por la autoridad competente del país, en el cual se demuestre que ese producto está autorizado en ese país de destino con la apostilla correspondiente, o un documento en que conste que se encuentra en proceso de autorización.
 11.2 Composición.
 La información de los puntos 11.2.1, 11.2.2 y 11.2.4, deberá venir respaldada con certificado de composición cualicuantitativo emitido por el productor del producto formulado.
 11.2.1 Microorganismo y/o subproductos metabólicos.
@@ -187,7 +189,8 @@ Para la determinación utilizar metodología de la Unión Europea, OCDE, OCSPP d
 11.4.1.7 Solubilidad / Miscibilidad en agua, grado de disolución y estabilidad de disolución o miscibilidad en agua.
 11.4.1.8 Solubilidad o miscibilidad en disolventes orgánicos, cuando corresponda.
 11.4.1.9 Compatibilidad / Incompatibilidad con otras sustancias químicas o biológicas
-11.4.10 Otras propiedades para formulaciones específicas.
+11.4.1.10. Corrosividad.
+11.4.1.11. Otras propiedades para formulaciones específicas, de acuerdo a la formulación que se está presentando.
 11.5. Datos sobre la aplicación.
 Este punto deberá venir respaldado por los resultados de los ensayos de eficacia oficiales en original y firmados por el investigador, efectuados mediante protocolos de eficacia realizados de acuerdo a metodologías validadas por el Servicio a través de resolución, o bien, de acuerdo a protocolos universalmente aceptados en que se demuestre la eficacia del plaguicida para los fines a los cuales se recomienda, bajo los criterios establecidos por el SAG. Se debe complementar el análisis estadístico, con el cálculo del porcentaje de eficacia, presentando la fórmula correspondiente, considerando los valores de eficacia establecidos por la FAO. Se debe indicar el número de la muestra, fecha y número de resolución que autorizó el ingreso de la muestra experimental, o bien, por la certificación de eficacia en original.
 11.5.1. Ámbito de aplicación.
@@ -210,7 +213,7 @@ a. Tipo(s).
 b. Material(es).
 c. Capacidad(es).
 d. Sistema de cierre.
-e. Resistencia.
+e. Resistencia, de acuerdo a los numerales 9.6.1.4 y 9.6.2 de la resolución Nº 1.557, de 2014.
 f. Procedimientos para la descontaminación y destrucción de los envases.
 11.7. Datos de seguridad sobre el manejo del plaguicida. Respaldar con HDS emitida por el productor del producto formulado, o bien una declaración en original de éste, donde se incluyan todas las recomendaciones para el plaguicida.
 11.7.1 Procedimientos para la destrucción del agente biológico, productos de su metabolismo, agentes biológicos mutantes, indicando las condiciones físicas o químicas específicas para obtener la desactivación o descomposición del material biológico.
