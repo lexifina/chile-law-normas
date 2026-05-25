@@ -1,0 +1,1 @@
+Artículo noveno.- Reglamento que regula el procedimiento de pago y reintegro de la deuda municipal. El reglamento indicado en el inciso final del artículo trigésimo cuarto ter transitorio deberá ser dictado dentro del plazo de dieciocho meses, a partir de la publicación de esta ley en el Diario Oficial.
