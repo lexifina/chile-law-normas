@@ -1,0 +1,2 @@
+Artículo decimotercero.- El Ministerio de Educación, transcurrido el plazo de cuatro meses, contado desde la publicación de la presente ley, realizará un estudio para analizar las condiciones laborales del personal que haya sido traspasado a los Servicios Locales, conforme al artículo trigésimo noveno transitorio de la ley N° 21.040, que crea el Sistema de Educación Pública.
+El estudio señalado en el inciso anterior contemplará la participación de los funcionarios traspasados en virtud del artículo trigésimo noveno transitorio indicado.
