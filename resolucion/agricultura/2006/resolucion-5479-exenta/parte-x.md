@@ -1,84 +1,11 @@
-Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Vaccinium corymbosum, Corylus avellana, Punica granatum, Persea americana; procedentes Estados Unidos de Norteamérica, a condición de cumplir en lo general con las resoluciones del Servicio Agrícola y Ganadero Nº 3.280 de 1999, que establece requisitos para el ingreso de material vegetal en régimen de Cuarentena de Post-Entrada, y Nº 2.863 de 2001 que la complementa, y en lo particular con lo que se establece en la presente resolución:
+Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de las siguientes especies: Corylus avellana, Punica granatum, Persea americana; procedentes Estados Unidos de Norteamérica, a condición de cumplir en lo general con las resoluciones del Servicio Agrícola y Ganadero Nº 3.280 de 1999, que establece requisitos para el ingreso de material vegetal en régimen de Cuarentena de Post-Entrada, y Nº 2.863 de 2001 que la complementa, y en lo particular con lo que se establece en la presente resolución:
 1. El material, deberá venir amparado por un Certificado Fitosanitario del Departamento de Agricultura de Estados Unidos (USDA/APHIS), en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1 El material procede de un programa de producción bajo Certificación Oficial o de Viveros o Centros Repositorios de Germoplasma, que se encuentren bajo el control del Organismo Fitosanitario oficial del Estado correspondiente.
 1.2 Además, se debe indicar en el Certificado Fitosanitario las siguientes declaraciones adicionales, específicas para cada especie y tipo de material de reproducción que a continuación se señalan:
 Especie/Tipo Declaración Adicional
 material de
 reproducción
-* El material procede
-de plantas madres
-que han sido
-inspeccionadas
-durante el último
-período de crecimiento
-activo y analizadas
-utilizando indicadores
-adecuados o métodos
-equivalentes y
-Arándano encontradas libres
-(Vaccinium de Blueberry leaf
-corymbosum) mottle virus, Blueberry
-scorch virus, Blueberry
-stunt phytoplasma,
-indicando la técnica
-analítica utilizada
-en el diagnóstico de
-cada plaga.
-Plantas,
-estacas
-o ramillas
-* El material procede
-de plantas madres que
-han sido inspeccionadas
-oficialmente durante
-el último período
-de crecimiento activo
-y encontradas libres
-de Botryosphaeria
-corticis, Exobasidium
-vaccinii, Monilinia
-vaccinii-corymbosi,
-Pucciniastrum
-goeppertianum y
-Pucciniastrum vaccinii
-(P.myrtilli).
-* El material se encuentra
 libre de los
-siguientes artrópodos:
-1. Acrobasis vaccinii
-(Lep. Pyralidae)
-2. Argyrotaenia citrana
-(Lep. Tortricidae)
-3. Brevipalpus lilium
-(Ac. Tenuipalpidae)
-4. Choristoneura rosaceae
-(Lep. Tortricidae)
-5. Conotrachelus nenufar
-(Col. Curculionidae)
-6. Dasineura oxicoccana
-(Dip. Cecidonidae)
-7. Epiphyas postvittana
-(Lep. Tortricidae)
-8. Grapholita (=Cydia)
-packardi (Lep. Tortricidae)
-9. Operophtera brumata
-(Lep. Tortricidae)
-10. Scaphytopius magdalensis
-(Hem. Cicadellidae)
-11. Synanthedon scitula
-(Lep. Sessidae)
-* El material se encuentra
-librede Acalitus vaccini
-(Ac. Eriophyidae), de
-acuerdo con el
-resultado de análisis
-oficial, según la
-técnica de diagnóstico
-de disección de
-yemas bajo microscopio
-binocular de
-laboratorio.
-* ELIMINADO.
 Avellano * Las plantas fueron
 inspeccionadas durante
 el último periodo
