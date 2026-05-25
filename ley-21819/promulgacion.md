@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 15 de mayo de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- María Paz Arzola González, Ministra de Educación.- Claudio Alvarado Andrade, Minis tro del Interior.- Jorge Quiroz Castro, Ministro de Hacienda.- José García Ruminot, Ministro Secretario General de la Presidencia.
+Lo que transcribo a usted para su conocimiento.- Saludo atentamente a usted, Daniel Rodríguez Morales, Subsecretario de Educación.
