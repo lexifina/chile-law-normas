@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1 del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 19 de mayo de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Claudio Alvarado Andrade, Ministro del Interior.- Francisco Pérez Mackenna, Ministro de Relaciones Exteriores.- Fernando Barros Tocornal, Ministro de Defensa Nacional.- Jorge Quiroz Castro, Ministro de Hacienda.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.- María Trinidad Steinert Herrera, Ministra de Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Máximo Pavez Cantillano, Subsecretario del Interior.
