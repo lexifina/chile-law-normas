@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley para promover el envejecimiento positivo, el cuidado integral de las personas mayores, y el fortalecimiento de la institucionalidad del adulto mayor, contenido en los Boletines Nos. 13.822-07, 12.451-13 y 12.452-13, refundidos
+El Secretario interino del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerza el control preventivo de constitucionalidad respecto del inciso tercero, última oración, del artículo 21; del inciso tercero del artículo 23; del número 1 del artículo 28; del artículo 30; del número 10 del artículo 31; y de los artículos segundo, cuarto y quinto transitorios del proyecto de ley; y por sentencia de 7 de mayo de 2026, en el proceso Rol Nº 17.448-26-CPR.
+Se declara:
+I. Que el artículo 28 N° 1 del proyecto de ley para promover el envejecimiento positivo, el cuidado integral de las personas mayores y el fortalecimiento de la institucionalidad del adulto mayor, contenido en los Boletines Nos. 13.822-07, 12.451-13 y 12.452-13, refundidos, aprobado por el Congreso Nacional, es conforme con la Constitución Política de la República.
+II. Que no se emite pronunciamiento, en examen preventivo de constitucionalidad, de las restantes disposiciones del proyecto de ley, por no versar sobre materias que inciden en Ley Orgánica Constitucional.
+Santiago, 8 de mayo de 2026.- Sebastián Andrés López Magnasco, Secretario Abogado Subrogante, Tribunal Constitucional.
