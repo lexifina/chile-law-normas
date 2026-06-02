@@ -1,6 +1,0 @@
-# Decreto 37 de 2012, Ministerio del Medio Ambiente: ESTABLECE NORMA DE EMISIÓN DE COMPUESTOS TRS, GENERADORES DE OLOR, ASOCIADOS A LA FABRICACIÓN DE PULPA KRAFT O AL SULFATO, ELABORADA A PARTIR DE LA REVISIÓN DEL DECRETO Nº 167, DE 1999, MINSEGPRES, QUE ESTABLECE NORMA DE EMISIÓN PARA OLORES MOLESTOS (COMPUESTOS SULFURO DE HIDRÓGENO Y MERCAPTANOS: GASES TRS) ASOCIADOS A LA FABRICACIÓN DE PULPA SULFATADA
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1049596&idVersion=2026-06-02>
-- Date: 2026-06-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de junio de 2026 (2026-06-02))
-- Text layer: html
-- Units: 14
