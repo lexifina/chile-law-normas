@@ -1,0 +1,1 @@
+Artículo sexto.- Las disposiciones de la presente ley no afectarán las cláusulas de los contratos de concesión vigentes de las actuales sociedades anónimas, respetándose íntegramente hasta la expiración del respectivo contrato.".
