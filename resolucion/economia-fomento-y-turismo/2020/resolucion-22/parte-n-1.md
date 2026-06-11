@@ -1,1 +1,0 @@
-1° Ejecútase el Acuerdo de Consejo N° 3.065, de 2019, que modifica el Acuerdo de Consejo N° 3.001, de 2018, que crea el "Comité de Supervisión de Contratos Sobre Concesiones Mineras Ubicadas en el Salar de Atacama".
