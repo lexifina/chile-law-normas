@@ -1,4 +1,4 @@
-APRUEBA REGLAMENTO PARA MEDIOS DE GENERACIÓN DE PEQUEÑA ESCALA
+APRUEBA REGLAMENTO PARA MEDIOS DE GENERACIÓN Y SISTEMAS DE ALMACENAMIENTO DE PEQUEÑA ESCALA
 Núm. 88.- Santiago, 17 de septiembre de 2019.
 Vistos:
 Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; en el Decreto Ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en el Decreto con Fuerza de Ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija texto refundido, coordinado y sistematizado del Decreto con Fuerza de Ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente la "Ley General de Servicios Eléctricos" o la "Ley", y sus modificaciones posteriores; en la Resolución Nº 7, de 2019, de la Contraloría General de la República; y
