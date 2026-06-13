@@ -1,0 +1,1 @@
+Artículo 9° bis.- La valorización de los retiros de energía que los MGPE efectúen del sistema para la carga de almacenamiento se regirá por el régimen de precio al que se hubiesen acogido de acuerdo con lo establecido en el artículo precedente.
