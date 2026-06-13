@@ -1,14 +1,11 @@
-Artículo primero: Apruébase el siguiente reglamento para Medios de generación de pequeña escala.
-TÍTULO I DISPOSICIONES GENERALES PARA MEDIOS DE GENERACIÓN DE PEQUEÑA ESCALA
+Artículo primero: Apruébase el siguiente reglamento para Medios de generación y sistemas de almacenamiento de pequeña escala.
+TÍTULO I DISPOSICIONES GENERALES PARA MGPE
 CAPÍTULO 1 OBJETO Y ALCANCE
 CAPÍTULO 2 DEFINICIONES Y PLAZOS
-CAPÍTULO 3 VALORIZACIÓN DE INYECCIONES PARA MEDIOS DE GENERACIÓN DE PEQUEÑA ESCALA
-Párrafo 1º De los regímenes de precio y la participación de los Medios de generación de pequeña escala en los balances de transferencia de energía y potencia
-Párrafo 2º De los precios estabilizados y sus consideraciones generales
-Párrafo 3º De los precios básicos de la energía por intervalo temporal necesarios para el cálculo de los precios estabilizados
-Párrafo 4º De los ajustes a la banda de mercado al precio básico de la energía por intervalo temporal
-Párrafo 5º De la indexación de los precios estabilizados
-CAPÍTULO 4 MEDICIÓN, FACTURACIÓN, REMUNERACIÓN Y PAGOS DE UN MEDIO GENERACIÓN DE PEQUEÑA ESCALA
+CAPÍTULO 3 VALORIZACIÓN DE INYECCIONES PARA MGPE
+Párrafo 1º De los regímenes de precio y la participación de los MGPE en los balances de transferencia de energía y potencia
+Párrafo 2º De los precios básicos de energía por intervalo temporal y sus consideraciones generales
+CAPÍTULO 4 MEDICIÓN, FACTURACIÓN, REMUNERACIÓN Y PAGOS DE UN MGPE
 TÍTULO II DE LOS PEQUEÑOS MEDIOS DE GENERACIÓN DISTRIBUIDOS, DE SU PROCEDIMIENTO DE INTERCONEXIÓN, ENERGIZACIÓN Y PUESTA EN SERVICIO, DE LOS COSTOS ADICIONALES ASOCIADOS Y DE SUS EXIGENCIAS DE OPERACIÓN Y COORDINACIÓN
 CAPÍTULO 1 CONSIDERACIONES GENERALES
 CAPÍTULO 2 EVALUACIÓN DE LA INTERCONEXIÓN DE LOS PMGD
