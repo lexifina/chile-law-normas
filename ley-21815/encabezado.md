@@ -1,0 +1,4 @@
+LEY NÚM. 21.815
+RECONOCE Y FORTALECE A LAS FERIAS LIBRES COMO PILAR DE LA ALIMENTACIÓN Y EL DESARROLLO LOCAL, OTORGANDO UN MARCO JURÍDICO INTEGRAL PARA ELLAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
