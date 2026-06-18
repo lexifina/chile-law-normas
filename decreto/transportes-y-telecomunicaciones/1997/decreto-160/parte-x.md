@@ -124,20 +124,21 @@ obtener permiso de circulación
 durante el período de validez del
 Certificado. La revisión técnica y
 de gases de los vehículos a que
-se refiere el inciso segundo del
+se refiere el inciso tercero del
 artículo 7º del decreto Nº 156,
 antes mencionado, deberá
 realizarse en un plazo no
-inferior a veinticuatro ni
-superior a treinta y seis meses
-contados desde el mes en que se expidió
+inferior a treinta y seis
+ni superior a cuarenta y
+ocho meses contados desde el
+mes en que se expidió
 ese documento y según corresponda de
 acuerdo al último dígito de su placa
 patente. Sin
 perjuicio de lo señalado
 precedentemente, los vehículos
 a que se refiere el inciso
-segundo del artículo 7°
+tercero del artículo 7°
 del decreto N° 156, antes
 mencionado, excluidas las
 motocicletas que se definen
