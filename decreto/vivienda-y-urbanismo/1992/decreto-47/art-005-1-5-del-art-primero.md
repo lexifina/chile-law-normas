@@ -11,6 +11,6 @@ Artículo 5.1.5. Para solicitar al Director de Obras Municipales la aprobación 
 10.Informe de Revisor Independiente, si éste hubiere sido contratado.
 Los niveles y superficies declaradas serán de responsabilidad del profesional competente que suscribe el anteproyecto.
 El pronunciamiento del Director de Obras Municipales deberá recaer sobre las normas urbanísticas aplicables al predio. Si hubieren observaciones que formular, deberá procederse conforme al artículo 1.4.9. de esta Ordenanza.
-En los casos que se tratare de un anteproyecto de loteo con construcción simultánea, en un solo expediente se deberán acompañar los antecedentes indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5. y 6. del artículo 3.1.4. de esta Ordenanza.
+En los casos que se tratare de un anteproyecto de loteo con construcción simultánea, en un solo expediente se deberán acompañar los antecedentes indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5., 6., 7. y 8. del artículo 3.1.4. de esta Ordenanza.
 Las solicitudes de anteproyectos ubicados fuera de los límites urbanos establecidos en los Instrumentos de Planificación Territorial, deberán dar cumplimiento a lo dispuesto en el artículo 55 de la Ley General de Urbanismo y Construcciones, debiendo adjuntar las autorizaciones o informes que correspondan.
 En la etapa de anteproyecto, la contratación de un Revisor Independiente siempre será voluntaria por parte del propietario, aun cuando se trate de un edificio de uso público.
