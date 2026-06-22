@@ -3,7 +3,7 @@ Dicha información comprenderá lo siguiente:
 1. Listado de solicitudes ingresadas referidas a:
 a) Anteproyectos de cualquier tipo.
 b) Permisos de edificación de obra nueva, ampliaciones mayores a 100 m2, reconstrucciones de cualquier tipo y alteraciones en edificios ligados a Monumentos Nacionales, inmuebles o zonas de conservación histórica.
-c) Permisos de Loteos y subdivisiones afectas.
+c) Permisos de Loteos y divisiones afectas.
 d) Modificaciones de proyecto de cualquiera de las actuaciones de los literales b) o c) anteriores.
 e) Recepciones definitivas totales o parciales de cualquiera de las actuaciones de los literales b) o c) anteriores.
 2. Listado de anteproyectos aprobados, permisos otorgados, modificaciones de proyectos aprobadas, y recepciones definitivas totales o parciales otorgadas, referidas al numeral anterior de este artículo.
