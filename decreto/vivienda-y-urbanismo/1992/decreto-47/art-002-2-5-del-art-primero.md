@@ -1,4 +1,4 @@
-Artículo 2.2.5. Para satisfacer las necesidades de áreas verdes, equipamiento, actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla:
+Artículo 2.2.5. Para satisfacer las necesidades de áreas verdes, equipamiento, actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla, sin perjuicio de lo señalado en el inciso final del artículo 2.2.4. de esta Ordenanza:
 TABLA 1. CALCULO DEL PORCENTAJE A CEDER
 Densidad % A Ceder
 (Hab/há) Areas Verdes, Equipamiento Circulaciones
