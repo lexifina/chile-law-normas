@@ -116,7 +116,7 @@ Modificación de planes reguladores intercomunales o metropolitanos
 Procedimiento de aprobación de planes reguladores intercomunales o metropolitanos
 CAPÍTULO 2 NORMAS ESPECIALES Y PROCEDIMIENTOS SIMPLIFICADOS PARA EL OTORGAMIENTO DE PERMISOS DE OBRAS
 Disposiciones comunes
-Regularizaciones de construcciones existentes que formen parte de un plan de reconstrucción regional o municipal
+Regularizaciones de construcciones que formen parte de un plan de reconstrucción regional o municipal
 Permisos para nuevas construcciones que formen parte de un plan de reconstrucción regional o municipal, o permisos para reconstruir o reponer edificaciones dañadas por la catástrofe
 CAPÍTULO 3 RECEPCIONES DE OBRAS QUE SE REALICEN EN ZONAS DECRETADAS AFECTADAS POR CATÁSTROFE
 CAPÍTULO 4 OTORGAMIENTO DE PERMISOS Y RECEPCIONES DE OBRAS POR LAS SECRETARÍAS REGIONALES MINISTERIALES DE VIVIENDA Y URBANISMO EN ZONAS QUE HUBIESEN SIDO DECRETADAS AFECTADAS POR CATÁSTROFE
