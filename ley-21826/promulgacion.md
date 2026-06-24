@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 15 de junio de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Iván Poduje Capdeville, Ministro de Vivienda y Urbanismo.- Claudio Alvarado Andrade, Ministro del Interior.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.- Louis de Grange Concha, Ministro de Obras Públicas.- Louis de Grange Concha, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimiento.- Natalia Aguilar Bravo, Subsecretaria de Vivienda y Urbanismo.
