@@ -38,10 +38,10 @@ VII. Región de Ñuble, cuyo orden de subrogación será el siguiente:
 3) Director(a) Regional Instituto de Previsión Social, IPS.
 4) Director(a) Regional del Trabajo.
 VIII. Región de Tarapacá, cuyo orden de subrogación será el siguiente:
-1) Director(a) Regional del Instituto de Previsión Social.
-2) Director Regional del Instituto de Seguridad Laboral.
-3) Director(a) Regional del Servicio Nacional de Capacitación y Empleo.
-4) Director Regional de la Dirección del Trabajo.
+1) Director(a) Regional de la Dirección del Trabajo.
+2) Director(a) Regional del Servicio Nacional de Capacitación y Empleo.
+3) Director(a) Regional del Instituto de Previsión Social.
+4) Director Regional del Instituto de Seguridad Laboral.
 VIII. Región de Atacama, cuyo orden de subrogación será el siguiente:
 1) Director(a) Regional Instituto de Previsión Social, IPS.
 2) Director(a) Regional del Servicio de Nacional de Capacitación y Empleo, Sence.
