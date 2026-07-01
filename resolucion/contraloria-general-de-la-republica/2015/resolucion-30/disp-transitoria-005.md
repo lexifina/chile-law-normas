@@ -1,1 +1,0 @@
-Artículo quinto.- Sin perjuicio de lo previsto en el inciso primero del artículo tercero transitorio, los servicios públicos y entidades del sector privado que se encuentren autorizados para rendir cuenta a través del Sistema de Rendición Electrónico de Cuentas, SISREC, deberán registrar "sin movimiento" los respectivos meses.
