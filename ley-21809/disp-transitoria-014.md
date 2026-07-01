@@ -1,0 +1,1 @@
+Artículo décimo cuarto.- Para la primera designación de los consejeros titulares del Consejo para el Bienestar Socioemocional Escolar, el Presidente de la República propondrá al Senado tres candidatos por un período de seis años y dos por un período de tres años.
