@@ -1,1 +1,1 @@
-Artículo primero: Apruébese la Política Nacional del Deporte, contenida en el documento denominado "Política Nacional de Actividad Física y Deporte 2016-2025", adjunto al presente decreto como un anexo del mismo y que se entiende formar parte de él. Sin perjuicio de lo anterior, el texto íntegro de la Política se encuentra a disposición de la ciudadanía en el sitio web institucional del Ministerio del Deporte.
+Artículo primero: Derogado.
