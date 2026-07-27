@@ -260,4 +260,10 @@ LOS ANDES - SAN ESTEBAN
 . Sistema Vial Urbano que interconecta las Rutas E-85, E-741 y E-61, a través de: Los Olmos, Callejón Las Juntas, puente sobre río Aconcagua y Avda. Salvador Allende.
 PUCHUNCAVÍ
 . El tramo urbano de la Ruta F-180, a través de vía troncal VT-8q.
+ISLA DE PASCUA
+. Tramo Urbano del camino IPA 1, desde calle Camino a Vinapu (1) hasta límite urbano nororiente; a través de: Hotu Matu'a.
+. Tramo Urbano del camino IPA 3, desde el límite urbano norte hasta Miru (camino IPA 5); a través de: Hetereki y Te Karera.
+. Tramo Urbano del camino IPA 5, desde Te Karera (camino IPA 3) hasta límite urbano norte; a través de: Miru y Puku Onga'atua.
+. Sistema Vial Urbano que interconecta los caminos IPA 1, IPA 5 e IPA 8, desde Miru (camino IPA 5) hasta el límite urbano norponiente y Hotu Matu'a (camino IPA 1); a través de: Vai Kia Kia, Kainga, Vai'a Repa, Ara Piki y Puku Rangi Uka.
+. Sistema Vial Urbano que interconecta el Atracadero Hanga Piko con los caminos IPA 1, IPA 4 e IPA 10, desde Atracadero Hanga Piko hasta el límite urbano sur y norponiente; a través de: Hanga Piko, Hotu Matu'a, Moihava, calle Camino a Vinapu (2), Bifurcación Camino Vinapu (2) y calle IPA 10; y Hotu Matu'a y calle Camino a Vinapu (1).
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
