@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1 del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 30 de julio de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Claudio Alvarado Andrade, Ministro del Interior.- Jorge Quiroz Castro, Ministro de Hacienda.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.- Tomás Rau Binder, Ministro del Trabajo y Previsión Social.- May Chomalí Garib, Ministra de Salud.- Martín Arrau García-Huidobro, Ministro de Seguridad Pública.
+Lo que transcribo a Ud., para su conocimiento.- Atentamente, Máximo Pavez Cantillano, Subsecretario del Interior.
