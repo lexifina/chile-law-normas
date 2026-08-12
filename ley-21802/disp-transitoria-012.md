@@ -1,0 +1,1 @@
+Artículo duodécimo.- Los contratos que se encuentren en ejecución con anterioridad a la entrada en vigencia de esta ley en virtud de los cuales se haya convenido entre las municipalidades y privados la implementación de sistemas de alerta ciudadana se sujetarán a lo dispuesto en el inciso segundo del artículo 26.

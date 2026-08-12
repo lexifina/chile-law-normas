@@ -1,0 +1,3 @@
+MODIFICA LA LEY Nº 18. 695, ORGÁNICA CONSTITUCIONAL DE MUNICIPALIDADES, Y OTROS CUERPOS LEGALES, CON EL OBJETO DE FORTALECER LA INSTITUCIONALIDAD MUNICIPAL EN MATERIA DE SEGURIDAD PÚBLICA Y PREVENCIÓN DEL DELITO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley que tuvo su origen en un mensaje y en una moción, refundidos. La moción, correspondiente al boletín N° 15.984-06, de las diputadas Alejandra Placencia Cabello, Lorena Fries Monleón, Ana María Gazmuri Vieira, Javiera Morales Alvarado, Camila Rojas Valderrama, Marisela Santibáñez Novoa, Daniela Serrano Salazar, Carolina Tello Rojas y Consuelo Veloso Ávila; y del diputado Luis Alberto Cuello Peña y Lillo,
+Proyecto de ley:
