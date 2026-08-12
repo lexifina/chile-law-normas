@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 9 de julio de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- María Paz Arzola González, Ministra de Educación.- Jorge Quiroz Castro, Ministro de Hacienda.- María Jesús Wulf Le May, Ministra de Desarrollo Social y Familia.- Tomás Rau Binder, Ministro del Trabajo y Previsión Social.- Martín Arrau García-Huidobro, Ministro de Seguridad Pública.
+Lo que transcribo a usted para su conocimiento.- Saludo atentamente a usted, Daniel Rodríguez Morales, Subsecretario de Educación.
