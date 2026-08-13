@@ -1,6 +1,6 @@
 # Resolución 7203 EXENTA de 2022, Ministerio de Economía, Fomento y Turismo: APRUEBA INSTRUCTIVO QUE REGULA LAS ACTUACIONES DE LOS LIQUIDADORES CONCURSALES, PARA EL CUMPLIMIENTO DE LAS OBLIGACIONES QUE LES IMPONE LA LEY Nº 21.389, QUE CREA EL REGISTRO NACIONAL DE DEUDORES DE PENSIONES DE ALIMENTOS Y MODIFICA DIVERSOS CUERPOS LEGALES PARA PERFECCIONAR EL SISTEMA DE PAGO DE LAS PENSIONES DE ALIMENTOS Y LA LEY Nº 14.908, SOBRE ABANDONO DE FAMILIA Y PAGO DE PENSIONES ALIMENTICIAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1186590&idVersion=2025-03-21>
-- Date: 2025-03-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de marzo de 2025 (2025-03-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1186590&idVersion=2026-08-13>
+- Date: 2026-08-13 (LeyChile (BCN), versión «Última Versión» vigente desde el 13 de agosto de 2026 (2026-08-13))
 - Text layer: html
 - Units: 17
