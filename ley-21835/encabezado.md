@@ -1,0 +1,4 @@
+LEY NÚM. 21.835
+MODIFICA LA LEY Nº 21.805, QUE RECONOCE EL DERECHO AL CUIDADO Y CREA EL SISTEMA NACIONAL DE APOYOS Y CUIDADOS, Y OTROS CUERPOS NORMATIVOS QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
