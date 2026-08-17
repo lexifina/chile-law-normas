@@ -1,0 +1,1 @@
+Artículo segundo.- El Ministerio de Hacienda deberá adecuar, dentro del plazo de treinta días contado desde la publicación de esta ley, los decretos exentos dictados al amparo del artículo 1 de la ley N° 21.748 y del artículo sexto transitorio de la ley N° 21.543, con el objeto de ajustar sus disposiciones a las modificaciones que esta ley introduce.
