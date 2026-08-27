@@ -1,1 +1,0 @@
-Fernando Barraza Luengo, Director.
