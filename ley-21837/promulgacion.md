@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 20 de agosto de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Louis de Grange Concha, Ministro de Transportes y Telecomunicaciones.- Claudio Alvarado Andrade, Ministro del Interior.- Luis Silva Irarrázaval, Ministro de Justicia y Derechos Humanos (S).- Louis de Grange Concha, Ministro de Obras Públicas.- Francisco Riveros Cantuarias, Ministro del Deporte.- Martín Arrau García-Huidobro, Ministro de Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Martín Mackenna Rueda, Subsecretario de Transportes.
