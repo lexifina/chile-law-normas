@@ -53,3 +53,10 @@ Taxímetro : Marca River, modelo
 RM-2005.
 Código de
 Acreditación: 3CV-ATX-RV-RM2-2025-009.
+Fabricante : Electrónica Venera SpA.
+Dirección : San Vicente 1502,
+Santiago, Santiago, Chile.
+Teléfono : +569 - 6251 9157.
+Taxímetro : Marca Taxicom, modelo QBIT25.
+Código de : 3CV-ATX-TX-QB2-2026-010.
+Acreditación
