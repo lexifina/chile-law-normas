@@ -1,0 +1,1 @@
+Artículo transitorio.- Esta ley entrará en vigencia el primer día del tercer mes siguiente al de su publicación en el Diario Oficial, periodo dentro del que deberá dictarse la norma de carácter general establecida en el inciso final del artículo 5° bis del decreto ley N° 3.500, de 1980.".
