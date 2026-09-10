@@ -25,8 +25,8 @@ Ruta T-85, Cruce T-71 (Río Bueno) - Lago Ranco - Rillinahue, desde T-775.
 Ruta T-775, Cruce T-75 (Panqueco) - Puerto Nuevo - Cruce T-85 (Ignao).
 Ruta T-75, Cruce Ruta 5 (La Unión) - Puerto Nuevo - Cruce T-55 (Coique), desde T-775.
 Ruta T-905, Cruce T-87 (Crucero) - Trapi - Cruce T-849 (Vivanco).
-Ruta S/R, El Crucero - Estación Chirre.
-Ruta T-981-U, Cruce Ruta 215 CH (Entre Lagos) - Cruce T-975-U (Chirre), Sector: Límite Regional - Cruce T-975-U (Chirre).
+Ruta T-981-U, Cruce U-55-V (Nochaco) - Rupanquito - Entre Lagos - Cruce T-87 (Crucero), Sector: Límite Regional - Crucero.
+Ruta T-87, Cruce Ruta 5 (Ralicura) - Río Bueno - Cruce T-981-U (Champulli).
 3º Declárense caminos públicos en las áreas urbanas de las siguientes capitales de Provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 VALDIVIA:
 a- El Sistema Vial Urbano que interconecta las rutas 202 y 206 desde el límite urbano Nororiente hasta el límite urbano Suroriente, a través de Av. Pedro Aguirre Cerda y Av. Ramón Picarte.
@@ -56,6 +56,8 @@ RÍO BUENO
 . El sistema vial urbano que interconecta la Ruta T-71 con la Ruta T-85, desde el límite urbano norte al límite urbano oriente a través de: 2 puentes sobre el Río Bueno; Avenida Prat; calle Carlos Condell; sistema formado por las calles Camino a Lago Ranco, Riquelme, San Martín y Camino a Lago Ranco.
 CORRAL
 . El tramo urbano de la Ruta T-450, desde el Puerto de Corral hasta el límite urbano norte a través de: Camino a Amargos, Avenida Amargos y Camino a San Carlos.
+CRUCERO:
+. Sistema vial urbano que interconecta los caminos T-87 y T-981-U, desde el límite urbano Poniente hasta el límite urbano Oriente y Sur; a través de: Avenida Arturo Prat y calle sin nombre.
 5º Declárense Caminos Públicos en las áreas urbanas de las siguientes ciudades o pueblos, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 ANTILHUE:
 . El tramo urbano de la Ruta 204, desde el límite urbano Oriente hasta el límite urbano Poniente, a través de Av. Libertador Bernardo O'Higgins.
