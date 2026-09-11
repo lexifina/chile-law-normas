@@ -1,0 +1,1 @@
+Artículo 16 quinquies. Sistema de monitoreo y evaluación. El plan de gestión de la capacidad de carga demográfica deberá incluir un sistema de monitoreo y evaluación basado en indicadores, que permita efectuar un seguimiento de cada iniciativa y medida, y la evaluación general respecto del desempeño del plan.
