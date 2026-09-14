@@ -1,0 +1,2 @@
+Artículo segundo.- La Corporación Administrativa del Poder Judicial deberá poner a disposición de la respectiva Corte de Apelaciones, con la debida antelación, los locales destinados al funcionamiento del nuevo Juzgado de Letras del Trabajo de Santiago, así como efectuar las remodelaciones en los locales en que ellas sean necesarias para las nuevas plazas creadas por esta ley.
+Asimismo, con la debida antelación, las Cortes de Apelaciones efectuarán los llamados a concurso respectivos para proveer los cargos creados por esta ley.
