@@ -23,7 +23,7 @@ NCh163:2013 Áridos para morteros y hormigones - Requisitos.
 h) NCh1116.Of1977 Áridos para morteros y hormigones - Determinación de la densidad aparente, declarada Norma Oficial de la República por decreto Nº 52 de fecha 17 de enero de 1977, del Ministerio de Vivienda y Urbanismo .
 Es reemplazada por:
 NCh1116:2008 Áridos para morteros y hormigones - Determinación de la densidad aparente.
-i) NCh819.Of2009 Madera preservada - Pino radiata - Clasificación según uso y riesgo en servicio y muestreo, declarada Norma Oficial de la República por decreto Nº735 de fecha 22 de octubre de 2009, del Ministerio de Vivienda y Urbanismo , publicado en el Diario Oficial el 30 de octubre de 2009.
+i) NCh819.Of2009 Derogada.
 Es reemplazada por:
 NCh819:2012 Madera preservada - Pino radiata - Clasificación según riesgo de deterioro en servicio de muestreo.
 l) NCh2148.Of1989 Madera laminada encolada estructural -Requisitos e inspección, declarada Norma Oficial de la República por decreto Nº 71 de fecha 21 de junio de 1989, del Ministerio de Vivienda y Urbanismo , publicado en el Diario Oficial el 19 de julio de 1989.
