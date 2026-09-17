@@ -1,6 +1,6 @@
 1°.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
 a) NCh 1980 Of. 88 Acondicionamiento térmico - Aislación térmica - Determinación de la ocurrencia de condensaciones intersticiales.
-b) Modificación que se incorpora a la norma NCh 1989 Of. 86 Madera - Agrupamiento de especies madereras según su resistencia - Procedimiento, declarada Norma Oficial de la República por DS No. 212, (V. y U.), de 1986.
+b) Modificación que se incorpora a la norma NCh 1989 Of. 86 Derogada.
 2°.- A contar de la fecha de publicación del presente decreto, la norma individualizada en la letra b) del número anterior se denominará como sigue:
 NCh 1989 Of 86 Madera Agrupamiento de especies madereras según su resistencia Procedimiento.
 Modificada en 1988.
