@@ -1,0 +1,1 @@
+Artículo transitorio.- La obligación que se establece en el artículo 43 bis, que el número 2 del artículo único de esta ley incorpora en la ley N° 21.442, será exigible una vez transcurridos veinticuatro meses desde la publicación de la presente ley en el Diario Oficial.".
