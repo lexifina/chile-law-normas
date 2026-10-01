@@ -1,0 +1,1 @@
+Artículo quinto.- Para el primer año presupuestario de entrega del beneficio, la asignación de nuevos beneficios no podrá importar gastos que superen $103.735.831 miles. En caso de suceder aquello, se suspenderá el otorgamiento de nuevos subsidios durante la respectiva anualidad presupuestaria.
