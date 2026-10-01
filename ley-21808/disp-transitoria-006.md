@@ -1,0 +1,2 @@
+Artículo sexto.- El mayor gasto fiscal que represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo a los recursos de la partida presupuestaria Ministerio del Trabajo y Previsión Social.
+No obstante lo anterior, el Ministerio de Hacienda, con cargo a la partida presupuestaria Tesoro Público, podrá suplementar dicho presupuesto en lo que faltare. Para los años posteriores el gasto se financiará con cargo a los recursos que se contemplen en las respectivas leyes de Presupuestos del Sector Público.".
