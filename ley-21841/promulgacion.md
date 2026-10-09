@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 2 de octubre de 2026.- JOSÉ ANTONIO KAST RIST, Presidente de la República.- Louis de Grange Concha, Ministro de Obras Públicas.- Jorge Quiroz Castro, Ministro de Hacienda.- Daniel Mas Valdés, Ministro de Economía, Fomento y Turismo.- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.- Jaime Campos Quiroga, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Nicolás Balmaceda Jimeno, Subsecretario de Obras Públicas.
