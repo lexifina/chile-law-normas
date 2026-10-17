@@ -1,0 +1,1 @@
+Artículo décimo noveno transitorio.- El soporte digital que permita descargar los mapas territoriales, que establece el artículo 10, deberá publicarse dentro de un plazo de noventa días a contar de la publicación de esta ley.
