@@ -1,0 +1,1 @@
+Artículo décimo sexto transitorio.- El primer informe de ejecución del Fondo de Emergencia Transitorio por Incendios a que se refiere el artículo 1, inciso cuarto, de la ley N° 21.681, que se modifica mediante el artículo 1 de esta ley, deberá entregarse a los noventa días de la publicación de esta última.
