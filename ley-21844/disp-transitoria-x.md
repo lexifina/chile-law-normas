@@ -1,0 +1,1 @@
+Artículo transitorio.- El reglamento a que se refiere el inciso tercero que incorpora el artículo único de esta ley deberá dictarse dentro del plazo de un año contado desde su publicación en el Diario Oficial.".
