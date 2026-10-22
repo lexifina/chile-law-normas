@@ -26,6 +26,6 @@ Párrafo 22: De la asesoría social Derogado.
 Título I: Subsidio habitacional para grupos emergentes
 Párrafo 23: Disposiciones especiales para los tramos 1 y 2 de precio de vivienda
 Título II: Del subsidio habitacional para Sectores Medios Eliminado.
-Párrafo 24: Disposiciones especiales para el tramo 3 de precio de vivienda
+Párrafo 24: Disposiciones especiales para los tramos 3 y 4 de precio de vivienda.
 Título III: De los créditos hipotecarios complementarios para el financiamiento del precio de adquisición o de construcción de la vivienda
 Disposiciones Transitorias
