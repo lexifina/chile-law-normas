@@ -1,27 +1,29 @@
 1. Prohíbese el registro, fabricación, importación, distribución, venta, tenencia y uso de los productos farmacéuticos de uso exclusivamente veterinarios, formulados con las siguientes clases de antimicrobianos:
-a. Antibióticos
-. Ácidos pseudomónicos
-. Amdinocilina
-. Carbapenémicos y otros penémicos
-. Carboxipenicilina y Ureidopenicilina, incluidas las combinaciones con inhibidores de beta-lactamasas
-. Cefalosporinas de tercera y cuarta generación en combinación con inhibidores de beta-lactamasas
-. Cefalosporinas de quinta generación
-. Cefalosporinas sideróforas
-. Cetólidos
-. Derivados del ácido fosfónico
-. Estreptograminas
-. Eravaciclina
-. Fidaxomicina
-. Glicilciclinas
-. Glicopéptidos
-. Lipopéptidos
-. Monobactámicos
-. Omadaciclina
-. Oxazolidinonas
-. Plazomicina
-. Rifamicinas (excepto Rifamixina)
-. Riminofenazinas
-. Sulfonas
+a) Antibióticos
+. Carboxipenicilinas.
+. Ureidopenicilinas.
+. Cefalosporinas de quinta generación, incluyendo ceftobiprol y ceftarolina.
+. Combinaciones de cefalosporinas con inhibidores de betalactamasas.
+. Cefalosporinas sideróforas.
+. Carbapenémicos.
+. Penémicos.
+. Monobactámicos.
+. Derivados de ácidos fosfónicos.
+. Glicopéptidos.
+. Lipopéptidos.
+. Oxazolidinonas.
+. Fidaxomicina.
+. Plazomicina.
+. Glicilciclinas.
+. Eravaciclina.
+. Omadaciclina.
+. Ácidos pseudomónicos.
+. Amdinocilina.
+. Cetólidos.
+. Estreptograminas.
+. Rifamicinas, excepto rifamixina.
+. Riminofenazinas.
+. Sulfonas.
 b. Antivirales
 . Amantadina
 . Baloxavir marboxil
