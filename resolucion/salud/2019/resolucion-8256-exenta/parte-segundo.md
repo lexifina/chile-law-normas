@@ -2,7 +2,7 @@ Segundo: Deléguese en el Jefe del Departamento de Acción Sanitaria, la faculta
 1. Autorización de funcionamiento de establecimientos que producen, elaboran, preservan, envasan, almacenan, distribuyen, expenden y consumen alimentos y aditivos alimentarios;
 2. Autorización de uso y disposición, venta, cesión o disposición de productos alimenticios de cualquier tipo y de sustancias tóxicas o peligrosas para la salud, de conformidad con la ley Nº 18.164;
 3. Autorización de proyectos de sistemas de agua potable y alcantarillados particulares;
-4. Autorización de explotación de sistemas de plantas de tratamiento de aguas servidas;
+4. Autorización de explotación de sistemas de agua potable y alcantarillados particulares de conformidad con el artículo 20 del decreto supremo 236, de 1926, del Ex Ministerio de Higiene, Asistencia y Previsión Social que aprueba el Reglamento General de Alcantarillados Particulares.
 5. Autorización de proyectos de piscinas;
 6. Autorización de decomiso y destrucción de alimentos;
 7. Autorización a empresas aplicadoras de plaguicidas de uso doméstico y sanitario;
@@ -25,3 +25,6 @@ Segundo: Deléguese en el Jefe del Departamento de Acción Sanitaria, la faculta
 24. Resolver las solicitudes de desistimiento, el abandono del procedimiento y la imposibilidad material de continuarlo por causas sobrevinientes, que se presenten o configuren en los procedimientos administrativos individualizados en este numeral;
 25. Resolver la calificación administrativa de especies caninas potencialmente peligrosas, de conformidad con lo dispuesto en el decreto supremo N° 1.007/18, del Ministerio del Interior y de Seguridad Pública, que aprueba el Reglamento de la ley N° 21.020, sobre Tenencia Responsable de Mascotas y Animales de Compañía;
 26. Resolver las solicitudes de dejar sin efecto toda resolución que se relacione con los procedimientos administrativos individualizados en este numeral.
+27. Emisión de certificado de libre venta.
+28. Emisión de informes sanitarios para locales de uso público, de conformidad con lo dispuesto en el Reglamento de Condiciones Sanitarias, Ambientales y de Seguridad Básicas en Locales de Uso Público, aprobado mediante el decreto supremo Nº 10/10 del Ministerio de Salud.
+29. Autorización mensual para traslado de cadáveres a empresas funerarias.
