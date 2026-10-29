@@ -1,0 +1,1 @@
+Artículo 53 octodecies. Las etapas de diseño, construcción, operación, mantenimiento, modificación, inspección y término de operación de todo ASEG deberán ser realizadas por un profesional competente.
