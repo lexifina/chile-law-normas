@@ -1,2 +1,0 @@
-Artículo 1°: El Hangar Comercial es un centro de comercio detallista emplazado en el borde sur del Terminal de Locomoción Colectiva no Urbana de Rancagua, que forma parte de la concesión municipal otorgada a la Empresa "Ruta Ochenta y Seis S.A." para construir, administrar y explotar dicho complejo".
-Si bien es cierto la concesión municipal es una sola, en ella se distinguen el Terminal Rodoviario propiamente tal y el Hangar Comercial como dos centros totalmente diferentes y regulados por normas separadas y complementarias para cada una de ellas.
