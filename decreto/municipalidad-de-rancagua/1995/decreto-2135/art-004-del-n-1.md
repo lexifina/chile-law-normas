@@ -1,1 +1,0 @@
-Artículo 4°: El Concesionario entregará los locales que componen el Hangar Comercial en arrendamiento, de conformidad con contratos que serán suscritos en cada caso, indicándose las rentas, plazos y otras condiciones que en cada caso se pactarán.
