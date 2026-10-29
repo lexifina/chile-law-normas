@@ -1,0 +1,2 @@
+Artículo 53 terdecies. El Titular del ASEG deberá dar cumplimiento a la Norma Técnica Nº 2 de la Superintendencia con el objeto de mantener la sostenibilidad del recurso y la vida útil del ASEG.
+Sin perjuicio de lo anterior, tratándose de sistemas abiertos de ASEG, su operación se sujetará a lo que disponga la Dirección General de Aguas, de conformidad con las disposiciones del decreto con fuerza de ley Nº 1.122, de 1981, que fija texto del Código de Aguas, del Ministerio de Justicia.

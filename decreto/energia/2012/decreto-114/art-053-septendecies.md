@@ -1,0 +1,1 @@
+Artículo 53 septendecies. Las especificaciones de la bomba de calor geotérmica, los componentes mínimos de protección, medida y control en la sala de máquinas, y las características, elementos e instalación de los circuitos hidráulicos y de las conexiones eléctricas, deberán sujetarse a las normas establecidas en la Norma Técnica Nº 2 de la Superintendencia.
