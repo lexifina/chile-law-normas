@@ -1,1 +1,0 @@
-Artículo 11°: A toda persona que se encuentre en el Edificio le queda prohibido producir ruidos molestos en los pasillos, rampa, escalera y demás bienes comunes, como también colocar en ellos, aun en forma transitoria, muebles u otros objetos que perturben su uso normal al cual están destinados.
