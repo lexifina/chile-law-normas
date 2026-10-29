@@ -1,2 +1,0 @@
-Artículo 13°: Se permitirá uso de propaganda, letreros, afiches, logos y otros, sólo en las partes que el Concesionario permita y se indique en cada contrato, atendiendo a la estética del Hangar. Se preferirá que la publicidad de cada local se coloque en la parte vidriada correspondiente a cada arrendatario.
-Toda propaganda o publicidad está afecta al pago de derechos municipales, la que se cobrará conjuntamente con la contribución de la patente municipal.
