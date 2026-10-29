@@ -1,0 +1,1 @@
+Artículo 53 quaterdecies. El emplazamiento de pozos e intercambiadores geotérmicos debe realizarse evitando daños a la infraestructura subterránea y respetando las distancias mínimas, de acuerdo con la Norma Técnica Nº 2 de la Superintendencia.
