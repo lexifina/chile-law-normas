@@ -1,0 +1,1 @@
+Artículo 53 unvicies. Cuando el ASEG termine sus operaciones de forma definitiva, el titular deberá proceder con su cierre seguro, de acuerdo con los procedimientos y exigencias establecidas por la Superintendencia en la Norma Técnica Nº 2.

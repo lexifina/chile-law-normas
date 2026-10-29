@@ -1,0 +1,1 @@
+Artículo 53 novodecies. Una vez que la instalación sea inscrita en el Registro Nacional de ASEG, el Titular deberá declarar la fecha de su entrada en operación ante la Superintendencia, de acuerdo con los procedimientos que esta determine, disponible al público en la página web de la SEC.

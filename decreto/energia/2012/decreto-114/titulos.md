@@ -18,5 +18,10 @@ Párrafo 1º De la caducidad
 Párrafo 2º De la acción judicial
 Párrafo 3º De la renuncia
 TÍTULO VII Del Catastro de Concesiones de Energía Geotérmica
-TÍTULO IX De las multas
+TÍTULO VIII De las Normas sobre Seguridad Geotérmica
+Párrafo 1º Disposiciones Generales
+Párrafo 2º Seguridad en Concesiones Geotérmicas
+Párrafo 3º Seguridad en Aprovechamientos Someros de Energía Geotérmica
+Título IX Del Registro Nacional de Aprovechamientos Someros de Energía Geotérmica
+Título X Fiscalización y Sanciones
 DISPOSICIONES TRANSITORIAS
