@@ -1,1 +1,0 @@
-Artículo 22°: Cada arrendatario o usuario está obligado a mantener abierto su respectivo local en el horario general que fije la Administración, estando durante todo ese lapso a disposición del público.

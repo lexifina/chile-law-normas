@@ -1,2 +1,0 @@
-Artículo 3°: La presente Ordenanza rige las relaciones de orden interno del Hangar Comercial y los derechos y obligaciones recíprocos de cada arrendatario u ocupante del mismo entre sí y de cada uno de ellos con el concesionario y con la Municipalidad, y es obligatorio para toda persona natural o jurídica que tenga el carácter de arrendatario u ocupante de locales en el inmueble.
-Complementarán esta Ordenanza, las normas contenidas en la Ordenanza Local para Terminales de Locomoción Colectiva No Urbana y las Ordenanzas Municipales vigentes relacionadas con la materia.
