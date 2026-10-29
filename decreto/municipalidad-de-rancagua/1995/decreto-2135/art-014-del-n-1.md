@@ -1,1 +1,0 @@
-Artículo 14°: Corresponde al Concesionario del Hangar determinar la forma como funcionarán las puertas de acceso al mismo y la forma de la carga y descarga de muebles u otros objetos que se lleven o se retiren de los locales.
