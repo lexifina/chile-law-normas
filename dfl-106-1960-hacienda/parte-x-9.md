@@ -1,0 +1,2 @@
+Artículo .... La nueva planta de la Dirección de Presupuestos y los artículos relacionados con el personal de ésta y sus remuneraciones regirán a contar del 1° de julio de 1968.
+A las personas que a la fecha de publicación de esta ley estén contratadas a honorarios en la Dirección de Presupuestos y pasen a ocupar un cargo en la nueva planta a contar de la fecha de vigencia de ella, se les descontarán de sus nuevos sueldos las cantidades que hayan percibido por concepto de honorarios entre dichas fechas.
