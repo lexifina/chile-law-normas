@@ -21,7 +21,7 @@ Alteración:
 Es cualquier cambio apreciable en el diseño aprobado de la célula de una aeronave, motor de aeronave, hélice y componentes.
 Alteración mayor:
 Alteración no establecida en las especificaciones del producto aeronáutico y que:
-a.- Tiene un efecto apreciable en el peso, posición límites del centro de gravedad, resistencia estructural, performance, operación del grupo motopropulsor, características de vuelo y cualquier otra cualidad que afecte la aeronavegabilidad, o
+a.- Podría tener un efecto apreciable en el peso, posición límites del centro de gravedad, resistencia estructural, performance, operación del grupo motopropulsor, características de vuelo y cualquier otra cualidad que afecte la aeronavegabilidad, o
 b.- No es efectuada de acuerdo a prácticas aceptadas o que no puede ejecutarse por medio de operaciones elementales.
 Alteración mayor de célula:
 Cambios al diseño básico o a la configuración de la aeronave. Alteraciones de las siguientes partes y/o de los siguientes tipos constituyen alteraciones mayores cuando no estén incluidas en las Hojas de Especificaciones del Certificado de Tipo de la Aeronave: a) Alas, b) Empenaje, c) Fuselaje, d) Bancada de motores, e) Sistema de control de vuelo, f) Tren de aterrizaje, g) Cascos o flotadores, h) Componentes estructurales, incluyendo largueros, pieles, costillas, mamparos, herrajes, amarras, soportes, amortiguadores, tirantes, capotas, carenados, contrapesos de balance, etc., i) Acondicionamientos exteriores, permanentes o removibles, que pueden influir en las características aerodinámicas o la operación de la aeronave, incluyendo estanques, equipos de trabajo, etc., j) Acondicionamientos interiores, permanentes o removibles, que puedan tener efecto apreciable en la seguridad de los ocupantes o en la operación de la aeronave, incluyendo asientos, literas, camillas, cinturones y arneses de seguridad, muebles, compartimientos, repisas, estanques, contenedores, equipamiento adicional, sujeciones de carga, etc., k) Sistema actuadores y de control, sus componentes y sistemas asociados, l) Palas de rotores, m) Cambios del peso vacío o balance, que resulten en un aumento del peso máximo certificado o variación de los límites del centro de gravedad de la aeronave, n) Cambios en el diseño básico de los sistemas de propulsión, combustible, lubricación, refrigeración, presurización de cabina, eléctrico, hidráulico, antihielo u otros sistemas, ñ) Cambios a las alas o en otras superficies aerodinámicas, fijas o móviles, que puedan afectar las características de vibración y flutter.
@@ -96,6 +96,8 @@ Entidad técnica aeronáutica (ETEA):
 SUPRIMIDA
 Estado de diseño
 Estado que tiene jurisdicción sobre la entidad responsable del diseño de tipo.
+Estado de diseño de la modificación
+Estado que tiene jurisdicción sobre la persona o entidad responsable del diseño de la modificación o reparación de una aeronave, motor o hélice.
 Estado de fabricación Estado que tiene jurisdicción sobre la entidad responsable del montaje final de la aeronave.
 Estado de matrícula
 Estado en el cual está matriculada la aeronave.
@@ -210,7 +212,9 @@ Aeronavegabilidad
 2.1 Especificaciones Nacionales de Aeronavegabilidad Las Especificaciones de Aeronavegabilidad vigentes y obligatorias en la República de Chile son las que se indican a continuación:
 2.1.1 Para planeadores y motoplaneadores, el JAR 22.
 "Estándares de aeronavegabilidad para planeadores y motoplaneadores, (Airworthiness Standards Sailplanes and Powered Sailplanes)" de los Requisitos de aeronavegabilidad conjuntos, (Joint Airworthiness Requirements, JAR), de las Autoridades Comunes de Aviación, (Joint Aviation Authorities), de la Comunidad Europea (JAA).
-2.1.2 Para aviones pequeños (Tipo I), el Código de Reglamentos Federales, (Code of Federal Regulations, CFR) Título 14, Parte 23, "Estándares de aeronavegabilidad para aviones normales, utilitarios, acrobáticos y commuter, (Airworthiness Standards, Normal, Utility, Acrobatic and Commuter Airplanes)" de la Administración Federal de Aviación de los Estados Unidos de América (FAA).
+2.1.2 Para aviones pequeños (Tipo I), serán aplicables, según determine la DGAC para cada diseño:
+a) El Código de Reglamentos Federales (Code of Federal Regulations, CFR), Título 14, Parte 23, "Estándares de aeronavegabilidad para aviones de categoría normal" (Airworthiness Standards: Normal Category Airplanes), de la Administración Federal de Aviación de los Estados Unidos de América (FAA); o
+b) Las Especificaciones de Certificación CS-23, "Aviones de categoría normal" (Certification Specifications for Normal-Category Aeroplanes), de la Agencia de la Unión Europea para la Seguridad Aérea (EASA).
 2.1.3 Para aviones grandes (Tipo II), el CFR Título 14, Parte 25, "Estándares de aeronavegabilidad e aviones categoría transporte, (Airworthiness Standards Transport Category Airplanes)" de la FAA.
 2.1.4 Para giroaviones categoría normal de hasta 2.700 kg (6.000 lb.), el CFR Título 14, Parte 27, "Estándares de aeronavegabilidad de giroaviones categoría normal, (Airworthiness Standards Normal Category Rotorcrafts)", de la FAA.
 2.1.5 Para gironaves categoría transporte, el CFR Título 14, Parte 29, "Estándares de aeronavegabilidad de giroaviones categoría transporte, (Airworthiness Standards Transport Category Rotorcrafts)" de la FAA.
@@ -293,6 +297,7 @@ El solicitante deberá someter a consideración de la DGAC una Declaración de C
 2.3.22.2 El solicitante deberá someter a consideración de la DGAC una Declaración de Conformidad para cada aeronave o parte de la misma, presentada para ensayos o pruebas. En esta Declaración de Conformidad se deberá dejar constancia que el solicitante cumplió con lo establecido en el párrafo 2.3.14, a menos que sea autorizado de otra forma por la DGAC.
 2.3.23 Convalidación de Certificado de Tipo.
 2.3.23.1 Se podrá solicitar a la DGAC la convalidación de un Certificado de Tipo otorgado por una autoridad aeronáutica extranjera, para producto Clase I (Productos Aeronáuticos), siempre que ello se efectúe con conocimiento de la autoridad aeronáutica que lo otorgó. Para estos efectos, la DGAC analizará y evaluará los antecedentes que se presenten, con el propósito de constatar que dicho producto Clase I (Productos Aeronáuticos), cumple con los requisitos y especificaciones nacionales de aeronavegabilidad establecidos en este Reglamento.
+La DGAC podrá considerar en el proceso de convalidación modificaciones al diseño de tipo que hayan sido aprobadas por una autoridad aeronáutica extranjera.
 2.3.23.2 El titular de un Certificado de Tipo y la autoridad aeronáutica que lo otorgó, son responsables de la información que suministran al explotador, para que éste pueda mantener la aeronavegabilidad continuada del producto Clase I (Productos Aeronáuticos) a que se refiere.
 Al convalidar un Certificado de Tipo, la DGAC verificará que el Diseño de Tipo esté de acuerdo a las especificaciones nacionales de aeronavegabilidad.
 2.3.23.3 La demostración del cumplimiento de lo establecido en el párrafo 2.3.23.1 anterior, se efectuará en la forma que para estos efectos establezca la DGAC.
@@ -310,7 +315,8 @@ Un Certificado de Tipo Suplementario consta de: a) El Certificado de Tipo origin
 2.5 Certificados de Aeronavegabilidad.
 2.5.1 Características.
 2.5.1.1 El Certificado de Aeronavegabilidad vigente hace presumir que la aeronave reúne las condiciones técnicas para volar.
-Los siguientes documentos están asociados al Certificado de Aeronavegabilidad y serán parte del mismo: a) Manual de Vuelo de la aeronave; b)Programa de Mantenimiento para la aeronave aprobado por la DGAC; c) Registros de Mantenimiento de la aeronave (Célula, motores, hélices o rotores); y d) Otros documentos pertinentes que la DGAC establezca y considere necesarios en beneficio de la seguridad de vuelo. El Certificado de Aeronavegabilidad contendrá la siguiente información: a) Estado de Matrícula; b)Autoridad que lo otorga; c) Nombre "Certificado de Aeronavegabilidad"; d) Matrícula de la aeronave; e) Designación del Fabricante (Tipo y Modelo); f) Categoría (s); g) Lugar de otorgamiento; h) Fecha de otorgamiento; i) Firma de la autoridad que lo otorgó; y j) Fecha de vigencia.
+Los siguientes documentos están asociados al Certificado de Aeronavegabilidad y serán parte del mismo: a) Manual de Vuelo de la aeronave; b)Programa de Mantenimiento para la aeronave aprobado por la DGAC; c) Registros de Mantenimiento de la aeronave (Célula, motores, hélices o rotores); y d) Otros documentos pertinentes que la DGAC establezca y considere necesarios en beneficio de la seguridad de vuelo. El Certificado de Aeronavegabilidad contendrá la siguiente información: a) Estado de Matrícula; b)Autoridad que lo otorga; c) Nombre "Certificado de Aeronavegabilidad"; d) Matrícula de la aeronave; e) Designación del Fabricante (Tipo y Modelo); f) Categoría (s); g) Número de serie de la aeronave; h) Fecha de otorgamiento; i) Firma de la autoridad que lo otorgó; y j) Fecha de vigencia.
+2.5.1.2 Se incluirá una traducción al inglés en los Certificados de Aeronavegabilidad.
 2.5.2 Generalidades.
 2.5.2.1 La DGAC podrá establecer limitaciones o restricciones a los Certificados de Aeronavegabilidad, por razones de seguridad de vuelo.
 2.5.2.2 La DGAC podrá caducar o suspender un Certificado de Aeronavegabilidad, si considera que la operación de la aeronave puede tornarse insegura o peligrosa.
@@ -351,8 +357,8 @@ a) Los Certificados de Aeronavegabilidad Estándar tendrán una vigencia de hast
 b) Los Certificados de Aeronavegabilidad Especiales, excepto los Permisos Especiales de Vuelo, tendrán una vigencia de hasta nueve (9) años, como se indique en el mismo, siempre que el explotador garantice y pueda demostrar la Aeronavegabilidad de la aeronave, ejecutando su mantenimiento o alteraciones de acuerdo a lo establecido por este Reglamento y la aeronave permanezca matriculada en el país; y
 c) Un Permiso Especial de Vuelo tendrá vigencia por el período de tiempo especificado en el mismo y mientras el explotador cumpla con las limitaciones técnicas y operacionales que se establezcan en él.
 2.15.2 El explotador de la aeronave deberá mantener disponible el Certificado de Aeronavegabilidad a bordo de la aeronave, para su inspección por parte de la DGAC.
-2.15.3 Cuando se cumpla el plazo de vigencia del Certificado de Aeronavegabilidad o éste sea caducado o suspendido, el explotador de la aeronave deberá devolverlo a la DGAC.
-2.15.4 Para obtener o renovar un Certificado de Aeronavegabilidad, la DGAC, previamente, efectuará una inspección selectiva de los registros de mantenimiento y realizará una inspección física y en vuelo de la aeronave, de manera de determinar, conforme a los procedimientos establecidos para tal efecto, si la aeronave está en condiciones seguras para operar.
+2.15.3 Suprimido.
+2.15.4 Suprimido.
 2.16 Requisitos para obtener Certificados de Aeronavegabilidad.
 2.16.1 Emisión de certificado de aeronavegabilidad estándar para aeronaves Categoría normal, utilitaria, acrobática, commuter, transporte, globos libres tripulados y clases especiales de aeronaves.
 2.16.1.1 Aeronave nueva fabricada bajo un Certificado de Producción.
@@ -395,7 +401,7 @@ La DGAC determinará el período de vigencia del Permiso Especial de Vuelo para 
 El solicitante o explotador se asegurará, en conformidad con procedimientos aceptables para la DGAC, que el personal de operaciones esté en conocimiento que los Permisos Especiales de Vuelo no son válidos en espacio aéreo extranjero, a menos que éstos sean comunicados y aceptados por los Estados que sobrevuele la aeronave.
 2.23 Renovación de Certificados de Aeronavegabilidad.
 2.23.1 El explotador podrá renovar un Certificado de Aeronavegabilidad presentando una solicitud en la manera y forma establecida por la DGAC, a través de un Centro de Mantenimiento Aeronáutico aprobado, vigente y habilitado en el material.
-2.23.2 La renovación del Certificado de Aeronavegabilidad se efectuará después del análisis de los antecedentes presentados y que la DGAC determine en base a una inspección en tierra y en vuelo, que la aeronave está en condiciones de operar con seguridad.
+2.23.2 La DGAC renovará el Certificado de Aeronavegabilidad una vez que determine la condición de aeronavegabilidad de la aeronave, en base al análisis de la solicitud y antecedentes presentados, incluyendo una inspección selectiva de los registros de mantenimiento y los informes de las correspondientes pruebas e inspecciones en vuelo y en tierra, que se realizarán de acuerdo con los procedimientos vigentes.
 2.23.3 Los Certificados de Aeronavegabilidad se renovarán de acuerdo a los períodos establecidos en el párrafo 2.15 de este Reglamento.
 CAPITULO 3
 MANTENIMIENTO DE LA AERONAVEGABILIDAD
@@ -441,8 +447,8 @@ La extensión de los trabajos que pueden desarrollar los Centros de Mantenimient
 El Centro de Mantenimiento Aeronáutico que requiera subcontratar un trabajo en un taller no autorizado como complemento de un trabajo técnico aeronáutico, deberá solicitarlo a la DGAC según los procedimientos establecidos para tal efecto.
 Empresas de Aeronavegación Comercial Extranjeras Las empresas o aeronaves extranjeras que realicen servicios de cabotaje u otra clase de servicios de aeronáutica comercial, autorizadas tanto por la DGAC como por la Junta de Aeronáutica Civil, deberán dar cumplimiento a este Reglamento.
 CAPITULO 4
-CONTROL DEL MANTENIMIENTO DE LA AERONAVEGABILIDAD
-Control efectuado por la Autoridad Aeronáutica
+FISCALIZACIÓN DEL MANTENIMIENTO DE LA AERONAVEGABILIDAD
+4.1 Fiscalización efectuada por la autoridad aeronáutica.
 Inspectores de Aeronavegabilidad
 La DGAC establecerá y mantendrá una fiscalización de la aeronavegabilidad de las aeronaves y de los Centros de Mantenimiento Aeronáutico, mediante inspecciones efectuadas durante los trabajos de mantenimiento o previo a la realización de las operaciones, con el objeto de establecer que éstos se ajusten a las normas de aeronavegabilidad.
 Los inspectores serán funcionarios de la DGAC, quienes contarán con una credencial que los identifique como tales y su designación será comunicada a los explotadores y a los Centros de Mantenimiento Aeronáutico.
@@ -450,10 +456,10 @@ Los explotadores y los Centros de Mantenimiento Aeronáutico deberán otorgar fa
 Los Inspectores de aeronavegabilidad de la DGAC fiscalizarán los procedimientos de mantenimiento que se emplean para conservar las aeronaves o partes de éstas en estado de aeronavegabilidad, de la siguiente forma:
 a) Durante las inspecciones que se efectúan con motivo de la Certificación de una aeronave; b) Mediante inspecciones programadas anunciadas previamente; y c) Mediante inspecciones imprevistas.
 4.2 Inspecciones por Certificación.
-Las inspecciones con motivo de la certificación incluyen: a) Una inspección física a la aeronave y un vuelo de verificación; b) Una inspección a la documentación legal y reglamentaria; y c) Una inspección por muestreo a los historiales, registros de mantenimiento, cartillas de inspección, cumplimiento de Modificaciones e Inspecciones Mandatorias y plan de reemplazos o cualquier otro registro técnico que permita determinar la forma en que el explotador mantiene su aeronave.
+Las inspecciones con motivo de la certificación incluyen: a) Una inspección física a la aeronave y un vuelo de verificación, de acuerdo con los procedimientos vigentes; b) Una inspección a la documentación legal y reglamentaria; y c) Una inspección por muestreo a los historiales, registros de mantenimiento, cartillas de inspección, cumplimiento de Modificaciones e Inspecciones Mandatorias y plan de reemplazos o cualquier otro registro técnico que permita determinar la forma en que el explotador mantiene su aeronave.
 4.3 Inspecciones Programadas e Imprevistas.
 Las inspecciones programadas y las imprevistas efectuadas por la DGAC podrán incluir lo siguiente: a) Las actividades señaladas en el párrafo 4.2; b) El control del personal, talleres, equipos, herramientas, literatura técnica y reglamentaria empleada por el CMA que ejecuta el mantenimiento de la aeronave; y c) La ejecución de los trabajos de mantenimiento.
-4.4 Responsabilidad del mantenimiento.
+4.4 Responsabilidad del mantenimiento de la aeronavegabilidad.
 4.4.1 El explotador de la aeronave es el responsable del "estado actual de aeronavegabilidad", así como el mantenimiento de la aeronavegabilidad que se efectúa en su aeronave.
 4.4.2 Si durante el control de la aeronavegabilidad la autoridad aeronáutica considera que el estado de la aeronave, los trabajos técnicos aeronáuticos efectuados o cualquier otro antecedente técnico u operacional son deficientes y comprometen la aeronavegabilidad, podrá establecer que dicha aeronave no se encuentra aeronavegable, por lo que el Certificado de Aeronavegabilidad perderá su vigencia. Esta facultad será especialmente aplicable en los casos de incumplimiento de algún punto de los establecidos en el párrafo 3.1.1.
 4.4.3 Según lo dispuesto en el párrafo 4.4.2. el Certificado de Aeronavegabilidad no recuperará su vigencia hasta que el explotador certifique que las observaciones encontradas han sido solucionadas adecuadamente.
