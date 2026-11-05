@@ -1,0 +1,1 @@
+Artículo sexto.- Los procedimientos ejecutivos que se encuentren en tramitación con anterioridad a la entrada en vigencia de esta ley se continuarán tramitando bajo las reglas vigentes al momento de su iniciación, con excepción de lo dispuesto en el artículo quinto transitorio.".
