@@ -1,0 +1,1 @@
+Artículo cuarto.- Los titulares de pertenencias mineras que, a la fecha de la publicación de esta ley, se encontraren en la situación descrita en el artículo 142 ter del Código de Minería y que cumplen con los requisitos establecidos en el artículo segundo transitorio de la ley N° 21.649, que se derogan, mantendrán el beneficio por el plazo establecido en dicha disposición.
