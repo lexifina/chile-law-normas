@@ -1,0 +1,2 @@
+Artículo segundo.- Las disposiciones de los artículos 142 bis y 142 ter del Código de Minería, referidas al monto de la patente minera y a su rebaja, entrarán en vigencia una vez publicadas en el Diario Oficial las modificaciones al Reglamento del Código de Minería en esta materia, de conformidad con lo establecido en el artículo tercero transitorio.
+Las modificaciones que la presente ley introduce en los artículos 147, 150, 152 y 155 del Código de Minería comenzarán a regir a contar del proceso de pago de patente correspondiente al año 2027.
