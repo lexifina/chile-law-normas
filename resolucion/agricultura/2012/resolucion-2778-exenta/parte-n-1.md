@@ -31,6 +31,6 @@ sanitario, el cual deberá ser evaluado por el
 Servicio.
 c. Cada partida debe ser sometida a un análisis bacteriológico de Enterobacterias y Salmonella spp, cuyos resultados deben indicarse en el certificado sanitario oficial o, bien, adjuntarse los protocolos correspondientes.
 d. Los establecimientos elaboradores deben contar con un programa de aseguramiento de calidad y deben ser previamente habilitados por el Servicio, para la importación a Chile de sus productos, de acuerdo a la normativa vigente.
-e. El embalaje o envases de los productos, deberán estar sellados y etiquetados. En ellos se debe indicar el país y establecimiento de procedencia, la identificación del producto, su cantidad y peso neto.
+e. El embalaje o envases de los productos, deberán estar sellados y etiquetados. En ellos se debe indicar el país y establecimiento de procedencia, la identificación del producto, su cantidad.
 f. El transporte de estos productos desde el establecimiento de origen hasta su destino en Chile, se debe realizar en vehículos que aseguren la mantención de las condiciones higiénico-sanitarias.
 g. Al arribo al país serán sometidos a los controles y exámenes que determine el Servicio Agrícola y Ganadero, los que serán de cargo de los usuarios.
