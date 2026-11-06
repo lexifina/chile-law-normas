@@ -10,5 +10,5 @@ su arribo a Chile la temperatura en el centro de la masa
 muscular deberá ser máximo de 4° C para las enfriadas y de -
 12° C para las congeladas.
 5.- El transporte de las carnes desde el matadero de procedencia hasta su destino en Chile se ha realizado en vehículos o compartimentos que aseguran la mantención de la temperatura y de sus condiciones higiénico sanitarias.
-6.- El embalaje o envases están sellados y etiquetados. En ellos se indica el país y establecimiento de procedencia, la identificación del producto, cantidad y peso neto.
+6.- El embalaje o envases están sellados y etiquetados. En ellos se indica el país y establecimiento de procedencia, la identificación del producto, cantidad.
 II. Al arribo al país la carne será sometida a los controles y exámenes que determine el Servicio, los cuales serán de cargo de los interesados.
