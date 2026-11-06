@@ -12,7 +12,7 @@ II. De las condiciones de extracción de la miel.
 1. La miel debe provenir de apiarios o colmenares registrados en el servicio oficial, y además haber sido extraída en plantas o salas de extracción autorizadas y controladas por el servicio oficial.
 2. La miel debe haber sido extraída por centrifugación y sometida a decantación y filtración.
 3. Se debe encontrar libre de restos de abejas, cera y otros.
-4. Los envases deben ser de primer uso y deben estar sellados y etiquetados. En ellos se debe indicar el país y establecimiento de procedencia, la identificación del producto, su cantidad y peso neto.
+4. Los envases deben ser de primer uso y deben estar sellados y etiquetados. En ellos se debe indicar el país y establecimiento de procedencia, la identificación del producto, su cantidad.
 5. La miel debe cumplir con los estándares del Codex Alimentarius.
 III. Del transporte y certificación sanitaria de la miel.
 1. El transporte de la miel desde el establecimiento de procedencia hasta su destino en Chile, se debe realizar en vehículos y contenedores que aseguren la mantención de sus condiciones higiénico-sanitarias.
