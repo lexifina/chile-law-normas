@@ -1,4 +1,4 @@
-1.- Prohíbase la circulación de todo tipo de vehículos motorizados en Ruta G-455 (Embalse El Yeso), durante los meses de abril a octubre de cada año a partir del kilómetro 21,7 (sector Las Cáscaras).
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados en Ruta G-455 (Embalse El Yeso), durante los meses de abril a noviembre de cada año a partir del kilómetro 21,7 (sector Las Cáscaras).
 2.- Prohíbase la circulación de todo tipo de vehículos motorizados en Ruta G-455 (Embalse El Yeso), en los sentidos de tránsito (subida-bajada) y horarios que se indican en el siguiente cuadro:
 SENTIDO HORARIO
 Subida 15:00 a 21:00 horas
