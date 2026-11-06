@@ -19,7 +19,7 @@ vii. En el caso de los productos cárnicos procesados de bovinos, el sistema de 
 e. Las materias primas con las que se elaboren los productos deben ser originarias del país o la zona exportadora, o bien, deben ser importadas cumpliendo las exigencias sanitarias establecidas por Chile.
 f. Los productos deben ser elaborados en un establecimiento habilitado por la autoridad sanitaria competente del país de origen. Para el caso de los productos de la categoría A (productos cárnicos procesados crudos frescos), el establecimiento elaborador además debe estar habilitado por el SAG.
 g. Los productos deben venir identificados y etiquetados, indicando la fecha de elaboración y vencimiento o duración.
-h. Los envases y embalajes deben estar sellados y etiquetados, consignando la identificación del producto, su cantidad y peso neto, establecimiento elaborador y el país de procedencia.
+h. Los envases y embalajes deben estar sellados y etiquetados, consignando la identificación del producto, su cantidad, establecimiento elaborador y el país de procedencia.
 i. El transporte de los productos desde el establecimiento de procedencia hasta el lugar de embarque y desde el lugar de embarque hasta Chile debe realizarse en vehículos o compartimentos precintados por la autoridad sanitaria competente o supervisado por la misma, y deben asegurar la mantención de la temperatura correspondiente y las condiciones higiénico-sanitarias.
 j. Al arribo al país los productos podrán ser sometidos a los controles y exámenes que determine fundadamente el SAG, los cuales deberán costear los usuarios.
 3) CONDICIONES ESPECÍFICAS PARA LA CATEGORÍA A (CRUDOS FRESCOS)
