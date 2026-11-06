@@ -13,7 +13,7 @@ b. Deben cumplir con todas las exigencias establecidas en el país de procedenci
 c. Deben conservarse utilizando únicamente frío y en ningún momento se deben utilizar antisépticos, antibióticos u otros aditivos químicos o biológicos, como medio de conservación.
 d. Las carnes enfriadas deben ser sometidas a temperaturas entre 0ºC y 4ºC y las carnes congeladas a temperaturas no superiores a -18ºC. A su arribo a Chile la temperatura en el centro de la masa muscular debe ser máximo de 4º C para las enfriadas y de -12º C para las congeladas.
 1.5) Embalaje y transporte:
-a. El embalaje o envases deben estar sellados y etiquetados, indicando el país y establecimiento de procedencia, la identificación del producto, su cantidad y peso neto.
+a. El embalaje o envases deben estar sellados y etiquetados, indicando el país y establecimiento de procedencia, la identificación del producto, su cantidad.
 b. El transporte de las carnes desde el establecimiento de procedencia hasta su destino en Chile se debe realizar en vehículos o compartimentos que aseguran la mantención de la temperatura y de sus condiciones higiénico-sanitarias.
 1.6) Certificación sanitaria:
 a. Las carnes de canguro que se importen a Chile deben estar amparadas por un certificado oficial, otorgado por la autoridad sanitaria competente del país de origen, que acredite el cumplimiento de las exigencias sanitarias y estipule: el país y el establecimiento de procedencia, la identificación del producto, la especie animal, la cantidad, el peso neto, el consignatario, la identificación del medio de transporte y el número de unidades de embalaje.
