@@ -17,7 +17,7 @@ Se podrán aceptar importaciones de tripas de rumiantes que procedan de países 
 V. Del transporte de los productos:
 . Deben ser inspeccionados por la autoridad competente previo al embarque, verificándose que los productos:
 a. Han sido trasladados desde el establecimiento de origen hasta el lugar de embarque en medios de transporte cerrados y precintados, previamente lavados y desinfectados, con productos registrados por la autoridad competente, asegurando así la mantención de las condiciones higiénicas y sanitarias.
-b. El embalaje o envases de las tripas deben estar sellados y etiquetados. En ellos se debe indicar el país o zona de origen, establecimiento de procedencia, la identificación del producto, su cantidad y peso neto, y unidades de embalaje.
+b. El embalaje o envases de las tripas deben estar sellados y etiquetados. En ellos se debe indicar el país o zona de origen, establecimiento de procedencia, la identificación del producto, su cantidad, y unidades de embalaje.
 VI. De la certificación:
 a. Las tripas de rumiantes que se importen al país, deberán venir acompañadas por un certificado sanitario oficial otorgado previo al embarque, que ampare el cumplimiento de las exigencias sanitarias establecidas por la presente resolución, firmado y timbrado por la autoridad sanitaria competente del país de procedencia, extendido en lengua española y en la lengua oficial del país de origen.
 b. El certificado sanitario oficial deberá estipular el país de procedencia, el nombre, dirección y número oficial del establecimiento de origen, la identificación de los productos, la cantidad y el peso neto, nombre y dirección del consignatario, la identificación del medio de transporte, el número de unidades de embalaje y el número del precinto.
