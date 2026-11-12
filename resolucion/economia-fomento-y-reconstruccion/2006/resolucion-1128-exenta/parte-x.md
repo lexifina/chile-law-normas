@@ -1,6 +1,7 @@
 1°.- Establécese el uso de un nuevo procedimiento de tipo general, para la presentación de las declaraciones de cada uno de los trámites que a continuación se indican:
 a) TE1: Declaración de Instalación Eléctrica Interior:
-Este trámite se utiliza para declarar los siguientes tipos de instalaciones:
+Este trámite se utiliza para declarar los siguientes
+tipos de instalaciones:
 i) Instalaciones eléctricas interiores
 domiciliarias, comerciales e industriales
 ii) Alumbrados exteriores de terrenos privados
@@ -346,15 +347,17 @@ operacional firmado por el instalador que
 declara (disponible en página Web de la
 SEC).
 4.6. DECLARACION DE INSTALACIONES DE COMBUSTIBLES LIQUIDOS (TC4)
-4.6.1. Documentación del declarante no registrado
-como instalador autorizado:
-a) Copia autorizada del Certificado de
-Título: Expedido por una universidad o
-instituto reconocido por el Estado, que
-demuestre su condición profesional de
-ingeniero civil.
-b) Cédula de Identidad: Exhibir su original
-vigente.
+4.6.1. Documentación del declarante
+no registrado como instalador
+autorizado:
+a) Copia autorizada del Certificado
+de Título: Expedido por una
+universidad o instituto
+reconocido por el Estado,
+que demuestre su condición
+profesional de ingeniero civil.
+b) Cédula de Identidad: Exhibir su
+original vigente.
 4.6.2. Antecedentes del Trámite:
 Se deberá acompañar Una (1) carpeta con los
 siguientes documentos:
@@ -416,7 +419,8 @@ l) Un (1) Documento Memoria Descriptiva de
 la instalación, firmada por el ingeniero
 declarante (disponible en página Web de
 la SEC).
-4.7 DECLARACIÓN DE INSTALACIÓN DE CENTRALES TÉRMICAS (TC5) 4.7.1. Antecedentes del Trámite:
+4.7 DECLARACIÓN DE INSTALACIÓN DE CENTRALES TÉRMICAS (TC5)
+4.7.1. Antecedentes del Trámite:
 Se deberá acompañar una (1) carpeta que
 contendrá los siguientes documentos:
 a) Tres (3) Formularios TC5: Declaración
@@ -501,29 +505,31 @@ Se deberá acompañar Una (1) carpeta que
 contendrá los siguientes documentos:
 a) Tres (3) formularios TC7: Declaración
 Instalaciones Industriales de Gas,
-firmados por el instalador que declara
-y el propietario de la instalación
-industrial.
+firmados por el instalador que
+declara y el propietario de la
+instalación industrial.
 b) Plano (s) de la instalación de gas,
-firmado (s) por el instalador que declara
-y el propietario de la instalación
-industrial.
-c) Una (1) Memoria de Cálculo de las
-tuberías. Se debe entregar una planilla
-con los cálculos correspondientes,
-criterios de diseño indicando fórmulas
-utilizadas, evaluación de los resultados
-y normas, reglamentos o estudios técnicos
-de referencia para los criterios y el
-cálculo. Esta memoria debe estar firmada
+firmado (s) por el instalador que
+declara y el propietario de la
+instalación industrial.
+c) Una (1) Memoria de Cálculo de
+las tuberías. Se debe entregar
+una planilla con los cálculos
+correspondientes, criterios de
+diseño indicando fórmulas
+utilizadas, evaluación de los
+resultados y normas, reglamentos
+o estudios técnicos de referencia
+para los criterios y el cálculo.
+Esta memoria debe estar firmada
 por el instalador que declara.
 d) Certificados de producción o de
-fabricación de tuberías instaladas en
-original ó fotocopia legible.
+fabricación de tuberías instaladas
+en original ó fotocopia legible.
 e) Certificados de producción o de
-fabricación del (los) artefacto(s) y/o
-quemador(es) industrial(es), en original
-o fotocopia legible.
+fabricación del (los) artefacto(s)
+y/o quemador(es) industrial(es),
+en original o fotocopia legible.
 f) Una (1) Memoria de Cálculo de
 ventilaciones de recintos. Se debe
 entregar una planilla con los cálculos
