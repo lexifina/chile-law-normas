@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 16 de noviembre de 2026.- CLAUDIO ALVARADO ANDRADE, Vicepresidente de la República.- Jorge Quiroz Castro, Ministro de Hacienda.- Karlfranz Koehler Duncker, Ministro de Economía, Fomento y Turismo (S).- Louis de Grange Concha, Ministro de Obras Públicas.- Louis de Grange Concha, Ministro de Transportes y Telecomunicaciones.- Ximena Rincón González, Ministra de Energía.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Sebastián Vallebona Espinosa, Subsecretario de Hacienda.
