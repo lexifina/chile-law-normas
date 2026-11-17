@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto fiscal que represente la aplicación de esta ley durante su primer año presupuestario de vigencia se financiará con cargo a la partida presupuestaria del Tesoro Público. Para los años siguientes, se estará a lo que considere la Ley de Presupuestos respectiva.".
