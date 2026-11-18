@@ -24,7 +24,9 @@ En el AIP Chile Volumen I se señalan los límites geográficos, sedes y órgano
 2.3.1 Son los organismos ejecutivos de la Fuerza Aérea de Chile responsables de coordinar, dirigir y controlar los medios que se colocan a su disposición, para materializar las operaciones de búsqueda y/o salvamento que se requieran. Habrá un Centro Coordinador de Salvamento en cada región de búsqueda y salvamento.
 2.3.2 Cuando todo el espacio aéreo soberano chileno o parte del mismo esté incluido dentro de una región de búsqueda y salvamento asociada con un centro coordinador de salvamento situado en otro Estado contratante del Convenio de Aviación Civil Internacional, la Fuerza Aérea de Chile deberá establecer un subcentro de salvamento que dependa del centro coordinador de salvamento, siempre que este arreglo aumente la eficiencia de los servicios de búsqueda y salvamento dentro de su territorio.
 2.3.3 Todo centro coordinador de salvamento y, según corresponda, todo subcentro de salvamento, estará dotado las 24 horas del día de personal debidamente capacitado y con dominio del idioma utilizado para las comunicaciones radiotelefónicas.
-2.3.4 El personal de los Centros Coordinadores de Salvamento que participa en las comunicaciones radiotelefónicas deberá tener dominio del idioma inglés.
+2.3.4 Cada Centro Coordinador de Salvamento (RCC) y, cuando corresponda, Subcentro de Salvamento (RSC), mantendrá actualizados los datos de contacto en el Directorio de Control OPS de la Organización de Aviación Civil Internacional.
+2.3.5 Cada Centro Coordinador de Salvamento (RCC) y, cuando corresponda, Subcentro de Salvamento (RSC), deberá suscribirse y mantener acceso al Repositorio de Datos de Localización de Aeronaves en Peligro (LADR) de la Organización de Aviación Civil Internacional.
+2.3.6 El personal de los Centros Coordinadores de Salvamento que participa en las comunicaciones radiotelefónicas deberá tener dominio del idioma inglés.
 2.4 Comunicaciones de búsqueda y salvamento
 2.4.1 Todo Centro Coordinador de Salvamento dispondrá de medios de comunicación en ambos sentidos rápidos y seguros con:
 a) dependencias de Servicios de Tránsito Aéreo correspondientes;
