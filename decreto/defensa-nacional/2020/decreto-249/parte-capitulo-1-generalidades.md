@@ -22,7 +22,7 @@ Puesto de Alerta: Toda instalación destinada a servir de intermediaria entre un
 Región de Búsqueda y Salvamento (SRR): Área de dimensiones definidas dentro de la cual se prestan servicios de búsqueda y salvamento.
 Salvamento: Operación realizada para recuperar a personas en peligro, prestarles asistencia médica inicial o de otro tipo y transportarlas a un lugar seguro.
 Servicio de Búsqueda y Salvamento: El desempeño de las funciones de supervisión, comunicación, coordinación, búsqueda de aeronaves y salvamento de sus ocupantes, que se hallen en peligro o perdidos dentro de su área jurisdiccional, su asistencia médica inicial o evacuación médica, mediante la utilización de recursos públicos y privados, incluyendo las aeronaves, buques y otras embarcaciones e instalaciones que colaboren en las operaciones.
-Subcentro de Salvamento: Dependencia subordinada a un Centro Coordinador de Salvamento establecido, para complementar la función de éste dentro de una parte determinada de una región de búsqueda y salvamento.
+Subcentro de Salvamento (RSC): Dependencia subordinada a un Centro Coordinador de Salvamento, establecido para complementar la función de éste en la forma que determine la normativa técnica dictada por las autoridades competentes.
 1.2 Aplicación
 1.2.1 El presente Reglamento se aplicará a todas las aeronaves de Estado y civiles que operen dentro del territorio nacional y en aquellos en que el Estado tenga jurisdicción por convenios internacionales o acuerdos regionales.
 1.2.2 Las reglas, disposiciones e instrucciones contenidas en este Reglamento derivan de la reglamentación internacional y regulan la búsqueda de aeronaves y salvamento de sus ocupantes, que se hallen en peligro o extraviadas dentro de dichos territorios jurisdiccionales.
