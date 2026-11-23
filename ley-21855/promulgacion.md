@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 19 de noviembre de 2026.- CLAUDIO ALVARADO ANDRADE, Vicepresidente de la República.- José García Ruminot, Ministro Secretario General de la Presidencia.- Jorge Quiroz Castro, Ministro de Hacienda.- Karlfranz Koehler Duncker, Ministro de Economía, Fomento y Turismo (S).- Fernando Rabat Celis, Ministro de Justicia y Derechos Humanos.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente, Constanza Castillo Gamboa, Subsecretaria General de la Presidencia.
