@@ -1,12 +1,13 @@
 1°.- Establécese el uso de un nuevo procedimiento de tipo general, para la presentación de las declaraciones de cada uno de los trámites que a continuación se indican:
 a) TE1: Declaración de Instalación Eléctrica Interior:
-Este trámite se utiliza para declarar los siguientes
-tipos de instalaciones:
+Este trámite se utiliza para declarar los
+siguientes tipos de instalaciones:
 i) Instalaciones eléctricas interiores
-domiciliarias, comerciales e industriales
-ii) Alumbrados exteriores de terrenos privados
-(condominios, autopistas concesionadas,
-estacionamientos, etc).
+domiciliarias, comerciales e
+industriales
+ii) Alumbrados exteriores de terrenos
+privados (condominios,
+estacionamientos, etc.)
 iii) Empalmes provisorios
 iv) Instalaciones eléctricas para
 telecomunicaciones
@@ -14,7 +15,7 @@ v) Letreros y paletas publicitarias
 vi) Redes de distribución privadas
 vii) Semáforos
 viii) Ascensores
-b) TE2: Declaración de Puesta en Servicio de Obras de Alumbrado Público: Este trámite se utiliza para declarar los Alumbrados destinados al Uso Público instalados en avenidas, calles, pasajes, etc. y catalogados como bienes de uso público.
+b) TE2: Declaración de Puesta en Servicio de Obras de Alumbrado Público: Este trámite se utiliza para declarar las instalaciones de Alumbrado público de vías de tránsito vehicular y peatonal emplazados en bienes nacionales de uso público.
 c) TE3: Declaración de Aumento de Potencia del Empalme de Viviendas (casas o departamentos) de hasta 25 A: Este trámite se utiliza en aquellos casos en que el aumento de demanda no implica una modificación o ampliación de la instalación eléctrica original.
 d) TC1: Declaración de Puesta en Servicio de Red de Distribución de Gas de Red. Este trámite se utiliza para declarar todo conjunto de tuberías, equipos y accesorios, destinados a distribuir gas de red y que se instalen entre la fuente de abastecimiento de gas y el término de la acometida. (Art. 3° D.S. N° 67, de 2004 del Ministerio de Economía, Fomento y Reconstrucción).
 VER DIARIO OFICIAL DE 29.12.2006, PÁGINA 24.
@@ -36,16 +37,19 @@ iv) Abastecimiento Vehicular en Instalación de
 Expendio a Público.
 g) TC5: Declaración de Instalación de Centrales Térmicas: Este trámite se utiliza para declarar las calderas de uso colectivo, que funcionan con gas, cuyo destino sea suministrar calefacción o agua caliente sanitaria.
 h) TC6: Declaración Instalaciones Interiores de Gas: Este trámite se utiliza para declarar las siguientes instalaciones:
-i) Instalaciones interiores de gas residenciales
-y comerciales, nuevas o bien en uso que hayan
+i) Instalaciones interiores de
+gas residencialesy comerciales,
+nuevas o bien en uso que hayan
 sufrido modificaciones.
-ii) Instalaciones interiores de gas para usos
-distintos a lo anterior, y que no formen parte
-de un proceso productivo industrial.
-iii) Instalaciones Interiores de gas sometidas al
-proceso de conversión y que hayan sufrido
-modificaciones en su trazado y/o potencia
-instalada.
+ii) Instalaciones interiores de gas
+para uso sdistintos a lo anterior,
+y que no formen parte de un
+proceso productivo industrial.
+iii) Instalaciones Interiores de gas
+sometidas al proceso de conversión
+y que hayan sufrido
+modificaciones en su trazado
+y/o potencia instalada.
 Para estos efectos se entenderá por:
 o Conversión: Proceso realizado por la Empresa Distribuidora de Gas, mediante el cual una instalación abastecida con un tipo de gas, es adaptada o modificada para abastecerla con otro tipo de gas.
 o Instalación de gas: Todos los instrumentos, maquinarias, equipos, redes, aparatos, accesorios y obras complementarias destinadas al transporte y distribución de gas, incluyendo las instalaciones interiores de gas.
@@ -66,104 +70,124 @@ TRAMITE CODIGO Plazo Plazo
 mínimo máximo
 de de
 Tramitación tramitación
-Declaración de instalación
-eléctrica interior TE1 4 días 10 días
-Declaración de puesta en
-servicio de obras de
-alumbrado público TE2 4 días 10 días
-Declaración de Aumento
-de Potencia del Empalme
+Declaración
+de instalación
+eléctrica
+interior TE1 días 10 días
+Declaración
+de puesta en
+servicio de
+obras de
+alumbrado
+público TE2 4 días 10 días
+Declaración de
+Aumento
+de Potencia
+del Empalme
 de Viviendas TE3 4 días 10 días
-Declaración de puesta en
-servicio red de
-distribución de gas de red TC1 4 días 10 días
-Declaración de central de
-gas licuado de petróleo
-y red de distribución
-de GLP en media presión TC2 4 días 10 días
-Declaración de instalaciones
-de combustibles líquidos TC4 7 días 15 días
-Declaración de instalación
-de centrales térmicas TC5 4 días 10 días
-Declaración de instalaciones
-interiores de gas TC6 4 días 10 días
-Declaración de instalaciones
-industriales de gas TC7 7 días 15 días
+Declaración
+de puesta en
+servicio red
+de distribución
+de gas de red TC1 4 días 10 días
+Declaración
+de central de
+gas licuado de
+petróleo y red
+de distribución
+de GLP en
+media presión TC2 4 días 10 días
+Declaración
+de instalaciones
+de combustibles
+líquidos TC4 7 días 15 días
+Declaración
+de instalación
+de centrales
+térmicas TC5 4 días 10 días
+Declaración de
+instalaciones
+interiores
+de gas TC6 4 días 10 días
+Declaración
+de instalaciones
+industriales
+de gas TC7 7 días 15 días
 Los plazos mínimos establecidos en la tabla anterior se exceptúan para el trámite TE1 "Declaración de Instalación Eléctrica Interior", cuando se esté declarando un empalme provisorio, caso en el cual el plazo de tramitación será de 1 día.
 4°.- DOCUMENTACION Y FORMULARIOS NECESARIOS PARA LA INSCRIPCION DE LAS DECLARACIONES.
 En caso que el declarante se encuentre registrado ante la SEC como instalador autorizado para realizar el trámite pertinente, además de acompañar los antecedentes exigidos para el mismo, deberá exhibir su cédula de identidad vigente.
 Si el declarante no se encuentra registrado como instalador autorizado y el procedimiento establecido permite que realice la declaración, deberá adjuntar los antecedentes que acrediten su condición profesional en la forma que para cada trámite se establezca, además de la documentación exigida para el trámite de que se trate.
 4.1. DECLARACION DE INSTALACION ELECTRICA INTERIOR (TE1)
-4.1.1. Documentación del declarante no registrado
-como instalador autorizado:
-a) Copia autorizada del Certificado de
-Título: Expedido por una universidad o
-instituto reconocido por el Estado, que
-demuestre su condición profesional de
-arquitecto, constructor civil, o
-ingeniero civil o de ejecución del área
+4.1.1. Documentación del
+declarante no registrado
+como instalador
+autorizado:
+a) Copia autorizada del
+Certificado de Título:
+Expedido por una universidad
+o instituto reconocido por
+el Estado, que demuestre su
+condición profesional de
+arquitecto, constructor
+civil, o ingeniero civil
+o de ejecución del área
 de electricidad.
-b) Cédula de Identidad: Exhibir el original
+b) Cédula de Identidad:
+Exhibir el original
 vigente.
 4.1.2. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) formularios TE1: Declaración de
-Instalación Eléctrica Interior.
-b) Una (1) Memoria Explicativa (obligatorio
-para Potencia Declarada igual ó mayor a
+Se deberá acompañar Una (1)
+carpeta que contendrá los
+siguientes documentos:
+a) Tres (3) formularios TE1:
+Declaración de Instalación
+Eléctrica Interior.
+b) Una (1) Memoria Explicativa
+(obligatorio para Potencia
+Declarada igual ó mayor a
 20 Kw.).
 c) Un (1) Plano de la Instalación.
-d) Un (1) Informe Técnico, en cumplimiento
-del Decreto Supremo Nº 686, de 1998, del
-Ministerio de Economía, Fomento y
-Reconstrucción. (Obligatorio sólo si la
-declaración corresponde a una instalación
-ubicada en las Regiones II, III y IV).
-e) Un (1) Certificado de Proyecto de
-Vivienda Social emitido por la Dirección
-de Obras del Municipio correspondiente.
-(Obligatorio si la instalación declarada
-corresponde a viviendas sociales).
-f) Un (1) Permiso de Edificación Municipal,
-en donde conste que el profesional
-declarante participó en la obra civil de
-la construcción (solo en caso que el
-profesional sea Constructor Civil ó
+d) Un (1) Informe Técnico, en
+cumplimiento del Decreto
+Supremo Nº 686, de 1998,
+del Ministerio de Economía,
+Fomento y Reconstrucción.
+(Obligatorio sólo si la
+declaración corresponde a
+una instalación ubicada en
+las Regiones II, III y IV).
+e) Un (1) Certificado de
+Proyecto de Vivienda Social
+emitido por la Dirección
+de Obras del Municipio
+correspondiente.
+(Obligatorio si la instalación
+declarada corresponde a
+viviendas sociales).
+f) Un (1) Permiso de Edificación
+Municipal, en donde conste
+que el profesional
+declarante participó
+en la obra civil de
+la construcción (solo
+en caso que el
+profesional sea
+Constructor Civil ó
 Arquitecto).
 4.2 Inscripción de puesta en servicio de obras de alumbrado público (TE2)
-4.2.1 Documentación del Instalador Autorizado SEC Clase A o B:
-Estar vigente en el Registro Nacional del Instalador SEC (RNII).
+4.2.1 Documentación del Instalador Autorizado SEC Clase A o B: Estar vigente en el Registro Nacional del Instalador SEC (RNII).
 4.2.2 Antecedentes del Trámite:
-La presentación del proyecto (Plano) cumple con la Norma NChElec. 2/84, "Electricidad. Elaboración y Presentación de Proyectos", sus modificaciones o disposición que la reemplace.
-Se deberán adjuntar los siguientes archivos:
-a) Plano de Instalación en extensión DWG, que debe incluir al menos los siguientes aspectos:
-. Croquis y coordenadas en UTM de la ubicación de luminarias, empalmes y/o cámaras.
-. Ubicación de cámaras, empalmes y medidores, según corresponda.
-. Diagrama Unilineal con sus respectivas protecciones.
-. Cuadro(s) de Carga con sus respectivas protecciones.
-. Toma de tierra de postes metálicos, si corresponde.
-. Nota: Los Materiales que requieren certificación para su uso cumplen con este requisito.
-b) Memoria de Cálculo según Norma NChElec. 2/84, la mencionada precedentemente "Electricidad. Elaboración y Presentación de Proyectos", Memoria que debe incluir al menos los siguientes aspectos:
-. Descripción de la Obra.
-. Cálculos justificativos.
-. Especificaciones técnicas de los equipos y luminarias.
-. Certificado de las luminarias y equipos.
-. Cubicación de Materiales.
-c) Incluye archivo de Memoria de Cálculo del sistema de puesta a tierra.
-. La memoria deberá adjuntar el estudio Geo Eléctrico del terreno.
-. Adjuntar la curva seleccionada, del Patrón de Orellana - Mooney.
-. Indicar el valor de la resistencia de puesta a tierra esperado, según el cálculo, y/o
-. Indicar el valor de resistencia de puesta a tierra medido (instalaciones provisorias).
+La presentación del proyecto deberá cumplir con las disposiciones del pliego técnico normativo RIC Nº 18 "Presentación de proyectos", sus modificaciones o disposición que la reemplace.
+La memoria explicativa del proyecto deberá considerar las instalaciones eléctricas relacionadas a las obras de alumbrado público.
+Las memorias de cálculo específicas señaladas en los puntos 4.2.3 y 4.2.4 podrán presentarse como documentos independientes de la memoria explicativa o agruparse en un único documento. En ambos casos, deberán estar claramente individualizadas.
 4.2.3 Memoria de Cálculo de Proyecto de Alumbrado Público de Vías de Tránsito Vehicular
 Acorde a lo establecido en el DS 2/2014 "Reglamento de Alumbrado Público de Vías de Tránsito Vehicular", del Ministerio de Energía, sus modificaciones o disposiciones que lo reemplacen, incluyendo al menos las siguientes materias:
 a) Tipo de Vía y Clase de Alumbrado.
-b) Diseño.
-Esquema geométrico de la disposición de luminarias:
+b) Diseño. Esquema geométrico de la disposición de luminarias:
 . Configuración (unilateral, pareado, tresbolillo, axial, etc.).
 . Ancho de la vía o carril.
 . Altura de montaje, inclinación y posición de la luminaria.
-. Inter-distancia o vano de los postes.
+. Interdistancia o vano de los postes.
 . Inclinación, avance de la luminaria y posición de la lámpara.
 c) Proyectos de vías con separación entre usuarios:
 . Luminancia media mantenida.
@@ -172,8 +196,7 @@ c) Proyectos de vías con separación entre usuarios:
 . Razón de entorno (SR).
 . Incremento de umbral (TI).
 . Tipo de Superficie de calzada utilizado según Serie "R".
-d) Áreas conflictivas:
-Identificación según corresponda, de acuerdo a la clasificación, con su correspondiente iluminancia y uniformidad.
+d) Áreas conflictivas: Identificación según corresponda, de acuerdo a la clasificación, con su correspondiente iluminancia y uniformidad.
 e) Proyectos de vías sin separación entre usuarios:
 . Luminancia media máxima.
 . Luminancia media.
@@ -184,17 +207,18 @@ g) Factor de utilización (A/H).
 h) Identificación y descripción de las luminarias/lámparas, según corresponda:
 . Identificación de la Lámpara: marca/modelo (según corresponda).
 . Eficacia luminosa de la Lámpara (lúmenes/watt) (según corresponda).
-. Certificación de Seguridad, señalando Número Certificado SEC / Sello SEC / Sello QR o adjuntar sus Certificados de Aprobación (según corresponda).
-. Identificación de la Luminaria: marca/modelo (según corresponda).
+. Identificación de la Luminaria: marca/modelo
+. Certificación de Seguridad, señalando Número Certificado SEC / Sello SEC /Sello QR o adjuntar sus Certificados de Aprobación
 . Grado de hermeticidad (IPxx) del cuerpo óptico y del Compartimiento eléctrico de la Luminaria (según corresponda).
-. Tipo de Difusor de la Luminaria.
-. Pérdida en el Balasto de la Luminaria.
+. Tipo de Difusor de la Luminaria (según corresponda).
+. Pérdidas la Luminaria.
 . Eficiencia de luminaria(s).
 . Fotometría (tabla de distribución de intensidades), adjuntando archivo correspondiente en extensión IES.
-i) Programa o software de cálculo utilizado (Dialux, Calculux, etc.).
+Los "según corresponda", se relacionan a que no aplica en caso de que la lámpara esté integrada a la luminaria.
+i) Diseño luminotécnico mediante el programa o software de cálculo utilizado (Dialux, Calculux, etc.).
 j) Los resultados de los cálculos y diseños geométricos se deben presentar en forma numérica y gráfica, indicando los valores de cálculos correspondientes.
-k) En caso de realizar mediciones en terreno, entregar la tabla de resultados de los puntos medidos.
-l) Para la valoración de las prestaciones de las diferentes soluciones luminotécnicas para el proyecto que se trate, la relación L/E (Luminancia/ Iluminancia) será la máxima.
+k) De las mediciones en terreno, entregar la tabla de resultados de los puntos medidos.
+l) Para la valoración de las prestaciones de las diferentes soluciones luminotécnicas para el proyecto que se trate, la relación L/E (Luminancia/Iluminancia) será la máxima.
 m) Eficiencia Energética:
 . Sistema de encendido y apagado de las luminarias.
 . Vías afectadas.
@@ -202,17 +226,16 @@ m) Eficiencia Energética:
 . Indicar Sistema de estabilización de tensión / regulación del nivel luminoso (balastos serie de tipo inductivo o electrónicos para doble nivel de potencia, reguladores o estabilizadores de voltaje en cabecera de línea o "dimmer").
 . Porcentaje de reducción del Flujo luminoso.
 . Indicar los valores de los parámetros lumínicos en régimen de reducción de flujo luminoso.
-n) Programa de Mantenimiento Preventivo (PMM).
-4.2.4 Memoria de Cálculo de alumbrado público de tránsito peatonal y reunión de personas de la instalación a declarar
+n) Programa de Mantenimiento Preventivo (PMP).
+4.2.4 Memoria de Cálculo de alumbrado público de tránsito peatonal y reunión de personas de la instalación a declarar.
 De acuerdo con lo establecido en el DS 51/2015, "Reglamento de Alumbrado Público de Bienes Nacionales de Uso Público destinados al Tránsito Peatonal", del Ministerio de Energía, sus modificaciones o disposiciones que lo reemplacen, incluyendo al menos las siguientes materias:
 a) Emplazamiento de la instalación de Alumbrado público.
 b) Evaluación de las necesidades de iluminación.
 c) Tipo de Vía y Clase de Alumbrado.
-d) Diseño.
-Esquema geométrico de la disposición de luminarias:
+d) Diseño. Esquema geométrico de la disposición de luminarias:
 . Configuración (unilateral, pareado, tresbolillo, axial, etc.).
 . Ancho de la vía o carril.
-. Inter-distancia o vano de los postes.
+. Interdistancia o vano de los postes.
 . Altura de montaje, inclinación, avance de la luminaria y posición de la lámpara.
 e) Valores / resultados lumínicos:
 . Iluminancias Media, Máxima y Puntual.
@@ -227,17 +250,18 @@ f) Factor de mantenimiento aplicado en el cálculo.
 g) Identificación y descripción de las luminarias / lámparas:
 . Identificación de la Lámpara: marca / modelo (según corresponda).
 . Eficacia luminosa de la Lámpara (lúmenes/watt) (según corresponda).
-. Certificación de Seguridad, señalando Número Certificado SEC / Marcado SEC / Sello QR o adjuntar sus Certificados de Aprobación (según corresponda).
 . Identificación de la Luminaria: marca / modelo.
+. Certificación de Seguridad, señalando Número Certificado SEC / Marcado SEC / Sello QR o adjuntar sus Certificados de Aprobación.
 . Grado de hermeticidad (IPxx) del cuerpo óptico y del Compartimiento eléctrico de la Luminaria (según corresponda).
-. Tipo de Difusor de la Luminaria.
-. Pérdida en el Balasto de la Luminaria.
+. Tipo de Difusor de la Luminaria (según corresponda).
+. Pérdida de la Luminaria.
 . Eficiencia de luminaria(s).
 . Fotometría (tabla de distribución de intensidades), adjuntando archivo correspondiente en extensión. IES.
-h) Programa o software de cálculo utilizado (Dialux, Calculux, etc.).
+Los "según corresponda", se relacionan a que no aplica en caso de que la lampara esté integrada a la luminaria.
+h) Diseño luminotécnico mediante programa o software de cálculo utilizado (Dialux, Calculux, etc.).
 i) Los resultados de los cálculos y diseños geométricos se deben presentar en forma numérica y gráfica, indicando los valores de cálculos correspondientes.
-j) En caso de realizar mediciones en terreno, entregar la tabla de resultados de los puntos medidos.
-k) Para la valoración de las prestaciones de las diferentes soluciones luminotécnicas para el proyecto que se trate, la relación L/E (Luminancia/ Iluminancia) será la máxima.
+j) De las mediciones en terreno, entregar la tabla de resultados de los puntos medidos.
+k) Para la valoración de las prestaciones de las diferentes soluciones luminotécnicas para el proyecto que se trate, la relación L/E (Luminancia/Iluminancia) será la máxima.
 l) Eficiencia Energética:
 . Sistema de encendido y apagado de las luminarias.
 . Vías afectadas.
@@ -245,273 +269,407 @@ l) Eficiencia Energética:
 . Indicar Sistema de estabilización de tensión / regulación del nivel luminoso (balastos serie de tipo inductivo o electrónicos para doble nivel de potencia, reguladores o estabilizadores de voltaje en cabecera de línea o "dimmer").
 . Porcentaje de reducción del Flujo luminoso.
 . Indicar los valores de los parámetros lumínicos en régimen de reducción de flujo luminoso.
+4.2.5 Certificado de aprobación o conformidad de contaminación lumínica.
+Las luminarias destinadas al alumbrado en bienes nacionales de uso público, que se encuentren sujetas a protocolos de certificación vigentes, deberán contar con el certificado que acredite el cumplimiento de los límites de emisión establecidos en la normativa sobre contaminación lumínica aplicable.
 4.3. DECLARACION DE AUMENTO DE POTENCIA DEL EMPALME DE VIVIENDAS (TE3):
-4.3.1. Documentación del declarante no registrado
+4.3.1. Documentación del
+declarante no registrado
 como instalador autorizado:
-a) Copia autorizada del Certificado de
-Título: Expedido por una universidad o
-instituto reconocido por el Estado, que
-demuestre su condición profesional de
-ingeniero civil o de ejecución del área
+a) Copia autorizada del
+Certificado de Título:
+Expedido por una
+universidad o
+instituto reconocido por
+el Estado, que demuestre
+su condición profesional
+de ingeniero civil o de
+ejecución del área
 de electricidad.
-b) Cédula de Identidad: Exhibir su original
-vigente.
+b) Cédula de Identidad:
+Exhibir su original vigente.
 4.3.2. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) formularios TE3: Declaración
-Certificación de la Instalación Eléctrica
+Se deberá acompañar Una (1)
+carpeta que contendrá los
+siguientes documentos:
+a) Tres (3) formularios TE3:
+Declaración Certificación
+de la Instalación Eléctrica
 Existente en Viviendas.
-b) Un (1) Anexo A, contenido en circular N°
-3101 de fecha 20 de Julio del 2006
-(disponible en página Web de la SEC).
-c) Fotocopia de Boleta de Consumo reciente
-emitida por la respectiva Empresa
+b) Un (1) Anexo A, contenido
+en circular N° 3101 de
+fecha 20 de Julio del
+2006 (disponible en página
+Web de la SEC).
+c) Fotocopia de Boleta de
+Consumo reciente emitida
+por la respectiva Empresa
 Eléctrica.
 4.4. DECLARACION DE PUESTA EN SERVICIO DE RED DE DISTRIBUCION DE GAS DE RED (TC1)
 4.4.1. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) formularios TC1 Declaración de
-Puesta en Servicio Red de Distribución de
-Gas de Red firmados por el instalador que
-declara y el propietario de la
-instalación.
-b) Un (1) anexo con la descripción general
-del proyecto, firmado por el instalador
-que declara (disponible en página Web de
-la SEC).
-c) Certificados de producción o fabricación
-de tuberías instaladas, se debe entregar
-original ó fotocopia legible.
-d) Plano (s) de trazado de red (As-Built).
-El plano (s) debe (n) estar firmado (s)
-por el instalador que declara y el
-propietario de la instalación. Este (os)
-plano (o) debe (n) contener al menos,
-dos coordenadas UTM (WGS 84 ó PSAD69)
+Se deberá acompañar Una
+(1) carpeta que contendrá
+los siguientes documentos:
+a) Tres (3) formularios TC1
+Declaración de Puesta
+en Servicio Red de
+Distribución de Gas de
+Red firmados por el
+instalador que
+declara y el propietario
+de la instalación.
+b) Un (1) anexo con la
+descripción general del
+proyecto, firmado por
+el instalador que
+declara (disponible
+en página Web de la SEC).
+c) Certificados de
+producción o fabricación
+de tuberías instaladas,
+se debe entregar
+original ó fotocopia
+legible.
+d) Plano (s) de trazado de
+red (As-Built). El plano (s)
+debe (n) estar firmado (s)
+por el instalador que
+declara y el propietario
+de la instalación. Este (os)
+plano (o) debe (n) contener
+al menos, dos coordenadas
+UTM (WGS 84 ó PSAD69)
 pertenecientes al trazado.
-e) Una (1) Memoria de Cálculo de Tuberías.
-Se debe entregar una planilla con los
-cálculos correspondientes, criterios de
-diseño indicando fórmulas utilizadas,
-evaluación de los resultados y normas,
-reglamentos o estudios técnicos de
-referencia para los criterios y el
-cálculo. Esta memoria debe estar firmada
-por el instalador que declara.
+e) Una (1) Memoria de Cálculo
+de Tuberías. Se debe entregar
+una planilla con los
+cálculos correspondientes,
+criterios de diseño
+indicando fórmulas
+utilizadas, evaluación de
+los resultados y normas,
+reglamentos o estudios
+técnicos de referencia
+para los criterios y el
+cálculo. Esta memoria
+debe estar firmada
+por el instalador que
+declara.
 4.5. DECLARACION DE CENTRAL DE GAS LICUADO DE PETROLEO Y RED DE DISTRIBUCION DE GLP EN MEDIA PRESION (TC2).
 4.5.1. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) formularios TC2 Declaración de
-Central de Gas Licuado de Petróleo y
-Red de Distribución de GLP en Media
-Presión, firmados por el instalador que
-declara y el propietario del (os) tanque
-(s) de GLP y de la red de GLP en media
-presión (disponible en página Web de la
-SEC).
-b) Plano (s) de instalación de la central y
-trazado de red, firmados por el
-instalador que declara y el propietario
+Se deberá acompañar Una (1)
+carpeta que contendrá
+los siguientes documentos:
+a) Tres (3) formularios TC2
+Declaración de Central de
+Gas Licuado de Petróleo y
+Red de Distribución de
+GLP en MediaPresión,
+firmados por el instalador
+que declara y el propietario
+del (os) tanque (s) de
+GLP y de la red de GLP
+en media presión
+(disponible en página Web
+de la SEC).
+b) Plano (s) de instalación
+de la central y trazado
+de red, firmados por el
+instalador que declara
+y el propietario
 del (os) tanque (s).
-c) Una (1) Memoria de Cálculo de capacidad
-de los estanques de cada central de GLP
-declarada, indicando criterios de diseño,
-fórmulas utilizadas, evaluación de los
-resultados y normas, reglamentos o
-estudios técnicos de referencia para los
-criterios y el cálculo. Esta memoria debe
-estar firmada por el instalador que
+c) Una (1) Memoria de Cálculo
+de capacidad de los estanques
+de cada central de GLP
+declarada, indicando
+criterios de diseño,
+fórmulas utilizadas,
+evaluación de los
+resultados y normas,
+reglamentos o estudios
+técnicos de referencia
+para loscriterios y el
+cálculo. Esta memoria
+debe estar firmada por el
+instalador que declara.
+d) Una (1) Memoria de Cálculo
+de las Tuberías. Se
+debe entregar una planilla
+con los cálculos
+correspondientes,
+criterios de diseño
+indicando fórmulas
+utilizadas, evaluación
+de los resultados
+y normas, reglamentos o
+estudios técnicos
+de referencia para los
+criterios y el
+cálculo. Esta memoria
+debe estar firmada
+por el instalador que
 declara.
-d) Una (1) Memoria de Cálculo de las
-Tuberías. Se debe entregar una planilla
-con los cálculos correspondientes,
-criterios de diseño indicando fórmulas
-utilizadas, evaluación de los resultados
-y normas, reglamentos o estudios técnicos
-de referencia para los criterios y el
-cálculo. Esta memoria debe estar firmada
-por el instalador que declara.
-e) Certificado (s) de producción o
-fabricación de tuberías instaladas, en
-original ó fotocopia legible.
-f) Certificado (s) de fabricación de
-estanques de GLP y/o certificado (s) de
-Inspección Periódica y/o Reinspección del
-(os) Estanque (s), en original o
-fotocopia legible.
-g) Un (1) anexo con la información técnica y
-operacional firmado por el instalador que
-declara (disponible en página Web de la
+e) Certificado (s) de
+producción o
+fabricación de tuberías
+instaladas, en
+original ó fotocopia
+legible.
+f) Certificado (s) de
+fabricación de
+estanques de GLP y/o
+certificado (s) de
+Inspección Periódica y/o
+Reinspección del
+(os) Estanque (s), en
+original o fotocopia
+legible.
+g) Un (1) anexo con la
+información técnica y
+operacional firmado
+por el instalador que
+declara (disponible en
+página Web de la
 SEC).
 4.6. DECLARACION DE INSTALACIONES DE COMBUSTIBLES LIQUIDOS (TC4)
-4.6.1. Documentación del declarante
-no registrado como instalador
-autorizado:
-a) Copia autorizada del Certificado
-de Título: Expedido por una
+4.6.1. Documentación del
+declarante
+no registrado como
+instalador autorizado:
+a) Copia autorizada del
+Certificado de Título:
+Expedido por una
 universidad o instituto
-reconocido por el Estado,
-que demuestre su condición
-profesional de ingeniero civil.
-b) Cédula de Identidad: Exhibir su
+reconocido por el
+Estado, que demuestre
+su condición
+profesional de ingeniero
+civil.
+b) Cédula de Identidad:
+Exhibir su
 original vigente.
 4.6.2. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta con los
+Se deberá acompañar Una
+(1) carpeta con los
 siguientes documentos:
-a) Tres (3) formularios Declaración de
-Instalaciones de Combustibles Líquidos,
-firmados por instalador que declara.
-b) Planos de la instalación (As-Built),
-firmados por el declarante y el
-propietario de la instalación.
-c) Un (1) Certificado de Fabricación de
-Estanques, emitido por el Organismo de
-Certificación autorizado por SEC que
-corresponda, para cada estanque nuevo
+a) Tres (3) formularios
+Declaración de
+Instalaciones de
+Combustibles Líquidos,
+firmados por instalador
+que declara.
+b) Planos de la instalación
+(As-Built),
+firmados por el declarante
+y el propietario
+de la instalación.
+c) Un (1) Certificado de
+Fabricación de
+Estanques, emitido por
+el Organismo de
+Certificación autorizado
+por SEC que corresponda,
+para cada estanque nuevo
 declarado.
-d) Un (1) Certificado de Reinspección de
-Estanques emitido por el Organismo de
-Inspección autorizado por SEC, para cada
+d) Un (1) Certificado de
+Reinspección de
+Estanques emitido por
+el Organismo de
+Inspección autorizado
+por SEC, para cada
 estanque usado declarado.
-e) Un (1) Certificado de Sistema de
-Recuperación de Vapores, emitido de
-acuerdo a Protocolo CL Nº 92, emitido por
-el Organismo de Certificación autorizado
-por SEC, para cada sistema de
-recuperación de vapores instalado.
-f) Un (1) Certificado de Sistema de
-Recuperación de Vapores, emitido de
-acuerdo a Protocolo CL Nº 94, emitido por
-el Organismo de Certificación autorizado
-por SEC, para cada sistema de
-recuperación de vapores instalado.
-g) Un (1) Certificado de Sistema de
-Recuperación de Vapores, emitido de
-acuerdo a Protocolo CL Nº 96, emitido
-por el Organismo de Certificación
-autorizado por SEC, para las pistolas
-de suministro de combustible Clase I de
-la instalación declarada.
-h) Un (1) Certificado de Análisis Químico
-del Suelo de la instalación, emitido de
-acuerdo a lo establecido por la
-Resolución Exenta, SEC N°1120 de 1996.
-i) Un (1) Documento Matriz de Acción,
-firmado por el propietario del estanque
-y por el Ingeniero que ha realizado la
-evaluación, para cada estanque enterrado
+e) Un (1) Certificado de
+Sistema de Recuperación
+de Vapores, emitido de
+acuerdo a Protocolo
+CL Nº 92, emitido por
+el Organismo de Certificación
+autorizado por SEC,
+para cada sistema de
+recuperación de vapores
+instalado.
+f) Un (1) Certificado de
+Sistema de Recuperación
+de Vapores, emitido de
+acuerdo a Protocolo
+CL Nº 94, emitido por
+el Organismo de
+Certificación autorizado
+por SEC, para cada
+sistema de
+recuperación de vapores
+instalado.
+g) Un (1) Certificado de
+Sistema de Recuperación
+de Vapores, emitido de
+acuerdo a Protocolo CL
+Nº 96, emitido
+por el Organismo de
+Certificación autorizado
+por SEC, para las pistolas
+de suministro de combustible
+Clase I de la
+instalación declarada.
+h) Un (1) Certificado de Análisis
+Químico del Suelo de la
+instalación,emitido de
+acuerdo a lo
+establecido por la
+Resolución Exenta, SEC N°1120
+de 1996.
+i) Un (1) Documento Matriz
+de Acción, firmado por
+el propietario del estanque
+y por el Ingeniero que ha
+realizado la evaluación,
+para cada estanque enterrado
 declarado.
-j) Una (1) Declaración Jurada ante Notario,
-de acuerdo a formato de "Instalación
-Combustible Líquido, Comunicación Previa
-y Puesta en Servicio", firmada por el
-Ingeniero declarante, el propietario de
-la instalación y el tenedor legal en su
-caso (disponible en página Web de la
+j) Una (1) Declaración Jurada
+ante Notario, de acuerdo a
+formato de "Instalación
+Combustible Líquido,
+Comunicación Previa
+y Puesta en Servicio",
+firmada por el Ingeniero
+declarante, el propietario
+de la instalación y el
+tenedor legal en su
+caso (disponible en
+página Web de la
 SEC).
-k) Una (1) Declaración simple del Experto
-Profesional en Prevención de Riesgos
-(disponible en página Web de la SEC).
-l) Un (1) Documento Memoria Descriptiva de
-la instalación, firmada por el ingeniero
-declarante (disponible en página Web de
-la SEC).
+k) Una (1) Declaración simple
+del Experto Profesional
+en Prevención de Riesgos
+(disponible en página Web
+de la SEC).
+l) Un (1) Documento Memoria
+Descriptiva de la instalación,
+firmada por el ingeniero
+declarante (disponible en
+página Web de la SEC).
 4.7 DECLARACIÓN DE INSTALACIÓN DE CENTRALES TÉRMICAS (TC5)
 4.7.1. Antecedentes del Trámite:
-Se deberá acompañar una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) Formularios TC5: Declaración
-de Instalación de Centrales Térmicas
+Se deberá acompañar una (1)
+carpeta que contendrá los
+siguientes documentos:
+a) Tres (3) Formularios TC5:
+Declaración de Instalación
+de Centrales Térmicas
 (disponible en www.sec.cl).
-b) Plano o planos de la instalación
-firmados por el declarante, propietario
+b) Plano o planos de la
+instalación firmados por
+el declarante, propietario
 y entidad de certificación.
-c) Una (1) Memoria de Cálculo de Tuberías
-firmada por el declarante.
-d) Un (1) Informe Técnico de instalación
-de artefactos y un (1) Informe Técnico
-de conducto, según formato Oficio
-Circular Nº 496/2008 (disponible en
+c) Una (1) Memoria de Cálculo
+de Tuberías firmada por
+el declarante.
+d) Un (1) Informe Técnico de
+instalación de artefactos
+y un (1) Informe Técnico
+de conducto, según formato
+Oficio Circular Nº 496/2008
+(disponible en
 www.sec.cl).
-En caso de acogerse al Artículo Transitorio
-del decreto supremo Nº 66, en conformidad a
-lo prescrito en la resolución exenta Nº
-1.191, de fecha 31 de agosto de 2007, el
-declarante deberá adjuntar, además, los
+En caso de acogerse al Artículo
+Transitorio del decreto
+supremo Nº 66, en conformidad a
+lo prescrito en la resolución
+exenta Nº
+1.191, de fecha 31 de agosto
+de 2007, el declarante
+deberá adjuntar, además, los
 siguientes antecedentes:
-. Una (1) copia de la solicitud de permiso
-de edificación.
+. Una (1) copia de la solicitud
+de permiso de edificación.
 . Una (1) declaración jurada.
-. Fotografía o copia del libro de obra, en
-los casos en que sea aplicable, y
-. Un (1) Informe Técnico de artefactos no
-contemplados de acuerdo a formato de
-Oficio Circular Nº 6433/2002 (disponible
-en www.sec.cl), el que reemplazará a los
-informes señalados en la letra d),
-anterior.
+. Fotografía o copia del libro
+de obra, en los casos en
+que sea aplicable, y
+. Un (1) Informe Técnico de
+artefactos no contemplados
+de acuerdo a formato de
+Oficio Circular Nº 6433/2002
+(disponible en www.sec.cl)
+, el que reemplazará a los
+informes señalados en la
+letra d), anterior.
 4.8. DECLARACION DE INSTALACIONES INTERIORES DE GAS (TC6)
-4.8.1. Documentación del declarante no registrado
-como instalador autorizado:
-a) Copia autorizada del Certificado de
-Título: Expedido por una universidad o
-instituto reconocido por el Estado que
-demuestre su condición profesional de
+4.8.1. Documentación del declarante no
+registrado como instalador autorizado:
+a) Copia autorizada del
+Certificado de Título:
+Expedido por una universidad
+o instituto reconocido por
+el Estado que demuestre
+su condición profesional de
 arquitecto o constructor civil.
-b) Cédula de Identidad: Exhibir su original
-vigente..
+b) Cédula de Identidad: Exhibir
+su original vigente.
 4.8.2. Antecedentes del Trámite:
-Se deberá acompañar una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) Formularios TC6: Declaración
-de Instalaciones Interiores de Gas
+Se deberá acompañar una (1)
+carpeta que contendrá los
+siguientes documentos:
+a) Tres (3) Formularios TC6:
+Declaración de Instalaciones
+Interiores de Gas
 (disponible en www.sec.cl).
-b) Un (1) Informe Técnico de Instalación
-de Artefactos y un (1) Informe Técnico
-de Conductos, según formato Oficio
-Circular Nº 496/2008 (disponible en
-www.sec.cl), según corresponda.
-c) Plano o planos de la instalación
-firmado por el declarante, propietario
+b) Un (1) Informe Técnico de
+Instalación de Artefactos
+y un (1) Informe Técnico
+de Conductos, según formato
+Oficio Circular Nº 496/2008
+(disponible en www.sec.cl),
+según corresponda.
+c) Plano o planos de la
+instalación firmado por
+el declarante, propietario
 y entidad de certificación.
-d) Una (1) Memoria de Cálculo de Tuberías
-firmada por el declarante.
-e) Un (1) Plano de Loteo en el caso que se
-declaren 10 o más viviendas.
-f) Un (1) Certificado de Vivienda Social.
-En caso de acogerse al Artículo Transitorio
-del decreto supremo Nº 66, en conformidad a
-lo prescrito en la resolución exenta Nº
-1.191, de fecha 31 de agosto de 2007, el
-declarante deberá adjuntar, además, los
-siguientes antecedentes:
-. Una (1) copia de la solicitud de permiso
-de edificación.
+d) Una (1) Memoria de Cálculo
+de Tuberías firmada por el
+declarante.
+e) Un (1) Plano de Loteo en el
+caso que se declaren 10
+o más viviendas.
+f) Un (1) Certificado de Vivienda
+Social.
+En caso de acogerse al Artículo
+Transitorio del decreto supremo
+Nº 66, en conformidad a
+lo prescrito en la resolución
+exenta Nº 1.191, de fecha
+31 de agosto de 2007, el
+declarante deberá adjuntar,
+además, los siguientes
+antecedentes:
+. Una (1) copia de la solicitud
+de permiso de edificación.
 . Una (1) declaración jurada.
-. Fotografía y/o copia del libro de obra,
-en los casos en que sea aplicable, y
-. Un (1) Informe Técnico de artefactos no
-contemplados, según formato de Oficio
-Circular Nº 6433/2002 (disponible en
-www.sec.cl), el que reemplazará los
-informes señalados en la letra b),
-anterior.
+. Fotografía y/o copia del libro
+de obra, en los casos en que
+sea aplicable, y
+. Un (1) Informe Técnico de
+artefactos no contemplados,
+según formato de Oficio
+Circular Nº 6433/2002
+(disponible en www.sec.cl),
+el que reemplazará los
+informes señalados en la
+letra b), anterior.
 4.9. DECLARACION DE INSTALACIONES INDUSTRIALES DE GAS (TC7)
 4.9.1. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
-contendrá los siguientes documentos:
-a) Tres (3) formularios TC7: Declaración
-Instalaciones Industriales de Gas,
-firmados por el instalador que
-declara y el propietario de la
-instalación industrial.
-b) Plano (s) de la instalación de gas,
-firmado (s) por el instalador que
-declara y el propietario de la
-instalación industrial.
+Se deberá acompañar Una (1)
+carpeta que contendrá los
+siguientes documentos:
+a) Tres (3) formularios TC7:
+Declaración Instalaciones
+Industriales de Gas,
+firmados por el instalador
+que declara y el propietario
+de la instalación industrial.
+b) Plano (s) de la instalación
+de gas, firmado (s) por el
+instalador que
+declara y el propietario
+de la instalación industrial.
 c) Una (1) Memoria de Cálculo de
 las tuberías. Se debe entregar
 una planilla con los cálculos
@@ -524,29 +682,37 @@ para los criterios y el cálculo.
 Esta memoria debe estar firmada
 por el instalador que declara.
 d) Certificados de producción o de
-fabricación de tuberías instaladas
-en original ó fotocopia legible.
-e) Certificados de producción o de
-fabricación del (los) artefacto(s)
-y/o quemador(es) industrial(es),
-en original o fotocopia legible.
+fabricación de tuberías
+instaladas en original ó
+fotocopia legible.
+e) Certificados de producción
+o de fabricación del (los)
+artefacto(s) y/o quemador(es)
+industrial(es), en
+original o fotocopia legible.
 f) Una (1) Memoria de Cálculo de
-ventilaciones de recintos. Se debe
-entregar una planilla con los cálculos
-correspondientes, criterios de diseño
-indicando fórmulas utilizadas, evaluación
-de los resultados y normas, reglamentos o
-estudios técnicos de referencia para los
-criterios y el cálculo. Esta memoria debe
-estar firmada por el instalador que
+ventilaciones de recintos. Se
+debe entregar una planilla
+con los cálculos
+correspondientes, criterios
+de diseño indicando fórmulas
+utilizadas, evaluación
+de los resultados y normas,
+reglamentos o estudios técnicos
+de referencia para los
+criterios y el cálculo. Esta
+memoria debe estar firmada
+por el instalador que
 declara
-g) Un (1) Anexo con la información técnica y
-operacional, firmado por el instalador
-que declara (disponible en página Web de
-la SEC).
+g) Un (1) Anexo con la información
+técnica y operacional, firmado
+por el instalador
+que declara (disponible en
+página Web de la SEC).
 5°. Intercálase en el Resuelvo 1°, de la Resolución Exenta N° 796, del 02/06/2006 de esta Superintendencia, y a continuación del cuadro denominado "DECLARACION DE INSTALACION ELECTRICA INTERIOR (TE1)" un cuadro denominado "DECLARACION DE AUMENTO DE POTENCIA DE EMPALME DE VIVIENDAS (TE3)", cuyo tenor es el siguiente:
 ACTUACIONES / DOCUMENTOS VALOR $
-DECLARACION DE AUMENTO DE POTENCIA DE
-EMPALME DE VIVIENDAS (TE3) 3.670
+DECLARACION DE AUMENTO DE
+POTENCIA DE EMPALME
+DE VIVIENDAS (TE3) 3.670
 6°. Los formularios que se utilizarán en la ejecución de estos procedimientos, estarán disponibles en la página Web de la SEC.
 7°. Déjase sin efecto la Resolución Exenta N° 2082 del 15 de Diciembre de 2005, y todo otro acto administrativo de esta Superintendencia relativa a la materia regulada en la presente Resolución o que se oponga a sus disposiciones.
