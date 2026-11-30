@@ -1,1 +1,0 @@
-Delégase en el Subsecretario de Transportes, la representación del Fisco para la ejecución de los actos y celebración de los contratos necesarios para el cumplimiento de los fines propios de la Subsecretaría de Transportes.
