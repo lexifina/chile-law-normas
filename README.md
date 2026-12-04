@@ -1,7 +1,7 @@
 Part of [lexifina/global-law](https://github.com/lexifina/global-law). Companion to [lexifina/chile-law](https://github.com/lexifina/chile-law).
 
-# Chile: leyes, decretos ley y decretos con fuerza de ley
+# Chile: leyes, decretos ley, decretos con fuerza de ley, decretos y resoluciones
 
-Una carpeta por norma (`ley-<N>/`, `dl-<N>/`, `dfl-<N>-<año>-<ministerio>/`), con el mismo formato que chile-law: `encabezado.md`, `art-NNN.md`, `art-transitorio-NNN.md`, `titulos.md`, `promulgacion.md`. Un commit por versión, fechado (mediodía, hora de Chile) el día en que entró en vigor según LeyChile (Biblioteca del Congreso Nacional), con `In-force`, `In-force-evidence` y `Source`.
+Una carpeta por norma (`ley-<N>/`, `dl-<N>/`, `dfl-<N>-<año>-<ministerio>/`; decretos y resoluciones en `decreto/<organismo>/<año>/decreto-<número>/` y `resolucion/<organismo>/<año>/resolucion-<número>/`, ver [STRUCTURE.md](STRUCTURE.md)), con el mismo formato que chile-law: `encabezado.md`, `art-NNN.md`, `art-transitorio-NNN.md`, `titulos.md`, `promulgacion.md`. Un commit por versión, fechado (mediodía, hora de Chile) el día en que entró en vigor según LeyChile (Biblioteca del Congreso Nacional), con `In-force`, `In-force-evidence` y `Source`; las versiones modificadas nombran la norma modificatoria (`Amended-by`) y una norma derogada se elimina en un commit fechado por su derogación (`Kind: repeal`, `Repealed-by`).
 
-One folder per norm, in chile-law's layout; one commit per version, dated by the day it took effect as LeyChile (Library of the National Congress) records it. Norms already in chile-law, with their full amendment history, are not repeated here. For anything that matters, read the original.
+One folder per norm, in chile-law's layout; one commit per version, dated by the day it took effect as LeyChile (Library of the National Congress) records it. Amendment commits name the amending norm (`Amended-by`); a repealed norm's folder is removed in a commit dated by the repeal (`Kind: repeal`, `Repealed-by`). Norms already in chile-law, with their full amendment history, are not repeated here. For anything that matters, read the original.
